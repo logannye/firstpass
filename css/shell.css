@@ -151,6 +151,26 @@ html.white-on-black header#InfoPanelFrameID { background-color: #000; }
 html.white-on-black #TopControlPanelFrameID .cpButtonIcon {
   border-color: var(--dark-accent); background-color: #000;
 }
+
+/* Settings is a dropdown trigger, not a plain tool button: gear + separator
+   pipe + caret share one widened icon box (reference/itd-dom.html sets
+   style="width: 45px" on this element specifically). Equal specificity to
+   the 20px rule above, so this must come after it to win. */
+#Tools .cpButtonIcon { width: 45px; }
+#Tools .cpButtonIcon .bi-caret-down-fill {
+  position: absolute; right: 1px; top: 6px; width: 15px; height: 15px;
+}
+/* The base `.cpButtonIcon svg { display: block; width/height: 100% }` rule
+   below is sized for a single icon filling the whole box; here the gear and
+   the separator pipe must sit inline, side by side, on one line (the caret
+   is already pulled out of flow by the absolute rule above). Without this,
+   the block-level gear consumes the full box height and shoves the pipe
+   onto an overflowing second line below it. */
+#Tools .cpButtonIcon .bi-gear-fill {
+  display: inline-block; width: 16px; height: 16px; vertical-align: middle;
+}
+#Tools .cpButtonIcon span { display: inline-block; vertical-align: middle; line-height: 1; }
+
 /* Tool-button icon ink is black in the reference capture (measured rgb(0,0,0)
    inside the white boxes), not the chrome blue. */
 .cpButtonIcon svg { width: 100%; height: 100%; display: block; fill: #000; }

@@ -10,6 +10,22 @@
            '</button>';
   }
 
+  // Settings is the one tool button with a dropdown trigger: gear icon,
+  // a visible separator pipe, and a caret, all inside one widened icon box.
+  // The menu itself (tools-menu1) and its aria-expanded toggling are a later
+  // task's job; this button only owns its own markup/geometry.
+  function toolsButton() {
+    return '<button id="Tools" class="cpButton" type="button" title="Settings" ' +
+           'aria-haspopup="true" aria-expanded="false" aria-controls="tools-menu1">' +
+             '<div class="cpButtonIcon">' +
+               icons.svg("gear-fill") +
+               '<span aria-hidden="true">&nbsp;|&nbsp;</span>' +
+               icons.svg("caret-down-fill") +
+             '</div>' +
+             '<div class="cpButtonText">Settings</div>' +
+           '</button>';
+  }
+
   function render(container) {
     icons = root.S1.icons;
     container.innerHTML =
@@ -28,7 +44,7 @@
         button("LabValues", "flask", "Lab Values") +
         button("Note", "pencil-fill", "Notes") +
         button("Calculator", "calculator-fill", "Calculator") +
-        button("Tools", "gear-fill", "Settings") +
+        toolsButton() +
       '</div>';
   }
 
