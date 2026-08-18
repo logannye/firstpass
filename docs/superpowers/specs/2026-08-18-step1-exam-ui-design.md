@@ -50,8 +50,6 @@ Anything the spec asserts below is traceable to one of these files.
 | `--chrome-accent` | `#5490cc` | gradient partner, focus |
 | `--panel` | `#d7dced` | lab table rows, panel tint |
 | `--row-alt` | `lightgray` (dark `#444`) | even left-rail rows |
-| `--dot-unanswered` | `#625955` | rail status dot, unanswered |
-| `--dot-hover` | `#A9BBC6` | rail status dot, hover |
 | `--dark-accent` | `#94EAFF` | cyan — every accent in dark theme |
 | `--dark-muted` | `#d6d6d6` | dimmed text in dark theme |
 | `--hover-dark` | `#325B77` | `#Clock` / `#TestInfoDiv` hover in dark theme |
@@ -156,8 +154,10 @@ One object, persisted to `localStorage` under `step1:session`:
 ```
 
 Left-rail row state derives from this. The status dot is **always solid** — the
-driver encodes state in its fill colour, never in fill-vs-outline: `unanswered`
-`#625955`, hover `#A9BBC6`, `selected` white, `answered` `currentColor`. Plus
+dot is rendered **only while the item is unanswered** and removed once answered;
+its fill is `currentColor`, which resolves to black on normal rows and white on
+the selected row. (Measured on the live driver, not inferred from CSS: the
+`#625955` rules target `.incomplete`, a class this driver never applies.) Plus
 `marked` (red flag, rotated −21°) and `hasNote` (pencil). The final `li.key` row
 is a static legend for those symbols, not an answer key.
 
