@@ -49,7 +49,9 @@ Anything the spec asserts below is traceable to one of these files.
 | `--chrome` | `#004976` | header, footer, left-rail selection |
 | `--chrome-accent` | `#5490cc` | gradient partner, focus |
 | `--panel` | `#d7dced` | lab table rows, panel tint |
-| `--row-alt` | `#e8e7e7` | even left-rail rows |
+| `--row-alt` | `lightgray` (dark `#444`) | even left-rail rows |
+| `--dot-unanswered` | `#625955` | rail status dot, unanswered |
+| `--dot-hover` | `#A9BBC6` | rail status dot, hover |
 | `--dark-accent` | `#94EAFF` | cyan — every accent in dark theme |
 | `--dark-muted` | `#d6d6d6` | dimmed text in dark theme |
 | `--hover-dark` | `#325B77` | `#Clock` / `#TestInfoDiv` hover in dark theme |
@@ -153,9 +155,11 @@ One object, persisted to `localStorage` under `step1:session`:
 }
 ```
 
-Left-rail row state derives from this: `unanswered` (hollow dot), `answered`
-(filled dot), `marked` (red flag, rotated −21°), `hasNote` (pencil). The final
-`li.key` row is a static legend for those symbols, not an answer key.
+Left-rail row state derives from this. The status dot is **always solid** — the
+driver encodes state in its fill colour, never in fill-vs-outline: `unanswered`
+`#625955`, hover `#A9BBC6`, `selected` white, `answered` `currentColor`. Plus
+`marked` (red flag, rotated −21°) and `hasNote` (pencil). The final `li.key` row
+is a static legend for those symbols, not an answer key.
 
 ## Features
 
