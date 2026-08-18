@@ -5,6 +5,14 @@ html, body {
   font-family: var(--font-shell); font-size: 16px;
   background: var(--ground); color: var(--ink);
 }
+/* Matches the driver verbatim (body { margin:0; overflow:hidden; height:100% }).
+   Task 7 deliberately reproduced the driver's own 2px vertical overflow
+   (61 + 905 + 60 = 1026 in a 1024 viewport) to land the footer at y=966, but
+   the driver CLIPS that overflow instead of scrolling it. Without this, our
+   2px overflow spawns a vertical scrollbar that eats ~15px of width from
+   every chrome element (header/footer measured 1159 against the reference's
+   1175) and makes the exam page scrollable, which the real exam is not. */
+body { overflow: hidden; }
 
 #mainUI {
   display: flex; height: 100vh; border-left: 1px solid #000;
