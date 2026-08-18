@@ -87,3 +87,16 @@ test('load ignores a payload whose question ids do not match', () => {
   other.load();
   assert.deepEqual(other.get().answers, {}, 'stale session must not bleed across question sets');
 });
+
+test('load rejects a same-length payload whose ids are reordered', () => {
+  // Guards the order comparison specifically: the length check alone cannot
+  // catch this, so removing the per-index loop must fail here.
+  state.setAnswer('q1', 'A');
+  state.save();
+  delete require.cache[require.resolve('../../js/state.js')];
+  const swapped = require('../../js/state.js');
+  swapped.create([QS[1], QS[0]]);          // same two ids, opposite order
+  swapped.load();
+  assert.deepEqual(swapped.get().answers, {},
+    'a reordered question set must not inherit the saved session');
+});
