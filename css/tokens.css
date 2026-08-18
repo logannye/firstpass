@@ -1,0 +1,48 @@
+/* Palette and geometry measured from the 2026 driver.
+   See docs/superpowers/specs/2026-08-18-step1-exam-ui-design.md */
+:root {
+  --chrome:        #004976;
+  --chrome-accent: #5490cc;
+  --panel:         #d7dced;
+  --row-alt:       lightgray;
+  --dark-accent:   #94EAFF;
+  --dark-muted:    #d6d6d6;
+  --hover-dark:    #325B77;
+  --dialog-head:   #0A8CBD;
+  --alert:         red;
+
+  --rail-w:      104px;
+  --rail-row-h:  20px;
+  --navseq-w:    27px;
+  --header-h:    61px;
+  --footer-h:    60px;
+  --cpbutton-h:  57px;
+
+  --font-shell:  "Open Sans", Verdana, sans-serif;
+  /* Bare Arial, no fallback list: the driver's computed value for button text
+     is exactly "Arial", and the geometry gate compares font-family exactly. */
+  --font-button: Arial;
+  --font-item:   "Arial Unicode MS", Arial, Helvetica, "Lucida Sans Unicode", sans-serif;
+
+  --ground:      #fff;
+  --ink:         #000;
+  --rail-bg:     #fff;
+  --rail-ink:    #000;
+  --sel-bg:      var(--chrome);
+  --sel-ink:     #fff;
+}
+
+html.white-on-black {
+  --ground:   #000;
+  --ink:      #fff;
+  --rail-bg:  #000;
+  --rail-ink: #fff;
+  --sel-bg:   var(--dark-accent);
+  --sel-ink:  #000;
+  --row-alt:  #444;
+}
+
+html.zoom100 { --zoom: 1;    }
+html.zoom125 { --zoom: 1.25; }
+html.zoom150 { --zoom: 1.5;  }
+html.zoom200 { --zoom: 2;    }

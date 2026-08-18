@@ -1,0 +1,160 @@
+import { test, beforeEach } from 'node:test';
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+
+let modals, state;
+beforeEach(() => {
+  const store = {};
+  globalThis.localStorage = {
+    getItem: (k) => (k in store ? store[k] : null),
+    setItem: (k, v) => { store[k] = String(v); }, removeItem: (k) => { delete store[k]; }
+  };
+  for (const m of ['../../js/state.js', '../../js/modals.js']) delete require.cache[require.resolve(m)];
+  state = require('../../js/state.js');
+  globalThis.S1 = globalThis.S1 || {}; globalThis.S1.state = state;
+  globalThis.S1.icons = { svg: () => '<svg></svg>' };
+  state.create([{ id: 'q1', stem: 's', options: [] }, { id: 'q2', stem: 's', options: [] }]);
+  modals = require('../../js/modals.js');
+});
+
+// A minimal hand-stubbed DOM, in this project's usual style (see
+// notes.test.mjs's makeDialogEnv): mount() creates exactly one div and
+// show() only ever sets its className/innerHTML/hidden and reads back
+// `querySelector("button")` to focus the first one, so that's the entire
+// surface this needs to fake.
+function makeModalEnv() {
+  const el = {
+    hidden: true,
+    className: '',
+    innerHTML: '',
+    addEventListener() {},
+    querySelector(sel) {
+      return sel === 'button' && /<button/.test(el.innerHTML) ? { focus() {} } : null;
+    },
+  };
+  global.document = {
+    createElement() { return el; },
+    body: { appendChild() {} },
+  };
+  return el;
+}
+
+test('an unanswered block ends as incomplete', () => {
+  assert.equal(modals.endBlockKind(), 'incomplete');
+});
+
+test('a fully answered block ends as complete', () => {
+  state.setAnswer('q1', 'A');
+  state.setAnswer('q2', 'B');
+  assert.equal(modals.endBlockKind(), 'complete');
+});
+
+test('a partially answered block is still incomplete', () => {
+  state.setAnswer('q1', 'A');
+  assert.equal(modals.endBlockKind(), 'incomplete');
+});
+
+test('every modal kind has copy defined', () => {
+  for (const k of ['complete', 'incomplete', 'lock', 'timeout', 'unauthorizedbreak', 'help']) {
+    assert.ok(modals.COPY[k], `${k} missing copy`);
+    assert.ok(modals.COPY[k].body, `${k} missing body text`);
+  }
+});
+
+test('complete and incomplete carry different handle colours and body copy', () => {
+  const c = modals.COPY.complete, i = modals.COPY.incomplete;
+  assert.notEqual(c.headClass, i.headClass, 'the two End Block confirms must visually differ');
+  assert.notEqual(c.body, i.body, 'the two End Block confirms must read differently');
+});
+
+test('every modal kind carries at least one button, and every button has a label and an action', () => {
+  for (const k of Object.keys(modals.COPY)) {
+    const c = modals.COPY[k];
+    assert.ok(Array.isArray(c.buttons) && c.buttons.length > 0, `${k} has no buttons`);
+    for (const b of c.buttons) {
+      assert.ok(b.label, `${k} has a button with no label`);
+      assert.ok(b.action === 'close' || b.action === 'end', `${k} button has an unknown action ${b.action}`);
+    }
+  }
+});
+
+test('unauthorizedbreak is the one fullscreen kind, matching reference/step1-new-break.png', () => {
+  assert.equal(modals.COPY.unauthorizedbreak.fullscreen, true);
+  for (const k of ['complete', 'incomplete', 'lock', 'timeout', 'help']) {
+    assert.ok(!modals.COPY[k].fullscreen, `${k} must not be fullscreen`);
+  }
+});
+
+// Fix round 1, item 1: an earlier draft used U+2217 MATHEMATICAL ASTERISK
+// OPERATOR ("∗") instead of plain ASCII "*" (U+002A) — close enough to read
+// correctly by eye against reference/step1-new-break.png, which is exactly
+// how it shipped unnoticed. Pinning the literal string so it cannot drift
+// back to a look-alike character silently.
+test('the unauthorized-break title is plain ASCII asterisks, not a look-alike character', () => {
+  assert.equal(modals.COPY.unauthorizedbreak.title, '* * * Unauthorized Break * * *');
+  for (const ch of modals.COPY.unauthorizedbreak.title) {
+    assert.ok(ch.charCodeAt(0) < 128, `non-ASCII character ${JSON.stringify(ch)} (U+${ch.charCodeAt(0).toString(16)}) in the unauthorized-break title`);
+  }
+});
+
+// Fix round 2, I6: this comment previously claimed show()/mount()/hide()/
+// endBlock() were "exercised instead by test/pixel.test.mjs" — false.
+// test/pixel.test.mjs never calls S1.modals.show() (or mount()/hide()) at
+// all; it only drives S1.state.create(), S1.app.refresh(), S1.timer.stop()
+// and S1.footer.setTimes() to screenshot the chrome. show()'s actual
+// markup was previously verified only by hand (task-15-report.md's Live
+// verification section) and by test/unit/app.test.mjs's wiring-only spies
+// (which fake S1.modals.show() as a no-op recorder, so they prove WHICH
+// kind was requested, never what show() renders for it). The tests below
+// close that gap directly, using this project's usual hand-stubbed DOM
+// (see notes.test.mjs's makeDialogEnv) rather than a real browser.
+test('show("complete") renders the answered End Block confirmation, matching its own COPY', () => {
+  const env = makeModalEnv();
+  modals.mount();
+  modals.show('complete');
+  assert.equal(env.hidden, false);
+  assert.match(env.className, /\bhead-complete\b/);
+  assert.doesNotMatch(env.className, /\bfullscreen\b/);
+  assert.match(env.innerHTML, /<h2>End Block<\/h2>/);
+  assert.match(env.innerHTML, /You have answered all the questions in this block\./);
+  assert.match(env.innerHTML, /data-action="end">Yes, End Block<\/button>/);
+  assert.match(env.innerHTML, /data-action="close">No, Return to Block<\/button>/);
+});
+
+test('show("incomplete") renders a visually and textually distinct End Block confirmation', () => {
+  const env = makeModalEnv();
+  modals.mount();
+  modals.show('incomplete');
+  assert.equal(env.hidden, false);
+  assert.match(env.className, /\bhead-incomplete\b/);
+  assert.match(env.innerHTML, /You have NOT answered all the questions in this block\./);
+  assert.match(env.innerHTML, /data-action="end">Yes, End Block<\/button>/);
+  // Pin the actual difference from "complete" -- not just that the two
+  // headClass tokens differ (already covered above), but that show()
+  // really emits a different class and a different body string for each.
+  assert.notEqual(env.className, (() => {
+    const other = makeModalEnv();
+    modals.mount();
+    modals.show('complete');
+    return other.className;
+  })());
+});
+
+test('show("unauthorizedbreak") renders the full-screen red alarm screen, distinct from the calm dialogs', () => {
+  const env = makeModalEnv();
+  modals.mount();
+  modals.show('unauthorizedbreak');
+  assert.equal(env.hidden, false);
+  assert.match(env.className, /\bfullscreen\b/, 'the alarming screen must carry the fullscreen class the calm dialogs never get');
+  // Fullscreen kinds skip the shared `.handle` chrome entirely (see show()).
+  assert.doesNotMatch(env.innerHTML, /<div class="handle">/);
+  assert.match(env.innerHTML, /<h1 class="breakTitle">\* \* \* Unauthorized Break \* \* \*<\/h1>/);
+  assert.match(env.innerHTML, /<p class="breakWarn">WARNING<\/p>/);
+  assert.match(env.innerHTML, /The clock for this block continues to run\./);
+  assert.match(env.innerHTML, /data-action="close">Return to Exam<\/button>/);
+});
+
+test('S1.modals is exposed on the shared namespace once required', () => {
+  assert.equal(globalThis.S1.modals, modals);
+});

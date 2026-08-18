@@ -8,15 +8,17 @@ Icon path data used in this project comes from two freely licensed sets:
    calculator-fill, gear-fill, caret-down-fill, caret-right-fill,
    lock-fill, x-octagon-fill, x-square-fill, check-square-fill,
    circle-fill, dash-circle-fill, plus-circle-fill, pause-circle-fill,
-   exclamation-triangle-fill, caret-right-square, x)
+   exclamation-triangle-fill, caret-right-square, flag-fill, x)
 
   Font Awesome Free — CC BY 4.0
   https://fontawesome.com
   (flask, used for the Lab Values button)
 
 This project replicates the visual design of the USMLE test delivery
-interface for study purposes. It ships no NBME stylesheets and no NBME
-question content. USMLE is a registered trademark of the Federation of
+interface for study purposes. The application itself ships no NBME
+stylesheets and no NBME question content — every rule under css/ is
+written fresh from measurements, and the seed items in data/questions.js
+are original. USMLE is a registered trademark of the Federation of
 State Medical Boards (FSMB) and the National Board of Medical Examiners
 (NBME); this project is not affiliated with, endorsed by, or produced by
 either organization.

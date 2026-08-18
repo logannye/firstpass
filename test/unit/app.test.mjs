@@ -1,0 +1,394 @@
+import { test, beforeEach } from 'node:test';
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+
+// app.js is pure DOM/module wiring: no layout, no markup of its own. The
+// property that matters here is which downstream render function each
+// event handler calls, not what those renders produce — that's already
+// covered by rail/item/header's own unit tests. Following footer.test.mjs's
+// precedent (there's no jsdom in this project), stub only the minimal
+// document/element surface app.js actually touches, and spy on the S1.*
+// functions it calls by counting invocations rather than re-implementing
+// real rendering.
+
+function makeClassList(initial) {
+  const classes = new Set(initial || []);
+  return {
+    toggle(name, force) {
+      const on = force === undefined ? !classes.has(name) : !!force;
+      if (on) classes.add(name); else classes.delete(name);
+      return on;
+    },
+    contains(name) { return classes.has(name); },
+  };
+}
+
+// A stand-in for one option row's DOM node, exercising exactly the surface
+// the s1:strike handler touches: dataset.letter (read), classList.toggle
+// (write), and querySelector('.strikeout-btn') -> setAttribute.
+function makeRow(letter) {
+  const btn = { pressedAttr: null, setAttribute(name, val) { if (name === 'aria-pressed') this.pressedAttr = val; } };
+  return {
+    dataset: { letter },
+    classList: makeClassList(),
+    querySelector(sel) { return sel === '.strikeout-btn' ? btn : null; },
+    _btn: btn,
+  };
+}
+
+// A generic inert element stub: enough surface for anything app.js's start()
+// might call on it (event wiring, the tools-menu anchor/button, appendChild
+// for toolsAnchor's parent) without any of it doing real work. Individual
+// callers override/add fields (e.g. `hidden`) as needed.
+function noopEl(extra) {
+  return Object.assign({
+    addEventListener() {},
+    setAttribute() {},
+    appendChild() {},
+    querySelectorAll() { return []; },
+    classList: makeClassList(),
+    style: {},
+  }, extra || {});
+}
+
+// Wires a fake `document` with just the ids app.js's start() looks up, plus
+// document-level addEventListener capturing s1:* handlers by type so tests
+// can dispatch them directly (no real CustomEvent/DOM needed). Also covers
+// the settings-menu surface added in Task 10 (createElement for the tools
+// anchor, the Tools button, and #tools-menu1) — start() touches all of it
+// even though none of these tests exercise the menu itself (that's manual/
+// tools.test.mjs's job); it just must not throw.
+function stubDom(rows) {
+  const docListeners = {};
+  // The Notes button (js/app.js wires its click to S1.notes.toggle in
+  // start()) needs a capturing addEventListener, unlike the generic no-op
+  // buttons above, so a test can prove the click handler is really wired.
+  const noteEl = noopEl();
+  noteEl.addEventListener = function (type, fn) { if (type === 'click') noteEl._clickHandler = fn; };
+  // Same capturing shape for the Calculator button (Task 13), mirroring Note.
+  const calcEl = noopEl();
+  calcEl.addEventListener = function (type, fn) { if (type === 'click') calcEl._clickHandler = fn; };
+  // Same capturing shape for the LabValues button (Task 14), mirroring Note/Calculator.
+  const labsEl = noopEl();
+  labsEl.addEventListener = function (type, fn) { if (type === 'click') labsEl._clickHandler = fn; };
+  // Same capturing shape for EndBlock/Lock (Task 15), mirroring Note/Calculator/LabValues.
+  const endBlockEl = noopEl();
+  endBlockEl.addEventListener = function (type, fn) { if (type === 'click') endBlockEl._clickHandler = fn; };
+  const lockEl = noopEl();
+  lockEl.addEventListener = function (type, fn) { if (type === 'click') lockEl._clickHandler = fn; };
+  const els = {
+    leftnav: noopEl(),
+    itemBody: { querySelectorAll(sel) { return sel === '.its-item-tr' ? (rows || []) : []; } },
+    InfoPanelFrameID: noopEl(),
+    ControlPanelFrameID: {},
+    Previous: noopEl(),
+    Next: noopEl(),
+    Tools: noopEl(),
+    Note: noteEl,
+    Calculator: calcEl,
+    LabValues: labsEl,
+    EndBlock: endBlockEl,
+    Lock: lockEl,
+    'tools-menu1': noopEl({ hidden: true }),
+  };
+  global.document = {
+    createElement() { return noopEl(); },
+    getElementById: (id) => els[id],
+    addEventListener(type, fn) { docListeners[type] = fn; },
+  };
+  // start() wires window.addEventListener('blur', ...) through app.js's
+  // own `root` (== globalThis here, since global.window is undefined —
+  // see beforeEach). Captured the same way docListeners captures document
+  // events, so a test can fire blur directly without a real browser.
+  const windowListeners = {};
+  global.addEventListener = function (type, fn) { windowListeners[type] = fn; };
+  return { docListeners, els, windowListeners };
+}
+
+// A minimal but real state-shaped fake: enough for app.js's refresh()/
+// syncRail()/go() to read/write against, without pulling in js/state.js
+// (which would need its own localStorage stub and obscure which calls
+// app.js itself is responsible for).
+function makeFakeState() {
+  const questions = [
+    { id: 'q1', options: [{ label: 'A', text: 'a' }, { label: 'B', text: 'b' }] },
+    { id: 'q2', options: [{ label: 'A', text: 'a' }] },
+  ];
+  const st = { currentIndex: 0, answers: {}, marked: {}, strikeouts: {}, strikeoutVisible: true, strictProctoring: false };
+  return {
+    create() {}, load() {}, save() {},
+    get() { return st; },
+    current() { return questions[st.currentIndex]; },
+    count() { return questions.length; },
+    railItems() { return questions.map((q) => ({ id: q.id })); },
+    setAnswer(id, letter) { st.answers[id] = letter; },
+    toggleMark(id) { st.marked[id] = !st.marked[id]; },
+    toggleStrikeout(id, letter) {
+      const list = st.strikeouts[id] || (st.strikeouts[id] = []);
+      const i = list.indexOf(letter);
+      if (i === -1) list.push(letter); else list.splice(i, 1);
+    },
+    isStruck(id, letter) { return (st.strikeouts[id] || []).indexOf(letter) !== -1; },
+    goto(i) { st.currentIndex = Math.max(0, Math.min(questions.length - 1, i)); return st.currentIndex; },
+  };
+}
+
+let railRenderCalls, itemRenderCalls, headerSetCounterCalls, annotateEnableCalls;
+let notesMountCalls, notesToggleCalls, notesFlushCalls;
+let calculatorMountCalls, calculatorToggleCalls;
+let labsMountCalls, labsToggleCalls;
+let modalsMountCalls, modalsShowCalls, timerStartCallback;
+
+beforeEach(() => {
+  global.window = undefined;
+  delete require.cache[require.resolve('../../js/app.js')];
+  railRenderCalls = 0; itemRenderCalls = 0; headerSetCounterCalls = 0; annotateEnableCalls = [];
+  notesMountCalls = 0; notesToggleCalls = 0; notesFlushCalls = 0;
+  calculatorMountCalls = 0; calculatorToggleCalls = 0;
+  labsMountCalls = 0; labsToggleCalls = 0;
+  modalsMountCalls = 0; modalsShowCalls = []; timerStartCallback = null;
+  global.S1 = {
+    state: makeFakeState(),
+    rail: { render() { railRenderCalls++; } },
+    header: { render() {}, setCounter() { headerSetCounterCalls++; } },
+    item: { render() { itemRenderCalls++; } },
+    footer: { render() {}, setTimes() {} },
+    // start() now also starts the countdown (Task 9); the tests here
+    // exercise app.js's own render-dispatch wiring, not the timer itself
+    // (that's test/unit/timer.test.mjs's job), so start()/stop() are
+    // no-ops that just need to exist so app.js's start() doesn't throw.
+    timer: { start(cb) { timerStartCallback = cb; }, stop() {} },
+    // The settings menu (Task 10): tools.js's own classList()/apply() are
+    // unit-tested directly in test/unit/tools.test.mjs (fix round 2 added
+    // apply()'s DOM-touching surface there, previously untested); the menu
+    // wiring itself -- opening Tools, toggling a submenu -- is exercised by
+    // hand, not here. start() just needs these to exist so wiring the menu
+    // up doesn't throw.
+    tools: { render() {}, apply() {}, setZoom() {}, setTheme() {}, toggleStrikeout() {} },
+    // Stem highlighting (Task 11) is exercised by test/unit/annotate.test.mjs,
+    // not here; start() calls S1.annotate.enable(els.item) as its last step,
+    // so this just needs to exist so that call doesn't throw. Recorded so a
+    // test can confirm it was wired to the item container specifically.
+    annotate: { enable(container) { annotateEnableCalls.push(container); } },
+    // The Notes dialog (Task 12) is exercised by test/unit/notes.test.mjs,
+    // not here; start() just needs mount() to exist and toggle() to be the
+    // exact function wired to the Notes button's click. flush() is spied on
+    // separately (Fix round 1): go() must call it before every navigation
+    // so an open dialog can never silently drift onto the wrong item.
+    notes: { mount() { notesMountCalls++; }, toggle() { notesToggleCalls++; }, flush() { notesFlushCalls++; } },
+    // The Calculator dialog (Task 13) is exercised by test/unit/calculator.
+    // test.mjs, not here; start() just needs mount() to exist and toggle()
+    // to be the exact function wired to the Calculator button's click.
+    calculator: { mount() { calculatorMountCalls++; }, toggle() { calculatorToggleCalls++; } },
+    // The Lab Values panel (Task 14) is exercised by test/unit/labs.test.mjs,
+    // not here; start() just needs mount() to exist and toggle() to be the
+    // exact function wired to the LabValues button's click.
+    labs: { mount() { labsMountCalls++; }, toggle() { labsToggleCalls++; } },
+    // The modals module (Task 15) is exercised by test/unit/modals.test.mjs
+    // for its own COPY/endBlockKind logic, not here; start() just needs
+    // mount() to exist, EndBlock wired to show(endBlockKind()) — the
+    // specific complete/incomplete comparison is modals.test.mjs's job, so
+    // this fake returns a fixed sentinel the wiring test can check for
+    // verbatim — and Lock/the timer's expiry callback wired to show()
+    // with their own fixed kinds.
+    modals: {
+      mount() { modalsMountCalls++; },
+      show(kind) { modalsShowCalls.push(kind); },
+      endBlockKind() { return 'sentinel-kind'; },
+    },
+  };
+});
+
+test('answering re-renders the rail but never the item', () => {
+  const { docListeners } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  itemRenderCalls = 0; railRenderCalls = 0; headerSetCounterCalls = 0;
+
+  docListeners['s1:answer']({ detail: { id: 'q1', letter: 'B' } });
+
+  assert.equal(itemRenderCalls, 0, 'rebuilding the item would destroy stem highlights');
+  assert.equal(railRenderCalls, 1);
+  assert.equal(headerSetCounterCalls, 0, 'syncRail must not touch the header either');
+});
+
+test('marking re-renders the rail but never the item', () => {
+  const { docListeners } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  itemRenderCalls = 0; railRenderCalls = 0;
+
+  docListeners['s1:mark']({ detail: { id: 'q1' } });
+
+  assert.equal(itemRenderCalls, 0, 'rebuilding the item would destroy stem highlights');
+  assert.equal(railRenderCalls, 1);
+});
+
+test('striking out updates the row in place and never re-renders the item', () => {
+  const row = makeRow('B');
+  const { docListeners } = stubDom([row]);
+  const app = require('../../js/app.js');
+  app.start();
+  itemRenderCalls = 0; railRenderCalls = 0;
+
+  docListeners['s1:strike']({ detail: { id: 'q1', letter: 'B' } });
+
+  assert.equal(itemRenderCalls, 0, 'rebuilding the item would destroy stem highlights');
+  assert.equal(railRenderCalls, 1);
+  assert.equal(row.classList.contains('struck'), true, 'the row must flip to struck in place');
+  assert.equal(row._btn.pressedAttr, 'true', 'aria-pressed must flip in place');
+});
+
+test('start() wires stem highlighting to the item container exactly once', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(annotateEnableCalls.length, 1,
+    'S1.annotate.enable must be called exactly once, not per-refresh (that would double-bind the mouseup listener)');
+  assert.equal(annotateEnableCalls[0], els.itemBody,
+    'must be wired to the item container, not the rail or document');
+});
+
+test('start() mounts the notes dialog once and wires the Notes button to S1.notes.toggle', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(notesMountCalls, 1, 'S1.notes.mount must be called exactly once');
+  assert.equal(typeof els.Note._clickHandler, 'function', 'the Notes button must get a click handler');
+
+  els.Note._clickHandler();
+
+  assert.equal(notesToggleCalls, 1, 'the Notes button\'s click handler must be S1.notes.toggle');
+});
+
+test('start() mounts the calculator dialog once and wires the Calculator button to S1.calculator.toggle', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(calculatorMountCalls, 1, 'S1.calculator.mount must be called exactly once');
+  assert.equal(typeof els.Calculator._clickHandler, 'function', 'the Calculator button must get a click handler');
+
+  els.Calculator._clickHandler();
+
+  assert.equal(calculatorToggleCalls, 1, 'the Calculator button\'s click handler must be S1.calculator.toggle');
+});
+
+test('navigating DOES re-render the item', () => {
+  stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  itemRenderCalls = 0; railRenderCalls = 0; headerSetCounterCalls = 0;
+
+  app.go(1);
+
+  assert.equal(itemRenderCalls, 1,
+    'the spy must be able to observe a render, or the 0-render assertions above prove nothing');
+  assert.equal(railRenderCalls, 1);
+  assert.equal(headerSetCounterCalls, 1);
+});
+
+// Minor fix: README's "Load your own questions" section invites editing
+// data/questions.js by hand, and `window.STEP1_QUESTIONS = []` is a
+// plausible edit (or accidental leftover). Before this fix, refresh()
+// unconditionally read q.id off S1.state.current(), which is undefined
+// with no questions -- throwing out of refresh() and leaving a blank page
+// with no indication why.
+test('refresh() renders a plain message instead of throwing when there are no questions', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  itemRenderCalls = 0;
+
+  // Simulate an empty data/questions.js: current() returns undefined.
+  global.S1.state.current = () => undefined;
+  global.S1.state.count = () => 0;
+  global.S1.state.railItems = () => [];
+
+  assert.doesNotThrow(() => app.refresh());
+  assert.equal(itemRenderCalls, 0, 'S1.item.render must never be called with an undefined question');
+  assert.match(els.itemBody.innerHTML, /No questions loaded/);
+});
+
+// Fix round 1: Notes (position:fixed, no backdrop) could be left open while
+// the rail/Previous/Next navigated underneath it, so a pending edit could
+// silently land on the wrong item once notes.js's own click handlers
+// re-read state.current(). go() is the single choke point all of
+// Previous/Next/rail navigation funnel through, so flushing there closes
+// the gap for all three at once without duplicating the call three times.
+test('go() flushes the Notes dialog BEFORE changing the current item, so an open dialog can never drift onto the wrong item', () => {
+  stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  notesFlushCalls = 0;
+
+  app.go(1);
+
+  assert.equal(notesFlushCalls, 1, 'S1.notes.flush() must be called on every navigation');
+});
+
+test('start() mounts modals once and wires EndBlock to show(endBlockKind())', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(modalsMountCalls, 1, 'S1.modals.mount must be called exactly once');
+  assert.equal(typeof els.EndBlock._clickHandler, 'function', 'the EndBlock button must get a click handler');
+
+  els.EndBlock._clickHandler();
+
+  assert.deepEqual(modalsShowCalls, ['sentinel-kind'],
+    'EndBlock must show whatever S1.modals.endBlockKind() currently returns, not a hardcoded kind');
+});
+
+test('start() wires Lock to show("lock")', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(typeof els.Lock._clickHandler, 'function', 'the Lock button must get a click handler');
+
+  els.Lock._clickHandler();
+
+  assert.deepEqual(modalsShowCalls, ['lock']);
+});
+
+test("start() wires the timer's expiry callback to show(\"timeout\"), replacing Task 9's alert() placeholder", () => {
+  stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(typeof timerStartCallback, 'function', 'S1.timer.start must be called with an expiry callback');
+
+  timerStartCallback();
+
+  assert.deepEqual(modalsShowCalls, ['timeout']);
+});
+
+test('a window blur does nothing when strictProctoring is off (the default)', () => {
+  const { windowListeners } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(typeof windowListeners.blur, 'function', 'start() must wire a blur listener');
+  assert.equal(global.S1.state.get().strictProctoring, false, 'off by default — js/state.js\'s blank()');
+
+  windowListeners.blur();
+
+  assert.deepEqual(modalsShowCalls, [],
+    'an always-on blur trap would make the app hostile to develop against and to study with on a second monitor');
+});
+
+test('a window blur shows the unauthorized-break screen when strictProctoring is on', () => {
+  const { windowListeners } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  global.S1.state.get().strictProctoring = true;
+
+  windowListeners.blur();
+
+  assert.deepEqual(modalsShowCalls, ['unauthorizedbreak']);
+});

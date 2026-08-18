@@ -1,0 +1,166 @@
+/* #MainContainerID's own layout lives in css/shell.css — Task 5 put it there,
+   which is its proper home. Do NOT redeclare it here. */
+
+/* The 1px top and bottom borders are load-bearing, not decoration: they are
+   the 2px that pushes the footer from y=964 to the reference's y=966. The
+   real driver's column sums to 61 + 905 + 60 = 1026 in a 1024 viewport, i.e.
+   it overflows and clips its own footer by 2px. Reproducing that is what
+   makes the footer land in the right place.
+
+   This only works with an EXPLICIT, non-shrinkable content height, matching
+   reference/itd-dom.html's own `style="height: 903px"` inline on this exact
+   element. `flex: 1 1 auto` here would be inert anyway (#MainContainerID is
+   not a flex container for its children) and, more importantly, would let
+   this box get squeezed back down to fit rather than forcing the overflow.
+   box-sizing:content-box (overriding the global border-box reset) is what
+   makes the 1px+1px border land OUTSIDE the 903px, the same way the real
+   driver's un-reset box model does — under border-box the border would just
+   be absorbed inside 903px and the overflow, and the footer debt, would
+   never materialize. */
+#ElementDisplayFrameID {
+  box-sizing: content-box;
+  height: calc(100vh - var(--header-h) - var(--footer-h));
+  border-top: 1px solid #000; border-bottom: 1px solid #000;
+  background: var(--ground);
+}
+
+/* The inline scroll pane for item content — stands in for the reference's
+   iframe#ElementDisplayFrame (we render inline, not in an iframe; see
+   test/manifest.js EXCLUDED). That real element carries no border of its
+   own (measured border: 0px), so this pane must not add a second one on
+   top of #ElementDisplayFrameID's — doing so would double the 2px debt and
+   push the footer to y=968 instead of 966. It fills the frame's content
+   box exactly (height:100%, the frame is content-box so 100% means its
+   903px content area) and scrolls internally if an item runs long. */
+#itemPane {
+  display: block; height: 100%; min-width: 0; overflow: auto;
+  background: var(--ground); color: var(--ink);
+}
+#itemBody {
+  margin: 20px;
+  font: normal normal normal 12pt/1.4 var(--font-item);
+  zoom: var(--zoom);
+}
+
+.markBtnContainer {
+  cursor: pointer; height: 20px; padding: 6px; display: inline-block;
+  margin-right: 30px; border: 1px solid transparent;
+}
+.markBtnContainer:hover { outline: 1px solid; }
+.markBtnContainer:focus-within { border: 1px dotted; border-radius: 5px; }
+.markBtnContainer svg { width: 14px; height: 14px; fill: red; stroke: black;
+  vertical-align: middle; margin: 0 4px; transform: rotate(-21deg); }
+.markBtnContainer span { vertical-align: middle; }
+
+/* max-width:50% stands in for the reference's .ITSStemLeft (reference/
+   itd-inline.css: max-width 584.50px in a 1169px frame = 50%; our markup has
+   no .ITSStemLeft — no media two-column split yet — so this cap lands on
+   .ITSStem, the element that actually wraps the stem).
+
+   Deliberately display:block, not the reference's inline-block. .ITSStemLeft
+   is inline-block in the driver because it shares a line with a sibling
+   media/exhibit column; our .markBtnContainer (Mark Question) precedes
+   .ITSStem in the DOM and is ALSO inline-block — empirically, making
+   .ITSStem inline-block too pulls it onto the same line as Mark Question
+   (confirmed: markBtnContainer x=126 w=160, ITSStem lands at x=316 y=82,
+   same row) instead of starting its own line below it. display:block avoids
+   that regression while landing at the identical 567px width either way.
+
+   Deliberately NOT also giving .ITSStemText its own max-width:56% (as the
+   brief's plan and the coordinator's fix-round literally specify). The
+   reference expresses both caps in `vw`, which always resolves against the
+   iframe viewport regardless of DOM nesting depth, so .ITSStemLeft (50vw)
+   and .ITSStemText (56vw) are two INDEPENDENT constraints on the same base.
+   We render inline, so `vw` was already wrong (resolves against the 1280px
+   window) — % is the fix, but % resolves against the nearest CONTAINING
+   BLOCK, and .ITSStemText is nested INSIDE .ITSStem. Nesting two percentage
+   max-widths COMPOUNDS them (56% of the already-capped 567px = 318px, 28%
+   of the pane) rather than each independently capping at 50%/56% of the
+   frame — measured directly via Playwright before committing to this. 318px
+   reads as visibly too narrow (not "roughly half the pane") and is further
+   from the reference's measured 526px than either single cap alone. With no
+   competing max-width, .ITSStemText (display:block, width:auto) simply
+   fills its parent's already-correct 567px content box. */
+.ITSStem { display: block; max-width: 50%; margin-bottom: 10px; vertical-align: top; }
+.ITSStemText { display: block; }
+.ITSStemText p { padding: 0; margin: 0 0 1em; }
+
+.optionOutline {
+  padding: 10px 0; margin-top: 20px; margin-bottom: 15px;
+  display: inline-block; max-width: 56%;
+  border: 1px solid var(--chrome); border-bottom-width: 6px;
+}
+html.white-on-black .optionOutline { border-color: #fff; }
+
+.ITSMCOptionTable { display: block; }
+.its-item-tr { display: flex; align-items: flex-start; padding: 4px 10px; }
+.ITSMCOptionMarkerCell { padding-top: 0; }
+.ITSMCOptionMarker { cursor: pointer; margin-top: 5px; }
+.label-box { display: flex; flex: 1 1 auto; cursor: pointer; }
+.ITSMCOptionACCLabel { display: flex; flex: 1 1 auto; cursor: pointer; }
+.ITSMCOptionLabelText { text-align: right; width: 12px; vertical-align: top; }
+.ITSMCOptionLabelSeparator { padding-right: 6px; }
+.ITSMCOptionText { vertical-align: top; }
+
+.ITSMCOptionStrikeout { border: 0; background: transparent; width: 3rem; text-align: center; }
+.strikeout-btn {
+  cursor: pointer; background-color: transparent; border: 0; padding: 0;
+  width: 2rem; border-radius: 6px; margin-left: .5rem; height: 19px; margin-top: 9px;
+  font-family: var(--font-item); font-size: 13px; color: inherit;
+}
+.strikeout-btn .glyph { text-decoration: line-through; opacity: .40; }
+.its-item-tr.struck .ITSMCOptionText,
+.its-item-tr.struck .ITSMCOptionLabelText,
+.its-item-tr.struck .ITSMCOptionLabelSeparator { text-decoration: line-through; opacity: .55; }
+.its-item-tr.struck .strikeout-btn .glyph { text-decoration: none; opacity: 1; }
+
+/* js/item.js emits this class on the strikeout button's accessible label
+   (e.g. "Strike out option A") — sighted users should see only the compact
+   "ab" glyph, matching the reference driver's narrow strikeout column;
+   screen readers still need the full text. Standard sr-only clip pattern:
+   display:none would pull it from the accessibility tree entirely, which
+   defeats the point of having it. Without this rule the label rendered as
+   plain visible text, wrapping across several lines and roughly tripling
+   the strikeout column's width relative to reference/step1-new-03.png. */
+.its-item-visually-hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+#ProceedBtn {
+  margin-top: 20px; padding: 4px 10px; cursor: pointer;
+  border: 1px solid var(--chrome); border-radius: 3px;
+  background: linear-gradient(var(--chrome-accent), var(--chrome));
+  color: #fff; font-family: var(--font-item); font-size: 12pt;
+}
+html.white-on-black #ProceedBtn {
+  background: #000; border-color: var(--dark-accent); color: var(--dark-accent);
+}
+
+/* reference/itd-item-frame.txt:1182-1191 — highlight stays yellow in BOTH
+   themes (not --dark-accent); cursor:pointer in both; dark theme forces
+   color:black, default theme sets no color at all. */
+html.default .itdhilite { background-color: #FFFF00; cursor: pointer; }
+html.white-on-black .itdhilite { background-color: #FFFF00; color: black !important; cursor: pointer; }
+
+/* reference/itd-item-frame.txt:1195-1202 (the reference's own comment there
+   reads "prevents mcoption text hiliting") — kept for SOURCE FIDELITY, not
+   effect. This rule is inert in the driver itself: its selectors (two
+   classes, specificity 0,0,2,0) are less specific than
+   `html.default .itdhilite` / `html.white-on-black .itdhilite` above
+   (0,0,2,1 — the extra `html` element selector), so it never wins the
+   cascade, in the driver or here. Confirmed directly against the live
+   exam by injecting an .itdhilite span into .ITSMCOptionText and reading
+   its computed background-color: rgb(255, 255, 0), identical to a stem
+   highlight — the driver highlights option text yellow too. The author's
+   intent (per the comment) was never realized; nobody noticed because an
+   unremarkable no-op draws no attention. Do NOT add !important to make
+   this "work" — that would make us LESS faithful than the driver, not
+   more. If you're reading this because you're about to "fix" it: don't,
+   it's already exactly as broken as the original. */
+.ITSMCOptionLabelText .itdhilite,
+.ITSMCOptionLabelTextOn .itdhilite,
+.ITSMCOptionLabelSeparator .itdhilite,
+.ITSMCOptionLabelSeparatorOn .itdhilite,
+.ITSMCOptionText .itdhilite,
+.ITSMCOptionTextOn .itdhilite { background-color: white; }

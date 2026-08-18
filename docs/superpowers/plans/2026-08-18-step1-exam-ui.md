@@ -16,7 +16,7 @@
 - **No ES modules in `js/`.** Classic scripts only, namespaced under `window.S1`. Every module ends with the dual-export footer shown in Task 2.
 - **IDs and class names mirror the real driver exactly** (`#leftnav`, `#InfoPanelFrameID`, `#TestInfoDiv`, `#ControlPanelFrameID`, `.cpButton`, `.cpButtonIcon`, `.cpButtonText`, `.navseq`, `.navans`, `.navmark`, `.navnotes`, `.optionOutline`, `.ITSMCOptionText`, …). This is what lets the geometry gate compare our DOM against `reference/itd-measure.json` selector-for-selector.
 - **Theme root classes on `<html>`:** exactly one of `default` | `white-on-black`, plus exactly one of `zoom100` | `zoom125` | `zoom150` | `zoom200`.
-- **Palette — use these literals, no others:** `#004976` chrome, `#5490cc` accent, `#d7dced` panel, `#e8e7e7` row-alt, `#94EAFF` dark accent, `#d6d6d6` dark muted, `#325B77` dark hover, `#0A8CBD` dialog head, `red` alert.
+- **Palette — use these literals, no others:** `#004976` chrome, `#5490cc` accent, `#d7dced` panel, `lightgray` row-alt (dark: `#444`), `#94EAFF` dark accent, `#d6d6d6` dark muted, `#325B77` dark hover, `#0A8CBD` dialog head, `red` alert. Every one of these is a literal read out of the driver's own stylesheet — if a colour you need is not on this list, find it in `reference/itd-inline.css` rather than inventing one.
 - **Typography:** shell `"Open Sans", Verdana, sans-serif` 16px; button text `Arial` 13.333px; `#block` 17.333px; `#Day` 16px; item `12pt/1.4 "Arial Unicode MS", Arial, Helvetica, sans-serif` with `margin: 20px`.
 - **Fixed geometry:** left rail 104px, rail row 20px, `.navseq` 27px, header 61px, footer 60px, `.cpButton` 57px, `.cpButtonIcon` 20×20 with 4px padding and 5px radius, `.tools-menu__items` 190px wide with 25px items.
 - **Viewport of record: 1280×1024.** All reference captures and both visual gates use it.
@@ -423,7 +423,9 @@ Expected: FAIL — `Cannot find module '../../js/rail.js'`.
   --cpbutton-h:  57px;
 
   --font-shell:  "Open Sans", Verdana, sans-serif;
-  --font-button: Arial, Helvetica, sans-serif;
+  /* Bare Arial, no fallback list: the driver's computed value for button text
+     is exactly "Arial", and the geometry gate compares font-family exactly. */
+  --font-button: Arial;
   --font-item:   "Arial Unicode MS", Arial, Helvetica, "Lucida Sans Unicode", sans-serif;
 
   --ground:      #fff;
@@ -464,9 +466,12 @@ html, body {
   display: flex; height: 100vh; border-left: 1px solid #000;
 }
 
-/* ---- left rail ---- */
+/* ---- left rail ----
+   The nav is 105px so that its 1px right border sits outside the 104px list:
+   in the reference, #leftnav measures 104 and #mainContainer starts at x=106
+   (1px of #mainUI border + 104 list + 1px nav border). */
 nav#railNav {
-  width: var(--rail-w); flex: 0 0 var(--rail-w);
+  width: 105px; flex: 0 0 105px;
   background: var(--rail-bg); color: var(--rail-ink);
   border-right: 1px solid #000;
   display: flex; flex-direction: column;
@@ -661,9 +666,14 @@ html.white-on-black header#InfoPanelFrameID { background-color: #000; }
 #Previous, #Next { padding: 9px 4px 13px; margin: 1px 0; height: 56px; }
 .cpButton:disabled, .cpButton[disabled] { opacity: .5; cursor: default; }
 
-.cpButtonIcon {
-  width: 20px; height: 20px; margin: 5px auto; padding: 4px;
-  border-radius: 5px; position: relative;
+/* Base rule — this is what the nav arrows get, and what the geometry gate
+   sees as the first `.cpButtonIcon` match. The driver's base padding is 0 3px. */
+.cpButtonIcon { padding: 0 3px; position: relative; }
+
+/* Tool buttons get the boxed 20x20 treatment instead. */
+#TopControlPanelFrameID .cpButtonIcon,
+#Lock .cpButtonIcon, #EndBlock .cpButtonIcon {
+  width: 20px; height: 20px; margin: 5px auto; padding: 4px; border-radius: 5px;
 }
 #TopControlPanelFrameID .cpButtonIcon {
   border: 1px solid #fff; background-color: #fff;
@@ -674,10 +684,10 @@ html.white-on-black #TopControlPanelFrameID .cpButtonIcon {
 .cpButtonIcon svg { width: 100%; height: 100%; display: block; fill: var(--chrome); }
 html.white-on-black .cpButtonIcon svg { fill: var(--dark-accent); }
 
-#Previous .cpButtonIcon, #Next .cpButtonIcon {
-  border: none; background: none; width: 30px; height: 30px; padding: 0;
+/* Nav arrows: 30px svg, giving the base icon div the reference height of 30. */
+#Previous .cpButtonIcon svg, #Next .cpButtonIcon svg {
+  width: 30px; height: 30px; margin: 0 auto; fill: #fff;
 }
-#Previous .cpButtonIcon svg, #Next .cpButtonIcon svg { fill: #fff; }
 html.white-on-black #Next .cpButtonIcon svg { fill: var(--dark-accent); }
 
 .cpButtonText {
@@ -808,7 +818,9 @@ html.white-on-black footer#ControlPanelFrameID { background-color: #000; }
 #TimerDiv { display: flex; align-items: center; }
 #Clock {
   border: 1px solid #fff; box-shadow: rgb(0, 0, 0) 0px 1px 1px 0px;
-  padding: 5px 5px 5px 10px; margin: 4px 8px; width: 322px;
+  /* 317px total matches the reference: content 300 + padding 15 + border 2,
+     expressed as a border-box width because shell.css sets box-sizing globally. */
+  padding: 5px 5px 5px 10px; margin: 4px 8px; width: 317px;
   background: none; color: #fff; cursor: pointer; text-align: left;
   font-family: var(--font-shell);
 }
@@ -1211,8 +1223,23 @@ Expected: FAIL — `Cannot find module '../../js/item.js'`.
 - [ ] **Step 3: Create `css/item.css`**
 
 ```css
+/* #MainContainerID's own layout lives in css/shell.css — Task 5 put it there,
+   which is its proper home. Do NOT redeclare it here. */
+
+/* The 1px top and bottom borders are load-bearing, not decoration: they are the
+   2px that pushes the footer from y=964 to the reference's y=966. The real
+   driver's column sums to 61 + 905 + 60 = 1026 in a 1024 viewport, i.e. it
+   overflows and clips its own footer by 2px. Reproducing that is what makes the
+   footer land in the right place. */
+#ElementDisplayFrameID {
+  flex: 1 1 auto; min-height: 0;
+  border-top: 1px solid #000; border-bottom: 1px solid #000;
+  background: var(--ground);
+}
+
 #itemPane {
-  flex: 1 1 auto; overflow: auto; background: var(--ground); color: var(--ink);
+  flex: 1 1 auto; min-width: 0; overflow: auto;
+  background: var(--ground); color: var(--ink);
   border-top: 1px solid #000; border-bottom: 1px solid #000;
 }
 #itemBody {
@@ -1445,13 +1472,38 @@ Add `<link rel="stylesheet" href="css/item.css">` to `<head>`, and add
 `<script src="data/questions.js"></script>`, `<script src="js/state.js"></script>`,
 `<script src="js/item.js"></script>` before the bootstrap block.
 
-- [ ] **Step 7: Run the tests**
+- [ ] **Step 7: Discharge the footer-alignment debt carried from Task 5**
+
+Task 5 left the footer 2px high because the bordered content frame did not exist
+yet. It does now. Verify and then gate it:
+
+```bash
+# after rendering at 1280x1024, these must hold:
+#   footer#ControlPanelFrameID  y === 966
+#   #Clock                      y === 970
+#   #MainContainerID            h === 905
+```
+
+Once they do, add `'y'` to those two manifest entries so the alignment cannot
+regress:
+
+```js
+  { selector: 'footer#ControlPanelFrameID', props: ['h', 'y', 'background-color'], tol: 0 },
+  { selector: '#Clock',                     props: ['h', 'y', 'border', 'box-shadow'], tol: 1 },
+```
+
+Prove the new assertions can fail: temporarily drop `border-bottom` from
+`#ElementDisplayFrameID`, confirm the footer assertion reports `y: expected
+966±0, got 965`, then restore. If the values do not land, do NOT hardcode a
+compensating offset in the footer — find why the frame is not 905 tall.
+
+- [ ] **Step 8: Run the tests**
 
 ```bash
 node --test test/unit/item.test.mjs && npm run test:geometry
 ```
 
-Expected: 5 item tests PASS; geometry still fully green.
+Expected: 5 item tests PASS; geometry green at 22/22 with the two new `y` props.
 
 - [ ] **Step 8: Commit**
 
@@ -1493,6 +1545,16 @@ git commit -m "feat: render item stem, options, mark and strikeout controls"
     S1.state.save();
   }
 
+  // Re-render the rail and persist, WITHOUT rebuilding the item DOM.
+  // A full refresh() here would discard any highlighting the user has applied
+  // to the stem, and it is unnecessary: the browser has already updated the
+  // radio or checkbox that fired the event.
+  function syncRail() {
+    var st = S1.state.get();
+    S1.rail.render(els.rail, S1.state.railItems(), st.currentIndex);
+    S1.state.save();
+  }
+
   function go(index) { S1.state.goto(index); refresh(); }
 
   function start() {
@@ -1518,13 +1580,22 @@ git commit -m "feat: render item stem, options, mark and strikeout controls"
     });
 
     document.addEventListener("s1:answer", function (e) {
-      S1.state.setAnswer(e.detail.id, e.detail.letter); refresh();
+      S1.state.setAnswer(e.detail.id, e.detail.letter); syncRail();
     });
     document.addEventListener("s1:mark", function (e) {
-      S1.state.toggleMark(e.detail.id); refresh();
+      S1.state.toggleMark(e.detail.id); syncRail();
     });
     document.addEventListener("s1:strike", function (e) {
-      S1.state.toggleStrikeout(e.detail.id, e.detail.letter); refresh();
+      S1.state.toggleStrikeout(e.detail.id, e.detail.letter);
+      var row = els.item.querySelector(
+        '.its-item-tr[data-letter="' + e.detail.letter + '"]');
+      if (row) {
+        var on = S1.state.isStruck(e.detail.id, e.detail.letter);
+        row.classList.toggle("struck", on);
+        var btn = row.querySelector(".strikeout-btn");
+        if (btn) btn.setAttribute("aria-pressed", on ? "true" : "false");
+      }
+      syncRail();
     });
     document.addEventListener("s1:next", function () {
       go(S1.state.get().currentIndex + 1);
@@ -1533,7 +1604,7 @@ git commit -m "feat: render item stem, options, mark and strikeout controls"
     refresh();
   }
 
-  var api = { start: start, refresh: refresh, go: go };
+  var api = { start: start, refresh: refresh, syncRail: syncRail, go: go };
   root.S1 = root.S1 || {};
   root.S1.app = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
@@ -1685,8 +1756,8 @@ Expected: FAIL — `Cannot find module '../../js/timer.js'`.
 ```
 
 and add `<script src="js/timer.js"></script>` to `index.html` before `app.js`.
-(`S1.modals` arrives in Task 14; until then temporarily use
-`function () { alert("Time expired"); }` and swap it in Task 14.)
+(`S1.modals` arrives in **Task 15**; until then temporarily use
+`function () { alert("Time expired"); }` and swap it in Task 15 Step 5.)
 
 - [ ] **Step 5: Run the tests**
 
@@ -1759,8 +1830,8 @@ Expected: FAIL — module not found.
 /* ---- settings menu ---- */
 .tools-menu__overlay {
   position: absolute; z-index: 999; list-style: none; margin: 0; padding: 0;
-  background: #fff; color: #000; border: 1px solid #767676;
-  box-shadow: 0 2px 6px rgba(0,0,0,.4); box-sizing: border-box; width: 190px;
+  background-color: #fff; color: #000; border: 1px solid black;
+  box-sizing: border-box; width: 190px;
 }
 html.white-on-black .tools-menu__overlay { background: #000; color: #fff; border-color: var(--dark-accent); }
 .tools-menu__overlay[hidden] { display: none; }
@@ -1778,22 +1849,29 @@ html.white-on-black .tools-menu__item:hover { background: var(--dark-accent); co
 .tools-menu__item .submenu-caret svg { width: 10px; height: 10px; fill: currentColor; }
 .tools-menu__item > .tools-menu__overlay { left: 100%; top: -1px; }
 
-/* ---- dialogs ---- */
+/* ---- dialogs ----
+   Measured from the driver's live calculator and notes panels
+   (reference/itd-panels.txt, PARENT COMPUTED STYLES): both render as a
+   #d6dcec panel inside a 3px #004976 border with a 5px radius, and their
+   close button is a 25x25 chrome-filled square, not a 20x20 one. */
 .dialog {
-  position: fixed; z-index: 1000; background: #fff; color: #000;
-  border: 1px solid #444; box-shadow: 0 4px 14px rgba(0,0,0,.5); min-width: 240px;
+  position: fixed; z-index: 1000;
+  background-color: #d6dcec; color: #000;
+  border: 3px solid var(--chrome); border-radius: 5px; min-width: 240px;
 }
+html.white-on-black .dialog { background-color: #000; color: #fff; border-color: #fff; }
 .dialog[hidden] { display: none; }
-.dialog .handle {
-  height: 28px; background: var(--dialog-head); cursor: move;
-  display: flex; align-items: center; justify-content: flex-end; padding: 0 4px;
-}
-.dialog .handle h2 { font-size: 13px; color: #fff; margin: 0 auto 0 8px; }
+.dialog .handle { cursor: move; position: relative; }
+.dialog .handle h2 { font-size: 13px; margin: 0 8px; padding-top: 4px; }
 .dialog .closeButton {
-  border: 1px solid var(--chrome); background: var(--chrome); color: #fff;
-  width: 20px; height: 20px; cursor: pointer; line-height: 1; padding: 0;
+  position: absolute; right: 15px; top: 6px;
+  width: 25px; height: 25px; padding: 1px; border-radius: 5px; cursor: pointer;
+  border: 1px solid var(--chrome); background-color: var(--chrome); color: #fff;
+  font-family: var(--font-button); font-size: 13.3333px; text-align: center;
 }
-.dialog .closeButton svg { width: 12px; height: 12px; fill: #fff; }
+.dialog .closeButton svg { width: 21px; height: 21px; fill: #fff; }
+.dialog .closeButton:focus { outline: 2px dotted #fff; outline-offset: 2px; }
+.dialog .closeButton:hover svg { fill: var(--chrome); stroke: #fff; }
 .modal-dialog { padding: 10px; }
 
 /* ---- modal scrim ---- */
@@ -2237,13 +2315,15 @@ Expected: FAIL — module not found.
 (function (root) {
   "use strict";
 
+  // Layout and per-key classes verified against the driver's calculator iframe:
+  // 6 rows, 23 buttons, and the zero key's container carries flex-grow 1.5.
   var KEYS = [
-    ["M+", "MR", "MC", "C"],
-    ["±", "√", "1/x", "/"],
-    ["7", "8", "9", "x"],
-    ["4", "5", "6", "-"],
-    ["1", "2", "3", "+"],
-    ["0", ".", "="]
+    [["M+","command"], ["MR","command"], ["MC","command"], ["C","clear-all"]],
+    [["±","operator"], ["√","operator"],  ["1/x","operator"], ["/","operator"]],
+    [["7","number"],   ["8","number"],    ["9","number"],     ["x","operator"]],
+    [["4","number"],   ["5","number"],    ["6","number"],     ["-","operator"]],
+    [["1","number"],   ["2","number"],    ["3","number"],     ["+","operator"]],
+    [["0","number"],   [".","decimal"],   ["=","equals"]]
   ];
 
   function fmt(n) {
@@ -2330,8 +2410,10 @@ Expected: FAIL — module not found.
         '<div id="calcKeys">' +
           KEYS.map(function (row) {
             return '<div class="calcRow">' + row.map(function (k) {
-              return '<button class="calcKey' + (k === "0" ? " wide" : "") +
-                     '" type="button" data-key="' + k + '">' + k + '</button>';
+              var label = k[0], cls = k[1];
+              var wrap = (label === "0") ? ' class="calc0-container"' : '';
+              return '<div' + wrap + '><button class="calcKey ' + cls +
+                     '" type="button" data-key="' + label + '">' + label + '</button></div>';
             }).join("") + '</div>';
           }).join("") +
         '</div>' +
@@ -2379,20 +2461,41 @@ Expected: FAIL — module not found.
 - [ ] **Step 4: Append calculator CSS to `css/panels.css`**
 
 ```css
+/* Every value below is lifted from the driver's own calculator iframe —
+   reference/itd-panels.txt, FRAME calcFrame. Do not substitute approximations. */
 #calculator { width: 268px; right: 24px; bottom: 70px; }
+.calculator { background: #d6dcec; }
+
 #calcDisplay {
-  display: block; text-align: right; font-family: var(--font-item); font-size: 22px;
-  border: 1px solid #767676; padding: 6px 8px; margin-bottom: 8px; background: #fff; color: #000;
-  min-height: 34px; box-sizing: border-box;
+  display: block; text-align: right;
+  font-family: "Segoe UI Light", "Open Sans", Verdana, sans-serif; font-size: 1.5rem;
+  background: #fff; border: 1px solid #000; color: #000;
+  height: 1.7rem; padding: 2px 0.625rem; margin: .25rem; overflow: hidden;
 }
-.calcRow { display: flex; gap: 4px; margin-bottom: 4px; }
+.calcRow { display: flex; flex-direction: row; justify-content: space-between;
+           align-items: stretch; width: 100%; padding: 2px 0; }
+.calcRow > div { flex: 1 1; text-align: center; align-self: stretch; }
+.calcRow > div.calc0-container { flex-grow: 1.5; }
+
 .calcKey {
-  flex: 1 1 0; height: 26px; cursor: pointer; font-family: var(--font-button);
-  font-size: 13px; font-weight: 700; border: 1px solid #767676;
-  background: linear-gradient(#fdfdfd, #e2e2e2); color: #000; border-radius: 2px;
+  width: calc(100% - .5rem); cursor: pointer;
+  border-radius: 3px; border: 1px solid var(--chrome); color: #000;
+  font-family: var(--font-shell); font-weight: bold; padding: 5px 8px; text-align: center;
+  background: linear-gradient(#BBB 44%, #EEE);
 }
-.calcKey:active { background: #cfcfcf; }
-.calcKey.wide { flex: 2 2 0; }
+.calcKey.operator  { background: linear-gradient(#A7B7F5, #7999F8); }
+.calcKey.command   { background: linear-gradient(#C286D6, #D4C9E8); }
+.calcKey.equals,
+.calcKey.clear-all { background: linear-gradient(#D8C26D, #F7DB7F); }
+.calcKey:hover     { background: linear-gradient(#C286D6, #D4C9E8); }
+
+html.white-on-black .calculator            { background: #000; }
+html.white-on-black #calcDisplay           { background: #000; color: #fff; border: 1px solid #fff; }
+html.white-on-black .calcKey,
+html.white-on-black .calcKey.operator,
+html.white-on-black .calcKey.command       { background: #000; color: #fff; border: 1px solid #fff; }
+html.white-on-black .calcKey:hover         { background: #fff; color: #000; }
+html.white-on-black .calcKey:focus         { outline: 2px solid cornflowerblue; }
 ```
 
 - [ ] **Step 5: Wire in `js/app.js`** — inside `start()`:
@@ -2448,27 +2551,26 @@ const ROWS = [
   { section: 'Electrolytes, serum' },
 ];
 
-test('filter matches on name, case-insensitively', () => {
-  assert.equal(labs.filter(ROWS, 'sodium').length, 1);
-  assert.equal(labs.filter(ROWS, 'SODIUM').length, 1);
+test('matches returns row indices, case-insensitively', () => {
+  assert.deepEqual(labs.matches(ROWS, 'sodium'), [1]);
+  assert.deepEqual(labs.matches(ROWS, 'SODIUM'), [1]);
 });
 
-test('an empty query returns everything, section headers included', () => {
-  assert.equal(labs.filter(ROWS, '').length, 3);
+test('an empty query marks nothing', () => {
+  assert.deepEqual(labs.matches(ROWS, ''), []);
 });
 
-test('filter drops section headers that match nothing under them', () => {
-  const out = labs.filter(ROWS, 'alanine');
-  assert.ok(out.every(r => !r.section), 'orphan section headers must not survive');
+test('matches never removes rows — it only reports which to mark', () => {
+  // The driver keeps every row visible and underlines hits. Guard against a
+  // future change that reintroduces filtering.
+  const hits = labs.matches(ROWS, 'alanine');
+  assert.equal(hits.length, 1);
+  assert.ok(hits.every(i => i >= 0 && i < ROWS.length), 'indices must address the original rows');
 });
 
-test('filter also matches the value text', () => {
-  assert.equal(labs.filter(ROWS, 'mEq').length, 1);
-});
-
-test('rowValue picks conventional or SI units', () => {
-  assert.equal(labs.rowValue(ROWS[1], false), '136–146 mEq/L');
-  assert.equal(labs.rowValue(ROWS[1], true), '136–146 mmol/L');
+test('matches also hits the value text and section headers', () => {
+  assert.deepEqual(labs.matches(ROWS, 'mEq'), [1]);
+  assert.deepEqual(labs.matches(ROWS, 'electrolytes'), [2]);
 });
 ```
 
@@ -2560,22 +2662,20 @@ window.STEP1_LABS = {
   "use strict";
   var el = null, activeTab = "Serum", si = false, query = "";
 
-  function rowValue(row, useSI) {
-    return useSI ? (row.si || row.conv) : row.conv;
-  }
-
-  function filter(rows, q) {
+  // The driver does NOT filter on search — verified live: typing "sodium" left the
+  // visible row count unchanged at 72. Matches are marked with class `searched`
+  // (a 4px yellow underline) and every row stays put. `matches` returns the set of
+  // row indices to mark, never a filtered list.
+  function matches(rows, q) {
     q = (q || "").trim().toLowerCase();
-    if (!q) return rows.slice();
-    // Keep a section header only if a matching row follows it before the next header.
-    var kept = [], i;
-    for (i = 0; i < rows.length; i++) {
+    if (!q) return [];
+    var hits = [];
+    for (var i = 0; i < rows.length; i++) {
       var r = rows[i];
-      if (r.section) continue;
-      var hay = (r.name + " " + (r.conv || "") + " " + (r.si || "")).toLowerCase();
-      if (hay.indexOf(q) !== -1) kept.push(r);
+      var hay = (r.section || (r.name + " " + (r.conv || "") + " " + (r.si || ""))).toLowerCase();
+      if (hay.indexOf(q) !== -1) hits.push(i);
     }
-    return kept;
+    return hits;
   }
 
   function tabsMarkup(data) {
@@ -2585,21 +2685,37 @@ window.STEP1_LABS = {
     }).join("");
   }
 
-  function tableMarkup(rows) {
-    return '<table id="labTable"><thead><tr><th>' + activeTab +
-           '</th><th>Reference Range</th></tr></thead><tbody>' +
-      rows.map(function (r) {
-        if (r.section) return '<tr class="labSection"><td colspan="2">' + r.section + '</td></tr>';
-        return '<tr' + (r.indent ? ' class="indent"' : '') + '><td>' + r.name + '</td>' +
-               '<td>' + String(rowValue(r, si)).replace(/ \/\/ /g, "<br>") + '</td></tr>';
+  // Three columns. The third holds SI units and is display:none until the
+  // #intervals checkbox adds `isVisible` — SI appears ALONGSIDE conventional
+  // units, it does not replace them. Verified live: 117 third-column cells,
+  // all hidden with the checkbox clear.
+  function tableMarkup(rows, hits) {
+    var vis = si ? " isVisible" : "";
+    return '<table id="labTable"><thead><tr>' +
+             '<th class="table-cell-header">' + activeTab + '</th>' +
+             '<th class="table-cell-header2">Reference Range</th>' +
+             '<th class="table-cell-header3' + vis + '">SI Reference Intervals</th>' +
+           '</tr></thead><tbody>' +
+      rows.map(function (r, i) {
+        var mark = hits.indexOf(i) !== -1 ? " searched" : "";
+        if (r.section) {
+          return '<tr class="labSection"><td colspan="3" class="table-cell-header' + mark + '">' +
+                 r.section + '</td></tr>';
+        }
+        var ind = r.indent ? "-indent1" : "";
+        return '<tr>' +
+          '<td class="table-cell-1' + ind + mark + '">' + r.name + '</td>' +
+          '<td class="table-cell-2' + ind + '">' + String(r.conv || "").replace(/ \/\/ /g, "<br>") + '</td>' +
+          '<td class="table-cell-3' + vis + '">' + String(r.si || "").replace(/ \/\/ /g, "<br>") + '</td>' +
+        '</tr>';
       }).join("") + '</tbody></table>';
   }
 
   function paint() {
     var data = root.STEP1_LABS || {};
-    var rows = filter(data[activeTab] || [], query);
+    var rows = data[activeTab] || [];
     el.querySelector("#labTabs").innerHTML = tabsMarkup(data);
-    el.querySelector("#labBody").innerHTML = tableMarkup(rows);
+    el.querySelector("#labBody").innerHTML = tableMarkup(rows, matches(rows, query));
   }
 
   function mount() {
@@ -2645,7 +2761,7 @@ window.STEP1_LABS = {
   function toggle() { el.hidden ? open() : close(); }
 
   var api = { mount: mount, open: open, close: close, toggle: toggle,
-              filter: filter, rowValue: rowValue };
+              matches: matches };
   root.S1 = root.S1 || {};
   root.S1.labs = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
@@ -2655,8 +2771,7 @@ window.STEP1_LABS = {
 - [ ] **Step 5: Append labs CSS to `css/panels.css`**
 
 ```css
-#MainContainerID { display: flex; flex: 1 1 auto; min-height: 0; }
-#itemPane { flex: 1 1 auto; min-width: 0; }
+/* #MainContainerID and #itemPane base layout live in css/item.css (Task 7). */
 #MainContainerID.labsOpen #itemPane { flex: 0 0 62%; }
 
 #labsPane {
@@ -2664,32 +2779,62 @@ window.STEP1_LABS = {
   border-left: 1px solid #000; background: var(--ground); color: var(--ink); overflow: hidden;
 }
 #labsPane[hidden] { display: none; }
+/* Values below come from the driver's lab-values iframe —
+   reference/itd-panels.txt, FRAME ExhibitFrame. */
 .labsHead { padding: 8px; position: relative; }
 #labsClose { position: absolute; top: 6px; right: 8px; }
-#labSearch { width: 160px; padding: 3px 6px; font-size: 13px; }
-#labSI { display: block; margin: 8px 0; font-size: 13px; }
-#labTabs { display: flex; gap: 2px; }
-.labTab {
-  padding: 3px 8px; font-size: 13px; cursor: pointer;
-  border: 1px solid #999; border-bottom: none; background: #ececec; color: #000;
-  border-radius: 3px 3px 0 0;
+
+.search-wrapper { width: 200px; margin: 0; display: inline-block; position: relative; padding: 10px; }
+#labSearch {
+  width: 80%; border: 1px solid #ccc; outline: 0; border-radius: 15px;
+  position: relative; padding: 10px;
 }
-.labTab.active { background: #fff; font-weight: 700; }
-html.white-on-black .labTab { background: #222; color: #fff; border-color: var(--dark-accent); }
-html.white-on-black .labTab.active { background: #000; color: var(--dark-accent); }
+#labSearch:focus { box-shadow: 0 0 15px 5px #b0e0ee; border: 2px solid #bebede; }
+html.white-on-black #labSearch { background: #000; color: #fff; border: 1px solid #fff; }
+.close-icon {
+  margin-left: -30px; border: 1px solid transparent; background-color: transparent;
+  display: inline-block; vertical-align: middle; position: relative; padding: 10px;
+}
+.close-icon:after {
+  content: "X"; display: block; width: 15px; height: 15px;
+  position: absolute; z-index: 1; top: -2px; bottom: 0; margin: auto;
+}
+#labSearch:not(:valid) ~ .close-icon { display: none; }
+
+#labSI { display: block; margin: 8px 0; font-size: 13px; }
+
+/* Tabs are pill-topped: grey when idle, transparent with an indigo label when active. */
+#labTabs { display: flex; gap: 2px; font-size: 1rem; list-style: none; margin: 0; padding: 0; }
+.labTab {
+  padding: 3px 8px; cursor: pointer; border-radius: 6px 6px 0 0;
+  background-color: #777777; color: #eeeeee; border: none;
+  border-bottom: 1px solid #777777;
+}
+.labTab:hover        { color: #2d3588; background-color: transparent; border-bottom: 1px solid transparent; }
+.labTab.active       { color: #2d3588; background-color: transparent; border-bottom: 2px solid #f7f7f7; }
+html.white-on-black .labTab       { background-color: #000; color: #fff; }
+html.white-on-black .labTab.active{ color: var(--dark-accent); }
 
 #labBody { flex: 1 1 auto; overflow: auto; }
-#labTable { width: 100%; border-collapse: collapse; font-size: 13px; }
-#labTable th {
-  text-align: left; background: var(--panel); padding: 3px 6px; font-weight: 700;
-  position: sticky; top: 0;
-}
-#labTable td { padding: 3px 6px; vertical-align: top; }
-#labTable tbody tr:nth-child(even) { background: var(--panel); }
-#labTable tr.indent td:first-child { padding-left: 22px; }
-#labTable tr.labSection td { font-weight: 700; background: none; }
-html.white-on-black #labTable th { background: #123; color: var(--dark-accent); }
-html.white-on-black #labTable tbody tr:nth-child(even) { background: #111; }
+#labTable { width: 100%; border-collapse: collapse; background-color: var(--panel); }
+html.white-on-black #labTable { background-color: #000; color: #fff; }
+
+.table-cell-header  { font-size: .7em; font-weight: bold; width: 200px; vertical-align: top; padding-left: 3px; }
+.table-cell-header2,
+.table-cell-header3 { font-size: .7em; font-weight: bold; text-align: center; vertical-align: top; }
+.table-cell-1 { font-size: .7em; width: 200px; vertical-align: top; padding-left: 3px; }
+.table-cell-2,
+.table-cell-3 { font-size: .7em; vertical-align: top; }
+.table-cell-1-indent1,
+.table-cell-2-indent1 { font-size: .7em; padding-left: 20px; vertical-align: top; }
+
+/* The SI column is present in every row but hidden until #intervals is checked. */
+#labTable tr td:nth-child(3), #labTable tr th:nth-child(3) { display: none; }
+#labTable tr td:nth-child(3).isVisible,
+#labTable tr th:nth-child(3).isVisible { display: block; }
+
+/* Search marks matches in place; it never removes rows. */
+.searched { text-decoration: yellow underline; text-decoration-thickness: 4px; }
 ```
 
 - [ ] **Step 6: Wire in `js/app.js`** — inside `start()`:
@@ -2973,8 +3118,19 @@ before(async () => {
   const page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
   await page.goto('file://' + join(root, 'index.html'));
   await page.waitForSelector('#leftnav li');
-  // Freeze the clock so the timer text cannot flap between runs.
-  await page.evaluate(() => { S1.timer.stop(); S1.footer.setTimes(1784, 1784); });
+  await page.evaluate(() => {
+    // Normalise content to the reference capture before measuring chrome.
+    // The reference block has 20 items; our seed data has 3, so without this
+    // the rail and the item counter could never match no matter how correct
+    // the CSS is. Stubs are deliberately empty — only the chrome is gated.
+    const stubs = [];
+    for (let i = 0; i < 20; i++) stubs.push({ id: 'stub' + i, stem: '', options: [] });
+    S1.state.create(stubs);
+    S1.app.refresh();
+    // Freeze the clock so the timer text cannot flap between runs.
+    S1.timer.stop();
+    S1.footer.setTimes(1784, 1784);
+  });
   const buf = await page.screenshot();
   writeFileSync(join(OUT, 'actual.png'), buf);
   shot = PNG.sync.read(buf);
@@ -2996,12 +3152,15 @@ function diffRatio(a, b, r) {
 
 test('the harness detects a difference when there is one', () => {
   const ref = PNG.sync.read(readFileSync(REFERENCE));
-  const a = crop(ref, REGIONS[1]);            // header
-  const b = crop(ref, REGIONS[2]);            // footer, same width
-  const r = { ...REGIONS[1], name: 'selfcheck' };
-  const ratio = diffRatio(a, crop(b, { ...REGIONS[2], w: r.w, h: r.h, x: 0, y: 0 }), r);
+  // Two rects of identical size taken from the reference itself: the navy
+  // header, and a strip of white question body 300px lower. If diffing those
+  // does not exceed the threshold, the comparison is not measuring anything
+  // and every pass below is meaningless.
+  const a = { name: 'selfcheck', x: 106, y: 0,   w: 1174, h: 61 };
+  const b = { name: 'selfcheck', x: 106, y: 300, w: 1174, h: 61 };
+  const ratio = diffRatio(crop(ref, a), crop(ref, b), a);
   assert.ok(ratio > THRESHOLD,
-    `self-check: comparing header against footer must exceed the threshold, got ${ratio}`);
+    `self-check: navy header vs white body must exceed the threshold, got ${ratio}`);
 });
 
 for (const r of REGIONS) {
