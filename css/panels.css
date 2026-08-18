@@ -1,0 +1,67 @@
+/* ---- settings menu ---- */
+.tools-menu__overlay {
+  position: absolute; z-index: 999; list-style: none; margin: 0; padding: 0;
+  background-color: #fff; color: #000; border: 1px solid black;
+  box-sizing: border-box; width: 190px;
+}
+html.white-on-black .tools-menu__overlay { background: #000; color: #fff; border-color: var(--dark-accent); }
+.tools-menu__overlay[hidden] { display: none; }
+/* The top-level menu hangs off #toolsAnchor (js/app.js), a zero-width point
+   pinned to InfoPanelFrameID's own right:8px. With no edge declared here it
+   would inherit that anchor's left position and render mostly off the right
+   side of the viewport; right:0 instead grows the 190px panel leftward from
+   the anchor, under the Settings button, the way the driver's own dropdown
+   opens. Scoped to the id, not the shared .tools-menu__overlay class, so it
+   does not disturb the nested Resize Text/Color Theme submenus below, which
+   position off their own trigger via `left: 100%` instead. */
+#tools-menu1 { right: 0; }
+.tools-menu__item {
+  box-sizing: border-box; cursor: pointer; display: block; font-size: .875rem;
+  width: 100%; font-weight: normal; margin: 3px 0 0; height: 25px; line-height: 25px;
+  text-align: left; padding: 0 10px; position: relative; white-space: nowrap;
+}
+.tools-menu__item:first-child { margin-top: 6px; }
+.tools-menu__item:last-child  { margin-bottom: 6px; }
+.tools-menu__item:hover { background: var(--chrome); color: #fff; }
+html.white-on-black .tools-menu__item:hover { background: var(--dark-accent); color: #000; }
+.tools-menu__item.active { font-weight: bold; }
+.tools-menu__item .submenu-caret { position: absolute; right: 8px; }
+.tools-menu__item .submenu-caret svg { width: 10px; height: 10px; fill: currentColor; }
+/* Opens to the LEFT of its trigger (right:100%), not the right (left:100%
+   would be the more usual dropdown-submenu direction): #tools-menu1 itself
+   is right-anchored flush against the header's right edge (see #tools-menu1
+   above), so a submenu that grew further rightward from "Resize Text" or
+   "Color Theme" would run off the same edge the outer menu was just pulled
+   back from. */
+.tools-menu__item > .tools-menu__overlay { right: 100%; left: auto; top: -1px; }
+
+/* ---- dialogs ----
+   Measured from the driver's live calculator and notes panels
+   (reference/itd-panels.txt, PARENT COMPUTED STYLES): both render as a
+   #d6dcec panel inside a 3px #004976 border with a 5px radius, and their
+   close button is a 25x25 chrome-filled square, not a 20x20 one. */
+.dialog {
+  position: fixed; z-index: 1000;
+  background-color: #d6dcec; color: #000;
+  border: 3px solid var(--chrome); border-radius: 5px; min-width: 240px;
+}
+html.white-on-black .dialog { background-color: #000; color: #fff; border-color: #fff; }
+.dialog[hidden] { display: none; }
+.dialog .handle { cursor: move; position: relative; }
+.dialog .handle h2 { font-size: 13px; margin: 0 8px; padding-top: 4px; }
+.dialog .closeButton {
+  position: absolute; right: 15px; top: 6px;
+  width: 25px; height: 25px; padding: 1px; border-radius: 5px; cursor: pointer;
+  border: 1px solid var(--chrome); background-color: var(--chrome); color: #fff;
+  font-family: var(--font-button); font-size: 13.3333px; text-align: center;
+}
+.dialog .closeButton svg { width: 21px; height: 21px; fill: #fff; }
+.dialog .closeButton:focus { outline: 2px dotted #fff; outline-offset: 2px; }
+.dialog .closeButton:hover svg { fill: var(--chrome); stroke: #fff; }
+.modal-dialog { padding: 10px; }
+
+/* ---- modal scrim ---- */
+#scrim {
+  position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 999;
+}
+#scrim[hidden] { display: none; }

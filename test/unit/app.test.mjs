@@ -37,22 +37,42 @@ function makeRow(letter) {
   };
 }
 
-function noopEl() { return { addEventListener() {} }; }
+// A generic inert element stub: enough surface for anything app.js's start()
+// might call on it (event wiring, the tools-menu anchor/button, appendChild
+// for toolsAnchor's parent) without any of it doing real work. Individual
+// callers override/add fields (e.g. `hidden`) as needed.
+function noopEl(extra) {
+  return Object.assign({
+    addEventListener() {},
+    setAttribute() {},
+    appendChild() {},
+    querySelectorAll() { return []; },
+    classList: makeClassList(),
+    style: {},
+  }, extra || {});
+}
 
 // Wires a fake `document` with just the ids app.js's start() looks up, plus
 // document-level addEventListener capturing s1:* handlers by type so tests
-// can dispatch them directly (no real CustomEvent/DOM needed).
+// can dispatch them directly (no real CustomEvent/DOM needed). Also covers
+// the settings-menu surface added in Task 10 (createElement for the tools
+// anchor, the Tools button, and #tools-menu1) — start() touches all of it
+// even though none of these tests exercise the menu itself (that's manual/
+// tools.test.mjs's job); it just must not throw.
 function stubDom(rows) {
   const docListeners = {};
   const els = {
     leftnav: noopEl(),
     itemBody: { querySelectorAll(sel) { return sel === '.its-item-tr' ? (rows || []) : []; } },
-    InfoPanelFrameID: {},
+    InfoPanelFrameID: noopEl(),
     ControlPanelFrameID: {},
     Previous: noopEl(),
     Next: noopEl(),
+    Tools: noopEl(),
+    'tools-menu1': noopEl({ hidden: true }),
   };
   global.document = {
+    createElement() { return noopEl(); },
     getElementById: (id) => els[id],
     addEventListener(type, fn) { docListeners[type] = fn; },
   };
@@ -104,6 +124,10 @@ beforeEach(() => {
     // (that's test/unit/timer.test.mjs's job), so start()/stop() are
     // no-ops that just need to exist so app.js's start() doesn't throw.
     timer: { start() {}, stop() {} },
+    // The settings menu (Task 10) is exercised by test/unit/tools.test.mjs
+    // and by hand, not here; start() just needs these to exist so wiring
+    // the menu up doesn't throw.
+    tools: { render() {}, apply() {}, setZoom() {}, setTheme() {}, toggleStrikeout() {} },
   };
 });
 

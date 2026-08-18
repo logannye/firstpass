@@ -38,6 +38,71 @@
     S1.header.render(document.getElementById("InfoPanelFrameID"));
     S1.footer.render(document.getElementById("ControlPanelFrameID"));
 
+    // The Settings gear (js/header.js) already owns aria-haspopup/
+    // aria-expanded/aria-controls="tools-menu1"; this anchor is where the
+    // menu itself, built by js/tools.js, actually lives in the DOM.
+    var toolsAnchor = document.createElement("div");
+    toolsAnchor.id = "toolsAnchor";
+    toolsAnchor.style.position = "absolute";
+    toolsAnchor.style.right = "8px";
+    toolsAnchor.style.top = "59px";
+    document.getElementById("InfoPanelFrameID").appendChild(toolsAnchor);
+    S1.tools.render(toolsAnchor);
+    S1.tools.apply(S1.state.get());
+
+    var toolsBtn = document.getElementById("Tools");
+
+    function closeToolsMenu() {
+      var menu = document.getElementById("tools-menu1");
+      if (menu) {
+        menu.hidden = true;
+        menu.querySelectorAll(".tools-menu__overlay").forEach(function (m) { m.hidden = true; });
+      }
+      toolsBtn.setAttribute("aria-expanded", "false");
+      toolsBtn.classList.toggle("open", false);
+    }
+
+    toolsBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var menu = document.getElementById("tools-menu1");
+      var opening = menu.hidden;
+      closeToolsMenu();
+      if (opening) {
+        menu.hidden = false;
+        toolsBtn.setAttribute("aria-expanded", "true");
+        toolsBtn.classList.toggle("open", true);
+      }
+    });
+    document.addEventListener("click", closeToolsMenu);
+
+    // Delegated on toolsAnchor (which persists) rather than on #tools-menu1
+    // itself, which S1.tools.render() replaces wholesale on every zoom/
+    // theme change — a listener bound to the old menu node would go dead
+    // the moment that render() call swaps it out from under it.
+    toolsAnchor.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var li = e.target.closest(".tools-menu__item");
+      if (!li) return;
+      if (li.dataset.submenu) {
+        var s = li.querySelector(".tools-menu__overlay");
+        if (s) s.hidden = !s.hidden;
+        return;
+      }
+      if (li.dataset.action === "help") {
+        closeToolsMenu();
+        // S1.modals does not exist until Task 15 lands the help dialog;
+        // guard so clicking Help before then is a no-op, not a throw.
+        if (S1.modals) S1.modals.show("help");
+        return;
+      }
+      if (li.dataset.action === "zoom") S1.tools.setZoom(li.dataset.value);
+      if (li.dataset.action === "theme") S1.tools.setTheme(li.dataset.value);
+      if (li.dataset.action === "strikeout") S1.tools.toggleStrikeout();
+      S1.tools.render(toolsAnchor);
+      closeToolsMenu();
+      refresh();
+    });
+
     document.getElementById("Previous").addEventListener("click", function () {
       go(S1.state.get().currentIndex - 1);
     });
