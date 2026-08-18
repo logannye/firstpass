@@ -209,7 +209,16 @@ html.white-on-black #noteBox { background-color: #000; color: #fff; } /* itd-inl
    `.calcButton`/`.keys`, only the per-key class list does. #calculator
    itself already inherits .dialog's shared background/border/radius from
    Task 12 above. */
-#calculator { width: 268px; right: 24px; bottom: 70px; }
+/* reference/itd-panels.txt PARENT COMPUTED STYLES — #calculator [256x301 @
+   1013,452]: width 249.891px + height 295px, each +6px for the shared
+   .dialog's 3px border (Task 12). This project's global
+   `* { box-sizing: border-box }` (shell.css:1) makes a declared width/
+   height the OUTER size directly, so 256x301 here (not the driver's own
+   249.891x295 content-box figures) is what reproduces that capture; see
+   #notes above for the identical reasoning. right/bottom are placement
+   only (the capture's x,y is wherever that draggable dialog happened to be
+   sitting, not a fixed anchor) and are unaffected by this box-sizing note. */
+#calculator { width: 256px; height: 301px; right: 24px; bottom: 70px; }
 .calculator { background: #d6dcec; } /* reference/itd-panels.txt:3067 */
 
 /* reference/itd-panels.txt:3058 (font/size/alignment) + :3068
@@ -254,5 +263,10 @@ html.white-on-black .calcKey.command       { background: #000; color: #fff; bord
 html.white-on-black .calcKey:hover         { background: #fff; color: #000; } /* :3084 */
 /* No driver dark-theme rule for .calcKey.equals specifically (:3083 is an
    empty override) — the shared `.calcKey` dark rule above already covers
-   it, matching the driver's own no-op there. focus ring below is :3086. */
+   it, matching the driver's own no-op there. Its :hover neighbour is NOT
+   empty though (:3085 — `.calculator .keys button.equals:hover {background:
+   #abb850;color:#ffffff}`, olive, not the shared white/black swap above):
+   the extra .equals class outranks the bare `.calcKey:hover` rule so this
+   wins without needing !important or reordering. */
+html.white-on-black .calcKey.equals:hover  { background: #abb850; color: #fff; } /* :3085 */
 html.white-on-black .calcKey:focus         { outline: 2px solid cornflowerblue; }

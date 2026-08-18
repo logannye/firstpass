@@ -143,7 +143,13 @@
       if (!dragging) return;
       box.style.left = (e.clientX - dx) + "px";
       box.style.top = (e.clientY - dy) + "px";
+      // Both right (default position) AND bottom (#calculator's own
+      // right:24px/bottom:70px placement) must be cleared, not just right:
+      // with top explicit and bottom still set, CSS 2.1 §10.6.4 case 5
+      // computes height to satisfy both offsets instead of moving the box —
+      // it stretches downward from the drag point rather than relocating.
       box.style.right = "auto";
+      box.style.bottom = "auto";
     });
     document.addEventListener("mouseup", function () { dragging = false; });
   }
