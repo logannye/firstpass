@@ -1,0 +1,112 @@
+/* #MainContainerID's own layout lives in css/shell.css — Task 5 put it there,
+   which is its proper home. Do NOT redeclare it here. */
+
+/* The 1px top and bottom borders are load-bearing, not decoration: they are
+   the 2px that pushes the footer from y=964 to the reference's y=966. The
+   real driver's column sums to 61 + 905 + 60 = 1026 in a 1024 viewport, i.e.
+   it overflows and clips its own footer by 2px. Reproducing that is what
+   makes the footer land in the right place.
+
+   This only works with an EXPLICIT, non-shrinkable content height, matching
+   reference/itd-dom.html's own `style="height: 903px"` inline on this exact
+   element. `flex: 1 1 auto` here would be inert anyway (#MainContainerID is
+   not a flex container for its children) and, more importantly, would let
+   this box get squeezed back down to fit rather than forcing the overflow.
+   box-sizing:content-box (overriding the global border-box reset) is what
+   makes the 1px+1px border land OUTSIDE the 903px, the same way the real
+   driver's un-reset box model does — under border-box the border would just
+   be absorbed inside 903px and the overflow, and the footer debt, would
+   never materialize. */
+#ElementDisplayFrameID {
+  box-sizing: content-box;
+  height: calc(100vh - var(--header-h) - var(--footer-h));
+  border-top: 1px solid #000; border-bottom: 1px solid #000;
+  background: var(--ground);
+}
+
+/* The inline scroll pane for item content — stands in for the reference's
+   iframe#ElementDisplayFrame (we render inline, not in an iframe; see
+   test/manifest.js EXCLUDED). That real element carries no border of its
+   own (measured border: 0px), so this pane must not add a second one on
+   top of #ElementDisplayFrameID's — doing so would double the 2px debt and
+   push the footer to y=968 instead of 966. It fills the frame's content
+   box exactly (height:100%, the frame is content-box so 100% means its
+   903px content area) and scrolls internally if an item runs long. */
+#itemPane {
+  display: block; height: 100%; min-width: 0; overflow: auto;
+  background: var(--ground); color: var(--ink);
+}
+#itemBody {
+  margin: 20px;
+  font: normal normal normal 12pt/1.4 var(--font-item);
+  zoom: var(--zoom);
+}
+
+.markBtnContainer {
+  cursor: pointer; height: 20px; padding: 6px; display: inline-block;
+  margin-right: 30px; border: 1px solid transparent;
+}
+.markBtnContainer:hover { outline: 1px solid; }
+.markBtnContainer:focus-within { border: 1px dotted; border-radius: 5px; }
+.markBtnContainer svg { width: 14px; height: 14px; fill: red; stroke: black;
+  vertical-align: middle; margin: 0 4px; transform: rotate(-21deg); }
+.markBtnContainer span { vertical-align: middle; }
+
+.ITSStem { margin-bottom: 10px; vertical-align: top; }
+.ITSStemText { display: block; }
+.ITSStemText p { padding: 0; margin: 0 0 1em; }
+
+.optionOutline {
+  padding: 10px 0; margin-top: 20px; margin-bottom: 15px;
+  display: inline-block; max-width: 56vw;
+  border: 1px solid var(--chrome); border-bottom-width: 6px;
+}
+html.white-on-black .optionOutline { border-color: #fff; }
+
+.ITSMCOptionTable { display: block; }
+.its-item-tr { display: flex; align-items: flex-start; padding: 4px 10px; }
+.ITSMCOptionMarkerCell { padding-top: 0; }
+.ITSMCOptionMarker { cursor: pointer; margin-top: 5px; }
+.label-box { display: flex; flex: 1 1 auto; cursor: pointer; }
+.ITSMCOptionACCLabel { display: flex; flex: 1 1 auto; cursor: pointer; }
+.ITSMCOptionLabelText { text-align: right; width: 12px; vertical-align: top; }
+.ITSMCOptionLabelSeparator { padding-right: 6px; }
+.ITSMCOptionText { vertical-align: top; }
+
+.ITSMCOptionStrikeout { border: 0; background: transparent; width: 3rem; text-align: center; }
+.strikeout-btn {
+  cursor: pointer; background-color: transparent; border: 0; padding: 0;
+  width: 2rem; border-radius: 6px; margin-left: .5rem; height: 19px; margin-top: 9px;
+  font-family: var(--font-item); font-size: 13px; color: inherit;
+}
+.strikeout-btn .glyph { text-decoration: line-through; opacity: .40; }
+.its-item-tr.struck .ITSMCOptionText,
+.its-item-tr.struck .ITSMCOptionLabelText,
+.its-item-tr.struck .ITSMCOptionLabelSeparator { text-decoration: line-through; opacity: .55; }
+.its-item-tr.struck .strikeout-btn .glyph { text-decoration: none; opacity: 1; }
+
+/* js/item.js emits this class on the strikeout button's accessible label
+   (e.g. "Strike out option A") — sighted users should see only the compact
+   "ab" glyph, matching the reference driver's narrow strikeout column;
+   screen readers still need the full text. Standard sr-only clip pattern:
+   display:none would pull it from the accessibility tree entirely, which
+   defeats the point of having it. Without this rule the label rendered as
+   plain visible text, wrapping across several lines and roughly tripling
+   the strikeout column's width relative to reference/step1-new-03.png. */
+.its-item-visually-hidden {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+#ProceedBtn {
+  margin-top: 20px; padding: 4px 10px; cursor: pointer;
+  border: 1px solid var(--chrome); border-radius: 3px;
+  background: linear-gradient(var(--chrome-accent), var(--chrome));
+  color: #fff; font-family: var(--font-item); font-size: 12pt;
+}
+html.white-on-black #ProceedBtn {
+  background: #000; border-color: var(--dark-accent); color: var(--dark-accent);
+}
+
+itdhilite, .itdhilite { background-color: #ff0; color: #000; }
+html.white-on-black .itdhilite { background-color: var(--dark-accent); color: #000; }

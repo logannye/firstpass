@@ -91,13 +91,30 @@ html.white-on-black #leftnav li:hover .navnotes svg { fill: black; }
 #mainContainer { flex: 1 1 auto; display: flex; flex-direction: column; min-width: 0; }
 
 /* The item-content area between header and footer. Empty and unstyled
-   until this task, it collapsed to zero height, which pulled the footer up
+   until Task 5, it collapsed to zero height, which pulled the footer up
    directly under the header instead of pinning it to the viewport bottom —
    not caught by the geometry gate, since footer#ControlPanelFrameID is
    gated on [h, background-color] only, never y. flex:1 1 auto makes it
    consume the remaining space between the two fixed-height bands, same
-   pattern as #mainContainer above. */
-#MainContainerID { flex: 1 1 auto; min-height: 0; }
+   pattern as #mainContainer above.
+
+   Deliberately no min-height override (default: auto). Task 5 set
+   min-height:0 here defensively, back when this element was empty — with
+   no content, that clamp was a no-op (0 height still grows to fill via
+   flex-grow). Task 7's #ElementDisplayFrameID (css/item.css) now gives this
+   box a genuine, non-shrinkable content-box height of 903px+2px border =
+   905px, matching the real driver's own #ElementDisplayFrameID exactly
+   (reference/itd-dom.html sets an inline height:903px on that element with
+   no border-box reset, so its 1px+1px border adds outside it). With
+   min-height:auto (the default for a flex item), that 905px content floor
+   blocks flex-shrink from squeezing this box back down to the naive 903px
+   "fair share" of the column — reproducing the real driver's own overflow:
+   61 (header) + 905 (this) + 60 (footer) = 1026 in a 1024 viewport, i.e.
+   the column overflows and clips its own footer by 2px, landing it at
+   y=966 instead of the naive y=964. Re-adding min-height:0 here would
+   silence that floor and pull the footer back up 2px — verified by
+   temporarily restoring it during Task 7's Step 7 gate check. */
+#MainContainerID { flex: 1 1 auto; }
 
 /* ---- header ---- */
 header#InfoPanelFrameID {

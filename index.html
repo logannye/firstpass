@@ -5,6 +5,7 @@
   <title>Exam Block</title>
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/shell.css">
+  <link rel="stylesheet" href="css/item.css">
 </head>
 <body>
   <div id="mainUI">
@@ -14,15 +15,22 @@
     </nav>
     <div id="mainContainer">
       <header id="InfoPanelFrameID"></header>
-      <div id="MainContainerID"></div>
+      <div id="MainContainerID">
+        <div id="ElementDisplayFrameID">
+          <div id="itemPane"><div id="itemBody"></div></div>
+        </div>
+      </div>
       <footer id="ControlPanelFrameID"></footer>
     </div>
   </div>
 
+  <script src="data/questions.js"></script>
   <script src="js/icons.js"></script>
+  <script src="js/state.js"></script>
   <script src="js/rail.js"></script>
   <script src="js/header.js"></script>
   <script src="js/footer.js"></script>
+  <script src="js/item.js"></script>
   <script>
     // temporary bootstrap, replaced in Task 8 by S1.app.start()
     var demo = [];
@@ -35,6 +43,8 @@
     // (measured directly from the image) so the footer visual diff compares
     // like digits against like digits instead of "--:--" vs "29:38".
     S1.footer.setTimes(1778, 1778);
+    S1.item.render(document.getElementById('itemBody'), window.STEP1_QUESTIONS[0],
+      { struck: [], strikeoutVisible: true });
   </script>
 </body>
 </html>

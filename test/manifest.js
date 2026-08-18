@@ -21,8 +21,8 @@ export const CHROME_SELECTORS = [
   { selector: '#Note',                    props: ['h'],                          tol: 0 },
   { selector: '#Calculator',              props: ['h'],                          tol: 0 },
   { selector: '#Tools',                   props: ['h'],                          tol: 0 },
-  { selector: 'footer#ControlPanelFrameID', props: ['h', 'background-color'],    tol: 0 },
-  { selector: '#Clock',                   props: ['h', 'border', 'box-shadow'],  tol: 1 },
+  { selector: 'footer#ControlPanelFrameID', props: ['h', 'y', 'background-color'], tol: 0 },
+  { selector: '#Clock',                   props: ['h', 'y', 'border', 'box-shadow'], tol: 1 },
   { selector: '#block',                   props: ['h', 'font-size', 'color'],    tol: 1 },
   { selector: '#Day',                     props: ['h', 'font-size', 'color'],    tol: 1 },
 ];
