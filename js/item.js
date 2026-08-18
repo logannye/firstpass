@@ -7,7 +7,7 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
-  function optionRow(q, opt, i, opts) {
+  function optionRow(q, opt, opts) {
     var struck = (opts.struck || []).indexOf(opt.label) !== -1;
     var checked = opts.answer === opt.label;
     var rid = "opt-" + q.id + "-" + opt.label;
@@ -50,8 +50,8 @@
     var media = q.media
       ? '<div class="ITSMedia"><img src="' + esc(q.media.src) + '" alt="' + esc(q.media.alt || "") + '"></div>'
       : "";
-    var options = (q.options || []).map(function (o, i) {
-      return optionRow(q, o, i, opts);
+    var options = (q.options || []).map(function (o) {
+      return optionRow(q, o, opts);
     }).join("");
 
     return '' +

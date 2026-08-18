@@ -52,13 +52,42 @@
   vertical-align: middle; margin: 0 4px; transform: rotate(-21deg); }
 .markBtnContainer span { vertical-align: middle; }
 
-.ITSStem { margin-bottom: 10px; vertical-align: top; }
+/* max-width:50% stands in for the reference's .ITSStemLeft (reference/
+   itd-inline.css: max-width 584.50px in a 1169px frame = 50%; our markup has
+   no .ITSStemLeft — no media two-column split yet — so this cap lands on
+   .ITSStem, the element that actually wraps the stem).
+
+   Deliberately display:block, not the reference's inline-block. .ITSStemLeft
+   is inline-block in the driver because it shares a line with a sibling
+   media/exhibit column; our .markBtnContainer (Mark Question) precedes
+   .ITSStem in the DOM and is ALSO inline-block — empirically, making
+   .ITSStem inline-block too pulls it onto the same line as Mark Question
+   (confirmed: markBtnContainer x=126 w=160, ITSStem lands at x=316 y=82,
+   same row) instead of starting its own line below it. display:block avoids
+   that regression while landing at the identical 567px width either way.
+
+   Deliberately NOT also giving .ITSStemText its own max-width:56% (as the
+   brief's plan and the coordinator's fix-round literally specify). The
+   reference expresses both caps in `vw`, which always resolves against the
+   iframe viewport regardless of DOM nesting depth, so .ITSStemLeft (50vw)
+   and .ITSStemText (56vw) are two INDEPENDENT constraints on the same base.
+   We render inline, so `vw` was already wrong (resolves against the 1280px
+   window) — % is the fix, but % resolves against the nearest CONTAINING
+   BLOCK, and .ITSStemText is nested INSIDE .ITSStem. Nesting two percentage
+   max-widths COMPOUNDS them (56% of the already-capped 567px = 318px, 28%
+   of the pane) rather than each independently capping at 50%/56% of the
+   frame — measured directly via Playwright before committing to this. 318px
+   reads as visibly too narrow (not "roughly half the pane") and is further
+   from the reference's measured 526px than either single cap alone. With no
+   competing max-width, .ITSStemText (display:block, width:auto) simply
+   fills its parent's already-correct 567px content box. */
+.ITSStem { display: block; max-width: 50%; margin-bottom: 10px; vertical-align: top; }
 .ITSStemText { display: block; }
 .ITSStemText p { padding: 0; margin: 0 0 1em; }
 
 .optionOutline {
   padding: 10px 0; margin-top: 20px; margin-bottom: 15px;
-  display: inline-block; max-width: 56vw;
+  display: inline-block; max-width: 56%;
   border: 1px solid var(--chrome); border-bottom-width: 6px;
 }
 html.white-on-black .optionOutline { border-color: #fff; }
