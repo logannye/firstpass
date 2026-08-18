@@ -1830,8 +1830,8 @@ Expected: FAIL — module not found.
 /* ---- settings menu ---- */
 .tools-menu__overlay {
   position: absolute; z-index: 999; list-style: none; margin: 0; padding: 0;
-  background: #fff; color: #000; border: 1px solid #767676;
-  box-shadow: 0 2px 6px rgba(0,0,0,.4); box-sizing: border-box; width: 190px;
+  background-color: #fff; color: #000; border: 1px solid black;
+  box-sizing: border-box; width: 190px;
 }
 html.white-on-black .tools-menu__overlay { background: #000; color: #fff; border-color: var(--dark-accent); }
 .tools-menu__overlay[hidden] { display: none; }
@@ -1849,22 +1849,29 @@ html.white-on-black .tools-menu__item:hover { background: var(--dark-accent); co
 .tools-menu__item .submenu-caret svg { width: 10px; height: 10px; fill: currentColor; }
 .tools-menu__item > .tools-menu__overlay { left: 100%; top: -1px; }
 
-/* ---- dialogs ---- */
+/* ---- dialogs ----
+   Measured from the driver's live calculator and notes panels
+   (reference/itd-panels.txt, PARENT COMPUTED STYLES): both render as a
+   #d6dcec panel inside a 3px #004976 border with a 5px radius, and their
+   close button is a 25x25 chrome-filled square, not a 20x20 one. */
 .dialog {
-  position: fixed; z-index: 1000; background: #fff; color: #000;
-  border: 1px solid #444; box-shadow: 0 4px 14px rgba(0,0,0,.5); min-width: 240px;
+  position: fixed; z-index: 1000;
+  background-color: #d6dcec; color: #000;
+  border: 3px solid var(--chrome); border-radius: 5px; min-width: 240px;
 }
+html.white-on-black .dialog { background-color: #000; color: #fff; border-color: #fff; }
 .dialog[hidden] { display: none; }
-.dialog .handle {
-  height: 28px; background: var(--dialog-head); cursor: move;
-  display: flex; align-items: center; justify-content: flex-end; padding: 0 4px;
-}
-.dialog .handle h2 { font-size: 13px; color: #fff; margin: 0 auto 0 8px; }
+.dialog .handle { cursor: move; position: relative; }
+.dialog .handle h2 { font-size: 13px; margin: 0 8px; padding-top: 4px; }
 .dialog .closeButton {
-  border: 1px solid var(--chrome); background: var(--chrome); color: #fff;
-  width: 20px; height: 20px; cursor: pointer; line-height: 1; padding: 0;
+  position: absolute; right: 15px; top: 6px;
+  width: 25px; height: 25px; padding: 1px; border-radius: 5px; cursor: pointer;
+  border: 1px solid var(--chrome); background-color: var(--chrome); color: #fff;
+  font-family: var(--font-button); font-size: 13.3333px; text-align: center;
 }
-.dialog .closeButton svg { width: 12px; height: 12px; fill: #fff; }
+.dialog .closeButton svg { width: 21px; height: 21px; fill: #fff; }
+.dialog .closeButton:focus { outline: 2px dotted #fff; outline-offset: 2px; }
+.dialog .closeButton:hover svg { fill: var(--chrome); stroke: #fff; }
 .modal-dialog { padding: 10px; }
 
 /* ---- modal scrim ---- */
