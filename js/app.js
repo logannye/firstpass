@@ -151,6 +151,9 @@
 
     S1.notes.mount();
     document.getElementById("Note").addEventListener("click", S1.notes.toggle);
+
+    S1.calculator.mount();
+    document.getElementById("Calculator").addEventListener("click", S1.calculator.toggle);
   }
 
   var api = { start: start, refresh: refresh, syncRail: syncRail, go: go };

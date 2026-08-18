@@ -66,6 +66,9 @@ function stubDom(rows) {
   // buttons above, so a test can prove the click handler is really wired.
   const noteEl = noopEl();
   noteEl.addEventListener = function (type, fn) { if (type === 'click') noteEl._clickHandler = fn; };
+  // Same capturing shape for the Calculator button (Task 13), mirroring Note.
+  const calcEl = noopEl();
+  calcEl.addEventListener = function (type, fn) { if (type === 'click') calcEl._clickHandler = fn; };
   const els = {
     leftnav: noopEl(),
     itemBody: { querySelectorAll(sel) { return sel === '.its-item-tr' ? (rows || []) : []; } },
@@ -75,6 +78,7 @@ function stubDom(rows) {
     Next: noopEl(),
     Tools: noopEl(),
     Note: noteEl,
+    Calculator: calcEl,
     'tools-menu1': noopEl({ hidden: true }),
   };
   global.document = {
@@ -115,12 +119,14 @@ function makeFakeState() {
 
 let railRenderCalls, itemRenderCalls, headerSetCounterCalls, annotateEnableCalls;
 let notesMountCalls, notesToggleCalls;
+let calculatorMountCalls, calculatorToggleCalls;
 
 beforeEach(() => {
   global.window = undefined;
   delete require.cache[require.resolve('../../js/app.js')];
   railRenderCalls = 0; itemRenderCalls = 0; headerSetCounterCalls = 0; annotateEnableCalls = [];
   notesMountCalls = 0; notesToggleCalls = 0;
+  calculatorMountCalls = 0; calculatorToggleCalls = 0;
   global.S1 = {
     state: makeFakeState(),
     rail: { render() { railRenderCalls++; } },
@@ -145,6 +151,10 @@ beforeEach(() => {
     // not here; start() just needs mount() to exist and toggle() to be the
     // exact function wired to the Notes button's click.
     notes: { mount() { notesMountCalls++; }, toggle() { notesToggleCalls++; } },
+    // The Calculator dialog (Task 13) is exercised by test/unit/calculator.
+    // test.mjs, not here; start() just needs mount() to exist and toggle()
+    // to be the exact function wired to the Calculator button's click.
+    calculator: { mount() { calculatorMountCalls++; }, toggle() { calculatorToggleCalls++; } },
   };
 });
 
@@ -210,6 +220,19 @@ test('start() mounts the notes dialog once and wires the Notes button to S1.note
   els.Note._clickHandler();
 
   assert.equal(notesToggleCalls, 1, 'the Notes button\'s click handler must be S1.notes.toggle');
+});
+
+test('start() mounts the calculator dialog once and wires the Calculator button to S1.calculator.toggle', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(calculatorMountCalls, 1, 'S1.calculator.mount must be called exactly once');
+  assert.equal(typeof els.Calculator._clickHandler, 'function', 'the Calculator button must get a click handler');
+
+  els.Calculator._clickHandler();
+
+  assert.equal(calculatorToggleCalls, 1, 'the Calculator button\'s click handler must be S1.calculator.toggle');
 });
 
 test('navigating DOES re-render the item', () => {

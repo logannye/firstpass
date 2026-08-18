@@ -197,3 +197,62 @@ html.white-on-black #noteBox { background-color: #000; color: #fff; } /* itd-inl
    2519) does not reach them either. Left unstyled for dark theme rather
    than inventing a swap: they keep the same #f0f0f0/black/chrome-border
    look against the dialog's own dark background. Flagged, not fixed. */
+
+/* ---- calculator dialog (js/calculator.js) ----
+   Every value below is lifted from the driver's own calculator iframe —
+   reference/itd-panels.txt, FRAME calcFrame (lines 3054-3116) — not
+   invented: this task originally had no ground truth and its first pass
+   was replaced once the real capture came in. Per-key classes (operator/
+   command/clear-all/equals/number/decimal) match the driver's own button
+   classes verbatim (reference/itd-panels.txt:3172-3292); this build's own
+   `.calcKey`/`.calcRow` wrapper names do not need to match the driver's
+   `.calcButton`/`.keys`, only the per-key class list does. #calculator
+   itself already inherits .dialog's shared background/border/radius from
+   Task 12 above. */
+#calculator { width: 268px; right: 24px; bottom: 70px; }
+.calculator { background: #d6dcec; } /* reference/itd-panels.txt:3067 */
+
+/* reference/itd-panels.txt:3058 (font/size/alignment) + :3068
+   (background/border/color) — driver selector is `.calculator .top
+   .output`, applied here to the single #calcDisplay element this build
+   uses in its place. */
+#calcDisplay {
+  display: block; text-align: right;
+  font-family: "Segoe UI Light", "Open Sans", Verdana, sans-serif; font-size: 1.5rem;
+  background: #fff; border: 1px solid #000; color: #000;
+  height: 1.7rem; padding: 2px 0.625rem; margin: .25rem; overflow: hidden;
+}
+/* reference/itd-panels.txt:3090-3098 — driver's `.top, .keys` flex row and
+   `.keys > div` layout, reused here for `.calcRow`/`.calcRow > div`; the
+   zero key's wrapping div keeps the driver's own calc0-container name and
+   its :3098 flex-grow: 1.5. */
+.calcRow { display: flex; flex-direction: row; justify-content: space-between;
+           align-items: stretch; width: 100%; padding: 2px 0; }
+.calcRow > div { flex: 1 1; text-align: center; align-self: stretch; }
+.calcRow > div.calc0-container { flex-grow: 1.5; }
+
+/* reference/itd-panels.txt:3061 — `.calculator .keys button` base chrome,
+   applied to `.calcKey`. Gradient/colour rules below are :3069-3073
+   (light theme) and :3077-3081 (dark theme). */
+.calcKey {
+  width: calc(100% - .5rem); cursor: pointer;
+  border-radius: 3px; border: 1px solid var(--chrome); color: #000;
+  font-family: var(--font-shell); font-weight: bold; padding: 5px 8px; text-align: center;
+  background: linear-gradient(#BBB 44%, #EEE); /* :3069 */
+}
+.calcKey.operator  { background: linear-gradient(#A7B7F5, #7999F8); } /* :3070 */
+.calcKey.command   { background: linear-gradient(#C286D6, #D4C9E8); } /* :3071 */
+.calcKey.equals,
+.calcKey.clear-all { background: linear-gradient(#D8C26D, #F7DB7F); } /* :3072 */
+.calcKey:hover     { background: linear-gradient(#C286D6, #D4C9E8); } /* :3073 */
+
+html.white-on-black .calculator            { background: #000; } /* :3077 */
+html.white-on-black #calcDisplay           { background: #000; color: #fff; border: 1px solid #fff; } /* :3079 */
+html.white-on-black .calcKey,
+html.white-on-black .calcKey.operator,
+html.white-on-black .calcKey.command       { background: #000; color: #fff; border: 1px solid #fff; } /* :3080-3081 */
+html.white-on-black .calcKey:hover         { background: #fff; color: #000; } /* :3084 */
+/* No driver dark-theme rule for .calcKey.equals specifically (:3083 is an
+   empty override) — the shared `.calcKey` dark rule above already covers
+   it, matching the driver's own no-op there. focus ring below is :3086. */
+html.white-on-black .calcKey:focus         { outline: 2px solid cornflowerblue; }
