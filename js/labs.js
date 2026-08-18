@@ -101,7 +101,7 @@
   function toggle() { el.hidden ? open() : close(); }
 
   var api = { mount: mount, open: open, close: close, toggle: toggle,
-              matches: matches };
+              matches: matches, tableMarkup: tableMarkup };
   root.S1 = root.S1 || {};
   root.S1.labs = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

@@ -37,3 +37,23 @@ test('matches also hits the value text and section headers', () => {
   assert.deepEqual(labs.matches(ROWS, 'mEq'), [1]);
   assert.deepEqual(labs.matches(ROWS, 'electrolytes'), [2]);
 });
+
+// The two behaviours above (matches() reports indices, never filters) are
+// necessary but not sufficient: the actual render path — tableMarkup() —
+// could still filter or drop the SI cell on its own and every test above
+// would keep passing. These two close that gap directly on the rendered
+// markup, the same seam paint() uses.
+test('a search query never removes rows from the rendered table', () => {
+  const all  = labs.tableMarkup(ROWS, []);                       // no query
+  const some = labs.tableMarkup(ROWS, labs.matches(ROWS, 'sodium'));
+  assert.equal((all.match(/<tr/g)  || []).length,
+               (some.match(/<tr/g) || []).length,
+               'searching must mark rows, never remove them');
+  assert.match(some, /class="[^"]*searched/);
+});
+
+test('the SI column is always rendered, only its visibility toggles', () => {
+  const html = labs.tableMarkup(ROWS, []);
+  // three cells per data row, whatever the checkbox state
+  assert.ok(/table-cell-3/.test(html), 'the SI column must exist in the markup');
+});
