@@ -1223,9 +1223,19 @@ Expected: FAIL — `Cannot find module '../../js/item.js'`.
 - [ ] **Step 3: Create `css/item.css`**
 
 ```css
-/* Declared here rather than in panels.css so the item pane fills its column
-   from this task onward, not only once the labs panel exists. */
-#MainContainerID { display: flex; flex: 1 1 auto; min-height: 0; }
+/* #MainContainerID's own layout lives in css/shell.css — Task 5 put it there,
+   which is its proper home. Do NOT redeclare it here. */
+
+/* The 1px top and bottom borders are load-bearing, not decoration: they are the
+   2px that pushes the footer from y=964 to the reference's y=966. The real
+   driver's column sums to 61 + 905 + 60 = 1026 in a 1024 viewport, i.e. it
+   overflows and clips its own footer by 2px. Reproducing that is what makes the
+   footer land in the right place. */
+#ElementDisplayFrameID {
+  flex: 1 1 auto; min-height: 0;
+  border-top: 1px solid #000; border-bottom: 1px solid #000;
+  background: var(--ground);
+}
 
 #itemPane {
   flex: 1 1 auto; min-width: 0; overflow: auto;
@@ -1462,13 +1472,38 @@ Add `<link rel="stylesheet" href="css/item.css">` to `<head>`, and add
 `<script src="data/questions.js"></script>`, `<script src="js/state.js"></script>`,
 `<script src="js/item.js"></script>` before the bootstrap block.
 
-- [ ] **Step 7: Run the tests**
+- [ ] **Step 7: Discharge the footer-alignment debt carried from Task 5**
+
+Task 5 left the footer 2px high because the bordered content frame did not exist
+yet. It does now. Verify and then gate it:
+
+```bash
+# after rendering at 1280x1024, these must hold:
+#   footer#ControlPanelFrameID  y === 966
+#   #Clock                      y === 970
+#   #MainContainerID            h === 905
+```
+
+Once they do, add `'y'` to those two manifest entries so the alignment cannot
+regress:
+
+```js
+  { selector: 'footer#ControlPanelFrameID', props: ['h', 'y', 'background-color'], tol: 0 },
+  { selector: '#Clock',                     props: ['h', 'y', 'border', 'box-shadow'], tol: 1 },
+```
+
+Prove the new assertions can fail: temporarily drop `border-bottom` from
+`#ElementDisplayFrameID`, confirm the footer assertion reports `y: expected
+966±0, got 965`, then restore. If the values do not land, do NOT hardcode a
+compensating offset in the footer — find why the frame is not 905 tall.
+
+- [ ] **Step 8: Run the tests**
 
 ```bash
 node --test test/unit/item.test.mjs && npm run test:geometry
 ```
 
-Expected: 5 item tests PASS; geometry still fully green.
+Expected: 5 item tests PASS; geometry green at 22/22 with the two new `y` props.
 
 - [ ] **Step 8: Commit**
 
