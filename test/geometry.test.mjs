@@ -49,11 +49,19 @@ for (const { selector, props, tol } of CHROME_SELECTORS) {
 
     assert.ok(actual, `${selector} not present in our DOM`);
 
+    // tol is per-selector-row, but a single number would apply the same
+    // slack to every numeric prop on that row (w, h, x, y alike) — which is
+    // how a w:1 tolerance meant only for a scrollbar-width rounding error
+    // quietly loosened the footer's y assertion too. Accept tol as either a
+    // plain number (existing behaviour, unchanged) or an object keyed by
+    // prop, so a per-prop exception doesn't have to loosen its neighbors.
+    const tolFor = (p) => (typeof tol === 'object' && tol !== null) ? (tol[p] ?? 0) : tol;
+
     for (const p of props) {
       if (p === 'w' || p === 'h' || p === 'x' || p === 'y') {
-        const want = expected._rect[p], got = actual[p];
-        assert.ok(Math.abs(got - want) <= tol,
-          `${selector} ${p}: expected ${want}±${tol}, got ${got}`);
+        const want = expected._rect[p], got = actual[p], t = tolFor(p);
+        assert.ok(Math.abs(got - want) <= t,
+          `${selector} ${p}: expected ${want}±${t}, got ${got}`);
       } else {
         assert.equal(actual[p], expected[p],
           `${selector} ${p}: expected "${expected[p]}", got "${actual[p]}"`);

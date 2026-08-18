@@ -4,7 +4,10 @@
   background-color: #fff; color: #000; border: 1px solid black;
   box-sizing: border-box; width: 190px;
 }
-html.white-on-black .tools-menu__overlay { background: #000; color: #fff; border-color: var(--dark-accent); }
+/* reference/itd-inline.css:2604 — html.white-on-black .tools-menu__overlay
+   {background-color:black;border:1px solid white}. Plain white border, not
+   the cyan accent token: an earlier round invented --dark-accent here. */
+html.white-on-black .tools-menu__overlay { background-color: black; color: #fff; border: 1px solid #fff; }
 .tools-menu__overlay[hidden] { display: none; }
 /* The top-level menu hangs off #toolsAnchor (js/app.js), a zero-width point
    pinned to InfoPanelFrameID's own right:8px. With no edge declared here it
@@ -22,8 +25,18 @@ html.white-on-black .tools-menu__overlay { background: #000; color: #fff; border
 }
 .tools-menu__item:first-child { margin-top: 6px; }
 .tools-menu__item:last-child  { margin-bottom: 6px; }
-.tools-menu__item:hover { background: var(--chrome); color: #fff; }
-html.white-on-black .tools-menu__item:hover { background: var(--dark-accent); color: #000; }
+/* reference/itd-inline.css:2223-2231 (html.default .tools-menu__item:hover ...
+   {font-weight:700;} / {background-color:#d2d2d2;}) — light grey with bold
+   text, not the chrome-blue/white an earlier round invented. Scoped to
+   html.default, matching the reference's own selector exactly: a bare
+   .tools-menu__item:hover here would leak its background-color into dark
+   theme too, since the html.white-on-black rule below only adds
+   font-weight and sets no background of its own to override it with. */
+html.default .tools-menu__item:hover { font-weight: 700; background-color: #d2d2d2; }
+/* reference/itd-inline.css:2594 — html.white-on-black
+   li.tools-menu__item[role^="menuitem"]:hover {font-weight:700;} only. No
+   background-color at all in dark theme (an earlier round invented one). */
+html.white-on-black .tools-menu__item:hover { font-weight: 700; }
 .tools-menu__item.active { font-weight: bold; }
 .tools-menu__item .submenu-caret { position: absolute; right: 8px; }
 .tools-menu__item .submenu-caret svg { width: 10px; height: 10px; fill: currentColor; }
@@ -60,8 +73,17 @@ html.white-on-black .dialog { background-color: #000; color: #fff; border-color:
 .dialog .closeButton:hover svg { fill: var(--chrome); stroke: #fff; }
 .modal-dialog { padding: 10px; }
 
-/* ---- modal scrim ---- */
-#scrim {
-  position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 999;
-}
-#scrim[hidden] { display: none; }
+/* No #scrim rule: the driver's own tool dialogs (calculator/notes/
+   sessionstatus/timestatus — reference/itd-dom.html:85,139,161,547, all
+   `.dialog.modal-dialog-container`, plus #helpContainer at :218) are
+   floating, draggable panels with no backdrop sibling in the DOM and no
+   dimming visible behind them in the reference captures (e.g.
+   reference/step1-new-dark-calc.png shows the Calculator open over a fully
+   undimmed exam question). The only backdrop rule in the whole reference/
+   corpus is `.viewer-backdrop { background-color: rgba(0,0,0,.95) }`
+   (reference/itd-panels.txt:1592-1594), but that belongs to a different,
+   unrelated component — a Viewer.js-style full-screen image/media-gallery
+   lightbox (paired with .viewer-open/.viewer-show/.viewer-hide, and the
+   "Media Gallery" markup in reference/itd-item-frame.txt), not the tool
+   dialogs Task 15 builds. An earlier round invented a scrim here with no
+   reference basis; removed rather than kept for Task 15 to build on. */
