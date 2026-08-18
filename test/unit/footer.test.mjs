@@ -74,6 +74,27 @@ test('the two clocks warn independently: day low + block high sets dwarning only
   assert.equal(els.Clock.classList.contains('dwarning'), true);
 });
 
+test('setTimes toggles .warning on #TimerDiv to reveal the triangle whenever either clock warns', () => {
+  const els = stubDom();
+  const footer = require('../../js/footer.js');
+
+  footer.setTimes(1800, 1800);
+  assert.equal(els.TimerDiv.classList.contains('warning'), false,
+    'both clocks well above threshold: no warning triangle');
+
+  footer.setTimes(100, 1800);
+  assert.equal(els.TimerDiv.classList.contains('warning'), true,
+    'block low + day high: triangle must still show (either clock, not both)');
+
+  footer.setTimes(1800, 100);
+  assert.equal(els.TimerDiv.classList.contains('warning'), true,
+    'day low + block high: triangle must still show (either clock, not both)');
+
+  footer.setTimes(1800, 1800);
+  assert.equal(els.TimerDiv.classList.contains('warning'), false,
+    'both clocks recovered above threshold: triangle must hide again');
+});
+
 test('isWarning is the exact predicate setTimes uses (< 300s, unverified threshold)', () => {
   const footer = require('../../js/footer.js');
   assert.equal(footer.isWarning(299), true);

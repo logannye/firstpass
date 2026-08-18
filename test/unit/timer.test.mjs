@@ -43,3 +43,50 @@ test('tick reports expiry exactly once', () => {
   assert.equal(timer.tick(), true, 'the tick that reaches zero (1->0) reports expiry');
   assert.equal(timer.tick(), false, 'later ticks must not re-report');
 });
+
+// The next two tests exercise start()'s own wiring rather than tick()'s
+// pure logic. Real timers are never used (no sleeping): setInterval and
+// clearInterval are replaced with counting/capturing stubs for the
+// duration of each test only, restored in `finally`.
+test('a second start() stops the first interval instead of leaking a second one', () => {
+  const originalSetInterval = globalThis.setInterval;
+  const originalClearInterval = globalThis.clearInterval;
+  let nextId = 1;
+  const liveIds = new Set();
+  globalThis.setInterval = () => { const id = nextId++; liveIds.add(id); return id; };
+  globalThis.clearInterval = (id) => { liveIds.delete(id); };
+  globalThis.S1.footer = { setTimes() {} };
+  try {
+    timer.start(function () {});
+    timer.start(function () {});
+    assert.equal(liveIds.size, 1,
+      'calling start() twice must clearInterval() the first handle before creating a second, or the clock burns at 2x');
+  } finally {
+    timer.stop();
+    globalThis.setInterval = originalSetInterval;
+    globalThis.clearInterval = originalClearInterval;
+  }
+});
+
+test('every tick fired by the running interval persists via S1.state.save()', () => {
+  const originalSetInterval = globalThis.setInterval;
+  const originalClearInterval = globalThis.clearInterval;
+  let intervalFn = null;
+  globalThis.setInterval = (fn) => { intervalFn = fn; return 1; };
+  globalThis.clearInterval = () => {};
+  globalThis.S1.footer = { setTimes() {} };
+  let saveCalls = 0;
+  state.save = () => { saveCalls++; };
+  try {
+    timer.start(function () {});
+    assert.ok(intervalFn, 'start() must register an interval callback to fire ticks');
+    intervalFn(); // simulate one tick firing, synchronously, no real waiting
+    assert.equal(saveCalls, 1, 'the first tick must persist the decremented clocks');
+    intervalFn();
+    assert.equal(saveCalls, 2, 'every tick must persist, not just the first');
+  } finally {
+    timer.stop();
+    globalThis.setInterval = originalSetInterval;
+    globalThis.clearInterval = originalClearInterval;
+  }
+});

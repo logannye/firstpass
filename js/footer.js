@@ -74,7 +74,10 @@
     timerDiv.classList.toggle("warning", blockWarning || dayWarning);
   }
 
-  var api = { render: render, setTimes: setTimes, fmt: fmt, isWarning: isWarning };
+  var api = {
+    render: render, setTimes: setTimes, fmt: fmt, isWarning: isWarning,
+    WARNING_THRESHOLD: WARNING_THRESHOLD
+  };
   root.S1 = root.S1 || {};
   root.S1.footer = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

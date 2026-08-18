@@ -27,7 +27,11 @@
     }, 1000);
   }
 
-  function stop() { if (handle) { clearInterval(handle); handle = null; } }
+  // Restoring the one-shot latch here (not just in tick()) matters because
+  // start()/stop() and S1.state.reset() are both public with no guarantee
+  // of single use; without this, a second start() after a stop() would
+  // silently never report expiry again even though the clock is above zero.
+  function stop() { expired = false; if (handle) { clearInterval(handle); handle = null; } }
 
   var api = { start: start, stop: stop, tick: tick };
   root.S1 = root.S1 || {};
