@@ -29,8 +29,12 @@
   // #intervals checkbox adds `isVisible` — SI appears ALONGSIDE conventional
   // units, it does not replace them. Verified live: 117 third-column cells,
   // all hidden with the checkbox clear.
-  function tableMarkup(rows, hits) {
-    var vis = si ? " isVisible" : "";
+  // The optional third argument lets callers (tests) force the SI-visible
+  // state without going through mount()'s checkbox; paint() below omits it
+  // and falls back to the module-level `si` set by the real checkbox.
+  function tableMarkup(rows, hits, siOn) {
+    var on = arguments.length > 2 ? !!siOn : si;
+    var vis = on ? " isVisible" : "";
     return '<table id="labTable"><thead><tr>' +
              '<th class="table-cell-header">' + activeTab + '</th>' +
              '<th class="table-cell-header2">Reference Range</th>' +

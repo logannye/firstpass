@@ -52,8 +52,26 @@ test('a search query never removes rows from the rendered table', () => {
   assert.match(some, /class="[^"]*searched/);
 });
 
-test('the SI column is always rendered, only its visibility toggles', () => {
-  const html = labs.tableMarkup(ROWS, []);
-  // three cells per data row, whatever the checkbox state
-  assert.ok(/table-cell-3/.test(html), 'the SI column must exist in the markup');
+// Replaces the single-state version of this test (fix round 1): that one
+// only ever exercised si=false (tableMarkup() closes over the module-level
+// `si`, and the tests never call mount() to flip it), since its 2-arg call
+// falls back to that default. Its name promised both checkbox states but
+// only checked the one the app happens to start in. Verified live (see
+// task-14-report.md, fix round 2) that a bug conditioning the cell on
+// `!si` — present when clear, gone when checked — passes the OLD test's
+// exact assertion (it only ever looked at the clear/si=false state) but is
+// caught here by the `on` branch below. The explicit third argument added
+// to tableMarkup() lets this test drive both states directly, and the last
+// two assertions pin "alongside conventional units, never instead of them"
+// — measured on the driver, previously unasserted.
+test('the SI column is rendered in both checkbox states, only isVisible toggles', () => {
+  const off = labs.tableMarkup(ROWS, [], false);
+  const on  = labs.tableMarkup(ROWS, [], true);
+  assert.match(off, /table-cell-3/, 'SI column must exist when the box is clear');
+  assert.match(on,  /table-cell-3/, 'SI column must exist when the box is checked');
+  assert.ok(!/table-cell-3[^"]*isVisible/.test(off), 'hidden when clear');
+  assert.match(on, /table-cell-3[^"]*isVisible/,     'revealed when checked');
+  // and conventional units survive in both — SI is alongside, never instead of
+  assert.match(off, /table-cell-2/);
+  assert.match(on,  /table-cell-2/);
 });
