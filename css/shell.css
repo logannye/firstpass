@@ -265,6 +265,19 @@ html.white-on-black #block, html.white-on-black #Day { color: var(--dark-accent)
 #Clock.dwarning .timeB { color: red; animation: flash 4s linear infinite; }
 @keyframes flash { 0%, 50%, 100% { opacity: 1; } 25%, 75% { opacity: 0; } }
 
+/* Task 5 debt, closed here: reference/itd-dom.html:541 has a hidden
+   .timeOverviewWarning triangle inside #TimerDiv, revealed by
+   reference/itd-inline.css:2801-2809 when #TimerDiv carries .warning
+   (js/footer.js toggles that class whenever either clock is warning).
+   Hidden by default — the driver ships it `style="display:none"` inline;
+   we do the equivalent in the stylesheet so the !important rule below can
+   override it. Rules below are verbatim from the driver. */
+.timeOverviewWarning { display: none; width: 40px; bottom: 10px; }
+/* reference/itd-dom.html:541 sizes the svg inline (style="height:30px;
+   width:30px"); the driver's own stylesheet rule only sets fill. */
+.timeOverviewWarning svg { height: 30px; width: 30px; fill: yellow; }
+#TimerDiv.warning .timeOverviewWarning { display: inline-block !important; }
+
 #cpMiddle, #cpRight { display: flex; align-items: center; }
 /* The reference driver positions the Lock button (`.lockDiv`/`#Lock`,
    reference/itd-dom.html) via fixed/absolute positioning that lands it at

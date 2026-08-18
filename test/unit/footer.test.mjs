@@ -28,7 +28,10 @@ function makeEl() {
 }
 
 function stubDom() {
-  const els = { Clock: makeEl(), timerText: makeEl(), dayTimerText: makeEl() };
+  // TimerDiv is stubbed too: setTimes toggles .warning on it (Task 9) to
+  // reveal the .timeOverviewWarning triangle, alongside the pre-existing
+  // bwarning/dwarning classes on #Clock.
+  const els = { TimerDiv: makeEl(), Clock: makeEl(), timerText: makeEl(), dayTimerText: makeEl() };
   global.document = { getElementById: (id) => els[id] };
   return els;
 }

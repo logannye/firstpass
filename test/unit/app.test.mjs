@@ -99,6 +99,11 @@ beforeEach(() => {
     header: { render() {}, setCounter() { headerSetCounterCalls++; } },
     item: { render() { itemRenderCalls++; } },
     footer: { render() {}, setTimes() {} },
+    // start() now also starts the countdown (Task 9); the tests here
+    // exercise app.js's own render-dispatch wiring, not the timer itself
+    // (that's test/unit/timer.test.mjs's job), so start()/stop() are
+    // no-ops that just need to exist so app.js's start() doesn't throw.
+    timer: { start() {}, stop() {} },
   };
 });
 

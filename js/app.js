@@ -73,6 +73,13 @@
       go(S1.state.get().currentIndex + 1);
     });
 
+    var st0 = S1.state.get();
+    S1.footer.setTimes(st0.blockSecondsRemaining, st0.daySecondsRemaining);
+    // S1.modals does not exist yet — it arrives in Task 15. alert() is a
+    // temporary stand-in for the end-of-block dialog; Task 15 Step 5 swaps
+    // this callback for S1.modals.show("timeout").
+    S1.timer.start(function () { alert("Time expired"); });
+
     refresh();
   }
 
