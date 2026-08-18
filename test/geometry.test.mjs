@@ -1,0 +1,62 @@
+import { test, before, after } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+import { chromium } from 'playwright';
+import { CHROME_SELECTORS, EXCLUDED } from './manifest.js';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const reference = JSON.parse(readFileSync(join(root, 'reference/itd-measure.json'), 'utf8'));
+
+let browser, page;
+
+before(async () => {
+  browser = await chromium.launch();
+  page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
+  await page.goto('file://' + join(root, 'index.html'));
+  // Best-effort settle wait for JS-rendered content (rail items are rendered
+  // by inline script once app.js exists). Bounded and non-fatal: on a DOM
+  // that never gets a #leftnav li (e.g. the empty Task 1 stub), this must
+  // not throw out of `before` and mask every test behind one hook timeout.
+  // Each test's own `not present in our DOM` assertion is the honest signal.
+  await page.waitForSelector('#leftnav li', { timeout: 2000 }).catch(() => {});
+  console.log(`\nGeometry gate: ${CHROME_SELECTORS.length} selectors gated, ` +
+              `${EXCLUDED.length} deliberately excluded:`);
+  for (const e of EXCLUDED) console.log(`  skip ${e.selector} — ${e.why}`);
+  console.log('');
+});
+
+after(async () => { await browser.close(); });
+
+for (const { selector, props, tol } of CHROME_SELECTORS) {
+  test(`${selector} matches reference [${props.join(', ')}]`, async () => {
+    const expected = reference[selector];
+    assert.ok(expected, `no reference entry for ${selector} — fix the manifest`);
+
+    const actual = await page.evaluate((sel) => {
+      const el = document.querySelector(sel);
+      if (!el) return null;
+      const cs = getComputedStyle(el), r = el.getBoundingClientRect();
+      const out = { w: Math.round(r.width), h: Math.round(r.height) };
+      for (const p of ['background-color','color','font-family','font-size','font-weight',
+                       'border','padding','box-shadow','text-align','opacity']) {
+        out[p] = cs.getPropertyValue(p);
+      }
+      return out;
+    }, selector);
+
+    assert.ok(actual, `${selector} not present in our DOM`);
+
+    for (const p of props) {
+      if (p === 'w' || p === 'h') {
+        const want = expected._rect[p], got = actual[p];
+        assert.ok(Math.abs(got - want) <= tol,
+          `${selector} ${p}: expected ${want}±${tol}, got ${got}`);
+      } else {
+        assert.equal(actual[p], expected[p],
+          `${selector} ${p}: expected "${expected[p]}", got "${actual[p]}"`);
+      }
+    }
+  });
+}

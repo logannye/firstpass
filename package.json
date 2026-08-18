@@ -1,0 +1,18 @@
+{
+  "name": "step1",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Replica of the 2026 USMLE Step 1 in-exam interface",
+  "scripts": {
+    "start": "python3 -m http.server 8123",
+    "test": "npm run test:unit && npm run test:geometry",
+    "test:unit": "node --test test/unit/",
+    "test:geometry": "node --test test/geometry.test.mjs",
+    "test:pixel": "node --test test/pixel.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0",
+    "pixelmatch": "^6.0.0",
+    "pngjs": "^7.0.0"
+  }
+}
