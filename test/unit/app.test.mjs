@@ -61,6 +61,11 @@ function noopEl(extra) {
 // tools.test.mjs's job); it just must not throw.
 function stubDom(rows) {
   const docListeners = {};
+  // The Notes button (js/app.js wires its click to S1.notes.toggle in
+  // start()) needs a capturing addEventListener, unlike the generic no-op
+  // buttons above, so a test can prove the click handler is really wired.
+  const noteEl = noopEl();
+  noteEl.addEventListener = function (type, fn) { if (type === 'click') noteEl._clickHandler = fn; };
   const els = {
     leftnav: noopEl(),
     itemBody: { querySelectorAll(sel) { return sel === '.its-item-tr' ? (rows || []) : []; } },
@@ -69,6 +74,7 @@ function stubDom(rows) {
     Previous: noopEl(),
     Next: noopEl(),
     Tools: noopEl(),
+    Note: noteEl,
     'tools-menu1': noopEl({ hidden: true }),
   };
   global.document = {
@@ -108,11 +114,13 @@ function makeFakeState() {
 }
 
 let railRenderCalls, itemRenderCalls, headerSetCounterCalls, annotateEnableCalls;
+let notesMountCalls, notesToggleCalls;
 
 beforeEach(() => {
   global.window = undefined;
   delete require.cache[require.resolve('../../js/app.js')];
   railRenderCalls = 0; itemRenderCalls = 0; headerSetCounterCalls = 0; annotateEnableCalls = [];
+  notesMountCalls = 0; notesToggleCalls = 0;
   global.S1 = {
     state: makeFakeState(),
     rail: { render() { railRenderCalls++; } },
@@ -133,6 +141,10 @@ beforeEach(() => {
     // so this just needs to exist so that call doesn't throw. Recorded so a
     // test can confirm it was wired to the item container specifically.
     annotate: { enable(container) { annotateEnableCalls.push(container); } },
+    // The Notes dialog (Task 12) is exercised by test/unit/notes.test.mjs,
+    // not here; start() just needs mount() to exist and toggle() to be the
+    // exact function wired to the Notes button's click.
+    notes: { mount() { notesMountCalls++; }, toggle() { notesToggleCalls++; } },
   };
 });
 
@@ -185,6 +197,19 @@ test('start() wires stem highlighting to the item container exactly once', () =>
     'S1.annotate.enable must be called exactly once, not per-refresh (that would double-bind the mouseup listener)');
   assert.equal(annotateEnableCalls[0], els.itemBody,
     'must be wired to the item container, not the rail or document');
+});
+
+test('start() mounts the notes dialog once and wires the Notes button to S1.notes.toggle', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(notesMountCalls, 1, 'S1.notes.mount must be called exactly once');
+  assert.equal(typeof els.Note._clickHandler, 'function', 'the Notes button must get a click handler');
+
+  els.Note._clickHandler();
+
+  assert.equal(notesToggleCalls, 1, 'the Notes button\'s click handler must be S1.notes.toggle');
 });
 
 test('navigating DOES re-render the item', () => {

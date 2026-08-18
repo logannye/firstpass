@@ -148,6 +148,9 @@
     refresh();
 
     S1.annotate.enable(els.item);
+
+    S1.notes.mount();
+    document.getElementById("Note").addEventListener("click", S1.notes.toggle);
   }
 
   var api = { start: start, refresh: refresh, syncRail: syncRail, go: go };

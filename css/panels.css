@@ -71,6 +71,23 @@ html.white-on-black .dialog { background-color: #000; color: #fff; border-color:
 .dialog .closeButton svg { width: 21px; height: 21px; fill: #fff; }
 .dialog .closeButton:focus { outline: 2px dotted #fff; outline-offset: 2px; }
 .dialog .closeButton:hover svg { fill: var(--chrome); stroke: #fff; }
+/* reference/itd-inline.css:2557-2563 — dark-theme close-button chrome,
+   shared by every .dialog (Notes is the first one built; Calculator/Help
+   pick this up too). Task 10 shipped the light-mode closeButton above with
+   no dark counterpart yet; this fills that in from the driver's own rule
+   rather than leaving Notes' close button chrome-blue against a black
+   dialog. Omits the driver's redundant `border-color:white` on the inner
+   svg (itd-inline.css:2552) — the svg itself has no border in this build,
+   so that sub-declaration would be a no-op either way. */
+html.white-on-black .dialog .closeButton {
+  border: 1px solid #fff; background-color: #000; color: #fff;
+}
+html.white-on-black .dialog .closeButton svg { fill: #fff; }
+html.white-on-black .dialog .closeButton:hover,
+html.white-on-black .dialog .closeButton:focus {
+  outline: 2px dotted #fff; outline-offset: 2px;
+  background-color: #000; color: #fff;
+}
 .modal-dialog { padding: 10px; }
 
 /* No #scrim rule: the driver's own tool dialogs (calculator/notes/
@@ -87,3 +104,96 @@ html.white-on-black .dialog { background-color: #000; color: #fff; border-color:
    "Media Gallery" markup in reference/itd-item-frame.txt), not the tool
    dialogs Task 15 builds. An earlier round invented a scrim here with no
    reference basis; removed rather than kept for Task 15 to build on. */
+
+/* ---- notes dialog (js/notes.js) ----
+   reference/itd-dom.html:138-149 is the driver's real Notes markup: id="Note"
+   toggles #notesContainer > #notes (class="dialog modal-dialog-container
+   notes"), and inside #notes the .handle, .modal-dialog and the two action
+   buttons are plain siblings — no wrapping flex row around the buttons
+   exists in the driver, so this build's markup mirrors that structure
+   directly rather than inventing a `.noteActions` container.
+
+   All geometry/colour below is reference/itd-panels.txt:10228-10283 (PARENT
+   COMPUTED STYLES) unless separately cited; #notes itself already inherits
+   .dialog's shared background/border/radius above. */
+#notes {
+  top: 70px; right: 24px; /* placement only, not driver-measured: the real
+    dialog is user-draggable from an initial JS-computed position we have no
+    equivalent for. Pinned top-right so it never covers the item stem. */
+  width: 381px; height: 191px; /* :10228's OUTER 381x191 used directly: this
+    project's global `* { box-sizing: border-box }` (shell.css:1) makes a
+    declared width/height the outer size, not content-box, so 375x185 here
+    would render 6px short in both dimensions. border-box then derives the
+    content box back down to 375x185 automatically via the shared .dialog's
+    3px border, matching the reference's own content-box figure. */
+}
+
+/* reference/itd-dom.html:140 — Notes' own h2 carries ITS-visually-hidden
+   (unlike Help's plain visible <h2>, itd-dom.html:219, which the generic
+   `.dialog .handle h2` rule above is for). reference/itd-panels.txt:10239
+   measures #notes .handle at 375x0 — it must contribute no height, so this
+   collapses the heading with the standard clip-to-1px sr-only technique
+   (kept in the accessibility tree, unlike display:none) instead of the
+   visible style above, which is Help's alone. #notes here (an ID selector)
+   outranks the bare-class rule regardless of source order, so this does not
+   have to touch that shared rule to win. */
+#notes .handle h2 {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* reference/itd-inline.css:757 (`.modal-dialog{}` — no padding of its own
+   in the driver) plus :141's inline `style="margin-top:40px"` and :535
+   (`#notesContainer #popup-msg{padding: 0 10px}`, folded directly into this
+   wrapper instead of adding a #popup-msg div with no other job). Overrides
+   the generic `.modal-dialog{padding:10px}` above, which would push
+   #noteBox and the two buttons below it out past #notes's own fixed 185px
+   height. */
+#notes .modal-dialog { margin-top: 40px; padding: 0 10px; }
+
+/* reference/itd-panels.txt:10247 — outer 354x106, content 348x100. Width/
+   height are the OUTER 354x106 for the same border-box reason as #notes
+   above (shell.css:1) — border-box then subtracts the 1px border + 2px
+   padding on each side to land the content box at exactly 348x100. The
+   monospace font-family and the #767676 border are both real computed
+   values in the driver (the browser's own default form-control border
+   colour there, not a stylesheet literal) rather than invented choices —
+   reproduced explicitly here since nothing guarantees an unset border
+   renders identically across browsers/engines. */
+#noteBox {
+  display: block; width: 354px; height: 106px; resize: none; overflow: auto;
+  background-color: #fff; color: #000;
+  font-family: monospace; font-size: 13.3333px;
+  border: 1px solid #767676; padding: 2px;
+}
+html.default #noteBox:focus { outline: 1px solid var(--chrome); } /* itd-inline.css:542 */
+html.white-on-black #noteBox { background-color: #000; color: #fff; } /* itd-inline.css:543 */
+
+/* reference/itd-inline.css:544-557 — ONE shared rule for both
+   `#notesContainer .saveandclose, #notesContainer .deletenote`: the driver
+   does not give Delete Note a different colour scheme (no white/chrome
+   swap), confirmed by reference/itd-panels.txt:10258-10283 measuring
+   identical background/colour/border/font for both buttons. box-sizing:
+   border-box makes the declared 120x27 the OUTER size directly, matching
+   the computed 120x27 without depending on the browser's unstated default
+   box-sizing for <button>. */
+#notes .saveandclose, #notes .deletenote {
+  box-sizing: border-box; position: absolute; width: 120px; height: 27px;
+  margin-top: 5px; padding: 5px; cursor: pointer;
+  background-color: #f0f0f0; color: #000;
+  font-family: var(--font-button); font-size: 13.3333px; font-weight: 700;
+  border: 1px solid var(--chrome); border-radius: 5px;
+}
+#notes .saveandclose { left: 12px; } /* itd-inline.css:565 */
+#notes .deletenote { right: 12px; } /* itd-inline.css:569 */
+/* itd-inline.css:560 — `#notesContainer button:not([disabled]):hover{background-color:lightgray;}` */
+#notes button:not(:disabled):hover { background-color: lightgray; }
+/* No driver dark-theme rule found for .saveandclose/.deletenote (searched
+   reference/itd-inline.css for white-on-black + saveandclose/deletenote/
+   notesContainer: no match — the only hit is #noteBox above). They are NOT
+   descendants of .modal-dialog (real markup has them as #notes's direct
+   children, siblings of .modal-dialog — itd-dom.html:144-145), so the
+   driver's `html.white-on-black .modal-dialog button` rule (itd-inline.css:
+   2519) does not reach them either. Left unstyled for dark theme rather
+   than inventing a swap: they keep the same #f0f0f0/black/chrome-border
+   look against the dialog's own dark background. Flagged, not fixed. */
