@@ -145,6 +145,83 @@ test('a note on one item never leaks into another item\'s textarea', () => {
   assert.equal(env.noteBox.value, '', 'item 2 has no note of its own and must not show item 1\'s text');
 });
 
+// Fix-round-1 regression: the exact reported repro. Notes is `position:
+// fixed` with no backdrop, so nothing stops the rail/Previous/Next from
+// navigating while it's still open — the dialog stays open, still showing
+// item 1's typed text, with S1.state.current() now pointing at item 2.
+// Before this fix, saveandclose/deletenote re-read state.current().id at
+// CLICK time, so the edit silently landed on item 2 and item 1's edit was
+// lost. state.setCurrent('q2') here simulates exactly that: a real
+// navigation without going through js/notes.js's flush() at all (that's
+// the second half of the fix, covered separately in app.test.mjs) — this
+// test proves the binding itself (part 1) holds even if flush never ran.
+test('Save and Close writes to the item Notes was OPENED for, not whatever is current at click time (navigate-while-open)', () => {
+  const env = makeDialogEnv();
+  const state = makeFakeState({}, 'q1');
+  installGlobals(state);
+  const notes = require('../../js/notes.js');
+  notes.mount();
+  notes.open(); // opens for q1
+  env.noteBox.value = 'typed on item 1';
+
+  state.setCurrent('q2'); // user navigates away; dialog stays open (no flush)
+  env.saveBtn.click();
+
+  assert.equal(state._notes.q1, 'typed on item 1',
+    'the edit must land on item 1 -- the item Notes was opened for -- not item 2');
+  assert.equal(Object.prototype.hasOwnProperty.call(state._notes, 'q2'), false,
+    'item 2 must not receive an edit that was typed for item 1');
+});
+
+test('Delete Note deletes the item Notes was OPENED for, not whatever is current at click time (navigate-while-open)', () => {
+  const env = makeDialogEnv();
+  const state = makeFakeState({ q1: 'item 1 has a note' }, 'q1');
+  installGlobals(state);
+  const notes = require('../../js/notes.js');
+  notes.mount();
+  notes.open(); // opens for q1
+
+  state.setCurrent('q2'); // user navigates away; dialog stays open (no flush)
+  env.deleteBtn.click();
+
+  assert.equal(Object.prototype.hasOwnProperty.call(state._notes, 'q1'), false,
+    'item 1\'s note -- the one Notes was opened for -- must be the one deleted');
+  assert.equal(state._setNoteCalls[0][0], 'q1', 'setNote must be called with q1, never q2');
+});
+
+test('flush() saves pending text to the item Notes was opened for and closes the dialog, even after the user has navigated away without closing it', () => {
+  const env = makeDialogEnv();
+  const state = makeFakeState({}, 'q1');
+  installGlobals(state);
+  const notes = require('../../js/notes.js');
+  notes.mount();
+  notes.open(); // opens for q1
+  env.noteBox.value = 'typed on item 1, never explicitly saved';
+
+  state.setCurrent('q2'); // this is what js/app.js's go() does BEFORE calling flush()
+
+  notes.flush();
+
+  assert.equal(state._notes.q1, 'typed on item 1, never explicitly saved',
+    'flush must persist against item 1, the item Notes was opened for');
+  assert.equal(Object.prototype.hasOwnProperty.call(state._notes, 'q2'), false);
+  assert.equal(env.dialogEl.hidden, true, 'flush must close the dialog so it can never be left open across a navigation');
+  assert.equal(syncRailCalls, 1);
+});
+
+test('flush() is a no-op when the dialog is not open', () => {
+  const env = makeDialogEnv();
+  const state = makeFakeState({}, 'q1');
+  installGlobals(state);
+  const notes = require('../../js/notes.js');
+  notes.mount(); // never opened -- el.hidden stays true
+
+  notes.flush();
+
+  assert.equal(state._setNoteCalls.length, 0, 'flush must not touch state when Notes was never opened');
+  assert.equal(syncRailCalls, 0);
+});
+
 test('Save and Close persists the typed text against the CURRENT item, closes, and syncs the rail (not a full refresh)', () => {
   const env = makeDialogEnv();
   const state = makeFakeState({}, 'q1');

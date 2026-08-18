@@ -1,6 +1,16 @@
 (function (root) {
   "use strict";
   var el = null;
+  // The item id Notes was opened FOR, captured once in open(). saveandclose/
+  // deletenote/flush must write to THIS id, never re-read S1.state.current()
+  // at click time: .dialog is `position: fixed` with no backdrop, and
+  // Previous/Next/the rail all navigate unconditionally regardless of
+  // whether Notes is open, so the user can type on item 1, click a
+  // different rail row, and still be looking at a dialog that says it's
+  // editing item 1 while current() has already moved to item 2. Reading
+  // current() at click time silently wrote (or deleted) the WRONG item's
+  // note and lost the original edit -- this is the binding fix for that.
+  var openForId = null;
 
   // reference/itd-dom.html:138-149 is the driver's real Notes markup: id="Note"
   // toggles #notesContainer > #notes (class="dialog modal-dialog-container
@@ -29,25 +39,31 @@
     document.body.appendChild(el);
 
     el.querySelector(".closeButton").addEventListener("click", close);
-    el.querySelector(".saveandclose").addEventListener("click", function () {
-      root.S1.state.setNote(root.S1.state.current().id, el.querySelector("#noteBox").value);
-      close();
-      // syncRail(), not refresh(): refresh() rebuilds the item DOM and would
-      // discard any stem highlights the user has applied (same reasoning as
-      // the s1:answer/s1:mark/s1:strike handlers in js/app.js). syncRail()
-      // still re-renders the rail — so the pencil icon updates — and saves.
-      root.S1.app.syncRail();
-    });
+    el.querySelector(".saveandclose").addEventListener("click", saveAndClose);
     el.querySelector(".deletenote").addEventListener("click", function () {
-      root.S1.state.setNote(root.S1.state.current().id, "");
+      root.S1.state.setNote(openForId, "");
       el.querySelector("#noteBox").value = "";
       close();
       root.S1.app.syncRail();
     });
   }
 
+  // Shared by the Save and Close button and flush() (called from
+  // js/app.js's go() before every navigation) — always writes to
+  // openForId, never to whatever S1.state.current() happens to be right now.
+  function saveAndClose() {
+    root.S1.state.setNote(openForId, el.querySelector("#noteBox").value);
+    close();
+    // syncRail(), not refresh(): refresh() rebuilds the item DOM and would
+    // discard any stem highlights the user has applied (same reasoning as
+    // the s1:answer/s1:mark/s1:strike handlers in js/app.js). syncRail()
+    // still re-renders the rail — so the pencil icon updates — and saves.
+    root.S1.app.syncRail();
+  }
+
   function open() {
     var st = root.S1.state.get(), q = root.S1.state.current();
+    openForId = q.id;
     el.querySelector("#noteBox").value = st.notes[q.id] || "";
     el.hidden = false;
     document.getElementById("Note").classList.add("open");
@@ -61,7 +77,17 @@
 
   function toggle() { if (el.hidden) open(); else close(); }
 
-  var api = { mount: mount, open: open, close: close, toggle: toggle };
+  // Called by js/app.js's go() before every navigation (Previous/Next/rail
+  // click all funnel through go()). If Notes is open, persists whatever is
+  // currently typed against the item it was opened for and closes it, so
+  // the dialog can never be left open — silently drifting onto the wrong
+  // item — across a navigation. Driver-consistent: classic FRED called
+  // exam.saveNotes() on navigation. No-op if Notes isn't open.
+  function flush() {
+    if (el && !el.hidden) saveAndClose();
+  }
+
+  var api = { mount: mount, open: open, close: close, toggle: toggle, flush: flush };
   root.S1 = root.S1 || {};
   root.S1.notes = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

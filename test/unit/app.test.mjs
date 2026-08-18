@@ -118,14 +118,14 @@ function makeFakeState() {
 }
 
 let railRenderCalls, itemRenderCalls, headerSetCounterCalls, annotateEnableCalls;
-let notesMountCalls, notesToggleCalls;
+let notesMountCalls, notesToggleCalls, notesFlushCalls;
 let calculatorMountCalls, calculatorToggleCalls;
 
 beforeEach(() => {
   global.window = undefined;
   delete require.cache[require.resolve('../../js/app.js')];
   railRenderCalls = 0; itemRenderCalls = 0; headerSetCounterCalls = 0; annotateEnableCalls = [];
-  notesMountCalls = 0; notesToggleCalls = 0;
+  notesMountCalls = 0; notesToggleCalls = 0; notesFlushCalls = 0;
   calculatorMountCalls = 0; calculatorToggleCalls = 0;
   global.S1 = {
     state: makeFakeState(),
@@ -149,8 +149,10 @@ beforeEach(() => {
     annotate: { enable(container) { annotateEnableCalls.push(container); } },
     // The Notes dialog (Task 12) is exercised by test/unit/notes.test.mjs,
     // not here; start() just needs mount() to exist and toggle() to be the
-    // exact function wired to the Notes button's click.
-    notes: { mount() { notesMountCalls++; }, toggle() { notesToggleCalls++; } },
+    // exact function wired to the Notes button's click. flush() is spied on
+    // separately (Fix round 1): go() must call it before every navigation
+    // so an open dialog can never silently drift onto the wrong item.
+    notes: { mount() { notesMountCalls++; }, toggle() { notesToggleCalls++; }, flush() { notesFlushCalls++; } },
     // The Calculator dialog (Task 13) is exercised by test/unit/calculator.
     // test.mjs, not here; start() just needs mount() to exist and toggle()
     // to be the exact function wired to the Calculator button's click.
@@ -247,4 +249,21 @@ test('navigating DOES re-render the item', () => {
     'the spy must be able to observe a render, or the 0-render assertions above prove nothing');
   assert.equal(railRenderCalls, 1);
   assert.equal(headerSetCounterCalls, 1);
+});
+
+// Fix round 1: Notes (position:fixed, no backdrop) could be left open while
+// the rail/Previous/Next navigated underneath it, so a pending edit could
+// silently land on the wrong item once notes.js's own click handlers
+// re-read state.current(). go() is the single choke point all of
+// Previous/Next/rail navigation funnel through, so flushing there closes
+// the gap for all three at once without duplicating the call three times.
+test('go() flushes the Notes dialog BEFORE changing the current item, so an open dialog can never drift onto the wrong item', () => {
+  stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  notesFlushCalls = 0;
+
+  app.go(1);
+
+  assert.equal(notesFlushCalls, 1, 'S1.notes.flush() must be called on every navigation');
 });

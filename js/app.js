@@ -26,7 +26,16 @@
     S1.state.save();
   }
 
-  function go(index) { S1.state.goto(index); refresh(); }
+  function go(index) {
+    // Notes (js/notes.js) is position:fixed with no backdrop, so nothing
+    // stops the rail/Previous/Next from navigating while it's still open.
+    // Flush any pending text to the item it was opened for and close it
+    // BEFORE the current item changes, or an edit typed on the old item
+    // can silently end up attributed to the new one.
+    S1.notes.flush();
+    S1.state.goto(index);
+    refresh();
+  }
 
   function start() {
     els.rail = document.getElementById("leftnav");
