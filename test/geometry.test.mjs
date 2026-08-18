@@ -60,3 +60,12 @@ for (const { selector, props, tol } of CHROME_SELECTORS) {
     }
   });
 }
+
+test('every reference selector is either gated or explicitly excluded', () => {
+  const gated = new Set(CHROME_SELECTORS.map(s => s.selector));
+  const skipped = new Set(EXCLUDED.map(s => s.selector));
+  const unaccounted = Object.keys(reference).filter(
+    (k) => !gated.has(k) && !skipped.has(k));
+  assert.deepEqual(unaccounted, [],
+    `unaccounted reference selectors (gate them or add them to EXCLUDED with a reason): ${unaccounted.join(', ')}`);
+});
