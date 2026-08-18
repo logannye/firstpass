@@ -239,7 +239,14 @@ html.white-on-black footer#ControlPanelFrameID { background-color: #000; }
 #block { height: 21px; line-height: 21px; font-size: 17.3333px; color: #fff; }
 #Day   { height: 19px; line-height: 19px; font-size: 16px;      color: #fff; }
 html.white-on-black #block, html.white-on-black #Day { color: var(--dark-accent); }
-#timerText.warning, #dayTimerText.warning { color: #ff6; font-weight: 700; }
+/* Matches reference/itd-inline.css exactly (not the brief's invented
+   #ff6/.warning-on-the-span rule, which never appears in the driver's own
+   CSS): the state class lands on #Clock as bwarning/dwarning, the color is
+   red, and it flashes rather than just changing weight. font-weight:700 is
+   deliberately not added — not found in the driver's rule either. */
+#Clock.bwarning .timeA,
+#Clock.dwarning .timeB { color: red; animation: flash 4s linear infinite; }
+@keyframes flash { 0%, 50%, 100% { opacity: 1; } 25%, 75% { opacity: 0; } }
 
 #cpMiddle, #cpRight { display: flex; align-items: center; }
 /* The reference driver positions the Lock button (`.lockDiv`/`#Lock`,

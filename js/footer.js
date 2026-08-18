@@ -34,15 +34,27 @@
       '</div>';
   }
 
+  // Threshold is an unverified guess (< 300s), carried over unchanged from
+  // the original brief — do not treat it as measured. Task 9 owns finding
+  // or explicitly assuming the driver's real value.
+  var WARNING_THRESHOLD = 300;
+
+  // Pure predicate, exported so it's directly unit-testable without a DOM.
+  function isWarning(seconds) { return seconds < WARNING_THRESHOLD; }
+
   function setTimes(blockSeconds, daySeconds) {
+    var clock = document.getElementById("Clock");
     var b = document.getElementById("timerText"), d = document.getElementById("dayTimerText");
     b.textContent = fmt(blockSeconds);
     d.textContent = fmt(daySeconds);
-    b.classList.toggle("warning", blockSeconds < 300);
-    d.classList.toggle("warning", daySeconds < 300);
+    // The reference driver (reference/itd-inline.css) puts the warning
+    // state on #Clock itself as bwarning/dwarning, not on the inner spans:
+    // `#Clock.bwarning .timeA{color:red;animation:flash ...}`.
+    clock.classList.toggle("bwarning", isWarning(blockSeconds));
+    clock.classList.toggle("dwarning", isWarning(daySeconds));
   }
 
-  var api = { render: render, setTimes: setTimes, fmt: fmt };
+  var api = { render: render, setTimes: setTimes, fmt: fmt, isWarning: isWarning };
   root.S1 = root.S1 || {};
   root.S1.footer = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
