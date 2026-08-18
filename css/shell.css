@@ -140,9 +140,17 @@ html.white-on-black header#InfoPanelFrameID { background-color: #000; }
    sees as the first `.cpButtonIcon` match. The driver's base padding is 0 3px. */
 .cpButtonIcon { padding: 0 3px; position: relative; }
 
-/* Tool buttons get the boxed 20x20 treatment instead. */
+/* Tool buttons get the boxed 20x20 treatment instead. Content-box on purpose:
+   the driver has no global box-sizing reset (reference/itd-inline.css), so
+   its 20x20/padding:4/border:1 rule yields a 30x30 box around a full-size
+   20x20 icon. Under our global border-box that same math would give a 20x20
+   box whose content area is only 10x10, halving every tool icon. Scoped to
+   just this rule — the global border-box reset stays load-bearing for the
+   rail and the boxed info panels. #Lock/#EndBlock arrive in Task 5 and
+   inherit this fix for free. */
 #TopControlPanelFrameID .cpButtonIcon,
 #Lock .cpButtonIcon, #EndBlock .cpButtonIcon {
+  box-sizing: content-box;
   width: 20px; height: 20px; margin: 5px auto; padding: 4px; border-radius: 5px;
 }
 #TopControlPanelFrameID .cpButtonIcon {
