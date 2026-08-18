@@ -16,7 +16,7 @@
       var it = items[i];
       html +=
         '<li class="' + rowClass(it, i === currentIndex) + '" data-index="' + i + '">' +
-          '<span class="navans">' + icons.svg("circle-fill") + '</span>' +
+          '<span class="navans">' + (it && it.answered ? "" : icons.svg("circle-fill")) + '</span>' +
           '<span class="navmark">' + (it && it.marked ? icons.svg("flag-fill") : "") + '</span>' +
           '<span class="navseq">' + (i + 1) + '</span>' +
           '<span class="navnotes">' + (it && it.hasNote ? icons.svg("pencil-fill") : "") + '</span>' +

@@ -38,3 +38,13 @@ test('rail numbers items from 1', () => {
   assert.match(html, /class="navseq">1</);
   assert.match(html, /class="navseq">3</);
 });
+
+test('rail renders the status dot only while an item is unanswered', () => {
+  // Matches the live driver (starttest.com), measured directly: circle-fill
+  // is present in .navans before answering and the span is emptied after.
+  const rail = require('../../js/rail.js');
+  const answeredHtml = rail.markup([{ id: 'a', answered: true }], -1);
+  const unansweredHtml = rail.markup([{ id: 'a', answered: false }], -1);
+  assert.doesNotMatch(answeredHtml, /circle-fill/, 'answered item must have no dot');
+  assert.match(unansweredHtml, /circle-fill/, 'unanswered item must show the dot');
+});

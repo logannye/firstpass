@@ -54,10 +54,11 @@ html.white-on-black #leftnav li:hover:not(.selected) {
 .navmark svg  { height: 11px; width: 11px; transform: rotate(-21deg); }
 .navnotes svg { height: 11px; width: 11px; }
 
-html.default #leftnav li.unanswered .navans svg                      { fill: var(--dot-unanswered); stroke: var(--dot-unanswered); }
-html.default #leftnav li.unanswered:hover:not(.selected) .navans svg { fill: var(--dot-hover); stroke: var(--dot-hover); }
-html.default #leftnav li.answered .navans svg                        { fill: currentColor; stroke: currentColor; }
-html.default #leftnav li.selected .navans svg                        { fill: white; stroke: white; }
+/* Default theme: currentColor alone gets black on normal rows and white on
+   the selected row (li.selected already sets color:#fff), because the dot
+   is only ever rendered while the item is unanswered (see js/rail.js) — no
+   per-state colour rule is needed here. */
+.navans svg { fill: currentColor; }
 
 html.white-on-black #leftnav li .navans svg          { fill: white; stroke: white; }
 html.white-on-black #leftnav li:hover .navans svg    { fill: black; stroke: black; }
