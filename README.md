@@ -39,6 +39,22 @@ window.STEP1_QUESTIONS = [
 
 When served over http you can also pass `?questions=path/to/items.json`.
 
+## Lab Values data
+
+`data/labvalues.js`'s four tabs (94 rows: Serum 57, Cerebrospinal 6, Blood
+24, Urine and BMI 7) are all extracted programmatically from the real
+driver's own captured DOM — `reference/itd-panels.txt`, FRAME
+`ExhibitFrame` — not hand-transcribed and not invented. An earlier version
+had only the Serum tab (32 rows) transcribed from a screenshot, with the
+other three tabs (19 rows) plausible-but-invented placeholder data; that
+was disclosed in the file's own comment but never surfaced here, so a
+reader had no way to know a third of the table wasn't driver-sourced. See
+`data/labvalues.js`'s header comment for the exact line-range citation and
+the two disclosed formatting choices (Unicode sub/superscript in place of
+the driver's inline `<span>` markup; one section-header row that also
+carries a real value, "Body Mass Index (BMI)", kept as a plain data row
+since the schema has no "bold data row" shape).
+
 ## What works
 
 Item navigation · answer selection · Mark Question · per-option strikeout ·
@@ -111,22 +127,30 @@ What the gate actually does:
    (>50%) purely within one file, proving the harness can see one at all,
    plus a true-zero check (an identical crop diffed against itself must
    read exactly 0).
-2. **Per-region report** — diffs `left-rail`/`header`/`footer` against the
-   reference and prints the percentage. There is no calibrated
-   browser-vs-browser noise floor for this environment: establishing one
-   requires a same-page A/B between the two browsers, and the
-   Claude-in-Chrome MCP extension was not connected when this gate was
-   built, so that A/B could not be run. The only assertion left on these
-   is a coarse smoke check (<50%) against total breakage, not a fidelity
-   bound.
+2. **Per-region gate** — diffs `left-rail`/`header`/`footer` against the
+   reference and asserts each stays under a calibrated threshold.
 
-Last measured: self-check 91.76%, left-rail 4.13%, header 2.61%, footer
-1.22%. Diagnostically, the diff images concentrate on text-glyph edges
-(numerals, button labels) with borders/icons/layout aligned, and the
-residual shrinks sharply as pixelmatch's own colour-distance tolerance is
-loosened (left-rail 4.13% → 1.50% going from a 0.15 to 0.8 threshold) —
-consistent with rendering noise rather than wrong CSS, but not proof of
-it. Run `npm run test:pixel` yourself and read `test/output/diff-*.png` to
+The noise floor this environment couldn't establish (the Claude-in-Chrome
+MCP extension wasn't connected when this gate was first built) was
+measured independently in review: our own page, rendered identically in
+both browsers and diffed against each other, agreed to within ~1% per
+region. That means the multi-point residual this gate measures against
+`reference/` is real, not environmental, and the per-region checks now
+assert on it — `left-rail` ≤5%, `header` ≤4%, `footer` ≤2%, each roughly
+1.5x the currently-measured value (3.15% / 2.61% / 1.22%) for headroom
+against ordinary cross-run font-rendering jitter, not to hide a known gap.
+See `test/pixel.test.mjs`'s file header for the full numbers and citation
+trail, and `css/shell.css`'s `#railHeading` comment for a real defect (an
+uncited `padding: 4px 0 0` pushing the rail heading ~3px low) that review
+round found and fixed, dropping `left-rail` from 4.13% to 3.15%.
+
+`left-rail` keeps the most headroom: per-row pixel comparison confirms the
+heading text now matches the reference exactly, and the remaining residual
+localizes to numeral glyph rendering and a 1-2px difference in the
+unanswered-dot icon whose container (`.navans`) was never captured in
+`reference/itd-measure.json` — the icon's own SVG source is byte-identical
+to the driver's, so there's no further citable fix without a live capture.
+Run `npm run test:pixel` yourself and read `test/output/diff-*.png` to
 judge.
 
 ## Fidelity

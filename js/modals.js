@@ -102,7 +102,7 @@
     // read directly off that image.
     unauthorizedbreak: {
       fullscreen: true,
-      title: "∗ ∗ ∗ Unauthorized Break ∗ ∗ ∗",
+      title: "* * * Unauthorized Break * * *",
       warn: "WARNING",
       body: "The clock for this block continues to run.",
       buttons: [{ label: "Return to Exam", action: "close" }]

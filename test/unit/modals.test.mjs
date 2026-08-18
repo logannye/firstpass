@@ -63,6 +63,18 @@ test('unauthorizedbreak is the one fullscreen kind, matching reference/step1-new
   }
 });
 
+// Fix round 1, item 1: an earlier draft used U+2217 MATHEMATICAL ASTERISK
+// OPERATOR ("∗") instead of plain ASCII "*" (U+002A) — close enough to read
+// correctly by eye against reference/step1-new-break.png, which is exactly
+// how it shipped unnoticed. Pinning the literal string so it cannot drift
+// back to a look-alike character silently.
+test('the unauthorized-break title is plain ASCII asterisks, not a look-alike character', () => {
+  assert.equal(modals.COPY.unauthorizedbreak.title, '* * * Unauthorized Break * * *');
+  for (const ch of modals.COPY.unauthorizedbreak.title) {
+    assert.ok(ch.charCodeAt(0) < 128, `non-ASCII character ${JSON.stringify(ch)} (U+${ch.charCodeAt(0).toString(16)}) in the unauthorized-break title`);
+  }
+});
+
 // mount()/show()/hide()/endBlock() all touch a real DOM (document.body,
 // getElementById) that this project has no jsdom stand-in for anywhere
 // else (see app.test.mjs's/notes.test.mjs's own notes on that). They are
