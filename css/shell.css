@@ -90,6 +90,15 @@ html.white-on-black #leftnav li:hover .navnotes svg { fill: black; }
 /* ---- main column ---- */
 #mainContainer { flex: 1 1 auto; display: flex; flex-direction: column; min-width: 0; }
 
+/* The item-content area between header and footer. Empty and unstyled
+   until this task, it collapsed to zero height, which pulled the footer up
+   directly under the header instead of pinning it to the viewport bottom —
+   not caught by the geometry gate, since footer#ControlPanelFrameID is
+   gated on [h, background-color] only, never y. flex:1 1 auto makes it
+   consume the remaining space between the two fixed-height bands, same
+   pattern as #mainContainer above. */
+#MainContainerID { flex: 1 1 auto; min-height: 0; }
+
 /* ---- header ---- */
 header#InfoPanelFrameID {
   height: var(--header-h); flex: 0 0 var(--header-h);
@@ -207,3 +216,51 @@ html.white-on-black #Next .cpButtonIcon svg { fill: var(--dark-accent); }
 #TopControlPanelFrameID { display: flex; align-items: flex-start; margin-right: 3px; gap: 5px; }
 .cpButton.open .cpButtonIcon { outline: 2px solid #fff; }
 html.white-on-black .cpButton.open .cpButtonIcon { outline-color: var(--dark-accent); }
+
+/* ---- footer ---- */
+footer#ControlPanelFrameID {
+  height: var(--footer-h); flex: 0 0 var(--footer-h);
+  background-color: var(--chrome); color: #fff;
+  display: flex; align-items: center; justify-content: space-between;
+  position: relative; user-select: none;
+}
+html.white-on-black footer#ControlPanelFrameID { background-color: #000; }
+
+#TimerDiv { display: flex; align-items: center; }
+#Clock {
+  border: 1px solid #fff; box-shadow: rgb(0, 0, 0) 0px 1px 1px 0px;
+  /* 317px total matches the reference: content 300 + padding 15 + border 2,
+     expressed as a border-box width because shell.css sets box-sizing globally. */
+  padding: 5px 5px 5px 10px; margin: 4px 8px; width: 317px;
+  background: none; color: #fff; cursor: pointer; text-align: left;
+  font-family: var(--font-shell);
+}
+#Clock:hover { background-color: var(--hover-dark); }
+#block { height: 21px; line-height: 21px; font-size: 17.3333px; color: #fff; }
+#Day   { height: 19px; line-height: 19px; font-size: 16px;      color: #fff; }
+html.white-on-black #block, html.white-on-black #Day { color: var(--dark-accent); }
+#timerText.warning, #dayTimerText.warning { color: #ff6; font-weight: 700; }
+
+#cpMiddle, #cpRight { display: flex; align-items: center; }
+/* The reference driver positions the Lock button (`.lockDiv`/`#Lock`,
+   reference/itd-dom.html) via fixed/absolute positioning that lands it at
+   the footer's true horizontal center (measured Lock-label x≈673-699,
+   centre≈686, vs footer centre 693.5) — not via flex `justify-content:
+   space-between` among #TimerDiv/#cpMiddle/#cpRight, which instead
+   distributes #cpMiddle according to the *relative widths* of its two
+   siblings and lands it ~130px too far right (measured centre≈818).
+   Same fix as `.navContainer` in the header (Task 4): absolute-center
+   against the whole footer rather than the leftover flex space. */
+#cpMiddle {
+  position: absolute; left: 50%; transform: translateX(-50%);
+}
+/* Sizing (box-sizing, width, height, margin, padding, border-radius) for
+   #Lock/#EndBlock .cpButtonIcon already comes from the shared rule added in
+   Task 4 (content-box 20x20 + 4px padding, matching the driver's lack of a
+   global box-sizing reset). Only fill color is footer-specific; do not
+   redeclare width/height/padding/border here or it will win the cascade
+   (same specificity, later in the file) and silently undo that fix. */
+#Lock .cpButtonIcon svg { fill: #fff; }
+#EndBlock .cpButtonIcon svg { fill: var(--alert); }
+html.white-on-black #Lock .cpButtonIcon svg,
+html.white-on-black #EndBlock .cpButtonIcon svg { fill: var(--dark-accent); }
