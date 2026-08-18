@@ -1,0 +1,3114 @@
+/* ===== STYLE BLOCK ===== */
+p{}
+
+html{background-color:grey}
+#InfoPanelFrameID, #ControlPanelFrameID, img, .cpButton, .cpButtonText, .tool, #Mark, #TimerDiv, #timerText, nav, h1, h2, h3{
+	-moz-user-select: none;
+	-webkit-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	-webkit-user-drag: none;
+	user-drag: none;
+	-webkit-touch-callout: none;
+  }
+
+ /**** U I ****/
+  html { height: 100%; }
+  body { margin:0;overflow:hidden;height:100%}
+ 
+ 
+ html, body {
+  touch-action: none;
+  -ms-touch-action: none; /* For older IE/Edge */
+}
+
+#mainUI{ 
+   height: 100%;
+   
+    display: inline-block;
+    position: absolute;
+    border-left: 1px solid black;
+  
+    }
+
+
+  #mainContainer{    margin: 0; width: calc(100% - 105px);
+    margin-left:105px
+    }
+
+ html.isTimeout #mainContainer, html.break #mainContainer, html.primum:not(.tutorial) #mainContainer,html.end #mainContainer, html.startnextblock #mainContainer{width:calc(100%);margin-left:0}
+ html.primum.active #InfoPanelFrameID, html.primum.active #ControlPanelFrameID{display:none}
+ html.primum.active #ElementDisplayFrame, html.primum.active .eframeScrollWrapper, html.primum.active .eframeWrapper{height:100vh !important}
+ 
+ html.fullScreen #mainContainer{ margin: 0 !important;
+    width: calc(100%) !important;
+    margin-left: 0 !important;   
+ }
+ html.fullScreen #ElementDisplayFrameID, html.fullScreen #ElementDisplayFrame{height:100vh !important} 
+ html.fullScreen #ControlPanelFrameID, html.fullScreen #InfoPanelFrameID, html.fullScreen nav,html.fullScreen .skipLink{display:none !important;}
+ 
+  /* info panel */
+  
+  
+  #InfoPanelFrame{height:100%;width:100%;border:none;overflow:hidden;}
+  #InfoPanelFrameID:focus{outline:none}
+  #MainInfoPanelFrameID{}
+  
+  frame:focus{outline:2px solid black}
+  
+  
+  #horizontalScroll{
+ /* overflow-x: auto;
+     height: 55px;
+    overflow-y: hidden;
+    width: calc(100% - 90px);
+    text-align: right;
+    right: 30px;
+   
+    margin-left:90px;*/
+     position: absolute;
+    display: inline-flex;
+   }
+   
+    #TopControlPanelFrameID{z-index:995;right:80px  }
+  
+ #ControlPanelFrameID{
+ 
+ }
+
+ #cpLeft{   
+  display: inline-block;
+    position: fixed;
+    bottom: 1px;
+    left:10px;
+    } 
+ #cpRight{   
+  display: inline-block;
+    position: fixed;
+    bottom: 1px;
+    right: 5px;
+    }
+  #candidateName{
+  	margin:10px;
+  
+  }
+  
+  #title{
+  	position:relative;
+   }
+  
+  #ExamSection{
+  	  margin: 0;
+  }  
+ 
+#TestInfoDiv{width: fit-content;
+    max-width: 170px;
+    padding-right: 10px !important;
+    overflow:hidden;
+    }
+
+html.tutorial #TestInfoDiv{max-width:240px} 
+#TestInfo{text-align:center}
+
+html.examTimeout #TestInfoDiv, html.examTimeout #TimerDiv{display:none !important}
+
+.ItemQuestionNumber{display:inline-block;}
+#ItemQuestionNumber{margin-bottom:4px;overflow: hidden;
+    width: 110px;
+    text-overflow: ellipsis;}
+    
+html:lang(es) #Clock{width: 340px;
+    white-space: nowrap;}
+    
+#TimerDiv{width:fit-content}
+#TestInfoDiv,#TimerDiv{cursor:pointer}
+#Clock,#TestInfoDiv{
+	left: 10px;
+    margin: 4px 8px;  
+    height: 40px;
+    border: 1px solid;
+    padding: 5px 5px 5px 10px;    
+        -webkit-box-shadow: 0px 1px 1px black;
+    -moz-box-shadow: 0px 1px 1px black;
+    box-shadow: 0px 1px 1px black
+    }
+
+html.default #Clock:hover,html.default #TestInfoDiv:hover,html.default #TestInfoDiv.isToggled,html.default #Clock.isToggled{background-color:#325B77}
+html.white-on-black #Clock:hover,html.white-on-black #TestInfoDiv:hover{background-color:#325B77;border: 1px solid white;}
+
+#Clock:focus,#TestInfoDiv:focus{outline:2px dotted white;outline-offset: 2px;}
+#Clock #block{font-size:13pt}	
+#Clock #block,#Clock #Day{width:300px}
+
+html:lang(es) #Clock #block,html:lang(es) #Clock #Day{width:260px}
+
+#Clock.bwarning .timeA { color: red;  animation: flash 4s linear infinite;}
+#Clock.dwarning .timeB { color: red;  animation: flash 4s linear infinite;}
+
+#NSAStitle{
+    margin-top: 38px;
+    margin-left: 5px;
+    display: inline-block;
+    vertical-align: top;
+	width:200px;
+}
+
+ @keyframes flash {
+            0%, 50%, 100% {
+               opacity: 1;
+            }
+            25%, 75% {
+               opacity: 0;
+            }
+         }
+      
+
+
+/*html.primum #block{visibility:hidden}*/
+
+.clockicon{
+	position: relative;
+	top: 4px;
+}
+.infoicon{vertical-align:top;display:inline-block}
+
+  #TimeCell{}
+  #timerText{
+	  display: inline-block;
+  }
+      
+  #Mark, #numItems{
+	  cursor: pointer;
+	  font-size:12pt;
+
+  }
+  
+  .markBox{display: inline-block;vertical-align:middle;}
+  .markBox svg{height:18px;width:18px}
+  html.default .markBox svg{fill:white}
+  #markText{display:block;position:absolute;left:-9999px}
+  #markon_review {   
+		line-height: 12px;
+	  font-weight: 900;
+	  cursor:pointer;
+   }
+    
+  .liteTimer{}
+  .hiddenQuestion{visibilty:hidden}
+  
+  .navButtons{    display: inline-block;
+    position: absolute;
+    width: 50px;}
+  
+
+  /* info panel end */
+ html.default nav{  background-color: white;}
+ html.white-on-black nav{background-color:black;color:white;border-right-color:#94EAFF}
+  
+  nav{    width: 104px;
+    display: inline-block;
+    position: absolute;
+    top: 0;
+    height: calc(100%);
+
+    border-right: 1px solid black;
+    overflow:auto;
+    }
+
+ html.isTimeout nav, html.break nav, html.primum.active nav, html.primum:not(.tutorial) nav,html.end nav{display:none}
+ html.break #ControlPanelFrameID{display:none}
+ 
+nav ol{ 
+   margin-left: 0px;
+    padding: 0;
+    margin-top: 5px;
+    }   
+
+    
+nav h2{
+	font-size: 10pt;
+    /* padding-left: 0px; */
+    margin: 0px;
+    text-align: center;
+   
+}
+
+nav div{display:inline-block;width:100%;}
+.navans,.navmark{width:20px;text-align:right}
+.navnotes{width:20px;text-align:left;padding-left:4px;}
+.navans{text-align:center;vertical-align:baseline}
+
+.navseq{width:27px;text-align:center;margin-left: 5px;}
+nav svg{height:10px;width:10px}
+nav .navans svg{height:7px;width:7px;vertical-align:middle;margin-top:-2.5px;}
+nav .navmark{   
+    fill: red;
+    stroke: black;
+}
+nav .navmark svg{ transform: rotate(-21deg);}
+
+nav li{cursor:pointer;height:20px;white-space: nowrap;overflow: hidden;}
+
+nav li.key{padding-left:30px}
+
+nav li.start.sequential.unanswered {
+    font-weight: bold;
+}
+
+html.default nav li:nth-child(even).itemset.sequential.unanswered:not(.selected) .navseq{
+	background-color:#e8e7e7
+}
+
+html.default nav li:nth-child(even).itemset.sequential.unanswered:not(.selected):hover .navseq{
+	background-color:#004976;color:white
+}
+
+
+
+
+nav li.itemset.start .navseq,
+nav li.itemset.middle .navseq,
+nav li.itemset.end .navseq{   
+	 border-right-width: 1px;    
+    border-right-style: solid;
+   border-left-width: 1px; 
+    border-left-style: solid;
+    opacity:1 !important;
+}
+
+nav li.itemset.middle .navseq{border-bottom: 1px solid transparent !important;}
+
+nav li:not(.selected).incomplete.itemset.middle.unanswered .navans,
+nav li:not(.selected).incomplete.itemset.end.unanswered .navans,
+nav li:not(.selected).incomplete.itemset.middle.unanswered .navseq,
+nav li:not(.selected).incomplete.itemset.end.unanswered .navseq{
+ color:#625955 !important
+}
+
+html.default nav li:not(.selected).incomplete.itemset.end.unanswered:hover .navseq{
+ color:#A9BBC6 !important;
+}
+
+li.incomplete.unanswered.locked .navans svg{margin-top:-5px;width:9px;height:9px;}
+
+html.default li.incomplete .navans svg {
+
+fill: #625955 !important;    
+stroke: #625955 !important;
+
+}
+
+html.default li.incomplete:hover .navans svg,html.default li.incomplete:focus .navans svg{
+fill: #A9BBC6 !important; 
+stroke: #A9BBC6 !important;
+}
+
+
+html.default nav li:nth-child(even).incomplete.locked .navans svg{
+fill:black;    
+stroke: black;
+}
+
+html.default nav li:nth-child(odd).incomplete.locked .navans svg{
+fill:black;    
+stroke: black;
+
+}
+
+html.default nav li:nth-child(even).incomplete.locked:hover .navans svg{
+fill:white;
+stroke:white
+}
+
+html.default nav li:nth-child(odd).incomplete.locked:hover .navans svg{
+fill:white;
+stroke:white
+
+}
+
+html.white-on-black nav li:not(.selected).incomplete.itemset.end.unanswered .navseq{color:#d6d6d6 !important }
+html.white-on-black nav li:not(.selected).incomplete.itemset.end.unanswered:hover .navseq{color:white !important}
+html.white-on-black nav li:hover .navans svg{fill:black}
+
+html.white-on-black li.incomplete .navans svg {
+
+fill: #d6d6d6;
+
+}
+
+html.white-on-black li.incomplete.locked .navans svg{fill:white;stroke:white}
+
+html.white-on-black nav li.locked:hover .navans svg {
+    stroke: black;
+    fill: black;
+}
+
+html.white-on-black li.incomplete.selected .navans svg{
+stroke:black;fill:black
+}
+
+html.white-on-black nav li:nth-child(even).incomplete.locked .navans svg{
+
+}
+html.white-on-black nav li:nth-child(odd).incomplete.locked .navans svg{
+
+}
+
+/*fb1374752*/
+html.white-on-black nav li:nth-child(even).itemset.sequential.unanswered:not(.selected) .navseq{
+	/*background-color:#e8e7e7;*/color:white
+}
+
+html.white-on-black nav li:nth-child(even).itemset.sequential.unanswered:not(.selected):hover .navseq{
+	background-color:#94EAFF;color:black !important
+}
+
+
+nav li.itemset.start .navseq{border-top-width:1px;border-top-style:solid}
+nav li.itemset.end .navseq{border-bottom-width:1px;border-bottom-style:solid}
+
+html.default nav .itemset .navseq{border-color: black;}
+html.white-on-black nav .itemset .navseq{border-color: white;}
+
+
+
+html.default nav li:nth-child(even){background-color:lightgray}
+html.white-on-black nav li:nth-child(even){background-color:#444}
+
+html.white-on-black nav li .navmark svg {stroke:white}
+html.white-on-black nav li.selected .navmark svg,html.white-on-black  nav li.selected .navmark svg, html.white-on-black nav li:hover .navmark svg  {stroke:black}
+
+html.white-on-black nav li .navnotes svg {fill:white}
+html.white-on-black nav li.selected .navnotes svg{fill:black}
+
+html.white-on-black nav li.selected .navnotes svg, html.white-on-black nav li:hover .navnotes svg{fill:black}
+html.default nav li.selected .navnotes svg{fill:white}
+html.default nav li:hover .ans svg, html.default nav li:hover .navnotes svg{fill:black}
+
+
+
+html.defult nav li:focus {
+    outline: 2px solid black;
+    border: none;
+}
+
+html.white-on-black nav li:focus {
+    outline: 2px solid white;
+    border: none;
+}
+
+html.default nav li.selected, html.default nav li:hover{background-color:#004976 !important;color:white !important; outline: 1px solid #004976;}
+html.white-on-black  nav li.selected, html.white-on-black nav li:hover{background-color:#94EAFF !important;color:black !important; outline: 1px solid #94EAFF;}
+
+html.default nav .selected .navans svg{fill:white;stroke:white}
+
+#collapsedSelect{width:120px}
+nav li.tutorial div{
+font-size:12px;
+padding-left:7px;
+}   
+
+/* element Frame */	
+#ElementDisplayFrameID{width: calc(100% - 2px);
+       margin: 0 auto;
+    padding: 0;
+    margin-left:0;
+    }
+
+  .right_panel{   
+     width: 30%;
+    right: 0;
+   /* padding-left: 10px;*/
+    position: absolute;  
+    top: 0;
+    height: 100%;
+    }
+	
+ .left_panel{   
+   width: 70%;
+    right: 0;   
+    }
+    
+	.eframeScrollWrapper{}
+
+	.exhibitCloseButton{    margin: 0 auto;
+    text-align: center;
+    display: block;}
+  html.default #ExhibitFrame{background:#D7DCED }
+  html.white-on-black #ExhibitFrame{}
+  
+  .frame{ width:99.7%;height:100%;overflow-y:auto;border:none;}
+  .eframeWrapper{position:relative;overflow-y:hidden;z-index:0}
+  
+  html.uiCollapsed #ElementDisplayFrameID{display:none}
+ 
+  /* control Panel */
+  #ControlPanelFrame{height:100%;width:100%;overflow-y:hidden;border:none;}
+  #ControlPanelFrameID{}
+  #ControlPanelFrameID:focus{outline:none}
+  
+  html.uiCollapsed #ControlPanelFrameID{display:none}
+  #cpContainer{width: 100%;vertical-align: middle;}  
+ 
+  #cpLeft,#cpRight{display:flex;list-style: none;}
+    
+  .cpButton{display:none;visibility:hidden}
+  .cpButton:disabled,
+.cpButton[disabled]{opacity:.5;cursor:default}
+  
+ html.default .cpButton:disabled:hover, html.default .cpButton:disabled:focus{outline:none;background:#004976} 
+ html.white-on-black .cpButton:disabled:hover, html.white-on-black .cpButton:disabled:focus{outline:none;background:black} 
+  
+  .control-panel-toggle{display: none;}
+	#cpLeft li,#cpRight li{flex-direction: row;}
+   
+  
+  #LegendBox{ margin-top:3px}
+  
+  .reviewCPLeft{
+	  left: 10px;
+	  width: calc(50%);
+	  position: fixed;
+	  height: 30px;
+  }
+  
+  .reviewCPRight{
+	  right: 0px;
+	  text-align:right;
+	  position: fixed;
+	  height: 30px;
+  }
+	
+  .reviewCP{    
+	  width: 100%;
+	  display: inline-block;
+	  position: relative;
+	  height: 100%;
+	  }
+ 
+ .reviewCPRight{
+  
+	  margin:0 5px;
+	  width: 40%
+  }
+  
+
+  .cpButtonText{display:inline-block;}
+  .cpButtonIcon{padding:0 3px;}
+
+
+.navContainer{
+position: absolute;
+    margin-top: 0px;
+    display: inline-block;
+    top: 0;
+    text-align: center;
+    width: 187px;
+    margin-left: -45px;
+    left: 50%;
+ }
+
+html.isTimeout .navContainer{margin-left:-90px;}
+
+
+ /* end control */
+
+
+ /* notes */
+
+ 
+.noteBox{width:100%;height:100px}
+
+#notesContainer {
+   	position:fixed;
+   	height: 190px;
+	width: 380px;
+    overflow:hidden;
+    z-index:997;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    right: 10px;
+    box-shadow: 0 0 3px 2px darkgrey;
+	bottom:65px;
+}
+
+#notesContainer #popup-msg{padding: 0 10px}
+#notesContainer h2{}
+
+html.default #notesContainer .modal-dialog-container{
+background-color:#d6dcec !important
+}
+
+html.default #noteBox:focus{outline:1px solid #004976}
+html.white-on-black #noteBox{background-color:black;color:white}
+#notesContainer .saveandclose,#notesContainer .deletenote{   
+    cursor: pointer;
+    padding: 5px;
+    border-collapse: collapse;
+    border-radius: 5px;
+    width: 120px;
+    display: block;
+    margin-top: 5px;
+   	border:1px solid #004976;
+    position: absolute;
+    color:black;
+    font-weight:bold;
+    background:rgb(240, 240, 240);
+}
+
+#notesContainer button:disabled {
+    cursor: default;
+}
+#notesContainer button:not([disabled]):hover{background-color:lightgray;}
+
+.saveandclose{   
+left:12px;
+}
+
+.deletenote {
+right:12px;
+}
+
+ 
+ 
+#Notes.cpButton.noteLeft:before {
+    content: '!';
+    position: absolute;
+    z-index: 997;
+    top: 5px;
+    font-size: 0.75em;
+    font-weight: 800;
+    left: 29px;
+    color: black;
+}
+
+  
+  /* pop ups */
+  
+  #alertContainer,#validationContainer{
+	  position: absolute;
+	  z-index:999;  
+	  top: 0px;
+	  display:none;
+	  font:bold 12pt;
+	  height:calc(100%);
+	  width:calc(100%);
+	  overflow:hidden; 
+  }
+  
+	#validationContainer{
+		overflow:auto !IMPORTANT;
+	}
+	
+  #popUpContainer,#calcContainer{
+	  z-index:995;  
+	  display:none;
+	  font:bold 12pt ;
+	  overflow:hidden;
+  }
+  
+
+ html.default #validationContainer{
+  	background-color:#d6dcec;
+ }
+ 
+ html.white-on-black #validationContainer{
+  	background-color:black;
+ }
+ 
+#validationContainer{
+ margin:0 auto;
+ 
+ }
+ 
+ .cinContainer{
+ margin:0 auto;
+ max-width:800px;
+ margin-top:50px;
+margin-bottom:20px;
+     font-weight: 100;
+ }
+ 
+.cinContainer #Tools {
+position: absolute;
+    top: 0;
+    right: 4px;
+
+}
+ #cin-hdg{
+
+ 	text-align:center;
+ 	padding:15px;
+
+ 
+ }
+ 
+ html.default #cin-hdg{
+  	border:2px solid red;
+   background-color:#f1dcd9;
+ color:red;
+}
+ 
+ html.white-on-black #cin-hdg{
+  	border:2px solid white;
+   background-color:black;
+ color:white;
+}
+
+ 
+.cinContainer .warning{
+	color:red;
+	text-decoration:underline;
+	font-weight:600;
+}
+
+.cinContainer h1 {
+  background-image: url("itdmedia.aspx?data=267&AUC=1&cv=&programid=267&formid=3695&language=ENU&ck=72057594037927968&urid=NBMEUSMLEReplacementUIv2_orientation/auth-warning.png");
+      background-position: center;
+          background-repeat: no-repeat;
+          
+}
+
+.icons{ 
+text-align:center;    
+}
+
+.icons > div {
+	margin:10px;
+    display: inline-block;
+    vertical-align: text-bottom;
+    text-align: center;
+    padding-top: 80px;
+    width:100px;
+}
+
+.icons .device,.icons .paper, .icons .recording, .icons .watches, .icons .talking, .icons .sharing{
+  width: 100px;
+  height: 10px;
+}
+
+.icons .paper{background-position:4px 0}
+.icons .sharing{background-position:95px 90px;width: 110px;}
+.icons .talking{background-position:185px 180px;}
+.icons .watches{background-position:280px 270px;}
+.icons .recording{background-position:370px 360px;}
+.icons .device{background-position:466px 450px;}
+  
+
+.icons .device,.icons .paper, .icons .recording, .icons .watches, .icons .talking, .icons .sharing{
+  background-image: url(itdmedia.aspx?data=267&AUC=1&cv=&programid=267&formid=3695&language=ENU&ck=72057594037927968&urid=NBMEUSMLEReplacementUIv2_orientation/RemoveProhibitedItems.png);
+  background-size: 552px;
+}
+
+.cinContainer .inner{
+border: 1px solid darkgrey;
+    width: 70%;
+    padding: 10px;
+    margin: 0 auto;
+    margin-top:50px;
+}
+
+.cinContainer .inner .left,
+.cinContainer .inner .right{width:48%;margin:0 auto;display:inline-block}
+
+.cinContainer .inner .right{
+vertical-align:top;
+}
+.cinContainer .inner .right .inputfield{
+border:1px solid;
+background:white;
+width:160px;
+display:inline-block;
+}
+.cinContainer .inner .right #cinPW{width:155px;border:none;background:none}
+.cinContainer .inner .right svg{height:18px;width:18px;vertical-align:text-bottom}
+#cinOK{background:linear-gradient(#004976, #5490CC);color:white;padding:5px}
+
+.cinContainer .inner .right #cinPW::-ms-reveal,
+.cinContainer .inner .right #cinPW::-ms-clear,
+::-ms-reveal {
+    display: none;
+}
+   
+#cinPW + span{
+    position: absolute;
+    display: inline-block;
+    margin-left: -20px;
+}   
+
+/* dragging */ 
+  .handle{	
+	  z-index:999;
+  }
+    
+  #comment .handle{height:40px;background-color:#0A8CBD}
+  #calcFrame{height:290px} 
+	  
+  @-moz-document url-prefix() {
+	 .closeButton span {
+		  top:-8px;
+		  left:2px;
+	  }
+  }
+ /* end dragging */  
+ 
+    
+  .modal-dialog iframe{width: 100%;height:100%;border:none}
+  .modal-dialog{}
+ 
+  .modal-dialog-container{position:absolute}
+  .modal-dialog {/*height:calc(98vh)*/}
+  .modal-dialog h1{display:none}
+  .modal-dialog div#popup-msg,.modal-dialog div#alert-msg,.modal-dialog p{}
+  .modal-dialog hr {display: block; height: 1px; border: 0; margin: 0; padding: 0; }
+  .modal-alertDialog-btn-group{text-align:center;border-radius: 0 0 5px 5px ;margin-top:5px}
+  
+ 
+ .CINPrompt{height:100%;width:100%;z-index:999;background-color:transparent;position:absolute;top:0;left:0}
+  .CINPrompt div{ 
+     top: 20vh; 
+    position: absolute;
+    width: 400px;
+    height: 300px;
+    border: 1px solid;
+    z-index: 999;
+    left: 50%;
+    margin-left: -200px;
+    text-align: center;
+    background-color:white;
+    }
+  
+  .CINPrompt input {
+  
+    display: block;
+   
+    width: 80%;
+    margin: 10px auto;
+}
+
+.CINPrompt button{margin:10px}
+ 
+  .modal-dialog button {
+	  margin: 0 auto; padding: 0; border: 0;
+	  padding: .6rem 2rem;
+	  display:inline-block;
+	  margin:0 15px 15px;
+	  
+  }
+
+#sessionStatusContainer{
+   height: 170px;
+    width: 537px;
+    left: 110px;
+    position: absolute;   
+    top: 66px;
+    z-index:997;
+}
+
+html:lang(es) #sessionStatusContainer {width:580px}
+
+#timeStatusContainer{
+   height: 295px;
+    width: 445px;
+    left: 110px;
+    position: absolute;   
+    bottom: 66px;
+    z-index:997;
+}
+
+html.primum #timeStatusContainer,html.primum #sessionStatusContainer  {left: 8px;}
+   
+
+.sessionstatus .handle,.timestatus .handle{background-color:white; margin:3px 9px}
+
+#status #popup-msg{
+ margin: 10px;
+	
+	
+	}
+#timestatus #popup-msg {	   
+	    height: 285px;
+	}
+html.hasTiming #timeStatusContainer {	   
+	    height: 340px;
+	}	
+html.hasTiming #timestatus #popup-msg {	   
+	    height: 330px;
+	}
+
+
+
+#sessionStatusContainer .modal-dialog{}
+
+#declinenda.alert.modal-dialog-container{height:260px}
+
+  a:focus{outline:none}
+   
+  /****Info dialogue  ****/
+  .infoPopBtn{position:absolute;right:0px;margin: 12px 5px;top:0px}
+  
+	  #infoPopUpBox { display: none; position:absolute; background-color: #5b5d5e;top: 123px; right: 22px; margin: 0; padding:6px; height:auto; width: 250px; border: 2px solid black; z-index: 700; cursor: move;}
+	  #infoPopUpBox:active, #infoPopUpBox:focus { }
+	  #infoPopUpBox > iframe { display: none; background-color: transparent; height: 100%; width:100%; border: 1px solid #e7e7e8; cursor: pointer;}
+	  a.skipLink.focused, a.skipLink:focus { 
+		  font-size: 10pt; 
+		  line-height: 13px;
+		  line-height: 0.8125rem;
+		  font-weight: 500;
+		  font-style: normal;
+		  font-family: "Open Sans", Verdana, sans-serif
+		  border-radius: 3px;
+		  display: inline-block;
+		  margin: 0;
+		  padding: 7px 9px;
+		  border: 1px solid #e2e2e2;
+		  background-color: #fff;
+		  color: #333;
+		  cursor: pointer;
+		  text-transform: uppercase;
+	  }
+  
+  /**** calc ****/
+  .calcContainer{
+ 	height:300px;
+	width:255px;
+	right:10px;
+	position:fixed;
+	display:inline-block;
+	border-radius:5px;
+	border:2px solid;
+	bottom:65px;
+    }
+  /* drop down */
+  
+  #conDropDownpop,#zoomDropDownpop,#goToDropDownpop{position:absolute;}
+  
+  #zoomDropDownpop{top:111px;left:115px;width:95px; z-index:999;}
+  #conDropDownpop{top:111px;left:55px;width:150px; z-index:999;}
+  #goToDropDownpop{top:111px;right:9px;z-index:999;height:200px;width:128px;overflow-y:auto;}
+  
+  #conDropDownpop ul,#zoomDropDownpop ul, #goToDropDownpop ul{list-style-type:none;margin:0px;padding:2px 3px}
+  #conDropDownpop ul li, #zoomDropDownpop ul li, #goToDropDownpop ul li {text-align:left;padding:0;margin:0;cursor:pointer;font:bold 10pt }
+  #conDropDownpop a, #zoomDropDownpop a, #goToDropDownpop a {text-decoration:none;}
+  #conDropDownpop ul li a:hover, #conDropDownpop ul li a:focus, #zoomDropDownpop ul li a:hover, #zoomDropDownpop ul li a:focus, #goToDropDownpop ul li a:focus, #goToDropDownpop ul li a:hover {outline:none;}
+  
+  
+  
+  /* skip to links */
+  
+	  .skipLink, a.skipLink {
+		  position: absolute;
+		   left: -9999px;
+		   z-index: 9999;
+	  }
+	  .skipLink:focus, a.skipLink:focus { 
+		  top: 0px;
+		  left: 0px;
+		  font-size: 11px; 
+		  font-size: 1rem;
+		  line-height: 13px;
+		  line-height: 1.1rem;
+		  font-weight: bold;
+		  font-style: normal;
+		  font-family: "Open Sans", Verdana, sans-serif
+		  /* top-left | top-right | bottom-right | bottom-left */
+		  border-radius: 0 0 3px 0;
+		  display: inline-block;
+		  margin: 0;
+		  padding: 7px 9px;
+		  cursor: pointer;
+		  text-transform: uppercase;
+		  outline: none;
+	  }
+  
+  #navMsg div{  
+	
+	  width: 340px;
+	  font-weight:600;
+	  border-radius:10px;
+	  padding:10px 10px 7px 10px;
+	  margin:0 auto;
+	  display:table;
+	  text-align:center;
+	  position:relative;
+		 
+  }
+  
+  nav h2{    position: absolute;}
+	#leftnav{    margin-top: 33px;}
+  
+  /* toast message */
+  .toast{ position: absolute !important;width:100% !important;z-index:999 !important;}
+  
+  .alertIcon{    padding: 0 5px;
+	  font-size: 27px;
+	  line-height: 17px;}
+  
+  .slideDown{
+	  
+	  animation-name: slideDown;
+	  -webkit-animation-name: slideDown;	
+  
+	  animation-duration: 1s;	
+	  -webkit-animation-duration: 1s;
+  
+	  animation-timing-function: ease;	
+	  -webkit-animation-timing-function: ease;
+	  animation-fill-mode: forwards; 		
+		  -webkit-animation-fill-mode: forwards; 			
+  }
+  
+  @keyframes slideDown {
+	  0% {
+		  
+		  top:-50px
+	  }
+			  
+	  100% {
+		  
+		  top:20px;
+	  }		
+  }
+  
+  @-webkit-keyframes slideDown {
+	  0% {
+		  
+		  top:-50px
+	  }
+			  
+	  100% {
+		  
+		  top:20px;
+	  }		
+  }
+  
+  .slideUp{
+	  
+	  animation-name: slideUp;
+	  -webkit-animation-name: slideUp;	
+  
+	  animation-duration: 1s;	
+	   -webkit-animation-duration: 1s;  
+		animation-fill-mode: forwards; 		
+		  -webkit-animation-fill-mode: forwards; 	
+  
+	  animation-timing-function: ease;	
+	  -webkit-animation-timing-function: ease;	
+					  
+  }
+  
+  @keyframes slideUp {
+	  
+	  0% {
+		  top:20px;
+	  }
+	  100%{
+	  
+		  visibility:hidden;
+		  top:-100px
+	  }
+			  
+			  
+  }
+  
+  @-webkit-keyframes slideUp {
+	  0% {
+		  
+		  top:20px;
+	  }
+	  100% {
+	  
+		  visibility:hidden;
+		  top:-100px
+	  }	
+  }
+  
+  
+ 
+  
+  
+  #pwDiv{outline:1px solid black;background-color:#d2d2d2}
+  
+  
+  /*** zoom, scrolling, overflow ***/
+  
+  /*enable scrolling*/
+  .ipRightContainer{overflow-x: auto;overflow-y: hidden;white-space: nowrap;top:0px;}
+   
+  html.zoom200 .tools-menu__overlay[role="menu"],html.zoom175 .tools-menu__overlay[role="menu"], html.zoom150 .tools-menu__overlay[role="menu"]{bottom: 10px}
+  
+ 
+  .show{display: inline-block; visibility: visible;}
+  .hide{display: none; visibility: hidden;}   
+   
+  .ITS-visually-hidden { position: absolute !important; clip: rect(1px 1px 1px 1px); /* IE6, IE7 */ clip: rect(1px, 1px, 1px, 1px); padding:0 !important; margin:0 !important; border:0 !important; height: 1px !important; width: 1px !important; overflow: hidden; display:block !important}
+  
+  .ITSAccessibilityDiv:focus, #accDiv:focus {outline:none}
+  
+  .noclick, #cover, #contentCover, #primumError{position:absolute;/*opacity:.4;background-color:white;*/z-index:998}
+  #cover,#contentCover{z-index:999}
+  html.default #cover,
+  html.default #contentCover{background-color:white}
+  html.white-on-black #cover,
+  html.white-on-black #contentCover{background-color:black}
+  .noclick2{z-index:995 !important; position:absolute;opacity:0;background-color:white;}
+  .noclick,.noclick2,#new,#new2,#cover,#contentCover, #primumError{height:calc(100vh) ;width:100% !important}
+   .noclickNote{width:100%}
+  #new,#new2{z-index:997; position:absolute;/*opacity:.4;*/}
+  
+  
+  /*!
+ * StyleSheet for JQuery splitter Plugin
+ * Copyright (C) 2010 Jakub Jankiewicz <http://jcubic.pl>
+ *
+ * Same license as plugin
+ */
+ 
+.splitter_panel {
+  position: relative;
+}
+.splitter_panel .vsplitter {
+    background-color: grey;
+    cursor: col-resize;
+    z-index:900;
+    width: 4px;
+}
+
+.splitter_panel .hsplitter {
+    background-color: #5F5F5F;
+    cursor: row-resize;
+    z-index: 800;
+    height: 4px;
+}
+.splitter_panel .vsplitter.splitter-invisible,
+.splitter_panel .hsplitter.splitter-invisible {
+    background: none;
+}
+.splitter_panel .vsplitter, .splitter_panel .left_panel, .splitter_panel .right_panel,
+.splitter_panel .hsplitter, .splitter_panel .top_panel, .splitter_panel .bottom_panel {
+    position: absolute;
+    overflow: auto;
+}
+.splitter_panel .vsplitter, .splitter_panel .left_panel, .splitter_panel .right_panel {
+  height: 100%;
+}
+.splitter_panel .hsplitter, .splitter_panel .top_panel, .splitter_panel .bottom_panel {
+  width: 100%;
+}
+.splitter_panel .top_panel, .splitter_panel .left_panel, .splitter_panel .vsplitter {
+   top: 0;
+}
+.splitter_panel .top_panel, .splitter_panel .bottom_panel, .splitter_panel .left_panel, .splitter_panel .hsplitter {
+   left: 0;
+}
+.splitter_panel .bottom_panel {
+   bottom: 0;
+}
+.splitter_panel .right_panel {
+   right: 0;
+}
+.splitterMask {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+}
+
+
+/* responsive */
+
+
+.tools-menu__overlay{z-index:999;
+padding-left:10px;position:absolute;bottom:18px}
+
+html:lang(es) .tools-menu__overlay{width:230px !important;}
+
+#tools-menu-btn,
+#tools-menu-btn:focus,
+#tools-menu-btn:active {  
+    border: none;
+    outline: none;
+}
+
+
+.tools-menu button.expand-btn--borderless {
+    border-color: transparent;
+    vertical-align: initial;
+    background-color: transparent;
+
+}
+
+/*.active::before{content:'*';vertical:align:middle}*/
+
+button.expand-btn {
+    border: 1px solid;
+    font-family: inherit;
+    font-size: 16px;
+    height: 40px;
+    line-height: 40px;
+    margin: 0;
+    max-width: 100%;
+    /*padding: 0 16px;*/
+    text-align: center;
+    vertical-align: middle;
+}
+.expand-btn__cell {
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+}
+
+span.expand-btn__icon {
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: inline-block;
+    vertical-align: middle;
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMjEuNiIgaGVpZ2h0PSIxMi41OCIgdmlld0JveD0iMS4zNSA1LjcgMjEuNiAxMi41OCI+PHBhdGggZD0iTTEyLjE4NiAxOC4yODVjLS40NTEtLjAwOS0uODA5LS4xNjctMS4wNzUtLjQ0MWwtOS4zMzctOS42YTEuNTI3IDEuNTI3IDAgMCAxLS40MjQtLjk5OXYtLjEwOGMuMDE1LS4zODYuMTY2LS43NDEuNDI0LTEuMDA4LjU2LS41NzMgMS41MjktLjU3IDIuMDgyIDBsOC4yOTQgOC41MyA4LjI5Mi04LjUzMmMuNTU4LS41NyAxLjUyNi0uNTcgMi4wOCAwIC4yNjUuMjcuNDE2LjYyOS40MjggMS4wMXYuMDg3Yy0uMDEyLjM5MS0uMTY1Ljc1LS40MjcgMS4wMmwtOS4zMzMgOS42YTEuNDQzIDEuNDQzIDAgMCAxLTEuMDA0LjQ0MSIvPjwvc3ZnPg==');
+  
+	height: 5.2px;
+    width: 9px;
+    background-position-y: center;
+    -ms-flex-negative: 0;
+    flex-shrink: 0;
+    margin-left: 8px; 
+}
+.expand-btn__icon {
+    -ms-flex-item-align: center;
+    -ms-grid-row-align: center;
+    align-self: center;
+    line-height: normal;
+}
+
+.expand-btn__icon:last-child {
+    margin-left: 8px;
+}
+
+#tools-colorscheme[aria-expanded="true"] .expand-btn__icon,
+button.expand-btn[aria-expanded="true"] .expand-btn__icon {
+  -webkit-transform: rotate(180deg);
+          transform: rotate(180deg);
+}
+
+span.expand-btn__arrow {
+	display: inline-block;
+	vertical-align: middle;
+	margin-left: .25rem;
+	margin-top: -4px;
+	width: 0px;
+    height: 0px;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 4px solid;
+	border-bottom: 0px;
+}
+
+#tools-colorscheme[aria-expanded="true"] .expand-btn__arrow,
+button.expand-btn[aria-expanded="true"] .expand-btn__arrow {
+    border-top: 0px;
+	border-bottom: 4px solid;
+}
+
+.tools-menu__items[role="menu"] {
+    box-sizing: border-box;
+
+    width: 190px;
+}
+li.tools-menu__item[role^="menuitem"]:not(:last-child) {
+ 
+}
+
+li.tools-menu__item.active {
+    font-weight: bold !important;
+}
+
+li.tools-menu__item[role^="menuitem"] {
+     box-sizing: border-box;
+    cursor: pointer;   
+    display: Inline-block;;
+    font-size: 0.875rem;
+    width: 100%;
+    font-weight: normal;
+    text-decoration: none;
+    margin: 0;
+    margin-top: 3px;
+    height:25px;
+    text-align:left;
+    padding-right:5px;
+}
+
+
+li.tools-menu__item[role^="menuitem"]:first-child{
+	margin-top:6px;
+	}
+li.tools-menu__item[role^="menuitem"]:last-child{
+	margin-bottom:6px
+}
+
+li.tools-menu__item[aria-selected="true"] {
+	font-weight: bold;
+}
+li.tools-menu__item[aria-selected="false"] > span.selected-arrow-right,
+li.tools-menu__item[aria-selected="false"] > span.selected-arrow-left {
+	display: none;
+}
+li.tools-menu__item[aria-selected="true"] > span.selected-arrow-left {
+	display: inline-block;
+	vertical-align: middle;
+	width: 0; 
+	height: 0; 
+	border-top: 4px solid transparent;
+	border-bottom: 4px solid transparent; 
+	border-right:4px solid; 
+}
+li.tools-menu__item[aria-selected="true"] > span.selected-arrow-right {
+	position: relative;
+	left: -.58rem;
+	top: .84rem;
+	display: inline-block;
+	vertical-align: middle;
+	width: 0; 
+	height: 0; 
+	border-top: 4px solid transparent;
+	border-bottom: 4px solid transparent;
+	border-left: 4px solid;
+}
+
+.tools-menu #tools-colorscheme[aria-expanded="true"] .tools-menu__items[role="menu"]{
+	bottom:73px;
+	left: 93px;
+}
+.tools-menu button.expand-btn--borderless[aria-expanded="true"] ~ .tools-menu__items[role="menu"]{
+ /* top: -140px;
+  left: 60px;*/
+  bottom:40px;
+
+}
+.tools-menu #tools-colorscheme[aria-expanded="true"],
+.tools-menu .expand-btn[aria-expanded="true"] {
+  border-bottom: 0;
+  font-weight:600;
+}
+
+.tools-menu__item span svg{    height: 10px;
+    width: 10px;
+    padding-left: 10px;}
+html.white-on-black .tools-menu__item span svg{fill:white;stroke:white}
+
+.tools-menu button.expand-btn--borderless[aria-expanded="true"] ~ .tools-menu__items[role="menu"]{bottom:10px;left:17px}
+
+/* responsive updates -- need to add commentsa and notes */		
+		
+.tools-menu__item.collapse{display:none}
+
+.tools-menu__item{display:inline-block;margin-left:-5px;text-overflow:ellipsis;}
+.tools-menu__item.collapse{display:none !important}
+
+.tools-menu__overlay{
+    bottom: 50px;
+    width: 200px;    
+}
+
+/*
+html.ipad #tools-zoom{display:none !important}
+*/
+
+html.ipad li[data-action="zoom200"]{display:none !important}
+
+#tools-colorscheme-menu1,#tools-colorscheme-menu2,#tools-zoom-menu1{    
+
+    right: -16px;
+    bottom: -37px;
+    text-align: right;
+   
+}
+
+
+#tools-zoom-menu1{width:65px;}
+html:not(.zoom100) #tools-zoom-menu1, html:not(.zoom100) #tools-zoom-menu1{width:72px}
+#tools-colorscheme-menu1{width:110px;bottom:16px;}
+
+li#tools-zoom.blocked{
+	cursor: default;
+    opacity: .5;
+}
+
+li#tools-zoom.blocked:hover,
+li#tools-zoom.blocked:focus,
+li.tools-menu__item[role^="menuitem"]:hover,
+li.tools-menu__item[role^="menuitem"]:focus{
+font-size: 0.875rem !important;
+font-weight: normal !important;
+background-color: transparent !important;
+}
+
+#navMsg div{ 	
+	  width: 340px;
+	  font-weight:600;
+	  border-radius:10px;
+	  padding:10px 10px 7px 10px;
+	  margin:0 auto;
+	  display:table;
+	  text-align:center;
+	  position:relative;		 
+  }
+  
+  #navMsg div.a11y-notice {
+		position: absolute !important;
+		clip: rect(1px, 1px, 1px, 1px); 
+		padding:0 !important; 
+		margin:0 !important; 
+		border:0 !important; 
+		height: 1px !important; 
+		width: 1px !important; 
+		overflow: hidden; 
+		display:block !important;
+  }
+
+/* toast message */
+.toast{ position: absolute !important;width:100% !important;z-index:999 !important;}
+
+.alertIcon{
+	padding: 0 5px;
+	font-size: 27px;
+	line-height: 17px;
+}
+  
+.slideDown{
+	animation-name: slideDown;
+	-webkit-animation-name: slideDown;	
+	animation-duration: 1s;	
+	-webkit-animation-duration: 1s;  
+	animation-timing-function: ease;	
+	-webkit-animation-timing-function: ease;
+	animation-fill-mode: forwards; 		
+	-webkit-animation-fill-mode: forwards; 			
+}
+
+@keyframes slideDown {
+	  0% {
+		  
+		  top:-50px
+	  }
+			  
+	  100% {
+		  
+		  top:20px;
+	  }		
+  }
+  
+  @-webkit-keyframes slideDown {
+	  0% {
+		  
+		  top:-50px
+	  }
+			  
+	  100% {
+		  
+		  top:20px;
+	  }		
+  }
+  
+  .slideUp{
+	  
+	  animation-name: slideUp;
+	  -webkit-animation-name: slideUp;	
+  
+	  animation-duration: 1s;	
+	   -webkit-animation-duration: 1s;  
+		animation-fill-mode: forwards; 		
+		  -webkit-animation-fill-mode: forwards; 	
+  
+	  animation-timing-function: ease;	
+	  -webkit-animation-timing-function: ease;	
+					  
+  }
+  
+  @keyframes slideUp {
+	  
+	  0% {
+		  top:20px;
+	  }
+	  100%{
+	  
+		  visibility:hidden;
+		  top:-100px
+	  }
+			  
+			  
+  }
+  
+  @-webkit-keyframes slideUp {
+	  0% {
+		  
+		  top:20px;
+	  }
+	  100% {
+	  
+		  visibility:hidden;
+		  top:-100px
+	  }	
+  }
+
+/* Dual Language Disclaimer - All */
+.DisplayLanguage {
+	min-width: 175px;
+}
+#navMsg div.dual-language-disclaimer {
+	direction:ltr; 
+	position: absolute; 
+	width: 400px; 
+	left: calc(50% - 200px);
+	font-family: "Segoe UI",sans-serif; 
+	font-weight: normal;
+	font-size: 0.8333rem; 
+	padding: .5rem; 
+	text-align:left;
+	border-radius: 0;
+}
+.toast-close { 
+	background-color: transparent;
+	font-size: .8333rem;
+	border: 0;
+	margin: 0 .15rem 0 0;
+	padding: .15rem;
+	position: absolute;
+	top: 0px; 
+	right: 0px;
+	color: #fff;
+}
+html.default .dual-language-disclaimer { background-color: #ffc000; color:#000000;  }
+
+
+/* default res */		
+
+	.tools-menu__item, .tools-menu__overlay{display:none}
+
+
+
+/*********************************************************************************************************/
+
+
+
+
+/* Athena - layout2 */ 
+
+body{font-family:"Open Sans", Verdana, sans-serif; font-size:12pt;}
+
+html:lang(ar).layout2 body{direction:rtl}
+#InfoPanelFrameID{width:calc(100%);margin:0 auto;height:61px;left:0px;top:0px;overflow:hidden;}
+
+html.default.break header#InfoPanelFrameID:before{
+      height: 70px;
+    z-index: 991;
+    position: absolute;
+    width: 100vw;
+    background-color:#d6dcec;
+    top: 0;
+    content: '';
+} 
+
+html.default.break #TopControlPanelFrameID{background-color:#004976 !important}
+html.default.break #mainUI{background-color:#d6dcec}
+html.default.startnextblock #TopControlPanelFrameID,html.default.startnextblock #ControlPanelFrameID, html.default.startnextblock #InfoPanelFrameID,html.default.break #TopControlPanelFrameID,html.default.break #InfoPanelFrameID{background-color:#d6dcec;}
+
+html:lang(ar).layout2 #InfoPanelFrameID:before{right:0px}
+  
+
+#ControlPanelFrameID{height:60px;width:calc(100%);left:0px;bottom:0px;overflow:hidden;display:block}
+
+
+#InfoPanelFrameID { z-index: 21;}
+#ControlPanelFrameID { z-index: 21; }
+
+.splitter_panel, .eframeWrapper,#ElementDisplayFrame{height:calc(100vh - 130px);}
+html.break #ElementDisplayFrameID{width:calc(96%)}
+html.break.default #ElementDisplayFrameID{    margin: 0 auto;
+    border:none !important}
+html.break.white-on-black #ElementDisplayFrameID{    margin: 0 auto;
+    outline: 1px solid #94EAFF;}
+html.break .splitter_panel {height: calc(100vh - 100px);
+    margin-top: 10px;
+   }
+html.break #ElementDisplayFrame{ margin-top: 10px;}
+html.break.zoom100 .eframeWrapper{height: calc(100vh - 82px) !Important;
+    margin-top: 10px;
+   }
+   
+.noclick {
+	opacity: .4;
+    background-color: black;
+}
+
+/*left*/
+html.layout2 #title{
+   left:10px;
+   margin:0;
+   font-size: 12pt;
+   font-weight: normal;
+   position:absolute;
+   top:15px;
+  
+}
+
+html.layout2 #ExamSection{
+  
+}
+
+html.layout2 #candidateName{
+    margin:0;
+    left:5px;
+    top:26px;
+  
+}
+
+html:lang(ar).layout2 #candidateName{right:10px}
+
+#maxselectmessage{
+    margin: 0;
+    left: 5px;
+    top: 40px;
+    position: relative;
+    display:none
+}
+
+#InfoPanelFrameID h1{
+display:inline-block;
+    font-size: 12pt;
+    margin: 0;   
+
+}
+
+html:lang(ar).layout2 #maxselectmessage{right:11px;left:auto}
+
+/*right*/
+
+
+html:lang(ar).layout2 #TestInfoDiv{left:5px;right:auto;text-align:left}
+
+#infoText{margin-left:0px}
+html:lang(ar).layout2 #infoText{margin-right:-5px;margin-left:auto}
+
+#QuestionNumber{font-weight:normal;}
+
+#TestInfoDiv:hover{cursor:pointer}
+#TimerDiv button:focus,#TestInfoDiv button:focus{outline:2px dotted white}
+
+#TestInfoDiv button, #TimerDiv button{height:40px;width:40px;}
+
+#TimerDiv.collapsed button,#TestInfoDiv.collapsed button{ margin: 18px 5px 0px;}
+#TimerDiv.collapsed button,#TestInfoDiv.collapsed button{ margin: 18px 5px 0px;}
+
+#TestInfoDiv button, #TestInfo, #TimerDiv button, #Clock{display:inline-block}
+#TimerDiv button{position: absolute;
+    margin: 10px 7px;
+    background:none;
+    border:none;}
+
+html.default #TimerDiv button svg{}
+
+
+ #WaitMessage{display:none}
+
+html.default #Mark:focus{outline:2px dotted white;}
+#Mark{
+
+  }
+  
+ #subPanel{
+    position: absolute;
+    left: 15px;
+    top: 59px;
+    line-height: 14px;
+    width: auto;
+    font-size: 12pt;
+    height:25px;
+  }
+html.layout2:lang(ar) #Mark, html.layout2:lang(ar) #numItems{
+    left: 0px !important;
+    right: inherit;
+    width:85px
+} 
+
+/* override */
+
+
+
+/* buttons */
+  
+button.cpButton{   
+    margin: 0px 5px;
+    border: none;
+    cursor: pointer;
+    margin-top: 1.5px;
+    border-collapse: collapse;  
+    position:relative;
+    width:auto;
+    height:57px;
+}
+
+html.break button.cpButton#Tools{   
+    margin: 0px 5px !important;
+    border: none !important;
+    cursor: pointer !important;
+    margin-top: 1.5px !important;
+    border-collapse: collapse !important;  
+    position:relative !important;
+    width:auto !important;
+    height:57px !important;
+}
+
+#TopControlPanelFrameID cpButton{
+margin:0;
+}
+	
+#TopControlPanelFrameID	button .cpButtonIcon, #Lock .cpButtonIcon, #EndBlockIncomplete .cpButtonIcon, #EndBlockComplete .cpButtonIcon, #Print .cpButtonIcon, #Scorereport .cpButtonIcon{
+		    width: 20px;
+    position: relative;
+    height: 20px;
+    margin: 5px auto;
+   
+    padding: 4px;
+    border-radius: 5px;
+
+	}
+
+html.default #TopControlPanelFrameID button .cpButtonIcon{ border: 1px solid white;background-color:white;}	
+html.default #Tools .cpButtonIcon span{}
+html.white-on-black #Tools .cpButtonIcon span{color:#94EAFF}
+
+button .cpButtonIcon svg, #TimerDiv svg, #TestInfoDiv svg{
+   /* fill: white;
+    stroke: black;*/
+    height: 20px;
+    width: 20px;
+    font-weight: 100;
+    stroke-width: .3;
+    
+}
+
+	button .cpButtonIcon img{
+	    position: absolute;
+    	top: -2px;
+    	left: 0px
+	}
+	button #End.cpButtonIcon img{ left:2px}
+	
+	button.Calculator .cpButtonIcon img{
+	    position: absolute;
+	    top: -3px;
+	    left: 0px;
+	}
+	html:lang(ar).layout2 .Next .cpButtonIcon img, html:lang(ar).layout2 .Previous .cpButtonIcon img{    transform: rotate(180deg);}
+
+	.cpButtonIcon,.cpButtonIcon,.cpButtonIcon{
+	 vertical-align: sub;
+	}
+	
+	.lockDiv{position:absolute;display:inline-block;bottom: 1px;text-align: center;width: 200px;margin-left:-55px;left: 50%;}
+
+#Previous, #Next {
+    margin: 1px auto;
+    padding: 9px 4px 13px;
+    top: 2px;
+    height: 56px;
+}
+    
+    #Yes{margin-left:60px}
+
+	#Previous.cpButton svg,#Next.cpButton svg,#No.cpButton svg,#Yes.cpButton svg{
+		height:30px;
+			width:30px;
+			margin-top:-3px;
+	}
+	
+	.cpButtonIcon img,.cpButtonIcon img{height:1.5rem;width:1.5rem}
+    
+	#Comment .cpButtonIcon img{
+	    top: 0px;
+    	left: 2px;
+    }
+    
+    #EndExam .cpButtonIcon img{
+	    top: -1px;    	
+    }
+    
+    #Finish .cpButtonIcon img,#FinishExam .cpButtonIcon img{
+    	top:5px;
+    	left:2px;
+    }
+    #Review .cpButtonIcon img{
+    	top:3px;
+    	left:4px;
+    }
+	
+	#Save .cpButtonIcon svg{stroke-width:0}
+
+
+/* Tools */
+ .svgCell{height:32px}
+
+/* POP UPS */
+  
+/* modal dialog container */ 
+
+.underline{text-decoration:underline}
+.alert{padding:0}
+
+
+.modal-Alertdialog #alert-hdg{    
+  display: block;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom:23px;
+  
+    padding:12px;
+  
+}
+html.zoom200 .modal-Alertdialog #timeout #alert-hdg{margin: 0;
+    height: 0;}
+
+.modal-Alertdialog #alert-hdg { 
+    margin-top:0;
+    
+}
+
+html.default .modal-Alertdialog #alert-hdg {  
+border-bottom:1px solid lightgrey;
+    background-color:#0A8CBD;
+    color:white;     
+ }
+ 
+ 
+html.default #reducedtimewarning.modal-dialog-container #alert-hdg{
+	background-image: linear-gradient(to bottom, #EE5F5b, #BD362F);
+}
+
+html.default #endblockincomplete .modal-Alertdialog #alert-hdg,html.default #reducedtimewarning .modal-Alertdialog #alert-hdg
+html.default #endblockincomplete .endblockBtn{background-color:#d54a45}
+
+html.default #endblockincomplete .endblockincompleteBtn,
+html.default #endblock .endblockBtn, html #pausealert .pauseBtn {background:linear-gradient(#5490CC, #004976);color:white}
+
+html.default #endblockincomplete .endblockincompleteBtn:hover,
+html.default #endblock .endblockBtn:hover,
+html.default #endblockincomplete .endblockincompleteBtn:focus,
+html.default #endblock .endblockBtn:focus, html.default .nextBlock:focus, html.default .nextBlock:hover {  background: linear-gradient(#004976, #5490CC);
+    color: white}
+
+html .cancelunauthorizedbreakwarningBtn,html.default .remaininblockBtn,html.default #endblockincomplete .remaininblockincompleteBtn,html.default #endblockcomplete .remaininblockBtn, html.default #pausealert .cancelpauseBtn{background:linear-gradient(#804600,#ad5f01);color:white}
+
+html .cancelunauthorizedbreakwarningBtn:hover,html.default .remaininblockBtn:hover,html.default #endblockincomplete .remaininblockincompleteBtn:hover,html.default #endblockcomplete .remaininblockBtn:hover, html.default #pausealert .cancelpauseBtn:hover{background: linear-gradient(#ad5f01,#804600);}
+
+html.default .closeReducedTimeWarning{background-color:#e17d00;color:white}
+
+#endblockincomplete #alerttext p,#endblock #alerttext p,#ftype #alerttext p{text-align:center;margin:0}
+#reducedtimewarning #alerttext{margin:0 40px}
+.modal-dialog-container#endblockincomplete{height:190px;}
+.modal-dialog-container#endblock,.modal-dialog-container#ftype{height:175px;}
+.modal-dialog-container#pausealert{height:300px;margin-left:-350px;/*   height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;*/}
+
+.modal-dialog-container#endblockincomplete .modal-btn,.modal-dialog-container#endblock .modal-btn,.modal-dialog-container#ftype .modal-btn{margin:0 50px 15px}
+
+.modal-btn:focus{outline:2px solid black;outline-offset:2px}
+
+.modal-dialog-container .endblockincompleteBtn,
+.modal-dialog-container#endblockincomplete #alert-hdg,
+.modal-dialog-container#unauthorizedbreakwarning #alert-hdg,.modal-dialog-container#ftypeincomplete #alert-hdg{background-image: linear-gradient(to bottom, #EE5F5b, #BD362F);}
+
+
+    
+    
+    
+#pause #alert-hdg{display:none !important}
+
+#saveforlater.alert,#pause.alert{font-weight:200}
+
+  .modal-dialog-container {width: 98.7%;height:calc(100% - 5px)}
+
+   .alert.modal-dialog-container{
+		    top: 20vh;
+		    height: 230px;
+		    margin-left: -350px;
+		    width: 700px;  
+		    left: 50%;
+		}
+
+#reducedtimewarning.alert{
+	height:190px;
+}
+		
+#pause.alert{		
+    height: calc(100% - 120px);
+    width: 100%;
+    top: 79px;
+    left: 0px;
+    margin: 0px;
+    border-radius: 0;
+    text-aling:center
+ }
+
+ #inactivitytimeout.alert.modal-dialog-container{
+	top: 20vh;
+    height: 56px !important;
+    min-height:56px !important;
+    margin-left: -210px;
+    width: 420px;
+    border-radius: 5px 5px 0 0;
+    left: 50%;
+    padding: 20px;
+		}
+
+
+#inactivitytimeout h1, 
+#inactivitytimeout .handle{display:none !important}
+#inactivitytimeout #alerttext{text-align:center}
+
+#unauthorizedbreak #alert-hdg, #unauthorizedbreak .handle{display:none !important} 
+#unauthorizedbreak{
+     width: 100% !important;
+    height: 100% !important;
+    top: 0 !important;
+    left: 0 !important;
+    margin: 0 !important;
+    }
+#unauthorizedbreak h1{font-size:18pt;font-weight:bold}
+#unauthorizedbreak div[data-hasbtns]{ 
+background: rgb(0,0,0);
+background-color:red;
+    height: 100%;
+    width:100%;
+    top: 0;
+    position: absolute;
+    color: white;
+}
+
+#unauthorizedbreakwarning .handle, #endblockincomplete .handle{background-color:red}
+#endblock .handle{background-color:#0A8CBD}
+
+#unauthorizedbreakwarning h1{text-align:center;background-color:red;text-align:center;color:white;margin-top:0}
+#endblock h1{text-align:center;background-color:#0A8CBD;text-align:center;color:white;margin-top:0}
+
+#unauthorizedbreakwarning #alerttext,#endblock #alerttext{text-align:center}
+#unauthorizedbreakwarning .confirmunauthorizedbreakwarningBtn{background:orange;color:white}
+#unauthorizedbreakwarning .modal-btn:first-of-type{background: linear-gradient(#C70039, red);}
+#unauthorizedbreakwarning .modal-btn:first-of-type:hover,
+#unauthorizedbreakwarning .modal-btn:first-of-type:focus{background: linear-gradient(red,#C70039);color:white}
+
+#unauthorizedbreak #alerttext{
+    text-align: center;
+   margin-top:25vh
+}
+
+.alert.modal-dialog-container#required{
+	height:185px;
+}
+
+#timeremaining #alert-hdg{background-color:#ce453f}
+.alert.modal-dialog-container#timeremaining{
+    height: 175px;
+    width: 530px;
+    margin-left: -265px;
+}
+
+#pause #alerttext{
+text-align:center;
+margin-top:15%;
+}
+
+#required #alerttext span{display: inline-flex;
+    position: absolute;
+    left: 22px;}
+    
+
+
+.alert.modal-dialog-container#end{
+	height:250px;
+}
+
+.alert.modal-dialog-container#timeout{
+ /*	height:100% !important;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;*/
+    height: calc(100vh - 122px);
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    margin: 62px 0 0 0 !important;
+}  
+
+html.zoom200 .alert.modal-dialog-container#timeout{
+	height: 72%;
+}
+
+
+html.default #timeout h1{
+background-color:#004976 !important;
+    visibility: hidden;
+}
+
+#timeout .closeButton{
+	display:none;
+}
+
+#timeout #alerttext{
+    margin-top: 5%;
+}
+
+html.zoom200 #timeout #alerttext, html.zoom200 #timeout.modal-Alertdialog #alert-hdg{
+	margin:0;
+}
+
+  #comment.modal-dialog-container {height:100%}
+#calculator.modal-dialog-container{width:98%;position:initial}
+#calculator .modal-dialog{height:280px;position:fixed;width:249px}
+
+#thankyou.alert.modal-dialog-container{
+    left: 50%;
+    margin-left: -265px;
+    top: 10%;
+	width: 530px;
+    height: 150px;
+}
+
+
+
+
+/* modal dialog */ 
+  
+  .alert .modal-dialog{
+      text-align: center;
+      margin-top: 7%;
+      width:60%;
+      margin-left:20%;
+     
+  }
+  
+   
+  
+  html:lang(ar).layout2 .alert .modal-dialog{margin-right:20%;margin-left:0}
+  
+ /* .calculator .modal-dialog{
+  	margin-top:23px
+  }
+  */
+  #comment .modal-dialog{
+   	height:100%;
+  
+  }
+
+ #comment .modal-dialog{
+   	height:100%;
+  
+  }
+  
+#labhelp .modal-dialog, #help .modal-dialog, #labvalues .modal-dialog{
+    margin: 0;
+    width: 100%;
+    height: calc(100% - 30px);
+    margin-top: 30px;
+       
+  } 
+  
+   html.default .modal-dialog button:hover,
+	  html.default .modal-dialog button:active {background-color:#a6f4ff;}
+	  html.default .modal-dialog button:focus{outline: 2px solid #003163; outline-offset: 1px;}
+	  html.default .modal-dialog hr {	}
+
+#comment h2{position: absolute !important; clip: rect(1px 1px 1px 1px); /* IE6, IE7 */ clip: rect(1px, 1px, 1px, 1px); padding:0 !important; margin:0 !important; border:0 !important; height: 1px !important; width: 1px !important; overflow: hidden; display:block !important}
+#calculator h2{ display:none; position: absolute !important; clip: rect(1px 1px 1px 1px); /* IE6, IE7 */ clip: rect(1px, 1px, 1px, 1px); padding:0 !important; margin:0 !important; border:0 !important; height: 1px !important; width: 1px !important; overflow: hidden; display:block !important}
+  
+
+/* alert -msg */
+
+#alert-msg{
+	margin-bottom:5%;
+}
+
+/* popup-msg */
+
+#calculator #popup-msg{
+
+	top:12px;
+	margin-top:9px
+}
+#help #popup-msg, #labhelp #popup-msg{ height:90% }
+
+#comment #popup-msg{
+	height: 300px;
+    width: 430px;
+    margin:0 auto;
+    margin-top:0px;
+}
+
+#whiteboard #popup-msg{
+	height:100vh;
+	top:12px;
+	margin-top:-20px
+
+}
+
+
+/* .modal-dialog-btn-group */
+
+.modal-alertDialog-btn-group{text-align:center;border-radius: 0 0 5px 5px ;margin-top:20px}
+  
+.modal-btn {
+	  margin: 0 auto; padding: 0;
+	  padding: .6rem 2rem;
+	  display:inline-block;
+	  margin:0 15px 15px;
+	  font-size:12pt !important;
+/*	  background-color:white;*/
+	  
+  }
+
+
+#comment .modal-dialog-btn-group{text-align:center}
+
+#help .modal-dialog-btn-group, #labhelp .modal-dialog-btn-group, #labvalues .modal-dialog-btn-group{
+	position: absolute;
+    bottom: 3px;
+    text-align: center;
+    width: 100%;
+}
+
+
+
+#break.modal-dialog-container{background-color:white}
+#break .handle, #break h2{display:none}
+#break #popup-msg{height:80vh}
+/******HELP****/
+
+ /* help */
+  
+ 	 #helpContainer{
+ 	 max-width:1000px; height: 800px; max-height: 100%;
+	  	position: absolute;
+	   
+	    background-color: white;
+	    border: 2px solid;	 
+    width: 1000px;
+    top: 15px;
+    left: 50%;
+    margin-left: -500px;
+    z-index:999;
+    border-radius:5px;
+    }
+    
+   html.ipad #helpContainer .notipad{display:none !important}
+    html.ipad #helpContainer .isipad{display:inline !important}
+    
+    .helpcontent{
+   	     margin: 10px;
+  		 height: calc(100% - 72px);
+   		 overflow-y:scroll;
+   		 margin:0 5px;
+    }
+    .helpcontent table{border-collapse: collapse;width: 98%;margin:10px auto;text-align:left}
+    .helpcontent table caption {
+		    font-size: 1.25em;
+		    text-align: left;
+		    margin: 5px 0;
+		}
+		
+    .helpcontent table th,.helpcontent table td{border: 1px solid;
+    border-collapse: collapse;
+    vertical-align: text-top;padding-left:10px}
+   
+    .helpcontent table tr{border:1px solid;border-collapse:collapse;}
+    
+    .helpcontent ul { list-style-type: none;}
+    .helpcontent .keyboard th{border:none;text-align:center}
+     
+    html.default .helpcontent{background:white}
+    html.white-on-black .helpcontent{background:black;color:white}
+       
+ 	#helpContainer .handle{height:40px;margin-top:-2px;background-color: #004976;
+    color: white;}
+
+	html.white-on-black #helpContainer .handle{background-color:black}
+
+	#helpContainer h2{text-align:center;margin:2px 0}
+	#helpContainer h3{text-align:center}
+
+.helpcontent > div p{padding:0 10px}
+
+#helpContainer .handle.ui-draggable-handle {
+	width: 100%;
+}
+
+#helpContainer .exhibitCloseButton {
+	margin: 0;
+}
+
+html.default #helpContainer {background:#d6dcec;color:black}
+
+html.white-on-black #helpContainer {background-color:black;color:white}
+
+                #helpContainer table {border-collapse:collapse;}
+                html.default #helpContainer table, html.default #helpContainer tr, html.default #helpContainer td {border:1px solid black; vertical-align:top;}
+                html.white-on-black #helpContainer table, html.white-on-black #helpContainer tr, html.white-on-black #helpContainer td {border:1px solid #FFF; vertical-align:top;}
+                html.default #helpContainer .topCell {background-color:#156082;color:white}
+                html.default #helpContainer .blueCell {background-color:#D9F4FB}          
+                html.white-on-black #helpContainer .default .topCell {}
+                html.white-on-black #helpContainer .default .blueCell {} 
+                html.white-on-black #helpContainer .default {display:none}
+                html.default #helpContainer .white-on-black {display:none}
+
+
+/* layout specific respsonsive */
+
+.collapse{display:none}
+
+
+/********** layout2 specific colors *********/
+ 
+/* default */
+  
+  html.default body{background-color:white;color:black}
+  html.default #InfoPanelFrameID,html.default #ControlPanelFrameID{background-color:#004976;color:white}
+ 
+  html.default #TimerDiv button:focus, html.default #TestInfoDiv button:focus {outline: 2px dotted white;}
+  html.default #TimerDiv button:hover, html.default #TestInfoDiv button:hover{}
+  html.default #TimerDiv:hover #timerText, html.default #TestInfoDiv:hover #infoText{}
+  html.default #timerText{}
+  html.default #Mark:hover{}
+  html.default .exhibitScrollWrapper{background-color:white;border:1px solid black}
+   html.default #ElementDisplayFrameID{background-color:white;    border-top: 1px solid black;
+    border-bottom: 1px solid black;}
+
+  
+  html.default .noclickPop, html.default .noclick,html.default .noclickNote{}
+    
+  html.default #GotoBox input:focus{outline:2px dotted white;outline-offset: 1px;}
+
+ 
+ /* Tools */
+ 
+
+html.default li.cpButton{color:black}
+
+html.default .tools-menu__overlay {
+	border:1px solid black;
+    background-color:white;
+    color:black;
+}
+
+html.default #tools-colorscheme-menu1,html.default #tools-colorscheme-menu2{ 
+ 	border: 1px solid black;
+    color: black;
+    background-color: white;
+}
+
+html.default .tools-menu button.expand-btn--borderless[aria-expanded="true"] ~ .tools-menu__items[role="menu"]{
+	border:1px solid black;
+	background-color:white;
+	color:white;
+
+} 
+html.default .tools-menu__button .svgCell{border:1px solid white}
+html.default .tools-menu__button .svgCell svg{stroke:white}
+html.default .tools-menu__button .expand-btn__arrow{color:white}
+
+html.default #tools-menu-btn:focus{}
+html.default .tools-menu__button:hover .svgCell svg, html.default .tools-menu__button:focus .svgCell svg{}
+
+html.default .tools-menu__item:hover,
+html.default li.tools-menu__item[role^="menuitem"]:hover, 
+html.default .tools-menu__item:hover > .cpButton,
+/*html.default html.default li.tools-menu__item[role^="menuitem"]:focus, 
+html.default .tools-menu__item:focus*/{font-weight:700;}
+
+html.default .tools-menu__item:hover,
+html.default li.tools-menu__item[role^="menuitem"]:hover, 
+html.default .tools-menu__item:hover > .cpButton{background-color:#d2d2d2;}
+
+html.default html.default li.tools-menu__item[role^="menuitem"]:focus, 
+html.default .tools-menu__item:focus{outline:1px dotted black;}
+
+html.default html.default li.tools-menu__item[role^="menuitem"]{color:black}  
+  
+ 
+ 
+ 
+  /* buttons */
+  
+	html.default .cpButtonText{color:white}
+
+	
+	html.default .cpButton,html.white-on-black .cpButton{  
+
+		background-color: transparent;
+ 	
+	}
+	
+
+	
+  html.default .cpButton:hover{    
+  outline: 1px solid black;
+    background-color: #325B77;
+    z-index:999;
+    }
+  
+  html.default .cpButton svg,
+  html.default #Calculator.cpButton svg{stroke: black;fill:black} 
+
+  html.default #Lock.cpButton svg{stroke: black;fill:white}  
+ 
+	
+  html.default #EndBlock.cpButton svg{fill:red}
+  html.default #EndBlockComplete.cpButton svg{fill:white;}
+   html.default #EndBlockIncomplete.cpButton svg{}
+	html.default #Previous.cpButton svg,html.default #Next.cpButton svg,html.default #Yes.cpButton svg,html.default #No.cpButton svg,html.default #Pause.cpButton svg,html.default #Scorereport.cpButton svg{
+		    fill: white;
+    stroke: black;
+    background-color: black;
+    border-radius: 15px;
+		
+	}
+  
+  html.default .cpButton svg{}  
+  html.default .cpButton:hover svg,	html.default #Previous.cpButton:hover svg,html.default #Next.cpButton:hover svg,html.default #Lock.cpButton:hover svg,html.default #Calculator.cpButton:hover svg, #TimerDiv button:hover svg, #TestInfoDiv button:hover svg{}   
+  
+  html.default .cpButton:hover .cpButtonText{}
+  html.default .cpButton:focus{outline:2px dotted white;}
+
+ 
+  /*  calc */
+  html.default #calcDiv{background-color:#abadae;border:1px solid black}
+  html.default button.calcButton{background-color:#c4c5c6}
+  html.default button.calcButton:hover{background-color:#59a8f7;}
+  html.default .calcHeader{background-color:#5F5F5F;}
+  html.default .output{border:1px solid black;background-color:white;}
+  html.default #closeCalculatorButton{border:1px solid white;color:white;background-color:#5F5F5F;}
+  html.default #closeCalculatorButton:hover{background-color:light grey;color:black}
+  ,html.default #closeCalculatorButton:focus, html.default button.calcButton:focus{outline: 1px dotted white;}
+
+  /* nav link */
+  html.default .skipLink:focus,html.default a.skipLink:focus { 
+		  border: 2px solid #2c6de6;
+		  background-color: rgb(255,253,166);
+		  color: #144AAD;
+  }
+ 
+  /* toast */
+  html.default #navMsg div{  
+	background-color: darkred;
+	  color:white;
+	  border: 2px solid white;
+	  padding-top: 20px;
+  }
+  
+  /* pop ups*/
+ 
+  html.default #alertContainer{}
+  
+
+
+html.default .closeButton{
+ border: 1px solid #004976;
+ background-color: #004976;
+    color: white;
+ }
+
+html.default .closeButton:hover{ }
+
+html.default #calculator .closeButton:focus, html.default #notes .closeButton:focus,html.default #sessionStatusContainer .closeButton:focus,html.default #timeStatusContainer .closeButton:focus{ 
+	  outline: 2px dotted #004976;
+	  outline-offset: 2px;
+	  }
+	  
+html.default .closeButton:focus{ 
+	  outline: 2px dotted white;
+	  outline-offset: 2px;
+	  }
+	  
+
+ 
+  html.default .closeButton svg{fill:white;border-color: white;  	 
+  	  } 
+ html.default .closeButton:hover svg{border-color: white;fill:#004976;stroke:white; 	 
+  	 }
+     .closeButton{    
+ 
+	  height: 25px;
+	  width: 25px;
+	  position: absolute;
+	  right: 15px;
+	 top: 6px;
+	border:none;
+	 cursor:pointer;
+  	  z-index:997;
+  	   border-radius: 5px;
+  	       margin: 0;
+    padding: 1px;
+	 }
+ 
+ .closeButton svg{    
+  height: 21px;
+    width: 21px;
+   
+  }	  
+  
+ .closeButton span {
+    font-size: 26px;
+    top: -9px;
+    position: absolute;
+    left: 7px;
+    color: #0A8CBD;
+     padding: 5px 0 0 5px;
+}
+
+html.default .closeButton{
+ border: 1px solid #004976;
+ background-color: #004976;
+    color: white;
+ }
+
+/* modal dialog container */ 
+
+.alert.modal-dialog-container{    
+   
+    text-align:center; 
+    font-size:12pt;
+ 
+}
+html.default .alert.modal-dialog-container{
+   border:1px solid black;
+    background-color:white;
+    color: black;
+}
+
+html.default .dialog{    
+	background-color: #d6dcec;
+    border: 3px solid #004976;
+    border-radius: 5px;
+}
+
+html.default #inactivitytimeout.alert.modal-dialog-container{
+	background-color:#d6dcec;
+	border: 3px solid grey;
+ 
+}
+
+
+
+html.default #confirmreturn.alert.modal-dialog-container div#alerttext{text-align:left}  
+html.default #confirmreturn.alert.modal-dialog-container div#alerttext svg{padding:0 10px}
+
+html.default .modal-dialog-container.calculator{background-color:#d6dcec ;}
+
+/* modal dialog */ 
+  
+  html.default #comment .modal-dialog{
+  	background-color:white;
+  
+  }
+
+html.default #labhelp .modal-dialog, html.default #help .modal-dialog{
+   
+    background-color:white;
+ } 
+
+/* alert -msg */
+
+html.default #alert-msg{
+
+}
+
+/* popup-msg */
+  
+html.default #help #popup-msg, html.default #labhelp #popup-msg{  }
+
+html.default #comment #popup-msg{
+
+}
+  
+/* .modal-dialog-btn-group */
+
+html.default #comment .modal-dialog-btn-group{}
+
+html.default #help .modal-dialog-btn-group, html.default #labhelp .modal-dialog-btn-group{
+
+}
+
+
+
+  html.default .modal-dialog button {color:black;background-color:#d2d2d2}
+html.default .modal-dialog button:focus{outline:2px dotted white}	  
+	  html.default .modal-dialog button:hover,
+	  html.default .modal-dialog button:active {background-color:#a6f4ff;}
+	  html.default .modal-dialog button:focus{outline: 2px solid #003163; outline-offset: 1px;}
+	  html.default .modal-dialog hr {	}
+
+html.default .modal-btn,html.default .modal-btn{background-color:white}
+
+html.default .modal-btn:focus{2px solid black}
+	
+/*********** layout2 contrast **************/
+html.white-on-black.layout2 #InfoPanelFrameID:before{}
+html.white-on-black.layout2 .cpButton{
+  
+}  
+
+  
+html.white-on-black.layout2 #InfoPanelFrameID:before{
+  	border-bottom: 1px solid white;
+  }
+
+  
+/**************************** Generic UI Contrast ******************************************/
+  
+/* nothing should change here, only add the styles to this section as we add new generic UI elements */
+
+  /*************white on black *************/
+  
+  html.white-on-black body {background-color:black;color:#94EAFF; }
+  html.white-on-black .frame{;background-color:black}
+  
+  html.white-on-black #cover {background-color:black;}
+  html.white-on-black .markBox{}  
+  
+  html.white-on-black #InfoPanelFrameID {background-color:black;color:#94EAFF;}
+  
+  html.white-on-black #TimerDiv, html.white-on-black #TestInfoDiv {background-color:black;color:#94EAFF;}
+  html.white-on-black #TimerDiv:hover, html.white-on-black #TestInfoDiv:hover {}
+  html.white-on-black #TestInfoDiv:hover .infoText {color:#ffff00}
+  html.white-on-black #TimerDiv:focus, html.white-on-black #TestInfoDiv:focus {outline: 2px dotted #94EAFF;}
+  html.white-on-black #ControlPanelFrameID {background-color:black;color:#94EAFF; }
+  html.white-on-black #Mark:hover{}
+  html.white-on-black #Mark:focus{outline:1px dotted #94EAFF}
+  html.white-on-black #questionDropDown{}
+  
+  html.white-on-black #ElementDisplayFrameID,html.white-on-black .exhibitScrollWrapper{background-color:black;border-top:1px solid #94EAFF;border-bottom:1px solid #94EAFF}
+  html.white-on-black #SubInfoPanelFrameID{background-color:black}
+  html.white-on-black .frame{ background-color:black}  
+  
+  html.white-on-black #testInfoToggleButton,html.white-on-black #itemInfoToggleButton{color:#94EAFF}
+    
+  html.white-on-black .cpButton .cpButtonIcon svg{fill:#94EAFF !Important}
+  html.white-on-black .cpButton:hover .cpButtonIcon svg{}
+  
+  html.white-on-black .cpButton .cpButtonIcon svg.bi-x{    fill: black !important;stroke: black !important;}
+  
+  html.white-on-black .cpButton:hover{ outline: 1px solid white;
+    background-color: #325B77;}
+   html.white-on-black .cpButton:focus{ outline: 1px solid white;
+    }
+   
+  html.white-on-black .cpButton .cpButtonText{color:#94EAFF;}
+  html.white-on-black .cpButton:hover .cpButtonText{color:white}
+  html.white-on-black .cpButton:focus,html.white-on-black .accTool:focus, html.white-on-black .tool:focus,html.white-on-black #Mark:focus {outline:2px dotted #94EAFF}
+
+html.white-on-black #TopControlPanelFrameID	button .cpButtonIcon, html.white-on-black #Lock .cpButtonIcon, html.white-on-black #EndBlockIncomplete .cpButtonIcon, html.white-on-black #EndBlockComplete .cpButtonIcon{border:1px solid #94EAFF}       
+  
+	  /* Alert popup colors */
+	  
+	  html.white-on-black .modal-dialog {
+		  color: white;
+		  background-color: black;
+		  
+	  }
+	  html.white-on-black .modal-dialog button {
+		  color: white;
+		  background-color: black;
+		  border:1px solid white
+	  }
+	  html.white-on-black .modal-dialog button:hover,
+	  html.white-on-black .modal-dialog button:active {
+		  color: black;
+		  background-color: white;
+		  
+	  }
+	  html.white-on-black .modal-dialog button:focus{outline:1px dotted white;outline-offset:2px}
+	  
+	  html.white-on-black .modal-alertDialog-btn-group button{background-color:black;color:white;border:1px solid white}
+	  html.white-on-black .modal-alertDialog-btn-group button:hover,html.white-on-black .modal-alertDialog-btn-group button:focus{background-color:white;color:black;}
+	  html.white-on-black .modal-alertDialog-btn-group button:focus{outline:2px dotted white}
+	  html.white-on-black .modal-dialog hr {/*border-top: 1px solid #505759;*/}
+
+  html.white-on-black .modal-Alertdialog #alert-hdg{background-color:black;color:white;border-bottom:1px solid white}
+  html.white-on-black .modal-dialog-container{background-color:black;border:2px solid}
+  html.white-on-black #calculator.modal-dialog-container{background-color:black;}
+  html.white-on-black #alertContainer, html.white-on-black #popUpContainer{color:white}
+  
+  html.white-on-black #calcDiv{background-color:black;border:1px solid white}
+  html.white-on-black button.calcButton{background-color:black;color:white;border:1px solid white}
+  html.white-on-black button.calcButton:hover{background-color:white;color:black;border:1px solid black}
+  html.white-on-black button.calcButton:focus{outline:1px solid white}
+  html.white-on-black .calcHeader{background-color:black;border-bottom:1px solid white}
+  html.white-on-black .output{background-color:black;color:white;border:1px solid white}
+  html.white-on-black #closeCalculatorButton{border:1px solid white;color:white;background-color:black;}
+  html.white-on-black #closeCalculatorButton:hover{background-color:white;color:black}
+  
+  
+     html.white-on-black .closeButton svg{fill:white;border-color: white;  	 
+  	  } 
+   html.white-on-black .closeButton:hover svg{border-color: white;  	 
+  	 }
+
+  html.white-on-black .closeButton{
+ border: 1px solid white;
+ background-color: black;
+    color: white;
+ }
+
+  html.white-on-black .closeButton:hover, html.white-on-black .closeButton:focus{
+	outline: 2px dotted white;
+    background-color: black;
+    color: white;
+    outline-offset: 2px;
+ }
+  
+  
+  
+  html.white-on-black .skipLink:focus,html.white-on-black a.skipLink:focus { 
+		  border: 2px solid #2c6de6;
+		  background-color: rgb(255,253,166);
+		  color: #144AAD;
+  }
+  
+  html.white-on-black #navMsg div{  
+	background-color: darkred;
+	  color:white;
+	  border: 2px solid white;
+  }
+  
+  /* tools menu */
+  html.white-on-black .tools-menu__button{color:white}
+  html.white-on-black .tools-menu__button:hover{background-color:white;color:black}
+  html.white-on-black .tools-menu__button:focus {outline:1px dotted white}
+  
+  .tools-menu__button .svgCell{border:1px solid white}
+  .tools-menu__button .svgCell svg{stroke:white}
+  .tools-menu__button .expand-btn__arrow{color:white}
+  
+  html.white-on-black li.tools-menu__item[role^="menuitem"]:focus, html.white-on-black .zoomButton:focus{outline:1px dotted white}
+  html.white-on-black li.tools-menu__item[role^="menuitem"]:hover, html.white-on-black .zoomButton:hover{font-weight:700;}
+  
+  html.white-on-black #tools-calculator.tools-menu__item:hover, html.white-on-black #tools-calculator.tools-menu__item:focus,{ border-radius: 10px 10px 0 0;}
+  html.white-on-black #tools-colorscheme.tools-menu__item:hover, html.white-on-black #tools-colorscheme.tools-menu__item:focus{ border-radius: 0 0 10px 10px;}
+  
+  html.white-on-black .tools-menu__item{}
+  html.white-on-black .zoomButton{color:white}
+  html.white-on-black .zoomButton:hover{color:black;background-color:white}
+  html.white-on-black .zoomButton:focus{outline:2px dotted white;}
+  
+  html.white-on-black .tools-menu__overlay{background-color:black;border:1px solid white}
+  
+  html.white-on-black .tools-menu__button:hover div{background-image:url('');background-size:contain;background-size: 45px 45px;}
+  
+  html.white-on-black .tools-menu__button div{background-image:url('');background-size:contain;background-size: 45px 45px;}
+  
+  html.white-on-black #conDropDownpop a, html.white-on-black #zoomDropDownpop a, html.white-on-black #goToDropDownpop a{color:white}
+  html.white-on-black #conDropDownpop a:focus, html.white-on-black #zoomDropDownpop a:focus, html.white-on-black #goToDropDownpop a:focus{outline:2px dotted black}
+  html.white-on-black #conDropDownpop a:hover, html.white-on-black #zoomDropDownpop a:hover, html.white-on-black #goToDropDownpop a:hover{background-color:black;color:white}
+  
+  html.white-on-black #zoomDropDownpop,html.white-on-black #conDropDownpop, html.white-on-black #goToDropDownpop {border:2px solid white; background-color: black;color:white}
+  html.white-on-black #questionDropDown{background-color: black;color:white}
+
+
+	html.white-on-black nav li .navans svg {fill:white}	 
+	
+	html.white-on-black nav li:not(.incomplete):hover .navans svg,
+	html.white-on-black nav li:not(.incomplete):focus .navans svg, 
+	html.white-on-black nav li.selected .navans svg,
+	html.white-on-black nav li.selected:hover .navans svg,
+	html.white-on-black nav li.selected:focus .navans svg {fill:black !important	}
+
+/* end contrast */
+ 
+ 	.zoom400 option {zoom:4}
+ 	.zoom300 option {zoom:3}
+ 	.zoom200 option {zoom:2}
+ 	.zoom150 option {zoom:1.5}
+ 	.zoom125 option {zoom:1.25}
+ 	.zoom100 option {zoom:1}
+ 
+ .zoom125 #TopControlPanelFrameID,
+ .zoom150 #TopControlPanelFrameID,
+ .zoom200 #TopControlPanelFrameID,
+ .zoom300 #TopControlPanelFrameID,
+ .zoom400 #TopControlPanelFrameID{right:5px}	
+ 	
+
+ 	.zoom200 #TopControlPanelFrameID button.cpButton,
+ 	.zoom300 #TopControlPanelFrameID button.cpButton,
+ 	.zoom400 #TopControlPanelFrameID button.cpButton{  
+ 	
+ 	   margin:1px 0 0 -25px;
+	}
+
+.zoom400 #ControlPanelFrameID{
+	display:none;
+}
+
+
+html.zoom100.notesToggled .calcContainer{
+	bottom:270px !important;
+}
+
+html.zoom125:not(.notesToggled) .calcContainer,
+html.zoom150:not(.notesToggled) .calcContainer,
+html.zoom200:not(.notesToggled) .calcContainer,
+html.zoom300:not(.notesToggled) .calcContainer,
+html.zoom400:not(.notesToggled) .calcContainer{
+/*	 bottom:3px !important*/
+}
+
+
+/*html.notesToggled.zoom125 .calcContainer,
+html.notesToggled.zoom150 .calcContainer{bottom:200px !important}*/
+
+html.notesToggled.zoom200 .calcContainer,
+html.notesToggled.zoom300 .calcContainer,
+html.notesToggled.zoom400 .calcContainer{
+	bottom:3px !important;
+/*	display:none !important;*/
+}
+
+html.notesToggled.zoom125 #notesContainer,
+html.notesToggled.zoom150 #notesContainer,
+html.notesToggled.zoom200 #notesContainer,
+html.notesToggled.zoom300 #notesContainer,
+html.notesToggled.zoom400 #notesContainer{
+/*	bottom:3px !important*/
+}
+
+.zoom200 #TopControlPanelFrameID button{position:absolute;}
+.zoom200 #TopControlPanelFrameID button#LabValues{    right: 132px;
+    width: 78px;}
+.zoom200 #TopControlPanelFrameID button#Note{    
+	right: 98px;
+    width: 60px;
+}
+.zoom200 #TopControlPanelFrameID button#Calculator{right: 50px;}
+.zoom200 #TopControlPanelFrameID button#Tools{right:-2px}
+
+.zoom200 #TopControlPanelFrameID button.cpButton:hover {z-index:999  }
+
+	.zoom200 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom300 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom400 #TopControlPanelFrameID button.cpButton .cpButtonText{  visibility:hidden;
+    vertical-align: text-top;}
+
+
+.zoom200 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom300 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom400 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom200 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom300 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom400 #TopControlPanelFrameID button.cpButton:focus .cpButtonText{
+   visibility:visible;  max-width: initial;
+    vertical-align: initial}
+
+
+.zoom125 .alert.modal-dialog-container,
+.zoom150 .alert.modal-dialog-container,
+.zoom200 .alert.modal-dialog-container{top:10vh}
+
+.zoom300 .alert.modal-dialog-container{top: 4vh;margin: 0 auto;left: 0;width: 550px;}
+.zoom400 .alert.modal-dialog-container{top: 0;width: 410px;margin: 0 auto;left: 0;}
+
+.zoom400 .alert.modal-dialog-container .modal-dialog-container#endblockincomplete .modal-btn, 
+.zoom400 .alert.modal-dialog-container .modal-dialog-container#endblock .modal-btn, 
+.zoom400 .alert.modal-dialog-container .modal-dialog-container#ftype .modal-btn{margin:0 8px}
+
+
+.zoom400 nav,.zoom300 nav{display:none}
+.zoom400 #mainContainer,.zoom300 #mainContainer{margin-left: 0;
+    width: 100%;}
+
+.zoom125 #unauthorizedbreak #alerttext,
+.zoom150 #unauthorizedbreak #alerttext,
+.zoom200 #unauthorizedbreak #alerttext,  
+.zoom300 #unauthorizedbreak #alerttext,  
+.zoom400 #unauthorizedbreak #alerttext{margin-top:10vh} 
+
+.zoom300 .navContainer,
+.zoom400 .navContainer{
+	width:160px;
+    margin-left: -90px;
+}
+
+html.zoom200 #helpContainer,
+html.zoom300 #helpContainer,
+html.zoom400 #helpContainer{
+
+    width: 99%;
+    left: .5%;
+    margin: 0;
+    top: 1vh;
+    
+    }
+
+
+	.zoom300 .left_panel,
+	.zoom400 .left_panel{   
+	   width: 50%;       
+    }
+    .zoom300 .right_panel,
+    .zoom400 .right_panel {
+	    width: 50%;
+    }
+
+.zoom300 #collapsedNav,.zoom300 #collapsedNav{}
+.zoom300 #timeStatusContainer,   
+.zoom400 #timeStatusContainer{
+	top: -5px;
+    left: 0;
+    margin: 0;
+    z-index:997;
+}    
+.zoom300 #sessionStatusContainer, 
+.zoom400 #sessionStatusContainer{
+	top: 62px;
+    left: 0;
+    margin: 0;
+    z-index:994;
+}
+
+.zoom400 .left_panel,.zoom400 .right_panel{
+	width:50%;
+
+}
+
+html.zoom200 .alert.modal-dialog-container{width:80% !important;margin-left:-40% !important; top:2vh !important;min-height:175px;}
+html.zoom300 .alert.modal-dialog-container, 
+html.zoom400 .alert.modal-dialog-container{width:99% !important;margin-left:0 !important;left:.5% !important;top:1vh !important;min-height:175px;}
+
+
+.collapse{display:none}
+
+
+
+#timeStatusContainer,#sessionStatusContainer,#InfoPanelFrameID,#ControlPanelFrameID,.exhibitScrollWrapper, #popUpContainer, #alertContainer, #helpContainer {
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10 and IE 11 */
+  user-select: none; /* Standard syntax */
+}
+
+
+#Clock{}
+
+#TimerDiv.warning{}
+#TimerDiv.warning #Clock{}
+#TimerDiv.warning .timeOverviewWarning{display:inline-block !important}
+
+.timeOverviewWarning{
+    width: 40px; 
+    bottom: 10px;
+}
+.timeOverviewWarning svg{fill:yellow}
+
+
+/* drug ad */
+
+html.fullscreenad #MainContainerID{
+
+height: 100vh;
+    width: 100vw;
+    top: 0;
+    position: absolute;
+    left: 0;
+       background-color: grey; 
+    }
+    
+html.fullscreenad #TopControlPanelFrameID, html.fullscreenad #ControlPanelFrameID, html.fullscreenad nav, html.fullscreenad #InfoPanelFrameID{
+	display:none !important;
+}
+
+html.fullscreenad .splitter_panel, html.fullscreenad .eframeWrapper, html.fullscreenad #ElementDisplayFrame{height:100vh !important;}
+
+
+html.ipad.zoom100 #TopControlPanelFrameID button.cpButton,
+html.ipad.zoom125 #TopControlPanelFrameID button.cpButton{
+    margin: 3px 0 0 -3px;
+}
+
+html.ipad.zoom150 #TopControlPanelFrameID button.cpButton{
+ margin:1px 0 0 -25px;
+ } 
+html.ipad.zoom150 #TopControlPanelFrameID button.cpButton .cpButtonText{visibility:hidden}	
+	
+
+	
+@media (max-height: 850px) {
+
+	#helpContainer{
+	top:2px;
+	max-height:95%;height:95%;
+	}
+
+}
+ 	
+@media (max-width: 1299px) {
+
+	
+ 		.zoom400 .alert.modal-dialog-container,.zoom300 .alert.modal-dialog-container,.zoom200 .alert.modal-dialog-container,.zoom150 .alert.modal-dialog-container, .zoom125 .alert.modal-dialog-container {
+		    width: 99% !important;
+		    margin: 0 .5% !important;
+		    left: 0 !important;
+		    top: 2vh !important;
+		}
+		 
+
+}
+
+@media (max-width: 1030px){
+
+
+#NSAStitle{
+  
+	  width: 165px; 
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+
+	 .left_panel{   
+	   width: 50%;       
+    }
+    .right_panel {
+	    width: 50%;
+    }
+    
+	.collapse{display:none}
+	
+	.zoom100 .zoombutton.cpButton{   
+ 	   margin: 0px 5px;
+	}
+	
+	.zoom125 .zoombutton.cpButton,.zoom150 .zoombutton.cpButton{   
+ 	   margin: 0px 0px;
+	}
+	.zoom150 .zoombutton.cpButton .cpButtonText{
+		display:none
+	}
+
+	.zoom400 .alert.modal-dialog-container,.zoom300 .alert.modal-dialog-container,.zoom200 .alert.modal-dialog-container,.zoom150 .alert.modal-dialog-container {
+    width: 99%;
+    margin: 0 .5%;
+    left: 0;
+    top: 2vh;
+	}
+	
+.zoom100 #TopControlPanelFrameID button.cpButton{margin:3px 0 0 -3px;}
+	.zoom200 .lockDiv,.zoom150 .lockDiv{    
+		width: initial;
+	    margin-left: initial;
+	    left: 390px;}
+    
+ li[data-action="zoom200"]{display:none !important}
+ 
+ 	.zoom125 #TopControlPanelFrameID button.cpButton,
+	.zoom150 #TopControlPanelFrameID button.cpButton,
+ 	.zoom200 #TopControlPanelFrameID button.cpButton,
+ 	.zoom300 #TopControlPanelFrameID button.cpButton,
+ 	.zoom400 #TopControlPanelFrameID button.cpButton{   	
+ 	   margin:1px 0 0 -25px;
+	}
+	.zoom125 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom150 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom200 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom300 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom400 #TopControlPanelFrameID button.cpButton .cpButtonText{visibility:hidden}
+	
+.zoom125 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom150 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom200 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom300 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom400 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom125 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom150 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom200 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom300 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom400 #TopControlPanelFrameID button.cpButton:focus .cpButtonText{visibility:visible}
+
+
+ #helpContainer{
+    width: 98%;
+    left: 1%;
+    margin: 0;
+ }
+
+
+}
+
+@media (max-width:  950px){
+	#NSAStitle{
+	  
+		  width: 85px; 
+	  overflow: hidden;
+	  white-space: nowrap;
+	  text-overflow: ellipsis;
+	}
+}
+
+
+
+@media (max-width: 820px) {
+	.zoom150 .collapse{display:none !important}
+	
+	.zoom100 #TopControlPanelFrameID button.cpButton,
+	.zoom125 #TopControlPanelFrameID button.cpButton,
+	.zoom150 #TopControlPanelFrameID button.cpButton,
+ 	.zoom200 #TopControlPanelFrameID button.cpButton,
+ 	.zoom300 #TopControlPanelFrameID button.cpButton,
+ 	.zoom400 #TopControlPanelFrameID button.cpButton{   	
+ 	   margin:1px 0 0 -25px;
+	}
+	.zoom125 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom150 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom200 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom300 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom400 #TopControlPanelFrameID button.cpButton .cpButtonText{visibility:hidden}
+	
+.zoom125 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom150 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom200 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom300 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom400 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom125 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom150 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom200 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom300 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom400 #TopControlPanelFrameID button.cpButton:focus .cpButtonText{visibility:visible}
+	
+.zoom200 .lockDiv,.zoom150 .lockDiv,.zoom125 .lockDiv{    
+	width: initial;
+    margin-left: initial;
+    left: 390px;}
+    
+ 
+ li[data-action="zoom200"]{display:none !important}
+ 
+}
+
+
+@media (-webkit-min-device-pixel-ratio: 1.5) , (max-width: 1400px) , (-webkit-min-device-pixel-ratio: 1.25) {
+
+	.zoom150 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom200 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom300 #TopControlPanelFrameID button.cpButton .cpButtonText,
+	.zoom400 #TopControlPanelFrameID button.cpButton .cpButtonText{visibility:hidden}
+
+.zoom150 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom200 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom300 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+.zoom400 #TopControlPanelFrameID button.cpButton:hover .cpButtonText,
+
+.zoom150 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom200 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom300 #TopControlPanelFrameID button.cpButton:focus .cpButtonText,
+.zoom400 #TopControlPanelFrameID button.cpButton:focus .cpButtonText{visibility:visible}
+
+ .zoom150 #TopControlPanelFrameID,
+ .zoom200 #TopControlPanelFrameID,
+ .zoom300 #TopControlPanelFrameID,
+ .zoom400 #TopControlPanelFrameID{right:5px}	
+ 	
+ 	.zoom150 #TopControlPanelFrameID button.cpButton,
+ 	.zoom200 #TopControlPanelFrameID button.cpButton,
+ 	.zoom300 #TopControlPanelFrameID button.cpButton,
+ 	.zoom400 #TopControlPanelFrameID button.cpButton{  
+ 	
+ 	   margin:1px 0 0 -25px;
+	}
+	
+	
+	zoom200 .lockDiv{    
+	width: initial;
+    margin-left: initial;
+    left: 390px;}
+	
+	
+}
+
+
+html.portrait #helpContainer {
+    max-width: 90vw;
+    margin-left: -5vw;
+}
+html.portrait #TopControlPanelFrameID .cpButtonText{        visibility: hidden;}
+
+
+	
+
+	html.portrait #TopControlPanelFrameID button.cpButton{   	
+ 	   /*margin:1px 0 0 -25px !important;*/
+	}
+
+
+html.labActive #contentCover{    width: 69.8% !important;}
+
+/* ===== STYLE BLOCK ===== */
+<style>/*!
+ * StyleSheet for JQuery splitter Plugin
+ * Copyright (C) 2010 Jakub Jankiewicz <http://jcubic.pl>
+ *
+ * Same license as plugin
+ */
+.splitter_panel {
+  position: relative;
+}
+.splitter_panel .vsplitter {
+    background-color: grey;
+    cursor: col-resize;
+    z-index:900;
+    width: 4px;
+}
+
+.splitter_panel .hsplitter {
+    background-color: #5F5F5F;
+    cursor: row-resize;
+    z-index: 800;
+    height: 4px;
+}
+.splitter_panel .vsplitter.splitter-invisible,
+.splitter_panel .hsplitter.splitter-invisible {
+    background: none;
+}
+.splitter_panel .vsplitter, .splitter_panel .left_panel, .splitter_panel .right_panel,
+.splitter_panel .hsplitter, .splitter_panel .top_panel, .splitter_panel .bottom_panel {
+    position: absolute;
+    overflow: auto;
+}
+.splitter_panel .vsplitter, .splitter_panel .left_panel, .splitter_panel .right_panel {
+  height: 100%;
+}
+.splitter_panel .hsplitter, .splitter_panel .top_panel, .splitter_panel .bottom_panel {
+  width: 100%;
+}
+.splitter_panel .top_panel, .splitter_panel .left_panel, .splitter_panel .vsplitter {
+   top: 0;
+}
+.splitter_panel .top_panel, .splitter_panel .bottom_panel, .splitter_panel .left_panel, .splitter_panel .hsplitter {
+   left: 0;
+}
+.splitter_panel .bottom_panel {
+   bottom: 0;
+}
+.splitter_panel .right_panel {
+   right: 0;
+}
+.splitterMask {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+}
+/* ===== STYLE BLOCK ===== */
+
+		div,input,img,body,iframe,button,p,a{touch-action: manipulation;}
+		

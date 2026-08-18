@@ -1,0 +1,3267 @@
+===== LINKED SHEETS =====
+https://www.starttest.com/ITDVersions/25.1.0.0/itdmedia.aspx?data=MTUyMjg2MzY4LDI1LjEuMC4wLDQwNDU0OCwyNjcsMzY5NSxFTlUsNzg0M0Q4REMtRDE5Qi00QkU3LTk2MUUtMzA1MzM2MDczMDkwLCw3MjA1NzU5NDAzNzkyNzk3MCwwLDAsLCwzLDEsZWRnZSwwLDAsMSwwLDEsMCwx-Ltbh8IHaZ4E%3d&cv=&programid=267&formid=3695&language=ENU&ck=72057594037927968&urid=NBMEUSMLEReplacementUIv2_orientation/TW_MG_styles.css
+
+===== IFRAME INLINE CSS (88851 chars) =====
+/* usmle nsas*/
+P {
+	MARGIN: 0in 0in 0pt
+}
+
+html:not(.nsas) body{
+	TEXT-ALIGN: left; MARGIN: 20px; padding:0; border: 0;scrolltype: normal; scrolldisplay: auto; touch-action:manipulation; font:normal normal normal 12pt/1.4 "Arial Unicode MS", Arial_for_NBME, Arial, Helvetica, "Lucida Sans Unicode", "Trebuchet MS", sans-serif; 
+}
+
+
+ html.nsas BODY {
+	TEXT-ALIGN: left; MARGIN: 20px; padding:0; border: 0; font-family:Tahoma, Geneva, sans-serif; font-size:12pt; scrolltype: normal; scrolldisplay: auto; touch-action:manipulation
+}
+
+div,input,img,body,iframe,button,p,a,span{touch-action: manipulation;}
+.ITSMultipleChoice {}
+.ITSEssay {margin:.7in .7in .2in .7in}
+.ITSDisplay {margin:.25in .25in .2in .25in}
+.ITSReadingPassage {margin-top:.35in}
+
+.ITSStem {
+MARGIN-BOTTOM: 10px; VERTICAL-ALIGN: top
+}
+
+
+.ITSSeparator
+{
+HTML: "<HR>";
+}
+
+td.its-mcol:first-of-type{min-width: 30px;}
+
+
+
+.shellFocus {
+	outline:2px dotted;
+}
+
+.ITSStem {
+	
+}
+
+.ITSStemText P {
+padding: 0px
+}
+
+.ITSStemText img {
+padding: 0px
+}
+
+.ITSStemSequence {
+VERTICAL-ALIGN: top; display-for:item;
+}
+
+.ITSMCOptionLabelText {
+TEXT-ALIGN: right; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 5px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; labeling-scheme: Letter
+}
+
+.ITSMCOptionLabelTextOn {
+TEXT-ALIGN: right; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 5px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; labeling-scheme: Letter
+}
+.ITSMCOptionLabelSeparator {
+PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 5px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; label-separator: ".";
+}
+.ITSMCOptionLabelSeparatorOn {
+PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; WIDTH: 5px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; label-separator: ".";
+}
+
+.ITSMCOptionText {
+PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px
+}
+.ITSMCOptionTextOn {
+PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; 
+}
+
+.ITSMCOptionText p, 
+.ITSMCOptionText span,
+.ITSMCOptionTextOn p, 
+.ITSMCOptionTextOn span,
+.ITSMCOptionTextOn div { display: inline; }  /* this is new */
+
+.ITSMCOptionTableOn, .ITSMCOptionTable  {
+	CURSOR: pointer; 
+
+}
+
+.ITSMCOptionLabelSeparatorCell{margin-left:-5px}
+
+.ITSMCOptionMarkerCell {
+PADDING-TOP:0;
+}
+.ITSMCOptionMarkerCellOn {
+PADDING-TOP:2px;
+}
+.ITSMCRowOptionCell {
+BORDER-BOTTOM: medium none; BORDER-LEFT: medium none; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; BORDER-TOP: medium none; BORDER-RIGHT: medium none; PADDING-TOP: 0px
+}
+.ITSMCRowOptionCellOn {
+BORDER-BOTTOM: black solid; BORDER-LEFT: black solid; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; BORDER-TOP: black solid; BORDER-RIGHT: black solid; PADDING-TOP: 0px
+}
+.ITSMCRowTextCell {
+BORDER-BOTTOM: medium none; TEXT-ALIGN: center; BORDER-LEFT: medium none; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; BORDER-TOP: medium none; BORDER-RIGHT: medium none; PADDING-TOP: 0px
+}
+.ITSPageLink {
+COLOR: darkblue; CURSOR: hand; TEXT-DECORATION: underline
+}
+.ITSPassage {
+BACKGROUND-COLOR: cornsilk; CURSOR: hand
+}
+.ITSAutoPassage {
+COLOR: darkblue; FONT-WEIGHT: bold
+}
+.ITSGroupOption {
+CURSOR: hand
+}
+.ITSGroupOptionOn {
+BACKGROUND-COLOR: cornsilk; CURSOR: hand
+}
+.ITSLineNumber {
+TEXT-ALIGN: right; line-numbering: none;
+}
+.ITSMatching {
+TEXT-ALIGN: left; MARGIN-TOP: 5%; MARGIN-LEFT: 2%; MARGIN-RIGHT: 1%; move: true; enabledrag: true
+}
+.ITSMatchingSource {
+CURSOR: hand
+}
+.ITSMatchingSourceUsed {
+COLOR: gray; CURSOR: hand
+}
+
+/* 100% height on matching target to be sure line stays on bottom */
+.ITSMatchingTarget {
+height:100%; BORDER-BOTTOM: thin ridge; TEXT-ALIGN: center; WIDTH: 1in; CURSOR: hand
+}
+.CSOLUTION {
+    max-width: 80rem;padding-bottom:45px;
+}
+.SOLUTION {
+    max-width: 80rem;padding-bottom:45px;
+}
+.ITSESOptionLabelText {
+TEXT-ALIGN: right; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; labeling-scheme: None
+}
+.ITSESOptionLabelTextOn {
+TEXT-ALIGN: right; PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; labeling-scheme: None
+}
+.ITSESOptionLabelSeparator {
+PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; label-separator: ""
+}
+.ITSESOptionLabelSeparatorOn {
+PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px
+}
+.ITSESOptionText {
+PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; PADDING-TOP: 0px
+}
+.ITSESOptionTextOn {
+PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px
+}
+.ITSESOptionTable {
+CURSOR: hand
+}
+.ITSESOptionTableOn {
+CURSOR: hand
+}
+.ITSESOptionMarker {
+PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; option-selector: circle; multiple-option-selector: Box
+}
+.ITSESOptionMarkerOn {
+PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px
+}
+.ITSU2Span {
+BORDER-BOTTOM: #000 1px solid
+}
+
+
+/* Strikeout button */
+        
+        .strikeout-icon {
+            height: 1.5rem;
+            width: 1.5rem;
+            vertical-align: middle;
+        }
+        
+        button.strikeout-btn {
+        	-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+			-webkit-tap-highlight-color: transparent;
+			-webkit-appearance: none;
+        }
+        
+        .strikeout-btn {
+            cursor: pointer;
+            background-color: transparent;
+            border: 0;           	
+            padding: 0;      
+            width: 2rem;
+            border: 0;
+            border-radius: 6px;
+            margin-left:.5rem
+        }
+     
+        .strikeout-btn[aria-pressed="false"] .strikeout-yes {
+            /*display: block;*/
+        }
+       
+  
+        .itdstrikeout .strikeout-yes {
+           /* display: none;*/           
+          border: 0 !important;
+    clip: rect(0, 0, 0, 0) !important;
+    height: 1px !important;
+    left: -9999px;
+    margin: -1px !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+    position: absolute !important;
+    top: -9999px;
+    width: 1px !important;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    
+        }
+      
+        .strikeout-no{ opacity: 0.40;
+            -moz-opacity: 0.40;}
+            
+        .itdstrikeout span, .itdstrikeout .ITSMCOptionText div, .itdstrikeout table[frame="void"] tr{
+              FILTER: alpha(opacity=90);
+            opacity: 0.90;
+            -moz-opacity: 0.90;
+            TEXT-DECORATION: line-through;
+        }
+        
+        
+        .strikeout-label {
+            position: absolute;
+            margin-top: -1rem;
+            background-color: darkblue;
+            color: white;
+        }
+        
+        .itdstrikeout .ITSMCOptionTextCell {
+           
+        }
+        .itdstrikeout .ITSMCOptionTextCell:before {
+        
+        }
+        
+        .itdstrikeout IMG {
+          /*  FILTER: alpha(opacity=50);
+            opacity: 0.5;
+            -moz-opacity: 0.5*/
+        }
+                
+        
+        .ITSMCOptionStrikeout {
+            border: 0;
+            background-color: transparent;
+            width: 3rem;
+            height: 100%;
+            strikeout-location: aftertext;
+          			 restore-graphic: url('its://NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-restoreSVG.svg');
+								eliminate-graphic: url('its://NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-defaultSVG.svg');
+            display: inline-block;
+        }
+      
+      html.white-on-black .ITSMCOptionStrikeout .strikeout-yes img {
+      		visibility:hidden;
+      } 
+      
+       html.white-on-black .ITSMCOptionStrikeout .strikeout-yes {
+      			background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cg%3E%3Cpath fill='%23FFFFFF' d='M11,18.9l-0.1-1.2h0c-0.4,0.6-1.3,1.4-2.6,1.4c-1.6,0-2.4-1.2-2.4-2.2c0-1.9,1.7-3,5-3v-0.2%20c0-0.8-0.2-2.4-2.1-2.4c-0.7,0-1.5,0.2-2,0.6l-0.3-0.6c0.7-0.5,1.7-0.7,2.4-0.7c2.4,0,2.8,1.8,2.8,3.2V17c0,0.6,0,1.3,0.1,1.9H11z%20M10.9,14.6c-1.8-0.1-4.1,0.2-4.1,2.2c0,1.2,0.8,1.7,1.6,1.7c1.4,0,2.1-0.8,2.4-1.6c0.1-0.2,0.1-0.3,0.1-0.5V14.6z'/%3E%3Cpath fill='%23FFFFFF' d='M13.4,18.9c0-0.6,0.1-1.3,0.1-1.9V6.9h0.8v5.4h0c0.5-1.1,1.6-1.7,3-1.7c2.1,0,3.5,1.7,3.5,4.2%20c0,2.9-1.8,4.4-3.6,4.4c-1.3,0-2.3-0.5-2.9-1.7h0l-0.1,1.5H13.4z%20M14.3,15.8c0,0.2,0,0.4,0.1,0.6c0.3,1.3,1.4,2.1,2.7,2.1%20c1.9,0,2.9-1.5,2.9-3.7c0-1.9-1-3.5-2.9-3.5c-1.2,0-2.3,0.8-2.7,2.2c-0.1,0.2-0.1,0.4-0.1,0.7V15.8z'/%3E%3C/g%3E%3Cline fill='none' stroke='%23FFFFFF' stroke-miterlimit='10' x1='2.8' y1='14.5' x2='23.2' y2='14.5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: contain;
+      		  background-size: 29px 23px;
+	    height: 27px;
+	  	    margin-top:-15px;
+	    background-position: -4px -5px;
+      } 
+      
+     
+      
+     
+      
+      
+       .ITSMCOptionStrikeout .strikeout-btn {
+            height: 19px;
+   		 margin-top: 9px;
+        }
+/*
+.itdstrikeout .strikeout-yes{display:none !important}
+.itdstrikeout .strikeout-no{display:block !important}
+*/
+
+/* Exhibit Tabs */
+
+.itdtablive {
+	margin-top:0 !important;
+	padding-top: 1rem;
+}
+ul.itdtabnav {
+	font-size: 1rem;
+}
+ul.itdtabnav li a {
+	border-radius:6px 6px 0 0;
+}
+ul.itdtabnav li a:link  {
+	background-color: #777777;
+	color: #eeeeee;
+	border-bottom: 1px solid #777777;
+}
+
+ul.itdtabnav li a:hover {
+	color: #2d3588;
+	background-color: transparent;
+	border-bottom: 1px solid transparent;
+}
+
+ul.itdtabnav li.itdtabactive a:link {
+	color: #2d3588;
+	background-color: transparent;
+	border-bottom-color: #f7f7f7;
+	border-bottom: 2px solid #f7f7f7;
+}
+
+ul.itdtabnav li.itdtabactive a:hover {
+	color: #2d3588;
+	background-color: transparent;
+	border-bottom-color: #f7f7f7;
+	border-bottom: 2px solid #f7f7f7;
+}
+
+/* Styles for MC 2 Column Layout */
+
+.twocoloptioncontainer {width:600px;}
+.twocoloption {display:inline-block; vertical-align:top; width:50%;}
+
+.hiddenQuestionText		{visibility:hidden}
+
+
+/* MC ITEM - Mode #2 */
+
+.hidden {
+	display:none;
+}
+      
+
+.its-item-table {
+	display:block; 
+	margin: 0;
+	border: 0;
+}
+.shell.its-item-table { 
+	position: relative; 
+} 
+               
+.its-item-td.s-sol {
+
+}        
+
+html.nsas .its-item-td.s-sol{
+ left:0;
+}
+
+html.zoom200 .its-item-td.s-sol {position:initial}
+
+.s-mark{display:none}                 
+.its-item-td.s-ques {
+	padding-top: 1rem; 
+	padding-bottom: 0; 
+	padding-right: 16px;
+	padding-left: 16px;
+	max-width: 80rem;
+	margin: 0;
+}
+
+span#error1 {background:url('its://NBMEUSMLEReplacementUIv2_orientation/error-icon-default.svg');background-size:22px 22px;background-repeat: no-repeat;height:25px;width:25px;}
+
+
+html.default span#check1 {background:url('its://NBMEUSMLEReplacementUIv2_orientation/checkmark-icon-default.svg');background-size:22px 22px;background-repeat: no-repeat;height:25px;width:25px;}
+
+html.white-on-black span#check1 {background:url('its://NBMEUSMLEReplacementUIv2_orientation/checkmark-icon-hi-contrast-white.svg');background-size:22px 22px;background-repeat: no-repeat;height:25px;width:25px;}
+
+
+label, label:hover, label:focus, label:active { cursor: pointer; }
+
+div.its-item-td.ITSStemSequence { display: none; }
+
+.ITSMCOptionTable > .its-item-tr, 
+.ITSMCOptionTableOn > .its-item-tr,
+.label-box { 
+
+    display: flex;
+  
+    flex-direction: row;
+  
+    flex-wrap: nowrap;
+    
+    justify-content: flex-start;
+  
+    align-content: stretch;
+ 
+    align-items: flex-start;
+}
+
+.label-box {
+	flex: 0 1 99%;
+	min-height:36px ;
+	cursor:default;	
+}
+
+.label-box > label {
+	-webkit-order: 0;
+     -ms-flex-order: 0;
+     order: 0;
+     -webkit-flex: 1 1 90%;
+     -ms-flex: 1 1 90%;
+     flex: 1 1 90%;
+     -webkit-align-self: auto;
+     -ms-flex-item-align: auto;
+     align-self: auto;
+     margin: 1px 0 10px 0;
+}
+
+.ITSMCOptionTable > .its-item-tr > .its-item-td,
+.ITSMCOptionTableOn > .its-item-tr > .its-item-td,
+.label-box > .its-item-td {
+	-webkit-order: 0;
+     -ms-flex-order: 0;
+     order: 0;
+     -webkit-flex: 0 1 auto;
+     -ms-flex: 0 1 auto;
+     flex: 0 1 auto;
+     -webkit-align-self: auto;
+     -ms-flex-item-align: auto;
+     align-self: auto;
+}
+
+
+
+.td-stack {
+	display: block;
+	float: none;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+                                
+section { 
+	display: block; 
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+                                                       
+fieldset { border: 0; margin: 0; padding: 0;}
+
+.ITSMCOptionTable > .its-item-tr > .its-item-td.ITSMCStatistics,
+.ITSMCOptionTableOn > .its-item-tr > .its-item-td.ITSMCStatistics {
+	flex-basis: 31%;
+}
+.ITSMCStatistics {
+	meter-prefix: "Peer comparison";
+	meter-postfix: "postfix";
+	meter-tooltip: "tooltip";
+	min: 0;
+	max: 100;
+	low: 0;
+	high: 100;
+	optimum: 75;
+}
+
+/* Meter */
+	meter {
+         display: block;
+         margin: 0;
+         /* width: 400px; */
+         width: 100%;
+         height: 6px;
+         -webkit-appearance: none;
+         -moz-appearance: none;
+         appearance: none;
+         border: 1px solid #777;
+         border-radius: 4px;
+         /* Firefox */
+         background: none;
+         /* Required to get rid of the default background prop. */
+         background-color: #e9ecef;
+         box-shadow: inset 0 1px 2px rgba(0, 0, 0, .1);
+     }
+     
+     meter::-webkit-meter-bar {
+         background: none;
+         /* Important to get rid of default background. */
+         background-color: #e9ecef;
+         box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .15);
+     }
+     
+     meter::-webkit-meter-optimum-value {
+         transition: width .5s;
+         box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .15);
+         background: #1dafec !important;
+         background-size: 100% 100%;
+     }
+     
+     meter::-webkit-meter-optimum-value:hover {
+         background: #1dafec !important;
+         transition: width .5s;
+         width: 100% !important;
+         /* !important keyword used to override the inline style in ebkit browsers. */
+     }
+     
+     meter::-moz-meter-bar {
+         box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .15);
+         background: #1dafec !important;
+         background-size: 100% 100%;
+     }
+     
+     .meter-gauge {
+         height: 6px;
+         margin: 0;
+         overflow: hidden;
+         background-color: #e9ecef;
+         border-radius: 4px;
+         -webkit-box-shadow: inset 0 1px 2px rgba(0, 0, 0, .1);
+         box-shadow: inset 0 1px 2px rgba(0, 0, 0, .1);
+     }
+     
+     .meter-gauge>span {
+         height: inherit;
+         background-size: 100% 100%;
+         display: block;
+         width: 0;
+         -webkit-box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .15);
+         box-shadow: inset 0 -1px 0 rgba(0, 0, 0, .15);
+         -webkit-transition: width .6s ease;
+         -o-transition: width .6s ease;
+         transition: width .6s ease;
+         background: #1dafec !important;
+         border-radius: 10px;
+         color: #fff;
+         text-align: center;
+         line-height: 20px;
+         font-size: 0px;
+         text-indent: -9999px;
+     }
+         
+     .its-meter-container {
+         line-height: 1.8rem;
+         font-size: 1rem;
+         padding: .5rem;
+     }
+     
+     /* RIGHT + Top Aligned */
+     
+     .its-meter-container label {
+     	display: block;
+     	width: 100%;
+     	text-align: right;
+     }
+        
+        
+                          
+                                
+                                
+/* Reading Passage Buttons - These are in CSS in IW - CLA_Testmaster_NoOptionLabel.css */
+	    
+	    #gotoPassage a,  #gotoQuestion {
+
+		    padding: 6px;
+		    position: absolute;
+		    color: white;
+			height:20px;
+		    background: transparent;
+		
+		    z-index: 100;
+		}
+		
+		#gotoQuestion{top:-999px}
+		#gotoPassage a {right:40px;position:relative}
+		
+		#gotoQuestion:focus {
+		    position: absolute;
+		    background: #ee3224;
+		    outline: 0;
+		 	top:10px;
+		}
+		
+		#gotoPassage a:focus{ 
+		  position: absolute;
+		    background: #ee3224;
+		    outline: 0;
+		 	top:50px;
+		 	}
+
+/* Rationale Styles */
+
+.rationale {
+	color: #27292f;
+	font-size: 1.25rem;
+	line-height:1.4;
+	padding: 2rem 0 1rem 1rem;
+}
+.ItemConEdTitleText,
+.ItemReferenceTitleText,
+.ItemRationaleTitleText {
+	padding: 1rem 0 .25rem 0;
+	margin: 0;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.ItemRationaleText {
+	padding: 0;
+	margin: 0;
+	border: 0;
+}
+
+.ItemRationaleText ul {
+	margin: 0;
+}
+
+
+/*Matching styles*/
+
+.ITSMatchingSource {
+     CURSOR: hand; HEIGHT: 30px;
+}
+.ITSMatchingSourceUsed {
+     CURSOR: hand; COLOR: gray;
+}
+.ITSMatchingTarget {
+                CURSOR: hand; BORDER-TOP: 0px; HEIGHT: 30px; BORDER-RIGHT: 0px; BACKGROUND: #c6c3c3; BORDER-BOTTOM: black 1px solid; TEXT-ALIGN: center; BORDER-LEFT: 0px;
+}
+.matchingstem { 
+	FONT-SIZE: 14px; WIDTH: 80%; VERTICAL-ALIGN: top; PADDING-BOTTOM: 5px; PADDING-TOP: 5px; PADDING-LEFT: 0px; MARGIN-LEFT: 10%; MARGIN-TOP: 30px; PADDING-RIGHT: 20px; MARGIN-RIGHT: auto; margin-bottom:1%;
+}
+.matchingsourcetargets {
+	PADDING-BOTTOM: 0px; PADDING-TOP: 5px; PADDING-LEFT: 0px; MARGIN: 0px 10% 20px 10%; PADDING-RIGHT: 20px; width: 80%;
+}
+
+/*End Matching styles*/
+
+
+/*Hot area styles*/
+
+.ITSMainPane {
+                /*border: 1px solid black;*/
+                /*border-bottom: solid 1px #cccccc;*/
+                /*max-height: 25%; this doesn't work correctly*/
+                height: 25%;
+}
+.ITSWorkAreaPane {
+                border:solid 1px white;
+                
+}
+
+.ITSWorkAreaHeader {
+				text-indent:5%;
+				font-weight:bold;
+}
+
+.ITSDragDropBody .ITSWorkAreaHeader {text-indent: 1em; }
+
+.ITSSplitterPane {
+               /* height:90%; */
+}
+
+.ITSHotArea {
+            	margin:0px;
+            	padding:0px;
+            	border:1px solid gray;
+                outline:invert none medium;  	
+}
+.ITSHotArea:hover, .ITSHotArea:focus {
+				border:2px solid blue;
+}
+.ITSHotAreaFocus {
+				border:1px solid gray;
+}
+
+.ITSHotAreaSelected {
+               	background-image:url("images/HotArea/selected.png");
+                background-position:right top;
+                background-repeat:no-repeat;
+                border:2px solid #2eb15c;
+                outline:invert none medium;       	            
+}
+
+.ITSHotAreaSelected:hover, .ITSHotAreaSelected:focus { 
+				background-image:url("images/HotArea/selected.png");
+                
+                background-color:yellow;
+                filter:Alpha(opacity=50);
+                opacity:0.5;
+                
+                background-position:right top;
+                background-repeat:no-repeat;
+                border:2px solid #2eb15c;
+                outline:invert none medium;       
+}
+.ITSHotAreaSelectedFocus {
+}
+.ITSHotAreaOptionLabel {
+				color: white;
+				background-color: black;
+				padding: 0px 2px;
+				margin:0px;
+				border: 0px;
+}
+.ITSHotAreaLabel:focus { outline: 2px solid #f48326; }
+
+.ITSHotAreaBody .ITSWorkAreaContainer .ITSIMGDiv {margin: 0px; padding: 0px; border: 0px;}
+.ITSHotAreaBody .ITSWorkAreaContainer .ITSIMGDiv:focus { outline: 2px solid #f48326; }
+
+/* End Hot Area Styles */
+
+/* Drag and Drop Styles */
+
+
+.ITSDraggableGroup {clear:both; margin: 0em 0px 0px 1em; padding-bottom:.5em;}
+.ITSDraggableGroup:last-child {margin-bottom: 2px;}
+.ITSDraggableGroupTitle {font-weight:bold;}
+
+.ITSDraggable { border: 1px solid #0096d6; float: left; margin: .75em 0em 0em .5em;}
+.ITSDraggable span:first-child {padding-left: 5px;display:inline-block}
+/*.ITSDroppable { border: 1px dashed #0096d6;}*/
+.ITSDroppable span {padding-left: 5px;}
+.ITSDropped { border: 1px solid #0096d6;}
+.ITSDropped span:first-child {padding-left: 5px; display:inline-block}
+
+/*.ITSDraggable .ui-draggable .ui-draggable-dragging { border: 1px solid #007eb9;}
+.ITSDragDropBody > .ITSDraggable { border: 1px solid #007eb9;}
+.ITSDragDropBody > .ITSDraggable:hover { border: 1px solid #007eb9;}
+.ITSDragDropBody > .ITSDraggable:focus { border: 1px solid #007eb9;}*/
+div.ITSDraggable.ui-draggable {cursor: pointer;}
+div.ITSDropped.ui-draggable {cursor: pointer;}
+.ITSDragDropBody > div.ITSDraggable.ui-draggable.ui-draggable-dragging {cursor: pointer; }
+.ITSDragDropBody > div.ITSDropped.ui-draggable.ui-draggable-dragging {cursor: pointer; }
+
+.ITSDragDropLabel {padding-left:5px; display: table;}
+.ITSDragDropLabel > span { display: table-cell; vertical-align: middle; padding-right:8px;}
+
+	
+	.ITSDraggable {background-color:transparent; border: 1px solid #0096d6;}
+	.ITSDroppable {border: 1px dashed #0096d6; background-color:transparent;}
+	.ITSDropped {background-color:transparent; border: 1px solid #0096d6;}
+
+	.ITSDraggable .ui-draggable .ui-draggable-dragging {background-color:transparent; border: 1px solid #007eb9; }
+	
+	/* Drag Drop contrast */
+	.ITSDraggable.ui-draggable.ui-draggable-dragging > p span { color: #ffffff !important; }
+	.ITSDraggable.ui-draggable.ui-draggable-dragging span { color: #ffffff !important; }
+	
+	.ITSDragDropBody > .ITSDraggable {background-color:transparent; border: 1px solid #f48326; }
+	.ITSDragDropBody > .ITSDraggable:hover {background-color:transparent; border: 1px solid #f48326; }
+	.ITSDragDropBody > .ITSDraggable:focus {background-color:transparent;  border: 1px solid #f48326;}	
+	
+	.ITSDragDropBody .ui-draggable .ITSDropped { border: 2px solid #007eb9; background-color:transparent; }
+
+	.ITSDropped:hover { border: 1px solid #f48326; outline: 2px solid #f48326; background-color: transparent; }
+	.ITSDropped:focus { border: 1px solid #f48326; outline: 2px solid #f48326; background-color: transparent; }
+
+	.ITSDroppableHover {  border: 2px solid #f48326; }
+
+	.ITSDraggable:hover, .ITSDraggable:focus  {  border: 1px solid #f48326; outline: 2px solid #f48326;  }
+	.ITSDroppable:hover, .ITSDroppable:focus  {  border: 1px solid #f48326; outline: 2px solid #f48326;  }
+
+	.ITSDraggable:active { border: 1px solid #f48326; background-color:transparent;  }
+	.ITSDroppable:active { border: 1px dashed #f48326; background-color:transparent;  }
+
+	.ui-state-disabled:active { border: 1px solid #f48326; background-color:white; color: black; }
+	.ui-state-disabled:hover { border: 1px solid #f48326; background-color:white; color: black; }
+
+	.ITSReplaceMessage { 
+		color: white; background-color: #99b4d1; 
+	}
+
+	.ITSDragOptionLabel { background-color: black; color: white; }
+	.ITSDropOptionLabel { background-color: black; color: white; }
+	
+	#itdDragDropdown { background-color: white; color: #000000;}
+	.ui-menu {background-color: white;}
+	.ui-state-hover,
+	.ui-widget-content .ui-state-hover,
+	.ui-widget-header .ui-state-hover,
+	.ui-state-focus,
+	.ui-widget-content .ui-state-focus,
+	.ui-widget-header .ui-state-focus {
+		border: 1px solid #0096d6;
+		font-weight: bold;
+		color: #000000;
+	}
+	.ui-state-hover a,
+	.ui-state-hover a:hover,
+	.ui-state-hover a:link,
+	.ui-state-hover a:visited,
+	.ui-state-focus a,
+	.ui-state-focus a:hover,
+	.ui-state-focus a:link,
+	.ui-state-focus a:visited {
+		color: #c77405;
+		text-decoration: none;
+	}
+	.ui-state-active,
+	.ui-widget-content .ui-state-active,
+	.ui-widget-header .ui-state-active {
+		border: 1px solid #fbd850;
+		font-weight: bold;
+		color: #eb8f00;
+	}
+	.ui-state-active a,
+	.ui-state-active a:link,
+	.ui-state-active a:visited {
+		color: #eb8f00;
+		text-decoration: none;
+	}
+	
+
+/* End Drag and Drop Styles */
+
+/* Build List Styles */
+#itdLeftArrowHover:hover, #itdRightArrowHover:hover, #itdUpArrowHover:hover, #itdDownArrowHover:hover {}
+#itdLeftButton, #itdRightButton, #itdUpButton, #itdDownButton { height: 50px; width: 50px; cursor:pointer}
+#itdRightButton, #itdUpButton { position:absolute; top:50%; left: 0px; margin-top: -50px; z-index:100; }
+#itdLeftButton, #itdDownButton { position:absolute; top:50%; left:0px; z-index:100;}
+#itdLeftArrow, #itdLeftArrowHover, #itdLeftArrowDown, #itdRightArrow, #itdRightArrowHover, #itdRightArrowDown, #itdUpArrow, #itdUpArrowHover, #itdUpArrowDown, #itdDownArrow, #itdDownArrowHover, #itdDownArrowDown {top: 0% !important; margin-top:0px !important; z-index:0;}
+
+.ITSBuildListBody .ITSWorkAreaPane:focus {outline: 0px;}
+
+.ITSListAreaHeader {text-indent: 55px; font-weight:bold;}
+.ITSListArea {}
+.ITSListArea:focus { outline:0px }
+
+.ITSAnswerAreaHeader {text-indent: 45px; font-weight:bold;}
+.ITSAnswerArea { }
+.ITSAnswerArea:focus { outline:0px }
+
+.ITSBuildListDraggedItem { margin: 5px; padding: 5px; width: 100%; list-style-type: none; cursor: pointer;}
+
+.ITSBuildListItems  { list-style-type: none; padding-left:49px; margin-top:14px;}
+                                
+.ITSBuildListSource li { margin: 5px; padding: 5px;}
+.ITSBuildListSource li:hover { cursor: pointer; }
+.ITSBuildListSource li:active { cursor: pointer; }
+.ITSBuildListAnswer li { margin: 5px; padding: 5px; }
+.ITSBuildListAnswer li:hover { cursor: pointer; }
+.ITSBuildListAnswer li:active { cursor: pointer; }
+.ITSBuildListSource li ul li {list-style-type:disc; border:none; padding:0px; margin:0px;background-color:transparent;}
+.ITSBuildListAnswer li ul li {list-style-type:disc; border:none; padding:0px; margin:0px;background-color:transparent;}
+                                
+.ITSBuildListNumber { padding:5px; margin: 5.5px;}
+.ITSBuildListItems li:focus { outline: 0px;}
+.ITSBuildListItems li:active { cursor: pointer; }
+
+.ITSBuildListItems li:focus {border: 1px solid #f48326; background-color: #007eb9; color: black !important;}
+.ITSBuildListItems li:focus span {border: 1px solid #007eb9; background-color: #007eb9; color: black !important;}
+    
+
+.ITSBuildListOptionLabel { padding: 0em .5em; position: relative; float: left; margin-right: .25em;}
+.ITSBuildListOptionLabel:after { clear:both; }
+
+	
+	.ITSListArea {border: 2px solid white;}
+	.ITSListArea:focus {border: 2px solid white;}
+	
+	.ITSAnswerArea {border: 2px solid white; }
+	.ITSAnswerArea:focus { border: 2px solid white; }
+	
+	.ITSBuildListDraggedItem { border: 1px solid #f48326; background-color: #007eb9; color:black !important; }
+	.ITSBuildListDraggedItem span {color:black !important; }
+	
+    .ITSBuildListSource li {background-color: white; border: 1px solid #0096d6; color:#000000;}
+	.ITSBuildListAnswer li {background-color: white; border: 1px solid #0096d6; color:#000000;}
+    .ITSBuildListNumber {border: 1px solid #0096d6; background-color: white; color:#000000;}
+    
+ 
+    .ITSBuildListOptionLabel { background-color: black; color: white; }
+    
+
+/* End Build List Styles */
+
+/* Active Screen Styles */
+
+/*Combo and UpDown focus*/
+.jqx-fill-state-focus {outline: 2px solid #0096d6;}
+
+.jqx-combobox-state-selected {outline: 2px solid #0096d6;}
+.jqx-rc-t-expanded {outline: 2px solid white;}
+.jqx-input-invalid {border-color: #000 !important;}
+
+.jqx-widget-content {padding-bottom: 4px; font-family: sans-serif;}
+
+.ITSCheckBox:focus {outline: 2px solid #0096d6;}
+.ITSOptionBoxLabel input[type='radio']:focus {outline: 2px solid #0096d6;}
+.ITSListBox:focus {outline: 2px solid #0096d6;}
+
+.activescreenlabelright {text-align:right;}
+.activescreenlabelleft {text-align:left;}
+.activescreenlabelcenter {text-align:center;}
+
+.ITSActiveScreenLabel {padding:0px 3px; display:table; outline-style:none;}
+.ITSActiveScreenLabel:focus {outline: 2px solid #0096d6;}
+.ITSActiveScreenLabel > span.activescreenlabelright {display:block; margin-right:10px;}
+.ITSActiveScreenLabel > span.activescreenlabelleft {display:table-cell; vertical-align:middle;}
+.ITSActiveScreenLabel > span.activescreenlabelcenter {display:block;display:table-cell; vertical-align:middle}
+
+.ITSActiveScreenLabel > span.AceStandard-H {display:block; margin-left:3px; margin-top:3px;}
+
+.ITSActiveDragOptionLabel { padding: 0px 2px; margin-right: .5em; z-index: 30; position: absolute; left: -12px; background-color: black; color: white;}
+.ITSActiveDropOptionLabel { padding: 0px 2px; position:absolute; left: -18px; z-index: 30; background-color: black; color: white;}
+.ITSActiveUpDownOptionLabel { padding: 0px 2px; z-index: 30; background-color: black; color: white;}
+.ITSActiveScreenOptionLabel { padding: 0px 2px; position:absolute; left: -18px; z-index: 30; background-color: black; color: white;}
+
+.ITSUpDown {margin-left:5px;}
+.ITSActiveUpDownOptionLabel {margin-left:7px;}
+.ITSComboBox {}
+
+.ITSImgDivText:focus { outline: 2px solid #0096d6; }
+.ITSActiveScreenBody .ITSWorkAreaContainer .ITSIMGDiv:focus { outline: 2px solid #0096d6; }
+
+    .jqx-fill-state-normal{border-color:#aaa; background: #efefef; color: #000000; font-family: sans-serif; }
+	.jqx-fill-state-hover {border-color:#999;  background: #e8e8e8; color: #000000;}
+	.jqx-fill-state-pressed{-moz-box-sizing: content-box; box-sizing: content-box; border-color:#999; background: #efefef; color: #000000;}
+	.jqx-fill-state-focus {border-color: #555; }
+	.jqx-fill-state-disabled {border-color:#aaa; background: #ffffff; color: #000000; }
+	.jqx-listitem-element {background: #ffffff; color: #000000;}
+	.jqx-widget-content {background: #ffffff;}
+	.jqx-rc-t-expanded {outline: 2px solid black;}
+	.jqx-widget-content {color: #000000;}
+	
+/* End Active Screen Styles */
+
+/* Case Study Styles */
+
+.ITSMultipleChoice .ITSCSQuestion .ITSAccessibilityDiv { width: 98%; }
+.ITSActiveScreenBody .ITSCSQuestion .ITSAccessibilityDiv { margin: .5% auto; width: 98%; }
+.ITSHotAreaBody .ITSCSQuestion .ITSAccessibilityDiv { margin: .5% auto; width: 98%; }
+.ITSBuildListBody .ITSCSQuestion .ITSAccessibilityDiv { margin: .5% auto; width: 98%; }
+.ITSDragDropBody .ITSCSQuestion .ITSAccessibilityDiv { margin: .5% auto; width: 98%; }
+.ITSCSContentRight .ITSCSQuestion {height: 99%;}
+.ITSDisplay .ITSCSContentRight .ITSCSQuestion .ITSAccessibilityDiv:focus { outline: 3px solid lightgray; }
+.ITSDisplay .ITSCSContentRight .ITSCSQuestion .ITSAccessibilityDiv { margin: .5% auto; width: 95%; height: 94%; padding: 1%;}
+.ITSCSContent:focus { outline: 3px solid lightgray; }
+
+	.ITSCSContentLeft {background-color: white;}
+	.ITSCSQuestionText, .ITSCSTopLevel, .ITSCSChildLevel { color: #000000; background-color: #d9d9d9;}
+    .ITSCSQuestionText:hover, .ITSCSTopLevel:hover, .ITSCSChildLevel:hover, .ITSCSQuestionText:active, .ITSCSTopLevel:active, .ITSCSChildLevel:active {
+                    background-color:#0044a5;
+                	color:#ffffff;	
+                }
+    .ITSCSTopLevelFocus, .ITSCSQuestionTextFocus, .ITSCSChildLevelFocus {
+                    background-color:#0044a5;
+                	color:#ffffff;	
+                }
+               
+
+				.ITSCSContent {margin: .5% auto; width: 96%; padding: 1%;}
+
+                .ITSCSContentLeft {
+                                z-index: 10;
+                                width: 235px;
+                                height: 100%;
+                                position: fixed;
+                                top: 2px;
+                                left: 10px;
+                                overflow-y:auto;
+                                overflow-x: hidden;
+                }
+                
+                .ITSCSContentRight {
+                                z-index: 10;
+                                height: 100%;
+                                position: fixed;
+                                top: 0px;
+                                left: 240px;
+                                overflow:auto;
+                }
+               
+                .ITSCSQuestionText {
+                                /*position:relative;*/
+                                width:209px;
+                                height:60px;
+                                display:table;
+                                cursor:pointer;
+                                /*margin:2px 0px;*/
+                                /*padding: 10px 0px;*/
+                                /*line-height: 32px;*/
+                }
+ 
+				.ITSCSQuestionText:focus {
+                	outline: 2px solid #0096d6;				
+				} 
+				.ITSCSQuestionText:hover {
+                	outline: 2px solid #0096d6;				
+				} 
+				
+                
+                .ITSCSQuestionText > div {
+                                position:relative;
+                                /*left:25px;*/
+                                text-align:left;
+                                vertical-align: middle;
+                                width: 184px;
+                                display:table-cell;
+                                font-size:14pt;
+                                font-weight:bold;
+                                /*line-height: 13pt;*/
+                }              
+
+                .ITSCSTopLevelClosed {
+                                position:absolute;
+                                left:0px;
+                                margin: -7px 0 0 0;
+                                width:20px;
+                                background-image:URL("images/CaseStudy/tree-plus.png"); 
+                                background-position: center; 
+                                background-repeat: no-repeat;
+                                line-height: 32px;
+                }
+                
+                .ITSCSTopLevelOpen {
+                                position:absolute;
+                                left:0px;
+                                margin: -7px 0 0 0;
+                                width:20px;
+                                background-image:URL("images/CaseStudy/tree-minus.png"); 
+                                background-position: center; 
+                                background-repeat: no-repeat;
+                                line-height: 32px;
+                }
+                
+                .ITSCSTopLevelText {
+                                position:relative;
+                                left:25px;
+                                vertical-align: middle;
+                                width: 184px;
+                                line-height: 13pt;
+                }
+                
+                .ITSCSTopLevel {
+                                width:209px;
+                                position:relative;
+                                cursor:pointer;
+                                margin:2px 0px;
+                                line-height: 32px;
+                                vertical-align: middle;
+                                padding: 10px 0px;
+                }
+                .ITSCSTopLevel:focus {
+                	outline: 2px solid #0096d6;
+                }
+                .ITSCSTopLevel:hover {
+                	outline: 2px solid #0096d6;
+                }
+                
+                
+                .ITSCSChildLevelText {
+                                position:relative;
+                                left: 40px;
+                                vertical-align: middle;
+                                width: 169px;
+                                line-height: 13pt;
+                }
+
+                .ITSCSChildLevel {
+                                width:209px;
+                                position:relative;
+                                cursor:pointer;
+                                margin:2px 0px;
+                                line-height: 32px;
+                                vertical-align: middle;
+                                padding: 10px 0px;
+                }
+                
+                .ITSCSChildLevel:focus {
+                	outline: 2px solid #0096d6;
+                }
+                 .ITSCSChildLevel:hover {
+                	outline: 2px solid #0096d6;
+                }
+
+
+/* End Case Study Styles */
+
+/* Programming Item Styles */
+
+      .ITSCheckSyntaxArea {
+        background-color: #d3d3d3;
+        display: table-row;
+        font-family: sans-serif;
+        font-size: .8em;
+        height: 30px;
+        overflow: auto;
+        width: 100%;
+      }
+
+      .ITSCheckSyntaxAreaMsg {
+        float: left;
+        margin: 4px 0 4px 8px;
+        width: 49%;
+      }
+
+      .ITSCheckSyntaxAreaControl {
+        background-color: #0b293d;
+        float: right;
+        margin: 4px 8px 4px 0;
+        padding: 4px;
+        width: 47%;
+      }
+
+      .ITSCheckSyntaxButtonArea {
+        float: left;
+        height: 80%;
+        width: 25%;
+      }
+
+      .ITSCheckSyntaxButton {
+        background-color: #1b71a3;
+        border: solid #7fa8c5 1px;
+        color: #d0e7f8;
+        display: block;
+        height: 30px;
+        margin: 3px auto 0;
+        width: 90%;
+        overflow: visible;
+        position: relative;
+      }
+
+      .ITSCheckSyntaxButton:hover,
+      .ITSCheckSyntaxButton:focus{
+        background-color: #419ace;
+        border-color: #fff;
+        color: #fff;
+      }
+
+      .ITSCheckSyntaxResults {
+        border: solid #d0e7f8 1px;
+        color: #fff;
+        float: right;
+        font-size: .85em;
+        height: 30px;
+        margin-left: 4px;
+        overflow: auto;
+        padding: 2px;
+        width: 72%;
+      }
+      .ITSCheckSyntaxDirtyFlag {
+      	color: #000000;
+      	background-color: #ffff00;
+      	border: 2px solid #ff0000;
+      	border-radius: 50%;
+      	position: absolute;
+      	right: -8px;
+      	margin-top: -22px;
+      	width: 15px;
+      	font-weight: bolder;
+      }
+      
+/* End Programming Item Styles */
+
+/*Splitter*/
+	
+	.ui-state-default { background-color: white }
+	.ui-state-hover { background-color: white }
+	.ui-state-highlight { background-color: white }
+	.ui-state-error { background-color: white }
+	.splitter-bar-horizontal, .splitter-bar-vertical {border: 1px solid #cccccc;}
+	.splitter-bar-horizontal:hover, .splitter-bar-vertical:hover {border: 1px solid #f48326;}
+	
+	
+/*Hiliting*/
+
+html.default .itdhilite {
+	background-color: #FFFF00; 
+	cursor:pointer;
+}
+
+html.white-on-black .itdhilite {
+	background-color: #FFFF00; 
+	color:black !important;	
+	cursor:pointer;
+}
+
+/*prevents mcoption text hiliting*/
+
+.ITSMCOptionLabelText .itdhilite, 
+.ITSMCOptionLabelTextOn .itdhilite, 
+.ITSMCOptionLabelSeparator .itdhilite, 
+.ITSMCOptionLabelSeparatorOn .itdhilite, 
+.ITSMCOptionText .itdhilite, 
+.ITSMCOptionTextOn .itdhilite{
+	background-color: white;
+}
+/* Popup - Comment */
+.modal-dialog-btn-group {
+	text-align: center;
+	padding: 1rem 0 1rem 0;
+	height: 4.8125rem;
+}
+.modal-dialog-btn-group button {
+	margin: 0 .25rem; padding: 0; border: 0;
+	padding: .6rem 2rem;
+	outline: none;
+	border-width: 1px 1px 2px 1px;
+	border-style: solid;
+	border-radius:4px;
+	cursor: pointer; 
+	font-size: 1.25rem; 
+	font-weight: 600;
+	vertical-align: middle;
+}
+
+.modal-dialog-btn-group button:hover,
+.modal-dialog-btn-group button:focus,
+.modal-dialog-btn-group button:active {
+	margin: 0 .25rem; padding: 0; border: 0;
+	padding: .6rem 2rem;
+	outline: none;
+	border-width: 1px 1px 2px 1px;
+	border-style: solid;
+	border-radius:4px;
+}
+
+.modal-dialog-btn-group button {
+		background-color: #d7d7d7;
+		background-image: linear-gradient(#ffffff, #d7d7d7);
+		color:#353535;
+		border-color: black;
+	}
+.modal-dialog-btn-group button:hover,
+.modal-dialog-btn-group button:focus,
+.modal-dialog-btn-group button:active {
+	box-shadow: 0 0 3px #66ccff;
+	background-color: #ffffff;
+	background-image: linear-gradient(#d7d7d7, #ffffff);
+	color:#353535;
+	border-color: black;
+}
+
+
+/* Question Starter */
+
+
+
+
+/* AMBS Mockup */
+/* ABMS style conversion */
+        
+        .ITSStem {
+ 
+            
+        }
+   
+        .s-sol,
+       	{
+            display: none;
+        }
+       
+        .ITSMCOptionMarker,
+        .ITSMCOptionMarkerOn,
+        .ITSMCOptionMarkerCell,
+        .ITSMCOptionMarkerCellOn {
+        	cursor:pointer;
+        }
+           .ITSMCOptionMarker,
+        .ITSMCOptionMarkerOn{margin-top:5px}
+        
+        .ITSMCOptionTextCell,.ITSMCOptionTextCellOn {
+            text-align: left;
+           display: inline;
+        }
+       
+       
+        html.nsas .ITSMCOptionTextCell,html.nsas .ITSMCOptionTextCellOn {
+            text-align: left;
+           display: inline;
+        }
+                
+        .ITSMCOptionTextCell.ITSMCOptionTextCellFocus {
+        	outline: none;
+		
+		}
+		.ITSMCOptionTextCellOn.ITSMCOptionTextCellFocus {
+        	outline: none;
+		
+		}
+
+/* ITSImage VIEWER */
+.its-viewer-zoom-btn {
+    display: inline;
+    float: right;
+    color: white;
+    background-color: #006ec0;
+    height: 100%;
+    border-radius: 0;
+    border: 1px solid;
+    z-index: 1;
+    padding: .5rem;
+}
+
+.its-viewer-zoom-btn[aria-pressed='false'] {
+    color: white;
+    background-color: #006ec0;
+    border-color: #006ec0;
+}
+
+.its-viewer-zoom-btn[aria-pressed='true'] {
+    color: #006ec0;
+    background-color: white;
+    border-color: #006ec0;
+}
+.its-viewer-zoom-btn .btn-icon {
+	display: block;
+	width: 1.75rem;
+	height: 1.75rem;
+	margin: 0 auto;
+}
+.its-viewer-zoom-btn .btn-icon svg {
+	width: 100%;
+	height: auto;
+}
+.its-viewer-zoom-btn .icon-color {
+	fill: #ffffff;
+	stroke: none;
+}
+.its-viewer-zoom-btn:focus {
+	background-color: #fff;
+	color: #006ec0;
+}
+.its-viewer-zoom-btn:focus .icon-color {
+	fill: #006ec0;
+	stroke: none;
+}
+.its-viewer-zoom-btn .btn-text {
+	display: block;
+	padding: .25rem 0 0 0;
+	font-size: .8rem;
+	text-transform: uppercase;
+}
+
+.CloseViewerBtn {
+    text-transform: uppercase;
+    color: white;
+    background-color: transparent;
+    cursor: pointer;
+    height: 44px;
+    overflow: hidden;
+    position: absolute;
+    right: 1rem;
+    top: .75rem;
+    width: 120px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    z-index: 1;
+}
+
+.CloseViewerBtn svg .icon-color {
+	fill:#000;
+	stroke:#fff;
+}
+
+.CloseViewerBtn:focus,
+.CloseViewerBtn:hover {
+	box-shadow: 0px 0px 4px rgba(255,255,255,0.85);
+}
+.CloseViewerBtn:focus .btn-text,
+.CloseViewerBtn:hover .btn-text {
+	text-decoration: underline;
+}
+.CloseViewerBtn:hover svg .icon-color,
+.CloseViewerBtn:focus svg .icon-color {
+	fill:#fff;
+	stroke:#000;
+	box-shadow: none;
+}
+.CloseViewerBtn .btn-icon {
+	display: inline-block;
+	height: 44px;
+	width: 44px;
+	vertical-align: middle;
+}
+.CloseViewerBtn .btn-icon svg {
+	width: 100%;
+	height: auto;
+}
+.CloseViewerBtn .btn-text {
+	display: inline;
+	font-size: 1.25rem;
+	vertical-align: middle;
+}
+/* Viewer.js styles */
+.viewer-container {
+    bottom: 0;
+    direction: ltr;
+    font-size: 0;
+    left: 0;
+    line-height: 0;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    -webkit-tap-highlight-color: transparent;
+    top: 0;
+    -ms-touch-action: none;
+    touch-action: none;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.viewer-container::-moz-selection,
+.viewer-container *::-moz-selection {
+    background-color: transparent;
+}
+
+.viewer-container::selection,
+.viewer-container *::selection {
+    background-color: transparent;
+}
+
+.viewer-container img {
+    display: block;
+    height: auto;
+    max-height: none !important;
+    max-width: none !important;
+    min-height: 0 !important;
+    min-width: 0 !important;
+    width: 100%;
+}
+.viewer-navbar img:focus + span.viewer-expanded-thumb-focus {
+	pointer-events: none;
+	position: absolute;
+	display: block;
+	top: 1px;
+	left: 1px;
+	width: 48px;
+	height: 48px;
+	border: 2px solid #047bbd;
+	border-radius: 6px;
+	z-index: 99999;
+}
+.viewer-toolbar>ul>li{
+	/* background-color: rgba(0, 0, 0, 0.8); */
+    border-radius:0;
+    cursor: pointer;
+    float: left;
+    height: auto;
+    overflow: hidden;
+    -webkit-transition: background-color 0.15s;
+    transition: background-color 0.15s;
+    width: 7rem;
+    overflow: visible;
+}
+.viewer-toolbar button {
+	/* background-color: rgba(0, 0, 0, 0.8); */
+	display: inline-block;
+	background-color: transparent;
+    border-radius:0;
+    cursor: pointer;
+    height: auto;
+    overflow: hidden;
+    width: 7rem;
+    overflow: visible;
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+.viewer-toolbar button:hover {}
+.viewer-toolbar button:focus{}
+
+.viewer-toolbar>ul>li:hover {
+    /* background-color: rgba(255, 255, 255, 0.8); */
+}
+.viewer-toolbar>ul>li::before,
+.viewer-toolbar button::before {
+    margin: 2px;
+}
+
+.viewer-toolbar>ul>li+li,
+.viewer-toolbar button+button {
+    margin-left: 1px;
+}
+
+.viewer-toolbar>ul>.viewer-small {
+    height: 18px;
+    margin-bottom: 3px;
+    margin-top: 3px;
+    width: 18px;
+}
+
+.viewer-toolbar>ul>.viewer-small::before {
+    margin: -1px;
+}
+
+.viewer-toolbar>ul>.viewer-large {
+    height: 30px;
+    margin-bottom: -3px;
+    margin-top: -3px;
+    width: 30px;
+}
+
+.viewer-toolbar>ul>.viewer-large::before {
+    margin: 5px;
+}
+
+.viewer-tooltip {
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    color: #fff;
+    display: none;
+    font-size: 12px;
+    height: 20px;
+    left: 50%;
+    line-height: 20px;
+    margin-left: -25px;
+    margin-top: -10px;
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    width: 50px;
+}
+
+.viewer-title {
+    color: #ccc;
+    display: inline-block;
+    font-size: 1.25rem;
+    line-height: 1.25;
+    margin: 0 5% 5px;
+    max-width: 90%;
+    opacity: 0.8;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -webkit-transition: opacity 0.15s;
+    transition: opacity 0.15s;
+    white-space: nowrap;
+}
+
+.viewer-title:hover {
+    opacity: 1;
+}
+
+.viewer-button {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+    height: 80px;
+    overflow: hidden;
+    position: absolute;
+    right: -40px;
+    top: -40px;
+    -webkit-transition: background-color 0.15s;
+    transition: background-color 0.15s;
+    width: 80px;
+}
+
+.viewer-button:focus,
+.viewer-button:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.viewer-button::before {
+    bottom: 15px;
+    left: 15px;
+    position: absolute;
+}
+
+.viewer-fixed {
+    position: fixed;
+}
+
+.viewer-open {
+    overflow: hidden;
+}
+
+.viewer-show {
+    display: block;
+}
+
+.viewer-hide {
+    display: none;
+}
+
+.viewer-backdrop {
+    background-color: rgba(0, 0, 0, 0.95);
+}
+
+.viewer-invisible {
+    visibility: hidden;
+}
+
+.viewer-move {
+    cursor: move;
+    cursor: -webkit-grab;
+    cursor: grab;
+}
+
+.viewer-fade {
+    opacity: 0;
+}
+
+.viewer-in {
+    opacity: 1;
+}
+
+.viewer-rotate-left,
+.viewer-rotate-right{display:none !important}
+
+.viewer-zoom-in::before,
+.viewer-zoom-out::before,
+.viewer-one-to-one::before,
+.viewer-reset::before,
+.viewer-prev::before,
+.viewer-play::before,
+.viewer-next::before,
+.viewer-rotate-left::before,
+.viewer-rotate-right::before,
+.viewer-flip-horizontal::before,
+.viewer-flip-vertical::before,
+.viewer-fullscreen::before,
+.viewer-fullscreen-exit::before,
+.viewer-close::before {
+    color: transparent;
+    display: block;
+    overflow: visible;
+    height: auto;
+    line-height: 1;
+    width: auto;
+    text-transform: uppercase;
+    font-size: .8rem;
+    padding: 48px .25rem .25rem .25rem;
+    text-align: center;
+    color: #f4f4f4;
+    
+    background-position: center top;
+    background-repeat: no-repeat;
+	background-size: 44px 44px;
+}
+.viewer-toolbar button:focus,
+.viewer-toolbar button:hover {
+	box-shadow: none;
+}
+.viewer-zoom-in:hover::before,
+.viewer-zoom-out:hover::before,
+.viewer-one-to-one:hover::before,
+.viewer-reset:hover::before,
+.viewer-prev:hover::before,
+.viewer-play:hover::before,
+.viewer-next:hover::before,
+.viewer-rotate-left:hover::before,
+.viewer-rotate-right:hover::before,
+.viewer-flip-horizontal:hover::before,
+.viewer-flip-vertical:hover::before,
+.viewer-fullscreen:hover::before,
+.viewer-fullscreen-exit:hover::before,
+.viewer-close:hover::before {
+	text-decoration: underline;
+	box-shadow: 0px 0px 4px rgba(255,255,255,0.85);
+}
+.viewer-zoom-in:focus::before,
+.viewer-zoom-out:focus::before,
+.viewer-one-to-one:focus::before,
+.viewer-reset:focus::before,
+.viewer-prev:focus::before,
+.viewer-play:focus::before,
+.viewer-next:focus::before,
+.viewer-rotate-left:focus::before,
+.viewer-rotate-right:focus::before,
+.viewer-flip-horizontal:focus::before,
+.viewer-flip-vertical:focus::before,
+.viewer-fullscreen:focus:before,
+.viewer-fullscreen-exit:focus::before,
+.viewer-close:focus::before {
+	text-decoration: underline;
+	box-shadow: 0px 0px 4px rgba(255,255,255,0.85);
+}
+
+.viewer-zoom-in::before {
+    content: 'Zoom In';
+}
+
+.viewer-zoom-out::before {
+    content: 'Zoom Out';
+}
+
+/* removed during UAT
+.viewer-rotate-left::before {
+    content: 'Rotate Left';
+}
+
+.viewer-rotate-right::before {
+    content: 'Rotate Right';
+}
+*/
+
+.viewer-reset::before {
+    content: 'Reset';
+}
+
+/* nav bar */
+.viewer-navbar {
+ 	position: absolute;
+  	bottom: 0px;
+  	width: 100%;
+  	margin: 0 0 0 1rem;
+  	background-color: rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+.viewer-player {
+    background-color: #000;
+    bottom: 0;
+    cursor: none;
+    display: none;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.viewer-player>img {
+    left: 0;
+    position: absolute;
+    top: 0;
+}
+
+.viewer-list {
+    -webkit-box-sizing: content-box;
+    box-sizing: content-box;
+    height: 50px;
+    margin: 0;
+    overflow: hidden;
+    padding: 1px 0;
+}
+
+.viewer-list>li {
+    color: transparent;
+    cursor: pointer;
+    float: left;
+    font-size: 0;
+    height: 50px;
+    line-height: 0;
+    overflow: hidden;
+    width: 50px;
+    position: relative;
+}
+
+.viewer-list>li img {
+	opacity: 0.5;
+	-webkit-transition: opacity 0.15s;
+    transition: opacity 0.15s;
+}
+
+.viewer-list>li:hover img {
+    opacity: 0.75;
+    cursor: pointer;
+}
+
+.viewer-list>li+li {
+    margin-left: 10px;
+}
+
+.viewer-list>.viewer-loading {
+    position: relative;
+}
+
+.viewer-list>.viewer-loading::after {
+    border-width: 2px;
+    height: 20px;
+    margin-left: -10px;
+    margin-top: -10px;
+    width: 20px;
+}
+
+.viewer-list>.viewer-active img,
+.viewer-list>.viewer-active:hover img {
+    opacity: 1;
+}
+	
+.viewer-canvas {
+    bottom: 50px;
+    left: 0;
+    overflow: hidden;
+    position: absolute;
+    right: 0;
+    top: 74px;
+  	z-index: 1;
+}
+.viewer-canvas>img {
+    height: auto;
+    margin: 15px auto;
+    max-width: 90% !important;
+    width: auto;
+}
+
+
+.viewer-title {
+ 	position: fixed;
+  	bottom: 4rem;
+  	width: 100%;
+	text-align: center;
+	z-index: 2;
+}
+.viewer-toolbar {
+ 	display: inline-block;
+ 	position: absolute;
+ 	top: 0px;
+ 	left: 0px;
+ 	margin: .25rem 1rem 0;
+ 	background-color: #000;
+ 	z-index: 1;
+}
+.viewer-toolbar > div {
+	display: flex;
+	flex-direction: row;
+	align-items: flex-start;
+	justify-content: flex-start;
+}
+.viewer-toolbar ul {
+	width: 100%;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+    padding: 3px 0;
+}
+.viewer-footer {
+	position: absolute;
+  	width: 100%;
+  	height: 100%;
+    overflow: hidden;
+ 	text-align: left; 
+}
+
+.viewer-transition {
+    -webkit-transition: all 0.3s;
+    transition: all 0.3s;
+}
+
+@-webkit-keyframes viewer-spinner {
+    0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+    100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes viewer-spinner {
+    0% {
+        -webkit-transform: rotate(0deg);
+        transform: rotate(0deg);
+    }
+    100% {
+        -webkit-transform: rotate(360deg);
+        transform: rotate(360deg);
+    }
+}
+
+.viewer-loading::after {
+    -webkit-animation: viewer-spinner 1s linear infinite;
+    animation: viewer-spinner 1s linear infinite;
+    border: 4px solid rgba(255, 255, 255, 0.1);
+    border-left-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    content: '';
+    display: inline-block;
+    height: 40px;
+    left: 50%;
+    margin-left: -20px;
+    margin-top: -20px;
+    position: absolute;
+    top: 50%;
+    width: 40px;
+    z-index: 1;
+}
+
+@media (max-width: 767px) {
+    .viewer-hide-xs-down {
+        display: none;
+    }
+}
+
+@media (max-width: 991px) {
+    .viewer-hide-sm-down {
+        display: none;
+    }
+}
+
+@media (max-width: 1199px) {
+    .viewer-hide-md-down {
+        display: none;
+    }
+}
+
+.imgtools {
+    display: none;
+    height: auto !important;
+    width: 100% !important;
+}
+#caption-container {
+  display: inline-block;
+  width: calc(100% - 4rem);
+  height: 100%;
+  vertical-align: middle;
+  padding: .25rem .5rem;
+  font-size: 1rem;
+  color: #000;
+  font-style: italic;
+  text-overflow: ellipsis;
+}
+
+
+/* RESPONSIVE */
+
+
+/*--------------------------------------------------------------------------------------------*/
+/* Print Styles */
+/*--------------------------------------------------------------------------------------------*/
+
+	
+
+
+/* Image Gallery CSS - ITS*/
+.thumbs {
+    height: 100%;
+    width: 100%;
+}
+.its-viewer-container ul.thumbs {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: flex-start;
+	flex-wrap: wrap;
+}
+     
+     ul.thumbs {
+         width: auto;
+         display: block;
+         float: left;
+         list-style-type: none;
+         margin: 0;
+         padding: 0;
+         border: 0;
+     }
+     
+     ul.thumbs li {
+         display: inline-block;
+         height: 100%;
+         margin: 0;
+         padding: .25rem;
+         border: 0;
+     }
+     
+     .thumbs img {
+         max-height: 100%;
+         width: auto;
+     }
+     
+     .thumbs button {
+         max-height: 100%;
+         height: 40px;
+         width: 53px;
+         background-repeat: no-repeat;
+         background-size: contain;
+         background-position: center center;
+         background-color: transparent;
+         border: 1px solid transparent;
+         border-radius: 6px;
+         margin: 0;
+         padding: 2px;
+         box-shadow: none;
+     }
+     
+     .thumbs button:focus {
+         box-shadow: 1px 1px 1px #047bbd;
+     }
+     
+     .thumbs button:hover {
+         box-shadow: 1px 1px 1px #047bbd;
+     }
+     
+     .its-viewer-container {
+        border: 0px solid #cbe2f6;
+        width: 400px;
+	
+        position: relative;
+	  	display: flex;
+	  	flex-direction: column;
+       	flex-wrap: nowrap;
+       	justify-content: space-between;
+       	align-items: flex-start;
+      }
+     
+     .btn-container {
+         background-color: #cbe2f6;
+         height: 4rem;
+         bottom: 0px;
+         width: 100%;
+ 		order: 1;
+ 		flex: 1 0 4rem;
+     }
+#thumbs-container {
+ 	order: 1;
+ 	height: auto;
+ 	padding:0;
+ 	margin:0;
+ 	border:0;
+}
+     
+#its-image-gallery {
+	width: 100%; 
+	display: inline-block;
+	border: 0px solid black;
+	padding: 0;
+	border-radius: 0px;
+	order: 0;
+	flex: 1 1 auto;
+}
+
+   
+/* Responsive CSS */  
+
+/* mobile only */
+@media only screen and (min-device-width:320px) and (max-width:40em) {}
+     
+/* Small devices (landscape phones, 576px and up) */
+@media (max-width: 735px) { 
+
+
+	/* Image viewer */
+	.viewer-toolbar button {
+ 		/* width: 5.5rem; */
+ 	}
+ 	
+ 	.viewer-zoom-in::before,
+	.viewer-zoom-out::before,
+	.viewer-one-to-one::before,
+	.viewer-reset::before,
+	.viewer-prev::before,
+	.viewer-play::before,
+	.viewer-next::before,
+	.viewer-rotate-left::before,
+	.viewer-rotate-right::before,
+	.viewer-flip-horizontal::before,
+	.viewer-flip-vertical::before,
+	.viewer-fullscreen::before,
+	.viewer-fullscreen-exit::before,
+	.viewer-close::before {
+		background-size: 34px 34px;
+		padding: 38px .25rem .25rem .25rem;
+	}
+	.CloseViewerBtn .btn-text {
+		position: absolute !important;
+		clip: rect(1px 1px 1px 1px); /* IE6, IE7 */
+		clip: rect(1px, 1px, 1px, 1px);
+		padding:0 !important;
+		border:0 !important;
+		height: 1px !important; 
+		width: 1px !important; 
+		overflow: hidden;
+	}
+	.CloseViewerBtn {
+		width: auto;
+	}
+
+
+}
+
+/* smallest/mobile */
+@media (max-width: 414px) {
+
+	/* Image viewer */
+	.viewer-toolbar button {
+ 		width: 5.5rem;
+ 	}
+ 	
+ 	.viewer-zoom-in::before,
+	.viewer-zoom-out::before,
+	.viewer-one-to-one::before,
+	.viewer-reset::before,
+	.viewer-prev::before,
+	.viewer-play::before,
+	.viewer-next::before,
+	.viewer-rotate-left::before,
+	.viewer-rotate-right::before,
+	.viewer-flip-horizontal::before,
+	.viewer-flip-vertical::before,
+	.viewer-fullscreen::before,
+	.viewer-fullscreen-exit::before,
+	.viewer-close::before {
+		background-size: 24px 24px;
+		padding: 28px .25rem .25rem .25rem;
+	}
+}
+
+.ITS-visually-hidden,.its-item-visually-hidden { position: absolute !important; clip: rect(1px 1px 1px 1px); /* IE6, IE7 */ clip: rect(1px, 1px, 1px, 1px); padding:0 !important; margin:0 !important; border:0 !important; height: 1px !important; width: 1px !important; overflow: hidden; display:block !important}
+ 
+  .markBtnContainer{  
+  cursor:pointer;
+ 	height:20px;
+    padding: 6px;
+    display:inline-block;
+    margin-right:30px;
+    position:static;
+         border: 1px solid transparent;
+    }
+   .markBtnContainer{ 
+     border: 1px solid transparent !important;
+    outline: none !important;
+    }
+    
+    .markBtnContainer[tabindex='-1'] {
+    	left: -99999px;
+	}
+
+
+
+  .markBtnContainer:hover{outline: 1px solid;}
+   .markBtnContainer:focus{ 
+      border: 1px dotted;
+    border-radius: 5px;}
+ .markBtnContainer div{display:inline-block; cursor:pointer; }
+ .markBtnContainer label,.markBtnContainer input{ cursor:pointer;  }
+ .markBtnContainer svg{    
+ height:15px;
+ width:15px;
+ transform: rotate(-21deg);
+ }
+.markBtnContainer svg{    
+ 
+    fill: red;
+    stroke: black;
+    
+}
+
+html.white-on-black .markBtnContainer svg{    
+ 
+   fill: red;
+    stroke: white;
+
+} 
+
+.ITSWordSelected,ITSWordSelected:hover{border-color:#008800}
+.ITSWordSelectable.ITSWordSelected{}
+.ITSWordSelected:hover{cursor:pointer}
+
+.ITSWordSelectable:hover{}
+.ITSWordSelected{background-color:#b2e8b2}
+
+.ITSStemSequence{display:none}
+.optionOutline,.its-mtable{   
+     
+   
+    padding: 10px 0 !important;
+
+    margin-bottom: 15px;
+   margin-top:20px;
+
+    display: inline-block;
+    border-bottom-width: 6px !important;
+}
+
+html.default .optionOutline, html.default .its-mtable{ border: 1px solid #004976;
+      border-bottom-color:#004976;
+       
+ }
+/* tabular items .its-mtable */
+
+html.white-on-black .optionOutline, html.white-on-black .its-mtable{border: 1px solid white;
+      border-bottom-color:white;}
+
+
+.ITSMCOptionText div{
+display:inline
+}
+
+.nextBtn, #startBtn{
+cursor:pointer;
+
+    border-radius: 5px;
+    
+    font-size: 14px;
+    display:inline-block;
+  
+    position:static
+    }
+  html.default .nextBtn{
+  padding: 5px;
+  background-color:#0077C8;
+    color:white;
+  }
+  #fullScreenBtn{
+cursor:pointer;
+background: linear-gradient(#C70039, red);
+    border-radius: 5px;
+    padding: 5px;
+    margin:10px;        
+    font-size: 14px;
+    display:inline-block;
+    color:white;
+    }
+     
+   
+	html.default body,html.default p{}
+
+@media screen{
+
+	html.white-on-black body,html.white-on-black p,html.white-on-black font{background-color:black;color:white !important}
+
+}
+
+	
+	html.white-on-black #nextBtn, html.white-on-black #startBtn{border:1px solid white;background:#6ED6DD;color:black}
+	
+	html.default #nextBtn:hover,
+	html.default #nextBtn:focus, 
+	.nextBlock:hover, 
+	.nextBlock:focus{background:linear-gradient(#004976, #5490CC);color:white}	
+	
+	html.white-on-black #fullScreenBtn{border:1px solid white;background:#6ED6DD;color:black}
+	
+	html.default #fullScreenBtn:hover,
+	html.default #fullScreenBtn:focus{background: linear-gradient(red,#C70039);color:white}	
+		
+	html.white-on-black #nextBtn:hover,
+	html.white-on-black #nextBtn:focus,
+	html.white-on-black #fullScreenBtn:hover,
+	html.white-on-black #fullScreenBtn:focus
+	html.white-on-black #startBtn:hover,
+	html.white-on-black #startBtn:focus, {
+	    background: white;
+    	color: black;
+	}
+
+html.white-on-black .ITSInstruction #box-g,
+html.white-on-black .ITSItemFooter #box-g{ 
+    border: 2px solid white !important;
+    background: black;
+    color: white;}
+
+.its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout),
+.its-mrow-selector-on .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), 
+.its-mrow-header .its-mcol,
+.its-mrow-subheader .its-mcol{
+	padding: 0 .4rem;
+	text-align:center;
+}
+
+.its-mcol-separator-text,.its-mcol-separator-text-on{margin-left:-5px;}
+.its-mtable .ITSMCOptionACCLabel{margin-left:-5px}
+
+.its-mrow-selector,
+.its-mrow-selector-on {height:36px;}
+
+
+.correctOption .its-mcol-label-text,
+.correctOption .its-mcol-label-text-on,
+.correctOption .its-mcol-separator-text,
+.correctOption .its-mcol-separator-text-on,
+.its-mcol-label-text[style="background-color:yellow"],
+.its-mcol-label-text-on[style="background-color:yellow"],
+.its-mcol-separator-text[style="background-color:yellow"],
+.its-mcol-separator-text-on[style="background-color:yellow"],
+.correctOption .ITSMCOptionACCLabel, 
+.ITSMCOptionText[style="background-color:yellow;"], 
+.ITSMCOptionTextOn[style="background-color:yellow;"], 
+.ITSMCOptionLabelText[style="background-color:yellow;"], 
+.ITSMCOptionLabelTextOn[style="background-color:yellow;"], 
+.ITSMCOptionLabelSeparator[style="background-color:yellow;"],
+.ITSMCOptionLabelSeparatorOn[style="background-color:yellow;"],
+.correctOption .ITSMCOptionText,
+.correctOption .ITSMCOptionTextOn,
+.correctOption .ITSMCOptionLabelSeparator,
+.correctOption .ITSMCOptionLabelSeparatorOn,
+.correctOption .ITSMCOptionLabelTextOn,
+.correctOption .ITSMCOptionLabelText{    background-color: #037C03 !important;
+    color: white;}
+    
+.itdstrikeout td.its-mcol:not(:first-child) label::before, 
+.itdstrikeout td.its-mcol:not(:first-child) label::after,
+html.default td.its-mcol:not(:first-child) label::before, html.default td.its-mcol:not(:first-child) label::after{
+	content: '' !important;
+	text-decoration: line-through !important;
+	height: 2px !important;
+	z-index: 999 !important;
+	
+	opacity:.7 !important;
+
+}
+
+
+
+html.default td.its-mcol:not(:first-child) label::before, 
+html.default td.its-mcol:not(:first-child) label::after{text-decoration-color: black;color: white;}
+
+html.white-on-black td.its-mcol:not(:first-child) label::before, 
+html.white-on-black td.its-mcol:not(:first-child) label::after{text-decoration-color: white;color: black;}
+
+html.default .itdstrikeout td.its-mcol:not(:first-child) label::before, 
+html.default .itdstrikeout td.its-mcol:not(:first-child) label::after{text-decoration-color: black !important;color: white !important;}
+
+html.white-on-black .itdstrikeout td.its-mcol:not(:first-child) label::before, 
+html.white-on-black .itdstrikeout td.its-mcol:not(:first-child) label::after{text-decoration-color: white !important;color: black !important;}
+
+html.default .correctOption td.its-mcol:not(:first-child) label::before, 
+html.default .correctOption td.its-mcol:not(:first-child) label::after{color:#037C03 !important;}
+
+html.default .correctOption.itdstrikeout td.its-mcol:not(:first-child) label::before,
+html.default .correctOption.itdstrikeout td.its-mcol:not(:first-child) label::after{text-decoration-color: white !important;}
+
+html.white-on-black .correctOption.itdstrikeout td.its-mcol:not(:first-child) label::before, 
+html.white-on-black .correctOption.itdstrikeout td.its-mcol:not(:first-child) label::after{color:#037C03 !important;}
+
+.itdstrikeout td.its-mcol:not(:first-child) {
+    text-decoration: line-through;
+}
+
+.itdstrikeout td.its-mcol label{
+opacity:.5 
+}
+
+html.fullscreenad .ITSReadingPassage{
+
+margin:0;
+
+}
+
+
+.correctOption td.its-mcol:not(.ITSMCOptionStrikeout){
+    background-color: #037C03 !important;
+    outline: 1px solid #037C03 !important;
+    }
+    
+html.default .correctOption .its-mcol{color:white}
+
+.placeholder{display:none}
+
+ .its-mtable {border-collapse:collapse}
+
+html.zoom200 .its-mcol-option,
+html.zoom200 .its-mcol-option-on {margin:0}
+
+.its-mcol.ITSMCOptionStrikeout{margin-top:4px}
+
+td.its-mcol div{padding:0 6px !important}
+
+
+
+//client feedback
+.its-mrow-subheader td.its-mcol strong,.its-mrow-subheader td.its-mcol div center strong,.its-mrow-subheader td{
+    padding: 0 6px !important;
+}
+
+html.zoom200 .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html.zoom200 .its-mrow-selector-on .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html.zoom200 .its-mrow-header .its-mcol{padding:0}
+
+
+html.default img.white-on-black{display:none}
+html.default img.default{display:block}
+
+html.white-on-black img.white-on-black{display:block}
+html.white-on-black img.default{display:none}
+
+
+/* full screen media player*/
+
+#clone > div + div.zoom125{zoom:1.25}
+#clone > div + div.zoom150{zoom:1.5}
+#clone > div + div.zoom200{zoom:2}
+
+
+html.default #clone .closeButton{
+ border: 1px solid #004976;
+ background-color: #004976;
+    color: white;
+ }
+
+ html.default #clone .closeButton:focus{ 
+   outline: 2px dotted white;
+   outline-offset: 2px;
+   }
+    
+  html.default #clone .closeButton svg{fill:white;border-color: white;  	 
+  } 
+html.default #clone .closeButton:hover svg{border-color: white;fill:#004976;stroke:white; 	 
+ }
+ #clone .closeButton{    
+
+height: 25px;
+margin: 0 auto;
+width: 25px;
+position: absolute;
+right: 15px;
+top: 6px;
+border:none;
+cursor:pointer;
+  z-index:997;
+   border-radius: 5px;
+}
+
+#clone .closeButton svg{    
+height: 21px;
+width: 21px;
+margin-left: -4.5px;
+
+}	  
+
+#clone .closeButton span {
+font-size: 26px;
+top: -9px;
+position: absolute;
+left: 7px;
+color: #0A8CBD;
+padding: 5px 0 0 5px;
+}
+
+html.white-on-black .ITSMCOptionMarkerOn:disabled:after, html.white-on-black .its-mcol-option-on:disabled:after  {
+    position: absolute;
+    content: '';
+    display: block;
+    width: 100%;
+    height: 13px;
+    border-radius: 50%;
+    background-color: dimgrey;
+    width: 13px;
+    box-sizing: border-box;
+    margin: 0;
+    border: 2px solid white;
+}
+
+.ITSReadingPassage object#ad{
+    margin: 0px auto;
+    text-align: center;
+    display: block;
+  /*  transform-origin: center top !important; */
+
+}
+
+#ad,.ITSReadingPassage svg { display: flex; align-items: center; justify-content: center; margin: 0 auto; }
+
+
+
+.hideGroupedBtn{clip: rect(1px, 1px, 1px, 1px);
+    height: 1px;
+    width: 1px;
+    padding: 0;
+    margin: 0;
+    border: 0;  
+      
+}
+
+
+
+.nextBtn{position:absolute}
+
+.its-item-td.s-ques{padding-top: 3rem;
+    padding-bottom: 4rem;}
+.nextBtn{}
+.shell{    outline: 2px solid transparent;}
+
+.nextBtnContainer{ 
+	width:100%;
+margin-top:-40px;
+    height: 40px;   
+    margin-right: 30px;
+    position: absolute;
+    border: 1px solid transparent;}
+    
+   .nextBtnContainer,.markBtnContainer{position:absolute; padding:6px;z-index:997;max-width:300px}
+   
+.ITSMCOptionStrikeout span {
+    position: absolute;
+    margin-top: -20px;
+    margin-left:-11px;
+}
+
+/* .ITSHorizontalOptions .ITSMCOptionStrikeout span{margin-left:-16px !important}*/
+ 
+.is-hidden {
+  border:0 !important;clip:rect(0,0,0,0) !important;
+  height:1px !important;
+  left:-9999px;
+  margin:-1px !important;
+  overflow:hidden !important;
+  padding:0 !important;
+  position:absolute !important;
+  top:-9999px;
+  width:1px !important;
+  -webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+     -khtml-user-select: none; /* Konqueror HTML */
+       -moz-user-select: none; /* Old versions of Firefox */
+        -ms-user-select: none; /* Internet Explorer/Edge */
+            user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome, Edge, Opera and Firefox */ 
+}
+
+/* fb1377190  old table option items*/
+.ITSMCOptionText table[frame="void"],
+.ITSMCOptionTextOn table[frame="void"] {
+    max-width: 95%;    display: inline-block;
+}
+
+/* Preview pool*/
+
+
+html:not(.nsas).previewpool #box-g ~ instruction{  
+    display: block;}
+
+html:not(.nsas).previewpool #box-g ~ .optionOutline {
+    margin-bottom: 45px;
+}
+
+html:not(.nsas).previewpool .ITSItemHeader #box-g{margin-top:40px}
+html:not(.nsas).previewpool .ITSItemFooter #box-g{margin-top:10px}
+
+html:not(.nsas).previewpool:not(.hasGallery) .shell, 
+html:not(.nsas).previewpool:not(.hasGallery) .shellFocus{padding:5px 5px 10px 10px;}
+
+html:not(.nsas).previewpool:not(.hasGallery):not(.zoom200) .shell, 
+html:not(.nsas).previewpool:not(.hasGallery):not(.zoom200) .shellFocus{}
+
+html:not(.nsas).previewpool:not(.hasGallery).forceWidth .shell, 
+html:not(.nsas).previewpool:not(.hasGallery).forceWidth .shellFocus{max-width:98%}
+
+
+html:not(.nsas).previewpool:not(.hasGallery) body{padding-top: 40px;}
+
+html:not(.nsas).previewpool #itmshl2,
+html:not(.nsas).previewpool #itmshl3{ padding-top: 40px;}
+
+html:not(.nsas).previewpool #itmshl1 .optionOutline,
+html:not(.nsas).previewpool #itmshl2 .optionOutline,
+html:not(.nsas).previewpool #itmshl3 .optionOutline{    margin-bottom: 60px;}
+html:not(.nsas).previewpool #itmshl2 .nextBtnContainer,
+html:not(.nsas).previewpool #itmshl3 .nextBtnContainer{margin-top:-40px}
+
+html:not(.nsas).previewpool:not(.hasGalery) .markBtnContainer{margin-top:-40px}
+
+html:not(.nsas).previewpool:not(.hasGalery) section:nth-of-type(1) .markBtnContainer{margin-top:0px}
+
+html:not(.nsas).previewpool:not(.hasGallery).forceWidth section:nth-of-type(1) .markBtnContainer{margin-top:0px}
+html:not(.nsas).previewpool:not(.hasGallery).forceWidth section:nth-of-type(2) .markBtnContainer{margin-top:-40px}
+
+html:not(.nsas).previewpool body{margin-bottom:0}
+
+html:not(.nsas).zoom100 .ITSStemText,html:not(.nsas).zoom100 .optionOutline,html:not(.nsas).zoom100 .ITSInstruction, html:not(.nsas).zoom100 .its-mtable{max-width:56vw}
+html:not(.nsas).zoom125 .ITSStemText,html:not(.nsas).zoom125 .optionOutline,html:not(.nsas).zoom125 .ITSInstruction, html:not(.nsas).zoom125 .its-mtable{max-width:66vw;}     
+html:not(.nsas).zoom150 .ITSStemText,html:not(.nsas).zoom150 .optionOutline,html:not(.nsas).zoom150 .ITSInstruction, html:not(.nsas).zoom150 .its-mtable{max-width:80vw}
+html:not(.nsas).zoom200 .ITSStemText,html:not(.nsas).zoom200 .optionOutline,html:not(.nsas).zoom200 .ITSInstruction, html:not(.nsas).zoom200 .its-mtable{max-width:98vw}
+     
+body.forceWidth .ITSStemText,
+body.forceWidth .optionOutline,
+body.forceWidth .ITSInstruction,
+body.forceWidth .its-mtable,
+html.forceWidth .ITSStemText,
+html.forceWidth .optionOutline,
+html.forceWidth .ITSInstruction,
+html.forceWidth .its-mtable{max-width:80vw !important }
+ 
+      
+      html:not(.nsas).labActive .ITSStemText,
+      html:not(.nsas).labActive .optionOutline,
+      html:not(.nsas).labActive .ITSInstruction,
+      html:not(.nsas).labActive .its-mtable{max-width:80vw !important}
+    
+      html:not(.nsas).labActive.zoom200 .ITSStemText,
+      html:not(.nsas).labActive.zoom200 .optionOutline,
+      html:not(.nsas).labActive.zoom200 .ITSInstruction,
+      html:not(.nsas).labActive.zoom200 .its-mtable{max-width:98vw !important}
+      
+html:not(.nsas) .its-mcol-selectorcells{width:45px}
+
+html:not(.nsas) .ckeditor-small-caps{font-variant:small-caps}
+
+html:not(.nsas).white-on-black .tooltip{
+    color: white;
+    border: 1px solid white;
+}
+
+
+
+html:not(.nsas) .resultTable{padding:15px 0}
+html:not(.nsas) .ITSStemText table{padding:0 0 15px 0}
+
+html:not(.nsas) .leftAlign{text-align:left}
+html:not(.nsas) .centerAlign{text-align:center}
+html:not(.nsas) .rightAlign{text-align:right}
+
+
+html.previewpool .shellFocus, html.previewpool .shell{padding:2px}
+
+html:not(.nsas).ITSReadingPassage{font:normal normal normal 1.05rem/1.4 "Arial Unicode MS", Arial_for_NBME, Arial, Helvetica, "Lucida Sans Unicode", "Trebuchet MS", sans-serif}
+
+ 	  .ITSHorizontalOptions .ITSMCOptionText	{
+        PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; visibility: hidden; 
+      }
+      .ITSHorizontalOptions .ITSMCOptionTextOn	{
+        PADDING-BOTTOM: 0px; PADDING-LEFT: 0px; PADDING-RIGHT: 0px; VERTICAL-ALIGN: top; PADDING-TOP: 0px; visibility: hidden; 
+      }
+      
+      .ITSHorizontalOptions .label-box{max-height:25px;min-height:25px;}
+      
+     
+      
+      html:not(.nsas) .ITSStemText table[align="left"]{ float: none !important;
+		  display: block;
+		   clear: both;
+		}
+		
+
+
+
+
+		
+html:not(.nsas):not(.hasGallery).previewpool .ITSStemLeft .its-mtable ~ .nextBtnContainer{margin-top:10px;}
+
+html:not(.nsas):not(.hasGallery).previewpool .ITSItemHeader + .ITSItemContainer .optionOutline ~ .nextBtnContainer,
+html:not(.nsas):not(.hasGallery).previewpool .ITSItemHeader + .ITSItemContainer .optionOutline ~ .its-mtable{margin-top:-40px}
+
+html:not(.nsas) sup, html:not(.nsas) sub {
+    position: relative;
+    line-height: 0;
+    font-size: 75%;
+    vertical-align: baseline;
+}
+
+html:not(.nsas) sup{top: -0.5em;}
+html:not(.nsas) sub{bottom: -0.5em;}
+
+
+
+html:not(.nsas) .resultTable, html:not(.nsas) .ITSStemText table{    border-collapse: collapse;}
+
+
+html:not(.nsas).hasViewer:not(.hasGallery).zoom100 .its-item-td.s-ques{max-width:98vw}
+ 
+html:not(.nsas).hasViewer:not(.hasGallery) .ITSStemLeft,html.hasViewer:not(.hasGallery) .ITSStemRight{    max-width: 50vw;
+    display: inline-block;
+    flex: 1;
+}
+html:not(.nsas).hasViewer:not(.hasGallery).zoom100 .ITSStemLeft{float:left;width:45%;
+margin-right:10%}
+
+html:not(.nsas).hasViewer:not(.hasGallery):not(.zoom100) .its-item-td.s-ques{
+    display: flex;
+    flex-direction: row;
+    padding-right: 0;
+    max-width: 100rem;
+    flex-direction: column;
+}
+
+html:not(.nsas).hasViewer:not(.gallery):not(.zoom100) .ITSStemLeft{order:2}
+html:not(.nsas).hasViewer:not(.gallery):not(.zoom100) .ITSStemRight{order:1;text-align:center}
+
+html:not(.nsas).hasViewer:not(.gallery) .nextBtnContainer{    margin-top: 20px;}
+
+
+html:not(.nsas) table[align="center"] tr[align="center"] td[colspan="2"]{
+    max-width: initial !important;
+}
+
+
+/*****/
+html:not(.nsas).zoom100.hasGallery instruction .IntroContent{max-width:45vw}
+
+html:not(.nsas).default .ITSStemText table[align="center"] tr:hover,
+html:not(.nsas).default .ITSStemText table[align="left"] tr:hover,
+html:not(.nsas).default .its-mrow-selector:hover, 
+html:not(.nsas).default .its-mrow-selector-on:hover,
+html:not(.nsas).default .ITSReadingPassage table[align="left"] tr:hover,
+html:not(.nsas).default .ITSReadingPassage table[border="0"] tr:hover,
+html:not(.nsas).default .ITSReadingPassage table tr:hover,
+html:not(.nsas).default .IntroContent table tr:hover,
+html:not(.nsas).default instruction table:not(#box-g) tr:hover{background-color: #D7DCED}
+ 
+html:not(.nsas).white-on-black .ITSStemText table[align="center"] tr:hover,
+html:not(.nsas).white-on-black .ITSStemText table[align="left"] tr:hover, 
+html:not(.nsas).white-on-black .its-mrow-selector:hover, 
+html:not(.nsas).white-on-black .its-mrow-selector-on:hover,
+html:not(.nsas).white-on-black table tr[align="left"]:hover,
+html:not(.nsas).white-on-black .ITSReadingPassage table[align="left"] tr:hover,
+html:not(.nsas).white-on-black .ITSReadingPassage table[border="0"] tr:hover,
+html:not(.nsas).white-on-black .ITSReadingPassage table tr:hover,
+html:not(.nsas).white-on-black instruction table:not(#box-g) tr:hover{background-color: #222}
+
+
+
+hr{width:100%}
+
+/* pool styles */
+
+/* remove, just needed to override TM style whiel debugging */
+html:not(.nsas):not(.hasGallery):not(.zoom200) .shell, html:not(.nsas):not(.hasGallery):not(.zoom200) .shellFocus{max-width:initial}
+
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth):not(.ftype) .its-item-td.s-ques,
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth):not(.ftype) .its-item-td.s-ques #box-g,
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth):not(.ftype).previewpool .ITSItemHeader,
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth):not(.ftype).previewpool .ITSItemFooter{width:51rem}
+
+
+/*html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth).labActive .its-item-td.s-ques{width:71rem}*/
+
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth).ftype .its-item-td.s-ques #box-g,
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth).ftype:not(.previewpool) .its-item-td.s-ques,
+{width:51rem}
+
+
+html:not(.nsas).zoom100:not(.forceWidth):not(.ftype) .ITSItemContainer ,
+html:not(.nsas).zoom100.ftype .ITSItemContainer,
+html:not(.nsas).zoom100.ftype .ITSItemHeader,
+html:not(.nsas).zoom100.ftype .ITSItemFooter {width:51rem}
+
+html:not(.nsas):not(.hasGallery).zoom100:not(.hasViewer):not(.forceWidth):not(.ftype).previewpool .ITSStemText{width: 51rem;}
+
+html:not(.nsas).zoom125:not(.forceWidth) .ITSItemFooter,
+html:not(.nsas).zoom125:not(.forceWidth) .ITSItemContainer,
+html:not(.nsas).zoom125:not(.forceWidth) .IntroContent,
+html:not(.nsas):not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom125 .ITSItemHeader,
+html:not(.nsas):not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom125 .ITSItemFooter {max-width:66vw}
+html:not(.nsas).zoom150:not(.forceWidth) .ITSItemFooter,
+html:not(.nsas).zoom150:not(.forceWidth) .ITSItemContainer,
+html:not(.nsas).zoom150:not(.forceWidth) .IntroContent,
+html:not(.nsas):not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom150 .ITSItemHeader,
+html:not(.nsas):not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom150 .ITSItemFooter {max-width:80vw}
+html:not(.nsas).zoom200:not(.forceWidth) .ITSItemFooter,
+html:not(.nsas).zoom200:not(.forceWidth) .ITSItemContainer,
+html:not(.nsas).zoom200:not(.forceWidth) .IntroContent,
+html:not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom200 .ITSItemHeader,
+html:not(.hasGallery):not(.hasViewer):not(.forceWidth).zoom200 .ITSItemFooter {max-width:93vw}
+
+html:not(.nsas).default .ITSStemText table[align="center"] tr:hover,
+html:not(.nsas).default .ITSStemText table[align="left"] tr:hover,
+html:not(.nsas).default .its-mrow-selector:hover, 
+html:not(.nsas).default .its-mrow-selector-on:hover,
+html:not(.nsas).default .ITSReadingPassage table[align="left"] tr:hover,
+html:not(.nsas).default .ITSReadingPassage table[border="0"] tr:hover,
+html:not(.nsas).default .ITSReadingPassage table tr:hover,
+html:not(.nsas).default .IntroContent table tr:hover,
+html:not(.nsas).default instruction table tr:hover,
+html:not(.nsas).default .ITSItemHeader .ITSIntroLeft table[align="left"] tr:hover{background-color: #D7DCED}
+ 
+html:not(.nsas).white-on-black .ITSStemText table[align="center"] tr:hover,
+html:not(.nsas).white-on-black .ITSStemText table[align="left"] tr:hover, 
+html:not(.nsas).white-on-black .its-mrow-selector:hover, 
+html:not(.nsas).white-on-black .its-mrow-selector-on:hover,
+html:not(.nsas).white-on-black table tr[align="left"]:hover,
+html:not(.nsas).white-on-black .ITSReadingPassage table[align="left"] tr:hover,
+html:not(.nsas).white-on-black .ITSReadingPassage table[border="0"] tr:hover,
+html:not(.nsas).white-on-black .ITSReadingPassage table tr:hover,
+html:not(.nsas).white-on-black instruction table tr:hover,
+html:not(.nsas).white-on-black .ITSItemHeader .ITSIntroLeft table[align="left"] tr:hover{background-color: #222}
+
+
+  html:not(.nsas) .ITSStemText table[align="left"],
+  html:not(.nsas) .IntroContent table[align="left"],
+  html:not(.nsas) .ITSItemHeader .ITSIntroLeft table[align="left"]{ float: none !important;
+		  display: block;
+		   clear: both;
+		}
+	
+	 
+		
+
+			html:not(.nsas) .ITSStemText table[align="center"] td,
+	 	html:not(.nsas) .IntroContent table[align="center"] td,
+	 	html:not(.nsas) .ITSItemHeader .ITSIntroLeft table[align="center"] td{width:fit-content !important}
+	 	
+	 		html:not(.nsas) .ITSStemText table[align="left"] td span,
+	 		html:not(.nsas) .ITSStemText table[align="left"] td{ white-space: nowrap !Important;}
+		
+
+	html:not(.nsas) .ITSReadingPassage table{border-spacing:0;}
+
+	html:not(.nsas) .ITSStemText td, html:not(.nsas) .ITSStemText th,
+	html:not(.nsas) .IntroContent td, html:not(.nsas) .IntroContent th,
+	html:not(.nsas) .ITSItemHeader td,	html:not(.nsas) .ITSItemHeader th{
+	    padding: 2px 0.5em 1px 2px;
+	    white-space: initial;
+
+	    min-width: max-content !important;
+	}
+ 
+	
+html:not(.nsas).default .its-mrow-selector:hover td.its-mcol:not(:first-child) label::before, 
+html:not(.nsas).default .its-mrow-selector-on:hover td.its-mcol:not(:first-child) label::before,
+html:not(.nsas).default .its-mrow-selector:hover td.its-mcol:not(:first-child) label::after, 
+html:not(.nsas).default .its-mrow-selector-on:hover td.its-mcol:not(:first-child) label::after{color: #D7DCED}
+
+html:not(.nsas).white-on-black .its-mrow-selector:hover td.its-mcol:not(:first-child) label::before, 
+html:not(.nsas).white-on-black .its-mrow-selector-on:hover td.its-mcol:not(:first-child) label::before,
+html:not(.nsas).white-on-black .its-mrow-selector:hover td.its-mcol:not(:first-child) label::after, 
+html:not(.nsas).white-on-black .its-mrow-selector-on:hover td.its-mcol:not(:first-child) label::after{color: #222}
+
+html:not(.nsas).white-on-black.hasGallery .ITSItemHeader #box-g{    background: black !important;
+    border: 2px solid white !important;color:white}
+
+
+html:not(.nsas) .resultTable{		padding: 0px;
+		margin: 1em auto;
+		border-collapse: collapse;}
+html:not(.nsas) .ITSStemText table{	padding: 0px;
+	
+		border-collapse: collapse;}
+html:not(.nsas) .IntroContent table{padding:0px;	
+		border-collapse: collapse;}
+    
+html:not(.nsas) .ITSStemText td{white-space:initial}
+html:not(.nsas) .ITSStemText table[align="center"] td[style*="text-align:center"],
+html:not(.nsas) .IntroContent table[align="center"] td[style*="text-align:center"]{white-space:nowrap}
+		
+.ITSItemHeader instruction #item-number{width: 100%;
+    display: inline-block;}
+    
+html:not(.nsas) .ITSStemText table[cellpadding="1"] td[style*="text-align:center"]{white-space:initial !important}
+
+html:not(.nsas) .ITSStemText table[align="center"] td[style*="text-align:center"],
+html:not(.nsas) .IntroContent table[align="center"] td[style*="text-align:center"],
+html:not(.nsas) .ITSIntroLeft table[align="center"] td[style*="text-align:center"]{white-space:nowrap}
+
+hr{width:100%}
+
+html:not(.nsas) .its-mrow-header, html:not(.nsas) .its-mrow-subheader,html:not(.nsas) .its-mcol,
+html:not(.nsas) .its-mrow-header span, html:not(.nsas) .its-mrow-subheader span,html:not(.nsas) .its-mcol span{font-size:12pt !important}
+
+html:not(.nsas) .its-mrow-header b, html:not(.nsas) .its-mrow-subheader b {font-weight:bold !important}
+
+
+
+html.hasGallery.hasViewer .ITSStemLeft{    
+    float: initial;
+    margin-right: 0;}
+    
+   
+html:not(.nsas).hasViewer:not(hasGallery):not(.zoom100) .shell {
+    display: flex;
+    flex-direction: column;
+}
+
+html:not(.nsas).hasViewer:not(.hasGallery).zoom100 .ITSStemLeft{
+	float:initial;
+}
+html:not(.nsas).hasViewer:not(.hasGallery).zoom100 .ITSStemRight{
+	text-align:center;
+	max-width:46vw;
+	float:initial;
+	width:initial;
+}
+
+
+html:not(.nsas):not(.labActive).zoom100 .ITSItemHeader instruction{display:inline-block}
+html:not(.nsas):not(.zoom100).hasGallery .ITSItemContainer .nextBtnContainer{position:initial}
+
+html:not(.nsas) #itmshl1 .optionOutline, 
+html:not(.nsas) #itmshl2 .optionOutline, 
+html:not(.nsas) #itmshl3 .optionOutline{    margin-bottom: 60px;}
+
+html:not(.nsas):not(.hasGallery) .shell, html:not(.nsas):not(.hasGallery) .shellFocus{padding:5px 5px 10px 10px}
+
+html:not(.nsas) .its-item-td.s-ques{padding:initial}
+
+html:not(.nsas) #itmshl2, html:not(.nsas) #itmshl3{    padding-top: 40px;}
+
+html:not(.nsas) .ITSItemHeader #box-g{margin-top: 40px;}
+
+/*html:not(.nsas):not(.hasGallery) body{padding-top: 40px;}*/
+
+html:not(.nsas).forceWidth.zoom100 .ITSItemHeader instruction{width:100%}
+
+html:not(.nsas) .ITSItemHeader instruction .IntroContent table[align="left"]:first-of-type,
+html:not(.nsas) .ITSItemHeader instruction .ITSIntroLeft table[align="left"]:first-of-type,
+html:not(.nsas) .ITSItemHeader instruction .ITSIntroLeft table[align="center"]:first-of-type,
+html:not(.nsas) .its-item-td.ITSStemText table[align="left"]:first-of-type{    padding: 21px 0;}
+
+html:not(.nsas) .showAnswer {
+cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    display: inline-block;
+    position: static;
+    margin-left:5px;
+    padding:5px;
+  }
+
+html:not(.nsas).default .showAnswer {color:black}
+html:not(.nsas).white-on-black .showAnswer {background-color:black;color:white;border-color:white}
+
+html:not(.nsas):not(.zoom100).hasGallery .ITSItemContainer{padding:0 !important}
+
+	html:not(.nsas) .ITSStemText table[align="center"],
+	 	html:not(.nsas) .IntroContent table[align="center"],
+	 	html:not(.nsas) .ITSItemHeader .ITSIntroLeft table[align="center"]{
+		padding: 0px;
+	/*	width: 80% !important;*/
+		margin: 1em auto;
+		}
+html.white-on-black .correctOption p{    background-color: #037C03 !important;
+    color: white;}
+    
+html.default.forceWidth .shell{background-color:transparent !important;color:black !important}
+html.white-on-black.forceWidth .shell{}
+
+.itdstrikeout td.its-mcol:not(:first-child) label::before, .itdstrikeout td.its-mcol:not(:first-child) label::after, html.default td.its-mcol:not(:first-child) label::before, html.default td.its-mcol:not(:first-child) label::after{content: '' !important;}
+
+html.white-on-black #box-g{    background: black !important;
+    border: 2px solid white !important;
+}
+html.default #box-g{ background:#ecf2f9 !important}
+
+html:not(.nsas).orientation.tutorial .s-ques .ITSInstruction{margin-top:40px}
+html:not(.nsas).orientation.tutorial .nextBtnContainer ~ directions{margin-top:20px;display:block}
+html:not(.nsas).orientation.tutorial .ITSInstruction{max-width:98vw}
+
+.ITSMCOptionTableOn .strikeout-yes,
+.its-mrow-selector-on .strikeout-yes{display:none !important}
+
+.ITSMCOptionTableOn .strikeout-no,
+.its-mrow-selector-on .strikeout-no{opacity:.9}
+
+
+/*Joanne added to increase column width */
+html.zoom100 td.its-mcol,html.zoom125 td.its-mcol {
+    display: table-cell;
+    width: fit-content;
+}
+
+html.zoom100 td.its-mcol span,html.zoom125 td.its-mcol span {
+    display: inline-block;
+}
+
+html:not(.zoom100).labActive .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), 
+html:not(.zoom100).labActive .its-mrow-selector-on .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), 
+html:not(.zoom100).labActive .its-mrow-header .its-mcol, 
+html:not(.zoom100).labActive .its-mrow-subheader .its-mcol{padding:0 .25rem} /* add tiny bit of padding */
+
+
+html.zoom100:not(.forceWidth) .ITSItemHeader + .ITSItemContainer .ITSStemText {
+    width: 46vw;
+}
+
+html.zoom100:not(.forceWidth).labActive .ITSItemHeader + .ITSItemContainer .ITSStemText{width:66vw}
+
+html.forceWidth .nextBtnContainer{width:initial}
+
+html.forceWidth .its-mtable{margin-bottom:40px}
+html.forceWidth .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout){padding:0}
+html.zoom100.forceWidth td.its-mcol, html.zoom125.forceWidth td.its-mcol{display:revert}
+html.zoom100.forceWidth td.its-mcol span, html.zoom125.forceWidth td.its-mcol span{display:revert}
+html.forceWidth .its-mcol-selectorcells{width:52px}
+
+html.zoom200 .its-mcol.ITSMCOptionStrikeout{width:26px}
+html.zoom200 .its-mcol.ITSMCOptionStrikeout .strikeout-btn{width:4px}
+
+html.zoom200 .its-mrow-selector .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html.zoom200 .its-mrow-selector-on .its-mcol:not(:first-child):not(.ITSMCOptionStrikeout), html.zoom200 .its-mrow-header .its-mcol{padding:0 2px}
+
+#introcontainer #startBtn:hover,#introcontainer #startBtn:focus{
+    background: linear-gradient(#BBB 44%, #EEE);
+      
+}
+
+#introcontainer #startBtn:focus{
+  outline: 1px dotted;
+    outline-offset: 3px;
+}
+
+
+/*ftype #160*/
+.s-ques .ITSItemHeader ~ .its-mtable{
+	margin-bottom: 40px;
+}
+
+object{ pointer-events: none;}
+
+
+html.zoom200.ftype .shell{    border: 2px dotted transparent;}
+html.zoom200.ftype .shellFocus{    border: 2px dotted;outline:none;border-right:none}
+html.zoom200.ftype body{margin-right:25px;}
+
+.nextBtn{white-space: nowrap;padding:5px}
+
+
+html.default .ITSMCOptionTableOn:hover,html.default .ITSMCOptionTable:hover {
+    background-color: #D7DCED;
+    outline: none;
+}
+
+
+html.white-on-black .ITSMCOptionTableOn:hover,html.white-on-black .ITSMCOptionTable:hover {
+    background-color: #222;
+    outline: none;
+}
+
+
+
+.label-box > label{margin-top:7px}
+
+.ITSMCOptionMarkerCell {
+    PADDING-TOP: 4px;
+}
+.ITSMCOptionStrikeout span{margin-top: -13px !important;}
+
+html.white-on-black .ITSMCOptionStrikeout .strikeout-yes{    margin-top: -7px !important;
+    margin-left: -9px;}
+html.white-on-black body, html.white-on-black p, html.white-on-black font{background-color:transparent}
+.ITSMCOptionTableOn:hover p, .ITSMCOptionTable:hover font{color:black}
+
+
+
+html:not(.nsas).default instruction table:not(#box-g) tr:hover{background-color: #D7DCED}
+ 
+
+html:not(.nsas).white-on-black instruction table:not(#box-g) tr:hover{background-color: #222}
+
+/* For the up button */
+html.default::-webkit-scrollbar-button:single-button:decrement {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path fill="grey" d="M12 8l-6 6h12z"/></svg>') no-repeat center center;
+}
+
+/* For the down button */
+html.default::-webkit-scrollbar-button:single-button:increment {
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24"><path fill="grey" d="M12 16l6-6H6z"/></svg>') no-repeat center center;
+}
+
+html.nsas .nextBtnContainer[seq="1"] {
+    z-index: 999;
+}
+
+td.its-mcol:first-of-type{min-width: 30px;}
+.itdtouchhilite {background-color: blue; color: white; cursor:hand; cursor:pointer;}
+
+/* --- */
+
+img {
+-webkit-touch-callout: none;
+-webkit-user-select: none;
+-khtml-user-select: none;
+-moz-user-select: none;
+-ms-user-select: none;
+user-select: none;
+-webkit-user-drag: none;
+user-drag: none;
+}
+
+
+===== IFRAME DOM =====
+<html lang="en" class="hasGallery landscape zoom orientation zoom100 labActive white-on-black" translate="no"><head>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="google" content="notranslate">
+
+<meta http-equiv="imagetoolbar" content="no">
+<meta name="format-detection" content="telephone=no">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+<link rel="stylesheet" href="itdmedia.aspx?data=MTUyMjg2MzY4LDI1LjEuMC4wLDQwNDU0OCwyNjcsMzY5NSxFTlUsNzg0M0Q4REMtRDE5Qi00QkU3LTk2MUUtMzA1MzM2MDczMDkwLCw3MjA1NzU5NDAzNzkyNzk3MCwwLDAsLCwzLDEsZWRnZSwwLDAsMSwwLDEsMCwx-Ltbh8IHaZ4E%3d&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/TW_MG_styles.css" id="TW_MG_stylescss"></head>
+<body class="ITSMultipleChoice" oncut="return false;" oncopy="return false;" onpaste="return false;" onload="vContentLoaded=true;if( typeof ITDFirstAction == 'function' ) ITDFirstAction();" style="padding-top: 40px;"><form id="ITD-ITEM" name="ITD-ITEM" method="post" target="ElementDisplayFrame" autocomplete="off" onsubmit="return false">
+<input type="hidden" id="WT" name="WT" value="ElementDisplayFrame" style="">
+<input type="hidden" name="TimeSpentOnObject" id="TimeSpentOnObject" style="">
+<input type="hidden" name="RationaleTimeSpent" id="RationaleTimeSpent" style="">
+<input type="hidden" name="TimeoutAction" id="TimeoutAction" style="">
+<input type="hidden" id="UTCO" name="UTCO" value="420" style="">
+<input id="PC" name="PC" type="hidden" value="0" style="">
+<input type="hidden" name="SaveCounter" id="SaveCounter" style="" value="65">
+<input type="hidden" name="CheckAudioCapture" id="CheckAudioCapture" value="3" style="">
+<input id="Actions" name="Actions" type="hidden" value="[{&quot;type&quot;:1,&quot;duration&quot;:0,&quot;answer&quot;:&quot;timespent-GetItemStatusesSucceeded -- &gt; navpanelloaded: time=1787061147735&quot;,&quot;seconds&quot;:2,&quot;time&quot;:&quot;2026-08-18T13:52:27.735Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:1,&quot;duration&quot;:0,&quot;answer&quot;:&quot;Unauthorized Break Started&quot;,&quot;seconds&quot;:300,&quot;time&quot;:&quot;2026-08-18T13:57:27.889Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:14,&quot;duration&quot;:300010,&quot;answer&quot;:&quot;1 - Unauthorized break started&quot;,&quot;seconds&quot;:300,&quot;time&quot;:&quot;2026-08-18T13:57:27.889Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:15,&quot;duration&quot;:419543,&quot;answer&quot;:&quot;2 - Unauthorized break ended&quot;,&quot;seconds&quot;:420,&quot;time&quot;:&quot;2026-08-18T13:59:27.422Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:1,&quot;duration&quot;:0,&quot;answer&quot;:&quot;Unauthorized Break Ended&quot;,&quot;seconds&quot;:420,&quot;time&quot;:&quot;2026-08-18T13:59:27.422Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:1,&quot;duration&quot;:419543,&quot;answer&quot;:&quot;UI dialogue- alert-endunauthorizedbreak&quot;,&quot;seconds&quot;:420,&quot;time&quot;:&quot;2026-08-18T13:59:27.422Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:1,&quot;duration&quot;:441008,&quot;answer&quot;:&quot;User Action tools&quot;,&quot;seconds&quot;:441,&quot;time&quot;:&quot;2026-08-18T13:59:48.887Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:1,&quot;duration&quot;:510917,&quot;answer&quot;:&quot;User Action labvalues&quot;,&quot;seconds&quot;:511,&quot;time&quot;:&quot;2026-08-18T14:00:58.796Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:1,&quot;duration&quot;:543657,&quot;answer&quot;:&quot;User Action tools&quot;,&quot;seconds&quot;:544,&quot;time&quot;:&quot;2026-08-18T14:01:31.536Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:70,&quot;duration&quot;:0,&quot;answer&quot;:&quot;User Action - change contrast&quot;,&quot;seconds&quot;:573,&quot;time&quot;:&quot;2026-08-18T14:02:00.780Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:1,&quot;duration&quot;:572901,&quot;answer&quot;:&quot;User Action colorscheme-white-on-black&quot;,&quot;seconds&quot;:573,&quot;time&quot;:&quot;2026-08-18T14:02:00.780Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:52,&quot;duration&quot;:0,&quot;answer&quot;:&quot;User Action - show calculator&quot;,&quot;seconds&quot;:584,&quot;time&quot;:&quot;2026-08-18T14:02:11.753Z&quot;,&quot;count&quot;:1},{&quot;type&quot;:1,&quot;duration&quot;:583876,&quot;answer&quot;:&quot;User Action calculator&quot;,&quot;seconds&quot;:584,&quot;time&quot;:&quot;2026-08-18T14:02:11.755Z&quot;,&quot;count&quot;:1}]" style="">
+<input id="ExhibitsSeen" name="ExhibitsSeen" type="hidden" value="0" style="">
+<input id="ExhibitList" name="ExhibitList" type="hidden" value="" style="">
+<input id="ServerTime" name="ServerTime" type="hidden" value="08/18/2026 13:52:27" style="">
+
+<input name="R1" ol="1" type="hidden" value="" style="">
+<input name="SO1" type="hidden" value="" style="">
+
+<input name="Annotations" type="hidden" value="" style="">
+<input id="CurrentItems" name="CurrentItems" type="hidden" value="SCBW9789MCE6563" style="">
+<input id="CurrentIWItems" name="CurrentIWItems" type="hidden" value="Multiple%20Choice" style="">
+<input id="CurrentItemKeys" name="CurrentItemKeys" type="hidden" value="527832" style="">
+<input id="Variables" name="Variables" type="hidden" value="lastSection=1,isStrikeoutToggled=true,currentZoomIndex=0,UIValue=white-on-black,itemSeq=1,caseItems=0,rulesSeen=false,UTCO=420,ITDTimingType0=2" style="">
+<input id="NavigationTime" name="NavigationTime" type="hidden" value="1445" style="">
+<input id="NavigationCMD" name="NavigationCMD" type="hidden" value="LOAD" style="">
+<input id="TimeToPageStart" name="TimeToPageStart" type="hidden" value="805" style="">
+<input id="TimeToPageEnd" name="TimeToPageEnd" type="hidden" value="1036" style="">
+<input name="MinSelectionRequired" type="hidden" value="1" style="">
+<input name="MaxSelectionAllowed" type="hidden" value="1" style="">
+<input name="MarkPage" type="hidden" value="False" style="">
+
+<a name="SCBW9789MCE6563"></a>
+<input type="hidden" name="CM1" value="0" style="">
+<input type="hidden" name="SQ1" value="" style="">
+<section style="margin-top: 5px;">
+<h2 class="its-item-visually-hidden" id="itmstem1Info" aria-hidden="true" style="display: none;">Question 1.</h2><span class="its-item-visually-hidden">This is a multiple choice question for which you need to select 1 answer from 5 choices.</span>
+<div id="itmshl1" class="shell its-item-table" style="width:100%;" itemseq="1"><div class="markBtnContainer" style="margin-top: -40px; margin-left: -10px;"><input type="checkbox" id="markBtn" class="markBtn" onclick="itd.markItem();" style=""><label for="markBtn"><div><svg class="bi bi-flag-fill" viewBox="0 0 16 16" id="flag-fill"><path d="M14.778.085A.5.5 0 0 1 15 .5V8a.5.5 0 0 1-.314.464L14.5 8l.186.464-.003.001-.006.003-.023.009a12 12 0 0 1-.397.15c-.264.095-.631.223-1.047.35-.816.252-1.879.523-2.71.523-.847 0-1.548-.28-2.158-.525l-.028-.01C7.68 8.71 7.14 8.5 6.5 8.5c-.7 0-1.638.23-2.437.477A20 20 0 0 0 3 9.342V15.5a.5.5 0 0 1-1 0V.5a.5.5 0 0 1 1 0v.282c.226-.079.496-.17.79-.26C4.606.272 5.67 0 6.5 0c.84 0 1.524.277 2.121.519l.043.018C9.286.788 9.828 1 10.5 1c.7 0 1.638-.23 2.437-.477a20 20 0 0 0 1.349-.476l.019-.007.004-.002h.001"></path></svg></div>Mark Question</label></div>
+<div class="its-item-tr">
+<div class="its-item-td s-sol">
+<div class="s-isol">
+<span id="check1" class="hidden"><img src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/checkmark.gif" class="ITSCorrectIcon" width="23" height="18" border="0" title="Correct" draggable="false" ondragstart="return false;" unselectable="on"></span>
+<span id="error1" class="hidden"><img src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/error2.gif" class="ITSIncorrectIcon" width="13" height="14" border="0" title="Incorrect" draggable="false" ondragstart="return false;" unselectable="on"></span>
+</div>
+<div class="s-mark"><label><input type="checkbox" name="C1" value="true" title="" onclick="itd.ITDSetMarkedStatus('SCBW9789MCE6563', this.checked);" tabindex="0" style="">Mark</label></div>
+<div class=""></div>
+<div class=""></div>
+<div class=""></div>
+</div>
+<div class="its-item-td s-ques">
+
+    <div class="ITSStemLeft">
+      <div class="its-item-table ITSStem" id="itmstem1" itemseq="1" selelm="1">
+<div class="tr">
+<div class="its-item-td ITSStemSequence">1.&nbsp;&nbsp;</div>
+<div class="its-item-td ITSStemText"><p>A 53-year-old woman comes to the office because of a 6-year history of stiffness and pain of her hands. She has difficulty buttoning her clothes because of the symptoms. She takes no medications. Physical examination shows the findings in the photograph. An abnormality of which of the following is most likely to confirm the diagnosis in this patient?</p></div>
+</div>
+</div>
+      <div class="optionOutline">
+        <div id="mctbl11" class="its-item-table ITSMCOptionTable" itemseq="1" keyseq="1">
+<div id="mctr11" class="its-item-tr">
+<span class="its-item-td ITSMCOptionMarkerCell"><input id="chk11" class="ITSMCOptionMarker" type="radio" name="I1" value="1" seq="1" itemseq="1" style="" tabindex="0"></span>
+<div class="label-box"><label for="chk11" class="ITSMCOptionACCLabel" id="itdacc11"><span class="its-item-td ITSMCOptionLabelTextCell"><span id="item11" class="ITSMCOptionLabelText">A</span></span>
+<span class="its-item-td ITSMCOptionLabelSeparatorCell"><span id="sep11" class="ITSMCOptionLabelSeparator">.</span></span>
+<span class="its-item-td ITSMCOptionTextCell" id="oltc11"><span id="radio11" class="ITSMCOptionText" strikeout="1,1"><p>Anti-citrullinated peptide antibody</p></span></span></label><span class="its-item-td ITSMCOptionStrikeout">
+<button class="strikeout-btn" type="button" aria-pressed="false" strikeout="1,1" title="Strikeout" tabindex="0" style="visibility: visible;">
+<span class="strikeout-yes">
+<img class="strikeout-icon" src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-defaultSVG.svg" alt="" aria-hidden="true" onerror="return ITDStaticImageError(this.src);">
+<span class="strikeout-btn-label its-item-visually-hidden">Strikeout/Eliminate A text</span>
+</span>
+<span class="strikeout-no">
+<img class="strikeout-icon" src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-restoreSVG.svg" alt="" aria-hidden="True" onerror="return ITDStaticImageError(this.src);">
+<span class="strikeout-btn-label its-item-visually-hidden">Strikeout/Restore A text</span>
+</span>
+</button>
+</span>
+</div>
+</div></div><div id="mctbl12" class="its-item-table ITSMCOptionTable" itemseq="1" keyseq="2">
+<div id="mctr12" class="its-item-tr">
+<span class="its-item-td ITSMCOptionMarkerCell"><input id="chk12" class="ITSMCOptionMarker" type="radio" name="I1" value="2" seq="2" itemseq="1" style="" tabindex="0"></span>
+<div class="label-box"><label for="chk12" class="ITSMCOptionACCLabel" id="itdacc12"><span class="its-item-td ITSMCOptionLabelTextCell"><span id="item12" class="ITSMCOptionLabelText">B</span></span>
+<span class="its-item-td ITSMCOptionLabelSeparatorCell"><span id="sep12" class="ITSMCOptionLabelSeparator">.</span></span>
+<span class="its-item-td ITSMCOptionTextCell" id="oltc12"><span id="radio12" class="ITSMCOptionText" strikeout="1,2"><p>Antimitochondrial antibody assay</p></span></span></label><span class="its-item-td ITSMCOptionStrikeout">
+<button class="strikeout-btn" type="button" aria-pressed="false" strikeout="1,2" title="Strikeout" tabindex="0" style="visibility: visible;">
+<span class="strikeout-yes">
+<img class="strikeout-icon" src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-defaultSVG.svg" alt="" aria-hidden="true" onerror="return ITDStaticImageError(this.src);">
+<span class="strikeout-btn-label its-item-visually-hidden">Strikeout/Eliminate B text</span>
+</span>
+<span class="strikeout-no">
+<img class="strikeout-icon" src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-restoreSVG.svg" alt="" aria-hidden="True" onerror="return ITDStaticImageError(this.src);">
+<span class="strikeout-btn-label its-item-visually-hidden">Strikeout/Restore B text</span>
+</span>
+</button>
+</span>
+</div>
+</div></div><div id="mctbl13" class="its-item-table ITSMCOptionTable" itemseq="1" keyseq="3">
+<div id="mctr13" class="its-item-tr">
+<span class="its-item-td ITSMCOptionMarkerCell"><input id="chk13" class="ITSMCOptionMarker" type="radio" name="I1" value="3" seq="3" itemseq="1" style="" tabindex="0"></span>
+<div class="label-box"><label for="chk13" class="ITSMCOptionACCLabel" id="itdacc13"><span class="its-item-td ITSMCOptionLabelTextCell"><span id="item13" class="ITSMCOptionLabelText">C</span></span>
+<span class="its-item-td ITSMCOptionLabelSeparatorCell"><span id="sep13" class="ITSMCOptionLabelSeparator">.</span></span>
+<span class="its-item-td ITSMCOptionTextCell" id="oltc13"><span id="radio13" class="ITSMCOptionText" strikeout="1,3"><p>Human leukocyte antigen-DQ2 antibody assay</p></span></span></label><span class="its-item-td ITSMCOptionStrikeout">
+<button class="strikeout-btn" type="button" aria-pressed="false" strikeout="1,3" title="Strikeout" tabindex="0" style="visibility: visible;">
+<span class="strikeout-yes">
+<img class="strikeout-icon" src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-defaultSVG.svg" alt="" aria-hidden="true" onerror="return ITDStaticImageError(this.src);">
+<span class="strikeout-btn-label its-item-visually-hidden">Strikeout/Eliminate C text</span>
+</span>
+<span class="strikeout-no">
+<img class="strikeout-icon" src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-restoreSVG.svg" alt="" aria-hidden="True" onerror="return ITDStaticImageError(this.src);">
+<span class="strikeout-btn-label its-item-visually-hidden">Strikeout/Restore C text</span>
+</span>
+</button>
+</span>
+</div>
+</div></div><div id="mctbl14" class="its-item-table ITSMCOptionTable" itemseq="1" keyseq="4">
+<div id="mctr14" class="its-item-tr">
+<span class="its-item-td ITSMCOptionMarkerCell"><input id="chk14" class="ITSMCOptionMarker" type="radio" name="I1" value="4" seq="4" itemseq="1" style="" tabindex="0"></span>
+<div class="label-box"><label for="chk14" class="ITSMCOptionACCLabel" id="itdacc14"><span class="its-item-td ITSMCOptionLabelTextCell"><span id="item14" class="ITSMCOptionLabelText">D</span></span>
+<span class="its-item-td ITSMCOptionLabelSeparatorCell"><span id="sep14" class="ITSMCOptionLabelSeparator">.</span></span>
+<span class="its-item-td ITSMCOptionTextCell" id="oltc14"><span id="radio14" class="ITSMCOptionText" strikeout="1,4"><p>Precursor of the erythroid cell line</p></span></span></label><span class="its-item-td ITSMCOptionStrikeout">
+<button class="strikeout-btn" type="button" aria-pressed="false" strikeout="1,4" title="Strikeout" tabindex="0" style="visibility: visible;">
+<span class="strikeout-yes">
+<img class="strikeout-icon" src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-defaultSVG.svg" alt="" aria-hidden="true" onerror="return ITDStaticImageError(this.src);">
+<span class="strikeout-btn-label its-item-visually-hidden">Strikeout/Eliminate D text</span>
+</span>
+<span class="strikeout-no">
+<img class="strikeout-icon" src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-restoreSVG.svg" alt="" aria-hidden="True" onerror="return ITDStaticImageError(this.src);">
+<span class="strikeout-btn-label its-item-visually-hidden">Strikeout/Restore D text</span>
+</span>
+</button>
+</span>
+</div>
+</div></div><div id="mctbl15" class="its-item-table ITSMCOptionTable" itemseq="1" keyseq="5">
+<div id="mctr15" class="its-item-tr">
+<span class="its-item-td ITSMCOptionMarkerCell"><input id="chk15" class="ITSMCOptionMarker" type="radio" name="I1" value="5" seq="5" itemseq="1" style="" tabindex="0"></span>
+<div class="label-box"><label for="chk15" class="ITSMCOptionACCLabel" id="itdacc15"><span class="its-item-td ITSMCOptionLabelTextCell"><span id="item15" class="ITSMCOptionLabelText">E</span></span>
+<span class="its-item-td ITSMCOptionLabelSeparatorCell"><span id="sep15" class="ITSMCOptionLabelSeparator">.</span></span>
+<span class="its-item-td ITSMCOptionTextCell" id="oltc15"><span id="radio15" class="ITSMCOptionText" strikeout="1,5"><p>Precursor of the thrombopoietic line</p></span></span></label><span class="its-item-td ITSMCOptionStrikeout">
+<button class="strikeout-btn" type="button" aria-pressed="false" strikeout="1,5" title="Strikeout" tabindex="0" style="visibility: visible;">
+<span class="strikeout-yes">
+<img class="strikeout-icon" src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-defaultSVG.svg" alt="" aria-hidden="true" onerror="return ITDStaticImageError(this.src);">
+<span class="strikeout-btn-label its-item-visually-hidden">Strikeout/Eliminate E text</span>
+</span>
+<span class="strikeout-no">
+<img class="strikeout-icon" src="itdmedia.aspx?data=267&amp;AUC=1&amp;cv=&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968&amp;urid=NBMEUSMLEReplacementUIv2_orientation/strikeout-icon-restoreSVG.svg" alt="" aria-hidden="True" onerror="return ITDStaticImageError(this.src);">
+<span class="strikeout-btn-label its-item-visually-hidden">Strikeout/Restore E text</span>
+</span>
+</button>
+</span>
+</div>
+</div></div>
+      </div>
+    <div class="nextBtnContainer" seq="undefined" style="position: relative;"><button onclick="itd.processAction('next')" id="nextBtn" title="Proceed to Next Item" class="nextBtn" seq="undefined">Proceed to Next Item</button></div></div>
+    <div class="ITSStemRight">
+      
+      <div class="ITSIllustration"><div class="mg-parent"><div class="mg-layer" style="position: relative; visibility: visible;"><div class="mg-backdrop"></div><div class="mg-caliper-tool"><div class="mg-caliper-inner"><svg focusable="false" tabindex="-1" viewBox="0 0 100 100" class="caliper-image" xmlns="http://www.w3.org/2000/svg"><g class="icon-color"><title>Caliper</title><line class="caliper-vbar-left" stroke-linecap="butt" stroke-linejoin="miter" y2="100" x2="2" y1="0" x1="2"></line><line class="caliper-hbar" stroke-linecap="butt" stroke-linejoin="miter" y2="50" x2="98" y1="50" x1="2"></line><line class="caliper-vbar-right" stroke-linecap="butt" stroke-linejoin="miter" y2="100" x2="98" y1="00" x1="98"></line></g></svg></div></div><div class="its-media-gallery-container" role="dialog" aria-modal="false" aria-labelledby="media-gallery-hdg" initialwidth="813"><div class="mg-drag-handle"></div><div class="its-media-gallery-border"><div class="mg-close-btn-container" data-tooltip="label"><button type="button" class="mg-close-btn" aria-label="Close" data-tooltip-trigger="" data-mgui-action="mg-close-btn"><svg focusable="false" tabindex="-1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" x="0px" y="0px" viewBox="0 0 489.8 489.8" style="enable-background:new 0 0 489.8 489.8;width: 35px;height: 35px;" xml:space="preserve"><g><g><path class="icon-color" d="M438.2,0H51.6C23.1,0,0,23.2,0,51.6v386.6c0,28.5,23.2,51.6,51.6,51.6h386.6c28.5,0,51.6-23.2,51.6-51.6V51.6 C489.8,23.2,466.6,0,438.2,0z M465.3,438.2c0,14.9-12.2,27.1-27.1,27.1H51.6c-14.9,0-27.1-12.2-27.1-27.1V51.6 c0-14.9,12.2-27.1,27.1-27.1h386.6c14.9,0,27.1,12.2,27.1,27.1V438.2z"></path><path class="icon-color" d="M319,170.8c-4.8-4.8-12.5-4.8-17.3,0l-56.8,56.8l-56.8-56.8c-4.8-4.8-12.5-4.8-17.3,0s-4.8,12.5,0,17.3l56.8,56.8 l-56.8,56.8c-4.8,4.8-4.8,12.5,0,17.3c2.4,2.4,5.5,3.6,8.7,3.6s6.3-1.2,8.7-3.6l56.8-56.8l56.8,56.8c2.4,2.4,5.5,3.6,8.7,3.6 s6.3-1.2,8.7-3.6c4.8-4.8,4.8-12.5,0-17.3l-57-56.8l56.8-56.8C323.8,183.3,323.8,175.6,319,170.8z"></path></g></g></svg></button></div><h2 class="media-gallery-hdg">Media Gallery</h2><div class="mg-container-inner"><div class="mg-tab-container" style="display: none;"><ul class="mg-tabs itdtabnav"><li><a href="javascript:void(null);">Figure 1</a></li></ul></div><div class="mg-main"><div class="mg-panels"> <div id="itsMediaTab-0" class="itdtabtab"><img src="itdmedia.aspx?data=MTE1MzYzNTU2OCwyNS4xLjAuMCw0MDQ1NDgsMjY3LDM2OTUsRU5VLDc4NDNEOERDLUQxOUItNEJFNy05NjFFLTMwNTMzNjA3MzA5MCwsNzIwNTc1OTQwMzc5Mjc5NzAsMCwwLCwsMywxLGVkZ2UsMCwwLDEsMCwxLDAsMQ%3d%3d-2GJNfwsoZ7Q%3d&amp;cv=3&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968_DM1&amp;urid=292-3794-ENU-Step1-Orient-Form-A/029904+HCBT.JPG" height="476" width="725" alt="There is a photograph of the patient’s right hand showing swelling and deformity that are most pronounced at the second and third digits." ="-1"="" onerror="return ITDImageError(this,0,decodeURIComponent('292-3794-ENU-Step1-Orient-Form-A%2F029904%20HCBT.JPG'));" draggable="false" ondragstart="return false;" unselectable="on" id="itsMediaCanvas-0"></div></div></div><div class="mg-toolbar-container"><div class="mg-toolbar image"><div data-tooltip=""><button type="button" class="toolbar-btn video mg-tb-play" aria-label="Play" title="Play" data-tooltip-trigger="" data-mgui-action="mg-tb-play"><div class="tb-icon"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 512 512" focusable="false" tabindex="-1"><rect><title>Play</title></rect><path d="M152.443 136.417l207.114 119.573-207.114 119.593z" fill="#000000"></path></svg></div></button></div><div data-tooltip=""><button type="button" class="toolbar-btn video mg-tb-pause" aria-label="Pause" title="Pause" data-tooltip-trigger="" data-mgui-action="mg-tb-pause"><div class="tb-icon"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 512 512" xml:space="preserve" focusable="false" tabindex="-1"><rect><title>Pause</title></rect><g class="icon-color"><path d="M224,435.8V76.1c0-6.7-5.4-12.1-12.2-12.1h-71.6c-6.8,0-12.2,5.4-12.2,12.1v359.7c0,6.7,5.4,12.2,12.2,12.2h71.6 C218.6,448,224,442.6,224,435.8z"></path><path d="M371.8,64h-71.6c-6.7,0-12.2,5.4-12.2,12.1v359.7c0,6.7,5.4,12.2,12.2,12.2h71.6c6.7,0,12.2-5.4,12.2-12.2V76.1 C384,69.4,378.6,64,371.8,64z"></path></g></svg></div></button></div><div data-tooltip=""><button type="button" class="toolbar-btn video mg-tb-stop" aria-label="Stop" title="Stop" data-tooltip-trigger="" data-mgui-action="mg-tb-stop"><div class="tb-icon"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 100 100" xml:space="preserve" focusable="false" tabindex="-1"><rect><title>Stop</title></rect><g class="icon-color"><path d="M68.251,72.84H30.749c-2.258,0-4.089-1.831-4.089-4.089V31.249c0-2.258,1.831-4.089,4.089-4.089h37.502 c2.258,0,4.089,1.831,4.089,4.089v37.502C72.34,71.009,70.509,72.84,68.251,72.84z"></path><path d="M68.993,27.235c0.821,0.748,1.346,1.815,1.346,3.014v37.502c0,2.258-1.831,4.089-4.089,4.089H28.749 c-0.254,0-0.501-0.03-0.742-0.075c0.726,0.661,1.683,1.075,2.742,1.075h37.502c2.258,0,4.089-1.831,4.089-4.089V31.249 C72.34,29.245,70.896,27.585,68.993,27.235z"></path><path d="M68.251,72.84H30.749c-2.258,0-4.089-1.831-4.089-4.089V31.249 c0-2.258,1.831-4.089,4.089-4.089h37.502c2.258,0,4.089,1.831,4.089,4.089v37.502C72.34,71.009,70.509,72.84,68.251,72.84z" style="fill:none;stroke:#000000;stroke-miterlimit:10;"></path></g></svg></div></button></div><div data-tooltip=""><button type="button" class="toolbar-btn video mg-tb-framebackward" aria-label="Step back" title="Step back" data-tooltip-trigger="" data-mgui-action="mg-tb-framebackward"><div class="tb-icon mg-btn-backframe"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 435 435" xml:space="preserve" focusable="false" tabindex="-1"><polygon class="icon-color" points="290,133.75 290,50 0,217.5 290,385 290,301.25 435,385 435,50 "></polygon></svg></div></button></div><div class="toolbar-info video mg-tb-videotime-contianer"><span class="vid-current-time"></span><span class="vid-time-separator">&nbsp;/&nbsp;</span><span class="vid-duration"></span></div><div data-tooltip=""><button type="button" class="toolbar-btn video mg-tb-frameforward" aria-label="Step foward" title="Step forward" data-tooltip-trigger="" data-mgui-action="mg-tb-frameforward"><div class="tb-icon mg-btn-forwardframe"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 435 435" xml:space="preserve" focusable="false" tabindex="-1"><polygon class="icon-color" points="435,217.5 145,50 145,133.75 0,50 0,385 145,301.25 145,385 "></polygon></svg></div></button></div><div data-tooltip="label"><div class="toolbar-btn toolbar-dropdown video select"><select class="mg-playback-speed" aria-label="Playback speed" data-tooltip-trigger=""><option value="1.0" selected="selected">1x</option><option value=".5">1/2x</option><option value=".25">1/4x</option></select></div></div><div class="mg-btn-wrapper" data-tooltip=""><button type="button" class="toolbar-btn video mg-tb-volume" aria-label="Volume" aria-pressed="false" title="Volume" data-tooltip-trigger="" data-mgui-action="mg-tb-volume"><div class="tb-icon"><svg xmlns="http://www.w3.org/2000/svg" version="1.0" viewBox="0 0 75 75" focusable="false" tabindex="-1"><rect><title>Volume</title></rect><path d="M39.389,13.769 L22.235,28.606 L6,28.606 L6,47.699 L21.989,47.699 L39.389,62.75 L39.389,13.769z" style="stroke:#111;stroke-width:5;stroke-linejoin:round;fill:#111;"></path><path d="M48,27.6a19.5,19.5 0 0 1 0,21.4M55.1,20.5a30,30 0 0 1 0,35.6M61.6,14a38.8,38.8 0 0 1 0,48.6" style="fill:none;stroke:#111;stroke-width:5;stroke-linecap:round"></path></svg></div></button><div class="mg-tool-slider-popup mg-tool-slider-popup-volume"><div class="mg-tool-slider mg-slider-volume"><label for="my-volume">Volume</label><div class="slider-wrapper"><input type="range" min="0" max="100" value="50" data-init-val="50" class="slider my-volume" data-mgui-action="my-volume" tabindex="0" style=""> </div></div></div></div><div class="mg-btn-wrapper" data-tooltip=""><button type="button" class="toolbar-btn image mg-invert" aria-label="Invert" title="Invert" aria-controls="mg-tool-slider-popup-invert" aria-pressed="false" data-tooltip-trigger="" data-mgui-action="mg-invert"><div class="tb-icon"><svg title="Invert color" xmlns="http://www.w3.org/2000/svg" version="1" viewBox="0 0 26 26" focusable="false" tabindex="-1"><rect focusable="false" tabindex="-1"><title focusable="false" tabindex="-1">Invert color</title></rect><path focusable="false" tabindex="-1" class="icon-color" style="text-indent:0;text-align:start;line-height:normal;text-transform:none;block-progression:tb;-inkscape-font-specification:Bitstream Vera Sans" d="M 0 0 L 0 1 L 0 25 L 0 26 L 1 26 L 25 26 L 26 26 L 26 25 L 26 1 L 26 0 L 25 0 L 1 0 L 0 0 z M 24 2 L 24 24 L 2 24 L 7.3125 18.6875 C 5.9125 17.1875 5 15.2 5 13 C 5 8.6 8.6 5 13 5 C 15.2 5 17.1875 5.9125 18.6875 7.3125 L 24 2 z M 18.6875 7.3125 L 7.3125 18.6875 C 8.8125 20.0875 10.8 21 13 21 C 17.4 21 21 17.4 21 13 C 21 10.8 20.0875 8.8125 18.6875 7.3125 z" overflow="visible" enable-background="accumulate" font-family="Bitstream Vera Sans"></path></svg></div><div class="mg-tool-label">Invert</div></button><div class="mg-tool-slider-popup mg-tool-slider-popup-invert"><div class="mg-tool-slider mg-slider-invert"><label for="my-invert">Invert</label><div class="slider-wrapper"><input type="range" min="-100" max="100" value="-100" data-init-val="-100" class="slider my-invert" data-mgui-action="my-invert" tabindex="0" style=""> </div></div><label class="mg-slider-toggle">On/Off <input class="invert-slider-toggle" type="checkbox" data-filter="invert" data-mgui-action="invert-slider-toggle" tabindex="0" style=""></label><button type="button" class="reset-slider reset-invert-slider" onclick="imgReset(this)" data-filter="invert" data-mgui-action="reset-invert-slider">Reset</button></div></div><div class="mg-btn-wrapper" data-tooltip=""><button type="button" class="toolbar-btn image video mg-contrast" aria-label="Contrast" title="Contrast" aria-controls="mg-tool-slider-popup-contrast" aria-pressed="false" data-tooltip-trigger="" data-mgui-action="mg-contrast"><div class="tb-icon"><svg viewBox="0 0 22 22" focusable="false" tabindex="-1"><rect aria-hidden="true" tabindex="-1"><title>Contrast</title></rect><g aria-hidden="true" tabindex="-1" focusable="false" class="icon-color" transform="matrix(.3543 0 0 .3543 2.997 3)" fill="#000"><path aria-hidden="true" tabindex="-1" d="m11 6.992c-2.21 0-4.01 1.798-4.01 4.01 0 2.21 1.798 4.01 4.01 4.01 2.209 0 4.01-1.798 4.01-4.01 0-2.21-1.798-4.01-4.01-4.01m0 .508v7c-1.916 0-3.475-1.57-3.475-3.5 0-1.93 1.558-3.5 3.475-3.5" transform="matrix(2.8225 0 0 2.8225-8.467-8.467)"></path><g aria-hidden="true" tabindex="-1" focusable="false"><path aria-hidden="true" tabindex="-1" focusable="false" d="m22.58 7.944c-1.219 0-2.207-.988-2.207-2.206v-3.531c0-1.219.988-2.207 2.207-2.207 1.219 0 2.207.988 2.207 2.207v3.531c0 1.218-.989 2.206-2.207 2.206"></path><path aria-hidden="true" tabindex="-1" focusable="false" d="m22.58 37.22c-1.219 0-2.207.988-2.207 2.207v3.53c0 1.22.988 2.208 2.207 2.208 1.219 0 2.207-.988 2.207-2.208v-3.53c0-1.219-.989-2.207-2.207-2.207"></path><path aria-hidden="true" tabindex="-1" focusable="false" d="m32.928 12.231c-.861-.862-.861-2.259 0-3.121l2.497-2.497c.861-.861 2.259-.861 3.121 0 .862.862.862 2.26 0 3.121l-2.497 2.497c-.861.862-2.258.862-3.121 0"></path><path aria-hidden="true" tabindex="-1" focusable="false" d="m12.231 32.93c-.862-.863-2.259-.863-3.121 0l-2.497 2.496c-.861.861-.862 2.26 0 3.121.862.861 2.26.861 3.121 0l2.497-2.498c.862-.861.862-2.259 0-3.119"></path><path aria-hidden="true" tabindex="-1" focusable="false" d="m37.22 22.58c0-1.219.988-2.207 2.207-2.207h3.531c1.219 0 2.207.988 2.207 2.207 0 1.219-.988 2.206-2.207 2.206h-3.531c-1.219 0-2.207-.987-2.207-2.206"></path><path aria-hidden="true" tabindex="-1" focusable="false" d="m7.944 22.58c0-1.219-.988-2.207-2.207-2.207h-3.53c-1.219 0-2.207.988-2.207 2.207 0 1.219.988 2.206 2.207 2.206h3.531c1.218 0 2.206-.987 2.206-2.206"></path><path aria-hidden="true" tabindex="-1" focusable="false" d="m32.928 32.93c.862-.861 2.26-.861 3.121 0l2.497 2.497c.862.86.862 2.259 0 3.12-.862.861-2.259.861-3.121 0l-2.497-2.497c-.862-.862-.862-2.259 0-3.12"></path><path aria-hidden="true" tabindex="-1" focusable="false" d="m12.231 12.231c.862-.862.862-2.259 0-3.121l-2.497-2.496c-.862-.862-2.259-.862-3.121 0-.862.861-.862 2.259 0 3.12l2.497 2.497c.862.863 2.259.863 3.121 0"></path></g></g></svg></div><div class="mg-tool-label">Contrast</div></button><div class="mg-tool-slider-popup mg-tool-slider-popup-contrast"><div class="mg-tool-slider mg-slider-contrast"><label for="my-contrast">Contrast</label><div class="slider-wrapper"><input type="range" min="-100" max="100" value="0" data-init-val="0" class="slider my-contrast" data-mgui-action="my-contrast" tabindex="0" style=""> </div></div><label class="mg-slider-toggle">On/Off <input class="contrast-slider-toggle" type="checkbox" data-filter="contrast" data-mgui-action="contrast-slider-toggle" tabindex="0" style=""></label><button type="button" class="reset-slider reset-contrast-slider" onclick="imgReset(this)" data-filter="contrast" data-mgui-action="reset-contrast-slider">Reset</button></div></div><div data-tooltip=""><button type="button" class="toolbar-btn image mg-caliper" aria-label="Caliper" title="Caliper" aria-pressed="false" data-tooltip-trigger="" data-mgui-action="mg-caliper"><div class="tb-icon"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 490.728 490.728" xml:space="preserve" focusable="false" tabindex="-1"><rect><title>Caliper</title></rect><g class="icon-color"><path d="M168.19,289.146l8.636,8.634L40.309,434.284L0,393.978l136.501-136.51l8.642,8.635l133.054-133.052l-4.841-4.837 l6.909-6.908l4.833,4.842l23.043,23.04l3.796,3.8l-6.906,6.903l-3.797-3.8L168.19,289.146z M171.641,222.324l23.096-23.098 l32.137-32.14l23.098-23.097l-8.644-8.635l-23.094,23.097c-9.023-5.201-20.728-4.035-28.449,3.686 c-7.721,7.721-8.886,19.42-3.682,28.449L163,213.684L171.641,222.324z M290.289,184.31l-3.448-3.458l-78.335,78.335l12.093,12.099 l0.065-0.078c0.131,0.166,0.219,0.357,0.367,0.51c3.579,3.579,10.994,1.964,16.561-3.606c5.566-5.56,7.173-12.975,3.598-16.558 c-0.145-0.143-0.343-0.229-0.499-0.359l23.968-23.966c63.915,51.253,111.455,42.904,111.455,42.904l-77.179-77.18L290.289,184.31z M359.412,61.042l-8.646,8.642l-13.242-13.24l-41.467,41.463l13.242,13.246l-14.97,14.979l23.616,23.617l18.429-18.43 l24.771,33.979l125.557,125.565l4.025-28.22C472.299,154.359,359.412,61.042,359.412,61.042z"></path></g></svg></div></button></div><div data-tooltip=""><button type="button" class="toolbar-btn image mg-zoom" aria-label="Zoom" title="Zoom" data-tooltip-trigger="" data-mgui-action="mg-zoom"><div class="tb-icon"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 192.904 192.904" xml:space="preserve" focusable="false" tabindex="-1"><rect focusable="false" tabindex="-1"><title focusable="false" tabindex="-1">Zoom</title></rect><g focusable="false" tabindex="-1" class="icon-color"><path focusable="false" tabindex="-1" d="M190.707,180.101l-47.078-47.077c11.702-14.072,18.752-32.142,18.752-51.831C162.381,36.423,125.959,0,81.191,0 C36.422,0,0,36.423,0,81.193c0,44.767,36.422,81.187,81.191,81.187c19.688,0,37.759-7.049,51.831-18.751l47.079,47.078 c1.464,1.465,3.384,2.197,5.303,2.197c1.919,0,3.839-0.732,5.304-2.197C193.637,187.778,193.637,183.03,190.707,180.101z M15,81.193C15,44.694,44.693,15,81.191,15c36.497,0,66.189,29.694,66.189,66.193c0,36.496-29.692,66.187-66.189,66.187 C44.693,147.38,15,117.689,15,81.193z"></path><path focusable="false" tabindex="-1" d="M118.035,73.689H88.69V44.345c0-4.142-3.357-7.5-7.5-7.5s-7.5,3.358-7.5,7.5v29.345H44.346c-4.143,0-7.5,3.358-7.5,7.5 c0,4.142,3.357,7.5,7.5,7.5H73.69v29.346c0,4.142,3.357,7.5,7.5,7.5s7.5-3.358,7.5-7.5V88.689h29.345c4.143,0,7.5-3.358,7.5-7.5 C125.535,77.047,122.178,73.689,118.035,73.689z"></path></g></svg></div><div class="mg-tool-label">Zoom</div></button></div><div data-tooltip=""><button type="button" class="toolbar-btn video mg-tb-loop" aria-label="Loop" title="Loop" data-tooltip-trigger="" data-mgui-action="mg-tb-loop"><div class="tb-icon"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 490.89 490.89" xml:space="preserve" focusable="false" tabindex="-1"><rect><title>Loop</title></rect><g class="icon-color"><path d="M97.38,292.692V181.229c0-24.324,19.792-44.125,44.134-44.125h170.733v19.506 c0,5.525,3.065,10.59,7.941,13.162c4.884,2.59,10.786,2.229,15.343-0.885l100.888-69.057c3.607-2.475,5.771-6.557,5.788-10.934 c0.015-4.377-2.124-8.49-5.722-10.965L335.63,7.956c-4.548-3.146-10.483-3.508-15.383-0.949c-4.91,2.557-7.975,7.653-7.975,13.178 v19.539H141.515C63.483,39.724,0,103.208,0,181.229v111.463c0,26.881,21.801,48.684,48.689,48.684 C75.58,341.376,97.38,319.573,97.38,292.692z"></path><path d="M442.199,149.513c-26.891,0-48.691,21.801-48.691,48.701V309.64c0,24.342-19.793,44.143-44.134,44.143 H178.641v-19.506c0-5.523-3.065-10.588-7.941-13.162c-4.884-2.572-10.786-2.23-15.343,0.887L54.468,391.056 c-3.606,2.477-5.771,6.572-5.786,10.951c-0.017,4.359,2.122,8.475,5.72,10.965l100.856,69.961 c4.548,3.147,10.482,3.504,15.384,0.965c4.908-2.572,7.974-7.654,7.974-13.195v-19.539h170.756 c78.031,0,141.516-63.498,141.516-141.523V198.214C490.89,171.313,469.088,149.513,442.199,149.513z"></path></g></svg></div></button></div><div data-tooltip=""><button type="button" class="toolbar-btn video mg-tb-fullscreen" aria-label="Fullscreen" title="Fullscreen" aria-pressed="false" data-tooltip-trigger="" data-mgui-action="mg-tb-fullscreen"><div class="tb-icon"><svg class="expand" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" focusable="false" tabindex="-1"><path d="M10 21H7v8h8v-3h-5v-5zm-3-6h3v-5h5V7H7v8zm19 11h-5v3h8v-8h-3v5zM21 7v3h5v5h3V7h-8z"></path></svg><svg class="collapse" xmlns="http://www.w3.org/2000/svg" xmlns:sketch="http://www.bohemiancoding.com/sketch/ns" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 14 14" focusable="false" tabindex="-1"><g class="icon-color" fill="none" fill-rule="evenodd" stroke="none" stroke-width="1"><g fill="#000000" transform="translate(-257.000000, -257.000000)"><g class="fullscreen-exit" transform="translate(257.000000, 257.000000)"><path d="M0,11 L3,11 L3,14 L5,14 L5,9 L0,9 L0,11 L0,11 Z M3,3 L0,3 L0,5 L5,5 L5,0 L3,0 L3,3 L3,3 Z M9,14 L11,14 L11,11 L14,11 L14,9 L9,9 L9,14 L9,14 Z M11,3 L11,0 L9,0 L9,5 L14,5 L14,3 L11,3 L11,3 Z"></path></g></g></g></svg></div></button></div></div></div><div class="mg-security-code"></div></div></div></div></div></div><div class="iw-mg-media"><img src="itdmedia.aspx?data=MTE1MzYzNTU2OCwyNS4xLjAuMCw0MDQ1NDgsMjY3LDM2OTUsRU5VLDc4NDNEOERDLUQxOUItNEJFNy05NjFFLTMwNTMzNjA3MzA5MCwsNzIwNTc1OTQwMzc5Mjc5NzAsMCwwLCwsMywxLGVkZ2UsMCwwLDEsMCwxLDAsMQ%3d%3d-2GJNfwsoZ7Q%3d&amp;cv=3&amp;programid=267&amp;formid=3695&amp;language=ENU&amp;ck=72057594037927968_DM1&amp;urid=292-3794-ENU-Step1-Orient-Form-A/029904+HCBT.JPG" height="1036px" width="1577px" alt="There is a photograph of the patient’s right hand showing swelling and deformity that are most pronounced at the second and third digits." ="-1"="" onerror="return ITDImageError(this,0,decodeURIComponent('292-3794-ENU-Step1-Orient-Form-A%2F029904%20HCBT.JPG'));" draggable="false" ondragstart="return false;" unselectable="on" class="itsMediaRef-0"></div></div>
+    </div>
+    
+    
+    
+    
+    
+  
+</div>
+</div>
+</div>
+</section>
+
+</form>
+
+
+
+</body></html>

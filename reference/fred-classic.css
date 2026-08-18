@@ -1,0 +1,4042 @@
+﻿@charset "UTF-8";
+#medley .NBDefault, .VLeft .NBDefault, .VRight .NBDefault, article .VLeft, article .VRight {
+  font: normal normal normal 1.6rem/1.4 "Arial Unicode MS", Arial_for_NBME, Arial, Helvetica, "Lucida Sans Unicode", "Trebuchet MS", sans-serif;
+}
+
+@-webkit-keyframes warning {
+  0% {
+    color: #FCFCFC;
+  }
+  50% {
+    color: #F66;
+  }
+  100% {
+    color: #FCFCFC;
+  }
+}
+@keyframes warning {
+  0% {
+    color: #FCFCFC;
+  }
+  50% {
+    color: #F66;
+  }
+  100% {
+    color: #FCFCFC;
+  }
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font: normal normal normal 10px/1.2 "Open Sans", "Lucida Grande", "Lucida Sans Unicode", sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  overflow: hidden;
+  background-color: #000;
+}
+
+body {
+  margin: auto;
+  padding: 0;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -o-user-select: none;
+  user-select: none;
+}
+
+ul, li {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+table {
+  margin: auto;
+  border: 0 solid black;
+  border-collapse: collapse;
+}
+
+tr:hover {
+  background-color: #D7DCED;
+}
+
+td, th {
+  padding: 0 0.25em 0.15em 0;
+  border: 0 solid black;
+}
+
+table.rowsep td, table.rowsep th {
+  border-bottom-width: 1px;
+}
+
+table.colsep td, table.colsep th {
+  border-right-width: 1px;
+}
+
+.warning {
+  -webkit-animation: warning 1s linear infinite;
+  -moz-animation: warning 1s linear infinite;
+  animation: warning 1s linear infinite;
+}
+
+nav > svg {
+  display: none;
+}
+
+.disabled {
+  opacity: 0.6;
+  outline: none;
+}
+
+.invisible {
+  visibility: hidden;
+}
+
+sup, sub {
+  position: relative;
+  line-height: 0;
+  font-size: 75%;
+  vertical-align: baseline;
+}
+
+sup {
+  top: -0.5em;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+main {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  outline: 0;
+  overflow: hidden;
+  background-color: #FCFCFC;
+  color: #000;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -o-user-select: none;
+  user-select: none;
+  transform: translateZ(0);
+}
+main > nav {
+  -ms-flex: 0 0 80px;
+  -webkit-flex: 0 0 80px;
+  flex: 0 0 80px;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  padding: 5px 0;
+  width: 80px;
+  height: 100%;
+  z-index: 10;
+}
+main > div {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex-direction: column;
+  -webkit-flex-direction: column;
+  flex-direction: column;
+  -ms-flex: 1 1 auto;
+  -webkit-flex: 1 1 auto;
+  flex: 1 1 auto;
+}
+
+article {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex: 1 1;
+  -webkit-flex: 1 1;
+  flex: 1 1 auto;
+  height: calc(100% - 112px);
+}
+
+ccs-content {
+  height: calc(100% - 105px);
+}
+
+article section, article .VLeft, article .VRight {
+  position: relative;
+  -ms-flex: 1 1 auto;
+  -webkit-flex: 1 1 auto;
+  flex: 1 1 auto;
+  width: 50%;
+  overflow: auto;
+  transition: width ease 0.8s, opacity ease-out 2s;
+}
+article section {
+  width: 100%;
+  max-width: 100vw;
+}
+article #item {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+}
+article #labs {
+  width: 0;
+  padding: 0;
+  opacity: 0;
+}
+article section.open {
+  width: 67%;
+}
+article #labs.open {
+  opacity: 1;
+  transition: width ease 0.8s, opacity ease-out 0s;
+}
+article section.hasVLeft.open, article .VLeft.open, article .VRight.open, article #labs.open {
+  width: 33%;
+}
+article section.hasVLeft, article section.hasVRight {
+  width: 50%;
+}
+article section.hasVLeft [id^=media], article section.hasVRight [id^=media] {
+  display: none;
+}
+article section.hasVLeft [id^=item] .media, article section.hasVRight [id^=item] .media {
+  display: block;
+}
+
+header, footer {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  -ms-flex: 0 0 auto;
+  -webkit-flex: 0 0 auto;
+  flex: 0 0 auto;
+  padding: 3px 10px 5px;
+}
+
+footer {
+  padding: 5px 10px 3px;
+}
+
+#preloader {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  z-index: -100;
+}
+
+#overlay {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-box-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -ms-flex-align: center;
+  -webkit-align-items: center;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: #FCFCFC;
+  color: black;
+  z-index: 2000;
+}
+#overlay.none, #overlay .wait, #overlay .lock {
+  display: none;
+}
+#overlay.wait .wait, #overlay.lock .lock {
+  display: block;
+}
+#overlay .wait {
+  font-size: 36px;
+  cursor: wait;
+}
+#overlay.lock {
+  background-color: #D60000;
+  color: #FCFCFC;
+  font-size: 36px;
+  text-align: center;
+  line-height: 2.5em;
+}
+#overlay.lock button {
+  float: none;
+}
+
+button {
+  border-radius: 3px;
+  border: 1px solid #004976;
+  color: #000;
+  cursor: pointer;
+  font-family: "Open Sans", Verdana, sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  line-height: 2.5rem;
+  padding: 0 8px;
+  text-align: center;
+  text-decoration: none;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+  vertical-align: middle;
+  white-space: nowrap;
+  min-width: 5rem;
+}
+button:active, button:focus {
+  outline: 1px dashed #666;
+  outline-offset: 1px;
+}
+
+/* Button skins */
+.button-gray {
+  background: linear-gradient(#EEE 43%, #BBB);
+}
+
+.button-gray:hover {
+  background: linear-gradient(#BBB 44%, #EEE);
+}
+
+.button-red {
+  background: linear-gradient(#EE5F5B, #BD362F);
+  color: white;
+  font-weight: normal;
+}
+
+.button-red:hover {
+  background: linear-gradient(#BD362F, #DA4F49);
+}
+
+.button-orange {
+  background: linear-gradient(#E88400, #D87400);
+  color: white;
+  font-weight: normal;
+  text-shadow: 0 0 2px rgba(0, 0, 0, 0.5);
+}
+
+.button-orange:hover {
+  background: linear-gradient(#D87400, #E88400);
+}
+
+.button-yellow {
+  background: linear-gradient(#F7DB7F, #D8C26D);
+}
+
+.button-yellow:hover {
+  background: linear-gradient(#D8C26D, #F7DB7F);
+}
+
+.button-blue {
+  background: linear-gradient(#5490CC, #004976);
+  color: white;
+  font-weight: normal;
+}
+
+.button-blue:hover {
+  background: linear-gradient(#004976, #5490CC);
+}
+
+.button-lightblue {
+  background: linear-gradient(#A7B7F5, #7999F8);
+}
+
+.button-lightblue:hover {
+  background: linear-gradient(#7999F8, #86A6F6);
+}
+
+.button-purple {
+  background: linear-gradient(#D4C9E8, #C286D6);
+}
+
+.button-purple:hover {
+  background: linear-gradient(#C286D6, #D4C9E8);
+}
+
+.button-green {
+  background: linear-gradient(#9CFFDB, #72FCB0);
+}
+
+.button-green:hover {
+  background: linear-gradient(#72FCB0, #9CFFDB);
+}
+
+article {
+  border-left: 1px solid silver;
+  background-image: linear-gradient(#FCFCFC 30%, #D7DCED 100%);
+}
+article section, article .VLeft, article .VRight {
+  background: linear-gradient(#FCFCFC 30%, rgba(255, 255, 255, 0)), linear-gradient(rgba(255, 255, 255, 0), #D7DCED 70%) 0 100%, linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0)), linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.2)) 0 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 30px, 100% 30px, 100% 14px, 100% 14px;
+  background-attachment: local, local, scroll, scroll;
+}
+article section li div.NBPara, article .VLeft li div.NBPara, article .VRight li div.NBPara {
+  display: inline;
+  background: none;
+}
+article .VLeft, article .VRight {
+  padding: 22px 30px 15px;
+  border-right: 1px solid silver;
+}
+article, article .VRight {
+  border-right: none;
+  border-left: 1px solid silver;
+}
+
+#medley, .VLeft, .VRight {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  -o-user-select: text;
+  user-select: text;
+  flex-basis: 100%;
+  min-width: 0;
+}
+#medley .error, .VLeft .error, .VRight .error {
+  font-size: 2rem;
+  color: #600;
+  font-weight: bold;
+  margin: 2em auto;
+  text-align: center;
+}
+#medley .unlocked-warning, .VLeft .unlocked-warning, .VRight .unlocked-warning {
+  display: none;
+}
+#medley [id^=page], .VLeft [id^=page], .VRight [id^=page] {
+  display: flex;
+  align-items: flex-start;
+}
+#medley [id^=item], #medley [id^=media], .VLeft [id^=item], .VLeft [id^=media], .VRight [id^=item], .VRight [id^=media] {
+  flex: 1 1 50%;
+  margin: 0 0.5em;
+  min-width: 0;
+}
+#medley [id^=item] .media, .VLeft [id^=item] .media, .VRight [id^=item] .media {
+  display: none;
+}
+#medley .NBMultiSamePage [id^=page], .VLeft .NBMultiSamePage [id^=page], .VRight .NBMultiSamePage [id^=page] {
+  padding-top: 1em;
+}
+#medley .NBMultiSamePage .hidden .unlocked-warning, .VLeft .NBMultiSamePage .hidden .unlocked-warning, .VRight .NBMultiSamePage .hidden .unlocked-warning {
+  display: block;
+  margin: 0;
+  padding: 2em 0;
+  border: 2px dotted #CCC;
+  background-color: #FAFAFA;
+  color: #999;
+  font-size: 2.1rem;
+  text-align: center;
+  -webkit-user-select: none;
+}
+#medley .NBMultiSamePage .proceedContainer, .VLeft .NBMultiSamePage .proceedContainer, .VRight .NBMultiSamePage .proceedContainer {
+  visibility: hidden;
+}
+#medley .NBMultiSamePage .current .proceedContainer, .VLeft .NBMultiSamePage .current .proceedContainer, .VRight .NBMultiSamePage .current .proceedContainer {
+  visibility: visible;
+}
+#medley .NBMultiSamePage .locked > div:not(.V0):not(.proceedContainer), .VLeft .NBMultiSamePage .locked > div:not(.V0):not(.proceedContainer), .VRight .NBMultiSamePage .locked > div:not(.V0):not(.proceedContainer) {
+  opacity: 0.8;
+}
+#medley .NBMultiDistinctPage .prior, #medley .NBMultiDistinctPage .subsequent, .VLeft .NBMultiDistinctPage .prior, .VLeft .NBMultiDistinctPage .subsequent, .VRight .NBMultiDistinctPage .prior, .VRight .NBMultiDistinctPage .subsequent {
+  display: none;
+}
+#medley .center-images, .VLeft .center-images, .VRight .center-images {
+  text-align: center;
+}
+#medley .NBPara, .VLeft .NBPara, .VRight .NBPara {
+  max-width: 90em;
+}
+#medley .answerbox, .VLeft .answerbox, .VRight .answerbox {
+  display: table;
+  max-width: 98%;
+  margin: 1em 0;
+  padding: 0.5em;
+  background-color: #FCFCFC;
+  border: 1px solid #004976;
+  border-bottom-width: 5px;
+}
+#medley .answerbox td:first-child, .VLeft .answerbox td:first-child, .VRight .answerbox td:first-child {
+  white-space: nowrap;
+}
+#medley .answerbox li, .VLeft .answerbox li, .VRight .answerbox li {
+  padding: 0.1em 0.2em 0.1em 3em;
+  border-radius: 3px;
+  text-indent: -3em;
+  -webkit-column-break-inside: avoid;
+}
+#medley .answerbox li:hover, #medley .answerbox tr:hover td, .VLeft .answerbox li:hover, .VLeft .answerbox tr:hover td, .VRight .answerbox li:hover, .VRight .answerbox tr:hover td {
+  background-color: #ECECEC;
+}
+#medley .answerbox .highlighted, #medley .answerbox ::selection, .VLeft .answerbox .highlighted, .VLeft .answerbox ::selection, .VRight .answerbox .highlighted, .VRight .answerbox ::selection {
+  background-color: #CCC !important;
+  color: inherit;
+}
+#medley .answerbox .highlighted, #medley .answerbox ::-moz-selection, .VLeft .answerbox .highlighted, .VLeft .answerbox ::-moz-selection, .VRight .answerbox .highlighted, .VRight .answerbox ::-moz-selection {
+  background-color: #CCC !important;
+  color: inherit;
+}
+#medley .answerbox .st, #medley .answerbox .stOn, #medley .answerbox ::selection, .VLeft .answerbox .st, .VLeft .answerbox .stOn, .VLeft .answerbox ::selection, .VRight .answerbox .st, .VRight .answerbox .stOn, .VRight .answerbox ::selection {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+#medley .answerbox .st, #medley .answerbox .stOn, #medley .answerbox ::-moz-selection, .VLeft .answerbox .st, .VLeft .answerbox .stOn, .VLeft .answerbox ::-moz-selection, .VRight .answerbox .st, .VRight .answerbox .stOn, .VRight .answerbox ::-moz-selection {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+#medley .answerbox input, .VLeft .answerbox input, .VRight .answerbox input {
+  margin-right: 7px;
+  width: 13px;
+  height: 13px;
+  vertical-align: middle;
+  transition: all 0.4s cubic-bezier(0.2, 1.03, 0.21, 1.04);
+}
+#medley .answerbox input:checked, #medley .answerbox li:hover input, #medley .answerbox tr:hover input, .VLeft .answerbox input:checked, .VLeft .answerbox li:hover input, .VLeft .answerbox tr:hover input, .VRight .answerbox input:checked, .VRight .answerbox li:hover input, .VRight .answerbox tr:hover input {
+  margin-right: 4px;
+  width: 16px;
+  height: 16px;
+}
+#medley .answerbox button, .VLeft .answerbox button, .VRight .answerbox button {
+  margin-top: 0.25em;
+  font-size: 1.2rem;
+  outline: none;
+}
+#medley .answerbox.showing button.button-gray, .VLeft .answerbox.showing button.button-gray, .VRight .answerbox.showing button.button-gray {
+  background: linear-gradient(#D8D8D8 44%, #B7B7B7);
+}
+#medley .answerbox.showing .correct, .VLeft .answerbox.showing .correct, .VRight .answerbox.showing .correct {
+  background-color: #9F9;
+  border: 1px solid #090;
+}
+#medley .locked .answerbox, #medley .prior .answerbox, #medley .subsequent .answerbox, .VLeft .locked .answerbox, .VLeft .prior .answerbox, .VLeft .subsequent .answerbox, .VRight .locked .answerbox, .VRight .prior .answerbox, .VRight .subsequent .answerbox {
+  border-color: #666;
+}
+#medley .highlighted, #medley ::selection, .VLeft .highlighted, .VLeft ::selection, .VRight .highlighted, .VRight ::selection {
+  background-color: #FFFF33;
+  color: #008;
+  cursor: default;
+}
+#medley .highlighted, #medley ::-moz-selection, .VLeft .highlighted, .VLeft ::-moz-selection, .VRight .highlighted, .VRight ::-moz-selection {
+  background-color: #FFFF33;
+  color: #008;
+  cursor: default;
+}
+#medley .NBDefault, .VLeft .NBDefault, .VRight .NBDefault {
+  padding: 22px 30px 15px;
+}
+#medley .NBTable > table, .VLeft .NBTable > table, .VRight .NBTable > table {
+  width: 100%;
+}
+#medley .NBTable > table .NBDefault, .VLeft .NBTable > table .NBDefault, .VRight .NBTable > table .NBDefault {
+  padding: 1em 0;
+}
+#medley .informalTable table, .VLeft .informalTable table, .VRight .informalTable table {
+  margin: 1em auto;
+}
+#medley .informalTable *, .VLeft .informalTable *, .VRight .informalTable * {
+  text-indent: 0;
+  padding: 0;
+}
+#medley .informalTable td, .VLeft .informalTable td, .VRight .informalTable td {
+  padding: 0 0.5em 1px 0;
+  white-space: nowrap;
+}
+#medley .NBBreak, .VLeft .NBBreak, .VRight .NBBreak {
+  clear: left;
+  line-height: 50%;
+}
+#medley .NBEmphasis, .VLeft .NBEmphasis, .VRight .NBEmphasis {
+  font-weight: bold;
+}
+#medley .NBSmallCap, .VLeft .NBSmallCap, .VRight .NBSmallCap {
+  font-variant: small-caps;
+}
+#medley .NBUnderline, .VLeft .NBUnderline, .VRight .NBUnderline {
+  text-decoration: underline;
+}
+#medley .NBItalic, .VLeft .NBItalic, .VRight .NBItalic {
+  font-style: italic;
+}
+#medley .NBStrikethrough, .VLeft .NBStrikethrough, .VRight .NBStrikethrough {
+  text-decoration: line-through;
+}
+#medley .proceedContainer, #medley .exhibit, .VLeft .proceedContainer, .VLeft .exhibit, .VRight .proceedContainer, .VRight .exhibit {
+  clear: both;
+  margin: 1em 0 2em;
+  text-align: center;
+}
+#medley .proceedContainer .btn, #medley .exhibit .btn, .VLeft .proceedContainer .btn, .VLeft .exhibit .btn, .VRight .proceedContainer .btn, .VRight .exhibit .btn {
+  float: none;
+  background-image: linear-gradient(to bottom, #5490CC, #004976);
+  border: none;
+  color: white;
+  font-weight: normal;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.75);
+}
+#medley .proceedContainer .btn:hover, #medley .proceedContainer .btn:focus, #medley .exhibit .btn:hover, #medley .exhibit .btn:focus, .VLeft .proceedContainer .btn:hover, .VLeft .proceedContainer .btn:focus, .VLeft .exhibit .btn:hover, .VLeft .exhibit .btn:focus, .VRight .proceedContainer .btn:hover, .VRight .proceedContainer .btn:focus, .VRight .exhibit .btn:hover, .VRight .exhibit .btn:focus {
+  background-image: linear-gradient(to top, #5490CC, #004976);
+}
+#medley .exhibit, .VLeft .exhibit, .VRight .exhibit {
+  text-align: left;
+}
+#medley .NBMultiDistinctPage .proceedContainer, .VLeft .NBMultiDistinctPage .proceedContainer, .VRight .NBMultiDistinctPage .proceedContainer {
+  visibility: hidden;
+}
+#medley .NBMultiDistinctPage .current .proceedContainer, .VLeft .NBMultiDistinctPage .current .proceedContainer, .VRight .NBMultiDistinctPage .current .proceedContainer {
+  visibility: visible;
+}
+#medley .right-images, .VLeft .right-images, .VRight .right-images {
+  float: right;
+  position: relative;
+  margin: 0 0 1em 0.75em;
+  max-width: 50%;
+}
+#medley .V0, #medley .end_set, .VLeft .V0, .VLeft .end_set, .VRight .V0, .VRight .end_set {
+  clear: both;
+  margin: 0 0 0.5em;
+  padding-left: 0.25em;
+  border: 1px solid black;
+  background: #CCCCCC;
+  font-size: 1.4rem;
+}
+#medley .V0, .VLeft .V0, .VRight .V0 {
+  display: inline-block;
+  box-sizing: border-box;
+  padding: 6px;
+  width: 100%;
+}
+#medley .end_set, .VLeft .end_set, .VRight .end_set {
+  margin-top: 1em;
+}
+#medley .IT1, #medley .IT2, #medley .IT3, #medley .end_set, .VLeft .IT1, .VLeft .IT2, .VLeft .IT3, .VLeft .end_set, .VRight .IT1, .VRight .IT2, .VRight .IT3, .VRight .end_set {
+  font-weight: bold;
+}
+#medley .IT1:not(:first-child), .VLeft .IT1:not(:first-child), .VRight .IT1:not(:first-child) {
+  margin-top: 1em;
+}
+
+/* Images and Media */
+.fredChrome img, .fredChrome object, .fredChrome video {
+  max-width: 100%;
+  max-height: 70vh;
+}
+.fredChrome object {
+  background: transparent url(../../img/loading.gif) center center no-repeat scroll;
+}
+.fredChrome .magnify:not([class^=NBVideo]) {
+  position: relative;
+  margin: 1em auto;
+  width: -webkit-fit-content;
+  width: fit-content;
+  line-height: 0;
+}
+.fredChrome .magnify:not([class^=NBVideo]) img {
+  border: 3px ridge transparent;
+  cursor: pointer;
+}
+.fredChrome .magnify:not([class^=NBVideo]):hover img {
+  border-color: silver;
+  -webkit-filter: brightness(95%);
+  -moz-filter: brightness(95%);
+  -ms-filter: brightness(95%);
+  -o-filter: brightness(95%);
+  filter: brightness(95%);
+}
+.fredChrome .magnify:not([class^=NBVideo]):hover::before {
+  content: "🔍";
+  position: absolute;
+  display: block;
+  left: 3px;
+  bottom: 3px;
+  width: 32px;
+  height: 32px;
+  font-size: 28px;
+  line-height: 32px;
+  color: #666;
+  text-align: center;
+  border-top-right-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.75);
+  z-index: 10;
+}
+
+.zoomedImage {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background: lightgrey url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAbRJREFUeNrE109LwmAcwPH5dArCQ9lGgh68JmGnrgN3GYOgF7CodyBM8NpR8OALEJrrRYiHyXYIX4EEQedA52hFGGwKPU8wQUt9/tIDwubl+/Fh/J6ZkSTpTvrHBdKLZrN5Vi6XD0QHS6XSfrvdPl8BtFqtSqPRuHJd91okAsV93zdrtdplp9O5WAIcx3mZTCahoijHohBpvFAonERR9G7b9vMSMBqNPqvValcUYj1uGEZ3OBxGK8+AKMS2+ApABGJX/BeAJwIn/ieABwI3vhHAgiCJbwXQIEjjOwEkCJo4FgAHQRtHK0NyGKHoYDC4kWX5aDweB5qmPcxmswVtnBiwjgiCYJokySKfzys0cSpAivA87zaXyx2i+w+4dF23SePYz8D6Qtsex3GS3sPrOTTMmd4HSIcM2nb0y8MwfEM7QTsxAct4Rduuquo9y9gGrOOVdWwDHrOdBQF4zXZaBOB5sNAgAM+DhQYBeMZpEIB3nBQBRMRJEEBUHBcBRMZxED8Ay7JORcU3IeBfwQr6fg9+1F6v91osFuN6ve6KiKcLxuN+v/+UzWa/TNN8pH4f4Lm+BRgAz7uAZEWaCzQAAAAASUVORK5CYII=) top right no-repeat;
+  z-index: 1000;
+}
+.zoomedImage .image {
+  display: inline-flex;
+  position: absolute;
+  top: 32px;
+  right: 20px;
+  bottom: 20px;
+  left: 20px;
+  margin: 2px;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.zoomedImage object {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  margin: auto;
+  max-height: 100%;
+}
+
+#examOverview {
+  border: 1px solid black;
+}
+#examOverview table {
+  margin: 1em auto;
+  width: 75%;
+  border-spacing: 0;
+}
+#examOverview h3, #examOverview td:first-child, #examOverview td:last-child {
+  text-align: center;
+  font-size: 1em;
+}
+#examOverview td {
+  padding: 0.4rem 0;
+  white-space: nowrap;
+}
+#examOverview td:nth-child(3), #examOverview tfoot th:nth-child(2) {
+  text-align: right;
+}
+#examOverview th {
+  padding: 0.15rem 0.25rem 0.6rem 0.15rem;
+  vertical-align: bottom;
+  line-height: 1;
+}
+#examOverview thead th:nth-child(2), #examOverview td:nth-child(2) {
+  width: 50%;
+  text-align: left;
+  text-indent: 1em;
+}
+#examOverview tbody tr:nth-child(odd) {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+#examOverview tfoot th {
+  font-weight: normal;
+}
+#examOverview tfoot th:first-child {
+  text-align: left;
+}
+#examOverview tfoot tr:first-child th {
+  border-top: 1px solid black;
+}
+#examOverview .hr.zero, #examOverview .sec.zero {
+  display: none;
+}
+
+object {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.video-outer-container {
+  background-color: #80A0B1;
+  border: 1px solid #486B7D;
+  width: 635px;
+  position: relative;
+  margin: 0 auto;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.video-outer-container .top {
+  padding-left: 80px;
+  background-image: linear-gradient(to bottom right, #6890A6, #96B1C1);
+  text-align: left;
+}
+.video-outer-container .top .previous, .video-outer-container .top .next {
+  display: inline-block;
+  margin-right: 10px;
+  width: 35px;
+  height: 35px;
+  background-image: url(/WebFred/App/img/videobuttons.png);
+  background-position: -270px -153px;
+}
+.video-outer-container .top .next {
+  background-position-x: -304px;
+}
+.video-outer-container .bottom {
+  background-image: linear-gradient(to bottom, #7a909e 50%, #537285 50%);
+  overflow: hidden;
+  height: 30px;
+}
+.video-outer-container .background {
+  background: #333333;
+  text-align: center;
+  border-radius: 10px 10px 10px 10px;
+}
+.video-outer-container .media-tracker {
+  color: #000000;
+  font-size: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 80px;
+  text-align: center;
+}
+.video-outer-container .media-tracker span {
+  color: #0000FF;
+  font-size: 13px;
+}
+.video-outer-container .video-controls-container {
+  position: relative;
+  overflow: hidden;
+}
+.video-outer-container .video-controls-container .play-btn, .video-outer-container .video-controls-container .pause-btn, .video-outer-container .video-controls-container .loop-btn, .video-outer-container .video-controls-container .stop-btn {
+  display: block;
+  float: left;
+  cursor: pointer;
+  height: 30px;
+  width: 30px;
+  background: url(/WebFred/App/img/videobuttons.png);
+  background-position-y: -153px;
+}
+.video-outer-container .video-controls-container .play-btn {
+  background-position-x: 0;
+}
+.video-outer-container .video-controls-container .play-btn:hover {
+  background-position-x: -30px;
+}
+.video-outer-container .video-controls-container .stop-btn {
+  background-position-x: -60px;
+}
+.video-outer-container .video-controls-container .stop-btn:hover {
+  background-position-x: -90px;
+}
+.video-outer-container .video-controls-container .pause-btn {
+  display: none;
+  background-position-x: -120px;
+}
+.video-outer-container .video-controls-container .pause-btn:hover {
+  background-position-x: -150px;
+}
+.video-outer-container .video-controls-container .loop-btn {
+  background-position-x: -180px;
+}
+.video-outer-container .video-controls-container .loop-btn:hover {
+  background-position-x: -210px;
+}
+.video-outer-container .video-controls-container .mute-btn {
+  background: url(/WebFred/App/img/Mute_btn0001.png) 0 0 no-repeat;
+  height: 30px;
+  width: 30px;
+  display: inline-block;
+  margin-right: 20px;
+}
+.video-outer-container .video-controls-container .mute-btn.muted {
+  background: url(/WebFred/App/img/Unmute_btn0001.png) 0 0 no-repeat;
+}
+.video-outer-container .video-controls-container .mute-btn.muted:hover {
+  background: url(/WebFred/App/img/Unmute_btn0002.png) 0 0 no-repeat;
+}
+.video-outer-container .video-controls-container .mute-btn:hover {
+  background: url(/WebFred/App/img/Mute_btn0002.png);
+}
+.video-outer-container .video-controls-container .nosound-text {
+  position: relative;
+  top: 3px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  color: #FCFCFC;
+}
+.video-outer-container #video_container {
+  position: relative;
+}
+.video-outer-container #video_container .play-btn-on-video {
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  position: absolute;
+  z-index: 10;
+  cursor: pointer;
+}
+.video-outer-container #video_container .play-btn-on-video:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -75px;
+  width: 150px;
+  height: 150px;
+  background: url(/WebFred/App/img/videobuttons.png) center center no-repeat;
+  background-position: 0 0;
+}
+.video-outer-container #video_container .play-btn-on-video:hover:after {
+  background-position-x: -159px;
+}
+.video-outer-container #video-slider {
+  cursor: pointer;
+  position: relative;
+  width: 98.5%;
+}
+.video-outer-container #video-slider .tool-tip {
+  display: none;
+  position: relative;
+  overflow: hidden;
+  background: grey;
+  z-index: 10;
+  top: -44px;
+  width: 50px;
+}
+.video-outer-container #video-slider .tool-tip .tool-tip-times {
+  text-align: center;
+  position: relative;
+  top: -4px;
+  font-size: 7px;
+  color: #FCFCFC;
+  font-family: Verdana, Geneva, sans-serif;
+}
+.video-outer-container .current-time-container {
+  margin-left: 150px;
+  color: #FCFCFC;
+  border: 2px solid silver;
+  position: relative;
+  top: -2px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+.video-outer-container .nosound-text {
+  width: 120px;
+  display: inline-block;
+  font-size: 14px;
+  color: #FCFCFC;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 12px;
+  text-align: center;
+}
+.video-outer-container.playing #play_large, .video-outer-container.playing .play-btn {
+  display: none;
+}
+.video-outer-container.playing .pause-btn {
+  display: inline;
+}
+.video-outer-container.paused #play_large {
+  display: none;
+}
+.video-outer-container.looping .video-controls-container .loop-btn {
+  background: url(/WebFred/App/img/videobuttons.png) -240px -153px;
+}
+
+.ui-slider {
+  position: relative;
+  text-align: left;
+}
+
+.ui-slider .ui-slider-handle {
+  position: absolute;
+  z-index: 2;
+  -ms-touch-action: none;
+  touch-action: none;
+  cursor: pointer;
+  outline: none;
+  width: 16px;
+  height: 16px;
+  border: 5px ridge #CECECE;
+  border-radius: 50%;
+  background-image: linear-gradient(to bottom, #8B927B, #AFB3A1);
+}
+
+.ui-slider .ui-slider-handle:hover {
+  background-image: linear-gradient(to bottom, #9A2811, #DF8977);
+}
+
+.ui-slider .ui-slider-range {
+  position: absolute;
+  z-index: 1;
+  font-size: 0.7em;
+  display: block;
+  border: 0;
+  background-position: 0 0;
+}
+
+.ui-slider-horizontal {
+  height: 0.8em;
+}
+
+.ui-slider-horizontal .ui-slider-handle {
+  top: -0.2em;
+  margin-left: -0.3em;
+}
+
+.ui-slider-horizontal .ui-slider-range {
+  top: 0;
+  height: 100%;
+}
+
+.ui-slider-horizontal .ui-slider-range-min {
+  left: 0;
+}
+
+.ui-slider-horizontal .ui-slider-range-max {
+  right: 0;
+}
+
+.ui-widget-content {
+  border: 1px solid #ddd;
+  background-color: #eee;
+  border-radius: 4px;
+}
+
+.ui-slider-range {
+  background: #92FA82;
+}
+
+#leftnav {
+  overflow-x: hidden;
+  overflow-y: scroll;
+  background-color: #FCFCFC;
+  height: 100%;
+}
+#leftnav li {
+  margin-left: 0;
+  padding-left: 0.25em;
+  cursor: pointer;
+  white-space: nowrap;
+  font: normal normal normal 1.2rem/1.5rem "Andale Mono", "Lucida Console", Menlo, monospace;
+}
+#leftnav li:nth-child(odd) {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+#leftnav li.hiddenItem {
+  color: #999;
+}
+#leftnav li.currentitem {
+  background-color: #004976;
+  color: #FCFCFC;
+}
+#leftnav li span.ans_status {
+  display: inline-block;
+  width: 0.5em;
+}
+#leftnav li span.incomplete:before {
+  content: "•";
+}
+#leftnav li span.locked:before {
+  content: "ø";
+}
+#leftnav li span.index {
+  display: inline-block;
+  margin: 0;
+  padding: 1px 1px 0;
+  border: 1px solid transparent;
+  min-width: 1em;
+  text-align: center;
+}
+#leftnav li span.in-set {
+  height: 1.7rem;
+  border-top-width: 0;
+  border-bottom-width: 0;
+  border-color: #333;
+}
+#leftnav li span.first-in-set {
+  margin-top: 1px;
+  border-bottom-width: 0;
+  border-color: #333;
+}
+#leftnav li span.last-in-set {
+  margin-bottom: 1px;
+  border-top-width: 0;
+  border-color: #333;
+}
+#leftnav li.currentitem span.in-set, #leftnav li.currentitem span.first-in-set, #leftnav li.currentitem span.last-in-set {
+  border-color: #D7DCED;
+}
+#leftnav li span.marked, #leftnav li span.note {
+  float: right;
+  width: 1rem;
+  height: 1.6rem;
+  margin-left: -3px;
+  background-size: cover;
+}
+#leftnav li span.marked svg, #leftnav li span.note svg {
+  width: 1em;
+  height: 1.4em;
+}
+#leftnav li span.note svg {
+  height: 1.7em;
+}
+#leftnav li svg.white, #leftnav li.currentitem svg.dark, #leftnav li .hoverNote {
+  display: none;
+}
+#leftnav li svg.dark, #leftnav li.currentitem svg.white {
+  display: inline;
+}
+#leftnav li.hasNote:hover .hoverNote {
+  position: fixed;
+  display: block;
+  left: 74px;
+  padding: 2px 6px;
+  max-width: 50vw;
+  border-radius: 4px;
+  box-shadow: 0 0 4px #222;
+  background-image: linear-gradient(#EEE, #CCC);
+  color: #333;
+  white-space: pre-wrap;
+  font-family: "Lucida Sans Unicode", sans-serif;
+  font-size: 1rem;
+  z-index: 10;
+}
+
+main header, main footer {
+  background-color: #004976;
+  color: #FCFCFC;
+  font-size: 1.3rem;
+}
+main header button, main footer button {
+  margin: 0 0.5em;
+  min-width: 6rem;
+  background: transparent url(data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==) no-repeat scroll top center;
+  color: #FCFCFC;
+  font-size: 1.3rem;
+  font-weight: normal;
+  line-height: 1;
+}
+main header button svg, main footer button svg {
+  display: block;
+  width: 32px;
+  height: 28px;
+  margin: auto;
+}
+main header button:hover, main header button.open, main footer button:hover, main footer button.open {
+  background-color: #407699;
+  border-style: inset;
+}
+main header button.disabled:hover, main footer button.disabled:hover {
+  cursor: default;
+  background-color: inherit;
+  border-style: solid;
+}
+main header button:focus, main footer button:focus {
+  outline: 1px dotted lightblue;
+}
+
+#status {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex-align: center;
+  -webkit-align-items: center;
+  align-items: center;
+}
+
+#block_button, #timer_button {
+  margin: 0;
+  padding: 3px 5px;
+  border: 1px outset #5872C4;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+#block_button[data-title]:not(.open):hover:after, #timer_button[data-title]:not(.open):hover:after {
+  content: attr(data-title);
+  position: absolute;
+  left: 120px;
+  top: 50px;
+  padding: 4px 8px;
+  color: #333;
+  white-space: nowrap;
+  z-index: 2000;
+  border-radius: 4px;
+  box-shadow: 0 0 4px #222;
+  background-image: linear-gradient(#EEE, #CCC);
+}
+
+#timer_button[data-title]:not(.open):hover:after {
+  top: auto;
+  bottom: 50px;
+}
+
+#timers tr:hover {
+  background-color: transparent;
+}
+#timers th {
+  text-align: right;
+  font-weight: normal;
+}
+#timers td {
+  padding-left: 1rem;
+  text-align: right;
+}
+
+#itemindicator, #timer_button tr:first-child {
+  font-size: 1.5rem;
+}
+
+#timer_button.reduced {
+  padding-right: 40px;
+  background: #3852A4 url(../../img/warning2.png) no-repeat scroll center right;
+}
+
+#markform {
+  display: block;
+  margin-left: 1rem;
+  padding: 3px 5px;
+  border: 1px solid #004976;
+  border-radius: 3px;
+  white-space: nowrap;
+  line-height: 2.5;
+  cursor: pointer;
+}
+#markform input {
+  vertical-align: middle;
+}
+#markform svg {
+  display: inline;
+  width: 1.25em;
+  height: 2em;
+  vertical-align: top;
+}
+#markform:hover {
+  background-color: #407699;
+  border-style: inset;
+}
+
+#nav, #tools {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  margin: 0;
+}
+
+#prev, #next {
+  position: relative;
+  padding: 31px 0 0;
+  background-image: none;
+}
+
+#prev:before, #next:before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 5px;
+  left: calc(50% - 12px);
+  width: 0;
+  height: 0;
+  margin: auto;
+  border: 1px solid #FCFCFC;
+  border-color: transparent #FCFCFC;
+  border-width: 9px 26px 9px 0;
+}
+
+#next:before {
+  border-width: 9px 0 9px 26px;
+}
+
+#prev:after, #next:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 8px;
+  left: calc(50% - 8px);
+  width: 0;
+  height: 0;
+  margin: auto;
+  border: 1px solid #5490CC;
+  border-color: transparent #5490CC;
+  border-width: 6px 20px 6px 0;
+}
+
+#next:after {
+  left: calc(50% - 10px);
+  border-width: 6px 0 6px 20px;
+}
+
+#refsVal {
+  background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAC8AAAAfCAMAAABAg2QzAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAMBQTFRF1dXUrkY7ZSyQLTGQczdkLCRu5+fnyMjI9fn5slRGlDhQMk2YRDtxsayuj2lMz6yt2+Pjd6OMUkiLFUleDlZbyJGTvWRnpYFUl4t7pXJKo5aJmJOsTIRvw3t9a5ONmFZBID93eXWa39bWZ0yCJlVfrGdH2MPEs8282Nzbj3pk6+zpsDs9Umahx9fL9vDz8vTzsl9D4+Lhs3NIVF2T7fDuu7u4zs3Nx8LCy93R4uztusPNg6mWn7yqpnxS////OFKkS5jqhwAAAEB0Uk5T////////////////////////////////////////////////////////////////////////////////////AMJ7sUQAAAINSURBVHjajJRrc6owEIYTIGAAkSoabxxDoTaIF2gRa0+x//9fdQPqnI7ROftBZvR5l2cjLPpWVWzbRl/5C1J9aeA0XWBlRMH37cXYP4nu2FNEkKK5t++coDpiLyN2/xEPzVP/dC0TIlnWv8sbuK7T6X51DRzHmE7sO3xsv7C6rieeNz2YDW55Wc6Ymu/btJZ4DZ8TL50edp3uIoMODKt4I5uwFm8LIinGkL3TPw4p/ZVgE0ybKzUcBf/uL4cUv9SXBHvDOWsuRhA4t/y6Ej7qjXDe3oTl+K3BMzfgPLjloyNCyPd7IdwEErgZnuU24Lp+y8d0eTwKSAgLtPLWpab2YKBDJYrzNGivKH2EpNZZPXNbXNFfThyOhs87E8EgQ8quLhJ3VPxaPA9H4XJXCmGBPbV50NA84MrnQZ6Q6IVhz+xUtMbG2YUnmq7inT/bQs67BK0QZxeXQaJpRMXz5K8oC7AvlsMRnMtZ3dXu8ISQ5GmzLeUJ+Z9z3qprspQ+60PkksH8tQStqvganF1ke0fJV8Vh5hIy/1p1VqJKzi4a0dXvY2RZlUDdmJDg6WO7SS64o35/ebQyK8tCH/uIgNY8uHH5zTu6OzNXCBLIAi3utpM69/eJTMCJVlaFNnHbnD/eV45OIgueoAOakVsX5b5y9PduuTO75N9/6eE+bLSgv/7f+9bRdUKU+PePAAMA9QH/N1fkb0wAAAAASUVORK5CYII=);
+}
+#refsVal svg {
+  visibility: hidden;
+}
+
+#calipers {
+  background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAjCAMAAADha6m9AAAABGdBTUEAAK/INwWK6QAAABl0RVh0U29mdHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAIZUExURYDQ4y1TXbq6usTDxEKRpHd2d4aEhjOrx318fJubm0A+QAKXu5ybnE1LTTg2OHeeqFJQUgaHpqqqqj07PTheaaCfoASPsWVkZYGAgI2MjcnJyYSDg52bnK6trqWkpKmoqcC/wJeVlrKysmRjZby8vLe2t4+Oj9LS0n+msM7Nzn59furq6oqJiZOSk8XExVdWV5CPkG5sbeDz+IB+f4eGh6Cfn5qYmYWEhUBncru7u6WmqIypsVtZWo+OjpiXl0pdZKKjpBVjd2xqa72+v3FvcKinqE1MTiKPqq2ur2xrbSZMVkVCRLOysx2VsipGTmVjZBFqgMjJympqbHt8f3Z1d5+foXt7fo6PkeDh4bq6vF16gcfHyDd7jFhWVxZ5kWpoaWCbqXRzdCo8QrW2t3t6epmanG9ucGRkZmZkZV5cXmVtcSZCS2trbShsfXh2d3Ryc2BeX7e3t93d3hd6kllrcHV0dZucnjUzNZKvt4F/gXx6fLy8vbi4ukJ8i31+gCNdbCigvAp3kmBfX11bXL29vqKiohZleTdTXGhmZx1rf359fzY+QXl4eauqqmhoajJYY7Gys3Z0dU5qcmJgYTEuMFNSVIaHiWCGkVVTVCdrfU9NT1pYWXd4e2JgYmZkZmppaoKDhXx7fV9eYGJiZFlXWA9yihxWZXJwcY+QkoOEhyJyhjt1hHRydKyrrJqbnQh/nMDo8QCgxv///xO8ZGcAAAABdFJOUwBA5thmAAABMElEQVR42mJgGJ4gBpnjRZye6QhmrQBxWnhmwpmixGoRgbEShEjWwkBDLa5RcKaPCwPDKguLODyqjVuV+3rVNaX0FCxVlWTl5UR57BbXrQgPm9czcblhfMbcTBt9W21tFC3m6ck1iaYyZoq6BpI6JtISWilr5oQ6V5ct4oCCWcKlKiqoWtIiWxYia8n3XDAhosgjhxMKmoTnq6mhOmxtSFchisPygq0Cox2COvwnFzTPjp2xRN9QXBxFCx8XK1MJIxLwY1aeti51ZTuyGCOGFtQAYa50m2pfjCfEsGhh4+VrYyBZSwA+LVOwaSnHG/HZ2LQk4dXiiE3LMvzpSxiLlkb8WroxtXgTSMX1mFr6CWhZiqmlk1BmcULXUkUwf01C15JFUEsuupbVDKOAOgAgwACw7EE4XgJp9AAAAABJRU5ErkJggg==);
+}
+
+#zoom {
+  padding: 0;
+  background-image: none;
+  white-space: nowrap;
+}
+#zoom div {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex-align: stretch;
+  -webkit-align-items: stretch;
+  align-items: stretch;
+  -ms-box-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  margin: 2px 0 1px;
+  height: 28px;
+}
+#zoom div button {
+  margin: 0;
+  padding: 0;
+  width: 22px;
+  min-width: 22px;
+  max-width: 22px;
+  border: 1px solid #FCFCFC;
+  color: #FCFCFC;
+  font-family: "Arial Narrow", Arial, sans-serif;
+  font-weight: bold;
+}
+#zoom div #zoom1 {
+  border-right-width: 0;
+  border-radius: 6px 0 0 6px;
+  font-size: 11px;
+}
+#zoom div #zoom2 {
+  border-radius: 0;
+  font-size: 18px;
+}
+#zoom div #zoom3 {
+  border-left-width: 0;
+  border-radius: 0 6px 6px 0;
+  font-size: 26px;
+}
+
+[class^=panel] {
+  position: absolute;
+  border: 2px solid #004976;
+  background-color: #D7DCED;
+  color: black;
+  box-shadow: 0 0 15px 0 rgba(0, 0, 0, 0.25);
+  transition: all 0.8s cubic-bezier(0.175, 0.885, 0.31, 1.08);
+  z-index: 1;
+}
+
+.panel--left {
+  left: -100%;
+  -ms-transform-origin: left center;
+  -webkit-transform-origin: left center;
+  transform-origin: left center;
+}
+
+.panel--right {
+  right: -100%;
+  -ms-transform-origin: right center;
+  -webkit-transform-origin: right center;
+  transform-origin: right center;
+}
+
+.panel--top {
+  top: 54px;
+  border-top-width: 0;
+  border-radius: 0 0 5px 5px;
+}
+
+.panel--bottom {
+  bottom: 51px;
+  margin-bottom: -2px;
+  border-radius: 5px 5px 0 0;
+}
+
+.panel--left.open {
+  left: 80px;
+}
+
+.panel--right.open {
+  right: 0;
+}
+
+#timerPanel, #examPanel {
+  width: 350px;
+  padding: 0.5em;
+  font-size: 1.3rem;
+  font-weight: normal;
+}
+#timerPanel h3, #examPanel h3 {
+  text-align: center;
+  font-size: 1.3rem;
+}
+#timerPanel table, #examPanel table {
+  margin: 0.5em auto 1em;
+  border-top: 1px solid #AAB;
+  border-bottom: 3px double #AAB;
+}
+#timerPanel th, #examPanel th {
+  padding-right: 2em;
+  font-weight: normal;
+  text-align: left;
+  white-space: pre;
+}
+#timerPanel td, #examPanel td {
+  width: 5%;
+  padding-left: 0.75em;
+  text-align: right;
+  white-space: nowrap;
+}
+#timerPanel .dayTotal th, #timerPanel .dayTotal td, #examPanel .dayTotal th, #examPanel .dayTotal td {
+  padding-bottom: 1em;
+}
+#timerPanel .zero, #examPanel .zero {
+  color: #778;
+}
+#timerPanel .invisible, #examPanel .invisible {
+  color: #D7DCED;
+}
+#timerPanel .break_time_exceeded, #examPanel .break_time_exceeded {
+  background: #C00;
+  color: white;
+}
+#timerPanel .break_time_exceeded .zero, #examPanel .break_time_exceeded .zero {
+  color: #CCD;
+}
+
+#examPanel {
+  width: 400px;
+}
+#examPanel table {
+  margin-bottom: 0;
+}
+
+#calculator {
+  padding: 8px;
+  z-index: 20;
+}
+#calculator tr:hover {
+  background-color: inherit;
+}
+#calculator td {
+  padding: 2px 4px;
+}
+#calculator col {
+  width: 2.5rem;
+}
+#calculator col.dbl {
+  width: 5rem;
+}
+#calculator button {
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+#calculator .display {
+  position: relative;
+  margin-bottom: 0.4rem;
+  padding: 4px;
+  border: 1px solid #181A20;
+  border-radius: 3px;
+  background-color: #FCFCFC;
+  text-align: right;
+  color: black;
+  font-family: monospace;
+  white-space: nowrap;
+  overflow: hidden;
+}
+#calculator .display.mem:before {
+  position: absolute;
+  left: 0;
+  display: block;
+  content: "M";
+  padding: 0 0.2rem 0.5rem;
+  background-color: #FCFCFC;
+  font: normal normal bold 1rem/1 "Lucida Sans Unicode", sans-serif;
+}
+#calculator #equation {
+  /*display: block;*/
+  display: none;
+  direction: rtl;
+  font-size: 1.5rem;
+  height: 2rem;
+}
+#calculator #operand {
+  font-size: 2.2rem;
+}
+#calculator #equation u {
+  text-decoration: overline;
+}
+#calculator #calc-sqr-root span {
+  position: relative;
+  top: 2px;
+  text-decoration: overline;
+}
+#calculator #calc-sqr-root::first-letter {
+  display: inline-block;
+  height: 100%;
+  text-decoration: none;
+}
+
+#annotation {
+  padding: 6px;
+  z-index: 30;
+}
+#annotation textarea {
+  font-size: 1.4rem;
+  resize: none;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  -o-user-select: text;
+  user-select: text;
+}
+#annotation div {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  padding-top: 0.5em;
+}
+#annotation button {
+  width: auto;
+}
+
+#labs {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex-direction: column;
+  -webkit-flex-direction: column;
+  flex-direction: column;
+  background-image: none;
+  font-size: 1.2rem;
+  overflow: hidden;
+}
+#labs #labHeader {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex-pack: justify;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  -ms-flex: 0 0 auto;
+  -webkit-flex: 0 0 auto;
+  flex: 0 0 auto;
+  padding: 0.5em;
+  padding-left: 0;
+  font-size: 1rem;
+}
+#labs #labHeader input {
+  align-self: flex-start;
+}
+#labs #labHeader label {
+  white-space: nowrap;
+}
+#labs #SItoggle {
+  vertical-align: middle;
+}
+#labs #tabs {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex: 0 0 auto;
+  -webkit-flex: 0 0 auto;
+  flex: 0 0 auto;
+  margin: 0;
+  padding-right: 1em;
+  border-bottom: 1px solid #AAB;
+  white-space: nowrap;
+}
+#labs #tabs li {
+  -ms-flex: 0 1 auto;
+  -webkit-flex: 0 1 auto;
+  flex: 0 1 auto;
+  position: relative;
+  margin: 0 0 -1px 1em;
+  padding: 0.5rem;
+  border: 1px solid #AAB;
+  line-height: inherit;
+  border-radius: 3px 3px 0 0;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+#labs #tabs li.active {
+  -ms-flex-shrink: 0;
+  -webkit-flex-shrink: 0;
+  flex-shrink: 0;
+  background-color: #D7DCED;
+  border-bottom-color: #D7DCED;
+  font-weight: bold;
+}
+#labs #tabs li.hasResults:after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(transparent, yellow);
+}
+#labs #labBody {
+  -ms-flex: 1 1 auto;
+  -webkit-flex: 1 1 auto;
+  flex: 1 1 auto;
+  overflow: auto;
+  border-left: 1px solid #AAB;
+  background-color: #D7DCED;
+}
+#labs #labBody p {
+  margin: 0.25rem 0.5rem;
+  font-size: 1rem;
+}
+#labs #labBody table {
+  width: 100%;
+  border-collapse: collapse;
+}
+#labs #labBody th, #labs #labBody td {
+  padding-bottom: 1px;
+  text-align: left;
+  vertical-align: top;
+}
+#labs #labBody tbody th, #labs #labBody tbody td {
+  border-top: 1px solid #BBC;
+}
+#labs #labBody .group th, #labs #labBody .group td {
+  border-top: none;
+}
+#labs #labBody td:first-child:not(.refRange) {
+  padding-left: 1rem;
+}
+#labs #labBody th:first-child, #labs #labBody td.profile:first-child {
+  padding-left: 0.5rem;
+}
+#labs .SI, #labs #FredSettings {
+  display: none;
+}
+#labs .showSI .SI {
+  display: table-cell;
+}
+#labs mark {
+  vertical-align: inherit;
+}
+
+#calipers--overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1010;
+  overflow: hidden;
+  pointer-events: none;
+}
+#calipers--overlay.open {
+  display: block;
+}
+#calipers--overlay #calipers--overlay.open {
+  display: block;
+}
+#calipers--overlay #calipers--container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+#calipers--overlay #calipers--vbar1, #calipers--overlay #calipers--vbar2 {
+  box-sizing: content-box;
+  position: absolute;
+  cursor: ew-resize;
+  width: 3px;
+  height: 100%;
+  padding: 0 8px;
+  border-color: #D7DCED;
+  background-image: linear-gradient(to right, transparent 7px, red 7px, red 9px, transparent 9px);
+  background-repeat: no-repeat;
+  left: calc(45% - 7px);
+  pointer-events: all;
+}
+#calipers--overlay #calipers--vbar2 {
+  left: auto;
+  right: calc(45% - 10px);
+}
+#calipers--overlay #calipers--hbar {
+  position: absolute;
+  cursor: move;
+  left: 45%;
+  width: 10%;
+  top: 50%;
+  height: 12px;
+  background-color: silver;
+  border: 1px solid black;
+  pointer-events: all;
+}
+
+.modal {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-box-orient: vertical;
+  -ms-flex-direction: column;
+  -webkit-flex-direction: column;
+  flex-direction: column;
+  align-items: center;
+  -ms-box-pack: center;
+  -ms-justify-content: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1000;
+}
+.modal header, .modal section, .modal footer {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  padding: 0.75em;
+  border: 1px solid silver;
+  text-align: center;
+  font-size: 1.6rem;
+}
+.modal header {
+  background-color: #004976;
+  border-radius: 5px 5px 0 0;
+  border-bottom-width: 0;
+  color: #FCFCFC;
+  font-weight: bold;
+}
+.modal section {
+  background-color: #FCFCFC;
+  padding: 1em;
+  border-width: 0 1px;
+}
+.modal footer {
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -ms-flex-pack: justify;
+  -webkit-justify-content: space-around;
+  justify-content: space-around;
+  -ms-flex-align: center;
+  -webkit-align-items: center;
+  align-items: center;
+  background-color: #FCFCFC;
+  border-radius: 0 0 5px 5px;
+  border-top-width: 0;
+}
+.modal footer button {
+  font-size: 1.5rem;
+  font-weight: bold;
+  line-height: 2.5rem;
+}
+.modal.lock header, .modal.block header, .modal.day header, .modal.incomplete header, .modal.proceed-incomplete header {
+  background-image: linear-gradient(to bottom, #EE5F5b, #BD362F);
+}
+.modal .none, .modal.none, .modal.lock .remainingTime, .modal.lock .remainingMinutes, .modal.lock .remainingItems, .modal.block .remainingTime, .modal.block .remainingItems, .modal.day .remainingTime, .modal.day .remainingItems, .modal.reduced .remainingMinutes, .modal.reduced .remainingItems, .modal.complete .prefix, .modal.complete .remainingTime, .modal.complete .remainingMinutes, .modal.complete .remainingItems, .modal.incomplete .remainingTime, .modal.incomplete .remainingMinutes, .modal.proceed-incomplete .remainingTime, .modal.proceed-incomplete .remainingMinutes, .modal.proceed-incomplete .remainingItems, .modal.proceed-complete .remainingTime, .modal.proceed-complete .remainingMinutes, .modal.proceed-complete .remainingItems {
+  display: none;
+}
+.modal.lock .prefix, .modal.incomplete .suffix {
+  display: block;
+  margin: 0 1em 1em;
+}
+.modal div {
+  width: 460px;
+  padding: 1em;
+  border: 3px ridge silver;
+  background-color: #D7DCED;
+  color: black;
+  overflow: hidden;
+  font-size: 1.8rem;
+  text-align: center;
+  outline: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#break {
+  padding: 0;
+  background: -webkit-linear-gradient(top, #DDDDFE 0%, #DDDDE8 100%);
+  background: linear-gradient(top, #DDDDFE 0%, #DDDDE8 100%);
+  border: 1px solid #004976;
+}
+#break header {
+  position: absolute;
+  top: 0;
+  right: 0;
+  border-bottom-left-radius: 5px;
+}
+#break header p {
+  margin: 0;
+}
+#break section {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  align-items: center;
+  margin: 70px 2em 2em;
+  padding: 1em;
+  border: 2px solid #CCF;
+  background-color: #FCFCFC;
+  overflow: auto;
+  font-size: 1.6rem;
+  text-align: center;
+}
+#break p {
+  margin: 1em auto;
+}
+#break p.countdown {
+  color: #BD362F;
+}
+#break p.exceeded {
+  width: 50%;
+  padding: 0.25em;
+  font-weight: bold;
+}
+#break button {
+  float: none;
+}
+#break .button-orange {
+  color: white;
+  font-weight: normal;
+}
+#break table {
+  margin: 1em auto;
+  width: 50%;
+  border: 1px solid #CCC;
+  border-width: 1px 0;
+  border-collapse: collapse;
+}
+#break table caption {
+  font-size: 1em;
+  font-weight: bold;
+}
+#break table th {
+  font-weight: normal;
+  text-align: left;
+}
+#break table td {
+  text-align: right;
+  white-space: nowrap;
+}
+#break .hr, #break .min {
+  padding-right: 0.25em;
+}
+#break .hr.zero {
+  display: none;
+}
+#break .exceeded {
+  background-color: #E00;
+  color: #FCFCFC;
+}
+#break .overview {
+  width: 100%;
+}
+#break .overview tr:nth-child(even) {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+#break .counting .authBreak, #break .notcounting .endBlock, #break .notexceeding .exceeded {
+  display: none;
+}
+
+.zoom2 #break #tools > button, .zoom3 #break #tools > button {
+  min-width: 6em;
+  margin: -4px 1em 0 0;
+  color: #FCFCFC;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+}
+
+#EOS {
+  border: 80px solid #004976;
+  border-width: 80px 0;
+  padding: 2em;
+  font-size: 1.6rem;
+  text-align: center;
+  -ms-text-justify: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+#EOS > div {
+  flex: none;
+}
+#EOS h1 {
+  margin: 2em auto;
+  max-width: 90rem;
+}
+#EOS h3 {
+  margin: 1em auto;
+}
+#EOS a {
+  color: #25356B;
+}
+#EOS .scoreReport {
+  padding: 0.1em 1em 1em;
+  background-color: #F0F0FC;
+}
+#EOS .scoreReport p {
+  margin: 0.5em;
+  text-align: left;
+}
+#EOS .scoreReport li {
+  padding: 4px 0.5em;
+}
+#EOS .scoreReport li:last-child {
+  border-top: 1px solid silver;
+}
+
+#EOS.err {
+  border-color: red;
+}
+#EOS.err .scoreReport {
+  display: none;
+}
+
+.fredV2 article {
+  background-image: none;
+}
+.fredV2 article section, .fredV2 article .VLeft {
+  background: linear-gradient(#FCFCFC 30%, rgba(255, 255, 255, 0)), linear-gradient(rgba(255, 255, 255, 0), #FCFCFC 70%) 0 100%, linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0)), linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.2)) 0 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 30px, 100% 30px, 100% 14px, 100% 14px;
+  background-attachment: local, local, scroll, scroll;
+}
+.fredV2 #medley {
+  margin: 0 auto;
+}
+.fredV2 #medley [id^=page] {
+  justify-content: space-around;
+}
+.fredV2 #medley [id^=item] {
+  flex: 0 0 50%;
+}
+.fredV2 #medley [id^=item] .media {
+  display: block;
+}
+.fredV2 #medley [id^=media] {
+  display: none;
+}
+.fredV2 #media, .fredV2 .magnify button {
+  display: none;
+}
+
+.invert main {
+  background-color: #000;
+  border-color: #222;
+  color: #FCFCFC;
+}
+.invert .inverttext {
+    fill: #FCFCFC;
+}
+.invert article {
+  border-color: #000;
+  background-image: none;
+}
+.invert article section {
+  background: none;
+}
+.invert tr:hover {
+  background-color: #222;
+}
+.invert #leftnav {
+  background-color: #000;
+}
+.invert #leftnav li svg.dark, .invert #leftnav li.currentitem svg.white {
+  display: none;
+}
+.invert #leftnav li svg.white, .invert #leftnav li.currentitem svg.dark {
+  display: inline;
+}
+.invert #leftnav li:nth-child(odd) {
+  background-color: #444;
+}
+.invert #leftnav li.currentitem {
+  background-color: #A2DDFF;
+  color: #000;
+}
+.invert #leftnav li span.in-set, .invert #leftnav li span.first-in-set, .invert #leftnav li span.last-in-set {
+  border-color: #FCFCFC;
+}
+.invert #leftnav li.currentitem span.in-set, .invert #leftnav li.currentitem span.first-in-set, .invert #leftnav li.currentitem span.last-in-set {
+  border-color: #333;
+}
+.invert #leftnav .ans_status {
+  color: #FCFCFC;
+}
+.invert header, .invert footer {
+  background-color: #051F71;
+}
+.invert #markform, .invert #nav li, .invert #tools li, .invert footer p {
+  border-color: #051F71;
+}
+.invert [class^=panel] {
+  color: #FCFCFC;
+  border-color: #CCC;
+  background-color: #222;
+}
+.invert .panel--bottom {
+  border-bottom-width: 0;
+  margin-bottom: 0;
+}
+.invert #timerPanel .zero {
+  color: #CCC;
+}
+.invert #timerPanel .invisible {
+  color: #222;
+}
+.invert #noteText, .invert #labSearchInput, .invert #calculator .display {
+  background: #000;
+  border: 1px solid #FCFCFC;
+  color: #FCFCFC;
+}
+.invert #calculator .mem:before {
+  background: #000;
+  color: #FCFCFC;
+  font-weight: normal;
+}
+.invert #labs #labBody, .invert #modal section #labBody {
+  background-color: #111;
+}
+.invert #labs #tabs li, .invert #modal section #tabs li {
+  background-color: #444;
+}
+.invert #labs #tabs li.active, .invert #modal section #tabs li.active {
+  background-color: #111;
+  border-bottom-color: #111;
+}
+.invert button {
+  border-color: black;
+}
+.invert main > header button, .invert main > footer button {
+  border-color: #051F71;
+}
+.invert .button-gray {
+  box-shadow: inset 0px 1px #9498A3, 0 1px 1px #323643;
+  background-image: linear-gradient(#555966, #4B505E);
+  color: #FCFCFC;
+  text-shadow: 0 -1px #181A20;
+}
+.invert .button-gray:hover {
+  background-image: linear-gradient(#656975, #545867);
+}
+.invert .button-gray:active {
+  box-shadow: inset 0 1px 1px #14171E, 0 1px #5E6370;
+}
+.invert .button-red {
+  background-image: linear-gradient(#BD362F, #992211);
+  text-shadow: 0 -1px #58170A;
+}
+.invert .button-red:hover {
+  background-image: linear-gradient(#BD362F, #9E3122);
+}
+.invert .button-red:active {
+  box-shadow: inset 0 1px 1px #2A130C, 0 1px #5E6370;
+}
+.invert .button-blue, .invert .button-lightblue {
+  box-shadow: inset 0 1px #BCD6FF, 0 1px 1px #323643;
+  background-image: linear-gradient(#5C90E7, #316AE7);
+  text-shadow: 0 -1px #1B3D77;
+}
+.invert .button-blue:hover, .invert .button-lightblue:hover {
+  background-image: linear-gradient(#5C90E7, #4D84FB);
+}
+.invert .button-blue:active, .invert .button-lightblue:active {
+  box-shadow: inset 0 1px 1px #0E192E, 0px 1px #5E6370;
+}
+.invert .button-purple {
+  box-shadow: inset 0 1px #A398A4, 0 1px 1px #433346;
+  background: linear-gradient(#685588, #5A4671);
+  text-shadow: 0 -1px #323D55;
+}
+.invert .button-purple:hover {
+  background-image: linear-gradient(#786598, #675F85);
+}
+.invert .button-purple:active {
+  box-shadow: inset 0 1px 1px #14171E, 0px 1px #5E6370;
+}
+.invert .button-green {
+  box-shadow: inset 0 1px #BCFFD6, 0 1px 1px #324336;
+  background: linear-gradient(#4BC780, #20974A);
+  text-shadow: 0 -1px #5A874D;
+}
+.invert .button-green:hover {
+  background-image: linear-gradient(#4BC780, #33B07D);
+}
+.invert .button-green:active {
+  box-shadow: inset 0 1px 1px #0E2E19, 0px 1px #5E7063;
+}
+.invert #medley .NBMultiSamePage .active-page .unlocked-warning {
+  color: black;
+}
+.invert #medley .NBMultiSamePage .unlocked-warning {
+  background-color: #444;
+  color: #FCFCFC;
+}
+.invert #medley .V0, .invert #medley .end_set {
+  background-color: #444;
+}
+.invert #medley .answerbox {
+  background-color: #090909;
+  border-color: #D7DCED;
+}
+.invert #medley .answerbox li:hover, .invert #medley .answerbox tr:hover td {
+  background-color: #222;
+}
+.invert #medley .answerbox.showing button {
+  background-image: linear-gradient(#656975, #545867);
+}
+.invert #medley .answerbox.showing .correct {
+  background-color: #030;
+}
+.invert #medley .reversible {
+  -webkit-filter: invert(100%);
+  -moz-filter: invert(100%);
+  -ms-filter: invert(100%);
+  -o-filter: invert(100%);
+  filter: invert(100%);
+}
+.invert #medley .magnify {
+  border-color: #000;
+}
+.invert #medley .magnify:hover {
+  border-color: silver;
+}
+.invert #medley .magnify:hover img.reversible {
+  -webkit-filter: brightness(95%) invert(100%);
+  -moz-filter: brightness(95%) invert(100%);
+  -ms-filter: brightness(95%) invert(100%);
+  -o-filter: brightness(95%) invert(100%);
+  filter: brightness(95%) invert(100%);
+}
+.invert #examOverview {
+  border-color: #FCFCFC;
+}
+.invert #examOverview tbody tr:nth-child(odd) {
+  background-color: #444;
+}
+.invert #examOverview tfoot tr:first-child th {
+  border-color: #FCFCFC;
+}
+.invert .zoomedImage {
+  background-color: #222;
+}
+.invert .modal.lock header, .invert .modal.block header, .invert .modal.day header, .invert .modal.incomplete header {
+  background-image: linear-gradient(#BD362F, #992211);
+}
+.invert .modal section {
+  background-color: #000;
+}
+.invert .modal footer {
+  background-color: #111;
+}
+.invert .reversible {
+  -webkit-filter: invert(100%);
+  -moz-filter: invert(100%);
+  -ms-filter: invert(100%);
+  -o-filter: invert(100%);
+  filter: invert(100%);
+}
+.invert #break {
+  background: #000;
+}
+.invert #break section {
+  background-color: #000;
+  border-color: #000;
+  color: #FCFCFC;
+}
+.invert #EOS {
+  border-color: #051F71;
+}
+.invert #EOS a {
+  color: white;
+}
+.invert #EOS .scoreReport {
+  background-color: transparent;
+  border: 1px solid #FCFCFC;
+}
+
+.zoom1 #tools #zoom1, .zoom2 #tools #zoom2, .zoom3 #tools #zoom3 {
+  background-color: #D7DCED;
+  color: #000;
+}
+
+.zoom1 main > div:not(.panel--bottom) {
+  width: calc(100% - 80px);
+}
+
+.zoom2 {
+  font-size: 15px;
+  /* width for main div content */
+}
+.zoom2 input {
+  zoom: 130%;
+}
+.zoom2 main > nav {
+  -ms-flex-basis: 96px;
+  -webkit-flex-basis: 96px;
+  flex-basis: 96px;
+  width: 96px;
+}
+.zoom2 main > div:not(.panel--bottom) {
+  width: calc(100% - 96px);
+}
+.zoom2 #leftnav li span.note {
+  margin-left: -6px;
+}
+.zoom2 article {
+  height: calc(100% - 135px);
+}
+.zoom2 header, .zoom2 footer {
+  font-size: 1.1rem;
+}
+.zoom2 header button svg, .zoom2 footer button svg {
+  width: 40px;
+  height: 40px;
+}
+.zoom2 #prev:before {
+  border-width: 12px 32px 12px 0;
+}
+.zoom2 #prev:after {
+  border-width: 9px 24px 9px 0;
+  left: calc(50% - 6px);
+}
+.zoom2 #next:before {
+  border-width: 12px 0 12px 32px;
+}
+.zoom2 #next:after {
+  border-width: 9px 0 9px 24px;
+}
+.zoom2 #tools > button {
+  font-size: 1.1rem;
+}
+.zoom2 #zoom > div {
+  margin: 6px 0 4px;
+}
+.zoom2 #zoom > div span {
+  margin: 0 -1em;
+}
+.zoom2 .panel--top {
+  top: 66px;
+}
+.zoom2 .panel--bottom {
+  bottom: 66px;
+}
+.zoom2 .panel--left.open {
+  left: 96px;
+}
+.zoom2 #timerPanel {
+  width: 530px;
+}
+.zoom2 #examPanel {
+  width: 600px;
+}
+.zoom2 #labs {
+  font-size: 1.1rem;
+}
+.zoom2 #labs #labHeader, .zoom2 #labs #labBody p {
+  font-size: 0.9rem;
+}
+.zoom2 #labs #labBody th, .zoom2 #labs #labBody td {
+  padding: 2px 0.25em 3px 0;
+}
+.zoom2 #labs #tabs li {
+  margin-left: 0.5em;
+  padding: 0.25em;
+}
+.zoom2 .modal div {
+  width: 740px;
+}
+.zoom2 #examOverview table {
+  margin: 0.5em;
+  width: auto;
+}
+.zoom2 #EOS {
+  font-size: 1.3rem;
+}
+
+.zoom3 {
+  font-size: 22px;
+}
+.zoom3 input {
+  zoom: 170%;
+  max-width: 50%;
+}
+.zoom3 main > div:not(.panel--bottom) {
+  width: calc(100% - 125px);
+}
+.zoom3 main > nav {
+  -ms-flex-basis: 125px;
+  -webkit-flex-basis: 125px;
+  flex-basis: 125px;
+  width: 125px;
+}
+.zoom3 #leftnav li span.note {
+  margin-left: -9px;
+}
+.zoom3 header, .zoom3 footer {
+  font-size: 1.1rem;
+}
+.zoom3 header button, .zoom3 footer button {
+  font-size: 1.1rem;
+}
+.zoom3 header button svg, .zoom3 footer button svg {
+  width: 48px;
+  height: 48px;
+}
+.zoom3 #prev:before {
+  border-width: 14px 36px 14px 0;
+}
+.zoom3 #prev:after {
+  border-width: 10px 28px 10px 0;
+  top: 9px;
+  left: calc(50% - 6px);
+}
+.zoom3 #next:before {
+  border-width: 14px 0 14px 36px;
+}
+.zoom3 #next:after {
+  border-width: 10px 0 10px 28px;
+  top: 9px;
+}
+.zoom3 #tools > button {
+  min-width: 60px;
+  max-width: 60px;
+}
+.zoom3 #tools > button#contrast {
+  min-width: 85px;
+  max-width: 85px;
+}
+.zoom3 article {
+  max-height: calc(100vh - 166px);
+}
+.zoom3 #medley [id^=media] {
+  display: none;
+}
+.zoom3 #medley [id^=item] .media {
+  display: block;
+}
+.zoom3 #zoom div {
+  margin: 9px 0 10px;
+}
+.zoom3 #zoom div button {
+  height: 34px;
+  line-height: 34px;
+}
+.zoom3 .panel--top {
+  top: 82px;
+}
+.zoom3 .panel--bottom {
+  bottom: 82px;
+}
+.zoom3 .panel--left.open {
+  left: 125px;
+}
+.zoom3 #timerPanel, .zoom3 #examPanel {
+  width: 960px;
+}
+.zoom3 #timerPanel table, .zoom3 #examPanel table {
+  margin-bottom: 0.5em;
+}
+.zoom3 #labs {
+  font-size: 1rem;
+}
+.zoom3 #labs #labHeader, .zoom3 #labs #labBody p {
+  font-size: 0.8rem;
+}
+.zoom3 #labs #labBody th, .zoom3 #labs #labBody td {
+  padding: 4px 0.25em 4px 0;
+}
+.zoom3 #labs #tabs li {
+  margin-left: 0;
+  padding: 0.25rem;
+}
+.zoom3 #labs.open {
+  width: 50%;
+}
+.zoom3 .modal div {
+  width: 880px;
+  max-width: 100%;
+  font-size: 1.4rem;
+}
+.zoom3 .zoomable {
+  zoom: 2.4;
+}
+.zoom3 #EOS {
+  font-size: 1.1rem;
+}
+
+.zoom2 #leftnav li, .zoom3 #leftnav li {
+  padding-left: 0;
+  font-size: 1rem;
+}
+.zoom2 #leftnav li span.marked svg, .zoom2 #leftnav li span.note svg, .zoom3 #leftnav li span.marked svg, .zoom3 #leftnav li span.note svg {
+  height: 1.6em;
+}
+.zoom2 header button, .zoom2 footer button, .zoom3 header button, .zoom3 footer button {
+  width: auto;
+  min-width: 3rem;
+  font-size: 1.1rem;
+}
+.zoom2 #itemindicator, .zoom2 #timer_button tr:first-child, .zoom3 #itemindicator, .zoom3 #timer_button tr:first-child {
+  font-size: 1.35rem;
+}
+.zoom2 #tools > button, .zoom3 #tools > button {
+  margin: 0 0.2em;
+  color: transparent;
+  text-shadow: none;
+}
+.zoom2 #tools > button span, .zoom3 #tools > button span {
+  margin: 0 -4em;
+}
+.zoom2 #tools > button:hover, .zoom2 #tools > button:focus, .zoom3 #tools > button:hover, .zoom3 #tools > button:focus {
+  color: #FCFCFC;
+  z-index: 1;
+}
+.zoom2 #labs #labBody tr.group th, .zoom2 #labs #labBody tr.group td, .zoom3 #labs #labBody tr.group th, .zoom3 #labs #labBody tr.group td {
+  padding-top: 0;
+}
+.zoom2 #zoom span, .zoom3 #zoom span {
+  color: transparent;
+}
+.zoom2 #zoom:hover span, .zoom3 #zoom:hover span {
+  color: #FCFCFC;
+}
+.zoom2 .modal header, .zoom2 .modal section, .zoom2 .modal footer, .zoom3 .modal header, .zoom3 .modal section, .zoom3 .modal footer {
+  width: 75%;
+  max-width: 100%;
+  font-size: 1.6rem;
+}
+
+/* SET MEDIA PLAYER Z-INDEX FOR FLYOUT FRED MENUs */
+.NBMediaPlayer .media-player {
+  position: relative;
+  z-index: 0;
+}
+
+/* GLOBAL SET MEDIA PLAYER PARENT CLASS TO CENTER MP ON ZOOM 3 */
+.center_MP {
+  float: none !important;
+  margin: 0px !important;
+  max-width: 100% !important;
+  text-align: center !important;
+}
+
+.NBMediaPlayer {
+  right: 15px;
+  position: relative;
+}
+.NBMediaPlayer .zoomedMediaPlayer {
+  position: fixed !important;
+  left: 0px;
+  top: 0px;
+  z-index: 100 !important;
+  padding: 0;
+  padding-left: 0 !important;
+  background-color: rgba(0, 0, 0, 0.8);
+  width: 100% !important;
+  height: 100% !important;
+}
+.NBMediaPlayer .zoomedMediaPlayer > div {
+  height: 95%;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+}
+.NBMediaPlayer .exit-media-player {
+  position: fixed;
+  top: 0.5%;
+  right: 1%;
+  height: 4% !important;
+  z-index: 1000;
+  line-height: 0px;
+}
+
+.zoom2 .NBMediaPlayer {
+  right: 22px;
+}
+
+/** FRED OVERRIDE STYLES FOR MEDIA PLAYER **/
+.media-player img, .media-player object, .media-player video {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.media-player .heartsound-viewer .display .view-component .media-container .display video {
+  height: 100% !important;
+}
+
+.media-player .grid-viewer .image-view-component .lower-control-bar > div .stop-button, .grid-viewer .video-view-component .lower-control-bar > div .stop-button, .grid-viewer .image-view-component .lower-control-bar > div .pause-button, .grid-viewer .video-view-component .lower-control-bar > div .pause-button, .grid-viewer .image-view-component .lower-control-bar > div .play-button, .grid-viewer .video-view-component .lower-control-bar > div .play-button {
+  border-bottom: 0px !important;
+}
+
+/** ZOOM 3 LEVEL CLICK FOR MEDIA PLAYER **/
+.zoom3 #medley .media-player {
+  display: block;
+  margin: 0 auto;
+}
+
+/** ZOOM 3 CLICK EXIT MEDIA PLAYER **/
+.zoom3 #medley .exit-media-player {
+  position: fixed;
+  top: 3px;
+  right: 1%;
+  z-index: 1000;
+  font-size: 0.5em !important;
+  width: 1% !important;
+  min-width: 4rem;
+}
+
+/** GLOBAL MEDIA PLAYER ZOOM **/
+/** FRED ZOOM STYLES FOR MEDIA PLAYER zoom 2 **/
+.zoom2 .media-player {
+  zoom: 1.1;
+}
+
+/* correct overflow */
+.zoom2 .media-player > div, .zoom3 .media-player > div {
+  overflow: hidden !important;
+}
+
+/* zoom 2 tooltip adjust */
+.zoom2 .media-player .grid-viewer .tooltip .tooltiptext {
+  width: 162px;
+}
+
+/** FRED ZOOM STYLES FOR MEDIA PLAYER zoom 3 **/
+.zoom3 .media-player {
+  zoom: 1.2;
+  margin: 0 auto;
+}
+
+/**
+    upper ctrl bar calculation for image container
+    upper ctrl bar + lower ctrl bar for video container
+  **/
+.media-player .grid-viewer .view-component .video-container, .media-player .single-viewer .view-component .video-container {
+  height: calc(100% - 108px) !important;
+}
+
+.media-player .grid-viewer .image-view-component .image-container, .media-player .single-viewer .image-view-component .image-container {
+  height: calc(100% - 54px) !important;
+}
+
+/*------------------------------------------*/
+/** zoom1 FRED ZOOM STYLES FOR MEDIA PLAYER  **/
+.media-player .grid-viewer .view-component .media-container .hoverPreviousNavigator .hover-previous-media-button .tooltiptext {
+  margin-top: -10em !important;
+  font-size: 0.75em;
+}
+
+.media-player .grid-viewer .view-component .media-container .hoverNextNavigator .hover-next-media-button .tooltiptext {
+  margin-top: -10em !important;
+  font-size: 0.75em;
+}
+
+/** FRED ZOOM STYLES FOR MEDIA PLAYER GRID zoom 2 **/
+/* upper control bar height adjust */
+.zoom2 .media-player .grid-viewer .view-component .upper-control-bar {
+  height: 54px;
+}
+
+/* Text for upper control bar - GRID */
+.zoom2 .media-player .grid-viewer .thumbnail-navigator .upper-control-bar > div > div {
+  font-size: 12px !important;
+}
+
+/* Text for grid instructions - GRID */
+.zoom2 .media-player .grid-viewer .thumbnail-navigator .upper-control-bar > div.grid-instruction-text {
+  font-size: 15px !important;
+}
+
+/* Text for upper thumbnail labels - GRID */
+.zoom2 .media-player .grid-viewer .thumbnail-navigator .thumbnail-list .thumbnail .thumbnail-label {
+  font-size: 15px !important;
+}
+
+/* adjust contrast/brightness text position adjust */
+.zoom2 .media-player .grid-viewer .image-view-component .upper-control-bar .control-group .invert-brightness-button .text-element {
+  position: relative;
+  top: -2px;
+}
+
+/* Text for upper control bar (image and video component) - GRID */
+.zoom2 .media-player .grid-viewer .image-view-component .upper-control-bar > div > div, .grid-viewer .video-view-component .upper-control-bar > div > div {
+  font-size: 12px !important;
+}
+
+/* Text for upper control bar (image and video component) - GRID */
+.zoom2 .media-player .grid-viewer .image-view-component .image-container .invert-brightness-instructions, .grid-viewer .image-view-component .video-container .invert-brightness-instructions, .grid-viewer .video-view-component .image-container .invert-brightness-instructions, .grid-viewer .video-view-component .video-container .invert-brightness-instructions {
+  font-size: 15px !important;
+}
+
+/* Text for upper control bar (Fit Width & Fit Page) - GRID */
+.zoom2 .media-player .grid-viewer .image-view-component .upper-control-bar > div .fit-width-button .text-element, .grid-viewer .video-view-component .upper-control-bar > div .fit-width-button .text-element {
+  font-size: 12px !important;
+}
+
+/* div for upper control bar (grid navigation) - GRID */
+.zoom2 .media-player .grid-viewer .image-view-component .upper-control-bar > div.gridNavigator, .zoom2 .media-player .grid-viewer .video-view-component .upper-control-bar > div.gridNavigator {
+  zoom: 0.9;
+  top: 0.3em !important;
+}
+
+/* Height for view component layout - GRID */
+/* Text for video view component speed ctrls - GRID */
+.zoom2 .media-player .grid-viewer .image-view-component .lower-control-bar > div .decrease-speed-button .text-element, .zoom2 .media-player .grid-viewer .video-view-component .lower-control-bar > div .decrease-speed-button .text-element, .zoom2 .media-player .grid-viewer .image-view-component .lower-control-bar > div .reset-speed-button .text-element, .zoom2 .media-player .grid-viewer .video-view-component .lower-control-bar > div .reset-speed-button .text-element, .zoom2 .media-player .grid-viewer .image-view-component .lower-control-bar > div .increase-speed-button .text-element, .zoom2 .media-player .grid-viewer .video-view-component .lower-control-bar > div .increase-speed-button .text-element {
+  font-size: 10px !important;
+}
+
+/* Text for video view component speed time - GRID */
+.zoom2 .media-player .media-player .grid-viewer .image-view-component .lower-control-bar > div.time .control-group-content-container .text-element, .grid-viewer .video-view-component .lower-control-bar > div.time .control-group-content-container .text-element {
+  font-size: 12px !important;
+}
+
+/* div for video view component lower ctrl bar - GRID */
+.zoom2 .media-player .media-player .grid-viewer .video-view-component .lower-control-bar {
+  zoom: 0.8;
+}
+
+/* adjust padding for video contrast buttons GRID */
+.zoom2 .media-player .grid-viewer .video-view-component .upper-control-bar > div .reset-invert-brightness-button, .zoom2 .grid-viewer .video-view-component .upper-control-bar > div .exit-invert-brightness-button, .zoom2 .video-view-component .upper-control-bar > div .invert-brightness-button {
+  padding-top: 5px !important;
+}
+
+/* media player lower control bar tooltiptext GRID */
+.zoom2 .media-player .grid-viewer .image-view-component .lower-control-bar > div > div .tooltiptext, .zoom2 .media-player .grid-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  top: calc(100% - 7em) !important;
+  font-size: 0.55em;
+}
+
+/* media player lower control bar audio level zoom GRID */
+.zoom2 .media-player .grid-viewer .image-view-component .lower-control-bar > div > .audio-level-button .tooltiptext, .zoom2 .media-player .grid-viewer .video-view-component .lower-control-bar > div > .audio-level-button .tooltiptext {
+  top: calc(100% - 8.5em) !important;
+}
+
+/* media player lower control bar tooltiptext font size GRID */
+.zoom2 .media-player .grid-viewer .image-view-component .hoverPreviousNavigator .hover-previous-media-button, .zoom2 .grid-viewer .video-view-component .hoverPreviousNavigator .hover-previous-media-button, .zoom2 .grid-viewer .image-view-component .hoverPreviousNavigator .hover-previous-media-button, .zoom2 .grid-viewer .video-view-component .hoverPreviousNavigator .hover-previous-media-button, .zoom2 .grid-viewer .image-view-component .hoverPreviousNavigator .hover-previous-media-button, .zoom2 .grid-viewer .video-view-component .hoverPreviousNavigator .hover-previous-media-button, .zoom2 .grid-viewer .image-view-component .hoverNextNavigator .hover-next-media-button, .zoom2 .grid-viewer .video-view-component .hoverNextNavigator .hover-next-media-button {
+  font-size: 0.65em;
+}
+
+/* zoom2 audio level slider  */
+.zoom2 .media-player .grid-viewer .image-view-component .lower-control-bar > div.sound .audio-level-slider, .zoom2 .media-player .grid-viewer .video-view-component .lower-control-bar > div.sound .audio-level-slider {
+  zoom: 90%;
+}
+
+/* zoom2 grid video sound sound label  */
+.zoom2 .media-player .grid-viewer .image-view-component .lower-control-bar > div.no-sound-container > div, .zoom2 .media-player .grid-viewer .video-view-component .lower-control-bar > div.no-sound-container > div {
+  font-size: 0.5em;
+  zoom: 0.8;
+}
+
+/*zoom2 adjust view component label size GRID */
+.zoom2 .media-player .grid-viewer .view-label-container {
+  zoom: 0.75;
+}
+
+/* Text for upper control bar - GRID */
+.zoom3 .media-player .grid-viewer .thumbnail-navigator .upper-control-bar > div > div {
+  font-size: 12px !important;
+}
+
+/* Text for grid instructions - GRID */
+.zoom3 .media-player .grid-viewer .thumbnail-navigator .upper-control-bar > div.grid-instruction-text {
+  font-size: 15px !important;
+}
+
+/* Text for upper thumbnail labels - GRID */
+.zoom3 .media-player .grid-viewer .thumbnail-navigator .thumbnail-list .thumbnail .thumbnail-label {
+  font-size: 15px !important;
+}
+
+/* Text for upper control bar (image and video component) - GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .upper-control-bar > div > div, .grid-viewer .video-view-component .upper-control-bar > div > div {
+  font-size: 12px !important;
+}
+
+/* Text for upper control bar (image and video component) - GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .image-container .invert-brightness-instructions, .grid-viewer .image-view-component .video-container .invert-brightness-instructions, .grid-viewer .video-view-component .image-container .invert-brightness-instructions, .grid-viewer .video-view-component .video-container .invert-brightness-instructions {
+  font-size: 15px !important;
+}
+
+/* Text for upper control bar (Fit Width & Fit Page) - GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .upper-control-bar > div .fit-width-button .text-element, .grid-viewer .video-view-component .upper-control-bar > div .fit-width-button .text-element {
+  font-size: 12px !important;
+}
+
+/* div for upper control bar (grid navigation) - GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .upper-control-bar > div.gridNavigator, .zoom3 .media-player .grid-viewer .video-view-component .upper-control-bar > div.gridNavigator {
+  zoom: 0.9;
+  top: 0.25em !important;
+}
+
+/* Height for view component layout - GRID */
+/* Text for video view component speed ctrls - GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .lower-control-bar > div .decrease-speed-button .text-element, .zoom3 .media-player .grid-viewer .video-view-component .lower-control-bar > div .decrease-speed-button .text-element, .zoom3 .media-player .grid-viewer .image-view-component .lower-control-bar > div .reset-speed-button .text-element, .zoom3 .media-player .grid-viewer .video-view-component .lower-control-bar > div .reset-speed-button .text-element, .zoom3 .media-player .grid-viewer .image-view-component .lower-control-bar > div .increase-speed-button .text-element, .zoom3 .media-player .grid-viewer .video-view-component .lower-control-bar > div .increase-speed-button .text-element {
+  font-size: 10px !important;
+}
+
+/*Text for video faster button*/
+.zoom3 .media-player .grid-viewer .video-view-component .lower-control-bar > div .increase-speed-button .text-element {
+  font-size: 12px !important;
+}
+
+/* Text for video view component speed time - GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .lower-control-bar > div.time .control-group-content-container .text-element, .grid-viewer .video-view-component .lower-control-bar > div.time .control-group-content-container .text-element {
+  font-size: 12px !important;
+}
+
+/* div for video view component lower ctrl bar - GRID */
+.zoom3 .media-player .grid-viewer .video-view-component .lower-control-bar {
+  zoom: 0.8;
+}
+
+/* video progress bar slider input GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .lower-control-bar > div.progressBar .video-progress-slider, .grid-viewer .video-view-component .lower-control-bar > div.progressBar .video-progress-slider {
+  max-width: 100%;
+  zoom: 135%;
+}
+
+/* video volume bar slide input GRID */
+.zoom3 .media-player .grid-viewer .video-view-component .lower-control-bar > div.sound .audio-level-slider {
+  max-width: 100%;
+  zoom: 105%;
+}
+
+/*video volume text sound text GRID*/
+.zoom3 .media-player .grid-viewer .video-view-component .lower-control-bar > div.sound .text-element {
+  font-size: 25px !important;
+}
+
+/* adjust padding for video contrast buttons GRID */
+.zoom3 .media-player .grid-viewer .video-view-component .upper-control-bar > div .reset-invert-brightness-button, .zoom3 .grid-viewer .video-view-component .upper-control-bar > div .exit-invert-brightness-button, .zoom3 .video-view-component .upper-control-bar > div .invert-brightness-button {
+  padding-top: 5px !important;
+}
+
+/* adjust padding for image contrast buttons GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .upper-control-bar > div .reset-invert-brightness-button, .zoom3 .grid-viewer .image-view-component .upper-control-bar > div .exit-invert-brightness-button, .zoom3 .image-view-component .upper-control-bar > div .invert-brightness-button {
+  padding-top: 5px !important;
+}
+
+/* adjust previous btn tooltip size GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .hoverPreviousNavigator .hover-previous-media-button .tooltiptext, .zoom3 .grid-viewer .video-view-component .hoverPreviousNavigator .hover-previous-media-button .tooltiptext {
+  margin-top: -6em !important;
+  font-size: 0.5em !important;
+}
+
+/* adjust next btn tooltip size GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .hoverNextNavigator .hover-next-media-button .tooltiptext, .zoom3 .grid-viewer .video-view-component .hoverNextNavigator .hover-next-media-button .tooltiptext {
+  margin-top: -6em !important;
+  font-size: 0.5em !important;
+}
+
+/* adjust next button tooltip text placement GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .hoverNextNavigator > div .tooltiptext, .zoom3 .grid-viewer .video-view-component .hoverNextNavigator > div .tooltiptext {
+  left: calc(100% - 9em);
+}
+
+/* adjust view component label size GRID */
+.zoom3 .media-player .grid-viewer .view-label-container {
+  zoom: 0.55;
+}
+
+/* zoom3 grid video sound sound label  GRID*/
+.zoom3 .media-player .grid-viewer .image-view-component .lower-control-bar > div.no-sound-container > div, .zoom3 .media-player .grid-viewer .video-view-component .lower-control-bar > div.no-sound-container > div {
+  font-size: 0.5em;
+  zoom: 0.7;
+}
+
+/* zoom3 video btn tooltip adjust GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .lower-control-bar > div > div .tooltiptext, .zoom3 .media-player .grid-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  top: calc(100% - 5em) !important;
+  font-size: 0.55em;
+}
+
+/* zoom 3 level audio level tooltip adjustment GRID */
+.zoom3 .media-player .grid-viewer .image-view-component .lower-control-bar > div > .audio-level-button .tooltiptext, .zoom3 .media-player .grid-viewer .video-view-component .lower-control-bar > div > .audio-level-button .tooltiptext {
+  top: calc(100% - 7.2em) !important;
+  font-size: 0.45em;
+}
+
+.zoom3 .media-player .grid-viewer .view-component .upper-control-bar .control-group .zoom-in-button .tooltiptext {
+  left: calc(100% - 10em);
+}
+
+/* zoom3 grid-view video container height calc adjust */
+.zoom3 .media-player .grid-viewer .view-component .video-container {
+  height: calc(100% - 96px) !important;
+}
+
+/*------------------------------------------*/
+/** HEART SOUND MEDIA PLAYER ZOOM **/
+/* Overall media player zoom level HEARTSOUND */
+.zoom2 .media-player .heartsound-viewer .image-view-component .lower-control-bar, .zoom2 .media-player .heartsound-viewer .video-view-component .lower-control-bar {
+  zoom: 0.8;
+}
+
+/* zoom 2 level tooltip adjustment  HEARTSOUND */
+.zoom2 .media-player .heartsound-viewer .image-view-component .lower-control-bar > div > div .tooltiptext, .zoom2 .media-player .heartsound-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  top: calc(100% - 7em);
+  font-size: 0.5em !important;
+}
+
+/* zoom 2 level audio level tooltip adjustment HEARTSOUND */
+.zoom2 .media-player .heartsound-viewer .image-view-component .lower-control-bar > div > .audio-level-button .tooltiptext, .zoom2 .media-player .heartsound-viewer .video-view-component .lower-control-bar > div > .audio-level-button .tooltiptext {
+  top: calc(100% - 8.8em);
+  font-size: 0.5em;
+}
+
+/* zoom 2 time padding adjust */
+.zoom2 .media-player .heartsound-viewer .display .view-component .lower-control-bar .control-group .control-group-content-container {
+  padding: 5px 5px !important;
+}
+
+/** zoom level 3 media player HEARTSOUND **/
+/* zoom3 lower control bar HEARTSOUND  */
+.zoom3 .media-player .heartsound-viewer .image-view-component .lower-control-bar, .heartsound-viewer .video-view-component .lower-control-bar {
+  zoom: 0.8;
+}
+
+/* zoom3 video progress bar input HEARTSOUND  */
+.zoom3 .media-player .heartsound-viewer .image-view-component .lower-control-bar > div.progressBar .video-progress-slider, .zoom3 .media-player .heartsound-viewer .video-view-component .lower-control-bar > div.progressBar .video-progress-slider {
+  zoom: 135%;
+  max-width: 100%;
+}
+
+/* Zoom3 video container height adjust HEARTSOUND */
+.zoom3 .media-player .heartsound-viewer .image-view-component .image-container, .zoom3 .media-player .heartsound-viewer .image-view-component .video-container, .zoom3 .media-player .heartsound-viewer .video-view-component .image-container, .zoom3 .media-player .heartsound-viewer .video-view-component .video-container {
+  height: calc(140% - 0em) !important;
+}
+
+/* zoom3 level audio slider zoom adjust HEARTSOUND*/
+.zoom3 .media-player .heartsound-viewer .image-view-component .lower-control-bar > div.sound .audio-level-slider, .zoom3 .media-player .heartsound-viewer .video-view-component .lower-control-bar > div.sound .audio-level-slider {
+  zoom: 105%;
+  max-width: 100%;
+}
+
+/* zoom3 sound text element HEARTSOUND*/
+.zoom3 .media-player .heartsound-viewer .image-view-component .lower-control-bar > div.sound .text-element, .zoom3 .media-player .heartsound-viewer .video-view-component .lower-control-bar > div.sound .text-element {
+  font-size: 0.75em;
+}
+
+/*zoom3 time container text element HEARTSOUND*/
+.zoom3 .media-player .heartsound-viewer .image-view-component .lower-control-bar > div.time .control-group-content-container .text-element, .zoom3 .media-player .heartsound-viewer .video-view-component .lower-control-bar > div.time .control-group-content-container .text-element {
+  font-size: 0.5em;
+}
+
+/*zoom3 tooltiptext size adjust HEARTSOUND*/
+.zoom3 .media-player .heartsound-viewer .image-view-component .lower-control-bar > div > div .tooltiptext, .zoom3 .media-player .heartsound-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  font-size: 0.5em !important;
+  top: calc(100% - 6em);
+}
+
+/* zoom3 tooltip text audio level */
+.zoom3 .media-player .heartsound-viewer .image-view-component .lower-control-bar > div > div.audio-level-button .tooltiptext, .zoom3 .media-player .heartsound-viewer .video-view-component .lower-control-bar > div > div.audio-level-button .tooltiptext {
+  top: calc(100% - 7.5em);
+}
+
+/* zoom 3 time padding adjust */
+.zoom2 .media-player .heartsound-viewer .display .view-component .lower-control-bar .control-group .control-group-content-container {
+  padding: 5px 5px !important;
+}
+
+/*------------------------------------------*/
+/** Gallery MEDIA PLAYER ZOOM **/
+/* zoom2 upper legend GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .upper-legend {
+  min-height: 2em;
+}
+
+/* zoom2 legend font GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .upper-legend > div:first-child .text-element {
+  font-size: 0.75em;
+}
+
+/* zoom2 legend font GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .upper-legend > div:last-child .text-element {
+  font-size: 0.75em;
+}
+
+/* zoom2 thumb navigator height adjust GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator > div[class*=thumb-col-] {
+  height: calc(100% - 100px);
+}
+
+/* zoom2 lower control bar height adjust */
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar {
+  height: 49px;
+}
+
+/* zoom2 zoom level buttons GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div.zoom {
+  max-width: 62px;
+}
+
+/* zoom2 adjust contrast button GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .invert-brightness-button .text-element {
+  font-size: 0.5em;
+}
+
+/* zoom2 contrast tooltip GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .invert-brightness-button .tooltiptext {
+  font-size: 0.5em;
+  top: calc(100% - 8.4em);
+  left: 0;
+}
+
+/* zoom2 adjust contrast exit button GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .exit-invert-brightness-button .text-element {
+  font-size: 0.5em;
+}
+
+/* zoom2 contrast exit tooltip adjust GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .exit-invert-brightness-button .tooltiptext {
+  font-size: 0.5em;
+  left: 0;
+  top: calc(100% - 9.2em);
+}
+
+/* zoom2 adjust contrast reset button GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .reset-invert-brightness-button .text-element {
+  font-size: 0.5em;
+}
+
+/* zoom2 contrast reset tooltip adjust GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .reset-invert-brightness-button .tooltiptext {
+  zoom: 0.9;
+  font-size: 0.6em;
+  left: 1px;
+  top: calc(100% - 9.2em);
+}
+
+/* zoom2 lower control bar on video or image container GALLERY*/
+.zoom2 .media-player .gallery-viewer .image-view-component .lower-control-bar, .zoom2 .media-player .gallery-viewer .video-view-component .lower-control-bar {
+  zoom: 0.78;
+}
+
+/* zoom2 time container text GALLERY*/
+.zoom2 .media-player .gallery-viewer .image-view-component .lower-control-bar > div.time .control-group-content-container, .zoom2 .media-player .gallery-viewer .video-view-component .lower-control-bar > div.time .control-group-content-container {
+  zoom: 0.9;
+}
+
+/* zoom2 not sound text font GALLERY*/
+.zoom2 .media-player .gallery-viewer .image-view-component .lower-control-bar > div.no-sound-container > div, .zoom2 .media-player .gallery-viewer .video-view-component .lower-control-bar > div.no-sound-container > div {
+  font-size: 0.5em;
+}
+
+/* zoom2 label container for images and videos GALLERY*/
+.zoom2 .media-player .gallery-viewer .view-label-container {
+  zoom: 0.55;
+}
+
+/* zoom2 contrast/brightness instructions label GALLERY*/
+.zoom2 .media-player .gallery-viewer .image-view-component .image-container .invert-brightness-instructions, .zoom2 .media-player .gallery-viewer .image-view-component .video-container .invert-brightness-instructions, .zoom2 .media-player .gallery-viewer .video-view-component .image-container .invert-brightness-instructions, .zoom2 .media-player .gallery-viewer .video-view-component .video-container .invert-brightness-instructions {
+  font-size: 0.65em;
+}
+
+/* zoom2 video btns tooltip adjust GALLERY*/
+.zoom2 .media-player .gallery-viewer .image-view-component .lower-control-bar > div > div .tooltiptext, .zoom2 .media-player .gallery-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  top: calc(100% - 6.3em);
+  font-size: 0.65em;
+}
+
+/* zoom2 sound level btn tooltip GALLERY*/
+.zoom2 .media-player .gallery-viewer .image-view-component .lower-control-bar > div > .audio-level-button .tooltiptext, .zoom2 .media-player .gallery-viewer .video-view-component .lower-control-bar > div > .audio-level-button .tooltiptext {
+  top: calc(100% - 8em);
+}
+
+/* zoom2 zoom out tooltip GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .zoom-out-button .tooltiptext {
+  left: calc(100% - 11em);
+  top: calc(100% - 6.8em);
+  font-size: 0.5em;
+  width: 120px;
+}
+
+/* zoom2 zoom in tooltip GALLERY*/
+.zoom2 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .zoom-in-button .tooltiptext {
+  left: calc(100% - 11em);
+  top: calc(100% - 6.8em);
+  font-size: 0.5em;
+  width: 120px;
+}
+
+/* zoom3 gallery */
+/*zoom3 upper legend */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .upper-legend {
+  min-height: 1.5em;
+}
+
+/* zoom3 video legend */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .upper-legend > div:last-child {
+  zoom: 0.75;
+}
+
+/* zoom3 video legend text */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .upper-legend > div:last-child {
+  font-size: 0.65em;
+  margin-left: 0em;
+}
+
+/* zoom3 image legend */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .upper-legend > div:first-child {
+  zoom: 0.75;
+}
+
+/* zoom3 image legend text */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .upper-legend > div:first-child .text-element {
+  font-size: 0.65em;
+  margin-left: 2.5em;
+}
+
+/* zoom3 lower control bar height adjust */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar {
+  height: 54px;
+}
+
+/* zoom3 adjust contrast text*/
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .invert-brightness-button .text-element {
+  font-size: 0.35em;
+}
+
+/* zoom3 adjust exit btn text */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .exit-invert-brightness-button .text-element {
+  font-size: 0.35em;
+}
+
+/* zoom3 adjust reset btn next */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .reset-invert-brightness-button .text-element {
+  font-size: 0.35em;
+}
+
+/* zoom3 adjust zoom btns size */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div.zoom {
+  max-width: 60px;
+}
+
+/* zoom3 adjust thumbnail list container height */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator > div[class*=thumb-col-] {
+  height: calc(100% - 105px);
+}
+
+/* zoom3 video component lower control bar */
+.zoom3 .media-player .gallery-viewer .image-view-component .lower-control-bar, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar {
+  zoom: 0.69;
+}
+
+/* zoom3 video scrub bar */
+.zoom3 .media-player .gallery-viewer .image-view-component .lower-control-bar > div.progressBar .video-progress-slider, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar > div.progressBar .video-progress-slider {
+  max-width: 100%;
+  zoom: 145%;
+}
+
+.zoom3 .media-player .gallery-viewer .image-view-component .lower-control-bar > div.time .control-group-content-container, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar > div.time .control-group-content-container {
+  zoom: 0.8;
+}
+
+/* zoom3 video time font adjust */
+.zoom3 .media-player .gallery-viewer .image-view-component .lower-control-bar > div.time .control-group-content-container .text-element, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar > div.time .control-group-content-container .text-element {
+  font-size: 0.65em;
+}
+
+/* zoom3 sound level text */
+.zoom3 .media-player .gallery-viewer .image-view-component .lower-control-bar > div.sound .text-element, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar > div.sound .text-element {
+  font-size: 0.75em;
+}
+
+/* zoom3 no sound text */
+.zoom3 .media-player .gallery-viewer .image-view-component .lower-control-bar > div.no-sound-container > div, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar > div.no-sound-container > div {
+  font-size: 0.4em;
+}
+
+/* zoom3 audio level slider adjust */
+.zoom3 .media-player .gallery-viewer .image-view-component .lower-control-bar > div.sound .audio-level-slider, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar > div.sound .audio-level-slider {
+  zoom: 135%;
+}
+
+/* zoom3 contrast brightness instructions label */
+.zoom3 .media-player .gallery-viewer .image-view-component .image-container .invert-brightness-instructions, .zoom3 .media-player .gallery-viewer .image-view-component .video-container .invert-brightness-instructions, .zoom3 .media-player .gallery-viewer .video-view-component .image-container .invert-brightness-instructions, .zoom3 .media-player .gallery-viewer .video-view-component .video-container .invert-brightness-instructions {
+  font-size: 0.35em;
+}
+
+/* zoom3 contrast adjust btn tooltip */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .invert-brightness-button .tooltiptext {
+  font-size: 0.4em;
+  top: calc(100% - 8em);
+  left: 0;
+}
+
+/* zoom3 contrast exit tooltip */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .exit-invert-brightness-button .tooltiptext {
+  font-size: 0.4em;
+  left: 0;
+  top: calc(100% - 9em);
+}
+
+/* zoom3 contrast reset tooltip */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .reset-invert-brightness-button .tooltiptext {
+  font-size: 0.4em;
+  top: calc(100% - 9.2em);
+  left: -2em;
+}
+
+/* zoom3 zoom out tooltip */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .zoom-out-button .tooltiptext {
+  left: calc(100% - 10em);
+  top: calc(100% - 6.8em);
+  font-size: 0.35em;
+  width: 120px;
+}
+
+/* zoom3 zoom in tooltip */
+.zoom3 .media-player .gallery-viewer .thumbnail-navigator .lower-control-bar > div .zoom-in-button .tooltiptext {
+  left: calc(100% - 10em);
+  top: calc(100% - 6.8em);
+  font-size: 0.35em;
+  width: 120px;
+}
+
+/* zoom3 view label for image and video */
+.zoom3 .media-player .gallery-viewer .view-label-container {
+  zoom: 0.45;
+}
+
+/* zoom3 video control btns tooltip adjust */
+.zoom3 .media-player .gallery-viewer .image-view-component .lower-control-bar > div > div .tooltiptext, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  top: calc(100% - 5.9em);
+  font-size: 0.65em;
+}
+
+/* zoom3 volume button tooltip adjust */
+.zoom3 .media-player .gallery-viewer .image-view-component .lower-control-bar > div > .audio-level-button .tooltiptext, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar > div > .audio-level-button .tooltiptext {
+  top: calc(100% - 8.5em);
+  font-size: 0.5em;
+}
+
+/*------------------------*/
+/* Single Media Player View */
+/* adjust contrast/brightness text position adjust */
+.zoom2 .media-player .single-viewer .image-view-component .upper-control-bar .control-group .invert-brightness-button .text-element {
+  position: relative;
+  top: -2px;
+}
+
+/* Text for upper control bar (image and video component) - SINGLE */
+.zoom2 .media-player .single-viewer .image-view-component .upper-control-bar > div > div, .single-viewer .video-view-component .upper-control-bar > div > div {
+  font-size: 12px !important;
+}
+
+/* Text for upper control bar (image and video component) - SINGLE */
+.zoom2 .media-player .single-viewer .image-view-component .image-container .invert-brightness-instructions, .single-viewer .image-view-component .video-container .invert-brightness-instructions, .single-viewer .video-view-component .image-container .invert-brightness-instructions, .single-viewer .video-view-component .video-container .invert-brightness-instructions {
+  font-size: 15px !important;
+}
+
+/* Text for upper control bar (Fit Width & Fit Page) - SINGLE */
+.zoom2 .media-player .single-viewer .image-view-component .upper-control-bar > div .fit-width-button .text-element, .single-viewer .video-view-component .upper-control-bar > div .fit-width-button .text-element {
+  font-size: 12px !important;
+}
+
+/* Height for view component layout - SINGLE */
+/* Text for video view component speed ctrls - SINGLE */
+.zoom2 .media-player .single-viewer .image-view-component .lower-control-bar > div .decrease-speed-button .text-element, .zoom2 .media-player .single-viewer .video-view-component .lower-control-bar > div .decrease-speed-button .text-element, .zoom2 .media-player .single-viewer .image-view-component .lower-control-bar > div .reset-speed-button .text-element, .zoom2 .media-player .single-viewer .video-view-component .lower-control-bar > div .reset-speed-button .text-element, .zoom2 .media-player .single-viewer .image-view-component .lower-control-bar > div .increase-speed-button .text-element, .zoom2 .media-player .single-viewer .video-view-component .lower-control-bar > div .increase-speed-button .text-element {
+  font-size: 10px !important;
+}
+
+/* Text for video view component speed time - SINGLE */
+.zoom2 .media-player .media-player .single-viewer .image-view-component .lower-control-bar > div.time .control-group-content-container .text-element, .single-viewer .video-view-component .lower-control-bar > div.time .control-group-content-container .text-element {
+  font-size: 12px !important;
+}
+
+/* div for video view component lower ctrl bar - SINGLE */
+.zoom2 .media-player .media-player .single-viewer .video-view-component .lower-control-bar {
+  zoom: 0.8;
+}
+
+/* adjust padding for video contrast buttons SINGLE */
+.zoom2 .media-player .single-viewer .video-view-component .upper-control-bar > div .reset-invert-brightness-button, .zoom2 .single-viewer .video-view-component .upper-control-bar > div .exit-invert-brightness-button, .zoom2 .video-view-component .upper-control-bar > div .invert-brightness-button {
+  padding-top: 5px !important;
+}
+
+/* media player lower control bar tooltiptext SINGLE */
+.zoom2 .media-player .single-viewer .image-view-component .lower-control-bar > div > div .tooltiptext, .zoom2 .media-player .single-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  top: calc(100% - 7em) !important;
+  font-size: 0.55em;
+}
+
+/* media player lower control bar audio level zoom SINGLE */
+.zoom2 .media-player .single-viewer .image-view-component .lower-control-bar > div > .audio-level-button .tooltiptext, .zoom2 .media-player .single-viewer .video-view-component .lower-control-bar > div > .audio-level-button .tooltiptext {
+  top: calc(100% - 8.5em) !important;
+}
+
+/* zoom2 audio level slider  */
+.zoom2 .media-player .single-viewer .image-view-component .lower-control-bar > div.sound .audio-level-slider, .zoom2 .media-player .single-viewer .video-view-component .lower-control-bar > div.sound .audio-level-slider {
+  zoom: 90%;
+}
+
+/* zoom2 single video sound sound label  */
+.zoom2 .media-player .single-viewer .image-view-component .lower-control-bar > div.no-sound-container > div, .zoom2 .media-player .single-viewer .video-view-component .lower-control-bar > div.no-sound-container > div {
+  font-size: 0.5em;
+  zoom: 0.8;
+}
+
+/*zoom2 adjust view component label size SINGLE */
+.zoom2 .media-player .single-viewer .view-label-container {
+  zoom: 0.75;
+}
+
+/* Single View zoom 3 */
+/* Text for upper control bar - SINGLE */
+.zoom3 .media-player .single-viewer .thumbnail-navigator .upper-control-bar > div > div {
+  font-size: 12px !important;
+}
+
+/* Text for single instructions - SINGLE */
+.zoom3 .media-player .single-viewer .thumbnail-navigator .upper-control-bar > div.single-instruction-text {
+  font-size: 15px !important;
+}
+
+/* Text for upper thumbnail labels - SINGLE */
+.zoom3 .media-player .single-viewer .thumbnail-navigator .thumbnail-list .thumbnail .thumbnail-label {
+  font-size: 15px !important;
+}
+
+/* Text for upper control bar (image and video component) - SINGLE */
+.zoom3 .media-player .single-viewer .image-view-component .upper-control-bar > div > div, .single-viewer .video-view-component .upper-control-bar > div > div {
+  font-size: 12px !important;
+}
+
+/* Text for upper control bar (image and video component) - SINGLE */
+.zoom3 .media-player .single-viewer .image-view-component .image-container .invert-brightness-instructions, .single-viewer .image-view-component .video-container .invert-brightness-instructions, .single-viewer .video-view-component .image-container .invert-brightness-instructions, .single-viewer .video-view-component .video-container .invert-brightness-instructions {
+  font-size: 15px !important;
+}
+
+/* Text for upper control bar (Fit Width & Fit Page) - SINGLE */
+.zoom3 .media-player .single-viewer .image-view-component .upper-control-bar > div .fit-width-button .text-element, .single-viewer .video-view-component .upper-control-bar > div .fit-width-button .text-element {
+  font-size: 12px !important;
+}
+
+/* Height for view component layout - SINGLE */
+/* Text for video view component speed ctrls - SINGLE */
+.zoom3 .media-player .single-viewer .image-view-component .lower-control-bar > div .decrease-speed-button .text-element, .zoom3 .media-player .single-viewer .video-view-component .lower-control-bar > div .decrease-speed-button .text-element, .zoom3 .media-player .single-viewer .image-view-component .lower-control-bar > div .reset-speed-button .text-element, .zoom3 .media-player .single-viewer .video-view-component .lower-control-bar > div .reset-speed-button .text-element, .zoom3 .media-player .single-viewer .image-view-component .lower-control-bar > div .increase-speed-button .text-element, .zoom3 .media-player .single-viewer .video-view-component .lower-control-bar > div .increase-speed-button .text-element {
+  font-size: 10px !important;
+}
+
+/*Text for video faster button*/
+.zoom3 .media-player .single-viewer .video-view-component .lower-control-bar > div .increase-speed-button .text-element {
+  font-size: 12px !important;
+}
+
+/* Text for video view component speed time - SINGLE */
+.zoom3 .media-player .single-viewer .image-view-component .lower-control-bar > div.time .control-group-content-container .text-element, .single-viewer .video-view-component .lower-control-bar > div.time .control-group-content-container .text-element {
+  font-size: 12px !important;
+}
+
+/* div for video view component lower ctrl bar - SINGLE */
+.zoom3 .media-player .single-viewer .video-view-component .lower-control-bar {
+  zoom: 0.8;
+}
+
+/* video progress bar slider input SINGLE */
+.zoom3 .media-player .single-viewer .image-view-component .lower-control-bar > div.progressBar .video-progress-slider, .single-viewer .video-view-component .lower-control-bar > div.progressBar .video-progress-slider {
+  max-width: 100%;
+  zoom: 135%;
+}
+
+/* video volume bar slide input SINGLE */
+.zoom3 .media-player .single-viewer .video-view-component .lower-control-bar > div.sound .audio-level-slider {
+  max-width: 100%;
+  zoom: 105%;
+}
+
+/*video volume text sound text SINGLE*/
+.zoom3 .media-player .single-viewer .video-view-component .lower-control-bar > div.sound .text-element {
+  font-size: 25px !important;
+}
+
+/* adjust padding for video contrast buttons SINGLE */
+.zoom3 .media-player .single-viewer .video-view-component .upper-control-bar > div .reset-invert-brightness-button, .zoom3 .single-viewer .video-view-component .upper-control-bar > div .exit-invert-brightness-button, .zoom3 .video-view-component .upper-control-bar > div .invert-brightness-button {
+  padding-top: 5px !important;
+}
+
+/* adjust padding for image contrast buttons SINGLE */
+.zoom3 .media-player .single-viewer .image-view-component .upper-control-bar > div .reset-invert-brightness-button, .zoom3 .single-viewer .image-view-component .upper-control-bar > div .exit-invert-brightness-button, .zoom3 .image-view-component .upper-control-bar > div .invert-brightness-button {
+  padding-top: 5px !important;
+}
+
+/* adjust view component label size SINGLE */
+.zoom3 .media-player .single-viewer .view-label-container {
+  zoom: 0.55;
+}
+
+/* zoom3 single video sound sound label  SINGLE*/
+.zoom3 .media-player .single-viewer .image-view-component .lower-control-bar > div.no-sound-container > div, .zoom3 .media-player .single-viewer .video-view-component .lower-control-bar > div.no-sound-container > div {
+  font-size: 0.5em;
+  zoom: 0.7;
+}
+
+/* zoom3 video btn tooltip adjust SINGLE */
+.zoom3 .media-player .single-viewer .image-view-component .lower-control-bar > div > div .tooltiptext, .zoom3 .media-player .single-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  top: calc(100% - 5.7em) !important;
+  font-size: 0.55em;
+}
+
+/* zoom 3 level audio level tooltip adjustment SINGLE */
+.zoom3 .media-player .single-viewer .image-view-component .lower-control-bar > div > .audio-level-button .tooltiptext, .zoom3 .media-player .single-viewer .video-view-component .lower-control-bar > div > .audio-level-button .tooltiptext {
+  top: calc(100% - 8em) !important;
+  font-size: 0.45em;
+}
+
+.zoom3 .media-player .single-viewer .view-component .upper-control-bar .control-group .zoom-in-button .tooltiptext {
+  left: calc(100% - 10em);
+}
+
+/* zoom3 grid-view video container height calc adjust */
+.zoom3 .media-player .single-viewer .view-component .video-container {
+  height: calc(100% - 96px) !important;
+}
+
+/**
+
+FRED FRENCH CSS ADJUSTMENT FOR MEDIA PLAYER
+
+**/
+/** GRID VIEW FRENCH **/
+.media-player-f .grid-viewer .image-view-component .upper-control-bar > div .fit-width-button .text-element, .media-player-f .grid-viewer .video-view-component .upper-control-bar > div .fit-width-button .text-element {
+  font-size: 11px !important;
+}
+
+.media-player-f .grid-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  top: calc(100% - 8em);
+  left: auto;
+}
+
+.media-player-f .grid-viewer .view-component .upper-control-bar .control-group .fit-width-button .text-element {
+  margin-top: 29px;
+}
+
+.media-player-f .grid-viewer .view-component .upper-control-bar .control-group .fit-page-button .text-element {
+  margin-top: 29px;
+}
+
+.zoom2 .media-player-f .grid-viewer .view-component .upper-control-bar .control-group .fit-width-button .text-element {
+  margin-top: 26px;
+}
+
+.zoom2 .media-player-f .grid-viewer .view-component .upper-control-bar .control-group .fit-page-button .text-element {
+  margin-top: 26px;
+}
+
+/* Text for upper control bar (Fit Width & Fit Page) - GRID */
+.zoom2 .media-player-f .grid-viewer .image-view-component .upper-control-bar > div .fit-width-button .text-element, .grid-viewer .video-view-component .upper-control-bar > div .fit-width-button .text-element {
+  font-size: 11px !important;
+}
+
+.zoom3 .media-player-f .grid-viewer .view-component .upper-control-bar .control-group .fit-width-button .text-element {
+  margin-top: 26px;
+}
+
+.zoom3 .media-player-f .grid-viewer .view-component .upper-control-bar .control-group .fit-page-button .text-element {
+  margin-top: 26px;
+}
+
+/* Text for upper control bar (Fit Width & Fit Page) - GRID */
+.zoom3 .media-player-f .grid-viewer .image-view-component .upper-control-bar > div .fit-width-button .text-element, .grid-viewer .video-view-component .upper-control-bar > div .fit-width-button .text-element {
+  font-size: 11px !important;
+}
+
+/** SINGLE VIEW FRENCH **/
+.media-player-f .single-viewer .image-view-component .upper-control-bar > div .fit-width-button .text-element, .media-player-f .single-viewer .video-view-component .upper-control-bar > div .fit-width-button .text-element {
+  font-size: 11px !important;
+}
+
+.media-player-f .single-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  top: calc(100% - 8em);
+  left: 0;
+}
+
+.media-player-f .single-viewer .view-component .upper-control-bar .control-group .fit-width-button .text-element {
+  margin-top: 29px;
+}
+
+.media-player-f .single-viewer .view-component .upper-control-bar .control-group .fit-page-button .text-element {
+  margin-top: 29px;
+}
+
+.zoom2 .media-player-f .single-viewer .view-component .upper-control-bar .control-group .fit-width-button .text-element {
+  margin-top: 26px;
+}
+
+.zoom2 .media-player-f .single-viewer .view-component .upper-control-bar .control-group .fit-page-button .text-element {
+  margin-top: 26px;
+}
+
+/* Text for upper control bar (Fit Width & Fit Page) - GRID */
+.zoom2 .media-player-f .single-viewer .image-view-component .upper-control-bar > div .fit-width-button .text-element, .single-viewer .video-view-component .upper-control-bar > div .fit-width-button .text-element {
+  font-size: 11px !important;
+}
+
+.zoom3 .media-player-f .single-viewer .view-component .upper-control-bar .control-group .fit-width-button .text-element {
+  margin-top: 26px;
+}
+
+.zoom3 .media-player-f .single-viewer .view-component .upper-control-bar .control-group .fit-page-button .text-element {
+  margin-top: 26px;
+}
+
+/* Text for upper control bar (Fit Width & Fit Page) - GRID */
+.zoom3 .media-player-f .single-viewer .image-view-component .upper-control-bar > div .fit-width-button .text-element, .single-viewer .video-view-component .upper-control-bar > div .fit-width-button .text-element {
+  font-size: 11px !important;
+}
+
+/** GALLERY VIEW FRENCH **/
+.media-player-f .gallery-viewer .thumbnail-navigator {
+  zoom: 0.95;
+}
+
+.media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar .control-group .reset-invert-brightness-button .text-element {
+  width: 107% !important;
+}
+
+.media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar .control-group .reset-invert-brightness-button {
+  left: -19% !important;
+  z-index: 10 !important;
+}
+
+.zoom2 .media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar > div .reset-invert-brightness-button .text-element {
+  width: 107% !important;
+}
+
+.zoom2 .media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar > div .exit-invert-brightness-button .tooltiptext {
+  top: calc(100% - 10em) !important;
+}
+
+.zoom2 .media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar > div .reset-invert-brightness-button .tooltiptext {
+  top: calc(100% - 10em) !important;
+}
+
+.zoom2 .media-player-f .gallery-viewer .image-view-component .lower-control-bar > div > div .tooltiptext, .zoom2 .media-player .gallery-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  font-size: 0.55em;
+}
+
+.zoom3 .media-player-f .gallery-viewer .image-view-component .lower-control-bar > div.time .control-group-content-container .text-element, .zoom3 .media-player-f .gallery-viewer .video-view-component .lower-control-bar > div.time .control-group-content-container .text-element {
+  font-size: 0.55em !important;
+}
+
+.zoom3 .media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar > div .reset-invert-brightness-button .text-element {
+  width: 107% !important;
+}
+
+.zoom3 .media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar > div .exit-invert-brightness-button .tooltiptext {
+  top: calc(100% - 9em) !important;
+}
+
+.zoom3 .media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar > div .reset-invert-brightness-button .tooltiptext {
+  top: calc(100% - 10em) !important;
+}
+
+.zoom3 .media-player-f .gallery-viewer .image-view-component .lower-control-bar > div > div .tooltiptext, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar > div > div .tooltiptext {
+  top: calc(100% - 5.2em) !important;
+  font-size: 0.55em !important;
+}
+
+.zoom3 .media-player-f .gallery-viewer .image-view-component .lower-control-bar > div > .audio-level-button .tooltiptext, .zoom3 .media-player .gallery-viewer .video-view-component .lower-control-bar > div > .audio-level-button .tooltiptext {
+  top: calc(100% - 8em) !important;
+  font-size: 0.5em !important;
+}
+
+/* FULLSCREEN GALLERY */
+/* zoom2 fullscreen adjust */
+.zoomedMediaPlayer.media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar .control-group .reset-invert-brightness-button {
+  left: -33% !important;
+  width: 43%;
+}
+
+.zoom2 .zoomedMediaPlayer.media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar .control-group .reset-invert-brightness-button {
+  left: -31% !important;
+  width: 43%;
+}
+
+.zoom3 .zoomedMediaPlayer.media-player-f .gallery-viewer .thumbnail-navigator .lower-control-bar .control-group .reset-invert-brightness-button {
+  left: -29% !important;
+  width: 43%;
+}
+
+.smallonly, .tinyonly, #block_select {
+  display: none;
+}
+
+@media only screen and (max-width: 1199px) {
+  #tools #zoom #zoom2 {
+    border-radius: 0 6px 6px 0;
+  }
+  #tools #zoom3 {
+    display: none;
+  }
+
+  .zoom3 {
+    font-size: 15px;
+  }
+  .zoom3 input {
+    zoom: 130%;
+  }
+  .zoom3 main {
+    /* temporary? why does this have padding*/
+  }
+  .zoom3 main > div {
+    width: calc(100% - 96px);
+  }
+  .zoom3 main > div article {
+    max-height: calc(100vh - 131px);
+  }
+  .zoom3 main > nav {
+    -ms-flex-basis: 96px;
+    -webkit-flex-basis: 96px;
+    flex-basis: 96px;
+    width: 96px;
+  }
+  .zoom3 header, .zoom3 footer {
+    font-size: 1.1rem;
+  }
+  .zoom3 header button svg, .zoom3 footer button svg {
+    width: 40px;
+    height: 40px;
+  }
+  .zoom3 #prev:before {
+    border-width: 12px 32px 12px 0;
+  }
+  .zoom3 #prev:after {
+    border-width: 9px 24px 9px 0;
+    top: 8px;
+    left: calc(50% - 6px);
+  }
+  .zoom3 #next:before {
+    border-width: 12px 0 12px 32px;
+  }
+  .zoom3 #next:after {
+    border-width: 9px 0 9px 24px;
+    top: 8px;
+  }
+  .zoom3 #tools > button {
+    font-size: 1.1rem;
+  }
+  .zoom3 #tools #zoom > div {
+    margin: 6px 0 4px;
+  }
+  .zoom3 #tools #zoom2 {
+    background-color: #D7DCED;
+    color: #000;
+  }
+  .zoom3 #examPanel {
+    width: 600px;
+  }
+  .zoom3 #timerPanel {
+    width: 530px;
+  }
+  .zoom3 #medley [id^=media] {
+    display: block;
+  }
+  .zoom3 #medley [id^=item] {
+    flex-basis: 50%;
+  }
+  .zoom3 #medley [id^=item] .media {
+    display: none;
+  }
+  .zoom3 #labs.open {
+    width: 33%;
+    font-size: 1rem;
+  }
+  .zoom3 .panel--left.open {
+    left: 96px;
+  }
+  .zoom3 .panel--top {
+    top: 66px;
+  }
+  .zoom3 .panel--bottom {
+    bottom: 66px;
+  }
+}
+@media only screen and (max-width: 1023px) {
+  .smallonly {
+    display: inline;
+  }
+
+  .toobig {
+    display: none;
+  }
+
+  article #labs.open {
+    width: 50%;
+  }
+
+  #medley [id^=item] {
+    flex-basis: 100%;
+  }
+  #medley [id^=item] .media {
+    display: inline-block;
+  }
+  #medley [id^=media] {
+    flex: 1 1 0%;
+  }
+  #medley [id^=media] > .media {
+    display: none;
+  }
+  #medley [id^=media] > .NBMediaPlayer {
+    display: block !important;
+  }
+
+  #labs #tabs {
+    padding-right: 0;
+  }
+  #labs #tabs li {
+    margin-left: 0;
+  }
+  #labs .showSI .refRange {
+    display: none;
+  }
+
+  #markform {
+    margin-left: 0;
+  }
+
+  main > header button, main > footer button {
+    margin: 0 0.2em;
+  }
+
+  #break table {
+    width: 75%;
+  }
+
+  .zoom3 main > div article {
+    max-height: calc(100vh - 131px);
+  }
+
+  .zoom2 #labs #labBody table, .zoom2 #labs #labBody thead, .zoom2 #labs #labBody tbody, .zoom2 #labs #labBody tr, .zoom2 #labs #labBody th, .zoom2 #labs #labBody thead th.labName, .zoom2 #labs #labBody td, .zoom2 #labs #labBody.showSI td.SI, .zoom3 #labs #labBody table, .zoom3 #labs #labBody thead, .zoom3 #labs #labBody tbody, .zoom3 #labs #labBody tr, .zoom3 #labs #labBody th, .zoom3 #labs #labBody thead th.labName, .zoom3 #labs #labBody td, .zoom3 #labs #labBody.showSI td.SI {
+    display: block;
+    width: 100%;
+    border-top: none;
+  }
+  .zoom2 #labs #labBody tr, .zoom3 #labs #labBody tr {
+    border-top: 1px solid silver;
+  }
+  .zoom2 #labs #labBody tr.group, .zoom3 #labs #labBody tr.group {
+    border-top: none;
+  }
+  .zoom2 #labs #labBody thead th, .zoom2 #labs #labBody tbody .SI, .zoom2 #labs #labBody.showSI td.refRange, .zoom3 #labs #labBody thead th, .zoom3 #labs #labBody tbody .SI, .zoom3 #labs #labBody.showSI td.refRange {
+    display: none;
+  }
+  .zoom2 #labs #labBody tbody td.profile, .zoom3 #labs #labBody tbody td.profile {
+    float: left;
+    width: 21px;
+    padding-left: 0.3rem;
+  }
+  .zoom2 #labs #labBody td.refRange, .zoom2 #labs #labBody td.SI, .zoom3 #labs #labBody td.refRange, .zoom3 #labs #labBody td.SI {
+    padding-left: 3em;
+  }
+  .zoom2 #break table, .zoom3 #break table {
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 859px) {
+  main > nav, #status, #tools, #examPanel, #timerPanel, #calculator, #labs, #annotation, #lock, .toobig, #block_button[data-title]:hover:after, #timer_button[data-title]:hover:after, .proceedContainer, #break header {
+    display: none !important;
+  }
+
+  #block_select {
+    display: block;
+    padding-top: 0.35em;
+  }
+
+  .smallonly {
+    display: inline;
+  }
+
+  .zoom2, .zoom3 {
+    font-size: 10px;
+  }
+
+  .zoom3 main > div article {
+    max-height: calc(100vh - 104px);
+  }
+
+  .zoom1 input, .zoom2 input, .zoom3 input {
+    zoom: 100%;
+  }
+  .zoom1 main, .zoom2 main, .zoom3 main {
+    padding: 0;
+    min-width: 0;
+  }
+  .zoom1 header, .zoom1 footer, .zoom2 header, .zoom2 footer, .zoom3 header, .zoom3 footer {
+    font-size: 1.3rem;
+  }
+  .zoom1 header button, .zoom1 footer button, .zoom2 header button, .zoom2 footer button, .zoom3 header button, .zoom3 footer button {
+    font-size: 1.3rem;
+  }
+  .zoom1 header button svg, .zoom1 footer button svg, .zoom2 header button svg, .zoom2 footer button svg, .zoom3 header button svg, .zoom3 footer button svg {
+    width: 32px;
+    height: 28px;
+  }
+  .zoom1 #prev:before, .zoom2 #prev:before, .zoom3 #prev:before {
+    border-width: 9px 26px 9px 0;
+  }
+  .zoom1 #prev:after, .zoom2 #prev:after, .zoom3 #prev:after {
+    border-width: 6px 20px 6px 0;
+    left: calc(50% - 8px);
+  }
+  .zoom1 #next:before, .zoom2 #next:before, .zoom3 #next:before {
+    border-width: 9px 0 9px 26px;
+  }
+  .zoom1 #next:after, .zoom2 #next:after, .zoom3 #next:after {
+    border-width: 6px 0 6px 20px;
+    left: calc(50% - 10px);
+  }
+  .zoom1 #medley .NBDefault, .zoom2 #medley .NBDefault, .zoom3 #medley .NBDefault {
+    padding: 0.5em;
+  }
+  .zoom1 #block_button, .zoom1 #timer_button, .zoom2 #block_button, .zoom2 #timer_button, .zoom3 #block_button, .zoom3 #timer_button {
+    border-width: 0;
+    cursor: default;
+  }
+  .zoom1 #nav button:hover, .zoom1 footer button:hover, .zoom1 #timer_button:hover, .zoom1 #timer_button.open, .zoom1 #block_button:hover, .zoom1 #block_button.open, .zoom2 #nav button:hover, .zoom2 footer button:hover, .zoom2 #timer_button:hover, .zoom2 #timer_button.open, .zoom2 #block_button:hover, .zoom2 #block_button.open, .zoom3 #nav button:hover, .zoom3 footer button:hover, .zoom3 #timer_button:hover, .zoom3 #timer_button.open, .zoom3 #block_button:hover, .zoom3 #block_button.open {
+    background-color: #004976;
+    border-style: solid;
+  }
+  .zoom1 #medley [id^=item], .zoom2 #medley [id^=item], .zoom3 #medley [id^=item] {
+    flex-basis: 100%;
+  }
+  .zoom1 #medley [id^=item] .media, .zoom2 #medley [id^=item] .media, .zoom3 #medley [id^=item] .media {
+    display: block;
+  }
+  .zoom1 #medley [id^=media], .zoom2 #medley [id^=media], .zoom3 #medley [id^=media] {
+    flex: 1 1 0%;
+  }
+  .zoom1 #medley [id^=media] > .media, .zoom2 #medley [id^=media] > .media, .zoom3 #medley [id^=media] > .media {
+    display: none;
+  }
+  .zoom1 #medley [id^=media] > .NBMediaPlayer, .zoom2 #medley [id^=media] > .NBMediaPlayer, .zoom3 #medley [id^=media] > .NBMediaPlayer {
+    display: block !important;
+  }
+  .zoom1 .modal header, .zoom1 .modal section, .zoom1 .modal footer, .zoom2 .modal header, .zoom2 .modal section, .zoom2 .modal footer, .zoom3 .modal header, .zoom3 .modal section, .zoom3 .modal footer {
+    width: 90%;
+  }
+  .zoom1 #overlay.lock, .zoom2 #overlay.lock, .zoom3 #overlay.lock {
+    font-size: 24px;
+  }
+  .zoom1 #EOS, .zoom2 #EOS, .zoom3 #EOS {
+    border-width: 10px 0;
+    padding: 1em;
+  }
+  .zoom1 #EOS > div, .zoom2 #EOS > div, .zoom3 #EOS > div {
+    width: 100%;
+  }
+  .zoom1 #EOS h1, .zoom1 #EOS p, .zoom2 #EOS h1, .zoom2 #EOS p, .zoom3 #EOS h1, .zoom3 #EOS p {
+    margin: 0.5em auto;
+  }
+  .zoom1 img, .zoom1 #video_wrapper, .zoom2 img, .zoom2 #video_wrapper, .zoom3 img, .zoom3 #video_wrapper {
+    max-width: 98%;
+  }
+  .zoom1 #break section, .zoom2 #break section, .zoom3 #break section {
+    margin: 0;
+  }
+}
+@media only screen and (max-height: 449px) {
+  .zoom2, .zoom3 {
+    font-size: 10px;
+  }
+
+  .tinyonly {
+    display: block;
+  }
+
+  header, footer {
+    padding: 0 0.5em;
+  }
+
+  footer .end {
+    display: none;
+  }
+
+  #timer_button {
+    width: 100%;
+  }
+  #timer_button tbody {
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    -ms-flex-pack: justify;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+  }
+  #timer_button table, #timer_button tr {
+    display: block;
+  }
+  #timer_button tr:first-child {
+    vertical-align: bottom;
+  }
+  #timer_button tr:last-child {
+    text-align: right;
+  }
+  #timer_button th, #timer_button td {
+    display: inline-block;
+    padding: 0;
+  }
+}
+
+/* CCS Item Styles */
+.case-page {
+	font-size: 2.5rem;
+}
+.zoom2 .case-page {
+	font-size: 1.5rem;
+}
+.zoom3 .case-page {
+	font-size: 1rem;
+}
+div.case-head {
+	clear: left;
+	margin: 10px 0 40px;
+}
+span.case-head {
+	float: left;
+	font-weight: bold;
+	text-align: right;
+	width: 120px;
+}
+.max {
+	padding-top: 25px;
+}
+#caseNo {
+	margin: 10px 0 0 30px;
+}
+#caseTotal {
+	display: inline-block;
+	font-size: 5rem;
+	line-height: 4.25rem;
+	margin-left: 30px;
+	padding-top: 12px;
+}
+.ccs-article {
+  height: 100%;
+}
+.case-info {
+	margin: 2em 0;
+	padding-left: 150px;
+	line-height: 3rem;
+}
+.case-time {
+	padding-left: 3em;
+	font-weight: bold;
+	font-size: 3rem;
+}
+div.case-warning {
+	margin-bottom: 2.5em;
+	padding-left: 150px;
+	background: url(../../img/icon_warning.png) 120px 6px no-repeat scroll transparent;
+	float: left;
+	line-height: 3rem;
+}
+span.case-warning {
+	color: #C00;
+	font-weight: bold;
+}
+
+div.case-restrict {
+	clear: both;
+	margin: 1.5em 0;
+	padding-left: 150px;
+	background: url(../../img/icon_warning.png) 0 0 no-repeat scroll transparent;
+	font-size: 45px;
+	line-height: 110px;
+}
+
+.NBTimerClock {
+	float: right;
+}
+.NBTimerClock * {
+	float: right;
+}
+
+.CCSBtn {
+	padding-left: 150px;
+	float: left;
+}
+.CCSBtn button {
+	padding: 0.5em 0.75em;
+	border: 3px solid #333;
+	border-radius: 6px;
+	background-color: #F9F9F9;
+	cursor: hand;
+	cursor: pointer;
+	font-size: 1em;
+}
+.CCSBtn button:hover {
+	background-color: #F0F0F0;
+}
+.CCSBtn button:disabled {
+	background-color: #F0F0F0;
+	cursor: wait;
+}
+.invert .CCSBtn button {
+	background-color: #111;
+	color: #FCFCFC;
+}
+.invert .CCSBtn button:hover {
+	background-color: #222;
+}
+.invert .CCSBtn button:disabled {
+	background-color: #222;
+	color: #AAA;
+}
+.ccs-iframe-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 11;
+
+  height: 100%;
+  width: 100%;
+}
+.ccs-iframe {
+  height: 100%;
+  width: 100%;
+}
+
+fred-drug-ad {
+  display: flex;
+  flex-direction: column;
+  margin: -10px;
+  flex: 1 1 auto;
+  -webkit-user-select: none;
+  background: transparent url(../../img/loading.gif) no-repeat center center;
+}
+fred-drug-ad > div {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+fred-drug-ad > div p {
+  display: flex;
+  flex: 0 0 auto;
+  justify-content: flex-start;
+  padding: 0 0 3px;
+}
+fred-drug-ad > div p button {
+  margin: 0 0.5em;
+}
+fred-drug-ad > div p:last-child {
+  justify-content: center;
+  padding: 3px 0 0;
+  line-height: 34px;
+  position: relative;
+  width: 100%;
+}
+fred-drug-ad > div p:last-child button {
+  line-height: 1;
+}
+fred-drug-ad > div p:last-child button svg {
+  width: 30px;
+  height: 30px;
+}
+fred-drug-ad > div #drugadContainer {
+  overflow: auto;
+  box-shadow: 0 0 1px silver;
+  cursor: -webkit-grab;
+  flex: 1 1 auto;
+  position: relative;
+}
+fred-drug-ad > div #drugadContainer.panning {
+  cursor: -webkit-grabbing;
+}
+fred-drug-ad > div #drugadContainer svg {
+  transform-origin: top left;
+  overflow: visible;
+}
+fred-drug-ad > div #drugadContainer > div {
+  position: absolute;
+  left: 0px;
+}
+fred-drug-ad > div.inline #drugadContainer.page1 #drugadpage2, fred-drug-ad > div.inline #drugadContainer.page2 #drugadpage1 {
+  display: none;
+}
+fred-drug-ad > div.fullScreen {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 40px;
+  background: darkgrey url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAbRJREFUeNrE109LwmAcwPH5dArCQ9lGgh68JmGnrgN3GYOgF7CodyBM8NpR8OALEJrrRYiHyXYIX4EEQedA52hFGGwKPU8wQUt9/tIDwubl+/Fh/J6ZkSTpTvrHBdKLZrN5Vi6XD0QHS6XSfrvdPl8BtFqtSqPRuHJd91okAsV93zdrtdplp9O5WAIcx3mZTCahoijHohBpvFAonERR9G7b9vMSMBqNPqvValcUYj1uGEZ3OBxGK8+AKMS2+ApABGJX/BeAJwIn/ieABwI3vhHAgiCJbwXQIEjjOwEkCJo4FgAHQRtHK0NyGKHoYDC4kWX5aDweB5qmPcxmswVtnBiwjgiCYJokySKfzys0cSpAivA87zaXyx2i+w+4dF23SePYz8D6Qtsex3GS3sPrOTTMmd4HSIcM2nb0y8MwfEM7QTsxAct4Rduuquo9y9gGrOOVdWwDHrOdBQF4zXZaBOB5sNAgAM+DhQYBeMZpEIB3nBQBRMRJEEBUHBcBRMZxED8Ay7JORcU3IeBfwQr6fg9+1F6v91osFuN6ve6KiKcLxuN+v/+UzWa/TNN8pH4f4Lm+BRgAz7uAZEWaCzQAAAAASUVORK5CYII=) top right no-repeat;
+  z-index: 1000;
+}
+fred-drug-ad > div.fullScreen p:first-child {
+  display: none;
+}
+
+.zoom1 fred-drug-ad > div #drugadContainer {
+  flex-basis: 826px;
+}
+.zoom1 fred-drug-ad > div p:last-child {
+  line-height: 44px;
+}
+.zoom1 fred-drug-ad > div p:last-child button {
+  min-width: 0;
+}
+.zoom1 fred-drug-ad > div p:last-child button svg {
+  width: 40px;
+  height: 40px;
+}
+
+.zoom2 fred-drug-ad > div #drugadContainer {
+  flex-basis: 826px;
+}
+.zoom2 fred-drug-ad > div p:last-child {
+  line-height: 44px;
+}
+.zoom2 fred-drug-ad > div p:last-child button {
+  min-width: 0;
+}
+.zoom2 fred-drug-ad > div p:last-child button svg {
+  width: 40px;
+  height: 40px;
+}
+.zoom3 fred-drug-ad button {
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+.zoom3 fred-drug-ad > div p button {
+  margin: 0 0.25em;
+}
+.zoom3 fred-drug-ad > div p:last-child {
+  line-height: 54px;
+}
+.zoom3 fred-drug-ad > div p:last-child button {
+  min-width: 0;
+}
+.zoom3 fred-drug-ad > div p:last-child button svg {
+  width: 50px;
+  height: 50px;
+}
+.zoom3 fred-drug-ad > div #drugadContainer {
+  flex-basis: 802px;
+}
+
+.invert fred-drug-ad .fullScreen, .invert fred-meta-map .fullScreen {
+  background-color: black;
+}
+/*# sourceMappingURL=fred.css.map */
