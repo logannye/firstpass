@@ -3,6 +3,25 @@
 <head>
   <meta charset="utf-8">
   <title>Exam Block</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/shell.css">
 </head>
-<body></body>
+<body>
+  <div id="mainUI">
+    <nav id="railNav">
+      <div id="railHeading">Question<br>Status</div>
+      <ol id="leftnav"></ol>
+    </nav>
+    <div id="mainContainer"></div>
+  </div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/rail.js"></script>
+  <script>
+    // temporary bootstrap, replaced in Task 8 by S1.app.start()
+    var demo = [];
+    for (var i = 0; i < 20; i++) demo.push({ id: 'q' + i });
+    S1.rail.render(document.getElementById('leftnav'), demo, 0);
+  </script>
+</body>
 </html>

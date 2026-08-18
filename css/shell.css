@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  font-family: var(--font-shell); font-size: 16px;
+  background: var(--ground); color: var(--ink);
+}
+
+#mainUI {
+  display: flex; height: 100vh; border-left: 1px solid #000;
+}
+
+/* ---- left rail ----
+   The nav is 105px so that its 1px right border sits outside the 104px list:
+   in the reference, #leftnav measures 104 and #mainContainer starts at x=106
+   (1px of #mainUI border + 104 list + 1px nav border). */
+nav#railNav {
+  width: 105px; flex: 0 0 105px;
+  background: var(--rail-bg); color: var(--rail-ink);
+  border-right: 1px solid #000;
+  display: flex; flex-direction: column;
+  user-select: none;
+}
+html.white-on-black nav#railNav { border-right-color: var(--dark-accent); }
+
+#railHeading {
+  height: 33px; margin: 0; padding: 4px 0 0;
+  font-size: 13px; font-weight: 700; line-height: 1.15; text-align: center;
+}
+
+#leftnav {
+  width: var(--rail-w); margin: 0; padding: 0;
+  list-style: none; overflow-y: auto; overflow-x: hidden;
+}
+#leftnav li {
+  width: var(--rail-w); height: var(--rail-row-h);
+  display: flex; align-items: center; cursor: pointer;
+  font-size: 16px; line-height: var(--rail-row-h);
+}
+#leftnav li:nth-child(even) { background-color: var(--row-alt); }
+html.white-on-black #leftnav li:nth-child(even) { background-color: #2a2a2a; }
+
+#leftnav li.selected { background-color: var(--sel-bg); color: var(--sel-ink); }
+#leftnav li:hover:not(.selected) { background-color: var(--chrome); color: #fff; }
+html.white-on-black #leftnav li:hover:not(.selected) {
+  background-color: var(--dark-accent); color: #000;
+}
+
+.navans   { width: 20px; text-align: center; vertical-align: baseline; }
+.navmark  { width: 20px; text-align: right;  fill: red; stroke: black; }
+.navnotes { width: 20px; text-align: left; padding-left: 4px; }
+.navseq   { width: var(--navseq-w); text-align: center; margin-left: 5px; }
+
+.navans svg   { height: 7px; width: 7px; vertical-align: middle; margin-top: -2.5px; }
+.navmark svg  { height: 11px; width: 11px; transform: rotate(-21deg); }
+.navnotes svg { height: 11px; width: 11px; }
+
+#leftnav li.unanswered .navans svg { fill: none; stroke: currentColor; stroke-width: 2px; }
+#leftnav li.answered   .navans svg { fill: currentColor; }
+
+#leftnav li.key {
+  padding-left: 30px; height: var(--rail-row-h);
+  cursor: default; background: none; font-size: 16px;
+}
+#leftnav li.key:hover { background: none; color: inherit; }
