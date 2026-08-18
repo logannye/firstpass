@@ -3,35 +3,10 @@ import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 
-// --- Brief's Step 1 tests: wrapText is a pure-string helper. -------------
-//
-// IMPORTANT: wrapText is never called by highlightSelection, unhighlight,
-// enable, or clear — grep confirms it has no caller anywhere in js/ or
-// index.html. It exists solely so there is something DOM-free to assert
-// against; it does not run in the browser. The tests below it exercise the
-// function that actually does: highlightSelection (drag-to-highlight),
-// unhighlight (click-to-remove), and enable (the mouseup wiring that
-// dispatches between the two) — the real code path the live app runs.
-
-test('wrapText inserts a highlight span around the selected range', () => {
-  const annotate = require('../../js/annotate.js');
-  assert.equal(
-    annotate.wrapText('the quick brown fox', 4, 9),
-    'the <span class="itdhilite">quick</span> brown fox');
-});
-
-test('wrapText leaves the string alone for an empty range', () => {
-  const annotate = require('../../js/annotate.js');
-  assert.equal(annotate.wrapText('abc', 2, 2), 'abc');
-});
-
-test('wrapText clamps an out-of-range end', () => {
-  const annotate = require('../../js/annotate.js');
-  assert.equal(annotate.wrapText('abc', 0, 99),
-    '<span class="itdhilite">abc</span>');
-});
-
-// --- Real code path: highlightSelection / unhighlight / enable -----------
+// wrapText was removed (dead code — no caller anywhere in js/ or index.html;
+// it never ran in the browser, so its passing tests proved nothing about
+// the shipped feature). What actually runs on a real drag/click is
+// highlightSelection, unhighlight and enable, exercised below.
 //
 // There's no jsdom in this project (see footer.test.mjs, app.test.mjs).
 // Following the same precedent, hand-stub the minimal window/document/
@@ -44,6 +19,24 @@ beforeEach(() => {
   delete require.cache[require.resolve('../../js/annotate.js')];
 });
 
+// A real (if minimal) parent-chain graph, so scope.contains(node) is an
+// actual containment walk rather than a canned boolean — a bug that passed
+// the wrong node to contains() would be caught here, since containment is
+// judged by whether `node`'s ancestry actually reaches `scope`.
+function makeContainmentScope(commonAncestorInScope) {
+  var scope = { name: 'scope' };
+  var outsideRoot = { name: 'outside-root' };
+  var commonAncestorContainer = {
+    name: 'text-node',
+    parentNode: commonAncestorInScope ? scope : outsideRoot,
+  };
+  scope.contains = function (node) {
+    for (var n = node; n; n = n.parentNode) if (n === scope) return true;
+    return false;
+  };
+  return { scope: scope, commonAncestorContainer: commonAncestorContainer };
+}
+
 // A fake Selection + Range pair. `surroundThrows` simulates the real
 // DOM's behavior when the range partially overlaps an existing node (e.g.
 // spanning into an already-highlighted span, or into an option label) —
@@ -55,8 +48,9 @@ function stubSelectionEnv(opts) {
   global.document = {
     createElement(tag) { return tag === 'span' ? span : { className: '' }; },
   };
+  const { scope, commonAncestorContainer } = makeContainmentScope(opts.containsResult !== false);
   const range = {
-    commonAncestorContainer: { id: 'text-node' },
+    commonAncestorContainer: commonAncestorContainer,
     surroundContents(s) {
       if (opts.surroundThrows) throw new Error('partially overlaps a node');
       range._surrounded = s;
@@ -72,7 +66,6 @@ function stubSelectionEnv(opts) {
     removeAllRanges() { removeAllRangesCalls++; },
   };
   global.window = { getSelection: () => (opts.noSelection ? null : sel) };
-  const scope = { contains: () => opts.containsResult !== false };
   return { span, range, scope, getRemoveAllRangesCalls: () => removeAllRangesCalls };
 }
 
@@ -196,4 +189,17 @@ test('enable wires mouseup to attempt a new highlight when the click is not on a
 
   assert.equal(getSelectionCalled, true,
     'a click/drag outside any existing highlight must attempt highlightSelection');
+});
+
+test('enable is idempotent: calling it twice on the same container does not double-bind the mouseup listener', () => {
+  let bindCount = 0;
+  const container = { addEventListener(type) { if (type === 'mouseup') bindCount++; } };
+  const annotate = require('../../js/annotate.js');
+
+  annotate.enable(container);
+  annotate.enable(container);
+  annotate.enable(container);
+
+  assert.equal(bindCount, 1,
+    'addEventListener("mouseup", ...) must fire exactly once no matter how many times enable() is called');
 });

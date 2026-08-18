@@ -137,5 +137,30 @@ html.white-on-black #ProceedBtn {
   background: #000; border-color: var(--dark-accent); color: var(--dark-accent);
 }
 
-itdhilite, .itdhilite { background-color: #ff0; color: #000; }
-html.white-on-black .itdhilite { background-color: var(--dark-accent); color: #000; }
+/* reference/itd-item-frame.txt:1182-1191 — highlight stays yellow in BOTH
+   themes (not --dark-accent); cursor:pointer in both; dark theme forces
+   color:black, default theme sets no color at all. */
+html.default .itdhilite { background-color: #FFFF00; cursor: pointer; }
+html.white-on-black .itdhilite { background-color: #FFFF00; color: black !important; cursor: pointer; }
+
+/* reference/itd-item-frame.txt:1195-1202 (the reference's own comment there
+   reads "prevents mcoption text hiliting") — the driver deliberately
+   suppresses the yellow inside answer-option markup by resetting
+   background-color back to white.
+   Selector list is verbatim from the reference. The !important on the
+   declaration is NOT in the reference capture — added because, as written,
+   this rule's specificity (0,0,2,0: two classes) is lower than
+   `html.default .itdhilite` / `html.white-on-black .itdhilite` above
+   (0,0,2,1: the extra `html` element selector), so without it the yellow
+   theme rule wins regardless of source order and this rule is a dead
+   letter. Verified empirically in an isolated style block (no other app
+   CSS in play): a same-specificity or lower rule placed AFTER the theme
+   rule still loses to it. !important is the minimal fix that changes
+   nothing about the cited selectors, only forces the win the reference's
+   own comment says this rule is supposed to have. */
+.ITSMCOptionLabelText .itdhilite,
+.ITSMCOptionLabelTextOn .itdhilite,
+.ITSMCOptionLabelSeparator .itdhilite,
+.ITSMCOptionLabelSeparatorOn .itdhilite,
+.ITSMCOptionText .itdhilite,
+.ITSMCOptionTextOn .itdhilite { background-color: white !important; }

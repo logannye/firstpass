@@ -1,15 +1,6 @@
 (function (root) {
   "use strict";
 
-  function wrapText(text, start, end) {
-    start = Math.max(0, Math.min(text.length, start));
-    end = Math.max(0, Math.min(text.length, end));
-    if (end <= start) return text;
-    return text.slice(0, start) +
-           '<span class="itdhilite">' + text.slice(start, end) + '</span>' +
-           text.slice(end);
-  }
-
   // Wrap the live selection, provided it lies inside `scope`.
   function highlightSelection(scope) {
     var sel = window.getSelection();
@@ -34,7 +25,12 @@
     return true;
   }
 
+  // Idempotent: a second enable(container) call on the same container must
+  // not double-bind the mouseup listener (which would fire highlightSelection/
+  // unhighlight twice per click/drag).
   function enable(container) {
+    if (container.__s1AnnotateEnabled) return;
+    container.__s1AnnotateEnabled = true;
     container.addEventListener("mouseup", function (e) {
       if (unhighlight(e.target)) return;
       highlightSelection(container);
@@ -50,7 +46,7 @@
     container.normalize();
   }
 
-  var api = { wrapText: wrapText, enable: enable, clear: clear, highlightSelection: highlightSelection };
+  var api = { enable: enable, clear: clear, highlightSelection: highlightSelection };
   root.S1 = root.S1 || {};
   root.S1.annotate = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
