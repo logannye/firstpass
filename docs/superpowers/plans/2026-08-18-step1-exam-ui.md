@@ -423,7 +423,9 @@ Expected: FAIL — `Cannot find module '../../js/rail.js'`.
   --cpbutton-h:  57px;
 
   --font-shell:  "Open Sans", Verdana, sans-serif;
-  --font-button: Arial, Helvetica, sans-serif;
+  /* Bare Arial, no fallback list: the driver's computed value for button text
+     is exactly "Arial", and the geometry gate compares font-family exactly. */
+  --font-button: Arial;
   --font-item:   "Arial Unicode MS", Arial, Helvetica, "Lucida Sans Unicode", sans-serif;
 
   --ground:      #fff;
@@ -464,9 +466,12 @@ html, body {
   display: flex; height: 100vh; border-left: 1px solid #000;
 }
 
-/* ---- left rail ---- */
+/* ---- left rail ----
+   The nav is 105px so that its 1px right border sits outside the 104px list:
+   in the reference, #leftnav measures 104 and #mainContainer starts at x=106
+   (1px of #mainUI border + 104 list + 1px nav border). */
 nav#railNav {
-  width: var(--rail-w); flex: 0 0 var(--rail-w);
+  width: 105px; flex: 0 0 105px;
   background: var(--rail-bg); color: var(--rail-ink);
   border-right: 1px solid #000;
   display: flex; flex-direction: column;
@@ -661,9 +666,14 @@ html.white-on-black header#InfoPanelFrameID { background-color: #000; }
 #Previous, #Next { padding: 9px 4px 13px; margin: 1px 0; height: 56px; }
 .cpButton:disabled, .cpButton[disabled] { opacity: .5; cursor: default; }
 
-.cpButtonIcon {
-  width: 20px; height: 20px; margin: 5px auto; padding: 4px;
-  border-radius: 5px; position: relative;
+/* Base rule — this is what the nav arrows get, and what the geometry gate
+   sees as the first `.cpButtonIcon` match. The driver's base padding is 0 3px. */
+.cpButtonIcon { padding: 0 3px; position: relative; }
+
+/* Tool buttons get the boxed 20x20 treatment instead. */
+#TopControlPanelFrameID .cpButtonIcon,
+#Lock .cpButtonIcon, #EndBlock .cpButtonIcon {
+  width: 20px; height: 20px; margin: 5px auto; padding: 4px; border-radius: 5px;
 }
 #TopControlPanelFrameID .cpButtonIcon {
   border: 1px solid #fff; background-color: #fff;
@@ -674,10 +684,10 @@ html.white-on-black #TopControlPanelFrameID .cpButtonIcon {
 .cpButtonIcon svg { width: 100%; height: 100%; display: block; fill: var(--chrome); }
 html.white-on-black .cpButtonIcon svg { fill: var(--dark-accent); }
 
-#Previous .cpButtonIcon, #Next .cpButtonIcon {
-  border: none; background: none; width: 30px; height: 30px; padding: 0;
+/* Nav arrows: 30px svg, giving the base icon div the reference height of 30. */
+#Previous .cpButtonIcon svg, #Next .cpButtonIcon svg {
+  width: 30px; height: 30px; margin: 0 auto; fill: #fff;
 }
-#Previous .cpButtonIcon svg, #Next .cpButtonIcon svg { fill: #fff; }
 html.white-on-black #Next .cpButtonIcon svg { fill: var(--dark-accent); }
 
 .cpButtonText {
@@ -808,7 +818,9 @@ html.white-on-black footer#ControlPanelFrameID { background-color: #000; }
 #TimerDiv { display: flex; align-items: center; }
 #Clock {
   border: 1px solid #fff; box-shadow: rgb(0, 0, 0) 0px 1px 1px 0px;
-  padding: 5px 5px 5px 10px; margin: 4px 8px; width: 322px;
+  /* 317px total matches the reference: content 300 + padding 15 + border 2,
+     expressed as a border-box width because shell.css sets box-sizing globally. */
+  padding: 5px 5px 5px 10px; margin: 4px 8px; width: 317px;
   background: none; color: #fff; cursor: pointer; text-align: left;
   font-family: var(--font-shell);
 }
@@ -1211,8 +1223,13 @@ Expected: FAIL — `Cannot find module '../../js/item.js'`.
 - [ ] **Step 3: Create `css/item.css`**
 
 ```css
+/* Declared here rather than in panels.css so the item pane fills its column
+   from this task onward, not only once the labs panel exists. */
+#MainContainerID { display: flex; flex: 1 1 auto; min-height: 0; }
+
 #itemPane {
-  flex: 1 1 auto; overflow: auto; background: var(--ground); color: var(--ink);
+  flex: 1 1 auto; min-width: 0; overflow: auto;
+  background: var(--ground); color: var(--ink);
   border-top: 1px solid #000; border-bottom: 1px solid #000;
 }
 #itemBody {
@@ -1493,6 +1510,16 @@ git commit -m "feat: render item stem, options, mark and strikeout controls"
     S1.state.save();
   }
 
+  // Re-render the rail and persist, WITHOUT rebuilding the item DOM.
+  // A full refresh() here would discard any highlighting the user has applied
+  // to the stem, and it is unnecessary: the browser has already updated the
+  // radio or checkbox that fired the event.
+  function syncRail() {
+    var st = S1.state.get();
+    S1.rail.render(els.rail, S1.state.railItems(), st.currentIndex);
+    S1.state.save();
+  }
+
   function go(index) { S1.state.goto(index); refresh(); }
 
   function start() {
@@ -1518,13 +1545,22 @@ git commit -m "feat: render item stem, options, mark and strikeout controls"
     });
 
     document.addEventListener("s1:answer", function (e) {
-      S1.state.setAnswer(e.detail.id, e.detail.letter); refresh();
+      S1.state.setAnswer(e.detail.id, e.detail.letter); syncRail();
     });
     document.addEventListener("s1:mark", function (e) {
-      S1.state.toggleMark(e.detail.id); refresh();
+      S1.state.toggleMark(e.detail.id); syncRail();
     });
     document.addEventListener("s1:strike", function (e) {
-      S1.state.toggleStrikeout(e.detail.id, e.detail.letter); refresh();
+      S1.state.toggleStrikeout(e.detail.id, e.detail.letter);
+      var row = els.item.querySelector(
+        '.its-item-tr[data-letter="' + e.detail.letter + '"]');
+      if (row) {
+        var on = S1.state.isStruck(e.detail.id, e.detail.letter);
+        row.classList.toggle("struck", on);
+        var btn = row.querySelector(".strikeout-btn");
+        if (btn) btn.setAttribute("aria-pressed", on ? "true" : "false");
+      }
+      syncRail();
     });
     document.addEventListener("s1:next", function () {
       go(S1.state.get().currentIndex + 1);
@@ -1533,7 +1569,7 @@ git commit -m "feat: render item stem, options, mark and strikeout controls"
     refresh();
   }
 
-  var api = { start: start, refresh: refresh, go: go };
+  var api = { start: start, refresh: refresh, syncRail: syncRail, go: go };
   root.S1 = root.S1 || {};
   root.S1.app = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
@@ -1685,8 +1721,8 @@ Expected: FAIL — `Cannot find module '../../js/timer.js'`.
 ```
 
 and add `<script src="js/timer.js"></script>` to `index.html` before `app.js`.
-(`S1.modals` arrives in Task 14; until then temporarily use
-`function () { alert("Time expired"); }` and swap it in Task 14.)
+(`S1.modals` arrives in **Task 15**; until then temporarily use
+`function () { alert("Time expired"); }` and swap it in Task 15 Step 5.)
 
 - [ ] **Step 5: Run the tests**
 
@@ -2655,8 +2691,7 @@ window.STEP1_LABS = {
 - [ ] **Step 5: Append labs CSS to `css/panels.css`**
 
 ```css
-#MainContainerID { display: flex; flex: 1 1 auto; min-height: 0; }
-#itemPane { flex: 1 1 auto; min-width: 0; }
+/* #MainContainerID and #itemPane base layout live in css/item.css (Task 7). */
 #MainContainerID.labsOpen #itemPane { flex: 0 0 62%; }
 
 #labsPane {
@@ -2973,8 +3008,19 @@ before(async () => {
   const page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
   await page.goto('file://' + join(root, 'index.html'));
   await page.waitForSelector('#leftnav li');
-  // Freeze the clock so the timer text cannot flap between runs.
-  await page.evaluate(() => { S1.timer.stop(); S1.footer.setTimes(1784, 1784); });
+  await page.evaluate(() => {
+    // Normalise content to the reference capture before measuring chrome.
+    // The reference block has 20 items; our seed data has 3, so without this
+    // the rail and the item counter could never match no matter how correct
+    // the CSS is. Stubs are deliberately empty — only the chrome is gated.
+    const stubs = [];
+    for (let i = 0; i < 20; i++) stubs.push({ id: 'stub' + i, stem: '', options: [] });
+    S1.state.create(stubs);
+    S1.app.refresh();
+    // Freeze the clock so the timer text cannot flap between runs.
+    S1.timer.stop();
+    S1.footer.setTimes(1784, 1784);
+  });
   const buf = await page.screenshot();
   writeFileSync(join(OUT, 'actual.png'), buf);
   shot = PNG.sync.read(buf);
@@ -2996,12 +3042,15 @@ function diffRatio(a, b, r) {
 
 test('the harness detects a difference when there is one', () => {
   const ref = PNG.sync.read(readFileSync(REFERENCE));
-  const a = crop(ref, REGIONS[1]);            // header
-  const b = crop(ref, REGIONS[2]);            // footer, same width
-  const r = { ...REGIONS[1], name: 'selfcheck' };
-  const ratio = diffRatio(a, crop(b, { ...REGIONS[2], w: r.w, h: r.h, x: 0, y: 0 }), r);
+  // Two rects of identical size taken from the reference itself: the navy
+  // header, and a strip of white question body 300px lower. If diffing those
+  // does not exceed the threshold, the comparison is not measuring anything
+  // and every pass below is meaningless.
+  const a = { name: 'selfcheck', x: 106, y: 0,   w: 1174, h: 61 };
+  const b = { name: 'selfcheck', x: 106, y: 300, w: 1174, h: 61 };
+  const ratio = diffRatio(crop(ref, a), crop(ref, b), a);
   assert.ok(ratio > THRESHOLD,
-    `self-check: comparing header against footer must exceed the threshold, got ${ratio}`);
+    `self-check: navy header vs white body must exceed the threshold, got ${ratio}`);
 });
 
 for (const r of REGIONS) {
