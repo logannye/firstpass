@@ -38,7 +38,8 @@ for (const { selector, props, tol } of CHROME_SELECTORS) {
       const el = document.querySelector(sel);
       if (!el) return null;
       const cs = getComputedStyle(el), r = el.getBoundingClientRect();
-      const out = { w: Math.round(r.width), h: Math.round(r.height) };
+      const out = { w: Math.round(r.width), h: Math.round(r.height),
+                     x: Math.round(r.x), y: Math.round(r.y) };
       for (const p of ['background-color','color','font-family','font-size','font-weight',
                        'border','padding','box-shadow','text-align','opacity']) {
         out[p] = cs.getPropertyValue(p);
@@ -49,7 +50,7 @@ for (const { selector, props, tol } of CHROME_SELECTORS) {
     assert.ok(actual, `${selector} not present in our DOM`);
 
     for (const p of props) {
-      if (p === 'w' || p === 'h') {
+      if (p === 'w' || p === 'h' || p === 'x' || p === 'y') {
         const want = expected._rect[p], got = actual[p];
         assert.ok(Math.abs(got - want) <= tol,
           `${selector} ${p}: expected ${want}±${tol}, got ${got}`);

@@ -29,7 +29,7 @@ html.white-on-black nav#railNav { border-right-color: var(--dark-accent); }
 }
 
 #leftnav {
-  width: var(--rail-w); margin: 0; padding: 0;
+  width: var(--rail-w); margin: 0; padding: 5px 0 0;
   list-style: none; overflow-y: auto; overflow-x: hidden;
 }
 #leftnav li {

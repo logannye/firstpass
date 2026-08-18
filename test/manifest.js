@@ -4,9 +4,9 @@
 //   0 => exact; used for fixed geometry
 //   1 => sub-pixel rounding on measured text boxes
 export const CHROME_SELECTORS = [
-  { selector: '#leftnav',                 props: ['w'],                          tol: 0 },
-  { selector: '#leftnav li',              props: ['w', 'h'],                     tol: 0 },
-  { selector: '#leftnav li.selected',     props: ['w', 'h', 'background-color', 'color'], tol: 0 },
+  { selector: '#leftnav',                 props: ['w', 'y'],                     tol: 0 },
+  { selector: '#leftnav li',              props: ['w', 'h', 'y'],                tol: 0 },
+  { selector: '#leftnav li.selected',     props: ['w', 'h', 'y', 'background-color', 'color'], tol: 0 },
   { selector: '#leftnav li .navseq',      props: ['w', 'h'],                     tol: 1 },
   { selector: '#leftnav li.key',          props: ['h'],                          tol: 0 },
   { selector: 'header#InfoPanelFrameID',  props: ['h', 'background-color'],      tol: 0 },
