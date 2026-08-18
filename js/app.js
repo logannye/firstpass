@@ -149,10 +149,9 @@
 
     var st0 = S1.state.get();
     S1.footer.setTimes(st0.blockSecondsRemaining, st0.daySecondsRemaining);
-    // S1.modals does not exist yet — it arrives in Task 15. alert() is a
-    // temporary stand-in for the end-of-block dialog; Task 15 Step 5 swaps
-    // this callback for S1.modals.show("timeout").
-    S1.timer.start(function () { alert("Time expired"); });
+    // Task 9's alert("Time expired") placeholder is gone: S1.modals exists
+    // now, so the block-expiry callback shows the real Time Expired dialog.
+    S1.timer.start(function () { S1.modals.show("timeout"); });
 
     refresh();
 
@@ -166,6 +165,28 @@
 
     S1.labs.mount();
     document.getElementById("LabValues").addEventListener("click", S1.labs.toggle);
+
+    S1.modals.mount();
+    document.getElementById("EndBlock").addEventListener("click", function () {
+      S1.modals.show(S1.modals.endBlockKind());
+    });
+    document.getElementById("Lock").addEventListener("click", function () {
+      S1.modals.show("lock");
+    });
+    // Off by default (S1.state.blank()'s strictProctoring: false — js/
+    // state.js): an always-on blur trap would make the app hostile to
+    // develop against and to study with on a second monitor. There is no
+    // UI in this replica to turn it on; it exists so the behaviour itself
+    // (and its gating) is real and testable, matching the driver's own
+    // documented Lock/unauthorized-break semantics (reference/itd-dom.
+    // html:245 — leaving the exam without using Lock is what this guards
+    // against). `root`, not the bare `window` global, both because that is
+    // this file's own established convention (every other root.* access in
+    // this IIFE goes through the closure parameter) and because it is what
+    // test/unit/app.test.mjs can stub without a real browser `window`.
+    root.addEventListener("blur", function () {
+      if (S1.state.get().strictProctoring) S1.modals.show("unauthorizedbreak");
+    });
   }
 
   var api = { start: start, refresh: refresh, syncRail: syncRail, go: go };

@@ -322,6 +322,87 @@ html.white-on-black #labSearch { background: #000; color: #fff; border: 1px soli
 
 #labSI { display: block; margin: 8px 0; font-size: 13px; }
 
+/* ---- modals (js/modals.js): End Block, Lock, Time Expired, Help ----
+   #modal itself inherits .dialog's shared background/border/radius
+   (measured in Task 12, cited at the top of this file) — no separate
+   chrome invented here. See js/modals.js's own file-level comment for why
+   these all share ONE visual system instead of the driver's actual
+   two-system split. */
+#modal {
+  top: 50%; left: 50%; transform: translate(-50%, -50%); max-width: 420px;
+}
+#modal .modal-dialog { padding: 14px 16px; }
+/* reference/itd-inline.css:1806 — `#endblock #alerttext p{text-align:
+   center}` (End Block/Time Expired only; Lock/Help read as left-aligned
+   body copy, which is what the shared `.modal-dialog p` rule above
+   already gives them for free). */
+#modal.center .modal-dialog p { text-align: center; }
+
+/* Handle colours, all independently measured per kind (see js/modals.js):
+   reference/itd-inline.css:1891/1894 (--dialog-head, End Block/complete),
+   :1890 (--alert, End Block/incomplete), :2133 (var(--chrome), Help). Lock
+   gets no headClass and keeps the plain, uncoloured handle Notes/
+   Calculator already use — no citation for a Lock-screen handle exists. */
+#modal.head-complete .handle  { background: var(--dialog-head); color: #fff; }
+#modal.head-incomplete .handle { background: var(--alert); color: #fff; }
+#modal.head-help .handle      { background: var(--chrome); color: #fff; }
+html.white-on-black #modal.head-complete .handle,
+html.white-on-black #modal.head-incomplete .handle,
+html.white-on-black #modal.head-help .handle { color: #fff; }
+
+#modal .modalButtons { display: flex; gap: 10px; justify-content: center; margin-top: 4px; }
+/* Close/Unlock/OK — same bordered-chrome button already measured for
+   Notes' Save/Delete (reference/itd-inline.css:544-557, css/panels.css's
+   #notes .saveandclose above), reused rather than inventing a third
+   button style. */
+#modal .modalButtons button {
+  box-sizing: border-box; padding: 5px 14px; cursor: pointer;
+  background-color: #f0f0f0; color: #000;
+  font-family: var(--font-button); font-size: 13.3333px; font-weight: 700;
+  border: 1px solid var(--chrome); border-radius: 5px;
+}
+#modal .modalButtons button:not(:disabled):hover { background-color: lightgray; }
+/* Yes/No confirm gradients — borrowed, as disclosed in js/modals.js, from
+   the driver's alert-family styling for these exact buttons:
+   reference/itd-inline.css:1792 (Yes, blue) / :1797 (Yes:hover) / :1800
+   (No/"remain in block", brown-orange) / :1802 (No:hover). */
+#modal .yesBtn { background: linear-gradient(#5490CC, #004976); color: #fff; border: none; }
+#modal .yesBtn:hover { background: linear-gradient(#004976, #5490CC); }
+#modal .noBtn  { background: linear-gradient(#804600, #ad5f01); color: #fff; border: none; }
+#modal .noBtn:hover  { background: linear-gradient(#ad5f01, #804600); }
+html.white-on-black #modal .modalButtons button:not(.yesBtn):not(.noBtn) {
+  background-color: #000; color: #fff;
+}
+html.white-on-black #modal .modalButtons button:not(.yesBtn):not(.noBtn):hover {
+  background-color: #222;
+}
+
+/* ---- unauthorizedbreak: fullscreen, not `.dialog` at all ----
+   reference/itd-inline.css:1871-1880 (`#unauthorizedbreak{width:100%;
+   height:100%;top:0;left:0;margin:0}`, header/handle hidden, h1 18pt
+   bold), :1880-1886 (`div[data-hasbtns]{background-color:red;height:100%;
+   width:100%;color:white}`), :1902-1904 (`#alerttext{text-align:center;
+   margin-top:25vh}`). Verified against reference/step1-new-break.png. */
+#modal.fullscreen {
+  position: fixed; inset: 0; top: 0; left: 0; transform: none;
+  width: 100%; height: 100%; max-width: none;
+  background: red; border: none; border-radius: 0; box-shadow: none;
+  color: #fff; z-index: 2000;
+}
+#modal.fullscreen .modal-dialog { text-align: center; margin-top: 25vh; padding: 0; }
+#modal.fullscreen .breakTitle { font-size: 18pt; font-weight: bold; margin: 0 0 10px; }
+#modal.fullscreen .breakWarn { margin: 0 0 8px; letter-spacing: .05em; }
+#modal.fullscreen .modalButtons button {
+  background-color: #fff; color: #000; border: 3px solid #000;
+}
+#modal.fullscreen .modalButtons button:hover { background-color: #eee; }
+
+/* End-of-block replacement content (js/modals.js's endBlock()). Not
+   measured against any reference — the real driver navigates to the NEXT
+   block instead of showing a static page, which this single-block replica
+   has no equivalent of. */
+#blockEnded { padding: 60px; text-align: center; }
+
 /* Tabs are pill-topped: grey when idle, transparent with an indigo label
    when active. reference/itd-panels.txt:3613-3644 (ul.itdtabnav li a) —
    our tabs are <button class="labTab">, not <li><a>, same declarations. */

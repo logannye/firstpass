@@ -72,6 +72,11 @@ function stubDom(rows) {
   // Same capturing shape for the LabValues button (Task 14), mirroring Note/Calculator.
   const labsEl = noopEl();
   labsEl.addEventListener = function (type, fn) { if (type === 'click') labsEl._clickHandler = fn; };
+  // Same capturing shape for EndBlock/Lock (Task 15), mirroring Note/Calculator/LabValues.
+  const endBlockEl = noopEl();
+  endBlockEl.addEventListener = function (type, fn) { if (type === 'click') endBlockEl._clickHandler = fn; };
+  const lockEl = noopEl();
+  lockEl.addEventListener = function (type, fn) { if (type === 'click') lockEl._clickHandler = fn; };
   const els = {
     leftnav: noopEl(),
     itemBody: { querySelectorAll(sel) { return sel === '.its-item-tr' ? (rows || []) : []; } },
@@ -83,6 +88,8 @@ function stubDom(rows) {
     Note: noteEl,
     Calculator: calcEl,
     LabValues: labsEl,
+    EndBlock: endBlockEl,
+    Lock: lockEl,
     'tools-menu1': noopEl({ hidden: true }),
   };
   global.document = {
@@ -90,7 +97,13 @@ function stubDom(rows) {
     getElementById: (id) => els[id],
     addEventListener(type, fn) { docListeners[type] = fn; },
   };
-  return { docListeners, els };
+  // start() wires window.addEventListener('blur', ...) through app.js's
+  // own `root` (== globalThis here, since global.window is undefined —
+  // see beforeEach). Captured the same way docListeners captures document
+  // events, so a test can fire blur directly without a real browser.
+  const windowListeners = {};
+  global.addEventListener = function (type, fn) { windowListeners[type] = fn; };
+  return { docListeners, els, windowListeners };
 }
 
 // A minimal but real state-shaped fake: enough for app.js's refresh()/
@@ -102,7 +115,7 @@ function makeFakeState() {
     { id: 'q1', options: [{ label: 'A', text: 'a' }, { label: 'B', text: 'b' }] },
     { id: 'q2', options: [{ label: 'A', text: 'a' }] },
   ];
-  const st = { currentIndex: 0, answers: {}, marked: {}, strikeouts: {}, strikeoutVisible: true };
+  const st = { currentIndex: 0, answers: {}, marked: {}, strikeouts: {}, strikeoutVisible: true, strictProctoring: false };
   return {
     create() {}, load() {}, save() {},
     get() { return st; },
@@ -125,6 +138,7 @@ let railRenderCalls, itemRenderCalls, headerSetCounterCalls, annotateEnableCalls
 let notesMountCalls, notesToggleCalls, notesFlushCalls;
 let calculatorMountCalls, calculatorToggleCalls;
 let labsMountCalls, labsToggleCalls;
+let modalsMountCalls, modalsShowCalls, timerStartCallback;
 
 beforeEach(() => {
   global.window = undefined;
@@ -133,6 +147,7 @@ beforeEach(() => {
   notesMountCalls = 0; notesToggleCalls = 0; notesFlushCalls = 0;
   calculatorMountCalls = 0; calculatorToggleCalls = 0;
   labsMountCalls = 0; labsToggleCalls = 0;
+  modalsMountCalls = 0; modalsShowCalls = []; timerStartCallback = null;
   global.S1 = {
     state: makeFakeState(),
     rail: { render() { railRenderCalls++; } },
@@ -143,7 +158,7 @@ beforeEach(() => {
     // exercise app.js's own render-dispatch wiring, not the timer itself
     // (that's test/unit/timer.test.mjs's job), so start()/stop() are
     // no-ops that just need to exist so app.js's start() doesn't throw.
-    timer: { start() {}, stop() {} },
+    timer: { start(cb) { timerStartCallback = cb; }, stop() {} },
     // The settings menu (Task 10) is exercised by test/unit/tools.test.mjs
     // and by hand, not here; start() just needs these to exist so wiring
     // the menu up doesn't throw.
@@ -167,6 +182,18 @@ beforeEach(() => {
     // not here; start() just needs mount() to exist and toggle() to be the
     // exact function wired to the LabValues button's click.
     labs: { mount() { labsMountCalls++; }, toggle() { labsToggleCalls++; } },
+    // The modals module (Task 15) is exercised by test/unit/modals.test.mjs
+    // for its own COPY/endBlockKind logic, not here; start() just needs
+    // mount() to exist, EndBlock wired to show(endBlockKind()) — the
+    // specific complete/incomplete comparison is modals.test.mjs's job, so
+    // this fake returns a fixed sentinel the wiring test can check for
+    // verbatim — and Lock/the timer's expiry callback wired to show()
+    // with their own fixed kinds.
+    modals: {
+      mount() { modalsMountCalls++; },
+      show(kind) { modalsShowCalls.push(kind); },
+      endBlockKind() { return 'sentinel-kind'; },
+    },
   };
 });
 
@@ -276,4 +303,67 @@ test('go() flushes the Notes dialog BEFORE changing the current item, so an open
   app.go(1);
 
   assert.equal(notesFlushCalls, 1, 'S1.notes.flush() must be called on every navigation');
+});
+
+test('start() mounts modals once and wires EndBlock to show(endBlockKind())', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(modalsMountCalls, 1, 'S1.modals.mount must be called exactly once');
+  assert.equal(typeof els.EndBlock._clickHandler, 'function', 'the EndBlock button must get a click handler');
+
+  els.EndBlock._clickHandler();
+
+  assert.deepEqual(modalsShowCalls, ['sentinel-kind'],
+    'EndBlock must show whatever S1.modals.endBlockKind() currently returns, not a hardcoded kind');
+});
+
+test('start() wires Lock to show("lock")', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(typeof els.Lock._clickHandler, 'function', 'the Lock button must get a click handler');
+
+  els.Lock._clickHandler();
+
+  assert.deepEqual(modalsShowCalls, ['lock']);
+});
+
+test("start() wires the timer's expiry callback to show(\"timeout\"), replacing Task 9's alert() placeholder", () => {
+  stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(typeof timerStartCallback, 'function', 'S1.timer.start must be called with an expiry callback');
+
+  timerStartCallback();
+
+  assert.deepEqual(modalsShowCalls, ['timeout']);
+});
+
+test('a window blur does nothing when strictProctoring is off (the default)', () => {
+  const { windowListeners } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(typeof windowListeners.blur, 'function', 'start() must wire a blur listener');
+  assert.equal(global.S1.state.get().strictProctoring, false, 'off by default — js/state.js\'s blank()');
+
+  windowListeners.blur();
+
+  assert.deepEqual(modalsShowCalls, [],
+    'an always-on blur trap would make the app hostile to develop against and to study with on a second monitor');
+});
+
+test('a window blur shows the unauthorized-break screen when strictProctoring is on', () => {
+  const { windowListeners } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  global.S1.state.get().strictProctoring = true;
+
+  windowListeners.blur();
+
+  assert.deepEqual(modalsShowCalls, ['unauthorizedbreak']);
 });
