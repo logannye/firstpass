@@ -163,6 +163,9 @@
 
     S1.calculator.mount();
     document.getElementById("Calculator").addEventListener("click", S1.calculator.toggle);
+
+    S1.labs.mount();
+    document.getElementById("LabValues").addEventListener("click", S1.labs.toggle);
   }
 
   var api = { start: start, refresh: refresh, syncRail: syncRail, go: go };

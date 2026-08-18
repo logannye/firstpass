@@ -270,3 +270,107 @@ html.white-on-black .calcKey:hover         { background: #fff; color: #000; } /*
    wins without needing !important or reordering. */
 html.white-on-black .calcKey.equals:hover  { background: #abb850; color: #fff; } /* :3085 */
 html.white-on-black .calcKey:focus         { outline: 2px solid cornflowerblue; }
+
+/* ---- lab values panel ----
+   Values below come from the driver's lab-values iframe —
+   reference/itd-panels.txt, FRAME ExhibitFrame (lines 3307-7096). The pane
+   split percentage and the dialog's own placement are ours, unverified. */
+
+/* #MainContainerID and #itemPane base layout live in css/item.css (Task 7).
+   #itemPane is NOT a direct child of #MainContainerID — it sits two levels
+   down, inside #ElementDisplayFrameID — and #MainContainerID is not a flex
+   container for its children (see css/item.css's own comment on that). A
+   bare `#MainContainerID.labsOpen #itemPane { flex: 0 0 62% }` would
+   therefore be inert: flex-basis only does anything on an actual flex item.
+   #ElementDisplayFrameID is the real direct child, so it gets both the
+   `display: flex` that turns #MainContainerID into a flex row and the
+   62% flex-basis; #itemPane (display:block, height:100% of that frame)
+   narrows along with it for free, and .ITSStem's max-width:50% (css/
+   item.css:84) is relative to #itemPane, so it reflows automatically. */
+#MainContainerID.labsOpen { display: flex; }
+#MainContainerID.labsOpen #ElementDisplayFrameID { flex: 0 0 62%; min-width: 0; }
+
+#labsPane {
+  flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column;
+  border-left: 1px solid #000; background: var(--ground); color: var(--ink); overflow: hidden;
+}
+#labsPane[hidden] { display: none; }
+.labsHead { padding: 8px; position: relative; }
+#labsClose { position: absolute; top: 6px; right: 8px; }
+
+.search-wrapper { width: 200px; margin: 0; display: inline-block; position: relative; padding: 10px; }
+/* reference/itd-panels.txt:6400-6401 (`.search-box`) — our own input carries
+   the id #labSearch rather than the driver's class, same declarations. */
+#labSearch {
+  width: 80%; border: 1px solid #ccc; outline: 0; border-radius: 15px;
+  position: relative; padding: 10px;
+}
+#labSearch:focus { box-shadow: 0 0 15px 5px #b0e0ee; border: 2px solid #bebede; } /* :6401 */
+/* reference/itd-panels.txt:6388 — html.white-on-black #searchText (the
+   driver's own id for this field) {background:black;color:white;border:1px
+   solid white}. */
+html.white-on-black #labSearch { background: #000; color: #fff; border: 1px solid #fff; }
+.close-icon {
+  margin-left: -30px; border: 1px solid transparent; background-color: transparent;
+  display: inline-block; vertical-align: middle; position: relative; padding: 10px;
+}
+.close-icon:after {
+  content: "X"; display: block; width: 15px; height: 15px;
+  position: absolute; z-index: 1; top: -2px; bottom: 0; margin: auto;
+}
+#labSearch:not(:valid) ~ .close-icon { display: none; } /* :6395/:6404 */
+
+#labSI { display: block; margin: 8px 0; font-size: 13px; }
+
+/* Tabs are pill-topped: grey when idle, transparent with an indigo label
+   when active. reference/itd-panels.txt:3613-3644 (ul.itdtabnav li a) —
+   our tabs are <button class="labTab">, not <li><a>, same declarations. */
+#labTabs { display: flex; gap: 2px; font-size: 1rem; list-style: none; margin: 0; padding: 0; } /* :3613 */
+.labTab {
+  padding: 3px 8px; cursor: pointer; border-radius: 6px 6px 0 0; /* :3616 */
+  background-color: #777777; color: #eeeeee; border: none;
+  border-bottom: 1px solid #777777; /* :3619-3623 */
+}
+.labTab:hover  { color: #2d3588; background-color: transparent; border-bottom: 1px solid transparent; } /* :3625-3629 */
+.labTab.active { color: #2d3588; background-color: transparent; border-bottom: 2px solid #f7f7f7; } /* :3631-3636 */
+/* reference/itd-panels.txt:6370 — html.white-on-black li (the driver's own
+   tab element) {background-color:black;color:white}. */
+html.white-on-black .labTab { background-color: #000; color: #fff; }
+/* reference/itd-panels.txt:6387 — html.white-on-black li.active
+   {background-color:white;color:black}: a full invert, not a colour swap
+   on a transparent background. An earlier round would have reached for
+   --dark-accent here instead; that's exactly the invented-not-measured
+   mistake flagged elsewhere in this file (see the .tools-menu__overlay
+   comment above) — the driver's own value is plain white-on-black. */
+html.white-on-black .labTab.active { background-color: #fff; color: #000; }
+
+#labBody { flex: 1 1 auto; overflow: auto; }
+#labTable { width: 100%; border-collapse: collapse; background-color: var(--panel); } /* :6377, --panel == #d7dced */
+/* No driver dark-theme rule overrides the table's own background — line
+   6377's `html.default table {background-color:#D7DCED}` is scoped to
+   html.default only, and no html.white-on-black counterpart exists in this
+   frame. On measured evidence the table simply has no background-color of
+   its own in dark theme, letting the black page canvas (html.white-on-black
+   body{background-color:black}, :6392) show through — reproduced here as
+   transparent against #labsPane's own var(--ground), not as an invented
+   hex. */
+html.white-on-black #labTable { background-color: transparent; }
+
+.table-cell-header  { font-size: .7em; font-weight: bold; width: 200px; vertical-align: top; padding-left: 3px; } /* :6358 */
+.table-cell-header2,
+.table-cell-header3 { font-size: .7em; font-weight: bold; text-align: center; vertical-align: top; } /* :6359-6360 */
+.table-cell-1 { font-size: .7em; width: 200px; vertical-align: top; padding-left: 3px; } /* :6361 */
+.table-cell-2,
+.table-cell-3 { font-size: .7em; vertical-align: top; } /* :6362-6363 */
+.table-cell-1-indent1,
+.table-cell-2-indent1 { font-size: .7em; padding-left: 20px; vertical-align: top; } /* :6364-6365 */
+
+/* The SI column is present in every row but hidden until #intervals is
+   checked. reference/itd-panels.txt:6374-6375. */
+#labTable tr td:nth-child(3), #labTable tr th:nth-child(3) { display: none; }
+#labTable tr td:nth-child(3).isVisible,
+#labTable tr th:nth-child(3).isVisible { display: block; }
+
+/* Search marks matches in place; it never removes rows.
+   reference/itd-panels.txt:6380. */
+.searched { text-decoration: yellow underline; text-decoration-thickness: 4px; }

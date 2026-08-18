@@ -69,6 +69,9 @@ function stubDom(rows) {
   // Same capturing shape for the Calculator button (Task 13), mirroring Note.
   const calcEl = noopEl();
   calcEl.addEventListener = function (type, fn) { if (type === 'click') calcEl._clickHandler = fn; };
+  // Same capturing shape for the LabValues button (Task 14), mirroring Note/Calculator.
+  const labsEl = noopEl();
+  labsEl.addEventListener = function (type, fn) { if (type === 'click') labsEl._clickHandler = fn; };
   const els = {
     leftnav: noopEl(),
     itemBody: { querySelectorAll(sel) { return sel === '.its-item-tr' ? (rows || []) : []; } },
@@ -79,6 +82,7 @@ function stubDom(rows) {
     Tools: noopEl(),
     Note: noteEl,
     Calculator: calcEl,
+    LabValues: labsEl,
     'tools-menu1': noopEl({ hidden: true }),
   };
   global.document = {
@@ -120,6 +124,7 @@ function makeFakeState() {
 let railRenderCalls, itemRenderCalls, headerSetCounterCalls, annotateEnableCalls;
 let notesMountCalls, notesToggleCalls, notesFlushCalls;
 let calculatorMountCalls, calculatorToggleCalls;
+let labsMountCalls, labsToggleCalls;
 
 beforeEach(() => {
   global.window = undefined;
@@ -127,6 +132,7 @@ beforeEach(() => {
   railRenderCalls = 0; itemRenderCalls = 0; headerSetCounterCalls = 0; annotateEnableCalls = [];
   notesMountCalls = 0; notesToggleCalls = 0; notesFlushCalls = 0;
   calculatorMountCalls = 0; calculatorToggleCalls = 0;
+  labsMountCalls = 0; labsToggleCalls = 0;
   global.S1 = {
     state: makeFakeState(),
     rail: { render() { railRenderCalls++; } },
@@ -157,6 +163,10 @@ beforeEach(() => {
     // test.mjs, not here; start() just needs mount() to exist and toggle()
     // to be the exact function wired to the Calculator button's click.
     calculator: { mount() { calculatorMountCalls++; }, toggle() { calculatorToggleCalls++; } },
+    // The Lab Values panel (Task 14) is exercised by test/unit/labs.test.mjs,
+    // not here; start() just needs mount() to exist and toggle() to be the
+    // exact function wired to the LabValues button's click.
+    labs: { mount() { labsMountCalls++; }, toggle() { labsToggleCalls++; } },
   };
 });
 
