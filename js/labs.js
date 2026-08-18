@@ -2,6 +2,19 @@
   "use strict";
   var el = null, activeTab = "Serum", si = false, query = "";
 
+  // Same escaping js/item.js's own `esc()` does, at every point below that
+  // interpolates user-editable data/labvalues.js content into markup --
+  // including into a `data-tab="` attribute, where an unescaped `"` in a
+  // tab name would break out of the attribute entirely. Kept as a local
+  // copy rather than reaching for root.S1.item.esc: labs.js has no other
+  // dependency on item.js, and test/unit/labs.test.mjs requires this
+  // module directly without loading item.js first.
+  function esc(str) {
+    return String(str == null ? "" : str)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
   // The driver does NOT filter on search — verified live: typing "sodium" left the
   // visible row count unchanged at 72. Matches are marked with class `searched`
   // (a 4px yellow underline) and every row stays put. `matches` returns the set of
@@ -21,7 +34,7 @@
   function tabsMarkup(data) {
     return Object.keys(data).map(function (name) {
       return '<button class="labTab' + (name === activeTab ? " active" : "") +
-             '" type="button" data-tab="' + name + '">' + name + '</button>';
+             '" type="button" data-tab="' + esc(name) + '">' + esc(name) + '</button>';
     }).join("");
   }
 
@@ -44,11 +57,18 @@
         var mark = hits.indexOf(i) !== -1 ? " searched" : "";
         if (r.section) {
           return '<tr class="labSection"><td colspan="3" class="table-cell-header' + mark + '">' +
-                 r.section + '</td></tr>';
+                 esc(r.section) + '</td></tr>';
         }
         var ind = r.indent ? "-indent1" : "";
+        // r.conv/r.si are deliberately NOT escaped, unlike r.name/r.section
+        // above: they carry a literal " // " -> "<br>" substitution (the
+        // two-line reference-range formatting js/item.js has no equivalent
+        // of), and escaping them would turn that <br> into inert text. This
+        // is a real, intentional asymmetry with item.js's escape-everything
+        // rule, not an oversight -- see data/labvalues.js's own header
+        // comment for why the driver's markup is reproduced this way.
         return '<tr>' +
-          '<td class="table-cell-1' + ind + mark + '">' + r.name + '</td>' +
+          '<td class="table-cell-1' + ind + mark + '">' + esc(r.name) + '</td>' +
           '<td class="table-cell-2' + ind + '">' + String(r.conv || "").replace(/ \/\/ /g, "<br>") + '</td>' +
           '<td class="table-cell-3' + vis + '">' + String(r.si || "").replace(/ \/\/ /g, "<br>") + '</td>' +
         '</tr>';
@@ -105,7 +125,7 @@
   function toggle() { el.hidden ? open() : close(); }
 
   var api = { mount: mount, open: open, close: close, toggle: toggle,
-              matches: matches, tableMarkup: tableMarkup };
+              matches: matches, tableMarkup: tableMarkup, tabsMarkup: tabsMarkup };
   root.S1 = root.S1 || {};
   root.S1.labs = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

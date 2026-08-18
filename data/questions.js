@@ -3,27 +3,27 @@
 window.STEP1_QUESTIONS = [
   {
     id: "q1",
-    stem: "A 53-year-old woman comes to the office because of a 6-year history of stiffness and pain of her hands. She has difficulty buttoning her clothes because of the symptoms. She takes no medications. Physical examination shows symmetric swelling of the metacarpophalangeal joints bilaterally. An abnormality of which of the following is most likely to confirm the diagnosis in this patient?",
+    stem: "A 58-year-old man comes to the office because of progressive exertional shortness of breath and a dry cough for the past 8 months. He worked for 22 years applying pipe insulation at a shipyard and retired 15 years ago. He has smoked one pack of cigarettes daily for the past 30 years. Resting oxygen saturation is 93% on room air; the remainder of vital signs are within normal limits. Physical examination shows digital clubbing and fine, late-inspiratory crackles at both lung bases. High-resolution CT of the chest shows bilateral calcified pleural plaques and subpleural reticular opacities most prominent in the lower lobes. Which of the following is the most likely underlying pathologic process in this patient's lungs?",
     options: [
-      { label: "A", text: "Anti-citrullinated peptide antibody" },
-      { label: "B", text: "Antimitochondrial antibody assay" },
-      { label: "C", text: "Human leukocyte antigen-DQ2 antibody assay" },
-      { label: "D", text: "Precursor of the erythroid cell line" },
-      { label: "E", text: "Precursor of the thrombopoietic line" }
+      { label: "A", text: "Formation of non-caseating granulomas with multinucleated giant cells" },
+      { label: "B", text: "Progressive interstitial fibrosis following chronic mineral fiber deposition" },
+      { label: "C", text: "Deposition of immune complexes along the alveolar-capillary basement membrane" },
+      { label: "D", text: "Neutrophil-predominant infiltration of small airway walls with mucus plugging" },
+      { label: "E", text: "Clonal proliferation of malignant mesenchymal spindle cells within the pleura" }
     ],
-    answer: "A"
+    answer: "B"
   },
   {
     id: "q2",
-    stem: "A 14-year-old boy is brought to the emergency department by his parents because of a 1-month history of intermittent right knee pain that has worsened during the past day. He rates his current pain as a 6 on a 10-point scale. He is at the 95th percentile for weight and BMI is 31 kg/m2. Physical examination shows tenderness to palpation of the anterior aspect of the right hip and limited range of motion on abduction, internal rotation, and flexion of the right hip. Which of the following factors in this patient's history most increased his risk for developing this condition?",
+    stem: "A 61-year-old man with hypertension returns to the office because his blood pressure remains above goal despite adherence to hydrochlorothiazide. His physician discontinues hydrochlorothiazide and starts a different antihypertensive medication. Three weeks later he returns because of a persistent dry, nonproductive cough that began about ten days after the new medication was started. He has no fever, wheezing, chest pain, or sputum production. Cardiopulmonary examination and a chest radiograph show no abnormalities. The cough resolves within one week of stopping the new medication. Accumulation of which of the following substances most likely accounts for this adverse effect?",
     options: [
-      { label: "A", text: "BMI" },
-      { label: "B", text: "Family history" },
-      { label: "C", text: "Medication use" },
-      { label: "D", text: "Previous fractures" },
-      { label: "E", text: "Recent physical activity" }
+      { label: "A", text: "Angiotensin II" },
+      { label: "B", text: "Aldosterone" },
+      { label: "C", text: "Bradykinin" },
+      { label: "D", text: "Renin" },
+      { label: "E", text: "Substance P" }
     ],
-    answer: "A"
+    answer: "C"
   },
   {
     id: "q3",

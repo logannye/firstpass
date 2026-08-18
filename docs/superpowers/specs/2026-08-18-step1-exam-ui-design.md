@@ -35,7 +35,7 @@ The build is driven off extracted source, not screenshots. `reference/` holds:
 | `itd-inline.css` | the driver's complete shell stylesheet (82,727 B, 3,114 lines) |
 | `itd-item-frame.txt` | the item iframe's stylesheet (88,851 chars) + its DOM |
 | `itd-dom.html` | the driver's full DOM with scripts/styles stripped |
-| `itd-measure.json` | `getBoundingClientRect` + computed styles for 37 shell selectors |
+| `itd-measure.json` | `getBoundingClientRect` + computed styles for 38 shell selectors |
 | `icons.json` | 18 Bootstrap Icon path definitions lifted from the live DOM |
 | `step1-new-*.png` | driver screenshots at 1280×1024 (base, labs, settings, dark+calc, break) |
 | `step1-fred-*.png` | classic FRED screenshots, for reference |
@@ -105,8 +105,12 @@ css/shell.css           left rail, header, footer, .cpButton
 css/item.css            stem, option list, strikeout, Mark Question, media/exhibit
 css/panels.css          lab values, notes, calculator, settings menu, dialogs, modals
 js/state.js             exam state + localStorage persistence
-js/render.js            renders item and left rail from state
-js/nav.js               prev / next / jump / dropdown
+js/rail.js              renders the left rail from state
+js/item.js              renders the item stem/options from state
+js/header.js            header markup + item counter
+js/footer.js            footer markup + timer display
+js/app.js               wiring: prev / next / jump, event handlers
+js/icons.js             inline SVG icon paths
 js/timer.js             block + day countdown, warning states
 js/tools.js             settings menu: zoom, theme, strikeout visibility, help
 js/labs.js              lab panel: tabs, search, SI toggle
@@ -125,16 +129,15 @@ reference/              extracted ground truth (above)
 `fetch()` of a sibling file fails under the `file://` protocol, which would
 break "double-click `index.html` and it runs". `questions.js` assigns a plain
 JSON-shaped array to `window.STEP1_QUESTIONS`, so it is hand-editable like JSON
-and works with no server. The loader additionally accepts `?questions=<url>`
-to fetch real JSON when the app is served over http.
+and works with no server.
 
 ### Question schema
 
 ```js
 {
   id: "q1",
-  stem: "A 53-year-old woman comes to the office because of ...",
-  options: [ { label: "A", text: "Anti-citrullinated peptide antibody" }, ... ],
+  stem: "A 58-year-old man comes to the office because of ...",
+  options: [ { label: "A", text: "Formation of non-caseating granulomas" }, ... ],
   answer: "A",                  // optional; used only by end-of-block review
   explanation: "...",           // optional
   media: { src: "...", alt: "...", caption: "..." }  // optional
@@ -148,7 +151,7 @@ One object, persisted to `localStorage` under `step1:session`:
 ```js
 {
   currentIndex, answers: {id: "A"}, marked: Set, notes: {id: text},
-  strikeouts: {id: ["B","D"]}, highlights: {id: [ranges]},
+  strikeouts: {id: ["B","D"]},
   blockSecondsRemaining, daySecondsRemaining, theme, zoom, strikeoutVisible
 }
 ```
@@ -177,7 +180,7 @@ final `li.key` row is a static legend for those symbols, not an answer key.
 - Per-item notes with save-and-close and delete
 - Lab Values split pane: search, SI Reference Intervals toggle, tabs
   Serum / Cerebrospinal / Blood / Urine and BMI
-- Draggable calculator: `M+ MR MC C / ± √ 1/x ÷ / 789× / 456− / 123+ / 0 . =`
+- Draggable calculator: `M+ MR MC C / ± √ 1/x / / 789x / 456- / 123+ / 0 . =`
 - Settings menu: Resize Text 100/125/150/200%, Color Theme Default/Dark,
   Show/Hide Strikeout, Help
 - Live block and day timers with warning state

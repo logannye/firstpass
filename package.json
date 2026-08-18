@@ -6,6 +6,7 @@
   "scripts": {
     "start": "python3 -m http.server 8123",
     "test": "npm run test:unit && npm run test:geometry",
+    "test:all": "npm run test:unit && npm run test:geometry && npm run test:pixel",
     "test:unit": "node --test test/unit/*.test.mjs",
     "test:geometry": "node --test test/geometry.test.mjs",
     "test:pixel": "node --test test/pixel.test.mjs"

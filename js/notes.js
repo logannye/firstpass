@@ -32,6 +32,8 @@
         '<button class="closeButton" type="button" title="Close">' + icons.svg("x") + '</button>' +
       '</div>' +
       '<div class="modal-dialog" role="dialog" aria-label="Notes" aria-describedby="noteBox">' +
+        // maxlength=700 -- reference/itd-dom.html:143's own <textarea
+        // maxlength="700" ...> for #noteBox, quoted verbatim.
         '<textarea id="noteBox" aria-label="Notes for this item" maxlength="700"></textarea>' +
       '</div>' +
       '<button class="saveandclose" type="button">Save and Close</button>' +

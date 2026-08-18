@@ -12,7 +12,8 @@ Open `index.html`. No build, no server, no dependencies.
 open index.html
 ```
 
-Or serve it, which additionally lets you load questions from a `.json` URL:
+Or serve it over http instead (no functional difference from opening the file
+directly):
 
 ```bash
 npm start   # http://localhost:8123
@@ -26,18 +27,16 @@ Edit `data/questions.js`:
 window.STEP1_QUESTIONS = [
   {
     id: "q1",
-    stem: "A 53-year-old woman comes to the office because of ...",
+    stem: "A 58-year-old man comes to the office because of ...",
     options: [
-      { label: "A", text: "Anti-citrullinated peptide antibody" },
-      { label: "B", text: "Antimitochondrial antibody assay" }
+      { label: "A", text: "Formation of non-caseating granulomas" },
+      { label: "B", text: "Progressive interstitial fibrosis" }
     ],
     answer: "A",                                   // optional
     media: { src: "img/hand.jpg", alt: "..." }     // optional
   }
 ];
 ```
-
-When served over http you can also pass `?questions=path/to/items.json`.
 
 ## Lab Values data
 
@@ -95,12 +94,18 @@ for research that was never done:
   next block, since this replica has only ever had the one block.
 - No exam login, block selection, or multi-block flow — this is a single
   block, matching the one reference capture it's built against.
+- **Text highlights are per-view, not persisted.** Selecting stem text
+  highlights it, but nothing about that highlight is written to state —
+  navigating away and back loses it, by design (`js/app.js`'s `go()` swaps
+  in a fresh render for the new item, and there is nowhere the old
+  highlight's ranges are saved to restore it from).
 
 ## Tests
 
 ```bash
 npm test           # unit + geometry
 npm run test:pixel # visual diff against the captured reference
+npm run test:all   # all three gates, in one command
 ```
 
 The geometry gate reads its expected values from
@@ -163,6 +168,11 @@ than estimated. See `docs/superpowers/specs/2026-08-18-step1-exam-ui-design.md`.
 Icons: Bootstrap Icons (MIT) and Font Awesome Free (CC BY 4.0). See `NOTICE`.
 
 This project replicates the visual design of the USMLE test delivery interface
-for study purposes. It ships no NBME stylesheets and no NBME question content.
-USMLE is a registered trademark of the FSMB and NBME; this project is not
-affiliated with or endorsed by either.
+for study purposes. The application itself ships no NBME stylesheets and no
+NBME question content — every rule in `css/` is written fresh from the
+measurements in `docs/superpowers/specs/2026-08-18-step1-exam-ui-design.md`,
+and `data/questions.js`'s items are original. Files under `reference/`
+(`itd-inline.css`, `fred-classic.css`, two `.txt` captures and screenshots)
+are captured NBME material kept as measurement source only — see `NOTICE` —
+and are never served by the application. USMLE is a registered trademark of
+the FSMB and NBME; this project is not affiliated with or endorsed by either.

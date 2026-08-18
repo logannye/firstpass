@@ -75,3 +75,35 @@ test('the SI column is rendered in both checkbox states, only isVisible toggles'
   assert.match(off, /table-cell-2/);
   assert.match(on,  /table-cell-2/);
 });
+
+// Fix round 2, I7: data/labvalues.js is the other user-editable data file
+// (alongside data/questions.js, which item.js escapes rigorously at all
+// nine of its own interpolation points) and tableMarkup()/tabsMarkup()
+// previously interpolated r.name/r.section/the tab key unescaped -- into a
+// `data-tab="` attribute in the tab case, where an unescaped quote breaks
+// out of the attribute entirely, not just mis-renders as text.
+test('tableMarkup escapes a row name/section that contains markup, so it renders as text, not tags', () => {
+  const rows = [
+    { name: '<script>alert(1)</script>' },
+    { section: 'A & B "quoted" <tag>' },
+  ];
+  const html = labs.tableMarkup(rows, []);
+  assert.doesNotMatch(html, /<script>/);
+  assert.match(html, /&lt;script&gt;alert\(1\)&lt;\/script&gt;/);
+  assert.match(html, /A &amp; B &quot;quoted&quot; &lt;tag&gt;/);
+});
+
+test('tabsMarkup escapes a tab key so it cannot break out of the data-tab attribute', () => {
+  const html = labs.tabsMarkup({ 'Serum" onmouseover="x': [] });
+  assert.doesNotMatch(html, /data-tab="Serum" onmouseover="x"/, 'an unescaped quote would break out of the attribute');
+  assert.match(html, /data-tab="Serum&quot; onmouseover=&quot;x"/);
+});
+
+// The other half of I7: conv/si stay unescaped ON PURPOSE (they carry a
+// real "<br>" the " // " delimiter is turned into), so a raw "<br>" in
+// either must survive verbatim rather than becoming "&lt;br&gt;".
+test('tableMarkup leaves conv/si unescaped so their intentional <br> survives', () => {
+  const html = labs.tableMarkup([{ name: 'X', conv: 'a // b', si: 'c // d' }], []);
+  assert.match(html, /a<br>b/);
+  assert.match(html, /c<br>d/);
+});

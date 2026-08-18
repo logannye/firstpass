@@ -116,8 +116,8 @@ test('highlightSelection is a no-op when the range lies outside the given scope'
 });
 
 // unhighlight: the click-to-remove half of the feature. It is NOT part of
-// the exported api (`{ wrapText, enable, clear, highlightSelection }` —
-// verbatim from the brief), so it can only be exercised indirectly, through
+// the exported api (`{ enable, clear, highlightSelection }`, now that
+// wrapText has been removed), so it can only be exercised indirectly, through
 // the mouseup handler enable() installs. A small generic node stub behaves
 // like real DOM nodes for exactly the operations unhighlight uses (closest/
 // parentNode/firstChild/insertBefore/removeChild/normalize), including the

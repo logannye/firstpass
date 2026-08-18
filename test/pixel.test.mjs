@@ -54,8 +54,8 @@ const REFERENCE = join(root, 'reference/step1-new-03.png');
 // reviewer's diagnosis pointed at: #railHeading ("Question Status") had an
 // invented `padding: 4px 0 0` (css/shell.css, no citation) that pushed
 // both text lines ~3px lower than the driver's own `nav h2{margin:0px}`
-// (reference/itd-inline.css:228) — confirmed by a row-by-row dark-pixel
-// profile (test/output/probe-railhead3.mjs, not committed) that matched
+// (reference/itd-inline.css:228) — confirmed by an ad hoc row-by-row
+// dark-pixel profile of the rendered PNG (not committed) that matched
 // the reference EXACTLY at every row once the padding was removed and
 // font-size corrected to the driver's literal 10pt. That dropped
 // left-rail's OWN pixelmatch residual from 4.13% to 3.15% — see

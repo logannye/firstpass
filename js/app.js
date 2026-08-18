@@ -7,12 +7,21 @@
     var st = S1.state.get(), q = S1.state.current();
     S1.rail.render(els.rail, S1.state.railItems(), st.currentIndex);
     S1.header.setCounter(st.currentIndex, S1.state.count(), 1, 1);
-    S1.item.render(els.item, q, {
-      answer: st.answers[q.id],
-      marked: !!st.marked[q.id],
-      struck: st.strikeouts[q.id] || [],
-      strikeoutVisible: st.strikeoutVisible
-    });
+    // README's "Load your own questions" section invites hand-editing
+    // data/questions.js, and a plausible edit (or an accidental `[]`) is an
+    // empty array. S1.state.current() then returns undefined, and q.id
+    // below would throw -- crashing refresh() into a blank page instead of
+    // telling the reader what happened.
+    if (!q) {
+      els.item.innerHTML = '<p class="emptyState">No questions loaded. Add at least one item to <code>data/questions.js</code>.</p>';
+    } else {
+      S1.item.render(els.item, q, {
+        answer: st.answers[q.id],
+        marked: !!st.marked[q.id],
+        struck: st.strikeouts[q.id] || [],
+        strikeoutVisible: st.strikeoutVisible
+      });
+    }
     S1.state.save();
   }
 
@@ -99,9 +108,7 @@
       }
       if (li.dataset.action === "help") {
         closeToolsMenu();
-        // S1.modals does not exist until Task 15 lands the help dialog;
-        // guard so clicking Help before then is a no-op, not a throw.
-        if (S1.modals) S1.modals.show("help");
+        S1.modals.show("help");
         return;
       }
       if (li.dataset.action === "zoom") S1.tools.setZoom(li.dataset.value);

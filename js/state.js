@@ -7,7 +7,7 @@
   function blank() {
     return {
       currentIndex: 0, answers: {}, marked: {}, notes: {},
-      strikeouts: {}, highlights: {},
+      strikeouts: {},
       blockSecondsRemaining: 60 * 60, daySecondsRemaining: 60 * 60,
       theme: "default", zoom: "zoom100", strikeoutVisible: true,
       strictProctoring: false

@@ -159,9 +159,12 @@ beforeEach(() => {
     // (that's test/unit/timer.test.mjs's job), so start()/stop() are
     // no-ops that just need to exist so app.js's start() doesn't throw.
     timer: { start(cb) { timerStartCallback = cb; }, stop() {} },
-    // The settings menu (Task 10) is exercised by test/unit/tools.test.mjs
-    // and by hand, not here; start() just needs these to exist so wiring
-    // the menu up doesn't throw.
+    // The settings menu (Task 10): tools.js's own classList()/apply() are
+    // unit-tested directly in test/unit/tools.test.mjs (fix round 2 added
+    // apply()'s DOM-touching surface there, previously untested); the menu
+    // wiring itself -- opening Tools, toggling a submenu -- is exercised by
+    // hand, not here. start() just needs these to exist so wiring the menu
+    // up doesn't throw.
     tools: { render() {}, apply() {}, setZoom() {}, setTheme() {}, toggleStrikeout() {} },
     // Stem highlighting (Task 11) is exercised by test/unit/annotate.test.mjs,
     // not here; start() calls S1.annotate.enable(els.item) as its last step,
@@ -286,6 +289,28 @@ test('navigating DOES re-render the item', () => {
     'the spy must be able to observe a render, or the 0-render assertions above prove nothing');
   assert.equal(railRenderCalls, 1);
   assert.equal(headerSetCounterCalls, 1);
+});
+
+// Minor fix: README's "Load your own questions" section invites editing
+// data/questions.js by hand, and `window.STEP1_QUESTIONS = []` is a
+// plausible edit (or accidental leftover). Before this fix, refresh()
+// unconditionally read q.id off S1.state.current(), which is undefined
+// with no questions -- throwing out of refresh() and leaving a blank page
+// with no indication why.
+test('refresh() renders a plain message instead of throwing when there are no questions', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  itemRenderCalls = 0;
+
+  // Simulate an empty data/questions.js: current() returns undefined.
+  global.S1.state.current = () => undefined;
+  global.S1.state.count = () => 0;
+  global.S1.state.railItems = () => [];
+
+  assert.doesNotThrow(() => app.refresh());
+  assert.equal(itemRenderCalls, 0, 'S1.item.render must never be called with an undefined question');
+  assert.match(els.itemBody.innerHTML, /No questions loaded/);
 });
 
 // Fix round 1: Notes (position:fixed, no backdrop) could be left open while

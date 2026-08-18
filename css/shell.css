@@ -39,8 +39,9 @@ html.white-on-black nav#railNav { border-right-color: var(--dark-accent); }
    itd-measure.json (no computed-style capture exists for it), so nothing
    here was ever gated — this build's earlier `padding: 4px 0 0` had no
    citation and does not appear in the driver's CSS. Measured against
-   reference/step1-new-03.png directly (test/output/probe-railhead3.mjs):
-   with the invented padding, our "Question"/"Status" ink started ~3px
+   reference/step1-new-03.png directly (an ad hoc row-by-row dark-pixel
+   probe of the rendered PNG, not committed): with the invented padding,
+   our "Question"/"Status" ink started ~3px
    lower than the reference's on both lines. font-size is now the driver's
    literal 10pt (=13.333px) rather than a rounded 13px. font-weight:700
    stays explicit (unlike the driver's real <h2>, this is a <div> with no
@@ -195,8 +196,8 @@ html.white-on-black header#InfoPanelFrameID { background-color: #000; }
    20x20 icon. Under our global border-box that same math would give a 20x20
    box whose content area is only 10x10, halving every tool icon. Scoped to
    just this rule — the global border-box reset stays load-bearing for the
-   rail and the boxed info panels. #Lock/#EndBlock arrive in Task 5 and
-   inherit this fix for free. */
+   rail and the boxed info panels. #Lock and #EndBlock already inherit
+   this fix through the shared selector list above. */
 #TopControlPanelFrameID .cpButtonIcon,
 #Lock .cpButtonIcon, #EndBlock .cpButtonIcon {
   box-sizing: content-box;
