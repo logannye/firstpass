@@ -107,12 +107,12 @@ function makeFakeState() {
   };
 }
 
-let railRenderCalls, itemRenderCalls, headerSetCounterCalls;
+let railRenderCalls, itemRenderCalls, headerSetCounterCalls, annotateEnableCalls;
 
 beforeEach(() => {
   global.window = undefined;
   delete require.cache[require.resolve('../../js/app.js')];
-  railRenderCalls = 0; itemRenderCalls = 0; headerSetCounterCalls = 0;
+  railRenderCalls = 0; itemRenderCalls = 0; headerSetCounterCalls = 0; annotateEnableCalls = [];
   global.S1 = {
     state: makeFakeState(),
     rail: { render() { railRenderCalls++; } },
@@ -128,6 +128,11 @@ beforeEach(() => {
     // and by hand, not here; start() just needs these to exist so wiring
     // the menu up doesn't throw.
     tools: { render() {}, apply() {}, setZoom() {}, setTheme() {}, toggleStrikeout() {} },
+    // Stem highlighting (Task 11) is exercised by test/unit/annotate.test.mjs,
+    // not here; start() calls S1.annotate.enable(els.item) as its last step,
+    // so this just needs to exist so that call doesn't throw. Recorded so a
+    // test can confirm it was wired to the item container specifically.
+    annotate: { enable(container) { annotateEnableCalls.push(container); } },
   };
 });
 
@@ -169,6 +174,17 @@ test('striking out updates the row in place and never re-renders the item', () =
   assert.equal(railRenderCalls, 1);
   assert.equal(row.classList.contains('struck'), true, 'the row must flip to struck in place');
   assert.equal(row._btn.pressedAttr, 'true', 'aria-pressed must flip in place');
+});
+
+test('start() wires stem highlighting to the item container exactly once', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+
+  assert.equal(annotateEnableCalls.length, 1,
+    'S1.annotate.enable must be called exactly once, not per-refresh (that would double-bind the mouseup listener)');
+  assert.equal(annotateEnableCalls[0], els.itemBody,
+    'must be wired to the item container, not the rail or document');
 });
 
 test('navigating DOES re-render the item', () => {

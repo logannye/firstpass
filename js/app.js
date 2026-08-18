@@ -146,6 +146,8 @@
     S1.timer.start(function () { alert("Time expired"); });
 
     refresh();
+
+    S1.annotate.enable(els.item);
   }
 
   var api = { start: start, refresh: refresh, syncRail: syncRail, go: go };
