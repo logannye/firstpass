@@ -1,0 +1,49 @@
+(function (root) {
+  "use strict";
+  var icons = null;
+
+  function button(id, iconName, label, extraClass) {
+    return '<button id="' + id + '" class="cpButton ' + (extraClass || "") +
+           '" type="button" title="' + label + '">' +
+             '<div class="cpButtonIcon">' + icons.svg(iconName) + '</div>' +
+             '<div class="cpButtonText">' + label + '</div>' +
+           '</button>';
+  }
+
+  function render(container) {
+    icons = root.S1.icons;
+    container.innerHTML =
+      '<div id="TestInfoDiv" role="button" tabindex="0" title="Click for more">' +
+        '<div id="TestInfo">' +
+          '<div class="ItemQuestionNumber">Item: <span id="QuestionNumber">1</span> of <span id="ItemTotal">1</span></div>' +
+          '<div class="BlockQuestionNumber">Block: <span class="BlockNumber">1</span> of <span id="BlockTotal">1</span></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="navContainer">' +
+        '<div class="navButtons">' + button("Previous", "arrow-left-circle-fill", "Previous") + '</div>' +
+        '<span id="ItemQuestionNumber">1 / 1</span>' +
+        '<div class="navButtons">' + button("Next", "arrow-right-circle-fill", "Next") + '</div>' +
+      '</div>' +
+      '<div id="TopControlPanelFrameID">' +
+        button("LabValues", "flask", "Lab Values") +
+        button("Note", "pencil-fill", "Notes") +
+        button("Calculator", "calculator-fill", "Calculator") +
+        button("Tools", "gear-fill", "Settings") +
+      '</div>';
+  }
+
+  function setCounter(index, total, block, blocks) {
+    document.getElementById("QuestionNumber").textContent = index + 1;
+    document.getElementById("ItemTotal").textContent = total;
+    document.querySelector(".BlockNumber").textContent = block;
+    document.getElementById("BlockTotal").textContent = blocks;
+    document.getElementById("ItemQuestionNumber").textContent = (index + 1) + " / " + total;
+    document.getElementById("Previous").disabled = index === 0;
+    document.getElementById("Next").disabled = index === total - 1;
+  }
+
+  var api = { render: render, setCounter: setCounter };
+  root.S1 = root.S1 || {};
+  root.S1.header = api;
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+})(typeof window !== "undefined" ? window : globalThis);

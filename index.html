@@ -12,16 +12,23 @@
       <div id="railHeading">Question<br>Status</div>
       <ol id="leftnav"></ol>
     </nav>
-    <div id="mainContainer"></div>
+    <div id="mainContainer">
+      <header id="InfoPanelFrameID"></header>
+      <div id="MainContainerID"></div>
+      <footer id="ControlPanelFrameID"></footer>
+    </div>
   </div>
 
   <script src="js/icons.js"></script>
   <script src="js/rail.js"></script>
+  <script src="js/header.js"></script>
   <script>
     // temporary bootstrap, replaced in Task 8 by S1.app.start()
     var demo = [];
     for (var i = 0; i < 20; i++) demo.push({ id: 'q' + i });
     S1.rail.render(document.getElementById('leftnav'), demo, 0);
+    S1.header.render(document.getElementById('InfoPanelFrameID'));
+    S1.header.setCounter(0, 20, 1, 1);
   </script>
 </body>
 </html>
