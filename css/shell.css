@@ -197,7 +197,13 @@ html.white-on-black #Next .cpButtonIcon svg { fill: var(--dark-accent); }
 }
 
 /* Driver positions this block at `right: 3px` (reference/itd-dom.html), a
-   small inset from the header's edge rather than flush against it. */
-#TopControlPanelFrameID { display: flex; align-items: flex-start; margin-right: 3px; }
+   small inset from the header's edge rather than flush against it. The
+   driver's buttons are inline-block with newlines between them in markup,
+   which renders as inter-element whitespace (~5px) on top of each button's
+   own `margin: 1.5px 5px 0`; our flex container collapses that whitespace.
+   `gap` reproduces the same 15px inter-button spacing deterministically,
+   without depending on js/header.js's markup concatenation staying
+   whitespace-free. */
+#TopControlPanelFrameID { display: flex; align-items: flex-start; margin-right: 3px; gap: 5px; }
 .cpButton.open .cpButtonIcon { outline: 2px solid #fff; }
 html.white-on-black .cpButton.open .cpButtonIcon { outline-color: var(--dark-accent); }
