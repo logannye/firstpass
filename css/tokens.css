@@ -4,7 +4,7 @@
   --chrome:        #004976;
   --chrome-accent: #5490cc;
   --panel:         #d7dced;
-  --row-alt:       #e8e7e7;
+  --row-alt:       lightgray;
   --dark-accent:   #94EAFF;
   --dark-muted:    #d6d6d6;
   --hover-dark:    #325B77;
@@ -24,6 +24,9 @@
   --font-button: Arial;
   --font-item:   "Arial Unicode MS", Arial, Helvetica, "Lucida Sans Unicode", sans-serif;
 
+  --dot-unanswered: #625955;
+  --dot-hover:      #A9BBC6;
+
   --ground:      #fff;
   --ink:         #000;
   --rail-bg:     #fff;
@@ -39,6 +42,7 @@ html.white-on-black {
   --rail-ink: #fff;
   --sel-bg:   var(--dark-accent);
   --sel-ink:  #000;
+  --row-alt:  #444;
 }
 
 html.zoom100 { --zoom: 1;    }

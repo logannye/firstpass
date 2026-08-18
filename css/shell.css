@@ -38,7 +38,6 @@ html.white-on-black nav#railNav { border-right-color: var(--dark-accent); }
   font-size: 16px; line-height: var(--rail-row-h);
 }
 #leftnav li:nth-child(even) { background-color: var(--row-alt); }
-html.white-on-black #leftnav li:nth-child(even) { background-color: #2a2a2a; }
 
 #leftnav li.selected { background-color: var(--sel-bg); color: var(--sel-ink); }
 #leftnav li:hover:not(.selected) { background-color: var(--chrome); color: #fff; }
@@ -55,11 +54,34 @@ html.white-on-black #leftnav li:hover:not(.selected) {
 .navmark svg  { height: 11px; width: 11px; transform: rotate(-21deg); }
 .navnotes svg { height: 11px; width: 11px; }
 
-#leftnav li.unanswered .navans svg { fill: none; stroke: currentColor; stroke-width: 2px; }
-#leftnav li.answered   .navans svg { fill: currentColor; }
+html.default #leftnav li.unanswered .navans svg                      { fill: var(--dot-unanswered); stroke: var(--dot-unanswered); }
+html.default #leftnav li.unanswered:hover:not(.selected) .navans svg { fill: var(--dot-hover); stroke: var(--dot-hover); }
+html.default #leftnav li.answered .navans svg                        { fill: currentColor; stroke: currentColor; }
+html.default #leftnav li.selected .navans svg                        { fill: white; stroke: white; }
+
+html.white-on-black #leftnav li .navans svg          { fill: white; stroke: white; }
+html.white-on-black #leftnav li:hover .navans svg    { fill: black; stroke: black; }
+/* Not in the coordinator's fix-round list, but confirmed at
+   reference/itd-inline.css:2622 (`html.white-on-black nav li.selected
+   .navans svg {fill:black !important}`) — the dark-theme selected row
+   already forces .navmark/.navnotes to black below; without this the
+   status dot alone stays white on the light-cyan selected background,
+   which is the same low-contrast defect item 1 was written to fix. */
+html.white-on-black #leftnav li.selected .navans svg { fill: black; stroke: black; }
 
 #leftnav li.key {
   padding-left: 30px; height: var(--rail-row-h);
   cursor: default; background: none; font-size: 16px;
 }
 #leftnav li.key:hover { background: none; color: inherit; }
+
+html.white-on-black #leftnav li.selected,
+html.white-on-black #leftnav li:hover {
+  background-color: #94EAFF !important; color: black !important; outline: 1px solid #94EAFF;
+}
+html.white-on-black #leftnav li .navmark svg { stroke: white; }
+html.white-on-black #leftnav li.selected .navmark svg,
+html.white-on-black #leftnav li:hover .navmark svg { stroke: black; }
+html.white-on-black #leftnav li .navnotes svg { fill: white; }
+html.white-on-black #leftnav li.selected .navnotes svg,
+html.white-on-black #leftnav li:hover .navnotes svg { fill: black; }
