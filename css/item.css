@@ -144,23 +144,23 @@ html.default .itdhilite { background-color: #FFFF00; cursor: pointer; }
 html.white-on-black .itdhilite { background-color: #FFFF00; color: black !important; cursor: pointer; }
 
 /* reference/itd-item-frame.txt:1195-1202 (the reference's own comment there
-   reads "prevents mcoption text hiliting") — the driver deliberately
-   suppresses the yellow inside answer-option markup by resetting
-   background-color back to white.
-   Selector list is verbatim from the reference. The !important on the
-   declaration is NOT in the reference capture — added because, as written,
-   this rule's specificity (0,0,2,0: two classes) is lower than
+   reads "prevents mcoption text hiliting") — kept for SOURCE FIDELITY, not
+   effect. This rule is inert in the driver itself: its selectors (two
+   classes, specificity 0,0,2,0) are less specific than
    `html.default .itdhilite` / `html.white-on-black .itdhilite` above
-   (0,0,2,1: the extra `html` element selector), so without it the yellow
-   theme rule wins regardless of source order and this rule is a dead
-   letter. Verified empirically in an isolated style block (no other app
-   CSS in play): a same-specificity or lower rule placed AFTER the theme
-   rule still loses to it. !important is the minimal fix that changes
-   nothing about the cited selectors, only forces the win the reference's
-   own comment says this rule is supposed to have. */
+   (0,0,2,1 — the extra `html` element selector), so it never wins the
+   cascade, in the driver or here. Confirmed directly against the live
+   exam by injecting an .itdhilite span into .ITSMCOptionText and reading
+   its computed background-color: rgb(255, 255, 0), identical to a stem
+   highlight — the driver highlights option text yellow too. The author's
+   intent (per the comment) was never realized; nobody noticed because an
+   unremarkable no-op draws no attention. Do NOT add !important to make
+   this "work" — that would make us LESS faithful than the driver, not
+   more. If you're reading this because you're about to "fix" it: don't,
+   it's already exactly as broken as the original. */
 .ITSMCOptionLabelText .itdhilite,
 .ITSMCOptionLabelTextOn .itdhilite,
 .ITSMCOptionLabelSeparator .itdhilite,
 .ITSMCOptionLabelSeparatorOn .itdhilite,
 .ITSMCOptionText .itdhilite,
-.ITSMCOptionTextOn .itdhilite { background-color: white !important; }
+.ITSMCOptionTextOn .itdhilite { background-color: white; }
