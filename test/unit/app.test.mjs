@@ -1,0 +1,157 @@
+import { test, beforeEach } from 'node:test';
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+
+// app.js is pure DOM/module wiring: no layout, no markup of its own. The
+// property that matters here is which downstream render function each
+// event handler calls, not what those renders produce — that's already
+// covered by rail/item/header's own unit tests. Following footer.test.mjs's
+// precedent (there's no jsdom in this project), stub only the minimal
+// document/element surface app.js actually touches, and spy on the S1.*
+// functions it calls by counting invocations rather than re-implementing
+// real rendering.
+
+function makeClassList(initial) {
+  const classes = new Set(initial || []);
+  return {
+    toggle(name, force) {
+      const on = force === undefined ? !classes.has(name) : !!force;
+      if (on) classes.add(name); else classes.delete(name);
+      return on;
+    },
+    contains(name) { return classes.has(name); },
+  };
+}
+
+// A stand-in for one option row's DOM node, exercising exactly the surface
+// the s1:strike handler touches: dataset.letter (read), classList.toggle
+// (write), and querySelector('.strikeout-btn') -> setAttribute.
+function makeRow(letter) {
+  const btn = { pressedAttr: null, setAttribute(name, val) { if (name === 'aria-pressed') this.pressedAttr = val; } };
+  return {
+    dataset: { letter },
+    classList: makeClassList(),
+    querySelector(sel) { return sel === '.strikeout-btn' ? btn : null; },
+    _btn: btn,
+  };
+}
+
+function noopEl() { return { addEventListener() {} }; }
+
+// Wires a fake `document` with just the ids app.js's start() looks up, plus
+// document-level addEventListener capturing s1:* handlers by type so tests
+// can dispatch them directly (no real CustomEvent/DOM needed).
+function stubDom(rows) {
+  const docListeners = {};
+  const els = {
+    leftnav: noopEl(),
+    itemBody: { querySelectorAll(sel) { return sel === '.its-item-tr' ? (rows || []) : []; } },
+    InfoPanelFrameID: {},
+    ControlPanelFrameID: {},
+    Previous: noopEl(),
+    Next: noopEl(),
+  };
+  global.document = {
+    getElementById: (id) => els[id],
+    addEventListener(type, fn) { docListeners[type] = fn; },
+  };
+  return { docListeners, els };
+}
+
+// A minimal but real state-shaped fake: enough for app.js's refresh()/
+// syncRail()/go() to read/write against, without pulling in js/state.js
+// (which would need its own localStorage stub and obscure which calls
+// app.js itself is responsible for).
+function makeFakeState() {
+  const questions = [
+    { id: 'q1', options: [{ label: 'A', text: 'a' }, { label: 'B', text: 'b' }] },
+    { id: 'q2', options: [{ label: 'A', text: 'a' }] },
+  ];
+  const st = { currentIndex: 0, answers: {}, marked: {}, strikeouts: {}, strikeoutVisible: true };
+  return {
+    create() {}, load() {}, save() {},
+    get() { return st; },
+    current() { return questions[st.currentIndex]; },
+    count() { return questions.length; },
+    railItems() { return questions.map((q) => ({ id: q.id })); },
+    setAnswer(id, letter) { st.answers[id] = letter; },
+    toggleMark(id) { st.marked[id] = !st.marked[id]; },
+    toggleStrikeout(id, letter) {
+      const list = st.strikeouts[id] || (st.strikeouts[id] = []);
+      const i = list.indexOf(letter);
+      if (i === -1) list.push(letter); else list.splice(i, 1);
+    },
+    isStruck(id, letter) { return (st.strikeouts[id] || []).indexOf(letter) !== -1; },
+    goto(i) { st.currentIndex = Math.max(0, Math.min(questions.length - 1, i)); return st.currentIndex; },
+  };
+}
+
+let railRenderCalls, itemRenderCalls, headerSetCounterCalls;
+
+beforeEach(() => {
+  global.window = undefined;
+  delete require.cache[require.resolve('../../js/app.js')];
+  railRenderCalls = 0; itemRenderCalls = 0; headerSetCounterCalls = 0;
+  global.S1 = {
+    state: makeFakeState(),
+    rail: { render() { railRenderCalls++; } },
+    header: { render() {}, setCounter() { headerSetCounterCalls++; } },
+    item: { render() { itemRenderCalls++; } },
+    footer: { render() {}, setTimes() {} },
+  };
+});
+
+test('answering re-renders the rail but never the item', () => {
+  const { docListeners } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  itemRenderCalls = 0; railRenderCalls = 0; headerSetCounterCalls = 0;
+
+  docListeners['s1:answer']({ detail: { id: 'q1', letter: 'B' } });
+
+  assert.equal(itemRenderCalls, 0, 'rebuilding the item would destroy stem highlights');
+  assert.equal(railRenderCalls, 1);
+  assert.equal(headerSetCounterCalls, 0, 'syncRail must not touch the header either');
+});
+
+test('marking re-renders the rail but never the item', () => {
+  const { docListeners } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  itemRenderCalls = 0; railRenderCalls = 0;
+
+  docListeners['s1:mark']({ detail: { id: 'q1' } });
+
+  assert.equal(itemRenderCalls, 0, 'rebuilding the item would destroy stem highlights');
+  assert.equal(railRenderCalls, 1);
+});
+
+test('striking out updates the row in place and never re-renders the item', () => {
+  const row = makeRow('B');
+  const { docListeners } = stubDom([row]);
+  const app = require('../../js/app.js');
+  app.start();
+  itemRenderCalls = 0; railRenderCalls = 0;
+
+  docListeners['s1:strike']({ detail: { id: 'q1', letter: 'B' } });
+
+  assert.equal(itemRenderCalls, 0, 'rebuilding the item would destroy stem highlights');
+  assert.equal(railRenderCalls, 1);
+  assert.equal(row.classList.contains('struck'), true, 'the row must flip to struck in place');
+  assert.equal(row._btn.pressedAttr, 'true', 'aria-pressed must flip in place');
+});
+
+test('navigating DOES re-render the item', () => {
+  stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  itemRenderCalls = 0; railRenderCalls = 0; headerSetCounterCalls = 0;
+
+  app.go(1);
+
+  assert.equal(itemRenderCalls, 1,
+    'the spy must be able to observe a render, or the 0-render assertions above prove nothing');
+  assert.equal(railRenderCalls, 1);
+  assert.equal(headerSetCounterCalls, 1);
+});

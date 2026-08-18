@@ -58,8 +58,9 @@
     });
     document.addEventListener("s1:strike", function (e) {
       S1.state.toggleStrikeout(e.detail.id, e.detail.letter);
-      var row = els.item.querySelector(
-        '.its-item-tr[data-letter="' + e.detail.letter + '"]');
+      var row = Array.prototype.find.call(
+        els.item.querySelectorAll('.its-item-tr'),
+        function (el) { return el.dataset.letter === e.detail.letter; });
       if (row) {
         var on = S1.state.isStruck(e.detail.id, e.detail.letter);
         row.classList.toggle("struck", on);
