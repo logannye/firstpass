@@ -43,6 +43,8 @@ const body =
   `(function (root) {\n` +
   `  "use strict";\n` +
   `  var PATHS = ${JSON.stringify(out, null, 2)};\n\n` +
+  `  // extraClass is interpolated unescaped — every call site passes an internal\n` +
+  `  // literal. Escape it here first if it ever derives from data or user input.\n` +
   `  function svg(name, extraClass) {\n` +
   `    var icon = PATHS[name];\n` +
   `    if (!icon) throw new Error("unknown icon: " + name);\n` +

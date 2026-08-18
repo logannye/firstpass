@@ -85,6 +85,8 @@
   }
 };
 
+  // extraClass is interpolated unescaped — every call site passes an internal
+  // literal. Escape it here first if it ever derives from data or user input.
   function svg(name, extraClass) {
     var icon = PATHS[name];
     if (!icon) throw new Error("unknown icon: " + name);
