@@ -31,20 +31,7 @@
   <script src="js/header.js"></script>
   <script src="js/footer.js"></script>
   <script src="js/item.js"></script>
-  <script>
-    // temporary bootstrap, replaced in Task 8 by S1.app.start()
-    var demo = [];
-    for (var i = 0; i < 20; i++) demo.push({ id: 'q' + i });
-    S1.rail.render(document.getElementById('leftnav'), demo, 0);
-    S1.header.render(document.getElementById('InfoPanelFrameID'));
-    S1.header.setCounter(0, 20, 1, 1);
-    S1.footer.render(document.getElementById('ControlPanelFrameID'));
-    // 1778s = 29:38, matching the clock digits in reference/step1-new-03.png
-    // (measured directly from the image) so the footer visual diff compares
-    // like digits against like digits instead of "--:--" vs "29:38".
-    S1.footer.setTimes(1778, 1778);
-    S1.item.render(document.getElementById('itemBody'), window.STEP1_QUESTIONS[0],
-      { struck: [], strikeoutVisible: true });
-  </script>
+  <script src="js/app.js"></script>
+  <script>S1.app.start();</script>
 </body>
 </html>
