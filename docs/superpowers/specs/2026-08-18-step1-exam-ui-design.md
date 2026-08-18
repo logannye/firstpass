@@ -153,13 +153,19 @@ One object, persisted to `localStorage` under `step1:session`:
 }
 ```
 
-Left-rail row state derives from this. The status dot is **always solid** — the
-dot is rendered **only while the item is unanswered** and removed once answered;
-its fill is `currentColor`, which resolves to black on normal rows and white on
-the selected row. (Measured on the live driver, not inferred from CSS: the
-`#625955` rules target `.incomplete`, a class this driver never applies.) Plus
-`marked` (red flag, rotated −21°) and `hasNote` (pencil). The final `li.key` row
-is a static legend for those symbols, not an answer key.
+Left-rail row state derives from this. The status dot is a solid `circle-fill`
+rendered **only while an item is unanswered**, and removed once it is answered —
+the dot marks what is left to do, not what is done. Its fill is `currentColor`,
+resolving to black on normal rows and white on the selected row.
+
+This was measured on the live driver rather than inferred from its stylesheet,
+after two wrong readings: answering an item flips its class to `answered` and
+empties `.navans` entirely. The `#625955` and `#A9BBC6` fill rules in
+`itd-inline.css` look authoritative but target `.incomplete`, a class the driver
+never applies to rail rows.
+
+Rows also carry `marked` (red flag, rotated −21°) and `hasNote` (pencil). The
+final `li.key` row is a static legend for those symbols, not an answer key.
 
 ## Features
 
