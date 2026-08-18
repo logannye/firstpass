@@ -48,3 +48,29 @@ test('stem text is escaped, not injected as markup', () => {
   assert.ok(!/<img/.test(html), 'stem must be escaped');
   assert.match(html, /&lt;img/);
 });
+
+test('option label and text are escaped, not injected as markup', () => {
+  const html = item.markup(
+    { id: 'x', stem: 'ok', options: [
+      { label: '<b>A', text: '<img src=x onerror=alert(1)>' }
+    ] },
+    { struck: [], strikeoutVisible: true });
+  assert.ok(!/<img/.test(html), 'option text must be escaped');
+  assert.ok(!/<b>A/.test(html), 'option label must be escaped');
+  assert.match(html, /&lt;img/);
+});
+
+test('a question id containing a quote cannot break out of an attribute', () => {
+  const html = item.markup(
+    { id: 'q" onload="evil()', stem: 'ok', options: [{ label: 'A', text: 'aa' }] },
+    { struck: [], strikeoutVisible: true });
+  // A raw (unescaped) `"` immediately before ` onload="` is what a real
+  // breakout looks like: it closes the name="..."/id="..." attribute early
+  // and opens onload="evil()" as a live attribute on the element. Escaped
+  // output still contains the literal substring "onload=" as harmless text
+  // (esc() only touches & < > " ', not the word itself) inside
+  // `&quot; onload=&quot;`, so a bare /onload=/ match can't tell a real
+  // breakout apart from safely-escaped text and fails on already-correct
+  // output. Check for the actual attack shape instead.
+  assert.ok(!html.includes('" onload="'), 'id must not escape its attribute context');
+});
