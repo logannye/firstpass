@@ -61,8 +61,22 @@ const countBy = (field) => QUESTIONS.reduce((acc, q) => {
   return acc;
 }, {});
 
-test('the block is 40 items', () => {
-  assert.equal(QUESTIONS.length, 40);
+// The bank, not a block. js/blockplan.js draws blocks of 10/20/30/40 from it;
+// what is asserted here is that the BANK itself is proportioned, so that every
+// draw starts from a conformant population.
+test('the bank is 120 items', () => {
+  assert.equal(QUESTIONS.length, 120);
+});
+
+// Every system must hold enough items to fill its seats in the largest block,
+// or blockplan.plan() cannot build one at all.
+test('every system holds enough items for the largest block', () => {
+  const counts = countBy('system');
+  const seats = apportion(SPEC.systems, 40);
+  for (const k of keysOf(SPEC.systems)) {
+    assert.ok((counts[k] || 0) >= seats[k],
+      `${k}: bank has ${counts[k] || 0}, a 40-item block needs ${seats[k]}`);
+  }
 });
 
 test('every item is well formed and uniquely identified', () => {
@@ -179,3 +193,128 @@ for (const [dimension, table, field] of [
     });
   }
 }
+
+// --- no two items testing the same thing ------------------------------------
+//
+// At 120 items written over a short span, the likeliest defect is not a wrong
+// answer — it is two items testing one fact in different words. That is
+// invisible in review (nobody reads 120 stems side by side) and obvious to a
+// reader who draws both into one block.
+
+const norm = (t) => String(t).toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+test('no two items in the same system share a keyed answer', () => {
+  const seen = new Map();
+  const clashes = [];
+  for (const q of QUESTIONS) {
+    const answer = q.options.find((o) => o.label === q.answer);
+    const key = `${q.system}|${norm(answer.text)}`;
+    if (seen.has(key)) clashes.push(`${seen.get(key)} and ${q.id}: "${answer.text}" (${q.system})`);
+    seen.set(key, q.id);
+  }
+  assert.deepEqual(clashes, [], `duplicate keyed answers:\n  ${clashes.join('\n  ')}`);
+});
+
+// Shared BOILERPLATE is correct here and must not be flagged: "which of the
+// following is the most likely diagnosis" and "comes to the emergency
+// department because of" are the exam's own scaffolding, and every item is
+// supposed to use it. A word-run check flags exactly that and nothing else —
+// the first version of this test reported five such runs and zero real
+// duplicates.
+//
+// What actually distinguishes two items is their RARE words. Rarity is
+// computed from this bank, not from a hand-written stoplist: a word carried by
+// at most three stems is doing content work, and two items sharing a pile of
+// them are testing the same thing.
+test('no two items overlap heavily in their content-bearing words', () => {
+  const docFreq = new Map();
+  const wordsOf = (q) => new Set(norm(q.stem).split(' ').filter((x) => x.length > 3));
+  const sets = QUESTIONS.map((q) => ({ id: q.id, words: wordsOf(q) }));
+  for (const { words } of sets) for (const w of words) docFreq.set(w, (docFreq.get(w) || 0) + 1);
+
+  const rare = sets.map(({ id, words }) => ({
+    id, rare: new Set([...words].filter((w) => docFreq.get(w) <= 3)),
+  }));
+
+  const pairs = [];
+  for (let i = 0; i < rare.length; i++) {
+    for (let j = i + 1; j < rare.length; j++) {
+      const shared = [...rare[i].rare].filter((w) => rare[j].rare.has(w));
+      if (shared.length >= 8) {
+        pairs.push(`${rare[i].id} and ${rare[j].id} share ${shared.length}: ${shared.slice(0, 8).join(', ')}`);
+      }
+    }
+  }
+  assert.deepEqual(pairs, [], `items appear to test the same material:\n  ${pairs.join('\n  ')}`);
+});
+
+// The threshold above is only meaningful if it is well clear of what
+// independently written items actually share. Report the real maximum so a
+// later reader can see the headroom rather than trust the number 8.
+test('the rare-word overlap threshold has real headroom', () => {
+  const docFreq = new Map();
+  const sets = QUESTIONS.map((q) => new Set(norm(q.stem).split(' ').filter((x) => x.length > 3)));
+  for (const words of sets) for (const w of words) docFreq.set(w, (docFreq.get(w) || 0) + 1);
+  const rare = sets.map((words) => new Set([...words].filter((w) => docFreq.get(w) <= 3)));
+  let max = 0;
+  for (let i = 0; i < rare.length; i++) {
+    for (let j = i + 1; j < rare.length; j++) {
+      max = Math.max(max, [...rare[i]].filter((w) => rare[j].has(w)).length);
+    }
+  }
+  assert.ok(max < 8, `the closest pair already shares ${max} rare words — the gate has no headroom left`);
+  console.log(`    rare-word overlap: worst pair shares ${max}, gate fires at 8`);
+});
+
+// The real exam orders options alphabetically (or numerically, where they are
+// numbers), which is what makes the position of the correct answer arbitrary
+// rather than a choice the item writer makes.
+test('options are ordered alphabetically, or numerically where numeric', () => {
+  const wrong = [];
+  for (const q of QUESTIONS) {
+    const texts = q.options.map((o) => o.text.replace(/^[^A-Za-z0-9]+/, ''));
+    if (texts.every((t) => /^[-−]?\d/.test(t))) continue;      // numeric options keep numeric order
+    const sorted = [...texts].sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
+    if (texts.join('|') !== sorted.join('|')) wrong.push(q.id);
+  }
+  assert.deepEqual(wrong, [], `options not in alphabetical order: ${wrong.join(', ')}`);
+});
+
+test('no item repeats an option within itself', () => {
+  const bad = [];
+  for (const q of QUESTIONS) {
+    const texts = q.options.map((o) => norm(o.text));
+    if (new Set(texts).size !== texts.length) bad.push(q.id);
+  }
+  assert.deepEqual(bad, [], `items with a duplicated option: ${bad.join(', ')}`);
+});
+
+// A bank whose keyed answers clustered on one letter would let a reader score
+// above chance without reading anything.
+test('keyed answers are spread across all five option letters', () => {
+  const counts = countBy('answer');
+  for (const letter of ['A', 'B', 'C', 'D', 'E']) {
+    const n = counts[letter] || 0;
+    assert.ok(n >= QUESTIONS.length * 0.12 && n <= QUESTIONS.length * 0.30,
+      `answer ${letter} is keyed ${n} times in ${QUESTIONS.length} items ` +
+      `(${(100 * n / QUESTIONS.length).toFixed(1)}%) — under alphabetical ordering the ` +
+      `correct answer's position is arbitrary, so each letter should carry roughly a fifth. ` +
+      `A bank that under-uses a letter teaches a heuristic the real exam does not reward.`);
+  }
+});
+
+// An item whose stem already contains its keyed answer tests reading, not
+// medicine. Three of the first 120 did — q41 named the finding it then asked
+// for, q99 reported the very analyte it asked the reader to name — and none of
+// the structural checks above could see it.
+test('no stem gives away its own keyed answer', () => {
+  const cued = [];
+  for (const q of QUESTIONS) {
+    const answer = q.options.find((o) => o.label === q.answer).text;
+    const core = norm(answer).replace(/^(the|a|an) /, '');
+    // Short answers ("Gout", "Type III") legitimately recur in a stem's
+    // differential or units; only a substantial phrase is a real giveaway.
+    if (core.length > 14 && norm(q.stem).includes(core)) cued.push(`${q.id}: "${answer}"`);
+  }
+  assert.deepEqual(cued, [], `stems containing their own answer:\n  ${cued.join('\n  ')}`);
+});

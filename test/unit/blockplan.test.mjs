@@ -1,4 +1,8 @@
-// Gates js/blockplan.js — the apportioned subset a launcher size selects.
+// Gates js/blockplan.js — the stratified random block a launcher size selects.
+//
+// Selection is now RANDOM, so every invariant below is checked across many
+// seeds rather than on one block. A single-block assertion would be satisfied
+// by a lucky draw; these are properties of the sampler, not of one sample.
 //
 // The claim being gated is deliberately weaker than the 40-item set's, and
 // the weakening is arithmetic rather than a concession:
@@ -93,65 +97,100 @@ test('apportion() does not depend on the order the table lists its cells', () =>
 
 // --- the block ---------------------------------------------------------------
 
+const SEEDS = Array.from({ length: 200 }, (_, i) => i + 1);
+const blocksFor = (n) => SEEDS.map((seed) => blockplan.plan(BANK, n, SPEC, blockplan.seededRng(seed)));
+
 for (const n of SIZES) {
-  test(`a ${n}-item block is exactly ${n} distinct items drawn from the bank`, () => {
-    const block = blockplan.plan(BANK, n, SPEC);
-    assert.equal(block.length, n);
-    assert.equal(new Set(block.map((q) => q.id)).size, n, 'no item may appear twice');
+  test(`every ${n}-item block is exactly ${n} distinct items drawn from the bank`, () => {
     const bankIds = new Set(BANK.map((q) => q.id));
-    for (const q of block) assert.ok(bankIds.has(q.id), `${q.id} is not in the bank`);
+    for (const block of blocksFor(n)) {
+      assert.equal(block.length, n);
+      assert.equal(new Set(block.map((q) => q.id)).size, n, 'no item may appear twice');
+      for (const q of block) assert.ok(bankIds.has(q.id), `${q.id} is not in the bank`);
+    }
   });
 
-  test(`a ${n}-item block matches the system apportionment exactly`, () => {
-    const counts = countBy(blockplan.plan(BANK, n, SPEC), 'system');
+  test(`every ${n}-item block matches the system apportionment exactly`, () => {
     const want = blockplan.apportion(SPEC.systems, n);
-    for (const k of keysOf(SPEC.systems)) {
-      assert.equal(counts[k] || 0, want[k],
-        `${k}: block has ${counts[k] || 0}, apportionment of ${n} says ${want[k]}`);
+    for (const [i, block] of blocksFor(n).entries()) {
+      const counts = countBy(block, 'system');
+      for (const k of keysOf(SPEC.systems)) {
+        assert.equal(counts[k] || 0, want[k],
+          `seed ${SEEDS[i]}, ${k}: block has ${counts[k] || 0}, apportionment of ${n} says ${want[k]}`);
+      }
     }
   });
 
   for (const [dim, field] of [['systems', 'system'], ['competencies', 'competency']]) {
-    test(`every ${field} cell in a ${n}-item block is in range, or impossible at ${n}`, () => {
-      const counts = countBy(blockplan.plan(BANK, n, SPEC), field);
+    test(`every ${field} cell is in range, or impossible at ${n} — across every seed`, () => {
       const wrong = [];
-      for (const k of keysOf(SPEC[dim])) {
-        const cell = SPEC[dim][k];
-        const got = counts[k] || 0;
-        const ok = feasible(cell, n);
-        if (ok.length === 0) continue;             // no integer can satisfy it at this n
-        const pct = (100 * got) / n;
-        if (pct < cell.min || pct > cell.max) {
-          wrong.push(`${k}: ${got}/${n} = ${pct.toFixed(1)}%, range ${cell.min}-${cell.max}%, ` +
-                     `and ${ok.join('/')} item(s) WOULD have satisfied it`);
+      for (const [i, block] of blocksFor(n).entries()) {
+        const counts = countBy(block, field);
+        for (const k of keysOf(SPEC[dim])) {
+          const cell = SPEC[dim][k];
+          const ok = feasible(cell, n);
+          if (ok.length === 0) continue;           // no integer can satisfy it at this n
+          const got = counts[k] || 0;
+          const pct = (100 * got) / n;
+          if (pct < cell.min || pct > cell.max) {
+            wrong.push(`seed ${SEEDS[i]} ${k}: ${got}/${n} = ${pct.toFixed(1)}%, ` +
+                       `range ${cell.min}-${cell.max}%, and ${ok.join('/')} WOULD have satisfied it`);
+          }
         }
       }
-      assert.deepEqual(wrong, [], `missed a satisfiable cell:\n  ${wrong.join('\n  ')}`);
+      assert.deepEqual(wrong.slice(0, 5), [], `missed a satisfiable cell:\n  ${wrong.slice(0, 5).join('\n  ')}`);
     });
   }
 
-  test(`a ${n}-item block keeps the bank's interleaved order`, () => {
-    const block = blockplan.plan(BANK, n, SPEC);
-    const rank = new Map(BANK.map((q, i) => [q.id, i]));
-    for (let i = 1; i < block.length; i++) {
-      assert.ok(rank.get(block[i].id) > rank.get(block[i - 1].id),
-        `${block[i].id} follows ${block[i - 1].id} in the block but precedes it in the bank`);
+  test(`no ${n}-item block runs the same system twice in a row`, () => {
+    for (const [i, block] of blocksFor(n).entries()) {
+      const runs = block.filter((q, j) => j > 0 && q.system === block[j - 1].system);
+      assert.deepEqual(runs.map((q) => `${q.id} (${q.system})`), [],
+        `seed ${SEEDS[i]}: consecutive items from one system read as a block that marches by subject`);
     }
   });
 
-  test(`a ${n}-item block does not run the same system twice in a row`, () => {
-    const block = blockplan.plan(BANK, n, SPEC);
-    const runs = block.filter((q, i) => i > 0 && q.system === block[i - 1].system);
-    assert.deepEqual(runs.map((q) => `${q.id} (${q.system})`), [],
-      'consecutive items from one system read as a block that marches by subject');
+  // Without this, a sampler that ignored its rng entirely would satisfy every
+  // assertion above — the distribution would be perfect and the block would
+  // be the same one every time.
+  test(`${n}-item blocks actually differ between seeds`, () => {
+    const sigs = new Set(blocksFor(n).map((b) => b.map((q) => q.id).join(',')));
+    assert.ok(sigs.size > SEEDS.length * 0.9,
+      `only ${sigs.size} distinct blocks from ${SEEDS.length} seeds — the draw is barely random`);
+    const orders = new Set(blocksFor(n).map((b) => b.map((q) => q.system).join(',')));
+    assert.ok(orders.size > 1, 'every block is in the same system order');
   });
 
-  test(`plan(${n}) is deterministic — same bank, same block`, () => {
-    const a = blockplan.plan(BANK, n, SPEC).map((q) => q.id);
-    const b = blockplan.plan(BANK, n, SPEC).map((q) => q.id);
-    assert.deepEqual(a, b);
+  test(`the same seed always yields the same ${n}-item block`, () => {
+    const a = blockplan.plan(BANK, n, SPEC, blockplan.seededRng(99)).map((q) => q.id);
+    const b = blockplan.plan(BANK, n, SPEC, blockplan.seededRng(99)).map((q) => q.id);
+    assert.deepEqual(a, b, 'a fixed seed must be reproducible or no test here can be trusted');
   });
 }
+
+// Variety has to reach the whole bank, not just a favoured corner of it: a
+// sampler that always drew the first k items of each system would pass the
+// distribution checks and quietly make most of the bank unreachable.
+test('across 200 blocks of 40, every item in the bank gets drawn at least once', () => {
+  const seen = new Set();
+  for (const block of blocksFor(40)) for (const q of block) seen.add(q.id);
+  const missing = BANK.map((q) => q.id).filter((id) => !seen.has(id));
+  assert.deepEqual(missing, [], `never drawn in 200 blocks: ${missing.join(', ')}`);
+});
+
+test('plan() refuses a bank that cannot fill a system\'s seats', () => {
+  const thin = BANK.filter((q) => q.system !== 'cardiovascular');
+  assert.throws(() => blockplan.plan(thin, 40, SPEC, blockplan.seededRng(1)),
+    /system cardiovascular needs 4 .* bank has 0/);
+});
+
+test('the default rng is Math.random, so the app gets a fresh block without asking', () => {
+  const real = Math.random;
+  let calls = 0;
+  Math.random = () => { calls++; return real(); };
+  try { blockplan.plan(BANK, 20, SPEC); } finally { Math.random = real; }
+  assert.ok(calls > 0, 'plan() must fall back to Math.random when no rng is supplied');
+});
 
 // The "or impossible" escape hatch above is only honest if impossibility is
 // rare and real. Pin which cells it actually excuses, so that widening it —
@@ -202,7 +241,7 @@ test('the clock is 90 seconds per item — the driver\'s rate under both formats
 // --- refusals ----------------------------------------------------------------
 
 test('plan() refuses input it cannot honour rather than returning a short block', () => {
-  assert.throws(() => blockplan.plan(BANK, 41, SPEC), /bank of 40/);
+  assert.throws(() => blockplan.plan(BANK, 121, SPEC), /bank of 120/);
   assert.throws(() => blockplan.plan(BANK, 0, SPEC), /positive whole number/);
   assert.throws(() => blockplan.plan(BANK, 2.5, SPEC), /positive whole number/);
   assert.throws(() => blockplan.plan(BANK, 10, null), /spec with systems and competencies/);

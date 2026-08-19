@@ -40,7 +40,11 @@
   // claim. See js/blockplan.js and test/unit/blockplan.test.mjs.
   function fullySpecified(spec, n) {
     return ["systems", "competencies"].every(function (dim) {
-      return Object.keys(spec[dim]).every(function (k) {
+      return Object.keys(spec[dim]).filter(function (k) {
+        // The reference JSON carries _-prefixed notes alongside the cells;
+        // treating one as a cell makes every size look unsatisfiable, silently.
+        return k.charAt(0) !== "_";
+      }).every(function (k) {
         var cell = spec[dim][k];
         for (var c = 0; c <= n; c++) {
           var pct = (100 * c) / n;

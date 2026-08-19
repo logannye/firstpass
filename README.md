@@ -60,15 +60,35 @@ Cells no integer can satisfy, by size (computed in
 | 20 | Human Development, Social Sciences, Communication |
 | 10 | 7 of the 15 cells |
 
-Shorter blocks are drawn by `js/blockplan.js`: apportion the size over the
-system table by largest remainder, then fill those seats from the bank while
-steering the competency mix toward its own apportionment. The system quota is
-held exactly; competency is the one allowed to drift, because the two cannot
-both be guaranteed from a fixed bank — that is matrix rounding, not
-one-dimensional apportionment. Measured: competency also lands exactly at 30
-and 40, and is off by one at 10 and 20, where its target is itself
-unsatisfiable. Selection is deterministic — the same size always yields the
-same block.
+**Every block is a different block.** `js/blockplan.js` draws each one at
+random from the 120-item bank, and two blocks of the same size will not hold
+the same items. The distribution survives that because the randomness is
+**confined inside each stratum**:
+
+1. Apportion the size over the system table by largest remainder — exact.
+2. Draw that many items at random from each system's own pool.
+3. Repair the competency mix by swapping *within* a system. Every swap is
+   intra-system, so step 3 cannot disturb step 1.
+4. Arrange the block so no two consecutive items share a system.
+
+Plain random sampling would not hold. At 40 items the Diagnosis count has a
+standard deviation of about 2.6 against a permitted window of 8–10 items, so an
+unrepaired draw lands outside its published range more often than not. Step 3
+is what makes "randomised *and* faithful" true rather than approximately true.
+
+The system quota is held exactly; competency is the one allowed to move,
+because the two cannot both be guaranteed from a fixed bank — that is matrix
+rounding, not one-dimensional apportionment. Repair aims at the published
+**range**, not at the apportionment, and the difference matters: at 10 items
+the single Biostatistics seat forces a Practice-based Learning item into the
+block, leaving Medical Knowledge and Diagnosis 8 seats for targets summing to
+9. Repairing toward the apportionment leaves Diagnosis at 1 (10%, outside its
+20–25%); repairing toward the range puts it on 2 (20%, inside). Same distance
+from the apportionment, and only one of the two blocks conforms.
+
+`plan()` takes an optional random source, so tests pin a block with a seed
+while the app gets a fresh one. Nothing needs to persist: a reloaded block is
+restored from its stored item ids, so resume is the same block for free.
 
 **Getting back.** A reload resumes the block in progress; the launcher only
 appears when there is none. **End Block** — the driver's own control — now
@@ -80,36 +100,37 @@ and neither disturbs your theme, zoom or strikeout setting.
 
 ## The question set
 
-`data/questions.js` ships a bank of 40 original items whose subject-matter mix
+`data/questions.js` ships a bank of 120 original items whose subject-matter mix
 is proportioned to the **published USMLE Step 1 test specifications** — the
 percentage ranges recorded, with source URLs and a retrieval date, in
 `reference/step1-specifications.json`.
 
 The counts are not hand-chosen. They are the largest-remainder apportionment
-of 40 seats over each specification table's range midpoints, and
+of 120 seats over each specification table's range midpoints, and
 `test/unit/questions.test.mjs` recomputes that apportionment from the JSON and
-checks the file against it. Every cell lands inside its published range:
+checks the file against it. Every cell lands inside its published range, so
+every block drawn from the bank starts from a conformant population:
 
 | System | n | % | published |
 |---|---:|---:|---|
-| Human Development | 1 | 2.5 | 1–3 |
-| Blood & Lymphoreticular/Immune Systems | 4 | 10.0 | 9–13 |
-| Behavioral Health & Nervous Systems/Special Senses | 5 | 12.5 | 10–14 |
-| Musculoskeletal, Skin & Subcutaneous Tissue | 4 | 10.0 | 8–12 |
-| Cardiovascular System | 4 | 10.0 | 7–11 |
-| Respiratory & Renal/Urinary Systems | 5 | 12.5 | 11–15 |
-| Gastrointestinal System | 3 | 7.5 | 6–10 |
-| Reproductive & Endocrine Systems | 5 | 12.5 | 12–16 |
-| Multisystem Processes & Disorders | 4 | 10.0 | 8–12 |
-| Biostatistics & Epidemiology/Population Health | 2 | 5.0 | 4–6 |
-| Social Sciences: Communication and Interpersonal Skills | 3 | 7.5 | 6–9 |
+| Human Development | 2 | 1.7 | 1–3 |
+| Blood & Lymphoreticular/Immune Systems | 13 | 10.8 | 9–13 |
+| Behavioral Health & Nervous Systems/Special Senses | 14 | 11.7 | 10–14 |
+| Musculoskeletal, Skin & Subcutaneous Tissue | 12 | 10.0 | 8–12 |
+| Cardiovascular System | 11 | 9.2 | 7–11 |
+| Respiratory & Renal/Urinary Systems | 15 | 12.5 | 11–15 |
+| Gastrointestinal System | 9 | 7.5 | 6–10 |
+| Reproductive & Endocrine Systems | 17 | 14.2 | 12–16 |
+| Multisystem Processes & Disorders | 12 | 10.0 | 8–12 |
+| Biostatistics & Epidemiology/Population Health | 6 | 5.0 | 4–6 |
+| Social Sciences: Communication and Interpersonal Skills | 9 | 7.5 | 6–9 |
 
 | Physician task / competency | n | % | published |
 |---|---:|---:|---|
-| Medical Knowledge: Applying Foundational Science Concepts | 26 | 65.0 | 60–70 |
-| Patient Care: Diagnosis | 9 | 22.5 | 20–25 |
-| Communication and Interpersonal Skills | 3 | 7.5 | 6–9 |
-| Practice-based Learning & Improvement | 2 | 5.0 | 4–6 |
+| Medical Knowledge: Applying Foundational Science Concepts | 78 | 65.0 | 60–70 |
+| Patient Care: Diagnosis | 27 | 22.5 | 20–25 |
+| Communication and Interpersonal Skills | 9 | 7.5 | 6–9 |
+| Practice-based Learning & Improvement | 6 | 5.0 | 4–6 |
 
 The specifications' third table (Discipline) is recorded in the JSON but
 deliberately **not** gated: the USMLE states Step 1 items are written to be
@@ -150,10 +171,19 @@ window.STEP1_QUESTIONS = [
 ```
 
 `system` and `competency` are what the distribution gate reads. If you replace
-the set with your own items, either tag them the same way or drop
-`test/unit/questions.test.mjs` — it asserts a 40-item set proportioned to the
+the bank with your own items, either tag them the same way or drop
+`test/unit/questions.test.mjs` — it asserts a bank proportioned to the
 published ranges, and it will fail loudly rather than quietly stop meaning
 anything.
+
+Options are ordered **alphabetically** (numerically where they are numbers),
+which is the real exam's convention and is what makes the position of the
+correct answer arbitrary rather than an authorial choice. That is gated, as is
+the spread of keyed answers across the five letters: a bank that under-uses a
+letter teaches a heuristic the real exam does not reward. The bank is also
+checked for near-duplicates by **rare-word overlap** — words carried by at most
+three stems — rather than by shared phrases, because shared phrases here are
+the exam's own boilerplate and are supposed to recur.
 
 ## Lab Values data
 

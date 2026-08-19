@@ -72,6 +72,13 @@
   function enterExam() {
     document.getElementById("launcher").hidden = true;
     document.getElementById("mainUI").hidden = false;
+    // A previous block may have left its "this block has ended" panel over the
+    // item area (js/modals.js). Take it back off before rendering into the
+    // frame it covers, or the new block renders underneath it.
+    var ended = document.getElementById("blockEnded");
+    if (ended) ended.remove();
+    var frame = document.getElementById("ElementDisplayFrameID");
+    if (frame) frame.hidden = false;
     refresh();
     var st = S1.state.get();
     S1.footer.setTimes(st.blockSecondsRemaining, st.daySecondsRemaining);
@@ -103,9 +110,13 @@
     if (!ids) return false;
     var byId = {};
     bank().forEach(function (q) { byId[q.id] = q; });
-    var block = [];
+    var block = [], seen = {};
     for (var i = 0; i < ids.length; i++) {
-      if (!byId[ids[i]]) return false;
+      // Unknown id, or the same item twice: either means the stored session no
+      // longer describes a block this bank can build, so offer the launcher
+      // rather than resume something malformed.
+      if (!byId[ids[i]] || seen[ids[i]]) return false;
+      seen[ids[i]] = true;
       block.push(byId[ids[i]]);
     }
     S1.state.create(block);
@@ -275,6 +286,10 @@
     document.addEventListener("s1:blockended", function () {
       var back = document.getElementById("backToStart");
       if (back) back.addEventListener("click", enterLauncher);
+      // "You will not be able to revisit the questions" — so the rail must
+      // stop offering them. Without this its rows stay live over a block that
+      // no longer exists in state.
+      S1.rail.render(els.rail, [], -1);
     });
 
     if (resumable) enterExam(); else enterLauncher();

@@ -206,17 +206,36 @@
 
   // reference/itd-dom.html:452,458,470 — ending a block (by choice or by
   // time expiring) finalizes it: "you will not be able to revisit the
-  // questions". This build's equivalent is replacing MainContainerID's
-  // content and stopping the timer, rather than actually locking further
-  // state mutation (there is nowhere else to navigate to in this replica).
+  // questions". This build's equivalent is covering the item area and
+  // stopping the timer, rather than actually locking further state mutation
+  // (there is nowhere else to navigate to in this replica).
+  //
+  // COVERING, not replacing. This used to overwrite #MainContainerID's
+  // innerHTML, which destroyed #itemBody and #labsPane along with it — and
+  // js/app.js caches #itemBody from start(). Ending a block, returning to the
+  // launcher and beginning another therefore rendered the new block into a
+  // detached node: the exam pane stayed on "This block has ended" while state
+  // reported 20 live items. Nothing threw, so nothing noticed.
   function endBlock() {
     root.S1.timer.stop();
     var answered = Object.keys(root.S1.state.get().answers).length;
     var total = root.S1.state.count();
-    document.getElementById("MainContainerID").innerHTML =
-      '<div id="blockEnded"><h1>This block has ended.</h1>' +
+    var main = document.getElementById("MainContainerID");
+    var frame = document.getElementById("ElementDisplayFrameID");
+    if (frame) frame.hidden = true;
+    var labs = document.getElementById("labsPane");
+    if (labs) labs.hidden = true;
+    var panel = document.getElementById("blockEnded");
+    if (!panel) {
+      panel = document.createElement("div");
+      panel.id = "blockEnded";
+      main.appendChild(panel);
+    }
+    panel.hidden = false;
+    panel.innerHTML =
+      '<h1>This block has ended.</h1>' +
       '<p>Answered ' + answered + ' of ' + total + ' items.</p>' +
-      '<p><button id="backToStart" type="button">Return to Start Screen</button></p></div>';
+      '<p><button id="backToStart" type="button">Return to Start Screen</button></p>';
     // A block that has ended must not be resumable: without clearing the
     // saved session, the next load would restore this finished block instead
     // of offering the launcher, and "you will not be able to revisit the

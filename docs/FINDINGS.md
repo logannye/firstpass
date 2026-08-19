@@ -113,6 +113,73 @@ impossible cells is pinned in its own assertion so widening the excuse shows
 up as a failure. Measured: 0 impossible cells at 40, 3 at 30, 3 at 20, 7 at
 10, and in every case the apportionment misses nothing that was reachable.
 
+**Ending a block must not overwrite a container something else is cached
+from.** `endBlock()` replaced `#MainContainerID`'s innerHTML, which destroyed
+`#itemBody` (cached by `js/app.js` at `start()`) and `#labsPane` (mounted there
+by `js/labs.js`). End a block, return to the launcher, begin another: the new
+block rendered into a DETACHED node. Nothing threw, nothing logged, the screen
+stayed on "This block has ended" while state reported 20 live items. It now
+COVERS the frame with an appended panel and `enterExam()` removes it.
+
+**A test that stops at the screen it was checking will miss what comes next.**
+The End Block test ended a block, returned to the launcher, asserted the right
+screen was up — and passed throughout the bug above. Ending a block is only
+really tested by *starting another one*. Three assertions were added for that,
+and all three fail against the innerHTML version.
+
+**Sweep for cueing, do not spot-check it.** Three of 120 items contained their
+own keyed answer in the stem — q41 described the finding it then asked the
+reader to name, q99 reported the very analyte it asked for. Every structural
+gate passed them. A one-line sweep (does the stem contain its answer?) found
+all three at once and is now a gate.
+
+**Randomness has to be confined inside the strata, not applied to the bank.**
+Drawing N items at random from a 120-item bank preserves the published mix only
+on average: at N=40 the Diagnosis count has an SD of about 2.6 against a
+permitted window of 8-10 items, so an unrepaired draw is outside its range more
+often than not. `js/blockplan.js` fixes how many items each system contributes
+and randomises only WHICH of that system's items are drawn, so no draw can
+cross a stratum boundary. Every repair swap is intra-system for the same
+reason.
+
+**Repair aims at the RANGE, not at the apportionment, and the difference is
+not cosmetic.** At N=10 the competency apportionment is MK 7 / Dx 2 / comm 1 /
+PBLI 0, but the single Biostatistics seat forces a PBLI item into the block, so
+MK and Dx have 8 seats between them for targets summing to 9 — one must miss.
+Repairing toward the apportionment leaves Dx at 1 (10%, OUTSIDE its published
+20-25%) with MK exactly on 7. Repairing toward the range puts Dx on 2 (20%,
+inside) and MK on 6 (60%, also inside). Identical distance from the
+apportionment; one block conforms and the other does not. The score function is
+lexicographic — out-of-range first, off-target second — so repair can never
+trade conformance away for a better-looking apportionment.
+
+**A randomness gate needs a "did it actually vary" assertion.** Every
+distribution check in `test/unit/blockplan.test.mjs` would pass a sampler that
+ignored its rng entirely: the mix would be perfect and the block identical
+every time. There is an explicit assertion that 200 seeds give >90% distinct
+blocks, and another that 200 blocks of 40 collectively touch every item in the
+bank — a sampler always taking the first k of each system would satisfy every
+other check while making most of the bank unreachable.
+
+**A duplicate-detector keyed on shared PHRASES finds only boilerplate.** The
+first version flagged five pairs, all of them the exam's own scaffolding
+("which of the following is the most likely diagnosis", "comes to the emergency
+department because of") — text every item is supposed to share. The working
+version measures overlap in RARE words, with rarity computed from the bank
+itself (carried by at most three stems) rather than from a hand-written
+stoplist. Worst real pair shares 5; the gate fires at 8, and a second test
+prints the real maximum so the headroom is visible rather than asserted.
+
+**An alphabetically ordered bank can still have a biased answer key.** The real
+exam orders options alphabetically, which is what makes the correct answer's
+position arbitrary. 102 of the first 120 items here already did — and E was
+still keyed only 7 times (5.8%) against an expected 20%, because the correct
+answers systematically started with early letters. That is a bank that teaches
+"E is rarely right", which the real exam does not reward. Fixed by rephrasing
+13 distractors (several pure rewordings that lose nothing) so the keyed answer
+lands on E as often as ordering would produce naturally: now 14.2-25.8% across
+the five letters. Both the ordering convention and the letter spread are gated.
+
 **System is held exactly; competency is allowed to drift.** A block cannot
 guarantee both dimensions out of a fixed bank — that is a matrix-rounding
 problem, not a one-dimensional apportionment. `js/blockplan.js` apportions

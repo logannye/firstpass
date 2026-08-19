@@ -90,17 +90,17 @@
     return parsed.ids;
   }
 
-  // Start a fresh block over `qs`, with `seconds` on both clocks. Deliberately
-  // built on create() (which installs a blank state) rather than mutating the
-  // current one: beginning a block must not inherit answers, marks, notes or
-  // a part-spent clock from whatever came before it.
   // Display preferences are not block state. Every transition between blocks
   // goes through create(), which installs a blank state — so without carrying
   // these across, choosing a dark theme and then starting, abandoning or
   // ending a block would silently put it back to light. Named rather than
   // inlined because THREE transitions need it and the first version of this
   // only remembered one of them.
-  var PREFS = ["theme", "zoom", "strikeoutVisible", "strictProctoring"];
+  // blockSize is in here for a different reason from the rest: it is not a
+  // display setting, it is the launcher's memory of the length the reader last
+  // chose, so that returning to the launcher preselects it (js/launcher.js).
+  // Without it, abandoning a 20-item block offered 40 on the way back.
+  var PREFS = ["theme", "zoom", "strikeoutVisible", "strictProctoring", "blockSize"];
 
   function capturePrefs() {
     if (!s) return null;
@@ -111,6 +111,10 @@
 
   function restorePrefs(prefs) { if (prefs) Object.assign(s, prefs); }
 
+  // Start a fresh block over `qs`, with `seconds` on both clocks. Deliberately
+  // built on create() (which installs a blank state) rather than mutating the
+  // current one: beginning a block must not inherit answers, marks, notes or a
+  // part-spent clock from whatever came before it.
   function beginBlock(qs, seconds) {
     var prefs = capturePrefs();
     create(qs);

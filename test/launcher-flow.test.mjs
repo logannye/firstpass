@@ -86,19 +86,42 @@ for (const n of SIZES) {
   });
 }
 
-test('the block Begin builds is the apportioned one, not the first N of the bank', async () => {
+test('Begin builds a block whose system mix is the apportionment, not the head of the bank', async () => {
   await page.check('#size20');
   await page.click('#beginBlock');
   await page.waitForSelector('.ITSStemText');
 
-  const got = await page.evaluate(() => S1.state.railItems().map((r) => r.id));
-  const want = await page.evaluate(() =>
-    S1.blockplan.plan(window.STEP1_QUESTIONS, 20, window.STEP1_SPEC).map((q) => q.id));
-  const firstN = await page.evaluate(() => window.STEP1_QUESTIONS.slice(0, 20).map((q) => q.id));
+  const got = await page.evaluate(() => {
+    const ids = S1.state.railItems().map((r) => r.id);
+    const byId = Object.fromEntries(window.STEP1_QUESTIONS.map((q) => [q.id, q]));
+    const counts = {};
+    for (const id of ids) counts[byId[id].system] = (counts[byId[id].system] || 0) + 1;
+    return { ids, counts };
+  });
+  const want = await page.evaluate(() => S1.blockplan.apportion(window.STEP1_SPEC.systems, 20));
+  assert.deepEqual(got.counts, Object.fromEntries(Object.entries(want).filter(([, v]) => v > 0)),
+    'the block\'s system mix must be the apportionment of 20');
 
-  assert.deepEqual(got, want, 'the block must be js/blockplan.js\'s apportioned subset');
-  assert.notDeepEqual(got, firstN,
-    'setup: if the apportioned block and the first 20 coincide, this assertion proves nothing');
+  const firstN = await page.evaluate(() => window.STEP1_QUESTIONS.slice(0, 20).map((q) => q.id));
+  assert.notDeepEqual(got.ids, firstN, 'the block must not simply be the head of the bank');
+});
+
+// The point of this change: two blocks of the same size are different blocks.
+test('two blocks of the same size draw different items', async () => {
+  const idsOf = async () => {
+    await page.check('#size20');
+    await page.click('#beginBlock');
+    await page.waitForSelector('.ITSStemText');
+    const ids = await page.evaluate(() => S1.state.railItems().map((r) => r.id));
+    await page.click('#Tools');
+    await page.click('.tools-menu__item[data-action="restart"]');
+    await page.waitForSelector('#beginBlock');
+    return ids;
+  };
+  const runs = [await idsOf(), await idsOf(), await idsOf()];
+  const distinct = new Set(runs.map((r) => r.join(',')));
+  assert.ok(distinct.size > 1,
+    `three consecutive 20-item blocks were identical — the draw is not random in the real app`);
 });
 
 test('a reload resumes the block in progress rather than returning to the launcher', async () => {
@@ -155,6 +178,89 @@ test('End Block finishes the block, and its Return to Start Screen goes back', a
   await page.reload();
   await page.waitForSelector('#beginBlock');
   assert.deepEqual(await screens(), { launcher: true, exam: false });
+});
+
+// The End Block test above returned to the launcher and checked the SCREEN,
+// then stopped — so it passed while ending a block left the exam permanently
+// broken. endBlock() used to overwrite #MainContainerID, destroying #itemBody,
+// which js/app.js caches from start(); the next block rendered into a detached
+// node with nothing thrown and nothing logged. The screen said "This block has
+// ended" while state reported 20 live items. Ending a block is only really
+// tested by starting another one.
+test('a block started AFTER ending one actually renders', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+
+  await page.click('#EndBlock');
+  await page.click('.dialog button[data-action="end"]');
+  await page.waitForSelector('#blockEnded');
+  await page.click('#backToStart');
+  await page.waitForSelector('#beginBlock');
+
+  await page.check('#size20');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText', { timeout: 5000 });
+
+  const live = await page.evaluate(() => {
+    const stem = document.querySelector('#mainUI .ITSStemText');
+    return {
+      inDocument: !!stem && document.body.contains(stem),
+      visible: !!stem && stem.getBoundingClientRect().width > 0,
+      endedPanel: !!document.getElementById('blockEnded'),
+      items: S1.state.count(),
+      rail: document.querySelectorAll('#leftnav li[data-index]').length,
+    };
+  });
+  assert.equal(live.inDocument, true, 'the new block must render into the live document');
+  assert.ok(live.visible, 'the new block\'s stem must have layout, not be in a detached tree');
+  assert.equal(live.endedPanel, false, 'the previous block\'s ended panel must be gone');
+  assert.equal(live.items, 20);
+  assert.equal(live.rail, 20, 'the rail must show the new block');
+});
+
+// Lab Values lives inside #MainContainerID too, so the same overwrite took it
+// out. A block that ends and restarts must leave the tools working.
+test('the tool panels still work after a block has ended and another begun', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  await page.click('#EndBlock');
+  await page.click('.dialog button[data-action="end"]');
+  await page.waitForSelector('#blockEnded');
+  await page.click('#backToStart');
+  await page.waitForSelector('#beginBlock');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+
+  await page.click('#LabValues');
+  await page.waitForTimeout(200);
+  const labs = await page.evaluate(() => {
+    const el = document.getElementById('labsPane');
+    return { present: !!el, visible: !!el && !el.hidden && el.getBoundingClientRect().width > 0,
+             rows: document.querySelectorAll('#labsPane tr').length };
+  });
+  assert.equal(labs.present, true, '#labsPane must survive a block ending');
+  assert.ok(labs.visible, 'Lab Values must still open');
+  assert.ok(labs.rows > 20, `Lab Values must still have its table, got ${labs.rows} rows`);
+  await page.click('#LabValues');
+});
+
+// Ending a block finalizes it: "you will not be able to revisit the questions".
+test('the rail stops offering questions once the block has ended', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  assert.equal(await page.evaluate(() => document.querySelectorAll('#leftnav li[data-index]').length), 10);
+
+  await page.click('#EndBlock');
+  await page.click('.dialog button[data-action="end"]');
+  await page.waitForSelector('#blockEnded');
+
+  assert.equal(await page.evaluate(() => document.querySelectorAll('#leftnav li[data-index]').length), 0,
+    'rail rows must not stay live over a block that no longer exists');
+  assert.ok(await page.evaluate(() => !!document.getElementById('blockEnded')),
+    'the ended panel must still be up');
 });
 
 test('choosing a different size after a block starts a genuinely new one', async () => {
