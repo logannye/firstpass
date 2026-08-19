@@ -11,6 +11,16 @@
   --dialog-head:   #0A8CBD;
   --alert:         red;
 
+  /* 1vw as the ITEM sees it. The driver renders the item in an iframe, so
+     every `vw` in reference/itd-item-frame.txt resolves against that frame,
+     not against the 1280px window: reference/itd-measure.json's
+     `iframe#ElementDisplayFrame` measures 1169.47px wide, so 1vw = 11.6947px.
+     We render inline with no iframe, which is exactly why this cannot be
+     written as a literal `vw` — `56vw` here would resolve to 716.8px against
+     the window instead of the driver's 654.9px. Every item-column width is
+     calc()'d off this token so the citation survives in one place. */
+  --item-vw:     11.6947px;
+
   --rail-w:      104px;
   --rail-row-h:  20px;
   --navseq-w:    27px;
@@ -42,7 +52,20 @@ html.white-on-black {
   --row-alt:  #444;
 }
 
-html.zoom100 { --zoom: 1;    }
-html.zoom125 { --zoom: 1.25; }
-html.zoom150 { --zoom: 1.5;  }
-html.zoom200 { --zoom: 2;    }
+/* Two INDEPENDENT things move when the reader changes Resize Text, and the
+   driver moves them with two independent mechanisms:
+
+   --zoom      how much bigger the type gets. Ours; applied as `zoom` on
+               #itemBody (css/item.css). The driver's own text-scaling
+               mechanism is not in any captured file, so this stays as it was.
+   --item-cols how wide the text COLUMN gets, counted in item-frame vw.
+               56 / 66 / 80 / 98, straight off reference/itd-item-frame.txt:
+               2557-2560. NOT derivable from --zoom: the driver's ladder is
+               1x / 1.18x / 1.43x / 1.75x, not 1x / 1.25x / 1.5x / 2x. Before
+               this token existed the column was a single fixed percentage,
+               so raising the zoom made the line LENGTH shrink (measured:
+               567 -> 562 -> 557 -> 547px) while the driver widens it. */
+html.zoom100 { --zoom: 1;    --item-cols: 56; }
+html.zoom125 { --zoom: 1.25; --item-cols: 66; }
+html.zoom150 { --zoom: 1.5;  --item-cols: 80; }
+html.zoom200 { --zoom: 2;    --item-cols: 98; }
