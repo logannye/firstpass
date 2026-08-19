@@ -74,3 +74,29 @@ test('a question id containing a quote cannot break out of an attribute', () => 
   // output. Check for the actual attack shape instead.
   assert.ok(!html.includes('" onload="'), 'id must not escape its attribute context');
 });
+
+test('a blank line in the stem starts a new paragraph; a single newline is a break', () => {
+  const html = item.markup(
+    { id: 'x', stem: 'Serologic studies show:\n\nHBsAg: negative\nanti-HBs: positive\n\nWhich of the following?', options: [] },
+    { struck: [], strikeoutVisible: true });
+  const stem = html.slice(html.indexOf('ITSStemText'), html.indexOf('optionOutline') >>> 0 || undefined);
+  assert.equal((stem.match(/<p>/g) || []).length, 3, 'three blank-line-separated paragraphs');
+  assert.equal((stem.match(/<br>/g) || []).length, 1, 'one single-newline break, inside the middle paragraph');
+  assert.match(stem, /HBsAg: negative<br>anti-HBs: positive/);
+});
+
+test('a stem with no newlines is still exactly one paragraph', () => {
+  const html = item.markup(Q, { struck: [], strikeoutVisible: true });
+  const stem = html.slice(html.indexOf('ITSStemText'), html.indexOf('optionOutline'));
+  assert.equal((stem.match(/<p>/g) || []).length, 1);
+  assert.ok(!/<br>/.test(stem));
+});
+
+test('paragraph splitting cannot be used to inject markup', () => {
+  const html = item.markup(
+    { id: 'x', stem: 'first\n\n<script>alert(1)</script>\n<img src=x onerror=alert(1)>', options: [] },
+    { struck: [], strikeoutVisible: true });
+  assert.ok(!/<script/.test(html), 'script tag must be escaped');
+  assert.ok(!/<img/.test(html), 'img tag must be escaped');
+  assert.match(html, /&lt;script&gt;/);
+});

@@ -225,9 +225,34 @@ html.white-on-black #noteBox { background-color: #000; color: #fff; } /* itd-inl
    (background/border/color) — driver selector is `.calculator .top
    .output`, applied here to the single #calcDisplay element this build
    uses in its place. */
+/* box-sizing:content-box is load-bearing, and is the FINDINGS.md box-sizing
+   trap firing again. The driver has no `* { box-sizing: border-box }` reset,
+   so its `height: 1.7rem` (27.2px) is the CONTENT height and the element
+   measures 33.2px outer once its 2px padding and 2px border are added. Under
+   this project's global border-box reset the same declaration made 27.2px the
+   OUTER height, leaving a 21.2px content box for a 24px font whose line box
+   is 29px — so `overflow: hidden` cut 7.8px off the bottom of every digit
+   (measured). Restoring content-box gives the line box a 27.2px well to sit
+   in, which is what reference/step1-new-dark-calc.png shows: the "0" floats
+   clear of both borders.
+
+   display/flex-direction/align-items/letter-spacing are the driver's own
+   (reference/itd-panels.txt:3058) and had been dropped in favour of a plain
+   `display:block; text-align:right`. row-reverse is what right-aligns the
+   value in a flex row, and align-items:flex-end is what seats the digits on
+   the display's floor instead of hanging them from its ceiling — with 1.8px
+   of leading left over, that is the difference between clipping the tops of
+   the numerals and clipping nothing visible.
+
+   Not adopted from :3058: `margin-top: 30px`. In the driver the calculator
+   body is its own iframe and the dialog's close button lives OUTSIDE it, so
+   that margin is clearance for chrome we render INSIDE #calculator as a real
+   title bar. Copying it would double the gap. */
 #calcDisplay {
-  display: block; text-align: right;
+  box-sizing: content-box;
+  display: flex; flex-direction: row-reverse; align-items: flex-end;
   font-family: "Segoe UI Light", "Open Sans", Verdana, sans-serif; font-size: 1.5rem;
+  letter-spacing: 1px;
   background: #fff; border: 1px solid #000; color: #000;
   height: 1.7rem; padding: 2px 0.625rem; margin: .25rem; overflow: hidden;
 }
@@ -285,8 +310,22 @@ html.white-on-black .calcKey:focus         { outline: 2px solid cornflowerblue; 
    #ElementDisplayFrameID is the real direct child, so it gets both the
    `display: flex` that turns #MainContainerID into a flex row and the
    62% flex-basis; #itemPane (display:block, height:100% of that frame)
-   narrows along with it for free, and .ITSStem's max-width:50% (css/
-   item.css:84) is relative to #itemPane, so it reflows automatically. */
+   narrows along with it for free.
+
+   The item column does NOT narrow with it any more. .ITSStemText's cap is
+   now an absolute calc() off --item-vw (css/item.css), not a percentage of
+   the pane, because that is what the driver's `vw` is. The driver has its
+   own rule for this case — `html.labActive .ITSStemText, .optionOutline
+   {max-width:80vw !important}`, reference/itd-item-frame.txt:2572-2575 — and
+   it is deliberately NOT implemented, because the one capture of the state
+   contradicts it: reference/step1-new-labs.png's stem wraps at 569-577px
+   (measured from its line breaks by the method in test/item-geometry.test.
+   mjs), and 80vw cannot produce that at any frame width readable off the
+   screenshot. Shipping the stylesheet's number would be reasoning from
+   source over a measurement that disagrees. The 62% split below is likewise
+   ours and unverified — the same capture puts the driver's labs pane at
+   ~30.6% of #MainContainerID, i.e. an item frame nearer 69%. Both want one
+   live measurement of the labActive state. */
 #MainContainerID.labsOpen { display: flex; }
 #MainContainerID.labsOpen #ElementDisplayFrameID { flex: 0 0 62%; min-width: 0; }
 

@@ -1,0 +1,63 @@
+{
+  "_source": {
+    "what": "USMLE Step 1 published test specifications — the percentage ranges the exam is built to.",
+    "url": "https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications",
+    "retrieved": "2026-08-18",
+    "note": "Unlike everything else in reference/, this file is not captured NBME markup — it is the published content specification, recorded here so data/questions.js's mix can be gated against a citable source instead of a hand-typed constant. The USMLE program states percentages are subject to change at any time; re-fetch the page before trusting this after a content-outline update."
+  },
+
+  "_form": {
+    "url": "https://www.usmle.org/step-exams/step-1",
+    "retrieved": "2026-08-18",
+    "before_2026_05_14": {
+      "blocks": 7,
+      "minutesPerBlock": 60,
+      "maxItemsPerBlock": 40,
+      "maxItemsTotal": 280
+    },
+    "on_or_after_2026_05_14": {
+      "blocks": 14,
+      "minutesPerBlock": 30,
+      "maxItemsPerBlock": 20,
+      "maxItemsTotal": 280
+    },
+    "note": "reference/step1-new-03.png shows 'Item: 1 of 20' and 'Block Time Remaining: 29:38', i.e. the capture this replica is built against is a post-2026-05-14 form: a 30-minute, 20-item block."
+  },
+
+  "systems": {
+    "_note": "Table 1 of the specifications. 11 rows; there is no 'General Principles of Foundational Science' row — the page states foundational science content is distributed through the organ systems by disease process/diagnosis. Range midpoints sum to 101.5, i.e. this dimension is a near-partition and is the one a question set can be balanced against.",
+    "human-development":        { "label": "Human Development",                                       "min": 1,  "max": 3  },
+    "blood-immune":             { "label": "Blood & Lymphoreticular/Immune Systems",                  "min": 9,  "max": 13 },
+    "behavioral-nervous":       { "label": "Behavioral Health & Nervous Systems/Special Senses",      "min": 10, "max": 14 },
+    "msk-skin":                 { "label": "Musculoskeletal, Skin & Subcutaneous Tissue",             "min": 8,  "max": 12 },
+    "cardiovascular":           { "label": "Cardiovascular System",                                   "min": 7,  "max": 11 },
+    "respiratory-renal":        { "label": "Respiratory & Renal/Urinary Systems",                     "min": 11, "max": 15 },
+    "gastrointestinal":         { "label": "Gastrointestinal System",                                 "min": 6,  "max": 10 },
+    "reproductive-endocrine":   { "label": "Reproductive & Endocrine Systems",                        "min": 12, "max": 16 },
+    "multisystem":              { "label": "Multisystem Processes & Disorders",                       "min": 8,  "max": 12 },
+    "biostat-epi":              { "label": "Biostatistics & Epidemiology/Population Health",          "min": 4,  "max": 6  },
+    "social-sciences":          { "label": "Social Sciences: Communication and Interpersonal Skills", "min": 6,  "max": 9  }
+  },
+
+  "competencies": {
+    "_note": "Table 2 of the specifications. Range midpoints sum to exactly 100.",
+    "medical-knowledge":       { "label": "Medical Knowledge: Applying Foundational Science Concepts", "min": 60, "max": 70 },
+    "patient-care-diagnosis":  { "label": "Patient Care: Diagnosis",                                   "min": 20, "max": 25 },
+    "communication":           { "label": "Communication and Interpersonal Skills",                    "min": 6,  "max": 9  },
+    "practice-based-learning": { "label": "Practice-based Learning & Improvement",                      "min": 4,  "max": 6  }
+  },
+
+  "disciplines": {
+    "_note": "Table 3 of the specifications, recorded for completeness but DELIBERATELY NOT GATED. The USMLE states Step 1 items are written to be integrative and many are classified to more than one discipline, so these ranges sum to well over 100% and do not form a partition. A question set cannot be balanced against them without deciding, per item, how many disciplines it counts toward — a judgement this project has no captured basis for.",
+    "pathology":                { "min": 45, "max": 55 },
+    "physiology":               { "min": 30, "max": 40 },
+    "gross-anatomy-embryology": { "min": 10, "max": 20 },
+    "microbiology":             { "min": 10, "max": 20 },
+    "pharmacology":             { "min": 10, "max": 20 },
+    "behavioral-sciences":      { "min": 10, "max": 15 },
+    "biochemistry-nutrition":   { "min": 5,  "max": 15 },
+    "histology-cell-biology":   { "min": 5,  "max": 15 },
+    "immunology":               { "min": 5,  "max": 15 },
+    "genetics":                 { "min": 5,  "max": 10 }
+  }
+}

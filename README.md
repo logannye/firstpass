@@ -19,6 +19,56 @@ directly):
 npm start   # http://localhost:8123
 ```
 
+## The question set
+
+`data/questions.js` ships 40 original items whose subject-matter mix is
+proportioned to the **published USMLE Step 1 test specifications** — the
+percentage ranges recorded, with source URLs and a retrieval date, in
+`reference/step1-specifications.json`.
+
+The counts are not hand-chosen. They are the largest-remainder apportionment
+of 40 seats over each specification table's range midpoints, and
+`test/unit/questions.test.mjs` recomputes that apportionment from the JSON and
+checks the file against it. Every cell lands inside its published range:
+
+| System | n | % | published |
+|---|---:|---:|---|
+| Human Development | 1 | 2.5 | 1–3 |
+| Blood & Lymphoreticular/Immune Systems | 4 | 10.0 | 9–13 |
+| Behavioral Health & Nervous Systems/Special Senses | 5 | 12.5 | 10–14 |
+| Musculoskeletal, Skin & Subcutaneous Tissue | 4 | 10.0 | 8–12 |
+| Cardiovascular System | 4 | 10.0 | 7–11 |
+| Respiratory & Renal/Urinary Systems | 5 | 12.5 | 11–15 |
+| Gastrointestinal System | 3 | 7.5 | 6–10 |
+| Reproductive & Endocrine Systems | 5 | 12.5 | 12–16 |
+| Multisystem Processes & Disorders | 4 | 10.0 | 8–12 |
+| Biostatistics & Epidemiology/Population Health | 2 | 5.0 | 4–6 |
+| Social Sciences: Communication and Interpersonal Skills | 3 | 7.5 | 6–9 |
+
+| Physician task / competency | n | % | published |
+|---|---:|---:|---|
+| Medical Knowledge: Applying Foundational Science Concepts | 26 | 65.0 | 60–70 |
+| Patient Care: Diagnosis | 9 | 22.5 | 20–25 |
+| Communication and Interpersonal Skills | 3 | 7.5 | 6–9 |
+| Practice-based Learning & Improvement | 2 | 5.0 | 4–6 |
+
+The specifications' third table (Discipline) is recorded in the JSON but
+deliberately **not** gated: the USMLE states Step 1 items are written to be
+integrative and many are classified to more than one discipline, so those
+ranges sum to well over 100% and are not a partition a set can be balanced
+against.
+
+Two things this does **not** claim. First, the published percentages describe
+a whole *form* of up to 280 items, not one block — and some cells cannot even
+be represented in a 20-item block (Human Development's 1–3% admits neither 0
+items nor 1). The match holds for this 40-item set as a set; neither half
+inherits it. Second, **40 items in one 60-minute block is the pre-2026
+format.** Since 2026-05-14 a real Step 1 is fourteen 30-minute blocks of at
+most 20 items, which is what the capture this replica is built against shows
+("Item: 1 of 20", "Block Time Remaining: 29:38"). `data/questions.js` is the
+item bank; blocking is `js/state.js`'s business, and this replica still has
+only the one block.
+
 ## Load your own questions
 
 Edit `data/questions.js`:
@@ -27,6 +77,8 @@ Edit `data/questions.js`:
 window.STEP1_QUESTIONS = [
   {
     id: "q1",
+    system: "respiratory-renal",             // key of reference/step1-specifications.json
+    competency: "medical-knowledge",         // same
     stem: "A 58-year-old man comes to the office because of ...",
     options: [
       { label: "A", text: "Formation of non-caseating granulomas" },
@@ -37,6 +89,12 @@ window.STEP1_QUESTIONS = [
   }
 ];
 ```
+
+`system` and `competency` are what the distribution gate reads. If you replace
+the set with your own items, either tag them the same way or drop
+`test/unit/questions.test.mjs` — it asserts a 40-item set proportioned to the
+published ranges, and it will fail loudly rather than quietly stop meaning
+anything.
 
 ## Lab Values data
 
@@ -57,7 +115,7 @@ since the schema has no "bold data row" shape).
 ## What works
 
 Item navigation · answer selection · Mark Question · per-option strikeout ·
-text highlighting · per-item notes · Lab Values with search, SI units and
+text highlighting · per-item notes · two-column media items · Lab Values with search, SI units and
 four tabs · draggable calculator · Settings (Resize Text 100/125/150/200%,
 Color Theme, Show/Hide Strikeout, Help) · block and day timers · Lock ·
 End Block (with distinct complete/incomplete confirmations) · Time Expired ·
@@ -90,6 +148,23 @@ for research that was never done:
   `false`): there's no UI to turn it on, because an always-on blur trap
   would make the app hostile to develop against and to study with on a
   second monitor.
+- **The exhibit viewer is a column, not a viewer.** An item with `media`
+  now gets the driver's real two-column split — `.ITSStemLeft` beside
+  `.ITSStemRight`, gated on a root `hasViewer` class exactly as
+  `reference/itd-item-frame.txt:2648` gates it. What is *not* built is the
+  viewer chrome: the driver's exhibit is a draggable panel with Invert /
+  Contrast / Zoom controls that overlaps the stem text and overflows the
+  item frame (`reference/step1-new-03.png`). Ours is a plain image
+  constrained to its column. The column is the seam that viewer plugs into.
+- **`html.labActive` is deliberately not implemented.** The driver widens
+  the item column to `80vw !important` whenever Lab Values is open
+  (`reference/itd-item-frame.txt:2572-2575`) — but the one capture of that
+  state contradicts its own stylesheet: `reference/step1-new-labs.png`'s
+  stem wraps at 569–577px, which `80vw` cannot produce at any frame width
+  readable off the screenshot. Shipping the stylesheet's number would mean
+  preferring source text over a measurement that disagrees with it. The
+  same capture also puts the driver's labs pane at ~30.6% of the main
+  container against our 62/38 split. Both want one live measurement.
 - **Ending a block replaces the page content** rather than advancing to a
   next block, since this replica has only ever had the one block.
 - No exam login, block selection, or multi-block flow — this is a single
@@ -103,14 +178,31 @@ for research that was never done:
 ## Tests
 
 ```bash
-npm test           # unit + geometry
+npm test           # unit + shell geometry + item geometry + panel geometry
 npm run test:pixel # visual diff against the captured reference
-npm run test:all   # all three gates, in one command
+npm run test:all   # all five gates, in one command
 ```
 
-The geometry gate reads its expected values from
+The shell geometry gate reads its expected values from
 `reference/itd-measure.json` — computed styles captured from the real
 driver — so those tests cannot drift from the thing they replicate.
+
+`npm test`'s unit tier also gates the question set's content mix against
+`reference/step1-specifications.json` — see **The question set** above.
+
+`npm run test:panels` gates the calculator's display: that the value fits
+between its borders rather than being sheared by `overflow: hidden`, and
+that the taller display does not push the keypad out of a fixed-height
+dialog.
+
+`npm run test:item` gates the item column itself. `itd-measure.json`
+captures 38 *shell* selectors and nothing inside the item, so until this
+gate existed the question block — the thing this project is named for — had
+no geometry assertion at all. It asserts the driver's own width ladder
+(`reference/itd-item-frame.txt:2557-2560`), the `hasViewer` branch
+(`:2648`, `:2652`), and the layout those widths are supposed to produce.
+Every assertion in it has been watched go red against a deliberate
+perturbation.
 
 ### The pixel gate's browser problem
 

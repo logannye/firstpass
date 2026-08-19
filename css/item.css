@@ -42,52 +42,153 @@
   zoom: var(--zoom);
 }
 
+/* DELIBERATE DIVERGENCE — the driver puts `cursor: pointer` on the whole
+   container (reference/itd-item-frame.txt:2110), so the hand shows over the
+   flag and the "Mark Question" text as well as the checkbox. That is right
+   THERE and wrong HERE, because the driver's text is inside a <label>
+   (:2134 styles `.markBtnContainer label`) and is therefore genuinely
+   clickable, while ours is a bare <span> that toggles nothing (js/item.js).
+   Copying the cursor without copying the label advertises an affordance this
+   build does not have. The pointer is kept on the checkbox, which is the one
+   element a click actually operates — matching the intent of the driver's own
+   `.markBtnContainer label, .markBtnContainer input { cursor: pointer }`
+   under the markup we ship.
+
+   Making the span a real <label for="markBtn"> would make the driver's
+   container-wide rule correct again and is the other way to close this; it
+   changes behaviour (the text becomes a click target), so it is not done
+   silently here. */
 .markBtnContainer {
-  cursor: pointer; height: 20px; padding: 6px; display: inline-block;
+  cursor: default; height: 20px; padding: 6px; display: inline-block;
   margin-right: 30px; border: 1px solid transparent;
 }
+.markBtnContainer .markBtn { cursor: pointer; }
+/* TRAP — the two rules below this one are INERT, in the driver and here.
+   reference/itd-item-frame.txt:2109-2131 declares .markBtnContainer twice.
+   The second declaration is this one, and both of its properties carry
+   !important:
+
+     .markBtnContainer{ border: 1px solid transparent !important;
+                        outline: none !important; }
+     .markBtnContainer:hover{outline: 1px solid;}
+     .markBtnContainer:focus{ border: 1px dotted; border-radius: 5px;}
+
+   An !important author declaration beats a normal one whatever the
+   selector's specificity, so the transparent border defeats :focus's dotted
+   border and `outline:none` defeats :hover's outline. Mark Question in the
+   real exam therefore shows no hover ring and no focus box — the checkbox
+   and its label, nothing else.
+
+   This build had dropped the !important pair and had also widened :focus to
+   :focus-within, which is not the same selector: :focus needs the CONTAINER
+   focused, while :focus-within also fires when the checkbox INSIDE it is —
+   i.e. on every ordinary click. The result was a dotted box that appeared on
+   click and stayed until something else took focus, in a driver that never
+   draws one at all.
+
+   The inert rules are kept verbatim rather than deleted, the same way
+   css/item.css keeps the driver's own dead option-highlight suppression
+   rule: what the driver ships is the record, and a later reader who finds
+   :hover/:focus in the capture should find them here too, with the reason
+   they do nothing. Deleting the !important line to "make them work" would
+   make this LESS faithful, not more. */
+.markBtnContainer { border: 1px solid transparent !important; outline: none !important; }
 .markBtnContainer:hover { outline: 1px solid; }
-.markBtnContainer:focus-within { border: 1px dotted; border-radius: 5px; }
+.markBtnContainer:focus { border: 1px dotted; border-radius: 5px; }
 .markBtnContainer svg { width: 14px; height: 14px; fill: red; stroke: black;
   vertical-align: middle; margin: 0 4px; transform: rotate(-21deg); }
 .markBtnContainer span { vertical-align: middle; }
 
-/* max-width:50% stands in for the reference's .ITSStemLeft (reference/
-   itd-inline.css: max-width 584.50px in a 1169px frame = 50%; our markup has
-   no .ITSStemLeft — no media two-column split yet — so this cap lands on
-   .ITSStem, the element that actually wraps the stem).
+/* ---------------------------------------------------------------------------
+   Item column width.
 
-   Deliberately display:block, not the reference's inline-block. .ITSStemLeft
-   is inline-block in the driver because it shares a line with a sibling
-   media/exhibit column; our .markBtnContainer (Mark Question) precedes
-   .ITSStem in the DOM and is ALSO inline-block — empirically, making
-   .ITSStem inline-block too pulls it onto the same line as Mark Question
-   (confirmed: markBtnContainer x=126 w=160, ITSStem lands at x=316 y=82,
-   same row) instead of starting its own line below it. display:block avoids
-   that regression while landing at the identical 567px width either way.
+   The driver has TWO branches here and they are not interchangeable.
 
-   Deliberately NOT also giving .ITSStemText its own max-width:56% (as the
-   brief's plan and the coordinator's fix-round literally specify). The
-   reference expresses both caps in `vw`, which always resolves against the
-   iframe viewport regardless of DOM nesting depth, so .ITSStemLeft (50vw)
-   and .ITSStemText (56vw) are two INDEPENDENT constraints on the same base.
-   We render inline, so `vw` was already wrong (resolves against the 1280px
-   window) — % is the fix, but % resolves against the nearest CONTAINING
-   BLOCK, and .ITSStemText is nested INSIDE .ITSStem. Nesting two percentage
-   max-widths COMPOUNDS them (56% of the already-capped 567px = 318px, 28%
-   of the pane) rather than each independently capping at 50%/56% of the
-   frame — measured directly via Playwright before committing to this. 318px
-   reads as visibly too narrow (not "roughly half the pane") and is further
-   from the reference's measured 526px than either single cap alone. With no
-   competing max-width, .ITSStemText (display:block, width:auto) simply
-   fills its parent's already-correct 567px content box. */
-.ITSStem { display: block; max-width: 50%; margin-bottom: 10px; vertical-align: top; }
-.ITSStemText { display: block; }
+   BASE — every item, no exceptions (reference/itd-item-frame.txt:2557-2560):
+
+     html:not(.nsas).zoom100 .ITSStemText, .optionOutline, ... {max-width:56vw}
+
+   .ITSStemText and .optionOutline are named in ONE selector list, so on an
+   item with no media they are capped identically and their right edges come
+   out flush. That flush edge is the layout's most legible signature.
+
+   HASVIEWER — media items only (reference/itd-item-frame.txt:2648, 2652):
+
+     html.hasViewer:not(.hasGallery) .ITSStemLeft {max-width:50vw}
+     html.hasViewer:not(.hasGallery).zoom100 .ITSStemLeft
+                                  {float:left; width:45%; margin-right:10%}
+
+   Until this commit the .ITSStemLeft number was applied to EVERY item —
+   a media-item layout on the text-only items the app actually ships. It also
+   used the wrong base: `50%` resolves against #itemBody's 1134px content box
+   (567px), where the driver's `50vw` resolves against the 1169.47px item
+   frame (584.7px). See --item-vw in css/tokens.css.
+
+   Which of 45% and 50vw actually binds at zoom100 cannot be read off the
+   stylesheet — both rules match. It is settled by measurement, in
+   test/item-geometry.test.mjs: reference/step1-new-03.png's own line breaks
+   put the driver's column at 506.1-528.2px, so `width:45%` binds and 50vw
+   (584.7px) never does. 50vw is kept as the max-width it is in the driver.
+
+   Why calc(... / var(--zoom)) rather than a plain calc: --item-cols is a
+   width the driver states in item-frame vw, and #itemBody carries
+   `zoom: var(--zoom)`, which scales its descendants' used lengths. Dividing
+   by --zoom makes the number land on screen at exactly --item-cols vw at
+   every rung, which is what the driver specifies and what the gate asserts.
+
+   .ITSStemText is display:block (width:auto) so it simply fills to its own
+   cap. .ITSStemLeft is float:left rather than the driver's inline-block:
+   .markBtnContainer precedes it and is also inline-block, and an
+   inline-block stem joins Mark Question's line instead of starting its own
+   (measured: markBtnContainer x=126 w=160, stem landing at x=316 y=82).
+   float:left is the driver's own zoom100 declaration anyway. */
+.ITSStemText {
+  display: block; margin-bottom: 10px;
+  max-width: calc(var(--item-vw) * var(--item-cols) / var(--zoom));
+}
 .ITSStemText p { padding: 0; margin: 0 0 1em; }
+
+html.hasViewer .ITSStemLeft {
+  float: left; width: 45%; margin-right: 10%; vertical-align: top;
+  max-width: calc(var(--item-vw) * 50 / var(--zoom));
+}
+/* .ITSStemText's own 56vw cap is a SECOND, independent constraint in the
+   driver (both are `vw`, so neither compounds with the other). Nested
+   percentages would compound — 56% of an already-capped 510px is 286px — so
+   inside the media column the inner cap is released and .ITSStemLeft alone
+   decides the width, which is what two independent vw caps resolve to
+   whenever the outer one is the narrower. */
+html.hasViewer .ITSStemLeft .ITSStemText { max-width: none; margin-bottom: 0; }
+
+/* The right-hand media column. This is the SEAM for the exhibit viewer, not
+   the viewer itself: the driver's exhibit is a draggable panel with Invert /
+   Contrast / Zoom controls (reference/step1-new-03.png) and none of that is
+   built. max-width:100% on the image is ours, not the driver's — the driver
+   lets the exhibit overflow the item frame and scroll horizontally, and
+   reproducing that overflow without the viewer chrome that makes it usable
+   would be a regression with no fidelity gain. */
+html.hasViewer .ITSStemRight {
+  /* A block that establishes its own formatting context, so it fills the
+     space the float leaves and never drops below it. The driver's own
+     `display:inline-block` cannot be used here: an inline-block only sits
+     beside a float if its shrink-to-fit width still fits, and an exhibit
+     wider than the 45% the float leaves silently wraps underneath instead.
+     max-width is the driver's 50vw, kept as the cap it is there. */
+  display: block; overflow: hidden;
+  max-width: calc(var(--item-vw) * 50 / var(--zoom));
+}
+html.hasViewer .ITSStemRight img { max-width: 100%; height: auto; }
+
+/* Contains the float so .optionOutline starts below both columns rather than
+   flowing beside the exhibit. `clear` on .optionOutline itself would be
+   inert — it is display:inline-block, and clear does nothing on inline-level
+   boxes. */
+.ITSStemRow::after { content: ""; display: block; clear: both; }
 
 .optionOutline {
   padding: 10px 0; margin-top: 20px; margin-bottom: 15px;
-  display: inline-block; max-width: 56%;
+  display: inline-block;
+  max-width: calc(var(--item-vw) * var(--item-cols) / var(--zoom));
   border: 1px solid var(--chrome); border-bottom-width: 6px;
 }
 html.white-on-black .optionOutline { border-color: #fff; }

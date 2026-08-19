@@ -23,6 +23,16 @@ State Medical Boards (FSMB) and the National Board of Medical Examiners
 (NBME); this project is not affiliated with, endorsed by, or produced by
 either organization.
 
+The 40 items in data/questions.js are original, written for this
+project. Their subject-matter MIX is proportioned to the percentage
+ranges the USMLE program publishes in the Step 1 content outline and
+test specifications (recorded, with source URLs and retrieval date, in
+reference/step1-specifications.json). Those percentages are published
+facts about the examination; no NBME item, stem, option or answer is
+reproduced.
+
 Files under reference/ are captured from publicly accessible NBME
 orientation material and are retained as measurement source only. They
-are not served by the application.
+are not served by the application. The one exception is
+reference/step1-specifications.json, which is not captured markup but a
+transcription of the published percentage tables, with citations.

@@ -20,6 +20,9 @@ wrong) and **traps** (things that look wrong and are deliberate — do not
 | Pixel gate browser divergence | The gate screenshots in the `playwright` npm package's chromium; every reference PNG was captured in a different browser. They disagree — one defect measured 1159px in one and 1174px in the other. The noise floor was measured (0.30% rail / 0.88% header / 0.60% footer) and thresholds sit above it, but the two environments are not identical. |
 | Lab data provenance | `data/labvalues.js`'s 94 rows are machine-extracted from the driver's own table. Do not hand-edit them. A hand-transcribed earlier version had a wrong value (Urea nitrogen SI as `1.2–3.0 mmol/L`; the driver says `2.5–6.4`). |
 | Modal copy | Lock, Time Expired and the End Block confirms have **no captured reference screen**. They reuse the measured `.dialog` chrome rather than the driver's separate alert visual system. Help's body is a condensed summary, not verbatim. |
+| `labActive` column width | The driver widens `.ITSStemText`/`.optionOutline` to `80vw !important` when Lab Values is open (`itd-item-frame.txt:2572-2575`). **Not implemented, because the capture contradicts the stylesheet**: `step1-new-labs.png`'s stem wraps at 569–577px, and 80vw cannot produce that at any frame width readable off that screenshot. Also unresolved: that capture puts the driver's labs pane at ~30.6% of `#MainContainerID`, against our unverified 62/38 split. One live measurement settles both. |
+| Exhibit viewer chrome | Media items now get the driver's two-column `hasViewer` split, but the exhibit itself is a plain image in its column. The driver's is a draggable panel with Invert / Contrast / Zoom that overlaps the stem and overflows the frame (`step1-new-03.png`). |
+| Zoom scales the item margin | `#itemBody` carries `zoom: var(--zoom)`, which scales its own `margin: 20px` along with the type; the driver's body margin is a flat 20px at every rung. Visible only at zoom200, where it costs ~35px of column (1094px against the driver's ~1129px). The driver's own text-scaling mechanism is in no captured file, so this stays until one is measured. |
 | Highlights are not persisted | Deliberate. They are DOM-only and discarded on navigation, because `refresh()` rebuilds the item. Serialising DOM ranges was out of scope. |
 
 ---
@@ -55,6 +58,74 @@ collapse the two functions, that test is why you should not.
 the dot marks what is left to do, not what is done. Measured on the live
 driver after two wrong readings from the stylesheet.
 
+**The item column width has TWO branches, and the narrow one is conditional.**
+`.ITSStemText`/`.optionOutline` are capped at `56vw` for every item
+(`itd-item-frame.txt:2557`). The narrower `.ITSStemLeft` column — `width:45%`,
+`max-width:50vw` (`:2648`, `:2652`) — applies **only under `html.hasViewer`**,
+i.e. items with a media viewer. For a year of this build the `.ITSStemLeft`
+number was applied unconditionally, so every text-only item (which is every
+item the app ships) rendered a media-item layout: 567px instead of 654.9px,
+and a stem right edge 68px short of the options box where the driver has the
+two flush. Both branches are now gated in `test/item-geometry.test.mjs`.
+
+**`vw` inside the item is not `vw` in the window.** The driver renders the
+item in an iframe measured at 1169.47px (`itd-measure.json`,
+`iframe#ElementDisplayFrame`), so `56vw` there is 654.9px; written literally
+in our inline render it would resolve against the 1280px window and give
+716.8px. `--item-vw: 11.6947px` (`css/tokens.css`) is that conversion, in one
+place, with the citation attached.
+
+**Zoom moves TWO independent things.** How big the type gets (`--zoom`) and
+how wide the column gets (`--item-cols`: 56 / 66 / 80 / 98 vw,
+`itd-item-frame.txt:2557-2560`). The second is not derivable from the first —
+the driver's ladder is 1x / 1.18x / 1.43x / 1.75x, not 1x / 1.25x / 1.5x / 2x.
+While the column was one fixed percentage, raising the zoom made the line
+*shorter* (measured: 567 → 562 → 557 → 547px) where the driver lengthens it.
+
+**`zoom200`'s 98vw cap is inert, in the driver too.** 98vw = 1146.1px is wider
+than the driver's own body content box (1169.47 − 40px margin = 1129.5px), so
+a `width:auto` block never reaches it. The gate asserts *that*, rather than
+asserting a width nothing renders.
+
+**Mark Question's hover and focus rules are inert — in the driver too.**
+`reference/itd-item-frame.txt:2109-2131` declares `.markBtnContainer` twice,
+and the second declaration carries `!important` on both properties: `border:
+1px solid transparent !important; outline: none !important`. An `!important`
+author declaration beats a normal one at any specificity, so the
+`:hover{outline:1px solid}` and `:focus{border:1px dotted}` rules that follow
+it never take effect. The real exam draws no ring on Mark Question at all.
+This build had dropped the `!important` pair *and* widened `:focus` to
+`:focus-within` — a different selector, which also matches when the checkbox
+*inside* the container is focused, i.e. on every ordinary click — so a dotted
+box appeared on click and stayed until something else took focus. Both inert
+rules are kept verbatim; deleting the `!important` line to "make them work"
+would make the replica less faithful, not more.
+
+**The hand cursor over "Mark Question" is a divergence, on purpose.** The
+driver sets `cursor: pointer` on the whole `.markBtnContainer`
+(`itd-item-frame.txt:2110`), which is right there because its text sits in a
+`<label>` (`:2134`) and toggles the checkbox. This build's text is a bare
+`<span>` that toggles nothing, so copying the cursor without copying the label
+advertises a click target that does not exist. The pointer is scoped to the
+checkbox. The other way to close this is to make the span a real `<label
+for="markBtn">`, which would restore the driver's rule verbatim — it changes
+behaviour, so it was not done silently. `test/item-geometry.test.mjs` fails
+loudly if a `<label>` ever appears there, so whoever adds one is told the
+cursor test needs revisiting rather than left to discover it.
+
+**The calculator display's height is a CONTENT height.** Same box-sizing trap
+as above, found in the wild: `reference/itd-panels.txt:3058` sets `height:
+1.7rem` on `.calculator .top .output`, which under the driver's un-reset box
+model is 27.2px of content and 33.2px outer. Under this project's global
+`border-box` the same declaration made 27.2px the *outer* height, leaving a
+21.2px well for a 24px font whose line box is 29px — `overflow: hidden` then
+sheared 7.8px off the bottom of every digit. Three more properties from that
+same rule had been dropped for a plain `display:block; text-align:right`:
+`display:flex`, `flex-direction:row-reverse` (what right-aligns the value) and
+`align-items:flex-end` (what seats the digits on the floor rather than hanging
+them from the ceiling, so the ~1.8px of surplus leading is spent above the
+glyphs instead of below them).
+
 **Dark-theme highlights stay yellow.** `#FFFF00` in both themes, with
 `color: black !important` in dark. Not the cyan accent.
 
@@ -76,6 +147,24 @@ wrong instruction within a round.
 audit that only checked whether a literal appears *somewhere* in the driver's
 stylesheets passed three wrong-place colours: `#004976` is real, just not for
 menu hover. Membership is not placement.
+
+**A width is not a layout.** The first cut of the item-geometry gate asserted
+both column widths and passed a `hasViewer` render in which the float shoved
+Mark Question sideways, dropped the exhibit below the stem, and floated the
+options box up beside the exhibit. Every number it checked was right and the
+screen was wrong. The gate now also asserts relative position — exhibit beside
+the stem, options below both — and that assertion was watched fail against the
+exact markup that shipped the bug.
+
+**A stem's line breaks can measure a width the stylesheet cannot settle.**
+`width:45%` and `max-width:50vw` both match `.ITSStemLeft`, so the source
+cannot say which binds. `step1-new-labs.png` shows the same item with the
+exhibit stacked above the stem, so the item's exact text is legible there;
+feeding that string to a wrapper at swept widths, only 506.1–528.2px
+reproduces `step1-new-03.png`'s six line-start words. That excludes 50vw
+(584.7px). An earlier pass of this same reconstruction guessed one filler word
+wrong ("morning" for "stiffness") and landed on 50vw — read the text off a
+capture, never infer it.
 
 **Every guard ships with a demonstrated failure.** The recurring defect in
 this build — eight instances — was correct code paired with a test that a
