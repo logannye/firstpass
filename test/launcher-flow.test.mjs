@@ -86,19 +86,42 @@ for (const n of SIZES) {
   });
 }
 
-test('the block Begin builds is the apportioned one, not the first N of the bank', async () => {
+test('Begin builds a block whose system mix is the apportionment, not the head of the bank', async () => {
   await page.check('#size20');
   await page.click('#beginBlock');
   await page.waitForSelector('.ITSStemText');
 
-  const got = await page.evaluate(() => S1.state.railItems().map((r) => r.id));
-  const want = await page.evaluate(() =>
-    S1.blockplan.plan(window.STEP1_QUESTIONS, 20, window.STEP1_SPEC).map((q) => q.id));
-  const firstN = await page.evaluate(() => window.STEP1_QUESTIONS.slice(0, 20).map((q) => q.id));
+  const got = await page.evaluate(() => {
+    const ids = S1.state.railItems().map((r) => r.id);
+    const byId = Object.fromEntries(window.STEP1_QUESTIONS.map((q) => [q.id, q]));
+    const counts = {};
+    for (const id of ids) counts[byId[id].system] = (counts[byId[id].system] || 0) + 1;
+    return { ids, counts };
+  });
+  const want = await page.evaluate(() => S1.blockplan.apportion(window.STEP1_SPEC.systems, 20));
+  assert.deepEqual(got.counts, Object.fromEntries(Object.entries(want).filter(([, v]) => v > 0)),
+    'the block\'s system mix must be the apportionment of 20');
 
-  assert.deepEqual(got, want, 'the block must be js/blockplan.js\'s apportioned subset');
-  assert.notDeepEqual(got, firstN,
-    'setup: if the apportioned block and the first 20 coincide, this assertion proves nothing');
+  const firstN = await page.evaluate(() => window.STEP1_QUESTIONS.slice(0, 20).map((q) => q.id));
+  assert.notDeepEqual(got.ids, firstN, 'the block must not simply be the head of the bank');
+});
+
+// The point of this change: two blocks of the same size are different blocks.
+test('two blocks of the same size draw different items', async () => {
+  const idsOf = async () => {
+    await page.check('#size20');
+    await page.click('#beginBlock');
+    await page.waitForSelector('.ITSStemText');
+    const ids = await page.evaluate(() => S1.state.railItems().map((r) => r.id));
+    await page.click('#Tools');
+    await page.click('.tools-menu__item[data-action="restart"]');
+    await page.waitForSelector('#beginBlock');
+    return ids;
+  };
+  const runs = [await idsOf(), await idsOf(), await idsOf()];
+  const distinct = new Set(runs.map((r) => r.join(',')));
+  assert.ok(distinct.size > 1,
+    `three consecutive 20-item blocks were identical — the draw is not random in the real app`);
 });
 
 test('a reload resumes the block in progress rather than returning to the launcher', async () => {

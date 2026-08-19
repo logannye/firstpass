@@ -1,50 +1,48 @@
 (function (root) {
   "use strict";
 
-  // Builds a block of N items from the question bank, proportioned to the
-  // published USMLE Step 1 test specifications (data/step1-spec.js, generated
-  // from reference/step1-specifications.json).
+  // Builds a block of N items from the question bank: a DIFFERENT block each
+  // time, with the SAME content distribution every time.
+  //
+  // ---------------------------------------------------------------------
+  // Why stratified, and not just random
+  // ---------------------------------------------------------------------
+  // Drawing N items at random from the bank would preserve the published mix
+  // only on average. At N=40 the Patient Care: Diagnosis count has a standard
+  // deviation of about 2.6 against a permitted window of 8-10 items, so an
+  // unrepaired random draw lands outside its published range more often than
+  // not. Randomness is therefore confined INSIDE each stratum: the number of
+  // items each system contributes is fixed by apportionment, and only WHICH
+  // of that system's items are drawn is random. The distribution is exact
+  // because the randomness cannot cross a stratum boundary.
   //
   // ---------------------------------------------------------------------
   // What can and cannot be promised
   // ---------------------------------------------------------------------
   // Only a 40-item block can satisfy every published range. For smaller
-  // blocks some cells have NO integer count inside their range at all — at
-  // N=20, Human Development's 1-3% spans 0.2 to 0.6 items, so 0 items is
-  // under and 1 item is over. That is arithmetic, not a defect in the
-  // selection, and the gate says so in exactly those terms: every cell must
-  // either land inside its published range, or be one no integer could
-  // satisfy at that N.
-  //
-  // Cells with no feasible integer, by size (computed, see
-  // test/unit/blockplan.test.mjs):
-  //   N=40  none
-  //   N=30  Human Development, Biostatistics & Epidemiology
-  //   N=20  Human Development, Social Sciences
-  //   N=10  five of the eleven systems
+  // blocks some cells have no integer count inside their range at all — at
+  // N=20, Human Development's 1-3% spans 0.2 to 0.6 items, so 0 is under and
+  // 1 is over. That is arithmetic, not a defect in the selection, and
+  // test/unit/blockplan.test.mjs states the claim in exactly those terms:
+  // every cell must either land inside its published range, or be one no
+  // integer could satisfy at that N.
   //
   // ---------------------------------------------------------------------
   // Method
   // ---------------------------------------------------------------------
-  // 1. Apportion N seats over the SYSTEM table by largest remainder — the
-  //    same calculation data/questions.js's own 40-item mix was built from.
-  // 2. Apportion N seats over the COMPETENCY table the same way, and use it
-  //    only to STEER, never to constrain: walk the bank in file order and
-  //    take an item when its system still has a seat AND its competency
-  //    still has one.
-  // 3. Fill any system seat step 2 left open with the first unclaimed item
-  //    of that system, competency ignored.
+  // 1. Apportion N over the SYSTEM table by largest remainder. Exact.
+  // 2. Draw that many items at random from each system's pool.
+  // 3. Repair the COMPETENCY mix by swapping within a system — trade a drawn
+  //    item for an undrawn one of the same system and a different competency.
+  //    Every swap is intra-system, so step 1 cannot be disturbed by step 3.
+  // 4. Arrange the block so no two consecutive items share a system.
   //
-  // Step 3 is what keeps the system quota exact. The two dimensions cannot
-  // both be guaranteed from a fixed bank — that is a matrix-rounding
-  // problem, not a one-dimensional apportionment — so system is the one
-  // held exactly and competency is the one allowed to drift. Measured
-  // outcome: competency also lands exactly at N=30 and N=40, and is off by
-  // one at N=10 and N=20, where its own target is itself infeasible.
-  //
-  // Deterministic by construction: no shuffle, no clock, no randomness. The
-  // same (bank, N) always yields the same block, which is what lets the gate
-  // assert on ids rather than only on shape.
+  // System is held exactly and competency is repaired toward its own
+  // apportionment because the two cannot both be guaranteed from a fixed
+  // bank — that is a matrix-rounding problem, not a one-dimensional
+  // apportionment. Where the competency target is reachable, repair reaches
+  // it; where it is not, the block stops at the closest attainable mix and
+  // the gate's "or impossible at that N" clause is what covers it.
 
   function keysOf(table) {
     return Object.keys(table).filter(function (k) { return k.charAt(0) !== "_"; });
@@ -76,8 +74,148 @@
     return seats;
   }
 
-  function plan(bank, n, spec) {
+  // A small deterministic generator, so a test can pin a block without
+  // stubbing Math.random globally. mulberry32: one 32-bit state word, good
+  // enough for shuffling a 120-item list and, unlike a bare LCG, not visibly
+  // patterned in its low bits. Not for anything that needs real entropy.
+  function seededRng(seed) {
+    var a = (seed >>> 0) || 1;
+    return function () {
+      a = (a + 0x6D2B79F5) >>> 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  // Fisher-Yates, unbiased. A sort() with a random comparator is NOT a
+  // shuffle — it leaves a distribution that depends on the sort algorithm —
+  // and this is the one place the block's variety comes from.
+  function shuffle(list, rng) {
+    for (var i = list.length - 1; i > 0; i--) {
+      var j = Math.floor(rng() * (i + 1));
+      var t = list[i]; list[i] = list[j]; list[j] = t;
+    }
+    return list;
+  }
+
+  function groupBy(items, field) {
+    var out = {};
+    items.forEach(function (q) { (out[q[field]] = out[q[field]] || []).push(q); });
+    return out;
+  }
+
+  function countBy(items, field) {
+    var out = {};
+    items.forEach(function (q) { out[q[field]] = (out[q[field]] || 0) + 1; });
+    return out;
+  }
+
+  // Integer counts that satisfy a published range at block size n. An empty
+  // window means no whole number of items can represent that cell at this
+  // size — Human Development's 1-3% at n=20 spans 0.2 to 0.6 items — and such
+  // cells are simply not steered.
+  function window(cell, n) {
+    var lo = Math.ceil((cell.min * n) / 100), hi = Math.floor((cell.max * n) / 100);
+    return lo <= hi ? { lo: lo, hi: hi } : null;
+  }
+
+  // How badly a set of counts misses. Two numbers, ranked lexicographically:
+  // being OUTSIDE a published range is a different kind of wrong from missing
+  // the apportionment inside it, and repair must never trade the first away to
+  // improve the second.
+  //
+  // That ordering is the whole point. At n=10 the competency apportionment is
+  // MK 7 / Dx 2 / comm 1 / PBLI 0, but the single Biostatistics seat forces a
+  // Practice-based Learning item into the block, so MK and Dx have 8 seats
+  // between them for targets summing to 9 — one of them must miss. Repairing
+  // toward the apportionment alone leaves Dx at 1 (10%, outside its published
+  // 20-25%) while MK sits exactly on 7. Repairing toward the RANGE puts Dx on
+  // 2 (20%, inside) and MK on 6 (60%, also inside). Same total deviation from
+  // the apportionment; one block is conformant and the other is not.
+  function score(counts, bounds, target) {
+    var outOfRange = 0, offTarget = 0;
+    Object.keys(target).forEach(function (k) {
+      var c = counts[k] || 0, b = bounds[k];
+      if (b) outOfRange += Math.max(0, b.lo - c) + Math.max(0, c - b.hi);
+      offTarget += Math.abs(c - target[k]);
+    });
+    return [outOfRange, offTarget];
+  }
+
+  function better(a, b) { return a[0] < b[0] || (a[0] === b[0] && a[1] < b[1]); }
+
+  // Swap drawn items for undrawn ones of the SAME system, taking any swap
+  // that strictly improves the score above. Every swap is intra-system, so
+  // the system apportionment — the thing this module actually guarantees —
+  // cannot be disturbed. Terminating: the score strictly decreases on each
+  // accepted swap and is bounded below by zero.
+  function repairCompetency(chosen, pools, spec, n) {
+    var target = apportion(spec.competencies, n);
+    var bounds = {};
+    Object.keys(target).forEach(function (k) {
+      bounds[k] = window(spec.competencies[k], n);
+    });
+
+    var drawn = {};
+    chosen.forEach(function (q) { drawn[q.id] = true; });
+
+    for (var guard = chosen.length * 4; guard > 0; guard--) {
+      var counts = countBy(chosen, "competency");
+      var current = score(counts, bounds, target);
+      if (current[0] === 0 && current[1] === 0) return chosen;
+
+      var best = null;
+      for (var i = 0; i < chosen.length; i++) {
+        var out = chosen[i], pool = pools[out.system] || [];
+        for (var j = 0; j < pool.length; j++) {
+          var cand = pool[j];
+          if (drawn[cand.id] || cand.competency === out.competency) continue;
+          var trial = Object.assign({}, counts);
+          trial[out.competency] = (trial[out.competency] || 0) - 1;
+          trial[cand.competency] = (trial[cand.competency] || 0) + 1;
+          var s = score(trial, bounds, target);
+          if (better(s, best ? best.score : current)) best = { i: i, cand: cand, score: s };
+        }
+      }
+      if (!best) return chosen;                    // nothing left that improves
+
+      delete drawn[chosen[best.i].id];
+      drawn[best.cand.id] = true;
+      chosen[best.i] = best.cand;
+    }
+    return chosen;
+  }
+
+  // Order the block so no two consecutive items come from one system: a run
+  // of three cardiology items reads as a block that marches by subject, which
+  // no real form does. Greedy — repeatedly take from whichever system has the
+  // most left, skipping the one just used. That always succeeds while no
+  // system holds more than ceil(n/2) of the block, which apportionment
+  // guarantees here (the largest share is 5 of 40).
+  function arrange(chosen, rng) {
+    var pools = groupBy(shuffle(chosen.slice(), rng), "system");
+    var out = [], last = null;
+    while (out.length < chosen.length) {
+      var pick = null;
+      Object.keys(pools).forEach(function (k) {
+        if (!pools[k].length || k === last) return;
+        if (!pick || pools[k].length > pools[pick].length) pick = k;
+      });
+      // Only reachable if every remaining item is from `last`; taking it
+      // anyway beats looping forever, and the gate reports the adjacency.
+      if (!pick) {
+        pick = Object.keys(pools).filter(function (k) { return pools[k].length; })[0];
+      }
+      out.push(pools[pick].shift());
+      last = pick;
+    }
+    return out;
+  }
+
+  function plan(bank, n, spec, rng) {
     bank = bank || [];
+    rng = rng || Math.random;
     if (!spec || !spec.systems || !spec.competencies) {
       throw new Error("blockplan.plan: spec with systems and competencies is required");
     }
@@ -88,42 +226,28 @@
       throw new Error("blockplan.plan: asked for " + n + " items from a bank of " + bank.length);
     }
 
-    var sysSeats = apportion(spec.systems, n);
-    var compSeats = apportion(spec.competencies, n);
-    var taken = {}, chosen = [];
+    var seats = apportion(spec.systems, n);
+    var pools = groupBy(bank, "system");
 
-    bank.forEach(function (q) {
-      if (chosen.length >= n) return;
-      if (sysSeats[q.system] > 0 && compSeats[q.competency] > 0) {
-        taken[q.id] = true;
-        chosen.push(q);
-        sysSeats[q.system] -= 1;
-        compSeats[q.competency] -= 1;
+    // Refuse rather than silently return a short block: a bank that has run
+    // out of one system produces a block whose system mix is wrong, which is
+    // the one thing this function exists to guarantee.
+    keysOf(spec.systems).forEach(function (k) {
+      var have = (pools[k] || []).length;
+      if (have < seats[k]) {
+        throw new Error("blockplan.plan: system " + k + " needs " + seats[k] +
+                        " items for a block of " + n + ", bank has " + have);
       }
     });
 
-    // Any system seat the steer could not fill without breaking a competency
-    // seat is filled here regardless. Without this the block would come back
-    // short and the system quota — the one this function does guarantee —
-    // would not hold.
-    bank.forEach(function (q) {
-      if (chosen.length >= n || taken[q.id]) return;
-      if (sysSeats[q.system] > 0) {
-        taken[q.id] = true;
-        chosen.push(q);
-        sysSeats[q.system] -= 1;
-        if (compSeats[q.competency] > 0) compSeats[q.competency] -= 1;
-      }
+    var chosen = [];
+    keysOf(spec.systems).forEach(function (k) {
+      var pool = shuffle((pools[k] || []).slice(), rng);
+      for (var i = 0; i < seats[k]; i++) chosen.push(pool[i]);
     });
 
-    // Restore the bank's own order. The bank is interleaved across systems on
-    // purpose (data/questions.js), and the two passes above would otherwise
-    // emit every steered item before every filled one — which reads as a
-    // block that changes character halfway through.
-    var rank = {};
-    bank.forEach(function (q, i) { rank[q.id] = i; });
-    chosen.sort(function (a, b) { return rank[a.id] - rank[b.id]; });
-    return chosen;
+    repairCompetency(chosen, pools, spec, n);
+    return arrange(chosen, rng);
   }
 
   // 90 seconds per item. Not an invention and not a preference: it is the
@@ -136,6 +260,7 @@
 
   var api = {
     plan: plan, apportion: apportion, blockSeconds: blockSeconds,
+    seededRng: seededRng, shuffle: shuffle,
     SECONDS_PER_ITEM: SECONDS_PER_ITEM
   };
   root.S1 = root.S1 || {};
