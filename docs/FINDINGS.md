@@ -113,6 +113,26 @@ impossible cells is pinned in its own assertion so widening the excuse shows
 up as a failure. Measured: 0 impossible cells at 40, 3 at 30, 3 at 20, 7 at
 10, and in every case the apportionment misses nothing that was reachable.
 
+**Ending a block must not overwrite a container something else is cached
+from.** `endBlock()` replaced `#MainContainerID`'s innerHTML, which destroyed
+`#itemBody` (cached by `js/app.js` at `start()`) and `#labsPane` (mounted there
+by `js/labs.js`). End a block, return to the launcher, begin another: the new
+block rendered into a DETACHED node. Nothing threw, nothing logged, the screen
+stayed on "This block has ended" while state reported 20 live items. It now
+COVERS the frame with an appended panel and `enterExam()` removes it.
+
+**A test that stops at the screen it was checking will miss what comes next.**
+The End Block test ended a block, returned to the launcher, asserted the right
+screen was up — and passed throughout the bug above. Ending a block is only
+really tested by *starting another one*. Three assertions were added for that,
+and all three fail against the innerHTML version.
+
+**Sweep for cueing, do not spot-check it.** Three of 120 items contained their
+own keyed answer in the stem — q41 described the finding it then asked the
+reader to name, q99 reported the very analyte it asked for. Every structural
+gate passed them. A one-line sweep (does the stem contain its answer?) found
+all three at once and is now a gate.
+
 **Randomness has to be confined inside the strata, not applied to the bank.**
 Drawing N items at random from a 120-item bank preserves the published mix only
 on average: at N=40 the Diagnosis count has an SD of about 2.6 against a

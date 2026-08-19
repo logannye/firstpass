@@ -302,3 +302,19 @@ test('keyed answers are spread across all five option letters', () => {
       `A bank that under-uses a letter teaches a heuristic the real exam does not reward.`);
   }
 });
+
+// An item whose stem already contains its keyed answer tests reading, not
+// medicine. Three of the first 120 did — q41 named the finding it then asked
+// for, q99 reported the very analyte it asked the reader to name — and none of
+// the structural checks above could see it.
+test('no stem gives away its own keyed answer', () => {
+  const cued = [];
+  for (const q of QUESTIONS) {
+    const answer = q.options.find((o) => o.label === q.answer).text;
+    const core = norm(answer).replace(/^(the|a|an) /, '');
+    // Short answers ("Gout", "Type III") legitimately recur in a stem's
+    // differential or units; only a substantial phrase is a real giveaway.
+    if (core.length > 14 && norm(q.stem).includes(core)) cued.push(`${q.id}: "${answer}"`);
+  }
+  assert.deepEqual(cued, [], `stems containing their own answer:\n  ${cued.join('\n  ')}`);
+});

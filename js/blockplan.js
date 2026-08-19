@@ -115,7 +115,10 @@
   // window means no whole number of items can represent that cell at this
   // size — Human Development's 1-3% at n=20 spans 0.2 to 0.6 items — and such
   // cells are simply not steered.
-  function window(cell, n) {
+  // NOT named `window`: this module's IIFE resolves the global `window` at call
+  // time, but a local function of that name shadows it for everything inside,
+  // which is a trap waiting for the first line that needs the real one.
+  function feasibleWindow(cell, n) {
     var lo = Math.ceil((cell.min * n) / 100), hi = Math.floor((cell.max * n) / 100);
     return lo <= hi ? { lo: lo, hi: hi } : null;
   }
@@ -154,7 +157,7 @@
     var target = apportion(spec.competencies, n);
     var bounds = {};
     Object.keys(target).forEach(function (k) {
-      bounds[k] = window(spec.competencies[k], n);
+      bounds[k] = feasibleWindow(spec.competencies[k], n);
     });
 
     var drawn = {};

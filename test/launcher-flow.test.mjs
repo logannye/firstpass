@@ -180,6 +180,89 @@ test('End Block finishes the block, and its Return to Start Screen goes back', a
   assert.deepEqual(await screens(), { launcher: true, exam: false });
 });
 
+// The End Block test above returned to the launcher and checked the SCREEN,
+// then stopped — so it passed while ending a block left the exam permanently
+// broken. endBlock() used to overwrite #MainContainerID, destroying #itemBody,
+// which js/app.js caches from start(); the next block rendered into a detached
+// node with nothing thrown and nothing logged. The screen said "This block has
+// ended" while state reported 20 live items. Ending a block is only really
+// tested by starting another one.
+test('a block started AFTER ending one actually renders', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+
+  await page.click('#EndBlock');
+  await page.click('.dialog button[data-action="end"]');
+  await page.waitForSelector('#blockEnded');
+  await page.click('#backToStart');
+  await page.waitForSelector('#beginBlock');
+
+  await page.check('#size20');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText', { timeout: 5000 });
+
+  const live = await page.evaluate(() => {
+    const stem = document.querySelector('#mainUI .ITSStemText');
+    return {
+      inDocument: !!stem && document.body.contains(stem),
+      visible: !!stem && stem.getBoundingClientRect().width > 0,
+      endedPanel: !!document.getElementById('blockEnded'),
+      items: S1.state.count(),
+      rail: document.querySelectorAll('#leftnav li[data-index]').length,
+    };
+  });
+  assert.equal(live.inDocument, true, 'the new block must render into the live document');
+  assert.ok(live.visible, 'the new block\'s stem must have layout, not be in a detached tree');
+  assert.equal(live.endedPanel, false, 'the previous block\'s ended panel must be gone');
+  assert.equal(live.items, 20);
+  assert.equal(live.rail, 20, 'the rail must show the new block');
+});
+
+// Lab Values lives inside #MainContainerID too, so the same overwrite took it
+// out. A block that ends and restarts must leave the tools working.
+test('the tool panels still work after a block has ended and another begun', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  await page.click('#EndBlock');
+  await page.click('.dialog button[data-action="end"]');
+  await page.waitForSelector('#blockEnded');
+  await page.click('#backToStart');
+  await page.waitForSelector('#beginBlock');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+
+  await page.click('#LabValues');
+  await page.waitForTimeout(200);
+  const labs = await page.evaluate(() => {
+    const el = document.getElementById('labsPane');
+    return { present: !!el, visible: !!el && !el.hidden && el.getBoundingClientRect().width > 0,
+             rows: document.querySelectorAll('#labsPane tr').length };
+  });
+  assert.equal(labs.present, true, '#labsPane must survive a block ending');
+  assert.ok(labs.visible, 'Lab Values must still open');
+  assert.ok(labs.rows > 20, `Lab Values must still have its table, got ${labs.rows} rows`);
+  await page.click('#LabValues');
+});
+
+// Ending a block finalizes it: "you will not be able to revisit the questions".
+test('the rail stops offering questions once the block has ended', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  assert.equal(await page.evaluate(() => document.querySelectorAll('#leftnav li[data-index]').length), 10);
+
+  await page.click('#EndBlock');
+  await page.click('.dialog button[data-action="end"]');
+  await page.waitForSelector('#blockEnded');
+
+  assert.equal(await page.evaluate(() => document.querySelectorAll('#leftnav li[data-index]').length), 0,
+    'rail rows must not stay live over a block that no longer exists');
+  assert.ok(await page.evaluate(() => !!document.getElementById('blockEnded')),
+    'the ended panel must still be up');
+});
+
 test('choosing a different size after a block starts a genuinely new one', async () => {
   await page.check('#size10');
   await page.click('#beginBlock');

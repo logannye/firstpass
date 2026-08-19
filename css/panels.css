@@ -440,7 +440,11 @@ html.white-on-black #modal .modalButtons button:not(.yesBtn):not(.noBtn):hover {
    measured against any reference — the real driver navigates to the NEXT
    block instead of showing a static page, which this single-block replica
    has no equivalent of. */
-#blockEnded { padding: 60px; text-align: center; }
+/* The ended-block panel COVERS the item frame rather than replacing the
+   container's contents — see js/modals.js. #ElementDisplayFrameID sets an
+   explicit display, so [hidden] needs help to win against it. */
+#blockEnded { padding: 60px; text-align: center; flex: 1 1 auto; }
+#ElementDisplayFrameID[hidden] { display: none; }
 
 /* Tabs are pill-topped: grey when idle, transparent with an indigo label
    when active. reference/itd-panels.txt:3613-3644 (ul.itdtabnav li a) —

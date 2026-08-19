@@ -631,7 +631,7 @@ window.STEP1_QUESTIONS = [
     id: "q41",
     system: "human-development",
     competency: "medical-knowledge",
-    stem: "A 13-year-old boy is brought to the office for a health maintenance examination. Physical examination shows enlargement of the testes and scrotum with reddening and thinning of the scrotal skin; sparse, lightly pigmented hair is present at the base of the penis. Growth velocity has increased over the past 6 months. Which of the following is the earliest physical sign of puberty in boys?",
+    stem: "An 11-year-old boy is brought to the office for a health maintenance examination. He has no complaints. He is at the 55th percentile for height and the 60th percentile for weight, and his growth velocity is unchanged from previous visits. Physical examination shows no pubertal changes. His mother asks what the first sign of puberty will be. Which of the following normally occurs earliest in male puberty?",
     options: [
       { label: "A", text: "Appearance of axillary hair" },
       { label: "B", text: "Deepening of the voice" },
@@ -1373,7 +1373,7 @@ window.STEP1_QUESTIONS = [
     id: "q94",
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
-    stem: "A 46,XY newborn has ambiguous external genitalia with a blind-ending perineal opening. Testes are palpable in the inguinal canals, and müllerian structures are absent. At puberty, the phallus enlarges and the voice deepens. Serum testosterone concentration is normal and the ratio of testosterone to dihydrotestosterone is increased. Deficiency of which of the following enzymes best explains these findings?",
+    stem: "A 46,XY newborn has ambiguous external genitalia with a blind-ending perineal opening. Testes are palpable in the inguinal canals, and müllerian structures are absent. Serum testosterone concentration is within the reference range for age and the ratio of testosterone to dihydrotestosterone is increased. He is reevaluated at 14 years of age, when the phallus has enlarged and the voice has deepened. Deficiency of which of the following enzymes best explains these findings?",
     options: [
       { label: "A", text: "17α-Hydroxylase" },
       { label: "B", text: "21-Hydroxylase" },
@@ -1443,7 +1443,7 @@ window.STEP1_QUESTIONS = [
     id: "q99",
     system: "reproductive-endocrine",
     competency: "medical-knowledge",
-    stem: "A 44-year-old man has noticed that his wedding ring and shoes no longer fit and that his facial features have coarsened over several years. Examination shows an enlarged tongue and prominent supraorbital ridges. Serum insulin-like growth factor 1 concentration is markedly increased, and growth hormone concentration is not suppressed after an oral glucose load. Excess secretion of growth hormone acts on the liver to increase production of which of the following?",
+    stem: "A 44-year-old man has noticed that his wedding ring and shoes no longer fit and that his facial features have coarsened over several years. Examination shows an enlarged tongue and prominent supraorbital ridges. Serum growth hormone concentration is not suppressed after an oral glucose load. Most of the peripheral growth-promoting effects of growth hormone are mediated not by the hormone itself but by a peptide it induces in the liver. Which of the following is that peptide?",
     options: [
       { label: "A", text: "Corticosteroid-binding globulin" },
       { label: "B", text: "Growth hormone-releasing hormone" },
