@@ -46,12 +46,81 @@
     refresh();
   }
 
+  // ---------------------------------------------------------------------
+  // Screens
+  //
+  // Two of them: the launcher (js/launcher.js) and the exam shell. Which one
+  // opens is decided once, in start(), from whether there is a block to
+  // resume. Everything else in this file is wired exactly once regardless of
+  // screen — the panels mount to document.body and the delegated listeners
+  // survive both — so entering a screen only shows/hides and starts/stops the
+  // clock. There is no teardown to get wrong.
+  // ---------------------------------------------------------------------
+
+  function bank() { return root.STEP1_QUESTIONS || []; }
+  function spec() { return root.STEP1_SPEC; }
+
+  function enterLauncher() {
+    S1.timer.stop();
+    document.getElementById("mainUI").hidden = true;
+    var el = document.getElementById("launcher");
+    el.hidden = false;
+    var st = S1.state.get();
+    S1.launcher.render(el, spec(), (st && st.blockSize) || S1.launcher.DEFAULT_SIZE);
+  }
+
+  function enterExam() {
+    document.getElementById("launcher").hidden = true;
+    document.getElementById("mainUI").hidden = false;
+    refresh();
+    var st = S1.state.get();
+    S1.footer.setTimes(st.blockSecondsRemaining, st.daySecondsRemaining);
+    S1.timer.start(function () { S1.modals.show("timeout"); });
+  }
+
+  // Build the block for `size` and start it. The subset is apportioned to the
+  // published content specification (js/blockplan.js), and the clock is that
+  // module's 90 seconds an item — the rate the real exam uses under both of
+  // its published formats.
+  function begin(size) {
+    var block = S1.blockplan.plan(bank(), size, spec());
+    S1.state.beginBlock(block, S1.blockplan.blockSeconds(size));
+    // beginBlock() carries theme/zoom/strikeout across, but the menu's own
+    // rendered state (which row is ticked) is rebuilt from state, so it has
+    // to be re-applied against the state that now exists.
+    S1.tools.apply(S1.state.get());
+    S1.tools.render(document.getElementById("toolsAnchor"));
+    enterExam();
+  }
+
+  // A session is resumable only if every id it stored still resolves against
+  // the current bank AND the block was actually started. The id check is what
+  // makes changing the block size self-invalidating: a stored 20-item session
+  // simply does not match a 30-item one, so the launcher reappears rather
+  // than half-restoring something.
+  function resume() {
+    var ids = S1.state.savedIds();
+    if (!ids) return false;
+    var byId = {};
+    bank().forEach(function (q) { byId[q.id] = q; });
+    var block = [];
+    for (var i = 0; i < ids.length; i++) {
+      if (!byId[ids[i]]) return false;
+      block.push(byId[ids[i]]);
+    }
+    S1.state.create(block);
+    return S1.state.load() && !!S1.state.get().blockStarted;
+  }
+
   function start() {
     els.rail = document.getElementById("leftnav");
     els.item = document.getElementById("itemBody");
 
-    S1.state.create(root.STEP1_QUESTIONS || []);
-    S1.state.load();
+    var resumable = resume();
+    // Nothing to resume: install a blank state over an empty block so every
+    // module below (tools.apply, footer, modals) has a state to read while
+    // the launcher is up.
+    if (!resumable) S1.state.create([]);
 
     S1.header.render(document.getElementById("InfoPanelFrameID"));
     S1.footer.render(document.getElementById("ControlPanelFrameID"));
@@ -111,6 +180,17 @@
         S1.modals.show("help");
         return;
       }
+      if (li.dataset.action === "restart") {
+        closeToolsMenu();
+        // Abandoning a block discards it, exactly as ending one does: leaving
+        // the saved session behind would make the launcher's next Begin race
+        // with a resume of the block just walked away from. abandonBlock()
+        // rather than reset() so the reader's theme/zoom survive — changing
+        // your mind about block length is not a request to undo Settings.
+        S1.state.abandonBlock();
+        enterLauncher();
+        return;
+      }
       if (li.dataset.action === "zoom") S1.tools.setZoom(li.dataset.value);
       if (li.dataset.action === "theme") S1.tools.setTheme(li.dataset.value);
       if (li.dataset.action === "strikeout") S1.tools.toggleStrikeout();
@@ -154,14 +234,6 @@
       go(S1.state.get().currentIndex + 1);
     });
 
-    var st0 = S1.state.get();
-    S1.footer.setTimes(st0.blockSecondsRemaining, st0.daySecondsRemaining);
-    // Task 9's alert("Time expired") placeholder is gone: S1.modals exists
-    // now, so the block-expiry callback shows the real Time Expired dialog.
-    S1.timer.start(function () { S1.modals.show("timeout"); });
-
-    refresh();
-
     S1.annotate.enable(els.item);
 
     S1.notes.mount();
@@ -194,9 +266,24 @@
     root.addEventListener("blur", function () {
       if (S1.state.get().strictProctoring) S1.modals.show("unauthorizedbreak");
     });
+
+    document.addEventListener("s1:begin", function (e) { begin(e.detail.size); });
+
+    // js/modals.js announces the end of a block rather than navigating, so
+    // this is the only place that decides a screen. The finished-block panel
+    // it leaves behind stays up until the reader dismisses it.
+    document.addEventListener("s1:blockended", function () {
+      var back = document.getElementById("backToStart");
+      if (back) back.addEventListener("click", enterLauncher);
+    });
+
+    if (resumable) enterExam(); else enterLauncher();
   }
 
-  var api = { start: start, refresh: refresh, syncRail: syncRail, go: go };
+  var api = {
+    start: start, refresh: refresh, syncRail: syncRail, go: go,
+    begin: begin, enterLauncher: enterLauncher, enterExam: enterExam, resume: resume
+  };
   root.S1 = root.S1 || {};
   root.S1.app = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

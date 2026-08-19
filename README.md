@@ -6,7 +6,8 @@ A browser replica of the 2026 USMLE Step 1 in-exam interface.
 
 ## Run it
 
-Open `index.html`. No build, no server, no dependencies.
+Open `index.html`. No build, no server, no dependencies. You land on the
+pre-test screen, choose a block length, and click **Begin Block**.
 
 ```bash
 open index.html
@@ -19,10 +20,68 @@ directly):
 npm start   # http://localhost:8123
 ```
 
+## The pre-test screen
+
+The app opens on a launcher offering four block lengths. Its layout is taken
+from the driver's own launcher, `reference/step1-orientation-01.png` — page
+ground, rule colour, section-heading colour and the 1024px column were all
+sampled from that capture (see `css/launcher.css` for the per-value
+citations). The USMLE wordmark, the formal examination name and the
+FSMB/NBME copyright line that surround it there are **not** reproduced:
+trademarks, and `NOTICE` commits that this application ships no NBME content.
+
+| Choose | Clock | Content mix |
+|---|---|---|
+| 10 questions | 15 minutes | closest achievable |
+| 20 questions | 30 minutes | closest achievable |
+| 30 questions | 45 minutes | closest achievable |
+| 40 questions | 1 hour | matches every published range |
+
+**The clock is 90 seconds per question.** That is not a preference: it is the
+rate the real exam uses under *both* its published formats — 60 minutes for
+40 items before 2026-05-14, and 30 minutes for 20 items after it. A gate
+derives it from both and fails if they ever stop agreeing.
+
+**Only a 40-question block can satisfy every published content range**, and
+the reason is arithmetic rather than a shortcut in the selection. Human
+Development's published share is 1–3%; at 20 items that spans 0.2 to 0.6
+questions, so 0 is under and 1 is over and no whole number works. The gate
+states the achievable claim precisely: *every cell either lands inside its
+published range, or is one no integer count could satisfy at that size* — so
+a selection that missed a cell it **could** have hit still fails.
+
+Cells no integer can satisfy, by size (computed in
+`test/unit/blockplan.test.mjs`, not asserted from a table):
+
+| Size | Unsatisfiable cells |
+|---|---|
+| 40 | none |
+| 30 | Human Development, Biostatistics & Epidemiology, Practice-based Learning |
+| 20 | Human Development, Social Sciences, Communication |
+| 10 | 7 of the 15 cells |
+
+Shorter blocks are drawn by `js/blockplan.js`: apportion the size over the
+system table by largest remainder, then fill those seats from the bank while
+steering the competency mix toward its own apportionment. The system quota is
+held exactly; competency is the one allowed to drift, because the two cannot
+both be guaranteed from a fixed bank — that is matrix rounding, not
+one-dimensional apportionment. Measured: competency also lands exactly at 30
+and 40, and is off by one at 10 and 20, where its target is itself
+unsatisfiable. Selection is deterministic — the same size always yields the
+same block.
+
+**Getting back.** A reload resumes the block in progress; the launcher only
+appears when there is none. **End Block** — the driver's own control — now
+returns there instead of replacing the page. There is also a
+*Return to Start Screen* row in the Settings menu, which is the one control in
+this replica's chrome that the real driver has no equivalent for; it is
+recorded as a divergence in `docs/FINDINGS.md`. Both paths discard the block,
+and neither disturbs your theme, zoom or strikeout setting.
+
 ## The question set
 
-`data/questions.js` ships 40 original items whose subject-matter mix is
-proportioned to the **published USMLE Step 1 test specifications** — the
+`data/questions.js` ships a bank of 40 original items whose subject-matter mix
+is proportioned to the **published USMLE Step 1 test specifications** — the
 percentage ranges recorded, with source URLs and a retrieval date, in
 `reference/step1-specifications.json`.
 
@@ -114,7 +173,8 @@ since the schema has no "bold data row" shape).
 
 ## What works
 
-Item navigation · answer selection · Mark Question · per-option strikeout ·
+Block length selection (10/20/30/40, clock scaled at 90s an item) ·
+item navigation · answer selection · Mark Question · per-option strikeout ·
 text highlighting · per-item notes · two-column media items · Lab Values with search, SI units and
 four tabs · draggable calculator · Settings (Resize Text 100/125/150/200%,
 Color Theme, Show/Hide Strikeout, Help) · block and day timers · Lock ·
@@ -178,9 +238,9 @@ for research that was never done:
 ## Tests
 
 ```bash
-npm test           # unit + shell geometry + item geometry + panel geometry
+npm test           # unit + shell/item/panel geometry + launcher flow
 npm run test:pixel # visual diff against the captured reference
-npm run test:all   # all five gates, in one command
+npm run test:all   # all six gates, in one command
 ```
 
 The shell geometry gate reads its expected values from
@@ -189,6 +249,13 @@ driver — so those tests cannot drift from the thing they replicate.
 
 `npm test`'s unit tier also gates the question set's content mix against
 `reference/step1-specifications.json` — see **The question set** above.
+
+`npm run test:flow` drives the real page end to end: which screen opens, what
+Begin actually builds at each size, that the clock does not run behind the
+launcher, that a reload resumes, and that all three ways out of a block leave
+no resumable session behind. The unit tests either side of it cannot see any of
+that — a perfect apportionment the launcher never calls passes every one of
+them.
 
 `npm run test:panels` gates the calculator's display: that the value fits
 between its borders rather than being sheared by `overflow: hidden`, and

@@ -91,6 +91,11 @@ function stubDom(rows) {
     EndBlock: endBlockEl,
     Lock: lockEl,
     'tools-menu1': noopEl({ hidden: true }),
+    // The two screens app.js now chooses between (js/launcher.js). Their
+    // `hidden` flags are real so a test can assert which screen is up.
+    launcher: noopEl({ hidden: true }),
+    mainUI: noopEl({ hidden: true }),
+    toolsAnchor: noopEl(),
   };
   global.document = {
     createElement() { return noopEl(); },
@@ -115,9 +120,19 @@ function makeFakeState() {
     { id: 'q1', options: [{ label: 'A', text: 'a' }, { label: 'B', text: 'b' }] },
     { id: 'q2', options: [{ label: 'A', text: 'a' }] },
   ];
-  const st = { currentIndex: 0, answers: {}, marked: {}, strikeouts: {}, strikeoutVisible: true, strictProctoring: false };
+  const st = { currentIndex: 0, answers: {}, marked: {}, strikeouts: {}, strikeoutVisible: true,
+               strictProctoring: false, blockStarted: false, blockSize: null,
+               blockSecondsRemaining: 3600, daySecondsRemaining: 3600 };
   return {
-    create() {}, load() {}, save() {},
+    create() {}, load() {}, save() {}, reset() {},
+    // No stored session, so app.js's resume() reports false and start() opens
+    // the launcher. Tests that need the exam call S1.app.enterExam().
+    savedIds() { return null; },
+    beginBlock(qs, seconds) {
+      st.blockStarted = true; st.blockSize = qs.length;
+      st.blockSecondsRemaining = seconds; st.daySecondsRemaining = seconds;
+      return st;
+    },
     get() { return st; },
     current() { return questions[st.currentIndex]; },
     count() { return questions.length; },
@@ -138,7 +153,7 @@ let railRenderCalls, itemRenderCalls, headerSetCounterCalls, annotateEnableCalls
 let notesMountCalls, notesToggleCalls, notesFlushCalls;
 let calculatorMountCalls, calculatorToggleCalls;
 let labsMountCalls, labsToggleCalls;
-let modalsMountCalls, modalsShowCalls, timerStartCallback;
+let modalsMountCalls, modalsShowCalls, timerStartCallback, launcherRenderCalls;
 
 beforeEach(() => {
   global.window = undefined;
@@ -147,7 +162,7 @@ beforeEach(() => {
   notesMountCalls = 0; notesToggleCalls = 0; notesFlushCalls = 0;
   calculatorMountCalls = 0; calculatorToggleCalls = 0;
   labsMountCalls = 0; labsToggleCalls = 0;
-  modalsMountCalls = 0; modalsShowCalls = []; timerStartCallback = null;
+  modalsMountCalls = 0; modalsShowCalls = []; timerStartCallback = null; launcherRenderCalls = [];
   global.S1 = {
     state: makeFakeState(),
     rail: { render() { railRenderCalls++; } },
@@ -166,6 +181,15 @@ beforeEach(() => {
     // hand, not here. start() just needs these to exist so wiring the menu
     // up doesn't throw.
     tools: { render() {}, apply() {}, setZoom() {}, setTheme() {}, toggleStrikeout() {} },
+    // The launcher screen (js/launcher.js) has its own unit tests; start()
+    // only needs render() to exist and a default size to hand it.
+    launcher: { render(...a) { launcherRenderCalls.push(a); }, DEFAULT_SIZE: 40, SIZES: [10, 20, 30, 40] },
+    // js/blockplan.js is gated by test/unit/blockplan.test.mjs. Here it only
+    // has to return SOMETHING of the requested length so begin() can run.
+    blockplan: {
+      plan(bank, n) { return Array.from({ length: n }, (_, i) => ({ id: 'p' + i })); },
+      blockSeconds(n) { return n * 90; },
+    },
     // Stem highlighting (Task 11) is exercised by test/unit/annotate.test.mjs,
     // not here; start() calls S1.annotate.enable(els.item) as its last step,
     // so this just needs to exist so that call doesn't throw. Recorded so a
@@ -356,16 +380,76 @@ test('start() wires Lock to show("lock")', () => {
   assert.deepEqual(modalsShowCalls, ['lock']);
 });
 
-test("start() wires the timer's expiry callback to show(\"timeout\"), replacing Task 9's alert() placeholder", () => {
-  stubDom([]);
+test('the clock does not run while the launcher is up, and starts when the block does', () => {
+  const { docListeners } = stubDom([]);
   const app = require('../../js/app.js');
   app.start();
 
+  // A countdown ticking behind the pre-test screen would spend a reader's
+  // block before they had chosen how long it should be.
+  assert.equal(timerStartCallback, null, 'S1.timer.start must not run while the launcher is up');
+  assert.ok(launcherRenderCalls.length > 0, 'start() renders the launcher when there is nothing to resume');
+
+  docListeners['s1:begin']({ detail: { size: 20 } });
+  assert.equal(typeof timerStartCallback, 'function', 'beginning a block starts the countdown');
+});
+
+test("the expiry callback shows the Time Expired dialog, replacing Task 9's alert() placeholder", () => {
+  const { docListeners } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  docListeners['s1:begin']({ detail: { size: 20 } });
+
   assert.equal(typeof timerStartCallback, 'function', 'S1.timer.start must be called with an expiry callback');
-
   timerStartCallback();
-
   assert.deepEqual(modalsShowCalls, ['timeout']);
+});
+
+test('Begin sizes both the block and the clock from the chosen count', () => {
+  const { docListeners, els } = stubDom([]);
+  const app = require('../../js/app.js');
+  app.start();
+  assert.equal(els.launcher.hidden, false, 'the launcher is up before Begin');
+  assert.equal(els.mainUI.hidden, true, 'and the exam is not');
+
+  docListeners['s1:begin']({ detail: { size: 30 } });
+
+  const st = S1.state.get();
+  assert.equal(st.blockSize, 30, 'the block records the chosen size');
+  assert.equal(st.blockSecondsRemaining, 30 * 90, '90 seconds an item');
+  assert.equal(st.daySecondsRemaining, 30 * 90);
+  assert.equal(els.launcher.hidden, true, 'Begin hides the launcher');
+  assert.equal(els.mainUI.hidden, false, 'Begin shows the exam');
+});
+
+test('a resumable session opens on the exam and never renders the launcher', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  global.STEP1_QUESTIONS = [{ id: 'a' }, { id: 'b' }];
+  S1.state.savedIds = () => ['a', 'b'];
+  S1.state.load = () => { S1.state.get().blockStarted = true; return true; };
+
+  app.start();
+
+  assert.equal(els.mainUI.hidden, false, 'a resumable block opens the exam');
+  assert.equal(els.launcher.hidden, true, 'the launcher must not flash over a resumed block');
+  assert.deepEqual(launcherRenderCalls, [], 'the launcher must not even render');
+  assert.equal(typeof timerStartCallback, 'function', 'resuming restarts the countdown');
+  delete global.STEP1_QUESTIONS;
+});
+
+test('a stored session naming an item the bank no longer has falls back to the launcher', () => {
+  const { els } = stubDom([]);
+  const app = require('../../js/app.js');
+  global.STEP1_QUESTIONS = [{ id: 'a' }];
+  S1.state.savedIds = () => ['a', 'gone'];
+  S1.state.load = () => { throw new Error('load() must not run on an unresolvable session'); };
+
+  app.start();
+
+  assert.equal(els.launcher.hidden, false, 'an unresolvable session must not half-restore');
+  assert.equal(timerStartCallback, null, 'and must not start a clock');
+  delete global.STEP1_QUESTIONS;
 });
 
 test('a window blur does nothing when strictProctoring is off (the default)', () => {

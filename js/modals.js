@@ -212,9 +212,20 @@
   function endBlock() {
     root.S1.timer.stop();
     var answered = Object.keys(root.S1.state.get().answers).length;
+    var total = root.S1.state.count();
     document.getElementById("MainContainerID").innerHTML =
       '<div id="blockEnded"><h1>This block has ended.</h1>' +
-      '<p>Answered ' + answered + ' of ' + root.S1.state.count() + ' items.</p></div>';
+      '<p>Answered ' + answered + ' of ' + total + ' items.</p>' +
+      '<p><button id="backToStart" type="button">Return to Start Screen</button></p></div>';
+    // A block that has ended must not be resumable: without clearing the
+    // saved session, the next load would restore this finished block instead
+    // of offering the launcher, and "you will not be able to revisit the
+    // questions" would be false on the very next reload.
+    root.S1.state.abandonBlock();
+    // Announced rather than called, so this module keeps knowing nothing
+    // about screens. js/app.js owns which screen is up and listens for this.
+    document.dispatchEvent(new CustomEvent("s1:blockended",
+      { detail: { answered: answered, total: total } }));
   }
 
   var api = {

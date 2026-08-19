@@ -115,6 +115,12 @@ before(async () => {
   browser = await chromium.launch();
   page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
   await page.goto('file://' + join(root, 'index.html'));
+  await page.waitForSelector('#beginBlock', { timeout: 5000 });
+  // The app now opens on the launcher (js/launcher.js), so this gate has to
+  // start a block before there is an item to measure. 40 items keeps the
+  // shipped bank's full mix on screen, which is what every reference capture
+  // this file cites was taken against.
+  await page.evaluate(() => S1.app.begin(40));
   await page.waitForSelector('.ITSStemText', { timeout: 5000 });
 });
 
@@ -128,6 +134,11 @@ beforeEach(async () => {
     document.documentElement.className = 'default zoom100';
     S1.app.refresh();
   });
+  // Cheap insurance: every assertion below measures the item, so a screen
+  // switch would turn real failures into null-dereferences that read as
+  // harness breakage rather than as the regression they are.
+  assert.equal(await page.evaluate(() => document.getElementById('mainUI').hidden), false,
+    'the exam screen must be up for any of these measurements to mean anything');
 });
 
 const rectOf = (sel) => page.evaluate((s) => {
