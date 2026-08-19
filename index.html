@@ -7,9 +7,11 @@
   <link rel="stylesheet" href="css/shell.css">
   <link rel="stylesheet" href="css/item.css">
   <link rel="stylesheet" href="css/panels.css">
+  <link rel="stylesheet" href="css/launcher.css">
 </head>
 <body>
-  <div id="mainUI">
+  <div id="launcher" hidden></div>
+  <div id="mainUI" hidden>
     <nav id="railNav">
       <div id="railHeading">Question<br>Status</div>
       <ol id="leftnav"></ol>
@@ -26,8 +28,10 @@
   </div>
 
   <script src="data/questions.js"></script>
+  <script src="data/step1-spec.js"></script>
   <script src="data/labvalues.js"></script>
   <script src="js/icons.js"></script>
+  <script src="js/blockplan.js"></script>
   <script src="js/state.js"></script>
   <script src="js/rail.js"></script>
   <script src="js/header.js"></script>
@@ -39,6 +43,7 @@
   <script src="js/notes.js"></script>
   <script src="js/calculator.js"></script>
   <script src="js/labs.js"></script>
+  <script src="js/launcher.js"></script>
   <script src="js/modals.js"></script>
   <script src="js/app.js"></script>
   <script>S1.app.start();</script>

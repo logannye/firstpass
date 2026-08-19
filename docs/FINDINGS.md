@@ -101,6 +101,53 @@ box appeared on click and stayed until something else took focus. Both inert
 rules are kept verbatim; deleting the `!important` line to "make them work"
 would make the replica less faithful, not more.
 
+**Only a 40-item block can satisfy every published range, and that is
+arithmetic.** Human Development's published share is 1-3%; at 20 items that
+spans 0.2 to 0.6 questions, so no whole number lands inside it. The launcher's
+shorter blocks therefore cannot make the claim the 40-item set makes, and
+`test/unit/blockplan.test.mjs` gates the achievable form instead: every cell
+either lands inside its range, or is one no integer could satisfy at that
+size. That wording is what keeps the gate un-fakeable — a selection that
+missed a cell it COULD have hit still fails, and the set of genuinely
+impossible cells is pinned in its own assertion so widening the excuse shows
+up as a failure. Measured: 0 impossible cells at 40, 3 at 30, 3 at 20, 7 at
+10, and in every case the apportionment misses nothing that was reachable.
+
+**System is held exactly; competency is allowed to drift.** A block cannot
+guarantee both dimensions out of a fixed bank — that is a matrix-rounding
+problem, not a one-dimensional apportionment. `js/blockplan.js` apportions
+systems, then fills those seats while steering competency toward its own
+apportionment, and a second pass fills any seat the steer could not, so the
+system quota always holds. Competency happens to land exactly at 30 and 40
+and is off by one at 10 and 20, where its own target is unsatisfiable anyway.
+
+**Display preferences are not block state, and THREE transitions can eat
+them.** Beginning, abandoning and ending a block all route through
+`create()`, which installs a blank state. The first version of this carried
+theme/zoom/strikeout across only `beginBlock()`, so abandoning a block from
+Settings silently reverted a dark theme — caught by
+`test/launcher-flow.test.mjs`, not by review. `state.abandonBlock()` now
+exists precisely so "leave this block" and "wipe everything" (`reset()`) are
+different operations.
+
+**The launcher reproduces a layout, not a brand.** Its ground, rule colour,
+heading colour and 1024px column were sampled from
+`reference/step1-orientation-01.png` with pngjs. The USMLE wordmark and logo,
+the formal examination name as a page heading, and the FSMB/NBME copyright
+line are deliberately absent, and `test/unit/launcher.test.mjs` gates their
+absence — while allowing the exam to be NAMED in explanatory prose, which is
+nominative use and is what the screen's own disclaimer depends on. The first
+version of that test banned the substring "USMLE" outright and failed on the
+disclaimer.
+
+**The Settings menu has a fifth row the driver does not.**
+`reference/step1-new-settings.png` shows exactly four: Resize Text, Color
+Theme, Show/Hide Strikeout, Help. *Return to Start Screen* is ours, added so a
+reader who picked the wrong block length has a way back that is not "finish or
+abandon the whole block". End Block — the driver's own control — also returns
+to the launcher, so this is the lighter of two paths rather than the only one.
+It lives in a popup and changes no measured geometry.
+
 **The hand cursor over "Mark Question" is a divergence, on purpose.** The
 driver sets `cursor: pointer` on the whole `.markBtnContainer`
 (`itd-item-frame.txt:2110`), which is right there because its text sits in a

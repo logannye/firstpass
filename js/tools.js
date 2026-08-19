@@ -64,6 +64,16 @@
           sub(THEMES, st.theme, "theme") + '</li>' +
         '<li class="tools-menu__item" data-action="strikeout" role="menuitem">Show/Hide Strikeout</li>' +
         '<li class="tools-menu__item" data-action="help" role="menuitem">Help</li>' +
+        // DIVERGENCE. The driver's Settings menu has exactly four rows
+        // (reference/step1-new-settings.png: Resize Text, Color Theme,
+        // Show/Hide Strikeout, Help) and no fifth. This one exists because a
+        // reader who picked the wrong block length needs a way back to the
+        // launcher that is not "finish or abandon the whole block"; End Block,
+        // the driver's own control, also returns there, so this is the lighter
+        // of two paths rather than the only one. It is the single added
+        // control in the replica's chrome and is confined to a popup menu, so
+        // it changes no measured geometry.
+        '<li class="tools-menu__item" data-action="restart" role="menuitem">Return to Start Screen</li>' +
       '</ul>';
   }
 

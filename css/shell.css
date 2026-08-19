@@ -17,6 +17,12 @@ body { overflow: hidden; }
 #mainUI {
   display: flex; height: 100vh; border-left: 1px solid #000;
 }
+/* #mainUI's own `display` outranks the [hidden] attribute's UA rule, so the
+   launcher screen (js/launcher.js) could not hide the exam without this.
+   Scoped to #mainUI rather than a global [hidden] reset: several panels rely
+   on the UA behaviour and a blanket rule would be a much wider change than
+   the one thing that needs it. */
+#mainUI[hidden] { display: none; }
 
 /* ---- left rail ----
    The nav is 105px so that its 1px right border sits outside the 104px list:

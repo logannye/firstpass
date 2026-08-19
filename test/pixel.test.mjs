@@ -103,6 +103,11 @@ before(async () => {
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
   await page.goto('file://' + join(root, 'index.html'));
+  // The app opens on the launcher (js/launcher.js) now, so a block has to be
+  // started before the exam shell exists to measure. 40 items is the size
+  // every reference capture in reference/ was taken against.
+  await page.waitForSelector('#beginBlock', { timeout: 5000 });
+  await page.evaluate(() => S1.app.begin(40));
   await page.waitForSelector('#leftnav li');
   await page.evaluate(() => {
     // Normalise content to the reference capture before measuring chrome.

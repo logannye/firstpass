@@ -15,6 +15,11 @@ before(async () => {
   browser = await chromium.launch();
   page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
   await page.goto('file://' + join(root, 'index.html'));
+  // The app opens on the launcher (js/launcher.js) now, so a block has to be
+  // started before the exam shell exists to measure. 40 items is the size
+  // every reference capture in reference/ was taken against.
+  await page.waitForSelector('#beginBlock', { timeout: 5000 });
+  await page.evaluate(() => S1.app.begin(40));
   // Best-effort settle wait for JS-rendered content (rail items are rendered
   // by inline script once app.js exists). Bounded and non-fatal: on a DOM
   // that never gets a #leftnav li (e.g. the empty Task 1 stub), this must
