@@ -14,7 +14,8 @@
 
 Every task's requirements implicitly include this section.
 
-- **Next 16 uses `proxy.ts`, NOT `middleware.ts`.** The exported function is `proxy`, not `middleware`. Verified against Next.js 16 upgrade docs. Writing `middleware.ts` produces a file Next silently ignores — the gate would appear to work in dev and fail open in production.
+- **Use `proxy.ts`, not `middleware.ts`.** Next 16 renamed the convention; the exported function is `proxy`.
+  ⚠️ **CORRECTION, measured 2026-08-25.** An earlier draft of this line claimed `middleware.ts` is *silently ignored* and that a gate written that way would *fail open in production*. **That is false.** On Next 16.3.2 `middleware.ts` still works: the build prints `⚠ The "middleware" file convention is deprecated. Please use "proxy" instead.`, the route table shows `ƒ Proxy (Middleware)`, and `/dashboard` still returns `307 → /login`. Use `proxy.ts` because it is the supported convention going forward, not because the old name breaks the gate. The original claim came from reading a deprecation notice and inferring removal — see [[feedback_your_own_repo_asserting_it_does_not_make_it_measured]].
 - **The `proxy` runtime is `nodejs` and cannot be configured.** Do not add `export const runtime = 'edge'`.
 - **The Supabase publishable key env var is `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`**, not `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
 - **Never move, rename, or edit any of:** `index.html`, `css/`, `js/`, `data/`, `reference/`, `tools/`, or any existing file under `test/`. The 261 existing tests resolve paths as `dirname(testfile)/..`; a move breaks all of them. Adding new files under `test/web/` is fine.
@@ -51,7 +52,8 @@ Created by this plan:
 | `lib/supabase/client.ts` | `createClient()` for client components |
 | `lib/supabase/proxy.ts` | `updateSession()` — the cookie-refresh + redirect logic `proxy.ts` calls |
 | `lib/exam-assets.ts` | Path allowlist and MIME mapping for the exam route |
-| `test/web/server.mjs` | Boots `next start` on port 3100 for the web test tier |
+| `test/web/server.mjs` | Starts/stops `next start` on port 3100 |
+| `test/web/global-setup.mjs` | Runs that server ONCE for the whole tier via `--test-global-setup`. Per-file `before(startServer)` races and produces EADDRINUSE the moment a second test file exists — measured 2026-08-25 |
 | `test/web/smoke.test.mjs` | `/` responds |
 | `test/web/gate.test.mjs` | **The critical gate**: `/exam` unauthenticated redirects |
 | `test/web/exam-assets.test.mjs` | `/exam` serves the right bytes and MIME types |
@@ -67,7 +69,7 @@ Not created here, deferred to Plan 2: `js/api.js`, the `items`/`blocks`/`respons
 - Modify: `.gitignore`
 - Create: `next.config.ts`, `tsconfig.json`, `next-env.d.ts` (generated)
 - Create: `app/layout.tsx`, `app/globals.css`, `app/page.tsx`
-- Create: `test/web/server.mjs`, `test/web/smoke.test.mjs`
+- Create: `test/web/server.mjs`, `test/web/global-setup.mjs`, `test/web/smoke.test.mjs`
 
 **Interfaces:**
 - Consumes: nothing
@@ -87,7 +89,7 @@ In `package.json`, add to `scripts` (keep every existing script exactly as it is
 ```json
 "dev": "next dev",
 "build": "next build",
-"test:web": "npm run build && node --test test/web/*.test.mjs"
+"test:web": "npm run build && node --env-file-if-exists=.env.local --test-global-setup=./test/web/global-setup.mjs --test test/web/*.test.mjs"
 ```
 
 Change `test:all` to include the web tier:
@@ -158,12 +160,9 @@ export async function stopServer() {
 Create `test/web/smoke.test.mjs`:
 
 ```javascript
-import { test, before, after } from 'node:test';
+import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { BASE, startServer, stopServer } from './server.mjs';
-
-before(startServer);
-after(stopServer);
+import { BASE } from './server.mjs';
 
 test('/ responds 200 and names the product', async () => {
   const res = await fetch(BASE);
@@ -501,12 +500,9 @@ This is the task the whole plan exists to de-risk. Read the note at the end befo
 // This asserts the RESPONSE, not that a function was called. A version that
 // checked "updateSession ran" would pass while the CDN served index.html
 // straight past it.
-import { test, before, after } from 'node:test';
+import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { BASE, startServer, stopServer } from './server.mjs';
-
-before(startServer);
-after(stopServer);
+import { BASE } from './server.mjs';
 
 // Task 5 appends the /exam paths to this array once that route exists.
 // They are absent here so this task commits green rather than known-red.
@@ -1039,7 +1035,7 @@ Expected: PASS — the endpoint returns 4xx.
 Change the `test:web` script so the tier loads `.env.local` when present:
 
 ```json
-"test:web": "npm run build && node --env-file-if-exists=.env.local --test test/web/*.test.mjs"
+"test:web": "npm run build && node --env-file-if-exists=.env.local --test-global-setup=./test/web/global-setup.mjs --test test/web/*.test.mjs"
 ```
 
 `--env-file-if-exists` is a Node built-in and does not fail when the file is

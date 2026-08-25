@@ -1,9 +1,7 @@
-import { test, before, after } from 'node:test';
+import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { BASE, startServer, stopServer } from './server.mjs';
+import { BASE } from './server.mjs';
 
-before(startServer);
-after(stopServer);
 
 test('/ responds 200 and names the product', async () => {
   const res = await fetch(BASE);
