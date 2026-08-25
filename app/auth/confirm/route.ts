@@ -12,13 +12,16 @@ export async function GET(request: Request) {
   const next = searchParams.get('next') ?? '/dashboard';
 
   if (!token_hash || !type) {
-    return NextResponse.redirect(`${origin}/login?error=1`);
+    return NextResponse.redirect(`${origin}/login?error=link`);
   }
 
   const supabase = await createClient();
   const { error } = await supabase.auth.verifyOtp({ type, token_hash });
 
-  if (error) return NextResponse.redirect(`${origin}/login?error=1`);
+  // A used or expired token is NOT a bad password. Conflating the two sent a
+  // user who had already signed in successfully back to "that email and
+  // password did not match", which reads as a broken link.
+  if (error) return NextResponse.redirect(`${origin}/login?error=link`);
 
   // Only same-origin absolute paths; otherwise this is an open redirect.
   const dest = next.startsWith('/') && !next.startsWith('//') ? next : '/dashboard';
