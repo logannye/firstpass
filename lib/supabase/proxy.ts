@@ -2,7 +2,7 @@ import { createServerClient } from '@supabase/ssr';
 import { NextResponse, type NextRequest } from 'next/server';
 
 // Paths that require a session. Everything else is public.
-const PROTECTED = ['/exam', '/api', '/dashboard'];
+const PROTECTED = ['/exam', '/api', '/dashboard', '/account'];
 
 export async function updateSession(request: NextRequest) {
   let supabaseResponse = NextResponse.next({ request });
