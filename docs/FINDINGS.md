@@ -130,6 +130,18 @@ screen was up — and passed throughout the bug above. Ending a block is only
 really tested by *starting another one*. Three assertions were added for that,
 and all three fail against the innerHTML version.
 
+**A gate suite that only tests REFUSAL certifies a broken app as working.**
+`test/web/gate.test.mjs` has 14 assertions that a signed-out request cannot
+reach `/exam`. Measured 2026-08-25: with `resolveAsset()` short-circuited to
+return `null` — the handler serving literally nothing — **all 14 still passed**,
+because a 404 refuses a signed-out visitor just as well as a redirect does. The
+suite would have declared a completely broken application secure and correct.
+`test/web/exam-serves.test.mjs` is the other half: it signs in with a dedicated
+test account via a one-time magic link (no password exists anywhere) and asserts
+`/exam` returns 200 with `InfoPanelFrameID`, `railHeading` and `S1.app.start`,
+that the assets carry the right MIME types and `Cache-Control: private`, and
+that `reference/` still 404s. Both halves are needed; neither alone means much.
+
 **Sweep for cueing, do not spot-check it.** Three of 120 items contained their
 own keyed answer in the stem — q41 described the finding it then asked the
 reader to name, q99 reported the very analyte it asked for. Every structural
