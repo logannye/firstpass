@@ -187,10 +187,10 @@ create policy responses_own on responses for select to authenticated
 - [ ] **Step 4: Apply it**
 
 ```bash
-supabase db push --project-ref mwwmhmjrwdxxbhkbyhej
+supabase db push --linked --password "$SUPABASE_DB_PASSWORD" --yes
 ```
 
-This pushes **migrations only** — unlike `supabase config push`, which sends the entire `config.toml` and would silently change unrelated project settings. Do not substitute one for the other.
+Run `--dry-run` first to see exactly which migrations would apply. `db push` takes `--linked`; `--project-ref` is not a valid flag for it (measured 2026-08-25). This pushes **migrations only** — unlike `supabase config push`, which sends the entire `config.toml` and would silently change unrelated project settings. Do not substitute one for the other.
 
 - [ ] **Step 5: Seed the lookup tables from the spec**
 
@@ -284,7 +284,7 @@ test('the database bank matches data/questions.js exactly', { skip: !process.env
 });
 ```
 
-`test/unit/questions.test.mjs` already defines `BANK` via its `loadWindowFile` helper — reuse it, do not re-read the file.
+⚠️ The bank variable in that file is **`QUESTIONS`**, not `BANK`. Reuse it; do not re-read the file.
 
 - [ ] **Step 2: Run it to verify it fails**
 
@@ -318,7 +318,7 @@ test('the systems and competencies tables equal step1-spec.js exactly', { skip: 
 });
 ```
 
-`SPEC` is already defined in this file by its `loadWindowFile` helper — reuse it.
+⚠️ Names in `test/unit/questions.test.mjs`: the bank is **`QUESTIONS`** (not `BANK`), `SPEC` is **`reference/step1-specifications.json`** (not `data/step1-spec.js`), and `keysOf(table)` filters `_`-prefixed metadata keys. Both spec sources were verified identical on 2026-08-25 — 11 systems, 4 competencies — so gating against either is equivalent.
 
 - [ ] **Step 3: Write the seeder**
 

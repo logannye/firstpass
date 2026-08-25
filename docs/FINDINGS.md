@@ -142,6 +142,25 @@ test account via a one-time magic link (no password exists anywhere) and asserts
 that the assets carry the right MIME types and `Cache-Control: private`, and
 that `reference/` still 404s. Both halves are needed; neither alone means much.
 
+**An RLS gate on an EMPTY table proves nothing.** `test/web/schema.test.mjs`
+first asserted "the browser key gets 4xx, or an empty array". Measured
+2026-08-25: with `items` deliberately exposed to `anon`, that gate stayed
+GREEN, because the table had not been seeded yet — an empty table and a
+protected one both return `[]`, and RLS does not 403, it silently filters, so
+a status check cannot separate them either. The gate is now DIFFERENTIAL: the
+same query run with the browser key and the service key must DISAGREE, and it
+fails loudly with "CONTROL FAILED: only N items exist" rather than passing when
+there is nothing to protect. Re-run against a seeded bank, the perturbation
+turns it red.
+
+**Repair Supabase migration history BEFORE deleting a migration file.**
+Deleting a scratch migration that has already been pushed leaves it recorded in
+the remote history table with no local counterpart, and every subsequent
+`db push` fails with "Make sure your local git repo is up-to-date". The fix is
+`supabase migration repair --status reverted <version>...`, then delete. Doing
+it in the wrong order cost two rounds and silently made a second perturbation
+attempt *not apply at all* — which looked exactly like a passing gate.
+
 **Sweep for cueing, do not spot-check it.** Three of 120 items contained their
 own keyed answer in the stem — q41 described the finding it then asked the
 reader to name, q99 reported the very analyte it asked for. Every structural
