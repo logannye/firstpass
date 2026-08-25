@@ -11,6 +11,9 @@ const nextConfig: NextConfig = {
       './js/**',
       './data/**',
     ],
+    // The API route require()s js/blockplan.js and reads data/step1-spec.js at
+    // request time. Next cannot see those reads statically either.
+    '/api/block': ['./js/blockplan.js', './data/step1-spec.js'],
   },
 };
 

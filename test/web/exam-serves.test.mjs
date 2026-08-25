@@ -12,37 +12,19 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { BASE } from './server.mjs';
+import { sessionFor, haveEnv } from './session.mjs';
+
+// This file's OWN user — see the warning in session.mjs.
+const EMAIL = 'firstpass-serve-test@mailinator.com';
+const session = () => sessionFor(EMAIL);
 
 const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const SRK = process.env.SUPABASE_SERVICE_ROLE_KEY;
-const EMAIL = process.env.TEST_USER_EMAIL;
-const skip = !(URL_ && SRK && EMAIL) && 'Supabase env or TEST_USER_EMAIL not set';
+const skip = !haveEnv && 'Supabase env not set';
 
-async function signedInCookie() {
-  const gen = await fetch(`${URL_}/auth/v1/admin/generate_link`, {
-    method: 'POST',
-    headers: {
-      apikey: SRK,
-      Authorization: `Bearer ${SRK}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify({ type: 'magiclink', email: EMAIL }),
-  });
-  const body = await gen.json();
-  const token = (body.properties ?? body).hashed_token;
-  assert.ok(token, `could not mint a magic link: ${JSON.stringify(body).slice(0, 200)}`);
-
-  const res = await fetch(
-    `${BASE}/auth/confirm?token_hash=${token}&type=magiclink&next=/dashboard`,
-    { redirect: 'manual' }
-  );
-  const cookies = res.headers.getSetCookie().map((c) => c.split(';')[0]).join('; ');
-  assert.match(cookies, /auth-token/, `no session cookie issued (status ${res.status})`);
-  return cookies;
-}
 
 test('a signed-in request gets the real exam app', { skip }, async () => {
-  const cookie = await signedInCookie();
+  const cookie = await session();
 
   const res = await fetch(`${BASE}/exam`, { headers: { cookie }, redirect: 'manual' });
   assert.equal(res.status, 200, `/exam returned ${res.status} to a signed-in request`);
@@ -54,7 +36,7 @@ test('a signed-in request gets the real exam app', { skip }, async () => {
 });
 
 test('a signed-in request gets the exam assets, with the right MIME types', { skip }, async () => {
-  const cookie = await signedInCookie();
+  const cookie = await session();
 
   const cases = [
     ['/exam/css/tokens.css', 'text/css'],
@@ -71,7 +53,7 @@ test('a signed-in request gets the exam assets, with the right MIME types', { sk
 });
 
 test('reference/ stays unreachable even when signed in (NOTICE requires it)', { skip }, async () => {
-  const cookie = await signedInCookie();
+  const cookie = await session();
   const res = await fetch(`${BASE}/exam/reference/itd-inline.css`, { headers: { cookie }, redirect: 'manual' });
   assert.equal(res.status, 404, `reference/ was served with status ${res.status}`);
 });

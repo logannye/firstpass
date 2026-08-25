@@ -479,8 +479,12 @@ async function freshBlock(cookie, size = 40) {
     headers: { cookie, 'Content-Type': 'application/json' },
     body: JSON.stringify({ size }),
   });
-  assert.equal(res.status, 200, `POST /api/block returned ${res.status}`);
-  return res.json();
+  // Read the body ONCE. `assert.equal(..., `...${await res.text()}`)` evaluates
+  // its message eagerly, so it consumed the body even when the assertion passed
+  // and every later res.json() threw "Body is unusable".
+  const text = await res.text();
+  assert.equal(res.status, 200, `POST /api/block returned ${res.status}: ${text.slice(0, 200)}`);
+  return JSON.parse(text);
 }
 
 test('POST /api/block returns a full block at the right clock', { skip }, async () => {
@@ -520,17 +524,24 @@ test('a second POST resumes rather than creating a second block', { skip }, asyn
   assert.equal(second.items.length, 20, 'the resumed block changed size');
 });
 
-test('GET /api/block returns the active block, and null after abandon', { skip }, async () => {
+test('GET /api/block returns the active block', { skip }, async () => {
   const cookie = await signedInCookie();
   const block = await freshBlock(cookie, 10);
 
   const active = await fetch(`${BASE}/api/block`, { headers: { cookie } }).then((r) => r.json());
   assert.equal(active.blockId, block.blockId);
-
-  await fetch(`${BASE}/api/block/${block.blockId}/abandon`, { method: 'POST', headers: { cookie } });
-  const after = await fetch(`${BASE}/api/block`, { headers: { cookie } }).then((r) => r.json());
-  assert.equal(after.blockId ?? null, null, 'a block survived abandon');
+  assert.equal(active.items.length, 10);
 });
+
+test('GET /api/block returns null when there is no active block', { skip }, async () => {
+  const cookie = await signedInCookie();
+  await clearActiveBlocks();
+  const after = await fetch(`${BASE}/api/block`, { headers: { cookie } }).then((r) => r.json());
+  assert.equal(after.blockId ?? null, null, 'GET reported a block that is not active');
+});
+
+// "null after /abandon" belongs to the task that BUILDS /abandon; asserting it
+// here would make this task's suite depend on an endpoint it does not create.
 
 test('the block honours the published distribution', { skip }, async () => {
   const cookie = await signedInCookie();

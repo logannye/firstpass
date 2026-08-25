@@ -161,6 +161,32 @@ the remote history table with no local counterpart, and every subsequent
 it in the wrong order cost two rounds and silently made a second perturbation
 attempt *not apply at all* — which looked exactly like a passing gate.
 
+**One magic-link token per USER, so one test USER per FILE.** Supabase keeps a
+single outstanding email token per user: minting a second invalidates the
+first, and whichever test redeems second gets `/login?error=link`. With two
+test files signing in as the same account this presented as flaky auth —
+37/0, 28/9, 34/3, 28/9 across consecutive runs, always "no session cookie
+issued". Two plausible fixes were tried and BOTH failed to help, which is the
+useful part: `--test-concurrency=1` did not stop it, and neither did hardening
+the server lifecycle to wait for the port to close. Neither addressed the
+actual contention. `test/web/session.mjs` now gives each file its own
+self-provisioning account, and the tier is green across repeated runs with
+files running in parallel again. When a fix does not work, the hypothesis was
+wrong — do not keep the fix.
+
+**An assertion MESSAGE can have side effects.** `assert.equal(res.status, 200,
+`...${await res.text()}`)` consumes the response body on EVERY call, because a
+template literal evaluates eagerly — including when the assertion passes. The
+next `res.json()` then throws "Body is unusable: Body has already been read".
+Read the body once into a variable and assert against that.
+
+**A test fixture must not depend on endpoints its own task has not built yet.**
+The block-API tests cleared state through `/api/block/:id/abandon`, which a
+later task creates. The call 404'd silently, the stale block survived, and the
+next POST resumed it instead of creating one — surfacing as "got 10 items"
+when the test asked for 40. The fixture now clears state through the service
+key directly.
+
 **Sweep for cueing, do not spot-check it.** Three of 120 items contained their
 own keyed answer in the stem — q41 described the finding it then asked the
 reader to name, q99 reported the very analyte it asked for. Every structural
