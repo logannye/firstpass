@@ -6,7 +6,7 @@
 
 **Architecture:** A Next.js 16 app is added at the repo root. It owns `/`, `/login`, `/auth/*` and `/dashboard`. The existing exam app is not moved, renamed or edited — a Next route handler reads `index.html`, `css/`, `js/` and `data/` off disk and serves them at `/exam`, so no bundler ever processes them. `proxy.ts` redirects unauthenticated requests for `/exam` to `/login`.
 
-**Tech Stack:** Next.js 16.1.6, React 19.2.3, `@supabase/ssr`, `@supabase/supabase-js` ^2.98.0, Tailwind CSS 4, Vercel, Postgres (Supabase).
+**Tech Stack:** Next.js 16.3.2, React 19.2.3, `@supabase/ssr`, `@supabase/supabase-js` ^2.98.0, Tailwind CSS 4, Vercel, Postgres (Supabase).
 
 **Spec:** `docs/superpowers/specs/2026-08-25-firstpass-backend-design.md`
 
@@ -18,13 +18,14 @@ Every task's requirements implicitly include this section.
 - **The `proxy` runtime is `nodejs` and cannot be configured.** Do not add `export const runtime = 'edge'`.
 - **The Supabase publishable key env var is `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`**, not `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
 - **Never move, rename, or edit any of:** `index.html`, `css/`, `js/`, `data/`, `reference/`, `tools/`, or any existing file under `test/`. The 261 existing tests resolve paths as `dirname(testfile)/..`; a move breaks all of them. Adding new files under `test/web/` is fine.
-- **`npm test` must be green at every commit.** Run it before every commit in this plan, not only when a task touches JS.
+- **`npm test` must be green at every commit.** Run it before every commit in this plan, not only when a task touches JS. Note the counts: `npm test` runs five tiers totalling **257**; `npm run test:pixel` is a separate **4**. 261 is the sum, not what `npm test` prints.
 - **The exam app stays dependency-free.** No task in this plan adds an import to any file under `js/`. That work belongs to Plan 2.
 - **The service-role key must never appear in a client component** and is not used at all in Plan 1.
 - **Signup stays disabled** for both password and Google.
 - Node's built-in test runner is the harness: `node --test`. No jest, no vitest.
+- **Next must be ≥ 16.2.11. Do not pin 16.1.6.** This plan originally did, and it was wrong: 16.1.6 carries published *Middleware / Proxy bypass* advisories (segment-prefetch routes, dynamic route parameter injection, Turbopack single-locale, and cache-poisoned proxy redirects). The auth gate in Task 4 **is** the proxy, so those bypasses defeat it while its own tests still pass. Installed and verified on 16.3.2 with `npm audit` reporting 0 vulnerabilities on 2026-08-25.
 - **Node ≥ 24 is required.** `test/web/exam-assets.test.mjs` imports a `.ts` module directly and relies on Node's native type stripping. Verified working on v24.3.0; on older Node the import throws. Check with `node --version` before starting.
-- **Every commit leaves both tiers green.** `npm test` (261) and `npm run test:web`. No task commits a known-red test.
+- **Every commit leaves both tiers green.** `npm test` (257) and `npm run test:web`. No task commits a known-red test.
 
 ---
 
@@ -75,7 +76,7 @@ Not created here, deferred to Plan 2: `js/api.js`, the `items`/`blocks`/`respons
 - [ ] **Step 1: Add dependencies**
 
 ```bash
-npm install next@16.1.6 react@19.2.3 react-dom@19.2.3 @supabase/supabase-js@^2.98.0 @supabase/ssr
+npm install next@16.3.2 react@19.2.3 react-dom@19.2.3 @supabase/supabase-js@^2.98.0 @supabase/ssr
 npm install -D typescript @types/node @types/react @types/react-dom tailwindcss @tailwindcss/postcss
 ```
 
@@ -295,7 +296,7 @@ Expected: PASS — 1 test.
 - [ ] **Step 7: Verify the existing suite is untouched**
 
 Run: `npm test`
-Expected: 261 tests, 0 failures. If any fail, a file was moved or edited that should not have been — revert and re-read the Global Constraints.
+Expected: 257 tests, 0 failures (pixel's 4 run separately via `npm run test:pixel`). If any fail, a file was moved or edited that should not have been — revert and re-read the Global Constraints.
 
 - [ ] **Step 8: Commit**
 
@@ -755,7 +756,7 @@ Expected: PASS — every `/exam/*` path now returns 307 to `/login` and leaks no
 - [ ] **Step 8: Verify the exam app still runs standalone**
 
 Run: `npm test`
-Expected: 261 tests, 0 failures. The `file://` suites are unaffected because no file under `js/`, `css/` or `data/` was touched.
+Expected: 257 tests, 0 failures. The `file://` suites are unaffected because no file under `js/`, `css/` or `data/` was touched.
 
 - [ ] **Step 9: Commit**
 
@@ -1214,7 +1215,7 @@ git commit -m "test: assert the production deployment gates /exam"
 
 ## Done when
 
-- `npm test` → 261 passing, unchanged.
+- `npm test` → 257 passing, plus `npm run test:pixel` → 4. Unchanged.
 - `npm run test:web` → smoke, gate, exam-assets and signup-closed all passing.
 - `PROD_BASE_URL=https://firstpass.md node --test test/web/production-gate.test.mjs` → passing.
 - You can sign in at `https://firstpass.md`, reach `/dashboard`, start a block, and a signed-out browser gets redirected from `/exam`.
