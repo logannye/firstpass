@@ -749,6 +749,23 @@ export const PROTECTED = [
 Run: `npm run test:web`
 Expected: PASS — every `/exam/*` path now returns 307 to `/login` and leaks no exam markup.
 
+- [ ] **Step 7b: Positive-control the route handler**
+
+Every gate assertion so far only proves signed-OUT is blocked. All of them
+would still pass if the handler were broken and returned 404 for everything —
+a gate a wrong computation passes. Prove the handler serves real content:
+temporarily drop `'/exam'` from `PROTECTED` in `lib/supabase/proxy.ts`, build,
+`next start`, and confirm `/exam` returns the real shell (`InfoPanelFrameID`,
+`railHeading`, `S1.app.start`), that `css`/`js`/`data` return correct MIME
+types, and that `/exam/reference/...` and `/exam/../package.json` both 404.
+Restore `PROTECTED` afterwards.
+
+Measured 2026-08-25: all of the above held.
+
+⚠️ **This control is MANUAL and therefore rots.** The permanent version needs a
+real session, so it is added in Task 9 Step 2b once an account exists. Until
+then, no committed test proves `/exam` serves anything.
+
 - [ ] **Step 8: Verify the exam app still runs standalone**
 
 Run: `npm test`
@@ -1097,6 +1114,16 @@ export default async function Dashboard() {
 
 Run: `npm run test:web`
 Expected: PASS — `/dashboard` still redirects when signed out. The gate test asserts the redirect, not a 404, so it stays meaningful now that the route exists.
+
+- [ ] **Step 2b: Add the permanent signed-in positive control**
+
+Create `test/web/exam-serves.test.mjs`. Sign in with the account from Task 6
+against the live Supabase project, carry the session cookies, and assert
+`/exam` returns 200 containing `InfoPanelFrameID` and `S1.app.start`. This is
+the committed replacement for Task 5's manual control — without it, every gate
+in the suite is satisfied by a handler that 404s everything. Skip the test when
+`.env.local` or the test credentials are absent, the same way
+`signup-closed.test.mjs` does.
 
 - [ ] **Step 3: Manually verify signed in**
 
