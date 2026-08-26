@@ -9,7 +9,7 @@
     "build": "next build",
     "test": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:panels && npm run test:flow",
     "test:all": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:panels && npm run test:flow && npm run test:pixel && npm run test:web",
-    "test:unit": "node --test test/unit/*.test.mjs",
+    "test:unit": "node --env-file-if-exists=.env.local --test test/unit/*.test.mjs",
     "test:geometry": "node --test test/geometry.test.mjs",
     "test:pixel": "node --test test/pixel.test.mjs",
     "test:item": "node --test test/item-geometry.test.mjs",
