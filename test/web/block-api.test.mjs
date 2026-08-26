@@ -120,3 +120,115 @@ test('signed out, POST /api/block does not create anything', { skip }, async () 
   assert.ok(res.status === 307 || res.status === 401,
     `unauthenticated POST returned ${res.status}`);
 });
+
+test('a response is stored and reveals nothing about correctness', { skip }, async () => {
+  const cookie = await session();
+  const block = await freshBlock(cookie, 10);
+  const item = block.items[0];
+
+  const res = await fetch(`${BASE}/api/block/${block.blockId}/response`, {
+    method: 'PATCH',
+    headers: { cookie, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ itemId: item.id, chosen: 'A', marked: true }),
+  });
+  const body = await res.text();
+  assert.equal(res.status, 200, `PATCH returned ${res.status}: ${body.slice(0, 160)}`);
+  assert.doesNotMatch(body, /correct|answer/i,
+    'the response endpoint leaked grading information mid-block');
+});
+
+test('a response cannot be written to a block the user does not own', { skip }, async () => {
+  const cookie = await session();
+  const block = await freshBlock(cookie, 10);
+
+  // A syntactically valid uuid that is not this user's block.
+  const res = await fetch(`${BASE}/api/block/00000000-0000-0000-0000-000000000000/response`, {
+    method: 'PATCH',
+    headers: { cookie, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ itemId: block.items[0].id, chosen: 'B' }),
+  });
+  assert.equal(res.status, 404, `writing to a foreign block returned ${res.status}`);
+  // A missing route also 404s, so a bare status check here passes before the
+  // route exists and proves nothing. Require the route's own JSON refusal.
+  const body = await res.json().catch(() => null);
+  assert.deepEqual(body, { error: 'no such block' },
+    `expected the route's JSON refusal, got ${JSON.stringify(body)?.slice(0, 120)}`);
+});
+
+test('a response for an item outside the block is refused', { skip }, async () => {
+  const cookie = await session();
+  const block = await freshBlock(cookie, 10);
+
+  const res = await fetch(`${BASE}/api/block/${block.blockId}/response`, {
+    method: 'PATCH',
+    headers: { cookie, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ itemId: 'not-in-this-block', chosen: 'B' }),
+  });
+  assert.equal(res.status, 400, `an out-of-block item returned ${res.status}`);
+});
+
+test('ending a block returns the key, and only then', { skip }, async () => {
+  const cookie = await session();
+  const block = await freshBlock(cookie, 10);
+
+  await fetch(`${BASE}/api/block/${block.blockId}/response`, {
+    method: 'PATCH',
+    headers: { cookie, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ itemId: block.items[0].id, chosen: 'A' }),
+  });
+
+  const res = await fetch(`${BASE}/api/block/${block.blockId}/end`, { method: 'POST', headers: { cookie } });
+  const text = await res.text();
+  assert.equal(res.status, 200, `end returned ${res.status}: ${text.slice(0, 160)}`);
+  const out = JSON.parse(text);
+
+  assert.equal(out.results.length, 10, `expected 10 results, got ${out.results.length}`);
+  assert.equal(out.score.total, 10);
+  assert.ok(out.results.every((r) => /^[A-E]$/.test(r.answer)), 'a result has no answer key');
+
+  const answered = out.results.find((r) => r.itemId === block.items[0].id);
+  assert.equal(answered.chosen, 'A');
+  assert.equal(answered.correct, answered.answer === 'A');
+});
+
+test('grading is idempotent', { skip }, async () => {
+  const cookie = await session();
+  const block = await freshBlock(cookie, 10);
+  await fetch(`${BASE}/api/block/${block.blockId}/end`, { method: 'POST', headers: { cookie } });
+  const again = await fetch(`${BASE}/api/block/${block.blockId}/end`, { method: 'POST', headers: { cookie } });
+  assert.equal(again.status, 200, 'a second end call failed');
+  assert.equal((await again.json()).results.length, 10);
+});
+
+test('an ended block is no longer the active block', { skip }, async () => {
+  const cookie = await session();
+  const block = await freshBlock(cookie, 10);
+  await fetch(`${BASE}/api/block/${block.blockId}/end`, { method: 'POST', headers: { cookie } });
+  const active = await fetch(`${BASE}/api/block`, { headers: { cookie } }).then((r) => r.json());
+  assert.equal(active.blockId ?? null, null, 'an ended block is still active');
+});
+
+// Moved here from Task 3: this asserts the endpoint THIS task builds.
+test('GET /api/block returns null after abandon', { skip }, async () => {
+  const cookie = await session();
+  const block = await freshBlock(cookie, 10);
+
+  const res = await fetch(`${BASE}/api/block/${block.blockId}/abandon`, { method: 'POST', headers: { cookie } });
+  assert.equal(res.status, 200, `abandon returned ${res.status}`);
+
+  const after = await fetch(`${BASE}/api/block`, { headers: { cookie } }).then((r) => r.json());
+  assert.equal(after.blockId ?? null, null, 'a block survived abandon');
+});
+
+test('an abandoned block refuses further responses', { skip }, async () => {
+  const cookie = await session();
+  const block = await freshBlock(cookie, 10);
+  await fetch(`${BASE}/api/block/${block.blockId}/abandon`, { method: 'POST', headers: { cookie } });
+
+  const res = await fetch(`${BASE}/api/block/${block.blockId}/response`, {
+    method: 'PATCH',
+    headers: { cookie, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ itemId: block.items[0].id, chosen: 'C' }),
+  });
+  assert.equal(res.status, 409, `writing to an abandoned block returned ${res.status}`);
+});

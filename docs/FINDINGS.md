@@ -187,6 +187,21 @@ next POST resumed it instead of creating one — surfacing as "got 10 items"
 when the test asked for 40. The fixture now clears state through the service
 key directly.
 
+**A dynamic `path.join` traces the WHOLE project into the deployment.**
+Turbopack warned that `lib/exam-assets.ts`'s `join(ROOT, normalized)` "causes
+tracing of the whole project" — which would upload `reference/`, the captured
+NBME stylesheets and screenshots, to Vercel on every deploy. It would still be
+unreachable, because the route's allowlist refuses it, but `NOTICE` says that
+material is never served and shipping it is the wrong posture regardless. The
+fix is `join(/* turbopackIgnore: true */ ROOT, normalized)` plus the explicit
+`outputFileTracingIncludes` entry that already lists what the route needs. Read
+build warnings; this one was three lines below a passing build.
+
+**A test asserting 404 passes before the route exists.** "a response cannot be
+written to a block the user does not own" expected 404 and went green while
+`/api/block/:id/response` was still missing — a missing route 404s too. It now
+also requires the route's own JSON refusal body, so an absent route fails it.
+
 **Sweep for cueing, do not spot-check it.** Three of 120 items contained their
 own keyed answer in the stem — q41 described the finding it then asked the
 reader to name, q99 reported the very analyte it asked for. Every structural
