@@ -13,6 +13,7 @@ import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { chromium } from 'playwright';
+import { installApiStub } from './api-stub.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SIZES = [10, 20, 30, 40];
@@ -29,8 +30,14 @@ after(async () => { await browser.close(); });
 // first-time load do" is actually being asked each time rather than inherited
 // from whatever the previous test left in localStorage.
 beforeEach(async () => {
+  await installApiStub(page);
   await page.goto('file://' + join(root, 'index.html'));
-  await page.evaluate(() => { try { localStorage.clear(); } catch (e) { /* ignore */ } });
+  // sessionStorage too: test/api-stub.mjs persists its active block there so a
+  // page RELOAD resumes it. Without clearing it, that block leaks into the next
+  // test and the launcher never appears.
+  await page.evaluate(() => {
+    try { localStorage.clear(); sessionStorage.clear(); } catch (e) { /* ignore */ }
+  });
   await page.reload();
   await page.waitForSelector('#beginBlock');
 });
@@ -86,42 +93,47 @@ for (const n of SIZES) {
   });
 }
 
-test('Begin builds a block whose system mix is the apportionment, not the head of the bank', async () => {
+// RETARGETED. This used to read window.STEP1_QUESTIONS and recompute the
+// apportionment in the page. Neither exists client-side any more: the bank
+// lives in Postgres and the sampler runs on the server. The distribution claim
+// is gated by test/unit/blockplan.test.mjs, against the SAME js/blockplan.js
+// the server require()s — so it now covers production code rather than a copy.
+// What is still this tier's business is that the launcher asks for the size
+// the reader actually selected.
+test('Begin asks the server for the size the reader selected', async () => {
   await page.check('#size20');
   await page.click('#beginBlock');
   await page.waitForSelector('.ITSStemText');
 
-  const got = await page.evaluate(() => {
-    const ids = S1.state.railItems().map((r) => r.id);
-    const byId = Object.fromEntries(window.STEP1_QUESTIONS.map((q) => [q.id, q]));
-    const counts = {};
-    for (const id of ids) counts[byId[id].system] = (counts[byId[id].system] || 0) + 1;
-    return { ids, counts };
-  });
-  const want = await page.evaluate(() => S1.blockplan.apportion(window.STEP1_SPEC.systems, 20));
-  assert.deepEqual(got.counts, Object.fromEntries(Object.entries(want).filter(([, v]) => v > 0)),
-    'the block\'s system mix must be the apportionment of 20');
-
-  const firstN = await page.evaluate(() => window.STEP1_QUESTIONS.slice(0, 20).map((q) => q.id));
-  assert.notDeepEqual(got.ids, firstN, 'the block must not simply be the head of the bank');
+  const calls = await page.evaluate(() => window.__stubCalls);
+  assert.deepEqual(calls.filter((c) => c.call === 'createBlock').map((c) => c.size), [20],
+    'the launcher must request exactly the selected size, once');
+  assert.equal(await page.evaluate(() => S1.state.count()), 20);
 });
 
-// The point of this change: two blocks of the same size are different blocks.
-test('two blocks of the same size draw different items', async () => {
-  const idsOf = async () => {
+// RETARGETED. A stubbed API returns fixed items, so "two blocks differ" would
+// be asserting the stub. Randomness of the draw is gated in
+// test/unit/blockplan.test.mjs, which asserts >90% distinct blocks across 200
+// seeds AND that 200 blocks collectively touch every item in the bank. What
+// this tier can still prove is that the client asks the server for a NEW block
+// each time rather than replaying the one it already has.
+test('starting another block asks the server again rather than reusing the last', async () => {
+  const runOnce = async () => {
     await page.check('#size20');
     await page.click('#beginBlock');
     await page.waitForSelector('.ITSStemText');
-    const ids = await page.evaluate(() => S1.state.railItems().map((r) => r.id));
+    const id = await page.evaluate(() => S1.state.get().blockId);
     await page.click('#Tools');
     await page.click('.tools-menu__item[data-action="restart"]');
     await page.waitForSelector('#beginBlock');
-    return ids;
+    return id;
   };
-  const runs = [await idsOf(), await idsOf(), await idsOf()];
-  const distinct = new Set(runs.map((r) => r.join(',')));
-  assert.ok(distinct.size > 1,
-    `three consecutive 20-item blocks were identical — the draw is not random in the real app`);
+  const first = await runOnce();
+  const second = await runOnce();
+
+  assert.notEqual(first, second, 'the second block reused the first block id');
+  const calls = await page.evaluate(() => window.__stubCalls.filter((c) => c.call === 'createBlock'));
+  assert.equal(calls.length, 2, `expected 2 createBlock calls, got ${calls.length}`);
 });
 
 test('a reload resumes the block in progress rather than returning to the launcher', async () => {

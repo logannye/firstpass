@@ -90,14 +90,16 @@
   // module's 90 seconds an item — the rate the real exam uses under both of
   // its published formats.
   function begin(size) {
-    var block = S1.blockplan.plan(bank(), size, spec());
-    S1.state.beginBlock(block, S1.blockplan.blockSeconds(size));
+    return S1.api.createBlock(size).then(function (block) {
+      S1.state.beginBlock(block.items, block.seconds);
+      S1.state.setBlockId(block.blockId);
     // beginBlock() carries theme/zoom/strikeout across, but the menu's own
     // rendered state (which row is ticked) is rebuilt from state, so it has
     // to be re-applied against the state that now exists.
-    S1.tools.apply(S1.state.get());
-    S1.tools.render(document.getElementById("toolsAnchor"));
-    enterExam();
+      S1.tools.apply(S1.state.get());
+      S1.tools.render(document.getElementById("toolsAnchor"));
+      enterExam();
+    });
   }
 
   // A session is resumable only if every id it stored still resolves against
@@ -105,34 +107,28 @@
   // makes changing the block size self-invalidating: a stored 20-item session
   // simply does not match a 30-item one, so the launcher reappears rather
   // than half-restoring something.
+  // Resume now asks the SERVER what block is in progress; the client no longer
+  // holds a bank to resolve stored ids against. localStorage still supplies
+  // answers, marks and notes for that block — the server supplies its identity
+  // and its items.
+  //
+  // Returns true, false, or the string "unreachable". The third case must not
+  // collapse into false: silently showing the launcher when the network is
+  // down reads as "your block was discarded".
   function resume() {
-    var ids = S1.state.savedIds();
-    if (!ids) return false;
-    var byId = {};
-    bank().forEach(function (q) { byId[q.id] = q; });
-    var block = [], seen = {};
-    for (var i = 0; i < ids.length; i++) {
-      // Unknown id, or the same item twice: either means the stored session no
-      // longer describes a block this bank can build, so offer the launcher
-      // rather than resume something malformed.
-      if (!byId[ids[i]] || seen[ids[i]]) return false;
-      seen[ids[i]] = true;
-      block.push(byId[ids[i]]);
-    }
-    S1.state.create(block);
-    return S1.state.load() && !!S1.state.get().blockStarted;
+    return S1.api.activeBlock().then(function (block) {
+      if (!block || !block.blockId) return false;
+      S1.state.create(block.items);
+      var restored = S1.state.load();
+      if (!restored) S1.state.beginBlock(block.items, block.seconds);
+      S1.state.setBlockId(block.blockId);
+      return true;
+    }).catch(function () { return "unreachable"; });
   }
 
-  function start() {
-    els.rail = document.getElementById("leftnav");
-    els.item = document.getElementById("itemBody");
-
-    var resumable = resume();
-    // Nothing to resume: install a blank state over an empty block so every
-    // module below (tools.apply, footer, modals) has a state to read while
-    // the launcher is up.
-    if (!resumable) S1.state.create([]);
-
+  // The old synchronous start() body. Split out, rather than reindented, so
+  // start() can await the server's answer about what block is in progress.
+  function boot(resumable) {
     S1.header.render(document.getElementById("InfoPanelFrameID"));
     S1.footer.render(document.getElementById("ControlPanelFrameID"));
 
@@ -198,6 +194,8 @@
         // with a resume of the block just walked away from. abandonBlock()
         // rather than reset() so the reader's theme/zoom survive — changing
         // your mind about block length is not a request to undo Settings.
+        var stAb = S1.state.get();
+        if (stAb.blockId) S1.api.abandonBlock(stAb.blockId).catch(function () {});
         S1.state.abandonBlock();
         enterLauncher();
         return;
@@ -224,9 +222,13 @@
 
     document.addEventListener("s1:answer", function (e) {
       S1.state.setAnswer(e.detail.id, e.detail.letter); syncRail();
+      var st = S1.state.get();
+      if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { chosen: e.detail.letter });
     });
     document.addEventListener("s1:mark", function (e) {
       S1.state.toggleMark(e.detail.id); syncRail();
+      var st = S1.state.get();
+      if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { marked: !!st.marked[e.detail.id] });
     });
     document.addEventListener("s1:strike", function (e) {
       S1.state.toggleStrikeout(e.detail.id, e.detail.letter);
@@ -278,7 +280,22 @@
       if (S1.state.get().strictProctoring) S1.modals.show("unauthorizedbreak");
     });
 
-    document.addEventListener("s1:begin", function (e) { begin(e.detail.size); });
+    document.addEventListener("s1:begin", function (e) {
+      // Disabled while the request is in flight: a double-click would
+      // otherwise fire two createBlock calls.
+      var btn = document.getElementById("beginBlock");
+      if (btn) btn.disabled = true;
+      // Returned so tests can await it. addEventListener ignores the value.
+      return begin(e.detail.size).catch(function () {
+        if (btn) btn.disabled = false;
+        S1.modals.serverUnreachable();
+      });
+    });
+
+    // Flush before the tab goes away, so a block left mid-answer is not lost.
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "hidden") S1.api.flush();
+    });
 
     // js/modals.js announces the end of a block rather than navigating, so
     // this is the only place that decides a screen. The finished-block panel
@@ -293,6 +310,20 @@
     });
 
     if (resumable) enterExam(); else enterLauncher();
+  }
+
+  function start() {
+    els.rail = document.getElementById("leftnav");
+    els.item = document.getElementById("itemBody");
+
+    return resume().then(function (resumable) {
+      // Nothing to resume: install a blank state over an empty block so every
+      // module below (tools.apply, footer, modals) has a state to read while
+      // the launcher is up.
+      if (resumable !== true) S1.state.create([]);
+      boot(resumable === true);
+      if (resumable === "unreachable") S1.modals.serverUnreachable();
+    });
   }
 
   var api = {

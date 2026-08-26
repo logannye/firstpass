@@ -202,6 +202,31 @@ written to a block the user does not own" expected 404 and went green while
 `/api/block/:id/response` was still missing — a missing route 404s too. It now
 also requires the route's own JSON refusal body, so an absent route fails it.
 
+**Making start() async breaks FOUR browser tiers, not one.** Plan 2 predicted
+that only launcher-flow (16) and pixel (4) would need the API seam stubbed.
+Measured: all four browser tiers time out — geometry (22), item (20), panels
+(8) and flow (16), 66 tests — because every one of them loads `index.html`,
+which calls `S1.app.start()`, which now asks the server what block is in
+progress. `test/api-stub.mjs` installs the stub for all five files.
+
+**An addInitScript stub is OVERWRITTEN by the real module.** The stub set
+`window.S1.api`, then `js/api.js` loaded and did `root.S1.api = api` — so the
+page really tried to `fetch file:///api/block`. Install it with
+`Object.defineProperty(window.S1, 'api', { get, set(){} })`: a plain read-only
+property THROWS instead, because `js/api.js` is in strict mode.
+
+**A stub that diverges from the server presents as an app bug.** The real
+`/end` marks a block `ended`, so it is no longer the ACTIVE one. The stub left
+it active, so a reload after End Block resumed a finished block and the test
+failed — against the stub, not the app. When a stubbed test fails, check the
+stub's fidelity before the code's.
+
+**js/launcher.js needs blockplan for its CLOCK LABELS, not for planning.**
+Plan 2 said to drop `js/blockplan.js` from `index.html` once planning moved
+server-side. That broke the launcher: it calls `S1.blockplan.blockSeconds(n)`
+to render "1 hour" next to "40 questions". The file ships to the browser
+again — it contains the sampler, not the answer key, so it leaks nothing.
+
 **Sweep for cueing, do not spot-check it.** Three of 120 items contained their
 own keyed answer in the stem — q41 described the finding it then asked the
 reader to name, q99 reported the very analyte it asked for. Every structural
