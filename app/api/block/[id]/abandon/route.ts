@@ -9,6 +9,13 @@ export async function POST(
   { params }: { params: Promise<{ id: string }> }
 ) {
   const { id } = await params;
+  // ⚠️ REDUNDANT TODAY, and deliberately kept. The claim this guard was written
+  // under — "Postgres rejects a non-uuid comparison, so an unguarded route
+  // 500s" — is FALSE: measured 2026-08-25, removing it still returns a clean
+  // 404 {"error":"no such block"}, because supabase-js's .maybeSingle()
+  // swallows the type error and yields null. It stays because it makes the
+  // refusal explicit rather than dependent on that client behaviour, but it is
+  // NOT load-bearing and test/web/unknown-block.test.mjs passes without it.
   if (!UUID.test(id)) return NextResponse.json({ error: 'no such block' }, { status: 404 });
 
   const supabase = await createClient();

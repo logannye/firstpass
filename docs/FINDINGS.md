@@ -227,6 +227,22 @@ server-side. That broke the launcher: it calls `S1.blockplan.blockSeconds(n)`
 to render "1 hour" next to "40 questions". The file ships to the browser
 again — it contains the sampler, not the answer key, so it leaks nothing.
 
+**An UNAUTHENTICATED test of an /api route tests the proxy, not the route.**
+`test/web/unknown-block.test.mjs` first sent requests with no session. proxy.ts
+307s those to `/login` before the route runs, so its assertions ("not 500 and
+not 200") were satisfied by the redirect — the file passed in full with the
+route's uuid guard DELETED. Any test of `/api/*` behaviour must carry a session,
+and needs a CONTROL asserting it reached the route rather than the login gate.
+
+**The uuid guards in `app/api/block/[id]/*` are REDUNDANT — deliberately kept.**
+They were written under the claim "Postgres rejects a non-uuid comparison, so
+an unguarded route 500s". Measured 2026-08-25 with the guard removed: every
+malformed id still returns a clean `404 {"error":"no such block"}`, because
+supabase-js's `.maybeSingle()` swallows the type error and yields null. The
+guards stay so the refusal is explicit rather than dependent on that client
+behaviour, but they are not load-bearing and their tests pass without them.
+The rationale in the comments is now the measured one.
+
 **Sweep for cueing, do not spot-check it.** Three of 120 items contained their
 own keyed answer in the stem — q41 described the finding it then asked the
 reader to name, q99 reported the very analyte it asked for. Every structural
