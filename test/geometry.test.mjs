@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { chromium } from 'playwright';
 import { CHROME_SELECTORS, EXCLUDED } from './manifest.js';
+import { installApiStub } from './api-stub.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const reference = JSON.parse(readFileSync(join(root, 'reference/itd-measure.json'), 'utf8'));
@@ -14,6 +15,7 @@ let browser, page;
 before(async () => {
   browser = await chromium.launch();
   page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
+  await installApiStub(page);
   await page.goto('file://' + join(root, 'index.html'));
   // The app opens on the launcher (js/launcher.js) now, so a block has to be
   // started before the exam shell exists to measure. 40 items is the size

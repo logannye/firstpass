@@ -56,6 +56,7 @@ import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { chromium } from 'playwright';
+import { installApiStub } from './api-stub.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -114,6 +115,7 @@ let browser, page;
 before(async () => {
   browser = await chromium.launch();
   page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
+  await installApiStub(page);
   await page.goto('file://' + join(root, 'index.html'));
   await page.waitForSelector('#beginBlock', { timeout: 5000 });
   // The app now opens on the launcher (js/launcher.js), so this gate has to

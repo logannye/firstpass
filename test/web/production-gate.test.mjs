@@ -14,6 +14,7 @@ const PROTECTED = [
   '/exam/js/state.js',
   '/exam/data/questions.js',
   '/dashboard',
+  '/api/block',
 ];
 
 // CONTROL. If the whole deployment sits behind Vercel's own auth wall, every

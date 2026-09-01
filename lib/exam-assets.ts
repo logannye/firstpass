@@ -34,5 +34,11 @@ export function resolveAsset(
   const contentType = MIME[extname(normalized)];
   if (!contentType) return null;
 
-  return { absPath: join(ROOT, normalized), contentType };
+  // turbopackIgnore opts OUT of whole-project tracing. Without it Turbopack
+  // sees a dynamic path and traces EVERYTHING into the deployed function —
+  // including reference/, the captured NBME material that NOTICE says is never
+  // served. It would still be unreachable (the allowlist above refuses it) but
+  // it would be uploaded on every deploy. next.config.ts already lists exactly
+  // what this route needs via outputFileTracingIncludes.
+  return { absPath: join(/* turbopackIgnore: true */ ROOT, normalized), contentType };
 }

@@ -28,6 +28,8 @@ wrong) and **traps** (things that look wrong and are deliberate — do not
 | `/exam` gating on Vercel | **RESOLVED 2026-08-25.** The open question was whether Vercel's CDN serves static assets before `proxy.ts` runs, which would make the auth gate cosmetic. It does not: `/exam`, `/exam/index.html`, `/exam/css/*`, `/exam/js/*` and `/exam/data/*` all redirect to `/login` in production with no exam markup in any body. Gated by `test/web/production-gate.test.mjs`, which carries a CONTROL asserting `/` is publicly reachable — without it, Vercel's own deployment protection would 401 everything and the gate would pass vacuously. Re-run after any change to `next.config.ts` or the exam route's cache headers. |
 | Preview-environment variables unset | `vercel env add <NAME> preview` fails on CLI v50.28.0 even using the syntax the CLI itself suggests. Production and Development are set. PR preview deployments will therefore fail to reach Supabase until this is fixed — try upgrading the CLI (v58.4.0 available) or add them in the Vercel dashboard. |
 
+| Server-side block delivery | **SHIPPED and verified in production 2026-08-25.** `POST /api/block` returns 40 items with **no `answer` field**; the key crosses only at `/end`. Verified against https://firstpass-ashen.vercel.app: resume returns the same block, grading is consistent, an ended block stops being active. `js/blockplan.js` runs UNMODIFIED on the server, so its 191 unit tests gate production code. Re-verify with the script pattern in this file's history if `next.config.ts`'s `outputFileTracingIncludes` changes — the route reads `js/blockplan.js` and `data/step1-spec.js` off disk at request time. |
+
 ---
 
 ## Traps — deliberate, do not "fix"
@@ -141,6 +143,107 @@ test account via a one-time magic link (no password exists anywhere) and asserts
 `/exam` returns 200 with `InfoPanelFrameID`, `railHeading` and `S1.app.start`,
 that the assets carry the right MIME types and `Cache-Control: private`, and
 that `reference/` still 404s. Both halves are needed; neither alone means much.
+
+**An RLS gate on an EMPTY table proves nothing.** `test/web/schema.test.mjs`
+first asserted "the browser key gets 4xx, or an empty array". Measured
+2026-08-25: with `items` deliberately exposed to `anon`, that gate stayed
+GREEN, because the table had not been seeded yet — an empty table and a
+protected one both return `[]`, and RLS does not 403, it silently filters, so
+a status check cannot separate them either. The gate is now DIFFERENTIAL: the
+same query run with the browser key and the service key must DISAGREE, and it
+fails loudly with "CONTROL FAILED: only N items exist" rather than passing when
+there is nothing to protect. Re-run against a seeded bank, the perturbation
+turns it red.
+
+**Repair Supabase migration history BEFORE deleting a migration file.**
+Deleting a scratch migration that has already been pushed leaves it recorded in
+the remote history table with no local counterpart, and every subsequent
+`db push` fails with "Make sure your local git repo is up-to-date". The fix is
+`supabase migration repair --status reverted <version>...`, then delete. Doing
+it in the wrong order cost two rounds and silently made a second perturbation
+attempt *not apply at all* — which looked exactly like a passing gate.
+
+**One magic-link token per USER, so one test USER per FILE.** Supabase keeps a
+single outstanding email token per user: minting a second invalidates the
+first, and whichever test redeems second gets `/login?error=link`. With two
+test files signing in as the same account this presented as flaky auth —
+37/0, 28/9, 34/3, 28/9 across consecutive runs, always "no session cookie
+issued". Two plausible fixes were tried and BOTH failed to help, which is the
+useful part: `--test-concurrency=1` did not stop it, and neither did hardening
+the server lifecycle to wait for the port to close. Neither addressed the
+actual contention. `test/web/session.mjs` now gives each file its own
+self-provisioning account, and the tier is green across repeated runs with
+files running in parallel again. When a fix does not work, the hypothesis was
+wrong — do not keep the fix.
+
+**An assertion MESSAGE can have side effects.** `assert.equal(res.status, 200,
+`...${await res.text()}`)` consumes the response body on EVERY call, because a
+template literal evaluates eagerly — including when the assertion passes. The
+next `res.json()` then throws "Body is unusable: Body has already been read".
+Read the body once into a variable and assert against that.
+
+**A test fixture must not depend on endpoints its own task has not built yet.**
+The block-API tests cleared state through `/api/block/:id/abandon`, which a
+later task creates. The call 404'd silently, the stale block survived, and the
+next POST resumed it instead of creating one — surfacing as "got 10 items"
+when the test asked for 40. The fixture now clears state through the service
+key directly.
+
+**A dynamic `path.join` traces the WHOLE project into the deployment.**
+Turbopack warned that `lib/exam-assets.ts`'s `join(ROOT, normalized)` "causes
+tracing of the whole project" — which would upload `reference/`, the captured
+NBME stylesheets and screenshots, to Vercel on every deploy. It would still be
+unreachable, because the route's allowlist refuses it, but `NOTICE` says that
+material is never served and shipping it is the wrong posture regardless. The
+fix is `join(/* turbopackIgnore: true */ ROOT, normalized)` plus the explicit
+`outputFileTracingIncludes` entry that already lists what the route needs. Read
+build warnings; this one was three lines below a passing build.
+
+**A test asserting 404 passes before the route exists.** "a response cannot be
+written to a block the user does not own" expected 404 and went green while
+`/api/block/:id/response` was still missing — a missing route 404s too. It now
+also requires the route's own JSON refusal body, so an absent route fails it.
+
+**Making start() async breaks FOUR browser tiers, not one.** Plan 2 predicted
+that only launcher-flow (16) and pixel (4) would need the API seam stubbed.
+Measured: all four browser tiers time out — geometry (22), item (20), panels
+(8) and flow (16), 66 tests — because every one of them loads `index.html`,
+which calls `S1.app.start()`, which now asks the server what block is in
+progress. `test/api-stub.mjs` installs the stub for all five files.
+
+**An addInitScript stub is OVERWRITTEN by the real module.** The stub set
+`window.S1.api`, then `js/api.js` loaded and did `root.S1.api = api` — so the
+page really tried to `fetch file:///api/block`. Install it with
+`Object.defineProperty(window.S1, 'api', { get, set(){} })`: a plain read-only
+property THROWS instead, because `js/api.js` is in strict mode.
+
+**A stub that diverges from the server presents as an app bug.** The real
+`/end` marks a block `ended`, so it is no longer the ACTIVE one. The stub left
+it active, so a reload after End Block resumed a finished block and the test
+failed — against the stub, not the app. When a stubbed test fails, check the
+stub's fidelity before the code's.
+
+**js/launcher.js needs blockplan for its CLOCK LABELS, not for planning.**
+Plan 2 said to drop `js/blockplan.js` from `index.html` once planning moved
+server-side. That broke the launcher: it calls `S1.blockplan.blockSeconds(n)`
+to render "1 hour" next to "40 questions". The file ships to the browser
+again — it contains the sampler, not the answer key, so it leaks nothing.
+
+**An UNAUTHENTICATED test of an /api route tests the proxy, not the route.**
+`test/web/unknown-block.test.mjs` first sent requests with no session. proxy.ts
+307s those to `/login` before the route runs, so its assertions ("not 500 and
+not 200") were satisfied by the redirect — the file passed in full with the
+route's uuid guard DELETED. Any test of `/api/*` behaviour must carry a session,
+and needs a CONTROL asserting it reached the route rather than the login gate.
+
+**The uuid guards in `app/api/block/[id]/*` are REDUNDANT — deliberately kept.**
+They were written under the claim "Postgres rejects a non-uuid comparison, so
+an unguarded route 500s". Measured 2026-08-25 with the guard removed: every
+malformed id still returns a clean `404 {"error":"no such block"}`, because
+supabase-js's `.maybeSingle()` swallows the type error and yields null. The
+guards stay so the refusal is explicit rather than dependent on that client
+behaviour, but they are not load-bearing and their tests pass without them.
+The rationale in the comments is now the measured one.
 
 **Sweep for cueing, do not spot-check it.** Three of 120 items contained their
 own keyed answer in the stem — q41 described the finding it then asked the

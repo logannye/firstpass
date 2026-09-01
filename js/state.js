@@ -6,6 +6,7 @@
 
   function blank() {
     return {
+      blockId: null,
       currentIndex: 0, answers: {}, marked: {}, notes: {},
       strikeouts: {},
       blockSecondsRemaining: 60 * 60, daySecondsRemaining: 60 * 60,
@@ -127,6 +128,10 @@
     return s;
   }
 
+  // The server's id for the block in progress. Kept in state so a reload can
+  // sync responses for the block it resumed, not a stale one.
+  function setBlockId(id) { s.blockId = id; save(); }
+
   function reset() {
     s = blank();
     try { localStorage.removeItem(KEY); } catch (e) { /* nothing to clear */ }
@@ -147,6 +152,7 @@
 
   var api = {
     create: create, get: get, setAnswer: setAnswer, toggleMark: toggleMark,
+    setBlockId: setBlockId,
     setNote: setNote, toggleStrikeout: toggleStrikeout, isStruck: isStruck,
     goto: goto_, current: current, count: count, railItems: railItems,
     save: save, load: load, reset: reset,

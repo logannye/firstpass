@@ -318,3 +318,48 @@ test('no stem gives away its own keyed answer', () => {
   }
   assert.deepEqual(cued, [], `stems containing their own answer:\n  ${cued.join('\n  ')}`);
 });
+
+// ---------------------------------------------------------------------------
+// Database drift
+// ---------------------------------------------------------------------------
+// data/questions.js stays the CANONICAL bank; Postgres is derived from it via
+// tools/seed-items.mjs. That is what keeps every apportionment gate above
+// meaningful — they gate the seed. These two gate that the database still
+// matches the seed, so the gates above cannot quietly stop describing what the
+// application actually serves.
+
+const DB_URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
+const DB_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
+const dbSkip = !(DB_URL && DB_KEY) && 'Supabase env not set';
+
+const dbRead = async (path) => {
+  const res = await fetch(`${DB_URL}/rest/v1/${path}`, {
+    headers: { apikey: DB_KEY, Authorization: `Bearer ${DB_KEY}` },
+  });
+  assert.equal(res.status, 200, `${path} query failed: ${res.status}`);
+  return res.json();
+};
+
+test('the database bank matches data/questions.js exactly', { skip: dbSkip }, async () => {
+  const rows = await dbRead('items?select=id,system,competency,answer&status=eq.live&order=id');
+  assert.equal(rows.length, QUESTIONS.length,
+    `db has ${rows.length} live items, file has ${QUESTIONS.length}`);
+
+  const byId = Object.fromEntries(rows.map((r) => [r.id, r]));
+  for (const q of QUESTIONS) {
+    const r = byId[q.id];
+    assert.ok(r, `item ${q.id} is in the file but not the database`);
+    assert.equal(r.system, q.system, `${q.id} system drifted`);
+    assert.equal(r.competency, q.competency, `${q.id} competency drifted`);
+    assert.equal(r.answer, q.answer, `${q.id} ANSWER KEY drifted`);
+  }
+});
+
+test('the systems and competencies tables equal the specification exactly', { skip: dbSkip }, async () => {
+  for (const dim of ['systems', 'competencies']) {
+    const dbKeys = (await dbRead(`${dim}?select=key&order=key`)).map((r) => r.key).sort();
+    const specKeys = keysOf(SPEC[dim]).sort();
+    assert.deepEqual(dbKeys, specKeys,
+      `${dim} has drifted from the specification\n  db:   ${dbKeys}\n  spec: ${specKeys}`);
+  }
+});

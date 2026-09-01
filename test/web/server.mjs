@@ -1,6 +1,7 @@
 // Boots `next start` for the web test tier. The exam app's own tests run at
 // file:// and must never depend on this — see the plan's Global Constraints.
 import { spawn } from 'node:child_process';
+import { createConnection } from 'node:net';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -10,32 +11,55 @@ export const BASE = `http://127.0.0.1:${PORT}`;
 
 let proc = null;
 
-async function waitForReady(timeoutMs = 60000) {
+function portInUse() {
+  return new Promise((resolve) => {
+    const sock = createConnection({ port: PORT, host: '127.0.0.1' });
+    sock.once('connect', () => { sock.destroy(); resolve(true); });
+    sock.once('error', () => resolve(false));
+  });
+}
+
+async function waitFor(predicate, what, timeoutMs) {
   const deadline = Date.now() + timeoutMs;
   while (Date.now() < deadline) {
-    try {
-      const r = await fetch(BASE, { redirect: 'manual' });
-      if (r.status > 0) return;
-    } catch {
-      // not up yet
-    }
-    await new Promise((r) => setTimeout(r, 250));
+    if (await predicate()) return;
+    await new Promise((r) => setTimeout(r, 200));
   }
-  throw new Error(`next start did not answer on ${BASE} within ${timeoutMs}ms`);
+  throw new Error(`timed out after ${timeoutMs}ms waiting for ${what}`);
 }
 
 export async function startServer() {
+  // A previous run's server may still be shutting down. Binding against a
+  // dying server produced intermittent 307s and "no session cookie issued"
+  // failures that looked like auth bugs — measured 2026-08-25.
+  if (await portInUse()) {
+    await waitFor(async () => !(await portInUse()), `port ${PORT} to be released`, 15000);
+  }
+
   proc = spawn('npx', ['next', 'start', '-p', String(PORT)], {
     cwd: root,
     stdio: ['ignore', 'pipe', 'pipe'],
     env: { ...process.env },
   });
   proc.stderr.on('data', (b) => process.stderr.write(`[next] ${b}`));
-  await waitForReady();
+
+  await waitFor(async () => {
+    try { return (await fetch(BASE, { redirect: 'manual' })).status > 0; }
+    catch { return false; }
+  }, `next start to answer on ${BASE}`, 60000);
 }
 
 export async function stopServer() {
   if (!proc) return;
-  proc.kill('SIGTERM');
+  const child = proc;
   proc = null;
+  child.kill('SIGTERM');
+  // Wait for the port to actually free. SIGTERM returning is not the same as
+  // the listener being gone, and the next run binds immediately.
+  try {
+    await waitFor(async () => !(await portInUse()), `port ${PORT} to close`, 8000);
+  } catch {
+    child.kill('SIGKILL');
+    await waitFor(async () => !(await portInUse()), `port ${PORT} after SIGKILL`, 5000);
+  }
 }

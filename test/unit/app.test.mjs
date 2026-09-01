@@ -121,9 +121,10 @@ function makeFakeState() {
     { id: 'q2', options: [{ label: 'A', text: 'a' }] },
   ];
   const st = { currentIndex: 0, answers: {}, marked: {}, strikeouts: {}, strikeoutVisible: true,
-               strictProctoring: false, blockStarted: false, blockSize: null,
+               strictProctoring: false, blockStarted: false, blockSize: null, blockId: null,
                blockSecondsRemaining: 3600, daySecondsRemaining: 3600 };
   return {
+    setBlockId(id) { st.blockId = id; },
     create() {}, load() {}, save() {}, reset() {},
     // No stored session, so app.js's resume() reports false and start() opens
     // the launcher. Tests that need the exam call S1.app.enterExam().
@@ -164,6 +165,24 @@ beforeEach(() => {
   labsMountCalls = 0; labsToggleCalls = 0;
   modalsMountCalls = 0; modalsShowCalls = []; timerStartCallback = null; launcherRenderCalls = [];
   global.S1 = {
+    // js/app.js's start() and begin() are now server-driven: resume() asks
+    // S1.api.activeBlock() before anything renders. Without this stub every
+    // start() test throws "Cannot read properties of undefined (reading
+    // 'activeBlock')" before it reaches what it means to assert.
+    api: {
+      activeBlock: async () => ({ blockId: null }),
+      createBlock: async (size) => ({
+        blockId: 'unit-block',
+        seconds: size * 90,
+        items: Array.from({ length: size }, (_, i) => ({
+          id: 'u' + (i + 1), stem: 'stem', options: [{ label: 'A', text: 'a' }],
+        })),
+      }),
+      syncResponse() {},
+      flush: async () => {},
+      endBlock: async () => ({ results: [], score: { right: 0, total: 0 } }),
+      abandonBlock: async () => ({ ok: true }),
+    },
     state: makeFakeState(),
     rail: { render() { railRenderCalls++; } },
     header: { render() {}, setCounter() { headerSetCounterCalls++; } },
@@ -220,14 +239,20 @@ beforeEach(() => {
       mount() { modalsMountCalls++; },
       show(kind) { modalsShowCalls.push(kind); },
       endBlockKind() { return 'sentinel-kind'; },
+      // js/app.js calls this when resume() or begin() cannot reach the server.
+      // Without it the failure path throws a DIFFERENT error than the one under
+      // test, which is how "S1.modals.serverUnreachable is not a function"
+      // masked a missing state.setBlockId.
+      serverUnreachable() { modalsShowCalls.push('serverUnreachable'); },
+      endBlock() {},
     },
   };
 });
 
-test('answering re-renders the rail but never the item', () => {
+test('answering re-renders the rail but never the item', async () => {
   const { docListeners } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
   itemRenderCalls = 0; railRenderCalls = 0; headerSetCounterCalls = 0;
 
   docListeners['s1:answer']({ detail: { id: 'q1', letter: 'B' } });
@@ -237,10 +262,10 @@ test('answering re-renders the rail but never the item', () => {
   assert.equal(headerSetCounterCalls, 0, 'syncRail must not touch the header either');
 });
 
-test('marking re-renders the rail but never the item', () => {
+test('marking re-renders the rail but never the item', async () => {
   const { docListeners } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
   itemRenderCalls = 0; railRenderCalls = 0;
 
   docListeners['s1:mark']({ detail: { id: 'q1' } });
@@ -249,11 +274,11 @@ test('marking re-renders the rail but never the item', () => {
   assert.equal(railRenderCalls, 1);
 });
 
-test('striking out updates the row in place and never re-renders the item', () => {
+test('striking out updates the row in place and never re-renders the item', async () => {
   const row = makeRow('B');
   const { docListeners } = stubDom([row]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
   itemRenderCalls = 0; railRenderCalls = 0;
 
   docListeners['s1:strike']({ detail: { id: 'q1', letter: 'B' } });
@@ -264,10 +289,10 @@ test('striking out updates the row in place and never re-renders the item', () =
   assert.equal(row._btn.pressedAttr, 'true', 'aria-pressed must flip in place');
 });
 
-test('start() wires stem highlighting to the item container exactly once', () => {
+test('start() wires stem highlighting to the item container exactly once', async () => {
   const { els } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
 
   assert.equal(annotateEnableCalls.length, 1,
     'S1.annotate.enable must be called exactly once, not per-refresh (that would double-bind the mouseup listener)');
@@ -275,10 +300,10 @@ test('start() wires stem highlighting to the item container exactly once', () =>
     'must be wired to the item container, not the rail or document');
 });
 
-test('start() mounts the notes dialog once and wires the Notes button to S1.notes.toggle', () => {
+test('start() mounts the notes dialog once and wires the Notes button to S1.notes.toggle', async () => {
   const { els } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
 
   assert.equal(notesMountCalls, 1, 'S1.notes.mount must be called exactly once');
   assert.equal(typeof els.Note._clickHandler, 'function', 'the Notes button must get a click handler');
@@ -288,10 +313,10 @@ test('start() mounts the notes dialog once and wires the Notes button to S1.note
   assert.equal(notesToggleCalls, 1, 'the Notes button\'s click handler must be S1.notes.toggle');
 });
 
-test('start() mounts the calculator dialog once and wires the Calculator button to S1.calculator.toggle', () => {
+test('start() mounts the calculator dialog once and wires the Calculator button to S1.calculator.toggle', async () => {
   const { els } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
 
   assert.equal(calculatorMountCalls, 1, 'S1.calculator.mount must be called exactly once');
   assert.equal(typeof els.Calculator._clickHandler, 'function', 'the Calculator button must get a click handler');
@@ -301,10 +326,10 @@ test('start() mounts the calculator dialog once and wires the Calculator button 
   assert.equal(calculatorToggleCalls, 1, 'the Calculator button\'s click handler must be S1.calculator.toggle');
 });
 
-test('navigating DOES re-render the item', () => {
+test('navigating DOES re-render the item', async () => {
   stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
   itemRenderCalls = 0; railRenderCalls = 0; headerSetCounterCalls = 0;
 
   app.go(1);
@@ -321,10 +346,10 @@ test('navigating DOES re-render the item', () => {
 // unconditionally read q.id off S1.state.current(), which is undefined
 // with no questions -- throwing out of refresh() and leaving a blank page
 // with no indication why.
-test('refresh() renders a plain message instead of throwing when there are no questions', () => {
+test('refresh() renders a plain message instead of throwing when there are no questions', async () => {
   const { els } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
   itemRenderCalls = 0;
 
   // Simulate an empty data/questions.js: current() returns undefined.
@@ -343,10 +368,10 @@ test('refresh() renders a plain message instead of throwing when there are no qu
 // re-read state.current(). go() is the single choke point all of
 // Previous/Next/rail navigation funnel through, so flushing there closes
 // the gap for all three at once without duplicating the call three times.
-test('go() flushes the Notes dialog BEFORE changing the current item, so an open dialog can never drift onto the wrong item', () => {
+test('go() flushes the Notes dialog BEFORE changing the current item, so an open dialog can never drift onto the wrong item', async () => {
   stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
   notesFlushCalls = 0;
 
   app.go(1);
@@ -354,10 +379,10 @@ test('go() flushes the Notes dialog BEFORE changing the current item, so an open
   assert.equal(notesFlushCalls, 1, 'S1.notes.flush() must be called on every navigation');
 });
 
-test('start() mounts modals once and wires EndBlock to show(endBlockKind())', () => {
+test('start() mounts modals once and wires EndBlock to show(endBlockKind())', async () => {
   const { els } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
 
   assert.equal(modalsMountCalls, 1, 'S1.modals.mount must be called exactly once');
   assert.equal(typeof els.EndBlock._clickHandler, 'function', 'the EndBlock button must get a click handler');
@@ -368,10 +393,10 @@ test('start() mounts modals once and wires EndBlock to show(endBlockKind())', ()
     'EndBlock must show whatever S1.modals.endBlockKind() currently returns, not a hardcoded kind');
 });
 
-test('start() wires Lock to show("lock")', () => {
+test('start() wires Lock to show("lock")', async () => {
   const { els } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
 
   assert.equal(typeof els.Lock._clickHandler, 'function', 'the Lock button must get a click handler');
 
@@ -380,39 +405,39 @@ test('start() wires Lock to show("lock")', () => {
   assert.deepEqual(modalsShowCalls, ['lock']);
 });
 
-test('the clock does not run while the launcher is up, and starts when the block does', () => {
+test('the clock does not run while the launcher is up, and starts when the block does', async () => {
   const { docListeners } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
 
   // A countdown ticking behind the pre-test screen would spend a reader's
   // block before they had chosen how long it should be.
   assert.equal(timerStartCallback, null, 'S1.timer.start must not run while the launcher is up');
   assert.ok(launcherRenderCalls.length > 0, 'start() renders the launcher when there is nothing to resume');
 
-  docListeners['s1:begin']({ detail: { size: 20 } });
+  await docListeners['s1:begin']({ detail: { size: 20 } });
   assert.equal(typeof timerStartCallback, 'function', 'beginning a block starts the countdown');
 });
 
-test("the expiry callback shows the Time Expired dialog, replacing Task 9's alert() placeholder", () => {
+test("the expiry callback shows the Time Expired dialog, replacing Task 9's alert() placeholder", async () => {
   const { docListeners } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
-  docListeners['s1:begin']({ detail: { size: 20 } });
+  await app.start();
+  await docListeners['s1:begin']({ detail: { size: 20 } });
 
   assert.equal(typeof timerStartCallback, 'function', 'S1.timer.start must be called with an expiry callback');
   timerStartCallback();
   assert.deepEqual(modalsShowCalls, ['timeout']);
 });
 
-test('Begin sizes both the block and the clock from the chosen count', () => {
+test('Begin sizes both the block and the clock from the chosen count', async () => {
   const { docListeners, els } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
   assert.equal(els.launcher.hidden, false, 'the launcher is up before Begin');
   assert.equal(els.mainUI.hidden, true, 'and the exam is not');
 
-  docListeners['s1:begin']({ detail: { size: 30 } });
+  await docListeners['s1:begin']({ detail: { size: 30 } });
 
   const st = S1.state.get();
   assert.equal(st.blockSize, 30, 'the block records the chosen size');
@@ -422,40 +447,48 @@ test('Begin sizes both the block and the clock from the chosen count', () => {
   assert.equal(els.mainUI.hidden, false, 'Begin shows the exam');
 });
 
-test('a resumable session opens on the exam and never renders the launcher', () => {
+test('a resumable session opens on the exam and never renders the launcher', async () => {
   const { els } = stubDom([]);
   const app = require('../../js/app.js');
-  global.STEP1_QUESTIONS = [{ id: 'a' }, { id: 'b' }];
-  S1.state.savedIds = () => ['a', 'b'];
+  // RETARGETED: resume is SERVER-driven now. The client no longer resolves
+  // stored ids against a client-side bank, so what makes a session resumable
+  // is the server reporting an active block.
+  S1.api.activeBlock = async () => ({
+    blockId: 'resumed',
+    seconds: 1800,
+    items: [
+      { id: 'a', stem: 'stem a', options: [{ label: 'A', text: 'a' }] },
+      { id: 'b', stem: 'stem b', options: [{ label: 'A', text: 'a' }] },
+    ],
+  });
   S1.state.load = () => { S1.state.get().blockStarted = true; return true; };
 
-  app.start();
+  await app.start();
 
   assert.equal(els.mainUI.hidden, false, 'a resumable block opens the exam');
   assert.equal(els.launcher.hidden, true, 'the launcher must not flash over a resumed block');
   assert.deepEqual(launcherRenderCalls, [], 'the launcher must not even render');
   assert.equal(typeof timerStartCallback, 'function', 'resuming restarts the countdown');
-  delete global.STEP1_QUESTIONS;
 });
 
-test('a stored session naming an item the bank no longer has falls back to the launcher', () => {
+test('a stored session naming an item the bank no longer has falls back to the launcher', async () => {
   const { els } = stubDom([]);
   const app = require('../../js/app.js');
   global.STEP1_QUESTIONS = [{ id: 'a' }];
   S1.state.savedIds = () => ['a', 'gone'];
   S1.state.load = () => { throw new Error('load() must not run on an unresolvable session'); };
 
-  app.start();
+  await app.start();
 
   assert.equal(els.launcher.hidden, false, 'an unresolvable session must not half-restore');
   assert.equal(timerStartCallback, null, 'and must not start a clock');
   delete global.STEP1_QUESTIONS;
 });
 
-test('a window blur does nothing when strictProctoring is off (the default)', () => {
+test('a window blur does nothing when strictProctoring is off (the default)', async () => {
   const { windowListeners } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
 
   assert.equal(typeof windowListeners.blur, 'function', 'start() must wire a blur listener');
   assert.equal(global.S1.state.get().strictProctoring, false, 'off by default — js/state.js\'s blank()');
@@ -466,10 +499,10 @@ test('a window blur does nothing when strictProctoring is off (the default)', ()
     'an always-on blur trap would make the app hostile to develop against and to study with on a second monitor');
 });
 
-test('a window blur shows the unauthorized-break screen when strictProctoring is on', () => {
+test('a window blur shows the unauthorized-break screen when strictProctoring is on', async () => {
   const { windowListeners } = stubDom([]);
   const app = require('../../js/app.js');
-  app.start();
+  await app.start();
   global.S1.state.get().strictProctoring = true;
 
   windowListeners.blur();

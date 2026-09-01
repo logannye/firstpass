@@ -165,7 +165,17 @@
       var b = e.target.closest("button[data-action]");
       if (!b) return;
       if (b.dataset.action === "close") hide();
-      else if (b.dataset.action === "end") { hide(); endBlock(); }
+      else if (b.dataset.action === "end") {
+        hide();
+        // Capture the id BEFORE endBlock() runs: it calls state.abandonBlock(),
+        // which clears blockId.
+        var st = root.S1.state.get();
+        if (!st.blockId) { endBlock(null); return; }
+        root.S1.api.flush()
+          .then(function () { return root.S1.api.endBlock(st.blockId); })
+          .then(function (out) { endBlock(out && out.score); })
+          .catch(function () { endBlock(null); });
+      }
     });
   }
 
@@ -216,7 +226,9 @@
   // launcher and beginning another therefore rendered the new block into a
   // detached node: the exam pane stayed on "This block has ended" while state
   // reported 20 live items. Nothing threw, so nothing noticed.
-  function endBlock() {
+  // Paints the finished-block panel. `score` is {right,total} from /end, or
+  // null when grading could not be reached.
+  function endBlock(score) {
     root.S1.timer.stop();
     var answered = Object.keys(root.S1.state.get().answers).length;
     var total = root.S1.state.count();
@@ -232,9 +244,18 @@
       main.appendChild(panel);
     }
     panel.hidden = false;
+    // A DIVERGENCE, on purpose. The real Step 1 shows nothing at block end —
+    // it is pass/fail, reported weeks later. A study tool needs the feedback
+    // the exam withholds. Recorded in docs/FINDINGS.md next to Return to
+    // Start Screen, so nobody "fixes" it back toward the driver.
+    var scoreLine = score
+      ? '<p>You answered <strong>' + score.right + ' of ' + score.total + '</strong> correctly.</p>'
+      : '<p>Your answers were saved, but the results could not be loaded. ' +
+        'Nothing has been lost.</p>';
     panel.innerHTML =
       '<h1>This block has ended.</h1>' +
       '<p>Answered ' + answered + ' of ' + total + ' items.</p>' +
+      scoreLine +
       '<p><button id="backToStart" type="button">Return to Start Screen</button></p>';
     // A block that has ended must not be resumable: without clearing the
     // saved session, the next load would restore this finished block instead
@@ -247,9 +268,31 @@
       { detail: { answered: answered, total: total } }));
   }
 
+  // The client holds a block the server does not recognise, or the network is
+  // down. SAY SO. Silently showing the launcher reads as "your block was
+  // discarded"; silently continuing reads as "this is being graded". Both are
+  // worse than an honest message — see docs/FINDINGS.md on checks whose false
+  // branch is safe.
+  function serverUnreachable() {
+    var main = document.getElementById("MainContainerID");
+    if (!main) return;
+    var panel = document.getElementById("serverDown");
+    if (!panel) {
+      panel = document.createElement("div");
+      panel.id = "serverDown";
+      main.appendChild(panel);
+    }
+    panel.hidden = false;
+    panel.innerHTML =
+      '<h1>Cannot reach the server.</h1>' +
+      '<p>Any answers you have given are saved in this browser. ' +
+      'Reload when you are back online — nothing has been lost.</p>';
+  }
+
   var api = {
     COPY: COPY, mount: mount, show: show, hide: hide,
-    endBlockKind: endBlockKind, endBlock: endBlock
+    endBlockKind: endBlockKind, endBlock: endBlock,
+    serverUnreachable: serverUnreachable
   };
   root.S1 = root.S1 || {};
   root.S1.modals = api;

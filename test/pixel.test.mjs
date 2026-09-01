@@ -6,6 +6,7 @@ import { dirname, join } from 'node:path';
 import { chromium } from 'playwright';
 import { PNG } from 'pngjs';
 import pixelmatch from 'pixelmatch';
+import { installApiStub } from './api-stub.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(root, 'test/output');
@@ -102,6 +103,7 @@ before(async () => {
   mkdirSync(OUT, { recursive: true });
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
+  await installApiStub(page);
   await page.goto('file://' + join(root, 'index.html'));
   // The app opens on the launcher (js/launcher.js) now, so a block has to be
   // started before the exam shell exists to measure. 40 items is the size
