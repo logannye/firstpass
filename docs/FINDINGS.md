@@ -28,6 +28,8 @@ wrong) and **traps** (things that look wrong and are deliberate — do not
 | `/exam` gating on Vercel | **RESOLVED 2026-08-25.** The open question was whether Vercel's CDN serves static assets before `proxy.ts` runs, which would make the auth gate cosmetic. It does not: `/exam`, `/exam/index.html`, `/exam/css/*`, `/exam/js/*` and `/exam/data/*` all redirect to `/login` in production with no exam markup in any body. Gated by `test/web/production-gate.test.mjs`, which carries a CONTROL asserting `/` is publicly reachable — without it, Vercel's own deployment protection would 401 everything and the gate would pass vacuously. Re-run after any change to `next.config.ts` or the exam route's cache headers. |
 | Preview-environment variables unset | `vercel env add <NAME> preview` fails on CLI v50.28.0 even using the syntax the CLI itself suggests. Production and Development are set. PR preview deployments will therefore fail to reach Supabase until this is fixed — try upgrading the CLI (v58.4.0 available) or add them in the Vercel dashboard. |
 
+| Server-side block delivery | **SHIPPED and verified in production 2026-08-25.** `POST /api/block` returns 40 items with **no `answer` field**; the key crosses only at `/end`. Verified against https://firstpass-ashen.vercel.app: resume returns the same block, grading is consistent, an ended block stops being active. `js/blockplan.js` runs UNMODIFIED on the server, so its 191 unit tests gate production code. Re-verify with the script pattern in this file's history if `next.config.ts`'s `outputFileTracingIncludes` changes — the route reads `js/blockplan.js` and `data/step1-spec.js` off disk at request time. |
+
 ---
 
 ## Traps — deliberate, do not "fix"
