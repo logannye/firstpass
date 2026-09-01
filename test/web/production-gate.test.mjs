@@ -1,0 +1,47 @@
+// The local gate test proves the proxy LOGIC. This proves the DEPLOYMENT:
+// that Vercel's CDN does not serve exam assets before the proxy runs.
+// Only this file answers the spec's open question.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+
+const BASE = process.env.PROD_BASE_URL;
+const EXAM_MARKUP = /InfoPanelFrameID|ITSStemText|STEP1_QUESTIONS|ITSMCOptionMarker/;
+
+const PROTECTED = [
+  '/exam',
+  '/exam/index.html',
+  '/exam/css/tokens.css',
+  '/exam/js/state.js',
+  '/exam/data/questions.js',
+  '/dashboard',
+];
+
+// CONTROL. If the whole deployment sits behind Vercel's own auth wall, every
+// path 401s and the assertions below would pass while proving nothing about
+// our proxy. This must be 200 for the rest of the file to mean anything.
+test('CONTROL: / is publicly reachable', { skip: !BASE && 'PROD_BASE_URL not set' }, async () => {
+  const res = await fetch(BASE, { redirect: 'manual' });
+  assert.equal(
+    res.status, 200,
+    `/ returned ${res.status}. If 401, Vercel deployment protection is on and ` +
+    `every other assertion in this file is vacuous.`
+  );
+  assert.match(await res.text(), /firstpass/i);
+});
+
+for (const path of PROTECTED) {
+  test(`production ${path} does not serve exam content when signed out`,
+    { skip: !BASE && 'PROD_BASE_URL not set' }, async () => {
+    const res = await fetch(BASE + path, { redirect: 'manual' });
+    const body = await res.text();
+
+    assert.doesNotMatch(body, EXAM_MARKUP, `${path} leaked exam content (status ${res.status})`);
+    assert.ok(
+      res.status === 307 || res.status === 302 || res.status === 308,
+      `${path} returned ${res.status}, not a redirect`
+    );
+    if (res.status !== 308) {
+      assert.match(res.headers.get('location') ?? '', /\/login/, `${path} redirected somewhere other than /login`);
+    }
+  });
+}

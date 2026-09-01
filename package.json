@@ -5,18 +5,34 @@
   "description": "Replica of the 2026 USMLE Step 1 in-exam interface",
   "scripts": {
     "start": "python3 -m http.server 8123",
+    "dev": "next dev",
+    "build": "next build",
     "test": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:panels && npm run test:flow",
-    "test:all": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:panels && npm run test:flow && npm run test:pixel",
+    "test:all": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:panels && npm run test:flow && npm run test:pixel && npm run test:web",
     "test:unit": "node --test test/unit/*.test.mjs",
     "test:geometry": "node --test test/geometry.test.mjs",
     "test:pixel": "node --test test/pixel.test.mjs",
     "test:item": "node --test test/item-geometry.test.mjs",
     "test:panels": "node --test test/panel-geometry.test.mjs",
-    "test:flow": "node --test test/launcher-flow.test.mjs"
+    "test:flow": "node --test test/launcher-flow.test.mjs",
+    "test:web": "npm run build && node --env-file-if-exists=.env.local --test-global-setup=./test/web/global-setup.mjs --test test/web/*.test.mjs"
   },
   "devDependencies": {
-    "playwright": "^1.49.0",
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^26.3.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.5",
     "pixelmatch": "^6.0.0",
-    "pngjs": "^7.0.0"
+    "playwright": "^1.49.0",
+    "pngjs": "^7.0.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.5",
+    "@supabase/supabase-js": "^2.112.4",
+    "next": "^16.3.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
   }
 }

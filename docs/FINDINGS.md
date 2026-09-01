@@ -25,6 +25,9 @@ wrong) and **traps** (things that look wrong and are deliberate — do not
 | Zoom scales the item margin | `#itemBody` carries `zoom: var(--zoom)`, which scales its own `margin: 20px` along with the type; the driver's body margin is a flat 20px at every rung. Visible only at zoom200, where it costs ~35px of column (1094px against the driver's ~1129px). The driver's own text-scaling mechanism is in no captured file, so this stays until one is measured. |
 | Highlights are not persisted | Deliberate. They are DOM-only and discarded on navigation, because `refresh()` rebuilds the item. Serialising DOM ranges was out of scope. |
 
+| `/exam` gating on Vercel | **RESOLVED 2026-08-25.** The open question was whether Vercel's CDN serves static assets before `proxy.ts` runs, which would make the auth gate cosmetic. It does not: `/exam`, `/exam/index.html`, `/exam/css/*`, `/exam/js/*` and `/exam/data/*` all redirect to `/login` in production with no exam markup in any body. Gated by `test/web/production-gate.test.mjs`, which carries a CONTROL asserting `/` is publicly reachable — without it, Vercel's own deployment protection would 401 everything and the gate would pass vacuously. Re-run after any change to `next.config.ts` or the exam route's cache headers. |
+| Preview-environment variables unset | `vercel env add <NAME> preview` fails on CLI v50.28.0 even using the syntax the CLI itself suggests. Production and Development are set. PR preview deployments will therefore fail to reach Supabase until this is fixed — try upgrading the CLI (v58.4.0 available) or add them in the Vercel dashboard. |
+
 ---
 
 ## Traps — deliberate, do not "fix"
@@ -126,6 +129,18 @@ The End Block test ended a block, returned to the launcher, asserted the right
 screen was up — and passed throughout the bug above. Ending a block is only
 really tested by *starting another one*. Three assertions were added for that,
 and all three fail against the innerHTML version.
+
+**A gate suite that only tests REFUSAL certifies a broken app as working.**
+`test/web/gate.test.mjs` has 14 assertions that a signed-out request cannot
+reach `/exam`. Measured 2026-08-25: with `resolveAsset()` short-circuited to
+return `null` — the handler serving literally nothing — **all 14 still passed**,
+because a 404 refuses a signed-out visitor just as well as a redirect does. The
+suite would have declared a completely broken application secure and correct.
+`test/web/exam-serves.test.mjs` is the other half: it signs in with a dedicated
+test account via a one-time magic link (no password exists anywhere) and asserts
+`/exam` returns 200 with `InfoPanelFrameID`, `railHeading` and `S1.app.start`,
+that the assets carry the right MIME types and `Cache-Control: private`, and
+that `reference/` still 404s. Both halves are needed; neither alone means much.
 
 **Sweep for cueing, do not spot-check it.** Three of 120 items contained their
 own keyed answer in the stem — q41 described the finding it then asked the
