@@ -1,0 +1,52 @@
+# Free-tier Supabase pauses a project after ~7 days without activity, and a
+# paused project takes firstpass down until someone unpauses it by hand. This
+# touches the database often enough that it never gets there.
+#
+# WHY NOT a Vercel cron hitting our own /api: proxy.ts protects the whole /api
+# prefix, so a cron request would be redirected to /login. Exempting a path
+# from that list would punch a hole in the auth gate for a nice-to-have. This
+# talks to Supabase directly instead — no change to the gate, and it targets
+# the thing that actually pauses. (Vercel does not pause; only Supabase does.)
+#
+# The key used here is the PUBLISHABLE key, which Supabase designs to be public
+# — it ships in every browser session already. The service-role key is NOT used
+# and must never be added here. `systems` is world-readable by policy.
+name: supabase-keepalive
+
+on:
+  schedule:
+    - cron: '17 12 * * *'   # daily, 12:17 UTC — off the hour, when GitHub's
+                            # scheduler is less congested and less likely to skip
+  workflow_dispatch: {}      # so it can be run by hand to verify
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Touch the database
+        env:
+          URL: ${{ vars.SUPABASE_URL }}
+          KEY: ${{ vars.SUPABASE_PUBLISHABLE_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -z "${URL:-}" ] || [ -z "${KEY:-}" ]; then
+            echo "::error::SUPABASE_URL / SUPABASE_PUBLISHABLE_KEY repository variables are not set"
+            exit 1
+          fi
+          code=$(curl -sS -o /tmp/out -w '%{http_code}' --max-time 30 \
+            -H "apikey: $KEY" -H "Authorization: Bearer $KEY" \
+            "$URL/rest/v1/systems?select=key&limit=1")
+          echo "systems query -> HTTP $code"
+          # A non-200 must FAIL the run. A keepalive that reports success while
+          # the project is unreachable is worse than none: it would go on being
+          # green for the entire week the site was down.
+          if [ "$code" != "200" ]; then
+            echo "::error::Supabase returned $code — the project may be paused or the key rotated"
+            head -c 300 /tmp/out; exit 1
+          fi
+          # Prove we got real rows back, not an empty body with a 200.
+          if ! grep -q '"key"' /tmp/out; then
+            echo "::error::200 but no rows — RLS or schema changed"; head -c 300 /tmp/out; exit 1
+          fi
+          echo "ok: database is awake and returning rows"
