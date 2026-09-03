@@ -25,13 +25,16 @@
     el = document.createElement("div");
     el.id = "notes";
     el.className = "dialog notes";
+    el.setAttribute("role", "dialog");
+    el.setAttribute("aria-modal", "false");
+    el.setAttribute("aria-labelledby", "notesTitle");
     el.hidden = true;
     el.innerHTML =
       '<div class="handle">' +
-        '<h2>Notepad</h2>' +
-        '<button class="closeButton" type="button" title="Close">' + icons.svg("x") + '</button>' +
+        '<h2 id="notesTitle">Notepad</h2>' +
+        '<button class="closeButton" type="button" title="Close" aria-label="Close Notes">' + icons.svg("x") + '</button>' +
       '</div>' +
-      '<div class="modal-dialog" role="dialog" aria-label="Notes" aria-describedby="noteBox">' +
+      '<div class="modal-dialog">' +
         // maxlength=700 -- reference/itd-dom.html:143's own <textarea
         // maxlength="700" ...> for #noteBox, quoted verbatim.
         '<textarea id="noteBox" aria-label="Notes for this item" maxlength="700"></textarea>' +
@@ -47,6 +50,13 @@
       el.querySelector("#noteBox").value = "";
       close();
       root.S1.app.syncRail();
+    });
+    var handle = el.querySelector(".handle");
+    if (handle && root.S1.calculator && root.S1.calculator.makeDraggable) {
+      root.S1.calculator.makeDraggable(el, handle);
+    }
+    if (el.addEventListener) el.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { e.preventDefault(); close(); }
     });
   }
 
@@ -74,7 +84,9 @@
 
   function close() {
     el.hidden = true;
-    document.getElementById("Note").classList.remove("open");
+    var trigger = document.getElementById("Note");
+    trigger.classList.remove("open");
+    if (typeof trigger.focus === "function") trigger.focus();
   }
 
   function toggle() { if (el.hidden) open(); else close(); }

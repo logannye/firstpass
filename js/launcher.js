@@ -72,11 +72,20 @@
 
     return '' +
       '<div class="launchSheet">' +
-        '<p class="launchLead">Select the number of questions for this block.</p>' +
-        '<p class="launchLead">The block clock is set at 1 minute 30 seconds per question — ' +
-          'the rate the USMLE uses under both its published formats.</p>' +
+        '<p class="launchLead">Choose a full exam-day simulation or a shorter study block.</p>' +
+        '<section class="launchExam" aria-labelledby="examModeHeading">' +
+          '<h1 id="examModeHeading" class="launchHeading">Exam Mode</h1>' +
+          '<p>Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
+            'a five-minute optional tutorial, and a shared 55-minute break bank ' +
+            'within an eight-hour testing day.</p>' +
+          '<div class="launchFacts"><span>14 blocks</span><span>280 items</span>' +
+            '<span>30 minutes per block</span><span>8 hours total</span></div>' +
+          '<div class="launchGo"><button id="beginExam" type="button">Begin Exam</button></div>' +
+        '</section>' +
         '<hr>' +
-        '<h1 class="launchHeading">Step 1 Practice Block</h1>' +
+        '<h2 class="launchHeading">Study Mode</h2>' +
+        '<p class="launchStudyLead">Select the number of questions for one practice block. ' +
+          'Study Mode keeps immediate end-of-block results and is not part of the exam-day simulation.</p>' +
         '<ol class="launchSizes">' + rows + '</ol>' +
         '<p class="launchNote">Only a 40-question block can satisfy every published content ' +
           'range. Shorter blocks use the closest whole-number mix: some ranges span less ' +
@@ -95,6 +104,10 @@
 
   function render(container, spec, selected) {
     container.innerHTML = markup(spec, SIZES.indexOf(selected) !== -1 ? selected : DEFAULT_SIZE);
+    var exam = container.querySelector("#beginExam");
+    if (exam) exam.addEventListener("click", function () {
+      container.dispatchEvent(new CustomEvent("s1:beginexam", { bubbles: true }));
+    });
     var go = container.querySelector("#beginBlock");
     if (go) go.addEventListener("click", function () {
       container.dispatchEvent(new CustomEvent("s1:begin", {
@@ -113,7 +126,8 @@
   var api = {
     render: render, markup: markup, clockLabel: clockLabel,
     fullySpecified: fullySpecified, selectedSize: selectedSize,
-    SIZES: SIZES, DEFAULT_SIZE: DEFAULT_SIZE
+    SIZES: SIZES, DEFAULT_SIZE: DEFAULT_SIZE,
+    EXAM_BLOCKS: 14, EXAM_BLOCK_SIZE: 20
   };
   root.S1 = root.S1 || {};
   root.S1.launcher = api;

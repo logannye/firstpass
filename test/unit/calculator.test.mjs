@@ -4,6 +4,11 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const calc = require('../../js/calculator.js');
 
+function freshCalculator() {
+  delete require.cache[require.resolve('../../js/calculator.js')];
+  return require('../../js/calculator.js');
+}
+
 function run(keys) {
   const e = calc.engine();
   for (const k of keys) e.press(k);
@@ -27,11 +32,17 @@ test('divide by zero shows an error rather than Infinity', () => {
 test('memory add, recall and clear', () => {
   const e = calc.engine();
   ['7','M+'].forEach(k => e.press(k));
+  assert.equal(e.memoryActive(), true, 'M indicator turns on when memory holds a value');
   e.press('C');
   e.press('MR');
   assert.equal(e.display(), '7');
   e.press('MC'); e.press('C'); e.press('MR');
   assert.equal(e.display(), '0');
+  assert.equal(e.memoryActive(), false, 'M indicator turns off after memory clear');
+});
+test('division key uses the driver glyph while sending the arithmetic slash internally', () => {
+  const division = calc.KEYS.flat().find((key) => key[0] === '÷');
+  assert.deepEqual(division, ['÷', 'operator', '/']);
 });
 test('chained operators evaluate left to right', () => {
   assert.equal(run(['2','+','3','x','4','=']), '20');
@@ -51,32 +62,46 @@ test('chained operators evaluate left to right', () => {
 function makeCalcEnv() {
   const style = {};
   const handle = { addEventListener(type, fn) { if (type === 'mousedown') handle._mousedown = fn; } };
-  const closeBtn = { addEventListener() {} };
+  const closeBtn = {
+    addEventListener(type, fn) { if (type === 'click') closeBtn._click = fn; },
+    click() { if (closeBtn._click) closeBtn._click(); },
+  };
   const keysEl = { addEventListener() {} };
+  const firstKey = { focused: false, focus() { firstKey.focused = true; } };
+  const attributes = {};
   const box = {
     hidden: true, innerHTML: '', style,
+    setAttribute(name, value) { attributes[name] = String(value); },
+    getAttribute(name) { return attributes[name] ?? null; },
+    addEventListener() {},
     getBoundingClientRect() { return { left: 100, top: 100, width: 320, height: 400 }; },
     querySelector(sel) {
       if (sel === '.closeButton') return closeBtn;
       if (sel === '#calcKeys') return keysEl;
       if (sel === '.handle') return handle;
+      if (sel === '.calcKey') return firstKey;
       return null;
     },
   };
   const docListeners = {};
+  const trigger = {
+    classList: { add() {}, remove() {} }, focused: false,
+    focus() { trigger.focused = true; },
+  };
   global.document = {
     createElement() { return box; },
     body: { appendChild() {} },
-    getElementById() { return { classList: { add() {}, remove() {} } }; },
+    getElementById() { return trigger; },
     addEventListener(type, fn) { docListeners[type] = fn; },
   };
   global.S1 = { icons: { svg: () => '<svg></svg>' } };
-  return { box, handle, style, docListeners };
+  return { box, handle, closeBtn, firstKey, trigger, style, docListeners };
 }
 
 test('dragging the calculator relocates it (left/top move) without ever touching width/height, and clears both right and bottom so it cannot stretch', () => {
   const env = makeCalcEnv();
-  calc.mount();
+  const mountedCalc = freshCalculator();
+  mountedCalc.mount();
 
   // mousedown on the handle at (150,120) -- 50px right, 20px down from the
   // box's own top-left (100,100) per getBoundingClientRect() above.
@@ -95,4 +120,22 @@ test('dragging the calculator relocates it (left/top move) without ever touching
   // instead of relocating.
   assert.equal(env.style.right, 'auto', 'right must be cleared');
   assert.equal(env.style.bottom, 'auto', 'bottom must be cleared -- this was the actual Critical bug');
+});
+
+test('the outer Calculator dialog owns its close button and closing restores its trigger focus', () => {
+  const env = makeCalcEnv();
+  const mountedCalc = freshCalculator();
+  mountedCalc.mount();
+
+  assert.equal(env.box.getAttribute('role'), 'dialog');
+  assert.equal(env.box.getAttribute('aria-labelledby'), 'calculatorTitle');
+  assert.match(env.box.innerHTML, /<h2 id="calculatorTitle">Calculator<\/h2>/);
+  assert.doesNotMatch(env.box.innerHTML, /class="modal-dialog"[^>]*role="dialog"/,
+    'the role must wrap the handle and its close button instead of sitting below them');
+
+  mountedCalc.open();
+  assert.equal(env.firstKey.focused, true);
+  env.closeBtn.click();
+  assert.equal(env.box.hidden, true);
+  assert.equal(env.trigger.focused, true, 'closing Calculator restores focus to its toolbar trigger');
 });

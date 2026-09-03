@@ -252,6 +252,20 @@ test('the four zoom rungs are four DIFFERENT widths, strictly increasing', async
   }
 });
 
+test('the item body keeps the driver\'s 20px visual inset at every zoom rung', async () => {
+  for (const { cls } of ZOOM_LADDER) {
+    const inset = await page.evaluate((c) => {
+      document.documentElement.className = 'default ' + c;
+      S1.app.refresh();
+      const pane = document.getElementById('itemPane').getBoundingClientRect();
+      const body = document.getElementById('itemBody').getBoundingClientRect();
+      return body.left - pane.left;
+    }, cls);
+    assert.ok(Math.abs(inset - 20) < 1.5,
+      `${cls}: item inset is ${inset.toFixed(1)}px; driver body margin is 20px`);
+  }
+});
+
 test('a media item DOES take the .ITSStemLeft column, and sets html.hasViewer', async () => {
   await renderMedia();
 
@@ -318,7 +332,7 @@ test('the exhibit sits BESIDE the stem, not under it', async () => {
     `they must start on the same row, not stack`);
 });
 
-test('Mark Question stays above the stem, and the options below both columns', async () => {
+test('Mark Question stays above the row, while media-item options remain in the left column', async () => {
   await renderMedia();
   const mark = await rectOf('.markBtnContainer');
   const left = await rectOf('.ITSStemLeft');
@@ -328,10 +342,10 @@ test('Mark Question stays above the stem, and the options below both columns', a
   assert.ok(mark.left < left.right && mark.bottom <= left.top + 1,
     `Mark Question is at x=${mark.left.toFixed(1)} y=${mark.top.toFixed(1)}; it must stay ` +
     `at the top left, above the stem — a float that shoves it sideways is the bug`);
-  assert.ok(opts.top >= Math.max(left.bottom, right.bottom) - 1,
-    `.optionOutline starts at y=${opts.top.toFixed(1)}, above the bottom of the stem ` +
-    `(${left.bottom.toFixed(1)}) or exhibit (${right.bottom.toFixed(1)}) — it is flowing ` +
-    `beside a column instead of below the row`);
+  assert.ok(opts.top > (await rectOf('.ITSStemText')).bottom,
+    `.optionOutline starts at y=${opts.top.toFixed(1)} and must follow the stem inside ITSStemLeft`);
+  assert.ok(opts.right <= right.left + 1,
+    `.optionOutline right ${opts.right.toFixed(1)} must stay left of exhibit x=${right.left.toFixed(1)}`);
 });
 
 // Mark Question draws no ring, ever.
@@ -356,9 +370,6 @@ test('Mark Question stays above the stem, and the options below both columns', a
 const NO_RING = [
   ['idle', async () => {}],
   ['the checkbox focused (a plain click)', async () => { await page.click('#markBtn'); }],
-  ['the container itself focused (keyboard)', async () => {
-    await page.evaluate(() => document.querySelector('.markBtnContainer').focus());
-  }],
   ['hovered', async () => { await page.hover('.markBtnContainer'); }],
 ];
 
@@ -393,15 +404,30 @@ test('setup check: clicking the checkbox does put focus inside Mark Question', a
     'if a click no longer focuses the checkbox, the no-ring test above proves nothing');
 });
 
-// The hand cursor points at what a click actually operates.
-//
-// The driver sets `cursor: pointer` on the whole .markBtnContainer
-// (reference/itd-item-frame.txt:2110), which is correct there because its
-// "Mark Question" text sits inside a <label> (:2134) and toggles the
-// checkbox. Ours is a bare <span> that toggles nothing, so a hand over it
-// advertises a click target that does not exist. See the DELIBERATE
-// DIVERGENCE note in css/item.css.
-test('the hand cursor is on the checkbox, not on the label text or the flag', async () => {
+test('Mark Question exposes only the native checkbox as a keyboard stop', async () => {
+  const focus = await page.evaluate(() => {
+    const container = document.querySelector('.markBtnContainer');
+    const checkbox = document.getElementById('markBtn');
+    container.focus();
+    const containerTookFocus = document.activeElement === container;
+    checkbox.focus();
+    return {
+      containerTabIndex: container.tabIndex,
+      checkboxTabIndex: checkbox.tabIndex,
+      containerTookFocus,
+      checkboxTookFocus: document.activeElement === checkbox,
+    };
+  });
+  assert.equal(focus.containerTabIndex, -1, 'the visual wrapper must not duplicate the checkbox tab stop');
+  assert.equal(focus.containerTookFocus, false);
+  assert.equal(focus.checkboxTabIndex, 0);
+  assert.equal(focus.checkboxTookFocus, true);
+});
+
+// The captured driver puts the flag and text inside a label and advertises
+// that whole visible control with the hand cursor. Keep the affordance and
+// the native label behavior together.
+test('the whole visible Mark Question label has the hand cursor', async () => {
   const cur = await page.evaluate(() => {
     const pick = (sel) => {
       const el = document.querySelector(sel);
@@ -414,25 +440,107 @@ test('the hand cursor is on the checkbox, not on the label text or the flag', as
       container: pick('.markBtnContainer'),
     };
   });
-  assert.equal(cur.checkbox, 'pointer', 'the checkbox is clickable, so it keeps the hand');
-  assert.equal(cur.text, 'default',
-    `"Mark Question" computes cursor: ${cur.text}; it is a <span>, not a <label>, ` +
-    `and clicking it toggles nothing`);
-  assert.equal(cur.flag, 'default', `the flag icon computes cursor: ${cur.flag}; it is decorative`);
-  assert.equal(cur.container, 'default', `the container computes cursor: ${cur.container}`);
+  assert.equal(cur.checkbox, 'pointer');
+  assert.equal(cur.text, 'pointer');
+  assert.equal(cur.flag, 'pointer');
+  assert.equal(cur.container, 'pointer');
 });
 
-// If the span ever becomes a real <label for="markBtn">, the driver's
-// container-wide pointer becomes correct again and the test above should be
-// retired rather than worked around. This is what would make that true.
-test('setup check: the label text really is inert — no <label> in Mark Question', async () => {
-  const shape = await page.evaluate(() => {
-    const c = document.querySelector('.markBtnContainer');
-    return { labels: c.querySelectorAll('label').length,
-             textTag: c.querySelector('span') ? c.querySelector('span').tagName : null };
+test('clicking the Mark Question text toggles its checkbox', async () => {
+  const before = await page.isChecked('#markBtn');
+  await page.click('.markBtnLabel span');
+  assert.equal(await page.isChecked('#markBtn'), !before,
+    'the visible label must operate the checkbox, not only look clickable');
+});
+
+test('right-clicking an answer dispatches strikeout even when the visible strikeout column is hidden', async () => {
+  const seen = await page.evaluate((q) => {
+    const body = document.getElementById('itemBody');
+    S1.item.render(body, q, { struck: [], strikeoutVisible: false });
+    window.__rightClickStrike = null;
+    body.addEventListener('s1:strike', (event) => { window.__rightClickStrike = event.detail; }, { once: true });
+    return body.querySelectorAll('.strikeout-btn').length;
+  }, WIDE_TEXT_Q);
+  assert.equal(seen, 0, 'setup: the optional visible buttons must really be hidden');
+  await page.click('.its-item-tr[data-letter="B"] .ITSMCOptionACCLabel', { button: 'right' });
+  assert.deepEqual(await page.evaluate(() => window.__rightClickStrike),
+    { id: WIDE_TEXT_Q.id, letter: 'B' });
+});
+
+test('letter keys select any matching answer, including F and beyond A–E', async () => {
+  const sixOption = {
+    ...WIDE_TEXT_Q,
+    id: 'six-option',
+    options: [...WIDE_TEXT_Q.options, { label: 'F', text: 'A sixth valid response option' }],
+  };
+  await renderItem(sixOption);
+  await page.focus('.ITSMCOptionMarker[value="A"]');
+  await page.keyboard.press('f');
+  assert.equal(await page.isChecked('.ITSMCOptionMarker[value="F"]'), true);
+  assert.equal(await page.evaluate(() => S1.state.get().answers['six-option']), 'F');
+});
+
+test('the media gallery supports invert, contrast, full-screen zoom, close, and Escape', async () => {
+  await renderMedia();
+  assert.equal(await page.isVisible('.s1-media-viewer'), true);
+
+  await page.click('[data-media-action="invert"]');
+  assert.match(await page.getAttribute('[data-media-action="invert"]', 'aria-pressed'), /true/);
+  assert.match(await page.$eval('.s1-media-image', (image) => image.style.filter), /invert\(1\)/);
+
+  await page.click('[data-media-action="contrast"]');
+  assert.equal(await page.isVisible('.s1-media-contrast-popover'), true);
+  await page.$eval('[data-media-contrast]', (slider) => {
+    slider.value = '150';
+    slider.dispatchEvent(new Event('input', { bubbles: true }));
   });
-  assert.equal(shape.labels, 0,
-    'a <label> appeared in Mark Question — the text is now clickable, so the ' +
-    'cursor test above is asserting the wrong thing and should be revisited');
-  assert.equal(shape.textTag, 'SPAN');
+  assert.match(await page.$eval('.s1-media-image', (image) => image.style.filter), /contrast\(150%\)/);
+
+  await page.click('[data-media-action="zoom"]');
+  assert.equal(await page.$eval('.s1-media-viewer', (viewer) =>
+    viewer.classList.contains('s1-media-viewer--fullscreen')), true);
+  await page.keyboard.press('Escape');
+  assert.equal(await page.isVisible('.s1-media-viewer'), false);
+  assert.equal(await page.isVisible('.s1-media-open'), true);
+  await page.click('.s1-media-open');
+  assert.equal(await page.isVisible('.s1-media-viewer'), true);
+});
+
+test('at enlarged text sizes the exhibit is above the stem', async () => {
+  await page.evaluate((item) => {
+    document.documentElement.className = 'default zoom125';
+    S1.item.render(document.getElementById('itemBody'), item,
+      { struck: [], strikeoutVisible: true });
+  }, MEDIA_Q);
+  const left = await rectOf('.ITSStemLeft');
+  const right = await rectOf('.ITSStemRight');
+  assert.ok(right.bottom <= left.top + 1,
+    `exhibit bottom ${right.bottom.toFixed(1)} must be above stem top ${left.top.toFixed(1)}`);
+});
+
+test('highlights serialize as safe text offsets and restore after an item rerender', async () => {
+  const result = await page.evaluate((q) => {
+    const body = document.getElementById('itemBody');
+    S1.item.render(body, q, { struck: [], strikeoutVisible: true });
+    const text = body.querySelector('.ITSStemText p').firstChild;
+    const range = document.createRange();
+    range.setStart(text, 2);
+    range.setEnd(text, 16);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    body.querySelector('.ITSStemText p').dispatchEvent(new MouseEvent('mouseup', { bubbles: true }));
+    const records = S1.annotate.serialize(body);
+    const highlighted = body.querySelector('.itdhilite').textContent;
+    S1.item.render(body, q, { struck: [], strikeoutVisible: true, highlights: records });
+    return {
+      records,
+      highlighted,
+      restored: body.querySelector('.itdhilite') && body.querySelector('.itdhilite').textContent,
+    };
+  }, WIDE_TEXT_Q);
+  assert.equal(result.records.length, 1);
+  assert.deepEqual(Object.keys(result.records[0]).sort(), ['end', 'root', 'start']);
+  assert.equal(result.records[0].root, 'stem');
+  assert.equal(result.restored, result.highlighted);
 });

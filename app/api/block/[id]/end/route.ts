@@ -1,13 +1,69 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
+import {
+  examSessionSnapshot,
+  normalizeExamSession,
+  type ExamSessionRow,
+} from '@/lib/exam/session';
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+function finalResponses(body: any, block: any) {
+  const byItem = new Map<string, { itemId: string; chosen: string | null; marked: boolean }>();
+  for (const candidate of Array.isArray(body.responses) ? body.responses.slice(0, block.item_ids.length) : []) {
+    const itemId = String(candidate?.itemId ?? '');
+    const chosen = candidate?.chosen == null ? null : String(candidate.chosen);
+    if (!block.item_ids.includes(itemId) || (chosen != null && !/^[A-Z]$/.test(chosen))) continue;
+    byItem.set(itemId, { itemId, chosen, marked: !!candidate?.marked });
+  }
+  return [...byItem.values()];
+}
+
+function responseRows(responses: ReturnType<typeof finalResponses>) {
+  return responses.map((response) => ({
+    item_id: response.itemId,
+    chosen: response.chosen,
+    marked: response.marked,
+  }));
+}
+
+async function examSession(db: any, id: string, userId: string) {
+  const { data, error } = await db
+    .from('exam_sessions')
+    .select('*')
+    .eq('id', id)
+    .eq('user_id', userId)
+    .maybeSingle();
+  if (error) throw error;
+  return data as ExamSessionRow | null;
+}
+
+async function blockStatus(db: any, id: string, userId: string) {
+  const { data, error } = await db
+    .from('blocks')
+    .select('status, ended_at')
+    .eq('id', id)
+    .eq('user_id', userId)
+    .maybeSingle();
+  if (error) throw error;
+  return data as { status: string; ended_at: string | null } | null;
+}
+
+type FinalizeOutcome = {
+  finalized: boolean;
+  recovered: boolean;
+  session: ExamSessionRow | null;
+};
+
+function phaseExpired(session: ExamSessionRow, now: number) {
+  return now >= Math.min(Date.parse(session.phase_deadline_at), Date.parse(session.day_deadline_at));
+}
 
 // The ONLY endpoint where `answer` crosses to the browser. Both the security
 // property and the faithful one: the real Step 1 gives no in-block feedback.
 export async function POST(
-  _request: Request,
+  request: Request,
   { params }: { params: Promise<{ id: string }> }
 ) {
   const { id } = await params;
@@ -27,19 +83,120 @@ export async function POST(
   const db = serviceClient();
   const { data: block } = await db
     .from('blocks')
-    .select('id, item_ids, status')
+    .select('id, item_ids, status, mode, exam_session_id, block_index')
     .eq('id', id)
     .eq('user_id', auth.user.id)
     .maybeSingle();
 
   if (!block) return NextResponse.json({ error: 'no such block' }, { status: 404 });
 
-  // Idempotent: an already-ended block regrades rather than erroring, so a
-  // failed /end can simply be retried. The responses are already durable.
+  const body = await request.json().catch(() => ({}));
+  const final = finalResponses(body, block);
+
+  // Exam Mode finalizes the block but never returns an answer key, a score, or
+  // per-item correctness. Its response only advances the test-day envelope.
+  // Study Mode retains the grading response below.
+  if (block.mode === 'exam') {
+    let found: ExamSessionRow | null;
+    try {
+      found = await examSession(db, block.exam_session_id, auth.user.id);
+    } catch {
+      return NextResponse.json({ error: 'could not read session' }, { status: 500 });
+    }
+    if (!found) return NextResponse.json({ error: 'no such session' }, { status: 404 });
+
+    try {
+      const now = Date.now();
+      let outcome: FinalizeOutcome | null = null;
+      if (
+        (block.status === 'active' || block.status === 'ended') &&
+        found.status === 'block' &&
+        found.current_block_index === block.block_index
+      ) {
+        const { data, error: finalizeError } = await db.rpc('finalize_block_snapshot_atomic', {
+          p_block_id: block.id,
+          p_user_id: auth.user.id,
+          p_responses: responseRows(final),
+          p_expected_session_version: Number(found.version),
+          p_ended_at: new Date(now).toISOString(),
+        });
+        if (finalizeError) {
+          return NextResponse.json({ error: 'could not save final responses' }, { status: 500 });
+        }
+        outcome = data as FinalizeOutcome | null;
+      }
+
+      // The RPC returns the row written under the same session+block locks as
+      // the final response snapshot. A concurrent /end or abandon returns its
+      // already-authoritative row instead. Refetch only when this request did
+      // not need to invoke the RPC (for example, an ordinary idempotent retry).
+      let session = outcome?.session ?? await examSession(db, block.exam_session_id, auth.user.id);
+      if (!session) {
+        return NextResponse.json({ error: 'exam block disappeared' }, { status: 500 });
+      }
+      if (session.status === 'abandoned') {
+        return NextResponse.json({ error: 'exam block was abandoned' }, { status: 409 });
+      }
+
+      // The finalizer advances one block boundary atomically. Only ask the
+      // general normalizer to catch up if another deadline has already elapsed;
+      // avoiding a no-op normalization also avoids reconciling from a stale row
+      // while another tab legitimately starts the next phase.
+      const catchUpAt = Date.now();
+      if (phaseExpired(session, catchUpAt)) {
+        session = await normalizeExamSession(db, session, catchUpAt);
+      }
+
+      const currentBlock = await blockStatus(db, block.id, auth.user.id);
+      if (!currentBlock) throw new Error('exam block disappeared after normalization');
+      if (currentBlock.status === 'abandoned' || session.status === 'abandoned') {
+        return NextResponse.json({ error: 'exam block was abandoned' }, { status: 409 });
+      }
+      if (currentBlock.status === 'active') {
+        return NextResponse.json({ error: 'exam block changed; retry finalization' }, { status: 409 });
+      }
+      if (
+        session.status === 'block' &&
+        session.current_block_index === block.block_index &&
+        currentBlock.status === 'ended'
+      ) {
+        return NextResponse.json({ error: 'exam block finalization is incomplete; retry' }, { status: 409 });
+      }
+      return NextResponse.json({
+        mode: 'exam',
+        blockId: block.id,
+        ended: true,
+        session: examSessionSnapshot(session),
+      });
+    } catch {
+      return NextResponse.json({ error: 'could not end exam block' }, { status: 500 });
+    }
+  }
+
+  // The final snapshot closes the debounce/in-flight-write race: even if a
+  // prior PATCH failed, Study Mode grades exactly what was visible when End
+  // Block was confirmed. Repeated /end remains idempotent but cannot rewrite
+  // an already-ended block.
   if (block.status === 'active') {
-    await db.from('blocks')
-      .update({ status: 'ended', ended_at: new Date().toISOString() })
-      .eq('id', id);
+    const { error: finalizeError } = await db.rpc('finalize_block_snapshot_atomic', {
+      p_block_id: block.id,
+      p_user_id: auth.user.id,
+      p_responses: responseRows(final),
+      p_expected_session_version: null,
+      p_ended_at: new Date().toISOString(),
+    });
+    if (finalizeError) {
+      return NextResponse.json({ error: 'could not save final responses' }, { status: 500 });
+    }
+  }
+
+  const currentBlock = await blockStatus(db, block.id, auth.user.id).catch(() => null);
+  if (!currentBlock) return NextResponse.json({ error: 'could not read block' }, { status: 500 });
+  if (currentBlock.status === 'abandoned') {
+    return NextResponse.json({ error: 'block was abandoned' }, { status: 409 });
+  }
+  if (currentBlock.status !== 'ended') {
+    return NextResponse.json({ error: 'could not end block' }, { status: 500 });
   }
 
   const { data: items } = await db.from('items').select('id, answer').in('id', block.item_ids);

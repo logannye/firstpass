@@ -120,7 +120,7 @@ function makeFakeState() {
     { id: 'q1', options: [{ label: 'A', text: 'a' }, { label: 'B', text: 'b' }] },
     { id: 'q2', options: [{ label: 'A', text: 'a' }] },
   ];
-  const st = { currentIndex: 0, answers: {}, marked: {}, strikeouts: {}, strikeoutVisible: true,
+  const st = { mode: 'study', examSession: null, currentIndex: 0, answers: {}, marked: {}, annotations: {}, strikeouts: {}, strikeoutVisible: true,
                strictProctoring: false, blockStarted: false, blockSize: null, blockId: null,
                blockSecondsRemaining: 3600, daySecondsRemaining: 3600 };
   return {
@@ -139,6 +139,7 @@ function makeFakeState() {
     count() { return questions.length; },
     railItems() { return questions.map((q) => ({ id: q.id })); },
     setAnswer(id, letter) { st.answers[id] = letter; },
+    setAnnotations(id, records) { st.annotations[id] = records; },
     toggleMark(id) { st.marked[id] = !st.marked[id]; },
     toggleStrikeout(id, letter) {
       const list = st.strikeouts[id] || (st.strikeouts[id] = []);
@@ -170,6 +171,7 @@ beforeEach(() => {
     // start() test throws "Cannot read properties of undefined (reading
     // 'activeBlock')" before it reaches what it means to assert.
     api: {
+      activeExamSession: async () => ({ session: null }),
       activeBlock: async () => ({ blockId: null }),
       createBlock: async (size) => ({
         blockId: 'unit-block',
@@ -274,6 +276,17 @@ test('marking re-renders the rail but never the item', async () => {
   assert.equal(railRenderCalls, 1);
 });
 
+test('serialized highlights are persisted without rebuilding the item', async () => {
+  const { docListeners } = stubDom([]);
+  const app = require('../../js/app.js');
+  await app.start();
+  itemRenderCalls = 0;
+  const records = [{ root: 'stem', start: 2, end: 8 }];
+  docListeners['s1:annotations']({ detail: { id: 'q1', highlights: records } });
+  assert.deepEqual(global.S1.state.get().annotations.q1, records);
+  assert.equal(itemRenderCalls, 0, 'saving a highlight must not replace its live DOM');
+});
+
 test('striking out updates the row in place and never re-renders the item', async () => {
   const row = makeRow('B');
   const { docListeners } = stubDom([row]);
@@ -359,7 +372,7 @@ test('refresh() renders a plain message instead of throwing when there are no qu
 
   assert.doesNotThrow(() => app.refresh());
   assert.equal(itemRenderCalls, 0, 'S1.item.render must never be called with an undefined question');
-  assert.match(els.itemBody.innerHTML, /No questions loaded/);
+  assert.match(els.itemBody.innerHTML, /No questions were returned/);
 });
 
 // Fix round 1: Notes (position:fixed, no backdrop) could be left open while

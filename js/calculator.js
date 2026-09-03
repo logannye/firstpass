@@ -6,7 +6,7 @@
   // buttons, and the zero key's container carries flex-grow 1.5 (:3098).
   var KEYS = [
     [["M+","command"], ["MR","command"], ["MC","command"], ["C","clear-all"]],
-    [["±","operator"], ["√","operator"],  ["1/x","operator"], ["/","operator"]],
+    [["±","operator"], ["√","operator"],  ["1/x","operator"], ["÷","operator","/"]],
     [["7","number"],   ["8","number"],    ["9","number"],     ["x","operator"]],
     [["4","number"],   ["5","number"],    ["6","number"],     ["-","operator"]],
     [["1","number"],   ["2","number"],    ["3","number"],     ["+","operator"]],
@@ -84,8 +84,9 @@
     // instead of ever letting entry hold Infinity/NaN — display() reports
     // "Error" from that flag rather than formatting a non-finite number.
     function display() { return error ? "Error" : entry; }
+    function memoryActive() { return memory !== 0; }
 
-    return { press: press, display: display };
+    return { press: press, display: display, memoryActive: memoryActive };
   }
 
   var el = null, eng = null;
@@ -101,20 +102,24 @@
     el = document.createElement("div");
     el.id = "calculator";
     el.className = "dialog calculator";
+    el.setAttribute("role", "dialog");
+    el.setAttribute("aria-modal", "false");
+    el.setAttribute("aria-labelledby", "calculatorTitle");
     el.hidden = true;
     el.innerHTML =
-      '<div class="handle"><h2>Calculator</h2>' +
-        '<button class="closeButton" type="button" title="Close">' + icons.svg("x") + '</button>' +
+      '<div class="handle"><h2 id="calculatorTitle">Calculator</h2>' +
+        '<button class="closeButton" type="button" title="Close" aria-label="Close Calculator">' + icons.svg("x") + '</button>' +
       '</div>' +
       '<div class="modal-dialog">' +
-        '<output id="calcDisplay">0</output>' +
+        '<div class="calcTop"><span id="calcMemory" aria-hidden="true" hidden>M</span>' +
+        '<output id="calcDisplay" aria-live="polite" aria-atomic="true">0</output></div>' +
         '<div id="calcKeys">' +
           KEYS.map(function (row) {
             return '<div class="calcRow">' + row.map(function (k) {
-              var label = k[0], cls = k[1];
+              var label = k[0], cls = k[1], key = k[2] || label;
               var wrap = (label === "0") ? ' class="calc0-container"' : '';
               return '<div' + wrap + '><button class="calcKey ' + cls +
-                     '" type="button" data-key="' + label + '">' + label + '</button></div>';
+                     '" type="button" data-key="' + key + '">' + label + '</button></div>';
             }).join("") + '</div>';
           }).join("") +
         '</div>' +
@@ -122,12 +127,32 @@
     document.body.appendChild(el);
 
     el.querySelector(".closeButton").addEventListener("click", close);
+    function renderDisplay() {
+      el.querySelector("#calcDisplay").textContent = eng.display();
+      var memory = el.querySelector("#calcMemory");
+      if (memory) memory.hidden = !eng.memoryActive();
+    }
+
     el.querySelector("#calcKeys").addEventListener("click", function (e) {
       var b = e.target.closest(".calcKey");
       if (!b) return;
       eng.press(b.dataset.key);
-      el.querySelector("#calcDisplay").textContent = eng.display();
+      renderDisplay();
     });
+    function onKeydown(e) {
+      if (e.key === "Escape") { e.preventDefault(); close(); return; }
+      var target = e.target && e.target.tagName;
+      if (target === "INPUT" || target === "TEXTAREA") return;
+      var key = e.key;
+      if (key === "Enter") key = "=";
+      else if (key === "*") key = "x";
+      else if (key === "Delete" || key === "Backspace") key = "C";
+      if (!/^[0-9]$/.test(key) && [".", "+", "-", "x", "/", "="].indexOf(key) === -1) return;
+      e.preventDefault();
+      eng.press(key);
+      renderDisplay();
+    }
+    if (el.addEventListener) el.addEventListener("keydown", onKeydown);
     makeDraggable(el, el.querySelector(".handle"));
   }
 
@@ -154,11 +179,24 @@
     document.addEventListener("mouseup", function () { dragging = false; });
   }
 
-  function open() { el.hidden = false; document.getElementById("Calculator").classList.add("open"); }
-  function close() { el.hidden = true; document.getElementById("Calculator").classList.remove("open"); }
+  function open() {
+    el.hidden = false;
+    document.getElementById("Calculator").classList.add("open");
+    var first = el.querySelector(".calcKey");
+    if (first) first.focus();
+  }
+  function close() {
+    el.hidden = true;
+    var trigger = document.getElementById("Calculator");
+    trigger.classList.remove("open");
+    if (typeof trigger.focus === "function") trigger.focus();
+  }
   function toggle() { el.hidden ? open() : close(); }
 
-  var api = { engine: engine, mount: mount, open: open, close: close, toggle: toggle, KEYS: KEYS };
+  var api = {
+    engine: engine, mount: mount, open: open, close: close, toggle: toggle,
+    makeDraggable: makeDraggable, KEYS: KEYS
+  };
   root.S1 = root.S1 || {};
   root.S1.calculator = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

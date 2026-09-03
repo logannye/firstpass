@@ -67,6 +67,12 @@ html.white-on-black nav#railNav { border-right-color: var(--dark-accent); }
   display: flex; align-items: center; cursor: pointer;
   font-size: 16px; line-height: var(--rail-row-h);
 }
+#leftnav li[data-index]:focus-visible {
+  outline: 2px solid #000; outline-offset: -2px;
+}
+html.white-on-black #leftnav li[data-index]:focus-visible {
+  outline-color: #fff;
+}
 #leftnav li:nth-child(even) { background-color: var(--row-alt); }
 
 #leftnav li.selected { background-color: var(--sel-bg); color: var(--sel-ink); }

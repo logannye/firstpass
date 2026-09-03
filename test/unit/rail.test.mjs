@@ -71,8 +71,64 @@ test('rail shows the pencil icon on a row with a note and never on one without',
 test('rail numbers items from 1', () => {
   const rail = require('../../js/rail.js');
   const html = rail.markup([{ id: 'a' }, { id: 'b' }, { id: 'c' }], 0);
-  assert.match(html, /class="navseq">1</);
-  assert.match(html, /class="navseq">3</);
+  assert.match(html, /class="navseq" title="1">1</);
+  assert.match(html, /class="navseq" title="3">3</);
+});
+
+test('rail cells follow the driver order: answer, number, mark, note', () => {
+  const rail = require('../../js/rail.js');
+  const html = rail.markup([{ id: 'a', marked: true, hasNote: true }], 0);
+  const answer = html.indexOf('class="navans"');
+  const number = html.indexOf('class="navseq"');
+  const mark = html.indexOf('class="navmark"');
+  const note = html.indexOf('class="navnotes"');
+  assert.ok(answer < number && number < mark && mark < note,
+    'the captured driver DOM is navans → navseq → navmark → navnotes');
+});
+
+test('every question row is keyboard focusable and exposes current state', () => {
+  const rail = require('../../js/rail.js');
+  const html = rail.markup([{ id: 'a' }, { id: 'b', answered: true }], 1);
+  assert.equal((html.match(/tabindex="0"/g) || []).length, 2,
+    'each question row must be in the tab order');
+  assert.equal((html.match(/role="button"/g) || []).length, 2);
+  assert.equal((html.match(/aria-current="true"/g) || []).length, 1,
+    'only the selected question is current');
+  assert.match(html, /aria-label="Question 1, unanswered"/);
+  assert.match(html, /aria-label="Question 2, answered"/);
+});
+
+test('Enter and Space activate a focused question row through its click path', () => {
+  const rail = require('../../js/rail.js');
+  let clicks = 0, prevented = 0;
+  const li = { click() { clicks++; } };
+  const event = (key) => ({
+    key,
+    target: { closest: (selector) => selector === 'li[data-index]' ? li : null },
+    preventDefault() { prevented++; },
+  });
+
+  rail.onKeydown(event('Enter'));
+  rail.onKeydown(event(' '));
+  rail.onKeydown(event('ArrowDown'));
+  assert.equal(clicks, 2, 'Enter and Space must both use the existing delegated click route');
+  assert.equal(prevented, 2, 'activation keys must not scroll the page');
+});
+
+test('render binds its delegated keyboard listener only once', () => {
+  const rail = require('../../js/rail.js');
+  let bindings = 0;
+  const container = {
+    innerHTML: '',
+    addEventListener(type, listener) {
+      assert.equal(type, 'keydown');
+      assert.equal(listener, rail.onKeydown);
+      bindings++;
+    },
+  };
+  rail.render(container, [{ id: 'a' }], 0);
+  rail.render(container, [{ id: 'a' }], 0);
+  assert.equal(bindings, 1, 'refreshing the rail must not stack keyboard handlers');
 });
 
 test('rail renders the status dot only while an item is unanswered', () => {

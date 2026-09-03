@@ -28,7 +28,7 @@ export async function PATCH(
   // proves A session exists; it does not prove this block belongs to it.
   const { data: block } = await db
     .from('blocks')
-    .select('id, item_ids, status')
+    .select('id, item_ids, status, mode, exam_session_id, block_index')
     .eq('id', id)
     .eq('user_id', auth.user.id)
     .maybeSingle();
@@ -44,16 +44,27 @@ export async function PATCH(
     return NextResponse.json({ error: 'item not in block' }, { status: 400 });
   }
 
-  const patch: Record<string, unknown> = {
-    block_id: id,
-    item_id: itemId,
-    updated_at: new Date().toISOString(),
-  };
-  if ('chosen' in body) patch.chosen = body.chosen ?? null;
-  if ('marked' in body) patch.marked = !!body.marked;
+  if ('chosen' in body && body.chosen != null && !/^[A-Z]$/.test(String(body.chosen))) {
+    return NextResponse.json({ error: 'bad option label' }, { status: 400 });
+  }
 
-  const { error } = await db.from('responses').upsert(patch, { onConflict: 'block_id,item_id' });
-  if (error) return NextResponse.json({ error: 'could not save' }, { status: 500 });
+  // The RPC locks the parent block and re-checks its active/current clock in
+  // the same transaction as the upsert. A PATCH that began before /end but
+  // arrives after finalization therefore cannot overwrite the final snapshot.
+  const { data: saved, error } = await db.rpc('save_active_block_response_atomic', {
+    p_block_id: id,
+    p_user_id: auth.user.id,
+    p_item_id: itemId,
+    p_chosen: 'chosen' in body ? body.chosen ?? null : null,
+    p_marked: 'marked' in body ? !!body.marked : false,
+    p_has_chosen: 'chosen' in body,
+    p_has_marked: 'marked' in body,
+  });
+  if (error) {
+    const status = error.code === 'P0001' ? 400 : 500;
+    return NextResponse.json({ error: status === 400 ? error.message : 'could not save' }, { status });
+  }
+  if (!saved) return NextResponse.json({ error: 'block time has ended' }, { status: 409 });
 
   // Deliberately returns nothing about correctness. The real Step 1 gives no
   // in-block feedback, and the key must not leave the server until /end.

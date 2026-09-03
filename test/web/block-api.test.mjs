@@ -171,13 +171,13 @@ test('ending a block returns the key, and only then', { skip }, async () => {
   const cookie = await session();
   const block = await freshBlock(cookie, 10);
 
-  await fetch(`${BASE}/api/block/${block.blockId}/response`, {
-    method: 'PATCH',
+  // The final snapshot is authoritative even when the debounced PATCH never
+  // arrived (offline, or still in flight when End Block was confirmed).
+  const res = await fetch(`${BASE}/api/block/${block.blockId}/end`, {
+    method: 'POST',
     headers: { cookie, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ itemId: block.items[0].id, chosen: 'A' }),
+    body: JSON.stringify({ responses: [{ itemId: block.items[0].id, chosen: 'A', marked: true }] }),
   });
-
-  const res = await fetch(`${BASE}/api/block/${block.blockId}/end`, { method: 'POST', headers: { cookie } });
   const text = await res.text();
   assert.equal(res.status, 200, `end returned ${res.status}: ${text.slice(0, 160)}`);
   const out = JSON.parse(text);
@@ -198,6 +198,57 @@ test('grading is idempotent', { skip }, async () => {
   const again = await fetch(`${BASE}/api/block/${block.blockId}/end`, { method: 'POST', headers: { cookie } });
   assert.equal(again.status, 200, 'a second end call failed');
   assert.equal((await again.json()).results.length, 10);
+});
+
+test('concurrent Study final snapshots have one immutable winner', { skip }, async () => {
+  const cookie = await session();
+  const block = await freshBlock(cookie, 10);
+  const itemIds = block.items.slice(0, 2).map((item) => item.id);
+  const snapshot = (chosen) => ({
+    responses: itemIds.map((itemId) => ({ itemId, chosen, marked: chosen === 'A' })),
+  });
+  const finish = (chosen) => fetch(`${BASE}/api/block/${block.blockId}/end`, {
+    method: 'POST',
+    headers: { cookie, 'Content-Type': 'application/json' },
+    body: JSON.stringify(snapshot(chosen)),
+  });
+
+  const [a, b] = await Promise.all([finish('A'), finish('B')]);
+  assert.deepEqual([a.status, b.status], [200, 200]);
+
+  // A third, sequential call is a retry, not permission to replace the winner.
+  const retry = await finish('C');
+  assert.equal(retry.status, 200);
+  const results = (await retry.json()).results.filter((row) => itemIds.includes(row.itemId));
+  const choices = results.map((row) => row.chosen).sort().join('');
+  assert.ok(choices === 'AA' || choices === 'BB', `snapshots interleaved or changed: ${choices}`);
+});
+
+test('a final snapshot wins against a racing debounced PATCH', { skip }, async () => {
+  const cookie = await session();
+  const block = await freshBlock(cookie, 10);
+  const itemId = block.items[0].id;
+
+  const [ended, patched] = await Promise.all([
+    fetch(`${BASE}/api/block/${block.blockId}/end`, {
+      method: 'POST',
+      headers: { cookie, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ responses: [{ itemId, chosen: 'A', marked: true }] }),
+    }),
+    fetch(`${BASE}/api/block/${block.blockId}/response`, {
+      method: 'PATCH',
+      headers: { cookie, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ itemId, chosen: 'B', marked: false }),
+    }),
+  ]);
+  assert.equal(ended.status, 200);
+  assert.ok(patched.status === 200 || patched.status === 409, `PATCH returned ${patched.status}`);
+
+  const retry = await fetch(`${BASE}/api/block/${block.blockId}/end`, {
+    method: 'POST', headers: { cookie },
+  });
+  const result = (await retry.json()).results.find((row) => row.itemId === itemId);
+  assert.equal(result.chosen, 'A', 'a racing PATCH replaced the sealed final response');
 });
 
 test('an ended block is no longer the active block', { skip }, async () => {

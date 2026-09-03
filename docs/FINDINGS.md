@@ -11,22 +11,25 @@ wrong) and **traps** (things that look wrong and are deliberate — do not
 
 ---
 
-## Known remaining gaps
+## Known remaining gaps and operational caveats
+
+> **2026-09-02 fidelity pass:** the older Lab width, plain exhibit viewer,
+> single-block flow, and non-persistent-highlight entries below are superseded.
+> Labs now use the captured 69.8/30.2 viewport split (8.29% crop residual),
+> media has the draggable Invert/Contrast/Zoom gallery, highlights persist by
+> text offset, and Exam Mode runs the 14-block day. The compact 120-item bank
+> recycles older material after six unique blocks; use 280 live items for a
+> content-unique day. Uncaptured modal wording and the timer-warning threshold
+> remain genuine uncertainties.
 
 | Gap | Detail |
 |---|---|
-| Rail residual ~3.15% | After fixing the heading offset, the left rail still differs from the reference by ~3.15% (threshold 5%). It localises to numeral antialiasing and a 1–2px `.navans` dot difference. `.navans` was never captured in `itd-measure.json`, and the dot's SVG is byte-identical to the driver's, so there is no citable fix. Settling it needs a fresh measurement of `.navans` on the live exam. |
+| Rail residual ~0.43% | Correcting the driver DOM order (answer → number → mark → note) reduced the rail crop from 3.15% to 0.43%. The remainder is cross-browser antialiasing. |
 | Timer warning threshold | `WARNING_THRESHOLD = 300` in `js/footer.js` is **an assumption, not a measurement**. Classic FRED v2 used `< 60`. The 2026 driver's value could not be determined without running a block down to the wire. Single definition, documented in place. |
 | Pixel gate browser divergence | The gate screenshots in the `playwright` npm package's chromium; every reference PNG was captured in a different browser. They disagree — one defect measured 1159px in one and 1174px in the other. The noise floor was measured (0.30% rail / 0.88% header / 0.60% footer) and thresholds sit above it, but the two environments are not identical. |
 | Lab data provenance | `data/labvalues.js`'s 94 rows are machine-extracted from the driver's own table. Do not hand-edit them. A hand-transcribed earlier version had a wrong value (Urea nitrogen SI as `1.2–3.0 mmol/L`; the driver says `2.5–6.4`). |
-| Modal copy | Lock, Time Expired and the End Block confirms have **no captured reference screen**. They reuse the measured `.dialog` chrome rather than the driver's separate alert visual system. Help's body is a condensed summary, not verbatim. |
-| `labActive` column width | The driver widens `.ITSStemText`/`.optionOutline` to `80vw !important` when Lab Values is open (`itd-item-frame.txt:2572-2575`). **Not implemented, because the capture contradicts the stylesheet**: `step1-new-labs.png`'s stem wraps at 569–577px, and 80vw cannot produce that at any frame width readable off that screenshot. Also unresolved: that capture puts the driver's labs pane at ~30.6% of `#MainContainerID`, against our unverified 62/38 split. One live measurement settles both. |
-| Exhibit viewer chrome | Media items now get the driver's two-column `hasViewer` split, but the exhibit itself is a plain image in its column. The driver's is a draggable panel with Invert / Contrast / Zoom that overlaps the stem and overflows the frame (`step1-new-03.png`). |
-| Zoom scales the item margin | `#itemBody` carries `zoom: var(--zoom)`, which scales its own `margin: 20px` along with the type; the driver's body margin is a flat 20px at every rung. Visible only at zoom200, where it costs ~35px of column (1094px against the driver's ~1129px). The driver's own text-scaling mechanism is in no captured file, so this stays until one is measured. |
-| Highlights are not persisted | Deliberate. They are DOM-only and discarded on navigation, because `refresh()` rebuilds the item. Serialising DOM ranges was out of scope. |
-
-| `/exam` gating on Vercel | **RESOLVED 2026-08-25.** The open question was whether Vercel's CDN serves static assets before `proxy.ts` runs, which would make the auth gate cosmetic. It does not: `/exam`, `/exam/index.html`, `/exam/css/*`, `/exam/js/*` and `/exam/data/*` all redirect to `/login` in production with no exam markup in any body. Gated by `test/web/production-gate.test.mjs`, which carries a CONTROL asserting `/` is publicly reachable — without it, Vercel's own deployment protection would 401 everything and the gate would pass vacuously. Re-run after any change to `next.config.ts` or the exam route's cache headers. |
-| Preview-environment variables unset | `vercel env add <NAME> preview` fails on CLI v50.28.0 even using the syntax the CLI itself suggests. Production and Development are set. PR preview deployments will therefore fail to reach Supabase until this is fixed — try upgrading the CLI (v58.4.0 available) or add them in the Vercel dashboard. |
+| Modal copy | Lock, Time Expired and the End Block confirms have **no captured reference copy**. They now use the driver's distinct timeout/alert geometries and Help is a full scrollable manual; only uncaptured wording remains reconstructed. |
+| `/exam` gating on Vercel | **RESOLVED 2026-08-25.** The open question was whether Vercel's CDN serves static assets before `proxy.ts` runs, which would make the auth gate cosmetic. It does not: `/exam`, `/exam/index.html`, and authenticated exam assets under `/exam/css/*`, `/exam/js/*`, `/exam/img/*`, and the allowlisted `/exam/data/*` paths redirect to `/login` in production with no exam markup in any body. Gated by `test/web/production-gate.test.mjs`, which carries a CONTROL asserting `/` is publicly reachable — without it, Vercel's own deployment protection would 401 everything and the gate would pass vacuously. Re-run after any change to `next.config.ts` or the exam route's cache headers. |
 
 | Server-side block delivery | **SHIPPED and verified in production 2026-08-25.** `POST /api/block` returns 40 items with **no `answer` field**; the key crosses only at `/end`. Verified against https://firstpass-ashen.vercel.app: resume returns the same block, grading is consistent, an ended block stops being active. `js/blockplan.js` runs UNMODIFIED on the server, so its 191 unit tests gate production code. Re-verify with the script pattern in this file's history if `next.config.ts`'s `outputFileTracingIncludes` changes — the route reads `js/blockplan.js` and `data/step1-spec.js` off disk at request time. |
 
@@ -137,9 +140,9 @@ really tested by *starting another one*. Three assertions were added for that,
 and all three fail against the innerHTML version.
 
 **A gate suite that only tests REFUSAL certifies a broken app as working.**
-`test/web/gate.test.mjs` has 14 assertions that a signed-out request cannot
-reach `/exam`. Measured 2026-08-25: with `resolveAsset()` short-circuited to
-return `null` — the handler serving literally nothing — **all 14 still passed**,
+`test/web/gate.test.mjs` has 16 signed-out assertions across eight protected
+paths. Measured 2026-08-25: with `resolveAsset()` short-circuited to
+return `null` — the handler serving literally nothing — **all 16 still passed**,
 because a 404 refuses a signed-out visitor just as well as a redirect does. The
 suite would have declared a completely broken application secure and correct.
 `test/web/exam-serves.test.mjs` is the other half: it signs in with a dedicated

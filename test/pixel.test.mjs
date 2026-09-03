@@ -11,6 +11,7 @@ import { installApiStub } from './api-stub.mjs';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(root, 'test/output');
 const REFERENCE = join(root, 'reference/step1-new-03.png');
+const LABS_REFERENCE = join(root, 'reference/step1-new-labs.png');
 
 // ---- THE BROWSER PROBLEM ----
 //
@@ -59,26 +60,25 @@ const REFERENCE = join(root, 'reference/step1-new-03.png');
 // dark-pixel profile of the rendered PNG (not committed) that matched
 // the reference EXACTLY at every row once the padding was removed and
 // font-size corrected to the driver's literal 10pt. That dropped
-// left-rail's OWN pixelmatch residual from 4.13% to 3.15% — see
-// css/shell.css's #railHeading comment for the full citation.
+// left-rail's OWN pixelmatch residual from 4.13% to 3.15%. A later fidelity
+// pass restored the captured answer → number → mark → note DOM order and
+// reduced that residual again, to 0.43%.
 //
 // THRESHOLDS below are this file's own pixelmatch numbers (COLOR_THRESHOLD
-// = 0.15, same comparator as the self-check), measured AFTER that fix,
-// with roughly 1.5x headroom — enough to absorb ordinary
+// = 0.15, same comparator as the self-check), measured after those fixes,
+// with enough headroom to absorb ordinary
 // font-hinting/anti-aliasing jitter between runs (the self-check's true-
 // zero check already proves that IDENTICAL renders diff to exactly 0%, so
 // any headroom here is for cross-run rendering variance, not for hiding a
 // known gap):
 //
-//   region       measured (post-fix)   threshold (~1.5x)
-//   left-rail          3.15%                 5%
+//   region       measured (post-fix)   threshold
+//   left-rail          0.43%                 1%
 //   header             2.61%                 4%
 //   footer             1.22%                 2%
 //
-// left-rail keeps the most headroom in absolute terms (not just ratio)
-// because it is the one region with an open, uncited residual: per the
-// reviewer's own diagnosis, double-digit numeral glyphs and a ~1-2px
-// difference in the unanswered-dot icon. The dot's SVG source
+// The remaining rail residual is below the measured cross-browser floor and
+// localizes to glyph antialiasing. The dot's SVG source
 // (js/icons.js's "circle-fill") is byte-identical to the driver's own
 // markup (reference/itd-dom.html:78, viewBox 0 0 16 16, circle r=8), and
 // its container (.navans) was never captured in reference/itd-measure.json
@@ -87,7 +87,7 @@ const REFERENCE = join(root, 'reference/step1-new-03.png');
 // correct and no computed-style citation available for .navans itself,
 // there is no further citable fix available here without a live capture;
 // this is disclosed rather than guessed at.
-const THRESHOLDS = { 'left-rail': 0.05, header: 0.04, footer: 0.02 };
+const THRESHOLDS = { 'left-rail': 0.01, header: 0.04, footer: 0.02 };
 
 // Chrome-only regions: the item body is our content and will never match.
 const REGIONS = [
@@ -97,7 +97,7 @@ const REGIONS = [
 ];
 const COLOR_THRESHOLD = 0.15; // pixelmatch's own per-pixel colour-distance sensitivity, not a pass/fail bound
 
-let shot;
+let shot, labsShot;
 
 before(async () => {
   mkdirSync(OUT, { recursive: true });
@@ -143,6 +143,14 @@ before(async () => {
   const buf = await page.screenshot();
   writeFileSync(join(OUT, 'actual.png'), buf);
   shot = PNG.sync.read(buf);
+
+  // Capture the panel in the same focused-open state as the supplied driver
+  // reference. This second shot closes the largest blind spot in the old
+  // pixel gate, which covered only the default rail/header/footer chrome.
+  await page.click('#LabValues');
+  const labsBuf = await page.screenshot();
+  writeFileSync(join(OUT, 'actual-labs.png'), labsBuf);
+  labsShot = PNG.sync.read(labsBuf);
   await browser.close();
 });
 
@@ -211,3 +219,15 @@ for (const r of REGIONS) {
       `${r.name} differs by ${(ratio * 100).toFixed(2)}% — exceeds the calibrated ${(threshold * 100).toFixed(0)}% threshold; see test/output/diff-${r.name}.png`);
   });
 }
+
+test('Lab Values panel matches its supplied 1280x1024 screenshot within 12%', () => {
+  // x=925 includes the vertical split line; the visible panel ends exactly
+  // where the footer begins at y=966. Question/media content is outside this
+  // crop, so fixture differences cannot dilute or inflate the result.
+  const r = { name: 'labs-panel', x: 925, y: 61, w: 355, h: 905 };
+  const ref = PNG.sync.read(readFileSync(LABS_REFERENCE));
+  const ratio = diffRatio(crop(ref, r), crop(labsShot, r), r, r.name);
+  console.log(`  labs-panel: ${(ratio * 100).toFixed(2)}% differing from reference/step1-new-labs.png (threshold 12%)`);
+  assert.ok(ratio <= 0.12,
+    `labs panel differs by ${(ratio * 100).toFixed(2)}% — exceeds 12%; see test/output/diff-labs-panel.png`);
+});

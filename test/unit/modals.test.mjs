@@ -68,6 +68,11 @@ test('complete and incomplete carry different handle colours and body copy', () 
   assert.notEqual(c.body, i.body, 'the two End Block confirms must read differently');
 });
 
+test('both End Block confirmations are blocking until their submission resolves', () => {
+  assert.equal(modals.COPY.complete.blocking, true);
+  assert.equal(modals.COPY.incomplete.blocking, true);
+});
+
 test('every modal kind carries at least one button, and every button has a label and an action', () => {
   for (const k of Object.keys(modals.COPY)) {
     const c = modals.COPY[k];
@@ -157,4 +162,14 @@ test('show("unauthorizedbreak") renders the full-screen red alarm screen, distin
 
 test('S1.modals is exposed on the shared namespace once required', () => {
   assert.equal(globalThis.S1.modals, modals);
+});
+
+test('Help contains the full interaction manual rather than a placeholder paragraph', () => {
+  const html = modals.helpMarkup();
+  for (const section of ['Exam Navigation', 'Managing Time', 'Answering Questions',
+    'Keyboard Controls', 'Exiting a Block', 'Settings']) {
+    assert.match(html, new RegExp(section));
+  }
+  assert.match(html, /Right-click an option/);
+  assert.match(html, /Individual Letter Keys/);
 });

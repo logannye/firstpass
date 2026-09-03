@@ -2,26 +2,40 @@
   "use strict";
 
   var els = {};
+  var sessionClock = null;
+  var sessionTransitioning = false;
+  var launchStarting = false;
 
   function refresh() {
     var st = S1.state.get(), q = S1.state.current();
     S1.rail.render(els.rail, S1.state.railItems(), st.currentIndex);
-    S1.header.setCounter(st.currentIndex, S1.state.count(), 1, 1);
-    // README's "Load your own questions" section invites hand-editing
-    // data/questions.js, and a plausible edit (or an accidental `[]`) is an
-    // empty array. S1.state.current() then returns undefined, and q.id
-    // below would throw -- crashing refresh() into a blank page instead of
-    // telling the reader what happened.
+    var session = st.examSession || st.session || {};
+    var activeBlock = session.block || {};
+    var blockNumber = st.blockNumber || activeBlock.index || session.currentBlock || 1;
+    var totalBlocks = st.totalBlocks || activeBlock.total || session.totalBlocks || 1;
+    S1.header.setCounter(st.currentIndex, S1.state.count(), blockNumber, totalBlocks);
+    // A malformed or unexpectedly empty server payload must not turn into a
+    // blank page. S1.state.current() returns undefined in that case, so stop
+    // before q.id below and give the reader a useful recovery message.
     if (!q) {
-      els.item.innerHTML = '<p class="emptyState">No questions loaded. Add at least one item to <code>data/questions.js</code>.</p>';
+      els.item.innerHTML = '<p class="emptyState">No questions were returned for this block. Reload the exam or try again when the server is available.</p>';
     } else {
+      // item.render() replaces the complete item subtree. Pause/close a media
+      // viewer before that happens so a detached <audio>/<video> cannot keep
+      // playing with no remaining control capable of stopping it.
+      if (S1.media && S1.media.closeActive) S1.media.closeActive(false);
       S1.item.render(els.item, q, {
         answer: st.answers[q.id],
         marked: !!st.marked[q.id],
         struck: st.strikeouts[q.id] || [],
-        strikeoutVisible: st.strikeoutVisible
+        strikeoutVisible: st.strikeoutVisible,
+        highlights: st.annotations && st.annotations[q.id] || []
       });
     }
+    if (S1.footer.setComplete) {
+      S1.footer.setComplete(S1.state.count() > 0 && Object.keys(st.answers).length >= S1.state.count());
+    }
+    if (S1.overviews && S1.overviews.refresh) S1.overviews.refresh();
     S1.state.save();
   }
 
@@ -32,6 +46,7 @@
   function syncRail() {
     var st = S1.state.get();
     S1.rail.render(els.rail, S1.state.railItems(), st.currentIndex);
+    if (S1.overviews && S1.overviews.refresh) S1.overviews.refresh();
     S1.state.save();
   }
 
@@ -49,28 +64,349 @@
   // ---------------------------------------------------------------------
   // Screens
   //
-  // Two of them: the launcher (js/launcher.js) and the exam shell. Which one
-  // opens is decided once, in start(), from whether there is a block to
-  // resume. Everything else in this file is wired exactly once regardless of
-  // screen — the panels mount to document.body and the delegated listeners
-  // survive both — so entering a screen only shows/hides and starts/stops the
-  // clock. There is no teardown to get wrong.
+  // The launcher, timed exam shell, and tutorial/break/completion session
+  // screen are routed from the server's resumable state. Everything else in
+  // this file is wired exactly once — panels mount to document.body and the
+  // delegated listeners survive every screen transition — so entering a
+  // screen only shows/hides and starts/stops clocks.
   // ---------------------------------------------------------------------
 
   function bank() { return root.STEP1_QUESTIONS || []; }
   function spec() { return root.STEP1_SPEC; }
 
-  function enterLauncher() {
+  function stopSessionClock() {
+    if (sessionClock) { root.clearInterval(sessionClock); sessionClock = null; }
+  }
+
+  function clearServerError() {
+    var panel = document.getElementById("serverDown");
+    if (panel) panel.remove();
+  }
+
+  function visible(id) {
+    var node = document.getElementById(id);
+    return !!(node && !node.hidden);
+  }
+
+  function closeTransientTools() {
+    // Notes captures the item id at open time, and audio/video keep playing
+    // when an ancestor is merely hidden. Every phase change therefore closes
+    // tools explicitly before clearing the old block state.
+    if (visible("notes") && S1.notes && S1.notes.flush) S1.notes.flush();
+    if (visible("calculator") && S1.calculator && S1.calculator.close) S1.calculator.close();
+    if (visible("labsPane") && S1.labs && S1.labs.close) S1.labs.close();
+    if (S1.overviews && S1.overviews.isOpen && S1.overviews.isOpen()) S1.overviews.closeAll();
+    if (S1.media && S1.media.closeActive) S1.media.closeActive(false);
+    // Help is the one non-blocking surface in the shared modal host. It can be
+    // open while Settings or another screen transition is activated, so it
+    // belongs in the same teardown as the other floating tools.
+    if (S1.modals && S1.modals.isOpen && S1.modals.isOpen() &&
+        !(S1.modals.isSubmitting && S1.modals.isSubmitting())) S1.modals.hide();
+  }
+
+  function setShellBusy(busy) {
+    var main = document.getElementById("mainUI");
+    if (!main || !main.setAttribute) return;
+    if (busy) {
+      main.setAttribute("inert", "");
+      main.setAttribute("aria-busy", "true");
+    } else {
+      if (main.removeAttribute) {
+        main.removeAttribute("inert");
+        main.removeAttribute("aria-busy");
+      }
+    }
+  }
+
+  function setTerminalChrome(terminal) {
+    ["railNav", "InfoPanelFrameID", "ControlPanelFrameID"].forEach(function (id) {
+      var node = document.getElementById(id);
+      if (!node || !node.setAttribute) return;
+      if (terminal) {
+        node.setAttribute("inert", "");
+        node.setAttribute("aria-hidden", "true");
+      } else if (node.removeAttribute) {
+        node.removeAttribute("inert");
+        node.removeAttribute("aria-hidden");
+      }
+    });
+  }
+
+  function setLaunchBusy(busy) {
+    launchStarting = !!busy;
+    ["beginBlock", "beginExam"].forEach(function (id) {
+      var button = document.getElementById(id);
+      if (button) button.disabled = !!busy;
+    });
+  }
+
+  function ensureSessionScreen() {
+    var screen = document.getElementById("sessionScreen");
+    if (screen) return screen;
+    screen = document.createElement("main");
+    screen.id = "sessionScreen";
+    screen.hidden = true;
+    screen.addEventListener("click", function (event) {
+      var button = event.target.closest && event.target.closest("[data-session-action]");
+      if (!button) return;
+      var action = button.dataset.sessionAction;
+      if (action === "return") {
+        S1.state.abandonBlock();
+        enterLauncher();
+        return;
+      }
+      if (sessionTransitioning) return;
+      button.disabled = true;
+      if (action === "resume-block") {
+        var current = S1.state.get().examSession;
+        sessionTransitioning = true;
+        routeExamSession(current, Date.now()).then(function () {
+          sessionTransitioning = false;
+        }).catch(function () {
+          sessionTransitioning = false;
+          showSessionFailure(screen, button);
+        });
+        return;
+      }
+      transitionSession(action).catch(function () {
+        showSessionFailure(screen, button);
+      });
+    });
+    document.body.appendChild(screen);
+    return screen;
+  }
+
+  function showSessionFailure(screen, priorButton) {
+    var button = screen.querySelector("[data-session-action=\"resume-block\"]") || priorButton;
+    if (button) button.disabled = false;
+    var message = screen.querySelector(".sessionError");
+    if (!message) {
+      message = document.createElement("p");
+      message.className = "sessionError";
+      message.setAttribute("role", "alert");
+      if (button && button.parentNode) button.parentNode.insertBefore(message, button);
+    }
+    if (message) {
+      message.textContent = "The server could not advance the exam. Your session and timing have been preserved; try again.";
+    }
+  }
+
+  function sessionSeconds(snapshot, field, receivedAt) {
+    var timing = snapshot && snapshot.timing || {};
+    var initial = Math.max(0, Number(timing[field] || 0));
+    var elapsed = Math.max(0, Math.floor((Date.now() - receivedAt) / 1000));
+    return Math.max(0, initial - elapsed);
+  }
+
+  function sessionTime(seconds) {
+    return S1.footer && S1.footer.fmt ? S1.footer.fmt(seconds) : String(seconds);
+  }
+
+  function sessionMarkup(snapshot) {
+    var phase = snapshot.phase;
+    var block = snapshot.block || {};
+    var day = sessionTime(snapshot.__daySeconds || 0);
+    var phaseTime = sessionTime(snapshot.__phaseSeconds || 0);
+    if (phase === "tutorial") {
+      return '<div class="sessionSheet sessionTutorial"><p class="sessionEyebrow">Step 1 Exam Simulation</p>' +
+        '<h1>Tutorial</h1><p class="sessionLead">Review the controls before the timed examination begins. ' +
+        'You may end the tutorial at any time; unused tutorial time is added to your break bank.</p>' +
+        '<div class="sessionClockRow"><span>Tutorial Time Remaining <strong data-session-phase-time>' + phaseTime + '</strong></span>' +
+        '<span>Day Time Remaining <strong data-session-day-time>' + day + '</strong></span></div>' +
+        '<div class="tutorialGrid"><section><h2>Navigate</h2><p>Use Previous, Next, or the Question Status panel to move within a block.</p></section>' +
+        '<section><h2>Answer and Review</h2><p>Select one response, mark items for review, right-click to strike out choices, and highlight text.</p></section>' +
+        '<section><h2>Reference Tools</h2><p>Lab Values, Notes, Calculator, Exam Overview, and Timing Overview remain available while the clock runs.</p></section>' +
+        '<section><h2>Finish a Block</h2><p>End Block is final. When time reaches zero the current response is recorded and the block advances.</p></section></div>' +
+        '<button type="button" class="sessionPrimary" data-session-action="finish-tutorial">End Tutorial and Begin Block 1</button></div>';
+    }
+    if (phase === "break") {
+      return '<div class="sessionSheet sessionBreak"><p class="sessionEyebrow">Authorized Break</p>' +
+        '<h1>Block ' + Number(block.index || block.completed || 0) + ' of ' + Number(block.total || 14) + ' Complete</h1>' +
+        '<p class="sessionLead">The examination is paused between blocks. Starting the next block is final; ' +
+        'you cannot return to completed questions.</p>' +
+        '<div class="sessionClockRow"><span>Break Time Remaining <strong data-session-phase-time>' + phaseTime + '</strong></span>' +
+        '<span>Day Time Remaining <strong data-session-day-time>' + day + '</strong></span></div>' +
+        '<button type="button" class="sessionPrimary" data-session-action="end-break">Begin Block ' +
+          Number((block.index || block.completed || 0) + 1) + '</button></div>';
+    }
+    if (phase === "block") {
+      return '<div class="sessionSheet sessionBlockRecovery"><p class="sessionEyebrow">Exam Session</p>' +
+        '<h1>Block ' + Number(block.index || 1) + ' Is In Progress</h1>' +
+        '<p class="sessionLead">The authoritative block clock is running. Reconnect to load the questions.</p>' +
+        '<div class="sessionClockRow"><span>Block Time Remaining <strong data-session-phase-time>' + phaseTime + '</strong></span>' +
+        '<span>Day Time Remaining <strong data-session-day-time>' + day + '</strong></span></div>' +
+        '<button type="button" class="sessionPrimary" data-session-action="resume-block">Load Block ' +
+          Number(block.index || 1) + '</button></div>';
+    }
+    if (phase === "completed") {
+      return '<div class="sessionSheet sessionComplete"><p class="sessionEyebrow">Exam Session</p>' +
+        '<h1>Examination Complete</h1><p class="sessionLead">All examination blocks have ended. ' +
+        'Exam Mode does not show a score or item-level feedback.</p>' +
+        '<button type="button" class="sessionPrimary" data-session-action="return">Return to Start Screen</button></div>';
+    }
+    return '<div class="sessionSheet sessionComplete"><h1>Exam Session Ended</h1>' +
+      '<button type="button" class="sessionPrimary" data-session-action="return">Return to Start Screen</button></div>';
+  }
+
+  function renderSessionTimes(screen, snapshot, receivedAt) {
+    snapshot.__phaseSeconds = sessionSeconds(snapshot, "phaseSecondsRemaining", receivedAt);
+    snapshot.__daySeconds = sessionSeconds(snapshot, "daySecondsRemaining", receivedAt);
+    var phase = screen.querySelector("[data-session-phase-time]");
+    var day = screen.querySelector("[data-session-day-time]");
+    if (phase) phase.textContent = sessionTime(snapshot.__phaseSeconds);
+    if (day) day.textContent = sessionTime(snapshot.__daySeconds);
+    return snapshot.__phaseSeconds;
+  }
+
+  function rememberSession(snapshot, receivedAt) {
+    S1.state.abandonBlock();
+    S1.state.applyExamSnapshot(snapshot, receivedAt);
+    S1.state.save();
+  }
+
+  function showSession(snapshot, receivedAt) {
+    receivedAt = receivedAt || Date.now();
+    stopSessionClock();
+    clearServerError();
     S1.timer.stop();
+    closeTransientTools();
+    var launcher = document.getElementById("launcher");
+    var mainUI = document.getElementById("mainUI");
+    if (launcher) launcher.hidden = true;
+    if (mainUI) mainUI.hidden = true;
+    var screen = ensureSessionScreen();
+    rememberSession(snapshot, receivedAt);
+    renderSessionTimes(screen, snapshot, receivedAt);
+    screen.innerHTML = sessionMarkup(snapshot);
+    screen.hidden = false;
+    renderSessionTimes(screen, snapshot, receivedAt);
+    var first = screen.querySelector("button");
+    if (first) first.focus();
+    if (["tutorial", "break", "block"].indexOf(snapshot.phase) === -1) return;
+    sessionClock = root.setInterval(function () {
+      var left = renderSessionTimes(screen, snapshot, receivedAt);
+      if (left !== 0 || sessionTransitioning) return;
+      sessionTransitioning = true;
+      S1.api.activeExamSession().then(function (out) {
+        if (out && out.session) return routeExamSession(out.session, Date.now());
+        enterLauncher();
+        return false;
+      }).then(function () {
+        sessionTransitioning = false;
+      }, function () {
+        sessionTransitioning = false;
+        stopSessionClock();
+        showSessionFailure(screen, screen.querySelector("[data-session-action]"));
+      });
+    }, 1000);
+  }
+
+  function prepareExamBlock(block, receivedAt) {
+    if (!block || !block.blockId || !Array.isArray(block.items)) {
+      throw new Error("exam block payload is incomplete");
+    }
+    S1.state.create(block.items);
+    var restored = S1.state.load();
+    if (!restored || S1.state.get().blockId !== block.blockId || S1.state.get().mode !== "exam") {
+      S1.state.beginExamBlock(block.items, block, receivedAt);
+    } else {
+      S1.state.applyExamSnapshot(block.session, receivedAt);
+    }
+    S1.state.setBlockId(block.blockId);
+    return block;
+  }
+
+  function installExamBlock(block, receivedAt) {
+    if ((!block || !block.blockId) && block && block.session) {
+      return routeExamSession(block.session, receivedAt);
+    }
+    prepareExamBlock(block, receivedAt);
+    S1.tools.apply(S1.state.get());
+    S1.tools.render(document.getElementById("toolsAnchor"));
+    enterExam();
+  }
+
+  function loadExamBlock(snapshot, receivedAt) {
+    return S1.api.createExamBlock(snapshot.sessionId).then(function (block) {
+      installExamBlock(block, receivedAt || Date.now());
+      return block;
+    }).catch(function (error) {
+      // The transition may already have committed even if its follow-up block
+      // payload fails. Replace any stale tutorial/break controls with a
+      // truthful running-block recovery screen.
+      showSession(snapshot, receivedAt || Date.now());
+      throw error;
+    });
+  }
+
+  function routeExamSession(snapshot, receivedAt) {
+    if (!snapshot) { enterLauncher(); return Promise.resolve(false); }
+    if (snapshot.phase === "block") return loadExamBlock(snapshot, receivedAt);
+    showSession(snapshot, receivedAt || Date.now());
+    return Promise.resolve(true);
+  }
+
+  function beginExamSession() {
+    return S1.api.startExamSession().then(function (out) {
+      if (!out || !out.session) throw new Error("exam session was not returned");
+      return routeExamSession(out.session, Date.now());
+    });
+  }
+
+  function transitionSession(action) {
+    if (sessionTransitioning) return Promise.resolve(false);
+    var snapshot = S1.state.get().examSession;
+    if (!snapshot || !snapshot.sessionId) return Promise.reject(new Error("no active exam session"));
+    sessionTransitioning = true;
+    var attempted = S1.api.transitionExamSession(snapshot.sessionId, action, snapshot.version)
+      .then(function (out) {
+        if (!out || !out.session) throw new Error("session transition was not returned");
+        return routeExamSession(out.session, Date.now());
+      });
+    // A lost response is ambiguous: the transition may have committed. Read
+    // the current server phase and route it instead of retrying a stale action
+    // and version while a hidden block clock runs.
+    var recovered = attempted.then(null, function (originalError) {
+      return S1.api.activeExamSession().then(function (out) {
+        if (!out || !out.session) throw originalError;
+        return routeExamSession(out.session, Date.now());
+      });
+    });
+    return recovered.then(function (result) {
+      sessionTransitioning = false;
+      return result;
+    }, function (error) {
+        sessionTransitioning = false;
+        throw error;
+      });
+  }
+
+  function enterLauncher() {
+    stopSessionClock();
+    clearServerError();
+    S1.timer.stop();
+    closeTransientTools();
     document.getElementById("mainUI").hidden = true;
+    var sessionScreen = document.getElementById("sessionScreen");
+    if (sessionScreen) sessionScreen.hidden = true;
     var el = document.getElementById("launcher");
     el.hidden = false;
     var st = S1.state.get();
     S1.launcher.render(el, spec(), (st && st.blockSize) || S1.launcher.DEFAULT_SIZE);
+    setShellBusy(false);
+    var first = el.querySelector && (el.querySelector("#beginExam") || el.querySelector("#beginBlock"));
+    if (first && first.focus) first.focus();
   }
 
   function enterExam() {
+    stopSessionClock();
+    clearServerError();
+    closeTransientTools();
     document.getElementById("launcher").hidden = true;
+    var sessionScreen = document.getElementById("sessionScreen");
+    if (sessionScreen) sessionScreen.hidden = true;
+    setShellBusy(false);
+    setTerminalChrome(false);
     document.getElementById("mainUI").hidden = false;
     // A previous block may have left its "this block has ended" panel over the
     // item area (js/modals.js). Take it back off before rendering into the
@@ -82,7 +418,14 @@
     refresh();
     var st = S1.state.get();
     S1.footer.setTimes(st.blockSecondsRemaining, st.daySecondsRemaining);
-    S1.timer.start(function () { S1.modals.show("timeout"); });
+    S1.timer.start(function () {
+      if (S1.modals.isSubmitting && S1.modals.isSubmitting()) return;
+      S1.modals.show("timeout");
+      if (S1.modals.submitCurrentBlock) S1.modals.submitCurrentBlock(true);
+    });
+    var choice = els.item.querySelector &&
+      (els.item.querySelector(".ITSMCOptionMarker:checked") || els.item.querySelector(".ITSMCOptionMarker"));
+    if (choice && choice.focus) choice.focus();
   }
 
   // Build the block for `size` and start it. The subset is apportioned to the
@@ -116,13 +459,29 @@
   // collapse into false: silently showing the launcher when the network is
   // down reads as "your block was discarded".
   function resume() {
-    return S1.api.activeBlock().then(function (block) {
-      if (!block || !block.blockId) return false;
-      S1.state.create(block.items);
-      var restored = S1.state.load();
-      if (!restored) S1.state.beginBlock(block.items, block.seconds);
-      S1.state.setBlockId(block.blockId);
-      return true;
+    var sessionRequest = S1.api.activeExamSession ?
+      S1.api.activeExamSession() : Promise.resolve({ session: null });
+    return sessionRequest.then(function (sessionResult) {
+      var snapshot = sessionResult && sessionResult.session;
+      if (snapshot) {
+        if (snapshot.phase !== "block") return { kind: "session", session: snapshot };
+        return S1.api.createExamBlock(snapshot.sessionId).then(function (block) {
+          prepareExamBlock(block, Date.now());
+          return { kind: "exam" };
+        });
+      }
+      return S1.api.activeBlock().then(function (block) {
+        if (!block || !block.blockId) return false;
+        if (block.mode === "exam" && block.session) {
+          prepareExamBlock(block, Date.now());
+          return { kind: "exam" };
+        }
+        S1.state.create(block.items);
+        var restored = S1.state.load();
+        if (!restored) S1.state.beginBlock(block.items, block.seconds);
+        S1.state.setBlockId(block.blockId);
+        return { kind: "study" };
+      });
     }).catch(function () { return "unreachable"; });
   }
 
@@ -138,8 +497,8 @@
     var toolsAnchor = document.createElement("div");
     toolsAnchor.id = "toolsAnchor";
     toolsAnchor.style.position = "absolute";
-    toolsAnchor.style.right = "8px";
-    toolsAnchor.style.top = "59px";
+    toolsAnchor.style.right = "20px";
+    toolsAnchor.style.top = "47px";
     document.getElementById("InfoPanelFrameID").appendChild(toolsAnchor);
     S1.tools.render(toolsAnchor);
     S1.tools.apply(S1.state.get());
@@ -151,6 +510,9 @@
       if (menu) {
         menu.hidden = true;
         menu.querySelectorAll(".tools-menu__overlay").forEach(function (m) { m.hidden = true; });
+        menu.querySelectorAll('[aria-expanded="true"]').forEach(function (m) {
+          m.setAttribute("aria-expanded", "false");
+        });
       }
       toolsBtn.setAttribute("aria-expanded", "false");
       toolsBtn.classList.toggle("open", false);
@@ -165,6 +527,8 @@
         menu.hidden = false;
         toolsBtn.setAttribute("aria-expanded", "true");
         toolsBtn.classList.toggle("open", true);
+        var first = menu.querySelector(':scope > .tools-menu__item');
+        if (first) first.focus();
       }
     });
     document.addEventListener("click", closeToolsMenu);
@@ -179,15 +543,30 @@
       if (!li) return;
       if (li.dataset.submenu) {
         var s = li.querySelector(".tools-menu__overlay");
-        if (s) s.hidden = !s.hidden;
+        var opening = s && s.hidden;
+        var top = li.parentElement;
+        if (top) top.querySelectorAll(':scope > .tools-menu__item > .tools-menu__overlay').forEach(function (m) {
+          m.hidden = true;
+          if (m.parentElement) m.parentElement.setAttribute("aria-expanded", "false");
+        });
+        if (s && opening) {
+          s.hidden = false;
+          li.setAttribute("aria-expanded", "true");
+          var child = s.querySelector('.tools-menu__item');
+          if (child) child.focus();
+        }
         return;
       }
       if (li.dataset.action === "help") {
         closeToolsMenu();
+        // show() records the currently focused node for restoration. Point it
+        // at the durable Settings trigger, not the menu item we just hid.
+        if (toolsBtn.focus) toolsBtn.focus();
         S1.modals.show("help");
         return;
       }
       if (li.dataset.action === "restart") {
+        if (launchStarting) return;
         closeToolsMenu();
         // Abandoning a block discards it, exactly as ending one does: leaving
         // the saved session behind would make the launcher's next Begin race
@@ -195,9 +574,24 @@
         // rather than reset() so the reader's theme/zoom survive — changing
         // your mind about block length is not a request to undo Settings.
         var stAb = S1.state.get();
-        if (stAb.blockId) S1.api.abandonBlock(stAb.blockId).catch(function () {});
-        S1.state.abandonBlock();
-        enterLauncher();
+        // Close item-bound state before the server request, but do not discard
+        // the block locally until the server has confirmed the abandonment.
+        closeTransientTools();
+        setLaunchBusy(true);
+        setShellBusy(true);
+        var abandon = stAb.blockId
+          ? Promise.resolve().then(function () { return S1.api.abandonBlock(stAb.blockId); })
+          : Promise.resolve();
+        abandon.then(function () {
+          S1.state.abandonBlock();
+          enterLauncher();
+          setLaunchBusy(false);
+        }).catch(function () {
+          setShellBusy(false);
+          setLaunchBusy(false);
+          if (toolsBtn.focus) toolsBtn.focus();
+          S1.modals.serverUnreachable();
+        });
         return;
       }
       if (li.dataset.action === "zoom") S1.tools.setZoom(li.dataset.value);
@@ -205,7 +599,39 @@
       if (li.dataset.action === "strikeout") S1.tools.toggleStrikeout();
       S1.tools.render(toolsAnchor);
       closeToolsMenu();
+      if (toolsBtn.focus) toolsBtn.focus();
       refresh();
+    });
+
+    toolsAnchor.addEventListener("keydown", function (e) {
+      var current = e.target.closest && e.target.closest('.tools-menu__item');
+      if (!current) return;
+      var menu = current.parentElement;
+      var siblings = menu ? Array.prototype.filter.call(menu.children, function (n) {
+        return n.classList && n.classList.contains('tools-menu__item');
+      }) : [];
+      var index = siblings.indexOf(current), next;
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        next = e.key === "ArrowDown" ? index + 1 : index - 1;
+        siblings[(next + siblings.length) % siblings.length].focus();
+      } else if (e.key === "Home" || e.key === "End") {
+        e.preventDefault();
+        siblings[e.key === "Home" ? 0 : siblings.length - 1].focus();
+      } else if (e.key === "ArrowRight" && current.dataset.submenu) {
+        e.preventDefault(); current.click();
+      } else if (e.key === "ArrowLeft" && menu && menu !== document.getElementById("tools-menu1")) {
+        e.preventDefault();
+        menu.hidden = true;
+        if (menu.parentElement) {
+          menu.parentElement.setAttribute("aria-expanded", "false");
+          menu.parentElement.focus();
+        }
+      } else if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault(); current.click();
+      } else if (e.key === "Escape") {
+        e.preventDefault(); closeToolsMenu(); toolsBtn.focus();
+      }
     });
 
     document.getElementById("Previous").addEventListener("click", function () {
@@ -230,6 +656,11 @@
       var st = S1.state.get();
       if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { marked: !!st.marked[e.detail.id] });
     });
+    document.addEventListener("s1:annotations", function (e) {
+      if (!e.detail) return;
+      S1.state.setAnnotations(e.detail.id, e.detail.highlights);
+      S1.state.save();
+    });
     document.addEventListener("s1:strike", function (e) {
       S1.state.toggleStrikeout(e.detail.id, e.detail.letter);
       var row = Array.prototype.find.call(
@@ -247,6 +678,35 @@
       go(S1.state.get().currentIndex + 1);
     });
 
+    // Individual letter keys are exam-level shortcuts. The item module also
+    // handles events that originate inside its own DOM; this fallback covers
+    // body/stem focus without firing twice after the item handler prevents the
+    // bubbling event.
+    document.addEventListener("keydown", function (event) {
+      if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+      var main = document.getElementById("mainUI");
+      if (!main || main.hidden || (S1.modals.isOpen && S1.modals.isOpen())) return;
+      var frame = document.getElementById("ElementDisplayFrameID");
+      var currentQuestion = S1.state.current();
+      if (!frame || frame.hidden || !currentQuestion) return;
+      var target = event.target;
+      if (target && target.closest && target.closest(
+        "input, textarea, select, button, [contenteditable=true], [role=menu], .dialog, #labsPane, .overviewContainer")) return;
+      var key = String(event.key || "").toUpperCase();
+      if (!/^[A-Z]$/.test(key)) return;
+      var radio = Array.prototype.find.call(els.item.querySelectorAll(".ITSMCOptionMarker"),
+        function (candidate) { return String(candidate.value).toUpperCase() === key; });
+      if (!radio) return;
+      if (!radio.checked) {
+        radio.checked = true;
+        els.item.dispatchEvent(new CustomEvent("s1:answer", {
+          detail: { id: currentQuestion.id, letter: radio.value }, bubbles: true
+        }));
+      }
+      radio.focus();
+      event.preventDefault();
+    });
+
     S1.annotate.enable(els.item);
 
     S1.notes.mount();
@@ -254,6 +714,23 @@
 
     S1.calculator.mount();
     document.getElementById("Calculator").addEventListener("click", S1.calculator.toggle);
+
+    if (S1.overviews) {
+      S1.overviews.mount();
+      var infoButton = document.getElementById("TestInfoDiv");
+      var clockButton = document.getElementById("Clock");
+      if (infoButton) infoButton.addEventListener("click", function () {
+        S1.overviews.toggleExam(infoButton);
+        infoButton.setAttribute("aria-expanded", S1.overviews.isOpen() ? "true" : "false");
+      });
+      if (clockButton) clockButton.addEventListener("click", function () {
+        S1.overviews.toggleTime(clockButton);
+        clockButton.setAttribute("aria-expanded", S1.overviews.isOpen() ? "true" : "false");
+      });
+      if (infoButton) infoButton.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); infoButton.click(); }
+      });
+    }
 
     S1.labs.mount();
     document.getElementById("LabValues").addEventListener("click", S1.labs.toggle);
@@ -265,11 +742,10 @@
     document.getElementById("Lock").addEventListener("click", function () {
       S1.modals.show("lock");
     });
-    // Off by default (S1.state.blank()'s strictProctoring: false — js/
-    // state.js): an always-on blur trap would make the app hostile to
-    // develop against and to study with on a second monitor. There is no
-    // UI in this replica to turn it on; it exists so the behaviour itself
-    // (and its gating) is real and testable, matching the driver's own
+    // Off in Study Mode and on in Exam Mode (js/state.js): an always-on blur
+    // trap would make ordinary study hostile on a second monitor, while a
+    // full exam simulation should reproduce the driver's unauthorized-break
+    // guard. This matches the driver's own
     // documented Lock/unauthorized-break semantics (reference/itd-dom.
     // html:245 — leaving the exam without using Lock is what this guards
     // against). `root`, not the bare `window` global, both because that is
@@ -277,18 +753,46 @@
     // this IIFE goes through the closure parameter) and because it is what
     // test/unit/app.test.mjs can stub without a real browser `window`.
     root.addEventListener("blur", function () {
-      if (S1.state.get().strictProctoring) S1.modals.show("unauthorizedbreak");
+      if (S1.state.get().strictProctoring && !(S1.modals.isOpen && S1.modals.isOpen())) {
+        S1.modals.show("unauthorizedbreak");
+      }
     });
 
     document.addEventListener("s1:begin", function (e) {
-      // Disabled while the request is in flight: a double-click would
-      // otherwise fire two createBlock calls.
-      var btn = document.getElementById("beginBlock");
-      if (btn) btn.disabled = true;
+      // One shared lock covers both launcher modes. Without it a rapid Exam +
+      // Study cross-click could start one row in each server table.
+      if (launchStarting) return Promise.resolve(false);
+      setLaunchBusy(true);
       // Returned so tests can await it. addEventListener ignores the value.
-      return begin(e.detail.size).catch(function () {
-        if (btn) btn.disabled = false;
+      return begin(e.detail.size).then(function (out) {
+        setLaunchBusy(false);
+        return out;
+      }).catch(function () {
+        setLaunchBusy(false);
         S1.modals.serverUnreachable();
+      });
+    });
+
+    document.addEventListener("s1:beginexam", function () {
+      if (launchStarting) return Promise.resolve(false);
+      setLaunchBusy(true);
+      return beginExamSession().then(function (out) {
+        setLaunchBusy(false);
+        return out;
+      }).catch(function () {
+        setLaunchBusy(false);
+        var launcher = document.getElementById("launcher");
+        if (launcher && launcher.querySelector) {
+          var message = launcher.querySelector(".launchError");
+          if (!message) {
+            message = document.createElement("p");
+            message.className = "launchError";
+            message.setAttribute("role", "alert");
+            var sheet = launcher.querySelector(".launchSheet");
+            if (sheet) sheet.insertBefore(message, sheet.firstChild);
+          }
+          if (message) message.textContent = "The exam session could not start. Check the connection and try again.";
+        }
       });
     });
 
@@ -301,15 +805,38 @@
     // this is the only place that decides a screen. The finished-block panel
     // it leaves behind stays up until the reader dismisses it.
     document.addEventListener("s1:blockended", function () {
+      closeTransientTools();
       var back = document.getElementById("backToStart");
       if (back) back.addEventListener("click", enterLauncher);
       // "You will not be able to revisit the questions" — so the rail must
       // stop offering them. Without this its rows stay live over a block that
       // no longer exists in state.
       S1.rail.render(els.rail, [], -1);
+      setTerminalChrome(true);
+      if (back && back.focus) back.focus();
     });
 
-    if (resumable) enterExam(); else enterLauncher();
+    document.addEventListener("s1:examblockended", function (event) {
+      S1.rail.render(els.rail, [], -1);
+      closeTransientTools();
+      S1.state.abandonBlock();
+      var snapshot = event.detail && event.detail.session;
+      var next = snapshot ? Promise.resolve({ session: snapshot }) : S1.api.activeExamSession();
+      next.then(function (out) {
+        if (out && out.session) return routeExamSession(out.session, Date.now());
+        enterLauncher();
+      }).catch(function () {
+        S1.modals.serverUnreachable();
+      });
+    });
+
+    if (resumable && resumable.kind === "session") {
+      routeExamSession(resumable.session, Date.now());
+    } else if (resumable && (resumable.kind === "study" || resumable.kind === "exam")) {
+      enterExam();
+    } else {
+      enterLauncher();
+    }
   }
 
   function start() {
@@ -320,15 +847,21 @@
       // Nothing to resume: install a blank state over an empty block so every
       // module below (tools.apply, footer, modals) has a state to read while
       // the launcher is up.
-      if (resumable !== true) S1.state.create([]);
-      boot(resumable === true);
+      // A tutorial/break resume has no item block to call create() through,
+      // but header/tools still need a state object before boot routes to that
+      // phase screen.
+      if (!S1.state.get()) S1.state.create([]);
+      boot(resumable === "unreachable" ? false : resumable);
       if (resumable === "unreachable") S1.modals.serverUnreachable();
     });
   }
 
   var api = {
     start: start, refresh: refresh, syncRail: syncRail, go: go,
-    begin: begin, enterLauncher: enterLauncher, enterExam: enterExam, resume: resume
+    begin: begin, beginExamSession: beginExamSession,
+    enterLauncher: enterLauncher, enterExam: enterExam,
+    routeExamSession: routeExamSession, transitionSession: transitionSession,
+    resume: resume, closeTransientTools: closeTransientTools
   };
   root.S1 = root.S1 || {};
   root.S1.app = api;

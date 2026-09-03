@@ -40,6 +40,28 @@
 }
 html.white-on-black .launchHeading { color: var(--dark-accent); }
 
+.launchExam {
+  max-width: 740px;
+  margin: 22px auto 0;
+  padding: 18px 24px 20px;
+  border: 1px solid #3852a4;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, .12);
+  text-align: center;
+}
+.launchExam p { max-width: 64ch; margin: 8px auto 12px; }
+.launchFacts {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px 0;
+  margin: 10px 0 0;
+  font-size: .82em;
+}
+.launchFacts span { padding: 0 13px; border-right: 1px solid #9aa5c9; }
+.launchFacts span:last-child { border-right: 0; }
+.launchStudyLead { max-width: 65ch; margin: 0 auto 12px; text-align: center; }
+
 /* The radio list is a centred block with left-aligned rows, matching the
    capture: the labels line up with each other, not with the page. */
 .launchSizes {
@@ -62,19 +84,25 @@ html.white-on-black .launchHeading { color: var(--dark-accent); }
 /* Same chrome as #ProceedBtn (css/item.css) — the driver's own button
    treatment — so the launcher's one control does not introduce a second
    button style into a replica that has exactly one. */
-#beginBlock {
+#beginBlock, #beginExam {
   font: bold 10pt var(--font-button); color: #fff; cursor: pointer;
   padding: 6px 18px; border: 1px solid var(--chrome); border-radius: 3px;
   background: linear-gradient(var(--chrome-accent), var(--chrome));
 }
-#beginBlock:hover { background: linear-gradient(var(--chrome), var(--chrome-accent)); }
-#beginBlock:focus-visible { outline: 2px solid var(--chrome); outline-offset: 2px; }
-html.white-on-black #beginBlock {
+#beginBlock:hover, #beginExam:hover { background: linear-gradient(var(--chrome), var(--chrome-accent)); }
+#beginBlock:disabled, #beginExam:disabled { cursor: wait; opacity: .62; }
+#beginBlock:focus-visible, #beginExam:focus-visible { outline: 2px solid var(--chrome); outline-offset: 2px; }
+html.white-on-black #beginBlock, html.white-on-black #beginExam {
   background: #000; color: #fff; border-color: #fff;
 }
-html.white-on-black #beginBlock:hover { background: #fff; color: #000; }
+html.white-on-black #beginBlock:hover, html.white-on-black #beginExam:hover { background: #fff; color: #000; }
 
 .launchFoot { font-size: .72em; opacity: .7; margin: 0; }
 
 html.white-on-black #launcher { background: #000; color: #fff; }
 html.white-on-black .launchSheet hr { border-top-color: #fff; }
+html.white-on-black .launchExam { background: #000; border-color: #fff; }
+
+@media (max-width: 1080px) {
+  .launchSheet { width: auto; margin: 0 34px; }
+}

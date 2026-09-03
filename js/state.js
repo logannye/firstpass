@@ -1,13 +1,91 @@
 (function (root) {
   "use strict";
   var KEY = "step1:session";
+  var REQUEST_TIMING_KEY = "__s1RequestTiming";
   var questions = [];
   var s = null;
+
+  function finiteNumber(value) {
+    if (value == null || value === "") return null;
+    value = Number(value);
+    return isFinite(value) ? value : null;
+  }
+
+  function instant(value) {
+    if (typeof value !== "string" && typeof value !== "number") return null;
+    var parsed = typeof value === "number" ? value : Date.parse(value);
+    return isFinite(parsed) ? parsed : null;
+  }
+
+  function remainingSeconds(deadline, now) {
+    return Math.max(0, Math.ceil((deadline - now) / 1000));
+  }
+
+  // Convert server deadlines to this browser's wall-clock domain. The local
+  // midpoint between request start and response receipt is the least-biased
+  // offset estimate available from one request: unlike treating receipt as
+  // serverNow, it does not award the whole network trip as extra exam time.
+  // Tests and static stubs do not necessarily carry request metadata, so their
+  // returned second counts remain a safe relative-deadline fallback.
+  function examClockAnchor(snapshot, receivedAt) {
+    var timing = snapshot && snapshot.timing || {};
+    var transport = snapshot && snapshot[REQUEST_TIMING_KEY];
+    var suppliedAt = finiteNumber(receivedAt);
+    var startedAt = finiteNumber(transport && transport.requestStartedAt);
+    var responseAt = finiteNumber(transport && transport.responseReceivedAt);
+    if (responseAt == null) responseAt = suppliedAt == null ? Date.now() : suppliedAt;
+
+    var serverAt = instant(timing.serverNow);
+    var validTrip = startedAt != null && startedAt <= responseAt;
+    var midpoint = validTrip ? startedAt + (responseAt - startedAt) / 2 : responseAt;
+    var offset = serverAt == null ? null : midpoint - serverAt;
+    var serverPhaseDeadline = instant(timing.phaseDeadlineAt);
+    var serverDayDeadline = instant(timing.dayDeadlineAt);
+    var phaseSeconds = finiteNumber(timing.phaseSecondsRemaining);
+    if (phaseSeconds == null) phaseSeconds = finiteNumber(snapshot && snapshot.block && snapshot.block.secondsRemaining);
+    var daySeconds = finiteNumber(timing.daySecondsRemaining);
+
+    return {
+      source: offset != null && serverPhaseDeadline != null && serverDayDeadline != null
+        ? (validTrip ? "midpoint" : "server-receipt") : "relative-seconds",
+      responseReceivedAt: responseAt,
+      serverOffsetMs: offset,
+      phaseDeadlineClientMs: offset != null && serverPhaseDeadline != null
+        ? serverPhaseDeadline + offset : responseAt + Math.max(0, phaseSeconds || 0) * 1000,
+      dayDeadlineClientMs: offset != null && serverDayDeadline != null
+        ? serverDayDeadline + offset : responseAt + Math.max(0, daySeconds || 0) * 1000
+    };
+  }
+
+  function projectedExamClock(snapshot, anchor, now) {
+    now = finiteNumber(now);
+    if (now == null) now = Date.now();
+    var phase = snapshot && snapshot.phase;
+    var active = phase === "tutorial" || phase === "block" || phase === "break";
+    var phaseSeconds = active ? remainingSeconds(anchor.phaseDeadlineClientMs, now) : 0;
+    return {
+      phaseSeconds: phaseSeconds,
+      blockSeconds: phase === "block" ? phaseSeconds : 0,
+      daySeconds: remainingSeconds(anchor.dayDeadlineClientMs, now)
+    };
+  }
+
+  function updateSnapshotClocks(snapshot, clock) {
+    if (!snapshot || !snapshot.timing || !snapshot.block) return;
+    try {
+      snapshot.timing.phaseSecondsRemaining = clock.phaseSeconds;
+      snapshot.timing.daySecondsRemaining = clock.daySeconds;
+      snapshot.timing.tutorialSecondsRemaining = snapshot.phase === "tutorial" ? clock.phaseSeconds : 0;
+      if (snapshot.phase === "break") snapshot.timing.breakSecondsRemaining = clock.phaseSeconds;
+      snapshot.block.secondsRemaining = clock.blockSeconds;
+    } catch (e) { /* a frozen fixture still gets exact state-level clocks */ }
+  }
 
   function blank() {
     return {
       blockId: null,
-      currentIndex: 0, answers: {}, marked: {}, notes: {},
+      mode: "study", examSession: null, examSnapshotReceivedAt: null, examClockAnchor: null,
+      currentIndex: 0, answers: {}, marked: {}, notes: {}, annotations: {},
       strikeouts: {},
       blockSecondsRemaining: 60 * 60, daySecondsRemaining: 60 * 60,
       theme: "default", zoom: "zoom100", strikeoutVisible: true,
@@ -28,6 +106,19 @@
   function toggleMark(id) { s.marked[id] = !s.marked[id]; }
   function setNote(id, text) {
     if (text && text.length) s.notes[id] = text; else delete s.notes[id];
+  }
+  function setAnnotations(id, records) {
+    id = String(id == null ? "" : id);
+    if (!questions.some(function (q) { return String(q.id) === id; })) return [];
+    var clean = (Array.isArray(records) ? records : []).slice(0, 1000).map(function (record) {
+      var rootKey = String(record && record.root || "scope").slice(0, 100);
+      var start = Number(record && record.start), end = Number(record && record.end);
+      if (!Number.isSafeInteger(start) || !Number.isSafeInteger(end) ||
+          start < 0 || end <= start || end > 1000000) return null;
+      return { root: rootKey, start: start, end: end };
+    }).filter(Boolean).slice(0, 200);
+    if (clean.length) s.annotations[id] = clean; else delete s.annotations[id];
+    return clean;
   }
   function toggleStrikeout(id, letter) {
     var list = s.strikeouts[id] || (s.strikeouts[id] = []);
@@ -73,6 +164,11 @@
     if (parsed.ids.length !== mine.length) return false;
     for (var i = 0; i < mine.length; i++) if (parsed.ids[i] !== mine[i]) return false;
     s = Object.assign(blank(), parsed.state);
+    var loadedAnnotations = s.annotations;
+    s.annotations = {};
+    if (loadedAnnotations && typeof loadedAnnotations === "object") {
+      mine.forEach(function (id) { setAnnotations(id, loadedAnnotations[id]); });
+    }
     return true;
   }
 
@@ -101,7 +197,7 @@
   // display setting, it is the launcher's memory of the length the reader last
   // chose, so that returning to the launcher preselects it (js/launcher.js).
   // Without it, abandoning a 20-item block offered 40 on the way back.
-  var PREFS = ["theme", "zoom", "strikeoutVisible", "strictProctoring", "blockSize"];
+  var PREFS = ["theme", "zoom", "strikeoutVisible", "blockSize"];
 
   function capturePrefs() {
     if (!s) return null;
@@ -120,11 +216,88 @@
     var prefs = capturePrefs();
     create(qs);
     restorePrefs(prefs);
+    s.mode = "study";
+    s.strictProctoring = false;
+    s.examSession = null;
+    s.examSnapshotReceivedAt = null;
+    s.examClockAnchor = null;
     s.blockStarted = true;
     s.blockSize = qs.length;
     s.blockSecondsRemaining = seconds;
     s.daySecondsRemaining = seconds;
     save();
+    return s;
+  }
+
+  // Install a server-issued Exam Mode block. Unlike Study Mode, neither clock
+  // is invented from item count: both are projected from authoritative server
+  // deadlines anchored by the request midpoint.
+  function beginExamBlock(qs, block, receivedAt) {
+    if (!block || block.mode !== "exam" || !block.session) {
+      throw new Error("beginExamBlock requires an Exam Mode block payload");
+    }
+    var prefs = capturePrefs();
+    create(qs);
+    restorePrefs(prefs);
+    s.mode = "exam";
+    s.strictProctoring = true;
+    s.blockStarted = true;
+    s.blockSize = qs.length;
+    s.blockId = block.blockId || null;
+    applyExamSnapshot(block.session, receivedAt);
+    save();
+    return s;
+  }
+
+  function applyExamSnapshot(snapshot, receivedAt) {
+    if (!snapshot || snapshot.mode !== "exam" || !snapshot.timing || !snapshot.block) {
+      throw new Error("invalid Exam Mode session snapshot");
+    }
+    s.mode = "exam";
+    s.examSession = snapshot;
+    s.examClockAnchor = examClockAnchor(snapshot, receivedAt);
+    s.examSnapshotReceivedAt = s.examClockAnchor.responseReceivedAt;
+
+    // js/app.js's tutorial/break display starts with the snapshot's numeric
+    // fields and subtracts from its own supplied receipt baseline. Rebase those
+    // fields there, while state itself starts at the actual measured response
+    // time carried non-enumerably by js/api.js.
+    var appBaseline = finiteNumber(receivedAt);
+    if (appBaseline == null) appBaseline = s.examClockAnchor.responseReceivedAt;
+    updateSnapshotClocks(snapshot, projectedExamClock(snapshot, s.examClockAnchor, appBaseline));
+    var current = projectedExamClock(snapshot, s.examClockAnchor, s.examClockAnchor.responseReceivedAt);
+    s.blockSecondsRemaining = current.blockSeconds;
+    s.daySecondsRemaining = current.daySeconds;
+    return s;
+  }
+
+  // Keep rendering between server reads without trusting interval cadence. The
+  // absolute derived deadlines survive throttled tabs and serialization; a
+  // reload still fetches a fresh snapshot before the exam shell is shown.
+  function refreshExamClock(now) {
+    if (!s || s.mode !== "exam" || !s.examSession) return s;
+    now = finiteNumber(now);
+    if (now == null) now = Date.now();
+    if (!s.examClockAnchor) {
+      // Backward-compatible fallback for a pre-anchor localStorage payload.
+      var elapsed = Math.max(0, Math.floor((now - Number(s.examSnapshotReceivedAt || 0)) / 1000));
+      s.blockSecondsRemaining = Math.max(0,
+        Number(s.examSession.block.secondsRemaining || 0) - elapsed);
+      s.daySecondsRemaining = Math.max(0,
+        Number(s.examSession.timing.daySecondsRemaining || 0) - elapsed);
+      return s;
+    }
+    var clock = projectedExamClock(s.examSession, s.examClockAnchor, now);
+    // Moving the local wall clock backward must never mint exam time. A fresh
+    // server snapshot may increase a value legitimately; applyExamSnapshot()
+    // installs that value directly before this monotonic clamp takes over.
+    s.blockSecondsRemaining = Math.min(s.blockSecondsRemaining, clock.blockSeconds);
+    s.daySecondsRemaining = Math.min(s.daySecondsRemaining, clock.daySeconds);
+    updateSnapshotClocks(s.examSession, {
+      phaseSeconds: s.examSession.phase === "block" ? s.blockSecondsRemaining : clock.phaseSeconds,
+      blockSeconds: s.blockSecondsRemaining,
+      daySeconds: s.daySecondsRemaining
+    });
     return s;
   }
 
@@ -153,10 +326,13 @@
   var api = {
     create: create, get: get, setAnswer: setAnswer, toggleMark: toggleMark,
     setBlockId: setBlockId,
-    setNote: setNote, toggleStrikeout: toggleStrikeout, isStruck: isStruck,
+    setNote: setNote, setAnnotations: setAnnotations,
+    toggleStrikeout: toggleStrikeout, isStruck: isStruck,
     goto: goto_, current: current, count: count, railItems: railItems,
     save: save, load: load, reset: reset,
-    savedIds: savedIds, beginBlock: beginBlock, abandonBlock: abandonBlock
+    savedIds: savedIds, beginBlock: beginBlock, beginExamBlock: beginExamBlock,
+    applyExamSnapshot: applyExamSnapshot, refreshExamClock: refreshExamClock,
+    abandonBlock: abandonBlock
   };
   root.S1 = root.S1 || {};
   root.S1.state = api;

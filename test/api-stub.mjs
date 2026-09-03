@@ -34,8 +34,28 @@ export function installApiStub(page) {
     // the launcher reappears — the resume test would fail against a stub bug
     // rather than a real one.
     const KEY = '__s1_stub_active';
+    const EXAM_KEY = '__s1_stub_exam';
     const load = () => { try { return JSON.parse(sessionStorage.getItem(KEY)); } catch { return null; } };
     const store = (v) => { try { v ? sessionStorage.setItem(KEY, JSON.stringify(v)) : sessionStorage.removeItem(KEY); } catch { /* ignore */ } };
+    const loadExam = () => { try { return JSON.parse(sessionStorage.getItem(EXAM_KEY)); } catch { return null; } };
+    const storeExam = (v) => { try { v ? sessionStorage.setItem(EXAM_KEY, JSON.stringify(v)) : sessionStorage.removeItem(EXAM_KEY); } catch { /* ignore */ } };
+    const freshSession = () => ({
+      sessionId: '00000000-0000-4000-8000-000000000001', mode: 'exam', phase: 'tutorial', version: 0,
+      block: { index: 0, total: 14, size: 20, durationSeconds: 1800, secondsRemaining: 0, completed: 0 },
+      timing: {
+        serverNow: new Date().toISOString(), daySecondsRemaining: 28800,
+        phaseSecondsRemaining: 300, tutorialSecondsRemaining: 300,
+        breakSecondsRemaining: 3300,
+      },
+    });
+    const restamp = (session, phaseSeconds) => {
+      session.timing.serverNow = new Date().toISOString();
+      session.timing.phaseSecondsRemaining = phaseSeconds;
+      session.timing.tutorialSecondsRemaining = session.phase === 'tutorial' ? phaseSeconds : 0;
+      session.timing.breakSecondsRemaining = session.phase === 'break' ? phaseSeconds : session.timing.breakSecondsRemaining;
+      session.block.secondsRemaining = session.phase === 'block' ? phaseSeconds : 0;
+      return session;
+    };
     let active = load();
     window.S1 = window.S1 || {};
     window.__stubCalls = [];
@@ -46,11 +66,50 @@ export function installApiStub(page) {
     // a plain read-only property would THROW instead, because js/api.js is in
     // strict mode.
     const stub = {
+      activeExamSession: async () => ({ session: loadExam() }),
+      startExamSession: async () => {
+        let session = loadExam();
+        const resumed = !!session;
+        if (!session) { session = freshSession(); storeExam(session); }
+        window.__stubCalls.push({ call: 'startExamSession' });
+        return { session, resumed };
+      },
+      transitionExamSession: async (_id, action) => {
+        const session = loadExam();
+        if (!session) throw new Error('no session');
+        session.version++;
+        if (action === 'finish-tutorial') {
+          session.phase = 'block'; session.block.index = 1;
+          restamp(session, 1800);
+        } else if (action === 'end-break') {
+          session.phase = 'block'; session.block.index++;
+          restamp(session, 1800);
+        } else if (action === 'abandon') {
+          session.phase = 'abandoned'; restamp(session, 0);
+        }
+        storeExam(session);
+        window.__stubCalls.push({ call: 'transitionExamSession', action });
+        return { session };
+      },
       activeBlock: async () => { active = load(); return active ?? { blockId: null }; },
       createBlock: async (size) => {
         window.__stubCalls.push({ call: 'createBlock', size });
         active = { blockId: 'stub-block-' + window.__stubCalls.length, seconds: size * 90, items: mkItems(size) };
         store(active);
+        return active;
+      },
+      createExamBlock: async () => {
+        const session = loadExam();
+        if (!session || session.phase !== 'block') throw new Error('not in block');
+        active = load();
+        if (!active || active.mode !== 'exam' || active.session.block.index !== session.block.index) {
+          active = {
+            blockId: 'stub-exam-block-' + session.block.index,
+            mode: 'exam', seconds: 1800, items: mkItems(20), session,
+          };
+          store(active);
+        }
+        window.__stubCalls.push({ call: 'createExamBlock', index: session.block.index });
         return active;
       },
       syncResponse: () => {},
@@ -59,10 +118,26 @@ export function installApiStub(page) {
       // longer the ACTIVE one. Leaving it active here made a reload after End
       // Block resume a finished block — a stub bug that presented as an app bug.
       endBlock: async () => {
+        const ending = load();
         active = null; store(null);
+        if (ending && ending.mode === 'exam') {
+          const session = loadExam();
+          session.version++;
+          session.block.completed = session.block.index;
+          if (session.block.index >= session.block.total) {
+            session.phase = 'completed'; restamp(session, 0);
+          } else {
+            session.phase = 'break'; restamp(session, session.timing.breakSecondsRemaining);
+          }
+          storeExam(session);
+          return { mode: 'exam', ended: true, blockId: ending.blockId, session };
+        }
         return { results: [], score: { right: 0, total: 0 } };
       },
-      abandonBlock: async () => { active = null; store(null); return { ok: true }; },
+      abandonBlock: async () => {
+        if (active && active.mode === 'exam') storeExam(null);
+        active = null; store(null); return { ok: true };
+      },
     };
     Object.defineProperty(window.S1, 'api', {
       get: () => stub,

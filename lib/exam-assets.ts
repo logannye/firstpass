@@ -1,7 +1,22 @@
 import { join, normalize, extname } from 'node:path';
 
 const ROOT = process.cwd();
-const ALLOWED_DIRS = ['css', 'js', 'data'];
+
+// Data files are deliberately an allowlist, not a directory-wide permission.
+// `data/questions.js` is a source/seed fixture containing answer keys; the
+// browser receives answer-free items from /api/block and must never be able to
+// fetch that fixture (or a renamed copy of it) as an exam asset.
+const PUBLIC_DATA_ASSETS = new Set([
+  'data/labvalues.js',
+  'data/step1-spec.js',
+]);
+
+const MEDIA_DIRS = new Set(['img', 'media']);
+const MEDIA_EXTENSIONS = new Set([
+  '.svg', '.png', '.jpg', '.jpeg', '.gif', '.webp', '.avif',
+  '.mp3', '.m4a', '.aac', '.wav', '.ogg', '.oga',
+  '.mp4', '.m4v', '.webm', '.ogv', '.mov',
+]);
 
 const MIME: Record<string, string> = {
   '.html': 'text/html; charset=utf-8',
@@ -11,6 +26,21 @@ const MIME: Record<string, string> = {
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.gif': 'image/gif',
+  '.webp': 'image/webp',
+  '.avif': 'image/avif',
+  '.mp3': 'audio/mpeg',
+  '.m4a': 'audio/mp4',
+  '.aac': 'audio/aac',
+  '.wav': 'audio/wav',
+  '.ogg': 'audio/ogg',
+  '.oga': 'audio/ogg',
+  '.mp4': 'video/mp4',
+  '.m4v': 'video/mp4',
+  '.webm': 'video/webm',
+  '.ogv': 'video/ogg',
+  '.mov': 'video/quicktime',
 };
 
 export function resolveAsset(
@@ -26,12 +56,26 @@ export function resolveAsset(
   const normalized = normalize(rel);
   if (normalized.startsWith('..') || normalized.includes('../')) return null;
 
+  const extension = extname(normalized).toLowerCase();
+
   if (normalized !== 'index.html') {
-    const top = normalized.split('/')[0];
-    if (!ALLOWED_DIRS.includes(top)) return null;
+    const top = normalized.split('/')[0].toLowerCase();
+    const lower = normalized.toLowerCase();
+
+    if (top === 'css') {
+      if (extension !== '.css') return null;
+    } else if (top === 'js') {
+      if (extension !== '.js') return null;
+    } else if (top === 'data') {
+      if (!PUBLIC_DATA_ASSETS.has(lower)) return null;
+    } else if (MEDIA_DIRS.has(top)) {
+      if (!MEDIA_EXTENSIONS.has(extension)) return null;
+    } else {
+      return null;
+    }
   }
 
-  const contentType = MIME[extname(normalized)];
+  const contentType = MIME[extension];
   if (!contentType) return null;
 
   // turbopackIgnore opts OUT of whole-project tracing. Without it Turbopack

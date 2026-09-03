@@ -61,6 +61,35 @@ test('strikeout is per item and per letter, and toggles', () => {
   assert.deepEqual(state.get().strikeouts.q1, []);
 });
 
+test('annotations persist per item and malformed or excessive records are bounded', () => {
+  const records = Array.from({ length: 220 }, (_, i) => ({
+    root: `option-${i}`,
+    start: i,
+    end: i + 1,
+    injected: '<script>',
+  }));
+  records.unshift({ root: 'bad', start: -1, end: 4 });
+  const saved = state.setAnnotations('q1', records);
+  assert.equal(saved.length, 200);
+  assert.deepEqual(saved[0], { root: 'option-0', start: 0, end: 1 });
+  assert.deepEqual(state.get().annotations.q1, saved);
+
+  state.save();
+  delete require.cache[require.resolve('../../js/state.js')];
+  const fresh = require('../../js/state.js');
+  fresh.create(QS);
+  assert.equal(fresh.load(), true);
+  assert.deepEqual(fresh.get().annotations.q1, saved);
+});
+
+test('annotations are accepted only for a question in the current block', () => {
+  assert.deepEqual(state.setAnnotations('__proto__', [{ root: 'scope', start: 0, end: 1 }]), []);
+  assert.equal(Object.prototype.polluted, undefined);
+  state.setAnnotations('q1', [{ root: 'scope', start: 0, end: 1 }]);
+  state.setAnnotations('q1', []);
+  assert.equal(state.get().annotations.q1, undefined);
+});
+
 test('goto clamps to the valid range', () => {
   state.goto(99); assert.equal(state.get().currentIndex, 1);
   state.goto(-5); assert.equal(state.get().currentIndex, 0);
@@ -99,4 +128,117 @@ test('load rejects a same-length payload whose ids are reordered', () => {
   swapped.load();
   assert.deepEqual(swapped.get().answers, {},
     'a reordered question set must not inherit the saved session');
+});
+
+test('Study Mode remains the default and beginBlock keeps its existing clock semantics', () => {
+  state.beginBlock(QS, 900);
+  assert.equal(state.get().mode, 'study');
+  assert.equal(state.get().strictProctoring, false);
+  assert.equal(state.get().examSession, null);
+  assert.equal(state.get().blockSecondsRemaining, 900);
+  assert.equal(state.get().daySecondsRemaining, 900);
+});
+
+test('Exam Mode installs and advances authoritative server clock values', () => {
+  const receivedAt = Date.parse('2026-09-02T16:00:00Z');
+  const session = {
+    sessionId: 'session-1', mode: 'exam', phase: 'block', version: 2,
+    block: { index: 3, total: 14, size: 20, durationSeconds: 1800,
+      secondsRemaining: 1234, completed: 2 },
+    timing: { serverNow: '2026-09-02T16:00:00Z', startedAt: '2026-09-02T14:00:00Z',
+      dayDeadlineAt: '2026-09-02T22:00:00Z', phaseStartedAt: '2026-09-02T15:50:00Z',
+      phaseDeadlineAt: '2026-09-02T16:20:34Z', daySecondsRemaining: 21600,
+      phaseSecondsRemaining: 1234, tutorialSecondsRemaining: 0, breakSecondsRemaining: 3300 },
+  };
+  state.beginExamBlock(QS, { mode: 'exam', blockId: 'block-3', session }, receivedAt);
+
+  assert.equal(state.get().mode, 'exam');
+  assert.equal(state.get().strictProctoring, true);
+  assert.equal(state.get().blockId, 'block-3');
+  assert.equal(state.get().blockSecondsRemaining, 1234);
+  assert.equal(state.get().daySecondsRemaining, 21600);
+
+  state.refreshExamClock(receivedAt + 34_900);
+  assert.equal(state.get().blockSecondsRemaining, 1200);
+  assert.equal(state.get().daySecondsRemaining, 21566);
+});
+
+test('Exam Mode anchors phase, block, and day deadlines to the request midpoint', () => {
+  const serverNow = 1_000_000;
+  const requestStartedAt = 1_004_000;
+  const responseReceivedAt = 1_006_000;
+  const session = {
+    sessionId: 'session-midpoint', mode: 'exam', phase: 'block', version: 1,
+    block: { index: 1, total: 14, size: 20, durationSeconds: 1800,
+      secondsRemaining: 10, completed: 0 },
+    timing: {
+      serverNow: new Date(serverNow).toISOString(),
+      startedAt: new Date(serverNow - 1000).toISOString(),
+      dayDeadlineAt: new Date(serverNow + 100_000).toISOString(),
+      phaseStartedAt: new Date(serverNow).toISOString(),
+      phaseDeadlineAt: new Date(serverNow + 10_000).toISOString(),
+      daySecondsRemaining: 100, phaseSecondsRemaining: 10,
+      tutorialSecondsRemaining: 0, breakSecondsRemaining: 3300,
+    },
+  };
+  Object.defineProperty(session, '__s1RequestTiming', {
+    value: { requestStartedAt, responseReceivedAt }, enumerable: false,
+  });
+
+  state.beginExamBlock(QS, { mode: 'exam', blockId: 'block-midpoint', session }, responseReceivedAt);
+
+  assert.equal(state.get().examClockAnchor.source, 'midpoint');
+  assert.equal(state.get().examClockAnchor.serverOffsetMs, 5000);
+  assert.equal(state.get().blockSecondsRemaining, 9,
+    'the full two-second round trip must not be awarded after receipt');
+  assert.equal(state.get().daySecondsRemaining, 99);
+  assert.equal(session.timing.phaseSecondsRemaining, 9);
+  assert.equal(session.block.secondsRemaining, 9);
+
+  state.refreshExamClock(responseReceivedAt + 8_001);
+  assert.equal(state.get().blockSecondsRemaining, 1, 'fractional final seconds round up like the server');
+  assert.equal(state.get().daySecondsRemaining, 91);
+  state.refreshExamClock(responseReceivedAt - 10_000);
+  assert.equal(state.get().blockSecondsRemaining, 1, 'moving the client clock backward cannot mint time');
+  assert.equal(state.get().daySecondsRemaining, 91);
+  state.refreshExamClock(responseReceivedAt + 9_001);
+  assert.equal(state.get().blockSecondsRemaining, 0);
+});
+
+test('the derived server clock anchor survives serialization without transport metadata', () => {
+  const serverNow = 2_000_000;
+  const responseReceivedAt = 2_006_000;
+  const session = {
+    sessionId: 'session-persisted', mode: 'exam', phase: 'block', version: 1,
+    block: { index: 1, total: 14, size: 20, secondsRemaining: 10, completed: 0 },
+    timing: {
+      serverNow: new Date(serverNow).toISOString(),
+      phaseDeadlineAt: new Date(serverNow + 10_000).toISOString(),
+      dayDeadlineAt: new Date(serverNow + 100_000).toISOString(),
+      phaseSecondsRemaining: 10, daySecondsRemaining: 100,
+    },
+  };
+  Object.defineProperty(session, '__s1RequestTiming', {
+    value: { requestStartedAt: 2_004_000, responseReceivedAt }, enumerable: false,
+  });
+  state.beginExamBlock(QS, { mode: 'exam', blockId: 'block-persisted', session }, responseReceivedAt);
+
+  const serialized = localStorage.getItem('step1:session');
+  assert.equal(serialized.includes('__s1RequestTiming'), false);
+  assert.match(serialized, /"examClockAnchor"/);
+
+  delete require.cache[require.resolve('../../js/state.js')];
+  const fresh = require('../../js/state.js');
+  fresh.create(QS);
+  assert.equal(fresh.load(), true);
+  fresh.refreshExamClock(responseReceivedAt + 5_000);
+  assert.equal(fresh.get().blockSecondsRemaining, 4);
+  assert.equal(fresh.get().daySecondsRemaining, 94);
+});
+
+test('beginExamBlock refuses a payload without a server session snapshot', () => {
+  assert.throws(
+    () => state.beginExamBlock(QS, { mode: 'exam', blockId: 'bad' }),
+    /requires an Exam Mode block payload/
+  );
 });

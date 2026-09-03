@@ -13,6 +13,8 @@ beforeEach(() => {
   for (const m of ['../../js/state.js', '../../js/timer.js']) delete require.cache[require.resolve(m)];
   state = require('../../js/state.js');
   globalThis.S1 = globalThis.S1 || {}; globalThis.S1.state = state;
+  delete globalThis.S1.footer;
+  delete globalThis.S1.overviews;
   state.create([{ id: 'q1', stem: 's', options: [] }]);
   timer = require('../../js/timer.js');
 });
@@ -42,6 +44,47 @@ test('tick reports expiry exactly once', () => {
   assert.equal(timer.tick(), false, 'first tick (2->1) has not reached zero yet');
   assert.equal(timer.tick(), true, 'the tick that reaches zero (1->0) reports expiry');
   assert.equal(timer.tick(), false, 'later ticks must not re-report');
+});
+
+test('Exam Mode projects from the authoritative snapshot instead of decrementing a stale local clock', () => {
+  const started = 1_000_000;
+  state.beginExamBlock([{ id: 'q1', stem: 's', options: [] }], {
+    mode: 'exam', blockId: 'b1', items: [],
+    session: {
+      mode: 'exam', phase: 'block', sessionId: 's1',
+      block: { index: 1, total: 14, size: 20, secondsRemaining: 1800, completed: 0 },
+      timing: { daySecondsRemaining: 28800 },
+    },
+  }, started);
+  // Jump 17 seconds in one tick, as a throttled/backgrounded browser can.
+  timer.tick(started + 17_000);
+  assert.equal(state.get().blockSecondsRemaining, 1783);
+  assert.equal(state.get().daySecondsRemaining, 28783);
+});
+
+test('start expires immediately when a server-issued block arrives at zero', () => {
+  const observedAt = Date.now();
+  state.beginExamBlock([{ id: 'q1', stem: 's', options: [] }], {
+    mode: 'exam', blockId: 'b-zero', items: [],
+    session: {
+      mode: 'exam', phase: 'block', sessionId: 's-zero',
+      block: { index: 1, total: 14, size: 20, secondsRemaining: 0, completed: 0 },
+      timing: { phaseSecondsRemaining: 0, daySecondsRemaining: 100 },
+    },
+  }, observedAt);
+  const originalSetInterval = globalThis.setInterval;
+  let intervals = 0;
+  let expirations = 0;
+  globalThis.setInterval = () => { intervals++; return 1; };
+  globalThis.S1.footer = { setTimes() {} };
+  try {
+    timer.start(() => { expirations++; });
+    assert.equal(expirations, 1);
+    assert.equal(intervals, 0, 'an already-expired block must not install a dead interval');
+  } finally {
+    timer.stop();
+    globalThis.setInterval = originalSetInterval;
+  }
 });
 
 // The next two tests exercise start()'s own wiring rather than tick()'s
@@ -76,7 +119,9 @@ test('every tick fired by the running interval persists via S1.state.save()', ()
   globalThis.clearInterval = () => {};
   globalThis.S1.footer = { setTimes() {} };
   let saveCalls = 0;
+  let overviewRefreshes = 0;
   state.save = () => { saveCalls++; };
+  globalThis.S1.overviews = { refresh() { overviewRefreshes++; } };
   try {
     timer.start(function () {});
     assert.ok(intervalFn, 'start() must register an interval callback to fire ticks');
@@ -84,6 +129,7 @@ test('every tick fired by the running interval persists via S1.state.save()', ()
     assert.equal(saveCalls, 1, 'the first tick must persist the decremented clocks');
     intervalFn();
     assert.equal(saveCalls, 2, 'every tick must persist, not just the first');
+    assert.equal(overviewRefreshes, 2, 'an open timing overview must receive every clock update');
   } finally {
     timer.stop();
     globalThis.setInterval = originalSetInterval;

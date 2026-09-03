@@ -37,32 +37,22 @@
   background: var(--ground); color: var(--ink);
 }
 #itemBody {
-  margin: 20px;
+  /* CSS zoom also scales an element's own margin. Compensate here so the
+     driver's captured 20px body inset remains 20px at every text rung. */
+  margin: calc(20px / var(--zoom));
   font: normal normal normal 12pt/1.4 var(--font-item);
   zoom: var(--zoom);
 }
 
-/* DELIBERATE DIVERGENCE — the driver puts `cursor: pointer` on the whole
-   container (reference/itd-item-frame.txt:2110), so the hand shows over the
-   flag and the "Mark Question" text as well as the checkbox. That is right
-   THERE and wrong HERE, because the driver's text is inside a <label>
-   (:2134 styles `.markBtnContainer label`) and is therefore genuinely
-   clickable, while ours is a bare <span> that toggles nothing (js/item.js).
-   Copying the cursor without copying the label advertises an affordance this
-   build does not have. The pointer is kept on the checkbox, which is the one
-   element a click actually operates — matching the intent of the driver's own
-   `.markBtnContainer label, .markBtnContainer input { cursor: pointer }`
-   under the markup we ship.
-
-   Making the span a real <label for="markBtn"> would make the driver's
-   container-wide rule correct again and is the other way to close this; it
-   changes behaviour (the text becomes a click target), so it is not done
-   silently here. */
+/* The flag and text are inside a real label, matching the captured driver:
+   clicking any visible part of Mark Question toggles the checkbox. */
 .markBtnContainer {
-  cursor: default; height: 20px; padding: 6px; display: inline-block;
+  cursor: pointer; height: 20px; padding: 6px; display: inline-block;
   margin-right: 30px; border: 1px solid transparent;
 }
-.markBtnContainer .markBtn { cursor: pointer; }
+.markBtnContainer .markBtn,
+.markBtnContainer .markBtnLabel { cursor: pointer; }
+.markBtnContainer .markBtnLabel { display: inline-block; }
 /* TRAP — the two rules below this one are INERT, in the driver and here.
    reference/itd-item-frame.txt:2109-2131 declares .markBtnContainer twice.
    The second declaration is this one, and both of its properties carry
@@ -98,6 +88,36 @@
 .markBtnContainer svg { width: 14px; height: 14px; fill: red; stroke: black;
   vertical-align: middle; margin: 0 4px; transform: rotate(-21deg); }
 .markBtnContainer span { vertical-align: middle; }
+
+/* Safe structured stem content (js/item.js). All displayed values are escaped
+   before these elements are generated; authors never provide raw markup. */
+.s1-stem-heading { margin: .75em 0 .35em; font: bold 1em/1.4 var(--font-item); }
+.s1-stem-list { margin: .25em 0 1em 1.7em; padding: 0; }
+.s1-stem-list li { margin: .2em 0; }
+.s1-stem-table-wrap { max-width: 100%; margin: .2em 0 1em; overflow-x: auto; }
+.s1-stem-table { border-collapse: collapse; width: auto; min-width: 320px; }
+.s1-stem-table caption { padding: 0 0 .35em; font-weight: bold; text-align: left; }
+.s1-stem-table th, .s1-stem-table td {
+  border: 1px solid currentColor;
+  padding: 3px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+.s1-stem-table th { font-weight: bold; }
+html.default .s1-stem-table tbody tr:hover { background: #d7dced; }
+html.white-on-black .s1-stem-table tbody tr:hover { background: #222; }
+.s1-stem-chart { width: min(440px, 100%); margin: .4em 0 1em; }
+.s1-stem-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.s1-chart-axis { fill: none; stroke: currentColor; stroke-width: 1; }
+.s1-chart-bar { fill: #4f8fc6; stroke: #004976; stroke-width: 1; }
+.s1-chart-line { fill: none; stroke: #004976; stroke-width: 3; }
+.s1-chart-point { fill: #fff; stroke: #004976; stroke-width: 2; }
+.s1-chart-label { fill: currentColor; font: 11px Arial, sans-serif; }
+.s1-stem-chart figcaption { margin-top: .25em; font-size: .9em; }
+html.white-on-black .s1-chart-bar { fill: #94eaff; stroke: #fff; }
+html.white-on-black .s1-chart-line,
+html.white-on-black .s1-chart-point { stroke: #94eaff; }
+html.white-on-black .s1-chart-point { fill: #000; }
 
 /* ---------------------------------------------------------------------------
    Item column width.
@@ -160,13 +180,9 @@ html.hasViewer .ITSStemLeft {
    whenever the outer one is the narrower. */
 html.hasViewer .ITSStemLeft .ITSStemText { max-width: none; margin-bottom: 0; }
 
-/* The right-hand media column. This is the SEAM for the exhibit viewer, not
-   the viewer itself: the driver's exhibit is a draggable panel with Invert /
-   Contrast / Zoom controls (reference/step1-new-03.png) and none of that is
-   built. max-width:100% on the image is ours, not the driver's — the driver
-   lets the exhibit overflow the item frame and scroll horizontally, and
-   reproducing that overflow without the viewer chrome that makes it usable
-   would be a regression with no fidelity gain. */
+/* The right-hand media column is the seam for css/media.css's draggable
+   Invert / Contrast / Zoom viewer. The driver allows that floating panel to
+   overlap the item frame, so this host must not clip it. */
 html.hasViewer .ITSStemRight {
   /* A block that establishes its own formatting context, so it fills the
      space the float leaves and never drops below it. The driver's own
@@ -174,10 +190,46 @@ html.hasViewer .ITSStemRight {
      beside a float if its shrink-to-fit width still fits, and an exhibit
      wider than the 45% the float leaves silently wraps underneath instead.
      max-width is the driver's 50vw, kept as the cap it is there. */
-  display: block; overflow: hidden;
+  display: flow-root; overflow: visible;
   max-width: calc(var(--item-vw) * 50 / var(--zoom));
 }
-html.hasViewer .ITSStemRight img { max-width: 100%; height: auto; }
+html.hasViewer .ITSStemRight > img { max-width: 100%; height: auto; }
+
+/* At resized text levels the captured driver orders the exhibit first and
+   the stem second instead of trying to preserve two increasingly cramped
+   columns (reference/itd-item-frame.txt:2657-2665). */
+html.hasViewer:not(.zoom100) .ITSStemRow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+html.hasViewer:not(.zoom100) .ITSStemLeft {
+  order: 2;
+  float: none;
+  width: auto;
+  margin-right: 0;
+}
+html.hasViewer:not(.zoom100) .ITSStemRight {
+  order: 1;
+  text-align: center;
+  margin-bottom: 18px;
+}
+html.labActive.hasViewer .ITSStemRow {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+html.labActive.hasViewer .ITSStemLeft {
+  order: 2;
+  float: none;
+  width: auto;
+  margin-right: 0;
+}
+html.labActive.hasViewer .ITSStemRight {
+  order: 1;
+  text-align: center;
+  margin-bottom: 18px;
+}
 
 /* Contains the float so .optionOutline starts below both columns rather than
    flowing beside the exhibit. `clear` on .optionOutline itself would be

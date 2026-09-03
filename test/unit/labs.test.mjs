@@ -99,6 +99,25 @@ test('tabsMarkup escapes a tab key so it cannot break out of the data-tab attrib
   assert.match(html, /data-tab="Serum&quot; onmouseover=&quot;x"/);
 });
 
+test('tabs expose the active tab as the sole keyboard tab stop', () => {
+  const html = labs.tabsMarkup({ Serum: [], Blood: [] });
+  assert.equal((html.match(/role="tab"/g) || []).length, 2);
+  assert.equal((html.match(/aria-controls="labBody"/g) || []).length, 2);
+  assert.match(html, /role="tab" id="labTab-0" aria-controls="labBody"/);
+  assert.match(html, /role="tab" id="labTab-1" aria-controls="labBody"/);
+  assert.equal((html.match(/aria-selected="true"/g) || []).length, 1);
+  assert.equal((html.match(/tabindex="0"/g) || []).length, 1);
+  assert.equal((html.match(/tabindex="-1"/g) || []).length, 1);
+});
+
+test('tableMarkup mirrors the lab iframe header and section-cell structure', () => {
+  const html = labs.tableMarkup([{ section: 'Electrolytes' }], [], false);
+  assert.match(html, />SI Reference<\/th>/);
+  assert.match(html,
+    /<tr class="labSection"><th class="table-cell-header">Electrolytes<\/th><td class="table-cell-2"><\/td><td class="table-cell-3"><\/td><\/tr>/,
+    'section rows keep all three columns so the grid stays aligned');
+});
+
 // The other half of I7: conv/si stay unescaped ON PURPOSE (they carry a
 // real "<br>" the " // " delimiter is turned into), so a raw "<br>" in
 // either must survive verbatim rather than becoming "&lt;br&gt;".

@@ -29,7 +29,8 @@
   function render(container) {
     icons = root.S1.icons;
     container.innerHTML =
-      '<div id="TestInfoDiv" role="button" tabindex="0" title="Click for more">' +
+      '<div id="TestInfoDiv" role="button" tabindex="0" aria-controls="sessionStatusContainer" ' +
+        'aria-label="Exam Overview" aria-expanded="false" title="Click for more information">' +
         '<div id="TestInfo">' +
           '<div class="ItemQuestionNumber">Item: <span id="QuestionNumber">1</span> of <span id="ItemTotal">1</span></div>' +
           '<div class="BlockQuestionNumber">Block: <span class="BlockNumber">1</span> of <span id="BlockTotal">1</span></div>' +

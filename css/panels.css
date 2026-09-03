@@ -309,7 +309,7 @@ html.white-on-black .calcKey:focus         { outline: 2px solid cornflowerblue; 
    therefore be inert: flex-basis only does anything on an actual flex item.
    #ElementDisplayFrameID is the real direct child, so it gets both the
    `display: flex` that turns #MainContainerID into a flex row and the
-   62% flex-basis; #itemPane (display:block, height:100% of that frame)
+   69.8% flex-basis; #itemPane (display:block, height:100% of that frame)
    narrows along with it for free.
 
    The item column does NOT narrow with it any more. .ITSStemText's cap is
@@ -321,45 +321,78 @@ html.white-on-black .calcKey:focus         { outline: 2px solid cornflowerblue; 
    contradicts it: reference/step1-new-labs.png's stem wraps at 569-577px
    (measured from its line breaks by the method in test/item-geometry.test.
    mjs), and 80vw cannot produce that at any frame width readable off the
-   screenshot. Shipping the stylesheet's number would be reasoning from
-   source over a measurement that disagrees. The 62% split below is likewise
-   ours and unverified — the same capture puts the driver's labs pane at
-   ~30.6% of #MainContainerID, i.e. an item frame nearer 69%. Both want one
-   live measurement of the labActive state. */
-#MainContainerID.labsOpen { display: flex; }
-#MainContainerID.labsOpen #ElementDisplayFrameID { flex: 0 0 62%; min-width: 0; }
+   screenshot. The split itself is measurable, however: the same capture
+   puts the divider at x=925 in the 1174px-wide #MainContainerID, and the
+   driver's own rule says `html.labActive #contentCover { width:69.8% }`
+   (reference/itd-inline.css:3051). */
+#MainContainerID.labsOpen {
+  display: flex;
+  /* Keep the driver's deliberate 905px middle band at 1280x1024. Without
+     an explicit cross-axis size, the lab table's min-content height grows
+     this flex item to ~1227px and pushes the footer entirely off screen. */
+  flex: 0 0 calc(100vh - var(--header-h) - var(--footer-h) + 2px);
+  height: calc(100vh - var(--header-h) - var(--footer-h) + 2px);
+  min-height: 0; overflow: hidden;
+}
+#MainContainerID.labsOpen #ElementDisplayFrameID { flex: 0 0 69.8%; min-width: 0; }
 
 #labsPane {
-  flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column;
+  flex: 1 1 30.2%; min-width: 0; min-height: 0; height: 100%;
+  display: flex; flex-direction: column;
   border-left: 1px solid #000; background: var(--ground); color: var(--ink); overflow: hidden;
 }
 #labsPane[hidden] { display: none; }
-.labsHead { padding: 8px; position: relative; }
-#labsClose { position: absolute; top: 6px; right: 8px; }
-
-.search-wrapper { width: 200px; margin: 0; display: inline-block; position: relative; padding: 10px; }
-/* reference/itd-panels.txt:6400-6401 (`.search-box`) — our own input carries
-   the id #labSearch rather than the driver's class, same declarations. */
-#labSearch {
-  width: 80%; border: 1px solid #ccc; outline: 0; border-radius: 15px;
-  position: relative; padding: 10px;
+.labsHead { flex: 0 0 auto; padding: 0; position: relative; background: var(--ground); }
+.labCloseRow { height: 48px; text-align: right; }
+#labsClose {
+  position: absolute; top: 6px; right: 15px; z-index: 1;
+  width: 25px; height: 25px; margin: 0; padding: 1px;
+  border: 1px solid var(--chrome); border-radius: 5px;
+  background: var(--chrome); color: #fff; cursor: pointer;
 }
-#labSearch:focus { box-shadow: 0 0 15px 5px #b0e0ee; border: 2px solid #bebede; } /* :6401 */
+#labsClose svg { display: block; width: 21px; height: 21px; fill: #fff; }
+#labsClose:hover svg { fill: var(--chrome); stroke: #fff; }
+#labsClose:focus { outline: 2px dotted var(--chrome); outline-offset: 2px; }
+html.white-on-black #labsClose { background: #000; border-color: #fff; }
+html.white-on-black #labsClose svg { fill: #fff; }
+html.white-on-black #labsClose:focus { outline-color: #fff; }
+
+.search-wrapper {
+  box-sizing: border-box; width: 200px; height: 41px; margin: 0;
+  display: block; position: relative; padding: 10px;
+}
+/* The captured iframe's input has no `.search-box` class, so the generic
+   pill rule in its stylesheet does not apply. Its rendered 153x21 native
+   field is visible at x=936,y=120 in reference/step1-new-labs.png. */
+#labSearch {
+  position: relative; width: 154px; height: 21px; margin: 0; padding: 1px 2px;
+  border: 1px solid #767676; border-radius: 2px; outline: 0;
+  background: #fff; color: #000; font: 13.3333px Arial, sans-serif;
+}
+#labSearch:focus { outline: 2px solid Highlight; outline: 2px solid -webkit-focus-ring-color; }
 /* reference/itd-panels.txt:6388 — html.white-on-black #searchText (the
    driver's own id for this field) {background:black;color:white;border:1px
    solid white}. */
 html.white-on-black #labSearch { background: #000; color: #fff; border: 1px solid #fff; }
 .close-icon {
-  margin-left: -30px; border: 1px solid transparent; background-color: transparent;
-  display: inline-block; vertical-align: middle; position: relative; padding: 10px;
+  position: absolute; left: 139px; top: 10px; width: 25px; height: 21px;
+  margin: 0; padding: 0; border: 1px solid transparent; background: transparent;
+  display: none; cursor: pointer;
 }
 .close-icon:after {
   content: "X"; display: block; width: 15px; height: 15px;
-  position: absolute; z-index: 1; top: -2px; bottom: 0; margin: auto;
+  position: absolute; z-index: 1; inset: 2px auto auto 4px;
+  color: #000; font: 12px/15px Arial, sans-serif; text-align: center;
 }
-#labSearch:not(:valid) ~ .close-icon { display: none; } /* :6395/:6404 */
+#labsPane.hasSearch .close-icon { display: block; }
+html.white-on-black .close-icon:after { color: #fff; }
 
-#labSI { display: block; margin: 8px 0; font-size: 13px; }
+#labSI {
+  display: block; height: 21px; margin: 0; padding: 0;
+  white-space: nowrap; font-size: 16px; line-height: 21px;
+}
+#labSIBox { margin: 3px 3px 3px 4px; vertical-align: middle; }
+#labSI span { font-size: .7em; vertical-align: middle; }
 
 /* ---- modals (js/modals.js): End Block, Lock, Time Expired, Help ----
    #modal itself inherits .dialog's shared background/border/radius
@@ -401,6 +434,14 @@ html.white-on-black #modal.head-help .handle { color: #fff; }
   border: 1px solid var(--chrome); border-radius: 5px;
 }
 #modal .modalButtons button:not(:disabled):hover { background-color: lightgray; }
+#modal .modalButtons button:disabled { cursor: wait; opacity: .72; }
+#modal .modalSubmitError {
+  margin: 10px 0 6px;
+  color: #8b0000;
+  font-weight: 700;
+  text-align: center;
+}
+html.white-on-black #modal .modalSubmitError { color: #ff9b9b; }
 /* Yes/No confirm gradients — borrowed, as disclosed in js/modals.js, from
    the driver's alert-family styling for these exact buttons:
    reference/itd-inline.css:1792 (Yes, blue) / :1797 (Yes:hover) / :1800
@@ -446,29 +487,26 @@ html.white-on-black #modal .modalButtons button:not(.yesBtn):not(.noBtn):hover {
 #blockEnded { padding: 60px; text-align: center; flex: 1 1 auto; }
 #ElementDisplayFrameID[hidden] { display: none; }
 
-/* Tabs are pill-topped: grey when idle, transparent with an indigo label
-   when active. reference/itd-panels.txt:3613-3644 (ul.itdtabnav li a) —
-   our tabs are <button class="labTab">, not <li><a>, same declarations. */
-#labTabs { display: flex; gap: 2px; font-size: 1rem; list-style: none; margin: 0; padding: 0; } /* :3613 */
-.labTab {
-  padding: 3px 8px; cursor: pointer; border-radius: 6px 6px 0 0; /* :3616 */
-  background-color: #777777; color: #eeeeee; border: none;
-  border-bottom: 1px solid #777777; /* :3619-3623 */
+/* The Lab Values iframe has its own compact tab rules, separate from the
+   outer driver's larger Exhibit Tabs component. These values are from the
+   iframe block at reference/itd-panels.txt:6367-6387 and the 1280x1024
+   reference capture. */
+#labTabs {
+  display: flex; gap: 4px; height: 23px; margin: 19px 0 0; padding: 0 0 0 9px;
+  white-space: nowrap; list-style: none;
 }
-.labTab:hover  { color: #2d3588; background-color: transparent; border-bottom: 1px solid transparent; } /* :3625-3629 */
-.labTab.active { color: #2d3588; background-color: transparent; border-bottom: 2px solid #f7f7f7; } /* :3631-3636 */
-/* reference/itd-panels.txt:6370 — html.white-on-black li (the driver's own
-   tab element) {background-color:black;color:white}. */
+.labTab {
+  display: inline-flex; align-items: center; box-sizing: border-box;
+  height: 23px; margin: 0; padding: 2px 5px; cursor: pointer;
+  border: 1px solid #bbc; border-radius: 5px 5px 0 0;
+  background: #fff; color: #000; font: normal .7em Arial, sans-serif;
+}
+.labTab:hover { background: #eee; }
+.labTab.active { background: var(--panel); color: #000; font-weight: 700; border-bottom-color: var(--panel); }
 html.white-on-black .labTab { background-color: #000; color: #fff; }
-/* reference/itd-panels.txt:6387 — html.white-on-black li.active
-   {background-color:white;color:black}: a full invert, not a colour swap
-   on a transparent background. An earlier round would have reached for
-   --dark-accent here instead; that's exactly the invented-not-measured
-   mistake flagged elsewhere in this file (see the .tools-menu__overlay
-   comment above) — the driver's own value is plain white-on-black. */
 html.white-on-black .labTab.active { background-color: #fff; color: #000; }
 
-#labBody { flex: 1 1 auto; overflow: auto; }
+#labBody { flex: 1 1 auto; min-height: 0; overflow: auto; }
 #labTable { width: 100%; border-collapse: collapse; background-color: var(--panel); } /* :6377, --panel == #d7dced */
 /* No driver dark-theme rule overrides the table's own background — line
    6377's `html.default table {background-color:#D7DCED}` is scoped to
@@ -480,7 +518,7 @@ html.white-on-black .labTab.active { background-color: #fff; color: #000; }
    hex. */
 html.white-on-black #labTable { background-color: transparent; }
 
-.table-cell-header  { font-size: .7em; font-weight: bold; width: 200px; vertical-align: top; padding-left: 3px; } /* :6358 */
+.table-cell-header  { font-size: .7em; font-weight: bold; width: 200px; vertical-align: top; padding-left: 3px; text-align: left; } /* :6358 */
 .table-cell-header2,
 .table-cell-header3 { font-size: .7em; font-weight: bold; text-align: center; vertical-align: top; } /* :6359-6360 */
 .table-cell-1 { font-size: .7em; width: 200px; vertical-align: top; padding-left: 3px; } /* :6361 */
@@ -488,6 +526,17 @@ html.white-on-black #labTable { background-color: transparent; }
 .table-cell-3 { font-size: .7em; vertical-align: top; } /* :6362-6363 */
 .table-cell-1-indent1,
 .table-cell-2-indent1 { font-size: .7em; padding-left: 20px; vertical-align: top; } /* :6364-6365 */
+#labTable th, #labTable td { line-height: 15px; }
+#labTable th { padding: 5px; }
+#labTable td { padding: 2px; }
+#labTable th.table-cell-header {
+  box-sizing: content-box; width: 200px; padding: 5px 5px 5px 3px;
+}
+#labTable td.table-cell-1 {
+  box-sizing: content-box; width: 200px; padding-right: 2px;
+}
+#labTable td { border-top: 1px solid #bbc; }
+html.white-on-black #labTable td { border-top-color: #fff; }
 
 /* The SI column is present in every row but hidden until #intervals is
    checked. reference/itd-panels.txt:6374-6375. */

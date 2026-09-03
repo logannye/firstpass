@@ -3,19 +3,10 @@
 
   // ---- copy + chrome per modal kind ----
   //
-  // Every modal reuses css/panels.css's shared `.dialog` chrome (#d6dcec
-  // ground, 3px solid var(--chrome) border, 5px radius — measured in Task
-  // 12, reference/itd-inline.css:2384-2389) rather than the driver's
-  // separate white/black `.alert.modal-dialog-container` family. That is a
-  // disclosed simplification: the real driver renders End Block/Time
-  // Expired as a *different* visual system (reference/itd-inline.css:2377-
-  // 2389 — 1px black border, white background) from Notes/Calculator/Help's
-  // `.dialog`. Building a second chrome for five modals, most of which have
-  // no captured screenshot to validate against, would be inventing pixels
-  // no reference confirms. Reusing the one chrome that IS measured keeps
-  // every visible pixel here traceable to something real. `headClass` below
-  // still reproduces the driver's own per-kind HANDLE colour, which *is*
-  // independently measured for each kind that has one.
+  // End/timeout confirmations use the driver's separate white alert family;
+  // floating Help keeps the blue-grey tool-dialog family.  `blocking` is not
+  // cosmetic: it makes the exam shell inert so Lock and expiry cannot leave
+  // answer/navigation controls active beneath the dialog.
   //
   // unauthorizedbreak is the one exception: it is not shrunk into `.dialog`
   // at all, because reference/step1-new-break.png is a real screenshot of
@@ -36,6 +27,8 @@
     complete: {
       title: "End Block",
       headClass: "head-complete",
+      alert: true,
+      blocking: true,
       center: true,
       body: "You have answered all the questions in this block. " +
             "Click Yes to end the block, or No to return to the block.",
@@ -50,6 +43,8 @@
     incomplete: {
       title: "End Block",
       headClass: "head-incomplete",
+      alert: true,
+      blocking: true,
       center: true,
       body: "You have NOT answered all the questions in this block. " +
             "Click Yes to end the block anyway, or No to return to the " +
@@ -69,6 +64,7 @@
     // Notes/Calculator already use.
     lock: {
       title: "Lock",
+      blocking: true,
       body: "Locks your exam if you must take an unauthorized break " +
             "during an exam section. This does not pause the exam timer.",
       buttons: [{ label: "Unlock", action: "close", cls: "yesBtn" }]
@@ -84,6 +80,9 @@
     // if any, is recorded).
     timeout: {
       title: "Time Expired",
+      alert: true,
+      timeout: true,
+      blocking: true,
       center: true,
       body: "The time allotted for this block has expired.",
       buttons: [{ label: "OK", action: "end", cls: "yesBtn" }]
@@ -102,6 +101,7 @@
     // read directly off that image.
     unauthorizedbreak: {
       fullscreen: true,
+      blocking: true,
       title: "* * * Unauthorized Break * * *",
       warn: "WARNING",
       body: "The clock for this block continues to run.",
@@ -125,18 +125,49 @@
       title: "Exam Interface and Features",
       headClass: "head-help",
       closable: true,
-      body: "Use Previous and Next, or click a number in the left panel, " +
-            "to move between items. Mark Question flags an item for " +
-            "review. The strikeout control removes an option from " +
-            "consideration; Notes attaches a note to the current item. " +
-            "Lab Values and Calculator open their own panels. Settings " +
-            "changes text size, colour theme, and whether strikeout marks " +
-            "are shown.",
+      help: true,
+      body: "Detailed help for exam navigation, item tools, timing, keyboard controls, and ending a block.",
       buttons: [{ label: "Close", action: "close", cls: "yesBtn" }]
     }
   };
 
-  var el = null;
+  function helpMarkup() {
+    return '<div class="helpcontent" tabindex="0">' +
+      '<section><h3>Exam Navigation</h3><table><tbody>' +
+      '<tr><th scope="row">Question Status Panel</th><td>Select any numbered row to visit that item. The status symbols identify unanswered, marked, and noted items.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">Previous/Next</th><td>Moves one item backward or forward within the current block.</td></tr>' +
+      '<tr><th scope="row">Lock</th><td>Locks the exam during an unauthorized break. The block timer continues to run.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">End Block</th><td>Finalizes the current block. You cannot return to it after it has ended.</td></tr>' +
+      '</tbody></table></section>' +
+      '<section><h3>Managing Time</h3><table><thead><tr><th>Time</th><th>Explanation</th></tr></thead><tbody>' +
+      '<tr><th scope="row">Block Time Remaining</th><td>Time available for the current block.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">Day Time Remaining</th><td>Total scheduled examination time remaining.</td></tr>' +
+      '<tr><th scope="row">Item Info Panel</th><td>Opens the Exam Overview with block and item status.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">Timer Info Panel</th><td>Opens detailed block, day, and break timing.</td></tr>' +
+      '</tbody></table></section>' +
+      '<section><h3>Answering Questions</h3><table><tbody>' +
+      '<tr><th scope="row">Highlight</th><td>Drag across text to highlight it. Select a highlight to remove it.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">Strikeout</th><td>Right-click an option to cross it out; right-click again to restore it. The optional strikeout button performs the same action.</td></tr>' +
+      '<tr><th scope="row">Mark</th><td>Flags the current question for later review within this block.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">Lab Values</th><td>Opens searchable reference intervals without stopping the timer.</td></tr>' +
+      '<tr><th scope="row">Notes</th><td>Attaches a private note to the current question.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">Calculator</th><td>Opens the four-function calculator.</td></tr>' +
+      '<tr><th scope="row">Image Tools</th><td>Media items provide Invert, Contrast, Zoom, and full-screen controls.</td></tr>' +
+      '</tbody></table></section>' +
+      '<section><h3>Keyboard Controls</h3><table class="keyboard"><thead><tr><th>Keystroke</th><th>Function</th></tr></thead><tbody>' +
+      '<tr><th scope="row">Tab / Shift + Tab</th><td>Move forward or backward through interactive controls.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">Enter or Spacebar</th><td>Activate the focused button, option, or menu item.</td></tr>' +
+      '<tr><th scope="row">Arrow Keys</th><td>Move through radio choices and menu items.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">Control +/- or Command +/-</th><td>Adjust browser magnification.</td></tr>' +
+      '<tr><th scope="row">Escape</th><td>Close the active overlay, dropdown, viewer, or dialog.</td></tr>' +
+      '<tr class="blueCell"><th scope="row">Individual Letter Keys</th><td>Select the response carrying that letter.</td></tr>' +
+      '</tbody></table></section>' +
+      '<section><h3>Exiting a Block</h3><p>When time runs out, the current response is recorded and the software advances. Ending a block early is final; questions from an ended block cannot be revisited.</p></section>' +
+      '<section><h3>Settings</h3><p>Resize Text, Color Theme, Show/Hide Strikeout, and Help are available from the Settings menu.</p></section>' +
+      '</div>';
+  }
+
+  var el = null, activeKind = null, returnFocus = null, submitting = false;
 
   // "complete" once every item has an answer recorded, "incomplete"
   // otherwise — compared against the question count, not against any
@@ -166,40 +197,83 @@
       if (!b) return;
       if (b.dataset.action === "close") hide();
       else if (b.dataset.action === "end") {
-        hide();
-        // Capture the id BEFORE endBlock() runs: it calls state.abandonBlock(),
-        // which clears blockId.
-        var st = root.S1.state.get();
-        if (!st.blockId) { endBlock(null); return; }
-        root.S1.api.flush()
-          .then(function () { return root.S1.api.endBlock(st.blockId); })
-          .then(function (out) { endBlock(out && out.score); })
-          .catch(function () { endBlock(null); });
+        submitCurrentBlock(false);
       }
     });
+    if (el.addEventListener) el.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && submitting) { e.preventDefault(); return; }
+      if (e.key === "Escape" && activeKind !== "timeout") {
+        e.preventDefault(); hide(); return;
+      }
+      if (e.key !== "Tab" || !COPY[activeKind] || !COPY[activeKind].blocking) return;
+      var focusable = el.querySelectorAll('button:not([disabled]), [href], input:not([disabled]), [tabindex]:not([tabindex="-1"])');
+      if (!focusable.length) { e.preventDefault(); return; }
+      var first = focusable[0], last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+  }
+
+  function setBlocked(blocked) {
+    if (!document.getElementById) return;
+    var main = document.getElementById("mainUI");
+    if (!main) return;
+    if (blocked) {
+      main.setAttribute("inert", "");
+      main.setAttribute("aria-hidden", "true");
+    } else {
+      main.removeAttribute("inert");
+      main.setAttribute("aria-hidden", "false");
+    }
   }
 
   function show(kind) {
     var c = COPY[kind];
     if (!c || !el) return;
+    // A manual End Block request can still be in flight when the clock reaches
+    // zero. Replacing its blocking dialog with Timeout would leave a stale
+    // inert modal behind after the first request succeeds.
+    if (submitting && kind === "timeout") return;
     var icons = root.S1.icons;
+    var requestedReturnFocus = document.activeElement;
+    // Notes, Calculator and the overview dialogs live beside #mainUI under
+    // <body>, so making only #mainUI inert does not block them. Close every
+    // transient surface before a blocking prompt takes ownership of focus.
+    if (c.blocking && root.S1.app && root.S1.app.closeTransientTools) {
+      root.S1.app.closeTransientTools();
+    }
+    activeKind = kind;
+    returnFocus = requestedReturnFocus;
+    // Help is draggable, but every modal kind shares this same host. Inline
+    // inset coordinates from a dragged Help window must never override the
+    // measured End/Timeout/Lock/fullscreen geometry of the next prompt.
+    if (el.removeAttribute) el.removeAttribute("style");
+    else if (el.style) el.style.cssText = "";
     el.className = "dialog" +
       (c.headClass ? " " + c.headClass : "") +
       (c.center ? " center" : "") +
+      (c.alert ? " alert" : "") +
+      (c.timeout ? " timeout" : "") +
+      (c.help ? " help-panel" : "") +
       (c.fullscreen ? " fullscreen" : "");
+    if (el.setAttribute) {
+      el.setAttribute("role", "dialog");
+      el.setAttribute("aria-label", c.title);
+      el.setAttribute("aria-modal", c.blocking ? "true" : "false");
+    }
     el.innerHTML =
       (c.fullscreen ? "" :
         '<div class="handle"><h2>' + c.title + '</h2>' +
         (c.closable ?
           '<button type="button" class="closeButton" data-action="close" title="Close">' +
-            (icons ? icons.svg("x") : "×") +
+            (icons ? icons.svg("x-square-fill") : "×") +
           '</button>' : "") +
         '</div>') +
       '<div class="modal-dialog">' +
         (c.fullscreen ?
           '<h1 class="breakTitle">' + c.title + '</h1>' +
           '<p class="breakWarn">' + c.warn + '</p>' : "") +
-        '<p>' + c.body + '</p>' +
+        (c.help ? helpMarkup() : '<p>' + c.body + '</p>') +
         '<div class="modalButtons">' +
           c.buttons.map(function (b) {
             return '<button type="button" class="' + (b.cls || "") +
@@ -207,12 +281,42 @@
           }).join("") +
         '</div>' +
       '</div>';
+    setBlocked(!!c.blocking);
     el.hidden = false;
+    if (c.help && root.S1.calculator && root.S1.calculator.makeDraggable) {
+      root.S1.calculator.makeDraggable(el, el.querySelector(".handle"));
+    }
     var first = el.querySelector("button");
     if (first) first.focus();
   }
 
-  function hide() { if (el) el.hidden = true; }
+  function hide() {
+    if (!el) return;
+    el.hidden = true;
+    setBlocked(false);
+    activeKind = null;
+    if (returnFocus && returnFocus.focus) returnFocus.focus();
+    returnFocus = null;
+  }
+
+  function isOpen() { return !!(el && !el.hidden); }
+
+  function setSubmittingUi(busy, message) {
+    if (!el) return;
+    if (busy) el.setAttribute("aria-busy", "true");
+    else el.removeAttribute("aria-busy");
+    el.querySelectorAll("button").forEach(function (button) { button.disabled = !!busy; });
+    var status = el.querySelector(".modalSubmitError");
+    if (status) status.remove();
+    if (message) {
+      status = document.createElement("p");
+      status.className = "modalSubmitError";
+      status.setAttribute("role", "alert");
+      status.textContent = message;
+      var buttons = el.querySelector(".modalButtons");
+      if (buttons && buttons.parentNode) buttons.parentNode.insertBefore(status, buttons);
+    }
+  }
 
   // reference/itd-dom.html:452,458,470 — ending a block (by choice or by
   // time expiring) finalizes it: "you will not be able to revisit the
@@ -228,10 +332,73 @@
   // reported 20 live items. Nothing threw, so nothing noticed.
   // Paints the finished-block panel. `score` is {right,total} from /end, or
   // null when grading could not be reached.
-  function endBlock(score) {
+  function submitCurrentBlock(keepOpen) {
+    if (submitting) return Promise.resolve(false);
+    submitting = true;
+    setSubmittingUi(true);
+    // Notes is a floating, non-blocking tool. Close it before terminal state
+    // can clear the item it was opened for, or its captured id can leak into
+    // the next block.
+    if (root.S1.notes && root.S1.notes.flush) root.S1.notes.flush();
+    // Capture the id before any completion handler clears local block state.
+    var st = root.S1.state.get();
+    if (!st.blockId) {
+      submitting = false;
+      setSubmittingUi(false);
+      hide();
+      endBlock(null, null);
+      return Promise.resolve(true);
+    }
+    var responses = root.S1.state.railItems().map(function (item) {
+      var chosen = Object.prototype.hasOwnProperty.call(st.answers || {}, item.id)
+        ? st.answers[item.id] : null;
+      return { itemId: item.id, chosen: chosen, marked: !!st.marked[item.id] };
+    });
+    return root.S1.api.flush()
+      .then(function () { return root.S1.api.endBlock(st.blockId, responses); })
+      .then(function (out) {
+        submitting = false;
+        setSubmittingUi(false);
+        // Always close the active modal on terminal success. This also clears
+        // inert if Timeout appeared at the same boundary as a manual submit.
+        hide();
+        endBlock(out && out.score, out);
+        return true;
+      })
+      .catch(function () {
+        submitting = false;
+        var current = root.S1.state.get();
+        // If a manual submission straddled the zero boundary, timer.js has
+        // already fired its one-shot expiry callback. Convert the failed
+        // confirmation to the non-dismissible Timeout prompt instead of
+        // re-enabling "Return to Block" at zero forever.
+        if (current && Number(current.blockSecondsRemaining) <= 0 && activeKind !== "timeout") {
+          show("timeout");
+        }
+        // Keep the blocking confirmation in place at zero and allow a retry;
+        // neither mode may pretend the server finalized a request it did not.
+        setSubmittingUi(false,
+          "The block could not be ended. Your answers remain saved; check the connection and try again.");
+        return false;
+      });
+  }
+
+  function endBlock(score, result) {
     root.S1.timer.stop();
-    var answered = Object.keys(root.S1.state.get().answers).length;
+    var currentState = root.S1.state.get();
+    var answered = Object.keys(currentState.answers).length;
     var total = root.S1.state.count();
+    if (currentState.mode === "exam") {
+      document.dispatchEvent(new CustomEvent("s1:examblockended", {
+        detail: {
+          answered: answered,
+          total: total,
+          score: null,
+          session: result && result.session || null
+        }
+      }));
+      return;
+    }
     var main = document.getElementById("MainContainerID");
     var frame = document.getElementById("ElementDisplayFrameID");
     if (frame) frame.hidden = true;
@@ -274,13 +441,13 @@
   // worse than an honest message — see docs/FINDINGS.md on checks whose false
   // branch is safe.
   function serverUnreachable() {
-    var main = document.getElementById("MainContainerID");
-    if (!main) return;
     var panel = document.getElementById("serverDown");
     if (!panel) {
       panel = document.createElement("div");
       panel.id = "serverDown";
-      main.appendChild(panel);
+      panel.className = "serverDownPanel";
+      panel.setAttribute("role", "alert");
+      document.body.appendChild(panel);
     }
     panel.hidden = false;
     panel.innerHTML =
@@ -292,7 +459,10 @@
   var api = {
     COPY: COPY, mount: mount, show: show, hide: hide,
     endBlockKind: endBlockKind, endBlock: endBlock,
-    serverUnreachable: serverUnreachable
+    submitCurrentBlock: submitCurrentBlock,
+    serverUnreachable: serverUnreachable, helpMarkup: helpMarkup,
+    isOpen: isOpen, isSubmitting: function () { return submitting; },
+    activeKind: function () { return activeKind; }
   };
   root.S1 = root.S1 || {};
   root.S1.modals = api;

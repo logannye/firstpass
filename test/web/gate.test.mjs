@@ -23,6 +23,7 @@ export const PROTECTED = [
   '/exam/',
   '/exam/index.html',
   '/exam/css/tokens.css',
+  '/exam/img/auth-probe.png',
   '/exam/js/state.js',
 ];
 

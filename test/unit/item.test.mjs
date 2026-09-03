@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 require('../../js/icons.js');
+require('../../js/media.js');
 const item = require('../../js/item.js');
 
 const Q = {
@@ -22,6 +23,14 @@ test('renders the mark control, stem and an option row per option', () => {
   assert.match(html, /A 53-year-old woman/);
   assert.equal((html.match(/ITSMCOptionTable/g) || []).length, 2);
   assert.match(html, /optionOutline/);
+});
+
+test('Mark Question has one native checkbox tab stop, not a duplicate container stop', () => {
+  const html = item.markup(Q, { struck: [], strikeoutVisible: true });
+  assert.match(html, /<div class="markBtnContainer">/);
+  assert.doesNotMatch(html, /<div class="markBtnContainer"[^>]*tabindex=/);
+  assert.match(html, /<input type="checkbox" id="markBtn"/);
+  assert.match(html, /<label class="markBtnLabel" for="markBtn">/);
 });
 
 test('the selected option is checked and no other is', () => {
@@ -99,4 +108,43 @@ test('paragraph splitting cannot be used to inject markup', () => {
   assert.ok(!/<script/.test(html), 'script tag must be escaped');
   assert.ok(!/<img/.test(html), 'img tag must be escaped');
   assert.match(html, /&lt;script&gt;/);
+});
+
+test('structured stems render tables, lists, and charts without accepting raw HTML', () => {
+  const html = item.markup({
+    id: 'rich',
+    stem: 'fallback',
+    stemBlocks: [
+      { type: 'paragraph', content: [
+        { text: 'Serum ' }, { text: 'Na+', superscript: true }, { text: '<script>bad</script>' },
+      ] },
+      { type: 'table', headers: ['Test', 'Result'], rows: [['Glucose', '90 mg/dL']] },
+      { type: 'list', items: ['first', 'second'] },
+      { type: 'chart', title: 'Pressure <img src=x>', labels: ['Rest', 'Exercise'], values: [90, 150] },
+    ],
+    options: [],
+  }, { struck: [], strikeoutVisible: true });
+
+  assert.match(html, /<table class="s1-stem-table">/);
+  assert.match(html, /<ul class="s1-stem-list">/);
+  assert.match(html, /<svg viewBox=/);
+  assert.match(html, /<sup>Na\+<\/sup>/);
+  assert.ok(!html.includes('<script>'));
+  assert.ok(!html.includes('<img src=x>'));
+  assert.match(html, /&lt;script&gt;/);
+  assert.match(html, /Pressure &lt;img src=x&gt;/);
+});
+
+test('a safe media gallery replaces the old bare image seam', () => {
+  const html = item.markup({ ...Q, media: { src: 'scan.png', alt: 'Chest radiograph' } },
+    { struck: [], strikeoutVisible: true });
+  assert.match(html, /data-media-host/);
+  assert.match(html, /class="s1-media-viewer"/);
+  assert.match(html, /class="s1-media-image"/);
+});
+
+test('unsafe media URLs do not put an item into viewer layout', () => {
+  const question = { ...Q, media: { src: 'javascript:alert(1)' } };
+  assert.equal(item.hasMedia(question), false);
+  assert.ok(!item.markup(question, { struck: [], strikeoutVisible: true }).includes('ITSStemRight'));
 });

@@ -32,9 +32,12 @@
   }
 
   function tabsMarkup(data) {
-    return Object.keys(data).map(function (name) {
+    return Object.keys(data).map(function (name, index) {
       return '<button class="labTab' + (name === activeTab ? " active" : "") +
-             '" type="button" data-tab="' + esc(name) + '">' + esc(name) + '</button>';
+             '" type="button" role="tab" id="labTab-' + index + '" aria-controls="labBody"' +
+             ' aria-selected="' + (name === activeTab ? "true" : "false") +
+             '" tabindex="' + (name === activeTab ? "0" : "-1") +
+             '" data-tab="' + esc(name) + '">' + esc(name) + '</button>';
     }).join("");
   }
 
@@ -49,15 +52,16 @@
     var on = arguments.length > 2 ? !!siOn : si;
     var vis = on ? " isVisible" : "";
     return '<table id="labTable"><thead><tr>' +
-             '<th class="table-cell-header">' + activeTab + '</th>' +
+             '<th class="table-cell-header">' + esc(activeTab) + '</th>' +
              '<th class="table-cell-header2">Reference Range</th>' +
-             '<th class="table-cell-header3' + vis + '">SI Reference Intervals</th>' +
+             '<th class="table-cell-header3' + vis + '">SI Reference</th>' +
            '</tr></thead><tbody>' +
       rows.map(function (r, i) {
         var mark = hits.indexOf(i) !== -1 ? " searched" : "";
         if (r.section) {
-          return '<tr class="labSection"><td colspan="3" class="table-cell-header' + mark + '">' +
-                 esc(r.section) + '</td></tr>';
+          return '<tr class="labSection"><th class="table-cell-header' + mark + '">' +
+                 esc(r.section) + '</th><td class="table-cell-2"></td>' +
+                 '<td class="table-cell-3' + vis + '"></td></tr>';
         }
         var ind = r.indent ? "-indent1" : "";
         // r.conv/r.si are deliberately NOT escaped, unlike r.name/r.section
@@ -77,9 +81,13 @@
 
   function paint() {
     var data = root.STEP1_LABS || {};
+    var names = Object.keys(data);
+    if (names.length && !Object.prototype.hasOwnProperty.call(data, activeTab)) activeTab = names[0];
     var rows = data[activeTab] || [];
     el.querySelector("#labTabs").innerHTML = tabsMarkup(data);
-    el.querySelector("#labBody").innerHTML = tableMarkup(rows, matches(rows, query));
+    var body = el.querySelector("#labBody");
+    body.innerHTML = tableMarkup(rows, matches(rows, query));
+    body.setAttribute("aria-labelledby", "labTab-" + Math.max(0, names.indexOf(activeTab)));
   }
 
   function mount() {
@@ -87,19 +95,37 @@
     el = document.createElement("aside");
     el.id = "labsPane";
     el.hidden = true;
+    el.setAttribute("aria-label", "Lab Values");
     el.innerHTML =
       '<div class="labsHead">' +
-        '<button class="closeButton" id="labsClose" type="button" title="Close">' + icons.svg("x") + '</button>' +
-        '<input type="search" id="labSearch" placeholder="Search" aria-label="Search lab values">' +
-        '<label id="labSI"><input type="checkbox" id="labSIBox"> SI Reference Intervals</label>' +
-        '<div id="labTabs"></div>' +
+        '<div class="labCloseRow">' +
+          '<button class="closeButton" id="labsClose" type="button" title="Close" aria-label="Close Lab Values">' +
+            icons.svg("x-square-fill") +
+          '</button>' +
+        '</div>' +
+        '<div class="search-wrapper">' +
+          '<input type="search" id="labSearch" placeholder="Search" aria-label="Search lab values">' +
+          '<button class="close-icon" id="labSearchClear" type="button" aria-label="Clear lab search"></button>' +
+        '</div>' +
+        '<label id="labSI"><input type="checkbox" id="labSIBox"> <span>SI Reference Intervals</span></label>' +
+        '<div id="labTabs" role="tablist" aria-label="Lab value category"></div>' +
       '</div>' +
-      '<div id="labBody"></div>';
+      '<div id="labBody" role="tabpanel" tabindex="0"></div>';
     document.getElementById("MainContainerID").appendChild(el);
 
     el.querySelector("#labsClose").addEventListener("click", close);
     el.querySelector("#labSearch").addEventListener("input", function (e) {
-      query = e.target.value; paint();
+      query = e.target.value;
+      el.classList.toggle("hasSearch", !!query);
+      paint();
+    });
+    el.querySelector("#labSearchClear").addEventListener("click", function () {
+      query = "";
+      var input = el.querySelector("#labSearch");
+      input.value = "";
+      el.classList.remove("hasSearch");
+      paint();
+      input.focus();
     });
     el.querySelector("#labSIBox").addEventListener("change", function (e) {
       si = e.target.checked; paint();
@@ -108,19 +134,43 @@
       var b = e.target.closest(".labTab");
       if (!b) return;
       activeTab = b.dataset.tab; paint();
+      Array.prototype.find.call(el.querySelectorAll(".labTab"), function (tab) {
+        return tab.dataset.tab === activeTab;
+      }).focus();
     });
+    el.querySelector("#labTabs").addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight" && e.key !== "Home" && e.key !== "End") return;
+      var tabs = Array.prototype.slice.call(el.querySelectorAll(".labTab"));
+      var at = tabs.indexOf(e.target);
+      if (at < 0) return;
+      e.preventDefault();
+      if (e.key === "Home") at = 0;
+      else if (e.key === "End") at = tabs.length - 1;
+      else at = (at + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+      activeTab = tabs[at].dataset.tab;
+      paint();
+      el.querySelectorAll(".labTab")[at].focus();
+    });
+    document.getElementById("LabValues").setAttribute("aria-controls", "labsPane");
+    document.getElementById("LabValues").setAttribute("aria-expanded", "false");
     paint();
   }
 
   function open() {
     el.hidden = false;
     document.getElementById("MainContainerID").classList.add("labsOpen");
+    document.documentElement.classList.add("labActive");
     document.getElementById("LabValues").classList.add("open");
+    document.getElementById("LabValues").setAttribute("aria-expanded", "true");
+    el.querySelector("#labsClose").focus();
   }
   function close() {
     el.hidden = true;
     document.getElementById("MainContainerID").classList.remove("labsOpen");
+    document.documentElement.classList.remove("labActive");
     document.getElementById("LabValues").classList.remove("open");
+    document.getElementById("LabValues").setAttribute("aria-expanded", "false");
+    document.getElementById("LabValues").focus();
   }
   function toggle() { el.hidden ? open() : close(); }
 

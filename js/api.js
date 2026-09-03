@@ -12,6 +12,34 @@
   var pending = {};   // "blockId|itemId" -> accumulated patch
   var timer = null;
   var DEBOUNCE_MS = 2000;
+  var REQUEST_TIMING_KEY = "__s1RequestTiming";
+
+  function now() {
+    var clock = root.Date && typeof root.Date.now === "function" ? root.Date : Date;
+    var value = Number(clock.now());
+    return isFinite(value) ? value : Date.now();
+  }
+
+  // The session snapshot contains a server timestamp and absolute deadlines.
+  // Preserve the two client-side observations needed for an NTP-style midpoint
+  // offset without putting transport bookkeeping into JSON/localStorage or API
+  // snapshots inspected by the rest of the app.
+  function attachRequestTiming(value, startedAt, receivedAt) {
+    if (!value || typeof value !== "object") return value;
+    var timing = Object.freeze({
+      requestStartedAt: startedAt,
+      responseReceivedAt: receivedAt
+    });
+    [value, value.session].forEach(function (target) {
+      if (!target || typeof target !== "object") return;
+      try {
+        Object.defineProperty(target, REQUEST_TIMING_KEY, {
+          value: timing, enumerable: false, configurable: true
+        });
+      } catch (e) { /* fresh JSON is extensible; a frozen test stub safely falls back */ }
+    });
+    return value;
+  }
 
   function request(url, method, body) {
     var opts = { method: method, credentials: "same-origin" };
@@ -19,16 +47,45 @@
       opts.headers = { "Content-Type": "application/json" };
       opts.body = JSON.stringify(body);
     }
+    var startedAt = now();
     return root.fetch(url, opts).then(function (res) {
       if (!res.ok) throw new Error(method + " " + url + " -> " + res.status);
-      return res.json();
+      return res.json().then(function (value) {
+        return attachRequestTiming(value, startedAt, now());
+      });
     });
   }
 
   function activeBlock() { return request("/api/block", "GET"); }
   function createBlock(size) { return request("/api/block", "POST", { size: size }); }
-  function endBlock(id) { return request("/api/block/" + id + "/end", "POST"); }
-  function abandonBlock(id) { return request("/api/block/" + id + "/abandon", "POST"); }
+  function activeExamSession() { return request("/api/exam-session", "GET"); }
+  function startExamSession() { return request("/api/exam-session", "POST"); }
+  function transitionExamSession(id, action, expectedVersion) {
+    var body = { action: action };
+    if (expectedVersion != null) body.expectedVersion = expectedVersion;
+    return request("/api/exam-session/" + id + "/transition", "POST", body);
+  }
+  function createExamBlock(sessionId) {
+    return request("/api/block", "POST", { mode: "exam", sessionId: sessionId });
+  }
+  function discardPending(id) {
+    Object.keys(pending).forEach(function (key) {
+      if (key.slice(0, String(id).length + 1) === String(id) + "|") delete pending[key];
+    });
+  }
+  function endBlock(id, responses) {
+    var body = Array.isArray(responses) ? { responses: responses } : null;
+    return request("/api/block/" + id + "/end", "POST", body).then(function (out) {
+      discardPending(id);
+      return out;
+    });
+  }
+  function abandonBlock(id) {
+    return request("/api/block/" + id + "/abandon", "POST").then(function (out) {
+      discardPending(id);
+      return out;
+    });
+  }
 
   // Coalesce: answering, re-answering and then marking the same item is ONE
   // write, not three. Without this, every strikeout click is a request.
@@ -43,6 +100,16 @@
 
     if (timer) return;
     timer = root.setTimeout(function () { flush(); }, DEBOUNCE_MS);
+  }
+
+  function requeue(key, failed) {
+    // A newer local edit wins over the failed payload, but fields that were
+    // not edited again must remain queued. The next answer/mark, visibility
+    // flush, or online event retries the complete merged response.
+    var newer = pending[key], merged = {}, k;
+    for (k in failed) if (Object.prototype.hasOwnProperty.call(failed, k)) merged[k] = failed[k];
+    if (newer) for (k in newer) if (Object.prototype.hasOwnProperty.call(newer, k)) merged[k] = newer[k];
+    pending[key] = merged;
   }
 
   function flush() {
@@ -60,15 +127,19 @@
       // localStorage; losing the server copy is recoverable, an exception
       // thrown into an event handler is not.
       return request("/api/block/" + p.blockId + "/response", "PATCH", body)
-        .catch(function () { return null; });
+        .catch(function () { requeue(key, p); return null; });
     });
     return Promise.all(jobs).then(function () { return undefined; });
   }
 
   var api = {
     activeBlock: activeBlock, createBlock: createBlock, syncResponse: syncResponse,
-    endBlock: endBlock, abandonBlock: abandonBlock, flush: flush
+    activeExamSession: activeExamSession, startExamSession: startExamSession,
+    transitionExamSession: transitionExamSession, createExamBlock: createExamBlock,
+    endBlock: endBlock, abandonBlock: abandonBlock, flush: flush,
+    REQUEST_TIMING_KEY: REQUEST_TIMING_KEY
   };
+  if (root.addEventListener) root.addEventListener("online", function () { flush(); });
   root.S1 = root.S1 || {};
   root.S1.api = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

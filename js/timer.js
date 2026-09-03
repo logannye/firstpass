@@ -2,11 +2,18 @@
   "use strict";
   var handle = null, expired = false;
 
-  function tick() {
+  function tick(now) {
     var s = root.S1.state.get();
     var wasPositive = s.blockSecondsRemaining > 0;
-    s.blockSecondsRemaining = Math.max(0, s.blockSecondsRemaining - 1);
-    s.daySecondsRemaining = Math.max(0, s.daySecondsRemaining - 1);
+    // Study Mode is intentionally a local practice clock. Exam Mode is not:
+    // its values are projected from absolute, server-anchored deadlines. This
+    // keeps a throttled tab or sleeping laptop from manufacturing exam time.
+    if (s.mode === "exam" && s.examSession && root.S1.state.refreshExamClock) {
+      root.S1.state.refreshExamClock(now == null ? Date.now() : now);
+    } else {
+      s.blockSecondsRemaining = Math.max(0, s.blockSecondsRemaining - 1);
+      s.daySecondsRemaining = Math.max(0, s.daySecondsRemaining - 1);
+    }
     var justExpired = wasPositive && s.blockSecondsRemaining === 0 && !expired;
     if (justExpired) expired = true;
     return justExpired;
@@ -14,6 +21,20 @@
 
   function start(onExpire) {
     stop();
+    // Defensive boundary: a server snapshot can legitimately arrive at zero.
+    // Do not wait for a positive→zero tick that can no longer occur.
+    var initial = root.S1.state.get();
+    if (initial && initial.mode === "exam" && initial.examSession && root.S1.state.refreshExamClock) {
+      root.S1.state.refreshExamClock(Date.now());
+    }
+    if (initial && initial.blockSecondsRemaining <= 0) {
+      expired = true;
+      if (root.S1.footer && root.S1.footer.setTimes) {
+        root.S1.footer.setTimes(initial.blockSecondsRemaining, initial.daySecondsRemaining);
+      }
+      if (onExpire) onExpire();
+      return;
+    }
     handle = setInterval(function () {
       var justExpired = tick();
       var s = root.S1.state.get();
@@ -23,6 +44,7 @@
       // sitting on a question would jump back to that stale snapshot
       // instead of resuming from the second the countdown actually reached.
       root.S1.state.save();
+      if (root.S1.overviews && root.S1.overviews.refresh) root.S1.overviews.refresh();
       if (justExpired && onExpire) onExpire();
     }, 1000);
   }

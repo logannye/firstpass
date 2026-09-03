@@ -7,6 +7,128 @@
       .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
 
+  function inlineHtml(value) {
+    if (Array.isArray(value)) return value.map(inlineHtml).join("");
+    if (value == null || typeof value !== "object") return esc(value);
+    if (value.type === "break") return "<br>";
+
+    var html = esc(value.text == null ? "" : value.text);
+    // This is deliberately a fixed vocabulary. Item authors can express the
+    // typography medical questions need without ever supplying executable
+    // markup, attributes, URLs, or CSS.
+    if (value.superscript || value.type === "sup") html = "<sup>" + html + "</sup>";
+    if (value.subscript || value.type === "sub") html = "<sub>" + html + "</sub>";
+    if (value.bold || value.type === "strong") html = "<strong>" + html + "</strong>";
+    if (value.italic || value.type === "em") html = "<em>" + html + "</em>";
+    if (value.underline) html = "<u>" + html + "</u>";
+    return html;
+  }
+
+  function cellHtml(cell) {
+    if (cell && typeof cell === "object" && !Array.isArray(cell)) {
+      if (Array.isArray(cell.content)) return inlineHtml(cell.content);
+      if (Object.prototype.hasOwnProperty.call(cell, "text")) return inlineHtml(cell);
+    }
+    return inlineHtml(cell);
+  }
+
+  function tableHtml(block) {
+    var headers = Array.isArray(block.headers) ? block.headers : [];
+    var rows = Array.isArray(block.rows) ? block.rows : [];
+    var caption = block.caption ? '<caption>' + inlineHtml(block.caption) + '</caption>' : "";
+    var head = headers.length ? '<thead><tr>' + headers.map(function (cell) {
+      return '<th scope="col">' + cellHtml(cell) + '</th>';
+    }).join("") + '</tr></thead>' : "";
+    var body = '<tbody>' + rows.slice(0, 100).map(function (row) {
+      row = Array.isArray(row) ? row : [];
+      return '<tr>' + row.slice(0, 20).map(function (cell, index) {
+        var tag = block.rowHeaders && index === 0 ? "th" : "td";
+        var scope = tag === "th" ? ' scope="row"' : "";
+        return '<' + tag + scope + '>' + cellHtml(cell) + '</' + tag + '>';
+      }).join("") + '</tr>';
+    }).join("") + '</tbody>';
+    return '<div class="s1-stem-table-wrap"><table class="s1-stem-table">' +
+      caption + head + body + '</table></div>';
+  }
+
+  function chartHtml(block) {
+    var points = Array.isArray(block.values) ? block.values :
+      (Array.isArray(block.data) ? block.data : []);
+    var labels = Array.isArray(block.labels) ? block.labels : [];
+    var values = points.slice(0, 12).map(function (value) {
+      value = Number(value);
+      return isFinite(value) ? Math.max(0, value) : 0;
+    });
+    if (!values.length) return "";
+
+    var width = 440, height = 230, left = 42, top = 14, plotW = 382, plotH = 168;
+    var max = Math.max.apply(Math, values.concat([1]));
+    var title = String(block.title || "Chart");
+    var svg = '<svg viewBox="0 0 ' + width + ' ' + height + '" role="img" aria-label="' +
+      esc(block.ariaLabel || title) + '"><title>' + esc(title) + '</title>' +
+      '<path class="s1-chart-axis" d="M' + left + ' ' + top + 'V' + (top + plotH) + 'H' +
+      (left + plotW) + '"></path>';
+
+    if (block.variant === "line") {
+      var step = values.length > 1 ? plotW / (values.length - 1) : 0;
+      var coords = values.map(function (value, index) {
+        return (left + index * step).toFixed(1) + ',' + (top + plotH - value / max * plotH).toFixed(1);
+      }).join(" ");
+      svg += '<polyline class="s1-chart-line" points="' + coords + '"></polyline>' +
+        values.map(function (value, index) {
+          var x = left + index * step, y = top + plotH - value / max * plotH;
+          return '<circle class="s1-chart-point" cx="' + x.toFixed(1) + '" cy="' +
+            y.toFixed(1) + '" r="4"><title>' + esc(labels[index] || String(index + 1)) +
+            ': ' + value + '</title></circle>';
+        }).join("");
+    } else {
+      var slot = plotW / values.length;
+      var barW = Math.max(8, slot * .62);
+      svg += values.map(function (value, index) {
+        var barH = value / max * plotH;
+        var x = left + index * slot + (slot - barW) / 2;
+        var y = top + plotH - barH;
+        return '<rect class="s1-chart-bar" x="' + x.toFixed(1) + '" y="' + y.toFixed(1) +
+          '" width="' + barW.toFixed(1) + '" height="' + barH.toFixed(1) + '"><title>' +
+          esc(labels[index] || String(index + 1)) + ': ' + value + '</title></rect>';
+      }).join("");
+    }
+    svg += values.map(function (_value, index) {
+      var x = values.length === 1 ? left + plotW / 2 :
+        (block.variant === "line" ? left + index * plotW / (values.length - 1) : left + (index + .5) * plotW / values.length);
+      return '<text class="s1-chart-label" x="' + x.toFixed(1) + '" y="207" text-anchor="middle">' +
+        esc(labels[index] || String(index + 1)) + '</text>';
+    }).join("") + '</svg>';
+    return '<figure class="s1-stem-chart">' + svg +
+      (block.caption ? '<figcaption>' + inlineHtml(block.caption) + '</figcaption>' : '') + '</figure>';
+  }
+
+  function blockHtml(block) {
+    if (block == null || typeof block !== "object") return '<p>' + esc(block) + '</p>';
+    if (block.type === "table") return tableHtml(block);
+    if (block.type === "chart") return chartHtml(block);
+    if (block.type === "list") {
+      var tag = block.ordered ? "ol" : "ul";
+      var items = Array.isArray(block.items) ? block.items : [];
+      return '<' + tag + ' class="s1-stem-list">' + items.slice(0, 50).map(function (item) {
+        return '<li>' + inlineHtml(item && item.content ? item.content : item) + '</li>';
+      }).join("") + '</' + tag + '>';
+    }
+    if (block.type === "heading") {
+      return '<h3 class="s1-stem-heading">' + inlineHtml(block.content || block.text) + '</h3>';
+    }
+    return '<p>' + inlineHtml(block.content || block.text) + '</p>';
+  }
+
+  function richStemHtml(q) {
+    var blocks = q && q.stemBlocks;
+    if (!Array.isArray(blocks) && q && q.stem && typeof q.stem === "object") {
+      blocks = Array.isArray(q.stem) ? q.stem : q.stem.blocks;
+    }
+    if (!Array.isArray(blocks)) return stemHtml(q && q.stem);
+    return blocks.slice(0, 100).map(blockHtml).join("");
+  }
+
   function optionRow(q, opt, opts) {
     var struck = (opts.struck || []).indexOf(opt.label) !== -1;
     var checked = opts.answer === opt.label;
@@ -37,14 +159,21 @@
             '<span class="its-item-td ITSMCOptionLabelSeparatorCell">' +
               '<span class="ITSMCOptionLabelSeparator">.</span></span>' +
             '<span class="its-item-td ITSMCOptionTextCell">' +
-              '<span class="ITSMCOptionText">' + esc(opt.text) + '</span></span>' +
+              '<span class="ITSMCOptionText" data-annotation-root="option-' + esc(opt.label) + '">' +
+                (Array.isArray(opt.blocks) ? opt.blocks.map(blockHtml).join("") : inlineHtml(opt.text)) +
+              '</span></span>' +
           '</label>' +
         '</div>' +
         strikeCell +
       '</div></div>';
   }
 
-  function hasMedia(q) { return !!(q && q.media && q.media.src); }
+  function hasMedia(q) {
+    if (!q || !q.media) return false;
+    if (root.S1 && root.S1.media) return root.S1.media.normalize(q.media).length > 0;
+    return !!(q.media.src || (Array.isArray(q.media) && q.media.length) ||
+      (Array.isArray(q.media.items) && q.media.items.length));
+  }
 
   // Step 1 stems routinely carry a block of laboratory values, one per line,
   // set off from the prose — the driver marks those up as a table inside
@@ -75,39 +204,43 @@
   function markup(q, opts) {
     opts = opts || {};
     var icons = root.S1.icons;
-    var stem = '<div class="ITSStemText">' + stemHtml(q.stem) + '</div>';
-    if (hasMedia(q)) {
-      // .ITSStemRow is OURS, not the driver's. The driver floats .ITSStemLeft
-      // inside .its-item-td.s-ques, which works there because its sibling
-      // .markBtnContainer is position:absolute (reference/itd-item-frame.txt
-      // :2479) and so cannot be shoved sideways by the float. Ours is still
-      // in flow, so the float needs a container of its own to scope it —
-      // without one, Mark Question is pushed to the float's right and the
-      // options box lands BESIDE the exhibit instead of below it (observed,
-      // and now gated in test/item-geometry.test.mjs).
-      stem = '<div class="ITSStemRow">' +
-               '<div class="ITSStemLeft">' + stem + '</div>' +
-               '<div class="ITSStemRight"><img src="' + esc(q.media.src) +
-                 '" alt="' + esc(q.media.alt || "") + '"></div>' +
-             '</div>';
-    }
     var options = (q.options || []).map(function (o) {
       return optionRow(q, o, opts);
     }).join("");
+    var stem = '<div class="ITSStemText" data-annotation-root="stem">' + richStemHtml(q) + '</div>';
+    var optionBox = options ? '<div class="optionOutline">' + options + '</div>' : '';
+    var proceed = '<div><button id="ProceedBtn" type="button">Proceed to Next Item</button></div>';
+
+    // In the captured driver the stem, options, and Proceed button all live in
+    // ITSStemLeft; the gallery is their ITSStemRight sibling. This lets the
+    // answers continue below the stem while a tall exhibit remains alongside
+    // them, rather than forcing every answer below the image.
+    if (hasMedia(q)) {
+      stem = '<div class="ITSStemRow">' +
+               '<div class="ITSStemLeft">' + stem + optionBox + proceed + '</div>' +
+               '<div class="ITSStemRight" data-media-host>' +
+                 (root.S1.media ? root.S1.media.markup(q.media) :
+                   '<img src="' + esc(q.media.src) + '" alt="' + esc(q.media.alt || "") + '">') +
+               '</div>' +
+             '</div>';
+      optionBox = "";
+      proceed = "";
+    }
 
     return '' +
-      '<div class="markBtnContainer" tabindex="0">' +
+      '<div class="markBtnContainer">' +
         '<input type="checkbox" id="markBtn" class="markBtn"' + (opts.marked ? " checked" : "") + '>' +
-        icons.svg("flag-fill") +
-        '<span>Mark Question</span>' +
+        '<label class="markBtnLabel" for="markBtn">' + icons.svg("flag-fill") +
+          '<span>Mark Question</span></label>' +
       '</div>' +
       stem +
-      (options ? '<div class="optionOutline">' + options + '</div>' : '') +
-      '<div><button id="ProceedBtn" type="button">Proceed to Next Item</button></div>';
+      optionBox + proceed;
   }
 
   function render(container, q, opts) {
+    opts = opts || {};
     container.innerHTML = markup(q, opts);
+    container.dataset.questionId = q.id;
 
     // The driver's viewer gate is a class on the ROOT element, not on the
     // item (reference/itd-item-frame.txt:2648 — `html.hasViewer ...`), so it
@@ -119,6 +252,9 @@
     if (doc && doc.documentElement) {
       doc.documentElement.classList.toggle("hasViewer", hasMedia(q));
     }
+
+    var mediaHost = container.querySelector("[data-media-host]");
+    if (mediaHost && root.S1.media) root.S1.media.bind(mediaHost);
 
     container.querySelectorAll(".ITSMCOptionMarker").forEach(function (radio) {
       radio.addEventListener("change", function () {
@@ -140,13 +276,53 @@
       });
     });
 
+    // The testing interface always offers right-click elimination, even when
+    // the optional visible strikeout column is hidden in Settings.
+    container.querySelectorAll(".its-item-tr").forEach(function (row) {
+      row.addEventListener("contextmenu", function (event) {
+        event.preventDefault();
+        container.dispatchEvent(new CustomEvent("s1:strike",
+          { detail: { id: q.id, letter: row.dataset.letter }, bubbles: true }));
+      });
+    });
+
+    if (container.__s1AnswerByLetter) {
+      container.removeEventListener("keydown", container.__s1AnswerByLetter);
+    }
+    container.__s1AnswerByLetter = function answerByLetter(event) {
+      if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
+      var target = event.target;
+      if (target && (target.matches("textarea, select") || target.isContentEditable ||
+          (target.matches("input") && target.type !== "radio" && target.type !== "checkbox"))) return;
+      var key = String(event.key || "").toUpperCase();
+      if (!/^[A-Z]$/.test(key)) return;
+      var radio = Array.prototype.find.call(container.querySelectorAll(".ITSMCOptionMarker"),
+        function (candidate) { return String(candidate.value).toUpperCase() === key; });
+      if (!radio) return;
+      if (!radio.checked) {
+        radio.checked = true;
+        container.dispatchEvent(new CustomEvent("s1:answer",
+          { detail: { id: q.id, letter: radio.value }, bubbles: true }));
+      }
+      radio.focus();
+      event.preventDefault();
+    };
+    container.addEventListener("keydown", container.__s1AnswerByLetter);
+
+    if (root.S1.annotate && typeof root.S1.annotate.restore === "function") {
+      root.S1.annotate.restore(container, opts.highlights || opts.annotations || []);
+    }
+
     var proceed = container.querySelector("#ProceedBtn");
     if (proceed) proceed.addEventListener("click", function () {
       container.dispatchEvent(new CustomEvent("s1:next", { bubbles: true }));
     });
   }
 
-  var api = { markup: markup, render: render, esc: esc };
+  var api = {
+    markup: markup, render: render, esc: esc, inlineHtml: inlineHtml,
+    richStemHtml: richStemHtml, stemHtml: stemHtml, hasMedia: hasMedia
+  };
   root.S1 = root.S1 || {};
   root.S1.item = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

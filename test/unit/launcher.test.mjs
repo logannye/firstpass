@@ -111,8 +111,19 @@ test('the launcher carries no NBME branding, only nominative reference', () => {
 
 test('the launch button and every radio are addressable by id', () => {
   const html = launcher.markup(SPEC, 40);
+  assert.ok(html.includes('id="beginExam"'));
   assert.ok(html.includes('id="beginBlock"'));
   for (const n of launcher.SIZES) assert.ok(html.includes(`id="size${n}"`));
   // Each radio's label points at its own input, so clicking the text works.
   for (const n of launcher.SIZES) assert.ok(html.includes(`for="size${n}"`));
+});
+
+test('Exam Mode advertises the exact post-May-2026 day shape', () => {
+  const html = launcher.markup(SPEC, 40);
+  assert.match(html, /14 timed blocks of 20 items/);
+  assert.match(html, /five-minute optional tutorial/);
+  assert.match(html, /55-minute break bank/);
+  assert.match(html, /eight-hour testing day/);
+  assert.equal(launcher.EXAM_BLOCKS, 14);
+  assert.equal(launcher.EXAM_BLOCK_SIZE, 20);
 });

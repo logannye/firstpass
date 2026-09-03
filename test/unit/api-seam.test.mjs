@@ -10,8 +10,9 @@ import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 
-function loadApi(fetchImpl) {
+function loadApi(fetchImpl, nowImpl) {
   const win = { fetch: fetchImpl, setTimeout, clearTimeout };
+  if (nowImpl) win.Date = { now: nowImpl };
   new Function('window', readFileSync(join(root, 'js/api.js'), 'utf8'))(win);
   return win.S1.api;
 }
@@ -42,11 +43,52 @@ test('activeBlock gets /api/block', async () => {
   assert.equal(calls[0].method, 'GET');
 });
 
+test('Exam Mode session methods use the session routes and versioned transition payload', async () => {
+  const { calls, fake } = recorder({ ok: true, json: { session: { sessionId: 's1' } } });
+  const api = loadApi(fake);
+  await api.activeExamSession();
+  await api.startExamSession();
+  await api.transitionExamSession('s1', 'end-break', 7);
+  await api.createExamBlock('s1');
+
+  assert.deepEqual(calls, [
+    { url: '/api/exam-session', method: 'GET', body: null },
+    { url: '/api/exam-session', method: 'POST', body: null },
+    { url: '/api/exam-session/s1/transition', method: 'POST',
+      body: { action: 'end-break', expectedVersion: 7 } },
+    { url: '/api/block', method: 'POST', body: { mode: 'exam', sessionId: 's1' } },
+  ]);
+});
+
+test('session responses carry non-enumerable request midpoint observations', async () => {
+  const session = { sessionId: 's1', timing: { serverNow: '2026-09-02T16:00:00Z' } };
+  const { fake } = recorder({ ok: true, json: { session } });
+  const observations = [10_000, 12_000];
+  const api = loadApi(fake, () => observations.shift());
+  const out = await api.activeExamSession();
+  const key = api.REQUEST_TIMING_KEY;
+
+  assert.deepEqual(out[key], { requestStartedAt: 10_000, responseReceivedAt: 12_000 });
+  assert.equal(out.session[key], out[key], 'the envelope and nested session share one observation');
+  assert.equal(Object.prototype.propertyIsEnumerable.call(out, key), false);
+  assert.equal(Object.prototype.propertyIsEnumerable.call(out.session, key), false);
+  assert.equal(JSON.stringify(out).includes(key), false, 'transport timing must not leak into serialized state/API data');
+});
+
 test('endBlock posts to the block-scoped end path', async () => {
   const { calls, fake } = recorder({ ok: true, json: { results: [], score: { right: 0, total: 0 } } });
   await loadApi(fake).endBlock('abc');
   assert.equal(calls[0].url, '/api/block/abc/end');
   assert.equal(calls[0].method, 'POST');
+});
+
+test('endBlock can carry the final visible response snapshot used at automatic expiry', async () => {
+  const { calls, fake } = recorder({ ok: true, json: { mode: 'exam', ended: true } });
+  await loadApi(fake).endBlock('abc', [{ itemId: 'q1', chosen: 'F', marked: true }]);
+  assert.deepEqual(calls[0], {
+    url: '/api/block/abc/end', method: 'POST',
+    body: { responses: [{ itemId: 'q1', chosen: 'F', marked: true }] },
+  });
 });
 
 test('abandonBlock posts to the block-scoped abandon path', async () => {
@@ -85,6 +127,22 @@ test('a failed sync does not throw into the caller', async () => {
   api.syncResponse('b1', 'q01', { chosen: 'A' });
   // Must RESOLVE, not reject: a dropped network must not break a block.
   await api.flush();
+});
+
+test('a failed sync remains queued and is delivered by a later flush', async () => {
+  let attempts = 0;
+  const calls = [];
+  const api = loadApi(async (url, opts) => {
+    attempts++;
+    calls.push({ url, body: JSON.parse(opts.body) });
+    if (attempts === 1) throw new Error('offline');
+    return { ok: true, status: 200, json: async () => ({ ok: true }) };
+  });
+  api.syncResponse('b1', 'q01', { chosen: 'D' });
+  await api.flush();
+  await api.flush();
+  assert.equal(calls.length, 2, 'the dropped write must be retried');
+  assert.deepEqual(calls[1].body, { itemId: 'q01', chosen: 'D' });
 });
 
 test('flush with nothing queued is a no-op that still resolves', async () => {

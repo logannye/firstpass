@@ -6,23 +6,28 @@ A browser replica of the 2026 USMLE Step 1 in-exam interface.
 
 ## Run it
 
-Open `index.html`. No build, no server, no dependencies. You land on the
-pre-test screen, choose a block length, and click **Begin Block**.
+The production path is the authenticated Next.js application. Configure the
+Supabase variables in `.env.local`, apply the migrations, then run:
 
 ```bash
-open index.html
+npm install
+npx supabase db push
+npm run dev
 ```
 
-Or serve it over http instead (no functional difference from opening the file
-directly):
+Open `http://localhost:3000/exam`. The standalone shell can still be served
+for visual work, but API-backed blocks and Exam Mode require Next.js:
 
 ```bash
-npm start   # http://localhost:8123
+npm start   # static visual shell only, http://localhost:8123
 ```
 
 ## The pre-test screen
 
-The app opens on a launcher offering four block lengths. Its layout is taken
+The app opens on a launcher with two paths: **Exam Mode** runs the post-May 14,
+2026 day (optional five-minute tutorial, fourteen 20-item/30-minute blocks,
+55-minute shared break bank, eight-hour authoritative deadline); **Study
+Mode** offers four single-block lengths. Its layout is taken
 from the driver's own launcher, `reference/step1-orientation-01.png` — page
 ground, rule colour, section-heading colour and the 1024px column were all
 sampled from that capture (see `css/launcher.css` for the per-value
@@ -90,13 +95,11 @@ from the apportionment, and only one of the two blocks conforms.
 while the app gets a fresh one. Nothing needs to persist: a reloaded block is
 restored from its stored item ids, so resume is the same block for free.
 
-**Getting back.** A reload resumes the block in progress; the launcher only
-appears when there is none. **End Block** — the driver's own control — now
-returns there instead of replacing the page. There is also a
-*Return to Start Screen* row in the Settings menu, which is the one control in
-this replica's chrome that the real driver has no equivalent for; it is
-recorded as a divergence in `docs/FINDINGS.md`. Both paths discard the block,
-and neither disturbs your theme, zoom or strikeout setting.
+**Getting back.** A reload resumes the authoritative Exam Mode phase or the
+Study Mode block in progress. In Exam Mode, **End Block** advances to an
+authorized break (or completes the examination after block 14) and never
+reveals correctness. In Study Mode it retains the explicit result panel and a
+*Return to Start Screen* Settings row. Display preferences survive transitions.
 
 ## The question set
 
@@ -142,12 +145,13 @@ Two things this does **not** claim. First, the published percentages describe
 a whole *form* of up to 280 items, not one block — and some cells cannot even
 be represented in a 20-item block (Human Development's 1–3% admits neither 0
 items nor 1). The match holds for this 40-item set as a set; neither half
-inherits it. Second, **40 items in one 60-minute block is the pre-2026
-format.** Since 2026-05-14 a real Step 1 is fourteen 30-minute blocks of at
-most 20 items, which is what the capture this replica is built against shows
-("Item: 1 of 20", "Block Time Remaining: 29:38"). `data/questions.js` is the
-item bank; blocking is `js/state.js`'s business, and this replica still has
-only the one block.
+inherits it. Second, **40 items in one 60-minute block is the pre-2026 format
+and exists only in Study Mode.** Exam Mode uses fourteen 30-minute blocks of at
+most 20 items, matching the current form and the capture ("Item: 1 of 20",
+"Block Time Remaining: 29:38"). The compact 120-item demonstration bank is
+recycled only after unused items are exhausted, while never repeating an item
+inside one block or in consecutive blocks. A production content bank should
+contain at least 280 live items to keep an entire simulated day unique.
 
 ## Load your own questions
 
@@ -169,6 +173,15 @@ window.STEP1_QUESTIONS = [
   }
 ];
 ```
+
+Then sync the source-of-truth file into the server-side bank:
+
+```bash
+node --env-file-if-exists=.env.local tools/seed-items.mjs
+```
+
+The browser never downloads `data/questions.js`; authenticated block APIs read
+the Supabase copy so answer keys stay server-side.
 
 `system` and `competency` are what the distribution gate reads. If you replace
 the bank with your own items, either tag them the same way or drop
@@ -203,74 +216,48 @@ since the schema has no "bold data row" shape).
 
 ## What works
 
-Block length selection (10/20/30/40, clock scaled at 90s an item) ·
-item navigation · answer selection · Mark Question · per-option strikeout ·
-text highlighting · per-item notes · two-column media items · Lab Values with search, SI units and
-four tabs · draggable calculator · Settings (Resize Text 100/125/150/200%,
-Color Theme, Show/Hide Strikeout, Help) · block and day timers · Lock ·
-End Block (with distinct complete/incomplete confirmations) · Time Expired ·
-Unauthorized Break.
+Exam Mode (tutorial, 14 blocks, authorized breaks, authoritative eight-hour
+deadline, resume by phase, no scoring) · Study Mode (10/20/30/40 items and
+end-of-block results) · item/rail navigation · letter-key answers · Mark
+Question · button or right-click strikeout · persistent highlights · per-item
+notes · structured prose, tables, and charts · draggable image/audio/video
+gallery with Invert/Contrast/Zoom · Lab Values with search, SI units and four
+tabs · keyboard-enabled calculator · exact four-row Exam Mode Settings · full
+Help manual · Exam and Timing overviews · complete/incomplete End Block alerts
+· automatic Time Expired transition · locking Unauthorized Break screen.
 
-Progress persists to `localStorage` and is restored on reload.
+Local interaction state persists to `localStorage`; exam phase and timing are
+server-authoritative and restored on reload.
 
 ## What's simplified or not replicated
 
 Being direct about the gaps, rather than letting the CSS quietly stand in
 for research that was never done:
 
-- **Lock, Time Expired, and Help have no captured reference screen.**
-  `reference/` has the Lock/End Block *buttons* and Help's own DOM/CSS
-  citations, but no screenshot or captured markup of what the driver
-  actually shows once you click Lock, once time runs out, or inside the
-  full Help panel. Those three (plus both End Block confirmations) are
-  built by reusing the one dialog chrome that *is* measured (`.dialog` —
-  `#d6dcec` ground, `3px solid #004976` border, `5px` radius, from Task 12's
-  Notes/Calculator panels) rather than the driver's separate white/black
-  `.alert.modal-dialog-container` system those specific dialogs actually
-  use — see `js/modals.js`'s file-level comment for the full citation
-  trail. Help's body text is a condensed, non-verbatim summary of the
-  driver's real multi-page orientation manual.
-- **Unauthorized Break is fully measured** — both structurally
-  (`reference/itd-inline.css:1871-1904`) and visually
-  (`reference/step1-new-break.png`) — and is the one dialog kept off the
-  shared `.dialog` chrome, since the reference shows it as a genuine
-  full-viewport red screen. It's gated behind `strictProctoring` (default
-  `false`): there's no UI to turn it on, because an always-on blur trap
-  would make the app hostile to develop against and to study with on a
-  second monitor.
-- **The exhibit viewer is a column, not a viewer.** An item with `media`
-  now gets the driver's real two-column split — `.ITSStemLeft` beside
-  `.ITSStemRight`, gated on a root `hasViewer` class exactly as
-  `reference/itd-item-frame.txt:2648` gates it. What is *not* built is the
-  viewer chrome: the driver's exhibit is a draggable panel with Invert /
-  Contrast / Zoom controls that overlaps the stem text and overflows the
-  item frame (`reference/step1-new-03.png`). Ours is a plain image
-  constrained to its column. The column is the seam that viewer plugs into.
-- **`html.labActive` is deliberately not implemented.** The driver widens
-  the item column to `80vw !important` whenever Lab Values is open
-  (`reference/itd-item-frame.txt:2572-2575`) — but the one capture of that
-  state contradicts its own stylesheet: `reference/step1-new-labs.png`'s
-  stem wraps at 569–577px, which `80vw` cannot produce at any frame width
-  readable off the screenshot. Shipping the stylesheet's number would mean
-  preferring source text over a measurement that disagrees with it. The
-  same capture also puts the driver's labs pane at ~30.6% of the main
-  container against our 62/38 split. Both want one live measurement.
-- **Ending a block replaces the page content** rather than advancing to a
-  next block, since this replica has only ever had the one block.
-- No exam login, block selection, or multi-block flow — this is a single
-  block, matching the one reference capture it's built against.
-- **Text highlights are per-view, not persisted.** Selecting stem text
-  highlights it, but nothing about that highlight is written to state —
-  navigating away and back loses it, by design (`js/app.js`'s `go()` swaps
-  in a fresh render for the new item, and there is nowhere the old
-  highlight's ranges are saved to restore it from).
+- **Some dialog wording is reconstructed.** The captured materials establish
+  the Help structure and the separate alert geometry, but not every live Lock,
+  Time Expired, or End Block sentence. Their behavior and visual families are
+  reproduced; the uncaptured prose is a concise, non-verbatim reconstruction.
+- **This is not a secure testing kiosk.** Exam Mode turns on the captured
+  unauthorized-break behavior when the window blurs, but a normal web page
+  cannot provide the operating-system lockdown or proctor controls used at a
+  Prometric workstation.
+- **The demonstration bank has 120 items.** The UI can complete all fourteen
+  blocks by recycling older items after the unused pool is exhausted. Use at
+  least 280 live items for a content-unique full-day simulation.
+- **Branding and licensed test content are intentionally absent.** The shell
+  and interactions are replicated; USMLE/NBME marks and proprietary questions
+  are not.
+- **Two empirical uncertainties remain:** the driver's precise timer-warning
+  threshold and sub-percent cross-browser font/antialiasing differences in the
+  screenshot gate. Both are recorded in `docs/FINDINGS.md`.
 
 ## Tests
 
 ```bash
 npm test           # unit + shell/item/panel geometry + launcher flow
 npm run test:pixel # visual diff against the captured reference
-npm run test:all   # all six gates, in one command
+npm run test:all   # all seven stages, in one command
 ```
 
 The shell geometry gate reads its expected values from
@@ -330,13 +317,15 @@ measured independently in review: our own page, rendered identically in
 both browsers and diffed against each other, agreed to within ~1% per
 region. That means the multi-point residual this gate measures against
 `reference/` is real, not environmental, and the per-region checks now
-assert on it — `left-rail` ≤5%, `header` ≤4%, `footer` ≤2%, each roughly
-1.5x the currently-measured value (3.15% / 2.61% / 1.22%) for headroom
-against ordinary cross-run font-rendering jitter, not to hide a known gap.
+assert on it — `left-rail` ≤1%, `header` ≤4%, `footer` ≤2%, plus a Labs crop
+at ≤12%. Current residuals are 0.43% / 2.61% / 1.22% / 8.29%, leaving
+headroom against ordinary cross-run font-rendering jitter rather than hiding
+a known gap.
 See `test/pixel.test.mjs`'s file header for the full numbers and citation
 trail, and `css/shell.css`'s `#railHeading` comment for a real defect (an
 uncited `padding: 4px 0 0` pushing the rail heading ~3px low) that review
-round found and fixed, dropping `left-rail` from 4.13% to 3.15%.
+round found and fixed; restoring the driver's DOM order later reduced the
+remaining rail residual from 3.15% to 0.43%.
 
 `left-rail` keeps the most headroom: per-row pixel comparison confirms the
 heading text now matches the reference exactly, and the remaining residual

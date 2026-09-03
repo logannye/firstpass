@@ -42,8 +42,8 @@ test('items: the service key sees the bank and the browser key sees none of it',
   assert.doesNotMatch(asBrowser.body, /"answer"/, 'an answer key reached an unauthenticated reader');
 });
 
-test('blocks and responses are not readable anonymously', { skip }, async () => {
-  for (const t of ['blocks', 'responses']) {
+test('sessions, blocks, and responses are not readable anonymously', { skip }, async () => {
+  for (const t of ['exam_sessions', 'blocks', 'responses']) {
     const { rows, status, body } = await readAs(PUB, `${t}?select=*&limit=5`);
     assert.ok(status === 200 && Array.isArray(rows) && rows.length === 0,
       `${t} leaked to an anonymous reader: ${status} ${body.slice(0, 160)}`);

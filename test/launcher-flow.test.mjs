@@ -60,10 +60,114 @@ const examState = () => page.evaluate(() => ({
 
 test('a first load opens on the launcher, with the exam hidden', async () => {
   assert.deepEqual(await screens(), { launcher: true, exam: false });
+  assert.equal(await page.isVisible('#beginExam'), true, 'the full Exam Mode entry point is missing');
   const radios = await page.evaluate(() =>
     [...document.querySelectorAll('input[name="blockSize"]')].map((r) => ({ v: r.value, on: r.checked })));
   assert.deepEqual(radios.map((r) => r.v), ['10', '20', '30', '40']);
   assert.deepEqual(radios.filter((r) => r.on).map((r) => r.v), ['40'], '40 is preselected');
+});
+
+test('Exam Mode runs tutorial → timed block → authorized break → next block without revealing a score', async () => {
+  await page.click('#beginExam');
+  await page.waitForSelector('.sessionTutorial');
+  assert.equal(await page.isVisible('#mainUI'), false);
+  assert.match(await page.textContent('.sessionTutorial'), /14|Tutorial/);
+
+  await page.click('[data-session-action="finish-tutorial"]');
+  await page.waitForSelector('.ITSStemText');
+  const first = await page.evaluate(() => ({
+    mode: S1.state.get().mode,
+    count: S1.state.count(),
+    block: document.querySelector('.BlockQuestionNumber').textContent.trim(),
+    seconds: S1.state.get().blockSecondsRemaining,
+  }));
+  assert.equal(first.mode, 'exam');
+  assert.equal(first.count, 20);
+  assert.equal(first.block, 'Block: 1 of 14');
+  assert.ok(first.seconds > 0 && first.seconds <= 1800);
+
+  await page.click('#EndBlock');
+  await page.click('#modal button[data-action="end"]');
+  await page.waitForSelector('.sessionBreak');
+  assert.equal(await page.$('#blockEnded'), null, 'Exam Mode must not show Study Mode results');
+  assert.doesNotMatch(await page.textContent('.sessionBreak'), /correct|score/i);
+
+  await page.click('[data-session-action="end-break"]');
+  await page.waitForSelector('.ITSStemText');
+  assert.equal(await page.textContent('.BlockQuestionNumber'), 'Block: 2 of 14');
+});
+
+test('leaving an Exam block for break closes every floating tool and the active media viewer', async () => {
+  await page.click('#beginExam');
+  await page.waitForSelector('.sessionTutorial');
+  await page.click('[data-session-action="finish-tutorial"]');
+  await page.waitForSelector('.ITSStemText');
+
+  await page.evaluate(() => {
+    const q = Object.assign({}, S1.state.current(), {
+      media: {
+        src: 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7',
+        alt: 'transition cleanup fixture',
+      },
+    });
+    S1.item.render(document.getElementById('itemBody'), q, {
+      struck: [], strikeoutVisible: true,
+    });
+  });
+  await page.click('#Note');
+  await page.click('#Calculator');
+  await page.click('#LabValues');
+  await page.click('#TestInfoDiv');
+
+  const before = await page.evaluate(() => ({
+    notes: !document.getElementById('notes').hidden,
+    calculator: !document.getElementById('calculator').hidden,
+    labs: !document.getElementById('labsPane').hidden,
+    overview: !document.getElementById('sessionStatusContainer').hidden,
+    media: !document.querySelector('.s1-media-viewer').hidden,
+  }));
+  assert.deepEqual(before, {
+    notes: true, calculator: true, labs: true, overview: true, media: true,
+  }, 'setup must have every transient surface open');
+
+  await page.click('#EndBlock');
+  const duringConfirmation = await page.evaluate(() => ({
+    modal: !document.getElementById('modal').hidden,
+    inert: document.getElementById('mainUI').hasAttribute('inert'),
+    notes: document.getElementById('notes').hidden,
+    calculator: document.getElementById('calculator').hidden,
+    labs: document.getElementById('labsPane').hidden,
+    overview: document.getElementById('sessionStatusContainer').hidden,
+    media: document.querySelector('.s1-media-viewer').hidden,
+  }));
+  assert.deepEqual(duringConfirmation, {
+    modal: true, inert: true, notes: true, calculator: true,
+    labs: true, overview: true, media: true,
+  }, 'a blocking confirmation must close body-level tools as soon as it opens');
+  await page.click('#modal button[data-action="end"]');
+  await page.waitForSelector('.sessionBreak');
+
+  const afterState = await page.evaluate(() => ({
+    notes: document.getElementById('notes').hidden,
+    calculator: document.getElementById('calculator').hidden,
+    labs: document.getElementById('labsPane').hidden,
+    examOverview: document.getElementById('sessionStatusContainer').hidden,
+    timeOverview: document.getElementById('timeStatusContainer').hidden,
+    media: document.querySelector('.s1-media-viewer').hidden,
+  }));
+  assert.deepEqual(afterState, {
+    notes: true, calculator: true, labs: true,
+    examOverview: true, timeOverview: true, media: true,
+  });
+});
+
+test('reloading during the tutorial resumes the authoritative session phase', async () => {
+  await page.click('#beginExam');
+  await page.waitForSelector('.sessionTutorial');
+  await page.reload();
+  await page.waitForSelector('.sessionTutorial');
+  assert.equal(await page.isVisible('#launcher'), false);
+  assert.equal(await page.isVisible('#mainUI'), false);
 });
 
 // A countdown running behind the pre-test screen would spend the block before
@@ -109,6 +213,218 @@ test('Begin asks the server for the size the reader selected', async () => {
   assert.deepEqual(calls.filter((c) => c.call === 'createBlock').map((c) => c.size), [20],
     'the launcher must request exactly the selected size, once');
   assert.equal(await page.evaluate(() => S1.state.count()), 20);
+});
+
+test('one shared launcher lock prevents Exam and Study starts from racing', async () => {
+  await page.evaluate(() => {
+    window.__releaseExamStart = null;
+    const realStart = S1.api.startExamSession;
+    S1.api.startExamSession = function () {
+      window.__stubCalls.push({ call: 'heldStartExamSession' });
+      return new Promise((resolve) => {
+        window.__releaseExamStart = async function () { resolve(await realStart()); };
+      });
+    };
+
+    document.getElementById('beginExam').click();
+    // A disabled button cannot be clicked by a person, but dispatch the event
+    // directly as a second-tab/near-simultaneous delivery to gate the shared
+    // handler lock as well as the visual disabled state.
+    document.getElementById('launcher').dispatchEvent(new CustomEvent('s1:begin', {
+      detail: { size: 20 }, bubbles: true,
+    }));
+  });
+
+  assert.deepEqual(await page.evaluate(() => ({
+    examDisabled: document.getElementById('beginExam').disabled,
+    studyDisabled: document.getElementById('beginBlock').disabled,
+    heldExamCalls: window.__stubCalls.filter((c) => c.call === 'heldStartExamSession').length,
+    studyCalls: window.__stubCalls.filter((c) => c.call === 'createBlock').length,
+  })), {
+    examDisabled: true, studyDisabled: true, heldExamCalls: 1, studyCalls: 0,
+  });
+
+  await page.evaluate(() => window.__releaseExamStart());
+  await page.waitForSelector('.sessionTutorial');
+  assert.equal(await page.evaluate(() => window.__stubCalls.filter((c) => c.call === 'createBlock').length), 0,
+    'the ignored Study start must not run after the Exam promise settles');
+});
+
+test('letter shortcuts answer from non-item focus through the exam-level handler', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  const focusedBefore = await page.evaluate(() => {
+    const header = document.getElementById('InfoPanelFrameID');
+    header.tabIndex = -1;
+    header.focus();
+    return {
+      activeId: document.activeElement.id,
+      insideItem: document.getElementById('itemBody').contains(document.activeElement),
+    };
+  });
+  assert.deepEqual(focusedBefore, { activeId: 'InfoPanelFrameID', insideItem: false });
+
+  await page.keyboard.press('b');
+  const answered = await page.evaluate(() => ({
+    answer: S1.state.get().answers[S1.state.current().id],
+    checked: document.querySelector('.ITSMCOptionMarker[value="B"]').checked,
+    focused: document.activeElement.value,
+  }));
+  assert.deepEqual(answered, { answer: 'B', checked: true, focused: 'B' });
+});
+
+test('navigating away from a media item pauses the viewer before its host is detached', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+
+  const result = await page.evaluate(() => {
+    const q = Object.assign({}, S1.state.current(), {
+      media: { kind: 'audio', src: 'data:audio/wav;base64,UklGRgQAAABXQVZF', alt: 'pause fixture' },
+    });
+    S1.item.render(document.getElementById('itemBody'), q, {
+      struck: [], strikeoutVisible: true,
+    });
+    const audio = document.querySelector('audio');
+    const oldHost = document.querySelector('[data-media-host]');
+    let pauses = 0;
+    audio.pause = () => { pauses++; };
+    document.getElementById('Next').focus();
+    S1.app.go(1);
+    return { pauses, oldConnected: oldHost.isConnected, focused: document.activeElement.id };
+  });
+
+  assert.deepEqual(result, { pauses: 1, oldConnected: false, focused: 'Next' });
+});
+
+test('End Block stays blocking while pending, remains retryable on failure, and unlocks on success', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+
+  await page.evaluate(() => {
+    window.__endAttempts = 0;
+    window.__rejectFirstEnd = null;
+    S1.api.endBlock = function () {
+      window.__endAttempts++;
+      if (window.__endAttempts === 1) {
+        return new Promise((_resolve, reject) => { window.__rejectFirstEnd = reject; });
+      }
+      return Promise.resolve({ results: [], score: { right: 0, total: S1.state.count() } });
+    };
+  });
+
+  await page.click('#EndBlock');
+  await page.click('#modal button[data-action="end"]');
+  const pending = await page.evaluate(() => ({
+    modalVisible: !document.getElementById('modal').hidden,
+    busy: document.getElementById('modal').getAttribute('aria-busy'),
+    inert: document.getElementById('mainUI').hasAttribute('inert'),
+    disabled: [...document.querySelectorAll('#modal button')].every((button) => button.disabled),
+    submitting: S1.modals.isSubmitting(),
+  }));
+  assert.deepEqual(pending, {
+    modalVisible: true, busy: 'true', inert: true, disabled: true, submitting: true,
+  });
+
+  await page.evaluate(() => window.__rejectFirstEnd(new Error('fixture network failure')));
+  await page.waitForSelector('#modal .modalSubmitError');
+  const failed = await page.evaluate(() => ({
+    modalVisible: !document.getElementById('modal').hidden,
+    busy: document.getElementById('modal').getAttribute('aria-busy'),
+    inert: document.getElementById('mainUI').hasAttribute('inert'),
+    enabled: [...document.querySelectorAll('#modal button')].every((button) => !button.disabled),
+    submitting: S1.modals.isSubmitting(),
+    attempts: window.__endAttempts,
+  }));
+  assert.deepEqual(failed, {
+    modalVisible: true, busy: null, inert: true, enabled: true, submitting: false, attempts: 1,
+  });
+
+  await page.click('#modal button[data-action="end"]');
+  await page.waitForSelector('#blockEnded');
+  const succeeded = await page.evaluate(() => ({
+    modalHidden: document.getElementById('modal').hidden,
+    inert: document.getElementById('mainUI').hasAttribute('inert'),
+    ariaHidden: document.getElementById('mainUI').getAttribute('aria-hidden'),
+    submitting: S1.modals.isSubmitting(),
+    attempts: window.__endAttempts,
+  }));
+  assert.deepEqual(succeeded, {
+    modalHidden: true, inert: false, ariaHidden: 'false', submitting: false, attempts: 2,
+  });
+});
+
+test('a failed manual submission that crosses zero becomes a non-dismissible Timeout retry', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+
+  await page.evaluate(() => {
+    S1.state.get().blockSecondsRemaining = 1;
+    S1.state.get().daySecondsRemaining = 100;
+    window.__zeroEndAttempts = 0;
+    window.__rejectZeroEnd = null;
+    S1.api.endBlock = function () {
+      window.__zeroEndAttempts++;
+      if (window.__zeroEndAttempts === 1) {
+        return new Promise((_resolve, reject) => { window.__rejectZeroEnd = reject; });
+      }
+      return Promise.resolve({ results: [], score: { right: 0, total: S1.state.count() } });
+    };
+  });
+
+  await page.click('#EndBlock');
+  await page.click('#modal button[data-action="end"]');
+  await page.waitForFunction(() => S1.state.get().blockSecondsRemaining === 0);
+  await page.evaluate(() => window.__rejectZeroEnd(new Error('fixture network failure')));
+  await page.waitForSelector('#modal .modalSubmitError');
+
+  const failed = await page.evaluate(() => ({
+    kind: S1.modals.activeKind(),
+    closeActions: document.querySelectorAll('#modal [data-action="close"]').length,
+    endActions: document.querySelectorAll('#modal [data-action="end"]').length,
+    inert: document.getElementById('mainUI').hasAttribute('inert'),
+    seconds: S1.state.get().blockSecondsRemaining,
+  }));
+  assert.deepEqual(failed, {
+    kind: 'timeout', closeActions: 0, endActions: 1, inert: true, seconds: 0,
+  });
+
+  await page.click('#modal [data-action="end"]');
+  await page.waitForSelector('#blockEnded');
+  assert.equal(await page.evaluate(() => window.__zeroEndAttempts), 2);
+});
+
+test('dragged Help coordinates never leak into alert or fullscreen modal geometry', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  await page.click('#Tools');
+  await page.click('.tools-menu__item[data-action="help"]');
+  await page.evaluate(() => {
+    document.getElementById('modal').style.inset = '200px auto auto 340px';
+  });
+  await page.click('#modal .closeButton');
+
+  const geometry = await page.evaluate(() => {
+    const rect = () => {
+      const r = document.getElementById('modal').getBoundingClientRect();
+      return { x: r.x, y: r.y, width: r.width, height: r.height };
+    };
+    S1.modals.show('timeout');
+    const timeout = rect();
+    S1.modals.hide();
+    S1.modals.show('unauthorizedbreak');
+    const unauthorized = rect();
+    const inlineStyle = document.getElementById('modal').getAttribute('style');
+    S1.modals.hide();
+    return { timeout, unauthorized, inlineStyle };
+  });
+  assert.deepEqual(geometry.timeout, { x: 106, y: 61, width: 1174, height: 905 });
+  assert.deepEqual(geometry.unauthorized, { x: 0, y: 0, width: 1280, height: 1024 });
+  assert.equal(geometry.inlineStyle, null);
 });
 
 // RETARGETED. A stubbed API returns fixed items, so "two blocks differ" would
@@ -171,6 +487,83 @@ test('Settings → Return to Start Screen abandons the block and clears it', asy
   assert.deepEqual(await screens(), { launcher: true, exam: false });
 });
 
+test('Return to Start waits for server abandonment before exposing a new launcher', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+
+  await page.evaluate(() => {
+    const abandon = S1.api.abandonBlock;
+    window.__releaseAbandon = null;
+    S1.api.abandonBlock = function (id) {
+      return new Promise((resolve) => {
+        window.__releaseAbandon = async function () { resolve(await abandon(id)); };
+      });
+    };
+  });
+  await page.click('#Tools');
+  await page.click('.tools-menu__item[data-action="restart"]');
+  await page.waitForFunction(() => typeof window.__releaseAbandon === 'function');
+
+  assert.deepEqual(await page.evaluate(() => ({
+    launcher: !document.getElementById('launcher').hidden,
+    exam: !document.getElementById('mainUI').hidden,
+    inert: document.getElementById('mainUI').hasAttribute('inert'),
+    blockId: S1.state.get().blockId,
+  })), {
+    launcher: false, exam: true, inert: true, blockId: 'stub-block-1',
+  });
+
+  await page.evaluate(() => window.__releaseAbandon());
+  await page.waitForSelector('#beginBlock');
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'beginExam');
+});
+
+test('a failed Return to Start keeps the current block and reports the server failure', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  const blockId = await page.evaluate(() => S1.state.get().blockId);
+  await page.evaluate(() => {
+    S1.api.abandonBlock = async function () { throw new Error('fixture offline'); };
+  });
+
+  await page.click('#Tools');
+  await page.click('.tools-menu__item[data-action="restart"]');
+  await page.waitForSelector('#serverDown');
+
+  assert.deepEqual(await page.evaluate(() => ({
+    launcher: !document.getElementById('launcher').hidden,
+    exam: !document.getElementById('mainUI').hidden,
+    inert: document.getElementById('mainUI').hasAttribute('inert'),
+    blockId: S1.state.get().blockId,
+  })), { launcher: false, exam: true, inert: false, blockId });
+});
+
+test('Help restores Settings focus and cannot remain over a launcher transition', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  await page.click('#Tools');
+  await page.click('.tools-menu__item[data-action="help"]');
+  await page.click('#modal .closeButton');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'Tools');
+
+  await page.click('#Tools');
+  await page.click('.tools-menu__item[data-action="help"]');
+  await page.evaluate(() => {
+    document.getElementById('Tools').click();
+    document.querySelector('.tools-menu__item[data-action="restart"]').click();
+  });
+  await page.waitForSelector('#beginBlock');
+  assert.deepEqual(await page.evaluate(() => ({
+    modalHidden: document.getElementById('modal').hidden,
+    launcher: !document.getElementById('launcher').hidden,
+    focused: document.activeElement.id,
+  })), { modalHidden: true, launcher: true, focused: 'beginExam' });
+});
+
 test('End Block finishes the block, and its Return to Start Screen goes back', async () => {
   await page.check('#size10');
   await page.click('#beginBlock');
@@ -180,9 +573,17 @@ test('End Block finishes the block, and its Return to Start Screen goes back', a
   await page.click('.dialog button[data-action="end"]');
   await page.waitForSelector('#blockEnded');
 
+  assert.deepEqual(await page.evaluate(() => ({
+    railInert: document.getElementById('railNav').hasAttribute('inert'),
+    headerInert: document.getElementById('InfoPanelFrameID').hasAttribute('inert'),
+    footerInert: document.getElementById('ControlPanelFrameID').hasAttribute('inert'),
+    focused: document.activeElement.id,
+  })), { railInert: true, headerInert: true, footerInert: true, focused: 'backToStart' });
+
   await page.click('#backToStart');
   await page.waitForSelector('#beginBlock');
   assert.deepEqual(await screens(), { launcher: true, exam: false });
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'beginExam');
 
   // reference/itd-dom.html:452 — "you will not be able to revisit the
   // questions". A reload that restored the finished block would make that

@@ -85,3 +85,34 @@ test('every reference selector is either gated or explicitly excluded', () => {
   assert.deepEqual(unaccounted, [],
     `unaccounted reference selectors (gate them or add them to EXCLUDED with a reason): ${unaccounted.join(', ')}`);
 });
+
+test('rail columns use the captured answer → number → mark → note order and x positions', async () => {
+  const cells = await page.evaluate(() => {
+    const row = document.querySelector('#leftnav li[data-index="0"]');
+    return ['navans', 'navseq', 'navmark', 'navnotes'].map((name) => {
+      const r = row.querySelector('.' + name).getBoundingClientRect();
+      return { name, x: r.x, width: r.width };
+    });
+  });
+  assert.deepEqual(cells.map((cell) => cell.name), ['navans', 'navseq', 'navmark', 'navnotes']);
+  const expectedX = [1, 26, 53, 73];
+  cells.forEach((cell, i) => {
+    assert.ok(Math.abs(cell.x - expectedX[i]) < 1,
+      `${cell.name} starts at x=${cell.x.toFixed(1)}, expected ${expectedX[i]} from the captured driver CSS/DOM`);
+  });
+});
+
+test('rail rows activate with Enter and Space, not just a pointer click', async () => {
+  await page.locator('#leftnav li[data-index="1"]').focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await page.evaluate(() => S1.state.get().currentIndex), 1);
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.index), '1',
+    'the replacement current row retains focus after the rail re-renders');
+
+  // A navigation re-renders the list, so focus the new row before testing
+  // the second activation key, exactly as a keyboard user would.
+  await page.locator('#leftnav li[data-index="2"]').focus();
+  await page.keyboard.press('Space');
+  assert.equal(await page.evaluate(() => S1.state.get().currentIndex), 2);
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.index), '2');
+});

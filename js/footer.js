@@ -13,7 +13,8 @@
     var icons = root.S1.icons;
     container.innerHTML =
       '<div id="TimerDiv">' +
-        '<button id="Clock" class="clock" type="button" title="Click for more">' +
+        '<button id="Clock" class="clock" type="button" aria-controls="timeStatusContainer" ' +
+          'aria-label="Time Remaining" aria-expanded="false" title="Click for more information">' +
           '<div id="block"><span class="text">Block Time Remaining: </span>' +
             '<span id="timerText" class="timeA">--:--</span></div>' +
           '<div id="Day"><span class="text">Day Time Remaining: </span>' +
@@ -31,7 +32,8 @@
         '</button>' +
       '</div>' +
       '<div id="cpRight">' +
-        '<button id="EndBlock" class="cpButton" type="button" title="End Block">' +
+        '<button id="EndBlock" class="cpButton EndBlockIncomplete" type="button" title="End Block" ' +
+          'data-complete="false">' +
           '<div class="cpButtonIcon">' + icons.svg("x-octagon-fill") + '</div>' +
           '<div class="cpButtonText">End Block</div>' +
         '</button>' +
@@ -74,8 +76,19 @@
     timerDiv.classList.toggle("warning", blockWarning || dayWarning);
   }
 
+  function setComplete(complete) {
+    var button = document.getElementById("EndBlock");
+    if (!button) return;
+    complete = !!complete;
+    button.dataset.complete = complete ? "true" : "false";
+    button.classList.toggle("EndBlockIncomplete", !complete);
+    button.classList.toggle("EndBlockComplete", complete);
+    var icon = button.querySelector(".cpButtonIcon");
+    if (icon) icon.innerHTML = root.S1.icons.svg(complete ? "caret-right-square" : "x-octagon-fill");
+  }
+
   var api = {
-    render: render, setTimes: setTimes, fmt: fmt, isWarning: isWarning,
+    render: render, setTimes: setTimes, setComplete: setComplete, fmt: fmt, isWarning: isWarning,
     WARNING_THRESHOLD: WARNING_THRESHOLD
   };
   root.S1 = root.S1 || {};

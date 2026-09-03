@@ -122,3 +122,122 @@ test('the taller display does not push the keypad out of the dialog', async () =
   assert.ok(m.overflow < 0,
     `the bottom key row overflows #calculator by ${m.overflow.toFixed(1)}px`);
 });
+
+test('Notes and Calculator dialogs own their close controls and restore trigger focus', async () => {
+  if (await page.locator('#calculator').isHidden()) await page.click('#Calculator');
+  let relation = await page.evaluate(() => {
+    const dialog = document.getElementById('calculator');
+    const close = dialog.querySelector('.closeButton');
+    return {
+      role: dialog.getAttribute('role'),
+      labelledBy: dialog.getAttribute('aria-labelledby'),
+      titleId: dialog.querySelector('h2').id,
+      closeOwner: close.closest('[role="dialog"]')?.id,
+    };
+  });
+  assert.deepEqual(relation, {
+    role: 'dialog', labelledBy: 'calculatorTitle', titleId: 'calculatorTitle', closeOwner: 'calculator',
+  });
+  await page.click('#calculator .closeButton');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'Calculator');
+
+  await page.click('#Note');
+  relation = await page.evaluate(() => {
+    const dialog = document.getElementById('notes');
+    const close = dialog.querySelector('.closeButton');
+    return {
+      role: dialog.getAttribute('role'),
+      labelledBy: dialog.getAttribute('aria-labelledby'),
+      titleId: dialog.querySelector('h2').id,
+      closeOwner: close.closest('[role="dialog"]')?.id,
+    };
+  });
+  assert.deepEqual(relation, {
+    role: 'dialog', labelledBy: 'notesTitle', titleId: 'notesTitle', closeOwner: 'notes',
+  });
+  await page.click('#notes .closeButton');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'Note');
+});
+
+test('Lab Values stays in the middle band and scrolls independently', async () => {
+  await page.click('#LabValues');
+  const m = await page.evaluate(() => {
+    const rect = (id) => {
+      const el = document.getElementById(id);
+      const r = el.getBoundingClientRect();
+      return { x: r.x, y: r.y, width: r.width, height: r.height, bottom: r.bottom,
+               overflowY: getComputedStyle(el).overflowY,
+               scrollHeight: el.scrollHeight, clientHeight: el.clientHeight };
+    };
+    return {
+      main: rect('MainContainerID'), frame: rect('ElementDisplayFrameID'),
+      pane: rect('labsPane'), body: rect('labBody'), footer: rect('ControlPanelFrameID'),
+      search: rect('labSearch'), close: rect('labsClose'), table: rect('labTable'),
+    };
+  });
+
+  assert.ok(Math.abs(m.main.height - 905) < 1 && Math.abs(m.main.bottom - 966) < 1,
+    `middle band must remain y=61…966; got height=${m.main.height}, bottom=${m.main.bottom}`);
+  assert.ok(Math.abs(m.footer.y - 966) < 1,
+    `opening Lab Values pushed the footer to y=${m.footer.y}; it must stay at y=966`);
+  assert.ok(Math.abs(m.frame.width - 819.4) < 1,
+    `item side is ${m.frame.width.toFixed(1)}px; driver 69.8% split is 819.4px`);
+  assert.ok(Math.abs(m.pane.x - 925.4) < 1 && Math.abs(m.pane.width - 354.6) < 1,
+    `lab pane is x=${m.pane.x.toFixed(1)}, w=${m.pane.width.toFixed(1)}; expected x≈925.4, w≈354.6`);
+  assert.equal(m.body.overflowY, 'auto');
+  assert.ok(m.body.scrollHeight > m.body.clientHeight,
+    `lab table must scroll inside its ${m.body.clientHeight}px body (scrollHeight=${m.body.scrollHeight})`);
+  assert.ok(Math.abs(m.body.bottom - 966) < 1,
+    `lab scroller ends at ${m.body.bottom}; it must stop above the footer at 966`);
+
+  assert.ok(Math.abs(m.search.x - 936.4) < 1 && Math.abs(m.search.y - 120) < 1 &&
+            Math.abs(m.search.width - 154) < 1 && Math.abs(m.search.height - 21) < 1,
+    `compact search rect is ${JSON.stringify(m.search)}`);
+  assert.ok(Math.abs(m.close.x - 1240) < 1 && Math.abs(m.close.y - 67) < 1 &&
+            Math.abs(m.close.width - 25) < 1 && Math.abs(m.close.height - 25) < 1,
+    `close button rect is ${JSON.stringify(m.close)}`);
+  assert.ok(Math.abs(m.table.y - 213) < 1,
+    `lab table starts at y=${m.table.y}; reference starts at y=213`);
+});
+
+test('Lab Values provides focus, search-clear, tabs, and close behavior', async () => {
+  if (await page.locator('#labsPane').isHidden()) await page.click('#LabValues');
+  // Opening the pane hands focus to its close control, matching the supplied
+  // driver's focused-open capture.
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'labsClose');
+  assert.equal(await page.getAttribute('#LabValues', 'aria-expanded'), 'true');
+  assert.equal(await page.evaluate(() => document.documentElement.classList.contains('labActive')), true);
+
+  const rowCount = await page.locator('#labTable tbody tr').count();
+  await page.fill('#labSearch', 'sodium');
+  assert.equal(await page.locator('#labTable tbody tr').count(), rowCount,
+    'search marks matches without filtering any lab row');
+  assert.ok(await page.locator('#labTable .searched').count() > 0);
+  await page.click('#labSearchClear');
+  assert.equal(await page.inputValue('#labSearch'), '');
+  assert.equal(await page.locator('#labTable .searched').count(), 0);
+
+  await page.locator('.labTab.active').focus();
+  await page.keyboard.press('ArrowRight');
+  assert.equal(await page.locator('.labTab.active').textContent(), 'Cerebrospinal');
+  assert.equal(await page.getAttribute('.labTab.active', 'aria-selected'), 'true');
+  const tabRelation = await page.evaluate(() => {
+    const tab = document.querySelector('.labTab.active');
+    const panel = document.getElementById('labBody');
+    return {
+      tabId: tab.id,
+      controls: tab.getAttribute('aria-controls'),
+      panelRole: panel.getAttribute('role'),
+      labelledBy: panel.getAttribute('aria-labelledby'),
+    };
+  });
+  assert.equal(tabRelation.controls, 'labBody');
+  assert.equal(tabRelation.panelRole, 'tabpanel');
+  assert.equal(tabRelation.labelledBy, tabRelation.tabId);
+
+  await page.click('#labsClose');
+  assert.equal(await page.locator('#labsPane').isHidden(), true);
+  assert.equal(await page.getAttribute('#LabValues', 'aria-expanded'), 'false');
+  assert.equal(await page.evaluate(() => document.activeElement.id), 'LabValues');
+  assert.equal(await page.evaluate(() => document.documentElement.classList.contains('labActive')), false);
+});

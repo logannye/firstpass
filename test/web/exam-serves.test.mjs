@@ -41,7 +41,8 @@ test('a signed-in request gets the exam assets, with the right MIME types', { sk
   const cases = [
     ['/exam/css/tokens.css', 'text/css'],
     ['/exam/js/state.js', 'text/javascript'],
-    ['/exam/data/questions.js', 'text/javascript'],
+    ['/exam/data/step1-spec.js', 'text/javascript'],
+    ['/exam/data/labvalues.js', 'text/javascript'],
   ];
   for (const [path, type] of cases) {
     const res = await fetch(BASE + path, { headers: { cookie }, redirect: 'manual' });
@@ -50,6 +51,15 @@ test('a signed-in request gets the exam assets, with the right MIME types', { sk
     assert.match(res.headers.get('cache-control') ?? '', /private/, `${path} is not private — a shared cache could serve it to a signed-out visitor`);
     assert.ok((await res.text()).length > 100, `${path} served a suspiciously empty body`);
   }
+});
+
+test('the answer-bearing source bank stays unreachable when signed in', { skip }, async () => {
+  const cookie = await session();
+  const res = await fetch(`${BASE}/exam/data/questions.js`, {
+    headers: { cookie },
+    redirect: 'manual',
+  });
+  assert.equal(res.status, 404, `answer bank was served with status ${res.status}`);
 });
 
 test('reference/ stays unreachable even when signed in (NOTICE requires it)', { skip }, async () => {

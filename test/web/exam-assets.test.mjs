@@ -20,6 +20,47 @@ test('js resolves with the javascript MIME type', () => {
   assert.equal(r.contentType, 'text/javascript; charset=utf-8');
 });
 
+test('only the two answer-free runtime data files are public', () => {
+  for (const name of ['labvalues.js', 'step1-spec.js']) {
+    const r = resolveAsset(['data', name]);
+    assert.match(r.absPath, new RegExp(`data/${name.replace('.', '\\.')}$`));
+    assert.equal(r.contentType, 'text/javascript; charset=utf-8');
+  }
+});
+
+test('answer-bearing bank fixtures cannot be resolved as exam assets', () => {
+  for (const path of [
+    ['data', 'questions.js'],
+    ['data', 'QUESTIONS.js'],
+    ['data', '.', 'questions.js'],
+    ['data', 'question-bank.json'],
+    ['data', 'questions-copy.js'],
+    ['data', 'seed-items.json'],
+  ]) {
+    assert.equal(resolveAsset(path), null, `${path.join('/')} should be private`);
+  }
+});
+
+test('exam image, audio, and video media use browser-safe MIME types', () => {
+  const cases = [
+    [['img', 'radiograph.jpeg'], 'image/jpeg'],
+    [['img', 'histology.webp'], 'image/webp'],
+    [['media', 'heart.mp3'], 'audio/mpeg'],
+    [['media', 'breath-sounds.ogg'], 'audio/ogg'],
+    [['media', 'echo.mp4'], 'video/mp4'],
+    [['media', 'exam.webm'], 'video/webm'],
+  ];
+
+  for (const [path, contentType] of cases) {
+    assert.equal(resolveAsset(path)?.contentType, contentType);
+  }
+});
+
+test('media directories cannot smuggle executable or answer data', () => {
+  assert.equal(resolveAsset(['media', 'question-bank.json']), null);
+  assert.equal(resolveAsset(['img', 'payload.js']), null);
+});
+
 test('directory traversal is refused', () => {
   assert.equal(resolveAsset(['..', 'package.json']), null);
   assert.equal(resolveAsset(['css', '..', '..', '.env.local']), null);

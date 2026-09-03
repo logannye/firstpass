@@ -34,8 +34,12 @@ function makeDialogEnv() {
   const deleteBtn = makeButtonStub();
   const noteBox = { value: '', focused: false, focus() { noteBox.focused = true; } };
   let appendCalls = 0;
+  const attributes = {};
   const dialogEl = {
     hidden: true,
+    innerHTML: '',
+    setAttribute(name, value) { attributes[name] = String(value); },
+    getAttribute(name) { return attributes[name] ?? null; },
     querySelector(sel) {
       if (sel === '.closeButton') return closeBtn;
       if (sel === '.saveandclose') return saveBtn;
@@ -44,7 +48,10 @@ function makeDialogEnv() {
       return null;
     },
   };
-  const noteButtonEl = { classList: makeClassList() };
+  const noteButtonEl = {
+    classList: makeClassList(), focused: false,
+    focus() { noteButtonEl.focused = true; },
+  };
   global.document = {
     createElement() { return dialogEl; }, // notes.js creates exactly one div
     body: { appendChild() { appendCalls++; } },
@@ -101,6 +108,11 @@ test('mount() builds the dialog once, hidden, and appends it exactly once even i
 
   assert.equal(env.getAppendCalls(), 1, 'a second mount() must not re-append the dialog');
   assert.equal(env.dialogEl.hidden, true, 'the dialog starts hidden');
+  assert.equal(env.dialogEl.getAttribute('role'), 'dialog');
+  assert.equal(env.dialogEl.getAttribute('aria-labelledby'), 'notesTitle');
+  assert.match(env.dialogEl.innerHTML, /<h2 id="notesTitle">Notepad<\/h2>/);
+  assert.doesNotMatch(env.dialogEl.innerHTML, /class="modal-dialog"[^>]*role="dialog"/,
+    'the dialog role belongs on the outer element that also contains the close button');
 });
 
 test('opening the dialog loads the current item\'s note into the textarea', () => {
@@ -276,6 +288,7 @@ test('the close (X) button discards unsaved text without touching stored state',
   assert.equal(state._notes.q1, 'original', 'closing via X must not call setNote');
   assert.equal(state._setNoteCalls.length, 0);
   assert.equal(syncRailCalls, 0, 'closing without saving does not need to touch the rail');
+  assert.equal(env.noteButtonEl.focused, true, 'closing Notes restores focus to its toolbar trigger');
 });
 
 test('toggle() opens when hidden and closes when open', () => {
