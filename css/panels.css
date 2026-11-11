@@ -336,16 +336,62 @@ html.white-on-black .calcKey:focus         { outline: 2px solid cornflowerblue; 
 }
 #MainContainerID.labsOpen #ElementDisplayFrameID { flex: 0 0 69.8%; min-width: 0; }
 
+/* ---- the panel itself ----
+   Everything from here to the end of the Lab Values rules is the driver's
+   own stylesheet for this frame, carried over rule for rule and scoped
+   under #labsPane, with js/labs.js emitting the frame's own element
+   structure. It was arrived at by REBUILDING the frame — the captured
+   stylesheet plus the captured DOM, rendered at the frame's size — and
+   comparing every box with this panel's; test/labs-driver.test.mjs does
+   that comparison on every run. An earlier version restated the rules by
+   hand and drifted: a different typeface, a 15px line box where the
+   driver's is 15.68px, indents lost to a more specific padding rule.
+
+   Three nested boxes, as in the driver:
+     #labsPane  = .exhibitScrollWrapper — white, 1px black border
+                  (reference/itd-inline.css:2183). In reference/
+                  step1-new-labs.png the border is at x=925 and x=1278,
+                  y=62 and y=965. The 1px right margin is the driver's
+                  1281px #mainUI overhanging the viewport, same as the
+                  header's (css/shell.css). The top is 2px because the
+                  content band's own top rule at y=61 runs on above the
+                  wrapper in the capture, and this pane starts at y=61.
+     .labFrame  = the iframe (`.frame { width: 99.7% }`, itd-inline.css:440
+                  — 351px here, leaving the 1px white strip at x=1277) and
+                  its <body>: margin 20px 20px 20px 0, 12pt/1.4 text.
+     #labBody   = .container, taken out of flow below the header block. */
 #labsPane {
-  flex: 1 1 30.2%; min-width: 0; min-height: 0; height: 100%;
-  display: flex; flex-direction: column;
-  border-left: 1px solid #000; background: var(--ground); color: var(--ink); overflow: hidden;
+  flex: 1 1 30.2%; min-width: 0; min-height: 0;
+  box-sizing: border-box; height: 100%; margin: 0 1px 0 0;
+  border: 1px solid #000; border-top-width: 2px; background: #fff; overflow: hidden;
 }
 #labsPane[hidden] { display: none; }
-.labsHead { flex: 0 0 auto; padding: 0; position: relative; background: var(--ground); }
-.labCloseRow { height: 48px; text-align: right; }
+html.white-on-black #labsPane {
+  /* itd-inline.css:2490 — only top and bottom are drawn in this theme. */
+  background: #000; border-color: var(--dark-accent) transparent;
+}
+
+/* The driver ships no box-sizing reset; this project does (css/shell.css:1).
+   Undo it inside the panel so the driver's widths and paddings mean what
+   they meant there. Buttons and checkboxes are border-box in every browser's
+   own stylesheet, so they stay that way; so does #labsPane itself, whose
+   height has to include its border to end where the capture's does. */
+#labsPane * { box-sizing: content-box; }
+#labsPane button, #labsPane input[type="checkbox"] { box-sizing: border-box; }
+
+.labFrame {
+  position: relative; width: 99.7%; height: 100%; overflow: hidden;
+  container: labs / inline-size;
+  background: #fff; color: #000; text-align: left;
+  font: normal normal normal 12pt/1.4 "Arial Unicode MS", Arial_for_NBME, Arial, Helvetica, "Lucida Sans Unicode", "Trebuchet MS", sans-serif;
+}
+html.white-on-black .labFrame { background: #000; color: #fff; }
+
+.toppanel { margin: 20px 20px 0 0; background: #fff; }
+html.white-on-black .toppanel { background: transparent; }
+.labCloseRow { text-align: right; padding-bottom: 25px; }
 #labsClose {
-  position: absolute; top: 6px; right: 15px; z-index: 1;
+  position: absolute; top: 6px; right: 15px; z-index: 997;
   width: 25px; height: 25px; margin: 0; padding: 1px;
   border: 1px solid var(--chrome); border-radius: 5px;
   background: var(--chrome); color: #fff; cursor: pointer;
@@ -357,42 +403,39 @@ html.white-on-black #labsClose { background: #000; border-color: #fff; }
 html.white-on-black #labsClose svg { fill: #fff; }
 html.white-on-black #labsClose:focus { outline-color: #fff; }
 
-.search-wrapper {
-  box-sizing: border-box; width: 200px; height: 41px; margin: 0;
-  display: block; position: relative; padding: 10px;
-}
-/* The captured iframe's input has no `.search-box` class, so the generic
-   pill rule in its stylesheet does not apply. Its rendered 153x21 native
-   field is visible at x=936,y=120 in reference/step1-new-labs.png. */
-#labSearch {
-  position: relative; width: 154px; height: 21px; margin: 0; padding: 1px 2px;
-  border: 1px solid #767676; border-radius: 2px; outline: 0;
-  background: #fff; color: #000; font: 13.3333px Arial, sans-serif;
-}
-#labSearch:focus { outline: 2px solid Highlight; outline: 2px solid -webkit-focus-ring-color; }
-/* reference/itd-panels.txt:6388 — html.white-on-black #searchText (the
-   driver's own id for this field) {background:black;color:white;border:1px
-   solid white}. */
+.search-wrapper { position: relative; padding: 10px; width: 200px; margin: 0; display: inline-block; }
+/* The captured input carries no class, so the stylesheet's `.search-box`
+   pill never applies: it is the browser's own text field, untouched. Revert
+   to exactly that rather than restating it. */
+#labSearch { all: revert; }
+/* reference/itd-panels.txt — html.white-on-black #searchText. */
 html.white-on-black #labSearch { background: #000; color: #fff; border: 1px solid #fff; }
 .close-icon {
-  position: absolute; left: 139px; top: 10px; width: 25px; height: 21px;
-  margin: 0; padding: 0; border: 1px solid transparent; background: transparent;
-  display: none; cursor: pointer;
+  position: absolute; padding: 10px; margin-left: -30px;
+  border: 1px solid transparent; background-color: transparent;
+  display: none; vertical-align: middle; outline: 0; cursor: pointer;
 }
 .close-icon:after {
   content: "X"; display: block; width: 15px; height: 15px;
-  position: absolute; z-index: 1; inset: 2px auto auto 4px;
-  color: #000; font: 12px/15px Arial, sans-serif; text-align: center;
+  position: absolute; z-index: 1; top: 2px; bottom: 0; margin: auto; padding: 2px;
+  border-radius: 50%; text-align: center; color: #000;
+  font-weight: normal; font-size: 12px; cursor: pointer;
 }
-#labsPane.hasSearch .close-icon { display: block; }
+#labsPane.hasSearch .close-icon { display: inline-block; }
 html.white-on-black .close-icon:after { color: #fff; }
 
-#labSI {
-  display: block; height: 21px; margin: 0; padding: 0;
-  white-space: nowrap; font-size: 16px; line-height: 21px;
+/* The frame's stylesheet makes this a block at `max-width: 380px` — which is
+   the frame's own width, so a container query here, not a media query. At
+   1280 the frame is 351px and the checkbox sits on its own line. */
+#labSI { white-space: nowrap; display: block; }
+#labSIBox { all: revert; }
+#labSI label { font-size: .7em; }
+#labBody { height: calc(100% - 150px); }
+@container labs (min-width: 380.01px) {
+  #labSI { display: inline; }
+  #labBody { height: calc(100% - 129px); }
 }
-#labSIBox { margin: 3px 3px 3px 4px; vertical-align: middle; }
-#labSI span { font-size: .7em; vertical-align: middle; }
+
 
 /* ---- modals (js/modals.js): End Block, Lock, Time Expired, Help ----
    #modal itself inherits .dialog's shared background/border/radius
@@ -487,63 +530,88 @@ html.white-on-black #modal .modalButtons button:not(.yesBtn):not(.noBtn):hover {
 #blockEnded { padding: 60px; text-align: center; flex: 1 1 auto; }
 #ElementDisplayFrameID[hidden] { display: none; }
 
-/* The Lab Values iframe has its own compact tab rules, separate from the
-   outer driver's larger Exhibit Tabs component. These values are from the
-   iframe block at reference/itd-panels.txt:6367-6387 and the 1280x1024
-   reference capture. */
+/* The tab strip is the frame's own <ul>, not the outer driver's larger
+   Exhibit Tabs component. The 4px gaps are the whitespace between the
+   inline-flex items, as in the capture — js/labs.js emits it. */
 #labTabs {
-  display: flex; gap: 4px; height: 23px; margin: 19px 0 0; padding: 0 0 0 9px;
-  white-space: nowrap; list-style: none;
+  list-style: none; color: #000; display: block; white-space: nowrap;
+  margin: 16px 0 0; padding: 0 0 0 9px;
 }
 .labTab {
-  display: inline-flex; align-items: center; box-sizing: border-box;
-  height: 23px; margin: 0; padding: 2px 5px; cursor: pointer;
-  border: 1px solid #bbc; border-radius: 5px 5px 0 0;
-  background: #fff; color: #000; font: normal .7em Arial, sans-serif;
+  font-size: .7em; display: inline-flex; border: 1px solid #bbc; border-collapse: collapse;
+  padding: 2px 5px; border-top-left-radius: 5px; border-top-right-radius: 5px; cursor: pointer;
 }
-.labTab:hover { background: #eee; }
-.labTab.active { background: var(--panel); color: #000; font-weight: 700; border-bottom-color: var(--panel); }
+/* Bold, per the stylesheet — and drawn regular wherever "Arial Unicode MS"
+   is installed, because that family has no bold face. The capture shows the
+   regular weight for exactly that reason. */
+.labTab.active { font-weight: bold; background-color: #d7dced; }
 html.white-on-black .labTab { background-color: #000; color: #fff; }
 html.white-on-black .labTab.active { background-color: #fff; color: #000; }
 
-#labBody { flex: 1 1 auto; min-height: 0; overflow: auto; }
-#labTable { width: 100%; border-collapse: collapse; background-color: var(--panel); } /* :6377, --panel == #d7dced */
-/* No driver dark-theme rule overrides the table's own background — line
-   6377's `html.default table {background-color:#D7DCED}` is scoped to
-   html.default only, and no html.white-on-black counterpart exists in this
-   frame. On measured evidence the table simply has no background-color of
-   its own in dark theme, letting the black page canvas (html.white-on-black
-   body{background-color:black}, :6392) show through — reproduced here as
-   transparent against #labsPane's own var(--ground), not as an invented
-   hex. */
+/* `.container { position: fixed; width: 100%; overflow: auto }` in the frame:
+   out of flow, so it starts where the header block ends but spans the full
+   frame width, past the body's 20px right margin. */
+#labBody { position: absolute; left: 0; width: 100%; overflow: auto; background-color: #d7dced; }
+html.white-on-black #labBody { background-color: transparent; }
+
+/* The capture was taken with classic scrollbars, which is also what the
+   testing-centre workstations draw: a 15px gutter that narrows the table to
+   336px and decides where every value wraps. An overlay scrollbar (the macOS
+   default) would give the table those 15px back and re-wrap it, so the
+   gutter is drawn here rather than left to the OS. Colours and insets read
+   off reference/step1-new-labs.png at x=1262..1276. */
+#labBody::-webkit-scrollbar { width: 15px; height: 15px; }
+#labBody::-webkit-scrollbar-track {
+  background: #fafafa; border-left: 1px solid #e8e8e8; border-right: 1px solid #ededed;
+}
+#labBody::-webkit-scrollbar-thumb {
+  background: #c1c1c1; background-clip: padding-box;
+  border: solid transparent; border-width: 3px 3px 3px 4px; border-radius: 7px;
+}
+html.white-on-black #labBody::-webkit-scrollbar-track { background: #2b2b2b; border-color: #3d3d3d; }
+html.white-on-black #labBody::-webkit-scrollbar-thumb { background-color: #6b6b6b; }
+
+/* No width: the driver's table is shrink-to-fit and only fills the frame
+   because its longest values do. cellspacing/cellpadding come from the
+   table's own attributes (data/labvalues.js) — only Serum has them, so the
+   other three tabs keep the browser's 2px cell spacing, as in the driver. */
+#labTable { background-color: #d7dced; border-collapse: separate; }
+/* No dark-theme background of its own in the frame (the rule is scoped to
+   html.default), so the black page shows through. */
 html.white-on-black #labTable { background-color: transparent; }
 
-.table-cell-header  { font-size: .7em; font-weight: bold; width: 200px; vertical-align: top; padding-left: 3px; text-align: left; } /* :6358 */
-.table-cell-header2,
-.table-cell-header3 { font-size: .7em; font-weight: bold; text-align: center; vertical-align: top; } /* :6359-6360 */
-.table-cell-1 { font-size: .7em; width: 200px; vertical-align: top; padding-left: 3px; } /* :6361 */
-.table-cell-2,
-.table-cell-3 { font-size: .7em; vertical-align: top; } /* :6362-6363 */
-.table-cell-1-indent1,
-.table-cell-2-indent1 { font-size: .7em; padding-left: 20px; vertical-align: top; } /* :6364-6365 */
-#labTable th, #labTable td { line-height: 15px; }
-#labTable th { padding: 5px; }
 #labTable td { padding: 2px; }
-#labTable th.table-cell-header {
-  box-sizing: content-box; width: 200px; padding: 5px 5px 5px 3px;
-}
-#labTable td.table-cell-1 {
-  box-sizing: content-box; width: 200px; padding-right: 2px;
-}
+.table-cell-header  { font-size: .7em; font-weight: bold; width: 200px; vertical-align: top; padding-left: 3px; }
+.table-cell-header2 { font-size: .7em; font-weight: bold; text-align: center; vertical-align: top; }
+.table-cell-header3 { font-size: .7em; font-weight: bold; text-align: center; vertical-align: top; }
+.table-cell-1 { font-size: .7em; width: 200px; vertical-align: top; padding-left: 3px; }
+.table-cell-2 { font-size: .7em; vertical-align: top; }
+.table-cell-3 { font-size: .7em; vertical-align: top; }
+/* These two must out-rank `#labTable td { padding: 2px }` above the way they
+   do in the driver, where that rule is a bare `td` — at plain class
+   specificity the indent was silently overridden and every sub-row sat
+   flush left. */
+#labTable .table-cell-1.table-cell-1 { padding-left: 3px; }
+#labTable .table-cell-header.table-cell-header { padding-left: 3px; }
+#labTable .table-cell-1-indent1,
+#labTable .table-cell-2-indent1 { font-size: .7em; padding-left: 20px; vertical-align: top; }
 #labTable td { border-top: 1px solid #bbc; }
 html.white-on-black #labTable td { border-top-color: #fff; }
 
 /* The SI column is present in every row but hidden until #intervals is
-   checked. reference/itd-panels.txt:6374-6375. */
+   checked. */
 #labTable tr td:nth-child(3), #labTable tr th:nth-child(3) { display: none; }
 #labTable tr td:nth-child(3).isVisible,
 #labTable tr th:nth-child(3).isVisible { display: block; }
 
-/* Search marks matches in place; it never removes rows.
-   reference/itd-panels.txt:6380. */
+/* Ionic charges and exponents: the driver's inline style, verbatim
+   (`font-size:7pt;left:1pt;font-family:Arial, Verdana, 'MS Sans Serif';
+   position:relative;top:-3pt`, +3pt for subscripts). */
+.labRaised, .labLowered {
+  font-size: 7pt; left: 1pt; font-family: Arial, Verdana, 'MS Sans Serif'; position: relative;
+}
+.labRaised { top: -3pt; }
+.labLowered { top: 3pt; }
+
+/* Search marks matches in place; it never removes rows. */
 .searched { text-decoration: yellow underline; text-decoration-thickness: 4px; }

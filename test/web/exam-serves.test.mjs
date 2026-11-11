@@ -26,12 +26,48 @@ const skip = !haveEnv && 'Supabase env not set';
 test('a signed-in request gets the real exam app', { skip }, async () => {
   const cookie = await session();
 
-  const res = await fetch(`${BASE}/exam`, { headers: { cookie }, redirect: 'manual' });
-  assert.equal(res.status, 200, `/exam returned ${res.status} to a signed-in request`);
+  // The bare path redirects: index.html's relative asset URLs only resolve
+  // under /exam/, so serving the HTML at /exam itself renders a blank page.
+  const bare = await fetch(`${BASE}/exam`, { headers: { cookie }, redirect: 'manual' });
+  assert.equal(bare.status, 307, `/exam returned ${bare.status} to a signed-in request`);
+  // Same origin, not merely the same path: a redirect to another host loses
+  // the session cookie and lands a signed-in user on the login page.
+  const pageUrl = new URL(bare.headers.get('location'), BASE);
+  assert.equal(pageUrl.href, `${BASE}/exam/index.html`);
+
+  const res = await fetch(pageUrl, { headers: { cookie }, redirect: 'manual' });
+  assert.equal(res.status, 200, `${pageUrl.pathname} returned ${res.status} to a signed-in request`);
 
   const html = await res.text();
   for (const marker of ['InfoPanelFrameID', 'ElementDisplayFrameID', 'railHeading', 'S1.app.start']) {
     assert.ok(html.includes(marker), `served HTML is missing ${marker}`);
+  }
+});
+
+// The test above proves the HTML is served; the allowlist test below proves
+// some assets are served. Neither proves the page can LOAD its assets: /exam
+// once returned the HTML with 200 while every stylesheet and script it named
+// 404'd, because the relative URLs resolved outside /exam/. Resolve each one
+// the way a browser does — against the URL the page actually ends up at.
+test('every stylesheet and script the exam page names loads from where the page is', { skip }, async () => {
+  const cookie = await session();
+
+  const page = await fetch(`${BASE}/exam`, { headers: { cookie } });
+  assert.equal(page.status, 200);
+  assert.equal(new URL(page.url).href, `${BASE}/exam/index.html`,
+    `/exam ended up at ${page.url} — off-origin or on the login page, not the exam`);
+  const html = await page.text();
+
+  const refs = [
+    ...[...html.matchAll(/<link[^>]+href="([^"]+)"/g)].map((m) => m[1]),
+    ...[...html.matchAll(/<script[^>]+src="([^"]+)"/g)].map((m) => m[1]),
+  ];
+  assert.ok(refs.length >= 10, `expected the page to name its assets, found ${refs.length}`);
+
+  for (const ref of refs) {
+    const url = new URL(ref, page.url);
+    const res = await fetch(url, { headers: { cookie }, redirect: 'manual' });
+    assert.equal(res.status, 200, `${ref} resolved to ${url.pathname} and returned ${res.status}`);
   }
 });
 
