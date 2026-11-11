@@ -3,6 +3,8 @@
     "what": "USMLE Step 1 published test specifications — the percentage ranges the exam is built to.",
     "url": "https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications",
     "retrieved": "2026-08-18",
+    "reverified": "2026-11-10",
+    "reverified_note": "Systems and competencies tables re-read 2026-11-10: every row and range unchanged. The disciplines table differs from the first record — see its own _changed note.",
     "note": "Unlike everything else in reference/, this file is not captured NBME markup — it is the published content specification, recorded here so data/questions.js's mix can be gated against a citable source instead of a hand-typed constant. The USMLE program states percentages are subject to change at any time; re-fetch the page before trusting this after a content-outline update."
   },
 
@@ -19,8 +21,13 @@
       "blocks": 14,
       "minutesPerBlock": 30,
       "maxItemsPerBlock": 20,
-      "maxItemsTotal": 280
+      "maxItemsTotal": 280,
+      "sessionHours": 8,
+      "minBreakMinutes": 55,
+      "tutorialMinutes": 5
     },
+    "reverified": "2026-11-10",
+    "reverified_note": "Re-read 2026-11-10. For the current structure the page states fourteen 30-minute blocks in one 8-hour session, at most 20 questions per block, a minimum of 55 minutes of break time and a 5-minute optional tutorial. It states NO overall item maximum for this structure; maxItemsTotal 280 here is 14 x 20, an upper bound by arithmetic, not a published figure (the pre-2026 structure's 280 WAS stated). The page does not mention unscored/pretest items or pass/fail scoring.",
     "note": "reference/step1-new-03.png shows 'Item: 1 of 20' and 'Block Time Remaining: 29:38', i.e. the capture this replica is built against is a post-2026-05-14 form: a 30-minute, 20-item block."
   },
 
@@ -48,16 +55,71 @@
   },
 
   "disciplines": {
-    "_note": "Table 3 of the specifications, recorded for completeness but DELIBERATELY NOT GATED. The USMLE states Step 1 items are written to be integrative and many are classified to more than one discipline, so these ranges sum to well over 100% and do not form a partition. A question set cannot be balanced against them without deciding, per item, how many disciplines it counts toward — a judgement this project has no captured basis for.",
-    "pathology":                { "min": 45, "max": 55 },
-    "physiology":               { "min": 30, "max": 40 },
-    "gross-anatomy-embryology": { "min": 10, "max": 20 },
-    "microbiology":             { "min": 10, "max": 20 },
-    "pharmacology":             { "min": 10, "max": 20 },
-    "behavioral-sciences":      { "min": 10, "max": 15 },
-    "biochemistry-nutrition":   { "min": 5,  "max": 15 },
-    "histology-cell-biology":   { "min": 5,  "max": 15 },
-    "immunology":               { "min": 5,  "max": 15 },
-    "genetics":                 { "min": 5,  "max": 10 }
+    "_note": "Table 3 of the specifications ('Step 1 Discipline Specifications'), recorded for completeness but DELIBERATELY NOT GATED as a partition. The page states: 'Step 1 test items are deliberately designed to be integrative; many items are classified to more than one discipline. Totals add up to greater than 100%.' An item can therefore count toward several rows, and each row is a share of ALL items that touch that discipline.",
+    "_changed": "Re-read 2026-11-10: the table has ELEVEN rows, with Nutrition (15-20) and Biochemistry (5-15) listed separately. The 2026-08-18 record in this file had ten rows with a single 'Biochemistry & Nutrition 5-15'. Either the page changed or the first transcription merged two rows; the page was read twice on 2026-11-10 by an automated fetch and gave the same eleven rows both times. Worth one look by eye at the source URL before any authoring target is hung on the Nutrition row.",
+    "pathology":                { "label": "Pathology",                  "min": 45, "max": 55 },
+    "physiology":               { "label": "Physiology",                 "min": 30, "max": 40 },
+    "nutrition":                { "label": "Nutrition",                  "min": 15, "max": 20 },
+    "gross-anatomy-embryology": { "label": "Gross Anatomy & Embryology", "min": 10, "max": 20 },
+    "microbiology":             { "label": "Microbiology",               "min": 10, "max": 20 },
+    "pharmacology":             { "label": "Pharmacology",               "min": 10, "max": 20 },
+    "behavioral-sciences":      { "label": "Behavioral Sciences",        "min": 10, "max": 15 },
+    "biochemistry":             { "label": "Biochemistry",               "min": 5,  "max": 15 },
+    "histology-cell-biology":   { "label": "Histology & Cell Biology",   "min": 5,  "max": 15 },
+    "immunology":               { "label": "Immunology",                 "min": 5,  "max": 15 },
+    "genetics":                 { "label": "Genetics",                   "min": 5,  "max": 10 }
+  },
+
+  "itemFormat": {
+    "_source": {
+      "what": "How Step 1 items are built, as the USMLE program describes it. Statements here are either quoted or closely paraphrased from the page; nothing is a statistic unless the page gives one.",
+      "url": "https://www.usmle.org/exam-resources/step-1-materials/step-1-test-question-formats",
+      "retrieved": "2026-11-10"
+    },
+    "format": "single-best-answer",
+    "formatQuote": "A single patient-centered vignette is associated with one question followed by four or more response options.",
+    "onlyFormatDescribed": true,
+    "minOptions": 4,
+    "maxOptions": null,
+    "maxOptionsNote": "No maximum is stated. The sample items on the page have 5 or 6 options (one runs A-F).",
+    "optionLabels": "lettered (i.e., A, B, C, D, E)",
+    "oneBestAnswerQuote": "Other options may be partially correct, but there is only ONE BEST answer.",
+    "graphicsQuote": "A portion of the questions involves interpretation of graphic or pictorial materials.",
+    "graphicsShare": null,
+    "audio": "The page says its interactive sample experience 'includes items with associated audio findings'. It does not say what share of live items carry audio.",
+    "tabularOptions": "The page's example item presents its options as a lettered table of arrows (increase / decrease / no change) across several variables.",
+    "unansweredCountsWrong": true,
+    "strategyQuotes": [
+      "Try to generate an answer and then look for it in the response option list.",
+      "If unsure about an answer, it is better to guess since unanswered questions are automatically counted as wrong answers."
+    ],
+    "competencyRule": "Each test question is constructed to assess one of the competencies listed in Table 2. (From the content-outline page.)",
+    "notPublished": [
+      "the distribution of option counts (how many items have 4, 5, 6 ... options)",
+      "the share of items with an image, a table, or audio",
+      "vignette length",
+      "the frequency of each kind of closing question (diagnosis, mechanism, next step ...)",
+      "patient age, sex or care-setting mix",
+      "how many items are unscored",
+      "any per-block content mix: the published ranges describe a whole form"
+    ]
+  },
+
+  "itemWriting": {
+    "_source": {
+      "what": "NBME item-writing guidance for one-best-answer items — the house rules real items are written to. These are construction rules, not frequencies.",
+      "document": "NBME Item-Writing Guide (Constructing Written Test Questions for the Health Sciences)",
+      "url": "https://www.nbme.org/educators/item-writing-guide",
+      "retrieved": "2026-11-10",
+      "confidence": "Summarised from secondary copies and guides that restate the NBME rules, not read from the current NBME edition itself. Check the guide before treating any wording here as NBME's."
+    },
+    "rules": {
+      "cover-the-options": "The vignette and closing question should be answerable with the options hidden.",
+      "closed-lead-in": "The closing question is a focused, closed question (Which of the following is the most likely ...), not an open 'which is true'.",
+      "homogeneous-options": "All options belong to one category (all diagnoses, all mechanisms, all drugs) or lie on one continuum.",
+      "no-negative-stems": "Avoid EXCEPT / NOT / LEAST constructions.",
+      "no-cueing": "The key must not stand out by length, specificity, grammar or repeated words from the vignette.",
+      "option-order": "Options go in alphabetical or logical (e.g. numeric) order."
+    }
   }
 }
