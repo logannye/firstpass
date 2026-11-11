@@ -292,8 +292,13 @@ html.white-on-black #Next .cpButtonIcon svg { fill: var(--dark-accent); }
      inset from the viewport edge is 2px. At 3px every tool button sat 1px
      left of the capture (#Tools x=1205 against 1206). */
 #TopControlPanelFrameID { display: flex; align-items: flex-start; margin-right: 2px; gap: 5.625px; }
-.cpButton.open .cpButtonIcon { outline: 2px solid #fff; }
-html.white-on-black .cpButton.open .cpButtonIcon { outline-color: var(--dark-accent); }
+/* reference/itd-inline.css:2254 and :2501. This is the whole of the "pressed"
+   look in reference/step1-new-labs.png: the pointer is still over the button
+   it just clicked. The driver has no separate open state — the icon measures
+   30px (x=986..1015) with the panel open and with it shut, so the 2px white
+   outline this file used to draw around an open panel's icon was invented. */
+.cpButton:not(:disabled):hover { outline: 1px solid #000; background-color: var(--hover-dark); z-index: 999; }
+html.white-on-black .cpButton:not(:disabled):hover { outline: 1px solid #fff; background-color: transparent; }
 
 /* ---- footer ---- */
 footer#ControlPanelFrameID {

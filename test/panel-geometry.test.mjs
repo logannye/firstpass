@@ -182,18 +182,25 @@ test('Lab Values stays in the middle band and scrolls independently', async () =
     `opening Lab Values pushed the footer to y=${m.footer.y}; it must stay at y=966`);
   assert.ok(Math.abs(m.frame.width - 819.4) < 1,
     `item side is ${m.frame.width.toFixed(1)}px; driver 69.8% split is 819.4px`);
-  assert.ok(Math.abs(m.pane.x - 925.4) < 1 && Math.abs(m.pane.width - 354.6) < 1,
-    `lab pane is x=${m.pane.x.toFixed(1)}, w=${m.pane.width.toFixed(1)}; expected x≈925.4, w≈354.6`);
+  // The numbers below were first written from the panel as it then stood and
+  // were each 1-3px off the capture; they are now read off reference/
+  // step1-new-labs.png itself (wrapper border at x=925 and x=1278, y=965;
+  // search field ink at x=936..1088, y=120..140; close button at x=1237,
+  // y=69 inside its focus ring). test/labs-driver.test.mjs holds the whole
+  // panel to the driver; this test is about the BAND — that opening the panel
+  // neither moves the footer nor lets the table grow the page.
+  assert.ok(Math.abs(m.pane.x - 925.4) < 1 && Math.abs(m.pane.x + m.pane.width - 1279) < 1,
+    `lab pane is x=${m.pane.x.toFixed(1)}, right=${(m.pane.x + m.pane.width).toFixed(1)}; expected x≈925.4, right≈1279`);
   assert.equal(m.body.overflowY, 'auto');
   assert.ok(m.body.scrollHeight > m.body.clientHeight,
     `lab table must scroll inside its ${m.body.clientHeight}px body (scrollHeight=${m.body.scrollHeight})`);
-  assert.ok(Math.abs(m.body.bottom - 966) < 1,
-    `lab scroller ends at ${m.body.bottom}; it must stop above the footer at 966`);
+  assert.ok(Math.abs(m.body.bottom - 965) < 1,
+    `lab scroller ends at ${m.body.bottom}; it must stop at the wrapper's bottom border, y=965`);
 
-  assert.ok(Math.abs(m.search.x - 936.4) < 1 && Math.abs(m.search.y - 120) < 1 &&
-            Math.abs(m.search.width - 154) < 1 && Math.abs(m.search.height - 21) < 1,
+  assert.ok(Math.abs(m.search.x - 936) < 1 && Math.abs(m.search.y - 120) < 1 &&
+            Math.abs(m.search.width - 153) < 1 && Math.abs(m.search.height - 21) < 1,
     `compact search rect is ${JSON.stringify(m.search)}`);
-  assert.ok(Math.abs(m.close.x - 1240) < 1 && Math.abs(m.close.y - 67) < 1 &&
+  assert.ok(Math.abs(m.close.x - 1237) < 1 && Math.abs(m.close.y - 69) < 1 &&
             Math.abs(m.close.width - 25) < 1 && Math.abs(m.close.height - 25) < 1,
     `close button rect is ${JSON.stringify(m.close)}`);
   assert.ok(Math.abs(m.table.y - 213) < 1,
