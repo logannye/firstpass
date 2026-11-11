@@ -1,0 +1,237 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { ContactEmail, LegalPage, type LegalSection } from '@/components/site/Legal';
+import { LEGAL } from '@/lib/site/legal';
+
+export const metadata: Metadata = {
+  title: 'Privacy policy',
+  description: 'What firstpass collects when you use it, why, and what you can do about it.',
+};
+
+// Every statement of fact below describes the code as it is. If the site
+// starts storing something new, sending something new to the server, or using
+// a new outside service, this page changes in the same commit.
+// test/unit/legal.test.mjs checks the claims it can.
+const sections: LegalSection[] = [
+  {
+    id: 'what-we-collect',
+    title: 'What we collect',
+    body: (
+      <>
+        <h3>Your account</h3>
+        <p>
+          Your email address and a password. The password is stored only as a scrambled value (a hash)
+          by our sign-in provider. We cannot read it and nobody can look it up.
+        </p>
+        <p>
+          We do not check that an email address belongs to the person who registers it. Use an address
+          you control: it is the only way to reset your password, and the address we answer privacy
+          requests at.
+        </p>
+
+        <h3>Your practice record</h3>
+        <p>When you practice, we store on our servers:</p>
+        <ul>
+          <li>the study blocks and exam days you start, and when each began and ended;</li>
+          <li>which questions were in each block;</li>
+          <li>the answer you chose for each question, and whether you marked it;</li>
+          <li>where you are in an unfinished exam day, including the time left on its clocks.</li>
+        </ul>
+
+        <h3>What stays in your browser</h3>
+        <p>
+          Your notes, highlights, struck-out answers and display settings, along with a working copy of
+          the block you are in, are kept in your browser&rsquo;s storage on your own device. They are
+          not sent to us. Clearing your browser&rsquo;s site data removes them.
+        </p>
+
+        <h3>Technical records</h3>
+        <p>
+          Like every website, the services that host firstpass keep a log of requests: your IP address,
+          your browser type, the page or file asked for, and the time. Sign-ins are recorded the same
+          way.
+        </p>
+
+        <h3>What we do not collect</h3>
+        <p>
+          We do not ask for your name, your school, your exam date or any payment details. The site
+          carries no advertising, no analytics trackers and no social media buttons.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: 'cookies',
+    title: 'Cookies',
+    body: (
+      <>
+        <p>firstpass sets only the cookies it needs to work:</p>
+        <ul>
+          <li>sign-in cookies, which keep you signed in as you move between pages;</li>
+          <li>
+            one cookie that lasts up to an hour after you ask for a password reset, so the emailed link
+            takes you to the page where you choose a new password.
+          </li>
+        </ul>
+        <p>There are no advertising or tracking cookies, which is why you are not shown a cookie banner.</p>
+      </>
+    ),
+  },
+  {
+    id: 'how-we-use-it',
+    title: 'How we use it',
+    body: (
+      <>
+        <ul>
+          <li>To run the service: sign you in, resume a block or exam day you left, and score a study block.</li>
+          <li>To send the emails an account needs, such as a password reset link. We do not send marketing email.</li>
+          <li>To keep the service working and secure: finding faults, and spotting and stopping abuse.</li>
+          <li>
+            To improve the questions. We may study answers across all accounts together to find questions
+            that are flawed, ambiguous, or far easier or harder than intended.
+          </li>
+        </ul>
+        <p>We do not sell your information, and we do not share it with anyone for advertising.</p>
+      </>
+    ),
+  },
+  {
+    id: 'who-handles-it',
+    title: 'Who else handles it',
+    body: (
+      <>
+        <p>Two companies process data for us so that firstpass can run. They act on our instructions.</p>
+        <ul>
+          <li>
+            <strong>Supabase</strong> runs our sign-in service and database. Your account and practice
+            record are stored there, in {LEGAL.dataLocation}. It also sends our account emails.
+          </li>
+          <li>
+            <strong>Vercel</strong> hosts the website and keeps the request logs described above.
+          </li>
+        </ul>
+        <p>Beyond those two, we share personal information only in these cases:</p>
+        <ul>
+          <li>when the law requires it, for example in response to a valid court order;</li>
+          <li>
+            if firstpass is transferred to a new operator, in which case your account moves with it and
+            this policy keeps applying until you are told otherwise.
+          </li>
+        </ul>
+      </>
+    ),
+  },
+  {
+    id: 'how-long',
+    title: 'How long we keep it',
+    body: (
+      <>
+        <p>
+          We keep your account and your practice record until you ask us to delete your account.
+          Deleting an account deletes its blocks, answers and exam days with it.
+        </p>
+        <p>
+          Request logs are kept by our hosting and database providers for a limited period that they
+          set, and are then deleted.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: 'your-choices',
+    title: 'Your choices',
+    body: (
+      <>
+        <p>
+          You can ask us for a copy of the information we hold about you, ask us to correct it, or ask
+          us to delete your account. Write to <ContactEmail /> from the email address on your account,
+          so we know the request is yours. We answer within {LEGAL.responseDays} days.
+        </p>
+        <p>
+          You can change your password at any time from your dashboard, and you can remove what is
+          stored in your browser by clearing the site&rsquo;s data.
+        </p>
+        <p>
+          Depending on where you live, the law may give you further rights over your personal
+          information. We honor these requests wherever you live, and we will not treat you differently
+          for making one.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: 'security',
+    title: 'Security',
+    body: (
+      <>
+        <p>
+          All traffic to firstpass is encrypted in transit. The database enforces that an account can
+          read only its own practice record, and the answer key is never sent to your browser before a
+          block has ended.
+        </p>
+        <p>
+          No system is perfectly secure. If you find a weakness, please tell us at <ContactEmail /> so
+          we can fix it.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: 'age',
+    title: 'Age',
+    body: (
+      <p>
+        firstpass is for adults preparing for a medical licensing exam. You must be at least{' '}
+        {LEGAL.minimumAge} to have an account, and we do not knowingly collect information from anyone
+        younger. If you believe a child has created an account, write to us and we will delete it.
+      </p>
+    ),
+  },
+  {
+    id: 'where',
+    title: 'Where your information is held',
+    body: (
+      <p>
+        firstpass is run from {LEGAL.dataLocation}, and your information is stored there. If you use
+        firstpass from another country, your information is transferred to and processed in{' '}
+        {LEGAL.dataLocation}.
+      </p>
+    ),
+  },
+  {
+    id: 'changes',
+    title: 'Changes to this policy',
+    body: (
+      <p>
+        When this policy changes, the date at the top changes with it. If a change affects how we use
+        information we already hold about you, we will say so on the site or by email before it takes
+        effect.
+      </p>
+    ),
+  },
+  {
+    id: 'contact',
+    title: 'Contact',
+    body: (
+      <p>
+        Questions about this policy or about your information: <ContactEmail />. The rules for using
+        firstpass are in the <Link href="/terms">terms of use</Link>.
+      </p>
+    ),
+  },
+];
+
+export default function Privacy() {
+  return (
+    <LegalPage
+      title="Privacy policy"
+      intro={
+        <p>
+          firstpass is a practice tool for the USMLE Step 1 exam. This page says what we collect when
+          you use it, why, and what you can do about it.
+        </p>
+      }
+      sections={sections}
+    />
+  );
+}

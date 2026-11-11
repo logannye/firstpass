@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useActionState } from 'react';
 import { Field, Notice, PasswordField, SubmitButton } from '@/components/site/FormControls';
 import { signUp, type SignupState } from './actions';
@@ -30,6 +31,12 @@ export function SignupForm() {
       <Field label="Email" name="email" type="email" required autoComplete="email" defaultValue={email} key={email || 'email'} autoFocus />
       <PasswordField required minLength={12} autoComplete="new-password" hint="At least 12 characters." />
       <SubmitButton pendingLabel="Creating account…">Create account</SubmitButton>
+      <p className="text-sm leading-relaxed text-muted">
+        By creating an account you agree to the{' '}
+        <Link href="/terms" className="font-semibold text-chrome underline-offset-4 hover:underline">terms of use</Link>{' '}
+        and the{' '}
+        <Link href="/privacy" className="font-semibold text-chrome underline-offset-4 hover:underline">privacy policy</Link>.
+      </p>
     </form>
   );
 }
