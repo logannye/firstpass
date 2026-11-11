@@ -64,8 +64,8 @@ const countBy = (field) => QUESTIONS.reduce((acc, q) => {
 // The bank, not a block. js/blockplan.js draws blocks of 10/20/30/40 from it;
 // what is asserted here is that the BANK itself is proportioned, so that every
 // draw starts from a conformant population.
-test('the bank is 184 items', () => {
-  assert.equal(QUESTIONS.length, 184);
+test('the bank is 280 items', () => {
+  assert.equal(QUESTIONS.length, 280);
 });
 
 // Every system must hold enough items to fill its seats in the largest block,
@@ -276,7 +276,13 @@ test('no two items in the same system share a keyed answer', () => {
   const clashes = [];
   for (const q of QUESTIONS) {
     const answer = q.options.find((o) => o.label === q.answer);
-    const key = `${q.system}|${norm(answer.text)}`;
+    // An arrow-table key is only arrows, which norm() erases, and the same
+    // arrows under different column headings are different facts. Such an
+    // item is identified by its headings plus its raw cells instead.
+    const identity = q.optionHeaders
+      ? `${q.optionHeaders.map(norm).join('/')}=${answer.text}`
+      : norm(answer.text);
+    const key = `${q.system}|${identity}`;
     if (seen.has(key)) clashes.push(`${seen.get(key)} and ${q.id}: "${answer.text}" (${q.system})`);
     seen.set(key, q.id);
   }
@@ -341,9 +347,15 @@ test('options are ordered alphabetically, or numerically where numeric', () => {
   const wrong = [];
   for (const q of QUESTIONS) {
     if (q.optionHeaders) continue;                             // arrow tables keep a logical order
-    const texts = q.options.map((o) => o.text.replace(/^[^A-Za-z0-9]+/, ''));
+    const texts = q.options.map((o) => o.text);
     if (texts.every((t) => /^[-−]?\d/.test(t))) continue;      // numeric options keep numeric order
-    const sorted = [...texts].sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
+    // The official sample items order options by their first letter: a leading
+    // numeral or Greek letter is skipped ("5α-Reductase" files under R), and
+    // numbers inside an option compare as numbers ("Interleukin-4" before
+    // "Interleukin-12"). Ties fall back to the whole text.
+    const strip = (t) => t.replace(/^[^A-Za-z]+/, '');
+    const nat = (a, b) => a.toLowerCase().localeCompare(b.toLowerCase(), 'en', { numeric: true });
+    const sorted = [...texts].sort((a, b) => nat(strip(a), strip(b)) || nat(a, b));
     if (texts.join('|') !== sorted.join('|')) wrong.push(q.id);
   }
   assert.deepEqual(wrong, [], `options not in alphabetical order: ${wrong.join(', ')}`);
