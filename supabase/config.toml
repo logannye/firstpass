@@ -244,6 +244,9 @@ double_confirm_changes = true
 # If enabled, users need to confirm their email address before signing in.
 # Off since 2026-11-11: sign-up signs the visitor straight in. The built-in email
 # sender allows two emails an hour, which could not carry public sign-up.
+# While this is off an email address is NOT proof of who holds the account: do not
+# enable a sign-in provider that links accounts by email, and grant nothing by
+# email address or domain. test/web/signup-open.test.mjs holds the first of those.
 enable_confirmations = false
 # If enabled, users will need to reauthenticate or have logged in recently to change their password.
 secure_password_change = false

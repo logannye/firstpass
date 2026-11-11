@@ -62,6 +62,17 @@ test('a new account is signed in at once, with no confirmation email', { skip },
   }
 });
 
+// With confirmation off, an address is not proof of who holds the account. A
+// provider that signs in by a verified email (Google, Apple, ...) would be
+// linked to an existing account with the same address, so whoever registered
+// that address first with a password could be handed someone else's sign-in.
+// Email and password must stay the only way in until confirmation is back on.
+test('no other sign-in provider is on while addresses are unconfirmed', { skip }, async () => {
+  const s = await settings();
+  const on = Object.entries(s.external ?? {}).filter(([, v]) => v).map(([k]) => k).sort();
+  if (s.mailer_autoconfirm) assert.deepEqual(on, ['email'], `providers on with confirmation off: ${on.join(', ')}`);
+});
+
 // `[auth.email] enable_signup = false` in supabase/config.toml does not close
 // sign-up: it switches the email provider off, and every password sign-in
 // then fails with `email_provider_disabled`. That happened on the live
