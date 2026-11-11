@@ -415,6 +415,347 @@ function spinalCord() {
 }
 
 // ---------------------------------------------------------------------------
+// Second set (q321 onward). A few more primitives first: a spline as a path
+// string so it can be stroked more than once, and a seeded generator so that
+// scattered points are the same on every run.
+// ---------------------------------------------------------------------------
+const splineD = (pts) => {
+  let d = 'M' + n(pts[0][0]) + ' ' + n(pts[0][1]);
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)];
+    d += 'C' + [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6, p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6, p2[0], p2[1]].map(n).join(' ');
+  }
+  return d;
+};
+const stroke = (d, o = {}) =>
+  `<path d="${d}" fill="${o.fill || 'none'}" stroke="${o.stroke || '#000'}" stroke-width="${o.w || 2}" stroke-linecap="${o.cap || 'butt'}" stroke-linejoin="round"${o.dash ? ` stroke-dasharray="${o.dash}"` : ''}/>`;
+const dot = (x, y, r = 3) => `<circle cx="${n(x)}" cy="${n(y)}" r="${r}" fill="#000"/>`;
+const ellipse = (cx, cy, rx, ry, o = {}) =>
+  `<ellipse cx="${n(cx)}" cy="${n(cy)}" rx="${rx}" ry="${ry}" fill="${o.fill || '#fff'}" stroke="${o.stroke || '#000'}" stroke-width="${o.w ?? 1.5}"/>`;
+const rounded = (x, y, w, h, r, o = {}) =>
+  `<rect x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(h)}" rx="${r}" fill="${o.fill || '#fff'}" stroke="#000" stroke-width="${o.w ?? 1.2}"/>`;
+const letter = (x, y, s) => text(x, y, s, { bold: true, size: 17 });
+const random = (seed) => { let s = seed >>> 0; return () => { s = (Math.imul(s, 1664525) + 1013904223) >>> 0; return s / 4294967296; }; };
+const gaussian = (u) => () => { const a = Math.sqrt(-2 * Math.log(1 - u())); return a * Math.cos(2 * Math.PI * u()); };
+
+// Simultaneous left ventricular and aortic pressures over two beats.
+function pressureTracings() {
+  const ax = axes({ x: { min: 0, max: 1.6, ticks: range(0, 1.6, 0.4) }, y: { min: 0, max: 180, ticks: range(0, 180, 20) },
+    xLabel: 'Time (seconds)', yLabel: 'Pressure (mm Hg)' });
+  const lv = [[0, 22], [0.03, 32], [0.05, 47], [0.09, 110], [0.13, 146], [0.18, 158], [0.23, 152], [0.29, 128], [0.33, 106], [0.36, 60], [0.39, 24], [0.42, 9], [0.46, 8], [0.55, 12], [0.65, 16], [0.74, 20]];
+  const ao = [[0, 47], [0.05, 47], [0.09, 108], [0.13, 144], [0.18, 157], [0.23, 151], [0.29, 127], [0.33, 106], [0.36, 98], [0.4, 89], [0.48, 74], [0.56, 62], [0.66, 53], [0.74, 49]];
+  const two = (beat, end) => [...beat, ...beat.map(([t, p]) => [t + 0.8, p]), [1.6, end]].map(([t, p]) => [ax.tx(t), ax.ty(p)]);
+  return doc(520, 360, [...ax.frame, stroke(splineD(two(ao, 47)), { w: 2, dash: '7 5' }), stroke(splineD(two(lv, 22)), { w: 2.2 }),
+    key(ax.tx(0.4), ax.ty(172), [['Left ventricle', null], ['Aorta', '7 5']])]);
+}
+
+// Pacemaker potentials at two rates: the same action potential, with the slow
+// diastolic depolarization taking 0.6 s in one recording and 0.3 s in the other.
+function nodalPotentials() {
+  const w = 540, h = 390, left = 74, pw = 440, top = 30, panelH = 130, gap = 46;
+  const tx = (t) => left + t / 3 * pw;
+  const cycle = (T) => (t) => {
+    const u = t % T, rise = T - 0.2;
+    if (u < rise) return -60 + 20 * (u / rise) ** 1.15;
+    if (u < rise + 0.07) { const x = (u - rise) / 0.07; return -40 + 50 * x * x * (3 - 2 * x); }
+    return -25 + 35 * Math.cos(Math.PI * (u - rise - 0.07) / 0.13);
+  };
+  const out = [];
+  [['Before', 0.8], ['After', 0.5]].forEach(([label, T], i) => {
+    const y0 = top + i * (panelH + gap), ty = (v) => y0 + (20 - v) / 100 * panelH, fn = cycle(T);
+    out.push(line(left, y0, left, y0 + panelH), line(left, y0 + panelH, left + pw, y0 + panelH));
+    for (const v of [0, -30, -60]) out.push(line(left - 5, ty(v), left, ty(v), { w: 1 }), text(left - 9, ty(v) + 4, v < 0 ? '−' + -v : v, { anchor: 'end' }));
+    out.push(text(left + 8, y0 - 10, label, { anchor: 'start' }));
+    out.push(path(range(0, 600, 1).map((k) => [tx(k / 200), ty(fn(k / 200))]), { w: 1.8 }));
+    for (const t of range(0, 3, 1)) out.push(line(tx(t), y0 + panelH, tx(t), y0 + panelH + 5, { w: 1 }), text(tx(t), y0 + panelH + 19, t));
+  });
+  out.push(text(left + pw / 2, h - 10, 'Time (seconds)'), text(18, top + panelH + gap / 2, 'Membrane potential (mV)', { rotate: -90 }));
+  return doc(w, h, out);
+}
+
+// Bicarbonate against pH with three PCO2 isobars from the Henderson-Hasselbalch
+// equation, a normal point and five lettered points.
+function acidBase() {
+  const phs = range(7.0, 7.8, 0.1);
+  const ax = axes({ w: 540, h: 400, x: { min: 7.0, max: 7.8, ticks: phs }, y: { min: 0, max: 48, ticks: range(0, 48, 8) },
+    xLabel: 'Arterial pH', yLabel: 'Plasma bicarbonate concentration (mEq/L)', xTickLabels: phs.map((v) => v.toFixed(1)) });
+  const iso = (p) => (ph) => 0.03 * p * 10 ** (ph - 6.1);
+  const out = [...ax.frame];
+  for (const [p, to, lx, ly] of [[80, 7.4, 7.33, 46.6], [40, 7.7, 7.635, 46.6], [20, 7.8, 7.79, 32.6]]) {
+    out.push(curve(ax, iso(p), 7.0, to, 60, { w: 1.6 }), text(ax.tx(lx), ax.ty(ly), `PCO₂ = ${p} mm Hg`, { anchor: 'end', size: 12 }));
+  }
+  const points = [['N', 7.40, 24, 12, 16], ['A', 7.21, 27, 11, 16], ['B', 7.38, 34, 13, 5], ['C', 7.29, 12, 13, 5], ['D', 7.55, 21, 13, 5], ['E', 7.50, 36, 13, 5]];
+  for (const [label, ph, hco3, dx, dy] of points) out.push(dot(ax.tx(ph), ax.ty(hco3), 4.5), letter(ax.tx(ph) + dx, ax.ty(hco3) + dy, label));
+  return doc(540, 400, out);
+}
+
+// A schematic nephron and collecting duct with five lettered sites.
+function nephron() {
+  const w = 470, h = 420;
+  const thick = [10, 6], thin = [5, 2];
+  const parts = [
+    [[[390, 52], [390, 402]], [15, 10]],
+    [[[136, 80], [160, 64], [184, 84], [204, 62], [226, 80], [240, 106], [218, 122], [198, 142], [214, 162], [214, 200], [214, 252]], thick],
+    [[[214, 252], [214, 300], [214, 350], [226, 370], [242, 378], [258, 370], [270, 350], [270, 290]], thin],
+    [[[270, 290], [270, 200], [270, 112]], thick],
+    [[[270, 112], [280, 92], [300, 84], [314, 104], [332, 112], [344, 92], [360, 86], [372, 104], [388, 132]], thick],
+  ];
+  const out = [line(30, 232, 440, 232, { w: 1, dash: '3 5', stroke: '#666' }),
+    text(34, 224, 'Cortex', { anchor: 'start', size: 12 }), text(34, 248, 'Medulla', { anchor: 'start', size: 12 }),
+    line(58, 64, 96, 74, { w: 3 }), line(58, 96, 96, 86, { w: 3 }), circle(110, 80, 27, { w: 2 }), circle(110, 80, 17, { fill: '#bbb', w: 1.2 })];
+  for (const [pts, [outer]] of parts) out.push(stroke(splineD(pts), { w: outer, cap: 'round' }));
+  for (const [pts, [, inner]] of parts) out.push(stroke(splineD(pts), { w: inner, stroke: '#fff', cap: 'round' }));
+  const site = (px, py, lx, ly, tx, ty, s) => [line(px, py, lx, ly, { w: 1.2 }), letter(tx, ty, s)].join('\n');
+  out.push(site(204, 55, 204, 30, 204, 24, 'A'), site(210, 310, 178, 310, 166, 316, 'B'), site(277, 200, 308, 200, 320, 206, 'C'),
+    site(352, 79, 352, 50, 352, 44, 'D'), site(399, 320, 428, 320, 440, 326, 'E'));
+  return doc(w, h, out);
+}
+
+// Clearance of a secreted substance falls toward the filtration rate as its
+// carrier saturates; inulin clearance does not change.
+function renalClearance() {
+  const ax = axes({ x: { min: 0, max: 100, ticks: range(0, 100, 20) }, y: { min: 0, max: 700, ticks: range(0, 700, 100) },
+    xLabel: 'Plasma concentration of substance X (mg/dL)', yLabel: 'Renal clearance (mL/min)' });
+  const x = (p) => 125 + 1 / ((1 / 525) ** 4 + (p / 5250) ** 4) ** 0.25;
+  return doc(520, 360, [...ax.frame, curve(ax, () => 125, 1, 100, 2, { w: 2, dash: '7 5' }), curve(ax, x, 1, 100, 198, { w: 2.2 }),
+    key(ax.tx(52), ax.ty(660), [['Substance X', null], ['Inulin', '7 5']])]);
+}
+
+// A blot: lanes of bands placed by size on a logarithmic scale, with a marker
+// lane and its sizes written beside it.
+function blot({ lanes, markers, unit, min, max }) {
+  const w = 400, h = 380, gx = 96, gw = 290, top = 60, gh = 300;
+  const ty = (s) => top + 26 + (Math.log(max) - Math.log(s)) / (Math.log(max) - Math.log(min)) * (gh - 44);
+  const lx = (i) => gx + 50 + i * 95;
+  const out = [rect(gx, top, gw, gh, { fill: '#f1f1f1', w: 1.2 }), text(gx - 8, top - 6, unit, { anchor: 'end', size: 12 })];
+  for (const s of markers) out.push(text(gx - 8, ty(s) + 4, s, { anchor: 'end', size: 12 }));
+  [['Size markers', markers.map((s) => [s, '#555', 3])], ...lanes].forEach(([label, bands], i) => {
+    const words = label.split(' ');
+    words.forEach((s, k) => out.push(text(lx(i), top - 8 - (words.length - 1 - k) * 15, s, { size: 12 })));
+    out.push(rect(lx(i) - 26, top + 5, 52, 6, { w: 1 }));
+    for (const [size, shade, thickness] of bands) out.push(rect(lx(i) - 26, ty(size) - thickness / 2, 52, thickness, { fill: shade, w: 0 }));
+  });
+  return doc(w, h, out);
+}
+function southernBlot() {
+  return blot({ unit: 'kb', min: 1.8, max: 26, markers: [23, 9.4, 6.6, 4.4, 2.3],
+    lanes: [['Granulocytes', [[18, '#000', 7]]], ['Lymph node', [[18, '#555', 6], [7.5, '#000', 7]]]] });
+}
+function northernBlot() {
+  return blot({ unit: 'kb', min: 0.4, max: 5, markers: [4, 3, 2, 1.5, 1, 0.5],
+    lanes: [['Thyroid', [[1.0, '#000', 7]]], ['Brain', [[1.3, '#000', 7]]]] });
+}
+
+// Two dot plots on four-decade logarithmic axes. The control has one
+// population; the other sample has that population and a second one that is
+// low on both axes.
+function flowCytometry() {
+  const w = 570, h = 320, size = 200, top = 44;
+  const u = random(331), g = gaussian(u);
+  const pow = (x, y, d, anchor) => `<text x="${n(x)}" y="${n(y)}" text-anchor="${anchor}" font-size="12">10<tspan dy="-5" font-size="9">${d}</tspan></text>`;
+  const panel = (left, title, clusters) => {
+    const tx = (v) => left + v / 4 * size, ty = (v) => top + size - v / 4 * size;
+    const out = [rect(left, top, size, size, { w: 1.5 }), text(left + size / 2, top - 14, title)];
+    for (let d = 0; d <= 4; d++) {
+      out.push(line(tx(d), top + size, tx(d), top + size + 5, { w: 1 }), pow(tx(d), top + size + 20, d, 'middle'));
+      out.push(line(left - 5, ty(d), left, ty(d), { w: 1 }), pow(left - 12, ty(d) + 5, d, 'end'));
+    }
+    out.push(line(tx(1.8), top, tx(1.8), top + size, { w: 1, dash: '4 4' }), line(left, ty(1.8), left + size, ty(1.8), { w: 1, dash: '4 4' }));
+    for (const [count, cx, cy] of clusters) {
+      for (let i = 0; i < count; i++) {
+        const x = Math.min(3.95, Math.max(0.05, cx + 0.2 * g())), y = Math.min(3.95, Math.max(0.05, cy + 0.2 * g()));
+        out.push(dot(tx(x), ty(y), 1.2));
+      }
+    }
+    out.push(text(left + size / 2, top + size + 42, 'CD59'), text(left - 46, top + size / 2, 'CD55', { rotate: -90 }));
+    return out;
+  };
+  return doc(w, h, [...panel(72, 'Healthy control', [[320, 3.0, 3.0]]), ...panel(350, 'Patient', [[150, 3.0, 3.0], [190, 0.75, 0.75]])]);
+}
+
+// The visual pathway from above, anterior at the top, with five lettered
+// sites on the right side: nerve, chiasm, tract, the loop of the radiation
+// through the temporal lobe, and the direct radiation.
+function visualPathway() {
+  // Each optic nerve is drawn as two fibers. The one from the temporal half of
+  // the retina stays on its own side; the one from the nasal half crosses in
+  // the chiasm. Fibers from the left eye are dashed so each can be followed.
+  const w = 470, h = 462, mirror = (pts) => pts.map(([x, y]) => [w - x, y]);
+  const uncrossed = [[318, 82], [284, 120], [262, 158], [284, 196], [316, 232]];
+  const crossed = [[306, 80], [248, 144], [235, 158], [222, 172], [168, 240]];
+  const direct = [[318, 254], [322, 300], [310, 350], [288, 398]];
+  const loop = [[326, 240], [366, 214], [398, 236], [406, 284], [386, 342], [340, 388], [300, 404]];
+  const out = [rounded(168, 398, 64, 38, 14, { fill: '#e6e6e6' }), rounded(238, 398, 64, 38, 14, { fill: '#e6e6e6' })];
+  for (const pts of [uncrossed, crossed]) {
+    out.push(stroke(splineD(pts), { w: 2.6, cap: 'round' }), stroke(splineD(mirror(pts)), { w: 2.6, dash: '6 4' }));
+  }
+  for (const pts of [direct, loop]) {
+    out.push(stroke(splineD(pts), { w: 4, cap: 'round' }), stroke(splineD(mirror(pts)), { w: 4, cap: 'round' }));
+  }
+  out.push(circle(150, 56, 24, { w: 2 }), circle(320, 56, 24, { w: 2 }), ellipse(156, 244, 15, 10, { fill: '#ddd' }), ellipse(314, 244, 15, 10, { fill: '#ddd' }));
+  out.push(text(70, 60, 'Left'), text(400, 60, 'Right'), text(235, 454, 'Occipital cortex', { size: 12 }));
+  const bar = (x, y, dx, dy, lx, ly, s) => [line(x - dx, y - dy, x + dx, y + dy, { w: 6 }), letter(lx, ly, s)].join('\n');
+  out.push(bar(283.5, 113, 11, 10, 312, 132, 'A'), bar(235, 158, 0, 12, 235, 198, 'B'), bar(283, 205, 11, -9.5, 310, 196, 'C'),
+    bar(406, 284, 11, 0, 432, 290, 'D'), bar(322, 300, 11, 0, 347, 306, 'E'));
+  return doc(w, h, out);
+}
+
+// Ten successive compound muscle action potentials whose amplitude grows.
+function nerveStimulation() {
+  const w = 520, h = 250, base = 190, x0 = 70, step = 42, mv = 24;
+  const amps = [1.2, 1.5, 2.0, 2.6, 3.2, 3.8, 4.3, 4.7, 5.0, 5.2];
+  const pts = [];
+  for (let x = 30; x <= 500; x += 0.5) {
+    let v = 0;
+    amps.forEach((a, i) => { const t = x - (x0 + i * step); v += a * (bump(t, 8, 1, 3.2) - 0.32 * bump(t, 19, 1, 5)); });
+    pts.push([x, base - v * mv]);
+  }
+  const out = [path(pts, { w: 1.8 })];
+  amps.forEach((_, i) => out.push(line(x0 + i * step, base + 12, x0 + i * step, base + 20, { w: 1.5 })));
+  out.push(line(40, 28, 40, 28 + 2 * mv, { w: 1.5 }), line(40, 28 + 2 * mv, 40 + step * 0.6, 28 + 2 * mv, { w: 1.5 }),
+    text(46, 54, '2 mV', { anchor: 'start', size: 12 }), text(40, 92, '20 ms', { anchor: 'start', size: 12 }),
+    text(x0, h - 10, 'Stimulation rate: 30 per second', { anchor: 'start', size: 12 }));
+  return doc(w, h, out);
+}
+
+// A schematic section of skin: cornified sheets, flat granular cells, four
+// rows of polygonal cells, one row of tall basal cells on a basement
+// membrane, and dermis. Five lettered levels are marked at the right.
+function skinSection() {
+  const w = 470, h = 430, x0 = 50, x1 = 330, out = [];
+  const row = (y, cellW, cellH, r, shift, draw) => {
+    for (let x = x0 - shift; x < x1; x += cellW + 2) {
+      const cx = Math.max(x, x0), cw = Math.min(x + cellW, x1) - cx;
+      if (cw < 10) continue;
+      out.push(rounded(cx, y, cw, cellH, r));
+      if (cw > cellW * 0.6) out.push(draw(cx + cw / 2, y + cellH / 2));
+    }
+  };
+  for (let i = 0; i < 6; i++) out.push(stroke(splineD(range(x0, x1, 28).map((x, k) => [x, 38 + i * 9 + ((k + i) % 2 ? 2 : -2)])), { w: 1.1 }));
+  for (let r = 0; r < 2; r++) {
+    row(92 + r * 17, 54, 15, 6, r ? 28 : 0, (cx, cy) => ellipse(cx, cy, 7, 2.5, { fill: '#555', w: 0 }) + dot(cx - 16, cy - 2, 1.2) + dot(cx + 15, cy + 2, 1.2) + dot(cx - 11, cy + 3, 1.2) + dot(cx + 19, cy - 3, 1.2));
+  }
+  for (let r = 0; r < 4; r++) row(128 + r * 29, 44, 27, 9, r % 2 ? 23 : 0, (cx, cy) => circle(cx, cy, 6, { fill: '#555', w: 0 }));
+  row(246, 26, 44, 7, 0, (cx, cy) => ellipse(cx, cy + 4, 5, 9, { fill: '#555', w: 0 }));
+  out.push(line(x0 - 6, 293, x1 + 6, 293, { w: 2.5 }));
+  for (let i = 0; i < 18; i++) {
+    const x = x0 + 8 + (i * 53) % 230, y = 308 + (i * 37) % 96;
+    out.push(stroke(splineD([[x, y], [x + 13, y - 4], [x + 27, y + 3], [x + 40, y - 2]]), { w: 1, stroke: '#777' }));
+  }
+  out.push(ellipse(112, 332, 7, 2.5, { fill: '#555', w: 0 }), ellipse(252, 374, 7, 2.5, { fill: '#555', w: 0 }), ellipse(182, 398, 7, 2.5, { fill: '#555', w: 0 }));
+  for (const [s, y] of [['A', 88], ['B', 185], ['C', 244], ['D', 293], ['E', 348]]) {
+    out.push(line(x1 + 54, y, x1 + 18, y, { w: 1.5 }), path([[x1 + 22, y - 5], [x1 + 12, y], [x1 + 22, y + 5]], { fill: '#000', close: true, w: 1 }), letter(x1 + 68, y + 6, s));
+  }
+  return doc(w, h, out);
+}
+
+// A hepatic lobule: a hexagon with a vessel at its centre, a triad of three
+// small profiles at each corner, and cords running between them.
+function hepaticLobule() {
+  const w = 470, h = 420, cx = 230, cy = 212, R = 170, rad = Math.PI / 180;
+  const at = (deg, r) => [cx + r * Math.cos(deg * rad), cy + r * Math.sin(deg * rad)];
+  const edge = (deg) => R * Math.cos(30 * rad) / Math.cos((((deg % 60) + 60) % 60 - 30) * rad);
+  const out = [];
+  for (let deg = 0; deg < 360; deg += 15) out.push(line(...at(deg, 24), ...at(deg, edge(deg) - 20), { w: 1, stroke: '#999' }));
+  out.push(path(range(0, 300, 60).map((deg) => at(deg, R)), { close: true, w: 1, dash: '5 4', stroke: '#555' }));
+  for (const deg of range(0, 300, 60)) {
+    const [vx, vy] = at(deg, R);
+    out.push(circle(vx, vy, 9, { w: 1.5 }), circle(vx + 13, vy - 8, 4, { w: 2 }), circle(vx - 12, vy - 9, 4.5, { w: 2.6 }));
+  }
+  out.push(circle(cx, cy, 16, { w: 2 }));
+  const patch = (x, s) => [`<circle cx="${x}" cy="${cy}" r="15" fill="#000" fill-opacity="0.32" stroke="#000" stroke-width="1" stroke-dasharray="3 2"/>`,
+    rect(x - 12, cy - 46, 24, 25, { w: 0 }), letter(x, cy - 27, s)].join('\n');
+  const [ax, ay] = at(300, R);
+  out.push(line(ax + 12, ay - 16, ax + 34, ay - 36, { w: 1.2 }), letter(ax + 44, ay - 38, 'A'), patch(358, 'B'), patch(315, 'C'), patch(268, 'D'));
+  return doc(w, h, out);
+}
+
+// Four hormone curves across a 28-day cycle, each with its own line style.
+function cycleHormones() {
+  const ax = axes({ w: 540, h: 380, x: { min: 1, max: 28, ticks: [1, 7, 14, 21, 28] }, y: { min: 0, max: 110, ticks: [] },
+    xLabel: 'Day of menstrual cycle', yLabel: 'Serum concentration (relative)' });
+  const curves = [
+    ['A', (d) => 14 + 10 * Math.exp(-((d - 3) ** 2) / 18) + bump(d, 14, 34, 1.0) - bump(d, 21, 6, 4) + 9 * Math.exp(-((28 - d) ** 2) / 6), null, 3.2, 31],
+    ['B', (d) => 6 + bump(d, 12.6, 66, 1.9) + bump(d, 21, 34, 3.4), '7 5', 9.4, 52],
+    ['C', (d) => 3 + bump(d, 21.5, 74, 3.2), '2 4', 23.4, 80],
+    ['D', (d) => 8 + bump(d, 14, 92, 0.9), '11 4 2 4', 15.5, 96],
+  ];
+  const out = [...ax.frame];
+  for (const [label, fn, dash, day, level] of curves) out.push(curve(ax, fn, 1, 28, 270, { w: 2, dash }), letter(ax.tx(day), ax.ty(level), label));
+  out.push(line(ax.tx(9.95), ax.ty(54), ax.tx(10.85), ax.ty(50.5), { w: 1.2 }));
+  return doc(540, 380, out);
+}
+
+// Height for age, girls aged 2 to 12 years. The three reference curves are
+// rounded approximations of population percentiles, drawn for orientation.
+function growthChart() {
+  const ages = range(2, 16, 1);
+  const ax = axes({ w: 540, h: 420, right: 56, x: { min: 2, max: 16, ticks: range(2, 16, 2) }, y: { min: 70, max: 190, ticks: range(70, 190, 10) },
+    xLabel: 'Age (years)', yLabel: 'Height (cm)' });
+  const ref = { '95th': [92.5, 102, 109.5, 117, 124, 131, 137.5, 144, 150, 156.5, 163.5, 170.5, 177, 182, 185],
+    '50th': [87, 95, 102.5, 109, 115.5, 122, 128, 133.5, 138.5, 143.5, 149, 156, 163.5, 170, 173.5],
+    '5th': [82, 89, 95.5, 101.5, 107.5, 113, 118.5, 123.5, 128, 132.5, 137.5, 143.5, 150, 156, 160.5] };
+  const out = [];
+  for (const v of range(70, 190, 10)) out.push(line(ax.left, ax.ty(v), ax.left + ax.pw, ax.ty(v), { w: 0.6, stroke: '#ddd' }));
+  for (const a of ages) out.push(line(ax.tx(a), ax.top, ax.tx(a), ax.top + ax.ph, { w: 0.6, stroke: '#ddd' }));
+  out.push(...ax.frame);
+  for (const [label, values] of Object.entries(ref)) {
+    out.push(smooth(values.map((v, i) => [ax.tx(ages[i]), ax.ty(v)]), { w: 1.4 }), text(ax.tx(16) + 6, ax.ty(values[14]) + 4, label, { anchor: 'start', size: 12 }));
+  }
+  // The patient: about 2 cm under the 5th percentile from early childhood, at a
+  // steady 4.5 to 6.5 cm each year, and further under it once his peers begin
+  // their growth spurt.
+  const patient = [80, 86.5, 92.5, 98.5, 104.5, 110, 115.5, 121, 126, 131, 135.5, 140, 144.5].map((v, i) => [ax.tx(ages[i]), ax.ty(v)]);
+  out.push(path(patient, { w: 1.8 }), ...patient.map(([x, y]) => dot(x, y, 3.5)));
+  return doc(540, 420, out);
+}
+
+// Plasma concentration on a logarithmic axis: 50 mg/L at time zero by
+// extrapolation, halving every 3 hours.
+function plasmaConcentration() {
+  const w = 520, h = 360, left = 64, top = 20, pw = 432, ph = 286;
+  const tx = (t) => left + t / 12 * pw, ty = (c) => top + ph - Math.log10(c) / 2 * ph;
+  const conc = (t) => 50 * 2 ** (-t / 3), out = [];
+  for (const c of [1, 2, 5, 10, 20, 50, 100]) {
+    out.push(line(left, ty(c), left + pw, ty(c), { w: 0.6, stroke: '#ccc' }), line(left - 5, ty(c), left, ty(c), { w: 1 }), text(left - 9, ty(c) + 4, c, { anchor: 'end' }));
+  }
+  for (const t of range(0, 12, 2)) out.push(line(tx(t), top + ph, tx(t), top + ph + 5, { w: 1 }), text(tx(t), top + ph + 19, t));
+  out.push(line(left, top, left, top + ph), line(left, top + ph, left + pw, top + ph));
+  out.push(line(tx(0), ty(50), tx(1), ty(conc(1)), { w: 1.6, dash: '5 4' }), line(tx(1), ty(conc(1)), tx(12), ty(conc(12)), { w: 2 }));
+  for (const t of [1, 2, 3, 4, 6, 8, 12]) out.push(dot(tx(t), ty(conc(t)), 4.5));
+  out.push(text(left + pw / 2, h - 12, 'Time after dose (hours)'), text(16, top + ph / 2, 'Plasma concentration (mg/L)', { rotate: -90 }));
+  return doc(w, h, out);
+}
+
+// Forty points about a falling line. The correlation coefficient of the points
+// as drawn is −0.89 (test/unit/figures.test.mjs does not check it; rerun the
+// arithmetic if the seed or the noise changes).
+function scatterPlot() {
+  const ax = axes({ x: { min: 0, max: 10, ticks: range(0, 10, 2) }, y: { min: 40, max: 100, ticks: range(40, 100, 10) },
+    xLabel: 'Exercise (hours per week)', yLabel: 'Resting heart rate (beats/min)' });
+  const u = random(356), g = gaussian(u), out = [...ax.frame];
+  for (const [x, y] of scatterPoints(u, g)) out.push(dot(ax.tx(x), ax.ty(y), 3.2));
+  return doc(520, 360, out);
+}
+export function scatterPoints(u = random(356), g = gaussian(u)) {
+  const pts = [];
+  for (let i = 0; i < 40; i++) { const x = 0.4 + 9.2 * u(); pts.push([x, 86 - 3.1 * x + 3.4 * g()]); }
+  return pts;
+}
+
+// Incidence stays level for twenty years; prevalence is level for ten and
+// then climbs.
+function incidencePrevalence() {
+  const ax = axes({ x: { min: 0, max: 20, ticks: range(0, 20, 5) }, y: { min: 0, max: 500, ticks: range(0, 500, 100) },
+    xLabel: 'Year', yLabel: 'Cases per 100,000 population' });
+  const incidence = [40, 41, 39, 40, 42, 40, 39, 41, 40, 40, 41, 39, 40, 41, 40, 39, 41, 40, 40, 41, 40];
+  const prevalence = [200, 202, 199, 201, 200, 198, 201, 200, 202, 199, 200, 236, 268, 296, 321, 343, 362, 379, 394, 407, 418];
+  const series = (values, o) => [path(values.map((v, t) => [ax.tx(t), ax.ty(v)]), o), ...values.map((v, t) => dot(ax.tx(t), ax.ty(v), 2.6))];
+  return doc(520, 360, [...ax.frame, ...series(incidence, { w: 1.8, dash: '7 5' }), ...series(prevalence, { w: 2 }),
+    key(ax.left + 18, ax.top + 14, [['Prevalence', null], ['Annual incidence', '7 5']])]);
+}
+
+// ---------------------------------------------------------------------------
 // The figures, by the item that shows them. The file name says what kind of
 // figure it is and never what it shows.
 // ---------------------------------------------------------------------------
@@ -436,6 +777,23 @@ export const FIGURES = {
   'q312-enzyme-kinetics.svg': doubleReciprocal,
   'q316-survival.svg': survival,
   'q317-forest-plot.svg': forest,
+  'q321-pressure-tracings.svg': pressureTracings,
+  'q322-membrane-potential.svg': nodalPotentials,
+  'q325-acid-base.svg': acidBase,
+  'q326-nephron.svg': nephron,
+  'q329-renal-clearance.svg': renalClearance,
+  'q330-southern-blot.svg': southernBlot,
+  'q331-flow-cytometry.svg': flowCytometry,
+  'q334-visual-pathway.svg': visualPathway,
+  'q335-nerve-stimulation.svg': nerveStimulation,
+  'q339-skin-section.svg': skinSection,
+  'q342-hepatic-lobule.svg': hepaticLobule,
+  'q345-cycle-hormones.svg': cycleHormones,
+  'q346-growth-chart.svg': growthChart,
+  'q351-northern-blot.svg': northernBlot,
+  'q352-plasma-concentration.svg': plasmaConcentration,
+  'q356-scatter-plot.svg': scatterPlot,
+  'q357-incidence-prevalence.svg': incidencePrevalence,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

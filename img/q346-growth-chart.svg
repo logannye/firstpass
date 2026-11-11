@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="420" viewBox="0 0 540 420" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="540" height="420" fill="#fff"/>
+<line x1="64" y1="366" x2="484" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="337.2" x2="484" y2="337.2" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="308.3" x2="484" y2="308.3" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="279.5" x2="484" y2="279.5" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="250.7" x2="484" y2="250.7" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="221.8" x2="484" y2="221.8" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="193" x2="484" y2="193" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="164.2" x2="484" y2="164.2" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="135.3" x2="484" y2="135.3" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="106.5" x2="484" y2="106.5" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="77.7" x2="484" y2="77.7" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="48.8" x2="484" y2="48.8" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="20" x2="484" y2="20" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="20" x2="64" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="94" y1="20" x2="94" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="124" y1="20" x2="124" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="154" y1="20" x2="154" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="184" y1="20" x2="184" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="214" y1="20" x2="214" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="244" y1="20" x2="244" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="274" y1="20" x2="274" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="304" y1="20" x2="304" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="334" y1="20" x2="334" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="364" y1="20" x2="364" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="394" y1="20" x2="394" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="424" y1="20" x2="424" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="454" y1="20" x2="454" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="484" y1="20" x2="484" y2="366" stroke="#ddd" stroke-width="0.6"/>
+<line x1="64" y1="20" x2="64" y2="366" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="366" x2="484" y2="366" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="366" x2="64" y2="371" stroke="#000" stroke-width="1"/>
+<text x="64" y="385" text-anchor="middle">2</text>
+<line x1="124" y1="366" x2="124" y2="371" stroke="#000" stroke-width="1"/>
+<text x="124" y="385" text-anchor="middle">4</text>
+<line x1="184" y1="366" x2="184" y2="371" stroke="#000" stroke-width="1"/>
+<text x="184" y="385" text-anchor="middle">6</text>
+<line x1="244" y1="366" x2="244" y2="371" stroke="#000" stroke-width="1"/>
+<text x="244" y="385" text-anchor="middle">8</text>
+<line x1="304" y1="366" x2="304" y2="371" stroke="#000" stroke-width="1"/>
+<text x="304" y="385" text-anchor="middle">10</text>
+<line x1="364" y1="366" x2="364" y2="371" stroke="#000" stroke-width="1"/>
+<text x="364" y="385" text-anchor="middle">12</text>
+<line x1="424" y1="366" x2="424" y2="371" stroke="#000" stroke-width="1"/>
+<text x="424" y="385" text-anchor="middle">14</text>
+<line x1="484" y1="366" x2="484" y2="371" stroke="#000" stroke-width="1"/>
+<text x="484" y="385" text-anchor="middle">16</text>
+<line x1="59" y1="366" x2="64" y2="366" stroke="#000" stroke-width="1"/>
+<text x="55" y="370" text-anchor="end">70</text>
+<line x1="59" y1="337.2" x2="64" y2="337.2" stroke="#000" stroke-width="1"/>
+<text x="55" y="341.2" text-anchor="end">80</text>
+<line x1="59" y1="308.3" x2="64" y2="308.3" stroke="#000" stroke-width="1"/>
+<text x="55" y="312.3" text-anchor="end">90</text>
+<line x1="59" y1="279.5" x2="64" y2="279.5" stroke="#000" stroke-width="1"/>
+<text x="55" y="283.5" text-anchor="end">100</text>
+<line x1="59" y1="250.7" x2="64" y2="250.7" stroke="#000" stroke-width="1"/>
+<text x="55" y="254.7" text-anchor="end">110</text>
+<line x1="59" y1="221.8" x2="64" y2="221.8" stroke="#000" stroke-width="1"/>
+<text x="55" y="225.8" text-anchor="end">120</text>
+<line x1="59" y1="193" x2="64" y2="193" stroke="#000" stroke-width="1"/>
+<text x="55" y="197" text-anchor="end">130</text>
+<line x1="59" y1="164.2" x2="64" y2="164.2" stroke="#000" stroke-width="1"/>
+<text x="55" y="168.2" text-anchor="end">140</text>
+<line x1="59" y1="135.3" x2="64" y2="135.3" stroke="#000" stroke-width="1"/>
+<text x="55" y="139.3" text-anchor="end">150</text>
+<line x1="59" y1="106.5" x2="64" y2="106.5" stroke="#000" stroke-width="1"/>
+<text x="55" y="110.5" text-anchor="end">160</text>
+<line x1="59" y1="77.7" x2="64" y2="77.7" stroke="#000" stroke-width="1"/>
+<text x="55" y="81.7" text-anchor="end">170</text>
+<line x1="59" y1="48.8" x2="64" y2="48.8" stroke="#000" stroke-width="1"/>
+<text x="55" y="52.8" text-anchor="end">180</text>
+<line x1="59" y1="20" x2="64" y2="20" stroke="#000" stroke-width="1"/>
+<text x="55" y="24" text-anchor="end">190</text>
+<text x="274" y="408" text-anchor="middle">Age (years)</text>
+<text x="16" y="193" text-anchor="middle" transform="rotate(-90 16 193)">Height (cm)</text>
+<path d="M64 301.1C69 296.6 84 281.9 94 273.7C104 265.6 114 259.3 124 252.1C134 244.9 144 237.5 154 230.5C164 223.5 174 217 184 210.3C194 203.6 204 196.6 214 190.1C224 183.6 234 177.6 244 171.4C254 165.1 264 158.6 274 152.6C284 146.6 294 141.3 304 135.3C314 129.3 324 123.1 334 116.6C344 110.1 354 103.1 364 96.4C374 89.7 384 82.7 394 76.2C404 69.7 414 63 424 57.5C434 52 444 46.9 454 43.1C464 39.2 479 35.9 484 34.4" fill="none" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="490" y="38.4" text-anchor="start" font-size="12">95th</text>
+<path d="M64 317C69 313.1 84 301.4 94 293.9C104 286.5 114 279 124 272.3C134 265.6 144 259.8 154 253.6C164 247.3 174 241.1 184 234.8C194 228.6 204 222.1 214 216.1C224 210.1 234 204.3 244 198.8C254 193.2 264 188 274 182.9C284 177.9 294 173.3 304 168.5C314 163.7 324 159.1 334 154.1C344 149 354 144.2 364 138.2C374 132.2 384 125 394 118C404 111.1 414 103.1 424 96.4C434 89.7 444 82.5 454 77.7C464 72.9 479 69.3 484 67.6" fill="none" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="490" y="71.6" text-anchor="start" font-size="12">50th</text>
+<path d="M64 331.4C69 328 84 317.7 94 311.2C104 304.7 114 298.5 124 292.5C134 286.5 144 280.9 154 275.2C164 269.4 174 263.4 184 257.9C194 252.3 204 247.3 214 242C224 236.7 234 231.2 244 226.2C254 221.1 264 216.3 274 211.7C284 207.2 294 203.1 304 198.8C314 194.4 324 190.4 334 185.8C344 181.2 354 176.7 364 171.4C374 166.1 384 160.1 394 154.1C404 148.1 414 141.3 424 135.3C434 129.3 444 123.1 454 118C464 113 479 107.2 484 105.1" fill="none" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="490" y="109.1" text-anchor="start" font-size="12">5th</text>
+<path d="M64 337.2L94 318.4L124 301.1L154 283.8L184 266.5L214 250.7L244 234.8L274 219L304 204.5L334 190.1L364 177.1L394 164.2L424 151.2" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="64" cy="337.2" r="3.5" fill="#000"/>
+<circle cx="94" cy="318.4" r="3.5" fill="#000"/>
+<circle cx="124" cy="301.1" r="3.5" fill="#000"/>
+<circle cx="154" cy="283.8" r="3.5" fill="#000"/>
+<circle cx="184" cy="266.5" r="3.5" fill="#000"/>
+<circle cx="214" cy="250.7" r="3.5" fill="#000"/>
+<circle cx="244" cy="234.8" r="3.5" fill="#000"/>
+<circle cx="274" cy="219" r="3.5" fill="#000"/>
+<circle cx="304" cy="204.5" r="3.5" fill="#000"/>
+<circle cx="334" cy="190.1" r="3.5" fill="#000"/>
+<circle cx="364" cy="177.1" r="3.5" fill="#000"/>
+<circle cx="394" cy="164.2" r="3.5" fill="#000"/>
+<circle cx="424" cy="151.2" r="3.5" fill="#000"/>
+</svg>

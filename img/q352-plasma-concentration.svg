@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="520" height="360" fill="#fff"/>
+<line x1="64" y1="306" x2="496" y2="306" stroke="#ccc" stroke-width="0.6"/>
+<line x1="59" y1="306" x2="64" y2="306" stroke="#000" stroke-width="1"/>
+<text x="55" y="310" text-anchor="end">1</text>
+<line x1="64" y1="263" x2="496" y2="263" stroke="#ccc" stroke-width="0.6"/>
+<line x1="59" y1="263" x2="64" y2="263" stroke="#000" stroke-width="1"/>
+<text x="55" y="267" text-anchor="end">2</text>
+<line x1="64" y1="206" x2="496" y2="206" stroke="#ccc" stroke-width="0.6"/>
+<line x1="59" y1="206" x2="64" y2="206" stroke="#000" stroke-width="1"/>
+<text x="55" y="210" text-anchor="end">5</text>
+<line x1="64" y1="163" x2="496" y2="163" stroke="#ccc" stroke-width="0.6"/>
+<line x1="59" y1="163" x2="64" y2="163" stroke="#000" stroke-width="1"/>
+<text x="55" y="167" text-anchor="end">10</text>
+<line x1="64" y1="120" x2="496" y2="120" stroke="#ccc" stroke-width="0.6"/>
+<line x1="59" y1="120" x2="64" y2="120" stroke="#000" stroke-width="1"/>
+<text x="55" y="124" text-anchor="end">20</text>
+<line x1="64" y1="63" x2="496" y2="63" stroke="#ccc" stroke-width="0.6"/>
+<line x1="59" y1="63" x2="64" y2="63" stroke="#000" stroke-width="1"/>
+<text x="55" y="67" text-anchor="end">50</text>
+<line x1="64" y1="20" x2="496" y2="20" stroke="#ccc" stroke-width="0.6"/>
+<line x1="59" y1="20" x2="64" y2="20" stroke="#000" stroke-width="1"/>
+<text x="55" y="24" text-anchor="end">100</text>
+<line x1="64" y1="306" x2="64" y2="311" stroke="#000" stroke-width="1"/>
+<text x="64" y="325" text-anchor="middle">0</text>
+<line x1="136" y1="306" x2="136" y2="311" stroke="#000" stroke-width="1"/>
+<text x="136" y="325" text-anchor="middle">2</text>
+<line x1="208" y1="306" x2="208" y2="311" stroke="#000" stroke-width="1"/>
+<text x="208" y="325" text-anchor="middle">4</text>
+<line x1="280" y1="306" x2="280" y2="311" stroke="#000" stroke-width="1"/>
+<text x="280" y="325" text-anchor="middle">6</text>
+<line x1="352" y1="306" x2="352" y2="311" stroke="#000" stroke-width="1"/>
+<text x="352" y="325" text-anchor="middle">8</text>
+<line x1="424" y1="306" x2="424" y2="311" stroke="#000" stroke-width="1"/>
+<text x="424" y="325" text-anchor="middle">10</text>
+<line x1="496" y1="306" x2="496" y2="311" stroke="#000" stroke-width="1"/>
+<text x="496" y="325" text-anchor="middle">12</text>
+<line x1="64" y1="20" x2="64" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="496" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="63" x2="100" y2="77.4" stroke="#000" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="100" y1="77.4" x2="496" y2="235.2" stroke="#000" stroke-width="2"/>
+<circle cx="100" cy="77.4" r="4.5" fill="#000"/>
+<circle cx="136" cy="91.7" r="4.5" fill="#000"/>
+<circle cx="172" cy="106.1" r="4.5" fill="#000"/>
+<circle cx="208" cy="120.4" r="4.5" fill="#000"/>
+<circle cx="280" cy="149.1" r="4.5" fill="#000"/>
+<circle cx="352" cy="177.8" r="4.5" fill="#000"/>
+<circle cx="496" cy="235.2" r="4.5" fill="#000"/>
+<text x="280" y="348" text-anchor="middle">Time after dose (hours)</text>
+<text x="16" y="163" text-anchor="middle" transform="rotate(-90 16 163)">Plasma concentration (mg/L)</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="420" viewBox="0 0 470 420" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="470" height="420" fill="#fff"/>
+<line x1="30" y1="232" x2="440" y2="232" stroke="#666" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="34" y="224" text-anchor="start" font-size="12">Cortex</text>
+<text x="34" y="248" text-anchor="start" font-size="12">Medulla</text>
+<line x1="58" y1="64" x2="96" y2="74" stroke="#000" stroke-width="3"/>
+<line x1="58" y1="96" x2="96" y2="86" stroke="#000" stroke-width="3"/>
+<circle cx="110" cy="80" r="27" fill="#fff" stroke="#000" stroke-width="2"/>
+<circle cx="110" cy="80" r="17" fill="#bbb" stroke="#000" stroke-width="1.2"/>
+<path d="M390 52C390 110.3 390 343.7 390 402" fill="none" stroke="#000" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M136 80C140 77.3 152 63.3 160 64C168 64.7 176.7 84.3 184 84C191.3 83.7 197 62.7 204 62C211 61.3 220 72.7 226 80C232 87.3 241.3 99 240 106C238.7 113 225 116 218 122C211 128 198.7 135.3 198 142C197.3 148.7 211.3 152.3 214 162C216.7 171.7 214 185 214 200C214 215 214 243.3 214 252" fill="none" stroke="#000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 252C214 260 214 283.7 214 300C214 316.3 212 338.3 214 350C216 361.7 221.3 365.3 226 370C230.7 374.7 236.7 378 242 378C247.3 378 253.3 374.7 258 370C262.7 365.3 268 363.3 270 350C272 336.7 270 300 270 290" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 290C270 275 270 229.7 270 200C270 170.3 270 126.7 270 112" fill="none" stroke="#000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 112C271.7 108.7 275 96.7 280 92C285 87.3 294.3 82 300 84C305.7 86 308.7 99.3 314 104C319.3 108.7 327 114 332 112C337 110 339.3 96.3 344 92C348.7 87.7 355.3 84 360 86C364.7 88 367.3 96.3 372 104C376.7 111.7 385.3 127.3 388 132" fill="none" stroke="#000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M390 52C390 110.3 390 343.7 390 402" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M136 80C140 77.3 152 63.3 160 64C168 64.7 176.7 84.3 184 84C191.3 83.7 197 62.7 204 62C211 61.3 220 72.7 226 80C232 87.3 241.3 99 240 106C238.7 113 225 116 218 122C211 128 198.7 135.3 198 142C197.3 148.7 211.3 152.3 214 162C216.7 171.7 214 185 214 200C214 215 214 243.3 214 252" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 252C214 260 214 283.7 214 300C214 316.3 212 338.3 214 350C216 361.7 221.3 365.3 226 370C230.7 374.7 236.7 378 242 378C247.3 378 253.3 374.7 258 370C262.7 365.3 268 363.3 270 350C272 336.7 270 300 270 290" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 290C270 275 270 229.7 270 200C270 170.3 270 126.7 270 112" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 112C271.7 108.7 275 96.7 280 92C285 87.3 294.3 82 300 84C305.7 86 308.7 99.3 314 104C319.3 108.7 327 114 332 112C337 110 339.3 96.3 344 92C348.7 87.7 355.3 84 360 86C364.7 88 367.3 96.3 372 104C376.7 111.7 385.3 127.3 388 132" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="204" y1="55" x2="204" y2="30" stroke="#000" stroke-width="1.2"/>
+<text x="204" y="24" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<line x1="210" y1="310" x2="178" y2="310" stroke="#000" stroke-width="1.2"/>
+<text x="166" y="316" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+<line x1="277" y1="200" x2="308" y2="200" stroke="#000" stroke-width="1.2"/>
+<text x="320" y="206" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+<line x1="352" y1="79" x2="352" y2="50" stroke="#000" stroke-width="1.2"/>
+<text x="352" y="44" text-anchor="middle" font-size="17" font-weight="bold">D</text>
+<line x1="399" y1="320" x2="428" y2="320" stroke="#000" stroke-width="1.2"/>
+<text x="440" y="326" text-anchor="middle" font-size="17" font-weight="bold">E</text>
+</svg>
