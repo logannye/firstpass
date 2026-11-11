@@ -255,7 +255,7 @@ for research that was never done:
 ## Tests
 
 ```bash
-npm test           # unit + shell/item/panel geometry + launcher flow
+npm test           # unit + shell/item/driver/panel geometry + launcher flow
 npm run test:pixel # visual diff against the captured reference
 npm run test:all   # all seven stages, in one command
 ```
@@ -273,6 +273,14 @@ launcher, that a reload resumes, and that all three ways out of a block leave
 no resumable session behind. The unit tests either side of it cannot see any of
 that — a perfect apportionment the launcher never calls passes every one of
 them.
+
+`npm run test:driver` holds the item body to the driver itself. It rebuilds
+the driver's item frame from the stylesheet and DOM captured in
+`reference/itd-item-frame.txt`, renders the same item in the app, and
+compares eighteen elements' rectangles to half a pixel; it then scans the
+app's render of the captured item for the same ink
+`reference/step1-new-03.png` shows (Mark Question, the stem's six lines, the
+options box, option A, Proceed to Next Item and its fill colour).
 
 `npm run test:panels` gates the calculator's display: that the value fits
 between its borders rather than being sheared by `overflow: hidden`, and

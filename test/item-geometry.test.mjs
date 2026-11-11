@@ -219,11 +219,17 @@ for (const { cls, vw, binds } of ZOOM_LADDER) {
       }, cls);
       const stem = await rectOf('.ITSStemText');
       const avail = await page.evaluate(() => {
+        // Visual width available to a width:auto child of #itemBody, measured
+        // with a probe rather than computed. #itemBody's padding is inside
+        // its own `zoom`, so subtracting the computed padding from the
+        // on-screen rect mixes zoomed and unzoomed pixels: at zoom200 that
+        // arithmetic was 15px out the moment the body had any side padding.
         const b = document.getElementById('itemBody');
-        const cs = getComputedStyle(b);
-        // Visual width available to a width:auto child: #itemBody's own
-        // content box, times the `zoom` its ancestor chain applies.
-        return b.getBoundingClientRect().width - (parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight));
+        const probe = document.createElement('div');
+        b.appendChild(probe);
+        const w = probe.getBoundingClientRect().width;
+        probe.remove();
+        return w;
       });
       assert.ok(Math.abs(stem.w - avail) < 1.5,
         `${cls}: the cap is inert, so .ITSStemText should fill its ${avail.toFixed(1)}px ` +
@@ -252,17 +258,25 @@ test('the four zoom rungs are four DIFFERENT widths, strictly increasing', async
   }
 });
 
-test('the item body keeps the driver\'s 20px visual inset at every zoom rung', async () => {
+// 22px, not the driver's 20px body margin alone: the captures put the frame's
+// content 2px further in than reference/itd-measure.json's iframe rect plus
+// that margin (Mark Question's checkbox is at x=129 in step1-new-03.png and
+// step1-new-labs.png, where 106 + 20 + its own 1px border, 6px padding and
+// 4px margin less the container's -10px gives 127). See #itemBody in
+// css/item.css.
+test('the item body keeps the captured 22px visual inset at every zoom rung', async () => {
   for (const { cls } of ZOOM_LADDER) {
     const inset = await page.evaluate((c) => {
       document.documentElement.className = 'default ' + c;
       S1.app.refresh();
       const pane = document.getElementById('itemPane').getBoundingClientRect();
       const body = document.getElementById('itemBody').getBoundingClientRect();
-      return body.left - pane.left;
+      return { left: body.left - pane.left, top: body.top - pane.top };
     }, cls);
-    assert.ok(Math.abs(inset - 20) < 1.5,
-      `${cls}: item inset is ${inset.toFixed(1)}px; driver body margin is 20px`);
+    assert.ok(Math.abs(inset.left - 22) < 0.5,
+      `${cls}: item inset is ${inset.left.toFixed(1)}px from the left; the captures show 22px`);
+    assert.ok(Math.abs(inset.top - 22) < 0.5,
+      `${cls}: item inset is ${inset.top.toFixed(1)}px from the top; the captures show 22px`);
   }
 });
 
