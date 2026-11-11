@@ -151,23 +151,22 @@ export async function POST(request: Request) {
       .eq('exam_session_id', session.id)
       .order('block_index', { ascending: true });
     if (priorError) return NextResponse.json({ error: 'could not plan block' }, { status: 500 });
-    const priorIds = (prior ?? []).flatMap((row: any) => row.item_ids ?? []);
-    const used = new Set(priorIds);
-    const unused = bank.filter((item: any) => !used.has(item.id));
-    // A production exam bank is large enough to keep all 280 items unique.
-    // This interface repository's compact demonstration bank is not. Once it
-    // is exhausted, recycle older material while excluding the immediately
-    // preceding block; that keeps the 14-block UI/timing simulation runnable
-    // without ever duplicating an item inside one block.
-    const lastIds = new Set((prior ?? []).at(-1)?.item_ids ?? []);
-    const candidates = unused.length >= EXAM_BLOCK_SIZE
-      ? unused
-      : bank.filter((item: any) => !lastIds.has(item.id));
+    // The whole day is planned, not just this block: the planner deals the
+    // next 20 items out of what the 280-item day still owes each system, given
+    // every block this session has already been served. A bank with 280
+    // suitably distributed live items never repeats one within the day; a
+    // smaller bank recycles its least recently used items, only for the
+    // systems that have run out, and never from the block just finished.
+    const priorBlocks = (prior ?? [])
+      .filter((row: any) => row.block_index < session.current_block_index)
+      .map((row: any) => row.item_ids ?? []);
 
     let chosen;
     try {
-      chosen = planExamBlock(candidates);
+      chosen = planExamBlock(bank, priorBlocks);
     } catch {
+      // Only reachable when the bank, less the previous block, cannot fill one
+      // block: fewer than 40 live items.
       return NextResponse.json(
         { error: 'item bank cannot satisfy the next exam block plan' },
         { status: 409 }

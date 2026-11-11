@@ -153,8 +153,12 @@
   // the system apportionment — the thing this module actually guarantees —
   // cannot be disturbed. Terminating: the score strictly decreases on each
   // accepted swap and is bounded below by zero.
-  function repairCompetency(chosen, pools, spec, n) {
-    var target = apportion(spec.competencies, n);
+  //
+  // `target` defaults to the apportionment of n. The exam day passes its own
+  // (see planExamBlock): what the rest of the day still owes each competency,
+  // spread over the blocks that are left, which need not be a whole number.
+  function repairCompetency(chosen, pools, spec, n, target) {
+    target = target || apportion(spec.competencies, n);
     var bounds = {};
     Object.keys(target).forEach(function (k) {
       bounds[k] = feasibleWindow(spec.competencies[k], n);
@@ -253,6 +257,165 @@
     return arrange(chosen, rng);
   }
 
+  // ---------------------------------------------------------------------
+  // The exam day
+  // ---------------------------------------------------------------------
+  // Exam Mode is fourteen blocks of twenty, and the published ranges describe
+  // the whole 280-item form, not one block. Planning each block on its own
+  // with plan() cannot finish that day: twenty items apportion to the same
+  // fixed seats every time (Gastrointestinal 2, Human Development 0, ...), so
+  // fourteen blocks ask for 28 Gastrointestinal items where a bank apportioned
+  // for 280 holds 22, and never serve a Human Development item at all. The
+  // unused pool runs dry at block 12 of 14.
+  //
+  // So the DAY is apportioned, and each block is dealt out of what the day
+  // still owes:
+  //
+  // 1. Apportion 280 over the system table. That is the day.
+  // 2. Subtract what the earlier blocks of this session already served. What
+  //    is left, divided by the blocks that are left, is this block's quota
+  //    for each system — rarely a whole number (Gastrointestinal owes 22 over
+  //    14 blocks, 1.57 a block).
+  // 3. Every system gets the whole part of its quota. The fractional parts
+  //    sum to a whole number of seats, and those are dealt by systematic
+  //    sampling: lay the fractions end to end in random order and take every
+  //    point one seat apart from a random start. Each system is rounded up
+  //    with probability equal to its fraction and never by more than one, so
+  //    every block's count is the floor or the ceiling of the day's quota —
+  //    within one item of plan()'s 20-item block — and the fourteen blocks
+  //    sum to the day's apportionment exactly.
+  // 4. Fill each system's seats from items this session has not seen. Only a
+  //    system that has run out recycles, and it takes its least recently used
+  //    items; nothing from the immediately preceding block is ever eligible.
+  // 5. Repair competency within system and arrange, exactly as plan() does,
+  //    toward what the day still owes each competency.
+  //
+  // Nothing is stored. The plan for a block is a function of the bank and the
+  // blocks already served, so a session resumes, survives a deploy mid-day,
+  // and absorbs a bank that changed under it, with no day plan to migrate.
+  var EXAM_DAY = { blocks: 14, blockSize: 20 };
+
+  // What the day still owes each cell of `table`: its apportionment of the
+  // whole day less what `served` already holds. If the day is already fully
+  // served (a fifteenth block, or blocks that overshot every cell) there is
+  // nothing left to steer by, and the day's own proportions stand in.
+  function owed(table, total, served) {
+    var day = apportion(table, total), out = {}, sum = 0;
+    Object.keys(day).forEach(function (k) {
+      out[k] = Math.max(0, day[k] - (served[k] || 0));
+      sum += out[k];
+    });
+    return sum > 0 ? { by: out, sum: sum } : { by: day, sum: total };
+  }
+
+  // Step 3 above. Integer arithmetic throughout: seat k's share is
+  // size * owed[k] / owedTotal, so its whole part and its remainder are both
+  // exact, and the remainders sum to an exact multiple of owedTotal.
+  function dealSeats(owedSystems, size, rng) {
+    var keys = Object.keys(owedSystems.by).sort();
+    var seats = {}, extra = {};
+    keys.forEach(function (k) {
+      var share = size * owedSystems.by[k];
+      seats[k] = Math.floor(share / owedSystems.sum);
+      extra[k] = share - seats[k] * owedSystems.sum;
+    });
+    var cumulative = 0, next = rng() * owedSystems.sum;
+    shuffle(keys.filter(function (k) { return extra[k] > 0; }), rng).forEach(function (k) {
+      cumulative += extra[k];
+      if (cumulative > next) { seats[k] += 1; next += owedSystems.sum; }
+    });
+    return seats;
+  }
+
+  // The next block of an exam day.
+  //
+  //   bank         every live item ({ id, system, competency, ... })
+  //   priorBlocks  the item ids of the blocks this session has already been
+  //                served, oldest first: [[id, ...], [id, ...], ...]
+  //
+  // Returns `day.blockSize` distinct items, none of them from the last of
+  // priorBlocks. Throws only when that is impossible — the bank, less the
+  // previous block, holds fewer items than a block needs.
+  function planExamBlock(bank, priorBlocks, spec, rng, day) {
+    bank = bank || [];
+    priorBlocks = priorBlocks || [];
+    rng = rng || Math.random;
+    day = day || EXAM_DAY;
+    if (!spec || !spec.systems || !spec.competencies) {
+      throw new Error("blockplan.planExamBlock: spec with systems and competencies is required");
+    }
+    var size = day.blockSize, total = day.blocks * size;
+
+    // lastUsed[id] is the position in priorBlocks of the most recent block
+    // that served the item; absent means this session has never seen it.
+    var byId = {}, lastUsed = {};
+    var servedSystems = {}, servedCompetencies = {};
+    bank.forEach(function (q) { byId[q.id] = q; });
+    priorBlocks.forEach(function (ids, b) {
+      (ids || []).forEach(function (id) {
+        lastUsed[id] = b;
+        var q = byId[id];
+        if (!q) return;                            // retired since it was served
+        servedSystems[q.system] = (servedSystems[q.system] || 0) + 1;
+        servedCompetencies[q.competency] = (servedCompetencies[q.competency] || 0) + 1;
+      });
+    });
+    var previous = priorBlocks.length - 1;
+    var eligible = bank.filter(function (q) { return lastUsed[q.id] !== previous; });
+    if (eligible.length < size) {
+      throw new Error("blockplan.planExamBlock: a block needs " + size +
+                      " items that were not in the previous block, bank has " + eligible.length);
+    }
+
+    var seats = dealSeats(owed(spec.systems, total, servedSystems), size, rng);
+    var isFresh = function (q) { return lastUsed[q.id] === undefined; };
+    var pools = groupBy(eligible, "system");
+    var chosen = [], swappable = {}, taken = {};
+
+    Object.keys(seats).sort().forEach(function (k) {
+      if (!seats[k]) return;
+      // Shuffled first, so that both the fresh draw and every tie between
+      // equally stale items are random; the sort below is stable.
+      var pool = shuffle((pools[k] || []).slice(), rng);
+      var fresh = pool.filter(isFresh);
+      var picks;
+      if (fresh.length >= seats[k]) {
+        picks = fresh.slice(0, seats[k]);
+        swappable[k] = fresh;                      // repair may trade among unseen items
+      } else {
+        // This system is short. Every unseen item it has, then its least
+        // recently used. Repair is given nothing to trade: swapping here
+        // could only exchange a stale item for a fresher one.
+        var stale = pool.filter(function (q) { return !isFresh(q); })
+          .sort(function (a, b) { return lastUsed[a.id] - lastUsed[b.id]; });
+        picks = fresh.concat(stale).slice(0, seats[k]);
+        swappable[k] = picks;
+      }
+      picks.forEach(function (q) { taken[q.id] = true; chosen.push(q); });
+    });
+
+    // A system with too few items to fill its seats even by recycling — one
+    // the bank barely holds, or does not hold at all. A full block with one
+    // seat from a neighbouring system keeps the day running; a short block or
+    // a refusal does not. Unseen items first, then least recently used.
+    if (chosen.length < size) {
+      var rest = shuffle(eligible.filter(function (q) { return !taken[q.id]; }), rng)
+        .sort(function (a, b) {
+          var x = isFresh(a) ? -1 : lastUsed[a.id], y = isFresh(b) ? -1 : lastUsed[b.id];
+          return x - y;
+        });
+      rest.slice(0, size - chosen.length).forEach(function (q) { chosen.push(q); });
+    }
+
+    var owedCompetencies = owed(spec.competencies, total, servedCompetencies);
+    var target = {};
+    Object.keys(owedCompetencies.by).forEach(function (k) {
+      target[k] = (size * owedCompetencies.by[k]) / owedCompetencies.sum;
+    });
+    repairCompetency(chosen, swappable, spec, size, target);
+    return arrange(chosen, rng);
+  }
+
   // 90 seconds per item. Not an invention and not a preference: it is the
   // driver's own rate under BOTH published formats — 60 minutes for 40 items
   // before 2026-05-14, and 30 minutes for 20 items after it
@@ -262,7 +425,8 @@
   function blockSeconds(n) { return n * SECONDS_PER_ITEM; }
 
   var api = {
-    plan: plan, apportion: apportion, blockSeconds: blockSeconds,
+    plan: plan, planExamBlock: planExamBlock, EXAM_DAY: EXAM_DAY,
+    apportion: apportion, blockSeconds: blockSeconds,
     seededRng: seededRng, shuffle: shuffle,
     SECONDS_PER_ITEM: SECONDS_PER_ITEM
   };

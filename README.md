@@ -148,10 +148,18 @@ items nor 1). The match holds for this 40-item set as a set; neither half
 inherits it. Second, **40 items in one 60-minute block is the pre-2026 format
 and exists only in Study Mode.** Exam Mode uses fourteen 30-minute blocks of at
 most 20 items, matching the current form and the capture ("Item: 1 of 20",
-"Block Time Remaining: 29:38"). The compact 120-item demonstration bank is
-recycled only after unused items are exhausted, while never repeating an item
-inside one block or in consecutive blocks. A production content bank should
-contain at least 280 live items to keep an entire simulated day unique.
+"Block Time Remaining: 29:38"). Those fourteen blocks are planned as one day:
+280 seats are apportioned over the system table, and each block is dealt out
+of what the day still owes, so a block's system counts are the floor or the
+ceiling of the day's quota (Gastrointestinal owes 22 items over 14 blocks, so
+1 or 2 a block) and the fourteen blocks sum to the apportionment of 280
+exactly, Human Development's 5 items included. A bank holding at least that
+many live items in every system (280 items apportioned as above is the
+smallest) is served with no item repeated in the day. A smaller bank, such as
+the 120-item one shipped here, recycles: only the systems that have run out,
+least recently used item first, never an item twice in one block or in two
+consecutive blocks. `test/unit/examday.test.mjs` drives all fourteen blocks
+on both kinds of bank.
 
 ## Load your own questions
 
@@ -242,9 +250,14 @@ for research that was never done:
   unauthorized-break behavior when the window blurs, but a normal web page
   cannot provide the operating-system lockdown or proctor controls used at a
   Prometric workstation.
-- **The demonstration bank has 120 items.** The UI can complete all fourteen
-  blocks by recycling older items after the unused pool is exhausted. Use at
-  least 280 live items for a content-unique full-day simulation.
+- **The demonstration bank has 120 items, so a full exam day repeats
+  material.** Exam Mode completes all fourteen blocks on it, but each item is
+  served two or three times: once a system's unseen items run out it recycles
+  its least recently used ones, never within a block or in consecutive blocks.
+  On recycled seats the competency mix is not repaired, so those blocks can
+  drift from the published competency ranges. A bank with 280 live items
+  apportioned over the system table gives a day with no repeat and every
+  block's competency mix in range.
 - **Branding and licensed test content are intentionally absent.** The shell
   and interactions are replicated; USMLE/NBME marks and proprietary questions
   are not.

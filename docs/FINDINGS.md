@@ -17,10 +17,20 @@ wrong) and **traps** (things that look wrong and are deliberate — do not
 > single-block flow, and non-persistent-highlight entries below are superseded.
 > Labs now use the captured 69.8/30.2 viewport split (8.29% crop residual),
 > media has the draggable Invert/Contrast/Zoom gallery, highlights persist by
-> text offset, and Exam Mode runs the 14-block day. The compact 120-item bank
-> recycles older material after six unique blocks; use 280 live items for a
-> content-unique day. Uncaptured modal wording and the timer-warning threshold
-> remain genuine uncertainties.
+> text offset, and Exam Mode runs the 14-block day. Uncaptured modal wording
+> and the timer-warning threshold remain genuine uncertainties.
+>
+> **2026-11-11 correction:** the claim made here on 2026-09-02, that the
+> 120-item bank "recycles older material after six unique blocks", was never
+> measured and was false. Each block was planned alone, a 20-item block takes
+> the same seats from every system each time, and the unused pool ran out of
+> one system at block 5 of 14 (block 12 on a 280-item bank); the route then
+> answered 409. No test drove a whole day. The day is now planned as a day
+> (`planExamBlock` in `js/blockplan.js`, gated by
+> `test/unit/examday.test.mjs`): the 120-item bank completes all fourteen
+> blocks, each item served two or three times, the first repeat falling
+> between blocks 3 and 7; a bank with 280 live items apportioned over the
+> system table is served with no repeat.
 
 | Gap | Detail |
 |---|---|
