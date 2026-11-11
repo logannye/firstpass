@@ -33,6 +33,7 @@ export async function signUp(_prev: SignupState, formData: FormData): Promise<Si
       error.code === 'weak_password' ? 'That password is too easy to guess. Choose a longer or less common one.'
       : error.code === 'email_address_invalid' ? 'That email address was not accepted. Check it and try again.'
       : error.code === 'user_already_exists' || error.code === 'email_exists' ? 'An account with that email already exists. Sign in instead.'
+      : error.code === 'over_email_send_rate_limit' ? 'We cannot send a confirmation email right now. Try again in an hour.'
       : error.status === 429 ? 'Too many attempts. Wait a minute, then try again.'
       : 'Your account could not be created just now. Try again in a few minutes.';
     return { status: 'error', message, email };

@@ -19,6 +19,9 @@ export async function requestReset(_prev: ResetState, formData: FormData): Promi
   const { error } = await supabase.auth.resetPasswordForEmail(email, {
     redirectTo: `${await requestOrigin()}/auth/callback`,
   });
+  if (error?.code === 'over_email_send_rate_limit') {
+    return { status: 'error', message: 'We cannot send a reset email right now. Try again in an hour.', email };
+  }
   if (error?.status === 429) {
     return { status: 'error', message: 'Too many requests. Wait a minute, then try again.', email };
   }
