@@ -146,6 +146,22 @@ html.white-on-black .markBtnContainer svg { stroke: white; }
   vertical-align: top;
 }
 .s1-stem-table th { font-weight: bold; }
+/* A block of "name: value" results inside a plain stem: two aligned columns,
+   no rules. The bottom padding is the captured driver's own rule for a table
+   inside a stem (reference/itd-item-frame.txt:2594). */
+.s1-lab-block { border-collapse: collapse; margin: 0; padding: 0 0 15px 0; display: block; }
+.s1-lab-block td { padding: 0 2.5em 0 0; text-align: left; vertical-align: top; }
+.s1-lab-block td:first-child { padding-left: 1.5em; }
+/* Options that are combinations of changes: one fixed-width column per
+   heading, with the heading row built from an option row whose marker and
+   letter are hidden so every column lines up with the cells beneath it. */
+.s1-option-cells { display: inline-flex; align-items: flex-end; }
+.s1-option-cell { flex: 0 0 9.5em; width: 9.5em; padding: 0 .75em 0 0; text-align: center; }
+.s1-option-heading { font-weight: bold; }
+.s1-option-head .ITSMCOptionMarker,
+.s1-option-head .ITSMCOptionLabelText,
+.s1-option-head .ITSMCOptionLabelSeparator { visibility: hidden; }
+.s1-option-head .label-box, .s1-option-head .ITSMCOptionACCLabel { cursor: default; }
 html.default .s1-stem-table tbody tr:hover { background: #d7dced; }
 html.white-on-black .s1-stem-table tbody tr:hover { background: #222; }
 .s1-stem-chart { width: min(440px, 100%); margin: .4em 0 1em; }

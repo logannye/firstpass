@@ -16,6 +16,7 @@ const SIZES = [10, 20, 30, 40];
 function publicItem(row: any) {
   const out: any = { id: row.id, stem: row.stem, options: row.options };
   if (Array.isArray(row.stem_blocks)) out.stemBlocks = row.stem_blocks;
+  if (Array.isArray(row.option_headers)) out.optionHeaders = row.option_headers;
   if (row.media) out.media = row.media;
   return out;
 }

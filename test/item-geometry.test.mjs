@@ -558,3 +558,35 @@ test('highlights serialize as safe text offsets and restore after an item rerend
   assert.equal(result.records[0].root, 'stem');
   assert.equal(result.restored, result.highlighted);
 });
+
+// An option-table item (Step 1's "which set of changes" format) draws its
+// column headings in a row built to the same structure as an option row, so
+// each heading sits over its column. That only holds while optionHeaderRow
+// and optionRow in js/item.js stay in step: the inter-cell "\n" joins and the
+// strikeout cell's place inside .label-box both move the cells sideways.
+for (const strikeoutVisible of [true, false]) {
+  test(`option-table headings sit over their columns (strikeout ${strikeoutVisible ? 'on' : 'off'})`, async () => {
+    const cols = await page.evaluate((visible) => {
+      const q = {
+        id: 'gate-table', stem: 'Which of the following sets of changes is most likely?',
+        optionHeaders: ['Calcium', 'Phosphate', 'Parathyroid Hormone'],
+        options: [
+          { label: 'A', text: 'Decreased, Increased, Increased', cells: ['Decreased', 'Increased', 'Increased'] },
+          { label: 'B', text: 'Increased, Decreased, Increased', cells: ['Increased', 'Decreased', 'Increased'] },
+        ],
+      };
+      S1.item.render(document.getElementById('itemBody'), q, { struck: [], strikeoutVisible: visible });
+      const lefts = (row) => [...row.querySelectorAll('.s1-option-cell')]
+        .map((el) => el.getBoundingClientRect().left);
+      const rows = [...document.querySelectorAll('#itemBody .ITSMCOptionTable')];
+      return rows.map(lefts);
+    }, strikeoutVisible);
+    assert.equal(cols.length, 3, 'one heading row and two option rows');
+    const [head, ...options] = cols;
+    assert.equal(head.length, 3);
+    for (const row of options) {
+      row.forEach((left, i) => assert.ok(Math.abs(left - head[i]) < 0.5,
+        `column ${i + 1}: heading at ${head[i].toFixed(2)}px, option cell at ${left.toFixed(2)}px`));
+    }
+  });
+}

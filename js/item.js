@@ -129,6 +129,10 @@
     return blocks.slice(0, 100).map(blockHtml).join("");
   }
 
+  function cellWord(cell) {
+    return cell === "\u2191" ? "increased" : cell === "\u2193" ? "decreased" : String(cell);
+  }
+
   function optionRow(q, opt, opts) {
     var struck = (opts.struck || []).indexOf(opt.label) !== -1;
     var checked = opts.answer === opt.label;
@@ -164,8 +168,14 @@
             '<span class="its-item-td ITSMCOptionLabelSeparatorCell">' +
               '<span class="ITSMCOptionLabelSeparator">.</span></span>\n' +
             '<span class="its-item-td ITSMCOptionTextCell">' +
-              '<span class="ITSMCOptionText" data-annotation-root="option-' + esc(opt.label) + '">' +
-                (Array.isArray(opt.blocks) ? opt.blocks.map(blockHtml).join("") : inlineHtml(opt.text)) +
+              '<span class="ITSMCOptionText" data-annotation-root="option-' + esc(opt.label) + '"' +
+                (Array.isArray(opt.cells) && Array.isArray(q.optionHeaders)
+                  ? ' aria-label="' + esc(opt.cells.map(function (cell, i) {
+                      return (q.optionHeaders[i] || "") + ": " + cellWord(cell);
+                    }).join("; ")) + '"'
+                  : '') + '>' +
+                (Array.isArray(opt.blocks) ? opt.blocks.map(blockHtml).join("") :
+                  Array.isArray(opt.cells) ? optionCellsHtml(opt.cells) : inlineHtml(opt.text)) +
               '</span></span>' +
           '</label>' +
           // Inside .label-box, after the label, as in the driver
@@ -196,13 +206,61 @@
   //
   // esc() runs BEFORE the split, so the only markup this can ever produce is
   // the <p> and <br> generated here; nothing in the stem can introduce a tag.
+  //
+  // A paragraph in which EVERY line is "name: value" is a block of results,
+  // and those are set as a two-column table so the values line up under one
+  // another instead of trailing each name at a ragged offset. The table is
+  // borderless: it is a layout for a list of results, not a gridded exhibit
+  // (that is what a `stemBlocks` table is for).
+  var LAB_LINE = /^([^:\n]{2,70}):[ \t]+(\S.*)$/;
+
+  function labBlockHtml(lines) {
+    return '<table class="s1-lab-block"><tbody>' + lines.map(function (line) {
+      var m = LAB_LINE.exec(line);
+      return '<tr><td>' + m[1] + '</td><td>' + m[2] + '</td></tr>';
+    }).join("") + '</tbody></table>';
+  }
+
   function stemHtml(text) {
     return esc(text)
       .split(/\n[ \t]*\n+/)
       .map(function (para) {
+        var lines = para.split("\n");
+        if (lines.length > 1 && lines.every(function (l) { return LAB_LINE.test(l); })) {
+          return labBlockHtml(lines);
+        }
         return '<p>' + para.replace(/\n/g, '<br>') + '</p>';
       })
       .join("");
+  }
+
+  // Options that are combinations of changes ("arrow tables"): the item names
+  // the columns once in `optionHeaders`, and each option carries one cell per
+  // column. The heading row reuses the option row's own structure with its
+  // marker and letter hidden, so the columns line up without a second layout.
+  function optionCellsHtml(cells, tag) {
+    return '<span class="s1-option-cells">' + cells.slice(0, 8).map(function (cell) {
+      return '<span class="s1-option-cell' + (tag ? ' ' + tag : '') + '">' + inlineHtml(cell) + '</span>';
+    }).join("") + '</span>';
+  }
+
+  function optionHeaderRow(q, opts) {
+    if (!Array.isArray(q.optionHeaders) || !q.optionHeaders.length) return "";
+    return '<div class="ITSMCOptionTable s1-option-head" aria-hidden="true">' +
+      '<div class="its-item-tr">' +
+        '<span class="its-item-td ITSMCOptionMarkerCell">' +
+          '<input type="radio" class="ITSMCOptionMarker" disabled tabindex="-1"></span>' +
+        '<div class="label-box"><span class="ITSMCOptionACCLabel">' +
+          // The same "\n" joins and the same strikeout position as optionRow,
+          // so the headings sit over the option cells to the pixel.
+          '<span class="its-item-td ITSMCOptionLabelTextCell"><span class="ITSMCOptionLabelText">A</span></span>\n' +
+          '<span class="its-item-td ITSMCOptionLabelSeparatorCell"><span class="ITSMCOptionLabelSeparator">.</span></span>\n' +
+          '<span class="its-item-td ITSMCOptionTextCell"><span class="ITSMCOptionText">' +
+            optionCellsHtml(q.optionHeaders, "s1-option-heading") + '</span></span>' +
+        '</span>' +
+        (opts.strikeoutVisible ? '<span class="its-item-td ITSMCOptionStrikeout"></span>' : '') +
+        '</div>' +
+      '</div></div>';
   }
 
   // The driver splits the item into .ITSStemLeft (stem) + .ITSStemRight
@@ -217,7 +275,10 @@
       return optionRow(q, o, opts);
     }).join("");
     var stem = '<div class="ITSStemText" data-annotation-root="stem">' + richStemHtml(q) + '</div>';
-    var optionBox = options ? '<div class="optionOutline">' + options + '</div>' : '';
+    var optionBox = options
+      ? '<div class="optionOutline' + (Array.isArray(q.optionHeaders) && q.optionHeaders.length ? ' s1-option-grid' : '') +
+        '">' + optionHeaderRow(q, opts) + options + '</div>'
+      : '';
     var proceed = '<div class="nextBtnContainer"><button id="ProceedBtn" class="nextBtn" type="button">Proceed to Next Item</button></div>';
 
     // In the captured driver the stem, options, and Proceed button all live in
