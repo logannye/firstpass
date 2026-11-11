@@ -219,11 +219,17 @@ for (const { cls, vw, binds } of ZOOM_LADDER) {
       }, cls);
       const stem = await rectOf('.ITSStemText');
       const avail = await page.evaluate(() => {
+        // Visual width available to a width:auto child of #itemBody, measured
+        // with a probe rather than computed. #itemBody's padding is inside
+        // its own `zoom`, so subtracting the computed padding from the
+        // on-screen rect mixes zoomed and unzoomed pixels: at zoom200 that
+        // arithmetic was 15px out the moment the body had any side padding.
         const b = document.getElementById('itemBody');
-        const cs = getComputedStyle(b);
-        // Visual width available to a width:auto child: #itemBody's own
-        // content box, times the `zoom` its ancestor chain applies.
-        return b.getBoundingClientRect().width - (parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight));
+        const probe = document.createElement('div');
+        b.appendChild(probe);
+        const w = probe.getBoundingClientRect().width;
+        probe.remove();
+        return w;
       });
       assert.ok(Math.abs(stem.w - avail) < 1.5,
         `${cls}: the cap is inert, so .ITSStemText should fill its ${avail.toFixed(1)}px ` +
@@ -252,17 +258,25 @@ test('the four zoom rungs are four DIFFERENT widths, strictly increasing', async
   }
 });
 
-test('the item body keeps the driver\'s 20px visual inset at every zoom rung', async () => {
+// 22px, not the driver's 20px body margin alone: the captures put the frame's
+// content 2px further in than reference/itd-measure.json's iframe rect plus
+// that margin (Mark Question's checkbox is at x=129 in step1-new-03.png and
+// step1-new-labs.png, where 106 + 20 + its own 1px border, 6px padding and
+// 4px margin less the container's -10px gives 127). See #itemBody in
+// css/item.css.
+test('the item body keeps the captured 22px visual inset at every zoom rung', async () => {
   for (const { cls } of ZOOM_LADDER) {
     const inset = await page.evaluate((c) => {
       document.documentElement.className = 'default ' + c;
       S1.app.refresh();
       const pane = document.getElementById('itemPane').getBoundingClientRect();
       const body = document.getElementById('itemBody').getBoundingClientRect();
-      return body.left - pane.left;
+      return { left: body.left - pane.left, top: body.top - pane.top };
     }, cls);
-    assert.ok(Math.abs(inset - 20) < 1.5,
-      `${cls}: item inset is ${inset.toFixed(1)}px; driver body margin is 20px`);
+    assert.ok(Math.abs(inset.left - 22) < 0.5,
+      `${cls}: item inset is ${inset.left.toFixed(1)}px from the left; the captures show 22px`);
+    assert.ok(Math.abs(inset.top - 22) < 0.5,
+      `${cls}: item inset is ${inset.top.toFixed(1)}px from the top; the captures show 22px`);
   }
 });
 
@@ -544,3 +558,35 @@ test('highlights serialize as safe text offsets and restore after an item rerend
   assert.equal(result.records[0].root, 'stem');
   assert.equal(result.restored, result.highlighted);
 });
+
+// An option-table item (Step 1's "which set of changes" format) draws its
+// column headings in a row built to the same structure as an option row, so
+// each heading sits over its column. That only holds while optionHeaderRow
+// and optionRow in js/item.js stay in step: the inter-cell "\n" joins and the
+// strikeout cell's place inside .label-box both move the cells sideways.
+for (const strikeoutVisible of [true, false]) {
+  test(`option-table headings sit over their columns (strikeout ${strikeoutVisible ? 'on' : 'off'})`, async () => {
+    const cols = await page.evaluate((visible) => {
+      const q = {
+        id: 'gate-table', stem: 'Which of the following sets of changes is most likely?',
+        optionHeaders: ['Calcium', 'Phosphate', 'Parathyroid Hormone'],
+        options: [
+          { label: 'A', text: 'Decreased, Increased, Increased', cells: ['Decreased', 'Increased', 'Increased'] },
+          { label: 'B', text: 'Increased, Decreased, Increased', cells: ['Increased', 'Decreased', 'Increased'] },
+        ],
+      };
+      S1.item.render(document.getElementById('itemBody'), q, { struck: [], strikeoutVisible: visible });
+      const lefts = (row) => [...row.querySelectorAll('.s1-option-cell')]
+        .map((el) => el.getBoundingClientRect().left);
+      const rows = [...document.querySelectorAll('#itemBody .ITSMCOptionTable')];
+      return rows.map(lefts);
+    }, strikeoutVisible);
+    assert.equal(cols.length, 3, 'one heading row and two option rows');
+    const [head, ...options] = cols;
+    assert.equal(head.length, 3);
+    for (const row of options) {
+      row.forEach((left, i) => assert.ok(Math.abs(left - head[i]) < 0.5,
+        `column ${i + 1}: heading at ${head[i].toFixed(2)}px, option cell at ${left.toFixed(2)}px`));
+    }
+  });
+}
