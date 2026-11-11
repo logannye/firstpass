@@ -42,7 +42,7 @@ export function AuthShell({ title, lead, children, footer }: {
             <dd className="mt-1 leading-relaxed">The same timer, question list, lab values, calculator and strikeout.</dd>
           </div>
           <div>
-            <dt className="text-lg font-semibold text-white">280 original questions</dt>
+            <dt className="text-lg font-semibold text-white">320 original questions</dt>
             <dd className="mt-1 leading-relaxed">Weighted to the published Step 1 content outline.</dd>
           </div>
           <div>

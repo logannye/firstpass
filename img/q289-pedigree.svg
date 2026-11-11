@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="330" viewBox="0 0 520 330" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="520" height="330" fill="#fff"/>
+<line x1="198" y1="46" x2="262" y2="46" stroke="#000" stroke-width="1.5"/>
+<line x1="230" y1="46" x2="230" y2="108" stroke="#000" stroke-width="1.5"/>
+<line x1="134" y1="108" x2="390" y2="108" stroke="#000" stroke-width="1.5"/>
+<line x1="134" y1="108" x2="134" y2="150" stroke="#000" stroke-width="1.5"/>
+<line x1="262" y1="108" x2="262" y2="150" stroke="#000" stroke-width="1.5"/>
+<line x1="390" y1="108" x2="390" y2="150" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="150" x2="134" y2="150" stroke="#000" stroke-width="1.5"/>
+<line x1="102" y1="150" x2="102" y2="212" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="212" x2="198" y2="212" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="212" x2="70" y2="254" stroke="#000" stroke-width="1.5"/>
+<line x1="134" y1="212" x2="134" y2="254" stroke="#000" stroke-width="1.5"/>
+<line x1="198" y1="212" x2="198" y2="254" stroke="#000" stroke-width="1.5"/>
+<line x1="390" y1="150" x2="454" y2="150" stroke="#000" stroke-width="1.5"/>
+<line x1="422" y1="150" x2="422" y2="212" stroke="#000" stroke-width="1.5"/>
+<line x1="390" y1="212" x2="454" y2="212" stroke="#000" stroke-width="1.5"/>
+<line x1="390" y1="212" x2="390" y2="254" stroke="#000" stroke-width="1.5"/>
+<line x1="454" y1="212" x2="454" y2="254" stroke="#000" stroke-width="1.5"/>
+<rect x="183" y="31" width="30" height="30" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="198" y="79" text-anchor="middle" font-size="12">1</text>
+<circle cx="262" cy="46" r="15" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="262" y="79" text-anchor="middle" font-size="12">2</text>
+<rect x="55" y="135" width="30" height="30" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="70" y="183" text-anchor="middle" font-size="12">1</text>
+<circle cx="134" cy="150" r="15" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="134" y="183" text-anchor="middle" font-size="12">2</text>
+<rect x="247" y="135" width="30" height="30" fill="#000" stroke="#000" stroke-width="1.5"/>
+<line x1="241" y1="171" x2="283" y2="129" stroke="#000" stroke-width="1.5"/>
+<text x="262" y="187" text-anchor="middle" font-size="12">3</text>
+<circle cx="390" cy="150" r="15" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="390" y="183" text-anchor="middle" font-size="12">4</text>
+<rect x="439" y="135" width="30" height="30" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="454" y="183" text-anchor="middle" font-size="12">5</text>
+<circle cx="70" cy="254" r="15" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="70" y="287" text-anchor="middle" font-size="12">1</text>
+<rect x="119" y="239" width="30" height="30" fill="#000" stroke="#000" stroke-width="1.5"/>
+<line x1="94" y1="288" x2="115" y2="271" stroke="#000" stroke-width="1.5"/>
+<path d="M106 273L116 270L113 280Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="134" y="291" text-anchor="middle" font-size="12">2</text>
+<rect x="183" y="239" width="30" height="30" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="198" y="287" text-anchor="middle" font-size="12">3</text>
+<rect x="375" y="239" width="30" height="30" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="390" y="287" text-anchor="middle" font-size="12">4</text>
+<circle cx="454" cy="254" r="15" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="454" y="287" text-anchor="middle" font-size="12">5</text>
+<text x="22" y="51" text-anchor="middle" font-weight="bold">I</text>
+<text x="22" y="155" text-anchor="middle" font-weight="bold">II</text>
+<text x="22" y="259" text-anchor="middle" font-weight="bold">III</text>
+<rect x="370" y="300" width="16" height="16" fill="#000" stroke="#000" stroke-width="1.5"/>
+<circle cx="402" cy="308" r="8" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="418" y="313" text-anchor="start" font-size="12">Affected</text>
+</svg>
