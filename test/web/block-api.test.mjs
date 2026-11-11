@@ -57,12 +57,26 @@ test('NO payload carries an answer key', { skip }, async () => {
 
   const raw = JSON.stringify(block);
   assert.doesNotMatch(raw, /"answer"/, 'an answer field reached the browser');
+  // An allowlist, not a denylist: the three fields every item has, plus the
+  // three presentation fields publicItem() in app/api/block/route.ts adds when
+  // an item carries them (an exhibit, a lab table or chart in the stem, the
+  // column headings of an option table). Anything else is a leak: `answer`,
+  // and also `system`, `competency` and `disciplines`, which tell an examinee
+  // what an item is testing.
+  const OPTIONAL = ['media', 'optionHeaders', 'stemBlocks'];
   for (const it of block.items) {
     assert.deepEqual(
-      Object.keys(it).sort().filter((k) => k !== 'media'),
+      Object.keys(it).sort().filter((k) => !OPTIONAL.includes(k)),
       ['id', 'options', 'stem'],
       `unexpected fields on item ${it.id}: ${Object.keys(it)}`
     );
+    for (const o of it.options) {
+      assert.deepEqual(
+        Object.keys(o).sort().filter((k) => k !== 'cells'),
+        ['label', 'text'],
+        `unexpected fields on an option of ${it.id}: ${Object.keys(o)}`
+      );
+    }
   }
 });
 
@@ -184,7 +198,13 @@ test('ending a block returns the key, and only then', { skip }, async () => {
 
   assert.equal(out.results.length, 10, `expected 10 results, got ${out.results.length}`);
   assert.equal(out.score.total, 10);
-  assert.ok(out.results.every((r) => /^[A-E]$/.test(r.answer)), 'a result has no answer key');
+  // The key is one of that item's own option labels. Not /^[A-E]$/: Step 1
+  // items run to more than five options, and the bank's keys run to F.
+  const labels = Object.fromEntries(block.items.map((it) => [it.id, it.options.map((o) => o.label)]));
+  for (const r of out.results) {
+    assert.ok(labels[r.itemId].includes(r.answer),
+      `${r.itemId}: key ${JSON.stringify(r.answer)} is not one of its options ${labels[r.itemId].join('')}`);
+  }
 
   const answered = out.results.find((r) => r.itemId === block.items[0].id);
   assert.equal(answered.chosen, 'A');
