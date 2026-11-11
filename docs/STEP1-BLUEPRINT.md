@@ -206,7 +206,7 @@ applied first. `disciplines` is never sent to the browser.
 
 Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
 
-- **The bank has 320 items; an exam day uses 280 of them.**
+- **The bank has 360 items; an exam day uses 280 of them.**
 - **A full exam day completes on it with no item repeated** (`planExamBlock`
   in `js/blockplan.js`). Each block used to be planned alone: a 20-item block takes a fixed number of items
   from each system (2 or 3; none from Human Development), fourteen of those
@@ -217,15 +217,22 @@ Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
   with 280 distinct items, every block held Medical Knowledge 13 and Patient
   Care: Diagnosis 4 or 5, and Human Development's 5 items were served;
   `test/unit/examday.test.mjs` drives all fourteen blocks, on the shipped bank
-  as well as on a synthetic 280. At 320 a day is still 280 distinct items and
-  leaves 40 unserved. What stays open: two days share at least 240 items.
-- **17 items (5%) carry a drawn figure; none carries a photograph,
-  radiograph or micrograph.** The figures are two rhythm strips, a
+  as well as on a synthetic 280. At 360 a day is still 280 distinct items and
+  leaves 80 unserved. What stays open: two days share at least 200 items.
+- **34 items (9%) carry a drawn figure; none carries a photograph,
+  radiograph or micrograph.** The first 17 are two rhythm strips, a
   pressure-volume loop, a flow-volume loop, a lung-volume tracing, renal
   glucose titration, two pedigrees, oxygen-content curves, a cord section, an
   audiogram, esophageal manometry, a calcium and parathyroid hormone curve, a
   dose-response curve, a double reciprocal plot, a survival curve and a forest
-  plot. Each is original, drawn by `tools/gen-figures.mjs` into `img/`, and
+  plot. The second 17 (q321 onward) add the forms the first set lacked:
+  laboratory techniques (a Southern blot, a Northern blot, flow cytometry
+  plots), lettered anatomy (a nephron, the visual pathway, a skin section, a
+  hepatic lobule), an acid-base diagram and menstrual-cycle hormone curves
+  answered by letter, and more tracings and graphs (ventricular and aortic
+  pressures, pacemaker potentials, renal clearance, repetitive nerve
+  stimulation, a growth chart, a plasma concentration curve, a scatter plot,
+  and incidence and prevalence curves). Each is original, drawn by `tools/gen-figures.mjs` into `img/`, and
   held to that generator by `test/unit/figures.test.mjs`, which also checks
   that the alternative text does not name the finding. Four older items carry
   an inline graph. The official sample booklet depends on a picture in about
@@ -233,15 +240,16 @@ Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
   radiographs and micrographs, which this bank cannot draw. Those need
   original or licensed images; none may come from `reference/`.
 - **Vital signs are still given less often than in the official booklet**
-  (full set 22% of items against 27%, any mention of vital signs 47% against
+  (full set 24% of items against 27%, any mention of vital signs 48% against
   58%; section 12). They were added only where the values were safe for the diagnosis.
 - Two pairs of items sit close in subject: q134 and q191 (fat-soluble vitamin
   deficiency in cystic fibrosis), and q44, q89, q125 and q167 (cobalamin
   deficiency from four causes). Each asks something different, and the
   overlap gate passes, but a block can draw two of them.
 - Several discipline rows sit within a few items of the edge of their
-  published range (nutrition 15.3% against a floor of 15%, pathology 46.6%
-  against 45%, physiology 31.9% against 30%, histology 6.3% against 5%, and
+  published range (nutrition 15.3% against a floor of 15%, pathology 47.2%
+  against 45%, physiology 31.1% against 30%, anatomy 10.6% and behavioral
+  sciences 10.6% against 10%, histology 6.9% against 5%, and
   genetics 9.4% against a ceiling of 10%). Each new batch has to be planned against all eleven rows
   at once, because adding items to one row lowers every other row's share.
 - **Bank size is constrained by the block sampler.** Every Communication item
@@ -249,13 +257,14 @@ Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
   swapping within a system, so a Communication item filed under any other
   system is swapped out of every 40-item block and is never served. A bank
   size is therefore usable only where the two apportionments give those rows
-  the same count: 184, 230, 280 and 320 do (320 gives 24 and 24); 228, 231 to
+  the same count: 184, 230, 280, 320 and 360 do (360 gives 27 and 27); 228, 231 to
   233, 276 and 277 do not. Check this before choosing another size.
 - The Nutrition row (15–20%) is met, but its transcription is still flagged in
   the specification file as needing one look by eye at the source.
 - Cover-the-options and option homogeneity are not machine-checkable. Every
   item has now been read by a second reader who answered it without the key
-  and then criticised it: q281 to q320 as written, figures included (40 of 40
+  and then criticised it: q321 to q360 as written, figures included (40 of 40
+  keys agreed; the readers' findings were applied, the 18 items changed were read again, 18 of 18, and the six changed a second time were read a third time, 6 of 6; what the readers flagged most was a figure the stem made redundant, and q346 was rewritten for it), q281 to q320 as written, figures included (40 of 40
   keys agreed; the readers' findings were applied and the 14 items changed were read again, 14 of 14), q231 to q280 as written (50 of 50 keys agreed), and
   q01 to q230 after the restyle of 2026-11-11 (227 of 227; the three graph
   items q68, q88 and q111 were not re-read). The readers' findings were
@@ -348,7 +357,7 @@ statistics; a sample booklet need not match a live form.
   for an estimate, a count or the name of a concept. Options are concept
   terms, ascending integers or unevaluated expressions.
 
-**Where the bank stands against this (2026-11-11).** Items q231 to q320 were
+**Where the bank stands against this (2026-11-11).** Items q231 to q360 were
 written to these conventions. Items q01 to q230, written before the booklet
 was measured, were rewritten to them on 2026-11-11: vignettes re-ordered and
 lengthened, options cut to short noun phrases, arrows replaced by words, the
@@ -357,16 +366,16 @@ removed where the item stood without them, and vital signs added to 62 items.
 The medicine and the keyed answers were not changed except where a reader
 found a fault.
 
-| Measure | Official booklet | This bank (320) |
+| Measure | Official booklet | This bank (360) |
 |---|---|---|
 | Vignette length, words (quartiles) | 77 / 96 / 127 | 86 / 103 / 115 |
 | Option length, words (median) | 3 | 3 |
-| Five options | 76% | 75% |
-| "Which of the following is the most likely diagnosis?" verbatim | 5% | 2% |
-| Opens the reason for the visit with "N-day history of" | 40% | 50% |
-| Full vital signs / partial / "within normal limits" / none | 27 / 15 / 16 / 42% | 22 / 14 / 11 / 53% |
+| Five options | 76% | 76% |
+| "Which of the following is the most likely diagnosis?" verbatim | 5% | 4% |
+| Opens the reason for the visit with "N-day history of" | 40% | 54% |
+| Full vital signs / partial / "within normal limits" / none | 27 / 15 / 16 / 42% | 24 / 14 / 10 / 52% |
 | Laboratory values tabulated | 12% | 12% |
-| Depends on a picture | 18% | 5% (17 drawn figures; four more items carry an inline graph) |
+| Depends on a picture | 18% | 9% (34 drawn figures; four more items carry an inline graph) |
 
 The bank's column is recomputed by hand from `data/questions.js`, not by
 `tools/audit-bank.mjs`; recount it after any large edit.

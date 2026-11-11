@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="380" viewBox="0 0 400 380" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="400" height="380" fill="#fff"/>
+<rect x="96" y="60" width="290" height="300" fill="#f1f1f1" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="54" text-anchor="end" font-size="12">kb</text>
+<text x="88" y="112.6" text-anchor="end" font-size="12">4</text>
+<text x="88" y="141.8" text-anchor="end" font-size="12">3</text>
+<text x="88" y="182.9" text-anchor="end" font-size="12">2</text>
+<text x="88" y="212" text-anchor="end" font-size="12">1.5</text>
+<text x="88" y="253.1" text-anchor="end" font-size="12">1</text>
+<text x="88" y="323.4" text-anchor="end" font-size="12">0.5</text>
+<text x="146" y="37" text-anchor="middle" font-size="12">Size</text>
+<text x="146" y="52" text-anchor="middle" font-size="12">markers</text>
+<rect x="120" y="65" width="52" height="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="120" y="107.1" width="52" height="3" fill="#555" stroke="#000" stroke-width="0"/>
+<rect x="120" y="136.3" width="52" height="3" fill="#555" stroke="#000" stroke-width="0"/>
+<rect x="120" y="177.4" width="52" height="3" fill="#555" stroke="#000" stroke-width="0"/>
+<rect x="120" y="206.5" width="52" height="3" fill="#555" stroke="#000" stroke-width="0"/>
+<rect x="120" y="247.6" width="52" height="3" fill="#555" stroke="#000" stroke-width="0"/>
+<rect x="120" y="317.9" width="52" height="3" fill="#555" stroke="#000" stroke-width="0"/>
+<text x="241" y="52" text-anchor="middle" font-size="12">Thyroid</text>
+<rect x="215" y="65" width="52" height="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="215" y="245.6" width="52" height="7" fill="#000" stroke="#000" stroke-width="0"/>
+<text x="336" y="52" text-anchor="middle" font-size="12">Brain</text>
+<rect x="310" y="65" width="52" height="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="310" y="219" width="52" height="7" fill="#000" stroke="#000" stroke-width="0"/>
+</svg>

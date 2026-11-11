@@ -64,8 +64,8 @@ const countBy = (field) => QUESTIONS.reduce((acc, q) => {
 // The bank, not a block. js/blockplan.js draws blocks of 10/20/30/40 from it;
 // what is asserted here is that the BANK itself is proportioned, so that every
 // draw starts from a conformant population.
-test('the bank is 320 items', () => {
-  assert.equal(QUESTIONS.length, 320);
+test('the bank is 360 items', () => {
+  assert.equal(QUESTIONS.length, 360);
 });
 
 // Every system must hold enough items to fill its seats in the largest block,
@@ -365,8 +365,10 @@ test('no item repeats an option within itself', () => {
   const bad = [];
   for (const q of QUESTIONS) {
     // norm() drops everything but letters and digits, which would make every
-    // row of an arrow table identical; those are compared as written.
-    const texts = q.options.map((o) => (q.optionHeaders ? o.text : norm(o.text)));
+    // row of an arrow table identical, and would make −0.9 and 0.9 the same
+    // number; arrow tables and all-numeric options are compared as written.
+    const numeric = q.options.every((o) => /^[-−]?\d/.test(o.text));
+    const texts = q.options.map((o) => (q.optionHeaders || numeric ? o.text : norm(o.text)));
     if (new Set(texts).size !== texts.length) bad.push(q.id);
   }
   assert.deepEqual(bad, [], `items with a duplicated option: ${bad.join(', ')}`);

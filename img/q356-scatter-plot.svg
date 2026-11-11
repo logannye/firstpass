@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="520" height="360" fill="#fff"/>
+<line x1="64" y1="20" x2="64" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="496" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="64" y2="311" stroke="#000" stroke-width="1"/>
+<text x="64" y="325" text-anchor="middle">0</text>
+<line x1="150.4" y1="306" x2="150.4" y2="311" stroke="#000" stroke-width="1"/>
+<text x="150.4" y="325" text-anchor="middle">2</text>
+<line x1="236.8" y1="306" x2="236.8" y2="311" stroke="#000" stroke-width="1"/>
+<text x="236.8" y="325" text-anchor="middle">4</text>
+<line x1="323.2" y1="306" x2="323.2" y2="311" stroke="#000" stroke-width="1"/>
+<text x="323.2" y="325" text-anchor="middle">6</text>
+<line x1="409.6" y1="306" x2="409.6" y2="311" stroke="#000" stroke-width="1"/>
+<text x="409.6" y="325" text-anchor="middle">8</text>
+<line x1="496" y1="306" x2="496" y2="311" stroke="#000" stroke-width="1"/>
+<text x="496" y="325" text-anchor="middle">10</text>
+<line x1="59" y1="306" x2="64" y2="306" stroke="#000" stroke-width="1"/>
+<text x="55" y="310" text-anchor="end">40</text>
+<line x1="59" y1="258.3" x2="64" y2="258.3" stroke="#000" stroke-width="1"/>
+<text x="55" y="262.3" text-anchor="end">50</text>
+<line x1="59" y1="210.7" x2="64" y2="210.7" stroke="#000" stroke-width="1"/>
+<text x="55" y="214.7" text-anchor="end">60</text>
+<line x1="59" y1="163" x2="64" y2="163" stroke="#000" stroke-width="1"/>
+<text x="55" y="167" text-anchor="end">70</text>
+<line x1="59" y1="115.3" x2="64" y2="115.3" stroke="#000" stroke-width="1"/>
+<text x="55" y="119.3" text-anchor="end">80</text>
+<line x1="59" y1="67.7" x2="64" y2="67.7" stroke="#000" stroke-width="1"/>
+<text x="55" y="71.7" text-anchor="end">90</text>
+<line x1="59" y1="20" x2="64" y2="20" stroke="#000" stroke-width="1"/>
+<text x="55" y="24" text-anchor="end">100</text>
+<text x="280" y="348" text-anchor="middle">Exercise (hours per week)</text>
+<text x="16" y="163" text-anchor="middle" transform="rotate(-90 16 163)">Resting heart rate (beats/min)</text>
+<circle cx="229.9" cy="162.2" r="3.2" fill="#000"/>
+<circle cx="417.4" cy="199.4" r="3.2" fill="#000"/>
+<circle cx="396.4" cy="222.5" r="3.2" fill="#000"/>
+<circle cx="94.6" cy="111.2" r="3.2" fill="#000"/>
+<circle cx="230.9" cy="150.5" r="3.2" fill="#000"/>
+<circle cx="258" cy="155.1" r="3.2" fill="#000"/>
+<circle cx="351.5" cy="199" r="3.2" fill="#000"/>
+<circle cx="442.5" cy="216" r="3.2" fill="#000"/>
+<circle cx="401.6" cy="213.6" r="3.2" fill="#000"/>
+<circle cx="355.9" cy="164.7" r="3.2" fill="#000"/>
+<circle cx="291.9" cy="169.2" r="3.2" fill="#000"/>
+<circle cx="181.7" cy="114.2" r="3.2" fill="#000"/>
+<circle cx="299.8" cy="154.3" r="3.2" fill="#000"/>
+<circle cx="369.4" cy="176.9" r="3.2" fill="#000"/>
+<circle cx="402.2" cy="167.4" r="3.2" fill="#000"/>
+<circle cx="418" cy="223.4" r="3.2" fill="#000"/>
+<circle cx="214.3" cy="154.9" r="3.2" fill="#000"/>
+<circle cx="183.6" cy="135.2" r="3.2" fill="#000"/>
+<circle cx="182.6" cy="81.6" r="3.2" fill="#000"/>
+<circle cx="262.8" cy="139.1" r="3.2" fill="#000"/>
+<circle cx="278" cy="133.2" r="3.2" fill="#000"/>
+<circle cx="382.2" cy="198.5" r="3.2" fill="#000"/>
+<circle cx="474.2" cy="242.2" r="3.2" fill="#000"/>
+<circle cx="454.2" cy="217.6" r="3.2" fill="#000"/>
+<circle cx="379.4" cy="188.8" r="3.2" fill="#000"/>
+<circle cx="259.6" cy="154.2" r="3.2" fill="#000"/>
+<circle cx="366.6" cy="179.4" r="3.2" fill="#000"/>
+<circle cx="328.2" cy="182.5" r="3.2" fill="#000"/>
+<circle cx="393.9" cy="177.8" r="3.2" fill="#000"/>
+<circle cx="420.7" cy="207.8" r="3.2" fill="#000"/>
+<circle cx="286.2" cy="179.3" r="3.2" fill="#000"/>
+<circle cx="407.1" cy="196.3" r="3.2" fill="#000"/>
+<circle cx="357.2" cy="150.8" r="3.2" fill="#000"/>
+<circle cx="423.8" cy="192.6" r="3.2" fill="#000"/>
+<circle cx="401.5" cy="207.9" r="3.2" fill="#000"/>
+<circle cx="312" cy="166.4" r="3.2" fill="#000"/>
+<circle cx="299.9" cy="168.4" r="3.2" fill="#000"/>
+<circle cx="304.1" cy="146.5" r="3.2" fill="#000"/>
+<circle cx="277.4" cy="139.8" r="3.2" fill="#000"/>
+<circle cx="94.7" cy="98.9" r="3.2" fill="#000"/>
+</svg>

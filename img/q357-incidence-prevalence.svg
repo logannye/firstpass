@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="520" height="360" fill="#fff"/>
+<line x1="64" y1="20" x2="64" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="496" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="64" y2="311" stroke="#000" stroke-width="1"/>
+<text x="64" y="325" text-anchor="middle">0</text>
+<line x1="172" y1="306" x2="172" y2="311" stroke="#000" stroke-width="1"/>
+<text x="172" y="325" text-anchor="middle">5</text>
+<line x1="280" y1="306" x2="280" y2="311" stroke="#000" stroke-width="1"/>
+<text x="280" y="325" text-anchor="middle">10</text>
+<line x1="388" y1="306" x2="388" y2="311" stroke="#000" stroke-width="1"/>
+<text x="388" y="325" text-anchor="middle">15</text>
+<line x1="496" y1="306" x2="496" y2="311" stroke="#000" stroke-width="1"/>
+<text x="496" y="325" text-anchor="middle">20</text>
+<line x1="59" y1="306" x2="64" y2="306" stroke="#000" stroke-width="1"/>
+<text x="55" y="310" text-anchor="end">0</text>
+<line x1="59" y1="248.8" x2="64" y2="248.8" stroke="#000" stroke-width="1"/>
+<text x="55" y="252.8" text-anchor="end">100</text>
+<line x1="59" y1="191.6" x2="64" y2="191.6" stroke="#000" stroke-width="1"/>
+<text x="55" y="195.6" text-anchor="end">200</text>
+<line x1="59" y1="134.4" x2="64" y2="134.4" stroke="#000" stroke-width="1"/>
+<text x="55" y="138.4" text-anchor="end">300</text>
+<line x1="59" y1="77.2" x2="64" y2="77.2" stroke="#000" stroke-width="1"/>
+<text x="55" y="81.2" text-anchor="end">400</text>
+<line x1="59" y1="20" x2="64" y2="20" stroke="#000" stroke-width="1"/>
+<text x="55" y="24" text-anchor="end">500</text>
+<text x="280" y="348" text-anchor="middle">Year</text>
+<text x="16" y="163" text-anchor="middle" transform="rotate(-90 16 163)">Cases per 100,000 population</text>
+<path d="M64 283.1L85.6 282.5L107.2 283.7L128.8 283.1L150.4 282L172 283.1L193.6 283.7L215.2 282.5L236.8 283.1L258.4 283.1L280 282.5L301.6 283.7L323.2 283.1L344.8 282.5L366.4 283.1L388 283.7L409.6 282.5L431.2 283.1L452.8 283.1L474.4 282.5L496 283.1" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="64" cy="283.1" r="2.6" fill="#000"/>
+<circle cx="85.6" cy="282.5" r="2.6" fill="#000"/>
+<circle cx="107.2" cy="283.7" r="2.6" fill="#000"/>
+<circle cx="128.8" cy="283.1" r="2.6" fill="#000"/>
+<circle cx="150.4" cy="282" r="2.6" fill="#000"/>
+<circle cx="172" cy="283.1" r="2.6" fill="#000"/>
+<circle cx="193.6" cy="283.7" r="2.6" fill="#000"/>
+<circle cx="215.2" cy="282.5" r="2.6" fill="#000"/>
+<circle cx="236.8" cy="283.1" r="2.6" fill="#000"/>
+<circle cx="258.4" cy="283.1" r="2.6" fill="#000"/>
+<circle cx="280" cy="282.5" r="2.6" fill="#000"/>
+<circle cx="301.6" cy="283.7" r="2.6" fill="#000"/>
+<circle cx="323.2" cy="283.1" r="2.6" fill="#000"/>
+<circle cx="344.8" cy="282.5" r="2.6" fill="#000"/>
+<circle cx="366.4" cy="283.1" r="2.6" fill="#000"/>
+<circle cx="388" cy="283.7" r="2.6" fill="#000"/>
+<circle cx="409.6" cy="282.5" r="2.6" fill="#000"/>
+<circle cx="431.2" cy="283.1" r="2.6" fill="#000"/>
+<circle cx="452.8" cy="283.1" r="2.6" fill="#000"/>
+<circle cx="474.4" cy="282.5" r="2.6" fill="#000"/>
+<circle cx="496" cy="283.1" r="2.6" fill="#000"/>
+<path d="M64 191.6L85.6 190.5L107.2 192.2L128.8 191L150.4 191.6L172 192.7L193.6 191L215.2 191.6L236.8 190.5L258.4 192.2L280 191.6L301.6 171L323.2 152.7L344.8 136.7L366.4 122.4L388 109.8L409.6 98.9L431.2 89.2L452.8 80.6L474.4 73.2L496 66.9" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="64" cy="191.6" r="2.6" fill="#000"/>
+<circle cx="85.6" cy="190.5" r="2.6" fill="#000"/>
+<circle cx="107.2" cy="192.2" r="2.6" fill="#000"/>
+<circle cx="128.8" cy="191" r="2.6" fill="#000"/>
+<circle cx="150.4" cy="191.6" r="2.6" fill="#000"/>
+<circle cx="172" cy="192.7" r="2.6" fill="#000"/>
+<circle cx="193.6" cy="191" r="2.6" fill="#000"/>
+<circle cx="215.2" cy="191.6" r="2.6" fill="#000"/>
+<circle cx="236.8" cy="190.5" r="2.6" fill="#000"/>
+<circle cx="258.4" cy="192.2" r="2.6" fill="#000"/>
+<circle cx="280" cy="191.6" r="2.6" fill="#000"/>
+<circle cx="301.6" cy="171" r="2.6" fill="#000"/>
+<circle cx="323.2" cy="152.7" r="2.6" fill="#000"/>
+<circle cx="344.8" cy="136.7" r="2.6" fill="#000"/>
+<circle cx="366.4" cy="122.4" r="2.6" fill="#000"/>
+<circle cx="388" cy="109.8" r="2.6" fill="#000"/>
+<circle cx="409.6" cy="98.9" r="2.6" fill="#000"/>
+<circle cx="431.2" cy="89.2" r="2.6" fill="#000"/>
+<circle cx="452.8" cy="80.6" r="2.6" fill="#000"/>
+<circle cx="474.4" cy="73.2" r="2.6" fill="#000"/>
+<circle cx="496" cy="66.9" r="2.6" fill="#000"/>
+<line x1="82" y1="34" x2="116" y2="34" stroke="#000" stroke-width="2"/><text x="124" y="38" text-anchor="start">Prevalence</text>
+<line x1="82" y1="54" x2="116" y2="54" stroke="#000" stroke-width="2" stroke-dasharray="7 5"/><text x="124" y="58" text-anchor="start">Annual incidence</text>
+</svg>
