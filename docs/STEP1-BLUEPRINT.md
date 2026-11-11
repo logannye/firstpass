@@ -207,9 +207,8 @@ applied first. `disciplines` is never sent to the browser.
 Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
 
 - **The bank has 280 items, the number one exam day uses.**
-- **A full exam day completes on it with no item repeated**, once the planner
-  fix (PR #12, `planExamBlock` in `js/blockplan.js`) is merged. Each block
-  used to be planned alone: a 20-item block takes a fixed number of items
+- **A full exam day completes on it with no item repeated** (`planExamBlock`
+  in `js/blockplan.js`). Each block used to be planned alone: a 20-item block takes a fixed number of items
   from each system (2 or 3; none from Human Development), fourteen of those
   need 28 Gastrointestinal items where a bank apportioned for 280 holds 22,
   and over 500 simulated days the unused pool ran out at block 12 every time

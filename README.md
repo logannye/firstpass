@@ -148,9 +148,18 @@ items nor 1). The match holds for this 40-item set as a set; neither half
 inherits it. Second, **40 items in one 60-minute block is the pre-2026 format
 and exists only in Study Mode.** Exam Mode uses fourteen 30-minute blocks of at
 most 20 items, matching the current form and the capture ("Item: 1 of 20",
-"Block Time Remaining: 29:38"). The bank now holds the 280 items one day
-uses. Whether a day can be drawn from it without failing depends on the
-planner fix in PR #12; see "What's simplified or not replicated".
+"Block Time Remaining: 29:38"). Those fourteen blocks are planned as one day:
+280 seats are apportioned over the system table, and each block is dealt out
+of what the day still owes, so a block's system counts are the floor or the
+ceiling of the day's quota (Gastrointestinal owes 22 items over 14 blocks, so
+1 or 2 a block) and the fourteen blocks sum to the apportionment of 280
+exactly, Human Development's 5 items included. A bank holding at least that
+many live items in every system (280 items apportioned as above is the
+smallest) is served with no item repeated in the day. The bank shipped here
+is exactly that: 280 items, each served once in a day. A smaller bank
+recycles: only the systems that have run out, least recently used item first,
+never an item twice in one block or in two consecutive blocks.
+`test/unit/examday.test.mjs` drives all fourteen blocks on both kinds of bank.
 
 ## Load your own questions
 
@@ -267,14 +276,13 @@ for research that was never done:
   unauthorized-break behavior when the window blurs, but a normal web page
   cannot provide the operating-system lockdown or proctor controls used at a
   Prometric workstation.
-- **A full exam day completes only with the planner fix in PR #12.** Without
-  it each 20-item block takes the same number of items from each system (2 or
-  3, and none from Human Development); fourteen such blocks need 28
-  Gastrointestinal items where a bank apportioned for 280 holds 22, the unused
-  pool runs dry at block 12, and `app/api/block/route.ts` answers 409. PR #12
-  apportions the whole day and deals it into blocks, so a day serves each of
-  the 280 items once. A second day is then the same 280 items dealt
-  differently.
+- **The bank holds exactly one exam day.** Exam Mode serves each of the 280
+  items once across the fourteen blocks, so a second day is the same 280 items
+  dealt differently. A bank that is short in some system (an earlier, smaller
+  seed still in the database, for instance) recycles instead: once a system's
+  unseen items run out it reuses its least recently used ones, never within a
+  block or in consecutive blocks. On recycled seats the competency mix is not
+  repaired, so those blocks can drift from the published competency ranges.
 - **Branding and licensed test content are intentionally absent.** The shell
   and interactions are replicated; USMLE/NBME marks and proprietary questions
   are not.
