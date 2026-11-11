@@ -185,41 +185,74 @@ option) and `media`.
 - `stemBlocks` is the structured form of a stem that carries a drawn graph
   (`{type: "chart"}`) or a ruled table. `stem` stays as its plain-text
   equivalent.
-- An arrow-table item names its columns in `optionHeaders` and gives every
-  option one `cells` entry per column (`"↑"`, `"↓"`, `"Normal"`, `"No change"`);
-  `text` restates the cells joined by `", "`. Its options keep a logical order
-  instead of an alphabetical one.
+- An option-table item names its columns in `optionHeaders` (Title Case) and
+  gives every option one `cells` entry per column, in words: `"Increased"`,
+  `"Decreased"`, and where needed `"Normal"` or `"No change"`, as the current
+  official sample booklet does (section 12). The renderer still accepts
+  `"↑"` / `"↓"`, but no item uses them. `text` restates the cells joined by
+  `", "`. Its options keep a logical order instead of an alphabetical one.
+- Other options are in the booklet's order: alphabetical by first letter,
+  skipping a leading numeral or Greek letter ("5α-Reductase" files under R),
+  with numbers inside an option compared as numbers ("Interleukin-4" before
+  "Interleukin-12"); all-numeric options ascend. Gated by
+  `test/unit/questions.test.mjs`.
 
 `tools/seed-items.mjs` writes `disciplines` and `option_headers` to the
 database, which needs the migration
 `supabase/migrations/20261110000000_item_disciplines_and_option_headers.sql`
 applied first. `disciplines` is never sent to the browser.
 
-## 10. Where the bank stands (2026-11-10)
+## 10. Where the bank stands (2026-11-11)
 
 Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
 
-- **No item carries a photograph, radiograph, micrograph or tracing.** Three
-  carry a drawn graph. Pictorial items need original or licensed images; none
-  may come from `reference/`.
-- **184 items against the 280 one exam day uses.**
+- **The bank has 280 items, the number one exam day uses.**
+- **A full exam day completes on it with no item repeated**, once the planner
+  fix (PR #12, `planExamBlock` in `js/blockplan.js`) is merged. Each block
+  used to be planned alone: a 20-item block takes a fixed number of items
+  from each system (2 or 3; none from Human Development), fourteen of those
+  need 28 Gastrointestinal items where a bank apportioned for 280 holds 22,
+  and over 500 simulated days the unused pool ran out at block 12 every time
+  (block 5 on the 120-item bank). The day is now apportioned as a whole and
+  dealt into blocks. Over 500 simulated days on this bank every day completed
+  with 280 distinct items, every block held Medical Knowledge 13 and Patient
+  Care: Diagnosis 4 or 5, and Human Development's 5 items were served;
+  `test/unit/examday.test.mjs` drives all fourteen blocks. What stays open:
+  every day uses the whole bank, so two days are the same 280 items dealt
+  differently.
+- **No item carries a photograph, radiograph, micrograph or tracing.** Four
+  carry a drawn graph. The official sample booklet depends on a picture in
+  about one item in six (section 12). Pictorial items need original or
+  licensed images; none may come from `reference/`.
+- **Vital signs are still given less often than in the official booklet**
+  (full set 20% of items against 27%, any vital sign 46% against 58%; section
+  12). They were added only where the values were safe for the diagnosis.
+- Two pairs of items sit close in subject: q134 and q191 (fat-soluble vitamin
+  deficiency in cystic fibrosis), and q44, q89, q125 and q167 (cobalamin
+  deficiency from four causes). Each asks something different, and the
+  overlap gate passes, but a block can draw two of them.
 - Several discipline rows sit within a few items of the edge of their
-  published range (nutrition 15.2%, pathology 46.7%, physiology 31.5%,
-  genetics 6.5%, histology 7.1%). Each new batch has to be planned against
-  all eleven rows at once, because adding items to one row lowers every other
-  row's share.
+  published range (nutrition 16.1%, pathology 47.1%, physiology 31.4%,
+  histology 6.8%). Each new batch has to be planned against all eleven rows
+  at once, because adding items to one row lowers every other row's share.
 - **Bank size is constrained by the block sampler.** Every Communication item
   sits in the Social Sciences system. `js/blockplan.js` repairs competency by
   swapping within a system, so a Communication item filed under any other
   system is swapped out of every 40-item block and is never served. A bank
   size is therefore usable only where the two apportionments give those rows
-  the same count: 184 does (14 and 14); 179, 180 and 182 do not. Check this
-  before choosing the next size.
+  the same count: 184, 230 and 280 do (280 gives 21 and 21); 228, 231 to 233,
+  276 and 277 do not. Check this before choosing another size.
 - The Nutrition row (15–20%) is met, but its transcription is still flagged in
   the specification file as needing one look by eye at the source.
-- Cover-the-options and option homogeneity are not machine-checkable and have
-  not been reviewed by a second reader. Neither has the medicine: every item
-  was written and checked by one author.
+- Cover-the-options and option homogeneity are not machine-checkable. Every
+  item has now been read by a second reader who answered it without the key
+  and then criticised it: q231 to q280 as written (50 of 50 keys agreed), and
+  q01 to q230 after the restyle of 2026-11-11 (227 of 227; the three graph
+  items q68, q88 and q111 were not re-read). The readers' findings were
+  applied, including three items where the reader found a second defensible
+  answer or an inconsistency (q70, q104, q149) and one inherited error
+  (q158). Those readers were automated, not physicians; no physician has
+  reviewed the bank.
 
 ## 11. Outside content guides
 
@@ -228,3 +261,102 @@ text held outside this repository. It is used as an outline and for
 fact-checking only. Every vignette, option set and figure in the bank is
 original; none of that text's wording, mnemonics, tables or images is copied
 here, and it is not to be added to the repository.
+
+## 12. The official sample booklet, measured
+
+Section 7 lists what the USMLE does not publish as a number. The form of a
+question can still be measured from the one set of real items the USMLE gives
+away: the "Sample Test Questions, Step 1" booklet on usmle.org (119 items in
+the edition updated April 2026, measured 2026-11-11). The booklet is
+copyrighted. It is held outside this repository, none of its items is
+reproduced or paraphrased here, and it is used only to count how questions
+are built. The figures below are our counts from one booklet, not published
+statistics; a sample booklet need not match a live form.
+
+**The vignette**
+
+- Opens "A/An N-year-old man / woman / boy / girl" (boy and girl through 17).
+  The patient "comes to" or "is brought to" the office, the emergency
+  department, the physician or the clinic. The clinician is always "the
+  physician".
+- The reason is almost always "because of a(n) N-day / week / month history
+  of" followed by the symptom in the patient's own words (shortness of
+  breath, not dyspnea). "N minutes / hours after" opens the acute ones;
+  "for a follow-up / well-child / routine examination" opens about one in
+  eight.
+- Fixed order: age, sex, setting, concern; the history of the illness; past
+  history; medications; family; social; appearance; height, weight and BMI;
+  vital signs; oxygen saturation; physical examination; laboratory studies;
+  imaging or biopsy; the question.
+- Never used: "presents", "complains of", "denies", EKG, BUN, WBC, possessive
+  eponyms, brand names, pack-years. Used instead: ECG, x-ray, CT scan,
+  ultrasonography, operation, leukocyte, erythrocyte, T lymphocyte,
+  "concentration" (never "level"), generic drug names, numbers under ten
+  spelled out, "has smoked one pack of cigarettes daily for N years".
+- Vital signs are given in full in about a quarter of items, in part in about
+  one in seven, as "within normal limits" in about one in six, and not at all
+  in about four in ten. When given they follow one template: temperature in
+  °C with °F in parentheses, pulse per minute, respirations per minute, blood
+  pressure in mm Hg, in that order; oxygen saturation is a separate sentence.
+- Laboratory values are tabulated in about one item in eight, under "Results
+  of laboratory studies are shown:" or "Laboratory studies show:", with no
+  reference ranges unless the analyte is unusual. Otherwise they sit in the
+  sentence ("Serum studies show a urea nitrogen concentration of ...").
+- Length: median 96 words, middle half 77 to 127, range 41 to 233.
+- About one item in six depends on a picture. About one in sixteen has no
+  patient at all (a study, an experiment, a mechanism).
+
+**The closing question**
+
+- One positively worded sentence; "most likely" appears in about three in
+  four.
+- About half of items never name the diagnosis and ask something that depends
+  on it: the cause or mechanism (about three in ten), the finding a further
+  study would show (about one in six), the structure or pathway involved
+  (about one in ten), how the right drug works (about one in twelve).
+- "Which of the following is the most likely diagnosis?" verbatim is only
+  about one in twenty. Drugs are asked by mechanism, class or target, not as a
+  list of drug names.
+
+**The options**
+
+- Five options in about three of four items; four in one of ten; six in one
+  of nine; more is rare.
+- Alphabetical, or ascending when numeric. Short parallel noun phrases with no
+  full stop: median three words, and nearly half are one or two words.
+- The key is the longest or tied-longest option in about one item in six,
+  near chance for five options.
+- Option tables (about 3%) have title-case column headings and the words
+  "Increased" and "Decreased" in the cells, not arrows.
+
+**Communication and biostatistics**
+
+- Communication items are short, quote the patient, and offer five complete
+  first-person replies in quotation marks; the keyed reply is open-ended and
+  acknowledges the patient before it informs or advises.
+- Biostatistics items describe a study in prose, with its numbers, and ask
+  for an estimate, a count or the name of a concept. Options are concept
+  terms, ascending integers or unevaluated expressions.
+
+**Where the bank stands against this (2026-11-11).** Items q231 to q280 were
+written to these conventions. Items q01 to q230, written before the booklet
+was measured, were rewritten to them on 2026-11-11: vignettes re-ordered and
+lengthened, options cut to short noun phrases, arrows replaced by words, the
+verbatim diagnosis question reworded in all but a few, confirmatory findings
+removed where the item stood without them, and vital signs added to 62 items.
+The medicine and the keyed answers were not changed except where a reader
+found a fault.
+
+| Measure | Official booklet | This bank (280) |
+|---|---|---|
+| Vignette length, words (quartiles) | 77 / 96 / 127 | 87 / 104 / 116 |
+| Option length, words (median) | 3 | 3 |
+| Five options | 76% | 75% |
+| "Which of the following is the most likely diagnosis?" verbatim | 5% | 1% |
+| Opens the reason for the visit with "N-day history of" | 40% | 49% |
+| Full vital signs / partial / "within normal limits" / none | 27 / 15 / 16 / 42% | 20 / 13 / 13 / 55% |
+| Laboratory values tabulated | 12% | 13% |
+| Depends on a picture | 18% | 0% (four drawn graphs) |
+
+The bank's column is recomputed by hand from `data/questions.js`, not by
+`tools/audit-bank.mjs`; recount it after any large edit.

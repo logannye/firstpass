@@ -227,7 +227,7 @@ export function render(r, spec, date) {
       [`"${spec.itemFormat.minOptions} or more response options"`, f.belowMinOptions.length ? `**below minimum:** ${list(f.belowMinOptions)}` : "no item below the minimum"],
       ["Option counts vary (official samples show 5 and 6)", f.optionCounts.map((x) => `${x.key} options: ${x.n} (${pct(x.pct)})`).join("; ")],
       ['"A portion of the questions involves interpretation of graphic or pictorial materials"', `${f.withMedia} of ${r.size} items carry an image (photograph, radiograph, micrograph, tracing); ${f.withGraph} carry a drawn graph`],
-      ["Options that are combinations of directional changes (the page's own example is a table of arrows)", `${f.arrowTables} arrow-table items; ${f.arrowOptions} more state such combinations in prose`],
+      ["Options that are combinations of directional changes (the page's own example is a table of arrows)", `${f.arrowTables} option-table items; ${f.arrowOptions} more state such combinations in prose`],
     ]), "",
     `Also counted: ${f.tabularVignette} items whose vignette contains a tabular block (laboratory values set out in lines), and ${f.numericOptions} whose options are all numeric.`, "");
 

@@ -66,7 +66,7 @@ Cells no integer can satisfy, by size (computed in
 | 10 | 7 of the 15 cells |
 
 **Every block is a different block.** `js/blockplan.js` draws each one at
-random from the 184-item bank, and two blocks of the same size will not hold
+random from the 280-item bank, and two blocks of the same size will not hold
 the same items. The distribution survives that because the randomness is
 **confined inside each stratum**:
 
@@ -103,37 +103,37 @@ reveals correctness. In Study Mode it retains the explicit result panel and a
 
 ## The question set
 
-`data/questions.js` ships a bank of 184 original items whose subject-matter mix
+`data/questions.js` ships a bank of 280 original items whose subject-matter mix
 is proportioned to the **published USMLE Step 1 test specifications** — the
 percentage ranges recorded, with source URLs and a retrieval date, in
 `reference/step1-specifications.json`.
 
 The counts are not hand-chosen. They are the largest-remainder apportionment
-of 184 seats over each specification table's range midpoints, and
+of 280 seats over each specification table's range midpoints, and
 `test/unit/questions.test.mjs` recomputes that apportionment from the JSON and
 checks the file against it. Every cell lands inside its published range, so
 every block drawn from the bank starts from a conformant population:
 
 | System | n | % | published |
 |---|---:|---:|---|
-| Human Development | 4 | 2.2 | 1–3 |
-| Blood & Lymphoreticular/Immune Systems | 20 | 10.9 | 9–13 |
-| Behavioral Health & Nervous Systems/Special Senses | 22 | 12.0 | 10–14 |
-| Musculoskeletal, Skin & Subcutaneous Tissue | 18 | 9.8 | 8–12 |
-| Cardiovascular System | 16 | 8.7 | 7–11 |
-| Respiratory & Renal/Urinary Systems | 24 | 13.0 | 11–15 |
-| Gastrointestinal System | 14 | 7.6 | 6–10 |
-| Reproductive & Endocrine Systems | 25 | 13.6 | 12–16 |
-| Multisystem Processes & Disorders | 18 | 9.8 | 8–12 |
-| Biostatistics & Epidemiology/Population Health | 9 | 4.9 | 4–6 |
-| Social Sciences: Communication and Interpersonal Skills | 14 | 7.6 | 6–9 |
+| Human Development | 5 | 1.8 | 1–3 |
+| Blood & Lymphoreticular/Immune Systems | 30 | 10.7 | 9–13 |
+| Behavioral Health & Nervous Systems/Special Senses | 33 | 11.8 | 10–14 |
+| Musculoskeletal, Skin & Subcutaneous Tissue | 28 | 10.0 | 8–12 |
+| Cardiovascular System | 25 | 8.9 | 7–11 |
+| Respiratory & Renal/Urinary Systems | 36 | 12.9 | 11–15 |
+| Gastrointestinal System | 22 | 7.9 | 6–10 |
+| Reproductive & Endocrine Systems | 39 | 13.9 | 12–16 |
+| Multisystem Processes & Disorders | 27 | 9.6 | 8–12 |
+| Biostatistics & Epidemiology/Population Health | 14 | 5.0 | 4–6 |
+| Social Sciences: Communication and Interpersonal Skills | 21 | 7.5 | 6–9 |
 
 | Physician task / competency | n | % | published |
 |---|---:|---:|---|
-| Medical Knowledge: Applying Foundational Science Concepts | 120 | 65.2 | 60–70 |
-| Patient Care: Diagnosis | 41 | 22.3 | 20–25 |
-| Communication and Interpersonal Skills | 14 | 7.6 | 6–9 |
-| Practice-based Learning & Improvement | 9 | 4.9 | 4–6 |
+| Medical Knowledge: Applying Foundational Science Concepts | 182 | 65.0 | 60–70 |
+| Patient Care: Diagnosis | 63 | 22.5 | 20–25 |
+| Communication and Interpersonal Skills | 21 | 7.5 | 6–9 |
+| Practice-based Learning & Improvement | 14 | 5.0 | 4–6 |
 
 The specifications' third table (Discipline) is recorded in the JSON but
 deliberately **not** gated: the USMLE states Step 1 items are written to be
@@ -148,10 +148,9 @@ items nor 1). The match holds for this 40-item set as a set; neither half
 inherits it. Second, **40 items in one 60-minute block is the pre-2026 format
 and exists only in Study Mode.** Exam Mode uses fourteen 30-minute blocks of at
 most 20 items, matching the current form and the capture ("Item: 1 of 20",
-"Block Time Remaining: 29:38"). The compact 184-item demonstration bank is
-recycled only after unused items are exhausted, while never repeating an item
-inside one block or in consecutive blocks. A production content bank should
-contain at least 280 live items to keep an entire simulated day unique.
+"Block Time Remaining: 29:38"). The bank now holds the 280 items one day
+uses. Whether a day can be drawn from it without failing depends on the
+planner fix in PR #12; see "What's simplified or not replicated".
 
 ## Load your own questions
 
@@ -212,10 +211,11 @@ no longer matches the bank. Re-run it after every change to the bank.
 
 Every item carries `disciplines`, and every published discipline row is in
 range; items have four to seven options, some as
-arrow tables; laboratory panels are set out as aligned results; three items
-carry a drawn graph. What is still short of the published record (the
-pictorial items, and a bank of 184 against a 280-item day)
-is listed at the end of `docs/STEP1-BLUEPRINT.md`.
+option tables; laboratory panels are set out as aligned results; four items
+carry a drawn graph. Every item is written to the form measured from the
+official sample booklet (`docs/STEP1-BLUEPRINT.md`, section 12). What is still
+short of the published record (the pictorial items above all) is listed in
+section 10 of that file.
 
 ## Lab Values data
 
@@ -267,9 +267,14 @@ for research that was never done:
   unauthorized-break behavior when the window blurs, but a normal web page
   cannot provide the operating-system lockdown or proctor controls used at a
   Prometric workstation.
-- **The demonstration bank has 184 items.** The UI can complete all fourteen
-  blocks by recycling older items after the unused pool is exhausted. Use at
-  least 280 live items for a content-unique full-day simulation.
+- **A full exam day completes only with the planner fix in PR #12.** Without
+  it each 20-item block takes the same number of items from each system (2 or
+  3, and none from Human Development); fourteen such blocks need 28
+  Gastrointestinal items where a bank apportioned for 280 holds 22, the unused
+  pool runs dry at block 12, and `app/api/block/route.ts` answers 409. PR #12
+  apportions the whole day and deals it into blocks, so a day serves each of
+  the 280 items once. A second day is then the same 280 items dealt
+  differently.
 - **Branding and licensed test content are intentionally absent.** The shell
   and interactions are replicated; USMLE/NBME marks and proprietary questions
   are not.
