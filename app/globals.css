@@ -1,1 +1,90 @@
 @import "tailwindcss";
+
+/* The site's own palette. `chrome` is the exam software's header colour
+   (css/tokens.css --chrome), so the pages around the exam and the exam itself
+   read as one product. `mark` is the highlighter. */
+@theme inline {
+  --color-chrome: #004976;
+  --color-chrome-deep: #00365a;
+  --color-ink: #0f1e29;
+  --color-muted: #4b5d6b;
+  --color-rule: #d6dee5;
+  --color-mist: #f2f5f8;
+  --color-mark: #ffe45e;
+  --color-alert: #b42318;
+  --font-display: var(--font-spectral), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-public), system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body { font-family: var(--font-sans); }
+
+/* In the base layer so a component's own focus utilities can override it. */
+@layer base {
+  :focus-visible { outline: 2px solid var(--color-chrome); outline-offset: 2px; }
+  .on-chrome :focus-visible { outline-color: #fff; }
+}
+
+/* ------------------------------------------------------------------------
+   The sample exam screen on the landing page (components/site/ExamPreview).
+   Drawn in the exam's own colours and system fonts, deliberately unlike the
+   page around it. Class names are its own: nothing here is exam-app markup.
+   ------------------------------------------------------------------------ */
+.xp {
+  --xp-chrome: #004976;
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  grid-template-rows: 61px minmax(0, 1fr) 60px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #000;
+  background: #fff;
+  border: 1px solid #0b2f47;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgb(0 54 90 / 0.08), 0 18px 40px -12px rgb(0 54 90 / 0.28), 0 48px 96px -32px rgb(0 54 90 / 0.3);
+}
+/* height:0 + min-height:100% keeps the 40-row list from setting the screen's
+   height: it is cut off at the bottom edge, as a long block's list would be. */
+.xp-rail { grid-row: 1 / 4; height: 0; min-height: 100%; border-right: 1px solid #000; font-family: Verdana, sans-serif; font-size: 15px; overflow: hidden; }
+.xp-rail-head { height: 40px; display: grid; place-items: center; text-align: center; font-size: 13px; font-weight: bold; line-height: 1.15; }
+.xp-rail ol { list-style: none; margin: 0; padding: 0; }
+.xp-rail li { height: 20px; display: grid; grid-template-columns: 22px 1fr 24px; align-items: center; line-height: 20px; }
+.xp-rail li:nth-child(even) { background: lightgray; }
+.xp-rail li[data-current="true"] { background: var(--xp-chrome); color: #fff; }
+.xp-rail .xp-dot { text-align: center; font-size: 18px; }
+.xp-rail .xp-flag { width: 11px; height: 12px; }
+
+.xp-head, .xp-foot { background: var(--xp-chrome); color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 8px; font-family: Verdana, sans-serif; }
+.xp-box { border: 1px solid #fff; padding: 3px 10px; font-size: 16px; line-height: 1.2; text-align: center; white-space: nowrap; }
+.xp-nav { display: flex; align-items: center; gap: 16px; font-size: 16px; }
+.xp-step { display: grid; justify-items: center; gap: 2px; font-family: Arial, sans-serif; font-size: 12.5px; line-height: 1; }
+.xp-step svg { width: 28px; height: 28px; }
+.xp-tool { display: grid; justify-items: center; gap: 3px; font-family: Arial, sans-serif; font-size: 12.5px; line-height: 1; }
+.xp-tool svg { width: 30px; height: 30px; }
+.xp-tools { display: flex; gap: 22px; }
+
+.xp-body { padding: 26px 32px 30px; font-size: 16px; line-height: 1.42; min-width: 0; }
+.xp-mark { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; }
+.xp-stem { max-width: 655px; margin: 12px 0 20px; }
+.xp-hl { background: #ffff00; }
+.xp-options { display: inline-block; border: 1px solid var(--xp-chrome); border-bottom-width: 5px; padding: 6px 12px 10px 4px; margin: 0; min-width: 0; }
+.xp-option { display: flex; align-items: center; gap: 18px; padding: 8px 0; }
+.xp-option label { display: flex; align-items: baseline; gap: 6px; cursor: pointer; flex: 1; }
+.xp-option input { margin: 0 2px 0 0; accent-color: var(--xp-chrome); }
+.xp-option[data-struck="true"] .xp-text { text-decoration: line-through; color: #767676; }
+.xp-strike { font: inherit; font-size: 13px; color: #555; background: none; border: 0; padding: 2px 4px; cursor: pointer; text-decoration: line-through; }
+.xp-strike[aria-pressed="true"] { color: #000; font-weight: bold; }
+.xp-proceed { display: inline-block; margin-top: 26px; background: #0a7bd0; color: #fff; border: 1px solid #06518a; border-radius: 4px; padding: 5px 7px; font-size: 14px; }
+.xp-foot .xp-box { text-align: left; font-size: 17px; padding: 4px 10px; }
+.xp-clock { font-variant-numeric: tabular-nums; }
+
+@media (max-width: 760px) {
+  .xp { grid-template-columns: minmax(0, 1fr); grid-template-rows: 52px minmax(0, 1fr) 50px; }
+  .xp-rail, .xp-tools, .xp-nav .xp-wide, .xp-foot .xp-wide { display: none; }
+  .xp-body { padding: 18px 16px 22px; font-size: 15px; }
+  .xp-box { font-size: 13px; padding: 2px 8px; }
+  .xp-foot .xp-box { font-size: 14px; }
+  .xp-option { gap: 8px; }
+}

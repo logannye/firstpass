@@ -1,27 +1,67 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Disclaimer, buttonPrimary } from '@/components/site/SiteChrome';
+import { Wordmark } from '@/components/site/Wordmark';
 import { createClient } from '@/lib/supabase/server';
+
+export const metadata: Metadata = { title: 'Dashboard' };
 
 export default async function Dashboard() {
   const supabase = await createClient();
   const { data } = await supabase.auth.getUser();
 
   return (
-    <main className="mx-auto max-w-2xl px-6 py-24">
-      <h1 className="text-2xl font-semibold">firstpass</h1>
-      <p className="mt-2 text-sm text-slate-600">Signed in as {data.user?.email}</p>
+    <div className="flex min-h-dvh flex-col">
+      <header className="border-b border-rule">
+        <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
+          <Wordmark href="/dashboard" className="text-chrome" />
+          <div className="flex items-center gap-4 text-[0.9375rem]">
+            <span className="hidden text-muted sm:inline">{data.user?.email}</span>
+            <form action="/auth/signout" method="post">
+              <button type="submit" className="font-semibold text-chrome underline-offset-4 hover:underline">
+                Sign out
+              </button>
+            </form>
+          </div>
+        </div>
+      </header>
 
-      <Link
-        href="/exam"
-        className="mt-8 inline-block rounded bg-slate-900 px-5 py-2.5 text-white"
-      >
-        Start a block
-      </Link>
+      <main className="mx-auto w-full max-w-5xl flex-1 px-5 py-14 sm:px-8 sm:py-20">
+        <h1 className="font-display text-[2.5rem] font-medium leading-[1.08] tracking-[-0.015em] text-ink sm:text-5xl">
+          Ready when you are.
+        </h1>
+        <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">
+          The exam opens on its start screen, where you choose between a full exam day and a single study
+          block. If you left a block or an exam day unfinished, it picks up where you stopped.
+        </p>
+        <Link href="/exam" className={`${buttonPrimary} mt-8`}>Open the exam</Link>
 
-      <form action="/auth/signout" method="post" className="mt-12">
-        <button type="submit" className="text-sm text-slate-500 underline">
-          Sign out
-        </button>
-      </form>
-    </main>
+        <dl className="mt-16 grid gap-x-12 gap-y-8 border-t border-rule pt-10 sm:grid-cols-2">
+          <div>
+            <dt className="text-lg font-semibold text-ink">Exam day</dt>
+            <dd className="mt-1.5 max-w-[46ch] leading-relaxed text-muted">
+              Fourteen 30-minute blocks of 20 questions, an optional tutorial and 55 minutes of break time.
+              Eight hours on the clock, and no score at the end, as on the real exam.
+            </dd>
+          </div>
+          <div>
+            <dt className="text-lg font-semibold text-ink">Study block</dt>
+            <dd className="mt-1.5 max-w-[46ch] leading-relaxed text-muted">
+              10, 20, 30 or 40 questions at 90 seconds each. End the block to see your score and the
+              answer key.
+            </dd>
+          </div>
+        </dl>
+      </main>
+
+      <footer className="border-t border-rule">
+        <div className="mx-auto flex max-w-5xl flex-col gap-3 px-5 py-6 sm:px-8 md:flex-row md:items-center md:justify-between">
+          <Disclaimer className="max-w-[70ch] text-xs leading-relaxed text-muted" />
+          <Link href="/account/password" className="shrink-0 text-sm font-semibold text-chrome underline-offset-4 hover:underline">
+            Change password
+          </Link>
+        </div>
+      </footer>
+    </div>
   );
 }
