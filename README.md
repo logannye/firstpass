@@ -198,6 +198,18 @@ checked for near-duplicates by **rare-word overlap** — words carried by at mos
 three stems — rather than by shared phrases, because shared phrases here are
 the exam's own boilerplate and are supposed to recur.
 
+## What the question bank is measured against
+
+`docs/STEP1-BLUEPRINT.md` records what the USMLE publishes about Step 1's
+questions — the form, the system, competency and discipline ranges, and how an
+item is built — alongside the NBME item-writing rules and this project's own
+working targets where nothing is published. The machine-readable copy, with
+source URLs and retrieval dates, is `reference/step1-specifications.json`.
+
+`node tools/audit-bank.mjs` measures `data/questions.js` against all of it;
+`--write` refreshes `docs/BANK-AUDIT.md`, and a unit test fails if that report
+no longer matches the bank. Re-run it after every change to the bank.
+
 ## Lab Values data
 
 `data/labvalues.js`'s four tabs (94 rows: Serum 57, Cerebrospinal 6, Blood
