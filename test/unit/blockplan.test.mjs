@@ -241,7 +241,7 @@ test('the clock is 90 seconds per item — the driver\'s rate under both formats
 // --- refusals ----------------------------------------------------------------
 
 test('plan() refuses input it cannot honour rather than returning a short block', () => {
-  assert.throws(() => blockplan.plan(BANK, 121, SPEC), /bank of 120/);
+  assert.throws(() => blockplan.plan(BANK, BANK.length + 1, SPEC), new RegExp('bank of ' + BANK.length));
   assert.throws(() => blockplan.plan(BANK, 0, SPEC), /positive whole number/);
   assert.throws(() => blockplan.plan(BANK, 2.5, SPEC), /positive whole number/);
   assert.throws(() => blockplan.plan(BANK, 10, null), /spec with systems and competencies/);

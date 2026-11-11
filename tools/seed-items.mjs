@@ -56,6 +56,8 @@ await upsert('items', bank.map((q) => ({
   competency: q.competency,
   stem: q.stem,
   stem_blocks: q.stemBlocks ?? null,
+  option_headers: q.optionHeaders ?? null,
+  disciplines: q.disciplines ?? [],
   options: q.options,
   answer: q.answer,
   media: q.media ?? null,

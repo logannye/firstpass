@@ -89,9 +89,45 @@ test('a blank line in the stem starts a new paragraph; a single newline is a bre
     { id: 'x', stem: 'Serologic studies show:\n\nHBsAg: negative\nanti-HBs: positive\n\nWhich of the following?', options: [] },
     { struck: [], strikeoutVisible: true });
   const stem = html.slice(html.indexOf('ITSStemText'), html.indexOf('optionOutline') >>> 0 || undefined);
-  assert.equal((stem.match(/<p>/g) || []).length, 3, 'three blank-line-separated paragraphs');
-  assert.equal((stem.match(/<br>/g) || []).length, 1, 'one single-newline break, inside the middle paragraph');
-  assert.match(stem, /HBsAg: negative<br>anti-HBs: positive/);
+  assert.equal((stem.match(/<p>/g) || []).length, 2, 'the prose paragraphs either side of the results');
+  assert.ok(!/<br>/.test(stem), 'a block of results is a table, not broken lines');
+  assert.match(stem, /<table class="s1-lab-block"><tbody><tr><td>HBsAg<\/td><td>negative<\/td><\/tr><tr><td>anti-HBs<\/td><td>positive<\/td><\/tr>/);
+});
+
+test('lines that are not all "name: value" stay a paragraph with breaks', () => {
+  const html = item.markup(
+    { id: 'x', stem: 'She says:\n\nFirst line here\nSecond: with a colon\n\nWhich of the following?', options: [] },
+    { struck: [], strikeoutVisible: true });
+  assert.ok(!html.includes('s1-lab-block'));
+  assert.match(html, /First line here<br>Second: with a colon/);
+});
+
+test('a results block cannot introduce markup', () => {
+  const html = item.markup(
+    { id: 'x', stem: 'Studies show:\n\nA <b>x</b>: <img src=x>\nSodium: 140\n\nWhich?', options: [] },
+    { struck: [], strikeoutVisible: true });
+  assert.match(html, /s1-lab-block/);
+  assert.ok(!html.includes('<img') && !html.includes('<b>'));
+});
+
+test('an arrow-table item renders a heading row and one cell per column', () => {
+  const html = item.markup({
+    id: 'arrows', stem: 'x'.repeat(90),
+    optionHeaders: ['Calcium', 'Phosphate <i>'],
+    options: [
+      { label: 'A', text: '↑, ↓', cells: ['↑', '↓'] },
+      { label: 'B', text: '↓, No change', cells: ['↓', 'No change'] },
+    ],
+  }, { struck: [], strikeoutVisible: true });
+  assert.match(html, /class="optionOutline s1-option-grid"/);
+  assert.equal((html.match(/s1-option-heading/g) || []).length, 2);
+  assert.equal((html.match(/class="s1-option-cell"/g) || []).length, 4);
+  assert.match(html, /Phosphate &lt;i&gt;/);
+  // The heading row is not an option: exactly two real radios carry a value.
+  assert.equal((html.match(/name="opt-arrows"/g) || []).length, 2);
+  assert.match(html, /aria-label="Calcium: increased; Phosphate &lt;i&gt;: decreased"/);
+  // The row offers a strikeout only on real options.
+  assert.equal((html.match(/class="strikeout-btn"/g) || []).length, 2);
 });
 
 test('a stem with no newlines is still exactly one paragraph', () => {

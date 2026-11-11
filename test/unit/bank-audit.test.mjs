@@ -69,6 +69,19 @@ test('audit measures a bank whose answers are known', () => {
   assert.deepEqual(r.construction.negativeLeadIn, ['d']);
   assert.equal(r.construction.keyIsLongest.n, 1);
   assert.equal(r.disciplines.tagged, 1);
+  // An empty array is a classification and stays in the denominator.
+  const two = audit([item({ id: 'p', disciplines: ['pathology'] }), item({ id: 'n', disciplines: [] })], spec);
+  assert.equal(two.disciplines.tagged, 2);
+  assert.deepEqual(two.disciplines.unclassified, ['n']);
+  assert.equal(two.disciplines.rows.find((d) => d.key === 'pathology').pct, 50);
+  const fmt = audit([
+    item({ id: 't', optionHeaders: ['A', 'B'], options: [{ label: 'A', text: '↑, ↓', cells: ['↑', '↓'] }, { label: 'B', text: '↓, ↑', cells: ['↓', '↑'] }] }),
+    item({ id: 'g', stemBlocks: [{ type: 'paragraph', text: 'x' }, { type: 'chart', values: [1, 2] }] }),
+  ], spec).format;
+  assert.equal(fmt.arrowTables, 1);
+  assert.equal(fmt.arrowOptions, 0, 'an arrow table is not also counted as prose');
+  assert.equal(fmt.withGraph, 1);
+  assert.equal(fmt.withMedia, 0, 'a drawn graph is not an image');
   assert.equal(r.disciplines.rows.find((d) => d.key === 'pathology').n, 1, 'an item counts toward every discipline it carries');
   assert.equal(r.disciplines.rows.find((d) => d.key === 'physiology').n, 1);
   assert.match(render(r, spec, '2000-01-01'), /below minimum:\*\* c/);

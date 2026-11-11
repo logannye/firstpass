@@ -156,7 +156,7 @@ published record is silent. Revise them here, not in code comments.
 | Dimension | Target | Why |
 |---|---|---|
 | System and competency mix | inside every published range, at whatever size the bank is | published; already gated by `test/unit/questions.test.mjs` |
-| Discipline tags | every item carries `disciplines: [...]`, usually two or three, and the bank lands inside every published range | published, and unmeasurable until tagged |
+| Discipline tags | every item carries `disciplines: [...]`, one to three, and the bank lands inside every published range | published; gated by `test/unit/questions.test.mjs`, which names the rows still short |
 | Bank size | at least 280, so one simulated day never repeats | the form |
 | Options per item | not uniform: mostly five, with some four-option and some six-or-more items, including arrow tables | published minimum is four; samples show five and six |
 | Images | a real minority of items carry one | "a portion" is published; zero is not a portion |
@@ -169,14 +169,62 @@ published record is silent. Revise them here, not in code comments.
 
 ## 9. Item fields
 
-Current: `id`, `system`, `competency`, `stem`, `options[{label,text}]`,
-`answer`, optional `media`.
+`id`, `system`, `competency`, `disciplines`, `stem`, `options[{label,text}]`,
+`answer`, and optionally `stemBlocks`, `optionHeaders` (with `cells` on every
+option) and `media`.
 
-Needed for the audit to measure the published discipline table:
-`disciplines` — an array of keys from the specification's `disciplines` table
-(`pathology`, `physiology`, `nutrition`, `gross-anatomy-embryology`,
-`microbiology`, `pharmacology`, `behavioral-sciences`, `biochemistry`,
-`histology-cell-biology`, `immunology`, `genetics`).
+- `disciplines` is an array of keys from the specification's `disciplines`
+  table (`pathology`, `physiology`, `nutrition`, `gross-anatomy-embryology`,
+  `microbiology`, `pharmacology`, `behavioral-sciences`, `biochemistry`,
+  `histology-cell-biology`, `immunology`, `genetics`). One to three per item;
+  empty only for the biostatistics items, which the published table has no row
+  for. The tags are our reading of each item: the USMLE publishes the ranges,
+  not a rule for assigning an item to a row.
+- A paragraph of the stem in which every line is `name: value` is drawn as an
+  aligned two-column block of results. Write laboratory panels that way.
+- `stemBlocks` is the structured form of a stem that carries a drawn graph
+  (`{type: "chart"}`) or a ruled table. `stem` stays as its plain-text
+  equivalent.
+- An arrow-table item names its columns in `optionHeaders` and gives every
+  option one `cells` entry per column (`"↑"`, `"↓"`, `"Normal"`, `"No change"`);
+  `text` restates the cells joined by `", "`. Its options keep a logical order
+  instead of an alphabetical one.
 
-The audit tool already reads `disciplines` when present; the server-side bank
-(`tools/seed-items.mjs` and its table) does not carry it yet.
+`tools/seed-items.mjs` writes `disciplines` and `option_headers` to the
+database, which needs the migration
+`supabase/migrations/20261110000000_item_disciplines_and_option_headers.sql`
+applied first. `disciplines` is never sent to the browser.
+
+## 10. Where the bank stands (2026-11-10)
+
+Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
+
+- **No item carries a photograph, radiograph, micrograph or tracing.** Three
+  carry a drawn graph. Pictorial items need original or licensed images; none
+  may come from `reference/`.
+- **184 items against the 280 one exam day uses.**
+- Several discipline rows sit within a few items of the edge of their
+  published range (nutrition 15.2%, pathology 46.7%, physiology 31.5%,
+  genetics 6.5%, histology 7.1%). Each new batch has to be planned against
+  all eleven rows at once, because adding items to one row lowers every other
+  row's share.
+- **Bank size is constrained by the block sampler.** Every Communication item
+  sits in the Social Sciences system. `js/blockplan.js` repairs competency by
+  swapping within a system, so a Communication item filed under any other
+  system is swapped out of every 40-item block and is never served. A bank
+  size is therefore usable only where the two apportionments give those rows
+  the same count: 184 does (14 and 14); 179, 180 and 182 do not. Check this
+  before choosing the next size.
+- The Nutrition row (15–20%) is met, but its transcription is still flagged in
+  the specification file as needing one look by eye at the source.
+- Cover-the-options and option homogeneity are not machine-checkable and have
+  not been reviewed by a second reader. Neither has the medicine: every item
+  was written and checked by one author.
+
+## 11. Outside content guides
+
+Topic coverage for new items is planned against a standard Step 1 review
+text held outside this repository. It is used as an outline and for
+fact-checking only. Every vignette, option set and figure in the bank is
+original; none of that text's wording, mnemonics, tables or images is copied
+here, and it is not to be added to the repository.

@@ -120,8 +120,13 @@ export function audit(bank, spec) {
   // PUBLISHED: content tables.
   r.systems = againstRanges(bank, spec.systems, (q) => q.system);
   r.competencies = againstRanges(bank, spec.competencies, (q) => q.competency);
-  const tagged = bank.filter((q) => Array.isArray(q.disciplines) && q.disciplines.length);
-  r.disciplines = { tagged: tagged.length,
+  // An item is TAGGED when it carries the field at all. An empty array is a
+  // classification too ("belongs to no published row", as the biostatistics
+  // items do), and it stays in the denominator: each published range is a
+  // share of all items, not of the items that happen to have a discipline.
+  const tagged = bank.filter((q) => Array.isArray(q.disciplines));
+  r.disciplines = { tagged: tagged.length, unclassified: tagged.filter((q) => !q.disciplines.length).map((q) => q.id),
+                    perItem: tagged.length ? tagged.reduce((n, q) => n + q.disciplines.length, 0) / tagged.length : 0,
                     rows: tagged.length ? againstRanges(tagged, spec.disciplines, (q) => q.disciplines, true) : [] };
   const unknownKeys = (field, table) => bank.filter((q) => !(q[field] in table)).map((q) => q.id);
   r.untagged = { system: unknownKeys("system", spec.systems), competency: unknownKeys("competency", spec.competencies) };
@@ -133,8 +138,10 @@ export function audit(bank, spec) {
     belowMinOptions: bank.filter((q) => q.options.length < fmt.minOptions).map((q) => q.id),
     notSingleKey: bank.filter((q) => q.options.filter((o) => o.label === q.answer).length !== 1).map((q) => q.id),
     withMedia: bank.filter((q) => q.media).length,
+    withGraph: bank.filter((q) => Array.isArray(q.stemBlocks) && q.stemBlocks.some((b) => b && b.type === "chart")).length,
+    arrowTables: bank.filter((q) => Array.isArray(q.optionHeaders) && q.optionHeaders.length).length,
     tabularVignette: bank.filter((q) => /\n/.test(q.stem) || /<table/i.test(q.stem)).length,
-    arrowOptions: bank.filter((q) => q.options.every((o) => /[↑↓]|\b(increased|decreased|no change)\b.*\b(increased|decreased|no change)\b/i.test(o.text))).length,
+    arrowOptions: bank.filter((q) => !q.optionHeaders && q.options.every((o) => /[↑↓]|\b(increased|decreased|no change)\b.*\b(increased|decreased|no change)\b/i.test(o.text))).length,
     numericOptions: bank.filter((q) => q.options.every((o) => /^[<>≤≥~]?\s*[\d.,]+\s*(%|[a-zA-Zµ/]+)?$/.test(o.text.trim()))).length,
   };
 
@@ -206,7 +213,8 @@ export function render(r, spec, date) {
   out.push("## 1. Content mix — published", "", "### Organ system", "", range(r.systems), "",
     "### Competency (physician task)", "", range(r.competencies), "", "### Discipline", "");
   if (!r.disciplines.tagged) out.push(`**Not measurable: 0 of ${r.size} items carry a \`disciplines\` tag.** The published discipline table (Pathology ${spec.disciplines.pathology.min}–${spec.disciplines.pathology.max}%, Physiology ${spec.disciplines.physiology.min}–${spec.disciplines.physiology.max}%, …) cannot be checked until items are tagged. Items may carry several.`, "");
-  else out.push(`${r.disciplines.tagged} of ${r.size} items are tagged; shares are of tagged items, and an item counts toward every discipline it carries.`, "", range(r.disciplines.rows), "");
+  else out.push(`${r.disciplines.tagged} of ${r.size} items are tagged, with ${r.disciplines.perItem.toFixed(2)} disciplines per item on average. An item counts toward every discipline it carries, so the rows sum past 100% as the published table does. ${r.disciplines.unclassified.length} items are classified to no published row (${list(r.disciplines.unclassified)}): the table has no row for biostatistics.`, "", range(r.disciplines.rows), "",
+    "The tags are this project's own reading of each item; the USMLE publishes the ranges, not a rule for assigning an item to a row.", "");
   out.push(`Items with a system or competency key the specification does not define: system ${list(r.untagged.system)}; competency ${list(r.untagged.competency)}.`, "");
 
   out.push("### System × competency", "", table(["System", ...Object.keys(spec.competencies).filter((k) => !k.startsWith("_")).map((k) => spec.competencies[k].label.split(":")[0])],
@@ -218,8 +226,8 @@ export function render(r, spec, date) {
       ["One best answer per item", f.notSingleKey.length ? `**${f.notSingleKey.length} items without exactly one keyed option:** ${list(f.notSingleKey)}` : `all ${r.size} items have exactly one keyed option`],
       [`"${spec.itemFormat.minOptions} or more response options"`, f.belowMinOptions.length ? `**below minimum:** ${list(f.belowMinOptions)}` : "no item below the minimum"],
       ["Option counts vary (official samples show 5 and 6)", f.optionCounts.map((x) => `${x.key} options: ${x.n} (${pct(x.pct)})`).join("; ")],
-      ['"A portion of the questions involves interpretation of graphic or pictorial materials"', `${f.withMedia} of ${r.size} items carry an image`],
-      ["Options that are combinations of directional changes (the page's own example is a table of arrows)", `${f.arrowOptions} items, all written as prose; none is an arrow table`],
+      ['"A portion of the questions involves interpretation of graphic or pictorial materials"', `${f.withMedia} of ${r.size} items carry an image (photograph, radiograph, micrograph, tracing); ${f.withGraph} carry a drawn graph`],
+      ["Options that are combinations of directional changes (the page's own example is a table of arrows)", `${f.arrowTables} arrow-table items; ${f.arrowOptions} more state such combinations in prose`],
     ]), "",
     `Also counted: ${f.tabularVignette} items whose vignette contains a tabular block (laboratory values set out in lines), and ${f.numericOptions} whose options are all numeric.`, "");
 
