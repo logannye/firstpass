@@ -200,19 +200,25 @@ the exam's own boilerplate and are supposed to recur.
 
 ## Lab Values data
 
-`data/labvalues.js`'s four tabs (94 rows: Serum 57, Cerebrospinal 6, Blood
-24, Urine and BMI 7) are all extracted programmatically from the real
-driver's own captured DOM — `reference/itd-panels.txt`, FRAME
-`ExhibitFrame` — not hand-transcribed and not invented. An earlier version
-had only the Serum tab (32 rows) transcribed from a screenshot, with the
-other three tabs (19 rows) plausible-but-invented placeholder data; that
-was disclosed in the file's own comment but never surfaced here, so a
-reader had no way to know a third of the table wasn't driver-sourced. See
-`data/labvalues.js`'s header comment for the exact line-range citation and
-the two disclosed formatting choices (Unicode sub/superscript in place of
-the driver's inline `<span>` markup; one section-header row that also
-carries a real value, "Body Mass Index (BMI)", kept as a plain data row
-since the schema has no "bold data row" shape).
+`data/labvalues.js` is generated — `node tools/gen-labs.mjs` — from the real
+driver's own captured DOM (`reference/itd-panels.txt`, FRAME `ExhibitFrame`):
+four tabs, 120 table rows (Serum 72, Cerebrospinal 7, Blood 31, Urine and BMI
+10), kept row for row as `[tag, class, text]` cells together with each
+table's own `cellspacing`/`cellpadding`. Nothing is hand-transcribed, merged
+or invented, and `test/unit/labs.test.mjs` fails if the file and the capture
+disagree.
+
+One reversible re-encoding: the driver raises and lowers characters (Na⁺,
+HCO₃⁻, mm³) with a shifted inline `<span>`; the data stores them as Unicode
+super/subscripts so every cell is plain, searchable text, and `js/labs.js`
+draws them back as the driver's span.
+
+History, because it explains the tests: an early version had one tab
+transcribed from a screenshot and three invented; its replacement was
+machine-extracted and value-correct but flattened the table into
+`{name, conv, si}` records, merging continuation rows with ` // ` — a string
+the driver itself prints inside nine cells — so the panel broke lines the
+driver does not and dropped rules it draws.
 
 ## What works
 
@@ -282,6 +288,15 @@ app's render of the captured item for the same ink
 `reference/step1-new-03.png` shows (Mark Question, the stem's six lines, the
 options box, option A, Proceed to Next Item and its fill colour).
 
+`npm run test:labs` does the same for the Lab Values panel. It rebuilds the
+driver's frame from `reference/itd-panels.txt` and compares the header
+controls, the tab strip and every cell of every row — box and text origin —
+on all four tabs, with the SI column hidden and shown, to half a pixel. It
+then checks sixteen pixel landmarks against `reference/step1-new-labs.png`
+(the frame's border, close button, search field, tab strip, the rule above
+each row, each line of text, the scrollbar gutter). Four further tests
+re-create defects it was written for and require that they are reported.
+
 `npm run test:panels` gates the calculator's display: that the value fits
 between its borders rather than being sheared by `overflow: hidden`, and
 that the taller display does not push the keypad out of a fixed-height
@@ -326,7 +341,7 @@ both browsers and diffed against each other, agreed to within ~1% per
 region. That means the multi-point residual this gate measures against
 `reference/` is real, not environmental, and the per-region checks now
 assert on it — `left-rail` ≤1%, `header` ≤4%, `footer` ≤2%, plus a Labs crop
-at ≤12%. Current residuals are 0.43% / 2.61% / 1.22% / 8.29%, leaving
+at ≤5%. Current residuals are 0.43% / 0.79% / 0.52% / 3.06%, leaving
 headroom against ordinary cross-run font-rendering jitter rather than hiding
 a known gap.
 See `test/pixel.test.mjs`'s file header for the full numbers and citation
