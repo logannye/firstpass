@@ -1,49 +1,47 @@
-import { signIn } from './actions';
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { redirect } from 'next/navigation';
+import { AuthShell } from '@/components/site/AuthShell';
+import { Notice } from '@/components/site/FormControls';
+import { createClient } from '@/lib/supabase/server';
+import { safeNext } from '@/lib/site/auth';
+import { LoginForm } from './LoginForm';
+
+export const metadata: Metadata = { title: 'Sign in' };
 
 export default async function Login({
   searchParams,
 }: {
-  searchParams: Promise<{ error?: string; next?: string }>;
+  searchParams: Promise<{ error?: string; notice?: string; next?: string }>;
 }) {
-  const { error, next } = await searchParams;
+  const { error, notice, next: rawNext } = await searchParams;
+  const next = safeNext(rawNext);
+
+  const supabase = await createClient();
+  const { data } = await supabase.auth.getUser();
+  if (data.user) redirect(next);
 
   return (
-    <main className="mx-auto max-w-sm px-6 py-24">
-      <h1 className="text-2xl font-semibold">Sign in</h1>
-
+    <AuthShell
+      title="Sign in"
+      footer={<>New to firstpass? <Link href="/signup" className="font-semibold text-chrome underline-offset-4 hover:underline">Create account</Link></>}
+    >
       {error === 'link' && (
-        <p className="mt-4 rounded bg-amber-50 px-3 py-2 text-sm text-amber-800">
-          That sign-in link has already been used or has expired. Each link works
-          once. Ask for a fresh one, or sign in with your password below.
-        </p>
+        <div className="mb-5">
+          <Notice tone="info">
+            That link has already been used or has expired. Sign in with your password, or{' '}
+            <Link href="/forgot-password" className="font-semibold text-chrome underline">reset it</Link> to get a new link.
+          </Notice>
+        </div>
       )}
-
-      {error && error !== 'link' && (
-        <p className="mt-4 rounded bg-red-50 px-3 py-2 text-sm text-red-700">
-          That email and password did not match.
-        </p>
+      {notice === 'confirm' && (
+        <div className="mb-5">
+          <Notice tone="info">
+            Sign in to continue. If you just confirmed your email, your account is ready.
+          </Notice>
+        </div>
       )}
-
-      <form action={signIn} className="mt-6 space-y-4">
-        <input type="hidden" name="next" value={next ?? '/dashboard'} />
-        <input
-          name="email" type="email" required autoComplete="email"
-          placeholder="Email"
-          className="w-full rounded border border-slate-300 px-3 py-2"
-        />
-        <input
-          name="password" type="password" required autoComplete="current-password"
-          placeholder="Password"
-          className="w-full rounded border border-slate-300 px-3 py-2"
-        />
-        <button type="submit" className="w-full rounded bg-slate-900 px-4 py-2 text-white">
-          Sign in
-        </button>
-      </form>
-
-      <p className="mt-6 text-sm text-slate-500">
-        Accounts are invite-only while firstpass is in development.
-      </p>
-    </main>
+      <LoginForm next={next} />
+    </AuthShell>
   );
 }

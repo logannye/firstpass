@@ -3,26 +3,28 @@
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
+import { safeNext } from '@/lib/site/auth';
 
-// proxy.ts appends ?next=<path> when it bounces an unauthenticated request.
-// Honour it, but only for same-origin absolute paths: an unvalidated value
-// here would turn the login form into an open redirect.
-function safeNext(raw: FormDataEntryValue | null): string {
-  const v = typeof raw === 'string' ? raw : '';
-  if (!v.startsWith('/') || v.startsWith('//')) return '/dashboard';
-  return v;
-}
+export type LoginState = { error?: 'credentials' | 'unconfirmed' | 'busy'; email?: string };
 
-export async function signIn(formData: FormData) {
+// proxy.ts appends ?next=<path> when it bounces an unauthenticated request;
+// the form carries it back here as a hidden field. safeNext() keeps it from
+// becoming an open redirect.
+export async function signIn(_prev: LoginState, formData: FormData): Promise<LoginState> {
   const supabase = await createClient();
   const next = safeNext(formData.get('next'));
+  const email = String(formData.get('email') ?? '').trim();
 
   const { error } = await supabase.auth.signInWithPassword({
-    email: String(formData.get('email') ?? ''),
+    email,
     password: String(formData.get('password') ?? ''),
   });
 
-  if (error) redirect(`/login?error=1&next=${encodeURIComponent(next)}`);
+  if (error) {
+    if (error.code === 'email_not_confirmed') return { error: 'unconfirmed', email };
+    if (error.status === 429) return { error: 'busy', email };
+    return { error: 'credentials', email };
+  }
 
   revalidatePath('/', 'layout');
   redirect(next);

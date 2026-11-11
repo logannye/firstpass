@@ -1,0 +1,51 @@
+'use server';
+
+import { revalidatePath } from 'next/cache';
+import { redirect } from 'next/navigation';
+import { createClient } from '@/lib/supabase/server';
+import { MIN_PASSWORD, requestOrigin } from '@/lib/site/auth';
+
+export type SignupState =
+  | { status: 'idle' }
+  | { status: 'error'; message: string; email: string }
+  | { status: 'sent'; email: string };
+
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+export async function signUp(_prev: SignupState, formData: FormData): Promise<SignupState> {
+  const email = String(formData.get('email') ?? '').trim();
+  const password = String(formData.get('password') ?? '');
+
+  if (!EMAIL.test(email)) return { status: 'error', message: 'Enter a valid email address.', email };
+  if (password.length < MIN_PASSWORD) {
+    return { status: 'error', message: `Use at least ${MIN_PASSWORD} characters for your password.`, email };
+  }
+
+  const supabase = await createClient();
+  const { data, error } = await supabase.auth.signUp({
+    email,
+    password,
+    options: { emailRedirectTo: `${await requestOrigin()}/auth/callback` },
+  });
+
+  if (error) {
+    const message =
+      error.code === 'weak_password' ? 'That password is too easy to guess. Choose a longer or less common one.'
+      : error.code === 'email_address_invalid' ? 'That email address was not accepted. Check it and try again.'
+      : error.code === 'user_already_exists' || error.code === 'email_exists' ? 'An account with that email already exists. Sign in instead.'
+      : error.code === 'over_email_send_rate_limit' ? 'We cannot send a confirmation email right now. Try again in an hour.'
+      : error.status === 429 ? 'Too many attempts. Wait a minute, then try again.'
+      : 'Your account could not be created just now. Try again in a few minutes.';
+    return { status: 'error', message, email };
+  }
+
+  // With email confirmation off, Supabase signs the new user straight in.
+  if (data.session) {
+    revalidatePath('/', 'layout');
+    redirect('/dashboard');
+  }
+
+  // With it on, the reply is the same whether or not the address was already
+  // registered, so this screen cannot be used to find out who has an account.
+  return { status: 'sent', email };
+}

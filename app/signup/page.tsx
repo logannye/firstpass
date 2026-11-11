@@ -1,0 +1,24 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { redirect } from 'next/navigation';
+import { AuthShell } from '@/components/site/AuthShell';
+import { createClient } from '@/lib/supabase/server';
+import { SignupForm } from './SignupForm';
+
+export const metadata: Metadata = { title: 'Create account' };
+
+export default async function Signup() {
+  const supabase = await createClient();
+  const { data } = await supabase.auth.getUser();
+  if (data.user) redirect('/dashboard');
+
+  return (
+    <AuthShell
+      title="Create your account"
+      lead="Your account keeps your blocks, and your place in an exam day if you step away."
+      footer={<>Already have an account? <Link href="/login" className="font-semibold text-chrome underline-offset-4 hover:underline">Sign in</Link></>}
+    >
+      <SignupForm />
+    </AuthShell>
+  );
+}

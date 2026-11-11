@@ -1,21 +1,155 @@
 import Link from 'next/link';
+import { ExamPreview } from '@/components/site/ExamPreview';
+import { BlueprintChart, DayRuler } from '@/components/site/Charts';
+import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
+import facts from '@/lib/site/bank-facts.json';
+
+const TOOLS: [string, string][] = [
+  ['Question list', 'Every question in the block runs down the left edge. Unanswered and marked questions stand out, so you can find them before the clock does.'],
+  ['The clock', 'Time remaining sits in the bottom corner and counts down at exam pace: 90 seconds a question.'],
+  ['Lab values', 'The reference ranges open in a panel beside the question, laid out the way the exam lays them out.'],
+  ['Calculator and notes', 'A four-function calculator with memory and square root, and a notes pad, one click away in the header.'],
+  ['Highlight, strike out, mark', 'Highlight the stem as you read it, strike out the options you have ruled out, and flag a question to come back to.'],
+  ['Text size and contrast', 'Enlarge the text or switch to light-on-dark from Settings, as you can on test day.'],
+];
+
+const STUDY: [string, string][] = [
+  ['10 questions', '15 minutes'],
+  ['20 questions', '30 minutes'],
+  ['30 questions', '45 minutes'],
+  ['40 questions', '1 hour'],
+];
+
+const h2 = 'font-display text-[2rem] font-medium leading-[1.12] tracking-[-0.015em] text-ink sm:text-[2.5rem]';
+const lede = 'mt-5 max-w-[58ch] text-lg leading-relaxed text-muted';
 
 export default function Home() {
   return (
-    <main className="mx-auto max-w-2xl px-6 py-24">
-      <h1 className="text-4xl font-semibold tracking-tight">firstpass</h1>
-      <p className="mt-4 text-lg text-slate-600">
-        Practice blocks in a faithful replica of the Step 1 exam interface.
-      </p>
-      <Link
-        href="/login"
-        className="mt-8 inline-block rounded bg-slate-900 px-5 py-2.5 text-white"
-      >
-        Sign in
-      </Link>
-      <p className="mt-16 text-xs text-slate-500">
-        Not affiliated with, endorsed by, or produced by the FSMB or the NBME.
-      </p>
-    </main>
+    <>
+      <SiteHeader />
+
+      <main>
+        <section className="mx-auto max-w-6xl px-5 pb-20 pt-10 sm:px-8 sm:pt-16">
+          <div className="grid items-end gap-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-14">
+            <h1 className="font-display text-[2.625rem] font-medium leading-[1.04] tracking-[-0.02em] text-ink sm:text-6xl lg:text-[4.5rem]">
+              Practice Step 1 on the screen you&rsquo;ll test on.
+            </h1>
+            <div className="lg:pb-2">
+              <p className="max-w-[46ch] text-lg leading-relaxed text-muted">
+                firstpass rebuilds the Step 1 exam software in your browser, down to the timer, the question
+                list and the lab values panel, and fills it with {facts.total} original questions weighted
+                to the published content outline.
+              </p>
+              <div className="mt-7 flex flex-wrap items-center gap-2">
+                <Link href="/signup" className={buttonPrimary}>Create account</Link>
+                <Link href="/login" className={buttonQuiet}>Sign in</Link>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-12 sm:mt-16">
+            <ExamPreview />
+            <p className="mt-4 text-sm text-muted">
+              A working sample of the exam screen. Choose an answer, strike one out, or mark the question.
+            </p>
+          </div>
+        </section>
+
+        <section id="exam-screen" className="scroll-mt-8 border-t border-rule">
+          <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:px-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16 lg:py-28">
+            <div>
+              <h2 className={h2}>Every tool is where it will be on test day.</h2>
+              <p className={lede}>
+                The software is part of the exam. Learn where everything lives now, and on the day your
+                attention goes to the questions.
+              </p>
+            </div>
+            <dl className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
+              {TOOLS.map(([term, text]) => (
+                <div key={term} className="border-t-2 border-chrome pt-4">
+                  <dt className="text-lg font-semibold text-ink">{term}</dt>
+                  <dd className="mt-1.5 leading-relaxed text-muted">{text}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+
+        <section id="question-bank" className="scroll-mt-8 bg-mist">
+          <div className="mx-auto grid max-w-6xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16 lg:py-28">
+            <div>
+              <h2 className={h2}>{facts.total} original questions, weighted like the exam.</h2>
+              <p className={lede}>
+                Step 1 publishes how much of the exam comes from each organ system. The bank is built to
+                those ranges, and a 40-question block is dealt to them too, so a block feels like a slice
+                of the exam and not a topic quiz.
+              </p>
+              <p className="mt-4 max-w-[58ch] text-lg leading-relaxed text-muted">
+                Every question is a clinical vignette with one best answer, written in the form of the
+                exam&rsquo;s own sample questions. That includes lab tables, graphs, and the tables that ask
+                which set of changes you would expect.
+              </p>
+            </div>
+            <BlueprintChart />
+          </div>
+        </section>
+
+        <section id="exam-day" className="scroll-mt-8">
+          <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+            <h2 className={`${h2} max-w-[22ch]`}>Rehearse the whole day, or fit a block between lectures.</h2>
+
+            <div className="mt-14 grid gap-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
+              <div>
+                <h3 className="text-xl font-semibold text-ink">Exam day</h3>
+                <p className="mt-2 max-w-[58ch] leading-relaxed text-muted">
+                  The full eight hours in the current format. No question repeats, your place is saved if
+                  you close the tab, and the day ends the way the real one does: without a score.
+                </p>
+                <div className="mt-8"><DayRuler /></div>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-semibold text-ink">Study block</h3>
+                <p className="mt-2 max-w-[46ch] leading-relaxed text-muted">
+                  One timed block at exam pace. End it to see your score and the answer key.
+                </p>
+                <table className="mt-8 w-full border-collapse text-left">
+                  <thead className="sr-only"><tr><th>Block length</th><th>Time allowed</th></tr></thead>
+                  <tbody>
+                    {STUDY.map(([size, time]) => (
+                      <tr key={size} className="border-t border-rule last:border-b">
+                        <th scope="row" className="py-3 font-semibold text-ink">{size}</th>
+                        <td className="py-3 text-right tabular-nums text-muted">{time}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="on-chrome bg-chrome text-white">
+          <div className="mx-auto flex max-w-6xl flex-col items-start gap-8 px-5 py-20 sm:px-8 lg:flex-row lg:items-end lg:justify-between lg:py-24">
+            <div>
+              <h2 className="font-display text-[2.25rem] font-medium leading-[1.08] tracking-[-0.015em] sm:text-5xl">
+                Walk in having done this before.
+              </h2>
+              <p className="mt-4 max-w-[52ch] text-lg leading-relaxed text-white/80">
+                Create an account and sit your first block today.
+              </p>
+            </div>
+            <Link
+              href="/signup"
+              className="inline-flex items-center justify-center rounded-md bg-white px-6 py-3.5 text-base font-semibold text-chrome transition-colors hover:bg-mist"
+            >
+              Create account
+            </Link>
+          </div>
+        </section>
+      </main>
+
+      <SiteFooter />
+    </>
   );
 }
