@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="380" viewBox="0 0 480 380" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="480" height="380" fill="#fff"/>
+<path d="M240 64 C390 64 430 156 416 226 C400 304 310 332 252 326 L240 274 L228 326 C170 332 80 304 64 226 C50 156 90 64 240 64 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+<path d="M240 182 C262 180 274 156 292 92 C298 74 320 84 316 104 C308 146 314 176 336 202 C364 236 350 288 314 284 C284 282 276 240 264 218 C258 210 248 210 240 210" fill="#cfcfcf" stroke="#000" stroke-width="1.5"/>
+<path d="M240 182 C218 180 206 156 188 92 C182 74 160 84 164 104 C172 146 166 176 144 202 C116 236 130 288 166 284 C196 282 204 240 216 218 C222 210 232 210 240 210" fill="#cfcfcf" stroke="#000" stroke-width="1.5"/>
+<circle cx="240" cy="196" r="3.5" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<path d="M206 78 C226 72 254 72 274 78 L262 152 L218 152 Z" fill="#000" fill-opacity="0.32" stroke="#000" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="256" y1="100" x2="390" y2="46" stroke="#000" stroke-width="1.2"/>
+<text x="402" y="52" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<path d="M90 134 C108 112 136 112 148 134 C154 156 136 174 114 172 C94 168 82 152 90 134 Z" fill="#000" fill-opacity="0.32" stroke="#000" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="100" y1="136" x2="26" y2="100" stroke="#000" stroke-width="1.2"/>
+<text x="14" y="106" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+<path d="M220 212 L260 212 L252 230 L228 230 Z" fill="#000" fill-opacity="0.32" stroke="#000" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="244" y1="226" x2="288" y2="354" stroke="#000" stroke-width="1.2"/>
+<text x="300" y="360" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+<path d="M298 230 C318 218 344 236 340 258 C336 276 310 278 298 262 C292 250 292 238 298 230 Z" fill="#000" fill-opacity="0.32" stroke="#000" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="336" y1="248" x2="454" y2="216" stroke="#000" stroke-width="1.2"/>
+<text x="466" y="222" text-anchor="middle" font-size="17" font-weight="bold">D</text>
+<path d="M88 240 C108 230 124 246 136 274 C144 296 136 310 118 300 C98 288 80 262 88 240 Z" fill="#000" fill-opacity="0.32" stroke="#000" stroke-width="1" stroke-dasharray="3 2"/>
+<line x1="100" y1="280" x2="26" y2="326" stroke="#000" stroke-width="1.2"/>
+<text x="14" y="332" text-anchor="middle" font-size="17" font-weight="bold">E</text>
+<text x="240" y="20" text-anchor="middle" font-size="12">Posterior</text>
+<text x="240" y="370" text-anchor="middle" font-size="12">Anterior</text>
+</svg>

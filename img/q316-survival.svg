@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="520" height="360" fill="#fff"/>
+<line x1="64" y1="20" x2="64" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="496" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="64" y2="311" stroke="#000" stroke-width="1"/>
+<text x="64" y="325" text-anchor="middle">0</text>
+<line x1="112" y1="306" x2="112" y2="311" stroke="#000" stroke-width="1"/>
+<text x="112" y="325" text-anchor="middle">4</text>
+<line x1="160" y1="306" x2="160" y2="311" stroke="#000" stroke-width="1"/>
+<text x="160" y="325" text-anchor="middle">8</text>
+<line x1="208" y1="306" x2="208" y2="311" stroke="#000" stroke-width="1"/>
+<text x="208" y="325" text-anchor="middle">12</text>
+<line x1="256" y1="306" x2="256" y2="311" stroke="#000" stroke-width="1"/>
+<text x="256" y="325" text-anchor="middle">16</text>
+<line x1="304" y1="306" x2="304" y2="311" stroke="#000" stroke-width="1"/>
+<text x="304" y="325" text-anchor="middle">20</text>
+<line x1="352" y1="306" x2="352" y2="311" stroke="#000" stroke-width="1"/>
+<text x="352" y="325" text-anchor="middle">24</text>
+<line x1="400" y1="306" x2="400" y2="311" stroke="#000" stroke-width="1"/>
+<text x="400" y="325" text-anchor="middle">28</text>
+<line x1="448" y1="306" x2="448" y2="311" stroke="#000" stroke-width="1"/>
+<text x="448" y="325" text-anchor="middle">32</text>
+<line x1="496" y1="306" x2="496" y2="311" stroke="#000" stroke-width="1"/>
+<text x="496" y="325" text-anchor="middle">36</text>
+<line x1="59" y1="306" x2="64" y2="306" stroke="#000" stroke-width="1"/>
+<text x="55" y="310" text-anchor="end">0</text>
+<line x1="59" y1="277.4" x2="64" y2="277.4" stroke="#000" stroke-width="1"/>
+<text x="55" y="281.4" text-anchor="end">10</text>
+<line x1="59" y1="248.8" x2="64" y2="248.8" stroke="#000" stroke-width="1"/>
+<text x="55" y="252.8" text-anchor="end">20</text>
+<line x1="59" y1="220.2" x2="64" y2="220.2" stroke="#000" stroke-width="1"/>
+<text x="55" y="224.2" text-anchor="end">30</text>
+<line x1="59" y1="191.6" x2="64" y2="191.6" stroke="#000" stroke-width="1"/>
+<text x="55" y="195.6" text-anchor="end">40</text>
+<line x1="59" y1="163" x2="64" y2="163" stroke="#000" stroke-width="1"/>
+<text x="55" y="167" text-anchor="end">50</text>
+<line x1="59" y1="134.4" x2="64" y2="134.4" stroke="#000" stroke-width="1"/>
+<text x="55" y="138.4" text-anchor="end">60</text>
+<line x1="59" y1="105.8" x2="64" y2="105.8" stroke="#000" stroke-width="1"/>
+<text x="55" y="109.8" text-anchor="end">70</text>
+<line x1="59" y1="77.2" x2="64" y2="77.2" stroke="#000" stroke-width="1"/>
+<text x="55" y="81.2" text-anchor="end">80</text>
+<line x1="59" y1="48.6" x2="64" y2="48.6" stroke="#000" stroke-width="1"/>
+<text x="55" y="52.6" text-anchor="end">90</text>
+<line x1="59" y1="20" x2="64" y2="20" stroke="#000" stroke-width="1"/>
+<text x="55" y="24" text-anchor="end">100</text>
+<text x="280" y="348" text-anchor="middle">Months after randomization</text>
+<text x="16" y="163" text-anchor="middle" transform="rotate(-90 16 163)">Patients alive (%)</text>
+<line x1="64" y1="277.4" x2="496" y2="277.4" stroke="#ccc" stroke-width="0.6"/>
+<line x1="64" y1="248.8" x2="496" y2="248.8" stroke="#ccc" stroke-width="0.6"/>
+<line x1="64" y1="220.2" x2="496" y2="220.2" stroke="#ccc" stroke-width="0.6"/>
+<line x1="64" y1="191.6" x2="496" y2="191.6" stroke="#ccc" stroke-width="0.6"/>
+<line x1="64" y1="163" x2="496" y2="163" stroke="#ccc" stroke-width="0.6"/>
+<line x1="64" y1="134.4" x2="496" y2="134.4" stroke="#ccc" stroke-width="0.6"/>
+<line x1="64" y1="105.8" x2="496" y2="105.8" stroke="#ccc" stroke-width="0.6"/>
+<line x1="64" y1="77.2" x2="496" y2="77.2" stroke="#ccc" stroke-width="0.6"/>
+<line x1="64" y1="48.6" x2="496" y2="48.6" stroke="#ccc" stroke-width="0.6"/>
+<line x1="64" y1="20" x2="496" y2="20" stroke="#ccc" stroke-width="0.6"/>
+<path d="M64 20L88 20L88 42.9L112 42.9L112 65.8L136 65.8L136 88.6L160 88.6L160 111.5L184 111.5L184 140.1L208 140.1L208 174.4L232 174.4L232 197.3L256 197.3L256 217.3L304 217.3L304 237.4L352 237.4L352 254.5L400 254.5L400 266L448 266L448 274.5L496 274.5" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M64 20L88 20L88 31.4L112 31.4L112 45.7L136 45.7L136 60L160 60L160 77.2L184 77.2L184 94.4L208 94.4L208 111.5L232 111.5L232 125.8L256 125.8L256 140.1L304 140.1L304 171.6L352 171.6L352 194.5L400 194.5L400 214.5L448 214.5L448 228.8L496 228.8" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="328" y1="34" x2="362" y2="34" stroke="#000" stroke-width="2"/><text x="370" y="38" text-anchor="start">New drug</text>
+<line x1="328" y1="54" x2="362" y2="54" stroke="#000" stroke-width="2" stroke-dasharray="7 5"/><text x="370" y="58" text-anchor="start">Placebo</text>
+</svg>

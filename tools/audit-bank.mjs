@@ -226,7 +226,7 @@ export function render(r, spec, date) {
       ["One best answer per item", f.notSingleKey.length ? `**${f.notSingleKey.length} items without exactly one keyed option:** ${list(f.notSingleKey)}` : `all ${r.size} items have exactly one keyed option`],
       [`"${spec.itemFormat.minOptions} or more response options"`, f.belowMinOptions.length ? `**below minimum:** ${list(f.belowMinOptions)}` : "no item below the minimum"],
       ["Option counts vary (official samples show 5 and 6)", f.optionCounts.map((x) => `${x.key} options: ${x.n} (${pct(x.pct)})`).join("; ")],
-      ['"A portion of the questions involves interpretation of graphic or pictorial materials"', `${f.withMedia} of ${r.size} items carry an image (photograph, radiograph, micrograph, tracing); ${f.withGraph} carry a drawn graph`],
+      ['"A portion of the questions involves interpretation of graphic or pictorial materials"', `${f.withMedia} of ${r.size} items show a figure in the exhibit viewer, every one a drawing from tools/gen-figures.mjs (tracings, graphs, pedigrees, diagrams); none is a photograph, radiograph or micrograph. ${f.withGraph} more carry an inline graph`],
       ["Options that are combinations of directional changes (the page's own example is a table of arrows)", `${f.arrowTables} option-table items; ${f.arrowOptions} more state such combinations in prose`],
     ]), "",
     `Also counted: ${f.tabularVignette} items whose vignette contains a tabular block (laboratory values set out in lines), and ${f.numericOptions} whose options are all numeric.`, "");

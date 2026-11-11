@@ -103,3 +103,26 @@ test('reference/ stays unreachable even when signed in (NOTICE requires it)', { 
   const res = await fetch(`${BASE}/exam/reference/itd-inline.css`, { headers: { cookie }, redirect: 'manual' });
   assert.equal(res.status, 404, `reference/ was served with status ${res.status}`);
 });
+
+// An item's figure is a RELATIVE path ("img/q281-rhythm-strip.svg") that the
+// exam page resolves against /exam/. The unit tier proves each file exists in
+// the repository; only the built app can prove the file was traced into the
+// deployment and is served, as an image, from where the page will ask for it.
+// A figure that 404s leaves an item whose deciding finding is missing.
+test('every figure the bank names is served to the exam page as an image', { skip }, async () => {
+  const cookie = await session();
+  const { readFileSync } = await import('node:fs');
+  const win = {};
+  new Function('window', readFileSync(new URL('../../data/questions.js', import.meta.url), 'utf8'))(win);
+  const figures = win.STEP1_QUESTIONS.filter((q) => q.media).map((q) => q.media.src);
+  assert.ok(figures.length >= 17, `only ${figures.length} items carry a figure — the bank was not read`);
+  for (const src of figures) {
+    const url = new URL(src, `${BASE}/exam/index.html`);
+    const res = await fetch(url, { headers: { cookie }, redirect: 'manual' });
+    assert.equal(res.status, 200, `${url.pathname} returned ${res.status} to a signed-in request`);
+    assert.match(res.headers.get('content-type') ?? '', /^image\/svg\+xml/, `${url.pathname} is not served as an SVG image`);
+    assert.match(await res.text(), /^<svg[^>]+viewBox=/, `${url.pathname} is not the figure`);
+    const out = await fetch(url, { redirect: 'manual' });
+    assert.notEqual(out.status, 200, `${url.pathname} was served to a signed-out request`);
+  }
+});
