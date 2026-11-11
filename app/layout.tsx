@@ -21,7 +21,7 @@ const publicSans = Public_Sans({
 const TITLE = 'firstpass | Step 1 practice on the exam screen';
 const DESCRIPTION =
   'Practice for USMLE Step 1 in a rebuild of the exam software: the same timer, question list, ' +
-  'lab values and tools, with 280 original questions weighted to the published content outline.';
+  'lab values and tools, with 320 original questions weighted to the published content outline.';
 
 export const metadata: Metadata = {
   title: { default: TITLE, template: '%s | firstpass' },

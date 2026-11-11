@@ -1,4 +1,4 @@
-// A 280-item BANK whose content mix matches the published USMLE Step 1 test
+// A 320-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -7,29 +7,29 @@
 // The percentage ranges live in reference/step1-specifications.json, recorded
 // from usmle.org on 2026-08-18 with the source URLs. The per-system and
 // per-competency counts below are NOT hand-chosen: they are the largest-
-// remainder (Hamilton) apportionment of 280 seats over each table's range
+// remainder (Hamilton) apportionment of 320 seats over each table's range
 // midpoints, and test/unit/questions.test.mjs recomputes that apportionment
 // from the JSON and checks this file against it. Every resulting cell lands
 // inside its published range:
 //
 //   System                                                    n       %  range
-//   Human Development                                         5   1.79%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   30  10.71%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       33  11.79%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              28  10.00%  8-12
-//   Cardiovascular System                                    25   8.93%  7-11
-//   Respiratory & Renal/Urinary Systems                      36  12.86%  11-15
-//   Gastrointestinal System                                  22   7.86%  6-10
-//   Reproductive & Endocrine Systems                         39  13.93%  12-16
-//   Multisystem Processes & Disorders                        27   9.64%  8-12
-//   Biostatistics & Epidemiology/Population Health           14   5.00%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  21   7.50%  6-9
+//   Human Development                                         6   1.88%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   35  10.94%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       38  11.88%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              32  10.00%  8-12
+//   Cardiovascular System                                    28   8.75%  7-11
+//   Respiratory & Renal/Urinary Systems                      41  12.81%  11-15
+//   Gastrointestinal System                                  25   7.81%  6-10
+//   Reproductive & Endocrine Systems                         44  13.75%  12-16
+//   Multisystem Processes & Disorders                        31   9.69%  8-12
+//   Biostatistics & Epidemiology/Population Health           16   5.00%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  24   7.50%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 182  65.00%  60-70
-//   Patient Care: Diagnosis                                    63  22.50%  20-25
-//   Communication and Interpersonal Skills                     21   7.50%  6-9
-//   Practice-based Learning & Improvement                      14   5.00%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 208  65.00%  60-70
+//   Patient Care: Diagnosis                                    72  22.50%  20-25
+//   Communication and Interpersonal Skills                     24   7.50%  6-9
+//   Practice-based Learning & Improvement                      16   5.00%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -4357,5 +4357,627 @@ window.STEP1_QUESTIONS = [
       { label: "D", text: "Obtain testing for osteogenesis imperfecta" }
     ],
     answer: "A"
+  },
+  {
+    id: "q281",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 71-year-old woman comes to the emergency department because of a 3-hour history of palpitations and light-headedness. She has hypertension treated with lisinopril. She does not smoke cigarettes or drink alcohol. Temperature is 36.8°C (98.2°F), pulse is 132/min, respirations are 18/min, and blood pressure is 118/72 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 97%. The lungs are clear to auscultation, and there is no peripheral edema. An ECG rhythm strip is shown. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Atrial fibrillation" },
+      { label: "B", text: "Atrial flutter" },
+      { label: "C", text: "Multifocal atrial tachycardia" },
+      { label: "D", text: "Paroxysmal supraventricular tachycardia" },
+      { label: "E", text: "Sinus tachycardia" },
+      { label: "F", text: "Ventricular tachycardia" }
+    ],
+    answer: "A",
+    media: { src: "img/q281-rhythm-strip.svg", alt: "A six-second electrocardiographic rhythm strip on a millimeter grid." }
+  },
+  {
+    id: "q282",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A healthy 34-year-old man participates in a study of cardiac function. Left ventricular pressure and volume are measured during a single cardiac cycle before and immediately after the intravenous infusion of drug X. The findings are shown. Which of the following is the most likely explanation for the change after the infusion of drug X?",
+    options: [
+      { label: "A", text: "Decreased preload" },
+      { label: "B", text: "Increased afterload" },
+      { label: "C", text: "Increased contractility" },
+      { label: "D", text: "Increased heart rate" },
+      { label: "E", text: "Increased preload" }
+    ],
+    answer: "B",
+    media: { src: "img/q282-pressure-volume.svg", alt: "A graph of left ventricular pressure against left ventricular volume with two loops, one labeled Before and one labeled After." }
+  },
+  {
+    id: "q283",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 66-year-old man is admitted to the hospital because of a 1-day history of palpitations. An ECG shows atrial flutter. He is given an intravenous antiarrhythmic drug to restore sinus rhythm. Thirty minutes later, he loses consciousness for 20 seconds. A rhythm strip recorded during the episode is shown. Serum potassium and magnesium concentrations are within the reference ranges. This adverse effect is most likely caused by which of the following actions of the drug?",
+    options: [
+      { label: "A", text: "Blockade of delayed rectifier potassium channels" },
+      { label: "B", text: "Blockade of fast sodium channels" },
+      { label: "C", text: "Blockade of L-type calcium channels" },
+      { label: "D", text: "Inhibition of Na⁺-K⁺-ATPase" },
+      { label: "E", text: "Stimulation of β₁-adrenergic receptors" }
+    ],
+    answer: "A",
+    media: { src: "img/q283-rhythm-strip.svg", alt: "An electrocardiographic rhythm strip on a millimeter grid." }
+  },
+  {
+    id: "q284",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 46-year-old woman comes to the office because of a 3-month history of progressive shortness of breath with exertion and noisy breathing. Five months ago, she was hospitalized for severe pneumonia and required endotracheal intubation and mechanical ventilation for 3 weeks. She has never smoked cigarettes. Temperature is 37.0°C (98.6°F), pulse is 82/min, respirations are 18/min, and blood pressure is 122/76 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 98%. The lungs are clear to auscultation. A chest x-ray shows no abnormalities. A flow-volume loop is shown. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Asthma" },
+      { label: "B", text: "Emphysema" },
+      { label: "C", text: "Pulmonary fibrosis" },
+      { label: "D", text: "Respiratory muscle weakness" },
+      { label: "E", text: "Tracheal stenosis" }
+    ],
+    answer: "E",
+    media: { src: "img/q284-flow-volume.svg", alt: "A graph of airflow against exhaled volume with two loops, one labeled Predicted and one labeled Patient." }
+  },
+  {
+    id: "q285",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 64-year-old man comes to the office because of a 2-year history of progressive shortness of breath with exertion. He has smoked one pack of cigarettes daily for 40 years. Temperature is 37.0°C (98.6°F), pulse is 88/min, respirations are 22/min, and blood pressure is 134/82 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 91%. Physical examination shows an increased anteroposterior diameter of the chest and decreased breath sounds bilaterally. A chest x-ray shows flattening of the diaphragm and hyperlucent lung fields. A tracing of lung volumes in a healthy person is shown. Compared with this tracing, which of the following labeled measurements is most likely to be increased in this patient?",
+    options: [
+      { label: "A", text: "A" },
+      { label: "B", text: "B" },
+      { label: "C", text: "C" },
+      { label: "D", text: "D" },
+      { label: "E", text: "E" }
+    ],
+    answer: "D",
+    media: { src: "img/q285-lung-volumes.svg", alt: "A tracing of lung volume over time with five intervals labeled A through E." }
+  },
+  {
+    id: "q286",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 58-year-old man with type 2 diabetes mellitus comes to the office for a follow-up examination. His hemoglobin A1c is 8.4% despite treatment with metformin, and a second drug is added to his regimen. Four weeks later, his renal handling of glucose is measured again. The graph shows the relationship between plasma glucose concentration and the renal handling of glucose before and after treatment with the new drug. Which of the following is the most likely target of the new drug?",
+    options: [
+      { label: "A", text: "ATP-sensitive potassium channels" },
+      { label: "B", text: "Dipeptidyl peptidase-4" },
+      { label: "C", text: "Intestinal α-glucosidase" },
+      { label: "D", text: "Peroxisome proliferator–activated receptor γ" },
+      { label: "E", text: "Sodium-glucose cotransporter 2" }
+    ],
+    answer: "E",
+    media: { src: "img/q286-glucose-handling.svg", alt: "A graph of glucose filtered, reabsorbed, and excreted by the kidneys against plasma glucose concentration, before treatment and after treatment." }
+  },
+  {
+    id: "q287",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 34-year-old man comes to the office because of a 3-week history of fever, dry cough, and chest pain that worsens with inspiration. During the past week, he also has had joint pain and tender red nodules on both shins. One month ago, he returned from 8 weeks of work at an archaeological excavation in the San Joaquin Valley of California. Temperature is 38.3°C (100.9°F), pulse is 92/min, respirations are 18/min, and blood pressure is 124/78 mm Hg. Crackles are heard over the right lower lung field. A chest x-ray shows an infiltrate in the right lower lobe and enlarged hilar lymph nodes. Microscopic examination of a sputum specimen shows large, thick-walled spherical structures filled with endospores. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Blastomyces dermatitidis" },
+      { label: "B", text: "Coccidioides immitis" },
+      { label: "C", text: "Cryptococcus neoformans" },
+      { label: "D", text: "Histoplasma capsulatum" },
+      { label: "E", text: "Mycobacterium tuberculosis" },
+      { label: "F", text: "Pneumocystis jirovecii" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q288",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 26-year-old woman with Turner syndrome undergoes a CT scan of the abdomen because of a 2-day history of right flank pain. The scan shows a 4-mm stone in the right ureter. It also shows that the lower poles of the kidneys are joined by a band of renal tissue that crosses the midline anterior to the aorta at the level of the third lumbar vertebra. During fetal development, the ascent of this patient's kidneys was most likely arrested by which of the following arteries?",
+    options: [
+      { label: "A", text: "Common iliac" },
+      { label: "B", text: "Inferior mesenteric" },
+      { label: "C", text: "Median sacral" },
+      { label: "D", text: "Renal" },
+      { label: "E", text: "Superior mesenteric" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q289",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "immunology"],
+    stem: "A 2-year-old boy is brought to the office by his mother because of a 1-year history of recurrent ear infections and an itchy, scaly rash on his cheeks and the flexor surfaces of his arms. He has also had three prolonged nosebleeds. Physical examination shows eczematous patches and scattered petechiae over the legs. Laboratory studies show a platelet count of 42,000/mm³ with small platelets, a decreased serum IgM concentration, and increased serum IgA and IgE concentrations. The family pedigree is shown; the patient is indicated by the arrow. Which of the following is the probability that the patient's sister carries the mutation that causes this condition?",
+    options: [
+      { label: "A", text: "25%" },
+      { label: "B", text: "50%" },
+      { label: "C", text: "67%" },
+      { label: "D", text: "75%" },
+      { label: "E", text: "100%" }
+    ],
+    answer: "B",
+    media: { src: "img/q289-pedigree.svg", alt: "A three-generation family pedigree. The patient is marked with an arrow." }
+  },
+  {
+    id: "q290",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 34-year-old woman comes to the office because of a 4-month history of fatigue and shortness of breath with exertion. She has had heavy menstrual periods for 2 years. Pulse oximetry on room air shows an oxygen saturation of 98%. Physical examination shows pale conjunctivae. Laboratory studies show a hemoglobin concentration of 7.4 g/dL and a mean corpuscular volume of 68 μm³. In the graph shown, curve B represents the relationship between the partial pressure of oxygen and the oxygen content of blood in a healthy person. Which of the following curves best represents this relationship in this patient?",
+    options: [
+      { label: "A", text: "A" },
+      { label: "B", text: "B" },
+      { label: "C", text: "C" },
+      { label: "D", text: "D" }
+    ],
+    answer: "C",
+    media: { src: "img/q290-oxygen-content.svg", alt: "A graph of the oxygen content of blood against the partial pressure of oxygen with four curves labeled A through D." }
+  },
+  {
+    id: "q291",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 44-year-old man with acute myeloid leukemia undergoes allogeneic hematopoietic stem cell transplantation from an HLA-matched unrelated donor. Four weeks later, he develops an itchy maculopapular rash on his palms, soles, and trunk and has six to eight watery stools daily. Physical examination shows jaundice. Laboratory studies show a serum total bilirubin concentration of 4.8 mg/dL and a serum alkaline phosphatase activity of 410 U/L. A biopsy specimen of the skin shows apoptotic keratinocytes along the dermoepidermal junction and a sparse infiltrate of lymphocytes. Which of the following is the most likely cause of this patient's condition?",
+    options: [
+      { label: "A", text: "Donor T lymphocytes reacting against recipient antigens" },
+      { label: "B", text: "Preformed recipient antibodies against donor antigens" },
+      { label: "C", text: "Reactivation of latent cytomegalovirus" },
+      { label: "D", text: "Recipient T lymphocytes reacting against donor antigens" },
+      { label: "E", text: "Toxic effect of the conditioning regimen" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q292",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 62-year-old man comes to the emergency department in August because of a 1-week history of fever, chills, fatigue, and dark urine. He underwent splenectomy 10 years ago after a motor vehicle collision. Three weeks ago, he returned from a 2-week hiking vacation on the coast of Massachusetts. Temperature is 39.2°C (102.6°F), pulse is 108/min, respirations are 20/min, and blood pressure is 112/68 mm Hg. Physical examination shows scleral icterus. Laboratory studies show a hemoglobin concentration of 8.6 g/dL, an increased serum lactate dehydrogenase activity, and a decreased serum haptoglobin concentration. A peripheral blood smear shows erythrocytes that contain small rings and occasional groups of four organisms arranged in a cross. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Anaplasma phagocytophilum" },
+      { label: "B", text: "Babesia microti" },
+      { label: "C", text: "Borrelia burgdorferi" },
+      { label: "D", text: "Ehrlichia chaffeensis" },
+      { label: "E", text: "Plasmodium falciparum" },
+      { label: "F", text: "Rickettsia rickettsii" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q293",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "nutrition"],
+    stem: "A 52-year-old woman comes to the office because of a 2-week history of fatigue and painful sores in her mouth. Three months ago, she began taking a drug once weekly for a newly diagnosed inflammatory joint disease. She says that she stopped taking the vitamin supplement that was prescribed with it. Temperature is 36.9°C (98.4°F), pulse is 94/min, respirations are 16/min, and blood pressure is 118/74 mm Hg. Physical examination shows pallor and shallow ulcers of the buccal mucosa. Laboratory studies show a hemoglobin concentration of 9.4 g/dL and a mean corpuscular volume of 112 μm³. A peripheral blood smear shows hypersegmented neutrophils. Serum vitamin B12 (cobalamin) concentration is within the reference range. The drug this patient takes most likely inhibits which of the following enzymes?",
+    options: [
+      { label: "A", text: "Dihydrofolate reductase" },
+      { label: "B", text: "Dihydroorotate dehydrogenase" },
+      { label: "C", text: "Inosine monophosphate dehydrogenase" },
+      { label: "D", text: "Ribonucleotide reductase" },
+      { label: "E", text: "Thymidylate synthase" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q294",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 31-year-old woman comes to the office because of a 6-month history of burns on her hands that she does not feel. Last week, she picked up a hot pan and did not notice the injury until she saw a blister. Physical examination shows healing burns on the fingers of both hands. Sensation to pinprick and temperature is absent over the shoulders, arms, and hands bilaterally. Sensation to light touch, vibration, and joint position is intact throughout. Muscle strength is normal. A diagram of a cross section of the cervical spinal cord is shown. Damage at which of the following labeled sites is most likely responsible for this patient's findings?",
+    options: [
+      { label: "A", text: "A" },
+      { label: "B", text: "B" },
+      { label: "C", text: "C" },
+      { label: "D", text: "D" },
+      { label: "E", text: "E" }
+    ],
+    answer: "C",
+    media: { src: "img/q294-spinal-cord.svg", alt: "A diagram of a cross section of the spinal cord with five sites labeled A through E." }
+  },
+  {
+    id: "q295",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 72-year-old man comes to the office because of a 3-year history of progressive difficulty understanding conversations, especially in crowded restaurants. He says that the voices of women and children are the hardest to understand. He worked as an accountant and has no history of exposure to loud noise. He takes no medications. Otoscopic examination shows no abnormalities. The audiogram of the right ear is shown; findings in the left ear are similar. Which of the following is the most likely cause of this patient's hearing loss?",
+    options: [
+      { label: "A", text: "Effusion in the middle ear" },
+      { label: "B", text: "Fixation of the ossicular chain" },
+      { label: "C", text: "Loss of hair cells at the cochlear apex" },
+      { label: "D", text: "Loss of hair cells at the cochlear base" },
+      { label: "E", text: "Tumor of the vestibulocochlear nerve" }
+    ],
+    answer: "D",
+    media: { src: "img/q295-audiogram.svg", alt: "An audiogram that shows hearing level against frequency for air conduction and bone conduction." }
+  },
+  {
+    id: "q296",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology"],
+    stem: "A 44-year-old woman is brought to the emergency department because of a 6-hour history of agitation, sweating, and tremor. She has major depressive disorder that has been treated with sertraline for 2 years. Three days ago, she began taking an antibiotic for a skin infection caused by methicillin-resistant Staphylococcus aureus. Temperature is 38.9°C (102.0°F), pulse is 118/min, respirations are 22/min, and blood pressure is 158/94 mm Hg. Physical examination shows diaphoresis, dilated pupils, and hyperactive bowel sounds. Deep tendon reflexes are 4+ in the lower extremities, and there is sustained ankle clonus. The antibiotic most likely caused this patient's condition by which of the following mechanisms?",
+    options: [
+      { label: "A", text: "Blockade of dopamine D2 receptors" },
+      { label: "B", text: "Blockade of muscarinic receptors" },
+      { label: "C", text: "Inhibition of acetylcholinesterase" },
+      { label: "D", text: "Inhibition of cytochrome P450 enzymes" },
+      { label: "E", text: "Inhibition of monoamine oxidase" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q297",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 58-year-old man with schizophrenia is brought to the office by his sister because of a 4-month history of involuntary movements of his mouth and tongue. He has taken haloperidol for 12 years, and the dose has not changed during the past 5 years. Physical examination shows repetitive lip smacking, protrusion of the tongue, and slow writhing movements of the fingers. Muscle tone is normal, and there is no tremor at rest. Which of the following is the most likely underlying mechanism of this patient's movements?",
+    options: [
+      { label: "A", text: "Blockade of dopamine D2 receptors in the hypothalamus" },
+      { label: "B", text: "Degeneration of dopaminergic neurons in the substantia nigra" },
+      { label: "C", text: "Excessive blockade of muscarinic receptors in the striatum" },
+      { label: "D", text: "Loss of GABA-producing neurons in the caudate nucleus" },
+      { label: "E", text: "Supersensitivity of dopamine D2 receptors in the striatum" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q298",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 36-year-old man is brought to the emergency department because of a 3-week history of headache and low-grade fever and a 2-day history of confusion. He has HIV infection and has not taken antiretroviral therapy for 2 years. Temperature is 38.1°C (100.6°F), pulse is 96/min, respirations are 16/min, and blood pressure is 128/80 mm Hg. He is oriented to person but not to place or time. Neck flexion causes mild pain. Funduscopic examination shows bilateral papilledema. CT scan of the head shows no mass. A lumbar puncture is performed. Results of cerebrospinal fluid analysis are shown:\n\nOpening pressure: 340 mm H₂O\nLeukocyte count: 22/mm³ (90% lymphocytes)\nGlucose concentration: 32 mg/dL\nProtein concentration: 96 mg/dL\n\nAn India ink preparation of the cerebrospinal fluid shows round budding yeasts, each surrounded by a wide clear halo. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Candida albicans" },
+      { label: "B", text: "Coccidioides immitis" },
+      { label: "C", text: "Cryptococcus neoformans" },
+      { label: "D", text: "Histoplasma capsulatum" },
+      { label: "E", text: "Mycobacterium tuberculosis" },
+      { label: "F", text: "Toxoplasma gondii" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q299",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "pathology"],
+    stem: "A 16-year-old boy is brought to the office because of a 3-year history of muscle cramps and weakness that begin within minutes of starting exercise. His mother, sister, and brother have similar symptoms; his sister can no longer climb stairs, and his brother is affected only during competitive sports. Physical examination shows mild weakness of the proximal muscles of the arms and legs. Serum lactate concentration at rest is 4.8 mmol/L (N=0.5–2.2). The family pedigree is shown; the patient is indicated by the arrow. Which of the following best explains the difference in severity among the affected members of this family?",
+    options: [
+      { label: "A", text: "Anticipation" },
+      { label: "B", text: "Genomic imprinting" },
+      { label: "C", text: "Heteroplasmy" },
+      { label: "D", text: "Locus heterogeneity" },
+      { label: "E", text: "Uniparental disomy" }
+    ],
+    answer: "C",
+    media: { src: "img/q299-pedigree.svg", alt: "A three-generation family pedigree. The patient is marked with an arrow." }
+  },
+  {
+    id: "q300",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 27-year-old man comes to the emergency department 2 hours after he fell from his bicycle and landed on his right elbow. Temperature is 37.0°C (98.6°F), pulse is 96/min, respirations are 16/min, and blood pressure is 128/78 mm Hg. Physical examination of the right hand shows decreased sensation over the little finger. He cannot spread the fingers apart against resistance. When he grips a sheet of paper between the thumb and the side of the index finger, the interphalangeal joint of the thumb flexes. An x-ray of the right elbow shows a displaced fracture of the medial epicondyle of the humerus. Which of the following nerves is most likely injured?",
+    options: [
+      { label: "A", text: "Axillary" },
+      { label: "B", text: "Median" },
+      { label: "C", text: "Musculocutaneous" },
+      { label: "D", text: "Radial" },
+      { label: "E", text: "Ulnar" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q301",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 19-year-old man who is a member of his college wrestling team comes to the office because of a 2-week history of an itchy rash on his right forearm. Physical examination shows a 4-cm, ring-shaped, scaly red plaque with a raised border and central clearing. Microscopic examination of skin scrapings treated with potassium hydroxide shows branching septate hyphae. Treatment with topical terbinafine is begun. Which of the following is the most likely mechanism of action of this drug?",
+    options: [
+      { label: "A", text: "Binding to ergosterol to form membrane pores" },
+      { label: "B", text: "Disruption of microtubule function" },
+      { label: "C", text: "Inhibition of cell wall glucan synthesis" },
+      { label: "D", text: "Inhibition of lanosterol 14α-demethylase" },
+      { label: "E", text: "Inhibition of squalene epoxidase" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q302",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 68-year-old man comes to the office because of a 1-year history of dull, constant pain in his right thigh. His wife has noticed that he often asks her to repeat herself. Temperature is 37.1°C (98.8°F), pulse is 76/min, respirations are 14/min, and blood pressure is 136/84 mm Hg. Physical examination shows bowing of the right femur and warmth of the overlying skin. Serum studies show a calcium concentration of 9.4 mg/dL, a phosphorus concentration of 3.6 mg/dL, and an alkaline phosphatase activity of 620 U/L. An x-ray of the right femur shows a thickened cortex and coarse trabeculae. A bone biopsy specimen shows numerous large osteoclasts, some with as many as 100 nuclei, and a mosaic pattern of woven and lamellar bone. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Fibrous dysplasia" },
+      { label: "B", text: "Metastatic prostate carcinoma" },
+      { label: "C", text: "Osteitis fibrosa cystica" },
+      { label: "D", text: "Osteomalacia" },
+      { label: "E", text: "Osteopetrosis" },
+      { label: "F", text: "Paget disease of bone" }
+    ],
+    answer: "F"
+  },
+  {
+    id: "q303",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 41-year-old woman comes to the office because of a 2-year history of progressive difficulty swallowing both solid foods and liquids. She often regurgitates undigested food at night and has had a 5-kg (11-lb) weight loss during the past year. Temperature is 37.0°C (98.6°F), pulse is 72/min, respirations are 14/min, and blood pressure is 116/70 mm Hg. Physical examination shows no abnormalities. Upper endoscopy shows retained food in the esophagus but no mass or stricture. Esophageal manometry is performed. The pressure tracings recorded during a swallow of water are shown. Which of the following is the most likely cause of this patient's condition?",
+    options: [
+      { label: "A", text: "Degeneration of inhibitory myenteric neurons" },
+      { label: "B", text: "Eosinophilic infiltration of the mucosa" },
+      { label: "C", text: "Fibrous replacement of smooth muscle" },
+      { label: "D", text: "Outpouching of pharyngeal mucosa" },
+      { label: "E", text: "Peptic stricture formation" }
+    ],
+    answer: "A",
+    media: { src: "img/q303-manometry.svg", alt: "Esophageal pressure tracings recorded at several levels over time during a swallow." }
+  },
+  {
+    id: "q304",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "nutrition", "pathology"],
+    stem: "A 9-month-old girl is brought to the office because of poor weight gain and foul-smelling, greasy stools since the age of 2 months. Her parents are first cousins. She is at the 3rd percentile for weight. Physical examination shows a distended abdomen. A peripheral blood smear shows erythrocytes with irregular spiny projections. Serum studies show a total cholesterol concentration of 32 mg/dL, a triglyceride concentration of 8 mg/dL, and a decreased vitamin E concentration. A biopsy specimen of the duodenum obtained after an overnight fast shows enterocytes distended with clear lipid droplets. This patient's condition is most likely caused by a defect in which of the following proteins?",
+    options: [
+      { label: "A", text: "Apolipoprotein C-II" },
+      { label: "B", text: "Cystic fibrosis transmembrane conductance regulator" },
+      { label: "C", text: "Lipoprotein lipase" },
+      { label: "D", text: "Low-density lipoprotein receptor" },
+      { label: "E", text: "Microsomal triglyceride transfer protein" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q305",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 29-year-old man comes to the office because of a 2-week history of abdominal cramps and bloody diarrhea with mucus. Six weeks ago, he returned from a 3-month stay in a rural village in South Asia, where he drank untreated well water. Temperature is 38.4°C (101.1°F), pulse is 98/min, respirations are 16/min, and blood pressure is 118/74 mm Hg. Abdominal examination shows tenderness of the right lower quadrant. Colonoscopy shows multiple ulcers in the cecum and ascending colon; the mucosa between the ulcers appears normal. A biopsy specimen shows a flask-shaped ulcer that undermines the adjacent mucosa. At its base are organisms that contain ingested erythrocytes. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Campylobacter jejuni" },
+      { label: "B", text: "Clostridioides difficile" },
+      { label: "C", text: "Cryptosporidium parvum" },
+      { label: "D", text: "Entamoeba histolytica" },
+      { label: "E", text: "Giardia lamblia" },
+      { label: "F", text: "Shigella sonnei" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q306",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "genetics"],
+    stem: "A 24-year-old woman comes to the office for a routine health maintenance examination. She feels well. Her father and her brother have both been told that their serum calcium concentrations are high; neither has had kidney stones or fractures. Physical examination shows no abnormalities. The graph shows the relationship between serum calcium concentration and parathyroid hormone secretion in this patient and in healthy persons. Results of laboratory studies are shown:\n\nSerum calcium: 11.0 mg/dL\nSerum phosphorus: 3.1 mg/dL\nSerum parathyroid hormone: 58 pg/mL (N=10–65)\nUrine calcium (24-hour): 45 mg (N=100–300)\n\nWhich of the following is the most likely cause of these findings?",
+    options: [
+      { label: "A", text: "Activating mutation of the calcium-sensing receptor" },
+      { label: "B", text: "Excess intake of vitamin D" },
+      { label: "C", text: "Inactivating mutation of the calcium-sensing receptor" },
+      { label: "D", text: "Parathyroid adenoma" },
+      { label: "E", text: "Secretion of parathyroid hormone–related peptide" }
+    ],
+    answer: "C",
+    media: { src: "img/q306-calcium-pth.svg", alt: "A graph of parathyroid hormone secretion against serum calcium concentration with two curves, one for healthy persons and one for the patient." }
+  },
+  {
+    id: "q307",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 71-year-old man with metastatic adenocarcinoma of the prostate begins treatment with monthly depot injections of leuprolide. During the first week of treatment, his bone pain worsens. Two months later, his bone pain has improved, and his serum testosterone concentration has decreased from 480 ng/dL to 18 ng/dL. Which of the following best explains the decrease in this patient's serum testosterone concentration?",
+    options: [
+      { label: "A", text: "Competitive blockade of androgen receptors" },
+      { label: "B", text: "Competitive blockade of gonadotropin-releasing hormone receptors" },
+      { label: "C", text: "Downregulation of pituitary gonadotropin-releasing hormone receptors" },
+      { label: "D", text: "Inhibition of 5α-reductase" },
+      { label: "E", text: "Inhibition of 17α-hydroxylase" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q308",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A male newborn is examined in the nursery 6 hours after an uncomplicated vaginal delivery at term. Physical examination shows that the urethral opening is on the ventral surface of the shaft of the penis, 1 cm proximal to the glans. The foreskin is incomplete ventrally and forms a hood over the dorsal surface of the glans. Both testes are palpable in the scrotum. Which of the following is the most likely cause of this patient's urethral abnormality?",
+    options: [
+      { label: "A", text: "Abnormal position of the genital tubercle" },
+      { label: "B", text: "Incomplete closure of the processus vaginalis" },
+      { label: "C", text: "Incomplete fusion of the labioscrotal swellings" },
+      { label: "D", text: "Incomplete fusion of the urethral folds" },
+      { label: "E", text: "Incomplete obliteration of the urachus" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q309",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 26-year-old man comes to the office because of a 2-week history of fatigue and low-grade fever and a 1-week history of a rash. Two months ago, he had a painless ulcer on his penis that healed without treatment. He has had four sexual partners during the past year and uses condoms inconsistently. Temperature is 37.9°C (100.2°F), pulse is 84/min, respirations are 14/min, and blood pressure is 122/76 mm Hg. Physical examination shows a diffuse maculopapular rash that involves the palms and soles and does not itch. There is generalized nontender lymphadenopathy. Flat, moist, gray-white plaques are seen in the perianal region. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Chlamydia trachomatis" },
+      { label: "B", text: "Haemophilus ducreyi" },
+      { label: "C", text: "Herpes simplex virus 2" },
+      { label: "D", text: "Human papillomavirus" },
+      { label: "E", text: "Klebsiella granulomatis" },
+      { label: "F", text: "Treponema pallidum" }
+    ],
+    answer: "F"
+  },
+  {
+    id: "q310",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "genetics"],
+    stem: "A 3-year-old boy is brought to the office because of rapid weight gain since the age of 4 months. His parents say that he is constantly hungry, cries for food between meals, and searches for food at night. His parents are of normal weight; they are first cousins. He is at the 50th percentile for height and above the 99th percentile for weight. Physical examination shows no dysmorphic features, and development is appropriate for age. Serum insulin concentration is increased. Genetic testing shows a homozygous frameshift mutation in a gene that encodes a hormone that normally decreases appetite. This patient most likely has a deficiency of which of the following hormones?",
+    options: [
+      { label: "A", text: "Adiponectin" },
+      { label: "B", text: "Cholecystokinin" },
+      { label: "C", text: "Glucagon-like peptide-1" },
+      { label: "D", text: "Leptin" },
+      { label: "E", text: "Peptide YY" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q311",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology"],
+    stem: "An investigator studies the effect of a new drug, drug X, on the contraction of isolated vascular smooth muscle. A dose-response curve is obtained for drug X alone and then for drug X in the presence of a fixed concentration of drug Y. Drug Y has no effect on contraction when it is given alone. The results are shown. Which of the following best describes drug Y?",
+    options: [
+      { label: "A", text: "Competitive antagonist" },
+      { label: "B", text: "Full agonist" },
+      { label: "C", text: "Inverse agonist" },
+      { label: "D", text: "Noncompetitive antagonist" },
+      { label: "E", text: "Partial agonist" }
+    ],
+    answer: "D",
+    media: { src: "img/q311-dose-response.svg", alt: "A graph of contraction against the concentration of drug X with two curves, one for drug X alone and one for drug X with drug Y." }
+  },
+  {
+    id: "q312",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "pharmacology"],
+    stem: "A 43-year-old man is brought to the emergency department 18 hours after he drank windshield washer fluid. He has blurred vision. Pulse is 104/min, respirations are 26/min, and blood pressure is 128/82 mm Hg. Laboratory studies show metabolic acidosis with an increased anion gap. Treatment with intravenous fomepizole is begun. The graph shows the activity of the enzyme that this drug inhibits, measured without the drug and with the drug. Which of the following sets of changes in the kinetic properties of the enzyme is most likely caused by this drug?",
+    optionHeaders: ["Km", "Vmax"],
+    options: [
+      { label: "A", text: "Increased, Increased", cells: ["Increased", "Increased"] },
+      { label: "B", text: "Increased, No change", cells: ["Increased", "No change"] },
+      { label: "C", text: "Increased, Decreased", cells: ["Increased", "Decreased"] },
+      { label: "D", text: "No change, Decreased", cells: ["No change", "Decreased"] },
+      { label: "E", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] }
+    ],
+    answer: "B",
+    media: { src: "img/q312-enzyme-kinetics.svg", alt: "A double reciprocal plot of reaction velocity against substrate concentration with two lines, one without the drug and one with the drug." }
+  },
+  {
+    id: "q313",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics"],
+    stem: "A 29-year-old man comes to the office with his wife for counseling before they try to conceive. His wife is a known carrier of a mutation that causes an autosomal recessive metabolic disorder. He is healthy, has no family history of the disorder, and has not had genetic testing. The disorder affects 1 in 2500 newborns in the general population, which is in Hardy-Weinberg equilibrium for this gene. Which of the following is closest to the probability that this man is a carrier of a mutation that causes the disorder?",
+    options: [
+      { label: "A", text: "0.04%" },
+      { label: "B", text: "2%" },
+      { label: "C", text: "4%" },
+      { label: "D", text: "50%" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q314",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 54-year-old woman with type 1 diabetes mellitus is brought to the emergency department because of a 2-day history of right-sided facial pain, headache, and bloody nasal discharge. She ran out of insulin 4 days ago. Temperature is 38.6°C (101.5°F), pulse is 112/min, respirations are 28/min, and blood pressure is 104/62 mm Hg. Her breathing is deep. Physical examination shows swelling around the right eye and a black, necrotic area on the right side of the hard palate. Serum glucose concentration is 520 mg/dL, and urinalysis shows ketones. A biopsy specimen of the palate shows broad, ribbon-like hyphae without septa that branch at right angles and invade the walls of blood vessels. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Aspergillus fumigatus" },
+      { label: "B", text: "Candida albicans" },
+      { label: "C", text: "Histoplasma capsulatum" },
+      { label: "D", text: "Pseudomonas aeruginosa" },
+      { label: "E", text: "Rhizopus oryzae" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q315",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 2-week-old girl is brought to the office for a well-child examination. She was born at term after an uncomplicated pregnancy and has been exclusively breastfed. She received an intramuscular injection of vitamin K at birth. Her mother eats a varied diet that includes meat and dairy products and takes a daily prenatal vitamin. The infant has regained her birth weight. Physical examination shows no abnormalities. Daily supplementation with which of the following is most appropriate for this infant at this time?",
+    options: [
+      { label: "A", text: "Iron" },
+      { label: "B", text: "Vitamin B12 (cobalamin)" },
+      { label: "C", text: "Vitamin D" },
+      { label: "D", text: "Vitamin K" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q316",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A randomized, double-blind, placebo-controlled trial is conducted to evaluate a new drug for the treatment of metastatic non–small cell lung cancer. A total of 400 patients are randomly assigned in equal numbers to receive either the new drug or placebo in addition to standard chemotherapy. Survival in the two groups is shown. Based on these data, which of the following is closest to the median survival of the patients who received the new drug?",
+    options: [
+      { label: "A", text: "12 months" },
+      { label: "B", text: "20 months" },
+      { label: "C", text: "24 months" },
+      { label: "D", text: "28 months" },
+      { label: "E", text: "36 months" }
+    ],
+    answer: "B",
+    media: { src: "img/q316-survival.svg", alt: "A graph of the percentage of patients alive against months after randomization, with one curve for the new drug and one for placebo." }
+  },
+  {
+    id: "q317",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A meta-analysis is conducted to determine whether a new oral anticoagulant decreases the risk for stroke in patients with atrial fibrillation compared with warfarin. Five randomized controlled trials are included. The relative risk and 95% confidence interval for each trial and for the pooled estimate are shown. Which of the following studies, considered alone, showed a statistically significant difference between the new anticoagulant and warfarin?",
+    options: [
+      { label: "A", text: "Study A" },
+      { label: "B", text: "Study B" },
+      { label: "C", text: "Study C" },
+      { label: "D", text: "Study D" },
+      { label: "E", text: "Study E" }
+    ],
+    answer: "D",
+    media: { src: "img/q317-forest-plot.svg", alt: "A forest plot of relative risk with 95% confidence intervals for five studies labeled A through E and for a pooled estimate." }
+  },
+  {
+    id: "q318",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 34-year-old woman comes to the office because of a 3-day history of nasal congestion, sore throat, and mild cough. Temperature is 37.2°C (99.0°F). Physical examination shows clear nasal discharge and mild erythema of the pharynx without exudate. The lungs are clear to auscultation. The physician explains that she most likely has a viral infection. The patient says, \"I have a big presentation at work on Friday, and I can't afford to be sick. Last year another doctor gave me an antibiotic, and I was better in two days. I really need one.\" Which of the following is the most appropriate response by the physician?",
+    options: [
+      { label: "A", text: "\"Doctors who prescribe antibiotics for colds contribute to drug resistance.\"" },
+      { label: "B", text: "\"I can see that being well by Friday matters a great deal to you. An antibiotic will not help with a virus, but let's talk about what will.\"" },
+      { label: "C", text: "\"I understand that Friday is important to you. Unfortunately, there is nothing I can do for a cold.\"" },
+      { label: "D", text: "\"Since an antibiotic helped you last year, I will prescribe a short course. Please be sure to finish all of it.\"" },
+      { label: "E", text: "\"The antibiotic you took last year is not what made you better.\"" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q319",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 38-year-old man comes to the office for a follow-up examination 6 weeks after a fracture of the left wrist. He has been a patient of the physician for 3 years. Physical examination shows that the fracture has healed. As the visit ends, he says to the physician, \"You have taken such good care of me. I would love to take you to dinner this weekend, just the two of us.\" Which of the following is the most appropriate response by the physician?",
+    options: [
+      { label: "A", text: "\"Asking your physician on a date is inappropriate, and you will need to find another doctor after today.\"" },
+      { label: "B", text: "\"Dinner would be nice, but I am already seeing someone.\"" },
+      { label: "C", text: "\"Let me think about it, and I will call you after office hours.\"" },
+      { label: "D", text: "\"Thank you, but because I am your physician, I need to keep our relationship professional.\"" },
+      { label: "E", text: "\"We could have dinner once I have transferred your care to a colleague.\"" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q320",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 42-year-old woman comes to the office to discuss the results of genetic testing that was done after breast cancer was diagnosed. Testing shows a pathogenic variant in BRCA1. The physician explains that her 36-year-old sister has a 50% chance of carrying the same variant and could benefit from testing and earlier screening. The patient says, \"My sister and I have not spoken in five years. I do not want her to know anything about my health, and I am not going to tell her.\" Which of the following is the most appropriate response by the physician?",
+    options: [
+      { label: "A", text: "\"Because your sister's health is at risk, I am obligated to contact her myself.\"" },
+      { label: "B", text: "\"How would you feel if your sister developed a cancer that could have been found early?\"" },
+      { label: "C", text: "\"It sounds as though your relationship with your sister is difficult. What worries you most about sharing this with her?\"" },
+      { label: "D", text: "\"This is your decision. We do not need to discuss it again.\"" },
+      { label: "E", text: "\"You are legally required to share these results with your blood relatives.\"" }
+    ],
+    answer: "C"
   }
 ];
