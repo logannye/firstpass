@@ -5,7 +5,7 @@
 // Published on both pages for privacy and account requests. There is no
 // delete-account button, so this address is how a person exercises every
 // right the privacy policy gives them.
-const contactEmail: string = '';
+const contactEmail: string = 'team@holosbio.co';
 
 export const LEGAL = {
   effective: 'November 11, 2026',
