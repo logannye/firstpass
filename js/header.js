@@ -37,9 +37,12 @@
         '</div>' +
       '</div>' +
       '<div class="navContainer">' +
-        '<div class="navButtons">' + button("Previous", "arrow-left-circle-fill", "Previous") + '</div>' +
-        '<span id="ItemQuestionNumber">1 / 1</span>' +
-        '<div class="navButtons">' + button("Next", "arrow-right-circle-fill", "Next") + '</div>' +
+        // Same three boxes as the driver (reference/itd-dom.html:98-112): two
+        // absolutely placed 50px .navButtons pinned to the container's edges
+        // and the counter in an inline-block between them.
+        '<div class="navButtons navPrev">' + button("Previous", "arrow-left-circle-fill", "Previous") + '</div>' +
+        '<div class="navCounter"><span id="ItemQuestionNumber">1 / 1</span></div>' +
+        '<div class="navButtons navNext">' + button("Next", "arrow-right-circle-fill", "Next") + '</div>' +
       '</div>' +
       '<div id="TopControlPanelFrameID">' +
         button("LabValues", "flask", "Lab Values") +

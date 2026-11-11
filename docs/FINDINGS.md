@@ -22,8 +22,18 @@ wrong) and **traps** (things that look wrong and are deliberate — do not
 > content-unique day. Uncaptured modal wording and the timer-warning threshold
 > remain genuine uncertainties.
 
+> **2026-11-10 fidelity pass:** the item body and the header/footer positions
+> were measured against the driver for the first time and were wrong in a
+> dozen places with every suite green; see "The item body was never gated"
+> under Traps. The rows marked 2026-11-10 below are what that pass left open.
+
 | Gap | Detail |
 |---|---|
+| Media viewer (2026-11-10) | Still a stand-in. In `reference/step1-new-03.png` the photograph is drawn at its natural size from x=617, y=148 and runs off the right edge behind a horizontal scrollbar; the Invert / Contrast / Zoom controls sit at y=471 / 527 / 583 with different icons; there is no close button. This build scales the image to fit, draws its controls ~36px higher with other icons, and adds a close button. The gallery's stylesheet (`TW_MG_styles.css`) was never captured, so there is nothing to rebuild from — only the screenshots. |
+| Lab Values typography (2026-11-10) | The 8.29% crop residual is not antialiasing. Against `reference/step1-new-labs.png` the panel's section rows (Serum, Cholesterol, Electrolytes) are bold here and regular there, sub-rows (Total / HDL / LDL, Sodium…) are indented there and flush here, the face is wider here, and the Lab Values header button is not drawn in its pressed state. `reference/itd-panels.txt` has the panel's stylesheet and DOM, so this can be rebuilt and diffed the way `test/item-driver.test.mjs` does the item. |
+| Strikeout control (2026-11-10) | The driver draws it with an image file (`strikeout-icon-defaultSVG.svg`) that is NBME's and is not shipped. The letters that stand in for it cover the same 20 x 12 pixels in the same place, but are not the same drawing. |
+| Text-only item origin (2026-11-10) | Every capture is of one item, and it has a gallery. A text-only item's position (10px right and 5px lower) comes from `reference/itd-item-frame.txt:2868` applied to the rebuilt frame, not from a screenshot. The root classes a real text-only item carries are assumed, not captured. |
+| Resize Text rungs (2026-11-10) | No capture exists at 125 / 150 / 200%. Widths follow the driver's ladder; positions at those rungs are unverified. |
 | Rail residual ~0.43% | Correcting the driver DOM order (answer → number → mark → note) reduced the rail crop from 3.15% to 0.43%. The remainder is cross-browser antialiasing. |
 | Timer warning threshold | `WARNING_THRESHOLD = 300` in `js/footer.js` is **an assumption, not a measurement**. Classic FRED v2 used `< 60`. The 2026 driver's value could not be determined without running a block down to the wire. Single definition, documented in place. |
 | Pixel gate browser divergence | The gate screenshots in the `playwright` npm package's chromium; every reference PNG was captured in a different browser. They disagree — one defect measured 1159px in one and 1174px in the other. The noise floor was measured (0.30% rail / 0.88% header / 0.60% footer) and thresholds sit above it, but the two environments are not identical. |
@@ -40,6 +50,32 @@ wrong) and **traps** (things that look wrong and are deliberate — do not
 ---
 
 ## Traps — deliberate, do not "fix"
+
+**The item body was never gated, and a rebuild of the driver is the gate.**
+`test/pixel.test.mjs` blanks the item on purpose and `test/item-geometry.test.mjs`
+checks widths, so nothing said where anything inside the item is drawn. Measured
+2026-11-10 against `reference/step1-new-03.png`: Mark Question 8px right and 8px
+high, the stem 18px high, option rows 36.7px apart instead of 39.4px in a box
+443px wide instead of 421px, and Proceed to Next Item drawn in the driver's
+*hover* gradient, 26px too wide. `reference/itd-item-frame.txt` holds the item
+frame's whole stylesheet and DOM; put back together and laid out by the same
+engine, it reproduces the capture to the pixel, so `test/item-driver.test.mjs`
+compares the app against that rebuild element by element instead of against
+numbers reasoned out of the cascade. Do not hand-derive item CSS from the
+source text again — the cascade has later overrides for most of it
+(`.optionOutline`'s margin-bottom is 60px, not the 15px its own rule states).
+
+**The item frame's content is 2px in from where its rect says.** The rebuilt
+frame puts Mark Question's checkbox at (127, 98) in window coordinates; both
+captures have it at (129, 100), and the stem, options box and Proceed carry
+the same (2, 2). `#itemBody`'s 22px margin is that, not a typo for 20.
+
+**`.navContainer`'s 50% is half the window, not half the header.** The driver
+centres it with `left:50%; margin-left:-45px` inside the 1281px `#mainUI`, so
+it sits at x=596. Centring it in the header (which starts at x=106) is 5px
+out. Same family: `#TopControlPanelFrameID`'s `right:3px` is measured from
+x=1281, so it is 2px from the viewport edge, and End Block is
+`position:fixed; bottom:1px; right:5px`, not the footer's last flex item.
 
 **The option-highlight suppression rule is inert on purpose.** `css/item.css`
 carries the driver's `/*prevents mcoption text hiliting*/` rule verbatim. It
@@ -340,17 +376,10 @@ abandon the whole block". End Block — the driver's own control — also return
 to the launcher, so this is the lighter of two paths rather than the only one.
 It lives in a popup and changes no measured geometry.
 
-**The hand cursor over "Mark Question" is a divergence, on purpose.** The
-driver sets `cursor: pointer` on the whole `.markBtnContainer`
-(`itd-item-frame.txt:2110`), which is right there because its text sits in a
-`<label>` (`:2134`) and toggles the checkbox. This build's text is a bare
-`<span>` that toggles nothing, so copying the cursor without copying the label
-advertises a click target that does not exist. The pointer is scoped to the
-checkbox. The other way to close this is to make the span a real `<label
-for="markBtn">`, which would restore the driver's rule verbatim — it changes
-behaviour, so it was not done silently. `test/item-geometry.test.mjs` fails
-loudly if a `<label>` ever appears there, so whoever adds one is told the
-cursor test needs revisiting rather than left to discover it.
+**Mark Question's words are inside a real `<label for="markBtn">`**, as in the
+driver (`itd-item-frame.txt:2134`): clicking the flag or the text toggles the
+checkbox. An earlier note here described a bare `<span>` and a deliberately
+narrowed pointer cursor; that was superseded when the label was added.
 
 **The calculator display's height is a CONTENT height.** Same box-sizing trap
 as above, found in the wild: `reference/itd-panels.txt:3058` sets `height:

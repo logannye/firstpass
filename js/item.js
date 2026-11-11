@@ -154,17 +154,26 @@
         '</span>' +
         '<div class="label-box">' +
           '<label class="ITSMCOptionACCLabel" for="' + esc(rid) + '">' +
+            // The two "\n" joins are load-bearing. The driver's cells are
+            // inline, and the only thing that spaces "A" from "." from the
+            // option text is the newline between their tags in its markup
+            // (reference/itd-item-frame.txt:3147-3149): one collapsed space
+            // each, the first pulled back by the separator cell's -5px margin.
             '<span class="its-item-td ITSMCOptionLabelTextCell">' +
-              '<span class="ITSMCOptionLabelText">' + esc(opt.label) + '</span></span>' +
+              '<span class="ITSMCOptionLabelText">' + esc(opt.label) + '</span></span>\n' +
             '<span class="its-item-td ITSMCOptionLabelSeparatorCell">' +
-              '<span class="ITSMCOptionLabelSeparator">.</span></span>' +
+              '<span class="ITSMCOptionLabelSeparator">.</span></span>\n' +
             '<span class="its-item-td ITSMCOptionTextCell">' +
               '<span class="ITSMCOptionText" data-annotation-root="option-' + esc(opt.label) + '">' +
                 (Array.isArray(opt.blocks) ? opt.blocks.map(blockHtml).join("") : inlineHtml(opt.text)) +
               '</span></span>' +
           '</label>' +
+          // Inside .label-box, after the label, as in the driver
+          // (reference/itd-item-frame.txt:3149). As a sibling of .label-box it
+          // took a different share of the row's flex shrink and came out 6px
+          // narrower and 6px further right.
+          strikeCell +
         '</div>' +
-        strikeCell +
       '</div></div>';
   }
 
@@ -209,7 +218,7 @@
     }).join("");
     var stem = '<div class="ITSStemText" data-annotation-root="stem">' + richStemHtml(q) + '</div>';
     var optionBox = options ? '<div class="optionOutline">' + options + '</div>' : '';
-    var proceed = '<div><button id="ProceedBtn" type="button">Proceed to Next Item</button></div>';
+    var proceed = '<div class="nextBtnContainer"><button id="ProceedBtn" class="nextBtn" type="button">Proceed to Next Item</button></div>';
 
     // In the captured driver the stem, options, and Proceed button all live in
     // ITSStemLeft; the gallery is their ITSStemRight sibling. This lets the
