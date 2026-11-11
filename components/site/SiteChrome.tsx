@@ -42,9 +42,11 @@ export function SiteFooter() {
           <Wordmark className="text-chrome" />
           <Disclaimer className="mt-3 max-w-[62ch] text-sm leading-relaxed text-muted" />
         </div>
-        <nav aria-label="Account" className="flex gap-6 text-sm text-muted">
+        <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
           <Link href="/login" className="hover:text-ink">Sign in</Link>
           <Link href="/signup" className="hover:text-ink">Create account</Link>
+          <Link href="/privacy" className="hover:text-ink">Privacy</Link>
+          <Link href="/terms" className="hover:text-ink">Terms</Link>
         </nav>
       </div>
     </footer>

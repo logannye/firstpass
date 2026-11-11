@@ -27,6 +27,26 @@ body { font-family: var(--font-sans); }
   .on-chrome :focus-visible { outline-color: #fff; }
 }
 
+/* Long-form reading on /privacy and /terms (components/site/Legal). In the
+   components layer so a utility on an element still wins. */
+@layer components {
+  .legal { color: var(--color-ink); font-size: 1.0625rem; line-height: 1.7; }
+  .legal p, .legal ul { margin-top: 1rem; max-width: 54ch; }
+  .legal h2 {
+    margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--color-rule);
+    font-family: var(--font-display); font-size: 1.75rem; font-weight: 500;
+    line-height: 1.2; letter-spacing: -0.01em;
+  }
+  .legal h3 { margin-top: 2rem; font-size: 1.0625rem; font-weight: 600; }
+  .legal h3 + p { margin-top: 0.375rem; }
+  .legal ul { list-style: disc; padding-left: 1.25rem; }
+  .legal li + li { margin-top: 0.5rem; }
+  .legal li::marker { color: var(--color-muted); }
+  .legal a { color: var(--color-chrome); font-weight: 600; text-underline-offset: 4px; }
+  .legal a:hover { text-decoration: underline; }
+  .legal strong { font-weight: 600; }
+}
+
 /* ------------------------------------------------------------------------
    The sample exam screen on the landing page (components/site/ExamPreview).
    Drawn in the exam's own colours and system fonts, deliberately unlike the

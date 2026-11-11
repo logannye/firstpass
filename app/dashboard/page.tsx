@@ -57,9 +57,13 @@ export default async function Dashboard() {
       <footer className="border-t border-rule">
         <div className="mx-auto flex max-w-5xl flex-col gap-3 px-5 py-6 sm:px-8 md:flex-row md:items-center md:justify-between">
           <Disclaimer className="max-w-[70ch] text-xs leading-relaxed text-muted" />
-          <Link href="/account/password" className="shrink-0 text-sm font-semibold text-chrome underline-offset-4 hover:underline">
-            Change password
-          </Link>
+          <nav aria-label="Footer" className="flex shrink-0 items-center gap-5 text-sm">
+            <Link href="/privacy" className="text-muted underline-offset-4 hover:text-ink hover:underline">Privacy</Link>
+            <Link href="/terms" className="text-muted underline-offset-4 hover:text-ink hover:underline">Terms</Link>
+            <Link href="/account/password" className="font-semibold text-chrome underline-offset-4 hover:underline">
+              Change password
+            </Link>
+          </nav>
         </div>
       </footer>
     </div>

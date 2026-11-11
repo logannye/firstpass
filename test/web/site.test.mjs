@@ -7,7 +7,7 @@ import { BASE } from './server.mjs';
 
 const EXAM_MARKUP = /InfoPanelFrameID|ITSStemText|STEP1_QUESTIONS|ITSMCOptionMarker/;
 
-for (const path of ['/', '/login', '/signup', '/forgot-password']) {
+for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/terms']) {
   test(`${path} is public, carries no exam markup, and does not call the product unfinished`, async () => {
     const res = await fetch(BASE + path, { redirect: 'manual' });
     assert.equal(res.status, 200);
@@ -22,6 +22,16 @@ test('the landing page offers account creation and sign-in', async () => {
   const html = await (await fetch(BASE)).text();
   assert.match(html, /href="\/signup"/);
   assert.match(html, /href="\/login"/);
+});
+
+test('the sign-up form and every public page link to the privacy policy and the terms', async () => {
+  for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/terms']) {
+    const html = await (await fetch(BASE + path)).text();
+    assert.match(html, /href="\/privacy"/, `${path} does not link to /privacy`);
+    assert.match(html, /href="\/terms"/, `${path} does not link to /terms`);
+  }
+  const signup = await (await fetch(BASE + '/signup')).text();
+  assert.match(signup, /By creating an account you agree to the/, 'the sign-up form lost its agreement line');
 });
 
 test('an email link with no code, or a code that cannot be exchanged, lands on sign-in', async () => {

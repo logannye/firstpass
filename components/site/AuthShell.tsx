@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { Disclaimer } from './SiteChrome';
 import { Wordmark } from './Wordmark';
 
@@ -22,7 +23,13 @@ export function AuthShell({ title, lead, children, footer }: {
           <div className="mt-8">{children}</div>
           {footer && <p className="mt-8 text-[0.9375rem] text-muted">{footer}</p>}
         </main>
-        <Disclaimer className="max-w-[70ch] text-xs leading-relaxed text-muted" />
+        <div className="max-w-[70ch] text-xs leading-relaxed text-muted">
+          <Disclaimer />
+          <p className="mt-2 flex gap-4">
+            <Link href="/privacy" className="underline-offset-4 hover:text-ink hover:underline">Privacy</Link>
+            <Link href="/terms" className="underline-offset-4 hover:text-ink hover:underline">Terms</Link>
+          </p>
+        </div>
       </div>
 
       <aside className="on-chrome hidden bg-chrome text-white lg:flex lg:flex-col lg:justify-between lg:p-14">
