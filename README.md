@@ -66,7 +66,7 @@ Cells no integer can satisfy, by size (computed in
 | 10 | 7 of the 15 cells |
 
 **Every block is a different block.** `js/blockplan.js` draws each one at
-random from the 120-item bank, and two blocks of the same size will not hold
+random from the 280-item bank, and two blocks of the same size will not hold
 the same items. The distribution survives that because the randomness is
 **confined inside each stratum**:
 
@@ -103,37 +103,37 @@ reveals correctness. In Study Mode it retains the explicit result panel and a
 
 ## The question set
 
-`data/questions.js` ships a bank of 120 original items whose subject-matter mix
+`data/questions.js` ships a bank of 280 original items whose subject-matter mix
 is proportioned to the **published USMLE Step 1 test specifications** — the
 percentage ranges recorded, with source URLs and a retrieval date, in
 `reference/step1-specifications.json`.
 
 The counts are not hand-chosen. They are the largest-remainder apportionment
-of 120 seats over each specification table's range midpoints, and
+of 280 seats over each specification table's range midpoints, and
 `test/unit/questions.test.mjs` recomputes that apportionment from the JSON and
 checks the file against it. Every cell lands inside its published range, so
 every block drawn from the bank starts from a conformant population:
 
 | System | n | % | published |
 |---|---:|---:|---|
-| Human Development | 2 | 1.7 | 1–3 |
-| Blood & Lymphoreticular/Immune Systems | 13 | 10.8 | 9–13 |
-| Behavioral Health & Nervous Systems/Special Senses | 14 | 11.7 | 10–14 |
-| Musculoskeletal, Skin & Subcutaneous Tissue | 12 | 10.0 | 8–12 |
-| Cardiovascular System | 11 | 9.2 | 7–11 |
-| Respiratory & Renal/Urinary Systems | 15 | 12.5 | 11–15 |
-| Gastrointestinal System | 9 | 7.5 | 6–10 |
-| Reproductive & Endocrine Systems | 17 | 14.2 | 12–16 |
-| Multisystem Processes & Disorders | 12 | 10.0 | 8–12 |
-| Biostatistics & Epidemiology/Population Health | 6 | 5.0 | 4–6 |
-| Social Sciences: Communication and Interpersonal Skills | 9 | 7.5 | 6–9 |
+| Human Development | 5 | 1.8 | 1–3 |
+| Blood & Lymphoreticular/Immune Systems | 30 | 10.7 | 9–13 |
+| Behavioral Health & Nervous Systems/Special Senses | 33 | 11.8 | 10–14 |
+| Musculoskeletal, Skin & Subcutaneous Tissue | 28 | 10.0 | 8–12 |
+| Cardiovascular System | 25 | 8.9 | 7–11 |
+| Respiratory & Renal/Urinary Systems | 36 | 12.9 | 11–15 |
+| Gastrointestinal System | 22 | 7.9 | 6–10 |
+| Reproductive & Endocrine Systems | 39 | 13.9 | 12–16 |
+| Multisystem Processes & Disorders | 27 | 9.6 | 8–12 |
+| Biostatistics & Epidemiology/Population Health | 14 | 5.0 | 4–6 |
+| Social Sciences: Communication and Interpersonal Skills | 21 | 7.5 | 6–9 |
 
 | Physician task / competency | n | % | published |
 |---|---:|---:|---|
-| Medical Knowledge: Applying Foundational Science Concepts | 78 | 65.0 | 60–70 |
-| Patient Care: Diagnosis | 27 | 22.5 | 20–25 |
-| Communication and Interpersonal Skills | 9 | 7.5 | 6–9 |
-| Practice-based Learning & Improvement | 6 | 5.0 | 4–6 |
+| Medical Knowledge: Applying Foundational Science Concepts | 182 | 65.0 | 60–70 |
+| Patient Care: Diagnosis | 63 | 22.5 | 20–25 |
+| Communication and Interpersonal Skills | 21 | 7.5 | 6–9 |
+| Practice-based Learning & Improvement | 14 | 5.0 | 4–6 |
 
 The specifications' third table (Discipline) is recorded in the JSON but
 deliberately **not** gated: the USMLE states Step 1 items are written to be
@@ -155,11 +155,11 @@ ceiling of the day's quota (Gastrointestinal owes 22 items over 14 blocks, so
 1 or 2 a block) and the fourteen blocks sum to the apportionment of 280
 exactly, Human Development's 5 items included. A bank holding at least that
 many live items in every system (280 items apportioned as above is the
-smallest) is served with no item repeated in the day. A smaller bank, such as
-the 120-item one shipped here, recycles: only the systems that have run out,
-least recently used item first, never an item twice in one block or in two
-consecutive blocks. `test/unit/examday.test.mjs` drives all fourteen blocks
-on both kinds of bank.
+smallest) is served with no item repeated in the day. The bank shipped here
+is exactly that: 280 items, each served once in a day. A smaller bank
+recycles: only the systems that have run out, least recently used item first,
+never an item twice in one block or in two consecutive blocks.
+`test/unit/examday.test.mjs` drives all fourteen blocks on both kinds of bank.
 
 ## Load your own questions
 
@@ -206,21 +206,47 @@ checked for near-duplicates by **rare-word overlap** — words carried by at mos
 three stems — rather than by shared phrases, because shared phrases here are
 the exam's own boilerplate and are supposed to recur.
 
+## What the question bank is measured against
+
+`docs/STEP1-BLUEPRINT.md` records what the USMLE publishes about Step 1's
+questions — the form, the system, competency and discipline ranges, and how an
+item is built — alongside the NBME item-writing rules and this project's own
+working targets where nothing is published. The machine-readable copy, with
+source URLs and retrieval dates, is `reference/step1-specifications.json`.
+
+`node tools/audit-bank.mjs` measures `data/questions.js` against all of it;
+`--write` refreshes `docs/BANK-AUDIT.md`, and a unit test fails if that report
+no longer matches the bank. Re-run it after every change to the bank.
+
+Every item carries `disciplines`, and every published discipline row is in
+range; items have four to seven options, some as
+option tables; laboratory panels are set out as aligned results; four items
+carry a drawn graph. Every item is written to the form measured from the
+official sample booklet (`docs/STEP1-BLUEPRINT.md`, section 12). What is still
+short of the published record (the pictorial items above all) is listed in
+section 10 of that file.
+
 ## Lab Values data
 
-`data/labvalues.js`'s four tabs (94 rows: Serum 57, Cerebrospinal 6, Blood
-24, Urine and BMI 7) are all extracted programmatically from the real
-driver's own captured DOM — `reference/itd-panels.txt`, FRAME
-`ExhibitFrame` — not hand-transcribed and not invented. An earlier version
-had only the Serum tab (32 rows) transcribed from a screenshot, with the
-other three tabs (19 rows) plausible-but-invented placeholder data; that
-was disclosed in the file's own comment but never surfaced here, so a
-reader had no way to know a third of the table wasn't driver-sourced. See
-`data/labvalues.js`'s header comment for the exact line-range citation and
-the two disclosed formatting choices (Unicode sub/superscript in place of
-the driver's inline `<span>` markup; one section-header row that also
-carries a real value, "Body Mass Index (BMI)", kept as a plain data row
-since the schema has no "bold data row" shape).
+`data/labvalues.js` is generated — `node tools/gen-labs.mjs` — from the real
+driver's own captured DOM (`reference/itd-panels.txt`, FRAME `ExhibitFrame`):
+four tabs, 120 table rows (Serum 72, Cerebrospinal 7, Blood 31, Urine and BMI
+10), kept row for row as `[tag, class, text]` cells together with each
+table's own `cellspacing`/`cellpadding`. Nothing is hand-transcribed, merged
+or invented, and `test/unit/labs.test.mjs` fails if the file and the capture
+disagree.
+
+One reversible re-encoding: the driver raises and lowers characters (Na⁺,
+HCO₃⁻, mm³) with a shifted inline `<span>`; the data stores them as Unicode
+super/subscripts so every cell is plain, searchable text, and `js/labs.js`
+draws them back as the driver's span.
+
+History, because it explains the tests: an early version had one tab
+transcribed from a screenshot and three invented; its replacement was
+machine-extracted and value-correct but flattened the table into
+`{name, conv, si}` records, merging continuation rows with ` // ` — a string
+the driver itself prints inside nine cells — so the panel broke lines the
+driver does not and dropped rules it draws.
 
 ## What works
 
@@ -250,14 +276,13 @@ for research that was never done:
   unauthorized-break behavior when the window blurs, but a normal web page
   cannot provide the operating-system lockdown or proctor controls used at a
   Prometric workstation.
-- **The demonstration bank has 120 items, so a full exam day repeats
-  material.** Exam Mode completes all fourteen blocks on it, but each item is
-  served two or three times: once a system's unseen items run out it recycles
-  its least recently used ones, never within a block or in consecutive blocks.
-  On recycled seats the competency mix is not repaired, so those blocks can
-  drift from the published competency ranges. A bank with 280 live items
-  apportioned over the system table gives a day with no repeat and every
-  block's competency mix in range.
+- **The bank holds exactly one exam day.** Exam Mode serves each of the 280
+  items once across the fourteen blocks, so a second day is the same 280 items
+  dealt differently. A bank that is short in some system (an earlier, smaller
+  seed still in the database, for instance) recycles instead: once a system's
+  unseen items run out it reuses its least recently used ones, never within a
+  block or in consecutive blocks. On recycled seats the competency mix is not
+  repaired, so those blocks can drift from the published competency ranges.
 - **Branding and licensed test content are intentionally absent.** The shell
   and interactions are replicated; USMLE/NBME marks and proprietary questions
   are not.
@@ -268,7 +293,7 @@ for research that was never done:
 ## Tests
 
 ```bash
-npm test           # unit + shell/item/panel geometry + launcher flow
+npm test           # unit + shell/item/driver/panel geometry + launcher flow
 npm run test:pixel # visual diff against the captured reference
 npm run test:all   # all seven stages, in one command
 ```
@@ -286,6 +311,23 @@ launcher, that a reload resumes, and that all three ways out of a block leave
 no resumable session behind. The unit tests either side of it cannot see any of
 that — a perfect apportionment the launcher never calls passes every one of
 them.
+
+`npm run test:driver` holds the item body to the driver itself. It rebuilds
+the driver's item frame from the stylesheet and DOM captured in
+`reference/itd-item-frame.txt`, renders the same item in the app, and
+compares eighteen elements' rectangles to half a pixel; it then scans the
+app's render of the captured item for the same ink
+`reference/step1-new-03.png` shows (Mark Question, the stem's six lines, the
+options box, option A, Proceed to Next Item and its fill colour).
+
+`npm run test:labs` does the same for the Lab Values panel. It rebuilds the
+driver's frame from `reference/itd-panels.txt` and compares the header
+controls, the tab strip and every cell of every row — box and text origin —
+on all four tabs, with the SI column hidden and shown, to half a pixel. It
+then checks sixteen pixel landmarks against `reference/step1-new-labs.png`
+(the frame's border, close button, search field, tab strip, the rule above
+each row, each line of text, the scrollbar gutter). Four further tests
+re-create defects it was written for and require that they are reported.
 
 `npm run test:panels` gates the calculator's display: that the value fits
 between its borders rather than being sheared by `overflow: hidden`, and
@@ -331,7 +373,7 @@ both browsers and diffed against each other, agreed to within ~1% per
 region. That means the multi-point residual this gate measures against
 `reference/` is real, not environmental, and the per-region checks now
 assert on it — `left-rail` ≤1%, `header` ≤4%, `footer` ≤2%, plus a Labs crop
-at ≤12%. Current residuals are 0.43% / 2.61% / 1.22% / 8.29%, leaving
+at ≤5%. Current residuals are 0.43% / 0.79% / 0.52% / 3.06%, leaving
 headroom against ordinary cross-run font-rendering jitter rather than hiding
 a known gap.
 See `test/pixel.test.mjs`'s file header for the full numbers and citation

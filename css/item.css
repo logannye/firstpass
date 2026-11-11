@@ -36,23 +36,60 @@
   display: block; height: 100%; min-width: 0; overflow: auto;
   background: var(--ground); color: var(--ink);
 }
+/* Where the item starts, and why it is not a plain 20px inset.
+
+   The driver's item frame has a 20px body margin, a 40px body padding-top
+   (inline on <body>, reference/itd-item-frame.txt:3098) and a 5px margin on
+   the item's <section> (:3127). Mark Question is then hung back up into that
+   45px band (see .markBtnContainer). This build had the 20px and nothing
+   else, with Mark Question in normal flow above the stem, so the stem started
+   16-18px high and everything under it followed.
+
+   Two further offsets, both measured:
+
+   - The frame's content is 2px right of and 2px below where
+     reference/itd-measure.json's iframe rect (x=106, y=62) plus the 20px
+     margin would put it. Rebuilding the frame from the captured stylesheet
+     and DOM gives the Mark Question checkbox at (127, 98); the capture has it
+     at (129, 100) in both step1-new-03.png and step1-new-labs.png. The stem,
+     the options box and Proceed carry the same (2, 2). The right margin is
+     what leaves the driver's 1129.47px content width inside this 1174px pane.
+   - An item WITHOUT a gallery gets 5px 5px 10px 10px of padding on its shell
+     (reference/itd-item-frame.txt:2868, `html:not(.nsas):not(.hasGallery)
+     .shell`); the captured item has a gallery, so it has none. Every capture
+     in reference/ is of that one media item, so the text-only origin rests
+     on this rule and not on a screenshot.
+
+   The margin is divided by --zoom because CSS zoom scales an element's own
+   margin; the padding is inside the zoomed box, as the driver's is. */
 #itemBody {
-  /* CSS zoom also scales an element's own margin. Compensate here so the
-     driver's captured 20px body inset remains 20px at every text rung. */
-  margin: calc(20px / var(--zoom));
+  position: relative;
+  margin: calc(22px / var(--zoom)) calc(22.53px / var(--zoom)) calc(20px / var(--zoom)) calc(22px / var(--zoom));
+  padding: 50px 5px 10px 10px;
   font: normal normal normal 12pt/1.4 var(--font-item);
   zoom: var(--zoom);
 }
+html.hasViewer #itemBody { padding: 45px 0 0; }
 
 /* The flag and text are inside a real label, matching the captured driver:
    clicking any visible part of Mark Question toggles the checkbox. */
 .markBtnContainer {
-  cursor: pointer; height: 20px; padding: 6px; display: inline-block;
-  margin-right: 30px; border: 1px solid transparent;
+  /* reference/itd-item-frame.txt:2109-2116 and :2479, plus the inline
+     `margin-top:-40px; margin-left:-10px` on the element itself (:3129). It is
+     absolutely positioned at the top of the item and pulled 40px up into the
+     body's padding band. `top` and `left` are those two margins resolved
+     against #itemBody: 45 - 40 for an item with a gallery, and 5 + 10 further
+     in each direction for one without (the shell padding above).
+     height is the driver's 20px content height plus 12px padding and the 2px
+     transparent border, because this project is border-box and the driver is
+     not. */
+  position: absolute; top: 10px; left: 0; z-index: 997;
+  cursor: pointer; height: 34px; padding: 6px; max-width: 314px;
+  margin-right: 30px; border: 1px solid transparent; white-space: nowrap;
 }
+html.hasViewer .markBtnContainer { top: 5px; left: -10px; }
 .markBtnContainer .markBtn,
 .markBtnContainer .markBtnLabel { cursor: pointer; }
-.markBtnContainer .markBtnLabel { display: inline-block; }
 /* TRAP — the two rules below this one are INERT, in the driver and here.
    reference/itd-item-frame.txt:2109-2131 declares .markBtnContainer twice.
    The second declaration is this one, and both of its properties carry
@@ -85,9 +122,14 @@
 .markBtnContainer { border: 1px solid transparent !important; outline: none !important; }
 .markBtnContainer:hover { outline: 1px solid; }
 .markBtnContainer:focus { border: 1px dotted; border-radius: 5px; }
-.markBtnContainer svg { width: 14px; height: 14px; fill: red; stroke: black;
-  vertical-align: middle; margin: 0 4px; transform: rotate(-21deg); }
-.markBtnContainer span { vertical-align: middle; }
+/* reference/itd-item-frame.txt:2135-2145. The flag is 15px, sits on the text
+   baseline directly after the checkbox, and the words follow it with no gap.
+   It was 14px, vertically centred, with 4px either side: the capture has the
+   flag at x=144-158 and "Mark Question" starting at x=161, where this build
+   drew them 12px and 14px further right. */
+.markBtnContainer svg { width: 15px; height: 15px; fill: red; stroke: black;
+  transform: rotate(-21deg); }
+html.white-on-black .markBtnContainer svg { stroke: white; }
 
 /* Safe structured stem content (js/item.js). All displayed values are escaped
    before these elements are generated; authors never provide raw markup. */
@@ -104,6 +146,22 @@
   vertical-align: top;
 }
 .s1-stem-table th { font-weight: bold; }
+/* A block of "name: value" results inside a plain stem: two aligned columns,
+   no rules. The bottom padding is the captured driver's own rule for a table
+   inside a stem (reference/itd-item-frame.txt:2594). */
+.s1-lab-block { border-collapse: collapse; margin: 0; padding: 0 0 15px 0; display: block; }
+.s1-lab-block td { padding: 0 2.5em 0 0; text-align: left; vertical-align: top; }
+.s1-lab-block td:first-child { padding-left: 1.5em; }
+/* Options that are combinations of changes: one fixed-width column per
+   heading, with the heading row built from an option row whose marker and
+   letter are hidden so every column lines up with the cells beneath it. */
+.s1-option-cells { display: inline-flex; align-items: flex-end; }
+.s1-option-cell { flex: 0 0 9.5em; width: 9.5em; padding: 0 .75em 0 0; text-align: center; }
+.s1-option-heading { font-weight: bold; }
+.s1-option-head .ITSMCOptionMarker,
+.s1-option-head .ITSMCOptionLabelText,
+.s1-option-head .ITSMCOptionLabelSeparator { visibility: hidden; }
+.s1-option-head .label-box, .s1-option-head .ITSMCOptionACCLabel { cursor: default; }
 html.default .s1-stem-table tbody tr:hover { background: #d7dced; }
 html.white-on-black .s1-stem-table tbody tr:hover { background: #222; }
 .s1-stem-chart { width: min(440px, 100%); margin: .4em 0 1em; }
@@ -163,10 +221,17 @@ html.white-on-black .s1-chart-point { fill: #000; }
    (measured: markBtnContainer x=126 w=160, stem landing at x=316 y=82).
    float:left is the driver's own zoom100 declaration anyway. */
 .ITSStemText {
-  display: block; margin-bottom: 10px;
+  display: block;
   max-width: calc(var(--item-vw) * var(--item-cols) / var(--zoom));
 }
-.ITSStemText p { padding: 0; margin: 0 0 1em; }
+/* The driver's stem paragraph has no margin, and neither does .ITSStemText:
+   the 20px between the last line of the stem and the options box is
+   .optionOutline's margin-top and nothing else. A 1em paragraph margin plus a
+   10px stem margin had made that gap 36px (46px with both, text-only).
+   Paragraphs after the first keep a 1em separation, which the captured
+   single-paragraph item cannot speak to. */
+.ITSStemText p { padding: 0; margin: 0; }
+.ITSStemText p + p { margin-top: 1em; }
 
 html.hasViewer .ITSStemLeft {
   float: left; width: 45%; margin-right: 10%; vertical-align: top;
@@ -237,35 +302,67 @@ html.labActive.hasViewer .ITSStemRight {
    boxes. */
 .ITSStemRow::after { content: ""; display: block; clear: both; }
 
+/* The options box and its rows. Every number here was read off a rebuild of
+   the driver's item frame (its captured stylesheet applied to its captured
+   DOM) and then checked against reference/step1-new-03.png, where the box is
+   420px wide and the rows are 39.4px apart. This build's rows were 36.7px
+   apart and the box 443px wide, because each row carried `padding: 4px 10px`
+   that the driver does not have and the letter, full stop and text were
+   spaced with fixed widths instead of the driver's two collapsed spaces.
+
+   margin-bottom is 60px, not the 15px at reference/itd-item-frame.txt:2166:
+   a later rule wins, and Proceed's container climbs 40px back into it. */
 .optionOutline {
-  padding: 10px 0; margin-top: 20px; margin-bottom: 15px;
+  padding: 10px 0; margin-top: 20px; margin-bottom: 60px;
   display: inline-block;
   max-width: calc(var(--item-vw) * var(--item-cols) / var(--zoom));
   border: 1px solid var(--chrome); border-bottom-width: 6px;
 }
 html.white-on-black .optionOutline { border-color: #fff; }
 
-.ITSMCOptionTable { display: block; }
-.its-item-tr { display: flex; align-items: flex-start; padding: 4px 10px; }
-.ITSMCOptionMarkerCell { padding-top: 0; }
-.ITSMCOptionMarker { cursor: pointer; margin-top: 5px; }
-.label-box { display: flex; flex: 1 1 auto; cursor: pointer; }
-.ITSMCOptionACCLabel { display: flex; flex: 1 1 auto; cursor: pointer; }
-.ITSMCOptionLabelText { text-align: right; width: 12px; vertical-align: top; }
-.ITSMCOptionLabelSeparator { padding-right: 6px; }
+/* reference/itd-item-frame.txt:397-446 (the flex rows), :91-95 and
+   :1268-1281 (marker and cells). */
+.ITSMCOptionTable { display: block; cursor: pointer; }
+.ITSMCOptionTable > .its-item-tr,
+.label-box {
+  display: flex; flex-flow: row nowrap; justify-content: flex-start;
+  align-content: stretch; align-items: flex-start;
+}
+.ITSMCOptionTable > .its-item-tr > .its-item-td,
+.label-box > .its-item-td { flex: 0 1 auto; }
+.ITSMCOptionMarkerCell { padding-top: 4px; cursor: pointer; }
+.ITSMCOptionMarker { cursor: pointer; margin: 5px 3px 0 5px; }
+.label-box { flex: 0 1 99%; min-height: 36px; cursor: default; }
+.label-box > label { display: block; flex: 1 1 90%; margin: 7px 0 10px; cursor: pointer; }
+.ITSMCOptionLabelSeparatorCell { margin-left: -5px; }
+.ITSMCOptionTextCell { text-align: left; display: inline; }
 .ITSMCOptionText { vertical-align: top; }
 
-.ITSMCOptionStrikeout { border: 0; background: transparent; width: 3rem; text-align: center; }
+/* reference/itd-item-frame.txt:195-204, :264-273, :294-297. The driver draws
+   its strikeout control with an image this project does not ship (the file
+   is NBME's); the letters below stand in for it, sized and placed to cover
+   the same pixels: x=516-535 and 12-23px below the row's top edge in
+   reference/step1-new-labs.png. */
+.ITSMCOptionStrikeout { border: 0; background: transparent; width: 3rem; height: 100%; display: block; }
 .strikeout-btn {
   cursor: pointer; background-color: transparent; border: 0; padding: 0;
   width: 2rem; border-radius: 6px; margin-left: .5rem; height: 19px; margin-top: 9px;
-  font-family: var(--font-item); font-size: 13px; color: inherit;
+  font-family: Arial, sans-serif; font-size: 14px; line-height: 19px; color: inherit;
+  position: relative;
 }
-.strikeout-btn .glyph { text-decoration: line-through; opacity: .40; }
+.strikeout-btn .glyph {
+  position: absolute; left: 7px; top: 2px; width: 20px; height: 14px;
+  line-height: 14px; text-align: center; opacity: .6;
+}
+.strikeout-btn .glyph::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 8px;
+  border-top: 1px solid currentColor;
+}
 .its-item-tr.struck .ITSMCOptionText,
 .its-item-tr.struck .ITSMCOptionLabelText,
 .its-item-tr.struck .ITSMCOptionLabelSeparator { text-decoration: line-through; opacity: .55; }
-.its-item-tr.struck .strikeout-btn .glyph { text-decoration: none; opacity: 1; }
+.its-item-tr.struck .strikeout-btn .glyph { opacity: 1; }
+.its-item-tr.struck .strikeout-btn .glyph::after { display: none; }
 
 /* js/item.js emits this class on the strikeout button's accessible label
    (e.g. "Strike out option A") — sighted users should see only the compact
@@ -280,15 +377,34 @@ html.white-on-black .optionOutline { border-color: #fff; }
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
 
+/* Proceed to Next Item: reference/itd-item-frame.txt:2188-2201 for the
+   button, :2471-2479 for its container.
+
+   In reference/step1-new-03.png it is a flat #0077C8 button, 146 x 30, in
+   14px Arial, with the browser's default 2px outset button border and a 5px
+   radius, 7px in from the options box and 27px below it. This build drew a
+   navy gradient with a 1px border in 16px type, 172 x 31, flush with the box:
+   the gradient is the driver's HOVER state (:2226-2229), not its resting one.
+   `border` is deliberately not declared, so the browser's own button border
+   is what shows, as it is in the driver.
+
+   The container's -40px margin undoes most of .optionOutline's 60px; with its
+   6px padding and 1px transparent border that leaves the 27px. Its height is
+   the driver's 40px content height in border-box terms. */
+.nextBtnContainer {
+  position: relative; margin-top: -40px; margin-right: 30px; height: 54px;
+  padding: 6px; max-width: 314px; border: 1px solid transparent;
+}
 #ProceedBtn {
-  margin-top: 20px; padding: 4px 10px; cursor: pointer;
-  border: 1px solid var(--chrome); border-radius: 3px;
-  background: linear-gradient(var(--chrome-accent), var(--chrome));
-  color: #fff; font-family: var(--font-item); font-size: 12pt;
+  cursor: pointer; display: inline-block; padding: 5px; border-radius: 5px;
+  font-family: Arial; font-size: 14px;
+  background-color: #0077C8; color: #fff;
 }
-html.white-on-black #ProceedBtn {
-  background: #000; border-color: var(--dark-accent); color: var(--dark-accent);
-}
+html.default #ProceedBtn:hover,
+html.default #ProceedBtn:focus { background: linear-gradient(#004976, #5490CC); color: #fff; }
+html.white-on-black #ProceedBtn { border: 1px solid #fff; background: #6ED6DD; color: #000; }
+html.white-on-black #ProceedBtn:hover,
+html.white-on-black #ProceedBtn:focus { background: #fff; color: #000; }
 
 /* reference/itd-item-frame.txt:1182-1191 — highlight stays yellow in BOTH
    themes (not --dark-accent); cursor:pointer in both; dark theme forces

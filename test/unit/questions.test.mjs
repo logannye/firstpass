@@ -64,8 +64,8 @@ const countBy = (field) => QUESTIONS.reduce((acc, q) => {
 // The bank, not a block. js/blockplan.js draws blocks of 10/20/30/40 from it;
 // what is asserted here is that the BANK itself is proportioned, so that every
 // draw starts from a conformant population.
-test('the bank is 120 items', () => {
-  assert.equal(QUESTIONS.length, 120);
+test('the bank is 280 items', () => {
+  assert.equal(QUESTIONS.length, 280);
 });
 
 // Every system must hold enough items to fill its seats in the largest block,
@@ -86,13 +86,81 @@ test('every item is well formed and uniquely identified', () => {
     assert.ok(!ids.has(q.id), `duplicate id ${q.id}`);
     ids.add(q.id);
     assert.ok(q.stem && q.stem.length > 80, `${q.id}: stem is too short to be a vignette`);
-    assert.equal(q.options.length, 5, `${q.id}: Step 1 single-best-answer items have five options`);
-    assert.deepEqual(q.options.map((o) => o.label), ['A', 'B', 'C', 'D', 'E'], `${q.id}: option labels`);
+    // The published format is "four or more response options"
+    // (reference/step1-specifications.json `itemFormat`); nothing publishes a
+    // ceiling, and ten is this bank's own.
+    assert.ok(q.options.length >= SPEC.itemFormat.minOptions && q.options.length <= 10,
+      `${q.id}: ${q.options.length} options; the published minimum is ${SPEC.itemFormat.minOptions}`);
+    assert.deepEqual(q.options.map((o) => o.label), [...'ABCDEFGHIJ'].slice(0, q.options.length), `${q.id}: option labels`);
     assert.ok(q.options.some((o) => o.label === q.answer), `${q.id}: answer ${q.answer} is not an option`);
     for (const o of q.options) {
       assert.ok(o.text && o.text.trim().length > 0, `${q.id}: option ${o.label} is empty`);
     }
   }
+});
+
+// Every item was five options until 2026-11; a bank that drifts back to one
+// count teaches that the count carries no information, which on the real exam
+// it does not either, but for the opposite reason.
+test('the number of options is not uniform', () => {
+  const by = QUESTIONS.reduce((a, q) => { a[q.options.length] = (a[q.options.length] || 0) + 1; return a; }, {});
+  const four = by[4] || 0;
+  const six = Object.entries(by).filter(([n]) => Number(n) >= 6).reduce((s, [, c]) => s + c, 0);
+  assert.ok(four >= QUESTIONS.length * 0.05, `only ${four} four-option items`);
+  assert.ok(six >= QUESTIONS.length * 0.10, `only ${six} items with six or more options`);
+  assert.ok((by[5] || 0) >= QUESTIONS.length * 0.5, 'five options should remain the commonest count');
+});
+
+// Options that are combinations of changes carry their column headings on the
+// item and one cell per heading on every option.
+test('arrow-table items are internally consistent', () => {
+  const tables = QUESTIONS.filter((q) => q.optionHeaders);
+  assert.ok(tables.length >= 3, `only ${tables.length} arrow-table items`);
+  for (const q of tables) {
+    assert.ok(q.optionHeaders.length >= 2, `${q.id}: a table needs at least two columns`);
+    const seen = new Set();
+    for (const o of q.options) {
+      assert.ok(Array.isArray(o.cells) && o.cells.length === q.optionHeaders.length,
+        `${q.id} ${o.label}: needs one cell per heading`);
+      assert.equal(o.text, o.cells.join(', '), `${q.id} ${o.label}: text must restate the cells`);
+      assert.ok(!seen.has(o.text), `${q.id}: two options are the same combination`);
+      seen.add(o.text);
+    }
+  }
+  for (const q of QUESTIONS.filter((x) => !x.optionHeaders)) {
+    assert.ok(q.options.every((o) => !o.cells), `${q.id}: cells without optionHeaders`);
+  }
+});
+
+// The published discipline table is not a partition (items are classified to
+// several rows and the rows sum past 100%), so there is no apportionment to
+// recompute. What can be checked: every tag is a published row, every item
+// outside biostatistics has at least one, and each row's share of the bank is
+// inside its published range, EXCEPT the rows listed in KNOWN_SHORT, which are
+// recorded as open gaps in docs/BANK-AUDIT.md rather than hidden by loosening
+// the range. A row leaving that list is a pass; a new row entering it fails.
+const KNOWN_SHORT = [];
+
+test('every item is tagged with published disciplines', () => {
+  const rows = new Set(keysOf(SPEC.disciplines));
+  for (const q of QUESTIONS) {
+    assert.ok(Array.isArray(q.disciplines), `${q.id}: no disciplines array`);
+    assert.equal(new Set(q.disciplines).size, q.disciplines.length, `${q.id}: repeated discipline`);
+    for (const d of q.disciplines) assert.ok(rows.has(d), `${q.id}: unknown discipline "${d}"`);
+    if (q.system !== 'biostat-epi') assert.ok(q.disciplines.length >= 1, `${q.id}: no discipline`);
+    assert.ok(q.disciplines.length <= 3, `${q.id}: more than three disciplines is tagging, not classifying`);
+  }
+});
+
+test("every discipline's share falls inside its published range, except the recorded gaps", () => {
+  const out = [];
+  for (const k of keysOf(SPEC.disciplines)) {
+    const n = QUESTIONS.filter((q) => q.disciplines.includes(k)).length;
+    const pct = (100 * n) / QUESTIONS.length;
+    if (pct < SPEC.disciplines[k].min || pct > SPEC.disciplines[k].max) out.push(k);
+  }
+  assert.deepEqual(out, KNOWN_SHORT,
+    `disciplines outside their published range: ${out.join(', ') || 'none'}; recorded gaps: ${KNOWN_SHORT.join(', ')}`);
 });
 
 test('every item carries a system and competency key the specification defines', () => {
@@ -208,7 +276,13 @@ test('no two items in the same system share a keyed answer', () => {
   const clashes = [];
   for (const q of QUESTIONS) {
     const answer = q.options.find((o) => o.label === q.answer);
-    const key = `${q.system}|${norm(answer.text)}`;
+    // An arrow-table key is only arrows, which norm() erases, and the same
+    // arrows under different column headings are different facts. Such an
+    // item is identified by its headings plus its raw cells instead.
+    const identity = q.optionHeaders
+      ? `${q.optionHeaders.map(norm).join('/')}=${answer.text}`
+      : norm(answer.text);
+    const key = `${q.system}|${identity}`;
     if (seen.has(key)) clashes.push(`${seen.get(key)} and ${q.id}: "${answer.text}" (${q.system})`);
     seen.set(key, q.id);
   }
@@ -272,9 +346,16 @@ test('the rare-word overlap threshold has real headroom', () => {
 test('options are ordered alphabetically, or numerically where numeric', () => {
   const wrong = [];
   for (const q of QUESTIONS) {
-    const texts = q.options.map((o) => o.text.replace(/^[^A-Za-z0-9]+/, ''));
+    if (q.optionHeaders) continue;                             // arrow tables keep a logical order
+    const texts = q.options.map((o) => o.text);
     if (texts.every((t) => /^[-−]?\d/.test(t))) continue;      // numeric options keep numeric order
-    const sorted = [...texts].sort((a, b) => a.toLowerCase().localeCompare(b.toLowerCase()));
+    // The official sample items order options by their first letter: a leading
+    // numeral or Greek letter is skipped ("5α-Reductase" files under R), and
+    // numbers inside an option compare as numbers ("Interleukin-4" before
+    // "Interleukin-12"). Ties fall back to the whole text.
+    const strip = (t) => t.replace(/^[^A-Za-z]+/, '');
+    const nat = (a, b) => a.toLowerCase().localeCompare(b.toLowerCase(), 'en', { numeric: true });
+    const sorted = [...texts].sort((a, b) => nat(strip(a), strip(b)) || nat(a, b));
     if (texts.join('|') !== sorted.join('|')) wrong.push(q.id);
   }
   assert.deepEqual(wrong, [], `options not in alphabetical order: ${wrong.join(', ')}`);
@@ -283,7 +364,9 @@ test('options are ordered alphabetically, or numerically where numeric', () => {
 test('no item repeats an option within itself', () => {
   const bad = [];
   for (const q of QUESTIONS) {
-    const texts = q.options.map((o) => norm(o.text));
+    // norm() drops everything but letters and digits, which would make every
+    // row of an arrow table identical; those are compared as written.
+    const texts = q.options.map((o) => (q.optionHeaders ? o.text : norm(o.text)));
     if (new Set(texts).size !== texts.length) bad.push(q.id);
   }
   assert.deepEqual(bad, [], `items with a duplicated option: ${bad.join(', ')}`);
@@ -291,8 +374,14 @@ test('no item repeats an option within itself', () => {
 
 // A bank whose keyed answers clustered on one letter would let a reader score
 // above chance without reading anything.
-test('keyed answers are spread across all five option letters', () => {
+test('keyed answers are spread across the option letters', () => {
   const counts = countBy('answer');
+  // Letters past E exist only on the longer items, so they are held to what
+  // those items would give by chance rather than to a fifth of the bank.
+  const expectedF = QUESTIONS.reduce((s, q) => s + Math.max(0, q.options.length - 5) / q.options.length, 0);
+  const past = Object.entries(counts).filter(([l]) => l > 'E').reduce((s, [, c]) => s + c, 0);
+  assert.ok(past >= 1 && past <= Math.ceil(expectedF * 2.5),
+    `${past} keys fall past E; chance over the longer items would give about ${expectedF.toFixed(1)}`);
   for (const letter of ['A', 'B', 'C', 'D', 'E']) {
     const n = counts[letter] || 0;
     assert.ok(n >= QUESTIONS.length * 0.12 && n <= QUESTIONS.length * 0.30,
@@ -301,6 +390,20 @@ test('keyed answers are spread across all five option letters', () => {
       `correct answer's position is arbitrary, so each letter should carry roughly a fifth. ` +
       `A bank that under-uses a letter teaches a heuristic the real exam does not reward.`);
   }
+});
+
+// "Pick the longest option" must not be a strategy. With mostly five options
+// the key would be the longest about one time in five by chance; in the bank
+// as first written it was the longest in 48 of 120 items (40%).
+test('the keyed answer is not cued by being the longest option', () => {
+  const plain = QUESTIONS.filter((q) => !q.optionHeaders);
+  const len = (q) => q.options.find((o) => o.label === q.answer).text.length;
+  const longest = plain.filter((q) => q.options.every((o) => o.label === q.answer || o.text.length < len(q)));
+  const chance = plain.reduce((s, q) => s + 1 / q.options.length, 0);
+  assert.ok(longest.length <= chance * 1.25,
+    `key is the longest option in ${longest.length} of ${plain.length} items; chance is about ${chance.toFixed(0)}`);
+  assert.ok(longest.length >= chance * 0.3,
+    `key is the longest option in only ${longest.length} items; never-the-longest is a cue too`);
 });
 
 // An item whose stem already contains its keyed answer tests reading, not

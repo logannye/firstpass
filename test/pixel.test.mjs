@@ -101,7 +101,10 @@ let shot, labsShot;
 
 before(async () => {
   mkdirSync(OUT, { recursive: true });
-  const browser = await chromium.launch();
+  // --hide-scrollbars is Playwright's headless default; it also suppresses the
+  // styled 15px scrollbar gutter the Lab Values table is laid out against
+  // (css/panels.css), which the capture has. See test/labs-driver.test.mjs.
+  const browser = await chromium.launch({ ignoreDefaultArgs: ['--hide-scrollbars'] });
   const page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
   await installApiStub(page);
   await page.goto('file://' + join(root, 'index.html'));
@@ -220,14 +223,19 @@ for (const r of REGIONS) {
   });
 }
 
-test('Lab Values panel matches its supplied 1280x1024 screenshot within 12%', () => {
+test('Lab Values panel matches its supplied 1280x1024 screenshot within 5%', () => {
   // x=925 includes the vertical split line; the visible panel ends exactly
   // where the footer begins at y=966. Question/media content is outside this
   // crop, so fixture differences cannot dilute or inflate the result.
+  // Threshold: 12% until the panel was rebuilt from the driver's own
+  // stylesheet and DOM, at which point the residual fell from 8.29% to 3.06%
+  // — text anti-aliasing between a windowed and a headless browser, with every
+  // box in place (test/labs-driver.test.mjs holds those to 0.5px). 5% leaves
+  // room for that and nothing else; this test is the coarse net, not the gate.
   const r = { name: 'labs-panel', x: 925, y: 61, w: 355, h: 905 };
   const ref = PNG.sync.read(readFileSync(LABS_REFERENCE));
   const ratio = diffRatio(crop(ref, r), crop(labsShot, r), r, r.name);
-  console.log(`  labs-panel: ${(ratio * 100).toFixed(2)}% differing from reference/step1-new-labs.png (threshold 12%)`);
-  assert.ok(ratio <= 0.12,
-    `labs panel differs by ${(ratio * 100).toFixed(2)}% — exceeds 12%; see test/output/diff-labs-panel.png`);
+  console.log(`  labs-panel: ${(ratio * 100).toFixed(2)}% differing from reference/step1-new-labs.png (threshold 5%)`);
+  assert.ok(ratio <= 0.05,
+    `labs panel differs by ${(ratio * 100).toFixed(2)}% — exceeds 5%; see test/output/diff-labs-panel.png`);
 });

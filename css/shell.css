@@ -176,26 +176,42 @@ html.white-on-black header#InfoPanelFrameID { background-color: #000; }
   height: 19px; line-height: 19px; text-align: center; color: #fff; white-space: nowrap;
 }
 
-/* Reference measurement: .navContainer sits at the true horizontal centre of
-   the header (x=596, w=187 -> centre ~689.5 vs header centre ~693.5), not
-   centred within the leftover flex space between the two side panels (which
-   are asymmetric: ~146px TestInfoDiv vs ~320px TopControlPanelFrameID —
-   flex:1-and-centre would put it ~70px too far left). No gated selector
-   carries x/y for these elements, so absolute-centre it against the header
-   instead of the sibling-relative flex approach. */
+/* The Previous / counter / Next group, laid out the way the driver lays it out
+   (reference/itd-inline.css:199-201, 500-509; DOM at reference/itd-dom.html:
+   98-112) rather than as a centred flex row.
+
+   The driver's container is `position:absolute; left:50%; margin-left:-45px;
+   width:187px`, and its 50% is half of the 1281px #mainUI, not half of the
+   header: reference/itd-measure.json puts it at x=596, which is 640.5 - 45,
+   where half the header would give 648. This header starts 106px in (the
+   rail plus its borders), so the same point is 50vw - 44.5px - 106px.
+
+   A centred flex row cannot land there. It put Previous and Next 5px right
+   of the driver and 2px high, and sized the counter 18px where the driver
+   leaves it at the container's 16px (the captured "1 / 20" is 48px wide; at
+   18px it rendered 54px). Nothing gated x or y for these boxes, so the
+   geometry gate stayed green throughout. */
 .navContainer {
-  display: flex; align-items: center; justify-content: center;
-  text-align: center;
-  position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  position: absolute; top: 0; left: calc(50vw - 150.5px);
+  width: 187px; text-align: center;
+  font-family: var(--font-shell); font-size: 16px;
 }
-#ItemQuestionNumber { font-size: 18px; padding: 0 12px; }
+.navButtons { display: inline-block; position: absolute; width: 50px; }
+.navButtons.navPrev { left: 0; }
+.navButtons.navNext { right: 0; }
+/* reference/itd-dom.html:107 carries these three declarations inline. */
+.navCounter { display: inline-block; vertical-align: super; margin-top: 24px; }
+#ItemQuestionNumber { margin-bottom: 4px; overflow: hidden; width: 110px; text-overflow: ellipsis; }
 
 .cpButton {
   height: var(--cpbutton-h); margin: 1.5px 5px 0; padding: 1px 6px;
   border: none; background: none; cursor: pointer; position: relative;
   font-family: var(--font-button); font-size: 13.3333px; text-align: center;
 }
-#Previous, #Next { padding: 9px 4px 13px; margin: 1px 0; height: 56px; }
+/* `top: 2px` is the driver's own (reference/itd-inline.css:1711-1716), on a
+   position:relative button. Without it both arrows sat 2px high: measured
+   y=1 against reference/itd-measure.json's y=3. */
+#Previous, #Next { padding: 9px 4px 13px; margin: 1px 0; height: 56px; top: 2px; }
 .cpButton:disabled, .cpButton[disabled] { opacity: .5; cursor: default; }
 
 /* Base rule — this is what the nav arrows get, and what the geometry gate
@@ -265,10 +281,24 @@ html.white-on-black #Next .cpButtonIcon svg { fill: var(--dark-accent); }
    own `margin: 1.5px 5px 0`; our flex container collapses that whitespace.
    `gap` reproduces the same 15px inter-button spacing deterministically,
    without depending on js/header.js's markup concatenation staying
-   whitespace-free. */
-#TopControlPanelFrameID { display: flex; align-items: flex-start; margin-right: 3px; gap: 5px; }
-.cpButton.open .cpButtonIcon { outline: 2px solid #fff; }
-html.white-on-black .cpButton.open .cpButtonIcon { outline-color: var(--dark-accent); }
+   whitespace-free.
+
+   Two corrections, both measured against reference/itd-measure.json:
+   - The whitespace is one space of the container's 16px Verdana, 5.625px,
+     not 5px. Three gaps at 5px left the panel 318.56px wide where the driver's
+     is 320.44px.
+   - `right: 3px` is taken from the driver's 1281px #mainUI, which overhangs
+     the 1280px viewport by one pixel, so the panel ends at x=1278 and the
+     inset from the viewport edge is 2px. At 3px every tool button sat 1px
+     left of the capture (#Tools x=1205 against 1206). */
+#TopControlPanelFrameID { display: flex; align-items: flex-start; margin-right: 2px; gap: 5.625px; }
+/* reference/itd-inline.css:2254 and :2501. This is the whole of the "pressed"
+   look in reference/step1-new-labs.png: the pointer is still over the button
+   it just clicked. The driver has no separate open state — the icon measures
+   30px (x=986..1015) with the panel open and with it shut, so the 2px white
+   outline this file used to draw around an open panel's icon was invented. */
+.cpButton:not(:disabled):hover { outline: 1px solid #000; background-color: var(--hover-dark); z-index: 999; }
+html.white-on-black .cpButton:not(:disabled):hover { outline: 1px solid #fff; background-color: transparent; }
 
 /* ---- footer ---- */
 footer#ControlPanelFrameID {
@@ -315,6 +345,11 @@ html.white-on-black #block, html.white-on-black #Day { color: var(--dark-accent)
 #TimerDiv.warning .timeOverviewWarning { display: inline-block !important; }
 
 #cpMiddle, #cpRight { display: flex; align-items: center; }
+/* End Block is pinned to the viewport corner in the driver, not laid out as
+   the footer's last flex item (reference/itd-inline.css:85-90). As a flex
+   item it sat flush against the right edge and vertically centred: x=1198,
+   y=966.8 against reference/itd-measure.json's x=1193, y=965. */
+#cpRight { position: fixed; bottom: 1px; right: 5px; }
 /* The reference driver positions the Lock button (`.lockDiv`/`#Lock`,
    reference/itd-dom.html) via fixed/absolute positioning that lands it at
    the footer's true horizontal center (measured Lock-label x≈673-699,
