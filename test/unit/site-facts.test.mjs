@@ -82,3 +82,27 @@ test('the sample question on the landing page is not a bank item', () => {
   assert.ok(opener.length > 40, 'could not read the sample stem');
   for (const q of BANK) assert.ok(!q.stem.includes(opener), `${q.id} opens the same way as the public sample`);
 });
+
+// The card a shared link shows (tools/social-card.mjs renders it). Next
+// serves these files by name; nothing regenerates them, so what can be held
+// here is that they exist, are the size every platform expects, and are one
+// picture and not two that have drifted apart.
+test('the social card is a 1200 by 630 PNG, the same for Open Graph and X', () => {
+  const og = readFileSync(join(root, 'app/opengraph-image.png'));
+  const twitter = readFileSync(join(root, 'app/twitter-image.png'));
+  assert.equal(og.subarray(1, 4).toString('latin1'), 'PNG');
+  assert.equal(og.readUInt32BE(16), 1200, 'width');
+  assert.equal(og.readUInt32BE(20), 630, 'height');
+  assert.ok(og.length < 1024 * 1024, `the card is ${og.length} bytes`);
+  assert.ok(og.equals(twitter), 'app/twitter-image.png is not the same picture');
+});
+
+test('the social card has alt text, and it states no count', () => {
+  for (const file of ['app/opengraph-image.alt.txt', 'app/twitter-image.alt.txt']) {
+    const alt = readFileSync(join(root, file), 'utf8').trim();
+    assert.ok(alt.length > 40, `${file} is empty or a stub`);
+    assert.match(alt, /firstpass/);
+    assert.doesNotMatch(alt, /\d{3,}/, `${file} prints a count`);
+  }
+});
+

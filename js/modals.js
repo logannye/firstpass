@@ -169,6 +169,37 @@
 
   var el = null, activeKind = null, returnFocus = null, submitting = false;
 
+  function esc(str) {
+    return String(str == null ? "" : str)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  // The answer key of a finished Study Mode block: one row a question, in the
+  // order the block was sat. /end is the only place the key reaches the
+  // browser, and this is the only place it is shown. An option's wording is
+  // printed beside its letter when the result carries it (answerText and
+  // chosenText), because the questions themselves cannot be reopened.
+  function answerCell(letter, text) {
+    if (letter == null || letter === "") return '<td class="keyNone">Not answered</td>';
+    return '<td>' + esc(letter) + (text ? '. ' + esc(text) : '') + '</td>';
+  }
+
+  function answerKeyMarkup(results) {
+    if (!Array.isArray(results) || !results.length) return "";
+    return '<table class="answerKey"><caption>Answer key</caption>' +
+      '<thead><tr><th scope="col">Question</th><th scope="col">Your answer</th>' +
+      '<th scope="col">Correct answer</th><th scope="col">Result</th></tr></thead><tbody>' +
+      results.map(function (r, i) {
+        return '<tr class="' + (r.correct ? "keyRight" : "keyWrong") + '">' +
+          '<th scope="row">' + (i + 1) + '</th>' +
+          answerCell(r.chosen, r.chosenText) +
+          answerCell(r.answer, r.answerText) +
+          '<td>' + (r.correct ? "Correct" : "Incorrect") + '</td></tr>';
+      }).join("") +
+      '</tbody></table>';
+  }
+
   // "complete" once every item has an answer recorded, "incomplete"
   // otherwise — compared against the question count, not against any
   // particular id, so it works unchanged whether the block has 3 items or
@@ -423,6 +454,7 @@
       '<h1>This block has ended.</h1>' +
       '<p>Answered ' + answered + ' of ' + total + ' items.</p>' +
       scoreLine +
+      answerKeyMarkup(result && result.results) +
       '<p><button id="backToStart" type="button">Return to Start Screen</button></p>';
     // A block that has ended must not be resumable: without clearing the
     // saved session, the next load would restore this finished block instead
@@ -461,6 +493,7 @@
     endBlockKind: endBlockKind, endBlock: endBlock,
     submitCurrentBlock: submitCurrentBlock,
     serverUnreachable: serverUnreachable, helpMarkup: helpMarkup,
+    answerKeyMarkup: answerKeyMarkup,
     isOpen: isOpen, isSubmitting: function () { return submitting; },
     activeKind: function () { return activeKind; }
   };

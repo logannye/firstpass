@@ -47,6 +47,23 @@ test('an address the site does not have gets the site\'s own page, not the frame
   assert.match(html, /not affiliated with, endorsed by, or produced by/i);
 });
 
+test('a shared link carries a large card, and its picture is served', async () => {
+  const html = await (await fetch(BASE)).text();
+  const meta = (key) => (html.match(new RegExp(`<meta (?:property|name)="${key}" content="([^"]*)"`)) ?? [])[1];
+  assert.equal(meta('og:image:width'), '1200');
+  assert.equal(meta('og:image:height'), '630');
+  assert.equal(meta('twitter:card'), 'summary_large_image');
+  assert.match(meta('og:image:alt') ?? '', /firstpass/);
+  for (const key of ['og:image', 'twitter:image']) {
+    const url = new URL((meta(key) ?? '').replace(/&amp;/g, '&'));
+    // The tag names whatever host the build believes it is on; the picture is
+    // asked of the server under test.
+    const res = await fetch(BASE + url.pathname + url.search, { redirect: 'manual' });
+    assert.equal(res.status, 200, `${key} ${url.pathname} returned ${res.status}`);
+    assert.equal(res.headers.get('content-type'), 'image/png');
+  }
+});
+
 test('the landing page offers account creation and sign-in', async () => {
   const html = await (await fetch(BASE)).text();
   assert.match(html, /href="\/signup"/);

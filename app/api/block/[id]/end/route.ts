@@ -50,6 +50,12 @@ async function blockStatus(db: any, id: string, userId: string) {
   return data as { status: string; ended_at: string | null } | null;
 }
 
+function optionText(options: unknown, letter: string | null): string | null {
+  if (letter == null || !Array.isArray(options)) return null;
+  const option = options.find((o) => o?.label === letter);
+  return typeof option?.text === 'string' ? option.text : null;
+}
+
 type FinalizeOutcome = {
   finalized: boolean;
   recovered: boolean;
@@ -199,18 +205,31 @@ export async function POST(
     return NextResponse.json({ error: 'could not end block' }, { status: 500 });
   }
 
-  const { data: items } = await db.from('items').select('id, answer').in('id', block.item_ids);
+  const { data: items } = await db.from('items').select('id, answer, options').in('id', block.item_ids);
   const keyById = Object.fromEntries((items ?? []).map((r) => [r.id, r.answer]));
+  const optionsById = Object.fromEntries((items ?? []).map((r) => [r.id, r.options]));
 
   const { data: responses } = await db
     .from('responses').select('item_id, chosen').eq('block_id', id);
   const chosenById = Object.fromEntries((responses ?? []).map((r) => [r.item_id, r.chosen]));
 
-  type Result = { itemId: string; chosen: string | null; answer: string | null; correct: boolean };
+  // chosenText and answerText are the wording of the two options, for the
+  // answer key the finished-block panel prints (js/modals.js). The block's
+  // questions cannot be reopened, so a letter alone would tell the student
+  // little. Nothing new is disclosed: the options went to the browser with
+  // the block, and the key letter is already in this response.
+  type Result = {
+    itemId: string; chosen: string | null; answer: string | null; correct: boolean;
+    chosenText: string | null; answerText: string | null;
+  };
   const results: Result[] = block.item_ids.map((itemId: string) => {
     const answer = keyById[itemId] ?? null;
     const chosen = chosenById[itemId] ?? null;
-    return { itemId, chosen, answer, correct: chosen != null && chosen === answer };
+    return {
+      itemId, chosen, answer, correct: chosen != null && chosen === answer,
+      chosenText: optionText(optionsById[itemId], chosen),
+      answerText: optionText(optionsById[itemId], answer),
+    };
   });
 
   return NextResponse.json({

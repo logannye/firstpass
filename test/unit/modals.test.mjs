@@ -173,3 +173,33 @@ test('Help contains the full interaction manual rather than a placeholder paragr
   assert.match(html, /Right-click an option/);
   assert.match(html, /Individual Letter Keys/);
 });
+
+// The answer key under the score of a finished Study Mode block. The site
+// says a block ends with "your score and the answer key"; until 2026-11-12
+// the key came back from /end and was never shown.
+test('the answer key has one row a question, in block order', () => {
+  const html = modals.answerKeyMarkup([
+    { itemId: 'q1', chosen: 'B', answer: 'B', correct: true },
+    { itemId: 'q2', chosen: 'A', answer: 'D', correct: false },
+    { itemId: 'q3', chosen: null, answer: 'C', correct: false },
+  ]);
+  const rows = html.match(/<tr class="key(Right|Wrong)">.*?<\/tr>/g);
+  assert.equal(rows.length, 3);
+  assert.match(rows[0], /<th scope="row">1<\/th><td>B<\/td><td>B<\/td><td>Correct<\/td>/);
+  assert.match(rows[1], /<th scope="row">2<\/th><td>A<\/td><td>D<\/td><td>Incorrect<\/td>/);
+  assert.match(rows[2], /<td class="keyNone">Not answered<\/td><td>C<\/td><td>Incorrect<\/td>/);
+});
+
+test('the answer key prints an option\'s wording when the result carries it, escaped', () => {
+  const html = modals.answerKeyMarkup([
+    { itemId: 's1', chosen: 'A', chosenText: '"I <b>cannot</b>"', answer: 'E', answerText: 'Tell me & more', correct: false },
+  ]);
+  assert.match(html, /<td>A\. &quot;I &lt;b&gt;cannot&lt;\/b&gt;&quot;<\/td>/);
+  assert.match(html, /<td>E\. Tell me &amp; more<\/td>/);
+});
+
+test('no results, no answer key', () => {
+  assert.equal(modals.answerKeyMarkup(null), '');
+  assert.equal(modals.answerKeyMarkup([]), '');
+});
+

@@ -27,6 +27,11 @@ export const metadata: Metadata = {
   title: { default: TITLE, template: '%s | firstpass' },
   description: DESCRIPTION,
   openGraph: { title: TITLE, description: DESCRIPTION, siteName: 'firstpass', type: 'website' },
+  // The picture is app/opengraph-image.png and app/twitter-image.png, which
+  // Next finds by name; tools/social-card.mjs renders them. No metadataBase is
+  // set: on Vercel, Next builds the image's address from the deployment's own
+  // domain, so the card follows the site to whatever domain it is served on.
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 
 export const viewport: Viewport = { themeColor: '#004976' };
