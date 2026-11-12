@@ -1,12 +1,24 @@
 'use client';
 
 import Link from 'next/link';
-import { useActionState } from 'react';
+import { useActionState, useState } from 'react';
 import { Field, Notice, PasswordField, SubmitButton } from '@/components/site/FormControls';
+import { MIN_PASSWORD } from '@/lib/site/password';
 import { signUp, type SignupState } from './actions';
 
-export function SignupForm() {
+// The whole of creating an account: an email address, a password, one button.
+// It is used twice, on /signup and at the top of the landing page, so a
+// visitor never has to go looking for it.
+//
+// `autoFocus` is for /signup, where the form is the page. On the landing page
+// it would pull a phone's keyboard up over the headline before anyone had
+// read it.
+export function SignupForm({ autoFocus = false }: { autoFocus?: boolean }) {
   const [state, action] = useActionState<SignupState, FormData>(signUp, { status: 'idle' });
+  // Held here and not left to the field, so it is still there after an error.
+  // Someone who mistypes their email address corrects that and presses the
+  // button again; they do not type the password twice.
+  const [password, setPassword] = useState('');
 
   if (state.status === 'sent') {
     return (
@@ -27,9 +39,26 @@ export function SignupForm() {
   const email = state.status === 'error' ? state.email : '';
   return (
     <form action={action} className="space-y-5">
-      {state.status === 'error' && <Notice>{state.message}</Notice>}
-      <Field label="Email" name="email" type="email" required autoComplete="email" defaultValue={email} key={email || 'email'} autoFocus />
-      <PasswordField required minLength={12} autoComplete="new-password" hint="At least 12 characters." />
+      {state.status === 'error' && (
+        <Notice>
+          {state.message}
+          {state.signIn && (
+            <>
+              {' '}
+              <Link href="/login" className="font-semibold underline underline-offset-4">Sign in instead</Link>.
+            </>
+          )}
+        </Notice>
+      )}
+      <Field label="Email" name="email" type="email" required autoComplete="email" defaultValue={email} key={email || 'email'} autoFocus={autoFocus} />
+      <PasswordField
+        required
+        minLength={MIN_PASSWORD}
+        value={password}
+        onChange={(event) => setPassword(event.currentTarget.value)}
+        autoComplete="new-password"
+        hint={`${MIN_PASSWORD} characters or more. A short phrase works.`}
+      />
       <SubmitButton pendingLabel="Creating account…">Create account</SubmitButton>
       <p className="text-sm leading-relaxed text-muted">
         By creating an account you agree to the{' '}

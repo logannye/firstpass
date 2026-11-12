@@ -64,10 +64,26 @@ test('a shared link carries a large card, and its picture is served', async () =
   }
 });
 
-test('the landing page offers account creation and sign-in', async () => {
+// An account is made on the landing page itself: the form, not a link to it.
+// test/web/landing-signup.test.mjs uses it in a browser.
+test('the landing page holds the sign-up form, and offers sign-in', async () => {
   const html = await (await fetch(BASE)).text();
-  assert.match(html, /href="\/signup"/);
+  assert.match(html, /<input[^>]*name="email"/, 'no email field');
+  assert.match(html, /<input[^>]*name="password"/, 'no password field');
+  assert.match(html, /<button[^>]*type="submit"[^>]*>Create account<\/button>/, 'no Create account button');
+  assert.match(html, /By creating an account you agree to the/, 'the form lost its agreement line');
   assert.match(html, /href="\/login"/);
+  assert.match(html, /href="\/signup"/);
+});
+
+// Above the form there is the name and the way back in for someone who has an
+// account, and nothing else to choose between.
+test('the landing page header is the name and Sign in', async () => {
+  const html = await (await fetch(BASE)).text();
+  const header = (html.match(/<header[\s\S]*?<\/header>/) ?? [''])[0];
+  const links = [...header.matchAll(/<a [^>]*href="([^"]*)"/g)].map((m) => m[1]);
+  assert.deepEqual(links, ['/', '/login']);
+  assert.doesNotMatch(header, /<button/);
 });
 
 test('the sign-up form and every public page link to the privacy policy and the terms', async () => {

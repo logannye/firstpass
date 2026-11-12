@@ -39,7 +39,7 @@ async function ensureUser(email) {
 //
 // The pattern is the guard: this deletes rows, in the database the site runs
 // on, so it refuses any address that is not one of this tier's own.
-const TEST_ACCOUNT = /^firstpass-[a-z0-9-]+-test@mailinator\.com$/;
+export const TEST_ACCOUNT = /^firstpass-[a-z0-9-]+-test@mailinator\.com$/;
 
 export async function forgetHistory(email) {
   assert.match(email, TEST_ACCOUNT, `refusing to delete the history of ${email}: not a test account`);

@@ -15,10 +15,10 @@ export default async function Signup() {
   return (
     <AuthShell
       title="Create your account"
-      lead="Your account keeps your blocks, and your place in an exam day if you step away."
+      lead="Free. No card needed."
       footer={<>Already have an account? <Link href="/login" className="font-semibold text-chrome underline-offset-4 hover:underline">Sign in</Link></>}
     >
-      <SignupForm />
+      <SignupForm autoFocus />
     </AuthShell>
   );
 }

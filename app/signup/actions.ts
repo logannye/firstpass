@@ -7,7 +7,9 @@ import { MIN_PASSWORD, requestOrigin } from '@/lib/site/auth';
 
 export type SignupState =
   | { status: 'idle' }
-  | { status: 'error'; message: string; email: string }
+  // `signIn`: the address already has an account, so the form offers the way
+  // in beside the message.
+  | { status: 'error'; message: string; email: string; signIn?: boolean }
   | { status: 'sent'; email: string };
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -16,7 +18,7 @@ export async function signUp(_prev: SignupState, formData: FormData): Promise<Si
   const email = String(formData.get('email') ?? '').trim();
   const password = String(formData.get('password') ?? '');
 
-  if (!EMAIL.test(email)) return { status: 'error', message: 'Enter a valid email address.', email };
+  if (!EMAIL.test(email)) return { status: 'error', message: 'That email address looks incomplete. Check it and try again.', email };
   if (password.length < MIN_PASSWORD) {
     return { status: 'error', message: `Use at least ${MIN_PASSWORD} characters for your password.`, email };
   }
@@ -29,10 +31,12 @@ export async function signUp(_prev: SignupState, formData: FormData): Promise<Si
   });
 
   if (error) {
+    if (error.code === 'user_already_exists' || error.code === 'email_exists') {
+      return { status: 'error', message: 'An account with that email address already exists.', email, signIn: true };
+    }
     const message =
       error.code === 'weak_password' ? 'That password is too easy to guess. Choose a longer or less common one.'
       : error.code === 'email_address_invalid' ? 'That email address was not accepted. Check it and try again.'
-      : error.code === 'user_already_exists' || error.code === 'email_exists' ? 'An account with that email already exists. Sign in instead.'
       : error.code === 'over_email_send_rate_limit' ? 'We cannot send a confirmation email right now. Try again in an hour.'
       : error.status === 429 ? 'Too many attempts. Wait a minute, then try again.'
       : 'Your account could not be created just now. Try again in a few minutes.';

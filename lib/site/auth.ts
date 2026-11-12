@@ -19,7 +19,8 @@ export async function requestOrigin(): Promise<string> {
   return `${proto}://${host}`;
 }
 
-export const MIN_PASSWORD = 12;
+// Kept in a file the browser can import too; see lib/site/password.ts.
+export { MIN_PASSWORD } from './password';
 
 // After a password-reset link is confirmed, where to go. Carried in a cookie
 // and not in the link, because the link's redirect target has to match
