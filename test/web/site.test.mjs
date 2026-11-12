@@ -3,7 +3,15 @@
 // the email-link landing route never strands a visitor.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { BASE } from './server.mjs';
+
+const BANK_TOTAL = JSON.parse(readFileSync(new URL('../../lib/site/bank-facts.json', import.meta.url), 'utf8')).total;
+// Visible text only: tags, scripts and styles carry class names and build
+// hashes that can contain any digits.
+const visible = (html) => html
+  .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ')
+  .replace(/<[^>]+>/g, ' ');
 
 const EXAM_MARKUP = /InfoPanelFrameID|ITSStemText|STEP1_QUESTIONS|ITSMCOptionMarker/;
 
@@ -17,6 +25,27 @@ for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/
     assert.match(html, /not affiliated with, endorsed by, or produced by/i, `${path} lost the FSMB/NBME disclaimer`);
   });
 }
+
+// The bank grows with every release. Its size on a page is a number a
+// visitor compares with other products, and a number that goes stale.
+for (const path of ['/', '/login', '/signup', '/forgot-password', '/credits']) {
+  test(`${path} does not print the size of the bank`, async () => {
+    const html = await (await fetch(BASE + path)).text();
+    const text = visible(html);
+    assert.doesNotMatch(text, new RegExp(`\\b${BANK_TOTAL}\\b`), `${path} prints the bank size`);
+    assert.doesNotMatch(text, /\b\d{3,}\s+(original\s+)?(questions|items|images)\b/i, `${path} prints a count`);
+    assert.doesNotMatch(html, new RegExp(`content="[^"]*\\b${BANK_TOTAL}\\b`), `${path} prints the bank size in its metadata`);
+  });
+}
+
+test('an address the site does not have gets the site\'s own page, not the framework\'s', async () => {
+  const res = await fetch(BASE + '/no-such-page', { redirect: 'manual' });
+  assert.equal(res.status, 404);
+  const html = await res.text();
+  assert.match(html, /That page isn(’|&#x27;|&rsquo;|')t here/);
+  assert.match(html, /href="\/"/);
+  assert.match(html, /not affiliated with, endorsed by, or produced by/i);
+});
 
 test('the landing page offers account creation and sign-in', async () => {
   const html = await (await fetch(BASE)).text();

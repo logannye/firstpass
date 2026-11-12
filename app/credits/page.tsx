@@ -11,8 +11,8 @@ export const metadata: Metadata = {
 // tools/image-credits.mjs writes from the full record in docs/image-sources.json
 // and test/unit/figures.test.mjs holds to it. The page says who made the
 // images and on what terms they are used. It never says which question shows
-// which image: an image's title is very often the answer to its question.
-const images = (n: number) => `${n} ${n === 1 ? 'image' : 'images'}`;
+// which image: an image's title is very often the answer to its question. It
+// gives no counts either; how many images there are changes with the bank.
 
 const sections: LegalSection[] = [
   {
@@ -21,9 +21,9 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          The Public Health Image Library of the Centers for Disease Control and Prevention (CDC) is the
-          source of {images(credits.cdc.count)}. They are in the public domain, and anyone can get them
-          free of charge at <a href={credits.cdc.library}>phil.cdc.gov</a>.
+          Some of these images come from the Public Health Image Library of the Centers for Disease
+          Control and Prevention (CDC). They are in the public domain, and anyone can get them free of
+          charge at <a href={credits.cdc.library}>phil.cdc.gov</a>.
         </p>
         <p>Credit goes to CDC and to the people who provided the images:</p>
         <ul>
@@ -38,8 +38,8 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          Other bodies of the United States Government made {images(credits.usGovernment.count)}. They
-          are in the public domain.
+          Other bodies of the United States Government made some of the images. They are in the public
+          domain.
         </p>
         <ul>
           {credits.usGovernment.agencies.map((name) => <li key={name}>{name}</li>)}
@@ -53,7 +53,7 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          The authors of {images(credits.cc0.count)} gave up their rights in them under the{' '}
+          The authors of some images gave up their rights in them under the{' '}
           <a href={credits.cc0.licenceUrl}>CC0 1.0 public domain dedication</a> and published them on
           Wikimedia Commons. CC0 asks for no credit. We give it anyway, with thanks:
         </p>
@@ -69,8 +69,8 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          We use {images(credits.ccBy.length)} under a Creative Commons Attribution licence. Each one is
-          listed here with its author, its licence and what we changed.
+          We use the images below under a Creative Commons Attribution licence. Each one is listed with
+          its author, its licence and what we changed.
         </p>
         <ul>
           {credits.ccBy.map((work) => (
@@ -122,8 +122,8 @@ export default function Credits() {
       intro={
         <p>
           Some firstpass questions show a photograph, a radiograph, a scan or a picture taken through a
-          microscope. There are {credits.total} of them. Every one comes from a source that allows
-          reuse, and this page credits those sources. It does not say which question shows which image,
+          microscope. Every one comes from a source that allows reuse, and this page credits those
+          sources. It does not say which question shows which image,
           because the title of an image often gives away the answer.
         </p>
       }

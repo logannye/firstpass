@@ -1,9 +1,11 @@
 import facts from '@/lib/site/bank-facts.json';
 
 // Published share of the exam (the shaded band) against the bank's own share
-// (the dot), one row per organ system. Numbers come from
-// lib/site/bank-facts.json, which test/unit/site-facts.test.mjs holds to the
-// bank and the specification.
+// (the dot and the figure beside it), one row per organ system. Numbers come
+// from lib/site/bank-facts.json, which test/unit/site-facts.test.mjs holds to
+// the bank and the specification. The chart shows shares and never counts: how
+// many questions the bank holds changes with every release and is not what a
+// visitor needs to know, and the same test keeps counts off every page.
 const SCALE = 18; // percent at the right edge of the track
 
 export function BlueprintChart() {
@@ -12,10 +14,10 @@ export function BlueprintChart() {
     <figure>
       <table className="w-full border-collapse text-[0.9375rem]">
         <caption className="sr-only">
-          Questions per organ system in the firstpass bank, against the published share of Step 1
+          Share of the firstpass bank from each organ system, against the published share of Step 1
         </caption>
         <thead className="sr-only">
-          <tr><th>System</th><th>Published share</th><th>Questions in the bank</th></tr>
+          <tr><th>System</th><th>Published share</th><th>Share of the bank</th></tr>
         </thead>
         <tbody>
           {facts.systems.map((s) => {
@@ -38,7 +40,7 @@ export function BlueprintChart() {
                     />
                   </span>
                 </td>
-                <td className="w-12 py-2.5 pl-3 text-right tabular-nums text-muted">{s.count}</td>
+                <td className="w-12 py-2.5 pl-3 text-right tabular-nums text-muted">{Math.round(share)}%</td>
               </tr>
             );
           })}
@@ -53,7 +55,6 @@ export function BlueprintChart() {
           <span aria-hidden="true" className="h-3 w-3 rounded-full bg-chrome" />
           Share of the firstpass bank
         </span>
-        <span>Right column: questions out of {facts.total}</span>
       </figcaption>
     </figure>
   );
