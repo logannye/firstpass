@@ -47,30 +47,41 @@ jobs:
       - name: Install the browser the tests drive
         run: npx playwright install --with-deps chromium
 
+      # Every tier below runs even when an earlier one fails, so one run
+      # reports everything that is broken and not just the first thing.
+
       # next-env.d.ts and the route types are generated, not committed.
       - name: Types
         run: npx next typegen && npx tsc --noEmit
 
       - name: Unit
+        if: ${{ !cancelled() }}
         run: npm run -s test:unit
 
       - name: Exam screen geometry
+        if: ${{ !cancelled() }}
         run: npm run -s test:geometry
 
       - name: Question geometry
+        if: ${{ !cancelled() }}
         run: npm run -s test:item
 
       - name: Question behaviour
+        if: ${{ !cancelled() }}
         run: npm run -s test:driver
 
       - name: Lab values
+        if: ${{ !cancelled() }}
         run: npm run -s test:labs
 
       - name: Panels
+        if: ${{ !cancelled() }}
         run: npm run -s test:panels
 
       - name: Launcher and block flow
+        if: ${{ !cancelled() }}
         run: npm run -s test:flow
 
       - name: Sample block
+        if: ${{ !cancelled() }}
         run: npm run -s test:sample
