@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ExamPreview } from '@/components/site/ExamPreview';
 import { BlueprintChart, DayRuler } from '@/components/site/Charts';
 import { SiteFooter, SiteHeader } from '@/components/site/SiteChrome';
+import { GUIDES } from '@/lib/site/guides';
 import { POSITIONING } from '@/lib/site/positioning';
 import { SITE_URL } from '@/lib/site/url';
 import { SignupForm } from './signup/SignupForm';
@@ -153,6 +154,9 @@ export default function Home() {
                 estimated. Learn where everything lives now, and on the day your attention goes to the
                 questions.
               </p>
+              <p className="mt-5">
+                <Link href={GUIDES.examScreen.path} className={inlineLink}>{GUIDES.examScreen.link}</Link>
+              </p>
             </div>
             <dl className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
               {TOOLS.map(([term, text]) => (
@@ -176,6 +180,9 @@ export default function Home() {
                   The full eight hours in the current format, on the same clock. No question repeats, your
                   place is saved if you close the tab, and the day ends the way the real one does: without a
                   score.
+                </p>
+                <p className="mt-4">
+                  <Link href={GUIDES.testDay.path} className={inlineLink}>{GUIDES.testDay.link}</Link>
                 </p>
                 <div className="mt-8"><DayRuler /></div>
               </div>

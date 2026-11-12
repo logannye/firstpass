@@ -168,9 +168,17 @@ for, and what a page about it should be called:
 - practice in the real format: "Step 1 practice exam", "Step 1 test day
   simulation", "free Step 1 practice block"
 
-Each of the first two groups deserves a plain, accurate page of its own (the
-screen, tool by tool; the day, hour by hour) that ends at the sample block.
-Those pages are not written yet.
+Each of the first two groups has a plain, accurate page of its own, which
+ends at the sample block and at account creation: `/step-1-exam-screen` (the
+screen, tool by tool) and `/step-1-test-day` (the day, hour by hour). Their
+addresses, titles and descriptions are in `lib/site/guides.ts`, and
+`test/unit/guides.test.mjs` holds them to this page.
+
+Those two pages say more about the exam itself than any other page does, so
+one rule applies to them above the rest: every statement about the exam has
+to be traceable to `docs/STEP1-BLUEPRINT.md` or to a page the USMLE publishes,
+opened and read on the day the sentence is written. What cannot be sourced is
+left out.
 
 ### Social
 

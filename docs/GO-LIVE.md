@@ -75,7 +75,7 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       changes: the four tiers that measure text against captures made with
       Arial, which a Linux runner does not have.
 - [x] **C · Search basics.** `robots.txt`, `sitemap.xml`, a canonical
-      address on each of the six indexed pages, `noindex` on the reset page,
+      address on each indexed page, `noindex` on the reset page,
       the goodbye page, the 404 and (by header) everything behind sign-in,
       structured data naming the site, a favicon, an Apple touch icon and a
       web manifest. Sign-in and sign-up stay indexable on purpose: people

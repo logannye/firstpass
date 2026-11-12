@@ -60,8 +60,11 @@ export function BlueprintChart() {
   );
 }
 
-// The exam day to scale: 5 + 14 x 30 + 55 = 480 minutes.
-export function DayRuler() {
+// The exam day to scale: 5 + 14 x 30 + 55 = 480 minutes. `perBlock` is what a
+// block holds. An exam day on firstpass deals 20 questions to every block,
+// which is what the landing page describes; the exam's own rule is "up to 20",
+// which is what the page about the test day has to say.
+export function DayRuler({ perBlock = '20 questions' }: { perBlock?: string }) {
   const blocks = Array.from({ length: 14 }, (_, i) => i + 1);
   return (
     <figure>
@@ -87,7 +90,7 @@ export function DayRuler() {
       </div>
       <figcaption className="mt-3 grid grid-cols-1 gap-x-8 gap-y-1 text-sm text-muted sm:grid-cols-3">
         <span><strong className="font-semibold text-ink">5 minutes</strong> optional tutorial</span>
-        <span><strong className="font-semibold text-ink">14 blocks</strong> of 20 questions, 30 minutes each</span>
+        <span><strong className="font-semibold text-ink">14 blocks</strong> of {perBlock}, 30 minutes each</span>
         <span className="sm:text-right"><strong className="font-semibold text-ink">55 minutes</strong> of break time, spent between blocks</span>
       </figcaption>
     </figure>

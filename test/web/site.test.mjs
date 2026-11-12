@@ -21,7 +21,7 @@ const landsOn = (res) => {
   return to.pathname + to.search;
 };
 
-for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
+for (const path of ['/', '/step-1-exam-screen', '/step-1-test-day', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
   test(`${path} is public, carries no exam markup, and does not call the product unfinished`, async () => {
     const res = await fetch(BASE + path, { redirect: 'manual' });
     assert.equal(res.status, 200);
@@ -34,7 +34,7 @@ for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/
 
 // The bank grows with every release. Its size on a page is a number a
 // visitor compares with other products, and a number that goes stale.
-for (const path of ['/', '/login', '/signup', '/forgot-password', '/credits']) {
+for (const path of ['/', '/step-1-exam-screen', '/step-1-test-day', '/login', '/signup', '/forgot-password', '/credits']) {
   test(`${path} does not print the size of the bank`, async () => {
     const html = await (await fetch(BASE + path)).text();
     const text = visible(html);
@@ -43,6 +43,55 @@ for (const path of ['/', '/login', '/signup', '/forgot-password', '/credits']) {
     assert.doesNotMatch(html, new RegExp(`content="[^"]*\\b${BANK_TOTAL}\\b`), `${path} prints the bank size in its metadata`);
   });
 }
+
+// The two pages written to be found in a search (lib/site/guides.ts). What a
+// results page shows of each has to fit it, and each ends at the sample block
+// and at account creation. test/unit/guides.test.mjs holds their sources.
+for (const path of ['/step-1-exam-screen', '/step-1-test-day']) {
+  test(`${path} fits a search result, and ends at the sample block and at account creation`, async () => {
+    const html = await (await fetch(BASE + path)).text();
+    const title = (html.match(/<title>([^<]*)<\/title>/) ?? [])[1] ?? '';
+    const description = (html.match(/<meta name="description" content="([^"]*)"/) ?? [])[1] ?? '';
+    assert.match(title, /Step 1.* \| firstpass$/, `the title is "${title}"`);
+    assert.ok(title.length <= 60, `the title is ${title.length} characters`);
+    assert.match(description, /USMLE Step 1/);
+    assert.ok(description.length <= 160, `the description is ${description.length} characters`);
+    // A shared link says what this page is, not what the landing page is,
+    // under the landing page's picture. A page that sets its own card text
+    // loses the picture unless it carries it over (lib/site/guides.ts).
+    const meta = (page, key) => (page.match(new RegExp(`<meta (?:property|name)="${key}" content="([^"]*)"`)) ?? [])[1];
+    const landing = await (await fetch(BASE)).text();
+    assert.equal(meta(html, 'og:title'), title.replace(' | firstpass', ''));
+    assert.equal(meta(html, 'twitter:title'), meta(html, 'og:title'));
+    assert.equal(meta(html, 'og:description'), description);
+    assert.equal(meta(html, 'twitter:card'), 'summary_large_image');
+    for (const key of ['og:image', 'og:image:width', 'og:image:height', 'og:image:alt', 'twitter:image']) {
+      assert.ok(meta(landing, key), `the landing page has no ${key} to compare with`);
+      assert.equal(meta(html, key), meta(landing, key), `${path} lost the social card: ${key}`);
+    }
+    // All of it where a crawler reads it: in the head, not streamed in after.
+    const head = (html.match(/<head>[\s\S]*?<\/head>/) ?? [''])[0];
+    for (const tag of ['<title>', 'name="description"', 'rel="canonical"', 'property="og:image"']) {
+      assert.ok(head.includes(tag), `${path}: ${tag} is not in the head`);
+    }
+    assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1, 'a page has one main heading');
+
+    const main = (html.match(/<main[\s\S]*<\/main>/) ?? [''])[0];
+    const links = [...main.matchAll(/<a [^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)]
+      .map((m) => [m[1], visible(m[2]).trim()]);
+    assert.deepEqual(links.slice(-2), [['/sample', 'Try a sample block'], ['/signup', 'Create account']]);
+    // The other guide is one click away.
+    const other = path === '/step-1-exam-screen' ? '/step-1-test-day' : '/step-1-exam-screen';
+    assert.ok(links.some(([href]) => href.split('#')[0] === other), `${path} does not link to ${other}`);
+  });
+}
+
+test('the landing page links to both guides from the sections they belong to', async () => {
+  const html = await (await fetch(BASE)).text();
+  const section = (id) => (html.match(new RegExp(`<section id="${id}"[\\s\\S]*?</section>`)) ?? [''])[0];
+  assert.match(section('exam-screen'), /href="\/step-1-exam-screen"/);
+  assert.match(section('exam-day'), /href="\/step-1-test-day"/);
+});
 
 test('an address the site does not have gets the site\'s own page, not the framework\'s', async () => {
   const res = await fetch(BASE + '/no-such-page', { redirect: 'manual' });
@@ -93,7 +142,7 @@ test('the landing page header is the name and Sign in', async () => {
 });
 
 test('the sign-up form and every public page link to the privacy policy and the terms', async () => {
-  for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
+  for (const path of ['/', '/step-1-exam-screen', '/step-1-test-day', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
     const html = await (await fetch(BASE + path)).text();
     assert.match(html, /href="\/privacy"/, `${path} does not link to /privacy`);
     assert.match(html, /href="\/terms"/, `${path} does not link to /terms`);
