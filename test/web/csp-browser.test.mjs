@@ -85,7 +85,7 @@ test('the landing page loads, starts and responds with nothing refused', async (
   } finally { await w.context.close(); }
 });
 
-for (const path of ['/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits', '/no-such-page']) {
+for (const path of ['/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits', '/goodbye', '/no-such-page']) {
   test(`${path} loads with nothing refused`, async () => {
     const w = await watchedPage();
     try {

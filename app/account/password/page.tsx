@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { redirect } from 'next/navigation';
 import { AuthShell } from '@/components/site/AuthShell';
 import { Notice, PasswordField, SubmitButton } from '@/components/site/FormControls';
 import { createClient } from '@/lib/supabase/server';
@@ -15,6 +16,10 @@ export default async function SetPassword({
   const { error } = await searchParams;
   const supabase = await createClient();
   const { data } = await supabase.auth.getUser();
+  // proxy.ts lets a request through on a token whose signature is good, and a
+  // token outlives a deleted account by up to an hour. This asks the sign-in
+  // service, so it is where such a session is turned away.
+  if (!data.user) redirect('/login');
 
   return (
     <AuthShell

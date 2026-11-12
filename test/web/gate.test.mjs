@@ -19,6 +19,7 @@ const EXAM_MARKUP = /InfoPanelFrameID|ITSStemText|STEP1_QUESTIONS|ITSMCOptionMar
 export const PROTECTED = [
   '/dashboard',
   '/account/password',
+  '/account/delete',
   '/exam',
   '/exam/',
   '/exam/index.html',

@@ -250,6 +250,50 @@ test('one shared launcher lock prevents Exam and Study starts from racing', asyn
     'the ignored Study start must not run after the Exam promise settles');
 });
 
+// The daily question limit (lib/exam/limits.ts) refuses with 429. That is not
+// a lost connection, and the start screen must not say it is.
+const limitError = () => {
+  const error = new Error('POST /api/block -> 429');
+  error.status = 429;
+  error.body = { code: 'daily_limit', limit: 600, retryAt: '2030-01-04T15:45:00.000Z' };
+  return error;
+};
+
+test('a study block refused by the daily limit says so on the start screen, not "cannot reach the server"', async () => {
+  await page.evaluate((src) => {
+    S1.api.createBlock = () => Promise.reject((new Function(`return (${src})()`))());
+  }, limitError.toString());
+  await page.click('#beginBlock');
+  await page.waitForSelector('#launcher .launchError');
+  const text = await page.innerText('#launcher .launchError');
+  assert.match(text, /reached the limit of 600 questions in 24 hours/);
+  assert.match(text, /You can start again after \S+/);
+  assert.equal(await page.$('#serverDown'), null, 'the limit was reported as an unreachable server');
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  // The buttons come back: the reader is not left on a dead screen.
+  assert.equal(await page.isDisabled('#beginBlock'), false);
+  assert.equal(await page.isDisabled('#beginExam'), false);
+});
+
+test('an exam day refused by the daily limit says so on the start screen', async () => {
+  await page.evaluate((src) => {
+    S1.api.startExamSession = () => Promise.reject((new Function(`return (${src})()`))());
+  }, limitError.toString());
+  await page.click('#beginExam');
+  await page.waitForSelector('#launcher .launchError');
+  assert.match(await page.innerText('#launcher .launchError'), /reached the limit of 600 questions in 24 hours/);
+  assert.doesNotMatch(await page.innerText('#launcher .launchError'), /Check the connection/);
+});
+
+test('a study block that fails for any other reason is still reported as an unreachable server', async () => {
+  await page.evaluate(() => {
+    S1.api.createBlock = () => { const e = new Error('POST /api/block -> 500'); e.status = 500; e.body = null; return Promise.reject(e); };
+  });
+  await page.click('#beginBlock');
+  await page.waitForSelector('#serverDown');
+  assert.equal(await page.$('#launcher .launchError'), null);
+});
+
 test('letter shortcuts answer from non-item focus through the exam-level handler', async () => {
   await page.check('#size10');
   await page.click('#beginBlock');

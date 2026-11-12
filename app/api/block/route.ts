@@ -8,6 +8,7 @@ import {
   normalizeExamSession,
   type ExamSessionRow,
 } from '@/lib/exam/session';
+import { allowanceFor, limitRefusal } from '@/lib/exam/limits';
 
 const SIZES = [10, 20, 30, 40];
 
@@ -233,6 +234,15 @@ export async function POST(request: Request) {
   const size = Number(body.size);
   if (!SIZES.includes(size)) {
     return NextResponse.json({ error: 'bad size' }, { status: 400 });
+  }
+
+  // Only a NEW study block is counted against the daily limit. Resuming one
+  // returned above, and a block inside an exam day is never refused: a day
+  // that was allowed to start is allowed to finish (lib/exam/limits.ts).
+  const allowance = await allowanceFor(db, user.id);
+  if (!allowance.allowed) {
+    const refusal = limitRefusal(allowance);
+    return NextResponse.json(refusal.body, { status: refusal.status, headers: refusal.headers });
   }
 
   const { data: bank, error } = await db.from('items').select('*').eq('status', 'live');

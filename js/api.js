@@ -49,7 +49,19 @@
     }
     var startedAt = now();
     return root.fetch(url, opts).then(function (res) {
-      if (!res.ok) throw new Error(method + " " + url + " -> " + res.status);
+      if (!res.ok) {
+        // A refusal can carry a reason the reader should be told (429: the
+        // daily question limit, with the time it lifts). The status and the
+        // body travel on the error so the caller can tell that apart from a
+        // server that could not be reached. A body that is not JSON is null.
+        var failure = new Error(method + " " + url + " -> " + res.status);
+        failure.status = res.status;
+        var read = typeof res.json === "function" ? res.json() : null;
+        return Promise.resolve(read).then(null, function () { return null; }).then(function (detail) {
+          failure.body = detail && typeof detail === "object" ? detail : null;
+          throw failure;
+        });
+      }
       return res.json().then(function (value) {
         return attachRequestTiming(value, startedAt, now());
       });

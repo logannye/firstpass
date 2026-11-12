@@ -155,3 +155,28 @@ test('a non-ok response rejects for the direct calls', async () => {
   const api = loadApi(async () => ({ ok: false, status: 500, json: async () => ({}) }));
   await assert.rejects(() => api.createBlock(40), /500/);
 });
+
+// js/app.js decides what to tell the reader from these two fields: a 429 is
+// the daily limit and is shown with the time it lifts; anything else is
+// "cannot reach the server".
+test('a refusal carries its status and its reason to the caller', async () => {
+  const detail = { error: 'daily question limit reached', code: 'daily_limit', limit: 600, retryAt: '2026-11-13T18:00:00.000Z' };
+  const api = loadApi(async () => ({ ok: false, status: 429, json: async () => detail }));
+  await assert.rejects(() => api.createBlock(40), (error) => {
+    assert.equal(error.status, 429);
+    assert.deepEqual(error.body, detail);
+    assert.match(error.message, /429/);
+    return true;
+  });
+});
+
+test('a failure whose body is not JSON still rejects with its status', async () => {
+  const html = loadApi(async () => ({ ok: false, status: 502, json: async () => { throw new SyntaxError('Unexpected token <'); } }));
+  await assert.rejects(() => html.createBlock(40), (error) => {
+    assert.equal(error.status, 502);
+    assert.equal(error.body, null);
+    return true;
+  });
+  const bare = loadApi(async () => ({ ok: false, status: 503 }));
+  await assert.rejects(() => bare.startExamSession(), (error) => error.status === 503 && error.body === null);
+});

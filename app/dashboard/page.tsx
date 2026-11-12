@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { redirect } from 'next/navigation';
 import { Disclaimer, buttonPrimary } from '@/components/site/SiteChrome';
 import { Wordmark } from '@/components/site/Wordmark';
 import { createClient } from '@/lib/supabase/server';
@@ -9,6 +10,10 @@ export const metadata: Metadata = { title: 'Dashboard', robots: { index: false, 
 export default async function Dashboard() {
   const supabase = await createClient();
   const { data } = await supabase.auth.getUser();
+  // proxy.ts lets a request through on a token whose signature is good, and a
+  // token outlives a deleted account by up to an hour. This asks the sign-in
+  // service, so it is where such a session is turned away.
+  if (!data.user) redirect('/login');
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -61,11 +66,16 @@ export default async function Dashboard() {
       <footer className="border-t border-rule">
         <div className="mx-auto flex max-w-5xl flex-col gap-3 px-5 py-6 sm:px-8 md:flex-row md:items-center md:justify-between">
           <Disclaimer className="max-w-[70ch] text-xs leading-relaxed text-muted" />
-          <nav aria-label="Footer" className="flex shrink-0 items-center gap-5 text-sm">
-            <Link href="/privacy" className="text-muted underline-offset-4 hover:text-ink hover:underline">Privacy</Link>
-            <Link href="/terms" className="text-muted underline-offset-4 hover:text-ink hover:underline">Terms</Link>
-            <Link href="/account/password" className="font-semibold text-chrome underline-offset-4 hover:underline">
+          {/* Four links do not fit one line on a phone. They wrap as whole
+              links, never in the middle of one. */}
+          <nav aria-label="Footer" className="flex shrink-0 flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+            <Link href="/privacy" className="whitespace-nowrap text-muted underline-offset-4 hover:text-ink hover:underline">Privacy</Link>
+            <Link href="/terms" className="whitespace-nowrap text-muted underline-offset-4 hover:text-ink hover:underline">Terms</Link>
+            <Link href="/account/password" className="whitespace-nowrap font-semibold text-chrome underline-offset-4 hover:underline">
               Change password
+            </Link>
+            <Link href="/account/delete" className="whitespace-nowrap text-muted underline-offset-4 hover:text-ink hover:underline">
+              Delete account
             </Link>
           </nav>
         </div>

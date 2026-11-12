@@ -128,8 +128,8 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          We keep your account and your practice record until you ask us to delete your account.
-          Deleting an account deletes its blocks, answers and exam days with it.
+          We keep your account and your practice record until you delete your account.
+          Deleting an account deletes its blocks, answers and exam days with it, at once.
         </p>
         <p>
           Request logs are kept by our hosting and database providers for a limited period that they
@@ -144,9 +144,14 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          You can ask us for a copy of the information we hold about you, ask us to correct it, or ask
-          us to delete your account. Write to <ContactEmail /> from the email address on your account,
-          so we know the request is yours. We answer within {LEGAL.responseDays} days.
+          You can delete your account yourself, at any time, from the Delete account link on your
+          dashboard. It takes effect immediately and cannot be undone.
+        </p>
+        <p>
+          You can also ask us for a copy of the information we hold about you, ask us to correct it,
+          or ask us to delete your account for you if you can no longer sign in. Write to{' '}
+          <ContactEmail /> from the email address on your account, so we know the request is yours.
+          We answer within {LEGAL.responseDays} days.
         </p>
         <p>
           You can change your password at any time from your dashboard, and you can remove what is

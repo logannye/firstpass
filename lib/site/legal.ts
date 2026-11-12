@@ -2,13 +2,14 @@
 // disagree. test/unit/legal.test.mjs holds the claims in those pages to the
 // code and schema they describe.
 
-// Published on both pages for privacy and account requests. There is no
-// delete-account button, so this address is how a person exercises every
-// right the privacy policy gives them.
+// Published on both pages for privacy and account requests. An account is
+// deleted by its owner from the dashboard (app/account/delete); this address
+// is for everything else the privacy policy promises: a copy, a correction, or
+// a deletion by someone who can no longer sign in.
 const contactEmail: string = 'team@holosbio.co';
 
 export const LEGAL = {
-  effective: 'November 11, 2026',
+  effective: 'November 12, 2026',
   contactEmail,
   minimumAge: 18,
   // Where the database and sign-in service keep account data.

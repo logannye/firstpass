@@ -70,7 +70,7 @@ for (const path of INDEXED) {
   });
 }
 
-for (const path of ['/forgot-password', '/no-such-page']) {
+for (const path of ['/forgot-password', '/goodbye', '/no-such-page']) {
   test(`${path} asks not to be indexed`, async () => {
     const html = await text(path);
     assert.match(robotsMetaOf(html) ?? '', /noindex/, `${path} has no noindex`);
@@ -80,7 +80,7 @@ for (const path of ['/forgot-password', '/no-such-page']) {
 
 // Signed out, these answer with a redirect to sign-in. The header has to be
 // on that answer too: it is the only one a crawler ever gets.
-for (const path of ['/exam', '/exam/index.html', '/dashboard', '/account/password', '/api/block', '/auth/callback']) {
+for (const path of ['/exam', '/exam/index.html', '/dashboard', '/account/password', '/account/delete', '/api/block', '/auth/callback']) {
   test(`${path} carries a noindex header`, async () => {
     const res = await fetch(BASE + path, { redirect: 'manual' });
     assert.match(res.headers.get('x-robots-tag') ?? '', /noindex/, `${path} (${res.status}) has no X-Robots-Tag`);
