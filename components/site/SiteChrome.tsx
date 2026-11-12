@@ -47,6 +47,7 @@ export function SiteFooter() {
           <Link href="/signup" className="hover:text-ink">Create account</Link>
           <Link href="/privacy" className="hover:text-ink">Privacy</Link>
           <Link href="/terms" className="hover:text-ink">Terms</Link>
+          <Link href="/credits" className="hover:text-ink">Image credits</Link>
         </nav>
       </div>
     </footer>

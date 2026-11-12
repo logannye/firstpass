@@ -120,8 +120,13 @@ test('every figure the bank names is served to the exam page as an image', { ski
     const url = new URL(src, `${BASE}/exam/index.html`);
     const res = await fetch(url, { headers: { cookie }, redirect: 'manual' });
     assert.equal(res.status, 200, `${url.pathname} returned ${res.status} to a signed-in request`);
-    assert.match(res.headers.get('content-type') ?? '', /^image\/svg\+xml/, `${url.pathname} is not served as an SVG image`);
-    assert.match(await res.text(), /^<svg[^>]+viewBox=/, `${url.pathname} is not the figure`);
+    // A drawing is an SVG; a photograph, radiograph, scan or micrograph is a
+    // JPEG or a PNG. Whichever it is, what arrives must be the committed file.
+    const type = { svg: 'image/svg+xml', jpg: 'image/jpeg', png: 'image/png' }[src.split('.').pop()];
+    assert.ok(type, `${src} is a kind of figure this test does not know how to check`);
+    assert.ok((res.headers.get('content-type') ?? '').startsWith(type), `${url.pathname} is not served as ${type}`);
+    const body = Buffer.from(await res.arrayBuffer());
+    assert.ok(body.equals(readFileSync(new URL(`../../${src}`, import.meta.url))), `${url.pathname} is not the figure`);
     const out = await fetch(url, { redirect: 'manual' });
     assert.notEqual(out.status, 200, `${url.pathname} was served to a signed-out request`);
   }

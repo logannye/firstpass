@@ -66,6 +66,7 @@ test('audit measures a bank whose answers are known', () => {
   assert.deepEqual(r.format.optionCounts.map((x) => [x.key, x.n]), [['3', 1], ['4', 1], ['5', 2]]);
   assert.deepEqual(r.format.belowMinOptions, ['c'], 'the published minimum is four options');
   assert.equal(r.format.withMedia, 1);
+  assert.deepEqual([r.format.withDrawing, r.format.withPicture], [0, 1], 'a figure that is not an SVG is a picture');
   assert.deepEqual(r.construction.negativeLeadIn, ['d']);
   assert.equal(r.construction.keyIsLongest.n, 1);
   assert.equal(r.disciplines.tagged, 1);

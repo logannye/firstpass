@@ -1,4 +1,4 @@
-// A 400-item BANK whose content mix matches the published USMLE Step 1 test
+// A 444-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -7,29 +7,29 @@
 // The percentage ranges live in reference/step1-specifications.json, recorded
 // from usmle.org on 2026-08-18 with the source URLs. The per-system and
 // per-competency counts below are NOT hand-chosen: they are the largest-
-// remainder (Hamilton) apportionment of 400 seats over each table's range
+// remainder (Hamilton) apportionment of 444 seats over each table's range
 // midpoints, and test/unit/questions.test.mjs recomputes that apportionment
 // from the JSON and checks this file against it. Every resulting cell lands
 // inside its published range:
 //
 //   System                                                    n       %  range
-//   Human Development                                         8   2.00%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   43  10.75%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       47  11.75%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              39   9.75%  8-12
-//   Cardiovascular System                                    36   9.00%  7-11
-//   Respiratory & Renal/Urinary Systems                      51  12.75%  11-15
-//   Gastrointestinal System                                  32   8.00%  6-10
-//   Reproductive & Endocrine Systems                         55  13.75%  12-16
-//   Multisystem Processes & Disorders                        39   9.75%  8-12
-//   Biostatistics & Epidemiology/Population Health           20   5.00%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  30   7.50%  6-9
+//   Human Development                                         9   2.03%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   48  10.81%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       52  11.71%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              44   9.91%  8-12
+//   Cardiovascular System                                    39   8.78%  7-11
+//   Respiratory & Renal/Urinary Systems                      57  12.84%  11-15
+//   Gastrointestinal System                                  35   7.88%  6-10
+//   Reproductive & Endocrine Systems                         61  13.74%  12-16
+//   Multisystem Processes & Disorders                        44   9.91%  8-12
+//   Biostatistics & Epidemiology/Population Health           22   4.95%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  33   7.43%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 260  65.00%  60-70
-//   Patient Care: Diagnosis                                    90  22.50%  20-25
-//   Communication and Interpersonal Skills                     30   7.50%  6-9
-//   Practice-based Learning & Improvement                      20   5.00%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 289  65.09%  60-70
+//   Patient Care: Diagnosis                                   100  22.52%  20-25
+//   Communication and Interpersonal Skills                     33   7.43%  6-9
+//   Practice-based Learning & Improvement                      22   4.95%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -6208,5 +6208,702 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Tell the patient that the surgeon will explain the operation after it is done" }
     ],
     answer: "B"
+  },
+  {
+    id: "q401",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 62-year-old man comes to the office because of a 3-week history of fatigue, fever, and bleeding from his gums when he brushes his teeth. He has no history of serious illness and takes no medications. Temperature is 38.4°C (101.1°F), pulse is 104/min, respirations are 18/min, and blood pressure is 118/72 mm Hg. Physical examination shows pallor and scattered petechiae over both lower extremities. Results of laboratory studies are shown:\n\nHemoglobin: 7.6 g/dL\nLeukocyte count: 48,000/mm³\nPlatelet count: 22,000/mm³\n\nA photomicrograph of a peripheral blood smear is shown. The structure indicated by the arrow is most likely derived from which of the following?",
+    options: [
+      { label: "A", text: "Denatured hemoglobin" },
+      { label: "B", text: "Fused azurophilic granules" },
+      { label: "C", text: "Immunoglobulin-filled endoplasmic reticulum" },
+      { label: "D", text: "Iron-laden mitochondria" },
+      { label: "E", text: "Nuclear remnants" }
+    ],
+    answer: "B",
+    media: { src: "img/q401-photomicrograph.jpg", alt: "A photomicrograph of a stained blood smear showing several large cells with round nuclei, fine chromatin, and a rim of pale blue cytoplasm; an arrow points to a thin red rod in the cytoplasm of one of these cells." }
+  },
+  {
+    id: "q402",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 34-year-old man is brought to the emergency department by his wife because of a 2-day history of agitation, confusion, and difficulty swallowing. He gags and becomes distressed when he is offered water. Five weeks ago, during a camping trip in Texas, he awoke to find a bat in his tent; he did not seek medical care. For the past week, he has had tingling of the left hand. Temperature is 38.9°C (102.0°F), pulse is 124/min, respirations are 24/min, and blood pressure is 152/94 mm Hg. He is disoriented and has copious oral secretions. Despite supportive care, he dies 6 days later. A photomicrograph of brain tissue obtained at autopsy is shown. The causal organism most likely reached this patient's central nervous system by which of the following routes?",
+    options: [
+      { label: "A", text: "Direct extension through the cribriform plate" },
+      { label: "B", text: "Hematogenous spread across the blood-brain barrier" },
+      { label: "C", text: "Migration within infected monocytes" },
+      { label: "D", text: "Passage through the choroid plexus into the cerebrospinal fluid" },
+      { label: "E", text: "Retrograde transport within peripheral nerve axons" }
+    ],
+    answer: "E",
+    media: { src: "img/q402-photomicrograph.jpg", alt: "A photomicrograph of brain tissue showing a large neuron whose cytoplasm contains several round, sharply outlined, dark pink inclusions." }
+  },
+  {
+    id: "q403",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 47-year-old woman comes to the office because a pigmented lesion on her upper back has enlarged and darkened during the past 4 months. She has fair skin and had several blistering sunburns during childhood. She has no history of serious illness and takes no medications. A photograph of the lesion is shown. An excisional biopsy is performed, and immunohistochemical staining of the specimen is positive for S-100. The cells that gave rise to this lesion are derived from which of the following embryonic tissues?",
+    options: [
+      { label: "A", text: "Neural crest" },
+      { label: "B", text: "Neural tube" },
+      { label: "C", text: "Paraxial mesoderm" },
+      { label: "D", text: "Splanchnic mesoderm" },
+      { label: "E", text: "Surface ectoderm" }
+    ],
+    answer: "A",
+    media: { src: "img/q403-photograph.jpg", alt: "A photograph of skin showing an asymmetric pigmented lesion with irregular, notched borders and areas of black, brown, and blue-gray color." }
+  },
+  {
+    id: "q404",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 57-year-old man collapses at home 5 hours after the onset of severe, crushing substernal chest pain that he had attributed to indigestion. Paramedics find him pulseless, and resuscitation is unsuccessful. He had hypertension and hypercholesterolemia, and he had smoked one pack of cigarettes daily for 30 years. At autopsy, the left anterior descending coronary artery is occluded by a thrombus overlying a ruptured atherosclerotic plaque. A photomicrograph of the anterior wall of the left ventricle is shown. Which of the following is the most likely cause of this patient's death?",
+    options: [
+      { label: "A", text: "Cardiac tamponade" },
+      { label: "B", text: "Papillary muscle rupture" },
+      { label: "C", text: "Ventricular aneurysm" },
+      { label: "D", text: "Ventricular fibrillation" },
+      { label: "E", text: "Ventricular septal rupture" }
+    ],
+    answer: "D",
+    media: { src: "img/q404-photomicrograph.jpg", alt: "A photomicrograph of heart muscle showing thin, elongated, wavy fibers separated by widened spaces; nuclei are preserved, and there are no inflammatory cells." }
+  },
+  {
+    id: "q405",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 58-year-old woman with breast cancer undergoes placement of an implanted venous access port through the left subclavian vein in preparation for chemotherapy. One hour after the procedure, she has shortness of breath and sharp pain on the left side of her chest. Temperature is 37.0°C (98.6°F), pulse is 112/min, respirations are 26/min, and blood pressure is 126/78 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 91%. Breath sounds are decreased over the left lung. A chest x-ray is shown. Which of the following is the most likely mechanism of this patient's condition?",
+    options: [
+      { label: "A", text: "Decreased compliance of the chest wall" },
+      { label: "B", text: "Decreased production of surfactant" },
+      { label: "C", text: "Loss of negative intrapleural pressure" },
+      { label: "D", text: "Obstruction of the left main bronchus by secretions" },
+      { label: "E", text: "Paralysis of the left hemidiaphragm" }
+    ],
+    answer: "C",
+    media: { src: "img/q405-radiograph.jpg", alt: "A frontal chest x-ray showing an implanted port over the left upper chest with its catheter crossing to the right of the midline; the upper part of the left hemithorax is darker than the right and has no lung markings, and the left lung is smaller than the right." }
+  },
+  {
+    id: "q406",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 79-year-old woman who lives in a skilled nursing care facility is brought to the emergency department because of a 4-day history of fever, abdominal pain, and frequent watery stools. Two weeks ago, she completed a course of ceftriaxone for pneumonia. Temperature is 39.1°C (102.4°F), pulse is 122/min, respirations are 22/min, and blood pressure is 88/54 mm Hg. The abdomen is distended and diffusely tender. Leukocyte count is 31,000/mm³. An x-ray of the abdomen shows marked dilation of the colon. She undergoes emergency colectomy. A photograph of the mucosal surface of the resected colon is shown. Which of the following measures is most likely to prevent transmission of the causal organism to other residents of the facility?",
+    options: [
+      { label: "A", text: "Airborne isolation in a negative-pressure room" },
+      { label: "B", text: "Hand hygiene with an alcohol-based rub" },
+      { label: "C", text: "Handwashing with soap and water" },
+      { label: "D", text: "Prophylactic oral antibiotics for her roommates" },
+      { label: "E", text: "Use of N95 respirators by staff" }
+    ],
+    answer: "C",
+    media: { src: "img/q406-specimen.jpg", alt: "A photograph of the opened colon showing the mucosal surface almost completely covered by raised, yellow-green plaques, with red mucosa visible between them." }
+  },
+  {
+    id: "q407",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 36-year-old woman comes to the office because of a painless lump in the front of her neck that she first noticed 2 months ago. At the age of 9 years, she received radiation therapy to the neck and chest for Hodgkin lymphoma. She takes no medications. Vital signs are within normal limits. Physical examination shows a 2-cm, firm, nontender nodule in the left lobe of the thyroid gland and a 1-cm, firm left cervical lymph node. Serum thyroid-stimulating hormone concentration is within the reference range. Total thyroidectomy is performed. A photomicrograph of the tumor is shown. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Anaplastic carcinoma" },
+      { label: "B", text: "Follicular adenoma" },
+      { label: "C", text: "Follicular carcinoma" },
+      { label: "D", text: "Medullary carcinoma" },
+      { label: "E", text: "Papillary carcinoma" }
+    ],
+    answer: "E",
+    media: { src: "img/q407-photomicrograph.jpg", alt: "A photomicrograph showing branching fronds with fibrovascular cores lined by crowded, overlapping cells whose nuclei are enlarged, pale, and optically clear; several nuclei have grooves." }
+  },
+  {
+    id: "q408",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics"],
+    stem: "A male newborn is evaluated in the nursery 6 hours after delivery because of poor feeding and decreased muscle tone. He was born at 38 weeks' gestation to a 41-year-old woman who did not undergo prenatal screening. Physical examination shows upslanting palpebral fissures, a flat facial profile, a single transverse crease on each palm, and a wide gap between the first and second toes. A grade 3/6 holosystolic murmur is heard along the left sternal border. The karyotype of one of the newborn's peripheral blood lymphocytes is shown; the findings are the same in all 30 cells examined. Which of the following is the most likely mechanism of this newborn's chromosomal abnormality?",
+    options: [
+      { label: "A", text: "Isochromosome formation" },
+      { label: "B", text: "Meiotic nondisjunction" },
+      { label: "C", text: "Mitotic nondisjunction" },
+      { label: "D", text: "Reciprocal translocation" },
+      { label: "E", text: "Robertsonian translocation" }
+    ],
+    answer: "B",
+    media: { src: "img/q408-karyotype.png", alt: "A karyotype showing 47 chromosomes arranged in numbered groups: there are three separate copies of chromosome 21, two copies of every other autosome, and one X and one Y chromosome." }
+  },
+  {
+    id: "q409",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 7-year-old boy is brought to the emergency department by his parents because of a 5-day history of fever and progressively worsening pain in his left thigh. The family emigrated from Nigeria 1 year ago. Since infancy, he has had several episodes of severe pain in his arms and legs that resolved after a few days. Temperature is 39.4°C (102.9°F), pulse is 128/min, respirations are 24/min, and blood pressure is 102/62 mm Hg. The conjunctivae are pale, and the sclerae are icteric. The distal left thigh is warm, swollen, and exquisitely tender. Hemoglobin concentration is 7.4 g/dL, and leukocyte count is 21,000/mm³. A photomicrograph of a peripheral blood smear is shown. An MRI of the left femur shows marrow edema and a subperiosteal fluid collection. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Bartonella henselae" },
+      { label: "B", text: "Kingella kingae" },
+      { label: "C", text: "Pasteurella multocida" },
+      { label: "D", text: "Pseudomonas aeruginosa" },
+      { label: "E", text: "Salmonella enterica" }
+    ],
+    answer: "E",
+    media: { src: "img/q409-photomicrograph.jpg", alt: "A photomicrograph of a peripheral blood smear showing many elongated, crescent-shaped erythrocytes with pointed ends among round erythrocytes and occasional target cells." }
+  },
+  {
+    id: "q410",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 54-year-old woman is brought to the emergency department 30 minutes after a generalized tonic-clonic seizure. During the past 6 months, she has had gradually worsening headaches and weakness of the right leg. She has no history of serious illness and takes no medications. Vital signs are within normal limits. Muscle strength is 4/5 in the right lower extremity. An MRI of the brain shows a 4-cm, well-circumscribed, uniformly enhancing mass that is attached to the falx cerebri and compresses the left frontal lobe without invading it. The mass is resected. A photomicrograph of the tumor is shown. This tumor most likely arose from which of the following cells?",
+    options: [
+      { label: "A", text: "Arachnoid cells" },
+      { label: "B", text: "Astrocytes" },
+      { label: "C", text: "Ependymal cells" },
+      { label: "D", text: "Oligodendrocytes" },
+      { label: "E", text: "Schwann cells" }
+    ],
+    answer: "A",
+    media: { src: "img/q410-photomicrograph.jpg", alt: "A photomicrograph showing spindle-shaped cells arranged in tight concentric whorls; one whorl surrounds a round, laminated, calcified body." }
+  },
+  {
+    id: "q411",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 71-year-old man comes to the office because of a sore on the side of his nose that has enlarged slowly during the past year and bleeds when he washes his face. He worked as a farmer for 45 years. He has no history of serious illness and takes no medications. Physical examination shows a 9-mm, pink, dome-shaped papule with a small central erosion on the right nasal ala. There is no palpable lymphadenopathy. A photomicrograph of a biopsy specimen of the lesion is shown; the arrows indicate the edge of a nest of cells that extends into the dermis. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Actinic keratosis" },
+      { label: "B", text: "Basal cell carcinoma" },
+      { label: "C", text: "Keratoacanthoma" },
+      { label: "D", text: "Melanoma" },
+      { label: "E", text: "Seborrheic keratosis" },
+      { label: "F", text: "Squamous cell carcinoma" }
+    ],
+    answer: "B",
+    media: { src: "img/q411-photomicrograph.jpg", alt: "A photomicrograph of skin showing a large, rounded nest of crowded, dark-staining cells in the dermis beneath an intact epidermis; two arrows point to the edge of the nest, where the cells are lined up side by side in a single row." }
+  },
+  {
+    id: "q412",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 64-year-old man is brought to the emergency department 40 minutes after the sudden onset of shortness of breath and light-headedness. Twelve days ago, he underwent open repair of a fracture of the right femur, and he has been largely confined to bed since then. Temperature is 37.2°C (99.0°F), pulse is 128/min, respirations are 30/min, and blood pressure is 82/50 mm Hg. Pulse oximetry while he breathes 100% oxygen by face mask shows an oxygen saturation of 88%. The jugular veins are distended. The lungs are clear to auscultation. The right calf is swollen and tender. A CT scan of the chest obtained after the intravenous administration of contrast is shown; the arrows indicate the abnormalities. Which of the following is the most likely cause of this patient's hypotension?",
+    options: [
+      { label: "A", text: "Decreased circulating blood volume" },
+      { label: "B", text: "Decreased contractility of the left ventricle" },
+      { label: "C", text: "Decreased systemic vascular resistance" },
+      { label: "D", text: "Increased intrapericardial pressure" },
+      { label: "E", text: "Increased pulmonary vascular resistance" }
+    ],
+    answer: "E",
+    media: { src: "img/q412-ct-scan.jpg", alt: "An axial CT scan of the chest with intravenous contrast; two arrows point to dark filling defects within the contrast-filled main arteries to the right and left lungs." }
+  },
+  {
+    id: "q413",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 44-year-old man comes to the clinic because of a 2-month history of cough productive of blood-streaked sputum, night sweats, and a 6-kg (13-lb) weight loss. He was released from a correctional facility 4 months ago. Temperature is 38.2°C (100.8°F), pulse is 96/min, respirations are 18/min, and blood pressure is 118/74 mm Hg. Crackles are heard over the right upper lung field. A chest x-ray shows a cavity in the right upper lobe. A photomicrograph of a stained smear of his sputum is shown. Treatment with four drugs is begun. Ten days later, he returns because his urine, sweat, and tears have turned orange-red. The drug responsible for this change has which of the following mechanisms of action?",
+    options: [
+      { label: "A", text: "Inhibition of arabinosyltransferase" },
+      { label: "B", text: "Inhibition of DNA-dependent RNA polymerase" },
+      { label: "C", text: "Inhibition of mycolic acid synthesis" },
+      { label: "D", text: "Inhibition of protein synthesis at the 30S ribosomal subunit" },
+      { label: "E", text: "Inhibition of topoisomerase II" }
+    ],
+    answer: "B",
+    media: { src: "img/q413-photomicrograph.jpg", alt: "A photomicrograph of a stained sputum smear showing slender, slightly curved, bright red rods scattered singly and in small groups against a blue background." }
+  },
+  {
+    id: "q414",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 29-year-old man comes to the office because of a 3-week history of foul-smelling, greasy stools, abdominal bloating, and excessive flatus. He has not had fever or blood in his stools. Four weeks ago, he returned from a 10-day backpacking trip in the Rocky Mountains, during which he drank untreated water from streams. He has lost 3 kg (7 lb). Vital signs are within normal limits. The abdomen is mildly distended, and bowel sounds are active; there is no tenderness. A photomicrograph of a Giemsa-stained preparation of organisms recovered from his stool is shown. The most appropriate pharmacotherapy for this patient has which of the following mechanisms of action?",
+    options: [
+      { label: "A", text: "Formation of reactive intermediates that damage DNA" },
+      { label: "B", text: "Increased permeability of the parasite tegument to calcium" },
+      { label: "C", text: "Inhibition of dihydrofolate reductase" },
+      { label: "D", text: "Inhibition of ergosterol synthesis" },
+      { label: "E", text: "Inhibition of heme polymerization" }
+    ],
+    answer: "A",
+    media: { src: "img/q414-photomicrograph.jpg", alt: "A photomicrograph of stained organisms that are pear-shaped, each with two nuclei side by side and several trailing flagella." }
+  },
+  {
+    id: "q415",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 19-year-old woman comes to the emergency department because of a 2-week history of vaginal bleeding, severe nausea and vomiting, palpitations, and tremor of her hands. Her last menstrual period was 12 weeks ago. Temperature is 37.3°C (99.1°F), pulse is 118/min, respirations are 18/min, and blood pressure is 148/92 mm Hg. The thyroid gland is not enlarged, and there is no proptosis. The uterine fundus is palpated at the level of the umbilicus. A urine pregnancy test is positive. Results of serum studies are shown:\n\nThyroid-stimulating hormone: 0.01 μU/mL\nFree thyroxine (FT4): 3.4 ng/dL (N=0.9–1.7)\n\nTransvaginal ultrasonography shows a uterus filled with echogenic material that contains numerous small cystic spaces; no fetus is seen. The uterus is evacuated by suction curettage. A photograph of the tissue removed is shown. This patient's thyroid function test results are most likely caused by an increased serum concentration of which of the following?",
+    options: [
+      { label: "A", text: "Estradiol" },
+      { label: "B", text: "Human chorionic gonadotropin" },
+      { label: "C", text: "Human placental lactogen" },
+      { label: "D", text: "Thyroid-stimulating immunoglobulin" },
+      { label: "E", text: "Thyrotropin-releasing hormone" },
+      { label: "F", text: "Thyroxine-binding globulin" }
+    ],
+    answer: "B",
+    media: { src: "img/q415-specimen.jpg", alt: "A photograph of tissue consisting of a mass of thin-walled, translucent, fluid-filled vesicles of varying size that resembles a cluster of grapes." }
+  },
+  {
+    id: "q416",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "biochemistry"],
+    stem: "A 59-year-old woman comes to the office because of a 3-month history of swelling of both legs and a 1-month history of early satiety. She has had rheumatoid arthritis for 24 years; the disease has been poorly controlled because she has taken her medications only intermittently. Temperature is 37.0°C (98.6°F), pulse is 84/min, respirations are 16/min, and blood pressure is 108/64 mm Hg. Physical examination shows ulnar deviation of the fingers, hepatomegaly, and 3+ pitting edema of both lower extremities. Serum albumin concentration is 2.1 g/dL, and 24-hour urine protein excretion is 7.2 g. Serum and urine protein electrophoresis with immunofixation shows no monoclonal protein. Upper endoscopy is performed, and a biopsy specimen of the gastric mucosa is obtained. A photomicrograph of the specimen after staining with Congo red, viewed under polarized light, is shown. The deposited material in this patient is most likely derived from which of the following?",
+    options: [
+      { label: "A", text: "Calcitonin" },
+      { label: "B", text: "Immunoglobulin light chains" },
+      { label: "C", text: "β₂-Microglobulin" },
+      { label: "D", text: "Serum amyloid A" },
+      { label: "E", text: "Transthyretin" }
+    ],
+    answer: "D",
+    media: { src: "img/q416-photomicrograph.jpg", alt: "A photomicrograph taken under polarized light showing bright apple-green and yellow material in the walls of several small blood vessels against a dark background." }
+  },
+  {
+    id: "q417",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 31-year-old man comes to the emergency department because of a 9-day history of high fever, shaking chills, headache, and muscle aches. Two weeks ago, he returned from a 3-week trip to Ghana, where he worked as a volunteer in a rural clinic. He did not take the prophylactic medication that was prescribed before the trip. Temperature is 40.1°C (104.2°F), pulse is 118/min, respirations are 22/min, and blood pressure is 104/62 mm Hg. Physical examination shows scleral icterus and a palpable spleen tip. Hemoglobin concentration is 9.2 g/dL, and platelet count is 68,000/mm³. A photomicrograph of a Giemsa-stained peripheral blood smear is shown. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Babesia microti" },
+      { label: "B", text: "Plasmodium falciparum" },
+      { label: "C", text: "Plasmodium malariae" },
+      { label: "D", text: "Plasmodium vivax" },
+      { label: "E", text: "Trypanosoma brucei" }
+    ],
+    answer: "B",
+    media: { src: "img/q417-photomicrograph.jpg", alt: "A photomicrograph of a stained peripheral blood smear showing a single elongated, crescent-shaped organism with a central cluster of dark pigment lying among normal erythrocytes." }
+  },
+  {
+    id: "q418",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 46-year-old woman comes to the office because of a 2-week history of floaters and blurred vision in her right eye. She has had type 1 diabetes mellitus for 29 years and has not had an eye examination for 8 years. Her hemoglobin A1c is 10.4%. Visual acuity is 20/80 in the right eye and 20/30 in the left eye. The pupils are equal and reactive to light. A photograph of the fundus of the right eye is shown. The changes at the optic disc in this photograph are most likely the result of increased local production of which of the following?",
+    options: [
+      { label: "A", text: "Epidermal growth factor" },
+      { label: "B", text: "Nerve growth factor" },
+      { label: "C", text: "Platelet-derived growth factor" },
+      { label: "D", text: "Transforming growth factor-β" },
+      { label: "E", text: "Vascular endothelial growth factor" }
+    ],
+    answer: "E",
+    media: { src: "img/q418-fundus-photograph.jpg", alt: "A photograph of the fundus showing networks of fine, irregular new vessels and pale fibrous tissue on and around the optic disc, with scattered white patches on the retina." }
+  },
+  {
+    id: "q419",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "pathology"],
+    stem: "A 56-year-old man comes to the emergency department because of a 10-hour history of severe pain and swelling of the right elbow that awakened him from sleep. He drank six beers at a party the previous evening. He has hypertension treated with hydrochlorothiazide. Temperature is 37.9°C (100.2°F), pulse is 96/min, respirations are 16/min, and blood pressure is 142/88 mm Hg. The right elbow is red, warm, swollen, and exquisitely tender; he resists any movement of the joint. Fluid aspirated from the joint is cloudy; the leukocyte count is 38,000/mm³, and a Gram stain shows no organisms. A photomicrograph of crystals from the fluid, viewed under polarized light, is shown. Treatment with an oral drug is begun, and his pain improves within 24 hours; he then develops nausea, abdominal cramps, and watery diarrhea. The drug most likely to have caused these adverse effects acts by which of the following mechanisms?",
+    options: [
+      { label: "A", text: "Inhibition of cyclooxygenase" },
+      { label: "B", text: "Inhibition of microtubule polymerization" },
+      { label: "C", text: "Inhibition of phospholipase A2" },
+      { label: "D", text: "Inhibition of urate reabsorption in the proximal tubule" },
+      { label: "E", text: "Inhibition of xanthine oxidase" }
+    ],
+    answer: "B",
+    media: { src: "img/q419-photomicrograph.jpg", alt: "A photomicrograph taken under polarized light showing numerous thin, needle-shaped crystals that appear bright yellow or blue depending on their orientation." }
+  },
+  {
+    id: "q420",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "physiology"],
+    stem: "A 28-year-old woman comes to the emergency department in August because of a 2-day history of light-headedness and one episode of fainting. Five weeks ago, while she was working at a summer camp in Maryland, a rash appeared on the back of her arm; it expanded for 2 weeks and then resolved without treatment. A photograph of the rash that she took at that time is shown. She has no history of serious illness and takes no medications. Temperature is 37.4°C (99.3°F), pulse is 38/min and regular, respirations are 16/min, and blood pressure is 96/58 mm Hg. On cardiac examination, the intensity of S1 varies from beat to beat; no murmurs are heard. An ECG is most likely to show which of the following?",
+    options: [
+      { label: "A", text: "Complete dissociation of P waves and QRS complexes" },
+      { label: "B", text: "Delta waves" },
+      { label: "C", text: "Diffuse ST-segment elevation with PR-segment depression" },
+      { label: "D", text: "Peaked T waves" },
+      { label: "E", text: "Prominent U waves" }
+    ],
+    answer: "A",
+    media: { src: "img/q420-photograph.jpg", alt: "A photograph of the back of an upper arm showing a large, round, red patch with a darker red center surrounded by a paler ring and a red outer border." }
+  },
+  {
+    id: "q421",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "pathology", "histology-cell-biology"],
+    stem: "A 51-year-old man dies of a ruptured cerebral aneurysm. Hypertension was diagnosed at the age of 32 years, and his serum creatinine concentration had increased steadily during the past 5 years. His mother began hemodialysis at the age of 58 years, and a maternal uncle died suddenly at the age of 44 years. At autopsy, the liver contains several fluid-filled cysts. A photograph of the kidneys is shown. The protein encoded by the gene that is most likely mutated in this patient is normally located in which of the following structures of renal tubular epithelial cells?",
+    options: [
+      { label: "A", text: "Lysosomes" },
+      { label: "B", text: "Mitochondria" },
+      { label: "C", text: "Peroxisomes" },
+      { label: "D", text: "Primary cilia" },
+      { label: "E", text: "Proteasomes" }
+    ],
+    answer: "D",
+    media: { src: "img/q421-specimen.jpg", alt: "A photograph of two markedly enlarged kidneys with attached ureters; the normal tissue of both is replaced by numerous round, fluid-filled cysts of varying size." }
+  },
+  {
+    id: "q422",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 58-year-old man is brought to the emergency department 1 hour after he began vomiting bright red blood. He has drunk approximately 1 pint of vodka daily for 30 years. Pulse is 132/min, and blood pressure is 78/44 mm Hg. Physical examination shows enlargement of both breasts, multiple spider angiomata over the chest, palmar erythema, small testes, and ascites. Despite resuscitation, he dies 3 hours after arrival. A photograph of the cut surface of the liver obtained at autopsy is shown. The breast and skin findings in this patient are best explained by which of the following?",
+    options: [
+      { label: "A", text: "Decreased hepatic metabolism of estrogens" },
+      { label: "B", text: "Decreased hepatic synthesis of albumin" },
+      { label: "C", text: "Increased pituitary secretion of prolactin" },
+      { label: "D", text: "Increased portal venous pressure" },
+      { label: "E", text: "Increased testicular secretion of human chorionic gonadotropin" }
+    ],
+    answer: "A",
+    media: { src: "img/q422-specimen.jpg", alt: "A photograph of the cut surface of a liver that is diffusely pale tan and firm, with a fine network of pale scar tissue throughout." }
+  },
+  {
+    id: "q423",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 24-year-old woman comes to the office because of a 6-month history of intermittent, dull pain in the right lower abdomen. Menses occur at regular 28-day intervals. She has no history of serious illness and takes no medications. Vital signs are within normal limits. Pelvic examination shows a 9-cm, mobile, nontender right adnexal mass. A urine pregnancy test is negative. Pelvic ultrasonography shows a 9-cm, complex cystic mass of the right ovary. Right ovarian cystectomy is performed. A photograph of the opened specimen is shown. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Dysgerminoma" },
+      { label: "B", text: "Endometrioma" },
+      { label: "C", text: "Mature cystic teratoma" },
+      { label: "D", text: "Mucinous cystadenoma" },
+      { label: "E", text: "Serous cystadenocarcinoma" }
+    ],
+    answer: "C",
+    media: { src: "img/q423-specimen.jpg", alt: "A photograph of an opened cystic mass that contains strands of dark hair, thick yellow greasy material, and firm white nodules." }
+  },
+  {
+    id: "q424",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology"],
+    stem: "A 52-year-old man who is hospitalized for induction chemotherapy for acute myeloid leukemia has had fever for 5 days despite treatment with broad-spectrum antibiotics. He has a cough productive of small amounts of sputum. A central venous catheter was placed 3 weeks ago. Temperature is 39.2°C (102.6°F), pulse is 116/min, respirations are 22/min, and blood pressure is 98/58 mm Hg. Leukocyte count is 300/mm³ with 5% segmented neutrophils. A photomicrograph of a wet-mount preparation of his sputum is shown. Two days later, blood cultures grow the same organism. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Aspergillus fumigatus" },
+      { label: "B", text: "Candida albicans" },
+      { label: "C", text: "Cryptococcus neoformans" },
+      { label: "D", text: "Histoplasma capsulatum" },
+      { label: "E", text: "Rhizopus oryzae" }
+    ],
+    answer: "B",
+    media: { src: "img/q424-photomicrograph.jpg", alt: "A photomicrograph of a wet-mount preparation showing oval budding yeast cells attached to elongated, branching filaments that are constricted where the cells join; some filaments end in large, round, thick-walled cells." }
+  },
+  {
+    id: "q425",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 63-year-old woman comes to the emergency department because of a 2-week history of progressive shortness of breath, dry cough, and low-grade fever. For the past 4 months, she has taken high-dose prednisone for giant cell arteritis. Temperature is 38.0°C (100.4°F), pulse is 108/min, respirations are 28/min, and blood pressure is 124/76 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 86%. Fine crackles are heard at both lung bases. A chest x-ray shows diffuse, bilateral interstitial infiltrates. Serum lactate dehydrogenase activity is increased. A photomicrograph of a lung biopsy specimen stained with methenamine silver is shown. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Aspergillus fumigatus" },
+      { label: "B", text: "Cryptococcus neoformans" },
+      { label: "C", text: "Histoplasma capsulatum" },
+      { label: "D", text: "Pneumocystis jirovecii" },
+      { label: "E", text: "Toxoplasma gondii" }
+    ],
+    answer: "D",
+    media: { src: "img/q425-photomicrograph.jpg", alt: "A photomicrograph of silver-stained lung tissue showing clusters of round and cup-shaped, dark-walled cysts, some with a central dark dot, against a green background." }
+  },
+  {
+    id: "q426",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 43-year-old man comes to the office because of a 1-year history of headaches. During the past 6 months, he has twice sideswiped parked cars while driving. His wedding ring no longer fits, and his shoe size has increased by two sizes during the past 5 years. Temperature is 36.9°C (98.4°F), pulse is 78/min, respirations are 14/min, and blood pressure is 148/92 mm Hg. Physical examination shows a prominent brow and jaw, widely spaced teeth, and large, doughy hands. A coronal MRI of the brain is shown. Visual field testing is most likely to show which of the following?",
+    options: [
+      { label: "A", text: "Binasal hemianopia" },
+      { label: "B", text: "Bitemporal hemianopia" },
+      { label: "C", text: "Central scotoma of the right eye" },
+      { label: "D", text: "Left homonymous hemianopia" },
+      { label: "E", text: "Right homonymous superior quadrantanopia" }
+    ],
+    answer: "B",
+    media: { src: "img/q426-mri-scan.jpg", alt: "A coronal MRI of the brain showing a large, rounded mass that fills and expands the sella turcica and extends upward above it toward the base of the brain." }
+  },
+  {
+    id: "q427",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "biochemistry", "nutrition"],
+    stem: "A 19-year-old college sprinter comes to the office for a preparticipation examination. He says that several of his teammates take a daily creatine monohydrate supplement, and he asks how it is supposed to improve performance. He eats a balanced diet, takes no medications, and does not use tobacco, alcohol, or illicit drugs. Vital signs are within normal limits. Physical examination shows no abnormalities. In skeletal muscle, the phosphorylated form of this compound serves primarily as which of the following?",
+    options: [
+      { label: "A", text: "Buffer for hydrogen ions produced during glycolysis" },
+      { label: "B", text: "Carrier of fatty acids into the mitochondrial matrix" },
+      { label: "C", text: "Cofactor for glycogen phosphorylase" },
+      { label: "D", text: "Precursor for synthesis of contractile proteins" },
+      { label: "E", text: "Reservoir of phosphate for regeneration of ATP" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q428",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "biochemistry"],
+    stem: "A 61-year-old woman comes to the office because of a 2-month history of progressive swelling of both legs and foamy urine. She has had type 2 diabetes mellitus for 22 years. Her most recent hemoglobin A1c was 9.8%. Temperature is 36.8°C (98.2°F), pulse is 80/min, respirations are 14/min, and blood pressure is 156/94 mm Hg. Physical examination shows 2+ pitting edema of both lower extremities and decreased sensation to light touch in both feet. Serum creatinine concentration is 1.9 mg/dL, and 24-hour urine protein excretion is 5.8 g. A photomicrograph of a kidney biopsy specimen is shown. Which of the following processes is the most likely underlying cause of the changes shown?",
+    options: [
+      { label: "A", text: "Antibodies against the glomerular basement membrane" },
+      { label: "B", text: "Deposition of circulating immune complexes" },
+      { label: "C", text: "Deposition of immunoglobulin light chains" },
+      { label: "D", text: "Mutation in a gene encoding type IV collagen" },
+      { label: "E", text: "Nonenzymatic glycation of proteins" }
+    ],
+    answer: "E",
+    media: { src: "img/q428-photomicrograph.jpg", alt: "A photomicrograph of kidney tissue showing glomeruli in which the capillary tufts are replaced by round, pale pink, acellular nodules." }
+  },
+  {
+    id: "q429",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 23-year-old man comes to the clinic because of a 3-day history of burning with urination and a thick, yellow discharge from his penis. He had unprotected intercourse with a new partner 6 days ago. He has no history of serious illness and takes no medications. Temperature is 37.1°C (98.8°F). Physical examination shows a purulent urethral discharge; there are no genital lesions, and there is no inguinal lymphadenopathy. A photomicrograph of a Gram-stained smear of the discharge is shown. The most appropriate pharmacotherapy for the organism shown acts by which of the following mechanisms?",
+    options: [
+      { label: "A", text: "Inhibition of dihydrofolate reductase" },
+      { label: "B", text: "Inhibition of DNA gyrase" },
+      { label: "C", text: "Inhibition of protein synthesis at the 30S ribosomal subunit" },
+      { label: "D", text: "Inhibition of protein synthesis at the 50S ribosomal subunit" },
+      { label: "E", text: "Inhibition of transpeptidases" }
+    ],
+    answer: "E",
+    media: { src: "img/q429-photomicrograph.jpg", alt: "A photomicrograph of a Gram-stained smear showing many neutrophils, several of which contain numerous small, paired cocci within their cytoplasm." }
+  },
+  {
+    id: "q430",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 49-year-old man is brought to the emergency department because of a 2-week history of headache and low-grade fever and a 1-day history of confusion. He received a liver transplant 14 months ago and takes tacrolimus and prednisone. He keeps pigeons on the roof of his apartment building. Temperature is 38.3°C (100.9°F), pulse is 96/min, respirations are 16/min, and blood pressure is 138/84 mm Hg. He is oriented to person only. There is resistance to passive flexion of the neck. A lumbar puncture is performed; the opening pressure is 340 mm H₂O. A photomicrograph of an India ink preparation of the cerebrospinal fluid is shown. Treatment with an intravenous drug is begun. During the first infusion, he has shaking chills and fever, and during the next week his serum potassium and magnesium concentrations decrease. This drug acts by which of the following mechanisms?",
+    options: [
+      { label: "A", text: "Binding to D-alanyl-D-alanine in cell wall precursors" },
+      { label: "B", text: "Binding to ergosterol in the cell membrane" },
+      { label: "C", text: "Inhibition of ergosterol synthesis" },
+      { label: "D", text: "Inhibition of glucan synthesis in the cell wall" },
+      { label: "E", text: "Inhibition of thymidylate synthase" }
+    ],
+    answer: "B",
+    media: { src: "img/q430-photomicrograph.jpg", alt: "A photomicrograph of an India ink preparation showing round yeast cells of varying size, each surrounded by a wide, clear halo against a dark background; some cells are budding." }
+  },
+  {
+    id: "q431",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pharmacology"],
+    stem: "A 47-year-old woman comes to the emergency department because of a 1-week history of fever, dry cough, and shortness of breath. Ten weeks ago, she received a kidney transplant from a deceased donor. She stopped taking the antiviral drug that was prescribed for prophylaxis 4 weeks ago because it caused nausea. Her current medications are tacrolimus, mycophenolate mofetil, and prednisone. Temperature is 38.6°C (101.5°F), pulse is 104/min, respirations are 24/min, and blood pressure is 126/78 mm Hg. Leukocyte count is 2400/mm³. A chest x-ray shows bilateral interstitial infiltrates. A photomicrograph of a transbronchial lung biopsy specimen is shown. Which of the following is the most appropriate pharmacotherapy?",
+    options: [
+      { label: "A", text: "Acyclovir" },
+      { label: "B", text: "Ganciclovir" },
+      { label: "C", text: "Oseltamivir" },
+      { label: "D", text: "Ribavirin" },
+      { label: "E", text: "Zidovudine" }
+    ],
+    answer: "B",
+    media: { src: "img/q431-photomicrograph.jpg", alt: "A photomicrograph of lung tissue showing a markedly enlarged cell with a large, dark, round inclusion in its nucleus that is surrounded by a clear halo." }
+  },
+  {
+    id: "q432",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "microbiology"],
+    stem: "A 68-year-old man comes to the office because of a 4-day history of burning pain on the left side of his abdomen, followed 2 days ago by a rash in the same area. He has type 2 diabetes mellitus. Temperature is 37.3°C (99.1°F). The rash does not cross the midline, and light touch in the area of the rash causes severe pain. A photograph of the left side of his abdomen is shown; the umbilicus is at the left edge of the photograph. The lesions shown are in the area of skin supplied by which of the following spinal nerves?",
+    options: [
+      { label: "A", text: "T4" },
+      { label: "B", text: "T6" },
+      { label: "C", text: "T8" },
+      { label: "D", text: "T10" },
+      { label: "E", text: "T12" }
+    ],
+    answer: "D",
+    media: { src: "img/q432-photograph.jpg", alt: "A photograph of the abdomen showing clusters of small blisters on red bases arranged in a horizontal band at the level of the umbilicus, which is visible at the edge of the photograph." }
+  },
+  {
+    id: "q433",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "biochemistry"],
+    stem: "A healthy 27-year-old woman who lives at sea level travels to a research station at an altitude of 4200 m (13,800 ft). On her third day at the station, she has a mild headache and sleeps poorly, but she is able to work. Pulse is 96/min, and respirations are 22/min. Arterial blood gas analysis while she breathes room air shows:\n\npH: 7.47\nPCO₂: 30 mm Hg\nPO₂: 52 mm Hg\n\nThe partial pressure of oxygen at which her hemoglobin is 50% saturated, measured under standard conditions, is 31 mm Hg (N=26–28). Which of the following changes in this patient's erythrocytes best explains the change in the affinity of her hemoglobin for oxygen?",
+    options: [
+      { label: "A", text: "Increased concentration of 2,3-bisphosphoglycerate" },
+      { label: "B", text: "Increased concentration of carboxyhemoglobin" },
+      { label: "C", text: "Increased concentration of fetal hemoglobin" },
+      { label: "D", text: "Increased concentration of methemoglobin" },
+      { label: "E", text: "Increased intracellular pH" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q434",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "genetics"],
+    stem: "A 59-year-old man comes to the office because of a 2-month history of intermittent blood in his urine and a dull ache in his left flank. He has smoked one pack of cigarettes daily for 35 years. Temperature is 37.0°C (98.6°F), pulse is 82/min, respirations are 14/min, and blood pressure is 152/90 mm Hg. A firm mass is palpated in the left flank. A CT scan of the abdomen shows a 7-cm, heterogeneous mass arising from the upper pole of the left kidney. Left nephrectomy is performed. A photomicrograph of the tumor is shown. This tumor most likely developed after inactivation of which of the following genes?",
+    options: [
+      { label: "A", text: "APC" },
+      { label: "B", text: "NF1" },
+      { label: "C", text: "RB1" },
+      { label: "D", text: "TSC1" },
+      { label: "E", text: "VHL" }
+    ],
+    answer: "E",
+    media: { src: "img/q434-photomicrograph.jpg", alt: "A photomicrograph showing nests of polygonal cells with abundant clear cytoplasm, distinct cell borders, and small round nuclei, separated by a network of delicate, thin-walled vessels." }
+  },
+  {
+    id: "q435",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology"],
+    stem: "A 27-year-old woman comes to the office because of a 1-week history of a thin, gray vaginal discharge with an unpleasant odor that is more noticeable after intercourse. She has not had itching, pain with urination, or pain during intercourse. She has had one male sexual partner for the past 2 years. Temperature is 36.9°C (98.4°F). Pelvic examination shows a thin, gray-white discharge; the vaginal mucosa and cervix are not erythematous. The pH of the discharge is 5.5. A photomicrograph of a saline wet-mount preparation of the discharge is shown. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Bacterial vaginosis" },
+      { label: "B", text: "Candidal vulvovaginitis" },
+      { label: "C", text: "Chlamydial cervicitis" },
+      { label: "D", text: "Gonococcal cervicitis" },
+      { label: "E", text: "Trichomoniasis" }
+    ],
+    answer: "A",
+    media: { src: "img/q435-photomicrograph.jpg", alt: "A photomicrograph of a wet-mount preparation showing squamous epithelial cells whose surfaces are stippled with adherent small organisms that obscure the cell borders." }
+  },
+  {
+    id: "q436",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 61-year-old man has remained dependent on mechanical ventilation for 9 days after an operation for a perforated colon. Since the operation, he has received all of his nutrition through a central venous catheter. Five days ago, the infusion was increased, and the solution now provides 3400 kcal daily, 85% of which is dextrose. During the past 4 days, the minute ventilation required to keep his arterial PCO₂ at 40 mm Hg has increased from 8 L/min to 13 L/min. Temperature is 37.1°C (98.8°F), pulse is 88/min, and blood pressure is 124/76 mm Hg. The lungs are clear to auscultation, and a chest x-ray shows no new abnormalities. Indirect calorimetry shows oxygen consumption of 280 mL/min and carbon dioxide production of 322 mL/min. Which of the following metabolic processes best explains the results of calorimetry in this patient?",
+    options: [
+      { label: "A", text: "Gluconeogenesis from glucogenic amino acids" },
+      { label: "B", text: "Oxidation of fatty acids" },
+      { label: "C", text: "Oxidation of glucose" },
+      { label: "D", text: "Synthesis of fatty acids from glucose" },
+      { label: "E", text: "Synthesis of glycogen from glucose" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q437",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 26-year-old man comes to the clinic because of a 3-month history of blood in his urine that is most noticeable at the end of urination. He immigrated to the USA 6 months ago from a farming village along the Nile River in Egypt. He has no history of serious illness and takes no medications. Vital signs are within normal limits. Physical examination shows no abnormalities. Urinalysis shows numerous erythrocytes. A photomicrograph of the urine sediment is shown. Which of the following exposures is the most likely source of this patient's infection?",
+    options: [
+      { label: "A", text: "Bathing in fresh water" },
+      { label: "B", text: "Bite of a sandfly" },
+      { label: "C", text: "Consumption of raw freshwater crabs" },
+      { label: "D", text: "Consumption of undercooked pork" },
+      { label: "E", text: "Walking barefoot on soil" }
+    ],
+    answer: "A",
+    media: { src: "img/q437-photomicrograph.jpg", alt: "A photomicrograph showing a large oval egg with a pointed spine projecting from one end." }
+  },
+  {
+    id: "q438",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 44-year-old woman comes to the office because of a 1-year history of increasingly heavy menstrual bleeding and a 3-month history of fatigue and shortness of breath with exertion. Menses occur at regular 28-day intervals and last 9 days; on the heaviest days, she passes clots and soaks a pad every hour. She takes no medications. Pulse is 104/min, and blood pressure is 112/68 mm Hg. The conjunctivae are pale. The uterus is enlarged and is consistent in size with a 14-week gestation. Hemoglobin concentration is 7.8 g/dL, and mean corpuscular volume is 68 μm³. Six weeks later, she undergoes hysterectomy. A photograph of a bisected mass removed from the wall of the uterus is shown. Microscopic examination of this mass is most likely to show which of the following?",
+    options: [
+      { label: "A", text: "Atypical spindle cells with necrosis and numerous mitotic figures" },
+      { label: "B", text: "Crowded glands lined by atypical columnar cells" },
+      { label: "C", text: "Interlacing bundles of uniform spindle cells" },
+      { label: "D", text: "Islands of endometrial glands and stroma within smooth muscle" },
+      { label: "E", text: "Scattered fibroblasts in dense collagen" }
+    ],
+    answer: "C",
+    media: { src: "img/q438-specimen.jpg", alt: "A photograph of a round, firm, well-circumscribed mass that has been cut in half; the cut surface is pale tan-white and bulging, with a whorled pattern." }
+  },
+  {
+    id: "q439",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 72-year-old woman comes to the office for a routine health maintenance examination. She feels well. She is concerned because she has gained 5 kg (11 lb) during the past 10 years. Her diet has not changed during this time. She has walked for 30 minutes daily for the past 20 years, and her other daily activities have not changed. She takes no medications. She is 163 cm (5 ft 4 in) tall and weighs 68 kg (150 lb); BMI is 26 kg/m². Vital signs are within normal limits. Physical examination shows no abnormalities. Serum thyroid-stimulating hormone concentration is within the reference range. Which of the following is the most likely explanation for this patient's weight gain?",
+    options: [
+      { label: "A", text: "Decreased basal metabolic rate" },
+      { label: "B", text: "Decreased energy expended in physical activity" },
+      { label: "C", text: "Increased absorption of dietary fat" },
+      { label: "D", text: "Increased energy intake" },
+      { label: "E", text: "Increased total body water" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q440",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A randomized, double-blind trial compares a new antiplatelet drug with aspirin for the prevention of recurrent stroke in 6000 patients. After 3 years, the incidence of recurrent stroke does not differ between the two groups (relative risk 0.98; 95% confidence interval 0.86 to 1.12). The investigators then compare the two treatments within each of 20 subgroups that were not specified before the trial began, including subgroups defined by age, sex, blood type, and month of birth. Among patients who were born in March, the new drug is associated with a lower incidence of recurrent stroke (p=0.04); no difference is found in the other 19 subgroups. Which of the following is the most likely explanation for the finding in patients who were born in March?",
+    options: [
+      { label: "A", text: "Confounding by an unmeasured variable" },
+      { label: "B", text: "Effect modification" },
+      { label: "C", text: "Inflation of the type I error rate" },
+      { label: "D", text: "Insufficient statistical power" },
+      { label: "E", text: "Measurement bias" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q441",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "In a prospective cohort study, 4000 adults who work night shifts and 6000 adults who work day shifts are followed for 10 years. None of the participants has diabetes mellitus at enrollment. During the study, type 2 diabetes mellitus develops in 480 of the night-shift workers and in 300 of the day-shift workers. Assuming that the association is causal, how many cases of type 2 diabetes mellitus per 1000 night-shift workers during the 10 years are attributable to night-shift work?",
+    options: [
+      { label: "A", text: "28" },
+      { label: "B", text: "50" },
+      { label: "C", text: "58" },
+      { label: "D", text: "70" },
+      { label: "E", text: "120" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q442",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 46-year-old woman undergoes a biopsy of a breast mass. Two days later, before the physician has discussed the results with her, her husband telephones the office. He says that his wife has been very anxious, and he asks the physician to tell him the biopsy results first so that he can be prepared to support her. The patient has not given the office any instructions about sharing her medical information. Which of the following is the most appropriate response by the physician?",
+    options: [
+      { label: "A", text: "\"Because you are her husband, I can go over the results with you now.\"" },
+      { label: "B", text: "\"I am sorry, but the results have not yet come back from the pathology laboratory.\"" },
+      { label: "C", text: "\"I can hear how worried you are, but I need her permission to share her results.\"" },
+      { label: "D", text: "\"I will tell you now if you agree to let me be the one who tells your wife.\"" },
+      { label: "E", text: "\"It would be better for her if you did not become involved in this.\"" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q443",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 22-year-old woman comes to an urgent care clinic 18 hours after a condom broke during intercourse. She requests a prescription for ulipristal for emergency contraception. She has no history of serious illness, and a urine pregnancy test is negative. The physician who sees her has a religious objection to prescribing emergency contraception. Which of the following is the most appropriate action by this physician?",
+    options: [
+      { label: "A", text: "Arrange for another physician to see her today" },
+      { label: "B", text: "Ask her how she would feel about becoming pregnant" },
+      { label: "C", text: "Discuss the religious objection to emergency contraception with her" },
+      { label: "D", text: "Recommend that she return if her next menstrual period is late" },
+      { label: "E", text: "Tell her that she will need to go to another clinic" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q444",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 38-year-old man comes to the office to discuss the results of laboratory studies obtained 1 week ago; an HIV antigen-antibody test and a confirmatory test are positive. He has been married for 9 years, and he says that he had unprotected intercourse with another person during a business trip 1 year ago. He and his wife do not use condoms. After the physician explains the diagnosis and the plan for treatment, the patient says, \"You cannot tell my wife. She would leave me.\" Despite a long discussion of his concerns, he refuses to inform her or to allow the physician to do so. Which of the following is the most appropriate next step?",
+    options: [
+      { label: "A", text: "Call the patient's wife and tell her the diagnosis" },
+      { label: "B", text: "Discharge the patient from the practice" },
+      { label: "C", text: "Document the refusal and take no further action" },
+      { label: "D", text: "Report the case to the health department for partner notification" },
+      { label: "E", text: "Withhold antiretroviral therapy until he agrees to inform his wife" }
+    ],
+    answer: "D"
   }
 ];

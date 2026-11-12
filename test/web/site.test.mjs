@@ -7,7 +7,7 @@ import { BASE } from './server.mjs';
 
 const EXAM_MARKUP = /InfoPanelFrameID|ITSStemText|STEP1_QUESTIONS|ITSMCOptionMarker/;
 
-for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/terms']) {
+for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
   test(`${path} is public, carries no exam markup, and does not call the product unfinished`, async () => {
     const res = await fetch(BASE + path, { redirect: 'manual' });
     assert.equal(res.status, 200);
@@ -25,7 +25,7 @@ test('the landing page offers account creation and sign-in', async () => {
 });
 
 test('the sign-up form and every public page link to the privacy policy and the terms', async () => {
-  for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/terms']) {
+  for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
     const html = await (await fetch(BASE + path)).text();
     assert.match(html, /href="\/privacy"/, `${path} does not link to /privacy`);
     assert.match(html, /href="\/terms"/, `${path} does not link to /terms`);
