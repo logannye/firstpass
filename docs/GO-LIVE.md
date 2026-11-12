@@ -4,7 +4,8 @@ What has to be true before firstpass is public, findable and ready for
 strangers to sign up, in the order it should be done. First written from an
 audit of the repository, the live site and the hosting accounts on
 2026-11-12, and updated the same day after the first batch of work was
-merged and checked on the live site.
+merged and checked on the live site, and again after the landing page was
+rebuilt around sign-up and the test-day positioning.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -120,6 +121,21 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       run `vercel firewall` from the project folder (or with
       `--cwd <the project folder>`); `publish --yes` is not enough for an
       automated caller, which is asked to name the project as well.
+- [x] **L+C · An account is made on the landing page, and the site says
+      what it is for** (pull request #30, merged 2026-11-12). The sign-up
+      form is in the landing page's first screen, with only the name and
+      "Sign in" above it, and firstpass is positioned everywhere as an exact
+      rehearsal of Step 1 test day (`docs/POSITIONING.md`). Checked on the
+      live domain after the deployment, signed out and without typing
+      anything: the headline, the form in view on a laptop and its first
+      field on a phone, the new social card, and the production gate, 13 of
+      13. Still not tried on the live domain: creating an account there. The
+      tests create one from a local build against the same database.
+- [x] **L+C · The sign-up rule counts the landing page too** (published
+      2026-11-12 on Logan's yes). An account made on the landing page is a
+      form post to `/`, so `/` was added to the paths of "Sign-in form
+      attempts", beside `/login`, `/signup` and `/forgot-password`. The
+      number is unchanged and the rule still only counts.
 
 ## Logan, next
 
@@ -161,18 +177,15 @@ In the order that unblocks the most.
       account on the domain.
 - [ ] **C · After the mailbox:** `/.well-known/security.txt`, and the
       support address in the legal pages.
-- [ ] **L+C · The sign-up rule has to count the landing page too.** Since
-      the sign-up form moved onto the landing page (the pull request for
-      `site/test-day-positioning`), an account made there is a form post to
-      `/`, which the "Sign-in form attempts" rule does not count: it lists
-      `/login`, `/signup` and `/forgot-password`. Once that pull request is
-      live, add `/` to the rule's paths (the rule stays count-only), staged
-      by Claude and published on Logan's yes. Until then sign-ups from the
-      landing page are limited only by Supabase's own limits.
 - [ ] **C · On or after 2026-11-19, a week of firewall counts:** read what
       the two rules counted (the project's Firewall page in Vercel, filtered
       by rule), confirm no real visitor comes near either number, then set
       the two rules to refuse. Staged first, published on Logan's yes.
+      One thing to weigh before the sign-in rule refuses anything: it counts
+      by address, and a class on one campus network shares an address. If
+      firstpass is ever announced to a room, twenty sign-ups in a minute
+      from one address is an ordinary minute. Choose the number from the
+      counts, not from the current 20.
 
 ### Once Supabase is on Pro and readable
 
