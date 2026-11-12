@@ -3,7 +3,8 @@
 What has to be true before firstpass is public, findable and ready for
 strangers to sign up, in the order it should be done. First written from an
 audit of the repository, the live site and the hosting accounts on
-2026-11-12, and updated the same day after the first batch of work.
+2026-11-12, and updated the same day after the first batch of work was
+merged and checked on the live site.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -100,27 +101,38 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       one grouped update pull request a month.
 - [x] **C · Fixed in passing:** the dashboard fetched the whole exam screen
       ahead of time on every visit, in a request that never finished.
+- [x] **L · Pull request #23 is merged** (2026-11-12). The build after it
+      moved every canonical address, the sitemap and the social card to
+      `firstpassmd.com`.
+- [x] **C · The live site was checked after the merge** (2026-11-12),
+      signed out: `robots.txt`, the sitemap, a canonical link, the social
+      card, the structured data, every security header, and the redirect to
+      sign-in on each page behind it. A real browser sat the whole sample
+      block on the domain with nothing refused by the security policy. The
+      production gate passes, 13 of 13, on the domain and on the old address.
+      Not yet tried on the live domain: sign-up, a signed-in block, a
+      password reset, and deleting an account. They wait for the settings
+      push below.
+- [x] **L+C · Two firewall rules are published** (2026-11-12), and they only
+      count. "Sign-in form attempts": 20 form posts a minute per address to
+      sign-in, sign-up or password reset. "New blocks and exam days": 30
+      starts a minute per address. Nothing is refused yet. To change them,
+      run `vercel firewall` from the project folder (or with
+      `--cwd <the project folder>`); `publish --yes` is not enough for an
+      automated caller, which is asked to name the project as well.
 
 ## Logan, next
 
 In the order that unblocks the most.
 
-- [ ] **L · Merge pull request #23.** The first production build after it
-      moves every canonical address, the sitemap and the social card to
-      `firstpassmd.com`.
 - [ ] **L · Say yes to the Supabase settings push.** Three values in
-      `supabase/config.toml`, already edited in the pull request and NOT yet
+      `supabase/config.toml`, already edited on `main` and NOT yet
       applied: the site address becomes `https://firstpassmd.com`, its
       `/auth/callback` joins the allowed return addresses (the old one stays),
       and the password minimum goes from 6 to 12. Until this is applied, **a
       password reset asked for on `firstpassmd.com` does not complete**; on
       the old address it still does. `supabase config push` has no preview,
       which is why it waits for a yes.
-- [ ] **L · Publish the two firewall rules:** `vercel firewall publish --yes`.
-      They are staged, and they only count: 20 sign-in, sign-up or reset
-      form posts a minute per address, and 30 block or exam-day starts a
-      minute per address. Nothing is blocked until the numbers have been
-      looked at and the action is changed.
 - [ ] **L · Move Supabase to the Pro plan.** Ends the weekly pause, adds
       daily backups, and unlocks the leaked-password check.
 - [ ] **L · Set up a mailbox for `support@firstpassmd.com`:** Google
@@ -144,15 +156,15 @@ In the order that unblocks the most.
 
 ### As soon as the items above allow
 
-- [ ] **C · After the merge:** run the production gate against
-      `firstpassmd.com`, and read the headers, `robots.txt`, the sitemap and
-      a canonical link off the live site.
 - [ ] **C · After the settings push:** make `firstpass-ashen.vercel.app`
       redirect to the domain, then sign up, reset a password and delete the
       account on the domain.
 - [ ] **C · After the mailbox:** `/.well-known/security.txt`, and the
       support address in the legal pages.
-- [ ] **C · After a week of firewall counts:** set the two rules to refuse.
+- [ ] **C · On or after 2026-11-19, a week of firewall counts:** read what
+      the two rules counted (the project's Firewall page in Vercel, filtered
+      by rule), confirm no real visitor comes near either number, then set
+      the two rules to refuse. Staged first, published on Logan's yes.
 
 ### Once Supabase is on Pro and readable
 
