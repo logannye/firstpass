@@ -1,0 +1,76 @@
+# Runs the tests that need no database on every pull request and on every
+# push to main, so a merge is checked by more than the Vercel build.
+#
+# What runs: the unit tier and every tier that drives the exam shell from the
+# file system in a headless browser (geometry, item, driver, labs, panels,
+# flow, sample). The two unit tests that compare the bank with the live
+# database skip themselves here, because no database secret is given to this
+# workflow.
+#
+# What does not run, and why:
+#   - test:web builds the site and signs in against a real Supabase project.
+#     The only one today is production, and its service-role key does not
+#     belong in a workflow that runs on every pull request. It joins when a
+#     second project for tests exists (docs/GO-LIVE.md, section 3).
+#   - test:pixel compares screenshots with captures made on macOS; text is
+#     rasterised differently on Linux.
+name: tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# A newer push to the same branch makes the older run pointless.
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install the browser the tests drive
+        run: npx playwright install --with-deps chromium
+
+      # next-env.d.ts and the route types are generated, not committed.
+      - name: Types
+        run: npx next typegen && npx tsc --noEmit
+
+      - name: Unit
+        run: npm run -s test:unit
+
+      - name: Exam screen geometry
+        run: npm run -s test:geometry
+
+      - name: Question geometry
+        run: npm run -s test:item
+
+      - name: Question behaviour
+        run: npm run -s test:driver
+
+      - name: Lab values
+        run: npm run -s test:labs
+
+      - name: Panels
+        run: npm run -s test:panels
+
+      - name: Launcher and block flow
+        run: npm run -s test:flow
+
+      - name: Sample block
+        run: npm run -s test:sample

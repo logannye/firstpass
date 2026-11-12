@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { AuthShell } from '@/components/site/AuthShell';
 import { ResetForm } from './ResetForm';
 
-export const metadata: Metadata = { title: 'Reset your password' };
+export const metadata: Metadata = { title: 'Reset your password', robots: { index: false, follow: false } };
 
 export default function ForgotPassword() {
   return (

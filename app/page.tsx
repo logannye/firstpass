@@ -1,7 +1,35 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ExamPreview } from '@/components/site/ExamPreview';
 import { BlueprintChart, DayRuler } from '@/components/site/Charts';
 import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
+import { SITE_URL } from '@/lib/site/url';
+
+export const metadata: Metadata = { alternates: { canonical: '/' } };
+
+// What a search engine is told the site is, in the vocabulary it reads
+// (schema.org). Only what is true today: a name, an address and a mark. No
+// price, rating or review is claimed, because there is none.
+const STRUCTURED_DATA = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
+      url: `${SITE_URL}/`,
+      name: 'firstpass',
+      description: 'Step 1 practice on the exam screen.',
+      publisher: { '@id': `${SITE_URL}/#organization` },
+    },
+    {
+      '@type': 'Organization',
+      '@id': `${SITE_URL}/#organization`,
+      name: 'firstpass',
+      url: `${SITE_URL}/`,
+      logo: `${SITE_URL}/icon-512.png`,
+    },
+  ],
+};
 
 const TOOLS: [string, string][] = [
   ['Question list', 'Every question in the block runs down the left edge. Unanswered and marked questions stand out, so you can find them before the clock does.'],
@@ -25,6 +53,12 @@ const lede = 'mt-5 max-w-[58ch] text-lg leading-relaxed text-muted';
 export default function Home() {
   return (
     <>
+      {/* A data block, not a program: nothing here runs. `<` is escaped so no
+          value could ever close the tag. */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA).replace(/</g, '\\u003c') }}
+      />
       <SiteHeader />
 
       <main>

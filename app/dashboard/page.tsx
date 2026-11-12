@@ -4,7 +4,7 @@ import { Disclaimer, buttonPrimary } from '@/components/site/SiteChrome';
 import { Wordmark } from '@/components/site/Wordmark';
 import { createClient } from '@/lib/supabase/server';
 
-export const metadata: Metadata = { title: 'Dashboard' };
+export const metadata: Metadata = { title: 'Dashboard', robots: { index: false, follow: false } };
 
 export default async function Dashboard() {
   const supabase = await createClient();
@@ -34,7 +34,11 @@ export default async function Dashboard() {
           The exam opens on its start screen, where you choose between a full exam day and a single study
           block. If you left a block or an exam day unfinished, it picks up where you stopped.
         </p>
-        <Link href="/exam" className={`${buttonPrimary} mt-8`}>Open the exam</Link>
+        {/* A plain link: /exam is the exam shell, served by a route handler,
+            and not a page the router can move to. As a router link it was
+            fetched ahead of time on every visit here, and that request never
+            finished. */}
+        <a href="/exam" className={`${buttonPrimary} mt-8`}>Open the exam</a>
 
         <dl className="mt-16 grid gap-x-12 gap-y-8 border-t border-rule pt-10 sm:grid-cols-2">
           <div>

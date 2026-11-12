@@ -5,7 +5,7 @@ import { Notice, PasswordField, SubmitButton } from '@/components/site/FormContr
 import { createClient } from '@/lib/supabase/server';
 import { setPassword } from './actions';
 
-export const metadata: Metadata = { title: 'Choose a new password' };
+export const metadata: Metadata = { title: 'Choose a new password', robots: { index: false, follow: false } };
 
 export default async function SetPassword({
   searchParams,

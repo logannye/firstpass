@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { SiteFooter, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
 import { Wordmark } from '@/components/site/Wordmark';
 
-export const metadata: Metadata = { title: 'Page not found' };
+export const metadata: Metadata = { title: 'Page not found', robots: { index: false, follow: false } };
 
 // Shown for any address the site does not have. Without this file a visitor
 // who mistypes an address gets the framework's unstyled page.

@@ -1,0 +1,142 @@
+// What a search engine is given: robots.txt, the sitemap, a canonical address
+// on every page it should list, a refusal on every page it should not, the
+// icons, the manifest and the structured data. All read off the built site.
+//
+// The address in these files is whatever host the build believes is the
+// published one (lib/site/url.ts). The tests do not name it; they hold every
+// file to the SAME one, which is the property that matters: a sitemap on one
+// host and canonical links on another is how a site splits its own ranking.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { BASE } from './server.mjs';
+
+const INDEXED = ['/', '/signup', '/login', '/privacy', '/terms', '/credits'];
+const text = async (path) => (await fetch(BASE + path)).text();
+const canonicalOf = (html) => (html.match(/<link rel="canonical" href="([^"]+)"/) ?? [])[1] ?? null;
+const robotsMetaOf = (html) => (html.match(/<meta name="robots" content="([^"]+)"/) ?? [])[1] ?? null;
+const trimSlash = (url) => url.replace(/\/$/, '');
+
+async function sitemapUrls() {
+  const res = await fetch(BASE + '/sitemap.xml');
+  assert.equal(res.status, 200);
+  assert.match(res.headers.get('content-type') ?? '', /xml/);
+  return [...(await res.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+}
+
+test('robots.txt lets crawlers in, keeps them out of what is behind sign-in, and names the sitemap', async () => {
+  const res = await fetch(BASE + '/robots.txt');
+  assert.equal(res.status, 200);
+  assert.match(res.headers.get('content-type') ?? '', /text\/plain/);
+  const body = await res.text();
+  assert.match(body, /^User-Agent: \*$/mi);
+  assert.match(body, /^Allow: \/$/m);
+  for (const path of ['/api/', '/auth/', '/exam', '/dashboard', '/account']) {
+    assert.match(body, new RegExp(`^Disallow: ${path}$`, 'm'), `robots.txt does not disallow ${path}`);
+  }
+  // The public pages and the sample block must not be shut out by a rule
+  // that was meant for something else.
+  const disallowed = [...body.matchAll(/^Disallow: (.+)$/gm)].map((m) => m[1]);
+  for (const path of [...INDEXED, '/sample', '/sample/index.html']) {
+    const hit = disallowed.find((rule) => path.startsWith(rule));
+    assert.equal(hit, undefined, `${path} is disallowed by "${hit}"`);
+  }
+  const sitemap = (body.match(/^Sitemap: (.+)$/m) ?? [])[1];
+  assert.ok(sitemap, 'robots.txt names no sitemap');
+  assert.equal(new URL(sitemap).pathname, '/sitemap.xml');
+});
+
+test('the sitemap lists exactly the pages meant for search, on one host', async () => {
+  const urls = await sitemapUrls();
+  const origins = new Set(urls.map((u) => new URL(u).origin));
+  assert.equal(origins.size, 1, `the sitemap names ${origins.size} hosts`);
+  assert.deepEqual(urls.map((u) => new URL(u).pathname).sort(), [...INDEXED].sort());
+
+  const robots = await text('/robots.txt');
+  assert.equal(new URL(robots.match(/^Sitemap: (.+)$/m)[1]).origin, [...origins][0],
+    'robots.txt and the sitemap disagree about the host');
+});
+
+for (const path of INDEXED) {
+  test(`${path} names itself as canonical on the sitemap's host and may be indexed`, async () => {
+    const origin = new URL((await sitemapUrls())[0]).origin;
+    const res = await fetch(BASE + path, { redirect: 'manual' });
+    assert.equal(res.status, 200);
+    const html = await res.text();
+    const canonical = canonicalOf(html);
+    assert.ok(canonical, `${path} has no canonical link`);
+    assert.equal(trimSlash(canonical), trimSlash(origin + path));
+    assert.doesNotMatch(robotsMetaOf(html) ?? '', /noindex/);
+    assert.equal(res.headers.get('x-robots-tag'), null);
+  });
+}
+
+for (const path of ['/forgot-password', '/no-such-page']) {
+  test(`${path} asks not to be indexed`, async () => {
+    const html = await text(path);
+    assert.match(robotsMetaOf(html) ?? '', /noindex/, `${path} has no noindex`);
+    assert.equal(canonicalOf(html), null, `${path} claims a canonical address`);
+  });
+}
+
+// Signed out, these answer with a redirect to sign-in. The header has to be
+// on that answer too: it is the only one a crawler ever gets.
+for (const path of ['/exam', '/exam/index.html', '/dashboard', '/account/password', '/api/block', '/auth/callback']) {
+  test(`${path} carries a noindex header`, async () => {
+    const res = await fetch(BASE + path, { redirect: 'manual' });
+    assert.match(res.headers.get('x-robots-tag') ?? '', /noindex/, `${path} (${res.status}) has no X-Robots-Tag`);
+  });
+}
+
+test('the sample block is not kept out of search', async () => {
+  const res = await fetch(BASE + '/sample/index.html');
+  assert.equal(res.status, 200);
+  assert.equal(res.headers.get('x-robots-tag'), null);
+});
+
+test('the icons a browser, a phone and a crawler ask for are served', async () => {
+  for (const [path, type] of [
+    ['/favicon.ico', /image\/(x-icon|vnd\.microsoft\.icon)/],
+    ['/icon.svg', /image\/svg\+xml/],
+    ['/apple-icon.png', /image\/png/],
+    ['/icon-192.png', /image\/png/],
+    ['/icon-512.png', /image\/png/],
+  ]) {
+    const res = await fetch(BASE + path, { redirect: 'manual' });
+    assert.equal(res.status, 200, `${path} returned ${res.status}`);
+    assert.match(res.headers.get('content-type') ?? '', type, `${path} is ${res.headers.get('content-type')}`);
+  }
+  const html = await text('/');
+  assert.match(html, /<link rel="icon" href="\/favicon\.ico/);
+  assert.match(html, /<link rel="apple-touch-icon" href="\/apple-icon\.png/);
+});
+
+test('the manifest is linked, parses, and every icon in it is served', async () => {
+  assert.match(await text('/'), /<link rel="manifest" href="\/manifest\.webmanifest"/);
+  const res = await fetch(BASE + '/manifest.webmanifest');
+  assert.equal(res.status, 200);
+  const manifest = await res.json();
+  assert.equal(manifest.name, 'firstpass');
+  assert.equal(manifest.start_url, '/');
+  assert.ok(manifest.icons.length >= 2);
+  for (const icon of manifest.icons) {
+    const got = await fetch(BASE + icon.src);
+    assert.equal(got.status, 200, `${icon.src} returned ${got.status}`);
+    assert.equal(got.headers.get('content-type'), icon.type);
+  }
+});
+
+test('the landing page describes the site in structured data, and claims nothing it does not have', async () => {
+  const html = await text('/');
+  const block = (html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/) ?? [])[1];
+  assert.ok(block, 'no structured data on the landing page');
+  const data = JSON.parse(block);
+  const origin = new URL((await sitemapUrls())[0]).origin;
+  const byType = Object.fromEntries(data['@graph'].map((node) => [node['@type'], node]));
+  assert.equal(byType.WebSite.name, 'firstpass');
+  assert.equal(trimSlash(byType.WebSite.url), origin);
+  assert.equal(trimSlash(byType.Organization.url), origin);
+  const logo = await fetch(BASE + new URL(byType.Organization.logo).pathname);
+  assert.equal(logo.status, 200, 'the logo named in the structured data is not served');
+  // No rating, review or price exists, so none may be claimed.
+  assert.doesNotMatch(block, /aggregateRating|ratingValue|"review"|"offers"|"price"/);
+});

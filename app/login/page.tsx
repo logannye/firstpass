@@ -7,7 +7,7 @@ import { createClient } from '@/lib/supabase/server';
 import { safeNext } from '@/lib/site/auth';
 import { LoginForm } from './LoginForm';
 
-export const metadata: Metadata = { title: 'Sign in' };
+export const metadata: Metadata = { title: 'Sign in', alternates: { canonical: '/login' } };
 
 export default async function Login({
   searchParams,

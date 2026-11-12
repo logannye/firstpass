@@ -1,6 +1,25 @@
 import type { NextConfig } from 'next';
+import { securityHeaders, shellHeaders, NOINDEX_HEADER } from './lib/site/security-headers';
 
 const nextConfig: NextConfig = {
+  // Response headers. Rules are applied in order and a later rule replaces an
+  // earlier one's header of the same name, so the exam shell's stricter
+  // policy is listed after the site-wide one. test/web/headers.test.mjs reads
+  // them off the built site.
+  async headers() {
+    return [
+      { source: '/:path*', headers: securityHeaders() },
+      { source: '/exam/:path*', headers: [...shellHeaders(), NOINDEX_HEADER] },
+      { source: '/sample/:path*', headers: shellHeaders() },
+      // Nothing behind sign-in, and no step of an emailed link, belongs in a
+      // search result. robots.txt asks crawlers not to fetch these; this
+      // header covers the ones that fetch anyway.
+      { source: '/api/:path*', headers: [NOINDEX_HEADER] },
+      { source: '/auth/:path*', headers: [NOINDEX_HEADER] },
+      { source: '/dashboard/:path*', headers: [NOINDEX_HEADER] },
+      { source: '/account/:path*', headers: [NOINDEX_HEADER] },
+    ];
+  },
   // The exam app is read off disk at request time by app/exam/[[...path]]/route.ts.
   // Next cannot see those reads statically, so they must be traced in explicitly
   // or the files will be missing from the deployed function.

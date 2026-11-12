@@ -5,6 +5,7 @@ import { LEGAL } from '@/lib/site/legal';
 
 export const metadata: Metadata = {
   title: 'Privacy policy',
+  alternates: { canonical: '/privacy' },
   description: 'What firstpass collects when you use it, why, and what you can do about it.',
 };
 

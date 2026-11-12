@@ -4,6 +4,7 @@ import { ContactEmail, LegalPage, type LegalSection } from '@/components/site/Le
 import { LEGAL } from '@/lib/site/legal';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/terms' },
   title: 'Terms of use',
   description: 'The rules for using firstpass, a practice tool for the USMLE Step 1 exam.',
 };
