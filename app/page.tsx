@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { ExamPreview } from '@/components/site/ExamPreview';
 import { BlueprintChart, DayRuler } from '@/components/site/Charts';
 import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
-import facts from '@/lib/site/bank-facts.json';
 
 const TOOLS: [string, string][] = [
   ['Question list', 'Every question in the block runs down the left edge. Unanswered and marked questions stand out, so you can find them before the clock does.'],
@@ -37,8 +36,8 @@ export default function Home() {
             <div className="lg:pb-2">
               <p className="max-w-[46ch] text-lg leading-relaxed text-muted">
                 firstpass rebuilds the Step 1 exam software in your browser, down to the timer, the question
-                list and the lab values panel, and fills it with {facts.total} original questions weighted
-                to the published content outline.
+                list and the lab values panel, and fills it with original questions weighted to the published
+                content outline.
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-2">
                 <Link href="/signup" className={buttonPrimary}>Create account</Link>
@@ -78,7 +77,7 @@ export default function Home() {
         <section id="question-bank" className="scroll-mt-8 bg-mist">
           <div className="mx-auto grid max-w-6xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16 lg:py-28">
             <div>
-              <h2 className={h2}>{facts.total} original questions, weighted like the exam.</h2>
+              <h2 className={h2}>Original questions, weighted like the exam.</h2>
               <p className={lede}>
                 Step 1 publishes how much of the exam comes from each organ system. The bank is built to
                 those ranges, and a 40-question block is dealt to them too, so a block feels like a slice

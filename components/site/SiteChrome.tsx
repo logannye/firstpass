@@ -2,15 +2,15 @@ import Link from 'next/link';
 import { Wordmark } from './Wordmark';
 
 export const buttonPrimary =
-  'inline-flex items-center justify-center rounded-md bg-chrome px-5 py-3 text-base font-semibold text-white ' +
+  'inline-flex items-center justify-center whitespace-nowrap rounded-md bg-chrome px-5 py-3 text-base font-semibold text-white ' +
   'transition-colors hover:bg-chrome-deep disabled:cursor-not-allowed disabled:opacity-60';
 export const buttonQuiet =
-  'inline-flex items-center justify-center rounded-md px-4 py-3 text-base font-semibold text-chrome ' +
+  'inline-flex items-center justify-center whitespace-nowrap rounded-md px-4 py-3 text-base font-semibold text-chrome ' +
   'underline-offset-4 hover:underline';
 
 export function SiteHeader() {
   return (
-    <header className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-5 py-5 sm:px-8">
+    <header className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-5 py-5 sm:gap-6 sm:px-8">
       <Wordmark className="text-chrome" />
       <nav aria-label="Sections" className="hidden items-center gap-8 text-[0.9375rem] text-muted md:flex">
         <a href="#exam-screen" className="hover:text-ink">The exam screen</a>
@@ -18,8 +18,8 @@ export function SiteHeader() {
         <a href="#exam-day" className="hover:text-ink">Exam day</a>
       </nav>
       <div className="flex items-center gap-1 sm:gap-2">
-        <Link href="/login" className={`${buttonQuiet} !px-3 !py-2 text-[0.9375rem]`}>Sign in</Link>
-        <Link href="/signup" className={`${buttonPrimary} !px-4 !py-2 text-[0.9375rem]`}>Create account</Link>
+        <Link href="/login" className={`${buttonQuiet} !px-2 !py-2 text-[0.9375rem] sm:!px-3`}>Sign in</Link>
+        <Link href="/signup" className={`${buttonPrimary} !px-3 !py-2 text-[0.9375rem] sm:!px-4`}>Create account</Link>
       </div>
     </header>
   );
