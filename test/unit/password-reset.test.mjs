@@ -76,6 +76,8 @@ test('the one-minute wait is read from the refusal, and the hourly limit is not 
   assert.equal(waitSeconds('For security purposes, you can only request this after 36 seconds.'), 36);
   assert.equal(waitSeconds('For security purposes, you can only request this after 1 seconds.'), 1);
   assert.equal(waitSeconds('email rate limit exceeded'), null);
+  // A number in some other sentence is not a wait.
+  assert.equal(waitSeconds('Email rate limit exceeded: 2 emails per hour'), null);
   assert.equal(waitSeconds(''), null);
   assert.equal(waitSeconds(undefined), null);
 });
