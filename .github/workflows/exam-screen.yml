@@ -1,0 +1,86 @@
+# The tiers that measure the exam screen against the captured driver, to half
+# a pixel. They are calibrated against captures made with Arial, and they
+# need Arial to mean anything: on a Linux runner the same text is set in a
+# different face, an "A" and a "B" stop being the same width, and four of
+# these tiers fail on a correct page (seen on this repository's first runs).
+# macOS ships Arial, so they run there.
+#
+# A macOS minute is billed as ten on a private repository, so this workflow
+# runs only when something it measures has changed: the exam shell, its
+# styles and scripts, the question data, the captures, or the tests.
+# Everything else is covered by tests.yml on Linux.
+name: exam screen
+
+on:
+  pull_request:
+    paths:
+      - index.html
+      - sample.html
+      - css/**
+      - js/**
+      - data/**
+      - img/**
+      - media/**
+      - reference/**
+      - test/**
+      - package.json
+      - package-lock.json
+      - .github/workflows/exam-screen.yml
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - sample.html
+      - css/**
+      - js/**
+      - data/**
+      - img/**
+      - media/**
+      - reference/**
+      - test/**
+      - package.json
+      - package-lock.json
+      - .github/workflows/exam-screen.yml
+
+concurrency:
+  group: exam-screen-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install the browser the tests drive
+        run: npx playwright install chromium
+
+      # Every tier runs even when an earlier one fails, so one run reports
+      # everything that is broken and not just the first thing.
+      - name: Question geometry
+        if: ${{ !cancelled() }}
+        run: npm run -s test:item
+
+      - name: Question behaviour
+        if: ${{ !cancelled() }}
+        run: npm run -s test:driver
+
+      - name: Lab values
+        if: ${{ !cancelled() }}
+        run: npm run -s test:labs
+
+      - name: Panels
+        if: ${{ !cancelled() }}
+        run: npm run -s test:panels

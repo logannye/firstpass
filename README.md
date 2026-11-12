@@ -401,11 +401,16 @@ rules delete every block, answer and exam day with it.
 
 ## Tests
 
-Every pull request and every push to `main` runs the type check, the unit
-tier and every tier below that needs no database
-(`.github/workflows/tests.yml`). `test:web` and `test:pixel` are run by hand:
-the first signs in against the live database, the second compares screenshots
-made on macOS.
+Two workflows run on GitHub. `.github/workflows/tests.yml` runs on Linux for
+every pull request and every push to `main`: the type check, the unit tier,
+the shell geometry, the launcher flow and the sample block.
+`.github/workflows/exam-screen.yml` runs on macOS, and only when the exam
+screen, its data, the captures or the tests change: `test:item`,
+`test:driver`, `test:labs` and `test:panels`. Those four measure text to half
+a pixel against captures made with Arial, and a Linux runner sets the same
+text in another face. `test:web` and `test:pixel` are run by hand: the first
+signs in against the live database, the second compares screenshots made on
+one particular Mac.
 
 ```bash
 npm test           # unit + shell/item/driver/panel geometry + launcher flow + sample flow

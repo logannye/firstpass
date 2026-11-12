@@ -66,9 +66,11 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
 - [x] **L · The Vercel command-line tool is current** (65.15.0).
 - [x] **The Vercel plan is Pro**, read from the account on 2026-11-12, so
       commercial use is allowed when charging starts.
-- [x] **C · Tests on every pull request.** `.github/workflows/tests.yml`:
-      type check, unit tier, and every tier that needs no database. Rehearsed
-      on a clean clone with no credentials.
+- [x] **C · Tests on every pull request.** Two workflows. `tests.yml`, on
+      Linux, always: type check, unit tier, shell geometry, launcher flow,
+      sample block. `exam-screen.yml`, on macOS, when the exam screen
+      changes: the four tiers that measure text against captures made with
+      Arial, which a Linux runner does not have.
 - [x] **C · Search basics.** `robots.txt`, `sitemap.xml`, a canonical
       address on each of the six indexed pages, `noindex` on the reset page,
       the goodbye page, the 404 and (by header) everything behind sign-in,
