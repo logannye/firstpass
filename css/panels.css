@@ -528,6 +528,30 @@ html.white-on-black #modal .modalButtons button:not(.yesBtn):not(.noBtn):hover {
    container's contents — see js/modals.js. #ElementDisplayFrameID sets an
    explicit display, so [hidden] needs help to win against it. */
 #blockEnded { padding: 60px; text-align: center; flex: 1 1 auto; }
+/* The panel can be taller than the window now that it carries the answer key.
+   Its container is a flex item that would otherwise grow with it and push the
+   footer off the screen, so while the panel is up the container scrolls. */
+#MainContainerID:has(> #blockEnded) { min-height: 0; overflow: auto; }
+
+/* The answer key under the score (js/modals.js's answerKeyMarkup()). Like the
+   panel it sits in, it has no counterpart in the driver. A 40-question block
+   makes 40 rows, which is why the container above scrolls. */
+.answerKey {
+  margin: 26px auto 30px; border-collapse: collapse; text-align: left;
+  max-width: 880px; font-size: .94em;
+}
+.answerKey caption { font-weight: bold; padding-bottom: 8px; }
+.answerKey th, .answerKey td {
+  padding: 5px 16px; border-bottom: 1px solid #bbc; vertical-align: top;
+}
+.answerKey thead th { border-bottom: 1px solid var(--chrome); white-space: nowrap; }
+.answerKey tbody th { text-align: right; font-weight: normal; }
+/* Room for an option's wording, so a two-word answer is not broken in two. */
+.answerKey td:nth-child(2), .answerKey td:nth-child(3) { min-width: 11em; }
+.answerKey td:last-child { white-space: nowrap; }
+.answerKey .keyNone { font-style: italic; }
+.answerKey .keyWrong td:last-child { font-weight: bold; }
+html.white-on-black .answerKey th, html.white-on-black .answerKey td { border-bottom-color: #fff; }
 #ElementDisplayFrameID[hidden] { display: none; }
 
 /* The tab strip is the frame's own <ul>, not the outer driver's larger

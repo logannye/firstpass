@@ -1,6 +1,8 @@
 (function (root) {
   "use strict";
-  var KEY = "step1:session";
+  // The public sample block (js/sample-api.js) names its own key, so that
+  // trying the sample on the same origin cannot overwrite a real block.
+  var KEY = root.S1_STORAGE_KEY || "step1:session";
   var REQUEST_TIMING_KEY = "__s1RequestTiming";
   var questions = [];
   var s = null;

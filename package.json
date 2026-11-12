@@ -7,8 +7,9 @@
     "start": "python3 -m http.server 8123",
     "dev": "next dev",
     "build": "next build",
-    "test": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:driver && npm run test:labs && npm run test:panels && npm run test:flow",
-    "test:all": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:driver && npm run test:labs && npm run test:panels && npm run test:flow && npm run test:pixel && npm run test:web",
+    "social-card": "node tools/social-card.mjs",
+    "test": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:driver && npm run test:labs && npm run test:panels && npm run test:flow && npm run test:sample",
+    "test:all": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:driver && npm run test:labs && npm run test:panels && npm run test:flow && npm run test:sample && npm run test:pixel && npm run test:web",
     "test:unit": "node --env-file-if-exists=.env.local --test test/unit/*.test.mjs",
     "test:geometry": "node --test test/geometry.test.mjs",
     "test:pixel": "node --test test/pixel.test.mjs",
@@ -17,6 +18,7 @@
     "test:labs": "node --test test/labs-driver.test.mjs",
     "test:panels": "node --test test/panel-geometry.test.mjs",
     "test:flow": "node --test test/launcher-flow.test.mjs",
+    "test:sample": "node --test test/sample-flow.test.mjs",
     "test:web": "npm run build && node --env-file-if-exists=.env.local --test-global-setup=./test/web/global-setup.mjs --test test/web/*.test.mjs"
   },
   "devDependencies": {

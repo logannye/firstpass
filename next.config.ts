@@ -19,6 +19,16 @@ const nextConfig: NextConfig = {
       './img/**',
       './media/**',
     ],
+    // The public sample block is the same shell, read off disk the same way,
+    // with its own page and questions and without the exhibits.
+    '/sample/\\[\\[\\.\\.\\.path\\]\\]': [
+      './sample.html',
+      './css/**',
+      './js/**',
+      './data/labvalues.js',
+      './data/step1-spec.js',
+      './data/sample-items.js',
+    ],
     // The API route require()s js/blockplan.js and reads data/step1-spec.js at
     // request time. Next cannot see those reads statically either.
     '/api/block': ['./js/blockplan.js', './data/step1-spec.js'],

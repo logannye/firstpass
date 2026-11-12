@@ -283,7 +283,8 @@ driver does not and dropped rules it draws.
 
 Exam Mode (tutorial, 14 blocks, authorized breaks, authoritative eight-hour
 deadline, resume by phase, no scoring) · Study Mode (10/20/30/40 items and
-end-of-block results) · item/rail navigation · letter-key answers · Mark
+end-of-block score with the answer key) · a public five-question sample block
+at `/sample` · item/rail navigation · letter-key answers · Mark
 Question · button or right-click strikeout · persistent highlights · per-item
 notes · structured prose, tables, and charts · draggable image/audio/video
 gallery with Invert/Contrast/Zoom · Lab Values with search, SI units and four
@@ -293,6 +294,35 @@ Help manual · Exam and Timing overviews · complete/incomplete End Block alerts
 
 Local interaction state persists to `localStorage`; exam phase and timing are
 server-authoritative and restored on reload.
+
+## The public sample block
+
+`/sample` serves the exam shell to a visitor with no account: `sample.html`,
+which is `index.html` with `js/api.js` replaced by `data/sample-items.js` and
+`js/sample-api.js`, and `js/sample.js` added for its start screen and for the
+way to an account on the finished block. Nothing in it calls the server; the
+browser grades the block, and its state lives under its own `localStorage`
+keys, so it cannot collide with a real block.
+
+The five questions were written for the sample and are not in the bank.
+`data/sample-items.js` is public, answers included, which is why nothing from
+`data/questions.js` may be copied into it: `test/unit/sample.test.mjs` fails
+if a sample question shares an id, a stem or an opening with a bank item. The
+route (`app/sample/[[...path]]/route.ts`) can reach the shell's scripts and
+styles, the lab values and the sample questions, and nothing else: not the
+bank, not `img/`, not `media/`.
+
+## The card a shared link shows
+
+`app/opengraph-image.png` and `app/twitter-image.png` are one picture,
+1200 by 630, composed inside the running landing page so that it uses the
+page's own type and its own sample screen. Nothing rebuilds it. After a change
+to the headline, the wordmark or the sample screen on the landing page:
+
+```bash
+npm run dev            # in one terminal
+npm run social-card    # in another
+```
 
 ## What's simplified or not replicated
 
@@ -314,6 +344,10 @@ for research that was never done:
   unseen items run out it reuses its least recently used ones, never within a
   block or in consecutive blocks. On recycled seats the competency mix is not
   repaired, so those blocks can drift from the published competency ranges.
+- **The shell has one layout, the exam's.** On a phone the exam screen and the
+  sample block are the desktop screen scaled down: readable sideways, very
+  small upright. The landing page says so to phone visitors next to the
+  sample link.
 - **Branding and licensed test content are intentionally absent.** The shell
   and interactions are replicated; USMLE/NBME marks and proprietary questions
   are not.
@@ -324,9 +358,9 @@ for research that was never done:
 ## Tests
 
 ```bash
-npm test           # unit + shell/item/driver/panel geometry + launcher flow
+npm test           # unit + shell/item/driver/panel geometry + launcher flow + sample flow
 npm run test:pixel # visual diff against the captured reference
-npm run test:all   # all seven stages, in one command
+npm run test:all   # every stage, in one command
 ```
 
 The shell geometry gate reads its expected values from
@@ -342,6 +376,10 @@ launcher, that a reload resumes, and that all three ways out of a block leave
 no resumable session behind. The unit tests either side of it cannot see any of
 that — a perfect apportionment the launcher never calls passes every one of
 them.
+
+`npm run test:sample` does the same for the public sample block, opened from
+disk: five questions on a 7:30 clock, the score and the answer key, a reload
+that resumes, and not one request leaving the page.
 
 `npm run test:driver` holds the item body to the driver itself. It rebuilds
 the driver's item frame from the stylesheet and DOM captured in

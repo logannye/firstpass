@@ -41,15 +41,28 @@ export default function Home() {
               </p>
               <div className="mt-7 flex flex-wrap items-center gap-2">
                 <Link href="/signup" className={buttonPrimary}>Create account</Link>
-                <Link href="/login" className={buttonQuiet}>Sign in</Link>
+                {/* A plain link: /sample is the exam shell, served by a route
+                    handler, and not a page the router can move to. */}
+                <a href="/sample" className={buttonQuiet}>Try a sample block</a>
               </div>
+              {/* Phones only. The exam shell has one layout, the exam's own,
+                  and a phone held upright shows it very small. */}
+              <p className="mt-3 max-w-[46ch] text-sm leading-relaxed text-muted sm:hidden">
+                The sample block opens the full exam screen, which is sized for a laptop like the exam
+                itself. On a phone, turn it sideways.
+              </p>
             </div>
           </div>
 
           <div className="mt-12 sm:mt-16">
             <ExamPreview />
-            <p className="mt-4 text-sm text-muted">
+            <p className="mt-4 max-w-[70ch] text-sm leading-relaxed text-muted">
               A working sample of the exam screen. Choose an answer, strike one out, or mark the question.
+              To use the whole screen with the clock running,{' '}
+              <a href="/sample" className="font-semibold text-chrome underline underline-offset-4 hover:text-chrome-deep">
+                sit a five-question sample block
+              </a>
+              . It needs no account.
             </p>
           </div>
         </section>
@@ -138,12 +151,17 @@ export default function Home() {
                 Create an account and sit your first block today.
               </p>
             </div>
-            <Link
-              href="/signup"
-              className="inline-flex items-center justify-center rounded-md bg-white px-6 py-3.5 text-base font-semibold text-chrome transition-colors hover:bg-mist"
-            >
-              Create account
-            </Link>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+              <Link
+                href="/signup"
+                className="inline-flex items-center justify-center whitespace-nowrap rounded-md bg-white px-6 py-3.5 text-base font-semibold text-chrome transition-colors hover:bg-mist"
+              >
+                Create account
+              </Link>
+              <a href="/sample" className="whitespace-nowrap text-base font-semibold text-white underline underline-offset-4 hover:text-white/80">
+                Try a sample block
+              </a>
+            </div>
           </div>
         </section>
       </main>

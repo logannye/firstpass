@@ -209,6 +209,18 @@ test('ending a block returns the key, and only then', { skip }, async () => {
   const answered = out.results.find((r) => r.itemId === block.items[0].id);
   assert.equal(answered.chosen, 'A');
   assert.equal(answered.correct, answered.answer === 'A');
+
+  // The answer key prints each option's wording beside its letter, and the
+  // rows come back in the order the block was served: row 7 is item 7.
+  assert.deepEqual(out.results.map((r) => r.itemId), block.items.map((it) => it.id));
+  const wording = Object.fromEntries(block.items.map((it) =>
+    [it.id, Object.fromEntries(it.options.map((o) => [o.label, o.text]))]));
+  for (const r of out.results) {
+    assert.ok(r.answerText, `${r.itemId}: the key has no wording`);
+    assert.equal(r.answerText, wording[r.itemId][r.answer], `${r.itemId}: the key's wording is another option's`);
+    assert.equal(r.chosenText, r.chosen == null ? null : wording[r.itemId][r.chosen]);
+  }
+  assert.equal(answered.chosenText, wording[answered.itemId].A);
 });
 
 test('grading is idempotent', { skip }, async () => {
