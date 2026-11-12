@@ -1,0 +1,172 @@
+// The two pages written to be found in a search: what the Step 1 screen looks
+// like (/step-1-exam-screen) and how the test day runs (/step-1-test-day).
+// docs/POSITIONING.md, "Search", says why they exist. These tests hold what
+// has to stay true of them: the text a search result shows fits, each page is
+// in the sitemap and ends at the sample block and at account creation, the
+// copy keeps to the positioning's limits, and the example day adds up to the
+// exam day firstpass runs. test/web/site.test.mjs reads the built pages.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
+const read = (rel) => readFileSync(join(root, rel), 'utf8');
+const { GUIDES, USMLE_STEP1_MATERIALS, guideMetadata } = await import('../../lib/site/guides.ts');
+const { DAY_PLAN, BLOCK_MINUTES, dayRows } = await import('../../lib/site/day-plan.ts');
+const { INDEXED_PATHS } = await import('../../lib/site/url.ts');
+const { POLICY } = createRequire(import.meta.url)('../../lib/exam/session-core.js');
+
+const pageFile = (guide) => `app${guide.path}/page.tsx`;
+// What a reader can see: comments are not copy.
+const copy = (rel) => read(rel)
+  .replace(/\{\/\*[\s\S]*?\*\/\}/g, ' ')
+  .replace(/\/\*[\s\S]*?\*\//g, ' ')
+  .replace(/^\s*\/\/.*$/gm, '');
+const COPY_FILES = [
+  ...Object.values(GUIDES).map(pageFile),
+  'components/site/Guide.tsx', 'lib/site/guides.ts', 'lib/site/day-plan.ts',
+];
+
+test('each guide has a plain address, a title and a description that fit a results page', () => {
+  for (const [key, guide] of Object.entries(GUIDES)) {
+    assert.match(guide.path, /^\/[a-z0-9-]+$/, `${key}: ${guide.path}`);
+    // The layout appends " | firstpass" to every page's title.
+    const shown = `${guide.title} | firstpass`;
+    assert.ok(shown.length <= 60, `${key}: the title is ${shown.length} characters as shown`);
+    assert.ok(guide.description.length <= 160, `${key}: the description is ${guide.description.length} characters`);
+    assert.ok(guide.description.length >= 110, `${key}: the description leaves most of its line unused`);
+    assert.match(guide.title, /Step 1/, `${key}: the title does not name the exam`);
+    assert.match(guide.description, /USMLE Step 1/, `${key}: the description does not name the exam`);
+  }
+});
+
+test('each guide is a page, names itself as canonical, and is in the sitemap', () => {
+  for (const [key, guide] of Object.entries(GUIDES)) {
+    assert.ok(existsSync(join(root, pageFile(guide))), `${pageFile(guide)} does not exist`);
+    assert.match(read(pageFile(guide)), new RegExp(`^export const generateMetadata = guideMetadata\\(GUIDES\\.${key}\\);$`, 'm'),
+      `${pageFile(guide)} does not take its title, description and canonical address from GUIDES.${key}`);
+    assert.ok(INDEXED_PATHS.includes(guide.path), `${guide.path} is not in the sitemap`);
+  }
+  assert.match(read('lib/site/guides.ts'), /alternates: \{ canonical: guide\.path \}/);
+});
+
+// A page that sets `openGraph` replaces the layout's whole object, and the
+// picture of the site's card goes with it unless it is carried over. The first
+// version of these pages lost it. test/web/site.test.mjs checks the built
+// pages; this is the same rule where every pull request runs it.
+test('a shared link to a guide says what the guide is, and keeps the site’s picture', async () => {
+  const card = { url: new URL('https://firstpass.test/opengraph-image.png'), width: 1200, height: 630, alt: 'the card' };
+  const small = { url: new URL('https://firstpass.test/twitter-image.png'), width: 1200, height: 630, alt: 'the card' };
+  const layout = Promise.resolve({
+    openGraph: { title: { absolute: 'the landing page' }, siteName: 'firstpass', images: [card] },
+    twitter: { card: 'summary_large_image', title: { absolute: 'the landing page' }, images: [small] },
+  });
+  for (const guide of Object.values(GUIDES)) {
+    const meta = await guideMetadata(guide)({}, layout);
+    assert.equal(meta.title, guide.title);
+    assert.equal(meta.description, guide.description);
+    assert.deepEqual(meta.alternates, { canonical: guide.path });
+    assert.deepEqual(meta.openGraph, {
+      title: guide.title, description: guide.description, url: guide.path,
+      siteName: 'firstpass', type: 'article', images: [card],
+    });
+    assert.deepEqual(meta.twitter, {
+      card: 'summary_large_image', title: guide.title, description: guide.description, images: [small],
+    });
+  }
+});
+
+// /sample and /exam are served by route handlers. A router link to either
+// starts a prefetch that never finishes, so the link has to be a plain one.
+test('every guide ends at the sample block and at account creation, under the disclaimer', () => {
+  const frame = read('components/site/Guide.tsx');
+  const closing = frame.slice(frame.lastIndexOf('<section'));
+  assert.match(closing, /<a\s+href="\/sample"/, 'the closing section has no plain link to the sample block');
+  assert.match(closing, /<Link href="\/signup"[^>]*>\s*Create account\s*<\/Link>/, 'the closing section has no Create account link');
+  assert.ok(closing.indexOf('"/sample"') < closing.indexOf('"/signup"'));
+  assert.match(frame, /<SiteFooter \/>/, 'the frame lost the footer, which carries the disclaimer');
+  for (const file of COPY_FILES.filter((f) => f.endsWith('.tsx'))) {
+    assert.doesNotMatch(read(file), /<Link[^>]*href=["'{`]+\/(sample|exam)\b/, `${file} links to the exam shell through the router`);
+  }
+  for (const guide of Object.values(GUIDES)) {
+    assert.match(read(pageFile(guide)), /<GuidePage\b/, `${pageFile(guide)} does not use the shared frame`);
+  }
+});
+
+test('the landing page and the footer link to both guides', () => {
+  for (const file of ['app/page.tsx', 'components/site/SiteChrome.tsx']) {
+    for (const key of Object.keys(GUIDES)) {
+      assert.ok(read(file).includes(`GUIDES.${key}.path`), `${file} does not link to GUIDES.${key}`);
+    }
+  }
+});
+
+// docs/POSITIONING.md, "Where the claim stops" and "Words". A guide is read by
+// someone who has never heard of firstpass, with no one beside it to explain.
+test('the guides keep to the limits of the positioning', () => {
+  const banned = [
+    [/\bofficial(ly)?\b|\bauthori[sz]ed\b|\bendorsed by\b/i, 'a tie to the exam’s owners'],
+    [/\breal (exam )?questions\b|\bactual (exam )?questions\b|\bidentical\b|\brecalls?\b/i, 'the exam’s own questions'],
+    [/\bguarantee|\bpass rates?\b|\bhigher score\b|\bscore (boost|increase)\b|\bimprove your score\b|\bpredicted score\b/i, 'a result'],
+    // `sr-only` and `leading-snug` are class names, not claims.
+    [/#1\b|(?<![-\w])(best|only|leading)(?![-\w])|\bmost (accurate|realistic)\b/i, 'a rank among other products'],
+    [/\bsimulat\w*|\breplicas?\b|\bclones?\b|\bmock\b|\bquiz(zes)?\b/i, 'a word firstpass does not use for itself'],
+    [/\bthousands?\b|\bhundreds?\b|\bstudents (use|trust|love)\b|\btestimonial/i, 'a count or praise'],
+    [/\buworld\b|\bamboss\b|\bkaplan\b|\btruelearn\b|\busmle-?rx\b|\bboards and beyond\b|\bpathoma\b|\bsketchy\b|\banki\b/i, 'another product by name'],
+    [/!(?![=\w(.[-])/, 'an exclamation mark'],
+  ];
+  for (const file of COPY_FILES) {
+    const text = copy(file);
+    for (const [pattern, what] of banned) {
+      assert.doesNotMatch(text, pattern, `${file} has ${what}`);
+    }
+  }
+});
+
+test('the guides send the reader to the exam’s own practice materials too', () => {
+  assert.match(USMLE_STEP1_MATERIALS, /^https:\/\/www\.usmle\.org\//);
+  for (const guide of Object.values(GUIDES)) {
+    assert.ok(read(pageFile(guide)).includes('{USMLE_STEP1_MATERIALS}'), `${pageFile(guide)} does not link to them`);
+  }
+});
+
+// The example on /step-1-test-day is arithmetic on the exam day's own numbers.
+// If the format changes, this is the failure that says the page is out of date.
+test('the example day is the exam day: every block, all of the break time, eight hours', () => {
+  const minute = 60 * 1000;
+  assert.equal(BLOCK_MINUTES * minute, POLICY.blockDurationMs);
+  const sum = (kind) => DAY_PLAN.filter((s) => s.kind === kind).reduce((n, s) => n + (s.kind === 'blocks' ? s.count : s.minutes), 0);
+  assert.equal(sum('blocks'), POLICY.blockCount);
+  assert.equal(sum('break') * minute, POLICY.baseBreakDurationMs);
+  assert.equal(sum('tutorial') * minute, POLICY.tutorialDurationMs);
+  assert.equal(DAY_PLAN[0].kind, 'tutorial', 'the day starts with the tutorial');
+  assert.equal(DAY_PLAN.at(-1).kind, 'blocks', 'a break after the last block would be break time nobody can spend');
+  for (let i = 1; i < DAY_PLAN.length; i++) {
+    assert.notEqual(DAY_PLAN[i].kind, DAY_PLAN[i - 1].kind, `steps ${i} and ${i + 1} are the same kind and should be one step`);
+  }
+
+  const rows = dayRows();
+  assert.equal(rows.length, DAY_PLAN.length + 1);
+  assert.deepEqual(rows[0], { kind: 'tutorial', start: '0:00', what: 'Tutorial, optional', length: '5 minutes', minutes: 5 });
+  assert.deepEqual(rows[1], { kind: 'blocks', start: '0:05', what: 'Blocks 1 and 2', length: '1 hour', minutes: 60 });
+  assert.equal(rows.reduce((n, r) => n + r.minutes, 0) * minute, POLICY.dayDurationMs);
+  assert.deepEqual(rows.at(-2), { kind: 'blocks', start: '7:30', what: `Block ${POLICY.blockCount}`, length: '30 minutes', minutes: 30 });
+  assert.deepEqual(rows.at(-1), { kind: 'end', start: '8:00', what: 'The day ends', length: '', minutes: 0 });
+  assert.equal(new Set(rows.map((r) => r.start)).size, rows.length, 'two steps start at the same time');
+});
+
+test('the page about the test day says the format the exam day runs', () => {
+  const page = copy(pageFile(GUIDES.testDay));
+  const minutes = (ms) => ms / 60000;
+  assert.match(page, new RegExp(`\\['Blocks', '${POLICY.blockCount}'\\]`));
+  assert.match(page, new RegExp(`\\['Length of a block', '${minutes(POLICY.blockDurationMs)} minutes'\\]`));
+  assert.match(page, new RegExp(`'Up to ${POLICY.blockSize}\\.`));
+  assert.match(page, new RegExp(`'At least ${minutes(POLICY.baseBreakDurationMs)} minutes`));
+  assert.match(page, new RegExp(`\\['Tutorial', '${minutes(POLICY.tutorialDurationMs)} minutes, optional'\\]`));
+  assert.match(page, new RegExp(`\\['Length of the day', '${minutes(POLICY.dayDurationMs) / 60} hours'\\]`));
+  // The exam's rule is "up to": a block on the day may hold fewer.
+  assert.match(page, /perBlock="up to 20 questions"/);
+});

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { GUIDES } from '@/lib/site/guides';
 import { Wordmark } from './Wordmark';
 
 export const buttonPrimary =
@@ -38,12 +39,20 @@ export function SiteFooter() {
           <Wordmark className="text-chrome" />
           <Disclaimer className="mt-3 max-w-[62ch] text-sm leading-relaxed text-muted" />
         </div>
-        <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted">
-          <Link href="/login" className="hover:text-ink">Sign in</Link>
-          <Link href="/signup" className="hover:text-ink">Create account</Link>
-          <Link href="/privacy" className="hover:text-ink">Privacy</Link>
-          <Link href="/terms" className="hover:text-ink">Terms</Link>
-          <Link href="/credits" className="hover:text-ink">Image credits</Link>
+        {/* Two rows: the pages written to be read, then the account and the
+            small print. */}
+        <nav aria-label="Footer" className="flex flex-col gap-y-2 text-sm text-muted md:items-end">
+          <div className="flex flex-wrap gap-x-6 gap-y-2">
+            <Link href={GUIDES.examScreen.path} className="hover:text-ink">{GUIDES.examScreen.short}</Link>
+            <Link href={GUIDES.testDay.path} className="hover:text-ink">{GUIDES.testDay.short}</Link>
+          </div>
+          <div className="flex flex-wrap gap-x-6 gap-y-2">
+            <Link href="/login" className="hover:text-ink">Sign in</Link>
+            <Link href="/signup" className="hover:text-ink">Create account</Link>
+            <Link href="/privacy" className="hover:text-ink">Privacy</Link>
+            <Link href="/terms" className="hover:text-ink">Terms</Link>
+            <Link href="/credits" className="hover:text-ink">Image credits</Link>
+          </div>
         </nav>
       </div>
     </footer>

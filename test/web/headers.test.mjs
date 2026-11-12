@@ -13,7 +13,7 @@ const directives = (csp) => Object.fromEntries((csp ?? '').split(';').map((d) =>
 
 const head = (path) => fetch(BASE + path, { redirect: 'manual' });
 
-const SITE_PAGES = ['/', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits', '/no-such-page'];
+const SITE_PAGES = ['/', '/step-1-exam-screen', '/step-1-test-day', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits', '/no-such-page'];
 const SHELL = ['/sample/index.html', '/sample/js/app.js', '/sample/css/tokens.css'];
 // Signed out, these redirect. The headers belong on the redirect as well.
 const GATED = ['/exam', '/exam/index.html', '/dashboard', '/api/block'];

@@ -10,7 +10,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { BASE } from './server.mjs';
 
-const INDEXED = ['/', '/signup', '/login', '/privacy', '/terms', '/credits'];
+const INDEXED = ['/', '/step-1-exam-screen', '/step-1-test-day', '/signup', '/login', '/privacy', '/terms', '/credits'];
 const text = async (path) => (await fetch(BASE + path)).text();
 const canonicalOf = (html) => (html.match(/<link rel="canonical" href="([^"]+)"/) ?? [])[1] ?? null;
 const robotsMetaOf = (html) => (html.match(/<meta name="robots" content="([^"]+)"/) ?? [])[1] ?? null;

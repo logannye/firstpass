@@ -326,6 +326,18 @@ social card all read them from there, and `test/unit/positioning.test.mjs`
 fails if one of those retypes a line, if a line outgrows a search result, or
 if the landing page loses the section that says what the site is not.
 
+Two pages are written for what students search for before the exam:
+`/step-1-exam-screen` (what the screen looks like, tool by tool) and
+`/step-1-test-day` (how the day runs, hour by hour). Their addresses, titles
+and descriptions are in `lib/site/guides.ts`. They share one frame,
+`components/site/Guide.tsx`, which ends every guide at the sample block and
+at account creation, and the example day on the second page is data,
+`lib/site/day-plan.ts`. Each statement they make about the exam was checked
+against `docs/STEP1-BLUEPRINT.md` or a page the USMLE publishes, and the pull
+request that added them lists the source of each one; a new statement gets
+the same check or is left out. `test/unit/guides.test.mjs` holds the pages to
+the positioning's limits and the example day to the exam day's own numbers.
+
 An account is made on the landing page itself: the sign-up form
 (`app/signup/SignupForm.tsx`) is in the first screen, and `/signup` shows the
 same form on its own. `test/web/landing-signup.test.mjs` creates an account
@@ -390,8 +402,9 @@ canonical link, the structured data on the landing page and the address of
 the social card are all built from it, so moving the domain moves all of them
 at the next production build.
 
-Six pages are meant to be found and are in the sitemap: `/`, `/signup`,
-`/login`, `/privacy`, `/terms`, `/credits`. Everything behind sign-in answers
+Eight pages are meant to be found and are in the sitemap: `/`,
+`/step-1-exam-screen`, `/step-1-test-day`, `/signup`, `/login`, `/privacy`,
+`/terms`, `/credits`. Everything behind sign-in answers
 with `X-Robots-Tag: noindex`, and the pages nobody should land on from a
 search (the password reset, the goodbye page, the 404) say `noindex`
 themselves. `/sample` may be crawled.
