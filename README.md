@@ -438,6 +438,57 @@ An account is deleted by its owner at `/account/delete`, after typing its
 email address. The action deletes the sign-in record, and the database's own
 rules delete every block, answer and exam day with it.
 
+## Resetting a password
+
+One address, `/forgot-password`, and three screens. Which one a visitor sees
+is decided on the server from what they arrive with
+(`app/forgot-password/page.tsx`):
+
+- **An email address.** The sign-in service emails a code. It answers the
+  same for an address with no account, so the screen cannot be used to find
+  out who has one.
+- **The code and a new password, in one form.** A cookie (`fp_reset`, one
+  hour, holding the address that asked) keeps the visitor on this screen
+  across a reload. It is the only cookie the site sets for itself, the
+  privacy policy says so, and `test/unit/legal.test.mjs` holds the two
+  together. The code is eight digits and lasts an hour; typed with a space
+  or a hyphen in it, it is read as its digits.
+- **A new password alone**, for the link in the email
+  (`/forgot-password?token_hash=…`). The link opens in any browser, on any
+  device. Opening it redeems nothing: the token is spent when the form is
+  sent, so a mail scanner that fetches the link first leaves it working.
+
+Either way the token is redeemed, the password is saved and the account is
+signed in, in one step (`app/forgot-password/actions.ts`), and the dashboard
+says "Your password has been changed." Saving a password ends the account's
+other sessions at the sign-in service. A browser that was signed in is
+turned away at once by the pages that ask the service who it is, which are
+the dashboard and the account pages. The token it already holds still passes
+the first gate (`proxy.ts`), which checks a signature and asks nobody, until
+that token runs out. A signed-in account changes its password at
+`/account/password`, with one field.
+
+The email is `supabase/templates/recovery.html`, registered with its subject
+in `supabase/config.toml`. Its link is built on the project's site address,
+so the two have to agree, and `test/unit/password-reset.test.mjs` holds them
+to each other and to the pages. Neither takes effect until the settings are
+applied to the live project; `docs/GO-LIVE.md` says where that stands. Until
+then the sign-in service sends its own default email, which has no code and
+whose link comes back through `/auth/callback` and finishes only in the
+browser that asked for it. That route is kept for an email of that kind.
+
+Two limits belong to the sign-in service, not to the site. It will not email
+one address twice in a minute: the page says a code was just sent and how
+long to wait. And its built-in sender allows two emails an hour for the whole
+project: past that, the page says to try again in an hour. The two refusals
+carry the same error code and differ only in their sentence
+(`lib/site/reset.ts`).
+
+`test/web/password-reset.test.mjs` takes all of it through a browser and
+sends no email. Codes and link tokens for its test accounts are made through
+the sign-in service's admin interface, which hands back what an email would
+have carried, so a run costs none of the two an hour.
+
 ## Tests
 
 Two workflows run on GitHub. `.github/workflows/tests.yml` runs on Linux for
@@ -449,7 +500,9 @@ screen, its data, the captures or the tests change: `test:item`,
 a pixel against captures made with Arial, and a Linux runner sets the same
 text in another face. `test:web` and `test:pixel` are run by hand: the first
 signs in against the live database, the second compares screenshots made on
-one particular Mac.
+one particular Mac. `test:web` serves the built site on port 3100; a second
+checkout of the repository on the same machine runs it on a port of its own
+with `WEB_TEST_PORT=3180 npm run test:web`.
 
 ```bash
 npm test           # unit + shell/item/driver/panel geometry + launcher flow + sample flow

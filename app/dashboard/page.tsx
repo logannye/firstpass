@@ -1,13 +1,19 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
+import { Notice } from '@/components/site/FormControls';
 import { Disclaimer, buttonPrimary } from '@/components/site/SiteChrome';
 import { Wordmark } from '@/components/site/Wordmark';
 import { createClient } from '@/lib/supabase/server';
 
 export const metadata: Metadata = { title: 'Dashboard', robots: { index: false, follow: false } };
 
-export default async function Dashboard() {
+export default async function Dashboard({
+  searchParams,
+}: {
+  searchParams: Promise<{ notice?: string }>;
+}) {
+  const { notice } = await searchParams;
   const supabase = await createClient();
   const { data } = await supabase.auth.getUser();
   // proxy.ts lets a request through on a token whose signature is good, and a
@@ -32,6 +38,12 @@ export default async function Dashboard() {
       </header>
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-5 py-14 sm:px-8 sm:py-20">
+        {/* Where a password reset or change ends: the answer to "did that work?" */}
+        {notice === 'password-changed' && (
+          <div className="mb-10 max-w-[56ch]">
+            <Notice tone="info">Your password has been changed.</Notice>
+          </div>
+        )}
         <h1 className="font-display text-[2.5rem] font-medium leading-[1.08] tracking-[-0.015em] text-ink sm:text-5xl">
           Ready when you are.
         </h1>

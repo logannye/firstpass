@@ -12,9 +12,9 @@ export const metadata: Metadata = { title: 'Sign in', alternates: { canonical: '
 export default async function Login({
   searchParams,
 }: {
-  searchParams: Promise<{ error?: string; notice?: string; next?: string }>;
+  searchParams: Promise<{ error?: string; next?: string }>;
 }) {
-  const { error, notice, next: rawNext } = await searchParams;
+  const { error, next: rawNext } = await searchParams;
   const next = safeNext(rawNext);
 
   const supabase = await createClient();
@@ -29,15 +29,8 @@ export default async function Login({
       {error === 'link' && (
         <div className="mb-5">
           <Notice tone="info">
-            That link has already been used or has expired. Sign in with your password, or{' '}
-            <Link href="/forgot-password" className="font-semibold text-chrome underline">reset it</Link> to get a new link.
-          </Notice>
-        </div>
-      )}
-      {notice === 'confirm' && (
-        <div className="mb-5">
-          <Notice tone="info">
-            Sign in to continue. If you just confirmed your email, your account is ready.
+            That link has expired or has already been used. Sign in with your password, or{' '}
+            <Link href="/forgot-password" className="font-semibold text-chrome underline">reset it</Link> to get a new code.
           </Notice>
         </div>
       )}

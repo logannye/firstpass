@@ -92,8 +92,10 @@ test('"no advertising, no analytics trackers" matches the dependencies and the p
 });
 
 test('"one cookie that lasts up to an hour" matches the reset cookie, the only one the site sets itself', () => {
-  says(PRIVACY, /one cookie that lasts up to an hour after you ask for a password reset/, 'the reset cookie');
-  assert.match(read('app/forgot-password/actions.ts'), /\.set\(NEXT_COOKIE,[\s\S]{0,160}maxAge: 60 \* 60,/);
+  says(PRIVACY, /one cookie that lasts up to an hour after you ask for a password reset\. It holds the email address you entered, so the page can check the code we email you/,
+    'the reset cookie, and what is in it');
+  // What it holds, and for how long.
+  assert.match(read('app/forgot-password/actions.ts'), /\.set\(RESET_COOKIE, email, \{[\s\S]{0,160}maxAge: 60 \* 60,/);
   const setters = ['app', 'lib'].flatMap(function walk(dir) {
     return readdirSync(join(root, dir), { withFileTypes: true }).flatMap((e) =>
       e.isDirectory() ? walk(join(dir, e.name)) : /\.tsx?$/.test(e.name) && /cookies\(\)\)\.set\(|document\.cookie\s*=/.test(read(join(dir, e.name))) ? [join(dir, e.name)] : []);

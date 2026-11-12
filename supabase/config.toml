@@ -277,6 +277,17 @@ otp_expiry = 3600
 # subject = "You have been invited"
 # content_path = "./supabase/templates/invite.html"
 
+# The password-reset email. It carries a code to type on the page that asked
+# for it, and a link the reset page redeems itself (app/forgot-password), so
+# the link opens in any browser and a mail scanner that fetches it does not use
+# it up. Supabase's default email has neither: its link only finishes in the
+# browser that asked. test/unit/password-reset.test.mjs holds this file and the
+# pages to each other. The path is relative to the repository, not to this
+# directory.
+[auth.email.template.recovery]
+subject = "Reset your firstpass password"
+content_path = "./supabase/templates/recovery.html"
+
 # Uncomment to customize notification email template
 # [auth.email.notification.password_changed]
 # enabled = true

@@ -6,7 +6,9 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
-const PORT = 3100;
+// 3100 unless WEB_TEST_PORT says otherwise. Two checkouts of the repository
+// on one machine each need a port of their own to run this tier at once.
+const PORT = Number(process.env.WEB_TEST_PORT) || 3100;
 export const BASE = `http://127.0.0.1:${PORT}`;
 
 let proc = null;
