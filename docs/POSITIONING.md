@@ -190,8 +190,13 @@ of them require it, and all of them notice.
 
 ### Email
 
-Nothing sends email for firstpass yet except the password reset. When it
-does, the first message a new account gets:
+Nothing sends email for firstpass yet except the password reset. Its words
+are in `supabase/templates/recovery.html`: what to do, in the order to do
+it, what happens if the reader did nothing, and the independence sentence.
+It carries no line of the position: someone locked out of their account
+needs the way back in and nothing else.
+
+When there is more email, the first message a new account gets:
 
 > **Subject:** Your first block is ready
 >

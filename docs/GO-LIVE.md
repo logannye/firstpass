@@ -4,8 +4,9 @@ What has to be true before firstpass is public, findable and ready for
 strangers to sign up, in the order it should be done. First written from an
 audit of the repository, the live site and the hosting accounts on
 2026-11-12, and updated the same day after the first batch of work was
-merged and checked on the live site, and again after the landing page was
-rebuilt around sign-up and the test-day positioning.
+merged and checked on the live site, again after the landing page was
+rebuilt around sign-up and the test-day positioning, and again after the
+password reset was rebuilt.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -111,9 +112,8 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       sign-in on each page behind it. A real browser sat the whole sample
       block on the domain with nothing refused by the security policy. The
       production gate passes, 13 of 13, on the domain and on the old address.
-      Not yet tried on the live domain: sign-up, a signed-in block, a
-      password reset, and deleting an account. They wait for the settings
-      push below.
+      Not tried in that check: sign-up, a signed-in block, a password reset,
+      and deleting an account.
 - [x] **L+C · Two firewall rules are published** (2026-11-12), and they only
       count. "Sign-in form attempts": 20 form posts a minute per address to
       sign-in, sign-up or password reset. "New blocks and exam days": 30
@@ -129,26 +129,58 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       live domain after the deployment, signed out and without typing
       anything: the headline, the form in view on a laptop and its first
       field on a phone, the new social card, and the production gate, 13 of
-      13. Still not tried on the live domain: creating an account there. The
-      tests create one from a local build against the same database.
+      13. Logan then created an account on the live domain (2026-11-12), and
+      it worked.
 - [x] **L+C · The sign-up rule counts the landing page too** (published
       2026-11-12 on Logan's yes). An account made on the landing page is a
       form post to `/`, so `/` was added to the paths of "Sign-in form
       attempts", beside `/login`, `/signup` and `/forgot-password`. The
       number is unchanged and the rule still only counts.
+- [x] **C · The password reset is rebuilt** (pull request #33). What was
+      wrong, measured on 2026-11-12 with no setting changed: a reset asked
+      for on `firstpassmd.com` sends Supabase's stock email, from "Supabase
+      Auth", with no code in it, and its link ends on the old address's
+      front page. Wherever it returns, that link can finish only in the
+      browser that asked for it, and it is spent by whatever opens it first.
+      Now the reset is one page, `/forgot-password`: an email address, then
+      the code from the email and the new password in one form, and the
+      account opens. The email also carries a link, which opens in any
+      browser and is not spent by being opened. `README.md`, "Resetting a
+      password", says how it works and how it is tested. **On the domain it
+      works only after the settings step below**, which is why that step is
+      first.
 
 ## Logan, next
 
 In the order that unblocks the most.
 
-- [ ] **L · Say yes to the Supabase settings push.** Three values in
-      `supabase/config.toml`, already edited on `main` and NOT yet
-      applied: the site address becomes `https://firstpassmd.com`, its
-      `/auth/callback` joins the allowed return addresses (the old one stays),
-      and the password minimum goes from 6 to 12. Until this is applied, **a
-      password reset asked for on `firstpassmd.com` does not complete**; on
-      the old address it still does. `supabase config push` has no preview,
-      which is why it waits for a yes.
+- [ ] **L · Say yes to the sign-in settings, once pull request #33 is
+      merged and deployed.** Four things are written in
+      `supabase/config.toml` and NOT yet applied to the live project:
+      the site address becomes `https://firstpassmd.com` (it is still the
+      old `vercel.app` address); the domain's `/auth/callback` joins the
+      allowed return addresses (the old one stays); the password minimum
+      goes from 6 to 12; and the reset email gets its subject, "Reset your
+      firstpass password", and its body, `supabase/templates/recovery.html`.
+      Until they are applied, **a password reset asked for on
+      `firstpassmd.com` cannot finish**. The order matters: applied before
+      the new page is live, the email would carry a code and a link the old
+      page cannot use.
+      There are two ways to apply them. Claude runs `supabase config push`.
+      It has no preview and takes silence for a yes, so it is run at a real
+      terminal prompt: first answering no to every section, to read the
+      differences it lists, then yes to the sign-in section alone, and only
+      if those differences are the four above. Or Logan sets the four by
+      hand in the Supabase dashboard, under Authentication: the site URL and
+      the redirect URLs, the email provider's minimum password length, and
+      the "Reset Password" email's subject and body.
+      One thing is not known until it is tried: whether Supabase's built-in
+      sender uses a template of ours. If the next reset email is still the
+      stock one, its link is meant to finish the reset in the browser that
+      asked, through the old route (`/auth/callback`), which is kept for
+      exactly this. That route's last step is the one part of the reset not
+      yet run with a real email, so it is the first thing to try if this
+      happens. The code would then wait for email from the domain.
 - [ ] **L · Move Supabase to the Pro plan.** Ends the weekly pause, adds
       daily backups, and unlocks the leaked-password check.
 - [ ] **L · Set up a mailbox for `support@firstpassmd.com`:** Google
@@ -172,9 +204,19 @@ In the order that unblocks the most.
 
 ### As soon as the items above allow
 
-- [ ] **C · After the settings push:** make `firstpass-ashen.vercel.app`
-      redirect to the domain, then sign up, reset a password and delete the
-      account on the domain.
+- [ ] **C · After the settings are applied, one real reset email.** Asked
+      for from a local build against the live sign-in service, sent to a
+      test inbox: read the sender, the subject and the body, type the code,
+      and open the link in a second browser. Claude does not type a password
+      into the live site, so this is as close as it gets. It costs one of
+      the two emails the built-in sender allows in an hour.
+- [ ] **L · Then reset your own password once on `firstpassmd.com`.** A
+      minute's work, and the only check made on the domain itself. While
+      there, make a throwaway account and delete it: deleting an account has
+      not been tried on the domain either.
+- [ ] **C · Then make `firstpass-ashen.vercel.app` redirect to the domain.**
+      Not before: until the settings are applied, the old address is the
+      only one where a reset can finish.
 - [ ] **C · After the mailbox:** `/.well-known/security.txt`, and the
       support address in the legal pages.
 - [ ] **C · On or after 2026-11-19, a week of firewall counts:** read what
@@ -208,8 +250,12 @@ In the order that unblocks the most.
 ### Once the vendor accounts exist
 
 - [ ] **C · Email from the domain.** Resend with SPF, DKIM and DMARC records;
-      Supabase sending through it; the hourly cap raised; confirmation,
-      reset and change-of-address emails rewritten in firstpass's voice.
+      Supabase sending through it; the hourly cap raised; the confirmation
+      and change-of-address emails written in firstpass's voice, as the
+      reset email already is; and Supabase's "your password was changed"
+      notice switched on, so the owner of an account hears about a reset
+      they did not make. That notice waits for this item because each one
+      is an email, and the built-in sender allows two an hour.
 - [ ] **C · Turn on email confirmation**, with a "check your inbox" screen
       and a resend link, tested end to end with a real inbox.
 - [ ] **C · Change my email address**, on the account pages. It waits for
@@ -232,9 +278,11 @@ In the order that unblocks the most.
 
 ## The day itself
 
-- [ ] **C · One full pass on the live domain with a new address:** sign up,
-      confirm by email, sit a block, read the answer key, sign out, reset the
-      password, delete the account. Then the production gate.
+- [ ] **L+C · One full pass on the live domain with a new address:** sign
+      up, confirm by email, sit a block, read the answer key, sign out, reset
+      the password, delete the account. Logan types, because Claude does not
+      enter a password on the live site; Claude reads each step's side of it
+      in the logs. Then the production gate.
 - [ ] **C · Check a shared link** in a real post preview, and the page in
       Google's rich results test.
 - [ ] **C · A short runbook in this folder:** how to roll back a deployment,
@@ -246,7 +294,14 @@ In the order that unblocks the most.
 - **Sign-up does not verify the email address.** A mistyped address makes an
   account whose password can never be reset. Fixed by email from the domain.
 - **Email comes from Supabase's shared sender, capped at 2 an hour** for the
-  whole project.
+  whole project. The third person to ask for a password reset in an hour is
+  told "We have sent as many emails as we can for now. Try again in an
+  hour." The sender's name is "Supabase Auth". Supabase's own documentation
+  calls this sender unfit for production and says it delivers only to a
+  project's own team; on 2026-11-12 it delivered to outside addresses,
+  which is not a promise that it will tomorrow.
+- **Nobody is told when their password changes.** See "Email from the
+  domain".
 - **No bot check** on sign-up, sign-in or reset, and sign-up can be called at
   Supabase directly, around the site and its firewall.
 - **The database is on Supabase's free tier:** it pauses after a week without
