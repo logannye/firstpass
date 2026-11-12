@@ -1,0 +1,303 @@
+// Resetting a password, in a real browser against the real sign-in service.
+//
+// Someone who has forgotten their password is already having a bad day, so
+// the way back in is held to the same standard as creating the account: the
+// fewest steps, on whatever device the email is read on, and a plain sentence
+// whenever something does not work.
+//
+// NO EMAIL IS SENT BY THIS FILE. The built-in sender allows the whole site
+// two emails an hour, and a test must not spend them. Three facts about the
+// sign-in service, measured on 2026-11-12, make that possible:
+//   - a reset asked for an address with no account is answered the same as
+//     any other, and nothing is sent;
+//   - the admin interface hands back the code and the link token an email
+//     would have carried, without sending one;
+//   - once a code exists for an address, the service refuses to send that
+//     address another for one minute.
+// The accounts are this tier's own (see TEST_ACCOUNT in session.mjs). Two are
+// made and deleted on every run; two are kept between runs.
+import { test, before, after } from 'node:test';
+import assert from 'node:assert/strict';
+import { randomBytes } from 'node:crypto';
+import { chromium } from 'playwright';
+import { BASE } from './server.mjs';
+import { haveEnv, sessionFor, TEST_ACCOUNT } from './session.mjs';
+
+const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL;
+const SRK = process.env.SUPABASE_SERVICE_ROLE_KEY;
+const skip = !haveEnv && 'Supabase env not set';
+const admin = (path, init = {}) => fetch(`${URL_}/auth/v1/admin/${path}`, {
+  ...init, headers: { apikey: SRK, Authorization: `Bearer ${SRK}`, 'Content-Type': 'application/json' },
+});
+
+// Kept between runs, each used by one test here and by no other file.
+const KEPT = 'firstpass-reset-test@mailinator.com';
+const SIGNED_IN = 'firstpass-password-test@mailinator.com';
+const throwaway = (kind) => `firstpass-reset-${kind}-${Date.now().toString(36)}-test@mailinator.com`;
+// A password nobody chose and nobody keeps.
+const newPassword = () => randomBytes(18).toString('base64url');
+const literal = (text) => new RegExp(text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+
+async function createAccount(email) {
+  assert.match(email, TEST_ACCOUNT, `refusing to create ${email}: not a test account`);
+  const res = await admin('users', { method: 'POST', body: JSON.stringify({ email, email_confirm: true }) });
+  const body = await res.json().catch(() => ({}));
+  if (res.ok) return body.id;
+  assert.match(JSON.stringify(body), /already|exists|registered/i, `could not create ${email}: ${res.status} ${JSON.stringify(body).slice(0, 160)}`);
+  const users = await admin('users?per_page=1000').then((r) => r.json());
+  return (users.users ?? []).find((u) => u.email === email).id;
+}
+async function deleteAccount(email, id) {
+  assert.match(email, TEST_ACCOUNT, `refusing to delete ${email}: not a test account`);
+  const res = await admin(`users/${id}`, { method: 'DELETE' });
+  assert.ok(res.ok, `could not delete ${email}: ${res.status}`);
+}
+// What a reset email for this account would carry: the code to type, and the
+// token its link is built on. Asking for them sends nothing.
+async function mintReset(email) {
+  const res = await admin('generate_link', { method: 'POST', body: JSON.stringify({ type: 'recovery', email }) });
+  const body = await res.json().catch(() => ({}));
+  const made = body.properties ?? body;
+  assert.ok(made.email_otp && made.hashed_token, `could not mint a reset for ${email}: ${res.status} ${JSON.stringify(body).slice(0, 200)}`);
+  return { code: made.email_otp, tokenHash: made.hashed_token };
+}
+
+let browser;
+before(async () => { browser = await chromium.launch(); });
+after(async () => { await browser.close(); });
+
+async function visitor(cookieHeader = '') {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  if (cookieHeader) {
+    await context.addCookies(cookieHeader.split('; ').map((pair) => {
+      const at = pair.indexOf('=');
+      return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
+    }));
+  }
+  return { context, page: await context.newPage() };
+}
+const title = (page, name) => page.getByRole('heading', { level: 1, name });
+const CHANGED = BASE + '/dashboard?notice=password-changed';
+
+// The proof that a reset did what it said: in a browser that knows nothing,
+// the address and the new password open the account.
+async function signsInWith(email, password) {
+  const { context, page } = await visitor();
+  try {
+    await page.goto(BASE + '/login');
+    await page.getByLabel('Email', { exact: true }).fill(email);
+    await page.getByLabel('Password', { exact: true }).fill(password);
+    await page.getByRole('button', { name: 'Sign in' }).click();
+    await page.waitForURL(BASE + '/dashboard');
+    assert.match(await page.innerText('body'), literal(email));
+  } finally { await context.close(); }
+}
+
+test('by code: ask, type the code and a new password on the same page, and the account opens', { skip }, async () => {
+  const email = throwaway('code');
+  const { context, page } = await visitor();
+  let id = null;
+  try {
+    await page.goto(BASE + '/forgot-password');
+    await title(page, 'Reset your password').waitFor();
+    await page.getByLabel('Email', { exact: true }).fill(email);
+    await page.getByRole('button', { name: 'Email me a code' }).click();
+
+    // The same page now asks for the code. The address is on the page and
+    // not in the address bar, and a reload does not lose the place.
+    await title(page, 'Check your email').waitFor();
+    assert.match(await page.innerText('main'), literal(email));
+    assert.equal(page.url(), BASE + '/forgot-password');
+    await page.reload();
+    await title(page, 'Check your email').waitFor();
+    assert.match(await page.innerText('main'), literal(email));
+
+    // Asking again is answered on the same page. With no account behind the
+    // address the sign-in service accepts the request and sends nothing.
+    await page.getByRole('button', { name: 'Send a new code' }).click();
+    const resent = page.locator('#send-again [role="status"]');
+    await resent.waitFor();
+    assert.equal(await resent.innerText(), 'A new code is on its way. The earlier one no longer works.');
+
+    // The address had no account when it asked, so nothing was sent. Now it
+    // has one, and the code an email would have carried.
+    id = await createAccount(email);
+    const { code } = await mintReset(email);
+    const password = newPassword();
+    const codeField = page.getByLabel('Code from the email');
+    const passwordField = page.getByLabel('New password');
+    const save = page.getByRole('button', { name: 'Save new password' });
+
+    // A wrong code is explained, and costs nothing that was typed.
+    const wrong = String((Number(code) + 1) % 10 ** code.length).padStart(code.length, '0');
+    await codeField.fill(wrong);
+    await passwordField.fill(password);
+    await save.click();
+    const alert = page.locator('#enter-code [role="alert"]');
+    await alert.waitFor();
+    assert.match(await alert.innerText(), /^That code did not work\. Check it against the email and try again, or send a new code\./);
+    assert.equal(await codeField.inputValue(), wrong, 'the code was cleared by the error');
+    assert.equal(await passwordField.inputValue(), password, 'the password was cleared by the error');
+    assert.equal(page.url(), BASE + '/forgot-password');
+
+    // The right one, spaced the way it might be copied out of an email.
+    await codeField.fill(` ${code.slice(0, 4)} ${code.slice(4)} `);
+    await save.click();
+    await page.waitForURL(CHANGED);
+    assert.equal(await page.innerText('main [role="status"]'), 'Your password has been changed.');
+    assert.match(await page.innerText('body'), literal(email));
+
+    // Done: the reset page has forgotten the address.
+    await page.goto(BASE + '/forgot-password');
+    await title(page, 'Reset your password').waitFor();
+    assert.equal(await page.getByLabel('Email', { exact: true }).inputValue(), '');
+
+    await signsInWith(email, password);
+  } finally {
+    await context.close();
+    if (id) await deleteAccount(email, id);
+  }
+});
+
+test('by the emailed link: any browser, one field, and opening the link does not use it up', { skip }, async () => {
+  const email = throwaway('link');
+  const id = await createAccount(email);
+  try {
+    const { tokenHash } = await mintReset(email);
+    const link = `${BASE}/forgot-password?token_hash=${tokenHash}`;
+
+    // What a mail scanner does before the reader ever sees the email: it
+    // asks for the link, and sends nothing back.
+    for (const visit of [1, 2]) {
+      const res = await fetch(link, { redirect: 'manual' });
+      assert.equal(res.status, 200, `scanner visit ${visit} got ${res.status}`);
+    }
+
+    // A browser that never asked for the reset: a phone, say, when the reset
+    // was asked for on a laptop.
+    const password = newPassword();
+    const reader = await visitor();
+    try {
+      await reader.page.goto(link);
+      await title(reader.page, 'Choose a new password').waitFor();
+      assert.equal(await reader.page.locator('main input:not([type="hidden"])').count(), 1,
+        'the link asks for more than a new password');
+      await reader.page.getByLabel('New password').fill(password);
+      await reader.page.getByRole('button', { name: 'Save new password' }).click();
+      await reader.page.waitForURL(CHANGED);
+      assert.equal(await reader.page.innerText('main [role="status"]'), 'Your password has been changed.');
+      assert.match(await reader.page.innerText('body'), literal(email));
+    } finally { await reader.context.close(); }
+    await signsInWith(email, password);
+
+    // The link works once. Used again, it says so and offers a new one, and
+    // the password stays as the first use left it.
+    const again = await visitor();
+    try {
+      await again.page.goto(link);
+      await again.page.getByLabel('New password').fill(newPassword());
+      await again.page.getByRole('button', { name: 'Save new password' }).click();
+      await again.page.waitForURL(BASE + '/forgot-password?expired=1');
+      assert.equal(await again.page.innerText('main [role="status"]'),
+        'That code or link has expired, or has already been used. Enter your email and we will send a new one.');
+      await title(again.page, 'Reset your password').waitFor();
+      assert.equal(await again.page.getByLabel('Email', { exact: true }).count(), 1);
+    } finally { await again.context.close(); }
+    await signsInWith(email, password);
+  } finally {
+    await deleteAccount(email, id);
+  }
+});
+
+test('asking twice within a minute sends nothing new, says so, and still shows where the code goes', { skip }, async () => {
+  await createAccount(KEPT);
+  const { context, page } = await visitor();
+  try {
+    // A code made a moment ago. For the next minute the sign-in service will
+    // not send this address another, which is what lets this test press the
+    // buttons without an email going out. If the minute were to pass first, it
+    // stops before pressing.
+    await mintReset(KEPT);
+    const minted = Date.now();
+    const inTime = () => assert.ok(Date.now() - minted < 40_000, 'too slow: asking now could send a real email');
+
+    await page.goto(BASE + '/forgot-password');
+    await page.getByLabel('Email', { exact: true }).fill(KEPT);
+    inTime();
+    await page.getByRole('button', { name: 'Email me a code' }).click();
+    // Refused by the service as too soon, which means a code is already on
+    // its way: the page goes on to ask for it.
+    await title(page, 'Check your email').waitFor();
+    assert.match(await page.innerText('main'), literal(KEPT));
+
+    inTime();
+    await page.getByRole('button', { name: 'Send a new code' }).click();
+    const note = page.locator('#send-again [role="status"]');
+    await note.waitFor();
+    assert.match(await note.innerText(), /^A code was sent less than a minute ago\. Give it a moment to arrive, or wait (\d+ seconds?|a minute) and ask again\.$/);
+
+    // A different address is one press away.
+    await page.getByRole('button', { name: 'Use a different email' }).click();
+    await title(page, 'Reset your password').waitFor();
+    assert.equal(await page.getByLabel('Email', { exact: true }).inputValue(), '');
+  } finally { await context.close(); }
+});
+
+// "Use a different email" means begin again, with nothing left over from the
+// attempt before it: not the address, and not a note about a link that
+// expired. Nothing here reaches the sign-in service.
+test('starting over after a link has expired leaves a clean first screen', async () => {
+  const { context, page } = await visitor('fp_reset=someone%40example.com');
+  try {
+    await page.goto(BASE + '/forgot-password?expired=1');
+    await title(page, 'Check your email').waitFor();
+    assert.match(await page.innerText('#enter-code [role="status"]'), /^That link has expired or has already been used\./);
+
+    await page.getByRole('button', { name: 'Use a different email' }).click();
+    await title(page, 'Reset your password').waitFor();
+    await page.waitForURL(BASE + '/forgot-password');
+    assert.equal(await page.locator('main [role="status"]').count(), 0, 'the first screen still speaks of an expired link');
+    assert.equal(await page.getByLabel('Email', { exact: true }).inputValue(), '');
+  } finally { await context.close(); }
+});
+
+test('signed in: one field changes the password, and the dashboard says it is done', { skip }, async () => {
+  const { context, page } = await visitor(await sessionFor(SIGNED_IN));
+  const password = newPassword();
+  try {
+    await page.goto(BASE + '/dashboard');
+    await page.click('a[href="/account/password"]');
+    await page.waitForURL(BASE + '/account/password');
+    assert.match(await page.innerText('main'), literal(SIGNED_IN));
+    assert.equal(await page.locator('main input:not([type="hidden"])').count(), 1);
+    await page.getByLabel('New password').fill(password);
+    await page.getByRole('button', { name: 'Save new password' }).click();
+    await page.waitForURL(CHANGED);
+    assert.equal(await page.innerText('main [role="status"]'), 'Your password has been changed.');
+  } finally { await context.close(); }
+  await signsInWith(SIGNED_IN, password);
+});
+
+// Most resets start here: a password that did not work. The way to a new one
+// is in the message, and the address already typed goes along.
+test('a wrong password on sign-in offers the reset, with the email address already filled in', { skip }, async () => {
+  const email = throwaway('nobody');
+  const { context, page } = await visitor();
+  try {
+    await page.goto(BASE + '/login');
+    await page.getByLabel('Email', { exact: true }).fill(email);
+    await page.getByLabel('Password', { exact: true }).fill(newPassword());
+    await page.getByRole('button', { name: 'Sign in' }).click();
+    const alert = page.locator('form [role="alert"]');
+    await alert.waitFor();
+    assert.equal(await alert.innerText(), 'That email and password do not match. Check both and try again, or reset your password.');
+    await alert.getByRole('link', { name: 'reset your password' }).click();
+    await page.waitForURL(BASE + '/forgot-password');
+    await title(page, 'Reset your password').waitFor();
+    const field = page.getByLabel('Email', { exact: true });
+    await assert.doesNotReject(page.waitForFunction((el) => el.value !== '', await field.elementHandle()),
+      'the address typed on the sign-in page was not carried over');
+    assert.equal(await field.inputValue(), email);
+    assert.equal(page.url(), BASE + '/forgot-password', 'the address went into the URL');
+  } finally { await context.close(); }
+});

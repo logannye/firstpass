@@ -4,6 +4,7 @@ import { redirect } from 'next/navigation';
 import { AuthShell } from '@/components/site/AuthShell';
 import { Notice, PasswordField, SubmitButton } from '@/components/site/FormControls';
 import { createClient } from '@/lib/supabase/server';
+import { MIN_PASSWORD } from '@/lib/site/password';
 import { setPassword } from './actions';
 
 export const metadata: Metadata = { title: 'Choose a new password', robots: { index: false, follow: false } };
@@ -31,16 +32,23 @@ export default async function SetPassword({
         {error && (
           <Notice>
             {error === 'short' ? (
-              'Use at least 12 characters.'
+              `Use at least ${MIN_PASSWORD} characters.`
+            ) : error === 'weak' ? (
+              'That password is too easy to guess. Choose a longer or less common one.'
             ) : (
+              // Nothing has changed: the password is whatever it was before.
               <>
-                Your password could not be changed. <Link href="/forgot-password" className="font-semibold underline">Request a new link</Link> and try again.
+                Your password could not be changed. Try again. If it keeps happening, sign out
+                and <Link href="/forgot-password" className="font-semibold underline">reset it by email</Link>.
               </>
             )}
           </Notice>
         )}
-        <PasswordField label="New password" required minLength={12} autoComplete="new-password" hint="At least 12 characters." autoFocus />
-        <SubmitButton pendingLabel="Saving…">Save password</SubmitButton>
+        <PasswordField
+          label="New password" required minLength={MIN_PASSWORD} autoComplete="new-password"
+          hint={`${MIN_PASSWORD} characters or more. A short phrase works.`} autoFocus
+        />
+        <SubmitButton pendingLabel="Saving…">Save new password</SubmitButton>
       </form>
     </AuthShell>
   );

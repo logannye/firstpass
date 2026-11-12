@@ -14,6 +14,12 @@ const visible = (html) => html
   .replace(/<[^>]+>/g, ' ');
 
 const EXAM_MARKUP = /InfoPanelFrameID|ITSStemText|STEP1_QUESTIONS|ITSMCOptionMarker/;
+// Where a redirect points, without the host: the server names itself
+// "localhost" in a Location header whatever address it was asked on.
+const landsOn = (res) => {
+  const to = new URL(res.headers.get('location'));
+  return to.pathname + to.search;
+};
 
 for (const path of ['/', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
   test(`${path} is public, carries no exam markup, and does not call the product unfinished`, async () => {
@@ -96,20 +102,58 @@ test('the sign-up form and every public page link to the privacy policy and the 
   assert.match(signup, /By creating an account you agree to the/, 'the sign-up form lost its agreement line');
 });
 
-test('an email link with no code, or a code that cannot be exchanged, lands on sign-in', async () => {
+// The reset starts with one question. test/web/password-reset.test.mjs takes
+// the rest of it through a browser.
+test('the reset page asks for an email address and nothing else', async () => {
+  const html = await (await fetch(BASE + '/forgot-password')).text();
+  const fields = html.match(/<input(?![^>]*type="hidden")[^>]*>/g) ?? [];
+  assert.equal(fields.length, 1, `the page has ${fields.length} fields`);
+  assert.match(fields[0], /name="email"/);
+  assert.match(html, /<button[^>]*type="submit"[^>]*>Email me a code<\/button>/);
+  assert.match(html, /href="\/login"/, 'no way back to sign-in');
+});
+
+// /auth/callback is where Supabase's own email links land. Nothing the site
+// sends uses them any more, but one already in an inbox still arrives here.
+// With email confirmation off, the only such email is a password reset, so a
+// link that cannot be used is told how to get a code instead.
+test('an email link with no code, or a code that cannot be exchanged, lands on sign-in with the way to a new one', async () => {
   for (const query of ['', '?code=not-a-real-code']) {
     const res = await fetch(`${BASE}/auth/callback${query}`, { redirect: 'manual' });
     assert.equal(res.status, 307, `/auth/callback${query} returned ${res.status}`);
-    assert.match(res.headers.get('location') ?? '', /\/login\?notice=confirm$/);
+    assert.match(res.headers.get('location') ?? '', /\/login\?error=link$/);
   }
+  const html = await (await fetch(BASE + '/login?error=link')).text();
+  assert.match(html, /That link has expired or has already been used\./);
+  assert.match(html, /href="\/forgot-password"/);
+});
+
+test('in the browser that asked for the reset, a link that cannot be used goes back to the reset page', async () => {
+  const res = await fetch(`${BASE}/auth/callback?code=not-a-real-code`, {
+    redirect: 'manual',
+    headers: { cookie: 'fp_reset=someone%40example.com' },
+  });
+  assert.equal(res.status, 307);
+  assert.equal(landsOn(res), '/forgot-password?expired=1');
+  // The reset page starts again from the top: the cookie that said a code was
+  // on its way is cleared.
+  assert.match(res.headers.getSetCookie().join('\n'), /^fp_reset=;/m);
 });
 
 test('the callback cannot be steered off-site by its cookie', async () => {
-  const res = await fetch(`${BASE}/auth/callback?code=not-a-real-code`, {
-    redirect: 'manual',
-    headers: { cookie: 'fp_next=//evil.example' },
-  });
-  const location = res.headers.get('location') ?? '';
-  assert.ok(location.startsWith(BASE + '/') || location.startsWith('http://localhost'), location);
-  assert.doesNotMatch(location, /evil\.example/);
+  for (const cookie of ['fp_reset=//evil.example', 'fp_next=//evil.example']) {
+    const res = await fetch(`${BASE}/auth/callback?code=not-a-real-code`, { redirect: 'manual', headers: { cookie } });
+    const location = res.headers.get('location') ?? '';
+    assert.ok(location.startsWith(BASE + '/') || location.startsWith('http://localhost'), location);
+    assert.doesNotMatch(location, /evil\.example/);
+  }
+});
+
+// A reset link built for /auth/confirm would be used up by whatever asked for
+// it first, a mail scanner included, and would sign its reader in without a
+// new password. It is handed to the reset page unopened instead.
+test('a reset link sent to the general link route is passed to the reset page, unopened', async () => {
+  const res = await fetch(`${BASE}/auth/confirm?token_hash=not-a-real-token&type=recovery`, { redirect: 'manual' });
+  assert.equal(res.status, 307);
+  assert.equal(landsOn(res), '/forgot-password?token_hash=not-a-real-token');
 });

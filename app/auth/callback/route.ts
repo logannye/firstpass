@@ -1,30 +1,36 @@
 import { cookies } from 'next/headers';
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
-import { NEXT_COOKIE, safeNext } from '@/lib/site/auth';
+import { RESET_COOKIE } from '@/lib/site/reset';
 
-// Where Supabase's default email links land: sign-up confirmation and
-// password reset both arrive as ?code=, to be exchanged for a session. The
-// exchange needs the verifier cookie set when the email was requested, so it
-// only succeeds in the browser that asked. (Links built on token_hash go to
-// /auth/confirm instead, which works in any browser.)
+// Where the links in Supabase's own default emails land: they arrive as
+// ?code=, to be exchanged for a session. The exchange needs the verifier
+// cookie set when the email was asked for, so it only succeeds in the browser
+// that asked.
+//
+// Nothing the site sends is meant to come this way any more. The reset email
+// in supabase/templates/recovery.html carries a code and a link to
+// /forgot-password, which work in any browser. This route is for a default
+// email that is already in an inbox, or is still being sent because that
+// template has not been applied to the project yet. With email confirmation
+// off, a password reset is the only such email there is.
 export async function GET(request: Request) {
   const { searchParams, origin } = new URL(request.url);
   const code = searchParams.get('code');
   const jar = await cookies();
-  const dest = safeNext(jar.get(NEXT_COOKIE)?.value);
+  // A reset was asked for from this browser within the hour. Only whether the
+  // cookie is there is used, never what it holds.
+  const resetting = jar.has(RESET_COOKIE);
+  jar.delete(RESET_COOKIE);
 
   if (code) {
     const supabase = await createClient();
     const { error } = await supabase.auth.exchangeCodeForSession(code);
-    if (!error) {
-      jar.delete(NEXT_COOKIE);
-      return NextResponse.redirect(`${origin}${dest}`);
-    }
+    // Signed in by the link; what is left is to choose the new password.
+    if (!error) return NextResponse.redirect(`${origin}${resetting ? '/account/password' : '/dashboard'}`);
   }
 
-  // Opened in another browser, or opened twice. For a sign-up the email is
-  // confirmed by now either way, so signing in is the next step and not an
-  // error.
-  return NextResponse.redirect(`${origin}/login?notice=confirm`);
+  // Opened in another browser, opened twice, or too old. Either page says so
+  // and offers a new code.
+  return NextResponse.redirect(`${origin}${resetting ? '/forgot-password?expired=1' : '/login?error=link'}`);
 }
