@@ -53,7 +53,7 @@ function QuietButton({ children, pendingLabel }: { children: React.ReactNode; pe
 
 // The second screen: the code from the email and the new password, together.
 // Both fields keep what was typed when the code turns out to be wrong.
-export function CodeForm({ staleLink = false }: { staleLink?: boolean }) {
+export function CodeForm({ email, staleLink = false }: { email: string; staleLink?: boolean }) {
   const [state, action] = useActionState<CodeState, FormData>(finishWithCode, {});
   const [again, askAgain] = useActionState<AgainState, FormData>(sendAgain, { status: 'idle' });
   const [code, setCode] = useState('');
@@ -62,6 +62,10 @@ export function CodeForm({ staleLink = false }: { staleLink?: boolean }) {
   return (
     <>
       <form id="enter-code" action={action} className="space-y-5">
+        {/* Not shown and not read by the server. It tells the browser's
+            password manager whose password the new one is, so the login it
+            has saved is updated and a second, nameless one is not added. */}
+        <input hidden readOnly type="text" name="username" autoComplete="username" value={email} />
         {state.error ? <Notice>{state.error}</Notice> : staleLink && (
           <Notice tone="info">
             That link has expired or has already been used. Enter the code from the newest email, or send a new code.

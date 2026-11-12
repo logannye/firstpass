@@ -29,6 +29,10 @@ export default async function SetPassword({
       footer={<Link href="/dashboard" className="font-semibold text-chrome underline-offset-4 hover:underline">Back to your dashboard</Link>}
     >
       <form action={setPassword} className="space-y-5">
+        {/* Not shown and not read by the server: it tells the browser's
+            password manager whose password this is, so the saved login is
+            updated. */}
+        <input hidden readOnly type="text" name="username" autoComplete="username" value={data.user.email ?? ''} />
         {error && (
           <Notice>
             {error === 'short' ? (

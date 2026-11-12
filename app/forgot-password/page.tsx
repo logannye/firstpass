@@ -52,7 +52,7 @@ export default async function ForgotPassword({
         lead={<>If <strong className="font-semibold text-ink">{email}</strong> has an account, we have emailed it a code. It can take a minute to arrive.</>}
         footer={back}
       >
-        <CodeForm staleLink={expired !== undefined} />
+        <CodeForm email={email} staleLink={expired !== undefined} />
       </AuthShell>
     );
   }

@@ -108,6 +108,15 @@ test('by code: ask, type the code and a new password on the same page, and the a
     await title(page, 'Check your email').waitFor();
     assert.match(await page.innerText('main'), literal(email));
     assert.equal(page.url(), BASE + '/forgot-password');
+
+    // The browser's password manager is told whose password the new one is,
+    // in a field the visitor never sees, so it updates the login it has saved
+    // and does not add a second one with no name.
+    const whose = page.locator('#enter-code input[autocomplete="username"]');
+    assert.equal(await whose.count(), 1, 'the code form does not say whose password it is');
+    assert.equal(await whose.inputValue(), email);
+    assert.equal(await whose.isVisible(), false);
+
     await page.reload();
     await title(page, 'Check your email').waitFor();
     assert.match(await page.innerText('main'), literal(email));
@@ -291,7 +300,12 @@ test('signed in: one field changes the password, and the dashboard says it is do
     await page.click('a[href="/account/password"]');
     await page.waitForURL(BASE + '/account/password');
     assert.match(await page.innerText('main'), literal(SIGNED_IN));
-    assert.equal(await page.locator('main input:not([type="hidden"])').count(), 1);
+    assert.equal(await page.locator('main input:visible').count(), 1);
+    // As on the reset page: the password manager is told whose password this is.
+    const whose = page.locator('main form input[autocomplete="username"]');
+    assert.equal(await whose.count(), 1, 'the form does not say whose password it is');
+    assert.equal(await whose.inputValue(), SIGNED_IN);
+    assert.equal(await whose.isVisible(), false);
     await page.getByLabel('New password').fill(password);
     await page.getByRole('button', { name: 'Save new password' }).click();
     await page.waitForURL(CHANGED);
