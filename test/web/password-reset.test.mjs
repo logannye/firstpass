@@ -240,6 +240,40 @@ test('by the emailed link: any browser, one field, and opening the link does not
   }
 });
 
+// A password is reset because it was forgotten, or because someone else may
+// have it. In the second case, whoever is already signed in must not stay
+// signed in. The sign-in service ends the account's other sessions when the
+// password is saved; the pages that ask it are what turn the browser away.
+test('a reset turns away a browser that was already signed in to the account', { skip }, async () => {
+  const email = throwaway('others');
+  const id = await createAccount(email);
+  try {
+    const old = await visitor(await sessionFor(email));
+    try {
+      // Signed in: the account's own page opens.
+      await old.page.goto(BASE + '/account/password');
+      await title(old.page, 'Choose a new password').waitFor();
+
+      const { tokenHash } = await mintReset(email);
+      const reader = await visitor();
+      try {
+        await reader.page.goto(`${BASE}/forgot-password?token_hash=${tokenHash}`);
+        await reader.page.getByLabel('New password').fill(newPassword());
+        await reader.page.getByRole('button', { name: 'Save new password' }).click();
+        await reader.page.waitForURL(CHANGED);
+      } finally { await reader.context.close(); }
+
+      // The same browser with the same cookies, a moment later.
+      await old.page.goto(BASE + '/account/password');
+      await old.page.waitForURL(BASE + '/login');
+      await old.page.goto(BASE + '/dashboard');
+      await old.page.waitForURL(BASE + '/login');
+    } finally { await old.context.close(); }
+  } finally {
+    await deleteAccount(email, id);
+  }
+});
+
 test('asking twice within a minute sends nothing new, says so, and still shows where the code goes', { skip }, async () => {
   await createAccount(KEPT);
   const { context, page } = await visitor();
