@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Public_Sans, Spectral } from 'next/font/google';
 import './globals.css';
+import { SITE_URL } from '@/lib/site/url';
 
 // Two faces, self-hosted at build by next/font. Spectral carries headlines;
 // Public Sans carries everything else. The exam itself keeps its own system
@@ -24,13 +25,15 @@ const DESCRIPTION =
   'lab values and tools, with original questions weighted to the published content outline.';
 
 export const metadata: Metadata = {
+  // Every absolute address in the tags below (the canonical link, the social
+  // card) is built on this, so they name the published site and not whichever
+  // deployment happened to render the page. See lib/site/url.ts.
+  metadataBase: new URL(SITE_URL),
   title: { default: TITLE, template: '%s | firstpass' },
   description: DESCRIPTION,
   openGraph: { title: TITLE, description: DESCRIPTION, siteName: 'firstpass', type: 'website' },
   // The picture is app/opengraph-image.png and app/twitter-image.png, which
-  // Next finds by name; tools/social-card.mjs renders them. No metadataBase is
-  // set: on Vercel, Next builds the image's address from the deployment's own
-  // domain, so the card follows the site to whatever domain it is served on.
+  // Next finds by name; tools/social-card.mjs renders them.
   twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 

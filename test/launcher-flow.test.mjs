@@ -8,7 +8,7 @@
 // wired to a handler that renders the wrong screen, passes every one of them.
 // This drives the real page.
 
-import { test, before, after, beforeEach } from 'node:test';
+import { test, before, after, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -18,29 +18,44 @@ import { installApiStub } from './api-stub.mjs';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SIZES = [10, 20, 30, 40];
 
-let browser, page;
+let browser, context, page;
 
-before(async () => {
-  browser = await chromium.launch();
-  page = await browser.newPage({ viewport: { width: 1280, height: 1024 } });
-});
+before(async () => { browser = await chromium.launch(); });
 after(async () => { await browser.close(); });
 
-// Every test starts from a browser with no stored session, so "what does a
-// first-time load do" is actually being asked each time rather than inherited
-// from whatever the previous test left in localStorage.
+// Every test gets a browser context of its own, so "what does a first-time
+// load do" is actually being asked each time: no stored session, no stub
+// block in sessionStorage, no timer still running from the test before.
+//
+// This used to be one shared page that cleared its storage and reloaded.
+// That passed locally every time and then, on the Linux runner, once left a
+// test waiting 30 seconds for a start screen that never came, straight after
+// a test that ends with a block still running. What re-created the block
+// between the clear and the reload was never identified. A new context has
+// nothing to clear, and if the start screen is ever missing again the error
+// now says what the page was showing instead.
 beforeEach(async () => {
+  context = await browser.newContext({ viewport: { width: 1280, height: 1024 } });
+  page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(String(e)));
   await installApiStub(page);
   await page.goto('file://' + join(root, 'index.html'));
-  // sessionStorage too: test/api-stub.mjs persists its active block there so a
-  // page RELOAD resumes it. Without clearing it, that block leaks into the next
-  // test and the launcher never appears.
-  await page.evaluate(() => {
-    try { localStorage.clear(); sessionStorage.clear(); } catch (e) { /* ignore */ }
-  });
-  await page.reload();
-  await page.waitForSelector('#beginBlock');
+  try {
+    await page.waitForSelector('#beginBlock');
+  } catch (cause) {
+    const seen = await page.evaluate(() => ({
+      launcherHidden: document.getElementById('launcher')?.hidden,
+      examHidden: document.getElementById('mainUI')?.hidden,
+      sessionScreenHidden: document.getElementById('sessionScreen')?.hidden ?? 'absent',
+      serverDown: !!document.getElementById('serverDown'),
+      localStorage: Object.keys(localStorage),
+      sessionStorage: Object.keys(sessionStorage),
+    })).catch((e) => ({ unreadable: String(e) }));
+    throw new Error(`the start screen did not appear: ${JSON.stringify({ seen, errors })}`, { cause });
+  }
 });
+afterEach(async () => { await context.close(); });
 
 const screens = () => page.evaluate(() => ({
   launcher: !document.getElementById('launcher').hidden,
@@ -248,6 +263,50 @@ test('one shared launcher lock prevents Exam and Study starts from racing', asyn
   await page.waitForSelector('.sessionTutorial');
   assert.equal(await page.evaluate(() => window.__stubCalls.filter((c) => c.call === 'createBlock').length), 0,
     'the ignored Study start must not run after the Exam promise settles');
+});
+
+// The daily question limit (lib/exam/limits.ts) refuses with 429. That is not
+// a lost connection, and the start screen must not say it is.
+const limitError = () => {
+  const error = new Error('POST /api/block -> 429');
+  error.status = 429;
+  error.body = { code: 'daily_limit', limit: 600, retryAt: '2030-01-04T15:45:00.000Z' };
+  return error;
+};
+
+test('a study block refused by the daily limit says so on the start screen, not "cannot reach the server"', async () => {
+  await page.evaluate((src) => {
+    S1.api.createBlock = () => Promise.reject((new Function(`return (${src})()`))());
+  }, limitError.toString());
+  await page.click('#beginBlock');
+  await page.waitForSelector('#launcher .launchError');
+  const text = await page.innerText('#launcher .launchError');
+  assert.match(text, /reached the limit of 600 questions in 24 hours/);
+  assert.match(text, /You can start again after \S+/);
+  assert.equal(await page.$('#serverDown'), null, 'the limit was reported as an unreachable server');
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  // The buttons come back: the reader is not left on a dead screen.
+  assert.equal(await page.isDisabled('#beginBlock'), false);
+  assert.equal(await page.isDisabled('#beginExam'), false);
+});
+
+test('an exam day refused by the daily limit says so on the start screen', async () => {
+  await page.evaluate((src) => {
+    S1.api.startExamSession = () => Promise.reject((new Function(`return (${src})()`))());
+  }, limitError.toString());
+  await page.click('#beginExam');
+  await page.waitForSelector('#launcher .launchError');
+  assert.match(await page.innerText('#launcher .launchError'), /reached the limit of 600 questions in 24 hours/);
+  assert.doesNotMatch(await page.innerText('#launcher .launchError'), /Check the connection/);
+});
+
+test('a study block that fails for any other reason is still reported as an unreachable server', async () => {
+  await page.evaluate(() => {
+    S1.api.createBlock = () => { const e = new Error('POST /api/block -> 500'); e.status = 500; e.body = null; return Promise.reject(e); };
+  });
+  await page.click('#beginBlock');
+  await page.waitForSelector('#serverDown');
+  assert.equal(await page.$('#launcher .launchError'), null);
 });
 
 test('letter shortcuts answer from non-item focus through the exam-level handler', async () => {

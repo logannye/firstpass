@@ -1,0 +1,29 @@
+// The one address the site is published at. robots.txt, the sitemap, each
+// page's canonical link and the address of the social card are all built from
+// it, so they cannot disagree about which host is the real one.
+//
+// Nothing needs setting when the domain changes. On Vercel,
+// VERCEL_PROJECT_PRODUCTION_URL is the project's production domain: the
+// custom domain once one is attached, the vercel.app address until then. It
+// is the same on a preview build, which is the point: a preview's pages name
+// the production address as canonical and never compete with it in search.
+// NEXT_PUBLIC_SITE_URL overrides it, for a host Vercel would not pick.
+export function siteUrl(env: Record<string, string | undefined> = process.env): string {
+  const explicit = env.NEXT_PUBLIC_SITE_URL?.trim();
+  if (explicit) return explicit.replace(/\/+$/, '');
+  const production = env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
+  if (production) return `https://${production.replace(/^https?:\/\//, '').replace(/\/+$/, '')}`;
+  return 'http://localhost:3000';
+}
+
+export const SITE_URL = siteUrl();
+
+// Pages a search engine should list. Each also names itself as canonical
+// (the `alternates` in its own metadata); test/web/findable.test.mjs holds
+// the two lists together. The sign-in and sign-up pages are here on purpose:
+// someone who searches for "firstpass sign in" should land on the form.
+export const INDEXED_PATHS = ['/', '/signup', '/login', '/privacy', '/terms', '/credits'] as const;
+
+// Where a crawler has no business: everything behind sign-in, the API, and
+// the links emailed to one person.
+export const CRAWL_DISALLOWED = ['/api/', '/auth/', '/exam', '/dashboard', '/account'] as const;

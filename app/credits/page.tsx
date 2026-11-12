@@ -4,6 +4,7 @@ import credits from '@/lib/site/image-credits.json';
 
 export const metadata: Metadata = {
   title: 'Image credits',
+  alternates: { canonical: '/credits' },
   description: 'Where the photographs, radiographs, scans and micrographs shown in firstpass questions come from.',
 };
 

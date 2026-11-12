@@ -32,11 +32,34 @@ async function ensureUser(email) {
   assert.ok(already, `could not create ${email}: ${res.status} ${JSON.stringify(body).slice(0, 160)}`);
 }
 
+// A test account starts each run with no history. The daily limit on
+// questions (lib/exam/limits.ts) counts every block an account drew in the
+// last 24 hours, and a test account draws more than a day's worth in a few
+// runs of this tier, after which every block it asks for is refused.
+//
+// The pattern is the guard: this deletes rows, in the database the site runs
+// on, so it refuses any address that is not one of this tier's own.
+const TEST_ACCOUNT = /^firstpass-[a-z0-9-]+-test@mailinator\.com$/;
+
+export async function forgetHistory(email) {
+  assert.match(email, TEST_ACCOUNT, `refusing to delete the history of ${email}: not a test account`);
+  const id = await userIdFor(email);
+  // Sessions first: their exam blocks are ON DELETE CASCADE.
+  for (const table of ['exam_sessions', 'blocks']) {
+    const res = await fetch(`${URL_}/rest/v1/${table}?user_id=eq.${id}`, {
+      method: 'DELETE',
+      headers: { apikey: SRK, Authorization: `Bearer ${SRK}` },
+    });
+    assert.ok(res.ok, `could not clear ${table} for ${email}: ${res.status} ${(await res.text()).slice(0, 160)}`);
+  }
+}
+
 const cache = new Map();
 
 export function sessionFor(email) {
   if (!cache.has(email)) cache.set(email, (async () => {
     await ensureUser(email);
+    await forgetHistory(email);
 
     const gen = await admin('generate_link', {
       method: 'POST',
@@ -58,8 +81,10 @@ export function sessionFor(email) {
   return cache.get(email);
 }
 
+// The list comes back a page at a time, 50 by default. Asking for the largest
+// page keeps this working once real accounts outnumber the test ones.
 export async function userIdFor(email) {
-  const users = await admin('users').then((r) => r.json());
+  const users = await admin('users?per_page=1000').then((r) => r.json());
   const u = (users.users ?? []).find((x) => x.email === email);
   assert.ok(u, `user ${email} not found`);
   return u.id;

@@ -1,0 +1,76 @@
+# Runs the tests that need no database and no particular typeface on every
+# pull request and on every push to main, so a merge is checked by more than
+# the Vercel build.
+#
+# What runs: the type check, the unit tier, and the tiers that drive the exam
+# shell from the file system in a headless browser and do not depend on how
+# wide a letter is (the shell's geometry, the launcher and block flow, the
+# sample block). The two unit tests that compare the bank with the live
+# database skip themselves here, because no database secret is given to this
+# workflow.
+#
+# What does not run here, and why:
+#   - test:item, test:driver, test:labs and test:panels measure text against
+#     captures made with Arial, which this Linux runner does not have. They
+#     run on macOS in exam-screen.yml, when the exam screen changes.
+#   - test:web builds the site and signs in against a real Supabase project.
+#     The only one today is production, and its service-role key does not
+#     belong in a workflow that runs on every pull request. It joins when a
+#     second project for tests exists (docs/GO-LIVE.md).
+#   - test:pixel compares screenshots with captures made on a particular
+#     Mac; it is run by hand.
+name: tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# A newer push to the same branch makes the older run pointless.
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install the browser the tests drive
+        run: npx playwright install --with-deps chromium
+
+      # Every tier below runs even when an earlier one fails, so one run
+      # reports everything that is broken and not just the first thing.
+
+      # next-env.d.ts and the route types are generated, not committed.
+      - name: Types
+        run: npx next typegen && npx tsc --noEmit
+
+      - name: Unit
+        if: ${{ !cancelled() }}
+        run: npm run -s test:unit
+
+      - name: Exam screen geometry
+        if: ${{ !cancelled() }}
+        run: npm run -s test:geometry
+
+      - name: Launcher and block flow
+        if: ${{ !cancelled() }}
+        run: npm run -s test:flow
+
+      - name: Sample block
+        if: ${{ !cancelled() }}
+        run: npm run -s test:sample

@@ -5,7 +5,7 @@ import { AuthShell } from '@/components/site/AuthShell';
 import { createClient } from '@/lib/supabase/server';
 import { SignupForm } from './SignupForm';
 
-export const metadata: Metadata = { title: 'Create account' };
+export const metadata: Metadata = { title: 'Create account', alternates: { canonical: '/signup' } };
 
 export default async function Signup() {
   const supabase = await createClient();

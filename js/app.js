@@ -132,6 +132,41 @@
     });
   }
 
+  // A message on the start screen, above its controls. The start screen is
+  // drawn afresh each time it is entered, so nothing has to take this down.
+  function launchMessage(text) {
+    var launcher = document.getElementById("launcher");
+    if (!launcher || !launcher.querySelector) return;
+    var message = launcher.querySelector(".launchError");
+    if (!message) {
+      message = document.createElement("p");
+      message.className = "launchError";
+      message.setAttribute("role", "alert");
+      var sheet = launcher.querySelector(".launchSheet");
+      if (sheet) sheet.insertBefore(message, sheet.firstChild);
+    }
+    message.textContent = text;
+  }
+
+  // The server refuses a new block or a new exam day (HTTP 429) once an
+  // account has drawn its questions for 24 hours, and says when that lifts.
+  // Returns the sentence to show, or null when the failure is anything else.
+  // It must not be reported as a lost connection: the connection is fine, and
+  // "reload when you are back online" would have the reader reload for hours.
+  function limitMessage(error) {
+    if (!error || error.status !== 429) return null;
+    var detail = error.body || {};
+    var text = detail.limit
+      ? "This account has reached the limit of " + detail.limit + " questions in 24 hours."
+      : "This account has reached its limit of questions for 24 hours.";
+    var at = detail.retryAt ? new Date(detail.retryAt) : null;
+    if (at && !isNaN(at.getTime())) {
+      text += " You can start again after " +
+        at.toLocaleString([], { weekday: "long", hour: "numeric", minute: "2-digit" }) + ".";
+    }
+    return text;
+  }
+
   function setLaunchBusy(busy) {
     launchStarting = !!busy;
     ["beginBlock", "beginExam"].forEach(function (id) {
@@ -767,9 +802,11 @@
       return begin(e.detail.size).then(function (out) {
         setLaunchBusy(false);
         return out;
-      }).catch(function () {
+      }).catch(function (error) {
         setLaunchBusy(false);
-        S1.modals.serverUnreachable();
+        var limit = limitMessage(error);
+        if (limit) launchMessage(limit);
+        else S1.modals.serverUnreachable();
       });
     });
 
@@ -779,20 +816,10 @@
       return beginExamSession().then(function (out) {
         setLaunchBusy(false);
         return out;
-      }).catch(function () {
+      }).catch(function (error) {
         setLaunchBusy(false);
-        var launcher = document.getElementById("launcher");
-        if (launcher && launcher.querySelector) {
-          var message = launcher.querySelector(".launchError");
-          if (!message) {
-            message = document.createElement("p");
-            message.className = "launchError";
-            message.setAttribute("role", "alert");
-            var sheet = launcher.querySelector(".launchSheet");
-            if (sheet) sheet.insertBefore(message, sheet.firstChild);
-          }
-          if (message) message.textContent = "The exam session could not start. Check the connection and try again.";
-        }
+        launchMessage(limitMessage(error) ||
+          "The exam session could not start. Check the connection and try again.");
       });
     });
 

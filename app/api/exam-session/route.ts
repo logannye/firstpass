@@ -7,6 +7,7 @@ import {
   newExamSessionInsert,
   normalizeExamSession,
 } from '@/lib/exam/session';
+import { allowanceFor, limitRefusal } from '@/lib/exam/limits';
 
 async function currentUser() {
   const supabase = await createClient();
@@ -60,6 +61,14 @@ export async function POST() {
         { error: `finish or abandon the active ${orphanedBlock.mode === 'exam' ? 'Exam' : 'Study'} Mode block first` },
         { status: 409 }
       );
+    }
+
+    // The daily limit is checked here, where the day starts, and at no block
+    // inside it (lib/exam/limits.ts).
+    const allowance = await allowanceFor(db, user.id);
+    if (!allowance.allowed) {
+      const refusal = limitRefusal(allowance);
+      return NextResponse.json(refusal.body, { status: refusal.status, headers: refusal.headers });
     }
 
     const { data, error } = await db

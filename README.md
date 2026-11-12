@@ -355,7 +355,62 @@ for research that was never done:
   threshold and sub-percent cross-browser font/antialiasing differences in the
   screenshot gate. Both are recorded in `docs/FINDINGS.md`.
 
+## What a search engine and a browser are told
+
+The site's address is decided in one place, `lib/site/url.ts`: the
+`NEXT_PUBLIC_SITE_URL` variable if it is set, otherwise the Vercel project's
+production domain, otherwise `localhost`. `robots.txt`, `sitemap.xml`, every
+canonical link, the structured data on the landing page and the address of
+the social card are all built from it, so moving the domain moves all of them
+at the next production build.
+
+Six pages are meant to be found and are in the sitemap: `/`, `/signup`,
+`/login`, `/privacy`, `/terms`, `/credits`. Everything behind sign-in answers
+with `X-Robots-Tag: noindex`, and the pages nobody should land on from a
+search (the password reset, the goodbye page, the 404) say `noindex`
+themselves. `/sample` may be crawled.
+
+The favicon, the Apple touch icon and the two manifest icons are drawn from
+`app/icon.svg`. After changing the mark:
+
+```bash
+node tools/icons.mjs
+```
+
+Every response carries a content security policy and the usual companions
+(no framing, no MIME sniffing, a referrer policy, a permissions policy), set
+in `next.config.ts` from `lib/site/security-headers.ts`. There are two
+policies. The site's pages allow inline scripts, because the framework writes
+its own. The exam shell (`/exam`, `/sample`) does not: its scripts must come
+from this origin, and the one inline line each shell page has is allowed by
+its hash, which is read from the page when the site is built. Adding a second
+inline script to `index.html` or `sample.html` needs no other change; adding
+an inline event handler (`onclick=`) will be refused by the browser, and
+`test/web/headers.test.mjs` fails on one.
+
+## Limits on an account
+
+An account may draw 600 questions in any 24 hours (`lib/exam/limits.ts`). It
+is checked when a study block or an exam day is started, never at a block
+inside an exam day, and a refusal says when the account can start again. The
+start screen shows that sentence; it does not report a lost connection.
+
+An account is deleted by its owner at `/account/delete`, after typing its
+email address. The action deletes the sign-in record, and the database's own
+rules delete every block, answer and exam day with it.
+
 ## Tests
+
+Two workflows run on GitHub. `.github/workflows/tests.yml` runs on Linux for
+every pull request and every push to `main`: the type check, the unit tier,
+the shell geometry, the launcher flow and the sample block.
+`.github/workflows/exam-screen.yml` runs on macOS, and only when the exam
+screen, its data, the captures or the tests change: `test:item`,
+`test:driver`, `test:labs` and `test:panels`. Those four measure text to half
+a pixel against captures made with Arial, and a Linux runner sets the same
+text in another face. `test:web` and `test:pixel` are run by hand: the first
+signs in against the live database, the second compares screenshots made on
+one particular Mac.
 
 ```bash
 npm test           # unit + shell/item/driver/panel geometry + launcher flow + sample flow

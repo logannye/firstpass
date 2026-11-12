@@ -4,6 +4,7 @@ import { ContactEmail, LegalPage, type LegalSection } from '@/components/site/Le
 import { LEGAL } from '@/lib/site/legal';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/terms' },
   title: 'Terms of use',
   description: 'The rules for using firstpass, a practice tool for the USMLE Step 1 exam.',
 };
@@ -133,8 +134,9 @@ const sections: LegalSection[] = [
     title: 'Closing an account',
     body: (
       <p>
-        You can stop using firstpass at any time, and you can ask us to delete your account by writing
-        to <ContactEmail />. We may suspend or close an account that breaks these terms.
+        You can stop using firstpass at any time, and you can delete your account from your dashboard.
+        If you can no longer sign in, write to <ContactEmail /> and we will delete it for you. We may
+        suspend or close an account that breaks these terms.
       </p>
     ),
   },

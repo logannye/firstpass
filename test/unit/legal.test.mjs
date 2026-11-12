@@ -18,8 +18,9 @@ const SQL = readdirSync(join(root, 'supabase/migrations')).map((f) => read(join(
 const says = (src, re, what) => assert.match(src.replace(/\s+/g, ' '), re, `the page no longer says: ${what}`);
 
 // RED UNTIL AN ADDRESS IS SET. Both pages tell the reader to write to this
-// address to see, correct or delete their information, and there is no other
-// way to do it. lib/site/legal.ts refuses a production build without one.
+// address to see or correct their information, or to have an account deleted
+// that they can no longer sign in to. lib/site/legal.ts refuses a production
+// build without one.
 test('the pages publish a contact address', () => {
   const email = (FACTS.match(/const contactEmail: string = '([^']*)'/) || [])[1];
   assert.notEqual(email, undefined, 'contactEmail is no longer declared the way this test reads it');
@@ -41,6 +42,21 @@ test('"deleting an account deletes its blocks, answers and exam days" matches th
   }
   assert.match(SQL, /create table if not exists responses \(\s*block_id\s+uuid not null references blocks\(id\) on delete cascade/,
     'answers would survive their block');
+});
+
+test('"you can delete your account yourself from your dashboard" matches the code', () => {
+  says(PRIVACY, /You can delete your account yourself, at any time, from the Delete account link on your dashboard\. It takes effect immediately and cannot be undone\./,
+    'that an account can be deleted by its owner');
+  says(TERMS, /you can delete your account from your dashboard/, 'that an account can be deleted by its owner');
+  // The link the policy names is on the dashboard, under that name.
+  says(read('app/dashboard/page.tsx'), /<Link href="\/account\/delete"[^>]*> Delete account <\/Link>/, 'the dashboard link');
+  // "Immediately": the action deletes the sign-in record itself, in the same
+  // request, and the account it deletes is the session's own.
+  const action = read('app/account/delete/actions.ts');
+  assert.match(action, /const \{ data \} = await supabase\.auth\.getUser\(\);\s+const user = data\.user;/,
+    'the account to delete is no longer taken from the session');
+  assert.match(action, /serviceClient\(\)\.auth\.admin\.deleteUser\(user\.id\)/, 'the action no longer deletes the account');
+  assert.doesNotMatch(action, /formData\.get\('(id|user|user_id|email)'\)/, 'the form must not say which account to delete');
 });
 
 test('"notes, highlights and struck-out answers are not sent to us" matches the sync code', () => {
