@@ -8,19 +8,15 @@ export const buttonQuiet =
   'inline-flex items-center justify-center whitespace-nowrap rounded-md px-4 py-3 text-base font-semibold text-chrome ' +
   'underline-offset-4 hover:underline';
 
+// The landing page's header: the name, and the way back in for someone who
+// already has an account. Nothing else. Creating an account is the form
+// directly underneath, and a second button for it here, or links that jump
+// down the page, would only be more to choose between before reaching it.
 export function SiteHeader() {
   return (
     <header className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-5 py-5 sm:gap-6 sm:px-8">
       <Wordmark className="text-chrome" />
-      <nav aria-label="Sections" className="hidden items-center gap-8 text-[0.9375rem] text-muted md:flex">
-        <a href="#exam-screen" className="hover:text-ink">The exam screen</a>
-        <a href="#question-bank" className="hover:text-ink">Question bank</a>
-        <a href="#exam-day" className="hover:text-ink">Exam day</a>
-      </nav>
-      <div className="flex items-center gap-1 sm:gap-2">
-        <Link href="/login" className={`${buttonQuiet} !px-2 !py-2 text-[0.9375rem] sm:!px-3`}>Sign in</Link>
-        <Link href="/signup" className={`${buttonPrimary} !px-3 !py-2 text-[0.9375rem] sm:!px-4`}>Create account</Link>
-      </div>
+      <Link href="/login" className={`${buttonQuiet} !px-2 !py-2 sm:!px-3`}>Sign in</Link>
     </header>
   );
 }

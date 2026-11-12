@@ -1,0 +1,247 @@
+# Positioning
+
+What firstpass is known for, how to say it, and where the claim stops.
+Decided 2026-11-12. This is the reference for the site, for search and
+social, for email, for advertising, and for how firstpass is described next
+to anything else a student uses.
+
+The lines themselves live in one file, `lib/site/positioning.ts`, and every
+surface reads them from there. `test/unit/positioning.test.mjs` holds the
+site to this page.
+
+## The position
+
+**firstpass is an exact rehearsal of USMLE Step 1 test day.** A student
+practices on the same screen, with the same tools, against the same clock and
+through the same eight-hour schedule, as many times as it takes for none of
+it to be new. Then the real exam is one more block.
+
+Everything else firstpass has (the question bank, the blueprint weighting,
+the score on a study block) is there to make that rehearsal real. None of it
+is the headline.
+
+### Who it is for
+
+Medical students preparing for Step 1, from first year on. For most of them
+it is the most consequential exam they have taken, and they are anxious about
+it in a specific way: they know the medicine can be studied, and they do not
+know what the day itself will feel like. They already believe that how you
+practice is how you play. Nobody has to be persuaded of that. They have to be
+shown that this is the practice that matches.
+
+### What they get
+
+Familiarity. On test day the screen, the tools, the pace and the length of
+the day are things they have already done, so their attention goes to the
+questions. Say it as familiarity and habit ("second nature", "done this
+before", "just another block"). Do not say it as a treatment for anxiety, and
+never by raising the fear: the reader is anxious enough already, and
+firstpass makes no health claim.
+
+## The lines
+
+| Where | Line |
+| --- | --- |
+| Headline | Make Step 1 feel like just another practice block. |
+| One line (structured data, the web manifest, a bio) | An exact rehearsal of USMLE Step 1 test day. |
+| Social card, under the headline | The same screen, the same clock, the same eight-hour day. |
+| Search title | firstpass \| USMLE Step 1, exactly as on test day |
+| Closing line | Walk in having done this before. |
+| The idea, in the reader's own words | How you practice is how you test. |
+
+The promise, under the headline:
+
+> firstpass is an exact rehearsal of test day: the same screen, the same tools, the same clock, the same eight-hour schedule. Practice here until none of it is new.
+
+Headlines that say the same thing and were not chosen, for tests and for
+places the first one does not fit:
+
+- Take Step 1 before you take Step 1.
+- By test day, you will have done this before.
+- Step 1, exactly as you will take it.
+- The only new thing on test day should be the questions.
+
+To change the headline: edit `lib/site/positioning.ts`, run
+`npm run social-card` with the dev server up, update the two alt text files
+beside the card, and run the unit tests.
+
+## Why anyone should believe it
+
+"Exact" is a list, and each item on it can be checked in the product. Lead
+with these, in this order. The screen comes first because it is what a
+visitor can see for themselves on the landing page.
+
+1. **The screen.** The colors, the type and the dimensions were measured from
+   the exam software, not estimated. The landing page shows the screen
+   working, and the sample block opens the whole of it without an account.
+2. **The tools.** Question list, Mark, strikeout, highlighting, notes, lab
+   values with search and both unit systems, the calculator, text size and
+   contrast: each where it is on test day.
+3. **The clock.** Blocks run at exam pace, 90 seconds a question, on a
+   countdown in the same corner.
+4. **The day.** Exam day runs the current format in full: fourteen 30-minute
+   blocks of 20 questions, an optional five-minute tutorial, 55 minutes of
+   break time to spend between blocks, eight hours on the clock, and no score
+   at the end.
+5. **The questions.** Original clinical vignettes in the form of the exam's
+   published sample questions, weighted to its published content outline, so
+   a block reads like the exam and not like a topic quiz.
+
+## Where the claim stops
+
+The word "exact" is about the screen, the tools, the clock and the schedule.
+It is never about the exam's own questions, and never about any tie to the
+people who run the exam. These hold everywhere, including a post written in
+a hurry.
+
+- **No affiliation.** firstpass is independent. It is not affiliated with,
+  endorsed by or produced by the FSMB or the NBME. Every page carries that
+  sentence; anything long enough to hold it (an email, a store listing, a
+  press note) carries it too. "USMLE" and "Step 1" are used to say which exam
+  this is for, and for nothing else. Never their logos, never "official".
+- **No real exam questions.** Never "real questions", "actual questions",
+  "recalls" or anything that suggests the exam's content. The questions are
+  original, and saying so is a strength.
+- **No promise of a result.** No pass rates, no score gains, no predicted
+  score, no "guarantee". firstpass has no data that would support one.
+- **No numbers it cannot keep.** Not the size of the bank, not a count of
+  users, not "a thousand reps". Figures of speech stay figures of speech.
+- **No invented praise.** No testimonial, rating or review until a real one
+  exists and its author has agreed to it.
+- **No rank.** Not "the only", "the best", "the most realistic". No
+  comparison with a named product unless it was checked that day, is fair,
+  and can be shown.
+- **The known gaps, said plainly when asked.** Some dialog wording is
+  reconstructed. It is not a secure browser and not a test center: no
+  check-in, no proctor, no locker. The exam screen has one layout, the
+  exam's, so a phone shows it small. The bank is smaller than a commercial
+  question bank and has no answer explanations.
+- **"Free" is true today.** Every line that says it has to be read again the
+  day paid accounts start.
+
+One more limit, which is about the product and not the wording. The promise
+is repetition, and the bank currently holds a little more than one exam day
+of questions. The screen, the tools and the timing can be rehearsed without
+end; fresh questions cannot yet. The bank has to grow for the promise to
+stay comfortable, and until it does no line should suggest endless new
+questions.
+
+## Words
+
+| Say | Not |
+| --- | --- |
+| rehearsal, rehearse, practice | simulator, replica, clone, copy |
+| test day, exam day | the big day, D-day |
+| exact, the same, measured | official, real, authentic, identical |
+| block, exam day, study block | quiz, mock, session |
+| take a block | sit a block |
+| original questions | real questions, exam questions |
+| second nature, done this before | beat the exam, crush, hack |
+
+"Simulation" and "practice exam" are what people type into a search box, so
+they belong in search keywords and page descriptions where they help someone
+find the site. They are not what firstpass calls itself.
+
+The voice is calm, plain and specific, in the second person. Short
+sentences. No exclamation marks, no countdown clocks, no "don't fail". The
+reader should finish a paragraph feeling steadier than when they started it.
+
+## By channel
+
+### The site
+
+The landing page says the position in its first screen and makes the account
+there: two fields and one button, with nothing above them but the name and
+Sign in. Below it, in order: the working screen, the idea, the tools, the
+day, the questions, and the questions a careful reader asks ("What it is, and
+what it isn't"). That last section is part of the claim. It stays.
+
+### Search
+
+The title and description are in `lib/site/positioning.ts`. What people look
+for, and what a page about it should be called:
+
+- what the exam looks like: "Step 1 exam interface", "what does the Step 1
+  screen look like", "Step 1 lab values screen"
+- the day: "Step 1 test day schedule", "Step 1 break time", "how many blocks
+  is Step 1"
+- practice in the real format: "Step 1 practice exam", "Step 1 test day
+  simulation", "free Step 1 practice block"
+
+Each of the first two groups deserves a plain, accurate page of its own (the
+screen, tool by tool; the day, hour by hour) that ends at the sample block.
+Those pages are not written yet.
+
+### Social
+
+Show the screen. A short capture of a block in use says "exact" faster than
+a sentence can. Posts, as written:
+
+- Step 1 has an interface. A question list down the left, a clock in the
+  corner, lab values in a side panel. Learn where everything is before the
+  day you need it. firstpassmd.com
+- The first time you take an eight-hour exam should not be the day it
+  counts. Rehearse the whole Step 1 day, block by block, on the same clock.
+- How you practice is how you test. Practice Step 1 on the screen you will
+  take it on.
+
+When posting in a student community as the maker, say so in the post. Most
+of them require it, and all of them notice.
+
+### Email
+
+Nothing sends email for firstpass yet except the password reset. When it
+does, the first message a new account gets:
+
+> **Subject:** Your first block is ready
+>
+> You have an account. The fastest way to see what firstpass is for is to
+> take one block: 10 questions, 15 minutes, on the screen you will see on
+> test day.
+>
+> [Open the exam]
+>
+> When you have a free day, run the whole thing: fourteen blocks, the breaks,
+> eight hours on the clock. Do it once and test day is no longer the first
+> time.
+>
+> firstpass is an independent practice tool. It is not affiliated with,
+> endorsed by, or produced by the FSMB or the NBME.
+
+Subject lines for later messages: "The whole day, once, before it counts",
+"Where the lab values are", "A block between lectures". Each email is about
+one thing a student can do today, and ends with the one button that does it.
+
+### Advertising
+
+Headlines, each within 30 characters:
+
+- Step 1, Exactly as on Test Day
+- Rehearse the Whole Exam Day
+- The Same Screen, Tools, Clock
+- Make Test Day Another Block
+- Free Step 1 Practice Blocks
+
+Descriptions, each within 90 characters:
+
+- Practice Step 1 on the same screen, with the same tools and the same clock. Free.
+- Fourteen blocks, the breaks, eight hours. Rehearse the whole day before it counts.
+
+Advertising platforms have their own rules for another organization's
+trademark in ad text, and "USMLE" is one. Check the platform's rule before a
+first campaign; "Step 1" alone reads correctly to this audience.
+
+### Next to what students already use
+
+firstpass is not a replacement for anything a student already trusts, and
+saying so is the strongest thing it can say. Describe the others by what
+they are for, and firstpass by its one job.
+
+| They already have | It is for | What firstpass says |
+| --- | --- | --- |
+| A question bank | Learning the medicine, with explanations | Keep it. firstpass is where you rehearse the day, not where you learn the content. |
+| The exam's own sample questions and self-assessments | The closest look at real question style, and a score | Do them. firstpass is the same experience again, as often as you want it. |
+| A full-length practice exam from a prep company | Stamina, and a predicted score | firstpass rehearses the exam's own screen and schedule, measured from the exam software, and gives no predicted score. |
+
+The one-sentence answer to "how is this different": *the others teach you
+the medicine; firstpass makes the exam itself familiar.*

@@ -312,17 +312,43 @@ route (`app/sample/[[...path]]/route.ts`) can reach the shell's scripts and
 styles, the lab values and the sample questions, and nothing else: not the
 bank, not `img/`, not `media/`.
 
+## What the site says it is
+
+firstpass is positioned as one thing: an exact rehearsal of Step 1 test day.
+`docs/POSITIONING.md` is the reference for that: who it is for, the lines,
+the reasons to believe them, the words to use, how to say it in search,
+social, email and advertising, and where the claim stops (no tie to the
+exam's owners, no real exam questions, no promised result, no counts).
+
+The lines themselves are in `lib/site/positioning.ts`. The landing page, the
+page title and description, the structured data, the web manifest and the
+social card all read them from there, and `test/unit/positioning.test.mjs`
+fails if one of those retypes a line, if a line outgrows a search result, or
+if the landing page loses the section that says what the site is not.
+
+An account is made on the landing page itself: the sign-up form
+(`app/signup/SignupForm.tsx`) is in the first screen, and `/signup` shows the
+same form on its own. `test/web/landing-signup.test.mjs` creates an account
+through it in a browser and deletes it again.
+
 ## The card a shared link shows
 
 `app/opengraph-image.png` and `app/twitter-image.png` are one picture,
 1200 by 630, composed inside the running landing page so that it uses the
-page's own type and its own sample screen. Nothing rebuilds it. After a change
-to the headline, the wordmark or the sample screen on the landing page:
+page's own type and its own sample screen. Its words are the positioning's:
+the headline, read off the page, and the line under it. Nothing rebuilds it.
+After a change to either line, the wordmark or the sample screen on the
+landing page:
 
 ```bash
 npm run dev            # in one terminal
 npm run social-card    # in another
 ```
+
+Then put the new headline in `app/opengraph-image.alt.txt` and
+`app/twitter-image.alt.txt`. The unit tests fail while the alt text quotes a
+headline the site no longer has, which is the reminder that the picture is
+stale too.
 
 ## What's simplified or not replicated
 

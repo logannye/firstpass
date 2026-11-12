@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import { Public_Sans, Spectral } from 'next/font/google';
 import './globals.css';
+import { POSITIONING } from '@/lib/site/positioning';
 import { SITE_URL } from '@/lib/site/url';
 
 // Two faces, self-hosted at build by next/font. Spectral carries headlines;
@@ -19,10 +20,10 @@ const publicSans = Public_Sans({
   display: 'swap',
 });
 
-const TITLE = 'firstpass | Step 1 practice on the exam screen';
-const DESCRIPTION =
-  'Practice for USMLE Step 1 in a rebuild of the exam software: the same timer, question list, ' +
-  'lab values and tools, with original questions weighted to the published content outline.';
+// What a search result and a shared link say. The words are the site's
+// positioning and live with it, in lib/site/positioning.ts.
+const TITLE = POSITIONING.title;
+const DESCRIPTION = POSITIONING.description;
 
 export const metadata: Metadata = {
   // Every absolute address in the tags below (the canonical link, the social

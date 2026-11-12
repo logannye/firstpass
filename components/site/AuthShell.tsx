@@ -38,16 +38,16 @@ export function AuthShell({ title, lead, children, footer }: {
         </p>
         <dl className="grid gap-6 border-t border-white/25 pt-8 text-white/80">
           <div>
-            <dt className="text-lg font-semibold text-white">The exam screen</dt>
-            <dd className="mt-1 leading-relaxed">The same timer, question list, lab values, calculator and strikeout.</dd>
+            <dt className="text-lg font-semibold text-white">The same screen</dt>
+            <dd className="mt-1 leading-relaxed">The question list, the clock, lab values, the calculator and strikeout, each where it will be on test day.</dd>
+          </div>
+          <div>
+            <dt className="text-lg font-semibold text-white">The same day</dt>
+            <dd className="mt-1 leading-relaxed">Fourteen timed blocks and 55 minutes of break, eight hours on the clock.</dd>
           </div>
           <div>
             <dt className="text-lg font-semibold text-white">Original questions</dt>
             <dd className="mt-1 leading-relaxed">Clinical vignettes weighted to the published Step 1 content outline.</dd>
-          </div>
-          <div>
-            <dt className="text-lg font-semibold text-white">The whole day</dt>
-            <dd className="mt-1 leading-relaxed">Fourteen timed blocks and 55 minutes of break, eight hours on the clock.</dd>
           </div>
         </dl>
       </aside>

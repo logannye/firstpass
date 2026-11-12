@@ -161,6 +161,14 @@ In the order that unblocks the most.
       account on the domain.
 - [ ] **C · After the mailbox:** `/.well-known/security.txt`, and the
       support address in the legal pages.
+- [ ] **L+C · The sign-up rule has to count the landing page too.** Since
+      the sign-up form moved onto the landing page (the pull request for
+      `site/test-day-positioning`), an account made there is a form post to
+      `/`, which the "Sign-in form attempts" rule does not count: it lists
+      `/login`, `/signup` and `/forgot-password`. Once that pull request is
+      live, add `/` to the rule's paths (the rule stays count-only), staged
+      by Claude and published on Logan's yes. Until then sign-ups from the
+      landing page are limited only by Supabase's own limits.
 - [ ] **C · On or after 2026-11-19, a week of firewall counts:** read what
       the two rules counted (the project's Firewall page in Vercel, filtered
       by rule), confirm no real visitor comes near either number, then set
@@ -242,7 +250,26 @@ In the order that unblocks the most.
 
 Not for launch. When it comes: a Stripe account (L), checkout with a billing
 page and the webhook that grants and removes access (C), a pricing section
-and a statement of what stays free, and refund and cancellation terms.
+and a statement of what stays free, and refund and cancellation terms. The
+site says "Free" in several places (the sign-up panel, the search
+description, the answers on the landing page); every one of them has to be
+read again that day. `docs/POSITIONING.md` lists the rule.
+
+## Later: fewer steps to an account
+
+Creating an account is an email address, a password of 12 characters or
+more, and one button, on the landing page. Two things would shorten it
+further, and both wait on the same work:
+
+- **Sign in with Google.** One click and no password. It cannot be switched
+  on while email addresses are unconfirmed, because a Google sign-in would be
+  joined to an existing account with the same address
+  (`test/web/signup-open.test.mjs` holds this).
+- **A sign-in link by email**, with no password at all. It needs email that
+  arrives reliably, which the built-in sender does not give.
+
+Both become possible once email is sent from the domain and confirmation is
+back on (see "Once the vendor accounts exist").
 
 ## Not infrastructure, but a visitor will notice
 
