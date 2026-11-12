@@ -140,6 +140,18 @@ test('by code: ask, type the code and a new password on the same page, and the a
     assert.equal(await passwordField.inputValue(), password, 'the password was cleared by the error');
     assert.equal(page.url(), BASE + '/forgot-password');
 
+    // The right code with a password that is too short, sent around the
+    // field's own check. It is refused before the code is looked at, so the
+    // code is still good afterwards. (The sign-in service itself would have
+    // taken the code and, at its own lower minimum, the password.)
+    await codeField.fill(code);
+    await passwordField.evaluate((el) => el.removeAttribute('minlength'));
+    await passwordField.fill('too-short');
+    await save.click();
+    await page.waitForFunction(() =>
+      /^Use at least \d+ characters for your password\.$/.test(document.querySelector('#enter-code [role="alert"]')?.textContent ?? ''));
+    await passwordField.fill(password);
+
     // The right one, spaced the way it might be copied out of an email.
     await codeField.fill(` ${code.slice(0, 4)} ${code.slice(4)} `);
     await save.click();
@@ -182,6 +194,16 @@ test('by the emailed link: any browser, one field, and opening the link does not
       await title(reader.page, 'Choose a new password').waitFor();
       assert.equal(await reader.page.locator('main input:not([type="hidden"])').count(), 1,
         'the link asks for more than a new password');
+
+      // A password that is too short, sent around the field's own check, is
+      // refused before the link is redeemed: the link is still good after it.
+      const field = reader.page.getByLabel('New password');
+      await field.evaluate((el) => el.removeAttribute('minlength'));
+      await field.fill('too-short');
+      await reader.page.getByRole('button', { name: 'Save new password' }).click();
+      await reader.page.waitForURL(`${link}&error=short`);
+      assert.match(await reader.page.innerText('main [role="alert"]'), /^Use at least \d+ characters\.$/);
+
       await reader.page.getByLabel('New password').fill(password);
       await reader.page.getByRole('button', { name: 'Save new password' }).click();
       await reader.page.waitForURL(CHANGED);
