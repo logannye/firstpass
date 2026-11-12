@@ -52,7 +52,7 @@ const range = (a, b, step) => { const out = []; for (let v = a; v <= b + 1e-9; v
 
 // A set of axes with ticks and labels; returns the two scale functions and
 // the SVG for the frame. `flipY` puts larger values lower (an audiogram).
-function axes({ w = 520, h = 360, x, y, xLabel, yLabel, left = 64, right = 24, top = 20, bottom = 54, logX = false, flipY = false, xTickLabels }) {
+function axes({ w = 520, h = 360, x, y, xLabel, yLabel, left = 64, right = 24, top = 20, bottom = 54, logX = false, flipY = false, xTickLabels, yTickLabels }) {
   const pw = w - left - right, ph = h - top - bottom;
   const tx = logX
     ? (v) => left + (Math.log10(v) - Math.log10(x.min)) / (Math.log10(x.max) - Math.log10(x.min)) * pw
@@ -66,9 +66,9 @@ function axes({ w = 520, h = 360, x, y, xLabel, yLabel, left = 64, right = 24, t
     out.push(line(tx(v), top + ph, tx(v), top + ph + 5, { w: 1 }));
     out.push(text(tx(v), top + ph + 19, xTickLabels ? xTickLabels[i] : v));
   });
-  (y.ticks || []).forEach((v) => {
+  (y.ticks || []).forEach((v, i) => {
     out.push(line(left - 5, ty(v), left, ty(v), { w: 1 }));
-    out.push(text(left - 9, ty(v) + 4, v, { anchor: 'end' }));
+    out.push(text(left - 9, ty(v) + 4, yTickLabels ? yTickLabels[i] : v, { anchor: 'end' }));
   });
   if (xLabel) out.push(text(left + pw / 2, h - 12, xLabel));
   if (yLabel) out.push(text(16, top + ph / 2, yLabel, { rotate: -90 }));
@@ -756,6 +756,149 @@ function incidencePrevalence() {
 }
 
 // ---------------------------------------------------------------------------
+// Third set (q361 to q400).
+// ---------------------------------------------------------------------------
+const blobD = (pts) => {
+  const k = pts.length;
+  let d = 'M' + n(pts[0][0]) + ' ' + n(pts[0][1]);
+  for (let i = 0; i < k; i++) {
+    const p0 = pts[(i - 1 + k) % k], p1 = pts[i], p2 = pts[(i + 1) % k], p3 = pts[(i + 2) % k];
+    d += 'C' + [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6, p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6, p2[0], p2[1]].map(n).join(' ');
+  }
+  return d + 'Z';
+};
+const minus = (v) => (v < 0 ? '−' + -v : String(v));
+// Hollow vessels and ducts: every outline first, then every lumen, so that
+// branches open into one another.
+const tubes = (parts, cap = 'round') => [
+  ...parts.map(([pts, [outer]]) => stroke(splineD(pts), { w: outer, cap })),
+  ...parts.map(([pts, [, inner]]) => stroke(splineD(pts), { w: inner, stroke: '#fff', cap })),
+];
+const site = (px, py, lx, ly, tx, ty, s) => [line(px, py, lx, ly, { w: 1.2 }), letter(tx, ty, s)].join('\n');
+
+// The arteries at the base of the brain seen from below, so the patient's
+// right is at the left of the drawing. Five lettered sites.
+function cerebralArteries() {
+  const w = 470, h = 480, cx = 235;
+  const big = [13, 8], mid = [9, 5], small = [7, 3];
+  const side = (s) => [
+    [[[cx + s * 58, 190], [cx + s * 36, 166], [cx + s * 14, 150]], big],
+    [[[cx + s * 14, 150], [cx + s * 11, 100], [cx + s * 15, 46]], big],
+    [[[cx + s * 58, 190], [cx + s * 110, 180], [cx + s * 168, 166]], big],
+    [[[cx + s * 168, 166], [cx + s * 198, 144]], mid],
+    [[[cx + s * 168, 166], [cx + s * 202, 184]], mid],
+    [[[cx + s * 58, 190], [cx + s * 57, 224], [cx + s * 50, 256]], mid],
+    [[[cx, 262], [cx + s * 24, 259], [cx + s * 50, 256], [cx + s * 108, 268], [cx + s * 150, 304], [cx + s * 166, 350]], big],
+    [[[cx, 292], [cx + s * 46, 292], [cx + s * 96, 308], [cx + s * 128, 348]], small],
+    [[[cx, 366], [cx + s * 50, 372], [cx + s * 108, 396]], small],
+    [[[cx + s * 42, 470], [cx + s * 32, 436], [cx, 398]], big],
+  ];
+  const out = tubes([...side(-1), ...side(1), [[[cx - 14, 150], [cx + 14, 150]], mid], [[[cx, 398], [cx, 262]], [15, 10]]]);
+  out.push(circle(cx - 58, 190, 10, { w: 2.5, fill: '#ccc' }), circle(cx + 58, 190, 10, { w: 2.5, fill: '#ccc' }));
+  out.push(text(cx, 24, 'Anterior', { size: 12 }), text(48, 96, 'Right', { size: 12 }), text(w - 48, 96, 'Left', { size: 12 }));
+  out.push(line(cx + 68, 196, cx + 104, 212, { w: 1 }), text(cx + 108, 217, 'Internal carotid', { anchor: 'start', size: 12 }), text(cx + 108, 232, 'artery (cut)', { anchor: 'start', size: 12 }));
+  out.push(site(cx, 156, cx, 184, cx, 203, 'A'), site(cx - 63, 224, cx - 98, 224, cx - 110, 230, 'B'),
+    site(cx - 115, 171, cx - 115, 140, cx - 115, 134, 'C'), site(cx + 9, 330, cx + 42, 330, cx + 54, 336, 'D'),
+    site(cx - 41, 442, cx - 74, 442, cx - 86, 448, 'E'));
+  return doc(w, h, out);
+}
+
+// Cardiac output and venous return against right atrial pressure: three pump
+// curves and three return lines. The lettered points are where they cross,
+// found by bisection so the dots sit exactly on both curves.
+function cardiacOutput() {
+  const W = 560, H = 420, top = 12;
+  const xs = range(-4, 10, 2);
+  const ax = axes({ w: W, h: H, x: { min: -4, max: 10, ticks: xs }, y: { min: 0, max: top, ticks: range(0, top, 2) },
+    xLabel: 'Right atrial pressure (mm Hg)', yLabel: 'Cardiac output or venous return (L/min)', xTickLabels: xs.map(minus) });
+  const pump = (max) => (p) => max / (1 + Math.exp(-(p - 0.33) / 1.8));
+  const back = (pms) => (p) => (pms - Math.max(p, -2)) / 1.4;
+  const cross = (f, g) => { let lo = -4, hi = 10; for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; if (f(m) < g(m)) lo = m; else hi = m; } return [lo, f(lo)]; };
+  const out = [...ax.frame];
+  for (const [max, base] of [[18, false], [11, true], [6, false]]) {
+    const f = pump(max), pts = range(0, 280, 1).map((i) => -4 + i / 20).filter((p) => f(p) <= top).map((p) => [ax.tx(p), ax.ty(f(p))]);
+    out.push(path(pts, base ? { w: 2.4 } : { w: 1.6, dash: '7 5' }));
+  }
+  for (const [pms, base] of [[11, false], [7, true], [3.5, false]]) {
+    out.push(curve(ax, back(pms), -4, Math.min(pms, 10), 150, base ? { w: 2.4 } : { w: 1.6, dash: '7 5' }));
+  }
+  const points = [['N', 11, 7, -2, -12], ['A', 11, 3.5, -4, 22], ['B', 18, 7, -11, -15], ['C', 11, 11, 4, -12], ['D', 6, 7, 2, 23], ['E', 6, 11, 14, -8]];
+  for (const [label, max, pms, dx, dy] of points) {
+    const [p, q] = cross(pump(max), back(pms));
+    out.push(dot(ax.tx(p), ax.ty(q), 4.5), letter(ax.tx(p) + dx, ax.ty(q) + dy, label));
+  }
+  return doc(W, H, out);
+}
+
+// Volume exhaled against time in a forced expiration: each curve rises toward
+// its own total at its own rate.
+function forcedExpiration() {
+  const ax = axes({ right: 44, x: { min: 0, max: 6, ticks: range(0, 6, 1) }, y: { min: 0, max: 4, ticks: range(0, 4, 1) },
+    xLabel: 'Time (seconds)', yLabel: 'Volume exhaled (L)' });
+  const out = [];
+  for (const v of range(1, 4, 1)) out.push(line(ax.left, ax.ty(v), ax.left + ax.pw, ax.ty(v), { w: 0.6, stroke: '#ddd' }));
+  for (const t of range(1, 6, 1)) out.push(line(ax.tx(t), ax.top, ax.tx(t), ax.top + ax.ph, { w: 0.6, stroke: '#ddd' }));
+  out.push(...ax.frame);
+  for (const [label, total, tau] of [['A', 3.0, 0.7], ['B', 2.6, 2.0], ['C', 1.7, 0.35], ['D', 1.3, 2.6]]) {
+    const v = (t) => total * (1 - Math.exp(-t / tau));
+    out.push(curve(ax, v, 0, 6, 240, { w: 2 }), letter(ax.tx(6) + 16, ax.ty(v(6)) + 6, label));
+  }
+  return doc(520, 360, out);
+}
+
+// The liver, gallbladder, bile ducts, pancreas and duodenum from the front,
+// with five lettered sites along the ducts.
+function biliaryTract() {
+  const w = 500, h = 480, duct = [11, 6], fine = [8, 4];
+  const out = [];
+  out.push(stroke(blobD([[36, 96], [70, 46], [150, 26], [250, 26], [350, 40], [430, 62], [452, 84], [420, 100], [350, 104], [290, 112], [240, 118], [200, 116], [150, 128], [100, 150], [56, 150]]), { w: 1.8, fill: '#e6e6e6' }));
+  out.push(stroke(blobD([[176, 302], [210, 290], [260, 292], [320, 278], [390, 254], [450, 242], [468, 258], [452, 282], [400, 302], [340, 328], [290, 350], [250, 370], [214, 388], [184, 384], [168, 358], [166, 326]]), { w: 1.5, fill: '#f0f0f0' }));
+  const ducts = tubes([
+    [[[178, 90], [210, 116], [232, 142]], duct], [[[292, 86], [258, 112], [236, 142]], duct], [[[234, 142], [234, 206]], duct],
+    [[[152, 160], [178, 166], [200, 186], [232, 208]], fine],
+    [[[234, 206], [238, 252], [232, 300], [212, 336], [186, 352]], duct],
+    [[[454, 262], [400, 282], [340, 304], [280, 324], [228, 342], [186, 352]], fine],
+    [[[186, 352], [150, 357]], duct],
+  ]);
+  out.push(...ducts.slice(0, ducts.length / 2));
+  out.push(...tubes([[[[210, 264], [176, 258], [146, 274], [136, 318], [138, 372], [150, 420], [186, 448], [250, 456], [300, 452]], [42, 37]]], 'butt'));
+  out.push(line(213, 243.5, 207, 284.5, { w: 2.5 }), line(298.5, 431, 301.5, 473, { w: 2.5 }));
+  out.push(stroke(blobD([[164, 160], [156, 186], [136, 220], [110, 248], [86, 254], [70, 238], [72, 210], [90, 184], [118, 162], [148, 150]]), { w: 1.8, fill: '#fff' }));
+  out.push(...ducts.slice(ducts.length / 2));
+  out.push(text(110, 84, 'Liver', { size: 12 }), text(8, 184, 'Gallbladder', { anchor: 'start', size: 12 }), text(74, 344, 'Duodenum', { size: 12 }), text(418, 326, 'Pancreas', { size: 12 }));
+  out.push(site(241, 172, 272, 172, 284, 178, 'A'), site(199, 179, 204, 162, 204, 156, 'B'), site(245, 252, 276, 252, 288, 258, 'C'),
+    site(340, 309, 340, 352, 340, 370, 'D'), dot(172, 354.5, 2.6), site(173, 356, 206, 404, 210, 422, 'E'));
+  return doc(w, h, out);
+}
+
+// Urine osmolality each hour while water is withheld and for two hours after
+// desmopressin, which is marked by an arrow.
+function urineOsmolality() {
+  const ax = axes({ left: 72, x: { min: 0, max: 10, ticks: range(0, 10, 2) }, y: { min: 0, max: 1200, ticks: range(0, 1200, 200) },
+    xLabel: 'Time (hours)', yLabel: 'Urine osmolality (mOsmol/kg H₂O)' });
+  const values = [142, 146, 149, 153, 156, 158, 161, 163, 165, 167, 168].map((v, t) => [ax.tx(t), ax.ty(v)]);
+  const x = ax.tx(8), tip = ax.ty(250);
+  return doc(520, 360, [...ax.frame, path(values, { w: 2 }), ...values.map(([px, py]) => dot(px, py, 3.5)),
+    line(x, ax.ty(640), x, tip - 8, { w: 1.8 }), path([[x - 6, tip - 10], [x, tip], [x + 6, tip - 10]], { fill: '#000', close: true, w: 1 }),
+    text(x, ax.ty(690), 'Desmopressin')]);
+}
+
+// A receiver operating characteristic curve with four lettered thresholds and
+// the line of no discrimination.
+function rocCurve() {
+  const ticks = range(0, 1, 0.2), labels = ticks.map((v) => v.toFixed(1));
+  const ax = axes({ w: 460, h: 440, x: { min: 0, max: 1, ticks }, y: { min: 0, max: 1, ticks }, xLabel: '1 − Specificity', yLabel: 'Sensitivity',
+    xTickLabels: labels, yTickLabels: labels });
+  const pts = [[0, 0], [0.02, 0.25], [0.05, 0.45], [0.1, 0.64], [0.15, 0.75], [0.2, 0.808], [0.25, 0.848], [0.35, 0.9], [0.5, 0.95], [0.65, 0.98], [0.85, 0.995], [1, 1]];
+  const out = [...ax.frame, line(ax.tx(0), ax.ty(0), ax.tx(1), ax.ty(1), { w: 1.2, dash: '5 5', stroke: '#666' }),
+    stroke(splineD(pts.map(([x, y]) => [ax.tx(x), ax.ty(y)])), { w: 2.2 })];
+  for (const [label, x, y] of [['A', 0.05, 0.45], ['B', 0.15, 0.75], ['C', 0.35, 0.9], ['D', 0.65, 0.98]]) {
+    out.push(dot(ax.tx(x), ax.ty(y), 4.5), letter(ax.tx(x) + 15, ax.ty(y) + 21, label));
+  }
+  return doc(460, 440, out);
+}
+
+// ---------------------------------------------------------------------------
 // The figures, by the item that shows them. The file name says what kind of
 // figure it is and never what it shows.
 // ---------------------------------------------------------------------------
@@ -794,6 +937,12 @@ export const FIGURES = {
   'q352-plasma-concentration.svg': plasmaConcentration,
   'q356-scatter-plot.svg': scatterPlot,
   'q357-incidence-prevalence.svg': incidencePrevalence,
+  'q366-cerebral-arteries.svg': cerebralArteries,
+  'q375-cardiac-output.svg': cardiacOutput,
+  'q379-forced-expiration.svg': forcedExpiration,
+  'q383-biliary-tract.svg': biliaryTract,
+  'q387-urine-osmolality.svg': urineOsmolality,
+  'q397-roc-curve.svg': rocCurve,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -66,7 +66,7 @@ Cells no integer can satisfy, by size (computed in
 | 10 | 7 of the 15 cells |
 
 **Every block is a different block.** `js/blockplan.js` draws each one at
-random from the 360-item bank, and two blocks of the same size will not hold
+random from the 400-item bank, and two blocks of the same size will not hold
 the same items. The distribution survives that because the randomness is
 **confined inside each stratum**:
 
@@ -103,37 +103,37 @@ reveals correctness. In Study Mode it retains the explicit result panel and a
 
 ## The question set
 
-`data/questions.js` ships a bank of 360 original items whose subject-matter mix
+`data/questions.js` ships a bank of 400 original items whose subject-matter mix
 is proportioned to the **published USMLE Step 1 test specifications** — the
 percentage ranges recorded, with source URLs and a retrieval date, in
 `reference/step1-specifications.json`.
 
 The counts are not hand-chosen. They are the largest-remainder apportionment
-of 360 seats over each specification table's range midpoints, and
+of 400 seats over each specification table's range midpoints, and
 `test/unit/questions.test.mjs` recomputes that apportionment from the JSON and
 checks the file against it. Every cell lands inside its published range, so
 every block drawn from the bank starts from a conformant population:
 
 | System | n | % | published |
 |---|---:|---:|---|
-| Human Development | 7 | 1.9 | 1–3 |
-| Blood & Lymphoreticular/Immune Systems | 39 | 10.8 | 9–13 |
-| Behavioral Health & Nervous Systems/Special Senses | 43 | 11.9 | 10–14 |
-| Musculoskeletal, Skin & Subcutaneous Tissue | 35 | 9.7 | 8–12 |
-| Cardiovascular System | 32 | 8.9 | 7–11 |
-| Respiratory & Renal/Urinary Systems | 46 | 12.8 | 11–15 |
-| Gastrointestinal System | 28 | 7.8 | 6–10 |
-| Reproductive & Endocrine Systems | 50 | 13.9 | 12–16 |
-| Multisystem Processes & Disorders | 35 | 9.7 | 8–12 |
-| Biostatistics & Epidemiology/Population Health | 18 | 5.0 | 4–6 |
-| Social Sciences: Communication and Interpersonal Skills | 27 | 7.5 | 6–9 |
+| Human Development | 8 | 2.0 | 1–3 |
+| Blood & Lymphoreticular/Immune Systems | 43 | 10.8 | 9–13 |
+| Behavioral Health & Nervous Systems/Special Senses | 47 | 11.8 | 10–14 |
+| Musculoskeletal, Skin & Subcutaneous Tissue | 39 | 9.8 | 8–12 |
+| Cardiovascular System | 36 | 9.0 | 7–11 |
+| Respiratory & Renal/Urinary Systems | 51 | 12.8 | 11–15 |
+| Gastrointestinal System | 32 | 8.0 | 6–10 |
+| Reproductive & Endocrine Systems | 55 | 13.8 | 12–16 |
+| Multisystem Processes & Disorders | 39 | 9.8 | 8–12 |
+| Biostatistics & Epidemiology/Population Health | 20 | 5.0 | 4–6 |
+| Social Sciences: Communication and Interpersonal Skills | 30 | 7.5 | 6–9 |
 
 | Physician task / competency | n | % | published |
 |---|---:|---:|---|
-| Medical Knowledge: Applying Foundational Science Concepts | 234 | 65.0 | 60–70 |
-| Patient Care: Diagnosis | 81 | 22.5 | 20–25 |
-| Communication and Interpersonal Skills | 27 | 7.5 | 6–9 |
-| Practice-based Learning & Improvement | 18 | 5.0 | 4–6 |
+| Medical Knowledge: Applying Foundational Science Concepts | 260 | 65.0 | 60–70 |
+| Patient Care: Diagnosis | 90 | 22.5 | 20–25 |
+| Communication and Interpersonal Skills | 30 | 7.5 | 6–9 |
+| Practice-based Learning & Improvement | 20 | 5.0 | 4–6 |
 
 The specifications' third table (Discipline) is recorded in the JSON but
 deliberately **not** gated: the USMLE states Step 1 items are written to be
@@ -156,7 +156,7 @@ ceiling of the day's quota (Gastrointestinal owes 22 items over 14 blocks, so
 exactly, Human Development's 5 items included. A bank holding at least that
 many live items in every system (280 items apportioned as above is the
 smallest) is served with no item repeated in the day. The bank shipped here
-holds 360, so a day draws 280 of them and repeats none. A smaller bank
+holds 400, so a day draws 280 of them and repeats none. A smaller bank
 recycles: only the systems that have run out, least recently used item first,
 never an item twice in one block or in two consecutive blocks.
 `test/unit/examday.test.mjs` drives all fourteen blocks on both kinds of bank.
@@ -228,7 +228,7 @@ no longer matches the bank. Re-run it after every change to the bank.
 
 Every item carries `disciplines`, and every published discipline row is in
 range; items have four to seven options, some as
-option tables; laboratory panels are set out as aligned results; 34 items
+option tables; laboratory panels are set out as aligned results; 40 items
 show a figure in the exhibit viewer and four more carry an inline graph. Every item is written to the form measured from the
 official sample booklet (`docs/STEP1-BLUEPRINT.md`, section 12). What is still
 short of the published record (the pictorial items above all) is listed in
@@ -285,7 +285,7 @@ for research that was never done:
   cannot provide the operating-system lockdown or proctor controls used at a
   Prometric workstation.
 - **The bank holds little more than one exam day.** Exam Mode serves 280 of
-  the 360 items across the fourteen blocks, none of them twice, so a second day
+  the 400 items across the fourteen blocks, none of them twice, so a second day
   is mostly the same items dealt differently. A bank that is short in some system (an earlier, smaller
   seed still in the database, for instance) recycles instead: once a system's
   unseen items run out it reuses its least recently used ones, never within a
