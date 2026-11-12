@@ -95,8 +95,10 @@ const sections: LegalSection[] = [
     body: (
       <p>
         The questions, the text and design of the site, and the software behind it belong to firstpass
-        and are protected by copyright and other laws. These terms give you permission to use them as
-        described above and nothing more.
+        and are protected by copyright and other laws. Some of the photographs and scans shown in
+        questions come from other sources. They are in the public domain or are used under a licence
+        from their authors, and the <Link href="/credits">image credits</Link> page lists them. These
+        terms give you permission to use firstpass as described above and nothing more.
       </p>
     ),
   },

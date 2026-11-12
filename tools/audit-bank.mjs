@@ -138,6 +138,10 @@ export function audit(bank, spec) {
     belowMinOptions: bank.filter((q) => q.options.length < fmt.minOptions).map((q) => q.id),
     notSingleKey: bank.filter((q) => q.options.filter((o) => o.label === q.answer).length !== 1).map((q) => q.id),
     withMedia: bank.filter((q) => q.media).length,
+    // A drawing is an SVG written by tools/gen-figures.mjs. Anything else is a
+    // picture somebody else made, with its source in docs/image-sources.json.
+    withDrawing: bank.filter((q) => q.media && /\.svg$/i.test(q.media.src)).length,
+    withPicture: bank.filter((q) => q.media && !/\.svg$/i.test(q.media.src)).length,
     withGraph: bank.filter((q) => Array.isArray(q.stemBlocks) && q.stemBlocks.some((b) => b && b.type === "chart")).length,
     arrowTables: bank.filter((q) => Array.isArray(q.optionHeaders) && q.optionHeaders.length).length,
     tabularVignette: bank.filter((q) => /\n/.test(q.stem) || /<table/i.test(q.stem)).length,
@@ -226,7 +230,7 @@ export function render(r, spec, date) {
       ["One best answer per item", f.notSingleKey.length ? `**${f.notSingleKey.length} items without exactly one keyed option:** ${list(f.notSingleKey)}` : `all ${r.size} items have exactly one keyed option`],
       [`"${spec.itemFormat.minOptions} or more response options"`, f.belowMinOptions.length ? `**below minimum:** ${list(f.belowMinOptions)}` : "no item below the minimum"],
       ["Option counts vary (official samples show 5 and 6)", f.optionCounts.map((x) => `${x.key} options: ${x.n} (${pct(x.pct)})`).join("; ")],
-      ['"A portion of the questions involves interpretation of graphic or pictorial materials"', `${f.withMedia} of ${r.size} items show a figure in the exhibit viewer, every one a drawing from tools/gen-figures.mjs (tracings, graphs, pedigrees, diagrams); none is a photograph, radiograph or micrograph. ${f.withGraph} more carry an inline graph`],
+      ['"A portion of the questions involves interpretation of graphic or pictorial materials"', `${f.withMedia} of ${r.size} items (${pct((100 * f.withMedia) / r.size)}) show a figure in the exhibit viewer: ${f.withDrawing} drawings from tools/gen-figures.mjs (tracings, graphs, pedigrees, diagrams) and ${f.withPicture} photographs, radiographs, scans and micrographs from the sources in docs/image-sources.json. ${f.withGraph} more carry an inline graph`],
       ["Options that are combinations of directional changes (the page's own example is a table of arrows)", `${f.arrowTables} option-table items; ${f.arrowOptions} more state such combinations in prose`],
     ]), "",
     `Also counted: ${f.tabularVignette} items whose vignette contains a tabular block (laboratory values set out in lines), and ${f.numericOptions} whose options are all numeric.`, "");

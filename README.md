@@ -66,7 +66,7 @@ Cells no integer can satisfy, by size (computed in
 | 10 | 7 of the 15 cells |
 
 **Every block is a different block.** `js/blockplan.js` draws each one at
-random from the 400-item bank, and two blocks of the same size will not hold
+random from the 444-item bank, and two blocks of the same size will not hold
 the same items. The distribution survives that because the randomness is
 **confined inside each stratum**:
 
@@ -103,37 +103,37 @@ reveals correctness. In Study Mode it retains the explicit result panel and a
 
 ## The question set
 
-`data/questions.js` ships a bank of 400 original items whose subject-matter mix
+`data/questions.js` ships a bank of 444 original items whose subject-matter mix
 is proportioned to the **published USMLE Step 1 test specifications** — the
 percentage ranges recorded, with source URLs and a retrieval date, in
 `reference/step1-specifications.json`.
 
 The counts are not hand-chosen. They are the largest-remainder apportionment
-of 400 seats over each specification table's range midpoints, and
+of 444 seats over each specification table's range midpoints, and
 `test/unit/questions.test.mjs` recomputes that apportionment from the JSON and
 checks the file against it. Every cell lands inside its published range, so
 every block drawn from the bank starts from a conformant population:
 
 | System | n | % | published |
 |---|---:|---:|---|
-| Human Development | 8 | 2.0 | 1–3 |
-| Blood & Lymphoreticular/Immune Systems | 43 | 10.8 | 9–13 |
-| Behavioral Health & Nervous Systems/Special Senses | 47 | 11.8 | 10–14 |
-| Musculoskeletal, Skin & Subcutaneous Tissue | 39 | 9.8 | 8–12 |
-| Cardiovascular System | 36 | 9.0 | 7–11 |
-| Respiratory & Renal/Urinary Systems | 51 | 12.8 | 11–15 |
-| Gastrointestinal System | 32 | 8.0 | 6–10 |
-| Reproductive & Endocrine Systems | 55 | 13.8 | 12–16 |
-| Multisystem Processes & Disorders | 39 | 9.8 | 8–12 |
-| Biostatistics & Epidemiology/Population Health | 20 | 5.0 | 4–6 |
-| Social Sciences: Communication and Interpersonal Skills | 30 | 7.5 | 6–9 |
+| Human Development | 9 | 2.0 | 1–3 |
+| Blood & Lymphoreticular/Immune Systems | 48 | 10.8 | 9–13 |
+| Behavioral Health & Nervous Systems/Special Senses | 52 | 11.7 | 10–14 |
+| Musculoskeletal, Skin & Subcutaneous Tissue | 44 | 9.9 | 8–12 |
+| Cardiovascular System | 39 | 8.8 | 7–11 |
+| Respiratory & Renal/Urinary Systems | 57 | 12.8 | 11–15 |
+| Gastrointestinal System | 35 | 7.9 | 6–10 |
+| Reproductive & Endocrine Systems | 61 | 13.7 | 12–16 |
+| Multisystem Processes & Disorders | 44 | 9.9 | 8–12 |
+| Biostatistics & Epidemiology/Population Health | 22 | 5.0 | 4–6 |
+| Social Sciences: Communication and Interpersonal Skills | 33 | 7.4 | 6–9 |
 
 | Physician task / competency | n | % | published |
 |---|---:|---:|---|
-| Medical Knowledge: Applying Foundational Science Concepts | 260 | 65.0 | 60–70 |
-| Patient Care: Diagnosis | 90 | 22.5 | 20–25 |
-| Communication and Interpersonal Skills | 30 | 7.5 | 6–9 |
-| Practice-based Learning & Improvement | 20 | 5.0 | 4–6 |
+| Medical Knowledge: Applying Foundational Science Concepts | 289 | 65.1 | 60–70 |
+| Patient Care: Diagnosis | 100 | 22.5 | 20–25 |
+| Communication and Interpersonal Skills | 33 | 7.4 | 6–9 |
+| Practice-based Learning & Improvement | 22 | 5.0 | 4–6 |
 
 The specifications' third table (Discipline) is recorded in the JSON but
 deliberately **not** gated: the USMLE states Step 1 items are written to be
@@ -156,7 +156,7 @@ ceiling of the day's quota (Gastrointestinal owes 22 items over 14 blocks, so
 exactly, Human Development's 5 items included. A bank holding at least that
 many live items in every system (280 items apportioned as above is the
 smallest) is served with no item repeated in the day. The bank shipped here
-holds 400, so a day draws 280 of them and repeats none. A smaller bank
+holds 444, so a day draws 280 of them and repeats none. A smaller bank
 recycles: only the systems that have run out, least recently used item first,
 never an item twice in one block or in two consecutive blocks.
 `test/unit/examday.test.mjs` drives all fourteen blocks on both kinds of bank.
@@ -191,13 +191,35 @@ node --env-file-if-exists=.env.local tools/seed-items.mjs
 The browser never downloads `data/questions.js`; authenticated block APIs read
 the Supabase copy so answer keys stay server-side.
 
-An item's `media` shows in the exhibit viewer beside the question. The figures
-in `img/` are original drawings (rhythm strips, loops, curves, pedigrees, blots,
-lettered diagrams and the like) written by `tools/gen-figures.mjs`; change the generator and run
-`node tools/gen-figures.mjs`, never the SVG files. `test/unit/figures.test.mjs`
-fails if a file differs from what the generator draws, if an item names a
-figure that is not there, or if a figure's alternative text names the finding
-the item asks for. Deploy the figures before seeding the items that use them.
+An item's `media` shows in the exhibit viewer beside the question. `img/` holds
+two kinds of figure.
+
+**Drawings** (`.svg`) are original: rhythm strips, loops, curves, pedigrees,
+blots, lettered diagrams and the like, written by `tools/gen-figures.mjs`.
+Change the generator and run `node tools/gen-figures.mjs`, never the SVG files.
+
+**Pictures** (`.jpg`, `.png`) are photographs, radiographs, scans and
+micrographs that other people made. A picture may be added only if it is in the
+public domain or under CC0 or CC BY (nothing with a NonCommercial, NoDerivatives
+or ShareAlike term), shows no identifiable person, and has an entry in
+`docs/image-sources.json` giving its source page, author, licence, the changes
+made to it and the SHA-256 of the file. Name the file for its item and its kind
+(`q405-radiograph.jpg`), never for what it shows, and save it without embedded
+metadata. After adding or replacing one, run
+`node tools/image-credits.mjs --write`: that rewrites
+`lib/site/image-credits.json`, which is all the public `/credits` page reads.
+`docs/image-sources.json` itself is never served, because it says which item
+shows which picture and a picture's title is usually the item's answer; for the
+same reason the public credits carry no item number and no file name, and give
+a title only for the CC BY works, whose licence requires it.
+
+`test/unit/figures.test.mjs` fails if a drawing differs from what the generator
+draws, if an item names a figure that is not there or `img/` holds one no item
+uses, if a picture has no source on record or is not the file the record
+describes, if a picture's licence is not an allowed one, if a picture carries
+metadata, if the public credits differ from the record or name an item, or if a
+figure's alternative text names the finding the item asks for. Deploy the
+figures before seeding the items that use them.
 
 `system` and `competency` are what the distribution gate reads. If you replace
 the bank with your own items, either tag them the same way or drop
@@ -228,11 +250,12 @@ no longer matches the bank. Re-run it after every change to the bank.
 
 Every item carries `disciplines`, and every published discipline row is in
 range; items have four to seven options, some as
-option tables; laboratory panels are set out as aligned results; 40 items
-show a figure in the exhibit viewer and four more carry an inline graph. Every item is written to the form measured from the
-official sample booklet (`docs/STEP1-BLUEPRINT.md`, section 12). What is still
-short of the published record (the pictorial items above all) is listed in
-section 10 of that file.
+option tables; laboratory panels are set out as aligned results; 75 items
+show a figure in the exhibit viewer (40 drawings and 35 photographs,
+radiographs, scans and micrographs) and four more carry an inline graph. Every
+item is written to the form measured from the official sample booklet
+(`docs/STEP1-BLUEPRINT.md`, section 12). What is still short of the published
+record is listed in section 10 of that file.
 
 ## Lab Values data
 
@@ -285,7 +308,7 @@ for research that was never done:
   cannot provide the operating-system lockdown or proctor controls used at a
   Prometric workstation.
 - **The bank holds little more than one exam day.** Exam Mode serves 280 of
-  the 400 items across the fourteen blocks, none of them twice, so a second day
+  the 444 items across the fourteen blocks, none of them twice, so a second day
   is mostly the same items dealt differently. A bank that is short in some system (an earlier, smaller
   seed still in the database, for instance) recycles instead: once a system's
   unseen items run out it reuses its least recently used ones, never within a

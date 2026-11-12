@@ -23,13 +23,26 @@ State Medical Boards (FSMB) and the National Board of Medical Examiners
 (NBME); this project is not affiliated with, endorsed by, or produced by
 either organization.
 
-The 40 items in data/questions.js are original, written for this
+The items in data/questions.js are original, written for this
 project. Their subject-matter MIX is proportioned to the percentage
 ranges the USMLE program publishes in the Step 1 content outline and
 test specifications (recorded, with source URLs and retrieval date, in
 reference/step1-specifications.json). Those percentages are published
 facts about the examination; no NBME item, stem, option or answer is
 reproduced.
+
+Figures shown with items are in img/. The drawings (.svg) are original,
+written by tools/gen-figures.mjs. The photographs, radiographs, scans
+and micrographs (.jpg, .png) were made by other people and are not this
+project's work. Each is in the public domain (works of the United
+States Government, most of them from the CDC Public Health Image
+Library) or is used under CC0 1.0, CC BY 2.0 or CC BY 4.0. None is
+under a NonCommercial, NoDerivatives or ShareAlike term. The source
+page, author, licence and the changes made to every one of them are
+recorded in docs/image-sources.json, and the credits the licences ask
+for are published at /credits (app/credits/page.tsx, from
+lib/site/image-credits.json). No author or agency named there is
+connected with this project or endorses it.
 
 Files under reference/ are captured from publicly accessible NBME
 orientation material and are retained as measurement source only. They

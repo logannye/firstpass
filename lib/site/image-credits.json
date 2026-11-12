@@ -1,0 +1,126 @@
+{
+  "total": 35,
+  "cdc": {
+    "count": 13,
+    "library": "https://phil.cdc.gov/",
+    "contributors": [
+      "Dr. Brinkman",
+      "Dr. D.S. Martin",
+      "Dr. Daniel P. Perl",
+      "Dr. Edwin P. Ewing, Jr.",
+      "Dr. Leanor Haley",
+      "Dr. Mae Melvin",
+      "James Gathany",
+      "Joe Millar",
+      "M. Rein"
+    ]
+  },
+  "usGovernment": {
+    "count": 3,
+    "agencies": [
+      "National Cancer Institute",
+      "National Eye Institute, National Institutes of Health",
+      "U.S. Department of Energy Human Genome Program"
+    ]
+  },
+  "cc0": {
+    "count": 8,
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "authors": [
+      "Ajay Kumar Chaurasiya",
+      "Makysm",
+      "Mikael Häggström, M.D.",
+      "Narraburra"
+    ]
+  },
+  "ccBy": [
+    {
+      "title": "Complete Hydatidiform Mole",
+      "author": "Ed Uthman",
+      "sourceUrl": "https://www.flickr.com/photos/euthman/39611782015/",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized."
+    },
+    {
+      "title": "Gastric Amyloidosis (Congo red stain, crossed polarizers)",
+      "author": "Ed Uthman",
+      "sourceUrl": "https://www.flickr.com/photos/euthman/3595031587/",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized."
+    },
+    {
+      "title": "Leiomyoma",
+      "author": "Ed Uthman",
+      "sourceUrl": "https://www.flickr.com/photos/euthman/119271509/",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Cropped to remove a ruler; resized."
+    },
+    {
+      "title": "Mature Cystic Teratoma of the Ovary",
+      "author": "Ed Uthman",
+      "sourceUrl": "https://www.flickr.com/photos/euthman/5560431170/",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized."
+    },
+    {
+      "title": "Monosodium Urate Crystals in Elbow Joint Fluid",
+      "author": "Ed Uthman",
+      "sourceUrl": "https://www.flickr.com/photos/euthman/43911233991/",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized."
+    },
+    {
+      "title": "Sickle Cell Anemia",
+      "author": "Ed Uthman",
+      "sourceUrl": "https://www.flickr.com/photos/euthman/5610746554/",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized."
+    },
+    {
+      "title": "Figure 2A of \"Giardia and Vilém Dušan Lambl\", PLoS Neglected Tropical Diseases 2014;8(5):e2686",
+      "author": "Eva Nohýnková (photograph), in an article by Marie Lipoldová",
+      "sourceUrl": "https://doi.org/10.1371/journal.pntd.0002686",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Saved again without its embedded data; otherwise unchanged."
+    },
+    {
+      "title": "Figure 4a of \"Diagnosis of myocardial infarction at autopsy: AECVP reappraisal in the light of the current clinical classification\", Virchows Archiv 2020;476:179–194",
+      "author": "Katarzyna Michaud and colleagues",
+      "sourceUrl": "https://doi.org/10.1007/s00428-019-02662-1",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Cropped to remove a panel letter."
+    },
+    {
+      "title": "Shingles Rash",
+      "author": "National Institute of Allergy and Infectious Diseases (NIAID)",
+      "sourceUrl": "https://www.flickr.com/photos/niaid/46560965991/",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized."
+    },
+    {
+      "title": "Figure 8 of \"Acromegaly\", Orphanet Journal of Rare Diseases 2008;3:17",
+      "author": "Philippe Chanson and Sylvie Salenave",
+      "sourceUrl": "https://doi.org/10.1186/1750-1172-3-17",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Cropped to the central part of one panel, which removed text printed on the scan, and enlarged."
+    },
+    {
+      "title": "Figure 3 of \"Pulmonary embolism and patent foramen ovale thrombosis: the key role of TEE\", Cardiovascular Ultrasound 2007;5:26",
+      "author": "Walter Serra, Giuseppe De Iaco, Claudio Reverberi and Tiziano Gherli",
+      "sourceUrl": "https://doi.org/10.1186/1476-7120-5-26",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Cropped to remove a panel letter."
+    }
+  ]
+}
