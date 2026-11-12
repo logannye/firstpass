@@ -14,8 +14,6 @@ const OPTIONS = [
 ] as const;
 
 const ITEM = 7;
-const TOTAL = 40;
-const RAIL_ROWS = TOTAL;
 // What the block looked like before the visitor arrived: six answered, one
 // of them marked for review.
 const MARKED_BEFORE = 4;
@@ -44,11 +42,21 @@ function Tool({ label, children }: { label: string; children: React.ReactNode })
   );
 }
 
-export function ExamPreview() {
+// With no props this is a 40-question study block with most of its hour left,
+// which is what the landing page shows. The page about the exam screen shows
+// a block of test day instead: its length, its place in the day and, under
+// the block's clock, the day's (`daySeconds`, as it stood when the block had
+// `blockSeconds` left).
+export function ExamPreview({ total = 40, block = '1 of 1', blockSeconds = 49 * 60 + 12, daySeconds }: {
+  total?: number;
+  block?: string;
+  blockSeconds?: number;
+  daySeconds?: number;
+}) {
   const [chosen, setChosen] = useState<string | null>(null);
   const [struck, setStruck] = useState<string[]>([]);
   const [marked, setMarked] = useState(false);
-  const [seconds, setSeconds] = useState(49 * 60 + 12);
+  const [seconds, setSeconds] = useState(blockSeconds);
 
   useEffect(() => {
     const id = setInterval(() => setSeconds((s) => (s > 0 ? s - 1 : 0)), 1000);
@@ -65,7 +73,7 @@ export function ExamPreview() {
       <div className="xp-rail" aria-hidden="true">
         <div className="xp-rail-head">Question<br />Status</div>
         <ol>
-          {Array.from({ length: RAIL_ROWS }, (_, i) => {
+          {Array.from({ length: total }, (_, i) => {
             const n = i + 1;
             const answered = n < ITEM || (n === ITEM && chosen !== null);
             const flagged = n === MARKED_BEFORE || (n === ITEM && marked);
@@ -81,7 +89,7 @@ export function ExamPreview() {
       </div>
 
       <div className="xp-head" aria-hidden="true">
-        <span className="xp-box">Item: {ITEM} of {TOTAL}<br />Block: 1 of 1</span>
+        <span className="xp-box">Item: {ITEM} of {total}<br />Block: {block}</span>
         <span className="xp-nav">
           <span className="xp-wide xp-step">
             <svg viewBox="0 0 28 28" aria-hidden="true">
@@ -90,7 +98,7 @@ export function ExamPreview() {
             </svg>
             Previous
           </span>
-          <span>{ITEM} / {TOTAL}</span>
+          <span>{ITEM} / {total}</span>
           <span className="xp-wide xp-step">
             <svg viewBox="0 0 28 28" aria-hidden="true">
               <circle cx="14" cy="14" r="13" fill="#fff" />
@@ -173,8 +181,17 @@ export function ExamPreview() {
       </div>
 
       <div className="xp-foot" aria-hidden="true">
-        <span className="xp-box">
+        <span className={daySeconds === undefined ? 'xp-box' : 'xp-box xp-two'}>
           Block Time Remaining: <span className="xp-clock" suppressHydrationWarning>{clock(seconds)}</span>
+          {daySeconds !== undefined && (
+            <>
+              <br />
+              Day Time Remaining:{' '}
+              <span className="xp-clock" suppressHydrationWarning>
+                {clock(Math.max(0, daySeconds - (blockSeconds - seconds)))}
+              </span>
+            </>
+          )}
         </span>
         <span className="xp-wide xp-tool">
           <svg viewBox="0 0 30 30" aria-hidden="true">
