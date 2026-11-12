@@ -1,4 +1,4 @@
-// A 360-item BANK whose content mix matches the published USMLE Step 1 test
+// A 400-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -7,29 +7,29 @@
 // The percentage ranges live in reference/step1-specifications.json, recorded
 // from usmle.org on 2026-08-18 with the source URLs. The per-system and
 // per-competency counts below are NOT hand-chosen: they are the largest-
-// remainder (Hamilton) apportionment of 360 seats over each table's range
+// remainder (Hamilton) apportionment of 400 seats over each table's range
 // midpoints, and test/unit/questions.test.mjs recomputes that apportionment
 // from the JSON and checks this file against it. Every resulting cell lands
 // inside its published range:
 //
 //   System                                                    n       %  range
-//   Human Development                                         7   1.94%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   39  10.83%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       43  11.94%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              35   9.72%  8-12
-//   Cardiovascular System                                    32   8.89%  7-11
-//   Respiratory & Renal/Urinary Systems                      46  12.78%  11-15
-//   Gastrointestinal System                                  28   7.78%  6-10
-//   Reproductive & Endocrine Systems                         50  13.89%  12-16
-//   Multisystem Processes & Disorders                        35   9.72%  8-12
-//   Biostatistics & Epidemiology/Population Health           18   5.00%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  27   7.50%  6-9
+//   Human Development                                         8   2.00%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   43  10.75%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       47  11.75%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              39   9.75%  8-12
+//   Cardiovascular System                                    36   9.00%  7-11
+//   Respiratory & Renal/Urinary Systems                      51  12.75%  11-15
+//   Gastrointestinal System                                  32   8.00%  6-10
+//   Reproductive & Endocrine Systems                         55  13.75%  12-16
+//   Multisystem Processes & Disorders                        39   9.75%  8-12
+//   Biostatistics & Epidemiology/Population Health           20   5.00%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  30   7.50%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 234  65.00%  60-70
-//   Patient Care: Diagnosis                                    81  22.50%  20-25
-//   Communication and Interpersonal Skills                     27   7.50%  6-9
-//   Practice-based Learning & Improvement                      18   5.00%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 260  65.00%  60-70
+//   Patient Care: Diagnosis                                    90  22.50%  20-25
+//   Communication and Interpersonal Skills                     30   7.50%  6-9
+//   Practice-based Learning & Improvement                      20   5.00%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -5598,5 +5598,615 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "Warn the supervisor and notify the police" }
     ],
     answer: "E"
+  },
+  {
+    id: "q361",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 13-year-old girl is brought to the office by her mother for a well-child examination. Menarche occurred 4 months ago; she has had three menstrual periods, each lasting 5 days. She has grown 8 cm (3 in) during the past year. She eats a varied diet that includes meat and dairy products, and she takes no medications or supplements. Vital signs are within normal limits. She is at the 60th percentile for height and the 50th percentile for weight. Breast development and pubic hair development are sexual maturity rating 4. Her mother asks whether her daughter's nutritional needs have changed. The onset of menstruation has most increased this patient's daily requirement for which of the following?",
+    options: [
+      { label: "A", text: "Calcium" },
+      { label: "B", text: "Folate" },
+      { label: "C", text: "Iodine" },
+      { label: "D", text: "Iron" },
+      { label: "E", text: "Vitamin D" },
+      { label: "F", text: "Zinc" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q362",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "pathology"],
+    stem: "A 16-year-old boy with sickle cell disease comes to the office for a follow-up examination. During the past year, he has been hospitalized four times because of severe pain in his back and legs and once because of fever, chest pain, and a new pulmonary infiltrate. His only medication is folic acid. Temperature is 36.8°C (98.2°F), pulse is 88/min, respirations are 16/min, and blood pressure is 112/68 mm Hg. Physical examination shows scleral icterus. Hemoglobin concentration is 7.9 g/dL. Which of the following is the most appropriate pharmacotherapy to decrease the frequency of these episodes?",
+    options: [
+      { label: "A", text: "Aspirin" },
+      { label: "B", text: "Deferoxamine" },
+      { label: "C", text: "Erythropoietin" },
+      { label: "D", text: "Filgrastim" },
+      { label: "E", text: "Hydroxyurea" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q363",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "genetics"],
+    stem: "A 17-year-old girl comes to the office for a health maintenance examination before she leaves for college. She feels well. Her parents emigrated from Greece, and her father was once told that he has mild anemia. Menses occur at regular 28-day intervals and last 4 days. She takes no medications. Vital signs are within normal limits. Physical examination shows no abnormalities. Results of laboratory studies are shown:\n\nHemoglobin: 11.2 g/dL\nErythrocyte count: 5.6 million/mm³\nMean corpuscular volume: 64 μm³\nSerum ferritin: 85 ng/mL (N=15–150)\n\nA peripheral blood smear shows small, pale erythrocytes and target cells. Which of the following is most likely to confirm the diagnosis?",
+    options: [
+      { label: "A", text: "Bone marrow biopsy" },
+      { label: "B", text: "Direct antiglobulin test" },
+      { label: "C", text: "Hemoglobin electrophoresis" },
+      { label: "D", text: "Osmotic fragility test" },
+      { label: "E", text: "Serum lead concentration" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q364",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "biochemistry"],
+    stem: "A 66-year-old woman comes to the office because of a 1-week history of fatigue, sore throat, and easy bruising. She received a kidney transplant 3 years ago and takes azathioprine and prednisone. Four weeks ago, allopurinol was added to her regimen after a second episode of acute gout. Temperature is 38.2°C (100.8°F), pulse is 104/min, respirations are 18/min, and blood pressure is 124/76 mm Hg. Physical examination shows pallor, shallow oral ulcers, and petechiae over the lower extremities. Results of laboratory studies are shown:\n\nHemoglobin: 7.8 g/dL\nLeukocyte count: 1400/mm³\nPlatelet count: 38,000/mm³\n\nWhich of the following is the most likely cause of this patient's laboratory findings?",
+    options: [
+      { label: "A", text: "Autoimmune destruction of hematopoietic stem cells" },
+      { label: "B", text: "Decreased inactivation of 6-mercaptopurine" },
+      { label: "C", text: "Displacement of azathioprine from plasma proteins" },
+      { label: "D", text: "Induction of hepatic cytochrome P450 enzymes" },
+      { label: "E", text: "Inhibition of dihydrofolate reductase" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q365",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A 58-year-old woman comes to the office because of a 4-month history of fatigue and increasing difficulty walking. For the past 2 years, she has taken several high-dose zinc tablets daily because she read that they prevent colds. She eats a balanced diet that includes meat, dairy products, and vegetables, and she does not drink alcohol. Temperature is 36.9°C (98.4°F), pulse is 92/min, respirations are 14/min, and blood pressure is 118/72 mm Hg. Physical examination shows pallor. Vibration and joint position sense are decreased in the feet, and her gait is stiff and wide-based. Results of laboratory studies are shown:\n\nHemoglobin: 8.9 g/dL\nMean corpuscular volume: 102 μm³\nLeukocyte count: 2600/mm³\nSegmented neutrophils: 28%\nPlatelet count: 240,000/mm³\n\nSerum vitamin B12 (cobalamin) and folate concentrations are within the reference ranges. This patient most likely has a deficiency of which of the following?",
+    options: [
+      { label: "A", text: "Copper" },
+      { label: "B", text: "Iron" },
+      { label: "C", text: "Selenium" },
+      { label: "D", text: "Vitamin B1 (thiamine)" },
+      { label: "E", text: "Vitamin B6 (pyridoxine)" },
+      { label: "F", text: "Vitamin E" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q366",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 52-year-old woman is brought to the emergency department because of a 6-hour history of severe headache that began suddenly while she was lifting a box. She has hypertension and has smoked one pack of cigarettes daily for 30 years. Temperature is 37.2°C (99.0°F), pulse is 96/min, respirations are 18/min, and blood pressure is 172/98 mm Hg. She is alert. The right eyelid droops. The right pupil is 6 mm and does not react to light; the left pupil is 3 mm and reacts briskly. When she looks straight ahead, the right eye is directed downward and outward. There is resistance to passive flexion of the neck. A CT scan of the head shows blood in the subarachnoid space. A diagram of the arteries at the base of the brain as seen from below is shown. An aneurysm at which of the following labeled sites is the most likely cause of this patient's findings?",
+    options: [
+      { label: "A", text: "A" },
+      { label: "B", text: "B" },
+      { label: "C", text: "C" },
+      { label: "D", text: "D" },
+      { label: "E", text: "E" }
+    ],
+    answer: "B",
+    media: { src: "img/q366-cerebral-arteries.svg", alt: "A diagram of the arteries at the base of the brain as seen from below, with five sites labeled A through E." }
+  },
+  {
+    id: "q367",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 76-year-old woman is brought to the emergency department by her daughter because of a 2-day history of confusion; she has been unable to urinate since the previous evening. Ten days ago, amitriptyline was prescribed for burning pain in her feet caused by diabetic neuropathy. Her other medications are metformin and lisinopril. Temperature is 37.4°C (99.3°F), pulse is 108/min, respirations are 16/min, and blood pressure is 134/82 mm Hg. She is oriented to person only. The pupils are 6 mm and react sluggishly to light. The oral mucosa is dry, and the skin is warm and flushed. Bowel sounds are decreased. A suprapubic mass is palpated; catheterization of the bladder yields 900 mL of urine. Which of the following actions of the new drug is the most likely cause of this patient's current condition?",
+    options: [
+      { label: "A", text: "Blockade of cardiac sodium channels" },
+      { label: "B", text: "Blockade of histamine H1 receptors" },
+      { label: "C", text: "Blockade of muscarinic receptors" },
+      { label: "D", text: "Inhibition of norepinephrine reuptake" },
+      { label: "E", text: "Inhibition of serotonin reuptake" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q368",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "nutrition"],
+    stem: "A 15-year-old girl is brought to the office by her mother because of a 6-month history of weight loss. Her mother says that her daughter cuts her food into small pieces, eats only vegetables and rice cakes, and runs 8 km (5 mi) every morning before school. The patient says that her thighs are fat and that she wants to lose another 2 kg (4.4 lb). She has not had a menstrual period for 4 months. She does not induce vomiting or use laxatives. She is an honors student. She is 163 cm (5 ft 4 in) tall and weighs 41 kg (90 lb); BMI is 15.4 kg/m². Temperature is 35.9°C (96.6°F), pulse is 48/min, respirations are 12/min, and blood pressure is 84/52 mm Hg. Physical examination shows dry skin and fine, soft hair over the back and arms. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Anorexia nervosa" },
+      { label: "B", text: "Avoidant/restrictive food intake disorder" },
+      { label: "C", text: "Body dysmorphic disorder" },
+      { label: "D", text: "Bulimia nervosa" },
+      { label: "E", text: "Hyperthyroidism" },
+      { label: "F", text: "Major depressive disorder" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q369",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A 74-year-old woman comes to the office because she is concerned about her sleep. During the past several years, she has gone to bed and awakened earlier than she used to. She awakens two or three times each night but falls back to sleep within minutes. She feels rested during the day and naps for 20 minutes most afternoons. Her husband says that she does not snore. She drinks one cup of coffee each morning and does not drink alcohol. She takes no medications. She says that her mood is good and that she enjoys volunteering at a library. Vital signs are within normal limits. Physical examination shows no abnormalities. Compared with a healthy 25-year-old woman, polysomnography in this patient is most likely to show which of the following?",
+    options: [
+      { label: "A", text: "Decreased slow-wave sleep" },
+      { label: "B", text: "Decreased stage N1 sleep" },
+      { label: "C", text: "Increased REM sleep" },
+      { label: "D", text: "Increased sleep efficiency" },
+      { label: "E", text: "Increased total sleep time" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q370",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "An 81-year-old woman is brought to the emergency department 1 hour after she fell while stepping off a curb. She has osteoporosis. She is unable to bear weight on her right leg. Temperature is 36.8°C (98.2°F), pulse is 98/min, respirations are 18/min, and blood pressure is 148/84 mm Hg. The right lower extremity is shortened and externally rotated. An x-ray of the right hip shows a displaced fracture through the neck of the femur. This patient is at greatest risk for osteonecrosis of the femoral head because of injury to branches of which of the following arteries?",
+    options: [
+      { label: "A", text: "Inferior gluteal" },
+      { label: "B", text: "Lateral circumflex femoral" },
+      { label: "C", text: "Medial circumflex femoral" },
+      { label: "D", text: "Obturator" },
+      { label: "E", text: "Superior gluteal" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q371",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "pathology"],
+    stem: "A 72-year-old woman comes to the emergency department because of sudden pain at the back of her right ankle that began 1 hour ago while she was climbing stairs; she says that she felt a pop. She has polymyalgia rheumatica treated with prednisone. Five days ago, she began a 7-day course of an oral antibiotic for community-acquired pneumonia. Temperature is 37.0°C (98.6°F), pulse is 84/min, respirations are 16/min, and blood pressure is 136/80 mm Hg. There is swelling above the right heel, and a gap is palpated 4 cm (1.6 in) proximal to the calcaneus. When the right calf is squeezed, the foot does not plantar flex. Which of the following antibiotics was most likely prescribed?",
+    options: [
+      { label: "A", text: "Amoxicillin" },
+      { label: "B", text: "Azithromycin" },
+      { label: "C", text: "Cefuroxime" },
+      { label: "D", text: "Doxycycline" },
+      { label: "E", text: "Levofloxacin" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q372",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "pathology"],
+    stem: "A 79-year-old woman is brought to the office by her niece because of a 2-month history of a sore mouth and burning, itchy eyes. Since her husband died 8 months ago, she has eaten almost nothing except white rice, broth, and tea; she eats no meat, eggs, dairy products, or green vegetables. She takes no medications. Temperature is 36.7°C (98.1°F), pulse is 76/min, respirations are 14/min, and blood pressure is 124/70 mm Hg. Physical examination shows painful fissures at the corners of the mouth, a smooth magenta tongue, and a greasy, scaling rash in the nasolabial folds. Slit-lamp examination shows small blood vessels growing into both corneas. Sensation and gait are normal, and she is oriented to person, place, and time. Hemoglobin concentration is 12.4 g/dL. A deficiency of which of the following is the most likely cause of these findings?",
+    options: [
+      { label: "A", text: "Vitamin A" },
+      { label: "B", text: "Vitamin B2 (riboflavin)" },
+      { label: "C", text: "Vitamin B7 (biotin)" },
+      { label: "D", text: "Vitamin C" },
+      { label: "E", text: "Vitamin K" },
+      { label: "F", text: "Zinc" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q373",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 70-year-old man is brought to the emergency department 45 minutes after he fell onto his outstretched right arm while walking his dog. He holds the right arm slightly abducted and externally rotated and supports it with his left hand. Pulse is 92/min, and blood pressure is 150/88 mm Hg. The normal rounded contour of the right shoulder is lost, and the acromion is prominent. X-rays show the head of the humerus anterior and inferior to the glenoid fossa. After reduction, he is unable to abduct the right arm beyond 15 degrees, and sensation to pinprick is decreased over the lateral aspect of the upper arm. Which of the following nerves was most likely injured in this patient?",
+    options: [
+      { label: "A", text: "Axillary" },
+      { label: "B", text: "Long thoracic" },
+      { label: "C", text: "Musculocutaneous" },
+      { label: "D", text: "Radial" },
+      { label: "E", text: "Suprascapular" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q374",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 58-year-old woman undergoes cardiac catheterization for evaluation of a 6-month history of shortness of breath with exertion. Pulse is 80/min, and blood pressure is 124/76 mm Hg. Hemoglobin concentration is 14 g/dL. Her oxygen consumption at rest is 240 mL/min. The oxygen content of blood sampled from the femoral artery is 190 mL/L, and the oxygen content of blood sampled from the pulmonary artery is 130 mL/L. Which of the following is closest to this patient's cardiac output?",
+    options: [
+      { label: "A", text: "1.3 L/min" },
+      { label: "B", text: "1.8 L/min" },
+      { label: "C", text: "2.4 L/min" },
+      { label: "D", text: "4.0 L/min" },
+      { label: "E", text: "6.0 L/min" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q375",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "In a study of cardiovascular physiology, a healthy 24-year-old woman receives 1.5 L of isotonic saline intravenously over 15 minutes. The graph shows cardiac output and venous return as functions of right atrial pressure. The solid curves and the point labeled N represent her values before the infusion; the dashed curves show other possible positions of each curve. Heart rate, contractility, and total peripheral resistance do not change during the infusion. Which of the following labeled points best represents her values immediately after the infusion?",
+    options: [
+      { label: "A", text: "A" },
+      { label: "B", text: "B" },
+      { label: "C", text: "C" },
+      { label: "D", text: "D" },
+      { label: "E", text: "E" }
+    ],
+    answer: "C",
+    media: { src: "img/q375-cardiac-output.svg", alt: "A graph of cardiac output and venous return against right atrial pressure, with three curves of each and six labeled points, N and A through E." }
+  },
+  {
+    id: "q376",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "nutrition"],
+    stem: "A 64-year-old woman comes to the office because of a 1-week history of aching and weakness in her thighs and shoulders; her urine has been dark since yesterday. She has hypercholesterolemia and has taken simvastatin for 5 years without adverse effects. Three weeks ago, she began a diet that includes two large glasses of grapefruit juice each day. She takes no other medications or supplements. Temperature is 37.0°C (98.6°F), pulse is 88/min, respirations are 14/min, and blood pressure is 128/78 mm Hg. The proximal muscles of the upper and lower extremities are tender to palpation. Serum creatine kinase activity is 9800 U/L. Urine is positive for blood by dipstick; microscopic examination of the urine shows no erythrocytes. Which of the following effects of this patient's new diet on simvastatin is the most likely cause of these findings?",
+    options: [
+      { label: "A", text: "Decreased biliary excretion" },
+      { label: "B", text: "Decreased first-pass metabolism" },
+      { label: "C", text: "Decreased protein binding" },
+      { label: "D", text: "Decreased renal clearance" },
+      { label: "E", text: "Increased volume of distribution" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q377",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 72-year-old woman comes to the office because of a 3-week history of a throbbing headache over her right temple and pain in her jaw when she chews. She also has had morning stiffness in her shoulders and hips for 2 months and a 3-kg (6.6-lb) weight loss. Temperature is 37.9°C (100.2°F), pulse is 88/min, respirations are 14/min, and blood pressure is 132/78 mm Hg. The right temporal artery is thickened and tender, and its pulse is diminished. Erythrocyte sedimentation rate is 96 mm/h. If this patient's condition is not treated, she is at greatest risk for which of the following?",
+    options: [
+      { label: "A", text: "Hemoptysis" },
+      { label: "B", text: "Intestinal infarction" },
+      { label: "C", text: "Renal failure" },
+      { label: "D", text: "Saddle nose deformity" },
+      { label: "E", text: "Vision loss" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q378",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A 24-year-old woman is brought to the emergency department 30 minutes after her roommate found her unresponsive. An empty bottle of oxycodone tablets was beside her. Temperature is 36.4°C (97.5°F), pulse is 58/min, respirations are 6/min and shallow, and blood pressure is 96/60 mm Hg. The pupils are 2 mm in diameter. The lungs are clear to auscultation. Arterial blood gas analysis while she is breathing room air at sea level shows a PO₂ of 45 mm Hg and a PCO₂ of 80 mm Hg. Assuming a respiratory quotient of 0.8, which of the following is closest to this patient's alveolar-arterial oxygen gradient?",
+    options: [
+      { label: "A", text: "5 mm Hg" },
+      { label: "B", text: "15 mm Hg" },
+      { label: "C", text: "25 mm Hg" },
+      { label: "D", text: "55 mm Hg" },
+      { label: "E", text: "105 mm Hg" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q379",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 68-year-old woman comes to the office because of a 1-year history of progressive shortness of breath with exertion and a nonproductive cough. She has never smoked cigarettes. Temperature is 36.9°C (98.4°F), pulse is 88/min, respirations are 22/min, and blood pressure is 126/76 mm Hg. Pulse oximetry on room air shows an oxygen saturation of 91%. Physical examination shows clubbing of the fingers. Fine crackles are heard at both lung bases at the end of inspiration. A chest x-ray shows reticular opacities that are most prominent at the lung bases. The graph shows the volume exhaled during a forced expiration after a maximal inspiration for four women of the same age and height. Which of the following curves best represents this patient's results?",
+    options: [
+      { label: "A", text: "A" },
+      { label: "B", text: "B" },
+      { label: "C", text: "C" },
+      { label: "D", text: "D" }
+    ],
+    answer: "C",
+    media: { src: "img/q379-forced-expiration.svg", alt: "A graph of volume exhaled against time during a forced expiration, with four curves labeled A through D." }
+  },
+  {
+    id: "q380",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology", "pathology"],
+    stem: "A 77-year-old woman comes to the office because of a 3-day history of fatigue, nausea, and decreased urine output. She has hypertension and heart failure treated with lisinopril and furosemide. Ten days ago, she began taking ibuprofen three times daily for pain in her knees caused by osteoarthritis. Temperature is 36.8°C (98.2°F), pulse is 92/min, respirations are 16/min, and blood pressure is 108/64 mm Hg. Mucous membranes are dry. Serum urea nitrogen concentration is 62 mg/dL, and serum creatinine concentration is 2.9 mg/dL; serum creatinine concentration was 1.0 mg/dL 2 months ago. Urinalysis shows no blood, protein, or casts. The addition of ibuprofen most likely decreased this patient's glomerular filtration rate by which of the following mechanisms?",
+    options: [
+      { label: "A", text: "Constriction of the afferent arterioles" },
+      { label: "B", text: "Constriction of the efferent arterioles" },
+      { label: "C", text: "Dilation of the efferent arterioles" },
+      { label: "D", text: "Necrosis of proximal tubular epithelial cells" },
+      { label: "E", text: "Obstruction of the collecting ducts by crystals" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q381",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 78-year-old woman who lives in a skilled nursing facility is brought to the emergency department because of a 2-day history of fever and left flank pain. She has had an indwelling urinary catheter for 6 months because of urinary retention after a stroke. Temperature is 38.9°C (102.0°F), pulse is 110/min, respirations are 20/min, and blood pressure is 104/62 mm Hg. There is tenderness at the left costovertebral angle. Urinalysis shows a pH of 8.5 and numerous leukocytes. A CT scan of the abdomen shows a branching calculus that fills the left renal pelvis and calyces. A urine culture grows an organism that spreads in successive waves across the surface of the agar. Which of the following is the most likely causal organism?",
+    options: [
+      { label: "A", text: "Enterobacter cloacae" },
+      { label: "B", text: "Escherichia coli" },
+      { label: "C", text: "Klebsiella pneumoniae" },
+      { label: "D", text: "Proteus mirabilis" },
+      { label: "E", text: "Pseudomonas aeruginosa" },
+      { label: "F", text: "Serratia marcescens" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q382",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 64-year-old man comes to the office because of a 2-month history of hoarseness and a 5-kg (11-lb) weight loss. He has smoked two packs of cigarettes daily for 40 years. Temperature is 37.0°C (98.6°F), pulse is 84/min, respirations are 16/min, and blood pressure is 134/82 mm Hg. His voice is weak and breathy. Laryngoscopy shows that the left vocal fold does not move during phonation; the right vocal fold moves normally. A CT scan of the chest shows a 4-cm mass in the left upper lobe that extends into the mediastinum between the arch of the aorta and the left pulmonary artery. This patient's hoarseness is most likely caused by compression of which of the following nerves?",
+    options: [
+      { label: "A", text: "Left glossopharyngeal" },
+      { label: "B", text: "Left hypoglossal" },
+      { label: "C", text: "Left phrenic" },
+      { label: "D", text: "Left recurrent laryngeal" },
+      { label: "E", text: "Left superior laryngeal" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q383",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 44-year-old woman comes to the emergency department because of a 10-hour history of constant pain in the right upper quadrant of the abdomen that radiates to her right shoulder blade. During the past 6 months, she has had several briefer episodes of similar pain after eating fried food. BMI is 33 kg/m². Temperature is 38.6°C (101.5°F), pulse is 102/min, respirations are 18/min, and blood pressure is 128/80 mm Hg. The sclerae are not icteric. When the right upper quadrant is palpated during a deep breath, she abruptly stops inhaling because of pain. Results of laboratory studies are shown:\n\nLeukocyte count: 15,200/mm³\nSerum total bilirubin: 0.8 mg/dL\nSerum alkaline phosphatase: 88 U/L (N=30–120)\nSerum lipase: 32 U/L (N=10–140)\n\nA diagram of the biliary tract is shown. A gallstone lodged at which of the following labeled sites is the most likely cause of this patient's condition?",
+    options: [
+      { label: "A", text: "A" },
+      { label: "B", text: "B" },
+      { label: "C", text: "C" },
+      { label: "D", text: "D" },
+      { label: "E", text: "E" }
+    ],
+    answer: "B",
+    media: { src: "img/q383-biliary-tract.svg", alt: "A diagram of the liver, gallbladder, bile ducts, pancreas, and duodenum, with five sites labeled A through E." }
+  },
+  {
+    id: "q384",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "pathology"],
+    stem: "A 62-year-old woman comes to the office because of a 6-month history of watery diarrhea and episodes of flushing of her face and neck that last several minutes. During the past month, she also has developed a scaly, darkly pigmented rash on her forearms and the back of her neck. Temperature is 37.0°C (98.6°F), pulse is 92/min, respirations are 18/min, and blood pressure is 118/70 mm Hg. Expiratory wheezes are heard in both lungs. A holosystolic murmur that becomes louder with inspiration is heard at the left lower sternal border. The liver edge is firm and nodular and is palpated 5 cm below the right costal margin. Urinary excretion of 5-hydroxyindoleacetic acid is markedly increased. This patient's rash is most likely caused by increased consumption of which of the following amino acids by her tumor?",
+    options: [
+      { label: "A", text: "Arginine" },
+      { label: "B", text: "Histidine" },
+      { label: "C", text: "Methionine" },
+      { label: "D", text: "Phenylalanine" },
+      { label: "E", text: "Tryptophan" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q385",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 14-year-old girl is brought to the office because of a 4-month history of crampy abdominal pain, nonbloody diarrhea, and a 4-kg (8.8-lb) weight loss. During the past 2 years, her height has decreased from the 50th percentile to the 10th percentile, and she has not yet had a menstrual period. Temperature is 37.8°C (100.0°F), pulse is 92/min, respirations are 16/min, and blood pressure is 104/64 mm Hg. Physical examination shows shallow ulcers on the buccal mucosa and a tender mass in the right lower quadrant of the abdomen. There is a draining opening in the skin beside the anus. Hemoglobin concentration is 9.8 g/dL, and erythrocyte sedimentation rate is 62 mm/h. Colonoscopy with examination of the terminal ileum is performed. Biopsy specimens are most likely to show which of the following?",
+    options: [
+      { label: "A", text: "Blunted villi with intraepithelial lymphocytes" },
+      { label: "B", text: "Crypt abscesses with continuous mucosal inflammation" },
+      { label: "C", text: "Macrophages filled with PAS-positive granules" },
+      { label: "D", text: "Noncaseating granulomas in the lamina propria" },
+      { label: "E", text: "Pseudomembranes of fibrin and neutrophils" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q386",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "nutrition", "physiology"],
+    stem: "A 29-year-old woman comes to the office because of a 3-week history of oily stools, abdominal cramps, and leakage of oily liquid when she passes flatus. One month ago, she began taking an over-the-counter drug to lose weight; she takes it with each meal. Her symptoms are worst after she eats pizza or fried food. BMI is 32 kg/m². Vital signs are within normal limits. Abdominal examination shows no abnormalities. The drug this patient is taking most likely acts by which of the following mechanisms?",
+    options: [
+      { label: "A", text: "Activation of glucagon-like peptide-1 receptors" },
+      { label: "B", text: "Binding of bile acids in the intestinal lumen" },
+      { label: "C", text: "Inhibition of gastric and pancreatic lipases" },
+      { label: "D", text: "Inhibition of intestinal α-glucosidases" },
+      { label: "E", text: "Release of norepinephrine in the hypothalamus" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q387",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "A 34-year-old woman comes to the office because of a 3-month history of constant thirst and frequent urination. She awakens four times each night to urinate and drinks about 6 L of water daily. She has had bipolar disorder for 6 years; it is well controlled with lithium. Temperature is 36.8°C (98.2°F), pulse is 78/min, respirations are 14/min, and blood pressure is 116/72 mm Hg. Physical examination shows no abnormalities. Serum sodium concentration is 143 mEq/L, serum calcium concentration is 9.4 mg/dL, and serum glucose concentration is 92 mg/dL. She is admitted to the hospital, and water is withheld for 8 hours; during this time, her serum osmolality increases from 292 mOsmol/kg H₂O to 306 mOsmol/kg H₂O. Her urine osmolality during this period and after a subcutaneous injection of desmopressin is shown. Which of the following is the most likely cause of this patient's increased urination?",
+    options: [
+      { label: "A", text: "Decreased renal response to antidiuretic hormone" },
+      { label: "B", text: "Decreased secretion of antidiuretic hormone" },
+      { label: "C", text: "Excessive intake of water" },
+      { label: "D", text: "Increased secretion of atrial natriuretic peptide" },
+      { label: "E", text: "Osmotic diuresis" }
+    ],
+    answer: "A",
+    media: { src: "img/q387-urine-osmolality.svg", alt: "A graph of urine osmolality against time during 8 hours without water and for 2 hours after an injection of desmopressin." }
+  },
+  {
+    id: "q388",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 17-year-old girl is brought to the emergency department because of a 3-hour history of severe pain in the right lower quadrant of the abdomen that began suddenly during soccer practice. She has vomited twice. Her last menstrual period began 2 weeks ago. She has never been sexually active. Temperature is 37.3°C (99.1°F), pulse is 112/min, respirations are 20/min, and blood pressure is 118/74 mm Hg. There is marked tenderness in the right lower quadrant. A urine pregnancy test result is negative. Pelvic ultrasonography shows a 7-cm cystic mass in the right ovary; Doppler studies show no blood flow within the ovary. At operation, the right ovary is dusky and has rotated twice on its attachments. The ovarian artery and vein are most likely compressed within which of the following structures?",
+    options: [
+      { label: "A", text: "Cardinal ligament" },
+      { label: "B", text: "Mesosalpinx" },
+      { label: "C", text: "Ovarian ligament" },
+      { label: "D", text: "Round ligament of the uterus" },
+      { label: "E", text: "Suspensory ligament of the ovary" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q389",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "genetics"],
+    stem: "A 16-year-old girl is brought to the office because she has never had a menstrual period. Breast development began at the age of 11 years. She is 173 cm (5 ft 8 in) tall and weighs 61 kg (134 lb). Vital signs are within normal limits. Breast development is sexual maturity rating 5. There is no axillary hair, and pubic hair is sparse. A firm, nontender, 2-cm mass is palpated in each inguinal canal. Pelvic examination shows a vagina that ends in a blind pouch 4 cm from the introitus; no cervix is seen. Serum testosterone concentration is 620 ng/dL (N=15–70 for women). Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Androgen insensitivity syndrome" },
+      { label: "B", text: "Imperforate hymen" },
+      { label: "C", text: "Kallmann syndrome" },
+      { label: "D", text: "Müllerian agenesis" },
+      { label: "E", text: "Polycystic ovary syndrome" },
+      { label: "F", text: "Turner syndrome" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q390",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 79-year-old woman is brought to the emergency department by her daughter because of a 3-day history of increasing lethargy. She has type 2 diabetes mellitus. For the past week, she has had a cough productive of yellow sputum and has been drinking very little. Temperature is 38.1°C (100.6°F), pulse is 118/min, respirations are 18/min, and blood pressure is 92/56 mm Hg. She opens her eyes when her name is called but does not answer questions. Mucous membranes are dry, and skin turgor is decreased. Results of laboratory studies are shown:\n\nSerum sodium: 150 mEq/L\nSerum potassium: 4.4 mEq/L\nSerum bicarbonate: 24 mEq/L\nSerum urea nitrogen: 56 mg/dL\nSerum glucose: 900 mg/dL\nSerum ketones: negative\n\nWhich of the following is closest to this patient's calculated serum osmolality?",
+    options: [
+      { label: "A", text: "320 mOsmol/kg H₂O" },
+      { label: "B", text: "350 mOsmol/kg H₂O" },
+      { label: "C", text: "370 mOsmol/kg H₂O" },
+      { label: "D", text: "400 mOsmol/kg H₂O" },
+      { label: "E", text: "420 mOsmol/kg H₂O" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q391",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 63-year-old woman comes to the office because of a 2-month history of intermittent vaginal bleeding. Menopause occurred at the age of 54 years. She has never been pregnant. She has type 2 diabetes mellitus and hypertension. She is 160 cm (5 ft 3 in) tall and weighs 97 kg (214 lb); BMI is 38 kg/m². Temperature is 36.9°C (98.4°F), pulse is 80/min, respirations are 14/min, and blood pressure is 142/88 mm Hg. Pelvic examination shows a small amount of blood at the cervical os. The cervix appears normal, the uterus is not enlarged, and no adnexal masses are palpated. Which of the following is most likely to establish the diagnosis?",
+    options: [
+      { label: "A", text: "Cervical cytology" },
+      { label: "B", text: "Coagulation studies" },
+      { label: "C", text: "Colposcopy" },
+      { label: "D", text: "CT scan of the pelvis" },
+      { label: "E", text: "Endometrial biopsy" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q392",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology"],
+    stem: "A 70-year-old man is admitted to the hospital for treatment of a serious infection. He is to receive an antibiotic by continuous intravenous infusion. In patients with his degree of renal function, the drug has a clearance of 5 L/h, a volume of distribution of 40 L, and a half-life of 5.5 hours. The target plasma concentration at steady state is 12 mg/L. Which of the following infusion rates is most likely to achieve this concentration?",
+    options: [
+      { label: "A", text: "12 mg/h" },
+      { label: "B", text: "30 mg/h" },
+      { label: "C", text: "60 mg/h" },
+      { label: "D", text: "240 mg/h" },
+      { label: "E", text: "480 mg/h" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q393",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "A 22-year-old woman comes to the office because of a 2-month history of a scaly red rash around her eyes, nose, and mouth, thinning of her hair, and tingling in her hands and feet. She is training for a bodybuilding competition; for the past 6 months, most of her diet has consisted of protein shakes that she makes with 10 to 12 raw egg whites daily. She takes no medications. Vital signs are within normal limits. Physical examination shows diffuse thinning of the scalp hair and an erythematous, scaling rash around the eyes, nostrils, and mouth. This patient's diet has most likely decreased the activity of which of the following enzymes?",
+    options: [
+      { label: "A", text: "Glucose-6-phosphate dehydrogenase" },
+      { label: "B", text: "Methionine synthase" },
+      { label: "C", text: "Prolyl hydroxylase" },
+      { label: "D", text: "Pyruvate carboxylase" },
+      { label: "E", text: "Pyruvate dehydrogenase" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q394",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 71-year-old woman is brought to the office by her son because of a 2-week history of confusion, constipation, and increased thirst and urination. She has osteoporosis. Her son says that for the past 4 months she has taken several over-the-counter vitamin preparations in doses much larger than those recommended on the labels because she wants to strengthen her bones. Temperature is 36.9°C (98.4°F), pulse is 96/min, respirations are 14/min, and blood pressure is 102/60 mm Hg. Mucous membranes are dry. She is oriented to person but not to place or time. Results of laboratory studies are shown:\n\nSerum calcium: 13.6 mg/dL\nSerum phosphorus: 5.1 mg/dL (N=3.0–4.5)\nSerum parathyroid hormone: 6 pg/mL (N=10–65)\nSerum 25-hydroxyvitamin D: 210 ng/mL (N=30–60)\n\nWhich of the following is the most likely mechanism of this patient's hypercalcemia?",
+    options: [
+      { label: "A", text: "Decreased renal excretion of calcium" },
+      { label: "B", text: "Increased intestinal absorption of calcium" },
+      { label: "C", text: "Increased production of calcitriol by macrophages" },
+      { label: "D", text: "Increased secretion of parathyroid hormone" },
+      { label: "E", text: "Secretion of parathyroid hormone–related peptide" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q395",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "immunology"],
+    stem: "A 66-year-old man is hospitalized for treatment of cellulitis of the left leg caused by methicillin-resistant Staphylococcus aureus. Vancomycin, which he has never received before, is begun by intravenous infusion over 20 minutes. Ten minutes after the infusion is started, he develops itching and a feeling of warmth. Temperature is 37.6°C (99.7°F), pulse is 104/min, respirations are 18/min, and blood pressure is 112/70 mm Hg. There is diffuse erythema of the face, neck, and upper chest. The lungs are clear to auscultation, and the lips and tongue are not swollen. The infusion is stopped, and the erythema resolves within 30 minutes. The next dose is given over 2 hours without a reaction. Which of the following is the most likely mechanism of this patient's reaction?",
+    options: [
+      { label: "A", text: "Activation of complement by immune complexes" },
+      { label: "B", text: "Cross-linking of drug-specific IgE on mast cells" },
+      { label: "C", text: "Cytotoxic T-lymphocyte killing of keratinocytes" },
+      { label: "D", text: "Direct activation of mast cells by the drug" },
+      { label: "E", text: "Drug-specific IgG binding to cell surfaces" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q396",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A new rapid assay for a sexually transmitted infection has a sensitivity of 90% and a specificity of 95%. The assay is used to screen 1000 adolescents at a clinic where the prevalence of the infection is 10%. Which of the following is closest to the probability that an adolescent who has a positive assay result has the infection?",
+    options: [
+      { label: "A", text: "10%" },
+      { label: "B", text: "50%" },
+      { label: "C", text: "67%" },
+      { label: "D", text: "90%" },
+      { label: "E", text: "95%" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q397",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Investigators develop a blood test to detect pulmonary embolism in patients who come to the emergency department because of chest pain. The plasma concentration of a marker is measured, and a result above a chosen threshold is reported as positive. The graph shows the receiver operating characteristic curve for the test; four possible thresholds are labeled. The investigators want a negative result to exclude pulmonary embolism as reliably as possible so that patients who have a negative result do not need imaging. Which of the following labeled thresholds is most appropriate for this purpose?",
+    options: [
+      { label: "A", text: "A" },
+      { label: "B", text: "B" },
+      { label: "C", text: "C" },
+      { label: "D", text: "D" }
+    ],
+    answer: "D",
+    media: { src: "img/q397-roc-curve.svg", alt: "A receiver operating characteristic curve of sensitivity against 1 minus specificity, with four points labeled A through D." }
+  },
+  {
+    id: "q398",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 15-year-old girl comes to the office alone for a sports physical examination. During the interview, she becomes tearful and says that since her boyfriend ended their relationship 3 weeks ago she has thought every day about killing herself. She has been saving her mother's sleeping pills and plans to take them this weekend while her parents are away. She says, \"You have to promise that you won't tell my parents. They would never understand.\" Which of the following is the most appropriate response by the physician?",
+    options: [
+      { label: "A", text: "\"Everything you tell me is confidential, so I will not tell your parents.\"" },
+      { label: "B", text: "\"I am worried about your safety, so I need to involve your parents.\"" },
+      { label: "C", text: "\"I will keep this between us if you promise not to hurt yourself.\"" },
+      { label: "D", text: "\"Many teenagers feel this way after a breakup, and the feeling passes.\"" },
+      { label: "E", text: "\"Your parents have a legal right to know everything we discuss.\"" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q399",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "An 81-year-old woman with moderate dementia is brought to the office by her son, with whom she lives, for a routine examination. She has lost 6 kg (13 lb) since her last visit 4 months ago. Her clothes are soiled, and she smells of urine. Physical examination shows bruises of different colors on both upper arms and a shallow ulcer over the sacrum. When the physician asks about the bruises, the son says that she bruises easily; he adds that he is exhausted and has no help. When the patient is interviewed alone, she says, \"He gets so angry with me.\" Which of the following is the most appropriate next step by the physician?",
+    options: [
+      { label: "A", text: "Advise the son to hire a home health aide" },
+      { label: "B", text: "Arrange a follow-up visit in 1 month to recheck her weight" },
+      { label: "C", text: "Notify adult protective services" },
+      { label: "D", text: "Prescribe a nutritional supplement and a barrier cream" },
+      { label: "E", text: "Recommend that the son join a caregiver support group" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q400",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A first-year resident is asked by the attending surgeon to obtain informed consent from a 67-year-old woman who is scheduled to undergo laparoscopic resection of the sigmoid colon the next morning. The resident has never seen this operation and is not familiar with its risks or with the alternatives to it. The surgeon, who is in the operating room, says that the form must be signed before the end of the day. When the resident enters the room, the patient says, \"I'll sign whatever you need, doctor.\" Which of the following is the most appropriate action by the resident?",
+    options: [
+      { label: "A", text: "Ask a senior resident to sign the form as the person who obtained consent" },
+      { label: "B", text: "Ask the surgeon to obtain consent from the patient" },
+      { label: "C", text: "Describe the operation to the patient by reading from a surgical textbook" },
+      { label: "D", text: "Have the patient sign the form now and answer her questions later" },
+      { label: "E", text: "Tell the patient that the surgeon will explain the operation after it is done" }
+    ],
+    answer: "B"
   }
 ];

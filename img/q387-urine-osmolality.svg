@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="520" height="360" fill="#fff"/>
+<line x1="72" y1="20" x2="72" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="72" y1="306" x2="496" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="72" y1="306" x2="72" y2="311" stroke="#000" stroke-width="1"/>
+<text x="72" y="325" text-anchor="middle">0</text>
+<line x1="156.8" y1="306" x2="156.8" y2="311" stroke="#000" stroke-width="1"/>
+<text x="156.8" y="325" text-anchor="middle">2</text>
+<line x1="241.6" y1="306" x2="241.6" y2="311" stroke="#000" stroke-width="1"/>
+<text x="241.6" y="325" text-anchor="middle">4</text>
+<line x1="326.4" y1="306" x2="326.4" y2="311" stroke="#000" stroke-width="1"/>
+<text x="326.4" y="325" text-anchor="middle">6</text>
+<line x1="411.2" y1="306" x2="411.2" y2="311" stroke="#000" stroke-width="1"/>
+<text x="411.2" y="325" text-anchor="middle">8</text>
+<line x1="496" y1="306" x2="496" y2="311" stroke="#000" stroke-width="1"/>
+<text x="496" y="325" text-anchor="middle">10</text>
+<line x1="67" y1="306" x2="72" y2="306" stroke="#000" stroke-width="1"/>
+<text x="63" y="310" text-anchor="end">0</text>
+<line x1="67" y1="258.3" x2="72" y2="258.3" stroke="#000" stroke-width="1"/>
+<text x="63" y="262.3" text-anchor="end">200</text>
+<line x1="67" y1="210.7" x2="72" y2="210.7" stroke="#000" stroke-width="1"/>
+<text x="63" y="214.7" text-anchor="end">400</text>
+<line x1="67" y1="163" x2="72" y2="163" stroke="#000" stroke-width="1"/>
+<text x="63" y="167" text-anchor="end">600</text>
+<line x1="67" y1="115.3" x2="72" y2="115.3" stroke="#000" stroke-width="1"/>
+<text x="63" y="119.3" text-anchor="end">800</text>
+<line x1="67" y1="67.7" x2="72" y2="67.7" stroke="#000" stroke-width="1"/>
+<text x="63" y="71.7" text-anchor="end">1000</text>
+<line x1="67" y1="20" x2="72" y2="20" stroke="#000" stroke-width="1"/>
+<text x="63" y="24" text-anchor="end">1200</text>
+<text x="284" y="348" text-anchor="middle">Time (hours)</text>
+<text x="16" y="163" text-anchor="middle" transform="rotate(-90 16 163)">Urine osmolality (mOsmol/kg H₂O)</text>
+<path d="M72 272.2L114.4 271.2L156.8 270.5L199.2 269.5L241.6 268.8L284 268.3L326.4 267.6L368.8 267.2L411.2 266.7L453.6 266.2L496 266" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="72" cy="272.2" r="3.5" fill="#000"/>
+<circle cx="114.4" cy="271.2" r="3.5" fill="#000"/>
+<circle cx="156.8" cy="270.5" r="3.5" fill="#000"/>
+<circle cx="199.2" cy="269.5" r="3.5" fill="#000"/>
+<circle cx="241.6" cy="268.8" r="3.5" fill="#000"/>
+<circle cx="284" cy="268.3" r="3.5" fill="#000"/>
+<circle cx="326.4" cy="267.6" r="3.5" fill="#000"/>
+<circle cx="368.8" cy="267.2" r="3.5" fill="#000"/>
+<circle cx="411.2" cy="266.7" r="3.5" fill="#000"/>
+<circle cx="453.6" cy="266.2" r="3.5" fill="#000"/>
+<circle cx="496" cy="266" r="3.5" fill="#000"/>
+<line x1="411.2" y1="153.5" x2="411.2" y2="238.4" stroke="#000" stroke-width="1.8"/>
+<path d="M405.2 236.4L411.2 246.4L417.2 236.4Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="411.2" y="141.6" text-anchor="middle">Desmopressin</text>
+</svg>

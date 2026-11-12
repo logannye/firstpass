@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="440" viewBox="0 0 460 440" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="460" height="440" fill="#fff"/>
+<line x1="64" y1="20" x2="64" y2="386" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="386" x2="436" y2="386" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="386" x2="64" y2="391" stroke="#000" stroke-width="1"/>
+<text x="64" y="405" text-anchor="middle">0.0</text>
+<line x1="138.4" y1="386" x2="138.4" y2="391" stroke="#000" stroke-width="1"/>
+<text x="138.4" y="405" text-anchor="middle">0.2</text>
+<line x1="212.8" y1="386" x2="212.8" y2="391" stroke="#000" stroke-width="1"/>
+<text x="212.8" y="405" text-anchor="middle">0.4</text>
+<line x1="287.2" y1="386" x2="287.2" y2="391" stroke="#000" stroke-width="1"/>
+<text x="287.2" y="405" text-anchor="middle">0.6</text>
+<line x1="361.6" y1="386" x2="361.6" y2="391" stroke="#000" stroke-width="1"/>
+<text x="361.6" y="405" text-anchor="middle">0.8</text>
+<line x1="436" y1="386" x2="436" y2="391" stroke="#000" stroke-width="1"/>
+<text x="436" y="405" text-anchor="middle">1.0</text>
+<line x1="59" y1="386" x2="64" y2="386" stroke="#000" stroke-width="1"/>
+<text x="55" y="390" text-anchor="end">0.0</text>
+<line x1="59" y1="312.8" x2="64" y2="312.8" stroke="#000" stroke-width="1"/>
+<text x="55" y="316.8" text-anchor="end">0.2</text>
+<line x1="59" y1="239.6" x2="64" y2="239.6" stroke="#000" stroke-width="1"/>
+<text x="55" y="243.6" text-anchor="end">0.4</text>
+<line x1="59" y1="166.4" x2="64" y2="166.4" stroke="#000" stroke-width="1"/>
+<text x="55" y="170.4" text-anchor="end">0.6</text>
+<line x1="59" y1="93.2" x2="64" y2="93.2" stroke="#000" stroke-width="1"/>
+<text x="55" y="97.2" text-anchor="end">0.8</text>
+<line x1="59" y1="20" x2="64" y2="20" stroke="#000" stroke-width="1"/>
+<text x="55" y="24" text-anchor="end">1.0</text>
+<text x="250" y="428" text-anchor="middle">1 − Specificity</text>
+<text x="16" y="203" text-anchor="middle" transform="rotate(-90 16 203)">Sensitivity</text>
+<line x1="64" y1="386" x2="436" y2="20" stroke="#666" stroke-width="1.2" stroke-dasharray="5 5"/>
+<path d="M64 386C65.2 370.8 68.3 322 71.4 294.5C74.5 267.1 77.6 245.1 82.6 221.3C87.6 197.5 95 170.1 101.2 151.8C107.4 133.5 113.6 121.7 119.8 111.5C126 101.3 132.2 96.2 138.4 90.3C144.6 84.3 147.7 81.2 157 75.6C166.3 70 178.7 62.8 194.2 56.6C209.7 50.4 231.4 43.2 250 38.3C268.6 33.4 284.1 30.1 305.8 27.3C327.5 24.6 358.5 23 380.2 21.8C401.9 20.6 426.7 20.3 436 20" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="butt" stroke-linejoin="round"/>
+<circle cx="82.6" cy="221.3" r="4.5" fill="#000"/>
+<text x="97.6" y="242.3" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<circle cx="119.8" cy="111.5" r="4.5" fill="#000"/>
+<text x="134.8" y="132.5" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+<circle cx="194.2" cy="56.6" r="4.5" fill="#000"/>
+<text x="209.2" y="77.6" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+<circle cx="305.8" cy="27.3" r="4.5" fill="#000"/>
+<text x="320.8" y="48.3" text-anchor="middle" font-size="17" font-weight="bold">D</text>
+</svg>

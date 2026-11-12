@@ -51,7 +51,7 @@ export function leadIn(stem) {
 // so the order is from most to least specific.
 const TASKS = [
   ["communication / professional response", /\b(response|respond|say|statement|begin the conversation|communicate|action by the physician|next step by the physician|guide the decision|advance the conversation)\b/i],
-  ["calculation / study interpretation",    /\b(sensitivity|specificity|predictive value|number of patients|number needed|relative risk|odds ratio|interpretation of this result|threat to the study|validity|bias|confound|role of \w+ in the original analysis|study design|p[- ]value|confidence interval|incidence|prevalence)\b/i],
+  ["calculation / study interpretation",    /\b(sensitivity|specificity|predictive value|number of patients|number needed|relative risk|odds ratio|interpretation of this result|threat to the study|validity|bias|confound|role of \w+ in the original analysis|study design|p[- ]value|confidence interval|incidence|prevalence|closest to|probability that|calculated)\b/i],
   ["drug mechanism / pharmacology",         /\b(mechanism of action|this drug|drug produces|adverse effect|pharmacokinetic)\b/i],
   ["diagnosis",                             /\bmost likely diagnosis\b|\btypes? of \w+ is most likely\b/i],
   ["anatomic location / structure",         /\b(arter(y|ies)|nerve|vessels?|location|locations|site|sites|structure|structures|pathway|pathways|embryologic|anastomosis)\b/i],

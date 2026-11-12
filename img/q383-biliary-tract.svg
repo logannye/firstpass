@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="480" viewBox="0 0 500 480" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="500" height="480" fill="#fff"/>
+<path d="M36 96C38.3 78.7 51 57.7 70 46C89 34.3 120 29.3 150 26C180 22.7 216.7 23.7 250 26C283.3 28.3 320 34 350 40C380 46 413 54.7 430 62C447 69.3 453.7 77.7 452 84C450.3 90.3 437 96.7 420 100C403 103.3 371.7 102 350 104C328.3 106 308.3 109.7 290 112C271.7 114.3 255 117.3 240 118C225 118.7 215 114.3 200 116C185 117.7 166.7 122.3 150 128C133.3 133.7 115.7 146.3 100 150C84.3 153.7 66.7 159 56 150C45.3 141 33.7 113.3 36 96Z" fill="#e6e6e6" stroke="#000" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M176 302C183.3 296 196 291.7 210 290C224 288.3 241.7 294 260 292C278.3 290 298.3 284.3 320 278C341.7 271.7 368.3 260 390 254C411.7 248 437 241.3 450 242C463 242.7 467.7 251.3 468 258C468.3 264.7 463.3 274.7 452 282C440.7 289.3 418.7 294.3 400 302C381.3 309.7 358.3 320 340 328C321.7 336 305 343 290 350C275 357 262.7 363.7 250 370C237.3 376.3 225 385.7 214 388C203 390.3 191.7 389 184 384C176.3 379 171 367.7 168 358C165 348.3 164.7 335.3 166 326C167.3 316.7 168.7 308 176 302Z" fill="#f0f0f0" stroke="#000" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M178 90C183.3 94.3 201 107.3 210 116C219 124.7 228.3 137.7 232 142" fill="none" stroke="#000" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M292 86C286.3 90.3 267.3 102.7 258 112C248.7 121.3 239.7 137 236 142" fill="none" stroke="#000" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M234 142C234 152.7 234 195.3 234 206" fill="none" stroke="#000" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152 160C156.3 161 170 161.7 178 166C186 170.3 191 179 200 186C209 193 226.7 204.3 232 208" fill="none" stroke="#000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M234 206C234.7 213.7 238.3 236.3 238 252C237.7 267.7 236.3 286 232 300C227.7 314 219.7 327.3 212 336C204.3 344.7 190.3 349.3 186 352" fill="none" stroke="#000" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M454 262C445 265.3 419 275 400 282C381 289 360 297 340 304C320 311 298.7 317.7 280 324C261.3 330.3 243.7 337.3 228 342C212.3 346.7 193 350.3 186 352" fill="none" stroke="#000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M186 352C180 352.8 156 356.2 150 357" fill="none" stroke="#000" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210 264C204.3 263 186.7 256.3 176 258C165.3 259.7 152.7 264 146 274C139.3 284 137.3 301.7 136 318C134.7 334.3 135.7 355 138 372C140.3 389 142 407.3 150 420C158 432.7 169.3 442 186 448C202.7 454 231 455.3 250 456C269 456.7 291.7 452.7 300 452" fill="none" stroke="#000" stroke-width="42" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M210 264C204.3 263 186.7 256.3 176 258C165.3 259.7 152.7 264 146 274C139.3 284 137.3 301.7 136 318C134.7 334.3 135.7 355 138 372C140.3 389 142 407.3 150 420C158 432.7 169.3 442 186 448C202.7 454 231 455.3 250 456C269 456.7 291.7 452.7 300 452" fill="none" stroke="#fff" stroke-width="37" stroke-linecap="butt" stroke-linejoin="round"/>
+<line x1="213" y1="243.5" x2="207" y2="284.5" stroke="#000" stroke-width="2.5"/>
+<line x1="298.5" y1="431" x2="301.5" y2="473" stroke="#000" stroke-width="2.5"/>
+<path d="M164 160C165.3 166 160.7 176 156 186C151.3 196 143.7 209.7 136 220C128.3 230.3 118.3 242.3 110 248C101.7 253.7 92.7 255.7 86 254C79.3 252.3 72.3 245.3 70 238C67.7 230.7 68.7 219 72 210C75.3 201 82.3 192 90 184C97.7 176 108.3 167.7 118 162C127.7 156.3 140.3 150.3 148 150C155.7 149.7 162.7 154 164 160Z" fill="#fff" stroke="#000" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M178 90C183.3 94.3 201 107.3 210 116C219 124.7 228.3 137.7 232 142" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M292 86C286.3 90.3 267.3 102.7 258 112C248.7 121.3 239.7 137 236 142" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M234 142C234 152.7 234 195.3 234 206" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152 160C156.3 161 170 161.7 178 166C186 170.3 191 179 200 186C209 193 226.7 204.3 232 208" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M234 206C234.7 213.7 238.3 236.3 238 252C237.7 267.7 236.3 286 232 300C227.7 314 219.7 327.3 212 336C204.3 344.7 190.3 349.3 186 352" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M454 262C445 265.3 419 275 400 282C381 289 360 297 340 304C320 311 298.7 317.7 280 324C261.3 330.3 243.7 337.3 228 342C212.3 346.7 193 350.3 186 352" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M186 352C180 352.8 156 356.2 150 357" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="84" text-anchor="middle" font-size="12">Liver</text>
+<text x="8" y="184" text-anchor="start" font-size="12">Gallbladder</text>
+<text x="74" y="344" text-anchor="middle" font-size="12">Duodenum</text>
+<text x="418" y="326" text-anchor="middle" font-size="12">Pancreas</text>
+<line x1="241" y1="172" x2="272" y2="172" stroke="#000" stroke-width="1.2"/>
+<text x="284" y="178" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<line x1="199" y1="179" x2="204" y2="162" stroke="#000" stroke-width="1.2"/>
+<text x="204" y="156" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+<line x1="245" y1="252" x2="276" y2="252" stroke="#000" stroke-width="1.2"/>
+<text x="288" y="258" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+<line x1="340" y1="309" x2="340" y2="352" stroke="#000" stroke-width="1.2"/>
+<text x="340" y="370" text-anchor="middle" font-size="17" font-weight="bold">D</text>
+<circle cx="172" cy="354.5" r="2.6" fill="#000"/>
+<line x1="173" y1="356" x2="206" y2="404" stroke="#000" stroke-width="1.2"/>
+<text x="210" y="422" text-anchor="middle" font-size="17" font-weight="bold">E</text>
+</svg>
