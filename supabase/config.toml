@@ -10,12 +10,21 @@
 # Always read the diff config push prints before confirming, and never pipe
 # its output through `head` — that can SIGPIPE it mid-apply.
 #
-# ⚠️ There may be NO chance to confirm. When the CLI detects an AI coding
-# agent (or is passed --agent=yes / --yes) it applies the push without
-# waiting, and an "n" on stdin is ignored. On 2026-11-11 a push meant only to
-# SHOW the diff applied this file as it then stood, and for a few minutes
-# nobody could sign in. So: there is no dry run. Make this file match remote
-# first, change one thing, then push.
+# ⚠️ Without a real terminal there is NO chance to confirm. The CLI asks before
+# each section, but when its input is not a terminal (a script, a pipe, an AI
+# agent's shell) it waits one millisecond and takes the default, which is YES.
+# --yes and SUPABASE_YES do the same. On 2026-11-11 a push meant only to SHOW
+# the diff applied this file as it then stood, and for a few minutes nobody
+# could sign in. There is no dry-run flag. Make this file match remote first,
+# change one thing, then push.
+#
+# At a real terminal the question waits, and "n" means no, so answering "n" to
+# everything is a true preview. tools/config-push.py does that from a script:
+# `preview` answers no to every question, and `apply` answers yes to the
+# sign-in section alone, and only if the differences are the ones the preview
+# printed. (Read from the CLI's source at v2.98.2 and rehearsed on 2026-11-12.
+# Its AI-agent detection changes `db query` output and telemetry, not these
+# questions.)
 #
 # ⚠️ `[auth.email] enable_signup` is NOT the sign-up switch. Setting it to
 # false disables the email provider outright: every password sign-in fails
@@ -281,12 +290,22 @@ otp_expiry = 3600
 # for it, and a link the reset page redeems itself (app/forgot-password), so
 # the link opens in any browser and a mail scanner that fetches it does not use
 # it up. Supabase's default email has neither: its link only finishes in the
-# browser that asked. test/unit/password-reset.test.mjs holds this file and the
-# pages to each other. The path is relative to the repository, not to this
-# directory.
-[auth.email.template.recovery]
-subject = "Reset your firstpass password"
-content_path = "./supabase/templates/recovery.html"
+# browser that asked.
+#
+# PARKED, not live. On 2026-11-12 the project refused it: "Email template
+# modification is not available for free tier projects using the default
+# email provider. Please upgrade your plan or configure a custom SMTP
+# provider." The refusal takes the whole push with it: while these three lines
+# are live, nothing else in [auth] can be pushed either. To turn the email on,
+# once the project is on Pro or sends through its own SMTP: take the "# " off
+# the three lines below and set RESET_EMAIL_HAS_CODE in lib/site/reset.ts to
+# true, in one change; push this file first, then deploy the change.
+# test/unit/password-reset.test.mjs holds this file and that switch to each
+# other. The path is relative to the repository, not to this directory.
+
+# [auth.email.template.recovery]
+# subject = "Reset your firstpass password"
+# content_path = "./supabase/templates/recovery.html"
 
 # Uncomment to customize notification email template
 # [auth.email.notification.password_changed]

@@ -4,11 +4,14 @@ import { useActionState, useEffect, useState } from 'react';
 import { useFormStatus } from 'react-dom';
 import { Field, Notice, PasswordField, SubmitButton } from '@/components/site/FormControls';
 import { MIN_PASSWORD } from '@/lib/site/password';
-import { CARRIED_EMAIL } from '@/lib/site/reset';
+import { CARRIED_EMAIL, LINK_LASTS, RESET_EMAIL_HAS_CODE } from '@/lib/site/reset';
 import {
   finishWithCode, requestReset, sendAgain, startOver,
   type AgainState, type CodeState, type RequestState,
 } from './actions';
+
+// What the email carries, in the words on the buttons. See lib/site/reset.ts.
+const SENT = RESET_EMAIL_HAS_CODE ? 'code' : 'link';
 
 // The first screen: one question.
 export function RequestForm() {
@@ -35,7 +38,8 @@ export function RequestForm() {
         label="Email" name="email" type="email" required autoComplete="email" autoFocus
         value={email} onChange={(event) => setEmail(event.currentTarget.value)}
       />
-      <SubmitButton pendingLabel="Sending…">Email me a code</SubmitButton>
+      {/* One string, so the server sends the label as one piece of text. */}
+      <SubmitButton pendingLabel="Sending…">{`Email me a ${SENT}`}</SubmitButton>
     </form>
   );
 }
@@ -55,7 +59,6 @@ function QuietButton({ children, pendingLabel }: { children: React.ReactNode; pe
 // Both fields keep what was typed when the code turns out to be wrong.
 export function CodeForm({ email, staleLink = false }: { email: string; staleLink?: boolean }) {
   const [state, action] = useActionState<CodeState, FormData>(finishWithCode, {});
-  const [again, askAgain] = useActionState<AgainState, FormData>(sendAgain, { status: 'idle' });
   const [code, setCode] = useState('');
   const [password, setPassword] = useState('');
 
@@ -85,27 +88,58 @@ export function CodeForm({ email, staleLink = false }: { email: string; staleLin
         <SubmitButton pendingLabel="Saving…">Save new password</SubmitButton>
       </form>
 
-      <div className="mt-8 border-t border-rule pt-6 text-[0.9375rem] leading-relaxed text-muted">
-        <p>Nothing in your inbox? Look in your spam folder first.</p>
-        <form id="send-again" action={askAgain} className="mt-3">
-          {again.status === 'sent' && (
-            <div className="mb-3"><Notice tone="info">A new code is on its way. The earlier one no longer works.</Notice></div>
-          )}
-          {again.status === 'soon' && (
-            <div className="mb-3">
-              <Notice tone="info">
-                A code was sent less than a minute ago. Give it a moment to arrive, or wait{' '}
-                {again.seconds ? `${again.seconds} ${again.seconds === 1 ? 'second' : 'seconds'}` : 'a minute'} and ask again.
-              </Notice>
-            </div>
-          )}
-          {again.status === 'error' && <div className="mb-3"><Notice>{again.message}</Notice></div>}
-          <QuietButton pendingLabel="Sending…">Send a new code</QuietButton>
-        </form>
-        <form action={startOver} className="mt-2">
-          <QuietButton pendingLabel="One moment…">Use a different email</QuietButton>
-        </form>
-      </div>
+      <Again />
     </>
+  );
+}
+
+// The second screen while the email is Supabase's default: a link, and no
+// code, so there is nothing to type. What is worth saying is where the link
+// works and for how long, because those are the two things that can go wrong:
+// it comes back through /auth/callback, which can only finish in the browser
+// that asked, and only for LINK_LASTS after it asked.
+export function LinkWait({ staleLink = false }: { staleLink?: boolean }) {
+  return (
+    <>
+      {staleLink && (
+        <div className="mb-5">
+          <Notice tone="info">
+            That link has expired or has already been used. Use the link in the newest email, or send a new one below.
+          </Notice>
+        </div>
+      )}
+      <p className="leading-relaxed text-ink">
+        {`Open the link in this browser, and it brings you back here to choose a new password. It works for ${LINK_LASTS}, and it will not work in another browser or on another device.`}
+      </p>
+      <Again />
+    </>
+  );
+}
+
+// Under either screen: the email has not come, or it went to the wrong place.
+function Again() {
+  const [again, askAgain] = useActionState<AgainState, FormData>(sendAgain, { status: 'idle' });
+  return (
+    <div className="mt-8 border-t border-rule pt-6 text-[0.9375rem] leading-relaxed text-muted">
+      <p>Nothing in your inbox? Look in your spam folder first.</p>
+      <form id="send-again" action={askAgain} className="mt-3">
+        {again.status === 'sent' && (
+          <div className="mb-3"><Notice tone="info">{`A new ${SENT} is on its way. The earlier one no longer works.`}</Notice></div>
+        )}
+        {again.status === 'soon' && (
+          <div className="mb-3">
+            <Notice tone="info">
+              {`A ${SENT} was sent less than a minute ago. Give it a moment to arrive, or wait `}
+              {again.seconds ? `${again.seconds} ${again.seconds === 1 ? 'second' : 'seconds'}` : 'a minute'} and ask again.
+            </Notice>
+          </div>
+        )}
+        {again.status === 'error' && <div className="mb-3"><Notice>{again.message}</Notice></div>}
+        <QuietButton pendingLabel="Sending…">{`Send a new ${SENT}`}</QuietButton>
+      </form>
+      <form action={startOver} className="mt-2">
+        <QuietButton pendingLabel="One moment…">Use a different email</QuietButton>
+      </form>
+    </div>
   );
 }

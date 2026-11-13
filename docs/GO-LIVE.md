@@ -5,8 +5,9 @@ strangers to sign up, in the order it should be done. First written from an
 audit of the repository, the live site and the hosting accounts on
 2026-11-12, and updated the same day after the first batch of work was
 merged and checked on the live site, again after the landing page was
-rebuilt around sign-up and the test-day positioning, and again after the
-password reset was rebuilt.
+rebuilt around sign-up and the test-day positioning, again after the
+password reset was rebuilt, and again once the sign-in settings were applied
+and a reset had been finished with a real email.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -146,41 +147,73 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       the code from the email and the new password in one form, and the
       account opens. The email also carries a link, which opens in any
       browser and is not spent by being opened. `README.md`, "Resetting a
-      password", says how it works and how it is tested. **On the domain it
-      works only after the settings step below**, which is why that step is
-      first.
+      password", says how it works and how it is tested. (Written before
+      the settings were tried. Supabase refused the email, so the code is
+      not what a visitor gets yet: the next four items.)
+- [x] **L · Pull requests #32 and #33 are merged** (2026-11-12). The
+      production gate passed against the domain after the builds, 13 of 13.
+- [x] **L+C · Three sign-in settings are applied to the live project**
+      (2026-11-12, 23:54 UTC, on Logan's yes), and were read back: the site
+      address is `https://firstpassmd.com`; the allowed return addresses are
+      the domain's `/auth/callback`, the old address's, and
+      `http://localhost:3000/auth/callback` for a local build; and a
+      password needs 12 characters. They were applied with
+      `tools/config-push.py`, which types the answers to the push's
+      questions and says yes only to differences that were read first.
+- [x] **C · The fourth setting was refused, and is parked.** Supabase would
+      not take the reset email's subject and body: "Email template
+      modification is not available for free tier projects using the
+      default email provider. Please upgrade your plan or configure a
+      custom SMTP provider." The refusal takes the rest of the push down
+      with it, so the three lines that register the email are behind `# `
+      in `supabase/config.toml`. The email going out is therefore still
+      Supabase's default: from "Supabase Auth", "Reset your password", a
+      link and no code.
+- [x] **C · The reset pages say what that email carries** (the pull
+      request after #33, from branch `site/reset-stock-email`). #33's pages
+      asked for a code. These ask for nothing: "Check your email",
+      and open the link in this browser within five minutes. A link that
+      opens always ends at the new password. One that does not open goes
+      back to the reset page in the browser that asked, with its place kept,
+      and to the sign-in page anywhere else, which says why.
+- [x] **C · A reset was finished with a real email** (2026-11-13, 00:39 UTC),
+      from a local build against the live sign-in service, with a throwaway
+      account and a public test inbox. The email arrived in 13 seconds.
+      Asked; "Send a new link" pressed at once, and refused as too soon;
+      "Use a different email"; then the link from the email, opened in the
+      browser that asked: it landed on the new password, the password was
+      saved, the dashboard said so, and a second browser signed in with it.
+      A second link, opened 330 seconds after asking, did not finish: the
+      sign-in service keeps what it needs to finish a reset link for five
+      minutes from the ask. The reset page said the link had expired and
+      kept its place, and the spent link, opened again in another browser,
+      ended on the sign-in page with its note. Four emails went out that
+      evening, at 00:17, 00:22, 00:39 and 00:42 UTC, all to throwaway
+      inboxes.
+      What went wrong on the way is in `README.md`, "Resetting a password":
+      the first attempt lost its email to a script that gave up reading the
+      inbox, and the second failed because of a change of Claude's own,
+      since taken out, that held back a cookie the link turned out to need.
 
 ## Logan, next
 
 In the order that unblocks the most.
 
-- [ ] **L · Say yes to the sign-in settings, once pull request #33 is
-      merged and deployed.** Four things are written in
-      `supabase/config.toml` and NOT yet applied to the live project:
-      the site address becomes `https://firstpassmd.com` (it is still the
-      old `vercel.app` address); the domain's `/auth/callback` joins the
-      allowed return addresses (the old one stays); the password minimum
-      goes from 6 to 12; and the reset email gets its subject, "Reset your
-      firstpass password", and its body, `supabase/templates/recovery.html`.
-      Until they are applied, **a password reset asked for on
-      `firstpassmd.com` cannot finish**. The order matters: applied before
-      the new page is live, the email would carry a code and a link the old
-      page cannot use.
-      There are two ways to apply them. Claude runs `supabase config push`.
-      It has no preview and takes silence for a yes, so it is run at a real
-      terminal prompt: first answering no to every section, to read the
-      differences it lists, then yes to the sign-in section alone, and only
-      if those differences are the four above. Or Logan sets the four by
-      hand in the Supabase dashboard, under Authentication: the site URL and
-      the redirect URLs, the email provider's minimum password length, and
-      the "Reset Password" email's subject and body.
-      One thing is not known until it is tried: whether Supabase's built-in
-      sender uses a template of ours. If the next reset email is still the
-      stock one, its link is meant to finish the reset in the browser that
-      asked, through the old route (`/auth/callback`), which is kept for
-      exactly this. That route's last step is the one part of the reset not
-      yet run with a real email, so it is the first thing to try if this
-      happens. The code would then wait for email from the domain.
+- [ ] **L · Reset your own password once on `firstpassmd.com`.** A
+      minute's work, and the only check made on the domain itself: ask, open
+      the email in the same browser within five minutes, choose a password.
+      The whole site gets two reset emails an hour, so if the page says to
+      try again in an hour, that is the limit and not a fault. While there,
+      make a throwaway account and delete it: deleting an account has not
+      been tried on the domain either.
+- [ ] **L · Choose what unlocks the reset email: a sender of our own, or
+      the Pro plan.** Either ends the refusal above. A sender of our own
+      (Resend, started through Vercel) is the one that also lifts the limit
+      of two emails an hour, which Supabase's documentation says only a
+      sender of our own can change, and takes "Supabase Auth" off the From
+      line. It is "Email from the domain" below, and it needs the vendor
+      account approved and the sender's key typed into Supabase, which is
+      Logan's to do. Claude then turns the email on ("Claude, next").
 - [ ] **L · Move Supabase to the Pro plan.** Ends the weekly pause, adds
       daily backups, and unlocks the leaked-password check.
 - [ ] **L · Set up a mailbox for `support@firstpassmd.com`:** Google
@@ -204,19 +237,16 @@ In the order that unblocks the most.
 
 ### As soon as the items above allow
 
-- [ ] **C · After the settings are applied, one real reset email.** Asked
-      for from a local build against the live sign-in service, sent to a
-      test inbox: read the sender, the subject and the body, type the code,
-      and open the link in a second browser. Claude does not type a password
-      into the live site, so this is as close as it gets. It costs one of
-      the two emails the built-in sender allows in an hour.
-- [ ] **L · Then reset your own password once on `firstpassmd.com`.** A
-      minute's work, and the only check made on the domain itself. While
-      there, make a throwaway account and delete it: deleting an account has
-      not been tried on the domain either.
-- [ ] **C · Then make `firstpass-ashen.vercel.app` redirect to the domain.**
-      Not before: until the settings are applied, the old address is the
-      only one where a reset can finish.
+- [ ] **C · When the reset email is unlocked, turn it on.** Un-comment its
+      three lines in `supabase/config.toml` and set `RESET_EMAIL_HAS_CODE`
+      to `true` in `lib/site/reset.ts`, in one pull request. Apply the
+      settings and finish one real email, the code typed on the page and
+      the link opened in a second browser, before that pull request is
+      deployed: a page that asks for a code must not go out ahead of an
+      email that carries one.
+- [ ] **C · After Logan's own reset on the domain, make
+      `firstpass-ashen.vercel.app` redirect to the domain.** The old address
+      still answers and is still an allowed return address until then.
 - [ ] **C · After the mailbox:** `/.well-known/security.txt`, and the
       support address in the legal pages.
 - [ ] **C · On or after 2026-11-19, a week of firewall counts:** read what
@@ -255,7 +285,8 @@ In the order that unblocks the most.
       reset email already is; and Supabase's "your password was changed"
       notice switched on, so the owner of an account hears about a reset
       they did not make. That notice waits for this item because each one
-      is an email, and the built-in sender allows two an hour.
+      is an email, and the built-in sender allows two an hour. This item is
+      also what lets Supabase register the reset email ("Logan, next").
 - [ ] **C · Turn on email confirmation**, with a "check your inbox" screen
       and a resend link, tested end to end with a real inbox.
 - [ ] **C · Change my email address**, on the account pages. It waits for
@@ -293,6 +324,13 @@ In the order that unblocks the most.
 
 - **Sign-up does not verify the email address.** A mistyped address makes an
   account whose password can never be reset. Fixed by email from the domain.
+- **The site says whether an address has an account.** Sign-up says so
+  outright ("An account with that email address already exists."), and the
+  reset page shows it too: the sign-in service refuses a reset only for an
+  address that has an account (asked twice in a minute, or past the hourly
+  allowance), and answers as if it had sent for one that has none. Hiding
+  it starts with a confirmation email at sign-up, so it waits for email
+  from the domain.
 - **Email comes from Supabase's shared sender, capped at 2 an hour** for the
   whole project. The third person to ask for a password reset in an hour is
   told "We have sent as many emails as we can for now. Try again in an
@@ -300,6 +338,13 @@ In the order that unblocks the most.
   calls this sender unfit for production and says it delivers only to a
   project's own team; on 2026-11-12 it delivered to outside addresses,
   which is not a promise that it will tomorrow.
+- **The reset email is Supabase's default: a link and no code.** The link
+  finishes only in the browser that asked for it, only within five minutes
+  of asking, and once. Someone who asks on a laptop and reads their email on
+  a phone cannot finish, and neither can someone who finds the email ten
+  minutes later; both are told so and can ask again. Fixed by the email in
+  `supabase/templates/recovery.html`, which waits for a sender of our own
+  or the Pro plan.
 - **Nobody is told when their password changes.** See "Email from the
   domain".
 - **No bot check** on sign-up, sign-in or reset, and sign-up can be called at

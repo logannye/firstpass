@@ -12,7 +12,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const read = (rel) => readFileSync(join(root, rel), 'utf8');
 const TEMPLATE = 'supabase/templates/recovery.html';
 const email = () => read(TEMPLATE);
-const { codeDigits, waitSeconds } = await import('../../lib/site/reset.ts');
+const { codeDigits, waitSeconds, afterEmailLink, RESET_EMAIL_HAS_CODE, LINK_LASTS } = await import('../../lib/site/reset.ts');
 
 // The two ways out of the email. The code is typed on the page that asked for
 // it. The link carries a token the reset page itself redeems, so it opens in
@@ -37,13 +37,33 @@ test('the reset email says who sent it, what to do if it was not asked for, and 
   assert.doesNotMatch(email(), /<img|<script|<link/i);
 });
 
-test('the settings file registers the reset email under its subject', () => {
+// Supabase will not take an email of ours while the project is on the free
+// plan and sends through Supabase's own sender. It refused on 2026-11-12:
+// "Email template modification is not available for free tier projects using
+// the default email provider." Until that changes the registration is parked
+// behind "# " in the settings file and Supabase's default email goes out,
+// which has a link and no code.
+function registration() {
   const config = read('supabase/config.toml');
-  const section = (config.match(/^\[auth\.email\.template\.recovery\]\n((?:(?!\n\[).)*)/ms) ?? [])[1] ?? '';
+  const live = config.match(/^\[auth\.email\.template\.recovery\]\n((?:(?!\n\[).)*)/ms);
+  const parked = config.match(/^# \[auth\.email\.template\.recovery\]\n((?:# .*\n)+)/m);
+  const section = live ? live[1] : parked ? parked[1].replace(/^# /gm, '') : '';
+  return { live: Boolean(live), parked: Boolean(parked), section };
+}
+
+test('the settings file names the reset email once, live or parked, under its subject', () => {
+  const { live, parked, section } = registration();
+  assert.ok(live !== parked, 'the reset email is registered twice, or not at all');
   assert.match(section, /^subject = "Reset your firstpass password"$/m, 'no subject for the reset email');
   const path = (section.match(/^content_path = "\.\/([^"]+)"$/m) ?? [])[1];
   assert.equal(path, TEMPLATE, 'the settings file does not point at the reset email');
   assert.ok(existsSync(join(root, path)));
+});
+
+// The pages go by RESET_EMAIL_HAS_CODE. It has to say what the settings file
+// says, or the page promises a code the email does not carry.
+test('the pages ask for a code only while the email that carries one is registered', () => {
+  assert.equal(RESET_EMAIL_HAS_CODE, registration().live);
 });
 
 // {{ .SiteURL }} in the email is the site address in the settings file. A
@@ -59,6 +79,60 @@ test('"one hour" in the email and on the page is the expiry in the settings file
   assert.match(read('supabase/config.toml'), /^otp_expiry = 3600$/m);
   assert.match(email(), /for one hour/);
   assert.match(read('app/forgot-password/actions.ts'), /A code works once and lasts an hour\./);
+});
+
+// /auth/callback is where the link in Supabase's default email lands, which
+// for now is how every reset finishes. Where it sends the browser next:
+//   opened   the link was good, and the browser is signed in
+//   reset    the sign-in library says the link was for a password reset
+//   asked    this browser asked for a reset within the hour (the reset cookie)
+// The first of these needs a real email to reach, so no browser test does.
+test('a reset link that opens goes on to choose a new password, whether or not the browser remembers asking', () => {
+  assert.equal(afterEmailLink({ opened: true, reset: true, asked: true }), '/account/password');
+  assert.equal(afterEmailLink({ opened: true, reset: true, asked: false }), '/account/password');
+  assert.equal(afterEmailLink({ opened: true, reset: false, asked: true }), '/account/password');
+  // Any other link that signs someone in: there is none today.
+  assert.equal(afterEmailLink({ opened: true, reset: false, asked: false }), '/dashboard');
+});
+
+test('a link that does not open goes back to the reset in the browser that asked, and to sign-in anywhere else', () => {
+  for (const reset of [true, false]) {
+    assert.equal(afterEmailLink({ opened: false, reset, asked: true }), '/forgot-password?expired=1');
+    assert.equal(afterEmailLink({ opened: false, reset, asked: false }), '/login?error=link');
+  }
+});
+
+// The route has to ask the library what kind of link it was and hand all
+// three answers over. No test tier can reach a link that opens: only a reset
+// the site asked for has one, and asking sends a real email. So this does not
+// test what the route does. It notices when the lines that were run with a
+// real email on 2026-11-13 are changed, which is the moment to run
+// tools/reset-email-check.mjs again. (A link that does not open is another
+// matter: test/web/site.test.mjs follows those through the built site.)
+test('the callback route still reads as it did when a real email was run through it', () => {
+  const route = read('app/auth/callback/route.ts');
+  for (const line of [
+    'const asked = jar.has(RESET_COOKIE);',
+    'const { data, error } = await supabase.auth.exchangeCodeForSession(code);',
+    'opened = !error;',
+    "reset = !error && redirectType === 'recovery';",
+    'if (opened) jar.delete(RESET_COOKIE);',
+    'return NextResponse.redirect(`${origin}${afterEmailLink({ opened, reset, asked })}`);',
+  ]) {
+    assert.ok(route.includes(line), `changed since it was measured: ${line}`);
+  }
+});
+
+// The link in Supabase's default email can be finished for five minutes from
+// the newest time it was asked for, which is the sign-in service's rule and
+// not a setting here. The reset screen and the sign-in page both say so, from
+// one copy.
+test('how long the default link lasts is said from one place', () => {
+  assert.equal(LINK_LASTS, 'five minutes');
+  assert.match(read('app/forgot-password/ResetForms.tsx'), /It works for \$\{LINK_LASTS\}, and it will not work in another browser or on another device\./);
+  // "did not work", and not "cannot be used here": the same note is read by
+  // someone in the right browser whose link was simply too old.
+  assert.match(read('app/login/page.tsx'), /That link did not work\. It works once, for \$\{LINK_LASTS\}, and only in the browser where you asked for it\./);
 });
 
 test('a code that is typed or pasted is reduced to its digits', () => {

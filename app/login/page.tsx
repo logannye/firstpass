@@ -5,6 +5,7 @@ import { AuthShell } from '@/components/site/AuthShell';
 import { Notice } from '@/components/site/FormControls';
 import { createClient } from '@/lib/supabase/server';
 import { safeNext } from '@/lib/site/auth';
+import { LINK_LASTS, RESET_EMAIL_HAS_CODE } from '@/lib/site/reset';
 import { LoginForm } from './LoginForm';
 
 export const metadata: Metadata = { title: 'Sign in', alternates: { canonical: '/login' } };
@@ -28,9 +29,20 @@ export default async function Login({
     >
       {error === 'link' && (
         <div className="mb-5">
+          {/* A reset link that /auth/callback could not use. While the email
+              is Supabase's default (see lib/site/reset.ts), the usual reasons
+              are that it was opened in a browser other than the one that
+              asked, or more than LINK_LASTS after it was asked for. The route
+              cannot tell which, and the second happens in the right browser
+              too (after "Use a different email"), so the note gives every
+              rule and blames none. */}
           <Notice tone="info">
-            That link has expired or has already been used. Sign in with your password, or{' '}
-            <Link href="/forgot-password" className="font-semibold text-chrome underline">reset it</Link> to get a new code.
+            {RESET_EMAIL_HAS_CODE
+              ? 'That link has expired or has already been used.'
+              : `That link did not work. It works once, for ${LINK_LASTS}, and only in the browser where you asked for it.`}{' '}
+            Sign in with your password, or{' '}
+            <Link href="/forgot-password" className="font-semibold text-chrome underline">reset it</Link>{' '}
+            {RESET_EMAIL_HAS_CODE ? 'to get a new code.' : 'from this browser to get a new link.'}
           </Notice>
         </div>
       )}

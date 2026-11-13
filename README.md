@@ -440,27 +440,119 @@ rules delete every block, answer and exam day with it.
 
 ## Resetting a password
 
-One address, `/forgot-password`, and three screens. Which one a visitor sees
-is decided on the server from what they arrive with
-(`app/forgot-password/page.tsx`):
+One address, `/forgot-password`. Which screen a visitor sees is decided on
+the server from what they arrive with (`app/forgot-password/page.tsx`). Which
+words the screens use is decided by one switch, `RESET_EMAIL_HAS_CODE` in
+`lib/site/reset.ts`, because the reset can run on either of two emails and
+only one of them is allowed to go out today.
 
-- **An email address.** The sign-in service emails a code. It answers the
-  same for an address with no account, so the screen cannot be used to find
-  out who has one.
-- **The code and a new password, in one form.** A cookie (`fp_reset`, one
-  hour, holding the address that asked) keeps the visitor on this screen
-  across a reload. It is the only cookie the site sets for itself, the
-  privacy policy says so, and `test/unit/legal.test.mjs` holds the two
-  together. The code is eight digits and lasts an hour; typed with a space
-  or a hyphen in it, it is read as its digits.
-- **A new password alone**, for the link in the email
-  (`/forgot-password?token_hash=…`). The link opens in any browser, on any
-  device. Opening it redeems nothing: the token is spent when the form is
-  sent, so a mail scanner that fetches the link first leaves it working.
+### The email that goes out today: Supabase's default
 
-Either way the token is redeemed, the password is saved and the account is
-signed in, in one step (`app/forgot-password/actions.ts`), and the dashboard
-says "Your password has been changed." Saving a password ends the account's
+A link and no code, from "Supabase Auth", subject "Reset your password". The
+switch is `false`, and the screens are these:
+
+- **An email address**, and "Email me a link". An address with no account
+  gets the same next screen. That does not hide who has an account, and
+  nothing on the site does: see the two limits under "Either way".
+- **"Check your email."** Nothing to type. The screen says the two things
+  that decide whether the link works: open it in this browser, and within
+  five minutes. A cookie (`fp_reset`, one hour, holding the address that
+  asked) keeps the visitor on this screen across a reload. It is the only
+  cookie the site sets for itself, the privacy policy says so, and
+  `test/unit/legal.test.mjs` holds the two together. Under it are "Send a
+  new link" and "Use a different email".
+- **The link** goes to the sign-in service and comes back to
+  `/auth/callback?code=…` (`app/auth/callback/route.ts`), which exchanges
+  the code for a session and sends the browser on (`afterEmailLink` in
+  `lib/site/reset.ts`). A link that opens goes to `/account/password`: one
+  field, and whose password it is. A link that does not open goes back to
+  `/forgot-password` in a browser that asked, which keeps its place and
+  says the link has expired or been used; anywhere else it goes to the
+  sign-in page, which says why and how to get a new one.
+
+That link has rules of its own. They belong to the sign-in service (GoTrue
+v2.195.0 on the live project) and to its library (`@supabase/ssr` 0.12.5),
+not to the site, and the site can only say them and stay out of their way.
+Each was measured against the live service with a real email on 2026-11-13
+(UTC), from a local build, unless it says otherwise:
+
+- **Only in the browser that asked.** When a reset is asked for, the library
+  leaves a cookie in that browser, and the link cannot be finished without
+  it. Supabase's guide says the same, and the one time a link met the wrong
+  cookie (below) it failed. A fresh link was not opened in a second
+  browser.
+- **For five minutes.** What the service keeps to finish a link lasts 300
+  seconds, counted from when the link was asked for and not from when it is
+  opened (its source says so, and Supabase's guide to this kind of link
+  gives the same five minutes). A link opened 14 seconds after asking
+  finished the reset. One opened 330 seconds after asking, in the browser
+  that asked, did not: the service still handed over a code, the exchange
+  failed, and the browser was sent back to "Check your email" with its
+  place kept. The token in the link is good for an hour (`otp_expiry`),
+  which is not the limit that bites.
+- **The newest ask wins, a refused one included.** The service notes every
+  request for a reset before it decides whether to send anything, and
+  finishes a link against the newest request it has noted for the account.
+  The browser, for its part, is left holding what goes with the newest
+  request it made. So "Send a new link" pressed inside the minute, which is
+  refused and sends nothing, does not break the link already in the inbox:
+  asked, refused at once, then the first email's link opened in that
+  browser, and the reset finished. What the browser is left with is the
+  work of two libraries and the design of neither (read in both, at the
+  installed versions): `@supabase/auth-js` 2.112.4 writes the new cookie
+  before it asks and, when the service refuses, asks for it to be removed
+  again; `@supabase/ssr` sends the write to the browser at once and never
+  sends that removal from a server action. So the cookie has to be left
+  exactly as they leave it, and an upgrade of either is a reason to run
+  `test/web/password-reset.test.mjs`, which holds what the browser is left
+  with. Holding the earlier cookie back, so that the earlier link would
+  keep its own, was tried, and that link then failed (see `send()` in
+  `app/forgot-password/actions.ts`). By the same rule an ask from a second
+  browser should move the link there. That was not tried.
+- **Once.** The service spends the link the first time it is opened, whether
+  or not the reset is then finished. The late link above, opened a second
+  time in a browser that never asked, landed on the sign-in page. A mail
+  scanner that fetches a link before its reader does would spend it the
+  same way. That was not tried.
+- **A link the service will not honour** (used, or never real) comes back
+  with no code and with the service's own account of the error, twice: in
+  the query of `/auth/callback`, which the route does not read (no code is
+  all it needs to know), and again after a `#`, which the browser carries
+  along to whichever page the site sends it to. Nothing reads that either,
+  and a test that waits for an exact address will not see one. A link that
+  is only too old is different: it comes back with a code, and fails when
+  the code is exchanged.
+
+### The email the reset was built for: a code, and a link for any browser
+
+`supabase/templates/recovery.html`, with the subject "Reset your firstpass
+password". It carries an eight-digit code, typed with the new password in
+one form on the page that asked, and a link to
+`/forgot-password?token_hash=…`, which opens in any browser on any device.
+Opening that link redeems nothing: the token is spent when the form is
+sent, so a mail scanner that fetches it first leaves it working. Both last
+an hour. A code typed with a space or a hyphen in it is read as its digits.
+
+Supabase will not register it yet. On 2026-11-12 it answered: "Email
+template modification is not available for free tier projects using the
+default email provider. Please upgrade your plan or configure a custom SMTP
+provider." The refusal takes every other sign-in setting in the same push
+down with it, so the three lines that register the email are parked behind
+`# ` in `supabase/config.toml`, and `test/unit/password-reset.test.mjs`
+holds the switch to them: parked and `false`, or live and `true`, never
+one without the other.
+
+To turn it on, once the project sends through its own sender or is on the
+Pro plan: un-comment the three lines and set `RESET_EMAIL_HAS_CODE` to
+`true`, in one change. The browser tests follow the switch by themselves.
+Apply the settings (`tools/config-push.py`, below) and finish one real
+email before that change is deployed, in that order: a page that asks for a
+code must not go out ahead of an email that carries one.
+
+### Either way
+
+The password is saved and the account is signed in, and the dashboard says
+"Your password has been changed." Saving a password ends the account's
 other sessions at the sign-in service. A browser that was signed in is
 turned away at once by the pages that ask the service who it is, which are
 the dashboard and the account pages. The token it already holds still passes
@@ -468,26 +560,91 @@ the first gate (`proxy.ts`), which checks a signature and asks nobody, until
 that token runs out. A signed-in account changes its password at
 `/account/password`, with one field.
 
-The email is `supabase/templates/recovery.html`, registered with its subject
-in `supabase/config.toml`. Its link is built on the project's site address,
-so the two have to agree, and `test/unit/password-reset.test.mjs` holds them
-to each other and to the pages. Neither takes effect until the settings are
-applied to the live project; `docs/GO-LIVE.md` says where that stands. Until
-then the sign-in service sends its own default email, which has no code and
-whose link comes back through `/auth/callback` and finishes only in the
-browser that asked for it. That route is kept for an email of that kind.
-
 Two limits belong to the sign-in service, not to the site. It will not email
-one address twice in a minute: the page says a code was just sent and how
-long to wait. And its built-in sender allows two emails an hour for the whole
+one address twice in a minute: the page says one was just sent and how long
+to wait. And its built-in sender allows two emails an hour for the whole
 project: past that, the page says to try again in an hour. The two refusals
 carry the same error code and differ only in their sentence
-(`lib/site/reset.ts`).
+(`lib/site/reset.ts`). The hour is a fixed window, counted from when the
+service last started, and not the sixty minutes before the request: its
+source says so, and on 2026-11-13 four emails were accepted between 00:17
+and 00:43 UTC, which a rolling hour of two would have refused.
 
-`test/web/password-reset.test.mjs` takes all of it through a browser and
+Both refusals come only for an address that has an account. For one that
+has none, the service answers as if it had sent and applies neither limit
+(its source returns before it reaches them, and the browser tests rely on
+it: they ask twice in a row for an address with no account, and nothing is
+sent). So the reset page does tell an address with an account from one
+without, as sign-up does outright when it says an address already has one.
+Hiding that starts with a confirmation email at sign-up, which waits for a
+sender of our own (`docs/GO-LIVE.md`).
+
+### Applying sign-in settings
+
+`supabase config push` has no preview. Without a terminal it takes silence
+for a yes, after one millisecond, and it compares the whole of
+`supabase/config.toml` with the live project, not the line that was edited.
+`tools/config-push.py` runs it inside a terminal of its own, so that the
+questions wait for an answer:
+
+```bash
+python3 tools/config-push.py rehearse   # proves, on a harmless local command, that answers are waited for and obeyed
+python3 tools/config-push.py preview    # answers no to every section, prints the differences and their fingerprint
+python3 tools/config-push.py apply --differences <fingerprint>   # yes to the sign-in section, for those differences only
+```
+
+`apply` says yes only if the differences still have the fingerprint that
+`preview` printed, that is, only to what somebody read, and it says no to
+every other section. `preview` hides any value that looks like a secret, and
+a hidden value is not one anybody read, so `apply` also says no to
+differences that change one, unless it is given `--hidden-values-ok`. At a
+question nobody answers the CLI answers yes by itself after ten minutes; the
+tool's own timer ends a stalled run after two, and cannot be set past five.
+`--project-ref` names a project other than the linked one.
+`test/unit/config-push.test.mjs` runs the tool's own check of what it would
+answer.
+
+### How it is tested
+
+`test/web/password-reset.test.mjs` takes the screens through a browser and
 sends no email. Codes and link tokens for its test accounts are made through
 the sign-in service's admin interface, which hands back what an email would
-have carried, so a run costs none of the two an hour.
+have carried, so a run costs none of the two an hour. It follows the switch:
+while the email is a link, "by code" is skipped, and the tests of the wait
+screen run in its place.
+
+One branch is out of its reach: a link from Supabase's default email that
+opens. Only a reset the site itself asked for has such a link, and asking
+sends a real email. `tools/reset-email-check.mjs` does that, by hand and
+never as part of a test tier: its `ask` step spends one of the two emails an
+hour, to a throwaway account and a public test inbox that it reads itself,
+from a local build on port 3000 (the one local address the project lists as
+a return address). Its `probe` and `dead` steps send nothing: the first
+prints which return addresses the service accepts, the second what the
+service hands the callback for a link it will not honour, and where the
+browser lands. It was run for real twice on 2026-11-13:
+
+- **Asked, pressed "Send a new link" at once, then "Use a different email",
+  then opened the link** (00:39 UTC). The email arrived in 13 seconds. The
+  second ask was refused as too soon and sent nothing. The link, opened 14
+  seconds after asking in the browser that asked, went through the sign-in
+  service to `/auth/callback?code=…` and on to `/account/password`, though
+  the reset cookie was gone by then. The password was saved, the dashboard
+  said so, and a second browser signed in with it.
+- **Asked, and opened the link 330 seconds later** (00:42 UTC), in the
+  browser that asked: back to `/forgot-password?expired=1`, with "Check
+  your email", the address, the note and "Send a new link" all in place.
+  Then the same link in a browser that never asked: the sign-in page, with
+  its note.
+
+Two earlier attempts the same evening are why the code reads as it does.
+The first lost its email: the script waited on an inbox page that never
+refreshed, gave up, and deleted its account. The second ran with the change
+described above, which held back the cookie from the first ask, and its
+link ended on the sign-in page. Not run: the plain case of asking and
+opening the link at once with nothing else pressed (the late run is the
+plain case, opened late); a second browser asking in between; and anything
+on the domain itself, which is on the go-live list.
 
 ## Tests
 
