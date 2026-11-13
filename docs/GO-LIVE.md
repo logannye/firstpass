@@ -7,8 +7,9 @@ audit of the repository, the live site and the hosting accounts on
 merged and checked on the live site, again after the landing page was
 rebuilt around sign-up and the test-day positioning, again after the
 password reset was rebuilt, again once the sign-in settings were applied
-and a reset had been finished with a real email, and again when Resend was
-chosen to deliver the email.
+and a reset had been finished with a real email, again when Resend was
+chosen to deliver the email, and again on 2026-11-13 once Resend was
+connected and the site's own reset email was going out.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -27,8 +28,10 @@ request).
   sender of our own is the one choice that does all three things the reset
   needs: it lets Supabase take our own email, it lifts the limit of two
   emails an hour, and it puts firstpass on the From line. The privacy policy
-  names Resend before Resend is handed anything ("Logan, next" has the
-  order).
+  named Resend before Resend was handed anything: the policy went live at
+  02:56 UTC on 2026-11-13, Resend's records were written to the domain at
+  03:41, and the first email known to have gone through it left at 03:47
+  ("Done" has all three).
 
 ### Why Supabase stays, given the offer to replace it
 
@@ -37,9 +40,9 @@ to keep it, for reasons specific to this project.
 
 - **Nothing is wrong with it that a move would fix.** The three real problems
   are the free tier (it pauses, it has no backups), the shared email sender
-  (2 an hour) and tests running against production. The first is a plan
-  change, the second is an SMTP setting, the third is a second project. None
-  is a reason to leave.
+  (2 an hour; replaced by Resend on 2026-11-13) and tests running against
+  production. The first is a plan change, the second was an SMTP setting,
+  the third is a second project. None is a reason to leave.
 - **The security model is already built on it and tested.** Answers are
   unreachable with the public key because of row-level rules that live in
   `supabase/migrations/`, and a dozen tests hold that. A move to another
@@ -59,7 +62,7 @@ so the keys and billing stay in one place:
 
 | Need | Vendor | Why this one |
 |---|---|---|
-| Sending email | Resend | The only email provider in Vercel's marketplace; Supabase sends through it over SMTP |
+| Sending email | Resend | The only email provider in Vercel's marketplace; Supabase sends through it over SMTP. Connected from Resend's own account, because the marketplace would not provision its free plan ("Done") |
 | Error tracking | Rollbar | First relevant result in the marketplace; Sentry is also there and is the alternative |
 | Uptime checks | Checkly | The marketplace's monitoring provider |
 | Page analytics | Vercel Web Analytics | Built in, no cookies, so no consent banner |
@@ -202,54 +205,100 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       the first attempt lost its email to a script that gave up reading the
       inbox, and the second failed because of a change of Claude's own,
       since taken out, that held back a cookie the link turned out to need.
+- [x] **L · The privacy policy that names Resend is live** (pull request
+      #35, merged 2026-11-13 at 02:55 UTC, live a minute later; the
+      production gate passed, 13 of 13).
+- [x] **L · Resend is connected** (2026-11-13; its records were written to
+      the domain at 03:41 UTC), from Resend's own account and not through
+      Vercel. The three steps written here beforehand did not go as
+      written, and the first was wrong. Vercel's marketplace would not
+      provision Resend's
+      free plan: `vercel integration add resend … --billing-plan free`
+      answered "Billing plan is disabled: free", and the marketplace's own
+      list of plans gives the reason, "Your account already belongs to a
+      Resend team". Its other plans start at $20 a month. Nothing was
+      provisioned and nothing is billed, but accepting the terms left an
+      empty installation of Resend on the Vercel team ("Logan, next"). Do
+      not run that command again without `--billing-plan`: the plan is then
+      chosen for you, and it could be a paid one.
+      What worked is in Resend itself: Integrations, Supabase, the
+      firstpass project and the `firstpassmd.com` domain, an API key that
+      Resend made and wrote into Supabase, and the sender
+      `firstpass <no-reply@firstpassmd.com>`. Nobody typed a key or a DNS
+      record. Resend wrote three records into the domain's zone at Vercel,
+      and they are not the three its guide listed: a DKIM key (a TXT record
+      at `resend._domainkey`), and two CNAME records, `send` and `rsend`,
+      each pointing at a name under `forge.rmta.net`. The first answers
+      with mail servers and an SPF record of that domain's own, the second
+      with Amazon SES's. That `rmta.net` is Resend's is taken from Resend
+      having written the records; it was not looked up further. Nothing is
+      at the bare domain, so a mailbox for `support@` can still be added,
+      and there is no DMARC record.
+      Checked at 03:47 UTC with one reset to a throwaway inbox, from a local
+      build: it arrived the same second, from
+      `firstpass <no-reply@firstpassmd.com>`, signed for `firstpassmd.com`
+      (DKIM, selector `resend`), handed over by Amazon SES, with one link
+      and no picture in it, so Resend follows neither clicks nor opens.
+- [x] **L+C · The reset email is the site's own, and one address is emailed
+      at most once a minute again** (applied 2026-11-13 at 03:55 UTC, on
+      Logan's yes for each). The preview after the connection showed two
+      differences where one was expected. The first was the reset email's
+      subject and body, approved on 2026-11-12. The second was the wait
+      between two emails to one address (`max_frequency`): the connection
+      had changed it on the live project from one minute to one second.
+      At one second every press of "Send a new code" sends an email, and
+      two browser tests, which lean on the minute to send nothing, would
+      have sent real ones. Logan chose the minute, one push carried both,
+      and the next preview said the project was up to date. Measured
+      afterwards without sending: a reset asked for three seconds after
+      one was minted for the same account is refused, "you can only request
+      this after 56 seconds". Supabase's dashboard, read the same hour,
+      gives 60 seconds between emails to one address and 25 emails an hour
+      for the whole project, the second as Resend's set-up left it.
+      The push took minutes to reach the running service: an email asked
+      for 48 seconds after it was still the old one, and one asked for
+      seven minutes after it was ours. `README.md`, "Applying sign-in
+      settings", has both lessons.
+- [x] **C · Two resets were finished with the site's own email**
+      (2026-11-13, 04:02 UTC), from a local build of pull request #36
+      against the live sign-in service, each with a throwaway account and a
+      public test inbox. Each email arrived 6 seconds after asking, from
+      "firstpass", subject "Reset your firstpass password", with one code,
+      one link to `/forgot-password` on the domain, no other link and no
+      picture. One was finished by typing its code in the browser that
+      asked, and the same email's link was then refused in a browser that
+      never asked. The other was finished by its link in a browser that
+      never asked, and the same email's code was then refused on the page
+      that asked. After each refusal the first password still signed in.
+      It was also the first run of a code typed against a token asked for
+      the site's way, which until then was read in the sign-in service's
+      source and not run. Four emails went out through Resend in that
+      quarter of an hour, at 03:47, 03:56 and twice at 04:02 UTC, all to
+      throwaway inboxes. The one at 03:56 was the old email, asked for too
+      soon after the push.
+- [x] **C · The reset pages ask for the code** (pull request #36). Until
+      it was merged the email carried a code that the live pages had no
+      field for; its link worked on the site throughout.
 
 ## Logan, next
 
 In the order that unblocks the most.
 
-- [ ] **L · Connect Resend, in three steps.** Steps 1 and 2 hand Resend
-      nothing about anyone and can be done at any time. Step 3 only once the
-      privacy policy that names Resend is live: the policy promises to say
-      who is handed an email address before they are. Nobody types a key at
-      any step, and the free plan is enough (3,000 emails a month, 100 a
-      day).
-      1. **Install it through Vercel.** In a terminal, from the main
-         checkout (the folder linked to the Vercel project):
-         `vercel integration add resend --name firstpass-email --meta domain=firstpassmd.com --meta region=us-east-1 --billing-plan free --no-connect`.
-         It asks you to accept Resend's terms; that question is yours, and
-         the command cannot answer it for you. `--no-connect` because the
-         site itself never talks to Resend (Supabase does), so no key goes
-         into the Vercel project. If the command balks, the same install is
-         a button on `vercel.com/marketplace/resend`.
-      2. **Let Resend add its DNS records.** `vercel integration open resend`,
-         from the same folder, opens Resend's dashboard, signed in. Under
-         Domains, on `firstpassmd.com`, press **Auto Configure** and
-         approve. The domain's DNS is at Vercel, so Resend writes its
-         records itself. Its guide lists three: an MX and an SPF record at
-         `send.firstpassmd.com`, and a DKIM key at
-         `resend._domainkey.firstpassmd.com`. None is at the bare domain, so
-         a mailbox for `support@` can still be added later. The domain shows
-         as verified a few minutes after.
-      3. **Connect it to Supabase.** Still in Resend: Settings,
-         Integrations, **Connect to Supabase**. Approve, choose the
-         firstpass project (its reference starts `mwwm`) and the
-         `firstpassmd.com` domain, press **Add API Key**, give the sender
-         name `firstpass` (and the address `no-reply@firstpassmd.com` where
-         it asks for one), and press **Configure SMTP Integration**. Resend
-         makes a key and writes it into Supabase itself.
-      From that press on, Resend delivers the email and the limit of two an
-      hour is gone (Supabase's guide says 30 an hour to start, raised under
-      Authentication, Rate Limits). The email is still Supabase's default
-      until Claude turns ours on ("Claude, next"), which takes a few minutes
-      and is best done straight away, so say when step 3 is done.
-- [ ] **L · Reset your own password once on `firstpassmd.com`,** once our
-      own email is on. A minute's work, and the only check made on the
-      domain itself: ask, then type the code from the email or open its
-      link, and choose a password. (Before our own email is on, the email
-      is Supabase's default: open its link in the same browser within five
-      minutes, and expect at most two emails an hour for the whole site.)
-      While there, make a throwaway account and delete it: deleting an
-      account has not been tried on the domain either.
+- [ ] **L · Reset your own password once on `firstpassmd.com`,** to the
+      mailbox you really use. A minute's work, and two checks nothing else
+      has made. It is the only one on the domain itself: ask, then type the
+      code from the email or open its link, and choose a password. And it
+      is the first email of ours sent to a mailbox that filters what it
+      takes: every one so far went to a test inbox that takes everything.
+      If it lands in spam, say so: a DMARC record ("Once the vendor
+      accounts exist") is the first thing to add. While there, make a
+      throwaway account and delete it: deleting an account has not been
+      tried on the domain either.
+- [ ] **L · Keep or remove the empty Resend installation at Vercel.** The
+      marketplace install that failed ("Done") left Resend listed under the
+      Vercel team's integrations with nothing in it and nothing billed. The
+      site does not use it. Removing it is tidy and changes nothing; it is
+      your account, so it is your click.
 - [ ] **L · Move Supabase to the Pro plan.** Ends the weekly pause, adds
       daily backups, and unlocks the leaked-password check.
 - [ ] **L · Set up a mailbox for `support@firstpassmd.com`:** Google
@@ -259,7 +308,8 @@ In the order that unblocks the most.
 - [ ] **L · Name the operator** for the terms and privacy policy: yourself
       or a company, with a postal address if a company.
 - [ ] **L · Approve the vendor accounts** as Claude starts each one through
-      Vercel: Resend, Rollbar, Checkly, and Cloudflare for Turnstile.
+      Vercel: Rollbar, Checkly, and Cloudflare for Turnstile. (Resend is
+      done, from its own account.)
 - [ ] **L · Trademark search on "firstpass"** (USPTO, classes 9 and 41).
       `firstpassprep.com` is a live "FirstPass" exam-prep product for the
       pharmacy law exam.
@@ -273,25 +323,6 @@ In the order that unblocks the most.
 
 ### As soon as the items above allow
 
-- [ ] **C · When Resend is connected, turn the reset email on.** The order
-      matters one way only. A page that asks for a code must not go out
-      ahead of an email that carries one. The email can go out ahead of the
-      page: its link opens on the site as it is today
-      (`/forgot-password?token_hash=`), and only its code has nowhere to be
-      typed until the page follows. So:
-      1. One pull request that un-comments the email's three lines in
-         `supabase/config.toml` and sets `RESET_EMAIL_HAS_CODE` to `true` in
-         `lib/site/reset.ts`, opened as a draft and green before anything is
-         applied, so the gap in step 4 is minutes.
-      2. `tools/config-push.py preview`, and read every line. The only
-         difference should be the reset email's subject and body. Anything
-         about the sender, or a limit, is a reason to stop and ask.
-      3. Apply. Logan's yes for this one setting, the reset email's subject
-         and body, was given on 2026-11-12, and it covers no other.
-      4. Two real emails on a local build of that pull request, to throwaway
-         inboxes: one finished by typing the code, one by opening the link
-         in a second browser. Then Logan's yes, the merge, and the
-         production gate.
 - [ ] **C · After Logan's own reset on the domain, make
       `firstpass-ashen.vercel.app` redirect to the domain.** The old address
       still answers and is still an allowed return address until then.
@@ -315,7 +346,10 @@ In the order that unblocks the most.
       sign-ins to 30 per five minutes per address, and every request reaches
       it from Vercel's servers, not from the visitor. If a burst of real
       sign-ups can trip that limit, raise it and let the firewall and
-      Turnstile do the per-visitor limiting.
+      Turnstile do the per-visitor limiting. The same holds for a reset
+      code typed on the page: Supabase checks 30 codes or links per five
+      minutes per address (its dashboard, read 2026-11-13), and the page's
+      check also comes from Vercel.
 - [ ] **C · A second Supabase project for tests and previews.** Vercel's
       Preview environment and the test suite point at it; production data is
       no longer touched by a test run, and the test accounts leave
@@ -328,22 +362,25 @@ In the order that unblocks the most.
 ### Once the vendor accounts exist
 
 - [ ] **C · Email from the domain, the rest of it.** The sender itself is
-      Logan's three steps above (Resend, its SPF and DKIM records, Supabase
-      sending through it, the hourly cap lifted). What is left once that is
-      done: a DMARC record for the domain (`_dmarc`, starting at
-      `p=none`), unless Resend's set-up turns out to have added one (its
-      guide lists none); the confirmation and
-      change-of-address emails written in firstpass's voice, as the reset
-      email already is; and Supabase's "your password was changed" notice
-      switched on, so the owner of an account hears about a reset they did
-      not make. That notice waited for a sender of our own because each one
-      is an email, and the built-in sender allowed two an hour. Each of
-      these is a setting or a DNS record, so each needs Logan's yes.
+      done (Resend, its DKIM and return-address records, Supabase sending
+      through it, the hourly cap at 25). What is left: a DMARC record for
+      the domain (`_dmarc`, starting at `p=none`), which Resend's set-up
+      did not add and which the large mailbox providers look for; the
+      confirmation and change-of-address emails written in firstpass's
+      voice, as the reset email is; and Supabase's "your password was
+      changed" notice switched on, so the owner of an account hears about
+      a reset they did not make. That notice waited for a sender of our own
+      because each one is an email, and the built-in sender allowed two an
+      hour. Each of these is a setting or a DNS record, so each needs
+      Logan's yes. Two numbers to keep in view as they are added: Supabase
+      sends at most 25 emails an hour for the whole project, and Resend's
+      free plan carries 100 a day and 3,000 a month.
 - [ ] **C · Turn on email confirmation**, with a "check your inbox" screen
       and a resend link, tested end to end with a real inbox.
-- [ ] **C · Change my email address**, on the account pages. It waits for
-      email from the domain: a change has to be confirmed by a message to the
-      new address, and the shared sender cannot be relied on to deliver it.
+- [ ] **C · Change my email address**, on the account pages. It waited for
+      email from the domain, which is now there: a change has to be
+      confirmed by a message to the new address, and the shared sender
+      could not be relied on to deliver it.
 - [ ] **C · Leaked-password check** on (needs the Pro plan).
 - [ ] **C · Turnstile** on sign-up, sign-in and password reset.
 - [ ] **C · Error tracking** on the server and in the browser, with the
@@ -377,28 +414,26 @@ In the order that unblocks the most.
 ## Still true and still open
 
 - **Sign-up does not verify the email address.** A mistyped address makes an
-  account whose password can never be reset. Fixed by email from the domain.
+  account whose password can never be reset. Fixed by turning on email
+  confirmation, which the sender can now carry ("Once the vendor accounts
+  exist").
 - **The site says whether an address has an account.** Sign-up says so
   outright ("An account with that email address already exists."), and the
   reset page shows it too: the sign-in service refuses a reset only for an
   address that has an account (asked twice in a minute, or past the hourly
   allowance), and answers as if it had sent for one that has none. Hiding
-  it starts with a confirmation email at sign-up, so it waits for email
-  from the domain.
-- **Email comes from Supabase's shared sender, capped at 2 an hour** for the
-  whole project. The third person to ask for a password reset in an hour is
-  told "We have sent as many emails as we can for now. Try again in an
-  hour." The sender's name is "Supabase Auth". Supabase's own documentation
-  calls this sender unfit for production and says it delivers only to a
-  project's own team; on 2026-11-12 it delivered to outside addresses,
-  which is not a promise that it will tomorrow.
-- **The reset email is Supabase's default: a link and no code.** The link
-  finishes only in the browser that asked for it, only within five minutes
-  of asking, and once. Someone who asks on a laptop and reads their email on
-  a phone cannot finish, and neither can someone who finds the email ten
-  minutes later; both are told so and can ask again. Fixed by the email in
-  `supabase/templates/recovery.html`, which waits for a sender of our own
-  or the Pro plan.
+  it starts with a confirmation email at sign-up, which the sender can now
+  carry.
+- **Email is capped at 25 an hour for the whole project, and at 100 a day
+  by Resend's free plan.** The twenty-sixth person to ask for a password
+  reset in an hour is told "We have sent as many emails as we can for now.
+  Try again in an hour." The hourly number is Supabase's (Authentication,
+  Rate Limits) and can be raised there. The daily one is Resend's, and what
+  a visitor is told when it is reached has not been seen. Anyone can spend
+  both: sign-up is open, and each new account can ask for a reset.
+- **The domain has no DMARC record,** and no email of ours has yet been
+  sent to a mailbox that filters what it takes. Whether Gmail or Outlook
+  puts the reset email in the inbox is not known until Logan's own reset.
 - **Nobody is told when their password changes.** See "Email from the
   domain".
 - **No bot check** on sign-up, sign-in or reset, and sign-up can be called at

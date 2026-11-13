@@ -274,6 +274,12 @@ enable_confirmations = false
 # If enabled, users will need to reauthenticate or have logged in recently to change their password.
 secure_password_change = false
 # Controls the minimum amount of time that must pass before sending another signup confirmation or password reset email.
+# One minute, and it stays one minute. The reset page says "less than a minute ago" when the
+# service refuses, and two browser tests lean on that refusal to send nothing. Connecting a
+# mail sender can change the live value without touching this file: Resend's set-up left it at
+# one second on 2026-11-13, and the push that registered the reset email put the minute back.
+# If a preview shows this line as a difference, the answer is a push, never an edit here
+# (test/unit/password-reset.test.mjs holds it; README.md, "Applying sign-in settings").
 max_frequency = "1m0s"
 # Number of characters used in the email OTP.
 otp_length = 8

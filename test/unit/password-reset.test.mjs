@@ -81,6 +81,25 @@ test('the settings file declares no mail sender, so a push can neither change th
     'supabase/config.toml declares [auth.email.smtp]: a push would now overwrite the live sender, or switch it off');
 });
 
+// The sender is out of the file, but connecting one can still change a
+// setting that is in it. On 2026-11-13 Resend's set-up for Supabase left the
+// live project emailing one address as often as once a second, and the next
+// preview showed the file's minute as a difference. The minute is the one
+// to keep: the page says "less than a minute ago" when the service refuses,
+// and two browser tests mint a reset and then ask, leaning on that refusal
+// to send nothing. At one second their ask is accepted, and a real email
+// goes out. So the fix for that difference is a push, never an edit here.
+test('the settings file keeps one email a minute for an address, which the page says and the browser tests lean on', () => {
+  const emailTable = /^\[auth\.email\]\n([\s\S]*?)\n\[/m.exec(read('supabase/config.toml'))?.[1] ?? '';
+  assert.match(emailTable, /^max_frequency = "1m0s"$/m,
+    'supabase/config.toml no longer keeps one minute between emails to an address ([auth.email] max_frequency)');
+  assert.match(read('app/forgot-password/ResetForms.tsx'), /was sent less than a minute ago\. /,
+    'the reset page no longer says how recently an email was sent: is the minute still what it waits for?');
+  const browserTests = read('test/web/password-reset.test.mjs');
+  assert.match(browserTests, /asking now could send a real email/,
+    'the browser tests no longer guard the minute they lean on: read them before changing this');
+});
+
 // {{ .SiteURL }} in the email is the site address in the settings file. A
 // slash at its end would double the one the link adds after it.
 test('the link in the email is built on the domain, with no slash to double', () => {
