@@ -9,7 +9,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import {
-  REPORTS_START, percentOf, hasReport, summarizeDay, buildReport, readAll,
+  REPORTS_START, percentOf, hasReport, summarizeDay, buildReport, readAll, inPieces,
 } from '../../lib/exam/report-core.ts';
 
 const require = createRequire(import.meta.url);
@@ -154,6 +154,19 @@ test('a question was seen before if another block of the student held it earlier
   assert.deepEqual(r.repeats, { seenBefore: 5, fresh: { correct: 7, given: 15, percent: 47 } });
 });
 
+test('seen before is exact at both ends: a block that started at the same instant is not earlier, and reports begin with the first instant of 2026-11-13', () => {
+  const seenBlocks = [
+    // Started at the very instant this day's block did: not before it.
+    { id: 'same-instant', started_at: at(5 * MIN), item_ids: [1].map(id) },
+    // The first instant of reports: it counts.
+    { id: 'first-instant', started_at: '2026-11-13T00:00:00.000Z', item_ids: [2].map(id) },
+    // One millisecond earlier: it does not.
+    { id: 'just-before', started_at: '2026-11-12T23:59:59.999Z', item_ids: [3].map(id) },
+  ];
+  const r = report(day(), oneBlock(), { seenBlocks });
+  assert.deepEqual(r.repeats, { seenBefore: 1, fresh: { correct: 11, given: 19, percent: 58 } });
+});
+
 test('with nothing seen before, the report says nothing about repeats', () => {
   assert.equal(report(day(), oneBlock()).repeats, null);
 });
@@ -213,6 +226,18 @@ test('a break is counted only where the next block was opened, and the tutorial 
   assert.equal(r.fullDay, null, 'the clock ran with nobody there, so nothing is said about break time left');
 });
 
+test('a break runs from the end of the block\'s clock, not from a late stamp on its row', () => {
+  const parts = [
+    // The clock closed it at 35 minutes; its row was stamped ten minutes later.
+    block(1, 1, 'c'.repeat(20), 5 * MIN, { lateMs: 10 * MIN }),
+    block(2, 21, 'c'.repeat(20), 47 * MIN),
+  ];
+  const r = report(day(), parts);
+  assert.equal(r.blocks[0].usedMs, 30 * MIN);
+  assert.equal(r.blocks[0].breakAfterMs, 12 * MIN);
+  assert.equal(r.breaksMs, 12 * MIN);
+});
+
 test('a block that was never opened is named wherever in the day it falls', () => {
   const parts = [
     block(1, 1, 'c'.repeat(20), 5 * MIN),
@@ -246,6 +271,12 @@ test('a day ended during a block reports its closed blocks and names the block t
   assert.deepEqual(r.notOpened, [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]);
   assert.equal(r.fullDay, null);
   assert.equal(hasReport(d, parts.map((p) => p.row)), true);
+  // Rule 15: the last block opened is the one that was open, and it ended with the day.
+  assert.equal(r.lastBlockEndedAfterMs, 50 * MIN);
+  // The dashboard's line for the day: two blocks opened, one of them counted.
+  assert.deepEqual(summarizeDay(input(d, parts)), {
+    opened: 2, blockCount: 14, total: { correct: 12, given: 20, percent: 60 },
+  });
 });
 
 // --- rule 1: which days have a report -----------------------------------------
@@ -352,4 +383,35 @@ test('reading every row goes on until it holds as many rows as the database says
 test('a read that never ends is stopped', async () => {
   const forever = async () => ({ rows: [1], total: null });
   await assert.rejects(readAll(forever, 1000), /more rows than can be read/);
+});
+
+// --- a long list of ids -------------------------------------------------------
+
+test('a long list of ids is read in pieces, all of them at once, and the rows come back in the order of the ids', async () => {
+  const asked = [];
+  let reading = 0;
+  let most = 0;
+  const read = async (piece) => {
+    asked.push(piece);
+    reading += 1;
+    most = Math.max(most, reading);
+    // The first piece is the last to be answered.
+    await new Promise((done) => setTimeout(done, asked.length === 1 ? 30 : 1));
+    reading -= 1;
+    return piece.map((id) => ({ id }));
+  };
+  const rows = await inPieces(['a', 'b', 'c', 'd', 'e'], 2, read);
+  assert.deepEqual(asked, [['a', 'b'], ['c', 'd'], ['e']]);
+  assert.deepEqual(rows.map((row) => row.id), ['a', 'b', 'c', 'd', 'e']);
+  assert.equal(most, 3, 'the pieces were read one after another');
+  assert.deepEqual(await inPieces([], 2, read), []);
+  assert.equal(asked.length, 3, 'an empty list asks for nothing');
+});
+
+test('one piece that cannot be read fails the whole reading', async () => {
+  const read = async (piece) => {
+    if (piece.includes('c')) throw new Error('the database said no');
+    return piece.map((id) => ({ id }));
+  };
+  await assert.rejects(inPieces(['a', 'b', 'c', 'd'], 2, read), /the database said no/);
 });

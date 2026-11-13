@@ -244,7 +244,10 @@ export function buildReport(input: {
     && day.ended_at !== null;
 
   const answered = outcomes.filter((o) => o.chosen !== null).length;
-  const last = done[done.length - 1];
+  // Rule 15 says the last block opened, closed or not. On a day ended through
+  // the API that is the block that was open (rule 7), which ended with the day.
+  const lastOpened = blocks.reduce<BlockRow | null>(
+    (last, b) => (last === null || b.block_index > last.block_index ? b : last), null);
 
   return {
     startedAt: day.started_at,
@@ -260,7 +263,7 @@ export function buildReport(input: {
     fullDay: everyBlock
       ? { breakLeftMs: Number(day.break_milliseconds_remaining), dayMs: ms(day.ended_at as string) - dayStart }
       : null,
-    lastBlockEndedAfterMs: last ? endOf(last) - dayStart : 0,
+    lastBlockEndedAfterMs: lastOpened ? endOf(lastOpened) - dayStart : 0,
     bySystem: table(outcomes, (item) => [item.system], order.systems),
     byCompetency: table(outcomes, (item) => [item.competency], order.competencies),
     byDiscipline: table(outcomes, (item) => item.disciplines ?? [], order.disciplines),
@@ -284,4 +287,14 @@ export async function readAll<T>(
     if (total !== null && out.length >= total) return out;
   }
   throw new Error('exam day report: more rows than can be read');
+}
+
+// A filter on a list of ids travels in the request's address, and an address
+// has a limit. A long list is asked for in pieces, all of them at once: no
+// piece waits on another, and the twelve days of a dashboard are a handful of
+// pieces. The rows come back in the order of the ids.
+export async function inPieces<T>(ids: string[], size: number, read: (piece: string[]) => Promise<T[]>): Promise<T[]> {
+  const pieces: string[][] = [];
+  for (let from = 0; from < ids.length; from += size) pieces.push(ids.slice(from, from + size));
+  return (await Promise.all(pieces.map((piece) => read(piece)))).flat();
 }

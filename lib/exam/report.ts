@@ -16,7 +16,7 @@
 // test/web/exam-report.test.mjs holds all of this against the real database.
 import { ORDER } from './report-labels';
 import {
-  REPORTS_START, buildReport, hasReport, isOver, readAll, summarizeDay,
+  REPORTS_START, buildReport, hasReport, inPieces, isOver, readAll, summarizeDay,
   type AnswerRow, type BlockRow, type ExamDayReport, type ItemRow, type SeenBlock, type Tally,
 } from './report-core';
 import { normalizeExamSession, type ExamSessionRow } from './session';
@@ -55,14 +55,6 @@ async function pageOf<T>(query: PromiseLike<{ data: T[] | null; error: unknown; 
   const { data, error, count } = await query;
   if (error) throw error;
   return { rows: data ?? [], total: typeof count === 'number' ? count : null };
-}
-
-// A filter on a list of ids travels in the request's address, and an address
-// has a limit. A long list is asked for in pieces.
-async function inPieces<T>(ids: string[], size: number, read: (piece: string[]) => Promise<T[]>): Promise<T[]> {
-  const out: T[] = [];
-  for (let from = 0; from < ids.length; from += size) out.push(...(await read(ids.slice(from, from + size))));
-  return out;
 }
 
 // Rule 1. A day whose time ran out with nobody there still says it is running
