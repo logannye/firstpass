@@ -166,6 +166,14 @@ test('the policy names the exam-day report among the uses of your answers', () =
     'that exam-day answers are used for the report');
 });
 
+// The dashboard counts a student's answers across blocks and exam days. That is
+// a use of its own, so the policy names it, and this line was merged before the
+// dashboard that does it.
+test('the policy names the dashboard\'s figures among the uses of your answers', () => {
+  says(PRIVACY, /To show you how you are doing across your blocks and exam days: your answers counted over time and by subject\./,
+    'that answers are counted across blocks for the dashboard');
+});
+
 test('both pages say who operates firstpass, from one place, and publish no street address', () => {
   const fact = (key) => (FACTS.match(new RegExp(`^  ${key}: '([^']*)',$`, 'm')) || [])[1];
   assert.match(fact('operator') ?? '', /^\S+( \S+)+$/, 'lib/site/legal.ts names no operator');
