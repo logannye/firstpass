@@ -15,7 +15,39 @@
 // `options.examDaySeconds` is the day time an Exam Mode session starts with
 // (default 28800). The five-minute Day warning needs a day short enough to run
 // down inside one block.
-export function installApiStub(page, options = {}) {
+//
+// WHERE ITS STATE IS KEPT: in this Node process, one store for each page. A
+// document works from a copy, which it asks for again after every load, and
+// nothing is left in the page's storage. The stub stands in for a server, and
+// what it knows (the exam session, the block in progress) is what a reload is
+// answered from, so it has to outlast the page that is reloading.
+//
+// It used to be kept in the page's sessionStorage. Measured 2026-11-13 on
+// Chromium 158.0.8127.18, with eight copies of the launcher-flow reload test
+// running at once: in 14 of 12,800 runs the reloaded page found sessionStorage
+// EMPTY, although the page it replaced still held the session entry when it
+// was hidden, and localStorage had kept its keys. The stub then answered that
+// there was no session, and a correct app showed the start screen. That is
+// how "reloading during the tutorial resumes the authoritative session phase"
+// failed once on main. Nothing under js/ uses sessionStorage, and in
+// production the session is a row in the database: the loss was this stub's
+// alone.
+const stores = new WeakMap();
+
+export async function installApiStub(page, options = {}) {
+  // The store is made once for a page, however many times the stub is
+  // installed on it: a later install replaces the earlier one's options and
+  // keeps its state (examBlockOnAHeldClock in test/launcher-flow.test.mjs).
+  // An exposed function stays on the page across navigations.
+  if (!stores.has(page)) {
+    const kept = new Map();
+    stores.set(page, page.exposeFunction('__s1StubServer', (verb, key, value) => {
+      if (verb === 'read') return Object.fromEntries(kept);
+      if (verb !== 'write') throw new Error(`the stub's store has no "${verb}"`);
+      if (value === null) kept.delete(key); else kept.set(key, value);
+    }));
+  }
+  await stores.get(page);
   return page.addInitScript((options) => {
     const mkItems = (n) => Array.from({ length: n }, (_, i) => ({
       id: 'stub-' + String(i + 1).padStart(3, '0'),
@@ -33,16 +65,44 @@ export function installApiStub(page, options = {}) {
     }));
 
     // Persisted so a page RELOAD resumes the same block, which is what
-    // test/launcher-flow.test.mjs's resume test exercises. addInitScript re-runs
-    // on every navigation, so a plain module-level variable resets to null and
-    // the launcher reappears — the resume test would fail against a stub bug
-    // rather than a real one.
+    // test/launcher-flow.test.mjs's resume tests exercise. addInitScript
+    // re-runs on every navigation, so a plain module-level variable resets to
+    // null and the launcher reappears — the resume test would fail against a
+    // stub bug rather than a real one.
+    //
+    // `kept` is this document's copy of what the test process holds: two JSON
+    // strings, as they were in sessionStorage. It is fetched once, by the
+    // first call the page makes. After that every method below runs in one
+    // turn against the copy, as it did against sessionStorage, and sends each
+    // change to the test process as it makes it.
+    //
+    // The send is not awaited. The call to the test process is made inside
+    // the write, and Playwright passes a page's calls on in the order the
+    // page made them, ahead of its answer to anything the test asks of the
+    // page afterwards. So a test that has seen a change on the page is
+    // running in a process that has already recorded it, and a reloaded page
+    // is answered from a store that has it. Waiting for the reply would get
+    // the change there no sooner. It would only make a call that has always
+    // settled in its own turn take a trip through Node first.
+    //
+    // One limit, measured 2026-11-13: a call made while the page is going
+    // away, from a pagehide, visibilitychange or unload handler, never
+    // arrives (0 of 300 each). No write is made then. The one call
+    // js/app.js makes as the page is hidden is flush(), which changes
+    // nothing here.
     const KEY = '__s1_stub_active';
     const EXAM_KEY = '__s1_stub_exam';
-    const load = () => { try { return JSON.parse(sessionStorage.getItem(KEY)); } catch { return null; } };
-    const store = (v) => { try { v ? sessionStorage.setItem(KEY, JSON.stringify(v)) : sessionStorage.removeItem(KEY); } catch { /* ignore */ } };
-    const loadExam = () => { try { return JSON.parse(sessionStorage.getItem(EXAM_KEY)); } catch { return null; } };
-    const storeExam = (v) => { try { v ? sessionStorage.setItem(EXAM_KEY, JSON.stringify(v)) : sessionStorage.removeItem(EXAM_KEY); } catch { /* ignore */ } };
+    let kept = null;
+    let asking = null;
+    const read = (key) => JSON.parse(kept[key] ?? null);
+    const write = (key, v) => {
+      if (v) kept[key] = JSON.stringify(v); else delete kept[key];
+      window.__s1StubServer('write', key, kept[key] ?? null);
+    };
+    const load = () => read(KEY);
+    const store = (v) => write(KEY, v);
+    const loadExam = () => read(EXAM_KEY);
+    const storeExam = (v) => write(EXAM_KEY, v);
     const freshSession = () => ({
       sessionId: '00000000-0000-4000-8000-000000000001', mode: 'exam', phase: 'tutorial', version: 0,
       block: { index: 0, total: 14, size: 20, durationSeconds: 1800, secondsRemaining: 0, completed: 0 },
@@ -60,7 +120,11 @@ export function installApiStub(page, options = {}) {
       session.block.secondsRemaining = session.phase === 'block' ? phaseSeconds : 0;
       return session;
     };
-    let active = load();
+    let active = null;
+    const ready = () => asking ??= window.__s1StubServer('read').then((entries) => {
+      kept = entries;
+      active = load();
+    });
     window.S1 = window.S1 || {};
     window.__stubCalls = [];
 
@@ -70,8 +134,12 @@ export function installApiStub(page, options = {}) {
     // a plain read-only property would THROW instead, because js/api.js is in
     // strict mode.
     const stub = {
-      activeExamSession: async () => ({ session: loadExam() }),
+      activeExamSession: async () => {
+        if (!kept) await ready();
+        return { session: loadExam() };
+      },
       startExamSession: async () => {
+        if (!kept) await ready();
         let session = loadExam();
         const resumed = !!session;
         if (!session) { session = freshSession(); storeExam(session); }
@@ -79,6 +147,7 @@ export function installApiStub(page, options = {}) {
         return { session, resumed };
       },
       transitionExamSession: async (_id, action) => {
+        if (!kept) await ready();
         const session = loadExam();
         if (!session) throw new Error('no session');
         session.version++;
@@ -95,14 +164,20 @@ export function installApiStub(page, options = {}) {
         window.__stubCalls.push({ call: 'transitionExamSession', action });
         return { session };
       },
-      activeBlock: async () => { active = load(); return active ?? { blockId: null }; },
+      activeBlock: async () => {
+        if (!kept) await ready();
+        active = load();
+        return active ?? { blockId: null };
+      },
       createBlock: async (size) => {
+        if (!kept) await ready();
         window.__stubCalls.push({ call: 'createBlock', size });
         active = { blockId: 'stub-block-' + window.__stubCalls.length, seconds: size * 90, items: mkItems(size) };
         store(active);
         return active;
       },
       createExamBlock: async () => {
+        if (!kept) await ready();
         const session = loadExam();
         if (!session || session.phase !== 'block') throw new Error('not in block');
         active = load();
@@ -122,6 +197,7 @@ export function installApiStub(page, options = {}) {
       // longer the ACTIVE one. Leaving it active here made a reload after End
       // Block resume a finished block — a stub bug that presented as an app bug.
       endBlock: async () => {
+        if (!kept) await ready();
         const ending = load();
         active = null; store(null);
         if (ending && ending.mode === 'exam') {
@@ -139,6 +215,7 @@ export function installApiStub(page, options = {}) {
         return { results: [], score: { right: 0, total: 0 } };
       },
       abandonBlock: async () => {
+        if (!kept) await ready();
         if (active && active.mode === 'exam') storeExam(null);
         active = null; store(null); return { ok: true };
       },

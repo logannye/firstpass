@@ -24,16 +24,31 @@ before(async () => { browser = await chromium.launch(); });
 after(async () => { await browser.close(); });
 
 // Every test gets a browser context of its own, so "what does a first-time
-// load do" is actually being asked each time: no stored session, no stub
-// block in sessionStorage, no timer still running from the test before.
+// load do" is actually being asked each time: no stored session, nothing held
+// by the stub (test/api-stub.mjs keeps one store for each page), no timer
+// still running from the test before.
 //
 // This used to be one shared page that cleared its storage and reloaded.
 // That passed locally every time and then, on the Linux runner, once left a
 // test waiting 30 seconds for a start screen that never came, straight after
 // a test that ends with a block still running. What re-created the block
-// between the clear and the reload was never identified. A new context has
-// nothing to clear, and if the start screen is ever missing again the error
-// now says what the page was showing instead.
+// between the clear and the reload was not identified at the time.
+//
+// The likely answer, found later, is that nothing re-created it. The stub
+// then kept its block in the page's sessionStorage, and on a busy machine
+// Chromium does not always carry a change made to sessionStorage just before
+// a reload over to the reloaded page. On 2026-11-13 the shared-page setup
+// was replayed step for step against the stub as it then was, on macOS,
+// eight copies at once: in 10 of 12,800 runs the reloaded page had the
+// block's entry back, although the page it replaced had emptied its
+// sessionStorage and still had it empty when it was hidden, and the exam
+// screen came up where the start screen was expected. That is the failure as
+// it was described. Whether it is what happened on the runner that day
+// cannot be checked, because what that page was showing was not captured.
+//
+// The stub now keeps its state in the test process and nothing in the page's
+// storage. A new context still has nothing to clear, and if the start screen
+// is ever missing again the error says what the page was showing instead.
 beforeEach(async () => {
   context = await browser.newContext({ viewport: { width: 1280, height: 1024 } });
   page = await context.newPage();
@@ -899,6 +914,71 @@ test('reloading during the tutorial resumes the authoritative session phase', as
   await page.waitForSelector('.sessionTutorial');
   assert.equal(await page.isVisible('#launcher'), false);
   assert.equal(await page.isVisible('#mainUI'), false);
+});
+
+// The session and the block are the server's to know, so a browser that has
+// kept nothing of its own still comes back to them. Here the server is the
+// stub (test/api-stub.mjs), and these two tests are also what holds the
+// stub's state out of the page's storage. It once kept everything in
+// sessionStorage, and lost it; see the top of that file.
+//
+// They run on a page of their own, on which every load starts with
+// localStorage and sessionStorage emptied before the stub's script runs, and
+// so before any of the page's. A stub that kept anything in either has
+// nothing to answer from after a reload, whether it would read it when its
+// script starts or when it is asked.
+//
+// "Before the stub's script" rests on init scripts running in the order they
+// were added. They do (measured 2026-11-13), but Playwright's documentation
+// calls the order undefined. So the emptying script notes what it found and
+// what it left, and each test checks the note.
+async function startScreenOnAPageThatKeepsNothing() {
+  // A new page, because beforeEach's already has the stub's script on it and
+  // this one has to be added first.
+  await page.close();
+  page = await context.newPage();
+  await page.addInitScript(() => {
+    const stubAlreadyThere = window.S1 !== undefined;
+    localStorage.clear();
+    sessionStorage.clear();
+    window.__emptiedBeforeTheStub = !stubAlreadyThere
+      && localStorage.length === 0 && sessionStorage.length === 0;
+  });
+  await installApiStub(page);
+  await page.goto('file://' + join(root, 'index.html'));
+  await page.waitForSelector('#beginBlock');
+}
+const emptiedBeforeTheStub = () => page.evaluate(() => window.__emptiedBeforeTheStub);
+const NOT_EMPTIED = 'the page\'s storages were not emptied before the stub\'s script ran, '
+  + 'so this run shows nothing about where the stub keeps its state';
+
+test('a reload resumes the tutorial when the page has kept nothing of its own', async () => {
+  await startScreenOnAPageThatKeepsNothing();
+  await page.click('#beginExam');
+  await page.waitForSelector('.sessionTutorial');
+  await page.reload();
+  // Whichever of the two comes up, so a lost session is reported at once and
+  // by name and not as a 30-second wait.
+  await page.waitForSelector('.sessionTutorial, #beginBlock');
+  assert.equal(await emptiedBeforeTheStub(), true, NOT_EMPTIED);
+  assert.equal(await page.isVisible('#beginBlock'), false,
+    'the start screen came back: the stub lost its exam session along with the page\'s storage');
+  assert.equal(await page.isVisible('.sessionTutorial'), true);
+  assert.equal(await page.isVisible('#mainUI'), false);
+});
+
+test('a reload resumes the block in progress when the page has kept nothing of its own', async () => {
+  await startScreenOnAPageThatKeepsNothing();
+  await page.check('#size20');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  await page.reload();
+  await page.waitForSelector('.ITSStemText, #beginBlock');
+  assert.equal(await emptiedBeforeTheStub(), true, NOT_EMPTIED);
+  assert.deepEqual(await screens(), { launcher: false, exam: true },
+    'the start screen came back: the stub lost its block along with the page\'s storage');
+  assert.deepEqual(await page.evaluate(() => ({ blockId: S1.state.get().blockId, items: S1.state.count() })),
+    { blockId: 'stub-block-1', items: 20 }, 'the block that comes back is the one the stub was holding');
 });
 
 // A countdown running behind the pre-test screen would spend the block before
