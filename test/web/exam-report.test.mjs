@@ -352,6 +352,22 @@ test('in a browser: a phone is not scrolled sideways, the block table stacks, an
       assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('tbody tr')).display), row);
       assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('tbody td')).display), cell);
       assert.match(await page.getAttribute('meta[name="robots"]', 'content'), /noindex/);
+
+      // The sentence that says what the number is not is read whole: it is
+      // never broken in the middle of "Step 1".
+      const lines = await page.evaluate((words) => {
+        const walker = document.createTreeWalker(document.querySelector('main'), NodeFilter.SHOW_TEXT);
+        for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+          const at = node.data.indexOf(words);
+          if (at < 0) continue;
+          const range = document.createRange();
+          range.setStart(node, at);
+          range.setEnd(node, at + words.length);
+          return new Set([...range.getClientRects()].map((r) => Math.round(r.top))).size;
+        }
+        return 0;
+      }, 'It is not a predicted Step 1 result.');
+      assert.equal(lines, 1, `"It is not a predicted Step 1 result." is set on ${lines} lines at ${width}px`);
     } finally { await context.close(); }
   }
 });

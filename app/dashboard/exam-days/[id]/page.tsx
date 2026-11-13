@@ -69,9 +69,13 @@ function Head({ report }: { report: ExamDayReport }) {
             {`The day was ended during block ${report.endedDuring}, so that block is not counted here.`}
           </p>
         )}
+        {/* Each sentence on a line of its own, so that neither is broken in
+            the middle of "Step 1". */}
         <p className={`${sentence} text-muted`}>
-          {total.percent !== null && <>This is your percent correct on this day&rsquo;s questions. </>}
-          It is not a predicted Step 1 result.
+          {total.percent !== null && (
+            <span className="block">This is your percent correct on this day&rsquo;s questions.</span>
+          )}{' '}
+          <span className="block">It is not a predicted Step 1 result.</span>
         </p>
       </div>
 
