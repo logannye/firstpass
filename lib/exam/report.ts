@@ -48,10 +48,10 @@ export type DayList = { days: DayListRow[]; more: boolean };
 type StoredBlock = BlockRow & { exam_session_id: string };
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-const RUNNING = ['tutorial', 'block', 'break'];
+export const RUNNING = ['tutorial', 'block', 'break'];
 
 // One page of a query, with the count of every row that matches it.
-async function pageOf<T>(query: PromiseLike<{ data: T[] | null; error: unknown; count: number | null }>) {
+export async function pageOf<T>(query: PromiseLike<{ data: T[] | null; error: unknown; count: number | null }>) {
   const { data, error, count } = await query;
   if (error) throw error;
   return { rows: data ?? [], total: typeof count === 'number' ? count : null };
@@ -60,7 +60,7 @@ async function pageOf<T>(query: PromiseLike<{ data: T[] | null; error: unknown; 
 // Rule 1. A day whose time ran out with nobody there still says it is running
 // until something reads it. This is the same reading GET /api/exam-session
 // does, and like it, it writes the day's new state.
-async function upToDate(db: Db, row: ExamSessionRow, now: number): Promise<ExamSessionRow> {
+export async function upToDate(db: Db, row: ExamSessionRow, now: number): Promise<ExamSessionRow> {
   return RUNNING.includes(row.status) ? normalizeExamSession(db, row, now) : row;
 }
 
@@ -88,7 +88,7 @@ async function blocksOf(db: Db, userId: string, dayIds: string[]): Promise<Store
   }));
 }
 
-function answersOf(db: Db, blockIds: string[]): Promise<AnswerRow[]> {
+export function answersOf(db: Db, blockIds: string[]): Promise<AnswerRow[]> {
   return inPieces(blockIds, 50, (piece) => readAll<AnswerRow>((from, to) => pageOf(db
     .from('responses')
     .select('block_id, item_id, chosen', { count: 'exact' })
@@ -101,7 +101,7 @@ function answersOf(db: Db, blockIds: string[]): Promise<AnswerRow[]> {
 // The key and the tags of the questions that were given. A question that has
 // since been retired is still read: its row is kept so that the days that
 // used it can be counted.
-function questionsOf(db: Db, itemIds: string[]): Promise<ItemRow[]> {
+export function questionsOf(db: Db, itemIds: string[]): Promise<ItemRow[]> {
   return inPieces([...new Set(itemIds)], 200, (piece) => readAll<ItemRow>((from, to) => pageOf(db
     .from('items')
     .select('id, answer, system, competency, disciplines', { count: 'exact' })
