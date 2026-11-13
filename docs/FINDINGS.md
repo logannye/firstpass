@@ -38,18 +38,46 @@ wrong) and **traps** (things that look wrong and are deliberate — do not
 > dozen places with every suite green; see "The item body was never gated"
 > under Traps. The rows marked 2026-11-10 below are what that pass left open.
 
+> **2026-11-12 tutorial pass:** the USMLE runs its Step 1 tutorial and
+> practice blocks in public, in its own test software (driver 25.1.0.0;
+> address under "Where the ground truth lives"). The tutorial states four
+> things about the exam screen that this build did differently or had recorded
+> as unknown. Each was checked against the running driver and brought over:
+> the lab search (every tab holding a match is underlined), strikeout (the
+> chosen answer is never struck out), the inactivity timeout (a warning after
+> 4½ idle minutes, the unauthorized break at 5) and the five-minute time
+> warnings (a dialog for the block and one for the day; the red clock belongs
+> to the last minute). The rows marked 2026-11-12 below are what that pass
+> left open, and the entries dated 2026-11-12 under Traps say what must not be
+> "fixed" back.
+>
+> **How each was established is not the same.** The search and the strikeout
+> were watched happening in the driver. The inactivity timeout and the time
+> warnings were not: every public session is untimed (both clocks read
+> "untimed"), and the driver exempts an untimed session from the inactivity
+> timeout. They were read in the driver's code and produced by calling the
+> driver's own functions (its clock function handed 5:01, 5:00, 0:59 and so on
+> as the time remaining; its inactivity function called directly). What the
+> screens look like, what closes them and what they do to each other is
+> therefore measured. That the driver reaches them by itself at those times is
+> read, not seen. The 2026-09-02 note above calls the timer-warning threshold a
+> genuine uncertainty; it is closed in that sense and no further.
+
 | Gap | Detail |
 |---|---|
 | Media viewer (2026-11-10) | Still a stand-in. In `reference/step1-new-03.png` the photograph is drawn at its natural size from x=617, y=148 and runs off the right edge behind a horizontal scrollbar; the Invert / Contrast / Zoom controls sit at y=471 / 527 / 583 with different icons; there is no close button. This build scales the image to fit, draws its controls ~36px higher with other icons, and adds a close button. The gallery's stylesheet (`TW_MG_styles.css`) was never captured, so there is nothing to rebuild from — only the screenshots. |
-| Lab Values panel (closed 2026-11-10) | Rebuilt from the driver. The panel was restated by hand from `reference/itd-panels.txt` and had drifted in seven ways at once behind an 8.29% pixel residual: the shell typeface instead of the frame's, a 15px line box (15.68px), sub-row indents overridden by a more specific padding rule, every ` // ` turned into a line break when the driver prints it, continuation rows merged into the row above, no wrapper border, and no scrollbar gutter. It now carries the frame's own rules and structure; `npm run test:labs` compares every box on all four tabs with the rebuilt frame to 0.5px and the residual is 3.06% (threshold 5%). **Still open:** Resize Text rungs for this panel (the frame has `zoom200`/`zoom300` rules that are not carried over); the search underline's target cell and the close-search "X" were never captured in use; raised/lowered characters match the driver's box but are drawn from Unicode-keyed data. |
+| Lab Values panel (closed 2026-11-10) | Rebuilt from the driver. The panel was restated by hand from `reference/itd-panels.txt` and had drifted in seven ways at once behind an 8.29% pixel residual: the shell typeface instead of the frame's, a 15px line box (15.68px), sub-row indents overridden by a more specific padding rule, every ` // ` turned into a line break when the driver prints it, continuation rows merged into the row above, no wrapper border, and no scrollbar gutter. It now carries the frame's own rules and structure; `npm run test:labs` compares every box on all four tabs with the rebuilt frame to 0.5px and the residual is 3.06% (threshold 5%). **Still open:** Resize Text rungs for this panel (the frame has `zoom200`/`zoom300` rules that are not carried over); the close-search "X" was never captured in use; raised/lowered characters match the driver's box but are drawn from Unicode-keyed data. What the search underlines was measured in use on 2026-11-12 and was wrong here: next row. |
+| Lab search (closed 2026-11-12) | **Tutorial:** matches are highlighted in the open category, and the tabs of other categories that hold a match are highlighted too. **Before:** the field's text was one string, looked for in a row's three cells run together; the name cell of each matching row in the open tab got the 4px underline and no tab was ever marked ("sodium potassium" and "WBC" marked nothing with Serum open). **Driver (watched):** the text goes to a text-marking library on its defaults. It is split on spaces and each distinct word is looked for on its own, longest first, ignoring case, inside words, and inside one text node only (never across a raised or lowered character, never from one cell into the next), in all three columns of all four tables: the SI column while it is hidden, the tabs that are not open. Each match is wrapped in a `<mark>` (yellow, black text). Every tab whose table holds one gets the frame's `searched` underline, the open tab included; no cell gets it. No row is removed and the table is not scrolled to the match. **Now:** `js/labs.js` does that. `test/unit/labs.test.mjs` holds the rule and that every shipped cell is cut into the driver's text nodes; `npm run test:labs` compares the marked panel with the rebuilt frame; the sample tier checks the page a visitor gets. **Still open:** the driver's search reaches past the tables: one of its six marks for "Na" and three of its 153 for "a" were in the panel's own labels, which this build does not mark. The library's accent folding is left out (no lab cell holds an accented letter). |
 | Strikeout control (2026-11-10) | The driver draws it with an image file (`strikeout-icon-defaultSVG.svg`) that is NBME's and is not shipped. The letters that stand in for it cover the same 20 x 12 pixels in the same place, but are not the same drawing. |
+| Strikeout and the chosen answer (closed 2026-11-12) | **Tutorial:** strikeout is removed from an option when that option is selected as the answer. **Before:** choosing a struck-out option left it struck out and chosen, and the chosen answer's strikeout button struck it out. **Driver (watched, on a practice item):** choosing a struck-out option by its radio, its letter key or a click on its text removes the strikeout; the other struck-out options stay as they are; pressing the chosen answer's strikeout button, or right-clicking it, does nothing. **Now:** `setAnswer` and `toggleStrikeout` in `js/state.js`, painted in place by `js/app.js`; `test/unit/state.test.mjs`, the flow tier and the sample tier. A block stored before this rule with its answer struck out can still be cleared with the button. |
 | Text-only item origin (2026-11-10) | Every capture is of one item, and it has a gallery. A text-only item's position (10px right and 5px lower) comes from `reference/itd-item-frame.txt:2868` applied to the rebuilt frame, not from a screenshot. The root classes a real text-only item carries are assumed, not captured. |
 | Resize Text rungs (2026-11-10) | No capture exists at 125 / 150 / 200%. Widths follow the driver's ladder; positions at those rungs are unverified. |
 | Rail residual ~0.43% | Correcting the driver DOM order (answer → number → mark → note) reduced the rail crop from 3.15% to 0.43%. The remainder is cross-browser antialiasing. |
-| Timer warning threshold | `WARNING_THRESHOLD = 300` in `js/footer.js` is **an assumption, not a measurement**. Classic FRED v2 used `< 60`. The 2026 driver's value could not be determined without running a block down to the wire. Single definition, documented in place. |
+| Time warnings (closed 2026-11-12) | **Before:** `WARNING_THRESHOLD = 300` in `js/footer.js`, recorded here as an assumption: under five minutes both clocks' digits turned red and the caution triangle showed. No dialog. **Tutorial:** a warning dialog when less than five minutes of block time remain, and the same warning five minutes before the day's time runs out; it pictures the dialog, and pictures the triangle with a different warning (reduced time). **Driver (read in its code and produced by calling its clock function; see the 2026-11-12 note above):** the two agree, and both differ from what this build did. A dialog when the block clock reads 5:00, once a block; another when the day clock reads 5:00; if both come due in the same second the Day one is left on screen and the block's is spent. One button and a close button; a key, Escape or the mouse do not close it. An open alert (the End Block question) is closed for it; Lab Values, the calculator and Help stay open. Under the unauthorized break a block warning waits for Return to Exam and a day warning is not given. An inactivity warning that comes due while the dialog is up closes it, and it does not come back (produced; see the next row). Digits turn red, and flash, only under one minute on that clock. The triangle is set only for a block with reduced time. **Now:** `js/timewarning.js` (the dialogs, run by `js/timer.js`), `js/footer.js` (`FINAL_MINUTE = 60`, no triangle). **Decided here, for the owner to overrule:** see "The five-minute warning is a dialog" under Traps. **Still open:** the reduced-time warning and its triangle are not built (this build has no reduced-time state); the dialog's sentence is this build's own wording; its white-on-black colours and the driver's zoom rules for it were read in the stylesheet, not measured. |
+| Inactivity timeout (new 2026-11-12) | **Before:** nothing; the only way into the unauthorized break was the window losing focus. **Tutorial:** after five minutes with no action the Unauthorized Break screen appears by itself, with a warning 30 seconds before; moving the mouse returns to the exam. **Driver (read and produced by calling its inactivity function):** its one-second loop warns once more than 270 000 ms have passed since the last activity; the warning is a box with no heading and no button over a dimmed page; it reads 29 for two seconds and then counts down; 30 seconds after it the red screen goes up. Before it shows the warning the driver closes its other alerts: an open End Block question and an open five-minute warning come down, and neither returns when the warning is dismissed; Lab Values, the calculator, Notes and Help stay open behind it (all produced on the driver). The loop sets its clock first and checks for inactivity second (read), so in a second where both warnings come due the five-minute one is put up and closed in the same turn. While the warning is up, moving the mouse or pressing a key takes it down and starts the count again. With no warning up, moving the mouse is not activity. **Now:** `js/inactivity.js`, run by `js/timer.js`. **Decided here:** see "Five idle minutes lock an Exam Mode block" under Traps. **Still open:** the driver's own activity list has gaps that look like accidents of its frames (its toolbar buttons, its strikeout button and a right click do not reset its count) and they are not reproduced; the sentence is this build's own wording; the real exam asks for the candidate's number to come back from the break and this build's Return to Exam does not. |
 | Pixel gate browser divergence | The gate screenshots in the `playwright` npm package's chromium; every reference PNG was captured in a different browser. They disagree — one defect measured 1159px in one and 1174px in the other. The noise floor was measured (0.30% rail / 0.88% header / 0.60% footer) and thresholds sit above it, but the two environments are not identical. |
 | Lab data provenance | `data/labvalues.js` is generated by `tools/gen-labs.mjs` from the driver's own table, row for row (120 `<tr>`s: 72 / 7 / 31 / 10), and `test/unit/labs.test.mjs` fails if the two disagree. Do not hand-edit it. A hand-transcribed earlier version had a wrong value (Urea nitrogen SI as `1.2–3.0 mmol/L`; the driver says `2.5–6.4`); the first machine extraction was value-correct but merged continuation rows with ` // `, the same string the driver prints literally in nine cells. |
-| Modal copy | Lock, Time Expired and the End Block confirms have **no captured reference copy**. They now use the driver's distinct timeout/alert geometries and Help is a full scrollable manual; only uncaptured wording remains reconstructed. |
+| Modal copy | Lock, Time Expired and the End Block confirms have **no captured reference copy**. They now use the driver's distinct timeout/alert geometries and Help is a full scrollable manual; only uncaptured wording remains reconstructed. **2026-11-12:** there is a source for these now. The public driver shows its own Lock warning (two buttons, Unauthorized Break and Return to Exam, before the red screen), its Unauthorized Break screen and both time warnings, and the same code holds Time Expired and the End Block confirms. None of that was brought over in the 2026-11-12 pass: Lock here is still a Lock/Unlock dialog, and the wording is still reconstructed, including the two warnings that pass added. |
 | `/exam` gating on Vercel | **RESOLVED 2026-08-25.** The open question was whether Vercel's CDN serves static assets before `proxy.ts` runs, which would make the auth gate cosmetic. It does not: `/exam`, `/exam/index.html`, and authenticated exam assets under `/exam/css/*`, `/exam/js/*`, `/exam/img/*`, and the allowlisted `/exam/data/*` paths redirect to `/login` in production with no exam markup in any body. Gated by `test/web/production-gate.test.mjs`, which carries a CONTROL asserting `/` is publicly reachable — without it, Vercel's own deployment protection would 401 everything and the gate would pass vacuously. Re-run after any change to `next.config.ts` or the exam route's cache headers. |
 
 | Server-side block delivery | **SHIPPED and verified in production 2026-08-25.** `POST /api/block` returns 40 items with **no `answer` field**; the key crosses only at `/end`. Verified against https://firstpass-ashen.vercel.app: resume returns the same block, grading is consistent, an ended block stops being active. `js/blockplan.js` runs UNMODIFIED on the server, so its 191 unit tests gate production code. Re-verify with the script pattern in this file's history if `next.config.ts`'s `outputFileTracingIncludes` changes — the route reads `js/blockplan.js` and `data/step1-spec.js` off disk at request time. |
@@ -409,9 +437,22 @@ glyphs instead of below them).
 `color: black !important` in dark. Not the cyan accent.
 
 **Search highlights, it does not filter.** Typing into the lab search marks
-matches with a 4px yellow underline and leaves every row in place — verified
-on the driver at 72 rows before and after. SI units are a hidden **third
-column** shown alongside conventional units, never a value swap.
+matches and leaves every row in place — verified on the driver at 72 rows
+before and after. SI units are a hidden **third column** shown alongside
+conventional units, never a value swap.
+
+**The search underline belongs to the TABS, the yellow to the matched text
+(2026-11-12).** The frame's `searched` rule (a 4px yellow underline) goes on
+every tab whose table holds a match, the open one included, and never on a
+cell; the matched letters themselves are wrapped in a `<mark>`. Until
+2026-11-12 this build put `searched` on the name cell of a matching row and
+on no tab, which read as plausible for months because the rule's name does
+not say what it is for. Each word of the field is looked for on its own, in
+every column of every tab, hidden ones included: "sodium potassium" marks
+both, and a tab can be underlined for a match in an SI column nobody is
+showing. That is the driver. So is a match that stops at a raised or lowered
+character ("2+" finds nothing in Mg²⁺): the library looks inside one text
+node at a time.
 
 **A ` // ` in a lab value is text.** The driver prints "Bilirubin, Total //
 Direct" and "0.1–1.0 mg/dL // 0.0–0.3 mg/dL" with the slashes on screen.
@@ -442,6 +483,92 @@ differential and passes. Launch with `ignoreDefaultArgs: ['--hide-scrollbars']`.
 **A cell's rectangle does not move when its padding does.** The first lab
 differential compared every cell's box, passed, and could not see the missing
 indents. It measures where each cell's text starts as well.
+
+**The chosen answer is never struck out (2026-11-12).** Choosing a struck-out
+option clears its strikeout, and the strikeout button and a right click do
+nothing on the option that is chosen. The second half is not in the tutorial;
+it was watched on the driver. A strikeout button that "does not work" on the
+selected option is the rule, not a dead control.
+
+**The five-minute warning is a dialog; the red clock is the last minute
+(2026-11-12).** Until 2026-11-12 both clocks turned red under five minutes and
+the caution triangle came on. Neither was ever measured. The driver puts up a
+dialog at 5:00 (block: once a block; day: Exam Mode's second clock), turns a
+clock's digits red only under one minute, and keeps the triangle for a block
+with reduced time, which this build does not have. So `#TimerDiv.warning` is
+set by nothing and the triangle stays hidden: do not wire it to a low clock
+again. Decided in `js/timewarning.js`, where the sources do not settle it:
+
+- *Crossing, not reading.* The driver asks whether the clock reads exactly
+  5:00. A throttled or sleeping tab can skip that second, so this build asks
+  whether the clock crossed five minutes since the last tick. A block that
+  starts with five minutes or less gets no warning.
+- *One clock, one warning.* In Study Mode and the public sample the "day" is
+  the block's own time counting down beside it. By the driver's rule both
+  would come due together and the Day warning would be the one shown, so
+  outside Exam Mode only the block warning is given. The sample's 7:30 clock
+  means every visitor meets it two and a half minutes in.
+- *Lock holds it like the break.* This build's Lock dialog stands where the
+  driver's unauthorized break does: a block warning that comes due under
+  either waits for Return to Exam, and a day warning is not given (the day
+  case is read in the driver's code; the block case was produced and seen).
+- *The two warnings meet in one order only.* A five-minute warning that comes
+  due while the inactivity countdown is showing goes over it, on one dimming
+  layer, and the countdown goes on. The other way round there is nothing to
+  stack: an inactivity warning that comes due while a five-minute warning is
+  up closes it, as it closes the End Block question, and neither comes back
+  when the countdown is dismissed. Both were produced on the driver, whose
+  inactivity function clears its other alerts before it shows its own (Help,
+  Notes, Lab Values and the calculator stay open). Do not "fix" the inactivity
+  warning to sit over them.
+- *In the second where both come due, the five-minute warning loses.* The
+  driver's loop sets its clock and then checks for inactivity (read in its
+  code, not produced), so the dialog is put up and closed in the same turn,
+  unseen, and the block has had its one warning. `js/timer.js` asks in the
+  same order. Swapping its two lines would show both, the dialog on top: a
+  kinder rule, and not the driver's.
+- *Keys stop at the dialog.* A letter does not answer the question under it
+  and Escape does not close a picture's viewer, wherever the focus is.
+
+**Five idle minutes lock an Exam Mode block, and only an Exam Mode block
+(2026-11-12).** `js/inactivity.js` warns after 4½ minutes without a press, a
+key, the wheel or a touch and puts up the unauthorized break 30 seconds later.
+Decided there, where the sources do not settle it:
+
+- *Moving the mouse counts only against a warning that is up.* That is the
+  driver: its warning tells the candidate to move the mouse, and movement
+  before the warning resets nothing. Do not add `mousemove` to the activity
+  list to be kind; a pointer drifting over the page would then hold a locked
+  exam open for ever.
+- *The key that wakes the screen does nothing else.* A letter pressed to
+  dismiss the warning must not choose an answer.
+- *Study Mode and the public sample are not watched.* The timeout goes with
+  `strictProctoring`, like the guard below. Nobody reading a question for five
+  minutes on a study block or on the sample is put on a red screen.
+- *Losing the window is still a second way in, and it is this build's own.*
+  No focus handler was found in the driver's code: its ways into the
+  unauthorized break are the Lock confirmation and this countdown. The guard
+  in `js/app.js` that fires when the window loses focus predates this pass
+  and was left in place.
+- *No time is charged for the break.* Both clocks run through the warning and
+  the break, as the driver's break screen says its block clock does. Nothing
+  else is deducted.
+- *Nothing is put over a screen that already holds the exam.* No warning over
+  Lock, the unauthorized break or Time Expired, nor while a block is being
+  submitted.
+- *It closes the End Block question and a five-minute warning that are up.*
+  That is the driver (see "The two warnings meet in one order only" above),
+  and it means a candidate who asked to end the block and then walked away
+  comes back to the exam, or to the break screen, not to the question.
+
+**No public session of the driver is timed (2026-11-12).** The tutorial, the
+orientation and all six practice blocks run with both clocks reading
+"untimed", and the driver exempts an untimed session from the inactivity
+timeout. Sitting in front of it for an hour shows nothing. Its clock function
+takes the time remaining as arguments and its warning functions can be called
+by name, which is how every timed screen in the two entries above was
+produced. Say so wherever one of those screens is cited: "produced by calling
+the driver's own function", not "observed".
 
 ---
 
@@ -508,3 +635,22 @@ never served. Nothing in `index.html` links to it.
 The geometry gate reads expected values *from* `itd-measure.json` rather than
 from hand-typed constants, and a guard test asserts every selector in that
 file is either gated or explicitly excluded with a reason.
+
+**The driver itself, in public (found 2026-11-12).** The USMLE publishes its
+Step 1 tutorial, an orientation and six practice blocks in its own test
+software at `https://www.starttest.com/custom/usmle/?stpf1`, linked from
+usmle.org's Step 1 sample test questions page as the Interactive Testing
+Experience. No sign-in. It is driver 25.1.0.0 running, not a description of
+it: the tutorial states the interface's behaviour screen by screen, and the
+software around it can be tried. Three things about using it:
+
+- A measurement of the running driver outranks a sentence in the tutorial.
+  On 2026-11-12 the two agreed on all four points checked, and the driver
+  added what the sentences leave out (the second half of the strikeout rule,
+  the red clock's one minute, what the warnings do to each other).
+- Nothing saved from it goes into this repository: no text, no picture, no
+  script. Paraphrase. The headings and button labels of the two warning
+  dialogs are control labels and are used as they are; their sentences are
+  this build's own.
+- Its sessions are untimed (see "No public session of the driver is timed"
+  under Traps).

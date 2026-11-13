@@ -20,9 +20,11 @@
           '<div id="Day"><span class="text">Day Time Remaining: </span>' +
             '<span id="dayTimerText" class="timeB">--:--</span></div>' +
         '</button>' +
-        // reference/itd-dom.html:541 — hidden warning triangle inside
+        // reference/itd-dom.html:541 — hidden caution triangle inside
         // #TimerDiv, revealed by `#TimerDiv.warning .timeOverviewWarning`
-        // (reference/itd-inline.css:2801-2809) once either clock warns.
+        // (reference/itd-inline.css:2801-2809). The driver sets that class for
+        // a block with REDUCED TIME, which this build does not have, so the
+        // triangle stays hidden (see setTimes below).
         '<div class="timeOverviewWarning">' + icons.svg("exclamation-triangle-fill") + '</div>' +
       '</div>' +
       '<div id="cpMiddle">' +
@@ -40,40 +42,36 @@
       '</div>';
   }
 
-  // WARNING_THRESHOLD is an UNVERIFIED ASSUMPTION, not a measured value.
-  // The only hard datapoint found anywhere in either driver's own source is
-  // that classic FRED v2 warned at `blockTimeRemaining < 60` (60 seconds)
-  // in its template. The 2026 driver's own threshold could not be
-  // determined without running a live block down to the wire and observing
-  // the exact second at which `#TimerDiv.warning`/`#Clock.bwarning` first
-  // appear in captured DOM/CSS — that observation is what would settle it.
-  // 300s (5 minutes) is kept here as a placeholder guess; it is NOT more
-  // verified than 60s would be, and must not be read as if it were.
-  // This is the single source of truth for the value: any other module
-  // that needs it (e.g. js/timer.js, if it ever has to reason about the
-  // warning window directly) must read S1.footer.WARNING_THRESHOLD /
-  // S1.footer.isWarning rather than hardcode a second copy that could
-  // silently drift from this one.
-  var WARNING_THRESHOLD = 300;
+  // WHEN A CLOCK TURNS RED: under one minute. MEASURED ON THE DRIVER 2026-11-12
+  // (25.1.0.0, docs/FINDINGS.md) by handing its own clock function chosen
+  // remaining times, because no public session of it is timed: #Clock carries
+  // `bwarning` while the block clock reads 0 hours and 0 minutes (00:59 and
+  // below, not 01:00), `dwarning` likewise for the day, and loses the class if
+  // the time is higher again. Five minutes is a different event: at 5:00 the
+  // driver puts up a dialog, which is js/timewarning.js.
+  //
+  // This replaces WARNING_THRESHOLD = 300, which was recorded here as an
+  // unverified guess. Single definition: anything else that needs the value
+  // reads S1.footer.FINAL_MINUTE / S1.footer.isFinalMinute.
+  var FINAL_MINUTE = 60;
 
   // Pure predicate, exported so it's directly unit-testable without a DOM.
-  function isWarning(seconds) { return seconds < WARNING_THRESHOLD; }
+  function isFinalMinute(seconds) { return seconds < FINAL_MINUTE; }
 
   function setTimes(blockSeconds, daySeconds) {
-    var timerDiv = document.getElementById("TimerDiv");
     var clock = document.getElementById("Clock");
     var b = document.getElementById("timerText"), d = document.getElementById("dayTimerText");
     b.textContent = fmt(blockSeconds);
     d.textContent = fmt(daySeconds);
-    var blockWarning = isWarning(blockSeconds), dayWarning = isWarning(daySeconds);
-    // The reference driver (reference/itd-inline.css) puts the warning
-    // state on #Clock itself as bwarning/dwarning, not on the inner spans:
+    // The reference driver (reference/itd-inline.css:145-146) puts the state
+    // on #Clock itself as bwarning/dwarning, not on the inner spans:
     // `#Clock.bwarning .timeA{color:red;animation:flash ...}`.
-    clock.classList.toggle("bwarning", blockWarning);
-    clock.classList.toggle("dwarning", dayWarning);
-    // Reveal the yellow exclamation triangle the same way the driver does:
-    // `warning` on #TimerDiv itself, whenever either clock is warning.
-    timerDiv.classList.toggle("warning", blockWarning || dayWarning);
+    clock.classList.toggle("bwarning", isFinalMinute(blockSeconds));
+    clock.classList.toggle("dwarning", isFinalMinute(daySeconds));
+    // #TimerDiv.warning, which reveals the caution triangle, is deliberately
+    // NOT set here. On the driver it means the block has reduced time (break
+    // time overdrawn), and #TimerDiv carried no such class at 5:00 or at 0:59
+    // for either clock. This function used to switch it on with the red clock.
   }
 
   function setComplete(complete) {
@@ -88,8 +86,8 @@
   }
 
   var api = {
-    render: render, setTimes: setTimes, setComplete: setComplete, fmt: fmt, isWarning: isWarning,
-    WARNING_THRESHOLD: WARNING_THRESHOLD
+    render: render, setTimes: setTimes, setComplete: setComplete, fmt: fmt,
+    isFinalMinute: isFinalMinute, FINAL_MINUTE: FINAL_MINUTE
   };
   root.S1 = root.S1 || {};
   root.S1.footer = api;

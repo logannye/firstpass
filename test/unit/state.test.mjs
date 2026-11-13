@@ -61,6 +61,52 @@ test('strikeout is per item and per letter, and toggles', () => {
   assert.deepEqual(state.get().strikeouts.q1, []);
 });
 
+// The USMLE Step 1 tutorial states the first half of this rule (choosing a
+// struck-out option removes its strikeout). Both halves were then measured on
+// the driver itself on 2026-11-12 (docs/FINDINGS.md): the chosen answer is
+// never left struck out, whichever of the two the examinee does second.
+test('choosing a struck-out option removes its strikeout and leaves the others', () => {
+  state.toggleStrikeout('q1', 'A');
+  state.toggleStrikeout('q1', 'B');
+  state.toggleStrikeout('q2', 'A');
+  state.setAnswer('q1', 'A');
+  assert.equal(state.get().answers.q1, 'A');
+  assert.equal(state.isStruck('q1', 'A'), false, 'the chosen option is no longer struck out');
+  assert.equal(state.isStruck('q1', 'B'), true, 'another struck option of the same question stays struck');
+  assert.equal(state.isStruck('q2', 'A'), true, 'the same letter of another question is untouched');
+});
+
+test('the chosen answer cannot be struck out, and other options still can', () => {
+  state.setAnswer('q1', 'B');
+  state.toggleStrikeout('q1', 'B');
+  assert.equal(state.isStruck('q1', 'B'), false);
+  assert.equal(state.get().answers.q1, 'B', 'and it stays chosen');
+  state.toggleStrikeout('q1', 'A');
+  assert.equal(state.isStruck('q1', 'A'), true);
+  state.toggleStrikeout('q1', 'A');
+  assert.equal(state.isStruck('q1', 'A'), false, 'an option that is not the answer still toggles both ways');
+});
+
+// A block that was already under way when this rule arrived can be stored
+// with its answer struck out. The control must still be able to clear that.
+test('a strikeout an older session left on the chosen answer can still be removed', () => {
+  state.toggleStrikeout('q1', 'A');
+  state.get().answers.q1 = 'A';
+  assert.equal(state.isStruck('q1', 'A'), true, 'setup: chosen and struck out, as an older session could store it');
+  state.toggleStrikeout('q1', 'A');
+  assert.equal(state.isStruck('q1', 'A'), false);
+  state.toggleStrikeout('q1', 'A');
+  assert.equal(state.isStruck('q1', 'A'), false, 'and it cannot be put back while A is the answer');
+});
+
+test('changing the answer does not bring a removed strikeout back', () => {
+  state.toggleStrikeout('q1', 'A');
+  state.setAnswer('q1', 'A');
+  state.setAnswer('q1', 'B');
+  assert.equal(state.isStruck('q1', 'A'), false);
+  assert.deepEqual(state.get().strikeouts.q1, []);
+});
+
 test('annotations persist per item and malformed or excessive records are bounded', () => {
   const records = Array.from({ length: 220 }, (_, i) => ({
     root: `option-${i}`,

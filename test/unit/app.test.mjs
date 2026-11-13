@@ -138,10 +138,17 @@ function makeFakeState() {
     current() { return questions[st.currentIndex]; },
     count() { return questions.length; },
     railItems() { return questions.map((q) => ({ id: q.id })); },
-    setAnswer(id, letter) { st.answers[id] = letter; },
+    // As js/state.js has it (test/unit/state.test.mjs holds the rule itself):
+    // the chosen answer is never struck out.
+    setAnswer(id, letter) {
+      st.answers[id] = letter;
+      const list = st.strikeouts[id] || [];
+      if (list.indexOf(letter) !== -1) list.splice(list.indexOf(letter), 1);
+    },
     setAnnotations(id, records) { st.annotations[id] = records; },
     toggleMark(id) { st.marked[id] = !st.marked[id]; },
     toggleStrikeout(id, letter) {
+      if (st.answers[id] === letter) return;
       const list = st.strikeouts[id] || (st.strikeouts[id] = []);
       const i = list.indexOf(letter);
       if (i === -1) list.push(letter); else list.splice(i, 1);
@@ -300,6 +307,27 @@ test('striking out updates the row in place and never re-renders the item', asyn
   assert.equal(railRenderCalls, 1);
   assert.equal(row.classList.contains('struck'), true, 'the row must flip to struck in place');
   assert.equal(row._btn.pressedAttr, 'true', 'aria-pressed must flip in place');
+});
+
+test('choosing a struck-out option clears its strikeout in place and never re-renders the item', async () => {
+  const rowA = makeRow('A'), rowB = makeRow('B');
+  const { docListeners } = stubDom([rowA, rowB]);
+  const app = require('../../js/app.js');
+  await app.start();
+  docListeners['s1:strike']({ detail: { id: 'q1', letter: 'A' } });
+  docListeners['s1:strike']({ detail: { id: 'q1', letter: 'B' } });
+  assert.equal(rowA.classList.contains('struck'), true, 'setup: A is struck out');
+  itemRenderCalls = 0; railRenderCalls = 0;
+
+  docListeners['s1:answer']({ detail: { id: 'q1', letter: 'A' } });
+
+  assert.equal(global.S1.state.get().answers.q1, 'A');
+  assert.equal(rowA.classList.contains('struck'), false, 'the chosen row must lose its strikeout in place');
+  assert.equal(rowA._btn.pressedAttr, 'false', 'and its button must read as not pressed');
+  assert.equal(rowB.classList.contains('struck'), true, 'another struck option stays struck');
+  assert.equal(rowB._btn.pressedAttr, 'true');
+  assert.equal(itemRenderCalls, 0, 'rebuilding the item would destroy stem highlights');
+  assert.equal(railRenderCalls, 1);
 });
 
 test('start() wires stem highlighting to the item container exactly once', async () => {

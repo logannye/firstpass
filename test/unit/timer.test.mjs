@@ -136,3 +136,132 @@ test('every tick fired by the running interval persists via S1.state.save()', ()
     globalThis.clearInterval = originalClearInterval;
   }
 });
+
+// The inactivity timeout has no clock of its own: the driver asks "has it been
+// too long?" from its one-second clock loop, and so does this build. If the
+// block clock did not start, tick and stop the watch, js/inactivity.js would
+// pass all of its own tests and never run.
+test('the block clock starts, ticks and stops the inactivity watch', () => {
+  const originalSetInterval = globalThis.setInterval;
+  const originalClearInterval = globalThis.clearInterval;
+  let intervalFn = null;
+  globalThis.setInterval = (fn) => { intervalFn = fn; return 1; };
+  globalThis.clearInterval = () => {};
+  globalThis.S1.footer = { setTimes() {} };
+  const calls = [];
+  globalThis.S1.inactivity = {
+    start() { calls.push('start'); }, tick() { calls.push('tick'); }, stop() { calls.push('stop'); },
+  };
+  try {
+    timer.start(function () {});
+    assert.deepEqual(calls.filter((c) => c !== 'stop'), ['start'], 'a block that starts is watched from its start');
+    calls.length = 0;
+    intervalFn(); intervalFn();
+    assert.deepEqual(calls, ['tick', 'tick'], 'every second of the block clock asks the question once');
+    calls.length = 0;
+    timer.stop();
+    assert.deepEqual(calls, ['stop'], 'a block that stops is no longer watched');
+  } finally {
+    timer.stop();
+    delete globalThis.S1.inactivity;
+    globalThis.setInterval = originalSetInterval;
+    globalThis.clearInterval = originalClearInterval;
+  }
+});
+
+test('a block that arrives already expired is not watched', () => {
+  state.get().blockSecondsRemaining = 0;
+  globalThis.S1.footer = { setTimes() {} };
+  const calls = [];
+  globalThis.S1.inactivity = {
+    start() { calls.push('start'); }, tick() { calls.push('tick'); }, stop() { calls.push('stop'); },
+  };
+  try {
+    timer.start(function () {});
+    assert.equal(calls.includes('start'), false);
+  } finally {
+    timer.stop();
+    delete globalThis.S1.inactivity;
+  }
+});
+
+// The five-minute warnings (js/timewarning.js) have no clock of their own
+// either. Same hazard as above: a module that nothing starts or asks would pass
+// all of its own tests and never put a dialog up.
+test('the block clock starts, ticks and stops the five-minute warnings', () => {
+  const originalSetInterval = globalThis.setInterval;
+  const originalClearInterval = globalThis.clearInterval;
+  let intervalFn = null;
+  globalThis.setInterval = (fn) => { intervalFn = fn; return 1; };
+  globalThis.clearInterval = () => {};
+  globalThis.S1.footer = { setTimes() {} };
+  const calls = [];
+  globalThis.S1.timewarning = {
+    start() { calls.push('start'); }, tick() { calls.push('tick'); }, stop() { calls.push('stop'); },
+  };
+  try {
+    timer.start(function () {});
+    assert.deepEqual(calls.filter((c) => c !== 'stop'), ['start'], 'a block that starts has its clocks read from the start');
+    calls.length = 0;
+    intervalFn(); intervalFn();
+    assert.deepEqual(calls, ['tick', 'tick'], 'every second of the block clock asks once');
+    calls.length = 0;
+    timer.stop();
+    assert.deepEqual(calls, ['stop']);
+  } finally {
+    timer.stop();
+    delete globalThis.S1.timewarning;
+    globalThis.setInterval = originalSetInterval;
+    globalThis.clearInterval = originalClearInterval;
+  }
+});
+
+test('a block that arrives already expired gets no five-minute warning either', () => {
+  state.get().blockSecondsRemaining = 0;
+  globalThis.S1.footer = { setTimes() {} };
+  const calls = [];
+  globalThis.S1.timewarning = {
+    start() { calls.push('start'); }, tick() { calls.push('tick'); }, stop() { calls.push('stop'); },
+  };
+  try {
+    timer.start(function () {});
+    assert.equal(calls.includes('start'), false);
+  } finally {
+    timer.stop();
+    delete globalThis.S1.timewarning;
+  }
+});
+
+// ORDER WITHIN ONE SECOND. Both warnings are asked after the tick has dealt
+// with expiry: the second that puts up Time Expired then also takes a warning
+// down, instead of leaving it over that screen until the next tick. The
+// five-minute question is asked first and the inactivity one second, which is
+// the order of the driver's own one-second loop (read in its code 2026-11-12:
+// it sets its clock, then checks for inactivity). The order shows in one case,
+// the second in which both come due: the five-minute warning is put up and the
+// inactivity warning closes it in the same turn, so it is never seen and the
+// block has had its one warning. test/launcher-flow.test.mjs drives that case
+// on the page.
+test('each second: expiry first, then the five-minute question, then the inactivity one', () => {
+  const originalSetInterval = globalThis.setInterval;
+  const originalClearInterval = globalThis.clearInterval;
+  let intervalFn = null;
+  globalThis.setInterval = (fn) => { intervalFn = fn; return 1; };
+  globalThis.clearInterval = () => {};
+  globalThis.S1.footer = { setTimes() {} };
+  const order = [];
+  globalThis.S1.inactivity = { start() {}, stop() {}, tick() { order.push('inactivity'); } };
+  globalThis.S1.timewarning = { start() {}, stop() {}, tick() { order.push('five-minute'); } };
+  try {
+    state.get().blockSecondsRemaining = 1;
+    timer.start(function () { order.push('expired'); });
+    intervalFn();
+    assert.deepEqual(order, ['expired', 'five-minute', 'inactivity']);
+  } finally {
+    timer.stop();
+    delete globalThis.S1.inactivity;
+    delete globalThis.S1.timewarning;
+    globalThis.setInterval = originalSetInterval;
+    globalThis.clearInterval = originalClearInterval;
+  }
+});

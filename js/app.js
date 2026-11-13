@@ -97,6 +97,11 @@
     if (visible("labsPane") && S1.labs && S1.labs.close) S1.labs.close();
     if (S1.overviews && S1.overviews.isOpen && S1.overviews.isOpen()) S1.overviews.closeAll();
     if (S1.media && S1.media.closeActive) S1.media.closeActive(false);
+    // The five-minute warning (js/timewarning.js) is drawn over everything
+    // else, so a screen that takes the exam over has to take it down here: on
+    // its own it would stay above the break screen or Time Expired until its
+    // next tick. The driver closes it for the unauthorized break too.
+    if (S1.timewarning && S1.timewarning.close) S1.timewarning.close();
     // Help is the one non-blocking surface in the shared modal host. It can be
     // open while Settings or another screen transition is activated, so it
     // belongs in the same teardown as the other floating tools.
@@ -681,8 +686,24 @@
       if (li) go(Number(li.dataset.index));
     });
 
+    // One option row's strikeout, repainted from state IN PLACE. Never
+    // refresh(): rebuilding the item drops stem highlights and scroll position.
+    function paintStrike(id, letter) {
+      var row = Array.prototype.find.call(
+        els.item.querySelectorAll('.its-item-tr'),
+        function (el) { return el.dataset.letter === letter; });
+      if (!row) return;
+      var on = S1.state.isStruck(id, letter);
+      row.classList.toggle("struck", on);
+      var btn = row.querySelector(".strikeout-btn");
+      if (btn) btn.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+
     document.addEventListener("s1:answer", function (e) {
-      S1.state.setAnswer(e.detail.id, e.detail.letter); syncRail();
+      S1.state.setAnswer(e.detail.id, e.detail.letter);
+      // Choosing a struck-out option removes its strikeout (js/state.js).
+      paintStrike(e.detail.id, e.detail.letter);
+      syncRail();
       var st = S1.state.get();
       if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { chosen: e.detail.letter });
     });
@@ -698,15 +719,7 @@
     });
     document.addEventListener("s1:strike", function (e) {
       S1.state.toggleStrikeout(e.detail.id, e.detail.letter);
-      var row = Array.prototype.find.call(
-        els.item.querySelectorAll('.its-item-tr'),
-        function (el) { return el.dataset.letter === e.detail.letter; });
-      if (row) {
-        var on = S1.state.isStruck(e.detail.id, e.detail.letter);
-        row.classList.toggle("struck", on);
-        var btn = row.querySelector(".strikeout-btn");
-        if (btn) btn.setAttribute("aria-pressed", on ? "true" : "false");
-      }
+      paintStrike(e.detail.id, e.detail.letter);
       syncRail();
     });
     document.addEventListener("s1:next", function () {
@@ -790,8 +803,21 @@
     root.addEventListener("blur", function () {
       if (S1.state.get().strictProctoring && !(S1.modals.isOpen && S1.modals.isOpen())) {
         S1.modals.show("unauthorizedbreak");
+        // The break screen takes the place of an inactivity warning that was
+        // counting down to it: take the warning down now, not a tick later.
+        if (S1.inactivity) S1.inactivity.activity();
       }
     });
+    // The inactivity timeout (js/inactivity.js): the second way into the
+    // unauthorized break, and the only one the driver itself has. Its box is
+    // mounted here; js/timer.js runs it with the block clock.
+    if (S1.inactivity) S1.inactivity.mount();
+    // The five-minute warnings (js/timewarning.js), run by the same clock.
+    // AFTER the inactivity box, and the order matters twice. The later box in
+    // the page is the one on top when both are up. And the dialog stops every
+    // key for the listeners added after its own, so the inactivity listener,
+    // added before it, still counts a key pressed at the dialog as activity.
+    if (S1.timewarning) S1.timewarning.mount();
 
     document.addEventListener("s1:begin", function (e) {
       // One shared lock covers both launcher modes. Without it a rapid Exam +

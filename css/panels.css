@@ -520,6 +520,112 @@ html.white-on-black #modal .modalButtons button:not(.yesBtn):not(.noBtn):hover {
 }
 #modal.fullscreen .modalButtons button:hover { background-color: #eee; }
 
+/* ---- the two warnings that sit over everything (js/inactivity.js,
+   js/timewarning.js) ----
+   The driver's #inactivitytimeout and #timeremaining alerts. BOTH MEASURED ON
+   THE DRIVER 2026-11-12 in a 1280x1024 window (docs/FINDINGS.md), and both in
+   the captured stylesheet, cited rule by rule below.
+
+   One cover each, on one layer, and one box each on the layer above it. The
+   two are up together in one case only: a five-minute warning that comes due
+   while the inactivity countdown is showing. The driver then shows the
+   five-minute dialog on top, over a single dimming layer. Here the boxes share
+   a z-index and the five-minute dialog is the later of the two in the page
+   (js/app.js mounts it second), and the inactivity cover is switched off while
+   the five-minute dialog's is on. (The other order does not arise: an
+   inactivity warning closes a five-minute dialog that is up.) A tool or Help
+   that was open stays open underneath.
+
+   White on black is read from the stylesheet (reference/itd-inline.css:2473
+   and :2532-2538), not measured in that theme. The driver's rules for a
+   zoomed page (:2713-2718) are not reproduced. */
+#inactivityCover, #timeWarningCover {
+  /* reference/itd-inline.css:1539-1542 */
+  position: fixed; inset: 0; z-index: 2100;
+  background-color: #000; opacity: .4;
+}
+body:has(#timeWarning:not([hidden])) #inactivityCover { display: none; }
+#inactivityCover[hidden], #inactivityWarning[hidden],
+#timeWarningCover[hidden], #timeWarning[hidden] { display: none; }
+
+/* The inactivity warning. reference/itd-inline.css:1855-1869 (20vh down,
+   420x56 of content, 20px of padding, 210px left of centre, top corners
+   rounded, no heading) and :2395-2399 (#d6dcec inside a 3px grey border).
+   Measured: 466x102 at (430,205), with no button. The height is fixed, as the
+   driver's is; a line too many lands in the bottom padding, still inside the
+   border. */
+#inactivityWarning {
+  position: fixed; z-index: 2101; top: 20vh; left: calc(50% - 210px);
+  box-sizing: content-box; width: 420px; height: 56px; padding: 20px;
+  background-color: #d6dcec; color: #000;
+  border: 3px solid gray; border-radius: 5px 5px 0 0;
+  font-family: var(--font-shell); font-size: 16px; text-align: center;
+}
+#inactivityWarning p { margin: 0; }
+
+/* The five-minute warnings. reference/itd-inline.css:1911-1916 (red heading;
+   530x175, 265px left of centre), :1833-1839 and :2377-2387 (20vh down; 12pt
+   centred text; white inside a 1px black border), :1760-1781 (heading: 22px,
+   12px of padding, 23px beneath it, a 1px light grey rule under it),
+   :2060-2069 (button row 20px down; button .6rem by 2rem of padding, 15px
+   margins, 12pt) and :1817 (its focus ring). Measured: the dialog 532x177 at
+   (375,205), heading 530x52, sentence at y=281 on a 19px line, button 179x41
+   at (551,320), close button 25x25 at (866,212).
+   The three line heights are written out at what the driver's faces gave
+   (Verdana for the text, Arial for the button), so the boxes land on the
+   measured ones whichever face var(--font-shell) resolves to. */
+#timeWarning {
+  position: fixed; z-index: 2101; top: 20vh; left: calc(50% - 265px);
+  box-sizing: content-box; width: 530px; height: 175px;
+  background-color: #fff; color: #000; border: 1px solid #000;
+  font-family: var(--font-shell); font-size: 16px; text-align: center;
+}
+#timeWarning h1 {
+  margin: 0 0 23px; padding: 12px; border-bottom: 1px solid lightgrey;
+  background-color: #ce453f; color: #fff;
+  font-size: 22px; font-weight: bold; line-height: 27px;
+}
+#timeWarning p { margin: 0; line-height: 19px; }
+#timeWarning .timeWarningButtons { margin-top: 20px; }
+#timeWarning .returnToExam {
+  margin: 0 15px 15px; padding: 9.6px 32px; cursor: pointer;
+  background-color: #fff; color: #000; border: 2px outset #000;
+  font-family: var(--font-button); font-size: 16px; line-height: 18px;
+}
+#timeWarning .returnToExam:focus { outline: 2px solid #000; outline-offset: 2px; }
+/* The close button is the one every .dialog has (measured there: 25x25,
+   chrome-filled, 6px down and 15px in), on a dialog that is not a .dialog. */
+#timeWarning .closeButton {
+  position: absolute; right: 15px; top: 6px;
+  width: 25px; height: 25px; padding: 1px; border-radius: 5px; cursor: pointer;
+  border: 1px solid var(--chrome); background-color: var(--chrome); color: #fff;
+  font-family: var(--font-button); font-size: 13.3333px; text-align: center;
+}
+#timeWarning .closeButton svg { width: 21px; height: 21px; fill: #fff; }
+#timeWarning .closeButton:focus { outline: 2px dotted #fff; outline-offset: 2px; }
+#timeWarning .closeButton:hover svg { fill: var(--chrome); stroke: #fff; }
+
+/* White on black: reference/itd-inline.css:2532-2538. The driver's alerts sit
+   in a container whose text is white in this scheme (not the page's pale blue),
+   and the box's 2px border takes the text colour. Read in the stylesheet, not
+   measured on a running driver. */
+html.white-on-black #inactivityWarning,
+html.white-on-black #timeWarning {
+  background-color: #000; color: #fff; border: 2px solid #fff;
+}
+html.white-on-black #timeWarning h1 { background-color: #000; color: #fff; border-bottom-color: #fff; }
+html.white-on-black #timeWarning .returnToExam { background-color: #000; color: #fff; border: 1px solid #fff; }
+html.white-on-black #timeWarning .returnToExam:hover,
+html.white-on-black #timeWarning .returnToExam:focus { background-color: #fff; color: #000; }
+html.white-on-black #timeWarning .returnToExam:focus { outline: 2px dotted #fff; }
+html.white-on-black #timeWarning .closeButton { border: 1px solid #fff; background-color: #000; color: #fff; }
+html.white-on-black #timeWarning .closeButton svg { fill: #fff; }
+
+@media (max-width: 800px) {
+  #inactivityWarning { left: 16px; right: 16px; width: auto; height: auto; min-height: 56px; }
+  #timeWarning { left: 16px; right: 16px; width: auto; height: auto; min-height: 175px; }
+}
+
 /* End-of-block replacement content (js/modals.js's endBlock()). Not
    measured against any reference — the real driver navigates to the NEXT
    block instead of showing a static page, which this single-block replica
@@ -637,5 +743,10 @@ html.white-on-black #labTable td { border-top-color: #fff; }
 .labRaised { top: -3pt; }
 .labLowered { top: 3pt; }
 
-/* Search marks matches in place; it never removes rows. */
+/* Search marks matches in place; it never removes rows. Measured on the
+   driver 2026-11-12: `searched` — the frame's own rule, verbatim — goes on
+   every TAB whose table holds a match, never on a cell, and the matched text
+   is wrapped in a <mark>, which the frame leaves to the browser (yellow, black
+   text). Stated here so no other stylesheet on the page can restyle it. */
 .searched { text-decoration: yellow underline; text-decoration-thickness: 4px; }
+#labTable mark { background-color: yellow; color: #000; }

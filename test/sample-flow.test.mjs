@@ -99,6 +99,134 @@ test('the question that is a table of changes renders as one', async () => {
     SAMPLE.items[table].options.length);
 });
 
+// --- the exam screen's own behaviour, on the sample ---------------------------
+//
+// The sample loads the same js/ files as the exam, so what the exam tiers hold
+// (test/labs-driver.test.mjs, test/launcher-flow.test.mjs) is not repeated
+// here. These ask one question each: does the page a visitor gets really behave
+// as the exam screen does, or has sample.html fallen behind index.html?
+test('the sample has the exam screen\'s lab search: every tab holding a match is underlined', async () => {
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  await page.click('#LabValues');
+  await page.fill('#labSearch', 'Glucose');
+  const seen = await page.evaluate(() => ({
+    underlined: [...document.querySelectorAll('.labTab')]
+      .filter((tab) => getComputedStyle(tab).textDecorationLine === 'underline').map((tab) => tab.textContent.trim()),
+    marked: [...document.querySelectorAll('#labTable mark')].map((mark) => mark.textContent),
+    open: document.querySelector('.labTab.active').textContent.trim(),
+  }));
+  assert.equal(seen.open, 'Serum');
+  assert.deepEqual(seen.underlined, ['Serum', 'Cerebrospinal'], 'the tab that is not open is underlined too');
+  assert.deepEqual(seen.marked, ['Glucose']);
+});
+
+test('the sample has the exam screen\'s strikeout rule: choosing a struck-out option clears it', async () => {
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  const [first, second] = SAMPLE.items[0].options.map((option) => option.label);
+  const row = (letter) => `#itemBody .its-item-tr[data-letter="${letter}"]`;
+  const struck = () => page.evaluate(() =>
+    [...document.querySelectorAll('#itemBody .its-item-tr.struck')].map((r) => r.dataset.letter).join(''));
+  await page.click(row(first) + ' .strikeout-btn');
+  await page.click(row(second) + ' .strikeout-btn');
+  assert.equal(await struck(), first + second, 'setup: two options struck out');
+  await page.click(row(first) + ' .ITSMCOptionMarker');
+  assert.equal(await struck(), second, 'the chosen option loses its strikeout; the other keeps it');
+  await page.click(row(first) + ' .strikeout-btn');
+  assert.equal(await struck(), second, 'and the chosen answer cannot be struck out');
+});
+
+// The two below need the page's clock in hand, so each takes a page of its
+// own: a clock held on the shared page would stay held for every test after it.
+async function sampleBlockOnAHeldClock(viewport = { width: 1280, height: 1024 }) {
+  const context = await browser.newContext({ viewport });
+  const held = await context.newPage();
+  await held.clock.install();
+  await held.goto('file://' + join(root, 'sample.html'));
+  await held.waitForSelector('#beginBlock');
+  await held.click('#beginBlock');
+  await held.waitForSelector('.ITSStemText');
+  await held.clock.pauseAt(await held.evaluate(() => Date.now() + 1000));
+  return { context, held };
+}
+
+const warnings = (held) => held.evaluate(() => {
+  const shown = (id) => { const el = document.getElementById(id); return !!el && !el.hidden && getComputedStyle(el).display !== 'none'; };
+  const clock = document.getElementById('Clock');
+  return {
+    left: S1.state.get().blockSecondsRemaining,
+    fiveMinute: shown('timeWarning') ? document.getElementById('timeWarningTitle').textContent : null,
+    inactivity: shown('inactivityWarning'),
+    modal: S1.modals.isOpen() ? S1.modals.activeKind() : null,
+    red: clock.classList.contains('bwarning') || clock.classList.contains('dwarning'),
+  };
+});
+
+test('the sample gives the exam screen\'s five-minute warning at 5:00 of its 7:30: the block\'s, and no Day warning', async () => {
+  const { context, held } = await sampleBlockOnAHeldClock();
+  try {
+    const start = (await warnings(held)).left;
+    await held.clock.runFor((start - 301) * 1000);
+    assert.deepEqual(await warnings(held), { left: 301, fiveMinute: null, inactivity: false, modal: null, red: false });
+    await held.clock.runFor(1000);
+    assert.deepEqual(await warnings(held), { left: 300, fiveMinute: 'Block Time Warning', inactivity: false, modal: null, red: false },
+      'the dialog at 05:00; the clock is not red yet');
+    await held.click('#timeWarning .returnToExam');
+    await held.clock.runFor(240_000);
+    assert.deepEqual(await warnings(held), { left: 60, fiveMinute: null, inactivity: false, modal: null, red: false },
+      'no second warning on the way down, and 01:00 is still white');
+    await held.clock.runFor(1000);
+    assert.equal((await warnings(held)).red, true, '00:59 is red');
+  } finally {
+    await context.close();
+  }
+});
+
+// The sample is the page a visitor on a phone can reach, and its 7:30 clock
+// puts the warning in front of every one of them two and a half minutes in.
+test('in a phone-width window the five-minute warning and its buttons stay inside the window', async () => {
+  const { context, held } = await sampleBlockOnAHeldClock({ width: 390, height: 844 });
+  try {
+    const start = (await warnings(held)).left;
+    await held.clock.runFor((start - 300) * 1000);
+    const seen = await held.evaluate(() => {
+      const rect = (selector) => {
+        const r = document.querySelector(selector).getBoundingClientRect();
+        return { left: r.left, right: r.right, top: r.top, bottom: r.bottom };
+      };
+      return {
+        window: { width: innerWidth, height: innerHeight },
+        parts: { dialog: rect('#timeWarning'), 'Return to Exam': rect('#timeWarning .returnToExam'), 'the close button': rect('#timeWarning .closeButton') },
+      };
+    });
+    assert.deepEqual(seen.window, { width: 390, height: 844 }, 'setup: the window is phone-width');
+    for (const [name, r] of Object.entries(seen.parts)) {
+      assert.ok(r.left >= 0 && r.right <= seen.window.width && r.top >= 0 && r.bottom <= seen.window.height,
+        `${name} runs outside the window: ${JSON.stringify(r)}`);
+    }
+    await held.click('#timeWarning .returnToExam');
+    assert.equal((await warnings(held)).fiveMinute, null, 'and Return to Exam can be pressed');
+  } finally {
+    await context.close();
+  }
+});
+
+test('the sample is not watched for inactivity: five idle minutes put nobody on a break screen', async () => {
+  const { context, held } = await sampleBlockOnAHeldClock();
+  try {
+    const start = (await warnings(held)).left;
+    await held.clock.runFor(271_000);
+    assert.equal((await warnings(held)).inactivity, false, 'no warning after 4 minutes 31 seconds without a press or a key');
+    await held.clock.runFor(31_000);
+    const seen = await warnings(held);
+    assert.deepEqual({ inactivity: seen.inactivity, modal: seen.modal }, { inactivity: false, modal: null }, 'and no break screen after five minutes');
+    assert.equal(start - seen.left, 302, 'setup: those five minutes did pass on the block clock');
+  } finally {
+    await context.close();
+  }
+});
+
 test('a perfect block scores 5 of 5 and prints the key with its wording', async () => {
   await page.click('#beginBlock');
   await page.waitForSelector('.ITSStemText');

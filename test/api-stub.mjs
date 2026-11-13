@@ -11,8 +11,12 @@
 // test/unit/blockplan.test.mjs, which gates the same sampler the server runs.
 // Do not add distribution assertions against stub items — they would be
 // asserting the stub.
-export function installApiStub(page) {
-  return page.addInitScript(() => {
+//
+// `options.examDaySeconds` is the day time an Exam Mode session starts with
+// (default 28800). The five-minute Day warning needs a day short enough to run
+// down inside one block.
+export function installApiStub(page, options = {}) {
+  return page.addInitScript((options) => {
     const mkItems = (n) => Array.from({ length: n }, (_, i) => ({
       id: 'stub-' + String(i + 1).padStart(3, '0'),
       stem: 'A 54-year-old woman with cirrhosis has ascites and peripheral edema. '
@@ -43,7 +47,7 @@ export function installApiStub(page) {
       sessionId: '00000000-0000-4000-8000-000000000001', mode: 'exam', phase: 'tutorial', version: 0,
       block: { index: 0, total: 14, size: 20, durationSeconds: 1800, secondsRemaining: 0, completed: 0 },
       timing: {
-        serverNow: new Date().toISOString(), daySecondsRemaining: 28800,
+        serverNow: new Date().toISOString(), daySecondsRemaining: options.examDaySeconds ?? 28800,
         phaseSecondsRemaining: 300, tutorialSecondsRemaining: 300,
         breakSecondsRemaining: 3300,
       },
@@ -144,5 +148,5 @@ export function installApiStub(page) {
       set: () => {},
       configurable: true,
     });
-  });
+  }, options);
 }
