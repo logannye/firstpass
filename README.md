@@ -262,6 +262,63 @@ recycles: only the systems that have run out, least recently used item first,
 never an item twice in one block or in two consecutive blocks.
 `test/unit/examday.test.mjs` drives all fourteen blocks on both kinds of bank.
 
+### Editing a question that is live
+
+A stored answer is a letter, and it is compared with today's key. So once a
+question is live, its right answer stays the same option at the same letter
+under that question's id.
+
+`data/right-answers.json` records, for every question that has been live, the
+key letter and the wording of the option at that letter. An entry under
+`first` is written once and never edited.
+
+**What may be edited freely.** The stem and the wrong options may be edited,
+as long as the right answer does not move. The options are kept in
+alphabetical order (numerical where they are numbers), so rewording one wrong
+option can move the letter of every option in the question.
+
+**What may be changed in place.** Two changes to a right answer are allowed.
+Each is added by hand as an entry under `changes`, with the `id`, the `date`
+(written `2026-12-01`), the `kind`, the `reason`, and the `answer` and `text`
+after the change:
+
+- `key-corrected`: the key was wrong. The letter changes, and the wording at
+  the key changes with it. The same wording at a new letter is a moved answer.
+- `right-answer-reworded`: the wording of the right answer is fixed. The
+  letter stays.
+
+**Anything else is a new question with a new id.** That is a right answer
+moved to another letter, or a different option put in its place. The old id is
+retired, never deleted. The question is taken out of `data/questions.js`, and
+the id is added by hand under `retired` with the `date` and the `reason`. Its
+row stays in the database, where `tools/seed-items.mjs` marks it `retired`.
+
+```bash
+node tools/right-answers.mjs            # lists what breaks the rule, and exits 1 if anything does
+node tools/right-answers.mjs --record   # records the questions the record has never seen
+```
+
+`--record` adds ids. It never changes an entry that is already recorded, and no
+flag does.
+
+While the bank and the record disagree, the unit tier fails
+(`test/unit/right-answers.test.mjs`) and `tools/seed-items.mjs` sends nothing
+to the database. The same test file holds a digest of every entry under
+`first`, so an edit to one of them fails as well. Only the unit tier reads the
+digests, not the seed tool; the unit tier runs on every pull request. The seed
+tool also ends with an error when the database holds a live question that is
+not in the bank and not listed under `retired`.
+
+**Adding questions.** Give each one a new id, record them with `--record`, and
+run the unit tier. It fails until the new recordings have a digest of their own
+in `test/unit/right-answers.test.mjs`, and the failure gives the entry to add.
+Add it in the same commit, then seed.
+
+`data/right-answers.json` is the key of every question, so it is never served.
+`test/web/exam-assets.test.mjs` holds the exam's and the sample's routes to
+that, `test/web/exam-serves.test.mjs` asks the built site for the file while
+signed in, and `test/web/production-gate.test.mjs` asks the live site for it.
+
 ## Load your own questions
 
 Edit `data/questions.js`:
@@ -291,6 +348,13 @@ node --env-file-if-exists=.env.local tools/seed-items.mjs
 
 The browser never downloads `data/questions.js`; authenticated block APIs read
 the Supabase copy so answer keys stay server-side.
+
+The seed tool sends nothing while `data/questions.js` disagrees with
+`data/right-answers.json`, the record of every live question's right answer.
+On this deployment students' answers are stored against these questions, so
+the bank is added to and edited under the rule in "Editing a question that is
+live", and the record is never emptied. Only a copy of this repository whose
+database holds no answers may start a record of its own.
 
 An item's `media` shows in the exhibit viewer beside the question. `img/` holds
 two kinds of figure.

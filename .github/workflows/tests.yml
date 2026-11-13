@@ -5,9 +5,8 @@
 # What runs: the type check, the unit tier, and the tiers that drive the exam
 # shell from the file system in a headless browser and do not depend on how
 # wide a letter is (the shell's geometry, the launcher and block flow, the
-# sample block). The two unit tests that compare the bank with the live
-# database skip themselves here, because no database secret is given to this
-# workflow.
+# sample block). The unit tests that read the live database skip themselves
+# here, because no database secret is given to this workflow.
 #
 # What does not run here, and why:
 #   - test:item, test:driver, test:labs and test:panels measure text against
