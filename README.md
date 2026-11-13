@@ -712,10 +712,13 @@ from here on, is under "The newest ask wins".
   cookies, and asking again leaves up to seven, each for 400 days.
   Finishing the reset does not clear them. Finished with the site's own
   email, by the code or by the link, every one of them stays. Finished by a
-  default link, the fixed one goes and the others stay. Three asks on a
-  local build left the fixed cookie, three of the other kind and the list
-  in a real browser, each for 400 days; the rest was run with the service
-  stubbed out, on both pairs of versions (2026-11-13). A link is finished
+  default link, the fixed one goes and the others stay. Signing out clears
+  them all. Creating an account leaves the same three, since the library
+  prepares for a confirmation link whether or not the service will send
+  one. Three asks on a local build left the fixed cookie, three of the
+  other kind and the list in a real browser, each for 400 days; the rest
+  was run with the service stubbed out, on both pairs of versions
+  (2026-11-13). A link is finished
   with the fixed cookie because `/auth/callback` does not say which request
   it is finishing. The library's source calls its write of the fixed cookie
   a "deprecation-window dual write", so a later version may stop writing
