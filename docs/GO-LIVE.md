@@ -14,7 +14,9 @@ day once Logan had reset his own password on the domain, the operator was
 named, mail to the support address was arriving, and Supabase's advisors
 and sign-in log had been read, and once more that day when the filter for
 the support address was made, pull request #43 was live, and the landing
-page's list of what firstpass is not was taken out.
+page's list of what firstpass is not was taken out, and last that day
+when that change was live and the design for an exam-day report was
+written.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -57,8 +59,12 @@ request).
   it isn't" came off the page because they advertised their five items as
   shortcomings. Each limit is still said on the page once, as a fact
   (`docs/POSITIONING.md`, "The site"). Two of the five are gaps in the
-  product, no score after an exam day and no layout for a phone, and what
-  to do about them is not decided ("Logan, next").
+  product, no score after an exam day and no layout for a phone. The
+  first has a design waiting for approval ("Logan, next"); the second is
+  the discussion after it.
+- **The exam-day report shows totals only** (Logan, 2026-11-13): how many
+  questions were right, for the day, for each block and by subject, and
+  not the answer to each question.
 
 ### Why Supabase stays, given the offer to replace it
 
@@ -482,8 +488,42 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       look). `docs/POSITIONING.md` said the section stays and now
       records why it went, and `test/unit/positioning.test.mjs` fails if
       the list comes back. Seen on a local build at laptop and phone
-      width. To be read on the live domain after the merge ("Claude,
-      next").
+      width. Merged 2026-11-13 at 16:14 UTC on Logan's word, and read on
+      the domain a minute later: six sections, none of the five
+      questions, and each of the five facts still said. The production
+      gate passes, 13 of 13. All four checks were green on the commit
+      that was merged. The macOS check passed on a second attempt: GitHub
+      had cancelled the first after fifteen minutes without finding a
+      machine to run it on.
+- [x] **C · A test that fails now and then is explained** (2026-11-13).
+      After that merge the `tests` workflow failed once on `main`, in
+      `test/launcher-flow.test.mjs`: after a reload during the tutorial
+      the page showed the start screen. The same files had passed twenty
+      minutes earlier on the same machine image and browser, and the
+      re-run passed. Repeating the test's steps here: no miss in 270 runs
+      on an idle machine, 2 in 3,200 with eight copies running at once.
+      On a miss the tab's `sessionStorage` held the entry as the page
+      unloaded and was empty afterwards. The tests' stand-in server
+      (`test/api-stub.mjs`) keeps its exam session there, so the page was
+      told there was no session and rightly showed the start screen. The
+      product does not use that storage for the exam: in production the
+      session is in the database. The fix, keeping the stand-in's state
+      in the test process, is its own pull request.
+- [x] **C · The design for the exam-day report is checked against the
+      code, and the live database is counted** (2026-11-13). A reviewer
+      read the first draft and found four statements the code does not
+      support; each was confirmed and the design rewritten. The exam
+      screen has no way to end a day early. The day's own row cannot say
+      which blocks were opened, so the report counts from the block rows.
+      A block the clock closed with nobody there is stamped with the time
+      the day was next read, so its end is taken as its deadline. And an
+      old answer is a letter that can only be compared with today's key,
+      while the first 120 questions were rewritten under their old
+      numbers an hour before sign-up opened; nothing has changed in place
+      since. Counted at 17:24 UTC: 21 accounts, 20 of them test accounts,
+      and the one other holds no exam day and no study block. The only
+      exam day stored is a test account's, from 2026-09-03. So the report
+      puts nobody's stored answers to a new use today.
 - [x] **C · Supabase's advisors and sign-in log are read** (2026-11-13),
       in the dashboard, in Logan's browser. The desktop app's connection
       still reaches only his other organisation, so it was not used.
@@ -562,10 +602,19 @@ In the order that unblocks the most.
       an outside mailbox is the one thing not tried. Not from the same
       Gmail address: Gmail keeps a forwarded copy of a message you sent
       yourself out of the inbox.
-- [ ] **L · Decide what happens after an exam day, and what a phone
-      gets.** The landing page no longer answers either as a question.
-      What the product does today is under "Not infrastructure, but a
-      visitor will notice".
+- [ ] **L · Approve, or change, the design for the exam-day report:**
+      `docs/superpowers/specs/2026-11-13-exam-day-report-design.md`. It
+      shows totals only, as decided, on the dashboard and not on the
+      exam's last screen. Twelve choices in it are Claude's and are listed
+      under "Decisions" for Logan to strike or change. Three of them came
+      out of a reviewer's check of the design against the code: no way to
+      end an exam day early is added; a question that is live keeps its
+      right answer at the same letter, and a test holds that; and the
+      privacy page changes first, in its own pull request. Nothing is
+      built until the design is approved.
+- [ ] **L · Then: what a phone gets.** The landing page no longer answers
+      it as a question. What the product does today is under "Not
+      infrastructure, but a visitor will notice".
 - [ ] **L · Accept the marketplace terms for Rollbar and for Checkly.**
       Two commands in a terminal, from the project folder:
       `vercel integration accept-terms rollbar` and
@@ -605,8 +654,11 @@ In the order that unblocks the most.
 
 ### Now
 
-- [ ] **C · After pull request #44 is merged:** read the landing page on
-      the domain, and run the production gate.
+- [ ] **C · Once the design for the exam-day report is approved:** write
+      the plan and build it, tests first, in the design's order: the
+      privacy page, then the rule and test that keep a question's right
+      answer where it is, then the report. Before the report is merged,
+      count again who holds an exam day (see "Done").
 - [ ] **C · Sign-in attempts counted so that a crowd is not refused,
       before anything is announced to a room.** Measured in "Done": each
       limit of 30 per five minutes is shared by every visitor, because
@@ -831,8 +883,22 @@ back on (see "Once the vendor accounts exist").
 - An exam day ends without a score, and nothing shows one later. The last
   screen says so and leads back to the start screen. Every answer of an
   exam day is saved as it is given, block by block, and the right answers
-  are in the database, so a report could be made afterwards from what is
-  already stored (read in the code on 2026-11-13; nothing is built).
+  are in the database, so a report can be made afterwards from what is
+  already stored (read in the code on 2026-11-13). The design for that
+  report is written and waits for approval; nothing is built.
+- An exam day cannot be ended early. The exam screen has no control for
+  it, opening the exam goes straight back into the running day, and the
+  server refuses a study block while a day runs. A student who stops
+  after block 5 has a running day, and no Study Mode, until eight hours
+  after they started (read in the code on 2026-11-13). The clock moves
+  the day on by itself, as test day's does. A control on the dashboard
+  that ends the day at once is proposed as the piece of work after the
+  report; the report's design covers such a day already.
+- Nothing remembers which questions a student has been given. Dealing 400
+  pairs of exam days with the planner the site uses, the second day
+  repeated 177 of its 280 questions on average. The report's design
+  counts repeats and scores the new questions separately; choosing new
+  questions first is a later piece of work.
 - A study block's score and answer key are shown once, when the block
   ends, and are not kept. The dashboard shows nothing about past blocks
   or past exam days: it reads only who is signed in.
