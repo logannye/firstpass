@@ -12,7 +12,9 @@ chosen to deliver the email, again on 2026-11-13 once Resend was
 connected and the site's own reset email was going out, and again that
 day once Logan had reset his own password on the domain, the operator was
 named, mail to the support address was arriving, and Supabase's advisors
-and sign-in log had been read.
+and sign-in log had been read, and once more that day when the filter for
+the support address was made, pull request #43 was live, and the landing
+page's list of what firstpass is not was taken out.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -50,6 +52,13 @@ request).
 - **Supabase stays on the free plan for now** (Logan, 2026-11-13: "Not
   now"). What waits on Pro keeps waiting: backups, a proven restore, the
   leaked-password check, and removing the keep-awake job.
+- **The landing page does not list what firstpass is not** (Logan,
+  2026-11-13). The five questions and answers under "What it is, and what
+  it isn't" came off the page because they advertised their five items as
+  shortcomings. Each limit is still said on the page once, as a fact
+  (`docs/POSITIONING.md`, "The site"). Two of the five are gaps in the
+  product, no score after an exam day and no layout for a phone, and what
+  to do about them is not decided ("Logan, next").
 
 ### Why Supabase stays, given the offer to replace it
 
@@ -424,6 +433,21 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       emails were our own no-reply sender writing to our own domain
       through a forwarder, an unusual letter, and the one email of ours
       sent straight to Logan's Gmail went to his inbox (the entry above).
+      Seen later the same day: the filter is made, and a third email of
+      the same kind reached the inbox because of it (the next entry).
+- [x] **L+C · A Gmail filter keeps mail to the support address out of
+      spam** (2026-11-13, on Logan's word; Claude made it in Gmail's
+      settings). It matches mail addressed to `support@firstpassmd.com`
+      and does one thing: never send it to Spam. No label, and nothing
+      marked important. Tested at 15:44 UTC with one more reset email
+      from the site's own sender, for an account made for the test and
+      deleted in the same run. It is in the inbox, and Gmail says on it:
+      "This message wasn't sent to spam and was delivered based on your
+      Gmail filters." So Gmail still judges our forwarded email to be
+      spam, and the filter is what delivers it. What the filter gives
+      up: everything sent to that address arrives, wanted or not. It
+      covers `support` and not the other names the catch-all forwards.
+      Not tried, still: a letter from an outside mailbox.
 - [x] **C · Both legal pages say who operates firstpass and give the
       support address, and the site has a `security.txt`** (pull request
       #43). The privacy policy and the terms each say "firstpass is
@@ -441,8 +465,25 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       `test/unit/legal.test.mjs` and `test/unit/security-txt.test.mjs`
       hold the pages and the file to the code, and
       `test/web/findable.test.mjs` reads the served file. Seen in a
-      browser on a local build, on a laptop and at phone width. To be
-      read on the live domain after the merge ("Claude, next").
+      browser on a local build, on a laptop and at phone width. Read on
+      the live domain after the merge (the next entry).
+- [x] **C · Pull request #43 is live and read on the domain** (merged
+      2026-11-13 at 15:47 UTC, on Logan's yes). `/privacy` and `/terms`
+      each say who operates firstpass, give `support@firstpassmd.com` as
+      their only address, and are dated November 13, 2026.
+      `/.well-known/security.txt` is served as plain text with that
+      address, an expiry of 2027-10-09, and a `Canonical` line that
+      names the domain. The production gate passes, 13 of 13.
+- [x] **C · The landing page no longer lists what firstpass is not**
+      (pull request #44, on Logan's instruction of 2026-11-13). The
+      section "What it is, and what it isn't", its five questions and
+      its anchor are gone; nothing linked to the anchor. Each of the five
+      is still said on the page once ("Decisions made" says where to
+      look). `docs/POSITIONING.md` said the section stays and now
+      records why it went, and `test/unit/positioning.test.mjs` fails if
+      the list comes back. Seen on a local build at laptop and phone
+      width. To be read on the live domain after the merge ("Claude,
+      next").
 - [x] **C · Supabase's advisors and sign-in log are read** (2026-11-13),
       in the dashboard, in Logan's browser. The desktop app's connection
       still reaches only his other organisation, so it was not used.
@@ -516,15 +557,15 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
 
 In the order that unblocks the most.
 
-- [ ] **L · A Gmail filter, so mail to the support address is never filed
-      as spam.** A minute: in Gmail, Settings, "Filters and Blocked
-      Addresses", "Create a new filter"; in "To" put
-      `support@firstpassmd.com`; "Create filter"; tick "Never send it to
-      Spam" (and a label, if one helps). Or say so and Claude makes it: a
-      filter is a standing rule in your mailbox, so it waits for your
-      yes. Then write to `support@firstpassmd.com` from any other account
-      and see it arrive. Not from the same Gmail address: Gmail keeps a
-      forwarded copy of a message you sent yourself out of the inbox.
+- [ ] **L · Write to `support@firstpassmd.com` from any other account,
+      and see it arrive.** The filter is made ("Done"), and a letter from
+      an outside mailbox is the one thing not tried. Not from the same
+      Gmail address: Gmail keeps a forwarded copy of a message you sent
+      yourself out of the inbox.
+- [ ] **L · Decide what happens after an exam day, and what a phone
+      gets.** The landing page no longer answers either as a question.
+      What the product does today is under "Not infrastructure, but a
+      visitor will notice".
 - [ ] **L · Accept the marketplace terms for Rollbar and for Checkly.**
       Two commands in a terminal, from the project folder:
       `vercel integration accept-terms rollbar` and
@@ -564,9 +605,8 @@ In the order that unblocks the most.
 
 ### Now
 
-- [ ] **C · After pull request #43 is merged:** read both legal pages and
-      `/.well-known/security.txt` on the domain, and run the production
-      gate.
+- [ ] **C · After pull request #44 is merged:** read the landing page on
+      the domain, and run the production gate.
 - [ ] **C · Sign-in attempts counted so that a crowd is not refused,
       before anything is announced to a room.** Measured in "Done": each
       limit of 30 per five minutes is shared by every visitor, because
@@ -707,18 +747,20 @@ In the order that unblocks the most.
   for reports: it tells a mailbox provider the domain has a policy and
   asks for nothing. Gmail has passed two of our emails on it, both of
   them forwarded copies.
-- **Where our email lands is known from three emails.** One reset email
-  sent straight to a Gmail address went to the inbox. Two sent through
-  the support address's forwarder were filed as spam. Nothing has been
+- **Where our email lands is known from four emails, all at Gmail.** One
+  reset email sent straight to a Gmail address went to the inbox. Three
+  went through the support address's forwarder: Gmail filed two as spam
+  and delivered the third only because of the filter. Nothing has been
   sent to Outlook, Yahoo or a university mailbox, and many students will
   read it in one of those.
 - **The support address is a forwarder, not a mailbox.** Mail to any name
-  at the domain goes through ImprovMX to Logan's Gmail. Gmail filed the
-  first two forwarded emails as spam, so until the filter in "Logan,
-  next" exists a student's letter may sit in spam, which Gmail empties
-  after 30 days. A reply goes out from Logan's own address. And the
-  catch-all means that inbox gets whatever is sent to any address at the
-  domain, wanted or not.
+  at the domain goes through ImprovMX to Logan's Gmail. Gmail judges our
+  own forwarded email to be spam, and a filter delivers mail to `support`
+  all the same ("Done"). Mail to any other name at the domain is not
+  covered by the filter and may sit in spam, which Gmail empties after 30
+  days. A letter from an outside mailbox has not been tried. A reply goes
+  out from Logan's own address. And the catch-all means that inbox gets
+  whatever is sent to any address at the domain, wanted or not.
 - **The limits on sign-in attempts are shared by every visitor,** thirty
   per five minutes for each of Vercel's addresses, because Supabase sees
   Vercel and not the visitor ("Done", and the fix under "Claude, next").
@@ -760,9 +802,9 @@ In the order that unblocks the most.
 Not for launch. When it comes: a Stripe account (L), checkout with a billing
 page and the webhook that grants and removes access (C), a pricing section
 and a statement of what stays free, and refund and cancellation terms. The
-site says "Free" in several places (the sign-up panel, the search
-description, the answers on the landing page); every one of them has to be
-read again that day. `docs/POSITIONING.md` lists the rule.
+site says "Free" in several places (the sign-up panel on the landing page,
+the sign-up page, the search description, and the end of both guides);
+every one of them has to be read again that day. `docs/POSITIONING.md` lists the rule.
 
 ## Later: fewer steps to an account
 
@@ -783,6 +825,16 @@ back on (see "Once the vendor accounts exist").
 ## Not infrastructure, but a visitor will notice
 
 - The exam screen has one layout, the exam's. On a phone it is the desktop
-  screen scaled down.
+  screen scaled down. The exam pages carry no viewport tag, and nothing
+  stops or warns a phone. The pages around them (landing, sign-up,
+  sign-in, dashboard, guides) do fit a phone.
+- An exam day ends without a score, and nothing shows one later. The last
+  screen says so and leads back to the start screen. Every answer of an
+  exam day is saved as it is given, block by block, and the right answers
+  are in the database, so a report could be made afterwards from what is
+  already stored (read in the code on 2026-11-13; nothing is built).
+- A study block's score and answer key are shown once, when the block
+  ends, and are not kept. The dashboard shows nothing about past blocks
+  or past exam days: it reads only who is signed in.
 - The bank is a little more than one exam day, has no explanations, and has
   been read by automated readers, not by a physician.

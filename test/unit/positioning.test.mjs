@@ -87,16 +87,41 @@ test('the social card’s alt text quotes the headline the card should show', ()
   }
 });
 
-// "Exact" is a strong word in front of a careful reader. The landing page says
-// where it stops, in the visitor's own questions, and the footer of every page
-// carries the disclaimer. If the answers go, the claim goes with them.
-test('the landing page says where "exact" stops', () => {
+// "Exact" is a strong word in front of a careful reader, so the page that
+// makes the claim also says where it stops. It says so as what firstpass is:
+// the questions are its own, in the section about them, and the footer of
+// every page says firstpass is independent of the people who run the exam.
+test('the landing page says where "exact" stops, as what firstpass is', () => {
   const page = read('app/page.tsx');
-  assert.match(page, /Is this the real exam software\?/);
-  assert.match(page, /not affiliated with or endorsed by the FSMB or the NBME/);
-  assert.match(page, /Are these real Step 1 questions\?/);
-  assert.match(page, /Every question here is original/);
+  // Not the exam's questions: a heading, and the sentence under it.
+  assert.match(page, /<h2 className=\{h2\}>Original questions, weighted like the exam\.<\/h2>/);
+  assert.match(page, /written in the form of the\s+exam&rsquo;s own sample questions/);
+  // No tie to the exam's owners: the footer, which this page ends with.
   assert.match(read('components/site/SiteChrome.tsx'), /not affiliated with, endorsed by, or produced by/);
+  assert.match(page, /<SiteFooter \/>/, 'the landing page no longer ends with the footer that carries the disclaimer');
+});
+
+// Until 2026-11-13 the page ended with five questions and answers under the
+// heading "What it is, and what it isn't", and docs/POSITIONING.md said that
+// section stays. Logan took it out that day: it advertised its five items as
+// shortcomings. The limits it stated are still stated, once each and as facts
+// (the test above, and "The site" in docs/POSITIONING.md). This fails if the
+// list comes back, from an old branch or a well-meant edit.
+test('the landing page does not list what firstpass is not', () => {
+  const page = read('app/page.tsx');
+  assert.doesNotMatch(page, /What it is, and what it isn/);
+  assert.doesNotMatch(page, /id="answers"/);
+  for (const question of [
+    /Is this the real exam software\?/,
+    /Are these real Step 1 questions\?/,
+    /What does it cost\?/,
+    /Why is there no score at the end of an exam day\?/,
+    /Can I practice on my phone\?/,
+  ]) {
+    assert.doesNotMatch(page, question, `the landing page asks ${question} again`);
+  }
+  // The guide records the decision, so the next reader does not put it back.
+  assert.match(read('docs/POSITIONING.md').replace(/\s+/g, ' '), /does not list what firstpass is not/);
 });
 
 test('the guide and the code say the same thing', () => {
