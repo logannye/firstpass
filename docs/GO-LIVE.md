@@ -660,14 +660,23 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       `2c97ffb`), on Logan's word, at the commit whose four checks had
       passed: the privacy page names the dashboard's figures, effective the
       same day.
-- [x] **C · The daily dashboard is built, and not merged** (2026-11-13).
-      Three pull requests, in the order they should go in: #51 (the privacy
-      page names the figures; its "effective" date must be the day it is
-      merged), #52 (an index on `blocks` by student and start time; merging
-      it applies nothing, and applying it to the live database needs
-      Logan's yes of its own), then the dashboard itself, which is a draft
-      until #51 is in: one of its tests fails without the policy's line, on
-      purpose. What was checked and what was not is in that pull request.
+- [x] **L, C · The daily dashboard is merged and live** (2026-11-13), each
+      merge on Logan's word and at the commit whose checks had passed: the
+      dashboard, pull request #53, at 22:53 UTC (`47740c3`), then #52, the
+      index on `blocks` by student and start time, at 22:55 UTC (`fb506e4`).
+      The production build succeeded and `main`'s checks passed after each.
+      The index was applied to the live database on his words "Merge and
+      apply", with `supabase db push`; a dry run first listed that one
+      migration and nothing else, and the database then reported itself up
+      to date. With the index in place the dashboard's page test and the
+      exam-day report's were run on `main` against the live database: 13 of
+      13 each. Pull request #50, the design and the plan, needed no
+      merge of its own: #53 carried both, and GitHub marked #50 merged. Not checked: the dashboard signed in
+      on production, which only Logan can do ("Logan, next"), and whether
+      the index changed the page's speed. Found afterwards: a signed-out
+      visitor who follows `/exam?size=10` is sent to sign in and arrives at
+      the start screen with no size chosen. The dashboard's own button is
+      shown only to a signed-in student.
 - [x] **C · Supabase's advisors and sign-in log are read** (2026-11-13),
       in the dashboard, in Logan's browser. The desktop app's connection
       still reaches only his other organisation, so it was not used.
@@ -746,10 +755,10 @@ In the order that unblocks the most.
       an outside mailbox is the one thing not tried. Not from the same
       Gmail address: Gmail keeps a forwarded copy of a message you sent
       yourself out of the inbox.
-- [ ] **L · Merge, or send back, the dashboard's pull requests:** #51,
-      then #52, then the dashboard ("Done" says why in that order). #50
-      holds the design and the plan, which the dashboard's pull request also
-      carries, so it can go in at any time or be closed.
+- [ ] **L · Open the dashboard on the live site, signed in.** It is what a
+      student lands on after signing in, and nobody else can sign in to
+      production. A new account is told to start with ten questions; the
+      figures appear after the first finished block.
 - [ ] **L · Then: what a phone gets.** The landing page no longer answers
       it as a question. What the product does today is under "Not
       infrastructure, but a visitor will notice".
