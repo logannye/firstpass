@@ -1,9 +1,11 @@
 'use server';
 
 import { revalidatePath } from 'next/cache';
+import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
 import { MIN_PASSWORD, requestOrigin } from '@/lib/site/auth';
+import { forgetLinkCookies } from '@/lib/site/link-cookies';
 
 export type SignupState =
   | { status: 'idle' }
@@ -45,6 +47,9 @@ export async function signUp(_prev: SignupState, formData: FormData): Promise<Si
 
   // With email confirmation off, Supabase signs the new user straight in.
   if (data.session) {
+    // So no confirmation link is coming, and what the sign-in library has
+    // just kept in the browser for one has no use (lib/site/link-cookies.ts).
+    forgetLinkCookies(await cookies());
     revalidatePath('/', 'layout');
     redirect('/dashboard');
   }

@@ -188,9 +188,11 @@ site_url = "https://firstpassmd.com"
 # The public URL that Auth serves on. Defaults to the API external URL with `/auth/v1` appended.
 # external_url = ""
 # A list of *exact* URLs that auth providers are permitted to redirect to post authentication.
-# firstpassmd.com is the site. The vercel.app address stays listed while it
-# still answers, so a reset link asked for there keeps working.
-additional_redirect_urls = ["https://firstpassmd.com/auth/callback", "https://firstpass-ashen.vercel.app/auth/callback", "http://localhost:3000/auth/callback"]
+# firstpassmd.com is the site, and localhost is a local build under test. The
+# old firstpass-ashen.vercel.app address was listed while it still served the
+# site; since 2026-11-13 it redirects to the domain, so nothing starts there.
+# test/unit/password-reset.test.mjs holds the list to these two.
+additional_redirect_urls = ["https://firstpassmd.com/auth/callback", "http://localhost:3000/auth/callback"]
 # How long tokens are valid for, in seconds. Defaults to 3600 (1 hour), maximum 604,800 (1 week).
 jwt_expiry = 3600
 # JWT issuer URL. If not set, defaults to auth.external_url.
@@ -338,11 +340,32 @@ otp_expiry = 3600
 subject = "Reset your firstpass password"
 content_path = "./supabase/templates/recovery.html"
 
-# Uncomment to customize notification email template
-# [auth.email.notification.password_changed]
-# enabled = true
-# subject = "Your password has been changed"
-# content_path = "./templates/password_changed_notification.html"
+# The email that tells the owner of an account that its password was changed.
+# The sign-in service sends it by itself each time a password is saved: at
+# the end of a reset, and when a signed-in account chooses a new one. It is
+# how somebody hears of a change they did not make, and it says the one thing
+# to do then. It carries one link, to the page where a reset starts, and
+# nothing that signs anybody in.
+#
+# Three things to know before changing it (GoTrue v2.197.0, internal/api):
+#   - If the email cannot be sent, the password is saved all the same and the
+#     service only notes the failure in its log. Nothing on the site waits
+#     for this email.
+#   - Each one counts at the mail sender like any other email, so a reset is
+#     now two emails: the code, and this.
+#   - The service cannot send it for some accounts and not others. Every
+#     password the browser tests save sends one, to that tier's own inboxes
+#     (test/web/password-reset.test.mjs says how many).
+# Like the reset email above, Supabase takes an email of ours only from a
+# project that sends through a mail sender of its own.
+# test/unit/password-notice.test.mjs holds this table and the email. The path
+# is relative to THIS directory, where the reset email's, above, is relative
+# to the repository: the CLI (v2.98.2) reads the two differently, and refuses
+# to push if either is written the other's way ("no such file or directory").
+[auth.email.notification.password_changed]
+enabled = true
+subject = "Your firstpass password was changed"
+content_path = "./templates/password-changed.html"
 
 [auth.sms]
 # Allow/disallow new user signups via SMS to your project.

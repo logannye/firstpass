@@ -5,10 +5,19 @@
 // fewest steps, on whatever device the email is read on, and a plain sentence
 // whenever something does not work.
 //
-// NO EMAIL IS SENT BY THIS FILE. The sign-in service allows the whole site a
-// set number of emails an hour (two, when this was written), and a test must
-// not spend them. Three facts about the sign-in service, measured on
-// 2026-11-12, make that possible:
+// THE ONLY EMAIL THIS FILE SENDS is the one that tells an account its
+// password was changed: four to a run, one for each password a test saves,
+// each to one of this tier's own inboxes. The sign-in service sends that
+// email by itself whenever a password is saved and cannot be told to leave
+// some accounts out (supabase/config.toml has the setting). They count at
+// the mail sender like any other email, which is one more reason this tier
+// is run by hand and not on every pull request.
+// test/unit/password-notice.test.mjs holds "four" to the tests below.
+//
+// NO RESET EMAIL IS SENT. The sign-in service allows the whole site a set
+// number of emails an hour, and a test must not spend them on asking. Three
+// facts about the sign-in service, measured on 2026-11-12, make that
+// possible:
 //   - a reset asked for an address with no account is answered the same as
 //     any other, and nothing is sent;
 //   - the admin interface hands back the code and the link token an email
@@ -91,17 +100,45 @@ async function visitor(cookieHeader = '') {
 const title = (page, name) => page.getByRole('heading', { level: 1, name });
 const CHANGED = BASE + '/dashboard?notice=password-changed';
 
+// The cookies the sign-in library keeps for a link in one of Supabase's
+// default emails: three kinds, each for 400 days (lib/site/link-cookies.ts).
+// While the reset email is the site's own nothing uses them, and the site
+// removes them. By name only: what one holds is never read here.
+const REF = new URL(URL_ ?? 'https://project.supabase.co').hostname.split('.')[0];
+const keptForALink = async (context) => (await context.cookies())
+  .map((cookie) => cookie.name).filter((name) => /-code-verifier$/.test(name)).sort();
+// What a browser that asked for a reset, or made its account, before the
+// site removed them would still be carrying.
+const LEFT_OVER = [
+  `sb-${REF}-auth-token-code-verifier`,
+  `sb-${REF}-auth-token-flow-left-over-code-verifier`,
+  `sb-${REF}-auth-token-flows-code-verifier`,
+];
+const carryLeftOvers = (context) => context.addCookies(
+  LEFT_OVER.map((name) => ({ name, value: 'left-over', url: BASE, expires: Math.floor(Date.now() / 1000) + 86_400 })),
+);
+
 // The proof that a reset did what it said: in a browser that knows nothing,
 // the address and the new password open the account.
+//
+// Each of these browsers also arrives carrying what an earlier visit would
+// have left for a link. Signing in is where the site takes that out, while
+// the reset email is its own; while it is Supabase's default, a link in an
+// inbox may still need it, and it is left alone.
 async function signsInWith(email, password) {
   const { context, page } = await visitor();
   try {
+    await carryLeftOvers(context);
     await page.goto(BASE + '/login');
     await page.getByLabel('Email', { exact: true }).fill(email);
     await page.getByLabel('Password', { exact: true }).fill(password);
     await page.getByRole('button', { name: 'Sign in' }).click();
     await page.waitForURL(BASE + '/dashboard');
     assert.match(await page.innerText('body'), literal(email));
+    assert.deepEqual(await keptForALink(context), RESET_EMAIL_HAS_CODE ? [] : LEFT_OVER,
+      RESET_EMAIL_HAS_CODE
+        ? 'signing in left an earlier visit\'s cookies in the browser, and nothing uses them'
+        : 'signing in removed cookies that the link in a default email opens with');
   } finally { await context.close(); }
 }
 
@@ -252,6 +289,9 @@ test('by the emailed link: any browser, one field, and opening the link does not
     const password = newPassword();
     const reader = await visitor();
     try {
+      // It may have asked for a reset of its own some other day, before the
+      // site removed what the sign-in library keeps for a link.
+      await carryLeftOvers(reader.context);
       await reader.page.goto(link);
       await title(reader.page, 'Choose a new password').waitFor();
       assert.equal(await reader.page.locator('main input:not([type="hidden"])').count(), 1,
@@ -271,6 +311,10 @@ test('by the emailed link: any browser, one field, and opening the link does not
       await reader.page.waitForURL(CHANGED);
       assert.equal(await reader.page.innerText('main [role="status"]'), 'Your password has been changed.');
       assert.match(await reader.page.innerText('body'), literal(email));
+      if (RESET_EMAIL_HAS_CODE) {
+        assert.deepEqual(await keptForALink(reader.context), [],
+          'finishing a reset left an earlier ask\'s cookies in the browser, and nothing uses them');
+      }
     } finally { await reader.context.close(); }
     await signsInWith(email, password);
 
@@ -405,7 +449,14 @@ const keptForTheLink = async (context) => (await context.cookies())
   .filter((cookie) => /-auth-token-code-verifier$/.test(cookie.name))
   .map((cookie) => `${cookie.name} ${createHash('sha256').update(cookie.value).digest('hex').slice(0, 12)}`);
 
-test('asking again too soon: the browser holds what goes with the newest ask, refused or not', { skip }, async () => {
+//
+// Only while Supabase's default email is the one going out. While the reset
+// email is the site's own, nothing opens with these cookies and the site
+// removes them: the test after this one holds that instead, and
+// test/unit/reset-cookies.test.mjs goes on holding the libraries to all of
+// the above on every pull request. If the site's own email is ever parked,
+// this is the test to run first.
+test('asking again too soon: the browser holds what goes with the newest ask, refused or not', { skip: withLinkOnly }, async () => {
   const email = throwaway('soon');
   const id = await createAccount(email);
   const { context, page } = await visitor();
@@ -456,6 +507,62 @@ test('asking again too soon: the browser holds what goes with the newest ask, re
     assert.equal(fourth.length, 1, `"Send a new ${SENT}", pressed too soon, left the browser with nothing to open a link with`);
     assert.notDeepEqual(fourth, third,
       `"Send a new ${SENT}", pressed too soon, left the earlier cookie in the browser: the link in the inbox will not open`);
+  } finally {
+    await context.close();
+    await deleteAccount(email, id);
+  }
+});
+
+// The site's own reset email opens with nothing kept in the browser: its code
+// is typed and its link works anywhere. So what the sign-in library keeps for
+// a link (three cookies for an ask, up to seven after several, each for 400
+// days) has no use, and the site takes it out in the same answer that would
+// have set it: for an ask the service accepts, for one it refuses, and for
+// "Send a new code" pressed too soon. A browser that asked before the site
+// did this loses what it was left with at its next ask.
+//
+// As above, the accepted ask is for an address with no account, and the
+// refused ones lean on the one minute the service keeps between emails to an
+// address, so nobody is emailed.
+test('asking for a reset leaves nothing in the browser for a link that is never sent, accepted or refused', { skip: withCode }, async () => {
+  const email = throwaway('clean');
+  const id = await createAccount(email);
+  const { context, page } = await visitor();
+  const ask = async (address) => {
+    await title(page, 'Reset your password').waitFor();
+    await page.getByLabel('Email', { exact: true }).fill(address);
+    await page.getByRole('button', { name: 'Email me a code' }).click();
+    await title(page, 'Check your email').waitFor();
+    assert.match(await page.innerText('main'), literal(address));
+  };
+  try {
+    await carryLeftOvers(context);
+    await page.goto(BASE + '/forgot-password');
+    assert.deepEqual(await keptForALink(context), LEFT_OVER, 'opening the page is not what removes them');
+
+    await ask(throwaway('first'));
+    assert.deepEqual(await keptForALink(context), [],
+      'an accepted ask left cookies in the browser that nothing uses: its own, or an earlier visit\'s');
+
+    await page.getByRole('button', { name: 'Use a different email' }).click();
+    await mintReset(email);
+    const minted = Date.now();
+    const inTime = () => assert.ok(Date.now() - minted < 40_000, 'too slow: asking now could send a real email');
+
+    inTime();
+    await ask(email);
+    assert.deepEqual(await keptForALink(context), [], 'a refused ask left cookies in the browser that nothing uses');
+
+    inTime();
+    await page.getByRole('button', { name: 'Send a new code' }).click();
+    const note = page.locator('#send-again [role="status"]');
+    await note.waitFor();
+    assert.match(await note.innerText(), /^A code was sent less than a minute ago\./);
+    assert.deepEqual(await keptForALink(context), [],
+      '"Send a new code", pressed too soon, left cookies in the browser that nothing uses');
+    // The one cookie the site sets for itself is still there: the page knows
+    // an email is on its way.
+    assert.ok((await context.cookies()).some((cookie) => cookie.name === 'fp_reset'));
   } finally {
     await context.close();
     await deleteAccount(email, id);

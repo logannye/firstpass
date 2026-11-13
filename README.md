@@ -602,8 +602,9 @@ the reset. The switch is `true`, and the screens are these:
   the first screen, which says so and offers a new one.
 
 Its rules belong to the sign-in service (GoTrue v2.195.0 on the live
-project). Each is read in the service's source at that version, and run
-where a date says so:
+project when they were read and run; v2.197.0 since, on 2026-11-13). Each
+is read in the service's source at the earlier version, and run where a
+date says so:
 
 - **One email, used once, either way.** The code and the link are two
   readings of the one reset token the service keeps for an account, so
@@ -624,8 +625,10 @@ where a date says so:
   works.
 - **Nothing kept in the browser decides it.** Supabase's default link can
   only be finished with a cookie the sign-in library leaves in the browser
-  that asked (below). The site's own email needs none. The reset cookie
-  only says whose code is being typed, and the link carries all it needs.
+  that asked (below). The site's own email needs none, so while it is the
+  one going out the site takes those cookies out again as they are written
+  ("What the site removes", below). The reset cookie only says whose code
+  is being typed, and the link carries all it needs.
   The service marks a token that was asked for the library's way (`pkce_`
   in front of it): its source accepts a typed code against a token so
   marked, and looks the link's token up exactly as the email carries it.
@@ -736,18 +739,20 @@ from here on, is under "The newest ask wins".
   case tried. And the browser test passed after the upgrade.
 
   The cookie a link is finished with has one fixed name, and it is not the
-  only one left behind. auth-js also keeps each request's value in a cookie
-  of its own, and a list of those: the newest five. So one ask leaves three
-  cookies, and asking again leaves up to seven, each for 400 days.
-  Finishing the reset does not clear them. Finished with the site's own
-  email, by the code or by the link, every one of them stays. Finished by a
-  default link, the fixed one goes and the others stay. Signing out clears
-  them all. Creating an account leaves the same three, since the library
-  prepares for a confirmation link whether or not the service will send
-  one. Three asks on a local build left the fixed cookie, three of the
-  other kind and the list in a real browser, each for 400 days; the rest
-  was run with the service stubbed out, on both pairs of versions
-  (2026-11-13). A link is finished
+  only one the libraries leave. auth-js also keeps each request's value in
+  a cookie of its own, and a list of those: the newest five. So one ask
+  leaves three cookies, and asking again leaves up to seven, each for 400
+  days. Left to the libraries, finishing the reset does not clear them:
+  finished with the site's own email, by the code or by the link, every one
+  of them stays, and finished by a default link, the fixed one goes and the
+  others stay. Signing out clears them all. Creating an account leaves the
+  same three, since the library prepares for a confirmation link whether or
+  not the service will send one. Three asks on a local build left the fixed
+  cookie, three of the other kind and the list in a real browser, each for
+  400 days; the rest was run with the service stubbed out, on both pairs of
+  versions (2026-11-13). While the default email is the one going out, the
+  site leaves all of this exactly as it is. While the site's own is, it
+  removes them ("What the site removes", below). A link is finished
   with the fixed cookie because `/auth/callback` does not say which request
   it is finishing. The library's source calls its write of the fixed cookie
   a "deprecation-window dual write", so a later version may stop writing
@@ -778,6 +783,22 @@ the first gate (`proxy.ts`), which checks a signature and asks nobody, until
 that token runs out. A signed-in account changes its password at
 `/account/password`, with one field.
 
+The sign-in service then emails the account: "Your firstpass password was
+changed" (`supabase/templates/password-changed.html`, turned on in
+`supabase/config.toml`, since 2026-11-13). It goes out by itself whenever a
+password is saved, at the end of a reset or from `/account/password`, so
+the owner of an account hears of a change they did not make. It names the
+account and carries one link, to `/forgot-password`, and nothing that signs
+its reader in. Nothing on the site waits for it: in the service's source
+(GoTrue v2.197.0, `internal/api/user.go`) a notice that cannot be sent is
+noted in its log and the password is saved all the same. A password that
+is the one the account already has is refused before that point, so
+saving the same one again sends nothing. `test/unit/password-notice.test.mjs`
+holds the email and its setting. Two things follow for anyone running the
+tests: a reset is two emails now, the code and the notice; and the service
+cannot leave some accounts out, so every password the browser tests save
+sends a real notice to one of their own test inboxes, four to a run.
+
 Two limits belong to the sign-in service, not to the site. It will not email
 one address twice in a minute: the page says one was just sent and how long
 to wait. And it allows the whole project a set number of emails an hour:
@@ -802,6 +823,38 @@ without, as sign-up does outright when it says an address already has one.
 Hiding that starts with a confirmation email at sign-up, which the built-in
 sender could not carry and a sender of our own can: turning it on is a
 decision of its own (`docs/GO-LIVE.md`).
+
+### What the site removes
+
+The sign-in library keeps cookies in the browser for a link in one of
+Supabase's default emails: three for every reset asked for and for every
+new account, up to seven after several asks, each for 400 days ("The newest
+ask wins", above). While the reset email is the site's own and sign-up
+signs the visitor straight in, no such link is ever sent, and nothing reads
+them. The privacy policy says firstpass sets only the cookies it needs. So
+since 2026-11-13 the server actions take them out in the same answer that
+would have set them, and the browser never keeps one:
+
+- when an account is made and signed straight in (`app/signup/actions.ts`);
+- when a reset is asked for, whether the service accepts or refuses it;
+- when a reset is finished, and when someone signs in. These two are for a
+  browser that made its account or asked for a reset before the site did
+  this: what it was left with goes the next time it does either.
+
+`lib/site/link-cookies.ts` is the rule and the reason. All but the first
+run only while `RESET_EMAIL_HAS_CODE` is `true`: while Supabase's default
+email is the one going out its link opens with these cookies and nothing
+else, so they are left exactly as the libraries leave them, and
+`/auth/callback` never removes one. `test/unit/reset-cookies.test.mjs` runs
+the removal on what the two libraries really write, with the service
+stubbed out, so a library that starts keeping a cookie under a name the
+site does not know fails on the pull request that brings it. The browser
+tests hold all four against the live service: a new account from the
+landing page; an ask that is accepted, a reset finished by its link and a
+sign-in, each in a browser that arrives carrying cookies from before; and
+an ask that is refused, and "Send a new code" pressed too soon. A browser
+that has such cookies and never signs in, asks or signs out again keeps
+them until they run out.
 
 ### Applying sign-in settings
 
@@ -858,16 +911,21 @@ email.
 ### How it is tested
 
 `test/web/password-reset.test.mjs` takes the screens through a browser and
-sends no email. Codes and link tokens for its test accounts are made through
-the sign-in service's admin interface, which hands back what an email would
-have carried, so a run costs none of the project's emails. It follows the
-switch: while the email carries a code, "by code" runs, and the test of the
-default email's waiting screen is skipped.
+sends no reset email. Codes and link tokens for its test accounts are made
+through the sign-in service's admin interface, which hands back what an
+email would have carried. What a run does send, since the password-changed
+email was turned on, is four of those: one for each password a test saves,
+each to one of the tier's own test inboxes ("Either way", above). It
+follows the switch: while the email carries a code, "by code" and the test
+that the site removes the library's cookies run, and the tests of the
+default email's waiting screen and of the cookie its link opens with are
+skipped.
 
 `test/unit/reset-cookies.test.mjs` is the one part of this that needs no
 live service. It runs the two sign-in libraries with the service stubbed
 out and holds what they keep in a browser for a default link ("The newest
-ask wins", above).
+ask wins", above), and that the site's removal takes all of it and nothing
+else ("What the site removes").
 
 Two things are out of its reach. `tools/reset-email-check.mjs` does both, by
 hand and never as part of a test tier.
@@ -883,8 +941,9 @@ or by the link in a browser that never asked (`PLAN=link`), and shows that
 the other half of the same email is refused afterwards. The link in a real
 email goes to the live domain whichever build asked, so the script takes
 the link's token and opens the same page on the local build. `rehearse` is
-the same steps with no email: it asks for an address that has no account
-yet, which the service accepts while emailing nobody, then makes the
+the same steps with no reset email (the password it saves sets off one
+password-changed email, to its own test inbox): it asks for an address that
+has no account yet, which the service accepts while emailing nobody, then makes the
 account and fills the email's own markup in with the code and token the
 admin interface gives for it. Both plans were rehearsed on 2026-11-13
 (UTC), and then run with a real email each, from a local build against

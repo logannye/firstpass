@@ -134,6 +134,15 @@ test('an account is created from the landing page in one step, and opens on the 
     assert.match(await page.innerText('body'), new RegExp(email.replace(/[.+]/g, '\\$&')));
     created = await userIdOrNull(email);
     assert.ok(created, 'the dashboard opened but no account exists');
+
+    // The sign-in library keeps three cookies for a confirmation link with
+    // every new account, for 400 days. No such link is sent while sign-up
+    // signs the visitor straight in, so the site takes them out again
+    // (lib/site/link-cookies.ts). What is left is the sign-in cookie.
+    const names = (await context.cookies()).map((cookie) => cookie.name);
+    assert.deepEqual(names.filter((name) => /-code-verifier$/.test(name)), [],
+      'a new account left cookies in the browser that nothing uses');
+    assert.ok(names.some((name) => /^sb-.+-auth-token(\.\d+)?$/.test(name)), 'the new account has no sign-in cookie');
   } finally {
     await context.close();
     created ??= await userIdOrNull(email);
