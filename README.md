@@ -555,6 +555,32 @@ inline script to `index.html` or `sample.html` needs no other change; adding
 an inline event handler (`onclick=`) will be refused by the browser, and
 `test/web/headers.test.mjs` fails on one.
 
+## Who runs it, and where to write
+
+The privacy policy and the terms say who operates firstpass, where, and the
+address to write to. Those facts are written once, in `lib/site/legal.ts`,
+beside the others the two pages share (the minimum age, where data is kept,
+the governing law). `components/site/Legal.tsx` turns them into the phrases
+both pages use. `test/unit/legal.test.mjs` fails if a page types the
+operator's name or place for itself, if the place gains a number (a street
+address or a postcode is not published), or if the policy's list of who else
+handles personal information changes without the test.
+
+The address is not a mailbox of its own. Mail to it is forwarded to the
+operator's inbox, which is why the privacy policy names a forwarder and a
+mailbox provider. `docs/GO-LIVE.md` has how that was set up and what the
+first test of it showed. Change where the mail is read, and that paragraph of
+the policy changes with it.
+
+`/.well-known/security.txt` gives the same address to someone who has found a
+weakness, with a date after which the file should not be trusted and the
+file's own address on the domain. The date is 330 days after the build that
+wrote the file: each deployment renews it, and a site that is no longer
+deployed stops vouching for the address (`lib/site/security-txt.ts`).
+`test/unit/security-txt.test.mjs` holds the file's lines, and
+`test/web/findable.test.mjs` reads the served file and checks its address
+against the privacy policy's.
+
 ## Limits on an account
 
 An account may draw 600 questions in any 24 hours (`lib/exam/limits.ts`). It
