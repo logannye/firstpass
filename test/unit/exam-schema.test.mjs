@@ -80,3 +80,13 @@ test('Exam block reconciliation and creation are locked to the current session v
   assert.match(lockedReconcile, /clock_timestamp\(\) >= least\(target_session\.phase_deadline_at, target_session\.day_deadline_at\)/i);
   assert.match(blockRoute, /insertError\.code === 'P0001'[\s\S]+status: 409/i);
 });
+
+// One student's blocks are read by user_id, in order of start, by the
+// exam-day report and by the dashboard. Without an index that begins with
+// user_id and holds every block, each of those readings scans the table.
+test('an index holds every block of a student in order of start', () => {
+  const sql = readFileSync(join(root, 'supabase/migrations/20261113000000_blocks_by_user.sql'), 'utf8')
+    .replace(/--.*$/gm, '').replace(/\s+/g, ' ');
+  assert.match(sql, /create index if not exists blocks_user_started on blocks \(user_id, started_at\);/);
+  assert.doesNotMatch(sql, /\bwhere\b/i, 'the index must not be a partial one');
+});
