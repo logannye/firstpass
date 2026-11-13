@@ -15,8 +15,8 @@ named, mail to the support address was arriving, and Supabase's advisors
 and sign-in log had been read, and once more that day when the filter for
 the support address was made, pull request #43 was live, and the landing
 page's list of what firstpass is not was taken out, and last that day
-when that change was live and the design for an exam-day report was
-written.
+when that change was live, the design for an exam-day report was
+written, and Logan approved it.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -60,11 +60,18 @@ request).
   shortcomings. Each limit is still said on the page once, as a fact
   (`docs/POSITIONING.md`, "The site"). Two of the five are gaps in the
   product, no score after an exam day and no layout for a phone. The
-  first has a design waiting for approval ("Logan, next"); the second is
-  the discussion after it.
+  first has an approved design and is being built ("Claude, next"); the
+  second is the discussion after it.
 - **The exam-day report shows totals only** (Logan, 2026-11-13): how many
   questions were right, for the day, for each block and by subject, and
   not the answer to each question.
+- **The design for the exam-day report is approved as written** (Logan,
+  2026-11-13), its twelve choices included. Three of them shape the
+  build: no way to end an exam day early is added in this piece of work;
+  a question that is live keeps its right answer at the same letter, and
+  a test holds that; and the privacy page changes first, in its own pull
+  request. Approving the design is not approving a merge: each pull
+  request of the build still waits for Logan's yes.
 
 ### Why Supabase stays, given the offer to replace it
 
@@ -509,6 +516,8 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       product does not use that storage for the exam: in production the
       session is in the database. The fix, keeping the stand-in's state
       in the test process, is its own pull request.
+- [x] **L · The design for the exam-day report is approved as written**
+      (2026-11-13). See "Decisions made".
 - [x] **C · The design for the exam-day report is checked against the
       code, and the live database is counted** (2026-11-13). A reviewer
       read the first draft and found four statements the code does not
@@ -602,16 +611,12 @@ In the order that unblocks the most.
       an outside mailbox is the one thing not tried. Not from the same
       Gmail address: Gmail keeps a forwarded copy of a message you sent
       yourself out of the inbox.
-- [ ] **L · Approve, or change, the design for the exam-day report:**
-      `docs/superpowers/specs/2026-11-13-exam-day-report-design.md`. It
-      shows totals only, as decided, on the dashboard and not on the
-      exam's last screen. Twelve choices in it are Claude's and are listed
-      under "Decisions" for Logan to strike or change. Three of them came
-      out of a reviewer's check of the design against the code: no way to
-      end an exam day early is added; a question that is live keeps its
-      right answer at the same letter, and a test holds that; and the
-      privacy page changes first, in its own pull request. Nothing is
-      built until the design is approved.
+- [ ] **L · Merge, or send back, each pull request of the exam-day
+      report as it opens,** in this order: the privacy page, the rule that
+      keeps a question's right answer where it is, then the report. The
+      privacy page's date must be the day it is merged: if that day is
+      not November 13, 2026, Claude changes `LEGAL.effective` first. The
+      plan is `docs/superpowers/plans/2026-11-13-exam-day-report.md`.
 - [ ] **L · Then: what a phone gets.** The landing page no longer answers
       it as a question. What the product does today is under "Not
       infrastructure, but a visitor will notice".
@@ -654,11 +659,12 @@ In the order that unblocks the most.
 
 ### Now
 
-- [ ] **C · Once the design for the exam-day report is approved:** write
-      the plan and build it, tests first, in the design's order: the
-      privacy page, then the rule and test that keep a question's right
-      answer where it is, then the report. Before the report is merged,
-      count again who holds an exam day (see "Done").
+- [ ] **C · Build the exam-day report from its plan,**
+      `docs/superpowers/plans/2026-11-13-exam-day-report.md`, tests first,
+      in the design's order: the privacy page, then the rule and test
+      that keep a question's right answer where it is, then the report.
+      Before the report is merged, count again who holds an exam day (see
+      "Done").
 - [ ] **C · Sign-in attempts counted so that a crowd is not refused,
       before anything is announced to a room.** Measured in "Done": each
       limit of 30 per five minutes is shared by every visitor, because

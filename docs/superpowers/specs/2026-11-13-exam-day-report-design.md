@@ -1,8 +1,9 @@
 # The exam-day report: design
 
 **Date:** 2026-11-13
-**Status:** written for Logan's approval. Nothing here is built. A reviewer read the first
-draft against the code, and what it found is folded in.
+**Status:** approved by Logan as written on 2026-11-13, the twelve choices under "Decisions"
+included. A reviewer read the first draft against the code, and what it found is folded in.
+The build follows `docs/superpowers/plans/2026-11-13-exam-day-report.md`.
 **Decided by Logan:** the landing page no longer lists what firstpass lacks, and the gaps it
 listed are to be closed (2026-11-13). The report shows totals only, not the answer to each
 question (2026-11-13, his answer to that question).
@@ -490,8 +491,8 @@ Tests are written first and seen to fail.
 - The landing page does not list what firstpass lacks; the gaps are closed instead.
 - Totals only.
 
-**Claude's, for Logan to strike or change.** The first three came out of the reviewer's
-check and change what gets built.
+**Claude's, approved by Logan as written on 2026-11-13.** The first three came out of the
+reviewer's check and change what gets built.
 
 1. **No way to end an exam day early is added here.** A student who stops after block 5
    sees that day as in progress, and has no Study Mode, until eight hours after they
