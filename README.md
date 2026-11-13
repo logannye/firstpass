@@ -708,7 +708,10 @@ from the day, its blocks, the answers given and each question's key and tags.
 Two things keep an old answer comparable with today's key. Days that began
 before `REPORTS_START` in `lib/exam/report-core.ts` have no report: the first
 questions were rewritten under their old numbers before that date. And from
-that date on, a question that is live keeps its right answer at its letter.
+that date on, a question that is live keeps its right answer at its letter
+("Editing a question that is live"). `test/unit/report-premises.test.mjs`
+fails if the report is ever without the record that holds that rule, or
+without the privacy page's line that names the report.
 
 `test/web/exam-report.test.mjs` reads both pages from the built site against
 the live database, as two accounts of its own: what a finished day shows, that
