@@ -97,6 +97,24 @@ test('a first load opens on the launcher, with the exam hidden', async () => {
   assert.deepEqual(radios.filter((r) => r.on).map((r) => r.v), ['40'], '40 is preselected');
 });
 
+const checkedSize = () => page.evaluate(() =>
+  [...document.querySelectorAll('input[name="blockSize"]')].filter((r) => r.checked).map((r) => r.value));
+
+test('a link that asks for a size opens the launcher with that size chosen', async () => {
+  await page.goto('file://' + join(root, 'index.html') + '?size=10');
+  await page.waitForSelector('#beginBlock');
+  assert.deepEqual(await checkedSize(), ['10']);
+  assert.deepEqual(await screens(), { launcher: true, exam: false }, 'the link chooses a size and starts nothing');
+});
+
+for (const asked of ['15', '0', '400', 'ten', '10.5', '']) {
+  test(`a link that asks for the size "${asked}" is not followed: 40 stays chosen`, async () => {
+    await page.goto('file://' + join(root, 'index.html') + '?size=' + asked);
+    await page.waitForSelector('#beginBlock');
+    assert.deepEqual(await checkedSize(), ['40']);
+  });
+}
+
 test('Exam Mode runs tutorial → timed block → authorized break → next block without revealing a score', async () => {
   await page.click('#beginExam');
   await page.waitForSelector('.sessionTutorial');
