@@ -1,15 +1,17 @@
 # The dashboard a student opens every day: design
 
 **Date:** 2026-11-13
-**Status:** proposed, not approved. Nothing is built. A reviewer that had not seen the work
+**Status:** approved by Logan on 2026-11-13 ("Everything else is approved"), with the exam
+date left out for now. The build follows
+`docs/superpowers/plans/2026-11-13-study-dashboard.md`. A reviewer that had not seen the work
 read the first draft against the code; what it found is folded in, and the six questions it
 raised are answered under "Decisions" as Claude's calls.
 **Decided by Logan (2026-11-13):** after sign-up or sign-in a student lands on the
 dashboard, and it should show at a glance what a student tracks while studying for Step 1
 each day. The bank will grow, gradually, to thousands of practice questions.
 **Also decided by Logan (2026-11-13, on reading the first version):** the headline figures
-count first attempts only; blanks count against every percent; a student may give a test
-date, and it is optional; and the dashboard is a high-level, at-a-glance summary of how the
+count first attempts only; blanks count against every percent; the exam date is skipped for
+now (he first asked for it as optional, then left it out); and the dashboard is a high-level, at-a-glance summary of how the
 student is performing on question sets, with the other key figures that guide preparation
 for exam day.
 **Everything else in this document is Claude's proposal** unless it says "Logan". The calls
@@ -87,7 +89,8 @@ Read in the code on 2026-11-13, by Claude and then by the reviewer.
 
 - The answer to each past question, or a review of missed questions. Logan chose totals only
   for the exam-day report; this follows it.
-- A study plan or schedule. The pace line in section 2 is arithmetic, not a plan.
+- A study plan or schedule.
+- An exam date or a countdown. Logan left it out for now (2026-11-13).
 - Time per question, or time used on a study block. Neither is stored (see "What exists
   today").
 - A layout of the exam itself for a phone. The dashboard page does fit a phone.
@@ -114,7 +117,7 @@ Read in the code on 2026-11-13, by Claude and then by the reviewer.
 
 **A. Work it out on each request, from the rows already stored** (chosen). The dashboard
 reads the student's finished blocks and their answers and counts them, as the exam-day
-report does. No count is stored (the exam date is the one new thing kept), the rules live in one tested module beside the
+report does. Nothing new is stored, the rules live in one tested module beside the
 report's, and a correction to a rule corrects every number at once. Its cost grows with the
 student and with the bank. Each visit reads the student's blocks, their answers in pieces,
 the keys and subjects of the questions they have met in pieces, and the id of every live
@@ -156,17 +159,7 @@ The first row that applies is the one shown. Beside the button, quieter: "Sit a 
 day" (not shown while a block or a day is open). Every button leads to the exam's start
 screen, as today. The ten-question button opens it with 10 selected, not 40; see decision 4.
 
-### 2. Your exam date (optional)
-
-A student who has given a test date sees one line: "Step 1 in 143 days. 2,140 questions
-are still new to you: about 15 a day." The pace is the questions new to them divided by the
-days left, rounded up, and is left out when either is zero. A student who has not given a
-date sees a quiet link, "Add your exam date", and nothing else; nothing on the dashboard
-depends on it. The date is set, changed or removed on a small page of its own,
-`/account/exam-date`, linked from this line and the footer. A date in the past shows "Your
-exam date has passed" with the link to change it, and no pace.
-
-### 3. How you are doing
+### 2. How you are doing
 
 Three figures in a row.
 
@@ -188,7 +181,7 @@ have not sat a full exam day yet."
 Before the first finished block this section is one sentence: "Your numbers appear here
 after your first block."
 
-### 4. By subject
+### 3. By subject
 
 A table, weakest first: subject, correct of given, percent, and a bar. Two views, by system
 and by discipline, with system shown first. A subject with fewer than ten questions given
@@ -200,12 +193,12 @@ A question with several disciplines counts in each of them, and one with none co
 row, as in the exam-day report. The discipline view says so in one line: its rows do not add
 up to the total.
 
-### 5. Recent blocks
+### 4. Recent blocks
 
 The last eight finished study blocks, newest first: the date it ended, its size, and correct
 of given. A block that was abandoned is not listed. There is no time column: see decision 5.
 
-### 6. Your exam days
+### 5. Your exam days
 
 As it is today, unchanged.
 
@@ -223,14 +216,14 @@ of the exam still describes both.
    counted block was given; it is correct when the chosen letter is today's key; a blank is
    given and not correct. Every percent is correct of given, so a blank counts against it,
    as it does on the real exam.
-3. **First time only.** Every figure in sections 3 and 4 counts a question once: the first
+3. **First time only.** Every figure in sections 2 and 3 counts a question once: the first
    time the student was given it, in any block of any status since `REPORTS_START`, in
    order of the blocks' start. If that first block is a counted one, its answer is the one
    that counts. If it is not (the block was abandoned, or is still open), the question
    counts nowhere in those sections, then or later. A student cannot look at a block,
    abandon it, and score its questions as new. This is the exam-day report's rule for what
    was "given before", and it is what keeps a percent from rising with familiarity.
-4. **Recent blocks are the exception.** Section 5 shows each block's own score, repeats
+4. **Recent blocks are the exception.** Section 4 shows each block's own score, repeats
    included. It is counted against today's key. A score is not stored, so after a key is
    corrected a block's line can differ from what the student was shown when it ended. Such
    a correction is rare and is written into `data/right-answers.json` with its reason.
@@ -247,24 +240,14 @@ of the exam still describes both.
     figure. An open block from before it still shows "Resume", and never counts.
 11. **Week by week** puts a first attempt in the week its block ended (rule 5). It is the
     same count as "All time", cut by week, so the weeks add up to it.
-12. **Days to the exam** is whole days from today to the date, in the student's own zone
-    once the page is live in the browser, and in UTC before that.
-13. **A full exam day** is a day that is over and in which fourteen blocks were opened. Its
+12. **A full exam day** is a day that is over and in which fourteen blocks were opened. Its
     percent is the report's own total for the day, repeats included, so the line and the
     report it links to never disagree.
-
-## The exam date is the one new thing stored
-
-A table of its own, one row per student who gives a date: the student's id and the date.
-The student can read and write only their own row, and deleting the account deletes it.
-Nothing else is kept with it: not when it was set, not earlier values. It is a migration,
-and applying a migration to the live database needs Logan's yes.
 
 ## The privacy page goes first
 
 The policy's line about uses now names scoring a study block and the exam-day report. This
-adds a use: showing a student their results across blocks, by subject. It also adds
-something collected: the exam date, if the student gives one, and what it is used for. That line changes in
+adds a use: showing a student their results across blocks, by subject. That line changes in
 a pull request of its own, merged before the dashboard, as #47 was before the report, and
 `LEGAL.effective` is set to the day it is merged. `test/unit/report-premises.test.mjs`
 gains a check of the new sentence.
@@ -279,11 +262,9 @@ gains a check of the new sentence.
 4. **The reading**, in `lib/exam/progress.ts`: the service client after the student is
    known, every query carrying the student's id, in pages, as `lib/exam/report.ts` does.
 5. **The page**, `app/dashboard/page.tsx`, with each section failing on its own.
-6. **The exam date:** its table, the page `/account/exam-date` with its form, and the line
-   on the dashboard. Built last, so that everything before it stands without it.
-7. **The start screen takes a size from the address** (`/exam?size=10`), so the first
+6. **The start screen takes a size from the address** (`/exam?size=10`), so the first
    button opens it with 10 selected. One of the four sizes or it is ignored.
-8. **Words that change elsewhere:** `docs/GO-LIVE.md`, where it says a study block's score
+7. **Words that change elsewhere:** `docs/GO-LIVE.md`, where it says a study block's score
    is not kept and the dashboard shows nothing about past study blocks; and the Study Mode
    sentence on the start screen (`js/launcher.js`), if it no longer reads true.
 
@@ -295,9 +276,6 @@ gains a check of the new sentence.
   account sees the first-block state; an account with finished blocks sees its figures;
   no question id, stem, option or key is in the response; one account never sees another's
   numbers; nothing scrolls sideways at 375 px.
-- The exam date: a student can set, change and remove it; one account cannot read or write
-  another's; deleting the account removes it; a student with none sees no line that depends
-  on it; the pace is right on the last day and absent after it.
 - Measured once before merging: the time to render the dashboard for an account holding
   2,000 and 5,000 answers.
 
@@ -335,17 +313,15 @@ Claude's calls, for Logan to strike or change.
    block whose time ran out changes the exam's behaviour and is under "Later".
 9. **Numbers follow today's key** (rules 4 and 7). After a corrected key a past figure can
    move without notice.
-10. **The test date is in, and optional. Logan (2026-11-13).** Claude's calls within it:
-    it is a line and not a large countdown; the pace is questions new to the student over
-    days left; it lives in a table of its own; a past date is said plainly and not hidden.
+10. **No exam date in this piece. Logan (2026-11-13).** It is first under "Later".
+11. **No streak, no badge, no comparison with others**, now or later, unless Logan asks.
+12. **The first block suggested is 10 questions.** It is the smallest the exam offers.
 13. **Two figures added after Logan asked for the key metrics that guide preparation:** the
     week-by-week row and the line on full exam days. Both come from answers already stored.
     The alternatives considered and left out: a single "readiness" number (nothing supports
     one), and time per question (not stored).
 14. **Decision 3 was not answered** when Logan read the first version, so "New to you"
-    stays a number. The pace line shows the same number.
-11. **No streak, no badge, no comparison with others**, now or later, unless Logan asks.
-12. **The first block suggested is 10 questions.** It is the smallest the exam offers.
+    stays a number. He approved the design with it so.
 
 ## Left to the builder
 
@@ -357,15 +333,18 @@ Claude's calls, for Logan to strike or change.
 
 ## Later, and not part of this
 
-1. **Deal unseen questions first.** With thousands of questions this matters more than
+1. **An exam date, optional, and a countdown** with the pace it implies: the questions
+   still new to the student over the days left. It stores one new thing about the student,
+   in a table of its own, and the privacy page names it first.
+2. **Deal unseen questions first.** With thousands of questions this matters more than
    anything on the dashboard: "New to you" only falls steadily if blocks prefer what the
    student has not seen.
-2. **Read the bank in pages where a block is dealt.** Required before the bank passes 1,000
+3. **Read the bank in pages where a block is dealt.** Required before the bank passes 1,000
    live questions, whatever happens to the dashboard.
-3. **Choose a subject for a study block**, so the weakest row of the table can be acted on.
-4. **Start a block from the dashboard in one click.**
-5. **The server closes a study block whose time has run out**, so a forgotten block does
+4. **Choose a subject for a study block**, so the weakest row of the table can be acted on.
+5. **Start a block from the dashboard in one click.**
+6. **The server closes a study block whose time has run out**, so a forgotten block does
    not sit open and stop an exam day.
-6. **Store the time used on a study block**, and then show it.
-7. **Running totals** (approach B), when the measurement says so.
-8. **Review of missed questions**, if Logan reverses "totals only" for study blocks.
+7. **Store the time used on a study block**, and then show it.
+8. **Running totals** (approach B), when the measurement says so.
+9. **Review of missed questions**, if Logan reverses "totals only" for study blocks.
