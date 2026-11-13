@@ -647,6 +647,10 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       flow 60 of 60. Merged at 21:08 UTC (`542703b`) at the commit whose
       four checks had passed. Not shown: that the failure is gone. It was
       rare before today, so only time on the hosted runners will say.
+- [x] **L · The documents pull request, #45, is merged** (2026-11-13, 21:21
+      UTC, `11b2063`), on Logan's word, with its three checks green: the
+      report's design, its plan and this file. `main`'s checks passed after
+      it.
 - [x] **C · Supabase's advisors and sign-in log are read** (2026-11-13),
       in the dashboard, in Logan's browser. The desktop app's connection
       still reaches only his other organisation, so it was not used.
@@ -725,6 +729,15 @@ In the order that unblocks the most.
       an outside mailbox is the one thing not tried. Not from the same
       Gmail address: Gmail keeps a forwarded copy of a message you sent
       yourself out of the inbox.
+- [ ] **L · Approve, or change, the design for the dashboard a student opens
+      every day:**
+      `docs/superpowers/specs/2026-11-13-study-dashboard-design.md`. Logan
+      asked on 2026-11-13 what a new student should land on after sign-up,
+      and said the bank will grow to thousands of questions. The design
+      answers what to do today, how the student is doing and where they are
+      weak, from answers already stored. Its twelve numbered decisions are
+      Claude's calls. Nothing is built. Approving it is not approving a
+      merge of anything built from it.
 - [ ] **L · Open one exam-day report on the live site, signed in.** Nobody
       else can sign in to production. A day has a report once one of its
       blocks was opened and closed, and only days begun on or after November
