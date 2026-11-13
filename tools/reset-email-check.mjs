@@ -12,10 +12,15 @@
 //
 //   node --env-file-if-exists=.env.local tools/reset-email-check.mjs probe     no email: which return addresses the service accepts
 //   node --env-file-if-exists=.env.local tools/reset-email-check.mjs dead      no email: where a browser lands with a link the service will not honour
-//   node --env-file-if-exists=.env.local tools/reset-email-check.mjs rehearse  no email: the site's own email, filled in by hand, finished as a real one would be
+//   node --env-file-if-exists=.env.local tools/reset-email-check.mjs rehearse  no reset email: the site's own email, filled in by hand, finished as a real one would be
 //   node --env-file-if-exists=.env.local tools/reset-email-check.mjs ask       ONE REAL EMAIL
 //   node --env-file-if-exists=.env.local tools/reset-email-check.mjs finish    reads the inbox and finishes; can be run again
 //   node --env-file-if-exists=.env.local tools/reset-email-check.mjs abandon   deletes the test account and what was saved
+//
+// Every plan that saves a password, `rehearse` included, also sets off the
+// sign-in service's own email saying the password was changed
+// (supabase/config.toml), to the throwaway account's test inbox. `probe` and
+// `dead` save nothing and send nothing.
 //
 // `ask` and `finish` are two steps, with the asking browser's cookies saved
 // in between (in the system's temporary folder), so an inbox that is slow to
@@ -351,7 +356,7 @@ async function finishOwnEmail() {
   console.log(`plan "${PLAN}": every step went as expected`);
 }
 
-// No email. `ask` and `finish` for the site's own email, with one difference:
+// No reset email. `ask` and `finish` for the site's own email, with one difference:
 // the address has no account when the page asks, so the sign-in service
 // accepts the request and emails nobody. The account is made afterwards, and
 // what an email would have carried is taken from the sign-in service's admin
@@ -372,7 +377,7 @@ async function rehearseOwnEmail() {
   try {
     await startServer();
     browser = await chromium.launch();
-    console.log('this build answers on', LOCAL, '| plan:', PLAN, '| NO EMAIL IS SENT');
+    console.log('this build answers on', LOCAL, '| plan:', PLAN, '| NO RESET EMAIL IS SENT');
 
     const asking = await browser.newContext({ viewport: { width: 1280, height: 900 } });
     const page = await asking.newPage();
@@ -407,7 +412,7 @@ async function rehearseOwnEmail() {
   for (const problem of problems) console.error('PROBLEM:', tame(problem, ...secrets));
   if (failed) console.error('FAILED:', failed.slice(0, 900));
   if (failed || problems.length) process.exit(1);
-  console.log(`rehearsal of plan "${PLAN}": every step went as expected, and no email was sent`);
+  console.log(`rehearsal of plan "${PLAN}": every step went as expected, and no reset email was sent (the password it saved set off one password-changed email, to its own test inbox)`);
 }
 
 const phase = process.argv[2];

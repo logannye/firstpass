@@ -107,6 +107,17 @@ test('the link in the email is built on the domain, with no slash to double', ()
   assert.match(email(), /href="\{\{ \.SiteURL \}\}\/forgot-password\?/);
 });
 
+// Where the sign-in service will send a browser back to after an email link:
+// the domain, and a local build for the tests. The old vercel.app address
+// was on this list while it still served the site. It redirects to the
+// domain now, so nothing starts there, and an address that nothing uses is
+// one more place a link could be pointed at.
+test('the sign-in service returns a browser to the domain or to a local build, and nowhere else', () => {
+  const line = (read('supabase/config.toml').match(/^additional_redirect_urls = (\[.*\])$/m) ?? [])[1];
+  assert.ok(line, 'supabase/config.toml no longer lists the allowed return addresses on one line');
+  assert.deepEqual(JSON.parse(line), ['https://firstpassmd.com/auth/callback', 'http://localhost:3000/auth/callback']);
+});
+
 // The email says how long a code lasts, and so does the page when a code is
 // refused. The number is the sign-in service's, in the settings file.
 test('"one hour" in the email and on the page is the expiry in the settings file', () => {

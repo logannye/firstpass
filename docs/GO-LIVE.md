@@ -279,6 +279,75 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
 - [x] **C · The reset pages ask for the code** (pull request #36). Until
       it was merged the email carried a code that the live pages had no
       field for; its link worked on the site throughout.
+- [x] **C · The domain has a DMARC record** (2026-11-13, 11:59 UTC, on
+      Logan's "proceed"): a TXT record at `_dmarc.firstpassmd.com`,
+      `v=DMARC1; p=none;`, in the domain's zone at Vercel. Both of the
+      domain's name servers and two public resolvers answered with it
+      within seconds. It is the record the large mailbox providers look for
+      before they trust mail from a domain. `p=none` asks them to do
+      nothing differently yet; it is the first step and not the last
+      ("Once the vendor accounts exist" has the next two). It names no
+      address for reports, because the domain has no mailbox to receive
+      them and a mailbox elsewhere cannot be named without that provider's
+      say. Our mail should pass: the reset email read on 2026-11-13 was
+      signed for `firstpassmd.com` and returned to an address under it,
+      which is what DMARC compares. Not seen: a mailbox provider's own
+      verdict on a real email, which only a mailbox that filters shows
+      (Logan's own reset, "Logan, next").
+- [x] **C · `firstpass-ashen.vercel.app` redirects to the domain**
+      (2026-11-13, 12:04 UTC, on Logan's "proceed"). A permanent redirect
+      (308) set on the address in the Vercel project, as `www` has. Path
+      and query are kept: `/login?next=…`, `/sample` and `/auth/callback`
+      each answered with the same address on `firstpassmd.com`. It was
+      done before Logan's own reset on the domain, which this list had put
+      first: the old address was the same build as the domain, so it was
+      never a second way through a reset. That reset is still to do. The
+      address was then taken off the sign-in service's list of places it
+      will return a browser to (pushed 12:12 UTC with the entry below; the
+      preview showed that line and the email, and nothing else). Asked
+      afterwards, the service returned a link for the domain and for
+      `localhost:3000` and refused one for the old address
+      (`tools/reset-email-check.mjs probe`).
+- [x] **C · The owner of an account is told when its password changes**
+      (pushed 2026-11-13, 12:12 UTC, on Logan's "proceed"). The sign-in
+      service now sends "Your firstpass password was changed"
+      (`supabase/templates/password-changed.html`) whenever a password is
+      saved: after a reset, and from `/account/password`. It names the
+      account, says there is nothing to do if its owner made the change,
+      and carries one link, to `/forgot-password`, for an owner who did
+      not. Run once with a real email at 12:15 UTC, two and a half minutes
+      after the push: a throwaway account's password was changed through
+      the service the way the site changes one, and the notice was in its
+      test inbox six seconds later, from "firstpass", under that subject,
+      word for word the email in the repository with the address filled
+      in, with one link, to `/forgot-password` on the domain, and no
+      picture. Read in the service's source (GoTrue v2.197.0) and not
+      tried: a notice that cannot be sent does not stop the password
+      being saved. Not seen: the email in a real mail program, or in a
+      mailbox that filters.
+      What it costs: a reset is two emails now, and each password the
+      browser tests save is a real notice to a test inbox, four to a run
+      (five went out on 2026-11-13: this check, and one run of that tier).
+- [x] **C · The sign-in library's unused cookies no longer stay in the
+      browser** (pull request #42, on Logan's "proceed"; he had been
+      offered removing them or naming them in the privacy policy, asked
+      for production best practice, and removing them is Claude's reading
+      of that). The library keeps three cookies for 400
+      days with every new account and every reset asked for, for a link
+      that is never sent while the reset email is the site's own and
+      sign-up signs the visitor straight in. The server actions now take
+      them out in the same answer that would have set them: when an
+      account is made, when a reset is asked for (accepted or refused),
+      and, for a browser left with them before, when a reset is finished
+      or someone signs in. `lib/site/link-cookies.ts` has the rule;
+      `README.md`, "What the site removes", has how it is tested. Seen in
+      a real browser against the live service, from a local build: each of
+      those left no such cookie, where each had left three or four before
+      the change. The privacy policy needed no change: what it says is now
+      so. While Supabase's default email is the one going out, the cookies
+      are left as the library leaves them, because that link opens with
+      them. Not done: a browser that got them before this and never signs
+      in, asks or signs out again keeps them until they run out.
 
 ## Logan, next
 
@@ -290,10 +359,13 @@ In the order that unblocks the most.
       code from the email or open its link, and choose a password. And it
       is the first email of ours sent to a mailbox that filters what it
       takes: every one so far went to a test inbox that takes everything.
-      If it lands in spam, say so: a DMARC record ("Once the vendor
-      accounts exist") is the first thing to add. While there, make a
-      throwaway account and delete it: deleting an account has not been
-      tried on the domain either.
+      Two emails should come: the code, and then "Your firstpass password
+      was changed". If either lands in spam, say so, and if your mail
+      program shows an email's original, send on what it says after
+      `dmarc=`: the domain has a DMARC record since 2026-11-13 and this is
+      the first chance to see it pass. While there, make a throwaway
+      account and delete it: deleting an account has not been tried on the
+      domain either.
 - [ ] **L · Keep or remove the empty Resend installation at Vercel.** The
       marketplace install that failed ("Done") left Resend listed under the
       Vercel team's integrations with nothing in it and nothing billed. The
@@ -323,19 +395,6 @@ In the order that unblocks the most.
 
 ### As soon as the items above allow
 
-- [ ] **C · Stop leaving the sign-in library's unused cookies in the
-      browser** (see "Still true and still open"). Remove what the library
-      keeps for a default link once an account has been created, and once
-      a reset has been asked for while the site's own email is the one
-      going out. While a default email is the one going out, leave it
-      exactly as the library does: that link opens with it. The same will
-      hold for confirmation emails when they are turned on. Or, if the
-      cookies are to stay, name them in the privacy policy. Logan's choice,
-      and his yes before it is merged: it changes sign-up and the reset. It
-      waits on nothing above.
-- [ ] **C · After Logan's own reset on the domain, make
-      `firstpass-ashen.vercel.app` redirect to the domain.** The old address
-      still answers and is still an allowed return address until then.
 - [ ] **C · After the mailbox:** `/.well-known/security.txt`, and the
       support address in the legal pages.
 - [ ] **C · On or after 2026-11-19, a week of firewall counts:** read what
@@ -373,20 +432,27 @@ In the order that unblocks the most.
 
 - [ ] **C · Email from the domain, the rest of it.** The sender itself is
       done (Resend, its DKIM and return-address records, Supabase sending
-      through it, the hourly cap at 25). What is left: a DMARC record for
-      the domain (`_dmarc`, starting at `p=none`), which Resend's set-up
-      did not add and which the large mailbox providers look for; the
-      confirmation and change-of-address emails written in firstpass's
-      voice, as the reset email is; and Supabase's "your password was
-      changed" notice switched on, so the owner of an account hears about
-      a reset they did not make. That notice waited for a sender of our own
-      because each one is an email, and the built-in sender allowed two an
-      hour. Each of these is a setting or a DNS record, so each needs
-      Logan's yes. Two numbers to keep in view as they are added: Supabase
-      sends at most 25 emails an hour for the whole project, and Resend's
-      free plan carries 100 a day and 3,000 a month.
+      through it, the hourly cap at 25, a DMARC record at `p=none`, and the
+      password-changed notice). What is left: the confirmation and
+      change-of-address emails written in firstpass's voice, as the reset
+      email is; and the two steps after `p=none`. First an address for
+      DMARC reports (`rua=`), once the domain has a mailbox to receive
+      them or a report reader is chosen: until then nothing tells us who
+      else sends mail in the domain's name, or whether ours passes
+      everywhere. Then, after a few weeks of clean reports and once the
+      `support@` mailbox signs its own mail for the domain,
+      `p=quarantine`: only that asks a mailbox provider to set aside mail
+      that pretends to be from firstpass. Each of these is a setting or a
+      DNS record, so each needs Logan's yes. Two numbers to keep in view
+      as they are added: Supabase's dashboard gives 25 emails an hour for
+      the whole project, and Resend's free plan carries 100 a day and
+      3,000 a month.
 - [ ] **C · Turn on email confirmation**, with a "check your inbox" screen
-      and a resend link, tested end to end with a real inbox.
+      and a resend link, tested end to end with a real inbox. Its email
+      has to be the site's own, with a link the site redeems itself, as
+      the reset email is: the link in Supabase's default confirmation
+      email opens with a cookie that signing in to another account in the
+      same browser now removes (`lib/site/link-cookies.ts`).
 - [ ] **C · Change my email address**, on the account pages. It waited for
       email from the domain, which is now there: a change has to be
       confirmed by a message to the new address, and the shared sender
@@ -434,31 +500,37 @@ In the order that unblocks the most.
   allowance), and answers as if it had sent for one that has none. Hiding
   it starts with a confirmation email at sign-up, which the sender can now
   carry.
-- **Email is capped at 25 an hour for the whole project, and at 100 a day
-  by Resend's free plan.** The twenty-sixth person to ask for a password
-  reset in an hour is told "We have sent as many emails as we can for now.
-  Try again in an hour." The hourly number is Supabase's (Authentication,
-  Rate Limits) and can be raised there. The daily one is Resend's, and what
-  a visitor is told when it is reached has not been seen. Anyone can spend
-  both: sign-up is open, and each new account can ask for a reset.
-- **The domain has no DMARC record,** and no email of ours has yet been
-  sent to a mailbox that filters what it takes. Whether Gmail or Outlook
-  puts the reset email in the inbox is not known until Logan's own reset.
-- **Nobody is told when their password changes.** See "Email from the
-  domain".
-- **Creating an account, and asking for a password reset, each leave
-  cookies behind that nothing uses.** The sign-in library keeps three
-  cookies in the browser for 400 days when either is done, and up to seven
-  when a reset is asked for more than once. They are for the links in
-  Supabase's default emails: a confirmation link, which is not sent while
-  confirmation is off, and a default reset link, which is not sent while
-  the site's own reset email is. So nothing uses them. Finishing the reset
-  does not remove them. Signing out does. The privacy policy says
-  firstpass sets only the cookies it needs to work, and lists the sign-in
-  cookies and the one-hour reset cookie. This is not new: the library
-  versions in use before the update of 2026-11-13 did the same.
-  `README.md`, "The newest ask wins", has what was measured, most of it
-  with the sign-in service stubbed out. See "Claude, next".
+- **Email is capped at 100 a day by Resend's free plan, and a reset is two
+  emails now:** the code, and the notice that the password was changed. So
+  fifty resets, or fewer with other mail, use up a day. What a visitor is
+  told when the day's number is reached has not been seen. Anyone can
+  spend it: sign-up is open, and each new account can ask for a reset.
+- **The hourly cap of 25 may not be applying at all.** Supabase's dashboard
+  gives 25 emails an hour for the whole project (Authentication, Rate
+  Limits), and the reset page has a sentence for it ("We have sent as many
+  emails as we can for now. Try again in an hour."). But in the sign-in
+  service's source (GoTrue v2.195.0 and v2.197.0, `internal/api/mail.go`,
+  read 2026-11-13) that number is checked only while email confirmation is
+  on, and it has been off since 2026-11-11. That would also explain the
+  four emails accepted in 26 minutes on 2026-11-13, when the number was
+  two, which `README.md` puts down to a fixed window. Read, not measured:
+  measuring it means sending more than 25 emails in an hour. Until it is
+  known, plan as if Resend's daily number were the only limit, and expect
+  the hourly one to start applying the day confirmation is turned on.
+- **DMARC is at its first step.** The record is `p=none` with no address
+  for reports: it tells a mailbox provider the domain has a policy and
+  asks for nothing. And no email of ours has yet been sent to a mailbox
+  that filters what it takes, so whether Gmail or Outlook puts the reset
+  email in the inbox is not known until Logan's own reset.
+- **A browser that made its account or asked for a reset before
+  2026-11-13 still carries the sign-in library's unused cookies,** until
+  it next signs in, asks for a reset or signs out, or until they run out
+  (400 days). New ones are no longer kept ("Done").
+- **Every run of the browser tests sends four real emails,** the
+  password-changed notices for the passwords it saves, to its own test
+  inboxes and through the same sender and the same daily number as
+  everyone's. A second Supabase project for tests ("Once Supabase is on
+  Pro and readable") would take them off production.
 - **No bot check** on sign-up, sign-in or reset, and sign-up can be called at
   Supabase directly, around the site and its firewall.
 - **The database is on Supabase's free tier:** it pauses after a week without
