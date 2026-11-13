@@ -5,7 +5,8 @@ import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
 import { MIN_PASSWORD, requestOrigin } from '@/lib/site/auth';
-import { RESET_COOKIE, codeDigits, waitSeconds } from '@/lib/site/reset';
+import { forgetLinkCookies } from '@/lib/site/link-cookies';
+import { RESET_COOKIE, RESET_EMAIL_HAS_CODE, codeDigits, waitSeconds } from '@/lib/site/reset';
 import { savePassword } from '@/lib/site/save-password';
 
 // Resetting a password, start to finish, on one address:
@@ -44,9 +45,10 @@ type Sent = 'sent' | 'capped' | 'busy' | 'failed' | { soon: number };
 
 async function send(email: string): Promise<Sent> {
   // None of what follows matters to the site's own email: its code and its
-  // link need nothing kept in the browser. It is about Supabase's default
-  // email, which goes out if the site's own is ever parked, and it is why a
-  // default email already in somebody's inbox still opens.
+  // link need nothing kept in the browser, and while that email is the one
+  // going out, what the library keeps is removed again below. It is about
+  // Supabase's default email, which goes out if the site's own is ever
+  // parked, and it is why that email's link opens.
   //
   // The link in Supabase's default email opens only with what the sign-in
   // library keeps in this browser when the email is asked for (a "verifier"
@@ -94,6 +96,11 @@ async function send(email: string): Promise<Sent> {
     // does not use it.
     redirectTo: `${await requestOrigin()}/auth/callback`,
   });
+  // The site's own email needs nothing kept in the browser, so what the
+  // library has just kept goes again in this same answer, whatever the
+  // service said. While Supabase's default email is the one going out it
+  // stays, exactly as described above.
+  if (RESET_EMAIL_HAS_CODE) forgetLinkCookies(await cookies());
   if (!error) return 'sent';
   if (error.code === 'over_email_send_rate_limit') {
     const seconds = waitSeconds(error.message);
@@ -163,7 +170,10 @@ export async function startOver() {
 // says what was wrong.
 async function finish(supabase: Awaited<ReturnType<typeof createClient>>, password: string): Promise<never> {
   const saved = await savePassword(supabase, password);
-  (await cookies()).delete(RESET_COOKIE);
+  const jar = await cookies();
+  jar.delete(RESET_COOKIE);
+  // And anything an ask left here before the site began removing it.
+  if (RESET_EMAIL_HAS_CODE) forgetLinkCookies(jar);
   revalidatePath('/', 'layout');
   redirect(saved === 'ok' ? CHANGED : `/account/password?error=${saved}`);
 }
