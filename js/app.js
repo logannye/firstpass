@@ -242,6 +242,13 @@
     return S1.footer && S1.footer.fmt ? S1.footer.fmt(seconds) : String(seconds);
   }
 
+  // The two ways off the last screen of an exam day. The day's report is on
+  // the dashboard and never on this screen, which shows no score, as on test
+  // day. The first is an ordinary link: the browser leaves the exam for it.
+  var SESSION_EXITS = '<div class="sessionActions">' +
+    '<a class="sessionPrimary" href="/dashboard">View your report</a>' +
+    '<button type="button" class="sessionSecondary" data-session-action="return">Return to Start Screen</button></div>';
+
   function sessionMarkup(snapshot) {
     var phase = snapshot.phase;
     var block = snapshot.block || {};
@@ -281,11 +288,12 @@
     if (phase === "completed") {
       return '<div class="sessionSheet sessionComplete"><p class="sessionEyebrow">Exam Session</p>' +
         '<h1>Examination Complete</h1><p class="sessionLead">All examination blocks have ended. ' +
-        'Exam Mode does not show a score or item-level feedback.</p>' +
-        '<button type="button" class="sessionPrimary" data-session-action="return">Return to Start Screen</button></div>';
+        'As on test day, no score is shown here.</p>' +
+        '<p class="sessionLead">Your report is on your dashboard.</p>' + SESSION_EXITS + '</div>';
     }
-    return '<div class="sessionSheet sessionComplete"><h1>Exam Session Ended</h1>' +
-      '<button type="button" class="sessionPrimary" data-session-action="return">Return to Start Screen</button></div>';
+    // A day the server ended early. No sentence promises a report, because a
+    // day ended in its first block has none; the dashboard says which it is.
+    return '<div class="sessionSheet sessionComplete"><h1>Exam Session Ended</h1>' + SESSION_EXITS + '</div>';
   }
 
   function renderSessionTimes(screen, snapshot, receivedAt) {
@@ -320,7 +328,9 @@
     screen.innerHTML = sessionMarkup(snapshot);
     screen.hidden = false;
     renderSessionTimes(screen, snapshot, receivedAt);
-    var first = screen.querySelector("button");
+    // The keyboard starts on the screen's first control: its one button, or
+    // on the last screen the link to the report.
+    var first = screen.querySelector("a[href], button");
     if (first) first.focus();
     if (["tutorial", "break", "block"].indexOf(snapshot.phase) === -1) return;
     sessionClock = root.setInterval(function () {

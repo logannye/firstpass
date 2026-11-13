@@ -1494,3 +1494,70 @@ test('a display preference survives starting another block', async () => {
   assert.ok(await page.evaluate(() => document.documentElement.classList.contains('white-on-black')),
     'and must still be applied to the document');
 });
+
+// --- the last screen of an exam day ---------------------------------------------
+//
+// An exam day ends as the real one does: the last screen says the examination
+// is complete and shows no score. What it has beside that is the way to the
+// day's report, which is on the dashboard and never on this screen
+// (docs/superpowers/specs/2026-11-13-exam-day-report-design.md).
+//
+// The stand-in server is made to answer that block 1 was the day's last, so
+// ending it ends the day. The screen that follows is the app's own.
+test('the last screen of an exam day shows no score, and its first control leads to the report', async () => {
+  await page.click('#beginExam');
+  await page.waitForSelector('.sessionTutorial');
+  await page.click('[data-session-action="finish-tutorial"]');
+  await page.waitForSelector('.ITSStemText');
+  await page.evaluate(() => {
+    const endBlock = S1.api.endBlock;
+    S1.api.endBlock = async (...args) => {
+      const out = await endBlock(...args);
+      out.session.phase = 'completed';
+      out.session.block.completed = out.session.block.total;
+      out.session.timing.phaseSecondsRemaining = 0;
+      return out;
+    };
+  });
+  await page.click('#EndBlock');
+  await page.click('#modal button[data-action="end"]');
+  await page.waitForSelector('.sessionComplete');
+
+  const text = (await page.textContent('.sessionComplete')).replace(/\s+/g, ' ');
+  assert.match(text, /Examination Complete/);
+  assert.match(text, /All examination blocks have ended\. As on test day, no score is shown here\./);
+  assert.match(text, /Your report is on your dashboard\./);
+  assert.doesNotMatch(text, /\d/, 'no number that could be read as a score');
+  assert.equal(await page.$('#blockEnded'), null, 'Exam Mode must not show Study Mode results');
+
+  const link = '.sessionComplete a[href="/dashboard"]';
+  assert.equal((await page.textContent(link)).trim(), 'View your report');
+  assert.equal(await page.isVisible(link), true);
+  assert.equal(await page.evaluate((sel) => document.activeElement === document.querySelector(sel), link), true,
+    'the way to the report is where the keyboard starts');
+  // A link the exam shell does not handle: the browser leaves the exam for the dashboard.
+  assert.equal(await page.getAttribute(link, 'data-session-action'), null);
+
+  await page.click('.sessionComplete [data-session-action="return"]');
+  await page.waitForSelector('#beginBlock');
+});
+
+// No screen ends a day early today, but the server can, and the exam shell has
+// a screen for it. It gets the same way to the report.
+test('a day that was ended early has the same way to its report', async () => {
+  await page.evaluate(() => S1.app.routeExamSession({
+    sessionId: '00000000-0000-4000-8000-000000000001', mode: 'exam', phase: 'abandoned', version: 4,
+    block: { index: 3, total: 14, size: 20, durationSeconds: 1800, secondsRemaining: 0, completed: 2 },
+    timing: {
+      serverNow: new Date().toISOString(), daySecondsRemaining: 0, phaseSecondsRemaining: 0,
+      tutorialSecondsRemaining: 0, breakSecondsRemaining: 0,
+    },
+  }, Date.now()));
+  await page.waitForSelector('.sessionComplete');
+
+  const text = (await page.textContent('.sessionComplete')).replace(/\s+/g, ' ');
+  assert.match(text, /Exam Session Ended/);
+  assert.doesNotMatch(text, /\d/, 'no number that could be read as a score');
+  assert.equal((await page.textContent('.sessionComplete a[href="/dashboard"]')).trim(), 'View your report');
+  assert.equal(await page.isVisible('.sessionComplete [data-session-action="return"]'), true);
+});
