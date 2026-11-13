@@ -16,8 +16,9 @@ and sign-in log had been read, and once more that day when the filter for
 the support address was made, pull request #43 was live, and the landing
 page's list of what firstpass is not was taken out, again that day when
 that change was live, the design for an exam-day report was written,
-and Logan approved it, and last that day when the report was built and
-its three pull requests were open.
+and Logan approved it, again that day when the report was built and
+its three pull requests were open, and last that day when the first two
+were merged and live and the third was ready.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -61,8 +62,9 @@ request).
   shortcomings. Each limit is still said on the page once, as a fact
   (`docs/POSITIONING.md`, "The site"). Two of the five are gaps in the
   product, no score after an exam day and no layout for a phone. The
-  first is built and waits in three pull requests ("Done"); the second
-  is the discussion after it.
+  first is built: two of its three pull requests are merged and the
+  report itself waits in #49 ("Done"); the second is the discussion
+  after it.
 - **The exam-day report shows totals only** (Logan, 2026-11-13): how many
   questions were right, for the day, for each block and by subject, and
   not the answer to each question.
@@ -535,8 +537,9 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       and the one other holds no exam day and no study block. The only
       exam day stored is a test account's, from 2026-09-03. So the report
       puts nobody's stored answers to a new use today.
-- [x] **C · The exam-day report is built, in three pull requests; none is
-      merged** (2026-11-13). This is the order they are merged in. **#47,
+- [x] **C · The exam-day report is built, in three pull requests**
+      (2026-11-13; for what is merged, see the next item). This is the
+      order they are merged in. **#47,
       the privacy page,** names the report as a use of stored answers.
       **#48, the rule** that a live question's right answer keeps its
       letter: a record of all 444 right answers (`data/right-answers.json`),
@@ -578,6 +581,35 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       never the real database (its reading of the live questions was checked
       read-only, 444 of them); nobody has sat a fourteen-block day for the
       report; and nothing of the three is on the live site.
+- [x] **L, C · The privacy page and the rule for right answers are merged
+      and live; the report is ready** (2026-11-13). Logan said to merge
+      both. #47 was merged at 20:49 UTC (`6b4eab4`) and #48 at 20:50
+      (`adf48f8`), each at the commit whose four checks had passed. The date
+      held: it was November 13 in UTC and in California, which is the date
+      the privacy page gives.
+      Read on `firstpassmd.com` after the deploy: the privacy page carries
+      the line that names the report, under "Effective November 13, 2026",
+      and the production gate passes, 15 of 15, two of them that the record
+      of right answers is not served under `/exam` or `/sample`. The checks
+      on `main` passed after both merges.
+      Then the report's branch. A test file was written first,
+      `test/unit/report-premises.test.mjs`: the record of right answers, its
+      check and its tests are there, every question in the bank has a
+      recorded right answer, and the privacy page names the report. Three of
+      its four tests failed on the branch as it was. `main` was merged in
+      with no conflict and they pass. On the result: 771 tests of 771 (unit
+      596 with the database, none skipped), the type check, the build, the
+      report's own test against the built site and the live database, 13 of
+      13, with no row left behind, and the asset test #48 changed, 12 of 12.
+      #49 is no longer a draft.
+      Counted again at 20:54 UTC, the same as at 18:55: 23 accounts, 22 of
+      them test accounts; the one other holds no exam day and no study
+      block; the only exam day stored is the test account's from 2026-09-03.
+      Not done: nothing of the report is on the live site; the test that
+      signs in and asks for the record (`test/web/exam-serves.test.mjs`) was
+      last run on #48's own branch and not on the merged result; the seed
+      tool has still not met the real database; nobody has sat a
+      fourteen-block day.
 - [x] **C · Supabase's advisors and sign-in log are read** (2026-11-13),
       in the dashboard, in Logan's browser. The desktop app's connection
       still reaches only his other organisation, so it was not used.
@@ -656,14 +688,11 @@ In the order that unblocks the most.
       an outside mailbox is the one thing not tried. Not from the same
       Gmail address: Gmail keeps a forwarded copy of a message you sent
       yourself out of the inbox.
-- [ ] **L · Merge, or send back, the three pull requests of the exam-day
-      report,** in this order: #47, the privacy page; #48, the rule that
-      keeps a question's right answer where it is; then #49, the report,
-      which is a draft until the first two are in. The privacy page's date
-      must be the day it is merged: if that day is not November 13, 2026,
-      Claude changes `LEGAL.effective` first. Once the report is live, open
-      one report on the site, signed in: nobody else can sign in to
-      production.
+- [ ] **L · Merge, or send back, #49, the exam-day report.** The two before
+      it are in ("Done"). Its description says where the exam's last screen
+      departs from the design's words; say if you want the one wording
+      instead. Once the report is live, open one report on the site, signed
+      in: nobody else can sign in to production.
 - [ ] **L · Then: what a phone gets.** The landing page no longer answers
       it as a question. What the product does today is under "Not
       infrastructure, but a visitor will notice".
@@ -706,16 +735,14 @@ In the order that unblocks the most.
 
 ### Now
 
-- [ ] **C · Once #47 and #48 are merged, bring the report up to `main` and
-      mark it ready.** Merge `main` into `exam/day-report`. This file
-      conflicts there in one entry, "An exam day ends without a score",
-      under "Not infrastructure, but a visitor will notice": take the report
-      branch's wording, keep the two entries after it, and put the sentence
-      about repeated questions in the present tense, since the report counts
-      them. Add a test that the record of right answers and its test are
-      there. Run everything again, count again who holds an exam day (see
-      "Done"), and ask for the merge. Once it is live, read the landing page
-      and the test-day guide on the domain and run the production gate.
+- [ ] **C · Once #49 is merged, read it on the domain.** The landing page
+      and the test-day guide, which no longer say an exam day has no score,
+      and the production gate. This file and #49 both rewrite one entry, "An
+      exam day ends without a score", under "Not infrastructure, but a
+      visitor will notice". Whichever of this pull request (#45) and #49 is
+      merged second conflicts there: take the report branch's wording, keep
+      the two entries after it, and put the sentence about repeated
+      questions in the present tense, since the report counts them.
 - [ ] **C · Sign-in attempts counted so that a crowd is not refused,
       before anything is announced to a room.** Measured in "Done": each
       limit of 30 per five minutes is shared by every visitor, because
@@ -957,8 +984,8 @@ back on (see "Once the vendor accounts exist").
   exam day is saved as it is given, block by block, and the right answers
   are in the database, so a report can be made afterwards from what is
   already stored (read in the code on 2026-11-13). That report is built and
-  waits in pull request #49; until it is merged the site is as this entry
-  says.
+  waits in pull request #49, which is ready; until it is merged the site is
+  as this entry says.
 - An exam day cannot be ended early. The exam screen has no control for
   it, opening the exam goes straight back into the running day, and the
   server refuses a study block while a day runs. A student who stops
