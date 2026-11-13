@@ -161,8 +161,9 @@ const sections: GuideSection[] = [
         </p>
         <h3>Search</h3>
         <p>
-          Type a name into the search box and the matches are highlighted in the table. Search looks for
-          the exact text you type. If an abbreviation finds nothing, type the full name.
+          Type a name into the search box and the matches are highlighted in the table. Search finds text
+          as it is printed there. It does not know other names for the same thing, so if an abbreviation
+          finds nothing, type the full name.
         </p>
         <h3>Both unit systems</h3>
         <p>

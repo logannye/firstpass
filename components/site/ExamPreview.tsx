@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { UNANSWERED, chooseAnswer, toggleStrikeout } from '@/lib/site/preview-answer';
 
 // A working sample of the exam screen for the landing page. The question is
 // written for this page and is not in the bank; nothing here reveals a key,
@@ -53,8 +54,9 @@ export function ExamPreview({ total = 40, block = '1 of 1', blockSeconds = 49 * 
   blockSeconds?: number;
   daySeconds?: number;
 }) {
-  const [chosen, setChosen] = useState<string | null>(null);
-  const [struck, setStruck] = useState<string[]>([]);
+  // The answer and the strikeouts change together, by the exam's rule: the
+  // chosen answer is never struck out (lib/site/preview-answer.ts).
+  const [answer, setAnswer] = useState(UNANSWERED);
   const [marked, setMarked] = useState(false);
   const [seconds, setSeconds] = useState(blockSeconds);
 
@@ -63,11 +65,6 @@ export function ExamPreview({ total = 40, block = '1 of 1', blockSeconds = 49 * 
     return () => clearInterval(id);
   }, []);
 
-  const toggleStrike = (letter: string) => {
-    setStruck((prev) => (prev.includes(letter) ? prev.filter((l) => l !== letter) : [...prev, letter]));
-    if (chosen === letter) setChosen(null);
-  };
-
   return (
     <div className="xp">
       <div className="xp-rail" aria-hidden="true">
@@ -75,7 +72,7 @@ export function ExamPreview({ total = 40, block = '1 of 1', blockSeconds = 49 * 
         <ol>
           {Array.from({ length: total }, (_, i) => {
             const n = i + 1;
-            const answered = n < ITEM || (n === ITEM && chosen !== null);
+            const answered = n < ITEM || (n === ITEM && answer.chosen !== null);
             const flagged = n === MARKED_BEFORE || (n === ITEM && marked);
             return (
               <li key={n} data-current={n === ITEM}>
@@ -148,16 +145,17 @@ export function ExamPreview({ total = 40, block = '1 of 1', blockSeconds = 49 * 
         <fieldset className="xp-options">
           <legend className="sr-only">Sample question: choose one answer</legend>
           {OPTIONS.map(([letter, text]) => {
-            const isStruck = struck.includes(letter);
+            const isStruck = answer.struck.includes(letter);
             return (
               <div key={letter} className="xp-option" data-struck={isStruck}>
                 <label>
+                  {/* Never switched off: on the exam a struck-out answer can
+                      still be chosen, and choosing it removes the strikeout. */}
                   <input
                     type="radio"
                     name="xp-answer"
-                    checked={chosen === letter}
-                    disabled={isStruck}
-                    onChange={() => setChosen(letter)}
+                    checked={answer.chosen === letter}
+                    onChange={() => setAnswer((a) => chooseAnswer(a, letter))}
                   />
                   <span className="xp-text">{letter}. {text}</span>
                 </label>
@@ -166,7 +164,7 @@ export function ExamPreview({ total = 40, block = '1 of 1', blockSeconds = 49 * 
                   className="xp-strike"
                   aria-pressed={isStruck}
                   aria-label={`Strike out option ${letter}`}
-                  onClick={() => toggleStrike(letter)}
+                  onClick={() => setAnswer((a) => toggleStrikeout(a, letter))}
                 >
                   ab
                 </button>
