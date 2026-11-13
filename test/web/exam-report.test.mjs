@@ -11,6 +11,7 @@
 // It sends no email, and it removes every row it writes.
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
 import { BASE } from './server.mjs';
 import { sessionFor, userIdFor, forgetHistory, haveEnv } from './session.mjs';
 import { LABELS } from '../../lib/exam/report-labels.ts';
@@ -113,6 +114,7 @@ before(async () => {
   // The finished day. Two blocks opened of fourteen.
   const [finished] = await insert('exam_sessions', [finishedDay(owner, start)]);
   fixture.finishedId = finished.id;
+  fixture.finishedStart = new Date(start);
   const b1Start = start + 5 * MIN;                         // the whole five-minute tutorial
   const b1End = b1Start + 28 * MIN + 10 * 1000;            // closed by the student at 28:10
   const b2Start = b1End + 6 * MIN;                         // a six-minute break
@@ -165,6 +167,7 @@ before(async () => {
     phase_deadline_at: new Date(now + 25 * MIN).toISOString(),
   })]);
   fixture.runningId = running.id;
+  fixture.runningDeadline = new Date(now + 25 * MIN);
   const runningQs = bank.slice(60, 80);
   const [r1] = await insert('blocks', [examBlock(owner, running.id, 1, runningQs.map((q) => q.id),
     runningStart + 5 * MIN, runningStart + 33 * MIN)]);
@@ -176,6 +179,10 @@ after(async () => {
   await forgetHistory(OWNER);
   await forgetHistory(OTHER);
 });
+
+let browser;
+before(async () => { browser = await chromium.launch(); });
+after(async () => { await browser.close(); });
 
 test('signed out, a report leads to the sign-in page', { skip }, async () => {
   const res = await get(`/dashboard/exam-days/${fixture.finishedId}`);
@@ -311,4 +318,40 @@ test('an account with no exam day is told where its reports will be', { skip }, 
   assert.equal(res.status, 200);
   assert.ok(text.includes('Your exam-day reports appear here.'), text.slice(0, 600));
   assert.ok(!text.includes('most recent exam days'), text.slice(0, 600));
+});
+
+// The report is the first page of the site made to be read on a phone. And a
+// date is the reader's, not the server's: the HTML says it in UTC, and the
+// page replaces it once it is live in the browser.
+test('in a browser: a phone is not scrolled sideways, the block table stacks, and times are the reader\'s own', { skip }, async () => {
+  const zone = 'America/Los_Angeles';
+  const said = (date, options) => new Intl.DateTimeFormat('en-US', { ...options, timeZone: zone }).format(date).replace(/\u202f/g, ' ');
+  const theDate = said(fixture.finishedStart, { year: 'numeric', month: 'long', day: 'numeric' });
+  const theTime = said(fixture.runningDeadline, { hour: 'numeric', minute: '2-digit' });
+
+  for (const [width, row, cell] of [[375, 'block', 'flex'], [1280, 'table-row', 'table-cell']]) {
+    const context = await browser.newContext({ viewport: { width, height: 812 }, timezoneId: zone, locale: 'en-US' });
+    await context.addCookies(fixture.ownerCookie.split('; ').map((pair) => {
+      const at = pair.indexOf('=');
+      return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
+    }));
+    const page = await context.newPage();
+    const sideways = () => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    try {
+      await page.goto(`${BASE}/dashboard`);
+      await page.waitForFunction(() => !document.querySelector('main').innerText.includes('UTC'));
+      assert.ok((await page.innerText('main')).includes(`on the clock until ${theTime}.`), `the running day's clock time is not ${theTime} at ${width}px`);
+      assert.ok((await page.innerText('main')).includes(theDate), `the finished day's date is not ${theDate}`);
+      assert.equal(await sideways(), 0, `the dashboard scrolls sideways at ${width}px`);
+
+      await page.click(`a[href="/dashboard/exam-days/${fixture.finishedId}"]`);
+      await page.waitForURL(`${BASE}/dashboard/exam-days/${fixture.finishedId}`);
+      await page.waitForFunction((date) => document.querySelector('h1').innerText.includes(date), theDate);
+      assert.equal((await page.innerText('h1')).replace(/\s+/g, ' ').trim(), `Exam day, ${theDate}`);
+      assert.equal(await sideways(), 0, `the report scrolls sideways at ${width}px`);
+      assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('tbody tr')).display), row);
+      assert.equal(await page.evaluate(() => getComputedStyle(document.querySelector('tbody td')).display), cell);
+      assert.match(await page.getAttribute('meta[name="robots"]', 'content'), /noindex/);
+    } finally { await context.close(); }
+  }
 });

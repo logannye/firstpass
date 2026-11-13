@@ -19,7 +19,7 @@ const rowLink = 'whitespace-nowrap font-semibold text-chrome underline-offset-4 
 function ExamDayRow({ day }: { day: DayListRow }) {
   const dateId = `exam-day-${day.id}`;
   return (
-    <li className="grid gap-x-8 gap-y-1 border-t border-rule py-4 last:border-b sm:grid-cols-[11rem_minmax(0,1fr)_auto] sm:items-baseline">
+    <li className="grid gap-x-8 gap-y-1 border-t border-rule py-4 sm:grid-cols-[11rem_minmax(0,1fr)_auto] sm:items-baseline">
       <span id={dateId} className="font-semibold text-ink">
         <LocalTime iso={day.startedAt} kind="date" />
       </span>
@@ -127,7 +127,7 @@ export default async function Dashboard({
             <p className="mt-3 leading-relaxed text-muted">Your exam-day reports appear here.</p>
           )}
           {examDays !== null && examDays.days.length > 0 && (
-            <ul className="mt-5 max-w-[56rem]">
+            <ul className="mt-5">
               {examDays.days.map((day) => <ExamDayRow key={day.id} day={day} />)}
             </ul>
           )}

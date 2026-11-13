@@ -22,7 +22,7 @@ export const metadata: Metadata = { title: 'Exam-day report', robots: { index: f
 // Every word of the report is in this file. The numbers and what they mean
 // are in lib/exam/report-core.ts, rule by rule.
 
-const sentence = 'max-w-[62ch] leading-relaxed';
+const sentence = 'max-w-[62ch] text-pretty leading-relaxed';
 const sectionTitle = 'font-display text-[1.75rem] font-medium leading-tight tracking-[-0.01em] text-ink';
 const headCell = 'pb-2 pr-6 text-sm font-semibold text-muted last:pr-0';
 // Under the `sm` width a table row is a small stack: the block's number, then
@@ -76,7 +76,7 @@ function Head({ report }: { report: ExamDayReport }) {
       </div>
 
       {repeats && (
-        <div className="mt-8 max-w-[62ch] border-l-2 border-rule pl-4 text-lg leading-relaxed text-ink">
+        <div className="mt-8 max-w-[62ch] text-pretty border-l-2 border-rule pl-4 text-lg leading-relaxed text-ink">
           <p>
             {repeats.seenBefore === total.given
               ? 'You had been given every one of these questions before.'
@@ -240,7 +240,7 @@ export default async function ExamDayReportPage({ params }: { params: Promise<{ 
             Back to your dashboard
           </Link>
         </p>
-        <h1 className="mt-6 font-display text-[2rem] font-medium leading-[1.1] tracking-[-0.015em] text-muted sm:text-[2.5rem]">
+        <h1 className="mt-6 font-display text-[1.625rem] font-medium leading-[1.15] tracking-[-0.01em] text-muted sm:text-[2rem]">
           Exam day, <LocalTime iso={report.startedAt} kind="date" />
         </h1>
 
