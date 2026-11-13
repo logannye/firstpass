@@ -178,3 +178,44 @@ test('the README opens with what firstpass is, who it is for, and where the clai
     assert.doesNotMatch(claims, pattern, `the README's opening has ${what}`);
   }
 });
+
+// Until the exam-day report, three pages said an exam day on firstpass ends
+// without a score, and that was the whole of it. It still ends on a screen
+// with no score, as the real day does. What those sentences may no longer
+// say is that there is none: the day's report is on the dashboard when the
+// day is over (docs/superpowers/specs/2026-11-13-exam-day-report-design.md).
+const flat = (src) => src.replace(/\s+/g, ' ');
+
+test('no page says an exam day on firstpass has no score, now that it has a report', () => {
+  const landing = flat(read('app/page.tsx'));
+  const dashboard = flat(read('app/dashboard/page.tsx'));
+  const guide = flat(read('app/step-1-test-day/page.tsx'));
+
+  for (const [file, src] of [['app/page.tsx', landing], ['app/dashboard/page.tsx', dashboard]]) {
+    assert.doesNotMatch(src, /without a score|no score at the end/, file);
+  }
+  assert.match(landing, /the day ends the way the real one does, with no score on the last screen\. When the day is over, your dashboard has its report: how many you got right, block by block and subject by subject, and how you used the clock\./);
+  assert.match(dashboard, /Eight hours on the clock\. The last screen shows no score, as on the real exam, and the day&rsquo;s report is here when it is over\./);
+
+  // The guide to the real test day says twice that the real day gives no
+  // score: in its opening line, and where it describes the last screen. Both
+  // are about the exam and both stay. Its one paragraph about firstpass is
+  // the one that changes.
+  assert.match(guide, /and no score at the end\. Here is how the day runs/, 'the guide no longer opens with the real day');
+  assert.match(guide, /There is no score on that screen\. Step 1 is reported as pass or fail/);
+  const aboutFirstpass = guide.match(/Exam day on firstpass runs this format in full:.*?An account is free/);
+  assert.ok(aboutFirstpass, 'the guide has no paragraph about an exam day on firstpass');
+  assert.doesNotMatch(aboutFirstpass[0], /without a score|no score at the end/);
+  assert.match(aboutFirstpass[0], /eight hours on the clock, and a last screen with no score on it\. When the day is over, your dashboard has its report\. Run it once on a free day/);
+});
+
+// The report shows a percent, and a percent after a practice exam is the
+// number a student most wants to read as a forecast. The page says once what
+// the number is and is not, and nowhere else uses a word of that kind
+// ("No promise of a result" in docs/POSITIONING.md).
+test('the report promises no result: the words appear only in the sentence that says what the number is', () => {
+  const reportPage = flat(read('app/dashboard/exam-days/[id]/page.tsx'));
+  const sentence = 'It is not a predicted Step 1 result.';
+  assert.equal(reportPage.split(sentence).length - 1, 1, 'the report says once that its number is not a predicted result');
+  assert.doesNotMatch(reportPage.replace(sentence, ''), /pass|fail|predict/i);
+});

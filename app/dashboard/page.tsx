@@ -141,7 +141,8 @@ export default async function Dashboard({
             <dt className="text-lg font-semibold text-ink">Exam day</dt>
             <dd className="mt-1.5 max-w-[46ch] leading-relaxed text-muted">
               Fourteen 30-minute blocks of 20 questions, an optional tutorial and 55 minutes of break time.
-              Eight hours on the clock, and no score at the end, as on the real exam.
+              Eight hours on the clock. The last screen shows no score, as on the real exam, and the
+              day&rsquo;s report is here when it is over.
             </dd>
           </div>
           <div>

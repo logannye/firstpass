@@ -20,7 +20,9 @@ There are two ways to use it.
 - **An exam day.** The whole day in the current format: an optional
   five-minute tutorial, fourteen 30-minute blocks of 20 questions, 55 minutes
   of break time to spend between blocks, and eight hours on the clock. It ends
-  the way the exam does, without a score.
+  the way the exam does, on a screen with no score. When the day is over, the
+  dashboard has its report: how many questions were right, block by block and
+  subject by subject, and how the clock was used.
 
 A five-question sample block at
 [firstpassmd.com/sample](https://firstpassmd.com/sample) opens the whole
@@ -81,8 +83,8 @@ by, or produced by the FSMB or the NBME.
 
 - **Not the exam's questions.** "Exact" is about the screen, the tools, the
   clock and the schedule. Every question is original.
-- **Not a score or a promise.** An exam day ends without a score, and nothing
-  here predicts a result on the exam.
+- **Not a promise.** An exam day's report gives the percent correct on that
+  day's questions. Nothing here predicts a result on the exam.
 - **Not a question bank.** There are no answer explanations, and the bank is
   smaller than a commercial one.
 - **Not a test center.** There is no check-in and no proctor, and a web page
@@ -381,9 +383,10 @@ driver does not and dropped rules it draws.
 ## What works
 
 Exam Mode (tutorial, 14 blocks, authorized breaks, authoritative eight-hour
-deadline, resume by phase, no scoring) · Study Mode (10/20/30/40 items and
-end-of-block score with the answer key) · a public five-question sample block
-at `/sample` · item/rail navigation · letter-key answers · Mark
+deadline, resume by phase, no scoring) · a report of each exam day on the
+dashboard once the day is over (totals only) · Study Mode (10/20/30/40 items
+and end-of-block score with the answer key) · a public five-question sample
+block at `/sample` · item/rail navigation · letter-key answers · Mark
 Question · button or right-click strikeout, cleared when the option is chosen
 · persistent highlights · per-item notes · structured prose, tables, and charts
 · draggable image/audio/video gallery with Invert/Contrast/Zoom · Lab Values
@@ -591,6 +594,51 @@ start screen shows that sentence; it does not report a lost connection.
 An account is deleted by its owner at `/account/delete`, after typing its
 email address. The action deletes the sign-in record, and the database's own
 rules delete every block, answer and exam day with it.
+
+## The report after an exam day
+
+Exam Mode's last screen shows no score, as the exam's does, and links to the
+dashboard. The dashboard lists the account's exam days, newest first, and a
+day that is over has a report at `/dashboard/exam-days/<id>`: how many
+questions were correct for the day, for each block, and by system, discipline
+and physician task; how many of the questions the student had been given
+before; and how the clock was used. It is totals only. No question, answer or
+key is on either page or in anything they send, and a day that is still
+running shows no count anywhere.
+
+Nothing is stored for the report. It is worked out, each time it is opened,
+from the day, its blocks, the answers given and each question's key and tags.
+
+- `lib/exam/report-core.ts` holds every rule, numbered as in the design
+  (`docs/superpowers/specs/2026-11-13-exam-day-report-design.md`), with no
+  database and no clock in it. `test/unit/report-core.test.mjs` holds each
+  rule against a day built by hand.
+- `lib/exam/report.ts` reads the rows. It uses the service role, which can
+  read every account's rows and the key, so the page asks the sign-in service
+  who is signed in first and every query carries that id.
+- `lib/exam/report-words.ts` and `lib/exam/report-labels.ts` turn lengths of
+  time, block numbers and the subjects' keys into words. Dates and times are
+  shown in the reader's own zone by `components/site/LocalTime.tsx`.
+- The pages are `app/dashboard/page.tsx` and
+  `app/dashboard/exam-days/[id]/page.tsx`. Every word of the report is in the
+  second.
+
+Two things keep an old answer comparable with today's key. Days that began
+before `REPORTS_START` in `lib/exam/report-core.ts` have no report: the first
+questions were rewritten under their old numbers before that date. And from
+that date on, a question that is live keeps its right answer at its letter.
+
+`test/web/exam-report.test.mjs` reads both pages from the built site against
+the live database, as two accounts of its own: what a finished day shows, that
+no question id, stem or right answer is in either response, that another
+account, a running day and an unknown address get a 404, and that a phone is
+not scrolled sideways. It sends no email and removes its rows, so it can be
+run alone:
+
+```bash
+npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
+  --test-global-setup=./test/web/global-setup.mjs --test test/web/exam-report.test.mjs
+```
 
 ## Resetting a password
 

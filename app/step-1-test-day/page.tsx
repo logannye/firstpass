@@ -224,8 +224,9 @@ const sections: GuideSection[] = [
         <p>
           Exam day on firstpass runs this format in full: the optional tutorial, fourteen 30-minute blocks
           of 20 questions, 55 minutes of break time that grows when you finish early, eight hours on the
-          clock, and no score at the end. Run it once on a free day and you will know how long eight hours
-          feels, when you want to eat, and how you like to spend your breaks.{' '}
+          clock, and a last screen with no score on it. When the day is over, your dashboard has its
+          report. Run it once on a free day and you will know how long eight hours feels, when you want to
+          eat, and how you like to spend your breaks.{' '}
           <Link href="/signup">An account is free</Link>.
         </p>
         <h3>The exam&rsquo;s own practice materials</h3>
