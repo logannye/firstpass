@@ -437,6 +437,15 @@ request that added them lists the source of each one; a new statement gets
 the same check or is left out. `test/unit/guides.test.mjs` holds the pages to
 the positioning's limits and the example day to the exam day's own numbers.
 
+The landing page and `/step-1-exam-screen` both show a working sample of the
+exam screen, `components/site/ExamPreview.tsx`, and invite the visitor to
+choose an answer and strike one out. The sample keeps the exam's rule that the
+chosen answer is never struck out: choosing a struck-out answer removes its
+strikeout, and the strikeout button does nothing on the answer that is chosen.
+The rule is in `lib/site/preview-answer.ts`, which also says where it was read
+and tried. `test/unit/preview-answer.test.mjs` holds the rule, and
+`test/web/exam-preview.test.mjs` drives the sample on both pages in a browser.
+
 An account is made on the landing page itself: the sign-up form
 (`app/signup/SignupForm.tsx`) is in the first screen, and `/signup` shows the
 same form on its own. `test/web/landing-signup.test.mjs` creates an account
