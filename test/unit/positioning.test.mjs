@@ -209,6 +209,15 @@ test('no page says an exam day on firstpass has no score, now that it has a repo
   assert.match(aboutFirstpass[0], /eight hours on the clock, and a last screen with no score on it\. When the day is over, your dashboard has its report\. Run it once on a free day/);
 });
 
+// Within one exam day no question is given twice. On another day it can come
+// back, and the report counts those ("seen before", rule 11 of the design). So
+// the landing page's claim stops at the day.
+test('the landing page says no question repeats within the day, and promises no more than that', () => {
+  const landing = flat(read('app/page.tsx'));
+  assert.match(landing, /on the same clock\. No question repeats within the day, your place is saved/);
+  assert.doesNotMatch(landing, /No question repeats(?! within the day)/);
+});
+
 // The report shows a percent, and a percent after a practice exam is the
 // number a student most wants to read as a forecast. The page says once what
 // the number is and is not, and nowhere else uses a word of that kind

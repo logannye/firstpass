@@ -606,6 +606,18 @@ before; and how the clock was used. It is totals only. No question, answer or
 key is on either page or in anything they send, and a day that is still
 running shows no count anywhere.
 
+A day has a report once it is over and one of its blocks was opened and
+closed. A day's clock can run out with the exam closed and no block opened,
+and such a day is listed with no report. So the last screen says "Your report
+is on your dashboard" only in the page that loaded a block of that day itself.
+For a day it finds already over, and for a day the server ended early, it
+says the day is on the dashboard and promises nothing more (`sessionMarkup()`
+in `js/app.js`).
+
+A stored day says it is running until something reads it. Both pages bring a
+day up to date before they say anything about it, as `GET /api/exam-session`
+does, so the first request after a day's time ran out finds a finished day.
+
 Nothing is stored for the report. It is worked out, each time it is opened,
 from the day, its blocks, the answers given and each question's key and tags.
 
@@ -616,9 +628,15 @@ from the day, its blocks, the answers given and each question's key and tags.
 - `lib/exam/report.ts` reads the rows. It uses the service role, which can
   read every account's rows and the key, so the page asks the sign-in service
   who is signed in first and every query carries that id.
+- `lib/exam/db.ts` gives every request of that client a signal of its own.
+  While a page is rendered, Next.js hands two identical reads one answer, and
+  a day that was just brought up to date has to be read again from the
+  database. `test/unit/db-client.test.mjs` holds it.
 - `lib/exam/report-words.ts` and `lib/exam/report-labels.ts` turn lengths of
   time, block numbers and the subjects' keys into words. Dates and times are
-  shown in the reader's own zone by `components/site/LocalTime.tsx`.
+  shown in the reader's own zone by `components/site/LocalTime.tsx`. The
+  server cannot know that zone, so what it sends says UTC and is labelled UTC
+  until the page is live.
 - The pages are `app/dashboard/page.tsx` and
   `app/dashboard/exam-days/[id]/page.tsx`. Every word of the report is in the
   second.
@@ -631,9 +649,10 @@ that date on, a question that is live keeps its right answer at its letter.
 `test/web/exam-report.test.mjs` reads both pages from the built site against
 the live database, as two accounts of its own: what a finished day shows, that
 no question id, stem or right answer is in either response, that another
-account, a running day and an unknown address get a 404, and that a phone is
-not scrolled sideways. It sends no email and removes its rows, so it can be
-run alone:
+account, a running day and an unknown address get a 404, that a day left
+running when its time ran out is finished by the first request for it, and
+that a phone is not scrolled sideways. It sends no email and removes its rows,
+so it can be run alone:
 
 ```bash
 npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
