@@ -519,7 +519,7 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       product does not use that storage for the exam: in production the
       session is in the database. The fix, keeping the stand-in's state
       in the test process, is its own pull request, #46, from another
-      session; it is open.
+      session; it was merged later that day (see the entry for it below).
 - [x] **L · The design for the exam-day report is approved as written**
       (2026-11-13). See "Decisions made".
 - [x] **C · The design for the exam-day report is checked against the
@@ -638,6 +638,15 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       the exam's last screen was not read there either, because the exam is
       served only to a signed-in visitor. Only Logan can sign in to
       production, and it is under "Logan, next".
+- [x] **L, C · The fix for the test that failed on a reload is merged**
+      (2026-11-13). Logan said to merge #46 after it had failed three times
+      around the report's merge. It changes two test files and nothing the
+      site serves: the stand-in server's state is kept in the test process
+      and no longer in the page's storage. Before the merge, the whole suite
+      was run here on `main` with #46 merged in: 773 of 773, the launcher
+      flow 60 of 60. Merged at 21:08 UTC (`542703b`) at the commit whose
+      four checks had passed. Not shown: that the failure is gone. It was
+      rare before today, so only time on the hosted runners will say.
 - [x] **C · Supabase's advisors and sign-in log are read** (2026-11-13),
       in the dashboard, in Logan's browser. The desktop app's connection
       still reaches only his other organisation, so it was not used.
@@ -764,9 +773,6 @@ In the order that unblocks the most.
 
 ### Now
 
-- [ ] **C · Ask for #46 to be merged before the next pull request that runs
-      the launcher flow.** Its test of a reload failed three times in ten
-      minutes on 2026-11-13 ("Done", the report's merge).
 - [ ] **C · Sign-in attempts counted so that a crowd is not refused,
       before anything is announced to a room.** Measured in "Done": each
       limit of 30 per five minutes is shared by every visitor, because
