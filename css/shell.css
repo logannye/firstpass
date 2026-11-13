@@ -326,15 +326,18 @@ html.white-on-black #block, html.white-on-black #Day { color: var(--dark-accent)
    #ff6/.warning-on-the-span rule, which never appears in the driver's own
    CSS): the state class lands on #Clock as bwarning/dwarning, the color is
    red, and it flashes rather than just changing weight. font-weight:700 is
-   deliberately not added — not found in the driver's rule either. */
+   deliberately not added — not found in the driver's rule either.
+   WHEN: under one minute on that clock, measured on the driver (js/footer.js). */
 #Clock.bwarning .timeA,
 #Clock.dwarning .timeB { color: red; animation: flash 4s linear infinite; }
 @keyframes flash { 0%, 50%, 100% { opacity: 1; } 25%, 75% { opacity: 0; } }
 
 /* Task 5 debt, closed here: reference/itd-dom.html:541 has a hidden
    .timeOverviewWarning triangle inside #TimerDiv, revealed by
-   reference/itd-inline.css:2801-2809 when #TimerDiv carries .warning
-   (js/footer.js toggles that class whenever either clock is warning).
+   reference/itd-inline.css:2801-2809 when #TimerDiv carries .warning.
+   The driver sets that class for a block with reduced time (break time
+   overdrawn) and not for a low clock; this build has no such state, so
+   nothing sets it and the triangle stays hidden (js/footer.js).
    Hidden by default — the driver ships it `style="display:none"` inline;
    we do the equivalent in the stylesheet so the !important rule below can
    override it. Rules below are verbatim from the driver. */

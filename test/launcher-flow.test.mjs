@@ -112,6 +112,722 @@ test('Exam Mode runs tutorial → timed block → authorized break → next bloc
   assert.equal(await page.textContent('.BlockQuestionNumber'), 'Block: 2 of 14');
 });
 
+// --- striking out and answering ----------------------------------------------
+//
+// The USMLE Step 1 tutorial states that choosing a struck-out option removes
+// its strikeout. Measured on the driver itself on 2026-11-12 (docs/FINDINGS.md):
+// that holds for every way of choosing (the radio, the option's letter key, a
+// click on its text), the other struck options stay struck, and the strikeout
+// button and the right-click do nothing on the answer that is chosen. The unit
+// tests hold the rule in js/state.js; this drives the page, where a rule kept
+// in state and never painted would leave the row crossed out.
+test('a struck-out option that is chosen loses its strikeout, and the chosen answer cannot be struck out', async () => {
+  await page.evaluate(() => S1.app.begin(10));
+  await page.waitForSelector('.ITSStemText');
+  const row = (letter) => `#itemBody .its-item-tr[data-letter="${letter}"]`;
+  const read = () => page.evaluate(() => {
+    const q = S1.state.current(), s = S1.state.get();
+    const out = { answer: s.answers[q.id] || null, kept: (s.strikeouts[q.id] || []).slice().sort().join(''), struck: '', pressed: '', crossed: '', chosen: '' };
+    document.querySelectorAll('#itemBody .its-item-tr').forEach((r) => {
+      const letter = r.dataset.letter;
+      if (r.classList.contains('struck')) out.struck += letter;
+      if (r.querySelector('.strikeout-btn').getAttribute('aria-pressed') === 'true') out.pressed += letter;
+      if (getComputedStyle(r.querySelector('.ITSMCOptionText')).textDecorationLine === 'line-through') out.crossed += letter;
+      if (r.querySelector('.ITSMCOptionMarker').checked) out.chosen += letter;
+    });
+    return out;
+  });
+  const all = (letters, answer) => ({ answer, kept: letters, struck: letters, pressed: letters, crossed: letters, chosen: answer || '' });
+  await page.evaluate(() => { window.__stemBefore = document.querySelector('.ITSStemText'); });
+
+  for (const letter of ['A', 'B', 'C']) await page.click(row(letter) + ' .strikeout-btn');
+  assert.deepEqual(await read(), all('ABC', null), 'setup: three options struck out, none chosen');
+
+  await page.click(row('A') + ' .ITSMCOptionMarker');
+  assert.deepEqual(await read(), all('BC', 'A'), 'chosen by its radio: A is no longer struck out, B and C still are');
+
+  await page.keyboard.press('b');
+  assert.deepEqual(await read(), all('C', 'B'), 'chosen by its letter key: B is no longer struck out');
+
+  await page.click(row('C') + ' .ITSMCOptionText');
+  assert.deepEqual(await read(), all('', 'C'), 'chosen by a click on its text: C is no longer struck out');
+
+  await page.click(row('C') + ' .strikeout-btn');
+  assert.deepEqual(await read(), all('', 'C'), 'the strikeout button does nothing on the chosen answer');
+  await page.click(row('C') + ' .ITSMCOptionText', { button: 'right' });
+  assert.deepEqual(await read(), all('', 'C'), 'nor does a right-click on it');
+
+  await page.click(row('A') + ' .strikeout-btn');
+  await page.click(row('D') + ' .ITSMCOptionText', { button: 'right' });
+  assert.deepEqual(await read(), all('AD', 'C'), 'options that are not the answer are struck out as before');
+  await page.click(row('D') + ' .strikeout-btn');
+  assert.deepEqual(await read(), all('A', 'C'), 'and un-struck as before');
+
+  assert.equal(await page.evaluate(() => document.querySelector('.ITSStemText') === window.__stemBefore), true,
+    'none of this may rebuild the item: that would drop highlights and scroll position');
+});
+
+// --- the inactivity timeout ---------------------------------------------------
+//
+// The USMLE Step 1 tutorial states the rule (five minutes with no activity
+// puts up the unauthorized-break screen; a warning comes 30 seconds before).
+// The numbers and the look are the driver's own, read and exercised on
+// 2026-11-12 (docs/FINDINGS.md). test/unit/inactivity.test.mjs holds the
+// arithmetic; these drive the page, with the page's own one-second clock doing
+// the asking, because a perfect state machine that nothing calls passes every
+// unit test. Time is Playwright's: the page's Date and timers are advanced by
+// hand, so 4½ minutes take a moment and land on the same tick every run.
+
+async function examBlockOnAHeldClock(stubOptions) {
+  await page.clock.install();
+  // The stub is an init script, and a later one wins: this is how a test gets
+  // an exam day short enough to run down inside one block.
+  if (stubOptions) await installApiStub(page, stubOptions);
+  await page.reload();
+  await page.waitForSelector('#beginBlock');
+  await page.click('#beginExam');
+  await page.waitForSelector('.sessionTutorial');
+  await page.click('[data-session-action="finish-tutorial"]');
+  await page.waitForSelector('.ITSStemText');
+  await page.clock.pauseAt(await page.evaluate(() => Date.now() + 1000));
+  // One press on the question text: the five minutes start from this instant.
+  await page.click('.ITSStemText');
+}
+
+const idleScreen = () => page.evaluate(() => {
+  const box = document.getElementById('inactivityWarning');
+  const up = !!box && !box.hidden && getComputedStyle(box).display !== 'none';
+  return {
+    warning: up,
+    seconds: up ? Number(document.getElementById('inactivitySeconds').textContent) : null,
+    modal: S1.modals.isOpen() ? S1.modals.activeKind() : null,
+  };
+});
+
+test('Exam Mode: 4½ idle minutes bring a 30-second warning, and the unauthorized break follows it', async () => {
+  await examBlockOnAHeldClock();
+  const started = await page.evaluate(() => S1.state.get().blockSecondsRemaining);
+
+  await page.clock.runFor(270_000);
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: null }, 'nothing yet at 4 minutes 30 seconds');
+  await page.clock.runFor(1000);
+  assert.deepEqual(await idleScreen(), { warning: true, seconds: 29, modal: null }, 'the warning is up one second later');
+  const counted = [];
+  for (let i = 0; i < 3; i++) { await page.clock.runFor(1000); counted.push((await idleScreen()).seconds); }
+  assert.deepEqual(counted, [29, 28, 27], 'it reads 29 for two seconds, then counts down');
+
+  // Moving the mouse takes it down, and no break follows a dismissed warning.
+  await page.mouse.move(640, 620);
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: null });
+  await page.clock.runFor(60_000);
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: null });
+
+  // A key takes it down too, and that key does nothing else.
+  await page.clock.runFor(211_000);
+  assert.equal((await idleScreen()).warning, true, 'setup: the warning is back 4 minutes 31 seconds after the move');
+  await page.keyboard.press('b');
+  assert.equal((await idleScreen()).warning, false);
+  assert.deepEqual(await page.evaluate(() => S1.state.get().answers), {}, 'the key that woke the screen must not choose an answer');
+  await page.keyboard.press('b');
+  assert.deepEqual(await page.evaluate(() => Object.values(S1.state.get().answers)), ['B'], 'the next press is an ordinary one');
+
+  // Left alone, the countdown runs out and the break screen goes up.
+  await page.clock.runFor(300_000);
+  assert.deepEqual(await idleScreen(), { warning: true, seconds: 1, modal: null }, 'one second short of five minutes');
+  await page.clock.runFor(1000);
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: 'unauthorizedbreak' });
+  const red = await page.evaluate(() => {
+    const r = document.getElementById('modal').getBoundingClientRect();
+    return { x: r.x, y: r.y, width: r.width, height: r.height, cover: !document.getElementById('inactivityCover').hidden };
+  });
+  assert.deepEqual(red, { x: 0, y: 0, width: 1280, height: 1024, cover: false });
+
+  // The block clock ran the whole time, and keeps running on the break screen.
+  const atBreak = await page.evaluate(() => S1.state.get().blockSecondsRemaining);
+  assert.ok(started - atBreak >= 843 && started - atBreak <= 846, `the clock ran ${started - atBreak}s of the 844 idle seconds`);
+  await page.clock.runFor(60_000);
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: 'unauthorizedbreak' }, 'no warning over the break screen');
+  assert.equal(await page.evaluate(() => S1.state.get().blockSecondsRemaining), atBreak - 60);
+
+  // Return to Exam is activity: the five minutes start again from it.
+  await page.click('#modal button[data-action="close"]');
+  await page.clock.runFor(270_000);
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: null });
+  await page.clock.runFor(1000);
+  assert.equal((await idleScreen()).warning, true);
+});
+
+// "The key that wakes the screen does nothing else" has to hold for Escape as
+// well as for a letter. A picture's viewer listens for Escape on the whole
+// page, in the same phase as the inactivity listener and after it.
+test('Escape pressed to wake the screen does not also close a picture\'s viewer under the warning', async () => {
+  await examBlockOnAHeldClock();
+  await page.evaluate(() => {
+    const q = Object.assign({}, S1.state.current(), {
+      media: { src: 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7', alt: 'key fixture' },
+    });
+    S1.item.render(document.getElementById('itemBody'), q, { struck: [], strikeoutVisible: true });
+  });
+  const under = () => page.evaluate(() => ({
+    warning: !document.getElementById('inactivityWarning').hidden,
+    viewer: !document.querySelector('.s1-media-viewer').hidden,
+  }));
+  await page.clock.runFor(271_000);
+  assert.deepEqual(await under(), { warning: true, viewer: true }, 'setup: the warning is up over an open viewer');
+  await page.keyboard.press('Escape');
+  assert.deepEqual(await under(), { warning: false, viewer: true }, 'Escape woke the screen and closed nothing');
+  await page.keyboard.press('Escape');
+  assert.deepEqual(await under(), { warning: false, viewer: false }, 'the next Escape is an ordinary one, and closes the viewer');
+});
+
+// What counts as activity is this build's own decision (js/inactivity.js): any
+// press, key, wheel or touch, anywhere on the page. Presses and keys are in the
+// test above; these are the other two.
+for (const [what, act] of [
+  // Playwright returns before the page has the wheel event; the clock must not
+  // move until it has arrived.
+  ['the wheel', async () => {
+    const heard = page.evaluate(() => new Promise((resolve) => {
+      document.addEventListener('wheel', () => resolve(true), { once: true });
+    }));
+    await page.mouse.wheel(0, 120);
+    await heard;
+  }],
+  ['a touch', () => page.evaluate(() => {
+    document.querySelector('.ITSStemText').dispatchEvent(new Event('touchstart', { bubbles: true }));
+  })],
+]) {
+  test(`${what} counts as activity: the five idle minutes start again from it`, async () => {
+    await examBlockOnAHeldClock();
+    await page.clock.runFor(200_000);
+    await act();
+    await page.clock.runFor(71_000);
+    assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: null }, '4:31 into the block, 1:11 after it');
+    await page.clock.runFor(199_000);
+    assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: null }, '4:30 after it');
+    await page.clock.runFor(1000);
+    assert.equal((await idleScreen()).warning, true, 'the warning comes 4:31 after it');
+  });
+}
+
+test('the inactivity warning is drawn as the driver draws it, over whatever is open', async () => {
+  await examBlockOnAHeldClock();
+  await page.click('#LabValues');
+  await page.click('#Calculator');
+  await page.clock.runFor(271_000);
+  const seen = await page.evaluate(() => {
+    const box = document.getElementById('inactivityWarning'), cover = document.getElementById('inactivityCover');
+    const b = box.getBoundingClientRect(), c = cover.getBoundingClientRect();
+    const bs = getComputedStyle(box), cs = getComputedStyle(cover);
+    const text = box.querySelector('p');
+    const top = document.elementFromPoint(300, 500);
+    return {
+      box: { x: b.x, y: Math.round(b.y), width: b.width, height: b.height },
+      look: {
+        background: bs.backgroundColor, colour: bs.color, border: bs.borderTopWidth + ' ' + bs.borderTopStyle + ' ' + bs.borderTopColor,
+        radius: bs.borderTopLeftRadius + ' ' + bs.borderTopRightRadius + ' ' + bs.borderBottomRightRadius + ' ' + bs.borderBottomLeftRadius,
+        padding: bs.paddingTop + ' ' + bs.paddingRight + ' ' + bs.paddingBottom + ' ' + bs.paddingLeft,
+        size: bs.fontSize, align: bs.textAlign,
+      },
+      buttons: box.querySelectorAll('button, a, input').length,
+      cover: { x: c.x, y: c.y, width: c.width, height: c.height, background: cs.backgroundColor, opacity: cs.opacity },
+      coverIsOnTop: top === cover,
+      boxAboveCover: document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2) === text || document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2) === box || box.contains(document.elementFromPoint(b.x + b.width / 2, b.y + b.height / 2)),
+      labs: !document.getElementById('labsPane').hidden,
+      calculator: !document.getElementById('calculator').hidden,
+      text: text.textContent,
+    };
+  });
+  // Measured on the driver in a 1280x1024 window: the box is 466x102 at x=430
+  // and y=205 (20% of the height). Its height is fixed, as the driver's is, so
+  // it is the same whatever typeface the machine has; how many lines the
+  // sentence takes is a typeface matter and is measured where Arial and Verdana
+  // exist (test/panel-geometry.test.mjs).
+  assert.deepEqual(seen.box, { x: 430, y: 205, width: 466, height: 102 });
+  assert.deepEqual(seen.look, {
+    background: 'rgb(214, 220, 236)', colour: 'rgb(0, 0, 0)', border: '3px solid rgb(128, 128, 128)',
+    radius: '5px 5px 0px 0px', padding: '20px 20px 20px 20px', size: '16px', align: 'center',
+  });
+  assert.equal(seen.buttons, 0, 'the driver\'s warning has no button: movement is what dismisses it');
+  assert.deepEqual(seen.cover, { x: 0, y: 0, width: 1280, height: 1024, background: 'rgb(0, 0, 0)', opacity: '0.4' });
+  assert.equal(seen.coverIsOnTop, true, 'the cover is over the exam: nothing under it can be pressed');
+  assert.equal(seen.boxAboveCover, true);
+  assert.equal(seen.labs, true, 'Lab Values stays open behind the warning');
+  assert.equal(seen.calculator, true, 'and so does the calculator');
+  assert.match(seen.text, /29 seconds/);
+
+  // In a phone-width window the box gives up its fixed size and stays inside.
+  await page.setViewportSize({ width: 390, height: 844 });
+  const narrow = await page.evaluate(() => {
+    const r = document.getElementById('inactivityWarning').getBoundingClientRect();
+    const t = document.querySelector('#inactivityWarning p').getBoundingClientRect();
+    return { left: r.left, right: r.right, textInside: t.bottom <= r.bottom, window: innerWidth };
+  });
+  assert.ok(narrow.left >= 0 && narrow.right <= narrow.window, `the warning runs outside a ${narrow.window}px window: ${JSON.stringify(narrow)}`);
+  assert.equal(narrow.textInside, true, 'and its sentence is inside it');
+  await page.setViewportSize({ width: 1280, height: 1024 });
+
+  await page.mouse.move(500, 700);
+  const after = await page.evaluate(() => ({
+    warning: !document.getElementById('inactivityWarning').hidden,
+    cover: !document.getElementById('inactivityCover').hidden,
+    labs: !document.getElementById('labsPane').hidden,
+    calculator: !document.getElementById('calculator').hidden,
+  }));
+  assert.deepEqual(after, { warning: false, cover: false, labs: true, calculator: true });
+});
+
+test('Exam Mode: locking the exam, or losing the window, puts no inactivity warning over the screen that is up', async () => {
+  await examBlockOnAHeldClock();
+  await page.click('#Lock');
+  await page.clock.runFor(400_000);
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: 'lock' });
+  await page.click('#modal button[data-action="close"]');
+
+  // A warning that is up comes down the moment the window loses focus and the
+  // break screen takes its place.
+  await page.clock.runFor(271_000);
+  assert.equal((await idleScreen()).warning, true, 'setup: the warning is up');
+  await page.evaluate(() => window.dispatchEvent(new Event('blur')));
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: 'unauthorizedbreak' });
+});
+
+test('Study Mode is not watched: ten idle minutes bring no warning and no break screen', async () => {
+  await page.clock.install();
+  await page.reload();
+  await page.waitForSelector('#beginBlock');
+  await page.evaluate(() => S1.app.begin(40));
+  await page.waitForSelector('.ITSStemText');
+  await page.clock.pauseAt(await page.evaluate(() => Date.now() + 1000));
+  await page.click('.ITSStemText');
+  const started = await page.evaluate(() => S1.state.get().blockSecondsRemaining);
+  await page.clock.runFor(600_000);
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: null });
+  assert.equal(await page.evaluate(() => S1.state.get().blockSecondsRemaining), started - 600, 'setup: the ten minutes did pass');
+});
+
+// ---- The five-minute warnings (js/timewarning.js) ---------------------------
+//
+// The tutorial states them and pictures the dialog; the driver's own clock
+// function, handed chosen remaining times on 2026-11-12, gave the rest
+// (docs/FINDINGS.md): a dialog when the block clock reads 5:00, once a block,
+// another when the day clock reads 5:00, the Day one if both come due together,
+// and digits that turn red only under one minute. test/unit/timewarning.test.mjs
+// holds the arithmetic. These drive the page, because a state machine that the
+// block clock never asks passes every unit test.
+//
+// What depends on how wide a letter is (the button's width) is measured in
+// test/panel-geometry.test.mjs, which runs where Arial exists. Everything
+// asserted here is set by the stylesheet in pixels.
+
+// Runs the page's clock on for `ms`, pressing the mouse on an empty stretch of
+// the footer at least every four minutes. An Exam Mode block left idle locks
+// itself (the tests above); these are about the clocks, not about idleness.
+async function runAwake(ms) {
+  while (ms > 0) {
+    const step = Math.min(ms, 240_000);
+    await page.clock.runFor(step);
+    ms -= step;
+    if (ms > 0) await page.mouse.click(950, 995);
+  }
+}
+
+// Runs the clock until the block clock (or the day clock) reads `seconds`.
+async function runTo(seconds, which = 'blockSecondsRemaining') {
+  const now = await page.evaluate((key) => S1.state.get()[key], which);
+  assert.ok(now > seconds, `setup: ${which} is ${now}s, already at or past ${seconds}s`);
+  await runAwake((now - seconds) * 1000);
+  assert.equal(await page.evaluate((key) => S1.state.get()[key], which), seconds, `setup: ${which} is where the test needs it`);
+}
+
+const timeScreen = () => page.evaluate(() => {
+  const box = document.getElementById('timeWarning');
+  const up = !!box && !box.hidden && getComputedStyle(box).display !== 'none';
+  const clock = document.getElementById('Clock');
+  const red = [clock.classList.contains('bwarning') ? 'block' : null, clock.classList.contains('dwarning') ? 'day' : null].filter(Boolean);
+  return {
+    warning: up ? document.getElementById('timeWarningTitle').textContent : null,
+    modal: S1.modals.isOpen() ? S1.modals.activeKind() : null,
+    red: red.length ? red.join('+') : null,
+    triangle: getComputedStyle(document.querySelector('.timeOverviewWarning')).display !== 'none',
+  };
+});
+const nothingUp = { warning: null, modal: null, red: null, triangle: false };
+
+test('Exam Mode: at 5:00 of block time the Block Time Warning goes up, once, and only its buttons close it', async () => {
+  await examBlockOnAHeldClock();
+  await runTo(301);
+  assert.deepEqual(await timeScreen(), nothingUp, 'nothing at 05:01');
+  await page.clock.runFor(1000);
+  assert.deepEqual(await timeScreen(), { ...nothingUp, warning: 'Block Time Warning' }, 'at 05:00; the clock is not red and there is no caution triangle');
+
+  // It does not go away by itself, with the mouse, with Escape or with a
+  // letter, and the letter does not reach the question under it.
+  await page.clock.runFor(5000);
+  await page.mouse.move(640, 700);
+  await page.keyboard.press('Escape');
+  await page.keyboard.press('b');
+  assert.equal((await timeScreen()).warning, 'Block Time Warning');
+  assert.deepEqual(await page.evaluate(() => S1.state.get().answers), {}, 'a key pressed over the warning must not choose an answer');
+  assert.equal(await page.evaluate(() => document.activeElement.closest('#timeWarning') !== null), true, 'the keyboard focus is still inside the dialog');
+
+  // Tab stays inside it: two buttons, and nothing behind the cover.
+  const stops = [];
+  for (let i = 0; i < 4; i++) {
+    await page.keyboard.press('Tab');
+    stops.push(await page.evaluate(() => document.activeElement.className));
+  }
+  assert.deepEqual(stops, ['returnToExam', 'closeButton', 'returnToExam', 'closeButton']);
+
+  // Return to Exam closes it and the exam is live again.
+  await page.click('#timeWarning .returnToExam');
+  assert.deepEqual(await timeScreen(), nothingUp);
+  await page.keyboard.press('b');
+  assert.deepEqual(await page.evaluate(() => Object.values(S1.state.get().answers)), ['B'], 'the same key now reaches the question');
+
+  // No second warning in this block, and the digits turn red in the last
+  // minute, not at five.
+  await runTo(60);
+  assert.deepEqual(await timeScreen(), nothingUp, '01:00 is still white, and no second warning came on the way down');
+  await page.clock.runFor(1000);
+  assert.deepEqual(await timeScreen(), { ...nothingUp, red: 'block' }, '00:59 is red');
+  assert.deepEqual(await page.evaluate(() => [getComputedStyle(document.getElementById('timerText')).color, getComputedStyle(document.getElementById('dayTimerText')).color]),
+    ['rgb(255, 0, 0)', 'rgb(255, 255, 255)'], 'the block time is red; the day time, hours from its end, is not');
+});
+
+test('the Block Time Warning is drawn as the driver draws it, over whatever is open', async () => {
+  await examBlockOnAHeldClock();
+  await page.click('#LabValues');
+  await page.click('#Calculator');
+  await runTo(301);
+  await page.focus('#labSearch');                    // where the keyboard is when the warning arrives
+  await page.clock.runFor(1000);
+  const seen = await page.evaluate(() => {
+    const rect = (el) => { const r = el.getBoundingClientRect(); return { x: r.x, y: Math.round(r.y), width: r.width, height: r.height }; };
+    const box = document.getElementById('timeWarning'), cover = document.getElementById('timeWarningCover');
+    const heading = box.querySelector('h1'), sentence = box.querySelector('p');
+    const button = box.querySelector('.returnToExam'), close = box.querySelector('.closeButton');
+    const bs = getComputedStyle(box), hs = getComputedStyle(heading), us = getComputedStyle(button), cs = getComputedStyle(cover), xs = getComputedStyle(close);
+    const b = button.getBoundingClientRect();
+    const lines = new Set([...(() => { const r = document.createRange(); r.selectNodeContents(sentence); return r.getClientRects(); })()].map((r) => Math.round(r.top)));
+    return {
+      box: rect(box),
+      look: { background: bs.backgroundColor, colour: bs.color, border: bs.borderTopWidth + ' ' + bs.borderTopStyle + ' ' + bs.borderTopColor, radius: bs.borderTopLeftRadius, size: bs.fontSize, align: bs.textAlign },
+      heading: { ...rect(heading), text: heading.textContent, background: hs.backgroundColor, colour: hs.color, size: hs.fontSize, weight: hs.fontWeight },
+      sentence: { y: Math.round(sentence.getBoundingClientRect().y), height: sentence.getBoundingClientRect().height, lines: lines.size, text: sentence.textContent },
+      button: {
+        text: button.textContent, y: Math.round(b.y), height: Math.round(b.height), centre: Math.round((b.left + b.right) / 2),
+        background: us.backgroundColor, colour: us.color, border: us.borderTopWidth + ' ' + us.borderTopStyle + ' ' + us.borderTopColor,
+        padding: us.paddingTop + ' ' + us.paddingRight, size: us.fontSize, family: us.fontFamily,
+      },
+      close: { ...rect(close), background: xs.backgroundColor, label: close.getAttribute('aria-label') },
+      focus: document.activeElement === close,
+      role: [box.getAttribute('role'), box.getAttribute('aria-modal'), document.getElementById(box.getAttribute('aria-labelledby')) === heading, document.getElementById(box.getAttribute('aria-describedby')) === sentence],
+      cover: { x: cover.getBoundingClientRect().x, y: cover.getBoundingClientRect().y, width: cover.getBoundingClientRect().width, height: cover.getBoundingClientRect().height, background: cs.backgroundColor, opacity: cs.opacity },
+      coverIsOnTop: document.elementFromPoint(300, 600) === cover,
+      boxAboveCover: box.contains(document.elementFromPoint(640, 290)),
+      labs: !document.getElementById('labsPane').hidden,
+      calculator: !document.getElementById('calculator').hidden,
+    };
+  });
+  // Measured on the driver in a 1280x1024 window: the dialog 532x177 at
+  // (375,205), its red heading 530x52, the sentence at y=281 on a 19px line,
+  // the button row at y=320 with a 41px button in the middle, the close button
+  // 25x25 at (866,212) with the keyboard focus on it.
+  assert.deepEqual(seen.box, { x: 375, y: 205, width: 532, height: 177 });
+  assert.deepEqual(seen.look, { background: 'rgb(255, 255, 255)', colour: 'rgb(0, 0, 0)', border: '1px solid rgb(0, 0, 0)', radius: '0px', size: '16px', align: 'center' });
+  assert.deepEqual(seen.heading, { x: 376, y: 206, width: 530, height: 52, text: 'Block Time Warning', background: 'rgb(206, 69, 63)', colour: 'rgb(255, 255, 255)', size: '22px', weight: '700' });
+  assert.deepEqual({ ...seen.sentence, text: undefined }, { y: 281, height: 19, lines: 1, text: undefined });
+  assert.match(seen.sentence.text, /5 minutes/);
+  assert.deepEqual(seen.button, {
+    text: 'Return to Exam', y: 320, height: 41, centre: 641,
+    background: 'rgb(255, 255, 255)', colour: 'rgb(0, 0, 0)', border: '2px outset rgb(0, 0, 0)', padding: '9.6px 32px', size: '16px', family: 'Arial',
+  });
+  assert.deepEqual(seen.close, { x: 866, y: 212, width: 25, height: 25, background: 'rgb(0, 73, 118)', label: 'Close' });
+  assert.equal(seen.focus, true, 'the keyboard focus goes to the close button, as on the driver');
+  assert.deepEqual(seen.role, ['alertdialog', 'true', true, true]);
+  assert.deepEqual(seen.cover, { x: 0, y: 0, width: 1280, height: 1024, background: 'rgb(0, 0, 0)', opacity: '0.4' });
+  assert.equal(seen.coverIsOnTop, true, 'the cover is over the exam: nothing under it can be pressed');
+  assert.equal(seen.boxAboveCover, true);
+  assert.equal(seen.labs, true, 'Lab Values stays open behind the warning');
+  assert.equal(seen.calculator, true, 'and so does the calculator');
+
+  // The close button does what Return to Exam does, the tools are as they
+  // were, and the keyboard is back where it was.
+  await page.click('#timeWarning .closeButton');
+  const after = await page.evaluate(() => ({
+    warning: !document.getElementById('timeWarning').hidden,
+    cover: !document.getElementById('timeWarningCover').hidden,
+    labs: !document.getElementById('labsPane').hidden,
+    calculator: !document.getElementById('calculator').hidden,
+    focus: document.activeElement.id,
+  }));
+  assert.deepEqual(after, { warning: false, cover: false, labs: true, calculator: true, focus: 'labSearch' });
+});
+
+test('in the white-on-black scheme both warnings take the scheme\'s colours', async () => {
+  await examBlockOnAHeldClock();
+  await page.evaluate(() => { S1.tools.setTheme('white-on-black'); S1.app.refresh(); });
+  const look = (selector) => page.evaluate((sel) => {
+    const el = document.querySelector(sel), cs = getComputedStyle(el);
+    return `${cs.color} on ${cs.backgroundColor}, ${cs.borderBottomWidth} ${cs.borderBottomStyle} ${cs.borderBottomColor}`;
+  }, selector);
+  // The driver's stylesheet for its alerts in this scheme: black, with white
+  // text inside a 2px white border; the heading black with a white rule under
+  // it; the button black with a 1px white border. Read in the stylesheet
+  // (docs/FINDINGS.md), not measured on a running driver.
+  const WHITE_ON_BLACK = 'rgb(255, 255, 255) on rgb(0, 0, 0)';
+
+  await page.clock.runFor(271_000);
+  assert.equal(await look('#inactivityWarning'), `${WHITE_ON_BLACK}, 2px solid rgb(255, 255, 255)`);
+  await page.mouse.move(640, 700);
+
+  await runTo(300);
+  assert.equal(await look('#timeWarning'), `${WHITE_ON_BLACK}, 2px solid rgb(255, 255, 255)`);
+  assert.equal(await look('#timeWarning h1'), `${WHITE_ON_BLACK}, 1px solid rgb(255, 255, 255)`);
+  assert.equal(await look('#timeWarning .returnToExam'), `${WHITE_ON_BLACK}, 1px solid rgb(255, 255, 255)`);
+  assert.equal(await look('#timeWarning .closeButton'), `${WHITE_ON_BLACK}, 1px solid rgb(255, 255, 255)`);
+});
+
+test('nothing under the Block Time Warning hears a key, wherever the keyboard focus has gone', async () => {
+  await examBlockOnAHeldClock();
+  // A question with a picture: its viewer is the one thing on the exam screen
+  // that listens for Escape on the whole page.
+  await page.evaluate(() => {
+    const q = Object.assign({}, S1.state.current(), {
+      media: { src: 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7', alt: 'key fixture' },
+    });
+    S1.item.render(document.getElementById('itemBody'), q, { struck: [], strikeoutVisible: true });
+  });
+  const under = () => page.evaluate(() => ({
+    warning: !document.getElementById('timeWarning').hidden,
+    viewer: !document.querySelector('.s1-media-viewer').hidden,
+    answers: Object.values(S1.state.get().answers).join(''),
+    focusInDialog: document.activeElement.closest('#timeWarning') !== null,
+  }));
+  await runTo(300);
+  assert.deepEqual(await under(), { warning: true, viewer: true, answers: '', focusInDialog: true }, 'setup: the warning is up over an open viewer');
+
+  // A press on the dialog's own sentence takes the focus off its buttons. The
+  // keys that follow still belong to the dialog, which ignores them.
+  await page.click('#timeWarningText');
+  assert.equal((await under()).focusInDialog, false, 'setup: the focus has left the dialog\'s buttons');
+  await page.keyboard.press('b');
+  await page.keyboard.press('Escape');
+  assert.deepEqual(await under(), { warning: true, viewer: true, answers: '', focusInDialog: false },
+    'the letter chose no answer and Escape closed neither the warning nor the viewer under it');
+
+  // Tab brings the focus back to the dialog, and from there the exam is one press away.
+  await page.keyboard.press('Tab');
+  assert.equal((await under()).focusInDialog, true);
+  await page.keyboard.press('Enter');
+  assert.deepEqual(await under(), { warning: false, viewer: true, answers: '', focusInDialog: false });
+});
+
+test('Exam Mode: the Day Time Warning comes at 5:00 of day time, whatever the block clock reads', async () => {
+  // A day that ends five minutes before the block would: 25:00 against 30:00.
+  await examBlockOnAHeldClock({ examDaySeconds: 1500 });
+  await runTo(301, 'daySecondsRemaining');
+  assert.deepEqual(await timeScreen(), nothingUp);
+  await page.clock.runFor(1000);
+  assert.deepEqual(await timeScreen(), { ...nothingUp, warning: 'Day Time Warning' });
+  assert.equal(await page.evaluate(() => S1.state.get().blockSecondsRemaining), 600, 'setup: the block clock is at 10:00, nowhere near its own warning');
+  assert.match(await page.textContent('#timeWarningText'), /5 minutes .* day/);
+  await page.click('#timeWarning .closeButton');
+  assert.deepEqual(await timeScreen(), nothingUp);
+
+  // The day's digits turn red in the day's own last minute.
+  await runTo(60, 'daySecondsRemaining');
+  assert.deepEqual(await timeScreen(), nothingUp);
+  await page.clock.runFor(1000);
+  assert.deepEqual(await timeScreen(), { ...nothingUp, red: 'day' });
+});
+
+test('Exam Mode: when both clocks reach 5:00 in the same second the Day warning is the one shown', async () => {
+  await examBlockOnAHeldClock({ examDaySeconds: 1800 });
+  await runTo(301);
+  assert.equal(await page.evaluate(() => S1.state.get().daySecondsRemaining), 301, 'setup: the two clocks agree');
+  await page.clock.runFor(1000);
+  assert.equal((await timeScreen()).warning, 'Day Time Warning');
+  await page.click('#timeWarning .returnToExam');
+  await page.clock.runFor(10_000);
+  assert.deepEqual(await timeScreen(), nothingUp, 'the block warning does not follow it');
+});
+
+test('Study Mode: the block warning comes at 5:00, and no Day warning although both clocks read the same', async () => {
+  await page.clock.install();
+  await page.reload();
+  await page.waitForSelector('#beginBlock');
+  await page.evaluate(() => S1.app.begin(10));
+  await page.waitForSelector('.ITSStemText');
+  await page.clock.pauseAt(await page.evaluate(() => Date.now() + 1000));
+  await runTo(301);
+  assert.deepEqual(await timeScreen(), nothingUp);
+  await page.clock.runFor(1000);
+  assert.deepEqual(await timeScreen(), { ...nothingUp, warning: 'Block Time Warning' });
+  assert.equal(await page.evaluate(() => S1.state.get().daySecondsRemaining), 300, 'setup: Study Mode\'s day clock is the block clock');
+  await page.click('#timeWarning .returnToExam');
+  await page.clock.runFor(10_000);
+  assert.deepEqual(await timeScreen(), nothingUp);
+});
+
+test('a Block Time Warning that comes due while the exam is locked waits for Return to Exam; one that is up is taken down by the break', async () => {
+  await examBlockOnAHeldClock();
+  await runTo(303);
+  await page.evaluate(() => window.dispatchEvent(new Event('blur')));
+  assert.equal((await timeScreen()).modal, 'unauthorizedbreak', 'setup: the break screen is up');
+  await page.clock.runFor(10_000);
+  assert.deepEqual(await timeScreen(), { ...nothingUp, modal: 'unauthorizedbreak' }, '5:00 has passed under the break screen and nothing was put over it');
+  await page.click('#modal button[data-action="close"]');
+  await page.clock.runFor(1000);
+  assert.deepEqual(await timeScreen(), { ...nothingUp, warning: 'Block Time Warning' }, 'it is given once the exam is back');
+
+  // The window is lost with the warning still up: the break screen replaces
+  // it at once, and it is not given a second time afterwards.
+  await page.evaluate(() => window.dispatchEvent(new Event('blur')));
+  assert.deepEqual(await timeScreen(), { ...nothingUp, modal: 'unauthorizedbreak' });
+  assert.equal(await page.evaluate(() => document.getElementById('timeWarningCover').hidden), true);
+  await page.click('#modal button[data-action="close"]');
+  await page.clock.runFor(5000);
+  assert.deepEqual(await timeScreen(), nothingUp);
+});
+
+test('the End Block question is closed for a Block Time Warning', async () => {
+  await examBlockOnAHeldClock();
+  await runTo(301);
+  await page.click('#EndBlock');
+  assert.equal((await timeScreen()).modal, 'incomplete', 'setup: the question is up');
+  await page.clock.runFor(1000);
+  assert.deepEqual(await timeScreen(), { ...nothingUp, warning: 'Block Time Warning' });
+  assert.equal(await page.evaluate(() => document.getElementById('mainUI').hasAttribute('inert')), false, 'the closed question leaves nothing inert behind');
+});
+
+// The two warnings meet in one order only. Produced on the driver 2026-11-12:
+// a five-minute warning that comes due while the inactivity countdown is
+// showing goes over it, on one dimming layer, and the countdown goes on; an
+// inactivity warning that comes due while a five-minute warning (or the End
+// Block question) is up closes it first, and it does not come back.
+const stack = () => page.evaluate(() => {
+  const shown = (id) => { const el = document.getElementById(id); return !el.hidden && getComputedStyle(el).display !== 'none'; };
+  const top = document.elementFromPoint(663, 256);   // inside both boxes
+  return {
+    time: shown('timeWarning'), idle: shown('inactivityWarning'),
+    onTop: top.closest('#timeWarning') ? 'time' : top.closest('#inactivityWarning') ? 'idle' : top.closest('#modal') ? 'modal' : top.id || top.tagName,
+    dimmingLayers: ['timeWarningCover', 'inactivityCover'].filter(shown).length,
+    seconds: shown('inactivityWarning') ? Number(document.getElementById('inactivitySeconds').textContent) : null,
+    modal: S1.modals.isOpen() ? S1.modals.activeKind() : null,
+  };
+});
+
+test('a Block Time Warning that comes due while the inactivity warning is counting goes over it, and the countdown goes on', async () => {
+  await examBlockOnAHeldClock();
+  // An earlier inactivity warning in the same block, come and gone: having
+  // been shown once must not change which of the two boxes is on top.
+  await page.clock.runFor(271_000);
+  assert.equal((await stack()).idle, true, 'setup: a first inactivity warning, early in the block');
+  await page.mouse.move(640, 700);
+  assert.equal((await stack()).idle, false, 'setup: and it is gone');
+  await runTo(580);
+  await page.mouse.click(950, 995);                  // the last activity: 9:40 on the block clock
+  await page.clock.runFor(271_000);
+  assert.deepEqual(await stack(), { time: false, idle: true, onTop: 'idle', dimmingLayers: 1, seconds: 29, modal: null }, 'setup: the inactivity warning is up at 5:09');
+  await page.clock.runFor(9000);
+  assert.deepEqual(await stack(), { time: true, idle: true, onTop: 'time', dimmingLayers: 1, seconds: 21, modal: null });
+
+  // Moving the mouse still dismisses the inactivity warning, and only that.
+  await page.mouse.move(640, 700);
+  assert.deepEqual(await stack(), { time: true, idle: false, onTop: 'time', dimmingLayers: 1, seconds: null, modal: null });
+});
+
+test('a key pressed at the Block Time Warning counts as activity: the five idle minutes start again from it', async () => {
+  await examBlockOnAHeldClock();
+  await runTo(500);
+  await page.mouse.click(950, 995);                  // the last press: 8:20 on the block clock
+  await page.clock.runFor(200_000);
+  assert.equal((await stack()).time, true, 'setup: the warning is up at 5:00, 3:20 after the press');
+  await page.keyboard.press('Tab');                  // a key the dialog keeps to itself
+  await page.clock.runFor(71_000);
+  assert.deepEqual(await stack(), { time: true, idle: false, onTop: 'time', dimmingLayers: 1, seconds: null, modal: null },
+    '4:31 after the press and 1:11 after the key: no inactivity warning, so the key was counted');
+  await page.clock.runFor(200_000);
+  assert.equal((await stack()).idle, true, 'and it comes 4:31 after the key');
+});
+
+test('an inactivity warning that comes due while the Block Time Warning is up takes it down, and it does not come back', async () => {
+  await examBlockOnAHeldClock();
+  await runTo(500);
+  await page.mouse.click(950, 995);                  // the last activity: 8:20 on the block clock
+  await page.clock.runFor(200_000);
+  assert.deepEqual(await stack(), { time: true, idle: false, onTop: 'time', dimmingLayers: 1, seconds: null, modal: null }, 'setup: the time warning is up at 5:00, 3:20 into the idle stretch');
+  await page.clock.runFor(71_000);
+  assert.deepEqual(await stack(), { time: false, idle: true, onTop: 'idle', dimmingLayers: 1, seconds: 29, modal: null }, 'the countdown is on the screen alone');
+
+  // Waking the screen leaves the exam, not the warning that was closed.
+  await page.mouse.move(640, 700);
+  await page.clock.runFor(10_000);
+  const { onTop, ...after } = await stack();
+  assert.deepEqual(after, { time: false, idle: false, dimmingLayers: 0, seconds: null, modal: null });
+  await page.keyboard.press('b');
+  assert.deepEqual(await page.evaluate(() => Object.values(S1.state.get().answers)), ['B'], 'and the exam is live: a letter answers the question');
+});
+
+// The driver's one-second loop asks its clock first and its inactivity check
+// second (read in its code), and the second closes what the first put up.
+test('both warnings due in the same second: the inactivity warning is the one shown, and the block\'s five-minute warning is spent', async () => {
+  await examBlockOnAHeldClock();
+  await runTo(571);
+  await page.mouse.click(950, 995);                  // the last activity: 9:31 on the block clock
+  await page.clock.runFor(270_000);
+  assert.equal(await page.evaluate(() => S1.state.get().blockSecondsRemaining), 301, 'setup: one second short of both');
+  const { onTop: before, ...quiet } = await stack();
+  assert.deepEqual(quiet, { time: false, idle: false, dimmingLayers: 0, seconds: null, modal: null });
+  await page.clock.runFor(1000);
+  assert.equal(await page.evaluate(() => S1.state.get().blockSecondsRemaining), 300);
+  assert.deepEqual(await stack(), { time: false, idle: true, onTop: 'idle', dimmingLayers: 1, seconds: 29, modal: null });
+
+  await page.mouse.move(640, 700);
+  await page.clock.runFor(20_000);
+  const { onTop: after, ...later } = await stack();
+  assert.deepEqual(later, { time: false, idle: false, dimmingLayers: 0, seconds: null, modal: null }, 'no five-minute warning follows: this block has had its one');
+  await page.keyboard.press('b');
+  assert.deepEqual(await page.evaluate(() => Object.values(S1.state.get().answers)), ['B'], 'and the keyboard is back with the exam');
+});
+
+test('an inactivity warning that comes due while the End Block question is up closes it, and the break follows', async () => {
+  await examBlockOnAHeldClock();
+  await page.click('#EndBlock');
+  assert.equal((await idleScreen()).modal, 'incomplete', 'setup: the question is up, and pressing End Block was the last activity');
+  await page.clock.runFor(270_000);
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: 'incomplete' }, 'still up at 4 minutes 30 seconds');
+  await page.clock.runFor(1000);
+  assert.deepEqual(await idleScreen(), { warning: true, seconds: 29, modal: null }, 'the warning took its place');
+  assert.equal(await page.evaluate(() => document.getElementById('mainUI').hasAttribute('inert')), false, 'the closed question leaves nothing inert behind');
+  await page.clock.runFor(30_000);
+  assert.deepEqual(await idleScreen(), { warning: false, seconds: null, modal: 'unauthorizedbreak' });
+});
+
+test('Time Expired takes a Block Time Warning down in the same second', async () => {
+  await page.clock.install();
+  await page.reload();
+  await page.waitForSelector('#beginBlock');
+  await page.evaluate(() => S1.app.begin(10));
+  await page.waitForSelector('.ITSStemText');
+  await page.clock.pauseAt(await page.evaluate(() => Date.now() + 1000));
+  await runTo(300);
+  assert.equal((await timeScreen()).warning, 'Block Time Warning', 'setup: the warning is up and nobody closes it');
+  await page.clock.runFor(299_000);
+  assert.equal((await timeScreen()).warning, 'Block Time Warning', 'still up with one second left');
+  await page.clock.runFor(1000);
+  const end = await page.evaluate(() => ({
+    clock: document.getElementById('timerText').textContent,
+    blockEnded: !!document.getElementById('blockEnded'),
+    warning: !document.getElementById('timeWarning').hidden,
+    cover: !document.getElementById('timeWarningCover').hidden,
+  }));
+  assert.deepEqual(end, { clock: '00:00', blockEnded: true, warning: false, cover: false },
+    'at 00:00 the block is over, and the warning and its cover went with it');
+});
+
 test('leaving an Exam block for break closes every floating tool and the active media viewer', async () => {
   await page.click('#beginExam');
   await page.waitForSelector('.sessionTutorial');

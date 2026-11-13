@@ -225,6 +225,192 @@ test('a " // " inside a value is printed, and a multi-line entry is separate row
     'continuation rows (empty name, own value) exist');
 });
 
+// --- search -----------------------------------------------------------------
+//
+// What the driver does with a search was measured on the driver itself on
+// 2026-11-12 (docs/FINDINGS.md): the matched text is wrapped in a <mark>, and
+// every tab whose table holds a match gets class `searched` — the open tab or
+// not. What those two LOOK like is in the captured stylesheet, so the rebuilt
+// frame is given exactly that markup and the app is read by the same function.
+// No colour or thickness below is typed by hand.
+
+const searchLook = (page, tabSel, tableSel) => page.evaluate(([tabSel, tableSel]) => {
+  const tabs = [...document.querySelectorAll(tabSel)].map((li) => {
+    const cs = getComputedStyle(li);
+    return {
+      label: li.textContent.trim(), searched: li.classList.contains('searched'),
+      line: cs.textDecorationLine, colour: cs.textDecorationColor, thickness: cs.textDecorationThickness,
+    };
+  });
+  const marks = [...document.querySelectorAll(tableSel + ' mark')].map((m) => {
+    const cs = getComputedStyle(m);
+    return {
+      text: m.textContent, background: cs.backgroundColor, colour: cs.color, line: cs.textDecorationLine,
+      weight: cs.fontWeight, size: cs.fontSize, display: cs.display,
+      padding: cs.paddingLeft + ' ' + cs.paddingRight, margin: cs.marginLeft + ' ' + cs.marginRight,
+    };
+  });
+  return { tabs, marks, underlinedCells: document.querySelectorAll(tableSel + ' .searched').length };
+}, [tabSel, tableSel]);
+
+// Do to the rebuilt frame what the driver's own script was seen to do: mark
+// `word` wherever a cell's text is exactly it, and underline those tabs.
+const driverSearch = (word, tabIds) => driver.evaluate(([word, tabIds]) => {
+  document.querySelectorAll('mark').forEach((m) => m.replaceWith(document.createTextNode(m.textContent)));
+  document.querySelectorAll('ul li').forEach((li) => li.classList.toggle('searched', tabIds.includes(li.id)));
+  if (!word) return 0;
+  let n = 0;
+  document.querySelectorAll('.container td, .container th').forEach((cell) => {
+    if (cell.textContent.trim() !== word) return;
+    cell.innerHTML = '<mark data-markjs="true">' + word + '</mark>';
+    n++;
+  });
+  return n;
+}, [word, tabIds]);
+
+test('a search underlines every tab holding a match and paints the match, as the driver\'s stylesheet draws them', async () => {
+  await driverShow('Serum', false);
+  await appShow('Serum', false);
+  // The tutorial's own example: "Glucose" is in Serum and in Cerebrospinal.
+  assert.equal(await driverSearch('Glucose', ['Serum', 'Cerebrospinal']), 2, 'setup: the capture has a Glucose row in two tables');
+  await app.fill('#labSearch', 'Glucose');
+  try {
+    const d = await searchLook(driver, 'ul li', 'table.Serum');
+    const a = await searchLook(app, '.labTab', '#labTable');
+    assert.deepEqual(a.tabs.filter((t) => t.searched).map((t) => t.label), ['Serum', 'Cerebrospinal'],
+      'both tabs holding "Glucose" are underlined, not only the open one');
+    assert.deepEqual(a.tabs, d.tabs, 'each tab is drawn as the driver\'s stylesheet draws it');
+    assert.equal(d.tabs[0].line, 'underline', 'setup: the captured stylesheet underlines a searched tab');
+    assert.equal(d.tabs[2].line, 'none', 'setup: and leaves the others alone');
+    assert.deepEqual(a.marks, d.marks, 'the match is drawn as the driver\'s <mark> is');
+    assert.equal(a.marks.length, 1);
+    assert.equal(a.underlinedCells, 0, 'no table cell is underlined in the driver; the underline is the tab\'s');
+
+    // Opening the other tab keeps both underlines and shows its own match.
+    await driverShow('Cerebrospinal', false);
+    await app.click('.labTab[data-tab="Cerebrospinal"]');
+    const d2 = await searchLook(driver, 'ul li', 'table.Cerebrospinal');
+    const a2 = await searchLook(app, '.labTab', '#labTable');
+    assert.deepEqual(a2.tabs, d2.tabs);
+    assert.deepEqual(a2.marks, d2.marks);
+    assert.equal(a2.marks.length, 1);
+  } finally {
+    await driverSearch('', []);
+    await app.click('#labSearchClear');
+  }
+  const cleared = await searchLook(app, '.labTab', '#labTable');
+  assert.deepEqual(cleared.tabs.filter((t) => t.searched), [], 'clearing the field removes every underline');
+  assert.equal(cleared.marks.length, 0);
+});
+
+test('a result that is only in another category still shows: its tab is underlined', async () => {
+  await appShow('Serum', false);
+  await app.fill('#labSearch', 'WBC');
+  try {
+    const a = await searchLook(app, '.labTab', '#labTable');
+    assert.equal(a.marks.length, 0, 'setup: Serum has no "WBC"');
+    assert.deepEqual(a.tabs.filter((t) => t.searched).map((t) => t.label), ['Blood']);
+  } finally {
+    await app.click('#labSearchClear');
+  }
+});
+
+test('a search does not scroll the table: a match below the fold stays below it', async () => {
+  // Measured on the driver 2026-11-12: with the Serum table at the top, typing
+  // "Glucose" (its row is below the fold) leaves the table at the top, and a
+  // table scrolled 400px down is still 400px down after a search.
+  await appShow('Serum', false);
+  const top = () => app.evaluate(() => document.getElementById('labBody').scrollTop);
+  try {
+    await app.fill('#labSearch', 'Glucose');
+    assert.equal(await top(), 0);
+    assert.equal(await app.evaluate(() => {
+      const box = document.getElementById('labBody').getBoundingClientRect();
+      return document.querySelector('#labTable mark').getBoundingClientRect().top >= box.bottom;
+    }), true, 'setup: the one match in this table is below the fold');
+    await app.fill('#labSearch', '');
+    await app.evaluate(() => { document.getElementById('labBody').scrollTop = 400; });
+    await app.fill('#labSearch', 'Glucose');
+    assert.equal(await top(), 400);
+    // …and both readings can change: a table moved to its match reports it.
+    // (Only this scroller is moved: scrollIntoView would scroll the page too.)
+    assert.equal(await app.evaluate(() => {
+      const body = document.getElementById('labBody');
+      body.scrollTop = 0;
+      const mark = document.querySelector('#labTable mark');
+      body.scrollTop = mark.getBoundingClientRect().top - body.getBoundingClientRect().top;
+      const box = body.getBoundingClientRect(), at = mark.getBoundingClientRect();
+      return body.scrollTop > 0 && at.top >= box.top - 1 && at.bottom <= box.bottom;
+    }), true, 'a table scrolled to its match was not seen as scrolled');
+  } finally {
+    await app.click('#labSearchClear');
+    await app.evaluate(() => { document.getElementById('labBody').scrollTop = 0; });
+  }
+});
+
+// Wrap every occurrence of one word in the rebuilt frame's table, text node by
+// text node, as the driver's search library does (it never joins two nodes).
+// Written apart from js/labs.js on purpose: it walks the DRIVER's own nodes.
+const driverMarkAll = (tableSel, word) => driver.evaluate(([tableSel, word]) => {
+  const walker = document.createTreeWalker(document.querySelector(tableSel), NodeFilter.SHOW_TEXT);
+  const texts = [];
+  while (walker.nextNode()) texts.push(walker.currentNode);
+  const cut = new RegExp('(' + word.replace(/[^\w\s]/g, '\\$&') + ')', 'i');
+  let n = 0;
+  texts.forEach((node) => {
+    const parts = node.nodeValue.split(cut);
+    if (parts.length < 2) return;
+    const frag = document.createDocumentFragment();
+    parts.forEach((part, i) => {
+      if (!part) return;
+      if (i % 2 === 0) { frag.appendChild(document.createTextNode(part)); return; }
+      const mark = document.createElement('mark');
+      mark.setAttribute('data-markjs', 'true');
+      mark.textContent = part;
+      frag.appendChild(mark);
+      n++;
+    });
+    node.replaceWith(frag);
+  });
+  return n;
+}, [tableSel, word]);
+
+const driverUnmark = () => driver.evaluate(() => {
+  document.querySelectorAll('mark').forEach((m) => m.replaceWith(document.createTextNode(m.textContent)));
+  document.querySelectorAll('.container td, .container th, .container span').forEach((el) => el.normalize());
+});
+
+test('with 95 matches marked, every box is where the driver has it with the same 95 marked', async () => {
+  const tab = tabs.find((t) => t.label === 'Serum');
+  await driverShow(tab.id, true);
+  await appShow('Serum', true);
+  await app.fill('#labSearch', 'a');
+  try {
+    // 95 is the driver's own count for "a" in the Serum table (measured
+    // 2026-11-12), so the rebuilt frame marked this way is the driver's table.
+    assert.equal(await driverMarkAll(`table.${tab.id}`, 'a'), 95, 'setup: the rebuilt frame holds the 95 matches the driver reported');
+    assert.equal(await app.locator('#labTable mark').count(), 95);
+    assert.equal(await app.locator('.labTab.searched').count(), 4);
+    const d = await measure(driver, HEAD.map((e) => e[1]), `table.${tab.id}`, null);
+    const a = await measure(app, HEAD.map((e) => e[2]), '#labTable', '.labFrame');
+    const diff = differences(d, a);
+    assert.deepEqual(diff.slice(0, 12), [], `${diff.length} boxes differ from the driver's with the matches marked`);
+
+    // …and that comparison can fail: a mark that takes up room is reported.
+    const style = await app.addStyleTag({ content: '#labTable mark { padding: 0 3px; }' });
+    try {
+      const moved = differences(d, await measure(app, HEAD.map((e) => e[2]), '#labTable', '.labFrame'));
+      assert.ok(moved.length > 0, 'nothing was reported for a mark with padding');
+    } finally {
+      await style.evaluate((el) => el.remove());
+    }
+  } finally {
+    await driverUnmark();
+    await app.click('#labSearchClear');
+    await appShow('Serum', false);
+  }
+});
+
 // --- pixel landmarks --------------------------------------------------------
 //
 // Every landmark is read off the capture and off the app's screenshot by the

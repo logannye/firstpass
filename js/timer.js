@@ -35,6 +35,11 @@
       if (onExpire) onExpire();
       return;
     }
+    // The inactivity timeout and the five-minute warnings have no clock of
+    // their own: as in the driver, this loop asks both questions once a second
+    // (js/inactivity.js, js/timewarning.js).
+    if (root.S1.inactivity) root.S1.inactivity.start();
+    if (root.S1.timewarning) root.S1.timewarning.start();
     handle = setInterval(function () {
       var justExpired = tick();
       var s = root.S1.state.get();
@@ -46,6 +51,15 @@
       root.S1.state.save();
       if (root.S1.overviews && root.S1.overviews.refresh) root.S1.overviews.refresh();
       if (justExpired && onExpire) onExpire();
+      // Asked last, after expiry has been dealt with, so that the second that
+      // puts up Time Expired also takes a warning down. THE CLOCK'S WARNING
+      // FIRST, THEN INACTIVITY: the order of the driver's own loop (read in
+      // its code, 2026-11-12). It decides the second in which both come due.
+      // The five-minute warning goes up, and the inactivity warning, or the
+      // break its countdown ends in, closes it in the same turn: only the
+      // second is seen, and the block has had its one warning.
+      if (root.S1.timewarning) root.S1.timewarning.tick();
+      if (root.S1.inactivity) root.S1.inactivity.tick();
     }, 1000);
   }
 
@@ -53,7 +67,12 @@
   // start()/stop() and S1.state.reset() are both public with no guarantee
   // of single use; without this, a second start() after a stop() would
   // silently never report expiry again even though the clock is above zero.
-  function stop() { expired = false; if (handle) { clearInterval(handle); handle = null; } }
+  function stop() {
+    expired = false;
+    if (handle) { clearInterval(handle); handle = null; }
+    if (root.S1.inactivity) root.S1.inactivity.stop();
+    if (root.S1.timewarning) root.S1.timewarning.stop();
+  }
 
   var api = { start: start, stop: stop, tick: tick };
   root.S1 = root.S1 || {};

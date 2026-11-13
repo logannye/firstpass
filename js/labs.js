@@ -23,28 +23,19 @@
   // with both slashes); it is NOT a line break, and a multi-line entry such as
   // Cortisol is several rows whose later name cells are empty.
 
-  // The driver does NOT filter on search — verified live: typing "sodium" left the
-  // visible row count unchanged at 72. Matches are marked with class `searched`
-  // (a 4px yellow underline) and every row stays put. `matches` returns the set of
-  // row indices to mark, never a filtered list.
-  function matches(rows, q) {
-    q = (q || "").trim().toLowerCase();
-    if (!q) return [];
-    var hits = [];
-    for (var i = 0; i < rows.length; i++) {
-      var hay = rows[i].map(function (c) { return c[2]; }).join(" ").toLowerCase();
-      if (hay.indexOf(q) !== -1) hits.push(i);
-    }
-    return hits;
-  }
-
   // <li> tabs, as the driver has them (reference/itd-panels.txt, the <ul> in
   // FRAME ExhibitFrame) — `li { display: inline-flex }` in css/panels.css only
   // lays out like the capture on a real list item with the capture's
   // whitespace between items, which is where the 4px gaps come from.
-  function tabsMarkup(data) {
+  //
+  // `hits` names the tabs whose table holds a search match (tabHits below).
+  // Each gets the frame's own `searched` class — the 4px yellow underline —
+  // whether or not it is the open tab. Measured on the driver 2026-11-12.
+  function tabsMarkup(data, hits) {
+    hits = hits || [];
     return Object.keys(data).map(function (name, index) {
       return '<li class="labTab' + (name === activeTab ? " active" : "") +
+             (hits.indexOf(name) !== -1 ? " searched" : "") +
              '" role="tab" id="labTab-' + index + '" aria-controls="labBody"' +
              ' aria-selected="' + (name === activeTab ? "true" : "false") +
              '" tabindex="' + (name === activeTab ? "0" : "-1") +
@@ -63,10 +54,102 @@
                   "\u2074": "4", "\u2075": "5", "\u2076": "6", "\u2077": "7", "\u2078": "8", "\u2079": "9" };
   var LOWERED = { "\u2080": "0", "\u2081": "1", "\u2082": "2", "\u2083": "3", "\u2084": "4",
                   "\u2085": "5", "\u2086": "6", "\u2087": "7", "\u2088": "8", "\u2089": "9" };
-  function cellMarkup(text) {
-    return esc(text).replace(/[\u207a\u207b\u2070\u00b9\u00b2\u00b3\u2074-\u2079\u2080-\u2089]/g, function (ch) {
-      return RAISED[ch] ? '<span class="labRaised">' + RAISED[ch] + '</span>'
-                        : '<span class="labLowered">' + LOWERED[ch] + '</span>';
+  // The text nodes the driver's cell has, in order: a run of plain text, a run
+  // of raised digits, a run of lowered digits, or one raised sign. The driver
+  // writes "10¹²" as ONE raised span and "Mg²⁺" as TWO, and a search matches
+  // inside one text node only, so the cut matters ("12" finds the exponent,
+  // "2+" finds nothing). test/unit/labs.test.mjs holds every shipped cell's
+  // cut to the captured DOM.
+  function nodes(text) {
+    var out = [], last = null;
+    String(text == null ? "" : text).split("").forEach(function (ch) {
+      var kind = "", value = ch, joins = true;
+      if (Object.prototype.hasOwnProperty.call(RAISED, ch)) {
+        kind = "raised"; value = RAISED[ch]; joins = ch !== "\u207a" && ch !== "\u207b";
+      } else if (Object.prototype.hasOwnProperty.call(LOWERED, ch)) {
+        kind = "lowered"; value = LOWERED[ch];
+      }
+      if (last && last.kind === kind && last.joins && joins) { last.text += value; return; }
+      last = { kind: kind, text: value, joins: joins };
+      out.push(last);
+    });
+    return out;
+  }
+  function textNodes(text) { return nodes(text).map(function (n) { return n.text; }); }
+
+  // ---- search ----------------------------------------------------------
+  // MEASURED ON THE DRIVER 2026-11-12 (docs/FINDINGS.md). The driver hands the
+  // field's text to mark.js with that library's defaults, then underlines
+  // every tab whose table came back with a mark in it:
+  //   - the text is split on spaces and each distinct word is looked for on
+  //     its own, longest first;
+  //   - case is ignored, and a match may sit inside a word ("so" in Cortisol);
+  //   - a match lies inside ONE text node, so it never runs across a raised or
+  //     lowered character, or from one cell into the next;
+  //   - all three columns of all four tables are searched: the SI column while
+  //     it is hidden, and the tabs that are not open;
+  //   - every row stays put. Nothing is filtered (72 Serum rows before, 72
+  //     after).
+  // The one default left out is mark.js's accent folding ("e" also finding
+  // "é"): no lab cell holds an accented letter, so it cannot change a result.
+  function terms(q) {
+    var words = [];
+    String(q == null ? "" : q).split(" ").forEach(function (word) {
+      if (word.trim() && words.indexOf(word) === -1) words.push(word);
+    });
+    return words.sort(function (a, b) { return b.length - a.length; });
+  }
+  function patterns(q) {
+    return terms(q).map(function (word) {
+      return new RegExp(word.replace(/[\-\[\]\/{}()*+?.\\^$|]/g, "\\$&").replace(/\s+/g, "\\s+"), "gi");
+    });
+  }
+
+  // One text node cut into marked and unmarked pieces, as mark.js leaves it:
+  // each word runs over the pieces no earlier word has already marked.
+  function pieces(text, res) {
+    var list = [{ text: text, hit: false }];
+    res.forEach(function (re) {
+      var next = [];
+      list.forEach(function (piece) {
+        if (piece.hit) { next.push(piece); return; }
+        var at = 0, m;
+        re.lastIndex = 0;
+        while ((m = re.exec(piece.text)) !== null && m[0] !== "") {
+          if (m.index > at) next.push({ text: piece.text.slice(at, m.index), hit: false });
+          next.push({ text: m[0], hit: true });
+          at = m.index + m[0].length;
+        }
+        if (at < piece.text.length) next.push({ text: piece.text.slice(at), hit: false });
+      });
+      list = next;
+    });
+    return list;
+  }
+
+  // A cell's markup: the driver's shifted spans, and a <mark> round each match.
+  function cellHtml(text, res) {
+    return nodes(text).map(function (node) {
+      var inner = !res.length ? esc(node.text) : pieces(node.text, res).map(function (piece) {
+        return piece.hit ? "<mark>" + esc(piece.text) + "</mark>" : esc(piece.text);
+      }).join("");
+      return node.kind ? '<span class="' + (node.kind === "raised" ? "labRaised" : "labLowered") + '">' + inner + '</span>' : inner;
+    }).join("");
+  }
+  function cellMarkup(text, q) { return cellHtml(text, patterns(q)); }
+
+  // The tabs whose table holds at least one match, in tab order.
+  function tabHits(data, q) {
+    var res = patterns(q);
+    if (!res.length) return [];
+    return Object.keys(data || {}).filter(function (name) {
+      return ((data[name] || {}).rows || []).some(function (row) {
+        return row.some(function (cell) {
+          return nodes(cell[2]).some(function (node) {
+            return res.some(function (re) { re.lastIndex = 0; return re.test(node.text); });
+          });
+        });
+      });
     });
   }
 
@@ -74,26 +157,24 @@
   // #intervals checkbox adds `isVisible` — SI appears ALONGSIDE conventional
   // units, it does not replace them. Verified live: 117 third-column cells,
   // all hidden with the checkbox clear.
-  // `siOn` lets callers (tests) force the SI-visible state without going
-  // through mount()'s checkbox; `attrs` is the tab's own table attributes.
+  // `q` is the search field's text; `siOn` lets callers (tests) force the
+  // SI-visible state without going through mount()'s checkbox; `attrs` is the
+  // tab's own table attributes.
   // Every cell's text is escaped: the data is plain text by construction, and
-  // the only markup cellMarkup() adds is its own two fixed spans.
-  function tableMarkup(rows, hits, siOn, attrs) {
+  // the only markup cellHtml() adds is its own two fixed spans and <mark>.
+  function tableMarkup(rows, q, siOn, attrs) {
     var on = arguments.length > 2 && siOn != null ? !!siOn : si;
+    var res = patterns(q);
     attrs = attrs || {};
     var tableAttrs = ["cellspacing", "cellpadding"].map(function (k) {
       return attrs[k] != null ? ' ' + k + '="' + esc(attrs[k]) + '"' : "";
     }).join("");
     return '<table id="labTable"' + tableAttrs + '><tbody>' +
-      rows.map(function (row, i) {
-        var hit = hits.indexOf(i) !== -1;
-        // Underline the name; on a continuation row (empty name cell) there is
-        // no name to underline, so mark the value instead.
-        var markAt = hit ? (row[0][2] ? 0 : 1) : -1;
+      rows.map(function (row) {
         return '<tr>' + row.map(function (cell, at) {
           var tag = TAGS[cell[0]] || "td";
-          var cls = esc(cell[1]) + (at === 2 && on ? " isVisible" : "") + (at === markAt ? " searched" : "");
-          return '<' + tag + ' class="' + cls + '">' + cellMarkup(cell[2]) + '</' + tag + '>';
+          var cls = esc(cell[1]) + (at === 2 && on ? " isVisible" : "");
+          return '<' + tag + ' class="' + cls + '">' + cellHtml(cell[2], res) + '</' + tag + '>';
         }).join("") + '</tr>';
       }).join("") + '</tbody></table>';
   }
@@ -103,9 +184,9 @@
     var names = Object.keys(data);
     if (names.length && !Object.prototype.hasOwnProperty.call(data, activeTab)) activeTab = names[0];
     var tab = data[activeTab] || { table: {}, rows: [] };
-    el.querySelector("#labTabs").innerHTML = "\n" + tabsMarkup(data) + "\n";
+    el.querySelector("#labTabs").innerHTML = "\n" + tabsMarkup(data, tabHits(data, query)) + "\n";
     var body = el.querySelector("#labBody");
-    body.innerHTML = tableMarkup(tab.rows, matches(tab.rows, query), si, tab.table);
+    body.innerHTML = tableMarkup(tab.rows, query, si, tab.table);
     body.setAttribute("aria-labelledby", "labTab-" + Math.max(0, names.indexOf(activeTab)));
   }
 
@@ -206,7 +287,8 @@
   function toggle() { el.hidden ? open() : close(); }
 
   var api = { mount: mount, open: open, close: close, toggle: toggle,
-              matches: matches, tableMarkup: tableMarkup, tabsMarkup: tabsMarkup, cellMarkup: cellMarkup };
+              terms: terms, textNodes: textNodes, tabHits: tabHits,
+              tableMarkup: tableMarkup, tabsMarkup: tabsMarkup, cellMarkup: cellMarkup };
   root.S1 = root.S1 || {};
   root.S1.labs = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;

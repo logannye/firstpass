@@ -104,7 +104,17 @@
   function get() { return s; }
   function questionIds() { return questions.map(function (q) { return q.id; }); }
 
-  function setAnswer(id, letter) { s.answers[id] = letter; }
+  // The chosen answer is never struck out. The USMLE Step 1 tutorial states the
+  // first half (choosing a struck-out option removes its strikeout); both
+  // halves were MEASURED ON THE DRIVER 2026-11-12 (docs/FINDINGS.md): the
+  // strikeout control does nothing on the answer that is chosen, and the other
+  // struck options are left as they are.
+  function setAnswer(id, letter) {
+    s.answers[id] = letter;
+    var list = s.strikeouts[id];
+    var i = list ? list.indexOf(letter) : -1;
+    if (i !== -1) list.splice(i, 1);
+  }
   function toggleMark(id) { s.marked[id] = !s.marked[id]; }
   function setNote(id, text) {
     if (text && text.length) s.notes[id] = text; else delete s.notes[id];
@@ -125,7 +135,10 @@
   function toggleStrikeout(id, letter) {
     var list = s.strikeouts[id] || (s.strikeouts[id] = []);
     var i = list.indexOf(letter);
-    if (i === -1) list.push(letter); else list.splice(i, 1);
+    // Removing always works, so a block stored before this rule with its
+    // answer struck out can be cleared; adding is refused for the answer.
+    if (i !== -1) list.splice(i, 1);
+    else if (s.answers[id] !== letter) list.push(letter);
   }
   function isStruck(id, letter) {
     return (s.strikeouts[id] || []).indexOf(letter) !== -1;

@@ -219,10 +219,13 @@ test('Lab Values provides focus, search-clear, tabs, and close behavior', async 
   await page.fill('#labSearch', 'sodium');
   assert.equal(await page.locator('#labTable tbody tr').count(), rowCount,
     'search marks matches without filtering any lab row');
-  assert.ok(await page.locator('#labTable .searched').count() > 0);
+  assert.equal(await page.locator('#labTable mark').count(), 1, 'the match is marked where it is');
+  assert.deepEqual(await page.locator('.labTab.searched').allTextContents(), ['Serum'],
+    'and the tab that holds it is underlined');
   await page.click('#labSearchClear');
   assert.equal(await page.inputValue('#labSearch'), '');
-  assert.equal(await page.locator('#labTable .searched').count(), 0);
+  assert.equal(await page.locator('#labTable mark').count(), 0);
+  assert.equal(await page.locator('.labTab.searched').count(), 0);
 
   await page.locator('.labTab.active').focus();
   await page.keyboard.press('ArrowRight');
@@ -247,4 +250,93 @@ test('Lab Values provides focus, search-clear, tabs, and close behavior', async 
   assert.equal(await page.getAttribute('#LabValues', 'aria-expanded'), 'false');
   assert.equal(await page.evaluate(() => document.activeElement.id), 'LabValues');
   assert.equal(await page.evaluate(() => document.documentElement.classList.contains('labActive')), false);
+});
+
+// ---- The two warnings, where the typefaces are the real ones -----------------
+//
+// test/launcher-flow.test.mjs holds when the five-minute dialog and the
+// inactivity warning appear, and everything about them that the stylesheet
+// fixes in pixels. It runs on the Linux runner, which has neither Arial nor
+// Verdana, so what depends on how wide a letter is is measured here instead.
+// Both were measured on the driver in a 1280x1024 window on 2026-11-12
+// (docs/FINDINGS.md).
+
+test('the five-minute dialog: Return to Exam is the size the driver draws it', async () => {
+  // Study Mode counts its clock down from the state, so handing it 5:01 puts
+  // the warning up on the next second. The clock is put back afterwards.
+  const kept = await page.evaluate(() => {
+    const st = S1.state.get();
+    const was = { block: st.blockSecondsRemaining, day: st.daySecondsRemaining };
+    st.blockSecondsRemaining = 301;
+    st.daySecondsRemaining = 301;
+    return was;
+  });
+  try {
+    await page.waitForSelector('#timeWarning:not([hidden])', { timeout: 5000 });
+    const seen = await page.evaluate(() => {
+      const box = document.getElementById('timeWarning');
+      const b = box.querySelector('.returnToExam').getBoundingClientRect();
+      const sentence = box.querySelector('p');
+      const range = document.createRange();
+      range.selectNodeContents(sentence);
+      return {
+        title: document.getElementById('timeWarningTitle').textContent,
+        button: { x: b.x, y: b.y, width: b.width, height: b.height },
+        sentenceLines: new Set([...range.getClientRects()].map((r) => Math.round(r.top))).size,
+      };
+    });
+    assert.equal(seen.title, 'Block Time Warning');
+    // The driver's: 179x41 at (551.5, 320), in the middle of a 530px row.
+    assert.ok(Math.abs(seen.button.width - 179) < 0.5, `the button is ${seen.button.width}px wide; the driver's is 179`);
+    assert.ok(Math.abs(seen.button.x - 551.5) < 0.5, `the button starts at x=${seen.button.x}; the driver's at 551.5`);
+    assert.ok(Math.abs(seen.button.y - 320) < 0.5, `the button starts at y=${seen.button.y}; the driver's at 320`);
+    assert.ok(Math.abs(seen.button.height - 41) < 0.5, `the button is ${seen.button.height}px high; the driver's is 41`);
+    assert.equal(seen.sentenceLines, 1, 'the sentence is one line, as the driver\'s is');
+  } finally {
+    await page.evaluate((was) => {
+      if (S1.timewarning.showing()) S1.timewarning.close();
+      const st = S1.state.get();
+      st.blockSecondsRemaining = was.block;
+      st.daySecondsRemaining = was.day;
+    }, kept);
+  }
+  assert.equal(await page.locator('#timeWarning').isHidden(), true);
+});
+
+test('the inactivity warning: its sentence takes three lines, as the driver\'s does, and ends inside the border', async () => {
+  // Study Mode is not watched (js/inactivity.js). This switches the watch on
+  // for the length of the measurement and hands the module a last activity
+  // four and a half minutes old, so its own tick puts the warning up.
+  await page.evaluate(() => {
+    S1.state.get().strictProctoring = true;
+    S1.inactivity.start(Date.now() - 270_500);
+    S1.inactivity.tick();
+  });
+  try {
+    const seen = await page.evaluate(() => {
+      const box = document.getElementById('inactivityWarning');
+      const text = box.querySelector('p');
+      const range = document.createRange();
+      range.selectNodeContents(text);
+      const b = box.getBoundingClientRect(), t = text.getBoundingClientRect();
+      return {
+        up: !box.hidden,
+        box: { x: b.x, y: Math.round(b.y), width: b.width, height: b.height },
+        textWidth: t.width,
+        lines: new Set([...range.getClientRects()].map((r) => Math.round(r.top))).size,
+        overBorder: t.bottom - (b.bottom - 3),
+      };
+    });
+    assert.equal(seen.up, true, 'setup: the warning is up');
+    assert.deepEqual(seen.box, { x: 430, y: 205, width: 466, height: 102 });
+    assert.equal(seen.textWidth, 420);
+    assert.equal(seen.lines, 3);
+    assert.ok(seen.overBorder <= 0, `the sentence runs ${seen.overBorder}px past the inside of the border`);
+  } finally {
+    await page.evaluate(() => {
+      S1.inactivity.start();
+      S1.state.get().strictProctoring = false;
+    });
+  }
+  assert.equal(await page.locator('#inactivityWarning').isHidden(), true);
 });

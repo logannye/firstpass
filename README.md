@@ -384,12 +384,15 @@ Exam Mode (tutorial, 14 blocks, authorized breaks, authoritative eight-hour
 deadline, resume by phase, no scoring) · Study Mode (10/20/30/40 items and
 end-of-block score with the answer key) · a public five-question sample block
 at `/sample` · item/rail navigation · letter-key answers · Mark
-Question · button or right-click strikeout · persistent highlights · per-item
-notes · structured prose, tables, and charts · draggable image/audio/video
-gallery with Invert/Contrast/Zoom · Lab Values with search, SI units and four
-tabs · keyboard-enabled calculator · exact four-row Exam Mode Settings · full
+Question · button or right-click strikeout, cleared when the option is chosen
+· persistent highlights · per-item notes · structured prose, tables, and charts
+· draggable image/audio/video gallery with Invert/Contrast/Zoom · Lab Values
+with SI units, four tabs and a search that underlines every tab holding a
+match · keyboard-enabled calculator · exact four-row Exam Mode Settings · full
 Help manual · Exam and Timing overviews · complete/incomplete End Block alerts
-· automatic Time Expired transition · locking Unauthorized Break screen.
+· five-minute warnings for the block's time and the day's · automatic Time
+Expired transition · locking Unauthorized Break screen, reached in Exam Mode
+after five idle minutes (with a 30-second warning) or by leaving the window.
 
 Local interaction state persists to `localStorage`; exam phase and timing are
 server-authoritative and restored on reload.
@@ -470,10 +473,15 @@ for research that was never done:
   the Help structure and the separate alert geometry, but not every live Lock,
   Time Expired, or End Block sentence. Their behavior and visual families are
   reproduced; the uncaptured prose is a concise, non-verbatim reconstruction.
-- **This is not a secure testing kiosk.** Exam Mode turns on the captured
-  unauthorized-break behavior when the window blurs, but a normal web page
-  cannot provide the operating-system lockdown or proctor controls used at a
-  Prometric workstation.
+  The two warnings added in November 2026 (five minutes left; no activity)
+  take their headings and button label from the driver and their sentences
+  from this build. The driver's own wording can now be read in public
+  (`docs/FINDINGS.md`, "The driver itself, in public") and is not copied.
+- **This is not a secure testing kiosk.** Exam Mode puts up the
+  unauthorized-break screen after five idle minutes, as the driver does, and
+  when the window loses focus, which is this build's own guard. A normal web
+  page cannot provide the operating-system lockdown or proctor controls used
+  at a Prometric workstation.
 - **The bank holds little more than one exam day.** Exam Mode serves 280 of
   the 444 items across the fourteen blocks, none of them twice, so a second day
   is mostly the same items dealt differently. A bank that is short in some system (an earlier, smaller
@@ -488,9 +496,12 @@ for research that was never done:
 - **Branding and licensed test content are intentionally absent.** The shell
   and interactions are replicated; USMLE/NBME marks and proprietary questions
   are not.
-- **Two empirical uncertainties remain:** the driver's precise timer-warning
-  threshold and sub-percent cross-browser font/antialiasing differences in the
-  screenshot gate. Both are recorded in `docs/FINDINGS.md`.
+- **Two empirical uncertainties remain.** The timed screens (the five-minute
+  warnings, the inactivity warning) were produced by calling the public
+  driver's own functions and never watched arising in a timed block, because
+  no public session of the driver is timed. And the screenshot gate carries
+  sub-percent cross-browser font/antialiasing differences. Both are recorded
+  in `docs/FINDINGS.md`.
 
 ## What a search engine and a browser are told
 
@@ -904,11 +915,15 @@ Begin actually builds at each size, that the clock does not run behind the
 launcher, that a reload resumes, and that all three ways out of a block leave
 no resumable session behind. The unit tests either side of it cannot see any of
 that — a perfect apportionment the launcher never calls passes every one of
-them.
+them. It also runs an Exam Mode block on a clock moved by hand: the inactivity
+warning after 4½ idle minutes and the break that follows it, the five-minute
+warnings for the block and the day, and what each of those does to the other
+and to whatever is open.
 
 `npm run test:sample` does the same for the public sample block, opened from
 disk: five questions on a 7:30 clock, the score and the answer key, a reload
-that resumes, and not one request leaving the page.
+that resumes, the five-minute warning at 5:00 and no inactivity timeout, and
+not one request leaving the page.
 
 `npm run test:driver` holds the item body to the driver itself. It rebuilds
 the driver's item frame from the stylesheet and DOM captured in
@@ -925,12 +940,16 @@ on all four tabs, with the SI column hidden and shown, to half a pixel. It
 then checks sixteen pixel landmarks against `reference/step1-new-labs.png`
 (the frame's border, close button, search field, tab strip, the rule above
 each row, each line of text, the scrollbar gutter). Four further tests
-re-create defects it was written for and require that they are reported.
+re-create defects it was written for and require that they are reported. The
+search is held to the driver as well: the same marks in the same boxes, the
+underline on every tab that holds a match, and a table that does not scroll.
 
 `npm run test:panels` gates the calculator's display: that the value fits
 between its borders rather than being sheared by `overflow: hidden`, and
 that the taller display does not push the keypad out of a fixed-height
-dialog.
+dialog. It also holds the two warnings' text to the driver where the typeface
+decides the size: the Return to Exam button, and the three lines of the
+inactivity sentence.
 
 `npm run test:item` gates the item column itself. `itd-measure.json`
 captures 38 *shell* selectors and nothing inside the item, so until this
