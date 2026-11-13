@@ -7,8 +7,8 @@
 //
 // On 2026-11-11 a rewrite re-lettered 65 questions under their old numbers.
 // The tests below make that edit, and the two others the rule forbids, on a
-// bank of three questions. The last three tests read the real bank and the
-// real record.
+// bank of three questions. The tests under "the real bank and the real record"
+// read both as they are in the repository.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -434,9 +434,9 @@ test('the bank agrees with the record of right answers', () => {
 });
 
 // The check above compares the bank with the record, so it cannot see an edit
-// made to both. These two hold the record itself. Each digest was worked out
-// from the commit it names and not from the record, by this command, with the
-// commit and the two numbers changed for the second:
+// made to both. The digests in PINNED hold the record itself. Each of the two
+// below was worked out from the commit it names and not from the record, by
+// this command, with the commit and the two numbers changed for the second:
 //
 //   git show f470cda:data/questions.js | node -e '
 //     const w = {}; new Function("window", require("fs").readFileSync(0, "utf8"))(w);
@@ -456,14 +456,89 @@ test('the bank agrees with the record of right answers', () => {
 const EDITED = 'an entry under "first" was edited or taken out; a first recording is never edited ' +
   '(README.md, "Editing a question that is live")';
 
-test('the first 280 recordings are the bank as it was when sign-up opened (commit f470cda)', () => {
+// One entry for each run of questions, as it was first recorded. An entry is
+// added when questions are added, in the commit that records them, and is
+// never changed afterwards.
+const PINNED = [
+  {
+    title: 'the first 280 recordings are the bank as it was when sign-up opened (commit f470cda)',
+    from: 1, to: 280,
+    digest: 'ea61edf2b3b0a1cff0e42f860570577e18806d5d12ade8c9a9a1e7865c8798c0',
+  },
+  {
+    // git show 49f370f:data/questions.js | node -e '…' 281 444
+    title: 'the recordings made on 2026-11-13 for q281 to q444 have not been edited',
+    from: 281, to: 444,
+    digest: '1c70f83c9624f281ac04ff4e64290ff639678440f3ffcee7df6c77c06ba59bd6',
+  },
+];
+
+test('question numbers are written q01 to q99, then q100', () => {
   assert.deepEqual(idsFrom(98, 101), ['q98', 'q99', 'q100', 'q101']);
-  assert.equal(digestOf(record.first, idsFrom(1, 280)),
-    'ea61edf2b3b0a1cff0e42f860570577e18806d5d12ade8c9a9a1e7865c8798c0', EDITED);
 });
 
-test('the recordings made on 2026-11-13 for q281 to q444 have not been edited', () => {
-  // git show 49f370f:data/questions.js | node -e '…' 281 444
-  assert.equal(digestOf(record.first, idsFrom(281, 444)),
-    '1c70f83c9624f281ac04ff4e64290ff639678440f3ffcee7df6c77c06ba59bd6', EDITED);
+for (const { title, from, to, digest } of PINNED) {
+  test(title, () => {
+    assert.equal(digestOf(record.first, idsFrom(from, to)), digest, EDITED);
+  });
+}
+
+// The ids under "first" that no entry of `pinned` names.
+function notHeld(first, pinned) {
+  const held = new Set(pinned.flatMap(({ from, to }) => idsFrom(from, to)));
+  return Object.keys(first).filter((id) => !held.has(id));
+}
+
+// What to say about them. When they are one run of question numbers, that is
+// the entry to add to PINNED, with its digest worked out.
+function howToHold(first, loose) {
+  const one = loose.length === 1;
+  const said = `${loose.length} recording${one ? '' : 's'} under "first" ${one ? 'is' : 'are'} ` +
+    `held by no digest in this file: ${loose.join(', ')}.`;
+  const numbers = loose.map((id) => (/^q\d+$/.test(id) ? Number(id.slice(1)) : NaN)).sort((a, b) => a - b);
+  const [from, to] = [numbers[0], numbers[numbers.length - 1]];
+  const oneRun = numbers.every(Number.isInteger) && to - from + 1 === numbers.length &&
+    idsFrom(from, to).every((id) => loose.includes(id));
+  if (!oneRun) {
+    return `${said} They are not one run of question numbers, so PINNED cannot name them as it is ` +
+      'written; give it a way to, in the commit that records them.';
+  }
+  const [a, b] = [idsFrom(from, from)[0], idsFrom(to, to)[0]];
+  return `${said} In the commit that records ${one ? 'it' : 'them'}, add this entry to PINNED, ` +
+    'with the day of the recording in its title:\n' +
+    '  {\n' +
+    `    title: 'the recordings made on YYYY-MM-DD for ${a} to ${b} have not been edited',\n` +
+    `    from: ${from}, to: ${to},\n` +
+    `    digest: '${digestOf(first, idsFrom(from, to))}',\n` +
+    '  },';
+}
+
+// A digest holds only the numbers it names. A question added after q444 is
+// recorded by `node tools/right-answers.mjs --record`, and until its recording
+// has an entry in PINNED it could be edited together with the bank and nothing
+// in this file would fail. So a recording that no digest holds fails here, and
+// the failure gives the entry to add.
+test('a recording that no digest names is found, and the entry to add for it is given', () => {
+  const first = Object.fromEntries(
+    idsFrom(1, 5).map((id) => [id, { answer: 'A', text: `The right answer of ${id}` }]));
+  assert.deepEqual(notHeld(first, [{ from: 1, to: 5 }]), []);
+  assert.deepEqual(notHeld(first, [{ from: 1, to: 2 }, { from: 3, to: 3 }]), ['q04', 'q05']);
+  assert.deepEqual(notHeld(first, []), idsFrom(1, 5));
+
+  const said = howToHold(first, ['q04', 'q05']);
+  assert.match(said, /2 recordings under "first" are held by no digest in this file: q04, q05\./);
+  assert.ok(said.includes('from: 4, to: 5'), said);
+  assert.ok(said.includes(digestOf(first, ['q04', 'q05'])), said);
+  assert.match(howToHold(first, ['q05']), /1 recording under "first" is held by no digest in this file: q05\./);
+
+  // Ids that are not one run of question numbers get no ready-made entry.
+  const odd = { ...first, x9: { answer: 'B', text: 'Another' } };
+  assert.deepEqual(notHeld(odd, [{ from: 1, to: 5 }]), ['x9']);
+  assert.doesNotMatch(howToHold(odd, ['q02', 'x9']), /from:/);
+  assert.doesNotMatch(howToHold(first, ['q02', 'q04']), /from:/);
+});
+
+test('every recording is held by one of the digests in this file', () => {
+  const loose = notHeld(record.first, PINNED);
+  assert.deepEqual(loose, [], loose.length ? howToHold(record.first, loose) : '');
 });

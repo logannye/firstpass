@@ -301,10 +301,21 @@ flag does.
 
 While the bank and the record disagree, the unit tier fails
 (`test/unit/right-answers.test.mjs`) and `tools/seed-items.mjs` sends nothing
-to the database. The same test file holds a digest of the entries under `first`
-for q01 to q444, so an edit to one of them fails as well. The seed tool also
-ends with an error when the database holds a live question that is not in the
-bank and not listed under `retired`.
+to the database. The same test file holds a digest of every entry under
+`first`, so an edit to one of them fails as well. Only the unit tier reads the
+digests, not the seed tool; the unit tier runs on every pull request. The seed
+tool also ends with an error when the database holds a live question that is
+not in the bank and not listed under `retired`.
+
+**Adding questions.** Give each one a new id, record them with `--record`, and
+run the unit tier. It fails until the new recordings have a digest of their own
+in `test/unit/right-answers.test.mjs`, and the failure gives the entry to add.
+Add it in the same commit, then seed.
+
+`data/right-answers.json` is the key of every question, so it is never served.
+`test/web/exam-assets.test.mjs` holds the exam's and the sample's routes to
+that, `test/web/exam-serves.test.mjs` asks the built site for the file while
+signed in, and `test/web/production-gate.test.mjs` asks the live site for it.
 
 ## Load your own questions
 
@@ -335,6 +346,13 @@ node --env-file-if-exists=.env.local tools/seed-items.mjs
 
 The browser never downloads `data/questions.js`; authenticated block APIs read
 the Supabase copy so answer keys stay server-side.
+
+The seed tool sends nothing while `data/questions.js` disagrees with
+`data/right-answers.json`, the record of every live question's right answer.
+On this deployment students' answers are stored against these questions, so
+the bank is added to and edited under the rule in "Editing a question that is
+live", and the record is never emptied. Only a copy of this repository whose
+database holds no answers may start a record of its own.
 
 An item's `media` shows in the exhibit viewer beside the question. `img/` holds
 two kinds of figure.
