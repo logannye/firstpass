@@ -11,6 +11,13 @@ export const generateMetadata = guideMetadata(GUIDES.examScreen);
 // and docs/STEP1-BLUEPRINT.md. The words are this page's own; the pull request
 // that added the page lists the source of each fact. What is shown is
 // firstpass's own screen, never the exam's.
+//
+// A sentence here about what a tool does is read as a promise about firstpass,
+// which the reader opens next. Five such sentences are held to the rules of
+// the exam shell by test/unit/exam-screen-page.test.mjs, which also says where
+// each was read. Four of them were added on 2026-11-12, when firstpass came to
+// do what they say. Change one and that test fails, on purpose: read its
+// source again first.
 
 const LAYOUT: [string, string][] = [
   ['Left edge', 'The question list: every question in the block, with a sign beside the ones that are unanswered, marked or carry a note.'],
@@ -114,6 +121,7 @@ const sections: GuideSection[] = [
           Each answer has a strikeout button beside it. Click the button to cross that answer out, and
           click it again to bring the answer back. Right-clicking an answer does the same thing.
         </p>
+        <p>If you choose an answer you had crossed out, its strikeout is removed.</p>
         <p>The buttons are shown unless you hide them, which you can do from Settings.</p>
       </>
     ),
@@ -161,8 +169,13 @@ const sections: GuideSection[] = [
         </p>
         <h3>Search</h3>
         <p>
-          Type a name into the search box and the matches are highlighted in the table. Search finds text
-          as it is printed there. It does not know other names for the same thing, so if an abbreviation
+          Type a name into the search box and the matches are highlighted in the table. Search looks
+          through all four tabs at once and underlines each tab that holds a match, so you can see where
+          else to look.
+        </p>
+        <p>
+          Type more than one word and each word is looked for on its own. Search finds text as it is
+          printed in the tables. It does not know other names for the same thing, so if an abbreviation
           finds nothing, type the full name.
         </p>
         <h3>Both unit systems</h3>
@@ -221,8 +234,9 @@ const sections: GuideSection[] = [
           the time elapsed and the total.
         </p>
         <p>
-          A warning appears when less than five minutes remain in a block. When the time runs out the block
-          closes, whether or not the question in front of you has an answer.
+          A warning appears when less than five minutes remain in a block. Another appears five minutes
+          before the day&rsquo;s time runs out. When a block&rsquo;s time runs out the block closes,
+          whether or not the question in front of you has an answer.
         </p>
       </>
     ),

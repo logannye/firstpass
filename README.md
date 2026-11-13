@@ -449,6 +449,15 @@ The rule is in `lib/site/preview-answer.ts`, which also says where it was read
 and tried. `test/unit/preview-answer.test.mjs` holds the rule, and
 `test/web/exam-preview.test.mjs` drives the sample on both pages in a browser.
 
+What `/step-1-exam-screen` says a tool does is read as a promise about
+firstpass, which the reader opens next. `test/unit/exam-screen-page.test.mjs`
+holds five of its sentences twice: word for word, and against the rule of the
+exam shell that makes each one true of firstpass. They are the lab search's
+underlined tabs and its word-by-word matching, the strikeout that comes off
+when its answer is chosen, and the two five-minute warnings. The test also
+says where each was read. Change a sentence or a rule and it fails: read the
+source again before changing either.
+
 An account is made on the landing page itself: the sign-up form
 (`app/signup/SignupForm.tsx`) is in the first screen, and `/signup` shows the
 same form on its own. `test/web/landing-signup.test.mjs` creates an account
