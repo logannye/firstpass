@@ -27,6 +27,18 @@ test('the pages publish a contact address', () => {
   assert.match(email, /^[^@\s]+@[^@\s]+\.[^@\s]+$/, 'contactEmail in lib/site/legal.ts is empty or not an address');
 });
 
+// The address is at the domain the reader is on. Until 2026-11-13 it was
+// another product's (the domain had no mailbox). The domain is read from the
+// sign-in settings, which put it in every email an account is sent, so the
+// address a reader writes to and the address that writes to them are the same
+// site's.
+test('the contact address is at the site\'s own domain', () => {
+  const email = (FACTS.match(/const contactEmail: string = '([^']*)'/) || [])[1] ?? '';
+  const site = (read('supabase/config.toml').match(/^site_url = "https:\/\/([^"\/]+)"$/m) || [])[1];
+  assert.ok(site, 'supabase/config.toml no longer gives the site address the way this test reads it');
+  assert.equal(email.split('@')[1], site, 'the legal pages send a reader to another domain');
+});
+
 test('a production build without a contact address is refused', () => {
   assert.match(FACTS, /!LEGAL\.contactEmail && process\.env\.VERCEL_ENV === 'production'[\s\S]{0,20}throw new Error/);
 });
@@ -111,19 +123,66 @@ test('"one cookie that lasts up to an hour" matches the reset cookie, the only o
 // this test can only hold the page to itself: the count, the names in order,
 // what the sender is given, and how long it keeps it. A company that is added
 // or dropped changes all of them together.
+//
+// Two more carry the mail a reader sends to the contact address (since
+// 2026-11-13): ImprovMX forwards it, by the domain's MX records, and Google
+// runs the mailbox it is read in. Neither is in a file here either.
 test('"three companies process data for us" names each one, and says what the email sender is given', () => {
   const who = PRIVACY.slice(PRIVACY.indexOf("id: 'who-handles-it'"), PRIVACY.indexOf("id: 'how-long'"));
   assert.notEqual(who, '', 'the "Who else handles it" section is no longer where this test reads it');
   says(who, /Three companies process data for us so that firstpass can run\./, 'how many companies handle data');
-  assert.deepEqual([...who.matchAll(/<strong>(\w+)<\/strong>/g)].map((m) => m[1]), ['Supabase', 'Vercel', 'Resend'],
+  assert.deepEqual([...who.matchAll(/<strong>(\w+)<\/strong>/g)].map((m) => m[1]), ['Supabase', 'Vercel', 'Resend', 'ImprovMX', 'Google'],
     'the companies named under "Who else handles it" changed');
   says(who, /<strong>Resend<\/strong> delivers the emails an account needs, such as the one for a password reset\. It is given your email address and the email itself\./,
     'what the email sender does, and what it is given');
-  says(who, /Beyond those three, we share personal information only in these cases:/, 'the count before the exceptions');
+  says(who, /Two more carry the email you send us\. <strong>ImprovMX<\/strong> forwards mail sent to(\{' '\})? <ContactEmail \/> to our mailbox, and <strong>Google<\/strong> runs that mailbox, in Gmail\. They are given what you write and the address you write from\./,
+    'who carries the mail a reader sends, and what they are given');
+  says(who, /Beyond those five, we share personal information only in these cases:/, 'the count before the exceptions');
   // Supabase still writes the email. It no longer delivers it.
   assert.doesNotMatch(who.replace(/\s+/g, ' '), /also sends our account emails/, 'the page still says Supabase sends the email');
   says(PRIVACY, /Resend keeps its record of an email it has delivered for a limited period that it sets\./,
     'how long the email sender keeps an email');
+  says(PRIVACY, /Email you send us stays in our mailbox until we delete it, and ImprovMX keeps a log of the mail it forwards for a limited period that it sets\./,
+    'how long the mail a reader sends is kept');
+});
+
+// What a reader sends is collected too, and the page lists what is collected.
+test('"if you write to us" is under what we collect', () => {
+  const collect = PRIVACY.slice(PRIVACY.indexOf("id: 'what-we-collect'"), PRIVACY.indexOf("id: 'cookies'"));
+  says(collect, /<h3>What you send us<\/h3> <p> If you write to us, we receive your email address and whatever you put in the message\. <\/p>/,
+    'that a message sent to us is collected');
+});
+
+// WHO "WE" IS. Both pages speak as "we", and until 2026-11-13 neither said who
+// that was: a reader had nobody to hold to what the pages promise. The
+// operator is a person, not a company, and is named once, in
+// lib/site/legal.ts, with a city and a state. A street address is not
+// published (Logan's choice, 2026-11-13), so the place carries no number.
+test('both pages say who operates firstpass, from one place, and publish no street address', () => {
+  const fact = (key) => (FACTS.match(new RegExp(`^  ${key}: '([^']*)',$`, 'm')) || [])[1];
+  assert.match(fact('operator') ?? '', /^\S+( \S+)+$/, 'lib/site/legal.ts names no operator');
+  assert.equal(fact('operatorIs'), 'an individual', 'what the operator is (a person, or a company and its kind) is not said');
+  assert.match(fact('operatorLocation') ?? '', /^[A-Z][A-Za-z. ]+, [A-Z][A-Za-z ]+$/, 'the operator has no city and state');
+  assert.doesNotMatch(fact('operatorLocation'), /\d/, 'the place carries a number: a street address or a postcode is not published');
+  says(read('components/site/Legal.tsx'),
+    /export function Operator\(\) \{ return <>\{LEGAL\.operator\}, \{LEGAL\.operatorIs\} in \{LEGAL\.operatorLocation\}<\/>; \}/,
+    'the operator, written out from lib/site/legal.ts');
+  for (const [name, src] of [['privacy', PRIVACY], ['terms', TERMS]]) {
+    says(src, /firstpass is operated by <Operator \/>\. &ldquo;We&rdquo; and &ldquo;us&rdquo; /, `who operates firstpass, and who "we" is (${name})`);
+    assert.doesNotMatch(src, new RegExp(`${fact('operator')}|${fact('operatorLocation')}`), `${name} hard-codes the operator`);
+  }
+});
+
+// firstpass is a name. It cannot own the questions, be liable for anything or
+// be party to an agreement; the person who operates it can. Where the terms
+// need someone to stand behind a sentence, they say "we", which the top of
+// the page defines.
+test('the terms put the operator, not the name, behind ownership, liability and the agreement', () => {
+  says(TERMS, /the software behind it belong to us and are protected by copyright/, 'who owns the content');
+  says(TERMS, /To the fullest extent the law allows, we are not liable for any indirect/, 'whose liability is limited');
+  says(TERMS, /are the whole agreement between you and us about firstpass\./, 'who the agreement is with');
+  assert.doesNotMatch(TERMS.replace(/\s+/g, ' '), /belong to firstpass|firstpass is not liable|between you and firstpass/,
+    'the terms still make the name a party');
 });
 
 test('the two pages take their shared facts from one place', () => {

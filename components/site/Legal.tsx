@@ -15,6 +15,12 @@ export function ContactEmail() {
   return <a href={`mailto:${LEGAL.contactEmail}`}>{LEGAL.contactEmail}</a>;
 }
 
+// Who "we" is on both pages, as one phrase from lib/site/legal.ts, so the
+// policy and the terms cannot name different people.
+export function Operator() {
+  return <>{LEGAL.operator}, {LEGAL.operatorIs} in {LEGAL.operatorLocation}</>;
+}
+
 // One frame for the long-form pages: a list of the sections beside the text at
 // desktop widths, a single readable column below that. The effective date is
 // the date of the policies; a page that is not one (the image credits) leaves

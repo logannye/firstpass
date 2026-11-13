@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ContactEmail, LegalPage, type LegalSection } from '@/components/site/Legal';
+import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
 import { LEGAL } from '@/lib/site/legal';
 
 export const metadata: Metadata = {
@@ -51,6 +51,11 @@ const sections: LegalSection[] = [
           Like every website, the services that host firstpass keep a log of requests: your IP address,
           your browser type, the page or file asked for, and the time. Sign-ins are recorded the same
           way.
+        </p>
+
+        <h3>What you send us</h3>
+        <p>
+          If you write to us, we receive your email address and whatever you put in the message.
         </p>
 
         <h3>What we do not collect</h3>
@@ -116,7 +121,12 @@ const sections: LegalSection[] = [
             password reset. It is given your email address and the email itself.
           </li>
         </ul>
-        <p>Beyond those three, we share personal information only in these cases:</p>
+        <p>
+          Two more carry the email you send us. <strong>ImprovMX</strong> forwards mail sent to{' '}
+          <ContactEmail /> to our mailbox, and <strong>Google</strong> runs that mailbox, in Gmail.
+          They are given what you write and the address you write from.
+        </p>
+        <p>Beyond those five, we share personal information only in these cases:</p>
         <ul>
           <li>when the law requires it, for example in response to a valid court order;</li>
           <li>
@@ -140,6 +150,10 @@ const sections: LegalSection[] = [
           Request logs are kept by our hosting and database providers for a limited period that they
           set, and are then deleted. Resend keeps its record of an email it has delivered for a
           limited period that it sets.
+        </p>
+        <p>
+          Email you send us stays in our mailbox until we delete it, and ImprovMX keeps a log of the
+          mail it forwards for a limited period that it sets.
         </p>
       </>
     ),
@@ -238,10 +252,16 @@ export default function Privacy() {
     <LegalPage
       title="Privacy policy"
       intro={
-        <p>
-          firstpass is a practice tool for the USMLE Step 1 exam. This page says what we collect when
-          you use it, why, and what you can do about it.
-        </p>
+        <>
+          <p>
+            firstpass is a practice tool for the USMLE Step 1 exam. This page says what we collect when
+            you use it, why, and what you can do about it.
+          </p>
+          <p>
+            firstpass is operated by <Operator />. &ldquo;We&rdquo; and &ldquo;us&rdquo; on this page
+            mean the operator.
+          </p>
+        </>
       }
       sections={sections}
     />

@@ -125,6 +125,26 @@ test('the manifest is linked, parses, and every icon in it is served', async () 
   }
 });
 
+// Where someone who finds a weakness is told to write (RFC 9116). Read off the
+// built site: the address is the one a reader of the privacy policy is given,
+// the file names itself on the sitemap's host, and its date has not passed.
+test('security.txt is served, gives the address the privacy policy gives, and has not expired', async () => {
+  const res = await fetch(BASE + '/.well-known/security.txt', { redirect: 'manual' });
+  assert.equal(res.status, 200, `/.well-known/security.txt returned ${res.status}`);
+  assert.match(res.headers.get('content-type') ?? '', /^text\/plain/);
+  const body = await res.text();
+  const field = (name) => (body.match(new RegExp(`^${name}: (.+)$`, 'm')) ?? [])[1];
+  const contact = field('Contact') ?? '';
+  assert.match(contact, /^mailto:[^@\s]+@[^@\s]+$/, 'security.txt gives no address to write to');
+  assert.ok((await text('/privacy')).includes(`href="${contact}"`), 'security.txt and the privacy policy give different addresses');
+  const left = new Date(field('Expires')) - Date.now();
+  assert.ok(left > 0, 'security.txt has expired');
+  assert.ok(left < 366 * 24 * 60 * 60 * 1000, 'security.txt expires more than a year from now');
+  const canonical = new URL(field('Canonical'));
+  assert.equal(canonical.origin, new URL((await sitemapUrls())[0]).origin, 'security.txt and the sitemap disagree about the host');
+  assert.equal(canonical.pathname, '/.well-known/security.txt');
+});
+
 test('the landing page describes the site in structured data, and claims nothing it does not have', async () => {
   const html = await text('/');
   const block = (html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/) ?? [])[1];

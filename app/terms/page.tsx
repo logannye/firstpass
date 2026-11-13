@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ContactEmail, LegalPage, type LegalSection } from '@/components/site/Legal';
+import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
 import { LEGAL } from '@/lib/site/legal';
 
 export const metadata: Metadata = {
@@ -95,8 +95,8 @@ const sections: LegalSection[] = [
     title: 'Our content',
     body: (
       <p>
-        The questions, the text and design of the site, and the software behind it belong to firstpass
-        and are protected by copyright and other laws. Some of the photographs and scans shown in
+        The questions, the text and design of the site, and the software behind it belong to us and
+        are protected by copyright and other laws. Some of the photographs and scans shown in
         questions come from other sources. They are in the public domain or are used under a licence
         from their authors, and the <Link href="/credits">image credits</Link> page lists them. These
         terms give you permission to use firstpass as described above and nothing more.
@@ -158,7 +158,7 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p className="font-semibold">
-          To the fullest extent the law allows, firstpass is not liable for any indirect, incidental,
+          To the fullest extent the law allows, we are not liable for any indirect, incidental,
           special or consequential loss arising from your use of the service. That includes an exam
           result, exam fees, lost time, lost opportunities and lost data. Our total liability for any
           claim relating to firstpass is limited to US ${LEGAL.liabilityCapUsd}.
@@ -197,9 +197,9 @@ const sections: LegalSection[] = [
     title: 'General',
     body: (
       <p>
-        These terms and the privacy policy are the whole agreement between you and firstpass about the
-        service. If a court finds part of these terms unenforceable, the rest still applies. If we do
-        not enforce a term at some point, we have not given up the right to enforce it later.
+        These terms and the privacy policy are the whole agreement between you and us about
+        firstpass. If a court finds part of these terms unenforceable, the rest still applies. If we
+        do not enforce a term at some point, we have not given up the right to enforce it later.
       </p>
     ),
   },
@@ -215,10 +215,16 @@ export default function Terms() {
     <LegalPage
       title="Terms of use"
       intro={
-        <p>
-          These are the rules for using firstpass. By creating an account or using the site, you agree
-          to them. If you do not agree, please do not use firstpass.
-        </p>
+        <>
+          <p>
+            These are the rules for using firstpass. By creating an account or using the site, you agree
+            to them. If you do not agree, please do not use firstpass.
+          </p>
+          <p>
+            firstpass is operated by <Operator />. &ldquo;We&rdquo; and &ldquo;us&rdquo; in these terms
+            mean the operator, and these terms are an agreement between you and the operator.
+          </p>
+        </>
       }
       sections={sections}
     />

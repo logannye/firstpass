@@ -8,8 +8,11 @@ merged and checked on the live site, again after the landing page was
 rebuilt around sign-up and the test-day positioning, again after the
 password reset was rebuilt, again once the sign-in settings were applied
 and a reset had been finished with a real email, again when Resend was
-chosen to deliver the email, and again on 2026-11-13 once Resend was
-connected and the site's own reset email was going out.
+chosen to deliver the email, again on 2026-11-13 once Resend was
+connected and the site's own reset email was going out, and again that
+day once Logan had reset his own password on the domain, the operator was
+named, mail to the support address was arriving, and Supabase's advisors
+and sign-in log had been read.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -32,6 +35,21 @@ request).
   02:56 UTC on 2026-11-13, Resend's records were written to the domain at
   03:41, and the first email known to have gone through it left at 03:47
   ("Done" has all three).
+- **firstpass is operated by Logan Nye, an individual in San Francisco,
+  California** (Logan, 2026-11-13). Both legal pages say so, and "we" on
+  them means the operator. A city and a state are published and a street
+  address is not. If a company is formed later, `lib/site/legal.ts` is the
+  one place the name changes, and the terms need reading again that day:
+  they are an agreement with a person now.
+- **Mail to `support@firstpassmd.com` is forwarded to the Gmail inbox Logan
+  already reads** (Logan, 2026-11-13, over a Google Workspace mailbox).
+  ImprovMX does the forwarding, on its free plan. It costs nothing and
+  there is no second inbox to forget. What it gives up: a reply goes out
+  from Logan's own Gmail address, and forwarded mail is the kind Gmail
+  filters hardest ("Done" has what the first test showed).
+- **Supabase stays on the free plan for now** (Logan, 2026-11-13: "Not
+  now"). What waits on Pro keeps waiting: backups, a proven restore, the
+  leaked-password check, and removing the keep-awake job.
 
 ### Why Supabase stays, given the offer to replace it
 
@@ -63,6 +81,7 @@ so the keys and billing stay in one place:
 | Need | Vendor | Why this one |
 |---|---|---|
 | Sending email | Resend | The only email provider in Vercel's marketplace; Supabase sends through it over SMTP. Connected from Resend's own account, because the marketplace would not provision its free plan ("Done") |
+| Mail to the support address | ImprovMX | Forwards to an inbox already read, free. Not in Vercel's marketplace: the account is Logan's own, under his Gmail address |
 | Error tracking | Rollbar | First relevant result in the marketplace; Sentry is also there and is the alternative |
 | Uptime checks | Checkly | The marketplace's monitoring provider |
 | Page analytics | Vercel Web Analytics | Built in, no cookies, so no consent banner |
@@ -291,17 +310,19 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       them and a mailbox elsewhere cannot be named without that provider's
       say. Our mail should pass: the reset email read on 2026-11-13 was
       signed for `firstpassmd.com` and returned to an address under it,
-      which is what DMARC compares. Not seen: a mailbox provider's own
-      verdict on a real email, which only a mailbox that filters shows
-      (Logan's own reset, "Logan, next").
+      which is what DMARC compares. Seen later the same day: Gmail's own
+      verdict, a pass, on two emails of ours (the support address entry,
+      below).
 - [x] **C · `firstpass-ashen.vercel.app` redirects to the domain**
       (2026-11-13, 12:04 UTC, on Logan's "proceed"). A permanent redirect
       (308) set on the address in the Vercel project, as `www` has. Path
       and query are kept: `/login?next=…`, `/sample` and `/auth/callback`
-      each answered with the same address on `firstpassmd.com`. It was
-      done before Logan's own reset on the domain, which this list had put
-      first: the old address was the same build as the domain, so it was
-      never a second way through a reset. That reset is still to do. The
+      each answered with the same address on `firstpassmd.com`. This list
+      had put Logan's own reset on the domain before this step, and it
+      was before it: 07:10 UTC, five hours earlier (below). Claude
+      believed at the time that the reset was still to do, and went ahead
+      because the old address was the same build as the domain, so it was
+      never a second way through a reset. The
       address was then taken off the sign-in service's list of places it
       will return a browser to (pushed 12:12 UTC with the entry below; the
       preview showed that line and the email, and nothing else). Asked
@@ -323,8 +344,9 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       in, with one link, to `/forgot-password` on the domain, and no
       picture. Read in the service's source (GoTrue v2.197.0) and not
       tried: a notice that cannot be sent does not stop the password
-      being saved. Not seen: the email in a real mail program, or in a
-      mailbox that filters.
+      being saved. Seen later the same day in Gmail, where it reads as
+      written; that copy was a forwarded one, and Gmail filed it as spam
+      (the support address entry, below).
       What it costs: a reset is two emails now, and each password the
       browser tests save is a real notice to a test inbox, four to a run
       (five went out on 2026-11-13: this check, and one run of that tier).
@@ -348,55 +370,226 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       are left as the library leaves them, because that link opens with
       them. Not done: a browser that got them before this and never signs
       in, asks or signs out again keeps them until they run out.
+- [x] **L · Logan reset his own password on the domain** (2026-11-13,
+      07:10 UTC), to the Gmail inbox he really uses. Read afterwards in the
+      sign-in service's log: two sign-ins refused at 07:09:44 and
+      07:09:54, a reset asked for at 07:10:06, finished at 07:10:29, and
+      the new password saved a second later. The email was in his inbox,
+      not in spam, and by Gmail's account of it was delivered one second
+      after it was written. It is the first email of ours sent to a
+      mailbox that filters what it takes. Gmail's checks on it: SPF
+      passed, and DKIM passed for `firstpassmd.com`. Its summary gives
+      DMARC as failed, and the email's own record of the checks has no
+      DMARC line at all: at 07:10 the domain had no DMARC record, which
+      came at 11:59. Emails after the record pass (the next entry). Not
+      seen: the password-changed notice in his inbox, because the notice
+      was switched on five hours after this reset; and Gmail's DMARC
+      verdict on an email of ours sent straight to a mailbox since the
+      record went up, which the next email a Gmail address gets from us
+      will show. Not tried: deleting an account on the domain ("The day
+      itself").
+      A correction to the record: for some hours Claude reported this
+      reset as not done, having read an empty `recovery_sent_at` on the
+      account. The sign-in service empties that field when the new
+      password is saved, so it says nothing about whether a reset
+      happened. The log is the record.
+- [x] **L+C · Mail to `support@firstpassmd.com` reaches Logan**
+      (2026-11-13, on Logan's choice of forwarding). ImprovMX, on its free
+      plan, forwards it to his Gmail inbox. Logan made the ImprovMX
+      account and its password. Claude added the domain there and then,
+      only once the domain was claimed in that account, wrote three
+      records to the domain's zone at Vercel (about 13:23 UTC): two MX
+      records, `mx1.improvmx.com` (10) and `mx2.improvmx.com` (20), and a
+      TXT record at the bare domain, `v=spf1 include:spf.improvmx.com
+      ~all`. The order matters: a domain whose MX records name a
+      forwarder where nobody has claimed it can be claimed there by
+      anyone. Two addresses are set at ImprovMX, `support` and a
+      catch-all, so mail to any name at the domain reaches the same
+      inbox. The site's own email is not touched: it returns to
+      `rsend.firstpassmd.com`, which has an SPF record of its own, and
+      nothing sends mail from the bare domain.
+      Tested at 13:26 UTC with the site's own sender: a reset email and a
+      password-changed notice for a throwaway account at
+      `support@firstpassmd.com`, made for the test and deleted five
+      minutes later. ImprovMX's log shows Gmail accepting both, 4 and 30
+      seconds after ImprovMX had them, and both are in Logan's Gmail.
+      **Gmail filed both as spam.** Its stated reason: "This message is
+      similar to messages that were identified as spam in the past." Its
+      checks on the notice all passed: SPF (for the forwarder's server),
+      DKIM for `firstpassmd.com`, and DMARC, the first DMARC pass seen
+      for our mail at a mailbox provider. So forwarding works and the
+      mail is authentic; where Gmail puts it is the open point, and a
+      filter settles it ("Logan, next"). Not tried: a letter from an
+      outside mailbox, which is what a student's would be. The two test
+      emails were our own no-reply sender writing to our own domain
+      through a forwarder, an unusual letter, and the one email of ours
+      sent straight to Logan's Gmail went to his inbox (the entry above).
+- [x] **C · Both legal pages say who operates firstpass and give the
+      support address, and the site has a `security.txt`** (pull request
+      #43). The privacy policy and the terms each say "firstpass is
+      operated by Logan Nye, an individual in San Francisco, California",
+      written from `lib/site/legal.ts` so the two cannot disagree. The
+      contact address on both is `support@firstpassmd.com`, where it was
+      another product's. The terms put the operator, not the product's
+      name, behind ownership, liability and the agreement itself. The
+      privacy policy gains what the address brings with it: that writing
+      to us gives us your address and your message, that ImprovMX forwards
+      that mail and Google holds the mailbox, and how long it is kept.
+      `/.well-known/security.txt` gives the same address for reports of a
+      weakness, an expiry date 330 days after the build that wrote it (so
+      each deployment renews it), and its own address on the domain.
+      `test/unit/legal.test.mjs` and `test/unit/security-txt.test.mjs`
+      hold the pages and the file to the code, and
+      `test/web/findable.test.mjs` reads the served file. Seen in a
+      browser on a local build, on a laptop and at phone width. To be
+      read on the live domain after the merge ("Claude, next").
+- [x] **C · Supabase's advisors and sign-in log are read** (2026-11-13),
+      in the dashboard, in Logan's browser. The desktop app's connection
+      still reaches only his other organisation, so it was not used.
+      Security advisor: no errors. Four warnings that two functions,
+      `reject_exam_session_during_study` and
+      `reject_study_block_during_exam`, may be executed by a signed-out or
+      a signed-in caller; one that leaked-password protection is off (it
+      needs the Pro plan); and a note that `items` has row-level security
+      and no rule, which is the design: nothing reads the bank with the
+      public key. Asked with the public key, both functions answer "not
+      found": they are trigger functions, which the API does not offer.
+      So the permission is unnecessary, not an opening. Performance
+      advisor: three warnings that the row rules on `blocks`, `responses`
+      and `exam_sessions` work out who is asking once for every row, and
+      four notes. One migration answers the warnings ("Claude, next").
+      Sign-in log: it starts at 2026-11-12, 17:25 UTC, because the free
+      plan keeps about a day, and the sign-in service keeps no audit
+      table in the database to fall back on (`auth.audit_log_entries` is
+      empty). One address in it was unfamiliar: a whole run of the
+      browser tests on 2026-11-12, 17:25 to 17:39 UTC, came from an
+      address that is not this Mac's usual one. It is registered to
+      PacketHub S.A., whose network NordVPN's servers are on, and NordVPN
+      is installed and running on the Mac that ran the tests. Read as
+      that Mac behind its VPN, and no key was changed.
+- [x] **C · How sign-in attempts are counted is measured** (2026-11-13).
+      Supabase allows 30 sign-ins and sign-ups per five minutes per
+      address, and 30 checks of a code or link, and it counts by the
+      address a request comes from. In its log, every sign-in, reset and
+      code check made on the live site comes from one of Vercel's servers
+      (Amazon addresses, at least two in a day's log) and never from the
+      visitor. So each limit is shared by everyone using the site at
+      once. A quiet day never reaches it. A room of people signing up in
+      the same five minutes would, and so would one person pressing a
+      button thirty times, for everybody. The service can be told the
+      visitor's address: a request made with a secret key may carry it in
+      an `Sb-Forwarded-For` header, once "IP address forwarding" is
+      switched on for the project (Authentication, Rate Limits). Read in
+      Supabase's guide and in the service's source (GoTrue v2.197.0,
+      `internal/sbff`), not tried; reaching a limit was not tried either.
+      What to do about it is under "Claude, next".
+- [x] **C · Spending is capped or watched on both accounts** (read
+      2026-11-13). Vercel: the team has a budget of $200 with alerts at
+      50, 75 and 100 percent of it. Pausing production at the limit is
+      off and was left off: a pause stops every project on the team, not
+      only this one. Supabase: the organisation is on the free plan,
+      which has nothing to bill. Look again the day Supabase moves to
+      Pro.
+- [x] **C · The empty Resend installation at Vercel stays** (Logan left
+      the choice to Claude, 2026-11-13). It is attached to no project,
+      has nothing provisioned in it and bills nothing, and removing it
+      gains only tidiness. If it is ever in the way: Vercel, the team's
+      Integrations, Resend, Remove.
+- [x] **C · The federal trademark register is searched for the name**
+      (2026-11-13, at the USPTO's own search). The name is crowded in
+      exam preparation. In class 41, education: a pending application for
+      "1 FIRSTPASS REAL ESTATE EXAM PREP" (serial 50100277, filed
+      2026-09-10, for exam preparation by online courses and practice
+      examinations), and a registered "FIRSTPASS" (registration 7637528,
+      American Sports Institute, education about sport). No live mark in
+      class 9, software. Off the register, `firstpassprep.com` sells
+      "FirstPass™" preparation for the pharmacy law exam. Limits: the
+      federal register only, exact and near-exact spellings, no state
+      registers, no search of unregistered use, and no opinion on whether
+      any of it stands in the way. That opinion is a trademark
+      attorney's, and the decision is Logan's ("Logan, next").
+- [x] **L · The domain's registrant email is verified** (read from Vercel
+      on 2026-11-13). The registrar has to confirm it within 15 days of
+      the purchase or switch the domain off, and it is confirmed.
 
 ## Logan, next
 
 In the order that unblocks the most.
 
-- [ ] **L · Reset your own password once on `firstpassmd.com`,** to the
-      mailbox you really use. A minute's work, and two checks nothing else
-      has made. It is the only one on the domain itself: ask, then type the
-      code from the email or open its link, and choose a password. And it
-      is the first email of ours sent to a mailbox that filters what it
-      takes: every one so far went to a test inbox that takes everything.
-      Two emails should come: the code, and then "Your firstpass password
-      was changed". If either lands in spam, say so, and if your mail
-      program shows an email's original, send on what it says after
-      `dmarc=`: the domain has a DMARC record since 2026-11-13 and this is
-      the first chance to see it pass. While there, make a throwaway
-      account and delete it: deleting an account has not been tried on the
-      domain either.
-- [ ] **L · Keep or remove the empty Resend installation at Vercel.** The
-      marketplace install that failed ("Done") left Resend listed under the
-      Vercel team's integrations with nothing in it and nothing billed. The
-      site does not use it. Removing it is tidy and changes nothing; it is
-      your account, so it is your click.
-- [ ] **L · Move Supabase to the Pro plan.** Ends the weekly pause, adds
-      daily backups, and unlocks the leaked-password check.
-- [ ] **L · Set up a mailbox for `support@firstpassmd.com`:** Google
-      Workspace, or a forwarding service to an inbox you already read. Claude
-      adds the DNS records either way. The legal pages still give
-      `team@holosbio.co`, another product's address.
-- [ ] **L · Name the operator** for the terms and privacy policy: yourself
-      or a company, with a postal address if a company.
-- [ ] **L · Approve the vendor accounts** as Claude starts each one through
-      Vercel: Rollbar, Checkly, and Cloudflare for Turnstile. (Resend is
-      done, from its own account.)
-- [ ] **L · Trademark search on "firstpass"** (USPTO, classes 9 and 41).
-      `firstpassprep.com` is a live "FirstPass" exam-prep product for the
-      pharmacy law exam.
-- [ ] **L · Reconnect the desktop app's Supabase connection** to the account
-      that owns firstpass. The command-line tool on this machine can reach
-      the project; the app's connection cannot, so the security and
-      performance advisors and the logs are still unread.
-- [ ] **L · A spending limit and usage alerts** on Vercel and on Supabase.
+- [ ] **L · A Gmail filter, so mail to the support address is never filed
+      as spam.** A minute: in Gmail, Settings, "Filters and Blocked
+      Addresses", "Create a new filter"; in "To" put
+      `support@firstpassmd.com`; "Create filter"; tick "Never send it to
+      Spam" (and a label, if one helps). Or say so and Claude makes it: a
+      filter is a standing rule in your mailbox, so it waits for your
+      yes. Then write to `support@firstpassmd.com` from any other account
+      and see it arrive. Not from the same Gmail address: Gmail keeps a
+      forwarded copy of a message you sent yourself out of the inbox.
+- [ ] **L · Accept the marketplace terms for Rollbar and for Checkly.**
+      Two commands in a terminal, from the project folder:
+      `vercel integration accept-terms rollbar` and
+      `vercel integration accept-terms checkly`. Vercel's tool takes that
+      step only from a person at a keyboard. Claude then provisions each
+      on a free plan named in the command, and wires it in.
+- [ ] **L · A Cloudflare account**, for Turnstile (free). Sign up or sign
+      in; Claude does the rest from there. Turnstile also waits on the
+      tests moving off the production project ("Once Supabase is on
+      Pro").
+- [ ] **L · Decide what to do about the name.** The register search is in
+      "Done". The choices are a trademark attorney's opinion, a filing of
+      your own, another name, or going ahead knowing what is there.
+- [ ] **L · Move Supabase to the Pro plan**, when you choose to (declined
+      for now on 2026-11-13). Ends the weekly pause, adds daily backups,
+      and unlocks the leaked-password check.
+- [ ] **L · Say where DMARC reports should go.** The domain can receive
+      mail now, so the record can name an address. Either the reports
+      arrive in your Gmail as attachments, a few a day, or a report
+      reader is chosen to turn them into a page. Either is a change to a
+      DNS record.
+- [ ] **L · Decide whether firstpass invites security reports.** The terms
+      forbid probing the site, and `security.txt` gives an address for
+      whoever finds a weakness anyway. That is a common pairing, and one
+      sentence of policy (report it to us, do not use it, and we will not
+      pursue a report made in good faith) would make it a deliberate one.
+- [ ] **L · Optional: reply from the support address.** A reply to a
+      student goes out from your own Gmail address today. Gmail's "Send
+      mail as" should be able to send as `support@firstpassmd.com`
+      through Resend (not tried); it needs a Resend key typed into Gmail,
+      which is yours to type.
+- [ ] **L · Optional: reconnect the desktop app's Supabase connection** to
+      the organisation that owns firstpass. Nothing waits on it any more:
+      the advisors and the log were read in the dashboard.
 
 ## Claude, next
 
-### As soon as the items above allow
+### Now
 
-- [ ] **C · After the mailbox:** `/.well-known/security.txt`, and the
-      support address in the legal pages.
+- [ ] **C · After pull request #43 is merged:** read both legal pages and
+      `/.well-known/security.txt` on the domain, and run the production
+      gate.
+- [ ] **C · Sign-in attempts counted so that a crowd is not refused,
+      before anything is announced to a room.** Measured in "Done": each
+      limit of 30 per five minutes is shared by every visitor, because
+      Supabase sees Vercel's address. Two changes, and Claude's advice is
+      both, in this order. First raise the two numbers
+      (`sign_in_sign_ups` and `token_verifications` in
+      `supabase/config.toml`) to what a room needs. That is one settings
+      push, and it also covers a class behind one campus address, which
+      the second change does not. Then have the site pass the visitor's
+      address to the sign-in service, so that one visitor can no longer
+      use up everyone's allowance: a client that holds the secret key and
+      is used for nothing but sign-in calls, and "IP address forwarding"
+      switched on for the project. Until Turnstile is on, a higher number
+      is also a higher number for anyone calling Supabase directly,
+      around the site. Each is a setting on the live project, so each
+      needs Logan's yes.
+- [ ] **C · One migration for what the advisors reported:** take the
+      permission to execute the two trigger functions away from the
+      signed-out and signed-in roles, and have the row rules on `blocks`,
+      `responses` and `exam_sessions` work out who is asking once for a
+      query, not once for a row. The tests that hold those rules run
+      against the live database, so the migration is applied on Logan's
+      yes and the tests are the check afterwards.
 - [ ] **C · On or after 2026-11-19, a week of firewall counts:** read what
       the two rules counted (the project's Firewall page in Vercel, filtered
       by rule), confirm no real visitor comes near either number, then set
@@ -407,18 +600,8 @@ In the order that unblocks the most.
       from one address is an ordinary minute. Choose the number from the
       counts, not from the current 20.
 
-### Once Supabase is on Pro and readable
+### Once Supabase is on Pro
 
-- [ ] **C · Read the Supabase security and performance advisors** and fix
-      what they report.
-- [ ] **C · Check how sign-in attempts are counted.** Supabase limits
-      sign-ins to 30 per five minutes per address, and every request reaches
-      it from Vercel's servers, not from the visitor. If a burst of real
-      sign-ups can trip that limit, raise it and let the firewall and
-      Turnstile do the per-visitor limiting. The same holds for a reset
-      code typed on the page: Supabase checks 30 codes or links per five
-      minutes per address (its dashboard, read 2026-11-13), and the page's
-      check also comes from Vercel.
 - [ ] **C · A second Supabase project for tests and previews.** Vercel's
       Preview environment and the test suite point at it; production data is
       no longer touched by a test run, and the test accounts leave
@@ -436,13 +619,15 @@ In the order that unblocks the most.
       password-changed notice). What is left: the confirmation and
       change-of-address emails written in firstpass's voice, as the reset
       email is; and the two steps after `p=none`. First an address for
-      DMARC reports (`rua=`), once the domain has a mailbox to receive
-      them or a report reader is chosen: until then nothing tells us who
-      else sends mail in the domain's name, or whether ours passes
-      everywhere. Then, after a few weeks of clean reports and once the
-      `support@` mailbox signs its own mail for the domain,
-      `p=quarantine`: only that asks a mailbox provider to set aside mail
-      that pretends to be from firstpass. Each of these is a setting or a
+      DMARC reports (`rua=`), which the domain can now receive ("Logan,
+      next" has the choice): until then nothing tells us who else sends
+      mail in the domain's name, or whether ours passes everywhere. Then,
+      after a few weeks of clean reports, `p=quarantine`: only that asks
+      a mailbox provider to set aside mail that pretends to be from
+      firstpass. Nothing sends mail as the domain today except Resend,
+      which signs it; if replies are ever sent as `support@`, they have
+      to go through a sender that signs for the domain too, before that
+      step. Each of these is a setting or a
       DNS record, so each needs Logan's yes. Two numbers to keep in view
       as they are added: Supabase's dashboard gives 25 emails an hour for
       the whole project, and Resend's free plan carries 100 a day and
@@ -465,11 +650,12 @@ In the order that unblocks the most.
 - [ ] **C · Uptime check** every few minutes on the home page, the sample
       block and a signed-out API route, alerting by email.
 - [ ] **C · Vercel Web Analytics and Speed Insights.**
-- [ ] **C · Rewrite the legal pages for what changed:** the operator, the
-      support address and each new vendor that touches personal data.
-      `test/unit/legal.test.mjs` holds them to the code. Resend is named
-      already (2026-11-12), ahead of being connected; the error tracker and
-      the uptime check are the next two to weigh.
+- [ ] **C · Name each new vendor that touches personal data in the legal
+      pages,** before it is handed any. `test/unit/legal.test.mjs` holds
+      the pages to the code. The operator, the support address, Resend,
+      ImprovMX and Google are there (pull request #43 for all but
+      Resend); the error tracker and the uptime check are the next two
+      to weigh.
 - [ ] **L+C · Google Search Console and Bing Webmaster Tools.** Logan adds
       the property from his account; Claude places the verification record
       and submits the sitemap.
@@ -519,9 +705,36 @@ In the order that unblocks the most.
   the hourly one to start applying the day confirmation is turned on.
 - **DMARC is at its first step.** The record is `p=none` with no address
   for reports: it tells a mailbox provider the domain has a policy and
-  asks for nothing. And no email of ours has yet been sent to a mailbox
-  that filters what it takes, so whether Gmail or Outlook puts the reset
-  email in the inbox is not known until Logan's own reset.
+  asks for nothing. Gmail has passed two of our emails on it, both of
+  them forwarded copies.
+- **Where our email lands is known from three emails.** One reset email
+  sent straight to a Gmail address went to the inbox. Two sent through
+  the support address's forwarder were filed as spam. Nothing has been
+  sent to Outlook, Yahoo or a university mailbox, and many students will
+  read it in one of those.
+- **The support address is a forwarder, not a mailbox.** Mail to any name
+  at the domain goes through ImprovMX to Logan's Gmail. Gmail filed the
+  first two forwarded emails as spam, so until the filter in "Logan,
+  next" exists a student's letter may sit in spam, which Gmail empties
+  after 30 days. A reply goes out from Logan's own address. And the
+  catch-all means that inbox gets whatever is sent to any address at the
+  domain, wanted or not.
+- **The limits on sign-in attempts are shared by every visitor,** thirty
+  per five minutes for each of Vercel's addresses, because Supabase sees
+  Vercel and not the visitor ("Done", and the fix under "Claude, next").
+  Thirty attempts from anyone use up the allowance for everyone on that
+  address, and it comes back a little at a time.
+- **There is no lasting record of sign-in events.** The sign-in service
+  keeps no audit table in the database, and Supabase's log on the free
+  plan goes back about a day. A question about who signed in last week
+  cannot be answered.
+- **The terms forbid testing the site's security, and `security.txt`
+  gives an address for reports of weaknesses,** with no policy between
+  the two ("Logan, next").
+- **Only the guides give their own address in their social card
+  (`og:url`).** The landing page and the rest leave it out on purpose:
+  set once for the whole site it would give every page the home page's
+  address. `lib/site/guides.ts` is how a page sets its own.
 - **A browser that made its account or asked for a reset before
   2026-11-13 still carries the sign-in library's unused cookies,** until
   it next signs in, asks for a reset or signs out, or until they run out
@@ -530,14 +743,13 @@ In the order that unblocks the most.
   password-changed notices for the passwords it saves, to its own test
   inboxes and through the same sender and the same daily number as
   everyone's. A second Supabase project for tests ("Once Supabase is on
-  Pro and readable") would take them off production.
+  Pro") would take them off production.
 - **No bot check** on sign-up, sign-in or reset, and sign-up can be called at
   Supabase directly, around the site and its firewall.
 - **The database is on Supabase's free tier:** it pauses after a week without
   activity (a daily GitHub job keeps it awake) and has no automatic backups.
 - **The tests run against the production database.**
 - **No error tracking, no uptime check, no analytics.**
-- **The legal pages name no operator** and give another product's address.
 - **GitHub is on the free plan**, where a private repository cannot have a
   protected `main`. The repository has to stay private (`reference/`). The
   new workflow reports on every pull request, but nothing forces a merge to
