@@ -50,18 +50,7 @@ const STUDY: [string, string][] = [
   ['40 questions', '1 hour'],
 ];
 
-// What a careful reader asks before trusting the word "exact": where it stops.
-// Each answer is held to the product by the README's own list of what is and
-// is not replicated.
-const ANSWERS: [string, string][] = [
-  ['Is this the real exam software?', 'No. firstpass is an independent rebuild, measured from the exam software so that the screen, the tools and the timing match. It is not affiliated with or endorsed by the FSMB or the NBME.'],
-  ['Are these real Step 1 questions?', 'No. Real exam questions are confidential. Every question here is original, written in the form of the exam’s published sample questions and weighted to its published content outline.'],
-  ['What does it cost?', 'Nothing. Create an account with an email address and a password, and start a block. There is no card to enter.'],
-  ['Why is there no score at the end of an exam day?', 'Because test day does not give you one either. A study block does: end it and you see your score and the answer key.'],
-  ['Can I practice on my phone?', 'You can look, but practice on a laptop or a desktop. The exam screen has one layout, the exam’s own, and test day is not on a phone.'],
-];
-
-const h2 = 'font-display text-[2rem] font-medium leading-[1.12] tracking-[-0.015em] text-ink sm:text-[2.5rem]';
+const h2 ='font-display text-[2rem] font-medium leading-[1.12] tracking-[-0.015em] text-ink sm:text-[2.5rem]';
 const lede = 'mt-5 max-w-[58ch] text-lg leading-relaxed text-muted';
 const inlineLink = 'font-semibold text-chrome underline underline-offset-4 hover:text-chrome-deep';
 
@@ -225,20 +214,6 @@ export default function Home() {
               </p>
             </div>
             <BlueprintChart />
-          </div>
-        </section>
-
-        <section id="answers" className="scroll-mt-8">
-          <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 sm:px-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16 lg:py-28">
-            <h2 className={h2}>What it is, and what it isn&rsquo;t.</h2>
-            <dl className="divide-y divide-rule border-y border-rule">
-              {ANSWERS.map(([question, answer]) => (
-                <div key={question} className="py-6">
-                  <dt className="text-lg font-semibold text-ink">{question}</dt>
-                  <dd className="mt-1.5 max-w-[62ch] leading-relaxed text-muted">{answer}</dd>
-                </div>
-              ))}
-            </dl>
           </div>
         </section>
 

@@ -152,9 +152,26 @@ reader should finish a paragraph feeling steadier than when they started it.
 
 The landing page says the position in its first screen and makes the account
 there: two fields and one button, with nothing above them but the name and
-Sign in. Below it, in order: the working screen, the idea, the tools, the
-day, the questions, and the questions a careful reader asks ("What it is, and
-what it isn't"). That last section is part of the claim. It stays.
+Sign in. Below it, in order: the working screen, the idea, the tools, the day
+and the questions.
+
+The landing page does not list what firstpass is not. Until 2026-11-13 it
+ended with five questions and answers under the heading "What it is, and what
+it isn't", and this page said that section stays. Logan took it out that day:
+it advertised its five items as shortcomings. Nothing in "Where the claim
+stops" moved with it. Each limit is still said on the page, once and as a
+fact:
+
+- the questions are original, in the section about them;
+- firstpass is independent of the FSMB and the NBME, in the footer, as on
+  every page;
+- an account is free, in the box where one is made;
+- an exam day ends without a score, in the paragraph about the day;
+- the exam screen is sized for a laptop, said to a phone visitor beside the
+  sample link.
+
+The last two are gaps in the product and not only in the wording. If either
+is closed, its sentence is rewritten the same day.
 
 ### Search
 
