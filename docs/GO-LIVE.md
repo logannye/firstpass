@@ -670,8 +670,8 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       migration and nothing else, and the database then reported itself up
       to date. With the index in place the dashboard's page test and the
       exam-day report's were run on `main` against the live database: 13 of
-      13 each. Pull request #50, the design and the plan, was closed
-      unmerged: #53 had carried both. Not checked: the dashboard signed in
+      13 each. Pull request #50, the design and the plan, needed no
+      merge of its own: #53 carried both, and GitHub marked #50 merged. Not checked: the dashboard signed in
       on production, which only Logan can do ("Logan, next"), and whether
       the index changed the page's speed. Found afterwards: a signed-out
       visitor who follows `/exam?size=10` is sent to sign in and arrives at
