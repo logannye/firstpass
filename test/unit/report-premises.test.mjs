@@ -58,3 +58,13 @@ test('the privacy policy names the report among the uses of stored answers', () 
   assert.match(policy, /show you a report of an exam day when it is over/,
     'the report puts stored answers to a use the privacy page does not name');
 });
+
+// The dashboard's figures are a second use of stored answers: counted across
+// blocks and days, over time and by subject. Its line in the policy is its own
+// pull request (#51), to be merged before the dashboard is.
+test('the privacy policy names the dashboard\'s figures among the uses of stored answers', () => {
+  assert.ok(existsSync(join(root, 'app/dashboard/Progress.tsx')), 'this test is about the dashboard\'s figures');
+  const policy = read('app/privacy/page.tsx').replace(/\s+/g, ' ');
+  assert.match(policy, /show you how you are doing across your blocks and exam days/,
+    'the dashboard puts stored answers to a use the privacy page does not name');
+});

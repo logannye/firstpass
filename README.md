@@ -726,6 +726,58 @@ npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
   --test-global-setup=./test/web/global-setup.mjs --test test/web/exam-report.test.mjs
 ```
 
+## The daily dashboard
+
+`/dashboard` is where a student lands after signing in. From the top: what to
+do today (the exam day that is running, the study block left open, a first
+ten-question block for a new account, or a new study block), how they are
+doing (all time, the last 7 days, how many live questions they have not been
+given, week by week, and the full exam days they have sat), the same count by
+system and by discipline with the weakest first, the last eight study blocks
+with each block's own score, and the exam days with their reports.
+
+What a number means is decided in one file, `lib/exam/progress-core.ts`, and
+written out in `docs/superpowers/specs/2026-11-13-study-dashboard-design.md`
+under "What the numbers mean". In short:
+
+- **A question counts once**, in the first block it was given in. A second
+  attempt changes no headline figure. A recent study block's own line is the
+  one place that shows a block's score with its repeats.
+- **A question left blank counts as given and not correct**, as it does in
+  the exam-day report.
+- **Only a finished block counts**, and a block of an exam day only once that
+  day is over. An abandoned block and an open block add nothing, though their
+  questions are no longer "new to you".
+- **A percent is shown from ten questions up.** Below that the counts are
+  shown without one.
+- **Blocks begun before November 13, 2026 are not read.**
+
+Nothing is stored for the dashboard. Each request reads the student's blocks
+and answers and counts them (`lib/exam/progress.ts`), with the service key, so
+every query on blocks and exam days carries the signed-in student's id. The
+page holds totals only: no question id, stem, option or key.
+
+The first button of a new account links to `/exam?size=10`. The exam's
+redirect carries a size over only if it is 10, 20, 30 or 40, and the start
+screen then has that size chosen. It starts nothing.
+
+A study block's clock runs in the browser, so the time a study block took is
+not stored and the dashboard shows none. A study block's score and answer key
+are shown once, when the block ends, and are not kept: a recent block's line
+is counted again from the stored answers and today's key.
+
+`test/web/dashboard.test.mjs` reads the page from the built site against the
+live database, as two accounts of its own: that a repeat is not counted twice,
+that a blank counts against the percent, that an abandoned and an open block
+add nothing, that another account sees none of it, that no question id, stem
+or option is in the response, and that a phone is not scrolled sideways. It
+sends no email and removes its rows, so it can be run alone:
+
+```bash
+npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
+  --test-global-setup=./test/web/global-setup.mjs --test test/web/dashboard.test.mjs
+```
+
 ## Resetting a password
 
 One address, `/forgot-password`. Which screen a visitor sees is decided on

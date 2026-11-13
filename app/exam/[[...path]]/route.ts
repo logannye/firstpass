@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server';
 import { resolveAsset } from '@/lib/exam-assets';
 
 export async function GET(
-  _request: Request,
+  request: Request,
   { params }: { params: Promise<{ path?: string[] }> }
 ) {
   const { path } = await params;
@@ -18,7 +18,12 @@ export async function GET(
   // (127.0.0.1, or the public host behind a proxy); an absolute redirect built
   // from it crosses origins and the client drops the session cookie on the way.
   if (!path || path.length === 0) {
-    return new NextResponse(null, { status: 307, headers: { Location: '/exam/index.html' } });
+    //
+    // One thing is carried over: a block size the dashboard's first button asks
+    // for, and only if it is one of the four the start screen offers.
+    const size = new URL(request.url).searchParams.get('size');
+    const query = size !== null && /^(10|20|30|40)$/.test(size) ? `?size=${size}` : '';
+    return new NextResponse(null, { status: 307, headers: { Location: `/exam/index.html${query}` } });
   }
 
   const asset = resolveAsset(path ?? []);

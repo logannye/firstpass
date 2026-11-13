@@ -448,6 +448,14 @@
       });
   }
 
+  // A link can ask for a block size: /exam?size=10, from the dashboard's
+  // first button. It chooses the size on the start screen and starts nothing.
+  // It is followed once: after that the start screen shows the last size used.
+  var sizeAskedFor = (function () {
+    var m = /[?&]size=(10|20|30|40)(?:&|$)/.exec((typeof window !== "undefined" && window.location && window.location.search) || "");
+    return m ? Number(m[1]) : null;
+  })();
+
   function enterLauncher() {
     stopSessionClock();
     clearServerError();
@@ -459,7 +467,8 @@
     var el = document.getElementById("launcher");
     el.hidden = false;
     var st = S1.state.get();
-    S1.launcher.render(el, spec(), (st && st.blockSize) || S1.launcher.DEFAULT_SIZE);
+    S1.launcher.render(el, spec(), sizeAskedFor || (st && st.blockSize) || S1.launcher.DEFAULT_SIZE);
+    sizeAskedFor = null;
     setShellBusy(false);
     var first = el.querySelector && (el.querySelector("#beginExam") || el.querySelector("#beginBlock"));
     if (first && first.focus) first.focus();

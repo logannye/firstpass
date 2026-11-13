@@ -3,11 +3,14 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { Notice } from '@/components/site/FormControls';
 import { LocalTime } from '@/components/site/LocalTime';
-import { Disclaimer, buttonPrimary } from '@/components/site/SiteChrome';
+import { Disclaimer } from '@/components/site/SiteChrome';
 import { Wordmark } from '@/components/site/Wordmark';
 import { serviceClient } from '@/lib/exam/db';
+import { loadProgress, type OpenBlock } from '@/lib/exam/progress';
+import type { Progress } from '@/lib/exam/progress-core';
 import { LIST_LIMIT, listExamDays, type DayList, type DayListRow } from '@/lib/exam/report';
 import { createClient } from '@/lib/supabase/server';
+import { BySubject, HowYouAreDoing, RecentBlocks, Today } from './Progress';
 
 export const metadata: Metadata = { title: 'Dashboard', robots: { index: false, follow: false } };
 
@@ -80,6 +83,20 @@ export default async function Dashboard({
     console.error('dashboard: the list of exam days could not be read', problem);
   }
 
+  // The figures are an addition too, and fail apart from the list: a question
+  // missing from the bank stops them (there is no total that leaves one out)
+  // and must not take the list of exam days, or the way into the exam, with it.
+  // They are read after the list, which brings a day whose time ran out up to
+  // date; a second reading of such a day would find it already over.
+  let progress: Progress | null = null;
+  let open: OpenBlock | null = null;
+  try {
+    ({ progress, open } = await loadProgress(serviceClient(), data.user.id));
+  } catch (problem) {
+    console.error('dashboard: the figures could not be worked out', problem);
+  }
+  const running = examDays?.days.find((day) => day.kind === 'running') ?? null;
+
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="border-b border-rule">
@@ -103,23 +120,24 @@ export default async function Dashboard({
             <Notice tone="info">Your password has been changed.</Notice>
           </div>
         )}
-        <h1 className="font-display text-[2.5rem] font-medium leading-[1.08] tracking-[-0.015em] text-ink sm:text-5xl">
-          Ready when you are.
-        </h1>
-        <p className="mt-4 max-w-[56ch] text-lg leading-relaxed text-muted">
-          The exam opens on its start screen, where you choose between a full exam day and a single study
-          block. If you left a block or an exam day unfinished, it picks up where you stopped.
-        </p>
-        {/* A plain link: /exam is the exam shell, served by a route handler,
-            and not a page the router can move to. As a router link it was
-            fetched ahead of time on every visit here, and that request never
-            finished. */}
-        <a href="/exam" className={`${buttonPrimary} mt-8`}>Open the exam</a>
+        <Today
+          running={running && running.kind === 'running' ? running : null}
+          open={open}
+          started={progress === null ? null : progress.started}
+        />
+
+        <HowYouAreDoing progress={progress} examDays={examDays} />
+        <BySubject progress={progress} />
+        <RecentBlocks progress={progress} />
 
         <section aria-labelledby="exam-days" className="mt-16 border-t border-rule pt-10">
           <h2 id="exam-days" className="font-display text-[1.75rem] font-medium leading-tight tracking-[-0.01em] text-ink">
             Your exam days
           </h2>
+          <p className="mt-3 max-w-prose leading-relaxed text-muted">
+            Eight hours on the clock. The last screen shows no score, as on the real exam, and the
+            day&rsquo;s report is here when it is over.
+          </p>
           {examDays === null && (
             <p className="mt-3 leading-relaxed text-muted">Your exam days cannot be shown right now.</p>
           )}
@@ -135,24 +153,6 @@ export default async function Dashboard({
             <p className="mt-3 text-sm text-muted">{`These are your ${LIST_LIMIT} most recent exam days.`}</p>
           )}
         </section>
-
-        <dl className="mt-16 grid gap-x-12 gap-y-8 border-t border-rule pt-10 sm:grid-cols-2">
-          <div>
-            <dt className="text-lg font-semibold text-ink">Exam day</dt>
-            <dd className="mt-1.5 max-w-[46ch] leading-relaxed text-muted">
-              Fourteen 30-minute blocks of 20 questions, an optional tutorial and 55 minutes of break time.
-              Eight hours on the clock. The last screen shows no score, as on the real exam, and the
-              day&rsquo;s report is here when it is over.
-            </dd>
-          </div>
-          <div>
-            <dt className="text-lg font-semibold text-ink">Study block</dt>
-            <dd className="mt-1.5 max-w-[46ch] leading-relaxed text-muted">
-              10, 20, 30 or 40 questions at 90 seconds each. End the block to see your score and the
-              answer key.
-            </dd>
-          </div>
-        </dl>
       </main>
 
       <footer className="border-t border-rule">

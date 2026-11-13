@@ -647,6 +647,27 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       flow 60 of 60. Merged at 21:08 UTC (`542703b`) at the commit whose
       four checks had passed. Not shown: that the failure is gone. It was
       rare before today, so only time on the hosted runners will say.
+- [x] **L · The documents pull request, #45, is merged** (2026-11-13, 21:21
+      UTC, `11b2063`), on Logan's word, with its three checks green: the
+      report's design, its plan and this file. `main`'s checks passed after
+      it.
+- [x] **L · The design for the daily dashboard is approved** (2026-11-13),
+      in Logan's words "Let's skip the exam date for now then. Everything
+      else is approved". The design is pull request #50. Headline figures
+      count first attempts only and a blank counts against every percent.
+      The exam date and its countdown are under the design's "Later".
+- [x] **L · Pull request #51 is merged** (2026-11-13, 22:50 UTC,
+      `2c97ffb`), on Logan's word, at the commit whose four checks had
+      passed: the privacy page names the dashboard's figures, effective the
+      same day.
+- [x] **C · The daily dashboard is built, and not merged** (2026-11-13).
+      Three pull requests, in the order they should go in: #51 (the privacy
+      page names the figures; its "effective" date must be the day it is
+      merged), #52 (an index on `blocks` by student and start time; merging
+      it applies nothing, and applying it to the live database needs
+      Logan's yes of its own), then the dashboard itself, which is a draft
+      until #51 is in: one of its tests fails without the policy's line, on
+      purpose. What was checked and what was not is in that pull request.
 - [x] **C · Supabase's advisors and sign-in log are read** (2026-11-13),
       in the dashboard, in Logan's browser. The desktop app's connection
       still reaches only his other organisation, so it was not used.
@@ -725,12 +746,10 @@ In the order that unblocks the most.
       an outside mailbox is the one thing not tried. Not from the same
       Gmail address: Gmail keeps a forwarded copy of a message you sent
       yourself out of the inbox.
-- [ ] **L · Open one exam-day report on the live site, signed in.** Nobody
-      else can sign in to production. A day has a report once one of its
-      blocks was opened and closed, and only days begun on or after November
-      13, 2026 have one. The exam's last screen departs from the design's
-      words in one place (#49's description says where); say if you want the
-      one wording instead.
+- [ ] **L · Merge, or send back, the dashboard's pull requests:** #51,
+      then #52, then the dashboard ("Done" says why in that order). #50
+      holds the design and the plan, which the dashboard's pull request also
+      carries, so it can go in at any time or be closed.
 - [ ] **L · Then: what a phone gets.** The landing page no longer answers
       it as a question. What the product does today is under "Not
       infrastructure, but a visitor will notice".
@@ -881,6 +900,13 @@ In the order that unblocks the most.
 
 ## Still true and still open
 
+- **A study block's score and answer key are shown once, when the block
+  ends, and are not kept.** The dashboard counts a past study block again
+  from its stored answers and today's key, and shows totals only: there is
+  no way back to a past block's questions. The time a study block took is
+  not stored either, because its clock runs in the browser. A study block
+  left open stays open until the student resumes it, and while it is open
+  no exam day can be begun.
 - **Sign-up does not verify the email address.** A mistyped address makes an
   account whose password can never be reset. Fixed by turning on email
   confirmation, which the sender can now carry ("Once the vendor accounts
