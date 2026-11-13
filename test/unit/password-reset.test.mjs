@@ -66,6 +66,20 @@ test('the pages ask for a code only while the email that carries one is register
   assert.equal(RESET_EMAIL_HAS_CODE, registration().live);
 });
 
+// The live project's mail sender is connected from the sender's own dashboard
+// and never set in the settings file. The push treats the two cases apart
+// (supabase CLI v2.98.2, pkg/config/auth.go). With no [auth.email.smtp] table
+// it neither compares nor sends anything about the sender, and it leaves the
+// hourly limit on emails alone as well. With the table declared and
+// `enabled = false` it sends an empty host, and Supabase reads an empty host
+// as "switch the sender off". Declared and enabled, it would overwrite the
+// live sender and need its key kept on the machine that pushes. So the table
+// stays out, both ways.
+test('the settings file declares no mail sender, so a push can neither change the live one nor switch it off', () => {
+  assert.doesNotMatch(read('supabase/config.toml'), /^[ \t]*\[auth\.email\.smtp\]/m,
+    'supabase/config.toml declares [auth.email.smtp]: a push would now overwrite the live sender, or switch it off');
+});
+
 // {{ .SiteURL }} in the email is the site address in the settings file. A
 // slash at its end would double the one the link adds after it.
 test('the link in the email is built on the domain, with no slash to double', () => {

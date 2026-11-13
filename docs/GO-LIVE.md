@@ -6,8 +6,9 @@ audit of the repository, the live site and the hosting accounts on
 2026-11-12, and updated the same day after the first batch of work was
 merged and checked on the live site, again after the landing page was
 rebuilt around sign-up and the test-day positioning, again after the
-password reset was rebuilt, and again once the sign-in settings were applied
-and a reset had been finished with a real email.
+password reset was rebuilt, again once the sign-in settings were applied
+and a reset had been finished with a real email, and again when Resend was
+chosen to deliver the email.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -21,6 +22,13 @@ request).
   built now (see "Later: charging").
 - **The stack stays:** Vercel for hosting, Supabase for the database and
   sign-in, GitHub for the code.
+- **Resend delivers the email** (decided 2026-11-12, over moving to the Pro
+  plan for it). Supabase still writes each email and hands it to Resend. A
+  sender of our own is the one choice that does all three things the reset
+  needs: it lets Supabase take our own email, it lifts the limit of two
+  emails an hour, and it puts firstpass on the From line. The privacy policy
+  names Resend before Resend is handed anything ("Logan, next" has the
+  order).
 
 ### Why Supabase stays, given the offer to replace it
 
@@ -199,21 +207,49 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
 
 In the order that unblocks the most.
 
-- [ ] **L · Reset your own password once on `firstpassmd.com`.** A
-      minute's work, and the only check made on the domain itself: ask, open
-      the email in the same browser within five minutes, choose a password.
-      The whole site gets two reset emails an hour, so if the page says to
-      try again in an hour, that is the limit and not a fault. While there,
-      make a throwaway account and delete it: deleting an account has not
-      been tried on the domain either.
-- [ ] **L · Choose what unlocks the reset email: a sender of our own, or
-      the Pro plan.** Either ends the refusal above. A sender of our own
-      (Resend, started through Vercel) is the one that also lifts the limit
-      of two emails an hour, which Supabase's documentation says only a
-      sender of our own can change, and takes "Supabase Auth" off the From
-      line. It is "Email from the domain" below, and it needs the vendor
-      account approved and the sender's key typed into Supabase, which is
-      Logan's to do. Claude then turns the email on ("Claude, next").
+- [ ] **L · Connect Resend, in three steps.** Steps 1 and 2 hand Resend
+      nothing about anyone and can be done at any time. Step 3 only once the
+      privacy policy that names Resend is live: the policy promises to say
+      who is handed an email address before they are. Nobody types a key at
+      any step, and the free plan is enough (3,000 emails a month, 100 a
+      day).
+      1. **Install it through Vercel.** In a terminal, from the main
+         checkout (the folder linked to the Vercel project):
+         `vercel integration add resend --name firstpass-email --meta domain=firstpassmd.com --meta region=us-east-1 --billing-plan free --no-connect`.
+         It asks you to accept Resend's terms; that question is yours, and
+         the command cannot answer it for you. `--no-connect` because the
+         site itself never talks to Resend (Supabase does), so no key goes
+         into the Vercel project. If the command balks, the same install is
+         a button on `vercel.com/marketplace/resend`.
+      2. **Let Resend add its DNS records.** `vercel integration open resend`,
+         from the same folder, opens Resend's dashboard, signed in. Under
+         Domains, on `firstpassmd.com`, press **Auto Configure** and
+         approve. The domain's DNS is at Vercel, so Resend writes its
+         records itself. Its guide lists three: an MX and an SPF record at
+         `send.firstpassmd.com`, and a DKIM key at
+         `resend._domainkey.firstpassmd.com`. None is at the bare domain, so
+         a mailbox for `support@` can still be added later. The domain shows
+         as verified a few minutes after.
+      3. **Connect it to Supabase.** Still in Resend: Settings,
+         Integrations, **Connect to Supabase**. Approve, choose the
+         firstpass project (its reference starts `mwwm`) and the
+         `firstpassmd.com` domain, press **Add API Key**, give the sender
+         name `firstpass` (and the address `no-reply@firstpassmd.com` where
+         it asks for one), and press **Configure SMTP Integration**. Resend
+         makes a key and writes it into Supabase itself.
+      From that press on, Resend delivers the email and the limit of two an
+      hour is gone (Supabase's guide says 30 an hour to start, raised under
+      Authentication, Rate Limits). The email is still Supabase's default
+      until Claude turns ours on ("Claude, next"), which takes a few minutes
+      and is best done straight away, so say when step 3 is done.
+- [ ] **L · Reset your own password once on `firstpassmd.com`,** once our
+      own email is on. A minute's work, and the only check made on the
+      domain itself: ask, then type the code from the email or open its
+      link, and choose a password. (Before our own email is on, the email
+      is Supabase's default: open its link in the same browser within five
+      minutes, and expect at most two emails an hour for the whole site.)
+      While there, make a throwaway account and delete it: deleting an
+      account has not been tried on the domain either.
 - [ ] **L · Move Supabase to the Pro plan.** Ends the weekly pause, adds
       daily backups, and unlocks the leaked-password check.
 - [ ] **L · Set up a mailbox for `support@firstpassmd.com`:** Google
@@ -237,13 +273,25 @@ In the order that unblocks the most.
 
 ### As soon as the items above allow
 
-- [ ] **C · When the reset email is unlocked, turn it on.** Un-comment its
-      three lines in `supabase/config.toml` and set `RESET_EMAIL_HAS_CODE`
-      to `true` in `lib/site/reset.ts`, in one pull request. Apply the
-      settings and finish one real email, the code typed on the page and
-      the link opened in a second browser, before that pull request is
-      deployed: a page that asks for a code must not go out ahead of an
-      email that carries one.
+- [ ] **C · When Resend is connected, turn the reset email on.** The order
+      matters one way only. A page that asks for a code must not go out
+      ahead of an email that carries one. The email can go out ahead of the
+      page: its link opens on the site as it is today
+      (`/forgot-password?token_hash=`), and only its code has nowhere to be
+      typed until the page follows. So:
+      1. One pull request that un-comments the email's three lines in
+         `supabase/config.toml` and sets `RESET_EMAIL_HAS_CODE` to `true` in
+         `lib/site/reset.ts`, opened as a draft and green before anything is
+         applied, so the gap in step 4 is minutes.
+      2. `tools/config-push.py preview`, and read every line. The only
+         difference should be the reset email's subject and body. Anything
+         about the sender, or a limit, is a reason to stop and ask.
+      3. Apply. Logan's yes for this one setting, the reset email's subject
+         and body, was given on 2026-11-12, and it covers no other.
+      4. Two real emails on a local build of that pull request, to throwaway
+         inboxes: one finished by typing the code, one by opening the link
+         in a second browser. Then Logan's yes, the merge, and the
+         production gate.
 - [ ] **C · After Logan's own reset on the domain, make
       `firstpass-ashen.vercel.app` redirect to the domain.** The old address
       still answers and is still an allowed return address until then.
@@ -279,14 +327,18 @@ In the order that unblocks the most.
 
 ### Once the vendor accounts exist
 
-- [ ] **C · Email from the domain.** Resend with SPF, DKIM and DMARC records;
-      Supabase sending through it; the hourly cap raised; the confirmation
-      and change-of-address emails written in firstpass's voice, as the
-      reset email already is; and Supabase's "your password was changed"
-      notice switched on, so the owner of an account hears about a reset
-      they did not make. That notice waits for this item because each one
-      is an email, and the built-in sender allows two an hour. This item is
-      also what lets Supabase register the reset email ("Logan, next").
+- [ ] **C · Email from the domain, the rest of it.** The sender itself is
+      Logan's three steps above (Resend, its SPF and DKIM records, Supabase
+      sending through it, the hourly cap lifted). What is left once that is
+      done: a DMARC record for the domain (`_dmarc`, starting at
+      `p=none`), unless Resend's set-up turns out to have added one (its
+      guide lists none); the confirmation and
+      change-of-address emails written in firstpass's voice, as the reset
+      email already is; and Supabase's "your password was changed" notice
+      switched on, so the owner of an account hears about a reset they did
+      not make. That notice waited for a sender of our own because each one
+      is an email, and the built-in sender allowed two an hour. Each of
+      these is a setting or a DNS record, so each needs Logan's yes.
 - [ ] **C · Turn on email confirmation**, with a "check your inbox" screen
       and a resend link, tested end to end with a real inbox.
 - [ ] **C · Change my email address**, on the account pages. It waits for
@@ -302,7 +354,9 @@ In the order that unblocks the most.
 - [ ] **C · Vercel Web Analytics and Speed Insights.**
 - [ ] **C · Rewrite the legal pages for what changed:** the operator, the
       support address and each new vendor that touches personal data.
-      `test/unit/legal.test.mjs` holds them to the code.
+      `test/unit/legal.test.mjs` holds them to the code. Resend is named
+      already (2026-11-12), ahead of being connected; the error tracker and
+      the uptime check are the next two to weigh.
 - [ ] **L+C · Google Search Console and Bing Webmaster Tools.** Logan adds
       the property from his account; Claude places the verification record
       and submits the sitemap.
