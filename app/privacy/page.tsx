@@ -95,6 +95,10 @@ const sections: LegalSection[] = [
             show you a report of an exam day when it is over: your answers counted by block and by subject,
             and how you used the clock.
           </li>
+          <li>
+            To show you how you are doing across your blocks and exam days: your answers counted over time
+            and by subject.
+          </li>
           <li>To send the emails an account needs, such as the one for a password reset. We do not send marketing email.</li>
           <li>To keep the service working and secure: finding faults, and spotting and stopping abuse.</li>
           <li>
