@@ -323,6 +323,14 @@ In the order that unblocks the most.
 
 ### As soon as the items above allow
 
+- [ ] **C · Stop leaving the reset's unused cookies in the browser** (see
+      "Still true and still open"). While the site's own email is the one
+      going out, remove what the sign-in library keeps for a default link
+      as soon as the reset has been asked for. While the default email is
+      the one going out, leave it exactly as the library does: that link
+      opens with it. Or, if the cookies are to stay, name them in the
+      privacy policy. Logan's choice, and his yes before it is merged: it
+      changes the reset. It waits on nothing above.
 - [ ] **C · After Logan's own reset on the domain, make
       `firstpass-ashen.vercel.app` redirect to the domain.** The old address
       still answers and is still an allowed return address until then.
@@ -436,6 +444,16 @@ In the order that unblocks the most.
   puts the reset email in the inbox is not known until Logan's own reset.
 - **Nobody is told when their password changes.** See "Email from the
   domain".
+- **A password reset leaves cookies behind that nothing uses.** When a
+  reset is asked for, the sign-in library keeps three cookies in the
+  browser for 400 days, and up to seven if it is asked for again. They are
+  for the link in Supabase's default email. The site's own email, the one
+  going out, needs none of them, and finishing the reset does not remove
+  them. The privacy policy says firstpass sets only the cookies it needs
+  to work, and lists the sign-in cookies and the one-hour reset cookie.
+  This is not new: the library versions in use before the update of
+  2026-11-13 did the same. `README.md`, "The newest ask wins", has what
+  was measured. See "Claude, next".
 - **No bot check** on sign-up, sign-in or reset, and sign-up can be called at
   Supabase directly, around the site and its firewall.
 - **The database is on Supabase's free tier:** it pauses after a week without

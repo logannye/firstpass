@@ -58,15 +58,30 @@ async function send(email: string): Promise<Sent> {
   // newest one).
   //
   // The browser is left that way by two libraries between them, and by the
-  // design of neither. auth-js 2.112.4 writes the new verifier before it
-  // asks, over the one kept for the last email, and when the service refuses
-  // it asks for it to be removed again. @supabase/ssr 0.12.5 sends the write
-  // to the browser at once and, in a server action like this one, never
-  // sends that removal (its cookies.js, removeItem: the fixed
-  // "-code-verifier" key is left for a sign-in event to clear, and a refusal
-  // has none). An upgrade of either can change what the browser is left
-  // with. test/web/password-reset.test.mjs holds it ("asking again too
-  // soon"), so run that tier after one.
+  // design of neither. auth-js writes the new verifier before it asks, over
+  // the one kept for the last email, and when the service refuses it asks
+  // for it to be removed again. @supabase/ssr sends the write to the browser
+  // at once and, in a server action like this one, never sends that removal
+  // (its cookies.js, removeItem: the fixed "-code-verifier" key is left for
+  // a sign-in event to clear, and a refusal has none). Read in both at
+  // 2.112.4 and 0.12.5. The upgrade of 2026-11-13, to 2.119.0 and 0.12.7,
+  // changed none of it.
+  //
+  // That cookie has company. auth-js also keeps each request's verifier in
+  // a cookie of its own ("-flow-<id>-code-verifier": the newest five, listed
+  // in "-flows-code-verifier"), and @supabase/ssr does send the removal of
+  // those at once. They change nothing here: /auth/callback finishes a link
+  // without naming a request, and auth-js then reads the fixed key, which
+  // it writes on every ask. Its source calls that a "deprecation-window
+  // dual write", so a later version may stop. The link would then need its
+  // request's id, which auth-js can add to the return address as
+  // "sb_flow_id" (experimental.appendPkceFlowIdToRedirects, off by default).
+  //
+  // An upgrade of either can change what the browser is left with.
+  // test/unit/reset-cookies.test.mjs holds the libraries to all of this
+  // with the service stubbed out, on every pull request.
+  // test/web/password-reset.test.mjs ("asking again too soon") holds it in
+  // a browser against the live service: run that tier after an upgrade.
   //
   // Holding the earlier cookie back, so that "Send a new link" pressed too
   // soon would leave the link in the inbox working, was tried with a real
