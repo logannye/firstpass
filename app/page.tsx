@@ -166,9 +166,11 @@ export default function Home() {
               <div>
                 <h3 className="text-xl font-semibold text-ink">Exam day</h3>
                 <p className="mt-2 max-w-[58ch] leading-relaxed text-muted">
-                  The full eight hours in the current format, on the same clock. No question repeats, your
-                  place is saved if you close the tab, and the day ends the way the real one does: without a
-                  score.
+                  The full eight hours in the current format, on the same clock. No question repeats within
+                  the day, your place is saved if you close the tab, and the day ends the way the real one
+                  does, with no score on the last screen. When the day is over, your dashboard has its
+                  report: how many you got right, block by block and subject by subject, and how you used
+                  the clock.
                 </p>
                 <p className="mt-4">
                   <Link href={GUIDES.testDay.path} className={inlineLink}>{GUIDES.testDay.link}</Link>

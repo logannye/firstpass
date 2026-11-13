@@ -17,8 +17,9 @@ the support address was made, pull request #43 was live, and the landing
 page's list of what firstpass is not was taken out, again that day when
 that change was live, the design for an exam-day report was written,
 and Logan approved it, again that day when the report was built and
-its three pull requests were open, and last that day when the first two
-were merged and live and the third was ready.
+its three pull requests were open, again that day when the first two
+were merged and live and the third was ready, and last that day when the
+report itself was merged and its public pages were read on the domain.
 Tick an item when it is done and checked, not when it is started.
 
 **Owner** is who has to act: **L** is Logan (it needs a purchase, an account,
@@ -62,8 +63,7 @@ request).
   shortcomings. Each limit is still said on the page once, as a fact
   (`docs/POSITIONING.md`, "The site"). Two of the five are gaps in the
   product, no score after an exam day and no layout for a phone. The
-  first is built: two of its three pull requests are merged and the
-  report itself waits in #49 ("Done"); the second is the discussion
+  first is built, merged and live ("Done"); the second is the discussion
   after it.
 - **The exam-day report shows totals only** (Logan, 2026-11-13): how many
   questions were right, for the day, for each block and by subject, and
@@ -610,6 +610,34 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       last run on #48's own branch and not on the merged result; the seed
       tool has still not met the real database; nobody has sat a
       fourteen-block day.
+- [x] **L, C · The exam-day report is merged and live** (2026-11-13). Logan
+      said to merge #49 once its checks were green. One of the four was not
+      at first: the Linux test job failed in one test of the launcher flow,
+      "reloading during the tutorial resumes the authoritative session
+      phase", the same test, with the same timeout, that failed once on
+      `main` earlier that day and whose cause is the stand-in server's state
+      (see that entry; #46 is its fix, still open). Run again, it failed in
+      the same test. In the same minutes this pull request's branch, which
+      changes only documents, failed in another test that reloads the page.
+      So it was not the report's code. The same commit passed that tier
+      here, 58 of 58, and the job passed on its third run. #49 was merged at
+      21:03 UTC (`272a19f`) with all four green, and `main` after the merge
+      is the tree those checks ran on. Three failures in ten minutes is more
+      than this test had shown before: #46 should go in before the next pull
+      request that runs it.
+      Read on `firstpassmd.com` after the deploy, signed out: the landing
+      page says "No question repeats within the day" and that the dashboard
+      has the report; the test-day guide says the same in its paragraph
+      about firstpass; neither still says an exam day on firstpass ends
+      without a score; the dashboard and a report's address send a visitor
+      to sign in; the production gate passes, 15 of 15. The same reading
+      failed in five lines against the site before the merge. The guide's
+      opening line still says the real exam gives no score at the end, which
+      is about Step 1 and stays.
+      Not done: nobody has opened a report on the live site signed in, and
+      the exam's last screen was not read there either, because the exam is
+      served only to a signed-in visitor. Only Logan can sign in to
+      production, and it is under "Logan, next".
 - [x] **C · Supabase's advisors and sign-in log are read** (2026-11-13),
       in the dashboard, in Logan's browser. The desktop app's connection
       still reaches only his other organisation, so it was not used.
@@ -688,11 +716,12 @@ In the order that unblocks the most.
       an outside mailbox is the one thing not tried. Not from the same
       Gmail address: Gmail keeps a forwarded copy of a message you sent
       yourself out of the inbox.
-- [ ] **L · Merge, or send back, #49, the exam-day report.** The two before
-      it are in ("Done"). Its description says where the exam's last screen
-      departs from the design's words; say if you want the one wording
-      instead. Once the report is live, open one report on the site, signed
-      in: nobody else can sign in to production.
+- [ ] **L · Open one exam-day report on the live site, signed in.** Nobody
+      else can sign in to production. A day has a report once one of its
+      blocks was opened and closed, and only days begun on or after November
+      13, 2026 have one. The exam's last screen departs from the design's
+      words in one place (#49's description says where); say if you want the
+      one wording instead.
 - [ ] **L · Then: what a phone gets.** The landing page no longer answers
       it as a question. What the product does today is under "Not
       infrastructure, but a visitor will notice".
@@ -735,14 +764,9 @@ In the order that unblocks the most.
 
 ### Now
 
-- [ ] **C · Once #49 is merged, read it on the domain.** The landing page
-      and the test-day guide, which no longer say an exam day has no score,
-      and the production gate. This file and #49 both rewrite one entry, "An
-      exam day ends without a score", under "Not infrastructure, but a
-      visitor will notice". Whichever of this pull request (#45) and #49 is
-      merged second conflicts there: take the report branch's wording, keep
-      the two entries after it, and put the sentence about repeated
-      questions in the present tense, since the report counts them.
+- [ ] **C · Ask for #46 to be merged before the next pull request that runs
+      the launcher flow.** Its test of a reload failed three times in ten
+      minutes on 2026-11-13 ("Done", the report's merge).
 - [ ] **C · Sign-in attempts counted so that a crowd is not refused,
       before anything is announced to a room.** Measured in "Done": each
       limit of 30 per five minutes is shared by every visitor, because
@@ -979,28 +1003,28 @@ back on (see "Once the vendor accounts exist").
   screen scaled down. The exam pages carry no viewport tag, and nothing
   stops or warns a phone. The pages around them (landing, sign-up,
   sign-in, dashboard, guides) do fit a phone.
-- An exam day ends without a score, and nothing shows one later. The last
-  screen says so and leads back to the start screen. Every answer of an
-  exam day is saved as it is given, block by block, and the right answers
-  are in the database, so a report can be made afterwards from what is
-  already stored (read in the code on 2026-11-13). That report is built and
-  waits in pull request #49, which is ready; until it is merged the site is
-  as this entry says.
+- An exam day ends on a screen with no score, as the real day does, and
+  that screen leads to the dashboard. The dashboard lists the account's
+  exam days, and a day that is over has a report: how many questions were
+  right for the day, for each block and by subject, how many had been
+  given before, and how the clock was used. It is totals only: not the
+  answer to each question. A day that began before November 13, 2026 has
+  no report (`README.md`, "The report after an exam day").
 - An exam day cannot be ended early. The exam screen has no control for
   it, opening the exam goes straight back into the running day, and the
   server refuses a study block while a day runs. A student who stops
   after block 5 has a running day, and no Study Mode, until eight hours
   after they started (read in the code on 2026-11-13). The clock moves
   the day on by itself, as test day's does. A control on the dashboard
-  that ends the day at once is proposed as the piece of work after the
-  report; the report's design covers such a day already.
+  that ends the day at once is proposed as a later piece of work; the
+  report covers such a day already.
 - Nothing remembers which questions a student has been given. Dealing 400
   pairs of exam days with the planner the site uses, the second day
-  repeated 177 of its 280 questions on average. The report's design
-  counts repeats and scores the new questions separately; choosing new
+  repeated 177 of its 280 questions on average. The report counts the
+  repeats and scores the new questions separately; choosing new
   questions first is a later piece of work.
 - A study block's score and answer key are shown once, when the block
-  ends, and are not kept. The dashboard shows nothing about past blocks
-  or past exam days: it reads only who is signed in.
+  ends, and are not kept. The dashboard shows nothing about past study
+  blocks.
 - The bank is a little more than one exam day, has no explanations, and has
   been read by automated readers, not by a physician.

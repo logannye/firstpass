@@ -242,6 +242,24 @@
     return S1.footer && S1.footer.fmt ? S1.footer.fmt(seconds) : String(seconds);
   }
 
+  // The two ways off the last screen of an exam day. The day's report is on
+  // the dashboard and never on this screen, which shows no score, as on test
+  // day. The first is an ordinary link: the browser leaves the exam for it.
+  function sessionExits(toDashboard) {
+    return '<div class="sessionActions">' +
+      '<a class="sessionPrimary" href="/dashboard">' + toDashboard + '</a>' +
+      '<button type="button" class="sessionSecondary" data-session-action="return">Return to Start Screen</button></div>';
+  }
+
+  // The exam day whose block this page has loaded, by the day's id. A day has
+  // a report once it is over and one of its blocks was opened and closed. But
+  // a day's clock can run out with the exam closed and no block ever opened,
+  // and the server does not tell this page which kind of day it has found. So
+  // the last screen says "your report" only for the day whose block this page
+  // loaded itself. For any other day it names the dashboard, where the day is
+  // listed either way.
+  var examDayWithBlock = null;
+
   function sessionMarkup(snapshot) {
     var phase = snapshot.phase;
     var block = snapshot.block || {};
@@ -279,13 +297,19 @@
           Number(block.index || 1) + '</button></div>';
     }
     if (phase === "completed") {
+      var reported = !!snapshot.sessionId && snapshot.sessionId === examDayWithBlock;
       return '<div class="sessionSheet sessionComplete"><p class="sessionEyebrow">Exam Session</p>' +
         '<h1>Examination Complete</h1><p class="sessionLead">All examination blocks have ended. ' +
-        'Exam Mode does not show a score or item-level feedback.</p>' +
-        '<button type="button" class="sessionPrimary" data-session-action="return">Return to Start Screen</button></div>';
+        'As on test day, no score is shown here.</p>' +
+        '<p class="sessionLead">' +
+          (reported ? 'Your report is on your dashboard.' : 'This exam day is on your dashboard.') + '</p>' +
+        sessionExits(reported ? 'View your report' : 'Go to your dashboard') + '</div>';
     }
+    // A day the server ended early. The block that was open then is not
+    // counted, so a day ended in its first block has no report, and nothing
+    // here promises one; the dashboard says which it is.
     return '<div class="sessionSheet sessionComplete"><h1>Exam Session Ended</h1>' +
-      '<button type="button" class="sessionPrimary" data-session-action="return">Return to Start Screen</button></div>';
+      sessionExits('Go to your dashboard') + '</div>';
   }
 
   function renderSessionTimes(screen, snapshot, receivedAt) {
@@ -320,7 +344,9 @@
     screen.innerHTML = sessionMarkup(snapshot);
     screen.hidden = false;
     renderSessionTimes(screen, snapshot, receivedAt);
-    var first = screen.querySelector("button");
+    // The keyboard starts on the screen's first control: its one button, or
+    // on the last screen the link to the report.
+    var first = screen.querySelector("a[href], button");
     if (first) first.focus();
     if (["tutorial", "break", "block"].indexOf(snapshot.phase) === -1) return;
     sessionClock = root.setInterval(function () {
@@ -345,6 +371,7 @@
     if (!block || !block.blockId || !Array.isArray(block.items)) {
       throw new Error("exam block payload is incomplete");
     }
+    examDayWithBlock = block.session && block.session.sessionId || null;
     S1.state.create(block.items);
     var restored = S1.state.load();
     if (!restored || S1.state.get().blockId !== block.blockId || S1.state.get().mode !== "exam") {

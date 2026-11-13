@@ -20,7 +20,9 @@ There are two ways to use it.
 - **An exam day.** The whole day in the current format: an optional
   five-minute tutorial, fourteen 30-minute blocks of 20 questions, 55 minutes
   of break time to spend between blocks, and eight hours on the clock. It ends
-  the way the exam does, without a score.
+  the way the exam does, on a screen with no score. When the day is over, the
+  dashboard has its report: how many questions were right, block by block and
+  subject by subject, and how the clock was used.
 
 A five-question sample block at
 [firstpassmd.com/sample](https://firstpassmd.com/sample) opens the whole
@@ -81,8 +83,8 @@ by, or produced by the FSMB or the NBME.
 
 - **Not the exam's questions.** "Exact" is about the screen, the tools, the
   clock and the schedule. Every question is original.
-- **Not a score or a promise.** An exam day ends without a score, and nothing
-  here predicts a result on the exam.
+- **Not a promise.** An exam day's report gives the percent correct on that
+  day's questions. Nothing here predicts a result on the exam.
 - **Not a question bank.** There are no answer explanations, and the bank is
   smaller than a commercial one.
 - **Not a test center.** There is no check-in and no proctor, and a web page
@@ -260,6 +262,63 @@ recycles: only the systems that have run out, least recently used item first,
 never an item twice in one block or in two consecutive blocks.
 `test/unit/examday.test.mjs` drives all fourteen blocks on both kinds of bank.
 
+### Editing a question that is live
+
+A stored answer is a letter, and it is compared with today's key. So once a
+question is live, its right answer stays the same option at the same letter
+under that question's id.
+
+`data/right-answers.json` records, for every question that has been live, the
+key letter and the wording of the option at that letter. An entry under
+`first` is written once and never edited.
+
+**What may be edited freely.** The stem and the wrong options may be edited,
+as long as the right answer does not move. The options are kept in
+alphabetical order (numerical where they are numbers), so rewording one wrong
+option can move the letter of every option in the question.
+
+**What may be changed in place.** Two changes to a right answer are allowed.
+Each is added by hand as an entry under `changes`, with the `id`, the `date`
+(written `2026-12-01`), the `kind`, the `reason`, and the `answer` and `text`
+after the change:
+
+- `key-corrected`: the key was wrong. The letter changes, and the wording at
+  the key changes with it. The same wording at a new letter is a moved answer.
+- `right-answer-reworded`: the wording of the right answer is fixed. The
+  letter stays.
+
+**Anything else is a new question with a new id.** That is a right answer
+moved to another letter, or a different option put in its place. The old id is
+retired, never deleted. The question is taken out of `data/questions.js`, and
+the id is added by hand under `retired` with the `date` and the `reason`. Its
+row stays in the database, where `tools/seed-items.mjs` marks it `retired`.
+
+```bash
+node tools/right-answers.mjs            # lists what breaks the rule, and exits 1 if anything does
+node tools/right-answers.mjs --record   # records the questions the record has never seen
+```
+
+`--record` adds ids. It never changes an entry that is already recorded, and no
+flag does.
+
+While the bank and the record disagree, the unit tier fails
+(`test/unit/right-answers.test.mjs`) and `tools/seed-items.mjs` sends nothing
+to the database. The same test file holds a digest of every entry under
+`first`, so an edit to one of them fails as well. Only the unit tier reads the
+digests, not the seed tool; the unit tier runs on every pull request. The seed
+tool also ends with an error when the database holds a live question that is
+not in the bank and not listed under `retired`.
+
+**Adding questions.** Give each one a new id, record them with `--record`, and
+run the unit tier. It fails until the new recordings have a digest of their own
+in `test/unit/right-answers.test.mjs`, and the failure gives the entry to add.
+Add it in the same commit, then seed.
+
+`data/right-answers.json` is the key of every question, so it is never served.
+`test/web/exam-assets.test.mjs` holds the exam's and the sample's routes to
+that, `test/web/exam-serves.test.mjs` asks the built site for the file while
+signed in, and `test/web/production-gate.test.mjs` asks the live site for it.
+
 ## Load your own questions
 
 Edit `data/questions.js`:
@@ -289,6 +348,13 @@ node --env-file-if-exists=.env.local tools/seed-items.mjs
 
 The browser never downloads `data/questions.js`; authenticated block APIs read
 the Supabase copy so answer keys stay server-side.
+
+The seed tool sends nothing while `data/questions.js` disagrees with
+`data/right-answers.json`, the record of every live question's right answer.
+On this deployment students' answers are stored against these questions, so
+the bank is added to and edited under the rule in "Editing a question that is
+live", and the record is never emptied. Only a copy of this repository whose
+database holds no answers may start a record of its own.
 
 An item's `media` shows in the exhibit viewer beside the question. `img/` holds
 two kinds of figure.
@@ -381,9 +447,10 @@ driver does not and dropped rules it draws.
 ## What works
 
 Exam Mode (tutorial, 14 blocks, authorized breaks, authoritative eight-hour
-deadline, resume by phase, no scoring) · Study Mode (10/20/30/40 items and
-end-of-block score with the answer key) · a public five-question sample block
-at `/sample` · item/rail navigation · letter-key answers · Mark
+deadline, resume by phase, no scoring) · a report of each exam day on the
+dashboard once the day is over (totals only) · Study Mode (10/20/30/40 items
+and end-of-block score with the answer key) · a public five-question sample
+block at `/sample` · item/rail navigation · letter-key answers · Mark
 Question · button or right-click strikeout, cleared when the option is chosen
 · persistent highlights · per-item notes · structured prose, tables, and charts
 · draggable image/audio/video gallery with Invert/Contrast/Zoom · Lab Values
@@ -591,6 +658,73 @@ start screen shows that sentence; it does not report a lost connection.
 An account is deleted by its owner at `/account/delete`, after typing its
 email address. The action deletes the sign-in record, and the database's own
 rules delete every block, answer and exam day with it.
+
+## The report after an exam day
+
+Exam Mode's last screen shows no score, as the exam's does, and links to the
+dashboard. The dashboard lists the account's exam days, newest first, and a
+day that is over has a report at `/dashboard/exam-days/<id>`: how many
+questions were correct for the day, for each block, and by system, discipline
+and physician task; how many of the questions the student had been given
+before; and how the clock was used. It is totals only. No question, answer or
+key is on either page or in anything they send, and a day that is still
+running shows no count anywhere.
+
+A day has a report once it is over and one of its blocks was opened and
+closed. A day's clock can run out with the exam closed and no block opened,
+and such a day is listed with no report. So the last screen says "Your report
+is on your dashboard" only in the page that loaded a block of that day itself.
+For a day it finds already over, and for a day the server ended early, it
+says the day is on the dashboard and promises nothing more (`sessionMarkup()`
+in `js/app.js`).
+
+A stored day says it is running until something reads it. Both pages bring a
+day up to date before they say anything about it, as `GET /api/exam-session`
+does, so the first request after a day's time ran out finds a finished day.
+
+Nothing is stored for the report. It is worked out, each time it is opened,
+from the day, its blocks, the answers given and each question's key and tags.
+
+- `lib/exam/report-core.ts` holds every rule, numbered as in the design
+  (`docs/superpowers/specs/2026-11-13-exam-day-report-design.md`), with no
+  database and no clock in it. `test/unit/report-core.test.mjs` holds each
+  rule against a day built by hand.
+- `lib/exam/report.ts` reads the rows. It uses the service role, which can
+  read every account's rows and the key, so the page asks the sign-in service
+  who is signed in first and every query carries that id.
+- `lib/exam/db.ts` gives every request of that client a signal of its own.
+  While a page is rendered, Next.js hands two identical reads one answer, and
+  a day that was just brought up to date has to be read again from the
+  database. `test/unit/db-client.test.mjs` holds it.
+- `lib/exam/report-words.ts` and `lib/exam/report-labels.ts` turn lengths of
+  time, block numbers and the subjects' keys into words. Dates and times are
+  shown in the reader's own zone by `components/site/LocalTime.tsx`. The
+  server cannot know that zone, so what it sends says UTC and is labelled UTC
+  until the page is live.
+- The pages are `app/dashboard/page.tsx` and
+  `app/dashboard/exam-days/[id]/page.tsx`. Every word of the report is in the
+  second.
+
+Two things keep an old answer comparable with today's key. Days that began
+before `REPORTS_START` in `lib/exam/report-core.ts` have no report: the first
+questions were rewritten under their old numbers before that date. And from
+that date on, a question that is live keeps its right answer at its letter
+("Editing a question that is live"). `test/unit/report-premises.test.mjs`
+fails if the report is ever without the record that holds that rule, or
+without the privacy page's line that names the report.
+
+`test/web/exam-report.test.mjs` reads both pages from the built site against
+the live database, as two accounts of its own: what a finished day shows, that
+no question id, stem or right answer is in either response, that another
+account, a running day and an unknown address get a 404, that a day left
+running when its time ran out is finished by the first request for it, and
+that a phone is not scrolled sideways. It sends no email and removes its rows,
+so it can be run alone:
+
+```bash
+npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
+  --test-global-setup=./test/web/global-setup.mjs --test test/web/exam-report.test.mjs
+```
 
 ## Resetting a password
 

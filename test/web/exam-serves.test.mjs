@@ -89,13 +89,14 @@ test('a signed-in request gets the exam assets, with the right MIME types', { sk
   }
 });
 
-test('the answer-bearing source bank stays unreachable when signed in', { skip }, async () => {
+// data/right-answers.json is the key of every question, by id: the letter and
+// the wording of the right answer. It is as private as the bank itself.
+test('the answer-bearing source bank and the record of right answers stay unreachable when signed in', { skip }, async () => {
   const cookie = await session();
-  const res = await fetch(`${BASE}/exam/data/questions.js`, {
-    headers: { cookie },
-    redirect: 'manual',
-  });
-  assert.equal(res.status, 404, `answer bank was served with status ${res.status}`);
+  for (const file of ['questions.js', 'right-answers.json']) {
+    const res = await fetch(`${BASE}/exam/data/${file}`, { headers: { cookie }, redirect: 'manual' });
+    assert.equal(res.status, 404, `data/${file} was served with status ${res.status}`);
+  }
 });
 
 test('reference/ stays unreachable even when signed in (NOTICE requires it)', { skip }, async () => {

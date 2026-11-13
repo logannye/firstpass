@@ -36,6 +36,9 @@ test('answer-bearing bank fixtures cannot be resolved as exam assets', () => {
     ['data', 'question-bank.json'],
     ['data', 'questions-copy.js'],
     ['data', 'seed-items.json'],
+    // The record of right answers is the key of every question, by id.
+    ['data', 'right-answers.json'],
+    ['data', '.', 'right-answers.json'],
   ]) {
     assert.equal(resolveAsset(path), null, `${path.join('/')} should be private`);
   }
@@ -92,6 +95,7 @@ test('the sample cannot resolve the bank, an exhibit or anything outside the she
     ['data', 'questions.js'],
     ['data', 'QUESTIONS.js'],
     ['data', 'questions-copy.js'],
+    ['data', 'right-answers.json'],
     ['img', 'radiograph.jpeg'],
     ['img', 'auth-probe.png'],
     ['media', 'heart.mp3'],

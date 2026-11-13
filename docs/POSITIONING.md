@@ -81,8 +81,10 @@ visitor can see for themselves on the landing page.
    countdown in the same corner.
 4. **The day.** Exam day runs the current format in full: fourteen 30-minute
    blocks of 20 questions, an optional five-minute tutorial, 55 minutes of
-   break time to spend between blocks, eight hours on the clock, and no score
-   at the end.
+   break time to spend between blocks, eight hours on the clock, and a last
+   screen with no score on it. When the day is over, the dashboard has its
+   report: how many questions were right, block by block and subject by
+   subject, and how the clock was used.
 5. **The questions.** Original clinical vignettes in the form of the exam's
    published sample questions, weighted to its published content outline, so
    a block reads like the exam and not like a topic quiz.
@@ -103,7 +105,11 @@ a hurry.
   "recalls" or anything that suggests the exam's content. The questions are
   original, and saying so is a strength.
 - **No promise of a result.** No pass rates, no score gains, no predicted
-  score, no "guarantee". firstpass has no data that would support one.
+  score, no "guarantee". firstpass has no data that would support one. The
+  exam-day report gives the percent correct on that day's questions, always
+  beside the two counts it came from, and says once that it is not a
+  predicted Step 1 result. It is called "your report", never a result, and
+  it is never set against a passing mark.
 - **No numbers it cannot keep.** Not the size of the bank, not a count of
   users, not "a thousand reps". Figures of speech stay figures of speech.
 - **No invented praise.** No testimonial, rating or review until a real one
@@ -166,12 +172,16 @@ fact:
 - firstpass is independent of the FSMB and the NBME, in the footer, as on
   every page;
 - an account is free, in the box where one is made;
-- an exam day ends without a score, in the paragraph about the day;
+- an exam day ends on a screen with no score, as the real day does, and its
+  report is on the dashboard afterwards, in the paragraph about the day;
 - the exam screen is sized for a laptop, said to a phone visitor beside the
   sample link.
 
-The last two are gaps in the product and not only in the wording. If either
-is closed, its sentence is rewritten the same day.
+The last is a gap in the product and not only in the wording. If it is
+closed, its sentence is rewritten the same day. The one before it was a gap
+too, until the exam-day report: an exam day ended without a score, and
+nothing showed one later. Its sentence was rewritten in the change that
+built the report.
 
 ### Search
 

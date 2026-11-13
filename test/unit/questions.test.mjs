@@ -22,6 +22,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { loadRecord } from '../../tools/right-answers.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const SPEC = JSON.parse(readFileSync(join(root, 'reference/step1-specifications.json'), 'utf8'));
@@ -429,9 +430,9 @@ test('no stem gives away its own keyed answer', () => {
 // ---------------------------------------------------------------------------
 // data/questions.js stays the CANONICAL bank; Postgres is derived from it via
 // tools/seed-items.mjs. That is what keeps every apportionment gate above
-// meaningful — they gate the seed. These two gate that the database still
-// matches the seed, so the gates above cannot quietly stop describing what the
-// application actually serves.
+// meaningful — they gate the seed. The tests below gate that the database
+// still matches the seed, so the gates above cannot quietly stop describing
+// what the application actually serves.
 
 const DB_URL = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const DB_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -458,6 +459,18 @@ test('the database bank matches data/questions.js exactly', { skip: dbSkip }, as
     assert.equal(r.competency, q.competency, `${q.id} competency drifted`);
     assert.equal(r.answer, q.answer, `${q.id} ANSWER KEY drifted`);
   }
+});
+
+// A question taken out of the bank keeps its row, marked retired, and no row
+// is retired any other way (README.md, "Editing a question that is live").
+// data/right-answers.json lists the retired ids and tools/seed-items.mjs marks
+// them; this holds the database to that list.
+test("the database's retired items are exactly the ids the record retires", { skip: dbSkip }, async () => {
+  const inDatabase = (await dbRead('items?select=id&status=eq.retired&order=id')).map((r) => r.id).sort();
+  const inRecord = loadRecord().retired.map((r) => r.id).sort();
+  assert.deepEqual(inDatabase, inRecord,
+    `retired in the database: ${inDatabase.join(', ') || 'none'}; ` +
+    `listed as retired in data/right-answers.json: ${inRecord.join(', ') || 'none'}`);
 });
 
 test('the systems and competencies tables equal the specification exactly', { skip: dbSkip }, async () => {

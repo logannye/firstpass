@@ -142,6 +142,17 @@ html.white-on-black #modal.alert { background: #000; color: #fff; border-color: 
 .sessionPrimary:hover { background: linear-gradient(#004976, #078ec0); }
 .sessionPrimary:focus-visible { outline: 2px solid #004976; outline-offset: 3px; }
 .sessionPrimary:disabled { opacity: .6; cursor: wait; }
+/* The last screen has two ways off it: the link to the day's report, drawn as
+   the screen's main control, and the way back to the start screen beside it. */
+.sessionActions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 16px; }
+a.sessionPrimary { display: inline-block; text-decoration: none; }
+.sessionSecondary {
+  padding: 7px 18px; border: 1px solid #004976; border-radius: 3px;
+  background: #fff; color: #004976;
+  font: bold 14px Arial, sans-serif; cursor: pointer;
+}
+.sessionSecondary:hover { background: #e6f1f7; }
+.sessionSecondary:focus-visible { outline: 2px solid #004976; outline-offset: 3px; }
 .sessionBreak, .sessionComplete { padding-top: 132px; }
 .sessionError, .launchError {
   max-width: 68ch; margin: 0 auto 16px; padding: 9px 12px;
@@ -165,6 +176,10 @@ html.white-on-black .sessionClockRow span { border-color: #fff; }
 html.white-on-black .sessionEyebrow,
 html.white-on-black .sessionSheet h1,
 html.white-on-black .tutorialGrid h2 { color: #fff; }
+html.white-on-black .sessionSecondary { background: #000; color: #fff; border-color: #fff; }
+html.white-on-black .sessionSecondary:hover { background: #333; }
+html.white-on-black .sessionPrimary:focus-visible,
+html.white-on-black .sessionSecondary:focus-visible { outline-color: #fff; }
 
 @media (max-width: 720px) {
   .sessionSheet { width: calc(100% - 28px); margin: 20px auto; padding: 22px 18px 32px; }

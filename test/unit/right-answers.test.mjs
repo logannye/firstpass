@@ -1,0 +1,544 @@
+// A stored answer is a letter, and it is compared with today's key. That is
+// right only while a live question's right answer stays the same option at
+// the same letter under the same id (README.md, "Editing a question that is
+// live"). data/right-answers.json records the letter and the wording for every
+// question that has been live, tools/right-answers.mjs holds the bank to it,
+// and this file holds both.
+//
+// On 2026-11-11 a rewrite re-lettered 65 questions under their old numbers.
+// The tests below make that edit, and the two others the rule forbids, on a
+// bank of three questions. The tests under "the real bank and the real record"
+// read both as they are in the repository.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import {
+  rightAnswerOf, checkRightAnswers, recordNewQuestions, planRetirement, digestOf,
+  loadBank, loadRecord, formatRecord, run,
+} from '../../tools/right-answers.mjs';
+
+const question = (id, answer, texts, over = {}) => ({
+  id,
+  system: 'cardiovascular',
+  competency: 'medical-knowledge',
+  stem: `The vignette of ${id}. Which of the following is the most likely cause?`,
+  options: texts.map((text, i) => ({ label: 'ABCDEFGHIJ'[i], text })),
+  answer,
+  ...over,
+});
+
+// The bank of three: s1 is keyed B "Beta", s2 A "Alpha", s3 C "Gamma".
+const TEXTS = ['Alpha', 'Beta', 'Gamma'];
+const s1 = () => question('s1', 'B', TEXTS);
+const s2 = () => question('s2', 'A', TEXTS);
+const s3 = () => question('s3', 'C', TEXTS);
+const recordOf = (over = {}) => ({
+  _note: 'A record for the tests.',
+  first: {
+    s1: { answer: 'B', text: 'Beta' },
+    s2: { answer: 'A', text: 'Alpha' },
+    s3: { answer: 'C', text: 'Gamma' },
+  },
+  changes: [],
+  retired: [],
+  ...over,
+});
+
+const check = (bank, record = recordOf()) => checkRightAnswers({ bank, record });
+// Exactly one problem, so that a second, unexpected one cannot hide behind it.
+function theOneProblem(bank, record) {
+  const problems = check(bank, record);
+  assert.equal(problems.length, 1, `expected one problem, got ${problems.length}:\n${problems.join('\n')}`);
+  return problems[0];
+}
+
+test('the right answer of a question is its key letter and the wording at that letter', () => {
+  assert.deepEqual(rightAnswerOf(s1()), { answer: 'B', text: 'Beta' });
+  assert.deepEqual(rightAnswerOf(s3()), { answer: 'C', text: 'Gamma' });
+  assert.throws(() => rightAnswerOf(question('s7', 'D', TEXTS)), /s7.*no option.*D/);
+  // Two options at the key letter, or one with nothing written on it, is not a right answer either.
+  const twoAtB = { ...s1(), id: 's8', options: [{ label: 'A', text: 'Alpha' }, { label: 'B', text: 'Beta' }, { label: 'B', text: 'Delta' }] };
+  assert.throws(() => rightAnswerOf(twoAtB), /s8.*2 options.*B/);
+  const blankAtB = { ...s1(), id: 's9', options: [{ label: 'A', text: 'Alpha' }, { label: 'B' }, { label: 'C', text: 'Gamma' }] };
+  assert.throws(() => rightAnswerOf(blankAtB), /s9.*B.*no wording/);
+});
+
+// --- what may be edited freely ----------------------------------------------
+
+test('an edit to a stem, and to a wrong option, passes', () => {
+  assert.deepEqual(check([s1(), s2(), s3()]), [], 'the bank as it was recorded');
+  const edited = question('s1', 'B', ['Aleph', 'Beta', 'Gamma', 'Omega'], { stem: 'A stem written again.' });
+  assert.deepEqual(check([edited, s2(), s3()]), []);
+});
+
+// --- the three edits the rule forbids ---------------------------------------
+
+test('a right answer moved by re-lettering fails', () => {
+  // The edit of 2026-11-11: the options are sorted again and the key follows
+  // its option to a new letter.
+  const moved = question('s1', 'A', ['Beta', 'Alpha', 'Gamma']);
+  assert.match(theOneProblem([moved, s2(), s3()]), /s1.*moved from B to A/);
+});
+
+test('a right answer replaced fails', () => {
+  const replaced = question('s1', 'B', ['Alpha', 'Delta', 'Gamma']);
+  assert.match(theOneProblem([replaced, s2(), s3()]), /s1.*B.*"Beta".*"Delta"/);
+  // The options sorted again and the key left where it was: B is now another option.
+  const shuffled = question('s1', 'B', ['Beta', 'Alpha', 'Gamma']);
+  assert.match(theOneProblem([shuffled, s2(), s3()]), /s1.*B.*"Beta".*"Alpha"/);
+});
+
+test('a key changed with no recorded change fails', () => {
+  const rekeyed = question('s1', 'A', TEXTS);
+  const problem = theOneProblem([rekeyed, s2(), s3()]);
+  assert.match(problem, /s1.*B.*"Beta".*A.*"Alpha"/);
+  assert.match(problem, /no recorded change/);
+});
+
+test('a question dropped from the bank fails', () => {
+  assert.match(theOneProblem([s1(), s2()]), /s3.*not listed as retired/);
+});
+
+// --- retiring an id ---------------------------------------------------------
+
+const retiredS3 = { id: 's3', date: '2026-12-01', reason: 'Replaced by s4: the right answer changed.' };
+
+test('a dropped question that is listed as retired passes', () => {
+  assert.deepEqual(check([s1(), s2()], recordOf({ retired: [retiredS3] })), []);
+});
+
+test('a retired id that is still in the bank fails', () => {
+  const problem = theOneProblem([s1(), s2(), s3()], recordOf({ retired: [retiredS3] }));
+  assert.match(problem, /s3.*listed as retired.*still in the bank/);
+});
+
+test('a retired id that was never recorded, has no date or no reason, or is listed twice fails', () => {
+  const gone = [s1(), s2()];
+  const never = { id: 's9', date: '2026-12-01', reason: 'It was never live.' };
+  assert.match(theOneProblem(gone, recordOf({ retired: [retiredS3, never] })), /s9.*retired.*never recorded/);
+  assert.match(theOneProblem(gone, recordOf({ retired: [{ id: 's3', reason: 'No date.' }] })), /s3.*retired.*no date/);
+  assert.match(theOneProblem(gone, recordOf({ retired: [{ ...retiredS3, date: 'soon' }] })), /s3.*retired.*no date/);
+  assert.match(theOneProblem(gone, recordOf({ retired: [{ ...retiredS3, date: '2026-02-31' }] })), /s3.*retired.*no date/);
+  assert.match(theOneProblem(gone, recordOf({ retired: [{ id: 's3', date: '2026-12-01' }] })), /s3.*retired.*no reason/);
+  assert.match(theOneProblem(gone, recordOf({ retired: [{ ...retiredS3, reason: '  ' }] })), /s3.*retired.*no reason/);
+  assert.match(theOneProblem(gone, recordOf({ retired: [retiredS3, { ...retiredS3 }] })), /s3.*retired twice/);
+  assert.match(theOneProblem(gone, recordOf({ retired: [retiredS3, { date: '2026-12-01', reason: 'No id.' }] })), /retired.*no id/i);
+});
+
+// --- a question the record has never seen -----------------------------------
+
+test('a question that was never recorded fails and names the command', () => {
+  const s4 = question('s4', 'C', TEXTS);
+  assert.match(theOneProblem([s1(), s2(), s3(), s4]), /s4.*tools\/right-answers\.mjs --record/);
+});
+
+test('an id that is in the bank twice fails', () => {
+  // The second copy agrees with the record, and would hide the first.
+  const moved = question('s1', 'A', ['Beta', 'Alpha', 'Gamma']);
+  const problems = check([moved, s1(), s2(), s3()]);
+  assert.equal(problems.length, 2, problems.join('\n'));
+  assert.ok(problems.some((p) => /s1.*in the bank twice/.test(p)), problems.join('\n'));
+  assert.ok(problems.some((p) => /s1.*moved from B to A/.test(p)), problems.join('\n'));
+});
+
+test('a question whose key letter no option carries fails, with its id', () => {
+  assert.match(theOneProblem([question('s1', 'D', TEXTS), s2(), s3()]), /s1.*no option.*D/);
+});
+
+test('a recording with no wording fails, and so does a bank with none at the key', () => {
+  // Nothing equals nothing: without this, a recording that lost its wording
+  // would agree with a question that lost its own.
+  const blank = { ...s1(), options: [{ label: 'A', text: 'Alpha' }, { label: 'B' }, { label: 'C', text: 'Gamma' }] };
+  const noWording = recordOf();
+  noWording.first.s1 = { answer: 'B' };
+  assert.match(theOneProblem([blank, s2(), s3()], noWording), /s1.*B.*no wording/);
+  assert.match(theOneProblem([blank, s2(), s3()]), /s1.*B.*no wording/);
+  assert.match(theOneProblem([s1(), s2(), s3()], noWording), /s1.*recorded with no letter or no wording/);
+  const noLetter = recordOf();
+  noLetter.first.s1 = { text: 'Beta' };
+  assert.match(theOneProblem([s1(), s2(), s3()], noLetter), /s1.*recorded with no letter or no wording/);
+});
+
+// --- the two changes allowed in place ---------------------------------------
+
+const corrected = {
+  id: 's1', date: '2026-12-01', kind: 'key-corrected',
+  reason: 'The key was wrong: the vignette describes the first option.', answer: 'A', text: 'Alpha2',
+};
+const reworded = {
+  id: 's1', date: '2026-12-01', kind: 'right-answer-reworded',
+  reason: 'A spelling mistake in the right answer.', answer: 'B', text: 'Beta, spelled right',
+};
+
+test('a corrected key passes when it is recorded with a reason', () => {
+  const bank = [question('s1', 'A', ['Alpha2', 'Beta', 'Gamma']), s2(), s3()];
+  assert.deepEqual(check(bank, recordOf({ changes: [corrected] })), []);
+  // The recorded change is what lets it through: without it the same bank fails.
+  assert.match(theOneProblem(bank), /s1.*B.*"Beta".*A.*"Alpha2".*no recorded change/);
+  // And the record with the change no longer accepts the bank as it was.
+  assert.match(theOneProblem([s1(), s2(), s3()], recordOf({ changes: [corrected] })), /s1.*A.*"Alpha2".*B.*"Beta"/);
+});
+
+test('re-lettering recorded as a corrected key still fails', () => {
+  const bank = [question('s1', 'A', ['Beta', 'Alpha', 'Gamma']), s2(), s3()];
+  const change = { ...corrected, text: 'Beta' };
+  assert.match(theOneProblem(bank, recordOf({ changes: [change] })), /s1.*same wording at a new letter/);
+});
+
+test('a corrected key whose letter did not change fails', () => {
+  const bank = [question('s1', 'B', ['Alpha', 'Beta2', 'Gamma']), s2(), s3()];
+  const change = { ...corrected, answer: 'B', text: 'Beta2' };
+  assert.match(theOneProblem(bank, recordOf({ changes: [change] })), /s1.*key-corrected.*letter/);
+});
+
+test('a reworded right answer passes when recorded, and fails if the letter moved', () => {
+  const bank = [question('s1', 'B', ['Alpha', 'Beta, spelled right', 'Gamma']), s2(), s3()];
+  assert.deepEqual(check(bank, recordOf({ changes: [reworded] })), []);
+  assert.match(theOneProblem(bank), /s1.*B.*"Beta".*"Beta, spelled right"/, 'without the recorded change it is a replaced answer');
+
+  const movedToo = [question('s1', 'A', ['Beta, spelled right', 'Alpha', 'Gamma']), s2(), s3()];
+  const change = { ...reworded, answer: 'A' };
+  assert.match(theOneProblem(movedToo, recordOf({ changes: [change] })), /s1.*right-answer-reworded.*letter.*B to A/);
+  // A change that changes nothing is not a change.
+  const same = { ...reworded, text: 'Beta' };
+  assert.match(theOneProblem([s1(), s2(), s3()], recordOf({ changes: [same] })), /s1.*right-answer-reworded.*wording/);
+});
+
+test('a change with no reason fails', () => {
+  const bank = [question('s1', 'A', ['Alpha2', 'Beta', 'Gamma']), s2(), s3()];
+  const { reason, ...noReason } = corrected;
+  assert.match(theOneProblem(bank, recordOf({ changes: [noReason] })), /s1.*no reason/);
+  assert.match(theOneProblem(bank, recordOf({ changes: [{ ...corrected, reason: '' }] })), /s1.*no reason/);
+});
+
+test('a change with no id or no date, an unknown kind, no letter and wording, or an id never recorded fails', () => {
+  const bank = [question('s1', 'A', ['Alpha2', 'Beta', 'Gamma']), s2(), s3()];
+  const { date, ...noDate } = corrected;
+  assert.match(theOneProblem(bank, recordOf({ changes: [noDate] })), /s1.*no date/);
+  assert.match(theOneProblem(bank, recordOf({ changes: [{ ...corrected, date: '12/01/2026' }] })), /s1.*no date/);
+  assert.match(theOneProblem(bank, recordOf({ changes: [{ ...corrected, kind: 'moved' }] })), /s1.*"moved".*key-corrected.*right-answer-reworded/);
+  assert.match(theOneProblem(bank, recordOf({ changes: [corrected, { ...corrected, id: 's9' }] })), /s9.*never recorded/);
+
+  // With no id, or with no state to go to, the change explains nothing, so the
+  // bank's own disagreement with the record is reported beside it.
+  const { id, ...noId } = corrected;
+  const withoutId = check(bank, recordOf({ changes: [noId] }));
+  assert.equal(withoutId.length, 2, withoutId.join('\n'));
+  assert.match(withoutId[0], /change 1.*no id/i);
+  assert.match(withoutId[1], /s1.*no recorded change/);
+  const { text, ...noText } = corrected;
+  const withoutText = check(bank, recordOf({ changes: [noText] }));
+  assert.equal(withoutText.length, 2, withoutText.join('\n'));
+  assert.match(withoutText[0], /s1.*letter and.*wording/);
+  assert.match(withoutText[1], /s1.*no recorded change/);
+});
+
+test('a change is measured from the change before it, not from the first recording', () => {
+  // Reworded first, and then the key corrected: both in place, both recorded.
+  const twice = [reworded, { ...corrected, date: '2026-12-08' }];
+  const bank = [question('s1', 'A', ['Alpha2', 'Beta, spelled right', 'Gamma']), s2(), s3()];
+  assert.deepEqual(check(bank, recordOf({ changes: twice })), []);
+  // Reworded first, and then re-lettered: measured from the first recording
+  // ("Beta") the second change has new wording; measured from the change
+  // before it, it is the same wording at a new letter.
+  const relettered = [reworded, { ...corrected, date: '2026-12-08', text: 'Beta, spelled right' }];
+  const movedBank = [question('s1', 'A', ['Beta, spelled right', 'Alpha', 'Gamma']), s2(), s3()];
+  assert.match(theOneProblem(movedBank, recordOf({ changes: relettered })), /change 2.*s1.*same wording at a new letter/i);
+});
+
+test('a record that lacks one of its three parts fails and does not throw', () => {
+  for (const part of ['first', 'changes', 'retired']) {
+    const { [part]: gone, ...rest } = recordOf();
+    const problems = check([s1(), s2(), s3()], rest);
+    assert.ok(problems.length >= 1 && problems.some((p) => p.includes(`"${part}"`)), `${part}: ${problems.join('\n')}`);
+  }
+  assert.ok(check([s1(), s2(), s3()], { first: [], changes: {}, retired: 'none' }).length >= 3);
+  assert.ok(check([s1(), s2(), s3()], null).length >= 1);
+});
+
+// --- recording --------------------------------------------------------------
+
+test('recording adds new ids and never changes an entry', () => {
+  const record = recordOf({ retired: [] });
+  const before = JSON.stringify(record);
+  const moved = question('s1', 'A', ['Beta', 'Alpha', 'Gamma']);
+  const s4 = question('s4', 'C', ['Kappa', 'Lambda', 'Mu']);
+  const { record: next, added } = recordNewQuestions({ bank: [moved, s2(), s3(), s4], record });
+
+  assert.deepEqual(added, ['s4']);
+  assert.deepEqual(next.first.s1, { answer: 'B', text: 'Beta' }, 'an edited question stays as it was first recorded');
+  assert.deepEqual(next.first, { ...recordOf().first, s4: { answer: 'C', text: 'Mu' } });
+  assert.deepEqual([next.changes, next.retired, next._note], [[], [], record._note]);
+  assert.equal(JSON.stringify(record), before, 'the record that was passed in is not written on');
+  // Recording is not a way to get a moved answer past the check.
+  assert.match(theOneProblem([moved, s2(), s3(), s4], next), /s1.*moved from B to A/);
+
+  const again = recordNewQuestions({ bank: [moved, s2(), s3(), s4], record: next });
+  assert.deepEqual(again.added, []);
+  assert.deepEqual(again.record, next);
+
+  // A record with no "first" is not given one, and a question with no id is not recorded.
+  const { first, ...noFirst } = recordOf();
+  assert.throws(() => recordNewQuestions({ bank: [s1()], record: noFirst }), /"first"/);
+  assert.throws(() => recordNewQuestions({ bank: [{ ...s4, id: undefined }], record: recordOf() }), /no id/);
+});
+
+test('the record is written one entry to a line, and reads back as it was', () => {
+  const record = recordOf({
+    first: { ...recordOf().first, s4: { answer: 'D', text: '↑, ↓ and "quoted" − 5α' } },
+    changes: [corrected],
+    retired: [retiredS3],
+  });
+  const text = formatRecord(record);
+  assert.deepEqual(JSON.parse(text), record);
+  assert.deepEqual(Object.keys(JSON.parse(text)), ['_note', 'first', 'changes', 'retired']);
+  assert.ok(text.includes('\n    "s1": { "answer": "B", "text": "Beta" },\n'), text);
+  assert.ok(text.endsWith('}\n'));
+  assert.equal(formatRecord(recordOf()).split('\n').filter((l) => /^ {4}"s\d"/.test(l)).length, 3);
+  assert.ok(formatRecord(recordOf()).includes('  "changes": [],\n  "retired": []\n'));
+});
+
+// --- the command ------------------------------------------------------------
+
+function inFolder(fn) {
+  const dir = mkdtempSync(join(tmpdir(), 'right-answers-'));
+  try { return fn(dir); } finally { rmSync(dir, { recursive: true, force: true }); }
+}
+function command(dir, bank, record, argv, recordText = formatRecord(record)) {
+  const files = { bankFile: join(dir, 'questions.js'), recordFile: join(dir, 'right-answers.json') };
+  writeFileSync(files.bankFile, `window.STEP1_QUESTIONS = ${JSON.stringify(bank, null, 2)};\n`);
+  writeFileSync(files.recordFile, recordText);
+  const out = [];
+  const err = [];
+  const code = run(argv, { ...files, out: (l) => out.push(String(l)), err: (l) => err.push(String(l)) });
+  return { code, out: out.join('\n'), err: err.join('\n'), recordText: readFileSync(files.recordFile, 'utf8') };
+}
+
+test('the command exits 0 when the bank agrees with the record, and 1 with the problems when it does not', () => {
+  inFolder((dir) => {
+    const good = command(dir, [s1(), s2(), s3()], recordOf(), []);
+    assert.deepEqual([good.code, good.err], [0, '']);
+    assert.match(good.out, /3 questions/);
+
+    const moved = question('s1', 'A', ['Beta', 'Alpha', 'Gamma']);
+    const bad = command(dir, [moved, s2(), s3()], recordOf(), []);
+    assert.equal(bad.code, 1);
+    assert.match(bad.err, /s1.*moved from B to A/);
+    assert.equal(bad.recordText, formatRecord(recordOf()), 'checking writes nothing');
+  });
+});
+
+test('the command records new questions, and every line already recorded stays as it was', () => {
+  inFolder((dir) => {
+    const s4 = question('s4', 'C', ['Kappa', 'Lambda', 'Mu']);
+    const before = formatRecord(recordOf());
+    const done = command(dir, [s1(), s2(), s3(), s4], recordOf(), ['--record']);
+    assert.equal(done.code, 0, done.err);
+    assert.match(done.out, /s4/);
+    assert.deepEqual(JSON.parse(done.recordText).first.s4, { answer: 'C', text: 'Mu' });
+    // The comma after a line is JSON's, and the last line gains one when
+    // another follows it; the entry itself is compared to the letter.
+    const lines = (text) => text.split('\n').filter((l) => /^ {4}"s[123]"/.test(l)).map((l) => l.replace(/,$/, ''));
+    assert.deepEqual(lines(done.recordText), lines(before));
+    assert.deepEqual(lines(before), [
+      '    "s1": { "answer": "B", "text": "Beta" }',
+      '    "s2": { "answer": "A", "text": "Alpha" }',
+      '    "s3": { "answer": "C", "text": "Gamma" }',
+    ]);
+    assert.ok(done.recordText.includes('\n    "s4": { "answer": "C", "text": "Mu" }\n  },\n'), done.recordText);
+
+    // A moved answer is not recorded over: the entry stays, and the command still fails.
+    const moved = question('s1', 'A', ['Beta', 'Alpha', 'Gamma']);
+    const refused = command(dir, [moved, s2(), s3(), s4], recordOf(), ['--record']);
+    assert.equal(refused.code, 1);
+    assert.match(refused.err, /s1.*moved from B to A/);
+    assert.deepEqual(JSON.parse(refused.recordText).first.s1, { answer: 'B', text: 'Beta' });
+    assert.deepEqual(lines(refused.recordText), lines(before));
+  });
+});
+
+test('the command writes nothing when there is nothing new to record', () => {
+  inFolder((dir) => {
+    // Laid out by hand, as no tool here would write it: a rewrite would show.
+    const byHand = JSON.stringify(recordOf(), null, 6);
+    const done = command(dir, [s1(), s2(), s3()], recordOf(), ['--record'], byHand);
+    assert.equal(done.code, 0, done.err);
+    assert.equal(done.recordText, byHand);
+  });
+});
+
+test('the command has no flag that rewrites a recorded entry', () => {
+  inFolder((dir) => {
+    const moved = question('s1', 'A', ['Beta', 'Alpha', 'Gamma']);
+    const before = formatRecord(recordOf());
+    for (const argv of [['--record', '--force'], ['--force'], ['--rewrite'], ['--update'], ['--record=all'], ['s1']]) {
+      const tried = command(dir, [moved, s2(), s3()], recordOf(), argv);
+      assert.equal(tried.code, 2, `${argv.join(' ')} was accepted`);
+      assert.match(tried.err, /Usage/);
+      assert.equal(tried.recordText, before, `${argv.join(' ')} wrote to the record`);
+    }
+  });
+});
+
+test('a record file that is missing is an error, and recording does not make a new one', () => {
+  inFolder((dir) => {
+    const bankFile = join(dir, 'questions.js');
+    const recordFile = join(dir, 'right-answers.json');
+    writeFileSync(bankFile, `window.STEP1_QUESTIONS = ${JSON.stringify([s1(), s2(), s3()])};\n`);
+    const quiet = { out: () => {}, err: () => {} };
+    assert.throws(() => run(['--record'], { bankFile, recordFile, ...quiet }), /right-answers\.json/);
+    assert.throws(() => readFileSync(recordFile), /ENOENT/, 'recording made a record from nothing');
+    assert.throws(() => loadRecord(recordFile), /right-answers\.json/);
+    assert.throws(() => loadBank(join(dir, 'no-such-bank.js')), /no-such-bank\.js/);
+  });
+});
+
+// --- the database -----------------------------------------------------------
+
+test('the plan for the database retires what is listed and names what is not', () => {
+  assert.deepEqual(
+    planRetirement({ bankIds: ['a', 'b'], retiredIds: ['c'], liveDbIds: ['a', 'b', 'c', 'd'] }),
+    { retire: ['c'], unexplained: ['d'] });
+  // Nothing to do when the live rows are the bank, or when the retired id is
+  // not live any more.
+  assert.deepEqual(
+    planRetirement({ bankIds: ['a', 'b'], retiredIds: ['c'], liveDbIds: ['a', 'b'] }),
+    { retire: [], unexplained: [] });
+  // An id the bank still holds is never retired, whatever the record lists.
+  assert.deepEqual(
+    planRetirement({ bankIds: ['a', 'b'], retiredIds: ['b'], liveDbIds: ['a', 'b'] }),
+    { retire: [], unexplained: [] });
+});
+
+// --- the digest -------------------------------------------------------------
+
+test('the digest is the SHA-256 of the ids, letters and wordings, in the order asked for', () => {
+  const first = { a: { answer: 'A', text: 'x' }, b: { answer: 'C', text: 'y "z"' } };
+  // printf '%s' '[["b","C","y \"z\""],["a","A","x"]]' | shasum -a 256
+  assert.equal(digestOf(first, ['b', 'a']), 'e44e4a1b159109f3028ecf343efa47770edd638753fffb67230e9bf1798fa61c');
+  assert.notEqual(digestOf(first, ['a', 'b']), digestOf(first, ['b', 'a']));
+  assert.throws(() => digestOf(first, ['a', 'c']), /c/);
+});
+
+// --- the real bank and the real record --------------------------------------
+
+const record = loadRecord();
+
+// q01 … q99, q100 …
+const idsFrom = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => `q${String(a + i).padStart(2, '0')}`);
+
+test('the bank agrees with the record of right answers', () => {
+  assert.deepEqual(checkRightAnswers({ bank: loadBank(), record }), []);
+});
+
+// The check above compares the bank with the record, so it cannot see an edit
+// made to both. The digests in PINNED hold the record itself. Each of the two
+// below was worked out from the commit it names and not from the record, by
+// this command, with the commit and the two numbers changed for the second:
+//
+//   git show f470cda:data/questions.js | node -e '
+//     const w = {}; new Function("window", require("fs").readFileSync(0, "utf8"))(w);
+//     const by = new Map(w.STEP1_QUESTIONS.map((q) => [q.id, q]));
+//     const [a, b] = process.argv.slice(1).map(Number);
+//     const t = [];
+//     for (let n = a; n <= b; n++) {
+//       const id = "q" + String(n).padStart(2, "0"); const q = by.get(id);
+//       t.push([id, q.answer, q.options.find((o) => o.label === q.answer).text]);
+//     }
+//     console.log(require("crypto").createHash("sha256").update(JSON.stringify(t)).digest("hex"));
+//   ' 1 280
+//
+// A digest that no longer matches means an entry under "first" was edited or
+// taken out. That is never the fix: a right answer changes in the record as an
+// entry under "changes" or "retired", and "first" stays as it was written.
+const EDITED = 'an entry under "first" was edited or taken out; a first recording is never edited ' +
+  '(README.md, "Editing a question that is live")';
+
+// One entry for each run of questions, as it was first recorded. An entry is
+// added when questions are added, in the commit that records them, and is
+// never changed afterwards.
+const PINNED = [
+  {
+    title: 'the first 280 recordings are the bank as it was when sign-up opened (commit f470cda)',
+    from: 1, to: 280,
+    digest: 'ea61edf2b3b0a1cff0e42f860570577e18806d5d12ade8c9a9a1e7865c8798c0',
+  },
+  {
+    // git show 49f370f:data/questions.js | node -e '…' 281 444
+    title: 'the recordings made on 2026-11-13 for q281 to q444 have not been edited',
+    from: 281, to: 444,
+    digest: '1c70f83c9624f281ac04ff4e64290ff639678440f3ffcee7df6c77c06ba59bd6',
+  },
+];
+
+test('question numbers are written q01 to q99, then q100', () => {
+  assert.deepEqual(idsFrom(98, 101), ['q98', 'q99', 'q100', 'q101']);
+});
+
+for (const { title, from, to, digest } of PINNED) {
+  test(title, () => {
+    assert.equal(digestOf(record.first, idsFrom(from, to)), digest, EDITED);
+  });
+}
+
+// The ids under "first" that no entry of `pinned` names.
+function notHeld(first, pinned) {
+  const held = new Set(pinned.flatMap(({ from, to }) => idsFrom(from, to)));
+  return Object.keys(first).filter((id) => !held.has(id));
+}
+
+// What to say about them. When they are one run of question numbers, that is
+// the entry to add to PINNED, with its digest worked out.
+function howToHold(first, loose) {
+  const one = loose.length === 1;
+  const said = `${loose.length} recording${one ? '' : 's'} under "first" ${one ? 'is' : 'are'} ` +
+    `held by no digest in this file: ${loose.join(', ')}.`;
+  const numbers = loose.map((id) => (/^q\d+$/.test(id) ? Number(id.slice(1)) : NaN)).sort((a, b) => a - b);
+  const [from, to] = [numbers[0], numbers[numbers.length - 1]];
+  const oneRun = numbers.every(Number.isInteger) && to - from + 1 === numbers.length &&
+    idsFrom(from, to).every((id) => loose.includes(id));
+  if (!oneRun) {
+    return `${said} They are not one run of question numbers, so PINNED cannot name them as it is ` +
+      'written; give it a way to, in the commit that records them.';
+  }
+  const [a, b] = [idsFrom(from, from)[0], idsFrom(to, to)[0]];
+  return `${said} In the commit that records ${one ? 'it' : 'them'}, add this entry to PINNED, ` +
+    'with the day of the recording in its title:\n' +
+    '  {\n' +
+    `    title: 'the recordings made on YYYY-MM-DD for ${a} to ${b} have not been edited',\n` +
+    `    from: ${from}, to: ${to},\n` +
+    `    digest: '${digestOf(first, idsFrom(from, to))}',\n` +
+    '  },';
+}
+
+// A digest holds only the numbers it names. A question added after q444 is
+// recorded by `node tools/right-answers.mjs --record`, and until its recording
+// has an entry in PINNED it could be edited together with the bank and nothing
+// in this file would fail. So a recording that no digest holds fails here, and
+// the failure gives the entry to add.
+test('a recording that no digest names is found, and the entry to add for it is given', () => {
+  const first = Object.fromEntries(
+    idsFrom(1, 5).map((id) => [id, { answer: 'A', text: `The right answer of ${id}` }]));
+  assert.deepEqual(notHeld(first, [{ from: 1, to: 5 }]), []);
+  assert.deepEqual(notHeld(first, [{ from: 1, to: 2 }, { from: 3, to: 3 }]), ['q04', 'q05']);
+  assert.deepEqual(notHeld(first, []), idsFrom(1, 5));
+
+  const said = howToHold(first, ['q04', 'q05']);
+  assert.match(said, /2 recordings under "first" are held by no digest in this file: q04, q05\./);
+  assert.ok(said.includes('from: 4, to: 5'), said);
+  assert.ok(said.includes(digestOf(first, ['q04', 'q05'])), said);
+  assert.match(howToHold(first, ['q05']), /1 recording under "first" is held by no digest in this file: q05\./);
+
+  // Ids that are not one run of question numbers get no ready-made entry.
+  const odd = { ...first, x9: { answer: 'B', text: 'Another' } };
+  assert.deepEqual(notHeld(odd, [{ from: 1, to: 5 }]), ['x9']);
+  assert.doesNotMatch(howToHold(odd, ['q02', 'x9']), /from:/);
+  assert.doesNotMatch(howToHold(first, ['q02', 'q04']), /from:/);
+});
+
+test('every recording is held by one of the digests in this file', () => {
+  const loose = notHeld(record.first, PINNED);
+  assert.deepEqual(loose, [], loose.length ? howToHold(record.first, loose) : '');
+});
