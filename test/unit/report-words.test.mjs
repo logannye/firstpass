@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { clockWords, spanWords, blockNumbers, tallyWords, tableRows } from '../../lib/exam/report-words.ts';
-import { formatInstant } from '../../lib/site/local-time.ts';
+import { formatInstant, instantInUtc } from '../../lib/site/local-time.ts';
 import { LABELS, ORDER } from '../../lib/exam/report-labels.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -82,6 +82,14 @@ test('a date and a clock time are the reader\'s own', () => {
   assert.equal(formatInstant('2026-11-28T03:30:00.000Z', 'date', 'UTC'), 'November 28, 2026');
   assert.equal(formatInstant('2026-11-28T02:40:00.000Z', 'time', 'America/New_York'), '9:40 PM');
   assert.equal(formatInstant('2026-11-28T02:40:00.000Z', 'time', 'UTC'), '2:40 AM');
+});
+
+// The server cannot know the reader's zone, so the HTML it sends says UTC,
+// and says that it is UTC: a date, too, is another day for a reader far enough
+// from Greenwich, and it stays on the page if the page never comes alive.
+test('what the server says before the page is live is in UTC, and says so for a date as for a time', () => {
+  assert.equal(instantInUtc('2026-11-28T03:30:00.000Z', 'date'), 'November 28, 2026 UTC');
+  assert.equal(instantInUtc('2026-11-28T02:40:00.000Z', 'time'), '2:40 AM UTC');
 });
 
 test('the names of systems and tasks are the ones the exam screen and the database use, in the outline\'s order', () => {

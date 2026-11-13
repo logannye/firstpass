@@ -59,6 +59,22 @@ const textOf = (html) => html
 
 const fixture = {};
 
+const wrongLetter = (q) => q.options.map((o) => o.label).find((label) => label !== q.answer);
+
+async function patch(path, body) {
+  const res = await rest(path, { method: 'PATCH', body: JSON.stringify(body) });
+  const text = await res.text();
+  assert.ok(res.ok, `could not change ${path.split('?')[0]}: ${res.status} ${text.slice(0, 240)}`);
+  assert.equal(JSON.parse(text).length, 1, `${path.split('?')[0]}: one row was to change`);
+}
+
+async function stored(table, id, columns) {
+  const res = await rest(`${table}?select=${columns}&id=eq.${id}`);
+  const rows = await res.json();
+  assert.equal(rows.length, 1, `${table} ${id} is not there`);
+  return rows[0];
+}
+
 function finishedDay(userId, start, over = {}) {
   return {
     user_id: userId, status: 'completed', block_count: 14, block_size: 20, block_seconds: 1800,
@@ -83,6 +99,40 @@ function examBlock(userId, dayId, index, itemIds, start, end) {
   };
 }
 
+// A day as it is stored when its student has gone: in block 1 with the block
+// open, twelve of its twenty questions answered with the key, six with another
+// letter and two not at all, and nothing has read the day since. The database
+// lets a block be opened only while its clock runs, so the day is written as
+// it stood five minutes into block 1, and its times are then moved back nine
+// hours. That is past the end of its eight.
+async function leftInBlockOne(userId) {
+  const start = Date.now() - 10 * MIN;
+  const [day] = await insert('exam_sessions', [finishedDay(userId, start, {
+    status: 'block', current_block_index: 1, completed_block_count: 0, version: 1,
+    break_milliseconds_remaining: 55 * MIN, ended_at: null,
+    phase_started_at: new Date(start + 5 * MIN).toISOString(),
+    phase_deadline_at: new Date(start + 35 * MIN).toISOString(),
+  })]);
+  const questions = fixture.questions.slice(0, 20);
+  const [block] = await insert('blocks', [{
+    ...examBlock(userId, day.id, 1, questions.map((q) => q.id), start + 5 * MIN, 0),
+    status: 'active', ended_at: null,
+  }]);
+  await insert('responses', [
+    ...questions.slice(0, 12).map((q) => ({ block_id: block.id, item_id: q.id, chosen: q.answer })),
+    ...questions.slice(12, 18).map((q) => ({ block_id: block.id, item_id: q.id, chosen: wrongLetter(q) })),
+  ]);
+  const earlier = (iso) => new Date(Date.parse(iso) - 9 * HOUR).toISOString();
+  await patch(`exam_sessions?id=eq.${day.id}`, {
+    started_at: earlier(day.started_at), day_deadline_at: earlier(day.day_deadline_at),
+    phase_started_at: earlier(day.phase_started_at), phase_deadline_at: earlier(day.phase_deadline_at),
+  });
+  await patch(`blocks?id=eq.${block.id}`, {
+    started_at: earlier(block.started_at), deadline_at: earlier(block.deadline_at),
+  });
+  return { dayId: day.id, blockId: block.id };
+}
+
 before(async () => {
   if (!haveEnv) return;
   // Signing in clears each account's history, so the rows are written after it.
@@ -95,7 +145,6 @@ before(async () => {
   assert.ok(bank.length >= 80, 'the bank has fewer live questions than this test uses');
   // Every question any row below holds. None of them may be on a page.
   fixture.questions = bank;
-  const wrongLetter = (q) => q.options.map((o) => o.label).find((label) => label !== q.answer);
   const one = bank.slice(0, 20);
   const two = bank.slice(20, 40);
 
@@ -318,6 +367,72 @@ test('an account with no exam day is told where its reports will be', { skip }, 
   assert.equal(res.status, 200);
   assert.ok(text.includes('Your exam-day reports appear here.'), text.slice(0, 600));
   assert.ok(!text.includes('most recent exam days'), text.slice(0, 600));
+});
+
+// A day's clock runs whether or not anyone is there, but its row says it is
+// running until something reads it. The report and the dashboard bring a day
+// up to date before they say anything about it, so the first request after a
+// day's time ran out finds a finished day, and writes that down.
+test('a day whose clock ran out with nobody there is finished by the first request for its report', { skip }, async () => {
+  try {
+    const { dayId, blockId } = await leftInBlockOne(await userIdFor(OTHER));
+    assert.equal((await stored('exam_sessions', dayId, 'status')).status, 'block', 'the day is stored as running');
+
+    const res = await get(`/dashboard/exam-days/${dayId}`, fixture.otherCookie);
+    const text = textOf(await res.text());
+    assert.equal(res.status, 200, text.slice(0, 300));
+    for (const expected of [
+      '12 of 20 correct',
+      '60%',
+      '1 of 14 blocks opened.',
+      '18 answered, 2 left blank.',
+      // The block's row was stamped nine hours late; it is still a 30-minute block.
+      '30:00 of 30:00',
+      'Tutorial: 5 min.',
+      'Your last block ended 35 min after the day began.',
+      'Blocks 2 to 14 were not opened.',
+    ]) {
+      assert.ok(text.includes(expected), `the report does not say "${expected}". It says: ${text.slice(0, 1800)}`);
+    }
+
+    const day = await stored('exam_sessions', dayId, 'status,started_at,ended_at');
+    assert.equal(day.status, 'completed');
+    assert.equal(Date.parse(day.ended_at) - Date.parse(day.started_at), 8 * HOUR, 'the day ended at its eight hours, not when it was read');
+    assert.equal((await stored('blocks', blockId, 'status')).status, 'ended', 'the block the clock closed is closed in the database');
+  } finally { await forgetHistory(OTHER); }
+});
+
+test('the dashboard finishes such a day too, and lists it with its score', { skip }, async () => {
+  try {
+    const { dayId } = await leftInBlockOne(await userIdFor(OTHER));
+
+    const res = await get('/dashboard', fixture.otherCookie);
+    const html = await res.text();
+    const text = textOf(html);
+    assert.equal(res.status, 200, text.slice(0, 300));
+    assert.ok(!text.includes('In progress'), `a day whose time ran out is listed as running: ${text.slice(0, 900)}`);
+    for (const expected of ['1 of 14 blocks opened', '12 of 20 correct (60%)', 'View report']) {
+      assert.ok(text.includes(expected), `the dashboard does not say "${expected}". It says: ${text.slice(0, 900)}`);
+    }
+    assert.ok(html.includes(`/dashboard/exam-days/${dayId}`), 'the day links to its report');
+    assert.equal((await stored('exam_sessions', dayId, 'status')).status, 'completed');
+  } finally { await forgetHistory(OTHER); }
+});
+
+// The server cannot know the reader's time zone, so what it sends is in UTC,
+// and it says so: for a reader west of Greenwich an evening's date in UTC is
+// the next day's, and it stays on the page if the page never comes alive.
+test('the HTML the server sends says its dates and times in UTC, and labels them', { skip }, async () => {
+  const utc = (date, options) => new Intl.DateTimeFormat('en-US', { ...options, timeZone: 'UTC' }).format(date).replace(/\u202f/g, ' ');
+  const theDate = utc(fixture.finishedStart, { year: 'numeric', month: 'long', day: 'numeric' });
+  const theTime = utc(fixture.runningDeadline, { hour: 'numeric', minute: '2-digit' });
+
+  const report = textOf(await (await get(`/dashboard/exam-days/${fixture.finishedId}`, fixture.ownerCookie)).text());
+  assert.ok(report.includes(`Exam day, ${theDate} UTC`), `the report's heading is not "Exam day, ${theDate} UTC": ${report.slice(0, 400)}`);
+
+  const dashboard = textOf(await (await get('/dashboard', fixture.ownerCookie)).text());
+  assert.ok(dashboard.includes(`${theDate} UTC`), `the dashboard does not say "${theDate} UTC": ${dashboard.slice(0, 900)}`);
+  assert.ok(dashboard.includes(`on the clock until ${theTime} UTC`), `the dashboard does not say "on the clock until ${theTime} UTC": ${dashboard.slice(0, 900)}`);
 });
 
 // The report is the first page of the site made to be read on a phone. And a

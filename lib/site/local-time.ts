@@ -10,3 +10,11 @@ export function formatInstant(iso: string, kind: 'date' | 'time', timeZone?: str
   // space reads the same and is the same text on the server and in a browser.
   return text.replace(/ /g, ' ');
 }
+
+// What the server says before the page is live in a browser. It cannot know
+// the reader's zone, so it says UTC, and says that it is UTC, for a date as
+// for a time: a date is another day for a reader far enough from Greenwich,
+// and these words stay on the page if the page never comes alive.
+export function instantInUtc(iso: string, kind: 'date' | 'time'): string {
+  return `${formatInstant(iso, kind, 'UTC')} UTC`;
+}
