@@ -315,15 +315,41 @@ test('a given question that is missing from the bank stops the report: no total 
 
 // --- reading more rows than one page holds ------------------------------------
 
-test('reading every row asks page after page until one comes back short', async () => {
+// The database hands back at most a page of rows for one request, and the
+// size of that page is the database's setting, not the caller's. So the reader
+// is told how many rows there are and goes on until it holds them all.
+test('reading every row goes on until it holds as many rows as the database says there are', async () => {
   const rows = Array.from({ length: 2300 }, (_, i) => i);
   const asked = [];
-  const page = (all) => async (from, to) => { asked.push([from, to]); return all.slice(from, to + 1); };
+  // A database that gives at most `cap` rows for a request, whatever was asked.
+  const database = (all, cap, counted = true) => async (from, to) => {
+    asked.push([from, to]);
+    return { rows: all.slice(from, Math.min(to, from + cap - 1) + 1), total: counted ? all.length : null };
+  };
 
-  assert.deepEqual(await readAll(page(rows), 1000), rows);
+  assert.deepEqual(await readAll(database(rows, 1000), 1000), rows);
   assert.deepEqual(asked, [[0, 999], [1000, 1999], [2000, 2999]]);
 
+  // Exactly one full page: the count says there is nothing more to ask for.
   asked.length = 0;
-  assert.equal((await readAll(page(rows.slice(0, 1000)), 1000)).length, 1000);
-  assert.deepEqual(asked, [[0, 999], [1000, 1999]], 'a full page is followed by one more request');
+  assert.equal((await readAll(database(rows.slice(0, 1000), 1000), 1000)).length, 1000);
+  assert.deepEqual(asked, [[0, 999]]);
+
+  // A database whose page is smaller than the page asked for. Stopping at the
+  // first page that came back short would lose 2,000 rows without a word.
+  asked.length = 0;
+  assert.deepEqual(await readAll(database(rows, 300), 1000), rows);
+  assert.equal(asked.length, 8);
+  assert.deepEqual(asked[1], [300, 1299], 'the next request starts after the rows that came, not after the rows asked for');
+
+  // No rows at all, and a database that does not say how many there are.
+  assert.deepEqual(await readAll(database([], 1000), 1000), []);
+  asked.length = 0;
+  assert.deepEqual(await readAll(database(rows, 1000, false), 1000), rows);
+  assert.deepEqual(asked.at(-1), [2300, 3299], 'with no count, the end is a request that brings nothing');
+});
+
+test('a read that never ends is stopped', async () => {
+  const forever = async () => ({ rows: [1], total: null });
+  await assert.rejects(readAll(forever, 1000), /more rows than can be read/);
 });

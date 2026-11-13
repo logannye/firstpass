@@ -267,17 +267,21 @@ export function buildReport(input: {
   };
 }
 
-// PostgREST hands back at most a page of rows for one request. This asks for
-// page after page until one comes back short.
+// PostgREST hands back at most a page of rows for one request, and how many
+// rows a page holds is the database's setting (max_rows), not the caller's.
+// So a page that comes back shorter than the one asked for proves nothing.
+// The reader is told how many rows match and goes on until it holds them all;
+// where it is not told, it goes on until a request brings nothing.
 export async function readAll<T>(
-  page: (from: number, to: number) => Promise<T[]>,
+  page: (from: number, to: number) => Promise<{ rows: T[]; total: number | null }>,
   size = 1000
 ): Promise<T[]> {
   const out: T[] = [];
-  for (let from = 0; from < size * 1000; from += size) {
-    const rows = await page(from, from + size - 1);
+  for (let requests = 0; requests < 1000; requests += 1) {
+    const { rows, total } = await page(out.length, out.length + size - 1);
     out.push(...rows);
-    if (rows.length < size) return out;
+    if (rows.length === 0) return out;
+    if (total !== null && out.length >= total) return out;
   }
   throw new Error('exam day report: more rows than can be read');
 }

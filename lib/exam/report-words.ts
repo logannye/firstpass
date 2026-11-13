@@ -1,6 +1,6 @@
 // How the exam-day report says a length of time, a run of block numbers and
 // a count. Plain functions, so test/unit/report-words.test.mjs can hold them.
-import type { Tally } from './report-core';
+import type { BlockLine, ExamDayReport, Tally } from './report-core';
 
 // A block's clock, as the exam screen shows it: minutes and seconds.
 export function clockWords(ms: number): string {
@@ -41,4 +41,29 @@ export function blockNumbers(numbers: number[]): string {
 export function tallyWords(t: Tally): string {
   const counts = `${t.correct} of ${t.given}`;
   return t.percent === null ? counts : `${counts} (${t.percent}%)`;
+}
+
+// The rows of the block table, in the day's own order: a line for each block
+// that was closed, one row for each run of blocks never opened, and the block
+// a day was ended in, if it was ended that way.
+export type TableRow =
+  | { kind: 'block'; line: BlockLine }
+  | { kind: 'not-opened'; numbers: number[] }
+  | { kind: 'open-at-end'; index: number };
+
+export function tableRows(report: Pick<ExamDayReport, 'blocks' | 'notOpened' | 'endedDuring'>): TableRow[] {
+  const at = new Map<number, TableRow>();
+  for (const line of report.blocks) at.set(line.index, { kind: 'block', line });
+  if (report.endedDuring !== null) at.set(report.endedDuring, { kind: 'open-at-end', index: report.endedDuring });
+
+  const rows: TableRow[] = [];
+  const numbers = [...at.keys(), ...report.notOpened].sort((a, b) => a - b);
+  for (const index of numbers) {
+    const row = at.get(index);
+    const last = rows[rows.length - 1];
+    if (row) rows.push(row);
+    else if (last && last.kind === 'not-opened' && last.numbers[last.numbers.length - 1] === index - 1) last.numbers.push(index);
+    else rows.push({ kind: 'not-opened', numbers: [index] });
+  }
+  return rows;
 }

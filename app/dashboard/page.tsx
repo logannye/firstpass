@@ -2,11 +2,61 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { Notice } from '@/components/site/FormControls';
+import { LocalTime } from '@/components/site/LocalTime';
 import { Disclaimer, buttonPrimary } from '@/components/site/SiteChrome';
 import { Wordmark } from '@/components/site/Wordmark';
+import { serviceClient } from '@/lib/exam/db';
+import { LIST_LIMIT, listExamDays, type DayList, type DayListRow } from '@/lib/exam/report';
 import { createClient } from '@/lib/supabase/server';
 
 export const metadata: Metadata = { title: 'Dashboard', robots: { index: false, follow: false } };
+
+const rowLink = 'whitespace-nowrap font-semibold text-chrome underline-offset-4 hover:underline';
+
+// One exam day in the list. A day that is still running shows where it is and
+// no number of any kind: its score is shown when the day is over, as the real
+// exam's is, and never before.
+function ExamDayRow({ day }: { day: DayListRow }) {
+  const dateId = `exam-day-${day.id}`;
+  return (
+    <li className="grid gap-x-8 gap-y-1 border-t border-rule py-4 last:border-b sm:grid-cols-[11rem_minmax(0,1fr)_auto] sm:items-baseline">
+      <span id={dateId} className="font-semibold text-ink">
+        <LocalTime iso={day.startedAt} kind="date" />
+      </span>
+      {day.kind === 'running' && (
+        <>
+          <span className="leading-relaxed text-ink">
+            {day.phase === 'block' && (
+              <>In progress: block {day.blockIndex} of {day.blockCount}, on the clock until <LocalTime iso={day.phaseDeadlineAt} kind="time" />.</>
+            )}
+            {day.phase === 'break' && <>In progress: on a break after block {day.blockIndex} of {day.blockCount}.</>}
+            {day.phase === 'tutorial' && <>In progress: in the tutorial.</>}
+            <span className="block text-muted">Its report will be here when the day is over.</span>
+          </span>
+          {/* A plain link, for the same reason as the button above. */}
+          <a href="/exam" aria-describedby={dateId} className={rowLink}>Open the exam</a>
+        </>
+      )}
+      {day.kind === 'report' && (
+        <>
+          <span className="flex flex-wrap gap-x-8 gap-y-1 tabular-nums text-ink">
+            <span>{`${day.opened} of ${day.blockCount} blocks opened`}</span>
+            <span>{`${day.total.correct} of ${day.total.given} correct${day.total.percent === null ? '' : ` (${day.total.percent}%)`}`}</span>
+          </span>
+          <Link href={`/dashboard/exam-days/${day.id}`} aria-describedby={dateId} className={rowLink}>View report</Link>
+        </>
+      )}
+      {day.kind === 'empty' && (
+        <span className="text-muted sm:col-span-2">
+          {day.opened === 0 ? 'No block was opened.' : 'No block was finished.'}
+        </span>
+      )}
+      {day.kind === 'unavailable' && (
+        <span className="text-muted sm:col-span-2">This day&rsquo;s report cannot be shown right now.</span>
+      )}
+    </li>
+  );
+}
 
 export default async function Dashboard({
   searchParams,
@@ -20,6 +70,15 @@ export default async function Dashboard({
   // token outlives a deleted account by up to an hour. This asks the sign-in
   // service, so it is where such a session is turned away.
   if (!data.user) redirect('/login');
+
+  // The list is an addition to this page, so a failure to read it leaves the
+  // rest of the page standing: the way into the exam matters more.
+  let examDays: DayList | null = null;
+  try {
+    examDays = await listExamDays(serviceClient(), data.user.id);
+  } catch (problem) {
+    console.error('dashboard: the list of exam days could not be read', problem);
+  }
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -56,6 +115,26 @@ export default async function Dashboard({
             fetched ahead of time on every visit here, and that request never
             finished. */}
         <a href="/exam" className={`${buttonPrimary} mt-8`}>Open the exam</a>
+
+        <section aria-labelledby="exam-days" className="mt-16 border-t border-rule pt-10">
+          <h2 id="exam-days" className="font-display text-[1.75rem] font-medium leading-tight tracking-[-0.01em] text-ink">
+            Your exam days
+          </h2>
+          {examDays === null && (
+            <p className="mt-3 leading-relaxed text-muted">Your exam days cannot be shown right now.</p>
+          )}
+          {examDays !== null && examDays.days.length === 0 && (
+            <p className="mt-3 leading-relaxed text-muted">Your exam-day reports appear here.</p>
+          )}
+          {examDays !== null && examDays.days.length > 0 && (
+            <ul className="mt-5 max-w-[56rem]">
+              {examDays.days.map((day) => <ExamDayRow key={day.id} day={day} />)}
+            </ul>
+          )}
+          {examDays?.more && (
+            <p className="mt-3 text-sm text-muted">{`These are your ${LIST_LIMIT} most recent exam days.`}</p>
+          )}
+        </section>
 
         <dl className="mt-16 grid gap-x-12 gap-y-8 border-t border-rule pt-10 sm:grid-cols-2">
           <div>
