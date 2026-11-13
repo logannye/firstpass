@@ -103,6 +103,29 @@ test('"one cookie that lasts up to an hour" matches the reset cookie, the only o
   assert.deepEqual(setters, ['app/forgot-password/actions.ts'], 'another file now sets a cookie of its own');
 });
 
+// "Who else handles it" lists every company that is handed something about a
+// person. Two of them the repository can vouch for: Supabase is in the
+// dependencies, and Vercel is where the site is built and served. The third,
+// the company that delivers the email, is a setting in Supabase's dashboard
+// that no file here shows (supabase/config.toml says why it is kept out), so
+// this test can only hold the page to itself: the count, the names in order,
+// what the sender is given, and how long it keeps it. A company that is added
+// or dropped changes all of them together.
+test('"three companies process data for us" names each one, and says what the email sender is given', () => {
+  const who = PRIVACY.slice(PRIVACY.indexOf("id: 'who-handles-it'"), PRIVACY.indexOf("id: 'how-long'"));
+  assert.notEqual(who, '', 'the "Who else handles it" section is no longer where this test reads it');
+  says(who, /Three companies process data for us so that firstpass can run\./, 'how many companies handle data');
+  assert.deepEqual([...who.matchAll(/<strong>(\w+)<\/strong>/g)].map((m) => m[1]), ['Supabase', 'Vercel', 'Resend'],
+    'the companies named under "Who else handles it" changed');
+  says(who, /<strong>Resend<\/strong> delivers the emails an account needs, such as the one for a password reset\. It is given your email address and the email itself\./,
+    'what the email sender does, and what it is given');
+  says(who, /Beyond those three, we share personal information only in these cases:/, 'the count before the exceptions');
+  // Supabase still writes the email. It no longer delivers it.
+  assert.doesNotMatch(who.replace(/\s+/g, ' '), /also sends our account emails/, 'the page still says Supabase sends the email');
+  says(PRIVACY, /Resend keeps its record of an email it has delivered for a limited period that it sets\./,
+    'how long the email sender keeps an email');
+});
+
 test('the two pages take their shared facts from one place', () => {
   for (const [name, src] of [['privacy', PRIVACY], ['terms', TERMS]]) {
     assert.match(src, /LEGAL\.minimumAge/, `${name} does not state the minimum age from lib/site/legal.ts`);

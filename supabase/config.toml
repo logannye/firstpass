@@ -229,6 +229,13 @@ password_requirements = ""
 
 [auth.rate_limit]
 # Number of emails that can be sent per hour. Requires auth.email.smtp to be enabled.
+# For the live project this line is neither pushed nor compared: the push
+# reads it only when [auth.email.smtp] is declared here and enabled, and that
+# table is kept out of this file on purpose (see the note above it, below).
+# The live number is the one in Supabase's dashboard under Authentication,
+# Rate Limits: 2 with Supabase's built-in sender, and by Supabase's own guide
+# 30 once the project sends through a sender of its own, where it can then be
+# raised.
 email_sent = 2
 # Number of SMS messages that can be sent per hour. Requires auth.sms to be enabled.
 sms_sent = 30
@@ -271,6 +278,20 @@ otp_length = 8
 # Number of seconds before the email OTP expires (defaults to 1 hour).
 otp_expiry = 3600
 
+# LEAVE THIS TABLE COMMENTED. The live project's mail sender is not set here.
+# The sender is Resend, and it is connected from Resend's own dashboard
+# (Settings, Integrations, "Connect to Supabase"): Resend makes a key and
+# writes the host, the user and that key into the project itself, so no key
+# is typed anywhere or kept in a file. What the push does with this table
+# (supabase CLI v2.98.2, pkg/config/auth.go):
+#   - not declared, as now: nothing about the sender is compared or sent, and
+#     the hourly limit on emails (email_sent, above) is left alone too;
+#   - declared with `enabled = false`: an empty host is sent, and Supabase
+#     reads an empty host as "switch the sender off";
+#   - declared and enabled: the host, user and names here overwrite the live
+#     ones, and the key would have to be kept on the machine that pushes.
+# test/unit/password-reset.test.mjs fails if the table is declared.
+#
 # Use a production-ready SMTP server
 # [auth.email.smtp]
 # enabled = true

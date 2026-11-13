@@ -102,17 +102,21 @@ const sections: LegalSection[] = [
     title: 'Who else handles it',
     body: (
       <>
-        <p>Two companies process data for us so that firstpass can run. They act on our instructions.</p>
+        <p>Three companies process data for us so that firstpass can run. They act on our instructions.</p>
         <ul>
           <li>
             <strong>Supabase</strong> runs our sign-in service and database. Your account and practice
-            record are stored there, in {LEGAL.dataLocation}. It also sends our account emails.
+            record are stored there, in {LEGAL.dataLocation}.
           </li>
           <li>
             <strong>Vercel</strong> hosts the website and keeps the request logs described above.
           </li>
+          <li>
+            <strong>Resend</strong> delivers the emails an account needs, such as the one for a
+            password reset. It is given your email address and the email itself.
+          </li>
         </ul>
-        <p>Beyond those two, we share personal information only in these cases:</p>
+        <p>Beyond those three, we share personal information only in these cases:</p>
         <ul>
           <li>when the law requires it, for example in response to a valid court order;</li>
           <li>
@@ -134,7 +138,8 @@ const sections: LegalSection[] = [
         </p>
         <p>
           Request logs are kept by our hosting and database providers for a limited period that they
-          set, and are then deleted.
+          set, and are then deleted. Resend keeps its record of an email it has delivered for a
+          limited period that it sets.
         </p>
       </>
     ),
