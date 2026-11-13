@@ -8,13 +8,13 @@ import { RESET_COOKIE, afterEmailLink } from '@/lib/site/reset';
 // cookie set when the email was asked for, so it only succeeds in the browser
 // that asked.
 //
-// For now this is how every reset finishes. The reset email in
-// supabase/templates/recovery.html carries a code and a link to
-// /forgot-password, which work in any browser, but the project is not allowed
-// to send it yet (RESET_EMAIL_HAS_CODE in lib/site/reset.ts), so Supabase's
-// default email goes out and its link lands here. Once the site's own email is
-// on, this route is only for a default email already in an inbox. With email
-// confirmation off, a password reset is the only such email there is.
+// The site's own reset email (supabase/templates/recovery.html) does not come
+// this way: its code is typed on /forgot-password and its link goes there
+// too, in any browser. This route is for Supabase's default email, which goes
+// out only if the site's own is parked (RESET_EMAIL_HAS_CODE in
+// lib/site/reset.ts), and for a default email that was already in an inbox
+// when the site's own was turned on. With email confirmation off, a password
+// reset is the only such email there is.
 export async function GET(request: Request) {
   const { searchParams, origin } = new URL(request.url);
   const code = searchParams.get('code');

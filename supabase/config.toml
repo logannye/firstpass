@@ -264,7 +264,9 @@ enable_signup = true
 double_confirm_changes = true
 # If enabled, users need to confirm their email address before signing in.
 # Off since 2026-11-11: sign-up signs the visitor straight in. The built-in email
-# sender allows two emails an hour, which could not carry public sign-up.
+# sender, which the project used then, allows two emails an hour, which could not
+# carry public sign-up. The project now sends through a sender of its own, which
+# could: turning this on is a decision of its own (docs/GO-LIVE.md).
 # While this is off an email address is NOT proof of who holds the account: do not
 # enable a sign-in provider that links accounts by email, and grant nothing by
 # email address or domain. test/web/signup-open.test.mjs holds the first of those.
@@ -313,20 +315,22 @@ otp_expiry = 3600
 # it up. Supabase's default email has neither: its link only finishes in the
 # browser that asked.
 #
-# PARKED, not live. On 2026-11-12 the project refused it: "Email template
-# modification is not available for free tier projects using the default
-# email provider. Please upgrade your plan or configure a custom SMTP
-# provider." The refusal takes the whole push with it: while these three lines
-# are live, nothing else in [auth] can be pushed either. To turn the email on,
-# once the project is on Pro or sends through its own SMTP: take the "# " off
-# the three lines below and set RESET_EMAIL_HAS_CODE in lib/site/reset.ts to
-# true, in one change; push this file first, then deploy the change.
+# Supabase takes an email of ours only from a project that sends through a
+# mail sender of its own, or is on a paid plan. This one sends through Resend
+# (see the note above [auth.email.smtp]). On the free plan and Supabase's
+# built-in sender it refused, on 2026-11-12: "Email template modification is
+# not available for free tier projects using the default email provider.
+# Please upgrade your plan or configure a custom SMTP provider." That refusal
+# takes the whole push with it: nothing else in [auth] can be pushed either.
+# So if the project ever stops sending through a sender of its own, park
+# these three lines behind "# " again and set RESET_EMAIL_HAS_CODE in
+# lib/site/reset.ts back to false, in one change.
 # test/unit/password-reset.test.mjs holds this file and that switch to each
 # other. The path is relative to the repository, not to this directory.
 
-# [auth.email.template.recovery]
-# subject = "Reset your firstpass password"
-# content_path = "./supabase/templates/recovery.html"
+[auth.email.template.recovery]
+subject = "Reset your firstpass password"
+content_path = "./supabase/templates/recovery.html"
 
 # Uncomment to customize notification email template
 # [auth.email.notification.password_changed]

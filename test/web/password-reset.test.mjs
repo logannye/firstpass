@@ -5,9 +5,10 @@
 // fewest steps, on whatever device the email is read on, and a plain sentence
 // whenever something does not work.
 //
-// NO EMAIL IS SENT BY THIS FILE. The built-in sender allows the whole site
-// two emails an hour, and a test must not spend them. Three facts about the
-// sign-in service, measured on 2026-11-12, make that possible:
+// NO EMAIL IS SENT BY THIS FILE. The sign-in service allows the whole site a
+// set number of emails an hour (two, when this was written), and a test must
+// not spend them. Three facts about the sign-in service, measured on
+// 2026-11-12, make that possible:
 //   - a reset asked for an address with no account is answered the same as
 //     any other, and nothing is sent;
 //   - the admin interface hands back the code and the link token an email
@@ -27,14 +28,15 @@ const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const SRK = process.env.SUPABASE_SERVICE_ROLE_KEY;
 const skip = !haveEnv && 'Supabase env not set';
 
-// Which reset email is going out. While the project cannot register its own
-// (see supabase/config.toml), it is Supabase's default: a link and no code,
-// and the link only finishes in the browser that asked. The pages go by one
+// Which reset email is going out. While the site's own is registered (see
+// supabase/config.toml) it is that one: a code, and a link for any browser.
+// While it is parked there it is Supabase's default: a link and no code, and
+// a link that only finishes in the browser that asked. The pages go by one
 // switch and so do these tests. The ones for the email that is not going out
-// are skipped, and run again once the switch is turned.
+// are skipped.
 const { RESET_EMAIL_HAS_CODE } = await import('../../lib/site/reset.ts');
 const SENT = RESET_EMAIL_HAS_CODE ? 'code' : 'link';
-const withCode = skip || (!RESET_EMAIL_HAS_CODE && 'the reset email carries no code yet');
+const withCode = skip || (!RESET_EMAIL_HAS_CODE && 'the reset email carries no code');
 const withLinkOnly = skip || (RESET_EMAIL_HAS_CODE && 'the reset email carries a code');
 const admin = (path, init = {}) => fetch(`${URL_}/auth/v1/admin/${path}`, {
   ...init, headers: { apikey: SRK, Authorization: `Bearer ${SRK}`, 'Content-Type': 'application/json' },

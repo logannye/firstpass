@@ -443,13 +443,85 @@ rules delete every block, answer and exam day with it.
 One address, `/forgot-password`. Which screen a visitor sees is decided on
 the server from what they arrive with (`app/forgot-password/page.tsx`). Which
 words the screens use is decided by one switch, `RESET_EMAIL_HAS_CODE` in
-`lib/site/reset.ts`, because the reset can run on either of two emails and
-only one of them is allowed to go out today.
+`lib/site/reset.ts`, because the reset can run on either of two emails: the
+site's own, which is the one that goes out, and Supabase's default, which
+goes out only if the site's own is parked.
 
-### The email that goes out today: Supabase's default
+### The email that goes out: a code, and a link for any browser
 
-A link and no code, from "Supabase Auth", subject "Reset your password". The
-switch is `false`, and the screens are these:
+`supabase/templates/recovery.html`, with the subject "Reset your firstpass
+password", delivered through Resend from the site's own domain. It carries
+an eight-digit code, and a link to `/forgot-password?token_hash=…`. Either
+one finishes the reset. The switch is `true`, and the screens are these:
+
+- **An email address**, and "Email me a code". An address with no account
+  gets the same next screen. That does not hide who has an account, and
+  nothing on the site does: see the two limits under "Either way".
+- **"Check your email."** One form: the code from the email, and the new
+  password. A code typed with a space or a hyphen in it is read as its
+  digits. A code that does not work is said so on the form, and nothing
+  that was typed is lost. A cookie (`fp_reset`, one hour, holding the
+  address that asked) keeps the visitor on this screen across a reload and
+  tells the form whose code it is. It is the only cookie the site sets for
+  itself, the privacy policy says so, and `test/unit/legal.test.mjs` holds
+  the two together. Under the form are "Send a new code" and "Use a
+  different email".
+- **The link** opens "Choose a new password" in any browser, on any device:
+  one field. Opening it redeems nothing. The token is spent when the form
+  is sent, so a mail scanner that fetches the link before its reader does
+  leaves it working. A link that has been used, or is too old, goes back to
+  the first screen, which says so and offers a new one.
+
+Its rules belong to the sign-in service (GoTrue v2.195.0 on the live
+project). Each is read in the service's source at that version, and run
+where a date says so:
+
+- **One email, used once, either way.** The code and the link are two
+  readings of the one reset token the service keeps for an account, so
+  finishing by either spends both. Run on 2026-11-13 (UTC), with a code and
+  token from the service's admin interface and no email, both ways round:
+  the code typed, then the same email's link refused in a browser that
+  never asked; the link used, then the same email's code refused on the
+  page that asked. After each refusal the password chosen first still
+  signed in.
+- **For an hour**, counted from when the email was sent (`otp_expiry` in
+  `supabase/config.toml`). The email and the page both say an hour, and
+  `test/unit/password-reset.test.mjs` holds them to that number.
+- **The newest email is the one that works.** Each email the service sends
+  replaces the token, so the code and link in an earlier email stop
+  working, and the page says so when a new one is sent. A request the
+  service refuses, inside the minute or over the hourly limit, sends
+  nothing and replaces nothing: the email already in the inbox still
+  works.
+- **Nothing kept in the browser decides it.** Supabase's default link can
+  only be finished with a cookie the sign-in library leaves in the browser
+  that asked (below). The site's own email needs none. The reset cookie
+  only says whose code is being typed, and the link carries all it needs.
+  The service marks a token that was asked for the library's way (`pkce_`
+  in front of it): its source accepts a typed code against a token so
+  marked, and looks the link's token up exactly as the email carries it.
+  That part is read and not yet run. The browser tests and the rehearsal
+  take their token from the admin interface, which does not mark it, so
+  its first run is a real email ("How it is tested", below).
+
+### If the site's own email is parked: Supabase's default
+
+A link and no code, subject "Reset your password" (and, through Supabase's
+built-in sender, from "Supabase Auth"). It is what went out until the
+site's own email was registered, and what would go out again if that
+registration were parked. Supabase takes an email of ours only from a
+project that sends through a mail sender of its own or is on a paid plan.
+On 2026-11-12, with its built-in sender, it answered: "Email template
+modification is not available for free tier projects using the default
+email provider. Please upgrade your plan or configure a custom SMTP
+provider." The refusal takes every other sign-in setting in the same push
+down with it. So if the project ever stops sending through a sender of its
+own, the three lines that register the email in `supabase/config.toml` go
+back behind `# ` and the switch goes back to `false`, in one change.
+`test/unit/password-reset.test.mjs` holds the switch to those lines: parked
+and `false`, or live and `true`, never one without the other.
+
+With the switch `false` the screens are these:
 
 - **An email address**, and "Email me a link". An address with no account
   gets the same next screen. That does not hide who has an account, and
@@ -523,32 +595,6 @@ Each was measured against the live service with a real email on 2026-11-13
   is only too old is different: it comes back with a code, and fails when
   the code is exchanged.
 
-### The email the reset was built for: a code, and a link for any browser
-
-`supabase/templates/recovery.html`, with the subject "Reset your firstpass
-password". It carries an eight-digit code, typed with the new password in
-one form on the page that asked, and a link to
-`/forgot-password?token_hash=…`, which opens in any browser on any device.
-Opening that link redeems nothing: the token is spent when the form is
-sent, so a mail scanner that fetches it first leaves it working. Both last
-an hour. A code typed with a space or a hyphen in it is read as its digits.
-
-Supabase will not register it yet. On 2026-11-12 it answered: "Email
-template modification is not available for free tier projects using the
-default email provider. Please upgrade your plan or configure a custom SMTP
-provider." The refusal takes every other sign-in setting in the same push
-down with it, so the three lines that register the email are parked behind
-`# ` in `supabase/config.toml`, and `test/unit/password-reset.test.mjs`
-holds the switch to them: parked and `false`, or live and `true`, never
-one without the other.
-
-To turn it on, once the project sends through its own sender or is on the
-Pro plan: un-comment the three lines and set `RESET_EMAIL_HAS_CODE` to
-`true`, in one change. The browser tests follow the switch by themselves.
-Apply the settings (`tools/config-push.py`, below) and finish one real
-email before that change is deployed, in that order: a page that asks for a
-code must not go out ahead of an email that carries one.
-
 ### Either way
 
 The password is saved and the account is signed in, and the dashboard says
@@ -562,13 +608,16 @@ that token runs out. A signed-in account changes its password at
 
 Two limits belong to the sign-in service, not to the site. It will not email
 one address twice in a minute: the page says one was just sent and how long
-to wait. And its built-in sender allows two emails an hour for the whole
-project: past that, the page says to try again in an hour. The two refusals
-carry the same error code and differ only in their sentence
-(`lib/site/reset.ts`). The hour is a fixed window, counted from when the
-service last started, and not the sixty minutes before the request: its
-source says so, and on 2026-11-13 four emails were accepted between 00:17
-and 00:43 UTC, which a rolling hour of two would have refused.
+to wait. And it allows the whole project a set number of emails an hour:
+past that, the page says to try again in an hour. The number was two with
+Supabase's built-in sender. With a sender of our own it is the one in
+Supabase's dashboard under Authentication, Rate Limits, and the note above
+`email_sent` in `supabase/config.toml` says why it is not set from this
+repository. The two refusals carry the same error code and differ only in
+their sentence (`lib/site/reset.ts`). The hour is a fixed window, counted
+from when the service last started, and not the sixty minutes before the
+request: its source says so, and on 2026-11-13 four emails were accepted
+between 00:17 and 00:43 UTC, which a rolling hour of two would have refused.
 
 Both refusals come only for an address that has an account. For one that
 has none, the service answers as if it had sent and applies neither limit
@@ -576,8 +625,9 @@ has none, the service answers as if it had sent and applies neither limit
 it: they ask twice in a row for an address with no account, and nothing is
 sent). So the reset page does tell an address with an account from one
 without, as sign-up does outright when it says an address already has one.
-Hiding that starts with a confirmation email at sign-up, which waits for a
-sender of our own (`docs/GO-LIVE.md`).
+Hiding that starts with a confirmation email at sign-up, which the built-in
+sender could not carry and a sender of our own can: turning it on is a
+decision of its own (`docs/GO-LIVE.md`).
 
 ### Applying sign-in settings
 
@@ -604,25 +654,54 @@ tool's own timer ends a stalled run after two, and cannot be set past five.
 `test/unit/config-push.test.mjs` runs the tool's own check of what it would
 answer.
 
+The mail sender is not in that file. It is connected from Resend's own
+dashboard, and `[auth.email.smtp]` stays commented out: with the table left
+out a push neither compares nor sends anything about the sender, and
+declared it would overwrite the live sender or switch it off (the note
+above the table says which). `test/unit/password-reset.test.mjs` fails if
+the table is declared.
+
 ### How it is tested
 
 `test/web/password-reset.test.mjs` takes the screens through a browser and
 sends no email. Codes and link tokens for its test accounts are made through
 the sign-in service's admin interface, which hands back what an email would
-have carried, so a run costs none of the two an hour. It follows the switch:
-while the email is a link, "by code" is skipped, and the tests of the wait
-screen run in its place.
+have carried, so a run costs none of the project's emails. It follows the
+switch: while the email carries a code, "by code" runs, and the test of the
+default email's waiting screen is skipped.
 
-One branch is out of its reach: a link from Supabase's default email that
-opens. Only a reset the site itself asked for has such a link, and asking
-sends a real email. `tools/reset-email-check.mjs` does that, by hand and
-never as part of a test tier: its `ask` step spends one of the two emails an
-hour, to a throwaway account and a public test inbox that it reads itself,
-from a local build on port 3000 (the one local address the project lists as
-a return address). Its `probe` and `dead` steps send nothing: the first
-prints which return addresses the service accepts, the second what the
-service hands the callback for a link it will not honour, and where the
-browser lands. It was run for real twice on 2026-11-13:
+Two things are out of its reach. `tools/reset-email-check.mjs` does both, by
+hand and never as part of a test tier.
+
+**The email itself**: that it arrives, who it is from, what it says, and
+that nothing was added to it on the way. `ask` sends one real email, to a
+throwaway account and a public test inbox. `finish` reads that inbox and
+checks the email (`tools/reset-email-read.mjs`): one code, one link to
+`/forgot-password` on the domain, no link to anywhere else and no picture.
+A sender set to follow clicks or opens would add the last two. It then
+finishes the reset on a local build, by the code (`PLAN=code`, the default)
+or by the link in a browser that never asked (`PLAN=link`), and shows that
+the other half of the same email is refused afterwards. The link in a real
+email goes to the live domain whichever build asked, so the script takes
+the link's token and opens the same page on the local build. `rehearse` is
+the same steps with no email: it asks for an address that has no account
+yet, which the service accepts while emailing nobody, then makes the
+account and fills the email's own markup in with the code and token the
+admin interface gives for it. Both plans were rehearsed on 2026-11-13
+(UTC), and every step went as expected. A real email has not been run
+through it yet: that is the last step before the pages that ask for a code
+are deployed (`docs/GO-LIVE.md`).
+
+**A link from Supabase's default email that opens.** Only a reset the site
+itself asked for has such a link, and only while that email is the one
+going out. So this part runs with the switch `false`: `ask` and `finish`
+then follow the default email's link, from a local build on port 3000 (the
+one local address the project lists as a return address). The `probe` and
+`dead` steps send nothing and run either way: the first prints which return
+addresses the service accepts, the second what the service hands the
+callback for a link it will not honour, and where the browser lands. It was
+run for real twice on 2026-11-13, while the default email was the one going
+out:
 
 - **Asked, pressed "Send a new link" at once, then "Use a different email",
   then opened the link** (00:39 UTC). The email arrived in 13 seconds. The

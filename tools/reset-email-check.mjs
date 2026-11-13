@@ -1,18 +1,18 @@
-// A real password-reset email, taken the way every reset goes while the email
-// is Supabase's default (a link, no code): asked for on the site's own page,
-// finished through /auth/callback in the browser that asked. This is the one
-// branch of the reset that test/web/password-reset.test.mjs cannot reach,
-// because only a reset the site itself asked for has a link /auth/callback
-// can finish, and asking sends a real email.
+// A real password-reset email, asked for on the site's own page and finished
+// from the inbox. This is the part of the reset that
+// test/web/password-reset.test.mjs cannot reach. Those tests take a code and
+// a token from the sign-in service's admin interface and send nothing, so
+// they never see an email arrive, what it says, or who it is from; and only a
+// reset the site itself asked for has a link /auth/callback can finish.
 //
-// RUN BY HAND, never by a test tier. `ask` spends one of the two emails the
-// built-in sender allows the whole site in an hour. It runs against the live
-// sign-in service, from a local build (`npm run build` first), with a
-// throwaway account it makes and deletes and a public test inbox it reads
+// RUN BY HAND, never by a test tier. `ask` sends a real email. It runs against
+// the live sign-in service, from a local build (`npm run build` first), with
+// a throwaway account it makes and deletes and a public test inbox it reads
 // itself. It never prints the link, the token, the code or a password.
 //
 //   node --env-file-if-exists=.env.local tools/reset-email-check.mjs probe     no email: which return addresses the service accepts
 //   node --env-file-if-exists=.env.local tools/reset-email-check.mjs dead      no email: where a browser lands with a link the service will not honour
+//   node --env-file-if-exists=.env.local tools/reset-email-check.mjs rehearse  no email: the site's own email, filled in by hand, finished as a real one would be
 //   node --env-file-if-exists=.env.local tools/reset-email-check.mjs ask       ONE REAL EMAIL
 //   node --env-file-if-exists=.env.local tools/reset-email-check.mjs finish    reads the inbox and finishes; can be run again
 //   node --env-file-if-exists=.env.local tools/reset-email-check.mjs abandon   deletes the test account and what was saved
@@ -20,6 +20,30 @@
 // `ask` and `finish` are two steps, with the asking browser's cookies saved
 // in between (in the system's temporary folder), so an inbox that is slow to
 // show the email costs a second try at reading it and not a second email.
+//
+// WHICH EMAIL. The script goes by RESET_EMAIL_HAS_CODE in lib/site/reset.ts,
+// as the pages do, and PLAN= chooses what is done with the email.
+//
+// THE SITE'S OWN EMAIL (the switch is true): a code, and a link for any
+// browser. Two plans, one email each:
+//
+//   code (the default)  The code from the email is typed, with a new password,
+//     on the page that asked. Afterwards the same email's link is opened in a
+//     browser that never asked, and must be refused as used.
+//   link  The email's link is opened in a browser that never asked, and the
+//     new password is chosen there. Afterwards the same email's code is typed
+//     in the browser that asked, and must be refused.
+//
+// Either way the email is first read for what it should carry and what it
+// should not (tools/reset-email-read.mjs): one code, one link to
+// /forgot-password on the domain, no link to anywhere else and no picture. A
+// mail sender set to follow clicks or opens would add the last two. The link
+// in a real email goes to the live domain whichever build asked for it, so
+// the script takes the link's token and opens the same page on this build.
+// Nothing here depends on the port: WEB_TEST_PORT can be any free one.
+//
+// SUPABASE'S DEFAULT EMAIL (the switch is false): a link and no code, finished
+// through /auth/callback in the browser that asked.
 //
 // The build is served on port 3000, because http://localhost:3000/auth/callback
 // is the one local address the project lists as a return address, so the
@@ -29,7 +53,7 @@
 // script then takes the one-time code from that redirect and gives it to
 // this build's /auth/callback by hand (`dead` refuses to run that way).
 //
-// Two plans for `ask` and `finish`, chosen with PLAN=:
+// Two plans for it:
 //
 //   impatient (the default)  After asking, "Send a new link" is pressed at
 //     once (refused as too soon: nothing is sent, and the link already on its
@@ -56,8 +80,16 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { chromium } from 'playwright';
 
-const PLAN = process.env.PLAN ?? 'impatient';
-if (!['impatient', 'late'].includes(PLAN)) { console.error('PLAN is impatient or late'); process.exit(2); }
+const { RESET_EMAIL_HAS_CODE } = await import('../lib/site/reset.ts');
+const { readResetEmail, SITE } = await import('./reset-email-read.mjs');
+// What the email carries, in the words on the buttons.
+const SENT = RESET_EMAIL_HAS_CODE ? 'code' : 'link';
+const PLANS = RESET_EMAIL_HAS_CODE ? ['code', 'link'] : ['impatient', 'late'];
+const PLAN = process.env.PLAN ?? PLANS[0];
+if (!PLANS.includes(PLAN)) {
+  console.error(`PLAN is ${PLANS.join(' or ')} while the reset email is ${RESET_EMAIL_HAS_CODE ? "the site's own" : "Supabase's default"} (see the top of the file)`);
+  process.exit(2);
+}
 const OPEN_AFTER_S = Number(process.env.OPEN_AFTER_S ?? 330);
 const HERE = join(tmpdir(), 'firstpass-reset-check');
 mkdirSync(HERE, { recursive: true, mode: 0o700 });
@@ -106,8 +138,7 @@ const portTaken = () => new Promise((resolve) => {
   sock.once('error', () => resolve(false));
 });
 
-async function makeAccount(kind) {
-  const email = `firstpass-reset-${kind}-${randomBytes(5).toString('hex')}-test@mailinator.com`;
+async function makeAccount(kind, email = `firstpass-reset-${kind}-${randomBytes(5).toString('hex')}-test@mailinator.com`) {
   assert.match(email, TEST_ACCOUNT);
   const made = await admin('users', { method: 'POST', body: JSON.stringify({ email, email_confirm: true }) });
   const body = await made.json();
@@ -133,6 +164,250 @@ async function strayIsTurnedAway(browser, target) {
   console.log('   the spent link in another browser lands on /login?error=link | after the "#":', carries('http://x/?' + new URL(stray.url()).hash.slice(1)),
     '| and is told:', JSON.stringify(told));
   await other.close();
+}
+
+// ---- The site's own email --------------------------------------------------
+
+// The email as the public test inbox shows it: its markup and its words. The
+// inbox page is loaded afresh every few seconds: it is not relied on to show
+// new mail by itself. An email that has not come yet is "not yet", not a
+// failure: the account and the asking browser are kept for another try.
+async function emailInTheInbox(browser, email, since, hide, problems) {
+  const notYet = (message) => Object.assign(new Error(message), { waiting: true });
+  const inbox = await (await browser.newContext()).newPage();
+  const inboxUrl = `https://www.mailinator.com/v4/public/inboxes.jsp?to=${email.split('@')[0]}`;
+  const subjects = inbox.getByText(/reset your firstpass password/i);
+  const until = Date.now() + Number(process.env.INBOX_WAIT_S ?? 240) * 1000;
+  let shown = 0;
+  while (Date.now() < until) {
+    await inbox.goto(inboxUrl, { waitUntil: 'domcontentloaded' });
+    await inbox.waitForTimeout(5000);
+    shown = await subjects.count();
+    if (shown) break;
+  }
+  if (!shown) {
+    const text = (await inbox.innerText('body')).replace(/\s+/g, ' ');
+    throw notYet(`no email with the site's own subject in the test inbox ${since()} s after asking. The inbox page says: ${text.slice(text.indexOf('From Subject'), text.indexOf('From Subject') + 200)}`);
+  }
+  const row = subjects.first();
+  const line = row.locator('xpath=ancestor::tr[1]');
+  const rowText = (await line.count()) ? await line.innerText() : await row.innerText();
+  console.log('3. the email is in the test inbox', since(), 's after asking | inbox row (who it is from, and its subject):',
+    JSON.stringify(hide(rowText.replace(/\s+/g, ' ').trim())));
+  if (shown !== 1) problems.push(`${shown} reset emails arrived, not 1`);
+  await row.click();
+  const deadline = Date.now() + 30000;
+  while (Date.now() < deadline) {
+    for (const frame of inbox.frames()) {
+      const found = await frame.evaluate(() => ({ html: document.documentElement.outerHTML, text: document.body?.innerText ?? '' })).catch(() => null);
+      if (found && /Enter this code on the page where you asked for it/.test(found.text)) return found;
+    }
+    await inbox.waitForTimeout(500);
+  }
+  throw notYet("the email was opened, but the words of the site's own email were not found in it");
+}
+
+// The email filled in by hand, for `rehearse`: the same markup, with the code
+// and the token the sign-in service says an email would carry.
+function emailFilledIn(code, tokenHash) {
+  const html = readFileSync(new URL('../supabase/templates/recovery.html', import.meta.url), 'utf8')
+    .replaceAll('{{ .Token }}', code).replaceAll('{{ .SiteURL }}', SITE).replaceAll('{{ .TokenHash }}', tokenHash);
+  return { html, text: html.replace(/<head>[\s\S]*<\/head>/, '').replace(/<[^>]+>/g, ' ') };
+}
+
+// From the email to the end: read it for what it carries, finish by its code
+// (in the browser that asked) or by its link (in one that never did), and
+// show that the other half of the same email is then refused and changes
+// nothing. The build must be running. `secrets` collects what must never be
+// printed, as it becomes known.
+async function finishFromTheEmail(browser, { body, email, since, cookies, secrets, problems }) {
+  const password = randomBytes(18).toString('base64url');
+  // Offered with the half of the email that is already spent. Never saved.
+  const refused = randomBytes(18).toString('base64url');
+  secrets.push(password, refused);
+  const hide = (text) => tame(text, ...secrets);
+
+  const read = readResetEmail(body.html, body.text);
+  const spaced = read.code ? `${read.code.slice(0, 4)} ${read.code.slice(4)}` : null;
+  secrets.push(read.code, spaced, read.tokenHash, read.link);
+  const words = body.text.replace(/\s+/g, ' ').trim();
+  console.log('   the email says:', JSON.stringify(hide(words).slice(0, 600)));
+  console.log('   one eight-digit code:', Boolean(read.code), `| one link to /forgot-password on ${SITE}:`, Boolean(read.link),
+    '| sites linked to:', read.linkHosts.join(', ') || 'none', '| pictures:', read.images);
+  problems.push(...read.problems);
+  for (const sentence of [
+    'Use the code or the link, whichever is easier. They work once, for one hour.',
+    'If you did not ask to reset your password, ignore this email. Your password stays as it is.',
+  ]) {
+    if (!words.includes(sentence)) problems.push(`the email does not say: ${sentence}`);
+  }
+  assert.ok(read.code && read.tokenHash, `the email does not carry a code and a link that can be used: ${read.problems.join('; ')}`);
+
+  // The link in the email goes to the live domain. Its token, on this build.
+  const linkHere = `${LOCAL}/forgot-password?token_hash=${encodeURIComponent(read.tokenHash)}`;
+  const SAVED = LOCAL + '/dashboard?notice=password-changed';
+  // The browser that asked, as it was left.
+  const asking = await browser.newContext({ viewport: { width: 1280, height: 900 }, storageState: cookies });
+  const page = await asking.newPage();
+
+  const typeTheCode = async (newPassword) => {
+    await page.goto(LOCAL + '/forgot-password');
+    await title(page, 'Check your email').waitFor();
+    assert.match(await page.innerText('main'), literal(email));
+    // Spaced, the way it is read out of an email.
+    await page.getByLabel('Code from the email').fill(spaced);
+    await page.getByLabel('New password').fill(newPassword);
+    await page.getByRole('button', { name: 'Save new password' }).click();
+  };
+  // A browser that never asked: a phone, say.
+  const openTheLink = async (newPassword) => {
+    const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    const reader = await context.newPage();
+    await reader.goto(linkHere);
+    await title(reader, 'Choose a new password').waitFor();
+    assert.equal(await reader.locator('main input:not([type="hidden"])').count(), 1, 'the link asks for more than a new password');
+    await reader.getByLabel('New password').fill(newPassword);
+    await reader.getByRole('button', { name: 'Save new password' }).click();
+    return { context, reader };
+  };
+  // In a browser that knows nothing, the address and the password open the account.
+  const signsIn = async () => {
+    const fresh = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const login = await fresh.newPage();
+    await login.goto(LOCAL + '/login');
+    await login.getByLabel('Email', { exact: true }).fill(email);
+    await login.getByLabel('Password', { exact: true }).fill(password);
+    await login.getByRole('button', { name: 'Sign in' }).click();
+    await login.waitForURL(LOCAL + '/dashboard');
+    await fresh.close();
+  };
+
+  if (PLAN === 'code') {
+    await typeTheCode(password);
+    await page.waitForURL(SAVED);
+    assert.equal(await page.innerText('main [role="status"]'), 'Your password has been changed.');
+    console.log('4. the code, typed', since(), 's after asking in the browser that asked: saved, and the dashboard says "Your password has been changed."');
+    console.log('   the reset cookie is gone afterwards:', !(await asking.cookies()).some((c) => c.name === 'fp_reset'));
+    await signsIn();
+    console.log('5. a second browser signs in with the new password: yes');
+    const { context, reader } = await openTheLink(refused);
+    await reader.waitForURL(LOCAL + '/forgot-password?expired=1');
+    console.log("6. the same email's link, afterwards, in a browser that never asked: the page opens, and saving is refused. It is told:",
+      JSON.stringify(await reader.innerText('main [role="status"]')));
+    await context.close();
+  } else {
+    const { context, reader } = await openTheLink(password);
+    await reader.waitForURL(SAVED);
+    assert.equal(await reader.innerText('main [role="status"]'), 'Your password has been changed.');
+    console.log('4. the link, opened', since(), 's after asking in a browser that never asked: one field, saved, and the dashboard says "Your password has been changed."');
+    await context.close();
+    await signsIn();
+    console.log('5. another browser signs in with the new password: yes');
+    await typeTheCode(refused);
+    const alert = page.locator('#enter-code [role="alert"]');
+    await alert.waitFor();
+    console.log("6. the same email's code, afterwards, in the browser that asked, is refused. It is told:", JSON.stringify(await alert.innerText()));
+  }
+  await asking.close();
+  await signsIn();
+  console.log('7. after that refusal, the password chosen in step 4 still signs in: yes');
+}
+
+async function finishOwnEmail() {
+  const account = JSON.parse(readFileSync(NOTE, 'utf8'));
+  const { email, askedAt } = account;
+  assert.match(email, TEST_ACCOUNT);
+  const since = () => Math.round((Date.now() - askedAt) / 1000);
+  const secrets = [];
+  const hide = (text) => tame(text, ...secrets);
+  const problems = [];
+  let failed = null;
+  let waiting = false;
+  let browser = null;
+  try {
+    browser = await chromium.launch();
+    const body = await emailInTheInbox(browser, email, since, hide, problems);
+    if (await portTaken()) {
+      throw Object.assign(new Error(`something else is listening on ${BASE}: not starting, and nothing is finished`), { waiting: true });
+    }
+    await startServer();
+    await finishFromTheEmail(browser, { body, email, since, cookies: COOKIES, secrets, problems });
+  } catch (e) {
+    waiting = Boolean(e?.waiting);
+    failed = hide(e?.message ?? e);
+  } finally {
+    if (browser) await browser.close();
+    await stopServer();
+  }
+  for (const problem of problems) console.error('PROBLEM:', hide(problem));
+  if (failed) console.error(waiting ? 'NOT YET:' : 'FAILED:', failed.slice(0, 900));
+  if (waiting) {
+    console.error('the test account and the asking browser are kept: run "finish" again, or "abandon"');
+    process.exit(3);
+  }
+  await removeAccount(account);
+  forget();
+  if (failed || problems.length) process.exit(1);
+  console.log(`plan "${PLAN}": every step went as expected`);
+}
+
+// No email. `ask` and `finish` for the site's own email, with one difference:
+// the address has no account when the page asks, so the sign-in service
+// accepts the request and emails nobody. The account is made afterwards, and
+// what an email would have carried is taken from the sign-in service's admin
+// interface and put into the email's own markup by hand. Everything after
+// "the email has arrived" is then the same code as a real run.
+async function rehearseOwnEmail() {
+  assert.ok(RESET_EMAIL_HAS_CODE, "rehearse is for the site's own email, and the switch in lib/site/reset.ts is off");
+  assert.ok(!(await portTaken()), `something else is listening on ${BASE}: nothing was started`);
+  const email = `firstpass-reset-rehearse-${randomBytes(5).toString('hex')}-test@mailinator.com`;
+  const cookies = join(HERE, `browser-rehearse-${PLAN}.json`);
+  const askedAt = Date.now();
+  const since = () => Math.round((Date.now() - askedAt) / 1000);
+  const secrets = [];
+  const problems = [];
+  let account = null;
+  let failed = null;
+  let browser = null;
+  try {
+    await startServer();
+    browser = await chromium.launch();
+    console.log('this build answers on', LOCAL, '| plan:', PLAN, '| NO EMAIL IS SENT');
+
+    const asking = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+    const page = await asking.newPage();
+    await page.goto(LOCAL + '/forgot-password');
+    await title(page, 'Reset your password').waitFor();
+    await page.getByLabel('Email', { exact: true }).fill(email);
+    await page.getByRole('button', { name: 'Email me a code' }).click();
+    await title(page, 'Check your email').waitFor();
+    assert.match(await page.innerText('main'), /we have emailed it a code\./);
+    console.log('1. asked for an address with no account: the page went on to "Check your email". The sign-in service accepts such a request and emails nobody');
+    console.log('2. nothing else is pressed: the page is left on "Check your email", reset cookie there:',
+      (await asking.cookies()).some((c) => c.name === 'fp_reset'));
+    await asking.storageState({ path: cookies });
+    chmodSync(cookies, 0o600);
+    await asking.close();
+
+    account = await makeAccount('rehearse', email);
+    const res = await admin('generate_link', { method: 'POST', body: JSON.stringify({ type: 'recovery', email }) });
+    const made = await res.json().then((b) => b.properties ?? b).catch(() => ({}));
+    assert.ok(made.email_otp && made.hashed_token, `the admin interface did not say what an email would carry: ${res.status}`);
+    secrets.push(made.email_otp, made.hashed_token);
+    console.log('3. in place of an email arriving: the account is made now, and the email is filled in by hand with the code and token the sign-in service gives for it');
+    await finishFromTheEmail(browser, { body: emailFilledIn(made.email_otp, made.hashed_token), email, since, cookies, secrets, problems });
+  } catch (e) {
+    failed = tame(e?.message ?? e, ...secrets);
+  } finally {
+    if (browser) await browser.close();
+    await stopServer();
+    if (existsSync(cookies)) unlinkSync(cookies);
+    if (account) await removeAccount(account);
+  }
+  for (const problem of problems) console.error('PROBLEM:', tame(problem, ...secrets));
+  if (failed) console.error('FAILED:', failed.slice(0, 900));
+  if (failed || problems.length) process.exit(1);
+  console.log(`rehearsal of plan "${PLAN}": every step went as expected, and no email was sent`);
 }
 
 const phase = process.argv[2];
@@ -201,7 +476,7 @@ if (phase === 'probe') {
 } else if (phase === 'ask') {
   assert.ok(!existsSync(NOTE), 'an earlier ask is still waiting: finish it or abandon it first');
   assert.ok(!(await portTaken()), `something else is listening on ${BASE}: nothing was started and nothing was sent`);
-  const account = await makeAccount('stock');
+  const account = await makeAccount(RESET_EMAIL_HAS_CODE ? PLAN : 'stock');
   const { email } = account;
   writeFileSync(NOTE, JSON.stringify({ ...account, askedAt: null }));
   let failed = null;
@@ -217,7 +492,7 @@ if (phase === 'probe') {
     await page.goto(LOCAL + '/forgot-password');
     await title(page, 'Reset your password').waitFor();
     await page.getByLabel('Email', { exact: true }).fill(email);
-    await page.getByRole('button', { name: 'Email me a link' }).click();
+    await page.getByRole('button', { name: `Email me a ${SENT}` }).click();
     const answered = await Promise.race([
       title(page, 'Check your email').waitFor().then(() => 'next screen'),
       page.locator('form [role="alert"]').waitFor().then(async () => 'refused: ' + await page.locator('form [role="alert"]').innerText()),
@@ -227,12 +502,19 @@ if (phase === 'probe') {
     assert.equal(answered, 'next screen');
     const said = await page.innerText('main');
     assert.match(said, literal(email));
-    assert.match(said, /we have emailed it a link\./);
-    assert.doesNotMatch(said, /\bcode\b/i);
-    assert.match(said, /It works for five minutes, and it will not work in another browser or on another device\./);
+    if (RESET_EMAIL_HAS_CODE) {
+      assert.match(said, /we have emailed it a code\./);
+      assert.equal(await page.getByLabel('Code from the email').count(), 1, 'the page has no field for the code');
+    } else {
+      assert.match(said, /we have emailed it a link\./);
+      assert.doesNotMatch(said, /\bcode\b/i);
+      assert.match(said, /It works for five minutes, and it will not work in another browser or on another device\./);
+    }
     const afterAsking = await kept(asking);
     console.log('   cookies in the asking browser:', (await asking.cookies()).map((c) => c.name.replace(/sb-[a-z0-9]+-/, 'sb-…-').replace(/flow-[A-Za-z0-9_-]+-/, 'flow-…-')).sort().join(', '));
-    assert.equal(readByTheLink(afterAsking).length, 1, 'asking did not leave the browser the one thing a link is read with');
+    // Only Supabase's default email is finished with what the library keeps
+    // here. The site's own needs nothing kept.
+    if (!RESET_EMAIL_HAS_CODE) assert.equal(readByTheLink(afterAsking).length, 1, 'asking did not leave the browser the one thing a link is read with');
     let refusedAskReplacedIt = null;
 
     if (PLAN === 'impatient') {
@@ -282,6 +564,10 @@ if (phase === 'probe') {
     console.error('FAILED:', failed.slice(0, 900));
     process.exit(1);
   }
+} else if (phase === 'rehearse') {
+  await rehearseOwnEmail();
+} else if (phase === 'finish' && RESET_EMAIL_HAS_CODE) {
+  await finishOwnEmail();
 } else if (phase === 'finish') {
   const account = JSON.parse(readFileSync(NOTE, 'utf8'));
   const { email, askedAt, atTheEnd } = account;
@@ -463,6 +749,6 @@ if (phase === 'probe') {
   if (existsSync(NOTE)) await removeAccount(JSON.parse(readFileSync(NOTE, 'utf8')));
   forget();
 } else {
-  console.error('usage: reset-email-check.mjs probe | dead | ask | finish | abandon   (see the top of the file; "ask" sends a real email)');
+  console.error('usage: reset-email-check.mjs probe | dead | rehearse | ask | finish | abandon   (see the top of the file; "ask" sends a real email)');
   process.exit(2);
 }

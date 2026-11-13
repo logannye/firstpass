@@ -3,10 +3,12 @@
 // Supabase auth endpoints, because their answer is what a visitor actually
 // gets, whatever the dashboard or supabase/config.toml says.
 //
-// Confirmation is off by decision, not by default. The project's built-in
-// email sender allows two emails an hour for everyone, which cannot carry
-// public sign-up. The cost is that an address is not proven to belong to the
-// person who typed it. Password-reset emails still go through that sender.
+// Confirmation is off by decision, not by default. When it was decided the
+// project sent through Supabase's built-in email sender, which allows two
+// emails an hour for everyone and could not carry public sign-up. The cost is
+// that an address is not proven to belong to the person who typed it. The
+// project now sends through a sender of its own, which could carry it:
+// turning confirmation on is a decision of its own (docs/GO-LIVE.md).
 //
 // Until 2026-11-11 this file was signup-closed.test.mjs and asserted the
 // opposite, by probing /auth/v1/signup for the specific `signup_disabled`

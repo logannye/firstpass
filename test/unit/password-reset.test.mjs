@@ -37,12 +37,13 @@ test('the reset email says who sent it, what to do if it was not asked for, and 
   assert.doesNotMatch(email(), /<img|<script|<link/i);
 });
 
-// Supabase will not take an email of ours while the project is on the free
-// plan and sends through Supabase's own sender. It refused on 2026-11-12:
-// "Email template modification is not available for free tier projects using
-// the default email provider." Until that changes the registration is parked
-// behind "# " in the settings file and Supabase's default email goes out,
-// which has a link and no code.
+// Supabase takes an email of ours only from a project that sends through a
+// mail sender of its own, or is on a paid plan. On the free plan and its own
+// sender it refused, on 2026-11-12: "Email template modification is not
+// available for free tier projects using the default email provider." So the
+// registration is in one of two states in the settings file: live, or parked
+// behind "# ", when Supabase's default email goes out, which has a link and
+// no code.
 function registration() {
   const config = read('supabase/config.toml');
   const live = config.match(/^\[auth\.email\.template\.recovery\]\n((?:(?!\n\[).)*)/ms);
@@ -95,8 +96,9 @@ test('"one hour" in the email and on the page is the expiry in the settings file
   assert.match(read('app/forgot-password/actions.ts'), /A code works once and lasts an hour\./);
 });
 
-// /auth/callback is where the link in Supabase's default email lands, which
-// for now is how every reset finishes. Where it sends the browser next:
+// /auth/callback is where the link in Supabase's default email lands. A
+// reset finishes that way only while the site's own email is parked. Where
+// the route sends the browser next:
 //   opened   the link was good, and the browser is signed in
 //   reset    the sign-in library says the link was for a password reset
 //   asked    this browser asked for a reset within the hour (the reset cookie)
@@ -120,9 +122,11 @@ test('a link that does not open goes back to the reset in the browser that asked
 // three answers over. No test tier can reach a link that opens: only a reset
 // the site asked for has one, and asking sends a real email. So this does not
 // test what the route does. It notices when the lines that were run with a
-// real email on 2026-11-13 are changed, which is the moment to run
-// tools/reset-email-check.mjs again. (A link that does not open is another
-// matter: test/web/site.test.mjs follows those through the built site.)
+// real email on 2026-11-13 are changed. That run was of Supabase's default
+// email, and tools/reset-email-check.mjs can repeat it only while that is
+// the email going out, so until then a change to these lines cannot be
+// checked. (A link that does not open is another matter:
+// test/web/site.test.mjs follows those through the built site.)
 test('the callback route still reads as it did when a real email was run through it', () => {
   const route = read('app/auth/callback/route.ts');
   for (const line of [
