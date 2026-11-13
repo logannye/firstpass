@@ -647,8 +647,10 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       flow 60 of 60. Merged at 21:08 UTC (`542703b`) at the commit whose
       four checks had passed. Not shown: that the failure is gone. It was
       rare before today, so only time on the hosted runners will say.
-- [x] **L · Pull request #45 is merged** (2026-11-13, 21:21 UTC,
-      `11b2063`), on Logan's word, once its checks had passed.
+- [x] **L · The documents pull request, #45, is merged** (2026-11-13, 21:21
+      UTC, `11b2063`), on Logan's word, with its three checks green: the
+      report's design, its plan and this file. `main`'s checks passed after
+      it.
 - [x] **L · The design for the daily dashboard is approved** (2026-11-13),
       in Logan's words "Let's skip the exam date for now then. Everything
       else is approved". The design is pull request #50. Headline figures
@@ -740,15 +742,10 @@ In the order that unblocks the most.
       an outside mailbox is the one thing not tried. Not from the same
       Gmail address: Gmail keeps a forwarded copy of a message you sent
       yourself out of the inbox.
-- [ ] **L · Open one exam-day report on the live site, signed in.** Nobody
-      else can sign in to production. A day has a report once one of its
-      blocks was opened and closed, and only days begun on or after November
-      13, 2026 have one. The exam's last screen departs from the design's
-      words in one place (#49's description says where); say if you want the
-      one wording instead.
 - [ ] **L · Merge, or send back, the dashboard's pull requests:** #51,
       then #52, then the dashboard ("Done" says why in that order). #50
-      holds the design and the plan and can go in at any time.
+      holds the design and the plan, which the dashboard's pull request also
+      carries, so it can go in at any time or be closed.
 - [ ] **L · Then: what a phone gets.** The landing page no longer answers
       it as a question. What the product does today is under "Not
       infrastructure, but a visitor will notice".
