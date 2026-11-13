@@ -1,8 +1,107 @@
-# step1
+# firstpass
 
-A browser replica of the 2026 USMLE Step 1 in-exam interface.
+**An exact rehearsal of USMLE Step 1 test day.** Live at
+[firstpassmd.com](https://firstpassmd.com).
 
-![the exam screen](reference/step1-new-03.png)
+![The firstpass exam screen, beside the headline of the site](app/opengraph-image.png)
+
+## What it is
+
+firstpass is a website where a medical student practices USMLE Step 1 the way
+the exam is given: on the same screen, with the same tools, against the same
+clock, through the same eight-hour schedule. The questions are original.
+Everything around them is test day.
+
+There are two ways to use it.
+
+- **A study block.** 10, 20, 30 or 40 questions on the exam screen, at exam
+  pace: 90 seconds a question. Ending the block shows the score and the answer
+  key.
+- **An exam day.** The whole day in the current format: an optional
+  five-minute tutorial, fourteen 30-minute blocks of 20 questions, 55 minutes
+  of break time to spend between blocks, and eight hours on the clock. It ends
+  the way the exam does, without a score.
+
+A five-question sample block at
+[firstpassmd.com/sample](https://firstpassmd.com/sample) opens the whole
+screen without an account. An account takes an email address and a password,
+and it is free.
+
+"Exact" is a list, and each item on it can be checked in the product:
+
+- **The screen.** Its colors, type and dimensions were measured from the exam
+  software, not estimated.
+- **The tools.** The question list, Mark, strikeout, highlighting, notes, lab
+  values with search and both unit systems, the calculator, text size and
+  contrast: each where it is on test day.
+- **The clock.** A countdown in the same corner, at the exam's pace.
+- **The day.** The exam's current schedule in full, with its tutorial and its
+  break time.
+- **The questions.** Original clinical vignettes in the form of the exam's
+  published sample questions, weighted to its published content outline.
+
+## Who it is for, and what it is for
+
+firstpass is for first-year US medical students preparing for USMLE Step 1,
+and for the same students in every year until they take it.
+
+Step 1 asks two things of a student at once. One is the medicine. The other
+is the exam itself: an unfamiliar screen, a clock in the corner, and eight
+hours of both. Coursework and a question bank take care of the first.
+firstpass takes care of the second. Its main purpose is to make the exam
+itself familiar, long before the day it counts.
+
+Familiarity comes from repetition, and repetition takes time. A first-year
+student has more of it before the exam than anyone.
+
+- **During the year, a block between lectures.** Ten questions take fifteen
+  minutes, on the screen that will be there on test day. A block draws on the
+  whole of the exam's content and not on one course, so early on many of its
+  questions are about medicine the student has not been taught yet. That is
+  expected, and the score is not what these blocks are for. They are for the
+  rest: where the lab values are, how to mark a question and come back to it,
+  what 90 seconds a question feels like.
+- **Closer to the exam, the whole day.** Fourteen blocks, the breaks, eight
+  hours on the clock, once or more than once. After that, test day is not the
+  first time.
+
+By then the screen, the tools, the pace and the length of the day are things
+the student has already done, and on test day their attention goes to the
+questions.
+
+firstpass replaces nothing a student already trusts. A question bank teaches
+the medicine and explains its answers. The exam's own sample questions and
+self-assessments are the closest look at its questions. firstpass makes the
+exam itself familiar.
+
+## What it is not
+
+firstpass is an independent practice tool. It is not affiliated with, endorsed
+by, or produced by the FSMB or the NBME.
+
+- **Not the exam's questions.** "Exact" is about the screen, the tools, the
+  clock and the schedule. Every question is original.
+- **Not a score or a promise.** An exam day ends without a score, and nothing
+  here predicts a result on the exam.
+- **Not a question bank.** There are no answer explanations, and the bank is
+  smaller than a commercial one.
+- **Not a test center.** There is no check-in and no proctor, and a web page
+  cannot lock a computer the way a testing workstation is locked.
+- **Not for a phone.** The exam screen has one layout, the exam's, so it is
+  for a laptop or a desktop.
+
+## This repository
+
+This is the code for the site and for the exam screen. From here down the
+file is for whoever works on it: how to run it, how the exam screen and the
+question bank are built and measured, how the site and its accounts work, and
+how all of it is tested. `docs/POSITIONING.md` is the reference for how
+firstpass is described anywhere else, and `docs/GO-LIVE.md` lists what is done
+and what is left for the site to be fully live.
+
+The repository is private and has to stay private. `reference/` holds
+captures of the exam software, kept as what the screen is measured against
+and never served.
 
 ## Run it
 

@@ -105,3 +105,51 @@ test('the guide and the code say the same thing', () => {
     assert.ok(guide.includes(POSITIONING[key]), `docs/POSITIONING.md does not carry the ${key} as the site has it`);
   }
 });
+
+// The README opens with what firstpass is and who it is for, ahead of
+// everything about how it is built. It is what a collaborator reads first and
+// the text most likely to be copied somewhere public, so the opening is held
+// the way a page is: the line is the site's, the student it is written for is
+// named, the sentence every page carries is there, and the limits are those
+// of "Where the claim stops" and "Words" in docs/POSITIONING.md, as
+// test/unit/guides.test.mjs holds the guide pages to them. From "Run it" down
+// the file is engineering notes, which say things no page may: the size of
+// the bank, for one.
+test('the README opens with what firstpass is, who it is for, and where the claim stops', () => {
+  const readme = read('README.md');
+  const end = readme.indexOf('\n## Run it\n');
+  assert.ok(end > 0, 'the README has no "Run it" section for its opening to end at');
+  const opening = readme.slice(0, end).replace(/\s+/g, ' ');
+
+  assert.match(readme, /^# firstpass\n/, 'the README is not titled firstpass');
+  assert.ok(opening.includes(POSITIONING.tagline), 'the README does not open with the tagline as the site has it');
+  // The same list the promise is held to, so "exact" is a list here too.
+  for (const thing of ['screen', 'tools', 'clock', 'eight-hour schedule']) {
+    assert.match(opening, new RegExp(`same ${thing}`), `the README's opening no longer names the ${thing}`);
+  }
+  assert.match(opening, /first-year US medical students?/, 'the README no longer says who firstpass is for');
+
+  // The sentence in the footer of every page, word for word.
+  const independence = 'firstpass is an independent practice tool. It is not affiliated with, endorsed by, or produced by the FSMB or the NBME.';
+  assert.ok(read('components/site/SiteChrome.tsx').replace(/\s+/g, ' ').includes(independence),
+    'the footer no longer says this sentence: the README should say what the footer says');
+  assert.ok(opening.includes(independence), 'the README does not carry the sentence every page carries');
+
+  const banned = [
+    [/\bofficial(ly)?\b|\bauthori[sz]ed\b|\bendorsed by\b/i, 'a tie to the exam’s owners'],
+    [/\breal (exam )?questions\b|\bactual (exam )?questions\b|\bidentical\b|\brecalls?\b/i, 'the exam’s own questions'],
+    [/\bguarantee|\bpass rates?\b|\bhigher score\b|\bscore (boost|increase)\b|\bimprove your score\b|\bpredicted score\b/i, 'a result'],
+    [/#1\b|(?<![-\w])(best|only|leading)(?![-\w])|\bmost (accurate|realistic)\b/i, 'a rank among other products'],
+    [/\bsimulat\w*|\breplicas?\b|\bclones?\b|\bmock\b|\bquiz(zes)?\b/i, 'a word firstpass does not use for itself'],
+    // Three digits is the size of the bank, or a count of something else.
+    [/\d{3,}|\bthousands?\b|\bhundreds?\b|\bstudents (use|trust|love)\b|\btestimonial/i, 'a count or praise'],
+    [/\buworld\b|\bamboss\b|\bkaplan\b|\btruelearn\b|\busmle-?rx\b|\bboards and beyond\b|\bpathoma\b|\bsketchy\b|\banki\b/i, 'another product by name'],
+    // `![` opens a picture in Markdown.
+    [/!(?![=\w(.[-])/, 'an exclamation mark'],
+  ];
+  // The independence sentence is the one place "endorsed by" belongs.
+  const claims = opening.replace(independence, ' ');
+  for (const [pattern, what] of banned) {
+    assert.doesNotMatch(claims, pattern, `the README's opening has ${what}`);
+  }
+});
