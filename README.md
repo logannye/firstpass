@@ -644,10 +644,15 @@ With the switch `false` the screens are these:
   sign-in page, which says why and how to get a new one.
 
 That link has rules of its own. They belong to the sign-in service (GoTrue
-v2.195.0 on the live project) and to its library (`@supabase/ssr` 0.12.5),
-not to the site, and the site can only say them and stay out of their way.
-Each was measured against the live service with a real email on 2026-11-13
-(UTC), from a local build, unless it says otherwise:
+v2.195.0 on the live project) and to its libraries (`@supabase/ssr` and
+`@supabase/auth-js`), not to the site, and the site can only say them and
+stay out of their way. Each was measured against the live service with a
+real email on 2026-11-13 (UTC), from a local build, unless it says
+otherwise. The libraries were then at 0.12.5 and 2.112.4. They were upgraded
+later that day, to 0.12.7 and 2.119.0, and no email of this kind has been
+run on those: it is not the email going out. The upgrade changed nothing in
+what the libraries keep in a browser. How that is known, and what holds it
+from here on, is under "The newest ask wins".
 
 - **Only in the browser that asked.** When a reset is asked for, the library
   leaves a cookie in that browser, and the link cannot be finished without
@@ -671,17 +676,54 @@ Each was measured against the live service with a real email on 2026-11-13
   refused and sends nothing, does not break the link already in the inbox:
   asked, refused at once, then the first email's link opened in that
   browser, and the reset finished. What the browser is left with is the
-  work of two libraries and the design of neither (read in both, at the
-  installed versions): `@supabase/auth-js` 2.112.4 writes the new cookie
-  before it asks and, when the service refuses, asks for it to be removed
-  again; `@supabase/ssr` sends the write to the browser at once and never
-  sends that removal from a server action. So the cookie has to be left
-  exactly as they leave it, and an upgrade of either is a reason to run
-  `test/web/password-reset.test.mjs`, which holds what the browser is left
-  with. Holding the earlier cookie back, so that the earlier link would
-  keep its own, was tried, and that link then failed (see `send()` in
-  `app/forgot-password/actions.ts`). By the same rule an ask from a second
-  browser should move the link there. That was not tried.
+  work of two libraries and the design of neither: `@supabase/auth-js`
+  writes the new cookie before it asks and, when the service refuses, asks
+  for it to be removed again; `@supabase/ssr` sends the write to the
+  browser at once and never sends that removal from a server action. So the
+  cookie has to be left exactly as they leave it. Holding the earlier
+  cookie back, so that the earlier link would keep its own, was tried, and
+  that link then failed (see `send()` in `app/forgot-password/actions.ts`).
+  By the same rule an ask from a second browser should move the link there.
+  That was not tried.
+
+  Two tests hold the libraries to this. `test/unit/reset-cookies.test.mjs`
+  runs them with the sign-in service stubbed out, so it needs no network
+  and runs with the unit tier on every pull request, a dependency update
+  included: the cookie follows the newest ask, a refused ask leaves its
+  value there, and a link is finished with that value.
+  `test/web/password-reset.test.mjs` ("asking again too soon") holds the
+  same in a browser against the live service. No pull request runs that
+  tier, so it is still the one to run by hand after an upgrade of either
+  library.
+
+  The upgrade of 2026-11-13, from 2.112.4 and 0.12.5 to 2.119.0 and 0.12.7,
+  changed none of it. In auth-js the functions that ask for a reset,
+  exchange a link's code, and write, read and remove these cookies are the
+  same in both versions, compared function against function. In
+  `@supabase/ssr` the file that handles cookies changed in one function, in
+  how it takes its `cookies` option and hands over response headers, and
+  not in which cookies it passes on. With the service stubbed out, both
+  pairs of versions passed the unit test and left the same cookies in every
+  case tried. And the browser test passed after the upgrade.
+
+  The cookie a link is finished with has one fixed name, and it is not the
+  only one left behind. auth-js also keeps each request's value in a cookie
+  of its own, and a list of those: the newest five. So one ask leaves three
+  cookies, and asking again leaves up to seven, each for 400 days.
+  Finishing the reset does not clear them. Finished with the site's own
+  email, by the code or by the link, every one of them stays. Finished by a
+  default link, the fixed one goes and the others stay. Signing out clears
+  them all. Creating an account leaves the same three, since the library
+  prepares for a confirmation link whether or not the service will send
+  one. Three asks on a local build left the fixed cookie, three of the
+  other kind and the list in a real browser, each for 400 days; the rest
+  was run with the service stubbed out, on both pairs of versions
+  (2026-11-13). A link is finished
+  with the fixed cookie because `/auth/callback` does not say which request
+  it is finishing. The library's source calls its write of the fixed cookie
+  a "deprecation-window dual write", so a later version may stop writing
+  it. Both tests fail on that day, and the callback will then have to name
+  the request.
 - **Once.** The service spends the link the first time it is opened, whether
   or not the reset is then finished. The late link above, opened a second
   time in a browser that never asked, landed on the sign-in page. A mail
@@ -792,6 +834,11 @@ the sign-in service's admin interface, which hands back what an email would
 have carried, so a run costs none of the project's emails. It follows the
 switch: while the email carries a code, "by code" runs, and the test of the
 default email's waiting screen is skipped.
+
+`test/unit/reset-cookies.test.mjs` is the one part of this that needs no
+live service. It runs the two sign-in libraries with the service stubbed
+out and holds what they keep in a browser for a default link ("The newest
+ask wins", above).
 
 Two things are out of its reach. `tools/reset-email-check.mjs` does both, by
 hand and never as part of a test tier.

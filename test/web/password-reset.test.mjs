@@ -382,8 +382,20 @@ test('asking twice within a minute sends nothing new, says so, and goes on to th
 // It is also the test to run after an upgrade of @supabase/auth-js or
 // @supabase/ssr. On a refusal auth-js asks for the new cookie to be removed
 // again, and it stays only because @supabase/ssr does not send that removal
-// from a server action (read in both at 2.112.4 and 0.12.5; see send() in
-// app/forgot-password/actions.ts). If a later version sends it, this fails.
+// from a server action (read in both at 2.112.4 and 0.12.5; this passed
+// again on 2026-11-13, after the upgrade to 2.119.0 and 0.12.7; see send()
+// in app/forgot-password/actions.ts). If a later version sends it, this
+// fails. test/unit/reset-cookies.test.mjs holds the same of the libraries
+// with the service stubbed out, on every pull request. This one needs the
+// live service.
+//
+// The cookie counted here is the fixed one, "…-auth-token-code-verifier".
+// auth-js also keeps a cookie for each request
+// ("…-auth-token-flow-<id>-code-verifier") and a list of them
+// ("…-auth-token-flows-code-verifier"). The pattern below leaves both out
+// on purpose: /auth/callback finishes a link with the fixed one. If a later
+// auth-js stops writing the fixed one, the first assertion here fails, and
+// the callback then has to name the request it is finishing.
 //
 // The first two asks are for addresses with no account, which the service
 // accepts while emailing nobody, so the library keeps its cookie exactly as

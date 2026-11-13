@@ -323,6 +323,16 @@ In the order that unblocks the most.
 
 ### As soon as the items above allow
 
+- [ ] **C · Stop leaving the sign-in library's unused cookies in the
+      browser** (see "Still true and still open"). Remove what the library
+      keeps for a default link once an account has been created, and once
+      a reset has been asked for while the site's own email is the one
+      going out. While a default email is the one going out, leave it
+      exactly as the library does: that link opens with it. The same will
+      hold for confirmation emails when they are turned on. Or, if the
+      cookies are to stay, name them in the privacy policy. Logan's choice,
+      and his yes before it is merged: it changes sign-up and the reset. It
+      waits on nothing above.
 - [ ] **C · After Logan's own reset on the domain, make
       `firstpass-ashen.vercel.app` redirect to the domain.** The old address
       still answers and is still an allowed return address until then.
@@ -436,6 +446,19 @@ In the order that unblocks the most.
   puts the reset email in the inbox is not known until Logan's own reset.
 - **Nobody is told when their password changes.** See "Email from the
   domain".
+- **Creating an account, and asking for a password reset, each leave
+  cookies behind that nothing uses.** The sign-in library keeps three
+  cookies in the browser for 400 days when either is done, and up to seven
+  when a reset is asked for more than once. They are for the links in
+  Supabase's default emails: a confirmation link, which is not sent while
+  confirmation is off, and a default reset link, which is not sent while
+  the site's own reset email is. So nothing uses them. Finishing the reset
+  does not remove them. Signing out does. The privacy policy says
+  firstpass sets only the cookies it needs to work, and lists the sign-in
+  cookies and the one-hour reset cookie. This is not new: the library
+  versions in use before the update of 2026-11-13 did the same.
+  `README.md`, "The newest ask wins", has what was measured, most of it
+  with the sign-in service stubbed out. See "Claude, next".
 - **No bot check** on sign-up, sign-in or reset, and sign-up can be called at
   Supabase directly, around the site and its firewall.
 - **The database is on Supabase's free tier:** it pauses after a week without
