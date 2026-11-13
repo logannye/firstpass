@@ -90,7 +90,11 @@ const sections: LegalSection[] = [
     body: (
       <>
         <ul>
-          <li>To run the service: sign you in, resume a block or exam day you left, and score a study block.</li>
+          <li>
+            To run the service: sign you in, resume a block or exam day you left, score a study block, and
+            show you a report of an exam day when it is over: your answers counted by block and by subject,
+            and how you used the clock.
+          </li>
           <li>To send the emails an account needs, such as the one for a password reset. We do not send marketing email.</li>
           <li>To keep the service working and secure: finding faults, and spotting and stopping abuse.</li>
           <li>

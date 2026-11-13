@@ -158,6 +158,14 @@ test('"if you write to us" is under what we collect', () => {
 // operator is a person, not a company, and is named once, in
 // lib/site/legal.ts, with a city and a state. A street address is not
 // published (Logan's choice, 2026-11-13), so the place carries no number.
+// The exam-day report puts stored exam-day answers to a use of its own. The
+// policy promises to say so before a change to how held information is used
+// takes effect, so this line was written, and merged, before the report was.
+test('the policy names the exam-day report among the uses of your answers', () => {
+  says(PRIVACY, /score a study block, and show you a report of an exam day when it is over: your answers counted by block and by subject, and how you used the clock\./,
+    'that exam-day answers are used for the report');
+});
+
 test('both pages say who operates firstpass, from one place, and publish no street address', () => {
   const fact = (key) => (FACTS.match(new RegExp(`^  ${key}: '([^']*)',$`, 'm')) || [])[1];
   assert.match(fact('operator') ?? '', /^\S+( \S+)+$/, 'lib/site/legal.ts names no operator');
