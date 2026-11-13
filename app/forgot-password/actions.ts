@@ -18,11 +18,11 @@ import { savePassword } from '@/lib/site/save-password';
 // account in, in one step. Which screen /forgot-password shows is decided by
 // the page from the cookie set here, so a reload never loses the place.
 //
-// Step 2 is for the email in supabase/templates/recovery.html. While
-// Supabase's default email is the one going out (RESET_EMAIL_HAS_CODE in
-// lib/site/reset.ts) there is no code, and its link comes back through
-// /auth/callback instead: that route signs the account in, in the browser
-// that asked, and hands over to /account/password.
+// Step 2 is for the email in supabase/templates/recovery.html, the one that
+// goes out (RESET_EMAIL_HAS_CODE in lib/site/reset.ts). Supabase's default
+// email, which goes out if that one is ever parked, has no code, and its link
+// comes back through /auth/callback instead: that route signs the account in,
+// in the browser that asked, and hands over to /account/password.
 
 export type RequestState = { status: 'idle' } | { status: 'error'; message: string; email: string };
 export type CodeState = { error?: string };
@@ -43,6 +43,11 @@ const FAILED = 'We could not send the email. Try again in a few minutes.';
 type Sent = 'sent' | 'capped' | 'busy' | 'failed' | { soon: number };
 
 async function send(email: string): Promise<Sent> {
+  // None of what follows matters to the site's own email: its code and its
+  // link need nothing kept in the browser. It is about Supabase's default
+  // email, which goes out if the site's own is ever parked, and it is why a
+  // default email already in somebody's inbox still opens.
+  //
   // The link in Supabase's default email opens only with what the sign-in
   // library keeps in this browser when the email is asked for (a "verifier"
   // cookie), and the browser has to be left holding the NEWEST request's,

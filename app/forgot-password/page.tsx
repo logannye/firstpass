@@ -22,10 +22,11 @@ export const metadata: Metadata = { title: 'Reset your password', robots: { inde
 // working.
 //
 // That is the email in supabase/templates/recovery.html, which carries a code
-// and that link. Until the project is allowed to send it (RESET_EMAIL_HAS_CODE
-// in lib/site/reset.ts), Supabase's default email goes out: no code, and a
-// link that comes back through /auth/callback, in the browser that asked. The
-// second and third screens say whichever is true.
+// and that link, and it is the one that goes out (RESET_EMAIL_HAS_CODE in
+// lib/site/reset.ts). If its registration is ever parked, Supabase's default
+// email goes out instead: no code, and a link that comes back through
+// /auth/callback, in the browser that asked. The second and third screens say
+// whichever is true.
 const SENT = RESET_EMAIL_HAS_CODE ? 'code' : 'link';
 
 export default async function ForgotPassword({

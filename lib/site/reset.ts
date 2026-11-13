@@ -11,15 +11,17 @@
 // test/unit/legal.test.mjs holds that.
 export const RESET_COOKIE = 'fp_reset';
 
-// Whether the reset email carries a code. It will once the email in
-// supabase/templates/recovery.html is registered with the sign-in service.
-// Supabase refuses that while the project is on its free plan and sends
-// through Supabase's own sender (refused 2026-11-12), so for now Supabase's
-// default email goes out: a link and no code, and the link only finishes in
-// the browser that asked for it. The pages say whichever is true.
-// test/unit/password-reset.test.mjs holds this to supabase/config.toml: turn
-// the registration on there and this has to be turned on with it.
-export const RESET_EMAIL_HAS_CODE = false;
+// Whether the reset email carries a code. It does: the email in
+// supabase/templates/recovery.html is registered with the sign-in service
+// (supabase/config.toml), and carries a code to type and a link that opens in
+// any browser. Supabase takes an email of ours only from a project that sends
+// through a mail sender of its own (it refused on 2026-11-12, when this one
+// did not). If the registration is ever parked again, Supabase's default
+// email goes out instead: a link and no code, and the link only finishes in
+// the browser that asked for it. The pages say whichever is true, by this.
+// test/unit/password-reset.test.mjs holds this to supabase/config.toml: park
+// the registration there and this has to go back to false with it.
+export const RESET_EMAIL_HAS_CODE = true;
 
 // How long the link in Supabase's default email can be finished, as the pages
 // say it. It is the sign-in service's rule, not a setting of ours: what the
