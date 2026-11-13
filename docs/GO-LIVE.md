@@ -828,13 +828,15 @@ back on (see "Once the vendor accounts exist").
   screen scaled down. The exam pages carry no viewport tag, and nothing
   stops or warns a phone. The pages around them (landing, sign-up,
   sign-in, dashboard, guides) do fit a phone.
-- An exam day ends without a score, and nothing shows one later. The last
-  screen says so and leads back to the start screen. Every answer of an
-  exam day is saved as it is given, block by block, and the right answers
-  are in the database, so a report could be made afterwards from what is
-  already stored (read in the code on 2026-11-13; nothing is built).
+- An exam day ends on a screen with no score, as the real day does, and
+  that screen leads to the dashboard. The dashboard lists the account's
+  exam days, and a day that is over has a report: how many questions were
+  right for the day, for each block and by subject, how many had been
+  given before, and how the clock was used. It is totals only: not the
+  answer to each question. A day that began before November 13, 2026 has
+  no report (`README.md`, "The report after an exam day").
 - A study block's score and answer key are shown once, when the block
-  ends, and are not kept. The dashboard shows nothing about past blocks
-  or past exam days: it reads only who is signed in.
+  ends, and are not kept. The dashboard shows nothing about past study
+  blocks.
 - The bank is a little more than one exam day, has no explanations, and has
   been read by automated readers, not by a physician.
