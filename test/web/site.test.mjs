@@ -6,6 +6,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { BASE } from './server.mjs';
 
+// Which reset email is going out, a code or only a link: the pages and these
+// tests go by the one switch.
+const { RESET_EMAIL_HAS_CODE } = await import('../../lib/site/reset.ts');
+
 const BANK_TOTAL = JSON.parse(readFileSync(new URL('../../lib/site/bank-facts.json', import.meta.url), 'utf8')).total;
 // Visible text only: tags, scripts and styles carry class names and build
 // hashes that can contain any digits.
@@ -158,7 +162,8 @@ test('the reset page asks for an email address and nothing else', async () => {
   const fields = html.match(/<input(?![^>]*type="hidden")[^>]*>/g) ?? [];
   assert.equal(fields.length, 1, `the page has ${fields.length} fields`);
   assert.match(fields[0], /name="email"/);
-  assert.match(html, /<button[^>]*type="submit"[^>]*>Email me a code<\/button>/);
+  // In the words of the email that is going out: see RESET_EMAIL_HAS_CODE.
+  assert.match(html, new RegExp(`<button[^>]*type="submit"[^>]*>Email me a ${RESET_EMAIL_HAS_CODE ? 'code' : 'link'}</button>`));
   assert.match(html, /href="\/login"/, 'no way back to sign-in');
 });
 
@@ -173,20 +178,30 @@ test('an email link with no code, or a code that cannot be exchanged, lands on s
     assert.match(res.headers.get('location') ?? '', /\/login\?error=link$/);
   }
   const html = await (await fetch(BASE + '/login?error=link')).text();
-  assert.match(html, /That link has expired or has already been used\./);
+  // The default email's link only opens in the browser that asked for it, and
+  // someone who opened it anywhere else lands here. So does someone in the
+  // right browser who pressed "Use a different email" and then opened a link
+  // that was too old. While that is the email going out, the page gives all
+  // three rules, and does not say which one was broken, because it cannot
+  // tell.
+  assert.match(html, RESET_EMAIL_HAS_CODE
+    ? /That link has expired or has already been used\./
+    : /That link did not work\. It works once, for five minutes, and only in the browser where you asked for it\./);
   assert.match(html, /href="\/forgot-password"/);
 });
 
-test('in the browser that asked for the reset, a link that cannot be used goes back to the reset page', async () => {
+test('in the browser that asked for the reset, a link that cannot be used goes back to the reset page, which keeps its place', async () => {
   const res = await fetch(`${BASE}/auth/callback?code=not-a-real-code`, {
     redirect: 'manual',
     headers: { cookie: 'fp_reset=someone%40example.com' },
   });
   assert.equal(res.status, 307);
   assert.equal(landsOn(res), '/forgot-password?expired=1');
-  // The reset page starts again from the top: the cookie that said a code was
-  // on its way is cleared.
-  assert.match(res.headers.getSetCookie().join('\n'), /^fp_reset=;/m);
+  // The cookie that says a reset was asked for is left alone, so the page is
+  // still "Check your email": a newer email may be waiting, and "Send a new
+  // link" is one press away with nothing to type again.
+  // test/web/password-reset.test.mjs opens that page with the cookie.
+  assert.doesNotMatch(res.headers.getSetCookie().join('\n'), /^fp_reset=/m);
 });
 
 test('the callback cannot be steered off-site by its cookie', async () => {

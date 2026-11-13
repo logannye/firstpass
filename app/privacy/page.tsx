@@ -71,8 +71,8 @@ const sections: LegalSection[] = [
           <li>sign-in cookies, which keep you signed in as you move between pages;</li>
           <li>
             one cookie that lasts up to an hour after you ask for a password reset. It holds the email
-            address you entered, so the page can check the code we email you. It is removed as soon as
-            your new password is saved.
+            address you entered, so the page can carry on with the reset when you come back from your
+            email. It is removed by the time your new password is saved.
           </li>
         </ul>
         <p>There are no advertising or tracking cookies, which is why you are not shown a cookie banner.</p>
@@ -86,7 +86,7 @@ const sections: LegalSection[] = [
       <>
         <ul>
           <li>To run the service: sign you in, resume a block or exam day you left, and score a study block.</li>
-          <li>To send the emails an account needs, such as a password reset code. We do not send marketing email.</li>
+          <li>To send the emails an account needs, such as the one for a password reset. We do not send marketing email.</li>
           <li>To keep the service working and secure: finding faults, and spotting and stopping abuse.</li>
           <li>
             To improve the questions. We may study answers across all accounts together to find questions

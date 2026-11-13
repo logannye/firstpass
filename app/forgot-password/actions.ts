@@ -10,13 +10,19 @@ import { savePassword } from '@/lib/site/save-password';
 
 // Resetting a password, start to finish, on one address:
 //
-//   1. requestReset     an email address  ->  the sign-in service emails a code
+//   1. requestReset     an email address  ->  the sign-in service emails it
 //   2. finishWithCode   the code and a new password, typed on the same page
 //      finishWithLink   or the link in the email, opened in any browser
 //
 // Both ways of finishing redeem the same token, set the password and sign the
 // account in, in one step. Which screen /forgot-password shows is decided by
 // the page from the cookie set here, so a reload never loses the place.
+//
+// Step 2 is for the email in supabase/templates/recovery.html. While
+// Supabase's default email is the one going out (RESET_EMAIL_HAS_CODE in
+// lib/site/reset.ts) there is no code, and its link comes back through
+// /auth/callback instead: that route signs the account in, in the browser
+// that asked, and hands over to /account/password.
 
 export type RequestState = { status: 'idle' } | { status: 'error'; message: string; email: string };
 export type CodeState = { error?: string };
@@ -37,6 +43,30 @@ const FAILED = 'We could not send the email. Try again in a few minutes.';
 type Sent = 'sent' | 'capped' | 'busy' | 'failed' | { soon: number };
 
 async function send(email: string): Promise<Sent> {
+  // The link in Supabase's default email opens only with what the sign-in
+  // library keeps in this browser when the email is asked for (a "verifier"
+  // cookie), and the browser has to be left holding the NEWEST request's,
+  // even when the service refused that request. The service pairs a link
+  // with the newest request it has seen for the account, a refused one
+  // included (GoTrue v2.195.0 makes the request's "flow state" before it
+  // checks the one-minute and hourly limits, and a link is answered from the
+  // newest one).
+  //
+  // The browser is left that way by two libraries between them, and by the
+  // design of neither. auth-js 2.112.4 writes the new verifier before it
+  // asks, over the one kept for the last email, and when the service refuses
+  // it asks for it to be removed again. @supabase/ssr 0.12.5 sends the write
+  // to the browser at once and, in a server action like this one, never
+  // sends that removal (its cookies.js, removeItem: the fixed
+  // "-code-verifier" key is left for a sign-in event to clear, and a refusal
+  // has none). An upgrade of either can change what the browser is left
+  // with. test/web/password-reset.test.mjs holds it ("asking again too
+  // soon"), so run that tier after one.
+  //
+  // Holding the earlier cookie back, so that "Send a new link" pressed too
+  // soon would leave the link in the inbox working, was tried with a real
+  // email on 2026-11-13, and that link then failed. With the cookie left as
+  // the libraries leave it, the same steps finished the reset.
   const supabase = await createClient();
   const { error } = await supabase.auth.resetPasswordForEmail(email, {
     // Read only by Supabase's own default email, whose link comes back
@@ -78,10 +108,13 @@ export async function requestReset(_prev: RequestState, formData: FormData): Pro
   if (sent === 'busy') return { status: 'error', message: BUSY, email };
   if (sent === 'failed') return { status: 'error', message: FAILED, email };
 
-  // Sent, or sent less than a minute ago: either way a code is on its way,
-  // and the page goes on to ask for it. The sign-in service answers the same
-  // for an address with no account, so this screen cannot be used to find
-  // out who has one.
+  // Sent, or sent less than a minute ago: either way an email is on its way,
+  // and the page goes on to its next screen. An address with no account gets
+  // that screen too, but this does not hide who has one. The sign-in service
+  // answers "sent" for such an address whatever its limits (GoTrue v2.195.0
+  // returns before it reaches them), so the hourly refusal above, and both
+  // refusals on "Send a new link", only ever come for an address that has an
+  // account. Sign-up says as much outright (app/signup/actions.ts).
   await remember(email);
   return { status: 'idle' };
 }
@@ -93,7 +126,7 @@ export async function sendAgain(_prev: AgainState): Promise<AgainState> {
   if (sent === 'busy') return { status: 'error', message: BUSY };
   if (sent === 'failed') return { status: 'error', message: FAILED };
   if (sent !== 'sent') return { status: 'soon', seconds: sent.soon };
-  // The new code has an hour of its own.
+  // The new email has an hour of its own.
   await remember(email);
   return { status: 'sent' };
 }

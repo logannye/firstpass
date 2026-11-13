@@ -4,9 +4,9 @@ import { cookies } from 'next/headers';
 import { AuthShell } from '@/components/site/AuthShell';
 import { Notice, PasswordField, SubmitButton } from '@/components/site/FormControls';
 import { MIN_PASSWORD } from '@/lib/site/password';
-import { RESET_COOKIE } from '@/lib/site/reset';
+import { RESET_COOKIE, RESET_EMAIL_HAS_CODE } from '@/lib/site/reset';
 import { finishWithLink } from './actions';
-import { CodeForm, RequestForm } from './ResetForms';
+import { CodeForm, LinkWait, RequestForm } from './ResetForms';
 
 export const metadata: Metadata = { title: 'Reset your password', robots: { index: false, follow: false } };
 
@@ -14,12 +14,20 @@ export const metadata: Metadata = { title: 'Reset your password', robots: { inde
 // what the visitor arrives with:
 //
 //   ?token_hash=        the link in the reset email: choose a new password
-//   the reset cookie    a code was asked for from this browser: enter it
+//   the reset cookie    a reset was asked for from this browser: what to do next
 //   neither             the start: an email address
 //
 // Opening the link redeems nothing. The token is spent when the form is sent,
 // so a mail scanner that fetches the link before its reader does leaves it
 // working.
+//
+// That is the email in supabase/templates/recovery.html, which carries a code
+// and that link. Until the project is allowed to send it (RESET_EMAIL_HAS_CODE
+// in lib/site/reset.ts), Supabase's default email goes out: no code, and a
+// link that comes back through /auth/callback, in the browser that asked. The
+// second and third screens say whichever is true.
+const SENT = RESET_EMAIL_HAS_CODE ? 'code' : 'link';
+
 export default async function ForgotPassword({
   searchParams,
 }: {
@@ -49,10 +57,12 @@ export default async function ForgotPassword({
     return (
       <AuthShell
         title="Check your email"
-        lead={<>If <strong className="font-semibold text-ink">{email}</strong> has an account, we have emailed it a code. It can take a minute to arrive.</>}
+        lead={<>If <strong className="font-semibold text-ink">{email}</strong> has an account, we have emailed it a {SENT}. It can take a minute to arrive.</>}
         footer={back}
       >
-        <CodeForm email={email} staleLink={expired !== undefined} />
+        {RESET_EMAIL_HAS_CODE
+          ? <CodeForm email={email} staleLink={expired !== undefined} />
+          : <LinkWait staleLink={expired !== undefined} />}
       </AuthShell>
     );
   }
@@ -60,13 +70,14 @@ export default async function ForgotPassword({
   return (
     <AuthShell
       title="Reset your password"
-      lead="Enter the email you signed up with. We will send you a code to choose a new password."
+      lead={`Enter the email you signed up with. We will send you a ${SENT} to choose a new password.`}
       footer={back}
     >
       {expired !== undefined && (
         <div className="mb-5">
           <Notice tone="info">
-            That code or link has expired, or has already been used. Enter your email and we will send a new one.
+            {RESET_EMAIL_HAS_CODE ? 'That code or link has expired, or has already been used.' : 'That link has expired or has already been used.'}{' '}
+            Enter your email and we will send a new one.
           </Notice>
         </div>
       )}

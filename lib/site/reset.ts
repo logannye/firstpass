@@ -3,11 +3,52 @@
 // The flow itself is in app/forgot-password.
 
 // Set when a reset is asked for, holding the address it was asked for: the
-// page reads it to know a code is on its way, and the action reads it to know
-// whose code is being typed. One hour, the life of the code. It is the one
-// cookie the privacy policy says the site sets for itself, and
+// page reads it to know an email is on its way, the action reads it to know
+// whose code is being typed, and /auth/callback reads it to know a link that
+// would not open was a reset asked for here. One hour, the life of the code.
+// (The link in Supabase's default email has less: LINK_LASTS, below.) It is
+// the one cookie the privacy policy says the site sets for itself, and
 // test/unit/legal.test.mjs holds that.
 export const RESET_COOKIE = 'fp_reset';
+
+// Whether the reset email carries a code. It will once the email in
+// supabase/templates/recovery.html is registered with the sign-in service.
+// Supabase refuses that while the project is on its free plan and sends
+// through Supabase's own sender (refused 2026-11-12), so for now Supabase's
+// default email goes out: a link and no code, and the link only finishes in
+// the browser that asked for it. The pages say whichever is true.
+// test/unit/password-reset.test.mjs holds this to supabase/config.toml: turn
+// the registration on there and this has to be turned on with it.
+export const RESET_EMAIL_HAS_CODE = false;
+
+// How long the link in Supabase's default email can be finished, as the pages
+// say it. It is the sign-in service's rule, not a setting of ours: what the
+// service keeps to finish a link (a "flow state") lasts 300 seconds, and for
+// a reset the clock starts when the link is asked for, not when it is opened
+// (GoTrue v2.195.0: default and floor of the flow state expiry; Supabase's
+// PKCE guide gives the same five minutes). Measured with real emails on
+// 2026-11-13: a link opened 14 seconds after asking finished the reset, and
+// one opened 330 seconds after asking, in the browser that asked, did not.
+// The email itself is good for an hour, so a link opened late still comes
+// back to /auth/callback with a code, and fails there.
+// test/unit/password-reset.test.mjs holds both pages to this one copy.
+export const LINK_LASTS = 'five minutes';
+
+// Where /auth/callback sends a browser that arrived by the link in Supabase's
+// default email:
+//   opened   the link was good, and the browser is now signed in
+//   reset    the sign-in library says the link was for a password reset
+//   asked    this browser asked for a reset within the hour (RESET_COOKIE)
+// A reset that opens always goes on to choose the new password, which is what
+// its reader came for. `asked` alone is enough for that too: it is how the
+// route knew before it asked the library, and costs nothing to keep.
+export function afterEmailLink({ opened, reset, asked }: { opened: boolean; reset: boolean; asked: boolean }): string {
+  if (opened) return reset || asked ? '/account/password' : '/dashboard';
+  // Opened in another browser, opened twice, or too old. In the browser that
+  // asked, the reset page keeps its place and offers a new one; anywhere else,
+  // the sign-in page says why and how to get one.
+  return asked ? '/forgot-password?expired=1' : '/login?error=link';
+}
 
 // Where the sign-in page leaves the address it was given, for the reset page
 // to pick up. This tab's own storage: never the URL, never the server.
