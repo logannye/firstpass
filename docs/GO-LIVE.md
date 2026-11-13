@@ -656,6 +656,10 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
       else is approved". The design is pull request #50. Headline figures
       count first attempts only and a blank counts against every percent.
       The exam date and its countdown are under the design's "Later".
+- [x] **L · Pull request #51 is merged** (2026-11-13, 22:50 UTC,
+      `2c97ffb`), on Logan's word, at the commit whose four checks had
+      passed: the privacy page names the dashboard's figures, effective the
+      same day.
 - [x] **C · The daily dashboard is built, and not merged** (2026-11-13).
       Three pull requests, in the order they should go in: #51 (the privacy
       page names the figures; its "effective" date must be the day it is
