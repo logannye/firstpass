@@ -14,6 +14,7 @@ const PROTECTED = [
   '/exam/img/auth-probe.png',
   '/exam/js/state.js',
   '/exam/data/questions.js',
+  '/exam/data/right-answers.json',
   '/dashboard',
   '/api/block',
 ];
@@ -66,11 +67,16 @@ test('production /sample opens the sample page signed out',
   }
 });
 
-for (const path of ['/sample/data/questions.js', '/sample/img/auth-probe.png', '/sample/img/q281-rhythm-strip.svg']) {
+// data/right-answers.json is the key of every question, by id. It is in the
+// repository beside the two data files the shell does load.
+for (const path of [
+  '/sample/data/questions.js', '/sample/data/right-answers.json',
+  '/sample/img/auth-probe.png', '/sample/img/q281-rhythm-strip.svg',
+]) {
   test(`production ${path} is not served`, { skip: !BASE && 'PROD_BASE_URL not set' }, async () => {
     const res = await fetch(BASE + path, { redirect: 'manual' });
     assert.equal(res.status, 404, `${path} returned ${res.status}`);
-    assert.doesNotMatch(await res.text(), /STEP1_QUESTIONS|<svg/);
+    assert.doesNotMatch(await res.text(), /STEP1_QUESTIONS|<svg|"first"|"answer"/);
   });
 }
 
