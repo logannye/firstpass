@@ -1542,22 +1542,75 @@ test('the last screen of an exam day shows no score, and its first control leads
   await page.waitForSelector('#beginBlock');
 });
 
-// No screen ends a day early today, but the server can, and the exam shell has
-// a screen for it. It gets the same way to the report.
-test('a day that was ended early has the same way to its report', async () => {
-  await page.evaluate(() => S1.app.routeExamSession({
-    sessionId: '00000000-0000-4000-8000-000000000001', mode: 'exam', phase: 'abandoned', version: 4,
-    block: { index: 3, total: 14, size: 20, durationSeconds: 1800, secondsRemaining: 0, completed: 2 },
-    timing: {
-      serverNow: new Date().toISOString(), daySecondsRemaining: 0, phaseSecondsRemaining: 0,
-      tutorialSecondsRemaining: 0, breakSecondsRemaining: 0,
-    },
-  }, Date.now()));
-  await page.waitForSelector('.sessionComplete');
+// The snapshot of a day that is over, as the server sends it.
+const overDay = (phase, sessionId = '00000000-0000-4000-8000-000000000001') => ({
+  sessionId, mode: 'exam', phase, version: 30,
+  block: { index: 14, total: 14, size: 20, durationSeconds: 1800, secondsRemaining: 0, completed: 14 },
+  timing: {
+    serverNow: new Date().toISOString(), daySecondsRemaining: 0, phaseSecondsRemaining: 0,
+    tutorialSecondsRemaining: 0, breakSecondsRemaining: 0,
+  },
+});
 
-  const text = (await page.textContent('.sessionComplete')).replace(/\s+/g, ' ');
-  assert.match(text, /Exam Session Ended/);
-  assert.doesNotMatch(text, /\d/, 'no number that could be read as a score');
-  assert.equal((await page.textContent('.sessionComplete a[href="/dashboard"]')).trim(), 'View your report');
+async function openBlockOne() {
+  await page.click('#beginExam');
+  await page.waitForSelector('.sessionTutorial');
+  await page.click('[data-session-action="finish-tutorial"]');
+  await page.waitForSelector('.ITSStemText');
+}
+
+async function lastScreen() {
+  await page.waitForSelector('.sessionComplete');
+  const link = '.sessionComplete a[href="/dashboard"]';
+  return {
+    text: (await page.textContent('.sessionComplete')).replace(/\s+/g, ' '),
+    link: (await page.textContent(link)).trim(),
+    focused: await page.evaluate((sel) => document.activeElement === document.querySelector(sel), link),
+  };
+}
+
+// A day's clock can run out while the exam is closed, and a day in which no
+// block was opened has no report. This page is not told which kind of day it
+// has found, so it names the dashboard, where the day is listed either way.
+test('a day found over when the exam is opened is sent to the dashboard, with no promise of a report', async () => {
+  await page.evaluate((snapshot) => S1.app.routeExamSession(snapshot, Date.now()), overDay('completed'));
+  const screen = await lastScreen();
+
+  assert.match(screen.text, /Examination Complete/);
+  assert.match(screen.text, /All examination blocks have ended\. As on test day, no score is shown here\./);
+  assert.match(screen.text, /This exam day is on your dashboard\./);
+  assert.doesNotMatch(screen.text, /report/i, 'nothing here has shown that this day has a report');
+  assert.doesNotMatch(screen.text, /\d/, 'no number that could be read as a score');
+  assert.equal(screen.link, 'Go to your dashboard');
+  assert.equal(screen.focused, true, 'the way to the dashboard is where the keyboard starts');
+  assert.equal(await page.isVisible('.sessionComplete [data-session-action="return"]'), true);
+});
+
+// The promise is for the day whose block this page loaded, and for no other.
+test('a block opened in one exam day promises no report for another', async () => {
+  await openBlockOne();
+  await page.evaluate((snapshot) => S1.app.routeExamSession(snapshot, Date.now()),
+    overDay('completed', '00000000-0000-4000-8000-000000000002'));
+  const screen = await lastScreen();
+
+  assert.match(screen.text, /This exam day is on your dashboard\./);
+  assert.doesNotMatch(screen.text, /report/i);
+  assert.equal(screen.link, 'Go to your dashboard');
+});
+
+// No screen ends a day early today, but the server can, and the exam shell has
+// a screen for it. The block that was open when a day was ended is not counted,
+// so a day ended in its first block has no report, and this screen promises
+// none even to the page that opened that block.
+test('a day that was ended early is sent to the dashboard, with no promise of a report', async () => {
+  await openBlockOne();
+  await page.evaluate((snapshot) => S1.app.routeExamSession(snapshot, Date.now()), overDay('abandoned'));
+  const screen = await lastScreen();
+
+  assert.match(screen.text, /Exam Session Ended/);
+  assert.doesNotMatch(screen.text, /report/i);
+  assert.doesNotMatch(screen.text, /\d/, 'no number that could be read as a score');
+  assert.equal(screen.link, 'Go to your dashboard');
+  assert.equal(screen.focused, true, 'the way to the dashboard is where the keyboard starts');
   assert.equal(await page.isVisible('.sessionComplete [data-session-action="return"]'), true);
 });
