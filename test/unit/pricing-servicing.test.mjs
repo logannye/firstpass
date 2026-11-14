@@ -163,7 +163,7 @@ test('paused plan reads preserve customer management without querying the unused
 test('the real payment action retains a support link after a failed portal request', async () => {
   const states = []; let cursor = 0;
   const { PlanAction: Action } = loadTypeScript(new URL('../../app/dashboard/PlanActions.tsx', import.meta.url), {
-    'react/jsx-runtime': jsx, '@/lib/site/legal': { LEGAL }, '@/lib/billing/terms': { PAYMENT_MANDATE_VERSION: 'firstpass-managed-step1-v1' }, 'next/navigation': { useRouter: () => ({ refresh() {} }) },
+    'react/jsx-runtime': jsx, '@/lib/site/legal': { LEGAL }, '@/lib/billing/terms': { PAYMENT_MANDATE_VERSION: 'firstpass-managed-step1-v2' }, '@/lib/site/pricing-copy': pricingCopy, 'next/navigation': { useRouter: () => ({ refresh() {} }) },
     react: { useState(initial) { const index = cursor++; if (!(index in states)) states[index] = initial; return [states[index], value => { states[index] = value; }]; } },
   });
   const render = () => { cursor = 0; return Action({ action: 'portal', children: 'Manage payment' }); };
@@ -200,7 +200,10 @@ test('checkout return parameters never manufacture a pending or successful payme
 test('rendered paid terms preserve the exact price, earned access, and unfinished purchase count', () => {
   const f = legalFixture('terms'); f.mode.offers = true;
   const terms = f.render();
-  assert.match(terms, /\$15 a month, including tax/);
+  assert.match(terms, /US\$15 a month, including tax/);
+  assert.match(terms, /maximum FirstPass price for a complete purchase is US\$60/);
+  assert.match(terms, /Stripe may offer payment in another currency/);
+  assert.match(terms, /US-dollar limit is not a fixed total in another currency/);
   assert.match(terms, /730 days from that payment/);
   assert.match(terms, /keep all access you have already paid for and any complimentary access/);
   assert.match(terms, /unfinished purchase keeps its payment count/);

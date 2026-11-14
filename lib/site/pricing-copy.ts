@@ -7,7 +7,11 @@ export function signupLead(live: boolean): string {
 export function priceSentence(): string {
   const ordinal = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'][LEGAL.payments.paymentsToCap - 1];
   if (!ordinal) throw new Error('The payment cap needs a written ordinal.');
-  return `$${LEGAL.payments.priceUsd} a month, including tax. The ${ordinal} payment is the last.`;
+  return `US$${LEGAL.payments.priceUsd} a month, including tax. The ${ordinal} payment is the last.`;
+}
+
+export function currencyDisclosure(): string {
+  return 'Stripe may offer payment in another currency. If you choose it, Stripe converts the US-dollar price and includes a conversion fee in its exchange rate. Review the currency, exchange rate and amount at checkout. The US-dollar limit is not a fixed total in another currency.';
 }
 
 export function accessSentence(): string {

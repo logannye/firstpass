@@ -9,7 +9,8 @@ import { loadTypeScript } from '../load-typescript.mjs';
 import { billingConfig, assertBillingBinding } from '../../lib/billing/stripe.ts';
 import { serviceConfigured } from '../../lib/billing/runtime.ts';
 import { boundedEventBody, verifiedEvent, handleBillingEvent } from '../../lib/billing/events.ts';
-const consent = { version: 'firstpass-managed-step1-v1', payments: 4 };
+import { PAYMENT_MANDATE_VERSION } from '../../lib/billing/terms.ts';
+const consent = { version: PAYMENT_MANDATE_VERSION, payments: 4 };
 const config = { ...baseConfig, integration: 'managed_payments' };
 const clone = value => structuredClone(value);
 function setup(mode = 'test') {
@@ -58,6 +59,57 @@ function liveStartFixture() {
   f.stripe.customers.create = async (...args) => ({ ...await createCustomer(...args), livemode: true });
   return f;
 }
+
+function legacy(f) {
+  f.row.checkout_consent_version = 'firstpass-managed-step1-v1';
+  f.session.metadata.mandate_version = 'firstpass-managed-step1-v1';
+  f.sub.metadata.mandate_version = 'firstpass-managed-step1-v1';
+  return f;
+}
+
+test('new consent records the currency disclosure version and refuses a stale v1 submission', async () => {
+  assert.equal(PAYMENT_MANDATE_VERSION, 'firstpass-managed-step1-v2');
+  const f = liveStartFixture();
+  await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, { version: 'firstpass-managed-step1-v1', payments: 4 }), /consent/);
+  assert.equal(f.calls.length, 0);
+});
+
+test('fresh v2 consent expires an owned unpaid v1 Checkout before creating its replacement', async () => {
+  for (const pending of [false, true]) {
+    const f = legacy(setup('live')); f.row.checkout_session_pending = pending;
+    const createSession = f.stripe.checkout.sessions.create;
+    f.stripe.checkout.sessions.create = async (...args) => ({ ...await createSession(...args), livemode: true });
+    f.sessions.push({ ...f.session, status: 'open', subscription: null, url: 'https://checkout.stripe.com/c/legacy' });
+    const originalAttempt = f.row.checkout_attempt;
+    const result = await startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent);
+    assert.notEqual(result.url, f.sessions[0].url); assert.equal(f.sessions[0].status, 'expired');
+    const expired = f.calls.findIndex(c => c.method === 'checkout.expire');
+    const abandoned = f.calls.findIndex(c => c.method === 'db.abandon_billing_managed_checkout');
+    const created = f.calls.findIndex(c => c.method === 'checkout.create');
+    assert.ok(expired >= 0 && abandoned > expired && created > abandoned);
+    assert.notEqual(f.row.checkout_attempt, originalAttempt);
+    assert.equal(f.row.checkout_consent_version, PAYMENT_MANDATE_VERSION);
+    assert.equal(f.calls[created].args[0].metadata.mandate_version, PAYMENT_MANDATE_VERSION);
+  }
+});
+
+test('v1 completion remains protective and keeps its recorded consent after the version upgrade', async () => {
+  const f = legacy(setup('live')); f.row.checkout_session_pending = true; f.sessions.push(f.session);
+  await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent), /already in progress/);
+  assert.ok(f.sub.cancel_at); assert.equal(f.row.checkout_setup_pending, false);
+  assert.equal(f.row.checkout_consent_version, 'firstpass-managed-step1-v1');
+  assert.equal(f.calls.some(c => ['checkout.create', 'checkout.expire'].includes(c.method)), false);
+});
+
+test('v1 expiry replacement refuses altered ownership or unrecognized recorded consent before mutation', async () => {
+  for (const bad of ['owner', 'version']) {
+    const f = legacy(setup('live')); f.row.checkout_session_pending = true;
+    if (bad === 'version') f.row.checkout_consent_version = f.session.metadata.mandate_version = f.sub.metadata.mandate_version = 'unknown-consent';
+    f.sessions.push({ ...f.session, status: 'open', customer: bad === 'owner' ? 'cus_other' : f.session.customer });
+    await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent));
+    assert.equal(f.calls.some(c => ['checkout.create', 'checkout.expire', 'db.link_billing_managed_checkout'].includes(c.method)), false);
+  }
+});
 
 test('explicit live Managed release creates the correct mode and retains consent, DB health and finite mandate', async () => {
   const f = liveStartFixture(); f.row.stripe_customer_id = null;
@@ -135,9 +187,9 @@ test('expired-attempt recovery validates live ownership before expiring or repla
   assert.ok(f.calls.findIndex(c => c.method === 'checkout.create') > abandoned);
 });
 
-test('signed live completion and replay service owned purchases even with archived catalog and offers off', async () => {
+test('signed live v1 completion and replay service owned purchases even with archived catalog and offers off', async () => {
   for (const archived of ['neither', 'price', 'product', 'both']) {
-  const f = setup('live'); f.row.payment_status_version = 0;
+  const f = legacy(setup('live')); f.row.payment_status_version = 0;
   f.price.active = !['price', 'both'].includes(archived);
   f.product.active = !['product', 'both'].includes(archived);
   const rpc = f.db.rpc.bind(f.db);

@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { LEGAL } from '@/lib/site/legal';
 import { PAYMENT_MANDATE_VERSION } from '@/lib/billing/terms';
+import { currencyDisclosure } from '@/lib/site/pricing-copy';
 
 type PaymentAction = 'checkout' | 'portal' | 'recover' | 'cancel';
 type PlanActionProps = { children: React.ReactNode } & (
@@ -80,7 +81,8 @@ export function PlanAction({ action, children, paymentsLeft }: PlanActionProps) 
     <div className="max-w-[26rem]">
       {confirming && action === 'checkout' ? <fieldset disabled={pending} className="space-y-3 text-sm leading-relaxed text-ink">
         <legend className="mb-3 font-semibold">Review your full-access purchase</legend>
-        <p>{paymentsLeft} monthly {paymentsLeft === 1 ? 'payment' : 'payments'} of ${LEGAL.payments.priceUsd}, including tax. Maximum remaining total: ${paymentsLeft * LEGAL.payments.priceUsd}.</p>
+        <p>{paymentsLeft} monthly {paymentsLeft === 1 ? 'payment' : 'payments'} of US${LEGAL.payments.priceUsd}, including tax. Maximum remaining FirstPass price: US${paymentsLeft * LEGAL.payments.priceUsd}.</p>
+        <p>{currencyDisclosure()}</p>
         <p>The fourth qualifying payment in this purchase gives you {LEGAL.payments.paidUpDays} days (two years) of full access from that payment. Payments then stop automatically. No automatic fifth payment.</p>
         <p>You can stop future payments anytime from your FirstPass dashboard. You keep the access you have already paid for, any complimentary access, and your saved reports.</p>
         <label className="flex items-start gap-3">

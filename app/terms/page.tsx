@@ -1,5 +1,5 @@
 import { billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
-import { paidTermsIntroduction } from '@/lib/site/pricing-copy';
+import { paidTermsIntroduction, currencyDisclosure } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
@@ -134,9 +134,13 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
           {paidTermsIntroduction(offersLive, servicing)}
         </p>
         <p>
-          Full access is ${LEGAL.payments.priceUsd} a month, including tax. The {PAYMENT_ORDINAL} payment is the
+          Full access is US${LEGAL.payments.priceUsd} a month, including tax. The {PAYMENT_ORDINAL} payment is the
           last in that purchase. After it you have full access for {LEGAL.payments.paidUpDays} days from that payment,
           with no further automatic payments. The plan renews each month until then, charged to your payment method.
+        </p>
+        <p>
+          The maximum FirstPass price for a complete purchase is US${LEGAL.payments.priceUsd * LEGAL.payments.paymentsToCap}.
+          {' '}{currencyDisclosure()}
         </p>
         <p>
           Stop any time with the Stop future payments button on your dashboard. You keep all access you have

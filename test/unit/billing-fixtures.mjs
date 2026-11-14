@@ -65,6 +65,14 @@ export function fixture() {
           f.row.payment_status = { state: 'canceled', updatedAt: iso(Date.now()) }; f.row.payment_status_version = (f.row.payment_status_version ?? 0) + 1;
           if (f.row.checkout_flow === 'managed' && !f.row.checkout_setup_started_at) { f.row.checkout_flow = 'setup_schedule'; f.row.checkout_managed_terms = null; }
         }
+        if (name === 'abandon_billing_managed_checkout') {
+          if (f.row.billing_stopping || f.row.checkout_setup_pending || f.row.checkout_session_pending || f.row.checkout_setup_started_at ||
+              args.p_attempt !== f.row.checkout_attempt || f.row.checkout_flow !== 'managed') return { error: new Error('managed checkout unresolved') };
+          // Mirrors migration 070: a verified expired provider session clears
+          // even an unexpired local lease, so reserve creates a new attempt.
+          f.row.checkout_flow = 'setup_schedule'; f.row.checkout_managed_terms = null;
+          f.row.checkout_expires_at = null; f.row.checkout_cancel_at = null;
+        }
         if (name === 'reserve_billing_checkout' && f.row.checkout_setup_pending) return { error: new Error('setup unresolved') };
         if (name === 'reserve_billing_checkout' && !(Date.parse(f.row.checkout_expires_at) > Date.now())) {
           f.row.checkout_attempt = randomUUID(); f.row.checkout_expires_at = iso(Date.now() + 3600000);

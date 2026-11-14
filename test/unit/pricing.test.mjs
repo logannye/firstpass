@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const read = (file) => readFileSync(new URL(`../../${file}`, import.meta.url), 'utf8');
-const { signupLead, priceSentence, accessSentence, searchDescription } = await import('../../lib/site/pricing-copy.ts');
+const { signupLead, priceSentence, accessSentence, searchDescription, currencyDisclosure } = await import('../../lib/site/pricing-copy.ts');
 const { indexedPaths } = await import('../../lib/site/url.ts');
 
 test('billing-off copy stays free; enabled copy describes a free entry plan', () => {
@@ -14,8 +14,15 @@ test('billing-off copy stays free; enabled copy describes a free entry plan', ()
 });
 
 test('the fourth payment buys 730 days without automatic renewal into another cycle', () => {
-  assert.equal(priceSentence(), '$15 a month, including tax. The fourth payment is the last.');
+  assert.equal(priceSentence(), 'US$15 a month, including tax. The fourth payment is the last.');
   assert.equal(accessSentence(), 'After it you have full access for 730 days from that payment, with no further automatic payments.');
+});
+
+test('currency disclosure distinguishes the fixed US-dollar price from optional provider conversion', () => {
+  assert.match(currencyDisclosure(), /Stripe may offer payment in another currency/);
+  assert.match(currencyDisclosure(), /conversion fee in its exchange rate/);
+  assert.match(currencyDisclosure(), /Review the currency, exchange rate and amount at checkout/);
+  assert.match(currencyDisclosure(), /US-dollar limit is not a fixed total in another currency/);
 });
 
 test('pricing is absent from the sitemap when disabled and has a page-level gate', () => {

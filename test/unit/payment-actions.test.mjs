@@ -4,12 +4,14 @@ import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
+import { PAYMENT_MANDATE_VERSION } from '../../lib/billing/terms.ts';
+import * as pricingCopy from '../../lib/site/pricing-copy.ts';
 
 function actionFixture(action, paymentsLeft = 4) {
   const states = []; let cursor = 0; let refreshes = 0;
   const module = loadTypeScript(new URL('../../app/dashboard/PlanActions.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, '@/lib/site/legal': { LEGAL },
-    '@/lib/billing/terms': { PAYMENT_MANDATE_VERSION: 'firstpass-managed-step1-v1' },
+    '@/lib/billing/terms': { PAYMENT_MANDATE_VERSION }, '@/lib/site/pricing-copy': pricingCopy,
     'next/navigation': { useRouter: () => ({ refresh() { refreshes++; } }) },
     react: { useState(initial) { const index = cursor++; if (!(index in states)) states[index] = initial; return [states[index], value => { states[index] = value; }]; } },
   });
@@ -112,8 +114,11 @@ test('Checkout displays the server-provided remaining mandate and requires expli
     await f.button().props.onClick();
     assert.equal(calls.length, 0);
     const page = f.html();
-    assert.match(page, /3 monthly payments of \$15, including tax/);
-    assert.match(page, /Maximum remaining total: \$45/);
+    assert.match(page, /3 monthly payments of US\$15, including tax/);
+    assert.match(page, /Maximum remaining FirstPass price: US\$45/);
+    assert.match(page, /Stripe may offer payment in another currency/);
+    assert.match(page, /conversion fee in its exchange rate/);
+    assert.match(page, /US-dollar limit is not a fixed total in another currency/);
     assert.match(page, /730 days/); assert.match(page, /fourth qualifying payment/);
     assert.match(page, /No automatic fifth payment/); assert.match(page, /stop future payments anytime/);
     assert.match(page, /keep the access you have already paid for/); assert.match(page, /href="\/terms"/);
@@ -124,7 +129,8 @@ test('Checkout displays the server-provided remaining mandate and requires expli
     await f.button('Continue to secure checkout').props.onClick();
     assert.equal(calls.length, 1); assert.equal(calls[0].url, '/api/billing/checkout');
     assert.equal(calls[0].init.headers['Content-Type'], 'application/json');
-    assert.deepEqual(JSON.parse(calls[0].init.body), { termsAccepted: true, mandateVersion: 'firstpass-managed-step1-v1', paymentsLeft: 3 });
+    assert.equal(PAYMENT_MANDATE_VERSION, 'firstpass-managed-step1-v2');
+    assert.deepEqual(JSON.parse(calls[0].init.body), { termsAccepted: true, mandateVersion: PAYMENT_MANDATE_VERSION, paymentsLeft: 3 });
     assert.deepEqual(destinations, ['https://checkout.stripe.com/c/owned']);
   });
 });
@@ -133,7 +139,7 @@ test('leaving Checkout confirmation discards agreement and sends no request', as
   const f = actionFixture('checkout', 1);
   await withNetwork(() => { throw new Error('must not request'); }, async calls => {
     await f.button().props.onClick();
-    assert.match(f.html(), /1 monthly payment of \$15/); assert.match(f.html(), /Maximum remaining total: \$15/);
+    assert.match(f.html(), /1 monthly payment of US\$15/); assert.match(f.html(), /Maximum remaining FirstPass price: US\$15/);
     f.checkbox().props.onChange({ target: { checked: true } });
     await f.button('Go back').props.onClick(); await f.button().props.onClick();
     assert.equal(f.checkbox().props.checked, false); assert.equal(calls.length, 0);

@@ -11,5 +11,9 @@ export const WEEK_MS = 7 * DAY_MS;
 export const WEEKLY_QUESTION_LIMIT = 100;
 export const GRANT_DAYS = { founding: 365, assistance: 730, promise: 365 } as const;
 
-// Version of the first-party consent shown before Managed Checkout.
-export const PAYMENT_MANDATE_VERSION = 'firstpass-managed-step1-v1';
+// New purchases record the explicit US-dollar / optional conversion disclosure.
+// Prior consent remains immutable evidence for servicing existing purchases.
+export const PAYMENT_MANDATE_VERSION = 'firstpass-managed-step1-v2';
+export function supportedPaymentMandate(version: unknown): boolean {
+  return version === 'firstpass-managed-step1-v1' || version === PAYMENT_MANDATE_VERSION;
+}

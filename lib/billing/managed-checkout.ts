@@ -7,7 +7,7 @@ import { beginCycle, entitlement } from './entitlement-core.ts';
 import { membershipFor, changeMembership, purchaseMembershipFor } from './membership.ts';
 import { objectId, rpcRow, verifiedPrice, type BillingConfig } from './stripe.ts';
 import { assertNoPendingBilling } from './checkout.ts';
-import { PAYMENT_MANDATE_VERSION } from './terms.ts';
+import { PAYMENT_MANDATE_VERSION, supportedPaymentMandate } from './terms.ts';
 import { allWithinLimit, PLAN_MARKER } from './ownership.ts';
 
 const INTEGRATION = 'managed_payments';
@@ -37,7 +37,7 @@ export function subscriptionTerms(sub: Stripe.Subscription, config: BillingConfi
       objectId(sub.customer) !== row.stripe_customer_id || metadata.firstpass_integration !== INTEGRATION ||
       metadata.firstpass_plan !== PLAN_MARKER || metadata.user_id !== row.user_id || metadata.cycle_id !== terms.cycleId ||
       metadata.checkout_attempt !== row.checkout_attempt || metadata.payments_left !== String(payments) ||
-      !row.checkout_consent_version || metadata.mandate_version !== row.checkout_consent_version || !Number.isFinite(Date.parse(row.checkout_consented_at)) ||
+      !supportedPaymentMandate(row.checkout_consent_version) || metadata.mandate_version !== row.checkout_consent_version || !Number.isFinite(Date.parse(row.checkout_consented_at)) ||
       !row.state.cycles.some((cycle: { id: string }) => cycle.id === terms.cycleId) ||
       sub.items.has_more || sub.items.data.length !== 1 || item.quantity !== 1 || price.id !== config.priceId ||
       price.currency !== 'usd' || price.unit_amount !== 1500 || price.tax_behavior !== 'inclusive' ||
@@ -146,7 +146,7 @@ async function bindManagedSession(db: any, stripe: Stripe, config: BillingConfig
       !userId || session.client_reference_id !== userId || !customer || !subId) throw new Error('invalid Managed Payments completion');
   const row = await membershipFor(db, userId) as any;
   if (!row || row.deleting || row.stripe_customer_id !== customer || row.checkout_attempt !== session.metadata?.checkout_attempt ||
-      !row.checkout_consent_version || session.metadata?.mandate_version !== row.checkout_consent_version || !Number.isFinite(Date.parse(row.checkout_consented_at)) ||
+      !supportedPaymentMandate(row.checkout_consent_version) || session.metadata?.mandate_version !== row.checkout_consent_version || !Number.isFinite(Date.parse(row.checkout_consented_at)) ||
       row.checkout_managed_terms?.cycleId !== session.metadata?.cycle_id || String(row.checkout_managed_terms?.payments) !== session.metadata?.payments_left) throw new Error('managed checkout identity changed');
   await beforeMutation?.();
   await rpcRow(db, 'link_billing_managed_checkout', { p_user_id: userId, p_attempt: row.checkout_attempt, p_session_id: session.id });
@@ -201,7 +201,7 @@ export async function startManagedCheckout(db: any, stripe: Stripe, config: Bill
   if (consent.payments !== access.paymentsLeft) throw new Error('payment terms changed; review them again');
   if (before?.deleting || before?.billing_stopping || access.full || !access.paymentsLeft) throw new Error('managed checkout is unavailable');
   await managedPrice(stripe, config);
-  if (before?.checkout_flow === 'managed' && before.checkout_session_pending && Date.parse(before.checkout_expires_at) > now) {
+  if (before?.checkout_flow === 'managed' && before.checkout_consent_version === PAYMENT_MANDATE_VERSION && before.checkout_session_pending && Date.parse(before.checkout_expires_at) > now) {
     const sessions = (await allWithinLimit(stripe.checkout.sessions.list({ customer: before.stripe_customer_id, limit: 100 })))
       .filter(session => session.metadata?.checkout_attempt === before.checkout_attempt);
     if (sessions.length !== 1) throw new Error('managed Checkout outcome is unresolved');
@@ -213,10 +213,11 @@ export async function startManagedCheckout(db: any, stripe: Stripe, config: Bill
     await rpcRow(db, 'link_billing_managed_checkout', { p_user_id: userId, p_attempt: before.checkout_attempt, p_session_id: existing.id });
     return { url: existing.url };
   }
-  // Local expiry is not proof that an asynchronous subscription was never
-  // created. Settle the prior provider session before replacing its identity.
+  // Local expiry or a revised consent form is not proof that an asynchronous
+  // subscription was never created. Settle the exact prior provider session
+  // before replacing its identity; never relabel an existing v1 mandate as v2.
   if (before?.checkout_flow === 'managed' && before.checkout_managed_terms && !before.checkout_setup_started_at &&
-      !(Date.parse(before.checkout_expires_at) > now)) {
+      (before.checkout_consent_version !== PAYMENT_MANDATE_VERSION || !(Date.parse(before.checkout_expires_at) > now))) {
     const sessions = (await allWithinLimit(stripe.checkout.sessions.list({ customer: before.stripe_customer_id, limit: 100 })))
       .filter(session => session.metadata?.checkout_attempt === before.checkout_attempt);
     if (sessions.length !== 1) throw new Error('managed Checkout outcome is unresolved');
@@ -271,7 +272,7 @@ function assertSessionOwner(session: Stripe.Checkout.Session, config: BillingCon
       session.metadata?.checkout_attempt !== row.checkout_attempt ||
       session.metadata?.cycle_id !== row.checkout_managed_terms?.cycleId ||
       session.metadata?.firstpass_plan !== PLAN_MARKER || session.metadata?.firstpass_integration !== INTEGRATION ||
-      row.checkout_consent_version !== PAYMENT_MANDATE_VERSION || !Number.isFinite(Date.parse(row.checkout_consented_at)) ||
+      !supportedPaymentMandate(row.checkout_consent_version) || !Number.isFinite(Date.parse(row.checkout_consented_at)) ||
       session.metadata?.mandate_version !== row.checkout_consent_version ||
       session.metadata?.payments_left !== String(row.checkout_managed_terms?.payments)) throw new Error('managed session owner changed');
 }

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { billingOffersLive } from '@/lib/billing/runtime';
 import { LEGAL } from '@/lib/site/legal';
-import { accessSentence, priceSentence } from '@/lib/site/pricing-copy';
+import { accessSentence, priceSentence, currencyDisclosure } from '@/lib/site/pricing-copy';
 import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
 
 export const metadata: Metadata = { title: 'Plans', alternates: { canonical: '/pricing' } };
@@ -33,6 +33,7 @@ export default function Pricing() {
             <h2 id="full-plan" className="font-display text-3xl font-medium text-ink">Full access</h2>
             <p className="mt-4 text-lg font-semibold text-chrome">{priceSentence()}</p>
             <p className="mt-3 leading-relaxed text-muted">{accessSentence()}</p>
+            <p className="mt-3 text-sm leading-relaxed text-muted">{currencyDisclosure()}</p>
             <ul className="mt-6 space-y-3 leading-relaxed text-muted">
               <li>The full exam day and a report when it is over.</li>
               <li>Study blocks without the weekly allowance.</li>
