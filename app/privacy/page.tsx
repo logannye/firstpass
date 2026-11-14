@@ -99,6 +99,7 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
             show you a report of an exam day when it is over: your answers counted by block and by subject,
             and how you used the clock.
           </li>
+          <li>To show you your completed answers and available explanations after a study block or exam day has ended.</li>
           <li>
             To show you how you are doing across your blocks and exam days: your answers counted over time
             and by subject.

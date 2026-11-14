@@ -750,12 +750,12 @@
       paintStrike(e.detail.id, e.detail.letter);
       syncRail();
       var st = S1.state.get();
-      if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { chosen: e.detail.letter });
+      if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { chosen: e.detail.letter }, st.mode === "exam");
     });
     document.addEventListener("s1:mark", function (e) {
       S1.state.toggleMark(e.detail.id); syncRail();
       var st = S1.state.get();
-      if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { marked: !!st.marked[e.detail.id] });
+      if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { marked: !!st.marked[e.detail.id] }, st.mode === "exam");
     });
     document.addEventListener("s1:annotations", function (e) {
       if (!e.detail) return;

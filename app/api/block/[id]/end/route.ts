@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
+import { approvedExplanation } from '@/lib/exam/explanations';
 import {
   examSessionSnapshot,
   normalizeExamSession,
@@ -205,12 +206,33 @@ export async function POST(
     return NextResponse.json({ error: 'could not end block' }, { status: 500 });
   }
 
-  const { data: items } = await db.from('items').select('id, answer, options').in('id', block.item_ids);
+  // Finalization has already sealed the answers. A failed read is not a zero
+  // score: leave that sealed block intact so the same /end can be retried.
+  const unavailable = () => NextResponse.json({
+    error: 'Your answers are saved, but the score is not available. Please try again.',
+    code: 'grading_unavailable',
+  }, { status: 503, headers: { 'Retry-After': '3' } });
+  let items: any[];
+  let responses: any[];
+  try {
+    const [keyRead, responseRead] = await Promise.all([
+      db.from('items').select('id, answer, options, stem, stem_blocks, option_headers, media, explanation').in('id', block.item_ids),
+      db.from('responses').select('item_id, chosen').eq('block_id', id),
+    ]);
+    if (keyRead.error || responseRead.error || !Array.isArray(keyRead.data) || !Array.isArray(responseRead.data)) {
+      return unavailable();
+    }
+    items = keyRead.data;
+    responses = responseRead.data;
+  } catch {
+    return unavailable();
+  }
   const keyById = Object.fromEntries((items ?? []).map((r) => [r.id, r.answer]));
   const optionsById = Object.fromEntries((items ?? []).map((r) => [r.id, r.options]));
-
-  const { data: responses } = await db
-    .from('responses').select('item_id, chosen').eq('block_id', id);
+  const explanationById = Object.fromEntries(items.map(row => [row.id, approvedExplanation(row)]));
+  if (block.item_ids.some((itemId: string) =>
+    !/^[A-Z]$/.test(keyById[itemId] ?? '') || optionText(optionsById[itemId], keyById[itemId]) === null
+  )) return unavailable();
   const chosenById = Object.fromEntries((responses ?? []).map((r) => [r.item_id, r.chosen]));
 
   // chosenText and answerText are the wording of the two options, for the
@@ -220,7 +242,7 @@ export async function POST(
   // the block, and the key letter is already in this response.
   type Result = {
     itemId: string; chosen: string | null; answer: string | null; correct: boolean;
-    chosenText: string | null; answerText: string | null;
+    chosenText: string | null; answerText: string | null; explanation: string | null;
   };
   const results: Result[] = block.item_ids.map((itemId: string) => {
     const answer = keyById[itemId] ?? null;
@@ -229,11 +251,12 @@ export async function POST(
       itemId, chosen, answer, correct: chosen != null && chosen === answer,
       chosenText: optionText(optionsById[itemId], chosen),
       answerText: optionText(optionsById[itemId], answer),
+      explanation: explanationById[itemId] ?? null,
     };
   });
 
   return NextResponse.json({
     results,
     score: { right: results.filter((r: Result) => r.correct).length, total: results.length },
-  });
+  }, { headers: { 'Cache-Control': 'private, no-store' } });
 }
