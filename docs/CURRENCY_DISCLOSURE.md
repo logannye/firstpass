@@ -22,7 +22,7 @@ invoices remain in the [original integration currency](https://docs.stripe.com/t
 The disclosure makes no promise about a card issuer's fees or a fixed exchange
 rate across future payments.
 
-The existing validator requires USD 1500 in the invoice, PaymentIntent and
+The existing validator requires 1500 USD cents (US$15.00) in the invoice, PaymentIntent and
 Charge, an inclusive tax breakdown, the exact price and owned subscription.
 Separate `presentment_details` may describe another currency. This protects
 the FirstPass price and ledger count; it does not enforce a fixed converted
@@ -45,10 +45,12 @@ recovery, stop and cap checks remain available when new offers are paused.
 
 ## Remaining evidence, separately scoped
 
-- A real international presentment and renewal must verify the displayed
-  currency/rate/total, USD invoice and payment identity, inclusive tax, retained
-  payment count and original finite cap. This copy change does not claim that
-  provider rehearsal passed.
+- An initial EUR payment and app stop passed on source `45c7f4c`, verifying
+  displayed conversion, USD invoice/payment accounting, inclusive tax, the
+  finite cap, and preserved earned access. See
+  [the international sandbox record](SANDBOX_INTERNATIONAL_2026_11_14.md).
+  International renewal remains unverified: the optional clock-attachment
+  attempt failed, and no clock advance or renewal was performed.
 - The explicit FirstPass portal disables cancellation/reactivation, plan updates
   and pause controls. That configuration is not evidence about external Link
   order-management controls. Stripe says [test purchases do not appear in Link's
