@@ -80,21 +80,25 @@ test('duplicate setup after linkage does not call Stripe again', async () => {
 
 test('a replay finds the prior schedule by durable metadata, without relying on provider idempotency lifetime', async () => {
   const f = withCycle(fixture());
-  f.schedules.push({ id: 'sub_sched_old', livemode: false, status: 'active', subscription: 'sub_old', end_behavior: 'cancel', metadata: { user_id: USER, cycle_id: CYCLE, checkout_attempt: ATTEMPT } });
+  await completeSetup(f.db, f.stripe, config, completedSession(), T);
+  f.row.checkout_setup_pending = true; f.row.stripe_subscription_id = null; f.row.stripe_schedule_id = null;
+  f.row.checkout_expires_at = iso(T - 86400000);
+  f.calls.length = 0;
   await completeSetup(f.db, f.stripe, config, completedSession(), T);
   assert.equal(f.calls.some(c => c.method === 'schedules.create'), false);
-  assert.equal(f.row.stripe_subscription_id, 'sub_old');
+  assert.equal(f.row.stripe_subscription_id, 'sub_fixture');
 });
 
 test('failed database linkage cancels the created schedule and a later retry cannot recreate it', async () => {
   const f = withCycle(fixture());
-  f.failRpc = name => name === 'link_billing_provider';
+  f.failRpc = name => name === 'resolve_billing_setup';
   await assert.rejects(completeSetup(f.db, f.stripe, config, completedSession(), T));
   assert.equal(f.schedules[0].status, 'canceled');
   assert.deepEqual(f.calls.find(c => c.method === 'schedules.cancel').args[1], { invoice_now: false, prorate: false });
   f.failRpc = null;
-  await assert.rejects(completeSetup(f.db, f.stripe, config, completedSession(), T));
+  await completeSetup(f.db, f.stripe, config, completedSession(), T);
   assert.equal(f.schedules.length, 1);
+  assert.equal(f.row.checkout_setup_pending, false);
 });
 
 test('missing consent, wrong setup owner, changed amount, or live setup never creates a schedule', async () => {

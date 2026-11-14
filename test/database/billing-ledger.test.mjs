@@ -59,6 +59,102 @@ const ensure = (id = owner) => `select public.ensure_billing_membership('${id}')
 const commit = (state, version = 0, event = null, id = owner) =>
   `select public.commit_billing_state('${id}', ${version}, ${json(state)}, ${event ? `'${event}'` : 'null'});`;
 const fixture = `insert into auth.users values ('${owner}'), ('${another}');`;
+const setupFixture = `${fixture} ${ensure()} ${commit(first)}
+  select public.reserve_billing_checkout('${owner}');
+  select public.link_billing_provider('${owner}', 'cus-test', null, (select checkout_attempt from memberships where user_id='${owner}'));`;
+const setupAttempt = `(select checkout_attempt from memberships where user_id='${owner}')`;
+const setupVersion = `(select version from memberships where user_id='${owner}')`;
+const claimSetup = (version = setupVersion) => `select public.claim_billing_setup('${owner}', ${setupAttempt}, 'cycle-1', 4, ${version});`;
+const resolveSetup = (customer = 'cus-test', cycle = 'cycle-1', payments = 4, attempt = setupAttempt) =>
+  `select public.resolve_billing_setup('${owner}', ${attempt}, '${cycle}', ${payments}, '${customer}', 'sched-test', 'sub-test');`;
+
+test('setup creation is claimed once and an expired replay can only recover its outcome', { skip }, () => {
+  const rows = sql(`begin; ${setupFixture} ${claimSetup()}
+    update memberships set checkout_expires_at=clock_timestamp()-interval '1 second' where user_id='${owner}';
+    ${claimSetup()} rollback;`).split('\n').map(JSON.parse);
+  assert.equal(rows.at(-2).claimed, true);
+  assert.equal(rows.at(-1).claimed, false);
+  assert.equal(rows.at(-1).row.checkout_setup_pending, true);
+  assert.equal(rows.at(-1).row.checkout_cycle_id, 'cycle-1');
+  assert.equal(rows.at(-1).row.checkout_payment_count, 4);
+});
+
+test('uncertain remote creation blocks replacement and deletion even after the short lease expires', { skip }, () => {
+  for (const operation of [`select public.reserve_billing_checkout('${owner}');`, `select public.mark_billing_deleting('${owner}');`]) {
+    const result = query(`begin; ${setupFixture} ${claimSetup()}
+      update memberships set checkout_expires_at=clock_timestamp()-interval '1 day' where user_id='${owner}';
+      ${operation} commit;`);
+    assert.notEqual(result.status, 0);
+    assert.match(result.stderr, /outcome is unresolved/);
+  }
+});
+
+test('verified existing schedule resolution survives expiry and an identical retry changes nothing', { skip }, () => {
+  const rows = sql(`begin; ${setupFixture} ${claimSetup()}
+    update memberships set checkout_expires_at=clock_timestamp()-interval '2 days' where user_id='${owner}';
+    ${resolveSetup()} ${resolveSetup()}
+    select public.mark_billing_deleting('${owner}'); rollback;`).split('\n').map(JSON.parse);
+  const resolved = rows.at(-3);
+  assert.equal(resolved.stripe_schedule_id, 'sched-test');
+  assert.equal(resolved.stripe_subscription_id, 'sub-test');
+  assert.equal(resolved.checkout_setup_pending, false);
+  assert.equal(resolved.checkout_expires_at, null);
+  assert.deepEqual(rows.at(-2), resolved);
+  assert.equal(rows.at(-1).deleting, true);
+});
+
+test('setup resolution refuses a changed customer, attempt, cycle or payment count', { skip }, () => {
+  for (const operation of [resolveSetup('cus-other'), resolveSetup('cus-test', 'cycle-other'),
+    resolveSetup('cus-test', 'cycle-1', 3), resolveSetup('cus-test', 'cycle-1', 4, 'gen_random_uuid()')]) {
+    const result = query(`begin; ${setupFixture} ${claimSetup()} ${operation} commit;`);
+    assert.notEqual(result.status, 0);
+    assert.match(result.stderr, /identity or terms changed/);
+  }
+});
+
+test('a stale ledger version or an expired unclaimed attempt cannot authorize remote creation', { skip }, () => {
+  const row = JSON.parse(sql(`begin; ${setupFixture} ${claimSetup(0)} rollback;`).split('\n').at(-1));
+  assert.equal(row.claimed, false);
+  assert.equal(row.row.checkout_setup_pending, false);
+  const expired = query(`begin; ${setupFixture}
+    update memberships set checkout_expires_at=clock_timestamp()-interval '1 second' where user_id='${owner}';
+    ${claimSetup()} commit;`);
+  assert.notEqual(expired.status, 0);
+  assert.match(expired.stderr, /changed or expired/);
+});
+
+test('setup claim and resolution respect an existing deletion barrier', { skip }, () => {
+  for (const operation of [claimSetup(), resolveSetup()]) {
+    const result = query(`begin; ${setupFixture} ${claimSetup()}
+      update memberships set deleting=true where user_id='${owner}'; ${operation} commit;`);
+    assert.notEqual(result.status, 0);
+    assert.match(result.stderr, /deletion is in progress/);
+  }
+});
+
+test('concurrent setup claimants receive one remote-create authorization', { skip }, async () => {
+  sql(setupFixture);
+  try {
+    const version = Number(sql(`select version from memberships where user_id='${owner}';`));
+    const results = await Promise.all([race(claimSetup(version)), race(claimSetup(version))]);
+    assert.equal(results.filter(r => r.claimed).length, 1);
+    assert.equal(results.filter(r => !r.claimed).length, 1);
+    assert.equal(sql(`select checkout_setup_pending from memberships where user_id='${owner}';`), 't');
+  } finally { sql(`delete from auth.users where id in ('${owner}', '${another}');`); }
+});
+
+test('setup recovery RPCs are service-only and durable terms cannot be incomplete', { skip }, () => {
+  const rows = sql(`
+    select has_function_privilege('anon','public.claim_billing_setup(uuid,uuid,text,integer,bigint)','execute');
+    select has_function_privilege('authenticated','public.resolve_billing_setup(uuid,uuid,text,integer,text,text,text)','execute');
+    select has_function_privilege('service_role','public.resolve_billing_setup(uuid,uuid,text,integer,text,text,text)','execute');
+  `).split('\n');
+  assert.deepEqual(rows, ['f', 'f', 't']);
+  const bad = query(`begin; ${setupFixture}
+    update memberships set checkout_setup_pending=true, checkout_setup_started_at=clock_timestamp(), checkout_cycle_id='cycle-1' where user_id='${owner}'; commit;`);
+  assert.notEqual(bad.status, 0);
+  assert.match(bad.stderr, /billing_setup_terms/);
+});
 
 test('membership creation is idempotent and gives no purchase or grant', { skip }, () => {
   const rows = sql(`begin; ${fixture} ${ensure()} ${ensure()} rollback;`).split('\n').map(JSON.parse);

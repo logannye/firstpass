@@ -17,7 +17,8 @@ function list(rows) {
 }
 export function fixture() {
   const f = {
-    row: { user_id: USER, version: 0, state: emptyBillingState(), stripe_customer_id: 'cus_fixture', stripe_subscription_id: null, checkout_attempt: ATTEMPT, checkout_expires_at: iso(T + 3600000), deleting: false },
+    row: { user_id: USER, version: 0, state: emptyBillingState(), stripe_customer_id: 'cus_fixture', stripe_subscription_id: null, checkout_attempt: ATTEMPT, checkout_expires_at: iso(T + 3600000), deleting: false,
+      checkout_setup_pending: false, checkout_setup_started_at: null, checkout_cycle_id: null, checkout_payment_count: null, stripe_schedule_id: null },
     calls: [], events: new Set(), schedules: [], subscriptions: [], openInvoices: [], sessions: [], invoices: new Map(),
     price: { id: 'price_fixture', livemode: false, active: true, currency: 'usd', unit_amount: 1500, type: 'recurring', recurring: { interval: 'month', interval_count: 1, usage_type: 'licensed' }, billing_scheme: 'per_unit' },
     setup: { id: 'seti_fixture', livemode: false, status: 'succeeded', customer: 'cus_fixture', payment_method: 'pm_fixture', metadata: { user_id: USER, cycle_id: CYCLE, checkout_attempt: ATTEMPT } },
@@ -47,18 +48,43 @@ export function fixture() {
         return { data: { applied: true, duplicate: false, row: clone(f.row) } };
       }
       if (name === 'mark_billing_deleting') {
+        if (f.row.checkout_setup_pending) return { error: new Error('setup unresolved') };
         if (Date.parse(f.row.checkout_expires_at) > Date.now()) return { error: new Error('checkout pending') };
         f.row.deleting = true;
       } else {
         if (f.row.deleting) return { error: new Error('deleting') };
+        if (name === 'reserve_billing_checkout' && f.row.checkout_setup_pending) return { error: new Error('setup unresolved') };
         if (name === 'reserve_billing_checkout' && !(Date.parse(f.row.checkout_expires_at) > Date.now())) {
           f.row.checkout_attempt = randomUUID(); f.row.checkout_expires_at = iso(Date.now() + 3600000);
+          f.row.checkout_setup_started_at = null; f.row.checkout_cycle_id = null; f.row.checkout_payment_count = null; f.row.stripe_schedule_id = null;
         }
         if (name === 'begin_billing_setup' && (args.p_attempt !== f.row.checkout_attempt || (!f.row.stripe_subscription_id && !(Date.parse(f.row.checkout_expires_at) > Date.now())))) return { error: new Error('invalid attempt') };
         if (name === 'link_billing_provider') {
           if (args.p_attempt !== f.row.checkout_attempt) return { error: new Error('invalid attempt') };
           if (args.p_customer_id) f.row.stripe_customer_id = args.p_customer_id;
           if (args.p_subscription_id) { f.row.stripe_subscription_id = args.p_subscription_id; f.row.checkout_expires_at = null; }
+        }
+        if (name === 'claim_billing_setup') {
+          if (args.p_attempt !== f.row.checkout_attempt) return { error: new Error('invalid attempt') };
+          if (f.row.checkout_setup_started_at) {
+            if (args.p_cycle_id !== f.row.checkout_cycle_id || args.p_payments !== f.row.checkout_payment_count) return { error: new Error('terms changed') };
+            return { data: { claimed: false, row: clone(f.row) } };
+          }
+          if (!(Date.parse(f.row.checkout_expires_at) > Date.now())) return { error: new Error('expired') };
+          if (args.p_expected_version !== f.row.version) return { data: { claimed: false, row: clone(f.row) } };
+          f.row.checkout_setup_pending = true; f.row.checkout_setup_started_at = iso(Date.now());
+          f.row.checkout_cycle_id = args.p_cycle_id; f.row.checkout_payment_count = args.p_payments; f.row.version++;
+          return { data: { claimed: true, row: clone(f.row) } };
+        }
+        if (name === 'resolve_billing_setup') {
+          if (args.p_attempt !== f.row.checkout_attempt || args.p_customer_id !== f.row.stripe_customer_id ||
+              args.p_cycle_id !== f.row.checkout_cycle_id || args.p_payments !== f.row.checkout_payment_count || !f.row.checkout_setup_started_at) return { error: new Error('invalid setup identity') };
+          if (!f.row.checkout_setup_pending) {
+            if (args.p_schedule_id === f.row.stripe_schedule_id && args.p_subscription_id === f.row.stripe_subscription_id) return { data: clone(f.row) };
+            return { error: new Error('already resolved') };
+          }
+          f.row.stripe_schedule_id = args.p_schedule_id; f.row.stripe_subscription_id = args.p_subscription_id;
+          f.row.checkout_setup_pending = false; f.row.checkout_expires_at = null;
         }
       }
       f.row.version++;
@@ -78,6 +104,13 @@ export function fixture() {
         const existing = f.schedules.find(s => s.key === options.idempotencyKey);
         if (existing) return clone(existing);
         const schedule = { ...clone(args), id: 'sub_sched_fixture', livemode: false, status: 'active', subscription: 'sub_fixture', key: options.idempotencyKey };
+        for (const phase of schedule.phases) {
+          const start = new Date(T), end = new Date(T);
+          end.setUTCDate(1); end.setUTCMonth(end.getUTCMonth() + phase.duration.interval_count);
+          const last = new Date(Date.UTC(end.getUTCFullYear(), end.getUTCMonth() + 1, 0)).getUTCDate();
+          end.setUTCDate(Math.min(start.getUTCDate(), last));
+          phase.start_date = T / 1000; phase.end_date = end.getTime() / 1000;
+        }
         f.schedules.push(schedule); return clone(schedule);
       }),
       cancel: call('schedules.cancel', async id => { if (f.failCancellation) throw new Error('cancel failed'); f.schedules.find(s => s.id === id).status = 'canceled'; return { id, status: 'canceled' }; }),
