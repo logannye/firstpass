@@ -2,7 +2,7 @@
 // Stripe credentials, real accounts, or production settings.
 import { test, before } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { spawn, spawnSync } from 'node:child_process';
 
 const database = process.env.FIRSTPASS_BILLING_TEST_DATABASE_URL;
@@ -35,15 +35,18 @@ function race(input) {
 
 before(() => {
   if (!database) return;
-  const migration = readFileSync(new URL('../../supabase/migrations/20261114020000_billing_ledger.sql', import.meta.url), 'utf8');
   sql(`
     do $$ begin create role anon; exception when duplicate_object then null; end $$;
     do $$ begin create role authenticated; exception when duplicate_object then null; end $$;
     do $$ begin create role service_role bypassrls; exception when duplicate_object then null; end $$;
     create schema auth;
     create table auth.users (id uuid primary key);
+    create function auth.uid() returns uuid language sql stable as $$ select null::uuid $$;
   `);
-  sql(migration);
+  const directory = new URL('../../supabase/migrations/', import.meta.url);
+  for (const name of readdirSync(directory).filter((name) => name.endsWith('.sql')).sort()) {
+    sql(readFileSync(new URL(name, directory), 'utf8'));
+  }
 });
 
 const owner = '00000000-0000-4000-8000-000000000011';
@@ -235,5 +238,87 @@ test('concurrent different events cannot overwrite each other with the same vers
     assert.equal(results.filter((r) => !r.applied && !r.duplicate).length, 1);
     assert.equal(sql(`select version from memberships where user_id = '${owner}';`), '1');
     assert.equal(sql(`select count(*) from billing_events where user_id = '${owner}';`), '1');
+  } finally { sql(`delete from auth.users where id in ('${owner}', '${another}');`); }
+});
+
+const itemIds = (size) => `array(select 'q' || n from generate_series(1, ${size}) n)`;
+const study = (size = 40, id = owner) => `select public.create_study_block_atomic('${id}', ${size}, ${size * 90}, ${itemIds(size)}, 100);`;
+const history = `insert into blocks(user_id, size, seconds, item_ids, status, started_at)
+  select '${owner}', 40, 3600, ${itemIds(40)}, 'abandoned', clock_timestamp() - interval '1 day'
+  from generate_series(1, 2);`;
+
+test('weekly insertion serves a whole block below the threshold, then refuses after abandonment', { skip }, () => {
+  const rows = sql(`begin; ${fixture} ${history} ${study()}
+    update blocks set status = 'abandoned' where user_id = '${owner}';
+    ${study()} select sum(size) from blocks where user_id = '${owner}'; rollback;`).split('\n');
+  assert.equal(JSON.parse(rows[0]).allowed, true);
+  assert.ok(JSON.parse(rows[0]).block.id);
+  const refused = JSON.parse(rows[1]);
+  assert.equal(refused.allowed, false);
+  assert.equal(refused.served, 120);
+  assert.ok(Date.parse(refused.retryAt) > Date.now());
+  assert.equal(rows[2], '120', 'refused attempts do not insert another block');
+});
+
+test('weekly insertion ignores expired rows and other accounts, and uses the earliest sufficient expiry', { skip }, () => {
+  const rows = sql(`begin; ${fixture} ${history}
+    update blocks set started_at = clock_timestamp() - interval '8 days';
+    ${study(40, another)} ${study()} rollback;`).split('\n').map(JSON.parse);
+  assert.equal(rows[0].allowed, true);
+  assert.equal(rows[1].allowed, true);
+  const retry = JSON.parse(sql(`begin; ${fixture}
+    insert into blocks(user_id,size,seconds,item_ids,status,started_at) values
+      ('${owner}',40,3600,${itemIds(40)},'ended',clock_timestamp() - interval '6 days'),
+      ('${owner}',40,3600,${itemIds(40)},'abandoned',clock_timestamp() - interval '3 days'),
+      ('${owner}',40,3600,${itemIds(40)},'ended',clock_timestamp() - interval '1 day'),
+      ('${owner}',20,1800,${itemIds(20)},'ended',clock_timestamp() - interval '1 day');
+    ${study()} rollback;`));
+  assert.equal(retry.served, 140);
+  assert.ok(Math.abs(Date.parse(retry.retryAt) - (Date.now() + 4 * 86400000)) < 5000);
+});
+
+test('weekly insertion validates size, time, item count and item identities', { skip }, () => {
+  for (const args of [
+    `10, 900, ${itemIds(9)}, 100`,
+    `10, 0, ${itemIds(10)}, 100`,
+    `11, 990, ${itemIds(11)}, 100`,
+    `10, 900, array_fill('q1'::text, array[10]), 100`,
+    `10, 900, ${itemIds(10)}, 0`,
+  ]) {
+    const result = query(`begin; ${fixture} select public.create_study_block_atomic('${owner}', ${args}); rollback;`);
+    assert.notEqual(result.status, 0);
+    assert.match(result.stderr, /invalid study block/);
+  }
+});
+
+test('weekly insertion RPC is server-only', { skip }, () => {
+  const signature = 'public.create_study_block_atomic(uuid,integer,integer,text[],integer)';
+  assert.deepEqual(sql(`select has_function_privilege('anon','${signature}','execute');
+    select has_function_privilege('authenticated','${signature}','execute');
+    select has_function_privilege('service_role','${signature}','execute');`).split('\n'), ['f', 'f', 't']);
+});
+
+test('a delayed concurrent request rechecks allowance after the first block is abandoned', { skip }, async () => {
+  sql(`${fixture} ${history}`);
+  try {
+    const firstRequest = race(`begin;
+      set application_name = 'firstpass-weekly-race';
+      ${study()}
+      update blocks set status = 'abandoned' where user_id = '${owner}';
+      select pg_sleep(1.2); commit;`);
+    let waiting = false;
+    for (let attempt = 0; attempt < 60; attempt++) {
+      if (sql(`select exists(select 1 from pg_stat_activity where application_name = 'firstpass-weekly-race' and wait_event = 'PgSleep');`) === 't') {
+        waiting = true;
+        break;
+      }
+      await new Promise((resolve) => setTimeout(resolve, 20));
+    }
+    assert.equal(waiting, true, 'the first request holds the shared user lock');
+    const [firstResult, delayed] = await Promise.all([firstRequest, race(study())]);
+    assert.equal(firstResult.allowed, true);
+    assert.equal(delayed.allowed, false);
+    assert.equal(delayed.served, 120);
+    assert.equal(sql(`select sum(size) from blocks where user_id = '${owner}';`), '120');
   } finally { sql(`delete from auth.users where id in ('${owner}', '${another}');`); }
 });
