@@ -18,15 +18,15 @@ handler was used to manufacture access.
 | Observation | Result |
 | --- | --- |
 | Hosted Checkout currency and total | EUR 14.15, including EUR 2.36 VAT |
-| Displayed conversion | 1 USD = 0.9434 EUR; the converted customer price included Stripe's conversion fee |
+| Displayed conversion | 1 USD = 0.9434 EUR; Stripe documents that its conversion fee is included in the converted rate |
 | Provider invoice accounting | USD 15.00 total/paid, including USD 2.50 tax |
 | PaymentIntent and Charge | USD 15.00 accounting; separate EUR 14.15 `presentment_details` |
 | Purchase/ledger identities | One completed Checkout, one subscription, one paid invoice, one ledger invoice |
-| Finite mandate | Current production invoice/payment validators and durable cap verification passed |
+| Finite mandate | Application invoice/payment validators and durable cap verification passed |
 | Access | Full access through `2026-12-14T22:41:19Z`; three payments remain |
 
 The browser showed France as the billing country and left Link saving unchecked.
-The owner also verified the paid dashboard; its screenshot is retained as local
+The browser verification showed full access; its screenshot is retained as local
 review evidence, not committed personal/provider data. The USD tax and EUR VAT
 figures use different currencies and must not be compared as identical amounts.
 The finite subscription bound before stopping was `2027-03-14T22:41:19Z`.
