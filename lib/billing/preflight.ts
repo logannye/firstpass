@@ -48,7 +48,9 @@ function report(checks: Check[], config: PreflightConfig, launchState: Preflight
     { name: 'runtime_cancellation_approval_policy', status: 'manual' },
     { name: 'revenue_recovery_settings', status: 'manual' },
     { name: 'stop_and_resume_rehearsal', status: 'manual' },
-    { name: 'reconciliation_alert_monitoring', status: 'manual' });
+    // Reconciliation and recovery remain operational requirements. Notification
+    // setup and delivery are a separate owner-deferred release decision.
+    { name: 'reconciliation_recovery_operations', status: 'manual' });
   if (config.integration === 'managed_payments') checks.push(
     { name: 'managed_payments_activation', status: 'manual' },
     { name: 'cap_recovery_runtime', status: 'manual' },
