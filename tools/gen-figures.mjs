@@ -1235,6 +1235,208 @@ function followUp() {
 }
 
 // ---------------------------------------------------------------------------
+// Fourth set (q578 onward).
+// ---------------------------------------------------------------------------
+// A rhythm strip at twice the size of strip(), 8 px to the millimetre, for a
+// tracing whose point is the shape of one complex.
+function stripLarge(seconds, signal, note) {
+  const mm = 8, rows = 24, w = seconds * 25 * mm + 2, h = rows * mm + 2 + 22, base = 16 * mm + 1;
+  const out = [];
+  for (let x = 0; x <= seconds * 25; x++) out.push(line(1 + x * mm, 1, 1 + x * mm, 1 + rows * mm, { stroke: x % 5 ? '#f3c4c4' : '#e08a8a', w: x % 5 ? 0.5 : 1 }));
+  for (let y = 0; y <= rows; y++) out.push(line(1, 1 + y * mm, 1 + seconds * 25 * mm, 1 + y * mm, { stroke: y % 5 ? '#f3c4c4' : '#e08a8a', w: y % 5 ? 0.5 : 1 }));
+  const pts = [];
+  for (let t = 0; t <= seconds; t += 0.002) pts.push([1 + t * 25 * mm, base - signal(t) * 10 * mm]);
+  out.push(path(pts, { w: 1.8 }), text(4, h - 6, note, { anchor: 'start', size: 12 }));
+  return doc(w, h, out);
+}
+
+// Sinus rhythm at 72 per minute. Each P wave runs straight into a slow, slurred
+// upstroke that then steepens into the R wave, so the interval from the start
+// of the P wave to the start of the QRS complex is 0.10 s and the complex is
+// 0.12 s wide.
+function ecgPreexcitation() {
+  const beat = (t, t0) => {
+    const u = t - (t0 + 0.10), r = t0 + 0.172;
+    // A straight shallow ramp for 0.05 s, then the steep upstroke: the corner between them is the point of the strip.
+    const slur = u < 0 ? 0 : u < 0.05 ? 0.25 * (u / 0.05) : 0.25 * Math.exp(-(u - 0.05) / 0.01);
+    return bump(t, t0 + 0.05, 0.14, 0.02) + slur + bump(t, r, 0.85, 0.009) + bump(t, r + 0.028, -0.22, 0.01) + bump(t, r + 0.21, 0.2, 0.04);
+  };
+  return stripLarge(3.2, (s) => {
+    let v = 0;
+    for (let i = 0; i < 4; i++) v += beat(s, 0.1 + 0.83 * i);
+    return v;
+  }, '25 mm/s, 10 mm/mV');
+}
+
+// Left ventricular, aortic and left atrial pressures through one cardiac
+// cycle. The four lettered dots are the four crossings: ventricular pressure
+// rising above atrial, then above aortic, then falling below aortic, then
+// below atrial.
+function cardiacCycle() {
+  const ax = axes({ x: { min: 0, max: 0.9, ticks: range(0, 0.8, 0.2) }, y: { min: 0, max: 140, ticks: range(0, 140, 20) },
+    xLabel: 'Time (seconds)', yLabel: 'Pressure (mm Hg)' });
+  const d = 0.08;
+  const lv = [[-0.08, 6], [0, 6], [0.03, 8], [0.05, 10], [0.075, 40], [0.10, 80], [0.14, 104], [0.20, 118], [0.26, 120], [0.32, 112], [0.38, 98],
+    [0.41, 60], [0.44, 24], [0.455, 12], [0.475, 6], [0.50, 4], [0.56, 4], [0.66, 5], [0.76, 6], [0.82, 6]];
+  const ao = [[-0.08, 88], [0, 84], [0.05, 82], [0.10, 80], [0.14, 103], [0.20, 117], [0.26, 119], [0.32, 111], [0.38, 98], [0.395, 93], [0.415, 99],
+    [0.46, 96], [0.56, 91], [0.66, 87], [0.76, 83], [0.82, 81]];
+  const la = [[-0.08, 6], [-0.03, 7], [0.01, 10], [0.05, 10], [0.08, 7], [0.12, 5], [0.20, 6], [0.30, 8], [0.40, 11], [0.455, 12], [0.48, 7], [0.51, 5], [0.56, 5],
+    [0.66, 6], [0.76, 7], [0.82, 7]];
+  const px = (pts) => pts.map(([t, p]) => [ax.tx(t + d), ax.ty(p)]);
+  const out = [...ax.frame, stroke(splineD(px(la)), { w: 1.8, dash: '2 4' }), stroke(splineD(px(ao)), { w: 2, dash: '7 5' }), stroke(splineD(px(lv)), { w: 2.2 }),
+    key(ax.tx(0.6), ax.ty(134), [['Left ventricle', null], ['Aorta', '7 5'], ['Left atrium', '2 4']])];
+  for (const [s, t, p, dx, dy] of [['A', 0.05, 10, -9, -15], ['B', 0.10, 80, 17, 20], ['C', 0.38, 98, 4, -14], ['D', 0.455, 12, 17, -6]]) {
+    out.push(dot(ax.tx(t + d), ax.ty(p), 4.5), letter(ax.tx(t + d) + dx, ax.ty(p) + dy, s));
+  }
+  return doc(520, 360, out);
+}
+
+// Minute ventilation against arterial carbon dioxide tension, before and after
+// a drug: the second line starts at a higher tension and is half as steep.
+function ventilationResponse() {
+  const ax = axes({ x: { min: 35, max: 60, ticks: range(35, 60, 5) }, y: { min: 0, max: 50, ticks: range(0, 50, 10) },
+    xLabel: 'Arterial PCO₂ (mm Hg)', yLabel: 'Minute ventilation (L/min)' });
+  const seg = (x1, y1, x2, y2, dash) => line(ax.tx(x1), ax.ty(y1), ax.tx(x2), ax.ty(y2), { w: 2.2, dash });
+  return doc(520, 360, [...ax.frame, seg(38, 5, 52, 47), seg(44, 4, 60, 28, '7 5'),
+    key(ax.tx(36.5), ax.ty(46), [['Before the drug', null], ['After the drug', '7 5']])]);
+}
+
+// The right groin from the front: the inguinal ligament between its two bony
+// attachments, with a nerve, an artery and a vein passing beneath it, each
+// named at its lower end. Six lettered sites are all drawn alike, as a dot
+// with its letter: two above the ligament and four below it, beside and
+// between the three structures.
+function groinRegion() {
+  const W = 560, H = 410, out = [];
+  const P = (s) => [80 + 380 * s, 90 + 210 * s];
+  const cols = { nerve: P(0.40), artery: P(0.53), vein: P(0.66) };
+  // Structures that pass under the ligament, drawn first so the ligament covers their upper ends.
+  // The white lumen runs a little past the wall so that each vessel is open at its cut end.
+  const down = ([x, y], w, colour, extra = 0) => stroke(`M${n(x)} ${n(y + 1)}L${n(x)} ${n(y + 118 + extra)}`, { w, stroke: colour, cap: 'butt' });
+  out.push(down(cols.nerve, 7, '#777'), down(cols.artery, 24, '#000'), down(cols.vein, 27, '#000'), down(cols.artery, 12, '#fff', 2), down(cols.vein, 22, '#fff', 2));
+  for (const [k, s] of [['nerve', 'Nerve'], ['artery', 'Artery'], ['vein', 'Vein']]) out.push(text(cols[k][0], cols[k][1] + 136, s, { size: 12 }));
+  // The ligament and its attachments.
+  const [x1, y1] = P(0), [x2, y2] = P(1);
+  out.push(line(x1, y1, x2, y2, { w: 15 }), line(x1, y1, x2, y2, { w: 12, stroke: '#c8c8c8' }));
+  out.push(circle(x1, y1, 9, { fill: '#fff', w: 2 }), circle(x2, y2, 9, { fill: '#fff', w: 2 }));
+  out.push(text(x1 - 10, y1 - 34, 'Anterior superior', { anchor: 'start', size: 12 }), text(x1 - 10, y1 - 19, 'iliac spine', { anchor: 'start', size: 12 }),
+    text(x2 + 4, y2 + 28, 'Pubic tubercle', { size: 12 }));
+  const [lx, ly] = P(0.12);
+  out.push(line(lx - 4, ly + 9, lx - 22, ly + 40, { w: 1 }), text(lx - 26, ly + 55, 'Inguinal ligament', { size: 12 }));
+  // Four sites just below the ligament, from lateral to medial.
+  for (const [s, c] of [[0.325, 'B'], [0.455, 'C'], [0.593, 'D'], [0.755, 'E']]) {
+    const [x, y] = P(s);
+    out.push(dot(x, y + 27, 4), letter(x, y + 52, c));
+  }
+  // Two sites above the ligament: over its middle and over its medial end.
+  for (const [s, c] of [[0.5, 'A'], [0.9, 'F']]) {
+    const [x, y] = P(s);
+    out.push(dot(x + 14.5, y - 26, 4), letter(x + 14.5, y - 37, c));
+  }
+  out.push(text(34, H - 14, 'Lateral', { size: 12 }), text(W - 34, H - 14, 'Medial', { size: 12 }));
+  return doc(W, H, out);
+}
+
+// Adrenal steroid synthesis as a grid: mineralocorticoids down the left,
+// glucocorticoids down the middle, androgens down the right. Every steroid is
+// named in a box. Five enzymes are lettered; an enzyme that acts in two
+// columns carries its letter on both arrows.
+function steroidSynthesis() {
+  const W = 640, H = 430, out = [], cx = [115, 320, 525], cy = [34, 104, 174, 244, 314, 384], half = {};
+  const box = (id, c, r, s) => {
+    const bw = s.length * 6.7 + 16;
+    half[id] = [cx[c], cy[r], bw / 2];
+    out.push(rounded(cx[c] - bw / 2, cy[r] - 14, bw, 28, 6), text(cx[c], cy[r] + 4, s, { size: 12 }));
+  };
+  box('chol', 0, 0, 'Cholesterol');
+  box('preg', 0, 1, 'Pregnenolone'); box('17preg', 1, 1, '17-Hydroxypregnenolone'); box('dhea', 2, 1, 'Dehydroepiandrosterone');
+  box('prog', 0, 2, 'Progesterone'); box('17prog', 1, 2, '17-Hydroxyprogesterone'); box('andro', 2, 2, 'Androstenedione');
+  box('doc', 0, 3, '11-Deoxycorticosterone'); box('dcort', 1, 3, '11-Deoxycortisol'); box('testo', 2, 3, 'Testosterone');
+  box('cortico', 0, 4, 'Corticosterone'); box('cortisol', 1, 4, 'Cortisol');
+  box('aldo', 0, 5, 'Aldosterone');
+  const down = (a, b, s) => {
+    const [x, y] = half[a], [, y2] = half[b];
+    out.push(arrow(x, y + 16, x, y2 - 16));
+    if (s) out.push(letter(x + 16, (y + y2) / 2 + 6, s));
+  };
+  const across = (a, b, s) => {
+    const [x, y, h] = half[a], [x2, , h2] = half[b];
+    out.push(arrow(x + h + 3, y, x2 - h2 - 3, y));
+    if (s) out.push(letter((x + h + x2 - h2) / 2 - 2, y - 8, s));
+  };
+  down('chol', 'preg', 'A');
+  across('preg', '17preg', 'B'); across('prog', '17prog', 'B');
+  across('17preg', 'dhea'); across('17prog', 'andro');
+  down('preg', 'prog'); down('17preg', '17prog'); down('dhea', 'andro');
+  down('prog', 'doc', 'C'); down('17prog', 'dcort', 'C'); down('andro', 'testo');
+  down('doc', 'cortico', 'D'); down('dcort', 'cortisol', 'D');
+  down('cortico', 'aldo', 'E');
+  return doc(W, H, out);
+}
+
+// Arterial pressure and heart rate before, during and after a 5-minute
+// infusion: systolic pressure barely changes, diastolic pressure falls by
+// about 25 mm Hg, and heart rate rises by about 45 per minute.
+function infusionResponse() {
+  const w = 540, h = 420, left = 74, pw = 440, top = 56, panelH = 130, gap = 46;
+  const tx = (t) => left + t / 10 * pw;
+  const step = (t, a, b) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x); };
+  const during = (t) => step(t, 3, 4.4) - step(t, 8, 9.6);
+  const out = [];
+  const panel = (i, lo, hi, ticks, label, series) => {
+    const y0 = top + i * (panelH + gap), ty = (v) => y0 + (hi - v) / (hi - lo) * panelH;
+    out.push(line(left, y0, left, y0 + panelH), line(left, y0 + panelH, left + pw, y0 + panelH));
+    for (const v of ticks) out.push(line(left - 5, ty(v), left, ty(v), { w: 1 }), text(left - 9, ty(v) + 4, v, { anchor: 'end' }));
+    for (const t of range(0, 10, 2)) out.push(line(tx(t), y0 + panelH, tx(t), y0 + panelH + 5, { w: 1 }), text(tx(t), y0 + panelH + 19, t));
+    out.push(text(18, y0 + panelH / 2, label, { rotate: -90 }));
+    for (const [fn, name] of series) {
+      out.push(path(range(0, 500, 1).map((k) => [tx(k / 50), ty(fn(k / 50))]), { w: 2 }));
+      if (name) out.push(text(tx(0.25), ty(fn(0)) - 7, name, { anchor: 'start', size: 12 }));
+    }
+  };
+  panel(0, 40, 140, range(40, 140, 20), 'Blood pressure (mm Hg)', [[(t) => 120 - 2 * during(t), 'Systolic'], [(t) => 80 - 26 * during(t), 'Diastolic']]);
+  panel(1, 40, 140, range(40, 140, 20), 'Heart rate (/min)', [[(t) => 70 + 46 * during(t), null]]);
+  out.push(rect(tx(3), top - 30, tx(8) - tx(3), 9, { fill: '#000' }), text((tx(3) + tx(8)) / 2, top - 37, 'Infusion of drug X', { size: 12 }));
+  out.push(text(left + pw / 2, h - 10, 'Time (minutes)'));
+  return doc(w, h, out);
+}
+
+// A child's temperature twice a day for five days: high for three and a half
+// days, then normal. An arrow marks the first day the temperature is normal.
+function temperatureChart() {
+  const ax = axes({ x: { min: 0.5, max: 5.5, ticks: range(1, 5, 1) }, y: { min: 36, max: 41, ticks: range(36, 41, 1) },
+    xLabel: 'Day of illness', yLabel: 'Temperature (°C)' });
+  const temps = [[1, 39.6], [1.5, 40.1], [2, 39.8], [2.5, 40.2], [3, 39.7], [3.5, 39.5], [4, 37.2], [4.5, 37.0], [5, 36.9]];
+  const pts = temps.map(([d, t]) => [ax.tx(d), ax.ty(t)]);
+  return doc(520, 360, [...ax.frame, path(pts, { w: 2 }), ...pts.map(([x, y]) => dot(x, y, 4)),
+    arrow(ax.tx(4), ax.ty(38.9), ax.tx(4), ax.ty(37.45)), text(ax.tx(4) + 8, ax.ty(39.05), 'Rash first seen', { anchor: 'start', size: 12 })]);
+}
+
+// Four targets with ten marks each: close together at the centre, close
+// together away from the centre, spread widely about the centre, and spread
+// widely away from the centre.
+function targets() {
+  const W = 430, H = 470, out = [], u = random(60031), g = gaussian(u);
+  const draw = (s, cx, cy, sd, ox, oy) => {
+    for (const r of [78, 52, 26]) out.push(circle(cx, cy, r, { w: 1.2 }));
+    out.push(line(cx - 6, cy, cx + 6, cy, { w: 1 }), line(cx, cy - 6, cx, cy + 6, { w: 1 }));
+    // An off-centre pattern is redrawn until no mark sits on the bull's-eye.
+    let marks;
+    do {
+      marks = [];
+      while (marks.length < 10) { const x = g() * sd, y = g() * sd; if (Math.hypot(x, y) < 2.2 * sd) marks.push([x, y]); }
+      const mx = marks.reduce((a, m) => a + m[0], 0) / 10, my = marks.reduce((a, m) => a + m[1], 0) / 10;
+      marks = marks.map(([x, y]) => [cx + ox + x - mx, cy + oy + y - my]);
+    } while ((ox || oy) && marks.some(([x, y]) => Math.hypot(x - cx, y - cy) < 16));
+    for (const [x, y] of marks) out.push(dot(x, y, 3.5));
+    out.push(letter(cx, cy + 104, s));
+  };
+  draw('A', 112, 100, 8, 0, 0); draw('B', 318, 100, 8, 34, -30);
+  draw('C', 112, 330, 27, 0, 0); draw('D', 318, 330, 21, -28, 26);
+  return doc(W, H, out);
+}
+
+// ---------------------------------------------------------------------------
 // The figures, by the item that shows them. The file name says what kind of
 // figure it is and never what it shows.
 // ---------------------------------------------------------------------------
@@ -1294,6 +1496,14 @@ export const FIGURES = {
   'q551-thyroid-follicle.svg': thyroidFollicle,
   'q559-cell-cycle.svg': cellCycle,
   'q560-follow-up.svg': followUp,
+  'q578-rhythm-strip.svg': ecgPreexcitation,
+  'q581-cardiac-pressures.svg': cardiacCycle,
+  'q584-ventilation-response.svg': ventilationResponse,
+  'q587-groin-region.svg': groinRegion,
+  'q591-steroid-synthesis.svg': steroidSynthesis,
+  'q597-infusion-response.svg': infusionResponse,
+  'q599-temperature-chart.svg': temperatureChart,
+  'q600-targets.svg': targets,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

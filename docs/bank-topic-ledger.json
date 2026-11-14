@@ -4510,5 +4510,325 @@
   "diagnosis": "Advance directive discussion",
   "concept": "Affirm the family, explain naming one spokesperson",
   "asks": "communication"
+ },
+ {
+  "id": "q565",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Serum creatinine in old age",
+  "concept": "Less muscle makes less creatinine, hiding the fall in filtration",
+  "asks": "cause"
+ },
+ {
+  "id": "q566",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hemolytic uremic syndrome after bloody diarrhea",
+  "concept": "Fragmented red cells, low platelets, kidney injury, normal clotting times",
+  "asks": "cause"
+ },
+ {
+  "id": "q567",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Leukocyte adhesion deficiency type 1",
+  "concept": "No CD18: neutrophils cannot bind firmly to endothelium",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q568",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anemia of chronic kidney disease",
+  "concept": "Erythropoietin comes from peritubular interstitial cells",
+  "asks": "structure"
+ },
+ {
+  "id": "q569",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron deficiency after gastric bypass",
+  "concept": "Iron is absorbed mainly in the duodenum, which the bypass excludes",
+  "asks": "structure"
+ },
+ {
+  "id": "q570",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypertensive crisis on phenelzine",
+  "concept": "Dietary amine releases stored norepinephrine",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q571",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic subdural hematoma",
+  "concept": "Torn bridging cortical veins",
+  "asks": "structure"
+ },
+ {
+  "id": "q572",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Borderline personality disorder",
+  "concept": "Unstable relationships, self-harm, emptiness, idealizing and devaluing",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q573",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Medulloblastoma",
+  "concept": "Midline cerebellar mass of small dark cells in a child",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q574",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rheumatoid arthritis",
+  "concept": "Antibodies against citrullinated peptides",
+  "asks": "finding"
+ },
+ {
+  "id": "q575",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rotator cuff tear",
+  "concept": "Supraspinatus begins abduction of the arm",
+  "asks": "structure"
+ },
+ {
+  "id": "q576",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Atopic dermatitis of infancy",
+  "concept": "Itchy cheeks and extensor limbs, spared diaper area, family atopy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q577",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Slow-twitch muscle fibers",
+  "concept": "Many mitochondria; slow myosin ATPase; small diameter",
+  "asks": "finding"
+ },
+ {
+  "id": "q578",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular pre-excitation",
+  "concept": "Accessory pathway bypasses the atrioventricular node",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q579",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Licorice-induced hypertension",
+  "concept": "Blocked conversion of cortisol to cortisone in the kidney",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q580",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular septal defect",
+  "concept": "Shunt grows as pulmonary vascular resistance falls after birth",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q581",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cardiac cycle",
+  "concept": "Mitral valve opens when ventricular pressure falls below atrial",
+  "asks": "finding"
+ },
+ {
+  "id": "q582",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distal renal tubular acidosis",
+  "concept": "α-Intercalated cells cannot secrete acid",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q583",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Drug-induced acute interstitial nephritis",
+  "concept": "Fever, rash, eosinophils and leukocyte casts on a β-lactam",
+  "asks": "cause"
+ },
+ {
+  "id": "q584",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opioid respiratory depression",
+  "concept": "Ventilatory response to carbon dioxide shifts right and flattens",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q585",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital diaphragmatic hernia",
+  "concept": "Pleuroperitoneal membranes fail to fuse",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q586",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute pulmonary histoplasmosis",
+  "concept": "Small yeasts inside macrophages after bird-dropping exposure",
+  "asks": "cause"
+ },
+ {
+  "id": "q587",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Femoral hernia",
+  "concept": "Femoral canal lies medial to the femoral vein",
+  "asks": "structure"
+ },
+ {
+  "id": "q588",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic hepatitis C",
+  "concept": "Envelope glycoproteins vary and escape antibody",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q589",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fatty liver of obesity and insulin resistance",
+  "concept": "Macrovesicular steatosis",
+  "asks": "finding"
+ },
+ {
+  "id": "q590",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Medium-chain triglycerides in chylothorax",
+  "concept": "Absorbed into portal blood, bypassing lymph",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q591",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "11β-Hydroxylase deficiency",
+  "concept": "Virilization with hypertension and low renin",
+  "asks": "structure"
+ },
+ {
+  "id": "q592",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cardiovascular changes of pregnancy",
+  "concept": "Output and plasma volume rise, vascular resistance falls",
+  "asks": "finding"
+ },
+ {
+  "id": "q593",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sildenafil for erectile dysfunction",
+  "concept": "Phosphodiesterase 5 inhibition slows cyclic GMP breakdown",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q594",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Kallmann syndrome",
+  "concept": "GnRH neurons fail to migrate from the olfactory placode",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q595",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Milk-alkali syndrome",
+  "concept": "Hypercalcemia, alkalosis and kidney injury with suppressed parathyroid hormone",
+  "asks": "cause"
+ },
+ {
+  "id": "q596",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pyruvate dehydrogenase deficiency",
+  "concept": "Ketogenic diet supplies acetyl-CoA without pyruvate",
+  "asks": "next-step"
+ },
+ {
+  "id": "q597",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isoproterenol",
+  "concept": "β1 and β2 agonism: heart rate up, diastolic pressure down",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q598",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ciprofloxacin taken with iron and milk",
+  "concept": "Polyvalent cations chelate the drug in the gut",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q599",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Roseola infantum",
+  "concept": "Rash appears as several days of high fever end",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q600",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Accuracy and precision",
+  "concept": "Wide scatter around the true value is accurate but imprecise",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q601",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Relative risk from a cohort study",
+  "concept": "Risk in the exposed over risk in the unexposed: 0.15 / 0.05 = 3.0",
+  "asks": "calculation"
+ },
+ {
+  "id": "q602",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Organ donation after death by neurologic criteria",
+  "concept": "Acknowledge the family, bring in the trained donation staff",
+  "asks": "communication"
+ },
+ {
+  "id": "q603",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Resident sign-out",
+  "concept": "Ask what could go wrong tonight and what to do",
+  "asks": "communication"
+ },
+ {
+  "id": "q604",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Neighbor asks for opioids",
+  "concept": "Acknowledge, decline to prescribe outside a treating relationship, offer help",
+  "asks": "communication"
  }
 ]

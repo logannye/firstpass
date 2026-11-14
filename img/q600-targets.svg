@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="470" viewBox="0 0 430 470" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="430" height="470" fill="#fff"/>
+<circle cx="112" cy="100" r="78" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="112" cy="100" r="52" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="112" cy="100" r="26" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="106" y1="100" x2="118" y2="100" stroke="#000" stroke-width="1"/>
+<line x1="112" y1="94" x2="112" y2="106" stroke="#000" stroke-width="1"/>
+<circle cx="109.3" cy="99" r="3.5" fill="#000"/>
+<circle cx="111.6" cy="99.7" r="3.5" fill="#000"/>
+<circle cx="112.4" cy="93.4" r="3.5" fill="#000"/>
+<circle cx="103.2" cy="90.7" r="3.5" fill="#000"/>
+<circle cx="117.1" cy="108.3" r="3.5" fill="#000"/>
+<circle cx="112.2" cy="100.4" r="3.5" fill="#000"/>
+<circle cx="106.4" cy="100.3" r="3.5" fill="#000"/>
+<circle cx="126.2" cy="102.9" r="3.5" fill="#000"/>
+<circle cx="109.2" cy="102.3" r="3.5" fill="#000"/>
+<circle cx="112.4" cy="103" r="3.5" fill="#000"/>
+<text x="112" y="204" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<circle cx="318" cy="100" r="78" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="318" cy="100" r="52" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="318" cy="100" r="26" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="312" y1="100" x2="324" y2="100" stroke="#000" stroke-width="1"/>
+<line x1="318" y1="94" x2="318" y2="106" stroke="#000" stroke-width="1"/>
+<circle cx="351.3" cy="72" r="3.5" fill="#000"/>
+<circle cx="345.2" cy="71.3" r="3.5" fill="#000"/>
+<circle cx="351.3" cy="66.3" r="3.5" fill="#000"/>
+<circle cx="365.4" cy="75.3" r="3.5" fill="#000"/>
+<circle cx="354.5" cy="70.8" r="3.5" fill="#000"/>
+<circle cx="341.7" cy="68.8" r="3.5" fill="#000"/>
+<circle cx="367" cy="80.9" r="3.5" fill="#000"/>
+<circle cx="348.5" cy="61.8" r="3.5" fill="#000"/>
+<circle cx="350.2" cy="69.1" r="3.5" fill="#000"/>
+<circle cx="344.9" cy="63.5" r="3.5" fill="#000"/>
+<text x="318" y="204" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+<circle cx="112" cy="330" r="78" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="112" cy="330" r="52" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="112" cy="330" r="26" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="106" y1="330" x2="118" y2="330" stroke="#000" stroke-width="1"/>
+<line x1="112" y1="324" x2="112" y2="336" stroke="#000" stroke-width="1"/>
+<circle cx="95.5" cy="288.2" r="3.5" fill="#000"/>
+<circle cx="151.7" cy="346.9" r="3.5" fill="#000"/>
+<circle cx="122.4" cy="353.4" r="3.5" fill="#000"/>
+<circle cx="76.4" cy="339.6" r="3.5" fill="#000"/>
+<circle cx="112.6" cy="319.4" r="3.5" fill="#000"/>
+<circle cx="136.1" cy="303.2" r="3.5" fill="#000"/>
+<circle cx="148.4" cy="352.9" r="3.5" fill="#000"/>
+<circle cx="71.1" cy="330.7" r="3.5" fill="#000"/>
+<circle cx="70.9" cy="306.6" r="3.5" fill="#000"/>
+<circle cx="134.8" cy="359.1" r="3.5" fill="#000"/>
+<text x="112" y="434" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+<circle cx="318" cy="330" r="78" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="318" cy="330" r="52" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<circle cx="318" cy="330" r="26" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="312" y1="330" x2="324" y2="330" stroke="#000" stroke-width="1"/>
+<line x1="318" y1="324" x2="318" y2="336" stroke="#000" stroke-width="1"/>
+<circle cx="327.8" cy="357.1" r="3.5" fill="#000"/>
+<circle cx="274.8" cy="341" r="3.5" fill="#000"/>
+<circle cx="279" cy="319.6" r="3.5" fill="#000"/>
+<circle cx="283.1" cy="362.2" r="3.5" fill="#000"/>
+<circle cx="298.8" cy="331.4" r="3.5" fill="#000"/>
+<circle cx="306.8" cy="359.2" r="3.5" fill="#000"/>
+<circle cx="286.6" cy="376.3" r="3.5" fill="#000"/>
+<circle cx="249.9" cy="352.9" r="3.5" fill="#000"/>
+<circle cx="297.9" cy="379.1" r="3.5" fill="#000"/>
+<circle cx="295.3" cy="381.2" r="3.5" fill="#000"/>
+<text x="318" y="434" text-anchor="middle" font-size="17" font-weight="bold">D</text>
+</svg>
