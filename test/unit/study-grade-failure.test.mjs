@@ -1,0 +1,84 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { loadTypeScript } from '../load-typescript.mjs';
+
+const blockId = '00000000-0000-4000-8000-000000000001';
+const item = (id) => ({ id, answer: 'B', options: [{ label: 'A', text: 'First' }, { label: 'B', text: 'Second' }] });
+
+function setup() {
+  const state = {
+    block: { id: blockId, item_ids: ['q1', 'q2'], status: 'active', mode: 'study' },
+    items: { data: [item('q1'), item('q2')], error: null },
+    responses: { data: [{ item_id: 'q1', chosen: 'B' }], error: null },
+    finalizations: 0,
+  };
+  const db = {
+    from(table) {
+      const result = () => table === 'blocks'
+        ? { data: { ...state.block }, error: null } : state[table];
+      const query = {
+        select() { return query; }, eq() { return query; }, in() { return query; },
+        maybeSingle: async () => result(),
+        then(resolve, reject) { return Promise.resolve(result()).then(resolve, reject); },
+      };
+      return query;
+    },
+    async rpc(name) {
+      assert.equal(name, 'finalize_block_snapshot_atomic');
+      state.finalizations += 1;
+      state.block.status = 'ended';
+      return { data: { finalized: true }, error: null };
+    },
+  };
+  const { POST } = loadTypeScript(new URL('../../app/api/block/[id]/end/route.ts', import.meta.url), {
+    'next/server': { NextResponse: Response },
+    '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: { id: 'owner' } } }) } }) },
+    '@/lib/exam/db': { serviceClient: () => db },
+    '@/lib/exam/session': {},
+  });
+  const end = () => POST(new Request('http://local.test/end', {
+    method: 'POST', body: JSON.stringify({ responses: [] }),
+  }), { params: Promise.resolve({ id: blockId }) });
+  return { state, end };
+}
+
+for (const table of ['items', 'responses']) {
+  test(`a failed ${table} read cannot become a zero score, and retry preserves the sealed block`, async () => {
+    const { state, end } = setup();
+    const good = state[table];
+    state[table] = { data: null, error: { message: 'temporary database failure' } };
+    const failed = await end();
+    assert.equal(failed.status, 503);
+    assert.equal((await failed.json()).score, undefined);
+    assert.equal(state.block.status, 'ended');
+    state[table] = good;
+    const retry = await end();
+    assert.equal(retry.status, 200);
+    assert.deepEqual((await retry.json()).score, { right: 1, total: 2 });
+    assert.equal(state.finalizations, 1, 'retry must not accept another final response snapshot');
+  });
+}
+
+for (const bad of [
+  { data: [item('q1')], error: null },
+  { data: [item('q1'), { ...item('q2'), answer: null }], error: null },
+  { data: [item('q1'), { ...item('q2'), options: [] }], error: null },
+]) {
+  test('an incomplete answer key is unavailable rather than a partial score', async () => {
+    const { state, end } = setup();
+    state.items = bad;
+    const result = await end();
+    assert.equal(result.status, 503);
+    assert.equal((await result.json()).score, undefined);
+  });
+}
+
+test('a successful empty responses query legitimately grades every question blank', async () => {
+  const { state, end } = setup();
+  state.responses = { data: [], error: null };
+  const result = await end();
+  assert.equal(result.status, 200);
+  const body = await result.json();
+  assert.deepEqual(body.score, { right: 0, total: 2 });
+  assert.ok(body.results.every((r) => r.chosen === null && r.answer === 'B'));
+});

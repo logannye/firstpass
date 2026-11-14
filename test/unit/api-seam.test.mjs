@@ -82,7 +82,7 @@ test('endBlock posts to the block-scoped end path', async () => {
   assert.equal(calls[0].method, 'POST');
 });
 
-test('endBlock can carry the final visible response snapshot used at automatic expiry', async () => {
+test('endBlock carries the final visible snapshot; the server decides whether its cutoff permits it', async () => {
   const { calls, fake } = recorder({ ok: true, json: { mode: 'exam', ended: true } });
   await loadApi(fake).endBlock('abc', [{ itemId: 'q1', chosen: 'F', marked: true }]);
   assert.deepEqual(calls[0], {
@@ -111,6 +111,60 @@ test('syncResponse coalesces repeated edits to one item into a single PATCH', as
   assert.equal(patches.length, 1, `expected 1 coalesced PATCH, got ${patches.length}`);
   assert.equal(patches[0].url, '/api/block/b1/response');
   assert.deepEqual(patches[0].body, { itemId: 'q01', chosen: 'B', marked: true });
+});
+
+test('Exam responses are sent immediately and edits to one item cannot overtake each other', async () => {
+  const calls = [];
+  let release;
+  const api = loadApi(async (url, opts) => {
+    calls.push({ url, body: JSON.parse(opts.body) });
+    if (calls.length === 1) await new Promise((resolve) => { release = resolve; });
+    return { ok: true, json: async () => ({ saved: true }) };
+  });
+  const first = api.syncResponse('b1', 'q1', { chosen: 'A' }, true);
+  assert.equal(calls.length, 1, 'an exam answer must not wait for the Study debounce');
+  const second = api.syncResponse('b1', 'q1', { chosen: 'B' }, true);
+  assert.equal(calls.length, 1, 'the newer choice waits for the earlier request');
+  release();
+  await Promise.all([first, second]);
+  assert.deepEqual(calls.map((c) => c.body.chosen), ['A', 'B']);
+});
+
+test('the final flush waits for a response already in flight', async () => {
+  let release;
+  const api = loadApi(async () => {
+    await new Promise((resolve) => { release = resolve; });
+    return { ok: true, json: async () => ({ saved: true }) };
+  });
+  api.syncResponse('b1', 'q1', { chosen: 'A' });
+  const initial = api.flush();
+  let done = false;
+  const ending = api.flush().then(() => { done = true; });
+  await new Promise(setImmediate);
+  assert.equal(done, false);
+  release();
+  await Promise.all([initial, ending]);
+  assert.equal(done, true);
+});
+
+test('a newer edit keeps failed fields from the earlier ordered request', async () => {
+  const calls = [];
+  let release;
+  const api = loadApi(async (_url, opts) => {
+    calls.push(JSON.parse(opts.body));
+    if (calls.length === 1) {
+      await new Promise((resolve) => { release = resolve; });
+      return { ok: false, status: 503, json: async () => ({ error: 'offline' }) };
+    }
+    return { ok: true, json: async () => ({ saved: true }) };
+  });
+  const first = api.syncResponse('b1', 'q1', { chosen: 'A' }, true);
+  const second = api.syncResponse('b1', 'q1', { marked: true }, true);
+  release();
+  await Promise.all([first, second]);
+  assert.deepEqual(calls, [
+    { itemId: 'q1', chosen: 'A' }, { itemId: 'q1', chosen: 'A', marked: true },
+  ]);
 });
 
 test('two different items produce two PATCHes', async () => {

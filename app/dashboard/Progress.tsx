@@ -160,7 +160,11 @@ function ExamDaysSat({ examDays }: { examDays: DayList | null }) {
     (day): day is Extract<DayListRow, { kind: 'report' }> => day.kind === 'report' && day.opened === day.blockCount,
   );
   if (full.length === 0) {
-    return <p className="mt-8 max-w-[62ch] leading-relaxed text-muted">You have not sat a full exam day yet.</p>;
+    return (
+      <p className="mt-8 max-w-[62ch] leading-relaxed text-muted">
+        {examDays.more ? 'None of your most recent exam days was a full day.' : 'You have not sat a full exam day yet.'}
+      </p>
+    );
   }
   const latest = full[0];
   return (

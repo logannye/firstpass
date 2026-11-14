@@ -1,0 +1,170 @@
+// Runs only against a disposable local PostgreSQL database. CI provisions a
+// fresh service; no Supabase key, account, mail or production data is used.
+import { test, before } from 'node:test';
+import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import { spawn, spawnSync } from 'node:child_process';
+
+const database = process.env.FIRSTPASS_TEST_DATABASE_URL;
+const skip = !database && 'FIRSTPASS_TEST_DATABASE_URL not set';
+const psql = process.env.FIRSTPASS_TEST_PSQL || 'psql';
+if (database) {
+  const url = new URL(database);
+  assert.ok(['localhost', '127.0.0.1', '[::1]'].includes(url.hostname), 'only a local database is allowed');
+  assert.equal(url.pathname, '/firstpass_test', 'only the disposable firstpass_test database is allowed');
+}
+
+function sql(input) {
+  const result = spawnSync(psql, [database, '-X', '-qAt', '-v', 'ON_ERROR_STOP=1'], { input, encoding: 'utf8' });
+  assert.equal(result.status, 0, result.stderr || result.error?.message);
+  return result.stdout.trim();
+}
+
+before(() => {
+  if (!database) return;
+  sql(`
+    do $$ begin create role anon; exception when duplicate_object then null; end $$;
+    do $$ begin create role authenticated; exception when duplicate_object then null; end $$;
+    do $$ begin create role service_role bypassrls; exception when duplicate_object then null; end $$;
+    create schema auth;
+    create table auth.users (id uuid primary key);
+    create function auth.uid() returns uuid language sql stable as 'select null::uuid';
+  `);
+  const migrations = new URL('../../supabase/migrations/', import.meta.url);
+  for (const file of readdirSync(migrations).filter((name) => name.endsWith('.sql')).sort()) {
+    sql(readFileSync(new URL(file, migrations), 'utf8'));
+  }
+});
+
+const owner = '00000000-0000-4000-8000-000000000001';
+const session = '00000000-0000-4000-8000-000000000002';
+const block = '00000000-0000-4000-8000-000000000003';
+const fixture = `
+  insert into auth.users values ('${owner}');
+  insert into systems values ('system', 'System');
+  insert into competencies values ('task', 'Task');
+  insert into items (id, system, competency, stem, options, answer)
+    values ('q1', 'system', 'task', 'Stem', '[]', 'A'), ('q2', 'system', 'task', 'Stem', '[]', 'B');
+  insert into exam_sessions (
+    id, user_id, status, current_block_index, started_at, day_deadline_at, phase_started_at, phase_deadline_at
+  ) values (
+    '${session}', '${owner}', 'block', 1,
+    clock_timestamp() - interval '30 minutes', clock_timestamp() + interval '6 hours',
+    clock_timestamp() - interval '10 minutes', clock_timestamp() + interval '20 minutes'
+  );
+  insert into blocks (id, user_id, size, seconds, item_ids, mode, exam_session_id, block_index, deadline_at)
+    values ('${block}', '${owner}', 20, 1800, '{q1,q2}', 'exam', '${session}', 1, clock_timestamp() + interval '20 minutes');
+  insert into responses (block_id, item_id, chosen) values ('${block}', 'q1', 'A');
+`;
+const call = (time = 'clock_timestamp()', version = '0', user = owner) => `
+  select public.finalize_block_snapshot_atomic('${block}', '${user}',
+    '[{"item_id":"q1","chosen":"B","marked":true},{"item_id":"q2","chosen":"B","marked":true}]',
+    ${version}, ${time});
+`;
+const saved = `select jsonb_agg(jsonb_build_object('id', item_id, 'chosen', chosen, 'marked', marked) order by item_id)
+  from responses where block_id = '${block}';`;
+const onlyOriginal = [{ id: 'q1', chosen: 'A', marked: false }];
+
+for (const clock of ['phase', 'day']) {
+  test(`${clock} deadline seals previously saved answers despite a backdated final snapshot`, { skip }, () => {
+    const change = clock === 'phase'
+      ? `update exam_sessions set phase_deadline_at = clock_timestamp() - interval '1 second' where id = '${session}';`
+      : `update exam_sessions set day_deadline_at = clock_timestamp() - interval '1 second',
+          phase_deadline_at = clock_timestamp() - interval '1 second' where id = '${session}';`;
+    const lines = sql(`begin; ${fixture} ${change} ${call("clock_timestamp() - interval '1 minute'")} ${saved}
+      select jsonb_build_object('status', status, 'done', completed_block_count) from exam_sessions where id = '${session}';
+      select ended_at = (select least(phase_deadline_at, day_deadline_at) from exam_sessions where id = '${session}')
+        from blocks where id = '${block}'; rollback;`).split('\n');
+    assert.deepEqual(JSON.parse(lines[1]), onlyOriginal);
+    const phase = JSON.parse(lines[2]);
+    assert.equal(phase.status, clock === 'day' ? 'completed' : 'break');
+    assert.equal(phase.done, clock === 'day' ? 0 : 1, 'a day-truncated block is not a completed block');
+    if (clock === 'day') assert.equal(lines[3], 't');
+  });
+}
+
+test('a timely final snapshot is accepted once and its retry cannot rewrite it', { skip }, () => {
+  const lines = sql(`begin; ${fixture} ${call()} ${saved} ${call()} ${saved} rollback;`).split('\n');
+  assert.equal(JSON.parse(lines[0]).finalized, true);
+  assert.deepEqual(JSON.parse(lines[1]), [
+    { id: 'q1', chosen: 'B', marked: true }, { id: 'q2', chosen: 'B', marked: true },
+  ]);
+  assert.equal(JSON.parse(lines[2]).finalized, false);
+  assert.deepEqual(JSON.parse(lines[3]), JSON.parse(lines[1]));
+});
+
+test('a stale version or another owner cannot finalize or change responses', { skip }, () => {
+  const lines = sql(`begin; ${fixture} ${call('clock_timestamp()', '99')}
+    ${call('clock_timestamp()', '0', '00000000-0000-4000-8000-000000000004')} ${saved} rollback;`).split('\n');
+  assert.equal(JSON.parse(lines[0]).finalized, false);
+  assert.equal(JSON.parse(lines[1]).finalized, false);
+  assert.deepEqual(JSON.parse(lines[2]), onlyOriginal);
+});
+
+test('legacy ended-block recovery keeps its answer snapshot and day-truncation accounting', { skip }, () => {
+  const lines = sql(`begin; ${fixture}
+    update exam_sessions set day_deadline_at = clock_timestamp() - interval '1 second',
+      phase_deadline_at = clock_timestamp() - interval '1 second' where id = '${session}';
+    update blocks set status = 'ended', ended_at = (select day_deadline_at from exam_sessions where id = '${session}') where id = '${block}';
+    ${call()} ${saved} rollback;`).split('\n');
+  const result = JSON.parse(lines[0]);
+  assert.equal(result.recovered, true);
+  assert.equal(result.session.status, 'completed');
+  assert.equal(result.session.completed_block_count, 0);
+  assert.deepEqual(JSON.parse(lines[1]), onlyOriginal);
+});
+
+test('a full final block ending exactly at the day boundary still counts as completed', { skip }, () => {
+  const lines = sql(`begin; ${fixture}
+    update exam_sessions set block_count = 1,
+      day_deadline_at = '2026-01-01T01:00:00Z', phase_deadline_at = '2026-01-01T01:00:00Z',
+      phase_started_at = '2026-01-01T00:30:00Z', started_at = '2026-01-01T00:00:00Z' where id = '${session}';
+    ${call()} ${saved} rollback;`).split('\n');
+  const result = JSON.parse(lines[0]);
+  assert.equal(result.session.status, 'completed');
+  assert.equal(result.session.completed_block_count, 1);
+  assert.deepEqual(JSON.parse(lines[1]), onlyOriginal);
+});
+
+test('Study Mode still accepts its final snapshot and late exam helper access is revoked', { skip }, () => {
+  const lines = sql(`begin; ${fixture}
+    delete from exam_sessions where id = '${session}';
+    insert into blocks (id, user_id, size, seconds, item_ids, started_at)
+      values ('${block}', '${owner}', 10, 900, '{q1,q2}', clock_timestamp() - interval '1 day');
+    ${call()} ${saved}
+    select has_function_privilege('anon', 'public.finalize_block_snapshot_atomic(uuid, uuid, jsonb, bigint, timestamptz)', 'execute');
+    select has_function_privilege('authenticated', 'public.finalize_block_snapshot_atomic(uuid, uuid, jsonb, bigint, timestamptz)', 'execute');
+    select has_function_privilege('service_role', 'public.finalize_block_snapshot_atomic_0200(uuid, uuid, jsonb, bigint, timestamptz)', 'execute');
+    rollback;`).split('\n');
+  assert.equal(JSON.parse(lines[0]).finalized, true);
+  assert.equal(JSON.parse(lines[1]).length, 2);
+  assert.deepEqual(lines.slice(2), ['f', 'f', 'f']);
+});
+
+test('the deadline is checked after waiting for the session lock, not when the request began', { skip }, async () => {
+  sql(fixture);
+  const holder = spawn(psql, [database, '-XqAt', '-v', 'ON_ERROR_STOP=1'], {
+    env: { ...process.env, PGAPPNAME: 'firstpass-deadline-lock-test' }, stdio: ['pipe', 'pipe', 'pipe'],
+  });
+  let errors = '';
+  holder.stderr.on('data', (bytes) => { errors += bytes; });
+  const ended = new Promise((resolve) => holder.once('exit', (code) => resolve(code)));
+  holder.stdin.end(`begin; select id from exam_sessions where id = '${session}' for update;
+    update exam_sessions set phase_deadline_at = clock_timestamp() + interval '0.6 seconds' where id = '${session}';
+    select pg_sleep(1.4); commit;`);
+  try {
+    const until = Date.now() + 5000;
+    while (sql("select count(*) from pg_stat_activity where application_name = 'firstpass-deadline-lock-test' and wait_event = 'PgSleep';") !== '1') {
+      assert.ok(Date.now() < until, 'lock holder did not reach its wait');
+      await new Promise((resolve) => setTimeout(resolve, 20));
+    }
+    const result = JSON.parse(sql(call("clock_timestamp() - interval '1 minute'")));
+    assert.equal(await ended, 0, errors);
+    assert.equal(result.finalized, true);
+    assert.deepEqual(JSON.parse(sql(saved)), onlyOriginal);
+  } finally {
+    holder.kill();
+    await ended;
+    sql(`delete from auth.users where id = '${owner}'; delete from items; delete from systems; delete from competencies;`);
+  }
+});
