@@ -945,6 +945,85 @@ function frequencyCurve() {
   return doc(540, 360, out);
 }
 
+// Active and passive tension against sarcomere length, with five lettered
+// points on the active curve. Active tension is zero at 1.27 μm, rises
+// steeply to 80% at 1.67 μm (where thick filaments reach the Z discs), then
+// more gently to full tension at 2.0 μm; it is full to 2.25 μm and falls to
+// zero at 3.65 μm. Passive tension rises past 2.6 μm.
+function lengthTension() {
+  const ax = axes({ w: 540, h: 380, x: { min: 1, max: 4, ticks: range(1, 4, 0.5) }, y: { min: 0, max: 110, ticks: range(0, 100, 20) },
+    xLabel: 'Sarcomere length (μm)', yLabel: 'Tension (% of maximum)', xTickLabels: range(1, 4, 0.5).map((v) => v.toFixed(1)) });
+  const knots = [[1.27, 0], [1.67, 80], [2.0, 100], [2.25, 100], [3.65, 0]];
+  const active = (l) => { for (let i = 1; i < knots.length; i++) { const [x0, y0] = knots[i - 1], [x1, y1] = knots[i]; if (l <= x1) return l < x0 ? 0 : y0 + (y1 - y0) * (l - x0) / (x1 - x0); } return 0; };
+  const passive = (l) => (l <= 2.6 ? 0 : 60 * Math.pow((l - 2.6) / 1.4, 2.2));
+  const out = [...ax.frame,
+    path(knots.map(([x, y]) => [ax.tx(x), ax.ty(y)]), { w: 2.4 }),
+    curve(ax, passive, 2.6, 4, 70, { w: 2, dash: '7 5' }),
+    key(ax.tx(3.05), ax.ty(102), [['Active', ''], ['Passive', '7 5']])];
+  for (const [label, l, dx, dy] of [['A', 1.5, -16, -6], ['B', 1.85, -16, -8], ['C', 2.12, 0, -14], ['D', 2.8, 14, -8], ['E', 3.55, 12, -12]]) {
+    out.push(dot(ax.tx(l), ax.ty(active(l)), 4.5), letter(ax.tx(l) + dx, ax.ty(active(l)) + dy, label));
+  }
+  return doc(540, 380, out);
+}
+
+// Tubular fluid to plasma concentration ratios along the proximal tubule,
+// five substances lettered at the right-hand end of each line.
+function tubularFluid() {
+  const ax = axes({ w: 540, h: 380, x: { min: 0, max: 100, ticks: range(0, 100, 20) }, y: { min: 0, max: 4, ticks: range(0, 4, 0.5) },
+    xLabel: 'Proximal tubule length (%)', yLabel: 'Tubular fluid/plasma concentration', right: 44,
+    yTickLabels: range(0, 4, 0.5).map((v) => v.toFixed(1)) });
+  const lines = [
+    ['A', (x) => 1 + 2.8 * Math.pow(x / 100, 1.05)],
+    ['B', (x) => 1 + 2.0 * Math.pow(x / 100, 1.1)],
+    ['C', (x) => 1 + 0.3 * Math.pow(x / 100, 0.8)],
+    ['D', () => 1],
+    ['E', (x) => (x >= 25 ? 0.03 : 0.03 + 0.97 * Math.pow(1 - x / 25, 1.6))],
+  ];
+  const out = [...ax.frame];
+  for (const [label, f] of lines) {
+    out.push(curve(ax, f, 0, 100, 100, { w: 2 }), letter(ax.tx(100) + 16, ax.ty(f(100)) + 6, label));
+  }
+  return doc(540, 380, out);
+}
+
+// Plasma insulin after oral glucose and after an intravenous infusion that
+// gives the same plasma glucose. Two smooth curves through fixed points.
+function insulinCurves() {
+  const ax = axes({ w: 540, h: 360, x: { min: 0, max: 180, ticks: range(0, 180, 30) }, y: { min: 0, max: 100, ticks: range(0, 100, 20) },
+    xLabel: 'Time (min)', yLabel: 'Plasma insulin (μU/mL)' });
+  const oral = [[0, 8], [15, 38], [30, 68], [45, 80], [60, 74], [90, 52], [120, 33], [150, 19], [180, 11]];
+  const iv = [[0, 8], [15, 18], [30, 30], [45, 35], [60, 33], [90, 25], [120, 17], [150, 12], [180, 9]];
+  const pts = (arr) => arr.map(([x, y]) => [ax.tx(x), ax.ty(y)]);
+  return doc(540, 360, [...ax.frame, smooth(pts(oral), { w: 2.4 }), smooth(pts(iv), { w: 2.2, dash: '7 5' }),
+    key(ax.tx(105), ax.ty(94), [['Oral glucose', ''], ['Intravenous glucose', '7 5']])]);
+}
+
+// Two quantal dose-response curves on a logarithmic dose axis, one for the
+// desired effect (50% at 5 mg) and one for the toxic effect (50% at 100 mg),
+// with a dashed line at 50%. Each is a log-normal curve of the same slope.
+function quantalDoseResponse() {
+  const ticks = [1, 2, 5, 10, 20, 50, 100, 200, 500];
+  const ax = axes({ w: 560, h: 360, x: { min: 1, max: 500, ticks }, y: { min: 0, max: 100, ticks: range(0, 100, 20) }, logX: true,
+    xLabel: 'Dose (mg)', yLabel: 'Patients responding (%)' });
+  // A logistic in log10(dose): 50% at the median dose, 10% to 90% over a 4.4-fold range.
+  const sig = (median) => (d) => 100 / (1 + Math.exp(-(Math.log10(d) - Math.log10(median)) * 6.8));
+  const out = [...ax.frame, line(ax.tx(1), ax.ty(50), ax.tx(500), ax.ty(50), { w: 1, dash: '4 4', stroke: '#555' })];
+  const trace = (f, o) => path(range(0, 200, 1).map((i) => { const d = Math.pow(10, Math.log10(1) + (Math.log10(500) * i) / 200); return [ax.tx(d), ax.ty(f(d))]; }), o);
+  out.push(trace(sig(5), { w: 2.4 }), trace(sig(100), { w: 2.2, dash: '7 5' }),
+    key(ax.tx(1.25), ax.ty(94), [['Pain relief', ''], ['Respiratory depression', '7 5']]));
+  return doc(560, 360, out);
+}
+
+// An epidemic curve: new cases by hour after a shared meal.
+function epidemicCurve() {
+  const counts = [0, 3, 14, 22, 16, 7, 2, 1, 0, 0];
+  const ax = axes({ w: 540, h: 340, x: { min: 0, max: 10, ticks: range(0, 10, 1) }, y: { min: 0, max: 25, ticks: range(0, 25, 5) },
+    xLabel: 'Hours after the supper', yLabel: 'Number of new cases' });
+  const out = [...ax.frame];
+  counts.forEach((c, h) => { if (c) out.push(rect(ax.tx(h), ax.ty(c), ax.tx(h + 1) - ax.tx(h), ax.ty(0) - ax.ty(c), { fill: '#bbb', w: 1.2 })); });
+  return doc(540, 340, out);
+}
+
 // ---------------------------------------------------------------------------
 // The figures, by the item that shows them. The file name says what kind of
 // figure it is and never what it shows.
@@ -992,6 +1071,11 @@ export const FIGURES = {
   'q397-roc-curve.svg': rocCurve,
   'q453-electroencephalogram.svg': electroencephalogram,
   'q480-frequency-curve.svg': frequencyCurve,
+  'q496-length-tension.svg': lengthTension,
+  'q503-tubular-fluid.svg': tubularFluid,
+  'q511-insulin-curves.svg': insulinCurves,
+  'q516-quantal-dose-response.svg': quantalDoseResponse,
+  'q520-epidemic-curve.svg': epidemicCurve,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="340" viewBox="0 0 540 340" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="540" height="340" fill="#fff"/>
+<line x1="64" y1="20" x2="64" y2="286" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="286" x2="516" y2="286" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="286" x2="64" y2="291" stroke="#000" stroke-width="1"/>
+<text x="64" y="305" text-anchor="middle">0</text>
+<line x1="109.2" y1="286" x2="109.2" y2="291" stroke="#000" stroke-width="1"/>
+<text x="109.2" y="305" text-anchor="middle">1</text>
+<line x1="154.4" y1="286" x2="154.4" y2="291" stroke="#000" stroke-width="1"/>
+<text x="154.4" y="305" text-anchor="middle">2</text>
+<line x1="199.6" y1="286" x2="199.6" y2="291" stroke="#000" stroke-width="1"/>
+<text x="199.6" y="305" text-anchor="middle">3</text>
+<line x1="244.8" y1="286" x2="244.8" y2="291" stroke="#000" stroke-width="1"/>
+<text x="244.8" y="305" text-anchor="middle">4</text>
+<line x1="290" y1="286" x2="290" y2="291" stroke="#000" stroke-width="1"/>
+<text x="290" y="305" text-anchor="middle">5</text>
+<line x1="335.2" y1="286" x2="335.2" y2="291" stroke="#000" stroke-width="1"/>
+<text x="335.2" y="305" text-anchor="middle">6</text>
+<line x1="380.4" y1="286" x2="380.4" y2="291" stroke="#000" stroke-width="1"/>
+<text x="380.4" y="305" text-anchor="middle">7</text>
+<line x1="425.6" y1="286" x2="425.6" y2="291" stroke="#000" stroke-width="1"/>
+<text x="425.6" y="305" text-anchor="middle">8</text>
+<line x1="470.8" y1="286" x2="470.8" y2="291" stroke="#000" stroke-width="1"/>
+<text x="470.8" y="305" text-anchor="middle">9</text>
+<line x1="516" y1="286" x2="516" y2="291" stroke="#000" stroke-width="1"/>
+<text x="516" y="305" text-anchor="middle">10</text>
+<line x1="59" y1="286" x2="64" y2="286" stroke="#000" stroke-width="1"/>
+<text x="55" y="290" text-anchor="end">0</text>
+<line x1="59" y1="232.8" x2="64" y2="232.8" stroke="#000" stroke-width="1"/>
+<text x="55" y="236.8" text-anchor="end">5</text>
+<line x1="59" y1="179.6" x2="64" y2="179.6" stroke="#000" stroke-width="1"/>
+<text x="55" y="183.6" text-anchor="end">10</text>
+<line x1="59" y1="126.4" x2="64" y2="126.4" stroke="#000" stroke-width="1"/>
+<text x="55" y="130.4" text-anchor="end">15</text>
+<line x1="59" y1="73.2" x2="64" y2="73.2" stroke="#000" stroke-width="1"/>
+<text x="55" y="77.2" text-anchor="end">20</text>
+<line x1="59" y1="20" x2="64" y2="20" stroke="#000" stroke-width="1"/>
+<text x="55" y="24" text-anchor="end">25</text>
+<text x="290" y="328" text-anchor="middle">Hours after the supper</text>
+<text x="16" y="153" text-anchor="middle" transform="rotate(-90 16 153)">Number of new cases</text>
+<rect x="109.2" y="254.1" width="45.2" height="31.9" fill="#bbb" stroke="#000" stroke-width="1.2"/>
+<rect x="154.4" y="137" width="45.2" height="149" fill="#bbb" stroke="#000" stroke-width="1.2"/>
+<rect x="199.6" y="51.9" width="45.2" height="234.1" fill="#bbb" stroke="#000" stroke-width="1.2"/>
+<rect x="244.8" y="115.8" width="45.2" height="170.2" fill="#bbb" stroke="#000" stroke-width="1.2"/>
+<rect x="290" y="211.5" width="45.2" height="74.5" fill="#bbb" stroke="#000" stroke-width="1.2"/>
+<rect x="335.2" y="264.7" width="45.2" height="21.3" fill="#bbb" stroke="#000" stroke-width="1.2"/>
+<rect x="380.4" y="275.4" width="45.2" height="10.6" fill="#bbb" stroke="#000" stroke-width="1.2"/>
+</svg>
