@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { LocalTime } from '@/components/site/LocalTime';
+import { LEGAL } from '@/lib/site/legal';
 import { PlanAction } from './PlanActions';
 
 export type PlanSummary = {
@@ -23,7 +24,7 @@ export function Plan({ plan }: { plan: PlanSummary | null }) {
             {plan.source === 'founding' && plan.full && <p>You are a founding member. There is no reason to pay before your free access ends.</p>}
             {plan.source === 'assistance' && plan.full && <p>Your access is provided through fee assistance.</p>}
             {plan.source === 'promise' && plan.full && <p>Your access has been extended through the first-pass promise.</p>}
-            {plan.source === 'stripe' && <p>{plan.paymentsLeft === 0 ? 'Every payment in this purchase is complete. No more payments will be taken automatically.' : `${plan.paymentsLeft} ${plan.paymentsLeft === 1 ? 'payment' : 'payments'} left in this purchase.`}</p>}
+            {plan.source === 'stripe' && (plan.full || plan.paymentsLeft < LEGAL.payments.paymentsToCap) && <p>{plan.paymentsLeft === 0 ? 'Every payment in this purchase is complete. No more payments will be taken automatically.' : `${plan.paymentsLeft} ${plan.paymentsLeft === 1 ? 'payment' : 'payments'} left in this purchase.`}</p>}
             {!plan.full && <>
               <p>{plan.weekly.left} questions left in your rolling weekly allowance.</p>
               {plan.weekly.retryAt ? <p>You can start another study block on <LocalTime iso={plan.weekly.retryAt} kind="date" /> at <LocalTime iso={plan.weekly.retryAt} kind="time" />.</p> : <p>Questions leave the allowance seven days after their block starts. A block started below the allowance can be finished in full.</p>}
