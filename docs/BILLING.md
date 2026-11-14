@@ -325,12 +325,18 @@ history, provider account, and environment names before acting.
    provider servicing are disabled: `20261114010000` (exam cutoff from #62),
    then `20261114020000`, `20261114030000`, `20261114040000`,
    `20261114050000`, `20261114060000`, `20261114070000`, `20261114080000`,
-   `20261114090000`, `20261114100000`, `20261114110000`, and
-   `20261114120000`. Do not skip the independent #62
-   migration merely because it is absent from the current #64 branch.
-3. Merge #60/#61/#62, then retarget #63 and #64 to the appropriate merged base
-   and merge in order. Preserve ancestry, or explicitly rebase stacked branches
-   after squash merges. Verify the final production deployment with offers off.
+   `20261114090000`, `20261114100000`, `20261114110000`,
+   `20261114120000`, and `20261114130000` (private approved explanations from
+   #66). Do not skip the independent #62 migration merely because it is absent
+   from the earlier #64 branch. Migration 130000 must precede deployment of the
+   explanation reader: completed Study grading selects the new column even
+   while the manifest is empty. This explanation schema has not been deployed
+   to production. Importing owner-approved content is a separate, later action;
+   follow [APPROVED_EXPLANATIONS.md](APPROVED_EXPLANATIONS.md).
+3. Merge the reviewed combined release, preserving the ancestry of #60–67, or
+   merge and retarget the original stack in dependency order. Do not omit the
+   correctness, explanation, or monitor fixes. Verify the final production
+   deployment with offers off.
 4. After business verification and all provider gates pass, create and verify
    the live price and portal settings, review the intended unattended credential
    and approval policy, bind the production database to the verified live account,
