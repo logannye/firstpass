@@ -57,6 +57,7 @@ export function parseArguments(argv) {
 export function isTestEmail(email) {
   const normalized = String(email ?? '').trim().toLowerCase();
   if (/^firstpass-[a-z0-9-]+-test@mailinator\.com$/.test(normalized)) return true;
+  if (/^firstpass-signup-gate-\d+@mailinator\.com$/.test(normalized)) return true;
   const domain = normalized.split('@')[1] ?? '';
   return ['example.com', 'example.org', 'example.net', 'localhost'].includes(domain) ||
     /(?:^|\.)(?:invalid|test|example)$/.test(domain);

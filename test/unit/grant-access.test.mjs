@@ -43,12 +43,13 @@ test('default dry run reads every page, excludes test accounts and uses a strict
     account('before', 'one@college.edu'), account('boundary', 'two@college.edu', AT),
     account('test', 'firstpass-billing-test@mailinator.com'), account('invalid', 'person@example.invalid'),
     account('reserved', 'person@school.test'), account('older', 'three@college.edu'),
+    account('signup-probe', 'firstpass-signup-gate-1794661200000@mailinator.com'),
   ]);
   const counts = await grantAccess(fake.db, parseArguments(args()), { pageSize: 2 });
   assert.equal(counts.eligible, 2);
   assert.equal(counts.planned, 2);
   assert.equal(counts.applied, 0);
-  assert.equal(counts.skippedTest, 3);
+  assert.equal(counts.skippedTest, 4);
   assert.equal(fake.calls.writes, 0, 'dry run must not create membership rows either');
   assert.deepEqual(fake.calls.pages.map((p) => p.page), [1, 2, 3, 4]);
 });
@@ -84,6 +85,8 @@ test('explicit test emails and accounts being deleted are skipped', async () => 
   assert.equal((await grantAccess(fake.db, parseArguments(args('--apply')))).skippedDeleting, 1);
   assert.equal(fake.calls.writes, 0);
   assert.equal(isTestEmail('FIRSTPASS-reset-test@mailinator.com'), true);
+  assert.equal(isTestEmail('FIRSTPASS-signup-gate-1794661200000@mailinator.com'), true);
+  assert.equal(isTestEmail('firstpass-signup-gate-student@mailinator.com'), false);
   assert.equal(isTestEmail('student@example.org'), true);
   assert.equal(isTestEmail('real-student@mailinator.com'), false);
 });
