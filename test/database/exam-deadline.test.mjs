@@ -27,7 +27,7 @@ before(() => {
     do $$ begin create role authenticated; exception when duplicate_object then null; end $$;
     do $$ begin create role service_role bypassrls; exception when duplicate_object then null; end $$;
     create schema auth;
-    create table auth.users (id uuid primary key);
+    create table auth.users (id uuid primary key, email text, created_at timestamptz not null default clock_timestamp());
     create function auth.uid() returns uuid language sql stable as 'select null::uuid';
   `);
   const migrations = new URL('../../supabase/migrations/', import.meta.url);
@@ -40,7 +40,7 @@ const owner = '00000000-0000-4000-8000-000000000001';
 const session = '00000000-0000-4000-8000-000000000002';
 const block = '00000000-0000-4000-8000-000000000003';
 const fixture = `
-  insert into auth.users values ('${owner}');
+  insert into auth.users(id) values ('${owner}');
   insert into systems values ('system', 'System');
   insert into competencies values ('task', 'Task');
   insert into items (id, system, competency, stem, options, answer)
