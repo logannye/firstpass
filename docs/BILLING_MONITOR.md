@@ -45,6 +45,11 @@ independent random `CRON_SECRET` through hosting secrets; the route rejects a
 missing or incorrect bearer token before creating a database/provider client.
 It uses the existing mode, canonical origin, account, and database-binding checks.
 The endpoint returns counts/health only, with no customer identities or keys.
+The authentication proxy exempts only `GET /api/billing/monitor` from interactive
+Supabase sign-in, before constructing an Auth client. The handler still requires
+its cron token; all other API paths, lookalike paths, and non-GET requests retain
+the existing session gate. This lets cron reach the handler without a login
+redirect and keeps its health check independent of interactive Auth availability.
 
 Vercel Pro permits one-minute cron intervals. Delivery can be missed or repeated,
 and runs can overlap; the database lease and freshness checks account for these

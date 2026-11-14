@@ -55,7 +55,7 @@ function setup(stall) {
 
 test('bounded runtime uses the real SDKs and only provider reads for a successful monitor', async () => {
   const f = setup();
-  const result = await runBoundedCapMonitor(config, settings, { fetch: f.fetch, budget });
+  const result = await runBoundedCapMonitor(config, settings, { fetch: f.fetch });
   assert.equal(result.passed, true); assert.equal(f.finished.p_error, null);
   assert.ok(f.calls.filter(x => x.host === 'api.stripe.com').every(x => x.method === 'GET'));
 });
