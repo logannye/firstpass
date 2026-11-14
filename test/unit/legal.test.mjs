@@ -219,3 +219,63 @@ test('the terms keep the statements the product depends on', () => {
   says(TERMS, /governed by the laws of the State of \{LEGAL\.governingLaw\}/, 'governing law');
   assert.match(FACTS, /governingLaw: 'California'/);
 });
+
+// PAID PLANS. Nothing is charged yet. The policy promises to say how
+// information will be used before a change takes effect, so the terms and the
+// privacy page describe paid plans, and the company that will take payment,
+// before any code can take one (docs/superpowers/specs/2026-11-14-paid-plan-design.md).
+// The numbers are in lib/site/legal.ts and nowhere else, so the pages, the
+// pricing page and the code that counts payments cannot disagree.
+test('the paid plan\'s numbers are stated once, in lib/site/legal.ts', () => {
+  const block = (FACTS.match(/payments: \{([\s\S]*?)\n  \},/) || [])[1] ?? '';
+  const fact = (key) => (block.match(new RegExp(`\\b${key}: ('?)([^',\\n]*)\\1,`)) || [])[2];
+  assert.equal(fact('priceUsd'), '15');
+  assert.equal(fact('paymentsToCap'), '4');
+  assert.equal(fact('paidUpDays'), '730');
+  assert.equal(fact('refundDays'), '14');
+  assert.equal(fact('processor'), 'Stripe');
+  // Whether a paid plan can be bought today. The pages read it; the day it
+  // turns true, every sentence below that says "not yet" has to be reread.
+  assert.equal(fact('offered'), 'false');
+});
+
+test('the terms say what a paid plan costs, when it stops by itself, and how to stop it sooner', () => {
+  const paid = TERMS.slice(TERMS.indexOf("id: 'paid-plans'"), TERMS.indexOf("id: 'changes-to-the-service'"));
+  assert.notEqual(paid, '', 'the terms have no "Paid plans" section before "Changes to the service"');
+  says(paid, /title: 'Paid plans'/, 'the section title');
+  says(paid, /No paid plan is offered yet\./, 'that nothing can be bought today');
+  says(paid, /\$\{LEGAL\.payments\.priceUsd\} a month\. The \{PAYMENT_ORDINAL\} payment is the last\./, 'the price and the cap');
+  says(paid, /After it you have full access for two years from that payment, and you are never charged again\./, 'what the last payment buys');
+  says(paid, /renews each month until then/, 'that it renews');
+  says(paid, /Stop any time from the Manage payment link on your dashboard\. You keep full access to the end of the month you paid for\./,
+    'how to stop, and what stopping leaves');
+  says(paid, /refund any payment in full if you ask within \{LEGAL\.payments\.refundDays\} days/, 'the refund');
+  says(paid, /A report for an exam day you have sat stays yours/, 'that stopping takes nothing back');
+  assert.doesNotMatch(paid, /\b(15|14|730)\b|fourth/, 'the section hard-codes a number that lib/site/legal.ts holds');
+  // "Two years" is the one length written as words; hold it to the number.
+  assert.match(FACTS, /paidUpDays: 730,/);
+});
+
+// The promise is more time, not a result. The terms say above it that
+// firstpass promises no result, and the two must not contradict each other.
+test('the first-pass promise gives time and promises no result', () => {
+  const paid = TERMS.slice(TERMS.indexOf("id: 'paid-plans'"), TERMS.indexOf("id: 'changes-to-the-service'"));
+  says(paid, /This is not a promise that you will pass\. If you have made every payment, sit Step 1 and do not pass, write to <ContactEmail \/> and you get a further year of full access at no charge\./,
+    'the first-pass promise');
+  says(TERMS, /We do not promise that using firstpass will lead to a passing result/, 'no promise about a result');
+});
+
+test('the privacy page says who will take payment and what firstpass will keep, before any is taken', () => {
+  const who = PRIVACY.slice(PRIVACY.indexOf("id: 'who-handles-it'"), PRIVACY.indexOf("id: 'how-long'"));
+  says(who, /firstpass takes no payment today\. When paid plans begin, \{LEGAL\.payments\.processor\} will take the payment on its own pages\./,
+    'who will take payment');
+  says(who, /It will be given your email address and your card details, and we will never see or store a card number\./,
+    'what the payment company is given');
+  says(who, /We will keep a reference to your \{LEGAL\.payments\.processor\} customer record, how many payments you have made, and the date your access runs to\./,
+    'what firstpass keeps about a payment');
+  // The old sentence said firstpass asks for no payment details at all, which
+  // stops being true the day a plan is sold. It is narrowed now.
+  assert.doesNotMatch(PRIVACY.replace(/\s+/g, ' '), /or any payment details/, 'the page still says no payment details are asked for at all');
+  says(PRIVACY, /We do not ask for your name, your school or your exam date, and we never see a card number\./, 'what is not collected');
+  assert.doesNotMatch(PRIVACY, /Stripe/, 'the page hard-codes the payment company');
+});

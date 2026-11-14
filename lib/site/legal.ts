@@ -15,7 +15,7 @@
 const contactEmail: string = 'support@firstpassmd.com';
 
 export const LEGAL = {
-  effective: 'November 13, 2026',
+  effective: 'November 14, 2026',
   // Who runs firstpass, and so who "we" is on both pages: a person, not a
   // company. A city and a state are published and a street address is not
   // (Logan's choice, 2026-11-13). components/site/Legal.tsx writes the three
@@ -33,6 +33,25 @@ export const LEGAL = {
   liabilityCapUsd: 100,
   governingLaw: 'California',
   venue: 'San Francisco County, California',
+  // The paid plan, as the terms state it. Nothing is charged while `offered`
+  // is false: the terms and the privacy page describe the plan first, and the
+  // code that takes a payment comes after them
+  // (docs/superpowers/specs/2026-11-14-paid-plan-design.md). The day `offered`
+  // turns true, reread every sentence on both pages that says "not yet" or
+  // "when paid plans begin".
+  payments: {
+    offered: false,
+    // US dollars for one month.
+    priceUsd: 15,
+    // The payment after which nothing more is charged.
+    paymentsToCap: 4,
+    // Days of full access the last payment buys. The pages say "two years".
+    paidUpDays: 730,
+    // Days after a payment within which it is refunded in full on request.
+    refundDays: 14,
+    // The company that takes the payment, on its own pages.
+    processor: 'Stripe',
+  },
 } as const;
 
 // A legal page that tells a reader to write to nobody must not go live. The

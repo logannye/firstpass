@@ -9,6 +9,10 @@ export const metadata: Metadata = {
   description: 'The rules for using firstpass, a practice tool for the USMLE Step 1 exam.',
 };
 
+// "Fourth", from the number in lib/site/legal.ts, so the terms cannot name a
+// different payment from the one the code stops at.
+const PAYMENT_ORDINAL = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'][LEGAL.payments.paymentsToCap - 1];
+
 const sections: LegalSection[] = [
   {
     id: 'what-firstpass-is',
@@ -114,6 +118,40 @@ const sections: LegalSection[] = [
         <p>
           If you send us a correction, a suggestion or other feedback, we may use it to improve
           firstpass without owing you anything for it.
+        </p>
+      </>
+    ),
+  },
+  {
+    id: 'paid-plans',
+    title: 'Paid plans',
+    body: (
+      <>
+        <p>
+          No paid plan is offered yet. Everything on firstpass is free today, and nothing in this
+          section applies until a paid plan is on sale. When one is, these are its terms.
+        </p>
+        <p>
+          Full access is ${LEGAL.payments.priceUsd} a month. The {PAYMENT_ORDINAL} payment is the
+          last. After it you have full access for two years from that payment, and you are never
+          charged again. The plan renews each month until then, charged to the card you paid with.
+        </p>
+        <p>
+          Stop any time from the Manage payment link on your dashboard. You keep full access to the
+          end of the month you paid for. Payments you have made still count if you come back later.
+        </p>
+        <p>
+          We refund any payment in full if you ask within {LEGAL.payments.refundDays} days of it, by
+          writing to <ContactEmail />. A refunded payment no longer counts toward the last one.
+        </p>
+        <p>
+          This is not a promise that you will pass. If you have made every payment, sit Step 1 and
+          do not pass, write to <ContactEmail /> and you get a further year of full access at no
+          charge.
+        </p>
+        <p>
+          A report for an exam day you have sat stays yours, and you can read it whether or not you
+          are paying.
         </p>
       </>
     ),

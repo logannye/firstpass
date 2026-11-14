@@ -60,7 +60,8 @@ const sections: LegalSection[] = [
 
         <h3>What we do not collect</h3>
         <p>
-          We do not ask for your name, your school, your exam date or any payment details. The site
+          We do not ask for your name, your school or your exam date, and we never see a card
+          number. The site
           carries no advertising, no analytics trackers and no social media buttons.
         </p>
       </>
@@ -133,6 +134,14 @@ const sections: LegalSection[] = [
           Two more carry the email you send us. <strong>ImprovMX</strong> forwards mail sent to{' '}
           <ContactEmail /> to our mailbox, and <strong>Google</strong> runs that mailbox, in Gmail.
           They are given what you write and the address you write from.
+        </p>
+        <p>
+          firstpass takes no payment today. When paid plans begin, {LEGAL.payments.processor} will
+          take the payment on its own pages. It will be given your email address and your card
+          details, and we will never see or store a card number. We will keep a reference to
+          your {LEGAL.payments.processor} customer record, how many payments you have made, and the
+          date your access runs to. This page will name {LEGAL.payments.processor} among the companies
+          above before the first payment is taken.
         </p>
         <p>Beyond those five, we share personal information only in these cases:</p>
         <ul>
