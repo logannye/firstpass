@@ -1,12 +1,17 @@
 # Charging for firstpass: what is free, what is paid, and the price
 
 **Date:** 2026-11-14
-**Status:** approved by Logan on 2026-11-14 ("Approve as written"), all ten decisions as
-Claude proposed them. Implementation is being prepared in review branches;
-nothing is merged or enabled for charging. The build follows
-`docs/superpowers/plans/2026-11-14-paid-plan.md`. Approval of the design is not approval
-to charge anyone: the switch stays off until the four conditions below are met and Logan
-says so.
+**Status:** approved by Logan on 2026-11-14 ("Approve as written"), with the
+subsequent implementation decisions below. The owner now authorizes completing
+launch blockers, end-to-end testing, merges, migrations, and deployment, then
+enabling paid production once ready. The four substantive readiness conditions
+under "Before any student is charged" have not been waived. The Stripe live account is connected and Managed Payments setup steps were
+observed as Complete on November 14. Live `charges_enabled` and the intended
+unattended runtime credential/cancellation policy are not yet verified. Physician
+review, explanations, legal review, and name clearance have no completion evidence
+in the repository. The implementation's
+`docs/BILLING.md` and `docs/SANDBOX_RESULTS.md` are the current release record.
+
 **Decided by Logan (2026-11-14):** he wants a student-friendly business model in which
 medical students pay a subscription, positioned to be attractive to first-year students
 studying for Step 1. He read a recommendation in conversation (sell the full test-day
@@ -14,7 +19,7 @@ rehearsal, keep practice free, a monthly price with a cap) and asked for it to b
 as a design.
 A reviewer that had not seen the work read the first draft against the code; what it found
 is folded in.
-**Implementation clarification (2026-11-14):** Logan requested resolution of the review findings and continued implementation, with charging disabled and pull requests for review. The clarifications below preserve the approved price and launch conditions: payments are counted within a purchase cycle; invoice outcomes and independent grants are retained; and prospective legal disclosure is the exception to hidden plan marketing while billing is off.
+**Earlier implementation boundary (2026-11-14; superseded by the launch authorization above):** Logan requested resolution of the review findings and continued implementation, with charging disabled and pull requests for review. The clarifications below preserve the approved price and launch conditions: payments are counted within a purchase cycle; invoice outcomes and independent grants are retained; and prospective legal disclosure is the exception to hidden plan marketing while billing is off.
 
 **Everything else in this document is Claude's proposal.** The calls that most deserve a
 look are numbered under "Decisions". Prices are starting points to test, not measured
@@ -120,8 +125,10 @@ Read in the code on 2026-11-14.
   that; a lawyer should confirm it, and the 2025 amendments, before launch.
 - **No public page states the size of the bank or lists what firstpass lacks.** A pricing
   page says what a plan includes, not what it does not.
-- **Sales tax on digital services differs by state.** Stripe can collect it; whether and
-  where firstpass must is a question for an accountant, not for this design.
+- **The owner selected Managed Payments for indirect tax handling.** Stripe acts as
+  merchant of record for that flow. Verify live eligibility, the chosen inclusive
+  price/category, and relevant jurisdiction behavior; the recorded sandbox
+  transaction does not establish the operator's broader tax obligations.
 
 ## Approaches
 
@@ -166,10 +173,10 @@ Three ways to charge were considered.
 
 ### The price
 
-> **$15 a month. The fourth payment is the last.**
-> After it you have full access for two years from that payment, with no further
-> automatic payments. Stop any time before that and you keep access to the end of the
-> month you paid for.
+> **$15 a month, including tax. The fourth payment is the last.**
+> After it you have full access for 730 days from that payment, with no further
+> automatic payments. Stop any time and keep all access already paid for and any
+> complimentary access. An unfinished purchase keeps its payment count.
 
 - Four payments, $60 in all, for one purchase cycle. A student who pays twice, stops,
   and comes back a year later has two left in that cycle. The fourth qualifying payment
@@ -220,10 +227,10 @@ request that turns it on, and the positioning test is changed with them:
 
 ## Before any student is charged
 
-Charging is switched on by one setting (below). Claude's recommendation is that it stays
-off until all four of these are true, and that is decision 1.
+The original approved decision was to wait until all four conditions below are
+true. The newer launch authorization does not itself establish or waive them.
 
-1. **A physician has read the questions a paid day can serve.** Today none has.
+1. **A physician has read the questions a paid day can serve.** No completed review is recorded.
 2. **Each question has at least a short explanation**, shown with the answer key after a
    study block and in the exam-day report. Without it the report tells a student what
    they missed and not why.
@@ -273,30 +280,36 @@ For the builder. Names are suggestions except where a test or a rule depends on 
 - **The confirmation that says how to cancel is Stripe's own receipt and emails.** The
   builder checks they say it; if they do not, firstpass must send one, which adds a
   sender to the privacy page.
-- **The cap is enforced by Stripe before recurring billing begins.** Hosted Checkout
-  uses setup mode to collect a payment method and explicit consent to the stated monthly
-  price and remaining number of payments. A verified setup completion creates a finite
-  Billing subscription schedule with that payment method, the remaining monthly periods
-  and `end_behavior: 'cancel'`. It does not create an unlimited subscription and hope
-  that a later webhook cancels it. No manual PaymentIntent renewal loop is used.
-  Schedule creation uses an idempotency key tied to the purchase/checkout identity.
-  A setup session alone grants no access; only a verified paid invoice does.
-  This choice must be checked through a real test-account flow, including the receipt
-  and the customer portal's cancellation behavior, before any live integration is enabled.
+- **Managed Payments is the selected provider flow.** The owner selected Stripe as
+  merchant of record, tax-inclusive USD 15, and tax category `txcd_20060058`.
+  Hosted subscription Checkout records an explicit FirstPass mandate and creates
+  the subscription; verified completion applies and verifies its finite `cancel_at`.
+  Initial payment and cap installation are not atomic. The recorded four-payment
+  sandbox test passed, but missing/delayed initial events and protective recovery
+  remain release gates. Later cap removal persists an alert and requests cancellation;
+  the observed development key required owner approval for that action.
+  A standard setup Checkout / finite Billing schedule remains a distinct alternative
+  implementation; it is not silently substituted for the selected Managed Payments
+  model. Only verified qualifying paid invoices grant access.
 - **Two gates:** `POST /api/exam-session` refuses to start a new day for an account
   without full access, and still resumes a day in progress for anyone. `POST /api/block`
   applies the weekly allowance to an account without full access.
-- **One switch, `BILLING_LIVE`,** a server environment variable that the wording reads
-  too. Off, every account has full access, the weekly allowance is not enforced, pricing
-  offers and the dashboard plan section are hidden, and checkout/portal/event endpoints
-  cannot create or change billing state. Prospective terms and privacy disclosure are
-  the explicit exception: they may describe a plan that is not yet offered. There is
-  no second availability flag in legal constants. On, the gates and pages apply; this
-  implementation still refuses live Stripe credentials until a separately reviewed launch.
-- **Stripe is not connected yet.** Logan confirmed no Stripe account exists during this
-  implementation. Code, fixture tests and local public-page checks can proceed; real
-  checkout, receipt and portal checks remain pending an authorized test account. This
-  implementation rejects live keys and provider calls outside local nonproduction use.
+- **Separate offer and servicing controls.** `BILLING_LIVE=1` plus a valid elapsed `BILLING_LAUNCH_AT` enables offers and
+  new-start gates. The immutable database launch cutoff must match. Atomic
+  membership admission adds the fixed 365-day founding grant for accounts created
+  before the cutoff, including late visits; it is not dependent on a bulk batch. Off, practice remains free and no new Checkout begins.
+  `BILLING_PROVIDER_MODE` separately controls billing servicing, which must remain
+  available to existing customers when offers pause. Prospective legal disclosure
+  remains visible when both controls are off; existing-purchase terms and payment
+  privacy remain visible while servicing is configured. No second availability
+  flag belongs in the legal constants. The current release still refuses new live
+  purchases in code.
+- **Stripe is connected to an authorized sandbox.** The official planner ran;
+  actual browser Checkout, signed events, four capped payments, reconciliation,
+  and approval-assisted cap-violation recovery are recorded in the implementation's
+  sandbox results. Live charge capability, unattended runtime policy, and the remaining failure/recovery,
+  currency, hosted delivery, runtime approval-policy, and external Link-control
+  scenarios remain open. A sandbox pass is not production activation.
   Adding Stripe through Vercel and accepting its terms remain Logan's actions. Test mode
   and Stripe's published test cards are used for validation; no live key is used by an agent.
 
@@ -352,7 +365,10 @@ Claude's calls. Each is Logan's to change.
 8. **A free account cannot start a full day at all**, not even one. The alternative, one
    free day for every account, is the usual way to sell a product like this, but it
    gives away half of what the bank can serve fresh.
-9. **Stripe, through Vercel's marketplace.** It is the one payments product listed there.
+9. **Stripe, with the website hosted on Vercel.** The original proposal named
+   Vercel's marketplace. The implementation now uses the connected Stripe account
+   and official Stripe tooling; the owner selected Managed Payments as merchant
+   of record. No marketplace integration is assumed to be provisioned.
 
 10. **After the two years, a student may explicitly buy a new cycle on the same terms.**
     Its counter begins at zero and old invoice outcomes remain retained. A paused,
