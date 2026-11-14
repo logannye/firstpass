@@ -65,14 +65,20 @@ test('concurrent monitor is skipped, and database coverage overrides a clean bou
   const g = setup(); g.newJob = true; const report = await runCapMonitor(g.db, g.stripe, config);
   assert.equal(report.passed, false); assert.equal(report.coverageComplete, false);
 });
+test('an exhausted invocation deadline skips provider work and persists incomplete coverage', async () => {
+  const f = setup(); let providerReads = 0;
+  f.stripe.subscriptions.retrieve = async () => { providerReads++; return clone(f.subscription); };
+  const report = await runCapMonitor(f.db, f.stripe, config, { deadlineAt: Date.now() - 1 });
+  assert.equal(providerReads, 0); assert.equal(report.passed, false);
+  assert.equal(f.finished.p_error, 'incomplete_batch'); assert.deepEqual(f.finished.p_results, []);
+});
 test('real monitor route authenticates before configuration and DB, and returns only redacted health', async () => {
   let dbCalls = 0, runs = 0;
   const { GET } = loadTypeScript(new URL('../../app/api/billing/monitor/route.ts', import.meta.url), {
     'node:crypto': { timingSafeEqual: (a,b) => a.equals(b) },
-    '@/lib/exam/db': { serviceClient: () => { dbCalls++; return {}; } },
     '@/lib/billing/runtime': { serviceConfigured: () => true },
-    '@/lib/billing/stripe': { billingConfig: () => config, billingStripe: () => ({}) },
-    '@/lib/billing/cap-monitor': { runCapMonitor: async () => { runs++; return { passed: true, coverageComplete: true, inspected: 1 }; } },
+    '@/lib/billing/stripe': { billingConfig: () => config },
+    '@/lib/billing/monitor-runtime': { runBoundedCapMonitor: async () => { dbCalls++; runs++; return { passed: true, coverageComplete: true, inspected: 1 }; } },
   });
   const old = process.env.CRON_SECRET; process.env.CRON_SECRET = 'fixture-only-cron-secret';
   try {
@@ -90,10 +96,24 @@ test('disabled monitor route returns 404 before reading provider configuration o
   const forbidden = () => { reads++; throw Error('must not run'); };
   const { GET } = loadTypeScript(new URL('../../app/api/billing/monitor/route.ts', import.meta.url), {
     'node:crypto': { timingSafeEqual: forbidden },
-    '@/lib/exam/db': { serviceClient: forbidden },
     '@/lib/billing/runtime': { serviceConfigured: () => false },
-    '@/lib/billing/stripe': { billingConfig: forbidden, billingStripe: forbidden },
-    '@/lib/billing/cap-monitor': { runCapMonitor: forbidden },
+    '@/lib/billing/stripe': { billingConfig: forbidden },
+    '@/lib/billing/monitor-runtime': { runBoundedCapMonitor: forbidden },
   });
   assert.equal((await GET(new Request('http://localhost:3000/api/billing/monitor'))).status, 404); assert.equal(reads, 0);
+});
+
+test('a bounded runtime timeout returns 503 without exposing credential or provider error text', async () => {
+  const { GET, maxDuration } = loadTypeScript(new URL('../../app/api/billing/monitor/route.ts', import.meta.url), {
+    'node:crypto': { timingSafeEqual: (a,b) => a.equals(b) },
+    '@/lib/billing/runtime': { serviceConfigured: () => true },
+    '@/lib/billing/stripe': { billingConfig: () => config },
+    '@/lib/billing/monitor-runtime': { runBoundedCapMonitor: async () => { throw Error('timeout with private-fixture-provider-detail'); } },
+  });
+  const old = process.env.CRON_SECRET; process.env.CRON_SECRET = 'fixture-only-cron-secret';
+  try {
+    const response = await GET(new Request('http://localhost:3000/api/billing/monitor', { headers: { authorization: `Bearer ${process.env.CRON_SECRET}` } }));
+    assert.equal(maxDuration, 60); assert.equal(response.status, 503);
+    assert.deepEqual(await response.json(), { error: 'Billing monitor unavailable.' });
+  } finally { if (old === undefined) delete process.env.CRON_SECRET; else process.env.CRON_SECRET = old; }
 });
