@@ -195,7 +195,10 @@
           '<th scope="row">' + (i + 1) + '</th>' +
           answerCell(r.chosen, r.chosenText) +
           answerCell(r.answer, r.answerText) +
-          '<td>' + (r.correct ? "Correct" : "Incorrect") + '</td></tr>';
+          '<td>' + (r.correct ? "Correct" : "Incorrect") + '</td></tr>' +
+          (typeof r.explanation === "string" && r.explanation.trim()
+            ? '<tr><td colspan="4" class="keyExplanation"><strong>Explanation</strong>' + r.explanation.split(/\n\s*\n/).map(function (text) { return '<p>' + esc(text) + '</p>'; }).join("") + '</td></tr>'
+            : '');
       }).join("") +
       '</tbody></table>';
   }

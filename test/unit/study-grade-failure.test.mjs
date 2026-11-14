@@ -1,9 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { loadTypeScript } from '../load-typescript.mjs';
+import { questionHash, approvedExplanation } from '../../lib/exam/explanations.ts';
 
 const blockId = '00000000-0000-4000-8000-000000000001';
-const item = (id) => ({ id, answer: 'B', options: [{ label: 'A', text: 'First' }, { label: 'B', text: 'Second' }] });
+const item = (id) => ({ id, stem: 'Fixture stem', answer: 'B', options: [{ label: 'A', text: 'First' }, { label: 'B', text: 'Second' }] });
 
 function setup() {
   const state = {
@@ -35,6 +36,7 @@ function setup() {
     '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: { id: 'owner' } } }) } }) },
     '@/lib/exam/db': { serviceClient: () => db },
     '@/lib/exam/session': {},
+    '@/lib/exam/explanations': { approvedExplanation },
   });
   const end = () => POST(new Request('http://local.test/end', {
     method: 'POST', body: JSON.stringify({ responses: [] }),
@@ -81,4 +83,18 @@ test('a successful empty responses query legitimately grades every question blan
   const body = await result.json();
   assert.deepEqual(body.score, { right: 0, total: 2 });
   assert.ok(body.results.every((r) => r.chosen === null && r.answer === 'B'));
+});
+
+test('Study returns only revision-verified explanation text after the saved block is sealed', async () => {
+  const { state, end } = setup();
+  const q = state.items.data[0];
+  q.explanation = { status: 'approved', questionHash: questionHash(q), text: 'Fixture explanation', reviewedBy: 'Test reviewer', reviewedAt: '2026-11-14T00:00:00Z', source: 'test-only' };
+  const response = await end(), body = await response.json();
+  assert.equal(state.block.status, 'ended');
+  assert.equal(body.results[0].explanation, 'Fixture explanation');
+  assert.equal(body.results[1].explanation, null);
+  assert.doesNotMatch(JSON.stringify(body), /questionHash|reviewedBy|test-only/);
+  assert.equal(response.headers.get('cache-control'), 'private, no-store');
+  q.stem = 'Changed after review';
+  assert.equal((await (await end()).json()).results[0].explanation, null);
 });

@@ -11,7 +11,7 @@ const psql = process.env.FIRSTPASS_TEST_PSQL || 'psql';
 if (database) {
   const url = new URL(database);
   assert.ok(['localhost', '127.0.0.1', '[::1]'].includes(url.hostname), 'only a local database is allowed');
-  assert.equal(url.pathname, '/firstpass_test', 'only the disposable firstpass_test database is allowed');
+  assert.ok(['/firstpass_test', '/firstpass_explanations_test'].includes(url.pathname), 'only a named disposable test database is allowed');
 }
 
 function sql(input) {
@@ -64,6 +64,23 @@ const call = (time = 'clock_timestamp()', version = '0', user = owner) => `
 const saved = `select jsonb_agg(jsonb_build_object('id', item_id, 'chosen', chosen, 'marked', marked) order by item_id)
   from responses where block_id = '${block}';`;
 const onlyOriginal = [{ id: 'q1', chosen: 'A', marked: false }];
+
+test('approved explanations remain private under the existing item RLS and reject malformed stored approval', { skip }, () => {
+  const approval = JSON.stringify({ status: 'approved', questionHash: 'a'.repeat(64), text: 'Fixture explanation', reviewedBy: 'Fixture reviewer', reviewedAt: '2026-11-14T00:00:00Z', source: 'test-only' });
+  const result = sql(`begin; ${fixture}
+    update items set explanation='${approval}' where id='q1';
+    grant usage on schema public to authenticated;grant select on items to authenticated;
+    set local role authenticated;select count(*) from items;reset role;
+    select explanation->>'text' from items where id='q1';
+    do $$ begin
+      begin update items set explanation='{"status":null,"questionHash":"${'a'.repeat(64)}","text":"Fixture","reviewedBy":"Test","reviewedAt":"2026-11-14","source":"test"}' where id='q1';
+        raise exception 'malformed approval accepted';exception when check_violation then null;end;
+      begin update items set explanation='{"text":"Unapproved fixture"}' where id='q1';
+        raise exception 'unaudited text accepted';exception when check_violation then null;end;
+    end $$;
+    update items set explanation=null where id='q1';rollback;`).split('\n');
+  assert.deepEqual(result, ['0', 'Fixture explanation']);
+});
 
 for (const clock of ['phase', 'day']) {
   test(`${clock} deadline seals previously saved answers despite a backdated final snapshot`, { skip }, () => {

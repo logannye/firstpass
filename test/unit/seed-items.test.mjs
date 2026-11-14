@@ -16,6 +16,7 @@ import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { questionHash } from '../../lib/exam/explanations.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const TOOL = join(root, 'tools/seed-items.mjs');
@@ -118,18 +119,19 @@ const retiredS3 = { id: 's3', date: '2026-12-01', reason: 'Replaced by a new que
 
 // Runs the tool once on a bank and a record of this file's own. `args`
 // replaces the arguments after the tool's name; `files` are there to build them.
-async function seed({ database, bank, record, args }) {
+async function seed({ database, bank, record, args, explanations = [] }) {
   const db = await fakeDatabase(database);
   const dir = mkdtempSync(join(tmpdir(), 'seed-items-'));
   try {
-    const files = { bank: join(dir, 'questions.js'), record: join(dir, 'right-answers.json') };
+    const files = { bank: join(dir, 'questions.js'), record: join(dir, 'right-answers.json'), explanations: join(dir, 'approved-explanations.json') };
     writeFileSync(files.bank, `window.STEP1_QUESTIONS = ${JSON.stringify(bank, null, 2)};\n`);
     if (record !== undefined) writeFileSync(files.record, JSON.stringify(record, null, 2));
+    writeFileSync(files.explanations, JSON.stringify({ version: 1, explanations }));
     assert.match(db.url, /^http:\/\/127\.0\.0\.1:\d+$/, 'the tool is only ever pointed at the server this file started');
     // Written out in full, and never ...process.env: the unit tier is started
     // with .env.local, which holds the real database's address and its key.
     const env = { PATH: process.env.PATH, NEXT_PUBLIC_SUPABASE_URL: db.url, SUPABASE_SERVICE_ROLE_KEY: KEY };
-    const argv = args ? args(files) : ['--bank', files.bank, '--record', files.record];
+    const argv = args ? args(files) : ['--bank', files.bank, '--record', files.record, '--explanations', files.explanations];
     const run = await new Promise((resolve, reject) => {
       const child = spawn(process.execPath, [TOOL, ...argv], { env, cwd: dir, stdio: ['ignore', 'pipe', 'pipe'] });
       let stdout = '';
@@ -148,6 +150,17 @@ async function seed({ database, bank, record, args }) {
 }
 
 const allLive = { s1: 'live', s2: 'live', s3: 'live' };
+
+test('only approved revision-bound explanation content is seeded; mismatches send no requests', async () => {
+  const bank = [s1(), s2(), s3()];
+  const approved = { id: 's1', status: 'approved', questionHash: questionHash(bank[0]), text: 'Fixture explanation', reviewedBy: 'Fixture reviewer', reviewedAt: '2026-11-14T00:00:00Z', source: 'test-only' };
+  const good = await seed({ bank, record: recordOf(), explanations: [approved] });
+  assert.equal(good.code, 0, good.stderr);
+  const rows = JSON.parse(good.db.sent('POST', '/rest/v1/items')[0].body);
+  assert.equal(rows[0].explanation.text, approved.text); assert.equal(rows[1].explanation, null);
+  const bad = await seed({ bank, record: recordOf(), explanations: [{ ...approved, questionHash: '0'.repeat(64) }] });
+  assert.notEqual(bad.code, 0); assert.deepEqual(bad.db.requests, []);
+});
 
 test('a bank that moves a right answer is refused, and nothing is sent', async () => {
   const moved = question('s1', 'A', ['Beta', 'Alpha', 'Gamma']);
