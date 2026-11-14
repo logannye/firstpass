@@ -1,0 +1,3554 @@
+[
+ {
+  "id": "q01",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Calcific aortic stenosis",
+  "concept": "Delayed small carotid upstroke with single S2 and radiating murmur indicates aortic stenosis",
+  "asks": "cause"
+ },
+ {
+  "id": "q02",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Asbestosis, shipyard insulation worker",
+  "concept": "Asbestos exposure causes diffuse interstitial lung fibrosis with calcified pleural plaques",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q03",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Limited English proficiency interpreter use",
+  "concept": "Professional interpreter, not a child family member, should be used for medical communication",
+  "asks": "communication"
+ },
+ {
+  "id": "q04",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Metformin therapy for type 2 diabetes",
+  "concept": "Metformin lowers glucose mainly by decreasing hepatic gluconeogenesis",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q05",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Iron deficiency anemia, menorrhagia",
+  "concept": "Microcytosis with high RDW and brittle nails from chronic menstrual blood loss indicates iron deficiency",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q06",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parkinson disease with Lewy bodies",
+  "concept": "Lewy bodies in substantia nigra neurons are composed mainly of alpha-synuclein",
+  "asks": "finding"
+ },
+ {
+  "id": "q07",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatitis B vaccine immunity serology",
+  "concept": "Isolated anti-HBs without anti-HBc indicates vaccine-induced immunity",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q08",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute gout, thiazide use",
+  "concept": "Acute monoarthritis of first MTP with inflammatory negative-Gram fluid is gout",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q09",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acetaminophen overdose hepatotoxicity",
+  "concept": "NAPQI accumulates after glutathione depletion and causes centrilobular hepatocyte necrosis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q10",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Furosemide loop diuretic action",
+  "concept": "Loop diuretics inhibit the thick ascending limb Na-K-2Cl cotransporter",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q11",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Diagnostic assay sensitivity calculation",
+  "concept": "Sensitivity equals true positives over all diseased: 180 of 200 is 90 percent",
+  "asks": "calculation"
+ },
+ {
+  "id": "q12",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nitroglycerin in stable angina",
+  "concept": "Nitroglycerin venodilation decreases ventricular preload and myocardial oxygen demand",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q13",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Normal bereavement versus major depression",
+  "concept": "Depressive symptoms persisting with pervasive anhedonia meet major depressive disorder criteria after bereavement",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q14",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Graves disease hyperthyroidism",
+  "concept": "Diffuse goiter, bruit, and ophthalmopathy with suppressed TSH indicate Graves disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q15",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Duchenne muscular dystrophy",
+  "concept": "Duchenne results from out-of-frame deletion in the dystrophin gene",
+  "asks": "cause"
+ },
+ {
+  "id": "q16",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic granulomatous disease",
+  "concept": "Absent dihydrorhodamine fluorescence reflects NADPH oxidase deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q17",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "9-month infant developmental milestones",
+  "concept": "A 9-month-old can typically pull to stand after sitting unsupported",
+  "asks": "finding"
+ },
+ {
+  "id": "q18",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Minimal change disease nephrotic syndrome",
+  "concept": "Child with nephrotic syndrome and bland sediment most likely has minimal change disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q19",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Septic shock from urinary catheter",
+  "concept": "High cardiac index with low SVR after fluids indicates distributive septic shock",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q20",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Informed refusal by capacitated patient",
+  "concept": "Capacitated patient's refusal is respected; explore his reasons rather than override or involve family",
+  "asks": "next-step"
+ },
+ {
+  "id": "q21",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Celiac disease with dermatitis herpetiformis",
+  "concept": "Pruritic extensor vesicles with iron deficiency and diarrhea indicate celiac disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q22",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early atherosclerosis fatty streak pathogenesis",
+  "concept": "Endothelial dysfunction with lipoprotein entry precedes foam cell fatty streak formation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q23",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anterior cerebral artery stroke",
+  "concept": "Contralateral leg-predominant weakness with abulia indicates anterior cerebral artery occlusion",
+  "asks": "structure"
+ },
+ {
+  "id": "q24",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "ACTH-dependent Cushing disease",
+  "concept": "Suppression with high-dose dexamethasone localizes ACTH excess to a pituitary adenoma",
+  "asks": "cause"
+ },
+ {
+  "id": "q25",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sickle cell vaso-occlusion",
+  "concept": "Valine substitution allows polymerization of deoxygenated HbS causing sickling and vaso-occlusion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q26",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alendronate for osteoporosis",
+  "concept": "Nitrogen-containing bisphosphonates inhibit farnesyl pyrophosphate synthase in osteoclasts",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q27",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neonatal respiratory distress syndrome",
+  "concept": "Surfactant deficiency stems from immature type II pneumocytes in preterm infants",
+  "asks": "cause"
+ },
+ {
+  "id": "q28",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Recall bias in case-control study",
+  "concept": "Cases recall exposures more thoroughly than controls, producing recall bias",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q29",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "AL amyloidosis cardiac involvement",
+  "concept": "Amyloid is composed of proteins misfolded into beta-pleated sheets",
+  "asks": "finding"
+ },
+ {
+  "id": "q30",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conductive hearing loss, cerumen",
+  "concept": "Rinne negative with Weber lateralizing to affected ear indicates conductive loss from cerumen",
+  "asks": "cause"
+ },
+ {
+  "id": "q31",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tetralogy of Fallot",
+  "concept": "Cyanotic spells with boot-shaped heart and oligemic lungs indicate tetralogy of Fallot",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q32",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Polycystic ovary syndrome hirsutism",
+  "concept": "Insulin resistance and LH excess drive increased ovarian androgen production in PCOS",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q33",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lactose intolerance",
+  "concept": "Acidic osmotic diarrhea after milk reflects brush border lactase deficiency",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q34",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Penicillin-induced hemolytic anemia",
+  "concept": "Drug-adsorbed antibody binding to erythrocytes causes IgG-mediated extravascular hemolysis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q35",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diabetic ketoacidosis acid-base",
+  "concept": "Low pH and bicarbonate with elevated anion gap and respiratory compensation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q36",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Psoriasis vulgaris",
+  "concept": "Psoriatic epidermal changes arise from increased keratinocyte proliferation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q37",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Breaking bad news SPIKES approach",
+  "concept": "Begin by assessing the patient's understanding before disclosing the diagnosis",
+  "asks": "communication"
+ },
+ {
+  "id": "q38",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myasthenia gravis",
+  "concept": "Fatigable weakness with decremental response indicates antibodies to acetylcholine receptors",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q39",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anaphylaxis after wasp sting",
+  "concept": "Type I hypersensitivity is mediated by antigen cross-linking of IgE on mast cells",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q40",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preeclampsia pathogenesis",
+  "concept": "Failed trophoblast remodeling of spiral arteries initiates placental ischemia in preeclampsia",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q41",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normal puberty sequence in boys",
+  "concept": "Testicular enlargement is the first sign of male puberty",
+  "asks": "finding"
+ },
+ {
+  "id": "q42",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hemophilia A",
+  "concept": "Corrected PTT with hemarthrosis in a boy indicates factor VIII deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q43",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "G6PD deficiency primaquine hemolysis",
+  "concept": "G6PD generates NADPH needed for glutathione reduction against oxidant stress",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q44",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitamin B12 deficiency",
+  "concept": "Macrocytosis, hypersegmented neutrophils, elevated homocysteine with neuropathy indicate cobalamin deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q45",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hereditary spherocytosis",
+  "concept": "Spherocytes are removed by splenic red pulp macrophages",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q46",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "X-linked agammaglobulinemia",
+  "concept": "Absent B cells reflect failure of pre-B cell maturation from BTK defect",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q47",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "DiGeorge syndrome",
+  "concept": "Hypocalcemia, absent thymus, and heart defect arise from third and fourth pharyngeal pouch maldevelopment",
+  "asks": "structure"
+ },
+ {
+  "id": "q48",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Classic Hodgkin lymphoma",
+  "concept": "Reed-Sternberg cells in nodular sclerosis background indicate classic Hodgkin lymphoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q49",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronic lymphocytic leukemia",
+  "concept": "Monoclonal CD5, CD19, CD23 positive B cells indicate chronic lymphocytic leukemia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q50",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thrombotic thrombocytopenic purpura",
+  "concept": "Fever, confusion, schistocytes with normal coagulation indicate TTP",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q51",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Multiple sclerosis",
+  "concept": "Relapsing CNS episodes with oligoclonal bands reflect immune-mediated central demyelination",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q52",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cerebral toxoplasmosis in HIV",
+  "concept": "Toxoplasma is acquired by ingesting undercooked meat containing cysts",
+  "asks": "cause"
+ },
+ {
+  "id": "q53",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lorazepam benzodiazepine action",
+  "concept": "Benzodiazepines increase frequency of GABA-A chloride channel opening",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q54",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wernicke aphasia",
+  "concept": "Fluent paraphasic speech with unawareness localizes to left superior temporal gyrus",
+  "asks": "structure"
+ },
+ {
+  "id": "q55",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Haloperidol parkinsonism",
+  "concept": "Antipsychotic parkinsonism results from nigrostriatal D2 receptor blockade",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q56",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancoast tumor Horner syndrome",
+  "concept": "Apical lung mass damages the cervical sympathetic chain causing ptosis",
+  "asks": "structure"
+ },
+ {
+  "id": "q57",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Schizophrenia",
+  "concept": "Delusions with social decline over more than six months indicate schizophrenia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q58",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Guillain-Barre syndrome",
+  "concept": "Ascending weakness with albuminocytologic dissociation indicates Guillain-Barre syndrome",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q59",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bacterial meningitis",
+  "concept": "Neutrophilic CSF with low glucose and high protein indicates bacterial meningitis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q60",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Radial nerve injury, humeral shaft fracture",
+  "concept": "Midshaft humeral fracture injures the radial nerve causing wrist drop",
+  "asks": "structure"
+ },
+ {
+  "id": "q61",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Malignant hyperthermia",
+  "concept": "Volatile anesthetic and succinylcholine trigger hyperthermia from ryanodine receptor abnormality",
+  "asks": "cause"
+ },
+ {
+  "id": "q62",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutritional rickets",
+  "concept": "Vitamin D deficiency lowers calcium and phosphate and raises PTH",
+  "asks": "finding"
+ },
+ {
+  "id": "q63",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impetigo, Staphylococcus aureus",
+  "concept": "Protein A binds the Fc portion of IgG, blocking opsonization",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q64",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Melanoma prognostic factor",
+  "concept": "Breslow depth of invasion best predicts metastatic risk",
+  "asks": "finding"
+ },
+ {
+  "id": "q65",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Osteogenesis imperfecta",
+  "concept": "Fractures, blue sclerae, dentinogenesis imperfecta reflect defective type I collagen synthesis",
+  "asks": "cause"
+ },
+ {
+  "id": "q66",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Septic arthritis of knee",
+  "concept": "Very high synovial neutrophil count without crystals indicates septic arthritis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q67",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Stevens-Johnson syndrome",
+  "concept": "Painful rash with mucosal erosions under 10 percent BSA is Stevens-Johnson syndrome",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q68",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Frank-Starling relationship",
+  "concept": "Length-dependent activation increases myofilament calcium sensitivity at greater sarcomere length",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q69",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Beta-blocker in heart failure",
+  "concept": "Chronic beta blockade benefits by reducing catecholamine-induced myocyte injury",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q70",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cardiac ventricular action potential plateau",
+  "concept": "Plateau reflects calcium influx through L-type channels balancing potassium efflux",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q71",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Baroreceptor reflex on standing",
+  "concept": "Orthostatic reflex starts with decreased firing of carotid sinus and aortic arch baroreceptors",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q72",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Viridans streptococcal endocarditis",
+  "concept": "Dextran production binds fibrin-platelet vegetations on damaged valves",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q73",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Digoxin inotropic action",
+  "concept": "Digoxin inhibits Na-K-ATPase, raising intracellular calcium via sodium-calcium exchange",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q74",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rheumatic mitral stenosis",
+  "concept": "Diastolic apical rumble in immigrant woman indicates mitral stenosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q75",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lobar pneumonia hypoxemia",
+  "concept": "Hypoxemia correcting with 100 percent oxygen indicates ventilation-perfusion mismatch",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q76",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxygen-hemoglobin curve right shift",
+  "concept": "Exercising muscle shifts curve right via increased PCO2",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q77",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alpha-1 antitrypsin deficiency emphysema",
+  "concept": "Unopposed neutrophil elastase destroys alveolar walls from alpha-1 antitrypsin deficiency",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q78",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Decompensated cirrhosis with ascites",
+  "concept": "Cirrhosis findings reflect decreased effective arterial volume with RAAS and ADH activation",
+  "asks": "finding"
+ },
+ {
+  "id": "q79",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "SIADH from small cell lung cancer",
+  "concept": "Euvolemic hyponatremia with high urine sodium indicates inappropriate ADH secretion",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q80",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Countercurrent multiplier, thick ascending limb",
+  "concept": "Thick ascending limb reabsorbs solute without water, creating medullary gradient",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q81",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mycoplasma pneumoniae pneumonia",
+  "concept": "Absent cell wall explains no Gram staining and beta-lactam resistance",
+  "asks": "cause"
+ },
+ {
+  "id": "q82",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute pulmonary embolism",
+  "concept": "Sudden pleuritic chest pain and dyspnea with clear lungs indicates pulmonary embolism",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q83",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute pyelonephritis",
+  "concept": "Fever, flank pain, leukocyte casts, gram-negative rods indicate pyelonephritis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q84",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Goodpasture syndrome",
+  "concept": "Linear IgG on glomerular basement membrane with hemoptysis indicates anti-GBM disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q85",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Helicobacter pylori duodenal ulcer",
+  "concept": "H. pylori urease hydrolyzes urea to ammonia, neutralizing gastric acid",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q86",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Esophageal varices portosystemic anastomosis",
+  "concept": "Esophageal varices form between left gastric and azygos veins",
+  "asks": "structure"
+ },
+ {
+  "id": "q87",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gilbert syndrome",
+  "concept": "Unconjugated hyperbilirubinemia with fasting reflects reduced UDP-glucuronosyltransferase activity",
+  "asks": "cause"
+ },
+ {
+  "id": "q88",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cholecystokinin physiology",
+  "concept": "Duodenal fat stimulates CCK, causing gallbladder contraction and pancreatic enzyme secretion",
+  "asks": "finding"
+ },
+ {
+  "id": "q89",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "B12 deficiency after gastrectomy",
+  "concept": "Total gastrectomy removes intrinsic factor, causing macrocytic anemia",
+  "asks": "cause"
+ },
+ {
+  "id": "q90",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute appendicitis",
+  "concept": "Migratory periumbilical to right lower quadrant pain with rebound indicates appendicitis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q91",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hashimoto thyroiditis autoantibodies",
+  "concept": "Antibodies target thyroid peroxidase, impairing iodide oxidation and organification",
+  "asks": "finding"
+ },
+ {
+  "id": "q92",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Insulin signaling GLUT4",
+  "concept": "Rapid insulin effect results from GLUT4 translocation to the plasma membrane",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q93",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Midcycle LH surge",
+  "concept": "Sustained high estradiol exerts positive feedback on pituitary to trigger LH surge",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q94",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "5-alpha-reductase deficiency",
+  "concept": "Elevated testosterone to DHT ratio with pubertal virilization indicates 5-alpha-reductase deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q95",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parathyroid hormone renal effects",
+  "concept": "PTH increases calcium reabsorption, decreases phosphate reabsorption, increases calcitriol synthesis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q96",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital adrenal hyperplasia, salt wasting",
+  "concept": "Elevated 17-hydroxyprogesterone with hyponatremia and hyperkalemia indicates 21-hydroxylase deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q97",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ureteral injury at hysterectomy",
+  "concept": "Postoperative flank pain with hydronephrosis indicates ureteral injury near uterine artery",
+  "asks": "structure"
+ },
+ {
+  "id": "q98",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Human chorionic gonadotropin function",
+  "concept": "hCG maintains the corpus luteum in early pregnancy",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q99",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acromegaly, GH action",
+  "concept": "Growth hormone effects on tissues are mediated by hepatic IGF-1",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q100",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "New-onset type 1 diabetes, DKA",
+  "concept": "Low C-peptide with ketoacidosis in adolescent indicates type 1 diabetes",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q101",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ruptured ectopic pregnancy",
+  "concept": "Adnexal mass, no intrauterine sac, free pelvic fluid indicates ectopic pregnancy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q102",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary hyperparathyroidism",
+  "concept": "Hypercalcemia with inappropriately high PTH and hypercalciuria indicates primary hyperparathyroidism",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q103",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wernicke encephalopathy thiamine",
+  "concept": "Thiamine is cofactor for pyruvate dehydrogenase among listed enzymes",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q104",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apoptosis versus necrosis",
+  "concept": "Apoptosis is an energy-dependent, regulated form of cell death",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q105",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbon monoxide poisoning blood gas",
+  "concept": "CO leaves PaO2 normal but lowers oxygen content and saturation",
+  "asks": "finding"
+ },
+ {
+  "id": "q106",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reperfusion injury",
+  "concept": "Reperfusion causes additional myocyte injury through reactive oxygen species generation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q107",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hereditary retinoblastoma",
+  "concept": "Inherited RB1 allele needs only one somatic hit, causing early bilateral disease",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q108",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hereditary angioedema",
+  "concept": "Recurrent angioedema with low C4 indicates C1 esterase inhibitor deficiency",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q109",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Childhood lead poisoning",
+  "concept": "Basophilic stippling with abdominal pain and constipation in toddler indicates lead poisoning",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q110",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Systemic lupus erythematosus",
+  "concept": "Photosensitive rash, arthritis, cytopenias, proteinuria, high ANA indicate lupus",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q111",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Number needed to treat calculation",
+  "concept": "NNT is reciprocal of absolute risk reduction, here 25",
+  "asks": "calculation"
+ },
+ {
+  "id": "q112",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Cohort study, nonsignificant RR",
+  "concept": "Relative risk with CI including 1.0 indicates no statistically significant association",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q113",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Coffee, smoking, lung cancer",
+  "concept": "Smoking is a confounder when stratification removes the apparent exposure-disease association",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q114",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Life-prolonging non-curative treatment",
+  "concept": "Prolonging survival without changing incidence leaves incidence unchanged and raises prevalence",
+  "asks": "finding"
+ },
+ {
+  "id": "q115",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Delirium refusing antibiotics, capacity",
+  "concept": "Assess decision-making capacity before honoring or overriding refusal in acutely confused patient",
+  "asks": "next-step"
+ },
+ {
+  "id": "q116",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Medication dosing error disclosure",
+  "concept": "Physician should disclose a medical error to the patient and apologize, even without harm",
+  "asks": "communication"
+ },
+ {
+  "id": "q117",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Smoker ambivalent, motivational interviewing",
+  "concept": "Open-ended question exploring ambivalence is the best motivational interviewing response",
+  "asks": "communication"
+ },
+ {
+  "id": "q118",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Minor requesting STI testing",
+  "concept": "Minor may consent to STI testing by statute; perform testing and discuss confidentiality",
+  "asks": "next-step"
+ },
+ {
+  "id": "q119",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Low back pain, patient requests MRI",
+  "concept": "Explore the patient's underlying worry first with an open-ended question",
+  "asks": "communication"
+ },
+ {
+  "id": "q120",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Surrogate disagreement, dementia, ventilation",
+  "concept": "Patient's previously expressed wishes should guide decision, substituted judgment standard",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q121",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normal aging pulmonary function",
+  "concept": "Aging lowers FVC, raises residual volume, leaves total lung capacity unchanged",
+  "asks": "finding"
+ },
+ {
+  "id": "q122",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neonatal vitamin K deficiency bleeding",
+  "concept": "Vitamin K is the cofactor for gamma-carboxylation of clotting factor glutamate residues",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q123",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Alcoholic macrocytic anemia, glossitis",
+  "concept": "Poor diet with normal neurologic exam and macrocytosis indicates folate deficiency",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q124",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parvovirus B19 aplastic crisis, sickle",
+  "concept": "Parvovirus B19 is a nonenveloped single-stranded DNA virus",
+  "asks": "cause"
+ },
+ {
+  "id": "q125",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitamin B12 deficiency, vegan diet",
+  "concept": "B12 deficiency subacute combined degeneration affects dorsal columns and lateral corticospinal tracts",
+  "asks": "structure"
+ },
+ {
+  "id": "q126",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bulimia nervosa with syncope",
+  "concept": "Recurrent binge eating with normal BMI and compensatory behavior indicates bulimia nervosa",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q127",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isoniazid peripheral neuropathy, B6",
+  "concept": "Pyridoxine is cofactor for transamination of amino acids",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q128",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Scurvy, vitamin C deficiency",
+  "concept": "Vitamin C is required for hydroxylation of proline residues in collagen",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q129",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pellagra, maize diet",
+  "concept": "Rash, diarrhea, dementia with maize diet indicates niacin deficiency",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q130",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chagas cardiomyopathy",
+  "concept": "Trypanosoma cruzi is transmitted by the reduviid bug",
+  "asks": "cause"
+ },
+ {
+  "id": "q131",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wet beriberi, thiamine deficiency",
+  "concept": "High-output heart failure hemodynamics: decreased SVR, increased cardiac output and preload",
+  "asks": "finding"
+ },
+ {
+  "id": "q132",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ileal resection, calcium oxalate stones",
+  "concept": "Fat malabsorption binds calcium, freeing oxalate for increased absorption and stones",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q133",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Legionella pneumonia",
+  "concept": "Legionella is cultured on buffered charcoal yeast extract agar",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q134",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cystic fibrosis with vitamin A deficiency",
+  "concept": "Steatorrhea, recurrent pneumonia, nasal polyps indicate cystic fibrosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q135",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron deficiency, coffee impairs absorption",
+  "concept": "Vitamin C helps maintain iron in absorbable ferrous state; coffee inhibits absorption",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q136",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clostridioides difficile colitis",
+  "concept": "C. difficile toxins inactivate Rho GTPases",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q137",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Valproate neural tube defect risk",
+  "concept": "Folic acid prevents neural tube defects by supporting neuropore closure",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q138",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endemic goiter, iodine deficiency",
+  "concept": "Low thyroid hormone raises pituitary TSH, causing diffuse goiter",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q139",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Post-trauma central diabetes insipidus",
+  "concept": "Basilar skull fracture with polyuria, hypernatremia, low urine osmolality indicates central DI",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q140",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Kwashiorkor",
+  "concept": "Hepatic steatosis from decreased apolipoprotein synthesis impairing VLDL export",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q141",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Zinc deficiency, prolonged TPN",
+  "concept": "Acral dermatitis, poor wound healing, dysgeusia on TPN indicate zinc deficiency",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q142",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Intention-to-treat analysis in RCT",
+  "concept": "Intention-to-treat analysis preserves randomization and prognostic balance between groups",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q143",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Vaccine hesitancy, parent concerns",
+  "concept": "Initial response is open-ended inquiry into the parent's specific concerns",
+  "asks": "communication"
+ },
+ {
+  "id": "q144",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Obesity counseling, hypertension",
+  "concept": "Ask permission before raising the weight topic",
+  "asks": "communication"
+ },
+ {
+  "id": "q145",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Child grief, magical thinking",
+  "concept": "Preoperational child's misunderstanding of death reflects normal cognitive development",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q146",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Warfarin, dietary vitamin K intake",
+  "concept": "Dietary vitamin K increases reduced vitamin K availability, opposing warfarin",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q147",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postsplenectomy fulminant sepsis",
+  "concept": "Spleen clears opsonized encapsulated bacteria via macrophages",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q148",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Multiple myeloma",
+  "concept": "Hypercalcemia, renal failure, anemia, high protein gap, bone lesions indicate multiple myeloma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q149",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Brown-Sequard thoracic hemisection",
+  "concept": "Ipsilateral vibration and motor loss indicate right hemisection of thoracic cord",
+  "asks": "structure"
+ },
+ {
+  "id": "q150",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Levodopa without carbidopa",
+  "concept": "Carbidopa inhibits peripheral dopa decarboxylase, reducing peripheral dopamine side effects",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q151",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Displacement defense mechanism",
+  "concept": "Redirecting anger from attending onto roommate is displacement",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q152",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Narcolepsy with cataplexy",
+  "concept": "Sleepiness, cataplexy, hypnagogic hallucinations, sleep paralysis indicate narcolepsy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q153",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erb palsy, shoulder dystocia",
+  "concept": "Waiter's tip posture indicates upper trunk brachial plexus injury",
+  "asks": "structure"
+ },
+ {
+  "id": "q154",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibular neck trauma, foot drop",
+  "concept": "Common fibular nerve is injured at the lateral fibular neck",
+  "asks": "structure"
+ },
+ {
+  "id": "q155",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sarcomere contraction band changes",
+  "concept": "Contraction leaves A band unchanged while I band and H zone shorten",
+  "asks": "finding"
+ },
+ {
+  "id": "q156",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Osteomalacia after gastric bypass",
+  "concept": "Vitamin D deficiency with malabsorption causes osteomalacia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q157",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "ACE inhibitor cough",
+  "concept": "ACE inhibitor cough is caused by accumulated bradykinin",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q158",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute anterior STEMI histology",
+  "concept": "Early infarct histology shows coagulative necrosis with neutrophilic infiltrate",
+  "asks": "finding"
+ },
+ {
+  "id": "q159",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Kawasaki disease",
+  "concept": "Prolonged fever, conjunctivitis, and mucocutaneous findings in child indicate Kawasaki disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q160",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Foreign body aspiration child",
+  "concept": "Right main bronchus is wider and more vertical, favoring aspiration",
+  "asks": "structure"
+ },
+ {
+  "id": "q161",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Exercise-induced asthma, albuterol",
+  "concept": "Beta-2 agonist acts by activating adenylate cyclase raising cAMP",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q162",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "PCP pneumonia, TMP-SMX prophylaxis",
+  "concept": "Trimethoprim-sulfamethoxazole inhibits folate synthesis",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q163",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inulin clearance GFR calculation",
+  "concept": "GFR equals urine concentration times flow divided by plasma concentration, 120 mL/min",
+  "asks": "calculation"
+ },
+ {
+  "id": "q164",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Poststreptococcal glomerulonephritis",
+  "concept": "Nephritic syndrome after skin infection indicates poststreptococcal glomerulonephritis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q165",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pediatric indirect inguinal hernia",
+  "concept": "Indirect hernia results from patent processus vaginalis",
+  "asks": "cause"
+ },
+ {
+  "id": "q166",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "GERD with Barrett esophagus",
+  "concept": "Barrett esophagus shows columnar epithelium with goblet cells",
+  "asks": "finding"
+ },
+ {
+  "id": "q167",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fish tapeworm B12 deficiency",
+  "concept": "Raw freshwater fish with megaloblastic anemia indicates Diphyllobothrium latum",
+  "asks": "cause"
+ },
+ {
+  "id": "q168",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thyroglossal duct cyst",
+  "concept": "Thyroglossal duct originates at the foramen cecum",
+  "asks": "structure"
+ },
+ {
+  "id": "q169",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sulfonylurea hypoglycemia",
+  "concept": "Sulfonylureas close ATP-sensitive potassium channels in beta cells",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q170",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sertoli cell ablation",
+  "concept": "Sertoli cells produce inhibin and form the blood-testis barrier",
+  "asks": "structure"
+ },
+ {
+  "id": "q171",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "CKD secondary hyperparathyroidism",
+  "concept": "Failing kidneys lose 1-alpha-hydroxylase, reducing active vitamin D",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q172",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Prolactinoma with amenorrhea",
+  "concept": "Amenorrhea, galactorrhea, headaches indicate prolactinoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q173",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Organophosphate poisoning, pralidoxime",
+  "concept": "Pralidoxime reactivates acetylcholinesterase",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q174",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal failure dosing adjustment",
+  "concept": "Renally cleared drug in ESRD requires unchanged dose with decreased frequency",
+  "asks": "calculation"
+ },
+ {
+  "id": "q175",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Toxic shock syndrome",
+  "concept": "Superantigen links MHC II to T-cell receptors independent of antigen",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q176",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Refeeding syndrome in anorexia",
+  "concept": "Refeeding after starvation causes hypophosphatemia and related complications",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q177",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Screening threshold lowered",
+  "concept": "Lower threshold increases sensitivity and decreases specificity",
+  "asks": "finding"
+ },
+ {
+  "id": "q178",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Statistical power of trial",
+  "concept": "Increasing sample size increases statistical power",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q179",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Impaired colleague physician",
+  "concept": "Report suspected impairment to the physician health program",
+  "asks": "next-step"
+ },
+ {
+  "id": "q180",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Health literacy, teach-back",
+  "concept": "Teach-back asking patient to describe how she will take medications confirms understanding",
+  "asks": "communication"
+ },
+ {
+  "id": "q181",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Minor contraception confidentiality",
+  "concept": "Minor may obtain contraception confidentially; assure confidentiality",
+  "asks": "communication"
+ },
+ {
+  "id": "q182",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hereditary hemochromatosis",
+  "concept": "Hemochromatosis results from decreased hepcidin production",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q183",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Optic neuritis, afferent pupillary defect",
+  "concept": "Relative afferent pupillary defect localizes to right optic nerve",
+  "asks": "structure"
+ },
+ {
+  "id": "q184",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sarcoidosis with erythema nodosum",
+  "concept": "Dry cough with erythema nodosum indicates sarcoidosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q185",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Physiologic anemia of infancy, breast-fed",
+  "concept": "Anemia at 4 months reflects depletion of prenatal iron stores",
+  "asks": "cause"
+ },
+ {
+  "id": "q186",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Heparin-induced thrombocytopenia",
+  "concept": "HIT is caused by antibodies against heparin-platelet factor 4 complexes",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q187",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute hemolytic transfusion reaction",
+  "concept": "ABO incompatibility mediated by preformed IgM antibodies against donor red cells",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q188",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic myeloid leukemia",
+  "concept": "CML is driven by the BCR-ABL tyrosine kinase",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q189",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "X-linked hyper-IgM syndrome",
+  "concept": "Defective CD40 ligand on T cells prevents class switching",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q190",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Placental abruption with DIC",
+  "concept": "Abruption causing coagulopathy produces disseminated intravascular coagulation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q191",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitamin A deficiency night blindness",
+  "concept": "Vitamin A deficiency impairs rhodopsin synthesis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q192",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phenylketonuria",
+  "concept": "Deficient phenylalanine hydroxylase makes tyrosine conditionally essential",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q193",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Operant conditioning, tantrums reinforced",
+  "concept": "Candy after tantrum is positive reinforcement of the behavior",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q194",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Epidural hematoma, head trauma",
+  "concept": "Lucid interval after temporal trauma implicates middle meningeal artery",
+  "asks": "structure"
+ },
+ {
+  "id": "q195",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postoperative delirium in elderly",
+  "concept": "Fluctuating inattention and hallucinations after surgery indicate delirium",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q196",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carpal tunnel in pregnancy",
+  "concept": "Median nerve compression spares thenar muscle? weakens abductor pollicis brevis",
+  "asks": "structure"
+ },
+ {
+  "id": "q197",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Trendelenburg gait after gluteal injection",
+  "concept": "Superior gluteal nerve injury causes contralateral pelvic drop",
+  "asks": "structure"
+ },
+ {
+  "id": "q198",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bullous pemphigoid",
+  "concept": "Autoantibodies target hemidesmosomes at dermal-epidermal junction",
+  "asks": "structure"
+ },
+ {
+  "id": "q199",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Denosumab in osteoporosis with CKD",
+  "concept": "Denosumab neutralizes RANK ligand, inhibiting osteoclasts",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q200",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Early Lyme disease erythema migrans",
+  "concept": "Erythema migrans after Connecticut camping indicates Borrelia burgdorferi",
+  "asks": "cause"
+ },
+ {
+  "id": "q201",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Familial chylomicronemia",
+  "concept": "Lipoprotein lipase deficiency causes eruptive xanthomas and pancreatitis",
+  "asks": "cause"
+ },
+ {
+  "id": "q202",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hydralazine hypertensive urgency",
+  "concept": "Arteriolar vasodilator lowers BP with reflex tachycardia and increased cardiac output",
+  "asks": "finding"
+ },
+ {
+  "id": "q203",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypertrophic cardiomyopathy",
+  "concept": "Murmur increases with maneuver reducing left ventricular cavity size",
+  "asks": "finding"
+ },
+ {
+  "id": "q204",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cardiac tamponade, pulsus paradoxus",
+  "concept": "Metastatic cancer with pulsus paradoxus and hypotension indicates tamponade",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q205",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Efferent arteriole constriction",
+  "concept": "Efferent constriction raises GFR and filtration fraction, lowers renal plasma flow",
+  "asks": "finding"
+ },
+ {
+  "id": "q206",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Influenza antigenic shift, swine",
+  "concept": "Antigenic shift arises by reassortment of genome segments",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q207",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary tuberculosis granuloma",
+  "concept": "Interferon-gamma from T cells activates macrophages against Mycobacterium",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q208",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pancreatitis-associated ARDS",
+  "concept": "Noncardiogenic respiratory failure after pancreatitis indicates ARDS",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q209",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adult polycystic kidney disease",
+  "concept": "Flank masses, hematuria, hypertension, family history indicate ADPKD",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q210",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hereditary fructose intolerance",
+  "concept": "Aldolase B deficiency causes symptoms after fructose ingestion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q211",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic pancreatitis steatorrhea",
+  "concept": "Alcohol-related pancreatic insufficiency reduces lipase secretion causing steatorrhea",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q212",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hirschsprung disease in Down syndrome",
+  "concept": "Aganglionosis results from failed neural crest cell migration",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q213",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary biliary cholangitis",
+  "concept": "Pruritus, xanthelasma, autoimmune disease indicate primary biliary cholangitis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q214",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Female athlete triad amenorrhea",
+  "concept": "Energy deficiency decreases hypothalamic GnRH secretion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q215",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypocalcemia from hypomagnesemia",
+  "concept": "Magnesium deficiency impairs parathyroid hormone release",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q216",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "HPV high-grade cervical lesion",
+  "concept": "HPV E6 protein promotes increased degradation of p53",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q217",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adrenal insufficiency after steroid withdrawal",
+  "concept": "Suppressed axis gives decreased ACTH and cortisol, normal aldosterone",
+  "asks": "finding"
+ },
+ {
+  "id": "q218",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testicular seminoma lymphatic spread",
+  "concept": "Testicular tumors drain to para-aortic nodes",
+  "asks": "structure"
+ },
+ {
+  "id": "q219",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pheochromocytoma",
+  "concept": "Paroxysmal headache, sweating, tachycardia, hypertension indicate pheochromocytoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q220",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Endometriosis infertility",
+  "concept": "Cyclic dysmenorrhea, dyspareunia, infertility indicate endometriosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q221",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prolonged starvation fuel use",
+  "concept": "Brain relies on ketone bodies increasingly during prolonged fasting",
+  "asks": "finding"
+ },
+ {
+  "id": "q222",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plasmodium vivax relapse",
+  "concept": "Primaquine eradicates dormant liver hypnozoites",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q223",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Serum sickness (type III)",
+  "concept": "Immune complex deposition with low complement mediates serum sickness",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q224",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Infectious mononucleosis",
+  "concept": "Atypical lymphocytosis with negative strep test indicates EBV mononucleosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q225",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Carbon monoxide poisoning",
+  "concept": "Normal PO2 and pulse oximetry with CNS symptoms indicate carbon monoxide poisoning",
+  "asks": "cause"
+ },
+ {
+  "id": "q226",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Screening survival comparison",
+  "concept": "Earlier detection prolongs apparent survival without delaying death: lead-time bias",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q227",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Case-control study odds ratio",
+  "concept": "Odds ratio from 2x2 table of asbestos exposure equals 6.0",
+  "asks": "calculation"
+ },
+ {
+  "id": "q228",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Family requests withholding cancer diagnosis",
+  "concept": "Ask patient how much information she wants before disclosing",
+  "asks": "communication"
+ },
+ {
+  "id": "q229",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Suspected intimate partner violence",
+  "concept": "Interview the patient privately away from the controlling partner",
+  "asks": "next-step"
+ },
+ {
+  "id": "q230",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Angry patient after long wait",
+  "concept": "Apologize directly and acknowledge the patient's frustration",
+  "asks": "communication"
+ },
+ {
+  "id": "q231",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anemia of chronic disease (rheumatoid arthritis)",
+  "concept": "Low iron, low TIBC, high ferritin characterize anemia of chronic disease",
+  "asks": "finding"
+ },
+ {
+  "id": "q232",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hookworm infection anemia",
+  "concept": "Hookworm causes microcytic anemia through chronic intestinal blood loss",
+  "asks": "cause"
+ },
+ {
+  "id": "q233",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meningococcal meningitis, terminal complement deficiency",
+  "concept": "Recurrent Neisseria infection indicates terminal complement component C8 deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q234",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Burkitt lymphoma (jaw mass)",
+  "concept": "Burkitt lymphoma shows MYC overexpression from t(8;14) translocation",
+  "asks": "finding"
+ },
+ {
+  "id": "q235",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute lymphoblastic leukemia",
+  "concept": "Lymphoblasts stain for terminal deoxynucleotidyl transferase",
+  "asks": "finding"
+ },
+ {
+  "id": "q236",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lidocaine local anesthesia",
+  "concept": "Lidocaine blocks voltage-gated sodium channels in sensory neurons",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q237",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lateral medullary (Wallenberg) syndrome",
+  "concept": "PICA occlusion causes lateral medullary infarction with crossed sensory loss",
+  "asks": "structure"
+ },
+ {
+  "id": "q238",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Huntington disease anticipation",
+  "concept": "Trinucleotide repeat expansion explains earlier onset across generations",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q239",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hyperventilation lowering intracranial pressure",
+  "concept": "Hypocapnia causes cerebral vasoconstriction, reducing cerebral blood volume and ICP",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q240",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute mania, bipolar I",
+  "concept": "Manic episode with prior depression indicates bipolar I disorder",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q241",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Amyotrophic lateral sclerosis",
+  "concept": "Combined upper and lower motor neuron signs without sensory loss indicate ALS",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q242",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Long thoracic nerve injury, winged scapula",
+  "concept": "Long thoracic nerve injury denervates serratus anterior causing winged scapula",
+  "asks": "structure"
+ },
+ {
+  "id": "q243",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gout treated with xanthine oxidase inhibitor",
+  "concept": "Allopurinol or febuxostat inhibits xanthine oxidase, raising azathioprine toxicity",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q244",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Herpes zoster dermatomal rash",
+  "concept": "Zoster reflects VZV reactivation in a dorsal root ganglion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q245",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "McArdle disease",
+  "concept": "Myophosphorylase deficiency gives absent lactate rise with exaggerated ammonia on forearm test",
+  "asks": "cause"
+ },
+ {
+  "id": "q246",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ankylosing spondylitis",
+  "concept": "Ankylosing spondylitis shows bilateral sacroiliac joint erosions on pelvic x-ray",
+  "asks": "finding"
+ },
+ {
+  "id": "q247",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Patent ductus arteriosus in neonate",
+  "concept": "Indomethacin or ibuprofen closes PDA by inhibiting prostaglandin synthesis",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q248",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Heart failure cells, pulmonary hemosiderosis",
+  "concept": "Hemosiderin in alveolar macrophages derives from extravasated erythrocytes",
+  "asks": "cause"
+ },
+ {
+  "id": "q249",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maximal exercise physiology",
+  "concept": "Maximal exercise raises cardiac output, lowers venous O2 saturation, raises oxygen extraction",
+  "asks": "finding"
+ },
+ {
+  "id": "q250",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aortic dissection (type A)",
+  "concept": "CT angiography shows an intimal flap in the ascending aorta",
+  "asks": "finding"
+ },
+ {
+  "id": "q251",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Coarctation of the aorta",
+  "concept": "Postductal aortic narrowing causes rib notching and delayed femoral pulses",
+  "asks": "cause"
+ },
+ {
+  "id": "q252",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric outlet obstruction",
+  "concept": "Vomiting causes hypochloremic metabolic alkalosis with compensatory hypoventilation",
+  "asks": "finding"
+ },
+ {
+  "id": "q253",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hyponatremia from low solute intake",
+  "concept": "Low urine osmolality hyponatremia reflects reduced dietary solute intake (beer potomania)",
+  "asks": "cause"
+ },
+ {
+  "id": "q254",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Squamous cell carcinoma hypercalcemia",
+  "concept": "PTHrP secretion causes humoral hypercalcemia of malignancy with suppressed PTH",
+  "asks": "cause"
+ },
+ {
+  "id": "q255",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypercalciuric kidney stones, thiazide",
+  "concept": "Thiazides increase distal tubule calcium reabsorption, reducing urinary calcium",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q256",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pneumococcal conjugate vaccine",
+  "concept": "Protein conjugation recruits helper T cells, converting T-independent to T-dependent response",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q257",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute tubular necrosis",
+  "concept": "Acute tubular necrosis shows muddy brown granular casts",
+  "asks": "finding"
+ },
+ {
+  "id": "q258",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Granulomatosis with polyangiitis",
+  "concept": "Granulomatosis with polyangiitis associated with anti-proteinase 3 (c-ANCA) antibodies",
+  "asks": "finding"
+ },
+ {
+  "id": "q259",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Terminal ileum resection",
+  "concept": "Loss of ileum depletes bile acid pool causing fat malabsorption",
+  "asks": "cause"
+ },
+ {
+  "id": "q260",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cholera, oral rehydration therapy",
+  "concept": "Oral rehydration works via sodium-glucose cotransport in the small intestine",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q261",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lynch syndrome colon cancer",
+  "concept": "Lynch syndrome results from inherited DNA mismatch repair defect",
+  "asks": "cause"
+ },
+ {
+  "id": "q262",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ulcerative colitis",
+  "concept": "Ulcerative colitis biopsy shows superficial mucosal crypt abscesses",
+  "asks": "finding"
+ },
+ {
+  "id": "q263",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postgastric bypass hypoglycemia",
+  "concept": "Exaggerated incretin secretion after Roux-en-Y causes postprandial hyperinsulinemic hypoglycemia",
+  "asks": "cause"
+ },
+ {
+  "id": "q264",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bicornuate uterus",
+  "concept": "Bicornuate uterus results from incomplete fusion of paramesonephric ducts",
+  "asks": "cause"
+ },
+ {
+  "id": "q265",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Turner syndrome primary amenorrhea",
+  "concept": "Primary ovarian failure with short stature indicates 45,X karyotype",
+  "asks": "finding"
+ },
+ {
+  "id": "q266",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Breast cancer aromatase inhibitor",
+  "concept": "Anastrozole inhibits aromatase, reducing peripheral androgen-to-estrogen conversion",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q267",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Medullary thyroid carcinoma (MEN2)",
+  "concept": "Medullary thyroid carcinoma arises from parafollicular C cells",
+  "asks": "structure"
+ },
+ {
+  "id": "q268",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gonorrhea reinfection",
+  "concept": "Neisseria gonorrhoeae pilus antigenic variation prevents lasting immunity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q269",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary aldosteronism",
+  "concept": "Low renin with high aldosterone indicates aldosterone-producing zona glomerulosa adenoma",
+  "asks": "cause"
+ },
+ {
+  "id": "q270",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Drug infusion steady-state kinetics",
+  "concept": "94% of steady state requires four half-lives of the drug",
+  "asks": "calculation"
+ },
+ {
+  "id": "q271",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alcohol-induced hypoglycemia",
+  "concept": "Ethanol metabolism raises hepatic NADH/NAD+, inhibiting gluconeogenesis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q272",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Homocystinuria",
+  "concept": "Pyridoxine-responsive homocystinuria reflects cystathionine beta-synthase deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q273",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hypervitaminosis A",
+  "concept": "Chronic vitamin A excess causes pseudotumor cerebri, dry skin, cheilitis, hepatomegaly",
+  "asks": "cause"
+ },
+ {
+  "id": "q274",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Normal distribution calculation",
+  "concept": "Values beyond two standard deviations above mean number about 250",
+  "asks": "calculation"
+ },
+ {
+  "id": "q275",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Nurses' dietary cohort study",
+  "concept": "Following exposed and unexposed groups forward in time defines prospective cohort study",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q276",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Cohort with differing relative risk by stratum",
+  "concept": "Stratum-specific risk ratios differing indicates effect modification",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q277",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Jehovah's Witness refusing transfusion",
+  "concept": "Respect the competent patient's refusal of blood despite family request",
+  "asks": "communication"
+ },
+ {
+  "id": "q278",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Medication nonadherence",
+  "concept": "Use open-ended nonjudgmental question to explore barriers to adherence",
+  "asks": "communication"
+ },
+ {
+  "id": "q279",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Hospice patient requesting assisted death",
+  "concept": "Explore the patient's suffering through open-ended inquiry first",
+  "asks": "communication"
+ },
+ {
+  "id": "q280",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Suspected child abuse in infant",
+  "concept": "Admit infant and report to child protective services",
+  "asks": "next-step"
+ },
+ {
+  "id": "q281",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Atrial fibrillation (ECG)",
+  "concept": "Irregularly irregular rhythm without P waves indicates atrial fibrillation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q282",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure-volume loop change",
+  "concept": "Loop shift with higher pressure and reduced stroke volume indicates increased afterload",
+  "asks": "finding"
+ },
+ {
+  "id": "q283",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Class III antiarrhythmic torsades de pointes",
+  "concept": "Delayed rectifier potassium channel blockade prolongs QT causing torsades",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q284",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fixed upper airway obstruction (flow-volume loop)",
+  "concept": "Flattened inspiratory and expiratory loop indicates tracheal stenosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q285",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "COPD lung volumes",
+  "concept": "Emphysema increases residual volume and total lung capacity",
+  "asks": "finding"
+ },
+ {
+  "id": "q286",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Type 2 diabetes glucose handling",
+  "concept": "Drug lowering renal glucose threshold targets SGLT2",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q287",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Coccidioidomycosis",
+  "concept": "Spherules with endospores identify Coccidioides immitis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q288",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Horseshoe kidney",
+  "concept": "Horseshoe kidney ascent is arrested by inferior mesenteric artery",
+  "asks": "structure"
+ },
+ {
+  "id": "q289",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wiskott-Aldrich syndrome pedigree",
+  "concept": "Sister of affected boy has 50% chance of carrying X-linked mutation",
+  "asks": "calculation"
+ },
+ {
+  "id": "q290",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anemia oxygen-hemoglobin dissociation",
+  "concept": "Iron deficiency anemia lowers oxygen content with unchanged curve shape",
+  "asks": "finding"
+ },
+ {
+  "id": "q291",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute graft-versus-host disease",
+  "concept": "Donor T lymphocytes attacking recipient antigens cause acute GVHD",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q292",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Babesiosis",
+  "concept": "Maltese cross tetrads in erythrocytes identify Babesia microti",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q293",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Methotrexate megaloblastic anemia",
+  "concept": "Methotrexate inhibits dihydrofolate reductase causing folate-deficient megaloblastic anemia",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q294",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Syringomyelia, spinal cord cross section",
+  "concept": "Central cord lesion damages crossing spinothalamic fibers causing cape-like pain loss",
+  "asks": "structure"
+ },
+ {
+  "id": "q295",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Presbycusis audiogram",
+  "concept": "Age-related high-frequency loss reflects hair cell loss at cochlear base",
+  "asks": "cause"
+ },
+ {
+  "id": "q296",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Serotonin syndrome from linezolid",
+  "concept": "Linezolid inhibits monoamine oxidase, precipitating serotonin syndrome",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q297",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tardive dyskinesia",
+  "concept": "Chronic D2 blockade causes striatal dopamine receptor supersensitivity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q298",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cryptococcal meningitis",
+  "concept": "India ink showing encapsulated budding yeast identifies Cryptococcus neoformans",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q299",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mitochondrial myopathy pedigree",
+  "concept": "Variable severity among relatives reflects mitochondrial heteroplasmy",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q300",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Medial epicondyle fracture ulnar nerve injury",
+  "concept": "Medial epicondyle fracture injures ulnar nerve, causing Froment sign",
+  "asks": "structure"
+ },
+ {
+  "id": "q301",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tinea corporis, terbinafine",
+  "concept": "Terbinafine inhibits squalene epoxidase, blocking ergosterol synthesis",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q302",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Paget disease of bone",
+  "concept": "Giant multinucleated osteoclasts with mosaic bone pattern indicate Paget disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q303",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Achalasia",
+  "concept": "Achalasia results from degeneration of inhibitory myenteric neurons",
+  "asks": "cause"
+ },
+ {
+  "id": "q304",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abetalipoproteinemia",
+  "concept": "Microsomal triglyceride transfer protein defect causes enterocyte lipid accumulation",
+  "asks": "cause"
+ },
+ {
+  "id": "q305",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Amebic dysentery",
+  "concept": "Flask-shaped ulcer with erythrophagocytosing trophozoites identifies Entamoeba histolytica",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q306",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Familial hypocalciuric hypercalcemia",
+  "concept": "Inactivating calcium-sensing receptor mutation causes hypercalcemia with low urine calcium",
+  "asks": "cause"
+ },
+ {
+  "id": "q307",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "GnRH agonist for prostate cancer",
+  "concept": "Continuous GnRH agonist downregulates pituitary GnRH receptors, lowering testosterone",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q308",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypospadias",
+  "concept": "Hypospadias results from incomplete fusion of urethral folds",
+  "asks": "cause"
+ },
+ {
+  "id": "q309",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Secondary syphilis",
+  "concept": "Palmar rash with condylomata lata indicates Treponema pallidum",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q310",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital leptin deficiency",
+  "concept": "Leptin deficiency causes early-onset hyperphagia and severe obesity",
+  "asks": "cause"
+ },
+ {
+  "id": "q311",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dose-response curve with antagonist",
+  "concept": "Depressed maximal response without agonist effect indicates noncompetitive antagonist",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q312",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fomepizole competitive inhibition",
+  "concept": "Competitive inhibitor increases Km without changing Vmax",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q313",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hardy-Weinberg carrier probability",
+  "concept": "Carrier frequency 2pq approximates 4% when disease incidence is 1/2500",
+  "asks": "calculation"
+ },
+ {
+  "id": "q314",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mucormycosis in diabetic ketoacidosis",
+  "concept": "Broad nonseptate hyphae in DKA indicate Rhizopus",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q315",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Breastfed infant supplementation",
+  "concept": "Exclusively breastfed infants need daily vitamin D supplementation",
+  "asks": "next-step"
+ },
+ {
+  "id": "q316",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Kaplan-Meier survival curve",
+  "concept": "Median survival is time when survival curve crosses 50%",
+  "asks": "calculation"
+ },
+ {
+  "id": "q317",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Meta-analysis forest plot",
+  "concept": "Confidence interval excluding 1.0 indicates statistical significance",
+  "asks": "finding"
+ },
+ {
+  "id": "q318",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Patient requesting antibiotics for cold",
+  "concept": "Acknowledge patient's concern empathically before declining antibiotics",
+  "asks": "communication"
+ },
+ {
+  "id": "q319",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Patient asks physician on date",
+  "concept": "Politely decline, citing professional boundary of physician-patient relationship",
+  "asks": "communication"
+ },
+ {
+  "id": "q320",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Genetic result disclosure to relatives",
+  "concept": "Explore patient's reluctance empathically while respecting confidentiality",
+  "asks": "communication"
+ },
+ {
+  "id": "q321",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aortic regurgitation",
+  "concept": "Wide pulse pressure with rapid diastolic aortic pressure fall indicates aortic regurgitation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q322",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sinoatrial node action potential",
+  "concept": "Steeper phase 4 slope indicates norepinephrine via beta-1 receptors",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q323",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Familial hypercholesterolemia",
+  "concept": "LDL receptor defect causes isolated hypercholesterolemia and premature coronary disease",
+  "asks": "cause"
+ },
+ {
+  "id": "q324",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute rheumatic fever",
+  "concept": "Molecular mimicry with antibodies cross-reacting with cardiac antigens causes carditis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q325",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pyloric stenosis acid-base",
+  "concept": "Vomiting causes metabolic alkalosis with respiratory compensation on acid-base diagram",
+  "asks": "finding"
+ },
+ {
+  "id": "q326",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acetazolamide nephron site",
+  "concept": "Acetazolamide acts in proximal tubule inhibiting carbonic anhydrase",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q327",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Squamous metaplasia of bronchus",
+  "concept": "Mature orderly epithelium replacing another type indicates metaplasia",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q328",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "IgA nephropathy",
+  "concept": "Hematuria after upper respiratory infection with normal C3 indicates IgA nephropathy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q329",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal clearance of substance X",
+  "concept": "Clearance exceeding inulin and falling with load indicates tubular secretion",
+  "asks": "finding"
+ },
+ {
+  "id": "q330",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lymphoma Southern blot",
+  "concept": "Single rearranged immunoglobulin band indicates monoclonal B-cell proliferation",
+  "asks": "finding"
+ },
+ {
+  "id": "q331",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paroxysmal nocturnal hemoglobinuria",
+  "concept": "PNH reflects impaired glycosylphosphatidylinositol anchor synthesis",
+  "asks": "cause"
+ },
+ {
+  "id": "q332",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "von Willebrand disease",
+  "concept": "Prolonged PTT with abnormal ristocetin aggregation indicates von Willebrand disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q333",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Benzocaine methemoglobinemia",
+  "concept": "Methemoglobinemia is treated with methylene blue",
+  "asks": "next-step"
+ },
+ {
+  "id": "q334",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meyer loop temporal lesion",
+  "concept": "Temporal lobe resection interrupts Meyer loop, causing contralateral superior quadrantanopia",
+  "asks": "structure"
+ },
+ {
+  "id": "q335",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lambert-Eaton paraneoplastic syndrome",
+  "concept": "Incremental CMAP response indicates antibodies to presynaptic voltage-gated calcium channels",
+  "asks": "cause"
+ },
+ {
+  "id": "q336",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wernicke encephalopathy",
+  "concept": "Thiamine deficiency lesions affect mammillary bodies",
+  "asks": "structure"
+ },
+ {
+  "id": "q337",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitamin E deficiency neuropathy hemolysis",
+  "concept": "Hemolytic anemia with areflexia and normal B12 indicates vitamin E deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q338",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Panic disorder",
+  "concept": "Recurrent unexpected panic attacks with persistent worry, no medical cause, is panic disorder",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q339",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pemphigus vulgaris",
+  "concept": "Acantholysis separates the epidermis just above the basal layer (suprabasal)",
+  "asks": "structure"
+ },
+ {
+  "id": "q340",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Achondroplasia",
+  "concept": "FGFR3 gain-of-function impairs endochondral growth plate chondrocyte proliferation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q341",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Osteosarcoma in adolescent",
+  "concept": "Distal femoral metaphyseal lesion with periosteal elevation and soft-tissue bone is osteosarcoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q342",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypoperfusion ischemic hepatitis",
+  "concept": "Ischemic necrosis is most extensive in zone 3 centrilobular hepatocytes",
+  "asks": "structure"
+ },
+ {
+  "id": "q343",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Classic galactosemia neonatal sepsis",
+  "concept": "GALT deficiency causes cataracts, hepatomegaly, E coli sepsis, reducing substances in urine",
+  "asks": "cause"
+ },
+ {
+  "id": "q344",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pancreatic head cancer",
+  "concept": "Painless jaundice with palpable gallbladder (Courvoisier sign) indicates pancreatic adenocarcinoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q345",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Basal body temperature in luteal phase",
+  "concept": "Progesterone raises basal body temperature after ovulation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q346",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Constitutional growth delay",
+  "concept": "Short stature, delayed bone age, delayed puberty with normal growth velocity is constitutional delay",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q347",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Addison disease",
+  "concept": "Hyperpigmentation, hyponatremia, hyperkalemia, low cortisol indicate primary adrenal insufficiency",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q348",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Left varicocele",
+  "concept": "Left testicular vein drains into left renal vein, transmitting increased pressure",
+  "asks": "structure"
+ },
+ {
+  "id": "q349",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "BRCA1 breast cancer",
+  "concept": "BRCA1 participates in homologous recombination repair of double-strand breaks",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q350",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "PCOS ovulation induction clomiphene",
+  "concept": "Clomiphene blocks hypothalamic estrogen receptors, removing negative feedback to raise FSH/LH",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q351",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tissue-specific mRNA size Northern blot",
+  "concept": "Different transcript sizes from same start site result from alternative RNA splicing",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q352",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pharmacokinetics volume of distribution",
+  "concept": "Volume of distribution equals dose divided by extrapolated initial concentration, about 20 L",
+  "asks": "calculation"
+ },
+ {
+  "id": "q353",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rocky Mountain spotted fever",
+  "concept": "Centripetal petechial rash from wrists and ankles with hyponatremia indicates Rickettsia rickettsii",
+  "asks": "cause"
+ },
+ {
+  "id": "q354",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "OTC deficiency hyperammonemia",
+  "concept": "High ammonia, low citrulline, high orotic acid indicates ornithine transcarbamylase deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q355",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Breast milk secretory IgA",
+  "concept": "Secretory IgA is transported across epithelium as a dimer to protect mucosa",
+  "asks": "finding"
+ },
+ {
+  "id": "q356",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Correlation coefficient scatter plot",
+  "concept": "Strong negative linear relation of heart rate and exercise gives r near -0.9",
+  "asks": "calculation"
+ },
+ {
+  "id": "q357",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Prevalence versus incidence trends",
+  "concept": "Prevalence rises with stable incidence when survival improves, lengthening disease duration",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q358",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Minor refusal of life-saving transfusion",
+  "concept": "Physician should transfuse a dying child despite parents' religious refusal",
+  "asks": "communication"
+ },
+ {
+  "id": "q359",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Transgender patient disclosure",
+  "concept": "Initial response thanks patient and affirms name and pronouns",
+  "asks": "communication"
+ },
+ {
+  "id": "q360",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Tarasoff duty to warn",
+  "concept": "Specific threat against identifiable person requires warning victim and notifying police",
+  "asks": "communication"
+ },
+ {
+  "id": "q361",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adolescent menarche nutritional needs",
+  "concept": "Menstrual blood loss most increases daily iron requirement",
+  "asks": "finding"
+ },
+ {
+  "id": "q362",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sickle cell disease prevention of crises",
+  "concept": "Hydroxyurea raises fetal hemoglobin to reduce frequency of pain crises",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q363",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Beta-thalassemia trait",
+  "concept": "Microcytosis with high RBC count and normal ferritin is confirmed by hemoglobin electrophoresis",
+  "asks": "next-step"
+ },
+ {
+  "id": "q364",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Azathioprine with allopurinol pancytopenia",
+  "concept": "Allopurinol inhibits xanthine oxidase, decreasing 6-mercaptopurine inactivation, causing myelosuppression",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q365",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Copper deficiency anemia neutropenia",
+  "concept": "Macrocytic anemia and neutropenia with normal B12 and folate suggests copper deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q366",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Posterior communicating artery aneurysm",
+  "concept": "Posterior communicating aneurysm compresses CN III causing down-and-out eye with subarachnoid hemorrhage",
+  "asks": "structure"
+ },
+ {
+  "id": "q367",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anticholinergic toxicity antidepressant",
+  "concept": "Muscarinic blockade causes urinary retention, dry flushed skin, mydriasis, decreased bowel sounds",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q368",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Anorexia nervosa",
+  "concept": "Low BMI, bradycardia, lanugo, hypothermia indicate anorexia nervosa",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q369",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sleep architecture in aging",
+  "concept": "Older adults have decreased slow-wave sleep compared with young adults",
+  "asks": "finding"
+ },
+ {
+  "id": "q370",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Femoral neck fracture osteonecrosis",
+  "concept": "Medial circumflex femoral artery supplies femoral head, injured in neck fracture",
+  "asks": "structure"
+ },
+ {
+  "id": "q371",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fluoroquinolone Achilles tendon rupture",
+  "concept": "Levofloxacin is associated with Achilles tendon rupture",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q372",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Riboflavin deficiency",
+  "concept": "Corneal vascularization and seborrheic dermatitis-like rash indicate vitamin B2 deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q373",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anterior shoulder dislocation axillary nerve",
+  "concept": "Axillary nerve injury causes deltoid weakness and lateral arm sensory loss",
+  "asks": "structure"
+ },
+ {
+  "id": "q374",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fick cardiac output",
+  "concept": "Cardiac output equals VO2 divided by arteriovenous O2 content difference, about 4 L/min",
+  "asks": "calculation"
+ },
+ {
+  "id": "q375",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cardiac output venous return curves",
+  "concept": "Volume infusion shifts venous return curve right, raising mean systemic pressure and cardiac output",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q376",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Grapefruit juice simvastatin rhabdomyolysis",
+  "concept": "Grapefruit inhibits intestinal CYP3A4, decreasing first-pass metabolism of simvastatin",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q377",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Giant cell arteritis",
+  "concept": "Untreated temporal arteritis risks permanent vision loss",
+  "asks": "finding"
+ },
+ {
+  "id": "q378",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alveolar-arterial gradient",
+  "concept": "A-a gradient from alveolar gas equation with PCO2 80 is about 5 mm Hg",
+  "asks": "calculation"
+ },
+ {
+  "id": "q379",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Restrictive lung disease spirometry",
+  "concept": "Pulmonary fibrosis gives reduced FVC with normal or high FEV1/FVC on forced expiration curve",
+  "asks": "finding"
+ },
+ {
+  "id": "q380",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "NSAID acute kidney injury",
+  "concept": "NSAIDs cause afferent arteriolar constriction by reducing prostaglandins, lowering GFR",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q381",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Struvite staghorn calculus Proteus",
+  "concept": "Swarming urease-positive Proteus mirabilis causes alkaline urine and struvite stones",
+  "asks": "cause"
+ },
+ {
+  "id": "q382",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aortopulmonary window mass hoarseness",
+  "concept": "Left recurrent laryngeal nerve loops under aortic arch and is compressed by mass",
+  "asks": "structure"
+ },
+ {
+  "id": "q383",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute cholecystitis cystic duct",
+  "concept": "Cystic duct stone causes cholecystitis with normal bilirubin and ALP",
+  "asks": "structure"
+ },
+ {
+  "id": "q384",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carcinoid syndrome pellagra",
+  "concept": "Tumor consumption of tryptophan for serotonin causes niacin deficiency rash",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q385",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Crohn disease",
+  "concept": "Crohn disease shows noncaseating granulomas with transmural inflammation",
+  "asks": "finding"
+ },
+ {
+  "id": "q386",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Orlistat steatorrhea",
+  "concept": "Orlistat inhibits gastric and pancreatic lipases causing fatty stool",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q387",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nephrogenic diabetes insipidus",
+  "concept": "No urine concentration after desmopressin indicates decreased renal response to ADH",
+  "asks": "cause"
+ },
+ {
+  "id": "q388",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovarian torsion",
+  "concept": "Ovarian vessels run in the suspensory ligament, compressed in torsion",
+  "asks": "structure"
+ },
+ {
+  "id": "q389",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Complete androgen insensitivity",
+  "concept": "46,XY with testes, blind vagina, high testosterone indicates androgen insensitivity",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q390",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hyperosmolar hyperglycemic state osmolality",
+  "concept": "Calculated osmolality from sodium, glucose, BUN is about 370",
+  "asks": "calculation"
+ },
+ {
+  "id": "q391",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postmenopausal bleeding",
+  "concept": "Endometrial biopsy is the test to diagnose endometrial cancer",
+  "asks": "next-step"
+ },
+ {
+  "id": "q392",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Continuous infusion dosing",
+  "concept": "Infusion rate equals clearance times target concentration, 60 mg/h",
+  "asks": "calculation"
+ },
+ {
+  "id": "q393",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Raw egg white avidin biotin deficiency",
+  "concept": "Avidin-induced biotin deficiency decreases pyruvate carboxylase activity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q394",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitamin D toxicity hypercalcemia",
+  "concept": "Excess vitamin D increases intestinal calcium absorption with suppressed PTH",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q395",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vancomycin infusion reaction",
+  "concept": "Red man syndrome is direct non-IgE mast cell activation by the drug",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q396",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Positive predictive value",
+  "concept": "PPV from sensitivity, specificity, prevalence is about 67%",
+  "asks": "calculation"
+ },
+ {
+  "id": "q397",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "ROC threshold selection rule-out",
+  "concept": "Highest sensitivity threshold best excludes pulmonary embolism",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q398",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Suicidal adolescent confidentiality",
+  "concept": "Imminent suicide risk overrides confidentiality; involve parents for safety",
+  "asks": "communication"
+ },
+ {
+  "id": "q399",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Elder abuse",
+  "concept": "Suspected elder abuse requires notifying adult protective services",
+  "asks": "next-step"
+ },
+ {
+  "id": "q400",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Informed consent by resident",
+  "concept": "Surgeon performing the operation should obtain informed consent from uninformed patient",
+  "asks": "communication"
+ },
+ {
+  "id": "q401",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute myeloid leukemia Auer rod",
+  "concept": "Auer rods derive from fused azurophilic granules",
+  "asks": "structure"
+ },
+ {
+  "id": "q402",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rabies Negri bodies",
+  "concept": "Rabies virus ascends by retrograde axonal transport in peripheral nerves",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q403",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Melanoma S-100",
+  "concept": "Melanocytes are derived from neural crest",
+  "asks": "structure"
+ },
+ {
+  "id": "q404",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Post-myocardial infarction sudden death",
+  "concept": "Ventricular fibrillation causes early death after acute myocardial infarction",
+  "asks": "cause"
+ },
+ {
+  "id": "q405",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iatrogenic pneumothorax after port placement",
+  "concept": "Pneumothorax results from loss of negative intrapleural pressure",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q406",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pseudomembranous colitis C difficile",
+  "concept": "Soap and water handwashing prevents spore transmission of C difficile",
+  "asks": "next-step"
+ },
+ {
+  "id": "q407",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Papillary thyroid carcinoma",
+  "concept": "Branching papillae with crowded overlapping nuclei indicate papillary carcinoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q408",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Down syndrome trisomy 21",
+  "concept": "Uniform trisomy 21 most commonly arises from meiotic nondisjunction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q409",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Sickle cell osteomyelitis",
+  "concept": "Sickle cell disease predisposes to Salmonella osteomyelitis",
+  "asks": "cause"
+ },
+ {
+  "id": "q410",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meningioma",
+  "concept": "Meningiomas arise from arachnoid cap cells with whorls and psammoma bodies",
+  "asks": "structure"
+ },
+ {
+  "id": "q411",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Basal cell carcinoma",
+  "concept": "Pearly nasal papule with palisading nests indicates basal cell carcinoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q412",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Massive pulmonary embolism hypotension",
+  "concept": "Pulmonary embolism causes shock via increased pulmonary vascular resistance and right heart strain",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q413",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rifampin orange body fluids",
+  "concept": "Rifampin inhibits DNA-dependent RNA polymerase",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q414",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Giardiasis",
+  "concept": "Metronidazole forms reactive intermediates that damage DNA",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q415",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hydatidiform mole hyperthyroidism",
+  "concept": "High hCG cross-reacts at TSH receptor causing hyperthyroidism",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q416",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secondary AA amyloidosis",
+  "concept": "Chronic inflammation amyloid derives from serum amyloid A",
+  "asks": "cause"
+ },
+ {
+  "id": "q417",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Falciparum malaria",
+  "concept": "Crescent-shaped gametocyte indicates Plasmodium falciparum",
+  "asks": "cause"
+ },
+ {
+  "id": "q418",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proliferative diabetic retinopathy",
+  "concept": "Retinal neovascularization is driven by vascular endothelial growth factor",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q419",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gout colchicine adverse effects",
+  "concept": "Colchicine inhibits microtubule polymerization, causing gastrointestinal toxicity",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q420",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lyme carditis",
+  "concept": "Erythema migrans with complete heart block shows AV dissociation on ECG",
+  "asks": "finding"
+ },
+ {
+  "id": "q421",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Autosomal dominant polycystic kidney disease",
+  "concept": "PKD1/PKD2 proteins localize to primary cilia",
+  "asks": "structure"
+ },
+ {
+  "id": "q422",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alcoholic cirrhosis hyperestrogenism",
+  "concept": "Decreased hepatic estrogen metabolism causes gynecomastia and spider angiomata",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q423",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ovarian mature cystic teratoma",
+  "concept": "Cyst with hair and sebum is mature cystic teratoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q424",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neutropenic fungemia Candida",
+  "concept": "Budding yeast with pseudohyphae indicates Candida albicans",
+  "asks": "cause"
+ },
+ {
+  "id": "q425",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pneumocystis pneumonia",
+  "concept": "Silver-stained cup-shaped cysts indicate Pneumocystis jirovecii",
+  "asks": "cause"
+ },
+ {
+  "id": "q426",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pituitary macroadenoma acromegaly",
+  "concept": "Sellar mass compressing chiasm causes bitemporal hemianopia",
+  "asks": "finding"
+ },
+ {
+  "id": "q427",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Creatine supplementation",
+  "concept": "Phosphocreatine is a phosphate reservoir regenerating ATP in muscle",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q428",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diabetic nephropathy",
+  "concept": "Nodular glomerulosclerosis results from nonenzymatic glycation of proteins",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q429",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gonococcal urethritis treatment",
+  "concept": "Ceftriaxone inhibits transpeptidases in cell wall synthesis",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q430",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cryptococcal meningitis amphotericin B",
+  "concept": "Amphotericin B binds ergosterol forming membrane pores",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q431",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "CMV pneumonitis",
+  "concept": "Owl's eye inclusions indicate CMV; treat with ganciclovir",
+  "asks": "next-step"
+ },
+ {
+  "id": "q432",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Herpes zoster dermatome",
+  "concept": "Rash at umbilical level corresponds to T10 dermatome",
+  "asks": "structure"
+ },
+ {
+  "id": "q433",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "High-altitude hypoxia oxygen affinity",
+  "concept": "Increased 2,3-BPG shifts oxygen dissociation curve right",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q434",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal cell carcinoma clear cell",
+  "concept": "Clear cell renal carcinoma follows VHL inactivation",
+  "asks": "cause"
+ },
+ {
+  "id": "q435",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bacterial vaginosis clue cells",
+  "concept": "Clue cells with thin discharge and pH above 4.5 indicate bacterial vaginosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q436",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Respiratory quotient above 1",
+  "concept": "RQ 1.15 indicates net lipogenesis from glucose",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q437",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Schistosoma haematobium",
+  "concept": "Terminal-spined eggs acquired by freshwater bathing in Egypt",
+  "asks": "cause"
+ },
+ {
+  "id": "q438",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Uterine leiomyoma",
+  "concept": "Leiomyoma shows interlacing bundles of uniform spindle cells",
+  "asks": "finding"
+ },
+ {
+  "id": "q439",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Weight gain energy balance",
+  "concept": "Weight gain with normal TSH is most likely due to increased energy intake",
+  "asks": "cause"
+ },
+ {
+  "id": "q440",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Subgroup analysis multiple comparisons",
+  "concept": "Subgroup p=0.04 among 20 comparisons reflects type I error inflation",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q441",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Attributable risk night-shift diabetes",
+  "concept": "Attributable risk equals incidence in exposed minus unexposed per 1000",
+  "asks": "calculation"
+ },
+ {
+  "id": "q442",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Spouse requesting biopsy results",
+  "concept": "Physician needs patient's permission before sharing results with spouse",
+  "asks": "communication"
+ },
+ {
+  "id": "q443",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Conscientious objection emergency contraception",
+  "concept": "Physician with objection should arrange timely care by another physician",
+  "asks": "communication"
+ },
+ {
+  "id": "q444",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "HIV partner notification refusal",
+  "concept": "Report to health department for confidential partner notification",
+  "asks": "next-step"
+ }
+]
