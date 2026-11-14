@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="460" viewBox="0 0 580 460" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="580" height="460" fill="#fff"/>
+<rect x="48.4" y="32" width="43.2" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="70" y="51" text-anchor="middle" font-size="14">XII</text>
+<rect x="154.2" y="32" width="51.6" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="180" y="51" text-anchor="middle" font-size="14">XIIa</text>
+<rect x="132.6" y="102" width="34.8" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="150" y="121" text-anchor="middle" font-size="14">XI</text>
+<rect x="238.4" y="102" width="43.2" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="260" y="121" text-anchor="middle" font-size="14">XIa</text>
+<rect x="212.6" y="172" width="34.8" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="230" y="191" text-anchor="middle" font-size="14">IX</text>
+<rect x="318.4" y="172" width="43.2" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="340" y="191" text-anchor="middle" font-size="14">IXa</text>
+<rect x="406.4" y="102" width="127.2" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="470" y="121" text-anchor="middle" font-size="14">Tissue factor</text>
+<rect x="398.4" y="172" width="43.2" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="420" y="191" text-anchor="middle" font-size="14">VII</text>
+<rect x="494.2" y="172" width="51.6" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="520" y="191" text-anchor="middle" font-size="14">VIIa</text>
+<rect x="286.8" y="262" width="26.4" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="300" y="281" text-anchor="middle" font-size="14">X</text>
+<rect x="402.6" y="262" width="34.8" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="420" y="281" text-anchor="middle" font-size="14">Xa</text>
+<rect x="244.8" y="342" width="110.4" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="300" y="361" text-anchor="middle" font-size="14">Prothrombin</text>
+<rect x="407.4" y="342" width="85.2" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="450" y="361" text-anchor="middle" font-size="14">Thrombin</text>
+<rect x="309" y="412" width="102" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="360" y="431" text-anchor="middle" font-size="14">Fibrinogen</text>
+<rect x="475.8" y="412" width="68.4" height="28" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="510" y="431" text-anchor="middle" font-size="14">Fibrin</text>
+<line x1="171.4" y1="116" x2="225.4" y2="116" stroke="#000" stroke-width="1.5"/>
+<path d="M234.4 116L225.4 112.2L225.4 119.8Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="180" y1="60" x2="199.2" y2="101.8" stroke="#000" stroke-width="1.5"/>
+<path d="M202.9 110L202.6 100.2L195.7 103.4Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="251.4" y1="186" x2="305.4" y2="186" stroke="#000" stroke-width="1.5"/>
+<path d="M314.4 186L305.4 182.2L305.4 189.8Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="260" y1="130" x2="279.2" y2="171.8" stroke="#000" stroke-width="1.5"/>
+<path d="M282.9 180L282.6 170.2L275.7 173.4Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="445.6" y1="186" x2="481.2" y2="186" stroke="#000" stroke-width="1.5"/>
+<path d="M490.2 186L481.2 182.2L481.2 189.8Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="470" y1="130" x2="468.3" y2="171" stroke="#000" stroke-width="1.5"/>
+<path d="M467.9 180L472.1 171.2L464.5 170.8Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="317.2" y1="276" x2="389.6" y2="276" stroke="#000" stroke-width="1.5"/>
+<path d="M398.6 276L389.6 272.2L389.6 279.8Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="340" y1="200" x2="352.1" y2="261.2" stroke="#000" stroke-width="1.5"/>
+<path d="M353.9 270L355.9 260.4L348.4 261.9Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="520" y1="200" x2="370.1" y2="266.4" stroke="#000" stroke-width="1.5"/>
+<path d="M361.9 270L371.7 269.8L368.6 262.9Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="359.2" y1="356" x2="394.4" y2="356" stroke="#000" stroke-width="1.5"/>
+<path d="M403.4 356L394.4 352.2L394.4 359.8Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="420" y1="290" x2="386.2" y2="342.4" stroke="#000" stroke-width="1.5"/>
+<path d="M381.3 350L389.4 344.5L383 340.4Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="415" y1="426" x2="462.8" y2="426" stroke="#000" stroke-width="1.5"/>
+<path d="M471.8 426L462.8 422.2L462.8 429.8Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="450" y1="370" x2="444.6" y2="411.1" stroke="#000" stroke-width="1.5"/>
+<path d="M443.4 420L448.3 411.6L440.8 410.6Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="95.6" y1="46" x2="141.2" y2="46" stroke="#000" stroke-width="1.5"/>
+<path d="M150.2 46L141.2 42.2L141.2 49.8Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="291.6" y="102" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<text x="371.6" y="172" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+<text x="555.8" y="172" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+<text x="447.4" y="262" text-anchor="middle" font-size="17" font-weight="bold">D</text>
+<text x="502.6" y="342" text-anchor="middle" font-size="17" font-weight="bold">E</text>
+</svg>

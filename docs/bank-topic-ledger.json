@@ -4190,5 +4190,325 @@
   "diagnosis": "Research participant wants to withdraw",
   "concept": "May withdraw any time without loss of care",
   "asks": "communication"
+ },
+ {
+  "id": "q525",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Foramen ovale closure at birth",
+  "concept": "Pulmonary resistance falls; left atrial pressure rises above right",
+  "asks": "finding"
+ },
+ {
+  "id": "q526",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute promyelocytic leukemia with DIC",
+  "concept": "Retinoic acid makes the leukemic promyelocytes differentiate",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q527",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Anaphylactic transfusion reaction, IgA deficiency",
+  "concept": "Recipient antibodies against IgA in donor plasma",
+  "asks": "cause"
+ },
+ {
+  "id": "q528",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apixaban for atrial fibrillation",
+  "concept": "Direct inhibition of factor Xa",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q529",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isoniazid sideroblastic anemia",
+  "concept": "Pyridoxine deficiency lowers aminolevulinate synthase activity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q530",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opioid withdrawal",
+  "concept": "Buprenorphine is a partial mu-opioid agonist",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q531",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neurofibromatosis type 1",
+  "concept": "Neurofibromin speeds Ras GTP hydrolysis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q532",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glioblastoma",
+  "concept": "Pseudopalisading necrosis on biopsy",
+  "asks": "finding"
+ },
+ {
+  "id": "q533",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Obsessive-compulsive disorder",
+  "concept": "Unwanted intrusive thoughts relieved by hours of washing",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q534",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Infant botulism from honey",
+  "concept": "Toxin blocks acetylcholine release",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q535",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Marfan syndrome",
+  "concept": "Fibrillin-1 mutation",
+  "asks": "cause"
+ },
+ {
+  "id": "q536",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Knee osteoarthritis",
+  "concept": "Degeneration of articular cartilage",
+  "asks": "cause"
+ },
+ {
+  "id": "q537",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Squamous cell carcinoma of sun-damaged skin",
+  "concept": "Ultraviolet pyrimidine dimers are fixed by nucleotide excision repair",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q538",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lower trunk brachial plexus injury",
+  "concept": "Arm wrenched overhead injures the C8-T1 trunk",
+  "asks": "structure"
+ },
+ {
+  "id": "q539",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mobitz I second-degree AV block",
+  "concept": "Lengthening PR before a dropped beat places the block in the AV node",
+  "asks": "structure"
+ },
+ {
+  "id": "q540",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Atrial septal defect",
+  "concept": "Split second sound unchanged with breathing, pulmonary flow murmur",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q541",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Polyarteritis nodosa",
+  "concept": "Associated with chronic hepatitis B",
+  "asks": "cause"
+ },
+ {
+  "id": "q542",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Doxorubicin cardiomyopathy",
+  "concept": "Free radical injury to myocytes",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q543",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Liddle syndrome",
+  "concept": "Sodium channel gain of function: renin, aldosterone and potassium all low",
+  "asks": "finding"
+ },
+ {
+  "id": "q544",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wilms tumor",
+  "concept": "Arises from metanephric blastema",
+  "asks": "structure"
+ },
+ {
+  "id": "q545",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aspiration lung abscess",
+  "concept": "Mixed oral anaerobes",
+  "asks": "cause"
+ },
+ {
+  "id": "q546",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cystinuria",
+  "concept": "Defective proximal reabsorption of dibasic amino acids",
+  "asks": "cause"
+ },
+ {
+  "id": "q547",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "RSV bronchiolitis in a premature infant",
+  "concept": "Preventive monoclonal antibodies bind the fusion protein",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q548",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Small intestinal bacterial overgrowth",
+  "concept": "Low B12, high folate, high methylmalonic acid",
+  "asks": "finding"
+ },
+ {
+  "id": "q549",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dubin-Johnson syndrome",
+  "concept": "Conjugated bilirubin is not secreted into the canaliculus",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q550",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Proton pump inhibitor hypomagnesemia",
+  "concept": "Long-term omeprazole impairs magnesium absorption",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q551",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Graves disease treated with methimazole",
+  "concept": "Methimazole inhibits thyroid peroxidase",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q552",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Multiple endocrine neoplasia type 1",
+  "concept": "Germline menin mutation",
+  "asks": "cause"
+ },
+ {
+  "id": "q553",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ovarian serous carcinoma",
+  "concept": "Older woman, adnexal mass, ascites, high CA 125",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q554",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placenta accreta",
+  "concept": "Deficient decidua basalis over a cesarean scar",
+  "asks": "structure"
+ },
+ {
+  "id": "q555",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Semaglutide for obesity",
+  "concept": "Agonist at the GLP-1 receptor",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q556",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal phenylketonuria",
+  "concept": "Maternal hyperphenylalaninemia is teratogenic",
+  "asks": "cause"
+ },
+ {
+  "id": "q557",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glycogen storage disease type I",
+  "concept": "Fructose cannot leave the liver as glucose and worsens the acidosis",
+  "asks": "other"
+ },
+ {
+  "id": "q558",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Prader-Willi syndrome",
+  "concept": "Loss of paternal 15q11-q13 gene expression",
+  "asks": "cause"
+ },
+ {
+  "id": "q559",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "HPV E7 and the cell cycle",
+  "concept": "Rb blocks entry from G1 into S",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q560",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Incidence rate by person-time",
+  "concept": "Three cases over 30 person-years",
+  "asks": "calculation"
+ },
+ {
+  "id": "q561",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Confidence interval and sample size",
+  "concept": "Half the width needs four times the sample",
+  "asks": "calculation"
+ },
+ {
+  "id": "q562",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Physician paid by a drug maker",
+  "concept": "Disclose the payments plainly, then explain",
+  "asks": "communication"
+ },
+ {
+  "id": "q563",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Inhaler cost as a barrier",
+  "concept": "Thank her and look for lower-cost options together",
+  "asks": "communication"
+ },
+ {
+  "id": "q564",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Advance directive discussion",
+  "concept": "Affirm the family, explain naming one spokesperson",
+  "asks": "communication"
  }
 ]

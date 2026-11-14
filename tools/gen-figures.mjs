@@ -1025,6 +1025,216 @@ function epidemicCurve() {
 }
 
 // ---------------------------------------------------------------------------
+// Third set (q528 onward).
+// ---------------------------------------------------------------------------
+// An arrow from (x1, y1) to (x2, y2) with a filled head at the second point.
+const arrow = (x1, y1, x2, y2, o = {}) => {
+  const a = Math.atan2(y2 - y1, x2 - x1), L = o.head || 9, W = L * 0.42;
+  const bx = x2 - L * Math.cos(a), by = y2 - L * Math.sin(a);
+  return [line(x1, y1, bx, by, { w: o.w || 1.5 }),
+    path([[x2, y2], [bx + W * Math.sin(a), by - W * Math.cos(a)], [bx - W * Math.sin(a), by + W * Math.cos(a)]], { fill: '#000', close: true, w: 1 })].join('\n');
+};
+
+// The clotting cascade drawn as a waterfall. Every factor is named in a box;
+// an arrow runs from each precursor to its active form, and from each active
+// enzyme to the step it drives. Five active enzymes are lettered.
+function coagulationCascade() {
+  const W = 580, H = 460, out = [], half = {};
+  const box = (id, cx, cy, s) => {
+    const bw = s.length * 8.4 + 18;
+    half[id] = [cx, cy, bw / 2];
+    out.push(rounded(cx - bw / 2, cy - 14, bw, 28, 6), text(cx, cy + 5, s, { size: 14 }));
+  };
+  box('XII', 70, 46, 'XII'); box('XIIa', 180, 46, 'XIIa');
+  box('XI', 150, 116, 'XI'); box('XIa', 260, 116, 'XIa');
+  box('IX', 230, 186, 'IX'); box('IXa', 340, 186, 'IXa');
+  box('TF', 470, 116, 'Tissue factor'); box('VII', 420, 186, 'VII'); box('VIIa', 520, 186, 'VIIa');
+  box('X', 300, 276, 'X'); box('Xa', 420, 276, 'Xa');
+  box('II', 300, 356, 'Prothrombin'); box('IIa', 450, 356, 'Thrombin');
+  box('I', 360, 426, 'Fibrinogen'); box('Ia', 510, 426, 'Fibrin');
+  // Precursor to active form; returns the middle of the arrow.
+  const convert = (a, b) => {
+    const [ax, ay, ah] = half[a], [bx, , bh] = half[b], x1 = ax + ah + 4, x2 = bx - bh - 4;
+    out.push(arrow(x1, ay, x2, ay));
+    return [(x1 + x2) / 2, ay];
+  };
+  const drive = (from, [mx, my], dx = 0) => { const [fx, fy] = half[from]; out.push(arrow(fx, fy + 14, mx + dx, my - 6)); };
+  drive('XIIa', convert('XI', 'XIa'));
+  drive('XIa', convert('IX', 'IXa'));
+  drive('TF', convert('VII', 'VIIa'));
+  const toXa = convert('X', 'Xa');
+  drive('IXa', toXa, -4); drive('VIIa', toXa, 4);
+  drive('Xa', convert('II', 'IIa'));
+  drive('IIa', convert('I', 'Ia'));
+  convert('XII', 'XIIa');
+  for (const [id, s] of [['XIa', 'A'], ['IXa', 'B'], ['VIIa', 'C'], ['Xa', 'D'], ['IIa', 'E']]) {
+    const [cx, cy, h] = half[id];
+    out.push(letter(cx + h + 10, cy - 14, s));
+  }
+  return doc(W, H, out);
+}
+
+// The brachial plexus as a schematic from the front: five roots, three
+// trunks, their divisions, three cords and the terminal nerves. Only the
+// roots are named. Six parts are lettered.
+function brachialPlexus() {
+  const W = 560, H = 380, out = [];
+  const nerve = (pts, w = 3) => out.push(path(pts, { w }));
+  for (const [s, y] of [['C5', 50], ['C6', 110], ['C7', 175], ['C8', 245], ['T1', 300]]) out.push(text(44, y + 5, s, { anchor: 'end', bold: true }));
+  nerve([[56, 50], [140, 86]]); nerve([[56, 110], [140, 86]]); nerve([[140, 86], [220, 86]]);
+  nerve([[56, 175], [220, 175]]);
+  nerve([[56, 245], [140, 272]]); nerve([[56, 300], [140, 272]]); nerve([[140, 272], [220, 272]]);
+  for (const [x, y] of [[220, 86], [220, 175]]) { nerve([[x, y], [290, 100]], 2.4); nerve([[x, y], [290, 186]], 2.4); }
+  nerve([[220, 272], [290, 280]], 2.4); nerve([[220, 272], [290, 186]], 2.4);
+  nerve([[290, 100], [380, 100]]); nerve([[290, 186], [380, 186]]); nerve([[290, 280], [380, 280]]);
+  // Terminal nerves. The posterior cord's branches go first so the two roots
+  // of the nerve formed from the lateral and medial cords pass over them.
+  nerve([[380, 186], [530, 168]], 2.4); nerve([[380, 186], [530, 204]], 2.4);
+  for (const pts of [[[380, 100], [440, 226]], [[380, 280], [440, 226]]]) out.push(path(pts, { w: 8, stroke: '#fff' }));
+  nerve([[380, 100], [530, 60]], 2.4); nerve([[380, 100], [440, 226]], 2.4); nerve([[380, 280], [440, 226]], 2.4);
+  nerve([[440, 226], [530, 226]], 2.4); nerve([[380, 280], [530, 300]], 2.4);
+  out.push(site(180, 86, 180, 66, 180, 60, 'A'), site(335, 100, 335, 80, 335, 74, 'B'), site(180, 175, 180, 155, 180, 149, 'C'),
+    site(335, 186, 335, 166, 335, 160, 'D'), site(180, 272, 180, 292, 180, 310, 'E'), site(470, 292, 470, 314, 470, 332, 'F'));
+  return doc(W, H, out);
+}
+
+// Regular P waves at 75 per minute. The PR interval lengthens over three
+// beats (0.20, 0.30 and 0.35 s) and the fourth P wave is not followed by a
+// QRS complex; then the cycle repeats.
+function ecgLengthening() {
+  const pr = [0.20, 0.30, 0.35, null];
+  const qrst = (t, r) => bump(t, r - 0.022, -0.09, 0.008) + bump(t, r, 1.05, 0.011) + bump(t, r + 0.024, -0.2, 0.01) + bump(t, r + 0.25, 0.28, 0.049);
+  return strip(6.4, (s) => {
+    let v = 0;
+    for (let i = 0; i < 8; i++) {
+      const at = 0.2 + 0.8 * i, d = pr[i % 4];
+      v += bump(s, at + 0.05, 0.16, 0.022);
+      if (d !== null) v += qrst(s, at + d + 0.03);
+    }
+    return v;
+  }, '25 mm/s, 10 mm/mV');
+}
+
+// Heart sounds at the left upper sternal border, two beats during inspiration
+// and two during expiration. Each beat has a first sound, a diamond-shaped
+// sound through midsystole, and a second sound in two parts 0.08 s apart in
+// both rows. Only the first beat of each row is labelled.
+function phonocardiogram() {
+  const W = 620, H = 340, left = 120, pw = 470, T = 1.7, out = [];
+  const tx = (t) => left + (t / T) * pw;
+  const burst = (t, at, amp, sd, f) => amp * Math.exp(-((t - at) ** 2) / (2 * sd * sd)) * Math.sin(2 * Math.PI * f * (t - at));
+  const sound = (t) => {
+    let v = 0;
+    for (const k of [0, 0.85]) {
+      v += burst(t, 0.10 + k, 1.0, 0.014, 42);
+      const u = t - (0.18 + k);
+      if (u > 0 && u < 0.22) v += 0.34 * (1 - Math.abs(u - 0.11) / 0.11) * (Math.sin(2 * Math.PI * 118 * u) + 0.55 * Math.sin(2 * Math.PI * 181 * u + 1.3)) / 1.55;
+      v += burst(t, 0.45 + k, 0.8, 0.01, 50) + burst(t, 0.53 + k, 0.55, 0.01, 46);
+    }
+    return v;
+  };
+  [['Inspiration', 96], ['Expiration', 232]].forEach(([label, mid]) => {
+    out.push(text(16, mid + 5, label, { anchor: 'start' }), line(left, mid, left + pw, mid, { w: 0.6, stroke: '#999' }));
+    out.push(path(range(0, T * 1200, 1).map((i) => { const t = i / 1200; return [tx(t), mid - 46 * sound(t)]; }), { w: 1.1 }));
+    for (const [s, t] of [['S₁', 0.10], ['A₂', 0.45], ['P₂', 0.53]]) out.push(text(tx(t), mid + 68, s, { size: 12 }));
+  });
+  out.push(line(tx(1.5), H - 22, tx(1.6), H - 22, { w: 2 }), text(tx(1.55), H - 6, '0.1 s', { size: 12 }));
+  return doc(W, H, out);
+}
+
+// What becomes of bilirubin: taken up from the blood, conjugated in the
+// hepatocyte, secreted into the bile canaliculus, changed by gut bacteria,
+// and passed by the kidney into the urine. Five lettered arrows.
+function bilirubinPathway() {
+  const W = 580, H = 430, out = [];
+  out.push(rounded(16, 40, 128, 210, 10, { fill: '#f2f2f2' }), text(80, 64, 'Blood', { bold: true }),
+    text(80, 112, 'Unconjugated', { size: 12 }), text(80, 127, 'bilirubin bound', { size: 12 }), text(80, 142, 'to albumin', { size: 12 }));
+  out.push(rounded(180, 40, 224, 210, 18), text(292, 64, 'Hepatocyte', { bold: true }),
+    text(292, 122, 'Unconjugated bilirubin', { size: 12 }), text(292, 200, 'Conjugated bilirubin', { size: 12 }));
+  out.push(rounded(250, 310, 314, 100, 14, { fill: '#f2f2f2' }), text(264, 332, 'Intestine', { anchor: 'start', bold: true }),
+    text(326, 376, 'Conjugated bilirubin', { size: 12 }), text(508, 376, 'Urobilinogen', { size: 12 }));
+  out.push(rect(424, 40, 24, 272, { fill: '#e2e2e2', w: 1.2 }), text(458, 60, 'Bile', { anchor: 'start', size: 12 }), text(458, 75, 'canaliculus', { anchor: 'start', size: 12 }));
+  out.push(arrow(436, 214, 436, 300), rounded(476, 226, 88, 36, 8), text(520, 249, 'Kidney', { size: 12 }), arrow(520, 226, 520, 202), text(520, 192, 'Urine', { size: 12 }));
+  out.push(arrow(146, 118, 214, 118), letter(161, 104, 'A'));
+  out.push(arrow(292, 132, 292, 184), letter(312, 164, 'B'));
+  out.push(arrow(362, 196, 430, 196), letter(394, 182, 'C'));
+  out.push(arrow(396, 372, 462, 372), letter(429, 358, 'D'));
+  out.push(arrow(520, 358, 520, 264), letter(540, 300, 'E'));
+  return doc(W, H, out);
+}
+
+// A thyroid follicular cell between the blood and the colloid, with a
+// peripheral tissue below. Four lettered steps: iodide entering the cell,
+// iodide joined to thyroglobulin in the colloid and coupled there into T4 and
+// T3, thyroglobulin taken back into the cell, and T4 made into T3 outside the
+// thyroid.
+function thyroidFollicle() {
+  const W = 580, H = 420, out = [];
+  out.push(rounded(16, 30, 116, 244, 10, { fill: '#f2f2f2' }), text(74, 54, 'Blood', { bold: true }));
+  out.push(rounded(160, 30, 200, 244, 18), text(260, 54, 'Follicular cell', { bold: true }));
+  out.push(rounded(390, 30, 174, 244, 10, { fill: '#e2e2e2' }), text(477, 54, 'Colloid', { bold: true }));
+  out.push(rounded(16, 316, 300, 90, 10, { fill: '#f2f2f2' }), text(30, 340, 'Peripheral tissue', { anchor: 'start', bold: true }));
+  out.push(text(74, 111, 'Iodide'), arrow(98, 106, 184, 106), text(210, 111, 'Iodide'), letter(141, 94, 'A'));
+  out.push(arrow(236, 106, 400, 106));
+  out.push(text(478, 111, 'Iodide + thyroglobulin', { size: 12 }), arrow(477, 120, 477, 162), letter(497, 146, 'B'),
+    text(477, 180, 'Thyroglobulin', { size: 12 }), text(477, 195, 'with T₄ and T₃', { size: 12 }));
+  out.push(arrow(440, 212, 296, 228), letter(368, 206, 'C'));
+  out.push(text(256, 235, 'T₄, T₃', { size: 14 }), arrow(226, 230, 100, 230), text(66, 235, 'T₄, T₃', { size: 14 }));
+  out.push(arrow(66, 246, 66, 312));
+  out.push(text(110, 382, 'T₄', { size: 14 }), arrow(130, 376, 204, 376), text(224, 382, 'T₃', { size: 14 }), letter(167, 364, 'D'));
+  return doc(W, H, out);
+}
+
+// The cell cycle as a ring read clockwise from the top: G1, S, G2 and M, with
+// G0 off G1. Four lettered points: the end of G1, the middle of S, the end of
+// G2 and a point late in M.
+function cellCycle() {
+  const W = 480, H = 450, cx = 236, cy = 225, R = 140, r = 108, rad = Math.PI / 180;
+  const at = (deg, rr) => [cx + rr * Math.sin(deg * rad), cy - rr * Math.cos(deg * rad)];
+  const sector = (a, b, fill) => {
+    const [x1, y1] = at(a, R), [x2, y2] = at(b, R), [x3, y3] = at(b, r), [x4, y4] = at(a, r), large = b - a > 180 ? 1 : 0;
+    return `<path d="M${n(x1)} ${n(y1)}A${R} ${R} 0 ${large} 1 ${n(x2)} ${n(y2)}L${n(x3)} ${n(y3)}A${r} ${r} 0 ${large} 0 ${n(x4)} ${n(y4)}Z" fill="${fill}" stroke="#000" stroke-width="1.5"/>`;
+  };
+  const out = [sector(0, 150, '#ededed'), sector(150, 250, '#c8c8c8'), sector(250, 330, '#ededed'), sector(330, 360, '#9a9a9a')];
+  for (const [s, deg] of [['G₁', 75], ['S', 200], ['G₂', 290], ['M', 345]]) { const [x, y] = at(deg, 124); out.push(text(x, y + 6, s, { size: 17, bold: true })); }
+  const [gx, gy] = at(95, 200);
+  out.push(circle(gx, gy, 22, { fill: '#ededed' }), text(gx, gy + 6, 'G₀', { size: 16, bold: true }));
+  out.push(arrow(...at(92, R + 4), gx - 23, gy - 5), arrow(gx - 23, gy + 6, ...at(99, R + 4)));
+  const arc = range(18, 52, 2).map((deg) => at(deg, R + 14));
+  out.push(path(arc, { w: 1.5 }), arrow(...arc[arc.length - 2], ...at(56, R + 14)));
+  for (const [s, deg] of [['A', 150], ['B', 200], ['C', 330], ['D', 347]]) {
+    const [x1, y1] = at(deg, R), [x2, y2] = at(deg, R + 18), [lx, ly] = at(deg, R + 32);
+    out.push(line(x1, y1, x2, y2, { w: 1.5 }), letter(lx, ly + 6, s));
+  }
+  return doc(W, H, out);
+}
+
+// Follow-up of ten participants in a cohort study. Each line runs from
+// enrollment to the end of that person's follow-up: a filled circle where the
+// disease was diagnosed, an open circle where the person was lost to
+// follow-up, and no mark where the person was followed for all 4 years
+// without the disease.
+function followUp() {
+  const rows = [[4, ''], [2, 'case'], [4, ''], [2, 'lost'], [3, 'case'], [4, ''], [3, 'lost'], [4, ''], [1, 'lost'], [3, 'case']];
+  const W = 560, H = 420, left = 110, right = 40, top = 30, rowH = 28;
+  const pw = W - left - right, tx = (yrs) => left + (yrs / 4) * pw, axisY = top + rows.length * rowH + 12;
+  const out = [];
+  for (const v of [1, 2, 3, 4]) out.push(line(tx(v), top, tx(v), axisY, { w: 0.8, stroke: '#ccc', dash: '4 4' }));
+  rows.forEach(([end, kind], i) => {
+    const y = top + 14 + i * rowH;
+    out.push(text(left - 16, y + 5, String(i + 1), { anchor: 'end' }), line(tx(0), y, tx(end), y, { w: 2.2 }));
+    if (kind) out.push(circle(tx(end), y, 6.5, { fill: kind === 'case' ? '#000' : '#fff', w: 2 }));
+  });
+  out.push(line(left, axisY, left + pw, axisY));
+  for (const v of [0, 1, 2, 3, 4]) out.push(line(tx(v), axisY, tx(v), axisY + 5, { w: 1 }), text(tx(v), axisY + 20, v));
+  out.push(text(left + pw / 2, axisY + 44, 'Years since enrollment'), text(34, top + 14 + 4.5 * rowH, 'Participant', { rotate: -90 }));
+  const ly = axisY + 76;
+  out.push(circle(left + 10, ly - 4, 6.5, { fill: '#000', w: 2 }), text(left + 26, ly + 1, 'Disease diagnosed', { anchor: 'start' }),
+    circle(left + 230, ly - 4, 6.5, { fill: '#fff', w: 2 }), text(left + 246, ly + 1, 'Lost to follow-up', { anchor: 'start' }));
+  return doc(W, H, out);
+}
+
+// ---------------------------------------------------------------------------
 // The figures, by the item that shows them. The file name says what kind of
 // figure it is and never what it shows.
 // ---------------------------------------------------------------------------
@@ -1076,6 +1286,14 @@ export const FIGURES = {
   'q511-insulin-curves.svg': insulinCurves,
   'q516-quantal-dose-response.svg': quantalDoseResponse,
   'q520-epidemic-curve.svg': epidemicCurve,
+  'q528-coagulation-cascade.svg': coagulationCascade,
+  'q538-brachial-plexus.svg': brachialPlexus,
+  'q539-rhythm-strip.svg': ecgLengthening,
+  'q540-phonocardiogram.svg': phonocardiogram,
+  'q549-bilirubin-pathway.svg': bilirubinPathway,
+  'q551-thyroid-follicle.svg': thyroidFollicle,
+  'q559-cell-cycle.svg': cellCycle,
+  'q560-follow-up.svg': followUp,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
