@@ -6,6 +6,8 @@ test/output/
 next-env.d.ts
 *.tsbuildinfo
 .env.local
+.env*.local
+.sandbox/
 .vercel
 
 # Supabase CLI

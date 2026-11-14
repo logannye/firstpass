@@ -13,9 +13,9 @@ test('billing-off copy stays free; enabled copy describes a free entry plan', ()
   for (const on of [false, true]) assert.ok(searchDescription(on).length <= 160);
 });
 
-test('the fourth payment buys two years without automatic renewal into another cycle', () => {
-  assert.equal(priceSentence(), '$15 a month. The fourth payment is the last.');
-  assert.equal(accessSentence(), 'After it you have full access for two years from that payment, with no further automatic payments.');
+test('the fourth payment buys 730 days without automatic renewal into another cycle', () => {
+  assert.equal(priceSentence(), '$15 a month, including tax. The fourth payment is the last.');
+  assert.equal(accessSentence(), 'After it you have full access for 730 days from that payment, with no further automatic payments.');
 });
 
 test('pricing is absent from the sitemap when disabled and has a page-level gate', () => {

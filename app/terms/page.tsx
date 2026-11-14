@@ -1,4 +1,5 @@
-import { billingLive } from '@/lib/billing/runtime';
+import { billingLive, serviceConfigured } from '@/lib/billing/runtime';
+import { paidTermsIntroduction } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
@@ -14,7 +15,8 @@ export const metadata: Metadata = {
 // different payment from the one the code stops at.
 const PAYMENT_ORDINAL = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'][LEGAL.payments.paymentsToCap - 1];
 
-const sections: LegalSection[] = [
+function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
+  return [
   {
     id: 'what-firstpass-is',
     title: 'What firstpass is',
@@ -129,26 +131,33 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          {billingLive()
-            ? 'These terms apply when you buy full access.'
-            : 'No paid plan is offered yet. Everything on firstpass is free today, and nothing in this section applies until a paid plan is on sale. When one is, these are its terms.'}
+          {paidTermsIntroduction(offersLive, servicing)}
         </p>
         <p>
-          Full access is ${LEGAL.payments.priceUsd} a month. The {PAYMENT_ORDINAL} payment is the
-          last. After it you have full access for two years from that payment, with no further
-          automatic payments. The plan renews each month until then, charged to the card you paid with.
+          Full access is ${LEGAL.payments.priceUsd} a month, including tax. The {PAYMENT_ORDINAL} payment is the
+          last in that purchase. After it you have full access for {LEGAL.payments.paidUpDays} days from that payment,
+          with no further automatic payments. The plan renews each month until then, charged to your payment method.
         </p>
         <p>
-          Stop any time from the Manage payment link on your dashboard. You keep full access to the
-          end of the month you paid for. Payments you have made still count if you come back to the same purchase later.
+          Stop any time with the Stop future payments button on your dashboard. You keep all access you have
+          already paid for and any complimentary access. An unfinished purchase keeps its payment count
+          if you choose to resume it later.
         </p>
         <p>
-          When that access ends, your account returns to the free plan. You may choose to buy again
-          on the same terms. That starts a new purchase, with its own payments, only if you ask for it.
+          Only after the access from a completed purchase ends may you choose to buy again on the same terms,
+          starting a new purchase with its own payment count. No new purchase starts automatically.
+          When you have no remaining paid or complimentary access, your account returns to the free plan.
         </p>
         <p>
           We refund any payment in full if you ask within {LEGAL.payments.refundDays} days of it, by
-          writing to <ContactEmail />. A refunded payment no longer counts toward the last one.
+          writing to <ContactEmail />. A refunded payment no longer counts toward the last one. You can also contact{' '}
+          <a href="https://support.link.com/topics/sold-through-link">Link support</a> about a payment or refund.{' '}
+          {LEGAL.payments.processor} may issue a refund under its own payment terms.
+        </p>
+        <p>
+          Paid access is sold through Link using {LEGAL.payments.processor} Managed Payments.{' '}
+          {LEGAL.payments.processor} is the merchant of record and handles payment-related support;
+          we provide firstpass and answer questions about your practice and access.
         </p>
         <p>
           This is not a promise that you will pass. If you have made every payment, sit Step 1 and
@@ -253,6 +262,7 @@ const sections: LegalSection[] = [
     body: <p>Questions about these terms: <ContactEmail />.</p>,
   },
 ];
+}
 
 export default function Terms() {
   return (
@@ -270,7 +280,7 @@ export default function Terms() {
           </p>
         </>
       }
-      sections={sections}
+      sections={sections(billingLive(), serviceConfigured())}
     />
   );
 }

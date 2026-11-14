@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import Stripe from 'stripe';
 import { boundedEventBody, verifiedEvent, handleBillingEvent, MAX_EVENT_BYTES } from '../../lib/billing/events.ts';
 import { beginCycle, applyGrant, entitlement } from '../../lib/billing/entitlement-core.ts';
-import { fixture, config, T, USER, CYCLE, iso, invoice, event } from './billing-fixtures.mjs';
+import { T, USER, CYCLE, iso, event } from './billing-fixtures.mjs';
+import { fixture, config, invoice } from './billing-events-fixtures.mjs';
 const withInvoice = () => { const f = fixture(); f.row.state = beginCycle(f.row.state, { id: CYCLE, startedAt: iso(T - 1000) }); f.invoices.set('in_fixture', invoice()); return f; };
 
 test('the official Stripe verifier accepts exact signed raw bytes and rejects tampering, age, missing signatures, and live events', () => {
@@ -18,6 +19,23 @@ test('the official Stripe verifier accepts exact signed raw bytes and rejects ta
   const live = JSON.stringify({ ...event('invoice.paid', {}), livemode: true });
   const signedLive = stripe.webhooks.generateTestHeaderString({ payload: live, secret: config.webhookSecret });
   assert.throws(() => verifiedEvent(stripe, config, live, signedLive));
+  assert.equal(verifiedEvent(stripe, { ...config, mode: 'live' }, live, signedLive).livemode, true);
+  assert.throws(() => verifiedEvent(stripe, { ...config, mode: 'live' }, raw, signature));
+});
+
+test('cancellation cleans the current owned unpaid invoice before consuming the event', async () => {
+  const f = withInvoice(); const i = f.invoices.get('in_fixture'); i.status = 'open';
+  f.subscription.status = 'canceled';
+  const e = event('customer.subscription.deleted', f.subscription);
+  await handleBillingEvent(f.db, f.stripe, config, e);
+  assert.equal(i.status, 'void'); assert.equal(f.row.payment_status.state, 'canceled');
+  assert.equal(f.events.has(e.id), true); assert.equal(f.row.state.invoices.length, 0);
+});
+
+test('an out-of-order cancellation snapshot cannot cancel an active current subscription', async () => {
+  const f = withInvoice(); const i = f.invoices.get('in_fixture'); i.status = 'open';
+  await handleBillingEvent(f.db, f.stripe, config, event('customer.subscription.deleted', { ...f.subscription, status: 'canceled' }));
+  assert.equal(i.status, 'open'); assert.ok(!f.calls.some(c => c.method === 'invoices.void'));
 });
 
 test('event body limits apply to both content-length and actual streamed bytes', async () => {
@@ -26,7 +44,7 @@ test('event body limits apply to both content-length and actual streamed bytes',
   await assert.rejects(boundedEventBody(new Request('http://localhost', { method: 'POST', body: 'a'.repeat(MAX_EVENT_BYTES + 1) })));
 });
 
-test('verified paid invoice commits its identity and event atomically; duplicate delivery does not re-read Stripe', async () => {
+test('verified paid invoice completes access and status before consuming its event; duplicate delivery does not re-read Stripe', async () => {
   const f = withInvoice(); const e = event('invoice.paid', { id: 'in_fixture' });
   await handleBillingEvent(f.db, f.stripe, config, e);
   assert.equal(f.row.state.invoices[0].status, 'paid');
@@ -89,8 +107,54 @@ test('fourth paid invoice buys 730 days from that invoice, and subscription dele
   const access = entitlement(f.row.state, T + 5000, true);
   assert.equal(access.paymentsLeft, 0);
   assert.equal(access.until, iso(T + 4000 + 730 * 86400000));
-  await handleBillingEvent(f.db, f.stripe, config, event('customer.subscription.deleted', { id: 'sub_fixture', customer: 'cus_fixture', metadata: { user_id: USER } }));
+  f.subscription.status = 'canceled';
+  await handleBillingEvent(f.db, f.stripe, config, event('customer.subscription.deleted', f.subscription));
   assert.deepEqual(entitlement(f.row.state, T + 5000, true), access);
+});
+
+test('failure and required-authentication events persist current recovery status without granting access', async () => {
+  for (const [type, status, expected] of [['invoice.payment_failed', 'requires_payment_method', 'failed'], ['invoice.payment_action_required', 'requires_action', 'action_required']]) {
+    const f = withInvoice(); const i = f.invoices.get('in_fixture');
+    Object.assign(i, { status: 'open', amount_paid: 0, amount_remaining: 1500 }); f.intentStatus = status;
+    await handleBillingEvent(f.db, f.stripe, config, event(type, { id: i.id }));
+    assert.equal(f.row.payment_status.state, expected); assert.equal(f.row.payment_status.invoiceId, i.id);
+    assert.equal(f.row.state.invoices.length, 0); assert.equal(entitlement(f.row.state, T, true).full, false);
+    assert.equal(f.events.has(`evt_${type}`), true);
+  }
+});
+
+test('old resolved failure delivery cannot overwrite a newer paid invoice and CAS conflicts reread Stripe', async () => {
+  const f = withInvoice(); const old = f.invoices.get('in_fixture'); old.status = 'open'; f.intentStatus = 'requires_payment_method';
+  const newer = { ...invoice('in_newer'), created: old.created + 10 };
+  f.statusConflict = () => { old.status = 'void'; f.invoices.set(newer.id, newer); };
+  await handleBillingEvent(f.db, f.stripe, config, event('invoice.payment_failed', { id: old.id }));
+  assert.equal(f.row.payment_status.state, null); assert.equal(f.row.payment_status.invoiceId, newer.id);
+  assert.ok(f.calls.filter(c => c.method === 'invoices.list').length >= 2);
+});
+
+test('status persistence failure leaves paid delivery retryable after idempotent access commit', async () => {
+  const f = withInvoice(); f.failRpc = name => name === 'commit_billing_payment_status';
+  const e = event('invoice.paid', { id: 'in_fixture' });
+  await assert.rejects(handleBillingEvent(f.db, f.stripe, config, e));
+  assert.equal(f.events.size, 0); assert.equal(f.row.state.invoices.length, 1);
+  f.failRpc = null; await handleBillingEvent(f.db, f.stripe, config, e);
+  assert.equal(f.row.state.invoices.length, 1); assert.equal(f.events.size, 1);
+});
+
+test('unrelated customer invoices are acknowledged without poisoning access or recovery status', async () => {
+  const f = withInvoice(); const i = f.invoices.get('in_fixture'); i.customer = 'cus_unrelated';
+  i.parent = null;
+  await handleBillingEvent(f.db, f.stripe, config, event('invoice.paid', { id: i.id }));
+  assert.equal(f.row.state.invoices.length, 0); assert.equal(f.row.payment_status, null);
+});
+
+test('finalization failures and early fraud warnings produce durable alerts without changing access', async () => {
+  const f = withInvoice(); const i = f.invoices.get('in_fixture');
+  i.status = 'draft'; i.last_finalization_error = { code: 'tax_location_invalid' };
+  await handleBillingEvent(f.db, f.stripe, config, event('invoice.finalization_failed', { id: i.id }));
+  assert.equal(f.row.payment_status.state, 'failed'); assert.equal(f.alerts.size, 1);
+  await handleBillingEvent(f.db, f.stripe, config, event('radar.early_fraud_warning.created', { id: 'issfr_fixture', charge: 'ch_fixture' }));
+  assert.equal(f.alerts.size, 2); assert.equal(f.row.state.invoices.length, 0);
 });
 
 test('failed atomic ledger commit leaves the event retryable and all access unchanged', async () => {

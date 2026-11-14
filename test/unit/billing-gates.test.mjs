@@ -9,7 +9,8 @@ test('billing is off unless the server setting is exactly 1', () => {
   for (const value of [undefined, '', '0', 'true', 'yes', ' 1', '1 ']) {
     assert.equal(billingLive({ BILLING_LIVE: value }), false);
   }
-  assert.equal(billingLive({ BILLING_LIVE: '1' }), true);
+  assert.equal(billingLive({ BILLING_LIVE: '1' }), false);
+  assert.equal(billingLive({ BILLING_LIVE: '1', BILLING_LAUNCH_AT: '2026-01-01T00:00:00.000Z' }), true);
 });
 
 test('off and resume paths never require a payment or weekly allowance', () => {
@@ -47,8 +48,8 @@ test('off access does not query an unapplied membership table', async () => {
 });
 
 test('enabled access fails closed on a database error', async () => {
-  const query = { select() { return this; }, eq() { return this; }, async maybeSingle() { return { error: new Error('unavailable') }; } };
-  await assert.rejects(accessFor({ from: () => query }, 'u', 0, true), /unavailable/);
+  const db = { async rpc() { return { error: new Error('unavailable') }; } };
+  await assert.rejects(accessFor(db, 'u', 0, true), /unavailable/);
 });
 
 test('weekly reading paginates rather than silently dropping rows', async () => {
@@ -143,4 +144,17 @@ test('real study route resumes before allowance checks and refuses only new free
   const paid=routeFixture({mode:'study',weeklyUsed:true,full:true});
   assert.equal((await paid.run()).status,200);
   assert.equal(paid.counts.inserts,1);
+});
+
+
+test('public offers require a valid explicit launch instant and activate exactly at it', () => {
+  const now = Date.parse('2026-12-01T00:00:00.000Z');
+  const env = { BILLING_LIVE: '1', BILLING_LAUNCH_AT: new Date(now).toISOString() };
+  assert.equal(billingLive(env, now - 1), false);
+  assert.equal(billingLive(env, now), true);
+  assert.equal(billingLive(env, now + 1), true);
+  for (const value of [undefined, '', 'tomorrow', '2026-02-30T00:00:00.000Z', '2026-12-01', '2026-12-01T00:00:00+00:00']) {
+    assert.equal(billingLive({ ...env, BILLING_LAUNCH_AT: value }, now), false);
+  }
+  assert.equal(billingLive({ ...env, BILLING_LIVE: '0' }, now), false);
 });

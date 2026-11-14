@@ -1,77 +1,235 @@
-# Billing implementation and local validation
+# Billing implementation and validation
 
-This implementation continues tasks 2–5 of the paid-plan design in PR #60. It is
-prepared for review, not a billing launch. Task 1 is the separate legal PR #61.
-Keep `BILLING_LIVE=0`. No production migration, access grant or Stripe operation
-has been performed as part of this work.
+This branch prepares the paid plan for review. It does not launch charging.
+Keep `BILLING_LIVE=0` and the default `BILLING_PROVIDER_MODE=disabled` in
+production. This release also refuses new live Checkout purchases. Existing
+billing servicing and new sales have separate controls.
 
-## The terms implemented
+The official Stripe implementation planner ran against the FirstPass sandbox;
+the live account is also connected for production preparation. Its generic subscription Checkout and Accounts
+v2 portal examples require adaptation to FirstPass's finite purchase. The
+implementation retains Customers v1. The owner selected Managed Payments with
+a tax-inclusive USD 15 monthly price. The branch now includes an experimental
+Managed Payments subscription Checkout path and retains the standard hosted
+setup Checkout / finite schedule path. These are distinct provider flows; the
+standard flow must not silently substitute for Managed Payments. Neither flow
+provisions access merely because Checkout completed.
+No production migration, grant, deployment, or live charge was performed for the
+recorded sandbox checkpoint. The owner subsequently authorized completing the
+remaining blockers and enabling production once ready; this does not waive the
+readiness gates or remove the current live-purchase code guard.
+
+A real sandbox browser purchase now passed with signed webhook delivery and a
+$15 tax-inclusive first payment. A subsequent Stripe test-clock run produced
+exactly four paid invoices, canceled the subscription, and produced no fifth
+invoice. Entitlement at the test clock was verified as 730 days from payment
+four; the application wall clock and dashboard were not advanced to that date.
+The portal also exposed a reactivation control, which was removed by changing
+its explicit configuration. [SANDBOX_RESULTS.md](SANDBOX_RESULTS.md) records the
+observations and their limits; [SANDBOX_TESTING.md](SANDBOX_TESTING.md) retains
+the remaining scenarios. A second real purchase verified a cap-violation alert
+and owner-approved cancellation while preserving paid access. Autonomous
+cancellation was blocked by the development key's approval policy. Later local
+rehearsals verified payment failures and recovery, missed-webhook recovery with
+the app offline, and another owner-approved stop. Unattended runtime policy and
+hosted operation remain launch gates; see [the dated E2E record](SANDBOX_E2E_2026_11_14.md).
+
+## Terms implemented
 
 - Free accounts can start Study blocks while fewer than 100 questions were served
-  in the preceding seven days. The whole next block is served, so the threshold
-  can be exceeded by that block. Abandoned blocks count. The existing daily
-  anti-abuse limit still applies.
+  in the preceding seven days. The entire next block is served, so it can cross
+  that threshold. Abandoned blocks count. The daily anti-abuse limit still applies.
 - Full access permits new exam days and removes the weekly Study allowance.
   An existing day or block can resume after access expires. Saved reports remain
   available to the account owner.
 - Each purchase has at most four qualifying $15 monthly payments. The fourth
-  buys 730 days from that payment. Interrupted purchases retain their progress;
+  buys 730 days from that payment. An interrupted purchase retains its progress;
   an expired completed purchase requires a voluntary new purchase.
 - Full refunds and disputes retain terminal invoice records and recompute access.
   Delayed paid events cannot revive reversed invoices. Independent access grants
   survive payment reversals. Partial refunds do not automatically reverse access.
 - Founding access lasts 365 days, assistance 730 days, and the first-pass promise
-  adds 365 days from the later of existing access and its grant date. Repeating a
-  grant identity never extends access twice. Promise eligibility is checked by
-  the operator before issuing a grant; the core requires a completed purchase.
+  adds 365 days from the later of existing access and the grant date. Repeating a
+  grant identity never extends access twice. The operator checks promise
+  eligibility; the core also requires a completed purchase. A student with
+  existing full access is not offered another purchase.
 
-## What the switch does
+## Offers and existing billing
 
-Only the server's exact `BILLING_LIVE=1` enables the pricing page, dashboard plan
-section and new-start gates. Otherwise everyone has full access, new starts do
-not query billing tables, pricing is a 404 and billing endpoints return 404.
-Terms and privacy can describe a future offer while the switch is off.
-Account deletion may still cancel existing local sandbox billing while the
-switch is off. It retains the test-key and local-origin restrictions and refuses
-to delete the account if provider cleanup fails.
+`BILLING_LIVE=1` and a valid elapsed `BILLING_LAUNCH_AT` enable the pricing page,
+new purchase controls, and new-start access gates. A missing, invalid, or future
+launch instant keeps offers off. The timestamp must match the immutable database
+cutoff. Other offer-setting values preserve full access for everyone, make pricing
+return 404, and prevent new Checkout requests. Starting practice while offers
+are off does not query billing tables.
 
-Even when that switch is on, this implementation refuses Stripe operations in
-`NODE_ENV=production`, with a live key, or from a non-loopback origin. It accepts
-only an `sk_test_` key and a request matching `BILLING_TEST_ORIGIN`. Removing those
-restrictions is separate launch work requiring review. Do not enable the public
-offer in a deployed environment: its purchase controls deliberately cannot work
-there yet.
+`BILLING_PROVIDER_MODE` separately selects `disabled`, `test`, or `live` servicing.
+The default is disabled. When servicing is configured, existing customers can
+manage payment details, recover a payment, and stop future payments even while
+new purchases are paused. The dashboard hides these controls for free or
+grant-only accounts without a Stripe customer. A failed plan read retains
+management/stop recovery controls and a support link.
 
-## Local setup, when a Stripe test account exists
+Terms and privacy keep existing-purchase terms and Stripe processing disclosures
+when offers are paused but servicing remains configured. With both controls off,
+they retain prospective wording. Turning offers off does not cancel existing
+subscriptions; use the explicit stop operation to stop collection.
 
-1. Use a disposable Supabase test project, never the production credentials.
-   Apply the migrations to that test project only. The ledger migration is
-   `20261114020000_billing_ledger.sql`; the atomic weekly allowance is
-   `20261114030000_weekly_study_allowance.sql`.
-2. In the Stripe test account, create an active recurring USD price of exactly
-   $15 per month, with licensed usage and per-unit billing. Set `STRIPE_PRICE_ID`.
-3. Configure a test customer portal with immediate cancellation and no proration.
-   Do not allow subscription updates, pauses or retention discounts. Set
-   `STRIPE_PORTAL_CONFIGURATION_ID`. Confirm with a real test subscription that
-   this portal can cancel the finite schedule; a portal session URL alone does
-   not prove that cancellation is available for a scheduled subscription. Confirm
-   the Dashboard's retention settings separately; the current configuration API
-   does not expose every Dashboard retention setting.
-4. Set the local values described in `.env.example`, including
-   `BILLING_TEST_ORIGIN=http://localhost:3000`, the test secret and the webhook
-   signing secret. Run `npm run dev` locally. Forward Stripe test events to
-   `/billing/events` using the same hostname as the configured origin.
-5. Checkout collects the card on Stripe's hosted setup page with explicit consent
-   to the remaining monthly payments. A verified setup creates a finite schedule
-   with its cancellation already configured. Setup itself grants no access;
-   verified full invoice payments do.
+Provider operations check the selected mode, configured origin, expected Stripe
+account, and database binding. Use the current [.env.example](../.env.example)
+for the exact settings: `BILLING_ORIGIN`, `STRIPE_ACCOUNT_ID`, provider credentials,
+price, portal configuration, and webhook signing secret. Restricted test keys
+are preferred where their permissions cover the required operations. Never put
+provider or service-role credentials in browser-visible environment variables.
+Configuring live servicing does not authorize or enable new live Checkout in
+this release.
 
-The account has not been created yet, so no real Stripe sandbox checkout,
-test-clock progression, portal cancellation or provider-side deletion test has
-been performed. Signed-event fixtures and injected provider calls test the local
-code but do not establish that the account configuration works.
+## Payment lifecycle and recovery
 
-## Tests without production services
+Before Managed Payments Checkout, FirstPass displays the server-derived remaining
+monthly payments, the tax-inclusive USD 15 price, the remaining maximum total,
+the fourth-payment access term, and how to stop payments. An unchecked-by-default
+checkbox requires explicit agreement to those terms and links to the full terms.
+The request includes the reviewed payment count and a mandate version; the
+server rejects stale terms and persists the version and database acceptance time
+before creating Checkout. A real Managed Payments probe rejected `custom_text`;
+a separate probe showed Stripe's `consent_collection` requires an account Terms
+of Service URL in Dashboard. This flow omits both parameters and uses the
+persisted first-party confirmation as its consent boundary.
+
+The server verifies the resulting Managed Payments subscription and its finite
+`cancel_at` before fulfillment. The cap is applied after Checkout completion,
+not at creation. Therefore real missing/delayed-webhook and recovery tests are
+mandatory before launch: the present test-only branch must not be treated as
+proof that an uncapped remote subscription can never remain. Failed or uncertain
+cap installation must retain the barrier or cancel the owned subscription.
+
+The standard flow saves the payment method with consent and then creates one
+finite schedule with cancellation already configured. Its durable setup claim
+precedes the provider mutation. An uncertain response recovers the same schedule
+rather than authorizing another one. A schedule's first automatic invoice
+ordinarily begins as a draft and finalizes approximately one hour later; this
+delay is specific to that flow and is not promised for Managed Payments.
+
+The dashboard shows verified pending state and offers a status refresh. It hides
+duplicate Checkout while setup or payment is pending, failed, or awaiting
+authentication. The `billing` return-query parameter is never evidence of payment.
+Only qualifying paid invoices grant access. Unresolved setup prevents another
+purchase or account deletion.
+
+Failed or authentication-required payments show **Recover payment** only when
+fresh provider state has identified an actionable owned invoice. Draft,
+uncollectible, or otherwise unpayable failures retain payment management,
+support, and stopping controls. The recovery endpoint rechecks ownership and
+current state before returning a hosted invoice URL; no such URL is persisted.
+Client navigation restricts destinations to approved HTTPS hosts. A draft alone
+does not imply failure.
+
+**Stop future payments** uses FirstPass's authenticated cancellation endpoint,
+with a confirmation explaining that paid access, complimentary access, and
+reports remain. It does not rely on portal cancellation support for a scheduled
+subscription. A durable stopping marker blocks concurrent setup. Success is
+reported only after provider cancellation and payable-invoice cleanup complete;
+an uncertain result keeps the barrier and a retry option. Payment status never
+replaces the entitlement ledger.
+
+Account deletion likewise requires billing cleanup first. If cleanup fails, the
+account is retained. Open and uncollectible invoices must be closed, and draft
+invoices must not advance automatically after cancellation.
+
+Stripe's portal is used for invoice history and payment-method management.
+Managed Payments requires `subscription_cancel.enabled=false`: otherwise the
+portal can offer to undo the scheduled cancellation and remove the payment cap.
+The sandbox browser check confirmed that disabling this feature removes that
+reactivation link while retaining invoice history and payment updates. FirstPass
+opens the general portal with this restricted configuration and a dashboard
+return URL.
+Subscription changes, pauses, discounts, and retention offers must not undermine
+the fixed-price model. Confirm the actual payment-method update and SCA recovery
+behavior in the sandbox: updating a customer's default card alone may not
+replace a subscription's explicitly configured default payment method.
+
+## Read-only configuration checks
+
+After configuring a disposable sandbox database and authorized test credentials:
+
+```sh
+node --env-file-if-exists=.env.local tools/billing-preflight.mjs
+```
+
+The command only reads provider configuration and database health. It neither
+creates Stripe objects nor enables offers. It reports named checks and counts,
+without printing credentials. A technical pass is not launch approval. Real
+signed webhook delivery and the ordinary paid lifecycle are recorded in
+[SANDBOX_RESULTS.md](SANDBOX_RESULTS.md); the remaining manual and failure
+scenarios in [SANDBOX_TESTING.md](SANDBOX_TESTING.md) are still required.
+
+The owner chose Managed Payments, tax category `txcd_20060058` (Self-study
+Web-based Training), and a tax-inclusive USD 15 price. The total payment and
+four-payment cap remain unchanged. The recorded sandbox purchase verified the
+inclusive total and tax for one synthetic Washington state address. That result
+does not establish all jurisdictions, alternative currency behavior, receipt
+handling, or production merchant-of-record readiness. Exclusive tax, discounts,
+currency conversion, or a different product must not silently change the fixed
+total or invoice-admission contract.
+
+## Runtime cancellation approvals
+
+The real cap-removal rehearsal persisted its alert, then required an account
+owner's approval before Stripe canceled the test subscription. Paid access was
+preserved after approval. This proves approval-assisted recovery, not an
+unattended emergency stop. Stripe's [approval policy](https://docs.stripe.com/account/approvals)
+can interrupt subscription cancellation and refunds by agent-tagged keys.
+
+The manual preflight gate `runtime_cancellation_approval_policy` requires review
+and rehearsal of the intended application-runtime credential and account policy.
+Do not launch live charging while protective cancellation can be left waiting
+for human approval. This does not authorize replacing credentials to evade a
+pending review or broadening access. The exact sandbox cancellation was approved
+by the owner, and no bypass was used.
+
+A fresh stop on the `820862e` application used the original sandbox key still
+saved in `.env.local`. The real route returned 503 and retained earned access
+while Stripe requested approval. Read-only API evidence and the Dashboard tied
+the request to that exact test subscription. The rule explicitly applies when
+a subscription is canceled using an **agent key**. After the owner approved it,
+Stripe canceled the subscription and an application retry returned 200 with no
+payable invoices, unchanged earned access, and the stopping barrier cleared.
+This closes the attended stop/retry scenario, not the unattended-policy gate.
+The key was never missing; a blank separate runtime-file template is not evidence
+that `.env.local` lacks its functioning development credential. No approval rule
+or key permission was changed.
+
+The owner then created a separate restricted key for the application's own
+runtime, leaving the agent key and its rule unchanged. With this credential,
+two fresh post-cutoff sandbox purchases passed unattended cancellation: active
+paid-account deletion and standalone-worker cancellation after deliberate cap
+removal. Both produced zero new approval requests. The first erased the local
+account safely; the second retained its paid access and durable incident. These
+are sandbox runtime results, not a live-account cancellation or hosted-scheduler
+rehearsal.
+
+The second test exposed a purchase-admission defect: a closed job could let sales
+resume despite its unacknowledged incident. Migration `20261114120000` fixes the
+shared health predicate and adds an audited, scoped operator acknowledgment.
+The preserved real incident denied health, assertion, and reservation with
+`known_incident`. After fresh provider review, only the two intentional sandbox
+incidents were acknowledged through the scoped RPC. Acknowledgment alone kept
+admission blocked; a real worker pass and independent monitor then restored
+health without any Stripe mutation or change to earned access. No heartbeat or
+health value was manually cleared.
+See [BILLING_INCIDENTS.md](BILLING_INCIDENTS.md) for the review procedure.
+
+## Local checks without production services
+
+The migration120 source freeze passed 918 unit tests, 90 PostgreSQL tests,
+TypeScript, and the production build. The incident tests cover an upgrade on an
+already-connected database session and preserve the existing public function
+identities. [Revision-labeled evidence](SANDBOX_E2E_2026_11_14.md) separates this
+validation from earlier provider runs. The earlier preflight result (11 pass,
+one fail, eight manual) is historical; the final deployed configuration still
+needs a fresh preflight. Local signed delivery and unattended sandbox cancellation
+do not establish hosted webhook and worker readiness.
 
 ```sh
 npm test
@@ -80,43 +238,175 @@ npx tsc --noEmit --incremental false
 FIRSTPASS_BILLING_TEST_DATABASE_URL=postgresql://localhost/firstpass_billing_test node --test test/database/billing-ledger.test.mjs
 ```
 
-The database command requires a fresh disposable local or CI PostgreSQL database
-and creates its schema. The test URL guard permits only loopback hosts and the
-exact database name `firstpass_billing_test`. GitHub Actions runs it against its own PostgreSQL 16 service.
-Do not use a real database URL. Ordinary unit and browser tests use no account or
-payment credentials; the three existing production-database tests skip.
+Database tests require a fresh disposable local or CI PostgreSQL database and
+create their own schema. The URL guard permits only loopback hosts and the exact
+database name `firstpass_billing_test`. Do not supply a production database URL.
+Unit/provider fixtures never establish that real account settings work.
 
-The pricing HTTP smoke test can run separately against a local development
-server with fake Supabase public configuration. Use `BILLING_PAGE_BASE` and
-`BILLING_PAGE_LIVE=0` or `1` with `node --test test/web/pricing.test.mjs`.
-Do not run the ordinary `test:web` suite against production: its sign-in tests
-send real email. That suite is explicitly forced to billing-off behavior.
+The public-page smoke test can run against a local server with placeholder
+Supabase public configuration. Set `BILLING_PAGE_BASE`, `BILLING_PAGE_LIVE=0|1`,
+and `BILLING_PAGE_SERVICING=0|1`, then run
+`node --test test/web/pricing.test.mjs`. Cover both controls off, test offers on,
+and configured servicing with offers paused. Do not run the ordinary `test:web`
+suite against production: its sign-in tests send email.
 
 ## Access grants
 
 The grant CLI is dry-run by default and prints counts only. It requires a fixed
-UTC `--at` value. A single account also requires a stable `--grant-id`; use that
-same identity when retrying. Bulk grants are founding grants only and exclude
-test inboxes. Example dry runs:
+UTC `--at` value. A single account also requires a stable `--grant-id`; reuse it
+when retrying. Bulk grants are founding grants only and exclude test inboxes:
 
 ```sh
 node --env-file-if-exists=.env.local tools/grant-access.mjs --source assistance --email student@example.org --at 2026-11-14T12:00:00.000Z --grant-id assistance-request-1
 node --env-file-if-exists=.env.local tools/grant-access.mjs --source founding --all-before 2026-11-14T12:00:00.000Z --at 2026-11-14T12:00:00.000Z
 ```
 
-The example address is deliberately excluded. Replace it with an authorized
-test account for validation. Adding `--apply` performs writes and must not be
-done against production without authorization. No grants have been applied.
+The example address is deliberately excluded. Use an authorized test account
+when validating. `--apply` performs writes. No production grants have been applied.
 
-## Remaining launch work
+## Release evidence still required
 
-Review and merge the legal wording first, setting its effective date to its
-actual merge day. No lawyer has reviewed that wording. Review the implementation
-and migrations, then complete the real sandbox checks above, including delayed
-and reordered events, interrupted purchases, the fourth-payment stop, a refund,
-and cancellation before account deletion. Resolve provider configuration or API
-differences those checks reveal before reviewing any production enablement.
+Use the actual legal effective date and record the owner-confirmed legal review's
+scope and wording version when provided. Review all ordered migrations and
+complete the real sandbox scenarios. Verify the chosen Managed Payments setup,
+finite cap under delayed events, tax-inclusive totals, and provider configuration
+before treating the integration as ready for live sales.
+The content review, founding access, and other launch conditions from the paid
+plan still apply. The owner has authorized enablement once ready; keep production
+charging off until those conditions are met.
 
-The launch conditions in PR #60, including content review and founding-member
-access, still apply. Preparing code does not satisfy them. Live migrations,
-grants and charging each remain pending the owner's authorization.
+
+## Readiness checks added after the sandbox checkpoint
+
+The earlier recorded preflight result (11 pass, one fail, eight manual) belongs
+to its recorded revision and is preserved as historical evidence. The current
+preflight additionally requires a valid `BILLING_LAUNCH_AT` matching the immutable
+database cutoff and the recovery/launch schema. It reports whether launch is
+scheduled, active, unconfigured, or mismatched. It also checks the current
+database purchase-health decision, not just the existence of worker/monitor
+tables. Manual checks now total eleven, including `cap_recovery_runtime`,
+`independent_cap_monitor`, and `monitor_capacity_rehearsal`: repository code is
+not proof of deployed independent services or sufficient operating capacity.
+Rerun preflight on the final configured revision; do not reuse the old counts as
+its launch result.
+
+## Production release sequence
+
+The independent worker and monitor configuration is prepared but not deployed.
+Read [BILLING_MONITOR.md](BILLING_MONITOR.md) before configuring either runtime;
+new purchases fail closed until both have fresh, complete, healthy evidence.
+The health gate does not replace any remaining content or business approval.
+
+The November 14 audit found canonical production at `https://firstpassmd.com`,
+with `www` redirecting to the apex. Use that exact origin for `BILLING_ORIGIN`,
+Checkout/portal returns, and `https://firstpassmd.com/billing/events`; do not
+register a webhook URL that redirects. The linked Vercel project is `firstpass`.
+The production Supabase project is `mwwmhmjrwdxxbhkbyhej`; `.sandbox` is a separate,
+disposable local project and must never be used as the production link.
+
+At that audit, PRs #60, #61, and #62 targeted `main`; #63 targeted #61's branch,
+and #64 targeted #63's branch. All were open. The production migration history
+ended at `20261113000000`. Recheck the deployed revision, PR heads, migration
+history, provider account, and environment names before acting.
+
+1. Integrate the design, legal, correctness, billing, and readiness changes and
+   finish the outstanding fixes. Run both database suites and the applicable
+   unit/browser/build checks on that combined revision. Historical passing heads
+   do not validate a new merge result.
+2. Preserve a production database backup and a rollback reference. Review the
+   migration diff, then apply the pending ordered migrations while offers and
+   provider servicing are disabled: `20261114010000` (exam cutoff from #62),
+   then `20261114020000`, `20261114030000`, `20261114040000`,
+   `20261114050000`, `20261114060000`, `20261114070000`, `20261114080000`,
+   `20261114090000`, `20261114100000`, `20261114110000`, and
+   `20261114120000`. Do not skip the independent #62
+   migration merely because it is absent from the current #64 branch.
+3. Merge #60/#61/#62, then retarget #63 and #64 to the appropriate merged base
+   and merge in order. Preserve ancestry, or explicitly rebase stacked branches
+   after squash merges. Verify the final production deployment with offers off.
+4. After business verification and all provider gates pass, create and verify
+   the live price and portal settings, review the intended unattended credential
+   and approval policy, bind the production database to the verified live account,
+   and configure live servicing and the signed public webhook. Keep offers off.
+   Observe actual hosted delivery, reconciliation, alerts, recovery, and stopping.
+5. Resolve the founding-cohort cutoff below. Verify the grant result, legal
+   effective date, and student-facing copy on the final deployment. Enable new
+   purchases only after the agreed content, business, legal, technical, and
+   operational gates are satisfied. Perform the specifically scoped production
+   verification and keep the pause/stop procedures available.
+
+### Founding cohort and activation cutoff
+
+Migration `20261114100000` installs an empty, private `billing_launch` table.
+It does not choose a date or enable billing. Once the release is ready, the
+operator calls `configure_billing_launch(p_starts_at)` with one future UTC instant
+`T`, then deploys matching `BILLING_LAUNCH_AT`. The cutoff cannot be changed or
+backdated through the service role. Repeating the same configuration is safe.
+Do not set a speculative date while launch prerequisites remain unresolved.
+
+Before `T`, public offers stay off. The database clock is authoritative for
+admission: an unset or not-yet-active database cutoff cannot admit a new
+Checkout or restrict free practice. A configured environment and database cutoff
+mismatch fails closed and is also reported by preflight.
+
+At and after `T`, `ensure_billing_launch_membership` locks the account and its
+membership before access, plan, and new Checkout decisions. Any account whose
+`auth.users.created_at < T` receives one deterministic `founding-launch:<userId>`
+grant from `T` through `T + 365 days`. Accounts created exactly at `T` or afterward
+are outside the cohort. First visits after launch, retries, and concurrent
+requests cannot extend or duplicate the year. Even a first visit after expiry
+records the original expired grant. Existing grants and invoice tombstones remain.
+
+This atomic, lazy grant is the activation barrier; no signup freeze or perfectly
+timed bulk batch is needed. The earlier bulk grant command remains an operator
+tool but is not the launch mechanism and must not be run with a later date to
+extend founding access accidentally. New sandbox payment-test accounts must be
+created after the configured cutoff; earlier test accounts will correctly receive
+founding access and cannot buy while it lasts.
+
+Validation of this barrier passed nine actual PostgreSQL founding tests and the
+48 existing billing-ledger tests with migrations 090 and 100 loaded. The focused
+billing/UI unit suite passed 220 tests; these are local checks on the working
+revision, not new provider or production evidence.
+
+The migration and tests do not configure a production cutoff or grant production
+access. Public rendering uses the app clock only to show offers; authenticated
+admission and grant evaluation use the returned database time. Stripe test-clock
+advances do not advance either clock.
+
+### Outstanding owner and content evidence
+
+The November 14 setup check observed the correct Stripe live account connected
+and Managed Payments setup steps marked Complete. A read-only API check using the
+separate restricted live key verified account identity, `charges_enabled=true`,
+`payouts_enabled=true`, `details_submitted=true`, and active card payments. The key
+is stored privately outside Git and is not deployed. The separate sandbox runtime
+key passed unattended active-account deletion and protective cancellation with no
+approval requests. The live policy and hosted runtime still need verification.
+Account activation does not
+establish application payment readiness. Do not substitute the standard integration
+for the selected merchant-of-record model.
+
+The original paid design requires physician review of all served questions,
+answer explanations, renewal/refund legal review, and name clearance. On November
+14 the owner confirmed, “Reviews completed; I’ll provide details.” Record the
+physician, legal, and name-clearance reviews as owner-confirmed; their dates,
+scope, and reviewed versions are awaiting the promised details. Explanation
+content and display are still absent from this codebase, and the owner has been
+asked for the approved text's location. This is an implementation gap distinct
+from the completed reviews. Question-bank batch 5 remains paused.
+
+The public terms now state the tax-inclusive USD 15 price and fixed 730-day
+entitlement, distinguish unfinished purchases from new cycles, and retain all
+earned access on stopping. Privacy describes Stripe/Link's independent merchant
+role and payment-data retention. These corrections do not establish legal
+compliance. `LEGAL.effective` must be the actual publication date; November 14 is
+correct only if those pages become effective that day.
+
+Stripe's [Managed Payments testing instructions](https://docs.stripe.com/payments/managed-payments/set-up)
+say sandbox purchases do not appear in Link's order-management app. That remaining
+control test cannot be reported as sandbox-passed. Its risk must be resolved in
+the integration design or through a separately scoped live pilot once otherwise
+ready. The [payment lifecycle documentation](https://docs.stripe.com/payments/managed-payments/how-it-works)
+also describes Stripe's transaction support and refund role, which is separate
+from FirstPass's access ledger and product support.

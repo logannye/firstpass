@@ -1,0 +1,410 @@
+{
+  "recorded_date": "2026-11-14",
+  "revision": {
+    "branch": "codex/stripe-production-readiness",
+    "working_tree": "uncommitted changes present",
+    "final_sha": "record in pull request after commit",
+    "coverage_note": "The ordinary four-payment clock run preceded later cap defenses; a second real purchase tested approval-assisted cap-violation recovery. Final checks and commit SHA are recorded separately."
+  },
+  "scope": {
+    "provider_mode": "test",
+    "application": "built local server",
+    "database": "isolated local Supabase",
+    "stripe_api_version": "2026-10-28.endive",
+    "credential_type": "restricted sandbox key; value excluded",
+    "production_writes": false,
+    "production_migration": false,
+    "production_deployment": false
+  },
+  "objects": {
+    "account": "acct_1UbbLaLGOyESkdbe",
+    "product": "prod_firstpass_step1_managed_sandbox_v1",
+    "price": "price_1Ubn17LGOyESkdberZExL616",
+    "portal_configuration": "bpc_1Ubn4SLGOyESkdbecsoIbMMh",
+    "customer": "cus_Vd3PAniv5qCEBM",
+    "subscription": "sub_1UbnJULGOyESkdbehZO31xCR",
+    "clock": "clock_1UbnKCLGOyESkdbek3n13RAD"
+  },
+  "plan": {
+    "integration": "managed_payments",
+    "currency": "usd",
+    "monthly_total_cents": 1500,
+    "tax_behavior": "inclusive",
+    "tax_code": "txcd_20060058",
+    "maximum_qualifying_payments": 4
+  },
+  "browser_observations": {
+    "first_party_mandate_accepted": true,
+    "first_payment_completed": true,
+    "first_payment_tax_cents": 143,
+    "tax_location_scope": "Washington state synthetic address; street/postal details excluded",
+    "firstpass_first_paid_period_confirmed": true,
+    "firstpass_payments_remaining_after_first": 3,
+    "application_wall_clock_advanced": false,
+    "fourth_payment_dashboard_render_verified": false,
+    "initial_portal_reactivation_control_found": true,
+    "portal_reactivation_control_absent_after_cancellation_feature_disabled": true,
+    "portal_invoice_history_retained": true,
+    "portal_payment_method_update_control_retained": true,
+    "portal_access_headline_visually_verified": true,
+    "portal_access_headline": "Your FirstPass access may continue after payments stop.",
+    "canceled_subscription_portal_active_subscription_row_absent": true
+  },
+  "signed_webhooks": {
+    "transport": "Stripe CLI to local application",
+    "api_version": "2026-10-28.endive",
+    "delivery_observed": true
+  },
+  "clock_result": {
+    "status": "ready",
+    "frozen_time": 1805058857,
+    "frozen_time_utc": "2027-03-14T21:14:17Z",
+    "subscription_status": "canceled",
+    "cancel_at": 1805055157,
+    "cancel_at_utc": "2027-03-14T20:12:37Z",
+    "paid_invoice_count": 4,
+    "total_paid_cents": 6000,
+    "fifth_invoice_observed": false,
+    "invoices": [
+      {
+        "id": "in_1UbnJRLGOyESkdbe9GoYEQQQ",
+        "status": "paid",
+        "currency": "usd",
+        "total_cents": 1500,
+        "amount_paid_cents": 1500,
+        "inclusive_tax_cents": 143,
+        "created_at": "2026-11-14T20:12:37Z",
+        "paid_at": "2026-11-14T20:12:38Z"
+      },
+      {
+        "id": "in_1UbnKoLGOyESkdbeLAVxVytI",
+        "status": "paid",
+        "currency": "usd",
+        "total_cents": 1500,
+        "amount_paid_cents": 1500,
+        "inclusive_tax_cents": 143,
+        "created_at": "2026-12-14T20:12:37Z",
+        "paid_at": "2026-12-14T21:12:37Z"
+      },
+      {
+        "id": "in_1UbnLTLGOyESkdbeALk8HZIg",
+        "status": "paid",
+        "currency": "usd",
+        "total_cents": 1500,
+        "amount_paid_cents": 1500,
+        "inclusive_tax_cents": 143,
+        "created_at": "2027-01-14T20:12:37Z",
+        "paid_at": "2027-01-14T21:12:37Z"
+      },
+      {
+        "id": "in_1UbnLsLGOyESkdbeE9qSq0qf",
+        "status": "paid",
+        "currency": "usd",
+        "total_cents": 1500,
+        "amount_paid_cents": 1500,
+        "inclusive_tax_cents": 143,
+        "created_at": "2027-02-14T20:12:37Z",
+        "paid_at": "2027-02-14T21:12:37Z"
+      }
+    ]
+  },
+  "ledger_result": {
+    "invoice_count": 4,
+    "paid_invoice_count": 4,
+    "pending_cap": false,
+    "payment_status": "canceled",
+    "reconciliation_added_duplicate_invoices": false
+  },
+  "entitlement_at_test_clock": {
+    "full": true,
+    "until": "2029-02-13T21:12:37.000Z",
+    "payments_left": 0,
+    "days_from_fourth_paid": 730,
+    "evaluation_time_source": "Stripe test clock, not application wall clock"
+  },
+  "reconciliation": [
+    {
+      "passed": true,
+      "apply": false,
+      "counts": {
+        "events": 4,
+        "invoices": 3,
+        "ignored": 0,
+        "applied": 0,
+        "failed": 0
+      }
+    },
+    {
+      "passed": true,
+      "apply": true,
+      "counts": {
+        "events": 4,
+        "invoices": 4,
+        "ignored": 0,
+        "applied": 13,
+        "failed": 0
+      }
+    }
+  ],
+  "baseline_validation": {
+    "unit_tests_passed": 857,
+    "unit_tests_failed": 0,
+    "sql_tests_passed": 47,
+    "build": "passed before latest portal/cap guard changes"
+  },
+  "remaining_real_provider_tests": [
+    "failed initial payment and renewal",
+    "SCA and replacement payment method recovery",
+    "first-party stop and resume",
+    "refund and dispute lifecycle",
+    "alternative currency presentment",
+    "delayed or missing initial cap installation",
+    "Link or other external reactivation controls",
+    "receipt/email delivery",
+    "autonomous cap-violation cancellation under the intended approved application-runtime credential/policy"
+  ],
+  "artifact_manifest": [
+    {
+      "local_source": ".sandbox/clock-evidence.json",
+      "sha256": "cb0a663a38a16be468f16d2bb9c55eb4df0f99d55f96519d0cb9365a5e49cc67",
+      "raw_content_committed": false,
+      "retained_snapshot": ".sandbox/baseline-evidence/clock-evidence.json"
+    },
+    {
+      "local_source": ".sandbox/reconcile-dry.json",
+      "sha256": "f1114f5c0939419da67dd2ebe37158b6d2f4f870798aeb35a830118aec7a4287",
+      "raw_content_committed": false,
+      "retained_snapshot": ".sandbox/baseline-evidence/reconcile-dry.json"
+    },
+    {
+      "local_source": ".sandbox/reconcile-apply.json",
+      "sha256": "f18105c7d231c4f2a84169ba6daf5363eba57a9ed1251299f0f1f0d80add4849",
+      "raw_content_committed": false,
+      "retained_snapshot": ".sandbox/baseline-evidence/reconcile-apply.json"
+    },
+    {
+      "local_source": ".sandbox/unit-tests.log",
+      "sha256": "c03bb523d30cd2f6052dbd711f094e50a7cd1e3576614ff1d36535bcf5116066",
+      "raw_content_committed": false,
+      "retained_snapshot": ".sandbox/baseline-evidence/unit-tests.log"
+    },
+    {
+      "local_source": ".sandbox/build-webpack.log",
+      "sha256": "5c15787f4550ea88c09ea7d6a30a43dffe51bd00aaa210e4cc553bcdc3f8b4ac",
+      "raw_content_committed": false,
+      "retained_snapshot": ".sandbox/baseline-evidence/build-webpack.log"
+    },
+    {
+      "local_source": ".sandbox/cap-guard-evidence.json",
+      "retained_snapshot": ".sandbox/baseline-evidence/cap-guard-approved.json",
+      "sha256": "a3fd808239e93f998ccb9f7cadc0ff98320ad97d896f352906f4ecf9bc58b609",
+      "raw_content_committed": false
+    },
+    {
+      "local_source": ".sandbox/unit-tests.log",
+      "retained_snapshot": ".sandbox/final-evidence/unit-tests.log",
+      "sha256": "1b9fe6406f716a17548d2de5083fb985cb9028fe72f14919307798d0a01604d8",
+      "raw_content_committed": false
+    },
+    {
+      "local_source": ".sandbox/build-webpack.log",
+      "retained_snapshot": ".sandbox/final-evidence/build-webpack.log",
+      "sha256": "5c15787f4550ea88c09ea7d6a30a43dffe51bd00aaa210e4cc553bcdc3f8b4ac",
+      "raw_content_committed": false
+    },
+    {
+      "local_source": ".sandbox/preflight.json",
+      "retained_snapshot": ".sandbox/final-evidence/preflight.json",
+      "sha256": "1e3ed913a07c2120482342aab92014014a90dc2017ea1abadebe0ede8ca81a67",
+      "raw_content_committed": false
+    },
+    {
+      "local_source": ".sandbox/cap-guard-reconciliation.json",
+      "retained_snapshot": ".sandbox/final-evidence/cap-guard-reconciliation.json",
+      "sha256": "9295278cd25e790be68b1454aaed894215f43ad13ddbdb057d9c6ed6960f25f2",
+      "raw_content_committed": false
+    },
+    {
+      "local_source": ".sandbox/cap-guard-evidence.json",
+      "retained_snapshot": ".sandbox/final-evidence/cap-guard-evidence.json",
+      "sha256": "7cf3bb15d327fb54122a5ba9863cebc4ec46f8cea10e48c1b42f1dcc9e7c3163",
+      "raw_content_committed": false
+    }
+  ],
+  "redaction": "No keys, webhook secrets, full hosted URLs, card data, fake-user identity, street address, or session tokens included.",
+  "cap_guard_rehearsal": {
+    "outcome": "approval-assisted recovery passed; autonomous cancellation blocked by current agent-key approval policy",
+    "checkout": {
+      "id": "cs_test_a0MRZIasW481kpGxhfxLK38XfJI8qCRoEmoUFKFwGrzMszJ9QufiKjCMze",
+      "status": "complete",
+      "payment_status": "paid",
+      "total": 1500
+    },
+    "subscription": {
+      "id": "sub_1UbnW1LGOyESkdbeZf0wiKNR",
+      "customer": "cus_Vd3YjJLvf8WMV6",
+      "status": "canceled",
+      "cancel_at": null
+    },
+    "mutation": "Removed cancel_at only on the second authorized sandbox subscription.",
+    "invoices": [
+      {
+        "id": "in_1UbnVzLGOyESkdbeXv6WjbZR",
+        "status": "paid",
+        "total": 1500,
+        "amount_paid": 1500
+      }
+    ],
+    "ledger": {
+      "invoice_count": 1,
+      "paid_invoice_count": 1,
+      "payment_status": "canceled"
+    },
+    "alerts": [
+      {
+        "kind": "managed_cap_violation",
+        "event_id": "evt_1UbnWKLGOyESkdbeOqJzfl7E",
+        "object_id": "sub_1UbnW1LGOyESkdbeZf0wiKNR"
+      }
+    ],
+    "preserved_access": {
+      "full": true,
+      "until": "2026-12-14T20:25:35.000Z",
+      "payments_left": 3
+    },
+    "cancellation_approval": "The account owner approved only the exact pending sandbox cancellation; no alternate credential bypass.",
+    "signed_deletion_event": {
+      "id": "evt_1UbnXiLGOyESkdbedNlKGLy0",
+      "http_status": 200
+    },
+    "production_gate": "Review and rehearse the intended application-runtime credential and approval policy before relying on unattended emergency cancellation.",
+    "policy_source": "https://docs.stripe.com/account/approvals",
+    "browser_after_approved_cancellation": {
+      "full_access_until_displayed": "2026-12-14",
+      "stopped_message_displayed": "Future payments have stopped. Your remaining paid or complimentary access is unchanged.",
+      "observed": true
+    },
+    "reconciliation_after_approved_cancellation": {
+      "passed": true,
+      "apply": true,
+      "counts": {
+        "events": 6,
+        "invoices": 1,
+        "capViolations": 0,
+        "ignored": 0,
+        "applied": 10,
+        "failed": 0
+      }
+    },
+    "reconciliation_note": "capViolations=0 describes the now-canceled subscription on replay; the original violation alert remains persisted.",
+    "post_replay_inspection": {
+      "subscription_status": "canceled",
+      "paid_invoice_count": 1,
+      "full_access": true,
+      "access_until": "2026-12-14T20:25:35.000Z"
+    }
+  },
+  "final_validation": {
+    "unit_tests_passed": 873,
+    "unit_tests_failed": 0,
+    "sql_tests_passed": 48,
+    "build_exit_code": 0,
+    "scope": "Final uncommitted code state after cap guard and runtime approval-policy preflight check; commit SHA to be recorded in PR."
+  },
+  "preflight": {
+    "passed": false,
+    "counts": {
+      "pass": 11,
+      "fail": 1,
+      "manual": 8
+    },
+    "checks": [
+      {
+        "name": "configuration",
+        "status": "pass"
+      },
+      {
+        "name": "account_identity",
+        "status": "pass"
+      },
+      {
+        "name": "account_ready",
+        "status": "pass"
+      },
+      {
+        "name": "card_payments",
+        "status": "pass"
+      },
+      {
+        "name": "price",
+        "status": "pass"
+      },
+      {
+        "name": "product",
+        "status": "pass"
+      },
+      {
+        "name": "managed_price_tax_inclusive",
+        "status": "pass"
+      },
+      {
+        "name": "managed_product_tax_code",
+        "status": "pass"
+      },
+      {
+        "name": "portal",
+        "status": "pass"
+      },
+      {
+        "name": "webhook",
+        "status": "fail"
+      },
+      {
+        "name": "database_binding",
+        "status": "pass"
+      },
+      {
+        "name": "database_schema",
+        "status": "pass"
+      },
+      {
+        "name": "portal_retention_settings",
+        "status": "manual"
+      },
+      {
+        "name": "webhook_secret_delivery",
+        "status": "manual"
+      },
+      {
+        "name": "runtime_cancellation_approval_policy",
+        "status": "manual"
+      },
+      {
+        "name": "revenue_recovery_settings",
+        "status": "manual"
+      },
+      {
+        "name": "stop_and_resume_rehearsal",
+        "status": "manual"
+      },
+      {
+        "name": "reconciliation_alert_monitoring",
+        "status": "manual"
+      },
+      {
+        "name": "managed_payments_activation",
+        "status": "manual"
+      },
+      {
+        "name": "managed_payments_tax_currency_cap_rehearsal",
+        "status": "manual"
+      }
+    ],
+    "failed_webhook_check": "No public webhook endpoint configured. Signed Stripe CLI delivery to local application was proven; deployed endpoint delivery was not."
+  },
+  "local_services_after_validation": {
+    "next_server": "stopped",
+    "stripe_cli_listener": "stopped",
+    "supabase": "preserved"
+  }
+}

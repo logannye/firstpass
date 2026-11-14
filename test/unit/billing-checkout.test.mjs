@@ -2,14 +2,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { sandboxConfig } from '../../lib/billing/stripe.ts';
 import { startCheckout, completeSetup, openPortal } from '../../lib/billing/checkout.ts';
-const env = { BILLING_LIVE: '1', NODE_ENV: 'test', BILLING_TEST_ORIGIN: 'http://localhost:3252', STRIPE_SECRET_KEY: 'sk_test_fixture', STRIPE_PRICE_ID: 'price_fixture', STRIPE_WEBHOOK_SECRET: 'whsec_fixture', STRIPE_PORTAL_CONFIGURATION_ID: 'bpc_fixture' };
-test('sandbox accepts only enabled local nonproduction test-key configuration', () => {
+
+test('sandbox purchase configuration requires enabled offers and a verified test context', () => {
   assert.equal(sandboxConfig('http://localhost:3252/api/billing/checkout', env).origin, env.BILLING_TEST_ORIGIN);
-  for (const delta of [{ BILLING_LIVE: '0' }, { NODE_ENV: 'production' }, { STRIPE_SECRET_KEY: 'sk_live_bad' }, { STRIPE_SECRET_KEY: 'rk_test_bad' }, { BILLING_TEST_ORIGIN: 'https://firstpassmd.com' }]) assert.throws(() => sandboxConfig('http://localhost:3252/api/billing/checkout', { ...env, ...delta }));
+  for (const delta of [{ BILLING_LIVE: '0' }, { VERCEL_ENV: 'production' }, { STRIPE_SECRET_KEY: 'sk_live_bad' }, { BILLING_ORIGIN: 'https://firstpassmd.com' }]) assert.throws(() => sandboxConfig('http://localhost:3252/api/billing/checkout', { ...env, ...delta }));
   assert.throws(() => sandboxConfig('http://example.com/api/billing/checkout', env));
 });
 
-import { fixture, config, T, USER, CYCLE, ATTEMPT, completedSession, iso } from './billing-fixtures.mjs';
+import { fixture, env, config, T, USER, CYCLE, ATTEMPT, completedSession, iso, invoice, subscription, schedule } from './billing-fixtures.mjs';
 import { beginCycle, applyPayment, entitlement } from '../../lib/billing/entitlement-core.ts';
 const withCycle = f => { f.row.state = beginCycle(f.row.state, { id: CYCLE, startedAt: iso(T - 1000) }); return f; };
 
@@ -38,8 +38,8 @@ test('repeated Checkout clicks reuse the same cycle, attempt, and provider reque
 
 test('wrong price, active subscriptions/schedules, and unsettled invoices prevent Checkout', async () => {
   for (const set of [f => f.price.unit_amount = 1400, f => f.price.livemode = true,
-    f => f.subscriptions.push({ status: 'past_due' }), f => f.schedules.push({ status: 'not_started' }), f => f.openInvoices.push({ id: 'in_open' })]) {
-    const f = fixture(); set(f);
+    f => f.subscriptions.push(subscription('sub_fixture', 'past_due')), f => f.schedules.push(schedule('sched_fixture', 'not_started')), f => f.openInvoices.push({ ...invoice('in_open'), status: 'open' })]) {
+    const f = withCycle(fixture()); set(f);
     await assert.rejects(startCheckout(f.db, f.stripe, config, USER, T));
     assert.equal(f.calls.some(c => c.method === 'checkout.create'), false);
   }
@@ -52,8 +52,8 @@ test('completed setup creates a finite four-month schedule before linking billin
   assert.equal(body.end_behavior, 'cancel');
   assert.deepEqual(body.phases[0].duration, { interval: 'month', interval_count: 4 });
   assert.deepEqual(body.phases[0].items, [{ price: 'price_fixture', quantity: 1 }]);
-  assert.equal(body.default_settings.default_payment_method, 'pm_fixture');
-  assert.deepEqual(body.phases[0].metadata, { user_id: USER, cycle_id: CYCLE });
+  assert.equal(body.default_settings.default_payment_method, undefined);
+  assert.deepEqual(body.phases[0].metadata, { firstpass_plan: 'firstpass-step1-v1', user_id: USER, cycle_id: CYCLE, checkout_attempt: ATTEMPT });
   assert.equal(options.idempotencyKey, `firstpass-schedule-${ATTEMPT}`);
   assert.equal(f.row.stripe_subscription_id, 'sub_fixture');
   assert.equal(entitlement(f.row.state, T, true).full, false);
@@ -80,21 +80,25 @@ test('duplicate setup after linkage does not call Stripe again', async () => {
 
 test('a replay finds the prior schedule by durable metadata, without relying on provider idempotency lifetime', async () => {
   const f = withCycle(fixture());
-  f.schedules.push({ id: 'sub_sched_old', livemode: false, status: 'active', subscription: 'sub_old', end_behavior: 'cancel', metadata: { user_id: USER, cycle_id: CYCLE, checkout_attempt: ATTEMPT } });
+  await completeSetup(f.db, f.stripe, config, completedSession(), T);
+  f.row.checkout_setup_pending = true; f.row.stripe_subscription_id = null; f.row.stripe_schedule_id = null;
+  f.row.checkout_expires_at = iso(T - 86400000);
+  f.calls.length = 0;
   await completeSetup(f.db, f.stripe, config, completedSession(), T);
   assert.equal(f.calls.some(c => c.method === 'schedules.create'), false);
-  assert.equal(f.row.stripe_subscription_id, 'sub_old');
+  assert.equal(f.row.stripe_subscription_id, 'sub_fixture');
 });
 
 test('failed database linkage cancels the created schedule and a later retry cannot recreate it', async () => {
   const f = withCycle(fixture());
-  f.failRpc = name => name === 'link_billing_provider';
+  f.failRpc = name => name === 'resolve_billing_setup';
   await assert.rejects(completeSetup(f.db, f.stripe, config, completedSession(), T));
   assert.equal(f.schedules[0].status, 'canceled');
   assert.deepEqual(f.calls.find(c => c.method === 'schedules.cancel').args[1], { invoice_now: false, prorate: false });
   f.failRpc = null;
-  await assert.rejects(completeSetup(f.db, f.stripe, config, completedSession(), T));
+  await completeSetup(f.db, f.stripe, config, completedSession(), T);
   assert.equal(f.schedules.length, 1);
+  assert.equal(f.row.checkout_setup_pending, false);
 });
 
 test('missing consent, wrong setup owner, changed amount, or live setup never creates a schedule', async () => {
@@ -114,13 +118,15 @@ test('portal only uses stored customer and a reviewed cancellation configuration
 });
 
 test('a delayed paid invoice webhook blocks a new mandate until its ledger identity exists', async () => {
-  const f = fixture();
-  f.schedules.push({ id: 'sub_sched_previous', status: 'completed', metadata: {} });
-  f.invoices.set('in_missing', { id: 'in_missing', status: 'paid' });
+  const f = withCycle(fixture());
+  f.subscriptions.push(subscription('sub_fixture', 'canceled'));
+  f.schedules.push(schedule('sub_sched_previous', 'completed'));
+  f.invoices.set('in_missing', invoice('in_missing'));
   await assert.rejects(startCheckout(f.db, f.stripe, config, USER, T));
   assert.equal(f.calls.some(c => c.method === 'checkout.create'), false);
   const g = withCycle(fixture());
-  g.invoices.set('in_missing', { id: 'in_missing', status: 'paid' });
+  g.subscriptions.push(subscription('sub_fixture', 'canceled'));
+  g.invoices.set('in_missing', invoice('in_missing'));
   await assert.rejects(completeSetup(g.db, g.stripe, config, completedSession(), T));
   assert.equal(g.schedules.length, 0);
 });
@@ -138,4 +144,48 @@ test('portal refuses default policies, cancellation prorations, or returned rete
     const f = fixture(); mutate(f);
     await assert.rejects(openPortal(f.db, f.stripe, config, USER));
   }
+});
+
+
+test('Checkout identifiers are stable per attempt and use an eight-letter suffix', async () => {
+  const f = fixture();
+  await startCheckout(f.db, f.stripe, config, USER, T);
+  await startCheckout(f.db, f.stripe, config, USER, T);
+  const values = f.calls.filter(c => c.method === 'checkout.create').map(c => c.args[0].integration_identifier);
+  assert.match(values[0], /^firstpass-setup-[a-z]{8}$/);
+  assert.equal(values[0], values[1]);
+});
+
+test('schedule inherits the customer payment method so portal updates can affect retries', async () => {
+  const f = withCycle(fixture());
+  await completeSetup(f.db, f.stripe, config, completedSession(), T);
+  const update = f.calls.find(c => c.method === 'customers.update');
+  assert.deepEqual(update.args[1], { invoice_settings: { default_payment_method: 'pm_fixture' } });
+  const body = f.calls.find(c => c.method === 'schedules.create').args[0];
+  assert.equal(body.default_settings.default_payment_method, undefined);
+  assert.deepEqual(body.billing_mode, { type: 'flexible' });
+});
+
+test('live new purchases remain refused before any provider or database mutation', async () => {
+  const f = withCycle(fixture());
+  await assert.rejects(startCheckout(f.db, f.stripe, { ...config, mode: 'live' }, USER, T));
+  await assert.rejects(completeSetup(f.db, f.stripe, { ...config, mode: 'live' }, completedSession(), T));
+  assert.equal(f.calls.length, 0);
+});
+
+test('portal must expose payment method updates and invoice history', async () => {
+  for (const key of ['payment_method_update', 'invoice_history']) {
+    const f = fixture(); f.portal.features[key] = { enabled: false };
+    await assert.rejects(openPortal(f.db, f.stripe, config, USER));
+  }
+});
+
+test('Managed Payments portal disables subscription cancellation and reactivation controls', async () => {
+  const f = fixture(), managed = { ...config, integration: 'managed_payments' };
+  await assert.rejects(openPortal(f.db, f.stripe, managed, USER));
+  assert.equal(f.calls.some(c => c.method === 'portal.create'), false);
+  f.portal.features.subscription_cancel.enabled = false;
+  assert.deepEqual(await openPortal(f.db, f.stripe, managed, USER), { url: 'https://billing.stripe.com/fixture' });
+  assert.equal(f.portal.features.payment_method_update.enabled, true);
+  assert.equal(f.portal.features.invoice_history.enabled, true);
 });
