@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "recordedOn": "2026-11-14",
+  "sourceRevision": "78e7f57e4794a2bc29127923bdf039fb5b34c4ed",
+  "stackedBaseRevision": "9b2f002ec9d9c0cf47b77f03cad13e9cc5a77965",
+  "pullRequest": "https://github.com/logannye/firstpass/pull/65",
+  "environment": {
+    "providerMode": "test",
+    "integration": "managed_payments",
+    "apiVersion": "2026-10-28.endive",
+    "account": "acct_1UbbLaLGOyESkdbe",
+    "origin": "http://localhost:3000",
+    "database": "isolated local Supabase",
+    "runtimeCredential": "ordinary restricted test runtime key",
+    "livePurchasesFlag": false
+  },
+  "validation": {
+    "unitPassed": 929,
+    "unitSkipped": 3,
+    "focusedLauncherPassed": 2,
+    "typecheckPassed": true,
+    "canonicalBuildPassed": true,
+    "hostedSourceChecks": {
+      "tests": "success",
+      "examScreen": "success",
+      "billingEdgeRuntime": "success",
+      "vercel": "success",
+      "billingDatabase": "not triggered by path filter; no SQL delta"
+    }
+  },
+  "cases": {
+    "initialPayment": {
+      "run": "deletion-7bac13a1-8834-451c-9790-ca6f65439415",
+      "at": "2026-11-14T22:16:52.628Z",
+      "passed": true,
+      "checkout": "complete",
+      "paidInvoices": 1,
+      "paidLedgerEntries": 1,
+      "amountPaidCents": 1500,
+      "currency": "usd",
+      "finiteCapVerified": true,
+      "pending": false,
+      "fullAccess": true,
+      "accessUntil": "2026-12-14T22:16:20.000Z",
+      "paymentsLeft": 3,
+      "browserDashboardVerifiedByOperator": true
+    },
+    "earlyEventRetries": {
+      "at": "2026-11-14T22:21:54.325Z",
+      "initialInvoicePaidHttpStatus": 503,
+      "initialInvoiceCreatedHttpStatus": 503,
+      "completionAndSubscriptionUpdateHttpStatus": 200,
+      "delivery": "Authentic owned Stripe events locally re-signed and POSTed; not a hosted Stripe retry",
+      "retryStatuses": [
+        {
+          "type": "invoice.paid",
+          "status": 200
+        },
+        {
+          "type": "invoice.created",
+          "status": 200
+        }
+      ],
+      "ledgerUnchanged": true,
+      "accessUnchanged": true
+    },
+    "studyHistory": {
+      "at": "2026-11-14T22:23:46.748Z",
+      "createStatus": 200,
+      "responseStatus": 200,
+      "blocks": 1,
+      "blockSize": 10,
+      "responses": 1,
+      "examDays": 0,
+      "graded": false,
+      "ledgerUnchanged": true
+    },
+    "paidDeletion": {
+      "at": "2026-11-14T22:24:41.808Z",
+      "passed": true,
+      "operation": "Actual app account-delete server action using its rendered form controls",
+      "httpStatus": 303,
+      "redirect": "/goodbye",
+      "authStatus": 404,
+      "oldAuthRejected": true,
+      "oldDashboardStatus": 307,
+      "oldDashboardRedirect": "/login",
+      "beforeRowCounts": {
+        "memberships": 1,
+        "billing_events": 4,
+        "billing_alerts": 0,
+        "billing_managed_mandates": 1,
+        "billing_cap_jobs": 1,
+        "blocks": 1,
+        "exam_sessions": 0,
+        "responses": 1
+      },
+      "afterRowCounts": {
+        "memberships": 0,
+        "billing_events": 0,
+        "billing_alerts": 0,
+        "billing_managed_mandates": 0,
+        "billing_cap_jobs": 0,
+        "blocks": 0,
+        "exam_sessions": 0,
+        "responses": 0
+      },
+      "subscriptionStatus": "canceled",
+      "payableInvoices": 0,
+      "retainedPaidInvoices": 1,
+      "cancellation": "Completed automatically using the app runtime key; no owner approval or alternate credential",
+      "browserOldCookieRedirectVerifiedByOperator": true,
+      "deletionScreenshotClaimed": false
+    },
+    "latePaidReplay": {
+      "at": "2026-11-14T22:24:42.110Z",
+      "passed": true,
+      "delivery": "locally-resigned-provider-event",
+      "status": 200,
+      "authMissing": true,
+      "rowCounts": {
+        "memberships": 0,
+        "billing_events": 0,
+        "billing_alerts": 0,
+        "billing_managed_mandates": 0,
+        "billing_cap_jobs": 0,
+        "blocks": 0,
+        "exam_sessions": 0,
+        "responses": 0
+      }
+    },
+    "pendingDeletion": {
+      "run": "deletion-265f4044-a660-4b5b-9932-489fd85487d9",
+      "at": "2026-11-14T22:25:16.195Z",
+      "passed": true,
+      "freshPostCutoffUser": true,
+      "beforeCheckout": "open",
+      "beforePaymentStatus": "unpaid",
+      "beforePlanState": "pending",
+      "paymentSubmitted": false,
+      "operation": "Actual app account-delete server action using its rendered form controls",
+      "httpStatus": 303,
+      "redirect": "/goodbye",
+      "authStatus": 404,
+      "oldAuthRejected": true,
+      "oldDashboardStatus": 307,
+      "oldDashboardRedirect": "/login",
+      "afterCheckout": "expired",
+      "subscriptions": 0,
+      "invoices": 0,
+      "paymentIntents": 0,
+      "afterRowCounts": {
+        "memberships": 0,
+        "billing_events": 0,
+        "billing_alerts": 0,
+        "billing_managed_mandates": 0,
+        "billing_cap_jobs": 0,
+        "blocks": 0,
+        "exam_sessions": 0,
+        "responses": 0
+      }
+    }
+  },
+  "directProviderWritesByInspectionHarness": 0,
+  "boundaries": [
+    "All provider objects were sandbox objects; no live payment or production write",
+    "One ungraded Study block and one saved response; no populated exam-history coverage",
+    "No new refund, dispute, clock-advance, stop/resume, or cap-removal rehearsal in this run",
+    "Event retries were locally re-signed authentic events, not hosted Stripe resend evidence",
+    "Current hosted runtime, monitoring, operations and remaining readiness gates remain separate"
+  ],
+  "privateEvidenceSha256": [
+    {
+      "label": "canonical-build",
+      "sha256": "74e4a9ca55f81ee987d0a7ac5e1d1d03c913c7eb16e26e4640f071117ecf4c31"
+    },
+    {
+      "label": "paid-source-identity",
+      "sha256": "0baaac4689f01e1b742362b4986399bdf3bcc59774c51599119c8fd26d548064"
+    },
+    {
+      "label": "pre-payment-read-only-proof",
+      "sha256": "0b567c8145c3b0d5a86b1eaf0350d3fc4b619f8750859484bec344ecd74f2ed1"
+    },
+    {
+      "label": "paid-provider-and-ledger",
+      "sha256": "be21585214db271457d68b7ba644d7dd6a5d96faed9dce18ab1e924a99dfcf55"
+    },
+    {
+      "label": "initial-signed-deliveries",
+      "sha256": "28bcba8c256c4dfc039ae7fea94c77e2ea6cf1e40174b5eb916e61888e98b726"
+    },
+    {
+      "label": "locally-resigned-retries",
+      "sha256": "4c93012c747faedf7dcdfaa0fab275331777440807a8c42806c7c9fba9f58d60"
+    },
+    {
+      "label": "saved-study-history",
+      "sha256": "7b8ea00b39020f0b3f55ea23f5bacacd6fee2b64295d4eb32e406a252e26016b"
+    },
+    {
+      "label": "paid-account-deletion",
+      "sha256": "467b7ccad5aa474bf4ba7cef31e35d6f69fcd9a4118c1b0648beee4d685a32e1"
+    },
+    {
+      "label": "late-paid-delivery-after-deletion",
+      "sha256": "c4b5278545de91b4616ee570791b67632d3109bac446f569c82c11dadbcf6310"
+    },
+    {
+      "label": "pending-before-deletion",
+      "sha256": "3f7ac57122bfc805904ea677f2cd7b16ec24d596070d39ce5d70bc5ca1e2ec93"
+    },
+    {
+      "label": "pending-account-deletion",
+      "sha256": "d8d5d565865aafe4abf5b7ce96cce2f7d82b1d5a2c488c34352c7f26540e7512"
+    }
+  ],
+  "cleanup": {
+    "ownedNextAndListenerStopped": true,
+    "port3000Closed": true,
+    "isolatedDatabaseAndPrivateEvidencePreserved": true
+  }
+}
