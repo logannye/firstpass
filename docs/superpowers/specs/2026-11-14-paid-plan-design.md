@@ -270,10 +270,16 @@ For the builder. Names are suggestions except where a test or a rule depends on 
 - **The confirmation that says how to cancel is Stripe's own receipt and emails.** The
   builder checks they say it; if they do not, firstpass must send one, which adds a
   sender to the privacy page.
-- **The cap is enforced by Stripe, not only counted by firstpass:** the subscription is
-  created to end after the payments the account has left. How (a schedule with a fixed
-  number of periods, or a cancel date) is the builder's to choose from Stripe's current
-  documentation, not from memory.
+- **The cap is enforced by Stripe before recurring billing begins.** Hosted Checkout
+  uses setup mode to collect a payment method and explicit consent to the stated monthly
+  price and remaining number of payments. A verified setup completion creates a finite
+  Billing subscription schedule with that payment method, the remaining monthly periods
+  and `end_behavior: 'cancel'`. It does not create an unlimited subscription and hope
+  that a later webhook cancels it. No manual PaymentIntent renewal loop is used.
+  Schedule creation uses an idempotency key tied to the purchase/checkout identity.
+  A setup session alone grants no access; only a verified paid invoice does.
+  This choice must be checked through a real test-account flow, including the receipt
+  and the customer portal's cancellation behavior, before any live integration is enabled.
 - **Two gates:** `POST /api/exam-session` refuses to start a new day for an account
   without full access, and still resumes a day in progress for anyone. `POST /api/block`
   applies the weekly allowance to an account without full access.
@@ -284,9 +290,12 @@ For the builder. Names are suggestions except where a test or a rule depends on 
   the explicit exception: they may describe a plan that is not yet offered. There is
   no second availability flag in legal constants. On, the gates and pages apply; this
   implementation still refuses live Stripe credentials until a separately reviewed launch.
-- **Stripe is added through Vercel's marketplace** so its keys arrive as environment
-  variables. Test mode and Stripe's published test cards are used for every test; a live
-  key is never used by a test or by Claude.
+- **Stripe is not connected yet.** Logan confirmed no Stripe account exists during this
+  implementation. Code, fixture tests and local public-page checks can proceed; real
+  checkout, receipt and portal checks remain pending an authorized test account. This
+  implementation rejects live keys and provider calls outside local nonproduction use.
+  Adding Stripe through Vercel and accepting its terms remain Logan's actions. Test mode
+  and Stripe's published test cards are used for validation; no live key is used by an agent.
 
 ### Order
 
