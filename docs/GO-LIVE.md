@@ -54,8 +54,12 @@ paid design also requires physician review of served questions, explanations,
 renewal/refund legal review, and name clearance. The owner subsequently confirmed
 the reviews are completed and will provide details. Record physician, legal,
 and name-clearance completion as owner-confirmed, with dates/scope/version details
-pending. Explanation content and display are still not implemented; the approved
-text's location has been requested. Do not restart the paused question-bank batch.
+pending. Explanation storage and protected completed-answer display are now
+implemented in the combined release branch, but 0 of 604 questions have approved
+text. The approved source's location has been requested. The read-only readiness
+command `node tools/approved-explanations.mjs --require-complete` currently fails
+with 604 missing; follow [APPROVED_EXPLANATIONS.md](APPROVED_EXPLANATIONS.md) when
+the source arrives. Do not restart the paused question-bank batch.
 
 The remaining payment scenarios, runtime approval policy, hosted webhook,
 monitoring/reconciliation, and initial-cap recovery must be completed or explicitly
@@ -1122,5 +1126,8 @@ back on (see "Once the vendor accounts exist").
 - A study block's score and answer key are shown once, when the block
   ends, and are not kept. The dashboard shows nothing about past study
   blocks.
-- The bank is a little more than one exam day, has no explanations, and has
-  been read by automated readers, not by a physician.
+- At this free-launch checkpoint, the bank was a little more than one exam day,
+  had no explanations, and had recorded automated review but no physician review.
+  The November 14 update above supersedes that review status: the owner has
+  confirmed physician review, and explanation display is implemented while
+  approved text remains missing.

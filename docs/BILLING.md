@@ -59,12 +59,16 @@ hosted operation remain launch gates; see [the dated E2E record](SANDBOX_E2E_202
 
 ## Offers and existing billing
 
-`BILLING_LIVE=1` and a valid elapsed `BILLING_LAUNCH_AT` enable the pricing page,
-new purchase controls, and new-start access gates. A missing, invalid, or future
-launch instant keeps offers off. The timestamp must match the immutable database
-cutoff. Other offer-setting values preserve full access for everyone, make pricing
-return 404, and prevent new Checkout requests. Starting practice while offers
-are off does not query billing tables.
+`BILLING_LIVE=1` and a valid elapsed `BILLING_LAUNCH_AT` enable new-start access
+gates. The timestamp must match the immutable database cutoff. With that access
+setting off, practice remains free and does not query billing tables. A missing,
+invalid, or future launch instant also keeps offers off.
+
+Live offers additionally require Managed Payments and `BILLING_LIVE_PURCHASES=1`.
+That separate release switch defaults off: pricing returns 404 and new live
+Checkout is refused until it is enabled. Pausing it leaves earned access, the
+free allowance, and existing billing servicing intact. Standard live Checkout
+remains refused even when the release switch is on.
 
 `BILLING_PROVIDER_MODE` separately selects `disabled`, `test`, or `live` servicing.
 The default is disabled. When servicing is configured, existing customers can
@@ -394,10 +398,15 @@ The original paid design requires physician review of all served questions,
 answer explanations, renewal/refund legal review, and name clearance. On November
 14 the owner confirmed, “Reviews completed; I’ll provide details.” Record the
 physician, legal, and name-clearance reviews as owner-confirmed; their dates,
-scope, and reviewed versions are awaiting the promised details. Explanation
-content and display are still absent from this codebase, and the owner has been
-asked for the approved text's location. This is an implementation gap distinct
-from the completed reviews. Question-bank batch 5 remains paused.
+scope, and reviewed versions are awaiting the promised details. Private,
+revision-bound explanation storage and completed-answer display are implemented
+in the combined release branch. Approved content remains missing for all 604
+questions; the owner has been asked for the approved text's location. Run
+`node tools/approved-explanations.mjs --require-complete` before declaring content
+ready; it currently fails with 0 approved and 604 missing. See
+[APPROVED_EXPLANATIONS.md](APPROVED_EXPLANATIONS.md) for import and confidentiality
+requirements. This content gap is distinct from the owner-confirmed reviews.
+Question-bank batch 5 remains paused.
 
 The public terms now state the tax-inclusive USD 15 price and fixed 730-day
 entitlement, distinguish unfinished purchases from new cycles, and retain all

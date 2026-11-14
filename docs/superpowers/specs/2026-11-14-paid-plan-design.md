@@ -15,7 +15,12 @@ test is fixed: audited review and fresh worker/monitor evidence are required
 before purchases can resume. Hosted operation and
 production-runtime evidence remain separate gates. The owner confirmed physician,
 legal, and name-clearance reviews are complete and will provide their details;
-explanation content and display are still absent from the implementation.
+protected explanation storage and completed-answer display are implemented in the
+combined release branch, but approved content remains missing for all 604 questions.
+The read-only `node tools/approved-explanations.mjs --require-complete` command
+currently fails with 0 approved and 604 missing. Follow
+[APPROVED_EXPLANATIONS.md](../../APPROVED_EXPLANATIONS.md) when the owner supplies
+the reviewed source.
 The implementation's `docs/BILLING.md`, `docs/SANDBOX_RESULTS.md`, and
 `docs/SANDBOX_E2E_2026_11_14.md` are the current release record.
 
@@ -43,8 +48,8 @@ bank lists at $349 for 30 days and $579 for 360; an AMBOSS membership is $149 a 
 its question-bank bundles $298 to $378; one NBME self-assessment form is $62. firstpass
 does not replace any of them and should not be priced as if it did. At the initial
 design checkpoint it had 604 questions, no explanations, and no recorded physician
-review. The owner subsequently confirmed review completion; explanations still
-need implementation.
+review. The owner subsequently confirmed review completion; explanation display
+is now implemented, while the approved explanation text is still missing.
 
 What it has that they do not sell is the whole test day, on the exam's own screen, with
 the exam's own clock. That is what the site already says it is (`docs/POSITIONING.md`),
@@ -241,8 +246,10 @@ true. The newer launch authorization does not itself establish or waive them.
 
 1. **A physician has read the questions a paid day can serve.** The owner confirmed completion on November 14; review dates, scope, and question-bank version are awaiting details.
 2. **Each question has at least a short explanation**, shown with the answer key after a
-   study block and in the exam-day report. Without it the report tells a student what
-   they missed and not why.
+   study block and through the exam-day report's separate completed-answer review.
+   The private, revision-verified display is implemented; 0 of 604 questions have
+   approved text, so this content condition is not yet satisfied. Without it the
+   review tells a student what they missed and not why.
 3. **The terms cover payment**, the business that takes the money is settled (an
    individual today), and a lawyer has read the renewal and refund wording. The
    owner confirmed review completion; the reviewed wording/version is awaiting details.
@@ -309,16 +316,17 @@ For the builder. Names are suggestions except where a test or a rule depends on 
 - **Two gates:** `POST /api/exam-session` refuses to start a new day for an account
   without full access, and still resumes a day in progress for anyone. `POST /api/block`
   applies the weekly allowance to an account without full access.
-- **Separate offer and servicing controls.** `BILLING_LIVE=1` plus a valid elapsed `BILLING_LAUNCH_AT` enables offers and
-  new-start gates. The immutable database launch cutoff must match. Atomic
+- **Separate access, offer, and servicing controls.** `BILLING_LIVE=1` plus a valid elapsed `BILLING_LAUNCH_AT` enables
+  new-start access gates. Live offers additionally require Managed Payments and
+  the default-off `BILLING_LIVE_PURCHASES=1` release switch; pausing it leaves
+  earned access and the free allowance intact. The immutable database launch cutoff must match. Atomic
   membership admission adds the fixed 365-day founding grant for accounts created
   before the cutoff, including late visits; it is not dependent on a bulk batch. Off, practice remains free and no new Checkout begins.
   `BILLING_PROVIDER_MODE` separately controls billing servicing, which must remain
   available to existing customers when offers pause. Prospective legal disclosure
   remains visible when both controls are off; existing-purchase terms and payment
   privacy remain visible while servicing is configured. No second availability
-  flag belongs in the legal constants. The current release still refuses new live
-  purchases in code.
+  flag belongs in the legal constants. Standard live purchases remain refused.
 - **Stripe is connected to an authorized sandbox.** The official planner ran;
   actual browser Checkout, signed events, four capped payments, reconciliation,
   and approval-assisted cap-violation recovery are recorded in the implementation's
