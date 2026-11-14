@@ -31,6 +31,9 @@ Only the server's exact `BILLING_LIVE=1` enables the pricing page, dashboard pla
 section and new-start gates. Otherwise everyone has full access, new starts do
 not query billing tables, pricing is a 404 and billing endpoints return 404.
 Terms and privacy can describe a future offer while the switch is off.
+Account deletion may still cancel existing local sandbox billing while the
+switch is off. It retains the test-key and local-origin restrictions and refuses
+to delete the account if provider cleanup fails.
 
 Even when that switch is on, this implementation refuses Stripe operations in
 `NODE_ENV=production`, with a live key, or from a non-loopback origin. It accepts
@@ -47,8 +50,13 @@ there yet.
    `20261114030000_weekly_study_allowance.sql`.
 2. In the Stripe test account, create an active recurring USD price of exactly
    $15 per month, with licensed usage and per-unit billing. Set `STRIPE_PRICE_ID`.
-3. Configure a test customer portal that allows cancellation and does not allow
-   subscription updates or pauses. Set `STRIPE_PORTAL_CONFIGURATION_ID`.
+3. Configure a test customer portal with immediate cancellation and no proration.
+   Do not allow subscription updates, pauses or retention discounts. Set
+   `STRIPE_PORTAL_CONFIGURATION_ID`. Confirm with a real test subscription that
+   this portal can cancel the finite schedule; a portal session URL alone does
+   not prove that cancellation is available for a scheduled subscription. Confirm
+   the Dashboard's retention settings separately; the current configuration API
+   does not expose every Dashboard retention setting.
 4. Set the local values described in `.env.example`, including
    `BILLING_TEST_ORIGIN=http://localhost:3000`, the test secret and the webhook
    signing secret. Run `npm run dev` locally. Forward Stripe test events to
