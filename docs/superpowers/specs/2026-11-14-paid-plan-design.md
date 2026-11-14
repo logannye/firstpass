@@ -2,7 +2,8 @@
 
 **Date:** 2026-11-14
 **Status:** approved by Logan on 2026-11-14 ("Approve as written"), all ten decisions as
-Claude proposed them. Nothing here is built. The build follows
+Claude proposed them. Implementation is being prepared in review branches;
+nothing is merged or enabled for charging. The build follows
 `docs/superpowers/plans/2026-11-14-paid-plan.md`. Approval of the design is not approval
 to charge anyone: the switch stays off until the four conditions below are met and Logan
 says so.
@@ -234,8 +235,10 @@ off until all four of these are true, and that is decision 1.
 **Until then: founding members.** Every account made before charging starts gets full
 access free for a year from the day charging starts (decision 3). It rewards the
 students who came first, and it gives a reason to sign up now. A founding member has no
-reason to pay during that year and the pricing page tells them so; if one pays anyway
-the payments count, and access runs to the later of the two dates.
+reason to pay during that year and the pricing page tells them so. The dashboard and
+checkout do not offer a new purchase while full access is already available. If a
+previously authorized payment arrives after a grant, it still counts, and access
+runs to the later of the two dates.
 
 ## The pieces
 
