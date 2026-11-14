@@ -103,6 +103,26 @@ test('new purchases reject a fully configured live environment before authentica
   assert.equal(r.counts.provider, 0);
 });
 
+test('the live release switch admits only authenticated consented Managed Checkout with the matching account binding', async () => {
+  const settings = { ...env, BILLING_PROVIDER_MODE: 'live', BILLING_INTEGRATION: 'managed_payments', BILLING_LIVE_PURCHASES: '1',
+    STRIPE_SECRET_KEY: 'rk_live_fixture', BILLING_ORIGIN: 'https://firstpassmd.com', NODE_ENV: 'production', VERCEL_ENV: 'production' };
+  const standard = routeFixture('checkout', { settings: { ...settings, BILLING_INTEGRATION: 'standard' } });
+  assert.equal((await standard.run()).status, 503); assert.equal(standard.counts.auth, 0);
+  const missingConsent = routeFixture('checkout', { settings });
+  assert.equal((await missingConsent.run()).status, 400); assert.equal(missingConsent.counts.service, 0);
+  const body = JSON.stringify({ termsAccepted: true, mandateVersion: PAYMENT_MANDATE_VERSION, paymentsLeft: 4 });
+  const mismatch = routeFixture('checkout', { settings });
+  assert.equal((await mismatch.run({ body })).status, 503);
+  assert.equal(mismatch.f.calls.some(c => c.method === 'managedCheckout'), false);
+  const r = routeFixture('checkout', { settings });
+  const from = r.f.db.from.bind(r.f.db);
+  r.f.db.from = table => table === 'billing_configuration' ? {
+    select() { return this; }, eq() { return this; }, maybeSingle: async () => ({ data: { mode: 'live', stripe_account_id: 'acct_fixture' } }),
+  } : from(table);
+  assert.equal((await r.run({ body })).status, 200);
+  assert.ok(r.f.calls.some(c => c.method === 'managedCheckout' && c.userId === USER));
+});
+
 test('recovery uses the authenticated membership and remains available while sales are paused', async () => {
   const r = routeFixture('recover', { settings: { ...env, BILLING_LIVE: '0' } });
   r.f.row.state = beginCycle(r.f.row.state, { id: CYCLE, startedAt: iso(T - 1000) });

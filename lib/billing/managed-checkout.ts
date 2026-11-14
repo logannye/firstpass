@@ -1,6 +1,6 @@
-// EXPERIMENTAL: Managed Checkout creates an initially renewing subscription.
-// The subsequent cap update is not atomic with the first charge. Sandbox
-// acceptance and operational recovery are required; live purchases stay off.
+// Managed Checkout creates an initially renewing subscription. The subsequent
+// cap update is not atomic with the first charge. New live purchases require
+// a separate default-off release switch and healthy independent cap recovery.
 import type Stripe from 'stripe';
 import { createHash, randomUUID } from 'node:crypto';
 import { beginCycle, entitlement } from './entitlement-core.ts';
@@ -18,11 +18,11 @@ function monthEnd(start: number, count: number): number {
   date.setUTCDate(Math.min(day, new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth() + 1, 0)).getUTCDate()));
   return date.getTime() / 1000;
 }
-async function managedPrice(stripe: Stripe, config: BillingConfig) {
-  await verifiedPrice(stripe, config);
+async function managedPrice(stripe: Stripe, config: BillingConfig, requireActive = true) {
+  await verifiedPrice(stripe, config, requireActive);
   const price = await stripe.prices.retrieve(config.priceId, { expand: ['product'] });
   const product = typeof price.product === 'string' ? await stripe.products.retrieve(price.product) : price.product;
-  if (price.tax_behavior !== 'inclusive' || !product || product.deleted || !product.active ||
+  if (price.tax_behavior !== 'inclusive' || !product || product.deleted || (requireActive && !product.active) || objectId(price.product) !== product.id ||
       product.livemode !== (config.mode === 'live') || objectId(product.tax_code) !== 'txcd_20060058') throw new Error('Managed Payments product is not configured');
 }
 
@@ -152,7 +152,10 @@ async function bindManagedSession(db: any, stripe: Stripe, config: BillingConfig
   await rpcRow(db, 'link_billing_managed_checkout', { p_user_id: userId, p_attempt: row.checkout_attempt, p_session_id: session.id });
   const sub = await stripe.subscriptions.retrieve(subId);
   const terms = subscriptionTerms(sub, config, row);
-  await managedPrice(stripe, config);
+  // Archiving stops new sales, not an already authorized subscription. Keep
+  // validating its exact price, mode and tax contract before bounding it, but
+  // do not strand protective completion because the current catalog is closed.
+  await managedPrice(stripe, config, false);
   await beforeMutation?.();
   const claimed = await rpcRow(db, 'claim_billing_managed_cap', { p_user_id: userId, p_attempt: terms.attempt,
     p_subscription_id: subId, p_cycle_id: terms.cycleId, p_payments: terms.payments, p_cancel_at: new Date(terms.cancelAt * 1000).toISOString() });
@@ -161,8 +164,9 @@ async function bindManagedSession(db: any, stripe: Stripe, config: BillingConfig
 }
 
 export async function completeManagedCheckout(db: any, stripe: Stripe, config: BillingConfig, session: Stripe.Checkout.Session, now = Date.now(), beforeMutation?: () => Promise<void>, allowLiveServicing = false): Promise<string> {
-  // Only the separately configured recovery runtime may opt into servicing an
-  // existing live purchase. No Checkout/customer/subscription is created here.
+  // Signed, account-bound webhooks and the separately configured recovery
+  // runtime can service an existing live purchase even when new offers stop.
+  // No Checkout/customer/subscription is created here.
   if (config.mode === 'live' && !allowLiveServicing) throw new Error('live Managed Payments purchases are not enabled');
   return bindManagedSession(db, stripe, config, session, now, beforeMutation);
 }
@@ -190,7 +194,7 @@ export async function recoverManagedCheckout(db: any, stripe: Stripe, config: Bi
 }
 
 export async function startManagedCheckout(db: any, stripe: Stripe, config: BillingConfig, userId: string, now = Date.now(), consent?: { version: string; payments: number }) {
-  if (config.mode === 'live') throw new Error('live Managed Payments purchases are not enabled');
+  if (config.integration !== 'managed_payments' || (config.mode === 'live' && config.livePurchasesEnabled !== true)) throw new Error('live Managed Payments purchases are not enabled');
   if (!consent || consent.version !== PAYMENT_MANDATE_VERSION || !Number.isInteger(consent.payments) || consent.payments < 1 || consent.payments > 4) throw new Error('payment terms consent is required');
   let before = await purchaseMembershipFor(db, userId) as any;
   const access = entitlement(before?.state ?? null, now, true);
@@ -202,9 +206,8 @@ export async function startManagedCheckout(db: any, stripe: Stripe, config: Bill
       .filter(session => session.metadata?.checkout_attempt === before.checkout_attempt);
     if (sessions.length !== 1) throw new Error('managed Checkout outcome is unresolved');
     const existing = sessions[0];
-    if (existing.livemode || objectId(existing.customer) !== before.stripe_customer_id ||
-        existing.metadata?.user_id !== userId || existing.metadata?.cycle_id !== before.checkout_managed_terms?.cycleId) throw new Error('managed session owner changed');
-    if (existing.status === 'complete') { await completeManagedCheckout(db, stripe, config, existing, now); throw new Error('billing is already in progress'); }
+    assertSessionOwner(existing, config, before);
+    if (existing.status === 'complete') { await completeManagedCheckout(db, stripe, config, existing, now, undefined, true); throw new Error('billing is already in progress'); }
     if (existing.status !== 'open' || !existing.url) throw new Error('managed Checkout outcome is unresolved');
     await rpcRow(db, 'assert_billing_purchase_health', {});
     await rpcRow(db, 'link_billing_managed_checkout', { p_user_id: userId, p_attempt: before.checkout_attempt, p_session_id: existing.id });
@@ -218,9 +221,11 @@ export async function startManagedCheckout(db: any, stripe: Stripe, config: Bill
       .filter(session => session.metadata?.checkout_attempt === before.checkout_attempt);
     if (sessions.length !== 1) throw new Error('managed Checkout outcome is unresolved');
     let session = sessions[0];
-    if (session.status === 'complete') { await completeManagedCheckout(db, stripe, config, session, now); throw new Error('billing is already in progress'); }
+    assertSessionOwner(session, config, before);
+    if (session.status === 'complete') { await completeManagedCheckout(db, stripe, config, session, now, undefined, true); throw new Error('billing is already in progress'); }
     if (session.status === 'open') session = await stripe.checkout.sessions.expire(session.id);
-    if (session.status !== 'expired' || session.livemode || objectId(session.customer) !== before.stripe_customer_id) throw new Error('managed Checkout outcome is unresolved');
+    assertSessionOwner(session, config, before);
+    if (session.status !== 'expired' || session.id !== sessions[0].id) throw new Error('managed Checkout outcome is unresolved');
     await rpcRow(db, 'link_billing_managed_checkout', { p_user_id: userId, p_attempt: before.checkout_attempt, p_session_id: session.id });
     before = await rpcRow(db, 'abandon_billing_managed_checkout', { p_user_id: userId, p_attempt: before.checkout_attempt });
   }
@@ -229,7 +234,7 @@ export async function startManagedCheckout(db: any, stripe: Stripe, config: Bill
   let customer = reserved.stripe_customer_id;
   if (!customer) {
     const created = await stripe.customers.create({ metadata: { user_id: userId, firstpass_plan: PLAN_MARKER } }, { idempotencyKey: `firstpass-customer-${userId}-${reserved.checkout_attempt}` });
-    if (created.livemode) throw new Error('customer mode mismatch');
+    if (created.livemode !== (config.mode === 'live')) throw new Error('customer mode mismatch');
     customer = created.id;
     await rpcRow(db, 'link_billing_provider', { p_user_id: userId, p_attempt: reserved.checkout_attempt, p_customer_id: customer });
   }
@@ -253,7 +258,20 @@ export async function startManagedCheckout(db: any, stripe: Stripe, config: Bill
     expires_at: Math.floor(Date.parse(prepared.checkout_expires_at) / 1000),
     success_url: `${config.origin}/dashboard?billing=processing`, cancel_url: `${config.origin}/pricing`,
   }, { idempotencyKey: `firstpass-managed-checkout-${attempt}` });
-  if (session.livemode || !session.url) throw new Error('managed checkout unavailable');
+  assertSessionOwner(session, config, prepared);
+  if (!session.url) throw new Error('managed checkout unavailable');
   await rpcRow(db, 'link_billing_managed_checkout', { p_user_id: userId, p_attempt: attempt, p_session_id: session.id });
   return { url: session.url };
+}
+
+function assertSessionOwner(session: Stripe.Checkout.Session, config: BillingConfig, row: any): void {
+  if (session.mode !== 'subscription' || session.managed_payments?.enabled !== true ||
+      session.livemode !== (config.mode === 'live') || objectId(session.customer) !== row.stripe_customer_id ||
+      session.client_reference_id !== row.user_id || session.metadata?.user_id !== row.user_id ||
+      session.metadata?.checkout_attempt !== row.checkout_attempt ||
+      session.metadata?.cycle_id !== row.checkout_managed_terms?.cycleId ||
+      session.metadata?.firstpass_plan !== PLAN_MARKER || session.metadata?.firstpass_integration !== INTEGRATION ||
+      row.checkout_consent_version !== PAYMENT_MANDATE_VERSION || !Number.isFinite(Date.parse(row.checkout_consented_at)) ||
+      session.metadata?.mandate_version !== row.checkout_consent_version ||
+      session.metadata?.payments_left !== String(row.checkout_managed_terms?.payments)) throw new Error('managed session owner changed');
 }

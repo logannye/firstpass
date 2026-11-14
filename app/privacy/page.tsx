@@ -1,4 +1,4 @@
-import { billingLive, serviceConfigured } from '@/lib/billing/runtime';
+import { billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
@@ -308,7 +308,7 @@ export default function Privacy() {
           </p>
         </>
       }
-      sections={sections(billingLive(), serviceConfigured())}
+      sections={sections(billingOffersLive(), serviceConfigured())}
     />
   );
 }

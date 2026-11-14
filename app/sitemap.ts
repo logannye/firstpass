@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { indexedPaths, SITE_URL } from '@/lib/site/url';
-import { billingLive } from '@/lib/billing/runtime';
+import { billingOffersLive } from '@/lib/billing/runtime';
 
 // Metadata routes have their own cache; the root layout does not cover them.
 export const dynamic = 'force-dynamic';
@@ -9,7 +9,7 @@ export const dynamic = 'force-dynamic';
 // a date that only says when the site was last built teaches a crawler to
 // ignore it.
 export default function sitemap(): MetadataRoute.Sitemap {
-  return indexedPaths(billingLive()).map((path) => ({
+  return indexedPaths(billingOffersLive()).map((path) => ({
     url: `${SITE_URL}${path === '/' ? '' : path}`,
     priority: path === '/' ? 1 : 0.5,
   }));

@@ -1,4 +1,4 @@
-import { billingLive, serviceConfigured } from '@/lib/billing/runtime';
+import { billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
 import { paidTermsIntroduction } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -280,7 +280,7 @@ export default function Terms() {
           </p>
         </>
       }
-      sections={sections(billingLive(), serviceConfigured())}
+      sections={sections(billingOffersLive(), serviceConfigured())}
     />
   );
 }

@@ -18,7 +18,7 @@ export type PlanSummary = {
   weekly: { served: number; left: number; retryAt?: string };
 };
 
-export function Plan({ plan, offersLive, canService }: { plan: PlanSummary | null; offersLive: boolean; canService: boolean }) {
+export function Plan({ plan, offersLive, accessLive = offersLive, canService }: { plan: PlanSummary | null; offersLive: boolean; accessLive?: boolean; canService: boolean }) {
   return (
     <section aria-labelledby="your-plan" className="border-t border-rule py-10 sm:py-12">
       <h2 id="your-plan" className="font-display text-3xl font-medium tracking-tight text-ink">Your plan</h2>
@@ -33,7 +33,7 @@ export function Plan({ plan, offersLive, canService }: { plan: PlanSummary | nul
       </div> : (
         <div className="mt-5 flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="max-w-[62ch] space-y-3 leading-relaxed text-muted">
-            <p className="font-semibold text-ink">{offersLive ? (plan.full ? 'Full access' : plan.paymentState === 'pending' ? 'Payment pending' : 'Free') : 'Payment settings'}</p>
+            <p className="font-semibold text-ink">{accessLive ? (plan.full ? 'Full access' : plan.paymentState === 'pending' ? 'Payment pending' : 'Free') : 'Payment settings'}</p>
             {plan.paymentState && <div role="status" className="space-y-3">
               {plan.paymentState === 'pending' && <p>We are waiting for payment confirmation. {plan.initialInvoiceDelay && 'The first payment can take about an hour after checkout. '}{plan.full ? 'Your current access remains available until the date below.' : 'Full access starts after a successful payment.'} You do not need to start another purchase.</p>}
               {plan.paymentState === 'action_required' && <p>Your payment needs your confirmation. {plan.canRecover ? 'Choose Recover payment to finish securely on Stripe.' : 'Open Manage payment to review your payment details, or contact support for help.'}</p>}
@@ -48,7 +48,7 @@ export function Plan({ plan, offersLive, canService }: { plan: PlanSummary | nul
             {plan.source === 'assistance' && plan.full && <p>Your access is provided through fee assistance.</p>}
             {plan.source === 'promise' && plan.full && <p>Your access has been extended through the first-pass promise.</p>}
             {plan.source === 'stripe' && (plan.full || plan.paymentsLeft < LEGAL.payments.paymentsToCap) && <p>{plan.paymentsLeft === 0 ? 'Every payment in this purchase is complete. No more payments will be taken automatically.' : `${plan.paymentsLeft} ${plan.paymentsLeft === 1 ? 'payment' : 'payments'} left in this purchase.`}</p>}
-            {offersLive && !plan.full && <>
+            {accessLive && !plan.full && <>
               <p>{plan.weekly.left} questions left in your rolling weekly allowance.</p>
               {plan.weekly.retryAt ? <p>You can start another study block on <LocalTime iso={plan.weekly.retryAt} kind="date" /> at <LocalTime iso={plan.weekly.retryAt} kind="time" />.</p> : <p>Questions leave the allowance seven days after their block starts. A block started below the allowance can be finished in full.</p>}
             </>}

@@ -237,7 +237,7 @@ test('the paid plan\'s numbers are stated once, in lib/site/legal.ts', () => {
   assert.equal(fact('processor'), 'Stripe');
   // Runtime availability has one source, not a second boolean in legal facts.
   assert.equal(fact('offered'), undefined);
-  for (const page of [PRIVACY, TERMS]) assert.match(page, /billingLive/);
+  for (const page of [PRIVACY, TERMS]) assert.match(page, /billingOffersLive/);
 });
 
 test('the terms say what a paid plan costs, when it stops by itself, and how to stop it sooner', () => {

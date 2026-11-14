@@ -1,4 +1,4 @@
-import { billingLive } from '@/lib/billing/runtime';
+import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
 import { signupLead } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -177,7 +177,7 @@ export default function Home() {
                 <p className="mt-4">
                   <Link href={GUIDES.testDay.path} className={inlineLink}>{GUIDES.testDay.link}</Link>
                 </p>
-                {billingLive() && <p className="mt-3 text-sm leading-relaxed text-muted">Full exam days require <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">full access</Link>.</p>}
+                {billingOffersLive() && <p className="mt-3 text-sm leading-relaxed text-muted">Full exam days require <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">full access</Link>.</p>}
                 <div className="mt-8"><DayRuler /></div>
               </div>
 

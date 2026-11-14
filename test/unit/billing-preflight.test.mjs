@@ -88,6 +88,19 @@ test('Managed Payments preflight requires the confirmed inclusive price and exac
   assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'database_schema'), true);
 });
 
+test('live Managed preflight reports the release switch separately from manual readiness', async () => {
+  const f = fixture('live'); f.config.integration = 'managed_payments';
+  for (const enabled of [false, true]) {
+    f.config.livePurchasesEnabled = enabled;
+    const result = await runBillingPreflight(f.stripe, f.db, f.config);
+    assert.equal(result.livePurchaseRelease, enabled ? 'enabled' : 'disabled');
+    assert.ok(result.checks.some(c => c.name === 'live_purchase_release_readiness' && c.status === 'manual'));
+    assert.equal(result.counts.manual, 12);
+    assert.equal(result.passed, false, 'setting the release flag cannot clear missing Managed configuration');
+  }
+  assert.equal((await runBillingPreflight(fixture().stripe, fixture().db, fixture().config)).livePurchaseRelease, 'not_applicable');
+});
+
 test('preflight requires exact immutable launch binding and distinguishes scheduled from active cutoffs',async()=>{
   const f=fixture();assert.equal((await runBillingPreflight(f.stripe,f.db,f.config)).launchState,'active');
   f.config.launchAt='2099-01-01T00:00:00Z';f.state.launch.starts_at='2099-01-01T00:00:00.000+00:00';

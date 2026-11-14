@@ -1,4 +1,4 @@
-import { billingLive } from '@/lib/billing/runtime';
+import { billingOffersLive } from '@/lib/billing/runtime';
 import Link from 'next/link';
 import { GUIDES } from '@/lib/site/guides';
 import { Wordmark } from './Wordmark';
@@ -46,7 +46,7 @@ export function SiteFooter() {
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             <Link href={GUIDES.examScreen.path} className="hover:text-ink">{GUIDES.examScreen.short}</Link>
             <Link href={GUIDES.testDay.path} className="hover:text-ink">{GUIDES.testDay.short}</Link>
-            {billingLive() && <Link href="/pricing" className="hover:text-ink">Plans</Link>}
+            {billingOffersLive() && <Link href="/pricing" className="hover:text-ink">Plans</Link>}
           </div>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             <Link href="/login" className="hover:text-ink">Sign in</Link>

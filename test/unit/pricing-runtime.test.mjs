@@ -9,7 +9,7 @@ test('the sitemap evaluates the current offer when it is requested', () => {
   let live = false;
   const route = loadTypeScript(new URL('../../app/sitemap.ts', import.meta.url), {
     '@/lib/site/url': { SITE_URL: 'https://example.test', INDEXED_PATHS: indexedPaths(false), indexedPaths },
-    '@/lib/billing/runtime': { billingLive: () => live },
+    '@/lib/billing/runtime': { billingOffersLive: () => live },
   });
   assert.equal(route.default().some((entry) => entry.url.endsWith('/pricing')), false);
   live = true;

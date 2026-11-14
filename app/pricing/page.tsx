@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { billingLive } from '@/lib/billing/runtime';
+import { billingOffersLive } from '@/lib/billing/runtime';
 import { LEGAL } from '@/lib/site/legal';
 import { accessSentence, priceSentence } from '@/lib/site/pricing-copy';
 import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: 'Plans', alternates: { canonical: '/p
 export const dynamic = 'force-dynamic';
 
 export default function Pricing() {
-  if (!billingLive()) notFound();
+  if (!billingOffersLive()) notFound();
   return (
     <div className="flex min-h-dvh flex-col">
       <SiteHeader />

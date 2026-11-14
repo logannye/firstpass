@@ -4,20 +4,27 @@ import assert from 'node:assert/strict';
 import { startManagedCheckout, completeManagedCheckout, verifyManagedSubscription, settleManagedCheckoutForStop, enforceManagedCap } from '../../lib/billing/managed-checkout.ts';
 import { fixture, env, config as baseConfig, USER, CYCLE, ATTEMPT, T, iso, subscription } from './billing-fixtures.mjs';
 import { beginCycle, applyPayment, entitlement } from '../../lib/billing/entitlement-core.ts';
+import Stripe from 'stripe';
+import { loadTypeScript } from '../load-typescript.mjs';
+import { billingConfig, assertBillingBinding } from '../../lib/billing/stripe.ts';
+import { serviceConfigured } from '../../lib/billing/runtime.ts';
+import { boundedEventBody, verifiedEvent, handleBillingEvent } from '../../lib/billing/events.ts';
 const consent = { version: 'firstpass-managed-step1-v1', payments: 4 };
 const config = { ...baseConfig, integration: 'managed_payments' };
 const clone = value => structuredClone(value);
-function setup() {
+function setup(mode = 'test') {
   const f = fixture(); f.row.state = beginCycle(f.row.state, { id: CYCLE, startedAt: iso(T - 1000) });
+  f.price.livemode = mode === 'live';
   f.row.checkout_flow='managed'; f.row.checkout_cancel_at=null; f.row.checkout_consent_version=consent.version; f.row.checkout_consented_at=iso(T); f.row.checkout_managed_terms={cycleId:CYCLE,payments:4};
   Object.assign(f.price,{tax_behavior:'inclusive',product:'prod_fixture'});
-  f.stripe.products={retrieve:async()=>({id:'prod_fixture',active:true,livemode:false,tax_code:'txcd_20060058'})};
+  f.product={id:'prod_fixture',active:true,livemode:mode === 'live',tax_code:'txcd_20060058'};
+  f.stripe.products={retrieve:async()=>clone(f.product)};
   const start = T/1000, end = new Date(T); end.setUTCMonth(end.getUTCMonth()+1);
-  f.sub={...subscription(),created:start,billing_cycle_anchor:start,billing_mode:{type:'flexible'},collection_method:'charge_automatically',currency:'usd',
+  f.sub={...subscription(),livemode:mode === 'live',created:start,billing_cycle_anchor:start,billing_mode:{type:'flexible'},collection_method:'charge_automatically',currency:'usd',
     managed_payments:{enabled:true},cancel_at:null,trial_start:null,trial_end:null,schedule:null,discounts:[],
     metadata:{mandate_version:consent.version,firstpass_plan:'firstpass-step1-v1',firstpass_integration:'managed_payments',user_id:USER,cycle_id:CYCLE,checkout_attempt:ATTEMPT,payments_left:'4'},
     items:{has_more:false,data:[{id:'si_fixture',price:clone(f.price),quantity:1,current_period_start:start,current_period_end:Math.floor(end.getTime()/1000)}]}};
-  f.session={id:'cs_managed',mode:'subscription',status:'complete',livemode:false,managed_payments:{enabled:true},customer:'cus_fixture',subscription:'sub_fixture',
+  f.session={id:'cs_managed',mode:'subscription',status:'complete',livemode:mode === 'live',managed_payments:{enabled:true},customer:'cus_fixture',subscription:'sub_fixture',
     client_reference_id:USER,consent:{terms_of_service:'accepted'},metadata:clone(f.sub.metadata)};
   f.stripe.subscriptions.retrieve=async()=>clone(f.sub);
   f.stripe.subscriptions.update=async(id,args)=>{f.calls.push({method:'subscriptions.update',args:[id,clone(args)]}); if(f.failCap)throw Error('cap unavailable'); Object.assign(f.sub,args); return clone(f.sub);};
@@ -41,6 +48,142 @@ function setup() {
   };
   return f;
 }
+
+const liveConfig = { ...config, mode: 'live', origin: 'https://firstpassmd.com', livePurchasesEnabled: true };
+function liveStartFixture() {
+  const f = setup('live'); f.row.checkout_managed_terms = null; f.row.checkout_flow = 'setup_schedule';
+  const createSession = f.stripe.checkout.sessions.create;
+  f.stripe.checkout.sessions.create = async (...args) => ({ ...await createSession(...args), livemode: true });
+  const createCustomer = f.stripe.customers.create;
+  f.stripe.customers.create = async (...args) => ({ ...await createCustomer(...args), livemode: true });
+  return f;
+}
+
+test('explicit live Managed release creates the correct mode and retains consent, DB health and finite mandate', async () => {
+  const f = liveStartFixture(); f.row.stripe_customer_id = null;
+  const result = await startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent);
+  assert.equal(result.url, 'https://checkout.stripe.com/c/fixture');
+  const body = f.calls.find(c => c.method === 'checkout.create').args[0];
+  assert.equal(body.mode, 'subscription'); assert.deepEqual(body.managed_payments, { enabled: true });
+  assert.equal(body.subscription_data.metadata.payments_left, '4');
+  assert.equal(body.metadata.mandate_version, consent.version);
+  assert.equal(body.success_url, 'https://firstpassmd.com/dashboard?billing=processing');
+  assert.ok(f.calls.some(c => c.method === 'db.assert_billing_purchase_health'));
+  assert.equal(f.row.state.invoices.length, 0);
+});
+
+test('live release rejects wrong-mode customer or Checkout responses without linking them', async () => {
+  const customer = liveStartFixture(); customer.row.stripe_customer_id = null;
+  customer.stripe.customers.create = async () => ({ id: 'cus_wrong', livemode: false });
+  await assert.rejects(startManagedCheckout(customer.db, customer.stripe, liveConfig, USER, T, consent), /mode mismatch/);
+  assert.equal(customer.calls.some(c => c.method === 'db.link_billing_provider'), false);
+  const session = liveStartFixture();
+  session.stripe.checkout.sessions.create = async () => ({ id: 'cs_wrong', livemode: false, url: 'https://checkout.stripe.com/c/wrong' });
+  await assert.rejects(startManagedCheckout(session.db, session.stripe, liveConfig, USER, T, consent));
+  assert.equal(session.calls.some(c => c.method === 'db.link_billing_managed_checkout'), false);
+});
+
+test('live lost-response replay reuses its owned open session and rejects wrong mode before linking', async () => {
+  for (const mode of [true, false]) {
+    const f = setup('live'); f.row.checkout_session_pending = true;
+    f.sessions.push({ ...f.session, status: 'open', livemode: mode, url: 'https://checkout.stripe.com/c/recovered' });
+    if (mode) assert.deepEqual(await startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent), { url: f.sessions[0].url });
+    else await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent));
+    assert.equal(f.calls.some(c => c.method === 'checkout.create'), false);
+    assert.equal(f.calls.some(c => c.method === 'db.link_billing_managed_checkout'), mode);
+  }
+});
+
+test('reused live sessions retain the exact durable payment mandate before the student can pay', async () => {
+  for (const metadata of [{ payments_left: '5' }, { mandate_version: 'old' }, { firstpass_plan: 'other' }, { firstpass_integration: 'standard' }]) {
+    const f = setup('live'); f.row.checkout_session_pending = true;
+    f.sessions.push({ ...f.session, metadata: { ...f.session.metadata, ...metadata }, status: 'open', url: 'https://checkout.stripe.com/c/recovered' });
+    await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent));
+    assert.equal(f.calls.some(c => ['checkout.create', 'checkout.expire', 'db.link_billing_managed_checkout'].includes(c.method)), false);
+  }
+  const f = setup('live'); f.row.checkout_session_pending = true; f.row.checkout_consented_at = null;
+  f.sessions.push({ ...f.session, status: 'open', url: 'https://checkout.stripe.com/c/recovered' });
+  await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent));
+  assert.equal(f.calls.some(c => c.method === 'db.link_billing_managed_checkout'), false);
+});
+
+test('completed live attempts are capped during pending or expired replay without creating another Checkout', async () => {
+  for (const expired of [false, true]) {
+    const f = setup('live'); f.row.checkout_session_pending = true;
+    if (expired) f.row.checkout_expires_at = iso(T - 1000);
+    f.sessions.push(f.session);
+    await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent), /already in progress/);
+    assert.ok(f.sub.cancel_at); assert.equal(f.row.checkout_setup_pending, false);
+    assert.equal(f.calls.some(c => ['checkout.create', 'checkout.expire'].includes(c.method)), false);
+    assert.equal(f.row.state.invoices.length, 0);
+  }
+});
+
+test('expired-attempt recovery validates live ownership before expiring or replacing a session', async () => {
+  for (const patch of [{ livemode: false }, { customer: 'cus_other' }, { metadata: { checkout_attempt: ATTEMPT, user_id: 'other', cycle_id: CYCLE } }]) {
+    const f = setup('live'); f.row.checkout_expires_at = iso(T - 1000);
+    f.sessions.push({ ...f.session, status: 'open', ...patch });
+    await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent));
+    assert.equal(f.calls.some(c => ['checkout.expire', 'db.abandon_billing_managed_checkout', 'checkout.create'].includes(c.method)), false);
+  }
+  const f = liveStartFixture(); f.row.checkout_flow = 'managed'; f.row.checkout_managed_terms = { cycleId: CYCLE, payments: 4 }; f.row.checkout_expires_at = iso(T - 1000);
+  f.sessions.push({ ...f.session, status: 'open' });
+  await startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent);
+  assert.equal(f.sessions[0].status, 'expired');
+  const abandoned = f.calls.findIndex(c => c.method === 'db.abandon_billing_managed_checkout');
+  assert.ok(abandoned > f.calls.findIndex(c => c.method === 'checkout.expire'));
+  assert.ok(f.calls.findIndex(c => c.method === 'checkout.create') > abandoned);
+});
+
+test('signed live completion and replay service owned purchases even with archived catalog and offers off', async () => {
+  for (const archived of ['neither', 'price', 'product', 'both']) {
+  const f = setup('live'); f.row.payment_status_version = 0;
+  f.price.active = !['price', 'both'].includes(archived);
+  f.product.active = !['product', 'both'].includes(archived);
+  const rpc = f.db.rpc.bind(f.db);
+  f.db.rpc = async (name, args) => {
+    if (name !== 'commit_billing_payment_status') return rpc(name, args);
+    f.row.payment_status = args.p_status; f.row.payment_status_version++;
+    return { data: { applied: true, row: clone(f.row) } };
+  };
+  const from = f.db.from.bind(f.db);
+  f.db.from = table => table === 'billing_configuration' ? {
+    select() { return this; }, eq() { return this; },
+    maybeSingle: async () => ({ data: { mode: 'live', stripe_account_id: 'acct_fixture' } }),
+  } : from(table);
+  const settings = { ...env, BILLING_PROVIDER_MODE: 'live', BILLING_INTEGRATION: 'managed_payments',
+    BILLING_LIVE: '0', BILLING_LIVE_PURCHASES: '0', STRIPE_SECRET_KEY: 'rk_live_fixture',
+    BILLING_ORIGIN: liveConfig.origin, NODE_ENV: 'production', VERCEL_ENV: 'production' };
+  const signer = new Stripe('sk_test_fixture'); f.stripe.webhooks = signer.webhooks;
+  let serviceReads = 0;
+  const { POST } = loadTypeScript(new URL('../../app/billing/events/route.ts', import.meta.url), {
+    '@/lib/exam/db': { serviceClient: () => { serviceReads++; return f.db; } },
+    '@/lib/billing/runtime': { serviceConfigured: () => serviceConfigured(settings) },
+    '@/lib/billing/stripe': { billingConfig: url => billingConfig(url, settings), billingStripe: () => f.stripe, assertBillingBinding },
+    '@/lib/billing/events': { boundedEventBody, verifiedEvent, handleBillingEvent },
+  });
+  const raw = JSON.stringify({ id: 'evt_live_completed', object: 'event', type: 'checkout.session.completed', livemode: true, data: { object: f.session } });
+  const signature = signer.webhooks.generateTestHeaderString({ payload: raw, secret: settings.STRIPE_WEBHOOK_SECRET });
+  const request = (body = raw) => new Request(`${liveConfig.origin}/billing/events`, { method: 'POST', body, headers: { 'stripe-signature': signature } });
+  assert.equal((await POST(request(raw + ' '))).status, 400); assert.equal(serviceReads, 0);
+  assert.equal((await POST(request())).status, 200);
+  assert.equal(f.row.checkout_setup_pending, false); assert.ok(f.sub.cancel_at);
+  assert.equal(f.row.state.invoices.length, 0, 'Checkout alone must not grant paid access');
+  const updates = f.calls.filter(c => c.method === 'subscriptions.update').length;
+  assert.equal((await POST(request())).status, 200);
+  assert.equal(f.calls.filter(c => c.method === 'subscriptions.update').length, updates);
+  assert.equal(f.events.has('evt_live_completed'), true);
+  assert.equal(f.calls.some(c => ['checkout.create', 'customers.create'].includes(c.method)), false);
+  }
+});
+
+test('archived catalog still refuses new live purchases before creating a customer or Checkout', async () => {
+  for (const target of ['price', 'product']) {
+    const f = liveStartFixture(); f[target].active = false;
+    await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent));
+    assert.equal(f.calls.some(c => ['checkout.create', 'customers.create'].includes(c.method)), false);
+  }
+});
 
 test('Managed Checkout uses hosted subscription mode with immutable terms and no direct payment-method updates',async()=>{
   const f=setup();f.row.checkout_managed_terms=null;f.row.checkout_flow='setup_schedule';

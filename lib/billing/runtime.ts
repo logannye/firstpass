@@ -15,6 +15,17 @@ export function billingLive(env: Record<string, string | undefined> = process.en
   return startsAt !== null && Number.isFinite(now) && now >= startsAt;
 }
 
+// This release switch only admits new live Managed Payments purchases. It
+// must not change earned access or disable servicing an existing purchase.
+export function livePurchasesEnabled(env: Record<string, string | undefined> = process.env): boolean {
+  return env.BILLING_LIVE_PURCHASES === '1';
+}
+
+export function billingOffersLive(env: Record<string, string | undefined> = process.env, now = Date.now()): boolean {
+  return billingLive(env, now) && (env.BILLING_PROVIDER_MODE !== 'live' ||
+    ((env.BILLING_INTEGRATION ?? 'managed_payments') === 'managed_payments' && livePurchasesEnabled(env)));
+}
+
 // Servicing existing purchases must survive a pause in new offers.
 export function serviceConfigured(env: Record<string, string | undefined> = process.env): boolean {
   return env.BILLING_PROVIDER_MODE === 'test' || env.BILLING_PROVIDER_MODE === 'live';

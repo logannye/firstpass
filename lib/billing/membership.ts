@@ -95,14 +95,16 @@ export async function changeMembership(
   throw new Error('billing state changed; retry');
 }
 
-export async function planFor(db: any, userId: string, now = Date.now(), offersLive = true) {
-  const launch = offersLive ? await launchMembershipFor(db, userId) : null;
+export async function planFor(db: any, userId: string, now = Date.now(), accessLive = true) {
+  // Purchase visibility is separate: a release pause must not skip founding
+  // grants or the allowance still enforced by the active access rollout.
+  const launch = accessLive ? await launchMembershipFor(db, userId) : null;
   if (launch) now = Date.parse(launch.evaluatedAt);
   const row = launch ? launch.row : await membershipFor(db, userId);
   const access = entitlement(row?.state ?? null, now, launch ? launch.launched : true);
   const grants = (row?.state.grants ?? []).filter(g => Date.parse(g.expiresAt) > now);
   const grant = grants.find(g => g.expiresAt === access.until);
-  const allowance = !offersLive || access.full ? null : await weeklyFor(db, userId, now);
+  const allowance = !accessLive || access.full ? null : await weeklyFor(db, userId, now);
   const checkoutPending = !!row?.checkout_session_pending || !!row?.checkout_setup_pending || Date.parse(row?.checkout_expires_at ?? '') > now;
   const storedState = row?.payment_status?.state ?? null;
   // Only durable server state controls this view. A checkout return URL never

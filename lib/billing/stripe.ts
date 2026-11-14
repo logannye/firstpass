@@ -1,16 +1,16 @@
 import Stripe from 'stripe';
-import { billingLive, serviceConfigured } from './runtime.ts';
+import { billingLive, serviceConfigured, livePurchasesEnabled } from './runtime.ts';
 import { PRICE_USD } from './terms.ts';
 
 export type BillingConfig = {
   mode: 'test' | 'live'; integration: 'standard' | 'managed_payments'; origin: string; key: string; accountId: string;
-  priceId: string; webhookSecret: string; portalConfigurationId: string; launchAt?: string;
+  priceId: string; webhookSecret: string; portalConfigurationId: string; launchAt?: string; livePurchasesEnabled?: boolean;
 };
 export type SandboxConfig = BillingConfig;
 export const BILLING_API_VERSION = '2026-10-28.endive' as const;
 
-// Servicing is independent of new offers. Checkout/setup separately reject
-// live mode in code throughout this sandbox preparation release.
+// Servicing is independent of new offers. A separate, default-off release
+// switch admits new live Managed Payments purchases; standard stays test-only.
 export function billingConfig(requestUrl: string, env: Record<string, string | undefined> = process.env): BillingConfig {
   if (!serviceConfigured(env)) throw new Error('billing provider unavailable');
   const mode = env.BILLING_PROVIDER_MODE as 'test' | 'live';
@@ -28,6 +28,7 @@ export function billingConfig(requestUrl: string, env: Record<string, string | u
   if (mode === 'live' && (origin.origin !== 'https://firstpassmd.com' ||
       env.NODE_ENV !== 'production' || env.VERCEL_ENV !== 'production')) throw new Error('production servicing environment required');
   return { mode, integration, origin: origin.origin, key: env.STRIPE_SECRET_KEY!, accountId: env.STRIPE_ACCOUNT_ID!, launchAt: env.BILLING_LAUNCH_AT,
+    livePurchasesEnabled: livePurchasesEnabled(env),
     priceId: env.STRIPE_PRICE_ID ?? '', webhookSecret: env.STRIPE_WEBHOOK_SECRET ?? '',
     portalConfigurationId: env.STRIPE_PORTAL_CONFIGURATION_ID ?? '' };
 }
@@ -60,9 +61,9 @@ export function objectId(value: string | { id: string } | null | undefined): str
   return typeof value === 'string' ? value : value?.id ?? null;
 }
 
-export async function verifiedPrice(stripe: Stripe, config: SandboxConfig): Promise<void> {
+export async function verifiedPrice(stripe: Stripe, config: SandboxConfig, requireActive = true): Promise<void> {
   const price = await stripe.prices.retrieve(config.priceId);
-  if (price.livemode !== (config.mode === 'live') || !price.active || price.currency !== 'usd' || price.unit_amount !== PRICE_USD * 100 ||
+  if (price.livemode !== (config.mode === 'live') || (requireActive && !price.active) || price.currency !== 'usd' || price.unit_amount !== PRICE_USD * 100 ||
       price.type !== 'recurring' || price.recurring?.interval !== 'month' || price.recurring.interval_count !== 1 ||
       price.recurring.usage_type !== 'licensed' || price.billing_scheme !== 'per_unit') {
     throw new Error('unexpected billing price');

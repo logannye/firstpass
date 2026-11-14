@@ -210,8 +210,8 @@ observations. Hosted operational delivery is separate from repository CI.
 | Failed renewal | The paid period and independent grants remain; recovery changes payment state without erasing their access. | `3549471`: real renewal decline produced durable `failed` state and retained the original paid invoice. The actual recovery route and hosted payment produced the second paid entry, cleared status, and preserved the cap. Independent-grant reversal combinations remain fixture coverage. |
 | Authentication required | An SCA test follows the hosted invoice flow, completes authentication, receives the paid event, and restores the appropriate access. | `3549471`: initial challenge failure/retry and off-session renewal SCA passed. The recovery route returned 200; completing hosted authentication produced the second paid entry and cleared `action_required`. |
 | Change failed card | The recovered subscription actually charges the replacement card. Verify subscription-versus-customer default-payment-method precedence. | `3549471`: paying the recovery invoice did not replace the subscription default. A deliberate portal update set the successful subscription override; advancing its clock then produced the automatic third USD 15 payment, three ledger entries, and unchanged original cap. |
-| First-party stop | Stop before initial finalization and again after a paid month. Confirm schedules/subscriptions stop, payable invoices cannot collect later, and access/reports remain. | `820862e` post-cutoff account: after owner approval, the exact subscription was canceled and actual cancel-route retry returned 200; zero payable invoices, unchanged ledger/access, cleared pending/stopping flags. Exact-account browser review confirmed stopped copy, full access through December 14, and three payments remaining. This proves approval-assisted paid stop; unattended stop and pre-finalization stop remain separate. |
-| Stop failure / timeout | No false success. The durable stopping barrier prevents a new setup, and retry resolves the same provider state. | Initial HTTP 503 was traced to the active Stripe rule requiring review for subscription cancellation by an agent key. After exact owner approval succeeded, retry returned 200 and cleared the barrier without changing access. This proves approval-required recovery, not a network-timeout rehearsal or unattended cancellation policy. |
+| First-party stop | Stop before initial finalization and again after a paid month. Confirm schedules/subscriptions stop, payable invoices cannot collect later, and access/reports remain. | `820862e` post-cutoff account: after owner approval, the exact subscription was canceled and actual cancel-route retry returned 200; zero payable invoices, unchanged ledger/access, cleared pending/stopping flags. Exact-account browser review confirmed stopped copy, full access through December 14, and three payments remaining. This proves approval-assisted paid stop. The later ordinary sandbox runtime key canceled automatically through active-account deletion and cap recovery, without approval requests; direct stop/resume and pre-finalization cases remain separately scoped. |
+| Stop failure / timeout | No false success. The durable stopping barrier prevents a new setup, and retry resolves the same provider state. | Initial HTTP 503 was traced to the active Stripe rule requiring review for subscription cancellation by an agent key. After exact owner approval succeeded, retry returned 200 and cleared the barrier without changing access. This proves approval-required recovery, not a network-timeout rehearsal. The later ordinary sandbox runtime key passed unattended cancellation without changing the agent-key approval rule; live policy remains separate. |
 | Offers paused | Existing customers can manage, recover, or stop payment. New Checkout is refused and the pricing page is absent. | Local controls/rendering coverage; real provider servicing while paused not recorded. |
 | Portal | Invoice history and card updates work for the selected Managed Payments subscription and retained standard schedule flow. Managed Payments cancellation controls are disabled; no "Don't cancel subscription" or other reactivation route can remove the finite cap. Verify the actual hosted destination before changing client URL restrictions. FirstPass stop is authoritative; verify no hidden retention offer. | Browser reactivation fix verified. `3549471` also verified subscription-default replacement and its subsequent automatic third payment. External Link order controls and any retained standard-schedule compatibility remain separate unverified cases. |
 | Removed or extended cap | An owned, resolved Managed Payments mandate is checked against fresh provider state. A removed or extended cancellation bound creates a durable operator alert and stops future collection; unpaid invoices close and paid access remains. An uncertain stop stays retryable. Explicit reconciliation detects missed events, reports violations in dry runs, and applies the same guard only with sandbox `--apply`. | Real removed-cap alert and approval-assisted cancellation passed; autonomous cancellation under intended runtime policy remains blocked/unverified. |
@@ -220,7 +220,7 @@ observations. Hosted operational delivery is separate from repository CI.
 | Paid invoice absent locally | Another purchase is blocked until the provider payment has a durable ledger identity. | `820862e`: a paid provider invoice with zero local entries was recovered once. The same scenario did not attempt another purchase before recovery; that refusal remains local regression coverage. |
 | Refund | A full refund invalidates that invoice while retaining its identity and independent grants; partial refunds do not silently revoke all access. | Owner-deferred, not passed. The authorized partial-refund attempt returned 403 `more_permissions_required`; read-back found no refund. No alternate credential was used and no further refund action is authorized by this test record. |
 | Dispute | A disputed invoice retains its identity and ceases granting paid access without erasing independent grants. | `3549471`: real asynchronous test-card dispute was received through signed delivery; the sole invoice became disputed, paid access ended, four payments remained, and the cap stayed verified. This is backend evidence; independent-grant combinations remain fixture coverage. |
-| Account deletion | Cancellation/cleanup must finish before auth deletion. A failed cleanup leaves the account intact and offers retry. | `820862e`: actual Next form deleted the fresh post-cutoff, paid-and-approved-stopped account (303 to goodbye; Auth 404; billing cascade complete; old auth rejected). Terminal provider invoice/subscription audit records remained. Late owned paid replay returned 200 without recreating state. No study/exam rows existed in this fixture; populated-history deletion, pending-subscription deletion, and unattended cancellation are not established. |
+| Account deletion | Cancellation/cleanup must finish before auth deletion. A failed cleanup leaves the account intact and offers retry. | `820862e`: actual Next form deleted the fresh post-cutoff, paid-and-approved-stopped account (303 to goodbye; Auth 404; billing cascade complete; old auth rejected). Terminal provider invoice/subscription audit records remained. Late owned paid replay returned 200 without recreating state. No study/exam rows existed in this fixture. A later fresh paid account was deleted through the actual application form while its subscription was active: the ordinary runtime key canceled automatically, left zero payable invoices, and completed Auth/billing erasure with old-token rejection and harmless paid-event replay. Populated-history and pending-subscription deletion remain unverified. |
 | Wrong mode/account/database | Mismatched keys, provider account, database binding, event mode, or origin fail before billing state changes. | Local guard tests pass; production remains disabled. |
 
 Record actual invoice dates and amounts. A successful schedule-creation response,
@@ -229,38 +229,66 @@ these lifecycle observations.
 
 ## Coherent mode-aware live release — not yet enabled
 
-The intentional hard live guard stays until the policy and hosted-runtime gates
-are cleared. This checklist specifies the later change; it does not authorize a
-test-mode fallback, bypass a pending approval, or turn on charging.
+The isolated live-wiring change adds the server-only `BILLING_LIVE_PURCHASES`
+release switch, default `0`. It does not activate the switch, deploy services or
+close readiness gates. Live Managed Checkout validates the mode of created,
+reused and expired sessions and customers; standard Checkout remains test-only.
+The signed, account-bound webhook can complete an owned live purchase while both
+new-offer switches are off. Paid access still requires a verified paid invoice.
 
-1. Make the selected Managed Payments path consistently mode-aware in one reviewed
-   release. Cover the Checkout route guard, `startManagedCheckout`, created
-   customer/session validation, open-session recovery, and expired-session
-   reconciliation. Match every provider object's `livemode` to the bound mode;
-   do not simply delete the top-level refusal. The unused standard flow need not
-   gain live purchase support.
-2. Enable owned live completion coherently in the signed webhook path and the
-   independently configured recovery runtime. The webhook currently calls
-   `completeManagedCheckout` without its live-servicing opt-in. Preserve exact
-   customer/attempt/cycle/consent proof, cap verification before fulfillment,
-   event idempotency, and cleanup of uncertain outcomes.
-3. Add positive live-mode fixtures beside wrong-mode/account/origin refusals for
-   both Checkout and completion. Retain the immutable launch cutoff, founding
-   grant, fresh worker/monitor admission checks, exact remaining-payment consent,
-   and offers-off servicing behavior. Validate the complete integrated revision.
-4. With offers off, deploy and verify the intended runtime credential/policy,
+1. Review the complete integrated revision and its live-mode fixtures: positive
+   creation, pending/expired/completed-session replay, wrong-mode/account/origin
+   refusal, signature verification, and offers-off servicing. An archived price
+   or product must still allow an already owned purchase to acquire its cap;
+   signed webhook and worker fixtures cover this separately from the active
+   catalog required for new purchases. Public pricing,
+   purchase links, consent entry and dashboard Checkout are absent when the live
+   release switch is off. Existing access, portal, stop, recovery and webhook
+   servicing remain independent. The release switch does not alter the immutable
+   launch cutoff, founding grant or fresh worker/monitor admission checks.
+2. Keep `BILLING_LIVE=0` and `BILLING_LIVE_PURCHASES=0` during preparation. Deploy
+   the selected release with `BILLING_PROVIDER_MODE=live`,
+   `BILLING_INTEGRATION=managed_payments`, `BILLING_ORIGIN=https://firstpassmd.com`
+   and mode/account-matched provider credentials only when that deployment is
+   ready for servicing. Bind the production database to the intended live account
+   before accepting events; never reuse a sandbox ledger or fall back to test mode.
+3. With offers off, deploy and verify the intended runtime credential/policy,
    signed webhook, independent scheduled worker/monitor, alerts, outage handling,
    and capacity. A local standalone pass or successful hosted build does not close
-   these operational gates. Approval-assisted paid stop and its retry now passed;
-   unattended cancellation then passed under the separate sandbox application
-   runtime key. Verify the corresponding live policy and resumed purchase behavior.
-   Deletion after an approved stop and deletion with an active paid subscription
-   passed; retain the separate pending-subscription and populated-history cases.
-5. Close or explicitly revise the recorded product/human conditions, preserve the
-   owner-deferred refund status, and resolve remaining currency and Link-control
+   these operational gates. A recovered, closed cap job must not clear an
+   unacknowledged cap incident. Migration 120 and its local operator rehearsal
+   verified that acknowledgment alone cannot reopen admission: fresh worker and
+   independent monitor evidence is still required. Preserve this gate in the
+   deployed release and verify the same operational sequence there.
+   Approval-assisted paid stop and its retry passed; unattended cancellation then
+   passed under the separate sandbox application runtime key. Verify the
+   corresponding live policy and resumed purchase behavior. Deletion after an
+   approved stop and deletion with an active paid subscription passed; retain the
+   separate pending-subscription and populated-history cases.
+4. Record the scope, date and reviewed revision for the physician, legal and name
+   reviews the owner has confirmed complete. Verify the still-missing explanation
+   content and its delivery, preserve the owner-deferred refund status, and resolve
+   remaining currency and Link-control
    risks. Only then activate the reviewed live catalog, configure the immutable
    future launch cutoff with a matching deployment setting, use the actual legal
    effective date, and perform the specifically scoped production verification.
+5. Run the read-only preflight against the intended deployment configuration.
+   Require every machine check to pass and retain evidence resolving the manual
+   findings. Live Managed reports include `live_purchase_release_readiness`
+   (12 manual checks; test Managed remains 11) and `livePurchaseRelease` separately;
+   setting a flag never clears readiness findings. The release operator then sets
+   `BILLING_LIVE_PURCHASES=1` together with `BILLING_LIVE=1` and the exact immutable
+   `BILLING_LAUNCH_AT`, using the approved deployment mechanism. No purchases are
+   admitted before that instant; the database clock remains authoritative. Verify
+   the actual deployment's public offers, consent, account binding and cap health.
+
+To pause new live purchases, set `BILLING_LIVE_PURCHASES=0`. Keep the configured
+provider, event destination and recovery services running: payments and access
+already acquired still require servicing. This release pause leaves entitlement
+gating unchanged. `BILLING_LIVE` remains the existing access-rollout flag; setting
+it to `0` also restores its existing free-access behavior, so use the new release
+switch for a purchase-only pause. A DB incident pause continues to reject new
+Checkout through the existing health gate even if both environment switches are on.
 
 Keep new offers paused throughout preparation. Existing purchase servicing must
 remain usable during an offer pause; successful readiness checks never set the
