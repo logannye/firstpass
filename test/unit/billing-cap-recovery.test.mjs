@@ -45,6 +45,14 @@ test('dropped completion webhook is recovered from the durable session without c
  const f=setup();pending(f);const result=await run(f);assert.equal(result.passed,true);assert.equal(f.mandate.resolved,true);assert.equal(f.job.status,'verified');
  assert.equal(f.calls.filter(c=>c.method==='subscriptions.update').length,1);assert.equal(f.calls.some(c=>/\.create$/.test(c.method)),false);
 });
+test('archived catalog cannot strand an owned pending purchase before worker cap installation',async()=>{
+ for(const target of ['price','product']){
+  const f=setup();pending(f);if(target==='price')f.price.active=false;else f.price.product.active=false;
+  const result=await run(f);assert.equal(result.passed,true);assert.equal(f.mandate.resolved,true);assert.equal(f.job.status,'verified');
+  assert.ok(f.subscription.cancel_at);assert.equal(f.calls.filter(c=>c.method==='subscriptions.update').length,1);
+  assert.equal(f.calls.some(c=>/\.create$/.test(c.method)),false);
+ }
+});
 test('lost create response uses exact attempt discovery; absent session stays unresolved and never recreates',async()=>{
  const f=setup();pending(f);f.job.session_id=null;assert.equal((await run(f)).passed,true);
  const g=setup();pending(g);g.job.session_id=null;g.sessions.length=0;const result=await run(g);assert.equal(result.passed,false);assert.equal(g.job.status,'pending');assert.equal(g.job.last_error,'unknown_session');

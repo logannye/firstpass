@@ -85,7 +85,7 @@ test('membership writes recompute on a version conflict and retain event identit
   assert.equal(result.applied, true);
 });
 
-function routeFixture({ mode, resuming = false, full = false, live = true, weeklyUsed = false }) {
+function routeFixture({ mode, resuming = false, full = false, live = true, offersLive = live, weeklyUsed = false }) {
   const counts = { checks: 0, inserts: 0 };
   const session = resuming && mode === 'exam' ? { id: 'session', status: 'block' } : null;
   const block = resuming && mode === 'study' ? { id: 'block', mode: 'study', seconds: 900, item_ids: ['q1'] } : null;
@@ -104,7 +104,7 @@ function routeFixture({ mode, resuming = false, full = false, live = true, weekl
     '@/lib/exam/session': {findActiveExamSession:async()=>session,normalizeExamSession:async(_db,s)=>s,
       examSessionSnapshot:s=>s,newExamSessionInsert:()=>({})},
     '@/lib/exam/limits': {allowanceFor:async()=>({allowed:true})},
-    '@/lib/billing/runtime': {billingLive:()=>live},
+    '@/lib/billing/runtime': {billingLive:()=>live,billingOffersLive:()=>offersLive},
     '@/lib/billing/start-decision': {startDecision},
     '@/lib/billing/membership': {accessFor:async()=>{counts.checks++;return{full};},
       weeklyFor:async()=> weeklyUsed ? {allowed:false,served:100,left:0,retryAt:'2026-12-01T00:00:00Z'} : {allowed:true,served:0,left:100}},
@@ -130,6 +130,16 @@ test('real exam route refuses a new free day and admits paid or billing-off acco
     assert.equal((await f.run()).status,201);
     assert.equal(f.counts.inserts,1);
   }
+});
+
+test('real exam route preserves access enforcement while suppressing a paused purchase offer', async () => {
+  const f = routeFixture({ mode: 'exam', live: true, offersLive: false });
+  const response = await f.run();
+  assert.equal(response.status, 402);
+  assert.deepEqual(await response.json(), { error: 'full access needed', code: 'plan' });
+  assert.equal(f.counts.inserts, 0);
+  const paid = routeFixture({ mode: 'exam', live: true, offersLive: false, full: true });
+  assert.equal((await paid.run()).status, 201);
 });
 
 test('real study route resumes before allowance checks and refuses only new free blocks', async () => {

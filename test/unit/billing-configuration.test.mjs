@@ -61,3 +61,20 @@ test('database/account mismatch prevents provider access; correct binding verifi
   row = { mode: 'test', stripe_account_id: 'acct_fixture' };
   await assert.rejects(settings.assertBillingBinding(db, { accounts: { retrieveCurrent: async () => ({ id: 'acct_other' }) } }, config()));
 });
+
+test('live offers require the exact release flag without changing access rollout or servicing', () => {
+  const live = { ...env, BILLING_LIVE: '1', BILLING_LAUNCH_AT: '2026-01-01T00:00:00Z',
+    BILLING_PROVIDER_MODE: 'live', BILLING_INTEGRATION: 'managed_payments', STRIPE_SECRET_KEY: 'rk_live_fixture',
+    BILLING_ORIGIN: 'https://firstpassmd.com', NODE_ENV: 'production', VERCEL_ENV: 'production' };
+  for (const flag of [undefined, '', '0', 'true', '01', '1']) {
+    const value = { ...live, BILLING_LIVE_PURCHASES: flag };
+    assert.equal(runtime.billingLive(value), true);
+    assert.equal(runtime.serviceConfigured(value), true);
+    assert.equal(runtime.billingOffersLive(value), flag === '1');
+    assert.equal(settings.billingConfig(value.BILLING_ORIGIN, value).livePurchasesEnabled, flag === '1');
+  }
+  assert.equal(runtime.billingOffersLive({ ...live, BILLING_LIVE_PURCHASES: '1', BILLING_LIVE: '0' }), false);
+  assert.equal(runtime.billingOffersLive({ ...live, BILLING_LIVE_PURCHASES: '1', BILLING_LAUNCH_AT: '2099-01-01T00:00:00Z' }), false);
+  assert.equal(runtime.billingOffersLive({ ...live, BILLING_LIVE_PURCHASES: '1', BILLING_INTEGRATION: 'standard' }), false);
+  assert.equal(runtime.billingOffersLive({ ...live, BILLING_PROVIDER_MODE: 'test' }), true);
+});

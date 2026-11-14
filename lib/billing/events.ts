@@ -135,7 +135,10 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
       if (result.data.user_id !== session.metadata?.user_id) throw new Error('setup customer mismatch');
       if (session.mode === 'subscription') {
         if (session.managed_payments?.enabled !== true || session.metadata?.firstpass_integration !== 'managed_payments') throw new Error('unexpected subscription checkout');
-        userId = await completeManagedCheckout(db, stripe, config, session);
+        // The route already verified the event signature, account binding and
+        // mode; ownership is checked again by completion. Servicing an owned
+        // purchase must continue when offers or the release switch are off.
+        userId = await completeManagedCheckout(db, stripe, config, session, Date.now(), undefined, true);
         // If invoice.paid arrived before the cap was persisted, its delivery
         // remains retryable. The verified current invoice can now fill access
         // immediately without relying on the customer's redirect or retry lag.

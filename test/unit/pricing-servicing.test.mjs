@@ -5,6 +5,8 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
+import { billingLive, billingOffersLive, serviceConfigured } from '../../lib/billing/runtime.ts';
+import { GUIDES } from '../../lib/site/guides.ts';
 
 const Link = ({ children, ...props }) => jsx.jsx('a', { ...props, children });
 const PlanAction = ({ action, children }) => jsx.jsx('button', { 'data-action': action, children });
@@ -32,7 +34,8 @@ test('a failed plan read preserves payment management and an accessible support 
   assert.doesNotMatch(failed, /Get full access|href="\/pricing"/);
 });
 
-function dashboardFixture({ offersLive = false, servicing = false, plan = summary(), fail = false } = {}) {
+function dashboardFixture({ offersLive = false, accessLive = offersLive, servicing = false, plan = summary(), fail = false, settings } = {}) {
+  if (settings) { accessLive = billingLive(settings); offersLive = billingOffersLive(settings); servicing = serviceConfigured(settings); }
   const counts = { plan: 0 }; const empty = () => null;
   const module = loadTypeScript(new URL('../../app/dashboard/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, 'next/navigation': { redirect() { throw new Error('unexpected redirect'); } },
@@ -43,8 +46,8 @@ function dashboardFixture({ offersLive = false, servicing = false, plan = summar
     '@/lib/exam/report': { LIST_LIMIT: 10, listExamDays: async () => ({ days: [], more: false }) },
     '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: { id: 'owner', email: 'student@example.test' } } }) } }) },
     './Progress': { BySubject: empty, HowYouAreDoing: empty, RecentBlocks: empty, Today: empty }, './Plan': { Plan },
-    '@/lib/billing/runtime': { billingLive: () => offersLive, serviceConfigured: () => servicing },
-    '@/lib/billing/membership': { planFor: async (_db, user, _now, offers) => { counts.plan++; assert.equal(user, 'owner'); assert.equal(offers, offersLive); if (fail) throw new Error('read unavailable'); return plan; } },
+    '@/lib/billing/runtime': { billingLive: () => accessLive, billingOffersLive: () => offersLive, serviceConfigured: () => servicing },
+    '@/lib/billing/membership': { planFor: async (_db, user, _now, access) => { counts.plan++; assert.equal(user, 'owner'); assert.equal(access, accessLive); if (fail) throw new Error('read unavailable'); return plan; } },
   });
   return { counts, render: async (params = {}) => renderToStaticMarkup(await module.default({ searchParams: Promise.resolve(params) })) };
 }
@@ -77,12 +80,12 @@ test('enabled dashboard keeps the new-purchase path', async () => {
   assert.match(await f.render(), /Get full access/);
 });
 
-function legalFixture(path) {
-  const mode = { offers: false, servicing: false };
+function legalFixture(path, settings) {
+  const mode = { offers: settings ? billingOffersLive(settings) : false, servicing: settings ? serviceConfigured(settings) : false };
   const LegalPage = ({ sections }) => jsx.jsx('main', { children: sections.map(s => jsx.jsx('section', { children: s.body }, s.id)) });
   const module = loadTypeScript(new URL(`../../app/${path}/page.tsx`, import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link,
-    '@/lib/billing/runtime': { billingLive: () => mode.offers, serviceConfigured: () => mode.servicing },
+    '@/lib/billing/runtime': { billingOffersLive: () => mode.offers, serviceConfigured: () => mode.servicing },
     '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
     '@/components/site/Legal': { LegalPage, ContactEmail: () => LEGAL.contactEmail, Operator: () => LEGAL.operator },
   });
@@ -98,6 +101,36 @@ test('the same loaded terms page distinguishes prospective, active, and paused e
   const paused = f.render();
   assert.match(paused, /New purchases are paused/); assert.match(paused, /continue to apply to purchases already made/);
   assert.doesNotMatch(paused, /No paid plan is offered yet|nothing in this section applies/);
+});
+
+test('live release-off rendering hides paid offers while retaining earned access, servicing and paused terms', async () => {
+  const settings = { BILLING_LIVE: '1', BILLING_LAUNCH_AT: '2026-01-01T00:00:00Z', BILLING_PROVIDER_MODE: 'live', BILLING_INTEGRATION: 'managed_payments' };
+  const stored = summary({ full: true, until: '2027-01-01T00:00:00Z', source: 'stripe', canManage: true, canStop: true });
+  const dashboard = await dashboardFixture({ settings, plan: stored }).render();
+  assert.match(dashboard, /Full access until/); assert.match(dashboard, /2027-01-01T00:00:00Z/);
+  assert.match(dashboard, /Manage payment/); assert.match(dashboard, /Stop future payments/);
+  assert.doesNotMatch(dashboard, /Get full access|href="\/pricing"/);
+  const limited = await dashboardFixture({ settings, plan: summary({ weekly: { served: 100, left: 0, retryAt: '2027-01-01T00:00:00Z' } }) }).render();
+  assert.match(limited, /0 questions left/); assert.doesNotMatch(limited, /Get full access|100 questions left/);
+  assert.match(legalFixture('terms', settings).render(), /New purchases are paused/);
+  assert.doesNotMatch(legalFixture('privacy', settings).render(), /Stripe handles nothing|No paid plan is offered yet/);
+  const empty = () => null;
+  const runtime = { billingOffersLive: () => billingOffersLive(settings) };
+  const { default: Pricing } = loadTypeScript(new URL('../../app/pricing/page.tsx', import.meta.url), {
+    'react/jsx-runtime': jsx, 'next/link': Link, 'next/navigation': { notFound() { throw new Error('pricing unavailable'); } },
+    '@/lib/billing/runtime': runtime, '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
+    '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
+  });
+  const { SiteFooter } = loadTypeScript(new URL('../../components/site/SiteChrome.tsx', import.meta.url), {
+    'react/jsx-runtime': jsx, 'next/link': Link, '@/lib/billing/runtime': runtime,
+    '@/lib/site/guides': { GUIDES }, './Wordmark': { Wordmark: empty },
+  });
+  assert.throws(() => renderToStaticMarkup(jsx.jsx(Pricing, {})), /pricing unavailable/);
+  assert.doesNotMatch(renderToStaticMarkup(jsx.jsx(SiteFooter, {})), /href="\/pricing"/);
+  settings.BILLING_LIVE_PURCHASES = '1';
+  assert.match(renderToStaticMarkup(jsx.jsx(Pricing, {})), /\$15 a month/);
+  assert.match(renderToStaticMarkup(jsx.jsx(SiteFooter, {})), /href="\/pricing"/);
+  assert.match(await dashboardFixture({ settings }).render(), /Get full access/);
 });
 
 test('the same loaded privacy page keeps Stripe disclosures when new purchases are paused', () => {
@@ -207,7 +240,7 @@ test('rendered pricing keeps earned access and specifies the same inclusive pric
   const { default: Pricing } = loadTypeScript(new URL('../../app/pricing/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link,
     'next/navigation': { notFound() { throw new Error('unexpected 404'); } },
-    '@/lib/billing/runtime': { billingLive: () => true },
+    '@/lib/billing/runtime': { billingOffersLive: () => true },
     '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
     '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
   });

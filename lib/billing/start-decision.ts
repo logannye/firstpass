@@ -6,13 +6,13 @@ type Decision = { allowed: true } | {
 };
 
 export function startDecision(input: {
-  live: boolean; mode: 'study' | 'exam'; full: boolean; resuming: boolean;
+  live: boolean; offersLive?: boolean; mode: 'study' | 'exam'; full: boolean; resuming: boolean;
   weekly?: WeeklyAllowance; now?: number;
 }): Decision {
   if (!input.live || input.resuming || input.full) return { allowed: true as const };
   if (input.mode === 'exam') {
     return { allowed: false as const, status: 402, headers: {},
-      body: { error: 'full access needed', code: 'plan', pricing: '/pricing' } };
+      body: { error: 'full access needed', code: 'plan', ...(input.offersLive === false ? {} : { pricing: '/pricing' }) } };
   }
   if (!input.weekly) throw new Error('study allowance was not checked');
   if (input.weekly && !input.weekly.allowed) {

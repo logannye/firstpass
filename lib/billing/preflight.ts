@@ -5,13 +5,14 @@ import { billingLaunchAt } from './runtime.ts';
 
 export type PreflightConfig = {
   mode: 'test' | 'live'; integration: 'standard' | 'managed_payments'; origin: string; key: string; priceId: string;
-  webhookSecret: string; portalConfigurationId: string; accountId: string; launchAt?: string;
+  webhookSecret: string; portalConfigurationId: string; accountId: string; launchAt?: string; livePurchasesEnabled?: boolean;
 };
 type Check = { name: string; status: 'pass' | 'fail' | 'manual' };
 export type PreflightReport = {
   // This describes machine-verifiable configuration, never launch approval.
   passed: boolean; checks: Check[]; counts: { pass: number; fail: number; manual: number };
   launchState: 'unknown' | 'unconfigured' | 'mismatch' | 'scheduled' | 'active';
+  livePurchaseRelease: 'not_applicable' | 'disabled' | 'enabled';
 };
 
 export const PREFLIGHT_API_VERSION = '2026-10-28.endive';
@@ -54,9 +55,16 @@ function report(checks: Check[], config: PreflightConfig, launchState: Preflight
     { name: 'independent_cap_monitor', status: 'manual' },
     { name: 'monitor_capacity_rehearsal', status: 'manual' },
     { name: 'managed_payments_tax_currency_cap_rehearsal', status: 'manual' });
+  if (config.mode === 'live' && config.integration === 'managed_payments') {
+    // Report the switch without equating it to operational launch readiness.
+    // It should remain off while the operator checks these read-only results.
+    checks.push({ name: 'live_purchase_release_readiness', status: 'manual' });
+  }
   const counts = { pass: 0, fail: 0, manual: 0 };
   for (const item of checks) counts[item.status]++;
-  return { passed: counts.fail === 0, checks, counts, launchState };
+  const livePurchaseRelease = config.mode !== 'live' || config.integration !== 'managed_payments'
+    ? 'not_applicable' : config.livePurchasesEnabled === true ? 'enabled' : 'disabled';
+  return { passed: counts.fail === 0, checks, counts, launchState, livePurchaseRelease };
 }
 
 function validConfig(config: PreflightConfig): boolean {

@@ -1,9 +1,12 @@
 # Billing implementation and validation
 
 This branch prepares the paid plan for review. It does not launch charging.
-Keep `BILLING_LIVE=0` and the default `BILLING_PROVIDER_MODE=disabled` in
-production. This release also refuses new live Checkout purchases. Existing
-billing servicing and new sales have separate controls.
+Keep `BILLING_LIVE=0`, `BILLING_LIVE_PURCHASES=0` and the default
+`BILLING_PROVIDER_MODE=disabled` during production preparation. Live Managed
+Checkout requires the separate server-only release switch after readiness gates
+pass; standard Checkout remains test-only. Existing billing servicing and earned
+access do not depend on the purchase-release switch. The exact activation and
+purchase-pause sequence is in [SANDBOX_TESTING.md](SANDBOX_TESTING.md#coherent-mode-aware-live-release--not-yet-enabled).
 
 The official Stripe implementation planner ran against the FirstPass sandbox;
 the live account is also connected for production preparation. Its generic subscription Checkout and Accounts
@@ -100,7 +103,7 @@ persisted first-party confirmation as its consent boundary.
 The server verifies the resulting Managed Payments subscription and its finite
 `cancel_at` before fulfillment. The cap is applied after Checkout completion,
 not at creation. Therefore real missing/delayed-webhook and recovery tests are
-mandatory before launch: the present test-only branch must not be treated as
+mandatory before launch: mode-aware source and local tests must not be treated as
 proof that an uncapped remote subscription can never remain. Failed or uncertain
 cap installation must retain the barrier or cancel the owned subscription.
 

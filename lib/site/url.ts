@@ -1,4 +1,4 @@
-import { billingLive } from '../billing/runtime.ts';
+import { billingOffersLive } from '../billing/runtime.ts';
 
 // The one address the site is published at. robots.txt, the sitemap, each
 // page's canonical link and the address of the social card are all built from
@@ -33,7 +33,7 @@ export function indexedPaths(live: boolean): readonly string[] {
   return live ? [...BASE_INDEXED_PATHS, '/pricing'] : BASE_INDEXED_PATHS;
 }
 
-export const INDEXED_PATHS = indexedPaths(billingLive());
+export const INDEXED_PATHS = indexedPaths(billingOffersLive());
 
 // Where a crawler has no business: everything behind sign-in, the API, and
 // the links emailed to one person.

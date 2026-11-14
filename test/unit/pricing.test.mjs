@@ -21,7 +21,7 @@ test('the fourth payment buys 730 days without automatic renewal into another cy
 test('pricing is absent from the sitemap when disabled and has a page-level gate', () => {
   assert.equal(indexedPaths(false).includes('/pricing'), false);
   assert.equal(indexedPaths(true).includes('/pricing'), true);
-  assert.match(read('app/pricing/page.tsx'), /if \(!billingLive\(\)\) notFound\(\)/);
+  assert.match(read('app/pricing/page.tsx'), /if \(!billingOffersLive\(\)\) notFound\(\)/);
 });
 
 test('payment controls use a same-origin authenticated request before navigating', () => {

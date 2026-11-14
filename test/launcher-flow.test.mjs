@@ -1117,7 +1117,7 @@ test('an exam day refused by the daily limit says so on the start screen', async
 test('a free account sees the full-day explanation and pricing link before an exam starts', async () => {
   await page.evaluate(() => {
     S1.api.startExamSession = () => Promise.reject(Object.assign(new Error('plan required'), {
-      status: 402, body: { code: 'plan', pricingUrl: 'https://untrusted.example/' },
+      status: 402, body: { code: 'plan', pricing: '/pricing', pricingUrl: 'https://untrusted.example/' },
     }));
   });
   await page.click('#beginExam');
@@ -1127,6 +1127,20 @@ test('a free account sees the full-day explanation and pricing link before an ex
   assert.deepEqual(await screens(), { launcher: true, exam: false });
   assert.equal(await page.isDisabled('#beginBlock'), false);
   assert.equal(await page.$('#serverDown'), null);
+});
+
+test('a purchase pause keeps the exam access gate without a paid link to an unavailable pricing page', async () => {
+  await page.evaluate(() => {
+    S1.api.startExamSession = () => Promise.reject(Object.assign(new Error('plan required'), {
+      status: 402, body: { code: 'plan', pricingUrl: 'https://untrusted.example/' },
+    }));
+  });
+  await page.click('#beginExam');
+  await page.waitForSelector('#launcher .launchError');
+  assert.match(await page.innerText('#launcher .launchError'), /New purchases are paused/);
+  assert.equal(await page.$('#launcher .launchError a'), null);
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  assert.equal(await page.isDisabled('#beginBlock'), false);
 });
 
 test('a spent weekly allowance gives a restart time and leaves the study controls available', async () => {

@@ -12,7 +12,7 @@ export async function POST(request: Request) {
   if (!sameOrigin(request)) return Response.json({ error: 'Request unavailable.' }, { status: 403 });
   try {
     const config = billingConfig(request.url);
-    if (config.mode !== 'test') throw new Error('live purchases remain disabled');
+    if (config.mode === 'live' && (config.integration !== 'managed_payments' || config.livePurchasesEnabled !== true)) throw new Error('live purchases remain disabled');
     const auth = await createClient();
     const { data } = await auth.auth.getUser();
     if (!data.user) return Response.json({ error: 'Sign in to continue.' }, { status: 401 });

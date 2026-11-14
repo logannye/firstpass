@@ -890,7 +890,10 @@
       }).catch(function (error) {
         setLaunchBusy(false);
         if (error && error.status === 402 && error.body && error.body.code === "plan") {
-          launchMessage("A full exam day includes all fourteen blocks and its report. Full access opens the whole day.", true);
+          var offersAvailable = error.body.pricing === "/pricing";
+          launchMessage(offersAvailable
+            ? "A full exam day includes all fourteen blocks and its report. Full access opens the whole day."
+            : "Full exam days require full access. New purchases are paused. You can still use study blocks within your allowance.", offersAvailable);
         } else {
           launchMessage(limitMessage(error) ||
             "The exam session could not start. Check the connection and try again.");
