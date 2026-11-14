@@ -35,7 +35,7 @@ function race(input) {
 
 before(() => {
   if (!database) return;
-  const migration = readFileSync(new URL('../../supabase/migrations/20261114010000_billing_ledger.sql', import.meta.url), 'utf8');
+  const migration = readFileSync(new URL('../../supabase/migrations/20261114020000_billing_ledger.sql', import.meta.url), 'utf8');
   sql(`
     do $$ begin create role anon; exception when duplicate_object then null; end $$;
     do $$ begin create role authenticated; exception when duplicate_object then null; end $$;
