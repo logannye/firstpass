@@ -3550,5 +3550,325 @@
   "diagnosis": "HIV partner notification refusal",
   "concept": "Report to health department for confidential partner notification",
   "asks": "next-step"
+ },
+ {
+  "id": "q445",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adenosine deaminase deficiency SCID",
+  "concept": "dATP accumulation is toxic to lymphocytes",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q446",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hyperacute kidney rejection",
+  "concept": "Preformed recipient antibodies against donor antigens",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q447",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute intermittent porphyria after fasting",
+  "concept": "Porphobilinogen deaminase deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q448",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Immune thrombocytopenia after viral illness",
+  "concept": "Antibodies against platelet glycoproteins",
+  "asks": "cause"
+ },
+ {
+  "id": "q449",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Open-angle glaucoma, latanoprost",
+  "concept": "Prostaglandin analog increases uveoscleral aqueous outflow",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q450",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alzheimer disease at autopsy",
+  "concept": "Neurofibrillary tangles are hyperphosphorylated tau",
+  "asks": "finding"
+ },
+ {
+  "id": "q451",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postoperative alcohol withdrawal",
+  "concept": "Hallucinations and autonomic signs two days after last drink",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q452",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Left middle cerebral artery stroke",
+  "concept": "Face and arm weakness with nonfluent aphasia localizes to left MCA",
+  "asks": "structure"
+ },
+ {
+  "id": "q453",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Childhood absence epilepsy, EEG",
+  "concept": "Ethosuximide blocks thalamic T-type calcium channels",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q454",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "TNF-alpha inhibitor before treatment",
+  "concept": "TNF-alpha maintains granulomas containing latent tuberculosis",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q455",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Succinylcholine after major burn",
+  "concept": "Extrajunctional acetylcholine receptors release potassium",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q456",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isotretinoin for nodulocystic acne",
+  "concept": "Retinoid embryopathy: absent or malformed external ears",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q457",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dermatomyositis",
+  "concept": "Proximal weakness, heliotrope rash, Gottron papules, raised CK",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q458",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Niacin flushing",
+  "concept": "Prostaglandin D2 release from the skin causes the flush",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q459",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cardiogenic shock after anterior MI",
+  "concept": "Low output, high resistance, high wedge pressure",
+  "asks": "finding"
+ },
+ {
+  "id": "q460",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transposition of the great arteries",
+  "concept": "Aorticopulmonary septum failed to spiral",
+  "asks": "cause"
+ },
+ {
+  "id": "q461",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Papillary muscle rupture after inferior MI",
+  "concept": "Acute mitral regurgitation days 2 to 7",
+  "asks": "cause"
+ },
+ {
+  "id": "q462",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Primary membranous nephropathy",
+  "concept": "Antibodies to phospholipase A2 receptor",
+  "asks": "cause"
+ },
+ {
+  "id": "q463",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Type 4 renal tubular acidosis in diabetes",
+  "concept": "Hyporeninemic hypoaldosteronism: hyperkalemic normal-gap acidosis",
+  "asks": "cause"
+ },
+ {
+  "id": "q464",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Obstructive sleep apnea, pulmonary hypertension",
+  "concept": "Hypoxic pulmonary vasoconstriction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q465",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aspirin-exacerbated respiratory disease",
+  "concept": "COX inhibition shunts arachidonic acid to leukotrienes",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q466",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Uric acid kidney stone",
+  "concept": "Radiolucent stone in acid urine with gout",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q467",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wilson disease",
+  "concept": "Impaired biliary excretion of copper (ATP7B)",
+  "asks": "cause"
+ },
+ {
+  "id": "q468",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meckel diverticulum bleeding",
+  "concept": "Persistent vitelline duct",
+  "asks": "cause"
+ },
+ {
+  "id": "q469",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute hepatitis A",
+  "concept": "Nonenveloped positive-sense RNA virus",
+  "asks": "other"
+ },
+ {
+  "id": "q470",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "SGLT2 inhibitor with balanitis",
+  "concept": "Blocks proximal tubular glucose reabsorption",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q471",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Klinefelter syndrome",
+  "concept": "Low testosterone with high LH and FSH",
+  "asks": "finding"
+ },
+ {
+  "id": "q472",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tamoxifen and endometrial thickening",
+  "concept": "Partial agonist at uterine estrogen receptors",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q473",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypoparathyroidism after thyroidectomy",
+  "concept": "Reduced renal 1-alpha-hydroxylase activity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q474",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Yolk sac tumor of testis in child",
+  "concept": "Raised AFP with Schiller-Duval bodies",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q475",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postpartum pituitary necrosis (Sheehan)",
+  "concept": "Ischemic necrosis of the enlarged pituitary",
+  "asks": "cause"
+ },
+ {
+  "id": "q476",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maple syrup urine disease",
+  "concept": "Thiamine-dependent branched-chain ketoacid dehydrogenase",
+  "asks": "other"
+ },
+ {
+  "id": "q477",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "MCAD deficiency",
+  "concept": "Hypoketotic hypoglycemia from impaired beta-oxidation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q478",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Methicillin-resistant Staphylococcus aureus",
+  "concept": "mecA encodes altered penicillin-binding protein",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q479",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Salicylate poisoning",
+  "concept": "Mixed respiratory alkalosis and anion gap acidosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q480",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Positively skewed distribution",
+  "concept": "Mode, median, mean from peak toward tail",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q481",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Diagnostic test accuracy",
+  "concept": "Positive likelihood ratio = sensitivity / (1 - specificity)",
+  "asks": "calculation"
+ },
+ {
+  "id": "q482",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Leaving against medical advice",
+  "concept": "Acknowledge and explore reasons before informing",
+  "asks": "communication"
+ },
+ {
+  "id": "q483",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Expensive gift from patient",
+  "concept": "Decline kindly without shaming the patient",
+  "asks": "communication"
+ },
+ {
+  "id": "q484",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Possible suicidal thinking in adult",
+  "concept": "Express concern and ask directly about suicide",
+  "asks": "communication"
  }
 ]

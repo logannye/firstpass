@@ -898,6 +898,53 @@ function rocCurve() {
   return doc(460, 440, out);
 }
 
+// An electroencephalogram: six channels over six seconds. The first second and
+// the last are low-voltage background; the four between are the same complex
+// repeated three times a second in every channel at once. A one-second bar
+// gives the time scale. The background is a fixed sum of sines, not noise.
+function electroencephalogram() {
+  const W = 640, H = 400, left = 78, right = 20, top = 22, rowH = 56, seconds = 6;
+  const pw = W - left - right, tx = (t) => left + (t / seconds) * pw;
+  const channels = ['Fp1–F3', 'F3–C3', 'C3–P3', 'Fp2–F4', 'F4–C4', 'C4–P4'];
+  const out = [];
+  channels.forEach((name, c) => {
+    const mid = top + rowH * c + rowH / 2, gain = [1, 0.9, 0.7, 1, 0.9, 0.7][c];
+    const background = (t) => 3.2 * Math.sin(2 * Math.PI * (9.5 + c * 0.4) * t + c) + 2 * Math.sin(2 * Math.PI * (17 + c) * t + 2 * c) + 1.4 * Math.sin(2 * Math.PI * 4.3 * t + c * 1.7);
+    // One complex every third of a second: a sharp spike lasting about 60 ms,
+    // then a rounded slow wave filling the rest.
+    const complex = (t) => {
+      const u = ((t - 1) * 3) % 1;                       // position inside one complex
+      const spike = u < 0.18 ? -40 * Math.sin(Math.PI * u / 0.18) : 0;
+      const wave = u >= 0.18 ? 26 * Math.sin(Math.PI * (u - 0.18) / 0.82) : 0;
+      return gain * (spike + wave);
+    };
+    const pts = range(0, seconds * 200, 1).map((i) => {
+      const t = i / 200;
+      const v = t >= 1 && t < 5 ? complex(t) + 0.1 * background(t) : background(t);
+      return [tx(t), mid + v];
+    });
+    out.push(text(left - 10, mid + 4, name, { anchor: 'end', size: 12 }), path(pts, { w: 1.2 }));
+  });
+  const y = top + rowH * channels.length + 14;
+  out.push(line(tx(0), y, tx(1), y, { w: 2 }), line(tx(0), y - 5, tx(0), y + 5, { w: 2 }), line(tx(1), y - 5, tx(1), y + 5, { w: 2 }),
+    text(tx(0.5), y + 19, '1 second'));
+  return doc(W, H, out);
+}
+
+// A frequency curve with a long right tail and three lettered vertical lines,
+// at the value seen most often, the value that halves the area, and the
+// average. The curve is x·e^(−x/4); its three values are 4, about 6.71 and 8.
+function frequencyCurve() {
+  const ax = axes({ w: 540, h: 360, x: { min: 0, max: 28, ticks: range(0, 28, 4) }, y: { min: 0, max: 1.2 },
+    xLabel: 'Length of stay (days)', yLabel: 'Number of patients' });
+  const f = (x) => (x * Math.exp(-x / 4)) / (4 * Math.exp(-1));
+  const out = [...ax.frame, curve(ax, f, 0, 28, 280, { w: 2.2 })];
+  for (const [label, x] of [['X', 4], ['Y', 6.71], ['Z', 8]]) {
+    out.push(line(ax.tx(x), ax.ty(0), ax.tx(x), ax.ty(1.08), { w: 1.3, dash: '5 4' }), letter(ax.tx(x), ax.ty(1.08) - 8, label));
+  }
+  return doc(540, 360, out);
+}
+
 // ---------------------------------------------------------------------------
 // The figures, by the item that shows them. The file name says what kind of
 // figure it is and never what it shows.
@@ -943,6 +990,8 @@ export const FIGURES = {
   'q383-biliary-tract.svg': biliaryTract,
   'q387-urine-osmolality.svg': urineOsmolality,
   'q397-roc-curve.svg': rocCurve,
+  'q453-electroencephalogram.svg': electroencephalogram,
+  'q480-frequency-curve.svg': frequencyCurve,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
