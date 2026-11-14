@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="520" height="360" fill="#fff"/>
+<line x1="64" y1="20" x2="64" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="496" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="64" y2="311" stroke="#000" stroke-width="1"/>
+<text x="64" y="325" text-anchor="middle">35</text>
+<line x1="150.4" y1="306" x2="150.4" y2="311" stroke="#000" stroke-width="1"/>
+<text x="150.4" y="325" text-anchor="middle">40</text>
+<line x1="236.8" y1="306" x2="236.8" y2="311" stroke="#000" stroke-width="1"/>
+<text x="236.8" y="325" text-anchor="middle">45</text>
+<line x1="323.2" y1="306" x2="323.2" y2="311" stroke="#000" stroke-width="1"/>
+<text x="323.2" y="325" text-anchor="middle">50</text>
+<line x1="409.6" y1="306" x2="409.6" y2="311" stroke="#000" stroke-width="1"/>
+<text x="409.6" y="325" text-anchor="middle">55</text>
+<line x1="496" y1="306" x2="496" y2="311" stroke="#000" stroke-width="1"/>
+<text x="496" y="325" text-anchor="middle">60</text>
+<line x1="59" y1="306" x2="64" y2="306" stroke="#000" stroke-width="1"/>
+<text x="55" y="310" text-anchor="end">0</text>
+<line x1="59" y1="248.8" x2="64" y2="248.8" stroke="#000" stroke-width="1"/>
+<text x="55" y="252.8" text-anchor="end">10</text>
+<line x1="59" y1="191.6" x2="64" y2="191.6" stroke="#000" stroke-width="1"/>
+<text x="55" y="195.6" text-anchor="end">20</text>
+<line x1="59" y1="134.4" x2="64" y2="134.4" stroke="#000" stroke-width="1"/>
+<text x="55" y="138.4" text-anchor="end">30</text>
+<line x1="59" y1="77.2" x2="64" y2="77.2" stroke="#000" stroke-width="1"/>
+<text x="55" y="81.2" text-anchor="end">40</text>
+<line x1="59" y1="20" x2="64" y2="20" stroke="#000" stroke-width="1"/>
+<text x="55" y="24" text-anchor="end">50</text>
+<text x="280" y="348" text-anchor="middle">Arterial PCO₂ (mm Hg)</text>
+<text x="16" y="163" text-anchor="middle" transform="rotate(-90 16 163)">Minute ventilation (L/min)</text>
+<line x1="115.8" y1="277.4" x2="357.8" y2="37.2" stroke="#000" stroke-width="2.2"/>
+<line x1="219.5" y1="283.1" x2="496" y2="145.8" stroke="#000" stroke-width="2.2" stroke-dasharray="7 5"/>
+<line x1="89.9" y1="42.9" x2="123.9" y2="42.9" stroke="#000" stroke-width="2"/><text x="131.9" y="46.9" text-anchor="start">Before the drug</text>
+<line x1="89.9" y1="62.9" x2="123.9" y2="62.9" stroke="#000" stroke-width="2" stroke-dasharray="7 5"/><text x="131.9" y="66.9" text-anchor="start">After the drug</text>
+</svg>
