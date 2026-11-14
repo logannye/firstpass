@@ -3,7 +3,9 @@
 Prepared November 14, 2026 on top of combined revision `45c7f4c`. This wording
 was revised **after** the owner's confirmation that the earlier legal review
 was complete. It is a new draft for review, not a claim that the earlier review
-approved this text. No provider configuration or price changed.
+approved this text. The owner subsequently removed documentary review details as
+a launch prerequisite; that decision does not retroactively claim the earlier
+review covered this revision. No provider configuration or price changed.
 
 The offer remains US$15 monthly, including tax, with four payments per completed
 purchase and a maximum FirstPass price of US$60. The pricing page, Terms and

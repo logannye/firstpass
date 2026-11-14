@@ -253,9 +253,11 @@ new-offer switches are off. Paid access still requires a verified paid invoice.
    ready for servicing. Bind the production database to the intended live account
    before accepting events; never reuse a sandbox ledger or fall back to test mode.
 3. With offers off, deploy and verify the intended runtime credential/policy,
-   signed webhook, independent scheduled worker/monitor, alerts, outage handling,
-   and capacity. A local standalone pass or successful hosted build does not close
-   these operational gates. A recovered, closed cap job must not clear an
+   signed webhook, independent scheduled worker/monitor, durable incident handling,
+   outage handling, and capacity. The owner confirmed `support@firstpassmd.com`
+   and deferred Resend setup and delivery/receipt rehearsal; those email checks
+   are not current release blockers and must not be labeled passed. A local
+   standalone pass or successful hosted build does not close these operational gates. A recovered, closed cap job must not clear an
    unacknowledged cap incident. Migration 120 and its local operator rehearsal
    verified that acknowledgment alone cannot reopen admission: fresh worker and
    independent monitor evidence is still required. Preserve this gate in the
@@ -265,11 +267,13 @@ new-offer switches are off. Paid access still requires a verified paid invoice.
    corresponding live policy and resumed purchase behavior. Deletion after an
    approved stop and deletion with an active paid subscription passed; retain the
    separate pending-subscription and populated-history cases.
-4. Record the scope, date and reviewed revision for the physician, legal and name
-   reviews the owner has confirmed complete. Verify the still-missing explanation
-   content and its delivery, preserve the owner-deferred refund status, and resolve
-   remaining currency and Link-control
-   risks. Only then activate the reviewed live catalog, configure the immutable
+4. Retain the owner's confirmation that physician, legal and name reviews are
+   complete. The owner explicitly removed documentary review details and explanation
+   completeness as launch prerequisites. Explanation content remains 0/604 and
+   deferred; no missing text is represented as approved. Preserve the owner-deferred
+   refund status and resolve remaining currency and Link-control risks. After the
+   remaining technical and operational gates pass, activate the reviewed live
+   catalog, configure the immutable
    future launch cutoff with a matching deployment setting, use the actual legal
    effective date, and perform the specifically scoped production verification.
 5. Run the read-only preflight against the intended deployment configuration.

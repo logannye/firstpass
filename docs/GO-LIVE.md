@@ -49,17 +49,17 @@ and payouts enabled, details submitted, and active card-payment capability. The
 credential remains in a private ignored local file; it has not been deployed.
 The separate sandbox application key subsequently passed unattended active-account
 deletion and protective cancellation, with no approval requests. The live runtime
-and hosted operation remain separate checks. The approved
-paid design also requires physician review of served questions, explanations,
-renewal/refund legal review, and name clearance. The owner subsequently confirmed
-the reviews are completed and will provide details. Record physician, legal,
-and name-clearance completion as owner-confirmed, with dates/scope/version details
-pending. Explanation storage and protected completed-answer display are now
-implemented in the combined release branch, but 0 of 604 questions have approved
-text. The approved source's location has been requested. The read-only readiness
-command `node tools/approved-explanations.mjs --require-complete` currently fails
-with 604 missing; follow [APPROVED_EXPLANATIONS.md](APPROVED_EXPLANATIONS.md) when
-the source arrives. Do not restart the paused question-bank batch.
+and hosted operation remain separate checks. On November 14, the owner confirmed
+physician, renewal/refund legal, and name-clearance reviews complete, then explicitly
+removed review-documentation and explanation-completeness prerequisites from launch.
+Review dates, scope records, and reviewed-version documentation are not further
+launch gates. Explanation storage and protected completed-answer display are
+implemented, but coverage remains 0 of 604 questions. Content is deferred; this
+records no approval of missing text and makes no claim of complete explanations.
+The optional `node tools/approved-explanations.mjs --require-complete` check still
+reports 604 missing when assessing future content completeness. Follow
+[APPROVED_EXPLANATIONS.md](APPROVED_EXPLANATIONS.md) if content work resumes;
+do not restart the paused question-bank batch.
 
 The remaining payment scenarios, runtime approval policy, hosted webhook,
 monitoring/reconciliation, and initial-cap recovery must be completed or explicitly
@@ -78,8 +78,12 @@ sandbox incident correctly blocked new purchases; scoped operator review followe
 by fresh worker and monitor passes restored health without changing earned access.
 Hosted delivery, live runtime verification, and capacity rehearsal remain open.
 The combined release now prepares a separate read-only health endpoint and a
-default-disabled GitHub/Resend watchdog. Alert configuration and actual mailbox
-receipt are still unverified; dry-run tests do not establish delivery. See
+default-disabled GitHub/Resend watchdog. The owner confirmed
+`support@firstpassmd.com` as the recipient and directed proceeding without alert
+setup for now. Sending credentials, notification activation, and mailbox-receipt
+rehearsal are deferred, not launch blockers or passed checks. No email has been
+sent. This deferral does not waive independent worker/monitor health, durable
+incident records, scoped incident review, or failure-closed purchase admission. See
 [BILLING_MONITOR.md](BILLING_MONITOR.md), [BILLING_INCIDENTS.md](BILLING_INCIDENTS.md),
 and [BILLING_WATCHDOG.md](BILLING_WATCHDOG.md).
 
@@ -87,6 +91,18 @@ Production migration and merge order, founding-cohort handling, and final
 activation checks are recorded in [BILLING.md](BILLING.md#production-release-sequence).
 The final combined revision must pass its checks. Older requests here for another
 merge/deploy confirmation do not override the owner's current authorization.
+
+### Subsequent production preparation checkpoint
+
+On November 14, after the read-only observations above, all 13 pending production
+migrations were applied through `20261114130000`. Schema-health checks passed;
+25 users, 604 items and 95 responses were preserved. The database was bound to
+live Stripe account `acct_1UbmYHLMBey7RgXS` at
+`2026-11-14T23:40:47.88167Z`. No launch cutoff, memberships or cap jobs existed at
+that checkpoint, and purchases remained off. A fresh private pre-deployment data
+backup was saved separately from the earlier validated restore checkpoint; no
+claim of byte-identical dump files is made. Hosted runtime/webhook/worker/monitor
+configuration and verification remain separate work, not established by migrations.
 
 ## Decisions made
 
