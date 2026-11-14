@@ -107,27 +107,69 @@ booklet uses them. Keep infants, children and adolescents near 20% together.
 
 ## Variety: what each system gets
 
-The bank has no topic field, so what follows comes from a word search of the
-444 stems and options. A search undercounts, because a good stem does not
-name its diagnosis. Treat each "missing" as a lead to confirm in step 1
-below, not as a fact.
+**Corrected 2026-11-13, after the ledger was built.** The first draft of this
+section listed topics a word search of the stems could not find. Most of them
+were in the bank all along: a good stem does not name its diagnosis, so the
+search missed Huntington disease, serotonin syndrome, minimal change disease,
+Cushing disease, preeclampsia, McArdle disease, phenylketonuria, secondary
+syphilis, the number needed to treat, child abuse, the impaired colleague and
+others. That list is withdrawn.
 
-Apparently absent: Huntington disease, alcohol withdrawal, serotonin
-syndrome, neuroleptic malignant syndrome, glaucoma, primary
-immunodeficiencies, psoriasis, nephrotic syndrome, renal tubular acidosis,
-Cushing syndrome, multiple endocrine neoplasia, acromegaly, preeclampsia,
-teratogens, fragile X, Marfan and Ehlers-Danlos, glycogen storage diseases,
-phenylketonuria, syphilis, mechanisms of antibiotic resistance, number
-needed to treat, abuse and neglect, the impaired colleague, patient safety.
+`docs/bank-topic-ledger.json` now has one line for each of the 444: the
+condition behind it, the fact its key tests and what it asks. Gaps are read
+from the ledger and nothing else. What the ledger shows is not there at all:
 
-Apparently once only: multiple sclerosis, Parkinson disease, Alzheimer
-disease, Guillain-Barré, opioids, lithium, hemophilia, hypersensitivity
-types, muscular dystrophy, melanoma, blistering diseases, endocarditis,
-asthma, sarcoidosis, sleep apnea, polycystic kidney disease, the surgical
-abdomen of infancy, hemochromatosis and Wilson disease, ketoacidosis,
-pheochromocytoma, endometriosis, trisomies, lysosomal storage, the urea
-cycle, porphyria, anaphylaxis, clostridia, helminths, antibiotic classes,
-informed consent, interpreters, end-of-life care, puberty, milestones.
+- **Blood & Immune:** severe combined immunodeficiency, the transplant
+  rejections, immune thrombocytopenia, the porphyrias, inherited
+  thrombophilia, polycythemia vera, follicular lymphoma, hemolytic disease
+  of the newborn, the drugs that suppress rejection.
+- **Behavioral & Nervous:** Alzheimer disease, middle cerebral artery
+  stroke, glaucoma, absence seizures and the anticonvulsants, alcohol and
+  opioid withdrawal, the facial nerve, brain tumors other than meningioma,
+  prion disease, the neurocutaneous syndromes, obsessive-compulsive and
+  post-traumatic stress disorders, attention deficit, lithium.
+- **Musculoskeletal & Skin:** rheumatoid arthritis and its drugs,
+  osteoarthritis, dermatomyositis, scleroderma, Marfan and Ehlers-Danlos
+  syndromes, Ewing sarcoma, acne and isotretinoin, squamous cell carcinoma
+  of the skin, atopic and contact dermatitis, neuromuscular blockers.
+- **Cardiovascular:** the mechanical complications of infarction, the
+  shunts and transposition, dilated and restrictive cardiomyopathy,
+  myocarditis, the lipid drugs by mechanism, calcium channel blockers,
+  shock by hemodynamic table, deep venous thrombosis, renovascular
+  hypertension, conduction blocks and pre-excitation.
+- **Respiratory & Renal:** membranous and focal segmental disease, the
+  renal tubular acidoses, the inherited tubular disorders, potassium, uric
+  acid and cystine stones, bladder and Wilms tumors, asthma's other drugs,
+  the pneumoconioses other than asbestosis, pulmonary hypertension, sleep
+  apnea, ventilation and perfusion, croup and bronchiolitis, lung
+  adenocarcinoma, pleural effusion.
+- **Gastrointestinal:** Wilson disease, Meckel diverticulum and the other
+  defects of the embryonic gut, the hereditary hyperbilirubinemias beyond
+  Gilbert, hepatitis A, C and E, hepatocellular carcinoma, acute
+  pancreatitis, gastrinoma, gastric and esophageal cancer, familial
+  polyposis, bacterial enteritis, the acid-suppressing and antiemetic drugs.
+- **Reproductive & Endocrine:** the newer diabetes drugs, Klinefelter
+  syndrome, tamoxifen, hypoparathyroidism, germ cell tumors other than
+  seminoma, postpartum pituitary necrosis, placental disorders, gestational
+  diabetes, ovarian epithelial and stromal tumors, benign prostatic
+  hyperplasia, thyroid hormone synthesis and the antithyroid drugs,
+  multiple endocrine neoplasia type 1, insulinoma.
+- **Multisystem:** the lysosomal storage diseases, glycogen storage other
+  than McArdle, fatty acid oxidation, maple syrup urine disease, imprinting
+  and the other trisomies, antimicrobial resistance and most antibiotic
+  classes by mechanism, antiviral drugs, the autonomic drugs, most
+  antidotes, the childhood exanthems, most helminths, laboratory
+  techniques beyond the two blots, the cell cycle and oncogenes.
+- **Biostatistics:** likelihood ratios, the shape of a distribution,
+  choosing a test, confidence intervals, specificity and negative
+  predictive value, length-time bias, selection and observer bias, study
+  designs other than cohort and case-control, incidence by person-years.
+- **Communication:** leaving against advice, gifts, asking about suicide
+  in an adult, conflicts of interest, research consent, organ donation and
+  brain death, advance directives, handoffs and checklists, a colleague's
+  error, cost and access.
+- **Human Development:** milestones at other ages, puberty in girls,
+  infant reflexes, the elderly patient's handling of drugs.
 
 Themes by system, with the new count:
 
@@ -186,10 +228,9 @@ Six batches, each landing on a size that works, so `main` is never left at a
 size the tests reject: **484, 524, 564, 604, 634, 670** (40, 40, 40, 40, 30,
 36 questions).
 
-1. **A topic ledger first.** One line for each of the 444: the concept it
-   tests and the diagnosis behind it. This turns the leads above into a
-   checked list of gaps and repeats. It is kept out of anything the site
-   serves.
+1. **A topic ledger first.** Done: `docs/bank-topic-ledger.json`, one line
+   for each question, kept out of anything the site serves. Every batch
+   adds its own lines to it.
 2. **An allocation sheet for each batch**, before a stem is written: for
    every question its system, competency, disciplines, kind, patient and the
    concept from the ledger. The sheet is checked against all the tables
