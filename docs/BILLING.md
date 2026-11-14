@@ -5,8 +5,8 @@ Keep `BILLING_LIVE=0` and the default `BILLING_PROVIDER_MODE=disabled` in
 production. This release also refuses new live Checkout purchases. Existing
 billing servicing and new sales have separate controls.
 
-The official Stripe plugin is connected to the FirstPass sandbox, and the
-implementation planner has run. Its generic subscription Checkout and Accounts
+The official Stripe implementation planner ran against the FirstPass sandbox;
+the live account is also connected for production preparation. Its generic subscription Checkout and Accounts
 v2 portal examples require adaptation to FirstPass's finite purchase. The
 implementation retains Customers v1. The owner selected Managed Payments with
 a tax-inclusive USD 15 monthly price. The branch now includes an experimental
@@ -29,8 +29,10 @@ its explicit configuration. [SANDBOX_RESULTS.md](SANDBOX_RESULTS.md) records the
 observations and their limits; [SANDBOX_TESTING.md](SANDBOX_TESTING.md) retains
 the remaining scenarios. A second real purchase verified a cap-violation alert
 and owner-approved cancellation while preserving paid access. Autonomous
-cancellation was blocked by the development key's approval policy, so runtime
-policy, failure, recovery, and outage checks remain launch gates.
+cancellation was blocked by the development key's approval policy. Later local
+rehearsals verified payment failures and recovery, missed-webhook recovery with
+the app offline, and another owner-approved stop. Unattended runtime policy and
+hosted operation remain launch gates; see [the dated E2E record](SANDBOX_E2E_2026_11_14.md).
 
 ## Terms implemented
 
@@ -186,6 +188,18 @@ for human approval. This does not authorize replacing credentials to evade a
 pending review or broadening access. The exact sandbox cancellation was approved
 by the owner, and no bypass was used.
 
+A fresh stop on the `820862e` application used the original sandbox key still
+saved in `.env.local`. The real route returned 503 and retained earned access
+while Stripe requested approval. Read-only API evidence and the Dashboard tied
+the request to that exact test subscription. The rule explicitly applies when
+a subscription is canceled using an **agent key**. After the owner approved it,
+Stripe canceled the subscription and an application retry returned 200 with no
+payable invoices, unchanged earned access, and the stopping barrier cleared.
+This closes the attended stop/retry scenario, not the unattended-policy gate.
+The key was never missing; a blank separate runtime-file template is not evidence
+that `.env.local` lacks its functioning development credential. No approval rule
+or key permission was changed.
+
 ## Local checks without production services
 
 Final local verification passed 873 unit tests, 48 SQL tests, and the build after
@@ -339,11 +353,13 @@ advances do not advance either clock.
 
 ### Outstanding owner and content evidence
 
-The November 14 setup check observed the Stripe live account connected and the
-Managed Payments setup steps marked Complete. `charges_enabled` and the
-intended unattended application credential/cancellation policy have not yet been
-verified. This supersedes the earlier pending-verification report without
-claiming production payment readiness. Do not substitute the standard integration
+The November 14 setup check observed the correct Stripe live account connected
+and Managed Payments setup steps marked Complete. A read-only API check using the
+separate restricted live key verified account identity, `charges_enabled=true`,
+`payouts_enabled=true`, `details_submitted=true`, and active card payments. The key
+is stored privately outside Git and is not deployed. The unattended cancellation
+policy has not yet passed its sandbox rehearsal. Account activation does not
+establish application payment readiness. Do not substitute the standard integration
 for the selected merchant-of-record model.
 
 The original paid design requires physician review of all served questions,

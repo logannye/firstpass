@@ -42,12 +42,12 @@ redirects to it. Callback and webhook configuration must use the apex, including
 `https://firstpassmd.com/billing/events`. PRs #60–64 were still open, with checks
 passing on their recorded heads. Recheck those states before release.
 
-A later November 14 setup check observed the Stripe live account connected and
-the Managed Payments setup steps marked Complete. That updates the earlier
-owner report that verification was pending; it is not confirmation of
-`charges_enabled` or an unattended application credential capable of protective
-cancellation. Those capability/policy checks remain unverified. A sandbox
-purchase does not establish live-account eligibility. The approved
+A later November 14 setup check observed the correct Stripe live account connected
+and the Managed Payments setup steps marked Complete. A read-only API check using
+the separately saved restricted live key then verified the same account, charges
+and payouts enabled, details submitted, and active card-payment capability. The
+credential remains in a private ignored local file; it has not been deployed.
+The unattended cancellation policy still needs its sandbox rehearsal. The approved
 paid design also requires physician review of served questions, explanations,
 renewal/refund legal review, and name clearance. No completed review or clearance
 has been recorded, and explanations are not implemented. Do not silently waive

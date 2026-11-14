@@ -1,7 +1,8 @@
 # Stripe sandbox evidence
 
 This is the test procedure and coverage matrix. Completed observations and their
-limits are recorded in [SANDBOX_RESULTS.md](SANDBOX_RESULTS.md); listing a scenario
+limits are recorded in [SANDBOX_RESULTS.md](SANDBOX_RESULTS.md) and the
+[additional revision-labeled rehearsals](SANDBOX_E2E_2026_11_14.md); listing a scenario
 here does not mean its real provider flow passed. Do not use production database credentials, live payment methods, or a live
 Checkout purchase. No email or provider write is performed by reading this plan.
 Use only the authorized FirstPass sandbox and isolated test database.
@@ -20,8 +21,16 @@ server is still being used for a recorded rehearsal. The earlier provider result
 remain evidence for their recorded revision. Use fresh post-cutoff accounts for
 the new revision; advancing a Stripe test clock does not advance app/database time.
 No production launch date has been configured by the migration or local tests.
+The recorded `820862e` outage rehearsal has now applied migrations 090–110 and
+configured the cutoff in the isolated local database, then used a fresh post-cutoff
+account. Do not reset that evidence or reuse a pre-cutoff account as a paid-cohort test.
 
-## Current evidence
+## Evidence by revision
+
+The first table preserves the earlier checkpoint in `SANDBOX_RESULTS.md`; its
+validation counts and production-state statement are historical, not the current
+release verdict. The newer observations below and the coverage matrix identify
+their separate revisions.
 
 | Check | Recorded state |
 | --- | --- |
@@ -37,9 +46,42 @@ No production launch date has been configured by the migration or local tests.
 | Cap-removal rehearsal | Second paid subscription: signed event persisted the violation alert; exact owner-approved cancellation completed and retained earned access. Autonomous cancellation was approval-gated and remains a production blocker |
 | Local database | Isolated Supabase with loopback ports; fake account authentication passed; no production data |
 | Managed Payments compatibility | `custom_text` was rejected; Stripe terms collection required a Dashboard account Terms URL. FirstPass records its own finite mandate before Checkout |
-| Final local validation | 873 unit tests, 48 SQL tests, and build (exit 0) passed after the final code edits; resulting commit SHA to be recorded in PR |
+| Earlier local validation | 873 unit tests, 48 SQL tests, and build (exit 0) passed at the earlier checkpoint; see its recorded revision in SANDBOX_RESULTS.md |
 | Recorded checkpoint preflight | Not passed: 11 pass, one fail (public webhook endpoint absent), eight manual. Signed local CLI webhook delivery is separately proven |
-| Production | No production write, migration, deployment, or live charge; new live Checkout remains disabled |
+| Production at that checkpoint | No production write, migration, deployment, or live charge was performed during that checkpoint |
+
+Subsequent evidence is recorded in
+[SANDBOX_E2E_2026_11_14.md](SANDBOX_E2E_2026_11_14.md):
+
+- On the `3549471` local build, initial decline and SCA, off-session SCA recovery,
+  renewal decline/recovery, a deliberate subscription-default card update, an
+  automatic third USD 15 payment, and the dispute ledger transition passed.
+  These results do not prove post-cutoff account admission on a newer build.
+- On `820862e`, a fresh post-cutoff account paid while both Next and the Stripe
+  CLI listener were stopped. Standalone recovery installed the original finite
+  cap and reconciled exactly one paid invoice; an independent monitor and a
+  second recovery pass verified health and idempotence. Scheduled hosted Edge
+  recovery, hosted Vercel monitoring, capacity, and Stripe API outage tests remain open.
+- The latest first-party stop initially returned HTTP 503 while Stripe's active
+  rule for subscription cancellation by an agent key awaited owner review.
+  After the owner approved the exact test subscription, the approval succeeded,
+  the subscription was canceled, and retrying the actual cancel route returned
+  200. There were no payable invoices; the ledger and earned access were unchanged,
+  pending/stopping flags cleared, and the exact account's dashboard showed stopped
+  payments with access through December 14 and three payments remaining. This is
+  **approval-assisted stop**, not proof of unattended cancellation. Refund testing
+  remains explicitly deferred by the owner.
+- The same fresh post-cutoff, paid-and-approved-stopped disposable account was
+  deleted through the actual Next form: response 303 to goodbye, Auth lookup 404,
+  billing rows removed by cascade, and old authentication rejected. Provider
+  invoice/subscription audit records remained in terminal state. A late owned
+  paid-event replay returned 200 and recreated nothing. This account had no study
+  or exam rows, so this does not prove populated practice-history deletion or
+  deletion while a subscription is pending. Unattended cancellation remains open;
+  owner creation of the intended runtime credential is still pending.
+- The live account's charge capability and inactive draft catalog are separately
+  recorded in that evidence file. Neither activates application purchases; the
+  intentional live Checkout guard remains in place.
 
 When a scenario is run, record its date, tested commit, sandbox, local database,
 relevant test-object identities, result, and failure notes in the review evidence.
@@ -140,36 +182,78 @@ network and follow it with `supabase stop --workdir .sandbox` and the prepared
 
 The ordinary payment run and portal observations below are recorded evidence.
 A status of unverified refers to the real provider flow, even when local fixture
-coverage exists. Final local checks passed; the PR must identify their committed revision. Real
-provider scenarios below retain their narrower recorded scope.
+coverage exists. `3549471` means the earlier local build; `820862e` means the
+post-cutoff standalone-outage rehearsal. Stripe test clocks do not advance the
+application clock: future ledger/entitlement calculations are not future dashboard
+observations. Hosted operational delivery is separate from repository CI.
 
 | Scenario | Required observation | Recorded coverage |
 | --- | --- | --- |
 | New Managed Payments purchase | FirstPass shows remaining payment count/maximum total, inclusive USD 15, the fourth-payment access term, stopping terms, and an explicit unchecked agreement box before any Checkout request. The server rejects stale count/version and records acceptance. Hosted Checkout identifies the Managed Payments flow and selected product. The owned subscription receives a freshly verified finite cancellation before fulfillment. Checkout return alone grants no access. | Real browser purchase passed; a second purchase exercised the final cap guard with owner-approved recovery. |
-| Initial pending state | Dashboard uses durable state, offers refresh, and hides duplicate Checkout. Only the standard setup/schedule flow explains its approximately one-hour draft interval; Managed Payments timing must be observed directly. | Local state/UI tests pass; expanded provider timing cases remain. |
+| Initial pending state | Dashboard uses verified state, offers refresh, and hides duplicate Checkout. Before a subscription exists, a hosted decline or challenge must not invent a subscription failure or grant access. The standard flow's draft interval is not a Managed Payments timing promise. | `3549471`: initial decline and failed SCA left Checkout open with no subscription, invoice, ledger entry, or paid access; subscription payment status correctly remained null. Local pending-state/UI tests also pass. |
 | First paid invoice | Only a matching, fully paid invoice grants its period; signed-event delivery commits its identity exactly once. | Real browser, signed delivery, and ledger passed. |
-| Fourth payment | A test-clock run produces exactly four qualifying monthly payments, stops automatically, and grants 730 days from payment four. No automatic fifth invoice or new purchase. Repeat with delayed completion/cap events; an ordinary happy-path run is insufficient. | Ordinary four-payment test clock passed; delayed-cap/outage cases unverified. |
-| Interrupted purchase | Stop after one or two paid invoices; later resume only the remaining payments after unpaid invoices are resolved. No reset to four. | Real provider flow unverified; retain required test. |
+| Fourth payment | A test-clock run produces exactly four qualifying monthly payments, stops automatically, and grants 730 days from payment four. No automatic fifth invoice or new purchase. Repeat with delayed completion/cap events; an ordinary happy-path run is insufficient. | Ordinary four-payment test clock passed. `820862e` separately proved delayed initial-cap recovery with Next/listener offline; that scenario has not been advanced through four payments. |
+| Interrupted purchase | Stop after one or two paid invoices; later resume only the remaining payments after unpaid invoices are resolved. No reset to four. | Approval-assisted stop after one paid invoice passed and retained three payments remaining. A later resumed purchase has not yet been executed. The earlier unused Checkout expiration is not stop/resume coverage. |
 | Return URL tampering | Changing `billing=processing` or similar query values cannot grant access, report payment success, or create pending state. | Local regression passed; real tampered-return rehearsal not recorded. |
-| Failed initial payment | The dashboard reports failure and blocks another purchase while unresolved. Recovery appears only for an actionable owned invoice; unpayable failures show management/support/stop. | Real provider flow unverified; retain required test. |
-| Failed renewal | The paid period and independent grants remain; recovery changes payment state without erasing their access. | Real provider flow unverified; retain required test. |
-| Authentication required | An SCA test follows the hosted invoice flow, completes authentication, receives the paid event, and restores the appropriate access. | Real provider flow unverified; retain required test. |
-| Change failed card | The recovered subscription actually charges the replacement card. Verify subscription-versus-customer default-payment-method precedence. | Real provider flow unverified; retain required test. |
-| First-party stop | Stop before initial finalization and again after a paid month. Confirm schedules/subscriptions stop, payable invoices cannot collect later, and access/reports remain. | Real provider flow unverified; retain required test. |
-| Stop failure / timeout | No false success. The durable stopping barrier prevents a new setup, and retry resolves the same provider state. | Real provider flow unverified; retain required test. |
+| Failed initial payment | A hosted failure before subscription creation grants no access. A failed owned invoice uses durable failure/recovery state and blocks duplicate purchase; recovery is offered only for an actionable invoice. | `3549471`: real insufficient-funds failure left no subscription or access. Successful retry in the same Checkout produced exactly one subscription, paid invoice, ledger entry, and verified cap. |
+| Failed renewal | The paid period and independent grants remain; recovery changes payment state without erasing their access. | `3549471`: real renewal decline produced durable `failed` state and retained the original paid invoice. The actual recovery route and hosted payment produced the second paid entry, cleared status, and preserved the cap. Independent-grant reversal combinations remain fixture coverage. |
+| Authentication required | An SCA test follows the hosted invoice flow, completes authentication, receives the paid event, and restores the appropriate access. | `3549471`: initial challenge failure/retry and off-session renewal SCA passed. The recovery route returned 200; completing hosted authentication produced the second paid entry and cleared `action_required`. |
+| Change failed card | The recovered subscription actually charges the replacement card. Verify subscription-versus-customer default-payment-method precedence. | `3549471`: paying the recovery invoice did not replace the subscription default. A deliberate portal update set the successful subscription override; advancing its clock then produced the automatic third USD 15 payment, three ledger entries, and unchanged original cap. |
+| First-party stop | Stop before initial finalization and again after a paid month. Confirm schedules/subscriptions stop, payable invoices cannot collect later, and access/reports remain. | `820862e` post-cutoff account: after owner approval, the exact subscription was canceled and actual cancel-route retry returned 200; zero payable invoices, unchanged ledger/access, cleared pending/stopping flags. Exact-account browser review confirmed stopped copy, full access through December 14, and three payments remaining. This proves approval-assisted paid stop; unattended stop and pre-finalization stop remain separate. |
+| Stop failure / timeout | No false success. The durable stopping barrier prevents a new setup, and retry resolves the same provider state. | Initial HTTP 503 was traced to the active Stripe rule requiring review for subscription cancellation by an agent key. After exact owner approval succeeded, retry returned 200 and cleared the barrier without changing access. This proves approval-required recovery, not a network-timeout rehearsal or unattended cancellation policy. |
 | Offers paused | Existing customers can manage, recover, or stop payment. New Checkout is refused and the pricing page is absent. | Local controls/rendering coverage; real provider servicing while paused not recorded. |
-| Portal | Invoice history and card updates work for the selected Managed Payments subscription and retained standard schedule flow. Managed Payments cancellation controls are disabled; no "Don't cancel subscription" or other reactivation route can remove the finite cap. Verify the actual hosted destination before changing client URL restrictions. FirstPass stop is authoritative; verify no hidden retention offer. | Browser reactivation fix verified; actual replacement-card charge and external Link controls unverified. |
+| Portal | Invoice history and card updates work for the selected Managed Payments subscription and retained standard schedule flow. Managed Payments cancellation controls are disabled; no "Don't cancel subscription" or other reactivation route can remove the finite cap. Verify the actual hosted destination before changing client URL restrictions. FirstPass stop is authoritative; verify no hidden retention offer. | Browser reactivation fix verified. `3549471` also verified subscription-default replacement and its subsequent automatic third payment. External Link order controls and any retained standard-schedule compatibility remain separate unverified cases. |
 | Removed or extended cap | An owned, resolved Managed Payments mandate is checked against fresh provider state. A removed or extended cancellation bound creates a durable operator alert and stops future collection; unpaid invoices close and paid access remains. An uncertain stop stays retryable. Explicit reconciliation detects missed events, reports violations in dry runs, and applies the same guard only with sandbox `--apply`. | Real removed-cap alert and approval-assisted cancellation passed; autonomous cancellation under intended runtime policy remains blocked/unverified. |
-| Duplicate / delayed events | Replays do not repeat setup, payments, or grants. A delayed paid event cannot revive a refunded/disputed invoice. | Ordinary and post-cancellation reconciliation replays passed; reversal ordering and delayed-cap provider rehearsal unverified. |
-| Uncertain remote outcome | A lost Checkout, cap-update, or schedule response never authorizes another purchase, including after idempotency retention expires. Recover the exact durable attempt, prove cancellation when required, or retain the barrier. | Real provider flow unverified; retain required test. |
-| Paid invoice absent locally | Another purchase is blocked until the provider payment has a durable ledger identity. | Real provider flow unverified; retain required test. |
-| Refund / dispute | A full reversal invalidates that invoice while retaining its identity and independent grants; partial refunds do not silently revoke all access. | Real provider flow unverified; retain required test. |
-| Account deletion | Cancellation/cleanup must finish before auth deletion. A failed cleanup leaves the account intact and offers retry. | Real provider flow unverified; retain required test. |
+| Duplicate / delayed events | Replays do not repeat setup, payments, or grants. A delayed paid event cannot revive a refunded/disputed invoice. | `3549471`: authentic paid and earlier SCA events were locally re-signed; both returned 200 without changing the paid ledger. `820862e`: missed completion/payment recovery and its repeat preserved one invoice and the same cap. Reversal replay ordering remains fixture-only coverage. |
+| Uncertain remote outcome | A lost Checkout, cap-update, or schedule response never authorizes another purchase, including after idempotency retention expires. Recover the exact durable attempt, prove cancellation when required, or retain the barrier. | `820862e` proves missed event delivery with the app offline. It does not simulate a lost Stripe create/update response or arbitrary provider outage; those remain unverified provider cases. |
+| Paid invoice absent locally | Another purchase is blocked until the provider payment has a durable ledger identity. | `820862e`: a paid provider invoice with zero local entries was recovered once. The same scenario did not attempt another purchase before recovery; that refusal remains local regression coverage. |
+| Refund | A full refund invalidates that invoice while retaining its identity and independent grants; partial refunds do not silently revoke all access. | Owner-deferred, not passed. The authorized partial-refund attempt returned 403 `more_permissions_required`; read-back found no refund. No alternate credential was used and no further refund action is authorized by this test record. |
+| Dispute | A disputed invoice retains its identity and ceases granting paid access without erasing independent grants. | `3549471`: real asynchronous test-card dispute was received through signed delivery; the sole invoice became disputed, paid access ended, four payments remained, and the cap stayed verified. This is backend evidence; independent-grant combinations remain fixture coverage. |
+| Account deletion | Cancellation/cleanup must finish before auth deletion. A failed cleanup leaves the account intact and offers retry. | `820862e`: actual Next form deleted the fresh post-cutoff, paid-and-approved-stopped account (303 to goodbye; Auth 404; billing cascade complete; old auth rejected). Terminal provider invoice/subscription audit records remained. Late owned paid replay returned 200 without recreating state. No study/exam rows existed in this fixture; populated-history deletion, pending-subscription deletion, and unattended cancellation are not established. |
 | Wrong mode/account/database | Mismatched keys, provider account, database binding, event mode, or origin fail before billing state changes. | Local guard tests pass; production remains disabled. |
 
 Record actual invoice dates and amounts. A successful schedule-creation response,
 portal URL, local fixture, or configuration preflight is not a substitute for
 these lifecycle observations.
+
+## Coherent mode-aware live release — not yet enabled
+
+The intentional hard live guard stays until the policy and hosted-runtime gates
+are cleared. This checklist specifies the later change; it does not authorize a
+test-mode fallback, bypass a pending approval, or turn on charging.
+
+1. Make the selected Managed Payments path consistently mode-aware in one reviewed
+   release. Cover the Checkout route guard, `startManagedCheckout`, created
+   customer/session validation, open-session recovery, and expired-session
+   reconciliation. Match every provider object's `livemode` to the bound mode;
+   do not simply delete the top-level refusal. The unused standard flow need not
+   gain live purchase support.
+2. Enable owned live completion coherently in the signed webhook path and the
+   independently configured recovery runtime. The webhook currently calls
+   `completeManagedCheckout` without its live-servicing opt-in. Preserve exact
+   customer/attempt/cycle/consent proof, cap verification before fulfillment,
+   event idempotency, and cleanup of uncertain outcomes.
+3. Add positive live-mode fixtures beside wrong-mode/account/origin refusals for
+   both Checkout and completion. Retain the immutable launch cutoff, founding
+   grant, fresh worker/monitor admission checks, exact remaining-payment consent,
+   and offers-off servicing behavior. Validate the complete integrated revision.
+4. With offers off, deploy and verify the intended runtime credential/policy,
+   signed webhook, independent scheduled worker/monitor, alerts, outage handling,
+   and capacity. A local standalone pass or successful hosted build does not close
+   these operational gates. Approval-assisted paid stop and its retry now passed;
+   prove unattended cancellation under the intended runtime policy and resumed
+   purchase behavior. Deletion after that approved stop now passed; retain the
+   separate pending-subscription and populated-history deletion cases. Owner
+   creation of the intended runtime credential is still pending.
+5. Close or explicitly revise the recorded product/human conditions, preserve the
+   owner-deferred refund status, and resolve remaining currency and Link-control
+   risks. Only then activate the reviewed live catalog, configure the immutable
+   future launch cutoff with a matching deployment setting, use the actual legal
+   effective date, and perform the specifically scoped production verification.
+
+Keep new offers paused throughout preparation. Existing purchase servicing must
+remain usable during an offer pause; successful readiness checks never set the
+offer flag by themselves.
 
 ## Primary references
 
