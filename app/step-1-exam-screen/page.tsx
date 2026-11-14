@@ -1,3 +1,4 @@
+import { billingLive } from '@/lib/billing/runtime';
 import Link from 'next/link';
 import { ExamPreview } from '@/components/site/ExamPreview';
 import { GuidePage, guideRow, guideTable, guideTd, guideTh, type GuideSection } from '@/components/site/Guide';
@@ -275,6 +276,7 @@ const sections: GuideSection[] = [
           <li>
             A study block on firstpass: 10 to 40 questions at exam pace, with every tool on this page.{' '}
             <Link href="/signup">An account is free</Link>.
+            {billingLive() && <> Full exam days require <Link href="/pricing">full access</Link>.</>}
           </li>
           <li>
             The USMLE&rsquo;s own <a href={USMLE_STEP1_MATERIALS}>Step 1 practice materials</a>. It

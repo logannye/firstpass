@@ -33,17 +33,12 @@ export const LEGAL = {
   liabilityCapUsd: 100,
   governingLaw: 'California',
   venue: 'San Francisco County, California',
-  // The paid plan, as the terms state it. Nothing is charged while `offered`
-  // is false: the terms and the privacy page describe the plan first, and the
-  // code that takes a payment comes after them
-  // (docs/superpowers/specs/2026-11-14-paid-plan-design.md). The day `offered`
-  // turns true, reread every sentence on both pages that says "not yet" or
-  // "when paid plans begin".
+  // The paid plan's terms. Runtime availability comes only from the server's
+  // BILLING_LIVE setting; these constants cannot enable a purchase.
   payments: {
-    offered: false,
     // US dollars for one month.
     priceUsd: 15,
-    // The payment after which nothing more is charged.
+    // The last automatic payment in one purchase cycle.
     paymentsToCap: 4,
     // Days of full access the last payment buys. The pages say "two years".
     paidUpDays: 730,

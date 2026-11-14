@@ -1,3 +1,4 @@
+import { billingLive } from '@/lib/billing/runtime';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
@@ -116,7 +117,7 @@ const sections: LegalSection[] = [
     title: 'Who else handles it',
     body: (
       <>
-        <p>Three companies process data for us so that firstpass can run. They act on our instructions.</p>
+        <p>{billingLive() ? 'Four' : 'Three'} companies process data for us so that firstpass can run. They act on our instructions.</p>
         <ul>
           <li>
             <strong>Supabase</strong> runs our sign-in service and database. Your account and practice
@@ -129,21 +130,31 @@ const sections: LegalSection[] = [
             <strong>Resend</strong> delivers the emails an account needs, such as the one for a
             password reset. It is given your email address and the email itself.
           </li>
+          {billingLive() && <li><strong>{LEGAL.payments.processor}</strong> processes payments for full access.</li>}
         </ul>
         <p>
           Two more carry the email you send us. <strong>ImprovMX</strong> forwards mail sent to{' '}
           <ContactEmail /> to our mailbox, and <strong>Google</strong> runs that mailbox, in Gmail.
           They are given what you write and the address you write from.
         </p>
-        <p>
-          firstpass takes no payment today. When paid plans begin, {LEGAL.payments.processor} will
-          take the payment on its own pages. It will be given your email address and your card
-          details, and we will never see or store a card number. We will keep a reference to
-          your {LEGAL.payments.processor} customer record, how many payments you have made, and the
-          date your access runs to. This page will name {LEGAL.payments.processor} among the companies
-          above before the first payment is taken.
-        </p>
-        <p>Beyond those five, we share personal information only in these cases:</p>
+        {billingLive() ? (
+          <p>
+            {LEGAL.payments.processor} takes payments on its own pages. It receives your email
+            address and card details. We never see or store a card number. We keep references to
+            your customer record, purchase cycles, invoices and their payment or refund status,
+            access grants, and the date your access runs to.
+          </p>
+        ) : (
+          <p>
+            firstpass takes no payment today. When paid plans begin, {LEGAL.payments.processor} will
+            take the payment on its own pages. It will be given your email address and your card
+            details, and we will never see or store a card number. We will keep references to your
+            customer record, purchase cycles, invoices and their payment or refund status, access
+            grants, and the date your access runs to. This page will name {LEGAL.payments.processor}
+            among the companies above before the first payment is taken.
+          </p>
+        )}
+        <p>Beyond those {billingLive() ? 'six' : 'five'}, we share personal information only in these cases:</p>
         <ul>
           <li>when the law requires it, for example in response to a valid court order;</li>
           <li>

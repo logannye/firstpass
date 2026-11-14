@@ -93,7 +93,7 @@ test('"no advertising, no analytics trackers" matches the dependencies and the p
   says(PRIVACY, /no advertising, no analytics trackers and no social media buttons/, 'no trackers');
   const pkg = JSON.parse(read('package.json'));
   assert.deepEqual(Object.keys(pkg.dependencies).sort(),
-    ['@supabase/ssr', '@supabase/supabase-js', 'next', 'react', 'react-dom'],
+    ['@supabase/ssr', '@supabase/supabase-js', 'next', 'react', 'react-dom', 'stripe'],
     'a runtime dependency was added: check whether the privacy policy must name it');
   const sources = (dir) => readdirSync(join(root, dir), { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? sources(join(dir, e.name)) : /\.(tsx?|html|js)$/.test(e.name) ? [join(dir, e.name)] : []);
@@ -130,14 +130,15 @@ test('"one cookie that lasts up to an hour" matches the reset cookie, the only o
 test('"three companies process data for us" names each one, and says what the email sender is given', () => {
   const who = PRIVACY.slice(PRIVACY.indexOf("id: 'who-handles-it'"), PRIVACY.indexOf("id: 'how-long'"));
   assert.notEqual(who, '', 'the "Who else handles it" section is no longer where this test reads it');
-  says(who, /Three companies process data for us so that firstpass can run\./, 'how many companies handle data');
+  says(who, /\{billingLive\(\) \? 'Four' : 'Three'\} companies process data for us so that firstpass can run\./, 'how many companies handle data');
+  assert.match(who, /billingLive\(\) && <li><strong>\{LEGAL\.payments\.processor\}<\/strong>/, 'Stripe is a processor only once billing is enabled');
   assert.deepEqual([...who.matchAll(/<strong>(\w+)<\/strong>/g)].map((m) => m[1]), ['Supabase', 'Vercel', 'Resend', 'ImprovMX', 'Google'],
     'the companies named under "Who else handles it" changed');
   says(who, /<strong>Resend<\/strong> delivers the emails an account needs, such as the one for a password reset\. It is given your email address and the email itself\./,
     'what the email sender does, and what it is given');
   says(who, /Two more carry the email you send us\. <strong>ImprovMX<\/strong> forwards mail sent to(\{' '\})? <ContactEmail \/> to our mailbox, and <strong>Google<\/strong> runs that mailbox, in Gmail\. They are given what you write and the address you write from\./,
     'who carries the mail a reader sends, and what they are given');
-  says(who, /Beyond those five, we share personal information only in these cases:/, 'the count before the exceptions');
+  says(who, /Beyond those \{billingLive\(\) \? 'six' : 'five'\}, we share personal information only in these cases:/, 'the count before the exceptions');
   // Supabase still writes the email. It no longer delivers it.
   assert.doesNotMatch(who.replace(/\s+/g, ' '), /also sends our account emails/, 'the page still says Supabase sends the email');
   says(PRIVACY, /Resend keeps its record of an email it has delivered for a limited period that it sets\./,
@@ -234,9 +235,9 @@ test('the paid plan\'s numbers are stated once, in lib/site/legal.ts', () => {
   assert.equal(fact('paidUpDays'), '730');
   assert.equal(fact('refundDays'), '14');
   assert.equal(fact('processor'), 'Stripe');
-  // Whether a paid plan can be bought today. The pages read it; the day it
-  // turns true, every sentence below that says "not yet" has to be reread.
-  assert.equal(fact('offered'), 'false');
+  // Runtime availability has one source, not a second boolean in legal facts.
+  assert.equal(fact('offered'), undefined);
+  for (const page of [PRIVACY, TERMS]) assert.match(page, /billingLive/);
 });
 
 test('the terms say what a paid plan costs, when it stops by itself, and how to stop it sooner', () => {
@@ -245,8 +246,9 @@ test('the terms say what a paid plan costs, when it stops by itself, and how to 
   says(paid, /title: 'Paid plans'/, 'the section title');
   says(paid, /No paid plan is offered yet\./, 'that nothing can be bought today');
   says(paid, /\$\{LEGAL\.payments\.priceUsd\} a month\. The \{PAYMENT_ORDINAL\} payment is the last\./, 'the price and the cap');
-  says(paid, /After it you have full access for two years from that payment, and you are never charged again\./, 'what the last payment buys');
+  says(paid, /After it you have full access for two years from that payment, with no further automatic payments\./, 'what the last payment buys');
   says(paid, /renews each month until then/, 'that it renews');
+  says(paid, /You may choose to buy again on the same terms\. That starts a new purchase, with its own payments, only if you ask for it\./, 'a new cycle requires a new purchase');
   says(paid, /Stop any time from the Manage payment link on your dashboard\. You keep full access to the end of the month you paid for\./,
     'how to stop, and what stopping leaves');
   says(paid, /refund any payment in full if you ask within \{LEGAL\.payments\.refundDays\} days/, 'the refund');
@@ -271,7 +273,7 @@ test('the privacy page says who will take payment and what firstpass will keep, 
     'who will take payment');
   says(who, /It will be given your email address and your card details, and we will never see or store a card number\./,
     'what the payment company is given');
-  says(who, /We will keep a reference to your \{LEGAL\.payments\.processor\} customer record, how many payments you have made, and the date your access runs to\./,
+  says(who, /We will keep references to your customer record, purchase cycles, invoices and their payment or refund status, access grants, and the date your access runs to\./,
     'what firstpass keeps about a payment');
   // The old sentence said firstpass asks for no payment details at all, which
   // stops being true the day a plan is sold. It is narrowed now.
