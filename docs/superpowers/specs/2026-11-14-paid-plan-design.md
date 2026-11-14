@@ -1,7 +1,11 @@
 # Charging for firstpass: what is free, what is paid, and the price
 
 **Date:** 2026-11-14
-**Status:** proposed. Not approved, and nothing here is built.
+**Status:** approved by Logan on 2026-11-14 ("Approve as written"), all ten decisions as
+Claude proposed them. Nothing here is built. The build follows
+`docs/superpowers/plans/2026-11-14-paid-plan.md`. Approval of the design is not approval
+to charge anyone: the switch stays off until the four conditions below are met and Logan
+says so.
 **Decided by Logan (2026-11-14):** he wants a student-friendly business model in which
 medical students pay a subscription, positioned to be attractive to first-year students
 studying for Step 1. He read a recommendation in conversation (sell the full test-day
