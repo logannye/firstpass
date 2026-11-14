@@ -1,0 +1,194 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import Stripe from 'stripe';
+import { runBillingPreflight, REQUIRED_BILLING_RPCS, REQUIRED_BILLING_EVENTS } from '../../lib/billing/preflight.ts';
+import { runCli } from '../../tools/billing-preflight.mjs';
+
+function fixture(mode = 'test') {
+  const live = mode === 'live';
+  const config = { mode, origin: 'https://billing.example.test', key: `sk_${mode}_private_fixture`,
+    accountId: 'acct_fixture', priceId: 'price_fixture', portalConfigurationId: 'bpc_fixture', webhookSecret: 'whsec_private_fixture' };
+  const state = {
+    account: { id: config.accountId, charges_enabled: true, details_submitted: true, capabilities: { card_payments: 'active' } },
+    price: { id: config.priceId, livemode: live, active: true, currency: 'usd', unit_amount: 1500,
+      type: 'recurring', recurring: { interval: 'month', interval_count: 1, usage_type: 'licensed' }, billing_scheme: 'per_unit', product: 'prod_fixture' },
+    product: { id: 'prod_fixture', livemode: live, active: true },
+    portal: { id: config.portalConfigurationId, livemode: live, active: true, is_default: false, features: {
+      subscription_cancel: { enabled: true, mode: 'immediately', proration_behavior: 'none' },
+      subscription_update: { enabled: false }, subscription_pause: { enabled: false },
+    } },
+    endpoints: [{ id: 'we_fixture', url: `${config.origin}/billing/events`, status: 'enabled', livemode: live,
+      api_version: '2026-10-28.endive', enabled_events: [...REQUIRED_BILLING_EVENTS] }],
+    binding: { mode, stripe_account_id: config.accountId },
+    health: { memberships: true, billing_events: true, billing_configuration: true,
+      rpcs: Object.fromEntries(REQUIRED_BILLING_RPCS.map(name => [name, true])) },
+  };
+  const calls = [];
+  const read = (name, fn) => async (...args) => { calls.push(name); return fn(...args); };
+  const stripe = {
+    accounts: { retrieveCurrent: read('account.read', () => state.account) },
+    prices: { retrieve: read('price.read', () => state.price) },
+    products: { retrieve: read('product.read', () => state.product) },
+    billingPortal: { configurations: { retrieve: read('portal.read', () => state.portal) } },
+    webhookEndpoints: { list() { calls.push('webhooks.list'); return (async function* () { yield* state.endpoints; })(); } },
+  };
+  const db = {
+    from(table) {
+      assert.equal(table, 'billing_configuration');
+      calls.push('binding.read');
+      return { select() { return this; }, eq(name, value) { assert.equal(name, 'id'); assert.equal(value, true); return this; },
+        async maybeSingle() { return { data: state.binding, error: null }; } };
+    },
+    async rpc(name) { assert.equal(name, 'billing_schema_health'); calls.push('schema.read'); return { data: state.health, error: null }; },
+  };
+  return { config, state, stripe, db, calls };
+}
+const failed = (result, name) => result.checks.some(check => check.name === name && check.status === 'fail');
+
+test('test and live preflight use reads only and retain the manual verification limits', async () => {
+  for (const mode of ['test', 'live']) {
+    const f = fixture(mode);
+    const result = await runBillingPreflight(f.stripe, f.db, f.config);
+    assert.equal(result.passed, true);
+    assert.ok(result.checks.some(check => check.name === 'portal_retention_settings' && check.status === 'manual'));
+    assert.ok(result.checks.some(check => check.name === 'webhook_secret_delivery' && check.status === 'manual'));
+    assert.ok(f.calls.every(call => call.endsWith('.read') || call === 'webhooks.list'));
+    assert.equal(result.counts.fail, 0);
+    assert.equal(result.counts.manual, 2);
+  }
+});
+
+test('wrong account stops subsequent inspection and invalid configuration performs no reads', async () => {
+  const wrong = fixture(); wrong.state.account.id = 'acct_other';
+  assert.equal(failed(await runBillingPreflight(wrong.stripe, wrong.db, wrong.config), 'account_identity'), true);
+  assert.deepEqual(wrong.calls, ['account.read']);
+  for (const patch of [{ mode: 'disabled' }, { key: 'sk_live_private_fixture' }, { webhookSecret: '' }, { origin: 'https://billing.example.test/unexpected' }]) {
+    const f = fixture();
+    assert.equal(failed(await runBillingPreflight(f.stripe, f.db, { ...f.config, ...patch }), 'configuration'), true);
+    assert.deepEqual(f.calls, []);
+  }
+});
+
+test('live readiness fails closed; unavailable capability status is reported as manual', async () => {
+  for (const patch of [{ charges_enabled: false }, { details_submitted: false }]) {
+    const f = fixture('live'); Object.assign(f.state.account, patch);
+    assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'account_ready'), true);
+  }
+  const inactive = fixture('live'); inactive.state.account.capabilities.card_payments = 'inactive';
+  assert.equal(failed(await runBillingPreflight(inactive.stripe, inactive.db, inactive.config), 'card_payments'), true);
+  const unknown = fixture('live'); delete unknown.state.account.capabilities;
+  const result = await runBillingPreflight(unknown.stripe, unknown.db, unknown.config);
+  assert.equal(result.passed, true);
+  assert.ok(result.checks.some(check => check.name === 'card_payments' && check.status === 'manual'));
+});
+
+test('price mode, amount, cadence and active product must match the offer', async () => {
+  for (const patch of [{ livemode: true }, { active: false }, { currency: 'eur' }, { unit_amount: 1400 },
+    { recurring: { interval: 'year', interval_count: 1, usage_type: 'licensed' } },
+    { recurring: { interval: 'month', interval_count: 2, usage_type: 'licensed' } },
+    { recurring: { interval: 'month', interval_count: 1, usage_type: 'metered' } }, { billing_scheme: 'tiered' }]) {
+    const f = fixture(); Object.assign(f.state.price, patch);
+    assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'price'), true);
+  }
+  for (const patch of [{ livemode: true }, { active: false }, { deleted: true }]) {
+    const f = fixture(); Object.assign(f.state.product, patch);
+    assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'product'), true);
+  }
+});
+
+test('portal must allow immediate cancellation without proration, changes or pause', async () => {
+  for (const mutate of [p => p.livemode = true, p => p.active = false, p => p.is_default = true,
+    p => p.features.subscription_cancel.enabled = false, p => p.features.subscription_cancel.mode = 'at_period_end',
+    p => p.features.subscription_cancel.proration_behavior = 'create_prorations',
+    p => p.features.subscription_update.enabled = true, p => p.features.subscription_pause.enabled = true]) {
+    const f = fixture(); mutate(f.state.portal);
+    assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'portal'), true);
+  }
+});
+
+test('webhook must have the exact URL, mode, API version and complete event coverage', async () => {
+  for (const patch of [{ url: 'https://other.example.test/billing/events' }, { status: 'disabled' },
+    { livemode: true }, { api_version: null }, { api_version: '2025-01-01' }, { enabled_events: ['invoice.paid'] }]) {
+    const f = fixture(); Object.assign(f.state.endpoints[0], patch);
+    assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'webhook'), true);
+  }
+  const duplicate = fixture(); duplicate.state.endpoints.push({ ...duplicate.state.endpoints[0], id: 'we_second' });
+  assert.equal(failed(await runBillingPreflight(duplicate.stripe, duplicate.db, duplicate.config), 'webhook'), true);
+  const all = fixture(); all.state.endpoints[0].enabled_events = ['*'];
+  assert.equal((await runBillingPreflight(all.stripe, all.db, all.config)).passed, true);
+});
+
+test('missing or mismatched database binding and every missing RPC refuse a technical pass', async () => {
+  for (const binding of [null, { mode: 'live', stripe_account_id: 'acct_fixture' }, { mode: 'test', stripe_account_id: 'acct_other' }]) {
+    const f = fixture(); f.state.binding = binding;
+    assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'database_binding'), true);
+  }
+  for (const name of REQUIRED_BILLING_RPCS) {
+    const f = fixture(); f.state.health.rpcs[name] = false;
+    assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'database_schema'), true, name);
+  }
+  const absent = fixture(); delete absent.state.health.billing_configuration;
+  assert.equal(failed(await runBillingPreflight(absent.stripe, absent.db, absent.config), 'database_schema'), true);
+});
+
+test('provider and database failures reveal neither raw messages nor identifiers', async () => {
+  const f = fixture();
+  f.stripe.prices.retrieve = async () => { throw new Error('sk_test_private_fixture https://secret.example.test student@example.edu'); };
+  f.db.rpc = async () => ({ error: new Error('private_database_hostname') });
+  const result = await runBillingPreflight(f.stripe, f.db, f.config);
+  assert.equal(result.passed, false);
+  assert.equal(failed(result, 'price'), true);
+  assert.equal(failed(result, 'database_schema'), true);
+  assert.doesNotMatch(JSON.stringify(result), /private|example|acct_|price_|whsec_|https:/);
+});
+
+test('CLI emits only technical check results and uses nonzero status for failures', async () => {
+  const f = fixture(); const output = [];
+  const deps = { createServices: async () => f, write: value => output.push(value) };
+  assert.equal(await runCli([], deps), 0);
+  assert.equal(JSON.parse(output[0]).passed, true);
+  assert.doesNotMatch(output[0], /sk_test|whsec_|acct_|example|https:/);
+  f.state.binding = null;
+  assert.equal(await runCli([], deps), 1);
+  assert.equal(JSON.parse(output[1]).passed, false);
+});
+
+test('CLI refuses mutation flags before service creation and redacts startup errors', async () => {
+  let created = false; const output = [];
+  const deps = { createServices: async () => { created = true; throw new Error('sk_live_secret'); }, write: value => output.push(value) };
+  assert.equal(await runCli(['--apply'], deps), 1);
+  assert.equal(created, false);
+  assert.equal(await runCli([], deps), 1);
+  assert.equal(created, true);
+  assert.doesNotMatch(output.join(''), /sk_live_secret/);
+});
+
+test('the installed Stripe SDK makes only GET requests and follows webhook pagination', async () => {
+  const f = fixture(); const requests = [];
+  const stripe = new Stripe(f.config.key, {
+    apiVersion: '2026-10-28.endive', maxNetworkRetries: 0,
+    httpClient: Stripe.createFetchHttpClient(async (input, options) => {
+      const url = new URL(input);
+      requests.push({ path: url.pathname, method: options.method, after: url.searchParams.get('starting_after') });
+      assert.equal(options.method, 'GET');
+      const objects = {
+        '/v1/account': f.state.account,
+        '/v1/prices/price_fixture': f.state.price,
+        '/v1/products/prod_fixture': f.state.product,
+        '/v1/billing_portal/configurations/bpc_fixture': f.state.portal,
+      };
+      let body = objects[url.pathname];
+      if (url.pathname === '/v1/webhook_endpoints') {
+        body = { object: 'list', url: '/v1/webhook_endpoints',
+          data: url.searchParams.has('starting_after') ? f.state.endpoints : [{ ...f.state.endpoints[0], id: 'we_old', url: 'https://old.example.test/billing/events' }],
+          has_more: !url.searchParams.has('starting_after') };
+      }
+      assert.ok(body, 'unexpected provider operation');
+      return Response.json(body);
+    }),
+  });
+  const result = await runBillingPreflight(stripe, f.db, f.config);
+  assert.equal(result.passed, true);
+  assert.equal(requests.length, 6);
+  assert.deepEqual(requests.filter(request => request.path === '/v1/webhook_endpoints').map(request => request.after), [null, 'we_old']);
+});
