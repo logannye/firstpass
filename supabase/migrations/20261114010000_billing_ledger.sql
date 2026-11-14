@@ -206,6 +206,10 @@ begin
   if target.deleting then
     raise exception 'account deletion is in progress' using errcode = 'P0001';
   end if;
+  if p_attempt is not null and target.checkout_attempt = p_attempt
+     and target.checkout_expires_at is null and target.stripe_subscription_id is not null then
+    return to_jsonb(target);
+  end if;
   if p_attempt is null or target.checkout_attempt is distinct from p_attempt
      or target.checkout_expires_at is null or target.checkout_expires_at <= clock_timestamp() then
     raise exception 'checkout reservation changed or expired' using errcode = 'P0001';

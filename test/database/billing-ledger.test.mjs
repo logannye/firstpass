@@ -178,11 +178,13 @@ test('a pending checkout blocks deletion, and provider setup extends a near-expi
     select checkout_expires_at > clock_timestamp() + interval '4 minutes' from memberships where user_id = '${owner}';
     select public.link_billing_provider('${owner}', 'cus-test', 'sub-test', (select checkout_attempt from memberships where user_id = '${owner}'));
     select public.link_billing_provider('${owner}', 'cus-test', 'sub-test', (select checkout_attempt from memberships where user_id = '${owner}'));
+    select public.begin_billing_setup('${owner}', (select checkout_attempt from memberships where user_id = '${owner}'));
     select public.mark_billing_deleting('${owner}'); rollback;`).split('\n');
   assert.equal(JSON.parse(rows[1]).version, 2);
   assert.equal(rows[2], 't');
   assert.deepEqual(JSON.parse(rows[3]), JSON.parse(rows[4]), 'completion delivery is idempotent after its lease clears');
-  assert.equal(JSON.parse(rows[5]).deleting, true);
+  assert.deepEqual(JSON.parse(rows[4]), JSON.parse(rows[5]), 'a completed setup retry returns its existing subscription');
+  assert.equal(JSON.parse(rows[6]).deleting, true);
 });
 
 test('expired checkout setup is refused and no longer blocks deletion', { skip }, () => {
