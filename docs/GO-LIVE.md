@@ -47,11 +47,15 @@ and the Managed Payments setup steps marked Complete. A read-only API check usin
 the separately saved restricted live key then verified the same account, charges
 and payouts enabled, details submitted, and active card-payment capability. The
 credential remains in a private ignored local file; it has not been deployed.
-The unattended cancellation policy still needs its sandbox rehearsal. The approved
+The separate sandbox application key subsequently passed unattended active-account
+deletion and protective cancellation, with no approval requests. The live runtime
+and hosted operation remain separate checks. The approved
 paid design also requires physician review of served questions, explanations,
-renewal/refund legal review, and name clearance. No completed review or clearance
-has been recorded, and explanations are not implemented. Do not silently waive
-these conditions or restart the paused question-bank batch to fill them.
+renewal/refund legal review, and name clearance. The owner subsequently confirmed
+the reviews are completed and will provide details. Record physician, legal,
+and name-clearance completion as owner-confirmed, with dates/scope/version details
+pending. Explanation content and display are still not implemented; the approved
+text's location has been requested. Do not restart the paused question-bank batch.
 
 The remaining payment scenarios, runtime approval policy, hosted webhook,
 monitoring/reconciliation, and initial-cap recovery must be completed or explicitly
@@ -64,8 +68,13 @@ The independent recovery worker, provider-read monitor, and database purchase
 circuit breaker are now implemented for review. Their cron/runtime configuration
 has not been deployed. Migration `20261114110000` denies new purchases unless both
 services have fresh, complete, healthy evidence; it preserves existing access and
-servicing. Hosted delivery, unattended cancellation, alert transport, and capacity
-rehearsal remain open. See [BILLING_MONITOR.md](BILLING_MONITOR.md).
+servicing. Migration `20261114120000` additionally keeps admission paused for
+unacknowledged incidents even after automatic cancellation succeeds. The preserved
+sandbox incident correctly blocked new purchases; scoped operator review followed
+by fresh worker and monitor passes restored health without changing earned access.
+Hosted delivery, live runtime
+verification, alert transport, and capacity rehearsal remain open. See
+[BILLING_MONITOR.md](BILLING_MONITOR.md) and [BILLING_INCIDENTS.md](BILLING_INCIDENTS.md).
 
 Production migration and merge order, founding-cohort handling, and final
 activation checks are recorded in [BILLING.md](BILLING.md#production-release-sequence).

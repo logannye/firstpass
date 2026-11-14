@@ -1,0 +1,169 @@
+{
+  "phase": "separate_sandbox_runtime_credential",
+  "sourceHeadAtPreparation": "767e108",
+  "applicationBuildRevision": "820862e",
+  "environment": "stripe_sandbox_and_loopback_supabase",
+  "credentialPreparation": {
+    "ownerCreatedThroughReviewedUi": true,
+    "ordinaryApplicationCredential": true,
+    "restrictedTestModeKeyVerified": true,
+    "distinctFromEarlierAgentKey": true,
+    "intendedSandboxAccountVerified": true,
+    "privateFileMode": "0600",
+    "selectedReadPermissions": 9,
+    "selectedWritePermissions": 5,
+    "readOnlyResourceChecksPassed": 15,
+    "immutableDatabaseAccountBindingPassed": true,
+    "localRuntimeProcessSelectedNewCredential": true,
+    "localWebhookSecretMatched": true,
+    "originalEnvironmentFileUnchanged": true,
+    "actualWorkerAndMonitorInitiallyHealthy": true,
+    "approvalPolicyChanged": false
+  },
+  "activePaidAccountDeletion": {
+    "status": "passed_without_owner_approval",
+    "freshPostCutoffAccountRequired": true,
+    "freshPostCutoffAccountConfirmed": true,
+    "checkoutHttpStatus": 200,
+    "baseline": {
+      "activeSubscriptions": 1,
+      "paidUsd15Invoices": 1,
+      "paidLedgerEntries": 1,
+      "grants": 0,
+      "finiteCapVerified": true,
+      "pendingCapClaim": false,
+      "accessFull": true,
+      "accessUntil": "2026-12-14T21:42:32.000Z",
+      "paymentsLeft": 3
+    },
+    "observedOutcome": {
+      "applicationFormHttpStatus": 303,
+      "redirect": "/goodbye",
+      "automaticProviderCancellationAndCleanupCompleted": true,
+      "authAdminReadStatus": 404,
+      "scopedLocalBillingRowsAbsent": true,
+      "paidProviderInvoiceRetained": true,
+      "oldTokenRejected": true,
+      "oldCookieDashboardStatus": 307,
+      "oldCookieDashboardRedirect": "/login",
+      "locallyResignedAuthenticPaidEventHttpStatus": 200,
+      "lateEventRecreatedAccountOrRows": false,
+      "newApprovalRequests": 0,
+      "pendingApprovals": 0,
+      "fallbackWriteCredentialUsed": false,
+      "administratorApprovalUsed": false,
+      "payableInvoicesRemaining": 0
+    },
+    "paidDashboardObservedBeforeDeletion": true
+  },
+  "removedCapEmergencyCancellation": {
+    "status": "financial_guard_passed_without_owner_approval",
+    "freshPostCutoffAccountRequired": true,
+    "freshPostCutoffAccountConfirmed": true,
+    "checkoutHttpStatus": 200,
+    "observedOutcome": {
+      "webhookListenerAndChildStoppedBeforeMutation": true,
+      "onlyOwnedFiniteCapRemoved": true,
+      "activeUncappedStateObserved": true,
+      "standaloneWorker": {
+        "inspected": 6,
+        "verified": 5,
+        "closed": 1,
+        "failed": 0
+      },
+      "subscriptionCanceledAutomatically": true,
+      "payableInvoicesRemaining": 0,
+      "ledgerUnchanged": true,
+      "earnedAccessUnchanged": true,
+      "durableCapViolationMarkerRetained": true,
+      "unacknowledgedIncidentAlertRetained": true,
+      "newApprovalRequests": 0,
+      "pendingApprovals": 0,
+      "fallbackWriteCredentialUsed": false,
+      "administratorApprovalUsed": false,
+      "uiOrReplayRecoveryUsed": false
+    },
+    "paymentCompleted": true,
+    "paidDashboardObserved": true
+  },
+  "unattendedSandboxCancellationProven": true,
+  "allPlannedSandboxRuntimeCasesPassed": true,
+  "hostedEdgeScheduleRehearsed": false,
+  "hostedVercelMonitorRehearsed": false,
+  "liveCredentialCancellationProven": false,
+  "productionPurchasesEnabled": false,
+  "incidentAdmissionRegression": {
+    "originalMigration": "20261114110000",
+    "originalMonitorIncorrectlyHealthy": true,
+    "originalPurchaseHealthIncorrectlyHealthy": true,
+    "fixMigration": "20261114120000",
+    "privateLocalCheckpointValidated": true,
+    "fixAppliedOnlyToLocalSupabase": true,
+    "actualIncidentRemainedUnacknowledged": true,
+    "actualPurchaseHealth": {
+      "healthy": false,
+      "reason": "known_incident"
+    },
+    "assertionDenied": true,
+    "reservationDenied": true,
+    "membershipStateAndAuthUnchanged": true,
+    "jobAndExistingAlertFieldsUnchanged": true,
+    "providerMutationsDuringFixValidation": 0,
+    "operatorAcknowledgmentsDuringFixValidation": 0,
+    "onlineCachedAdmissionUpgradePassed": true,
+    "publicFunctionOidsPreserved": true,
+    "databaseTestsPassed": 90,
+    "preflightTestsPassed": 15,
+    "typeCheckPassed": true,
+    "unacknowledgedGlobalAlertsAtFixValidation": 2
+  },
+  "authorizedSandboxOperatorReview": {
+    "scope": "exact_two_intentional_sandbox_cap_removal_incidents",
+    "sourceBoundary": {
+      "applicationBuildRevision": "820862e",
+      "localDatabaseMigration": "20261114120000"
+    },
+    "freshOwnedTerminalProviderAndLocalProofs": 2,
+    "acknowledgedAt": "2026-11-14T21:58:31.993Z",
+    "acknowledgedAlerts": 2,
+    "scopedRpcUsed": true,
+    "operatorIdentityAndHonestReviewReasonsRecorded": true,
+    "healthAfterAcknowledgmentOnly": {
+      "reason": "worker_unhealthy",
+      "healthy": false
+    },
+    "recoveredAt": "2026-11-14T21:58:42.515Z",
+    "worker": {
+      "passed": true,
+      "apply": true,
+      "coverageComplete": true,
+      "counts": {
+        "inspected": 5,
+        "verified": 5,
+        "closed": 0,
+        "pending": 0,
+        "failed": 0,
+        "manualReview": 0
+      }
+    },
+    "monitor": {
+      "passed": true,
+      "busy": false,
+      "coverageComplete": true,
+      "inspected": 5
+    },
+    "healthAfterFreshObservations": {
+      "reason": null,
+      "healthy": true
+    },
+    "unreviewedAlertsRemaining": 0,
+    "providerWriteAttempts": 0,
+    "ledgerAndAccessUnchanged": true,
+    "incidentFlagsPreserved": true,
+    "alertRowsAndAcknowledgmentsPreserved": true,
+    "heartbeatOverrideUsed": false,
+    "incidentDeletionUsed": false,
+    "productionChanged": false,
+    "approvalPolicyChanged": false
+  }
+}

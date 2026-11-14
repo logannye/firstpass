@@ -67,13 +67,16 @@ test('Managed Payments preflight requires the confirmed inclusive price and exac
   f.state.portal.features.subscription_cancel.enabled = false;
   f.state.health.billing_managed_mandates = true;
   f.state.health.billing_cap_jobs = true; f.state.health.billing_cap_worker_health = true;
-  f.state.health.billing_cap_monitor_health = true;
+  f.state.health.billing_cap_monitor_health = true; f.state.health.billing_incident_review = true;
   f.state.health.managed_cap_alerts = true;
   f.state.price.tax_behavior = 'inclusive'; f.state.product.tax_code = 'txcd_20060058';
   Object.assign(f.state.health.rpcs, Object.fromEntries(MANAGED_BILLING_RPCS.map(name => [name, true])));
   const result = await runBillingPreflight(f.stripe, f.db, f.config);
   assert.equal(result.passed, true); assert.equal(result.counts.manual, 11);
   assert.ok(result.checks.some(c => c.name === 'managed_payments_activation' && c.status === 'manual'));
+  f.state.health.billing_incident_review = false;
+  assert.equal(failed(await runBillingPreflight(f.stripe,f.db,f.config),'database_schema'),true);
+  f.state.health.billing_incident_review = true;
   f.state.purchaseHealth.healthy=false;assert.equal(failed(await runBillingPreflight(f.stripe,f.db,f.config),'recovery_health'),true);f.state.purchaseHealth.healthy=true;
   f.state.price.tax_behavior = 'exclusive';
   assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'managed_price_tax_inclusive'), true);

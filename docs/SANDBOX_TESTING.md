@@ -77,8 +77,19 @@ Subsequent evidence is recorded in
   invoice/subscription audit records remained in terminal state. A late owned
   paid-event replay returned 200 and recreated nothing. This account had no study
   or exam rows, so this does not prove populated practice-history deletion or
-  deletion while a subscription is pending. Unattended cancellation remains open;
-  owner creation of the intended runtime credential is still pending.
+  deletion while a subscription is pending.
+- With the new ordinary restricted application-runtime key, two fresh post-cutoff
+  purchases passed unattended active-account deletion and protective cancellation
+  after deliberate cap removal. Neither created an approval request. The existing
+  agent key and approval rule were preserved. These are local sandbox results;
+  live runtime policy and hosted scheduling remain separate gates.
+- The cap-removal test exposed an admission defect after automatic cancellation.
+  Migration120 now blocks on the preserved unacknowledged incident. Scoped review
+  of the two intentional test incidents alone left admission blocked; a subsequent
+  real worker pass (five verified, zero failed) and independent monitor (five
+  inspected, complete) restored health, with zero attempted Stripe mutations and
+  no change to ledger, access, or incident flags. The migration120 source freeze
+  passed 918 unit and 90 PostgreSQL tests, type checking, and the production build.
 - The live account's charge capability and inactive draft catalog are separately
   recorded in that evidence file. Neither activates application purchases; the
   intentional live Checkout guard remains in place.
@@ -241,10 +252,10 @@ test-mode fallback, bypass a pending approval, or turn on charging.
    signed webhook, independent scheduled worker/monitor, alerts, outage handling,
    and capacity. A local standalone pass or successful hosted build does not close
    these operational gates. Approval-assisted paid stop and its retry now passed;
-   prove unattended cancellation under the intended runtime policy and resumed
-   purchase behavior. Deletion after that approved stop now passed; retain the
-   separate pending-subscription and populated-history deletion cases. Owner
-   creation of the intended runtime credential is still pending.
+   unattended cancellation then passed under the separate sandbox application
+   runtime key. Verify the corresponding live policy and resumed purchase behavior.
+   Deletion after an approved stop and deletion with an active paid subscription
+   passed; retain the separate pending-subscription and populated-history cases.
 5. Close or explicitly revise the recorded product/human conditions, preserve the
    owner-deferred refund status, and resolve remaining currency and Link-control
    risks. Only then activate the reviewed live catalog, configure the immutable

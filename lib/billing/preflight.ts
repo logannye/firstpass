@@ -25,7 +25,7 @@ export const REQUIRED_BILLING_EVENTS = [
 export const MANAGED_BILLING_RPCS = ['link_billing_managed_checkout', 'prepare_billing_managed_checkout', 'abandon_billing_managed_checkout',
   'claim_billing_managed_cap', 'resolve_billing_managed_cap', 'claim_billing_cap_jobs', 'check_billing_cap_lease', 'mark_billing_cap_violation',
   'finish_billing_cap_job', 'record_billing_cap_worker_run', 'begin_billing_cap_monitor', 'finish_billing_cap_monitor',
-  'assert_billing_purchase_health', 'billing_purchase_health'] as const;
+  'assert_billing_purchase_health', 'billing_purchase_health', 'acknowledge_billing_alert'] as const;
 export const REQUIRED_BILLING_RPCS = [
   'ensure_billing_membership', 'commit_billing_state', 'reserve_billing_checkout',
   'link_billing_provider', 'begin_billing_setup', 'mark_billing_deleting',
@@ -148,7 +148,7 @@ async function inspectSchema(db: any, config: PreflightConfig): Promise<Check> {
       data?.billing_configuration === true && data?.billing_alerts === true && data?.payment_status === true && data?.billing_launch === true &&
       REQUIRED_BILLING_RPCS.every(name => data?.rpcs?.[name] === true) &&
       (config.integration !== 'managed_payments' || (data?.billing_managed_mandates === true && data?.managed_cap_alerts === true &&
-        data?.billing_cap_jobs === true && data?.billing_cap_worker_health === true && data?.billing_cap_monitor_health === true &&
+        data?.billing_cap_jobs === true && data?.billing_cap_worker_health === true && data?.billing_cap_monitor_health === true && data?.billing_incident_review === true &&
         MANAGED_BILLING_RPCS.every(name => data?.rpcs?.[name] === true))));
   } catch { return check('database_schema', false); }
 }

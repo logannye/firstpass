@@ -200,14 +200,36 @@ The key was never missing; a blank separate runtime-file template is not evidenc
 that `.env.local` lacks its functioning development credential. No approval rule
 or key permission was changed.
 
+The owner then created a separate restricted key for the application's own
+runtime, leaving the agent key and its rule unchanged. With this credential,
+two fresh post-cutoff sandbox purchases passed unattended cancellation: active
+paid-account deletion and standalone-worker cancellation after deliberate cap
+removal. Both produced zero new approval requests. The first erased the local
+account safely; the second retained its paid access and durable incident. These
+are sandbox runtime results, not a live-account cancellation or hosted-scheduler
+rehearsal.
+
+The second test exposed a purchase-admission defect: a closed job could let sales
+resume despite its unacknowledged incident. Migration `20261114120000` fixes the
+shared health predicate and adds an audited, scoped operator acknowledgment.
+The preserved real incident denied health, assertion, and reservation with
+`known_incident`. After fresh provider review, only the two intentional sandbox
+incidents were acknowledged through the scoped RPC. Acknowledgment alone kept
+admission blocked; a real worker pass and independent monitor then restored
+health without any Stripe mutation or change to earned access. No heartbeat or
+health value was manually cleared.
+See [BILLING_INCIDENTS.md](BILLING_INCIDENTS.md) for the review procedure.
+
 ## Local checks without production services
 
-Final local verification passed 873 unit tests, 48 SQL tests, and the build after
-the cap-guard and runtime-policy changes. The [results](SANDBOX_RESULTS.md) record
-the uncommitted revision boundary and evidence. Configuration preflight remains
-incomplete: 11 checks pass, the public webhook-endpoint check fails, and eight
-manual items remain. Proven local signed delivery does not establish a configured
-public endpoint or unattended cancellation policy.
+The migration120 source freeze passed 918 unit tests, 90 PostgreSQL tests,
+TypeScript, and the production build. The incident tests cover an upgrade on an
+already-connected database session and preserve the existing public function
+identities. [Revision-labeled evidence](SANDBOX_E2E_2026_11_14.md) separates this
+validation from earlier provider runs. The earlier preflight result (11 pass,
+one fail, eight manual) is historical; the final deployed configuration still
+needs a fresh preflight. Local signed delivery and unattended sandbox cancellation
+do not establish hosted webhook and worker readiness.
 
 ```sh
 npm test
@@ -244,14 +266,14 @@ when validating. `--apply` performs writes. No production grants have been appli
 
 ## Release evidence still required
 
-Review the legal wording and use its actual effective date. No legal review is
-claimed. Review all ordered migrations, run the isolated database checks, and
+Use the actual legal effective date and record the owner-confirmed legal review's
+scope and wording version when provided. Review all ordered migrations and
 complete the real sandbox scenarios. Verify the chosen Managed Payments setup,
 finite cap under delayed events, tax-inclusive totals, and provider configuration
 before treating the integration as ready for live sales.
 The content review, founding access, and other launch conditions from the paid
-plan still apply. Keep production charging off until those conditions are met
-and the owner explicitly authorizes enablement.
+plan still apply. The owner has authorized enablement once ready; keep production
+charging off until those conditions are met.
 
 
 ## Readiness checks added after the sandbox checkpoint
@@ -296,7 +318,8 @@ history, provider account, and environment names before acting.
    provider servicing are disabled: `20261114010000` (exam cutoff from #62),
    then `20261114020000`, `20261114030000`, `20261114040000`,
    `20261114050000`, `20261114060000`, `20261114070000`, `20261114080000`,
-   `20261114090000`, `20261114100000`, and `20261114110000`. Do not skip the independent #62
+   `20261114090000`, `20261114100000`, `20261114110000`, and
+   `20261114120000`. Do not skip the independent #62
    migration merely because it is absent from the current #64 branch.
 3. Merge #60/#61/#62, then retarget #63 and #64 to the appropriate merged base
    and merge in order. Preserve ancestry, or explicitly rebase stacked branches
@@ -357,17 +380,21 @@ The November 14 setup check observed the correct Stripe live account connected
 and Managed Payments setup steps marked Complete. A read-only API check using the
 separate restricted live key verified account identity, `charges_enabled=true`,
 `payouts_enabled=true`, `details_submitted=true`, and active card payments. The key
-is stored privately outside Git and is not deployed. The unattended cancellation
-policy has not yet passed its sandbox rehearsal. Account activation does not
+is stored privately outside Git and is not deployed. The separate sandbox runtime
+key passed unattended active-account deletion and protective cancellation with no
+approval requests. The live policy and hosted runtime still need verification.
+Account activation does not
 establish application payment readiness. Do not substitute the standard integration
 for the selected merchant-of-record model.
 
 The original paid design requires physician review of all served questions,
-answer explanations, renewal/refund legal review, and name clearance. No completed
-human review/clearance is recorded; explanations remain absent. The owner is
-being asked for the status of those prerequisites. Correcting factual public
-copy is not legal review, and broad launch authorization is not a waiver of the
-conditions. Question-bank batch 5 remains paused.
+answer explanations, renewal/refund legal review, and name clearance. On November
+14 the owner confirmed, “Reviews completed; I’ll provide details.” Record the
+physician, legal, and name-clearance reviews as owner-confirmed; their dates,
+scope, and reviewed versions are awaiting the promised details. Explanation
+content and display are still absent from this codebase, and the owner has been
+asked for the approved text's location. This is an implementation gap distinct
+from the completed reviews. Question-bank batch 5 remains paused.
 
 The public terms now state the tax-inclusive USD 15 price and fixed 730-day
 entitlement, distinguish unfinished purchases from new cycles, and retain all
