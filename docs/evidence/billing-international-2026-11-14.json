@@ -1,0 +1,99 @@
+{
+  "scope": "local sandbox only",
+  "testedRevision": "45c7f4c708b2404e228ca1dbeefdf9ac5583cb9a",
+  "integration": "Managed Payments hosted subscription Checkout",
+  "initialPayment": {
+    "result": "passed",
+    "checkoutCount": 1,
+    "subscriptionCount": 1,
+    "paidInvoiceCount": 1,
+    "ledgerInvoiceCount": 1,
+    "browser": {
+      "presentedCurrency": "eur",
+      "presentedTotalMinor": 1415,
+      "includedVatMinor": 236,
+      "displayedEurPerUsd": "0.9434",
+      "billingCountry": "France",
+      "linkAccountCreated": false
+    },
+    "providerInvoice": {
+      "currency": "usd",
+      "totalMinor": 1500,
+      "paidMinor": 1500,
+      "includedTaxMinor": 250,
+      "taxBehavior": "inclusive"
+    },
+    "paymentIntent": {
+      "currency": "usd",
+      "amount": 1500,
+      "received": 1500,
+      "status": "succeeded",
+      "presentment": {
+        "presentment_amount": 1415,
+        "presentment_currency": "eur"
+      }
+    },
+    "charge": {
+      "currency": "usd",
+      "amount": 1500,
+      "paid": true,
+      "refunded": 0,
+      "presentment": {
+        "presentment_amount": 1415,
+        "presentment_currency": "eur"
+      }
+    },
+    "capVerifiedBeforeStop": true,
+    "originalFiniteCancelAt": "2027-03-14T22:41:19Z",
+    "productionAmountAndCapValidatorsPassed": true,
+    "earnedAccessUntil": "2026-12-14T22:41:19.000Z",
+    "paymentsLeft": 3
+  },
+  "optionalRenewal": {
+    "result": "not_verified",
+    "clockCommandAttempts": 1,
+    "commandResult": "failed; exact cause unavailable because harness redacts errors",
+    "customerClockAttachedAfterAttempt": false,
+    "manifestClockPresent": false,
+    "completeReadOnlyClockList": true,
+    "exactRunNameMatchingClocks": 0,
+    "clockAdvances": 0,
+    "renewalPayments": 0,
+    "noRetryOrAlternateCredential": true,
+    "noApplicationOrDatabaseTimeChange": true
+  },
+  "stop": {
+    "result": "passed",
+    "actualAuthenticatedAppStatus": 200,
+    "subscriptionStatus": "canceled",
+    "payableInvoiceCount": 0,
+    "paidInvoiceCount": 1,
+    "ledgerExactlyPreserved": true,
+    "accessExactlyPreserved": true,
+    "earnedAccessUntil": "2026-12-14T22:41:19.000Z",
+    "paymentsLeft": 3,
+    "paymentStatus": "canceled",
+    "pending": false,
+    "stopping": false,
+    "manualApprovalHandoffRequired": false,
+    "globalApprovalInventoryRechecked": false
+  },
+  "cleanup": {
+    "ownedNextStopped": true,
+    "ownedStripeListenerStopped": true,
+    "loopbackPort3000Closed": true,
+    "localDatabasePreserved": true
+  },
+  "boundaries": {
+    "productionMutations": 0,
+    "refunds": 0,
+    "newPurchases": 1,
+    "internationalRenewalPassed": false,
+    "hostedWorkerRehearsal": false
+  },
+  "privateEvidenceSha256": {
+    "initial": "611baeaf77269e02ab50091d7f5e6ee8c861ce9c13dca9bb5a43e6367e596988",
+    "stopped": "6f01fc23522596406a7dfa8f3f3a93fc7e97d009454e4a808c5b721bfd7d1b62",
+    "clockInspection": "f2e9f32f387d452689a959c9227d67b63469a46129bb50a89a8a7336f1a2f693"
+  }
+}
