@@ -162,3 +162,59 @@ test('checkout return parameters never manufacture a pending or successful payme
   assert.match(failedPage, /payment did not go through/); assert.match(failedPage, /Recover payment/);
   assert.doesNotMatch(failedPage, /Get full access|Full access until/);
 });
+
+
+test('rendered paid terms preserve the exact price, earned access, and unfinished purchase count', () => {
+  const f = legalFixture('terms'); f.mode.offers = true;
+  const terms = f.render();
+  assert.match(terms, /\$15 a month, including tax/);
+  assert.match(terms, /730 days from that payment/);
+  assert.match(terms, /keep all access you have already paid for and any complimentary access/);
+  assert.match(terms, /unfinished purchase keeps its payment count/);
+  assert.match(terms, /Only after the access from a completed purchase ends/);
+  assert.match(terms, /No new purchase starts automatically/);
+  assert.doesNotMatch(terms, /keep full access to the end of the month/);
+});
+
+test('active and paused privacy distinguish merchant processing from FirstPass account records', () => {
+  const f = legalFixture('privacy');
+  for (const offers of [true, false]) {
+    f.mode.offers = offers; f.mode.servicing = true;
+    const privacy = f.render();
+    assert.match(privacy, /merchant of record/);
+    assert.match(privacy, /independently handles payments, tax, fraud, disputes, transaction support and refunds/);
+    assert.match(privacy, /billing name and address/);
+    assert.match(privacy, /confirmation of the payment terms you accepted/);
+    assert.match(privacy, /Deleting your firstpass account does not delete/);
+    assert.match(privacy, /href="https:\/\/stripe\.com\/privacy"/);
+    assert.doesNotMatch(privacy, /They act on our instructions/);
+  }
+});
+
+test('prospective privacy describes the selected payment service without claiming it handles payments today', () => {
+  const f = legalFixture('privacy');
+  const privacy = f.render();
+  assert.match(privacy, /firstpass takes no payment today/);
+  assert.match(privacy, /will sell paid access through Link as merchant of record/);
+  assert.match(privacy, /will independently handle payments/);
+  assert.match(privacy, /Three companies/);
+  assert.doesNotMatch(privacy, /Four companies|New purchases are paused|Payment information is handled/);
+});
+
+
+test('rendered pricing keeps earned access and specifies the same inclusive price and fixed duration', () => {
+  const empty = () => null;
+  const { default: Pricing } = loadTypeScript(new URL('../../app/pricing/page.tsx', import.meta.url), {
+    'react/jsx-runtime': jsx, 'next/link': Link,
+    'next/navigation': { notFound() { throw new Error('unexpected 404'); } },
+    '@/lib/billing/runtime': { billingLive: () => true },
+    '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
+    '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
+  });
+  const pricing = renderToStaticMarkup(jsx.jsx(Pricing, {}));
+  assert.match(pricing, /\$15 a month, including tax/);
+  assert.match(pricing, /730 days from that payment/);
+  assert.match(pricing, /keep all access you have already paid for and any complimentary access/);
+  assert.match(pricing, /unfinished purchase keeps its payment count/);
+  assert.match(pricing, /new purchase never starts automatically/);
+});

@@ -44,8 +44,8 @@ export default function Pricing() {
         <div className="mt-12 grid gap-10 border-t border-rule pt-10 md:grid-cols-2">
           <section aria-labelledby="stop-payment">
             <h2 id="stop-payment" className="font-display text-2xl font-medium text-ink">Stop any time</h2>
-            <p className="mt-3 leading-relaxed text-muted">Choose Stop future payments on your dashboard. You keep the month you paid for. Earlier payments still count when you return to the same purchase.</p>
-            <p className="mt-3 leading-relaxed text-muted">When the two years end, you return to the free plan. You can choose to buy again on the same terms. A new purchase never starts automatically.</p>
+            <p className="mt-3 leading-relaxed text-muted">Choose Stop future payments on your dashboard. You keep all access you have already paid for and any complimentary access. An unfinished purchase keeps its payment count if you choose to resume it later.</p>
+            <p className="mt-3 leading-relaxed text-muted">After the {LEGAL.payments.paidUpDays} days from a completed purchase end, you can choose to buy again on the same terms. A new purchase never starts automatically. You return to the free plan only when no paid or complimentary access remains.</p>
             <p className="mt-3 leading-relaxed text-muted">Reports for days you have already sat stay yours, whether or not you are paying. A day already in progress can be finished.</p>
           </section>
           <section aria-labelledby="refund-promise">

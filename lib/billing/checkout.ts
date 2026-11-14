@@ -1,7 +1,7 @@
 import type Stripe from 'stripe';
 import { createHash, randomUUID } from 'node:crypto';
 import { beginCycle, entitlement } from './entitlement-core.ts';
-import { changeMembership, membershipFor } from './membership.ts';
+import { changeMembership, membershipFor, purchaseMembershipFor } from './membership.ts';
 import { objectId, rpcRow, verifiedPrice, type BillingConfig } from './stripe.ts';
 import { PRICE_USD } from './terms.ts';
 import { allWithinLimit, ownedSchedule, resolveOwnedSubscription, resolveOwnedInvoice, PLAN_MARKER } from './ownership.ts';
@@ -32,7 +32,7 @@ export async function assertNoPendingBilling(db: any, stripe: Stripe, config: Bi
 
 export async function startCheckout(db: any, stripe: Stripe, config: BillingConfig, userId: string, now = Date.now()) {
   if (config.mode === 'live') throw new Error('live purchases are not enabled');
-  const before = await membershipFor(db, userId);
+  const before = await purchaseMembershipFor(db, userId);
   const prior = entitlement(before?.state ?? null, now, true);
   if (before?.deleting || prior.full || !prior.paymentsLeft) throw new Error('full access is already available');
   await verifiedPrice(stripe, config);

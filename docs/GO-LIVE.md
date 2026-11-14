@@ -26,11 +26,57 @@ Tick an item when it is done and checked, not when it is started.
 or a decision), **C** is Claude (code or configuration, shipped by pull
 request).
 
+## Paid-launch update: November 14, 2026
+
+This document began as the free launch checklist. Its older observations below
+are dated evidence, not a current assertion that billing is unbuilt. The owner
+has now authorized completing launch blockers, end-to-end testing, and production
+enablement once ready. That authorization does not establish that a readiness
+gate has passed. [BILLING.md](BILLING.md) is the current billing runbook;
+[SANDBOX_RESULTS.md](SANDBOX_RESULTS.md) records actual provider evidence.
+
+Read-only checks on November 14 found the live deployment Ready, production
+billing variables absent, and production migrations applied through
+`20261113000000`. The canonical address is **https://firstpassmd.com**; `www`
+redirects to it. Callback and webhook configuration must use the apex, including
+`https://firstpassmd.com/billing/events`. PRs #60–64 were still open, with checks
+passing on their recorded heads. Recheck those states before release.
+
+A later November 14 setup check observed the Stripe live account connected and
+the Managed Payments setup steps marked Complete. That updates the earlier
+owner report that verification was pending; it is not confirmation of
+`charges_enabled` or an unattended application credential capable of protective
+cancellation. Those capability/policy checks remain unverified. A sandbox
+purchase does not establish live-account eligibility. The approved
+paid design also requires physician review of served questions, explanations,
+renewal/refund legal review, and name clearance. No completed review or clearance
+has been recorded, and explanations are not implemented. Do not silently waive
+these conditions or restart the paused question-bank batch to fill them.
+
+The remaining payment scenarios, runtime approval policy, hosted webhook,
+monitoring/reconciliation, and initial-cap recovery must be completed or explicitly
+resolved in the release decision. Link's order-management UI cannot be fully
+rehearsed with sandbox purchases; Stripe documents that those purchases do not
+appear there. A bounded live pilot, if selected, needs its own controlled scope
+and cannot be labeled a completed sandbox test.
+
+The independent recovery worker, provider-read monitor, and database purchase
+circuit breaker are now implemented for review. Their cron/runtime configuration
+has not been deployed. Migration `20261114110000` denies new purchases unless both
+services have fresh, complete, healthy evidence; it preserves existing access and
+servicing. Hosted delivery, unattended cancellation, alert transport, and capacity
+rehearsal remain open. See [BILLING_MONITOR.md](BILLING_MONITOR.md).
+
+Production migration and merge order, founding-cohort handling, and final
+activation checks are recorded in [BILLING.md](BILLING.md#production-release-sequence).
+The final combined revision must pass its checks. Older requests here for another
+merge/deploy confirmation do not override the owner's current authorization.
+
 ## Decisions made
 
 - **The address is `firstpassmd.com`**, bought through Vercel on 2026-11-12.
-- **Free at launch.** Paid accounts come later; nothing about charging is
-  built now (see "Later: charging").
+- **The initial launch was free.** Paid billing was not built at the November 12
+  decision. The November 14 update above records the current implementation and gates.
 - **The stack stays:** Vercel for hosting, Supabase for the database and
   sign-in, GitHub for the code.
 - **Resend delivers the email** (decided 2026-11-12, over moving to the Pro
@@ -1013,14 +1059,14 @@ In the order that unblocks the most.
   thing to add when the table grows. Read in the code and the migrations on
   2026-11-13, not measured.
 
-## Later: charging
+## Paid charging after the free launch
 
-Not for launch. When it comes: a Stripe account (L), checkout with a billing
-page and the webhook that grants and removes access (C), a pricing section
-and a statement of what stays free, and refund and cancellation terms. The
-site says "Free" in several places (the sign-up panel on the landing page,
-the sign-up page, the search description, and the end of both guides);
-every one of them has to be read again that day. `docs/POSITIONING.md` lists the rule.
+The original November 12 checklist deferred billing. It is now implemented in
+review branches, with real sandbox evidence and unresolved release gates. Use
+[BILLING.md](BILLING.md), not this historical section, to determine current
+readiness. Public copy changes with the server's offer and servicing controls;
+`docs/POSITIONING.md` records the wording contract. All pages must be checked on
+the final deployed revision before paid activation.
 
 ## Later: fewer steps to an account
 

@@ -4,13 +4,13 @@ on:
   pull_request:
     paths:
       - supabase/migrations/**
-      - test/database/billing-ledger.test.mjs
+      - test/database/**
       - .github/workflows/billing-database.yml
   push:
     branches: [main]
     paths:
       - supabase/migrations/**
-      - test/database/billing-ledger.test.mjs
+      - test/database/**
       - .github/workflows/billing-database.yml
 
 permissions:
@@ -44,3 +44,22 @@ jobs:
         env:
           FIRSTPASS_BILLING_TEST_DATABASE_URL: postgresql://postgres:test-only@127.0.0.1:5432/firstpass_billing_test
         run: node --test test/database/billing-ledger.test.mjs
+      - name: Create isolated recovery and founding databases
+        env:
+          PGPASSWORD: test-only
+        run: |
+          createdb --host=127.0.0.1 --username=postgres firstpass_cap_recovery_test
+          createdb --host=127.0.0.1 --username=postgres firstpass_founding_test
+          createdb --host=127.0.0.1 --username=postgres firstpass_billing_health_test
+      - name: Durable cap recovery
+        env:
+          FIRSTPASS_CAP_TEST_DATABASE_URL: postgresql://postgres:test-only@127.0.0.1:5432/firstpass_cap_recovery_test
+        run: node --test test/database/cap-recovery.test.mjs
+      - name: Founding cutoff and concurrent admission
+        env:
+          FIRSTPASS_FOUNDING_TEST_DATABASE_URL: postgresql://postgres:test-only@127.0.0.1:5432/firstpass_founding_test
+        run: node --test test/database/founding-launch.test.mjs
+      - name: Billing health and independent monitor
+        env:
+          FIRSTPASS_HEALTH_TEST_DATABASE_URL: postgresql://postgres:test-only@127.0.0.1:5432/firstpass_billing_health_test
+        run: node --test test/database/billing-health.test.mjs

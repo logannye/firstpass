@@ -40,13 +40,16 @@ before(() => {
     do $$ begin create role authenticated; exception when duplicate_object then null; end $$;
     do $$ begin create role service_role bypassrls; exception when duplicate_object then null; end $$;
     create schema auth;
-    create table auth.users (id uuid primary key);
+    create table auth.users (id uuid primary key, email text, created_at timestamptz not null default clock_timestamp());
     create function auth.uid() returns uuid language sql stable as $$ select null::uuid $$;
   `);
   const directory = new URL('../../supabase/migrations/', import.meta.url);
   for (const name of readdirSync(directory).filter((name) => name.endsWith('.sql')).sort()) {
     sql(readFileSync(new URL(name, directory), 'utf8'));
   }
+  sql(`select record_billing_cap_worker_run('00000000-0000-4000-8000-000000000099',true,0);
+    select begin_billing_cap_monitor('00000000-0000-4000-8000-000000000099',100);
+    select finish_billing_cap_monitor('00000000-0000-4000-8000-000000000099',1,'[]',null);`);
 });
 
 const owner = '00000000-0000-4000-8000-000000000011';

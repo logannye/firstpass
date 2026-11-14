@@ -96,7 +96,7 @@ test('Managed Checkout refuses missing, stale, or malformed consent before openi
 });
 
 test('new purchases reject a fully configured live environment before authentication or provider access', async () => {
-  const settings = { ...env, BILLING_PROVIDER_MODE: 'live', STRIPE_SECRET_KEY: 'rk_live_fixture', BILLING_ORIGIN: 'https://www.firstpassmd.com', NODE_ENV: 'production', VERCEL_ENV: 'production' };
+  const settings = { ...env, BILLING_PROVIDER_MODE: 'live', STRIPE_SECRET_KEY: 'rk_live_fixture', BILLING_ORIGIN: 'https://firstpassmd.com', NODE_ENV: 'production', VERCEL_ENV: 'production' };
   const r = routeFixture('checkout', { settings });
   assert.equal((await r.run()).status, 503);
   assert.equal(r.counts.auth, 0);

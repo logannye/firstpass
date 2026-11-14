@@ -1,0 +1,7 @@
+{
+  "nodeModulesDir": "none",
+  "imports": {
+    "stripe": "npm:stripe@23.1.0",
+    "@supabase/supabase-js": "npm:@supabase/supabase-js@2.112.4"
+  }
+}

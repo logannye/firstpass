@@ -4,7 +4,7 @@
 import type Stripe from 'stripe';
 import { createHash, randomUUID } from 'node:crypto';
 import { beginCycle, entitlement } from './entitlement-core.ts';
-import { membershipFor, changeMembership } from './membership.ts';
+import { membershipFor, changeMembership, purchaseMembershipFor } from './membership.ts';
 import { objectId, rpcRow, verifiedPrice, type BillingConfig } from './stripe.ts';
 import { assertNoPendingBilling } from './checkout.ts';
 import { PAYMENT_MANDATE_VERSION } from './terms.ts';
@@ -28,7 +28,7 @@ async function managedPrice(stripe: Stripe, config: BillingConfig) {
 
 // The original anchor, never webhook receipt time or a later period start,
 // defines the finite term. Unsupported billing changes fail closed.
-function subscriptionTerms(sub: Stripe.Subscription, config: BillingConfig, row: any) {
+export function subscriptionTerms(sub: Stripe.Subscription, config: BillingConfig, row: any) {
   const metadata = sub.metadata, terms = row.checkout_managed_terms;
   const item = sub.items.data[0], price = item?.price;
   const payments = terms?.payments;
@@ -86,7 +86,7 @@ export async function managedMandateFor(db: any, member: any, subscriptionId: st
 // be reused to repair later tampering. Stop the exact, durably owned purchase
 // instead; uncertain cancellation remains retryable and access is unchanged.
 export async function enforceManagedCap(db: any, stripe: Stripe, config: BillingConfig, member: any, subscriptionId: string,
-  onViolation?: () => Promise<void>): Promise<{ subscription: Stripe.Subscription; canceledForCapViolation: boolean }> {
+  onViolation?: () => Promise<void>, beforeMutation?: () => Promise<void>): Promise<{ subscription: Stripe.Subscription; canceledForCapViolation: boolean }> {
   let subscription = await stripe.subscriptions.retrieve(subscriptionId);
   const proof = await managedMandateFor(db, member, subscriptionId);
   if (!proof || proof.checkout_setup_pending) return { subscription, canceledForCapViolation: false };
@@ -96,6 +96,7 @@ export async function enforceManagedCap(db: any, stripe: Stripe, config: Billing
   // so the caller can retry recording the evidence.
   let alertFailed = false, alertError: unknown;
   try { await onViolation?.(); } catch (error) { alertFailed = true; alertError = error; }
+  await beforeMutation?.();
   try { await stripe.subscriptions.cancel(subscriptionId, { invoice_now: false, prorate: false }); }
   catch { /* A fresh read distinguishes a lost response from an unresolved stop. */ }
   subscription = await stripe.subscriptions.retrieve(subscriptionId);
@@ -105,12 +106,13 @@ export async function enforceManagedCap(db: any, stripe: Stripe, config: Billing
   return { subscription, canceledForCapViolation: true };
 }
 
-async function resolveCap(db: any, stripe: Stripe, config: BillingConfig, row: any, now: number): Promise<void> {
+async function resolveCap(db: any, stripe: Stripe, config: BillingConfig, row: any, now: number, beforeMutation?: () => Promise<void>): Promise<void> {
   const subId = row.stripe_subscription_id;
   let sub = await stripe.subscriptions.retrieve(subId);
   const terms = subscriptionTerms(sub, config, row);
   if (!terminal(sub) && (row.billing_stopping || !Number.isSafeInteger(sub.cancel_at) || (sub.cancel_at ?? 0) <= 0 ||
       (sub.cancel_at ?? 0) > terms.cancelAt || terms.cancelAt <= Math.floor(now / 1000))) {
+    await beforeMutation?.();
     try {
       if (row.billing_stopping || terms.cancelAt <= Math.floor(now / 1000)) await stripe.subscriptions.cancel(sub.id, { invoice_now: false, prorate: false });
       else await stripe.subscriptions.update(sub.id, { cancel_at: terms.cancelAt, proration_behavior: 'none' },
@@ -123,19 +125,22 @@ async function resolveCap(db: any, stripe: Stripe, config: BillingConfig, row: a
   } catch (error) {
     // No unverified cap is fulfilled. Stop the known owned subscription when
     // possible; an uncertain cancellation retains its durable pending barrier.
+    await beforeMutation?.();
     await stripe.subscriptions.cancel(subId, { invoice_now: false, prorate: false });
     const canceled = await stripe.subscriptions.retrieve(subId);
     verifyManagedSubscription(canceled, config, row);
     if (!terminal(canceled)) throw new Error('managed cancellation is unresolved');
+    await beforeMutation?.();
     await rpcRow(db, 'resolve_billing_managed_cap', { p_user_id: row.user_id, p_attempt: row.checkout_attempt,
       p_subscription_id: subId, p_cancel_at: row.checkout_cancel_at, p_terminal: true });
     throw error;
   }
+  await beforeMutation?.();
   await rpcRow(db, 'resolve_billing_managed_cap', { p_user_id: row.user_id, p_attempt: row.checkout_attempt,
     p_subscription_id: subId, p_cancel_at: row.checkout_cancel_at, p_terminal: terminal(sub) });
 }
 
-async function bindManagedSession(db: any, stripe: Stripe, config: BillingConfig, session: Stripe.Checkout.Session, now: number): Promise<string> {
+async function bindManagedSession(db: any, stripe: Stripe, config: BillingConfig, session: Stripe.Checkout.Session, now: number, beforeMutation?: () => Promise<void>): Promise<string> {
   const userId = session.metadata?.user_id, customer = objectId(session.customer), subId = objectId(session.subscription);
   if (session.mode !== 'subscription' || session.status !== 'complete' || session.livemode !== (config.mode === 'live') || !session.managed_payments?.enabled ||
       !userId || session.client_reference_id !== userId || !customer || !subId) throw new Error('invalid Managed Payments completion');
@@ -143,19 +148,23 @@ async function bindManagedSession(db: any, stripe: Stripe, config: BillingConfig
   if (!row || row.deleting || row.stripe_customer_id !== customer || row.checkout_attempt !== session.metadata?.checkout_attempt ||
       !row.checkout_consent_version || session.metadata?.mandate_version !== row.checkout_consent_version || !Number.isFinite(Date.parse(row.checkout_consented_at)) ||
       row.checkout_managed_terms?.cycleId !== session.metadata?.cycle_id || String(row.checkout_managed_terms?.payments) !== session.metadata?.payments_left) throw new Error('managed checkout identity changed');
+  await beforeMutation?.();
   await rpcRow(db, 'link_billing_managed_checkout', { p_user_id: userId, p_attempt: row.checkout_attempt, p_session_id: session.id });
   const sub = await stripe.subscriptions.retrieve(subId);
   const terms = subscriptionTerms(sub, config, row);
   await managedPrice(stripe, config);
+  await beforeMutation?.();
   const claimed = await rpcRow(db, 'claim_billing_managed_cap', { p_user_id: userId, p_attempt: terms.attempt,
     p_subscription_id: subId, p_cycle_id: terms.cycleId, p_payments: terms.payments, p_cancel_at: new Date(terms.cancelAt * 1000).toISOString() });
-  await resolveCap(db, stripe, config, claimed, now);
+  await resolveCap(db, stripe, config, claimed, now, beforeMutation);
   return userId;
 }
 
-export async function completeManagedCheckout(db: any, stripe: Stripe, config: BillingConfig, session: Stripe.Checkout.Session, now = Date.now()): Promise<string> {
-  if (config.mode === 'live') throw new Error('live Managed Payments purchases are not enabled');
-  return bindManagedSession(db, stripe, config, session, now);
+export async function completeManagedCheckout(db: any, stripe: Stripe, config: BillingConfig, session: Stripe.Checkout.Session, now = Date.now(), beforeMutation?: () => Promise<void>, allowLiveServicing = false): Promise<string> {
+  // Only the separately configured recovery runtime may opt into servicing an
+  // existing live purchase. No Checkout/customer/subscription is created here.
+  if (config.mode === 'live' && !allowLiveServicing) throw new Error('live Managed Payments purchases are not enabled');
+  return bindManagedSession(db, stripe, config, session, now, beforeMutation);
 }
 
 // Stop must settle even an uncertain Checkout-create response: unlike setup
@@ -175,15 +184,15 @@ export async function settleManagedCheckoutForStop(db: any, stripe: Stripe, conf
   return membershipFor(db, row.user_id);
 }
 
-export async function recoverManagedCheckout(db: any, stripe: Stripe, config: BillingConfig, row: any, now = Date.now()): Promise<void> {
+export async function recoverManagedCheckout(db: any, stripe: Stripe, config: BillingConfig, row: any, now = Date.now(), beforeMutation?: () => Promise<void>): Promise<void> {
   if (!row.checkout_setup_pending || row.checkout_flow !== 'managed' || !row.stripe_subscription_id) throw new Error('managed cap is not pending');
-  await resolveCap(db, stripe, config, row, now);
+  await resolveCap(db, stripe, config, row, now, beforeMutation);
 }
 
 export async function startManagedCheckout(db: any, stripe: Stripe, config: BillingConfig, userId: string, now = Date.now(), consent?: { version: string; payments: number }) {
   if (config.mode === 'live') throw new Error('live Managed Payments purchases are not enabled');
   if (!consent || consent.version !== PAYMENT_MANDATE_VERSION || !Number.isInteger(consent.payments) || consent.payments < 1 || consent.payments > 4) throw new Error('payment terms consent is required');
-  let before = await membershipFor(db, userId) as any;
+  let before = await purchaseMembershipFor(db, userId) as any;
   const access = entitlement(before?.state ?? null, now, true);
   if (consent.payments !== access.paymentsLeft) throw new Error('payment terms changed; review them again');
   if (before?.deleting || before?.billing_stopping || access.full || !access.paymentsLeft) throw new Error('managed checkout is unavailable');
@@ -197,6 +206,7 @@ export async function startManagedCheckout(db: any, stripe: Stripe, config: Bill
         existing.metadata?.user_id !== userId || existing.metadata?.cycle_id !== before.checkout_managed_terms?.cycleId) throw new Error('managed session owner changed');
     if (existing.status === 'complete') { await completeManagedCheckout(db, stripe, config, existing, now); throw new Error('billing is already in progress'); }
     if (existing.status !== 'open' || !existing.url) throw new Error('managed Checkout outcome is unresolved');
+    await rpcRow(db, 'assert_billing_purchase_health', {});
     await rpcRow(db, 'link_billing_managed_checkout', { p_user_id: userId, p_attempt: before.checkout_attempt, p_session_id: existing.id });
     return { url: existing.url };
   }
@@ -236,6 +246,7 @@ export async function startManagedCheckout(db: any, stripe: Stripe, config: Bill
   const metadata = { firstpass_plan: PLAN_MARKER, firstpass_integration: INTEGRATION, user_id: userId,
     mandate_version: prepared.checkout_consent_version, cycle_id: prepared.checkout_managed_terms.cycleId, checkout_attempt: attempt, payments_left: String(prepared.checkout_managed_terms.payments) };
   const suffix = [...createHash('sha256').update(attempt).digest().subarray(0, 8)].map(byte => String.fromCharCode(97 + byte % 26)).join('');
+  await rpcRow(db, 'assert_billing_purchase_health', { p_attempt: attempt, p_user_id: userId });
   const session = await stripe.checkout.sessions.create({ mode: 'subscription', customer, managed_payments: { enabled: true },
     line_items: [{ price: config.priceId, quantity: 1 }], client_reference_id: userId, metadata,
     subscription_data: { metadata, billing_mode: { type: 'flexible' } }, integration_identifier: `firstpass-managed-${suffix}`,

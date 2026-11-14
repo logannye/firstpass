@@ -4,7 +4,7 @@ import { PRICE_USD } from './terms.ts';
 
 export type BillingConfig = {
   mode: 'test' | 'live'; integration: 'standard' | 'managed_payments'; origin: string; key: string; accountId: string;
-  priceId: string; webhookSecret: string; portalConfigurationId: string;
+  priceId: string; webhookSecret: string; portalConfigurationId: string; launchAt?: string;
 };
 export type SandboxConfig = BillingConfig;
 export const BILLING_API_VERSION = '2026-10-28.endive' as const;
@@ -25,9 +25,9 @@ export function billingConfig(requestUrl: string, env: Record<string, string | u
       !/^acct_[A-Za-z0-9_]+$/.test(env.STRIPE_ACCOUNT_ID ?? '')) throw new Error('billing configuration mismatch');
   if (mode === 'test' && (productionHost || env.VERCEL_ENV === 'production' ||
       (!local && (origin.protocol !== 'https:' || env.VERCEL_ENV !== 'preview')))) throw new Error('sandbox environment required');
-  if (mode === 'live' && (origin.origin !== 'https://www.firstpassmd.com' ||
+  if (mode === 'live' && (origin.origin !== 'https://firstpassmd.com' ||
       env.NODE_ENV !== 'production' || env.VERCEL_ENV !== 'production')) throw new Error('production servicing environment required');
-  return { mode, integration, origin: origin.origin, key: env.STRIPE_SECRET_KEY!, accountId: env.STRIPE_ACCOUNT_ID!,
+  return { mode, integration, origin: origin.origin, key: env.STRIPE_SECRET_KEY!, accountId: env.STRIPE_ACCOUNT_ID!, launchAt: env.BILLING_LAUNCH_AT,
     priceId: env.STRIPE_PRICE_ID ?? '', webhookSecret: env.STRIPE_WEBHOOK_SECRET ?? '',
     portalConfigurationId: env.STRIPE_PORTAL_CONFIGURATION_ID ?? '' };
 }

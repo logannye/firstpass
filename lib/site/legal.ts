@@ -36,11 +36,11 @@ export const LEGAL = {
   // The paid plan's terms. Runtime availability comes only from the server's
   // BILLING_LIVE setting; these constants cannot enable a purchase.
   payments: {
-    // US dollars for one month.
+    // US dollars for one month, including tax.
     priceUsd: 15,
     // The last automatic payment in one purchase cycle.
     paymentsToCap: 4,
-    // Days of full access the last payment buys. The pages say "two years".
+    // Fixed days of full access the last payment buys.
     paidUpDays: 730,
     // Days after a payment within which it is refunded in full on request.
     refundDays: 14,

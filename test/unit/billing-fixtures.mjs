@@ -5,7 +5,7 @@ export const T = Math.floor(Date.now() / 1000) * 1000;
 export const USER = '11111111-1111-4111-8111-111111111111';
 export const ATTEMPT = '22222222-2222-4222-8222-222222222222';
 export const CYCLE = '33333333-3333-4333-8333-333333333333';
-export const env = { BILLING_PROVIDER_MODE: 'test', BILLING_ORIGIN: 'http://localhost:3252', STRIPE_ACCOUNT_ID: 'acct_fixture', BILLING_LIVE: '1', NODE_ENV: 'test', BILLING_TEST_ORIGIN: 'http://localhost:3252', STRIPE_SECRET_KEY: 'sk_test_fixture', STRIPE_PRICE_ID: 'price_fixture', STRIPE_WEBHOOK_SECRET: 'whsec_fixture', STRIPE_PORTAL_CONFIGURATION_ID: 'bpc_fixture' };
+export const env = { BILLING_PROVIDER_MODE: 'test', BILLING_ORIGIN: 'http://localhost:3252', STRIPE_ACCOUNT_ID: 'acct_fixture', BILLING_LIVE: '1', BILLING_LAUNCH_AT: new Date(T - 86400000).toISOString(), NODE_ENV: 'test', BILLING_TEST_ORIGIN: 'http://localhost:3252', STRIPE_SECRET_KEY: 'sk_test_fixture', STRIPE_PRICE_ID: 'price_fixture', STRIPE_WEBHOOK_SECRET: 'whsec_fixture', STRIPE_PORTAL_CONFIGURATION_ID: 'bpc_fixture' };
 export const config = { integration: 'standard', mode: 'test', accountId: 'acct_fixture', origin: env.BILLING_TEST_ORIGIN, key: env.STRIPE_SECRET_KEY, priceId: env.STRIPE_PRICE_ID, webhookSecret: env.STRIPE_WEBHOOK_SECRET, portalConfigurationId: env.STRIPE_PORTAL_CONFIGURATION_ID };
 export const iso = ms => new Date(ms).toISOString();
 const clone = value => structuredClone(value);
@@ -38,6 +38,10 @@ export function fixture() {
     async rpc(name, args) {
       f.calls.push({ method: `db.${name}`, args: clone(args) });
       if (f.failRpc?.(name, args)) return { error: new Error('fixture write failed') };
+      if (name === 'ensure_billing_launch_membership') return { data: {
+        configured: f.launchConfigured ?? true, launched: f.launched ?? true,
+        startsAt: iso(T - 86400000), evaluatedAt: iso(f.launchNow ?? T), row: clone(f.row),
+      } };
       if (name === 'ensure_billing_membership') return { data: clone(f.row) };
       if (name === 'commit_billing_state') {
         if (args.p_event_id && f.events.has(args.p_event_id)) return { data: { duplicate: true, applied: false, row: clone(f.row) } };

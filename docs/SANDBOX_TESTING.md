@@ -6,6 +6,21 @@ here does not mean its real provider flow passed. Do not use production database
 Checkout purchase. No email or provider write is performed by reading this plan.
 Use only the authorized FirstPass sandbox and isolated test database.
 
+## Launch-cutoff requirement for the next rehearsal
+
+The founding-access migration adds a required immutable launch instant. After
+migration100 is applied to the disposable sandbox, configure a future cutoff
+through `configure_billing_launch`, set matching `BILLING_LAUNCH_AT`, and wait
+until it has elapsed before creating new payment-test accounts. Accounts created
+before that cutoff receive their fixed founding year and cannot purchase during
+it. Missing/future launch configuration leaves practice free and blocks Checkout.
+
+Do not apply the migration or set the shared sandbox's date while an older built
+server is still being used for a recorded rehearsal. The earlier provider results
+remain evidence for their recorded revision. Use fresh post-cutoff accounts for
+the new revision; advancing a Stripe test clock does not advance app/database time.
+No production launch date has been configured by the migration or local tests.
+
 ## Current evidence
 
 | Check | Recorded state |
@@ -23,7 +38,7 @@ Use only the authorized FirstPass sandbox and isolated test database.
 | Local database | Isolated Supabase with loopback ports; fake account authentication passed; no production data |
 | Managed Payments compatibility | `custom_text` was rejected; Stripe terms collection required a Dashboard account Terms URL. FirstPass records its own finite mandate before Checkout |
 | Final local validation | 873 unit tests, 48 SQL tests, and build (exit 0) passed after the final code edits; resulting commit SHA to be recorded in PR |
-| Final preflight | Not passed: 11 pass, one fail (public webhook endpoint absent), eight manual. Signed local CLI webhook delivery is separately proven |
+| Recorded checkpoint preflight | Not passed: 11 pass, one fail (public webhook endpoint absent), eight manual. Signed local CLI webhook delivery is separately proven |
 | Production | No production write, migration, deployment, or live charge; new live Checkout remains disabled |
 
 When a scenario is run, record its date, tested commit, sandbox, local database,

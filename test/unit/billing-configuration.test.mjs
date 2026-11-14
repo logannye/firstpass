@@ -34,9 +34,15 @@ test('remote sandbox requires HTTPS and an explicit preview environment and exac
 });
 
 test('live servicing requires the canonical production environment, but is not a new-purchase authorization', () => {
-  const origin = 'https://www.firstpassmd.com';
+  const origin = 'https://firstpassmd.com';
   const live = { ...env, BILLING_PROVIDER_MODE: 'live', STRIPE_SECRET_KEY: 'rk_live_fixture', BILLING_ORIGIN: origin, NODE_ENV: 'production', VERCEL_ENV: 'production' };
-  assert.equal(settings.billingConfig(origin, live).mode, 'live');
+  for (const path of ['/billing/events', '/api/billing/checkout']) {
+    assert.equal(settings.billingConfig(origin + path, live).mode, 'live');
+    assert.equal(settings.billingConfig(origin + path, live).origin, origin);
+    assert.throws(() => settings.billingConfig('https://www.firstpassmd.com' + path, live));
+  }
+  assert.throws(() => settings.billingConfig('https://www.firstpassmd.com/billing/events', { ...live, BILLING_ORIGIN: 'https://www.firstpassmd.com' }));
+  assert.throws(() => settings.billingConfig(origin, { ...live, BILLING_ORIGIN: 'https://firstpassmd.com:8443' }));
   for (const delta of [{ NODE_ENV: 'test' }, { VERCEL_ENV: 'preview' }, { STRIPE_SECRET_KEY: 'rk_test_fixture' }]) assert.throws(() => settings.billingConfig(origin, { ...live, ...delta }));
 });
 

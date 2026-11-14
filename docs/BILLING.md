@@ -14,7 +14,10 @@ Managed Payments subscription Checkout path and retains the standard hosted
 setup Checkout / finite schedule path. These are distinct provider flows; the
 standard flow must not silently substitute for Managed Payments. Neither flow
 provisions access merely because Checkout completed.
-No production migration, grant, deployment, or live charge is part of this work.
+No production migration, grant, deployment, or live charge was performed for the
+recorded sandbox checkpoint. The owner subsequently authorized completing the
+remaining blockers and enabling production once ready; this does not waive the
+readiness gates or remove the current live-purchase code guard.
 
 A real sandbox browser purchase now passed with signed webhook delivery and a
 $15 tax-inclusive first payment. A subsequent Stripe test-clock run produced
@@ -51,9 +54,11 @@ policy, failure, recovery, and outage checks remain launch gates.
 
 ## Offers and existing billing
 
-`BILLING_LIVE=1` enables the pricing page, new purchase controls, and new-start
-access gates. Any other value preserves full access for everyone, makes pricing
-return 404, and prevents new Checkout requests. Starting practice while offers
+`BILLING_LIVE=1` and a valid elapsed `BILLING_LAUNCH_AT` enable the pricing page,
+new purchase controls, and new-start access gates. A missing, invalid, or future
+launch instant keeps offers off. The timestamp must match the immutable database
+cutoff. Other offer-setting values preserve full access for everyone, make pricing
+return 404, and prevent new Checkout requests. Starting practice while offers
 are off does not query billing tables.
 
 `BILLING_PROVIDER_MODE` separately selects `disabled`, `test`, or `live` servicing.
@@ -233,3 +238,132 @@ before treating the integration as ready for live sales.
 The content review, founding access, and other launch conditions from the paid
 plan still apply. Keep production charging off until those conditions are met
 and the owner explicitly authorizes enablement.
+
+
+## Readiness checks added after the sandbox checkpoint
+
+The earlier recorded preflight result (11 pass, one fail, eight manual) belongs
+to its recorded revision and is preserved as historical evidence. The current
+preflight additionally requires a valid `BILLING_LAUNCH_AT` matching the immutable
+database cutoff and the recovery/launch schema. It reports whether launch is
+scheduled, active, unconfigured, or mismatched. It also checks the current
+database purchase-health decision, not just the existence of worker/monitor
+tables. Manual checks now total eleven, including `cap_recovery_runtime`,
+`independent_cap_monitor`, and `monitor_capacity_rehearsal`: repository code is
+not proof of deployed independent services or sufficient operating capacity.
+Rerun preflight on the final configured revision; do not reuse the old counts as
+its launch result.
+
+## Production release sequence
+
+The independent worker and monitor configuration is prepared but not deployed.
+Read [BILLING_MONITOR.md](BILLING_MONITOR.md) before configuring either runtime;
+new purchases fail closed until both have fresh, complete, healthy evidence.
+The health gate does not replace any remaining content or business approval.
+
+The November 14 audit found canonical production at `https://firstpassmd.com`,
+with `www` redirecting to the apex. Use that exact origin for `BILLING_ORIGIN`,
+Checkout/portal returns, and `https://firstpassmd.com/billing/events`; do not
+register a webhook URL that redirects. The linked Vercel project is `firstpass`.
+The production Supabase project is `mwwmhmjrwdxxbhkbyhej`; `.sandbox` is a separate,
+disposable local project and must never be used as the production link.
+
+At that audit, PRs #60, #61, and #62 targeted `main`; #63 targeted #61's branch,
+and #64 targeted #63's branch. All were open. The production migration history
+ended at `20261113000000`. Recheck the deployed revision, PR heads, migration
+history, provider account, and environment names before acting.
+
+1. Integrate the design, legal, correctness, billing, and readiness changes and
+   finish the outstanding fixes. Run both database suites and the applicable
+   unit/browser/build checks on that combined revision. Historical passing heads
+   do not validate a new merge result.
+2. Preserve a production database backup and a rollback reference. Review the
+   migration diff, then apply the pending ordered migrations while offers and
+   provider servicing are disabled: `20261114010000` (exam cutoff from #62),
+   then `20261114020000`, `20261114030000`, `20261114040000`,
+   `20261114050000`, `20261114060000`, `20261114070000`, `20261114080000`,
+   `20261114090000`, `20261114100000`, and `20261114110000`. Do not skip the independent #62
+   migration merely because it is absent from the current #64 branch.
+3. Merge #60/#61/#62, then retarget #63 and #64 to the appropriate merged base
+   and merge in order. Preserve ancestry, or explicitly rebase stacked branches
+   after squash merges. Verify the final production deployment with offers off.
+4. After business verification and all provider gates pass, create and verify
+   the live price and portal settings, review the intended unattended credential
+   and approval policy, bind the production database to the verified live account,
+   and configure live servicing and the signed public webhook. Keep offers off.
+   Observe actual hosted delivery, reconciliation, alerts, recovery, and stopping.
+5. Resolve the founding-cohort cutoff below. Verify the grant result, legal
+   effective date, and student-facing copy on the final deployment. Enable new
+   purchases only after the agreed content, business, legal, technical, and
+   operational gates are satisfied. Perform the specifically scoped production
+   verification and keep the pause/stop procedures available.
+
+### Founding cohort and activation cutoff
+
+Migration `20261114100000` installs an empty, private `billing_launch` table.
+It does not choose a date or enable billing. Once the release is ready, the
+operator calls `configure_billing_launch(p_starts_at)` with one future UTC instant
+`T`, then deploys matching `BILLING_LAUNCH_AT`. The cutoff cannot be changed or
+backdated through the service role. Repeating the same configuration is safe.
+Do not set a speculative date while launch prerequisites remain unresolved.
+
+Before `T`, public offers stay off. The database clock is authoritative for
+admission: an unset or not-yet-active database cutoff cannot admit a new
+Checkout or restrict free practice. A configured environment and database cutoff
+mismatch fails closed and is also reported by preflight.
+
+At and after `T`, `ensure_billing_launch_membership` locks the account and its
+membership before access, plan, and new Checkout decisions. Any account whose
+`auth.users.created_at < T` receives one deterministic `founding-launch:<userId>`
+grant from `T` through `T + 365 days`. Accounts created exactly at `T` or afterward
+are outside the cohort. First visits after launch, retries, and concurrent
+requests cannot extend or duplicate the year. Even a first visit after expiry
+records the original expired grant. Existing grants and invoice tombstones remain.
+
+This atomic, lazy grant is the activation barrier; no signup freeze or perfectly
+timed bulk batch is needed. The earlier bulk grant command remains an operator
+tool but is not the launch mechanism and must not be run with a later date to
+extend founding access accidentally. New sandbox payment-test accounts must be
+created after the configured cutoff; earlier test accounts will correctly receive
+founding access and cannot buy while it lasts.
+
+Validation of this barrier passed nine actual PostgreSQL founding tests and the
+48 existing billing-ledger tests with migrations 090 and 100 loaded. The focused
+billing/UI unit suite passed 220 tests; these are local checks on the working
+revision, not new provider or production evidence.
+
+The migration and tests do not configure a production cutoff or grant production
+access. Public rendering uses the app clock only to show offers; authenticated
+admission and grant evaluation use the returned database time. Stripe test-clock
+advances do not advance either clock.
+
+### Outstanding owner and content evidence
+
+The November 14 setup check observed the Stripe live account connected and the
+Managed Payments setup steps marked Complete. `charges_enabled` and the
+intended unattended application credential/cancellation policy have not yet been
+verified. This supersedes the earlier pending-verification report without
+claiming production payment readiness. Do not substitute the standard integration
+for the selected merchant-of-record model.
+
+The original paid design requires physician review of all served questions,
+answer explanations, renewal/refund legal review, and name clearance. No completed
+human review/clearance is recorded; explanations remain absent. The owner is
+being asked for the status of those prerequisites. Correcting factual public
+copy is not legal review, and broad launch authorization is not a waiver of the
+conditions. Question-bank batch 5 remains paused.
+
+The public terms now state the tax-inclusive USD 15 price and fixed 730-day
+entitlement, distinguish unfinished purchases from new cycles, and retain all
+earned access on stopping. Privacy describes Stripe/Link's independent merchant
+role and payment-data retention. These corrections do not establish legal
+compliance. `LEGAL.effective` must be the actual publication date; November 14 is
+correct only if those pages become effective that day.
+
+Stripe's [Managed Payments testing instructions](https://docs.stripe.com/payments/managed-payments/set-up)
+say sandbox purchases do not appear in Link's order-management app. That remaining
+control test cannot be reported as sandbox-passed. Its risk must be resolved in
+the integration design or through a separately scoped live pilot once otherwise
+ready. The [payment lifecycle documentation](https://docs.stripe.com/payments/managed-payments/how-it-works)
+also describes Stripe's transaction support and refund role, which is separate
+from FirstPass's access ledger and product support.

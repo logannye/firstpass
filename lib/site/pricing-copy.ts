@@ -7,11 +7,11 @@ export function signupLead(live: boolean): string {
 export function priceSentence(): string {
   const ordinal = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'][LEGAL.payments.paymentsToCap - 1];
   if (!ordinal) throw new Error('The payment cap needs a written ordinal.');
-  return `$${LEGAL.payments.priceUsd} a month. The ${ordinal} payment is the last.`;
+  return `$${LEGAL.payments.priceUsd} a month, including tax. The ${ordinal} payment is the last.`;
 }
 
 export function accessSentence(): string {
-  return 'After it you have full access for two years from that payment, with no further automatic payments.';
+  return `After it you have full access for ${LEGAL.payments.paidUpDays} days from that payment, with no further automatic payments.`;
 }
 
 export function searchDescription(live: boolean): string {

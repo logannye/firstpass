@@ -6,7 +6,7 @@ import { runCli } from '../../tools/billing-preflight.mjs';
 
 function fixture(mode = 'test') {
   const live = mode === 'live';
-  const config = { mode, integration: 'standard', origin: 'https://billing.example.test', key: `sk_${mode}_private_fixture`,
+  const config = { mode, integration: 'standard', launchAt: '2026-01-01T00:00:00.000Z', origin: 'https://billing.example.test', key: `sk_${mode}_private_fixture`,
     accountId: 'acct_fixture', priceId: 'price_fixture', portalConfigurationId: 'bpc_fixture', webhookSecret: 'whsec_private_fixture' };
   const state = {
     account: { id: config.accountId, charges_enabled: true, details_submitted: true, capabilities: { card_payments: 'active' } },
@@ -21,7 +21,9 @@ function fixture(mode = 'test') {
     endpoints: [{ id: 'we_fixture', url: `${config.origin}/billing/events`, status: 'enabled', livemode: live,
       api_version: '2026-10-28.endive', enabled_events: [...REQUIRED_BILLING_EVENTS] }],
     binding: { mode, stripe_account_id: config.accountId },
-    health: { memberships: true, billing_events: true, billing_configuration: true, billing_alerts: true, payment_status: true,
+    launch: {starts_at: config.launchAt},
+    purchaseHealth: {healthy:true},
+    health: { memberships: true, billing_events: true, billing_configuration: true, billing_alerts: true, payment_status: true,billing_launch:true,
       rpcs: Object.fromEntries(REQUIRED_BILLING_RPCS.map(name => [name, true])) },
   };
   const calls = [];
@@ -35,12 +37,12 @@ function fixture(mode = 'test') {
   };
   const db = {
     from(table) {
-      assert.equal(table, 'billing_configuration');
+      assert.ok(['billing_configuration','billing_launch'].includes(table));
       calls.push('binding.read');
       return { select() { return this; }, eq(name, value) { assert.equal(name, 'id'); assert.equal(value, true); return this; },
-        async maybeSingle() { return { data: state.binding, error: null }; } };
+        async maybeSingle() { return { data: table==='billing_launch'?state.launch:state.binding, error: null }; } };
     },
-    async rpc(name) { assert.equal(name, 'billing_schema_health'); calls.push('schema.read'); return { data: state.health, error: null }; },
+    async rpc(name) { assert.ok(['billing_schema_health','billing_purchase_health'].includes(name)); calls.push('schema.read'); return { data: name==='billing_purchase_health'?state.purchaseHealth:state.health, error: null }; },
   };
   return { config, state, stripe, db, calls };
 }
@@ -64,12 +66,15 @@ test('Managed Payments preflight requires the confirmed inclusive price and exac
   const f = fixture(); f.config.integration = 'managed_payments';
   f.state.portal.features.subscription_cancel.enabled = false;
   f.state.health.billing_managed_mandates = true;
+  f.state.health.billing_cap_jobs = true; f.state.health.billing_cap_worker_health = true;
+  f.state.health.billing_cap_monitor_health = true;
   f.state.health.managed_cap_alerts = true;
   f.state.price.tax_behavior = 'inclusive'; f.state.product.tax_code = 'txcd_20060058';
   Object.assign(f.state.health.rpcs, Object.fromEntries(MANAGED_BILLING_RPCS.map(name => [name, true])));
   const result = await runBillingPreflight(f.stripe, f.db, f.config);
-  assert.equal(result.passed, true); assert.equal(result.counts.manual, 8);
+  assert.equal(result.passed, true); assert.equal(result.counts.manual, 11);
   assert.ok(result.checks.some(c => c.name === 'managed_payments_activation' && c.status === 'manual'));
+  f.state.purchaseHealth.healthy=false;assert.equal(failed(await runBillingPreflight(f.stripe,f.db,f.config),'recovery_health'),true);f.state.purchaseHealth.healthy=true;
   f.state.price.tax_behavior = 'exclusive';
   assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'managed_price_tax_inclusive'), true);
   f.state.price.tax_behavior = 'inclusive'; f.state.product.tax_code = 'txcd_10103000';
@@ -78,6 +83,16 @@ test('Managed Payments preflight requires the confirmed inclusive price and exac
   assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'database_schema'), true);
   f.state.health.rpcs.claim_billing_managed_cap = true; f.state.health.managed_cap_alerts = false;
   assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'database_schema'), true);
+});
+
+test('preflight requires exact immutable launch binding and distinguishes scheduled from active cutoffs',async()=>{
+  const f=fixture();assert.equal((await runBillingPreflight(f.stripe,f.db,f.config)).launchState,'active');
+  f.config.launchAt='2099-01-01T00:00:00Z';f.state.launch.starts_at='2099-01-01T00:00:00.000+00:00';
+  assert.equal((await runBillingPreflight(f.stripe,f.db,f.config)).launchState,'scheduled');
+  f.state.launch.starts_at='2099-01-01T00:00:01Z';const mismatch=await runBillingPreflight(f.stripe,f.db,f.config);
+  assert.equal(mismatch.launchState,'mismatch');assert.equal(failed(mismatch,'launch_cutoff'),true);
+  f.state.launch=null;assert.equal((await runBillingPreflight(f.stripe,f.db,f.config)).launchState,'unconfigured');
+  for(const launchAt of [undefined,'not-a-date','2099-02-30T00:00:00Z']){const g=fixture();g.config.launchAt=launchAt;assert.equal(failed(await runBillingPreflight(g.stripe,g.db,g.config),'configuration'),true);assert.equal(g.calls.length,0);}
 });
 
 test('wrong account stops subsequent inspection and invalid configuration performs no reads', async () => {

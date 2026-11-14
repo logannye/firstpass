@@ -1,7 +1,7 @@
 import { emptyBillingState, entitlement, type BillingState } from './entitlement-core.ts';
 import { weeklyAllowance } from './allowance-core.ts';
 import { WEEK_MS, WEEKLY_QUESTION_LIMIT } from './terms.ts';
-import { billingLive } from './runtime.ts';
+import { billingLive, billingLaunchAt } from './runtime.ts';
 
 export type PaymentState = 'pending' | 'action_required' | 'failed' | 'canceled' | 'stopping' | null;
 export type PaymentStatus = { state: Exclude<PaymentState, 'stopping'>; invoiceId?: string; updatedAt: string; invoiceCreated?: number; recoverable?: boolean };
@@ -21,9 +21,41 @@ export async function membershipFor(db: any, userId: string): Promise<Membership
   return data;
 }
 
+type LaunchMembership = {
+  configured: boolean; launched: boolean; startsAt: string | null; evaluatedAt: string;
+  row: MembershipRow | null;
+};
+
+// The database clock and account creation timestamp decide the founding cohort.
+// The grant is committed under the same row lock used by billing state writes,
+// before an access decision or a new purchase can observe this membership.
+export async function launchMembershipFor(db: any, userId: string): Promise<LaunchMembership> {
+  const { data, error } = await db.rpc('ensure_billing_launch_membership', { p_user_id: userId });
+  if (error) throw error;
+  if (!data || typeof data.configured !== 'boolean' || typeof data.launched !== 'boolean' ||
+      !Number.isFinite(Date.parse(data.evaluatedAt)) || (data.launched && (!data.configured || !data.row))) {
+    throw new Error('billing launch state unavailable');
+  }
+  const expected = billingLaunchAt();
+  if (expected !== null && data.configured && Date.parse(data.startsAt) !== expected) {
+    throw new Error('billing launch configuration mismatch');
+  }
+  return data;
+}
+
+export async function purchaseMembershipFor(db: any, userId: string): Promise<MembershipRow> {
+  const launch = await launchMembershipFor(db, userId);
+  if (!launch.launched || !launch.row) throw new Error('billing launch is not active');
+  if (entitlement(launch.row.state, Date.parse(launch.evaluatedAt), true).full) {
+    throw new Error('full access is already available');
+  }
+  return launch.row;
+}
+
 export async function accessFor(db: any, userId: string, now = Date.now(), live = billingLive()) {
   if (!live) return entitlement(null, now, false);
-  return entitlement((await membershipFor(db, userId))?.state ?? null, now, true);
+  const launch = await launchMembershipFor(db, userId);
+  return entitlement(launch.row?.state ?? null, Date.parse(launch.evaluatedAt), launch.launched);
 }
 
 export async function weeklyFor(db: any, userId: string, now = Date.now()) {
@@ -64,8 +96,10 @@ export async function changeMembership(
 }
 
 export async function planFor(db: any, userId: string, now = Date.now(), offersLive = true) {
-  const row = await membershipFor(db, userId);
-  const access = entitlement(row?.state ?? null, now, true);
+  const launch = offersLive ? await launchMembershipFor(db, userId) : null;
+  if (launch) now = Date.parse(launch.evaluatedAt);
+  const row = launch ? launch.row : await membershipFor(db, userId);
+  const access = entitlement(row?.state ?? null, now, launch ? launch.launched : true);
   const grants = (row?.state.grants ?? []).filter(g => Date.parse(g.expiresAt) > now);
   const grant = grants.find(g => g.expiresAt === access.until);
   const allowance = !offersLive || access.full ? null : await weeklyFor(db, userId, now);
@@ -82,7 +116,7 @@ export async function planFor(db: any, userId: string, now = Date.now(), offersL
     ...access,
     source: grant?.source ?? (row?.state.invoices.some(i => i.status === 'paid') ? 'stripe' as const : null),
     canManage, paymentState, initialInvoiceDelay: row?.checkout_flow === 'setup_schedule',
-    canCheckout: !access.full && !row?.deleting && !['pending', 'failed', 'action_required', 'stopping'].includes(paymentState ?? ''),
+    canCheckout: (!launch || launch.launched) && !access.full && !row?.deleting && !['pending', 'failed', 'action_required', 'stopping'].includes(paymentState ?? ''),
     canRecover: canManage && needsRecovery && !!row?.payment_status?.invoiceId && row?.payment_status?.recoverable === true,
     canStop: canManage && !row?.deleting && paymentState !== 'canceled' &&
       (!!row?.stripe_subscription_id || checkoutPending || paymentState !== null),

@@ -51,6 +51,19 @@ test('Managed Checkout uses hosted subscription mode with immutable terms and no
   assert.equal(f.calls.some(c=>c.method==='customers.update'),false);
 });
 
+test('a health outage after preparation refuses the provider POST; the successful check is bound to the exact attempt',async()=>{
+  const f=setup();f.row.checkout_managed_terms=null;f.row.checkout_flow='setup_schedule';
+  f.failRpc=name=>name==='assert_billing_purchase_health';
+  await assert.rejects(startManagedCheckout(f.db,f.stripe,config,USER,T,consent));
+  assert.equal(f.calls.some(c=>c.method==='db.prepare_billing_managed_checkout'),true);
+  assert.equal(f.calls.some(c=>c.method==='checkout.create'),false);
+  const g=setup();g.row.checkout_managed_terms=null;g.row.checkout_flow='setup_schedule';
+  await startManagedCheckout(g.db,g.stripe,config,USER,T,consent);
+  const check=g.calls.findIndex(c=>c.method==='db.assert_billing_purchase_health');
+  assert.deepEqual(g.calls[check].args,{p_attempt:g.row.checkout_attempt,p_user_id:USER});
+  assert.equal(g.calls[check+1].method,'checkout.create');
+});
+
 test('completion verifies an exact finite bound before resolving the durable pending cap',async()=>{
   const f=setup();await completeManagedCheckout(f.db,f.stripe,config,f.session,T);
   const update=f.calls.find(c=>c.method==='subscriptions.update');
