@@ -13,6 +13,8 @@ rehearsal, keep practice free, a monthly price with a cap) and asked for it to b
 as a design.
 A reviewer that had not seen the work read the first draft against the code; what it found
 is folded in.
+**Implementation clarification (2026-11-14):** Logan requested resolution of the review findings and continued implementation, with charging disabled and pull requests for review. The clarifications below preserve the approved price and launch conditions: payments are counted within a purchase cycle; invoice outcomes and independent grants are retained; and prospective legal disclosure is the exception to hidden plan marketing while billing is off.
+
 **Everything else in this document is Claude's proposal.** The calls that most deserve a
 look are numbered under "Decisions". Prices are starting points to test, not measured
 demand.
@@ -164,14 +166,17 @@ Three ways to charge were considered.
 ### The price
 
 > **$15 a month. The fourth payment is the last.**
-> After it you have full access for two years from that payment, and you are never
-> charged again. Stop any time before that and you keep access to the end of the
+> After it you have full access for two years from that payment, with no further
+> automatic payments. Stop any time before that and you keep access to the end of the
 > month you paid for.
 
-- Four payments, $60 in all. Payments count across the life of the account: a student
-  who pays twice, stops, and comes back a year later has two left. When the two years
-  end the account is on the free plan again and may buy full access again on the same
-  terms (decision 10).
+- Four payments, $60 in all, for one purchase cycle. A student who pays twice, stops,
+  and comes back a year later has two left in that cycle. The fourth qualifying payment
+  grants 730 days from its payment date, not the first payment date. Once that capped
+  access expires, the account is free again. A new cycle starts only if the student
+  explicitly buys again on the same terms (decision 10); it is never renewed into a
+  fifth automatic payment. Old invoices keep their original cycle identity. A refund
+  in an old cycle does not alter the count in a later cycle.
 - **The first-pass promise:** a paid-up student who sits Step 1 and does not pass writes
   to support and gets a further year, free, from the later of that day and the day their
   access would have ended. Their word is enough; no score report is
@@ -236,26 +241,28 @@ the payments count, and access runs to the later of the two dates.
 
 For the builder. Names are suggestions except where a test or a rule depends on them.
 
-- **One new table, `memberships`**, one row per account that has ever had full access:
-  the Stripe customer and subscription references, `payments_made`, `paid_through`, and
-  `source` (`stripe`, `founding`, `assistance`, `promise`). Beside it, a record of each
-  Stripe invoice already counted, because Stripe sends an event more than once and
-  "add one" must not count twice. No policy lets the browser
-  read it; the server reads it with the service client, as it reads `items`.
-- **`lib/billing/entitlement-core.ts`**, pure and tested without a database: given a
-  membership row and the time, does this account have full access, until when, and how
-  many payments are left.
+- **A durable billing record**, scoped to the account and readable only by the server:
+  the Stripe customer/subscription references, purchase cycles, invoice identities and
+  outcomes, independent access grants, and processed Stripe event identities. Derived
+  totals may be cached, but are never the only evidence of what access remains. Refunds
+  and disputes retain their invoice rows; deleting a deduplication record is forbidden.
+- **`lib/billing/entitlement-core.ts`**, pure and tested without a database: given the
+  cycle, invoice and grant records and a clock, calculate access, its end and payments
+  left in the current cycle. Each valid invoice supplies its own paid period; four valid
+  invoices in a cycle supply 730 days from the fourth payment's date. Access is the
+  latest end supplied by any valid invoice, completed cycle or independent grant.
 - **`lib/billing/allowance-core.ts`**, pure: the weekly allowance, written beside
   `dailyAllowance` and in its style (a sliding seven days, and the time the account may
   start a block again).
 - **Three routes:** start a checkout, open Stripe's payment page for an existing
-  customer, and receive Stripe's events. The events route lives outside `/api` and is the only
-  thing a browser can reach that writes `memberships`, and only after checking the
-  event's signature. A paid invoice adds one to `payments_made` and moves `paid_through`
-  to the end of that billing period, or from the later of now and `paid_through` for a
-  student who returns early; the fourth sets it to two years after that payment. A
-  refund or a dispute reverses that payment's count and its time, the fourth included,
-  and the student may pay again. A failed payment gives no access past `paid_through`.
+  customer, and receive Stripe's events. The events route lives outside `/api` and checks
+  the signature against the raw body. An atomic transaction records the event and invoice
+  outcome together, so concurrent deliveries cannot count twice. A paid invoice is
+  identified by its immutable invoice and cycle IDs. A full refund or dispute removes
+  that invoice's contribution and recomputes access from the remaining records, preserving
+  later valid payments and all unrelated grants. Refunded/disputed outcomes remain terminal
+  when a paid event is replayed, even with a different event ID. A failed payment creates
+  no entitlement. A grant retry uses the same grant ID and cannot extend access twice.
 - **Free grants are written by a script** run with the service client (founding
   members, fee assistance, the promise), never by a route.
 - **Deleting an account cancels its Stripe subscription first** and is refused if that
@@ -271,9 +278,12 @@ For the builder. Names are suggestions except where a test or a rule depends on 
   without full access, and still resumes a day in progress for anyone. `POST /api/block`
   applies the weekly allowance to an account without full access.
 - **One switch, `BILLING_LIVE`,** a server environment variable that the wording reads
-  too. Off, every account has full access and no page mentions
-  a plan; the code can be merged and tested long before anyone is charged. On, the gates
-  and the pages apply.
+  too. Off, every account has full access, the weekly allowance is not enforced, pricing
+  offers and the dashboard plan section are hidden, and checkout/portal/event endpoints
+  cannot create or change billing state. Prospective terms and privacy disclosure are
+  the explicit exception: they may describe a plan that is not yet offered. There is
+  no second availability flag in legal constants. On, the gates and pages apply; this
+  implementation still refuses live Stripe credentials until a separately reviewed launch.
 - **Stripe is added through Vercel's marketplace** so its keys arrive as environment
   variables. Test mode and Stripe's published test cards are used for every test; a live
   key is never used by a test or by Claude.
@@ -332,7 +342,9 @@ Claude's calls. Each is Logan's to change.
    gives away half of what the bank can serve fresh.
 9. **Stripe, through Vercel's marketplace.** It is the one payments product listed there.
 
-10. **After the two years, a student may buy again on the same terms.**
+10. **After the two years, a student may explicitly buy a new cycle on the same terms.**
+    Its counter begins at zero and old invoice outcomes remain retained. A paused,
+    unfinished cycle resumes its existing count; it does not become a new cycle.
 
 ## Left to the builder
 
