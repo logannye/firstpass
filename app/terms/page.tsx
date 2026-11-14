@@ -1,3 +1,4 @@
+import { billingLive } from '@/lib/billing/runtime';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
@@ -128,17 +129,22 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          No paid plan is offered yet. Everything on firstpass is free today, and nothing in this
-          section applies until a paid plan is on sale. When one is, these are its terms.
+          {billingLive()
+            ? 'These terms apply when you buy full access.'
+            : 'No paid plan is offered yet. Everything on firstpass is free today, and nothing in this section applies until a paid plan is on sale. When one is, these are its terms.'}
         </p>
         <p>
           Full access is ${LEGAL.payments.priceUsd} a month. The {PAYMENT_ORDINAL} payment is the
-          last. After it you have full access for two years from that payment, and you are never
-          charged again. The plan renews each month until then, charged to the card you paid with.
+          last. After it you have full access for two years from that payment, with no further
+          automatic payments. The plan renews each month until then, charged to the card you paid with.
         </p>
         <p>
           Stop any time from the Manage payment link on your dashboard. You keep full access to the
-          end of the month you paid for. Payments you have made still count if you come back later.
+          end of the month you paid for. Payments you have made still count if you come back to the same purchase later.
+        </p>
+        <p>
+          When that access ends, your account returns to the free plan. You may choose to buy again
+          on the same terms. That starts a new purchase, with its own payments, only if you ask for it.
         </p>
         <p>
           We refund any payment in full if you ask within {LEGAL.payments.refundDays} days of it, by

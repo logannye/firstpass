@@ -6,6 +6,7 @@ import { Field, Notice } from '@/components/site/FormControls';
 import { deleteAccount, type DeleteState } from './actions';
 
 const MESSAGES: Record<NonNullable<DeleteState['error']>, string> = {
+  billing: 'We could not confirm that future payments have stopped. Your account was not deleted. Finish any checkout in progress, or try again later.',
   mismatch: 'That is not the email address on this account. Nothing was deleted.',
   failed: 'Your account could not be deleted. Nothing was removed. Try again in a minute.',
 };

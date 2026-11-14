@@ -8,6 +8,9 @@ import {
   normalizeExamSession,
 } from '@/lib/exam/session';
 import { allowanceFor, limitRefusal } from '@/lib/exam/limits';
+import { accessFor } from '@/lib/billing/membership';
+import { billingLive } from '@/lib/billing/runtime';
+import { startDecision } from '@/lib/billing/start-decision';
 
 async function currentUser() {
   const supabase = await createClient();
@@ -61,6 +64,14 @@ export async function POST() {
         { error: `finish or abandon the active ${orphanedBlock.mode === 'exam' ? 'Exam' : 'Study'} Mode block first` },
         { status: 409 }
       );
+    }
+
+    // Existing days return above, so access expiring never interrupts a day.
+    const live = billingLive();
+    const access = await accessFor(db, user.id, Date.now(), live);
+    const decision = startDecision({ live, mode: 'exam', full: access.full, resuming: false });
+    if (!decision.allowed) {
+      return NextResponse.json(decision.body, { status: decision.status, headers: decision.headers });
     }
 
     // The daily limit is checked here, where the day starts, and at no block

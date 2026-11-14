@@ -11,6 +11,9 @@ import type { Progress } from '@/lib/exam/progress-core';
 import { LIST_LIMIT, listExamDays, type DayList, type DayListRow } from '@/lib/exam/report';
 import { createClient } from '@/lib/supabase/server';
 import { BySubject, HowYouAreDoing, RecentBlocks, Today } from './Progress';
+import { Plan } from './Plan';
+import { billingLive } from '@/lib/billing/runtime';
+import { planFor } from '@/lib/billing/membership';
 
 export const metadata: Metadata = { title: 'Dashboard', robots: { index: false, follow: false } };
 
@@ -96,6 +99,12 @@ export default async function Dashboard({
     console.error('dashboard: the figures could not be worked out', problem);
   }
   const running = examDays?.days.find((day) => day.kind === 'running') ?? null;
+  const showPlan = billingLive();
+  let plan: Awaited<ReturnType<typeof planFor>> | null = null;
+  if (showPlan) {
+    try { plan = await planFor(serviceClient(), data.user.id); }
+    catch { console.error('dashboard: plan unavailable'); }
+  }
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -129,6 +138,7 @@ export default async function Dashboard({
         <HowYouAreDoing progress={progress} examDays={examDays} />
         <BySubject progress={progress} />
         <RecentBlocks progress={progress} />
+        {showPlan && <Plan plan={plan} />}
 
         <section aria-labelledby="exam-days" className="mt-16 border-t border-rule pt-10">
           <h2 id="exam-days" className="font-display text-[1.75rem] font-medium leading-tight tracking-[-0.01em] text-ink">

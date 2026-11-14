@@ -1,0 +1,74 @@
+import { emptyBillingState, entitlement, type BillingState } from './entitlement-core.ts';
+import { weeklyAllowance } from './allowance-core.ts';
+import { WEEK_MS, WEEKLY_QUESTION_LIMIT } from './terms.ts';
+import { billingLive } from './runtime.ts';
+
+export type MembershipRow = {
+  user_id: string; version: number; state: BillingState;
+  stripe_customer_id: string | null; stripe_subscription_id: string | null;
+  checkout_attempt?: string | null; checkout_expires_at?: string | null; deleting?: boolean;
+};
+
+export async function membershipFor(db: any, userId: string): Promise<MembershipRow | null> {
+  const { data, error } = await db.from('memberships').select('*').eq('user_id', userId).maybeSingle();
+  if (error) throw error;
+  return data;
+}
+
+export async function accessFor(db: any, userId: string, now = Date.now(), live = billingLive()) {
+  if (!live) return entitlement(null, now, false);
+  return entitlement((await membershipFor(db, userId))?.state ?? null, now, true);
+}
+
+export async function weeklyFor(db: any, userId: string, now = Date.now()) {
+  const rows = [];
+  const pageSize = 500;
+  for (let start = 0; ; start += pageSize) {
+    const { data, error } = await db.from('blocks').select('size, mode, started_at')
+      .eq('user_id', userId).eq('mode', 'study')
+      .gt('started_at', new Date(now - WEEK_MS).toISOString())
+      .order('started_at', { ascending: true }).order('id', { ascending: true })
+      .range(start, start + pageSize - 1);
+    if (error) throw error;
+    rows.push(...(data ?? []));
+    if ((data?.length ?? 0) < pageSize) break;
+  }
+  return weeklyAllowance(rows, now);
+}
+
+// State and event identity are committed in the same database transaction.
+// A version conflict reruns the pure transition against the winner's state.
+export async function changeMembership(
+  db: any, userId: string, change: (state: BillingState) => BillingState, eventId: string | null = null,
+): Promise<{ applied: boolean; duplicate: boolean; row: MembershipRow }> {
+  const initial = await db.rpc('ensure_billing_membership', { p_user_id: userId });
+  if (initial.error) throw initial.error;
+  let row: MembershipRow = initial.data;
+  for (let attempt = 0; attempt < 8; attempt++) {
+    const state = change(row.state ?? emptyBillingState());
+    const { data, error } = await db.rpc('commit_billing_state', {
+      p_user_id: userId, p_expected_version: row.version, p_state: state, p_event_id: eventId,
+    });
+    if (error) throw error;
+    if (data?.applied || data?.duplicate) return data;
+    if (!data?.row) throw new Error('billing write returned no state');
+    row = data.row;
+  }
+  throw new Error('billing state changed; retry');
+}
+
+export async function planFor(db: any, userId: string, now = Date.now()) {
+  const row = await membershipFor(db, userId);
+  const access = entitlement(row?.state ?? null, now, true);
+  const grants = (row?.state.grants ?? []).filter(g => Date.parse(g.expiresAt) > now);
+  const grant = grants.find(g => g.expiresAt === access.until);
+  const allowance = access.full ? null : await weeklyFor(db, userId, now);
+  return {
+    ...access,
+    source: grant?.source ?? (row?.state.invoices.some(i => i.status === 'paid') ? 'stripe' as const : null),
+    canManage: !!row?.stripe_customer_id,
+    weekly: allowance
+      ? { served: allowance.served, left: allowance.left, ...(!allowance.allowed ? { retryAt: allowance.retryAt } : {}) }
+      : { served: 0, left: WEEKLY_QUESTION_LIMIT },
+  };
+}

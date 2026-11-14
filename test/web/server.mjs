@@ -41,7 +41,7 @@ export async function startServer() {
   proc = spawn('npx', ['next', 'start', '-p', String(PORT)], {
     cwd: root,
     stdio: ['ignore', 'pipe', 'pipe'],
-    env: { ...process.env },
+    env: { ...process.env, BILLING_LIVE: '0' },
   });
   proc.stderr.on('data', (b) => process.stderr.write(`[next] ${b}`));
 

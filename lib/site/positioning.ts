@@ -1,3 +1,6 @@
+import { billingLive } from '../billing/runtime.ts';
+import { searchDescription } from './pricing-copy.ts';
+
 // What firstpass is known for, in the words every surface shares: an exact
 // rehearsal of Step 1 test day, repeated until the real one is routine.
 //
@@ -25,7 +28,5 @@ export const POSITIONING = {
   // A search result's title and description. A result cuts a title near 60
   // characters and a description near 160.
   title: 'firstpass | USMLE Step 1, exactly as on test day',
-  description:
-    'Rehearse USMLE Step 1 exactly as you will take it: the same screen, tools, clock and eight-hour ' +
-    'schedule. Practice until test day is just another block. Free.',
+  get description() { return searchDescription(billingLive()); },
 } as const;

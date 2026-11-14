@@ -1,0 +1,74 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { loadTypeScript } from '../load-typescript.mjs';
+import { startDecision } from '../../lib/billing/start-decision.ts';
+
+function fixture({ live = true, full = false, allowed = true, rpcError = null } = {}) {
+  const calls = { rpc: 0, insert: 0 };
+  const items = Array.from({ length: 10 }, (_, n) => ({ id: `q${n}`, stem: 'stem', options: [] }));
+  const db = {
+    async rpc(name, args) {
+      calls.rpc++;
+      assert.equal(name, 'create_study_block_atomic');
+      assert.equal(args.p_user_id, 'owner');
+      assert.equal(args.p_size, 10);
+      assert.equal(args.p_seconds, 900);
+      assert.deepEqual(args.p_item_ids, items.map((item) => item.id));
+      return { error: rpcError, data: allowed ? { allowed: true, block: { id: 'atomic' } }
+        : { allowed: false, served: 120, retryAt: new Date(Date.now() + 10000).toISOString() } };
+    },
+    from(table) {
+      const query = {
+        select() { return query; }, eq() { return query; },
+        insert() { calls.insert++; return query; },
+        async maybeSingle() { return { data: null }; },
+        async single() { return { data: { id: 'direct' } }; },
+        then(resolve) { resolve({ data: table === 'items' ? items : [] }); },
+      };
+      return query;
+    },
+  };
+  const { POST } = loadTypeScript(new URL('../../app/api/block/route.ts', import.meta.url), {
+    'next/server': { NextResponse: Response },
+    '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: { id: 'owner' } } }) } }) },
+    '@/lib/exam/db': { serviceClient: () => db },
+    '@/lib/exam/session': { findActiveExamSession: async () => null },
+    '@/lib/exam/limits': { allowanceFor: async () => ({ allowed: true }) },
+    '@/lib/exam/plan': { planBlock: () => items, blockSeconds: () => 900 },
+    '@/lib/billing/runtime': { billingLive: () => live },
+    '@/lib/billing/start-decision': { startDecision },
+    '@/lib/billing/membership': { accessFor: async () => ({ full }), weeklyFor: async () => ({ allowed: true, served: 80, left: 20 }) },
+  });
+  return { calls, run: () => POST(new Request('http://localhost/api/block', { method: 'POST', body: JSON.stringify({ size: 10 }) })) };
+}
+
+test('free Study insertion uses the decisive atomic result after a successful early check', async () => {
+  const f = fixture();
+  const response = await f.run();
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).blockId, 'atomic');
+  assert.deepEqual(f.calls, { rpc: 1, insert: 0 });
+});
+
+test('a race consuming the allowance returns 429 without a fallback insertion', async () => {
+  const f = fixture({ allowed: false });
+  const response = await f.run();
+  assert.equal(response.status, 429);
+  assert.equal((await response.json()).code, 'weekly_allowance');
+  assert.ok(Number(response.headers.get('Retry-After')) > 0);
+  assert.deepEqual(f.calls, { rpc: 1, insert: 0 });
+});
+
+test('billing-off and full-access Study creation never call the allowance RPC', async () => {
+  for (const options of [{ live: false }, { full: true }]) {
+    const f = fixture(options);
+    assert.equal((await f.run()).status, 200);
+    assert.deepEqual(f.calls, { rpc: 0, insert: 1 });
+  }
+});
+
+test('a failed atomic insertion fails closed without trying a direct insert', async () => {
+  const f = fixture({ rpcError: { code: 'unavailable' } });
+  assert.equal((await f.run()).status, 500);
+  assert.deepEqual(f.calls, { rpc: 1, insert: 0 });
+});
