@@ -3,6 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { BASE as WEB_BASE } from './server.mjs';
+import { searchDescription } from '../../lib/site/pricing-copy.ts';
 
 const BASE = process.env.BILLING_PAGE_BASE || WEB_BASE;
 const live = process.env.BILLING_PAGE_LIVE === '1';
@@ -40,6 +41,17 @@ test('the sitemap lists pricing only when the page is available', async () => {
   const { status, html } = await page('/sitemap.xml');
   assert.equal(status, 200);
   assert.equal(/\/pricing<\/loc>/.test(html), live);
+});
+
+test('search metadata and the shared footer follow the runtime offer', async () => {
+  const { html } = await page('/');
+  const expected = searchDescription(live);
+  for (const name of ['description', 'og:description', 'twitter:description']) {
+    const tag = html.match(new RegExp(`<meta (?:name|property)="${name}" content="([^"]*)"`));
+    assert.equal(tag?.[1], expected, `stale ${name}`);
+  }
+  const credits = (await page('/credits')).html;
+  assert.equal(/href="\/pricing"[^>]*>Plans<\/a>/.test(credits), live);
 });
 
 test('terms and privacy describe current or prospective payment handling consistently', async () => {

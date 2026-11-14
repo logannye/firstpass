@@ -28,5 +28,5 @@ export const POSITIONING = {
   // A search result's title and description. A result cuts a title near 60
   // characters and a description near 160.
   title: 'firstpass | USMLE Step 1, exactly as on test day',
-  description: searchDescription(billingLive()),
+  get description() { return searchDescription(billingLive()); },
 } as const;
