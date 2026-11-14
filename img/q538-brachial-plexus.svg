@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="560" height="380" fill="#fff"/>
+<text x="44" y="55" text-anchor="end" font-weight="bold">C5</text>
+<text x="44" y="115" text-anchor="end" font-weight="bold">C6</text>
+<text x="44" y="180" text-anchor="end" font-weight="bold">C7</text>
+<text x="44" y="250" text-anchor="end" font-weight="bold">C8</text>
+<text x="44" y="305" text-anchor="end" font-weight="bold">T1</text>
+<path d="M56 50L140 86" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+<path d="M56 110L140 86" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+<path d="M140 86L220 86" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+<path d="M56 175L220 175" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+<path d="M56 245L140 272" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+<path d="M56 300L140 272" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+<path d="M140 272L220 272" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+<path d="M220 86L290 100" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M220 86L290 186" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M220 175L290 100" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M220 175L290 186" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M220 272L290 280" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M220 272L290 186" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M290 100L380 100" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+<path d="M290 186L380 186" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+<path d="M290 280L380 280" fill="none" stroke="#000" stroke-width="3" stroke-linejoin="round"/>
+<path d="M380 186L530 168" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M380 186L530 204" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M380 100L440 226" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+<path d="M380 280L440 226" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+<path d="M380 100L530 60" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M380 100L440 226" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M380 280L440 226" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M440 226L530 226" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M380 280L530 300" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="180" y1="86" x2="180" y2="66" stroke="#000" stroke-width="1.2"/>
+<text x="180" y="60" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<line x1="335" y1="100" x2="335" y2="80" stroke="#000" stroke-width="1.2"/>
+<text x="335" y="74" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+<line x1="180" y1="175" x2="180" y2="155" stroke="#000" stroke-width="1.2"/>
+<text x="180" y="149" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+<line x1="335" y1="186" x2="335" y2="166" stroke="#000" stroke-width="1.2"/>
+<text x="335" y="160" text-anchor="middle" font-size="17" font-weight="bold">D</text>
+<line x1="180" y1="272" x2="180" y2="292" stroke="#000" stroke-width="1.2"/>
+<text x="180" y="310" text-anchor="middle" font-size="17" font-weight="bold">E</text>
+<line x1="470" y1="292" x2="470" y2="314" stroke="#000" stroke-width="1.2"/>
+<text x="470" y="332" text-anchor="middle" font-size="17" font-weight="bold">F</text>
+</svg>

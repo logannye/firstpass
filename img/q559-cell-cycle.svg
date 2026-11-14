@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="450" viewBox="0 0 480 450" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="480" height="450" fill="#fff"/>
+<path d="M236 85A140 140 0 0 1 306 346.2L290 318.5A108 108 0 0 0 236 117Z" fill="#ededed" stroke="#000" stroke-width="1.5"/>
+<path d="M306 346.2A140 140 0 0 1 104.4 272.9L134.5 261.9A108 108 0 0 0 290 318.5Z" fill="#c8c8c8" stroke="#000" stroke-width="1.5"/>
+<path d="M104.4 272.9A140 140 0 0 1 166 103.8L182 131.5A108 108 0 0 0 134.5 261.9Z" fill="#ededed" stroke="#000" stroke-width="1.5"/>
+<path d="M166 103.8A140 140 0 0 1 236 85L236 117A108 108 0 0 0 182 131.5Z" fill="#9a9a9a" stroke="#000" stroke-width="1.5"/>
+<text x="355.8" y="198.9" text-anchor="middle" font-size="17" font-weight="bold">G₁</text>
+<text x="193.6" y="347.5" text-anchor="middle" font-size="17" font-weight="bold">S</text>
+<text x="119.5" y="188.6" text-anchor="middle" font-size="17" font-weight="bold">G₂</text>
+<text x="203.9" y="111.2" text-anchor="middle" font-size="17" font-weight="bold">M</text>
+<circle cx="435.2" cy="242.4" r="22" fill="#ededed" stroke="#000" stroke-width="1.5"/>
+<text x="435.2" y="248.4" text-anchor="middle" font-size="16" font-weight="bold">G₀</text>
+<line x1="379.9" y1="230" x2="403.5" y2="235.4" stroke="#000" stroke-width="1.5"/>
+<path d="M412.2 237.4L404.3 231.7L402.6 239.1Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="412.2" y1="248.4" x2="387.2" y2="247.8" stroke="#000" stroke-width="1.5"/>
+<path d="M378.2 247.5L387.1 251.5L387.3 244Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<path d="M283.6 78.5L288.7 80.3L293.7 82.2L298.6 84.3L303.5 86.6L308.3 89L313 91.6L317.6 94.4L322.1 97.3L326.5 100.4L330.8 103.6L335 107L339 110.6L343 114.2L346.8 118L350.4 122L354 126L357.4 130.2" fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="354" y1="126" x2="358.3" y2="131.7" stroke="#000" stroke-width="1.5"/>
+<path d="M363.7 138.9L361.3 129.4L355.2 134Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="306" y1="346.2" x2="315" y2="361.8" stroke="#000" stroke-width="1.5"/>
+<text x="322" y="380" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<line x1="188.1" y1="356.6" x2="182" y2="373.5" stroke="#000" stroke-width="1.5"/>
+<text x="177.2" y="392.6" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+<line x1="166" y1="103.8" x2="157" y2="88.2" stroke="#000" stroke-width="1.5"/>
+<text x="150" y="82" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+<line x1="204.5" y1="88.6" x2="200.5" y2="71" stroke="#000" stroke-width="1.5"/>
+<text x="197.3" y="63.4" text-anchor="middle" font-size="17" font-weight="bold">D</text>
+</svg>
