@@ -5,9 +5,9 @@ import { NextResponse, type NextRequest } from 'next/server';
 const PROTECTED = ['/exam', '/api', '/dashboard', '/account'];
 
 export async function updateSession(request: NextRequest) {
-  // Cron has no interactive user session. Only this exact GET route bypasses
-  // Supabase Auth; its handler checks the dedicated CRON_SECRET before clients.
-  if (request.method === 'GET' && request.nextUrl.pathname === '/api/billing/monitor') {
+  // Machine probes have no interactive session. Only these exact GET routes
+  // bypass Auth; each handler checks its separate dedicated token before I/O.
+  if (request.method === 'GET' && ['/api/billing/monitor', '/api/billing/health'].includes(request.nextUrl.pathname)) {
     return NextResponse.next({ request });
   }
   let supabaseResponse = NextResponse.next({ request });
