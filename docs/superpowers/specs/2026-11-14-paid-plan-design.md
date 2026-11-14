@@ -6,11 +6,18 @@ subsequent implementation decisions below. The owner now authorizes completing
 launch blockers, end-to-end testing, merges, migrations, and deployment, then
 enabling paid production once ready. The four substantive readiness conditions
 under "Before any student is charged" have not been waived. The Stripe live account is connected and Managed Payments setup steps were
-observed as Complete on November 14. Live `charges_enabled` and the intended
-unattended runtime credential/cancellation policy are not yet verified. Physician
-review, explanations, legal review, and name clearance have no completion evidence
-in the repository. The implementation's
-`docs/BILLING.md` and `docs/SANDBOX_RESULTS.md` are the current release record.
+observed as Complete on November 14. A read-only live account check verified
+charges and payouts enabled, details submitted, and active card payments. A
+separate restricted sandbox runtime key then passed automatic cancellation during
+active paid-account deletion and protective cancellation after deliberate cap
+removal, without approval requests. An incident-admission defect found by that
+test is fixed: audited review and fresh worker/monitor evidence are required
+before purchases can resume. Hosted operation and
+production-runtime evidence remain separate gates. The owner confirmed physician,
+legal, and name-clearance reviews are complete and will provide their details;
+explanation content and display are still absent from the implementation.
+The implementation's `docs/BILLING.md`, `docs/SANDBOX_RESULTS.md`, and
+`docs/SANDBOX_E2E_2026_11_14.md` are the current release record.
 
 **Decided by Logan (2026-11-14):** he wants a student-friendly business model in which
 medical students pay a subscription, positioned to be attractive to first-year students
@@ -34,8 +41,10 @@ medical student has to buy.
 Those students already pay for a question bank. Checked on 2026-11-14: UWorld's Step 1
 bank lists at $349 for 30 days and $579 for 360; an AMBOSS membership is $149 a year and
 its question-bank bundles $298 to $378; one NBME self-assessment form is $62. firstpass
-does not replace any of them and should not be priced as if it did: it has 604 questions,
-no explanations, and no physician has read it.
+does not replace any of them and should not be priced as if it did. At the initial
+design checkpoint it had 604 questions, no explanations, and no recorded physician
+review. The owner subsequently confirmed review completion; explanations still
+need implementation.
 
 What it has that they do not sell is the whole test day, on the exam's own screen, with
 the exam's own clock. That is what the site already says it is (`docs/POSITIONING.md`),
@@ -230,14 +239,16 @@ request that turns it on, and the positioning test is changed with them:
 The original approved decision was to wait until all four conditions below are
 true. The newer launch authorization does not itself establish or waive them.
 
-1. **A physician has read the questions a paid day can serve.** No completed review is recorded.
+1. **A physician has read the questions a paid day can serve.** The owner confirmed completion on November 14; review dates, scope, and question-bank version are awaiting details.
 2. **Each question has at least a short explanation**, shown with the answer key after a
    study block and in the exam-day report. Without it the report tells a student what
    they missed and not why.
 3. **The terms cover payment**, the business that takes the money is settled (an
-   individual today), and a lawyer has read the renewal and refund wording.
+   individual today), and a lawyer has read the renewal and refund wording. The
+   owner confirmed review completion; the reviewed wording/version is awaiting details.
 4. **The name is cleared for trade.** The register search found the name crowded; taking
-   money under it raises what that costs.
+   money under it raises what that costs. The owner confirmed clearance completion;
+   its date and outcome details are awaiting the release record.
 
 **Until then: founding members.** Every account made before charging starts gets full
 access free for a year from the day charging starts (decision 3). It rewards the
@@ -285,9 +296,13 @@ For the builder. Names are suggestions except where a test or a rule depends on 
   Hosted subscription Checkout records an explicit FirstPass mandate and creates
   the subscription; verified completion applies and verifies its finite `cancel_at`.
   Initial payment and cap installation are not atomic. The recorded four-payment
-  sandbox test passed, but missing/delayed initial events and protective recovery
-  remain release gates. Later cap removal persists an alert and requests cancellation;
-  the observed development key required owner approval for that action.
+  sandbox test passed, and a later local standalone worker recovered a paid Checkout
+  with both the web app and webhook listener offline. Hosted recovery remains a
+  release gate. Later cap removal persists an alert and requests cancellation;
+  the development agent key required owner approval, while the separate ordinary
+  application runtime key subsequently passed unattended protective cancellation.
+  An incident remains a purchase blocker until audited review and fresh healthy
+  worker/monitor observations. Local recovery is not proof of deployed scheduling.
   A standard setup Checkout / finite Billing schedule remains a distinct alternative
   implementation; it is not silently substituted for the selected Managed Payments
   model. Only verified qualifying paid invoices grant access.
@@ -307,11 +322,15 @@ For the builder. Names are suggestions except where a test or a rule depends on 
 - **Stripe is connected to an authorized sandbox.** The official planner ran;
   actual browser Checkout, signed events, four capped payments, reconciliation,
   and approval-assisted cap-violation recovery are recorded in the implementation's
-  sandbox results. Live charge capability, unattended runtime policy, and the remaining failure/recovery,
-  currency, hosted delivery, runtime approval-policy, and external Link-control
-  scenarios remain open. A sandbox pass is not production activation.
-  Adding Stripe through Vercel and accepting its terms remain Logan's actions. Test mode
-  and Stripe's published test cards are used for validation; no live key is used by an agent.
+  sandbox results. Additional failure/authentication/card-replacement and local
+  outage scenarios passed, and the separate runtime key canceled active billing
+  during account deletion without an approval request. Hosted delivery and
+  scheduling, capacity, remaining lifecycle/currency cases, and external Link
+  controls remain open. Refund testing is owner-deferred. Live account capability
+  is verified; a sandbox pass is not production activation. Test-mode keys and
+  Stripe's published test cards are used for payment validation. The private live
+  key has been used only for read-only identity/activation verification and is not
+  deployed; no live purchase or charge has been made.
 
 ### Order
 
