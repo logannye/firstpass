@@ -21,6 +21,10 @@ The read-only `node tools/approved-explanations.mjs --require-complete` command
 currently fails with 0 approved and 604 missing. Follow
 [APPROVED_EXPLANATIONS.md](../../APPROVED_EXPLANATIONS.md) when the owner supplies
 the reviewed source.
+Independent aggregate health alerting is also prepared, with a read-only endpoint
+and default-disabled GitHub/Resend watchdog. Hosted configuration and actual
+mailbox receipt remain separate release gates; see
+[BILLING_WATCHDOG.md](../../BILLING_WATCHDOG.md).
 The implementation's `docs/BILLING.md`, `docs/SANDBOX_RESULTS.md`, and
 `docs/SANDBOX_E2E_2026_11_14.md` are the current release record.
 

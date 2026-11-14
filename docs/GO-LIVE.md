@@ -76,9 +76,12 @@ servicing. Migration `20261114120000` additionally keeps admission paused for
 unacknowledged incidents even after automatic cancellation succeeds. The preserved
 sandbox incident correctly blocked new purchases; scoped operator review followed
 by fresh worker and monitor passes restored health without changing earned access.
-Hosted delivery, live runtime
-verification, alert transport, and capacity rehearsal remain open. See
-[BILLING_MONITOR.md](BILLING_MONITOR.md) and [BILLING_INCIDENTS.md](BILLING_INCIDENTS.md).
+Hosted delivery, live runtime verification, and capacity rehearsal remain open.
+The combined release now prepares a separate read-only health endpoint and a
+default-disabled GitHub/Resend watchdog. Alert configuration and actual mailbox
+receipt are still unverified; dry-run tests do not establish delivery. See
+[BILLING_MONITOR.md](BILLING_MONITOR.md), [BILLING_INCIDENTS.md](BILLING_INCIDENTS.md),
+and [BILLING_WATCHDOG.md](BILLING_WATCHDOG.md).
 
 Production migration and merge order, founding-cohort handling, and final
 activation checks are recorded in [BILLING.md](BILLING.md#production-release-sequence).

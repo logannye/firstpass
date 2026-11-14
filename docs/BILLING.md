@@ -227,6 +227,16 @@ health without any Stripe mutation or change to earned access. No heartbeat or
 health value was manually cleared.
 See [BILLING_INCIDENTS.md](BILLING_INCIDENTS.md) for the review procedure.
 
+Independent aggregate health alerting is prepared in the combined release.
+A separate token protects a read-only health endpoint; a default-disabled
+GitHub watchdog can observe it and notify through Resend independently of the
+worker and monitor. The CLI defaults to dry-run, and repeated unchanged
+notifications deduplicate by UTC hour and payload. No alert credentials,
+scheduled-job settings, or actual mailbox receipt have been configured or
+verified by this code change. Those hosted setup and delivery rehearsals remain
+release gates. See [BILLING_WATCHDOG.md](BILLING_WATCHDOG.md); observing or emailing
+health cannot acknowledge an incident, refresh health, or resume purchases.
+
 ## Local checks without production services
 
 The migration120 source freeze passed 918 unit tests, 90 PostgreSQL tests,
