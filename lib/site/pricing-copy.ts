@@ -19,3 +19,9 @@ export function searchDescription(live: boolean): string {
     ? 'Rehearse USMLE Step 1 exactly as on test day: the same screen, tools, clock and eight-hour schedule. Practice until it feels familiar. Free to start.'
     : 'Rehearse USMLE Step 1 exactly as you will take it: the same screen, tools, clock and eight-hour schedule. Practice until test day is just another block. Free.';
 }
+
+export function paidTermsIntroduction(offersLive: boolean, servicing: boolean): string {
+  if (offersLive) return 'These terms apply when you buy full access.';
+  if (servicing) return 'New purchases are paused. These terms continue to apply to purchases already made. You can still manage or stop payments from your dashboard.';
+  return 'No paid plan is offered yet. Everything on firstpass is free today, and nothing in this section applies until a paid plan is on sale. When one is, these are its terms.';
+}

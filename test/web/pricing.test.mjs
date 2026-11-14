@@ -7,6 +7,7 @@ import { searchDescription } from '../../lib/site/pricing-copy.ts';
 
 const BASE = process.env.BILLING_PAGE_BASE || WEB_BASE;
 const live = process.env.BILLING_PAGE_LIVE === '1';
+const servicing = process.env.BILLING_PAGE_SERVICING === '1';
 const visible = (html) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
 async function page(path) {
   const response = await fetch(BASE + path, { redirect: 'manual' });
@@ -60,11 +61,15 @@ test('terms and privacy describe current or prospective payment handling consist
   assert.match(terms, /two years from that payment, with no further automatic payments/);
   assert.match(terms, /new purchase, with its own payments, only if you ask for it/);
   assert.match(privacy, /purchase cycles, invoices and their payment or refund status/);
-  if (live) {
+  if (live || servicing) {
     assert.doesNotMatch(terms, /No paid plan is offered yet/);
     assert.doesNotMatch(privacy, /firstpass takes no payment today/);
     assert.match(privacy, /Four companies process data/);
     assert.match(privacy, /Beyond those six/);
+    if (!live) {
+      assert.match(terms, /New purchases are paused/);
+      assert.match(privacy, /New purchases are paused/);
+    }
   } else {
     assert.match(terms, /No paid plan is offered yet/);
     assert.match(privacy, /firstpass takes no payment today/);

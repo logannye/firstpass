@@ -57,12 +57,12 @@ export async function changeMembership(
   throw new Error('billing state changed; retry');
 }
 
-export async function planFor(db: any, userId: string, now = Date.now()) {
+export async function planFor(db: any, userId: string, now = Date.now(), offersLive = true) {
   const row = await membershipFor(db, userId);
   const access = entitlement(row?.state ?? null, now, true);
   const grants = (row?.state.grants ?? []).filter(g => Date.parse(g.expiresAt) > now);
   const grant = grants.find(g => g.expiresAt === access.until);
-  const allowance = access.full ? null : await weeklyFor(db, userId, now);
+  const allowance = !offersLive || access.full ? null : await weeklyFor(db, userId, now);
   return {
     ...access,
     source: grant?.source ?? (row?.state.invoices.some(i => i.status === 'paid') ? 'stripe' as const : null),

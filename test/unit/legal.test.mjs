@@ -57,7 +57,7 @@ test('"deleting an account deletes its blocks, answers and exam days" matches th
 });
 
 test('"you can delete your account yourself from your dashboard" matches the code', () => {
-  says(PRIVACY, /You can delete your account yourself, at any time, from the Delete account link on your dashboard\. It takes effect immediately and cannot be undone\./,
+  says(PRIVACY, /You can request account deletion from the Delete account link on your dashboard\. We stop future payments before deleting the account\. If that step cannot be completed, your account stays intact and the page asks you to try again\. Once deletion succeeds, it takes effect immediately and cannot be undone\./,
     'that an account can be deleted by its owner');
   says(TERMS, /you can delete your account from your dashboard/, 'that an account can be deleted by its owner');
   // The link the policy names is on the dashboard, under that name.
@@ -130,15 +130,15 @@ test('"one cookie that lasts up to an hour" matches the reset cookie, the only o
 test('"three companies process data for us" names each one, and says what the email sender is given', () => {
   const who = PRIVACY.slice(PRIVACY.indexOf("id: 'who-handles-it'"), PRIVACY.indexOf("id: 'how-long'"));
   assert.notEqual(who, '', 'the "Who else handles it" section is no longer where this test reads it');
-  says(who, /\{billingLive\(\) \? 'Four' : 'Three'\} companies process data for us so that firstpass can run\./, 'how many companies handle data');
-  assert.match(who, /billingLive\(\) && <li><strong>\{LEGAL\.payments\.processor\}<\/strong>/, 'Stripe is a processor only once billing is enabled');
+  says(who, /\{handlesPayments \? 'Four' : 'Three'\} companies process data for us so that firstpass can run\./, 'how many companies handle data');
+  assert.match(who, /handlesPayments && <li><strong>\{LEGAL\.payments\.processor\}<\/strong>/, 'Stripe remains a processor while existing payments are serviced');
   assert.deepEqual([...who.matchAll(/<strong>(\w+)<\/strong>/g)].map((m) => m[1]), ['Supabase', 'Vercel', 'Resend', 'ImprovMX', 'Google'],
     'the companies named under "Who else handles it" changed');
   says(who, /<strong>Resend<\/strong> delivers the emails an account needs, such as the one for a password reset\. It is given your email address and the email itself\./,
     'what the email sender does, and what it is given');
   says(who, /Two more carry the email you send us\. <strong>ImprovMX<\/strong> forwards mail sent to(\{' '\})? <ContactEmail \/> to our mailbox, and <strong>Google<\/strong> runs that mailbox, in Gmail\. They are given what you write and the address you write from\./,
     'who carries the mail a reader sends, and what they are given');
-  says(who, /Beyond those \{billingLive\(\) \? 'six' : 'five'\}, we share personal information only in these cases:/, 'the count before the exceptions');
+  says(who, /Beyond those \{handlesPayments \? 'six' : 'five'\}, we share personal information only in these cases:/, 'the count before the exceptions');
   // Supabase still writes the email. It no longer delivers it.
   assert.doesNotMatch(who.replace(/\s+/g, ' '), /also sends our account emails/, 'the page still says Supabase sends the email');
   says(PRIVACY, /Resend keeps its record of an email it has delivered for a limited period that it sets\./,
@@ -244,7 +244,8 @@ test('the terms say what a paid plan costs, when it stops by itself, and how to 
   const paid = TERMS.slice(TERMS.indexOf("id: 'paid-plans'"), TERMS.indexOf("id: 'changes-to-the-service'"));
   assert.notEqual(paid, '', 'the terms have no "Paid plans" section before "Changes to the service"');
   says(paid, /title: 'Paid plans'/, 'the section title');
-  says(paid, /No paid plan is offered yet\./, 'that nothing can be bought today');
+  says(read('lib/site/pricing-copy.ts'), /No paid plan is offered yet\./, 'the prospective copy when offers and servicing are disabled');
+  says(paid, /paidTermsIntroduction\(offersLive, servicing\)/, 'the terms select their current billing context');
   says(paid, /\$\{LEGAL\.payments\.priceUsd\} a month\. The \{PAYMENT_ORDINAL\} payment is the last\./, 'the price and the cap');
   says(paid, /After it you have full access for two years from that payment, with no further automatic payments\./, 'what the last payment buys');
   says(paid, /renews each month until then/, 'that it renews');

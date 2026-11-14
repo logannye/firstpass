@@ -1,4 +1,5 @@
-import { billingLive } from '@/lib/billing/runtime';
+import { billingLive, serviceConfigured } from '@/lib/billing/runtime';
+import { paidTermsIntroduction } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
@@ -14,7 +15,8 @@ export const metadata: Metadata = {
 // different payment from the one the code stops at.
 const PAYMENT_ORDINAL = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'][LEGAL.payments.paymentsToCap - 1];
 
-const sections: LegalSection[] = [
+function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
+  return [
   {
     id: 'what-firstpass-is',
     title: 'What firstpass is',
@@ -129,9 +131,7 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          {billingLive()
-            ? 'These terms apply when you buy full access.'
-            : 'No paid plan is offered yet. Everything on firstpass is free today, and nothing in this section applies until a paid plan is on sale. When one is, these are its terms.'}
+          {paidTermsIntroduction(offersLive, servicing)}
         </p>
         <p>
           Full access is ${LEGAL.payments.priceUsd} a month. The {PAYMENT_ORDINAL} payment is the
@@ -253,6 +253,7 @@ const sections: LegalSection[] = [
     body: <p>Questions about these terms: <ContactEmail />.</p>,
   },
 ];
+}
 
 export default function Terms() {
   return (
@@ -270,7 +271,7 @@ export default function Terms() {
           </p>
         </>
       }
-      sections={sections}
+      sections={sections(billingLive(), serviceConfigured())}
     />
   );
 }

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { LEGAL } from '@/lib/site/legal';
 
 export function PlanAction({ action, children }: { action: 'checkout' | 'portal'; children: React.ReactNode }) {
   const [pending, setPending] = useState(false);
@@ -32,7 +33,9 @@ export function PlanAction({ action, children }: { action: 'checkout' | 'portal'
         className="inline-flex items-center justify-center rounded-md bg-chrome px-5 py-3 font-semibold text-white hover:bg-chrome-deep disabled:cursor-wait disabled:opacity-60">
         {pending ? 'Opening payment settings…' : children}
       </button>
-      {problem && <p role="alert" className="mt-3 max-w-[52ch] text-sm text-red-800">{problem}</p>}
+      {problem && <p role="alert" className="mt-3 max-w-[52ch] text-sm text-red-800">
+        {problem}{' '}<a href={`mailto:${LEGAL.contactEmail}`} className="font-semibold underline underline-offset-4">Contact support</a>
+      </p>}
     </div>
   );
 }
