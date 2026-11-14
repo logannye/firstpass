@@ -206,10 +206,10 @@ applied first. `disciplines` is never sent to the browser.
 
 Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
 
-- **The bank has 484 items; an exam day uses 280 of them.** It is being
+- **The bank has 524 items; an exam day uses 280 of them.** It is being
   grown by half, to 670, in six batches that each land on a usable size
   (`docs/superpowers/plans/2026-11-13-bank-expansion-to-670.md`); q445 to
-  q484 are the first. `docs/bank-topic-ledger.json` names the condition and
+  q484 were the first and q485 to q524 the second. `docs/bank-topic-ledger.json` names the condition and
   the tested fact of every item, so a new item can be checked against what
   the bank already asks.
 - **A full exam day completes on it with no item repeated** (`planExamBlock`
@@ -222,13 +222,17 @@ Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
   with 280 distinct items, every block held Medical Knowledge 13 and Patient
   Care: Diagnosis 4 or 5, and Human Development's 5 items were served;
   `test/unit/examday.test.mjs` drives all fourteen blocks, on the shipped bank
-  as well as on a synthetic 280. At 484 a day is still 280 distinct items and
-  leaves 204 unserved. What stays open: two days share at least 76 items.
-- **77 items (15.9%) show a figure: 42 drawings and 35 pictures.** The
+  as well as on a synthetic 280. At 524 a day is still 280 distinct items and
+  leaves 244 unserved. What stays open: two days share at least 36 items.
+- **82 items (15.6%) show a figure: 47 drawings and 35 pictures.** The
   official sample booklet depends on a picture in about one item in six
-  (section 12). q445 to q484 carry two figures, an electroencephalogram and a
-  frequency curve with three lettered lines, so the share fell from 16.9%;
-  the later batches of the expansion carry more.
+  (section 12). q445 to q484 carry two drawings (an electroencephalogram and
+  a frequency curve with three lettered lines) and q485 to q524 five (a
+  length-tension curve and tubular fluid to plasma ratios answered by
+  letter, insulin after oral and intravenous glucose, two quantal
+  dose-response curves, and an epidemic curve). The share has fallen from
+  16.9% because new pictures need files taken from outside the repository;
+  a later batch of the expansion carries them.
   - The 40 drawings are original, drawn by `tools/gen-figures.mjs` into
     `img/`. The first 17 are two rhythm strips, a pressure-volume loop, a
     flow-volume loop, a lung-volume tracing, renal glucose titration, two
@@ -292,10 +296,11 @@ Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
   deficiency from four causes). Each asks something different, and the
   overlap gate passes, but a block can draw two of them.
 - Several discipline rows sit within a few items of the edge of their
-  published range. At 484: nutrition 15.3% against a floor of 15%,
-  physiology 30.4% against 30%, behavioral sciences 10.3% and anatomy 10.5%
-  against 10%, histology 6.6% against 5%, and genetics 8.7% against a
-  ceiling of 10%.
+  published range. At 524: nutrition 15.1% against a floor of 15% (79
+  items, the fewest that meets it at this size), physiology 31.1% against
+  30%, anatomy 10.3% and behavioral sciences 10.5% against 10%, histology
+  6.7% against 5%, and genetics 8.6% against a ceiling of 10%. Each batch is
+  allocated against all eleven rows before it is written.
   Each new batch has to be planned against all eleven rows at once, because
   adding items to one row lowers every other row's share. The 35 picture
   items of q401 to q444 are mostly pathology and microbiology (now 48.2% and
@@ -313,14 +318,31 @@ Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
   swapping within a system, so a Communication item filed under any other
   system is swapped out of every 40-item block and is never served. A bank
   size is therefore usable only where the two apportionments give those rows
-  the same count: 184, 230, 280, 320, 360, 400, 444 and 484 do (484 gives
-  36 and 36), as do 524, 564, 604, 634 and 670, the sizes the expansion
+  the same count: 184, 230, 280, 320, 360, 400, 444, 484 and 524 do (524
+  gives 39 and 39), as do 564, 604, 634 and 670, the sizes the expansion
   stops at; 228, 231 to 233, 276, 277, 440 and 666 do not. Check this before choosing another size.
 - The Nutrition row (15–20%) is met, but its transcription is still flagged in
   the specification file as needing one look by eye at the source.
 - Cover-the-options and option homogeneity are not machine-checkable. Every
   item has now been read by a second reader who answered it without the key
-  and then criticised it: q445 to q484 as written, the two drawings included
+  and then criticised it: q485 to q524 as written, the five drawings included
+  (40 of 40 keys agreed, read by five readers of eight each; minor findings
+  were applied in 19 items, among them a length-tension curve redrawn with
+  the two slopes of its rising limb, a stem sentence of mine on q520 that
+  gave the answer away, and three biopsy, laboratory and history details
+  that only repeated a diagnosis. The 19 changed were read again, 19 of 19;
+  q504 was rated as needing a fix by two readers independently, because its
+  biopsy description spelled out the name of its key, and it now asks for
+  the cause, keyed to adaptive hyperfiltration. The four changed again were
+  read a third time, 4 of 4, and the three changed after that a fourth time,
+  3 of 3; q496 was re-keyed from A to B along the way, so that the shortest
+  sarcomere is the near-miss and not the answer. Five keyed letters moved
+  with reworded options. Before the reading, q503 was keyed to inulin, not
+  chloride: on a lettered figure the key is the letter, and the test that
+  no two items in a system share a key counts letters too. Declined: a fifth
+  option for q506 and q508, which keep the bank's four-option items at 5%;
+  plotting q520 against clock time; and moving point C of q496 further from
+  the edge of the plateau), q445 to q484 as written, the two drawings included
   (40 of 40 keys agreed; three items were rated as needing a fix, all for a
   cue: q454 named the tuberculosis test ordered before the drug, q456 paired
   contraception counselling with the only option about a fetus and now asks
@@ -469,18 +491,18 @@ removed where the item stood without them, and vital signs added to 62 items.
 The medicine and the keyed answers were not changed except where a reader
 found a fault.
 
-| Measure | Official booklet | This bank (484) |
+| Measure | Official booklet | This bank (524) |
 |---|---|---|
-| Vignette length, words (quartiles) | 77 / 96 / 127 | 87 / 103 / 117 |
+| Vignette length, words (quartiles) | 77 / 96 / 127 | 89 / 104 / 118 |
 | Option length, words (median) | 3 | 3 |
 | Five options | 76% | 79% |
-| "Which of the following is the most likely diagnosis?" verbatim | 5% | 5% |
+| "Which of the following is the most likely diagnosis?" verbatim | 5% | 4% |
 | Opens the reason for the visit with "N-day history of" | 40% | 54% |
-| Full vital signs / partial / "within normal limits" / none | 27 / 15 / 16 / 42% | 29 / 14 / 11 / 47% |
+| Full vital signs / partial / "within normal limits" / none | 27 / 15 / 16 / 42% | 29 / 14 / 10 / 47% |
 | Laboratory values tabulated | 12% | 12% |
-| Depends on a picture | 18% | 16% (42 drawings and 35 photographs, radiographs, scans and micrographs; four more items carry an inline graph) |
+| Depends on a picture | 18% | 16% (47 drawings and 35 photographs, radiographs, scans and micrographs; four more items carry an inline graph) |
 
-The bank's column was recounted at 484 items on 2026-11-13 by a short script
+The bank's column was recounted at 524 items on 2026-11-13 by a short script
 over `data/questions.js` that counts vignette words without the laboratory
 lines. Run on the 444-item bank it gave 86 / 101 / 116 where the earlier hand
 count gave 89 / 104 / 116, so the two methods agree to a few words. It is not

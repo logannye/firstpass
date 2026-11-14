@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="360" viewBox="0 0 540 360" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="540" height="360" fill="#fff"/>
+<line x1="64" y1="20" x2="64" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="516" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="64" y2="311" stroke="#000" stroke-width="1"/>
+<text x="64" y="325" text-anchor="middle">0</text>
+<line x1="139.3" y1="306" x2="139.3" y2="311" stroke="#000" stroke-width="1"/>
+<text x="139.3" y="325" text-anchor="middle">30</text>
+<line x1="214.7" y1="306" x2="214.7" y2="311" stroke="#000" stroke-width="1"/>
+<text x="214.7" y="325" text-anchor="middle">60</text>
+<line x1="290" y1="306" x2="290" y2="311" stroke="#000" stroke-width="1"/>
+<text x="290" y="325" text-anchor="middle">90</text>
+<line x1="365.3" y1="306" x2="365.3" y2="311" stroke="#000" stroke-width="1"/>
+<text x="365.3" y="325" text-anchor="middle">120</text>
+<line x1="440.7" y1="306" x2="440.7" y2="311" stroke="#000" stroke-width="1"/>
+<text x="440.7" y="325" text-anchor="middle">150</text>
+<line x1="516" y1="306" x2="516" y2="311" stroke="#000" stroke-width="1"/>
+<text x="516" y="325" text-anchor="middle">180</text>
+<line x1="59" y1="306" x2="64" y2="306" stroke="#000" stroke-width="1"/>
+<text x="55" y="310" text-anchor="end">0</text>
+<line x1="59" y1="248.8" x2="64" y2="248.8" stroke="#000" stroke-width="1"/>
+<text x="55" y="252.8" text-anchor="end">20</text>
+<line x1="59" y1="191.6" x2="64" y2="191.6" stroke="#000" stroke-width="1"/>
+<text x="55" y="195.6" text-anchor="end">40</text>
+<line x1="59" y1="134.4" x2="64" y2="134.4" stroke="#000" stroke-width="1"/>
+<text x="55" y="138.4" text-anchor="end">60</text>
+<line x1="59" y1="77.2" x2="64" y2="77.2" stroke="#000" stroke-width="1"/>
+<text x="55" y="81.2" text-anchor="end">80</text>
+<line x1="59" y1="20" x2="64" y2="20" stroke="#000" stroke-width="1"/>
+<text x="55" y="24" text-anchor="end">100</text>
+<text x="290" y="348" text-anchor="middle">Time (min)</text>
+<text x="16" y="163" text-anchor="middle" transform="rotate(-90 16 163)">Plasma insulin (μU/mL)</text>
+<path d="M64 283.1C70.3 268.8 89.1 225.9 101.7 197.3C114.2 168.7 126.8 131.5 139.3 111.5C151.9 91.5 164.4 80.1 177 77.2C189.6 74.3 195.8 81 214.7 94.4C233.5 107.7 264.9 137.7 290 157.3C315.1 176.8 340.2 195.9 365.3 211.6C390.4 227.4 415.6 241.2 440.7 251.7C465.8 262.1 503.4 270.7 516 274.5" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M64 283.1C70.3 278.4 89.1 265 101.7 254.5C114.2 244 126.8 228.3 139.3 220.2C151.9 212.1 164.4 207.3 177 205.9C189.6 204.5 195.8 206.9 214.7 211.6C233.5 216.4 264.9 226.9 290 234.5C315.1 242.1 340.2 251.2 365.3 257.4C390.4 263.6 415.6 267.9 440.7 271.7C465.8 275.5 503.4 278.8 516 280.3" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<line x1="327.7" y1="37.2" x2="361.7" y2="37.2" stroke="#000" stroke-width="2"/><text x="369.7" y="41.2" text-anchor="start">Oral glucose</text>
+<line x1="327.7" y1="57.2" x2="361.7" y2="57.2" stroke="#000" stroke-width="2" stroke-dasharray="7 5"/><text x="369.7" y="61.2" text-anchor="start">Intravenous glucose</text>
+</svg>

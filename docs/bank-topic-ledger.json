@@ -3870,5 +3870,325 @@
   "diagnosis": "Possible suicidal thinking in adult",
   "concept": "Express concern and ask directly about suicide",
   "asks": "communication"
+ },
+ {
+  "id": "q485",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Toddler iron deficiency from cow milk",
+  "concept": "Excess cow milk gives inadequate dietary iron",
+  "asks": "cause"
+ },
+ {
+  "id": "q486",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Factor V Leiden with oral contraceptive",
+  "concept": "Factor Va resists inactivation by activated protein C",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q487",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Polycythemia vera",
+  "concept": "Clonal stem cell proliferation with low erythropoietin",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q488",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Follicular lymphoma t(14;18)",
+  "concept": "BCL2 overexpression inhibits apoptosis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q489",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rh-negative pregnancy, anti-D immune globulin",
+  "concept": "Clears fetal D-positive erythrocytes before sensitization",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q490",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tacrolimus nephrotoxicity after transplant",
+  "concept": "Tacrolimus inhibits calcineurin",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q491",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Posttraumatic stress disorder",
+  "concept": "Intrusion, avoidance, hyperarousal for over a month",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q492",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lithium nephrogenic diabetes insipidus",
+  "concept": "High sodium, dilute urine, high ADH",
+  "asks": "finding"
+ },
+ {
+  "id": "q493",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Facial nerve palsy",
+  "concept": "Stapedius paralysis causes hyperacusis",
+  "asks": "finding"
+ },
+ {
+  "id": "q494",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sporadic Creutzfeldt-Jakob disease",
+  "concept": "Self-propagating prion protein misfolding",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q495",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "ADHD treated with methylphenidate",
+  "concept": "Inhibits dopamine and norepinephrine reuptake",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q496",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Skeletal muscle length-tension curve",
+  "concept": "Shallow rising limb: thin filaments overlap, thick filaments short of the Z discs",
+  "asks": "structure"
+ },
+ {
+  "id": "q497",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Limited systemic sclerosis (CREST)",
+  "concept": "Anticentromere antibodies",
+  "asks": "finding"
+ },
+ {
+  "id": "q498",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ewing sarcoma",
+  "concept": "t(11;22) EWSR1-FLI1 translocation",
+  "asks": "finding"
+ },
+ {
+  "id": "q499",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nickel allergic contact dermatitis",
+  "concept": "Type IV reaction mediated by CD4+ T lymphocytes",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q500",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibromuscular dysplasia, renovascular hypertension",
+  "concept": "Renin secretion by juxtaglomerular cells",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q501",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "PCSK9 inhibitor in familial hypercholesterolemia",
+  "concept": "Decreased degradation of LDL receptors",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q502",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Viral myocarditis",
+  "concept": "Coxsackievirus B",
+  "asks": "cause"
+ },
+ {
+  "id": "q503",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proximal tubule TF/P ratios",
+  "concept": "Inulin TF/P rises to about 3",
+  "asks": "structure"
+ },
+ {
+  "id": "q504",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Obesity-related focal segmental glomerulosclerosis",
+  "concept": "Adaptive glomerular hyperfiltration causes the proteinuria",
+  "asks": "cause"
+ },
+ {
+  "id": "q505",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Silicosis",
+  "concept": "Increased risk of active tuberculosis",
+  "asks": "other"
+ },
+ {
+  "id": "q506",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Croup",
+  "concept": "Parainfluenza virus",
+  "asks": "cause"
+ },
+ {
+  "id": "q507",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transudative pleural effusion in heart failure",
+  "concept": "Increased capillary hydrostatic pressure",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q508",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastrinoma",
+  "concept": "Paradoxical gastrin rise after secretin",
+  "asks": "finding"
+ },
+ {
+  "id": "q509",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hepatocellular carcinoma in hepatitis B cirrhosis",
+  "concept": "Arterial enhancement, washout, high AFP",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q510",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sleeve gastrectomy and appetite",
+  "concept": "Ghrelin from the gastric fundus falls",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q511",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Incretin effect",
+  "concept": "GLP-1 augments insulin after oral glucose",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q512",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Insulinoma",
+  "concept": "High insulin, C-peptide, proinsulin with negative sulfonylurea screen",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q513",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Granulosa cell tumor",
+  "concept": "Estrogen-secreting ovarian tumor with Call-Exner bodies",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q514",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gestational diabetes",
+  "concept": "Human placental lactogen causes insulin resistance",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q515",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Benign prostatic hyperplasia, tamsulosin",
+  "concept": "Alpha1 blockade relaxes prostatic smooth muscle",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q516",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantal dose-response curves",
+  "concept": "Therapeutic index = TD50 / ED50",
+  "asks": "calculation"
+ },
+ {
+  "id": "q517",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fabry disease",
+  "concept": "Alpha-galactosidase A deficiency",
+  "asks": "cause"
+ },
+ {
+  "id": "q518",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measles in undernourished child",
+  "concept": "Vitamin A supplementation reduces complications",
+  "asks": "other"
+ },
+ {
+  "id": "q519",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cyanide poisoning from smoke",
+  "concept": "Lactic acidosis with high venous oxygen saturation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q520",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Food-borne outbreak epidemic curve",
+  "concept": "Point-source exposure",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q521",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Prevalence and test characteristics",
+  "concept": "Sensitivity and specificity unchanged; NPV falls",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q522",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Colleague prescribing error",
+  "concept": "State the concern directly and ask the intended dose",
+  "asks": "communication"
+ },
+ {
+  "id": "q523",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Brain death explained to parents",
+  "concept": "Say plainly that he has died",
+  "asks": "communication"
+ },
+ {
+  "id": "q524",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Research participant wants to withdraw",
+  "concept": "May withdraw any time without loss of care",
+  "asks": "communication"
  }
 ]
