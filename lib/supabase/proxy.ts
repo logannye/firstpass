@@ -5,6 +5,11 @@ import { NextResponse, type NextRequest } from 'next/server';
 const PROTECTED = ['/exam', '/api', '/dashboard', '/account'];
 
 export async function updateSession(request: NextRequest) {
+  // Cron has no interactive user session. Only this exact GET route bypasses
+  // Supabase Auth; its handler checks the dedicated CRON_SECRET before clients.
+  if (request.method === 'GET' && request.nextUrl.pathname === '/api/billing/monitor') {
+    return NextResponse.next({ request });
+  }
   let supabaseResponse = NextResponse.next({ request });
 
   const supabase = createServerClient(

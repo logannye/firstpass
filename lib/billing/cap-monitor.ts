@@ -43,14 +43,14 @@ async function inspect(db: any, stripe: Stripe, config: BillingConfig, job: Moni
   catch (error) { if (error instanceof MonitorIssue) throw error; throw new MonitorIssue('identity'); }
 }
 
-export async function runCapMonitor(db: any, stripe: Stripe, config: BillingConfig, options: { limit?: number; runId?: string } = {}) {
+export async function runCapMonitor(db: any, stripe: Stripe, config: BillingConfig, options: { limit?: number; runId?: string; deadlineAt?: number } = {}) {
   const limit = options.limit ?? 20, runId = options.runId ?? randomUUID();
-  if (config.integration !== 'managed_payments' || !Number.isInteger(limit) || limit < 1 || limit > 100 || !/^[0-9a-f-]{36}$/i.test(runId)) throw new Error('invalid monitor scope');
+  const deadline = options.deadlineAt ?? Date.now() + 45_000;
+  if (config.integration !== 'managed_payments' || !Number.isInteger(limit) || limit < 1 || limit > 100 || !/^[0-9a-f-]{36}$/i.test(runId) || !Number.isFinite(deadline)) throw new Error('invalid monitor scope');
   await assertBillingBinding(db, stripe, config);
   const batch = await rpcRow(db, 'begin_billing_cap_monitor', { p_run_id: runId, p_limit: limit });
   if (batch.busy) return { passed: false, busy: true, coverageComplete: false, inspected: 0 };
   const results: { attempt: string; revision: number; issue: Issue | null }[] = [];
-  const deadline = Date.now() + 45_000;
   for (const job of batch.jobs as MonitorJob[]) {
     if (Date.now() >= deadline) break;
     let issue: Issue | null = null;

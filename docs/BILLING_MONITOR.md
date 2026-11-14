@@ -45,6 +45,11 @@ independent random `CRON_SECRET` through hosting secrets; the route rejects a
 missing or incorrect bearer token before creating a database/provider client.
 It uses the existing mode, canonical origin, account, and database-binding checks.
 The endpoint returns counts/health only, with no customer identities or keys.
+The authentication proxy exempts only `GET /api/billing/monitor` from interactive
+Supabase sign-in, before constructing an Auth client. The handler still requires
+its cron token; all other API paths, lookalike paths, and non-GET requests retain
+the existing session gate. This lets cron reach the handler without a login
+redirect and keeps its health check independent of interactive Auth availability.
 
 Vercel Pro permits one-minute cron intervals. Delivery can be missed or repeated,
 and runs can overlap; the database lease and freshness checks account for these
@@ -56,8 +61,14 @@ a local route test does not prove hosted delivery. See Vercel's
 and [interval limits](https://vercel.com/docs/schedules/cron-jobs/usage-and-pricing).
 
 `BILLING_MONITOR_BATCH_SIZE` accepts 1–100, default 20. The route has a 60-second
-function limit and stops starting new observations after 45 seconds. Oldest and
-unobserved jobs come first. Tune this together with the worker batch limit and
+function limit. Its provider reads share a 40-second deadline, while all network
+work—including the completion RPC—has a 55-second deadline. Individual requests
+have a 10-second timeout with no Stripe SDK retries. The loop uses that same
+absolute provider deadline, including time spent checking account/database
+binding and claiming work. Timed-out observations are recorded as unhealthy when
+the database remains available; a timed-out completion cannot report success.
+These limits leave time to finish health and return before the platform cutoff.
+Oldest and unobserved jobs come first. Tune this together with the worker batch limit and
 rehearse realistic customer volume, Stripe latency, retries, and outages. Twenty
 jobs per minute cannot guarantee a three-minute scan of more than sixty active
 jobs, and slow provider requests reduce capacity further. Incomplete coverage
