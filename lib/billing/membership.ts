@@ -3,10 +3,16 @@ import { weeklyAllowance } from './allowance-core.ts';
 import { WEEK_MS, WEEKLY_QUESTION_LIMIT } from './terms.ts';
 import { billingLive } from './runtime.ts';
 
+export type PaymentState = 'pending' | 'action_required' | 'failed' | 'canceled' | 'stopping' | null;
+export type PaymentStatus = { state: Exclude<PaymentState, 'stopping'>; invoiceId?: string; updatedAt: string; invoiceCreated?: number; recoverable?: boolean };
+
 export type MembershipRow = {
   user_id: string; version: number; state: BillingState;
   stripe_customer_id: string | null; stripe_subscription_id: string | null;
-  checkout_attempt?: string | null; checkout_expires_at?: string | null; deleting?: boolean;
+  checkout_flow?: 'setup_schedule' | 'managed'; checkout_attempt?: string | null; checkout_expires_at?: string | null; deleting?: boolean;
+  checkout_session_pending?: boolean; checkout_session_id?: string | null; checkout_setup_pending?: boolean; checkout_setup_started_at?: string | null;
+  checkout_cycle_id?: string | null; checkout_payment_count?: number | null; stripe_schedule_id?: string | null;
+  billing_stopping?: boolean; payment_status?: PaymentStatus | null; payment_status_version?: number;
 };
 
 export async function membershipFor(db: any, userId: string): Promise<MembershipRow | null> {
@@ -63,10 +69,23 @@ export async function planFor(db: any, userId: string, now = Date.now(), offersL
   const grants = (row?.state.grants ?? []).filter(g => Date.parse(g.expiresAt) > now);
   const grant = grants.find(g => g.expiresAt === access.until);
   const allowance = !offersLive || access.full ? null : await weeklyFor(db, userId, now);
+  const checkoutPending = !!row?.checkout_session_pending || !!row?.checkout_setup_pending || Date.parse(row?.checkout_expires_at ?? '') > now;
+  const storedState = row?.payment_status?.state ?? null;
+  // Only durable server state controls this view. A checkout return URL never
+  // grants access or reports a successful payment. A new reservation takes
+  // precedence over an earlier purchase's cancellation notice.
+  const paymentState: PaymentState = row?.billing_stopping ? 'stopping' : checkoutPending ? 'pending'
+    : storedState ?? (row?.stripe_subscription_id && !row.state.invoices.length ? 'pending' : null);
+  const canManage = !!row?.stripe_customer_id;
+  const needsRecovery = paymentState === 'failed' || paymentState === 'action_required';
   return {
     ...access,
     source: grant?.source ?? (row?.state.invoices.some(i => i.status === 'paid') ? 'stripe' as const : null),
-    canManage: !!row?.stripe_customer_id,
+    canManage, paymentState, initialInvoiceDelay: row?.checkout_flow === 'setup_schedule',
+    canCheckout: !access.full && !row?.deleting && !['pending', 'failed', 'action_required', 'stopping'].includes(paymentState ?? ''),
+    canRecover: canManage && needsRecovery && !!row?.payment_status?.invoiceId && row?.payment_status?.recoverable === true,
+    canStop: canManage && !row?.deleting && paymentState !== 'canceled' &&
+      (!!row?.stripe_subscription_id || checkoutPending || paymentState !== null),
     weekly: allowance
       ? { served: allowance.served, left: allowance.left, ...(!allowance.allowed ? { retryAt: allowance.retryAt } : {}) }
       : { served: 0, left: WEEKLY_QUESTION_LIMIT },

@@ -2,6 +2,7 @@
 -- uncertainty beyond the short Checkout lease: neither another purchase nor
 -- account deletion may discard an unresolved creation attempt.
 alter table public.memberships
+  add column billing_stopping boolean not null default false,
   add column checkout_setup_pending boolean not null default false,
   add column checkout_setup_started_at timestamptz,
   add column checkout_cycle_id text,
@@ -22,6 +23,7 @@ begin
   perform public.ensure_billing_membership(p_user_id);
   select * into strict target from public.memberships where user_id = p_user_id for update;
   if target.deleting then raise exception 'account deletion is in progress' using errcode = 'P0001'; end if;
+  if target.billing_stopping then raise exception 'billing stop is in progress' using errcode = 'P0001'; end if;
   if target.checkout_setup_pending then raise exception 'billing setup outcome is unresolved' using errcode = 'P0001'; end if;
   if target.checkout_expires_at > clock_timestamp() then return to_jsonb(target); end if;
   update public.memberships set checkout_attempt = gen_random_uuid(),
@@ -49,6 +51,7 @@ begin
   end if;
   select * into strict target from public.memberships where user_id = p_user_id for update;
   if target.deleting then raise exception 'account deletion is in progress' using errcode = 'P0001'; end if;
+  if target.billing_stopping then raise exception 'billing stop is in progress' using errcode = 'P0001'; end if;
   if p_attempt is null or target.checkout_attempt is distinct from p_attempt then
     raise exception 'checkout reservation changed or expired' using errcode = 'P0001';
   end if;
@@ -80,7 +83,7 @@ $$;
 -- permission to create a schedule and never replaces a different attempt.
 create function public.resolve_billing_setup(
   p_user_id uuid, p_attempt uuid, p_cycle_id text, p_payments integer,
-  p_customer_id text, p_schedule_id text, p_subscription_id text
+  p_customer_id text, p_schedule_id text, p_subscription_id text, p_terminal boolean default false
 )
 returns jsonb language plpgsql security definer set search_path = pg_catalog, public
 as $$
@@ -88,7 +91,8 @@ declare target public.memberships%rowtype;
 begin
   if p_customer_id is null or length(p_customer_id) not between 1 and 255
     or p_schedule_id is null or length(p_schedule_id) not between 1 and 255
-    or p_subscription_id is null or length(p_subscription_id) not between 1 and 255 then
+    or p_terminal is null or (p_subscription_id is null and not p_terminal)
+    or (p_subscription_id is not null and length(p_subscription_id) not between 1 and 255) then
     raise exception 'invalid payment provider identity' using errcode = '22023';
   end if;
   select * into strict target from public.memberships where user_id = p_user_id for update;
@@ -101,7 +105,7 @@ begin
     raise exception 'billing setup identity or terms changed' using errcode = 'P0001';
   end if;
   if not target.checkout_setup_pending then
-    if target.stripe_schedule_id = p_schedule_id and target.stripe_subscription_id = p_subscription_id then
+    if target.stripe_schedule_id = p_schedule_id and target.stripe_subscription_id is not distinct from p_subscription_id then
       return to_jsonb(target);
     end if;
     raise exception 'billing setup is already resolved' using errcode = 'P0001';
@@ -134,6 +138,64 @@ end;
 $$;
 
 revoke all on function public.claim_billing_setup(uuid, uuid, text, integer, bigint) from public, anon, authenticated;
-revoke all on function public.resolve_billing_setup(uuid, uuid, text, integer, text, text, text) from public, anon, authenticated;
+revoke all on function public.resolve_billing_setup(uuid, uuid, text, integer, text, text, text, boolean) from public, anon, authenticated;
 grant execute on function public.claim_billing_setup(uuid, uuid, text, integer, bigint) to service_role;
-grant execute on function public.resolve_billing_setup(uuid, uuid, text, integer, text, text, text) to service_role;
+grant execute on function public.resolve_billing_setup(uuid, uuid, text, integer, text, text, text, boolean) to service_role;
+
+
+-- Stopping billing is reversible at the product level, but its provider work
+-- must finish before another checkout can begin. Unknown setup outcomes keep
+-- this marker set across retries rather than reporting a successful stop.
+create function public.mark_billing_stopping(p_user_id uuid)
+returns jsonb language plpgsql security definer set search_path = pg_catalog, public
+as $$
+declare target public.memberships%rowtype;
+begin
+  perform public.ensure_billing_membership(p_user_id);
+  select * into strict target from public.memberships where user_id=p_user_id for update;
+  if target.deleting then raise exception 'account deletion is in progress' using errcode='P0001'; end if;
+  if not target.billing_stopping then
+    update public.memberships set billing_stopping=true, version=version+1, updated_at=clock_timestamp()
+      where user_id=p_user_id returning * into target;
+  end if;
+  return to_jsonb(target);
+end;
+$$;
+
+create function public.finish_billing_stop(p_user_id uuid, p_attempt uuid)
+returns jsonb language plpgsql security definer set search_path = pg_catalog, public
+as $$
+declare target public.memberships%rowtype;
+begin
+  select * into strict target from public.memberships where user_id=p_user_id for update;
+  if target.deleting or not target.billing_stopping or target.checkout_setup_pending
+    or target.checkout_attempt is distinct from p_attempt then
+    raise exception 'billing stop is unresolved or changed' using errcode='P0001';
+  end if;
+  update public.memberships set billing_stopping=false, checkout_expires_at=null,
+    version=version+1, updated_at=clock_timestamp() where user_id=p_user_id returning * into target;
+  return to_jsonb(target);
+end;
+$$;
+
+create or replace function public.begin_billing_setup(p_user_id uuid, p_attempt uuid)
+returns jsonb language plpgsql security definer set search_path = pg_catalog, public
+as $$
+declare target public.memberships%rowtype;
+begin
+  perform public.ensure_billing_membership(p_user_id);
+  select * into strict target from public.memberships where user_id=p_user_id for update;
+  if target.deleting or target.billing_stopping then raise exception 'billing is stopping' using errcode='P0001'; end if;
+  if p_attempt is not null and target.checkout_attempt=p_attempt and target.checkout_expires_at is null
+    and (target.stripe_schedule_id is not null or target.stripe_subscription_id is not null) then return to_jsonb(target); end if;
+  if p_attempt is null or target.checkout_attempt is distinct from p_attempt or target.checkout_expires_at is null
+    or target.checkout_expires_at <= clock_timestamp() then raise exception 'checkout reservation changed or expired' using errcode='P0001'; end if;
+  update public.memberships set checkout_expires_at=greatest(checkout_expires_at, clock_timestamp()+interval '5 minutes'),
+    version=version+1, updated_at=clock_timestamp() where user_id=p_user_id returning * into target;
+  return to_jsonb(target);
+end;
+$$;
+revoke all on function public.mark_billing_stopping(uuid) from public, anon, authenticated;
+revoke all on function public.finish_billing_stop(uuid, uuid) from public, anon, authenticated;
+grant execute on function public.mark_billing_stopping(uuid) to service_role;
+grant execute on function public.finish_billing_stop(uuid, uuid) to service_role;

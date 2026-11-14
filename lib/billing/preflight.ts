@@ -1,8 +1,9 @@
 import type Stripe from 'stripe';
 import { PRICE_USD } from './terms.ts';
+import { MANAGED_PAYMENTS_TAX_CODE } from './managed-invoice.ts';
 
 export type PreflightConfig = {
-  mode: 'test' | 'live'; origin: string; key: string; priceId: string;
+  mode: 'test' | 'live'; integration: 'standard' | 'managed_payments'; origin: string; key: string; priceId: string;
   webhookSecret: string; portalConfigurationId: string; accountId: string;
 };
 type Check = { name: string; status: 'pass' | 'fail' | 'manual' };
@@ -13,21 +14,38 @@ export type PreflightReport = {
 
 export const PREFLIGHT_API_VERSION = '2026-10-28.endive';
 export const REQUIRED_BILLING_EVENTS = [
-  'checkout.session.completed', 'invoice.paid', 'charge.refunded',
-  'charge.dispute.created', 'customer.subscription.deleted',
+  'checkout.session.completed', 'checkout.session.async_payment_succeeded', 'checkout.session.async_payment_failed',
+  'invoice.created', 'invoice.updated', 'invoice.paid',
+  'invoice.payment_failed', 'invoice.payment_action_required', 'invoice.finalization_failed',
+  'invoice.voided', 'invoice.marked_uncollectible', 'charge.refunded', 'charge.dispute.created',
+  'customer.subscription.updated', 'customer.subscription.deleted', 'radar.early_fraud_warning.created',
 ] as const;
+export const MANAGED_BILLING_RPCS = ['link_billing_managed_checkout', 'prepare_billing_managed_checkout', 'abandon_billing_managed_checkout',
+  'claim_billing_managed_cap', 'resolve_billing_managed_cap'] as const;
 export const REQUIRED_BILLING_RPCS = [
   'ensure_billing_membership', 'commit_billing_state', 'reserve_billing_checkout',
   'link_billing_provider', 'begin_billing_setup', 'mark_billing_deleting',
   'create_study_block_atomic', 'claim_billing_setup', 'resolve_billing_setup',
+  'commit_billing_payment_status', 'record_billing_alert',
+  'mark_billing_stopping', 'finish_billing_stop',
 ] as const;
 
 const check = (name: string, passed: boolean): Check => ({ name, status: passed ? 'pass' : 'fail' });
-function report(checks: Check[]): PreflightReport {
+function report(checks: Check[], config: PreflightConfig): PreflightReport {
   // A GET cannot inspect every portal retention setting or retrieve an existing
   // endpoint's signing secret. Neither limitation is silently called a pass.
   checks.push({ name: 'portal_retention_settings', status: 'manual' },
-    { name: 'webhook_secret_delivery', status: 'manual' });
+    { name: 'webhook_secret_delivery', status: 'manual' },
+    // Actor-specific approval rules can interrupt subscription cancellation
+    // even when all resource permissions and GET probes succeed. Rehearse the
+    // intended runtime credential under its reviewed account policy.
+    { name: 'runtime_cancellation_approval_policy', status: 'manual' },
+    { name: 'revenue_recovery_settings', status: 'manual' },
+    { name: 'stop_and_resume_rehearsal', status: 'manual' },
+    { name: 'reconciliation_alert_monitoring', status: 'manual' });
+  if (config.integration === 'managed_payments') checks.push(
+    { name: 'managed_payments_activation', status: 'manual' },
+    { name: 'managed_payments_tax_currency_cap_rehearsal', status: 'manual' });
   const counts = { pass: 0, fail: 0, manual: 0 };
   for (const item of checks) counts[item.status]++;
   return { passed: counts.fail === 0, checks, counts };
@@ -36,10 +54,10 @@ function report(checks: Check[]): PreflightReport {
 function validConfig(config: PreflightConfig): boolean {
   try {
     const origin = new URL(config.origin);
-    return ['test', 'live'].includes(config.mode) && origin.origin === config.origin &&
+    return ['test', 'live'].includes(config.mode) && ['standard', 'managed_payments'].includes(config.integration) && origin.origin === config.origin &&
       !origin.username && !origin.password &&
       (config.mode === 'live' ? origin.protocol === 'https:' : ['http:', 'https:'].includes(origin.protocol)) &&
-      config.key.startsWith(`sk_${config.mode}_`) && config.accountId.startsWith('acct_') &&
+      [ `sk_${config.mode}_`, `rk_${config.mode}_` ].some(prefix => config.key.startsWith(prefix)) && config.accountId.startsWith('acct_') &&
       config.priceId.startsWith('price_') && config.portalConfigurationId.startsWith('bpc_') &&
       config.webhookSecret.startsWith('whsec_');
   } catch { return false; }
@@ -54,21 +72,30 @@ async function inspectPrice(stripe: Stripe, config: PreflightConfig): Promise<Ch
     price.currency === 'usd' && price.unit_amount === PRICE_USD * 100 && price.type === 'recurring' &&
     price.recurring?.interval === 'month' && price.recurring.interval_count === 1 &&
     price.recurring.usage_type === 'licensed' && price.billing_scheme === 'per_unit';
-  let productOk = false;
+  let productOk = false, productTaxOk = false;
   try {
     const product = typeof price.product === 'string' ? await stripe.products.retrieve(price.product) : price.product;
     productOk = !!product && !product.deleted && product.active === true && product.livemode === live;
+    if (product && !product.deleted) productTaxOk = (typeof product.tax_code === 'string' ? product.tax_code : product.tax_code?.id) === MANAGED_PAYMENTS_TAX_CODE;
   } catch { /* Missing/deleted/unreadable product is a failed check. */ }
-  return [check('price', priceOk), check('product', productOk)];
+  return [check('price', priceOk), check('product', productOk), ...(config.integration === 'managed_payments'
+    ? [check('managed_price_tax_inclusive', price.tax_behavior === 'inclusive'), check('managed_product_tax_code', productTaxOk)] : [])];
 }
 
 async function inspectPortal(stripe: Stripe, config: PreflightConfig): Promise<Check> {
   try {
     const portal = await stripe.billingPortal.configurations.retrieve(config.portalConfigurationId);
+    // Managed purchases use a finite cancel_at. Portal cancellation controls
+    // can also expose reactivation, which removes that payment bound. Stopping
+    // must go through FirstPass's ownership-checked cancellation endpoint.
+    const cancel = portal.features.subscription_cancel;
+    const cancellationOk = config.integration === 'managed_payments'
+      ? cancel.enabled === false
+      : cancel.enabled === true && cancel.mode === 'immediately' && cancel.proration_behavior === 'none';
     return check('portal', portal.id === config.portalConfigurationId && portal.livemode === (config.mode === 'live') &&
-      portal.active === true && portal.is_default === false && portal.features.subscription_cancel.enabled === true &&
-      portal.features.subscription_cancel.mode === 'immediately' && portal.features.subscription_cancel.proration_behavior === 'none' &&
-      portal.features.subscription_update.enabled === false && portal.features.subscription_pause.enabled === false);
+      portal.active === true && portal.is_default === false && cancellationOk &&
+      portal.features.subscription_update.enabled === false && portal.features.subscription_pause.enabled === false &&
+      portal.features.payment_method_update.enabled === true && portal.features.invoice_history.enabled === true);
   } catch { return check('portal', false); }
 }
 
@@ -96,11 +123,14 @@ async function inspectBinding(db: any, config: PreflightConfig): Promise<Check> 
   } catch { return check('database_binding', false); }
 }
 
-async function inspectSchema(db: any): Promise<Check> {
+async function inspectSchema(db: any, config: PreflightConfig): Promise<Check> {
   try {
     const { data, error } = await db.rpc('billing_schema_health');
     return check('database_schema', !error && data?.memberships === true && data?.billing_events === true &&
-      data?.billing_configuration === true && REQUIRED_BILLING_RPCS.every(name => data?.rpcs?.[name] === true));
+      data?.billing_configuration === true && data?.billing_alerts === true && data?.payment_status === true &&
+      REQUIRED_BILLING_RPCS.every(name => data?.rpcs?.[name] === true) &&
+      (config.integration !== 'managed_payments' || (data?.billing_managed_mandates === true && data?.managed_cap_alerts === true &&
+        MANAGED_BILLING_RPCS.every(name => data?.rpcs?.[name] === true))));
   } catch { return check('database_schema', false); }
 }
 
@@ -109,12 +139,12 @@ async function inspectSchema(db: any): Promise<Check> {
 // created, and raw provider/SDK responses never enter the returned report.
 export async function runBillingPreflight(stripe: Stripe, db: any, config: PreflightConfig): Promise<PreflightReport> {
   const checks = [check('configuration', validConfig(config))];
-  if (checks[0].status === 'fail') return report(checks);
+  if (checks[0].status === 'fail') return report(checks, config);
   let account: Stripe.Account;
   try { account = await stripe.accounts.retrieveCurrent(); }
-  catch { return report([...checks, check('account_identity', false)]); }
+  catch { return report([...checks, check('account_identity', false)], config); }
   checks.push(check('account_identity', account?.id === config.accountId));
-  if (account?.id !== config.accountId) return report(checks);
+  if (account?.id !== config.accountId) return report(checks, config);
   checks.push(check('account_ready', config.mode !== 'live' || (account.charges_enabled === true && account.details_submitted === true)));
   const capability = account.capabilities?.card_payments;
   checks.push(config.mode === 'live' && capability === undefined
@@ -122,7 +152,7 @@ export async function runBillingPreflight(stripe: Stripe, db: any, config: Prefl
     : check('card_payments', config.mode !== 'live' || capability === 'active'));
   const [price, portal, webhook, binding, schema] = await Promise.all([
     inspectPrice(stripe, config), inspectPortal(stripe, config), inspectWebhook(stripe, config),
-    inspectBinding(db, config), inspectSchema(db),
+    inspectBinding(db, config), inspectSchema(db, config),
   ]);
-  return report([...checks, ...price, portal, webhook, binding, schema]);
+  return report([...checks, ...price, portal, webhook, binding, schema], config);
 }

@@ -11,9 +11,9 @@ const PlanAction = ({ action, children }) => jsx.jsx('button', { 'data-action': 
 const LocalTime = ({ iso }) => jsx.jsx('time', { dateTime: iso, children: iso });
 const { Plan } = loadTypeScript(new URL('../../app/dashboard/Plan.tsx', import.meta.url), {
   'react/jsx-runtime': jsx, 'next/link': Link,
-  '@/components/site/LocalTime': { LocalTime }, '@/lib/site/legal': { LEGAL }, './PlanActions': { PlanAction },
+  '@/components/site/LocalTime': { LocalTime }, '@/lib/site/legal': { LEGAL }, './PlanActions': { PlanAction, RefreshPlan: () => jsx.jsx('button', { children: 'Check payment status' }) },
 });
-const summary = (changes = {}) => ({ full: false, until: null, paymentsLeft: 4, source: null, canManage: false, weekly: { served: 0, left: 100 }, ...changes });
+const summary = (changes = {}) => ({ full: false, until: null, paymentsLeft: 4, source: null, canManage: false, paymentState: null, initialInvoiceDelay: false, canCheckout: !changes.full, canRecover: false, canStop: false, weekly: { served: 0, left: 100 }, ...changes });
 const planHtml = props => renderToStaticMarkup(jsx.jsx(Plan, props));
 
 test('enabled offers show the free allowance and Checkout; paused offers show management only for an existing purchase', () => {
@@ -46,7 +46,7 @@ function dashboardFixture({ offersLive = false, servicing = false, plan = summar
     '@/lib/billing/runtime': { billingLive: () => offersLive, serviceConfigured: () => servicing },
     '@/lib/billing/membership': { planFor: async (_db, user, _now, offers) => { counts.plan++; assert.equal(user, 'owner'); assert.equal(offers, offersLive); if (fail) throw new Error('read unavailable'); return plan; } },
   });
-  return { counts, render: async () => renderToStaticMarkup(await module.default({ searchParams: Promise.resolve({}) })) };
+  return { counts, render: async (params = {}) => renderToStaticMarkup(await module.default({ searchParams: Promise.resolve(params) })) };
 }
 
 test('default disabled/off dashboard avoids billing reads and does not show a plan', async () => {
@@ -130,7 +130,7 @@ test('paused plan reads preserve customer management without querying the unused
 test('the real payment action retains a support link after a failed portal request', async () => {
   const states = []; let cursor = 0;
   const { PlanAction: Action } = loadTypeScript(new URL('../../app/dashboard/PlanActions.tsx', import.meta.url), {
-    'react/jsx-runtime': jsx, '@/lib/site/legal': { LEGAL },
+    'react/jsx-runtime': jsx, '@/lib/site/legal': { LEGAL }, '@/lib/billing/terms': { PAYMENT_MANDATE_VERSION: 'firstpass-managed-step1-v1' }, 'next/navigation': { useRouter: () => ({ refresh() {} }) },
     react: { useState(initial) { const index = cursor++; if (!(index in states)) states[index] = initial; return [states[index], value => { states[index] = value; }]; } },
   });
   const render = () => { cursor = 0; return Action({ action: 'portal', children: 'Manage payment' }); };
@@ -150,4 +150,15 @@ test('the real payment action retains a support link after a failed portal reque
   assert.match(html, /role="alert"/); assert.match(html, /temporarily unavailable/);
   assert.match(html, /Contact support/); assert.match(html, new RegExp(`mailto:${LEGAL.contactEmail}`));
   assert.equal(button(render()).props.disabled, false);
+});
+
+
+test('checkout return parameters never manufacture a pending or successful payment state', async () => {
+  const free = dashboardFixture({ offersLive: true, servicing: true });
+  const freePage = await free.render({ billing: 'processing' });
+  assert.match(freePage, /Get full access/); assert.doesNotMatch(freePage, /Payment pending/);
+  const failed = dashboardFixture({ offersLive: true, servicing: true, plan: summary({ paymentState: 'failed', canCheckout: false, canRecover: true, canManage: true }) });
+  const failedPage = await failed.render({ billing: 'paid', success: 'true' });
+  assert.match(failedPage, /payment did not go through/); assert.match(failedPage, /Recover payment/);
+  assert.doesNotMatch(failedPage, /Get full access|Full access until/);
 });

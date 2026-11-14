@@ -1,12 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import Stripe from 'stripe';
-import { runBillingPreflight, REQUIRED_BILLING_RPCS, REQUIRED_BILLING_EVENTS } from '../../lib/billing/preflight.ts';
+import { runBillingPreflight, REQUIRED_BILLING_RPCS, REQUIRED_BILLING_EVENTS, MANAGED_BILLING_RPCS } from '../../lib/billing/preflight.ts';
 import { runCli } from '../../tools/billing-preflight.mjs';
 
 function fixture(mode = 'test') {
   const live = mode === 'live';
-  const config = { mode, origin: 'https://billing.example.test', key: `sk_${mode}_private_fixture`,
+  const config = { mode, integration: 'standard', origin: 'https://billing.example.test', key: `sk_${mode}_private_fixture`,
     accountId: 'acct_fixture', priceId: 'price_fixture', portalConfigurationId: 'bpc_fixture', webhookSecret: 'whsec_private_fixture' };
   const state = {
     account: { id: config.accountId, charges_enabled: true, details_submitted: true, capabilities: { card_payments: 'active' } },
@@ -16,11 +16,12 @@ function fixture(mode = 'test') {
     portal: { id: config.portalConfigurationId, livemode: live, active: true, is_default: false, features: {
       subscription_cancel: { enabled: true, mode: 'immediately', proration_behavior: 'none' },
       subscription_update: { enabled: false }, subscription_pause: { enabled: false },
+      payment_method_update: { enabled: true }, invoice_history: { enabled: true },
     } },
     endpoints: [{ id: 'we_fixture', url: `${config.origin}/billing/events`, status: 'enabled', livemode: live,
       api_version: '2026-10-28.endive', enabled_events: [...REQUIRED_BILLING_EVENTS] }],
     binding: { mode, stripe_account_id: config.accountId },
-    health: { memberships: true, billing_events: true, billing_configuration: true,
+    health: { memberships: true, billing_events: true, billing_configuration: true, billing_alerts: true, payment_status: true,
       rpcs: Object.fromEntries(REQUIRED_BILLING_RPCS.map(name => [name, true])) },
   };
   const calls = [];
@@ -52,10 +53,31 @@ test('test and live preflight use reads only and retain the manual verification 
     assert.equal(result.passed, true);
     assert.ok(result.checks.some(check => check.name === 'portal_retention_settings' && check.status === 'manual'));
     assert.ok(result.checks.some(check => check.name === 'webhook_secret_delivery' && check.status === 'manual'));
+    assert.ok(result.checks.some(check => check.name === 'runtime_cancellation_approval_policy' && check.status === 'manual'));
     assert.ok(f.calls.every(call => call.endsWith('.read') || call === 'webhooks.list'));
     assert.equal(result.counts.fail, 0);
-    assert.equal(result.counts.manual, 2);
+    assert.equal(result.counts.manual, 6);
   }
+});
+
+test('Managed Payments preflight requires the confirmed inclusive price and exact trainingtaxcode without claiming activation', async () => {
+  const f = fixture(); f.config.integration = 'managed_payments';
+  f.state.portal.features.subscription_cancel.enabled = false;
+  f.state.health.billing_managed_mandates = true;
+  f.state.health.managed_cap_alerts = true;
+  f.state.price.tax_behavior = 'inclusive'; f.state.product.tax_code = 'txcd_20060058';
+  Object.assign(f.state.health.rpcs, Object.fromEntries(MANAGED_BILLING_RPCS.map(name => [name, true])));
+  const result = await runBillingPreflight(f.stripe, f.db, f.config);
+  assert.equal(result.passed, true); assert.equal(result.counts.manual, 8);
+  assert.ok(result.checks.some(c => c.name === 'managed_payments_activation' && c.status === 'manual'));
+  f.state.price.tax_behavior = 'exclusive';
+  assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'managed_price_tax_inclusive'), true);
+  f.state.price.tax_behavior = 'inclusive'; f.state.product.tax_code = 'txcd_10103000';
+  assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'managed_product_tax_code'), true);
+  f.state.product.tax_code = 'txcd_20060058'; f.state.health.rpcs.claim_billing_managed_cap = false;
+  assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'database_schema'), true);
+  f.state.health.rpcs.claim_billing_managed_cap = true; f.state.health.managed_cap_alerts = false;
+  assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'database_schema'), true);
 });
 
 test('wrong account stops subsequent inspection and invalid configuration performs no reads', async () => {
@@ -96,13 +118,39 @@ test('price mode, amount, cadence and active product must match the offer', asyn
   }
 });
 
-test('portal must allow immediate cancellation without proration, changes or pause', async () => {
+test('portal must allow payment updates and invoice history, immediate cancellation without proration, changes or pause', async () => {
   for (const mutate of [p => p.livemode = true, p => p.active = false, p => p.is_default = true,
     p => p.features.subscription_cancel.enabled = false, p => p.features.subscription_cancel.mode = 'at_period_end',
     p => p.features.subscription_cancel.proration_behavior = 'create_prorations',
-    p => p.features.subscription_update.enabled = true, p => p.features.subscription_pause.enabled = true]) {
+    p => p.features.subscription_update.enabled = true, p => p.features.subscription_pause.enabled = true,
+    p => p.features.payment_method_update.enabled = false, p => p.features.invoice_history.enabled = false]) {
     const f = fixture(); mutate(f.state.portal);
     assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'portal'), true);
+  }
+});
+
+test('Managed Payments portal disables cancellation and reactivation controls while retaining payment updates and invoice history', async () => {
+  const f = fixture(); f.config.integration = 'managed_payments';
+  // Generic cancellation controls can offer "Don't cancel subscription" and
+  // remove the provider's finite cancel_at bound, even with immediate mode.
+  assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'portal'), true);
+  f.state.portal.features.subscription_cancel.enabled = false;
+  assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'portal'), false);
+  for (const field of ['payment_method_update', 'invoice_history']) {
+    f.state.portal.features[field].enabled = false;
+    assert.equal(failed(await runBillingPreflight(f.stripe, f.db, f.config), 'portal'), true);
+    f.state.portal.features[field].enabled = true;
+  }
+});
+
+test('restricted keys are supported, and failure, authentication, fraud and status subscriptions are required', async () => {
+  const f = fixture(); f.config.key = 'rk_test_restricted_fixture';
+  assert.equal((await runBillingPreflight(f.stripe, f.db, f.config)).passed, true);
+  for (const required of ['invoice.created', 'invoice.updated', 'invoice.payment_failed', 'invoice.payment_action_required',
+    'invoice.finalization_failed', 'invoice.voided', 'invoice.marked_uncollectible', 'customer.subscription.updated', 'radar.early_fraud_warning.created']) {
+    assert.ok(REQUIRED_BILLING_EVENTS.includes(required), required);
+    const missing = fixture(); missing.state.endpoints[0].enabled_events = REQUIRED_BILLING_EVENTS.filter(name => name !== required);
+    assert.equal(failed(await runBillingPreflight(missing.stripe, missing.db, missing.config), 'webhook'), true);
   }
 });
 

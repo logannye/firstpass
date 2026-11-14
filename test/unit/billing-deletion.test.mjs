@@ -1,12 +1,13 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { prepareBillingDeletion } from '../../lib/billing/stripe-deletion.ts';
-import { fixture, env, USER } from './billing-fixtures.mjs';
+import { fixture, env, USER, CYCLE, T, iso, invoice, subscription, schedule } from './billing-fixtures.mjs';
 const REQUEST_URL = env.BILLING_TEST_ORIGIN;
-const ready = () => { const f = fixture(); f.row.checkout_expires_at = null; return f; };
+import { beginCycle } from '../../lib/billing/entitlement-core.ts';
+const ready = () => { const f = fixture(); f.row.checkout_expires_at = null; f.row.state = beginCycle(f.row.state, { id: CYCLE, startedAt: iso(T - 1000) }); return f; };
 
 test('billing off with no migration or provider record never reads credentials or calls Stripe', async () => {
-  const noSecrets = new Proxy({ BILLING_LIVE: '0' }, { get(target, key) { if (key !== 'BILLING_LIVE') throw new Error('secret read'); return target[key]; } });
+  const noSecrets = new Proxy({ BILLING_LIVE: '0' }, { get(target, key) { if (!['BILLING_LIVE', 'BILLING_PROVIDER_MODE'].includes(key)) throw new Error('secret read'); return target[key]; } });
   for (const code of ['42P01', 'PGRST205']) {
     const f = ready(); f.readError = { code };
     await prepareBillingDeletion(f.db, USER, '', noSecrets, f.stripe);
@@ -32,12 +33,12 @@ test('pending Checkout blocks deletion before provider calls', async () => {
   assert.equal(f.calls.some(c => !c.method.startsWith('db.')), false);
 });
 
-test('deletion expires old sessions, cancels every schedule and subscription, and voids open invoices while offers are off', async () => {
+test('deletion expires owned sessions, cancels owned billing, and voids open invoices while offers are off', async () => {
   const f = ready();
-  f.sessions.push({ id: 'cs_old', livemode: false, status: 'open' });
-  f.schedules.push({ id: 'sched_old', livemode: false, status: 'active' }, { id: 'sched_done', livemode: false, status: 'completed' });
-  f.subscriptions.push({ id: 'sub_old', livemode: false, status: 'past_due' }, { id: 'sub_older', livemode: false, status: 'canceled' });
-  f.openInvoices.push({ id: 'in_old', livemode: false, status: 'open' });
+  f.sessions.push({ id: 'cs_old', livemode: false, status: 'open', customer: 'cus_fixture', metadata: { user_id: USER, cycle_id: CYCLE } });
+  f.schedules.push(schedule('sched_old'), schedule('sched_done', 'completed'));
+  f.subscriptions.push(subscription('sub_old', 'past_due'), subscription('sub_older', 'canceled'));
+  f.openInvoices.push({ ...invoice('in_old'), status: 'open' });
   await prepareBillingDeletion(f.db, USER, REQUEST_URL, { ...env, BILLING_LIVE: '0' }, f.stripe);
   assert.equal(f.row.deleting, true);
   assert.equal(f.sessions[0].status, 'expired'); assert.equal(f.schedules[0].status, 'canceled');
@@ -47,13 +48,13 @@ test('deletion expires old sessions, cancels every schedule and subscription, an
 
 test('failed provider cancellation refuses deletion and leaves the deletion interlock set', async () => {
   const f = ready(); f.failCancellation = true;
-  f.schedules.push({ id: 'sched_active', livemode: false, status: 'active' });
+  f.schedules.push(schedule('sched_active'));
   await assert.rejects(prepareBillingDeletion(f.db, USER, REQUEST_URL, env, f.stripe));
   assert.equal(f.row.deleting, true);
 });
 
-test('cleanup cannot bypass the live-key, production, or nonlocal restrictions', async () => {
-  for (const delta of [{ NODE_ENV: 'production' }, { STRIPE_SECRET_KEY: 'sk_live_bad' }, { BILLING_TEST_ORIGIN: 'https://www.firstpassmd.com' }, { STRIPE_SECRET_KEY: '' }]) {
+test('cleanup refuses mismatched key mode and unsafe test deployment origins', async () => {
+  for (const delta of [{ VERCEL_ENV: 'production' }, { STRIPE_SECRET_KEY: 'sk_live_bad' }, { BILLING_ORIGIN: 'https://www.firstpassmd.com' }, { STRIPE_SECRET_KEY: '' }]) {
     const f = ready();
     await assert.rejects(prepareBillingDeletion(f.db, USER, REQUEST_URL, { ...env, BILLING_LIVE: '0', ...delta }, f.stripe));
     assert.equal(f.calls.some(c => !c.method.startsWith('db.')), false);
@@ -64,11 +65,11 @@ test('cleanup cannot bypass the live-key, production, or nonlocal restrictions',
 
 test('uncollectible invoices are voided and drafts cannot advance after deletion', async () => {
   const f = ready();
-  f.openInvoices.push({ id: 'in_uncollectible', status: 'uncollectible', livemode: false }, { id: 'in_draft', status: 'draft', livemode: false, auto_advance: true });
+  f.openInvoices.push({ ...invoice('in_uncollectible'), status: 'uncollectible' }, { ...invoice('in_draft'), status: 'draft', auto_advance: true });
   await prepareBillingDeletion(f.db, USER, REQUEST_URL, env, f.stripe);
-  assert.equal(f.openInvoices[0].status, 'void'); assert.equal(f.openInvoices[1].auto_advance, false);
+  assert.equal(f.openInvoices[0].status, 'void'); assert.equal(f.openInvoices[1].auto_advance, false); assert.equal(f.openInvoices[1].status, 'void');
   const g = ready(); g.failCancellation = true;
-  g.openInvoices.push({ id: 'in_uncollectible', status: 'uncollectible', livemode: false });
+  g.openInvoices.push({ ...invoice('in_uncollectible'), status: 'uncollectible' });
   await assert.rejects(prepareBillingDeletion(g.db, USER, REQUEST_URL, env, g.stripe));
   assert.equal(g.row.deleting, true);
 });
@@ -76,7 +77,7 @@ test('uncollectible invoices are voided and drafts cannot advance after deletion
 import { loadTypeScript } from '../load-typescript.mjs';
 function deleteActionFixture({ failure = false, deleteError = null } = {}) {
   const f = ready();
-  f.schedules.push({ id: 'sched_action', livemode: false, status: 'active' });
+  f.schedules.push(schedule('sched_action'));
   f.failCancellation = failure;
   const order = [];
   f.db.auth = { admin: { deleteUser: async id => { order.push(['delete', id]); return { error: deleteError }; } } };
@@ -121,4 +122,14 @@ test('real deleteAccount action preserves the account on email mismatch or auth 
   const failed = deleteActionFixture({ deleteError: new Error('auth refused') });
   assert.deepEqual(await failed.run(), { error: 'failed' });
   assert.deepEqual(failed.order, [['cleanup-start', USER], ['cleanup-complete', USER], ['delete', USER]]);
+});
+
+
+test('deletion leaves unrelated customer billing intact', async () => {
+  const f = ready();
+  f.openInvoices.push({ id: 'in_unrelated', status: 'open', customer: 'cus_fixture', parent: null, metadata: {} });
+  f.subscriptions.push({ ...subscription('sub_unrelated'), metadata: {}, items: { has_more: false, data: [{ price: { id: 'price_other' }, quantity: 1 }] } });
+  await prepareBillingDeletion(f.db, USER, REQUEST_URL, env, f.stripe);
+  assert.equal(f.openInvoices[0].status, 'open');
+  assert.equal(f.subscriptions[0].status, 'active');
 });

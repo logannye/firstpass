@@ -139,7 +139,7 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
           automatic payments. The plan renews each month until then, charged to the card you paid with.
         </p>
         <p>
-          Stop any time from the Manage payment link on your dashboard. You keep full access to the
+          Stop any time with the Stop future payments button on your dashboard. You keep full access to the
           end of the month you paid for. Payments you have made still count if you come back to the same purchase later.
         </p>
         <p>

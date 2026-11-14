@@ -250,7 +250,7 @@ test('the terms say what a paid plan costs, when it stops by itself, and how to 
   says(paid, /After it you have full access for two years from that payment, with no further automatic payments\./, 'what the last payment buys');
   says(paid, /renews each month until then/, 'that it renews');
   says(paid, /You may choose to buy again on the same terms\. That starts a new purchase, with its own payments, only if you ask for it\./, 'a new cycle requires a new purchase');
-  says(paid, /Stop any time from the Manage payment link on your dashboard\. You keep full access to the end of the month you paid for\./,
+  says(paid, /Stop any time with the Stop future payments button on your dashboard\. You keep full access to the end of the month you paid for\./,
     'how to stop, and what stopping leaves');
   says(paid, /refund any payment in full if you ask within \{LEGAL\.payments\.refundDays\} days/, 'the refund');
   says(paid, /A report for an exam day you have sat stays yours/, 'that stopping takes nothing back');

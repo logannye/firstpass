@@ -115,3 +115,28 @@ test('an expired attempt that never claimed creation cannot create a schedule', 
   assert.equal(f.schedules.length, 0);
   assert.equal(f.calls.some(c => c.method === 'schedules.create'), false);
 });
+
+
+test('a canceled schedule with null subscription resolves terminally and replay never creates again', async () => {
+  const f = ready();
+  const create = f.stripe.subscriptionSchedules.create;
+  f.stripe.subscriptionSchedules.create = async (...args) => { await create(...args); throw new Error('response lost'); };
+  await assert.rejects(completeSetup(f.db, f.stripe, config, completedSession(), T));
+  Object.assign(f.schedules[0], { status: 'canceled', subscription: null, released_subscription: null });
+  f.row.checkout_expires_at = iso(T - 1000);
+  await completeSetup(f.db, f.stripe, config, completedSession(), T);
+  assert.equal(f.row.checkout_setup_pending, false);
+  assert.equal(f.row.stripe_subscription_id, null);
+  await completeSetup(f.db, f.stripe, config, completedSession(), T);
+  assert.equal(f.calls.filter(c => c.method === 'schedules.create').length, 1);
+});
+
+test('a nonterminal schedule without its subscription cannot resolve an uncertain setup', async () => {
+  const f = ready();
+  const create = f.stripe.subscriptionSchedules.create;
+  f.stripe.subscriptionSchedules.create = async (...args) => { await create(...args); throw new Error('response lost'); };
+  await assert.rejects(completeSetup(f.db, f.stripe, config, completedSession(), T));
+  f.schedules[0].subscription = null;
+  await assert.rejects(completeSetup(f.db, f.stripe, config, completedSession(), T));
+  assert.equal(f.row.checkout_setup_pending, true);
+});

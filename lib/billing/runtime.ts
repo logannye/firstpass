@@ -3,3 +3,8 @@
 export function billingLive(env: Record<string, string | undefined> = process.env): boolean {
   return env.BILLING_LIVE === '1';
 }
+
+// Servicing existing purchases must survive a pause in new offers.
+export function serviceConfigured(env: Record<string, string | undefined> = process.env): boolean {
+  return env.BILLING_PROVIDER_MODE === 'test' || env.BILLING_PROVIDER_MODE === 'live';
+}

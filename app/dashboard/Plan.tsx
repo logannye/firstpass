@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import { LocalTime } from '@/components/site/LocalTime';
 import { LEGAL } from '@/lib/site/legal';
-import { PlanAction } from './PlanActions';
+import { PlanAction, RefreshPlan } from './PlanActions';
+import type { PaymentState } from '@/lib/billing/membership';
 
 export type PlanSummary = {
   full: boolean;
@@ -9,6 +10,11 @@ export type PlanSummary = {
   paymentsLeft: number;
   source: 'stripe' | 'founding' | 'assistance' | 'promise' | null;
   canManage: boolean;
+  paymentState: PaymentState;
+  initialInvoiceDelay: boolean;
+  canCheckout: boolean;
+  canRecover: boolean;
+  canStop: boolean;
   weekly: { served: number; left: number; retryAt?: string };
 };
 
@@ -19,12 +25,24 @@ export function Plan({ plan, offersLive, canService }: { plan: PlanSummary | nul
       {!offersLive && <p className="mt-4 max-w-[62ch] leading-relaxed text-muted">New purchases are paused. If you have an existing purchase, its payments and access follow its terms. You can still manage or stop payments.</p>}
       {plan === null ? <div className="mt-4 space-y-4">
         <p className="max-w-[62ch] leading-relaxed text-muted">Your payment details could not be loaded. {canService ? 'You can still try Manage payment, or contact us for help.' : 'Please try again, or contact us for help.'}</p>
-        {canService && <PlanAction action="portal">Manage payment</PlanAction>}
+        {canService && <div className="flex flex-wrap items-start gap-3">
+          <PlanAction action="portal">Manage payment</PlanAction>
+          <PlanAction action="cancel">Stop future payments</PlanAction>
+        </div>}
         <a href={`mailto:${LEGAL.contactEmail}`} className="inline-block font-semibold text-chrome underline underline-offset-4">Contact support</a>
       </div> : (
         <div className="mt-5 flex flex-col items-start gap-6 sm:flex-row sm:items-center sm:justify-between">
           <div className="max-w-[62ch] space-y-3 leading-relaxed text-muted">
-            <p className="font-semibold text-ink">{offersLive ? (plan.full ? 'Full access' : 'Free') : 'Payment settings'}</p>
+            <p className="font-semibold text-ink">{offersLive ? (plan.full ? 'Full access' : plan.paymentState === 'pending' ? 'Payment pending' : 'Free') : 'Payment settings'}</p>
+            {plan.paymentState && <div role="status" className="space-y-3">
+              {plan.paymentState === 'pending' && <p>We are waiting for payment confirmation. {plan.initialInvoiceDelay && 'The first payment can take about an hour after checkout. '}{plan.full ? 'Your current access remains available until the date below.' : 'Full access starts after a successful payment.'} You do not need to start another purchase.</p>}
+              {plan.paymentState === 'action_required' && <p>Your payment needs your confirmation. {plan.canRecover ? 'Choose Recover payment to finish securely on Stripe.' : 'Open Manage payment to review your payment details, or contact support for help.'}</p>}
+              {plan.paymentState === 'failed' && <p>Your payment did not go through. {plan.canRecover ? 'Choose Recover payment to review the invoice and update your payment method.' : 'Open Manage payment to review your payment details, or contact support for help.'}</p>}
+              {plan.paymentState === 'stopping' && <p>We are still checking that future payments have stopped. Please try stopping them again. Your account and remaining access stay in place.</p>}
+              {plan.paymentState === 'canceled' && <p>Future payments have stopped. Your remaining paid or complimentary access is unchanged.</p>}
+              {(plan.paymentState === 'failed' || plan.paymentState === 'action_required') && !plan.canRecover && <a href={`mailto:${LEGAL.contactEmail}`} className="inline-block font-semibold text-chrome underline underline-offset-4">Contact support</a>}
+              {plan.paymentState !== 'canceled' && <RefreshPlan />}
+            </div>}
             {plan.full && plan.until && <p>Full access until <LocalTime iso={plan.until} kind="date" />.</p>}
             {plan.source === 'founding' && plan.full && <p>You are a founding member. There is no reason to pay before your free access ends.</p>}
             {plan.source === 'assistance' && plan.full && <p>Your access is provided through fee assistance.</p>}
@@ -38,8 +56,10 @@ export function Plan({ plan, offersLive, canService }: { plan: PlanSummary | nul
             {offersLive && <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">See the plans</Link>}
           </div>
           <div className="flex shrink-0 flex-col items-start gap-3">
-            {offersLive && !plan.full && <PlanAction action="checkout">Get full access</PlanAction>}
+            {offersLive && plan.canCheckout && <PlanAction action="checkout" paymentsLeft={plan.paymentsLeft}>Get full access</PlanAction>}
+            {canService && plan.canRecover && <PlanAction action="recover">Recover payment</PlanAction>}
             {plan.canManage && <PlanAction action="portal">Manage payment</PlanAction>}
+            {canService && plan.canStop && <PlanAction action="cancel">{plan.paymentState === 'stopping' ? 'Retry stopping payments' : 'Stop future payments'}</PlanAction>}
           </div>
         </div>
       )}
