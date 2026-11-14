@@ -67,7 +67,7 @@ test('"you can delete your account yourself from your dashboard" matches the cod
   const action = read('app/account/delete/actions.ts');
   assert.match(action, /const \{ data \} = await supabase\.auth\.getUser\(\);\s+const user = data\.user;/,
     'the account to delete is no longer taken from the session');
-  assert.match(action, /serviceClient\(\)\.auth\.admin\.deleteUser\(user\.id\)/, 'the action no longer deletes the account');
+  assert.match(action, /db\.auth\.admin\.deleteUser\(user\.id\)/, 'the action no longer deletes the account');
   assert.doesNotMatch(action, /formData\.get\('(id|user|user_id|email)'\)/, 'the form must not say which account to delete');
 });
 
