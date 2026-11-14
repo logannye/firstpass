@@ -1,0 +1,33 @@
+name: billing watchdog
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: billing-watchdog
+  cancel-in-progress: false
+
+jobs:
+  observe:
+    # Unset is disabled. Manual dispatch does not bypass this release switch.
+    if: ${{ vars.BILLING_WATCHDOG_ENABLED == '1' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      # Node built-ins only: no dependency install or billing credentials.
+      - name: Observe and notify
+        env:
+          BILLING_WATCHDOG_ENABLED: '1'
+          BILLING_HEALTH_TOKEN: ${{ secrets.BILLING_HEALTH_TOKEN }}
+          RESEND_API_KEY: ${{ secrets.BILLING_ALERT_RESEND_API_KEY }}
+          BILLING_ALERT_TO: ${{ vars.BILLING_ALERT_TO }}
+        run: node tools/billing-watchdog.mjs --send
