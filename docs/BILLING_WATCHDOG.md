@@ -2,9 +2,13 @@
 
 Prepared code only. Delivery and the scheduled job default off. No email,
 hosting secret, repository setting or provider object was changed to prepare
-this implementation. `support@firstpassmd.com` is the code's default operator
-recipient; confirm the recipient and send-only application credential before
-performing an actual delivery rehearsal.
+this implementation. On November 14 the owner confirmed `support@firstpassmd.com`
+as the recipient and directed proceeding without alert setup for now. The sending
+credential, notification activation, and delivery/receipt rehearsal are deferred,
+not release blockers and not passed checks. Keep the sender and schedule disabled.
+Independent worker/monitor health, durable incident recording and scoped review,
+and failure-closed purchase admission remain required. The setup instructions below
+apply if the notification layer is resumed later.
 
 The existing Edge worker and Vercel monitor enforce payment bounds and record
 health. A separate GitHub Actions runner checks
@@ -80,7 +84,7 @@ errors, including the different-payload 409, do not retry. Resend documents
 and distinguishes [concurrent requests from payload conflicts](https://resend.com/docs/api-reference/errors).
 The implementation uses its [Send Email API](https://resend.com/docs/api-reference/emails/send-email).
 
-## Hosting and evidence still required
+## Evidence before enabling the deferred notification layer
 
 The workflow runs only from `main`, and both schedule and manual dispatch obey
 the explicit repository enable flag. It needs no dependency installation,
@@ -101,5 +105,6 @@ This is aggregate health alerting, not per-incident delivery auditing or a
 recovery-email state machine. Existing incident records and SQL120 review
 requirements remain authoritative. Reading or emailing health cannot clear a
 purchase pause; use [the incident procedure](BILLING_INCIDENTS.md), then fresh
-worker and monitor observations. Email acceptance cannot close a release gate
-that requires an actual recipient or operator response.
+worker and monitor observations. Email acceptance cannot establish mailbox receipt
+or operator response. Those notification checks are deferred for the current
+launch; they must pass before claiming this notification layer works.

@@ -19,8 +19,12 @@ standard flow must not silently substitute for Managed Payments. Neither flow
 provisions access merely because Checkout completed.
 No production migration, grant, deployment, or live charge was performed for the
 recorded sandbox checkpoint. The owner subsequently authorized completing the
-remaining blockers and enabling production once ready; this does not waive the
-readiness gates or remove the current live-purchase code guard.
+remaining blockers and enabling production once ready. On November 14 the owner
+explicitly removed review-documentation and explanation-completeness launch gates
+and deferred alert email setup. Physician, legal, and name-clearance reviews remain
+owner-confirmed complete; explanation content remains 0/604 and deferred. Technical
+billing safety and hosted-operation gates, including the default-off live-purchase
+switch, remain in force. See the current owner decisions below.
 
 A real sandbox browser purchase now passed with signed webhook delivery and a
 $15 tax-inclusive first payment. A subsequent Stripe test-clock run produced
@@ -36,6 +40,18 @@ cancellation was blocked by the development key's approval policy. Later local
 rehearsals verified payment failures and recovery, missed-webhook recovery with
 the app offline, and another owner-approved stop. Unattended runtime policy and
 hosted operation remain launch gates; see [the dated E2E record](SANDBOX_E2E_2026_11_14.md).
+
+## Current preparation checkpoint
+
+On November 14 all 13 pending production migrations were applied through
+`20261114130000`, and schema-health checks passed. The observed 25 users, 604 items
+and 95 responses were preserved. The production database was bound to live Stripe
+account `acct_1UbmYHLMBey7RgXS` at `2026-11-14T23:40:47.88167Z`. No launch cutoff,
+memberships or cap jobs existed at that checkpoint; purchases remained off. A
+fresh private pre-deployment data backup is distinct from the earlier restored
+backup. Hosted runtime, signed webhook, worker and monitor deployment/verification
+are separate remaining steps. Earlier sandbox and read-only observations below
+retain their original time and source scope.
 
 ## Terms implemented
 
@@ -233,8 +249,11 @@ GitHub watchdog can observe it and notify through Resend independently of the
 worker and monitor. The CLI defaults to dry-run, and repeated unchanged
 notifications deduplicate by UTC hour and payload. No alert credentials,
 scheduled-job settings, or actual mailbox receipt have been configured or
-verified by this code change. Those hosted setup and delivery rehearsals remain
-release gates. See [BILLING_WATCHDOG.md](BILLING_WATCHDOG.md); observing or emailing
+verified by this code change. The owner confirmed `support@firstpassmd.com` and
+explicitly deferred email setup, activation, and delivery/receipt rehearsal. These
+are not launch blockers and are not reported as passed. Worker/monitor hosting,
+health and capacity evidence remain required; durable incidents and their review
+are unchanged. See [BILLING_WATCHDOG.md](BILLING_WATCHDOG.md); observing or emailing
 health cannot acknowledge an incident, refresh health, or resume purchases.
 
 ## Local checks without production services
@@ -340,8 +359,9 @@ history, provider account, and environment names before acting.
    #66). Do not skip the independent #62 migration merely because it is absent
    from the earlier #64 branch. Migration 130000 must precede deployment of the
    explanation reader: completed Study grading selects the new column even
-   while the manifest is empty. This explanation schema has not been deployed
-   to production. Importing owner-approved content is a separate, later action;
+   while the manifest is empty. This ordered migration step was subsequently
+   completed in production through 130000 at the checkpoint above. Importing
+   owner-approved content remains a separate, deferred action;
    follow [APPROVED_EXPLANATIONS.md](APPROVED_EXPLANATIONS.md).
 3. Merge the reviewed combined release, preserving the ancestry of #60–67, or
    merge and retarget the original stack in dependency order. Do not omit the
@@ -351,11 +371,14 @@ history, provider account, and environment names before acting.
    the live price and portal settings, review the intended unattended credential
    and approval policy, bind the production database to the verified live account,
    and configure live servicing and the signed public webhook. Keep offers off.
-   Observe actual hosted delivery, reconciliation, alerts, recovery, and stopping.
+   Observe actual hosted webhook delivery, reconciliation, durable incident
+   handling, recovery, and stopping. Email notification setup is owner-deferred.
 5. Resolve the founding-cohort cutoff below. Verify the grant result, legal
    effective date, and student-facing copy on the final deployment. Enable new
-   purchases only after the agreed content, business, legal, technical, and
-   operational gates are satisfied. Perform the specifically scoped production
+   purchases only after the remaining business, technical, and operational
+   gates are satisfied. Reviews are owner-confirmed; review documentation,
+   explanation completeness, and alert email setup are not prerequisites.
+   Perform the specifically scoped production
    verification and keep the pause/stop procedures available.
 
 ### Founding cohort and activation cutoff
@@ -397,7 +420,7 @@ access. Public rendering uses the app clock only to show offers; authenticated
 admission and grant evaluation use the returned database time. Stripe test-clock
 advances do not advance either clock.
 
-### Outstanding owner and content evidence
+### Current owner decisions and deferred content
 
 The November 14 setup check observed the correct Stripe live account connected
 and Managed Payments setup steps marked Complete. A read-only API check using the
@@ -410,19 +433,29 @@ Account activation does not
 establish application payment readiness. Do not substitute the standard integration
 for the selected merchant-of-record model.
 
-The original paid design requires physician review of all served questions,
-answer explanations, renewal/refund legal review, and name clearance. On November
-14 the owner confirmed, “Reviews completed; I’ll provide details.” Record the
-physician, legal, and name-clearance reviews as owner-confirmed; their dates,
-scope, and reviewed versions are awaiting the promised details. Private,
-revision-bound explanation storage and completed-answer display are implemented
-in the combined release branch. Approved content remains missing for all 604
-questions; the owner has been asked for the approved text's location. Run
-`node tools/approved-explanations.mjs --require-complete` before declaring content
-ready; it currently fails with 0 approved and 604 missing. See
-[APPROVED_EXPLANATIONS.md](APPROVED_EXPLANATIONS.md) for import and confidentiality
-requirements. This content gap is distinct from the owner-confirmed reviews.
-Question-bank batch 5 remains paused.
+The original paid design listed physician review, explanations, renewal/refund
+legal review, and name clearance as conditions. On November 14 the owner confirmed
+the reviews completed, then explicitly directed proceeding without documentary
+review details or complete explanation content. Physician, legal, and name-clearance
+reviews are owner-confirmed; no further dates, scope records, or reviewed-version
+submission is a launch prerequisite.
+
+Private revision-bound explanation storage and completed-answer display are
+implemented. Content remains absent for all 604 questions and is deferred, not
+approved or complete. The optional
+`node tools/approved-explanations.mjs --require-complete` check continues to fail
+with 0 approved and 604 missing; that is a content-coverage result, not a paid-launch
+blocker. Preserve its validation if content is imported later, following
+[APPROVED_EXPLANATIONS.md](APPROVED_EXPLANATIONS.md). Migration 130000 remains a
+reader/schema dependency regardless of content coverage. No medical text is
+being generated, and question-bank batch 5 remains paused.
+
+The owner also confirmed `support@firstpassmd.com` as the alert recipient and
+said to continue without alert setup for now. The Resend sending key, email-job
+activation, actual receipt, and notification rehearsal are deferred. Do not mark
+them passed or request that setup as a prerequisite to release. Independent
+worker/monitor operation, durable incident recording and review, fresh complete
+health, and failure-closed admission remain mandatory.
 
 The public terms now state the tax-inclusive USD 15 price and fixed 730-day
 entitlement, distinguish unfinished purchases from new cycles, and retain all

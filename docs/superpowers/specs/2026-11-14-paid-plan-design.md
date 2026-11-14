@@ -4,8 +4,11 @@
 **Status:** approved by Logan on 2026-11-14 ("Approve as written"), with the
 subsequent implementation decisions below. The owner now authorizes completing
 launch blockers, end-to-end testing, merges, migrations, and deployment, then
-enabling paid production once ready. The four substantive readiness conditions
-under "Before any student is charged" have not been waived. The Stripe live account is connected and Managed Payments setup steps were
+enabling paid production once ready. His later November 14 direction removes
+review-documentation and explanation-completeness prerequisites, and defers alert
+email setup. The current disposition of the original conditions is recorded under
+"Before any student is charged"; technical billing safety gates remain mandatory.
+The Stripe live account is connected and Managed Payments setup steps were
 observed as Complete on November 14. A read-only live account check verified
 charges and payouts enabled, details submitted, and active card payments. A
 separate restricted sandbox runtime key then passed automatic cancellation during
@@ -13,18 +16,20 @@ active paid-account deletion and protective cancellation after deliberate cap
 removal, without approval requests. An incident-admission defect found by that
 test is fixed: audited review and fresh worker/monitor evidence are required
 before purchases can resume. Hosted operation and
-production-runtime evidence remain separate gates. The owner confirmed physician,
-legal, and name-clearance reviews are complete and will provide their details;
-protected explanation storage and completed-answer display are implemented in the
-combined release branch, but approved content remains missing for all 604 questions.
-The read-only `node tools/approved-explanations.mjs --require-complete` command
-currently fails with 0 approved and 604 missing. Follow
-[APPROVED_EXPLANATIONS.md](../../APPROVED_EXPLANATIONS.md) when the owner supplies
-the reviewed source.
-Independent aggregate health alerting is also prepared, with a read-only endpoint
-and default-disabled GitHub/Resend watchdog. Hosted configuration and actual
-mailbox receipt remain separate release gates; see
-[BILLING_WATCHDOG.md](../../BILLING_WATCHDOG.md).
+production-runtime evidence remain separate gates. Physician, legal, and
+name-clearance reviews are owner-confirmed complete; no further dates, scope or
+reviewed-version records are launch prerequisites. Protected explanation storage
+and completed-answer display are implemented, while content remains 0/604 and
+owner-deferred. The optional `node tools/approved-explanations.mjs --require-complete`
+check reports that content gap; it is not a launch gate and no missing text is
+claimed approved. See [APPROVED_EXPLANATIONS.md](../../APPROVED_EXPLANATIONS.md)
+for any future import; batch 5 stays paused.
+Independent aggregate health alerting is prepared, with a read-only endpoint and
+default-disabled GitHub/Resend watchdog. The recipient is owner-confirmed as
+`support@firstpassmd.com`. The owner deferred sending-key setup, notification
+activation and actual delivery/receipt rehearsal; these are not launch blockers
+or passed checks. Independent worker/monitor operation and durable incident
+handling remain required. See [BILLING_WATCHDOG.md](../../BILLING_WATCHDOG.md).
 The implementation's `docs/BILLING.md`, `docs/SANDBOX_RESULTS.md`, and
 `docs/SANDBOX_E2E_2026_11_14.md` are the current release record.
 
@@ -245,23 +250,27 @@ request that turns it on, and the positioning test is changed with them:
 
 ## Before any student is charged
 
-The original approved decision was to wait until all four conditions below are
-true. The newer launch authorization does not itself establish or waive them.
+The original approved decision was to wait for the four conditions below. The
+later November 14 owner direction changes their current disposition explicitly:
 
-1. **A physician has read the questions a paid day can serve.** The owner confirmed completion on November 14; review dates, scope, and question-bank version are awaiting details.
-2. **Each question has at least a short explanation**, shown with the answer key after a
-   study block and through the exam-day report's separate completed-answer review.
-   The private, revision-verified display is implemented; 0 of 604 questions have
-   approved text, so this content condition is not yet satisfied. Without it the
-   review tells a student what they missed and not why.
-3. **The terms cover payment**, the business that takes the money is settled (an
-   individual today), and a lawyer has read the renewal and refund wording. The
-   owner confirmed review completion; the reviewed wording/version is awaiting details.
-4. **The name is cleared for trade.** The register search found the name crowded; taking
-   money under it raises what that costs. The owner confirmed clearance completion;
-   its date and outcome details are awaiting the release record.
+1. **Physician review of questions:** owner-confirmed complete. No further review
+   dates, scope records or question-bank version documentation are prerequisites.
+2. **An explanation for every question:** deferred by the owner and no longer a
+   launch condition. Private, revision-verified display is implemented, but
+   approved content is still 0/604. Do not claim complete explanations or approval
+   of missing text; the answer key currently tells students what they missed,
+   without that explanatory content.
+3. **Payment terms and renewal/refund legal review:** owner-confirmed complete.
+   No further review-documentation submission is a launch prerequisite. Keep the
+   actual publication date and truthful merchant/payment disclosures correct.
+4. **Name clearance:** owner-confirmed complete; documentary detail is not a
+   further launch condition.
 
-**Until then: founding members.** Every account made before charging starts gets full
+Alert email setup and receipt rehearsal are also owner-deferred. This does not
+waive signed webhook delivery, independent recovery and monitoring, durable
+incident review, fresh complete health, or failure-closed purchase admission.
+
+**Before the launch cutoff: founding members.** Every account made before charging starts gets full
 access free for a year from the day charging starts (decision 3). It rewards the
 students who came first, and it gives a reason to sign up now. A founding member has no
 reason to pay during that year and the pricing page tells them so. The dashboard and
@@ -379,9 +388,11 @@ For the builder. Names are suggestions except where a test or a rule depends on 
 
 Claude's calls. Each is Logan's to change.
 
-1. **Charging waits for the four conditions under "Before any student is charged".** The
-   code can be built behind the switch now. The alternative is to charge sooner for the
-   rehearsal alone and accept the risk of unreviewed questions.
+1. **Original decision: charging waits for the four conditions above.** The owner
+   subsequently confirmed the reviews and removed documentary review details and
+   explanation completeness as launch prerequisites. The current disposition under
+   "Before any student is charged" supersedes this original waiting condition;
+   remaining technical and operational gates still apply.
 2. **Free accounts get 100 questions a week in study blocks.** Enough for a block most
    days of first year; small enough that the bank is not used up before a student's
    first full day. The alternative is no weekly limit, which is kinder and leaves less

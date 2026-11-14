@@ -2,9 +2,12 @@
 
 This branch supplies private storage, validation, and completed-answer display.
 It supplies **no medical explanation content**. The version-1 manifest at
-`data/approved-explanations.json` is intentionally empty while the owner locates
-the reviewed source. The 604-question bank and paused expansion batch are unchanged.
-Do not describe explanations as complete or launch-ready from this plumbing alone.
+`data/approved-explanations.json` is intentionally empty: coverage is 0/604.
+On November 14 the owner confirmed completed reviews and explicitly deferred
+explanation content without making completeness or documentary review details a
+launch prerequisite. The 604-question bank and paused expansion batch are unchanged.
+No missing text is claimed approved, and this plumbing does not establish complete
+explanations. The instructions below apply if content import resumes later.
 
 Each manifest entry must contain `id`, `status: "approved"`, `questionHash`,
 `text`, `reviewedBy`, `reviewedAt` (UTC ISO timestamp, `YYYY-MM-DDTHH:mm:ssZ`
@@ -32,11 +35,14 @@ node tools/approved-explanations.mjs
 node tools/approved-explanations.mjs --require-complete
 ```
 
-The first command reports approved/missing counts. The second is the content
-readiness gate and fails until every bank question has approved text. Unknown
+The first command reports approved/missing counts. The second is an optional
+content-completeness check and fails until every bank question has approved text;
+it is not a paid-launch, runtime, or CI gate. Unknown
 IDs, duplicates, stale revisions, missing audit information, and draft content
 are rejected before seed requests. The checker cannot independently establish
-that a human review occurred; the owner must supply its source and scope.
+that a human review occurred. Future imported entries must retain their actual
+source and review assertions; this import contract does not reinstate a launch
+requirement to supply review records or content.
 
 After review and the normal migration/deployment approval, apply migration
 `20261114130000_approved_explanations.sql` **before** deploying this code or seeding
