@@ -257,7 +257,9 @@ export async function startManagedCheckout(db: any, stripe: Stripe, config: Bill
     line_items: [{ price: config.priceId, quantity: 1 }], client_reference_id: userId, metadata,
     subscription_data: { metadata, billing_mode: { type: 'flexible' } }, integration_identifier: `firstpass-managed-${suffix}`,
     expires_at: Math.floor(Date.parse(prepared.checkout_expires_at) / 1000),
-    success_url: `${config.origin}/dashboard?billing=processing`, cancel_url: `${config.origin}/pricing`,
+    // Stepping back from Stripe returns to the purchase screen, where the
+    // same open page is one press away, not to the public plans page.
+    success_url: `${config.origin}/dashboard?billing=processing`, cancel_url: `${config.origin}/full-access`,
   }, { idempotencyKey: `firstpass-managed-checkout-${attempt}` });
   assertSessionOwner(session, config, prepared);
   if (!session.url) throw new Error('managed checkout unavailable');

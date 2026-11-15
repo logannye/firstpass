@@ -11,10 +11,11 @@ import { GUIDES } from '../../lib/site/guides.ts';
 const Link = ({ children, ...props }) => jsx.jsx('a', { ...props, children });
 const PlanAction = ({ action, children }) => jsx.jsx('button', { 'data-action': action, children });
 const LocalTime = ({ iso }) => jsx.jsx('time', { dateTime: iso, children: iso });
-const { Plan } = loadTypeScript(new URL('../../app/dashboard/Plan.tsx', import.meta.url), {
+const planModule = loadTypeScript(new URL('../../app/dashboard/Plan.tsx', import.meta.url), {
   'react/jsx-runtime': jsx, 'next/link': Link,
-  '@/components/site/LocalTime': { LocalTime }, '@/lib/site/legal': { LEGAL }, './PlanActions': { PlanAction, RefreshPlan: () => jsx.jsx('button', { children: 'Check payment status' }) },
+  '@/components/site/LocalTime': { LocalTime }, '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy, './PlanActions': { PlanAction, RefreshPlan: () => jsx.jsx('button', { children: 'Check payment status' }) },
 });
+const { Plan } = planModule;
 const summary = (changes = {}) => ({ full: false, until: null, paymentsLeft: 4, source: null, canManage: false, paymentState: null, initialInvoiceDelay: false, canCheckout: !changes.full, canRecover: false, canStop: false, weekly: { served: 0, left: 100 }, ...changes });
 const planHtml = props => renderToStaticMarkup(jsx.jsx(Plan, props));
 
@@ -45,7 +46,7 @@ function dashboardFixture({ offersLive = false, accessLive = offersLive, servici
     '@/lib/exam/progress': { loadProgress: async () => ({ progress: null, open: null }) },
     '@/lib/exam/report': { LIST_LIMIT: 10, listExamDays: async () => ({ days: [], more: false }) },
     '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: { id: 'owner', email: 'student@example.test' } } }) } }) },
-    './Progress': { BySubject: empty, HowYouAreDoing: empty, RecentBlocks: empty, Today: empty }, './Plan': { Plan },
+    './Progress': { BySubject: empty, HowYouAreDoing: empty, RecentBlocks: empty, Today: () => jsx.jsx('h1', { children: 'TODAY' }) }, './Plan': planModule,
     '@/lib/billing/runtime': { billingLive: () => accessLive, billingOffersLive: () => offersLive, serviceConfigured: () => servicing },
     '@/lib/billing/membership': { planFor: async (_db, user, _now, access) => { counts.plan++; assert.equal(user, 'owner'); assert.equal(access, accessLive); if (fail) throw new Error('read unavailable'); return plan; } },
   });
@@ -163,7 +164,7 @@ test('paused plan reads preserve customer management without querying the unused
 test('the real payment action retains a support link after a failed portal request', async () => {
   const states = []; let cursor = 0;
   const { PlanAction: Action } = loadTypeScript(new URL('../../app/dashboard/PlanActions.tsx', import.meta.url), {
-    'react/jsx-runtime': jsx, '@/lib/site/legal': { LEGAL }, '@/lib/billing/terms': { PAYMENT_MANDATE_VERSION: 'firstpass-managed-step1-v2' }, '@/lib/site/pricing-copy': pricingCopy, 'next/navigation': { useRouter: () => ({ refresh() {} }) },
+    'react/jsx-runtime': jsx, '@/lib/site/legal': { LEGAL }, '@/lib/billing/terms': { PAYMENT_MANDATE_VERSION: 'firstpass-managed-step1-v3' }, '@/lib/site/pricing-copy': pricingCopy, 'next/navigation': { useRouter: () => ({ refresh() {} }) },
     react: { useState(initial) { const index = cursor++; if (!(index in states)) states[index] = initial; return [states[index], value => { states[index] = value; }]; } },
   });
   const render = () => { cursor = 0; return Action({ action: 'portal', children: 'Manage payment' }); };
@@ -253,4 +254,33 @@ test('rendered pricing keeps earned access and specifies the same inclusive pric
   assert.match(pricing, /keep all access you have already paid for and any complimentary access/);
   assert.match(pricing, /unfinished purchase keeps its payment count/);
   assert.match(pricing, /new purchase never starts automatically/);
+});
+
+
+// The dashboard used to offer full access only in the plan section, below the
+// figures and the recent blocks, where a free account had to go looking.
+test('a free account is shown the way to full access under the day’s first action, and nobody else is', async () => {
+  const page = await dashboardFixture({ offersLive: true, servicing: true }).render();
+  assert.match(page, /You are on the free plan\./);
+  assert.match(page, /\$15 a month, including tax\. The fourth payment is the last\./);
+  assert.equal(page.match(/href="\/full-access"/g).length, 2, 'once under Today and once in the plan section');
+  assert.ok(page.indexOf('TODAY') < page.indexOf('You are on the free plan.'));
+  assert.ok(page.indexOf('You are on the free plan.') < page.indexOf('Your plan'));
+  for (const plan of [summary({ full: true, source: 'stripe' }), summary({ full: true, source: 'founding' }), summary({ canCheckout: false, paymentState: 'pending' })]) {
+    assert.doesNotMatch(await dashboardFixture({ offersLive: true, servicing: true, plan }).render(), /You are on the free plan/);
+  }
+  const paused = await dashboardFixture({ offersLive: false, accessLive: true, servicing: true }).render();
+  assert.doesNotMatch(paused, /You are on the free plan|href="\/full-access"/, 'a purchase pause offers nothing to buy');
+});
+
+test('a payment that is waiting or needs attention is the first thing on the dashboard', async () => {
+  for (const paymentState of ['pending', 'failed', 'action_required', 'stopping']) {
+    const page = await dashboardFixture({ offersLive: true, servicing: true, plan: summary({ canCheckout: false, paymentState, canManage: true }) }).render();
+    assert.ok(page.indexOf('Your plan') >= 0 && page.indexOf('Your plan') < page.indexOf('TODAY'), paymentState);
+    assert.equal(page.match(/>Your plan</g).length, 1, 'the plan is shown once, not in both places');
+  }
+  for (const plan of [summary(), summary({ full: true, source: 'stripe', paymentState: 'canceled' })]) {
+    const page = await dashboardFixture({ offersLive: true, servicing: true, plan }).render();
+    assert.ok(page.indexOf('TODAY') < page.indexOf('Your plan'));
+  }
 });

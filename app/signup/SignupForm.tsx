@@ -13,7 +13,13 @@ import { signUp, type SignupState } from './actions';
 // `autoFocus` is for /signup, where the form is the page. On the landing page
 // it would pull a phone's keyboard up over the headline before anyone had
 // read it.
-export function SignupForm({ autoFocus = false }: { autoFocus?: boolean }) {
+//
+// `next` is where a new account goes when it is made: the dashboard, unless
+// the visitor arrived by choosing full access, in which case the form carries
+// them on to it (and to the sign-in page, if it turns out they have an
+// account already).
+export function SignupForm({ autoFocus = false, next }: { autoFocus?: boolean; next?: string }) {
+  const signInPath = next ? `/login?next=${encodeURIComponent(next)}` : '/login';
   const [state, action] = useActionState<SignupState, FormData>(signUp, { status: 'idle' });
   // Held here and not left to the field, so it is still there after an error.
   // Someone who mistypes their email address corrects that and presses the
@@ -39,13 +45,14 @@ export function SignupForm({ autoFocus = false }: { autoFocus?: boolean }) {
   const email = state.status === 'error' ? state.email : '';
   return (
     <form action={action} className="space-y-5">
+      {next && <input type="hidden" name="next" value={next} />}
       {state.status === 'error' && (
         <Notice>
           {state.message}
           {state.signIn && (
             <>
               {' '}
-              <Link href="/login" className="font-semibold underline underline-offset-4">Sign in instead</Link>.
+              <Link href={signInPath} className="font-semibold underline underline-offset-4">Sign in instead</Link>.
             </>
           )}
         </Notice>

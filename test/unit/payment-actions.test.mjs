@@ -1,4 +1,5 @@
 import { test } from 'node:test';
+import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
@@ -7,23 +8,39 @@ import { LEGAL } from '../../lib/site/legal.ts';
 import { PAYMENT_MANDATE_VERSION } from '../../lib/billing/terms.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
 
-function actionFixture(action, paymentsLeft = 4) {
-  const states = []; let cursor = 0; let refreshes = 0;
-  const module = loadTypeScript(new URL('../../app/dashboard/PlanActions.tsx', import.meta.url), {
-    'react/jsx-runtime': jsx, '@/lib/site/legal': { LEGAL },
-    '@/lib/billing/terms': { PAYMENT_MANDATE_VERSION }, '@/lib/site/pricing-copy': pricingCopy,
-    'next/navigation': { useRouter: () => ({ refresh() { refreshes++; } }) },
-    react: { useState(initial) { const index = cursor++; if (!(index in states)) states[index] = initial; return [states[index], value => { states[index] = value; }]; } },
-  });
-  const render = () => { cursor = 0; return module.PlanAction({ action, paymentsLeft, children: action === 'cancel' ? 'Stop future payments' : 'Recover payment' }); };
-  function elements(node, kind) {
-    if (!node || typeof node !== 'object') return [];
-    if (node.type === kind) return [node];
-    return (Array.isArray(node.props?.children) ? node.props.children : [node.props?.children]).flatMap(child => elements(child, kind));
-  }
+const dependencies = (extra) => ({
+  'react/jsx-runtime': jsx, '@/lib/site/legal': { LEGAL },
+  '@/lib/billing/terms': { PAYMENT_MANDATE_VERSION }, '@/lib/site/pricing-copy': pricingCopy, ...extra,
+});
+function hooks() {
+  const states = []; let cursor = 0;
+  return { rewind() { cursor = 0; },
+    react: { useState(initial) { const index = cursor++; if (!(index in states)) states[index] = initial; return [states[index], value => { states[index] = value; }]; } } };
+}
+function elements(node, kind) {
+  if (!node || typeof node !== 'object') return [];
+  if (node.type === kind) return [node];
+  return (Array.isArray(node.props?.children) ? node.props.children : [node.props?.children]).flatMap(child => elements(child, kind));
+}
+// What a reader sees: the markup with its tags dropped.
+const visible = html => html.replace(/<[^>]+>/g, ' ').replace(/&#x27;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').trim();
+
+function actionFixture(action) {
+  const h = hooks(); let refreshes = 0;
+  const module = loadTypeScript(new URL('../../app/dashboard/PlanActions.tsx', import.meta.url), dependencies({
+    'next/navigation': { useRouter: () => ({ refresh() { refreshes++; } }) }, react: h.react }));
+  const render = () => { h.rewind(); return module.PlanAction({ action, children: action === 'cancel' ? 'Stop future payments' : 'Recover payment' }); };
   return { render, html: () => renderToStaticMarkup(render()), button: label => elements(render(), 'button').find(b => b.props.children === label) ?? elements(render(), 'button')[0],
-    checkbox: () => elements(render(), 'input')[0], changeCount: value => { paymentsLeft = value; },
     refreshButton: () => module.RefreshPlan(), refreshes: () => refreshes };
+}
+// The one screen where a purchase is agreed to (/full-access).
+function purchaseFixture(paymentsLeft) {
+  const h = hooks();
+  const module = loadTypeScript(new URL('../../app/dashboard/PlanActions.tsx', import.meta.url), dependencies({
+    'next/navigation': { useRouter: () => ({ refresh() {} }) }, react: h.react }));
+  const render = () => { h.rewind(); return module.FullAccessPurchase({ paymentsLeft }); };
+  return { render, html: () => renderToStaticMarkup(render()), text: () => visible(renderToStaticMarkup(render())),
+    button: () => elements(render(), 'button')[0], inputs: () => elements(render(), 'input') };
 }
 async function withNetwork(reply, run) {
   const priorFetch = globalThis.fetch; const priorWindow = globalThis.window;
@@ -89,15 +106,13 @@ test('recovery refuses untrusted destinations, embedded credentials, ports, and 
   }
 });
 
-test('Checkout and portal cannot navigate to an invoice URL returned for the wrong action', async () => {
-  for (const action of ['checkout', 'portal']) {
-    const f = actionFixture(action);
-    await withNetwork(() => Response.json({ url: 'https://invoice.stripe.com/i/owned' }), async (_calls, destinations) => {
-      await f.button().props.onClick();
-      if (action === 'checkout') { f.checkbox().props.onChange({ target: { checked: true } }); await f.button('Continue to secure checkout').props.onClick(); }
-      assert.deepEqual(destinations, []); assert.match(f.html(), /role="alert"/);
-    });
-  }
+
+test('portal cannot navigate to an invoice URL returned for the wrong action', async () => {
+  const f = actionFixture('portal');
+  await withNetwork(() => Response.json({ url: 'https://invoice.stripe.com/i/owned' }), async (_calls, destinations) => {
+    await f.button().props.onClick();
+    assert.deepEqual(destinations, []); assert.match(f.html(), /role="alert"/);
+  });
 });
 
 test('checking payment status only refreshes server-rendered state and does not request a new payment', async () => {
@@ -107,61 +122,105 @@ test('checking payment status only refreshes server-rendered state and does not 
   });
 });
 
+// The agreement is these words and the button under them. The version in
+// lib/billing/terms.ts is the name the ledger keeps for them, so the two move
+// together: if this test fails because the wording changed, give the wording a
+// new PAYMENT_MANDATE_VERSION, keep the old one in supportedPaymentMandate,
+// and only then update the text here.
+const AFTER = 'After the last payment Two years of full access (730 days). Nothing more to pay. Agree and continue to payment';
+const REASSURANCE = 'Stop any time on your dashboard and keep the access you have paid for. Any payment is refunded in full if you ask within 14 days of it. Prices are in US dollars. If you choose another currency at checkout, Stripe converts the price at its own rate, which includes a conversion fee, so the total in that currency is not fixed.';
+const WORDING = {
+  4: `Price US$15 a month, tax included Payments 4 at most. US$60 in all. ${AFTER} By continuing you agree to 4 monthly payments of US$15, charged each month unless you stop first, and to the terms of use (opens in a new tab). ${REASSURANCE}`,
+  3: `Price US$15 a month, tax included Payments 3 left. US$45 in all. ${AFTER} By continuing you agree to 3 monthly payments of US$15, charged each month unless you stop first, and to the terms of use (opens in a new tab). ${REASSURANCE}`,
+  1: `Price US$15 a month, tax included Payments 1 left. US$15. ${AFTER} By continuing you agree to 1 payment of US$15 and to the terms of use (opens in a new tab). ${REASSURANCE}`,
+};
 
-test('Checkout displays the server-provided remaining mandate and requires explicit agreement before any request', async () => {
-  const f = actionFixture('checkout', 3);
+test('the wording a buyer agrees to is held to its recorded version', () => {
+  assert.equal(PAYMENT_MANDATE_VERSION, 'firstpass-managed-step1-v3');
+  for (const [left, wording] of Object.entries(WORDING)) assert.equal(purchaseFixture(Number(left)).text(), wording);
+});
+
+test('the purchase is one screen: the terms, one button that is the agreement, and nothing to tick', async () => {
+  const f = purchaseFixture(4);
   await withNetwork(() => Response.json({ url: 'https://checkout.stripe.com/c/owned' }), async (calls, destinations) => {
+    assert.equal(calls.length, 0, 'showing the terms asks the server for nothing');
+    assert.deepEqual(f.inputs(), []);
+    assert.equal(elements(f.render(), 'button').length, 1);
+    assert.equal(f.button().props.children, 'Agree and continue to payment');
+    assert.equal(f.button().props.disabled, false);
+    assert.match(f.html(), /href="\/terms#paid-plans"/);
     await f.button().props.onClick();
-    assert.equal(calls.length, 0);
-    const page = f.html();
-    assert.match(page, /3 monthly payments of US\$15, including tax/);
-    assert.match(page, /Maximum remaining FirstPass price: US\$45/);
-    assert.match(page, /Stripe may offer payment in another currency/);
-    assert.match(page, /conversion fee in its exchange rate/);
-    assert.match(page, /US-dollar limit is not a fixed total in another currency/);
-    assert.match(page, /730 days/); assert.match(page, /fourth qualifying payment/);
-    assert.match(page, /No automatic fifth payment/); assert.match(page, /stop future payments anytime/);
-    assert.match(page, /keep the access you have already paid for/); assert.match(page, /href="\/terms"/);
-    assert.equal(f.button('Continue to secure checkout').props.disabled, true);
-    await f.button('Continue to secure checkout').props.onClick(); assert.equal(calls.length, 0);
-    f.checkbox().props.onChange({ target: { checked: true } });
-    assert.equal(f.button('Continue to secure checkout').props.disabled, false);
-    await f.button('Continue to secure checkout').props.onClick();
     assert.equal(calls.length, 1); assert.equal(calls[0].url, '/api/billing/checkout');
-    assert.equal(calls[0].init.headers['Content-Type'], 'application/json');
-    assert.equal(PAYMENT_MANDATE_VERSION, 'firstpass-managed-step1-v2');
+    assert.equal(calls[0].init.method, 'POST'); assert.equal(calls[0].init.headers['Content-Type'], 'application/json');
+    assert.deepEqual(JSON.parse(calls[0].init.body), { termsAccepted: true, mandateVersion: PAYMENT_MANDATE_VERSION, paymentsLeft: 4 });
+    assert.deepEqual(destinations, ['https://checkout.stripe.com/c/owned']);
+    assert.equal(f.button().props.disabled, true, 'the button stays held while the browser leaves for Stripe');
+    assert.equal(f.button().props.children, 'Opening secure payment…');
+  });
+});
+
+test('a purchase picked up again agrees to the payments the server says are left', async () => {
+  const f = purchaseFixture(3);
+  await withNetwork(() => Response.json({ url: 'https://checkout.stripe.com/c/owned' }), async calls => {
+    await f.button().props.onClick();
     assert.deepEqual(JSON.parse(calls[0].init.body), { termsAccepted: true, mandateVersion: PAYMENT_MANDATE_VERSION, paymentsLeft: 3 });
+  });
+});
+
+test('a second press while the first is in flight sends nothing more', async () => {
+  const f = purchaseFixture(4);
+  let release; const held = new Promise(resolve => { release = resolve; });
+  await withNetwork(async () => { await held; return Response.json({ url: 'https://checkout.stripe.com/c/owned' }); }, async (calls, destinations) => {
+    const first = f.button().props.onClick();
+    const second = f.button().props.onClick();
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(calls.length, 1);
+    release(); await Promise.all([first, second]);
+    assert.equal(calls.length, 1);
     assert.deepEqual(destinations, ['https://checkout.stripe.com/c/owned']);
   });
 });
 
-test('leaving Checkout confirmation discards agreement and sends no request', async () => {
-  const f = actionFixture('checkout', 1);
-  await withNetwork(() => { throw new Error('must not request'); }, async calls => {
-    await f.button().props.onClick();
-    assert.match(f.html(), /1 monthly payment of US\$15/); assert.match(f.html(), /Maximum remaining FirstPass price: US\$15/);
-    f.checkbox().props.onChange({ target: { checked: true } });
-    await f.button('Go back').props.onClick(); await f.button().props.onClick();
-    assert.equal(f.checkbox().props.checked, false); assert.equal(calls.length, 0);
-  });
-});
-
-test('a changed server payment count invalidates prior agreement', async () => {
-  const f = actionFixture('checkout', 2);
-  await withNetwork(() => { throw new Error('must not request'); }, async calls => {
-    await f.button().props.onClick(); f.checkbox().props.onChange({ target: { checked: true } });
-    f.changeCount(3);
-    assert.equal(f.checkbox().props.checked, false); assert.equal(f.button('Continue to secure checkout').props.disabled, true);
-    await f.button('Continue to secure checkout').props.onClick(); assert.equal(calls.length, 0);
-  });
-});
-
-test('Checkout never offers or posts an invalid remaining payment count', async () => {
-  for (const count of [0, 5, 1.5, NaN, null]) {
-    const f = actionFixture('checkout', count);
-    await withNetwork(() => { throw new Error('must not request'); }, async calls => {
-      await f.button().props.onClick(); assert.equal(calls.length, 0);
-      assert.match(f.html(), /role="alert"/); assert.doesNotMatch(f.html(), /Continue to secure checkout/);
+test('the purchase goes nowhere but Stripe Checkout over HTTPS', async () => {
+  for (const url of ['https://evil.example/c', 'https://checkout.stripe.com.evil.example/c', 'https://user@checkout.stripe.com/c', 'https://checkout.stripe.com:444/c', 'http://checkout.stripe.com/c', 'javascript:alert(1)', 'https://invoice.stripe.com/i/owned', 'https://billing.stripe.com/p/session/owned', 'not a url', 7]) {
+    const f = purchaseFixture(4);
+    await withNetwork(() => Response.json({ url }), async (_calls, destinations) => {
+      await f.button().props.onClick(); assert.deepEqual(destinations, []);
+      assert.match(f.html(), /role="alert"/); assert.match(f.html(), /Contact support/);
+      assert.doesNotMatch(f.html(), /Invalid URL/);
+      assert.equal(f.button().props.disabled, false);
     });
   }
+});
+
+test('a refusal from the server is shown in its own words, with a way to reach support, and can be tried again', async () => {
+  const f = purchaseFixture(4);
+  await withNetwork(() => Response.json({ error: 'Checkout could not be opened. Check your payment status before trying again.' }, { status: 503 }), async (_calls, destinations) => {
+    await f.button().props.onClick();
+    assert.deepEqual(destinations, []);
+    assert.match(f.html(), /role="alert"/); assert.match(f.html(), /Checkout could not be opened/);
+    assert.match(f.html(), new RegExp(`mailto:${LEGAL.contactEmail}`));
+    assert.equal(f.button().props.disabled, false);
+    assert.equal(f.button().props.children, 'Agree and continue to payment');
+  });
+});
+
+test('a remaining payment count the terms cannot describe shows no button and sends nothing', async () => {
+  for (const count of [0, 5, 1.5, NaN, null, undefined, '4']) {
+    const f = purchaseFixture(count);
+    await withNetwork(() => { throw new Error('must not request'); }, async calls => {
+      assert.deepEqual(elements(f.render(), 'button'), []);
+      assert.match(f.html(), /role="alert"/); assert.doesNotMatch(f.html(), /Agree and continue/);
+      assert.equal(calls.length, 0);
+    });
+  }
+});
+
+test('the dashboard carries no purchase of its own: one agreement, in one place', () => {
+  const actions = readFileSync(new URL('../../app/dashboard/PlanActions.tsx', import.meta.url), 'utf8');
+  assert.doesNotMatch(actions, /type="checkbox"|Continue to secure checkout|Review your full-access purchase/);
+  assert.equal(actions.match(/mandateVersion: PAYMENT_MANDATE_VERSION/g)?.length, 1);
+  const plan = readFileSync(new URL('../../app/dashboard/Plan.tsx', import.meta.url), 'utf8');
+  assert.doesNotMatch(plan, /action="checkout"/);
+  assert.match(plan, /href="\/full-access"/);
 });

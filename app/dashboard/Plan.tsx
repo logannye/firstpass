@@ -3,6 +3,7 @@ import { LocalTime } from '@/components/site/LocalTime';
 import { LEGAL } from '@/lib/site/legal';
 import { PlanAction, RefreshPlan } from './PlanActions';
 import type { PaymentState } from '@/lib/billing/membership';
+import { priceSentence } from '@/lib/site/pricing-copy';
 
 export type PlanSummary = {
   full: boolean;
@@ -13,14 +14,42 @@ export type PlanSummary = {
   paymentState: PaymentState;
   initialInvoiceDelay: boolean;
   canCheckout: boolean;
+  // A Checkout page that was opened and not paid on can be gone back to.
+  canResumeCheckout?: boolean;
   canRecover: boolean;
   canStop: boolean;
   weekly: { served: number; left: number; retryAt?: string };
 };
 
-export function Plan({ plan, offersLive, accessLive = offersLive, canService }: { plan: PlanSummary | null; offersLive: boolean; accessLive?: boolean; canService: boolean }) {
+// The purchase itself is one screen of its own (/full-access). From here it is
+// a link, so the same step is one press from every place that offers it.
+const purchaseLink = 'inline-flex items-center justify-center rounded-md bg-chrome px-5 py-3 font-semibold text-white hover:bg-chrome-deep';
+
+// What a free account sees under the day's first action: what full access
+// adds, what it costs, and the one step that buys it. The plan's own section
+// stays lower down for the detail.
+export function FullAccessPrompt() {
   return (
-    <section aria-labelledby="your-plan" className="border-t border-rule py-10 sm:py-12">
+    <aside aria-label="Full access" className="mt-12 flex flex-col gap-5 rounded-md border border-rule bg-mist p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+      <p className="max-w-[60ch] leading-relaxed text-muted">
+        <strong className="font-semibold text-ink">You are on the free plan.</strong>{' '}
+        Full access opens the full exam day and its report, and study blocks without the weekly allowance.{' '}
+        {priceSentence()}
+      </p>
+      <div className="flex shrink-0 flex-wrap items-center gap-x-5 gap-y-3">
+        <Link href="/full-access" className={purchaseLink}>Get full access</Link>
+        <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">See the plans</Link>
+      </div>
+    </aside>
+  );
+}
+
+// `first`: a payment that needs the reader's attention is shown above
+// everything else on the dashboard, where it cannot be missed.
+export function Plan({ plan, offersLive, accessLive = offersLive, canService, first = false }: { plan: PlanSummary | null; offersLive: boolean; accessLive?: boolean; canService: boolean; first?: boolean }) {
+  const resume = offersLive && plan?.canResumeCheckout === true;
+  return (
+    <section aria-labelledby="your-plan" className={first ? 'mb-12 border-b border-rule pb-10 sm:mb-16 sm:pb-12' : 'border-t border-rule py-10 sm:py-12'}>
       <h2 id="your-plan" className="font-display text-3xl font-medium tracking-tight text-ink">Your plan</h2>
       {!offersLive && <p className="mt-4 max-w-[62ch] leading-relaxed text-muted">New purchases are paused. If you have an existing purchase, its payments and access follow its terms. You can still manage or stop payments.</p>}
       {plan === null ? <div className="mt-4 space-y-4">
@@ -36,6 +65,7 @@ export function Plan({ plan, offersLive, accessLive = offersLive, canService }: 
             <p className="font-semibold text-ink">{accessLive ? (plan.full ? 'Full access' : plan.paymentState === 'pending' ? 'Payment pending' : 'Free') : 'Payment settings'}</p>
             {plan.paymentState && <div role="status" className="space-y-3">
               {plan.paymentState === 'pending' && <p>We are waiting for payment confirmation. {plan.initialInvoiceDelay && 'The first payment can take about an hour after checkout. '}{plan.full ? 'Your current access remains available until the date below.' : 'Full access starts after a successful payment.'} You do not need to start another purchase.</p>}
+              {plan.paymentState === 'pending' && resume && <p>If you did not finish paying, choose Continue to payment.</p>}
               {plan.paymentState === 'action_required' && <p>Your payment needs your confirmation. {plan.canRecover ? 'Choose Recover payment to finish securely on Stripe.' : 'Open Manage payment to review your payment details, or contact support for help.'}</p>}
               {plan.paymentState === 'failed' && <p>Your payment did not go through. {plan.canRecover && 'Choose Recover payment to pay this invoice. '}{plan.canManage ? 'Use Manage payment to change the card for future payments.' : 'Contact support for help.'}</p>}
               {plan.paymentState === 'stopping' && <p>We are still checking that future payments have stopped. Please try stopping them again. Your account and remaining access stay in place.</p>}
@@ -56,7 +86,8 @@ export function Plan({ plan, offersLive, accessLive = offersLive, canService }: 
             {offersLive && <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">See the plans</Link>}
           </div>
           <div className="flex shrink-0 flex-col items-start gap-3">
-            {offersLive && plan.canCheckout && <PlanAction action="checkout" paymentsLeft={plan.paymentsLeft}>Get full access</PlanAction>}
+            {offersLive && plan.canCheckout && <Link href="/full-access" className={purchaseLink}>Get full access</Link>}
+            {resume && <Link href="/full-access" className={purchaseLink}>Continue to payment</Link>}
             {canService && plan.canRecover && <PlanAction action="recover">Recover payment</PlanAction>}
             {plan.canManage && <PlanAction action="portal">Manage payment</PlanAction>}
             {canService && plan.canStop && <PlanAction action="cancel">{plan.paymentState === 'stopping' ? 'Retry stopping payments' : 'Stop future payments'}</PlanAction>}

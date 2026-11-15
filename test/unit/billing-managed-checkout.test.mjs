@@ -9,7 +9,7 @@ import { loadTypeScript } from '../load-typescript.mjs';
 import { billingConfig, assertBillingBinding } from '../../lib/billing/stripe.ts';
 import { serviceConfigured } from '../../lib/billing/runtime.ts';
 import { boundedEventBody, verifiedEvent, handleBillingEvent } from '../../lib/billing/events.ts';
-import { PAYMENT_MANDATE_VERSION } from '../../lib/billing/terms.ts';
+import { PAYMENT_MANDATE_VERSION, supportedPaymentMandate } from '../../lib/billing/terms.ts';
 const consent = { version: PAYMENT_MANDATE_VERSION, payments: 4 };
 const config = { ...baseConfig, integration: 'managed_payments' };
 const clone = value => structuredClone(value);
@@ -60,23 +60,33 @@ function liveStartFixture() {
   return f;
 }
 
-function legacy(f) {
-  f.row.checkout_consent_version = 'firstpass-managed-step1-v1';
-  f.session.metadata.mandate_version = 'firstpass-managed-step1-v1';
-  f.sub.metadata.mandate_version = 'firstpass-managed-step1-v1';
+// A purchase agreed to under wording that has since been replaced. Both
+// earlier versions stay recorded exactly as they were consented to.
+const EARLIER = ['firstpass-managed-step1-v1', 'firstpass-managed-step1-v2'];
+function legacy(f, version = EARLIER[0]) {
+  f.row.checkout_consent_version = version;
+  f.session.metadata.mandate_version = version;
+  f.sub.metadata.mandate_version = version;
   return f;
 }
 
-test('new consent records the currency disclosure version and refuses a stale v1 submission', async () => {
-  assert.equal(PAYMENT_MANDATE_VERSION, 'firstpass-managed-step1-v2');
-  const f = liveStartFixture();
-  await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, { version: 'firstpass-managed-step1-v1', payments: 4 }), /consent/);
-  assert.equal(f.calls.length, 0);
+test('new consent records the one-screen wording and refuses a submission under either earlier version', async () => {
+  assert.equal(PAYMENT_MANDATE_VERSION, 'firstpass-managed-step1-v3');
+  for (const version of [...EARLIER, 'firstpass-managed-step1-v4', '']) {
+    const f = liveStartFixture();
+    await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, { version, payments: 4 }), /consent/);
+    assert.equal(f.calls.length, 0);
+  }
 });
 
-test('fresh v2 consent expires an owned unpaid v1 Checkout before creating its replacement', async () => {
-  for (const pending of [false, true]) {
-    const f = legacy(setup('live')); f.row.checkout_session_pending = pending;
+test('every recorded wording stays serviceable and nothing else is recognized', () => {
+  for (const version of [...EARLIER, PAYMENT_MANDATE_VERSION]) assert.equal(supportedPaymentMandate(version), true, version);
+  for (const version of ['firstpass-managed-step1-v4', 'unknown-consent', '', null, undefined, 3]) assert.equal(supportedPaymentMandate(version), false, String(version));
+});
+
+test('fresh consent expires an owned unpaid Checkout opened under earlier wording before creating its replacement', async () => {
+  for (const [earlier, pending] of EARLIER.flatMap(version => [[version, false], [version, true]])) {
+    const f = legacy(setup('live'), earlier); f.row.checkout_session_pending = pending;
     const createSession = f.stripe.checkout.sessions.create;
     f.stripe.checkout.sessions.create = async (...args) => ({ ...await createSession(...args), livemode: true });
     f.sessions.push({ ...f.session, status: 'open', subscription: null, url: 'https://checkout.stripe.com/c/legacy' });
@@ -93,12 +103,14 @@ test('fresh v2 consent expires an owned unpaid v1 Checkout before creating its r
   }
 });
 
-test('v1 completion remains protective and keeps its recorded consent after the version upgrade', async () => {
-  const f = legacy(setup('live')); f.row.checkout_session_pending = true; f.sessions.push(f.session);
-  await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent), /already in progress/);
-  assert.ok(f.sub.cancel_at); assert.equal(f.row.checkout_setup_pending, false);
-  assert.equal(f.row.checkout_consent_version, 'firstpass-managed-step1-v1');
-  assert.equal(f.calls.some(c => ['checkout.create', 'checkout.expire'].includes(c.method)), false);
+test('a completed purchase under earlier wording remains protective and keeps its recorded consent after the version upgrade', async () => {
+  for (const earlier of EARLIER) {
+    const f = legacy(setup('live'), earlier); f.row.checkout_session_pending = true; f.sessions.push(f.session);
+    await assert.rejects(startManagedCheckout(f.db, f.stripe, liveConfig, USER, T, consent), /already in progress/);
+    assert.ok(f.sub.cancel_at); assert.equal(f.row.checkout_setup_pending, false);
+    assert.equal(f.row.checkout_consent_version, earlier);
+    assert.equal(f.calls.some(c => ['checkout.create', 'checkout.expire'].includes(c.method)), false);
+  }
 });
 
 test('v1 expiry replacement refuses altered ownership or unrecognized recorded consent before mutation', async () => {
@@ -120,6 +132,7 @@ test('explicit live Managed release creates the correct mode and retains consent
   assert.equal(body.subscription_data.metadata.payments_left, '4');
   assert.equal(body.metadata.mandate_version, consent.version);
   assert.equal(body.success_url, 'https://firstpassmd.com/dashboard?billing=processing');
+  assert.equal(body.cancel_url, 'https://firstpassmd.com/full-access', 'stepping back from Stripe returns to the purchase screen');
   assert.ok(f.calls.some(c => c.method === 'db.assert_billing_purchase_health'));
   assert.equal(f.row.state.invoices.length, 0);
 });

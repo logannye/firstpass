@@ -25,7 +25,9 @@ export default async function Login({
   return (
     <AuthShell
       title="Sign in"
-      footer={<>New to firstpass? <Link href="/signup" className="font-semibold text-chrome underline-offset-4 hover:underline">Create account</Link></>}
+      // A visitor sent here on the way somewhere keeps that destination if
+      // it turns out they need an account first.
+      footer={<>New to firstpass? <Link href={next === '/dashboard' ? '/signup' : `/signup?next=${encodeURIComponent(next)}`} className="font-semibold text-chrome underline-offset-4 hover:underline">Create account</Link></>}
     >
       {error === 'link' && (
         <div className="mb-5">

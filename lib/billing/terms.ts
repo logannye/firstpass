@@ -11,9 +11,22 @@ export const WEEK_MS = 7 * DAY_MS;
 export const WEEKLY_QUESTION_LIMIT = 100;
 export const GRANT_DAYS = { founding: 365, assistance: 730, promise: 365 } as const;
 
-// New purchases record the explicit US-dollar / optional conversion disclosure.
-// Prior consent remains immutable evidence for servicing existing purchases.
-export const PAYMENT_MANDATE_VERSION = 'firstpass-managed-step1-v2';
+// The version names the exact wording a buyer agrees to before payment. v2
+// added the US-dollar / optional conversion disclosure. v3 is the one-screen
+// summary on /full-access, where pressing the button is the agreement
+// (FullAccessPurchase in app/dashboard/PlanActions.tsx).
+// test/unit/payment-actions.test.mjs holds that wording to this version:
+// change the words and the version changes with them. Prior consent remains
+// immutable evidence for servicing existing purchases.
+//
+// DEPLOY ORDER: the recovery worker (supabase/functions/billing-cap-recovery)
+// is deployed on its own and bundles this file. A worker built before a new
+// version does not know it, sends the first such purchase to manual review,
+// and that one job makes billing_purchase_health() refuse every later
+// Checkout. Redeploy the worker from the new revision first, then the site.
+// See docs/CURRENCY_DISCLOSURE.md, "One-screen purchase (v3)".
+export const PAYMENT_MANDATE_VERSION = 'firstpass-managed-step1-v3';
+const EARLIER_PAYMENT_MANDATES: readonly unknown[] = ['firstpass-managed-step1-v1', 'firstpass-managed-step1-v2'];
 export function supportedPaymentMandate(version: unknown): boolean {
-  return version === 'firstpass-managed-step1-v1' || version === PAYMENT_MANDATE_VERSION;
+  return version === PAYMENT_MANDATE_VERSION || EARLIER_PAYMENT_MANDATES.includes(version);
 }
