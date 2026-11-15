@@ -104,6 +104,29 @@ backup was saved separately from the earlier validated restore checkpoint; no
 claim of byte-identical dump files is made. Hosted runtime/webhook/worker/monitor
 configuration and verification remain separate work, not established by migrations.
 
+## Paid-launch update: November 15, 2026
+
+New purchases opened on 2026-11-15 at 18:22 UTC, and the purchase became one
+screen at `/full-access` at 19:44 UTC.
+[BILLING.md](BILLING.md#live-state-november-15-2026) has the live state, what
+was read on production, and what is not yet proven. Three things from that day
+change this list:
+
+- **The paid test is the last step.** Logan's instruction: the real-money
+  purchase test comes last of all the improvement and go-live work, with
+  everything else in place before any money is spent. It is the last item
+  before "Announce" under "The day itself". Nobody asks him to pay before then.
+  Test mode on a local server and read-only checks of production come first.
+- **GitHub Actions is not running.** The cause is the GitHub account's Actions
+  billing, not a workflow file. Until it is settled, no workflow vouches for a
+  pull request: run the suites locally and say so. The keep-awake job is not
+  running either. "Logan, next" has the item.
+- **Alerts should not come from the GitHub watchdog.** Every five minutes, on a
+  private repository, is paid minutes. The uptime check can carry the billing
+  health check at no charge ([BILLING_WATCHDOG.md](BILLING_WATCHDOG.md)), so it
+  waits on the same step as the uptime check: the marketplace terms for
+  Checkly, under "Logan, next".
+
 ## Decisions made
 
 - **The address is `firstpassmd.com`**, bought through Vercel on 2026-11-12.
@@ -845,7 +868,20 @@ In the order that unblocks the most.
       `vercel integration accept-terms rollbar` and
       `vercel integration accept-terms checkly`. Vercel's tool takes that
       step only from a person at a keyboard. Claude then provisions each
-      on a free plan named in the command, and wires it in.
+      on a free plan named in the command, and wires it in. Since
+      November 15 the Checkly step also unblocks the billing alert: its
+      free plan can call the billing health check every five minutes
+      (`docs/BILLING_WATCHDOG.md`). Accepting the terms costs nothing.
+- [ ] **L · GitHub's Actions billing, when you choose to. It costs what
+      the account owes.** GitHub's Billing page shows a payment
+      authorization that failed and Actions usage past what the free plan
+      includes, and no workflow here has started since 2026-11-14
+      23:58 UTC. Most of that usage is other private repositories, not
+      this one. Settling it is yours, and nothing in this repository
+      changes it. Free, and worth doing at the same visit: the other
+      budgets on that page are marked "Usage blocked" at their limit and
+      the Actions budget is not. Making it stop at its limit too is a
+      setting on that page (seen, not tried).
 - [ ] **L · A Cloudflare account**, for Turnstile (free). Sign up or sign
       in; Claude does the rest from there. Turnstile also waits on the
       tests moving off the production project ("Once Supabase is on
@@ -983,6 +1019,15 @@ In the order that unblocks the most.
       Google's rich results test.
 - [ ] **C · A short runbook in this folder:** how to roll back a deployment,
       restore the database, rotate the keys, and who gets the alerts.
+- [ ] **L+C · Last of the work: one paid purchase on the live site.** Only
+      after everything above is in place, and when Logan says he is ready
+      ([BILLING.md](BILLING.md#the-paid-test-is-the-last-step)). First the
+      free half: open Stripe's payment page from the purchase screen and
+      close it without paying. Then one real purchase of the offer that
+      will be sold. Logan makes it, because Claude makes no payment. Claude
+      reads the webhook deliveries, the membership, the events, the cap job
+      and `cancel_at`, and changes nothing. The payment is refunded in
+      full on request within 14 days, as any buyer's is.
 - [ ] **L · Announce.**
 
 ## Still true and still open

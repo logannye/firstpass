@@ -10,6 +10,28 @@ Independent worker/monitor health, durable incident recording and scoped review,
 and failure-closed purchase admission remain required. The setup instructions below
 apply if the notification layer is resumed later.
 
+**Read on November 15, 2026, before this is ever switched on: it would cost
+money, and it cannot run today.** The schedule in
+`.github/workflows/billing-watchdog.yml` is every five minutes, which is about
+8,640 runs in a 30-day month. While `BILLING_WATCHDOG_ENABLED` is unset the job
+is skipped and uses no minutes. Once it is `1`, every run is billed as at least
+one minute: this repository is private, and GitHub rounds each job up to a
+whole minute. The allowance that comes with the account's free plan is shared
+by every private repository on the account, and in November 2026 it was used up
+without this job. GitHub Actions is also not starting any job on this account
+at present ([BILLING.md](BILLING.md#checks-while-github-actions-is-not-running)).
+So do not enable this workflow as written.
+
+The same check can be made from outside at no charge. Checkly is already the
+choice for the uptime check in [GO-LIVE.md](GO-LIVE.md). Its pricing page, read
+on November 15, 2026, lists a free plan with 10,000 API check runs a month, a
+check as often as every two minutes, and alerts by email. A check every five
+minutes fits inside that. It would call `GET /api/billing/health` with
+`BILLING_HEALTH_TOKEN` and alert when the answer is not healthy, with no Resend
+key and no GitHub secret. Not set up, and not tried. `BILLING_HEALTH_TOKEN` is
+not set in Vercel's production environment today, so the endpoint answers 401
+to every caller.
+
 The existing Edge worker and Vercel monitor enforce payment bounds and record
 health. A separate GitHub Actions runner checks
 `https://firstpassmd.com/api/billing/health` every five minutes and can send an

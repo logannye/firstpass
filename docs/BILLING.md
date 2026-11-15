@@ -1,5 +1,79 @@
 # Billing implementation and validation
 
+## Live state: November 15, 2026
+
+Read this section first. Everything below it was written while the paid plan
+was being prepared. Its opening still describes a branch under review and still
+says to keep the switches off. That is dated evidence, not the current state.
+
+**What is live.** New purchases opened on 2026-11-15 at 18:22:13 UTC, the
+launch cutoff recorded in `billing_launch`. The offer is the capped
+subscription under "Terms implemented": US$15 a month with tax included, four
+payments at most, and the fourth buys 730 days. Since 19:44 UTC that day the
+purchase is one screen at `/full-access` (pull request #77), under consent
+version `firstpass-managed-step1-v3`. The recovery worker
+`billing-cap-recovery` is version 5, deployed at 19:42 UTC from the same commit
+and before the site, which [BILLING_CAP_WORKER.md](BILLING_CAP_WORKER.md)
+requires whenever the consent version changes. To pause new purchases, set
+`BILLING_LIVE_PURCHASES=0` and keep everything else running
+([SANDBOX_TESTING.md](SANDBOX_TESTING.md#coherent-mode-aware-live-release--not-yet-enabled)).
+
+**What was read on production at 20:10 UTC that day.**
+`billing_purchase_health()` was healthy. The worker's heartbeat was healthy
+with complete coverage, the monitor was healthy and not paused, and the
+worker's cron had answered 200 each minute. No purchase existed: no mandate, no
+billing event, no cap job, no alert. One account had been created since the
+cutoff, and it had not started Checkout.
+
+**What is not proven on production.** A completed purchase. The signed webhook
+for a real payment. A cap job and `cancel_at` on a real subscription. The
+signed-in purchase screen, which has been seen on a local build only. And
+nothing tells anyone when the worker or the monitor stalls: new purchases
+pause, as designed, and no message is sent
+([BILLING_WATCHDOG.md](BILLING_WATCHDOG.md)).
+
+### The paid test is the last step
+
+The owner's instruction of November 15: the real-money purchase test comes last
+of all the improvement and go-live work, and everything else is to be in place
+before any money is spent. For anyone working here:
+
+- Do not ask the owner to make the live purchase, and do not list it as the
+  next step, until the rest of the work is done and he says he is ready.
+- Until then, prove things without a charge: test mode on a local server (the
+  owner starts `stripe listen` himself) and read-only checks of production.
+- One paid test, on the offer that will be sold. A one-payment offer is being
+  built on `billing/one-payment`. If it replaces the capped subscription for
+  new buyers, that is the offer to test, once.
+- The free half goes first, on the same day: open Stripe's payment page from
+  the live purchase screen and close it without paying, then read the session,
+  the mandate row and its expiry on production.
+- Where two routes do the same job, say which one costs money and lead with
+  the free one.
+
+### Checks while GitHub Actions is not running
+
+No workflow in this repository has started since 2026-11-14 23:58 UTC. Each
+run is recorded as an unnamed `startup_failure` with no jobs. The cause is the
+GitHub account's Actions billing, not a workflow file. The run's own page says:
+"The job was not started because recent account payments have failed or your
+spending limit needs to be increased." Settling that is the owner's. Until it
+is settled:
+
+- No workflow vouches for a pull request. Run the suites locally and say so in
+  the pull request. The green checks on a pull request are Vercel's.
+- `gh run view` suggests a workflow file problem. It is wrong here; the reason
+  is on the run's page on github.com and is not in the API.
+- `supabase-keepalive.yml` is not running either. The billing monitor and the
+  recovery worker each write to the database every minute, which is activity of
+  the kind that job exists to supply. Supabase's pause rule was not re-read.
+- Do not enable the billing watchdog workflow as written
+  ([BILLING_WATCHDOG.md](BILLING_WATCHDOG.md)).
+
+## Preparation record
+
+Written before the launch, and kept as it was.
+
 This branch prepares the paid plan for review. It does not launch charging.
 Keep `BILLING_LIVE=0`, `BILLING_LIVE_PURCHASES=0` and the default
 `BILLING_PROVIDER_MODE=disabled` during production preparation. Live Managed
