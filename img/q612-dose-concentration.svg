@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="520" height="360" fill="#fff"/>
+<line x1="64" y1="20" x2="64" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="496" y2="306" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="306" x2="64" y2="311" stroke="#000" stroke-width="1"/>
+<text x="64" y="325" text-anchor="middle">0</text>
+<line x1="150.4" y1="306" x2="150.4" y2="311" stroke="#000" stroke-width="1"/>
+<text x="150.4" y="325" text-anchor="middle">100</text>
+<line x1="236.8" y1="306" x2="236.8" y2="311" stroke="#000" stroke-width="1"/>
+<text x="236.8" y="325" text-anchor="middle">200</text>
+<line x1="323.2" y1="306" x2="323.2" y2="311" stroke="#000" stroke-width="1"/>
+<text x="323.2" y="325" text-anchor="middle">300</text>
+<line x1="409.6" y1="306" x2="409.6" y2="311" stroke="#000" stroke-width="1"/>
+<text x="409.6" y="325" text-anchor="middle">400</text>
+<line x1="496" y1="306" x2="496" y2="311" stroke="#000" stroke-width="1"/>
+<text x="496" y="325" text-anchor="middle">500</text>
+<line x1="59" y1="306" x2="64" y2="306" stroke="#000" stroke-width="1"/>
+<text x="55" y="310" text-anchor="end">0</text>
+<line x1="59" y1="258.3" x2="64" y2="258.3" stroke="#000" stroke-width="1"/>
+<text x="55" y="262.3" text-anchor="end">5</text>
+<line x1="59" y1="210.7" x2="64" y2="210.7" stroke="#000" stroke-width="1"/>
+<text x="55" y="214.7" text-anchor="end">10</text>
+<line x1="59" y1="163" x2="64" y2="163" stroke="#000" stroke-width="1"/>
+<text x="55" y="167" text-anchor="end">15</text>
+<line x1="59" y1="115.3" x2="64" y2="115.3" stroke="#000" stroke-width="1"/>
+<text x="55" y="119.3" text-anchor="end">20</text>
+<line x1="59" y1="67.7" x2="64" y2="67.7" stroke="#000" stroke-width="1"/>
+<text x="55" y="71.7" text-anchor="end">25</text>
+<line x1="59" y1="20" x2="64" y2="20" stroke="#000" stroke-width="1"/>
+<text x="55" y="24" text-anchor="end">30</text>
+<text x="280" y="348" text-anchor="middle">Daily dose (mg)</text>
+<text x="16" y="163" text-anchor="middle" transform="rotate(-90 16 163)">Steady-state serum concentration (μg/mL)</text>
+<path d="M236.8 267.9L239 267.1L241.1 266.3L243.3 265.4L245.4 264.6L247.6 263.7L249.8 262.8L251.9 262L254.1 261.1L256.2 260.1L258.4 259.2L260.6 258.2L262.7 257.3L264.9 256.3L267 255.3L269.2 254.2L271.4 253.2L273.5 252.1L275.7 251L277.8 249.9L280 248.8L282.2 247.6L284.3 246.5L286.5 245.3L288.6 244L290.8 242.8L293 241.5L295.1 240.2L297.3 238.9L299.4 237.5L301.6 236.1L303.8 234.7L305.9 233.2L308.1 231.7L310.2 230.2L312.4 228.6L314.6 227L316.7 225.4L318.9 223.7L321 222L323.2 220.2L325.4 218.4L327.5 216.5L329.7 214.6L331.8 212.7L334 210.7L336.2 208.6L338.3 206.5L340.5 204.3L342.6 202.1L344.8 199.8L347 197.4L349.1 195L351.3 192.5L353.4 189.9L355.6 187.2L357.8 184.5L359.9 181.6L362.1 178.7L364.2 175.7L366.4 172.5L368.6 169.3L370.7 166L372.9 162.5L375 158.9L377.2 155.2L379.4 151.3L381.5 147.4L383.7 143.2L385.8 138.9L388 134.4L390.2 129.7L392.3 124.9L394.5 119.8L396.6 114.5L398.8 109L401 103.2L403.1 97.2L405.3 90.8L407.4 84.2L409.6 77.2" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="236.8" cy="267.9" r="4.5" fill="#000"/>
+<circle cx="323.2" cy="220.2" r="4.5" fill="#000"/>
+<circle cx="409.6" cy="77.2" r="4.5" fill="#000"/>
+</svg>

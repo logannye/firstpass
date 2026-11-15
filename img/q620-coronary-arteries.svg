@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="480" viewBox="0 0 500 480" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="500" height="480" fill="#fff"/>
+<path d="M150 168C134.3 183.3 123.7 214.7 120 240C116.3 265.3 118.7 295.3 128 320C137.3 344.7 154.3 368.7 176 388C197.7 407.3 231 425.3 258 436C285 446.7 319 453 338 452C357 451 360.3 446 372 430C383.7 414 400 381.7 408 356C416 330.3 421.7 300.7 420 276C418.3 251.3 409.7 225.7 398 208C386.3 190.3 367 179.7 350 170C333 160.3 318.7 153.7 296 150C273.3 146.3 238.3 145 214 148C189.7 151 165.7 152.7 150 168Z" fill="#f3f3f3" stroke="#000" stroke-width="1.6" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M250 196C250 183.3 249.7 145.3 250 120C250.3 94.7 251.7 56.7 252 44" fill="none" stroke="#000" stroke-width="50" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M250 196C250 183.3 249.7 145.3 250 120C250.3 94.7 251.7 56.7 252 44" fill="none" stroke="#fff" stroke-width="46" stroke-linecap="butt" stroke-linejoin="round"/>
+<line x1="226" y1="44" x2="278" y2="44" stroke="#000" stroke-width="2"/>
+<path d="M230 186C224.7 187.7 208.7 187.7 198 196C187.3 204.3 174 219.3 166 236C158 252.7 151 277 150 296C149 315 154.7 336 160 350C165.3 364 174 372 182 380C190 388 203.7 395 208 398" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152 318C160 322.7 182.3 334.3 200 346C217.7 357.7 248.3 381 258 388" fill="none" stroke="#000" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M272 184C276 183.3 288.7 180 296 180C303.3 180 312.7 183.3 316 184" fill="none" stroke="#000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316 184C316.3 193.3 316.3 219 318 240C319.7 261 321.3 286.7 326 310C330.7 333.3 339.7 359.7 346 380C352.3 400.3 361 423.3 364 432" fill="none" stroke="#000" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316 184C322.7 183.3 343 178.7 356 180C369 181.3 384 185.7 394 192C404 198.3 412.3 213.7 416 218" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M321 262C326.2 268.3 341.5 288 352 300C362.5 312 378.7 328.3 384 334" fill="none" stroke="#000" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M328 322C332 327.7 344.7 346.3 352 356C359.3 365.7 368.7 376 372 380" fill="none" stroke="#000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="180" y1="214" x2="88" y2="176" stroke="#000" stroke-width="1.2"/>
+<circle cx="180" cy="214" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="72" y="180" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<line x1="170" y1="365" x2="92" y2="404" stroke="#000" stroke-width="1.2"/>
+<circle cx="170" cy="365" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="76" y="412" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+<line x1="294" y1="180" x2="340" y2="106" stroke="#000" stroke-width="1.2"/>
+<circle cx="294" cy="180" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="350" y="98" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+<line x1="390" y1="190" x2="438" y2="150" stroke="#000" stroke-width="1.2"/>
+<circle cx="390" cy="190" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="452" y="148" text-anchor="middle" font-size="17" font-weight="bold">D</text>
+<line x1="318" y1="224" x2="452" y2="252" stroke="#000" stroke-width="1.2"/>
+<circle cx="318" cy="224" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="468" y="258" text-anchor="middle" font-size="17" font-weight="bold">E</text>
+</svg>

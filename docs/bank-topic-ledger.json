@@ -4830,5 +4830,325 @@
   "diagnosis": "Neighbor asks for opioids",
   "concept": "Acknowledge, decline to prescribe outside a treating relationship, offer help",
   "asks": "communication"
+ },
+ {
+  "id": "q605",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gynecomastia of puberty",
+  "concept": "Tender subareolar tissue in mid-puberty with normal testes is normal development",
+  "asks": "cause"
+ },
+ {
+  "id": "q606",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dolutegravir for HIV infection",
+  "concept": "Blocks integration of viral DNA into the host genome",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q607",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute cellular rejection of a kidney graft",
+  "concept": "Recipient T lymphocytes recognize donor MHC; tubulitis, C4d negative",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q608",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stent thrombosis on clopidogrel",
+  "concept": "Loss-of-function CYP2C19 alleles: the prodrug is not activated",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q609",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normal lymph node",
+  "concept": "Affinity maturation takes place in the pale center of a follicle",
+  "asks": "structure"
+ },
+ {
+  "id": "q610",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Warm autoimmune hemolytic anemia in chronic lymphocytic leukemia",
+  "concept": "IgG on erythrocytes; spherocytes, reticulocytosis, indirect hyperbilirubinemia",
+  "asks": "finding"
+ },
+ {
+  "id": "q611",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lithium toxicity after sodium restriction",
+  "concept": "Sodium and volume depletion raise proximal reabsorption of lithium",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q612",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phenytoin toxicity after a small dose increase",
+  "concept": "Hepatic metabolism saturates: concentration rises out of proportion to dose",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q613",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "L5 radiculopathy",
+  "concept": "Weak toe extension, dorsiflexion, inversion and hip abduction with reflexes spared",
+  "asks": "structure"
+ },
+ {
+  "id": "q614",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Conversion disorder",
+  "concept": "Leg weakness with involuntary hip extension on contralateral testing after a stressor",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q615",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Normal pressure hydrocephalus",
+  "concept": "Gait apraxia and slowed cognition with large ventricles: ask about incontinence",
+  "asks": "finding"
+ },
+ {
+  "id": "q616",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Classical Ehlers-Danlos syndrome",
+  "concept": "Hyperextensible skin, atrophic scars and loose joints: type V collagen",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q617",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anterior cruciate ligament tear",
+  "concept": "Noncontact pivot, rapid effusion, tibia slides forward on the femur",
+  "asks": "structure"
+ },
+ {
+  "id": "q618",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Carotenemia in an infant",
+  "concept": "Yellow-orange palms and soles with white sclerae and normal bilirubin in a thriving infant: carrots in the diet",
+  "asks": "finding"
+ },
+ {
+  "id": "q619",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ankle edema on amlodipine",
+  "concept": "Precapillary arterioles dilate more than venules, raising capillary pressure",
+  "asks": "drug-adverse-effect"
+ },
+ {
+  "id": "q620",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferior and right ventricular infarction",
+  "concept": "Proximal, not distal, right coronary artery: ST elevation in II, III, aVF and V4R with bradycardia and hypotension",
+  "asks": "structure"
+ },
+ {
+  "id": "q621",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute pericarditis",
+  "concept": "Positional pleuritic pain with diffuse ST elevation: friction rub",
+  "asks": "finding"
+ },
+ {
+  "id": "q622",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Emphysema, static pressure-volume curve",
+  "concept": "Lost elastic recoil: more volume at every transpulmonary pressure",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q623",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lung adenocarcinoma with an EGFR deletion",
+  "concept": "Osimertinib inhibits a receptor tyrosine kinase",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q624",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hyperkalemia from a salt substitute on a mineralocorticoid receptor antagonist",
+  "concept": "Mineralocorticoid receptor blockade, not androgen receptor blockade, lowers potassium secretion; the substitute is potassium chloride",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q625",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alport syndrome",
+  "concept": "Hematuria, hearing loss and lenticonus: split lamina densa",
+  "asks": "finding"
+ },
+ {
+  "id": "q626",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tension pneumothorax",
+  "concept": "Absent breath sounds, hyperresonance, distended neck veins: trachea pushed away",
+  "asks": "finding"
+ },
+ {
+  "id": "q627",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitamin K deficiency in cholestasis",
+  "concept": "No bile salts, no micelles: fat-soluble vitamins are not absorbed",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q628",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Duodenal acid and pancreatic bicarbonate",
+  "concept": "Secretin comes from duodenal S cells",
+  "asks": "structure"
+ },
+ {
+  "id": "q629",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ileocolic intussusception",
+  "concept": "Colicky crying, bilious vomiting, right upper quadrant mass: blood and mucus in stool",
+  "asks": "finding"
+ },
+ {
+  "id": "q630",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lactation",
+  "concept": "Prolactin high, estradiol low, bone mineral density falls",
+  "asks": "finding"
+ },
+ {
+  "id": "q631",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iodine-induced hyperthyroidism",
+  "concept": "Kelp supplies substrate to autonomous tissue of a long-standing nodular goiter",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q632",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxytocin for induction of labor",
+  "concept": "Gq receptor: phospholipase C and inositol trisphosphate",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q633",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Testicular torsion",
+  "concept": "High transverse testis with sudden pain: absent cremasteric reflex",
+  "asks": "finding"
+ },
+ {
+  "id": "q634",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital cytomegalovirus infection",
+  "concept": "Microcephaly, petechiae, hearing loss and periventricular calcifications",
+  "asks": "cause"
+ },
+ {
+  "id": "q635",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Combined oral contraceptive",
+  "concept": "Primary mechanism: suppresses the midcycle luteinizing hormone surge",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q636",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tay-Sachs disease",
+  "concept": "Regression, startle and cherry-red macula without organomegaly: GM2 is not cleaved",
+  "asks": "structure"
+ },
+ {
+  "id": "q637",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diphtheria toxin gene",
+  "concept": "Carried by a virus integrated in the bacterial chromosome: lysogenic conversion",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q638",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Menkes disease",
+  "concept": "Copper deficiency disables lysyl oxidase: tortuous arteries",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q639",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Exertional heat stroke",
+  "concept": "Core temperature above 40 °C with confusion, still sweating, after a march in the heat",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q640",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Vaccine efficacy",
+  "concept": "One minus the ratio of attack rates: 1 - 1%/5% = 80%",
+  "asks": "calculation"
+ },
+ {
+  "id": "q641",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Phases of drug development",
+  "concept": "Dose finding and first test of benefit in a few hundred patients is phase 2",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q642",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Early pregnancy loss",
+  "concept": "Name the loss, answer the guilt directly (nothing she did caused it), then ask what is on her mind",
+  "asks": "communication"
+ },
+ {
+  "id": "q643",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining the benefit of a statin",
+  "concept": "Give absolute risks as counts out of 100, with and without the drug: 12 and 9, not 12 and 3",
+  "asks": "communication"
+ },
+ {
+  "id": "q644",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Prostate cancer screening",
+  "concept": "Set out benefit and harms and bring in what the patient values",
+  "asks": "communication"
  }
 ]

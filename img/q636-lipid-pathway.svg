@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="600" height="440" fill="#fff"/>
+<rect x="20" y="24" width="164" height="32" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="102" y="45" text-anchor="middle">GM1 ganglioside</text>
+<rect x="20" y="114" width="164" height="32" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="102" y="135" text-anchor="middle">GM2 ganglioside</text>
+<rect x="20" y="204" width="164" height="32" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="102" y="225" text-anchor="middle">GM3 ganglioside</text>
+<rect x="218" y="114" width="164" height="32" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="300" y="135" text-anchor="middle">Ceramide trihexoside</text>
+<rect x="218" y="204" width="164" height="32" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="300" y="225" text-anchor="middle">Lactosylceramide</text>
+<rect x="218" y="294" width="164" height="32" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="300" y="315" text-anchor="middle">Glucocerebroside</text>
+<rect x="218" y="384" width="164" height="32" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="300" y="405" text-anchor="middle">Ceramide</text>
+<rect x="20" y="384" width="164" height="32" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="102" y="405" text-anchor="middle">Sphingomyelin</text>
+<rect x="416" y="384" width="164" height="32" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="498" y="405" text-anchor="middle">Galactocerebroside</text>
+<line x1="102" y1="56" x2="102" y2="103" stroke="#000" stroke-width="1.5"/>
+<path d="M102 112L105.8 103L98.2 103Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="120" y="91" text-anchor="middle" font-size="17" font-weight="bold">D</text>
+<line x1="102" y1="146" x2="102" y2="193" stroke="#000" stroke-width="1.5"/>
+<path d="M102 202L105.8 193L98.2 193Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="120" y="181" text-anchor="middle" font-size="17" font-weight="bold">E</text>
+<line x1="300" y1="146" x2="300" y2="193" stroke="#000" stroke-width="1.5"/>
+<path d="M300 202L303.8 193L296.2 193Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="318" y="181" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<line x1="300" y1="236" x2="300" y2="283" stroke="#000" stroke-width="1.5"/>
+<path d="M300 292L303.8 283L296.2 283Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="300" y1="326" x2="300" y2="373" stroke="#000" stroke-width="1.5"/>
+<path d="M300 382L303.8 373L296.2 373Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="318" y="361" text-anchor="middle" font-size="17" font-weight="bold">C</text>
+<line x1="184" y1="220" x2="207" y2="220" stroke="#000" stroke-width="1.5"/>
+<path d="M216 220L207 216.2L207 223.8Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<line x1="184" y1="400" x2="207" y2="400" stroke="#000" stroke-width="1.5"/>
+<path d="M216 400L207 396.2L207 403.8Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="201" y="390" text-anchor="middle" font-size="17" font-weight="bold">F</text>
+<line x1="416" y1="400" x2="393" y2="400" stroke="#000" stroke-width="1.5"/>
+<path d="M384 400L393 403.8L393 396.2Z" fill="#000" stroke="#000" stroke-width="1" stroke-linejoin="round"/>
+<text x="399" y="390" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+</svg>
