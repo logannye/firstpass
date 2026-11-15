@@ -279,7 +279,8 @@ needs were therefore out of reach, and none of them is a code problem:
 
 Everything below is test mode, on localhost, against the disposable local
 database. Use only Stripe's published test cards. Nothing here touches the live
-account or the production project.
+account or the production project, and nothing here costs money: no real
+payment is taken.
 
 Run the commands from a checkout of this branch, with the sandbox `.env.local`
 in it. The branch's own worktree works: copy the sandbox `.env.local` into it.

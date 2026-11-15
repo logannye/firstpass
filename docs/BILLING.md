@@ -51,9 +51,11 @@ before any money is spent. For anyone working here:
   next step, until the rest of the work is done and he says he is ready.
 - Until then, prove things without a charge: test mode on a local server (the
   owner starts `stripe listen` himself) and read-only checks of production.
-- One paid test, on the offer that will be sold. A one-payment offer is being
-  built on `billing/one-payment`. If it replaces the capped subscription for
-  new buyers, that is the offer to test, once.
+- One paid test, on the offer that will be sold. A one-payment offer is built
+  and sits behind a switch that is off
+  ([One-payment purchase](#one-payment-purchase)). If it is turned on and
+  replaces the capped subscription for new buyers, that is the offer to test,
+  once.
 - The free half goes first, on the same day: open Stripe's payment page from
   the live purchase screen and close it without paying, then read the session,
   the mandate row and its expiry on production.
@@ -372,6 +374,12 @@ Two consequences, both deliberate:
 - The purchase-health gate neither stops a one-payment purchase nor can be
   tripped by one. A cap incident pauses capped Checkout only. To pause every new
   purchase, set `BILLING_LIVE_PURCHASES=0`.
+- The outside alert is untouched, and blind to this purchase.
+  `/api/billing/health` reads `billing_purchase_health()` and nothing else, and
+  neither is changed here. Applying the migration, deploying this code or
+  selling a one-payment purchase cannot change its answer. For the same reason
+  that alert says nothing about a one-payment purchase; see
+  [what is not verified](#what-is-not-verified).
 
 Tests that hold this, on a real PostgreSQL database with every migration loaded
 (`test/database/one-payment.test.mjs`):
@@ -495,7 +503,10 @@ pages can never both take a payment.
 ### Deploy order
 
 Nothing here needs the recovery worker redeployed. Each step below needs the
-owner's yes; none has been taken.
+owner's yes; none has been taken. None of them takes a payment or costs money.
+The one paid test is not a step here: it stays last, as
+[the live state](#the-paid-test-is-the-last-step) says, and is made once, on
+the offer that will be sold.
 
 1. **Apply the migration** `20261115010000_billing_one_payment.sql`. It enables
    nothing. The site code tolerates either order: deployed before the migration,
@@ -580,6 +591,18 @@ their own rows. No worker redeploy is needed for that either.
   Charge is paid, in US dollars, for the same customer. The one-payment
   payment check is the monthly one with the customer taken from the account
   instead of an invoice.
+- **A payment that fails a check raises no alert here.** The webhook answers
+  503, and Stripe retries the event (for up to three days in live mode) and
+  lists the failed deliveries in its own dashboard. The health address stays
+  healthy, because it does not look at this purchase. The buyer has paid and
+  has no access: the dashboard shows the payment as pending while the page's
+  hour lasts, and pressing the purchase button tries to confirm that same
+  payment and never opens a second one, so they cannot be charged twice and are
+  shown the support address ("a paid page that fails a check is never paid for
+  a second time, during its hour or long after it"). It is found through
+  Stripe's failed deliveries or the buyer writing in. So run the rehearsal
+  before the switch is turned on, and look at Stripe's event deliveries after
+  the first sale.
 - The wording has had no legal review. Like the one-screen monthly purchase, it
   is a product decision.
 - "Manage payment" (the Stripe portal) still appears for any account with a

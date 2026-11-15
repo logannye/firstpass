@@ -383,6 +383,31 @@ test('the page paid on must be the agreed amount, in US dollars, for one unit of
   await refused('a page that is not complete', b => { b.session.status = 'open'; }, /one-payment checkout is not complete/);
 });
 
+test('a paid page that fails a check is never paid for a second time, during its hour or long after it', async () => {
+  // The buyer paid, but what Stripe reports is not what was agreed, so the
+  // payment is not confirmed and no alert is raised for it. Pressing the
+  // button again must try that same payment and must never open another page.
+  const b = await bought();
+  b.session.amount_total = 1500;
+  for (const after of [0, 30 * MINUTE, 2 * 60 * MINUTE, 30 * DAY]) {
+    b.f.now = T + after;
+    const pages = b.f.count('checkout.create'), attempts = b.f.count('db.reserve_billing_one_payment');
+    await assert.rejects(start(b.f), SESSION, `${after} ms after opening`);
+    assert.equal(b.f.count('checkout.create'), pages, 'no second page');
+    assert.equal(b.f.count('db.reserve_billing_one_payment'), attempts, 'no second attempt');
+    assert.equal(b.f.count('checkout.expire'), 0, 'the page that was paid on is left as it is');
+    assert.equal(b.f.sessions.size, 1);
+    assert.deepEqual(b.f.purchases.map(p => p.status), ['open']);
+    assert.equal(access(b.f).full, false);
+  }
+  // Once Stripe reports the agreed payment, the same press confirms it.
+  b.session.amount_total = AMOUNT;
+  assert.deepEqual(await start(b.f), { settled: true });
+  assert.equal(access(b.f).full, true);
+  assert.deepEqual(b.f.purchases.map(p => p.status), ['paid']);
+  assert.equal(b.f.count('checkout.create'), 1, 'one page, one payment');
+});
+
 test('the page must be this account\'s own attempt, under Managed Payments', async () => {
   // What the fresh read of the page itself must show before anything else.
   await refused('another mode', b => { b.session.livemode = true; }, COMPLETION);
