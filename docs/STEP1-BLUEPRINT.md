@@ -592,8 +592,11 @@ Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
   items q68, q88 and q111 were not re-read). The readers' findings were
   applied, including three items where the reader found a second defensible
   answer or an inconsistency (q70, q104, q149) and one inherited error
-  (q158). Those readers were automated, not physicians; no physician has
-  reviewed the bank.
+  (q158). Those readers were automated, not physicians. Logan is a
+  physician and reads the questions himself. That reading is his own and is
+  not a step of this process: by his decision of 2026-11-14, neither merging
+  a batch nor loading it into the live database waits for it. What he has
+  read is not recorded here.
 - **The public sample block has five questions of its own**
   (`data/sample-items.js`, served at `/sample` with no account). They are not
   in the bank and are not counted above; `test/unit/sample.test.mjs` fails if
