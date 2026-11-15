@@ -523,8 +523,8 @@ function renalClearance() {
 
 // A blot: lanes of bands placed by size on a logarithmic scale, with a marker
 // lane and its sizes written beside it.
-function blot({ lanes, markers, unit, min, max }) {
-  const w = 400, h = 380, gx = 96, gw = 290, top = 60, gh = 300;
+function blot({ lanes, markers, unit, min, max, w = 400, gw = 290 }) {
+  const h = 380, gx = 96, top = 60, gh = 300;
   const ty = (s) => top + 26 + (Math.log(max) - Math.log(s)) / (Math.log(max) - Math.log(min)) * (gh - 44);
   const lx = (i) => gx + 50 + i * 95;
   const out = [rect(gx, top, gw, gh, { fill: '#f1f1f1', w: 1.2 }), text(gx - 8, top - 6, unit, { anchor: 'end', size: 12 })];
@@ -1600,6 +1600,112 @@ function lipidPathway() {
 }
 
 // ---------------------------------------------------------------------------
+// Seventh set (q645 to q684).
+// ---------------------------------------------------------------------------
+// The brainstem from the front (ventral surface), rostral at the top: the two
+// cerebral peduncles, the pons, the medulla with its pyramids and olives, and
+// the cerebellum behind. Six lettered nerves; each nerve is drawn on both
+// sides and lettered on one.
+function brainstemVentral() {
+  const W = 580, H = 520, cx = 290, out = [];
+  const band = (pts, w, fill = '#fff') => [stroke(splineD(pts), { w, cap: 'round' }), stroke(splineD(pts), { w: w - 3, stroke: fill, cap: 'round' })].join('\n');
+  const both = (f) => { out.push(f(-1), f(1)); };
+  // cerebellum, behind everything else
+  both((s) => stroke(blobD([[cx + s * 118, 236], [cx + s * 196, 232], [cx + s * 240, 290], [cx + s * 236, 372], [cx + s * 188, 432], [cx + s * 112, 446], [cx + s * 62, 410], [cx + s * 58, 320]]), { w: 1.6, fill: '#d9d9d9' }));
+  both((s) => [0, 1, 2, 3, 4].map((k) => stroke(splineD([[cx + s * (86 + k * 6), 300 + k * 30], [cx + s * (150 + k * 4), 284 + k * 32], [cx + s * (226 - k * 8), 300 + k * 30]]), { w: 1, stroke: '#8a8a8a' })).join('\n'));
+  // medulla with the pyramids and the olives
+  out.push(stroke(blobD([[cx - 76, 280], [cx - 74, 340], [cx - 56, 420], [cx - 42, 500], [cx + 42, 500], [cx + 56, 420], [cx + 74, 340], [cx + 76, 280]]), { w: 2, fill: '#fff' }));
+  both((s) => ellipse(cx + s * 20, 356, 15, 56, { w: 1.4 }));
+  both((s) => ellipse(cx + s * 55, 350, 12, 34, { w: 1.4, fill: '#ececec' }));
+  // cerebral peduncles
+  both((s) => stroke(blobD([[cx + s * 128, 22], [cx + s * 64, 22], [cx + s * 16, 150], [cx + s * 86, 158]]), { w: 2, fill: '#fff' }));
+  // pons
+  out.push(stroke(blobD([[cx, 148], [cx - 100, 160], [cx - 130, 200], [cx - 134, 242], [cx - 106, 284], [cx, 294], [cx + 106, 284], [cx + 134, 242], [cx + 130, 200], [cx + 100, 160]]), { w: 2, fill: '#fff' }));
+  out.push(line(cx, 158, cx, 286, { w: 1, stroke: '#9a9a9a' }));
+  for (const y of [186, 216, 246]) both((s) => stroke(splineD([[cx + s * 14, y], [cx + s * 62, y - 5], [cx + s * 112, y + 4]]), { w: 1, stroke: '#9a9a9a' }));
+  // the nerves: from the fossa between the peduncles, from the side of the pons, three at the lower border of the pons, and rootlets between pyramid and olive
+  both((s) => band([[cx + s * 15, 136], [cx + s * 36, 96], [cx + s * 66, 52]], 9));
+  both((s) => band([[cx + s * 126, 222], [cx + s * 152, 208], [cx + s * 180, 198]], 17));
+  both((s) => band([[cx + s * 22, 294], [cx + s * 27, 262], [cx + s * 36, 228]], 6));
+  both((s) => band([[cx + s * 54, 291], [cx + s * 96, 275], [cx + s * 140, 261]], 8));
+  both((s) => band([[cx + s * 80, 290], [cx + s * 122, 300], [cx + s * 164, 313]], 13));
+  both((s) => [[322, 0], [340, 1], [358, 2], [376, 3]].map(([y]) => line(cx + s * 38, y, cx + s * 88, 372, { w: 1.3 })).join('\n') + '\n' + band([[cx + s * 88, 372], [cx + s * 108, 378], [cx + s * 126, 380]], 7));
+  out.push(text(cx, 14, 'Rostral', { size: 12 }));
+  out.push(lead(cx - 46, 80, cx - 150, 58, cx - 164, 64, 'A'));
+  out.push(lead(cx - 166, 203, cx - 224, 176, cx - 238, 176, 'B'));
+  out.push(lead(cx + 30, 250, cx + 196, 132, cx + 210, 132, 'C'));
+  out.push(lead(cx - 124, 265, cx - 250, 226, cx - 264, 228, 'D'));
+  out.push(lead(cx - 150, 308, cx - 256, 322, cx - 270, 330, 'E'));
+  out.push(lead(cx + 114, 379, cx + 246, 452, cx + 260, 462, 'F'));
+  return doc(W, H, out);
+}
+
+// The alveolar partial pressure of two inhaled drugs as a fraction of the
+// inspired partial pressure: one rises quickly toward 1, the other slowly.
+function alveolarInspiredRatio() {
+  const ax = axes({ x: { min: 0, max: 30, ticks: range(0, 30, 10) }, y: { min: 0, max: 1, ticks: range(0, 1, 0.2) },
+    xLabel: 'Time (minutes)', yLabel: 'Alveolar ÷ inspired partial pressure', yTickLabels: ['0', '0.2', '0.4', '0.6', '0.8', '1.0'] });
+  const x = (t) => 1 - 0.7 * Math.exp(-t / 1.5) - 0.3 * Math.exp(-t / 20);
+  const y = (t) => 1 - 0.2 * Math.exp(-t / 2) - 0.8 * Math.exp(-t / 140);
+  return doc(520, 360, [...ax.frame, curve(ax, x, 0, 30, 150, { w: 2.2 }), curve(ax, y, 0, 30, 150, { w: 2.2 }),
+    text(ax.tx(21), ax.ty(x(21)) - 12, 'Drug X'), text(ax.tx(21), ax.ty(y(21)) - 12, 'Drug Y')]);
+}
+
+// A capillary cut along its length, with the two pressures inside it and the
+// two in the interstitial fluid written in place.
+function capillaryPressures() {
+  const W = 560, H = 240, out = [];
+  out.push(rect(0, 0, W, H, { fill: '#f1f1f1', w: 0 }));
+  out.push(rect(-4, 118, W + 8, 92, { fill: '#fff', w: 0 }));
+  for (const y of [118, 210]) out.push(line(0, y, W, y, { w: 5, stroke: '#7a7a7a' }));
+  for (const x of range(70, 490, 140)) for (const y of [118, 210]) out.push(line(x, y - 4, x, y + 4, { w: 1.5, stroke: '#fff' }));
+  const pair = (y, title, a, b) => out.push(text(W / 2, y, title, { bold: true, size: 14 }),
+    text(W / 2 - 16, y + 24, a, { anchor: 'end' }), text(W / 2 + 16, y + 24, b, { anchor: 'start' }));
+  pair(40, 'Interstitial fluid', 'Hydrostatic pressure: −3 mm Hg', 'Oncotic pressure: 8 mm Hg');
+  pair(152, 'Capillary', 'Hydrostatic pressure: 32 mm Hg', 'Oncotic pressure: 28 mm Hg');
+  return doc(W, H, out);
+}
+
+// Two cross-sections of a cilium: nine outer doublets joined by links, with
+// spokes toward a central pair. In the first each doublet carries two short
+// arms; in the second it carries none.
+function ciliumSections() {
+  const W = 600, H = 330, out = [];
+  const one = (cx, cy, arms, label) => {
+    out.push(circle(cx, cy, 116, { w: 2.2 }), circle(cx, cy, 111, { w: 1 }));
+    for (let i = 0; i < 9; i++) {
+      const th = (i * 40 - 90) * Math.PI / 180, r = [Math.cos(th), Math.sin(th)], t = [-Math.sin(th), Math.cos(th)];
+      const A = [cx + 78 * r[0], cy + 78 * r[1]];
+      const B = [A[0] - 15 * t[0] + 3 * r[0], A[1] - 15 * t[1] + 3 * r[1]];
+      const nx = (i + 1) * 40 - 90, th2 = nx * Math.PI / 180;
+      const B2 = [cx + 81 * Math.cos(th2) + 15 * Math.sin(th2), cy + 81 * Math.sin(th2) - 15 * Math.cos(th2)];
+      // link to the next doublet, spoke toward the centre
+      out.push(stroke(splineD([[A[0] - 9 * r[0] + 6 * t[0], A[1] - 9 * r[1] + 6 * t[1]], [(A[0] + B2[0]) / 2 - 14 * r[0], (A[1] + B2[1]) / 2 - 14 * r[1]], [B2[0] - 10 * r[0], B2[1] - 10 * r[1]]]), { w: 1, stroke: '#8a8a8a' }));
+      out.push(line(A[0] - 11 * r[0], A[1] - 11 * r[1], cx + 36 * r[0], cy + 36 * r[1], { w: 1.2 }), dot(cx + 34 * r[0], cy + 34 * r[1], 2.6));
+      if (arms) for (const [k0, k1] of [[9, 15], [-8, -13]]) {
+        const p = [A[0] + k0 * r[0] + 8 * t[0], A[1] + k0 * r[1] + 8 * t[1]];
+        const q = [A[0] + k1 * r[0] + 19 * t[0], A[1] + k1 * r[1] + 19 * t[1]];
+        out.push(stroke(`M${n(p[0])} ${n(p[1])}L${n(q[0])} ${n(q[1])}`, { w: 3.4, cap: 'round' }));
+      }
+      out.push(circle(B[0], B[1], 10.5, { w: 1.6 }), circle(A[0], A[1], 10.5, { w: 1.6 }));
+    }
+    out.push(ellipse(cx, cy, 27, 17, { w: 1, stroke: '#8a8a8a' }), circle(cx - 12, cy, 10.5, { w: 1.6 }), circle(cx + 12, cy, 10.5, { w: 1.6 }));
+    out.push(text(cx, cy + 148, label, { size: 14 }));
+  };
+  one(152, 136, true, 'Healthy person');
+  one(448, 136, false, 'Patient');
+  return doc(W, H, out);
+}
+
+// A Southern blot of one segment of DNA from a boy and his parents: one band
+// in the father, that band and a slightly larger one in the mother, and a
+// single much larger, broad band in the boy.
+function familyBlot() {
+  return blot({ unit: 'kb', min: 1.8, max: 12, markers: [9.4, 6.6, 4.4, 2.3], w: 495, gw: 385,
+    lanes: [['Father', [[2.8, '#000', 7]]], ['Mother', [[2.8, '#000', 7], [3.3, '#000', 7]]], ['Patient', [[6.0, '#2b2b2b', 20]]]] });
+}
+
+// ---------------------------------------------------------------------------
 // The figures, by the item that shows them. The file name says what kind of
 // figure it is and never what it shows.
 // ---------------------------------------------------------------------------
@@ -1674,6 +1780,11 @@ export const FIGURES = {
   'q622-lung-pressure-volume.svg': lungPressureVolume,
   'q628-duodenal-infusion.svg': duodenalInfusion,
   'q636-lipid-pathway.svg': lipidPathway,
+  'q650-brainstem.svg': brainstemVentral,
+  'q651-alveolar-inspired-ratio.svg': alveolarInspiredRatio,
+  'q658-capillary.svg': capillaryPressures,
+  'q664-cilium-sections.svg': ciliumSections,
+  'q676-dna-blot.svg': familyBlot,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

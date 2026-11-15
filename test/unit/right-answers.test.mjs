@@ -496,6 +496,11 @@ const PINNED = [
     from: 605, to: 644,
     digest: 'e675518f6d3bf62f0051180f6a7669d605badb570d51aee34fa959a25039870f',
   },
+  {
+    title: 'the recordings made on 2026-11-14 for q645 to q684 have not been edited',
+    from: 645, to: 684,
+    digest: '39edee8512869394609e3c2fcd551486ce5c977688f06cdaa5441065be09e199',
+  },
 ];
 
 test('question numbers are written q01 to q99, then q100', () => {
