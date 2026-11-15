@@ -104,6 +104,28 @@ backup was saved separately from the earlier validated restore checkpoint; no
 claim of byte-identical dump files is made. Hosted runtime/webhook/worker/monitor
 configuration and verification remain separate work, not established by migrations.
 
+## Paid-launch update: November 15, 2026
+
+New purchases opened on 2026-11-15 at 18:22 UTC, and the purchase became one
+screen at `/full-access` at 19:44 UTC.
+[BILLING.md](BILLING.md#live-state-november-15-2026) has the live state, what
+was read on production, and what is not yet proven. Three things from that day
+change this list:
+
+- **The paid test is the last step.** Logan's instruction: the real-money
+  purchase test comes last of all the improvement and go-live work, with
+  everything else in place before any money is spent. It is the last item
+  before "Announce" under "The day itself". Nobody asks him to pay before then.
+  Test mode on a local server and read-only checks of production come first.
+- **GitHub Actions is not running.** The cause is the GitHub account's Actions
+  billing, not a workflow file. Until it is settled, no workflow vouches for a
+  pull request: run the suites locally and say so. The keep-awake job is not
+  running either. "Logan, next" has the item.
+- **Alerts come from Checkly, not the GitHub watchdog.** Every five minutes, on
+  a private repository, is paid minutes. Checkly's free plan carries the uptime
+  check and the billing health check instead, and has since that day
+  ([BILLING_WATCHDOG.md](BILLING_WATCHDOG.md#what-is-running-november-15-2026)).
+
 ## Decisions made
 
 - **The address is `firstpassmd.com`**, bought through Vercel on 2026-11-12.
@@ -823,16 +845,33 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
 - [x] **L · The domain's registrant email is verified** (read from Vercel
       on 2026-11-13). The registrar has to confirm it within 15 days of
       the purchase or switch the domain off, and it is confirmed.
+- [x] **L+C · An uptime check and a billing alert, from Checkly, at no
+      charge** (2026-11-15, on Logan's yes). Logan accepted the
+      marketplace terms himself. Claude added Checkly on its Hobby plan,
+      US$0.00 a month with no payment method required, and made four
+      checks through its API: the home page, the sample block, a
+      signed-out API route, and the billing health check. A failure that
+      survives one retry sends one email to `support@firstpassmd.com`,
+      and the recovery sends another. Logan ran the script that made the
+      health token, stored it in Checkly and in Vercel's production
+      environment without showing it, and redeployed production from the
+      same commit (21:41 UTC). Seen that day: a failure email at 21:02
+      UTC, before the token existed, and a recovery email at 21:48 UTC,
+      after the check's first run with it passed. Not seen: the alert
+      for a stalled worker or monitor, which has not been rehearsed on
+      production. What runs, the free plan's limits and how to change it:
+      [BILLING_WATCHDOG.md](BILLING_WATCHDOG.md#what-is-running-november-15-2026).
+- [x] **C · Mail from an outside sender reaches the support address**
+      (2026-11-15). Checkly's two alerts, sent from its own domain to
+      `support@firstpassmd.com`, were each in Logan's Gmail inbox within
+      two seconds, under the Updates tab and not in spam. They are a
+      service's notices, not a person's letter, which is still untried;
+      the forwarder and the filter are the same for both.
 
 ## Logan, next
 
 In the order that unblocks the most.
 
-- [ ] **L · Write to `support@firstpassmd.com` from any other account,
-      and see it arrive.** The filter is made ("Done"), and a letter from
-      an outside mailbox is the one thing not tried. Not from the same
-      Gmail address: Gmail keeps a forwarded copy of a message you sent
-      yourself out of the inbox.
 - [ ] **L · Open the dashboard on the live site, signed in.** It is what a
       student lands on after signing in, and nobody else can sign in to
       production. A new account is told to start with ten questions; the
@@ -840,12 +879,23 @@ In the order that unblocks the most.
 - [ ] **L · Then: what a phone gets.** The landing page no longer answers
       it as a question. What the product does today is under "Not
       infrastructure, but a visitor will notice".
-- [ ] **L · Accept the marketplace terms for Rollbar and for Checkly.**
-      Two commands in a terminal, from the project folder:
-      `vercel integration accept-terms rollbar` and
-      `vercel integration accept-terms checkly`. Vercel's tool takes that
-      step only from a person at a keyboard. Claude then provisions each
-      on a free plan named in the command, and wires it in.
+- [ ] **L · Accept the marketplace terms for Rollbar.** One command in a
+      terminal, from the project folder:
+      `vercel integration accept-terms rollbar`. Vercel's tool takes that
+      step only from a person at a keyboard. Claude then provisions it on
+      a free plan named in the command, and wires it in. Accepting the
+      terms costs nothing. The same step for Checkly was taken on
+      November 15 ("Done").
+- [ ] **L · GitHub's Actions billing, when you choose to. It costs what
+      the account owes.** GitHub's Billing page shows a payment
+      authorization that failed and Actions usage past what the free plan
+      includes, and no workflow here has started since 2026-11-14
+      23:58 UTC. Most of that usage is other private repositories, not
+      this one. Settling it is yours, and nothing in this repository
+      changes it. Free, and worth doing at the same visit: the other
+      budgets on that page are marked "Usage blocked" at their limit and
+      the Actions budget is not. Making it stop at its limit too is a
+      setting on that page (seen, not tried).
 - [ ] **L · A Cloudflare account**, for Turnstile (free). Sign up or sign
       in; Claude does the rest from there. Turnstile also waits on the
       tests moving off the production project ("Once Supabase is on
@@ -959,15 +1009,16 @@ In the order that unblocks the most.
 - [ ] **C · Error tracking** on the server and in the browser, with the
       source maps uploaded and an alert to the support address. The content
       security policy gains the vendor's address when this lands.
-- [ ] **C · Uptime check** every few minutes on the home page, the sample
-      block and a signed-out API route, alerting by email.
 - [ ] **C · Vercel Web Analytics and Speed Insights.**
 - [ ] **C · Name each new vendor that touches personal data in the legal
       pages,** before it is handed any. `test/unit/legal.test.mjs` holds
       the pages to the code. The operator, the support address, Resend,
       ImprovMX and Google are there (pull request #43 for all but
-      Resend); the error tracker and the uptime check are the next two
-      to weigh.
+      Resend); the error tracker is the next to weigh. The uptime check
+      was weighed on November 15: Checkly is handed no student's data. It
+      asks for three public addresses and the billing health answer, and
+      it writes to the support address. Claude's reading is that it does
+      not need naming; the call is Logan's.
 - [ ] **L+C · Google Search Console and Bing Webmaster Tools.** Logan adds
       the property from his account; Claude places the verification record
       and submits the sitemap.
@@ -983,6 +1034,15 @@ In the order that unblocks the most.
       Google's rich results test.
 - [ ] **C · A short runbook in this folder:** how to roll back a deployment,
       restore the database, rotate the keys, and who gets the alerts.
+- [ ] **L+C · Last of the work: one paid purchase on the live site.** Only
+      after everything above is in place, and when Logan says he is ready
+      ([BILLING.md](BILLING.md#the-paid-test-is-the-last-step)). First the
+      free half: open Stripe's payment page from the purchase screen and
+      close it without paying. Then one real purchase of the offer that
+      will be sold. Logan makes it, because Claude makes no payment. Claude
+      reads the webhook deliveries, the membership, the events, the cap job
+      and `cancel_at`, and changes nothing. The payment is refunded in
+      full on request within 14 days, as any buyer's is.
 - [ ] **L · Announce.**
 
 ## Still true and still open
@@ -1070,7 +1130,8 @@ In the order that unblocks the most.
 - **The database is on Supabase's free tier:** it pauses after a week without
   activity (a daily GitHub job keeps it awake) and has no automatic backups.
 - **The tests run against the production database.**
-- **No error tracking, no uptime check, no analytics.**
+- **No error tracking and no analytics.** The uptime check and the billing
+  alert have run since November 15 ("Done").
 - **GitHub is on the free plan**, where a private repository cannot have a
   protected `main`. The repository has to stay private (`reference/`). The
   new workflow reports on every pull request, but nothing forces a merge to
