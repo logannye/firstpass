@@ -8,6 +8,7 @@ import { emptyBillingState, beginCycle, applyGrant, applyPayment } from '../../l
 import { stopBilling } from '../../lib/billing/stop.ts';
 import { fixture, config, USER, CYCLE, subscription } from './billing-fixtures.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
+import * as pricingCopy from '../../lib/site/pricing-copy.ts';
 
 const T = Date.parse('2026-11-14T12:00:00Z');
 const iso = t => new Date(t).toISOString();
@@ -19,7 +20,7 @@ async function summary(record) {
 const { Plan } = loadTypeScript(new URL('../../app/dashboard/Plan.tsx', import.meta.url), {
   'react/jsx-runtime': jsx, 'next/link': ({ children, ...props }) => jsx.jsx('a', { ...props, children }),
   '@/components/site/LocalTime': { LocalTime: ({ iso }) => jsx.jsx('time', { children: iso }) },
-  '@/lib/site/legal': { LEGAL }, './PlanActions': {
+  '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy, './PlanActions': {
     PlanAction: ({ action, children, paymentsLeft }) => jsx.jsx('button', { 'data-action': action, 'data-payments-left': paymentsLeft, children }),
     RefreshPlan: () => jsx.jsx('button', { children: 'Check payment status' }),
   },
@@ -141,5 +142,42 @@ test('the purchase action receives the remaining count from the server plan', as
   state = applyPayment(state, { id: 'in_old', cycleId: 'cycle', paidAt: iso(T - 40 * 86400000), periodStart: iso(T - 40 * 86400000), periodEnd: iso(T - 10 * 86400000) });
   const plan = await summary(row({ state, payment_status: { state: 'canceled', updatedAt: iso(T) } }));
   assert.equal(plan.paymentsLeft, 3); assert.equal(plan.canCheckout, true);
-  assert.match(html(plan), /data-action="checkout" data-payments-left="3"/);
+  // The count travels with the plan to the purchase screen, which reads it
+  // from the server again (test/unit/purchase-flow.test.mjs).
+  assert.match(html(plan), /href="\/full-access"[^>]*>Get full access</);
+  assert.doesNotMatch(html(plan), /data-action="checkout"/);
+});
+
+// Stripe keeps a Checkout page open for an hour. A buyer who steps back from
+// it used to be told only that a payment was pending, with no way forward
+// until the hour ran out.
+test('a Managed Checkout that was opened and not paid on can be gone back to; anything further along cannot', async () => {
+  const open = { checkout_flow: 'managed', checkout_managed_terms: { cycleId: 'cycle', payments: 4 }, checkout_expires_at: iso(T + 60000) };
+  const plan = await summary(row(open));
+  assert.equal(plan.paymentState, 'pending'); assert.equal(plan.canCheckout, false); assert.equal(plan.canResumeCheckout, true);
+  const page = html(plan);
+  assert.match(page, /href="\/full-access"[^>]*>Continue to payment</);
+  assert.match(page, /If you did not finish paying, choose Continue to payment\./);
+  assert.doesNotMatch(page, /Get full access/);
+  assert.doesNotMatch(html(plan, false), /Continue to payment|href="\/full-access"/, 'a purchase pause offers no way back to Checkout');
+  for (const further of [{ checkout_setup_started_at: iso(T) }, { checkout_setup_pending: true }, { billing_stopping: true }, { deleting: true },
+      { checkout_managed_terms: null }, { checkout_flow: 'setup_schedule' },
+      { payment_status: { state: 'failed', updatedAt: iso(T) } }, { payment_status: { state: 'action_required', updatedAt: iso(T) } }]) {
+    const later = await summary(row({ ...open, ...further }));
+    assert.equal(later.canResumeCheckout, false, JSON.stringify(further));
+    assert.doesNotMatch(html(later), /Continue to payment/, JSON.stringify(further));
+  }
+  // Once the hour is up the page is gone, and the purchase starts over.
+  for (const expired of [{ checkout_expires_at: iso(T - 1) }, { checkout_expires_at: null }]) {
+    const lapsed = await summary(row({ ...open, ...expired }));
+    assert.equal(lapsed.canResumeCheckout, false); assert.equal(lapsed.canCheckout, true);
+    assert.match(html(lapsed), /href="\/full-access"[^>]*>Get full access</);
+  }
+});
+
+test('an account that already has full access is never shown a way back to Checkout', async () => {
+  let state = beginCycle(emptyBillingState(), { id: 'cycle', startedAt: iso(T - 1000) });
+  state = applyGrant(state, { id: 'grant', source: 'founding', from: T });
+  const plan = await summary(row({ state, checkout_flow: 'managed', checkout_managed_terms: { cycleId: 'cycle', payments: 4 }, checkout_expires_at: iso(T + 60000) }));
+  assert.equal(plan.full, true); assert.equal(plan.canResumeCheckout, false);
 });

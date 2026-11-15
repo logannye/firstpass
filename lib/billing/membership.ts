@@ -11,6 +11,7 @@ export type MembershipRow = {
   stripe_customer_id: string | null; stripe_subscription_id: string | null;
   checkout_flow?: 'setup_schedule' | 'managed'; checkout_attempt?: string | null; checkout_expires_at?: string | null; deleting?: boolean;
   checkout_session_pending?: boolean; checkout_session_id?: string | null; checkout_setup_pending?: boolean; checkout_setup_started_at?: string | null;
+  checkout_managed_terms?: { cycleId: string; payments: number } | null;
   checkout_cycle_id?: string | null; checkout_payment_count?: number | null; stripe_schedule_id?: string | null;
   billing_stopping?: boolean; payment_status?: PaymentStatus | null; payment_status_version?: number;
 };
@@ -114,11 +115,21 @@ export async function planFor(db: any, userId: string, now = Date.now(), accessL
     : storedState ?? (row?.stripe_subscription_id && !row.state.invoices.length ? 'pending' : null);
   const canManage = !!row?.stripe_customer_id;
   const needsRecovery = paymentState === 'failed' || paymentState === 'action_required';
+  // A Checkout page the buyer opened and has not paid on. The server hands
+  // that same page back until its hour is up (startManagedCheckout), so the
+  // way to it stays on screen; otherwise someone who steps back from Stripe
+  // is told a payment is pending and has nowhere to go. If they did pay and
+  // the confirmation is still on its way, the server refuses the second ask.
+  const canResumeCheckout = (!launch || launch.launched) && !access.full && !row?.deleting && !row?.billing_stopping &&
+    row?.checkout_flow === 'managed' && !!row.checkout_managed_terms && !row.checkout_setup_started_at &&
+    !row.checkout_setup_pending && Date.parse(row.checkout_expires_at ?? '') > now &&
+    storedState !== 'failed' && storedState !== 'action_required';
   return {
     ...access,
     source: grant?.source ?? (row?.state.invoices.some(i => i.status === 'paid') ? 'stripe' as const : null),
     canManage, paymentState, initialInvoiceDelay: row?.checkout_flow === 'setup_schedule',
     canCheckout: (!launch || launch.launched) && !access.full && !row?.deleting && !['pending', 'failed', 'action_required', 'stopping'].includes(paymentState ?? ''),
+    canResumeCheckout,
     canRecover: canManage && needsRecovery && !!row?.payment_status?.invoiceId && row?.payment_status?.recoverable === true,
     canStop: canManage && !row?.deleting && paymentState !== 'canceled' &&
       (!!row?.stripe_subscription_id || checkoutPending || paymentState !== null),

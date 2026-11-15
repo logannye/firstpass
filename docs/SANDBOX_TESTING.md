@@ -227,6 +227,12 @@ Record actual invoice dates and amounts. A successful schedule-creation response
 portal URL, local fixture, or configuration preflight is not a substitute for
 these lifecycle observations.
 
+The "New Managed Payments purchase" row records the agreement box the purchase
+had when it was run. Since November 15, 2026 the purchase is one screen
+(`/full-access`) and pressing its button is the agreement, under consent version
+`firstpass-managed-step1-v3`. That screen has not been run against the provider;
+see [the v3 record](CURRENCY_DISCLOSURE.md#one-screen-purchase-v3).
+
 ## Coherent mode-aware live release — not yet enabled
 
 The isolated live-wiring change adds the server-only `BILLING_LIVE_PURCHASES`

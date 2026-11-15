@@ -11,7 +11,7 @@ import type { Progress } from '@/lib/exam/progress-core';
 import { LIST_LIMIT, listExamDays, type DayList, type DayListRow } from '@/lib/exam/report';
 import { createClient } from '@/lib/supabase/server';
 import { BySubject, HowYouAreDoing, RecentBlocks, Today } from './Progress';
-import { Plan } from './Plan';
+import { FullAccessPrompt, Plan } from './Plan';
 import { billingLive, billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
 import { planFor } from '@/lib/billing/membership';
 
@@ -115,6 +115,14 @@ export default async function Dashboard({
     }
   }
 
+  // A payment that is waiting on something goes above everything else. Any
+  // other plan keeps its place lower down, and a free account is shown the
+  // way to full access under the day's first action instead.
+  const attention = plan !== null && ['pending', 'failed', 'action_required', 'stopping'].includes(plan.paymentState ?? '');
+  const planSection = showPlan
+    ? <Plan plan={plan} offersLive={offersLive} accessLive={accessLive} canService={canService} first={attention} />
+    : null;
+
   return (
     <div className="flex min-h-dvh flex-col">
       <header className="border-b border-rule">
@@ -138,16 +146,18 @@ export default async function Dashboard({
             <Notice tone="info">Your password has been changed.</Notice>
           </div>
         )}
+        {attention && planSection}
         <Today
           running={running && running.kind === 'running' ? running : null}
           open={open}
           started={progress === null ? null : progress.started}
         />
+        {offersLive && plan?.canCheckout && <FullAccessPrompt />}
 
         <HowYouAreDoing progress={progress} examDays={examDays} />
         <BySubject progress={progress} />
         <RecentBlocks progress={progress} />
-        {showPlan && <Plan plan={plan} offersLive={offersLive} accessLive={accessLive} canService={canService} />}
+        {!attention && planSection}
 
         <section aria-labelledby="exam-days" className="mt-16 border-t border-rule pt-10">
           <h2 id="exam-days" className="font-display text-[1.75rem] font-medium leading-tight tracking-[-0.01em] text-ink">

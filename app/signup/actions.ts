@@ -4,7 +4,7 @@ import { revalidatePath } from 'next/cache';
 import { cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
-import { MIN_PASSWORD, requestOrigin } from '@/lib/site/auth';
+import { MIN_PASSWORD, requestOrigin, safeNext } from '@/lib/site/auth';
 import { forgetLinkCookies } from '@/lib/site/link-cookies';
 
 export type SignupState =
@@ -51,7 +51,10 @@ export async function signUp(_prev: SignupState, formData: FormData): Promise<Si
     // just kept in the browser for one has no use (lib/site/link-cookies.ts).
     forgetLinkCookies(await cookies());
     revalidatePath('/', 'layout');
-    redirect('/dashboard');
+    // Someone who chose full access before they had an account goes on to it
+    // (the form carries `next`); everyone else starts on the dashboard.
+    // safeNext() keeps the field from becoming an open redirect.
+    redirect(safeNext(formData.get('next')));
   }
 
   // With it on, the reply is the same whether or not the address was already

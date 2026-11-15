@@ -139,7 +139,11 @@
 
   // A message on the start screen, above its controls. The start screen is
   // drawn afresh each time it is entered, so nothing has to take this down.
-  function launchMessage(text, pricingLink) {
+  // `purchaseLink`: the refusal is one that full access lifts and it is on
+  // sale, so the message ends with the way to it. /full-access is the
+  // purchase itself, one screen and then Stripe; the link is always that
+  // fixed path, never an address taken from the server's reply.
+  function launchMessage(text, purchaseLink) {
     var launcher = document.getElementById("launcher");
     if (!launcher || !launcher.querySelector) return;
     var message = launcher.querySelector(".launchError");
@@ -151,10 +155,10 @@
       if (sheet) sheet.insertBefore(message, sheet.firstChild);
     }
     message.textContent = text;
-    if (pricingLink) {
+    if (purchaseLink) {
       var link = document.createElement("a");
-      link.href = "/pricing";
-      link.textContent = "See full access";
+      link.href = "/full-access";
+      link.textContent = "Get full access";
       message.appendChild(document.createTextNode(" "));
       message.appendChild(link);
     }
@@ -876,7 +880,11 @@
       }).catch(function (error) {
         setLaunchBusy(false);
         var limit = limitMessage(error);
-        if (limit) launchMessage(limit);
+        // A spent weekly allowance is the moment a free account wants more.
+        // The server says whether full access is on sale; the daily limit
+        // applies to every plan and is never an offer.
+        var detail = (error && error.body) || {};
+        if (limit) launchMessage(limit, detail.code === "weekly_allowance" && detail.pricing === "/pricing");
         else S1.modals.serverUnreachable();
       });
     });

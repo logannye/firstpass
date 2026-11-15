@@ -28,6 +28,31 @@ test(`pricing ${live ? 'is offered' : 'is absent'} in the selected server mode`,
   assert.doesNotMatch(text.replace('100 questions a week', ''), /\b\d{3,}\s+(questions|items|images)\b/);
 });
 
+test(`the purchase ${live ? 'takes a visitor without an account to sign up and back' : 'is absent'} in the selected server mode`, async () => {
+  const purchase = await fetch(BASE + '/full-access', { redirect: 'manual' });
+  if (!live) {
+    assert.equal(purchase.status, 404);
+    return;
+  }
+  // The plans page sends a buyer straight to the purchase, not to the dashboard.
+  assert.match((await page('/pricing')).html, /href="\/full-access"[^>]*>Get full access<\/a>/);
+  // Nobody is signed in here: the purchase asks for an account first and
+  // names itself as the place to come back to.
+  assert.equal(purchase.status, 307);
+  const onward = new URL(purchase.headers.get('location'), BASE);
+  assert.equal(onward.origin, new URL(BASE).origin);
+  assert.equal(onward.pathname + onward.search, '/signup?next=/full-access');
+  const signup = await page('/signup?next=/full-access');
+  assert.equal(signup.status, 200);
+  assert.match(visible(signup.html), /First your account\. Payment for full access is the next step\./);
+  assert.match(signup.html, /<input[^>]*type="hidden"[^>]*name="next"[^>]*value="\/full-access"/);
+  // A destination on another site is never carried into the form.
+  const hostile = await page('/signup?next=https://example.com/full-access');
+  assert.equal(hostile.status, 200);
+  assert.doesNotMatch(hostile.html, /name="next"/);
+  assert.match(visible(hostile.html), /Free to start\. No card needed\./);
+});
+
 test('signup and landing match the enabled offer without changing account creation', async () => {
   for (const path of ['/', '/signup']) {
     const { status, html } = await page(path);

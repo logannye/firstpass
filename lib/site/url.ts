@@ -35,6 +35,6 @@ export function indexedPaths(live: boolean): readonly string[] {
 
 export const INDEXED_PATHS = indexedPaths(billingOffersLive());
 
-// Where a crawler has no business: everything behind sign-in, the API, and
-// the links emailed to one person.
-export const CRAWL_DISALLOWED = ['/api/', '/auth/', '/exam', '/dashboard', '/account'] as const;
+// Where a crawler has no business: everything behind sign-in (the purchase
+// screen included), the API, and the links emailed to one person.
+export const CRAWL_DISALLOWED = ['/api/', '/auth/', '/exam', '/dashboard', '/account', '/full-access'] as const;

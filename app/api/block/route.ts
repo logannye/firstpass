@@ -10,7 +10,7 @@ import {
 } from '@/lib/exam/session';
 import { allowanceFor, limitRefusal } from '@/lib/exam/limits';
 import { accessFor, weeklyFor } from '@/lib/billing/membership';
-import { billingLive } from '@/lib/billing/runtime';
+import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
 import { startDecision } from '@/lib/billing/start-decision';
 
 const SIZES = [10, 20, 30, 40];
@@ -248,7 +248,7 @@ export async function POST(request: Request) {
     const access = await accessFor(db, user.id, now, live);
     requireWeeklyAllowance = live && !access.full;
     const weekly = live && !access.full ? await weeklyFor(db, user.id, now) : undefined;
-    const decision = startDecision({ live, mode: 'study', full: access.full, resuming: false, weekly, now });
+    const decision = startDecision({ live, offersLive: billingOffersLive(), mode: 'study', full: access.full, resuming: false, weekly, now });
     if (!decision.allowed) {
       return NextResponse.json(decision.body, { status: decision.status, headers: decision.headers });
     }

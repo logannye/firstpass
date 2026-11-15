@@ -18,6 +18,37 @@ export function accessSentence(): string {
   return `After it you have full access for ${LEGAL.payments.paidUpDays} days from that payment, with no further automatic payments.`;
 }
 
+// The purchase a buyer agrees to on /full-access, in the words they read
+// there. These four lines and the button are the whole agreement, so they are
+// short on purpose; the Terms carry the rest. `left` is what the server says
+// is still owed in this purchase: all of them for a new one, fewer for one
+// that was stopped and is being picked up again.
+export function monthlyPriceLine(): string {
+  return `US$${LEGAL.payments.priceUsd} a month, tax included`;
+}
+
+export function paymentsLine(left: number): string {
+  const total = left * LEGAL.payments.priceUsd;
+  if (left === LEGAL.payments.paymentsToCap) return `${left} at most. US$${total} in all.`;
+  return left === 1 ? `1 left. US$${total}.` : `${left} left. US$${total} in all.`;
+}
+
+export function paidUpLine(): string {
+  const years = ['One year', 'Two years', 'Three years'][LEGAL.payments.paidUpDays / 365 - 1];
+  if (!years) throw new Error('The paid-up access needs a written length.');
+  return `${years} of full access (${LEGAL.payments.paidUpDays} days). Nothing more to pay.`;
+}
+
+export function agreementLine(left: number): string {
+  return left === 1
+    ? `By continuing you agree to 1 payment of US$${LEGAL.payments.priceUsd}`
+    : `By continuing you agree to ${left} monthly payments of US$${LEGAL.payments.priceUsd}, charged each month unless you stop first,`;
+}
+
+export function reassuranceLine(): string {
+  return `Stop any time on your dashboard and keep the access you have paid for. Any payment is refunded in full if you ask within ${LEGAL.payments.refundDays} days of it. Prices are in US dollars. If you choose another currency at checkout, Stripe converts the price at its own rate, which includes a conversion fee, so the total in that currency is not fixed.`;
+}
+
 export function searchDescription(live: boolean): string {
   return live
     ? 'Rehearse USMLE Step 1 exactly as on test day: the same screen, tools, clock and eight-hour schedule. Practice until it feels familiar. Free to start.'

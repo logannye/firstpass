@@ -1114,7 +1114,7 @@ test('an exam day refused by the daily limit says so on the start screen', async
   assert.doesNotMatch(await page.innerText('#launcher .launchError'), /Check the connection/);
 });
 
-test('a free account sees the full-day explanation and pricing link before an exam starts', async () => {
+test('a free account sees the full-day explanation and the way to buy full access before an exam starts', async () => {
   await page.evaluate(() => {
     S1.api.startExamSession = () => Promise.reject(Object.assign(new Error('plan required'), {
       status: 402, body: { code: 'plan', pricing: '/pricing', pricingUrl: 'https://untrusted.example/' },
@@ -1123,7 +1123,10 @@ test('a free account sees the full-day explanation and pricing link before an ex
   await page.click('#beginExam');
   await page.waitForSelector('#launcher .launchError a');
   assert.match(await page.innerText('#launcher .launchError'), /all fourteen blocks and its report/);
-  assert.equal(await page.getAttribute('#launcher .launchError a', 'href'), '/pricing');
+  // One press from the refusal to the purchase itself. The address is the
+  // launcher's own, whatever the reply carries.
+  assert.equal(await page.getAttribute('#launcher .launchError a', 'href'), '/full-access');
+  assert.equal(await page.innerText('#launcher .launchError a'), 'Get full access');
   assert.deepEqual(await screens(), { launcher: true, exam: false });
   assert.equal(await page.isDisabled('#beginBlock'), false);
   assert.equal(await page.$('#serverDown'), null);
@@ -1154,8 +1157,36 @@ test('a spent weekly allowance gives a restart time and leaves the study control
   assert.match(await page.innerText('#launcher .launchError'), /used this week's study allowance/);
   assert.match(await page.innerText('#launcher .launchError'), /start again after/);
   assert.doesNotMatch(await page.innerText('#launcher .launchError'), /24 hours|connection/);
+  assert.equal(await page.$('#launcher .launchError a'), null, 'no offer unless the server says full access is on sale');
   assert.deepEqual(await screens(), { launcher: true, exam: false });
   assert.equal(await page.isDisabled('#beginBlock'), false);
+});
+
+// The moment a free account most wants more questions used to end in a wait.
+test('a spent weekly allowance offers full access when it is on sale, at the launcher’s own address', async () => {
+  await page.evaluate(() => {
+    S1.api.createBlock = () => Promise.reject(Object.assign(new Error('weekly allowance'), {
+      status: 429, body: { code: 'weekly_allowance', retryAt: '2030-01-04T15:45:00.000Z', pricing: '/pricing', pricingUrl: 'https://untrusted.example/' },
+    }));
+  });
+  await page.click('#beginBlock');
+  await page.waitForSelector('#launcher .launchError a');
+  assert.match(await page.innerText('#launcher .launchError'), /used this week's study allowance/);
+  assert.equal(await page.getAttribute('#launcher .launchError a', 'href'), '/full-access');
+  assert.equal(await page.innerText('#launcher .launchError a'), 'Get full access');
+  assert.equal(await page.isDisabled('#beginBlock'), false);
+});
+
+test('the daily limit, which applies to every plan, is never an offer', async () => {
+  await page.evaluate(() => {
+    S1.api.createBlock = () => Promise.reject(Object.assign(new Error('daily limit'), {
+      status: 429, body: { code: 'daily_limit', limit: 400, retryAt: '2030-01-04T15:45:00.000Z', pricing: '/pricing' },
+    }));
+  });
+  await page.click('#beginBlock');
+  await page.waitForSelector('#launcher .launchError');
+  assert.match(await page.innerText('#launcher .launchError'), /24 hours/);
+  assert.equal(await page.$('#launcher .launchError a'), null);
 });
 
 test('a study block that fails for any other reason is still reported as an unreachable server', async () => {

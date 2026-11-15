@@ -45,6 +45,54 @@ original proof; it cannot cause a second purchase. Unknown versions and ownershi
 mismatches fail before session replacement. Existing paid v1 completion,
 recovery, stop and cap checks remain available when new offers are paused.
 
+## One-screen purchase (v3)
+
+Prepared November 15, 2026, the day new purchases opened. This is a product
+change to shorten the purchase. **It has not had a legal review**, and it
+departs from the unchecked agreement box the earlier review saw. No provider
+configuration or price changed.
+
+What a buyer sees changed:
+
+- The agreement is its own screen, `/full-access`, not a panel inside the
+  dashboard's plan section. It shows three lines (the price; the payments left
+  and their total; what the last payment buys), one button, and two short
+  paragraphs under it.
+- Pressing "Agree and continue to payment" is the agreement. There is no
+  checkbox. The sentence under the button says what is agreed: "By continuing
+  you agree to 4 monthly payments of US$15, charged each month unless you stop
+  first, and to the terms of use." The count is the server's.
+- The currency note on that screen is shorter: "Prices are in US dollars. If
+  you choose another currency at checkout, Stripe converts the price at its own
+  rate, which includes a conversion fee, so the total in that currency is not
+  fixed." The Terms keep the full disclosure quoted above. The plans page no
+  longer repeats it.
+
+What did not change: the request still carries explicit acceptance, the version
+and the reviewed payment count; the server still refuses a stale count or
+version and records the version and acceptance time before creating Checkout;
+the price, the cap and every validator are as they were.
+
+New Checkout requests must accept `firstpass-managed-step1-v3`. Recorded v1 and
+v2 mandates stay accepted for ownership and protective servicing, and an owned
+v1 or v2 Checkout still open when a student accepts v3 is expired and replaced
+exactly as the transition above describes for v1.
+
+**Deploy order.** The recovery worker is deployed separately and carries its
+own copy of the accepted versions (`supabase/functions/billing-cap-recovery`
+imports `lib/billing/managed-checkout.ts`, which checks them). A worker built
+before this change does not know v3: it would send the first v3 purchase to
+manual review, and one job in manual review makes `billing_purchase_health()`
+unhealthy, which refuses every later Checkout. So the worker is redeployed from
+this revision **before** the site that sends v3 is deployed. The same holds for
+any later version. Once a v3 purchase exists, neither the site nor the worker
+can be rolled back to a build that does not know v3.
+
+Evidence for v3: unit tests hold the on-screen wording to the version
+(`test/unit/payment-actions.test.mjs`) and cover replacing an open v1 or v2
+Checkout (`test/unit/billing-managed-checkout.test.mjs`). No sandbox or live
+purchase has been run with v3.
+
 ## Remaining evidence, separately scoped
 
 - An initial EUR payment and app stop passed on source `45c7f4c`, verifying

@@ -79,6 +79,14 @@ evidence that every active purchase can be scanned within the health deadline.
    local fixture. No recovery or monitor can guarantee charging behavior during
    an arbitrarily long provider or infrastructure outage.
 
+**Redeploy before a new consent version.** The function bundles
+`lib/billing/terms.ts` and refuses a purchase whose recorded consent version it
+does not list. When `PAYMENT_MANDATE_VERSION` changes, deploy this function from
+the new revision first and the site second. In the other order the first
+purchase under the new version goes to manual review, and one such job makes
+`billing_purchase_health()` refuse every later Checkout. See
+[the v3 record](CURRENCY_DISCLOSURE.md#one-screen-purchase-v3).
+
 For rollback, disable new purchases first and verify the circuit breaker, then
 unschedule only the named job with
 `select cron.unschedule('firstpass-billing-cap-recovery');`. Keep existing-purchase

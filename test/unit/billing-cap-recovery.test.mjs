@@ -5,6 +5,7 @@ import {parseArguments,runCli} from '../../tools/billing-cap-recovery.mjs';
 import {fixture,config as baseConfig,invoice} from './billing-events-fixtures.mjs';
 import {USER,CYCLE,ATTEMPT,T,iso} from './billing-fixtures.mjs';
 import {beginCycle} from '../../lib/billing/entitlement-core.ts';
+import {PAYMENT_MANDATE_VERSION} from '../../lib/billing/terms.ts';
 const config={...baseConfig,integration:'managed_payments'},worker='44444444-4444-4444-8444-444444444444',clone=v=>structuredClone(v);
 function setup(){
  const f=fixture(),end=new Date(T),next=new Date(T);end.setUTCMonth(end.getUTCMonth()+4);next.setUTCMonth(next.getUTCMonth()+1);
@@ -64,6 +65,24 @@ test('dry run performs no lease, provider, ledger or heartbeat mutation',async()
 });
 test('unknown identity is quarantined without provider writes or automatic identity repair',async()=>{
  const f=setup();pending(f);f.session.metadata.user_id='foreign';const result=await run(f);assert.equal(result.counts.manualReview,1);assert.equal(f.job.status,'manual_review');assert.equal(f.job.next_attempt_at,null);
+ assert.equal(f.calls.some(c=>c.method==='subscriptions.update'||c.method==='subscriptions.cancel'),false);
+});
+// The worker is deployed on its own and carries its own copy of the accepted
+// consent versions, so these two hold the deploy order: it must be built from
+// a revision that lists a version before the site starts sending it.
+function under(f,version){f.row.checkout_consent_version=version;f.mandate.consent_version=version;f.job.consent_version=version;f.subscription.metadata.mandate_version=version;f.session.metadata.mandate_version=version;}
+test('the worker recovers a purchase under every consent version the site has sent, the current one included',async()=>{
+ for(const version of ['firstpass-managed-step1-v1','firstpass-managed-step1-v2',PAYMENT_MANDATE_VERSION]){
+  const f=setup();under(f,version);pending(f);const result=await run(f);
+  assert.equal(result.passed,true,version);assert.equal(f.job.status,'verified',version);assert.equal(f.mandate.resolved,true,version);
+  assert.equal(f.calls.filter(c=>c.method==='subscriptions.update').length,1,version);
+ }
+});
+test('a purchase under a consent version this build does not list is quarantined, never capped or cancelled on a guess',async()=>{
+ const f=setup();under(f,`${PAYMENT_MANDATE_VERSION}-next`);pending(f);const result=await run(f);
+ assert.equal(result.passed,false);assert.equal(result.counts.manualReview,1);
+ assert.equal(f.job.status,'manual_review');assert.equal(f.job.last_error,'identity');assert.equal(f.job.next_attempt_at,null);
+ assert.equal(f.mandate.resolved,false);
  assert.equal(f.calls.some(c=>c.method==='subscriptions.update'||c.method==='subscriptions.cancel'),false);
 });
 test('expired lease refuses provider mutation and cannot finish another worker claim',async()=>{

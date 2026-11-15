@@ -19,7 +19,10 @@ export function startDecision(input: {
     const retryAt = input.weekly.retryAt;
     return { allowed: false as const, status: 429,
       headers: { 'Retry-After': String(Math.max(1, Math.ceil((Date.parse(retryAt) - (input.now ?? Date.now())) / 1000))) },
-      body: { error: 'weekly allowance used', code: 'weekly_allowance', limit: WEEKLY_QUESTION_LIMIT, retryAt } };
+      // `pricing` tells the launcher that full access is on sale, as it does
+      // for an exam day above. Here it is said only when the caller knows.
+      body: { error: 'weekly allowance used', code: 'weekly_allowance', limit: WEEKLY_QUESTION_LIMIT, retryAt,
+        ...(input.offersLive === true ? { pricing: '/pricing' } : {}) } };
   }
   return { allowed: true as const };
 }

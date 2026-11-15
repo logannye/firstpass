@@ -35,7 +35,7 @@ function fixture({ live = true, full = false, allowed = true, rpcError = null } 
     '@/lib/exam/session': { findActiveExamSession: async () => null },
     '@/lib/exam/limits': { allowanceFor: async () => ({ allowed: true }) },
     '@/lib/exam/plan': { planBlock: () => items, blockSeconds: () => 900 },
-    '@/lib/billing/runtime': { billingLive: () => live },
+    '@/lib/billing/runtime': { billingLive: () => live, billingOffersLive: () => live },
     '@/lib/billing/start-decision': { startDecision },
     '@/lib/billing/membership': { accessFor: async () => ({ full }), weeklyFor: async () => ({ allowed: true, served: 80, left: 20 }) },
   });

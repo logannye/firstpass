@@ -109,13 +109,26 @@ this release.
 
 ## Payment lifecycle and recovery
 
-Before Managed Payments Checkout, FirstPass displays the server-derived remaining
-monthly payments, the tax-inclusive USD 15 price, the remaining maximum total,
-the fourth-payment access term, and how to stop payments. An unchecked-by-default
-checkbox requires explicit agreement to those terms and links to the full terms.
+Before Managed Payments Checkout, FirstPass shows the purchase on one screen,
+`/full-access`: the tax-inclusive USD 15 monthly price, the server-derived
+remaining payments and their maximum total, and what the last payment buys.
+Under them is one button, "Agree and continue to payment", and beside it the
+sentence it agrees to (the number of monthly payments, that each is charged
+unless the buyer stops first, and a link to the full terms), then how to stop,
+the refund window and the currency note. Pressing the button is the agreement:
+since `firstpass-managed-step1-v3` (November 15, 2026) there is no separate
+checkbox, which v1 and v2 had. That change was a product decision to shorten
+the purchase and has not had a legal review; see
+[the currency and consent record](CURRENCY_DISCLOSURE.md#one-screen-purchase-v3).
 The request includes the reviewed payment count and a mandate version; the
 server rejects stale terms and persists the version and database acceptance time
-before creating Checkout. A real Managed Payments probe rejected `custom_text`;
+before creating Checkout.
+
+Every offer of full access leads to that screen: the plans page, the dashboard,
+and the launcher's messages when an exam day or a spent weekly allowance needs
+the paid plan. A visitor with no account is sent to sign up and brought back to
+it. A buyer who opens Checkout and steps back returns to it and can continue
+the same Checkout while its one-hour reservation lasts. A real Managed Payments probe rejected `custom_text`;
 a separate probe showed Stripe's `consent_collection` requires an account Terms
 of Service URL in Dashboard. This flow omits both parameters and uses the
 persisted first-party confirmation as its consent boundary.
