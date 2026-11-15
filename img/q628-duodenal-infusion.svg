@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="440" viewBox="0 0 540 440" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="540" height="440" fill="#fff"/>
+<line x1="62" y1="70" x2="62" y2="196" stroke="#000" stroke-width="1.5"/>
+<line x1="62" y1="196" x2="514" y2="196" stroke="#000" stroke-width="1.5"/>
+<line x1="57" y1="196" x2="62" y2="196" stroke="#000" stroke-width="1"/>
+<text x="53" y="200" text-anchor="end">0</text>
+<line x1="57" y1="154" x2="62" y2="154" stroke="#000" stroke-width="1"/>
+<text x="53" y="158" text-anchor="end">10</text>
+<line x1="57" y1="112" x2="62" y2="112" stroke="#000" stroke-width="1"/>
+<text x="53" y="116" text-anchor="end">20</text>
+<line x1="57" y1="70" x2="62" y2="70" stroke="#000" stroke-width="1"/>
+<text x="53" y="74" text-anchor="end">30</text>
+<line x1="62" y1="196" x2="62" y2="201" stroke="#000" stroke-width="1"/>
+<text x="62" y="215" text-anchor="middle">−20</text>
+<line x1="118.5" y1="196" x2="118.5" y2="201" stroke="#000" stroke-width="1"/>
+<text x="118.5" y="215" text-anchor="middle">−10</text>
+<line x1="175" y1="196" x2="175" y2="201" stroke="#000" stroke-width="1"/>
+<text x="175" y="215" text-anchor="middle">0</text>
+<line x1="231.5" y1="196" x2="231.5" y2="201" stroke="#000" stroke-width="1"/>
+<text x="231.5" y="215" text-anchor="middle">10</text>
+<line x1="288" y1="196" x2="288" y2="201" stroke="#000" stroke-width="1"/>
+<text x="288" y="215" text-anchor="middle">20</text>
+<line x1="344.5" y1="196" x2="344.5" y2="201" stroke="#000" stroke-width="1"/>
+<text x="344.5" y="215" text-anchor="middle">30</text>
+<line x1="401" y1="196" x2="401" y2="201" stroke="#000" stroke-width="1"/>
+<text x="401" y="215" text-anchor="middle">40</text>
+<line x1="457.5" y1="196" x2="457.5" y2="201" stroke="#000" stroke-width="1"/>
+<text x="457.5" y="215" text-anchor="middle">50</text>
+<line x1="514" y1="196" x2="514" y2="201" stroke="#000" stroke-width="1"/>
+<text x="514" y="215" text-anchor="middle">60</text>
+<text x="62" y="58" text-anchor="start">Plasma hormone concentration (pg/mL)</text>
+<path d="M62 179.2L118.5 179.2L175 179.2L231.5 133L288 86.8L344.5 86.8L401 119.3L457.5 169.6L514 179.2" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="62" cy="179.2" r="3.5" fill="#000"/>
+<circle cx="118.5" cy="179.2" r="3.5" fill="#000"/>
+<circle cx="175" cy="179.2" r="3.5" fill="#000"/>
+<circle cx="231.5" cy="133" r="3.5" fill="#000"/>
+<circle cx="288" cy="86.8" r="3.5" fill="#000"/>
+<circle cx="344.5" cy="86.8" r="3.5" fill="#000"/>
+<circle cx="401" cy="119.3" r="3.5" fill="#000"/>
+<circle cx="457.5" cy="169.6" r="3.5" fill="#000"/>
+<circle cx="514" cy="179.2" r="3.5" fill="#000"/>
+<line x1="62" y1="258" x2="62" y2="384" stroke="#000" stroke-width="1.5"/>
+<line x1="62" y1="384" x2="514" y2="384" stroke="#000" stroke-width="1.5"/>
+<line x1="57" y1="384" x2="62" y2="384" stroke="#000" stroke-width="1"/>
+<text x="53" y="388" text-anchor="end">0</text>
+<line x1="57" y1="342" x2="62" y2="342" stroke="#000" stroke-width="1"/>
+<text x="53" y="346" text-anchor="end">10</text>
+<line x1="57" y1="300" x2="62" y2="300" stroke="#000" stroke-width="1"/>
+<text x="53" y="304" text-anchor="end">20</text>
+<line x1="57" y1="258" x2="62" y2="258" stroke="#000" stroke-width="1"/>
+<text x="53" y="262" text-anchor="end">30</text>
+<line x1="62" y1="384" x2="62" y2="389" stroke="#000" stroke-width="1"/>
+<text x="62" y="403" text-anchor="middle">−20</text>
+<line x1="118.5" y1="384" x2="118.5" y2="389" stroke="#000" stroke-width="1"/>
+<text x="118.5" y="403" text-anchor="middle">−10</text>
+<line x1="175" y1="384" x2="175" y2="389" stroke="#000" stroke-width="1"/>
+<text x="175" y="403" text-anchor="middle">0</text>
+<line x1="231.5" y1="384" x2="231.5" y2="389" stroke="#000" stroke-width="1"/>
+<text x="231.5" y="403" text-anchor="middle">10</text>
+<line x1="288" y1="384" x2="288" y2="389" stroke="#000" stroke-width="1"/>
+<text x="288" y="403" text-anchor="middle">20</text>
+<line x1="344.5" y1="384" x2="344.5" y2="389" stroke="#000" stroke-width="1"/>
+<text x="344.5" y="403" text-anchor="middle">30</text>
+<line x1="401" y1="384" x2="401" y2="389" stroke="#000" stroke-width="1"/>
+<text x="401" y="403" text-anchor="middle">40</text>
+<line x1="457.5" y1="384" x2="457.5" y2="389" stroke="#000" stroke-width="1"/>
+<text x="457.5" y="403" text-anchor="middle">50</text>
+<line x1="514" y1="384" x2="514" y2="389" stroke="#000" stroke-width="1"/>
+<text x="514" y="403" text-anchor="middle">60</text>
+<text x="62" y="246" text-anchor="start">Pancreatic bicarbonate output (mEq/h)</text>
+<path d="M62 375.6L118.5 375.6L175 375.6L231.5 339.3L288 286.2L344.5 279L401 304L457.5 350.6L514 375.6" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="62" cy="375.6" r="3.5" fill="#000"/>
+<circle cx="118.5" cy="375.6" r="3.5" fill="#000"/>
+<circle cx="175" cy="375.6" r="3.5" fill="#000"/>
+<circle cx="231.5" cy="339.3" r="3.5" fill="#000"/>
+<circle cx="288" cy="286.2" r="3.5" fill="#000"/>
+<circle cx="344.5" cy="279" r="3.5" fill="#000"/>
+<circle cx="401" cy="304" r="3.5" fill="#000"/>
+<circle cx="457.5" cy="350.6" r="3.5" fill="#000"/>
+<circle cx="514" cy="375.6" r="3.5" fill="#000"/>
+<rect x="175" y="26" width="169.5" height="9" fill="#000" stroke="#000" stroke-width="1.5"/>
+<text x="259.8" y="19" text-anchor="middle" font-size="12">Acid infused into the duodenum</text>
+<text x="288" y="430" text-anchor="middle">Time (minutes)</text>
+</svg>

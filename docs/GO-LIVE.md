@@ -1145,8 +1145,8 @@ back on (see "Once the vendor accounts exist").
 - A study block's score and answer key are shown once, when the block
   ends, and are not kept. The dashboard shows nothing about past study
   blocks.
-- At this free-launch checkpoint, the bank was a little more than one exam day,
-  had no explanations, and had recorded automated review but no physician review.
-  The November 14 update above supersedes that review status: the owner has
-  confirmed physician review, and explanation display is implemented while
-  approved text remains missing.
+- The bank is a little more than one exam day. Its blind readers are
+  automated. Logan, a physician, reads the questions himself; since
+  2026-11-14 that reading is his own and no batch waits for it to ship.
+  Explanations can be shown after a finished block or day, but no approved
+  explanation text exists yet for any question.

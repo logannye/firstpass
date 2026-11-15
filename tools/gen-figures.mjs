@@ -523,8 +523,8 @@ function renalClearance() {
 
 // A blot: lanes of bands placed by size on a logarithmic scale, with a marker
 // lane and its sizes written beside it.
-function blot({ lanes, markers, unit, min, max }) {
-  const w = 400, h = 380, gx = 96, gw = 290, top = 60, gh = 300;
+function blot({ lanes, markers, unit, min, max, w = 400, gw = 290 }) {
+  const h = 380, gx = 96, top = 60, gh = 300;
   const ty = (s) => top + 26 + (Math.log(max) - Math.log(s)) / (Math.log(max) - Math.log(min)) * (gh - 44);
   const lx = (i) => gx + 50 + i * 95;
   const out = [rect(gx, top, gw, gh, { fill: '#f1f1f1', w: 1.2 }), text(gx - 8, top - 6, unit, { anchor: 'end', size: 12 })];
@@ -1437,6 +1437,275 @@ function targets() {
 }
 
 // ---------------------------------------------------------------------------
+// Sixth set (q605 to q644).
+// ---------------------------------------------------------------------------
+// A leader line that ends in a small ringed dot on the structure it names.
+const lead = (px, py, lx, ly, tx, ty, s) =>
+  [line(px, py, lx, ly, { w: 1.2 }), circle(px, py, 3, { fill: '#fff', w: 1.2 }), letter(tx, ty, s)].join('\n');
+
+// A lymph node cut through its hilum (at the right). Follicles with a dark
+// rim and a pale centre lie under the capsule, a stippled zone lies beneath
+// them, and grey cords run toward the hilum. Six lettered regions.
+function lymphNode() {
+  const W = 540, H = 450, cx = 250, cy = 228, rx = 190, ry = 160, out = [], u = random(60931);
+  const P = (deg, f = 1) => [cx + f * rx * Math.cos(deg * Math.PI / 180), cy - f * ry * Math.sin(deg * Math.PI / 180)];
+  const ring = (f) => [...range(30, 330, 20).map((d) => P(d, f)),
+    [cx + f * rx * 0.93, cy + 42 * f], [cx + f * rx - 52, cy], [cx + f * rx * 0.93, cy - 42 * f]];
+  for (const d of [120, 180, 240]) out.push(...tubes([[[P(d, 1.2), P(d, 1.0)], [10, 6]]], 'butt'));
+  out.push(...tubes([[[[cx + rx - 56, cy + 2], [cx + rx - 12, cy + 30], [cx + rx + 40, cy + 70]], [13, 8]]], 'butt'));
+  out.push(stroke(blobD(ring(1)), { w: 3, fill: '#fff' }), stroke(blobD(ring(0.93)), { w: 1.2 }));
+  for (let i = 0; i < 330; i++) {
+    const [x, y] = P(32 + 296 * u(), 0.4 + 0.21 * u());
+    out.push(dot(x, y, 1.2));
+  }
+  for (const [d, f] of [[60, 0.5], [118, 0.5], [178, 0.52], [246, 0.5], [300, 0.52]]) { const [x, y] = P(d, f); out.push(circle(x, y, 5, { w: 2 })); }
+  const cords = [[196, 238], [218, 216], [242, 216], [264, 238]];
+  for (const [y0, x0] of cords) {
+    const pts = range(0, 6, 1).map((k) => { const x = x0 + (356 - x0) * k / 6; return [x, cy + (y0 - cy) * (1 - 0.22 * k / 6) + (k % 2 ? 3 : -3)]; });
+    out.push(stroke(splineD(pts), { w: 8, stroke: '#9a9a9a', cap: 'round' }));
+  }
+  const follicle = (d) => P(d, 0.72);
+  for (const d of [45, 75, 105, 135, 165, 195, 255, 285]) {
+    const [x, y] = follicle(d);
+    out.push(circle(x, y, 26, { fill: '#858585', w: 1.2 }), circle(x, y, 14, { fill: '#f2f2f2', w: 1 }));
+  }
+  const at = (p, q, s, dx = 0, dy = 0) => lead(p[0], p[1], q[0], q[1], q[0] + dx, q[1] + dy, s);
+  const b = follicle(75), c = follicle(105);
+  out.push(at(P(150, 0.965), P(150, 1.2), 'A', -13, 3));
+  out.push(at(b, P(75, 1.2), 'B', 5, -8));
+  out.push(at([c[0] - 12, c[1] - 16], P(105, 1.2), 'C', -5, -8));
+  out.push(at(P(223, 0.5), P(223, 1.2), 'D', -12, 14));
+  out.push(at([300, 260], [418, 362], 'E', 12, 16));
+  out.push(at([338, cy], [478, cy], 'F', 15, 6));
+  return doc(W, H, out);
+}
+
+// Steady-state serum concentration of a drug at three daily doses: each
+// equal step in dose raises the concentration by more than the last.
+function doseConcentration() {
+  const ax = axes({ x: { min: 0, max: 500, ticks: range(0, 500, 100) }, y: { min: 0, max: 30, ticks: range(0, 30, 5) },
+    xLabel: 'Daily dose (mg)', yLabel: 'Steady-state serum concentration (μg/mL)' });
+  const css = (d) => 6 * d / (500 - d);
+  return doc(520, 360, [...ax.frame, curve(ax, css, 200, 400, 80, { w: 2 }),
+    ...[200, 300, 400].map((d) => dot(ax.tx(d), ax.ty(css(d)), 4.5))]);
+}
+
+// The flexed right knee from the front with the patella removed, so the
+// fibula is at the left of the drawing. Two bands cross in the notch between
+// the femoral condyles, a pad lies on each side of the tibial surface, and a
+// band runs down each side of the joint. Five lettered structures.
+function kneeFront() {
+  const W = 500, H = 500, out = [];
+  const band = (pts, w, fill = '#fff') => [stroke(splineD(pts), { w, cap: 'butt' }), stroke(splineD(pts), { w: w - 3, stroke: fill, cap: 'butt' })].join('\n');
+  // femur: shaft above, two condyles and the notch between them
+  out.push(stroke(splineD([[178, 14], [176, 96], [150, 150], [128, 196], [132, 238], [160, 258], [196, 252], [212, 226], [222, 190], [250, 166], [278, 190], [288, 226], [304, 252], [340, 258], [368, 238], [372, 196], [350, 150], [324, 96], [322, 14]]), { w: 2.4 }));
+  // tibia: its upper surface with the central eminence, and the two sides
+  out.push(stroke(splineD([[150, 486], [140, 400], [124, 340], [122, 300], [150, 292], [222, 292], [240, 282], [250, 290], [260, 282], [278, 292], [350, 292], [378, 300], [376, 340], [360, 400], [350, 486]]), { w: 2.4 }));
+  // fibula
+  out.push(stroke(splineD([[96, 486], [92, 400], [80, 350], [84, 322], [100, 312], [114, 324], [116, 350], [112, 400], [116, 486]]), { w: 2.4 }));
+  // the two pads on the tibial surface
+  out.push(stroke(blobD([[126, 278], [160, 268], [196, 272], [214, 288], [170, 290], [128, 290]]), { w: 1.5, fill: '#bdbdbd' }));
+  out.push(stroke(blobD([[374, 278], [340, 268], [304, 272], [286, 288], [330, 290], [372, 290]]), { w: 1.5, fill: '#bdbdbd' }));
+  // the band at the back of the notch, then the band in front of it
+  out.push(band([[274, 206], [262, 236], [244, 268], [236, 284]], 15));
+  out.push(band([[226, 208], [234, 238], [248, 266], [256, 286]], 15, '#e4e4e4'));
+  // the cord at the outer side and the broad band at the inner side
+  out.push(band([[134, 184], [122, 240], [106, 290], [100, 314]], 9));
+  out.push(band([[366, 180], [372, 240], [370, 300], [362, 352]], 18));
+  out.push(lead(120, 246, 62, 236, 46, 242, 'A'));
+  out.push(lead(184, 280, 184, 452, 184, 474, 'B'));
+  out.push(lead(270, 216, 420, 104, 434, 104, 'C'));
+  out.push(lead(229, 218, 80, 104, 66, 104, 'D'));
+  out.push(lead(371, 262, 436, 262, 452, 268, 'E'));
+  return doc(W, H, out);
+}
+
+// The heart from the front with the aorta and the coronary arteries drawn on
+// it. Five lettered sites along the arteries: two on the artery at the left
+// of the drawing, above and below its branch, and three on the other.
+function coronaryArteries() {
+  const W = 500, H = 480, out = [];
+  out.push(stroke(blobD([[150, 168], [120, 240], [128, 320], [176, 388], [258, 436], [338, 452], [372, 430], [408, 356], [420, 276], [398, 208], [350, 170], [296, 150], [214, 148]]), { w: 1.6, fill: '#f3f3f3' }));
+  out.push(...tubes([[[[250, 196], [250, 120], [252, 44]], [50, 46]]], 'butt'));
+  out.push(line(226, 44, 278, 44, { w: 2 }));
+  const artery = (pts, w) => stroke(splineD(pts), { w, cap: 'round' });
+  // right coronary artery in the groove at the left of the drawing, with a branch along the lower border
+  out.push(artery([[230, 186], [198, 196], [166, 236], [150, 296], [160, 350], [182, 380], [208, 398]], 6));
+  out.push(artery([[152, 318], [200, 346], [258, 388]], 3.5));
+  // left main artery and its two branches
+  out.push(artery([[272, 184], [296, 180], [316, 184]], 6));
+  out.push(artery([[316, 184], [318, 240], [326, 310], [346, 380], [364, 432]], 5.5));
+  out.push(artery([[316, 184], [356, 180], [394, 192], [416, 218]], 5));
+  out.push(artery([[321, 262], [352, 300], [384, 334]], 3.5));
+  out.push(artery([[328, 322], [352, 356], [372, 380]], 3));
+  out.push(lead(180, 214, 88, 176, 72, 180, 'A'));
+  out.push(lead(170, 365, 92, 404, 76, 412, 'B'));
+  out.push(lead(294, 180, 340, 106, 350, 98, 'C'));
+  out.push(lead(390, 190, 438, 150, 452, 148, 'D'));
+  out.push(lead(318, 224, 452, 252, 468, 258, 'E'));
+  return doc(W, H, out);
+}
+
+// Lung volume against transpulmonary pressure with no airflow, for a patient
+// and a healthy person: the patient's curve is steeper and lies above.
+function lungPressureVolume() {
+  const ax = axes({ x: { min: 0, max: 30, ticks: range(0, 30, 10) }, y: { min: 0, max: 10, ticks: range(0, 10, 2) },
+    xLabel: 'Transpulmonary pressure (cm H₂O)', yLabel: 'Lung volume (L)' });
+  const healthy = (p) => 0.8 + 5.4 * (1 - Math.exp(-p / 8));
+  const patient = (p) => 1.5 + 6.9 * (1 - Math.exp(-p / 4.5));
+  return doc(520, 360, [...ax.frame,
+    curve(ax, patient, 0, 30, 120, { w: 2.2 }), curve(ax, healthy, 0, 30, 120, { w: 2.2, dash: '7 5' }),
+    key(ax.left + ax.pw - 170, ax.top + ax.ph - 52, [['Patient', null], ['Healthy person', '7 5']])]);
+}
+
+// Acid is infused into the duodenum for 30 minutes. The plasma concentration
+// of one hormone and the pancreatic output of bicarbonate, measured every
+// 10 minutes, rise during the infusion and fall after it.
+function duodenalInfusion() {
+  const w = 540, h = 440, left = 62, pw = 452, top = 70, panelH = 126, gap = 62, out = [];
+  const tx = (t) => left + (t + 20) / 80 * pw;
+  const step = (t, a, b) => { const x = Math.min(1, Math.max(0, (t - a) / (b - a))); return x * x * (3 - 2 * x); };
+  const panel = (i, hi, ticks, label, fn) => {
+    const y0 = top + i * (panelH + gap), ty = (v) => y0 + (hi - v) / hi * panelH;
+    out.push(line(left, y0, left, y0 + panelH), line(left, y0 + panelH, left + pw, y0 + panelH));
+    for (const v of ticks) out.push(line(left - 5, ty(v), left, ty(v), { w: 1 }), text(left - 9, ty(v) + 4, v, { anchor: 'end' }));
+    for (const t of range(-20, 60, 10)) out.push(line(tx(t), y0 + panelH, tx(t), y0 + panelH + 5, { w: 1 }), text(tx(t), y0 + panelH + 19, minus(t)));
+    out.push(text(left, y0 - 12, label, { anchor: 'start' }));
+    const pts = range(-20, 60, 10).map((t) => [tx(t), ty(fn(t))]);
+    out.push(path(pts, { w: 2 }), ...pts.map(([x, y]) => dot(x, y, 3.5)));
+  };
+  panel(0, 30, range(0, 30, 10), 'Plasma hormone concentration (pg/mL)', (t) => 4 + 22 * (step(t, 0, 20) - step(t, 30, 55)));
+  panel(1, 30, range(0, 30, 10), 'Pancreatic bicarbonate output (mEq/h)', (t) => 2 + 23 * (step(t, 0, 24) - step(t, 30, 60)));
+  out.push(rect(tx(0), 26, tx(30) - tx(0), 9, { fill: '#000' }), text((tx(0) + tx(30)) / 2, 19, 'Acid infused into the duodenum', { size: 12 }));
+  out.push(text(left + pw / 2, h - 10, 'Time (minutes)'));
+  return doc(w, h, out);
+}
+
+// The breakdown of several sphingolipids to ceramide. Every compound is
+// named in a box; six of the steps are lettered and two are not.
+function lipidPathway() {
+  const W = 600, H = 440, out = [], bw = 164, bh = 32;
+  const box = (x, y, s) => out.push(rounded(x - bw / 2, y - bh / 2, bw, bh, 6), text(x, y + 5, s));
+  const down = (x, y1, y2, s) => { out.push(arrow(x, y1 + bh / 2, x, y2 - bh / 2 - 2)); if (s) out.push(letter(x + 18, (y1 + y2) / 2 + 6, s)); };
+  const x1 = 102, x2 = 300, x3 = 498;
+  box(x1, 40, 'GM1 ganglioside'); box(x1, 130, 'GM2 ganglioside'); box(x1, 220, 'GM3 ganglioside');
+  box(x2, 130, 'Ceramide trihexoside'); box(x2, 220, 'Lactosylceramide'); box(x2, 310, 'Glucocerebroside'); box(x2, 400, 'Ceramide');
+  box(x1, 400, 'Sphingomyelin'); box(x3, 400, 'Galactocerebroside');
+  down(x1, 40, 130, 'D'); down(x1, 130, 220, 'E');
+  down(x2, 130, 220, 'A'); down(x2, 220, 310, null); down(x2, 310, 400, 'C');
+  out.push(arrow(x1 + bw / 2, 220, x2 - bw / 2 - 2, 220));
+  out.push(arrow(x1 + bw / 2, 400, x2 - bw / 2 - 2, 400), letter((x1 + x2) / 2, 390, 'F'));
+  out.push(arrow(x3 - bw / 2, 400, x2 + bw / 2 + 2, 400), letter((x2 + x3) / 2, 390, 'B'));
+  return doc(W, H, out);
+}
+
+// ---------------------------------------------------------------------------
+// Seventh set (q645 to q684).
+// ---------------------------------------------------------------------------
+// The brainstem from the front (ventral surface), rostral at the top: the two
+// cerebral peduncles, the pons, the medulla with its pyramids and olives, and
+// the cerebellum behind. Six lettered nerves; each nerve is drawn on both
+// sides and lettered on one.
+function brainstemVentral() {
+  const W = 580, H = 520, cx = 290, out = [];
+  const band = (pts, w, fill = '#fff') => [stroke(splineD(pts), { w, cap: 'round' }), stroke(splineD(pts), { w: w - 3, stroke: fill, cap: 'round' })].join('\n');
+  const both = (f) => { out.push(f(-1), f(1)); };
+  // cerebellum, behind everything else
+  both((s) => stroke(blobD([[cx + s * 118, 236], [cx + s * 196, 232], [cx + s * 240, 290], [cx + s * 236, 372], [cx + s * 188, 432], [cx + s * 112, 446], [cx + s * 62, 410], [cx + s * 58, 320]]), { w: 1.6, fill: '#d9d9d9' }));
+  both((s) => [0, 1, 2, 3, 4].map((k) => stroke(splineD([[cx + s * (86 + k * 6), 300 + k * 30], [cx + s * (150 + k * 4), 284 + k * 32], [cx + s * (226 - k * 8), 300 + k * 30]]), { w: 1, stroke: '#8a8a8a' })).join('\n'));
+  // medulla with the pyramids and the olives
+  out.push(stroke(blobD([[cx - 76, 280], [cx - 74, 340], [cx - 56, 420], [cx - 42, 500], [cx + 42, 500], [cx + 56, 420], [cx + 74, 340], [cx + 76, 280]]), { w: 2, fill: '#fff' }));
+  both((s) => ellipse(cx + s * 20, 356, 15, 56, { w: 1.4 }));
+  both((s) => ellipse(cx + s * 55, 350, 12, 34, { w: 1.4, fill: '#ececec' }));
+  // cerebral peduncles
+  both((s) => stroke(blobD([[cx + s * 128, 22], [cx + s * 64, 22], [cx + s * 16, 150], [cx + s * 86, 158]]), { w: 2, fill: '#fff' }));
+  // pons
+  out.push(stroke(blobD([[cx, 148], [cx - 100, 160], [cx - 130, 200], [cx - 134, 242], [cx - 106, 284], [cx, 294], [cx + 106, 284], [cx + 134, 242], [cx + 130, 200], [cx + 100, 160]]), { w: 2, fill: '#fff' }));
+  out.push(line(cx, 158, cx, 286, { w: 1, stroke: '#9a9a9a' }));
+  for (const y of [186, 216, 246]) both((s) => stroke(splineD([[cx + s * 14, y], [cx + s * 62, y - 5], [cx + s * 112, y + 4]]), { w: 1, stroke: '#9a9a9a' }));
+  // the nerves: from the fossa between the peduncles, from the side of the pons, three at the lower border of the pons, and rootlets between pyramid and olive
+  both((s) => band([[cx + s * 15, 136], [cx + s * 36, 96], [cx + s * 66, 52]], 9));
+  both((s) => band([[cx + s * 126, 222], [cx + s * 152, 208], [cx + s * 180, 198]], 17));
+  both((s) => band([[cx + s * 22, 294], [cx + s * 27, 262], [cx + s * 36, 228]], 6));
+  both((s) => band([[cx + s * 54, 291], [cx + s * 96, 275], [cx + s * 140, 261]], 8));
+  both((s) => band([[cx + s * 80, 290], [cx + s * 122, 300], [cx + s * 164, 313]], 13));
+  both((s) => [[322, 0], [340, 1], [358, 2], [376, 3]].map(([y]) => line(cx + s * 38, y, cx + s * 88, 372, { w: 1.3 })).join('\n') + '\n' + band([[cx + s * 88, 372], [cx + s * 108, 378], [cx + s * 126, 380]], 7));
+  out.push(text(cx, 14, 'Rostral', { size: 12 }));
+  out.push(lead(cx - 46, 80, cx - 150, 58, cx - 164, 64, 'A'));
+  out.push(lead(cx - 166, 203, cx - 224, 176, cx - 238, 176, 'B'));
+  out.push(lead(cx + 30, 250, cx + 196, 132, cx + 210, 132, 'C'));
+  out.push(lead(cx - 124, 265, cx - 250, 226, cx - 264, 228, 'D'));
+  out.push(lead(cx - 150, 308, cx - 256, 322, cx - 270, 330, 'E'));
+  out.push(lead(cx + 114, 379, cx + 246, 452, cx + 260, 462, 'F'));
+  return doc(W, H, out);
+}
+
+// The alveolar partial pressure of two inhaled drugs as a fraction of the
+// inspired partial pressure: one rises quickly toward 1, the other slowly.
+function alveolarInspiredRatio() {
+  const ax = axes({ x: { min: 0, max: 30, ticks: range(0, 30, 10) }, y: { min: 0, max: 1, ticks: range(0, 1, 0.2) },
+    xLabel: 'Time (minutes)', yLabel: 'Alveolar ÷ inspired partial pressure', yTickLabels: ['0', '0.2', '0.4', '0.6', '0.8', '1.0'] });
+  const x = (t) => 1 - 0.7 * Math.exp(-t / 1.5) - 0.3 * Math.exp(-t / 20);
+  const y = (t) => 1 - 0.2 * Math.exp(-t / 2) - 0.8 * Math.exp(-t / 140);
+  return doc(520, 360, [...ax.frame, curve(ax, x, 0, 30, 150, { w: 2.2 }), curve(ax, y, 0, 30, 150, { w: 2.2 }),
+    text(ax.tx(21), ax.ty(x(21)) - 12, 'Drug X'), text(ax.tx(21), ax.ty(y(21)) - 12, 'Drug Y')]);
+}
+
+// A capillary cut along its length, with the two pressures inside it and the
+// two in the interstitial fluid written in place.
+function capillaryPressures() {
+  const W = 560, H = 240, out = [];
+  out.push(rect(0, 0, W, H, { fill: '#f1f1f1', w: 0 }));
+  out.push(rect(-4, 118, W + 8, 92, { fill: '#fff', w: 0 }));
+  for (const y of [118, 210]) out.push(line(0, y, W, y, { w: 5, stroke: '#7a7a7a' }));
+  for (const x of range(70, 490, 140)) for (const y of [118, 210]) out.push(line(x, y - 4, x, y + 4, { w: 1.5, stroke: '#fff' }));
+  const pair = (y, title, a, b) => out.push(text(W / 2, y, title, { bold: true, size: 14 }),
+    text(W / 2 - 16, y + 24, a, { anchor: 'end' }), text(W / 2 + 16, y + 24, b, { anchor: 'start' }));
+  pair(40, 'Interstitial fluid', 'Hydrostatic pressure: −3 mm Hg', 'Oncotic pressure: 8 mm Hg');
+  pair(152, 'Capillary', 'Hydrostatic pressure: 32 mm Hg', 'Oncotic pressure: 28 mm Hg');
+  return doc(W, H, out);
+}
+
+// Two cross-sections of a cilium: nine outer doublets joined by links, with
+// spokes toward a central pair. In the first each doublet carries two short
+// arms; in the second it carries none.
+function ciliumSections() {
+  const W = 600, H = 330, out = [];
+  const one = (cx, cy, arms, label) => {
+    out.push(circle(cx, cy, 116, { w: 2.2 }), circle(cx, cy, 111, { w: 1 }));
+    for (let i = 0; i < 9; i++) {
+      const th = (i * 40 - 90) * Math.PI / 180, r = [Math.cos(th), Math.sin(th)], t = [-Math.sin(th), Math.cos(th)];
+      const A = [cx + 78 * r[0], cy + 78 * r[1]];
+      const B = [A[0] - 15 * t[0] + 3 * r[0], A[1] - 15 * t[1] + 3 * r[1]];
+      const nx = (i + 1) * 40 - 90, th2 = nx * Math.PI / 180;
+      const B2 = [cx + 81 * Math.cos(th2) + 15 * Math.sin(th2), cy + 81 * Math.sin(th2) - 15 * Math.cos(th2)];
+      // link to the next doublet, spoke toward the centre
+      out.push(stroke(splineD([[A[0] - 9 * r[0] + 6 * t[0], A[1] - 9 * r[1] + 6 * t[1]], [(A[0] + B2[0]) / 2 - 14 * r[0], (A[1] + B2[1]) / 2 - 14 * r[1]], [B2[0] - 10 * r[0], B2[1] - 10 * r[1]]]), { w: 1, stroke: '#8a8a8a' }));
+      out.push(line(A[0] - 11 * r[0], A[1] - 11 * r[1], cx + 36 * r[0], cy + 36 * r[1], { w: 1.2 }), dot(cx + 34 * r[0], cy + 34 * r[1], 2.6));
+      if (arms) for (const [k0, k1] of [[9, 15], [-8, -13]]) {
+        const p = [A[0] + k0 * r[0] + 8 * t[0], A[1] + k0 * r[1] + 8 * t[1]];
+        const q = [A[0] + k1 * r[0] + 19 * t[0], A[1] + k1 * r[1] + 19 * t[1]];
+        out.push(stroke(`M${n(p[0])} ${n(p[1])}L${n(q[0])} ${n(q[1])}`, { w: 3.4, cap: 'round' }));
+      }
+      out.push(circle(B[0], B[1], 10.5, { w: 1.6 }), circle(A[0], A[1], 10.5, { w: 1.6 }));
+    }
+    out.push(ellipse(cx, cy, 27, 17, { w: 1, stroke: '#8a8a8a' }), circle(cx - 12, cy, 10.5, { w: 1.6 }), circle(cx + 12, cy, 10.5, { w: 1.6 }));
+    out.push(text(cx, cy + 148, label, { size: 14 }));
+  };
+  one(152, 136, true, 'Healthy person');
+  one(448, 136, false, 'Patient');
+  return doc(W, H, out);
+}
+
+// A Southern blot of one segment of DNA from a boy and his parents: one band
+// in the father, that band and a slightly larger one in the mother, and a
+// single much larger, broad band in the boy.
+function familyBlot() {
+  return blot({ unit: 'kb', min: 1.8, max: 12, markers: [9.4, 6.6, 4.4, 2.3], w: 495, gw: 385,
+    lanes: [['Father', [[2.8, '#000', 7]]], ['Mother', [[2.8, '#000', 7], [3.3, '#000', 7]]], ['Patient', [[6.0, '#2b2b2b', 20]]]] });
+}
+
+// ---------------------------------------------------------------------------
 // The figures, by the item that shows them. The file name says what kind of
 // figure it is and never what it shows.
 // ---------------------------------------------------------------------------
@@ -1504,6 +1773,18 @@ export const FIGURES = {
   'q597-infusion-response.svg': infusionResponse,
   'q599-temperature-chart.svg': temperatureChart,
   'q600-targets.svg': targets,
+  'q609-lymph-node.svg': lymphNode,
+  'q612-dose-concentration.svg': doseConcentration,
+  'q617-knee.svg': kneeFront,
+  'q620-coronary-arteries.svg': coronaryArteries,
+  'q622-lung-pressure-volume.svg': lungPressureVolume,
+  'q628-duodenal-infusion.svg': duodenalInfusion,
+  'q636-lipid-pathway.svg': lipidPathway,
+  'q650-brainstem.svg': brainstemVentral,
+  'q651-alveolar-inspired-ratio.svg': alveolarInspiredRatio,
+  'q658-capillary.svg': capillaryPressures,
+  'q664-cilium-sections.svg': ciliumSections,
+  'q676-dna-blot.svg': familyBlot,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

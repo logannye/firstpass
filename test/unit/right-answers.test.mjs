@@ -491,6 +491,16 @@ const PINNED = [
     from: 565, to: 604,
     digest: '3948a24afb674fdb5b0269e973ed137f81b2092df05d7088aa7759c30e082359',
   },
+  {
+    title: 'the recordings made on 2026-11-14 for q605 to q644 have not been edited',
+    from: 605, to: 644,
+    digest: 'e675518f6d3bf62f0051180f6a7669d605badb570d51aee34fa959a25039870f',
+  },
+  {
+    title: 'the recordings made on 2026-11-14 for q645 to q684 have not been edited',
+    from: 645, to: 684,
+    digest: '39edee8512869394609e3c2fcd551486ce5c977688f06cdaa5441065be09e199',
+  },
 ];
 
 test('question numbers are written q01 to q99, then q100', () => {
