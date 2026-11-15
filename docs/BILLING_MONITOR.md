@@ -44,6 +44,10 @@ snapshot expires even if the stored last-run `paused` value was false.
 independent random `CRON_SECRET` through hosting secrets; the route rejects a
 missing or incorrect bearer token before creating a database/provider client.
 It uses the existing mode, canonical origin, account, and database-binding checks.
+Vercel's scheduler calls the deployment's own `vercel.app` hostname, not the
+public origin, so the route binds to the configured `BILLING_ORIGIN` and does
+not compare it with the caller's host; the bearer token is the caller's proof.
+The first hosted run on 2026-11-15 answered 503 for exactly this reason.
 The endpoint returns counts/health only, with no customer identities or keys.
 The authentication proxy exempts only `GET /api/billing/monitor` from interactive
 Supabase sign-in, before constructing an Auth client. The handler still requires
