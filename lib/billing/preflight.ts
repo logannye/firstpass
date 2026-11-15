@@ -1,11 +1,14 @@
 import type Stripe from 'stripe';
-import { PRICE_USD } from './terms.ts';
+import { ONE_PAYMENT_USD, PRICE_USD } from './terms.ts';
 import { MANAGED_PAYMENTS_TAX_CODE } from './managed-invoice.ts';
 import { billingLaunchAt } from './runtime.ts';
+import { verifiedOnePaymentPrice } from './one-payment.ts';
 
 export type PreflightConfig = {
   mode: 'test' | 'live'; integration: 'standard' | 'managed_payments'; origin: string; key: string; priceId: string;
   webhookSecret: string; portalConfigurationId: string; accountId: string; launchAt?: string; livePurchasesEnabled?: boolean;
+  // The one-payment purchase. Nothing is checked until one of these is set.
+  onePaymentPriceId?: string | null; onePaymentSwitch?: boolean;
 };
 type Check = { name: string; status: 'pass' | 'fail' | 'manual' };
 export type PreflightReport = {
@@ -171,6 +174,33 @@ async function inspectRecovery(db: any, config: PreflightConfig): Promise<Check[
   } catch { return [check('recovery_health', false)]; }
 }
 
+export const ONE_PAYMENT_RPCS = ['reserve_billing_one_payment', 'link_billing_one_payment_customer', 'link_billing_one_payment_session',
+  'settle_billing_one_payment', 'close_billing_one_payment'] as const;
+
+// The one-payment purchase (docs/BILLING.md, "One-payment purchase"). Nothing
+// is read and the report is unchanged until a one-time price or the switch is
+// set. A switch without a usable price fails here, because the site would
+// otherwise keep the monthly offer without saying why. The price is held to
+// the rule Checkout itself applies (verifiedOnePaymentPrice).
+async function inspectOnePayment(stripe: Stripe, db: any, config: PreflightConfig): Promise<Check[]> {
+  if (!config.onePaymentPriceId && config.onePaymentSwitch !== true) return [];
+  let priceOk = false, schemaOk = false;
+  if (config.onePaymentPriceId) {
+    try { await verifiedOnePaymentPrice(stripe, config, config.onePaymentPriceId, ONE_PAYMENT_USD * 100); priceOk = true; }
+    catch { /* A missing, unreadable or different price is a failed check. */ }
+  }
+  try {
+    const { data, error } = await db.rpc('billing_one_payment_schema_health');
+    schemaOk = !error && data?.purchases === true && ONE_PAYMENT_RPCS.every(name => data?.rpcs?.[name] === true);
+  } catch { /* A database without the migration is a failed check. */ }
+  return [check('one_payment_setting', !!config.onePaymentPriceId && config.integration === 'managed_payments'),
+    check('one_payment_price', priceOk), check('one_payment_schema', schemaOk),
+    // No read can show that a payment made through this configuration is
+    // accepted, granted once and reversed by a refund. That takes a test-mode
+    // purchase and refund: SANDBOX_TESTING.md, "One-payment purchase".
+    { name: 'one_payment_purchase_and_refund_rehearsal', status: 'manual' }];
+}
+
 // Every provider call is GET/list. Database RPCs are read-only schema and
 // purchase-health probes. No Checkout, portal session, event, membership or grant is
 // created, and raw provider/SDK responses never enter the returned report.
@@ -187,9 +217,10 @@ export async function runBillingPreflight(stripe: Stripe, db: any, config: Prefl
   checks.push(config.mode === 'live' && capability === undefined
     ? { name: 'card_payments', status: 'manual' }
     : check('card_payments', config.mode !== 'live' || capability === 'active'));
-  const [price, portal, webhook, binding, schema, launch, recovery] = await Promise.all([
+  const [price, portal, webhook, binding, schema, launch, recovery, onePayment] = await Promise.all([
     inspectPrice(stripe, config), inspectPortal(stripe, config), inspectWebhook(stripe, config),
     inspectBinding(db, config), inspectSchema(db, config), inspectLaunch(db, config), inspectRecovery(db, config),
+    inspectOnePayment(stripe, db, config),
   ]);
-  return report([...checks, ...price, portal, webhook, binding, schema, launch.check, ...recovery], config, launch.state);
+  return report([...checks, ...price, portal, webhook, binding, schema, launch.check, ...recovery, ...onePayment], config, launch.state);
 }

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
 import { AuthShell } from '@/components/site/AuthShell';
-import { FullAccessPurchase } from '@/app/dashboard/PlanActions';
+import { FullAccessPurchase, OnePaymentPurchase } from '@/app/dashboard/PlanActions';
 import { planFor } from '@/lib/billing/membership';
 import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
 import { serviceClient } from '@/lib/exam/db';
@@ -51,7 +51,10 @@ export default async function FullAccess() {
       lead="The full exam day and its report, and study blocks without the weekly allowance."
       footer={<>Not today? <Link href="/dashboard" className="font-semibold text-chrome underline-offset-4 hover:underline">Back to your dashboard</Link></>}
     >
-      <FullAccessPurchase paymentsLeft={plan.paymentsLeft} />
+      {/* The plan says which purchase this account is offered: one payment
+          while the server's switch is on, unless a monthly purchase of its
+          own is under way (planFor). */}
+      {plan.offer === 'one_payment' ? <OnePaymentPurchase /> : <FullAccessPurchase paymentsLeft={plan.paymentsLeft} />}
     </AuthShell>
   );
 }

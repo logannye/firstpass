@@ -6,6 +6,10 @@ export const PRICE_USD = LEGAL.payments.priceUsd;
 export const PAYMENTS_TO_CAP = LEGAL.payments.paymentsToCap;
 export const PAID_UP_DAYS = LEGAL.payments.paidUpDays;
 export const REFUND_DAYS = LEGAL.payments.refundDays;
+// The one-payment purchase (lib/billing/one-payment.ts): one charge, then a
+// fixed number of days of full access from that payment.
+export const ONE_PAYMENT_USD = LEGAL.payments.onePaymentUsd;
+export const ONE_PAYMENT_DAYS = LEGAL.payments.onePaymentDays;
 export const DAY_MS = 24 * 60 * 60 * 1000;
 export const WEEK_MS = 7 * DAY_MS;
 export const WEEKLY_QUESTION_LIMIT = 100;
@@ -30,3 +34,16 @@ const EARLIER_PAYMENT_MANDATES: readonly unknown[] = ['firstpass-managed-step1-v
 export function supportedPaymentMandate(version: unknown): boolean {
   return version === PAYMENT_MANDATE_VERSION || EARLIER_PAYMENT_MANDATES.includes(version);
 }
+
+// The wording a buyer agrees to for the one-payment purchase
+// (OnePaymentPurchase in app/dashboard/PlanActions.tsx);
+// test/unit/one-payment-screens.test.mjs holds the two together.
+//
+// It is deliberately NOT a payment mandate and is not in the list above. A
+// one-payment purchase has no cap to enforce, so it never writes the managed
+// checkout columns, never creates a billing_cap_jobs row, and never reaches
+// the recovery worker or billing_purchase_health(). A new version of THIS
+// wording therefore needs no worker redeploy. test/database/one-payment.test.mjs
+// proves the separation; docs/BILLING.md, "One-payment purchase", has the
+// deploy order.
+export const ONE_PAYMENT_TERMS_VERSION = 'firstpass-one-payment-step1-v1';

@@ -1,10 +1,14 @@
 import Stripe from 'stripe';
-import { billingLive, serviceConfigured, livePurchasesEnabled } from './runtime.ts';
+import { billingLive, serviceConfigured, livePurchasesEnabled, onePaymentOffered, onePaymentPriceId, onePaymentSwitch } from './runtime.ts';
 import { PRICE_USD } from './terms.ts';
 
 export type BillingConfig = {
   mode: 'test' | 'live'; integration: 'standard' | 'managed_payments'; origin: string; key: string; accountId: string;
   priceId: string; webhookSecret: string; portalConfigurationId: string; launchAt?: string; livePurchasesEnabled?: boolean;
+  // The one-payment purchase (lib/billing/one-payment.ts). Unset, nothing is
+  // offered that way; a purchase already made that way is still serviced.
+  // `onePaymentSwitch` is the switch as set, which the preflight reports on.
+  onePaymentPriceId?: string | null; onePaymentOffered?: boolean; onePaymentSwitch?: boolean;
 };
 export type SandboxConfig = BillingConfig;
 export const BILLING_API_VERSION = '2026-10-28.endive' as const;
@@ -29,6 +33,7 @@ export function billingConfig(requestUrl: string, env: Record<string, string | u
       env.NODE_ENV !== 'production' || env.VERCEL_ENV !== 'production')) throw new Error('production servicing environment required');
   return { mode, integration, origin: origin.origin, key: env.STRIPE_SECRET_KEY!, accountId: env.STRIPE_ACCOUNT_ID!, launchAt: env.BILLING_LAUNCH_AT,
     livePurchasesEnabled: livePurchasesEnabled(env),
+    onePaymentPriceId: onePaymentPriceId(env), onePaymentOffered: onePaymentOffered(env), onePaymentSwitch: onePaymentSwitch(env),
     priceId: env.STRIPE_PRICE_ID ?? '', webhookSecret: env.STRIPE_WEBHOOK_SECRET ?? '',
     portalConfigurationId: env.STRIPE_PORTAL_CONFIGURATION_ID ?? '' };
 }

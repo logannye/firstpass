@@ -1,4 +1,5 @@
 import { LEGAL } from './legal.ts';
+import { fullAccessOffer, type FullAccessOffer } from '../billing/runtime.ts';
 
 export function signupLead(live: boolean): string {
   return live ? 'Free to start. No card needed.' : 'Free. No card needed.';
@@ -45,8 +46,64 @@ export function agreementLine(left: number): string {
     : `By continuing you agree to ${left} monthly payments of US$${LEGAL.payments.priceUsd}, charged each month unless you stop first,`;
 }
 
+// The currency sentence on both purchase screens, in one place so the two
+// cannot drift apart (docs/CURRENCY_DISCLOSURE.md).
+const CHECKOUT_CURRENCY = 'Prices are in US dollars. If you choose another currency at checkout, Stripe converts the price at its own rate, which includes a conversion fee, so the total in that currency is not fixed.';
+
 export function reassuranceLine(): string {
-  return `Stop any time on your dashboard and keep the access you have paid for. Any payment is refunded in full if you ask within ${LEGAL.payments.refundDays} days of it. Prices are in US dollars. If you choose another currency at checkout, Stripe converts the price at its own rate, which includes a conversion fee, so the total in that currency is not fixed.`;
+  return `Stop any time on your dashboard and keep the access you have paid for. Any payment is refunded in full if you ask within ${LEGAL.payments.refundDays} days of it. ${CHECKOUT_CURRENCY}`;
+}
+
+// THE ONE-PAYMENT PURCHASE. A new buyer is offered it instead of the monthly
+// purchase while the server's BILLING_ONE_PAYMENT switch is on
+// (lib/billing/runtime.ts). With the switch off none of this is shown.
+//
+// Which offer the public pages describe. Server pages only: it reads a server
+// setting, which a browser does not have, so a client component is handed the
+// offer as a prop and never calls this. A signed-in account's own screens use
+// the offer its plan carries (planFor), because an account part-way through a
+// monthly purchase keeps that purchase.
+export function shownOffer(): FullAccessOffer {
+  return fullAccessOffer();
+}
+
+export function onePaymentPriceSentence(): string {
+  return `One payment of US$${LEGAL.payments.onePaymentUsd}, including tax, for ${LEGAL.payments.onePaymentDays} days of full access.`;
+}
+
+export function onePaymentAccessSentence(): string {
+  return 'Your access runs from that payment. Nothing renews and no further payment is taken.';
+}
+
+export function onePaymentCurrencyDisclosure(): string {
+  return 'Stripe may offer payment in another currency. If you choose it, Stripe converts the US-dollar price and includes a conversion fee in its exchange rate. Review the currency, exchange rate and amount at checkout. The US-dollar price is not a fixed total in another currency.';
+}
+
+// The purchase a buyer agrees to on /full-access when the offer is one
+// payment, in the words they read there (OnePaymentPurchase in
+// app/dashboard/PlanActions.tsx). These lines and the button are the whole
+// agreement; ONE_PAYMENT_TERMS_VERSION in lib/billing/terms.ts names them and
+// test/unit/one-payment-screens.test.mjs holds the two together.
+export function onePaymentPriceLine(): string {
+  return `US$${LEGAL.payments.onePaymentUsd}, tax included`;
+}
+
+export function onePaymentAccessLine(): string {
+  const years = ['One year', 'Two years', 'Three years'][LEGAL.payments.onePaymentDays / 365 - 1];
+  if (!years) throw new Error('The one-payment access needs a written length.');
+  return `${years} of full access (${LEGAL.payments.onePaymentDays} days). Nothing more to pay.`;
+}
+
+export function onePaymentAgreementLine(): string {
+  return `By continuing you agree to one payment of US$${LEGAL.payments.onePaymentUsd}`;
+}
+
+export function onePaymentRefundLine(): string {
+  return `The payment is refunded in full if you ask within ${LEGAL.payments.refundDays} days of it.`;
+}
+
+export function onePaymentReassuranceLine(): string {
+  return `${onePaymentRefundLine()} ${CHECKOUT_CURRENCY}`;
 }
 
 export function searchDescription(live: boolean): string {

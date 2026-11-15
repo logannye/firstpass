@@ -3,6 +3,7 @@ import { membershipFor } from './membership.ts';
 import { billingLive, serviceConfigured } from './runtime.ts';
 import { rpcRow, billingConfig, billingStripe, assertBillingBinding } from './stripe.ts';
 import { stopBilling, stopOwnedProviderBilling } from './stop.ts';
+import { closeOnePaymentForDeletion } from './one-payment.ts';
 
 // Marking the account first serializes deletion against Checkout/setup. No
 // provider failure is allowed to fall through to the irreversible auth delete.
@@ -29,4 +30,5 @@ export async function prepareBillingDeletion(db: any, userId: string, requestUrl
     await assertBillingBinding(db, stripe, config);
   }
   await stopOwnedProviderBilling(db, stripe, config, row);
+  await closeOnePaymentForDeletion(db, stripe, row);
 }

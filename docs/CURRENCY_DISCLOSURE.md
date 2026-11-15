@@ -93,6 +93,194 @@ Evidence for v3: unit tests hold the on-screen wording to the version
 Checkout (`test/unit/billing-managed-checkout.test.mjs`). No sandbox or live
 purchase has been run with v3.
 
+## One-payment purchase (v1)
+
+Prepared November 15, 2026. **Not live and not shown to anyone**: this wording
+appears only when the server's one-payment switch is on, and that switch is off
+by default (`BILLING_ONE_PAYMENT`; see
+[BILLING.md](BILLING.md#one-payment-purchase)). **It has not had a legal
+review.** No provider configuration or price changed, and no purchase has been
+run with it. The amount, US$59, was a recommendation the owner had not
+confirmed when this was written; US$49 was the alternative.
+
+The offer it describes: one payment of US$59, including tax, for 730 days of
+full access from that payment, with the same 14-day refund. Nothing renews.
+The monthly wording above (v3) is unchanged and is what buyers see while the
+switch is off.
+
+Its consent version is `firstpass-one-payment-step1-v1`
+(`ONE_PAYMENT_TERMS_VERSION` in `lib/billing/terms.ts`). It is a separate
+series from the monthly `firstpass-managed-step1-v…` versions: the server
+accepts it only for a one-payment purchase and records it on that purchase's
+own row with the amount, the days, the price and the time of agreement.
+
+### The purchase screen, word for word
+
+`/full-access`, for an account offered the one-payment purchase. The heading
+and lead are those of the monthly screen ("Full access" and "The full exam day
+and its report, and study blocks without the weekly allowance."). Under them:
+
+| | |
+| --- | --- |
+| Price | US$59, tax included |
+| What you get | Two years of full access (730 days). Nothing more to pay. |
+
+One button:
+
+> Agree and continue to payment
+
+Then two short paragraphs:
+
+> By continuing you agree to one payment of US$59 and to the terms of use.
+>
+> The payment is refunded in full if you ask within 14 days of it. Prices are
+> in US dollars. If you choose another currency at checkout, Stripe converts the
+> price at its own rate, which includes a conversion fee, so the total in that
+> currency is not fixed.
+
+"terms of use" links to `/terms#paid-plans` and opens in a new tab. Pressing the
+button is the agreement; there is no checkbox, as in v3. The screen states no
+payment count, no cap and nothing about stopping, because there is nothing to
+count, cap or stop. The currency sentences are the same ones the monthly screen
+ends with.
+
+The request the button sends carries explicit acceptance and the version, and
+nothing else. The server refuses any other version, checks the price is the
+agreed one, and records the agreement before it creates Checkout.
+
+### The plans page
+
+The "Full access" card reads:
+
+> One payment of US$59, including tax, for 730 days of full access. Your access
+> runs from that payment. Nothing renews and no further payment is taken.
+>
+> The payment is refunded in full if you ask within 14 days of it.
+
+Three of the six details under it change. "Stop any time" becomes "When your
+access ends":
+
+> Your full access runs for 730 days from your payment. Nothing renews and no
+> further payment is taken.
+>
+> After those days end, you can buy again if you wish. A new purchase never
+> starts automatically. You return to the free plan when no paid or
+> complimentary access remains.
+>
+> Reports for days you have already sat stay yours, whether or not you have
+> full access. A day already in progress can be finished.
+
+"A full refund within 14 days":
+
+> Ask within 14 days of your payment and we refund it in full. The full access
+> it bought ends when it is refunded. Write to support@firstpassmd.com.
+
+"More time if you sit Step 1 and do not pass":
+
+> If you have paid for full access, sit Step 1 and do not pass, write to us for
+> a further year of full access free. This gives you more time; it does not
+> promise a result.
+
+Fee assistance, the weekly allowance and founding members are unchanged.
+
+### The Terms, "Paid plans"
+
+After the unchanged opening line, a new part comes first:
+
+> **One payment**
+>
+> Full access is one payment of US$59, including tax. You have full access for
+> 730 days from that payment. Nothing renews and no further payment is taken.
+>
+> Stripe may offer payment in another currency. If you choose it, Stripe
+> converts the US-dollar price and includes a conversion fee in its exchange
+> rate. Review the currency, exchange rate and amount at checkout. The
+> US-dollar price is not a fixed total in another currency.
+>
+> If that payment is refunded in full, or disputed with your bank or card
+> issuer, the full access it bought ends.
+>
+> After that access ends you may choose to buy again. No new purchase starts
+> automatically. When you have no remaining paid or complimentary access, your
+> account returns to the free plan.
+
+The monthly terms stay, word for word, under a heading of their own, because a
+purchase started by monthly payments keeps them:
+
+> **Monthly payments**
+>
+> Full access was sold by monthly payments before one payment was offered. A
+> purchase started that way keeps these terms.
+
+Three things differ from the wording shown with the switch off. Inside the
+monthly terms, the paragraph about buying again reads:
+
+> After the access from a completed monthly purchase ends you may choose to buy
+> again, by one payment as described above. No new purchase starts
+> automatically. When you have no remaining paid or complimentary access, your
+> account returns to the free plan.
+
+The refund, merchant-of-record, promise and report paragraphs follow under a
+third heading, "Every purchase". In the refund paragraph "A refunded payment no
+longer counts toward the last one" becomes "A refunded monthly payment no longer
+counts toward the last one". And the promise reads:
+
+> This is not a promise that you will pass. If you have paid for full access in
+> full, by the one payment or by every monthly payment, sit Step 1 and do not
+> pass, write to support@firstpassmd.com and you get a further year of full
+> access at no charge.
+
+The currency disclosure for one payment is the shared disclosure quoted at the
+top of this file with its last sentence about "the US-dollar limit" replaced by
+"The US-dollar price is not a fixed total in another currency", since one
+payment has a price and no limit.
+
+### Privacy
+
+One sentence is added where the policy lists the payment references FirstPass
+keeps:
+
+> For a purchase made by one payment, the references are to that purchase, to
+> its payment, and to whether the payment was refunded or disputed.
+
+### The dashboard
+
+For an account that can buy, the prompt's price line reads "One payment of
+US$59, including tax, for 730 days of full access." After paying, the plan
+shows "You paid once for this access. No more payments will be taken." under
+the date the access runs to.
+
+### What decides which wording is shown
+
+The plans page, the Terms and the privacy policy show this wording whenever the
+switch offers the one-payment purchase and a paid plan is on sale or being
+serviced. The purchase screen and the dashboard follow the account: one with a
+monthly purchase under way (a payment being set up, paid, recovered or stopped,
+or one to three payments already counted) keeps the monthly screen and its v3
+agreement. Before any paid plan is on sale the switch changes neither legal
+page.
+
+`LEGAL.effective` has to be set to the day the switch is turned on, in the same
+deployment, since the Terms and the privacy policy change that day. If the
+switch is later turned off, those pages return to the monthly wording even
+though one-payment purchases are still serviced; the wording a purchase was
+made under is this record and the version on its row.
+
+**Deploy order.** Unlike v3, this version needs **no recovery-worker
+redeploy**. The worker checks the version recorded for a capped monthly
+purchase, and a one-payment purchase never records one there: it has its own
+table, creates no cap job, and is never seen by the worker or the
+purchase-health gate. The order that does matter (the migration, then the
+site with the switch off, then the price, then the switch) is in
+[BILLING.md](BILLING.md#deploy-order).
+
+Evidence for this version: unit tests hold the on-screen wording to the version,
+the figures to `lib/site/legal.ts`, and the switch-off pages to the monthly
+wording (`test/unit/one-payment-screens.test.mjs`). With the switch off, the
+seven changed screens were compared with the revision before this change and
+rendered the same markup, byte for byte, in every state tried. No sandbox or
+live purchase has been run with it.
+
 ## Remaining evidence, separately scoped
 
 - An initial EUR payment and app stop passed on source `45c7f4c`, verifying

@@ -3,13 +3,15 @@ import { LocalTime } from '@/components/site/LocalTime';
 import { LEGAL } from '@/lib/site/legal';
 import { PlanAction, RefreshPlan } from './PlanActions';
 import type { PaymentState } from '@/lib/billing/membership';
-import { priceSentence } from '@/lib/site/pricing-copy';
+import { onePaymentPriceSentence, priceSentence } from '@/lib/site/pricing-copy';
 
 export type PlanSummary = {
   full: boolean;
   until: string | null;
   paymentsLeft: number;
-  source: 'stripe' | 'founding' | 'assistance' | 'promise' | null;
+  source: 'stripe' | 'one_payment' | 'founding' | 'assistance' | 'promise' | null;
+  // Which purchase this account is offered. Absent means the monthly one.
+  offer?: 'capped' | 'one_payment';
   canManage: boolean;
   paymentState: PaymentState;
   initialInvoiceDelay: boolean;
@@ -27,14 +29,15 @@ const purchaseLink = 'inline-flex items-center justify-center rounded-md bg-chro
 
 // What a free account sees under the day's first action: what full access
 // adds, what it costs, and the one step that buys it. The plan's own section
-// stays lower down for the detail.
-export function FullAccessPrompt() {
+// stays lower down for the detail. `offer` is the plan's own: the price shown
+// is the one this account would be asked to pay.
+export function FullAccessPrompt({ offer }: { offer?: PlanSummary['offer'] }) {
   return (
     <aside aria-label="Full access" className="mt-12 flex flex-col gap-5 rounded-md border border-rule bg-mist p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
       <p className="max-w-[60ch] leading-relaxed text-muted">
         <strong className="font-semibold text-ink">You are on the free plan.</strong>{' '}
         Full access opens the full exam day and its report, and study blocks without the weekly allowance.{' '}
-        {priceSentence()}
+        {offer === 'one_payment' ? onePaymentPriceSentence() : priceSentence()}
       </p>
       <div className="flex shrink-0 flex-wrap items-center gap-x-5 gap-y-3">
         <Link href="/full-access" className={purchaseLink}>Get full access</Link>
@@ -77,6 +80,7 @@ export function Plan({ plan, offersLive, accessLive = offersLive, canService, fi
             {plan.source === 'founding' && plan.full && <p>You are a founding member. There is no reason to pay before your free access ends.</p>}
             {plan.source === 'assistance' && plan.full && <p>Your access is provided through fee assistance.</p>}
             {plan.source === 'promise' && plan.full && <p>Your access has been extended through the first-pass promise.</p>}
+            {plan.source === 'one_payment' && plan.full && <p>You paid once for this access. No more payments will be taken.</p>}
             {plan.source === 'stripe' && (plan.full || plan.paymentsLeft < LEGAL.payments.paymentsToCap) && <p>{plan.paymentsLeft === 0 ? 'Every payment in this purchase is complete. No more payments will be taken automatically.' : `${plan.paymentsLeft} ${plan.paymentsLeft === 1 ? 'payment' : 'payments'} left in this purchase.`}</p>}
             {accessLive && !plan.full && <>
               <p>{plan.weekly.left} questions left in your rolling weekly allowance.</p>

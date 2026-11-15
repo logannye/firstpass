@@ -1,4 +1,5 @@
 import { billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
+import { shownOffer } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
@@ -16,6 +17,10 @@ export const metadata: Metadata = {
 // test/unit/legal.test.mjs checks the claims it can.
 function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
   const handlesPayments = offersLive || servicing;
+  // Full access is offered as one payment (the server's BILLING_ONE_PAYMENT
+  // switch). What is kept for such a purchase is said beside the rest, in the
+  // paragraph shown once payments are handled.
+  const onePayment = shownOffer() === 'one_payment';
   return [
   {
     id: 'what-we-collect',
@@ -150,6 +155,7 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
             We never see or store a full card number. We keep references to your customer record,
             purchase cycles, invoices and their payment, refund or dispute status, confirmation of
             the payment terms you accepted, access grants, and the date your access runs to.
+            {onePayment && ' For a purchase made by one payment, the references are to that purchase, to its payment, and to whether the payment was refunded or disputed.'}
           </p>
         ) : (
           <p>

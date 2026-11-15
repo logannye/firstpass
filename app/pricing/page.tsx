@@ -3,7 +3,10 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { billingOffersLive } from '@/lib/billing/runtime';
 import { LEGAL } from '@/lib/site/legal';
-import { accessSentence, priceSentence } from '@/lib/site/pricing-copy';
+import {
+  accessSentence, priceSentence,
+  onePaymentAccessSentence, onePaymentPriceSentence, onePaymentRefundLine, shownOffer,
+} from '@/lib/site/pricing-copy';
 import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
 
 export const metadata: Metadata = { title: 'Plans', alternates: { canonical: '/pricing' } };
@@ -25,6 +28,10 @@ const foldBody = 'mt-3 max-w-[68ch] space-y-3 leading-relaxed text-muted';
 
 export default function Pricing() {
   if (!billingOffersLive()) notFound();
+  // What a new buyer is offered: one payment while the server's switch is on
+  // (lib/billing/runtime.ts), the monthly purchase otherwise. Every heading
+  // keeps its place, and says what is true of the offer shown.
+  const onePayment = shownOffer() === 'one_payment';
   return (
     <div className="flex min-h-dvh flex-col">
       <SiteHeader />
@@ -49,11 +56,18 @@ export default function Pricing() {
           </section>
           <section aria-labelledby="full-plan" className="order-first rounded-md border-2 border-chrome p-7 sm:p-9 md:order-none">
             <h2 id="full-plan" className="font-display text-3xl font-medium text-ink">Full access</h2>
-            <p className="mt-4 text-lg font-semibold text-chrome">{priceSentence()}</p>
-            <p className="mt-3 leading-relaxed text-muted">{accessSentence()}</p>
+            {onePayment ? <>
+              <p className="mt-4 text-lg font-semibold text-chrome">{onePaymentPriceSentence()}</p>
+              <p className="mt-3 leading-relaxed text-muted">{onePaymentAccessSentence()}</p>
+            </> : <>
+              <p className="mt-4 text-lg font-semibold text-chrome">{priceSentence()}</p>
+              <p className="mt-3 leading-relaxed text-muted">{accessSentence()}</p>
+            </>}
             <div className="mt-6">
               <Link href="/full-access" className={`${buttonPrimary} w-full sm:w-auto`}>Get full access</Link>
-              <p className="mt-3 text-sm leading-relaxed text-muted">Stop any time. Any payment is refunded in full if you ask within {LEGAL.payments.refundDays} days of it.</p>
+              {onePayment
+                ? <p className="mt-3 text-sm leading-relaxed text-muted">{onePaymentRefundLine()}</p>
+                : <p className="mt-3 text-sm leading-relaxed text-muted">Stop any time. Any payment is refunded in full if you ask within {LEGAL.payments.refundDays} days of it.</p>}
             </div>
             <ul className="mt-6 space-y-3 border-t border-rule pt-6 leading-relaxed text-muted">
               <li>The full exam day and a report when it is over.</li>
@@ -66,23 +80,31 @@ export default function Pricing() {
           <h2 id="plan-details" className="font-display text-2xl font-medium text-ink">The details</h2>
           <div className="mt-4 divide-y divide-rule border-y border-rule">
             <details className={fold}>
-              <summary className={foldTitle}>Stop any time</summary>
-              <div className={foldBody}>
+              <summary className={foldTitle}>{onePayment ? 'When your access ends' : 'Stop any time'}</summary>
+              {onePayment ? <div className={foldBody}>
+                <p>Your full access runs for {LEGAL.payments.onePaymentDays} days from your payment. Nothing renews and no further payment is taken.</p>
+                <p>After those days end, you can buy again if you wish. A new purchase never starts automatically. You return to the free plan when no paid or complimentary access remains.</p>
+                <p>Reports for days you have already sat stay yours, whether or not you have full access. A day already in progress can be finished.</p>
+              </div> : <div className={foldBody}>
                 <p>Choose Stop future payments on your dashboard. You keep all access you have already paid for and any complimentary access. An unfinished purchase keeps its payment count if you choose to resume it later.</p>
                 <p>After the {LEGAL.payments.paidUpDays} days from a completed purchase end, you can choose to buy again on the same terms. A new purchase never starts automatically. You return to the free plan only when no paid or complimentary access remains.</p>
                 <p>Reports for days you have already sat stay yours, whether or not you are paying. A day already in progress can be finished.</p>
-              </div>
+              </div>}
             </details>
             <details className={fold}>
               <summary className={foldTitle}>A full refund within {LEGAL.payments.refundDays} days</summary>
               <div className={foldBody}>
-                <p>Ask within {LEGAL.payments.refundDays} days of any payment and we refund it in full. A refunded payment no longer counts toward the last one. Write to <a href={`mailto:${LEGAL.contactEmail}`} className="font-semibold text-chrome underline underline-offset-4">{LEGAL.contactEmail}</a>.</p>
+                {onePayment
+                  ? <p>Ask within {LEGAL.payments.refundDays} days of your payment and we refund it in full. The full access it bought ends when it is refunded. Write to <a href={`mailto:${LEGAL.contactEmail}`} className="font-semibold text-chrome underline underline-offset-4">{LEGAL.contactEmail}</a>.</p>
+                  : <p>Ask within {LEGAL.payments.refundDays} days of any payment and we refund it in full. A refunded payment no longer counts toward the last one. Write to <a href={`mailto:${LEGAL.contactEmail}`} className="font-semibold text-chrome underline underline-offset-4">{LEGAL.contactEmail}</a>.</p>}
               </div>
             </details>
             <details className={fold}>
               <summary className={foldTitle}>More time if you sit Step 1 and do not pass</summary>
               <div className={foldBody}>
-                <p>If you have made every payment, sit Step 1 and do not pass, write to us for a further year of full access free. This gives you more time; it does not promise a result.</p>
+                {onePayment
+                  ? <p>If you have paid for full access, sit Step 1 and do not pass, write to us for a further year of full access free. This gives you more time; it does not promise a result.</p>
+                  : <p>If you have made every payment, sit Step 1 and do not pass, write to us for a further year of full access free. This gives you more time; it does not promise a result.</p>}
               </div>
             </details>
             <details className={fold}>
