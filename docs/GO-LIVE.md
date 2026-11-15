@@ -1067,5 +1067,7 @@ back on (see "Once the vendor accounts exist").
 - A study block's score and answer key are shown once, when the block
   ends, and are not kept. The dashboard shows nothing about past study
   blocks.
-- The bank is a little more than one exam day, has no explanations, and has
-  been read by automated readers, not by a physician.
+- The bank is a little more than one exam day and has no explanations. Its
+  blind readers are automated. Logan, a physician, reads the questions
+  himself; since 2026-11-14 that reading is his own and no batch waits for
+  it to ship.

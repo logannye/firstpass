@@ -5,7 +5,7 @@
     "test/unit/figures.test.mjs fails if a raster image in img/ is missing from this file, if a listed file has changed (sha256), or if a licence outside the allowed set appears.",
     "Allowed: public domain, CC0 and CC BY. Not allowed: any licence with a NonCommercial, NoDerivatives or ShareAlike term.",
     "This file is not served and must not be: it names the subject of each image. The public credits (lib/site/image-credits.json, shown at /credits) are generated from it by tools/image-credits.mjs and carry no file names.",
-    "Every file was downloaded from Wikimedia Commons on 2026-11-12. The 13 CDC records were read at phil.cdc.gov and the four journal licences at Europe PMC on the same day; Flickr licences rest on the Wikimedia Commons Flickr review; CC0 own-work files rest on the uploader's declaration."
+    "Every file was downloaded from Wikimedia Commons: the first 35 on 2026-11-12, and the three of q657, q661 and q675 on 2026-11-14. The 13 CDC records were read at phil.cdc.gov and the four journal licences at Europe PMC on the same day; Flickr licences rest on the Wikimedia Commons Flickr review; CC0 own-work files rest on the uploader's declaration."
   ],
   "images": [
     {
@@ -582,6 +582,56 @@
       "origin": "Flickr (licence confirmed by Wikimedia Commons Flickr review)",
       "originUrl": "https://www.flickr.com/photos/euthman/119271509/",
       "changes": "Cropped to remove a ruler; resized."
+    },
+    {
+      "file": "img/q657-photomicrograph.jpg",
+      "sha256": "2627a62e361501636515632112c96360854cc83fc854133bc6812174d4cb41dc",
+      "bytes": 22014,
+      "width": 640,
+      "height": 520,
+      "group": "cc-by",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "author": "Michael Wunderli",
+      "creditTitle": "Sarcoptes scabiei - Scabies",
+      "commonsTitle": "File:Sarcoptes scabiei - Scabies (14215728679).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Sarcoptes_scabiei_-_Scabies_(14215728679).jpg",
+      "origin": "Flickr (licence confirmed by Wikimedia Commons Flickr review)",
+      "originUrl": "https://www.flickr.com/photos/56006259@N06/14215728679/",
+      "changes": "Cropped to the central part of the field, which removed the dark edge of the microscope field."
+    },
+    {
+      "file": "img/q661-specimen.jpg",
+      "sha256": "02cf972c0471997f0e01db2be738c220b2519c7943893ad6d7a56d8067de50c1",
+      "bytes": 75001,
+      "width": 621,
+      "height": 512,
+      "group": "us-government",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "Armed Forces Institute of Pathology",
+      "commonsTitle": "File:Atrial myxoma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Atrial_myxoma.jpg",
+      "origin": "AFIP Atlas of Tumor Pathology, by way of the PEIR Digital Library (image 410014)",
+      "originUrl": null,
+      "changes": "Saved again without its embedded data; otherwise unchanged.",
+      "note": "The public-domain statement relied on is the one on Wikimedia Commons. The PEIR Digital Library says that the AFIP fascicles hold both United States Government work and copyrighted material used with permission, and that it tried to remove the copyrighted images from its library; this image was not checked against the fascicle itself. Of the pictures in this file it has the weakest provenance, and it is the first to replace if that statement is ever questioned."
+    },
+    {
+      "file": "img/q675-photomicrograph.jpg",
+      "sha256": "dc515466fc9292bac7efe8bf7508eb7731f1ec54db27fb7384aec206767a9694",
+      "bytes": 157232,
+      "width": 1000,
+      "height": 504,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, M.D.",
+      "commonsTitle": "File:Histopathology of fibroadenoma with variable gland compression.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_fibroadenoma_with_variable_gland_compression.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Cropped at the top edge to remove the ink that marks the margin; resized."
     }
   ]
 }

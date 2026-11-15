@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="380" viewBox="0 0 495 380" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="495" height="380" fill="#fff"/>
+<rect x="96" y="60" width="385" height="300" fill="#f1f1f1" stroke="#000" stroke-width="1.2"/>
+<text x="88" y="54" text-anchor="end" font-size="12">kb</text>
+<text x="88" y="123" text-anchor="end" font-size="12">9.4</text>
+<text x="88" y="170.7" text-anchor="end" font-size="12">6.6</text>
+<text x="88" y="225.4" text-anchor="end" font-size="12">4.4</text>
+<text x="88" y="312.9" text-anchor="end" font-size="12">2.3</text>
+<text x="146" y="37" text-anchor="middle" font-size="12">Size</text>
+<text x="146" y="52" text-anchor="middle" font-size="12">markers</text>
+<rect x="120" y="65" width="52" height="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="120" y="117.5" width="52" height="3" fill="#555" stroke="#000" stroke-width="0"/>
+<rect x="120" y="165.2" width="52" height="3" fill="#555" stroke="#000" stroke-width="0"/>
+<rect x="120" y="219.9" width="52" height="3" fill="#555" stroke="#000" stroke-width="0"/>
+<rect x="120" y="307.4" width="52" height="3" fill="#555" stroke="#000" stroke-width="0"/>
+<text x="241" y="52" text-anchor="middle" font-size="12">Father</text>
+<rect x="215" y="65" width="52" height="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="215" y="278.9" width="52" height="7" fill="#000" stroke="#000" stroke-width="0"/>
+<text x="336" y="52" text-anchor="middle" font-size="12">Mother</text>
+<rect x="310" y="65" width="52" height="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="310" y="278.9" width="52" height="7" fill="#000" stroke="#000" stroke-width="0"/>
+<rect x="310" y="256.7" width="52" height="7" fill="#000" stroke="#000" stroke-width="0"/>
+<text x="431" y="52" text-anchor="middle" font-size="12">Patient</text>
+<rect x="405" y="65" width="52" height="6" fill="#fff" stroke="#000" stroke-width="1"/>
+<rect x="405" y="169.5" width="52" height="20" fill="#2b2b2b" stroke="#000" stroke-width="0"/>
+</svg>

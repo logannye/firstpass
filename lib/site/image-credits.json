@@ -1,5 +1,5 @@
 {
-  "total": 35,
+  "total": 38,
   "cdc": {
     "count": 13,
     "library": "https://phil.cdc.gov/",
@@ -16,15 +16,16 @@
     ]
   },
   "usGovernment": {
-    "count": 3,
+    "count": 4,
     "agencies": [
+      "Armed Forces Institute of Pathology",
       "National Cancer Institute",
       "National Eye Institute, National Institutes of Health",
       "U.S. Department of Energy Human Genome Program"
     ]
   },
   "cc0": {
-    "count": 8,
+    "count": 9,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
@@ -97,6 +98,14 @@
       "licence": "CC BY 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
       "changes": "Cropped to remove a panel letter."
+    },
+    {
+      "title": "Sarcoptes scabiei - Scabies",
+      "author": "Michael Wunderli",
+      "sourceUrl": "https://www.flickr.com/photos/56006259@N06/14215728679/",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Cropped to the central part of the field, which removed the dark edge of the microscope field."
     },
     {
       "title": "Shingles Rash",
