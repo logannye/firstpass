@@ -121,11 +121,10 @@ change this list:
   billing, not a workflow file. Until it is settled, no workflow vouches for a
   pull request: run the suites locally and say so. The keep-awake job is not
   running either. "Logan, next" has the item.
-- **Alerts should not come from the GitHub watchdog.** Every five minutes, on a
-  private repository, is paid minutes. The uptime check can carry the billing
-  health check at no charge ([BILLING_WATCHDOG.md](BILLING_WATCHDOG.md)), so it
-  waits on the same step as the uptime check: the marketplace terms for
-  Checkly, under "Logan, next".
+- **Alerts come from Checkly, not the GitHub watchdog.** Every five minutes, on
+  a private repository, is paid minutes. Checkly's free plan carries the uptime
+  check and the billing health check instead, and has since that day
+  ([BILLING_WATCHDOG.md](BILLING_WATCHDOG.md#what-is-running-november-15-2026)).
 
 ## Decisions made
 
@@ -846,16 +845,33 @@ In pull request #23 unless a line says otherwise. Each was tested as described.
 - [x] **L · The domain's registrant email is verified** (read from Vercel
       on 2026-11-13). The registrar has to confirm it within 15 days of
       the purchase or switch the domain off, and it is confirmed.
+- [x] **L+C · An uptime check and a billing alert, from Checkly, at no
+      charge** (2026-11-15, on Logan's yes). Logan accepted the
+      marketplace terms himself. Claude added Checkly on its Hobby plan,
+      US$0.00 a month with no payment method required, and made four
+      checks through its API: the home page, the sample block, a
+      signed-out API route, and the billing health check. A failure that
+      survives one retry sends one email to `support@firstpassmd.com`,
+      and the recovery sends another. Logan ran the script that made the
+      health token, stored it in Checkly and in Vercel's production
+      environment without showing it, and redeployed production from the
+      same commit (21:41 UTC). Seen that day: a failure email at 21:02
+      UTC, before the token existed, and a recovery email at 21:48 UTC,
+      after the check's first run with it passed. Not seen: the alert
+      for a stalled worker or monitor, which has not been rehearsed on
+      production. What runs, the free plan's limits and how to change it:
+      [BILLING_WATCHDOG.md](BILLING_WATCHDOG.md#what-is-running-november-15-2026).
+- [x] **C · Mail from an outside sender reaches the support address**
+      (2026-11-15). Checkly's two alerts, sent from its own domain to
+      `support@firstpassmd.com`, were each in Logan's Gmail inbox within
+      two seconds, under the Updates tab and not in spam. They are a
+      service's notices, not a person's letter, which is still untried;
+      the forwarder and the filter are the same for both.
 
 ## Logan, next
 
 In the order that unblocks the most.
 
-- [ ] **L · Write to `support@firstpassmd.com` from any other account,
-      and see it arrive.** The filter is made ("Done"), and a letter from
-      an outside mailbox is the one thing not tried. Not from the same
-      Gmail address: Gmail keeps a forwarded copy of a message you sent
-      yourself out of the inbox.
 - [ ] **L · Open the dashboard on the live site, signed in.** It is what a
       student lands on after signing in, and nobody else can sign in to
       production. A new account is told to start with ten questions; the
@@ -863,15 +879,13 @@ In the order that unblocks the most.
 - [ ] **L · Then: what a phone gets.** The landing page no longer answers
       it as a question. What the product does today is under "Not
       infrastructure, but a visitor will notice".
-- [ ] **L · Accept the marketplace terms for Rollbar and for Checkly.**
-      Two commands in a terminal, from the project folder:
-      `vercel integration accept-terms rollbar` and
-      `vercel integration accept-terms checkly`. Vercel's tool takes that
-      step only from a person at a keyboard. Claude then provisions each
-      on a free plan named in the command, and wires it in. Since
-      November 15 the Checkly step also unblocks the billing alert: its
-      free plan can call the billing health check every five minutes
-      (`docs/BILLING_WATCHDOG.md`). Accepting the terms costs nothing.
+- [ ] **L · Accept the marketplace terms for Rollbar.** One command in a
+      terminal, from the project folder:
+      `vercel integration accept-terms rollbar`. Vercel's tool takes that
+      step only from a person at a keyboard. Claude then provisions it on
+      a free plan named in the command, and wires it in. Accepting the
+      terms costs nothing. The same step for Checkly was taken on
+      November 15 ("Done").
 - [ ] **L · GitHub's Actions billing, when you choose to. It costs what
       the account owes.** GitHub's Billing page shows a payment
       authorization that failed and Actions usage past what the free plan
@@ -995,15 +1009,16 @@ In the order that unblocks the most.
 - [ ] **C · Error tracking** on the server and in the browser, with the
       source maps uploaded and an alert to the support address. The content
       security policy gains the vendor's address when this lands.
-- [ ] **C · Uptime check** every few minutes on the home page, the sample
-      block and a signed-out API route, alerting by email.
 - [ ] **C · Vercel Web Analytics and Speed Insights.**
 - [ ] **C · Name each new vendor that touches personal data in the legal
       pages,** before it is handed any. `test/unit/legal.test.mjs` holds
       the pages to the code. The operator, the support address, Resend,
       ImprovMX and Google are there (pull request #43 for all but
-      Resend); the error tracker and the uptime check are the next two
-      to weigh.
+      Resend); the error tracker is the next to weigh. The uptime check
+      was weighed on November 15: Checkly is handed no student's data. It
+      asks for three public addresses and the billing health answer, and
+      it writes to the support address. Claude's reading is that it does
+      not need naming; the call is Logan's.
 - [ ] **L+C · Google Search Console and Bing Webmaster Tools.** Logan adds
       the property from his account; Claude places the verification record
       and submits the sitemap.
@@ -1115,7 +1130,8 @@ In the order that unblocks the most.
 - **The database is on Supabase's free tier:** it pauses after a week without
   activity (a daily GitHub job keeps it awake) and has no automatic backups.
 - **The tests run against the production database.**
-- **No error tracking, no uptime check, no analytics.**
+- **No error tracking and no analytics.** The uptime check and the billing
+  alert have run since November 15 ("Done").
 - **GitHub is on the free plan**, where a private repository cannot have a
   protected `main`. The repository has to stay private (`reference/`). The
   new workflow reports on every pull request, but nothing forces a merge to

@@ -23,14 +23,23 @@ requires whenever the consent version changes. To pause new purchases, set
 with complete coverage, the monitor was healthy and not paused, and the
 worker's cron had answered 200 each minute. No purchase existed: no mandate, no
 billing event, no cap job, no alert. One account had been created since the
-cutoff, and it had not started Checkout.
+cutoff, and it had not started Checkout. Read again at 21:46 UTC, after the
+rebuild described next: health, worker, monitor and cron the same, still no
+purchase, and the monitor's last pass made on the new build.
+
+**What watches it, since 21:41 UTC that day.** Checkly, on its free plan, asks
+`/api/billing/health` every 10 minutes. It emails `support@firstpassmd.com`
+when the answer stops being healthy, and again when it recovers. Production was
+rebuilt from the same commit at 21:41 UTC so the site would read the token that
+check sends; nothing else changed in that build.
+[BILLING_WATCHDOG.md](BILLING_WATCHDOG.md#what-is-running-november-15-2026) has
+what runs, what was seen, and how to change it.
 
 **What is not proven on production.** A completed purchase. The signed webhook
 for a real payment. A cap job and `cancel_at` on a real subscription. The
-signed-in purchase screen, which has been seen on a local build only. And
-nothing tells anyone when the worker or the monitor stalls: new purchases
-pause, as designed, and no message is sent
-([BILLING_WATCHDOG.md](BILLING_WATCHDOG.md)).
+signed-in purchase screen, which has been seen on a local build only. And the
+alert has been seen for one cause only, a refused token: a stalled worker or
+monitor has not been rehearsed on production.
 
 ### The paid test is the last step
 
@@ -68,7 +77,8 @@ is settled:
   recovery worker each write to the database every minute, which is activity of
   the kind that job exists to supply. Supabase's pause rule was not re-read.
 - Do not enable the billing watchdog workflow as written
-  ([BILLING_WATCHDOG.md](BILLING_WATCHDOG.md)).
+  ([BILLING_WATCHDOG.md](BILLING_WATCHDOG.md)). The alert runs from Checkly
+  instead, which needs no workflow.
 
 ## Preparation record
 
