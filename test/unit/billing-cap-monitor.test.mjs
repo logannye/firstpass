@@ -117,3 +117,34 @@ test('a bounded runtime timeout returns 503 without exposing credential or provi
     assert.deepEqual(await response.json(), { error: 'Billing monitor unavailable.' });
   } finally { if (old === undefined) delete process.env.CRON_SECRET; else process.env.CRON_SECRET = old; }
 });
+
+// Vercel's scheduler calls the deployment's own hostname, not the public
+// origin (observed in production on 2026-11-15). The real configuration check
+// runs here, so a host comparison in the route cannot pass by stand-in.
+test('the scheduler reaches the monitor on the deployment hostname, bound to the configured origin', async () => {
+  const { billingConfig } = await import('../../lib/billing/stripe.ts');
+  let seen = null;
+  const { GET } = loadTypeScript(new URL('../../app/api/billing/monitor/route.ts', import.meta.url), {
+    'node:crypto': { timingSafeEqual: (a,b) => a.equals(b) },
+    '@/lib/billing/runtime': { serviceConfigured: () => true },
+    '@/lib/billing/stripe': { billingConfig },
+    '@/lib/billing/monitor-runtime': { runBoundedCapMonitor: async (c) => { seen = c; return { passed: true, coverageComplete: true, inspected: 0 }; } },
+  });
+  const live = { CRON_SECRET: 'fixture-only-cron-secret', BILLING_PROVIDER_MODE: 'live', BILLING_INTEGRATION: 'managed_payments',
+    BILLING_ORIGIN: 'https://firstpassmd.com', STRIPE_SECRET_KEY: 'rk_live_fixture', STRIPE_ACCOUNT_ID: 'acct_fixture',
+    NODE_ENV: 'production', VERCEL_ENV: 'production' };
+  const old = Object.fromEntries(Object.keys(live).map(k => [k, process.env[k]]));
+  const call = () => GET(new Request('https://firstpass-abc123-team.vercel.app/api/billing/monitor',
+    { headers: { authorization: `Bearer ${live.CRON_SECRET}` } }));
+  try {
+    Object.assign(process.env, live);
+    const response = await call(); assert.equal(response.status, 200);
+    assert.equal(seen.origin, 'https://firstpassmd.com'); assert.equal(seen.mode, 'live');
+    // The environment checks still decide: a preview deployment, a test key
+    // or a foreign origin never reaches the monitor.
+    for (const delta of [{ VERCEL_ENV: 'preview' }, { STRIPE_SECRET_KEY: 'rk_test_fixture' }, { BILLING_ORIGIN: 'https://example.com' }, { BILLING_ORIGIN: '' }]) {
+      seen = null; Object.assign(process.env, live, delta);
+      assert.equal((await call()).status, 503, JSON.stringify(delta)); assert.equal(seen, null);
+    }
+  } finally { for (const [k, v] of Object.entries(old)) { if (v === undefined) delete process.env[k]; else process.env[k] = v; } }
+});
