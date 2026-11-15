@@ -5,6 +5,11 @@ import { NextResponse, type NextRequest } from 'next/server';
 const PROTECTED = ['/exam', '/api', '/dashboard', '/account'];
 
 export async function updateSession(request: NextRequest) {
+  // Machine probes have no interactive session. Only these exact GET routes
+  // bypass Auth; each handler checks its separate dedicated token before I/O.
+  if (request.method === 'GET' && ['/api/billing/monitor', '/api/billing/health'].includes(request.nextUrl.pathname)) {
+    return NextResponse.next({ request });
+  }
   let supabaseResponse = NextResponse.next({ request });
 
   const supabase = createServerClient(

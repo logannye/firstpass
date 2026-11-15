@@ -1114,6 +1114,50 @@ test('an exam day refused by the daily limit says so on the start screen', async
   assert.doesNotMatch(await page.innerText('#launcher .launchError'), /Check the connection/);
 });
 
+test('a free account sees the full-day explanation and pricing link before an exam starts', async () => {
+  await page.evaluate(() => {
+    S1.api.startExamSession = () => Promise.reject(Object.assign(new Error('plan required'), {
+      status: 402, body: { code: 'plan', pricing: '/pricing', pricingUrl: 'https://untrusted.example/' },
+    }));
+  });
+  await page.click('#beginExam');
+  await page.waitForSelector('#launcher .launchError a');
+  assert.match(await page.innerText('#launcher .launchError'), /all fourteen blocks and its report/);
+  assert.equal(await page.getAttribute('#launcher .launchError a', 'href'), '/pricing');
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  assert.equal(await page.isDisabled('#beginBlock'), false);
+  assert.equal(await page.$('#serverDown'), null);
+});
+
+test('a purchase pause keeps the exam access gate without a paid link to an unavailable pricing page', async () => {
+  await page.evaluate(() => {
+    S1.api.startExamSession = () => Promise.reject(Object.assign(new Error('plan required'), {
+      status: 402, body: { code: 'plan', pricingUrl: 'https://untrusted.example/' },
+    }));
+  });
+  await page.click('#beginExam');
+  await page.waitForSelector('#launcher .launchError');
+  assert.match(await page.innerText('#launcher .launchError'), /New purchases are paused/);
+  assert.equal(await page.$('#launcher .launchError a'), null);
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  assert.equal(await page.isDisabled('#beginBlock'), false);
+});
+
+test('a spent weekly allowance gives a restart time and leaves the study controls available', async () => {
+  await page.evaluate(() => {
+    S1.api.createBlock = () => Promise.reject(Object.assign(new Error('weekly allowance'), {
+      status: 429, body: { code: 'weekly_allowance', retryAt: '2030-01-04T15:45:00.000Z' },
+    }));
+  });
+  await page.click('#beginBlock');
+  await page.waitForSelector('#launcher .launchError');
+  assert.match(await page.innerText('#launcher .launchError'), /used this week's study allowance/);
+  assert.match(await page.innerText('#launcher .launchError'), /start again after/);
+  assert.doesNotMatch(await page.innerText('#launcher .launchError'), /24 hours|connection/);
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  assert.equal(await page.isDisabled('#beginBlock'), false);
+});
+
 test('a study block that fails for any other reason is still reported as an unreachable server', async () => {
   await page.evaluate(() => {
     S1.api.createBlock = () => { const e = new Error('POST /api/block -> 500'); e.status = 500; e.body = null; return Promise.reject(e); };

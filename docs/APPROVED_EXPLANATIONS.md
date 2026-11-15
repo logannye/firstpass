@@ -1,0 +1,80 @@
+# Approved explanation content
+
+This branch supplies private storage, validation, and completed-answer display.
+It supplies **no medical explanation content**. The version-1 manifest at
+`data/approved-explanations.json` is intentionally empty: coverage is 0/604.
+On November 14 the owner confirmed completed reviews and explicitly deferred
+explanation content without making completeness or documentary review details a
+launch prerequisite. The 604-question bank and paused expansion batch are unchanged.
+No missing text is claimed approved, and this plumbing does not establish complete
+explanations. The instructions below apply if content import resumes later.
+
+Each manifest entry must contain `id`, `status: "approved"`, `questionHash`,
+`text`, `reviewedBy`, `reviewedAt` (UTC ISO timestamp, `YYYY-MM-DDTHH:mm:ssZ`
+or `YYYY-MM-DDTHH:mm:ss.sssZ`), and `source` (the review's
+document/version reference). These audit assertions must come from the actual
+review, not inferred review dates or generated placeholders. Text is plain text,
+with blank lines separating paragraphs, at most 20,000 characters. No HTML is
+executed. Only text, never reviewer/source metadata, reaches a completed-answer view.
+
+Compute `questionHash(question)` from `lib/exam/explanations.ts` against the exact
+bank question that was reviewed. It is SHA-256 of canonical JSON with sorted
+object keys and preserved array order, containing `id`, `stem`, `answer`,
+`options`, `stemBlocks`, `optionHeaders`, and `media`. Missing optional fields
+normalize to null. Database snake_case and source camelCase fields normalize to
+the same revision. A stem, option/order, answer, structured figure, or media-reference
+change invalidates the stored explanation at runtime and makes import fail.
+Media references bind filenames and their metadata, not image/audio file bytes:
+when changing an exhibit, use a new filename and obtain review for the changed
+question. Do not overwrite an existing reviewed exhibit under the same name.
+
+Validate locally without database access:
+
+```sh
+node tools/approved-explanations.mjs
+node tools/approved-explanations.mjs --require-complete
+```
+
+The first command reports approved/missing counts. The second is an optional
+content-completeness check and fails until every bank question has approved text;
+it is not a paid-launch, runtime, or CI gate. Unknown
+IDs, duplicates, stale revisions, missing audit information, and draft content
+are rejected before seed requests. The checker cannot independently establish
+that a human review occurred. Future imported entries must retain their actual
+source and review assertions; this import contract does not reinstate a launch
+requirement to supply review records or content.
+
+After review and the normal migration/deployment approval, apply migration
+`20261114130000_approved_explanations.sql` **before** deploying this code or seeding
+content. It adds only a nullable private `items.explanation` JSONB column, without
+granting browser access or adding RLS policies. Run the existing seed workflow;
+`tools/seed-items.mjs` accepts `--explanations <file>` alongside `--bank` and
+`--record`. The manifest is authoritative for live items: omitted entries seed
+null, deliberately withdrawing their explanations. Retired rows stay in place.
+Do not run the empty manifest against a database with reviewed content unless
+that withdrawal is intended. No production seed or migration is part of this PR.
+
+Study Mode adds verified text to the existing answer-key response only after
+the owned block is durably ended. Its panel escapes the text. Exam Mode's block
+end remains key-free. The separate `/dashboard/exam-days/[id]/review` page requires
+fresh authentication, ownership of the parent day, and a terminal normalized
+day; it includes only owned ended blocks, with chosen/correct option wording
+and available explanations. It excludes abandoned/unopened blocks. It does not
+reopen questions or rebuild their rich exhibit renderer. The existing report
+remains totals-only, with a link to this separate review. Earned review is not
+conditional on a new purchase or the billing offer switch.
+
+Review renders the current stored question revision and answer key, matching
+the existing grading contract; it does not reconstruct the question text as it
+was at the time of the attempt. An explanation appears only when its approved
+hash matches that current revision. Historical question snapshots are outside
+this change.
+
+Integration: this branch is based on correctness PR #62 at `250c430`; preserve
+its retriable Study grading and atomic cutoff fixes. Migration 130000 sorts after
+billing's 120000 and changes no billing objects. Likely overlapping files when
+stacking later work are the Study `/end` route, `js/modals.js`, the report page,
+and the privacy page's data-use list. Preserve both authentication/terminal guards
+and the active-item whitelist. The private manifest must never become an allowed
+exam/sample asset or a client import. No credentials, provider configuration,
+question generation, or batch-5 resumption belongs in this change.

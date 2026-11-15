@@ -1,3 +1,4 @@
+import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
 import Link from 'next/link';
 import { DayRuler } from '@/components/site/Charts';
 import { GuidePage, guideRow, guideTable, guideTd, guideTh, type GuideSection } from '@/components/site/Guide';
@@ -228,6 +229,7 @@ const sections: GuideSection[] = [
           report. Run it once on a free day and you will know how long eight hours feels, when you want to
           eat, and how you like to spend your breaks.{' '}
           <Link href="/signup">An account is free</Link>.
+          {billingOffersLive() && <> Full exam days require <Link href="/pricing">full access</Link>.</>}
         </p>
         <h3>The exam&rsquo;s own practice materials</h3>
         <p>
@@ -254,7 +256,11 @@ export default function TestDayGuide() {
       sections={sections}
       close={{
         title: 'By test day, you will have done this before.',
-        text: 'Start with the sample block: five questions, no account. Then create a free account and run a full block, or the whole day.',
+        text: billingLive()
+          ? (billingOffersLive()
+            ? 'Start with the sample block: five questions, no account. Create a free account for study blocks, or choose full access for the whole day.'
+            : 'Start with the sample block: five questions, no account. Create a free account for study blocks. New purchases of full access are paused.')
+          : 'Start with the sample block: five questions, no account. Then create a free account and run a full block, or the whole day.',
       }}
     />
   );

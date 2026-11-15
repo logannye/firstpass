@@ -464,6 +464,25 @@ after five idle minutes (with a 30-second warning) or by leaving the window.
 Local interaction state persists to `localStorage`; exam phase and timing are
 server-authoritative and restored on reload.
 
+Exam answers and marks are sent immediately, with writes to each question
+kept in order. The server accepts them only before the earlier block/day
+deadline, measured by the database clock after its session and block locks
+are acquired. A final snapshot received after that cutoff closes the block
+without changing the answers already saved. There is no late-delivery grace
+period: an edit sent before zero but received after it, including a browser
+draft saved while offline, does not enter the exam-day score. Study Mode
+keeps its coalesced writes and final-snapshot behavior.
+
+If a Study block ends but its grading data cannot be read, the endpoint
+returns a retriable 503 instead of a zero score. The ended block stays sealed;
+retrying retrieves its score without accepting a second response snapshot.
+
+`test/database/exam-deadline.test.mjs` exercises the cutoff, lock waiting,
+idempotency and day-truncated legacy recovery against disposable PostgreSQL.
+The `database` workflow runs it without any production credentials. The
+migration `20261114010000_exam_final_answer_cutoff.sql` must be applied before
+the new exam cutoff is active; a code deployment alone does not change SQL.
+
 ## The public sample block
 
 `/sample` serves the exam shell to a visitor with no account: `sample.html`,

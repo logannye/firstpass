@@ -1,11 +1,12 @@
 'use server';
 
-import { cookies } from 'next/headers';
+import { cookies, headers } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
+import { prepareBillingDeletion } from '@/lib/billing/stripe-deletion';
 
-export type DeleteState = { error?: 'mismatch' | 'failed' };
+export type DeleteState = { error?: 'mismatch' | 'failed' | 'billing' };
 
 // Deletes the signed-in account, for good.
 //
@@ -26,7 +27,13 @@ export async function deleteAccount(_prev: DeleteState, formData: FormData): Pro
   const typed = String(formData.get('confirm') ?? '').trim().toLowerCase();
   if (!user.email || typed !== user.email.toLowerCase()) return { error: 'mismatch' };
 
-  const { error } = await serviceClient().auth.admin.deleteUser(user.id);
+  const db = serviceClient();
+  try {
+    const requestHeaders = await headers();
+    await prepareBillingDeletion(db, user.id, requestHeaders.get('origin') ?? '');
+  } catch { return { error: 'billing' }; }
+
+  const { error } = await db.auth.admin.deleteUser(user.id);
   if (error) return { error: 'failed' };
 
   // The account is gone, so the session cookie now names nobody. Sign-out

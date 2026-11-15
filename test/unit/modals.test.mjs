@@ -44,6 +44,14 @@ test('an unanswered block ends as incomplete', () => {
   assert.equal(modals.endBlockKind(), 'incomplete');
 });
 
+test('approved explanation text is escaped rather than executed in the completed Study panel', () => {
+  const html = modals.answerKeyMarkup([{ answer: 'B', chosen: 'A', correct: false,
+    explanation: '<img src=x onerror=alert(1)>\n\nFixture paragraph' }]);
+  assert.ok(html.includes('&lt;img src=x onerror=alert(1)&gt;'));
+  assert.ok(html.includes('Fixture paragraph'));
+  assert.doesNotMatch(html, /<img|<script/);
+});
+
 test('a fully answered block ends as complete', () => {
   state.setAnswer('q1', 'A');
   state.setAnswer('q2', 'B');

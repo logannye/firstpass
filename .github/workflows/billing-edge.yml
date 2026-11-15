@@ -1,0 +1,37 @@
+name: billing edge runtime
+
+on:
+  pull_request:
+    paths:
+      - lib/billing/**
+      - supabase/functions/billing-cap-recovery/**
+      - test/unit/billing-cap-*.test.mjs
+      - test/unit/billing-fixtures.mjs
+      - test/unit/billing-events-fixtures.mjs
+      - .github/workflows/billing-edge.yml
+  push:
+    branches: [main]
+    paths:
+      - lib/billing/**
+      - supabase/functions/billing-cap-recovery/**
+      - test/unit/billing-cap-*.test.mjs
+      - test/unit/billing-fixtures.mjs
+      - test/unit/billing-events-fixtures.mjs
+      - .github/workflows/billing-edge.yml
+
+permissions:
+  contents: read
+
+jobs:
+  deno:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Check pinned Edge dependency graph
+        run: npm exec --yes --package deno@2.9.6 -- deno check --frozen --config supabase/functions/billing-cap-recovery/deno.json supabase/functions/billing-cap-recovery/index.ts
+      - name: Recovery and authorization fixtures with network denied
+        run: npm exec --yes --package deno@2.9.6 -- deno test --frozen --config supabase/functions/billing-cap-recovery/deno.json --allow-read --allow-env test/unit/billing-cap-worker.test.mjs test/unit/billing-cap-recovery.test.mjs

@@ -9,6 +9,9 @@ import {
   type ExamSessionRow,
 } from '@/lib/exam/session';
 import { allowanceFor, limitRefusal } from '@/lib/exam/limits';
+import { accessFor, weeklyFor } from '@/lib/billing/membership';
+import { billingLive } from '@/lib/billing/runtime';
+import { startDecision } from '@/lib/billing/start-decision';
 
 const SIZES = [10, 20, 30, 40];
 
@@ -236,6 +239,23 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: 'bad size' }, { status: 400 });
   }
 
+  // Only new study blocks use the weekly allowance; all resume paths and
+  // every block of an already-started exam day return above this point.
+  let requireWeeklyAllowance = false;
+  try {
+    const live = billingLive();
+    const now = Date.now();
+    const access = await accessFor(db, user.id, now, live);
+    requireWeeklyAllowance = live && !access.full;
+    const weekly = live && !access.full ? await weeklyFor(db, user.id, now) : undefined;
+    const decision = startDecision({ live, mode: 'study', full: access.full, resuming: false, weekly, now });
+    if (!decision.allowed) {
+      return NextResponse.json(decision.body, { status: decision.status, headers: decision.headers });
+    }
+  } catch {
+    return NextResponse.json({ error: 'could not check your plan; try again' }, { status: 503 });
+  }
+
   // Only a NEW study block is counted against the daily limit. Resuming one
   // returned above, and a block inside an exam day is never refused: a day
   // that was allowed to start is allowed to finish (lib/exam/limits.ts).
@@ -253,14 +273,37 @@ export async function POST(request: Request) {
   const chosen = planBlock(bank, size);
   const seconds = blockSeconds(size);
 
-  const { data: inserted, error: insErr } = await db
-    .from('blocks')
-    .insert({ user_id: user.id, size, seconds, item_ids: chosen.map((q: any) => q.id) })
-    .select('id')
-    .single();
+  let inserted: { id: string } | null;
+  let insErr: any;
+  if (requireWeeklyAllowance) {
+    // Recheck and insert together: another request may have consumed the
+    // allowance while this request planned its items, even if then abandoned.
+    const result = await db.rpc('create_study_block_atomic', {
+      p_user_id: user.id, p_size: size, p_seconds: seconds,
+      p_item_ids: chosen.map((q: any) => q.id),
+    });
+    if (!result.error && result.data?.allowed === false) {
+      const decision = startDecision({
+        live: true, mode: 'study', full: false, resuming: false,
+        weekly: { allowed: false, served: result.data.served, left: 0, retryAt: result.data.retryAt },
+      });
+      if (!decision.allowed) {
+        return NextResponse.json(decision.body, { status: decision.status, headers: decision.headers });
+      }
+    }
+    inserted = result.data?.allowed === true ? result.data.block : null;
+    insErr = result.error ?? (!inserted?.id ? { message: 'missing study block' } : null);
+  } else {
+    // Billing-off and full-access accounts do not depend on the new RPC.
+    const result = await db.from('blocks')
+      .insert({ user_id: user.id, size, seconds, item_ids: chosen.map((q: any) => q.id) })
+      .select('id').single();
+    inserted = result.data;
+    insErr = result.error;
+  }
 
-  if (insErr) {
-    if (insErr.code === 'P0001') {
+  if (insErr || !inserted) {
+    if (insErr?.code === 'P0001') {
       return NextResponse.json({ error: 'finish or abandon the active Exam Mode session first' }, { status: 409 });
     }
     return NextResponse.json({ error: 'could not start block' }, { status: 500 });

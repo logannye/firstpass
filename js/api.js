@@ -5,11 +5,12 @@
   // through here, which is what makes the network surface auditable by eye and
   // stubbable in test/launcher-flow.test.mjs and test/pixel.test.mjs.
   //
-  // localStorage remains the PRIMARY write path (js/state.js). This is a sync
-  // target: the UI never waits on it, and a dropped connection does not
-  // interrupt a block.
+  // Local edits persist in localStorage (js/state.js), and the UI does not
+  // wait for the network. Exam reporting counts only answers the server
+  // accepts before its cutoff; a browser draft is not an acknowledgement.
 
   var pending = {};   // "blockId|itemId" -> accumulated patch
+  var inFlight = {}; // one write at a time per item, in the order it was edited
   var timer = null;
   var DEBOUNCE_MS = 2000;
   var REQUEST_TIMING_KEY = "__s1RequestTiming";
@@ -99,9 +100,9 @@
     });
   }
 
-  // Coalesce: answering, re-answering and then marking the same item is ONE
-  // write, not three. Without this, every strikeout click is a request.
-  function syncResponse(blockId, itemId, patch) {
+  // Study Mode coalesces edits. Exam Mode sends them now: its server cutoff
+  // cannot accept a final snapshot after expiry to rescue a two-second delay.
+  function syncResponse(blockId, itemId, patch, immediate) {
     var key = blockId + "|" + itemId;
     var merged = { blockId: blockId, itemId: itemId };
     var prev = pending[key];
@@ -110,6 +111,7 @@
     for (k in patch) if (Object.prototype.hasOwnProperty.call(patch, k)) merged[k] = patch[k];
     pending[key] = merged;
 
+    if (immediate) return flush();
     if (timer) return;
     timer = root.setTimeout(function () { flush(); }, DEBOUNCE_MS);
   }
@@ -124,23 +126,32 @@
     pending[key] = merged;
   }
 
+  function sendPending(key) {
+    // Read the latest pending patch after the earlier request finishes. This
+    // also merges any failed earlier fields with the student's newer edit.
+    if (inFlight[key]) return inFlight[key].then(function () { return sendPending(key); });
+    var p = pending[key];
+    if (!p) return Promise.resolve();
+    delete pending[key];
+    var body = { itemId: p.itemId };
+    if ("chosen" in p) body.chosen = p.chosen;
+    if ("marked" in p) body.marked = p.marked;
+    var job = request("/api/block/" + p.blockId + "/response", "PATCH", body)
+      .catch(function () { requeue(key, p); return null; })
+      .then(function () {
+        if (inFlight[key] === job) delete inFlight[key];
+      });
+    inFlight[key] = job;
+    return job;
+  }
+
   function flush() {
     if (timer) { root.clearTimeout(timer); timer = null; }
     var keys = Object.keys(pending);
-    if (!keys.length) return Promise.resolve();
-
-    var jobs = keys.map(function (key) {
-      var p = pending[key];
-      delete pending[key];
-      var body = { itemId: p.itemId };
-      if ("chosen" in p) body.chosen = p.chosen;
-      if ("marked" in p) body.marked = p.marked;
-      // A sync failure must never break a block. The write already landed in
-      // localStorage; losing the server copy is recoverable, an exception
-      // thrown into an event handler is not.
-      return request("/api/block/" + p.blockId + "/response", "PATCH", body)
-        .catch(function () { requeue(key, p); return null; });
+    Object.keys(inFlight).forEach(function (key) {
+      if (keys.indexOf(key) < 0) keys.push(key);
     });
+    var jobs = keys.map(sendPending);
     return Promise.all(jobs).then(function () { return undefined; });
   }
 

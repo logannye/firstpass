@@ -1,3 +1,5 @@
+import { billingOffersLive } from '../billing/runtime.ts';
+
 // The one address the site is published at. robots.txt, the sitemap, each
 // page's canonical link and the address of the social card are all built from
 // it, so they cannot disagree about which host is the real one.
@@ -23,9 +25,15 @@ export const SITE_URL = siteUrl();
 // the two lists together. The sign-in and sign-up pages are here on purpose:
 // someone who searches for "firstpass sign in" should land on the form. The
 // two guides (lib/site/guides.ts) are the pages written to be found.
-export const INDEXED_PATHS = [
+const BASE_INDEXED_PATHS = [
   '/', '/step-1-exam-screen', '/step-1-test-day', '/signup', '/login', '/privacy', '/terms', '/credits',
 ] as const;
+
+export function indexedPaths(live: boolean): readonly string[] {
+  return live ? [...BASE_INDEXED_PATHS, '/pricing'] : BASE_INDEXED_PATHS;
+}
+
+export const INDEXED_PATHS = indexedPaths(billingOffersLive());
 
 // Where a crawler has no business: everything behind sign-in, the API, and
 // the links emailed to one person.

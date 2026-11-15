@@ -26,11 +26,89 @@ Tick an item when it is done and checked, not when it is started.
 or a decision), **C** is Claude (code or configuration, shipped by pull
 request).
 
+## Paid-launch update: November 14, 2026
+
+This document began as the free launch checklist. Its older observations below
+are dated evidence, not a current assertion that billing is unbuilt. The owner
+has now authorized completing launch blockers, end-to-end testing, and production
+enablement once ready. That authorization does not establish that a readiness
+gate has passed. [BILLING.md](BILLING.md) is the current billing runbook;
+[SANDBOX_RESULTS.md](SANDBOX_RESULTS.md) records actual provider evidence.
+
+Read-only checks on November 14 found the live deployment Ready, production
+billing variables absent, and production migrations applied through
+`20261113000000`. The canonical address is **https://firstpassmd.com**; `www`
+redirects to it. Callback and webhook configuration must use the apex, including
+`https://firstpassmd.com/billing/events`. PRs #60–64 were still open, with checks
+passing on their recorded heads. Recheck those states before release.
+
+A later November 14 setup check observed the correct Stripe live account connected
+and the Managed Payments setup steps marked Complete. A read-only API check using
+the separately saved restricted live key then verified the same account, charges
+and payouts enabled, details submitted, and active card-payment capability. The
+credential remains in a private ignored local file; it has not been deployed.
+The separate sandbox application key subsequently passed unattended active-account
+deletion and protective cancellation, with no approval requests. The live runtime
+and hosted operation remain separate checks. On November 14, the owner confirmed
+physician, renewal/refund legal, and name-clearance reviews complete, then explicitly
+removed review-documentation and explanation-completeness prerequisites from launch.
+Review dates, scope records, and reviewed-version documentation are not further
+launch gates. Explanation storage and protected completed-answer display are
+implemented, but coverage remains 0 of 604 questions. Content is deferred; this
+records no approval of missing text and makes no claim of complete explanations.
+The optional `node tools/approved-explanations.mjs --require-complete` check still
+reports 604 missing when assessing future content completeness. Follow
+[APPROVED_EXPLANATIONS.md](APPROVED_EXPLANATIONS.md) if content work resumes;
+do not restart the paused question-bank batch.
+
+The remaining payment scenarios, runtime approval policy, hosted webhook,
+monitoring/reconciliation, and initial-cap recovery must be completed or explicitly
+resolved in the release decision. Link's order-management UI cannot be fully
+rehearsed with sandbox purchases; Stripe documents that those purchases do not
+appear there. A bounded live pilot, if selected, needs its own controlled scope
+and cannot be labeled a completed sandbox test.
+
+The independent recovery worker, provider-read monitor, and database purchase
+circuit breaker are now implemented for review. Their cron/runtime configuration
+has not been deployed. Migration `20261114110000` denies new purchases unless both
+services have fresh, complete, healthy evidence; it preserves existing access and
+servicing. Migration `20261114120000` additionally keeps admission paused for
+unacknowledged incidents even after automatic cancellation succeeds. The preserved
+sandbox incident correctly blocked new purchases; scoped operator review followed
+by fresh worker and monitor passes restored health without changing earned access.
+Hosted delivery, live runtime verification, and capacity rehearsal remain open.
+The combined release now prepares a separate read-only health endpoint and a
+default-disabled GitHub/Resend watchdog. The owner confirmed
+`support@firstpassmd.com` as the recipient and directed proceeding without alert
+setup for now. Sending credentials, notification activation, and mailbox-receipt
+rehearsal are deferred, not launch blockers or passed checks. No email has been
+sent. This deferral does not waive independent worker/monitor health, durable
+incident records, scoped incident review, or failure-closed purchase admission. See
+[BILLING_MONITOR.md](BILLING_MONITOR.md), [BILLING_INCIDENTS.md](BILLING_INCIDENTS.md),
+and [BILLING_WATCHDOG.md](BILLING_WATCHDOG.md).
+
+Production migration and merge order, founding-cohort handling, and final
+activation checks are recorded in [BILLING.md](BILLING.md#production-release-sequence).
+The final combined revision must pass its checks. Older requests here for another
+merge/deploy confirmation do not override the owner's current authorization.
+
+### Subsequent production preparation checkpoint
+
+On November 14, after the read-only observations above, all 13 pending production
+migrations were applied through `20261114130000`. Schema-health checks passed;
+25 users, 604 items and 95 responses were preserved. The database was bound to
+live Stripe account `acct_1UbmYHLMBey7RgXS` at
+`2026-11-14T23:40:47.88167Z`. No launch cutoff, memberships or cap jobs existed at
+that checkpoint, and purchases remained off. A fresh private pre-deployment data
+backup was saved separately from the earlier validated restore checkpoint; no
+claim of byte-identical dump files is made. Hosted runtime/webhook/worker/monitor
+configuration and verification remain separate work, not established by migrations.
+
 ## Decisions made
 
 - **The address is `firstpassmd.com`**, bought through Vercel on 2026-11-12.
-- **Free at launch.** Paid accounts come later; nothing about charging is
-  built now (see "Later: charging").
+- **The initial launch was free.** Paid billing was not built at the November 12
+  decision. The November 14 update above records the current implementation and gates.
 - **The stack stays:** Vercel for hosting, Supabase for the database and
   sign-in, GitHub for the code.
 - **Resend delivers the email** (decided 2026-11-12, over moving to the Pro
@@ -1013,14 +1091,14 @@ In the order that unblocks the most.
   thing to add when the table grows. Read in the code and the migrations on
   2026-11-13, not measured.
 
-## Later: charging
+## Paid charging after the free launch
 
-Not for launch. When it comes: a Stripe account (L), checkout with a billing
-page and the webhook that grants and removes access (C), a pricing section
-and a statement of what stays free, and refund and cancellation terms. The
-site says "Free" in several places (the sign-up panel on the landing page,
-the sign-up page, the search description, and the end of both guides);
-every one of them has to be read again that day. `docs/POSITIONING.md` lists the rule.
+The original November 12 checklist deferred billing. It is now implemented in
+review branches, with real sandbox evidence and unresolved release gates. Use
+[BILLING.md](BILLING.md), not this historical section, to determine current
+readiness. Public copy changes with the server's offer and servicing controls;
+`docs/POSITIONING.md` records the wording contract. All pages must be checked on
+the final deployed revision before paid activation.
 
 ## Later: fewer steps to an account
 
@@ -1067,7 +1145,8 @@ back on (see "Once the vendor accounts exist").
 - A study block's score and answer key are shown once, when the block
   ends, and are not kept. The dashboard shows nothing about past study
   blocks.
-- The bank is a little more than one exam day and has no explanations. Its
-  blind readers are automated. Logan, a physician, reads the questions
-  himself; since 2026-11-14 that reading is his own and no batch waits for
-  it to ship.
+- The bank is a little more than one exam day. Its blind readers are
+  automated. Logan, a physician, reads the questions himself; since
+  2026-11-14 that reading is his own and no batch waits for it to ship.
+  Explanations can be shown after a finished block or day, but no approved
+  explanation text exists yet for any question.

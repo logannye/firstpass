@@ -1,0 +1,31 @@
+import { LEGAL } from './legal.ts';
+
+export function signupLead(live: boolean): string {
+  return live ? 'Free to start. No card needed.' : 'Free. No card needed.';
+}
+
+export function priceSentence(): string {
+  const ordinal = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'][LEGAL.payments.paymentsToCap - 1];
+  if (!ordinal) throw new Error('The payment cap needs a written ordinal.');
+  return `US$${LEGAL.payments.priceUsd} a month, including tax. The ${ordinal} payment is the last.`;
+}
+
+export function currencyDisclosure(): string {
+  return 'Stripe may offer payment in another currency. If you choose it, Stripe converts the US-dollar price and includes a conversion fee in its exchange rate. Review the currency, exchange rate and amount at checkout. The US-dollar limit is not a fixed total in another currency.';
+}
+
+export function accessSentence(): string {
+  return `After it you have full access for ${LEGAL.payments.paidUpDays} days from that payment, with no further automatic payments.`;
+}
+
+export function searchDescription(live: boolean): string {
+  return live
+    ? 'Rehearse USMLE Step 1 exactly as on test day: the same screen, tools, clock and eight-hour schedule. Practice until it feels familiar. Free to start.'
+    : 'Rehearse USMLE Step 1 exactly as you will take it: the same screen, tools, clock and eight-hour schedule. Practice until test day is just another block. Free.';
+}
+
+export function paidTermsIntroduction(offersLive: boolean, servicing: boolean): string {
+  if (offersLive) return 'These terms apply when you buy full access.';
+  if (servicing) return 'New purchases are paused. These terms continue to apply to purchases already made. You can still manage or stop payments from your dashboard.';
+  return 'No paid plan is offered yet. Everything on firstpass is free today, and nothing in this section applies until a paid plan is on sale. When one is, these are its terms.';
+}

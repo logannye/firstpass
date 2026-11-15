@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "arial",
+        "files": [
+          "app/globals.css"
+        ],
+        "createdAt": "2026-11-14T19:18:46.004Z",
+        "reason": "Agent review: app/globals.css lines 50-54 explicitly preserve the exam preview's own system fonts; Arial at lines 60 and 82 belongs to that intentional replica, not the site's Spectral/Public Sans typography. The file is unchanged from the legal PR base."
+      }
+    ]
+  }
+}

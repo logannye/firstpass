@@ -285,3 +285,18 @@ they are for, and firstpass by its one job.
 
 The one-sentence answer to "how is this different": *the others teach you
 the medicine; firstpass makes the exam itself familiar.*
+
+## Paid plans behind the switch
+
+Until `BILLING_LIVE=1` and the valid `BILLING_LAUNCH_AT` instant has arrived, the
+site's existing free wording stays and `/pricing` returns a not-found page. Existing
+customers retain billing management when servicing is configured. Prospective
+terms and privacy disclosure are the explicit exception. With the switch on,
+account creation says "Free to start. No card needed." and the guides identify
+full exam days as part of full access. The search description also ends with
+"Free to start." and stays under 160 characters.
+
+The price is $15 a month, including tax. The fourth payment is the last automatic
+payment in that purchase. It grants exactly 730 days from that payment. A student may explicitly
+buy a new cycle after capped access expires; nothing renews into another cycle
+automatically. Payments during a pause remain part of the same purchase.

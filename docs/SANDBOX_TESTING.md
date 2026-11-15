@@ -1,0 +1,311 @@
+# Stripe sandbox evidence
+
+This is the test procedure and coverage matrix. Completed observations and their
+limits are recorded in [SANDBOX_RESULTS.md](SANDBOX_RESULTS.md) and the
+[additional revision-labeled rehearsals](SANDBOX_E2E_2026_11_14.md); listing a scenario
+here does not mean its real provider flow passed. Do not use production database credentials, live payment methods, or a live
+Checkout purchase. No email or provider write is performed by reading this plan.
+Use only the authorized FirstPass sandbox and isolated test database.
+
+## Launch-cutoff requirement for the next rehearsal
+
+The founding-access migration adds a required immutable launch instant. After
+migration100 is applied to the disposable sandbox, configure a future cutoff
+through `configure_billing_launch`, set matching `BILLING_LAUNCH_AT`, and wait
+until it has elapsed before creating new payment-test accounts. Accounts created
+before that cutoff receive their fixed founding year and cannot purchase during
+it. Missing/future launch configuration leaves practice free and blocks Checkout.
+
+Do not apply the migration or set the shared sandbox's date while an older built
+server is still being used for a recorded rehearsal. The earlier provider results
+remain evidence for their recorded revision. Use fresh post-cutoff accounts for
+the new revision; advancing a Stripe test clock does not advance app/database time.
+No production launch date has been configured by the migration or local tests.
+The recorded `820862e` outage rehearsal has now applied migrations 090–110 and
+configured the cutoff in the isolated local database, then used a fresh post-cutoff
+account. Do not reset that evidence or reuse a pre-cutoff account as a paid-cohort test.
+
+## Evidence by revision
+
+The first table preserves the earlier checkpoint in `SANDBOX_RESULTS.md`; its
+validation counts and production-state statement are historical, not the current
+release verdict. The newer observations below and the coverage matrix identify
+their separate revisions.
+
+| Check | Recorded state |
+| --- | --- |
+| Official Stripe plugin / planner | Connected to the sandbox; planner reviewed against the finite purchase |
+| Object identities and test date | Centralized in the [results and redacted manifest](SANDBOX_RESULTS.md) |
+| First purchase | Real browser checkout on a built local server passed; FirstPass showed one paid month and three payments remaining |
+| Webhooks | Real signed Stripe CLI deliveries with API `2026-10-28.endive` reached the local application |
+| Tax-inclusive total | Each recorded invoice was $15.00 including $1.43 tax for the synthetic Washington state address |
+| Four-payment cap | Ordinary test-clock run: four paid invoices totaling $60, canceled subscription, no fifth invoice |
+| Access after payment four | Entitlement evaluated at test-clock time lasts exactly 730 days from payment four; future dashboard rendering was not observed |
+| Reconciliation | Dry run and apply passed; apply left four ledger invoice identities; exact snapshot counts are in the results |
+| Portal | Reactivation control removed; invoice history and payment-method controls remain. The browser verified the access-after-payments headline and no active-subscription row after cancellation |
+| Cap-removal rehearsal | Second paid subscription: signed event persisted the violation alert; exact owner-approved cancellation completed and retained earned access. Autonomous cancellation was approval-gated and remains a production blocker |
+| Local database | Isolated Supabase with loopback ports; fake account authentication passed; no production data |
+| Managed Payments compatibility | `custom_text` was rejected; Stripe terms collection required a Dashboard account Terms URL. FirstPass records its own finite mandate before Checkout |
+| Earlier local validation | 873 unit tests, 48 SQL tests, and build (exit 0) passed at the earlier checkpoint; see its recorded revision in SANDBOX_RESULTS.md |
+| Recorded checkpoint preflight | Not passed: 11 pass, one fail (public webhook endpoint absent), eight manual. Signed local CLI webhook delivery is separately proven |
+| Production at that checkpoint | No production write, migration, deployment, or live charge was performed during that checkpoint |
+
+Subsequent evidence is recorded in
+[SANDBOX_E2E_2026_11_14.md](SANDBOX_E2E_2026_11_14.md):
+
+- On the `3549471` local build, initial decline and SCA, off-session SCA recovery,
+  renewal decline/recovery, a deliberate subscription-default card update, an
+  automatic third USD 15 payment, and the dispute ledger transition passed.
+  These results do not prove post-cutoff account admission on a newer build.
+- On `820862e`, a fresh post-cutoff account paid while both Next and the Stripe
+  CLI listener were stopped. Standalone recovery installed the original finite
+  cap and reconciled exactly one paid invoice; an independent monitor and a
+  second recovery pass verified health and idempotence. Scheduled hosted Edge
+  recovery, hosted Vercel monitoring, capacity, and Stripe API outage tests remain open.
+- The latest first-party stop initially returned HTTP 503 while Stripe's active
+  rule for subscription cancellation by an agent key awaited owner review.
+  After the owner approved the exact test subscription, the approval succeeded,
+  the subscription was canceled, and retrying the actual cancel route returned
+  200. There were no payable invoices; the ledger and earned access were unchanged,
+  pending/stopping flags cleared, and the exact account's dashboard showed stopped
+  payments with access through December 14 and three payments remaining. This is
+  **approval-assisted stop**, not proof of unattended cancellation. Refund testing
+  remains explicitly deferred by the owner.
+- The same fresh post-cutoff, paid-and-approved-stopped disposable account was
+  deleted through the actual Next form: response 303 to goodbye, Auth lookup 404,
+  billing rows removed by cascade, and old authentication rejected. Provider
+  invoice/subscription audit records remained in terminal state. A late owned
+  paid-event replay returned 200 and recreated nothing. This account had no study
+  or exam rows, so this does not prove populated practice-history deletion or
+  deletion while a subscription is pending.
+- With the new ordinary restricted application-runtime key, two fresh post-cutoff
+  purchases passed unattended active-account deletion and protective cancellation
+  after deliberate cap removal. Neither created an approval request. The existing
+  agent key and approval rule were preserved. These are local sandbox results;
+  live runtime policy and hosted scheduling remain separate gates.
+- The cap-removal test exposed an admission defect after automatic cancellation.
+  Migration120 now blocks on the preserved unacknowledged incident. Scoped review
+  of the two intentional test incidents alone left admission blocked; a subsequent
+  real worker pass (five verified, zero failed) and independent monitor (five
+  inspected, complete) restored health, with zero attempted Stripe mutations and
+  no change to ledger, access, or incident flags. The migration120 source freeze
+  passed 918 unit and 90 PostgreSQL tests, type checking, and the production build.
+- The live account's charge capability and inactive draft catalog are separately
+  recorded in that evidence file. Neither activates application purchases; the
+  intentional live Checkout guard remains in place.
+
+When a scenario is run, record its date, tested commit, sandbox, local database,
+relevant test-object identities, result, and failure notes in the review evidence.
+Do not put API keys, webhook secrets, full hosted invoice URLs, card details, or
+customer personal information in committed evidence. Fixtures are distinct from
+provider execution and must be labeled accordingly.
+
+## Setup before payment tests
+
+1. Verify the selected Managed Payments account activation and product eligibility
+   in the actual sandbox flow. Preserve the USD 15.00 tax-inclusive monthly total
+   and full-payment requirement. Do not silently introduce a surcharge, discount,
+   different currency, or standard-processing fallback.
+2. Apply the branch's ordered migrations to a disposable test database. Bind it
+   to the selected sandbox account and mode. Keep production credentials absent.
+3. Use the provider mode/account/origin settings in `.env.example`. Use a test
+   price and an explicit portal configuration with invoice history and payment
+   method updates. For Managed Payments, disable `subscription_cancel.enabled`
+   as well as plan/quantity changes, subscription pauses, and
+   retention offers. Run the read-only preflight and retain its manual findings.
+4. Configure the webhook event list required by `lib/billing/preflight.ts` and
+   the exact SDK API version. Prove delivery with a real signed sandbox event,
+   rather than treating a stored endpoint or secret-shaped string as proof.
+5. Review `runtime_cancellation_approval_policy` with the account owner. The
+   development agent key required approval for the real emergency cancellation.
+   Rehearse the intended unattended runtime credential and account policy; do
+   not treat approval-assisted completion as proof of autonomous cancellation.
+6. Confirm payment-failure and authentication-required recovery settings. If
+   email delivery is tested, use an explicitly authorized confirmed sandbox team
+   email; do not send to students or production accounts. Keep receipt and email
+   delivery claims separate from invoice creation.
+
+## Isolated local Supabase
+
+The prepared local workspace uses project `firstpass-billing` in ignored
+`.sandbox/supabase/config.toml`. It uses the dedicated Colima profile's Docker
+socket, with 2 CPUs, 4 GiB memory, and a 16 GiB virtual disk. No global Docker
+context change, native compilation, production credentials, or production data
+is required. The five services are PostgreSQL, Auth, PostgREST, Kong, and Mailpit.
+Realtime, Storage, image proxy, Studio, Postgres Meta, edge runtime, analytics,
+vector logging, and pooler are excluded. Images occupy about 2.64 GB and the
+initial database volume about 51 MB.
+
+| Setting | Local value |
+| --- | --- |
+| API | `http://127.0.0.1:54331` |
+| Database | Port `54332`, PostgreSQL 17 |
+| Email capture | `http://127.0.0.1:54334`; no external SMTP |
+| Auth site / callback | `http://localhost:3000` / `/auth/callback`; loopback callback also allowed |
+| Signup confirmation | Disabled only in this disposable local configuration |
+| Seed | Disabled |
+| Migrations | `.sandbox/supabase/migrations` symlinks to `../../supabase/migrations` |
+
+A dedicated bridge network sets its default published address to loopback.
+The host listeners were checked with `lsof`: all three ports bind to
+`127.0.0.1`, not all interfaces. Supabase's default network alone did not provide
+this isolation.
+
+```sh
+export DOCKER_HOST="unix://${HOME}/.colima/firstpass-billing/docker.sock"
+umask 077
+docker network create --driver bridge --opt com.docker.network.bridge.host_binding_ipv4=127.0.0.1 firstpass-billing-loopback
+supabase start --workdir .sandbox --network-id firstpass-billing-loopback --exclude realtime,storage-api,imgproxy,studio,postgres-meta,edge-runtime,logflare,vector,supavisor > .sandbox/start.log 2>&1
+```
+
+For this prepared workspace, ignored `.sandbox/start-local.sh` repeats startup,
+redirects raw status to ignored files, and runs `.sandbox/configure-local.py`.
+The latter validates the loopback API, writes only the three Supabase variables
+in `.env.local` while preserving other settings, and creates/signs in a fake
+local account without requesting an email. Environment and credential files use
+mode `0600`. Do not print or commit raw `supabase status --output env`, session
+tokens, or `.sandbox/e2e-user.json`. Redacted `.sandbox/readiness.json` records the
+checks; local Mailpit contained zero messages after signup validation.
+
+To reapply finalized migrations, the prepared workspace has an ignored helper:
+
+```sh
+.sandbox/reset-local.sh --reset-local
+```
+
+This intentionally erases only the disposable local database. It uses the fixed
+project directory, `--local`, `--no-seed`, and `--network-id
+firstpass-billing-loopback`; then it stops and starts all services together on
+that same network. It recreates the fake account, validates password sign-in and
+loopback listeners, and preserves every non-Supabase `.env.local` setting,
+including the local webhook signing secret. Reapply the explicit test-mode
+account binding and desired test question seed afterward.
+
+Do not run a bare `supabase db reset` here: in CLI 2.98.2 it recreated the
+database on the default network, exposed its port on all host interfaces, and
+left Auth unable to reach it. For a manual reset, use the same explicit local
+network and follow it with `supabase stop --workdir .sandbox` and the prepared
+`.sandbox/start-local.sh`. Redirect raw command output into ignored files with
+`umask 077`. Never supply a remote database URL. Stop just this project with
+`supabase stop --workdir .sandbox`; omit `--no-backup` to preserve its volume.
+
+## Provider validation matrix
+
+The ordinary payment run and portal observations below are recorded evidence.
+A status of unverified refers to the real provider flow, even when local fixture
+coverage exists. `3549471` means the earlier local build; `820862e` means the
+post-cutoff standalone-outage rehearsal. Stripe test clocks do not advance the
+application clock: future ledger/entitlement calculations are not future dashboard
+observations. Hosted operational delivery is separate from repository CI.
+
+| Scenario | Required observation | Recorded coverage |
+| --- | --- | --- |
+| New Managed Payments purchase | FirstPass shows remaining payment count/maximum total, inclusive USD 15, the fourth-payment access term, stopping terms, and an explicit unchecked agreement box before any Checkout request. The server rejects stale count/version and records acceptance. Hosted Checkout identifies the Managed Payments flow and selected product. The owned subscription receives a freshly verified finite cancellation before fulfillment. Checkout return alone grants no access. | Real browser purchase passed; a second purchase exercised the final cap guard with owner-approved recovery. |
+| Initial pending state | Dashboard uses verified state, offers refresh, and hides duplicate Checkout. Before a subscription exists, a hosted decline or challenge must not invent a subscription failure or grant access. The standard flow's draft interval is not a Managed Payments timing promise. | `3549471`: initial decline and failed SCA left Checkout open with no subscription, invoice, ledger entry, or paid access; subscription payment status correctly remained null. Local pending-state/UI tests also pass. |
+| First paid invoice | Only a matching, fully paid invoice grants its period; signed-event delivery commits its identity exactly once. | Real browser, signed delivery, and ledger passed. |
+| Fourth payment | A test-clock run produces exactly four qualifying monthly payments, stops automatically, and grants 730 days from payment four. No automatic fifth invoice or new purchase. Repeat with delayed completion/cap events; an ordinary happy-path run is insufficient. | Ordinary four-payment test clock passed. `820862e` separately proved delayed initial-cap recovery with Next/listener offline; that scenario has not been advanced through four payments. |
+| Interrupted purchase | Stop after one or two paid invoices; later resume only the remaining payments after unpaid invoices are resolved. No reset to four. | Approval-assisted stop after one paid invoice passed and retained three payments remaining. A later resumed purchase has not yet been executed. The earlier unused Checkout expiration is not stop/resume coverage. |
+| Return URL tampering | Changing `billing=processing` or similar query values cannot grant access, report payment success, or create pending state. | Local regression passed; real tampered-return rehearsal not recorded. |
+| Failed initial payment | A hosted failure before subscription creation grants no access. A failed owned invoice uses durable failure/recovery state and blocks duplicate purchase; recovery is offered only for an actionable invoice. | `3549471`: real insufficient-funds failure left no subscription or access. Successful retry in the same Checkout produced exactly one subscription, paid invoice, ledger entry, and verified cap. |
+| Failed renewal | The paid period and independent grants remain; recovery changes payment state without erasing their access. | `3549471`: real renewal decline produced durable `failed` state and retained the original paid invoice. The actual recovery route and hosted payment produced the second paid entry, cleared status, and preserved the cap. Independent-grant reversal combinations remain fixture coverage. |
+| Authentication required | An SCA test follows the hosted invoice flow, completes authentication, receives the paid event, and restores the appropriate access. | `3549471`: initial challenge failure/retry and off-session renewal SCA passed. The recovery route returned 200; completing hosted authentication produced the second paid entry and cleared `action_required`. |
+| Change failed card | The recovered subscription actually charges the replacement card. Verify subscription-versus-customer default-payment-method precedence. | `3549471`: paying the recovery invoice did not replace the subscription default. A deliberate portal update set the successful subscription override; advancing its clock then produced the automatic third USD 15 payment, three ledger entries, and unchanged original cap. |
+| First-party stop | Stop before initial finalization and again after a paid month. Confirm schedules/subscriptions stop, payable invoices cannot collect later, and access/reports remain. | `820862e` post-cutoff account: after owner approval, the exact subscription was canceled and actual cancel-route retry returned 200; zero payable invoices, unchanged ledger/access, cleared pending/stopping flags. Exact-account browser review confirmed stopped copy, full access through December 14, and three payments remaining. This proves approval-assisted paid stop. The later ordinary sandbox runtime key canceled automatically through active-account deletion and cap recovery, without approval requests; direct stop/resume and pre-finalization cases remain separately scoped. |
+| Stop failure / timeout | No false success. The durable stopping barrier prevents a new setup, and retry resolves the same provider state. | Initial HTTP 503 was traced to the active Stripe rule requiring review for subscription cancellation by an agent key. After exact owner approval succeeded, retry returned 200 and cleared the barrier without changing access. This proves approval-required recovery, not a network-timeout rehearsal. The later ordinary sandbox runtime key passed unattended cancellation without changing the agent-key approval rule; live policy remains separate. |
+| Offers paused | Existing customers can manage, recover, or stop payment. New Checkout is refused and the pricing page is absent. | Local controls/rendering coverage; real provider servicing while paused not recorded. |
+| Portal | Invoice history and card updates work for the selected Managed Payments subscription and retained standard schedule flow. Managed Payments cancellation controls are disabled; no "Don't cancel subscription" or other reactivation route can remove the finite cap. Verify the actual hosted destination before changing client URL restrictions. FirstPass stop is authoritative; verify no hidden retention offer. | Browser reactivation fix verified. `3549471` also verified subscription-default replacement and its subsequent automatic third payment. External Link order controls and any retained standard-schedule compatibility remain separate unverified cases. |
+| Removed or extended cap | An owned, resolved Managed Payments mandate is checked against fresh provider state. A removed or extended cancellation bound creates a durable operator alert and stops future collection; unpaid invoices close and paid access remains. An uncertain stop stays retryable. Explicit reconciliation detects missed events, reports violations in dry runs, and applies the same guard only with sandbox `--apply`. | Real removed-cap alert and approval-assisted cancellation passed; autonomous cancellation under intended runtime policy remains blocked/unverified. |
+| Duplicate / delayed events | Replays do not repeat setup, payments, or grants. A delayed paid event cannot revive a refunded/disputed invoice. | `3549471`: authentic paid and earlier SCA events were locally re-signed; both returned 200 without changing the paid ledger. `820862e`: missed completion/payment recovery and its repeat preserved one invoice and the same cap. Reversal replay ordering remains fixture-only coverage. |
+| Uncertain remote outcome | A lost Checkout, cap-update, or schedule response never authorizes another purchase, including after idempotency retention expires. Recover the exact durable attempt, prove cancellation when required, or retain the barrier. | `820862e` proves missed event delivery with the app offline. It does not simulate a lost Stripe create/update response or arbitrary provider outage; those remain unverified provider cases. |
+| Paid invoice absent locally | Another purchase is blocked until the provider payment has a durable ledger identity. | `820862e`: a paid provider invoice with zero local entries was recovered once. The same scenario did not attempt another purchase before recovery; that refusal remains local regression coverage. |
+| Refund | A full refund invalidates that invoice while retaining its identity and independent grants; partial refunds do not silently revoke all access. | Owner-deferred, not passed. The authorized partial-refund attempt returned 403 `more_permissions_required`; read-back found no refund. No alternate credential was used and no further refund action is authorized by this test record. |
+| Dispute | A disputed invoice retains its identity and ceases granting paid access without erasing independent grants. | `3549471`: real asynchronous test-card dispute was received through signed delivery; the sole invoice became disputed, paid access ended, four payments remained, and the cap stayed verified. This is backend evidence; independent-grant combinations remain fixture coverage. |
+| Account deletion | Cancellation/cleanup must finish before auth deletion. A failed cleanup leaves the account intact and offers retry. | `820862e`: actual Next form deleted the fresh post-cutoff, paid-and-approved-stopped account (303 to goodbye; Auth 404; billing cascade complete; old auth rejected). Terminal provider invoice/subscription audit records remained. Late owned paid replay returned 200 without recreating state. No study/exam rows existed in this fixture. A later fresh paid account was deleted through the actual application form while its subscription was active: the ordinary runtime key canceled automatically, left zero payable invoices, and completed Auth/billing erasure with old-token rejection and harmless paid-event replay. Populated-history and pending-subscription deletion remain unverified. |
+| Wrong mode/account/database | Mismatched keys, provider account, database binding, event mode, or origin fail before billing state changes. | Local guard tests pass; production remains disabled. |
+
+Record actual invoice dates and amounts. A successful schedule-creation response,
+portal URL, local fixture, or configuration preflight is not a substitute for
+these lifecycle observations.
+
+## Coherent mode-aware live release — not yet enabled
+
+The isolated live-wiring change adds the server-only `BILLING_LIVE_PURCHASES`
+release switch, default `0`. It does not activate the switch, deploy services or
+close readiness gates. Live Managed Checkout validates the mode of created,
+reused and expired sessions and customers; standard Checkout remains test-only.
+The signed, account-bound webhook can complete an owned live purchase while both
+new-offer switches are off. Paid access still requires a verified paid invoice.
+
+1. Review the complete integrated revision and its live-mode fixtures: positive
+   creation, pending/expired/completed-session replay, wrong-mode/account/origin
+   refusal, signature verification, and offers-off servicing. An archived price
+   or product must still allow an already owned purchase to acquire its cap;
+   signed webhook and worker fixtures cover this separately from the active
+   catalog required for new purchases. Public pricing,
+   purchase links, consent entry and dashboard Checkout are absent when the live
+   release switch is off. Existing access, portal, stop, recovery and webhook
+   servicing remain independent. The release switch does not alter the immutable
+   launch cutoff, founding grant or fresh worker/monitor admission checks.
+2. Keep `BILLING_LIVE=0` and `BILLING_LIVE_PURCHASES=0` during preparation. Deploy
+   the selected release with `BILLING_PROVIDER_MODE=live`,
+   `BILLING_INTEGRATION=managed_payments`, `BILLING_ORIGIN=https://firstpassmd.com`
+   and mode/account-matched provider credentials only when that deployment is
+   ready for servicing. Bind the production database to the intended live account
+   before accepting events; never reuse a sandbox ledger or fall back to test mode.
+3. With offers off, deploy and verify the intended runtime credential/policy,
+   signed webhook, independent scheduled worker/monitor, durable incident handling,
+   outage handling, and capacity. The owner confirmed `support@firstpassmd.com`
+   and deferred Resend setup and delivery/receipt rehearsal; those email checks
+   are not current release blockers and must not be labeled passed. A local
+   standalone pass or successful hosted build does not close these operational gates. A recovered, closed cap job must not clear an
+   unacknowledged cap incident. Migration 120 and its local operator rehearsal
+   verified that acknowledgment alone cannot reopen admission: fresh worker and
+   independent monitor evidence is still required. Preserve this gate in the
+   deployed release and verify the same operational sequence there.
+   Approval-assisted paid stop and its retry passed; unattended cancellation then
+   passed under the separate sandbox application runtime key. Verify the
+   corresponding live policy and resumed purchase behavior. Deletion after an
+   approved stop and deletion with an active paid subscription passed; retain the
+   separate pending-subscription and populated-history cases.
+4. Retain the owner's confirmation that physician, legal and name reviews are
+   complete. The owner explicitly removed documentary review details and explanation
+   completeness as launch prerequisites. Explanation content remains 0/604 and
+   deferred; no missing text is represented as approved. Preserve the owner-deferred
+   refund status and resolve remaining currency and Link-control risks. After the
+   remaining technical and operational gates pass, activate the reviewed live
+   catalog, configure the immutable
+   future launch cutoff with a matching deployment setting, use the actual legal
+   effective date, and perform the specifically scoped production verification.
+5. Run the read-only preflight against the intended deployment configuration.
+   Require every machine check to pass and retain evidence resolving the manual
+   findings. Live Managed reports include `live_purchase_release_readiness`
+   (12 manual checks; test Managed remains 11) and `livePurchaseRelease` separately;
+   setting a flag never clears readiness findings. The release operator then sets
+   `BILLING_LIVE_PURCHASES=1` together with `BILLING_LIVE=1` and the exact immutable
+   `BILLING_LAUNCH_AT`, using the approved deployment mechanism. No purchases are
+   admitted before that instant; the database clock remains authoritative. Verify
+   the actual deployment's public offers, consent, account binding and cap health.
+
+To pause new live purchases, set `BILLING_LIVE_PURCHASES=0`. Keep the configured
+provider, event destination and recovery services running: payments and access
+already acquired still require servicing. This release pause leaves entitlement
+gating unchanged. `BILLING_LIVE` remains the existing access-rollout flag; setting
+it to `0` also restores its existing free-access behavior, so use the new release
+switch for a purchase-only pause. A DB incident pause continues to reject new
+Checkout through the existing health gate even if both environment switches are on.
+
+Keep new offers paused throughout preparation. Existing purchase servicing must
+remain usable during an offer pause; successful readiness checks never set the
+offer flag by themselves.
+
+## Primary references
+
+- [Subscription schedules](https://docs.stripe.com/billing/subscriptions/subscription-schedules): the initial automatic invoice is generally drafted before later finalization.
+- [Customer portal limitations](https://docs.stripe.com/customer-management#limitations): scheduled subscription updates restrict portal modification/cancellation.
+- [Subscription webhooks](https://docs.stripe.com/billing/subscriptions/webhooks): payment, failure, and authentication events.
+- [Recovery emails](https://docs.stripe.com/billing/revenue-recovery/customer-emails): hosted confirmation and failed-payment recovery settings.
+- [Retry payment-method ordering](https://docs.stripe.com/billing/revenue-recovery/smart-retries): subscription defaults take precedence over customer defaults.
+
+- [Supabase local configuration](https://supabase.com/docs/guides/local-development/cli/config): project isolation, local ports, Auth, and email capture.
+- [Docker published-port defaults](https://docs.docker.com/engine/network/port-publishing/): use a loopback binding for local services.
+- [Managed Payments Checkout](https://docs.stripe.com/payments/managed-payments/update-checkout): activation, eligible tax codes, and the managed Checkout flag.

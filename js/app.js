@@ -139,7 +139,7 @@
 
   // A message on the start screen, above its controls. The start screen is
   // drawn afresh each time it is entered, so nothing has to take this down.
-  function launchMessage(text) {
+  function launchMessage(text, pricingLink) {
     var launcher = document.getElementById("launcher");
     if (!launcher || !launcher.querySelector) return;
     var message = launcher.querySelector(".launchError");
@@ -151,6 +151,13 @@
       if (sheet) sheet.insertBefore(message, sheet.firstChild);
     }
     message.textContent = text;
+    if (pricingLink) {
+      var link = document.createElement("a");
+      link.href = "/pricing";
+      link.textContent = "See full access";
+      message.appendChild(document.createTextNode(" "));
+      message.appendChild(link);
+    }
   }
 
   // The server refuses a new block or a new exam day (HTTP 429) once an
@@ -161,7 +168,9 @@
   function limitMessage(error) {
     if (!error || error.status !== 429) return null;
     var detail = error.body || {};
-    var text = detail.limit
+    var text = detail.code === "weekly_allowance"
+      ? "You have used this week's study allowance."
+      : detail.limit
       ? "This account has reached the limit of " + detail.limit + " questions in 24 hours."
       : "This account has reached its limit of questions for 24 hours.";
     var at = detail.retryAt ? new Date(detail.retryAt) : null;
@@ -741,12 +750,12 @@
       paintStrike(e.detail.id, e.detail.letter);
       syncRail();
       var st = S1.state.get();
-      if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { chosen: e.detail.letter });
+      if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { chosen: e.detail.letter }, st.mode === "exam");
     });
     document.addEventListener("s1:mark", function (e) {
       S1.state.toggleMark(e.detail.id); syncRail();
       var st = S1.state.get();
-      if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { marked: !!st.marked[e.detail.id] });
+      if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { marked: !!st.marked[e.detail.id] }, st.mode === "exam");
     });
     document.addEventListener("s1:annotations", function (e) {
       if (!e.detail) return;
@@ -880,8 +889,15 @@
         return out;
       }).catch(function (error) {
         setLaunchBusy(false);
-        launchMessage(limitMessage(error) ||
-          "The exam session could not start. Check the connection and try again.");
+        if (error && error.status === 402 && error.body && error.body.code === "plan") {
+          var offersAvailable = error.body.pricing === "/pricing";
+          launchMessage(offersAvailable
+            ? "A full exam day includes all fourteen blocks and its report. Full access opens the whole day."
+            : "Full exam days require full access. New purchases are paused. You can still use study blocks within your allowance.", offersAvailable);
+        } else {
+          launchMessage(limitMessage(error) ||
+            "The exam session could not start. Check the connection and try again.");
+        }
       });
     });
 

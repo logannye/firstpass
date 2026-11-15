@@ -16,6 +16,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
 import { checkRightAnswers, planRetirement, loadBank, loadRecord } from './right-answers.mjs';
+import { loadExplanations, validateManifest, MANIFEST } from './approved-explanations.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -33,12 +34,12 @@ function stop(...lines) {
 
 // An argument this does not know is an error, not something to skip: a
 // mistyped --bank would otherwise send the real bank.
-const files = { bank: join(root, 'data/questions.js'), record: join(root, 'data/right-answers.json') };
+const files = { bank: join(root, 'data/questions.js'), record: join(root, 'data/right-answers.json'), explanations: fileURLToPath(MANIFEST) };
 const args = process.argv.slice(2);
 for (let i = 0; i < args.length; i += 2) {
   const name = args[i].startsWith('--') ? args[i].slice(2) : '';
   if (!Object.hasOwn(files, name) || args[i + 1] === undefined) {
-    stop('Usage: node tools/seed-items.mjs [--bank <file>] [--record <file>]');
+    stop('Usage: node tools/seed-items.mjs [--bank <file>] [--record <file>] [--explanations <file>]');
   }
   files[name] = resolve(args[i + 1]);
 }
@@ -46,9 +47,11 @@ for (let i = 0; i < args.length; i += 2) {
 // Before any request: the bank against the record of right answers.
 let bank;
 let record;
+let explanations;
 try {
   bank = loadBank(files.bank);
   record = loadRecord(files.record);
+  explanations = validateManifest(bank, loadExplanations(files.explanations));
 } catch (e) {
   stop(e.message, 'Nothing was sent to the database.');
 }
@@ -125,6 +128,7 @@ await upsert('items', bank.map((q) => ({
   disciplines: q.disciplines ?? [],
   options: q.options,
   answer: q.answer,
+  explanation: explanations.get(q.id) ?? null,
   media: q.media ?? null,
   status: 'live',
 })));

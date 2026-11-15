@@ -15,7 +15,7 @@
 const contactEmail: string = 'support@firstpassmd.com';
 
 export const LEGAL = {
-  effective: 'November 13, 2026',
+  effective: 'November 15, 2026',
   // Who runs firstpass, and so who "we" is on both pages: a person, not a
   // company. A city and a state are published and a street address is not
   // (Logan's choice, 2026-11-13). components/site/Legal.tsx writes the three
@@ -33,6 +33,20 @@ export const LEGAL = {
   liabilityCapUsd: 100,
   governingLaw: 'California',
   venue: 'San Francisco County, California',
+  // The paid plan's terms. Runtime availability comes only from the server's
+  // BILLING_LIVE setting; these constants cannot enable a purchase.
+  payments: {
+    // US dollars for one month, including tax.
+    priceUsd: 15,
+    // The last automatic payment in one purchase cycle.
+    paymentsToCap: 4,
+    // Fixed days of full access the last payment buys.
+    paidUpDays: 730,
+    // Days after a payment within which it is refunded in full on request.
+    refundDays: 14,
+    // The company that takes the payment, on its own pages.
+    processor: 'Stripe',
+  },
 } as const;
 
 // A legal page that tells a reader to write to nobody must not go live. The

@@ -1,3 +1,4 @@
+import { billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
@@ -13,7 +14,9 @@ export const metadata: Metadata = {
 // starts storing something new, sending something new to the server, or using
 // a new outside service, this page changes in the same commit.
 // test/unit/legal.test.mjs checks the claims it can.
-const sections: LegalSection[] = [
+function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
+  const handlesPayments = offersLive || servicing;
+  return [
   {
     id: 'what-we-collect',
     title: 'What we collect',
@@ -60,7 +63,8 @@ const sections: LegalSection[] = [
 
         <h3>What we do not collect</h3>
         <p>
-          We do not ask for your name, your school, your exam date or any payment details. The site
+          Creating a firstpass account does not require your name, your school or your exam date.
+          We never see or store a full card number. The site
           carries no advertising, no analytics trackers and no social media buttons.
         </p>
       </>
@@ -95,6 +99,7 @@ const sections: LegalSection[] = [
             show you a report of an exam day when it is over: your answers counted by block and by subject,
             and how you used the clock.
           </li>
+          <li>To show you your completed answers and available explanations after a study block or exam day has ended.</li>
           <li>
             To show you how you are doing across your blocks and exam days: your answers counted over time
             and by subject.
@@ -115,7 +120,7 @@ const sections: LegalSection[] = [
     title: 'Who else handles it',
     body: (
       <>
-        <p>Three companies process data for us so that firstpass can run. They act on our instructions.</p>
+        <p>{handlesPayments ? 'Four' : 'Three'} companies help firstpass run and handle information as described below.</p>
         <ul>
           <li>
             <strong>Supabase</strong> runs our sign-in service and database. Your account and practice
@@ -128,13 +133,38 @@ const sections: LegalSection[] = [
             <strong>Resend</strong> delivers the emails an account needs, such as the one for a
             password reset. It is given your email address and the email itself.
           </li>
+          {handlesPayments && <li><strong>{LEGAL.payments.processor}</strong> sells paid access through Link as merchant of record.</li>}
         </ul>
         <p>
           Two more carry the email you send us. <strong>ImprovMX</strong> forwards mail sent to{' '}
           <ContactEmail /> to our mailbox, and <strong>Google</strong> runs that mailbox, in Gmail.
           They are given what you write and the address you write from.
         </p>
-        <p>Beyond those five, we share personal information only in these cases:</p>
+        {handlesPayments && !offersLive && <p>New purchases are paused. {LEGAL.payments.processor} continues to handle payments and payment records for existing purchases.</p>}
+        {handlesPayments ? (
+          <p>
+            {LEGAL.payments.processor} Managed Payments independently handles payments, tax, fraud,
+            disputes, transaction support and refunds. Its hosted payment pages receive your email,
+            billing name and address, payment details, and information needed to calculate tax.
+            This processing is covered by <a href="https://stripe.com/privacy">its privacy policy</a>.
+            We never see or store a full card number. We keep references to your customer record,
+            purchase cycles, invoices and their payment, refund or dispute status, confirmation of
+            the payment terms you accepted, access grants, and the date your access runs to.
+          </p>
+        ) : (
+          <p>
+            firstpass takes no payment today. When paid plans begin, {LEGAL.payments.processor} Managed Payments
+            will sell paid access through Link as merchant of record. It will independently handle payments,
+            tax, fraud, disputes, transaction support and refunds. Its hosted pages will receive your email,
+            billing name and address, payment details, and information needed to calculate tax, under{' '}
+            <a href="https://stripe.com/privacy">its privacy policy</a>. We will never see or store a full card number.
+            We will keep references to your customer record, purchase cycles, invoices and their payment,
+            refund or dispute status, confirmation of the payment terms you accepted, access grants,
+            and the date your access runs to. This page will name {LEGAL.payments.processor} among the
+            companies above before the first payment is taken.
+          </p>
+        )}
+        <p>Beyond those {handlesPayments ? 'six' : 'five'}, we share personal information only in these cases:</p>
         <ul>
           <li>when the law requires it, for example in response to a valid court order;</li>
           <li>
@@ -152,8 +182,12 @@ const sections: LegalSection[] = [
       <>
         <p>
           We keep your account and your practice record until you delete your account.
-          Deleting an account deletes its blocks, answers and exam days with it, at once.
+          Once account deletion succeeds, its blocks, answers and exam days are deleted with it, at once.
         </p>
+        {handlesPayments && <p>
+          Deleting your firstpass account does not delete payment records {LEGAL.payments.processor} keeps
+          under its own policies and legal obligations. You can contact it through Link support about those records.
+        </p>}
         <p>
           Request logs are kept by our hosting and database providers for a limited period that they
           set, and are then deleted. Resend keeps its record of an email it has delivered for a
@@ -172,8 +206,10 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          You can delete your account yourself, at any time, from the Delete account link on your
-          dashboard. It takes effect immediately and cannot be undone.
+          You can request account deletion from the Delete account link on your dashboard. We stop
+          future payments before deleting the account. If that step cannot be completed, your account
+          stays intact and the page asks you to try again. Once deletion succeeds, it takes effect
+          immediately and cannot be undone.
         </p>
         <p>
           You can also ask us for a copy of the information we hold about you, ask us to correct it,
@@ -226,9 +262,10 @@ const sections: LegalSection[] = [
     title: 'Where your information is held',
     body: (
       <p>
-        firstpass is run from {LEGAL.dataLocation}, and your information is stored there. If you use
-        firstpass from another country, your information is transferred to and processed in{' '}
-        {LEGAL.dataLocation}.
+        firstpass is run from {LEGAL.dataLocation}. Our account and practice database is stored there.
+        If you use firstpass from another country, that information is transferred to and processed in{' '}
+        {LEGAL.dataLocation}. Payment information {handlesPayments ? 'is' : 'will be'} handled by {LEGAL.payments.processor} under its own
+        privacy policy, which describes where it processes information.
       </p>
     ),
   },
@@ -254,6 +291,7 @@ const sections: LegalSection[] = [
     ),
   },
 ];
+}
 
 export default function Privacy() {
   return (
@@ -271,7 +309,7 @@ export default function Privacy() {
           </p>
         </>
       }
-      sections={sections}
+      sections={sections(billingOffersLive(), serviceConfigured())}
     />
   );
 }

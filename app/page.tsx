@@ -1,3 +1,5 @@
+import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
+import { signupLead } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ExamPreview } from '@/components/site/ExamPreview';
@@ -86,7 +88,7 @@ export default function Home() {
                   a heavier one underneath. */}
               <div className="rounded-md border border-b-[5px] border-chrome bg-white p-6 sm:p-7">
                 <h2 className="text-xl font-semibold text-ink">Create your account</h2>
-                <p className="mt-1 text-muted">Free. No card needed.</p>
+                <p className="mt-1 text-muted">{signupLead(billingLive())}</p>
                 <div className="mt-6">
                   <SignupForm />
                 </div>
@@ -175,6 +177,7 @@ export default function Home() {
                 <p className="mt-4">
                   <Link href={GUIDES.testDay.path} className={inlineLink}>{GUIDES.testDay.link}</Link>
                 </p>
+                {billingOffersLive() && <p className="mt-3 text-sm leading-relaxed text-muted">Full exam days require <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">full access</Link>.</p>}
                 <div className="mt-8"><DayRuler /></div>
               </div>
 

@@ -43,8 +43,8 @@ test('a production build without a contact address is refused', () => {
   assert.match(FACTS, /!LEGAL\.contactEmail && process\.env\.VERCEL_ENV === 'production'[\s\S]{0,20}throw new Error/);
 });
 
-test('"deleting an account deletes its blocks, answers and exam days" matches the schema', () => {
-  says(PRIVACY, /Deleting an account deletes its blocks, answers and exam days/, 'what deletion removes');
+test('"successful deletion removes blocks, answers and exam days" matches the schema', () => {
+  says(PRIVACY, /Once account deletion succeeds, its blocks, answers and exam days are deleted/, 'what deletion removes');
   const owned = [...SQL.matchAll(/create table if not exists (\w+) \(([\s\S]*?)\n\);/g)]
     .filter(([, , body]) => /references auth\.users/.test(body));
   assert.deepEqual(owned.map(([, name]) => name).sort(), ['blocks', 'exam_sessions'],
@@ -57,7 +57,7 @@ test('"deleting an account deletes its blocks, answers and exam days" matches th
 });
 
 test('"you can delete your account yourself from your dashboard" matches the code', () => {
-  says(PRIVACY, /You can delete your account yourself, at any time, from the Delete account link on your dashboard\. It takes effect immediately and cannot be undone\./,
+  says(PRIVACY, /You can request account deletion from the Delete account link on your dashboard\. We stop future payments before deleting the account\. If that step cannot be completed, your account stays intact and the page asks you to try again\. Once deletion succeeds, it takes effect immediately and cannot be undone\./,
     'that an account can be deleted by its owner');
   says(TERMS, /you can delete your account from your dashboard/, 'that an account can be deleted by its owner');
   // The link the policy names is on the dashboard, under that name.
@@ -67,7 +67,7 @@ test('"you can delete your account yourself from your dashboard" matches the cod
   const action = read('app/account/delete/actions.ts');
   assert.match(action, /const \{ data \} = await supabase\.auth\.getUser\(\);\s+const user = data\.user;/,
     'the account to delete is no longer taken from the session');
-  assert.match(action, /serviceClient\(\)\.auth\.admin\.deleteUser\(user\.id\)/, 'the action no longer deletes the account');
+  assert.match(action, /db\.auth\.admin\.deleteUser\(user\.id\)/, 'the action no longer deletes the account');
   assert.doesNotMatch(action, /formData\.get\('(id|user|user_id|email)'\)/, 'the form must not say which account to delete');
 });
 
@@ -93,7 +93,7 @@ test('"no advertising, no analytics trackers" matches the dependencies and the p
   says(PRIVACY, /no advertising, no analytics trackers and no social media buttons/, 'no trackers');
   const pkg = JSON.parse(read('package.json'));
   assert.deepEqual(Object.keys(pkg.dependencies).sort(),
-    ['@supabase/ssr', '@supabase/supabase-js', 'next', 'react', 'react-dom'],
+    ['@supabase/ssr', '@supabase/supabase-js', 'next', 'react', 'react-dom', 'stripe'],
     'a runtime dependency was added: check whether the privacy policy must name it');
   const sources = (dir) => readdirSync(join(root, dir), { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? sources(join(dir, e.name)) : /\.(tsx?|html|js)$/.test(e.name) ? [join(dir, e.name)] : []);
@@ -127,17 +127,18 @@ test('"one cookie that lasts up to an hour" matches the reset cookie, the only o
 // Two more carry the mail a reader sends to the contact address (since
 // 2026-11-13): ImprovMX forwards it, by the domain's MX records, and Google
 // runs the mailbox it is read in. Neither is in a file here either.
-test('"three companies process data for us" names each one, and says what the email sender is given', () => {
+test('"three companies help firstpass run" names each one, and says what the email sender is given', () => {
   const who = PRIVACY.slice(PRIVACY.indexOf("id: 'who-handles-it'"), PRIVACY.indexOf("id: 'how-long'"));
   assert.notEqual(who, '', 'the "Who else handles it" section is no longer where this test reads it');
-  says(who, /Three companies process data for us so that firstpass can run\./, 'how many companies handle data');
+  says(who, /\{handlesPayments \? 'Four' : 'Three'\} companies help firstpass run and handle information as described below\./, 'how many companies handle data');
+  assert.match(who, /handlesPayments && <li><strong>\{LEGAL\.payments\.processor\}<\/strong>/, 'Stripe remains disclosed while existing payments are serviced');
   assert.deepEqual([...who.matchAll(/<strong>(\w+)<\/strong>/g)].map((m) => m[1]), ['Supabase', 'Vercel', 'Resend', 'ImprovMX', 'Google'],
     'the companies named under "Who else handles it" changed');
   says(who, /<strong>Resend<\/strong> delivers the emails an account needs, such as the one for a password reset\. It is given your email address and the email itself\./,
     'what the email sender does, and what it is given');
   says(who, /Two more carry the email you send us\. <strong>ImprovMX<\/strong> forwards mail sent to(\{' '\})? <ContactEmail \/> to our mailbox, and <strong>Google<\/strong> runs that mailbox, in Gmail\. They are given what you write and the address you write from\./,
     'who carries the mail a reader sends, and what they are given');
-  says(who, /Beyond those five, we share personal information only in these cases:/, 'the count before the exceptions');
+  says(who, /Beyond those \{handlesPayments \? 'six' : 'five'\}, we share personal information only in these cases:/, 'the count before the exceptions');
   // Supabase still writes the email. It no longer delivers it.
   assert.doesNotMatch(who.replace(/\s+/g, ' '), /also sends our account emails/, 'the page still says Supabase sends the email');
   says(PRIVACY, /Resend keeps its record of an email it has delivered for a limited period that it sets\./,
@@ -218,4 +219,59 @@ test('the terms keep the statements the product depends on', () => {
   says(TERMS, /does not predict how you will do on Step 1/, 'no promise about a result');
   says(TERMS, /governed by the laws of the State of \{LEGAL\.governingLaw\}/, 'governing law');
   assert.match(FACTS, /governingLaw: 'California'/);
+});
+
+// PAID PLANS. Nothing is charged yet. The policy promises to say how
+// information will be used before a change takes effect, so the terms and the
+// privacy page describe paid plans, and the company that will take payment,
+// before any code can take one (docs/superpowers/specs/2026-11-14-paid-plan-design.md).
+// The numbers are in lib/site/legal.ts and nowhere else, so the pages, the
+// pricing page and the code that counts payments cannot disagree.
+test('the paid plan\'s numbers are stated once, in lib/site/legal.ts', () => {
+  const block = (FACTS.match(/payments: \{([\s\S]*?)\n  \},/) || [])[1] ?? '';
+  const fact = (key) => (block.match(new RegExp(`\\b${key}: ('?)([^',\\n]*)\\1,`)) || [])[2];
+  assert.equal(fact('priceUsd'), '15');
+  assert.equal(fact('paymentsToCap'), '4');
+  assert.equal(fact('paidUpDays'), '730');
+  assert.equal(fact('refundDays'), '14');
+  assert.equal(fact('processor'), 'Stripe');
+  // Runtime availability has one source, not a second boolean in legal facts.
+  assert.equal(fact('offered'), undefined);
+  for (const page of [PRIVACY, TERMS]) assert.match(page, /billingOffersLive/);
+});
+
+test('the terms say what a paid plan costs, when it stops by itself, and how to stop it sooner', () => {
+  const paid = TERMS.slice(TERMS.indexOf("id: 'paid-plans'"), TERMS.indexOf("id: 'changes-to-the-service'"));
+  assert.notEqual(paid, '', 'the terms have no "Paid plans" section before "Changes to the service"');
+  says(paid, /title: 'Paid plans'/, 'the section title');
+  says(read('lib/site/pricing-copy.ts'), /No paid plan is offered yet\./, 'the prospective copy when offers and servicing are disabled');
+  says(paid, /paidTermsIntroduction\(offersLive, servicing\)/, 'the terms select their current billing context');
+  says(paid, /\$\{LEGAL\.payments\.priceUsd\} a month, including tax\. The \{PAYMENT_ORDINAL\} payment is the last in that purchase\./, 'the price and the cap');
+  says(paid, /After it you have full access for \{LEGAL\.payments\.paidUpDays\} days from that payment, with no further automatic payments\./, 'what the last payment buys');
+  says(paid, /renews each month until then/, 'that it renews');
+  says(paid, /Only after the access from a completed purchase ends may you choose to buy again on the same terms, starting a new purchase with its own payment count\. No new purchase starts automatically\./, 'a new cycle requires a new purchase');
+  says(paid, /Stop any time with the Stop future payments button on your dashboard\. You keep all access you have already paid for and any complimentary access\./,
+    'how to stop, and what stopping leaves');
+  says(paid, /refund any payment in full if you ask within \{LEGAL\.payments\.refundDays\} days/, 'the refund');
+  says(paid, /A report for an exam day you have sat stays yours/, 'that stopping takes nothing back');
+  assert.doesNotMatch(paid, /\b(15|14|730)\b|fourth/, 'the section hard-codes a number that lib/site/legal.ts holds');
+  // The published duration follows the same fixed-day entitlement constant.
+  assert.match(FACTS, /paidUpDays: 730,/);
+});
+
+// The promise is more time, not a result. The terms say above it that
+// firstpass promises no result, and the two must not contradict each other.
+test('the first-pass promise gives time and promises no result', () => {
+  const paid = TERMS.slice(TERMS.indexOf("id: 'paid-plans'"), TERMS.indexOf("id: 'changes-to-the-service'"));
+  says(paid, /This is not a promise that you will pass\. If you have made every payment, sit Step 1 and do not pass, write to <ContactEmail \/> and you get a further year of full access at no charge\./,
+    'the first-pass promise');
+  says(TERMS, /We do not promise that using firstpass will lead to a passing result/, 'no promise about a result');
+});
+
+test('prospective privacy names the payment service and its retained references', () => {
+  const who = PRIVACY.slice(PRIVACY.indexOf("id: 'who-handles-it'"), PRIVACY.indexOf("id: 'how-long'"));
+  says(who, /firstpass takes no payment today\. When paid plans begin, \{LEGAL\.payments\.processor\} Managed Payments will sell paid access through Link as merchant of record\./, 'the prospective payment service');
+  says(who, /We will keep references to your customer record, purchase cycles, invoices and their payment, refund or dispute status, confirmation of the payment terms you accepted, access grants, and the date your access runs to\./, 'what firstpass retains');
+  assert.doesNotMatch(PRIVACY.replace(/\s+/g, ' '), /or any payment details/);
+  says(PRIVACY, /Creating a firstpass account does not require your name, your school or your exam date\. We never see or store a full card number\./, 'account fields and card-data boundary');
 });

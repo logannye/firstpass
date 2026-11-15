@@ -249,6 +249,7 @@ export default async function ExamDayReportPage({ params }: { params: Promise<{ 
         </h1>
 
         <Head report={report} />
+        <p className="mt-6"><Link href={`/dashboard/exam-days/${id}/review`} className="font-semibold text-chrome underline underline-offset-4">Review completed answers</Link></p>
         <HowTheDayRan report={report} />
 
         <section aria-labelledby="by-subject" className="mt-16 border-t border-rule pt-10">

@@ -1,3 +1,5 @@
+import { billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
+import { paidTermsIntroduction, currencyDisclosure } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
@@ -9,7 +11,12 @@ export const metadata: Metadata = {
   description: 'The rules for using firstpass, a practice tool for the USMLE Step 1 exam.',
 };
 
-const sections: LegalSection[] = [
+// "Fourth", from the number in lib/site/legal.ts, so the terms cannot name a
+// different payment from the one the code stops at.
+const PAYMENT_ORDINAL = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'][LEGAL.payments.paymentsToCap - 1];
+
+function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
+  return [
   {
     id: 'what-firstpass-is',
     title: 'What firstpass is',
@@ -119,6 +126,56 @@ const sections: LegalSection[] = [
     ),
   },
   {
+    id: 'paid-plans',
+    title: 'Paid plans',
+    body: (
+      <>
+        <p>
+          {paidTermsIntroduction(offersLive, servicing)}
+        </p>
+        <p>
+          Full access is US${LEGAL.payments.priceUsd} a month, including tax. The {PAYMENT_ORDINAL} payment is the
+          last in that purchase. After it you have full access for {LEGAL.payments.paidUpDays} days from that payment,
+          with no further automatic payments. The plan renews each month until then, charged to your payment method.
+        </p>
+        <p>
+          The maximum FirstPass price for a complete purchase is US${LEGAL.payments.priceUsd * LEGAL.payments.paymentsToCap}.
+          {' '}{currencyDisclosure()}
+        </p>
+        <p>
+          Stop any time with the Stop future payments button on your dashboard. You keep all access you have
+          already paid for and any complimentary access. An unfinished purchase keeps its payment count
+          if you choose to resume it later.
+        </p>
+        <p>
+          Only after the access from a completed purchase ends may you choose to buy again on the same terms,
+          starting a new purchase with its own payment count. No new purchase starts automatically.
+          When you have no remaining paid or complimentary access, your account returns to the free plan.
+        </p>
+        <p>
+          We refund any payment in full if you ask within {LEGAL.payments.refundDays} days of it, by
+          writing to <ContactEmail />. A refunded payment no longer counts toward the last one. You can also contact{' '}
+          <a href="https://support.link.com/topics/sold-through-link">Link support</a> about a payment or refund.{' '}
+          {LEGAL.payments.processor} may issue a refund under its own payment terms.
+        </p>
+        <p>
+          Paid access is sold through Link using {LEGAL.payments.processor} Managed Payments.{' '}
+          {LEGAL.payments.processor} is the merchant of record and handles payment-related support;
+          we provide firstpass and answer questions about your practice and access.
+        </p>
+        <p>
+          This is not a promise that you will pass. If you have made every payment, sit Step 1 and
+          do not pass, write to <ContactEmail /> and you get a further year of full access at no
+          charge.
+        </p>
+        <p>
+          A report for an exam day you have sat stays yours, and you can read it whether or not you
+          are paying.
+        </p>
+      </>
+    ),
+  },
+  {
     id: 'changes-to-the-service',
     title: 'Changes to the service',
     body: (
@@ -209,6 +266,7 @@ const sections: LegalSection[] = [
     body: <p>Questions about these terms: <ContactEmail />.</p>,
   },
 ];
+}
 
 export default function Terms() {
   return (
@@ -226,7 +284,7 @@ export default function Terms() {
           </p>
         </>
       }
-      sections={sections}
+      sections={sections(billingOffersLive(), serviceConfigured())}
     />
   );
 }
