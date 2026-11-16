@@ -12,10 +12,13 @@ import { loadTypeScript } from '../load-typescript.mjs';
 import { readAll, inPieces, REPORTS_START } from '../../lib/exam/report-core.ts';
 import { questionHash, approvedExplanation } from '../../lib/exam/explanations.ts';
 import * as core from '../../lib/exam/block-review-core.ts';
+import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
 
 const OWNED = '00000000-0000-4000-8000-0000000000a1';
 const OTHERS = '00000000-0000-4000-8000-0000000000a2';
-const AFTER = '2026-11-20T15:00:00.000Z';
+// An hour after recording began, whenever that is set to be.
+const AFTER = new Date(Date.parse(ACTIVITY_START) + 60 * 60 * 1000).toISOString();
+const ENDED = new Date(Date.parse(ACTIVITY_START) + 80 * 60 * 1000).toISOString();
 
 const options = ['A', 'B', 'C', 'D', 'E'].map((label) => ({ label, text: `Option ${label}` }));
 const question = (id, answer, explanation) => {
@@ -30,9 +33,9 @@ function fixture() {
   const tables = {
     blocks: [
       { id: OWNED, user_id: 'owner', mode: 'study', status: 'ended', size: 3, item_ids: ['q1', 'q2', 'q3'],
-        started_at: AFTER, ended_at: '2026-11-20T15:20:00.000Z' },
+        started_at: AFTER, ended_at: ENDED },
       { id: OTHERS, user_id: 'other', mode: 'study', status: 'ended', size: 3, item_ids: ['q1', 'q2', 'q3'],
-        started_at: AFTER, ended_at: '2026-11-20T16:20:00.000Z' },
+        started_at: AFTER, ended_at: ENDED },
     ],
     items: [
       question('q1', 'A', 'approved'),
@@ -110,7 +113,8 @@ test('the owner\'s finished study block is reviewed from its own rows only', asy
   const f = fixture();
   const review = await f.load();
   assert.deepEqual([...f.reads].sort(), ['block_item_activity', 'blocks', 'items', 'responses']);
-  assert.equal(review.endedAt, '2026-11-20T15:20:00.000Z');
+  assert.equal(review.endedAt, ENDED);
+  assert.equal(review.begunBefore, false);
   assert.equal(review.size, 3);
   assert.equal(review.correct, 1);
   assert.equal(review.given, 3);
@@ -130,6 +134,17 @@ test('a block the server closed without a stamp is dated by when it began', asyn
   const f = fixture();
   f.tables.blocks[0].ended_at = null;
   assert.equal((await f.load()).endedAt, AFTER);
+});
+
+test('a block that began before recording did is reviewed without its record', async () => {
+  const f = fixture();
+  f.tables.blocks[0].started_at = new Date(Date.parse(ACTIVITY_START) - 1000).toISOString();
+  const review = await f.load();
+  assert.equal(review.begunBefore, true);
+  assert.equal(review.timed, false);
+  assert.deepEqual(review.questions.map((q) => q.seconds), [null, null, null]);
+  assert.deepEqual(review.questions.map((q) => q.letters), [[], [], []]);
+  assert.deepEqual(review.questions.map((q) => q.chosen), ['A', 'D', null]);
 });
 
 test('a block with nothing recorded is reviewed without times', async () => {

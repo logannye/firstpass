@@ -1057,9 +1057,10 @@ In the order that unblocks the most.
   the page and the dashboard count it again from the stored answers and
   today's key. From the instant in `ACTIVITY_START`
   (`lib/exam/activity-core.ts`) the time on each question and each change of
-  answer are recorded and shown there too; a block taken before it has no
-  times, and its page says so. A study block left open stays open until the
-  student resumes it, and while it is open no exam day can be begun.
+  answer are recorded and shown there too; nothing recorded is shown for a
+  block begun before it, and its page says from when times are recorded. A
+  study block left open stays open until the student resumes it, and while
+  it is open no exam day can be begun.
 - **Sign-up does not verify the email address.** A mistyped address makes an
   account whose password can never be reset. Fixed by turning on email
   confirmation, which the sender can now carry ("Once the vendor accounts

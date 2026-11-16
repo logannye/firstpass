@@ -35,9 +35,12 @@ export type BlockQuestion = {
 
 export type BlockReview = {
   endedAt: string; size: number; correct: number; given: number;
-  // Whether any question of the block has a time. A block taken before
-  // recording began has none, and the page says so instead of showing zeros.
-  timed: boolean; recordedFrom: string; questions: BlockQuestion[];
+  // Whether any question of the block has a time. A block with none says so
+  // instead of showing zeros.
+  timed: boolean;
+  // Whether the block began before recording did (ACTIVITY_START). Nothing
+  // recorded for such a block is shown: see buildBlockReview.
+  begunBefore: boolean; recordedFrom: string; questions: BlockQuestion[];
 };
 
 export type ReviewItem = {
@@ -87,14 +90,20 @@ function lettersOf(answers: unknown, chosen: string | null): string[] {
 }
 
 export function buildBlockReview(input: {
-  block: { item_ids: string[]; size: number; ended_at: string };
+  block: { item_ids: string[]; size: number; started_at: string; ended_at: string };
   items: ReviewItem[];
   responses: { item_id: string; chosen: string | null; marked: boolean }[];
   activity: { item_id: string; seconds_open: number; answers: AnswerChange[] }[];
 }): BlockReview {
   const items = new Map(input.items.map((row) => [row.id, row]));
   const responses = new Map(input.responses.map((row) => [row.item_id, row]));
-  const activity = new Map(input.activity.map((row) => [row.item_id, row]));
+  // A block that was open when recording was turned on has a record that
+  // begins part-way through it: its times are too short, and its histories
+  // can be missing their first answers. So nothing recorded is shown unless
+  // the block began at ACTIVITY_START or later. A start that cannot be read
+  // counts as before: better no time than a wrong one.
+  const begunBefore = !(Date.parse(input.block.started_at) >= Date.parse(ACTIVITY_START));
+  const activity = new Map((begunBefore ? [] : input.activity).map((row) => [row.item_id, row]));
 
   const questions = input.block.item_ids.map((id, index): BlockQuestion => {
     const item = items.get(id);
@@ -130,6 +139,7 @@ export function buildBlockReview(input: {
     correct: questions.filter((q) => q.correct).length,
     given: questions.length,
     timed: questions.some((q) => q.seconds !== null),
+    begunBefore,
     recordedFrom: ACTIVITY_START,
     questions,
   };

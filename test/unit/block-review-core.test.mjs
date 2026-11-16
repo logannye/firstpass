@@ -16,7 +16,12 @@ const item = (id, answer, over = {}) => ({
 });
 // Three questions, keyed A, B, C.
 const ITEMS = [item('q1', 'A'), item('q2', 'B'), item('q3', 'C')];
-const BLOCK = { item_ids: ['q1', 'q2', 'q3'], size: 3, ended_at: '2026-11-20T15:00:00.000Z' };
+// The block began an hour after recording did, whenever that is set to be.
+const RECORDING = Date.parse(ACTIVITY_START);
+const iso = (ms) => new Date(ms).toISOString();
+const BEGAN = iso(RECORDING + 60 * 60 * 1000);
+const ENDED = iso(RECORDING + 75 * 60 * 1000);
+const BLOCK = { item_ids: ['q1', 'q2', 'q3'], size: 3, started_at: BEGAN, ended_at: ENDED };
 const answer = (item_id, chosen, marked = false) => ({ item_id, chosen, marked });
 const timed = (item_id, seconds_open, answers = []) => ({ item_id, seconds_open, answers });
 const build = (over = {}) => buildBlockReview({ block: BLOCK, items: ITEMS, responses: [], activity: [], ...over });
@@ -44,8 +49,41 @@ test('what was answered, what was right, what was marked', () => {
   assert.equal(review.correct, 1);
   assert.equal(review.given, 3);
   assert.equal(review.size, 3);
-  assert.equal(review.endedAt, '2026-11-20T15:00:00.000Z');
+  assert.equal(review.endedAt, ENDED);
   assert.equal(review.recordedFrom, ACTIVITY_START);
+  // Nothing was recorded for it, and it did not begin before recording did.
+  assert.equal(review.begunBefore, false);
+});
+
+// A block that was open when recording was turned on has a record that
+// begins part-way through it. A time from such a record is too short, and a
+// history from it can be missing its first answers, so none of it is shown.
+test('nothing recorded is shown for a block that began before recording did', () => {
+  const record = { ...PLAIN, activity: [timed('q1', 90), timed('q2', 91, [[12, 'B'], [40, 'D']])] };
+  const before = build({ ...record, block: { ...BLOCK, started_at: iso(RECORDING - 1000) } });
+  assert.equal(before.begunBefore, true);
+  assert.equal(before.timed, false);
+  assert.deepEqual(column(before, 'seconds'), [null, null, null]);
+  assert.deepEqual(column(before, 'letters'), [[], [], []]);
+  assert.deepEqual(column(before, 'slow'), [false, false, false]);
+  assert.deepEqual(column(before, 'changed'), [false, false, false]);
+  // What was answered is the block's own, and is shown as ever.
+  assert.deepEqual(column(before, 'chosen'), ['A', 'D', null]);
+  assert.equal(before.correct, 1);
+
+  // The instant itself is not before.
+  const onTheInstant = build({ ...record, block: { ...BLOCK, started_at: ACTIVITY_START } });
+  assert.equal(onTheInstant.begunBefore, false);
+  assert.equal(onTheInstant.timed, true);
+  assert.deepEqual(column(onTheInstant, 'seconds'), [90, 91, null]);
+  assert.deepEqual(column(onTheInstant, 'letters'), [[], ['B', 'D'], []]);
+
+  // A start that cannot be read is treated as before: better no time than a wrong one.
+  for (const started_at of [undefined, null, 'x']) {
+    const unknown = build({ ...record, block: { ...BLOCK, started_at } });
+    assert.equal(unknown.begunBefore, true, String(started_at));
+    assert.equal(unknown.timed, false, String(started_at));
+  }
 });
 
 test('how long each question was open, and which were slow', () => {

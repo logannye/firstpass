@@ -22,6 +22,7 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 import { BASE } from './server.mjs';
 import { sessionFor, userIdFor, forgetHistory, haveEnv } from './session.mjs';
+import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
 
 // This file's OWN two users: see the warning in session.mjs.
 const OWNER = 'firstpass-blockreview-test@mailinator.com';
@@ -33,6 +34,10 @@ const skip = !haveEnv && 'Supabase env not set';
 
 const MIN = 60 * 1000;
 const HOUR = 60 * MIN;
+// Nothing recorded is shown for a block that began before this instant
+// (lib/exam/block-review-core.ts), so the blocks whose record this file
+// reads back begin after it, whenever it is set to be.
+const RECORDING = Date.parse(ACTIVITY_START);
 
 const rest = (path, init = {}) => fetch(`${URL_}/rest/v1/${path}`, {
   ...init,
@@ -119,7 +124,7 @@ before(async () => {
   const open = bank.slice(10, 20);
   const exam = bank.slice(20, 40);
   const [finished, active] = await insert('blocks', [
-    studyBlock(owner, done, now - 3 * HOUR),
+    studyBlock(owner, done, Math.max(now - 3 * HOUR, RECORDING + MIN)),
     studyBlock(owner, open, now - 1 * HOUR, { status: 'active', ended_at: null }),
   ]);
   const dayStart = now - 30 * HOUR;
@@ -345,6 +350,21 @@ test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 
     const [ending] = await rowsOf(`block_activity?select=ended_by,seconds_used&block_id=eq.${blockId}`);
     assert.equal(ending?.ended_by, 'student');
     assert.ok(ending.seconds_used >= 3);
+
+    // The block was begun a moment ago. If that is before the instant
+    // recording begins, the page would show none of its record, so the block
+    // is moved past that instant. Nothing but its two times changes.
+    const [taken] = await rowsOf(`blocks?select=started_at&id=eq.${blockId}`);
+    if (Date.parse(taken.started_at) < RECORDING) {
+      const moved = await rest(`blocks?id=eq.${blockId}`, {
+        method: 'PATCH',
+        body: JSON.stringify({
+          started_at: new Date(RECORDING + MIN).toISOString(),
+          ended_at: new Date(RECORDING + 2 * MIN).toISOString(),
+        }),
+      });
+      assert.ok(moved.ok, `could not move the block past the start of recording: ${moved.status}`);
+    }
 
     await page.goto(`${BASE}/dashboard`);
     await page.click(`a[href="/dashboard/blocks/${blockId}"]`);

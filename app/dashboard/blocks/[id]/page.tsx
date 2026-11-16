@@ -108,10 +108,13 @@ export default async function StudyBlockPage({
             {`${review.correct} of ${review.given} correct${percent === null ? '' : ` (${percent}%)`}`}
           </span>
         </p>
-        {!review.timed && (
+        {review.begunBefore && (
           <p className="mt-4 leading-relaxed text-muted">
             Time on each question is recorded from <LocalTime iso={review.recordedFrom} kind="date" />.
           </p>
+        )}
+        {!review.timed && !review.begunBefore && (
+          <p className="mt-4 leading-relaxed text-muted">No time was recorded for this block.</p>
         )}
         <nav aria-label="Questions shown" className="mt-8">
           <ul className="flex flex-wrap gap-x-6 gap-y-2">

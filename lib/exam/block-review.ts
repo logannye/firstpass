@@ -73,7 +73,10 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
   return buildBlockReview({
     // A block the server closed without a stamp ended, as far as anyone can
     // say, when it began: the dashboard's list says the same (rule 5).
-    block: { item_ids: itemIds, size: Number(block.size), ended_at: block.ended_at ?? block.started_at },
+    block: {
+      item_ids: itemIds, size: Number(block.size),
+      started_at: block.started_at, ended_at: block.ended_at ?? block.started_at,
+    },
     items,
     responses: responses.map((row) => ({ item_id: row.item_id, chosen: row.chosen ?? null, marked: !!row.marked })),
     activity: activity.map((row) => ({

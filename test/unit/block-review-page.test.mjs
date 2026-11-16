@@ -15,6 +15,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
 import * as core from '../../lib/exam/block-review-core.ts';
 import * as reportCore from '../../lib/exam/report-core.ts';
+import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
 
 const BLOCK_ID = '00000000-0000-4000-8000-0000000000b1';
 const options = (first) => ['A', 'B', 'C', 'D', 'E'].map((label) => ({
@@ -26,7 +27,13 @@ const ITEMS = [
   { id: 'q3', answer: 'C', stem: 'Stem of q3', options: options(),
     media: { src: 'img/q281-rhythm-strip.svg', alt: 'A rhythm strip' }, explanation: 'Why C' },
 ];
-const BLOCK = { item_ids: ['q1', 'q2', 'q3'], size: 3, ended_at: '2026-11-20T15:00:00.000Z' };
+// The block began an hour after recording did, whenever that is set to be.
+const RECORDING = Date.parse(ACTIVITY_START);
+const BLOCK = {
+  item_ids: ['q1', 'q2', 'q3'], size: 3,
+  started_at: new Date(RECORDING + 60 * 60 * 1000).toISOString(),
+  ended_at: new Date(RECORDING + 75 * 60 * 1000).toISOString(),
+};
 const RESPONSES = [
   { item_id: 'q1', chosen: 'A', marked: false },
   { item_id: 'q2', chosen: 'D', marked: true },
@@ -36,7 +43,13 @@ const ACTIVITY = [
   { item_id: 'q2', seconds_open: 91, answers: [[12, 'B'], [40, 'D']] },
 ];
 const TIMED = core.buildBlockReview({ block: BLOCK, items: ITEMS, responses: RESPONSES, activity: ACTIVITY });
-const UNTIMED = core.buildBlockReview({ block: BLOCK, items: ITEMS, responses: RESPONSES, activity: [] });
+// The same block with nothing recorded for it.
+const UNRECORDED = core.buildBlockReview({ block: BLOCK, items: ITEMS, responses: RESPONSES, activity: [] });
+// The same block, record and all, begun a second before recording did.
+const BEFORE = core.buildBlockReview({
+  block: { ...BLOCK, started_at: new Date(RECORDING - 1000).toISOString() },
+  items: ITEMS, responses: RESPONSES, activity: ACTIVITY,
+});
 
 const link = ({ children, ...props }) => React.createElement('a', props, children);
 const edges = (world) => ({
@@ -147,11 +160,12 @@ test('a filter with no question says so', async () => {
   assert.doesNotMatch(html, /Question \d/);
 });
 
-test('a block taken before recording began says when recording begins, and offers no filter by time', async () => {
-  const page = blockPage(world({ review: UNTIMED }));
+test('a block begun before recording did says when recording begins, and shows nothing of its record', async () => {
+  const page = blockPage(world({ review: BEFORE }));
   const html = await page();
   assert.ok(html.includes('Time on each question is recorded from'));
-  assert.ok(html.includes(core.buildBlockReview({ block: BLOCK, items: ITEMS, responses: [], activity: [] }).recordedFrom));
+  assert.ok(html.includes(ACTIVITY_START), 'the date is the one recording began on');
+  assert.ok(!html.includes('No time was recorded for this block.'));
   assert.ok(!html.includes('Over 90 seconds'));
   assert.ok(!html.includes('Changed answer'));
   assert.ok(!html.includes('Time open'));
@@ -161,8 +175,19 @@ test('a block taken before recording began says when recording begins, and offer
   assert.ok(!asked.includes('No questions here.'));
 });
 
-test('a timed block does not say when recording begins', async () => {
-  assert.ok(!(await blockPage(world())()).includes('Time on each question is recorded from'));
+test('a later block with nothing recorded says so, and does not say when recording begins', async () => {
+  const html = await blockPage(world({ review: UNRECORDED }))();
+  assert.ok(html.includes('No time was recorded for this block.'));
+  assert.ok(!html.includes('Time on each question is recorded from'));
+  assert.ok(!html.includes('Over 90 seconds'));
+  assert.ok(!html.includes('Changed answer'));
+  assert.ok(!html.includes('Time open'));
+});
+
+test('a timed block says neither', async () => {
+  const html = await blockPage(world())();
+  assert.ok(!html.includes('Time on each question is recorded from'));
+  assert.ok(!html.includes('No time was recorded for this block.'));
 });
 
 test('a figure is shown from the exam image folder', async () => {

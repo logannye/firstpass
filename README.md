@@ -826,8 +826,14 @@ how many answers are struck out, how many highlights there are, whether
 there is a note, and how often the lab values and the calculator were
 opened. For the block: whether its clock or the student ended it, and how
 much of its clock was used. Time counts only while the page is visible and
-the screen is not locked. A block taken before that instant has no times,
-and its page says from when they are recorded.
+the screen is not locked.
+
+Nothing recorded is shown for a block that began before that instant, and
+its page says from when times are recorded. Such a block was open when
+recording was turned on, so its record begins part-way through it and its
+times would be too short. This is why `ACTIVITY_START` is set a little after
+the release that records went live, never before it. A later block with
+nothing recorded says that no time was recorded for it.
 
 What a note says, which words are highlighted and which answers are struck
 out never leave the browser. `js/activity.js` takes a count, a count and a

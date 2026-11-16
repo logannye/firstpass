@@ -12,9 +12,13 @@
 // (supabase/migrations/20261116000000_block_activity.sql), so a mistake here
 // is refused there. test/unit/activity-core.test.mjs holds this file.
 
-// The instant recording began. A block that started before it has no record
-// of how it was taken, and a report says so instead of showing zeros.
-// It is set to the day of shipping.
+// The instant recording began. Nothing recorded is shown for a block that
+// started before it: such a block was open when recording was turned on, so
+// its record begins part-way through and its times would be too short. Its
+// page says from when times are recorded instead (block-review-core.ts).
+//
+// So this must not be earlier than the moment the release that records was
+// live for every student. It is set a little after that release was made.
 export const ACTIVITY_START = '2026-11-17T00:00:00.000Z';
 
 // A question's list of visits, of answer changes and of mark changes each
