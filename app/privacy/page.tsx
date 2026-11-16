@@ -44,14 +44,23 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
           <li>the study blocks and exam days you start, and when each began and ended;</li>
           <li>which questions were in each block;</li>
           <li>the answer you chose for each question, and whether you marked it;</li>
-          <li>where you are in an unfinished exam day, including the time left on its clocks.</li>
+          <li>where you are in an unfinished exam day, including the time left on its clocks;</li>
+          <li>when each question was open and for how long, each change of your answer and of its mark, and when in the block each happened;</li>
+          <li>
+            how you used the tools on each question: how many answers you had struck out, how many
+            highlights you had made, whether you had written a note, and how often you opened the lab
+            values and the calculator;
+          </li>
+          <li>how each block ended, by its clock or by you, and how much of its clock was used.</li>
         </ul>
 
         <h3>What stays in your browser</h3>
         <p>
-          Your notes, highlights, struck-out answers and display settings, along with a working copy of
-          the block you are in, are kept in your browser&rsquo;s storage on your own device. They are
-          not sent to us. Clearing your browser&rsquo;s site data removes them.
+          Your notes, your highlights, the answers you struck out and your display settings, along with
+          a working copy of the block you are in, are kept in your browser&rsquo;s storage on your own
+          device. What a note says, which words you highlighted and which answers you struck out are
+          not sent to us. We record only the counts listed above. Clearing your browser&rsquo;s site
+          data removes what is kept in your browser. It does not change what is stored on our servers.
         </p>
 
         <h3>Technical records</h3>
@@ -105,6 +114,15 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
             and how you used the clock.
           </li>
           <li>To show you your completed answers and available explanations after a study block or exam day has ended.</li>
+          <li>
+            To show you how you took a finished study block: how long each question was open and the
+            answers you chose on the way.
+          </li>
+          <li>
+            To build the reports of your own practice from the rest of what is recorded about how you
+            took a block: each change of a question&rsquo;s mark, your use of the tools, and how each
+            block ended.
+          </li>
           <li>
             To show you how you are doing across your blocks and exam days: your answers counted over time
             and by subject.

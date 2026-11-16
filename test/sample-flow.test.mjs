@@ -87,6 +87,19 @@ test('Begin Block starts five questions on a 7:30 clock', async () => {
   assert.equal(state.mode, 'study');
 });
 
+// How a block is taken is recorded for a signed-in student's blocks only
+// (js/activity.js). The sample has no account to record for.
+test('the sample does not load the recorder, and works without it', async () => {
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  assert.equal(await page.evaluate(() => typeof window.S1.activity), 'undefined');
+  assert.equal(await page.evaluate(() => 'activity' in S1.state.get()), false);
+  await page.click('.ITSMCOptionMarker[value="A"]');
+  await page.click('#ProceedBtn');
+  assert.equal(await page.evaluate(() => S1.state.get().currentIndex), 1);
+  assert.equal(await page.evaluate(() => 'activity' in S1.state.get()), false);
+});
+
 test('the question that is a table of changes renders as one', async () => {
   await page.click('#beginBlock');
   await page.waitForSelector('.ITSStemText');

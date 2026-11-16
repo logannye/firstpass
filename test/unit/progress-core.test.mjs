@@ -6,7 +6,7 @@
 // 2026-11-13-study-dashboard-design.md, "What the numbers mean".
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildProgress } from '../../lib/exam/progress-core.ts';
+import { buildProgress, studyBlockLines } from '../../lib/exam/progress-core.ts';
 
 const MIN = 60 * 1000;
 const HOUR = 60 * MIN;
@@ -149,6 +149,25 @@ test('rule 4: only the last eight study blocks are listed', () => {
   const made = Array.from({ length: 10 }, (_, k) => block(`b${k}`, 1 + 10 * k, 'cccccccccc', k * HOUR));
   const p = progressOf(made);
   assert.deepEqual(p.recent.map((r) => r.id), ['b9', 'b8', 'b7', 'b6', 'b5', 'b4', 'b3', 'b2']);
+});
+
+test('rule 4: every finished study block has a line, and the dashboard shows the first eight of them', () => {
+  const made = [
+    ...Array.from({ length: 10 }, (_, k) => block(`b${k}`, 1 + 10 * k, k === 9 ? 'ccccccccwb' : 'cccccccccc', k * HOUR)),
+    block('left', 101, 'cccccccccc', 11 * HOUR, { status: 'abandoned' }),
+    block('exam', 111, 'cccccccccc', 12 * HOUR, { mode: 'exam', deadline_at: at(12 * HOUR + 30 * MIN) }),
+    block('old', 121, 'cccccccccc', -400 * DAY),
+  ];
+  const lines = studyBlockLines({
+    blocks: made.map((m) => m.row), answers: made.flatMap((m) => m.answers), items: ITEMS,
+  });
+  assert.deepEqual(lines.map((r) => r.id), ['b9', 'b8', 'b7', 'b6', 'b5', 'b4', 'b3', 'b2', 'b1', 'b0']);
+  assert.deepEqual(lines[0], { id: 'b9', endedAt: at(9 * HOUR + 15 * MIN), size: 10, correct: 8, given: 10 });
+  assert.deepEqual(lines[9], { id: 'b0', endedAt: at(15 * MIN), size: 10, correct: 10, given: 10 });
+
+  const p = progressOf(made);
+  assert.equal(p.recent.length, 8);
+  assert.deepEqual(p.recent, lines.slice(0, 8));
 });
 
 test('rule 5: the last 7 days is 168 hours back from now, by when the block ended', () => {

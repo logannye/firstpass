@@ -27,13 +27,16 @@ const shell = (html) => html.slice(html.indexOf('<body>'), html.indexOf('<script
 
 // ---------------------------------------------------------------- the page
 
-test('sample.html is index.html with the server swapped out, and nothing else', () => {
+test('sample.html is index.html with the server swapped out and the recorder left out, and nothing else', () => {
   const index = read('index.html');
   const sample = read('sample.html');
 
   const expected = scripts(index).flatMap((src) => {
     if (src === 'js/api.js') return ['data/sample-items.js', 'js/sample-api.js'];
     if (src === 'js/app.js') return ['js/sample.js', 'js/app.js'];
+    // How a block is taken is recorded for a signed-in student's own blocks.
+    // The sample has no account and no server, and records nothing.
+    if (src === 'js/activity.js') return [];
     return [src];
   });
   assert.deepEqual(scripts(sample), expected);
@@ -42,10 +45,10 @@ test('sample.html is index.html with the server swapped out, and nothing else', 
   assert.match(sample, /<script>S1\.app\.start\(\);<\/script>/);
 });
 
-test('the sample page never loads the bank or the network module', () => {
+test('the sample page never loads the bank, the network module or the recorder', () => {
   const loaded = scripts(read('sample.html'));
   assert.ok(loaded.length > 20, 'the script list was not read');
-  assert.deepEqual(loaded.filter((src) => /questions|js\/api\.js/.test(src)), []);
+  assert.deepEqual(loaded.filter((src) => /questions|js\/api\.js|js\/activity\.js/.test(src)), []);
 });
 
 test('nothing the sample adds can reach the network', () => {

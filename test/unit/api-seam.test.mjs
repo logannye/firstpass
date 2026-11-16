@@ -10,8 +10,10 @@ import { dirname, join } from 'node:path';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 
-function loadApi(fetchImpl, nowImpl) {
-  const win = { fetch: fetchImpl, setTimeout, clearTimeout };
+// `extra` is put on the window as it is: timers a test fires by hand, or an
+// addEventListener that keeps what was listened for.
+function loadApi(fetchImpl, nowImpl, extra = {}) {
+  const win = { fetch: fetchImpl, setTimeout, clearTimeout, ...extra };
   if (nowImpl) win.Date = { now: nowImpl };
   new Function('window', readFileSync(join(root, 'js/api.js'), 'utf8'))(win);
   return win.S1.api;
@@ -20,7 +22,10 @@ function loadApi(fetchImpl, nowImpl) {
 function recorder(response = { ok: true, json: {} }) {
   const calls = [];
   const fake = async (url, opts = {}) => {
-    calls.push({ url, method: opts.method ?? 'GET', body: opts.body ? JSON.parse(opts.body) : null });
+    const call = { url, method: opts.method ?? 'GET', body: opts.body ? JSON.parse(opts.body) : null };
+    // Only where it is set, so that the calls that do not set it compare as before.
+    if (opts.keepalive) call.keepalive = true;
+    calls.push(call);
     return { ok: response.ok, status: response.ok ? 200 : 500, json: async () => response.json };
   };
   return { calls, fake };
@@ -233,4 +238,248 @@ test('a failure whose body is not JSON still rejects with its status', async () 
   });
   const bare = loadApi(async () => ({ ok: false, status: 503 }));
   await assert.rejects(() => bare.startExamSession(), (error) => error.status === 503 && error.body === null);
+});
+
+// ---- Recording how a block is taken ----------------------------------------
+//
+// A queue of its own in js/api.js. The rule these hold: it may fail, hang or
+// be refused, and nothing that saves an answer or ends a block waits for it.
+
+// Timers that go off only when a test says so.
+function handTimers() {
+  let seq = 0;
+  const live = new Map();
+  return {
+    setTimeout(fn, ms) { live.set(++seq, { fn, ms }); return seq; },
+    clearTimeout(id) { live.delete(id); },
+    waiting: () => [...live.values()].map((timer) => timer.ms),
+    fire(ms) {
+      for (const [id, timer] of [...live]) if (timer.ms === ms) { live.delete(id); timer.fn(); }
+    },
+  };
+}
+const just = (handed) => ({ setTimeout: handed.setTimeout, clearTimeout: handed.clearTimeout });
+const fine = { ok: true, status: 200, json: async () => ({ ok: true, stored: 1 }) };
+const settle = () => new Promise(setImmediate);
+const Q1 = { itemId: 'q1', rev: 1 };
+const Q2 = { itemId: 'q2', rev: 1 };
+const Q3 = { itemId: 'q3', rev: 1 };
+
+test('an immediate activity send is one PATCH to the activity path', async () => {
+  const { calls, fake } = recorder();
+  const api = loadApi(fake);
+  // Whatever a question's record holds is passed on as it is given.
+  const body = { items: [{ itemId: 'q1', rev: 1, anything: [[0, 30]] }], block: { endedBy: 'student', secondsUsed: 30 } };
+  const out = api.syncActivity('b1', body, true);
+  assert.equal(out, undefined, 'there is nothing for a caller to wait on');
+  assert.equal(calls.length, 1, 'an immediate send goes in the same turn');
+  await api.flushActivity();
+  assert.deepEqual(calls, [{ url: '/api/block/b1/activity', method: 'PATCH', body, keepalive: true }]);
+});
+
+test('study sends are gathered for two seconds and merged by question', async () => {
+  const A2 = { itemId: 'q1', rev: 2 };
+  {
+    const { calls, fake } = recorder();
+    const timers = handTimers();
+    const api = loadApi(fake, null, just(timers));
+    api.syncActivity('b1', { items: [Q1] });
+    api.syncActivity('b1', { items: [A2, Q2] });
+    assert.equal(calls.length, 0, 'a study send waits');
+    assert.deepEqual(timers.waiting(), [2000], 'one timer, of two seconds');
+    await api.flushActivity();
+    assert.deepEqual(calls.map((call) => call.body), [{ items: [A2, Q2] }]);
+    assert.deepEqual(timers.waiting(), [], 'the send cleared the timer');
+  }
+  {
+    // And the timer itself sends, with how the block ended kept from the
+    // later of two bodies.
+    const { calls, fake } = recorder();
+    const timers = handTimers();
+    const api = loadApi(fake, null, just(timers));
+    api.syncActivity('b1', { items: [Q1], block: { endedBy: 'clock', secondsUsed: 1 } });
+    api.syncActivity('b1', { items: [Q2], block: { endedBy: 'student', secondsUsed: 2 } });
+    api.syncActivity('b1', { items: [A2] });
+    timers.fire(2000);
+    await api.flushActivity();
+    assert.deepEqual(calls.map((call) => call.body),
+      [{ items: [A2, Q2], block: { endedBy: 'student', secondsUsed: 2 } }]);
+  }
+});
+
+test('one recording request at a time', async () => {
+  const calls = [];
+  let release;
+  const api = loadApi(async (_url, opts) => {
+    calls.push(JSON.parse(opts.body));
+    if (calls.length === 1) await new Promise((resolve) => { release = resolve; });
+    return fine;
+  });
+  api.syncActivity('b1', { items: [Q1] }, true);
+  api.syncActivity('b1', { items: [{ itemId: 'q1', rev: 2 }, Q2] }, true);
+  api.syncActivity('b1', { items: [{ itemId: 'q2', rev: 2 }] }, true);
+  await settle();
+  assert.equal(calls.length, 1, 'a second request went while the first was open');
+  release();
+  await api.flushActivity();
+  assert.deepEqual(calls, [
+    { items: [Q1] },
+    { items: [{ itemId: 'q1', rev: 2 }, { itemId: 'q2', rev: 2 }] },
+  ]);
+});
+
+test('a failed recording send does not throw and goes with the next one', async () => {
+  const calls = [];
+  const api = loadApi(async (_url, opts) => {
+    calls.push(JSON.parse(opts.body));
+    if (calls.length === 1) throw new TypeError('offline');
+    return fine;
+  });
+  assert.doesNotThrow(() => api.syncActivity('b1', { items: [Q1] }, true));
+  await settle();
+  assert.equal(calls.length, 1, 'a failed send is not sent again by itself');
+  await api.flushActivity();
+  assert.deepEqual(calls[1], { items: [Q1] });
+  await api.flushActivity();
+  assert.equal(calls.length, 2, 'once delivered it is not sent again');
+});
+
+test('what gathers while offline goes as one body', async () => {
+  const calls = [];
+  let online = false;
+  const api = loadApi(async (_url, opts) => {
+    calls.push(JSON.parse(opts.body));
+    if (!online) throw new TypeError('offline');
+    return fine;
+  });
+  for (const record of [Q1, Q2, Q3]) {
+    api.syncActivity('b1', { items: [record] }, true);
+    await api.flushActivity();
+  }
+  const before = calls.length;
+  online = true;
+  await api.flushActivity();
+  assert.equal(calls.length, before + 1);
+  assert.deepEqual(calls.at(-1), { items: [Q1, Q2, Q3] });
+});
+
+// The fetch for these two never answers a recording, and the timers are
+// fired by hand, so the twenty-second timer never gives up on it either.
+// Anything that waited for a recording would then wait for ever (measured
+// 2026-11-15 with flush() made to wait: the file hung, it did not fail), so
+// what must not wait is given one second, and says what it was if it does.
+function within(promise, what) {
+  let timer;
+  const late = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`${what} waited for a recording that never answers`)), 1000);
+  });
+  return Promise.race([promise, late]).finally(() => clearTimeout(timer));
+}
+function neverRecorded() {
+  const calls = [];
+  const timers = handTimers();
+  const api = loadApi((url, opts = {}) => {
+    calls.push({ url, method: opts.method ?? 'GET' });
+    if (url.endsWith('/activity')) return new Promise(() => {});
+    return Promise.resolve({ ok: true, status: 200, json: async () => ({ ok: true }) });
+  }, null, just(timers));
+  return { api, calls };
+}
+
+test('the answer flush never waits for a recording', async () => {
+  const { api, calls } = neverRecorded();
+  api.syncActivity('b1', { items: [Q1] }, true);
+  api.syncActivity('b1', { items: [Q2] });
+  await within(api.syncResponse('b1', 'q1', { chosen: 'B' }, true), 'an exam answer');
+  api.syncResponse('b1', 'q2', { chosen: 'C' });
+  await within(api.flush(), 'the answer flush');
+  assert.deepEqual(calls.filter((call) => call.url.endsWith('/response')).length, 2);
+  assert.equal(calls.filter((call) => call.url.endsWith('/activity')).length, 1,
+    'the answer flush sent a recording');
+});
+
+test('ending or abandoning a block does not wait for a recording', async () => {
+  const { api, calls } = neverRecorded();
+  api.syncActivity('b1', { items: [Q1] }, true);
+  await within(api.endBlock('b1', []), 'ending a block');
+  await within(api.abandonBlock('b2'), 'abandoning a block');
+  assert.deepEqual(calls.map((call) => call.url),
+    ['/api/block/b1/activity', '/api/block/b1/end', '/api/block/b2/abandon']);
+});
+
+test('a recording request that never answers is given up after 20 seconds', async () => {
+  const timers = handTimers();
+  const calls = [];
+  let release;
+  const api = loadApi((_url, opts) => {
+    calls.push(JSON.parse(opts.body));
+    if (calls.length === 1) return new Promise((resolve) => { release = resolve; });
+    return Promise.resolve(fine);
+  }, null, just(timers));
+  api.syncActivity('b1', { items: [Q1] }, true);
+  assert.deepEqual(timers.waiting(), [20000]);
+  api.syncActivity('b1', { items: [Q2] }, true);
+  await settle();
+  assert.equal(calls.length, 1, 'the second waits behind the first');
+  timers.fire(20000);
+  await api.flushActivity();
+  assert.deepEqual(calls.slice(1), [{ items: [Q1, Q2] }], 'the record given up on goes again, with what came after');
+  // The first request answering at last changes nothing.
+  release(fine);
+  await settle();
+  await api.flushActivity();
+  assert.equal(calls.length, 2);
+  assert.deepEqual(timers.waiting(), []);
+});
+
+// A refusal is the server's answer to that body, and the same body would get
+// the same answer. Kept, it would be sent again with every later record.
+test('a record the server refuses for good is dropped, and one it could not take is kept', async () => {
+  const sentFor = async (status) => {
+    let calls = 0;
+    const api = loadApi(async () => { calls += 1; return { ok: false, status, json: async () => ({ error: 'no' }) }; });
+    api.syncActivity('b1', { items: [Q1] }, true);
+    await api.flushActivity();
+    await api.flushActivity();
+    return calls;
+  };
+  for (const status of [400, 404, 409, 413]) assert.equal(await sentFor(status), 1, `${status} was sent again`);
+  for (const status of [401, 408, 429, 500, 503]) assert.equal(await sentFor(status), 3, `${status} was not kept`);
+});
+
+test("one block's failing record does not hold up another block's", async () => {
+  const calls = [];
+  const api = loadApi(async (url) => {
+    calls.push(url);
+    if (url.includes('/b1/')) throw new TypeError('offline');
+    return fine;
+  }, null, just(handTimers()));
+  api.syncActivity('b1', { items: [Q1] });
+  api.syncActivity('b2', { items: [Q1] });
+  await api.flushActivity();
+  assert.deepEqual(calls, ['/api/block/b1/activity', '/api/block/b2/activity']);
+});
+
+test('coming back online sends what gathered, answers and recordings both', async () => {
+  const listeners = {};
+  const { calls, fake } = recorder();
+  const api = loadApi(fake, null, {
+    ...just(handTimers()), addEventListener: (name, listener) => { listeners[name] = listener; },
+  });
+  api.syncActivity('b1', { items: [Q1] });
+  api.syncResponse('b1', 'q1', { chosen: 'B' });
+  assert.equal(calls.length, 0);
+  listeners.online();
+  await api.flush();
+  await api.flushActivity();
+  assert.deepEqual(calls.map((call) => call.url).sort(), ['/api/block/b1/activity', '/api/block/b1/response']);
+});
+
+test('recording never throws into the exam, whatever it is handed', async () => {
+  const api = loadApi(() => { throw new Error('fetch itself threw'); }, null, just(handTimers()));
+  for (const body of [null, undefined, 7, 'x', {}, { items: 7 }, { items: [null, 7] }]) {
+    assert.doesNotThrow(() => api.syncActivity('b1', body, true), JSON.stringify(body));
+    assert.doesNotThrow(() => api.syncActivity('b1', body), JSON.stringify(body));
+  }
+  await api.flushActivity();
 });

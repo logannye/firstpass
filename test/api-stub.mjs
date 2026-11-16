@@ -127,6 +127,10 @@ export async function installApiStub(page, options = {}) {
     });
     window.S1 = window.S1 || {};
     window.__stubCalls = [];
+    // What js/activity.js handed over to be sent, in order. A list of its
+    // own: the flow tests compare __stubCalls exactly, and a recording is not
+    // one of the calls they are about.
+    window.__stubActivity = [];
 
     // js/api.js runs AFTER this init script and does `root.S1.api = api`,
     // which silently replaced the stub — the page then really tried to fetch
@@ -193,6 +197,8 @@ export async function installApiStub(page, options = {}) {
       },
       syncResponse: () => {},
       flush: async () => {},
+      syncActivity: (blockId, body) => { window.__stubActivity.push({ blockId, body }); },
+      flushActivity: async () => {},
       // Mirrors the real /end, which marks the block 'ended' so it is no
       // longer the ACTIVE one. Leaving it active here made a reload after End
       // Block resume a finished block — a stub bug that presented as an app bug.

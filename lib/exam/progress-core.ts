@@ -113,6 +113,53 @@ function subjects(
   ];
 }
 
+// Rule 10. The blocks that began on or after the day reports did, in the
+// order they began.
+function sinceReports(blocks: ProgressBlock[]): ProgressBlock[] {
+  return blocks
+    .filter((b) => ms(b.started_at) >= ms(REPORTS_START))
+    .sort((a, b) => ms(a.started_at) - ms(b.started_at) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+}
+
+// Rule 2, for one question of one block. A total that leaves a question out
+// is a total nobody can stand behind, so a question that is not in the bank
+// stops the figures.
+function scorer(answers: AnswerRow[], items: ItemRow[]): (block: ProgressBlock, itemId: string) => Outcome {
+  const bank = new Map(items.map((i) => [i.id, i]));
+  const chosen = new Map<string, string | null>();
+  for (const a of answers) chosen.set(`${a.block_id} ${a.item_id}`, a.chosen);
+  return (block, itemId) => {
+    const item = bank.get(itemId);
+    if (!item) throw new Error(`progress: question ${itemId} of block ${block.id} is not in the bank`);
+    const letter = chosen.get(`${block.id} ${itemId}`) || null;
+    return { item, correct: letter !== null && letter === item.answer, endedAt: endOf(block) };
+  };
+}
+
+// Rule 4. Each finished study block's own score, repeats included, newest
+// first. The dashboard shows the first RECENT_LIMIT of these; the list of
+// every block (app/dashboard/blocks) shows them all.
+export function studyBlockLines(input: {
+  blocks: ProgressBlock[];
+  answers: AnswerRow[];
+  items: ItemRow[];
+}): RecentBlock[] {
+  const outcomeOf = scorer(input.answers, input.items);
+  return sinceReports(input.blocks)
+    .filter((b) => b.mode === 'study' && counts(b))
+    .sort((a, b) => endOf(b) - endOf(a) || (a.id < b.id ? 1 : -1))
+    .map((b): RecentBlock => {
+      const outcomes = b.item_ids.map((itemId) => outcomeOf(b, itemId));
+      return {
+        id: b.id,
+        endedAt: new Date(endOf(b)).toISOString(),
+        size: b.size,
+        correct: outcomes.filter((o) => o.correct).length,
+        given: outcomes.length,
+      };
+    });
+}
+
 export function buildProgress(input: {
   blocks: ProgressBlock[];
   answers: AnswerRow[];
@@ -121,24 +168,8 @@ export function buildProgress(input: {
   order: { systems: string[]; disciplines: string[] };
   now: number;
 }): Progress {
-  // Rule 10.
-  const blocks = input.blocks
-    .filter((b) => ms(b.started_at) >= ms(REPORTS_START))
-    .sort((a, b) => ms(a.started_at) - ms(b.started_at) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
-
-  const bank = new Map(input.items.map((i) => [i.id, i]));
-  const chosen = new Map<string, string | null>();
-  for (const a of input.answers) chosen.set(`${a.block_id} ${a.item_id}`, a.chosen);
-
-  // Rule 2, for one question of one block. A total that leaves a question out
-  // is a total nobody can stand behind, so a question that is not in the bank
-  // stops the figures.
-  const outcomeOf = (block: ProgressBlock, itemId: string): Outcome => {
-    const item = bank.get(itemId);
-    if (!item) throw new Error(`progress: question ${itemId} of block ${block.id} is not in the bank`);
-    const letter = chosen.get(`${block.id} ${itemId}`) || null;
-    return { item, correct: letter !== null && letter === item.answer, endedAt: endOf(block) };
-  };
+  const blocks = sinceReports(input.blocks);
+  const outcomeOf = scorer(input.answers, input.items);
 
   // Rule 3. A question belongs to the first block it was given in, whatever
   // became of that block. It counts if that block does, and otherwise never.
@@ -163,21 +194,8 @@ export function buildProgress(input: {
   const weeks = [...byWeek.keys()].sort().slice(-WEEK_LIMIT)
     .map((weekStart) => ({ weekStart, ...tally(byWeek.get(weekStart)!) }));
 
-  // Rule 4. Each study block's own score, repeats included.
-  const recent = blocks
-    .filter((b) => b.mode === 'study' && counts(b))
-    .sort((a, b) => endOf(b) - endOf(a) || (a.id < b.id ? 1 : -1))
-    .slice(0, RECENT_LIMIT)
-    .map((b): RecentBlock => {
-      const outcomes = b.item_ids.map((itemId) => outcomeOf(b, itemId));
-      return {
-        id: b.id,
-        endedAt: new Date(endOf(b)).toISOString(),
-        size: b.size,
-        correct: outcomes.filter((o) => o.correct).length,
-        given: outcomes.length,
-      };
-    });
+  // Rule 4.
+  const recent = studyBlockLines(input).slice(0, RECENT_LIMIT);
 
   const weekAgo = input.now - 7 * DAY_MS;
 

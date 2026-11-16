@@ -273,15 +273,23 @@ export function RecentBlocks({ progress }: { progress: Progress | null }) {
       <ul className="mt-5 max-w-[46rem]">
         {progress.recent.map((block) => (
           <li key={block.id} className="grid grid-cols-2 gap-x-8 gap-y-1 border-t border-rule py-3 last:border-b sm:grid-cols-[11rem_9rem_minmax(0,1fr)]">
-            <span className="font-semibold text-ink"><LocalTime iso={block.endedAt} kind="date" /></span>
+            {/* The date is the way to the block's own page: every question of
+                it, as it was answered. Rows of one day share a date, so the
+                link is described by its row's score. */}
+            <Link href={`/dashboard/blocks/${block.id}`} aria-describedby={`recent-score-${block.id}`} className={`${rowLink} underline`}>
+              <LocalTime iso={block.endedAt} kind="date" />
+            </Link>
             <span className="text-right text-muted sm:text-left">{`${block.size} questions`}</span>
-            <span className="col-span-2 tabular-nums text-ink sm:col-span-1">
+            <span id={`recent-score-${block.id}`} className="col-span-2 tabular-nums text-ink sm:col-span-1">
               {`${block.correct} of ${block.given} correct`}
               {percentOf(block.correct, block.given) !== null && ` (${percentOf(block.correct, block.given)}%)`}
             </span>
           </li>
         ))}
       </ul>
+      <p className="mt-5">
+        <Link href="/dashboard/blocks" className={rowLink}>All study blocks</Link>
+      </p>
     </section>
   );
 }
