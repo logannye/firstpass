@@ -5,8 +5,10 @@
 // Design: docs/superpowers/specs/2026-11-15-student-analytics-design.md.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import vm from 'node:vm';
 import {
-  buildBlockReview, filterQuestions, asFilter, clock, FILTERS,
+  buildBlockReview, filterQuestions, asFilter, clock, stemPartsOf, FILTERS,
 } from '../../lib/exam/block-review-core.ts';
 import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
 
@@ -165,6 +167,116 @@ test('a figure is shown only from the exam image folder', () => {
   ]) {
     assert.deepEqual(figures(media), [], JSON.stringify(media));
   }
+});
+
+// An option that is a row of a table. Its columns are named once for the
+// question, and "Increased, Decreased, Increased" alone says nothing.
+test('an option that is a row of a table is written with the names of its columns', () => {
+  const headers = ['Serum Calcium', 'Serum Phosphorus', 'Serum Parathyroid Hormone'];
+  const row = (label, cells) => ({ label, text: cells.join(', '), cells });
+  const rows = [
+    row('A', ['Increased', 'Increased', 'Decreased']),
+    // The exam screen reads an arrow aloud as a word, and so does this.
+    row('B', ['\u2191', '\u2193', 'Normal']),
+    // Not a row of the table: a cell too few. It is left as it was written.
+    { label: 'C', text: 'Normal, Normal', cells: ['Normal', 'Normal'] },
+    { label: 'D', text: 'None of these' },
+  ];
+  const first = (over) => build({
+    items: [item('q1', 'B', { options: rows, ...over }), ITEMS[1], ITEMS[2]],
+    responses: [answer('q1', 'A')],
+  }).questions[0];
+
+  const named = first({ optionHeaders: headers });
+  const A = 'Serum Calcium: Increased; Serum Phosphorus: Increased; Serum Parathyroid Hormone: Decreased';
+  const B = 'Serum Calcium: increased; Serum Phosphorus: decreased; Serum Parathyroid Hormone: Normal';
+  assert.deepEqual(named.options, [
+    { label: 'A', text: A },
+    { label: 'B', text: B },
+    { label: 'C', text: 'Normal, Normal' },
+    { label: 'D', text: 'None of these' },
+  ]);
+  assert.equal(named.chosenText, A);
+  assert.equal(named.answerText, B);
+
+  // Without names that are names, every option is as it was written.
+  const written = rows.map(({ label, text }) => ({ label, text }));
+  for (const optionHeaders of [undefined, null, [], 'Serum Calcium', ['Serum Calcium', 7, 'x'], ['', '', '']]) {
+    assert.deepEqual(first({ optionHeaders }).options, written, JSON.stringify(optionHeaders));
+  }
+});
+
+// A stem can be written in parts, one of them a chart. The plain stem beside
+// it holds the words and none of the chart's numbers.
+test('a stem in parts is shown in its parts, a chart as its numbers', () => {
+  const chart = {
+    type: 'chart', variant: 'line', title: 'Stroke volume at increasing end-diastolic volume',
+    labels: ['80', '100', '120'], values: [38, 54, 67],
+    caption: 'Stroke volume (vertical axis) at each end-diastolic volume in mL (horizontal axis)',
+  };
+  const parts = (over) => build({ items: [item('q1', 'A', over), ITEMS[1], ITEMS[2]] }).questions[0].parts;
+  assert.deepEqual(parts({ stemBlocks: [
+    { type: 'paragraph', text: 'The results are shown.' }, chart, { type: 'paragraph', text: 'Which of the following?' },
+  ] }), [
+    { kind: 'text', text: 'The results are shown.' },
+    { kind: 'chart', title: chart.title, caption: chart.caption,
+      points: [{ label: '80', value: 38 }, { label: '100', value: 54 }, { label: '120', value: 67 }] },
+    { kind: 'text', text: 'Which of the following?' },
+  ]);
+  // A point with no label is numbered, as on the exam screen.
+  assert.deepEqual(parts({ stemBlocks: [{ type: 'chart', values: [12, 8] }] }), [
+    { kind: 'chart', title: '', caption: '', points: [{ label: '1', value: 12 }, { label: '2', value: 8 }] },
+  ]);
+
+  // No parts: the plain stem, paragraph by paragraph.
+  const plain = [{ kind: 'text', text: 'One.' }, { kind: 'text', text: 'Two.' }];
+  for (const stemBlocks of [undefined, null, [], 'x']) {
+    assert.deepEqual(parts({ stem: 'One.\n\nTwo.', stemBlocks }), plain, JSON.stringify(stemBlocks));
+  }
+
+  // A part this page cannot show: the plain stem, whole, and not half of the parts.
+  for (const part of [
+    { type: 'table', headers: ['a'], rows: [['1']] },
+    { type: 'list', items: ['x'] },
+    { type: 'heading', text: 'x' },
+    { type: 'paragraph', content: [{ text: 'x', bold: true }] },
+    { type: 'chart', values: [] },
+    { type: 'chart', values: [1, 'x'] },
+    { type: 'chart', data: [1, 2] },
+    'words', null,
+  ]) {
+    assert.deepEqual(parts({ stem: 'The plain stem.', stemBlocks: [{ type: 'paragraph', text: 'First.' }, part] }),
+      [{ kind: 'text', text: 'The plain stem.' }], JSON.stringify(part));
+  }
+});
+
+// The bank as it is today. A question added tomorrow with a part this page
+// cannot show (a table in its stem, say) would be shown as its plain stem,
+// without the table. This fails on that day, and says which question.
+test('every question in the bank is one this page shows whole', () => {
+  const window = {};
+  vm.runInNewContext(readFileSync(new URL('../../data/questions.js', import.meta.url), 'utf8'), { window });
+  const bank = window.STEP1_QUESTIONS;
+  let charts = 0;
+  let tables = 0;
+  for (const q of bank) {
+    if (Array.isArray(q.stemBlocks)) {
+      const parts = stemPartsOf(q.stem, q.stemBlocks);
+      assert.equal(parts.length, q.stemBlocks.length, `${q.id}: a part of its stem is not shown`);
+      const drawn = q.stemBlocks.filter((part) => part.type === 'chart').length;
+      assert.equal(parts.filter((part) => part.kind === 'chart').length, drawn, `${q.id}: a chart of its stem is not shown`);
+      charts += drawn;
+    }
+    if (q.optionHeaders) {
+      for (const option of q.options) {
+        assert.ok(Array.isArray(option.cells) && option.cells.length === q.optionHeaders.length,
+          `${q.id} option ${option.label}: not a row of its table`);
+      }
+      tables += 1;
+    }
+  }
+  // The bank has both kinds, so this test is about something.
+  assert.ok(charts > 0 && tables > 0);
 });
 
 test('the filters', () => {

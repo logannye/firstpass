@@ -809,6 +809,13 @@ answers it went through. Links at the top show only the questions that were
 incorrect, marked, open for more than 90 seconds, or changed.
 `/dashboard/blocks` lists every finished study block, newest first.
 
+Each question can be read again on the page. An option that is a row of a
+table is written with the names of its columns ("Serum Calcium: Increased;
+…"), as the exam screen reads it aloud, and a chart in a stem is shown as its
+numbers. A stem with a part the page cannot show (a table or a list in the
+stem: the bank has none today) is shown as its plain words, and
+`test/unit/block-review-core.test.mjs` fails on the day the bank gains one.
+
 The page states what happened and nothing else: no advice, no prediction, and
 nothing about any other student. Its rules are in one file,
 `lib/exam/block-review-core.ts`; which rows are read, and whose, is in

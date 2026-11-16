@@ -28,10 +28,19 @@ export type BlockQuestion = {
   // recorded does not end at the answer that was stored.
   letters: string[];
   changed: boolean; slow: boolean;
-  stem: string; options: { label: string; text: string }[];
+  // The stem as it is shown: see stemPartsOf. `stem` is its plain words.
+  stem: string; parts: StemPart[];
+  // Each option as it is shown: a row of a table is written with the names
+  // of its columns (see optionsOf).
+  options: { label: string; text: string }[];
   figures: { src: string; alt: string }[];
   explanation: string | null;
 };
+
+// One part of a stem: words, or a chart given as its numbers.
+export type StemPart =
+  | { kind: 'text'; text: string }
+  | { kind: 'chart'; title: string; caption: string; points: { label: string; value: number }[] };
 
 export type BlockReview = {
   endedAt: string; size: number; correct: number; given: number;
@@ -45,7 +54,9 @@ export type BlockReview = {
 
 export type ReviewItem = {
   id: string; answer: string; stem: string;
-  options: { label: string; text: string }[]; media: unknown; explanation: string | null;
+  options: { label: string; text: string; cells?: unknown }[]; media: unknown; explanation: string | null;
+  // The bank's own `stemBlocks` and `optionHeaders`, as stored.
+  stemBlocks?: unknown; optionHeaders?: unknown;
 };
 
 // A picture is shown only if it is a file of the exam's own image folder,
@@ -67,6 +78,68 @@ function figuresOf(media: unknown): { src: string; alt: string }[] {
     out.push({ src: `/exam/${figure.src}`, alt: typeof figure.alt === 'string' ? figure.alt : '' });
   }
   return out;
+}
+
+// The exam screen draws at most this many points of a chart (js/item.js).
+const CHART_POINTS = 12;
+
+// A stem as it is shown. Most stems are plain words, shown paragraph by
+// paragraph. A stem written in parts (the bank's `stemBlocks`) is shown in
+// those parts, and a chart among them as its numbers: the plain stem beside
+// it holds the words and none of the numbers, so without this the question
+// could not be read again.
+//
+// The parts this page can show are a paragraph of plain words and a chart of
+// numbers. If a stem has any other part (a table, a list, words with
+// formatting), the plain stem is shown instead, whole: half of the parts
+// would be worse than the words alone. test/unit/block-review-core.test.mjs
+// holds that every question in the bank is shown in its parts.
+export function stemPartsOf(stem: string, blocks: unknown): StemPart[] {
+  const plain = (): StemPart[] => String(stem ?? '').split(/\n\s*\n/).map((text) => ({ kind: 'text', text }));
+  if (!Array.isArray(blocks) || !blocks.length) return plain();
+  const parts: StemPart[] = [];
+  for (const entry of blocks) {
+    const block = entry as Record<string, unknown> | null;
+    if (!block || typeof block !== 'object') return plain();
+    if (block.type === 'paragraph' && typeof block.text === 'string') {
+      parts.push({ kind: 'text', text: block.text });
+    } else if (block.type === 'chart' && Array.isArray(block.values) && block.values.length
+      && block.values.every((value) => typeof value === 'number' && Number.isFinite(value))) {
+      const labels = Array.isArray(block.labels) ? block.labels : [];
+      parts.push({
+        kind: 'chart',
+        title: typeof block.title === 'string' ? block.title : '',
+        caption: typeof block.caption === 'string' ? block.caption : '',
+        points: (block.values as number[]).slice(0, CHART_POINTS).map((value, index) => ({
+          // A point with no label is numbered, as on the exam screen.
+          label: typeof labels[index] === 'string' && labels[index] ? labels[index] as string : String(index + 1),
+          value,
+        })),
+      });
+    } else {
+      return plain();
+    }
+  }
+  return parts;
+}
+
+// An arrow in a table is read aloud as a word on the exam screen (js/item.js).
+const cellWord = (cell: unknown) => cell === '\u2191' ? 'increased' : cell === '\u2193' ? 'decreased' : String(cell);
+
+// Each option as it is shown. An option that is a row of a table (the
+// bank's `optionHeaders`, and one cell for each) is written with the names of
+// its columns, as the exam screen reads it aloud: "Increased, Decreased"
+// alone says nothing once the table's heading is gone. Any other option is
+// as it was written.
+function optionsOf(item: ReviewItem): { label: string; text: string }[] {
+  const headers = Array.isArray(item.optionHeaders) ? item.optionHeaders : [];
+  const named = headers.length > 0 && headers.every((name) => typeof name === 'string' && name);
+  return (Array.isArray(item.options) ? item.options : []).map((option) => ({
+    label: option.label,
+    text: named && Array.isArray(option.cells) && option.cells.length === headers.length
+      ? option.cells.map((cell, index) => `${headers[index]}: ${cellWord(cell)}`).join('; ')
+      : option.text,
+  }));
 }
 
 // The answers a question went through, if the record of them can be
@@ -107,8 +180,9 @@ export function buildBlockReview(input: {
 
   const questions = input.block.item_ids.map((id, index): BlockQuestion => {
     const item = items.get(id);
+    const options = item ? optionsOf(item) : [];
     const text = (label: string | null) =>
-      item?.options?.find((option) => option.label === label)?.text ?? null;
+      options.find((option) => option.label === label)?.text ?? null;
     const answerText = item ? text(item.answer) : null;
     // A review without its key would mark every answer wrong. Better none.
     if (!item || typeof answerText !== 'string') throw new Error('block review: key is incomplete');
@@ -127,7 +201,8 @@ export function buildBlockReview(input: {
       seconds, letters,
       changed: letters.length > 1,
       slow: seconds !== null && seconds > SLOW_SECONDS,
-      stem: item.stem, options: item.options,
+      stem: item.stem, parts: stemPartsOf(item.stem, item.stemBlocks),
+      options,
       figures: figuresOf(item.media),
       explanation: item.explanation,
     };

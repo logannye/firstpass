@@ -66,6 +66,8 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
     answer: row.answer,
     stem: typeof row.stem === 'string' ? row.stem : '',
     options: Array.isArray(row.options) ? row.options : [],
+    stemBlocks: row.stem_blocks,
+    optionHeaders: row.option_headers,
     media: row.media,
     explanation: approvedExplanation(row),
   }));

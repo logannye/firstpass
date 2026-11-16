@@ -115,7 +115,11 @@ before(async () => {
 
   // Questions with options B and D: the first one's recorded history is
   // "B, then D".
-  const bank = (await rowsOf('items?select=id,answer,stem,options&status=eq.live&order=id&limit=120'))
+  // An option that is a row of a table is shown with the names of its
+  // columns, not as it is stored, so the questions here have plain options:
+  // what this file expects to read, and expects not to read, is the stored text.
+  const bank = (await rowsOf('items?select=id,answer,stem,options,option_headers&status=eq.live&order=id&limit=200'))
+    .filter((q) => !q.option_headers)
     .filter((q) => ['B', 'D'].every((label) => q.options.some((o) => o.label === label)));
   assert.ok(bank.length >= 40, 'the bank has fewer live questions with options B and D than this test uses');
 

@@ -130,6 +130,21 @@ test('the owner\'s finished study block is reviewed from its own rows only', asy
   assert.doesNotMatch(JSON.stringify(review), /questionHash|reviewedBy|test-only|NOT APPROVED|q9|Why E/);
 });
 
+test('the names of a table\'s columns and the parts of a stem are read with the question', async () => {
+  const f = fixture();
+  const third = f.tables.items.find((q) => q.id === 'q3');
+  third.option_headers = ['Calcium', 'Phosphorus'];
+  third.options = ['A', 'B', 'C'].map((label) => ({ label, text: 'Increased, Decreased', cells: ['Increased', 'Decreased'] }));
+  third.stem_blocks = [{ type: 'paragraph', text: 'Shown.' }, { type: 'chart', labels: ['x'], values: [3] }];
+  const q = (await f.load()).questions[2];
+  assert.equal(q.answerText, 'Calcium: Increased; Phosphorus: Decreased');
+  assert.deepEqual(q.options[0], { label: 'A', text: 'Calcium: Increased; Phosphorus: Decreased' });
+  assert.deepEqual(q.parts, [
+    { kind: 'text', text: 'Shown.' },
+    { kind: 'chart', title: '', caption: '', points: [{ label: 'x', value: 3 }] },
+  ]);
+});
+
 test('a block the server closed without a stamp is dated by when it began', async () => {
   const f = fixture();
   f.tables.blocks[0].ended_at = null;

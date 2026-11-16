@@ -184,6 +184,40 @@ test('a later block with nothing recorded says so, and does not say when recordi
   assert.ok(!html.includes('Time open'));
 });
 
+test('a question whose options are rows of a table names their columns, and a chart in a stem is shown as its numbers', async () => {
+  const headers = ['Serum Calcium', 'Serum Phosphorus'];
+  const row = (label, cells) => ({ label, text: cells.join(', '), cells });
+  const review = core.buildBlockReview({
+    block: BLOCK,
+    items: [
+      { ...ITEMS[0], answer: 'B', optionHeaders: headers,
+        options: [row('A', ['Increased', 'Decreased']), row('B', ['Decreased', 'Increased'])] },
+      { ...ITEMS[1], stemBlocks: [
+        { type: 'paragraph', text: 'The results are shown.' },
+        { type: 'chart', title: 'Stroke volume at each volume', labels: ['80', '100'], values: [38, 54], caption: 'Volume in mL' },
+        { type: 'paragraph', text: 'Which of the following?' },
+      ] },
+      ITEMS[2],
+    ],
+    responses: RESPONSES, activity: ACTIVITY,
+  });
+  const html = await blockPage(world({ review }))();
+  assert.ok(html.includes('Your answer: A. Serum Calcium: Increased; Serum Phosphorus: Decreased'));
+  assert.ok(html.includes('Correct answer: B. Serum Calcium: Decreased; Serum Phosphorus: Increased'));
+  assert.ok(html.includes('<li>A. Serum Calcium: Increased; Serum Phosphorus: Decreased</li>'));
+
+  assert.match(html, /<caption[^>]*>Stroke volume at each volume<\/caption>/);
+  assert.match(html, /<th scope="row"[^>]*>80<\/th><td[^>]*>38<\/td>/);
+  assert.match(html, /<th scope="row"[^>]*>100<\/th><td[^>]*>54<\/td>/);
+  assert.match(html, /<figcaption[^>]*>Volume in mL<\/figcaption>/);
+  // In the order of the stem: words, the chart, words.
+  const at = (text) => { const index = html.indexOf(text); assert.ok(index >= 0, text); return index; };
+  assert.ok(at('The results are shown.') < at('<caption'));
+  assert.ok(at('<caption') < at('Which of the following?'));
+  // The plain stem of that question is not shown beside its parts.
+  assert.ok(!html.includes('Its second paragraph'));
+});
+
 test('a timed block says neither', async () => {
   const html = await blockPage(world())();
   assert.ok(!html.includes('Time on each question is recorded from'));

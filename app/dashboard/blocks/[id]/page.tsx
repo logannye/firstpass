@@ -49,7 +49,25 @@ function Question({ q }: { q: BlockQuestion }) {
       <details className="mt-4">
         <summary className="cursor-pointer font-semibold text-chrome underline-offset-4 hover:underline">Show the question</summary>
         <div className="mt-3 space-y-3 leading-relaxed text-ink">
-          {q.stem.split(/\n\s*\n/).map((paragraph, index) => <p key={index} className="whitespace-pre-line">{paragraph}</p>)}
+          {q.parts.map((part, index) => part.kind === 'text'
+            ? <p key={index} className="whitespace-pre-line">{part.text}</p>
+            : (
+              // A chart of the stem, as its numbers.
+              <figure key={index}>
+                <table>
+                  {part.title && <caption className="pb-2 text-left font-semibold">{part.title}</caption>}
+                  <tbody>
+                    {part.points.map((point, at) => (
+                      <tr key={at}>
+                        <th scope="row" className="pr-8 text-left font-normal">{point.label}</th>
+                        <td className="tabular-nums">{point.value}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+                {part.caption && <figcaption className="mt-2 text-sm text-muted">{part.caption}</figcaption>}
+              </figure>
+            ))}
           {q.figures.map((figure) => (
             // A plain image: the file is the exam's own, behind the same sign-in.
             <img key={figure.src} src={figure.src} alt={figure.alt} className="max-w-full" />
