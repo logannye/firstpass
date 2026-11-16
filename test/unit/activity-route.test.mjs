@@ -32,9 +32,14 @@ function route(world = {}) {
         select() { return this; },
         eq(column, value) { seen.eq.push([table, column, value]); return this; },
         in(column, values) { seen.inIds.push([table, column, values]); return this; },
-        maybeSingle: async () => ({ data: table === 'blocks' ? state.block : null }),
+        // A read that fails gives no rows and says why, as the real client does.
+        maybeSingle: async () => (table === 'blocks' && state.blockError
+          ? { data: null, error: state.blockError }
+          : { data: table === 'blocks' ? state.block : null, error: null }),
         then(resolve, reject) {
-          return Promise.resolve({ data: table === 'items' ? state.items : [] }).then(resolve, reject);
+          return Promise.resolve(table === 'items' && state.itemsError
+            ? { data: null, error: state.itemsError }
+            : { data: table === 'items' ? state.items : [], error: null }).then(resolve, reject);
         },
       };
       return query;
@@ -145,4 +150,23 @@ test('an ended block still reaches the function, which judges the 120 seconds', 
   const response = await send({ items: [ok] });
   assert.equal(response.status, 200);
   assert.equal(seen.rpc.length, 1);
+});
+
+// The browser drops a recording that is refused (a 4xx) and counts one that
+// is answered 200 as delivered. So a read that failed must be neither: it is
+// a 500, which the browser keeps and sends again.
+test('a block that could not be read is a failure to try again, not "no such block"', async () => {
+  const { send, seen } = route({ blockError: { message: 'connection reset' } });
+  const response = await send({ items: [ok] });
+  assert.equal(response.status, 500);
+  assert.deepEqual(await response.json(), { error: 'could not save' });
+  assert.deepEqual(seen.rpc, [], 'nothing is stored for a block that was not read');
+});
+
+test('options that could not be read are a failure to try again, not a record with its answers dropped', async () => {
+  const { send, seen } = route({ itemsError: { message: 'connection reset' } });
+  const response = await send({ items: [ok] });
+  assert.equal(response.status, 500);
+  assert.deepEqual(await response.json(), { error: 'could not save' });
+  assert.deepEqual(seen.rpc, [], 'a record cleaned without its options would be stored, or dropped as delivered');
 });

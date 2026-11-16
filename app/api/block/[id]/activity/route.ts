@@ -48,13 +48,17 @@ export async function PATCH(
 
   // Ownership is re-checked here, not inferred from the session, as in the
   // route that saves an answer.
-  const { data: block } = await db
+  const { data: block, error: blockError } = await db
     .from('blocks')
     .select('id, item_ids, seconds, status')
     .eq('id', id)
     .eq('user_id', auth.user.id)
     .maybeSingle();
 
+  // A read that failed is not "no such block". The browser drops a recording
+  // it is refused and keeps one that met a failure, so the two must not be
+  // told apart wrongly: a 500 is sent again, a 404 never is.
+  if (blockError) return NextResponse.json({ error: 'could not save' }, { status: 500 });
   if (!block) return NextResponse.json({ error: 'no such block' }, { status: 404 });
   // An ended block is let through: the last question's record can arrive
   // just after the end, and how long after is the function's to judge (120
@@ -74,7 +78,10 @@ export async function PATCH(
     .filter((itemId): itemId is string => typeof itemId === 'string' && itemIds.includes(itemId)))];
   const labels: Record<string, string[]> = {};
   if (named.length) {
-    const { data: items } = await db.from('items').select('id, options').in('id', named);
+    const { data: items, error: itemsError } = await db.from('items').select('id, options').in('id', named);
+    // Without the options every answer in the body would be cleaned away and
+    // the rest answered "stored", which the browser takes as delivered.
+    if (itemsError) return NextResponse.json({ error: 'could not save' }, { status: 500 });
     for (const item of items ?? []) {
       labels[item.id] = Array.isArray(item.options)
         ? item.options.map((option: { label?: unknown }) => String(option?.label ?? '')) : [];
