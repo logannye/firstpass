@@ -150,6 +150,7 @@ export default function Home() {
                 <p className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
                   <Link href={GUIDES.testDay.path} className={inlineLink}>{GUIDES.testDay.link}</Link>
                   <Link href={GUIDES.changes2026.path} className={inlineLink}>{GUIDES.changes2026.link}</Link>
+                  <Link href={GUIDES.fullRehearsal.path} className={inlineLink}>{GUIDES.fullRehearsal.link}</Link>
                 </p>
                 {billingOffersLive() && <p className="mt-3 text-sm leading-relaxed text-muted">Full exam days require <Link href="/pricing" className="font-semibold text-chrome underline underline-offset-4">full access</Link>.</p>}
                 <div className="mt-8"><DayRuler /></div>

@@ -26,7 +26,7 @@ export const SITE_URL = siteUrl();
 // someone who searches for "firstpass sign in" should land on the form. The
 // guides (lib/site/guides.ts) are the pages written to be found.
 const BASE_INDEXED_PATHS = [
-  '/', '/step-1-exam-screen', '/step-1-test-day', '/step-1-2026-changes',
+  '/', '/step-1-exam-screen', '/step-1-test-day', '/step-1-2026-changes', '/step-1-practice-exam',
   '/signup', '/login', '/privacy', '/terms', '/credits',
 ] as const;
 

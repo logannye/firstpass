@@ -17,7 +17,7 @@ import { loadTypeScript } from '../load-typescript.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const read = (rel) => readFileSync(join(root, rel), 'utf8');
-const { GUIDES, USMLE_STEP1_MATERIALS, USMLE_STEP1_FORMAT, USMLE_2026_CHANGE, guideMetadata, longDate } = await import('../../lib/site/guides.ts');
+const { GUIDES, USMLE_STEP1_MATERIALS, USMLE_STEP1_FORMAT, USMLE_2026_CHANGE, NBME_SELF_ASSESSMENTS, guideMetadata, longDate } = await import('../../lib/site/guides.ts');
 const { guideClosing } = await import('../../lib/site/pricing-copy.ts');
 const { sitemapEntries } = await import('../../lib/site/sitemap.ts');
 const structured = await import('../../lib/site/structured-data.ts');
@@ -125,11 +125,41 @@ test('the guides keep to the limits of the positioning', () => {
     [/\buworld\b|\bamboss\b|\bkaplan\b|\btruelearn\b|\busmle-?rx\b|\bboards and beyond\b|\bpathoma\b|\bsketchy\b|\banki\b/i, 'another product by name'],
     [/!(?![=\w(.[-])/, 'an exclamation mark'],
   ];
-  for (const file of COPY_FILES) {
-    const text = copy(file);
+  for (const file of COPY_FILES.filter((f) => f !== 'lib/site/guides.ts')) {
+    // One sentence, on one page, says what other people call a full
+    // rehearsal. It is set aside here and held to its place below.
+    const text = copy(file).replace(CALLED_ELSEWHERE, ' ');
     for (const [pattern, what] of banned) {
       assert.doesNotMatch(text, pattern, `${file} has ${what}`);
     }
+  }
+  // lib/site/guides.ts is read by what it says, not by its source: a
+  // description is where the words people search with belong
+  // (docs/POSITIONING.md, "Words"), so a description may say "simulation".
+  // Nothing else in a guide's entry may, and no entry may say the rest.
+  const SEARCH_WORD = /\bsimulation\b/g;
+  for (const [key, guide] of Object.entries(GUIDES)) {
+    for (const field of ['title', 'description', 'link', 'short']) {
+      const text = field === 'description' ? guide[field].replace(SEARCH_WORD, ' ') : guide[field];
+      for (const [pattern, what] of banned) {
+        assert.doesNotMatch(text, pattern, `GUIDES.${key}.${field} has ${what}`);
+      }
+    }
+  }
+});
+
+// What other people call a full rehearsal, said once so that someone who
+// searched with those words knows they are in the right place. firstpass
+// still calls it a rehearsal everywhere else.
+const CALLED_ELSEWHERE = 'You may have seen it called a full-length practice exam or a test-day simulation.';
+test('one sentence, on the rehearsal guide, says what others call a full rehearsal', () => {
+  for (const file of COPY_FILES.filter((f) => f !== 'lib/site/guides.ts')) {
+    const count = copy(file).split(CALLED_ELSEWHERE).length - 1;
+    assert.equal(count, file === pageFile(GUIDES.fullRehearsal) ? 1 : 0, `${file} says it ${count} times`);
+  }
+  for (const [key, guide] of Object.entries(GUIDES)) {
+    const says = /simulation/.test(guide.description);
+    assert.equal(says, key === 'fullRehearsal', `GUIDES.${key}.description ${says ? 'says' : 'does not say'} "simulation"`);
   }
 });
 
@@ -291,4 +321,42 @@ test('the guides\u2019 closing words follow the billing switches and come from o
     assert.match(src, /guideClosing\(billingLive\(\), billingOffersLive\(\)\)/, `${pageFile(GUIDES[key])} types its own closing words`);
     assert.doesNotMatch(src, /Start with the sample block/);
   }
+});
+
+// /step-1-practice-exam: how to take the whole day once before it counts.
+// It is the page for the searches the other guides do not answer ("Step 1
+// practice exam", "test day simulation", "free practice block"), so its
+// description carries those words. What it says of the day is the day
+// firstpass runs, and it sends the reader to every other kind of practice.
+test('the rehearsal guide states the day firstpass runs, and names what each kind of practice is for', () => {
+  const guide = GUIDES.fullRehearsal;
+  assert.equal(guide.path, '/step-1-practice-exam');
+  assert.equal(guide.checked, '2026-11-16');
+  assert.match(guide.title, /^Step 1 practice exam/);
+  assert.match(guide.description, /full-length USMLE Step 1 practice exam/);
+  const page = copy(pageFile(guide));
+  const minutes = (ms) => ms / 60000;
+  assert.ok(page.includes(`${POLICY.blockCount} blocks of ${minutes(POLICY.blockDurationMs)} minutes, with up to ${POLICY.blockSize} questions in each.`));
+  assert.ok(page.includes(`One pool of at least ${minutes(POLICY.baseBreakDurationMs)} minutes, spent between blocks.`));
+  assert.ok(page.includes(`${minutes(POLICY.tutorialDurationMs)} minutes at the start, optional.`));
+  assert.ok(page.includes(`${minutes(POLICY.dayDurationMs) / 60} hours from the first screen to the last.`));
+  // Its paragraph about firstpass says what the landing page says of the day.
+  const flat = page.replace(/\s+/g, ' ');
+  assert.match(flat, /eight hours on the clock, and a last screen with no score on it\. When the day is over, your dashboard has its report/);
+  assert.match(flat, /No question repeats within the day/);
+  assert.doesNotMatch(flat, /No question repeats(?! within the day)/);
+  // Each kind of practice, and where the exam's own is found.
+  for (const kind of ['tutorial and sample questions', 'A practice session at a test center', 'self-assessment', 'A question bank', "'firstpass'"]) {
+    assert.ok(page.includes(kind), `the page does not name ${kind}`);
+  }
+  assert.equal(NBME_SELF_ASSESSMENTS, 'https://www.nbme.org/examinees/self-assessments');
+  assert.ok(page.includes('href={NBME_SELF_ASSESSMENTS}'));
+  for (const other of ['examScreen', 'testDay', 'changes2026']) {
+    assert.ok(page.includes(`GUIDES.${other}.path`), `the page does not link to GUIDES.${other}`);
+  }
+  assert.match(read(pageFile(guide)), /guideClosing\(billingLive\(\), billingOffersLive\(\)\)/);
+  // The steps are suggestions, and the page says so before giving them.
+  assert.match(flat, /These are suggestions, not rules of the exam\./);
+  // And the guide that says what changed sends its reader here.
+  assert.ok(copy(pageFile(GUIDES.changes2026)).includes('GUIDES.fullRehearsal.path'));
 });
