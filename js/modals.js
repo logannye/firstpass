@@ -419,6 +419,10 @@
 
   function endBlock(score, result) {
     root.S1.timer.stop();
+    // The server has ended the block and the answers are in. The record of
+    // how the block was taken is sent now, before anything below clears the
+    // state that holds it (js/activity.js). It cannot throw.
+    if (root.S1.activity) root.S1.activity.ended();
     var currentState = root.S1.state.get();
     var answered = Object.keys(currentState.answers).length;
     var total = root.S1.state.count();

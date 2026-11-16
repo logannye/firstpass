@@ -9,6 +9,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
+import { readFileSync } from 'node:fs';
 
 const require = createRequire(import.meta.url);
 const NAMES = ['start', 'begin', 'tick', 'moved', 'answered', 'marked', 'opened', 'ended', 'hidden'];
@@ -390,4 +391,26 @@ test('a tool is counted when its button is clicked open, not when it is clicked 
   button('Calculator').click();
   assert.equal(w.rec.items.q1.labs, 2);
   assert.equal(w.rec.items.q1.calc, 1);
+});
+
+// The public sample (sample.html) records nothing: it does not load this
+// file at all, and every call into it from the shared exam code is behind a
+// check that it is there.
+test('the exam page loads the recorder between what it reads and the app; the sample does not load it', () => {
+  const read = (name) => readFileSync(new URL(`../../${name}`, import.meta.url), 'utf8');
+  const scripts = [...read('index.html').matchAll(/<script src="([^"]+)"><\/script>/g)].map((m) => m[1]);
+  assert.equal(scripts.filter((src) => src === 'js/activity.js').length, 1);
+  const at = scripts.indexOf('js/activity.js');
+  for (const before of ['js/api.js', 'js/state.js', 'js/blockplan.js', 'js/modals.js']) {
+    assert.ok(scripts.indexOf(before) >= 0 && scripts.indexOf(before) < at, `${before} must come first`);
+  }
+  assert.ok(at < scripts.indexOf('js/app.js'), 'js/app.js must come after');
+  // (js/inactivity.js is another file, and the sample does load that.)
+  assert.doesNotMatch(read('sample.html'), /\/activity\.js/);
+  // Every call from the shared code is guarded, and there is one of each.
+  const calls = (file) => [...read(file).matchAll(/^.*S1\.activity\.(\w+)\(.*$/gm)];
+  const wired = ['js/app.js', 'js/timer.js', 'js/modals.js'].flatMap(calls);
+  assert.deepEqual(wired.map((m) => m[1]).sort(),
+    ['answered', 'begin', 'ended', 'hidden', 'marked', 'moved', 'start', 'tick']);
+  for (const [line] of wired) assert.match(line, /if \((root\.)?S1\.activity\) /, line.trim());
 });

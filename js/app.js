@@ -59,6 +59,9 @@
     S1.notes.flush();
     S1.state.goto(index);
     refresh();
+    // How the block is taken (js/activity.js): last, and it cannot throw.
+    // The sample does not load it.
+    if (S1.activity) S1.activity.moved();
   }
 
   // ---------------------------------------------------------------------
@@ -505,6 +508,7 @@
     var frame = document.getElementById("ElementDisplayFrameID");
     if (frame) frame.hidden = false;
     refresh();
+    if (S1.activity) S1.activity.begin();
     var st = S1.state.get();
     S1.footer.setTimes(st.blockSecondsRemaining, st.daySecondsRemaining);
     S1.timer.start(function () {
@@ -755,11 +759,16 @@
       syncRail();
       var st = S1.state.get();
       if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { chosen: e.detail.letter }, st.mode === "exam");
+      // ⚠️ AFTER the answer has been handed to be saved, never before it: the
+      // record of how the block is taken is not allowed to stand between a
+      // student and their answer (test/activity-flow.test.mjs).
+      if (S1.activity) S1.activity.answered(e.detail.id, e.detail.letter);
     });
     document.addEventListener("s1:mark", function (e) {
       S1.state.toggleMark(e.detail.id); syncRail();
       var st = S1.state.get();
       if (st.blockId) S1.api.syncResponse(st.blockId, e.detail.id, { marked: !!st.marked[e.detail.id] }, st.mode === "exam");
+      if (S1.activity) S1.activity.marked(e.detail.id, !!st.marked[e.detail.id]);
     });
     document.addEventListener("s1:annotations", function (e) {
       if (!e.detail) return;
@@ -911,7 +920,11 @@
 
     // Flush before the tab goes away, so a block left mid-answer is not lost.
     document.addEventListener("visibilitychange", function () {
-      if (document.visibilityState === "hidden") S1.api.flush();
+      if (document.visibilityState !== "hidden") return;
+      S1.api.flush();
+      // After the answers, and on a path of its own: flush() neither sends
+      // this nor waits for it.
+      if (S1.activity) S1.activity.hidden();
     });
 
     // js/modals.js announces the end of a block rather than navigating, so
@@ -942,6 +955,10 @@
         S1.modals.serverUnreachable();
       });
     });
+
+    // After every listener above, so that its own listeners on the Lab
+    // Values and Calculator buttons run after the ones that open them.
+    if (S1.activity) S1.activity.start();
 
     if (resumable && resumable.kind === "session") {
       routeExamSession(resumable.session, Date.now());

@@ -60,6 +60,9 @@
       // second is seen, and the block has had its one warning.
       if (root.S1.timewarning) root.S1.timewarning.tick();
       if (root.S1.inactivity) root.S1.inactivity.tick();
+      // Last of all: how long the open question has been open
+      // (js/activity.js). It reads the clock this loop has just moved.
+      if (root.S1.activity) root.S1.activity.tick();
     }, 1000);
   }
 

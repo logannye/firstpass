@@ -70,6 +70,10 @@ jobs:
         if: ${{ !cancelled() }}
         run: npm run -s test:flow
 
+      - name: Block activity on the exam page, and answering with it broken
+        if: ${{ !cancelled() }}
+        run: npm run -s test:activity
+
       - name: Sample block
         if: ${{ !cancelled() }}
         run: npm run -s test:sample
