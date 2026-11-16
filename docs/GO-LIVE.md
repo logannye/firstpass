@@ -1051,13 +1051,15 @@ In the order that unblocks the most.
 
 ## Still true and still open
 
-- **A study block's score and answer key are shown once, when the block
-  ends, and are not kept.** The dashboard counts a past study block again
-  from its stored answers and today's key, and shows totals only: there is
-  no way back to a past block's questions. The time a study block took is
-  not stored either, because its clock runs in the browser. A study block
-  left open stays open until the student resumes it, and while it is open
-  no exam day can be begun.
+- **A finished study block is kept and can be opened again**, from the
+  dashboard's recent blocks and from `/dashboard/blocks`: each question with
+  the answer given, the key and the explanation. Its score is not stored;
+  the page and the dashboard count it again from the stored answers and
+  today's key. From the instant in `ACTIVITY_START`
+  (`lib/exam/activity-core.ts`) the time on each question and each change of
+  answer are recorded and shown there too; a block taken before it has no
+  times, and its page says so. A study block left open stays open until the
+  student resumes it, and while it is open no exam day can be begun.
 - **Sign-up does not verify the email address.** A mistyped address makes an
   account whose password can never be reset. Fixed by turning on email
   confirmation, which the sender can now carry ("Once the vendor accounts
@@ -1207,9 +1209,10 @@ back on (see "Once the vendor accounts exist").
   repeated 177 of its 280 questions on average. The report counts the
   repeats and scores the new questions separately; choosing new
   questions first is a later piece of work.
-- A study block's score and answer key are shown once, when the block
-  ends, and are not kept. The dashboard shows nothing about past study
-  blocks.
+- A finished study block can be opened again from the dashboard, question
+  by question. Time on each question is recorded only from the instant in
+  `ACTIVITY_START`; the reports built on it (pacing, answer changes,
+  stamina) are a later piece of work.
 - The bank is a little more than one exam day. Its blind readers are
   automated. Logan, a physician, reads the questions himself; since
   2026-11-14 that reading is his own and no batch waits for it to ship.

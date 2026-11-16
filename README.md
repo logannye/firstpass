@@ -782,10 +782,11 @@ The first button of a new account links to `/exam?size=10`. The exam's
 redirect carries a size over only if it is 10, 20, 30 or 40, and the start
 screen then has that size chosen. It starts nothing.
 
-A study block's clock runs in the browser, so the time a study block took is
-not stored and the dashboard shows none. A study block's score and answer key
-are shown once, when the block ends, and are not kept: a recent block's line
-is counted again from the stored answers and today's key.
+A study block's clock runs in the browser, and the dashboard shows no time.
+A study block's score is not stored: a recent block's line is counted again
+from the stored answers and today's key. Each line's date links to that
+block's own page, and "All study blocks" to the list of every finished one:
+see **A study block, opened again** below.
 
 `test/web/dashboard.test.mjs` reads the page from the built site against the
 live database, as two accounts of its own: that a repeat is not counted twice,
@@ -797,6 +798,72 @@ sends no email and removes its rows, so it can be run alone:
 ```bash
 npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
   --test-global-setup=./test/web/global-setup.mjs --test test/web/dashboard.test.mjs
+```
+
+## A study block, opened again
+
+A finished study block is kept. `/dashboard/blocks/<id>` shows it question by
+question: the answer given, the key, the explanation when an approved one
+exists, whether the question was marked, how long it was open, and the
+answers it went through. Links at the top show only the questions that were
+incorrect, marked, open for more than 90 seconds, or changed.
+`/dashboard/blocks` lists every finished study block, newest first.
+
+The page states what happened and nothing else: no advice, no prediction, and
+nothing about any other student. Its rules are in one file,
+`lib/exam/block-review-core.ts`; which rows are read, and whose, is in
+`lib/exam/block-review.ts`. The block is read by its id and its owner's id,
+and nothing else is read until it is found. An open block, an exam block
+(its day has its own report), an abandoned block, a block begun before
+November 13, 2026 and another account's block are all "no such page".
+
+### How a block is taken is recorded
+
+From the instant in `ACTIVITY_START` (`lib/exam/activity-core.ts`), the exam
+screen keeps, for each question of a block: when it was open and for how
+long, each change of answer and of mark and when in the block it happened,
+how many answers are struck out, how many highlights there are, whether
+there is a note, and how often the lab values and the calculator were
+opened. For the block: whether its clock or the student ended it, and how
+much of its clock was used. Time counts only while the page is visible and
+the screen is not locked. A block taken before that instant has no times,
+and its page says from when they are recorded.
+
+What a note says, which words are highlighted and which answers are struck
+out never leave the browser. `js/activity.js` takes a count, a count and a
+yes-or-no from them, and `test/unit/legal.test.mjs` holds that file, the
+table's columns and the privacy page to each other.
+
+Recording must never cost an answer. So it has a path of its own, end to end:
+
+- `js/activity.js` makes the record and hands it to `S1.api.syncActivity`,
+  which never throws and returns nothing. The public sample does not load
+  the recorder at all.
+- `js/api.js` sends recordings one request at a time to
+  `PATCH /api/block/<id>/activity`, gives up on one after 20 seconds, and
+  keeps what it could not deliver. `flush()`, `endBlock()` and
+  `abandonBlock()` never send a recording and never wait for one.
+- The route (`app/api/block/[id]/activity/route.ts`) keeps a question's
+  record whole or drops it whole (`cleanActivity`), and calls
+  `save_block_activity`, which keeps the record with the longer time open.
+- The tables (`block_item_activity`, `block_activity`) have **no foreign key
+  to `blocks`**. One was measured making the save of an answer wait almost
+  three seconds behind a recording: the check on a foreign key holds the
+  block's row, and saving an answer locks that row. A trigger on `blocks`
+  deletes a block's recordings with it instead, and an advisory lock on the
+  block's id keeps a recording in flight from outliving its block.
+  `supabase/migrations/20261116000000_block_activity.sql` says how, and
+  `test/database/block-activity.test.mjs` holds it on a real database: an
+  answer is saved while a recording is still in flight.
+
+`test/web/block-review.test.mjs` reads the pages from the built site against
+the live database, as two accounts of its own, and its last test runs the
+whole chain in a browser: exam screen, request, database, page. It sends no
+email and removes its rows, so it can be run alone:
+
+```bash
+npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
+  --test-global-setup=./test/web/global-setup.mjs --test test/web/block-review.test.mjs
 ```
 
 ## Resetting a password
@@ -1243,7 +1310,8 @@ on the domain itself, which is on the go-live list.
 
 Two workflows run on GitHub. `.github/workflows/tests.yml` runs on Linux for
 every pull request and every push to `main`: the type check, the unit tier,
-the shell geometry, the launcher flow and the sample block.
+the shell geometry, the launcher flow, the recording flow and the sample
+block.
 `.github/workflows/exam-screen.yml` runs on macOS, and only when the exam
 screen, its data, the captures or the tests change: `test:item`,
 `test:driver`, `test:labs` and `test:panels`. Those four measure text to half
@@ -1255,7 +1323,7 @@ checkout of the repository on the same machine runs it on a port of its own
 with `WEB_TEST_PORT=3180 npm run test:web`.
 
 ```bash
-npm test           # unit + shell/item/driver/panel geometry + launcher flow + sample flow
+npm test           # unit + shell/item/driver/panel geometry + launcher flow + recording flow + sample flow
 npm run test:pixel # visual diff against the captured reference
 npm run test:all   # every stage, in one command
 ```
@@ -1276,6 +1344,12 @@ them. It also runs an Exam Mode block on a clock moved by hand: the inactivity
 warning after 4½ idle minutes and the break that follows it, the five-minute
 warnings for the block and the day, and what each of those does to the other
 and to whatever is open.
+
+`npm run test:activity` drives the real page for what is recorded about a
+block: what a question's record holds when it is left, what ending the block
+sends, that hiding the page hands over what is unsent and stops the count,
+and that answers save and the block ends when every recording request fails
+and when one never answers.
 
 `npm run test:sample` does the same for the public sample block, opened from
 disk: five questions on a 7:30 clock, the score and the answer key, a reload

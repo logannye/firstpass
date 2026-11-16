@@ -54,6 +54,27 @@ test('"successful deletion removes blocks, answers and exam days" matches the sc
   }
   assert.match(SQL, /create table if not exists responses \(\s*block_id\s+uuid not null references blocks\(id\) on delete cascade/,
     'answers would survive their block');
+  // What is recorded about how a block was taken goes with the block too. Not
+  // by a foreign key: the check on one made a recording hold the block's row
+  // against the saving of an answer (the migration says how that was
+  // measured). A trigger on blocks deletes it, in the migration that creates
+  // the tables. test/database/block-activity.test.mjs proves it on a real
+  // database, with a recording in flight.
+  const activity = read('supabase/migrations/20261116000000_block_activity.sql');
+  for (const name of ['block_item_activity', 'block_activity']) {
+    const body = (activity.match(new RegExp(`create table if not exists ${name} \\(([\\s\\S]*?)\\n\\);`)) || [])[1] ?? '';
+    assert.ok(body, `${name} is no longer created`);
+    assert.doesNotMatch(body, /references\s+blocks/, `${name} has a foreign key to blocks: a recording would make the saving of an answer wait`);
+  }
+  assert.match(activity, /create trigger blocks_delete_activity\s+after delete on blocks\s+for each row execute function public\.delete_block_activity\(\);/,
+    'a block\'s recordings would survive it');
+  const deletes = (activity.match(/create or replace function public\.delete_block_activity\(\)[\s\S]*?\n\$\$;/) || [])[0] ?? '';
+  for (const name of ['block_item_activity', 'block_activity']) {
+    assert.match(deletes, new RegExp(`delete from public\\.${name} where block_id = old\\.id;`), `${name} would survive its block`);
+  }
+  // And no later migration takes the trigger away.
+  const last = [...SQL.matchAll(/(drop trigger if exists|create trigger) blocks_delete_activity/g)].at(-1);
+  assert.equal(last?.[1], 'create trigger', 'the trigger that deletes a block\'s recordings was dropped');
 });
 
 test('"you can delete your account yourself from your dashboard" matches the code', () => {
@@ -71,8 +92,14 @@ test('"you can delete your account yourself from your dashboard" matches the cod
   assert.doesNotMatch(action, /formData\.get\('(id|user|user_id|email)'\)/, 'the form must not say which account to delete');
 });
 
-test('"notes, highlights and struck-out answers are not sent to us" matches the sync code', () => {
-  says(PRIVACY, /notes, highlights, struck-out answers and display settings.*They are not sent to us/, 'what stays in the browser');
+test('"what a note says, which words and which answers are not sent to us" matches the sync code', () => {
+  says(PRIVACY, /What a note says, which words you highlighted and which answers you struck out are not sent to us\. We record only how often you used each tool\./,
+    'what stays in the browser');
+  for (const line of [
+    /<li>when each question was open and for how long, each change of your answer and of its mark, and when in the block each happened;<\/li>/,
+    /<li> ?how many times you used each tool on a question: answers struck out, highlights, whether you wrote a note, and how often you opened the lab values and the calculator; ?<\/li>/,
+    /<li>how each block ended, by its clock or by you, and how much of its clock was used\.<\/li>/,
+  ]) says(PRIVACY, line, 'what is recorded about how a block is taken');
   // js/api.js is the only place the exam calls fetch (its own header says so,
   // and test/unit/api-seam.test.mjs holds that).
   const api = read('js/api.js');
@@ -87,6 +114,33 @@ test('"notes, highlights and struck-out answers are not sent to us" matches the 
   const table = (SQL.match(/create table if not exists responses \(([\s\S]*?)\n\);/) || [])[1] ?? '';
   const columns = table.split('\n').map((l) => (l.match(/^\s+([a-z_]+)\s+(uuid|text|char|boolean|timestamptz)/) || [])[1]).filter(Boolean);
   assert.deepEqual(columns, ['block_id', 'item_id', 'chosen', 'marked', 'updated_at'], 'the responses table changed');
+
+  // The recorder (js/activity.js) is the one file that looks at what a
+  // student wrote or marked up, and it takes three things from it: how many
+  // answers are struck out, how many highlights there are, and whether there
+  // is a note. Every mention of the three stores in that file, its comments
+  // included, is one of those three expressions.
+  const recorder = read('js/activity.js');
+  const mentions = recorder.match(/\b(notes|annotations|strikeouts)\b/g) ?? [];
+  const counted = recorder.match(/size\(st\.strikeouts\[id\]\)|size\(st\.annotations\[id\]\)|!!st\.notes\[id\]/g) ?? [];
+  assert.deepEqual([...counted].sort(), ['!!st.notes[id]', 'size(st.annotations[id])', 'size(st.strikeouts[id])'],
+    'the recorder no longer takes exactly a count, a count and a yes-or-no');
+  assert.equal(mentions.length, counted.length, 'js/activity.js reads notes, highlights or strike-outs somewhere else');
+  assert.match(recorder, /function size\(list\) \{ return Array\.isArray\(list\) \? list\.length : 0; \}/,
+    'size() no longer gives a count and nothing else');
+  // And the table it is kept in has nowhere to put words: counts, times,
+  // yes-or-no, and lists the server rebuilds from numbers and option letters
+  // (lib/exam/activity-core.ts; test/unit/activity-core.test.mjs holds that).
+  const kept = (SQL.match(/create table if not exists block_item_activity \(([\s\S]*?)\n\);/) || [])[1] ?? '';
+  const keptColumns = kept.split('\n')
+    .map((l) => l.match(/^\s+([a-z_]+)\s+(uuid|text|char|int|jsonb|boolean|timestamptz)\b/)).filter(Boolean)
+    .map((m) => ({ name: m[1], type: m[2] }));
+  assert.deepEqual(keptColumns.map((c) => c.name), [
+    'block_id', 'item_id', 'rev', 'seconds_open', 'visits', 'answers', 'marks',
+    'struck', 'highlights', 'has_note', 'lab_opens', 'calc_opens', 'updated_at',
+  ], 'what is recorded about a question changed: the privacy policy lists it');
+  assert.deepEqual(keptColumns.filter((c) => c.type === 'text' || c.type === 'char').map((c) => c.name), ['item_id'],
+    'the record of a question gained a column that can hold words');
 });
 
 test('"no advertising, no analytics trackers" matches the dependencies and the pages', () => {
@@ -173,6 +227,14 @@ test('the policy names the exam-day report among the uses of your answers', () =
 test('the policy names the dashboard\'s figures among the uses of your answers', () => {
   says(PRIVACY, /To show you how you are doing across your blocks and exam days: your answers counted over time and by subject\./,
     'that answers are counted across blocks for the dashboard');
+});
+
+// A finished study block can be opened again, with how long each question was
+// open and the answers it went through (app/dashboard/blocks). That is a use
+// of what is recorded, so the policy names it.
+test('the policy names the block review among the uses of what is recorded', () => {
+  says(PRIVACY, /<li> ?To show you how you took a finished study block: how long each question was open and the answers you chose on the way\. ?<\/li>/,
+    'that recordings are used to show a finished block again');
 });
 
 test('both pages say who operates firstpass, from one place, and publish no street address', () => {
