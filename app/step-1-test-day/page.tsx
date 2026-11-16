@@ -249,6 +249,7 @@ const sections: GuideSection[] = [
 export default function TestDayGuide() {
   return (
     <GuidePage
+      guide={GUIDES.testDay}
       title="The Step 1 test day, hour by hour"
       lede="Step 1 is one eight-hour day: fourteen 30-minute blocks of questions, at least 55 minutes of break time to spend between them, and no score at the end. Here is how the day runs, how break time works, and what you can rehearse before it comes."
       note="This is the format for exams taken on or after May 14, 2026."

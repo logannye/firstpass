@@ -1,4 +1,5 @@
 import type { FullAccessOffer } from '../billing/runtime.ts';
+import type { Guide } from './guides.ts';
 import { LEGAL } from './legal.ts';
 import { POSITIONING } from './positioning.ts';
 import { onePaymentPriceSentence, priceSentence } from './pricing-copy.ts';
@@ -91,6 +92,46 @@ export function siteGraph(siteUrl: string, offer: ShownOffer) {
         publisher: { '@id': ids.organization },
         offers: offersOf(siteUrl, offer),
       },
+    ],
+  };
+}
+
+// A guide's data: an article about the exam, dated the day its statements
+// were last checked (lib/site/guides.ts), and where it sits in the site. The
+// publisher is named again in short, so the page's data stands without the
+// landing page's.
+export function guideGraph(guide: Guide, siteUrl: string) {
+  const ids = graphIds(siteUrl);
+  const url = `${siteUrl}${guide.path}`;
+  return {
+    '@context': CONTEXT,
+    '@graph': [
+      {
+        '@type': 'Article',
+        '@id': `${url}#article`,
+        headline: guide.title,
+        description: guide.description,
+        url,
+        mainEntityOfPage: url,
+        inLanguage: 'en',
+        dateModified: guide.checked,
+        about: EXAM,
+        author: { '@id': ids.organization },
+        publisher: { '@id': ids.organization },
+        isPartOf: { '@id': ids.website },
+      },
+      { '@type': 'Organization', '@id': ids.organization, name: NAME, alternateName: [...ALTERNATE_NAMES], url: `${siteUrl}/` },
+      breadcrumb(siteUrl, guide.short, url),
+    ],
+  };
+}
+
+function breadcrumb(siteUrl: string, name: string, url: string) {
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: NAME, item: `${siteUrl}/` },
+      { '@type': 'ListItem', position: 2, name, item: url },
     ],
   };
 }

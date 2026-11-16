@@ -10,6 +10,12 @@ import type { Metadata, ResolvingMetadata } from 'next';
 // A result cuts a title near 60 characters, and the layout adds
 // " | firstpass" to each of these, so a title here has 48 to spend. A
 // description is cut near 160.
+//
+// `checked` is the day the page's statements about the exam were last read
+// against what the USMLE publishes. The page prints it, its structured data
+// and its card carry it, and the sitemap gives it as the page's last change.
+// It moves only when the statements are read again at their sources, never
+// because the site was built or a sentence about firstpass changed.
 export const GUIDES = {
   examScreen: {
     path: '/step-1-exam-screen',
@@ -19,6 +25,7 @@ export const GUIDES = {
       'strikeout, highlighting, notes, lab values, calculator and clock.',
     link: 'The exam screen, tool by tool',
     short: 'The exam screen',
+    checked: '2026-11-12',
   },
   testDay: {
     path: '/step-1-test-day',
@@ -28,10 +35,27 @@ export const GUIDES = {
       'eight-hour test day runs, hour by hour. Then rehearse it.',
     link: 'The test day, hour by hour',
     short: 'The test day',
+    checked: '2026-11-12',
   },
 } as const;
 
 export type Guide = (typeof GUIDES)[keyof typeof GUIDES];
+
+const MONTHS = [
+  'January', 'February', 'March', 'April', 'May', 'June',
+  'July', 'August', 'September', 'October', 'November', 'December',
+];
+
+// "2026-11-12" as "November 12, 2026". A date that is not one is refused
+// here, so a page can never print "Invalid Date" or a day that does not exist.
+export function longDate(iso: string): string {
+  const parts = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+  const date = parts ? new Date(Date.UTC(Number(parts[1]), Number(parts[2]) - 1, Number(parts[3]))) : null;
+  if (!date || Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== iso) {
+    throw new Error(`Not a calendar date: ${iso}`);
+  }
+  return `${MONTHS[date.getUTCMonth()]} ${date.getUTCDate()}, ${date.getUTCFullYear()}`;
+}
 
 // Where the USMLE publishes its own tutorial and practice blocks for Step 1.
 // Both guides send the reader there as well: firstpass is practice in
@@ -60,6 +84,7 @@ export function guideMetadata(guide: Guide) {
         url: guide.path,
         siteName: 'firstpass',
         type: 'article',
+        modifiedTime: guide.checked,
         images: openGraph?.images,
       },
       twitter: {

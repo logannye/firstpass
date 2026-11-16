@@ -9,7 +9,8 @@ import { readFileSync } from 'node:fs';
 import { LEGAL } from '../../lib/site/legal.ts';
 import { POSITIONING } from '../../lib/site/positioning.ts';
 import { onePaymentPriceSentence, priceSentence } from '../../lib/site/pricing-copy.ts';
-import { ALTERNATE_NAMES, jsonLdText, siteGraph } from '../../lib/site/structured-data.ts';
+import { GUIDES } from '../../lib/site/guides.ts';
+import { ALTERNATE_NAMES, guideGraph, jsonLdText, siteGraph } from '../../lib/site/structured-data.ts';
 
 const SITE = 'https://firstpass.test';
 const read = (rel) => readFileSync(new URL(`../../${rel}`, import.meta.url), 'utf8');
@@ -84,4 +85,29 @@ test('the landing page prints what the builder returns and types none of it', ()
   assert.match(page, /<JsonLd data=\{siteGraph\(SITE_URL, billingOffersLive\(\) \? shownOffer\(\) : 'none'\)\} \/>/);
   assert.doesNotMatch(page, /'@type'|application\/ld\+json|dangerouslySetInnerHTML/);
   assert.match(read('components/site/JsonLd.tsx'), /jsonLdText\(data\)/);
+});
+
+test('a guide is an article about the exam, dated the day it was checked, one step below the site', () => {
+  const guide = { ...GUIDES.testDay, checked: '2026-05-04' };
+  const url = `${SITE}${guide.path}`;
+  assert.deepEqual(guideGraph(guide, SITE), {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article', '@id': `${url}#article`, headline: guide.title, description: guide.description,
+        url, mainEntityOfPage: url, inLanguage: 'en', dateModified: '2026-05-04',
+        about: { '@type': 'Thing', name: 'USMLE Step 1', sameAs: 'https://www.usmle.org/step-exams/step-1' },
+        author: { '@id': `${SITE}/#organization` }, publisher: { '@id': `${SITE}/#organization` },
+        isPartOf: { '@id': `${SITE}/#website` },
+      },
+      { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'firstpass', alternateName: ['FirstPass', 'FirstPass MD'], url: `${SITE}/` },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'firstpass', item: `${SITE}/` },
+          { '@type': 'ListItem', position: 2, name: guide.short, item: url },
+        ],
+      },
+    ],
+  });
 });

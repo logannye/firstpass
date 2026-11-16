@@ -11,12 +11,18 @@ import { existsSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import * as jsx from 'react/jsx-runtime';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { loadTypeScript } from '../load-typescript.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const read = (rel) => readFileSync(join(root, rel), 'utf8');
-const { GUIDES, USMLE_STEP1_MATERIALS, guideMetadata } = await import('../../lib/site/guides.ts');
+const { GUIDES, USMLE_STEP1_MATERIALS, guideMetadata, longDate } = await import('../../lib/site/guides.ts');
+const { sitemapEntries } = await import('../../lib/site/sitemap.ts');
+const structured = await import('../../lib/site/structured-data.ts');
 const { DAY_PLAN, BLOCK_MINUTES, dayRows } = await import('../../lib/site/day-plan.ts');
-const { INDEXED_PATHS } = await import('../../lib/site/url.ts');
+const { INDEXED_PATHS, indexedPaths } = await import('../../lib/site/url.ts');
+const INDEXED_PATHS_OFF = indexedPaths(false);
 const { POLICY } = createRequire(import.meta.url)('../../lib/exam/session-core.js');
 
 const pageFile = (guide) => `app${guide.path}/page.tsx`;
@@ -71,7 +77,7 @@ test('a shared link to a guide says what the guide is, and keeps the site’s pi
     assert.deepEqual(meta.alternates, { canonical: guide.path });
     assert.deepEqual(meta.openGraph, {
       title: guide.title, description: guide.description, url: guide.path,
-      siteName: 'firstpass', type: 'article', images: [card],
+      siteName: 'firstpass', type: 'article', modifiedTime: guide.checked, images: [card],
     });
     assert.deepEqual(meta.twitter, {
       card: 'summary_large_image', title: guide.title, description: guide.description, images: [small],
@@ -169,4 +175,66 @@ test('the page about the test day says the format the exam day runs', () => {
   assert.match(page, new RegExp(`\\['Length of the day', '${minutes(POLICY.dayDurationMs) / 60} hours'\\]`));
   // The exam's rule is "up to": a block on the day may hold fewer.
   assert.match(page, /perBlock="up to 20 questions"/);
+});
+
+// A guide says things about the exam, and the exam changes: it changed its
+// blocks on 2026-05-14. So each guide records the day its statements were last
+// read against what the USMLE publishes, and says so where a reader, a search
+// engine and an assistant each look: on the page, in the page's structured
+// data and card, and in the sitemap.
+test('a date is written out in full, and a date that is not one is refused', () => {
+  assert.equal(longDate('2026-11-12'), 'November 12, 2026');
+  assert.equal(longDate('2026-05-04'), 'May 4, 2026');
+  assert.equal(longDate('2028-02-29'), 'February 29, 2028');
+  for (const bad of ['2026-02-30', '11/12/2026', '', '2026-11-12T00:00:00Z', '2026-13-01']) {
+    assert.throws(() => longDate(bad), /Not a calendar date/, JSON.stringify(bad));
+  }
+});
+
+test('each guide records the day its statements were last checked, and it is not in the future', () => {
+  const today = new Date().toISOString().slice(0, 10);
+  for (const [key, guide] of Object.entries(GUIDES)) {
+    assert.doesNotThrow(() => longDate(guide.checked), `${key}: ${guide.checked}`);
+    assert.ok(guide.checked <= today, `${key} was checked on ${guide.checked}, which has not come yet`);
+    assert.ok(guide.checked >= '2026-11-12', `${key}: no guide existed before 2026-11-12`);
+  }
+  // The day the first two were written and sourced (commit 6ea04bd).
+  assert.equal(GUIDES.examScreen.checked, '2026-11-12');
+  assert.equal(GUIDES.testDay.checked, '2026-11-12');
+});
+
+test('the sitemap gives a guide the day it was checked, and gives no other page a date', () => {
+  for (const live of [false, true]) {
+    const entries = sitemapEntries(live, 'https://firstpass.test');
+    assert.deepEqual(entries.map((e) => e.url.replace('https://firstpass.test', '') || '/'), [...(live ? [...INDEXED_PATHS_OFF, '/pricing'] : INDEXED_PATHS_OFF)]);
+    assert.deepEqual(entries[0], { url: 'https://firstpass.test', priority: 1 });
+    const dated = Object.fromEntries(entries.filter((e) => 'lastModified' in e).map((e) => [e.url, e.lastModified]));
+    assert.deepEqual(dated, Object.fromEntries(Object.values(GUIDES).map((g) => [`https://firstpass.test${g.path}`, g.checked])));
+  }
+});
+
+test('the frame says when the page was checked, to a reader and to a machine', () => {
+  const Link = ({ children, ...props }) => jsx.jsx('a', { ...props, children });
+  const JsonLd = ({ data }) => jsx.jsx('script', { type: 'application/ld+json', dangerouslySetInnerHTML: { __html: structured.jsonLdText(data) } });
+  const { GuidePage } = loadTypeScript(new URL('../../components/site/Guide.tsx', import.meta.url), {
+    'react/jsx-runtime': jsx, 'next/link': Link,
+    './SiteChrome': { SiteFooter: () => jsx.jsx('footer', {}), buttonPrimary: '', buttonQuiet: '' },
+    './Wordmark': { Wordmark: () => jsx.jsx('span', { children: 'firstpass' }) },
+    './JsonLd': { JsonLd },
+    '@/lib/site/guides': { longDate },
+    '@/lib/site/structured-data': structured,
+    '@/lib/site/url': { SITE_URL: 'https://firstpass.test' },
+  });
+  const guide = { ...GUIDES.testDay, checked: '2026-05-04' };
+  const html = renderToStaticMarkup(jsx.jsx(GuidePage, {
+    guide, title: 'A title', lede: 'A lede.', sections: [{ id: 'one', title: 'One', body: 'Body.' }],
+    close: { title: 'Close', text: 'Text.' },
+  }));
+  assert.match(html, /Checked against what the USMLE publishes on <time dateTime="2026-05-04">May 4, 2026<\/time>\./);
+  const block = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1];
+  assert.deepEqual(JSON.parse(block), structured.guideGraph(guide, 'https://firstpass.test'));
+  for (const g of Object.values(GUIDES)) {
+    const key = Object.keys(GUIDES).find((k) => GUIDES[k] === g);
+    assert.match(read(pageFile(g)), new RegExp(`<GuidePage\\s+guide=\\{GUIDES\\.${key}\\}`), `${pageFile(g)} does not hand the frame its guide`);
+  }
 });
