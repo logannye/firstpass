@@ -35,7 +35,7 @@ function fixture(mode = 'test') {
     health: { memberships: true, billing_events: true, billing_configuration: true, billing_alerts: true, payment_status: true, billing_launch: true,
       billing_managed_mandates: true, managed_cap_alerts: true, billing_cap_jobs: true, billing_cap_worker_health: true, billing_cap_monitor_health: true, billing_incident_review: true,
       rpcs: Object.fromEntries([...REQUIRED_BILLING_RPCS, ...MANAGED_BILLING_RPCS].map(name => [name, true])) },
-    onePaymentHealth: { purchases: true, rpcs: Object.fromEntries(ONE_PAYMENT_RPCS.map(name => [name, true])) },
+    onePaymentHealth: { purchases: true, unconfirmed_alert: true, rpcs: Object.fromEntries(ONE_PAYMENT_RPCS.map(name => [name, true])) },
     onePaymentHealthError: null,
   };
   const calls = [];
@@ -65,7 +65,7 @@ function fixture(mode = 'test') {
   return { config, state, stripe, db, calls };
 }
 const status = (result, name) => result.checks.find(check => check.name === name)?.status;
-const ONE_PAYMENT_CHECKS = ['one_payment_setting', 'one_payment_price', 'one_payment_schema', 'one_payment_purchase_and_refund_rehearsal'];
+const ONE_PAYMENT_CHECKS = ['one_payment_setting', 'one_payment_price', 'one_payment_product_wording', 'one_payment_schema', 'one_payment_purchase_and_refund_rehearsal'];
 
 test('with no one-time price and no switch the preflight reads and reports exactly what it did', async () => {
   for (const mode of ['test', 'live']) {
@@ -87,14 +87,14 @@ test('a one-time price is checked whether or not the switch is on yet, by reads 
       const f = fixture(mode); Object.assign(f.config, { onePaymentPriceId: ONE_PRICE, onePaymentSwitch });
       const result = await runBillingPreflight(f.stripe, f.db, f.config);
       assert.equal(result.passed, true, `${mode} ${onePaymentSwitch}`);
-      assert.deepEqual(ONE_PAYMENT_CHECKS.map(name => status(result, name)), ['pass', 'pass', 'pass', 'manual']);
+      assert.deepEqual(ONE_PAYMENT_CHECKS.map(name => status(result, name)), ['pass', 'pass', 'pass', 'pass', 'manual']);
       assert.ok(f.calls.includes(`price.read:${ONE_PRICE}`)); assert.ok(f.calls.includes('rpc.read:billing_one_payment_schema_health'));
       assert.ok(f.calls.every(call => /\.read(:|$)/.test(call) || call === 'webhooks.list'), 'the preflight wrote something');
       // The monthly checks beside them are untouched.
       const plain = fixture(mode);
       const before = await runBillingPreflight(plain.stripe, plain.db, plain.config);
       assert.deepEqual(result.checks.filter(check => !ONE_PAYMENT_CHECKS.includes(check.name)), before.checks);
-      assert.equal(result.counts.manual, before.counts.manual + 1); assert.equal(result.counts.pass, before.counts.pass + 3);
+      assert.equal(result.counts.manual, before.counts.manual + 1); assert.equal(result.counts.pass, before.counts.pass + 4);
     }
   }
 });
@@ -104,7 +104,7 @@ test('a switch with no usable price fails, so the monthly offer is never kept wi
     const f = fixture(); Object.assign(f.config, { onePaymentPriceId: priceId, onePaymentSwitch: true });
     const result = await runBillingPreflight(f.stripe, f.db, f.config);
     assert.equal(result.passed, false);
-    assert.deepEqual(ONE_PAYMENT_CHECKS.map(name => status(result, name)), ['fail', 'fail', 'pass', 'manual']);
+    assert.deepEqual(ONE_PAYMENT_CHECKS.map(name => status(result, name)), ['fail', 'fail', 'fail', 'pass', 'manual']);
     assert.deepEqual(f.calls.filter(call => call.startsWith('price.read')), ['price.read:price_fixture'], 'there is no one-time price to read');
   }
   // The one-payment purchase is sold through Managed Payments only.
@@ -153,9 +153,21 @@ test('the one-time price must be the agreed one: US dollars, the amount in the T
   assert.equal(status(await runBillingPreflight(expanded.stripe, expanded.db, expanded.config), 'one_payment_price'), 'pass');
 });
 
+test('the product the price sits on must not describe monthly payments, because Stripe prints it under the price', async () => {
+  for (const [product, expected] of [[{ name: 'FirstPass full access' }, 'pass'], [{ name: 'FirstPass full access', description: null }, 'pass'],
+    [{ name: 'FirstPass full access', description: 'Two years of full access for one payment.' }, 'pass'],
+    [{ name: 'FirstPass full access', description: '$15 monthly including applicable tax, up to four qualifying payments per purchase.' }, 'fail'],
+    [{ name: 'FirstPass Monthly' }, 'fail'], [{ deleted: true }, 'fail']]) {
+    const f = fixture(); Object.assign(f.config, { onePaymentPriceId: ONE_PRICE }); Object.assign(f.state.product, product);
+    const result = await runBillingPreflight(f.stripe, f.db, f.config);
+    assert.equal(status(result, 'one_payment_product_wording'), expected, JSON.stringify(product));
+  }
+});
+
 test('the database must have the one-payment migration, every function of it', async () => {
   const broken = [
     ['no purchases table', f => { f.state.onePaymentHealth.purchases = false; }],
+    ['no alert kind for an unconfirmed payment', f => { f.state.onePaymentHealth.unconfirmed_alert = false; }],
     ...ONE_PAYMENT_RPCS.map(name => [`no ${name}`, f => { f.state.onePaymentHealth.rpcs[name] = false; }]),
     ['a function missing from the answer', f => { delete f.state.onePaymentHealth.rpcs.settle_billing_one_payment; }],
     ['an empty answer', f => { f.state.onePaymentHealth = null; }],
@@ -168,7 +180,7 @@ test('the database must have the one-payment migration, every function of it', a
     assert.equal(status(result, 'one_payment_schema'), 'fail', label); assert.equal(result.passed, false, label);
     assert.equal(status(result, 'one_payment_price'), 'pass', label); assert.equal(status(result, 'database_schema'), 'pass', label);
   }
-  assert.deepEqual([...ONE_PAYMENT_RPCS].sort(), ['close_billing_one_payment', 'link_billing_one_payment_customer', 'link_billing_one_payment_session',
+  assert.deepEqual([...ONE_PAYMENT_RPCS].sort(), ['close_billing_one_payment', 'hold_billing_one_payment', 'link_billing_one_payment_customer', 'link_billing_one_payment_session',
     'reserve_billing_one_payment', 'settle_billing_one_payment']);
 });
 
@@ -190,11 +202,11 @@ test('the command reads the switch and the price from the settings and prints na
   }
 
   for (const [changes, expected, code] of [
-    [{}, [undefined, undefined, undefined, undefined], 0],
-    [{ STRIPE_ONE_PAYMENT_PRICE_ID: ONE_PRICE }, ['pass', 'pass', 'pass', 'manual'], 0],
-    [{ STRIPE_ONE_PAYMENT_PRICE_ID: ONE_PRICE, BILLING_ONE_PAYMENT: '1' }, ['pass', 'pass', 'pass', 'manual'], 0],
-    [{ BILLING_ONE_PAYMENT: '1' }, ['fail', 'fail', 'pass', 'manual'], 1],
-    [{ BILLING_ONE_PAYMENT: '1', STRIPE_ONE_PAYMENT_PRICE_ID: 'prod_notaprice' }, ['fail', 'fail', 'pass', 'manual'], 1],
+    [{}, [undefined, undefined, undefined, undefined, undefined], 0],
+    [{ STRIPE_ONE_PAYMENT_PRICE_ID: ONE_PRICE }, ['pass', 'pass', 'pass', 'pass', 'manual'], 0],
+    [{ STRIPE_ONE_PAYMENT_PRICE_ID: ONE_PRICE, BILLING_ONE_PAYMENT: '1' }, ['pass', 'pass', 'pass', 'pass', 'manual'], 0],
+    [{ BILLING_ONE_PAYMENT: '1' }, ['fail', 'fail', 'fail', 'pass', 'manual'], 1],
+    [{ BILLING_ONE_PAYMENT: '1', STRIPE_ONE_PAYMENT_PRICE_ID: 'prod_notaprice' }, ['fail', 'fail', 'fail', 'pass', 'manual'], 1],
   ]) {
     const f = fixture(); f.state.endpoints[0].url = 'http://localhost:3000/billing/events';
     const written = [];

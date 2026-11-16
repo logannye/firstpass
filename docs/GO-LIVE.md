@@ -112,11 +112,13 @@ screen at `/full-access` at 19:44 UTC.
 was read on production, and what is not yet proven. Three things from that day
 change this list:
 
-- **The paid test is the last step.** Logan's instruction: the real-money
-  purchase test comes last of all the improvement and go-live work, with
-  everything else in place before any money is spent. It is the last item
-  before "Announce" under "The day itself". Nobody asks him to pay before then.
-  Test mode on a local server and read-only checks of production come first.
+- **A purchase by Logan is not required to ship.** His first instruction that
+  day put a real-money purchase test last of all the go-live work. Later the
+  same day he removed it as a requirement
+  ([BILLING.md](BILLING.md#a-purchase-by-the-owner-is-not-required-to-ship)).
+  Nobody asks him to pay, and nobody working for him makes a live charge. Test
+  mode on a local server and read-only checks of production stand in for it.
+  Taking money in live mode stays unproven until the first real customer pays.
 - **GitHub Actions is not running.** The cause is the GitHub account's Actions
   billing, not a workflow file. Until it is settled, no workflow vouches for a
   pull request: run the suites locally and say so. The keep-awake job is not
@@ -1034,15 +1036,14 @@ In the order that unblocks the most.
       Google's rich results test.
 - [ ] **C · A short runbook in this folder:** how to roll back a deployment,
       restore the database, rotate the keys, and who gets the alerts.
-- [ ] **L+C · Last of the work: one paid purchase on the live site.** Only
-      after everything above is in place, and when Logan says he is ready
-      ([BILLING.md](BILLING.md#the-paid-test-is-the-last-step)). First the
-      free half: open Stripe's payment page from the purchase screen and
-      close it without paying. Then one real purchase of the offer that
-      will be sold. Logan makes it, because Claude makes no payment. Claude
-      reads the webhook deliveries, the membership, the events, the cap job
-      and `cancel_at`, and changes nothing. The payment is refunded in
-      full on request within 14 days, as any buyer's is.
+- [ ] **C · After the first real purchase by a customer: read it.** A
+      purchase by Logan is not a step
+      ([BILLING.md](BILLING.md#a-purchase-by-the-owner-is-not-required-to-ship)),
+      so the first real payment is a customer's. Claude makes no payment.
+      When it happens, Claude reads the webhook deliveries in Stripe, the
+      buyer's purchase row, the membership and the billing-health alert, and
+      changes nothing. The payment is refunded in full on request within 14
+      days, as any buyer's is.
 - [ ] **L · Announce.**
 
 ## Still true and still open

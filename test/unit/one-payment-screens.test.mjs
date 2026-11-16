@@ -321,7 +321,8 @@ function planModule() {
   const PlanAction = ({ action, children }) => jsx.jsx('button', { 'data-action': action, children });
   return loadTypeScript(new URL('../../app/dashboard/Plan.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, '@/components/site/LocalTime': { LocalTime }, '@/lib/site/legal': { LEGAL },
-    '@/lib/site/pricing-copy': pricingCopy, './PlanActions': { PlanAction, RefreshPlan: () => jsx.jsx('button', { children: 'Check payment status' }) },
+    '@/lib/site/pricing-copy': pricingCopy, './PlanActions': { PlanAction, RefreshPlan: () => jsx.jsx('button', { children: 'Check payment status' }),
+      ConfirmPayment: () => jsx.jsx('button', { 'data-confirm': true, children: 'Check payment status' }) },
   });
 }
 async function dashboardPage(plan) {
@@ -368,6 +369,56 @@ test('the dashboard prices the purchase the account would make, and a buyer who 
   const waiting = visible(renderToStaticMarkup(jsx.jsx(Plan, { plan: summary({ offer: 'one_payment', canCheckout: false, canResumeCheckout: true, paymentState: 'pending', canManage: true }), offersLive: true, canService: true })));
   inOrder(waiting, ['Payment pending', 'If you did not finish paying, choose Continue to payment.', 'Continue to payment']);
   assert.doesNotMatch(waiting, /Get full access|Stop future payments/);
+});
+
+test('a one-payment payment that is pending says nothing about an hour, and its status check is the one that confirms', async () => {
+  const HOUR = 'The first payment can take about an hour after checkout.';
+  const pending = { paymentState: 'pending', canCheckout: false, canResumeCheckout: true };
+  const plan = (extra) => renderToStaticMarkup(planModule().Plan({ plan: summary({ offer: 'one_payment', ...pending, ...extra }), offersLive: true, canService: true }));
+  const one = plan({ initialInvoiceDelay: false, onePaymentCheck: true });
+  assert.ok(!visible(one).includes(HOUR));
+  assert.ok(visible(one).includes('We are waiting for payment confirmation. Full access starts after a successful payment. You do not need to start another purchase.'));
+  assert.equal(one.split('data-confirm').length - 1, 1, 'the confirming check, once');
+  // The monthly setup flow keeps its sentence and its plain refresh.
+  const monthly = renderToStaticMarkup(planModule().Plan({ plan: summary({ ...pending, initialInvoiceDelay: true }), offersLive: true, canService: true }));
+  assert.ok(visible(monthly).includes(HOUR)); assert.ok(!monthly.includes('data-confirm'));
+  // After the page's hour the account reads as free again. A buyer who paid
+  // on that page is told how to have it confirmed, without paying again.
+  const LATER = 'You opened a payment page earlier. If you paid on it, check your payment status and your access will show here. You do not need to pay again.';
+  const later = renderToStaticMarkup(planModule().Plan({ plan: summary({ offer: 'one_payment', onePaymentCheck: true }), offersLive: true, canService: true }));
+  assert.ok(visible(later).includes(LATER)); assert.equal(later.split('data-confirm').length - 1, 1);
+  for (const quiet of [summary({ offer: 'one_payment' }), summary(), summary({ offer: 'one_payment', onePaymentCheck: true, full: true, until: '2028-11-14T00:00:00.000Z' })]) {
+    const html = renderToStaticMarkup(planModule().Plan({ plan: quiet, offersLive: true, canService: true }));
+    assert.ok(!visible(html).includes('You opened a payment page earlier')); assert.ok(!html.includes('data-confirm'));
+  }
+});
+
+test('the confirming check asks the server to confirm the payment, then reads the page again, and never leaves for Stripe', async () => {
+  let refreshes = 0; const states = []; let cursor = 0;
+  const module = loadTypeScript(new URL('../../app/dashboard/PlanActions.tsx', import.meta.url), {
+    'react/jsx-runtime': jsx, '@/lib/site/legal': { LEGAL }, '@/lib/billing/terms': terms, '@/lib/site/pricing-copy': pricingCopy,
+    'next/navigation': { useRouter: () => ({ refresh() { refreshes++; } }) },
+    react: { useState(initial) { const index = cursor++; if (!(index in states)) states[index] = initial; return [states[index], value => { states[index] = value; }]; } },
+  });
+  const render = () => { cursor = 0; return module.ConfirmPayment(); };
+  await withNetwork(() => new Response(JSON.stringify({ settled: true }), { status: 200 }), async (calls, destinations) => {
+    await elements(render(), 'button')[0].props.onClick();
+    assert.deepEqual(calls.map(c => [c.url, c.init.method, c.init.body]), [['/api/billing/one-payment/confirm', 'POST', undefined]]);
+    assert.equal(refreshes, 1); assert.deepEqual(destinations, []);
+    assert.equal(visible(renderToStaticMarkup(render())), 'Check payment status');
+  });
+  // A refusal is shown in the server's words with the support address, and the page is still read again.
+  await withNetwork(() => new Response(JSON.stringify({ error: 'Your payment could not be confirmed yet.' }), { status: 503 }), async () => {
+    await elements(render(), 'button')[0].props.onClick();
+    assert.equal(refreshes, 2);
+    const html = renderToStaticMarkup(render());
+    assert.ok(visible(html).includes('Your payment could not be confirmed yet. Contact support')); assert.ok(html.includes('mailto:support@firstpassmd.com'));
+  });
+  // The plain check is what it was: a refresh and no request.
+  await withNetwork(() => { throw new Error('must not request'); }, async calls => {
+    cursor = 0; await module.RefreshPlan().props.onClick();
+    assert.equal(refreshes, 3); assert.deepEqual(calls, []);
+  });
 });
 
 test('with the switch off, or half set, none of the one-payment wording is shown anywhere', async () => {

@@ -34,7 +34,7 @@ export function onePaymentFixture() {
     member: { user_id: USER, version: 0, state: emptyBillingState(), stripe_customer_id: null, stripe_subscription_id: null,
       deleting: false, billing_stopping: false, checkout_setup_pending: false, checkout_session_pending: false,
       checkout_expires_at: null, payment_status: null },
-    purchases: [], events: new Set(), calls: [], sessions: new Map(), intents: new Map(), charges: new Map(), keys: new Map(),
+    purchases: [], alerts: [], events: new Set(), calls: [], sessions: new Map(), intents: new Map(), charges: new Map(), keys: new Map(),
     subscriptions: [], schedules: [], invoices: [], invoicePayments: [], blocks: [],
     price: { id: PRICE, livemode: false, active: true, currency: 'usd', unit_amount: AMOUNT, type: 'one_time', recurring: null,
       billing_scheme: 'per_unit', transform_quantity: null, tax_behavior: 'inclusive',
@@ -70,7 +70,7 @@ export function onePaymentFixture() {
       const purchase = { attempt: randomUUID(), user_id: a.p_user_id, status: 'open', terms_version: a.p_terms_version,
         amount_cents: a.p_amount_cents, access_days: a.p_access_days, price_id: a.p_price_id, session_id: null,
         payment_intent_id: null, charge_id: null, consented_at: iso(f.now), expires_at: iso(f.now + 3600000),
-        paid_at: null, access_until: null, reversed_at: null };
+        paid_at: null, access_until: null, reversed_at: null, pending_since: null };
       f.purchases.push(purchase);
       return { created: true, purchase, membership: f.member };
     },
@@ -103,6 +103,18 @@ export function onePaymentFixture() {
       if (target.payment_intent_id !== a.p_payment_intent_id) return fail('one-payment identity changed');
       if (RANK[a.p_status] > RANK[target.status]) Object.assign(target, { status: a.p_status, reversed_at: target.reversed_at ?? iso(f.now) });
       return target;
+    },
+    hold_billing_one_payment(a) {
+      const target = f.purchases.find(p => p.attempt === a.p_attempt);
+      if (!target) return fail('one-payment attempt is unknown');
+      if (!a.p_session_id || target.session_id !== a.p_session_id) return fail('one-payment session changed');
+      if (target.status === 'open' && target.pending_since === null) target.pending_since = iso(f.now);
+      return target;
+    },
+    // The existing alert writer: one row per identity, a repeat changes nothing.
+    record_billing_alert(a) {
+      if (!f.alerts.some(row => row.p_event_id === a.p_event_id)) f.alerts.push(clone(a));
+      return {};
     },
     close_billing_one_payment(a) {
       if (!['expired', 'failed'].includes(a.p_status)) return fail('invalid one-payment outcome');

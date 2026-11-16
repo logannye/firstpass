@@ -153,15 +153,20 @@ export async function planFor(db: any, userId: string, now = Date.now(), accessL
   // A one-payment Checkout page the buyer opened and has not finished. Like the
   // monthly one, the way back to that same page stays on screen for its hour.
   const opened = offer === 'one_payment' && mayBuy ? await openOnePaymentAttempt(db, userId) : null;
-  const onePaymentOpen = !!opened && Date.parse(opened.expires_at) > now;
+  // A finished page whose payment has not settled keeps the purchase pending
+  // however old its lease is.
+  const onePaymentOpen = !!opened && (Date.parse(opened.expires_at) > now || !!opened.pending_since);
   const pass = (row?.state.passes ?? []).find(p => p.status === 'paid' && access.until !== null && Date.parse(p.expiresAt) === Date.parse(access.until));
   return {
     ...access,
     source: grant?.source ?? (pass ? 'one_payment' as const : row?.state.invoices.some(i => i.status === 'paid') ? 'stripe' as const : null),
-    canManage, paymentState: onePaymentOpen ? 'pending' as const : paymentState, initialInvoiceDelay: row?.checkout_flow === 'setup_schedule',
+    canManage, paymentState: onePaymentOpen ? 'pending' as const : paymentState, initialInvoiceDelay: !onePaymentOpen && row?.checkout_flow === 'setup_schedule',
     offer,
+    // A one-payment page was opened and its outcome is not recorded yet.
+    // "Check payment status" then asks Stripe and confirms a payment made.
+    ...(opened?.session_id ? { onePaymentCheck: true } : {}),
     canCheckout: mayBuy && !onePaymentOpen && !['pending', 'failed', 'action_required', 'stopping'].includes(paymentState ?? ''),
-    canResumeCheckout: canResumeCheckout || onePaymentOpen,
+    canResumeCheckout: canResumeCheckout || (onePaymentOpen && !opened?.pending_since),
     canRecover: canManage && needsRecovery && !!row?.payment_status?.invoiceId && row?.payment_status?.recoverable === true,
     canStop: canManage && !row?.deleting && paymentState !== 'canceled' &&
       (!!row?.stripe_subscription_id || checkoutPending || paymentState !== null),

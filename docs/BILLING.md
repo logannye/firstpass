@@ -41,26 +41,34 @@ signed-in purchase screen, which has been seen on a local build only. And the
 alert has been seen for one cause only, a refused token: a stalled worker or
 monitor has not been rehearsed on production.
 
-### The paid test is the last step
+### A purchase by the owner is not required to ship
 
-The owner's instruction of November 15: the real-money purchase test comes last
-of all the improvement and go-live work, and everything else is to be in place
-before any money is spent. For anyone working here:
+The owner's first instruction of November 15 put a real-money purchase test last
+of all the go-live work, because cash is tight. Later the same day he removed it
+as a requirement: by his decision of November 15, 2026, a purchase by him is not
+required to ship billing to production. For anyone working here:
 
-- Do not ask the owner to make the live purchase, and do not list it as the
-  next step, until the rest of the work is done and he says he is ready.
-- Until then, prove things without a charge: test mode on a local server (the
-  owner starts `stripe listen` himself) and read-only checks of production.
-- One paid test, on the offer that will be sold. A one-payment offer is built
-  and sits behind a switch that is off
-  ([One-payment purchase](#one-payment-purchase)). If it is turned on and
-  replaces the capped subscription for new buyers, that is the offer to test,
-  once.
-- The free half goes first, on the same day: open Stripe's payment page from
-  the live purchase screen and close it without paying, then read the session,
-  the mandate row and its expiry on production.
+- Do not ask the owner to make a live purchase, and do not list one as a step.
+- Nobody working for him makes a live charge, or enters card details anywhere
+  except test mode on a local server.
+- Prove things without a charge: test mode on a local server (the owner starts
+  `stripe listen` himself) and read-only checks of production.
 - Where two routes do the same job, say which one costs money and lead with
   the free one.
+
+**A known state, not a blocker.** Without a real purchase, taking money in live
+mode stays unproven until the first real customer pays. That first purchase
+shows working or failing in four places:
+
+- the billing-health alert ([BILLING_WATCHDOG.md](BILLING_WATCHDOG.md)), which
+  now also turns unhealthy when a one-payment page that Stripe reports as paid
+  is refused by a check here
+  ([a payment taken and not confirmed](#a-payment-taken-and-not-confirmed));
+- the deliveries on the live webhook endpoint in Stripe
+  (`https://firstpassmd.com/billing/events`): each should answer 200;
+- the buyer's row in `billing_one_payment_purchases`: `paid`, with `paid_at` and
+  `access_until` set;
+- the buyer's dashboard: "Full access until" the end date.
 
 ### Checks while GitHub Actions is not running
 
@@ -282,20 +290,24 @@ replace a subscription's explicitly configured default payment method.
 
 ## One-payment purchase
 
-Prepared November 15, 2026. **Nothing in this section is live.** It is built
-behind a switch that is off by default. No migration was applied to production,
-no Stripe object was created in any account, no edge function was deployed and
-no setting was changed. With the switch off, what a buyer sees and what the
+Prepared November 15, 2026, behind a switch that is off by default. When this
+was written nothing in this section was live: no migration applied to
+production, no live Stripe object created, no edge function deployed, no
+production setting changed. With the switch off, what a buyer sees and what the
 server does are what they were before this change, and the tests that held the
-capped purchase pass unchanged. No sandbox or live purchase has been run through
-it; [what is not verified](#what-is-not-verified) lists the gaps.
+capped purchase pass unchanged. A test-mode rehearsal on a local server ran on
+November 15 ([what the rehearsal showed](#what-the-rehearsal-showed)); no live
+purchase has been run through it, and
+[what is not verified](#what-is-not-verified) lists the gaps.
 
 ### What it is
 
 A new buyer pays once: US$59, tax included, for 730 days of full access from
-that payment, with the same 14-day refund. The owner had not confirmed US$59
-when this was written (US$49 was the alternative); see
-[changing the amount](#changing-the-amount). Both figures are single constants,
+that payment, with the same 14-day refund. The owner decided the amount on
+November 15, 2026 (US$49 was the alternative and is closed); the refund window
+is unchanged, and
+[changing the amount](#changing-the-amount) says what a different figure would
+touch. Both figures are single constants,
 `onePaymentUsd` and `onePaymentDays` in `lib/site/legal.ts`, re-exported as
 `ONE_PAYMENT_USD` and `ONE_PAYMENT_DAYS` in `lib/billing/terms.ts`.
 
@@ -350,11 +362,12 @@ job in manual review makes `billing_purchase_health()` unhealthy, which refuses
 every later Checkout. That is why a new monthly consent version needs the worker
 redeployed first.
 
-A one-payment purchase has no cap to recover. So it goes nowhere near
-`billing_cap_jobs`, the worker or the purchase-health gate, by construction:
+A one-payment purchase has no cap to recover. So a purchase that goes through
+goes nowhere near `billing_cap_jobs`, the worker or the purchase-health gate, by
+construction:
 
 - Its record is its own table, `billing_one_payment_purchases`, written only by
-  its own five functions. None of them writes a managed-checkout column on
+  its own six functions. None of them writes a managed-checkout column on
   `memberships` (the only columns the `billing_cap_jobs` trigger watches), calls
   `assert_billing_purchase_health()`, or records a `billing_alerts` row.
 - Its consent version, `firstpass-one-payment-step1-v1`
@@ -367,19 +380,19 @@ A one-payment purchase has no cap to recover. So it goes nowhere near
   Stop, recovery, the cap monitor and invoice ownership select on those, so none
   of them can pick it up.
 
-Two consequences, both deliberate:
+Three consequences, all deliberate:
 
 - **No worker redeploy**, for this purchase or for any later version of its
   wording. The deployed worker never sees one.
-- The purchase-health gate neither stops a one-payment purchase nor can be
-  tripped by one. A cap incident pauses capped Checkout only. To pause every new
-  purchase, set `BILLING_LIVE_PURCHASES=0`.
-- The outside alert is untouched, and blind to this purchase.
-  `/api/billing/health` reads `billing_purchase_health()` and nothing else, and
-  neither is changed here. Applying the migration, deploying this code or
-  selling a one-payment purchase cannot change its answer. For the same reason
-  that alert says nothing about a one-payment purchase; see
-  [what is not verified](#what-is-not-verified).
+- The purchase-health gate does not stop a one-payment purchase, and a purchase
+  that goes through cannot trip it. A cap incident pauses capped Checkout only.
+  To pause every new purchase, set `BILLING_LIVE_PURCHASES=0`.
+- The outside alert hears of one thing only: a page Stripe reports as paid that
+  a check here refuses
+  ([a payment taken and not confirmed](#a-payment-taken-and-not-confirmed)).
+  `/api/billing/health` still reads `billing_purchase_health()` and nothing
+  else. Applying the migration, deploying this code or selling a one-payment
+  purchase that is confirmed cannot change its answer.
 
 Tests that hold this, on a real PostgreSQL database with every migration loaded
 (`test/database/one-payment.test.mjs`):
@@ -396,10 +409,12 @@ worker never needs to know" (`test/unit/one-payment.test.mjs`) and "the route
 cannot reach the capped purchase, its worker or the health gate"
 (`test/unit/one-payment-route.test.mjs`).
 
-**The one change to the capped purchase.** The migration replaces the body of
+**The two changes outside its own table.** The migration replaces the body of
 `reserve_billing_checkout(uuid)` in place, adding one check: an account with a
-one-payment Checkout page still open, or a one-payment purchase still running,
-is refused a capped Checkout. The health assertion still runs first, and the
+one-payment Checkout page still open, a one-payment payment still settling, or a
+one-payment purchase still running, is refused a capped Checkout. And it widens
+the list of alert kinds `billing_alerts` accepts by one,
+`one_payment_unconfirmed`; the three earlier kinds are kept as they were. The health assertion still runs first, and the
 function keeps its identity, owner and grants. For an account with no
 one-payment record the reservation is the one it always was ("a one-payment
 purchase that is open or running refuses a capped Checkout; nothing else changes
@@ -500,13 +515,78 @@ one-hour reservation lasts. A page agreed under older wording, a different
 price, or with too little time left is ended before another is opened, so two
 pages can never both take a payment.
 
+### A payment taken and not confirmed
+
+A buyer can pay and the confirmation can fail to arrive: the event is late or
+lost, or a check here refuses the payment. Two things cover it.
+
+**The buyer can confirm it.** While an account has a one-payment page whose
+outcome is not recorded, "Check payment status" on the dashboard posts to
+`POST /api/billing/one-payment/confirm` (`checkOnePayment`). It asks Stripe
+about that page and acts on the answer: a paid page is confirmed with every
+check a webhook delivery makes; a page whose payment has not settled is marked
+as waiting; a page that ran out is closed. It never opens a page or takes a
+payment, and it does not read the offer switch. After the page's hour the
+dashboard still says "You opened a payment page earlier. If you paid on it,
+check your payment status and your access will show here. You do not need to
+pay again." Pressing the purchase button again also confirms a paid page and
+opens no second one, as before.
+
+**The owner is told.** A page Stripe reports as complete and paid that a check
+refuses (the session, the payment, the price, the owner, or the database's own
+constraints) is recorded once per page as a billing alert of kind
+`one_payment_unconfirmed`, through the existing `record_billing_alert`
+(`flagUnconfirmed`). Like every unreviewed alert it turns
+`billing_purchase_health()` unhealthy, so `/api/billing/health` and the outside
+check report it, and it pauses new monthly purchases until it is reviewed
+([BILLING_INCIDENTS.md](BILLING_INCIDENTS.md)). It does not stop a one-payment
+purchase. An outage, an unpaid or abandoned page, and a purchase that goes
+through record nothing.
+
+What this leaves uncovered: a paid page whose event never arrives and whose
+buyer never comes back raises no alert, because nothing here runs for it. Stripe
+retries a failed delivery for up to three days in live mode and lists failed
+deliveries in its dashboard.
+
+Tests (`test/unit/one-payment-followup.test.mjs`): "checking the payment status
+confirms a payment already made, with no event and no second page"; "a paid
+page that a check refuses is recorded once as an alert, by the event and by the
+buyer's own check"; "nothing is recorded for an outage, an unpaid or abandoned
+page, or a purchase that goes through". On the database: "an unconfirmed-payment
+alert is accepted by the alert writer and turns purchase health unhealthy until
+it is reviewed".
+
+### A payment that settles later
+
+Stripe chooses the payment methods under Managed Payments. The two Checkout
+pages seen in the rehearsal offered none that settles later, but that is two
+pages, not every country. If one is used, the session is complete with
+`payment_status: 'unpaid'` until `checkout.session.async_payment_succeeded` or
+`…_failed` arrives. Nothing is granted meanwhile, and the attempt is marked as
+waiting (`pending_since`, written by `hold_billing_one_payment`). A waiting
+attempt refuses another purchase of either kind however old its one-hour lease
+is: `reserve_billing_checkout` refuses the capped purchase in the database, and
+`startOnePayment` resolves the open attempt before anything else. The dashboard
+shows the payment as pending and does not offer the way back to the page.
+
+An account is not marked for deletion while a finished page of its own is
+still unrecorded, paid or settling (`prepareBillingDeletion`,
+`closeOnePaymentForDeletion`): a marked account can no longer be granted what
+it paid for. The deletion goes ahead once the payment is confirmed, refunded or
+has failed.
+
+Tests: "a finished page whose payment has not settled is marked as waiting and
+refuses another purchase of either kind, however old"; "an account is not
+marked for deletion over a finished page, paid or still settling" (unit); "a
+held payment refuses a capped Checkout however old its lease; an abandoned
+attempt past its lease does not" (database).
+
 ### Deploy order
 
 Nothing here needs the recovery worker redeployed. Each step below needs the
-owner's yes; none has been taken. None of them takes a payment or costs money.
-The one paid test is not a step here: it stays last, as
-[the live state](#the-paid-test-is-the-last-step) says, and is made once, on
-the offer that will be sold.
+owner's yes. None of them takes a payment or costs money. A purchase by the
+owner is not a step
+([why](#a-purchase-by-the-owner-is-not-required-to-ship)).
 
 1. **Apply the migration** `20261115010000_billing_one_payment.sql`. It enables
    nothing. The site code tolerates either order: deployed before the migration,
@@ -515,19 +595,25 @@ the offer that will be sold.
    before"). The switch must not be turned on before both are in place.
 2. **Deploy the site with the switch unset.** Buyers see the monthly purchase,
    unchanged.
-3. **Rehearse in test mode**: a purchase, its redelivered event and its refund,
-   on localhost against a sandbox database that has the migration. The steps
-   are in [SANDBOX_TESTING.md](SANDBOX_TESTING.md#one-payment-purchase). This
-   has not been done.
-4. **Create the live price**: one-time, US dollars, the amount in
-   `lib/site/legal.ts` (US$59.00 as written), tax behaviour inclusive, on the
-   existing product or another active product with tax code `txcd_20060058`.
-   Nothing else about it is free to vary: a recurring, tiered, tax-exclusive or
+3. **Create the live price**: one-time, US dollars, US$59.00, tax behaviour
+   inclusive, on an active product with tax code `txcd_20060058`. The live
+   product "FirstPass full access" (`prod_firstpass_step1_v1`) has no
+   description, so Stripe's page prints that name and nothing about monthly
+   payments; this is the configuration the rehearsal ran. The alternative is a
+   product of its own with a short description. Either way the product's name
+   and description must not mention a month: the sandbox product did, and
+   Stripe's page printed the monthly plan's text under the US$59 price. Nothing
+   else about the price is free to vary: a recurring, tiered, tax-exclusive or
    differently priced price is refused.
-5. **Set `STRIPE_ONE_PAYMENT_PRICE_ID`** in production, switch still off, and
-   run the read-only preflight. `one_payment_setting`, `one_payment_price` and
-   `one_payment_schema` must pass. With only the price set, buyers still see the
-   monthly purchase.
+4. **Set `STRIPE_ONE_PAYMENT_PRICE_ID`** in production, switch still off, and
+   run the read-only preflight. `one_payment_setting`, `one_payment_price`,
+   `one_payment_product_wording` and `one_payment_schema` must pass. With only
+   the price set, buyers still see the monthly purchase.
+5. **Change the portal headline.** Both live billing portal configurations say
+   "Your FirstPass access may continue after payments stop.", which is the
+   monthly plan's truth. A one-payment buyer sees the same page through "Manage
+   payment". The wording put to the owner for both: "Your FirstPass payments
+   and receipts." Nothing in the code reads the headline.
 6. **Turn the switch on**: set `BILLING_ONE_PAYMENT=1` and redeploy, with
    `LEGAL.effective` set to that day in the same deployment, since the Terms and
    the privacy policy change with it.
@@ -535,7 +621,9 @@ the offer that will be sold.
 The webhook endpoint needs no change. The events this purchase uses
 (`checkout.session.completed`, `checkout.session.async_payment_succeeded`,
 `checkout.session.async_payment_failed`, `charge.refunded`,
-`charge.dispute.created`) are already required of it.
+`charge.dispute.created`) are already required of it, and the live endpoint is
+enabled for them. `checkout.session.expired` is not used: an abandoned attempt
+is closed when its buyer next checks or buys.
 
 **Turning it off.** Set `BILLING_ONE_PAYMENT=0` and redeploy. New buyers see the
 monthly purchase again; purchases already made keep their access and their
@@ -568,16 +656,74 @@ After a purchase has been sold, a new amount is new wording: give it a new
 dated entry. Purchases already made keep the amount, days and price recorded on
 their own rows. No worker redeploy is needed for that either.
 
+### What the rehearsal showed
+
+November 15, 2026, 22:55 to 23:24 UTC: the site on a local server at the commit
+before the follow-up fixes, a local sandbox database with the migration, and the
+Stripe sandbox, test mode throughout. Four test purchases of US$59.
+
+| Test buyer | What Stripe sent | Confirmed by | Then |
+| --- | --- | --- | --- |
+| US, Washington address | US dollars, sales tax inside the price | `checkout.session.completed` | full refund |
+| US, California address | US dollars, no tax | the buyer pressing the purchase button again, no event | US$10 partial refund |
+| Germany (simulated) | US$59 presented and paid in euros, VAT inside, `presentment_details` equal on session, PaymentIntent and Charge | the buyer's return, no event | full refund |
+| Card that is disputed at once | US dollars, Charge already disputed | `checkout.session.completed` | dispute |
+
+- The strict checks accepted every one as Stripe really sends it, and the
+  PaymentIntent of a payment-mode Managed Payments session does carry
+  `managed_payments.enabled`.
+- The paid event granted access; a replay moved nothing. The buyer's return
+  granted with no event and no second charge. A full refund ended access and a
+  partial one did not. A Charge already disputed when confirmed never got
+  access (Stripe sends `charge.dispute.created` before
+  `checkout.session.completed` for that card).
+- Stripe makes an invoice for the payment (`billing_reason: manual`, no
+  subscription, empty metadata). The monthly handlers ignore every `invoice.*`
+  event about it, and its refund reaches the one-payment reversal.
+- Nothing was added to `billing_cap_jobs` or `billing_alerts`, and
+  `billing_purchase_health()` did not move.
+- `paid_at`, and so the 730 days, start when the payment is confirmed here, not
+  at Stripe's charge time. That is in the buyer's favour.
+- A refunded or disputed buyer is offered the purchase again, as the Terms say.
+
+How the events arrived: `stripe listen` was not running, so each real event was
+read from Stripe by id, signed with the SDK's test helper and the secret the
+local server held, and posted to `/billing/events`. A copy changed after signing
+was refused with 400. The route, the signature check and the handlers therefore
+ran on Stripe's real payloads; Stripe's own forwarder did not.
+
+It found four things, fixed since: the monthly description under the price on
+Stripe's page (deploy order, step 3), the monthly "about an hour" wording on a
+one-payment pending panel, no way out and no alert for a buyer who paid and was
+not confirmed ([a payment taken and not confirmed](#a-payment-taken-and-not-confirmed)),
+and the portal headline (deploy order, step 5).
+
+The fixed code was checked the same way on November 16, 2026, 00:04 to 00:08
+UTC, with one more test purchase and no event delivered at all:
+
+- After paying, the buyer returned to a "Payment pending" panel with no "about
+  an hour" wording and a "Check payment status" button.
+- With the local row changed on purpose so that it no longer matched Stripe's
+  page, the button answered "Your payment could not be confirmed yet. You have
+  not been charged again." and one `one_payment_unconfirmed` alert was recorded.
+  Pressing it again recorded no second alert.
+- With the row restored, the same button confirmed the payment: `paid`, 730 days
+  of access, one Checkout Session and one Charge of US$59 at Stripe, and the
+  dashboard read "You paid once for this access. No more payments will be
+  taken."
+
 ### What is not verified
 
-- **No purchase has been run.** Everything above is held by unit, route and
-  database tests with stand-ins for Stripe. No payment-mode Checkout Session has
-  been created in any account, so whether Stripe accepts the create call as
-  written, and what the session, its PaymentIntent and a refund then look like,
-  are not observed. If a real object differs from what the checks expect, the
-  payment is refused, not granted wrongly; the rehearsal in step 3 is what
-  shows it.
-- What was observed, read-only, on November 15: twelve Managed Payments
+- **No live purchase has been run**, and by the owner's decision none by him is
+  required ([why, and where the first one will show](#a-purchase-by-the-owner-is-not-required-to-ship)).
+  If a real object differs from what the checks expect, the payment is refused,
+  not granted wrongly, and the owner is alerted.
+- Not exercised in the rehearsal: delivery by Stripe's own forwarder or a
+  registered endpoint; a dispute that arrives after access was granted (the
+  test card disputes at once); a payment method that settles later, so the
+  pending hold and the account-deletion refusal that go with it ran in the
+  unit and database tests only; a wallet.
+- What was observed, read-only, on November 15, before the rehearsal: twelve Managed Payments
   Checkout Sessions and eight PaymentIntents with their Charges that the
   earlier monthly rehearsals left in the sandbox. They are subscription-mode
   objects, but they carry the three things the one-payment checks lean on. Every
@@ -591,30 +737,28 @@ their own rows. No worker redeploy is needed for that either.
   Charge is paid, in US dollars, for the same customer. The one-payment
   payment check is the monthly one with the customer taken from the account
   instead of an invoice.
-- **A payment that fails a check raises no alert here.** The webhook answers
-  503, and Stripe retries the event (for up to three days in live mode) and
-  lists the failed deliveries in its own dashboard. The health address stays
-  healthy, because it does not look at this purchase. The buyer has paid and
-  has no access: the dashboard shows the payment as pending while the page's
-  hour lasts, and pressing the purchase button tries to confirm that same
-  payment and never opens a second one, so they cannot be charged twice and are
-  shown the support address ("a paid page that fails a check is never paid for
-  a second time, during its hour or long after it"). It is found through
-  Stripe's failed deliveries or the buyer writing in. So run the rehearsal
-  before the switch is turned on, and look at Stripe's event deliveries after
-  the first sale.
+- **A payment that fails a check** answers 503 to the webhook, which Stripe
+  retries (for up to three days in live mode), and is recorded as an alert that
+  turns the health address unhealthy
+  ([a payment taken and not confirmed](#a-payment-taken-and-not-confirmed)).
+  The buyer cannot be charged twice ("a paid page that fails a check is never
+  paid for a second time, during its hour or long after it"). A paid page whose
+  event never arrives and whose buyer never returns raises no alert. Look at
+  Stripe's event deliveries after the first sale.
 - The wording has had no legal review. Like the one-screen monthly purchase, it
   is a product decision.
 - "Manage payment" (the Stripe portal) still appears for any account with a
-  Stripe customer, including a one-payment buyer. It shows payment methods and
-  invoice history. What that portal shows for a one-time Managed Payments
-  purchase has not been looked at.
+  Stripe customer, including a one-payment buyer. In the sandbox it showed no
+  payment method, an "Add payment method" link, and the payment as a paid
+  invoice, "FirstPass full access", US$59.00.
 - Early fraud warnings on a one-payment charge are not recorded, and the
   operator reconciliation command does not replay one-payment events. A missed
   webhook is still retried by Stripe, and a buyer returning to a paid page
   confirms it.
-- A payment that completes while its account is being deleted is not granted.
-  It has to be refunded in Stripe by hand.
+- An account with a finished page still unrecorded is not marked for deletion
+  ([a payment that settles later](#a-payment-that-settles-later)). What is
+  left: a payment that completes in the moment between the mark and the page
+  being ended is not granted, and has to be refunded in Stripe by hand.
 - The first-pass promise now also follows a one-payment purchase that still
   stands (a refunded or disputed one does not count). The Terms say so when the
   switch is on.

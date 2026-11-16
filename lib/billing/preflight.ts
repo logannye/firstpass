@@ -175,7 +175,7 @@ async function inspectRecovery(db: any, config: PreflightConfig): Promise<Check[
 }
 
 export const ONE_PAYMENT_RPCS = ['reserve_billing_one_payment', 'link_billing_one_payment_customer', 'link_billing_one_payment_session',
-  'settle_billing_one_payment', 'close_billing_one_payment'] as const;
+  'settle_billing_one_payment', 'close_billing_one_payment', 'hold_billing_one_payment'] as const;
 
 // The one-payment purchase (docs/BILLING.md, "One-payment purchase"). Nothing
 // is read and the report is unchanged until a one-time price or the switch is
@@ -184,17 +184,25 @@ export const ONE_PAYMENT_RPCS = ['reserve_billing_one_payment', 'link_billing_on
 // the rule Checkout itself applies (verifiedOnePaymentPrice).
 async function inspectOnePayment(stripe: Stripe, db: any, config: PreflightConfig): Promise<Check[]> {
   if (!config.onePaymentPriceId && config.onePaymentSwitch !== true) return [];
-  let priceOk = false, schemaOk = false;
+  let priceOk = false, schemaOk = false, wordingOk = false;
   if (config.onePaymentPriceId) {
     try { await verifiedOnePaymentPrice(stripe, config, config.onePaymentPriceId, ONE_PAYMENT_USD * 100); priceOk = true; }
     catch { /* A missing, unreadable or different price is a failed check. */ }
+    // Stripe's Checkout page prints the product's name and description under
+    // the price. A product that describes monthly payments would print them
+    // under a single payment, so its wording must not mention a month.
+    try {
+      const price = await stripe.prices.retrieve(config.onePaymentPriceId, { expand: ['product'] });
+      const product = typeof price.product === 'string' ? await stripe.products.retrieve(price.product) : price.product;
+      wordingOk = !!product && !product.deleted && !/month/i.test(`${product.name ?? ''} ${product.description ?? ''}`);
+    } catch { /* An unreadable product is a failed check. */ }
   }
   try {
     const { data, error } = await db.rpc('billing_one_payment_schema_health');
-    schemaOk = !error && data?.purchases === true && ONE_PAYMENT_RPCS.every(name => data?.rpcs?.[name] === true);
+    schemaOk = !error && data?.purchases === true && data?.unconfirmed_alert === true && ONE_PAYMENT_RPCS.every(name => data?.rpcs?.[name] === true);
   } catch { /* A database without the migration is a failed check. */ }
   return [check('one_payment_setting', !!config.onePaymentPriceId && config.integration === 'managed_payments'),
-    check('one_payment_price', priceOk), check('one_payment_schema', schemaOk),
+    check('one_payment_price', priceOk), check('one_payment_product_wording', wordingOk), check('one_payment_schema', schemaOk),
     // No read can show that a payment made through this configuration is
     // accepted, granted once and reversed by a refund. That takes a test-mode
     // purchase and refund: SANDBOX_TESTING.md, "One-payment purchase".

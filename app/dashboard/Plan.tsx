@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { LocalTime } from '@/components/site/LocalTime';
 import { LEGAL } from '@/lib/site/legal';
-import { PlanAction, RefreshPlan } from './PlanActions';
+import { ConfirmPayment, PlanAction, RefreshPlan } from './PlanActions';
 import type { PaymentState } from '@/lib/billing/membership';
 import { onePaymentPriceSentence, priceSentence } from '@/lib/site/pricing-copy';
 
@@ -18,6 +18,9 @@ export type PlanSummary = {
   canCheckout: boolean;
   // A Checkout page that was opened and not paid on can be gone back to.
   canResumeCheckout?: boolean;
+  // A one-payment page was opened and its outcome is not recorded yet, so
+  // checking the payment status asks Stripe and confirms a payment made.
+  onePaymentCheck?: boolean;
   canRecover: boolean;
   canStop: boolean;
   weekly: { served: number; left: number; retryAt?: string };
@@ -74,7 +77,11 @@ export function Plan({ plan, offersLive, accessLive = offersLive, canService, fi
               {plan.paymentState === 'stopping' && <p>We are still checking that future payments have stopped. Please try stopping them again. Your account and remaining access stay in place.</p>}
               {plan.paymentState === 'canceled' && <p>Future payments have stopped. Your remaining paid or complimentary access is unchanged.</p>}
               {(plan.paymentState === 'failed' || plan.paymentState === 'action_required') && !plan.canRecover && <a href={`mailto:${LEGAL.contactEmail}`} className="inline-block font-semibold text-chrome underline underline-offset-4">Contact support</a>}
-              {plan.paymentState !== 'canceled' && <RefreshPlan />}
+              {plan.paymentState !== 'canceled' && (plan.onePaymentCheck === true ? <ConfirmPayment /> : <RefreshPlan />)}
+            </div>}
+            {!plan.paymentState && plan.onePaymentCheck === true && !plan.full && <div role="status" className="space-y-3">
+              <p>You opened a payment page earlier. If you paid on it, check your payment status and your access will show here. You do not need to pay again.</p>
+              <ConfirmPayment />
             </div>}
             {plan.full && plan.until && <p>Full access until <LocalTime iso={plan.until} kind="date" />.</p>}
             {plan.source === 'founding' && plan.full && <p>You are a founding member. There is no reason to pay before your free access ends.</p>}

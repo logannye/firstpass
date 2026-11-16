@@ -69,3 +69,23 @@ intact. This was a local SQL120 test, not a production rollout or approval-polic
 change. See the [sandbox evidence](SANDBOX_E2E_2026_11_14.md) for the sequence.
 This procedure and that scoped rehearsal do not authorize acknowledgment of any
 other incident.
+
+## A one-payment payment taken and not confirmed
+
+An alert of kind `one_payment_unconfirmed` means a one-payment Checkout page
+that Stripe reports as complete and paid was refused by a check here
+([BILLING.md](BILLING.md#a-payment-taken-and-not-confirmed)). The buyer has paid
+and has no access. Its event id is `one_payment_unconfirmed_<session id>` and
+its object id is the Checkout Session, so there is one alert per page however
+often Stripe retries. While it is unreviewed, the health address is unhealthy
+and new monthly purchases are paused; one-payment purchases are not.
+
+1. Read the session, its PaymentIntent and Charge afresh from Stripe, the
+   buyer's row in `billing_one_payment_purchases` and the server log line
+   "billing: a paid one-payment page was not confirmed", which names the check
+   that refused.
+2. Decide with the owner: fix the cause and let the buyer's "Check payment
+   status", or Stripe's next retry, confirm the payment; or refund it in
+   Stripe. Do not grant access by hand around the checks.
+3. Acknowledge the alert as above, with the session id as the object id, once
+   the buyer either has access or has the money back.

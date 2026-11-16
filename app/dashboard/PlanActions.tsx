@@ -9,8 +9,8 @@ import {
   onePaymentAccessLine, onePaymentAgreementLine, onePaymentPriceLine, onePaymentReassuranceLine,
 } from '@/lib/site/pricing-copy';
 
-type PaymentAction = 'checkout' | 'one-payment' | 'portal' | 'recover' | 'cancel';
-type PlanActionProps = { children: React.ReactNode; action: Exclude<PaymentAction, 'checkout' | 'one-payment'> };
+type PaymentAction = 'checkout' | 'one-payment' | 'one-payment/confirm' | 'portal' | 'recover' | 'cancel';
+type PlanActionProps = { children: React.ReactNode; action: Exclude<PaymentAction, 'checkout' | 'one-payment' | 'one-payment/confirm'> };
 const primary = 'bg-chrome text-white hover:bg-chrome-deep';
 const quiet = 'border border-rule text-chrome hover:bg-paper';
 const button = 'inline-flex items-center justify-center rounded-md px-5 py-3 font-semibold disabled:cursor-wait disabled:opacity-60';
@@ -29,7 +29,7 @@ async function billingRequest(action: PaymentAction, body?: Record<string, unkno
 
 // The browser leaves for Stripe's own page for that action and nowhere else,
 // whatever the reply says.
-function stripeDestination(action: Exclude<PaymentAction, 'cancel' | 'one-payment'>, result: { url?: unknown } | null): string {
+function stripeDestination(action: Exclude<PaymentAction, 'cancel' | 'one-payment' | 'one-payment/confirm'>, result: { url?: unknown } | null): string {
   if (typeof result?.url !== 'string') throw new Error(UNAVAILABLE);
   let destination: URL;
   try { destination = new URL(result.url); } catch { throw new Error(UNAVAILABLE); }
@@ -44,6 +44,36 @@ function stripeDestination(action: Exclude<PaymentAction, 'cancel' | 'one-paymen
 export function RefreshPlan() {
   const router = useRouter();
   return <button type="button" onClick={() => router.refresh()} className="font-semibold text-chrome underline underline-offset-4">Check payment status</button>;
+}
+
+// "Check payment status" for an account with a one-payment page whose outcome
+// is not recorded yet. It asks the server to look the payment up at Stripe and
+// confirm it, then reads the page again, so a buyer whose payment went through
+// never presses a purchase button a second time. Nothing is charged by it.
+export function ConfirmPayment() {
+  const router = useRouter();
+  const [pending, setPending] = useState(false);
+  const [problem, setProblem] = useState('');
+
+  async function check() {
+    if (pending) return;
+    setProblem('');
+    setPending(true);
+    try { await billingRequest('one-payment/confirm'); }
+    catch (error) { setProblem(error instanceof Error ? error.message : UNAVAILABLE); }
+    setPending(false);
+    router.refresh();
+  }
+  return (
+    <div>
+      <button type="button" disabled={pending} onClick={check} className="font-semibold text-chrome underline underline-offset-4 disabled:cursor-wait disabled:opacity-60">
+        {pending ? 'Checking…' : 'Check payment status'}
+      </button>
+      {problem && <p role="alert" className="mt-3 text-sm leading-relaxed text-red-800">
+        {problem}{' '}<a href={`mailto:${LEGAL.contactEmail}`} className="font-semibold underline underline-offset-4">Contact support</a>
+      </p>}
+    </div>
+  );
 }
 
 // The purchase, on one screen (/full-access): what is paid, how many times,

@@ -10,6 +10,8 @@ export type OnePaymentPurchase = {
   session_id: string | null; payment_intent_id: string | null; charge_id: string | null;
   consented_at: string; expires_at: string;
   paid_at: string | null; access_until: string | null; reversed_at: string | null;
+  // A finished Checkout whose payment has not settled yet.
+  pending_since?: string | null;
 };
 
 const TABLE = 'billing_one_payment_purchases';

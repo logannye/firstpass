@@ -229,7 +229,7 @@ test('only the server reads the table, and only through the functions is it writ
   assert.equal(privileges, 't,f,f,f,f,f,t');
   const functions = ['reserve_billing_one_payment(uuid,text,integer,integer,text)', 'link_billing_one_payment_customer(uuid,uuid,text)',
     'link_billing_one_payment_session(uuid,uuid,text)', 'settle_billing_one_payment(uuid,text,text,text,text)',
-    'close_billing_one_payment(uuid,text)', 'billing_one_payment_schema_health()'];
+    'close_billing_one_payment(uuid,text)', 'hold_billing_one_payment(uuid,text)', 'billing_one_payment_schema_health()'];
   for (const name of functions) {
     const access = last(`select concat_ws(',',has_function_privilege('service_role','public.${name}','execute'),
       has_function_privilege('anon','public.${name}','execute'),has_function_privilege('authenticated','public.${name}','execute'),
@@ -238,7 +238,7 @@ test('only the server reads the table, and only through the functions is it writ
   }
   const health = JSON.parse(last('select billing_one_payment_schema_health();'));
   assert.equal(health.purchases, true);
-  assert.deepEqual(Object.values(health.rpcs), [true, true, true, true, true]);
+  assert.deepEqual(Object.values(health.rpcs), [true, true, true, true, true, true]);
   // The capped reservation kept its grants when its body was replaced.
   assert.equal(last(`select concat_ws(',',has_function_privilege('service_role','public.reserve_billing_checkout(uuid)','execute'),
     has_function_privilege('anon','public.reserve_billing_checkout(uuid)','execute'),
@@ -250,6 +250,67 @@ test('the table refuses a record that says paid without a payment, or reversed w
     update billing_one_payment_purchases set status='paid';`, /one_payment_settlement/);
   denied(`${account}${opened()}${settle('paid')}update billing_one_payment_purchases set status='refunded';`, /one_payment_reversal/);
   denied(`${account}${opened()}${settle('paid')}update billing_one_payment_purchases set access_until=paid_at;`, /one_payment_span/);
+});
+
+// The follow-up to the 2026-11-15 rehearsal: the alert for a payment taken and
+// not confirmed, and the hold on a finished page whose payment has not settled.
+test('an unconfirmed-payment alert is accepted by the alert writer and turns purchase health unhealthy until it is reviewed', { skip }, () => {
+  const alert = `select record_billing_alert('one_payment_unconfirmed_cs_91','${user}','one_payment_unconfirmed','cs_91');`;
+  const [first, raised, repeated, reviewed, count] = sql(`begin;${healthy}${account}
+    select 'H'||billing_purchase_health()::text;${alert}select 'H'||billing_purchase_health()::text;${alert}select 'H'||billing_purchase_health()::text;
+    select acknowledge_billing_alert('one_payment_unconfirmed_cs_91','${user}','cs_91','owner','payment confirmed after review');
+    select record_billing_cap_worker_run('${run}',true,0);select begin_billing_cap_monitor('${racer}',100);
+    select finish_billing_cap_monitor('${racer}',(select generation from billing_cap_monitor_health),'[]',null);
+    select 'H'||billing_purchase_health()::text;select 'H'||count(*) from billing_alerts;rollback;`).split('\n').filter(line => line.startsWith('H')).map(line => line.slice(1));
+  assert.equal(JSON.parse(first).healthy, true);
+  assert.deepEqual(JSON.parse(raised), { healthy: false, reason: 'known_incident' });
+  assert.deepEqual(JSON.parse(repeated), { healthy: false, reason: 'known_incident' });
+  assert.equal(JSON.parse(reviewed).healthy, true);
+  assert.equal(count, '1', 'one alert however often it is reported');
+  // The earlier kinds are still accepted and an unknown one is still refused.
+  for (const kind of ['finalization_failed', 'early_fraud_warning', 'managed_cap_violation']) {
+    assert.equal(last(`begin;${account}select record_billing_alert('evt_kind','${user}','${kind}','obj');select count(*) from billing_alerts;rollback;`), '1');
+  }
+  denied(`${account}select record_billing_alert('evt_kind','${user}','something_else','obj');`, /billing_alerts_kind_check/);
+});
+
+test('that alert pauses new monthly purchases, as every alert does, and does not stop a one-payment reservation', { skip }, () => {
+  const alert = `select record_billing_alert('one_payment_unconfirmed_cs_91','${user}','one_payment_unconfirmed','cs_91');`;
+  denied(`${healthy}${account}${alert}select reserve_billing_checkout('${other}');`, /billing recovery is unavailable/);
+  assert.equal(JSON.parse(last(`begin;${healthy}${account}${alert}${reserve(other)}rollback;`)).created, true);
+});
+
+test('the schema report names the hold and the alert kind, and the monthly schema report is unchanged', { skip }, () => {
+  const health = JSON.parse(sql('select billing_one_payment_schema_health()::text;'));
+  assert.equal(health.purchases, true); assert.equal(health.unconfirmed_alert, true); assert.equal(health.rpcs.hold_billing_one_payment, true);
+  const monthly = JSON.parse(sql('select billing_schema_health()::text;'));
+  assert.equal(monthly.managed_cap_alerts, true); assert.equal(monthly.billing_alerts, true);
+  assert.deepEqual(sql(`select has_function_privilege('authenticated','public.hold_billing_one_payment(uuid,text)','execute');
+    select has_function_privilege('anon','public.hold_billing_one_payment(uuid,text)','execute');
+    select has_function_privilege('service_role','public.hold_billing_one_payment(uuid,text)','execute');`).split('\n'), ['f', 'f', 't']);
+});
+
+test('a finished page whose payment has not settled is held once, and only for its own session', { skip }, () => {
+  const hold = (session = `cs_${user.slice(-2)}`) => `select hold_billing_one_payment(${attempt()},'${session}');`;
+  const [one, two] = sql(`begin;${account}${opened()}${hold()}${hold()}rollback;`).split('\n').slice(-2).map(JSON.parse);
+  assert.equal(one.status, 'open'); assert.ok(one.pending_since); assert.equal(two.pending_since, one.pending_since, 'set once');
+  denied(`${account}${opened()}${hold('cs_other')}`, /one-payment session changed/);
+  denied(`${account}select hold_billing_one_payment('${run}','cs_91');`, /one-payment attempt is unknown/);
+  // A settled purchase is returned as it is.
+  const settled = JSON.parse(last(`begin;${account}${opened()}${settle('paid')}${hold()}rollback;`));
+  assert.equal(settled.status, 'paid'); assert.equal(settled.pending_since, null);
+});
+
+test('a held payment refuses a capped Checkout however old its lease; an abandoned attempt past its lease does not', { skip }, () => {
+  const old = `update billing_one_payment_purchases set expires_at=clock_timestamp()-interval '30 days',consented_at=clock_timestamp()-interval '31 days' where user_id='${user}';`;
+  const hold = `select hold_billing_one_payment(${attempt()},'cs_${user.slice(-2)}');`;
+  denied(`${healthy}${account}${opened()}${hold}${old}select reserve_billing_checkout('${user}');`, /a one-payment purchase is in progress/);
+  const row = JSON.parse(last(`begin;${healthy}${account}${opened()}${old}select reserve_billing_checkout('${user}');rollback;`));
+  assert.ok(row.checkout_attempt, 'an abandoned attempt past its lease does not block');
+  // Once the delayed payment fails, the hold is over.
+  const after = JSON.parse(last(`begin;${healthy}${account}${opened()}${hold}${old}select close_billing_one_payment(${attempt()},'failed');
+    select reserve_billing_checkout('${user}');rollback;`));
+  assert.ok(after.checkout_attempt);
 });
 
 test('a capped and a one-payment reservation racing for one account: exactly one is opened', { skip }, async () => {

@@ -2,13 +2,17 @@
 //
 // It is kept apart from the capped monthly purchase on purpose. There is no
 // payment cap to enforce here, so nothing in this file writes a managed
-// checkout column, reserves a monthly Checkout, calls
-// assert_billing_purchase_health() or records a billing alert. A one-payment
-// purchase therefore never creates a billing_cap_jobs row, never reaches the
-// recovery worker, and cannot trip the purchase-health gate (nor is it stopped
-// by that gate being closed). test/database/one-payment.test.mjs and
-// test/unit/one-payment.test.mjs hold each of those statements;
-// docs/BILLING.md, "One-payment purchase", has the reasoning and deploy order.
+// checkout column, reserves a monthly Checkout or asks the purchase-health
+// gate for leave. A one-payment purchase therefore never creates a cap job,
+// never reaches the recovery worker, and is not stopped by that gate being
+// closed. test/database/one-payment.test.mjs and test/unit/one-payment.test.mjs
+// hold each of those statements; docs/BILLING.md, "One-payment purchase", has
+// the reasoning and deploy order.
+//
+// The one thing that does reach the gate is a failure: a payment Stripe
+// reports as paid that a check here refuses is recorded as a billing alert
+// (flagUnconfirmed), so the owner hears of money taken with nothing granted.
+// A purchase that goes through records none.
 //
 // Access is granted from the buyer's own payment and nothing else: a verified
 // Checkout Session, PaymentIntent and Charge, recorded once in the purchase
@@ -39,6 +43,40 @@ const live = (config: BillingConfig): boolean => config.mode === 'live';
 const empty = (values: unknown[] | null | undefined) => values == null || values.length === 0;
 type Owner = { user_id: string; stripe_customer_id: string | null };
 export type OnePaymentStart = { url: string } | { settled: true };
+export type OnePaymentCheck = { settled: boolean; pending?: true };
+
+// A check that compared what Stripe or the database holds with what the buyer
+// agreed to, and found a difference. Unlike a network or database outage it
+// will fail the same way on every retry, so when the page it refused is one
+// Stripe reports as paid, the owner is told (flagUnconfirmed).
+export class OnePaymentRefusal extends Error {}
+export const UNCONFIRMED_ALERT = 'one_payment_unconfirmed';
+const paidPage = (session: Stripe.Checkout.Session | null | undefined): session is Stripe.Checkout.Session =>
+  session?.status === 'complete' && session.payment_status === 'paid';
+// The database's own checks refusing (a raised exception, a constraint, bad
+// data) are refusals too; an unreachable database is not.
+const refusal = (error: unknown): boolean => error instanceof OnePaymentRefusal ||
+  /^(P0|22|23)/.test(String((error as { code?: unknown } | null)?.code ?? ''));
+
+// A payment taken and not confirmed is recorded once per Checkout page as a
+// billing alert. Every unreviewed alert makes billing_purchase_health()
+// unhealthy, which the outside monitor reads, and pauses new monthly
+// purchases until the owner reviews it (docs/BILLING_INCIDENTS.md). The alert
+// belongs to the account the page's customer is linked to; a page with no
+// such account has nobody to record it against. Recording is best effort: it
+// never replaces the error that caused it.
+async function flagUnconfirmed(db: any, session: Stripe.Checkout.Session, error: unknown): Promise<void> {
+  try {
+    console.error('billing: a paid one-payment page was not confirmed', { session: session.id,
+      reason: error instanceof OnePaymentRefusal ? error.message : 'database refusal' });
+    const customer = objectId(session.customer);
+    if (!customer) return;
+    const owner = await db.from('memberships').select('*').eq('stripe_customer_id', customer).maybeSingle();
+    if (owner.error || !owner.data?.user_id) return;
+    await db.rpc('record_billing_alert', { p_event_id: `${UNCONFIRMED_ALERT}_${session.id}`, p_user_id: owner.data.user_id,
+      p_kind: UNCONFIRMED_ALERT, p_object_id: session.id });
+  } catch { /* The refusal itself is what the caller reports. */ }
+}
 
 export function isOnePaymentSession(session: { mode?: string | null; metadata?: Stripe.Metadata | null }): boolean {
   return session.mode === 'payment' && session.metadata?.firstpass_offer === ONE_PAYMENT_MARKER;
@@ -55,7 +93,7 @@ export async function verifiedOnePaymentPrice(stripe: Stripe, config: BillingCon
       price.billing_scheme !== 'per_unit' || price.transform_quantity || price.tax_behavior !== 'inclusive' ||
       !product || product.deleted || (requireActive && !product.active) || product.livemode !== live(config) ||
       objectId(product.tax_code) !== MANAGED_PAYMENTS_TAX_CODE) {
-    throw new Error('unexpected one-payment price');
+    throw new OnePaymentRefusal('unexpected one-payment price');
   }
 }
 
@@ -76,7 +114,7 @@ function assertSessionOwner(session: Stripe.Checkout.Session, config: BillingCon
       m.one_payment_terms !== purchase.terms_version || m.amount_cents !== String(purchase.amount_cents) ||
       m.access_days !== String(purchase.access_days) ||
       (purchase.session_id !== null && purchase.session_id !== session.id) || session.subscription || session.setup_intent) {
-    throw new Error('one-payment session owner changed');
+    throw new OnePaymentRefusal('one-payment session owner changed');
   }
 }
 
@@ -103,7 +141,7 @@ function verifyPaidSession(session: Stripe.Checkout.Session, purchase: OnePaymen
       item.price?.id !== purchase.price_id || item.quantity !== 1 || item.currency !== 'usd' ||
       item.amount_total !== amount || item.amount_subtotal !== amount || item.amount_discount !== 0 ||
       item.amount_tax !== totals.amount_tax || !validPresentment(session.presentment_details)) {
-    throw new Error('session does not match the one-payment purchase');
+    throw new OnePaymentRefusal('session does not match the one-payment purchase');
   }
 }
 
@@ -117,7 +155,7 @@ function verifyPayment(intent: Stripe.PaymentIntent, charge: Stripe.Charge, cust
       (intent.presentment_details && charge.presentment_details &&
         (intent.presentment_details.presentment_amount !== charge.presentment_details.presentment_amount ||
          intent.presentment_details.presentment_currency !== charge.presentment_details.presentment_currency))) {
-    throw new Error('payment does not match the one-payment purchase');
+    throw new OnePaymentRefusal('payment does not match the one-payment purchase');
   }
 }
 
@@ -125,7 +163,7 @@ function verifyPayment(intent: Stripe.PaymentIntent, charge: Stripe.Charge, cust
 // confirmation. The same row always yields the same pass.
 function passFor(purchase: OnePaymentPurchase, paymentIntentId: string): PassInput {
   const paidAt = Date.parse(purchase.paid_at ?? ''), expiresAt = Date.parse(purchase.access_until ?? '');
-  if (!Number.isFinite(paidAt) || !Number.isFinite(expiresAt)) throw new Error('one-payment purchase is not settled');
+  if (!Number.isFinite(paidAt) || !Number.isFinite(expiresAt)) throw new OnePaymentRefusal('one-payment purchase is not settled');
   return { id: paymentIntentId, paidAt: new Date(paidAt).toISOString(), expiresAt: new Date(expiresAt).toISOString() };
 }
 
@@ -136,8 +174,8 @@ async function recordOutcome(db: any, purchase: OnePaymentPurchase, sessionId: s
   outcome: 'paid' | 'refunded' | 'disputed', eventId: string | null): Promise<void> {
   const settled: OnePaymentPurchase = await rpcRow(db, 'settle_billing_one_payment', { p_attempt: purchase.attempt, p_session_id: sessionId,
     p_payment_intent_id: paymentIntentId, p_charge_id: chargeId, p_status: outcome });
-  if (settled.user_id !== purchase.user_id || settled.payment_intent_id !== paymentIntentId) throw new Error('one-payment identity changed');
-  if (!['paid', 'refunded', 'disputed'].includes(settled.status)) throw new Error('one-payment purchase is not settled');
+  if (settled.user_id !== purchase.user_id || settled.payment_intent_id !== paymentIntentId) throw new OnePaymentRefusal('one-payment identity changed');
+  if (!['paid', 'refunded', 'disputed'].includes(settled.status)) throw new OnePaymentRefusal('one-payment purchase is not settled');
   const pass = passFor(settled, paymentIntentId);
   const transition = settled.status === 'disputed' ? applyPassDispute : settled.status === 'refunded' ? applyPassRefund : applyPassPayment;
   await changeMembership(db, purchase.user_id, state => transition(state, pass), eventId);
@@ -149,14 +187,14 @@ async function recordOutcome(db: any, purchase: OnePaymentPurchase, sessionId: s
 async function ownedAttempt(db: any, config: BillingConfig, session: Stripe.Checkout.Session, sessionId: string): Promise<{ member: Owner; purchase: OnePaymentPurchase } | null> {
   const userId = session.metadata?.user_id, attempt = session.metadata?.one_payment_attempt ?? '', customer = objectId(session.customer);
   if (session.id !== sessionId || session.livemode !== live(config) || !isOnePaymentSession(session) ||
-      !userId || !UUID.test(attempt) || !customer) throw new Error('invalid one-payment session');
+      !userId || !UUID.test(attempt) || !customer) throw new OnePaymentRefusal('invalid one-payment session');
   const result = await db.from('memberships').select('*').eq('stripe_customer_id', customer).maybeSingle();
   if (result.error) throw result.error;
   const member = result.data;
   if (!member || member.deleting) return null;
-  if (member.user_id !== userId) throw new Error('one-payment customer mismatch');
+  if (member.user_id !== userId) throw new OnePaymentRefusal('one-payment customer mismatch');
   const purchase = await onePaymentByAttempt(db, attempt);
-  if (!purchase || purchase.user_id !== userId) throw new Error('one-payment attempt is unknown');
+  if (!purchase || purchase.user_id !== userId) throw new OnePaymentRefusal('one-payment attempt is unknown');
   assertSessionOwner(session, config, member, purchase);
   return { member, purchase };
 }
@@ -169,22 +207,36 @@ async function ownedAttempt(db: any, config: BillingConfig, session: Stripe.Chec
 // session belongs to no current account (deleted accounts are never recreated).
 export async function settleOnePaymentSession(db: any, stripe: Stripe, config: BillingConfig, sessionId: string, eventId: string | null = null): Promise<string | null> {
   const session = await stripe.checkout.sessions.retrieve(sessionId, { expand: ['line_items'] });
+  try { return await settleSession(db, stripe, config, session, sessionId, eventId); }
+  catch (error) {
+    if (paidPage(session) && refusal(error)) await flagUnconfirmed(db, session, error);
+    throw error;
+  }
+}
+
+async function settleSession(db: any, stripe: Stripe, config: BillingConfig, session: Stripe.Checkout.Session, sessionId: string, eventId: string | null): Promise<string | null> {
   const owned = await ownedAttempt(db, config, session, sessionId);
   if (!owned) return null;
   const userId = owned.member.user_id;
   let purchase = owned.purchase;
   if (session.status !== 'complete') throw new Error('one-payment checkout is not complete');
   // A delayed payment method: nothing is granted until the payment itself
-  // succeeds, which arrives as checkout.session.async_payment_succeeded.
-  if (session.payment_status === 'unpaid') return userId;
+  // succeeds, which arrives as checkout.session.async_payment_succeeded. The
+  // attempt is marked as waiting, so no other purchase can be opened on top
+  // of it once its hour has passed.
+  if (session.payment_status === 'unpaid') {
+    if (!purchase.session_id) purchase = await rpcRow(db, 'link_billing_one_payment_session', { p_user_id: userId, p_attempt: purchase.attempt, p_session_id: session.id }) as OnePaymentPurchase;
+    await rpcRow(db, 'hold_billing_one_payment', { p_attempt: purchase.attempt, p_session_id: session.id });
+    return userId;
+  }
   // The webhook can arrive before the request that opened Checkout recorded its page.
   if (!purchase.session_id) purchase = await rpcRow(db, 'link_billing_one_payment_session', { p_user_id: userId, p_attempt: purchase.attempt, p_session_id: session.id }) as OnePaymentPurchase;
   verifyPaidSession(session, purchase);
   const intentId = objectId(session.payment_intent);
-  if (!intentId) throw new Error('one-payment session has no payment');
+  if (!intentId) throw new OnePaymentRefusal('one-payment session has no payment');
   const intent = await stripe.paymentIntents.retrieve(intentId);
   const chargeId = objectId(intent.latest_charge);
-  if (!chargeId) throw new Error('one-payment payment has no charge');
+  if (!chargeId) throw new OnePaymentRefusal('one-payment payment has no charge');
   const charge = await stripe.charges.retrieve(chargeId);
   verifyPayment(intent, charge, owned.member.stripe_customer_id as string, purchase.amount_cents, config);
   // The price the buyer agreed to, as recorded when they agreed. It may have
@@ -258,7 +310,10 @@ async function resolveOpenAttempt(db: any, stripe: Stripe, config: BillingConfig
   assertSessionOwner(session, config, member, purchase);
   if (session.status === 'complete') {
     // Already paid for: confirm it now rather than open a second payment.
-    if (session.payment_status !== 'paid') throw new Error('billing is already in progress');
+    if (session.payment_status !== 'paid') {
+      await settleOnePaymentSession(db, stripe, config, session.id);
+      throw new Error('billing is already in progress');
+    }
     if (await settleOnePaymentSession(db, stripe, config, session.id) !== member.user_id) throw new Error('one-payment Checkout outcome is unresolved');
     return { settled: true };
   }
@@ -339,13 +394,53 @@ export async function startOnePayment(db: any, stripe: Stripe, config: BillingCo
 
 // Account deletion: no Checkout page of this account's may stay open to take
 // a payment after the account is gone. The purchase rows go with the account.
+// Asked before an account is marked for deletion, while a paid page can still
+// be confirmed for it.
+export async function onePaymentInFlight(db: any, stripe: Stripe, member: Owner): Promise<boolean> {
+  const open = await openOnePaymentAttempt(db, member.user_id);
+  if (!open || !member.stripe_customer_id) return false;
+  return (await attemptSession(stripe, member.stripe_customer_id, open))?.status === 'complete';
+}
+
 export async function closeOnePaymentForDeletion(db: any, stripe: Stripe, member: Owner & { deleting?: boolean }): Promise<void> {
   if (!member.deleting) throw new Error('account deletion is not reserved');
   const open = await openOnePaymentAttempt(db, member.user_id);
   if (!open || !member.stripe_customer_id) return;
+  // A page the buyer finished is a payment made or on its way. Deleting the
+  // account now would leave that money taken with nothing granted and no
+  // record, so the deletion stops here until the payment is confirmed (a
+  // paid one is confirmed by checking the payment status), refunded or has
+  // failed. Stripe is asked, because the event may not have arrived.
+  const page = await attemptSession(stripe, member.stripe_customer_id, open);
+  if (page?.status === 'complete') throw new Error('a one-payment payment is still being confirmed');
   // Ending a page can only stop a payment, so every one-payment page of this
   // customer's goes. A monthly page is the monthly stop's to end.
   for (const session of await allWithinLimit(stripe.checkout.sessions.list({ customer: member.stripe_customer_id, status: 'open', limit: 100 }))) {
     if (isOnePaymentSession(session)) await stripe.checkout.sessions.expire(session.id);
   }
+}
+
+// "Check payment status" on the dashboard. Asks Stripe about the page this
+// account's open attempt became and acts on the answer: a paid page is
+// confirmed now, with every check a webhook delivery makes, so a buyer whose
+// event is late or lost never has to press a purchase button again. A page
+// whose payment has not settled is marked as waiting. A page that ran out is
+// closed, so the account stops being asked about it. Nothing here opens a
+// page or takes a payment, and it works whether or not the offer is still on.
+export async function checkOnePayment(db: any, stripe: Stripe, config: BillingConfig, userId: string): Promise<OnePaymentCheck> {
+  const member = await membershipFor(db, userId);
+  if (!member || member.deleting) return { settled: false };
+  const open = await openOnePaymentAttempt(db, userId);
+  if (!open) return { settled: false };
+  const session = await attemptSession(stripe, member.stripe_customer_id, open);
+  if (!session) return { settled: false };
+  // A finished page is checked in full by the confirmation itself, which
+  // also tells the owner if a paid one is refused.
+  if (session.status === 'complete') {
+    if (await settleOnePaymentSession(db, stripe, config, session.id) !== userId) throw new Error('one-payment Checkout outcome is unresolved');
+    return session.payment_status === 'paid' ? { settled: true } : { settled: false, pending: true };
+  }
+  assertSessionOwner(session, config, member, open);
+  if (session.status === 'expired') await rpcRow(db, 'close_billing_one_payment', { p_attempt: open.attempt, p_status: 'expired' });
+  return { settled: false };
 }

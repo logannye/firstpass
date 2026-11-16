@@ -5,11 +5,18 @@
 -- A one-payment purchase has no payment cap to enforce, so it is kept out of
 -- the capped machinery by construction. Nothing below writes a managed
 -- checkout column on memberships (the only columns the billing_cap_jobs
--- trigger watches), calls assert_billing_purchase_health(), or records a
--- billing_alerts row. So a one-payment purchase can never create a cap job,
--- reach the recovery worker, or trip the purchase-health gate, and that gate
--- being closed does not stop one. test/database/one-payment.test.mjs holds
--- each of those statements.
+-- trigger watches) or calls assert_billing_purchase_health(). So a
+-- one-payment purchase can never create a cap job or reach the recovery
+-- worker, and the purchase-health gate being closed does not stop one.
+-- test/database/one-payment.test.mjs holds each of those statements.
+--
+-- One thing does reach the gate, on purpose: a payment Stripe reports as paid
+-- that a check here refuses. The server records it as a billing alert of its
+-- own kind (one_payment_unconfirmed), through the existing
+-- record_billing_alert. Like every unreviewed alert it turns
+-- billing_purchase_health() unhealthy, which is what the outside monitor
+-- reads, until the owner reviews it (docs/BILLING_INCIDENTS.md). A purchase
+-- that goes through records no alert.
 --
 -- Entitlement stays where it was: memberships.state, written only through
 -- commit_billing_state. The table here is the purchase record: what was
@@ -35,6 +42,10 @@ create table public.billing_one_payment_purchases (
   paid_at timestamptz,
   access_until timestamptz,
   reversed_at timestamptz,
+  -- Set when the buyer finished Checkout with a payment method that settles
+  -- later. Until that payment succeeds or fails the attempt keeps refusing
+  -- another purchase of either kind, however old its lease is.
+  pending_since timestamptz,
   created_at timestamptz not null default clock_timestamp(),
   updated_at timestamptz not null default clock_timestamp(),
   constraint one_payment_settlement check (
@@ -138,6 +149,27 @@ begin
 end;
 $$;
 
+-- Marks an open attempt whose Checkout is complete and whose payment has not
+-- settled yet. Set once; a settled or closed attempt is returned as it is.
+create function public.hold_billing_one_payment(p_attempt uuid, p_session_id text)
+returns jsonb
+language plpgsql security definer set search_path = pg_catalog, public as $$
+declare
+  target public.billing_one_payment_purchases%rowtype;
+begin
+  select * into target from public.billing_one_payment_purchases where attempt = p_attempt for update;
+  if not found then raise exception 'one-payment attempt is unknown' using errcode = 'P0001'; end if;
+  if p_session_id is null or target.session_id is distinct from p_session_id then
+    raise exception 'one-payment session changed' using errcode = 'P0001';
+  end if;
+  if target.status = 'open' and target.pending_since is null then
+    update public.billing_one_payment_purchases set pending_since = clock_timestamp(), updated_at = clock_timestamp()
+      where attempt = p_attempt returning * into target;
+  end if;
+  return to_jsonb(target);
+end;
+$$;
+
 -- Records a confirmed payment, or its full refund or dispute. The first call
 -- fixes paid_at and access_until; every later call for the same payment
 -- returns the same span, so a redelivered event cannot move or extend it. A
@@ -212,8 +244,11 @@ language sql stable security definer set search_path = pg_catalog, public as $$
       'link_billing_one_payment_customer', to_regprocedure('public.link_billing_one_payment_customer(uuid,uuid,text)') is not null,
       'link_billing_one_payment_session', to_regprocedure('public.link_billing_one_payment_session(uuid,uuid,text)') is not null,
       'settle_billing_one_payment', to_regprocedure('public.settle_billing_one_payment(uuid,text,text,text,text)') is not null,
-      'close_billing_one_payment', to_regprocedure('public.close_billing_one_payment(uuid,text)') is not null
-    )
+      'close_billing_one_payment', to_regprocedure('public.close_billing_one_payment(uuid,text)') is not null,
+      'hold_billing_one_payment', to_regprocedure('public.hold_billing_one_payment(uuid,text)') is not null
+    ),
+    'unconfirmed_alert', exists(select 1 from pg_constraint where conrelid = 'public.billing_alerts'::regclass
+      and conname = 'billing_alerts_kind_check' and contype = 'c' and pg_get_constraintdef(oid) like '%one_payment_unconfirmed%')
   );
 $$;
 
@@ -222,6 +257,8 @@ revoke all on function public.link_billing_one_payment_customer(uuid, uuid, text
 revoke all on function public.link_billing_one_payment_session(uuid, uuid, text) from public, anon, authenticated;
 revoke all on function public.settle_billing_one_payment(uuid, text, text, text, text) from public, anon, authenticated;
 revoke all on function public.close_billing_one_payment(uuid, text) from public, anon, authenticated;
+revoke all on function public.hold_billing_one_payment(uuid, text) from public, anon, authenticated;
+grant execute on function public.hold_billing_one_payment(uuid, text) to service_role;
 revoke all on function public.billing_one_payment_schema_health() from public, anon, authenticated;
 grant execute on function public.reserve_billing_one_payment(uuid, text, integer, integer, text) to service_role;
 grant execute on function public.link_billing_one_payment_customer(uuid, uuid, text) to service_role;
@@ -242,10 +279,16 @@ begin
   perform public.ensure_billing_membership(p_user_id);
   perform 1 from public.memberships where user_id = p_user_id for update;
   if exists (select 1 from public.billing_one_payment_purchases where user_id = p_user_id
-      and ((status = 'open' and expires_at > clock_timestamp())
+      and ((status = 'open' and (expires_at > clock_timestamp() or pending_since is not null))
         or (status = 'paid' and access_until > clock_timestamp()))) then
     raise exception 'a one-payment purchase is in progress' using errcode = 'P0001';
   end if;
   return public.reserve_billing_checkout_before_health(p_user_id);
 end;
 $$;
+
+-- The alert kind for a payment taken and not confirmed. The three earlier
+-- kinds are kept as they were.
+alter table public.billing_alerts drop constraint billing_alerts_kind_check;
+alter table public.billing_alerts add constraint billing_alerts_kind_check
+  check (kind in ('finalization_failed', 'early_fraud_warning', 'managed_cap_violation', 'one_payment_unconfirmed'));
