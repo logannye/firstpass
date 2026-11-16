@@ -1,0 +1,361 @@
+// A finished study block, opened again, on the built site and the real
+// database: /dashboard/blocks/<id>, the list at /dashboard/blocks, and the
+// address the exam screen sends its recordings to.
+//
+// The unit tier holds the rules (test/unit/block-review-core.test.mjs), which
+// rows the loader reads (block-review-loader.test.mjs) and what the pages say
+// (block-review-page.test.mjs). What it cannot see is the real database: whose
+// block a signed-in request is allowed to open, and whether a recording made
+// on the exam screen arrives and is shown. So this file writes blocks of its
+// own with the service key and asks for the pages as a browser would, and its
+// last test runs the whole chain in a browser: screen, request, database, page.
+//
+// The page holds the key and the explanations, so the load-bearing assertions
+// are the 404s: another account's block, a block that is still open and an
+// exam block are not there, and their questions are not in the response.
+//
+// It needs supabase/migrations/20261116000000_block_activity.sql in the
+// database the web tier uses. It sends no email, and it removes every row it
+// writes (a block's recordings go with the block).
+import { test, before, after } from 'node:test';
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+import { BASE } from './server.mjs';
+import { sessionFor, userIdFor, forgetHistory, haveEnv } from './session.mjs';
+
+// This file's OWN two users: see the warning in session.mjs.
+const OWNER = 'firstpass-blockreview-test@mailinator.com';
+const OTHER = 'firstpass-blockreview-other-test@mailinator.com';
+
+const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL;
+const SRK = process.env.SUPABASE_SERVICE_ROLE_KEY;
+const skip = !haveEnv && 'Supabase env not set';
+
+const MIN = 60 * 1000;
+const HOUR = 60 * MIN;
+
+const rest = (path, init = {}) => fetch(`${URL_}/rest/v1/${path}`, {
+  ...init,
+  headers: {
+    apikey: SRK, Authorization: `Bearer ${SRK}`, 'Content-Type': 'application/json',
+    Prefer: 'return=representation', ...(init.headers ?? {}),
+  },
+});
+
+async function insert(table, rows) {
+  const res = await rest(table, { method: 'POST', body: JSON.stringify(rows) });
+  const text = await res.text();
+  assert.ok(res.ok, `could not write ${table}: ${res.status} ${text.slice(0, 240)}`);
+  return JSON.parse(text);
+}
+
+async function rowsOf(path) {
+  const res = await rest(path);
+  const text = await res.text();
+  assert.ok(res.ok, `could not read ${path}: ${res.status} ${text.slice(0, 240)}`);
+  return JSON.parse(text);
+}
+
+const get = (path, cookie) => fetch(`${BASE}${path}`, { redirect: 'manual', headers: cookie ? { cookie } : {} });
+
+async function record(blockId, cookie, body) {
+  const res = await fetch(`${BASE}/api/block/${blockId}/activity`, {
+    method: 'PATCH', redirect: 'manual',
+    headers: { 'Content-Type': 'application/json', ...(cookie ? { cookie } : {}) },
+    body: JSON.stringify(body),
+  });
+  const text = await res.text();
+  let json = null;
+  try { json = JSON.parse(text); } catch { /* the assertion reports the text */ }
+  return { status: res.status, json, text };
+}
+
+// What a reader sees: no scripts, no markup, entities read back.
+const textOf = (html) => html
+  .replace(/<script[\s\S]*?<\/script>/g, ' ')
+  .replace(/<style[\s\S]*?<\/style>/g, ' ')
+  .replace(/<!--[\s\S]*?-->/g, '')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&')
+  .replace(/\s+/g, ' ');
+
+const studyBlock = (userId, questions, start, over = {}) => ({
+  user_id: userId, mode: 'study', size: questions.length, seconds: questions.length * 90, status: 'ended',
+  item_ids: questions.map((q) => q.id),
+  started_at: new Date(start).toISOString(),
+  ended_at: new Date(start + 15 * MIN).toISOString(),
+  ...over,
+});
+
+// None of these questions' option texts is in the response. Short options
+// ("Yes", a number) are left out: they are on any page.
+function holdsNoneOf(html, questions, what) {
+  for (const q of questions) {
+    for (const option of q.options) {
+      if (option.text.length >= 12) assert.ok(!html.includes(option.text), `${what}: an option of ${q.id} is in the response`);
+    }
+    assert.ok(!html.includes(q.stem.slice(0, 60)), `${what}: the stem of ${q.id} is in the response`);
+  }
+}
+
+const fixture = {};
+
+before(async () => {
+  if (!haveEnv) return;
+  // Signing in clears each account's history, so the rows are written after it.
+  fixture.ownerCookie = await sessionFor(OWNER);
+  fixture.otherCookie = await sessionFor(OTHER);
+  const owner = await userIdFor(OWNER);
+  fixture.owner = owner;
+
+  // Questions with options B and D: the first one's recorded history is
+  // "B, then D".
+  const bank = (await rowsOf('items?select=id,answer,stem,options&status=eq.live&order=id&limit=120'))
+    .filter((q) => ['B', 'D'].every((label) => q.options.some((o) => o.label === label)));
+  assert.ok(bank.length >= 40, 'the bank has fewer live questions with options B and D than this test uses');
+
+  const now = Date.now();
+  const done = bank.slice(0, 10);
+  const open = bank.slice(10, 20);
+  const exam = bank.slice(20, 40);
+  const [finished, active] = await insert('blocks', [
+    studyBlock(owner, done, now - 3 * HOUR),
+    studyBlock(owner, open, now - 1 * HOUR, { status: 'active', ended_at: null }),
+  ]);
+  const dayStart = now - 30 * HOUR;
+  const [day] = await insert('exam_sessions', [{
+    user_id: owner, status: 'completed', block_count: 14, block_size: 20, block_seconds: 1800,
+    day_seconds: 28800, tutorial_seconds: 300, current_block_index: 14, completed_block_count: 14,
+    break_milliseconds_remaining: 0, version: 20,
+    started_at: new Date(dayStart).toISOString(),
+    day_deadline_at: new Date(dayStart + 8 * HOUR).toISOString(),
+    phase_started_at: new Date(dayStart + 8 * HOUR).toISOString(),
+    phase_deadline_at: new Date(dayStart + 8 * HOUR).toISOString(),
+    ended_at: new Date(dayStart + 8 * HOUR).toISOString(),
+  }]);
+  const [examBlock] = await insert('blocks', [{
+    user_id: owner, mode: 'exam', exam_session_id: day.id, block_index: 1, size: 20, seconds: 1800,
+    item_ids: exam.map((q) => q.id), status: 'ended',
+    started_at: new Date(dayStart + 5 * MIN).toISOString(),
+    deadline_at: new Date(dayStart + 35 * MIN).toISOString(),
+    ended_at: new Date(dayStart + 30 * MIN).toISOString(),
+  }]);
+
+  // Question 1: answered B, then D, and open for 84 seconds. Question 2:
+  // answered with its key. The other eight were left blank.
+  await insert('responses', [
+    { block_id: finished.id, item_id: done[0].id, chosen: 'D' },
+    { block_id: finished.id, item_id: done[1].id, chosen: done[1].answer },
+  ]);
+  await insert('block_item_activity', [{
+    block_id: finished.id, item_id: done[0].id, rev: 3, seconds_open: 84,
+    visits: [[0, 84]], answers: [[12, 'B'], [40, 'D']], marks: [],
+    struck: 0, highlights: 0, has_note: false, lab_opens: 0, calc_opens: 0,
+  }]);
+
+  Object.assign(fixture, { done, open, exam, finished, active, examBlock });
+});
+
+after(async () => {
+  if (!haveEnv) return;
+  await forgetHistory(OWNER);
+  await forgetHistory(OTHER);
+});
+
+let browser;
+before(async () => { browser = await chromium.launch(); });
+after(async () => { await browser.close(); });
+
+test('the owner\'s finished block: what was answered, how long it was open, and the answers it went through', { skip }, async () => {
+  const res = await get(`/dashboard/blocks/${fixture.finished.id}`, fixture.ownerCookie);
+  const html = await res.text();
+  const text = textOf(html);
+  assert.equal(res.status, 200, text.slice(0, 300));
+  const [first, second] = fixture.done;
+  const correct = (first.answer === 'D' ? 1 : 0) + 1;
+  for (const expected of [
+    'Study block',
+    `${correct} of 10 correct`,
+    'Changed answer: B, then D',
+    'Time open: 1:24',
+    `Your answer: D. ${first.options.find((o) => o.label === 'D').text}`,
+    `Correct answer: ${first.answer}. ${first.options.find((o) => o.label === first.answer).text}`,
+    `Correct answer: ${second.answer}. ${second.options.find((o) => o.label === second.answer).text}`,
+    'Question 10',
+    'Over 90 seconds (0)',
+    'Changed answer (1)',
+    'Incorrect (',
+  ]) {
+    assert.ok(text.includes(expected), `the block's page does not say "${expected}". It says: ${text.slice(0, 1600)}`);
+  }
+  assert.ok(!text.includes('Time on each question is recorded from'), 'a block with a time says recording had not begun');
+  assert.match(res.headers.get('cache-control') ?? '', /no-store|private/, 'a private page may be kept by a cache');
+});
+
+test('another account asking for the same page is told there is no such page', { skip }, async () => {
+  const res = await get(`/dashboard/blocks/${fixture.finished.id}`, fixture.otherCookie);
+  const html = await res.text();
+  assert.equal(res.status, 404);
+  holdsNoneOf(html, fixture.done, 'another account');
+  assert.ok(!html.includes('Changed answer: B, then D'));
+});
+
+test('nobody signed in is sent to sign in, and is given nothing of the block', { skip }, async () => {
+  const res = await get(`/dashboard/blocks/${fixture.finished.id}`);
+  assert.ok([302, 303, 307, 308].includes(res.status), `status ${res.status}`);
+  assert.match(res.headers.get('location') ?? '', /\/login/);
+  holdsNoneOf(await res.text(), fixture.done, 'signed out');
+});
+
+test('the owner\'s block that is still open is not there, and none of its questions is sent', { skip }, async () => {
+  const res = await get(`/dashboard/blocks/${fixture.active.id}`, fixture.ownerCookie);
+  const html = await res.text();
+  assert.equal(res.status, 404);
+  holdsNoneOf(html, fixture.open, 'an open block');
+});
+
+test('an exam block of the owner is not there', { skip }, async () => {
+  const res = await get(`/dashboard/blocks/${fixture.examBlock.id}`, fixture.ownerCookie);
+  const html = await res.text();
+  assert.equal(res.status, 404);
+  holdsNoneOf(html, fixture.exam, 'an exam block');
+});
+
+test('an address that is not a block id is not there', { skip }, async () => {
+  for (const id of ['x', '00000000-0000-4000-8000-000000000000', `${fixture.finished.id}x`]) {
+    const res = await get(`/dashboard/blocks/${encodeURIComponent(id)}`, fixture.ownerCookie);
+    assert.equal(res.status, 404, id);
+  }
+});
+
+test('a recording is stored for the block\'s owner, and for nobody else', { skip }, async () => {
+  const first = fixture.open[0];
+  const body = { items: [{
+    itemId: first.id, rev: 1, visits: [[0, 20]], answers: [[5, 'B']], marks: [],
+    struck: 0, highlights: 0, note: false, labs: 0, calc: 0,
+  }] };
+  const stored = () => rowsOf(`block_item_activity?select=item_id,rev,seconds_open,answers&block_id=eq.${fixture.active.id}`);
+
+  const refused = await record(fixture.active.id, fixture.otherCookie, body);
+  assert.equal(refused.status, 404, refused.text.slice(0, 200));
+  assert.deepEqual(await stored(), [], 'another account\'s recording was stored');
+
+  const kept = await record(fixture.active.id, fixture.ownerCookie, body);
+  assert.equal(kept.status, 200, kept.text.slice(0, 200));
+  assert.deepEqual(kept.json, { ok: true, stored: 1 });
+  assert.deepEqual(await stored(), [{ item_id: first.id, rev: 1, seconds_open: 20, answers: [[5, 'B']] }]);
+
+  // A question that is not in the block is not stored, and the request is
+  // still answered: recording never refuses in a way the exam screen would
+  // have to handle.
+  const stray = await record(fixture.active.id, fixture.ownerCookie, {
+    items: [{ ...body.items[0], itemId: fixture.done[0].id }],
+  });
+  assert.equal(stray.status, 200, stray.text.slice(0, 200));
+  assert.deepEqual(stray.json, { ok: true, stored: 0 });
+  assert.equal((await stored()).length, 1);
+});
+
+test('deleting a block removes what was recorded for it', { skip }, async () => {
+  const questions = fixture.done.slice(0, 2);
+  const [block] = await insert('blocks', [studyBlock(fixture.owner, questions, Date.now() - 10 * HOUR)]);
+  await insert('block_item_activity', [{
+    block_id: block.id, item_id: questions[0].id, rev: 1, seconds_open: 9,
+    visits: [[0, 9]], answers: [], marks: [], struck: 0, highlights: 0, has_note: false, lab_opens: 0, calc_opens: 0,
+  }]);
+  await insert('block_activity', [{ block_id: block.id, ended_by: 'student', seconds_used: 9 }]);
+
+  const gone = await rest(`blocks?id=eq.${block.id}`, { method: 'DELETE' });
+  assert.ok(gone.ok, `could not delete the block: ${gone.status}`);
+  assert.deepEqual(await rowsOf(`block_item_activity?select=item_id&block_id=eq.${block.id}`), []);
+  assert.deepEqual(await rowsOf(`block_activity?select=block_id&block_id=eq.${block.id}`), []);
+});
+
+test('the dashboard and the list link the finished block, and only it', { skip }, async () => {
+  const dashboard = await get('/dashboard', fixture.ownerCookie);
+  const html = await dashboard.text();
+  assert.equal(dashboard.status, 200);
+  assert.ok(html.includes(`href="/dashboard/blocks/${fixture.finished.id}"`), 'the dashboard has no link to the finished block');
+  assert.ok(html.includes('href="/dashboard/blocks"'), 'the dashboard has no link to the list of blocks');
+  assert.ok(textOf(html).includes('All study blocks'));
+
+  const list = await get('/dashboard/blocks', fixture.ownerCookie);
+  const listHtml = await list.text();
+  assert.equal(list.status, 200, textOf(listHtml).slice(0, 300));
+  assert.ok(listHtml.includes(`href="/dashboard/blocks/${fixture.finished.id}"`));
+  for (const block of [fixture.active, fixture.examBlock]) {
+    assert.ok(!listHtml.includes(block.id), 'a block that cannot be reviewed is in the list');
+  }
+  assert.ok(textOf(listHtml).includes('10 questions'));
+
+  const empty = await get('/dashboard/blocks', fixture.otherCookie);
+  const emptyText = textOf(await empty.text());
+  assert.equal(empty.status, 200);
+  assert.ok(emptyText.includes('No finished study blocks yet.'), emptyText.slice(0, 300));
+  assert.ok(!emptyText.includes('10 questions'), 'another account\'s block is in the list');
+
+  const signedOut = await get('/dashboard/blocks');
+  assert.ok([302, 303, 307, 308].includes(signedOut.status), `status ${signedOut.status}`);
+});
+
+// The only test that runs the whole chain: the exam screen makes a record,
+// the request carries it, the database keeps it, and the page shows it.
+test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 }, async () => {
+  // One study block can be open at a time, and the exam screen would resume
+  // the one this file wrote.
+  const cleared = await rest(`blocks?user_id=eq.${fixture.owner}&status=eq.active`, { method: 'DELETE' });
+  assert.ok(cleared.ok, `could not remove the open block: ${cleared.status}`);
+
+  const context = await browser.newContext({ viewport: { width: 1280, height: 1024 } });
+  await context.addCookies(fixture.ownerCookie.split('; ').map((pair) => {
+    const at = pair.indexOf('=');
+    return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
+  }));
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(String(error)));
+  try {
+    await page.goto(`${BASE}/exam?size=10`);
+    await page.waitForSelector('#beginBlock');
+    await page.check('input[name="blockSize"][value="10"]');
+    await page.click('#beginBlock');
+    await page.waitForSelector('.ITSStemText');
+    const blockId = await page.evaluate(() => S1.state.get().blockId);
+    assert.match(blockId, /^[0-9a-f-]{36}$/);
+
+    await page.click('.ITSMCOptionMarker[value="A"]');
+    await page.waitForTimeout(3000);
+    await page.click('.ITSMCOptionMarker[value="B"]');
+    await page.click('#EndBlock');
+    await page.click('#modal button[data-action="end"]');
+    await page.waitForSelector('#blockEnded');
+
+    // The record is sent as the block ends, and nothing on the screen waits
+    // for it. So this waits for the row.
+    const deadline = Date.now() + 15_000;
+    let rows = [];
+    while (Date.now() < deadline) {
+      rows = await rowsOf(`block_item_activity?select=item_id,seconds_open,answers&block_id=eq.${blockId}`);
+      if (rows.length && rows[0].answers.length === 2) break;
+      await new Promise((resolve) => setTimeout(resolve, 250));
+    }
+    assert.equal(rows.length, 1, 'the record of question 1 did not arrive');
+    assert.deepEqual(rows[0].answers.map(([, letter]) => letter), ['A', 'B']);
+    assert.ok(rows[0].seconds_open >= 3, `question 1 was open for 3 seconds and is recorded as ${rows[0].seconds_open}`);
+    const [ending] = await rowsOf(`block_activity?select=ended_by,seconds_used&block_id=eq.${blockId}`);
+    assert.equal(ending?.ended_by, 'student');
+    assert.ok(ending.seconds_used >= 3);
+
+    await page.goto(`${BASE}/dashboard`);
+    await page.click(`a[href="/dashboard/blocks/${blockId}"]`);
+    await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}`);
+    const first = await page.locator('main ol > li').first().innerText();
+    assert.ok(first.includes('Question 1'), first.slice(0, 300));
+    assert.ok(first.includes('Changed answer: A, then B'), first.slice(0, 300));
+    // At least the three seconds waited, and well under a minute.
+    assert.match(first, /Time open: 0:(0[3-9]|[1-5]\d)/);
+    assert.deepEqual(errors, []);
+  } finally {
+    await context.close();
+  }
+});

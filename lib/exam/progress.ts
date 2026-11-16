@@ -14,7 +14,10 @@
 // database.
 import { ORDER } from './report-labels';
 import { REPORTS_START, inPieces, isOver, readAll, type DayRow } from './report-core';
-import { buildProgress, type LiveItem, type Progress, type ProgressBlock } from './progress-core';
+import {
+  buildProgress, studyBlockLines,
+  type LiveItem, type Progress, type ProgressBlock, type RecentBlock,
+} from './progress-core';
 import { RUNNING, answersOf, pageOf, questionsOf, upToDate } from './report';
 import type { ExamSessionRow } from './session';
 
@@ -137,4 +140,20 @@ export async function loadProgress(
     }),
     open,
   };
+}
+
+// Every finished study block of one student, newest first, each with its own
+// score: the dashboard's rule 4, for the list of all of them
+// (app/dashboard/blocks). Only a finished study block has its answers and its
+// questions' keys read.
+export async function loadStudyBlocks(db: Db, userId: string): Promise<RecentBlock[]> {
+  const stored = await blocksOf(db, userId);
+  const blocks: ProgressBlock[] = stored
+    .filter((b) => b.mode === 'study' && b.status === 'ended')
+    .map((b) => ({ ...b, dayOver: true }));
+  const [answers, items] = await Promise.all([
+    answersOf(db, blocks.map((b) => b.id)),
+    questionsOf(db, blocks.flatMap((b) => b.item_ids)),
+  ]);
+  return studyBlockLines({ blocks, answers, items });
 }
