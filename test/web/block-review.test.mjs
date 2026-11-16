@@ -266,7 +266,8 @@ test('a recording is stored for the block\'s owner, and for nobody else', { skip
 });
 
 test('deleting a block removes what was recorded for it', { skip }, async () => {
-  const questions = fixture.done.slice(0, 2);
+  // A block is 10, 20, 30 or 40 questions: the table refuses any other size.
+  const questions = fixture.done;
   const [block] = await insert('blocks', [studyBlock(fixture.owner, questions, Date.now() - 10 * HOUR)]);
   await insert('block_item_activity', [{
     block_id: block.id, item_id: questions[0].id, rev: 1, seconds_open: 9,
