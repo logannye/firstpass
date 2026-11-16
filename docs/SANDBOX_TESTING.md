@@ -233,6 +233,169 @@ had when it was run. Since November 15, 2026 the purchase is one screen
 `firstpass-managed-step1-v3`. That screen has not been run against the provider;
 see [the v3 record](CURRENCY_DISCLOSURE.md#one-screen-purchase-v3).
 
+## One-payment purchase
+
+**Not run.** The one-payment purchase
+([BILLING.md](BILLING.md#one-payment-purchase)) has unit, route and database
+coverage only. No Checkout Session, payment, event or refund has been made with
+it in any Stripe account, sandbox included. Until the rehearsal below is run,
+what a real Managed Payments payment-mode session looks like is not observed.
+
+One thing was looked at, read-only, on November 15, 2026: the objects the
+earlier monthly rehearsals left in the sandbox (twelve Checkout Sessions, eight
+PaymentIntents and their Charges, listed with the Stripe CLI; nothing was
+created or changed). They show the representation the one-payment checks
+expect, on subscription-mode objects:
+
+| Object | Observed |
+| --- | --- |
+| Checkout Session (twelve; nine paid, three expired unpaid) | `currency` `usd`; `amount_subtotal` = `amount_total` = 1500; no discount or shipping; one line with the same figures; `managed_payments.enabled`; `discounts` empty; `shipping_cost` null. On the paid ones `total_details.amount_tax` is 143 (250 on the euro one) and equals the line's tax; on the unpaid ones it is 0. |
+| The session paid in euros | The same US-dollar amounts, with `presentment_details` of 1415 `eur`. |
+| PaymentIntent | `succeeded`, `usd`, `amount` = `amount_received` = 1500, `managed_payments.enabled`; `presentment_details` only on the euro one. |
+| Charge | `paid`, `usd`, 1500, nothing refunded, not disputed, the PaymentIntent's own customer and id, and the same `presentment_details`. |
+
+That is evidence about how Managed Payments reports currency, tax and
+presentment. It is not a one-payment purchase.
+
+### What blocked running it from the branch that built it
+
+The branch was built in a separate worktree, by a session that was not
+permitted to touch the sandbox workspace. Three things a test-mode purchase
+needs were therefore out of reach, and none of them is a code problem:
+
+1. **The sandbox settings and database.** The only local Supabase stack
+   (project `firstpass-billing`, API on `127.0.0.1:54331`) and the `.env.local`
+   that points at it with the test Stripe settings belong to the sandbox
+   workspace. The worktree has no `.env.local`, and the one in the main
+   checkout points at the production project, which must never be used for
+   this. The purchase also needs this branch's migration applied to that local
+   database.
+2. **The webhook forwarder.** `stripe listen` prints the signing secret when it
+   starts, so the account owner starts it.
+3. **A test one-time price.** None exists in the sandbox yet. Creating it is a
+   write to the sandbox account with its credentials.
+
+### What to run
+
+Everything below is test mode, on localhost, against the disposable local
+database. Use only Stripe's published test cards. Nothing here touches the live
+account or the production project, and nothing here costs money: no real
+payment is taken.
+
+Run the commands from a checkout of this branch, with the sandbox `.env.local`
+in it. The branch's own worktree works: copy the sandbox `.env.local` into it.
+That file holds settings only, so it works from any checkout. Do not use the
+main checkout's `.env.local`, which points at the production project.
+
+1. Apply the one-payment migration to the **local** sandbox database, and only
+   that one. `LOCAL_DB_URL` is the "DB URL" that `supabase status` shows for the
+   sandbox project (port `54332`). The migration is additive, apart from
+   replacing the body of `reserve_billing_checkout` in place, which changes
+   nothing for an account with no one-payment record.
+
+   ```sh
+   psql "$LOCAL_DB_URL" -v ON_ERROR_STOP=1 -f supabase/migrations/20261115010000_billing_one_payment.sql -c "notify pgrst, 'reload schema'"
+   ```
+
+2. Create the test price in the sandbox, on the product the test monthly price
+   uses (`stripe prices retrieve <the STRIPE_PRICE_ID in .env.local>` shows its
+   `product`). The amount is the one in `lib/site/legal.ts`, in cents.
+
+   ```sh
+   stripe prices create --product <prod_…> --currency usd --unit-amount 5900 --tax-behavior inclusive
+   ```
+
+3. Add two lines to that `.env.local`, then check the configuration.
+   `one_payment_setting`, `one_payment_price` and `one_payment_schema` must
+   pass.
+
+   ```sh
+   STRIPE_ONE_PAYMENT_PRICE_ID=<the price_… just created>
+   BILLING_ONE_PAYMENT=1
+   ```
+
+   ```sh
+   node --env-file-if-exists=.env.local tools/billing-preflight.mjs
+   ```
+
+4. Start the forwarder and the app, each in its own terminal. If the forwarder
+   prints a signing secret different from `STRIPE_WEBHOOK_SECRET` in
+   `.env.local`, update that line before starting the app.
+
+   ```sh
+   stripe listen --forward-to localhost:3000/billing/events
+   ```
+
+   ```sh
+   npm run dev
+   ```
+
+5. Sign up at `http://localhost:3000/signup` with a new address. The account
+   must be created after the sandbox launch cutoff, or it has founding access
+   and is not offered a purchase.
+
+6. Open `http://localhost:3000/full-access`. Press "Agree and continue to
+   payment" and pay on Stripe's page with `4242 4242 4242 4242`, any future
+   expiry, any CVC and a US address.
+
+7. Replay the payment event: take the `checkout.session.completed` event id
+   from the forwarder's output.
+
+   ```sh
+   stripe events resend <evt_…>
+   ```
+
+8. Refund the payment in full, from the sandbox Dashboard or with the id in
+   the purchase record (`payment_intent_id`).
+
+   ```sh
+   stripe refunds create --payment-intent <pi_…>
+   ```
+
+9. Remove `BILLING_ONE_PAYMENT=1` from `.env.local` afterwards if the sandbox
+   is to go back to the monthly offer.
+
+### What to look for
+
+| Step | Required observation |
+| --- | --- |
+| Plans page and `/full-access` | The one-payment card and screen: the price, what it buys, one button, the agreement sentence, the refund line and the currency line. No payment count, no cap, nothing about stopping. |
+| Checkout | Stripe's page shows one payment of US$59.00 with tax included, sold through Link. No subscription wording. |
+| Return | The dashboard shows "Payment pending" until the event arrives. The `billing=processing` return grants nothing by itself. |
+| After the event | The forwarder shows `200` for `checkout.session.completed`. The dashboard shows full access until a date 730 days from the payment, and "You paid once for this access. No more payments will be taken." No "Stop future payments". |
+| Database | One row in `billing_one_payment_purchases` with `status = 'paid'`, the amount, 730 days, `paid_at` and `access_until`. One pass in `memberships.state -> 'passes'`. No new row in `billing_cap_jobs` or `billing_alerts`, and `billing_purchase_health()` unchanged. |
+| Replayed event | `200`, and `paid_at`, `access_until` and the dashboard date do not move. |
+| A second purchase | `/full-access` sends the account back to its dashboard. A direct request to `/api/billing/one-payment` is refused. |
+| Refund | The forwarder shows `200` for `charge.refunded`. The row is `refunded` with `reversed_at` set, the pass is `refunded`, and the dashboard is back on the free plan with the weekly allowance. Replaying the paid event does not bring the access back. |
+
+```sql
+select status, amount_cents, access_days, paid_at, access_until, reversed_at
+  from billing_one_payment_purchases order by created_at desc limit 1;
+select state -> 'passes' from memberships
+  where user_id = (select user_id from billing_one_payment_purchases order by created_at desc limit 1);
+select count(*) from billing_cap_jobs;
+select count(*) from billing_alerts;
+select billing_purchase_health();
+```
+
+If the payment succeeds at Stripe and the event is answered with `503`, a check
+in `lib/billing/one-payment.ts` did not match what Stripe really sends. Nothing
+is granted in that case, which is the safe direction, and the mismatch is the
+finding: record which field differed. The table above already shows three of
+the things those checks lean on. What only this rehearsal can show is the rest:
+that Stripe accepts a payment-mode session under Managed Payments with these
+parameters, that the session carries its PaymentIntent, and what a refund's
+event and Charge look like.
+
+Also worth one look each, since nothing has shown them: a payment in another
+currency (a non-US address on Stripe's page), what "Manage payment" shows for a
+one-time purchase, and a dispute (`4000 0000 0000 0259`), which should end the
+access as the refund does.
+
+Record the date, the tested commit, the object identities and the result in the
+review evidence, as for the other scenarios. Do not record keys, the signing
+secret, hosted URLs or card details.
+
 ## Coherent mode-aware live release — not yet enabled
 
 The isolated live-wiring change adds the server-only `BILLING_LIVE_PURCHASES`

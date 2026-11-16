@@ -10,7 +10,7 @@
     "social-card": "node tools/social-card.mjs",
     "test": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:driver && npm run test:labs && npm run test:panels && npm run test:flow && npm run test:sample",
     "test:all": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:driver && npm run test:labs && npm run test:panels && npm run test:flow && npm run test:sample && npm run test:pixel && npm run test:web",
-    "test:unit": "node --env-file-if-exists=.env.local --test test/unit/*.test.mjs",
+    "test:unit": "BILLING_ONE_PAYMENT= node --env-file-if-exists=.env.local --test test/unit/*.test.mjs",
     "test:geometry": "node --test test/geometry.test.mjs",
     "test:pixel": "node --test test/pixel.test.mjs",
     "test:item": "node --test test/item-geometry.test.mjs",

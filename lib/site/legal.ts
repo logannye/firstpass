@@ -44,6 +44,12 @@ export const LEGAL = {
     paidUpDays: 730,
     // Days after a payment within which it is refunded in full on request.
     refundDays: 14,
+    // The one-payment purchase: US dollars, paid once, including tax. A new
+    // buyer is offered it only while the server's BILLING_ONE_PAYMENT switch
+    // is on; a monthly purchase already made keeps its own terms above.
+    onePaymentUsd: 59,
+    // Fixed days of full access that one payment buys.
+    onePaymentDays: 730,
     // The company that takes the payment, on its own pages.
     processor: 'Stripe',
   },

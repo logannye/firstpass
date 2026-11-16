@@ -87,6 +87,18 @@ purchase under the new version goes to manual review, and one such job makes
 `billing_purchase_health()` refuse every later Checkout. See
 [the v3 record](CURRENCY_DISCLOSURE.md#one-screen-purchase-v3).
 
+**The one-payment purchase is not this worker's.** Its wording has a version of
+its own, `ONE_PAYMENT_TERMS_VERSION`, which this function does not list and
+does not need to. A one-payment purchase has no payment cap, so it never
+creates a `billing_cap_jobs` row and this function never reads one: turning
+that offer on, or changing its wording version later, needs no redeploy here.
+Do not add that version to `supportedPaymentMandate` to "make the worker know
+it"; that list is for capped purchases only. The reasoning and the tests that
+hold it are in [BILLING.md](BILLING.md#kept-apart-from-cap-recovery). The
+function's import graph does reach the one-payment modules (through the shared
+event code), so they are type-checked with it, and a build from a revision that
+contains them behaves exactly as before.
+
 For rollback, disable new purchases first and verify the circuit breaker, then
 unschedule only the named job with
 `select cron.unschedule('firstpass-billing-cap-recovery');`. Keep existing-purchase

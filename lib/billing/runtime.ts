@@ -26,6 +26,32 @@ export function billingOffersLive(env: Record<string, string | undefined> = proc
     ((env.BILLING_INTEGRATION ?? 'managed_payments') === 'managed_payments' && livePurchasesEnabled(env)));
 }
 
+// Which purchase a NEW buyer is offered. Off by default: unset, the offer is
+// the capped monthly purchase exactly as before. On needs both the switch and
+// a one-time price, so a half-made setting falls back to the capped offer and
+// never to a button that cannot open Checkout.
+//
+// It decides the offer only. Access already earned, and the servicing of a
+// purchase already made (either kind: its webhooks, refunds and disputes), do
+// not read it.
+export type FullAccessOffer = 'capped' | 'one_payment';
+export function onePaymentPriceId(env: Record<string, string | undefined> = process.env): string | null {
+  const value = env.STRIPE_ONE_PAYMENT_PRICE_ID ?? '';
+  return /^price_[A-Za-z0-9_]+$/.test(value) ? value : null;
+}
+// The switch as it was set, before asking whether it can take effect. Only
+// the preflight reads this by itself, to say when a switch has no usable price.
+export function onePaymentSwitch(env: Record<string, string | undefined> = process.env): boolean {
+  return env.BILLING_ONE_PAYMENT === '1';
+}
+export function onePaymentOffered(env: Record<string, string | undefined> = process.env): boolean {
+  return onePaymentSwitch(env) && onePaymentPriceId(env) !== null &&
+    (env.BILLING_INTEGRATION ?? 'managed_payments') === 'managed_payments';
+}
+export function fullAccessOffer(env: Record<string, string | undefined> = process.env): FullAccessOffer {
+  return onePaymentOffered(env) ? 'one_payment' : 'capped';
+}
+
 // Servicing existing purchases must survive a pause in new offers.
 export function serviceConfigured(env: Record<string, string | undefined> = process.env): boolean {
   return env.BILLING_PROVIDER_MODE === 'test' || env.BILLING_PROVIDER_MODE === 'live';

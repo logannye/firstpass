@@ -1,5 +1,5 @@
 import { billingOffersLive, serviceConfigured } from '@/lib/billing/runtime';
-import { paidTermsIntroduction, currencyDisclosure } from '@/lib/site/pricing-copy';
+import { paidTermsIntroduction, currencyDisclosure, onePaymentCurrencyDisclosure, shownOffer } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ContactEmail, LegalPage, Operator, type LegalSection } from '@/components/site/Legal';
@@ -15,7 +15,13 @@ export const metadata: Metadata = {
 // different payment from the one the code stops at.
 const PAYMENT_ORDINAL = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'][LEGAL.payments.paymentsToCap - 1];
 
-function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
+// `onePayment`: a new buyer is offered full access as one payment (the
+// server's BILLING_ONE_PAYMENT switch, lib/billing/runtime.ts). The paid-plans
+// section then opens with that purchase's terms, keeps the monthly terms
+// under their own heading for a purchase already started that way, and ends
+// with what is true of both. With the switch off the section is the monthly
+// terms alone, exactly as before.
+function sections(offersLive: boolean, servicing: boolean, onePayment = false): LegalSection[] {
   return [
   {
     id: 'what-firstpass-is',
@@ -133,6 +139,30 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
         <p>
           {paidTermsIntroduction(offersLive, servicing)}
         </p>
+        {onePayment && <>
+          <h3>One payment</h3>
+          <p>
+            Full access is one payment of US${LEGAL.payments.onePaymentUsd}, including tax. You have full
+            access for {LEGAL.payments.onePaymentDays} days from that payment. Nothing renews and no further
+            payment is taken.
+          </p>
+          <p>
+            {onePaymentCurrencyDisclosure()}
+          </p>
+          <p>
+            If that payment is refunded in full, or disputed with your bank or card issuer, the full access
+            it bought ends.
+          </p>
+          <p>
+            After that access ends you may choose to buy again. No new purchase starts automatically.
+            When you have no remaining paid or complimentary access, your account returns to the free plan.
+          </p>
+          <h3>Monthly payments</h3>
+          <p>
+            Full access was sold by monthly payments before one payment was offered. A purchase started
+            that way keeps these terms.
+          </p>
+        </>}
         <p>
           Full access is US${LEGAL.payments.priceUsd} a month, including tax. The {PAYMENT_ORDINAL} payment is the
           last in that purchase. After it you have full access for {LEGAL.payments.paidUpDays} days from that payment,
@@ -147,27 +177,53 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
           already paid for and any complimentary access. An unfinished purchase keeps its payment count
           if you choose to resume it later.
         </p>
-        <p>
-          Only after the access from a completed purchase ends may you choose to buy again on the same terms,
-          starting a new purchase with its own payment count. No new purchase starts automatically.
-          When you have no remaining paid or complimentary access, your account returns to the free plan.
-        </p>
-        <p>
-          We refund any payment in full if you ask within {LEGAL.payments.refundDays} days of it, by
-          writing to <ContactEmail />. A refunded payment no longer counts toward the last one. You can also contact{' '}
-          <a href="https://support.link.com/topics/sold-through-link">Link support</a> about a payment or refund.{' '}
-          {LEGAL.payments.processor} may issue a refund under its own payment terms.
-        </p>
+        {onePayment ? (
+          <p>
+            After the access from a completed monthly purchase ends you may choose to buy again, by one
+            payment as described above. No new purchase starts automatically. When you have no remaining
+            paid or complimentary access, your account returns to the free plan.
+          </p>
+        ) : (
+          <p>
+            Only after the access from a completed purchase ends may you choose to buy again on the same terms,
+            starting a new purchase with its own payment count. No new purchase starts automatically.
+            When you have no remaining paid or complimentary access, your account returns to the free plan.
+          </p>
+        )}
+        {onePayment && <h3>Every purchase</h3>}
+        {onePayment ? (
+          <p>
+            We refund any payment in full if you ask within {LEGAL.payments.refundDays} days of it, by
+            writing to <ContactEmail />. A refunded monthly payment no longer counts toward the last one. You can also contact{' '}
+            <a href="https://support.link.com/topics/sold-through-link">Link support</a> about a payment or refund.{' '}
+            {LEGAL.payments.processor} may issue a refund under its own payment terms.
+          </p>
+        ) : (
+          <p>
+            We refund any payment in full if you ask within {LEGAL.payments.refundDays} days of it, by
+            writing to <ContactEmail />. A refunded payment no longer counts toward the last one. You can also contact{' '}
+            <a href="https://support.link.com/topics/sold-through-link">Link support</a> about a payment or refund.{' '}
+            {LEGAL.payments.processor} may issue a refund under its own payment terms.
+          </p>
+        )}
         <p>
           Paid access is sold through Link using {LEGAL.payments.processor} Managed Payments.{' '}
           {LEGAL.payments.processor} is the merchant of record and handles payment-related support;
           we provide firstpass and answer questions about your practice and access.
         </p>
-        <p>
-          This is not a promise that you will pass. If you have made every payment, sit Step 1 and
-          do not pass, write to <ContactEmail /> and you get a further year of full access at no
-          charge.
-        </p>
+        {onePayment ? (
+          <p>
+            This is not a promise that you will pass. If you have paid for full access in full, by the
+            one payment or by every monthly payment, sit Step 1 and do not pass, write to{' '}
+            <ContactEmail /> and you get a further year of full access at no charge.
+          </p>
+        ) : (
+          <p>
+            This is not a promise that you will pass. If you have made every payment, sit Step 1 and
+            do not pass, write to <ContactEmail /> and you get a further year of full access at no
+            charge.
+          </p>
+        )}
         <p>
           A report for an exam day you have sat stays yours, and you can read it whether or not you
           are paying.
@@ -269,6 +325,11 @@ function sections(offersLive: boolean, servicing: boolean): LegalSection[] {
 }
 
 export default function Terms() {
+  const offersLive = billingOffersLive();
+  const servicing = serviceConfigured();
+  // The one-payment terms are shown where paid plans are on sale or being
+  // serviced. Before any paid plan the section stays as it was.
+  const onePayment = (offersLive || servicing) && shownOffer() === 'one_payment';
   return (
     <LegalPage
       title="Terms of use"
@@ -284,7 +345,7 @@ export default function Terms() {
           </p>
         </>
       }
-      sections={sections(billingOffersLive(), serviceConfigured())}
+      sections={sections(offersLive, servicing, onePayment)}
     />
   );
 }

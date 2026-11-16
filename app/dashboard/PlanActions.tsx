@@ -3,11 +3,14 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { LEGAL } from '@/lib/site/legal';
-import { PAYMENT_MANDATE_VERSION } from '@/lib/billing/terms';
-import { agreementLine, monthlyPriceLine, paidUpLine, paymentsLine, reassuranceLine } from '@/lib/site/pricing-copy';
+import { ONE_PAYMENT_TERMS_VERSION, PAYMENT_MANDATE_VERSION } from '@/lib/billing/terms';
+import {
+  agreementLine, monthlyPriceLine, paidUpLine, paymentsLine, reassuranceLine,
+  onePaymentAccessLine, onePaymentAgreementLine, onePaymentPriceLine, onePaymentReassuranceLine,
+} from '@/lib/site/pricing-copy';
 
-type PaymentAction = 'checkout' | 'portal' | 'recover' | 'cancel';
-type PlanActionProps = { children: React.ReactNode; action: Exclude<PaymentAction, 'checkout'> };
+type PaymentAction = 'checkout' | 'one-payment' | 'one-payment/confirm' | 'portal' | 'recover' | 'cancel';
+type PlanActionProps = { children: React.ReactNode; action: Exclude<PaymentAction, 'checkout' | 'one-payment' | 'one-payment/confirm'> };
 const primary = 'bg-chrome text-white hover:bg-chrome-deep';
 const quiet = 'border border-rule text-chrome hover:bg-paper';
 const button = 'inline-flex items-center justify-center rounded-md px-5 py-3 font-semibold disabled:cursor-wait disabled:opacity-60';
@@ -26,7 +29,7 @@ async function billingRequest(action: PaymentAction, body?: Record<string, unkno
 
 // The browser leaves for Stripe's own page for that action and nowhere else,
 // whatever the reply says.
-function stripeDestination(action: Exclude<PaymentAction, 'cancel'>, result: { url?: unknown } | null): string {
+function stripeDestination(action: Exclude<PaymentAction, 'cancel' | 'one-payment' | 'one-payment/confirm'>, result: { url?: unknown } | null): string {
   if (typeof result?.url !== 'string') throw new Error(UNAVAILABLE);
   let destination: URL;
   try { destination = new URL(result.url); } catch { throw new Error(UNAVAILABLE); }
@@ -41,6 +44,36 @@ function stripeDestination(action: Exclude<PaymentAction, 'cancel'>, result: { u
 export function RefreshPlan() {
   const router = useRouter();
   return <button type="button" onClick={() => router.refresh()} className="font-semibold text-chrome underline underline-offset-4">Check payment status</button>;
+}
+
+// "Check payment status" for an account with a one-payment page whose outcome
+// is not recorded yet. It asks the server to look the payment up at Stripe and
+// confirm it, then reads the page again, so a buyer whose payment went through
+// never presses a purchase button a second time. Nothing is charged by it.
+export function ConfirmPayment() {
+  const router = useRouter();
+  const [pending, setPending] = useState(false);
+  const [problem, setProblem] = useState('');
+
+  async function check() {
+    if (pending) return;
+    setProblem('');
+    setPending(true);
+    try { await billingRequest('one-payment/confirm'); }
+    catch (error) { setProblem(error instanceof Error ? error.message : UNAVAILABLE); }
+    setPending(false);
+    router.refresh();
+  }
+  return (
+    <div>
+      <button type="button" disabled={pending} onClick={check} className="font-semibold text-chrome underline underline-offset-4 disabled:cursor-wait disabled:opacity-60">
+        {pending ? 'Checking…' : 'Check payment status'}
+      </button>
+      {problem && <p role="alert" className="mt-3 text-sm leading-relaxed text-red-800">
+        {problem}{' '}<a href={`mailto:${LEGAL.contactEmail}`} className="font-semibold underline underline-offset-4">Contact support</a>
+      </p>}
+    </div>
+  );
 }
 
 // The purchase, on one screen (/full-access): what is paid, how many times,
@@ -96,6 +129,58 @@ export function FullAccessPurchase({ paymentsLeft }: { paymentsLeft: number }) {
         <a href="/terms#paid-plans" target="_blank" rel="noopener noreferrer" className="font-semibold text-chrome underline underline-offset-4">terms of use<span className="sr-only"> (opens in a new tab)</span></a>.
       </p>
       <p className="mt-3 text-sm leading-relaxed text-muted">{reassuranceLine()}</p>
+    </div>
+  );
+}
+
+// The one-payment purchase, on the same one screen: the price, what it buys
+// and one button. Pressing it is the agreement. /full-access shows this in
+// place of FullAccessPurchase when the account's plan says its offer is one
+// payment, which the server decides (planFor); this component is never told a
+// price or a number of days by the page, and the server charges its own.
+// The words here are the ones ONE_PAYMENT_TERMS_VERSION names;
+// test/unit/one-payment-screens.test.mjs holds the two together.
+export function OnePaymentPurchase() {
+  const [pending, setPending] = useState(false);
+  const [problem, setProblem] = useState('');
+
+  async function pay() {
+    if (pending) return;
+    setProblem('');
+    setPending(true);
+    try {
+      const result = await billingRequest('one-payment', { termsAccepted: true, termsVersion: ONE_PAYMENT_TERMS_VERSION });
+      // `settled`: a payment already made on an earlier page has just been
+      // confirmed, so there is nothing to pay and the dashboard shows the
+      // access. Either way the button is held until the browser has left, so
+      // a second press cannot ask twice.
+      window.location.assign(result?.settled === true ? '/dashboard#your-plan' : stripeDestination('checkout', result));
+    } catch (error) {
+      setProblem(error instanceof Error ? error.message : UNAVAILABLE);
+      setPending(false);
+    }
+  }
+
+  const row = 'px-4 py-3';
+  const label = 'text-sm text-muted';
+  const value = 'mt-0.5 font-semibold text-ink';
+  return (
+    <div>
+      <dl aria-label="Your payment" className="divide-y divide-rule rounded-md border border-rule">
+        <div className={row}><dt className={label}>Price</dt><dd className={value}>{onePaymentPriceLine()}</dd></div>
+        <div className={row}><dt className={label}>What you get</dt><dd className={value}>{onePaymentAccessLine()}</dd></div>
+      </dl>
+      <button type="button" disabled={pending} onClick={pay} className={`${button} ${primary} mt-6 w-full text-base`}>
+        {pending ? 'Opening secure payment…' : 'Agree and continue to payment'}
+      </button>
+      {problem && <p role="alert" className="mt-3 text-sm leading-relaxed text-red-800">
+        {problem}{' '}<a href={`mailto:${LEGAL.contactEmail}`} className="font-semibold underline underline-offset-4">Contact support</a>
+      </p>}
+      <p className="mt-5 text-sm leading-relaxed text-muted">
+        {onePaymentAgreementLine()} and to the{' '}
+        <a href="/terms#paid-plans" target="_blank" rel="noopener noreferrer" className="font-semibold text-chrome underline underline-offset-4">terms of use<span className="sr-only"> (opens in a new tab)</span></a>.
+      </p>
+      <p className="mt-3 text-sm leading-relaxed text-muted">{onePaymentReassuranceLine()}</p>
     </div>
   );
 }

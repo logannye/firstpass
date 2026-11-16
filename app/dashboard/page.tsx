@@ -152,7 +152,7 @@ export default async function Dashboard({
           open={open}
           started={progress === null ? null : progress.started}
         />
-        {offersLive && plan?.canCheckout && <FullAccessPrompt />}
+        {offersLive && plan?.canCheckout && <FullAccessPrompt offer={plan.offer} />}
 
         <HowYouAreDoing progress={progress} examDays={examDays} />
         <BySubject progress={progress} />

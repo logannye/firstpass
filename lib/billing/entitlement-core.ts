@@ -13,7 +13,14 @@ export type PaymentInvoice = {
 export type InvoiceInput = Omit<PaymentInvoice, 'status'>;
 export type GrantSource = keyof typeof GRANT_DAYS;
 export type AccessGrant = { id: string; source: GrantSource; startsAt: string; expiresAt: string };
-export type BillingState = { cycles: PurchaseCycle[]; invoices: PaymentInvoice[]; grants: AccessGrant[] };
+// A one-payment purchase: one charge that buys a fixed span of full access.
+// `id` is the payment's own identity (its PaymentIntent), so the same payment
+// can never be counted twice. Like an invoice it is never deleted on reversal.
+export type AccessPass = { id: string; paidAt: string; expiresAt: string; status: InvoiceStatus };
+export type PassInput = Omit<AccessPass, 'status'>;
+// `passes` is absent until an account's first one-payment purchase, so every
+// state written before it existed is still valid and reads the same.
+export type BillingState = { cycles: PurchaseCycle[]; invoices: PaymentInvoice[]; grants: AccessGrant[]; passes?: AccessPass[] };
 export type Entitlement = { full: boolean; until: string | null; paymentsLeft: number; cycleId: string | null };
 
 export function emptyBillingState(): BillingState {
@@ -74,6 +81,19 @@ export function validateBillingState(state: BillingState): void {
     if (!Object.hasOwn(GRANT_DAYS, grant.source)) throw new Error('invalid grant source');
     if (date(grant.expiresAt) <= date(grant.startsAt)) throw new Error('invalid grant period');
   }
+  if (state.passes !== undefined) {
+    if (!Array.isArray(state.passes)) throw new Error('invalid billing state');
+    unique(state.passes, 'pass');
+    for (const pass of state.passes) {
+      if (date(pass.expiresAt) <= date(pass.paidAt)) throw new Error('invalid pass period');
+      if (!['paid', 'refunded', 'disputed'].includes(pass.status)) throw new Error('invalid pass status');
+    }
+  }
+}
+
+// A pass counts from its payment and only while that payment stands.
+function paidPasses(state: BillingState, now: number): AccessPass[] {
+  return (state.passes ?? []).filter((pass) => pass.status === 'paid' && date(pass.paidAt) <= now);
 }
 
 function latestCycle(state: BillingState, now: number = Infinity): PurchaseCycle | null {
@@ -101,6 +121,7 @@ function cycleAccess(state: BillingState, cycleId: string, now: number) {
 function accessUntil(state: BillingState, now: number): number {
   return Math.max(-Infinity,
     ...state.cycles.map((cycle) => cycleAccess(state, cycle.id, now).until),
+    ...paidPasses(state, now).map((pass) => date(pass.expiresAt)),
     ...state.grants.filter((grant) => date(grant.startsAt) <= now).map((grant) => date(grant.expiresAt)));
 }
 
@@ -182,6 +203,42 @@ export function applyDispute(state: BillingState, invoice: InvoiceInput): Billin
   return applyInvoice(state, invoice, 'disputed');
 }
 
+function samePass(a: PassInput, b: PassInput): boolean {
+  return a.id === b.id && date(a.paidAt) === date(b.paidAt) && date(a.expiresAt) === date(b.expiresAt);
+}
+
+// Idempotent by the payment's identity: the same pass applied again changes
+// nothing, a different span under the same identity is refused, and a refund
+// or dispute is terminal (a later or replayed paid event cannot undo it).
+function applyPass(state: BillingState, input: PassInput, status: InvoiceStatus): BillingState {
+  validateBillingState(state);
+  const passes = state.passes ?? [];
+  const existing = passes.find((pass) => pass.id === input.id);
+  if (existing && !samePass(existing, input)) throw new Error('pass identity changed');
+  if (existing && STATUS_RANK[existing.status] >= STATUS_RANK[status]) return state;
+  const pass: AccessPass = { ...input, status };
+  const next = { ...state, passes: existing ? passes.map((old) => old.id === input.id ? pass : old) : [...passes, pass] };
+  // Holds the new pass to the same rules as a stored one: a usable identity
+  // and an end after its payment.
+  validateBillingState(next);
+  return next;
+}
+
+// The integration verifies the payment's amount, currency, price and owner
+// before calling these (lib/billing/one-payment.ts). Only a full refund or a
+// dispute reverses a pass; a partial refund does not.
+export function applyPassPayment(state: BillingState, pass: PassInput): BillingState {
+  return applyPass(state, pass, 'paid');
+}
+
+export function applyPassRefund(state: BillingState, pass: PassInput): BillingState {
+  return applyPass(state, pass, 'refunded');
+}
+
+export function applyPassDispute(state: BillingState, pass: PassInput): BillingState {
+  return applyPass(state, pass, 'disputed');
+}
+
 export function applyGrant(
   state: BillingState,
   request: { id: string; source: GrantSource; from: number },
@@ -195,7 +252,10 @@ export function applyGrant(
     if (existing.source !== request.source || date(existing.startsAt) !== request.from) throw new Error('grant identity changed');
     return state;
   }
-  if (request.source === 'promise' && !state.cycles.some((cycle) => cycleAccess(state, cycle.id, request.from).count === PAYMENTS_TO_CAP)) {
+  // The promise follows a completed purchase of either kind: every payment of
+  // a monthly purchase, or the one payment of a one-payment purchase.
+  if (request.source === 'promise' && !state.cycles.some((cycle) => cycleAccess(state, cycle.id, request.from).count === PAYMENTS_TO_CAP) &&
+      !paidPasses(state, request.from).length) {
     throw new Error('the promise requires a paid-up cycle');
   }
   const start = request.source === 'promise' ? Math.max(request.from, accessUntil(state, request.from)) : request.from;

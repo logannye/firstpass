@@ -8,6 +8,7 @@ import { resolveOwnedInvoice, resolveOwnedSubscription, cleanupOwnedInvoices } f
 import { refreshPaymentStatus, recordBillingAlert } from './payment-status.ts';
 import { completeManagedCheckout, enforceManagedCap, inspectManagedCap, managedMandateFor, verifyManagedSubscription } from './managed-checkout.ts';
 import { verifyManagedInvoiceAmounts, verifyManagedPayment } from './managed-invoice.ts';
+import { failOnePaymentSession, isOnePaymentSession, reverseOnePaymentCharge, settleOnePaymentSession } from './one-payment.ts';
 
 export const MAX_EVENT_BYTES = 256 * 1024;
 
@@ -126,6 +127,10 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
     case 'checkout.session.async_payment_succeeded':
     case 'checkout.session.completed': {
       const session = event.data.object;
+      // A one-payment purchase is confirmed on its own path, which records
+      // this event with the access it grants. It has no cap, subscription or
+      // payment status to refresh, so it never reaches the rest of this file.
+      if (isOnePaymentSession(session)) { await settleOnePaymentSession(db, stripe, config, session.id, event.id); return; }
       if (!['setup', 'subscription'].includes(session.mode) || (!session.metadata?.firstpass_plan && !session.metadata?.user_id && !session.metadata?.cycle_id)) return;
       const customer = objectId(session.customer);
       if (!customer) throw new Error('setup has no customer');
@@ -149,6 +154,7 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
     }
     case 'checkout.session.async_payment_failed': {
       const session = event.data.object;
+      if (isOnePaymentSession(session)) { await failOnePaymentSession(db, stripe, config, session.id, event.id); return; }
       const subscriptionId = objectId(session.subscription);
       if (!subscriptionId || session.mode !== 'subscription') return;
       const owned = await resolveOwnedSubscription(db, stripe, config, subscriptionId);
@@ -179,6 +185,8 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
       if (charge.amount_refunded < charge.amount) return; // A partial refund is not a full access reversal.
       const invoiceId = await invoiceForCharge(stripe, charge);
       if (invoiceId) userId = await reconcileInvoice(db, stripe, config, invoiceId, 'refunded');
+      // Not a monthly payment: a one-payment purchase's refund ends its access.
+      if (!userId && await reverseOnePaymentCharge(db, config, charge, 'refunded', event.id)) return;
       break;
     }
     case 'charge.dispute.created': {
@@ -188,6 +196,7 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
       if (charge.livemode !== (config.mode === 'live')) throw new Error('charge mode mismatch');
       const invoiceId = await invoiceForCharge(stripe, charge);
       if (invoiceId) userId = await reconcileInvoice(db, stripe, config, invoiceId, 'disputed');
+      if (!userId && await reverseOnePaymentCharge(db, config, charge, 'disputed', event.id)) return;
       break;
     }
     case 'radar.early_fraud_warning.created': {

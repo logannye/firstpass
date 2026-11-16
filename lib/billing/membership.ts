@@ -1,7 +1,8 @@
-import { emptyBillingState, entitlement, type BillingState } from './entitlement-core.ts';
+import { emptyBillingState, entitlement, type BillingState, type Entitlement } from './entitlement-core.ts';
 import { weeklyAllowance } from './allowance-core.ts';
-import { WEEK_MS, WEEKLY_QUESTION_LIMIT } from './terms.ts';
-import { billingLive, billingLaunchAt } from './runtime.ts';
+import { PAYMENTS_TO_CAP, WEEK_MS, WEEKLY_QUESTION_LIMIT } from './terms.ts';
+import { billingLive, billingLaunchAt, onePaymentOffered, type FullAccessOffer } from './runtime.ts';
+import { openOnePaymentAttempt } from './one-payment-store.ts';
 
 export type PaymentState = 'pending' | 'action_required' | 'failed' | 'canceled' | 'stopping' | null;
 export type PaymentStatus = { state: Exclude<PaymentState, 'stopping'>; invoiceId?: string; updatedAt: string; invoiceCreated?: number; recoverable?: boolean };
@@ -96,7 +97,34 @@ export async function changeMembership(
   throw new Error('billing state changed; retry');
 }
 
-export async function planFor(db: any, userId: string, now = Date.now(), accessLive = true) {
+// Where the monthly purchase alone stands for this account.
+function monthlyPayment(row: MembershipRow | null, now: number) {
+  const checkoutPending = !!row?.checkout_session_pending || !!row?.checkout_setup_pending || Date.parse(row?.checkout_expires_at ?? '') > now;
+  const storedState = row?.payment_status?.state ?? null;
+  // Only durable server state controls this view. A checkout return URL never
+  // grants access or reports a successful payment. A new reservation takes
+  // precedence over an earlier purchase's cancellation notice.
+  const paymentState: PaymentState = row?.billing_stopping ? 'stopping' : checkoutPending ? 'pending'
+    : storedState ?? (row?.stripe_subscription_id && !row.state.invoices.length ? 'pending' : null);
+  return { checkoutPending, storedState, paymentState };
+}
+
+// A monthly purchase this account has begun and not finished: one being set
+// up, paid, recovered or stopped; a subscription not known to have ended; or
+// an interrupted purchase with payments already counted, which keeps its count
+// and is picked up where it stopped. Such an account is never offered the
+// one-payment purchase on top of it. The purchase screen (planFor) and the
+// server (startOnePayment) both decide with this one function.
+export function monthlyPurchaseInProgress(row: MembershipRow | null, now: number, access: Entitlement): boolean {
+  if (!row) return false;
+  const { storedState, paymentState } = monthlyPayment(row, now);
+  return ['stopping', 'pending', 'failed', 'action_required'].includes(paymentState ?? '') ||
+    (!!row.stripe_subscription_id && storedState !== 'canceled') ||
+    (access.cycleId !== null && access.paymentsLeft < PAYMENTS_TO_CAP);
+}
+
+export async function planFor(db: any, userId: string, now = Date.now(), accessLive = true,
+  env: Record<string, string | undefined> = process.env) {
   // Purchase visibility is separate: a release pause must not skip founding
   // grants or the allowance still enforced by the active access rollout.
   const launch = accessLive ? await launchMembershipFor(db, userId) : null;
@@ -106,13 +134,7 @@ export async function planFor(db: any, userId: string, now = Date.now(), accessL
   const grants = (row?.state.grants ?? []).filter(g => Date.parse(g.expiresAt) > now);
   const grant = grants.find(g => g.expiresAt === access.until);
   const allowance = !accessLive || access.full ? null : await weeklyFor(db, userId, now);
-  const checkoutPending = !!row?.checkout_session_pending || !!row?.checkout_setup_pending || Date.parse(row?.checkout_expires_at ?? '') > now;
-  const storedState = row?.payment_status?.state ?? null;
-  // Only durable server state controls this view. A checkout return URL never
-  // grants access or reports a successful payment. A new reservation takes
-  // precedence over an earlier purchase's cancellation notice.
-  const paymentState: PaymentState = row?.billing_stopping ? 'stopping' : checkoutPending ? 'pending'
-    : storedState ?? (row?.stripe_subscription_id && !row.state.invoices.length ? 'pending' : null);
+  const { checkoutPending, storedState, paymentState } = monthlyPayment(row, now);
   const canManage = !!row?.stripe_customer_id;
   const needsRecovery = paymentState === 'failed' || paymentState === 'action_required';
   // A Checkout page the buyer opened and has not paid on. The server hands
@@ -124,12 +146,27 @@ export async function planFor(db: any, userId: string, now = Date.now(), accessL
     row?.checkout_flow === 'managed' && !!row.checkout_managed_terms && !row.checkout_setup_started_at &&
     !row.checkout_setup_pending && Date.parse(row.checkout_expires_at ?? '') > now &&
     storedState !== 'failed' && storedState !== 'action_required';
+  const mayBuy = (!launch || launch.launched) && !access.full && !row?.deleting;
+  // Which purchase this account is offered. With the switch off it is always
+  // the monthly one and the one-payment record is never read.
+  const offer: FullAccessOffer = onePaymentOffered(env) && !monthlyPurchaseInProgress(row, now, access) ? 'one_payment' : 'capped';
+  // A one-payment Checkout page the buyer opened and has not finished. Like the
+  // monthly one, the way back to that same page stays on screen for its hour.
+  const opened = offer === 'one_payment' && mayBuy ? await openOnePaymentAttempt(db, userId) : null;
+  // A finished page whose payment has not settled keeps the purchase pending
+  // however old its lease is.
+  const onePaymentOpen = !!opened && (Date.parse(opened.expires_at) > now || !!opened.pending_since);
+  const pass = (row?.state.passes ?? []).find(p => p.status === 'paid' && access.until !== null && Date.parse(p.expiresAt) === Date.parse(access.until));
   return {
     ...access,
-    source: grant?.source ?? (row?.state.invoices.some(i => i.status === 'paid') ? 'stripe' as const : null),
-    canManage, paymentState, initialInvoiceDelay: row?.checkout_flow === 'setup_schedule',
-    canCheckout: (!launch || launch.launched) && !access.full && !row?.deleting && !['pending', 'failed', 'action_required', 'stopping'].includes(paymentState ?? ''),
-    canResumeCheckout,
+    source: grant?.source ?? (pass ? 'one_payment' as const : row?.state.invoices.some(i => i.status === 'paid') ? 'stripe' as const : null),
+    canManage, paymentState: onePaymentOpen ? 'pending' as const : paymentState, initialInvoiceDelay: !onePaymentOpen && row?.checkout_flow === 'setup_schedule',
+    offer,
+    // A one-payment page was opened and its outcome is not recorded yet.
+    // "Check payment status" then asks Stripe and confirms a payment made.
+    ...(opened?.session_id ? { onePaymentCheck: true } : {}),
+    canCheckout: mayBuy && !onePaymentOpen && !['pending', 'failed', 'action_required', 'stopping'].includes(paymentState ?? ''),
+    canResumeCheckout: canResumeCheckout || (onePaymentOpen && !opened?.pending_since),
     canRecover: canManage && needsRecovery && !!row?.payment_status?.invoiceId && row?.payment_status?.recoverable === true,
     canStop: canManage && !row?.deleting && paymentState !== 'canceled' &&
       (!!row?.stripe_subscription_id || checkoutPending || paymentState !== null),
