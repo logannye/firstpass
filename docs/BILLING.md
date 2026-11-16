@@ -6,12 +6,21 @@ Read this section first. Everything below it was written while the paid plan
 was being prepared. Its opening still describes a branch under review and still
 says to keep the switches off. That is dated evidence, not the current state.
 
-**What is live.** New purchases opened on 2026-11-15 at 18:22:13 UTC, the
-launch cutoff recorded in `billing_launch`. The offer is the capped
-subscription under "Terms implemented": US$15 a month with tax included, four
-payments at most, and the fourth buys 730 days. Since 19:44 UTC that day the
-purchase is one screen at `/full-access` (pull request #77), under consent
-version `firstpass-managed-step1-v3`. The recovery worker
+**What a new buyer is offered since November 16, 2026, 00:21 UTC** (November 15
+in Pacific time). The [one-payment purchase](#one-payment-purchase): US$59
+once, tax included, for 730 days of full access, with the same 14-day refund.
+The capped monthly offer described next is no longer offered to a new buyer. An
+account with a monthly purchase under way keeps its monthly screens and terms,
+and the US$15 price stays active in Stripe for it.
+[Live since November 16, 2026](#live-since-november-16-2026) has what was done
+and what was read on production that day.
+
+**What went live on November 15.** New purchases opened on 2026-11-15 at
+18:22:13 UTC, the launch cutoff recorded in `billing_launch`. The offer was the
+capped subscription under "Terms implemented": US$15 a month with tax included,
+four payments at most, and the fourth buys 730 days. Since 19:44 UTC that day
+the monthly purchase is one screen at `/full-access` (pull request #77), under
+consent version `firstpass-managed-step1-v3`. The recovery worker
 `billing-cap-recovery` is version 5, deployed at 19:42 UTC from the same commit
 and before the site, which [BILLING_CAP_WORKER.md](BILLING_CAP_WORKER.md)
 requires whenever the consent version changes. To pause new purchases, set
@@ -39,7 +48,9 @@ what runs, what was seen, and how to change it.
 for a real payment. A cap job and `cancel_at` on a real subscription. The
 signed-in purchase screen, which has been seen on a local build only. And the
 alert has been seen for one cause only, a refused token: a stalled worker or
-monitor has not been rehearsed on production.
+monitor has not been rehearsed on production. For the one-payment purchase, no
+live Checkout page has been opened and no live payment, refund or dispute has
+run ([what is not verified](#what-is-not-verified)).
 
 ### A purchase by the owner is not required to ship
 
@@ -166,8 +177,9 @@ retain their original time and source scope.
   grant identity never extends access twice. The operator checks promise
   eligibility; the core also requires a completed purchase. A student with
   existing full access is not offered another purchase.
-- Behind a switch that is off by default, a new buyer can instead be offered one
-  payment for a fixed number of days. It is described in
+- Behind a switch, a new buyer is instead offered one payment for a fixed
+  number of days. The switch is off by default in the code and has been on in
+  production since November 16, 2026, 00:21 UTC. It is described in
   [One-payment purchase](#one-payment-purchase) and changes none of the terms
   above for a purchase made by monthly payments.
 
@@ -290,15 +302,59 @@ replace a subscription's explicitly configured default payment method.
 
 ## One-payment purchase
 
-Prepared November 15, 2026, behind a switch that is off by default. When this
-was written nothing in this section was live: no migration applied to
-production, no live Stripe object created, no edge function deployed, no
-production setting changed. With the switch off, what a buyer sees and what the
-server does are what they were before this change, and the tests that held the
-capped purchase pass unchanged. A test-mode rehearsal on a local server ran on
-November 15 ([what the rehearsal showed](#what-the-rehearsal-showed)); no live
-purchase has been run through it, and
-[what is not verified](#what-is-not-verified) lists the gaps.
+Live for new buyers since November 16, 2026, 00:21 UTC (November 15 in Pacific
+time, the date on the Terms). It was prepared on November 15 behind a switch
+that is off by default in the code. With the switch off, what a buyer sees and
+what the server does are what they were before this change, and the tests that
+held the capped purchase pass unchanged. A test-mode rehearsal on a local
+server ran on November 15 and 16
+([what the rehearsal showed](#what-the-rehearsal-showed)). No live purchase has
+been run through it, and [what is not verified](#what-is-not-verified) lists
+the gaps.
+
+### Live since November 16, 2026
+
+The owner gave his yes to the six steps of the [deploy order](#deploy-order) on
+November 15, and on November 16 to the migration as it finally stood, with the
+alert kind added. What was done, in UTC on November 16:
+
+| When | What |
+| --- | --- |
+| 00:13:17 | Migration `20261115010000_billing_one_payment.sql` applied to production with `supabase db push`, after a dry run that listed that one file. |
+| 00:13:36 | Pull request #79 merged at the tested commit `7f33573` (merge commit `fea46af`). Production deployed it with the switch unset, and `/pricing` still read US$15 a month. |
+| 00:15:58 | Live price `price_1UcDaULMBey7RgXSO8iyFQyF` created on `prod_firstpass_step1_v1`: US$59.00, US dollars, one-time, tax inclusive, lookup key `firstpass_step1_one_payment_usd59_v1`. The monthly price `price_1Ubo5RLMBey7RgXSoXpqFie3` is unchanged and active. |
+| 00:16 | `STRIPE_ONE_PAYMENT_PRICE_ID` set in Vercel production and production redeployed, switch still unset. |
+| 00:19:43 and 00:20:25 | Headline changed to "Your FirstPass payments and receipts." on both live portal configurations: `bpc_1Ubo5eLMBey7RgXSaxs4CNy3`, the default, and `bpc_1Ubo61LMBey7RgXSyBJSlFbq`, the one the site uses. Read back: nothing else on either changed. |
+| 00:20:40 | `BILLING_ONE_PAYMENT=1` set in Vercel production and production redeployed, ready at 00:21. |
+
+The price and the headline were changed in Stripe's dashboard, because the
+connector the session had could read the live account and not write to it. Each
+was read back through the API afterwards. The dashboard's customer portal
+settings page edits either configuration; its shell is read-only in live mode.
+
+What was read on production after the switch, changing nothing:
+
+- `/pricing` reads "One payment of US$59, including tax, for 730 days of full
+  access." and no longer mentions US$15. `/terms` has the one-payment section
+  and is dated November 15, 2026. `/privacy` has the one-payment sentence.
+  Signed out, `/full-access` goes to sign-up.
+- `billing_purchase_health()` is healthy, `billing_schema_health()` is true
+  throughout, and `billing_one_payment_schema_health()` is true for the table,
+  its six functions and the alert kind.
+- The live price meets every condition of `verifiedOnePaymentPrice`, and the
+  product's name and description do not mention a month.
+
+The preflight command itself was not run against production. The live Stripe
+key is stored write-only in Vercel and is on no development machine. Its four
+one-payment checks were covered one at a time, as above; the setting check by
+the live page showing the one-payment offer, which it does only when all three
+conditions of [the switch](#the-switch) hold.
+
+No workflow vouched for the merge
+([checks while GitHub Actions is not running](#checks-while-github-actions-is-not-running)).
+The type check, `npm test`, the worker's checks and the database suite were run
+locally on the merged code. Only docs changed after that run, and the unit
+tests were run again on the merged commit.
 
 ### What it is
 
@@ -583,6 +639,11 @@ attempt past its lease does not" (database).
 
 ### Deploy order
 
+These six steps were taken on production on November 16, 2026
+([live since November 16, 2026](#live-since-november-16-2026)). They are kept
+as the order to follow if this is set up again, in another environment or after
+a change of price.
+
 Nothing here needs the recovery worker redeployed. Each step below needs the
 owner's yes. None of them takes a payment or costs money. A purchase by the
 owner is not a step
@@ -609,11 +670,11 @@ owner is not a step
    run the read-only preflight. `one_payment_setting`, `one_payment_price`,
    `one_payment_product_wording` and `one_payment_schema` must pass. With only
    the price set, buyers still see the monthly purchase.
-5. **Change the portal headline.** Both live billing portal configurations say
+5. **Change the portal headline.** Both live billing portal configurations said
    "Your FirstPass access may continue after payments stop.", which is the
    monthly plan's truth. A one-payment buyer sees the same page through "Manage
-   payment". The wording put to the owner for both: "Your FirstPass payments
-   and receipts." Nothing in the code reads the headline.
+   payment". The wording put to the owner for both, and now on both: "Your
+   FirstPass payments and receipts." Nothing in the code reads the headline.
 6. **Turn the switch on**: set `BILLING_ONE_PAYMENT=1` and redeploy, with
    `LEGAL.effective` set to that day in the same deployment, since the Terms and
    the privacy policy change with it.
@@ -720,6 +781,13 @@ UTC, with one more test purchase and no event delivered at all:
   required ([why, and where the first one will show](#a-purchase-by-the-owner-is-not-required-to-ship)).
   If a real object differs from what the checks expect, the payment is refused,
   not granted wrongly, and the owner is alerted.
+- **No live Checkout page has been opened for the US$59 price.** The first
+  buyer's press is the first time the live create call runs. If Stripe refuses
+  it, no money is taken and nothing here raises an alert: it shows in the
+  server's logs, and as a buyer who cannot reach the payment page.
+- The signed-in purchase screen and dashboard have been seen on a local server
+  only, and the preflight command has not been run against production
+  ([live since November 16, 2026](#live-since-november-16-2026)).
 - Not exercised in the rehearsal: delivery by Stripe's own forwarder or a
   registered endpoint; a dispute that arrives after access was granted (the
   test card disputes at once); a payment method that settles later, so the
