@@ -3,15 +3,19 @@ import assert from 'node:assert/strict';
 import * as jsx from 'react/jsx-runtime';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { indexedPaths } from '../../lib/site/url.ts';
+import { sitemapEntries } from '../../lib/site/sitemap.ts';
 import { searchDescription } from '../../lib/site/pricing-copy.ts';
 
 test('the sitemap evaluates the current offer when it is requested', () => {
   let live = false;
   const route = loadTypeScript(new URL('../../app/sitemap.ts', import.meta.url), {
     '@/lib/site/url': { SITE_URL: 'https://example.test', INDEXED_PATHS: indexedPaths(false), indexedPaths },
+    // The real list (lib/site/sitemap.ts): the route only asks it, each time.
+    '@/lib/site/sitemap': { sitemapEntries },
     '@/lib/billing/runtime': { billingOffersLive: () => live },
   });
   assert.equal(route.default().some((entry) => entry.url.endsWith('/pricing')), false);
+  assert.ok(route.default().every((entry) => entry.url.startsWith('https://example.test')));
   live = true;
   assert.equal(route.default().some((entry) => entry.url.endsWith('/pricing')), true);
   assert.equal(route.dynamic, 'force-dynamic');
