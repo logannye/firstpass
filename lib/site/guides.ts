@@ -1,8 +1,8 @@
 import type { Metadata, ResolvingMetadata } from 'next';
 
-// The two pages written for what students type into a search box before
-// Step 1: what the exam screen looks like, and how the test day runs
-// (docs/POSITIONING.md, "Search"). Their addresses, the titles and
+// The pages written for what students type into a search box, or ask an
+// assistant, before Step 1: what the exam screen looks like, how the test day
+// runs, and what changed in 2026 (docs/POSITIONING.md, "Search"). Their addresses, the titles and
 // descriptions a search result shows, and the words every link to them uses
 // live here, so the pages, the landing page, the footer and the sitemap
 // cannot drift apart. test/unit/guides.test.mjs holds the text to its slots.
@@ -37,6 +37,16 @@ export const GUIDES = {
     short: 'The test day',
     checked: '2026-11-12',
   },
+  changes2026: {
+    path: '/step-1-2026-changes',
+    title: 'Step 1 changes in 2026: 14 blocks of 30 minutes',
+    description:
+      'What changed in USMLE Step 1 on May 14, 2026: fourteen 30-minute blocks in place of seven ' +
+      'hour-long ones, more break time, a shorter tutorial and a new screen.',
+    link: 'What changed in 2026',
+    short: 'The 2026 changes',
+    checked: '2026-11-16',
+  },
 } as const;
 
 export type Guide = (typeof GUIDES)[keyof typeof GUIDES];
@@ -61,6 +71,11 @@ export function longDate(iso: string): string {
 // Both guides send the reader there as well: firstpass is practice in
 // addition to the exam's own materials, never instead of them.
 export const USMLE_STEP1_MATERIALS = 'https://www.usmle.org/exam-resources/step-1-materials';
+// Where the USMLE states the format of the Step 1 day, and where it announced
+// the change of 2026-05-14. A page that says what the format is sends the
+// reader to both.
+export const USMLE_STEP1_FORMAT = 'https://www.usmle.org/step-exams/step-1';
+export const USMLE_2026_CHANGE = 'https://www.usmle.org/test-delivery-software-updates-place-step-1';
 
 // What a guide tells a search engine and a link preview: a page exports the
 // result as its `generateMetadata`.

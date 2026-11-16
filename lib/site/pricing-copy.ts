@@ -112,6 +112,17 @@ export function searchDescription(live: boolean): string {
     : 'Rehearse USMLE Step 1 exactly as you will take it: the same screen, tools, clock and eight-hour schedule. Practice until test day is just another block. Free.';
 }
 
+// The words every guide closes on, above the sample block and account
+// creation (components/site/Guide.tsx). They follow the two billing switches,
+// and live here so that a paused offer is paused on every guide at once.
+export function guideClosing(live: boolean, offersLive: boolean): string {
+  const start = 'Start with the sample block: five questions, no account.';
+  if (!live) return `${start} Then create a free account and run a full block, or the whole day.`;
+  return offersLive
+    ? `${start} Create a free account for study blocks, or choose full access for the whole day.`
+    : `${start} Create a free account for study blocks. New purchases of full access are paused.`;
+}
+
 export function paidTermsIntroduction(offersLive: boolean, servicing: boolean): string {
   if (offersLive) return 'These terms apply when you buy full access.';
   if (servicing) return 'New purchases are paused. These terms continue to apply to purchases already made. You can still manage or stop payments from your dashboard.';

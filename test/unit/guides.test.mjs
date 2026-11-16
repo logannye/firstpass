@@ -17,7 +17,8 @@ import { loadTypeScript } from '../load-typescript.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const read = (rel) => readFileSync(join(root, rel), 'utf8');
-const { GUIDES, USMLE_STEP1_MATERIALS, guideMetadata, longDate } = await import('../../lib/site/guides.ts');
+const { GUIDES, USMLE_STEP1_MATERIALS, USMLE_STEP1_FORMAT, USMLE_2026_CHANGE, guideMetadata, longDate } = await import('../../lib/site/guides.ts');
+const { guideClosing } = await import('../../lib/site/pricing-copy.ts');
 const { sitemapEntries } = await import('../../lib/site/sitemap.ts');
 const structured = await import('../../lib/site/structured-data.ts');
 const { DAY_PLAN, BLOCK_MINUTES, dayRows } = await import('../../lib/site/day-plan.ts');
@@ -236,5 +237,58 @@ test('the frame says when the page was checked, to a reader and to a machine', (
   for (const g of Object.values(GUIDES)) {
     const key = Object.keys(GUIDES).find((k) => GUIDES[k] === g);
     assert.match(read(pageFile(g)), new RegExp(`<GuidePage\\s+guide=\\{GUIDES\\.${key}\\}`), `${pageFile(g)} does not hand the frame its guide`);
+  }
+});
+
+// /step-1-2026-changes. On 2026-05-14 the exam went from seven hour-long
+// blocks to fourteen half-hour ones. The page's "now" column is the day
+// firstpass runs; its "before" column is what the USMLE's Step 1 page says of
+// exams before that date (read 2026-11-16). A number changed in one place and
+// not the other fails here.
+test('the page about the 2026 changes states both formats, and the current one is the day firstpass runs', () => {
+  const guide = GUIDES.changes2026;
+  assert.equal(guide.path, '/step-1-2026-changes');
+  assert.equal(guide.checked, '2026-11-16');
+  const page = copy(pageFile(guide));
+  const minutes = (ms) => ms / 60000;
+  for (const row of [
+    ['Blocks', '7', String(POLICY.blockCount)],
+    ['Length of a block', '60 minutes', `${minutes(POLICY.blockDurationMs)} minutes`],
+    ['Questions in a block', 'Up to 40', `Up to ${POLICY.blockSize}`],
+    ['Break time', 'At least 45 minutes', `At least ${minutes(POLICY.baseBreakDurationMs)} minutes`],
+    ['Tutorial', '15 minutes, optional', `${minutes(POLICY.tutorialDurationMs)} minutes, optional`],
+    ['Questions in the day', 'At most 280', `At most ${POLICY.blockCount * POLICY.blockSize}`],
+    ['Length of the day', '8 hours', `${minutes(POLICY.dayDurationMs) / 60} hours`],
+  ]) {
+    assert.ok(page.includes(`['${row[0]}', '${row[1]}', '${row[2]}']`), `the table has no row ${row.join(' | ')}`);
+  }
+  assert.match(page, /on or after May 14, 2026/);
+  // Thirteen gaps between fourteen blocks, six between seven.
+  assert.match(page, /thirteen gaps between fourteen blocks/);
+  assert.equal(POLICY.blockCount - 1, 13);
+  // The reader is sent to where the USMLE says it.
+  assert.equal(USMLE_STEP1_FORMAT, 'https://www.usmle.org/step-exams/step-1');
+  assert.equal(USMLE_2026_CHANGE, 'https://www.usmle.org/test-delivery-software-updates-place-step-1');
+  for (const name of ['USMLE_STEP1_FORMAT', 'USMLE_2026_CHANGE']) {
+    assert.ok(page.includes(`href={${name}}`), `the page does not link to ${name}`);
+  }
+  for (const other of ['examScreen', 'testDay']) {
+    assert.ok(page.includes(`GUIDES.${other}.path`), `the page does not link to GUIDES.${other}`);
+  }
+});
+
+// Every guide closes on the same three sentences, which follow the billing
+// switches. One place, so a paused offer is paused on every guide at once.
+test('the guides\u2019 closing words follow the billing switches and come from one place', () => {
+  assert.match(guideClosing(true, true), /choose full access for the whole day\.$/);
+  assert.match(guideClosing(true, false), /New purchases of full access are paused\.$/);
+  assert.doesNotMatch(guideClosing(false, false), /full access|paused/);
+  for (const text of [guideClosing(true, true), guideClosing(true, false), guideClosing(false, false)]) {
+    assert.match(text, /^Start with the sample block: five questions, no account\./);
+  }
+  for (const key of ['testDay', 'changes2026']) {
+    const src = read(pageFile(GUIDES[key]));
+    assert.match(src, /guideClosing\(billingLive\(\), billingOffersLive\(\)\)/, `${pageFile(GUIDES[key])} types its own closing words`);
+    assert.doesNotMatch(src, /Start with the sample block/);
   }
 });
