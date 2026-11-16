@@ -42,8 +42,11 @@
     return value;
   }
 
-  function request(url, method, body) {
+  // `keepalive` lets a request that was sent as the page is hidden finish
+  // after the page has gone. Only a recording asks for it.
+  function request(url, method, body, keepalive) {
     var opts = { method: method, credentials: "same-origin" };
+    if (keepalive) opts.keepalive = true;
     if (body) {
       opts.headers = { "Content-Type": "application/json" };
       opts.body = JSON.stringify(body);
@@ -155,14 +158,128 @@
     return Promise.all(jobs).then(function () { return undefined; });
   }
 
+  // ---- Recording how a block is taken -------------------------------------
+  //
+  // How long each question was open, each change of answer and of the mark,
+  // how often each tool was used (js/activity.js gathers it; the design is
+  // docs/superpowers/specs/2026-11-15-student-analytics-design.md).
+  //
+  // ⚠️ A QUEUE OF ITS OWN. It shares request() with the code above and
+  // nothing else: not `pending`, not `inFlight`, not `timer`. flush() neither
+  // sends a recording nor waits for one, and endBlock() and abandonBlock()
+  // do not either. A recording may fail, hang or be refused, and what that
+  // costs is a figure in a report, never an answer. test/unit/
+  // api-seam.test.mjs and test/activity-flow.test.mjs hold this.
+  //
+  // What a question's record holds is not this file's business: a record is
+  // passed on as it is given, and the only part of it read here is the id of
+  // its question, to tell a newer record of a question from an older one.
+  var gathered = {};      // block id -> what has not been sent yet
+  var sending = null;     // the round of requests in progress, if any
+  var sendAgain = false;  // something asked to send while a round was open
+  var gatherTimer = null;
+  // A request that has not been answered in this long is treated as failed,
+  // so that one stuck request cannot hold every later record.
+  var GIVE_UP_MS = 20000;
+
+  // `newer` over `older`: a question's later record replaces its earlier one
+  // (in the earlier one's place), and so does how the block ended.
+  function mergeRecords(older, newer) {
+    var out = { items: [] }, place = {};
+    [older, newer].forEach(function (part) {
+      if (!part || typeof part !== "object") return;
+      if (Array.isArray(part.items)) part.items.forEach(function (record) {
+        if (!record || typeof record !== "object") return;
+        var id = String(record.itemId);
+        if (Object.prototype.hasOwnProperty.call(place, id)) out.items[place[id]] = record;
+        else { place[id] = out.items.length; out.items.push(record); }
+      });
+      if (part.block) out.block = part.block;
+    });
+    return out;
+  }
+
+  // The server's answer was no, and would be no again to the same record: it
+  // was malformed, too long, or its block is closed or is not this
+  // student's. Signed out (401), too slow (408) and too many (429) pass.
+  function refusedForGood(failure) {
+    var status = failure && failure.status;
+    return status >= 400 && status < 500 && status !== 401 && status !== 408 && status !== 429;
+  }
+
+  // One block's gathered record, as one request. The promise always
+  // resolves. A record that could not be delivered goes back under anything
+  // that gathered meanwhile.
+  function sendRecords(blockId) {
+    var sent = gathered[blockId];
+    if (!sent) return Promise.resolve();
+    delete gathered[blockId];
+    return new Promise(function (resolve) {
+      var over = false, giveUp = null;
+      function done(keep) {
+        if (over) return;
+        over = true;
+        if (giveUp) root.clearTimeout(giveUp);
+        if (keep) gathered[blockId] = mergeRecords(sent, gathered[blockId]);
+        resolve();
+      }
+      try {
+        giveUp = root.setTimeout(function () { done(true); }, GIVE_UP_MS);
+        request("/api/block/" + blockId + "/activity", "PATCH", sent, true).then(
+          function () { done(false); },
+          function (failure) { done(!refusedForGood(failure)); }
+        );
+      } catch (e) { done(true); }
+    });
+  }
+
+  // One request at a time, a block after another, so that a block whose
+  // record cannot be delivered does not hold up the next. Asked again while
+  // a round is open, it goes round once more when that one is over, with
+  // whatever has gathered. A failure by itself does not start a round: the
+  // record waits for the next thing to send, the next flushActivity(), or
+  // the browser coming back online.
+  function flushActivity() {
+    if (gatherTimer) { root.clearTimeout(gatherTimer); gatherTimer = null; }
+    if (sending) { sendAgain = true; return sending; }
+    var ids = Object.keys(gathered);
+    if (!ids.length) return Promise.resolve();
+    sendAgain = false;
+    var round = new Promise(function (resolve) {
+      var i = 0;
+      (function next() {
+        if (i >= ids.length) { resolve(); return; }
+        sendRecords(ids[i++]).then(next);
+      })();
+    });
+    sending = round.then(function () {
+      sending = null;
+      if (sendAgain) return flushActivity();
+    });
+    return sending;
+  }
+
+  // Never throws, and returns nothing to wait on. Exam Mode and the moments
+  // a page may be about to go (`immediate`) send now; otherwise what gathers
+  // in two seconds goes as one request.
+  function syncActivity(blockId, records, immediate) {
+    try {
+      gathered[blockId] = mergeRecords(gathered[blockId], records);
+      if (immediate) { flushActivity(); return; }
+      if (gatherTimer) return;
+      gatherTimer = root.setTimeout(function () { gatherTimer = null; flushActivity(); }, DEBOUNCE_MS);
+    } catch (e) { /* a recording is never worth an error on the exam screen */ }
+  }
+
   var api = {
     activeBlock: activeBlock, createBlock: createBlock, syncResponse: syncResponse,
+    syncActivity: syncActivity, flushActivity: flushActivity,
     activeExamSession: activeExamSession, startExamSession: startExamSession,
     transitionExamSession: transitionExamSession, createExamBlock: createExamBlock,
     endBlock: endBlock, abandonBlock: abandonBlock, flush: flush,
     REQUEST_TIMING_KEY: REQUEST_TIMING_KEY
   };
-  if (root.addEventListener) root.addEventListener("online", function () { flush(); });
+  if (root.addEventListener) root.addEventListener("online", function () { flush(); flushActivity(); });
   root.S1 = root.S1 || {};
   root.S1.api = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
