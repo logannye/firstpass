@@ -1,4 +1,5 @@
-# Exercises migrations and final-answer deadlines on disposable PostgreSQL.
+# Exercises migrations, final-answer deadlines and block activity on disposable
+# PostgreSQL.
 # This is deliberately separate from the web suite that uses Supabase.
 name: database
 
@@ -46,3 +47,11 @@ jobs:
         env:
           FIRSTPASS_TEST_DATABASE_URL: postgresql://postgres:test-only@127.0.0.1:5432/firstpass_test
         run: node --test test/database/exam-deadline.test.mjs
+      - name: Create the activity database
+        env:
+          PGPASSWORD: test-only
+        run: createdb --host=127.0.0.1 --username=postgres firstpass_activity_test
+      - name: Block activity, and what it must never make wait
+        env:
+          FIRSTPASS_TEST_DATABASE_URL: postgresql://postgres:test-only@127.0.0.1:5432/firstpass_activity_test
+        run: node --test test/database/block-activity.test.mjs

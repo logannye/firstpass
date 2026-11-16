@@ -59,25 +59,35 @@
   9. `'no browser role can read or write it'`: after `grant usage on schema public to authenticated; grant select on block_item_activity, block_activity to authenticated;`, `set local role authenticated; select count(*)` gives `0` on both tables while the service role sees `1`; `has_function_privilege('authenticated', 'public.save_block_activity(uuid,uuid,jsonb,jsonb)', 'execute')` and the same for `anon` are both `f`.
   10. `'deleting the block deletes its activity'`: after `delete from blocks`, both tables count `0`.
 
+  Added while building (the first run of test 8 found that a foreign key to `blocks` makes a recording and an answer wait for each other; see Step 3):
+
+  11. `'an answer is saved while a recording is still in flight'`: a second session calls `save` and keeps its transaction open for 3 s; `save_active_block_response_atomic` for the same block returns `t` in under 2000 ms.
+  12. `'a recording in flight when its block is deleted leaves nothing behind'`: a second session calls `save` and keeps its transaction open for 1.5 s; `delete from blocks` meanwhile; once that session has committed, both tables count `0`.
+  13. `'a recording that arrives while its block is being deleted writes nothing'`: a second session deletes the block and keeps its transaction open for 1.5 s; `save` meanwhile returns `f`, and afterwards both tables count `0`.
+  14. `'deleting the account deletes its activity'`: after `delete from auth.users`, `blocks` and both tables count `0`.
+
 - [ ] **Step 2: Run them and see them fail**
 
 ```bash
 PG=/opt/homebrew/opt/postgresql@16/bin; D="$TMPDIR/fp-activity-pg"
-$PG/initdb -D "$D" -U postgres -A trust >/dev/null && $PG/pg_ctl -D "$D" -o "-p 54329" -w start
-$PG/createdb -h 127.0.0.1 -p 54329 -U postgres firstpass_activity_test
-FIRSTPASS_TEST_PSQL=$PG/psql FIRSTPASS_TEST_DATABASE_URL=postgresql://postgres@127.0.0.1:54329/firstpass_activity_test node --test test/database/block-activity.test.mjs
+$PG/initdb -D "$D" -U postgres -A trust >/dev/null
+LC_ALL=C $PG/pg_ctl -D "$D" -o "-p 54341 -c listen_addresses=127.0.0.1 -c unix_socket_directories=" -l "$D/server.log" -w start
+$PG/createdb -h 127.0.0.1 -p 54341 -U postgres firstpass_activity_test
+FIRSTPASS_TEST_PSQL=$PG/psql FIRSTPASS_TEST_DATABASE_URL=postgresql://postgres@127.0.0.1:54341/firstpass_activity_test node --test test/database/block-activity.test.mjs
 ```
 
-Expected: FAIL, `function public.save_block_activity(...) does not exist`. The `before` hook needs an empty database: between runs, `$PG/dropdb -h 127.0.0.1 -p 54329 -U postgres firstpass_activity_test` and create it again. When the task is done, stop the server with `$PG/pg_ctl -D "$D" stop` (by its own directory, never by process name).
+Expected: FAIL, `function public.save_block_activity(...) does not exist`. The `before` hook needs an empty database: between runs, `$PG/dropdb -h 127.0.0.1 -p 54341 -U postgres firstpass_activity_test` and create it again. (Check the port is free first: another session's throwaway server may hold it. Without `LC_ALL=C` this Postgres refuses to start from this shell, and the default socket path under `$TMPDIR` is too long.) When the task is done, stop the server with `$PG/pg_ctl -D "$D" stop` (by its own directory, never by process name).
 
 - [ ] **Step 3: Write the migration.**
 
-  - `block_item_activity`: `block_id uuid not null references blocks(id) on delete cascade`, `item_id text not null references items(id)`, `rev int not null` (0…1000000), `seconds_open int not null` (≥ 0), `visits jsonb not null`, `answers jsonb not null`, `marks jsonb not null` (each a JSON array of at most 40), `struck int not null` (0…26), `highlights int not null` (0…200), `has_note boolean not null`, `lab_opens int not null`, `calc_opens int not null` (each 0…999), `updated_at timestamptz not null default now()`, primary key `(block_id, item_id)`. Every range is a `check`.
-  - `block_activity`: `block_id uuid primary key references blocks(id) on delete cascade`, `ended_by text not null check (ended_by in ('clock','student'))`, `seconds_used int not null check (seconds_used >= 0)`, `updated_at timestamptz not null default now()`.
+  - `block_item_activity`: `block_id uuid not null` (**no foreign key to `blocks`**, see the last bullet), `item_id text not null references items(id)`, `rev int not null` (0…1000000), `seconds_open int not null` (≥ 0), `visits jsonb not null`, `answers jsonb not null`, `marks jsonb not null` (each a JSON array of at most 40), `struck int not null` (0…26), `highlights int not null` (0…200), `has_note boolean not null`, `lab_opens int not null`, `calc_opens int not null` (each 0…999), `updated_at timestamptz not null default now()`, primary key `(block_id, item_id)`. Every range is a `check`.
+  - `block_activity`: `block_id uuid primary key` (no foreign key to `blocks` either), `ended_by text not null check (ended_by in ('clock','student'))`, `seconds_used int not null check (seconds_used >= 0)`, `updated_at timestamptz not null default now()`.
   - Use `create table if not exists <name> (` with one column a line, the form `test/unit/legal.test.mjs` reads. Row level security is enabled on both with **no policy** (as on `items`): no browser reads them.
   - `save_block_activity`: `language plpgsql`, `security invoker`, `set search_path = public, pg_catalog`; `revoke all … from public, anon, authenticated; grant execute … to service_role`, as in `20260902020000_atomic_block_writes.sql`. It reads the block with a plain `select` **and takes no row lock on `blocks` or `exam_sessions`** (a comment says why: an answer save must never wait for a recording). It returns `false` when the block is not that user's, is `abandoned`, or is `ended` with `clock_timestamp() > ended_at + interval '120 seconds'`. For each element of `p_items` whose `itemId` is in `item_ids` and whose visits sum to at most `blocks.seconds`, it upserts with `seconds_open` = that sum, replacing the row only `where (excluded.seconds_open, excluded.rev) >= (block_item_activity.seconds_open, block_item_activity.rev)`. An element that cannot be stored (a `check` violation, or a value of the wrong type) is skipped, not raised: the other questions in the call are still stored. A non-null `p_block` with `secondsUsed` between 0 and `blocks.seconds` upserts `block_activity`, replacing only when the new `seconds_used` is at least the stored one. Then it returns `true`.
 
-- [ ] **Step 4: Run the tests again.** Expected: 10 pass.
+  - **Neither table has a foreign key to `blocks`.** A key makes every insert hold a lock on the block's row until the recording's transaction ends, and `save_active_block_response_atomic` takes that row `for update`: with the key in place an answer waited 2.9 s behind a recording held open for 3 (tests 8 and 11). Instead, trigger `blocks_delete_activity` (`after delete on blocks for each row`, function `public.delete_block_activity()`, `security definer`, as the other trigger functions on `blocks` are) deletes the block's rows from both tables. So that a recording in flight at that moment leaves nothing behind, `save_block_activity` first takes `pg_advisory_xact_lock_shared(hashtextextended(p_block_id::text, 1094931542))`, before it reads the block, and the trigger takes `pg_advisory_xact_lock` on the same key before it deletes (tests 12 and 13).
+
+- [ ] **Step 4: Run the tests again.** Expected: 14 pass.
 
 - [ ] **Step 5: Add the CI step** to `.github/workflows/database.yml`, after the existing one: create `firstpass_activity_test` with `createdb` (as `.github/workflows/billing-database.yml` does) and run `node --test test/database/block-activity.test.mjs` against it.
 
@@ -465,7 +475,7 @@ export function clock(seconds: number): string;
   - `js/api.js` still matches none of `/notes|annotations|strikeouts|highlight/i`, and its `body.<field> =` list is still `['chosen','expectedVersion','marked']`;
   - in `js/activity.js`, every use of `notes`, `annotations` or `strikeouts` is one of exactly three expressions: a `.length` of `strikeouts[id]`, a `.length` of `annotations[id]`, a `!!` of `notes[id]` (count the matches of `/\b(notes|annotations|strikeouts)\b/` and of the three allowed forms: the two numbers are equal, comments included, so the file's comments say "what the student wrote or marked up" and not those three words);
   - the columns of `block_item_activity` in the migrations are exactly `['block_id','item_id','rev','seconds_open','visits','answers','marks','struck','highlights','has_note','lab_opens','calc_opens','updated_at']`, and none is of type `text` but `item_id`;
-  - both new tables `references blocks(id) on delete cascade` (so "deleted with it" stays true); the tables that hold a user id are still `['blocks','exam_sessions']`.
+  - neither new table has a foreign key to `blocks` (Task 1 Step 3 says why), and the migration that creates them also creates trigger `blocks_delete_activity` `after delete on blocks`, whose function deletes from both tables (so "deleted with it" stays true; `test/database/block-activity.test.mjs` proves it on a real database); the tables that hold a user id are still `['blocks','exam_sessions']`.
 
 - [ ] **Step 2: Run** `node --test test/unit/legal.test.mjs`. Expected: that test FAILS on the page's wording.
 
