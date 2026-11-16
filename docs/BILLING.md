@@ -666,14 +666,16 @@ Stripe sandbox, test mode throughout. Four test purchases of US$59.
 | --- | --- | --- | --- |
 | US, Washington address | US dollars, sales tax inside the price | `checkout.session.completed` | full refund |
 | US, California address | US dollars, no tax | the buyer pressing the purchase button again, no event | US$10 partial refund |
-| Germany (simulated) | US$59 presented and paid in euros, VAT inside, `presentment_details` equal on session, PaymentIntent and Charge | the buyer's return, no event | full refund |
+| Germany (simulated) | US$59 presented and paid in euros, VAT inside, `presentment_details` equal on session, PaymentIntent and Charge | the buyer pressing the purchase button again, no event | full refund |
 | Card that is disputed at once | US dollars, Charge already disputed | `checkout.session.completed` | dispute |
 
 - The strict checks accepted every one as Stripe really sends it, and the
   PaymentIntent of a payment-mode Managed Payments session does carry
   `managed_payments.enabled`.
-- The paid event granted access; a replay moved nothing. The buyer's return
-  granted with no event and no second charge. A full refund ended access and a
+- The paid event granted access; a replay moved nothing. A buyer who came back
+  and pressed the purchase button again was granted with no event and no second
+  charge (landing on the dashboard grants nothing by itself; "Check payment
+  status", added since, does the same re-read). A full refund ended access and a
   partial one did not. A Charge already disputed when confirmed never got
   access (Stripe sends `charge.dispute.created` before
   `checkout.session.completed` for that card).
@@ -753,8 +755,8 @@ UTC, with one more test purchase and no event delivered at all:
   invoice, "FirstPass full access", US$59.00.
 - Early fraud warnings on a one-payment charge are not recorded, and the
   operator reconciliation command does not replay one-payment events. A missed
-  webhook is still retried by Stripe, and a buyer returning to a paid page
-  confirms it.
+  webhook is still retried by Stripe, and a buyer who presses "Check payment
+  status", or the purchase button again, confirms a paid page.
 - An account with a finished page still unrecorded is not marked for deletion
   ([a payment that settles later](#a-payment-that-settles-later)). What is
   left: a payment that completes in the moment between the mark and the page
@@ -795,7 +797,7 @@ With neither set it reads nothing more and its report is what it was.
 | --- | --- |
 | `one_payment_setting` | A one-time price id is set and the integration is Managed Payments. A switch with no price fails here, since buyers would still be shown the monthly purchase. |
 | `one_payment_price` | That price is active, in the same mode, one-time, US dollars, the amount in `lib/site/legal.ts`, tax-inclusive, per unit, on an active product with tax code `txcd_20060058`. |
-| `one_payment_schema` | The database has `billing_one_payment_purchases` and its five functions (`billing_one_payment_schema_health()`). |
+| `one_payment_schema` | The database has `billing_one_payment_purchases`, its six functions and the `one_payment_unconfirmed` alert kind (`billing_one_payment_schema_health()`). |
 | `one_payment_purchase_and_refund_rehearsal` | Always manual. No read can show that a payment is accepted, granted once and reversed by a refund. |
 
 A price can be staged and checked with the switch still off. These checks read a
