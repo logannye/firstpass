@@ -109,8 +109,11 @@ configuration and verification remain separate work, not established by migratio
 New purchases opened on 2026-11-15 at 18:22 UTC, and the purchase became one
 screen at `/full-access` at 19:44 UTC.
 [BILLING.md](BILLING.md#live-state-november-15-2026) has the live state, what
-was read on production, and what is not yet proven. Three things from that day
-change this list:
+was read on production, and what is not yet proven. Since November 16, 2026,
+00:21 UTC (November 15 in Pacific time) a new buyer is offered one payment of
+US$59 for 730 days of full access in place of the monthly plan
+([BILLING.md](BILLING.md#live-since-november-16-2026)). Three things from
+November 15 change this list:
 
 - **A purchase by Logan is not required to ship.** His first instruction that
   day put a real-money purchase test last of all the go-live work. Later the

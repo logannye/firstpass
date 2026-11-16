@@ -95,18 +95,19 @@ purchase has been run with v3.
 
 ## One-payment purchase (v1)
 
-Prepared November 15, 2026. **Not live and not shown to anyone**: this wording
-appears only when the server's one-payment switch is on, and that switch is off
-by default (`BILLING_ONE_PAYMENT`; see
-[BILLING.md](BILLING.md#one-payment-purchase)). **It has not had a legal
-review.** No provider configuration or price changed, and no purchase has been
-run with it. The amount, US$59, was a recommendation the owner had not
-confirmed when this was written; US$49 was the alternative.
+Prepared November 15, 2026. **Live since November 16, 2026, 00:21 UTC**
+(November 15 in Pacific time, the date on the Terms): this is the wording a new
+buyer sees while the server's one-payment switch is on (`BILLING_ONE_PAYMENT`;
+see [BILLING.md](BILLING.md#one-payment-purchase)). **It has not had a legal
+review.** The live price for it was created that day, and no live purchase has
+been run with it. The owner confirmed the amount, US$59, on November 15; US$49
+was the alternative and is closed.
 
 The offer it describes: one payment of US$59, including tax, for 730 days of
 full access from that payment, with the same 14-day refund. Nothing renews.
-The monthly wording above (v3) is unchanged and is what buyers see while the
-switch is off.
+The monthly wording above (v3) is unchanged. An account with a monthly
+purchase under way still sees it, and so would every buyer with the switch
+off.
 
 Its consent version is `firstpass-one-payment-step1-v1`
 (`ONE_PAYMENT_TERMS_VERSION` in `lib/billing/terms.ts`). It is a separate

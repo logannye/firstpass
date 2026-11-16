@@ -235,13 +235,18 @@ see [the v3 record](CURRENCY_DISCLOSURE.md#one-screen-purchase-v3).
 
 ## One-payment purchase
 
-**Not run.** The one-payment purchase
-([BILLING.md](BILLING.md#one-payment-purchase)) has unit, route and database
-coverage only. No Checkout Session, payment, event or refund has been made with
-it in any Stripe account, sandbox included. Until the rehearsal below is run,
-what a real Managed Payments payment-mode session looks like is not observed.
+**Run on November 15 and 16, 2026**, in test mode on a local server: five test
+purchases of the one-payment purchase
+([BILLING.md](BILLING.md#one-payment-purchase)), with two full refunds, a
+partial refund and a dispute.
+[What the rehearsal showed](BILLING.md#what-the-rehearsal-showed) has the
+results. One step differed from the list below: `stripe listen` was not run.
+Each real sandbox event was read from Stripe by id, signed with the SDK's test
+helper and posted to the local route. The steps are kept for the next
+rehearsal.
 
-One thing was looked at, read-only, on November 15, 2026: the objects the
+Before that rehearsal, one thing was looked at, read-only, on November 15,
+2026: the objects the
 earlier monthly rehearsals left in the sandbox (twelve Checkout Sessions, eight
 PaymentIntents and their Charges, listed with the Stripe CLI; nothing was
 created or changed). They show the representation the one-payment checks
@@ -258,6 +263,9 @@ That is evidence about how Managed Payments reports currency, tax and
 presentment. It is not a one-payment purchase.
 
 ### What blocked running it from the branch that built it
+
+This is the record from before the rehearsal ran. The owner then copied the
+sandbox settings into a worktree himself, and the rehearsal ran from there.
 
 The branch was built in a separate worktree, by a session that was not
 permitted to touch the sandbox workspace. Three things a test-mode purchase
