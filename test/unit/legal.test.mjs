@@ -93,11 +93,18 @@ test('"you can delete your account yourself from your dashboard" matches the cod
 });
 
 test('"what a note says, which words and which answers are not sent to us" matches the sync code', () => {
-  says(PRIVACY, /What a note says, which words you highlighted and which answers you struck out are not sent to us\. We record only how often you used each tool\./,
+  says(PRIVACY, /What a note says, which words you highlighted and which answers you struck out are not sent to us\. We record only the counts listed above\./,
     'what stays in the browser');
+  // Clearing the browser removes the browser's copy and nothing else. "Removes
+  // them", straight after "we record only...", read as if it removed the record.
+  says(PRIVACY, /Clearing your browser&rsquo;s site data removes what is kept in your browser\. It does not change what is stored on our servers\./,
+    'what clearing the browser does and does not remove');
+  // Two of the counts are of what is there (js/activity.js takes the size of
+  // each list), not of how many times a tool was used. The page says which.
+  assert.doesNotMatch(PRIVACY.replace(/\s+/g, ' '), /how many times you used each tool|only how often you used each tool/);
   for (const line of [
     /<li>when each question was open and for how long, each change of your answer and of its mark, and when in the block each happened;<\/li>/,
-    /<li> ?how many times you used each tool on a question: answers struck out, highlights, whether you wrote a note, and how often you opened the lab values and the calculator; ?<\/li>/,
+    /<li> ?how you used the tools on each question: how many answers you had struck out, how many highlights you had made, whether you had written a note, and how often you opened the lab values and the calculator; ?<\/li>/,
     /<li>how each block ended, by its clock or by you, and how much of its clock was used\.<\/li>/,
   ]) says(PRIVACY, line, 'what is recorded about how a block is taken');
   // js/api.js is the only place the exam calls fetch (its own header says so,
@@ -235,6 +242,10 @@ test('the policy names the dashboard\'s figures among the uses of your answers',
 test('the policy names the block review among the uses of what is recorded', () => {
   says(PRIVACY, /<li> ?To show you how you took a finished study block: how long each question was open and the answers you chose on the way\. ?<\/li>/,
     'that recordings are used to show a finished block again');
+  // The rest of what is recorded is on no page yet. It is kept for one
+  // purpose, and the policy names it: nothing is collected with no use given.
+  says(PRIVACY, /<li> ?To build the reports of your own practice from the rest of what is recorded about how you took a block: each change of a question&rsquo;s mark, your use of the tools, and how each block ended\. ?<\/li>/,
+    'what the rest of what is recorded is kept for');
 });
 
 test('both pages say who operates firstpass, from one place, and publish no street address', () => {
