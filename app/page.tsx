@@ -1,40 +1,18 @@
 import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
-import { signupLead } from '@/lib/site/pricing-copy';
+import { shownOffer, signupLead } from '@/lib/site/pricing-copy';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ExamPreview } from '@/components/site/ExamPreview';
+import { JsonLd } from '@/components/site/JsonLd';
 import { BlueprintChart, DayRuler } from '@/components/site/Charts';
 import { SiteFooter, SiteHeader } from '@/components/site/SiteChrome';
 import { GUIDES } from '@/lib/site/guides';
 import { POSITIONING } from '@/lib/site/positioning';
+import { siteGraph } from '@/lib/site/structured-data';
 import { SITE_URL } from '@/lib/site/url';
 import { SignupForm } from './signup/SignupForm';
 
 export const metadata: Metadata = { alternates: { canonical: '/' } };
-
-// What a search engine is told the site is, in the vocabulary it reads
-// (schema.org). Only what is true today: a name, an address and a mark. No
-// price, rating or review is claimed, because there is none.
-const STRUCTURED_DATA = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'WebSite',
-      '@id': `${SITE_URL}/#website`,
-      url: `${SITE_URL}/`,
-      name: 'firstpass',
-      description: POSITIONING.tagline,
-      publisher: { '@id': `${SITE_URL}/#organization` },
-    },
-    {
-      '@type': 'Organization',
-      '@id': `${SITE_URL}/#organization`,
-      name: 'firstpass',
-      url: `${SITE_URL}/`,
-      logo: `${SITE_URL}/icon-512.png`,
-    },
-  ],
-};
 
 const TOOLS: [string, string][] = [
   ['Question list', 'Every question in the block runs down the left edge. Unanswered and marked questions stand out, so you can find them before the clock does.'],
@@ -59,12 +37,7 @@ const inlineLink = 'font-semibold text-chrome underline underline-offset-4 hover
 export default function Home() {
   return (
     <>
-      {/* A data block, not a program: nothing here runs. `<` is escaped so no
-          value could ever close the tag. */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(STRUCTURED_DATA).replace(/</g, '\\u003c') }}
-      />
+      <JsonLd data={siteGraph(SITE_URL, billingOffersLive() ? shownOffer() : 'none')} />
       <SiteHeader />
 
       <main>
