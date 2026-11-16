@@ -19,7 +19,7 @@
 //
 // So this must not be earlier than the moment the release that records was
 // live for every student. It is set a little after that release was made.
-export const ACTIVITY_START = '2026-11-17T00:00:00.000Z';
+export const ACTIVITY_START = '2026-11-16T05:00:00.000Z';
 
 // A question's list of visits, of answer changes and of mark changes each
 // stop here. The browser stops adding at the same number (js/activity.js).

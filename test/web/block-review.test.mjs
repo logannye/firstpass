@@ -378,6 +378,9 @@ test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 
     assert.ok(first.includes('Changed answer: A, then B'), first.slice(0, 300));
     // At least the three seconds waited, and well under a minute.
     assert.match(first, /Time open: 0:(0[3-9]|[1-5]\d)/);
+    // For a person to look at the page: BLOCK_REVIEW_SHOT names a file to
+    // save a picture of it to. Nothing is saved unless it is set.
+    if (process.env.BLOCK_REVIEW_SHOT) await page.screenshot({ path: process.env.BLOCK_REVIEW_SHOT, fullPage: true });
     assert.deepEqual(errors, []);
   } finally {
     await context.close();
