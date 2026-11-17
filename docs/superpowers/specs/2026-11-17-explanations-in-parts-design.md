@@ -146,3 +146,7 @@ A fourth batch of 20 was approved at 18:46:07 UTC as read at commit
 UTC as read at commit `b4e3831` and merged (#96); the live bank was then
 seeded at 18:59 UTC with both. The manifest holds 100, and all 100 were read
 back from the live database.
+
+A sixth batch of 20 was approved at 19:36:16 UTC as read at commit
+`8812910`, merged (#97) and seeded at 19:44 UTC. The manifest holds 120, and
+all 120 were read back from the live database.
