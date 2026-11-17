@@ -1075,9 +1075,9 @@ In the order that unblocks the most.
 - **A finished study block is kept and can be opened again**, from the end
   screen of the block, from the dashboard's recent blocks and from
   `/dashboard/blocks`: one question at a time, with the answer given and the
-  key marked on its options, and the explanation when one is approved (160 are in
+  key marked on its options, and the explanation when one is approved (180 are in
   `data/approved-explanations.json` since 2026-11-17, and the live bank was
-  seeded with them that day, the last load at 21:51 UTC). Its score is not stored;
+  seeded with them that day, the last load at 22:53 UTC). Its score is not stored;
   the page and the dashboard count it again from the stored answers and
   today's key. From the instant in `ACTIVITY_START`
   (`lib/exam/activity-core.ts`) the time on each question and each change of
@@ -1235,9 +1235,9 @@ back on (see "Once the vendor accounts exist").
   repeats and scores the new questions separately; choosing new
   questions first is a later piece of work.
 - A finished study block can be opened again from its end screen and from
-  the dashboard, one question at a time. One hundred and sixty questions have an approved
+  the dashboard, one question at a time. One hundred and eighty questions have an approved
   explanation since 2026-11-17. They were loaded into the live bank that
-  day in six loads (17:33, 18:12, 18:30, 18:59, 19:44 and 21:51 UTC), each load
+  day in seven loads (17:33, 18:12, 18:30, 18:59, 19:44, 21:51 and 22:53 UTC), each load
   read back from the database; the pages have not been read with one in a signed-in
   browser on the live site. Time on each question is recorded only from the instant in
   `ACTIVITY_START`; the reports built on it (pacing, answer changes,
@@ -1246,5 +1246,5 @@ back on (see "Once the vendor accounts exist").
   automated. Logan, a physician, reads the questions himself; since
   2026-11-14 that reading is his own and no batch waits for it to ship.
   Explanations can be shown after a finished block or day, and approved
-  explanation text exists for 160 of the 684 questions, all 160 in the live
+  explanation text exists for 180 of the 684 questions, all 180 in the live
   bank (2026-11-17, `docs/APPROVED_EXPLANATIONS.md`).

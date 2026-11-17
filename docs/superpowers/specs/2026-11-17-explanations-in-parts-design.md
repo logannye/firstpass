@@ -156,3 +156,7 @@ A seventh batch of 20, five of them human development, was approved at
 An eighth was approved at 21:50:41 UTC as read at commit `bb53005` and
 merged (#101); the live bank was then seeded at 21:51 UTC with both. The
 manifest holds 160, and all 160 were read back from the live database.
+
+A ninth batch of 20 was approved at 22:51:37 UTC as read at commit
+`6b6326b`, merged (#104) and seeded at 22:53 UTC. The manifest holds 180, and
+all 180 were read back from the live database.

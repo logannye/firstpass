@@ -1,9 +1,9 @@
 # Approved explanation content
 
-**Status, 2026-11-17:** 160 of the bank's 684 questions have an approved
+**Status, 2026-11-17:** 180 of the bank's 684 questions have an approved
 explanation in `data/approved-explanations.json`
-(`node tools/approved-explanations.mjs` reports `approved: 160, missing: 524`),
-in eight batches of 20, all loaded in the live bank. Each entry records Logan's name, the time of his
+(`node tools/approved-explanations.mjs` reports `approved: 180, missing: 504`),
+in nine batches of 20, all loaded in the live bank. Each entry records Logan's name, the time of his
 approval and the version he read.
 
 The first batch (approved at 17:16:56 UTC, read at commit `aaf869a`) is in
@@ -81,6 +81,16 @@ back from the database afterwards: 684 live questions, each the same as
 the bank's; 160 with a stored explanation, each with the manifest's text
 and hash; each of the 160 passes the site's own check and is shown in
 parts. Not read in a signed-in browser on the live site.
+
+The ninth batch (q420 q501 q84 q77 q184 q119 q170 q310 q267 q606 q647 q652
+q653 q548 q166 q197 q242 q476 q518 q178) was approved by Logan at 22:51:37
+UTC ("Approve all 20"), as he read it at commit `6b6326b`: 331 statements,
+268 with a page of First Aid 2026 and 63 without. On his "Merge and load"
+the live bank was seeded at 22:53 UTC, from `main` after pull request #104
+was merged. Read back from the database afterwards: 684 live questions,
+each the same as the bank's; 180 with a stored explanation, each with the
+manifest's text and hash; each of the 180 passes the site's own check and
+is shown in parts. Not read in a signed-in browser on the live site.
 `data/draft-explanations.json` is empty.
 
 The paragraph below describes the branch that first added the plumbing, when the
@@ -168,8 +178,8 @@ question generation, or batch-5 resumption belongs in this change.
 ## Explanations in parts, and drafts (2026-11-17)
 
 Design: `docs/superpowers/specs/2026-11-17-explanations-in-parts-design.md`.
-The bank is 684 questions. The first 160 explanations in parts were drafted,
-read by Logan and approved on 2026-11-17, in eight batches of 20 (see the
+The bank is 684 questions. The first 180 explanations in parts were drafted,
+read by Logan and approved on 2026-11-17, in nine batches of 20 (see the
 status at the top).
 
 An entry may carry `parts` beside its six fields:
