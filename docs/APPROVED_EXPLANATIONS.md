@@ -1,9 +1,9 @@
 # Approved explanation content
 
-**Status, 2026-11-17:** 60 of the bank's 684 questions have an approved
+**Status, 2026-11-17:** 100 of the bank's 684 questions have an approved
 explanation in `data/approved-explanations.json`
-(`node tools/approved-explanations.mjs` reports `approved: 60, missing: 624`),
-in three batches of 20, all loaded in the live bank. Each entry records Logan's name, the time of his
+(`node tools/approved-explanations.mjs` reports `approved: 100, missing: 584`),
+in five batches of 20, all loaded in the live bank. Each entry records Logan's name, the time of his
 approval and the version he read.
 
 The first batch (approved at 17:16:56 UTC, read at commit `aaf869a`) is in
@@ -36,6 +36,23 @@ merged. Read back from the database afterwards: 684 live questions, each the
 same as the bank's; 60 with a stored explanation, each with the manifest's
 text and hash; each of the 60 passes the site's own check and is shown in
 parts. Not read in a signed-in browser on the live site.
+
+The fourth batch (q324 q376 q256 q78 q81 q37 q97 q306 q168 q289 q447 q193
+q294 q669 q87 q63 q339 q173 q558 q112) was approved by Logan at 18:46:07 UTC
+("Approve all 20"), as he read it at commit `b842d58`: 207 statements, 179
+with a page of First Aid 2026 and 28 without. On his "Merge only" pull
+request #95 was merged and nothing was seeded.
+
+The fifth batch (q458 q249 q547 q465 q413 q115 q264 q268 q308 q46 q231 q195
+q240 q343 q587 q496 q198 q272 q222 q113) was approved by Logan at 18:58:46
+UTC ("Approve all 20"), as he read it at commit `b4e3831`: 271 statements,
+235 with a page of First Aid 2026 and 36 without. On his "Merge and load"
+the live bank was seeded at 18:59 UTC, from `main` after pull request #96
+was merged; that seed loaded the fourth and fifth batches together. Read
+back from the database afterwards: 684 live questions, each the same as the
+bank's; 100 with a stored explanation, each with the manifest's text and
+hash; each of the 100 passes the site's own check and is shown in parts.
+Not read in a signed-in browser on the live site.
 `data/draft-explanations.json` is empty.
 
 The paragraph below describes the branch that first added the plumbing, when the
@@ -123,8 +140,8 @@ question generation, or batch-5 resumption belongs in this change.
 ## Explanations in parts, and drafts (2026-11-17)
 
 Design: `docs/superpowers/specs/2026-11-17-explanations-in-parts-design.md`.
-The bank is 684 questions. The first 60 explanations in parts were drafted,
-read by Logan and approved on 2026-11-17, in three batches of 20 (see the
+The bank is 684 questions. The first 100 explanations in parts were drafted,
+read by Logan and approved on 2026-11-17, in five batches of 20 (see the
 status at the top).
 
 An entry may carry `parts` beside its six fields:
