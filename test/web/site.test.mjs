@@ -17,6 +17,11 @@ const visible = (html) => html
   .replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ')
   .replace(/<[^>]+>/g, ' ');
 
+// The pages written to be found (lib/site/guides.ts), and the page that says
+// what firstpass is.
+const { GUIDES } = await import('../../lib/site/guides.ts');
+const GUIDE_PATHS = Object.values(GUIDES).map((guide) => guide.path);
+
 const EXAM_MARKUP = /InfoPanelFrameID|ITSStemText|STEP1_QUESTIONS|ITSMCOptionMarker/;
 // Where a redirect points, without the host: the server names itself
 // "localhost" in a Location header whatever address it was asked on.
@@ -25,7 +30,7 @@ const landsOn = (res) => {
   return to.pathname + to.search;
 };
 
-for (const path of ['/', '/step-1-exam-screen', '/step-1-test-day', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
+for (const path of ['/', ...GUIDE_PATHS, '/about', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
   test(`${path} is public, carries no exam markup, and does not call the product unfinished`, async () => {
     const res = await fetch(BASE + path, { redirect: 'manual' });
     assert.equal(res.status, 200);
@@ -38,7 +43,7 @@ for (const path of ['/', '/step-1-exam-screen', '/step-1-test-day', '/login', '/
 
 // The bank grows with every release. Its size on a page is a number a
 // visitor compares with other products, and a number that goes stale.
-for (const path of ['/', '/step-1-exam-screen', '/step-1-test-day', '/login', '/signup', '/forgot-password', '/credits']) {
+for (const path of ['/', ...GUIDE_PATHS, '/about', '/login', '/signup', '/forgot-password', '/credits']) {
   test(`${path} does not print the size of the bank`, async () => {
     const html = await (await fetch(BASE + path)).text();
     const text = visible(html);
@@ -48,10 +53,10 @@ for (const path of ['/', '/step-1-exam-screen', '/step-1-test-day', '/login', '/
   });
 }
 
-// The two pages written to be found in a search (lib/site/guides.ts). What a
+// The pages written to be found in a search (lib/site/guides.ts). What a
 // results page shows of each has to fit it, and each ends at the sample block
 // and at account creation. test/unit/guides.test.mjs holds their sources.
-for (const path of ['/step-1-exam-screen', '/step-1-test-day']) {
+for (const path of GUIDE_PATHS) {
   test(`${path} fits a search result, and ends at the sample block and at account creation`, async () => {
     const html = await (await fetch(BASE + path)).text();
     const title = (html.match(/<title>([^<]*)<\/title>/) ?? [])[1] ?? '';
@@ -84,9 +89,10 @@ for (const path of ['/step-1-exam-screen', '/step-1-test-day']) {
     const links = [...main.matchAll(/<a [^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)]
       .map((m) => [m[1], visible(m[2]).trim()]);
     assert.deepEqual(links.slice(-2), [['/sample', 'Try a sample block'], ['/signup', 'Create account']]);
-    // The other guide is one click away.
-    const other = path === '/step-1-exam-screen' ? '/step-1-test-day' : '/step-1-exam-screen';
-    assert.ok(links.some(([href]) => href.split('#')[0] === other), `${path} does not link to ${other}`);
+    // Another guide is one click away, from the page's own words and not
+    // only from the footer.
+    const others = GUIDE_PATHS.filter((other) => other !== path);
+    assert.ok(links.some(([href]) => others.includes(href.split('#')[0])), `${path} links to no other guide`);
   });
 }
 
@@ -95,6 +101,11 @@ test('the landing page links to both guides from the sections they belong to', a
   const section = (id) => (html.match(new RegExp(`<section id="${id}"[\\s\\S]*?</section>`)) ?? [''])[0];
   assert.match(section('exam-screen'), /href="\/step-1-exam-screen"/);
   assert.match(section('exam-day'), /href="\/step-1-test-day"/);
+  assert.match(section('exam-day'), /href="\/step-1-2026-changes"/);
+  assert.match(section('exam-day'), /href="\/step-1-practice-exam"/);
+  // And every public page's footer leads to all of them and to /about.
+  const footer = (html.match(/<footer[\s\S]*<\/footer>/) ?? [''])[0];
+  for (const path of [...GUIDE_PATHS, '/about']) assert.ok(footer.includes(`href="${path}"`), `the footer does not link to ${path}`);
 });
 
 test('an address the site does not have gets the site\'s own page, not the framework\'s', async () => {
@@ -146,7 +157,7 @@ test('the landing page header is the name and Sign in', async () => {
 });
 
 test('the sign-up form and every public page link to the privacy policy and the terms', async () => {
-  for (const path of ['/', '/step-1-exam-screen', '/step-1-test-day', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
+  for (const path of ['/', ...GUIDE_PATHS, '/about', '/login', '/signup', '/forgot-password', '/privacy', '/terms', '/credits']) {
     const html = await (await fetch(BASE + path)).text();
     assert.match(html, /href="\/privacy"/, `${path} does not link to /privacy`);
     assert.match(html, /href="\/terms"/, `${path} does not link to /terms`);

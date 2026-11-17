@@ -367,3 +367,14 @@ test('the rehearsal guide states the day firstpass runs, and names what each kin
   // And the guide that says what changed sends its reader here.
   assert.ok(copy(pageFile(GUIDES.changes2026)).includes('GUIDES.fullRehearsal.path'));
 });
+
+// The frame's styles start from a reset that takes the numbers and the
+// indent off every list (app/globals.css). The rehearsal guide's steps are a
+// numbered list, so the frame has to give a numbered list its numbers back,
+// as it does the bullets of a plain one.
+test('a numbered list in a guide is drawn with its numbers', () => {
+  assert.match(read(pageFile(GUIDES.fullRehearsal)), /<ol>/, 'the rehearsal guide no longer has numbered steps');
+  const css = read('app/globals.css');
+  assert.match(css, /\.legal ol \{[^}]*list-style: decimal;[^}]*padding-left:/);
+  assert.match(css, /\.legal p, \.legal ul, \.legal ol \{ margin-top: 1rem; max-width: 54ch; \}/);
+});

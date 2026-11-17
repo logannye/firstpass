@@ -1026,7 +1026,28 @@ In the order that unblocks the most.
       not need naming; the call is Logan's.
 - [ ] **L+C · Google Search Console and Bing Webmaster Tools.** Logan adds
       the property from his account; Claude places the verification record
-      and submits the sitemap.
+      and submits the sitemap. Until this is done neither index has been
+      told the site exists: on November 16 a search for the domain returned
+      no page of it. An assistant that answers from Google's or Bing's
+      index cannot name a site that is in neither, so this comes before
+      everything else under "Search" in `docs/POSITIONING.md`.
+- [ ] **L+C · Tell Bing's index which pages exist (IndexNow).** Once the
+      release that serves the key file is live, `npm run indexnow` shows
+      what would be sent and `npm run indexnow -- --send` sends the
+      sitemap's addresses and the site's public key to `api.indexnow.org`.
+      It reaches Bing and the engines that share the protocol, not Google.
+      It is a message to an outside service, so Claude sends it on Logan's
+      yes, and again after a release that adds or changes a public page.
+- [ ] **L · Be mentioned where students read.** A post, as the maker and
+      saying so, in the Step 1 and medical school communities on Reddit and
+      on Student Doctor Network; a short screen recording on YouTube; a
+      request to be listed in medical school library guides and student-run
+      lists of Step 1 resources. How often other people name a product is
+      what most decides whether an assistant names it, and no page of the
+      site can do that. `docs/POSITIONING.md`, "Social" and "AI assistants".
+- [ ] **L+C · The first monthly check of what assistants say** (the ten
+      questions under "AI assistants" in `docs/POSITIONING.md`), once the
+      site is indexed. It is the baseline the later months are read against.
 
 ## The day itself
 
