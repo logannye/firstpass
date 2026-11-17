@@ -40,7 +40,7 @@ const COPY_FILES = [
 // read the same way: by someone who has never heard of firstpass.
 const WORD_FILES = [
   ...COPY_FILES.filter((f) => f !== 'lib/site/guides.ts'),
-  'app/about/page.tsx', 'lib/site/about.ts',
+  'app/about/page.tsx', 'lib/site/about.ts', 'lib/site/llms.ts',
 ];
 
 test('each guide has a plain address, a title and a description that fit a results page', () => {
