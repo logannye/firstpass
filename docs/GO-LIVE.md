@@ -1072,9 +1072,11 @@ In the order that unblocks the most.
 
 ## Still true and still open
 
-- **A finished study block is kept and can be opened again**, from the
-  dashboard's recent blocks and from `/dashboard/blocks`: each question with
-  the answer given, the key and the explanation. Its score is not stored;
+- **A finished study block is kept and can be opened again**, from the end
+  screen of the block, from the dashboard's recent blocks and from
+  `/dashboard/blocks`: one question at a time, with the answer given and the
+  key marked on its options, and the explanation when one is approved (none
+  is in `data/approved-explanations.json` today). Its score is not stored;
   the page and the dashboard count it again from the stored answers and
   today's key. From the instant in `ACTIVITY_START`
   (`lib/exam/activity-core.ts`) the time on each question and each change of
@@ -1231,8 +1233,9 @@ back on (see "Once the vendor accounts exist").
   repeated 177 of its 280 questions on average. The report counts the
   repeats and scores the new questions separately; choosing new
   questions first is a later piece of work.
-- A finished study block can be opened again from the dashboard, question
-  by question. Time on each question is recorded only from the instant in
+- A finished study block can be opened again from its end screen and from
+  the dashboard, one question at a time. No question has an explanation
+  yet. Time on each question is recorded only from the instant in
   `ACTIVITY_START`; the reports built on it (pacing, answer changes,
   stamina) are a later piece of work.
 - The bank is a little more than one exam day. Its blind readers are

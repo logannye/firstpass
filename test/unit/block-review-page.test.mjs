@@ -70,8 +70,11 @@ const edges = (world) => ({
 // The block's page, in a world where `user` is signed in and the loader
 // gives `review`.
 function blockPage(world) {
-  const { default: Page } = loadTypeScript(new URL('../../app/dashboard/blocks/[id]/page.tsx', import.meta.url), {
+  const { default: Page, generateMetadata } = loadTypeScript(new URL('../../app/dashboard/blocks/[id]/page.tsx', import.meta.url), {
     ...edges(world),
+    // React's cache() makes one read serve the title and the page of one
+    // request. Here each is asked for alone, so it is the function itself.
+    react: { cache: (fn) => fn },
     '@/lib/exam/block-review': { loadBlockReview: async (db, userId, blockId) => {
       world.asked.push({ userId, blockId });
       return world.review;
@@ -81,9 +84,12 @@ function blockPage(world) {
     // The arrow keys: what they are given is kept, to be read back.
     './ReviewKeys': { ReviewKeys: (props) => { world.keys = props; return null; } },
   });
-  return async (searchParams = {}) => renderToStaticMarkup(await Page({
-    params: Promise.resolve({ id: BLOCK_ID }), searchParams: Promise.resolve(searchParams),
-  }));
+  const props = (searchParams) => ({ params: Promise.resolve({ id: BLOCK_ID }), searchParams: Promise.resolve(searchParams) });
+  const render = async (searchParams = {}) => renderToStaticMarkup(await Page(props(searchParams)));
+  // What the browser's tab, its history and a screen reader's announcement
+  // of a new page are given.
+  render.metadata = async (searchParams = {}) => generateMetadata(props(searchParams));
+  return render;
 }
 const world = (over = {}) => ({ user: { id: 'owner' }, review: TIMED, reads: 0, asked: [], ...over });
 
@@ -121,6 +127,46 @@ test('a block that is not this student\'s to review is not found', async () => {
   const w = world({ review: null });
   await assert.rejects(blockPage(w)(), /not found/);
   assert.deepEqual(w.asked, [{ userId: 'owner', blockId: BLOCK_ID }]);
+});
+
+// The page changes its question without changing its address's path, so the
+// browser is told which question it is: the title is what a tab and the
+// history show, and it is what a screen reader is read when a link is
+// followed. A title that never changed left Next and Previous silent.
+test('the title names the question on the page, and only a question that is on it', async () => {
+  const page = blockPage(world());
+  assert.equal((await page.metadata()).title, 'Question 1 of 3 · Study block');
+  assert.equal((await page.metadata({ q: '3' })).title, 'Question 3 of 3 · Study block');
+  assert.equal((await page.metadata({ show: 'wrong' })).title, 'Question 2 of 3 · Study block');
+  // The address names a question the block has not: the one shown is named.
+  assert.equal((await page.metadata({ q: '9' })).title, 'Question 1 of 3 · Study block');
+  assert.equal((await page.metadata({ show: 'marked', q: '9' })).title, 'Question 2 of 3 · Study block');
+  // No question is on the page.
+  assert.equal((await blockPage(world({ review: { ...TIMED, questions: [] } })).metadata()).title, 'Study block');
+  // Nobody's block, or nobody signed in: the page itself says so, the title
+  // gives nothing away and asks the database nothing more.
+  assert.equal((await blockPage(world({ review: null })).metadata()).title, 'Study block');
+  const signedOut = world({ user: null });
+  assert.equal((await blockPage(signedOut).metadata()).title, 'Study block');
+  assert.equal(signedOut.reads, 0);
+  for (const metadata of [await page.metadata(), await blockPage(world({ review: null })).metadata()]) {
+    assert.deepEqual(metadata.robots, { index: false, follow: false });
+  }
+});
+
+// A link to a question lands on the question, not on the top of the page: on
+// a phone the rail of a long block is taller than the screen, and every Next
+// would otherwise begin with a scroll past it.
+test('a link to a question lands on the question; a link to a filter lands on the top of the page', async () => {
+  const w = world();
+  const html = await blockPage(w)({ q: '2' });
+  assert.match(html, /<article id="question"/);
+  for (const a of [...linksOf(navOf(html, 'Questions of this block')), ...linksOf(navOf(html, 'Previous and next question'))]) {
+    assert.match(a.href, /#question$/, a.href);
+  }
+  assert.match(w.keys.previous, /#question$/);
+  assert.match(w.keys.next, /#question$/);
+  for (const a of linksOf(navOf(html, 'Questions shown'))) assert.doesNotMatch(a.href, /#/, a.href);
 });
 
 test('the page shows one question, whole: its stem, its options, what happened and its explanation', async () => {
@@ -200,7 +246,7 @@ test('the question names its system and its disciplines, and one that has neithe
 test('the rail lists every question with its result, and names the one on the page', async () => {
   const page = blockPage(world());
   const rail = linksOf(navOf(await page(), 'Questions of this block'));
-  assert.deepEqual(rail.map((a) => a.href), [at(BLOCK_ID, '?q=1'), at(BLOCK_ID, '?q=2'), at(BLOCK_ID, '?q=3')]);
+  assert.deepEqual(rail.map((a) => a.href), [at(BLOCK_ID, '?q=1#question'), at(BLOCK_ID, '?q=2#question'), at(BLOCK_ID, '?q=3#question')]);
   assert.deepEqual(rail.map((a) => a.label),
     ['Question 1: correct', 'Question 2: incorrect, marked', 'Question 3: not answered']);
   assert.deepEqual(rail.map((a) => a.current), ['true', null, null]);
@@ -215,21 +261,21 @@ test('under a filter, Previous and Next walk the filter, and a question outside 
   assert.match(wrong, /<h2[^>]*>Question 2 of 3<\/h2>/, 'the first incorrect question');
   // The rail keeps every question. The one outside the filter leaves it.
   assert.deepEqual(linksOf(navOf(wrong, 'Questions of this block')).map((a) => a.href),
-    [at(BLOCK_ID, '?q=1'), at(BLOCK_ID, '?show=wrong&q=2'), at(BLOCK_ID, '?show=wrong&q=3')]);
+    [at(BLOCK_ID, '?q=1#question'), at(BLOCK_ID, '?show=wrong&q=2#question'), at(BLOCK_ID, '?show=wrong&q=3#question')]);
   assert.deepEqual(linksOf(navOf(wrong, 'Previous and next question')),
-    [{ href: at(BLOCK_ID, '?show=wrong&q=3'), label: undefined, current: null, text: 'Next: question 3' }]);
-  assert.deepEqual(w.keys, { previous: null, next: at(BLOCK_ID, '?show=wrong&q=3') });
+    [{ href: at(BLOCK_ID, '?show=wrong&q=3#question'), label: undefined, current: null, text: 'Next: question 3' }]);
+  assert.deepEqual(w.keys, { previous: null, next: at(BLOCK_ID, '?show=wrong&q=3#question') });
 
   const last = await page({ show: 'wrong', q: '3' });
   assert.deepEqual(linksOf(navOf(last, 'Previous and next question')),
-    [{ href: at(BLOCK_ID, '?show=wrong&q=2'), label: undefined, current: null, text: 'Previous: question 2' }]);
-  assert.deepEqual(w.keys, { previous: at(BLOCK_ID, '?show=wrong&q=2'), next: null });
+    [{ href: at(BLOCK_ID, '?show=wrong&q=2#question'), label: undefined, current: null, text: 'Previous: question 2' }]);
+  assert.deepEqual(w.keys, { previous: at(BLOCK_ID, '?show=wrong&q=2#question'), next: null });
 
   // Every question: 2 lies between 1 and 3.
   const middle = await page({ q: '2' });
   assert.deepEqual(linksOf(navOf(middle, 'Previous and next question')).map((a) => [a.href, a.text]),
-    [[at(BLOCK_ID, '?q=1'), 'Previous: question 1'], [at(BLOCK_ID, '?q=3'), 'Next: question 3']]);
-  assert.deepEqual(w.keys, { previous: at(BLOCK_ID, '?q=1'), next: at(BLOCK_ID, '?q=3') });
+    [[at(BLOCK_ID, '?q=1#question'), 'Previous: question 1'], [at(BLOCK_ID, '?q=3#question'), 'Next: question 3']]);
+  assert.deepEqual(w.keys, { previous: at(BLOCK_ID, '?q=1#question'), next: at(BLOCK_ID, '?q=3#question') });
 
   // Question 1 is not incorrect: it is shown, and the filter in force is All.
   const outside = await page({ show: 'wrong', q: '1' });
@@ -269,7 +315,7 @@ test('a filter with no question says so, and the rail still lists the block', as
   assert.ok(html.includes('No questions here.'));
   assert.doesNotMatch(html, /<article|<h2/);
   assert.deepEqual(linksOf(navOf(html, 'Questions of this block')).map((a) => [a.href, a.current]),
-    [[at(BLOCK_ID, '?q=1'), null], [at(BLOCK_ID, '?q=2'), null], [at(BLOCK_ID, '?q=3'), null]]);
+    [[at(BLOCK_ID, '?q=1#question'), null], [at(BLOCK_ID, '?q=2#question'), null], [at(BLOCK_ID, '?q=3#question'), null]]);
   assert.deepEqual(w.keys, { previous: null, next: null });
 });
 

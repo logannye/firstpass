@@ -38,6 +38,7 @@ test('ending an Exam block during a running day never reads or returns keys or e
     'next/server':{NextResponse:Response},'@/lib/supabase/server':{createClient:async()=>({auth:{getUser:async()=>({data:{user:{id:'owner'}}})}})},
     '@/lib/exam/db':{serviceClient:()=>db},'@/lib/exam/session':{examSessionSnapshot:()=>({phase:'break'})},
     '@/lib/exam/explanations':{approvedExplanation:()=>{throw Error('must not read explanation');}},
+    '@/lib/exam/report-core':{REPORTS_START:'2026-11-13T00:00:00.000Z'},
   });
   const response=await POST(new Request('http://local.test/end',{method:'POST',body:'{}'}),{params:Promise.resolve({id})});
   assert.equal(response.status,200);assert.equal(privateReads,0);

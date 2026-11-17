@@ -36,14 +36,19 @@ batches.
 
 ### The end screen (the exam's own code, Study Mode only)
 
-- Under the score, a link drawn as the exam's button: **"Review this block"**,
-  to `/dashboard/blocks/<id>`.
+- Under the score and above the key, a link drawn as the exam's button:
+  **"Review this block"**, to `/dashboard/blocks/<id>`, with "Return to Start
+  Screen" beside it. (Changed in review: the button used to sit under the
+  key, it takes the keyboard, and the browser scrolled to it, which put the
+  score and the link out of sight on a block of twenty or more.)
 - Each question number in the answer key is a link to that question on the
   review page (`?q=N`).
 - Both appear only when the server graded the block (there is a key on the
   screen). The sample has no block on the server and gets neither. Exam Mode
   ends a block without a key and is unchanged.
-- "Return to Start Screen" stays where it is and keeps the keyboard.
+- "Return to Start Screen" keeps the keyboard.
+- A block the review page will not show (begun before `REPORTS_START`) gets
+  no link.
 
 ### The review page
 
@@ -61,7 +66,12 @@ One question at a time, shown open.
   ("Your answer", "Correct answer") and not by colour alone.
 - **What happened**: time open, the answers it went through, marked. The
   question's system and disciplines are named, from the bank's own labels.
-- **Previous and Next**, as links, and the left and right arrow keys.
+- **Previous and Next**, as links, and the left and right arrow keys. A link
+  to a question lands on the question (`#question`), not on the top of the
+  page. The rail's links are not fetched ahead of time.
+- **The title** names the question on the page ("Question 4 of 10 · Study
+  block"), so a tab, the history and a screen reader are told when it
+  changes.
 - **The explanation**, when an approved one exists, under the options. While
   no question of a block has one, the page says nothing about explanations;
   once any does, a question without one says so.
@@ -95,3 +105,5 @@ One question at a time, shown open.
 - The correct answer is marked in the site's blue and a wrong answer in its
   red. The site has no green.
 - A block with no explanations says nothing about them.
+- "Return to Start Screen" moved from under the answer key to under the
+  score, beside "Review this block".

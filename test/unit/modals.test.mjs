@@ -220,7 +220,7 @@ const REVIEW = '/dashboard/blocks/00000000-0000-4000-8000-0000000000b1';
 test('a graded block links to its review, by the address the server gave', () => {
   assert.equal(modals.reviewAddress({ review: REVIEW }), REVIEW);
   assert.equal(modals.reviewLinkMarkup(REVIEW),
-    `<p class="reviewBlockLine"><a id="reviewBlock" class="reviewBlock" href="${REVIEW}">Review this block</a></p>`);
+    `<a id="reviewBlock" class="reviewBlock" href="${REVIEW}">Review this block</a>`);
 });
 
 test('anything that is not the address of a block review is no address, and no link', () => {

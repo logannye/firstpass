@@ -2,13 +2,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { questionHash, approvedExplanation } from '../../lib/exam/explanations.ts';
+import { REPORTS_START } from '../../lib/exam/report-core.ts';
 
 const blockId = '00000000-0000-4000-8000-000000000001';
 const item = (id) => ({ id, stem: 'Fixture stem', answer: 'B', options: [{ label: 'A', text: 'First' }, { label: 'B', text: 'Second' }] });
 
 function setup() {
   const state = {
-    block: { id: blockId, item_ids: ['q1', 'q2'], status: 'active', mode: 'study' },
+    block: { id: blockId, item_ids: ['q1', 'q2'], status: 'active', mode: 'study', started_at: '2026-11-16T12:00:00.000Z' },
     items: { data: [item('q1'), item('q2')], error: null },
     responses: { data: [{ item_id: 'q1', chosen: 'B' }], error: null },
     finalizations: 0,
@@ -37,6 +38,7 @@ function setup() {
     '@/lib/exam/db': { serviceClient: () => db },
     '@/lib/exam/session': {},
     '@/lib/exam/explanations': { approvedExplanation },
+    '@/lib/exam/report-core': { REPORTS_START },
   });
   const end = () => POST(new Request('http://local.test/end', {
     method: 'POST', body: JSON.stringify({ responses: [] }),
@@ -113,4 +115,24 @@ test('a graded Study block says where it is reviewed, and an ungraded one does n
   assert.equal(failed.status, 503);
   assert.equal((await failed.json()).review, undefined);
   assert.equal(state.block.status, 'ended');
+});
+
+// The review page shows no block begun before reports began (the dashboard's
+// rule 10, lib/exam/block-review.ts). A study block left open since before
+// then can still be finished today, and a link from its end screen would lead
+// to "no such page". So it gets none.
+test('a block the review page will not show is given no review address', async () => {
+  for (const [startedAt, review] of [
+    ['2026-11-12T23:59:59.999Z', undefined],
+    [REPORTS_START, `/dashboard/blocks/${blockId}`],
+    [undefined, undefined],
+  ]) {
+    const { state, end } = setup();
+    state.block.started_at = startedAt;
+    const response = await end();
+    assert.equal(response.status, 200, String(startedAt));
+    const body = await response.json();
+    assert.equal(body.review, review, String(startedAt));
+    assert.deepEqual(body.score, { right: 1, total: 2 }, 'the block is graded either way');
+  }
 });

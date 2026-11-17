@@ -351,6 +351,75 @@ test('the dashboard and the list link the finished block, and only it', { skip }
 
 // The only test that runs the whole chain: the exam screen makes a record,
 // the request carries it, the database keeps it, and the page shows it.
+// A phone, and a small one: the rail and what is above it fill most of the
+// screen, so a link that landed on the top of the page would begin every
+// question with a scroll. And the page keeps its path while its question
+// changes, so its title is what says that it changed.
+test('on a phone, Next and the rail land on their question, and the tab names it', { skip, timeout: 60_000 }, async () => {
+  const context = await browser.newContext({ viewport: { width: 375, height: 667 } });
+  await context.addCookies(fixture.ownerCookie.split('; ').map((pair) => {
+    const at = pair.indexOf('=');
+    return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
+  }));
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(String(error)));
+  const id = fixture.finished.id;
+  const headingTop = () => page.evaluate(() => Math.round(document.querySelector('main article h2').getBoundingClientRect().top));
+  try {
+    await page.goto(`${BASE}/dashboard/blocks/${id}`);
+    assert.equal(await page.title(), 'Question 1 of 10 · Study block | firstpass');
+    await page.click('main nav[aria-label="Previous and next question"] a');
+    await page.waitForURL(`${BASE}/dashboard/blocks/${id}?q=2#question`);
+    await page.waitForFunction(() => document.querySelector('main article h2')?.textContent === 'Question 2 of 10');
+    await page.waitForFunction(() => document.title === 'Question 2 of 10 · Study block | firstpass');
+    await page.waitForTimeout(500);
+    const top = await headingTop();
+    assert.ok(top >= 0 && top <= 80, `question 2's heading is ${top}px from the top of the screen`);
+
+    // The rail lands on its question too.
+    await page.click('main nav[aria-label="Questions of this block"] a[aria-label^="Question 7:"]');
+    await page.waitForURL(`${BASE}/dashboard/blocks/${id}?q=7#question`);
+    await page.waitForFunction(() => document.querySelector('main article h2')?.textContent === 'Question 7 of 10');
+    await page.waitForTimeout(500);
+    const railTop = await headingTop();
+    assert.ok(railTop >= 0 && railTop <= 80, `question 7's heading is ${railTop}px from the top of the screen`);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, 'the page scrolls sideways');
+    assert.deepEqual(errors, []);
+  } finally {
+    await context.close();
+  }
+});
+
+// A link in view is fetched ahead of time, and each such request is a
+// request to the server with a sign-in check in front of it. The rail has a
+// link for every question of the block and is in view the whole time: a block
+// of forty would ask forty times for each question read. Next is the one a
+// reader takes, and it alone is fetched ahead.
+test('the page fetches its next question ahead of time, and no other question', { skip, timeout: 60_000 }, async () => {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 1024 } });
+  await context.addCookies(fixture.ownerCookie.split('; ').map((pair) => {
+    const at = pair.indexOf('=');
+    return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
+  }));
+  const page = await context.newPage();
+  const ahead = [];
+  page.on('request', (request) => {
+    const url = new URL(request.url());
+    if (url.pathname.startsWith('/dashboard/blocks/') && url.searchParams.has('_rsc')) ahead.push(url.searchParams.get('q'));
+  });
+  try {
+    await page.goto(`${BASE}/dashboard/blocks/${fixture.finished.id}?q=4`);
+    await page.waitForSelector('main nav[aria-label="Questions of this block"] a[aria-current="true"]');
+    // The rail, and Next under the question, are both on the screen.
+    await page.waitForTimeout(2500);
+    const questions = [...new Set(ahead.filter((q) => q !== null))].sort();
+    assert.deepEqual(questions, ['3', '5'], `fetched ahead: questions ${ahead.join(', ')}`);
+  } finally {
+    await context.close();
+  }
+});
+
 test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 }, async () => {
   // One study block can be open at a time, and the exam screen would resume
   // the one this file wrote.
@@ -439,17 +508,17 @@ test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 
 
     // The right arrow is Next and the left arrow is Previous.
     await page.keyboard.press('ArrowRight');
-    await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}?q=2`);
+    await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}?q=2#question`);
     await page.waitForFunction(() => document.querySelector('main article h2')?.textContent === 'Question 2 of 10');
     assert.equal(await page.getAttribute('main nav[aria-label="Questions of this block"] a[aria-current="true"]', 'aria-label'),
       'Question 2: not answered');
     await page.keyboard.press('ArrowLeft');
-    await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}?q=1`);
+    await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}?q=1#question`);
     await page.waitForFunction(() => document.querySelector('main article h2')?.textContent === 'Question 1 of 10');
     // With a modifier the key is the browser's: nothing moves.
     await page.keyboard.press('Shift+ArrowRight');
     await page.waitForTimeout(300);
-    assert.equal(page.url(), `${BASE}/dashboard/blocks/${blockId}?q=1`);
+    assert.equal(page.url(), `${BASE}/dashboard/blocks/${blockId}?q=1#question`);
 
     // The dashboard still leads to the same page.
     await page.goto(`${BASE}/dashboard`);

@@ -661,11 +661,15 @@ html.white-on-black #timeWarning .closeButton svg { fill: #fff; }
 .answerKey .keyWrong td:last-child { font-weight: bold; }
 html.white-on-black .answerKey th, html.white-on-black .answerKey td { border-bottom-color: #fff; }
 
-/* "Review this block", under the score (js/modals.js's reviewLinkMarkup()):
-   the way from a finished Study Mode block to its review page. A link, drawn
-   as the screen's own button because it is the next thing to do. Like the
-   panel, it has no counterpart in the driver. */
-.reviewBlockLine { margin: 18px 0 0; }
+/* The two ways on from a finished block, side by side under the score and
+   above the key (js/modals.js's endBlock() says why above). "Review this
+   block" (reviewLinkMarkup()) is the way from a finished Study Mode block to
+   its review page: a link, drawn as the screen's own button because it is the
+   next thing to do. Like the panel, neither has a counterpart in the driver. */
+.blockEndedActions {
+  margin: 18px 0 0; display: flex; flex-wrap: wrap;
+  justify-content: center; align-items: center; gap: 12px;
+}
 a.reviewBlock {
   display: inline-block; text-decoration: none;
   font: bold 10pt var(--font-button); color: #fff;

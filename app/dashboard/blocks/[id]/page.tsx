@@ -1,3 +1,4 @@
+import { cache } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
@@ -27,8 +28,42 @@ import { ReviewKeys } from './ReviewKeys';
 //
 // Design: docs/superpowers/specs/2026-11-16-block-review-study-page-design.md.
 
-export const metadata: Metadata = { title: 'Study block', robots: { index: false, follow: false } };
 export const dynamic = 'force-dynamic';
+
+type Props = {
+  params: Promise<{ id: string }>;
+  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
+};
+
+// The block, read once for a request: the title and the page both need it,
+// and React's cache() gives the second asker the first one's answer. `user`
+// is null with nobody signed in, and then nothing else is read.
+const load = cache(async (id: string): Promise<{ user: boolean; review: BlockReview | null }> => {
+  const auth = await createClient();
+  const { data } = await auth.auth.getUser();
+  if (!data.user) return { user: false, review: null };
+  return { user: true, review: await loadBlockReview(serviceClient(), data.user.id, id) };
+});
+
+// The title names the question on the page. The page changes its question
+// without leaving its address's path, and the title is what tells a tab, the
+// history and a screen reader (which is read the new title when a link is
+// followed) that it did.
+export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
+  const { id } = await params;
+  const { show, q } = await searchParams;
+  const { review } = await load(id);
+  const current = review ? viewOf(review, show, q).current : null;
+  return {
+    title: current ? `Question ${current.number} of ${review!.questions.length} · Study block` : 'Study block',
+    robots: { index: false, follow: false },
+  };
+}
+
+// Where a link to a question lands: on the question, not on the top of the
+// page. On a phone the rail of a long block is taller than the screen.
+const QUESTION = 'question';
+const toQuestion = (id: string, filter: ReviewFilter, number: number) => `${reviewHref(id, filter, number)}#${QUESTION}`;
 
 const NAMES: Record<ReviewFilter, string> = {
   all: 'All',
@@ -59,7 +94,12 @@ function Rail({ id, review, filter, shown, current }: {
               <Link
                 // A question outside the filter is still a question of the
                 // block: choosing it leaves the filter.
-                href={reviewHref(id, within ? filter : 'all', q.number)}
+                href={toQuestion(id, within ? filter : 'all', q.number)}
+                // Not fetched ahead of time. A link in view is, by default,
+                // and the rail is in view the whole time: forty questions
+                // would be forty requests, each with a sign-in check, for
+                // every question read. Next and Previous are fetched ahead.
+                prefetch={false}
                 aria-label={`Question ${q.number}: ${resultOf(q).toLowerCase()}${q.marked ? ', marked' : ''}`}
                 aria-current={here ? 'true' : undefined}
                 className={`flex items-center gap-2 rounded px-2 py-1 tabular-nums hover:bg-mist ${
@@ -87,7 +127,7 @@ function Question({ q, of, explained }: { q: BlockQuestion; of: number; explaine
   const disciplines = q.disciplines.map((key) => LABELS.disciplines[key]).filter(Boolean).join(', ');
   const about = [q.system ? LABELS.systems[q.system] : null, disciplines].filter(Boolean).join(' · ');
   return (
-    <article aria-labelledby="question-title" className="min-w-0 break-words">
+    <article id={QUESTION} aria-labelledby="question-title" className="min-w-0 scroll-mt-6 break-words">
       <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
         <h2 id="question-title" className="font-display text-2xl text-ink">{`Question ${q.number} of ${of}`}</h2>
         <span className={`text-sm font-semibold ${q.chosen !== null && !q.correct ? 'text-alert' : 'text-ink'}`}>{resultOf(q)}</span>
@@ -162,25 +202,17 @@ function Question({ q, of, explained }: { q: BlockQuestion; of: number; explaine
   );
 }
 
-export default async function StudyBlockPage({
-  params,
-  searchParams,
-}: {
-  params: Promise<{ id: string }>;
-  searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
-}) {
+export default async function StudyBlockPage({ params, searchParams }: Props) {
   const { id } = await params;
   const { show, q } = await searchParams;
-  const auth = await createClient();
-  const { data } = await auth.auth.getUser();
-  if (!data.user) redirect('/login');
-  const review = await loadBlockReview(serviceClient(), data.user.id, id);
+  const { user, review } = await load(id);
+  if (!user) redirect('/login');
   if (!review) notFound();
 
   const view = viewOf(review, show, q);
   const percent = percentOf(review.correct, review.given);
-  const previous = view.previous ? reviewHref(id, view.filter, view.previous.number) : null;
-  const next = view.next ? reviewHref(id, view.filter, view.next.number) : null;
+  const previous = view.previous ? toQuestion(id, view.filter, view.previous.number) : null;
+  const next = view.next ? toQuestion(id, view.filter, view.next.number) : null;
 
   return (
     <div className="min-h-dvh">
