@@ -236,9 +236,9 @@ Cells no integer can satisfy, by size (computed in
 `planStudyBlock()` in `js/blockplan.js` builds a Study Mode block from the
 684-item bank **and from the blocks that student has already been given**
 (`lib/exam/history.ts` reads them; every block counts, of either mode and
-whatever became of it. That is the dashboard's rule for "New to you", except
-that the dashboard counts blocks from 2026-11-13 on and the planner counts
-them all). Nothing is stored: the plan is a function of the bank and the
+whatever became of it. That is the dashboard's rule for when a question has
+been met, except that the dashboard counts blocks from 2026-11-13 on and the
+planner counts them all). Nothing is stored: the plan is a function of the bank and the
 history.
 
 1. **Seats.** Every system gets the whole part of its exact share of the

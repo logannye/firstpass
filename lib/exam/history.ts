@@ -4,7 +4,8 @@
 //
 // Every block counts, of either mode and whatever became of it: a question
 // has been met once it has been put in front of the student, answered or not.
-// That is the dashboard's rule for "New to you" (lib/exam/progress-core.ts),
+// That is the dashboard's rule for when a question has been met
+// (lib/exam/progress-core.ts),
 // with one difference: the dashboard reads blocks from REPORTS_START on
 // (2026-11-13), and this reads them all.
 //

@@ -15,7 +15,7 @@ const { HowYouAreDoing } = loadTypeScript(new URL('../../app/dashboard/Progress.
   '@/lib/exam/report-labels': { LABELS: {} },
   '@/lib/exam/report-words': { tallyWords: () => '0 of 0' },
 });
-const progress = { started: true, allTime: { given: 0 }, last7Days: { given: 0 }, newToYou: 1, weeks: [] };
+const progress = { started: true, allTime: { given: 0 }, last7Days: { given: 0 }, weeks: [] };
 function render(more) {
   const examDays = { more, days: Array.from({ length: 12 }, (_, i) => ({ kind: 'empty', id: String(i), opened: 0 })) };
   return renderToStaticMarkup(React.createElement(HowYouAreDoing, { progress, examDays }));

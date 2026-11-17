@@ -172,10 +172,14 @@ test('each question counts once, the first time it was given, and a blank counts
   assert.doesNotMatch(fixture.text, /17 of 28/, 'the blanks were left out');
 });
 
-test('new to you leaves out every question the account has been dealt, abandoned and open blocks included', { skip }, () => {
-  // Fifty questions are in one of the account's blocks: two finished, one
-  // abandoned, one still open.
-  says(`New to you ${(fixture.live - 50).toLocaleString('en-US')} `);
+test('the dashboard prints no count from which the size of the bank can be worked out', { skip }, () => {
+  // Fifty questions are in one of the account's blocks. Neither the number of
+  // live questions nor the number the account has not met is on the page
+  // (Logan, 2026-11-17: the size of the bank is disclosed nowhere).
+  assert.doesNotMatch(fixture.text, /New to you/);
+  for (const n of [fixture.live, fixture.live - 50]) {
+    assert.doesNotMatch(fixture.text, new RegExp(`(?<![\\d,.])${n.toLocaleString('en-US')}(?![\\d,])`), `the dashboard prints ${n}`);
+  }
 });
 
 test('the abandoned block and the open block add nothing to any figure', { skip }, () => {

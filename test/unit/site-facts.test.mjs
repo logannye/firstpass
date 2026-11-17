@@ -73,6 +73,15 @@ test('no page prints how many questions or images the bank holds', () => {
   }
 });
 
+// Signed-in pages too (Logan, 2026-11-17): a count of the questions a student
+// has not met, added to the count they have, is the size of the bank.
+test('no page prints how many questions a student has not met', () => {
+  for (const file of PAGES) {
+    const src = readFileSync(join(root, file), 'utf8').replace(/^\s*\/\/.*$/gm, '');
+    assert.doesNotMatch(src, /New to you|newToYou|not been given yet|\blive\.length\b|\bbank\.length\b/, file);
+  }
+});
+
 test('the root layout and a not-found page exist, so no visitor sees an unstyled framework page', () => {
   assert.ok(PAGES.includes('app/not-found.tsx'));
 });

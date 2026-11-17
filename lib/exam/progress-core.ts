@@ -41,7 +41,6 @@ export type Progress = {
   started: boolean;
   allTime: Tally;
   last7Days: Tally;
-  newToYou: number;
   weeks: WeekRow[];
   bySystem: SubjectRow[];
   byDiscipline: SubjectRow[];
@@ -203,7 +202,6 @@ export function buildProgress(input: {
     started: blocks.some(counts),
     allTime: tally(firsts),
     last7Days: tally(firsts.filter((o) => o.endedAt >= weekAgo)),                 // rule 5
-    newToYou: input.live.filter((q) => !met.has(q.id)).length,                    // rules 6 and 7
     weeks,
     bySystem: subjects(firsts, input.live, (q) => [q.system], input.order.systems),
     byDiscipline: subjects(firsts, input.live, (q) => q.disciplines ?? [], input.order.disciplines),
