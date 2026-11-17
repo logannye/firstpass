@@ -35,7 +35,8 @@ export const dynamic = 'force-dynamic';
 //
 // A reader who is signed in is not invited to make an account, or sold what
 // they have. The card for the plan they hold says it is theirs, with the
-// site's mark beside it: the exam's radio button, filled in (./PlanHeld.tsx).
+// site's mark beside it: the exam's radio button, filled in
+// (components/site/Wordmark.tsx). Which plan that is comes from ./PlanHeld.tsx.
 const held = 'flex items-center gap-2.5 font-semibold text-ink';
 const heldMark = 'h-[1.05rem] w-[1.05rem] shrink-0 text-chrome';
 const fold = 'group py-4';

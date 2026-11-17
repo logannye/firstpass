@@ -704,12 +704,13 @@ found" page) are drawn for whoever asks for them. A visitor is shown them as a c
 "Create account", the sign-up form. A reader who is signed in is shown that they are, and is not invited
 to sign in or to make an account again:
 
-- every header has their email and a "Dashboard" button, and every footer has "Dashboard" and "Sign out";
+- every header has a "Dashboard" button, with their email beside it from tablet width up, and every
+  footer has "Dashboard" and "Sign out";
 - the landing page's sign-up form becomes a box that says which account is signed in and leads to the
   dashboard;
 - the closing band of the landing page and of each guide leads to the dashboard;
-- the plans page says "Your current plan" on the plan they hold, and does not sell full access to a
-  reader who has it.
+- the plans page says "Your current plan" on the Free card for a reader on the free plan, and "You have
+  full access." in place of the purchase button for a reader who has it.
 
 How it works:
 
@@ -728,6 +729,11 @@ How it works:
 The pages are sent `Cache-Control: private, no-store`, so a page drawn for one reader is never kept for
 another. `test/web/signed-in.test.mjs` signs a test account in on the built site and reads every page;
 `test/unit/signed-in-*.test.mjs` hold what each page draws for each reader.
+
+A visitor is every crawler, so what a visitor is sent in those places is held to the byte:
+`test/unit/visitor-markup.test.mjs` compares it with `test/unit/fixtures/visitor-markup.json`, rendered
+from the source before the change. To change what a visitor sees there on purpose, take the fixture again
+(`node test/unit/visitor-regions.mjs > test/unit/fixtures/visitor-markup.json`) and read the diff.
 
 ## Who runs it, and where to write
 

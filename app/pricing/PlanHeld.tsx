@@ -9,8 +9,14 @@ import { currentViewer } from '@/lib/site/viewer';
 //
 // A visitor holds none, and the database is not asked. For a reader who is
 // signed in the answer is the one the dashboard and /full-access act on
-// (accessFor). This only chooses the words on a card: buying is still decided
-// by /full-access and the billing routes, which read the account again.
+// (accessFor). On the page it only chooses the words on a card: buying is
+// still decided by /full-access and the billing routes, which read the
+// account again.
+//
+// It is not a pure read. accessFor calls ensure_billing_launch_membership,
+// which makes the account's membership record, and its founding grant if it
+// is owed one, the first time it is asked. The dashboard makes the same call,
+// and asking twice changes nothing.
 //
 // If the reading fails the answer is 'unknown': the page names no plan as
 // theirs and keeps the way to buy. A page that sells must not go down because

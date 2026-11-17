@@ -9,8 +9,11 @@ import { createClient } from '@/lib/supabase/server';
 // the dashboard, the API routes), and none of them reads this.
 //
 // The session is the cookie proxy.ts has already refreshed for this request.
-// getClaims() checks the token's signature, as the proxy does; it does not
-// ask the sign-in service whether the account still exists, so an account
+// getClaims() checks the token's expiry and signature, as the proxy does.
+// The project signs tokens with an asymmetric key (ES256, read 2026-11-16),
+// so the check is made here against the published key and the sign-in
+// service is not asked on each page; if the project ever went back to a
+// shared secret, getClaims() would ask it every time. Either way an account
 // deleted within the hour can still be drawn as signed in. Its dashboard
 // turns it away (app/dashboard/page.tsx).
 export type Viewer = { id: string; email: string | null };
