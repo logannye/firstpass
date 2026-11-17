@@ -82,7 +82,9 @@ parts, with one entry for every wrong option.
 - `data/draft-explanations.json`, apart from the manifest. A draft is
   `{ id, questionHash, parts, checks }` and nothing else: any field of a
   review on it is refused. `checks` holds each statement of fact, the part it
-  is in, and the page of the book (or `null` and why).
+  is in, and the page of the book (or `null` and why). A page is the page printed
+  in the physical book, and is always shown with the book's name beside it
+  ("First Aid 2026, p. 296"), as Logan asked on 2026-11-17.
 - Nothing reads the file but `tools/draft-explanations.mjs`. It is not
   seeded, and it is not a file the site serves.
 - `node tools/draft-explanations.mjs sheet` writes one page for Logan to read

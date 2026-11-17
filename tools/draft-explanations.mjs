@@ -5,9 +5,11 @@
 //
 // A draft is the parts of one question's explanation (lib/exam/explanations.ts)
 // and, for every statement of fact in them, the page of the book it was
-// checked on. It carries no approval. `approve` moves drafts into the
-// manifest, and is given the reviewer's name, the time of the review and its
-// source: it writes none of them itself (docs/APPROVED_EXPLANATIONS.md).
+// checked on. Wherever a page is shown it is shown with the book's name
+// (the file's `citeAs`): a page number alone names no book. A draft carries
+// no approval. `approve` moves drafts into the manifest, and is given the
+// reviewer's name, the time of the review and its source: it writes none of
+// them itself (docs/APPROVED_EXPLANATIONS.md).
 //
 // Run:  node tools/draft-explanations.mjs                 check the drafts, count them
 //       node tools/draft-explanations.mjs sheet [file]    write the page the drafts are read on
@@ -48,6 +50,8 @@ function checkFault(check, parts) {
 export function validateDrafts(bank, file, manifest = { version: 1, explanations: [] }) {
   if (file?.version !== 1 || !Array.isArray(file.drafts)) throw Error('invalid file of draft explanations');
   if (!words(file.pagesOf)) throw Error('the file of drafts does not say which book its pages are pages of (pagesOf)');
+  // A page number alone names no book: every reference is shown with this.
+  if (!words(file.citeAs)) throw Error('the file of drafts does not say what to call that book beside each page (citeAs)');
   const questions = new Map(bank.map((q) => [q.id, q]));
   const approved = new Set((manifest?.explanations ?? []).map((entry) => entry?.id));
   const drafts = new Map();
@@ -87,7 +91,7 @@ export function approveDrafts({ bank, drafts, manifest, ids, reviewedBy, reviewe
     const entry = {
       id, status: 'approved', questionHash: draft.questionHash,
       text: textOf(draft.parts, questions.get(id)), parts: draft.parts,
-      reviewedBy, reviewedAt, source, checks: draft.checks,
+      reviewedBy, reviewedAt, source, pagesOf: drafts.pagesOf, checks: draft.checks,
     };
     if (!validApproval(entry)) throw Error('an approval needs the reviewer\'s name (--reviewed-by), the UTC time of the review (--reviewed-at, as 2026-11-17T20:00:00Z) and its source (--source)');
     return entry;
@@ -126,25 +130,25 @@ function questionMarkup(q) {
   return `${stem}${figures}${headers}<ul class="options">${options}</ul>`;
 }
 
-function partMarkup(heading, text, checks) {
+function partMarkup(heading, text, checks, book) {
   const list = checks.map((check) => `<li${check.page === null ? ' class="nopage"' : ''}>${esc(check.statement)} <span class="page">`
     + (check.page === null
-      ? `No page: ${esc(check.note)}`
-      : `p. ${check.page}`)
+      ? `Not in ${esc(book)}: ${esc(check.note)}`
+      : `${esc(book)}, p. ${check.page}`)
     + `</span>${check.page !== null && check.note ? ` <span class="note">${esc(check.note)}</span>` : ''}</li>`).join('');
   return `<section class="part"><h3>${esc(heading)}</h3><p class="words">${esc(text)}</p><ul class="checks">${list}</ul></section>`;
 }
 
-function draftMarkup(q, draft) {
+function draftMarkup(q, draft, book) {
   const of = (part) => draft.checks.filter((check) => check.part === part);
   const wrong = q.options.filter((option) => option.label !== q.answer)
-    .map((option) => partMarkup(`Why ${option.label} is not correct`, draft.parts.wrong[option.label], of(`wrong.${option.label}`))).join('');
+    .map((option) => partMarkup(`Why ${option.label} is not correct`, draft.parts.wrong[option.label], of(`wrong.${option.label}`), book)).join('');
   const id = esc(q.id);
   return `<article id="${id}" data-id="${id}">
 <h2>${id} <span class="quiet">${esc(q.system ?? '')}</span></h2>
 <div class="question">${questionMarkup(q)}</div>
-${partMarkup('The point', draft.parts.point, of('point'))}
-${partMarkup(`Why ${q.answer} is correct`, draft.parts.right, of('right'))}
+${partMarkup('The point', draft.parts.point, of('point'), book)}
+${partMarkup(`Why ${q.answer} is correct`, draft.parts.right, of('right'), book)}
 ${wrong}
 <fieldset class="marks"><legend>${id}: your reading</legend>
 <label><input type="radio" name="mark-${id}" value="approve"> Approve as written</label>
@@ -204,9 +208,9 @@ try{navigator.clipboard.writeText(out.value)}catch(e){document.execCommand('copy
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Explanation drafts</title><style>${SHEET_STYLE}</style></head><body><main>
 <h1>Explanation drafts: ${ids.length} questions</h1>
-<p>Each draft is shown under its question, in the parts a student would read. Under every part are the statements of fact in it and the page of <strong>${esc(file.pagesOf)}</strong> each was checked on. ${without} of the ${checks.length} statements have no page; they are marked. Nothing here is approved, and no student sees any of it, until you have read it.</p>
+<p>Each draft is shown under its question, in the parts a student would read. Under every part are the statements of fact in it and the page of <strong>${esc(file.pagesOf)}</strong> each was checked on, written as “${esc(file.citeAs)}, p. 296”: the page printed in the book. ${without} of the ${checks.length} statements are not in the book; they are marked. Nothing here is approved, and no student sees any of it, until you have read it.</p>
 <p class="quiet">Mark each one, then send back the lines in the box at the foot of the page. Your marks are kept in this browser only.</p>
-${ids.map((id) => draftMarkup(questions.get(id), drafts.get(id))).join('\n')}
+${ids.map((id) => draftMarkup(questions.get(id), drafts.get(id), file.citeAs)).join('\n')}
 </main>
 <div id="bar"><div><strong id="count"></strong> <button id="copy" type="button">Copy my marks</button>
 <textarea id="out" readonly aria-label="Your marks, to send back"></textarea></div></div>

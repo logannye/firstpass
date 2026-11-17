@@ -26,7 +26,7 @@ const CHECKS = [
   { part: 'wrong.C', statement: 'A fact about the third.', page: null, note: 'not found in the book' },
 ];
 const draft = (q, over = {}) => ({ id: q.id, questionHash: questionHash(q), parts: PARTS, checks: CHECKS, ...over });
-const file = (...drafts) => ({ version: 1, pagesOf: 'Fixture book, 2026', drafts });
+const file = (...drafts) => ({ version: 1, pagesOf: 'Fixture book for the exam, 2026', citeAs: 'Fixture Book 2026', drafts });
 const EMPTY = { version: 1, explanations: [] };
 const REVIEW = { reviewedBy: 'Fixture reviewer', reviewedAt: '2026-11-17T20:00:00Z', source: 'fixture-review-v1' };
 
@@ -49,7 +49,9 @@ test('a draft is the parts of its question, as it is today, with a check for eve
   ]) assert.throws(() => validateDrafts([q], file(bad)), /fixture|other/, why);
   assert.throws(() => validateDrafts([q], file(draft(q), draft(q))), /fixture/, 'the same question twice');
   assert.throws(() => validateDrafts([q], { version: 2, pagesOf: 'x', drafts: [] }));
-  assert.throws(() => validateDrafts([q], { version: 1, drafts: [] }), /pagesOf/);
+  assert.throws(() => validateDrafts([q], { version: 1, citeAs: 'x', drafts: [] }), /pagesOf/);
+  // Every reference names its book, so the file has to say what to call it.
+  assert.throws(() => validateDrafts([q], { version: 1, pagesOf: 'x', drafts: [] }), /citeAs/);
 });
 
 test('a draft carries no approval: any field of a review on it is refused', () => {
@@ -69,7 +71,7 @@ test('approving moves a draft into the manifest with the review it was given, an
   assert.deepEqual(out.drafts.drafts.map((d) => d.id), ['one']);
   assert.deepEqual(out.manifest.explanations, [{
     id: 'two', status: 'approved', questionHash: questionHash(bank[1]), text: textOf(PARTS, bank[1]), parts: PARTS,
-    ...REVIEW, checks: CHECKS,
+    ...REVIEW, pagesOf: 'Fixture book for the exam, 2026', checks: CHECKS,
   }]);
   // What was given is not changed.
   assert.equal(drafts.drafts.length, 2);
@@ -101,11 +103,15 @@ test('the sheet shows each draft with its question, its key and its pages, and r
   assert.ok(html.includes('Fixture &lt;b&gt;question&lt;/b&gt;'));
   assert.ok(html.includes('Not the &lt;i&gt;third&lt;/i&gt;.'));
   assert.doesNotMatch(html, /<b>question|<i>third/);
-  assert.ok(html.includes('Fixture book, 2026'));
+  assert.ok(html.includes('Fixture book for the exam, 2026'));
   // A page is the page of the physical book, and only that: no page of a PDF.
-  assert.match(html, /<span class="page">p\. 296<\/span>/);
+  // And every reference names the book it is a page of.
+  assert.match(html, /<span class="page">Fixture Book 2026, p\. 296<\/span>/);
   assert.doesNotMatch(html, /PDF/);
-  assert.ok(html.includes('No page: not found in the book'));
+  const references = [...html.matchAll(/<span class="page">(.*?)<\/span>/g)].map((m) => m[1]);
+  assert.equal(references.length, CHECKS.length);
+  for (const reference of references) assert.ok(reference.includes('Fixture Book 2026'), reference);
+  assert.ok(html.includes('Not in Fixture Book 2026: not found in the book'));
   assert.match(html, /B\. Second[^<]*<span[^>]*>Correct answer/);
   // A figure of the bank's is written into the page, so the page is whole
   // wherever it is opened.
@@ -123,6 +129,14 @@ test('the drafts file is not a file the site serves, signed in or not', () => {
 });
 
 test('the repository\'s own drafts are valid against its bank and its manifest', () => {
-  const drafts = validateDrafts(loadBank(), loadDrafts(), loadExplanations());
+  const file = loadDrafts();
+  const drafts = validateDrafts(loadBank(), file, loadExplanations());
   assert.ok(drafts.size >= 0);
+  // A page named inside a note or a statement names its book too.
+  for (const draft of drafts.values()) {
+    for (const check of draft.checks) {
+      const bare = `${check.statement} ${check.note ?? ''}`.replaceAll(`${file.citeAs} pp. `, '').replaceAll(`${file.citeAs} p. `, '').match(/\b(?:pages?|book|pp?\.) ?\d+/i);
+      assert.equal(bare, null, `${draft.id} ${check.part}: "${bare?.[0]}" does not say which book`);
+    }
+  }
 });
