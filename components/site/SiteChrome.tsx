@@ -20,7 +20,7 @@ export { buttonPrimary, buttonQuiet };
 export function SignedInLinks() {
   return (
     <div className="flex min-w-0 items-center gap-3 sm:gap-4">
-      <ViewerEmail className="hidden max-w-[16rem] truncate text-[0.9375rem] text-muted sm:inline-block" />
+      <ViewerEmail className="hidden max-w-[16rem] truncate text-[0.9375rem] text-muted sm:inline-block md:max-w-[24rem]" />
       <Link href="/dashboard" className={`${buttonPrimary} !px-3 !py-2 text-[0.9375rem] sm:!px-4`}>{SIGNED_IN.nav}</Link>
     </div>
   );

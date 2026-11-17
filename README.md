@@ -697,6 +697,38 @@ inline script to `index.html` or `sample.html` needs no other change; adding
 an inline event handler (`onclick=`) will be refused by the browser, and
 `test/web/headers.test.mjs` fails on one.
 
+## What a signed-in reader is shown
+
+The public pages (the landing page, the plans page, the guides, `/about`, the policies and the "not
+found" page) are drawn for whoever asks for them. A visitor is shown them as a crawler is: "Sign in",
+"Create account", the sign-up form. A reader who is signed in is shown that they are, and is not invited
+to sign in or to make an account again:
+
+- every header has their email and a "Dashboard" button, and every footer has "Dashboard" and "Sign out";
+- the landing page's sign-up form becomes a box that says which account is signed in and leads to the
+  dashboard;
+- the closing band of the landing page and of each guide leads to the dashboard;
+- the plans page says "Your current plan" on the plan they hold, and does not sell full access to a
+  reader who has it.
+
+How it works:
+
+- `lib/site/viewer.ts` reads the session cookie that `proxy.ts` has already refreshed, once per request.
+  It only decides what is drawn. What an account may open is still decided by the proxy, the dashboard
+  and the API routes. If the session cannot be read, the page is drawn for a visitor.
+- `components/site/Viewer.tsx` has `ForViewer`, a server component with a `signedIn` and a `signedOut`
+  branch. Each invitation on a public page is the `signedOut` branch of one, unchanged. The page is drawn
+  on the server, so a signed-in reader never sees the invitation first.
+- `app/pricing/PlanHeld.tsx` does the same for the plan a reader holds.
+- Every word a signed-in reader is newly shown is in `lib/site/signed-in-copy.ts`.
+- The header reads the session, so it is server code. A file that runs in the browser (`'use client'`)
+  must not import `components/site/SiteChrome.tsx`; the buttons' class names are in
+  `components/site/buttons.ts` for that reason, and `test/unit/viewer.test.mjs` walks the imports.
+
+The pages are sent `Cache-Control: private, no-store`, so a page drawn for one reader is never kept for
+another. `test/web/signed-in.test.mjs` signs a test account in on the built site and reads every page;
+`test/unit/signed-in-*.test.mjs` hold what each page draws for each reader.
+
 ## Who runs it, and where to write
 
 The privacy policy and the terms say who operates firstpass, where, and the
