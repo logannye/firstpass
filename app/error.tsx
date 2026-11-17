@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 import { Wordmark } from '@/components/site/Wordmark';
-import { buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
+import { buttonPrimary, buttonQuiet } from '@/components/site/buttons';
 
 // Shown when a page throws while it renders. Without this file the visitor
 // gets the framework's bare "Application error" line. The exam screen is not

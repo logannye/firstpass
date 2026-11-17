@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
+import * as signedInCopy from '../../lib/site/signed-in-copy.ts';
+import { planStandIn, viewerStandIn } from './viewer-stand-in.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
 import * as pageMetadataModule from '../../lib/site/page-metadata.ts';
@@ -123,10 +125,12 @@ test('live release-off rendering hides paid offers while retaining earned access
     '@/lib/billing/runtime': runtime, '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
     '@/lib/site/page-metadata': pageMetadataModule,
     '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
+    '@/components/site/Wordmark': { Mark: () => null }, '@/lib/site/signed-in-copy': signedInCopy, './PlanHeld': planStandIn(),
   });
   const { SiteFooter } = loadTypeScript(new URL('../../components/site/SiteChrome.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, '@/lib/billing/runtime': runtime,
     '@/lib/site/guides': { GUIDES }, './Wordmark': { Wordmark: empty },
+    '@/lib/site/signed-in-copy': signedInCopy, './Viewer': viewerStandIn(), './buttons': { buttonPrimary: '', buttonQuiet: '' },
   });
   assert.throws(() => renderToStaticMarkup(jsx.jsx(Pricing, {})), /pricing unavailable/);
   assert.doesNotMatch(renderToStaticMarkup(jsx.jsx(SiteFooter, {})), /href="\/pricing"/);
@@ -250,6 +254,7 @@ test('rendered pricing keeps earned access and specifies the same inclusive pric
     '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
     '@/lib/site/page-metadata': pageMetadataModule,
     '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
+    '@/components/site/Wordmark': { Mark: () => null }, '@/lib/site/signed-in-copy': signedInCopy, './PlanHeld': planStandIn(),
   });
   const pricing = renderToStaticMarkup(jsx.jsx(Pricing, {}));
   assert.match(pricing, /\$15 a month, including tax/);

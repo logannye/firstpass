@@ -9,6 +9,9 @@ import {
 } from '@/lib/site/pricing-copy';
 import { pageMetadata } from '@/lib/site/page-metadata';
 import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
+import { Mark } from '@/components/site/Wordmark';
+import { SIGNED_IN } from '@/lib/site/signed-in-copy';
+import { ForPlan } from './PlanHeld';
 
 // The page's own line in a search result names the exam and carries the price
 // of the offer shown. While nothing is on sale the page answers "not found"
@@ -29,6 +32,13 @@ export const dynamic = 'force-dynamic';
 // includes, so the price and the button share the first screen. On a phone
 // the cards stack and full access is shown first (CSS order only: the page
 // still reads Free, then Full access, to a screen reader).
+//
+// A reader who is signed in is not invited to make an account, or sold what
+// they have. The card for the plan they hold says it is theirs, with the
+// site's mark beside it: the exam's radio button, filled in
+// (components/site/Wordmark.tsx). Which plan that is comes from ./PlanHeld.tsx.
+const held = 'flex items-center gap-2.5 font-semibold text-ink';
+const heldMark = 'h-[1.05rem] w-[1.05rem] shrink-0 text-chrome';
 const fold = 'group py-4';
 const foldTitle = 'cursor-pointer font-semibold text-ink marker:text-muted';
 const foldBody = 'mt-3 max-w-[68ch] space-y-3 leading-relaxed text-muted';
@@ -39,6 +49,14 @@ export default function Pricing() {
   // (lib/billing/runtime.ts), the monthly purchase otherwise. Every heading
   // keeps its place, and says what is true of the offer shown.
   const onePayment = shownOffer() === 'one_payment';
+  // The button a visitor, and a reader on the free plan, is offered. It leads
+  // a signed-in reader straight to the purchase (app/full-access).
+  const purchase = <>
+    <Link href="/full-access" className={`${buttonPrimary} w-full sm:w-auto`}>Get full access</Link>
+    {onePayment
+      ? <p className="mt-3 text-sm leading-relaxed text-muted">{onePaymentRefundLine()}</p>
+      : <p className="mt-3 text-sm leading-relaxed text-muted">Stop any time. Any payment is refunded in full if you ask within {LEGAL.payments.refundDays} days of it.</p>}
+  </>;
   return (
     <div className="flex min-h-dvh flex-col">
       <SiteHeader />
@@ -52,9 +70,19 @@ export default function Pricing() {
           <section aria-labelledby="free-plan" className="rounded-md border border-rule p-7 sm:p-9">
             <h2 id="free-plan" className="font-display text-3xl font-medium text-ink">Free</h2>
             <p className="mt-4 text-lg text-ink">100 questions a week</p>
-            <div className="mt-4">
-              <Link href="/signup" className={`${buttonQuiet} !px-0`}>Create a free account</Link>
-            </div>
+            <ForPlan
+              signedOut={
+                <div className="mt-4">
+                  <Link href="/signup" className={`${buttonQuiet} !px-0`}>Create a free account</Link>
+                </div>
+              }
+              free={<p className={`mt-4 py-3 ${held}`}><Mark className={heldMark} />{SIGNED_IN.currentPlan}</p>}
+              // Neither has an action here: one holds more than this plan, and
+              // the other's plan could not be read. The header leads to the
+              // dashboard for both.
+              full={null}
+              unknown={null}
+            />
             <ul className="mt-5 space-y-3 border-t border-rule pt-6 leading-relaxed text-muted">
               <li>Timed study blocks with your score and answer key.</li>
               <li>Your dashboard and progress by subject.</li>
@@ -71,10 +99,17 @@ export default function Pricing() {
               <p className="mt-3 leading-relaxed text-muted">{accessSentence()}</p>
             </>}
             <div className="mt-6">
-              <Link href="/full-access" className={`${buttonPrimary} w-full sm:w-auto`}>Get full access</Link>
-              {onePayment
-                ? <p className="mt-3 text-sm leading-relaxed text-muted">{onePaymentRefundLine()}</p>
-                : <p className="mt-3 text-sm leading-relaxed text-muted">Stop any time. Any payment is refunded in full if you ask within {LEGAL.payments.refundDays} days of it.</p>}
+              <ForPlan
+                signedOut={purchase}
+                free={purchase}
+                unknown={purchase}
+                full={<>
+                  <p className={held}><Mark className={heldMark} />{SIGNED_IN.haveFull}</p>
+                  <div className="mt-1">
+                    <Link href="/dashboard#your-plan" className={`${buttonQuiet} !px-0`}>{SIGNED_IN.seePlan}</Link>
+                  </div>
+                </>}
+              />
             </div>
             <ul className="mt-6 space-y-3 border-t border-rule pt-6 leading-relaxed text-muted">
               <li>The full exam day and a report when it is over.</li>

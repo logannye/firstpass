@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SiteFooter, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
+import { ForViewer } from '@/components/site/Viewer';
 import { Wordmark } from '@/components/site/Wordmark';
+import { SIGNED_IN } from '@/lib/site/signed-in-copy';
 
 export const metadata: Metadata = { title: 'Page not found', robots: { index: false, follow: false } };
 
@@ -25,7 +27,10 @@ export default function NotFound() {
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-2">
           <Link href="/" className={buttonPrimary}>Go to the home page</Link>
-          <Link href="/login" className={buttonQuiet}>Sign in</Link>
+          <ForViewer
+            signedIn={<Link href="/dashboard" className={buttonQuiet}>{SIGNED_IN.go}</Link>}
+            signedOut={<Link href="/login" className={buttonQuiet}>Sign in</Link>}
+          />
         </div>
       </main>
 

@@ -2,6 +2,7 @@ import { billingLive, billingOffersLive } from '@/lib/billing/runtime';
 import Link from 'next/link';
 import { DayRuler } from '@/components/site/Charts';
 import { GuidePage, guideRow, guideTable, guideTd, guideTh, type GuideSection } from '@/components/site/Guide';
+import { ForViewer } from '@/components/site/Viewer';
 import { dayRows } from '@/lib/site/day-plan';
 import { GUIDES, USMLE_STEP1_MATERIALS, guideMetadata } from '@/lib/site/guides';
 import { guideClosing } from '@/lib/site/pricing-copy';
@@ -228,8 +229,9 @@ const sections: GuideSection[] = [
           of 20 questions, 55 minutes of break time that grows when you finish early, eight hours on the
           clock, and a last screen with no score on it. When the day is over, your dashboard has its
           report. Run it once on a free day and you will know how long eight hours feels, when you want to
-          eat, and how you like to spend your breaks.{' '}
-          <Link href="/signup">An account is free</Link>.
+          eat, and how you like to spend your breaks.
+          {/* Said to a visitor only: a reader who is signed in has one. */}
+          <ForViewer signedIn={null} signedOut={<>{' '}<Link href="/signup">An account is free</Link>.</>} />
           {billingOffersLive() && <> Full exam days require <Link href="/pricing">full access</Link>.</>}
         </p>
         <h3>The exam&rsquo;s own practice materials</h3>

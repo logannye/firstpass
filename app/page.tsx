@@ -5,9 +5,11 @@ import Link from 'next/link';
 import { ExamPreview } from '@/components/site/ExamPreview';
 import { JsonLd } from '@/components/site/JsonLd';
 import { BlueprintChart, DayRuler } from '@/components/site/Charts';
-import { SiteFooter, SiteHeader } from '@/components/site/SiteChrome';
+import { SignOut, SiteFooter, SiteHeader, buttonPrimary } from '@/components/site/SiteChrome';
+import { ForViewer, SignedInAs } from '@/components/site/Viewer';
 import { GUIDES } from '@/lib/site/guides';
 import { POSITIONING } from '@/lib/site/positioning';
+import { SIGNED_IN } from '@/lib/site/signed-in-copy';
 import { siteGraph } from '@/lib/site/structured-data';
 import { SITE_URL } from '@/lib/site/url';
 import { SignupForm } from './signup/SignupForm';
@@ -33,6 +35,10 @@ const STUDY: [string, string][] = [
 const h2 ='font-display text-[2rem] font-medium leading-[1.12] tracking-[-0.015em] text-ink sm:text-[2.5rem]';
 const lede = 'mt-5 max-w-[58ch] text-lg leading-relaxed text-muted';
 const inlineLink = 'font-semibold text-chrome underline underline-offset-4 hover:text-chrome-deep';
+// The box at the top of the page, and the filled button on the closing band.
+const answerBox = 'rounded-md border border-b-[5px] border-chrome bg-white p-6 sm:p-7';
+const onChromeButton =
+  'inline-flex items-center justify-center whitespace-nowrap rounded-md bg-white px-6 py-3.5 text-base font-semibold text-chrome transition-colors hover:bg-mist';
 
 export default function Home() {
   return (
@@ -44,7 +50,12 @@ export default function Home() {
         {/* The top of the page does one thing: it says what this is, and it
             is where an account is made. Two fields and one button, in view
             without a click or a scroll. Everything that could compete with
-            that is further down. */}
+            that is further down.
+
+            A reader who is already signed in has no use for that form. In
+            its place they get a box of the same shape that says which
+            account this is and leads to the dashboard (ForViewer draws it on
+            the server, so the form is never shown to them first). */}
         <section className="mx-auto max-w-6xl px-5 pb-20 pt-4 sm:px-8 sm:pt-12">
           <div className="grid gap-8 sm:gap-10 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-14">
             <div className="lg:pt-8">
@@ -57,19 +68,37 @@ export default function Home() {
             </div>
 
             <div id="create-account" className="scroll-mt-8">
-              {/* Framed like the exam's own answer box: a rule all round and
-                  a heavier one underneath. */}
-              <div className="rounded-md border border-b-[5px] border-chrome bg-white p-6 sm:p-7">
-                <h2 className="text-xl font-semibold text-ink">Create your account</h2>
-                <p className="mt-1 text-muted">{signupLead(billingLive())}</p>
-                <div className="mt-6">
-                  <SignupForm />
-                </div>
-              </div>
-              <p className="mt-4 text-[0.9375rem] text-muted">
-                Already have an account?{' '}
-                <Link href="/login" className="font-semibold text-chrome underline-offset-4 hover:underline">Sign in</Link>
-              </p>
+              <ForViewer
+                signedIn={<>
+                  <div className={answerBox}>
+                    <h2 className="text-xl font-semibold text-ink">{SIGNED_IN.welcome}</h2>
+                    <SignedInAs className="mt-1 break-words text-muted" />
+                    <div className="mt-6">
+                      <Link href="/dashboard" className={`${buttonPrimary} w-full`}>{SIGNED_IN.go}</Link>
+                    </div>
+                  </div>
+                  {/* A form may not sit inside a paragraph, so this line is a div. */}
+                  <div className="mt-4 text-[0.9375rem] text-muted">
+                    {SIGNED_IN.notYou}{' '}
+                    <SignOut className="cursor-pointer font-semibold text-chrome underline-offset-4 hover:underline" />
+                  </div>
+                </>}
+                signedOut={<>
+                  {/* Framed like the exam's own answer box: a rule all round and
+                      a heavier one underneath. */}
+                  <div className={answerBox}>
+                    <h2 className="text-xl font-semibold text-ink">Create your account</h2>
+                    <p className="mt-1 text-muted">{signupLead(billingLive())}</p>
+                    <div className="mt-6">
+                      <SignupForm />
+                    </div>
+                  </div>
+                  <p className="mt-4 text-[0.9375rem] text-muted">
+                    Already have an account?{' '}
+                    <Link href="/login" className="font-semibold text-chrome underline-offset-4 hover:underline">Sign in</Link>
+                  </p>
+                </>}
+              />
             </div>
           </div>
 
@@ -204,19 +233,21 @@ export default function Home() {
                 Walk in having done this before.
               </h2>
               <p className="mt-4 max-w-[52ch] text-lg leading-relaxed text-white/80">
-                Create an account and take your first block today.
+                <ForViewer signedIn={SIGNED_IN.nextBlock} signedOut="Create an account and take your first block today." />
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
-              <Link
-                href="/signup"
-                className="inline-flex items-center justify-center whitespace-nowrap rounded-md bg-white px-6 py-3.5 text-base font-semibold text-chrome transition-colors hover:bg-mist"
-              >
-                Create account
-              </Link>
-              <a href="/sample" className="whitespace-nowrap text-base font-semibold text-white underline underline-offset-4 hover:text-white/80">
-                Try a sample block
-              </a>
+              <ForViewer
+                signedIn={<Link href="/dashboard" className={onChromeButton}>{SIGNED_IN.go}</Link>}
+                signedOut={<>
+                  <Link href="/signup" className={onChromeButton}>
+                    Create account
+                  </Link>
+                  <a href="/sample" className="whitespace-nowrap text-base font-semibold text-white underline underline-offset-4 hover:text-white/80">
+                    Try a sample block
+                  </a>
+                </>}
+              />
             </div>
           </div>
         </section>
