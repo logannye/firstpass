@@ -11,7 +11,12 @@ database afterwards: 684 live questions, each the same as the bank's; 20 with
 a stored explanation; each of the 20 passes `approvedExplanation`,
 `approvedParts` and `approvedPoint`; a stored record holds the six fields and
 `parts`, and none of the pages it was checked on. The review pages have not
-been read with one of them in a signed-in browser on the live site. The
+been read with one of them in a signed-in browser on the live site. A second
+batch of 20 drafts (q459 q201 q205 q206 q160 q144 q554 q217 q137 q609 q147
+q13 q192 q85 q628 q26 q618 q313 q351 q28) is in `data/draft-explanations.json`
+since 2026-11-17: 256 statements, 229 with a page of First Aid 2026 and 27
+without (`node tools/draft-explanations.mjs`). Logan has not read them, so
+none is approved, seeded or shown. The
 paragraph below describes the branch that first added the plumbing, when the
 manifest was empty.
 
