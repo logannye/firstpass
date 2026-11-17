@@ -3656,6 +3656,1591 @@
           "page": 263
         }
       ]
+    },
+    {
+      "id": "q72",
+      "status": "approved",
+      "questionHash": "3d214a2eee32ad58cb61fd0257e80cea565567072a8d3afbc7dbb12798376cb3",
+      "text": "Viridans streptococci cause subacute endocarditis by sticking to the fibrin and platelets that collect on a damaged valve. Here an α-hemolytic, optochin-resistant streptococcus grew from the blood of a man with an abnormal mitral valve 2 weeks after a dental extraction.\n\nWhy B is correct: α-Hemolytic gram-positive cocci that are optochin-resistant are viridans streptococci, which are normal inhabitants of the oropharynx and can enter the blood during dental work such as this patient's extraction. Injured valve endothelium becomes coated with platelets and fibrin. Streptococcus sanguinis, a member of this group, produces dextrans, which adhere to this deposit of platelets and fibrin and so anchor the organism to the mitral valve, where vegetations form.\n\nWhy A is not correct: A polysaccharide capsule protects bacteria from phagocytosis and complement and is the essential virulence factor of Streptococcus pneumoniae, which is optochin-sensitive. This isolate is optochin-resistant, and resisting phagocytosis does not explain how an organism attaches to a heart valve. The dextran of viridans streptococci is an adhesive product, not an antiphagocytic capsule.\n\nWhy C is not correct: IgA protease destroys IgA, which helps organisms such as Streptococcus pneumoniae, Haemophilus influenzae type b and Neisseria take hold on mucosal surfaces. This patient's infection is on a heart valve, not a mucosal surface, and the optochin-resistant isolate is not S pneumoniae.\n\nWhy D is not correct: An exotoxin that damages cell membranes, such as streptolysin O of Streptococcus pyogenes, lyses red blood cells and contributes to β-hemolysis. This organism is α-hemolytic, and lysis of host cells does not attach bacteria to a valve.\n\nWhy E is not correct: Survival inside macrophages is a property of facultative intracellular bacteria such as Mycobacterium and Listeria. Streptococci are not among the intracellular bacteria; this organism grows in vegetations on the valve surface.",
+      "parts": {
+        "point": "Viridans streptococci cause subacute endocarditis by sticking to the fibrin and platelets that collect on a damaged valve. Here an α-hemolytic, optochin-resistant streptococcus grew from the blood of a man with an abnormal mitral valve 2 weeks after a dental extraction.",
+        "right": "α-Hemolytic gram-positive cocci that are optochin-resistant are viridans streptococci, which are normal inhabitants of the oropharynx and can enter the blood during dental work such as this patient's extraction. Injured valve endothelium becomes coated with platelets and fibrin. Streptococcus sanguinis, a member of this group, produces dextrans, which adhere to this deposit of platelets and fibrin and so anchor the organism to the mitral valve, where vegetations form.",
+        "wrong": {
+          "A": "A polysaccharide capsule protects bacteria from phagocytosis and complement and is the essential virulence factor of Streptococcus pneumoniae, which is optochin-sensitive. This isolate is optochin-resistant, and resisting phagocytosis does not explain how an organism attaches to a heart valve. The dextran of viridans streptococci is an adhesive product, not an antiphagocytic capsule.",
+          "C": "IgA protease destroys IgA, which helps organisms such as Streptococcus pneumoniae, Haemophilus influenzae type b and Neisseria take hold on mucosal surfaces. This patient's infection is on a heart valve, not a mucosal surface, and the optochin-resistant isolate is not S pneumoniae.",
+          "D": "An exotoxin that damages cell membranes, such as streptolysin O of Streptococcus pyogenes, lyses red blood cells and contributes to β-hemolysis. This organism is α-hemolytic, and lysis of host cells does not attach bacteria to a valve.",
+          "E": "Survival inside macrophages is a property of facultative intracellular bacteria such as Mycobacterium and Listeria. Streptococci are not among the intracellular bacteria; this organism grows in vegetations on the valve surface."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Subacute infective endocarditis is classically caused by viridans streptococci, affects congenitally abnormal or diseased valves, and is a sequela of dental procedures.",
+          "page": 318
+        },
+        {
+          "part": "point",
+          "statement": "Dextrans bind fibrin-platelet aggregates on damaged heart valves, causing infective endocarditis.",
+          "page": 134,
+          "note": "the page attributes this to S sanguinis specifically"
+        },
+        {
+          "part": "right",
+          "statement": "Viridans group streptococci are gram-positive, α-hemolytic, optochin-resistant cocci and normal microbiota of the oropharynx.",
+          "page": 134
+        },
+        {
+          "part": "right",
+          "statement": "Endothelial injury leads to vegetations of platelets, fibrin, and microbes on heart valves.",
+          "page": 318
+        },
+        {
+          "part": "right",
+          "statement": "S sanguinis makes dextrans that bind to fibrin-platelet aggregates on damaged heart valves.",
+          "page": 134
+        },
+        {
+          "part": "right",
+          "statement": "Viridans streptococci can enter the blood during dental work.",
+          "page": 318,
+          "note": "the page says subacute endocarditis is a sequela of dental procedures; entry into the blood is the implied route, not stated in those words"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Capsular polysaccharide is a barrier to phagocytosis and complement-mediated lysis.",
+          "page": 127
+        },
+        {
+          "part": "wrong.A",
+          "statement": "S pneumoniae is encapsulated, has no virulence without its capsule, and is optochin-sensitive.",
+          "page": 134
+        },
+        {
+          "part": "wrong.C",
+          "statement": "IgA protease cleaves IgA, allowing adherence to and colonization of mucous membranes; secreted by S pneumoniae, H influenzae type b, and Neisseria.",
+          "page": 127
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Streptolysin O of S pyogenes degrades cell membranes, lyses red blood cells, and contributes to β-hemolysis.",
+          "page": 131,
+          "note": "the page says it degrades the cell membrane; it does not use the words pore-forming, so the text does not either"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "S pyogenes is β-hemolytic, whereas viridans streptococci are α-hemolytic.",
+          "page": 134
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Mycobacterium and Listeria are facultative intracellular bacteria.",
+          "page": 125
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Streptococci are not among the intracellular bacteria.",
+          "page": 125,
+          "note": "The page lists the facultative and obligate intracellular bacteria and streptococci are on neither list; it does not say in words that they are extracellular."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vegetations consist of platelets, fibrin, and microbes on heart valves.",
+          "page": 318
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The dextran of viridans streptococci serves adhesion and is not an antiphagocytic capsule.",
+          "page": null,
+          "note": "not found in First Aid in these words; First Aid 2026 p. 134 gives the dextrans' binding to fibrin-platelet aggregates, and the contrast with a capsule is added from outside the book"
+        }
+      ]
+    },
+    {
+      "id": "q281",
+      "status": "approved",
+      "questionHash": "fd621016237c439765613474eecdbbf709986f9e0363d6fc5dd80961c8a70c87",
+      "text": "A rapid rhythm in which the intervals between QRS complexes change from beat to beat, and in which no discrete P waves can be found, is atrial fibrillation. The strip shows exactly this: narrow QRS complexes at irregular intervals on a wavering baseline.\n\nWhy A is correct: The strip shows 13 narrow QRS complexes in 6 seconds, a rate of about 130/min that agrees with the pulse of 132/min, and the R-R intervals range from about 0.34 to 0.62 second, with no two neighboring intervals alike. No P wave of constant shape precedes the QRS complexes; the baseline between them undulates irregularly instead. An irregularly irregular rhythm without discrete P waves is atrial fibrillation, and this patient's age and hypertension are both common risk factors for it.\n\nWhy B is not correct: In atrial flutter the atria fire in a fast, uniform cycle that draws a sawtooth line between QRS complexes, and the ventricular rhythm is typically regular. This strip has an irregular, shapeless baseline and R-R intervals that differ from beat to beat.\n\nWhy C is not correct: Multifocal atrial tachycardia is also irregularly irregular, but it shows discrete P waves of several different shapes (three or more), and it is usually seen in people with serious lung or heart disease. This strip has no discrete P waves, and the patient's lungs are clear.\n\nWhy D is not correct: Paroxysmal supraventricular tachycardia most often arises from a reentrant circuit involving the atrioventricular node and can cause sudden palpitations and light-headedness, but a single reentrant circuit gives a regular rhythm. The R-R intervals on this strip vary widely from beat to beat.\n\nWhy E is not correct: In sinus tachycardia each QRS complex follows a P wave generated by the sinoatrial node, and the rhythm is regular. This strip has no P waves and the QRS complexes fall at irregular intervals.\n\nWhy F is not correct: Ventricular tachycardia is a wide-complex tachycardia (QRS 120 msec or longer) that is typically regular. The QRS complexes on this strip are narrow and irregularly spaced.",
+      "parts": {
+        "point": "A rapid rhythm in which the intervals between QRS complexes change from beat to beat, and in which no discrete P waves can be found, is atrial fibrillation. The strip shows exactly this: narrow QRS complexes at irregular intervals on a wavering baseline.",
+        "right": "The strip shows 13 narrow QRS complexes in 6 seconds, a rate of about 130/min that agrees with the pulse of 132/min, and the R-R intervals range from about 0.34 to 0.62 second, with no two neighboring intervals alike. No P wave of constant shape precedes the QRS complexes; the baseline between them undulates irregularly instead. An irregularly irregular rhythm without discrete P waves is atrial fibrillation, and this patient's age and hypertension are both common risk factors for it.",
+        "wrong": {
+          "B": "In atrial flutter the atria fire in a fast, uniform cycle that draws a sawtooth line between QRS complexes, and the ventricular rhythm is typically regular. This strip has an irregular, shapeless baseline and R-R intervals that differ from beat to beat.",
+          "C": "Multifocal atrial tachycardia is also irregularly irregular, but it shows discrete P waves of several different shapes (three or more), and it is usually seen in people with serious lung or heart disease. This strip has no discrete P waves, and the patient's lungs are clear.",
+          "D": "Paroxysmal supraventricular tachycardia most often arises from a reentrant circuit involving the atrioventricular node and can cause sudden palpitations and light-headedness, but a single reentrant circuit gives a regular rhythm. The R-R intervals on this strip vary widely from beat to beat.",
+          "E": "In sinus tachycardia each QRS complex follows a P wave generated by the sinoatrial node, and the rhythm is regular. This strip has no P waves and the QRS complexes fall at irregular intervals.",
+          "F": "Ventricular tachycardia is a wide-complex tachycardia (QRS 120 msec or longer) that is typically regular. The QRS complexes on this strip are narrow and irregularly spaced."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Atrial fibrillation: irregularly irregular rate and rhythm with no discrete P waves; irregular baseline.",
+          "page": 310
+        },
+        {
+          "part": "point",
+          "statement": "On the strip the QRS complexes are narrow, irregularly spaced, and the baseline wavers.",
+          "page": null,
+          "note": "read from the question's own figure (SVG trace measured: R-R intervals 0.40, 0.52, 0.36, 0.60, 0.44, 0.34, 0.56, 0.42, 0.50, 0.38, 0.62, 0.40 s at 25 mm/s); not a First Aid fact"
+        },
+        {
+          "part": "right",
+          "statement": "The strip has 13 QRS complexes in 6 seconds; R-R intervals range from about 0.34 to 0.62 s; no P wave of constant shape.",
+          "page": null,
+          "note": "read from the question's own figure (SVG trace measured, see the point check); not a First Aid fact"
+        },
+        {
+          "part": "right",
+          "statement": "Irregularly irregular rhythm without discrete P waves is atrial fibrillation.",
+          "page": 310
+        },
+        {
+          "part": "right",
+          "statement": "Common risk factors for atrial fibrillation include hypertension and advanced age.",
+          "page": 310
+        },
+        {
+          "part": "right",
+          "statement": "A narrow QRS complex is under 120 msec and indicates a tachycardia originating within or above the AV node.",
+          "page": 310,
+          "note": "the text says 'narrow' without giving the number; the page supports the term"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Atrial flutter: rapid succession of identical atrial depolarization waves with a sawtooth appearance.",
+          "page": 310
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The ventricular response in atrial flutter is typically regular.",
+          "page": 310,
+          "note": "carried by the figure on this page (equal R-R intervals drawn beside atrial flutter); the word 'typically' is mine, the page does not discuss variable block"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Multifocal atrial tachycardia: irregularly irregular with at least 3 distinct P wave morphologies; associated with COPD, pneumonia, heart failure.",
+          "page": 310
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Paroxysmal supraventricular tachycardia is most often due to a reentrant tract, most commonly in the AV node, and commonly presents with sudden-onset palpitations and lightheadedness.",
+          "page": 310
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Paroxysmal supraventricular tachycardia gives a regular rhythm.",
+          "page": null,
+          "note": "not found in First Aid; searched: 'supraventricular', 'paroxysmal', the narrow complex tachycardia table on First Aid 2026 p. 310, which gives the mechanism but not the regularity"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The P wave is atrial depolarization and the normal conduction pathway begins at the SA node.",
+          "page": 297
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sinus tachycardia is regular with a P wave before each QRS complex.",
+          "page": null,
+          "note": "not found in First Aid; searched: 'sinus tachycardia' (only a mention under pulmonary embolism on First Aid 2026 p. 691), 'sinus rhythm', 'P wave'"
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Ventricular tachycardia is a wide complex tachycardia (QRS 120 msec or more) with a typically regular rhythm.",
+          "page": 311
+        }
+      ]
+    },
+    {
+      "id": "q133",
+      "status": "approved",
+      "questionHash": "1083cc7c515f6b21d8de94dba960d7def56acb964d8c6c563b9e3a0139f07c82",
+      "text": "Pneumonia with fever, diarrhea, confusion and hyponatremia in an older smoker after exposure to an aerosolized water source points to Legionella pneumophila, which grows on buffered charcoal yeast extract agar supplemented with cysteine and iron.\n\nWhy A is correct: This patient has pneumonia of the left lower lobe with gastrointestinal and central nervous system symptoms and a low serum sodium concentration after staying near a decorative fountain, a pattern typical of Legionnaires disease. Legionella pneumophila is a gram-negative rod that stains poorly with Gram stain, which explains the sputum that shows neutrophils but no organisms. The organism is isolated on buffered charcoal yeast extract agar that supplies cysteine and iron.\n\nWhy B is not correct: Chocolate agar with factors V and X is the medium used to isolate Haemophilus influenzae, a small gram-negative coccobacillary rod that can cause pneumonia. The diarrhea, confusion, hyponatremia, fountain exposure and absence of organisms on Gram stain in this patient point to Legionella instead.\n\nWhy C is not correct: Eaton agar is used to grow Mycoplasma pneumoniae, which is also not seen on Gram stain but classically causes a mild, insidious atypical pneumonia, often in people younger than 30 years. This 63-year-old smoker has a severe febrile pneumonia of one lower lobe with diarrhea, confusion and hyponatremia after exposure to a water source, which fits Legionella.\n\nWhy D is not correct: Löwenstein-Jensen medium is used to isolate Mycobacterium tuberculosis. This patient has a lower lobe infiltrate with fever, diarrhea, confusion and hyponatremia after exposure to a fountain, which is the picture of Legionnaires disease.\n\nWhy E is not correct: Thayer-Martin agar is a selective medium that contains antimicrobial agents to suppress other flora and favor the growth of Neisseria species. Neisseria would not explain pneumonia of one lobe with diarrhea, confusion and hyponatremia after exposure to a water source.",
+      "parts": {
+        "point": "Pneumonia with fever, diarrhea, confusion and hyponatremia in an older smoker after exposure to an aerosolized water source points to Legionella pneumophila, which grows on buffered charcoal yeast extract agar supplemented with cysteine and iron.",
+        "right": "This patient has pneumonia of the left lower lobe with gastrointestinal and central nervous system symptoms and a low serum sodium concentration after staying near a decorative fountain, a pattern typical of Legionnaires disease. Legionella pneumophila is a gram-negative rod that stains poorly with Gram stain, which explains the sputum that shows neutrophils but no organisms. The organism is isolated on buffered charcoal yeast extract agar that supplies cysteine and iron.",
+        "wrong": {
+          "B": "Chocolate agar with factors V and X is the medium used to isolate Haemophilus influenzae, a small gram-negative coccobacillary rod that can cause pneumonia. The diarrhea, confusion, hyponatremia, fountain exposure and absence of organisms on Gram stain in this patient point to Legionella instead.",
+          "C": "Eaton agar is used to grow Mycoplasma pneumoniae, which is also not seen on Gram stain but classically causes a mild, insidious atypical pneumonia, often in people younger than 30 years. This 63-year-old smoker has a severe febrile pneumonia of one lower lobe with diarrhea, confusion and hyponatremia after exposure to a water source, which fits Legionella.",
+          "D": "Löwenstein-Jensen medium is used to isolate Mycobacterium tuberculosis. This patient has a lower lobe infiltrate with fever, diarrhea, confusion and hyponatremia after exposure to a fountain, which is the picture of Legionnaires disease.",
+          "E": "Thayer-Martin agar is a selective medium that contains antimicrobial agents to suppress other flora and favor the growth of Neisseria species. Neisseria would not explain pneumonia of one lobe with diarrhea, confusion and hyponatremia after exposure to a water source."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Legionella is isolated on buffered charcoal yeast extract agar with cysteine and iron.",
+          "page": 124
+        },
+        {
+          "part": "point",
+          "statement": "Legionnaires disease: pneumonia with fever, gastrointestinal and CNS symptoms; laboratory studies may show hyponatremia; risk factors include older age and tobacco smoking; transmitted by aerosol from an environmental water source.",
+          "page": 141,
+          "note": "The page gives air conditioning systems and hot water tanks as examples of water sources; a decorative fountain is not named."
+        },
+        {
+          "part": "right",
+          "statement": "Legionnaires disease is a severe pneumonia, often unilateral and lobar, with fever and gastrointestinal and CNS symptoms; hyponatremia may be present.",
+          "page": 141
+        },
+        {
+          "part": "right",
+          "statement": "Legionella pneumophila is a gram-negative rod that stains poorly with Gram stain.",
+          "page": 141
+        },
+        {
+          "part": "right",
+          "statement": "Legionella grows on charcoal yeast extract medium with iron and cysteine.",
+          "page": 141
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Haemophilus influenzae is isolated on chocolate agar containing factors V (NAD+) and X (hematin).",
+          "page": 124
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Haemophilus influenzae is a small gram-negative coccobacillary rod and can cause pneumonia.",
+          "page": 140
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Mycoplasma pneumoniae is grown on Eaton agar, is not seen on Gram stain, classically causes atypical walking pneumonia of insidious onset, and occurs frequently in those younger than 30 years.",
+          "page": 148
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Mycobacterium tuberculosis is isolated on Löwenstein-Jensen medium.",
+          "page": 124
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Thayer-Martin agar selectively favors Neisseria by inhibiting other organisms with vancomycin, trimethoprim, colistin and nystatin.",
+          "page": 124
+        }
+      ]
+    },
+    {
+      "id": "q284",
+      "status": "approved",
+      "questionHash": "a872e85f8ca0a75bd30ac726f4babcd99c164d4557964e3b71ca4ea1b9758129",
+      "text": "A flow-volume loop in which both the expiratory and the inspiratory limbs are cut off at a flat plateau indicates a fixed narrowing of the large central airway. In a patient who was intubated for 3 weeks and now has exertional dyspnea, noisy breathing, clear lungs and a normal chest x-ray, the narrowing is in the trachea.\n\nWhy E is correct: The patient's loop reaches a plateau of about 3 L/s in expiration and about 3 L/s in inspiration, whereas the predicted loop peaks above 8 L/s in expiration and at about 6 L/s in inspiration. The exhaled volume, about 4 L, is close to the predicted volume. Flow that is capped at the same value in both phases of breathing, with a preserved volume, points to a rigid narrowing of the trachea that does not change caliber with the phase of breathing. Scarring of the trachea after prolonged intubation explains why the symptoms began within weeks to a couple of months of the intubation, the noisy breathing, and the normal lungs on examination and x-ray.\n\nWhy A is not correct: Asthma is an obstructive disease of the bronchi that causes intermittent episodes of dyspnea, cough and wheezing and limits expiratory flow. This patient's symptoms are progressive rather than episodic, the lungs are clear, and the loop is flattened in inspiration as well as in expiration.\n\nWhy B is not correct: Emphysema is destruction of alveolar walls, is associated with tobacco smoking, and limits expiratory flow with air trapping; the chest x-ray shows hyperlucent lung fields and a flattened diaphragm. This patient has never smoked, the chest x-ray is normal, and the inspiratory limb of the loop is flattened as much as the expiratory limb.\n\nWhy C is not correct: Pulmonary fibrosis is a restrictive disease that decreases lung volumes and causes crackles and reticular opacities on imaging. This patient exhales nearly the predicted volume, the lungs are clear, and the chest x-ray is normal; the abnormality in the loop is a cap on flow, not a loss of volume.\n\nWhy D is not correct: Respiratory muscle weakness is a restrictive process outside the lung that decreases lung volumes. This patient's exhaled volume is close to predicted, and although weak muscles do lower peak flow in both directions, they give a small rounded loop, not a loop of nearly normal volume with flat tops.",
+      "parts": {
+        "point": "A flow-volume loop in which both the expiratory and the inspiratory limbs are cut off at a flat plateau indicates a fixed narrowing of the large central airway. In a patient who was intubated for 3 weeks and now has exertional dyspnea, noisy breathing, clear lungs and a normal chest x-ray, the narrowing is in the trachea.",
+        "right": "The patient's loop reaches a plateau of about 3 L/s in expiration and about 3 L/s in inspiration, whereas the predicted loop peaks above 8 L/s in expiration and at about 6 L/s in inspiration. The exhaled volume, about 4 L, is close to the predicted volume. Flow that is capped at the same value in both phases of breathing, with a preserved volume, points to a rigid narrowing of the trachea that does not change caliber with the phase of breathing. Scarring of the trachea after prolonged intubation explains why the symptoms began within weeks to a couple of months of the intubation, the noisy breathing, and the normal lungs on examination and x-ray.",
+        "wrong": {
+          "A": "Asthma is an obstructive disease of the bronchi that causes intermittent episodes of dyspnea, cough and wheezing and limits expiratory flow. This patient's symptoms are progressive rather than episodic, the lungs are clear, and the loop is flattened in inspiration as well as in expiration.",
+          "B": "Emphysema is destruction of alveolar walls, is associated with tobacco smoking, and limits expiratory flow with air trapping; the chest x-ray shows hyperlucent lung fields and a flattened diaphragm. This patient has never smoked, the chest x-ray is normal, and the inspiratory limb of the loop is flattened as much as the expiratory limb.",
+          "C": "Pulmonary fibrosis is a restrictive disease that decreases lung volumes and causes crackles and reticular opacities on imaging. This patient exhales nearly the predicted volume, the lungs are clear, and the chest x-ray is normal; the abnormality in the loop is a cap on flow, not a loss of volume.",
+          "D": "Respiratory muscle weakness is a restrictive process outside the lung that decreases lung volumes. This patient's exhaled volume is close to predicted, and although weak muscles do lower peak flow in both directions, they give a small rounded loop, not a loop of nearly normal volume with flat tops."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Flattening of both the expiratory and inspiratory limbs of the flow-volume loop indicates a fixed narrowing of the large central airway (fixed upper airway obstruction).",
+          "page": null,
+          "note": "not found in First Aid; searched: flow-volume, tracheal stenosis, upper airway, extrathoracic, subglottic, stridor. The flow-volume loop section on First Aid 2026 p. 692 shows only normal, obstructive and restrictive loops."
+        },
+        {
+          "part": "right",
+          "statement": "Patient's loop plateaus at about 3 L/s in expiration and about 3 L/s in inspiration; predicted loop peaks above 8 L/s in expiration and about 6 L/s in inspiration; patient's exhaled volume is about 4 L against a predicted volume of about 4.2 L.",
+          "page": null,
+          "note": "read from the question's own figure (path coordinates of q284-flow-volume.svg against its axis ticks), not from a book"
+        },
+        {
+          "part": "right",
+          "statement": "A rigid (fixed) tracheal narrowing limits flow equally in inspiration and expiration because its caliber does not change with the phase of breathing.",
+          "page": null,
+          "note": "not found in First Aid; searched: flow-volume, tracheal stenosis, upper airway, extrathoracic"
+        },
+        {
+          "part": "right",
+          "statement": "Prolonged endotracheal intubation can be followed by scarring and stenosis of the trachea.",
+          "page": null,
+          "note": "not found in First Aid; searched: tracheal stenosis, intubation, subglottic"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Asthma is an obstructive lung disease with intermittent episodes of dyspnea, coughing and wheezing due to reversible bronchoconstriction.",
+          "page": 693
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Obstructive lung diseases (including asthma) obstruct air flow with a decreased FEV1 and air trapping.",
+          "page": 692
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Emphysema is alveolar wall destruction, is associated with tobacco smoking, is an obstructive disease with air trapping, and shows increased lung field lucency and a flattened diaphragm on chest x-ray.",
+          "page": 692
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Restrictive lung diseases decrease lung volumes and can present with crackles; idiopathic pulmonary fibrosis is among them and shows crackles and peripheral reticular opacities on imaging.",
+          "page": 694
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Respiratory muscle weakness is an extrapulmonary cause of restrictive lung disease, with decreased lung volumes.",
+          "page": 694
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Respiratory muscle weakness lowers peak flow in both directions and gives a small rounded loop, not a flat plateau in both limbs.",
+          "page": null,
+          "note": "not found in First Aid; searched: flow-volume, respiratory muscle weakness. Stated as a contrast with the figure; First Aid 2026 p. 694 gives only the decrease in lung volumes."
+        }
+      ]
+    },
+    {
+      "id": "q288",
+      "status": "approved",
+      "questionHash": "4c77742e772efe4a8167ec9f38200f829dcf65697761c1d846025f8a6fdef512",
+      "text": "A horseshoe kidney forms when the lower poles of the two kidneys fuse, and the fused kidney is caught beneath the inferior mesenteric artery as it rises from the pelvis. The band of renal tissue joining the lower poles across the front of the aorta at L3 identifies the anomaly.\n\nWhy B is correct: The kidneys ascend from the pelvis during fetal development. When the inferior poles are fused, the bridge of tissue between them meets the inferior mesenteric artery, which arises from the front of the aorta at L3, and the kidneys stay in the lower abdomen. Horseshoe kidney is more frequent in chromosomal aneuploidy, including Turner syndrome, and is associated with renal stones, both of which fit this patient.\n\nWhy A is not correct: The common iliac arteries begin where the abdominal aorta divides, at L4. This patient's fused kidneys have risen past that point; the band of renal tissue lies across the aorta itself at L3.\n\nWhy C is not correct: The median sacral artery is a small midline vessel that leaves the aorta near its bifurcation and descends into the pelvis. It lies below the L3 level at which this patient's kidneys stopped.\n\nWhy D is not correct: The renal arteries are paired vessels that leave the sides of the aorta to supply the kidneys. They do not cross the front of the aorta, so they cannot catch a band of renal tissue in the midline.\n\nWhy E is not correct: The superior mesenteric artery is a single anterior branch of the aorta, but it arises at L1. Kidneys rising from the pelvis with fused lower poles are stopped by the inferior mesenteric artery at L3 before they could reach it.",
+      "parts": {
+        "point": "A horseshoe kidney forms when the lower poles of the two kidneys fuse, and the fused kidney is caught beneath the inferior mesenteric artery as it rises from the pelvis. The band of renal tissue joining the lower poles across the front of the aorta at L3 identifies the anomaly.",
+        "right": "The kidneys ascend from the pelvis during fetal development. When the inferior poles are fused, the bridge of tissue between them meets the inferior mesenteric artery, which arises from the front of the aorta at L3, and the kidneys stay in the lower abdomen. Horseshoe kidney is more frequent in chromosomal aneuploidy, including Turner syndrome, and is associated with renal stones, both of which fit this patient.",
+        "wrong": {
+          "A": "The common iliac arteries begin where the abdominal aorta divides, at L4. This patient's fused kidneys have risen past that point; the band of renal tissue lies across the aorta itself at L3.",
+          "C": "The median sacral artery is a small midline vessel that leaves the aorta near its bifurcation and descends into the pelvis. It lies below the L3 level at which this patient's kidneys stopped.",
+          "D": "The renal arteries are paired vessels that leave the sides of the aorta to supply the kidneys. They do not cross the front of the aorta, so they cannot catch a band of renal tissue in the midline.",
+          "E": "The superior mesenteric artery is a single anterior branch of the aorta, but it arises at L1. Kidneys rising from the pelvis with fused lower poles are stopped by the inferior mesenteric artery at L3 before they could reach it."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In horseshoe kidney the inferior poles of both kidneys fuse, and during ascent from the pelvis the kidney is trapped under the inferior mesenteric artery.",
+          "page": 597
+        },
+        {
+          "part": "right",
+          "statement": "Kidneys ascend from the pelvis during fetal development; a horseshoe kidney is trapped under the inferior mesenteric artery and remains low in the abdomen.",
+          "page": 597
+        },
+        {
+          "part": "right",
+          "statement": "The inferior mesenteric artery is at vertebral level L3.",
+          "page": 371
+        },
+        {
+          "part": "right",
+          "statement": "Arteries supplying GI structures are single and branch anteriorly from the aorta.",
+          "page": 370
+        },
+        {
+          "part": "right",
+          "statement": "Horseshoe kidney has a higher incidence in chromosomal aneuploidy such as Turner syndrome and is associated with renal stones.",
+          "page": 597
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The abdominal aorta bifurcates at L4.",
+          "page": 681
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The aortic bifurcation gives rise to the common iliac arteries.",
+          "page": null,
+          "note": "not found in First Aid; searched: common iliac, bifurcat. First Aid 2026 p. 681 gives the level of the aortic bifurcation but does not name the branches"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The median sacral artery is a small midline branch that leaves the aorta near its bifurcation and descends into the pelvis.",
+          "page": null,
+          "note": "not found in First Aid; searched: median sacral (no page contains the term)"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Arteries supplying non-GI structures are paired and branch laterally and posteriorly from the aorta.",
+          "page": 370,
+          "note": "general statement on the page; the renal artery is not named there. The figure on First Aid 2026 p. 597 labels the renal artery"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The superior mesenteric artery is at vertebral level L1 and the inferior mesenteric artery at L3.",
+          "page": 371
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Arteries supplying GI structures are single and branch anteriorly.",
+          "page": 370
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "status": "approved",
+      "questionHash": "30a3b9fe3b2b274c703ad94f12ea894dbdd51592e39232322388f0f6b042f7a9",
+      "text": "A patient who has decision-making capacity may decline a recommended treatment, and the physician's task is to understand the decision, not to override it. This patient shows capacity by accurately describing his diagnosis, the operation and its risks, and what is likely to happen without it.\n\nWhy B is correct: A patient who can make his own decisions is entitled to decline treatment, and respect for autonomy binds the physician to honor that. This patient understands his situation and can reason about it, so his refusal stands, and his children's wishes do not change that. Asking why he has decided against the operation keeps the conversation with the patient himself and may bring out a fear, a misunderstanding or a goal that the physician can address, while leaving the choice with him.\n\nWhy A is not correct: Consent from a surrogate such as an adult child is sought only when a patient has lost decision-making capacity. This patient understands his diagnosis and the consequences of refusing and has a normal mental status examination, so the decision is his alone.\n\nWhy C is not correct: A court order would force an operation on a patient who has refused it. Nothing in this case allows that: he has capacity and understands the choice, and consent must be voluntary.\n\nWhy D is not correct: Capacity is the ability to understand the relevant information and to reason to one's own decision, and the treating physician can judge it. This patient has already shown it by describing his diagnosis, the operation and the consequences of declining, and his mental status examination is normal, so a psychiatric evaluation is not needed; disagreeing with the surgeon's advice is not evidence of impaired capacity.\n\nWhy E is not correct: Scheduling the operation ignores a clear refusal. Informed consent has to be given voluntarily before treatment, and a patient with capacity has the right to choose no treatment.",
+      "parts": {
+        "point": "A patient who has decision-making capacity may decline a recommended treatment, and the physician's task is to understand the decision, not to override it. This patient shows capacity by accurately describing his diagnosis, the operation and its risks, and what is likely to happen without it.",
+        "right": "A patient who can make his own decisions is entitled to decline treatment, and respect for autonomy binds the physician to honor that. This patient understands his situation and can reason about it, so his refusal stands, and his children's wishes do not change that. Asking why he has decided against the operation keeps the conversation with the patient himself and may bring out a fear, a misunderstanding or a goal that the physician can address, while leaving the choice with him.",
+        "wrong": {
+          "A": "Consent from a surrogate such as an adult child is sought only when a patient has lost decision-making capacity. This patient understands his diagnosis and the consequences of refusing and has a normal mental status examination, so the decision is his alone.",
+          "C": "A court order would force an operation on a patient who has refused it. Nothing in this case allows that: he has capacity and understands the choice, and consent must be voluntary.",
+          "D": "Capacity is the ability to understand the relevant information and to reason to one's own decision, and the treating physician can judge it. This patient has already shown it by describing his diagnosis, the operation and the consequences of declining, and his mental status examination is normal, so a psychiatric evaluation is not needed; disagreeing with the surgeon's advice is not evidence of impaired capacity.",
+          "E": "Scheduling the operation ignores a clear refusal. Informed consent has to be given voluntarily before treatment, and a patient with capacity has the right to choose no treatment."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Informed consent requires understanding and capacity (the ability to reason and make one's own decisions); patients must understand their diagnosis and the risks and benefits of treatment and of alternatives, including no treatment.",
+          "page": 269
+        },
+        {
+          "part": "point",
+          "statement": "The physician should seek to understand a capacitated patient's refusal, not override it.",
+          "page": 268,
+          "note": "the page states the duty to honor the patient's preference; 'seek to understand' is not stated in First Aid (searched: 'refus', 'explore', 'autonomy')"
+        },
+        {
+          "part": "right",
+          "statement": "Autonomy: obligation to honor patients' preference in accepting or not accepting medical care.",
+          "page": 268
+        },
+        {
+          "part": "right",
+          "statement": "Exploring the patient's reasons is the appropriate next step when a capacitated patient refuses treatment.",
+          "page": null,
+          "note": "not found in First Aid; searched: 'refus', 'explore', 'autonomy', 'decision-making capacity' (First Aid 2026 p. 268 and First Aid 2026 p. 269 give the principles but not this step)"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Surrogates (spouse, then adult children, and so on) decide only if a patient loses decision-making capacity.",
+          "page": 270
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Informed consent requires voluntariness: freedom from coercion and manipulation.",
+          "page": 269
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A court order is not appropriate for a capacitated adult's refusal.",
+          "page": null,
+          "note": "not found in First Aid; searched: 'court' (index and reference pages only), 'involuntary'; the sentence rests on the consent requirements on First Aid 2026 p. 269"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Capacity is the ability to reason and make one's own decisions, and understanding is the ability to comprehend.",
+          "page": 269
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A psychiatric evaluation is not required; disagreement with advice is not evidence of impaired capacity.",
+          "page": null,
+          "note": "not found in First Aid; searched: 'capacity', 'psychiatr' on the ethics pages"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Consent must be voluntary, and patients must understand alternative options including no treatment.",
+          "page": 269
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Capacity is determined by a physician, for a specific decision.",
+          "page": 268
+        }
+      ]
+    },
+    {
+      "id": "q556",
+      "status": "approved",
+      "questionHash": "39eadc2034fadb0cc39d26dd5469ba5af991d32180caa8d85a2825d768172864",
+      "text": "A mother with phenylketonuria who is not on a phenylalanine-restricted diet during pregnancy exposes the fetus to increased phenylalanine concentrations, which can cause growth restriction, microcephaly and congenital heart defects.\n\nWhy D is correct: The mother's disorder was found on newborn screening, was treated by restricting one essential amino acid, and now shows fair skin and a musty body odor, which identifies phenylketonuria. Because she did not resume the diet before or during the pregnancy, her phenylalanine concentration was increased throughout gestation. A high maternal phenylalanine concentration harms the developing fetus: the newborn can be small, with a small head, a heart malformation and later intellectual disability. This boy has the low weight, the microcephaly and a ventricular septal defect.\n\nWhy A is not correct: Galactose accumulates in classic galactosemia, which is treated by excluding galactose and lactose from the diet and causes cataracts in infancy. The mother's diet restricted an essential amino acid, not a sugar, and her fair skin and musty odor indicate phenylketonuria.\n\nWhy B is not correct: Homocysteine is increased in homocystinuria. That disorder can also cause fair skin and can also be treated by restricting an essential amino acid (methionine), but it is marked by lens subluxation, a marfanoid habitus, osteoporosis and thrombosis, none of which is described in the mother. Her musty body odor identifies phenylketonuria.\n\nWhy C is not correct: Leucine is one of the branched-chain amino acids that accumulate in maple syrup urine disease, in which body secretions smell of maple syrup or burnt sugar and the diet restricts isoleucine, leucine and valine. The mother's diet restricted one amino acid and her odor is musty, which indicates phenylketonuria.\n\nWhy E is not correct: Phenylalanine hydroxylase, the enzyme that is deficient in phenylketonuria, makes tyrosine from phenylalanine. With the enzyme deficient, tyrosine has to come from the diet and is supplemented; it is not the substance in excess. The amino acid that is increased and that harms the fetus is phenylalanine.",
+      "parts": {
+        "point": "A mother with phenylketonuria who is not on a phenylalanine-restricted diet during pregnancy exposes the fetus to increased phenylalanine concentrations, which can cause growth restriction, microcephaly and congenital heart defects.",
+        "right": "The mother's disorder was found on newborn screening, was treated by restricting one essential amino acid, and now shows fair skin and a musty body odor, which identifies phenylketonuria. Because she did not resume the diet before or during the pregnancy, her phenylalanine concentration was increased throughout gestation. A high maternal phenylalanine concentration harms the developing fetus: the newborn can be small, with a small head, a heart malformation and later intellectual disability. This boy has the low weight, the microcephaly and a ventricular septal defect.",
+        "wrong": {
+          "A": "Galactose accumulates in classic galactosemia, which is treated by excluding galactose and lactose from the diet and causes cataracts in infancy. The mother's diet restricted an essential amino acid, not a sugar, and her fair skin and musty odor indicate phenylketonuria.",
+          "B": "Homocysteine is increased in homocystinuria. That disorder can also cause fair skin and can also be treated by restricting an essential amino acid (methionine), but it is marked by lens subluxation, a marfanoid habitus, osteoporosis and thrombosis, none of which is described in the mother. Her musty body odor identifies phenylketonuria.",
+          "C": "Leucine is one of the branched-chain amino acids that accumulate in maple syrup urine disease, in which body secretions smell of maple syrup or burnt sugar and the diet restricts isoleucine, leucine and valine. The mother's diet restricted one amino acid and her odor is musty, which indicates phenylketonuria.",
+          "E": "Phenylalanine hydroxylase, the enzyme that is deficient in phenylketonuria, makes tyrosine from phenylalanine. With the enzyme deficient, tyrosine has to come from the diet and is supplemented; it is not the substance in excess. The amino acid that is increased and that harms the fetus is phenylalanine."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Increased phenylalanine in pregnant patients with untreated PKU can cause fetal growth restriction, microcephaly, intellectual disability and congenital heart defects; it can be prevented with dietary measures.",
+          "page": 82
+        },
+        {
+          "part": "right",
+          "statement": "PKU is detected by neonatal screening, is treated by decreasing dietary phenylalanine, and its findings include hypopigmented skin and a musty body odor.",
+          "page": 82
+        },
+        {
+          "part": "right",
+          "statement": "Increased phenylalanine in a pregnancy with untreated phenylketonuria can restrict fetal growth and cause microcephaly, intellectual disability and heart defects.",
+          "page": 82,
+          "note": "The page says congenital heart defects without naming ventricular septal defect."
+        },
+        {
+          "part": "right",
+          "statement": "Phenylalanine is an essential amino acid.",
+          "page": null,
+          "note": "Taken from the stem (the diet restricted one essential amino acid); the list of essential amino acids was not looked up in First Aid."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Disorders of galactose metabolism cause infantile cataracts; classic galactosemia is treated by excluding galactose and lactose from the diet.",
+          "page": 78
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Homocystinuria: excess homocysteine with osteoporosis, marfanoid habitus, lens subluxation and thrombosis; hypopigmented skin also occurs; cystathionine synthase deficiency is treated with less methionine in the diet.",
+          "page": 83
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Maple syrup urine disease: blocked degradation of isoleucine, leucine and valine; secretions smell like maple syrup or burnt sugar; treated by restricting those three amino acids.",
+          "page": 82
+        },
+        {
+          "part": "wrong.E",
+          "statement": "PKU is caused by decreased phenylalanine hydroxylase, which converts phenylalanine to tyrosine; tyrosine becomes essential and is increased in the diet as treatment.",
+          "page": 82,
+          "note": "The conversion of phenylalanine to tyrosine is carried by the pathway figure on this page; the text states that tyrosine becomes essential and that treatment increases dietary tyrosine."
+        }
+      ]
+    },
+    {
+      "id": "q94",
+      "status": "approved",
+      "questionHash": "6e1668b2587989ad9f38a709b57dea6a28b784f02e1f212b7f720a39313be192",
+      "text": "A 46,XY newborn with testes, a normal serum testosterone concentration and an increased ratio of testosterone to dihydrotestosterone cannot convert testosterone to dihydrotestosterone. Undervirilized external genitalia at birth that masculinize at puberty is the pattern of 5α-reductase deficiency.\n\nWhy F is correct: 5α-Reductase converts testosterone to dihydrotestosterone, and dihydrotestosterone is the androgen that forms the penis and scrotum in the fetus. Without it, a 46,XY fetus has atypical external genitalia despite normal testes and a normal testosterone concentration, which is why this newborn has a small phallus and an increased testosterone-to-dihydrotestosterone ratio. Testosterone itself is intact, so at puberty the rise in testosterone enlarges the phallus and deepens the voice.\n\nWhy A is not correct: Aromatase converts androgens to estrogens; its deficiency virilizes a female (46,XX) infant and the mother during pregnancy. It does not impair formation of dihydrotestosterone, so it would not cause undervirilized genitalia in a 46,XY newborn or an increased testosterone-to-dihydrotestosterone ratio, and this pregnancy was uncomplicated.\n\nWhy B is not correct: 17α-Hydroxylase deficiency can cause atypical genitalia with undescended testes in a 46,XY newborn, but it does so by decreasing sex hormone synthesis, and it causes hypertension and hypokalemia from mineralocorticoid excess. This newborn's testosterone and electrolyte concentrations are within the reference ranges.\n\nWhy C is not correct: 21-Hydroxylase deficiency decreases cortisol and mineralocorticoids and increases adrenal androgens, causing virilization of 46,XX infants and salt wasting with hyperkalemia. This newborn is 46,XY and undervirilized, and the serum electrolyte concentrations are within the reference ranges.\n\nWhy D is not correct: 17β-Hydroxysteroid dehydrogenase converts androstenedione to testosterone, so its deficiency in a 46,XY newborn causes undervirilization with a decreased testosterone concentration. This newborn's testosterone concentration is within the reference range and the defect lies after testosterone, as shown by the increased testosterone-to-dihydrotestosterone ratio. That deficiency can also virilize at puberty, so it is the laboratory result that separates the two.\n\nWhy E is not correct: Placental sulfatase deficiency impairs placental estrogen synthesis during pregnancy and is associated with ichthyosis in affected boys; it does not affect androgen action on the genitalia. It would not explain atypical genitalia or an increased testosterone-to-dihydrotestosterone ratio.",
+      "parts": {
+        "point": "A 46,XY newborn with testes, a normal serum testosterone concentration and an increased ratio of testosterone to dihydrotestosterone cannot convert testosterone to dihydrotestosterone. Undervirilized external genitalia at birth that masculinize at puberty is the pattern of 5α-reductase deficiency.",
+        "right": "5α-Reductase converts testosterone to dihydrotestosterone, and dihydrotestosterone is the androgen that forms the penis and scrotum in the fetus. Without it, a 46,XY fetus has atypical external genitalia despite normal testes and a normal testosterone concentration, which is why this newborn has a small phallus and an increased testosterone-to-dihydrotestosterone ratio. Testosterone itself is intact, so at puberty the rise in testosterone enlarges the phallus and deepens the voice.",
+        "wrong": {
+          "A": "Aromatase converts androgens to estrogens; its deficiency virilizes a female (46,XX) infant and the mother during pregnancy. It does not impair formation of dihydrotestosterone, so it would not cause undervirilized genitalia in a 46,XY newborn or an increased testosterone-to-dihydrotestosterone ratio, and this pregnancy was uncomplicated.",
+          "B": "17α-Hydroxylase deficiency can cause atypical genitalia with undescended testes in a 46,XY newborn, but it does so by decreasing sex hormone synthesis, and it causes hypertension and hypokalemia from mineralocorticoid excess. This newborn's testosterone and electrolyte concentrations are within the reference ranges.",
+          "C": "21-Hydroxylase deficiency decreases cortisol and mineralocorticoids and increases adrenal androgens, causing virilization of 46,XX infants and salt wasting with hyperkalemia. This newborn is 46,XY and undervirilized, and the serum electrolyte concentrations are within the reference ranges.",
+          "D": "17β-Hydroxysteroid dehydrogenase converts androstenedione to testosterone, so its deficiency in a 46,XY newborn causes undervirilization with a decreased testosterone concentration. This newborn's testosterone concentration is within the reference range and the defect lies after testosterone, as shown by the increased testosterone-to-dihydrotestosterone ratio. That deficiency can also virilize at puberty, so it is the laboratory result that separates the two.",
+          "E": "Placental sulfatase deficiency impairs placental estrogen synthesis during pregnancy and is associated with ichthyosis in affected boys; it does not affect androgen action on the genitalia. It would not explain atypical genitalia or an increased testosterone-to-dihydrotestosterone ratio."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "5α-Reductase deficiency (46,XY) is an inability to convert testosterone to DHT, with atypical genitalia until puberty, when increased testosterone causes masculinization; testosterone is normal and internal genitalia are normal.",
+          "page": 656
+        },
+        {
+          "part": "point",
+          "statement": "An increased testosterone-to-DHT ratio is the laboratory finding of 5α-reductase deficiency.",
+          "page": null,
+          "note": "the ratio itself is not stated in First Aid; it follows from the inability to convert testosterone to DHT with normal testosterone on First Aid 2026 p. 656"
+        },
+        {
+          "part": "right",
+          "statement": "Testosterone is converted to DHT by 5α-reductase; DHT drives early differentiation of the penis, scrotum and prostate.",
+          "page": 653
+        },
+        {
+          "part": "right",
+          "statement": "In 5α-reductase deficiency, external genitalia are atypical until puberty, when increased testosterone causes masculinization and growth of the external genitalia.",
+          "page": 656
+        },
+        {
+          "part": "right",
+          "statement": "Testosterone is responsible for deepening of the voice and growth of the penis at puberty.",
+          "page": 653
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aromatase converts androgens to estrogens.",
+          "page": 653
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aromatase deficiency causes virilization of the female infant (atypical genitalia) and of the mother during pregnancy.",
+          "page": 656
+        },
+        {
+          "part": "wrong.B",
+          "statement": "17α-Hydroxylase deficiency: decreased sex hormones, increased blood pressure, decreased potassium, increased 11-deoxycorticosterone; XY presents with atypical genitalia and undescended testes.",
+          "page": 339
+        },
+        {
+          "part": "wrong.C",
+          "statement": "21-Hydroxylase deficiency: decreased mineralocorticoids and cortisol, increased sex hormones, increased potassium, salt wasting in infancy, virilization in XX.",
+          "page": 339
+        },
+        {
+          "part": "wrong.D",
+          "statement": "17β-Hydroxysteroid dehydrogenase converts androstenedione to testosterone; its deficiency causes 46,XY undervirilization with decreased testosterone and can virilize at puberty.",
+          "page": null,
+          "note": "not found in First Aid; searched: 17β-hydroxysteroid, hydroxysteroid, 17β. The steroid pathway figure on First Aid 2026 p. 339 places testosterone after androstenedione but does not name the enzyme."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Placental sulfatase deficiency impairs placental estrogen synthesis and is associated with (X-linked) ichthyosis; it does not cause atypical genitalia.",
+          "page": null,
+          "note": "not found in First Aid; searched: sulfatase, placental sulfatase, ichthyosis. Only lysosomal sulfatases appear (First Aid 2026 p. 86)."
+        }
+      ]
+    },
+    {
+      "id": "q95",
+      "status": "approved",
+      "questionHash": "a700a96e38bae60aa9f958b6d162a5a036b0a887beab334992eaa4540b6065b9",
+      "text": "Parathyroid hormone acts on the kidney to retain calcium, waste phosphate, and activate vitamin D. An infusion in a healthy man produces all three effects.\n\nWhy C is correct: Parathyroid hormone increases calcium reabsorption in the distal convoluted tubule. In the proximal convoluted tubule it inhibits sodium-phosphate cotransport, so phosphate reabsorption falls and urinary phosphate rises. It also activates 1α-hydroxylase in the proximal tubule, which increases synthesis of 1,25-dihydroxycholecalciferol.\n\nWhy A is not correct: The calcium and 1,25-dihydroxycholecalciferol columns are correct, but phosphate reabsorption does not increase. Parathyroid hormone inhibits sodium-phosphate cotransport in the proximal tubule, which decreases phosphate reabsorption.\n\nWhy B is not correct: Only the calcium column is correct. Parathyroid hormone decreases phosphate reabsorption in the proximal tubule and activates 1α-hydroxylase there, so 1,25-dihydroxycholecalciferol synthesis increases.\n\nWhy D is not correct: The calcium and phosphate columns are correct, but 1,25-dihydroxycholecalciferol synthesis does not decrease. Parathyroid hormone activates renal 1α-hydroxylase, which increases its synthesis.\n\nWhy E is not correct: Every column is the reverse of the action of parathyroid hormone, which increases calcium reabsorption, decreases phosphate reabsorption, and increases 1,25-dihydroxycholecalciferol synthesis.\n\nWhy F is not correct: The phosphate and 1,25-dihydroxycholecalciferol columns are correct, but calcium reabsorption does not decrease. Parathyroid hormone increases calcium reabsorption in the distal convoluted tubule.",
+      "parts": {
+        "point": "Parathyroid hormone acts on the kidney to retain calcium, waste phosphate, and activate vitamin D. An infusion in a healthy man produces all three effects.",
+        "right": "Parathyroid hormone increases calcium reabsorption in the distal convoluted tubule. In the proximal convoluted tubule it inhibits sodium-phosphate cotransport, so phosphate reabsorption falls and urinary phosphate rises. It also activates 1α-hydroxylase in the proximal tubule, which increases synthesis of 1,25-dihydroxycholecalciferol.",
+        "wrong": {
+          "A": "The calcium and 1,25-dihydroxycholecalciferol columns are correct, but phosphate reabsorption does not increase. Parathyroid hormone inhibits sodium-phosphate cotransport in the proximal tubule, which decreases phosphate reabsorption.",
+          "B": "Only the calcium column is correct. Parathyroid hormone decreases phosphate reabsorption in the proximal tubule and activates 1α-hydroxylase there, so 1,25-dihydroxycholecalciferol synthesis increases.",
+          "D": "The calcium and phosphate columns are correct, but 1,25-dihydroxycholecalciferol synthesis does not decrease. Parathyroid hormone activates renal 1α-hydroxylase, which increases its synthesis.",
+          "E": "Every column is the reverse of the action of parathyroid hormone, which increases calcium reabsorption, decreases phosphate reabsorption, and increases 1,25-dihydroxycholecalciferol synthesis.",
+          "F": "The phosphate and 1,25-dihydroxycholecalciferol columns are correct, but calcium reabsorption does not decrease. Parathyroid hormone increases calcium reabsorption in the distal convoluted tubule."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "PTH increases renal calcium reabsorption, decreases phosphate reabsorption, and increases calcitriol production.",
+          "page": 336
+        },
+        {
+          "part": "right",
+          "statement": "PTH increases calcium reabsorption from the distal convoluted tubule.",
+          "page": 336
+        },
+        {
+          "part": "right",
+          "statement": "PTH inhibits sodium-phosphate cotransport in the proximal convoluted tubule, increasing phosphate excretion.",
+          "page": 603
+        },
+        {
+          "part": "right",
+          "statement": "PTH decreases phosphate reabsorption in the PCT and increases urine phosphate.",
+          "page": 336
+        },
+        {
+          "part": "right",
+          "statement": "PTH increases 1,25-(OH)2 D3 production by activating 1α-hydroxylase in the PCT.",
+          "page": 336
+        },
+        {
+          "part": "wrong.A",
+          "statement": "PTH inhibits sodium-phosphate cotransport in the proximal tubule.",
+          "page": 603
+        },
+        {
+          "part": "wrong.A",
+          "statement": "PTH decreases phosphate reabsorption in the PCT.",
+          "page": 336
+        },
+        {
+          "part": "wrong.B",
+          "statement": "PTH decreases phosphate reabsorption in the PCT and activates 1α-hydroxylase in the PCT, increasing calcitriol production.",
+          "page": 336
+        },
+        {
+          "part": "wrong.D",
+          "statement": "PTH activates 1α-hydroxylase, increasing 1,25-(OH)2 D3 production.",
+          "page": 336
+        },
+        {
+          "part": "wrong.E",
+          "statement": "PTH increases calcium reabsorption, decreases phosphate reabsorption, and increases calcitriol production.",
+          "page": 336
+        },
+        {
+          "part": "wrong.F",
+          "statement": "PTH increases calcium reabsorption from the distal convoluted tubule.",
+          "page": 336
+        }
+      ]
+    },
+    {
+      "id": "q146",
+      "status": "approved",
+      "questionHash": "5d48505320c858950eed21935a93a2fce18d93997c5512eb9cf64c7f391ed8c8",
+      "text": "Warfarin works by limiting the supply of reduced vitamin K, so a large new dietary source of vitamin K weakens its effect. This patient's INR fell from his usual range to 1.4 one month after he began eating leafy greens every day, with no change in dose, adherence or other medications.\n\nWhy C is correct: Clotting factors II, VII, IX and X work only after a carboxylation step that needs reduced vitamin K. Epoxide reductase regenerates reduced vitamin K, and warfarin inhibits that enzyme. Leafy greens such as spinach and kale are dietary sources of vitamin K, so a large daily salad delivers much more of it: the supply of reduced vitamin K rises in spite of warfarin, more functional clotting factors are made, and the INR falls.\n\nWhy A is not correct: Decreased intestinal absorption of warfarin would lower the INR, but nothing in the history suggests it: he takes every dose and has started no medication or supplement that could bind the drug in the gut. The new salad acts by supplying vitamin K, not by keeping warfarin from being absorbed.\n\nWhy B is not correct: Displacement of warfarin from albumin would increase the free, active fraction of the drug and so raise the INR, not lower it. It is also caused by another drug competing for binding, and he has started no new medications.\n\nWhy D is not correct: Warfarin is metabolized by cytochrome P-450 (CYP2C9), and faster hepatic clearance would lower the INR, but that requires an enzyme inducer. He has started no new medications or herbal supplements and does not drink alcohol, so there is nothing to induce the enzyme.\n\nWhy E is not correct: Antithrombin is a natural anticoagulant: it inactivates thrombin and factor Xa, and heparin works through it. Making more of it could not make blood clot faster, which is what a lower INR means. It is also not a vitamin K-dependent protein.",
+      "parts": {
+        "point": "Warfarin works by limiting the supply of reduced vitamin K, so a large new dietary source of vitamin K weakens its effect. This patient's INR fell from his usual range to 1.4 one month after he began eating leafy greens every day, with no change in dose, adherence or other medications.",
+        "right": "Clotting factors II, VII, IX and X work only after a carboxylation step that needs reduced vitamin K. Epoxide reductase regenerates reduced vitamin K, and warfarin inhibits that enzyme. Leafy greens such as spinach and kale are dietary sources of vitamin K, so a large daily salad delivers much more of it: the supply of reduced vitamin K rises in spite of warfarin, more functional clotting factors are made, and the INR falls.",
+        "wrong": {
+          "A": "Decreased intestinal absorption of warfarin would lower the INR, but nothing in the history suggests it: he takes every dose and has started no medication or supplement that could bind the drug in the gut. The new salad acts by supplying vitamin K, not by keeping warfarin from being absorbed.",
+          "B": "Displacement of warfarin from albumin would increase the free, active fraction of the drug and so raise the INR, not lower it. It is also caused by another drug competing for binding, and he has started no new medications.",
+          "D": "Warfarin is metabolized by cytochrome P-450 (CYP2C9), and faster hepatic clearance would lower the INR, but that requires an enzyme inducer. He has started no new medications or herbal supplements and does not drink alcohol, so there is nothing to induce the enzyme.",
+          "E": "Antithrombin is a natural anticoagulant: it inactivates thrombin and factor Xa, and heparin works through it. Making more of it could not make blood clot faster, which is what a lower INR means. It is also not a vitamin K-dependent protein."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Warfarin inhibits vitamin K epoxide reductase, and so vitamin K-dependent carboxylation of clotting factors.",
+          "page": 441
+        },
+        {
+          "part": "point",
+          "statement": "Leafy greens are a dietary source of vitamin K.",
+          "page": 69
+        },
+        {
+          "part": "right",
+          "statement": "Vitamin K is activated by epoxide reductase to the reduced form, a cofactor for gamma-carboxylation of glutamic acid residues on clotting proteins; needed for factors II, VII, IX, X (and proteins C and S).",
+          "page": 69
+        },
+        {
+          "part": "right",
+          "statement": "Warfarin inhibits vitamin K epoxide reductase by competing with vitamin K.",
+          "page": 441
+        },
+        {
+          "part": "right",
+          "statement": "Dietary sources of vitamin K include leafy greens.",
+          "page": 69,
+          "note": "the page says 'leafy greens' without naming spinach or kale"
+        },
+        {
+          "part": "right",
+          "statement": "Warfarin prolongs the INR, which is the test used to follow patients taking it; more functional clotting factors therefore means a lower INR.",
+          "page": 431,
+          "note": "The page says the INR is the test used to follow patients taking warfarin, which prolongs it; that more functional clotting factors lower the INR is the inference from that."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Reduced intestinal absorption of warfarin (for example from a drug that binds it in the gut) would lower the INR.",
+          "page": null,
+          "note": "not found in First Aid; searched: 'warfarin' on every page that mentions it, 'absorption'; the sentence otherwise applies the stem"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Displacing warfarin from albumin raises the free fraction of the drug and would raise the INR; it is caused by a competing drug.",
+          "page": null,
+          "note": "not found in First Aid; searched: 'albumin', 'protein-bound', 'plasma protein', 'displace' on the pharmacology and warfarin pages"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Warfarin is metabolized by cytochrome P-450 (CYP2C9).",
+          "page": 441
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Warfarin is a cytochrome P-450 substrate; inducers include St. John's wort (a herbal supplement) and chronic alcohol overuse, as well as several drugs.",
+          "page": 251
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Antithrombin inhibits thrombin and factor Xa (its principal targets); heparin enhances its activity.",
+          "page": 419
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The vitamin K-dependent proteins are factors II, VII, IX, X and proteins C and S; antithrombin is not among them.",
+          "page": 69,
+          "note": "the page lists the vitamin K-dependent proteins; that antithrombin is absent from the list is my reading, the page does not say so in words"
+        }
+      ]
+    },
+    {
+      "id": "q234",
+      "status": "approved",
+      "questionHash": "2cffd68d0f7e656e19a83baa8101d2aedfff0373c2c9797543a5b291560fee70",
+      "text": "A rapidly growing jaw mass in a child in Africa, composed of sheets of lymphocytes with scattered debris-filled macrophages, is Burkitt lymphoma, in which a t(8;14) translocation places MYC next to the immunoglobulin heavy-chain locus and causes its overexpression.\n\nWhy E is correct: The jaw location in an African child and the biopsy, in which pale debris-laden macrophages are scattered through a dense lymphoid infiltrate (the starry sky appearance), identify the endemic form of Burkitt lymphoma. This tumor carries a t(8;14) translocation that moves the MYC gene on chromosome 8 next to the immunoglobulin heavy-chain gene region on chromosome 14. Because the heavy-chain genes are constitutively expressed, MYC, which encodes a transcription factor, is overexpressed, consistent with the very high proportion of dividing cells in this tumor.\n\nWhy A is not correct: ALK encodes a receptor tyrosine kinase that is associated with lung adenocarcinoma. A jaw mass in an African child with sheets of lymphocytes and debris-filled macrophages is Burkitt lymphoma, which is driven by MYC.\n\nWhy B is not correct: BCL2 is overexpressed in follicular lymphoma through a t(14;18) translocation and acts by inhibiting apoptosis; follicular lymphoma occurs in adults and follows an indolent course with waxing and waning lymphadenopathy. This child's rapidly enlarging jaw mass with a starry sky pattern is Burkitt lymphoma.\n\nWhy C is not correct: BCR-ABL is the fusion product of the t(9;22) translocation, the Philadelphia chromosome, found in chronic myelogenous leukemia and less commonly in acute lymphoblastic leukemia. It is not the abnormality of a jaw tumor made of sheets of lymphocytes with debris-filled macrophages, which is Burkitt lymphoma.\n\nWhy D is not correct: Cyclin D1 is overexpressed in mantle cell lymphoma through a t(11;14) translocation; that tumor occurs in adults, mostly men. A jaw mass in a 7-year-old African boy with a starry sky pattern on biopsy is Burkitt lymphoma, which has a t(8;14) translocation involving MYC.",
+      "parts": {
+        "point": "A rapidly growing jaw mass in a child in Africa, composed of sheets of lymphocytes with scattered debris-filled macrophages, is Burkitt lymphoma, in which a t(8;14) translocation places MYC next to the immunoglobulin heavy-chain locus and causes its overexpression.",
+        "right": "The jaw location in an African child and the biopsy, in which pale debris-laden macrophages are scattered through a dense lymphoid infiltrate (the starry sky appearance), identify the endemic form of Burkitt lymphoma. This tumor carries a t(8;14) translocation that moves the MYC gene on chromosome 8 next to the immunoglobulin heavy-chain gene region on chromosome 14. Because the heavy-chain genes are constitutively expressed, MYC, which encodes a transcription factor, is overexpressed, consistent with the very high proportion of dividing cells in this tumor.",
+        "wrong": {
+          "A": "ALK encodes a receptor tyrosine kinase that is associated with lung adenocarcinoma. A jaw mass in an African child with sheets of lymphocytes and debris-filled macrophages is Burkitt lymphoma, which is driven by MYC.",
+          "B": "BCL2 is overexpressed in follicular lymphoma through a t(14;18) translocation and acts by inhibiting apoptosis; follicular lymphoma occurs in adults and follows an indolent course with waxing and waning lymphadenopathy. This child's rapidly enlarging jaw mass with a starry sky pattern is Burkitt lymphoma.",
+          "C": "BCR-ABL is the fusion product of the t(9;22) translocation, the Philadelphia chromosome, found in chronic myelogenous leukemia and less commonly in acute lymphoblastic leukemia. It is not the abnormality of a jaw tumor made of sheets of lymphocytes with debris-filled macrophages, which is Burkitt lymphoma.",
+          "D": "Cyclin D1 is overexpressed in mantle cell lymphoma through a t(11;14) translocation; that tumor occurs in adults, mostly men. A jaw mass in a 7-year-old African boy with a starry sky pattern on biopsy is Burkitt lymphoma, which has a t(8;14) translocation involving MYC."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Burkitt lymphoma: t(8;14) translocation of c-myc (8) and heavy-chain Ig (14); starry sky appearance with sheets of lymphocytes and interspersed tingible body macrophages; jaw lesion in the endemic form in Africa; more common in children.",
+          "page": 435
+        },
+        {
+          "part": "point",
+          "statement": "Genes translocated next to the constitutively expressed Ig heavy-chain region on chromosome 14 (eg, c-myc) are overexpressed.",
+          "page": 439
+        },
+        {
+          "part": "right",
+          "statement": "Jaw lesion in the endemic form in Africa; starry sky appearance; t(8;14).",
+          "page": 435
+        },
+        {
+          "part": "right",
+          "statement": "Ig heavy-chain genes on chromosome 14 are constitutively expressed, so c-myc translocated next to them is overexpressed.",
+          "page": 439
+        },
+        {
+          "part": "right",
+          "statement": "MYC (c-myc) encodes a transcription factor and is associated with Burkitt lymphoma.",
+          "page": 220
+        },
+        {
+          "part": "right",
+          "statement": "The high proportion of dividing cells (Ki-67 staining in nearly all cells) is consistent with MYC overexpression.",
+          "page": null,
+          "note": "not found in First Aid; searched: Ki-67, Ki67, mitotic, Burkitt. Ki-67 does not appear in the book. The closing clause can be cut if a sourced statement is required."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "ALK: receptor tyrosine kinase; associated neoplasm lung adenocarcinoma.",
+          "page": 220
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Follicular lymphoma: t(14;18) with BCL-2; adults; indolent course with painless waxing and waning lymphadenopathy; Bcl-2 inhibits apoptosis.",
+          "page": 435
+        },
+        {
+          "part": "wrong.B",
+          "statement": "BCL-2 is overexpressed when translocated next to the heavy-chain gene region (t(14;18), BCL-2 activation).",
+          "page": 439
+        },
+        {
+          "part": "wrong.C",
+          "statement": "t(9;22), Philadelphia chromosome: CML (BCR-ABL hybrid), ALL less commonly.",
+          "page": 439
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Mantle cell lymphoma: t(11;14) translocation of cyclin D1 and heavy-chain Ig; adult males much more than adult females.",
+          "page": 435
+        },
+        {
+          "part": "wrong.D",
+          "statement": "t(11;14) causes cyclin D1 activation.",
+          "page": 439
+        }
+      ]
+    },
+    {
+      "id": "q57",
+      "status": "approved",
+      "questionHash": "0b136d6db7c20c47d1dc3d98c534d4f34f63363d8b08b5e8bb68f245bd89051b",
+      "text": "Delusions, auditory hallucinations, disorganized speech and a flat affect, with functional decline lasting longer than 6 months and no mood episodes or substance use, meet the criteria for schizophrenia. The duration of illness is what separates it from brief psychotic disorder and schizophreniform disorder.\n\nWhy D is correct: This patient has four of the characteristic symptoms: a delusion that professors send him messages through the lighting, voices commenting on his actions, disorganized speech, and the negative symptom of flat affect. Schizophrenia requires at least two such symptoms, at least one of which is delusions, hallucinations or disorganized speech, with onset at least 6 months before diagnosis and at least 1 month of active symptoms. His illness began 9 months ago and active psychotic symptoms have been present for 7 months. The absence of mood episodes, the negative toxicology screening and the normal examination and laboratory studies exclude a mood, substance-induced or medical cause.\n\nWhy A is not correct: Brief psychotic disorder is psychosis that resolves within 1 month, usually after a stress. This patient's psychotic symptoms have been present for 7 months.\n\nWhy B is not correct: Delusional disorder is one or more delusions lasting longer than 1 month without other psychotic symptoms, and functioning apart from the delusion is otherwise unaffected. This patient also has auditory hallucinations, disorganized speech, a flat affect and declining academic performance.\n\nWhy C is not correct: Schizoaffective disorder combines the symptoms of schizophrenia with episodes of major depression or mania. This patient has had no periods of depressed or unusually elevated mood.\n\nWhy E is not correct: Schizophreniform disorder has the same symptoms as schizophrenia but lasts 1 to 6 months. This patient's illness began 9 months ago, and psychotic symptoms have been present for 7 months.\n\nWhy F is not correct: Schizotypal personality disorder is a lasting pattern of odd dress and manner, superstitious or magical ideas, and discomfort with other people; psychotic episodes, if they occur at all, are short and milder than those of schizophrenia. This patient has sustained delusions and hallucinations for 7 months with disorganized speech and a decline from his earlier functioning.",
+      "parts": {
+        "point": "Delusions, auditory hallucinations, disorganized speech and a flat affect, with functional decline lasting longer than 6 months and no mood episodes or substance use, meet the criteria for schizophrenia. The duration of illness is what separates it from brief psychotic disorder and schizophreniform disorder.",
+        "right": "This patient has four of the characteristic symptoms: a delusion that professors send him messages through the lighting, voices commenting on his actions, disorganized speech, and the negative symptom of flat affect. Schizophrenia requires at least two such symptoms, at least one of which is delusions, hallucinations or disorganized speech, with onset at least 6 months before diagnosis and at least 1 month of active symptoms. His illness began 9 months ago and active psychotic symptoms have been present for 7 months. The absence of mood episodes, the negative toxicology screening and the normal examination and laboratory studies exclude a mood, substance-induced or medical cause.",
+        "wrong": {
+          "A": "Brief psychotic disorder is psychosis that resolves within 1 month, usually after a stress. This patient's psychotic symptoms have been present for 7 months.",
+          "B": "Delusional disorder is one or more delusions lasting longer than 1 month without other psychotic symptoms, and functioning apart from the delusion is otherwise unaffected. This patient also has auditory hallucinations, disorganized speech, a flat affect and declining academic performance.",
+          "C": "Schizoaffective disorder combines the symptoms of schizophrenia with episodes of major depression or mania. This patient has had no periods of depressed or unusually elevated mood.",
+          "E": "Schizophreniform disorder has the same symptoms as schizophrenia but lasts 1 to 6 months. This patient's illness began 9 months ago, and psychotic symptoms have been present for 7 months.",
+          "F": "Schizotypal personality disorder is a lasting pattern of odd dress and manner, superstitious or magical ideas, and discomfort with other people; psychotic episodes, if they occur at all, are short and milder than those of schizophrenia. This patient has sustained delusions and hallucinations for 7 months with disorganized speech and a decline from his earlier functioning."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Schizophrenia: delusions, hallucinations, disorganized speech and negative symptoms (eg, blunted affect) are among the diagnostic symptoms; symptom onset at least 6 months before diagnosis; causes functional impairment.",
+          "page": 577
+        },
+        {
+          "part": "right",
+          "statement": "Diagnosis of schizophrenia requires at least 2 of the listed symptoms, including at least 1 of delusions, hallucinations or disorganized speech; onset at least 6 months before diagnosis with at least 1 month of active symptoms; blunted affect is a negative symptom.",
+          "page": 577
+        },
+        {
+          "part": "right",
+          "statement": "Mood, substance-induced and medical causes of psychosis must be excluded before diagnosing schizophrenia.",
+          "page": null,
+          "note": "the exclusion requirement is not stated in the schizophrenia entry on First Aid 2026 p. 577; the sentence otherwise applies the stem's negative findings"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Brief psychotic disorder: at least 1 positive symptom lasting between 1 day and 1 month, usually stress-related.",
+          "page": 577
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Delusional disorder: at least 1 delusion lasting more than 1 month, without a mood disorder or other psychotic symptoms; functioning otherwise unaffected.",
+          "page": 577
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Schizoaffective disorder shares symptoms with both schizophrenia and mood disorders (major depressive disorder or bipolar disorder).",
+          "page": 577
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Schizophreniform disorder: at least 2 symptoms lasting 1 to 6 months.",
+          "page": 577
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Schizotypal personality disorder: eccentric appearance, odd beliefs or magical thinking, interpersonal awkwardness.",
+          "page": 582
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Schizotypal personality disorder may include brief psychotic episodes that are less frequent and severe than in schizophrenia.",
+          "page": 577
+        }
+      ]
+    },
+    {
+      "id": "q151",
+      "status": "approved",
+      "questionHash": "ce4f12eb5ab7568d66b57c2ef63e18d7848f89d1372c9a4ddc9be655cef7fef6",
+      "text": "Displacement moves a feeling from the person who caused it onto a safer, uninvolved target. This resident said nothing to the attending who criticized her and that evening shouted at her roommate over a dish.\n\nWhy A is correct: The anger arose from the attending physician's criticism, but the resident did not express it toward the attending. It was released instead on her roommate, a neutral person, over a trivial matter. Moving a feeling off the person who caused it and onto a safer target in this way is displacement.\n\nWhy B is not correct: In projection a person ascribes her own unacceptable feeling to someone else. This resident does not claim that her roommate or the attending is the angry one; she expresses her own anger at a different person.\n\nWhy C is not correct: In reaction formation a person behaves in the opposite way to a feeling she cannot accept. That would appear as unusual warmth toward the attending, not as shouting at a roommate.\n\nWhy D is not correct: Regression is an involuntary return, under stress, to behaviors of an earlier stage of maturation. The feature of this resident's behavior is the change in the target of her anger, not a return to childlike behavior.\n\nWhy E is not correct: Splitting is seeing other people as wholly good or wholly bad, with no middle ground. This resident does not describe the attending or her roommate in all-good or all-bad terms.\n\nWhy F is not correct: Sublimation, a mature defense, channels an unacceptable impulse into a related activity that others approve of. Shouting at a roommate is not a socially acceptable outlet for anger at an attending.",
+      "parts": {
+        "point": "Displacement moves a feeling from the person who caused it onto a safer, uninvolved target. This resident said nothing to the attending who criticized her and that evening shouted at her roommate over a dish.",
+        "right": "The anger arose from the attending physician's criticism, but the resident did not express it toward the attending. It was released instead on her roommate, a neutral person, over a trivial matter. Moving a feeling off the person who caused it and onto a safer target in this way is displacement.",
+        "wrong": {
+          "B": "In projection a person ascribes her own unacceptable feeling to someone else. This resident does not claim that her roommate or the attending is the angry one; she expresses her own anger at a different person.",
+          "C": "In reaction formation a person behaves in the opposite way to a feeling she cannot accept. That would appear as unusual warmth toward the attending, not as shouting at a roommate.",
+          "D": "Regression is an involuntary return, under stress, to behaviors of an earlier stage of maturation. The feature of this resident's behavior is the change in the target of her anger, not a return to childlike behavior.",
+          "E": "Splitting is seeing other people as wholly good or wholly bad, with no middle ground. This resident does not describe the attending or her roommate in all-good or all-bad terms.",
+          "F": "Sublimation, a mature defense, channels an unacceptable impulse into a related activity that others approve of. Shouting at a roommate is not a socially acceptable outlet for anger at an attending."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Displacement is redirection of emotions or impulses to a neutral person or object.",
+          "page": 570
+        },
+        {
+          "part": "right",
+          "statement": "Displacement is redirection of emotions or impulses to a neutral person or object.",
+          "page": 570
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Projection is attributing an unacceptable internal impulse to an external source.",
+          "page": 571
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Reaction formation is replacing a warded-off idea or feeling with an emphasis on its opposite.",
+          "page": 571
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Regression is involuntarily turning back the maturational clock to behaviors previously demonstrated, under stress.",
+          "page": 571
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Splitting is believing that people are either all good or all bad at different times because of intolerance of ambiguity.",
+          "page": 571
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Sublimation is a mature defense: replacing an unacceptable wish with a course of action that is similar to the wish but socially acceptable.",
+          "page": 571
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "status": "approved",
+      "questionHash": "ab68e7b64930986f6a01552d22d1c7e454b18803725510126d45775e7400e50a",
+      "text": "Antibody to hepatitis B surface antigen as the only positive marker means immunity produced by vaccination. This healthy woman has anti-HBs but neither surface antigen nor antibody to core antigen, so she has never been infected.\n\nWhy D is correct: The hepatitis B vaccine contains surface antigen only, so a vaccinated person makes anti-HBs and nothing else. Antibody to core antigen appears only after exposure to the virus itself, and it is negative here, which excludes past as well as present infection. A negative HBsAg argues against current infection, and because total anti-HBc is also negative, the window period is excluded as well. Anti-HBs without anti-HBc in a well person with no history of liver disease therefore reflects vaccination.\n\nWhy A is not correct: In acute hepatitis B the surface antigen is positive and IgM antibody to core antigen is present, while anti-HBs has not yet appeared. This patient has the opposite pattern: negative HBsAg, negative anti-HBc and positive anti-HBs.\n\nWhy B is not correct: Chronic hepatitis B is marked by persistently positive surface antigen together with IgG antibody to core antigen, without anti-HBs. This patient's HBsAg and anti-HBc are both negative.\n\nWhy C is not correct: Recovery from natural infection also leaves anti-HBs, but it leaves IgG antibody to core antigen as well, because the immune system has met the whole virus. This patient's total anti-HBc is negative, so she has not been infected.\n\nWhy E is not correct: In the window period HBsAg has already cleared and anti-HBs has not yet risen, so the infection is detected only through IgM anti-HBc. This patient has the reverse: anti-HBs is positive and anti-HBc is negative. Total anti-HBc includes the IgM class, so a negative result rules the window period out.",
+      "parts": {
+        "point": "Antibody to hepatitis B surface antigen as the only positive marker means immunity produced by vaccination. This healthy woman has anti-HBs but neither surface antigen nor antibody to core antigen, so she has never been infected.",
+        "right": "The hepatitis B vaccine contains surface antigen only, so a vaccinated person makes anti-HBs and nothing else. Antibody to core antigen appears only after exposure to the virus itself, and it is negative here, which excludes past as well as present infection. A negative HBsAg argues against current infection, and because total anti-HBc is also negative, the window period is excluded as well. Anti-HBs without anti-HBc in a well person with no history of liver disease therefore reflects vaccination.",
+        "wrong": {
+          "A": "In acute hepatitis B the surface antigen is positive and IgM antibody to core antigen is present, while anti-HBs has not yet appeared. This patient has the opposite pattern: negative HBsAg, negative anti-HBc and positive anti-HBs.",
+          "B": "Chronic hepatitis B is marked by persistently positive surface antigen together with IgG antibody to core antigen, without anti-HBs. This patient's HBsAg and anti-HBc are both negative.",
+          "C": "Recovery from natural infection also leaves anti-HBs, but it leaves IgG antibody to core antigen as well, because the immune system has met the whole virus. This patient's total anti-HBc is negative, so she has not been infected.",
+          "E": "In the window period HBsAg has already cleared and anti-HBs has not yet risen, so the infection is detected only through IgM anti-HBc. This patient has the reverse: anti-HBs is positive and anti-HBc is negative. Total anti-HBc includes the IgM class, so a negative result rules the window period out."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Anti-HBs indicates immunity to hepatitis B due to vaccination or recovery from infection; the immunized pattern is anti-HBs alone.",
+          "page": 171,
+          "note": "the first half is in the text; 'anti-HBs alone' is carried by the table on this page, whose row marks did not extract"
+        },
+        {
+          "part": "right",
+          "statement": "The vaccine contains HBsAg and induces anti-HBs.",
+          "page": 171,
+          "note": "carried by the figure on this page (label 'HBsAg in vaccine' leading to anti-HBs)"
+        },
+        {
+          "part": "right",
+          "statement": "Anti-HBc indicates exposure to the virus (IgM acute or recent infection; IgG prior exposure or chronic infection).",
+          "page": 171
+        },
+        {
+          "part": "right",
+          "statement": "HBsAg indicates hepatitis B infection.",
+          "page": 171
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute infection: HBsAg positive, IgM anti-HBc positive, anti-HBs not yet present.",
+          "page": 171,
+          "note": "IgM anti-HBc in acute infection is in the text; the HBsAg-positive, anti-HBs-negative pattern is carried by the table and the time-course figure on this page, whose marks did not extract"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Chronic infection: HBsAg positive with IgG anti-HBc and no anti-HBs.",
+          "page": 171,
+          "note": "IgG anti-HBc in chronic infection and HBsAg as the marker of infection are in the text; the absence of anti-HBs and the word 'persistently' are carried by the table on this page, whose marks did not extract"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Recovery leaves anti-HBs and IgG anti-HBc.",
+          "page": 171,
+          "note": "anti-HBs after recovery and IgG anti-HBc as prior exposure are in the text; the combined recovery row is in the table, whose marks did not extract"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "IgM anti-HBc may be the sole positive marker of infection during the window period.",
+          "page": 171
+        }
+      ]
+    },
+    {
+      "id": "q165",
+      "status": "approved",
+      "questionHash": "bdbb80bf5bf81bceb707892a40903bab090adc394292ac5106118b65aa9faa11",
+      "text": "A reducible groin bulge that extends into the scrotum in an infant, with a sac that passes through the deep inguinal ring, is an indirect inguinal hernia, which is caused by failure of the processus vaginalis to close.\n\nWhy C is correct: The hernia sac in this infant enters the deep inguinal ring and reaches the scrotum, which is the course of an indirect inguinal hernia. The sac takes the route the testis took into the scrotum, because the processus vaginalis that accompanied it never closed and still connects the peritoneal cavity to the scrotum. Such hernias can appear in infancy, as in this boy, and affect males far more often than females.\n\nWhy A is not correct: A defect in the linea alba would produce a hernia in the midline of the anterior abdominal wall. This infant's bulge is in the groin and its sac passes through the deep inguinal ring into the scrotum, which is an indirect inguinal hernia.\n\nWhy B is not correct: Incomplete closure of the umbilical ring causes an umbilical hernia, a bulge at the umbilicus. This infant's bulge is in the right groin, extends into the scrotum and passes through the deep inguinal ring.\n\nWhy D is not correct: Weakness of the transversalis fascia lets abdominal contents push straight through the posterior wall of the inguinal canal, medial to the inferior epigastric vessels, without entering the deep ring. This direct inguinal hernia is usually an acquired defect of older men. This infant's sac passes through the deep inguinal ring, which makes the hernia indirect.\n\nWhy E is not correct: Widening of the femoral ring would allow a femoral hernia, which protrudes below the inguinal ligament through the femoral canal and is more common in females. This infant's hernia passes through the deep inguinal ring and extends into the scrotum, which is the course of an indirect inguinal hernia.",
+      "parts": {
+        "point": "A reducible groin bulge that extends into the scrotum in an infant, with a sac that passes through the deep inguinal ring, is an indirect inguinal hernia, which is caused by failure of the processus vaginalis to close.",
+        "right": "The hernia sac in this infant enters the deep inguinal ring and reaches the scrotum, which is the course of an indirect inguinal hernia. The sac takes the route the testis took into the scrotum, because the processus vaginalis that accompanied it never closed and still connects the peritoneal cavity to the scrotum. Such hernias can appear in infancy, as in this boy, and affect males far more often than females.",
+        "wrong": {
+          "A": "A defect in the linea alba would produce a hernia in the midline of the anterior abdominal wall. This infant's bulge is in the groin and its sac passes through the deep inguinal ring into the scrotum, which is an indirect inguinal hernia.",
+          "B": "Incomplete closure of the umbilical ring causes an umbilical hernia, a bulge at the umbilicus. This infant's bulge is in the right groin, extends into the scrotum and passes through the deep inguinal ring.",
+          "D": "Weakness of the transversalis fascia lets abdominal contents push straight through the posterior wall of the inguinal canal, medial to the inferior epigastric vessels, without entering the deep ring. This direct inguinal hernia is usually an acquired defect of older men. This infant's sac passes through the deep inguinal ring, which makes the hernia indirect.",
+          "E": "Widening of the femoral ring would allow a femoral hernia, which protrudes below the inguinal ligament through the femoral canal and is more common in females. This infant's hernia passes through the deep inguinal ring and extends into the scrotum, which is the course of an indirect inguinal hernia."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Indirect inguinal hernia protrudes through the internal (deep) inguinal ring and is caused by failure of the processus vaginalis to close.",
+          "page": 377
+        },
+        {
+          "part": "right",
+          "statement": "Indirect inguinal hernia follows the pathway of testicular descent, may be noticed in infants, and is much more common in males.",
+          "page": 377
+        },
+        {
+          "part": "right",
+          "statement": "A patent processus vaginalis leaves a channel between the peritoneal cavity and the scrotum.",
+          "page": 377,
+          "note": "carried by the figure on this page (intestinal loop within the spermatic cord reaching the testis); the text says only that the processus vaginalis failed to close."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A defect in the linea alba produces a midline anterior abdominal wall hernia.",
+          "page": null,
+          "note": "not found in First Aid; searched: linea alba, epigastric hernia. First Aid 2026 p. 376 shows the linea alba only as a figure label on the abdominal wall."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Umbilical hernia results from incomplete closure of the umbilical ring.",
+          "page": 61,
+          "note": "Stated on this page only in passing, under Down syndrome."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Direct inguinal hernia protrudes through the inguinal (Hesselbach) triangle medial to the inferior epigastric vessels, goes through the superficial ring only, and usually occurs in older males due to acquired weakness of the transversalis fascia.",
+          "page": 377
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Femoral hernia protrudes below the inguinal ligament through the femoral canal and is more common in females.",
+          "page": 377,
+          "note": "The page names the femoral canal; the femoral ring appears only as a figure label on First Aid 2026 p. 376. That widening of the ring is the cause is the option's own wording, not stated in the book."
+        }
+      ]
+    },
+    {
+      "id": "q199",
+      "status": "approved",
+      "questionHash": "50511c59e77df1565ae9dc988aeb8381291bce4588cd764367b1fd4d3347998d",
+      "text": "The monoclonal antibody used for osteoporosis and injected subcutaneously every 6 months is denosumab, which binds RANK ligand. Blocking RANK ligand prevents activation of osteoclasts and so decreases bone resorption.\n\nWhy C is correct: Osteoblasts express RANK ligand, which stimulates RANK receptors on osteoclasts and drives osteoclast activity. Denosumab is a monoclonal antibody against RANK ligand; by binding it, the drug acts like osteoprotegerin, the natural decoy receptor, and prevents the RANK-RANK ligand interaction. Osteoclast activity and bone resorption decrease, which treats the osteoporosis responsible for this patient's vertebral compression fracture.\n\nWhy A is not correct: Activation of the calcium-sensing receptor describes cinacalcet, which sensitizes that receptor in the parathyroid gland to calcium and decreases parathyroid hormone secretion. It is used for hyperparathyroidism, not osteoporosis, and it is not a monoclonal antibody.\n\nWhy B is not correct: Binding to bone hydroxyapatite describes the bisphosphonates, such as alendronate, which are pyrophosphate analogs that inhibit osteoclasts. They are not monoclonal antibodies.\n\nWhy D is not correct: Neutralization of sclerostin describes romosozumab, which is also a monoclonal antibody injected subcutaneously for osteoporosis. It is given monthly; the every-6-months schedule identifies denosumab.\n\nWhy E is not correct: Stimulation of the parathyroid hormone receptor describes teriparatide and abaloparatide, recombinant parathyroid hormone analogs that increase osteoblast activity when given in pulses. They are peptide hormone analogs, not monoclonal antibodies.",
+      "parts": {
+        "point": "The monoclonal antibody used for osteoporosis and injected subcutaneously every 6 months is denosumab, which binds RANK ligand. Blocking RANK ligand prevents activation of osteoclasts and so decreases bone resorption.",
+        "right": "Osteoblasts express RANK ligand, which stimulates RANK receptors on osteoclasts and drives osteoclast activity. Denosumab is a monoclonal antibody against RANK ligand; by binding it, the drug acts like osteoprotegerin, the natural decoy receptor, and prevents the RANK-RANK ligand interaction. Osteoclast activity and bone resorption decrease, which treats the osteoporosis responsible for this patient's vertebral compression fracture.",
+        "wrong": {
+          "A": "Activation of the calcium-sensing receptor describes cinacalcet, which sensitizes that receptor in the parathyroid gland to calcium and decreases parathyroid hormone secretion. It is used for hyperparathyroidism, not osteoporosis, and it is not a monoclonal antibody.",
+          "B": "Binding to bone hydroxyapatite describes the bisphosphonates, such as alendronate, which are pyrophosphate analogs that inhibit osteoclasts. They are not monoclonal antibodies.",
+          "D": "Neutralization of sclerostin describes romosozumab, which is also a monoclonal antibody injected subcutaneously for osteoporosis. It is given monthly; the every-6-months schedule identifies denosumab.",
+          "E": "Stimulation of the parathyroid hormone receptor describes teriparatide and abaloparatide, recombinant parathyroid hormone analogs that increase osteoblast activity when given in pulses. They are peptide hormone analogs, not monoclonal antibodies."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Denosumab is a monoclonal antibody against RANKL used to treat osteoporosis.",
+          "page": 467
+        },
+        {
+          "part": "point",
+          "statement": "Denosumab is injected subcutaneously every 6 months.",
+          "page": null,
+          "note": "dosing interval not found in First Aid; searched: denosumab (First Aid 2026 p. 254 and First Aid 2026 p. 467 give only the target and the antibody class). The interval is given by the stem; that it identifies denosumab is from outside the book."
+        },
+        {
+          "part": "point",
+          "statement": "RANKL stimulates RANK on osteoclasts; preventing the RANK-RANKL interaction decreases osteoclast activity.",
+          "page": 462
+        },
+        {
+          "part": "right",
+          "statement": "RANKL is expressed on osteoblasts and stimulates RANK receptors on osteoclasts; osteoprotegerin is a RANKL decoy receptor that binds RANKL and prevents RANK-RANKL interaction, decreasing osteoclast activity.",
+          "page": 462
+        },
+        {
+          "part": "right",
+          "statement": "Denosumab is a monoclonal antibody against RANKL; osteoporosis can lead to vertebral compression fractures.",
+          "page": 467
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cinacalcet sensitizes the calcium-sensing receptor in the parathyroid gland to calcium, decreasing PTH; used in hyperparathyroidism.",
+          "page": 361
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Bisphosphonates (eg, alendronate) are pyrophosphate analogs that bind hydroxyapatite in bone and inhibit osteoclast activity.",
+          "page": 496
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Romosozumab is a sclerostin inhibitor used to treat osteoporosis.",
+          "page": 467
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Romosozumab is a monoclonal antibody given subcutaneously each month, whereas denosumab is given every 6 months.",
+          "page": null,
+          "note": "not found in First Aid; searched: romosozumab, denosumab. First Aid 2026 p. 467 names the targets only. The dosing interval is the only feature in the stem that separates the two drugs."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Teriparatide and abaloparatide are recombinant PTH analogs that increase osteoblastic activity when given in pulsatile fashion; used for osteoporosis.",
+          "page": 497
+        }
+      ]
+    },
+    {
+      "id": "q655",
+      "status": "approved",
+      "questionHash": "df085a060825a82c900a24a38956b91db7dd57778aac240e51357a575fe9d218",
+      "text": "Fructokinase phosphorylates fructose at the cost of ATP; when ATP is used faster than it is restored, AMP accumulates and is degraded to uric acid. This man with recurrent gout drinks about 2 L of sugar-sweetened drinks daily, does not drink alcohol, and has a normal creatinine concentration.\n\nWhy A is correct: Sugar-sweetened drinks deliver a large fructose load, because sucrose is glucose plus fructose. Fructokinase converts fructose to fructose-1-phosphate using ATP, and a large load consumes hepatic ATP faster than it is regenerated. The AMP that accumulates is degraded through inosine, hypoxanthine, and xanthine to uric acid, so uric acid production rises.\n\nWhy B is not correct: A creatinine concentration of 0.9 mg/dL indicates preserved glomerular filtration, and sugar-sweetened drinks do not lower it. Reduced renal excretion of uric acid is the most common cause of hyperuricemia and is worsened by renal failure, but it is not what this patient's diet does.\n\nWhy C is not correct: Decreased salvage of hypoxanthine and guanine is the defect of Lesch-Nyhan syndrome, an X-linked recessive deficiency of HGPRT that causes hyperuricemia and gout together with intellectual disability, self-mutilation, and dystonia. It is an inherited enzyme deficiency with neurologic findings, not an effect of diet; this 46-year-old man has no such findings and no affected relatives.\n\nWhy D is not correct: A meal heavy in purines (meat or shellfish, for example) can set off an attack of gout. The dietary excess in this patient is sugar-sweetened drinks, which supply sugar, not purines.\n\nWhy E is not correct: Increased cell turnover, as in tumor lysis syndrome or leukemia, causes overproduction of uric acid. It is not an effect of diet, and nothing in this patient's history suggests a hematologic disorder.",
+      "parts": {
+        "point": "Fructokinase phosphorylates fructose at the cost of ATP; when ATP is used faster than it is restored, AMP accumulates and is degraded to uric acid. This man with recurrent gout drinks about 2 L of sugar-sweetened drinks daily, does not drink alcohol, and has a normal creatinine concentration.",
+        "right": "Sugar-sweetened drinks deliver a large fructose load, because sucrose is glucose plus fructose. Fructokinase converts fructose to fructose-1-phosphate using ATP, and a large load consumes hepatic ATP faster than it is regenerated. The AMP that accumulates is degraded through inosine, hypoxanthine, and xanthine to uric acid, so uric acid production rises.",
+        "wrong": {
+          "B": "A creatinine concentration of 0.9 mg/dL indicates preserved glomerular filtration, and sugar-sweetened drinks do not lower it. Reduced renal excretion of uric acid is the most common cause of hyperuricemia and is worsened by renal failure, but it is not what this patient's diet does.",
+          "C": "Decreased salvage of hypoxanthine and guanine is the defect of Lesch-Nyhan syndrome, an X-linked recessive deficiency of HGPRT that causes hyperuricemia and gout together with intellectual disability, self-mutilation, and dystonia. It is an inherited enzyme deficiency with neurologic findings, not an effect of diet; this 46-year-old man has no such findings and no affected relatives.",
+          "D": "A meal heavy in purines (meat or shellfish, for example) can set off an attack of gout. The dietary excess in this patient is sugar-sweetened drinks, which supply sugar, not purines.",
+          "E": "Increased cell turnover, as in tumor lysis syndrome or leukemia, causes overproduction of uric acid. It is not an effect of diet, and nothing in this patient's history suggests a hematologic disorder."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fructokinase converts fructose to fructose-1-phosphate, consuming ATP.",
+          "page": 78,
+          "note": "carried by the figure on this page (ATP to ADP at the fructokinase step)"
+        },
+        {
+          "part": "point",
+          "statement": "Adenine nucleotides (AMP) are degraded to uric acid.",
+          "page": 35,
+          "note": "carried by the figure on this page; its arrows did not extract"
+        },
+        {
+          "part": "point",
+          "statement": "Gout: painful MTP joint of the great toe, needle-shaped negatively birefringent crystals; alcohol use is a risk factor.",
+          "page": 473
+        },
+        {
+          "part": "right",
+          "statement": "Sucrose is glucose plus fructose.",
+          "page": 78
+        },
+        {
+          "part": "right",
+          "statement": "Fructokinase converts fructose to fructose-1-phosphate using ATP.",
+          "page": 78,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "A large fructose load consumes hepatic ATP faster than it is regenerated, AMP accumulates, and uric acid production rises.",
+          "page": null,
+          "note": "not found in First Aid; searched: fructose, fructokinase, uric acid, urate, hyperuricemia, AMP deaminase, sweetened, corn syrup. First Aid 2026 p. 78 says only that in aldolase B deficiency fructose-1-phosphate accumulates and available phosphate falls; it does not link fructose intake to uric acid, and it does not say this metabolism is hepatic"
+        },
+        {
+          "part": "right",
+          "statement": "AMP is degraded through inosine, hypoxanthine, and xanthine to uric acid (xanthine oxidase).",
+          "page": 35,
+          "note": "carried by the figure on this page; its arrows did not extract"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Underexcretion of uric acid is the most common cause of hyperuricemia (90% of patients) and is potentiated by renal failure.",
+          "page": 473
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Creatinine clearance is an approximate measure of GFR.",
+          "page": 600,
+          "note": "the page relates plasma creatinine to GFR in a figure; that 0.9 mg/dL is a normal concentration is a laboratory reference value, not on the page"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Sugar-sweetened drinks do not reduce glomerular filtration of urate.",
+          "page": null,
+          "note": "not found in First Aid; searched: fructose, urate, uric acid"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lesch-Nyhan syndrome: deficient HGPRT, defective salvage of hypoxanthine and guanine, X-linked recessive, with hyperuricemia, gout, intellectual disability, self-mutilation, and dystonia.",
+          "page": 35
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Acute attacks of gout tend to occur after a large meal with foods rich in purines such as red meat and seafood.",
+          "page": 473
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Sugar-sweetened drinks supply sugar, not purines.",
+          "page": null,
+          "note": "not found in First Aid; searched: purine, sweetened. The purine content of soft drinks is not addressed"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Increased cell turnover (eg, tumor lysis syndrome) causes overproduction of uric acid.",
+          "page": 473
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Uric acid excess is often seen in diseases with increased cell turnover such as leukemia.",
+          "page": 617,
+          "note": "stated on the page in the context of uric acid kidney stones"
+        }
+      ]
+    },
+    {
+      "id": "q408",
+      "status": "approved",
+      "questionHash": "7b02c40a676cf1ba551b6b1408da872e9a993c3f8c568a1525f9decd127caa81",
+      "text": "Down syndrome with three separate copies of chromosome 21 in every cell is most often the result of nondisjunction during meiosis, and its risk rises with maternal age. This newborn of a 41-year-old mother has the typical features, and the karyotype shows 47 chromosomes with a free third chromosome 21 in all 30 cells examined.\n\nWhy B is correct: The hypotonia, flat facial profile, single palmar creases, gap between the first and second toes and a murmur consistent with a congenital heart defect indicate Down syndrome. The karyotype shows three separate copies of chromosome 21 with two copies of every other autosome and an X and a Y, and it is the same in all 30 cells, which points to an extra chromosome that was already in the egg or sperm, not to an error after fertilization. Most cases of Down syndrome (about 95%) arise this way: a chromosome 21 pair fails to separate in meiosis, usually at the first division, and the chance grows as the mother ages. This mother is 41.\n\nWhy A is not correct: An isochromosome is a single abnormal chromosome made of two copies of the same arm, with the other arm lost. The karyotype shows no such chromosome; it shows three separate chromosomes 21 of ordinary size.\n\nWhy C is not correct: Mitotic nondisjunction after fertilization accounts for only about 1% of cases of Down syndrome and produces mosaicism, in which some cells are trisomic and others are normal. All 30 cells examined in this newborn have the same trisomy 21 karyotype.\n\nWhy D is not correct: A reciprocal translocation is an exchange of segments between two chromosomes, which would appear as two chromosomes of abnormal structure. No rearranged chromosome is shown here; the abnormality is one of number: a whole extra chromosome 21.\n\nWhy E is not correct: A Robertsonian translocation joins the long arm of chromosome 21 to the long arm of another chromosome of the same kind, usually 14; an unbalanced one accounts for about 4% of cases of Down syndrome. The extra chromosome 21 material would then be attached to another chromosome and the count would be 46, whereas this karyotype shows 47 chromosomes with a third, separate chromosome 21.",
+      "parts": {
+        "point": "Down syndrome with three separate copies of chromosome 21 in every cell is most often the result of nondisjunction during meiosis, and its risk rises with maternal age. This newborn of a 41-year-old mother has the typical features, and the karyotype shows 47 chromosomes with a free third chromosome 21 in all 30 cells examined.",
+        "right": "The hypotonia, flat facial profile, single palmar creases, gap between the first and second toes and a murmur consistent with a congenital heart defect indicate Down syndrome. The karyotype shows three separate copies of chromosome 21 with two copies of every other autosome and an X and a Y, and it is the same in all 30 cells, which points to an extra chromosome that was already in the egg or sperm, not to an error after fertilization. Most cases of Down syndrome (about 95%) arise this way: a chromosome 21 pair fails to separate in meiosis, usually at the first division, and the chance grows as the mother ages. This mother is 41.",
+        "wrong": {
+          "A": "An isochromosome is a single abnormal chromosome made of two copies of the same arm, with the other arm lost. The karyotype shows no such chromosome; it shows three separate chromosomes 21 of ordinary size.",
+          "C": "Mitotic nondisjunction after fertilization accounts for only about 1% of cases of Down syndrome and produces mosaicism, in which some cells are trisomic and others are normal. All 30 cells examined in this newborn have the same trisomy 21 karyotype.",
+          "D": "A reciprocal translocation is an exchange of segments between two chromosomes, which would appear as two chromosomes of abnormal structure. No rearranged chromosome is shown here; the abnormality is one of number: a whole extra chromosome 21.",
+          "E": "A Robertsonian translocation joins the long arm of chromosome 21 to the long arm of another chromosome of the same kind, usually 14; an unbalanced one accounts for about 4% of cases of Down syndrome. The extra chromosome 21 material would then be attached to another chromosome and the count would be 46, whereas this karyotype shows 47 chromosomes with a third, separate chromosome 21."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "95% of Down syndrome cases are due to meiotic nondisjunction, which increases with advanced maternal age.",
+          "page": 61
+        },
+        {
+          "part": "point",
+          "statement": "The karyotype shows 47 chromosomes with three separate copies of chromosome 21.",
+          "page": null,
+          "note": "read from the question's own figure and stem; not a First Aid fact"
+        },
+        {
+          "part": "right",
+          "statement": "Down syndrome findings include flat facies, single palmar crease, gap between the first 2 toes and congenital heart disease (eg, atrioventricular septal defect).",
+          "page": 61,
+          "note": "hypotonia and upslanting palpebral fissures are stem findings that this page does not list"
+        },
+        {
+          "part": "right",
+          "statement": "95% of cases are due to meiotic nondisjunction, most commonly during meiosis I, increasing with advanced maternal age.",
+          "page": 61
+        },
+        {
+          "part": "right",
+          "statement": "Nondisjunction in meiosis yields a gamete with an extra chromosome (n+1), giving a trisomy at fertilization that is present in every cell.",
+          "page": 61,
+          "note": "the n+1 gamete and trisomy are carried by the figure on this page; 'present in every cell' is my inference, not stated in words"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An isochromosome consists of two copies of one chromosome arm with loss of the other arm.",
+          "page": null,
+          "note": "not found in First Aid; searched: 'isochromosome' (appears only in an image credit on First Aid 2026 p. 763)"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "1% of Down syndrome cases are due to a postfertilization mitotic error.",
+          "page": 61
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Mitotic errors after fertilization produce mosaicism: genetically distinct cell lines in the same individual.",
+          "page": 55
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A reciprocal translocation is an exchange of segments between two chromosomes.",
+          "page": null,
+          "note": "not found in First Aid; searched: 'reciprocal' (no hits); First Aid 2026 p. 53 defines translocation only generally, as a piece of one chromosome breaking off and attaching to another"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "4% of Down syndrome cases are due to unbalanced Robertsonian translocation, most typically between chromosomes 14 and 21.",
+          "page": 61
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Robertsonian translocation: the long arms of 2 acrocentric chromosomes fuse at the centromere and the 2 short arms are lost; unbalanced forms can cause Down syndrome.",
+          "page": 62
+        },
+        {
+          "part": "wrong.E",
+          "statement": "In translocation Down syndrome the extra chromosome 21 material is attached to another chromosome instead of appearing as a separate third chromosome 21.",
+          "page": 62,
+          "note": "my inference from the fusion described on this page; the page does not describe the karyotype appearance"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Translocation Down syndrome has 46 chromosomes.",
+          "page": null,
+          "note": "not stated in First Aid; it follows from the fusion of two chromosomes described on First Aid 2026 p. 62"
+        }
+      ]
+    },
+    {
+      "id": "q104",
+      "status": "approved",
+      "questionHash": "ba8765a4ca95318f2d48a8d502760ab056e0ab4bddd454e73a07048713fdbf4c",
+      "text": "Shrunken cells with condensed chromatin that break into membrane-bound bodies without inflammation have undergone apoptosis, an ATP-dependent programmed form of cell death; swollen cells with ruptured membranes and surrounding neutrophils have undergone necrosis.\n\nWhy B is correct: The first area shows cell shrinkage, chromatin condensation and apoptotic bodies with no inflammatory infiltrate, which is apoptosis. Apoptosis is programmed cell death that requires ATP and is carried out by caspases, cytosolic proteases activated through defined pathways and controlled, in the mitochondrial pathway, by the Bcl-2 family of proteins. The second area shows necrosis, in which membrane damage lets cell contents leak out and provokes local inflammation.\n\nWhy A is not correct: Early depletion of cellular ATP belongs to the process in the second area: loss of ATP impairs the ion pumps and causes the cellular swelling that precedes necrosis. The shrunken cells with condensed chromatin and membrane-bound fragments in the first area have undergone apoptosis, which depends on ATP.\n\nWhy C is not correct: Extracellular release of lysosomal enzymes belongs to the second area: the ruptured plasma membrane lets cell contents escape, and the neutrophils drawn to the site release their own lysosomal enzymes. In the first area the fragments remain enclosed by membrane and there is no inflammatory infiltrate, as expected in apoptosis.\n\nWhy D is not correct: A requirement for an external toxic insult does not characterize the process in the first area. Apoptosis can follow injurious stimuli, but it also occurs without them, for example to shape tissues in the embryo or to remove cells once the signal that sustained them is gone; it is necrosis that results from exogenous injury.\n\nWhy E is not correct: A requirement for complement fixation describes neither process. Complement kills cells by assembling the membrane attack complex, which lyses the cell, whereas the shrunken, fragmented cells in the first area have undergone apoptosis, which is carried out by caspases inside the cell.",
+      "parts": {
+        "point": "Shrunken cells with condensed chromatin that break into membrane-bound bodies without inflammation have undergone apoptosis, an ATP-dependent programmed form of cell death; swollen cells with ruptured membranes and surrounding neutrophils have undergone necrosis.",
+        "right": "The first area shows cell shrinkage, chromatin condensation and apoptotic bodies with no inflammatory infiltrate, which is apoptosis. Apoptosis is programmed cell death that requires ATP and is carried out by caspases, cytosolic proteases activated through defined pathways and controlled, in the mitochondrial pathway, by the Bcl-2 family of proteins. The second area shows necrosis, in which membrane damage lets cell contents leak out and provokes local inflammation.",
+        "wrong": {
+          "A": "Early depletion of cellular ATP belongs to the process in the second area: loss of ATP impairs the ion pumps and causes the cellular swelling that precedes necrosis. The shrunken cells with condensed chromatin and membrane-bound fragments in the first area have undergone apoptosis, which depends on ATP.",
+          "C": "Extracellular release of lysosomal enzymes belongs to the second area: the ruptured plasma membrane lets cell contents escape, and the neutrophils drawn to the site release their own lysosomal enzymes. In the first area the fragments remain enclosed by membrane and there is no inflammatory infiltrate, as expected in apoptosis.",
+          "D": "A requirement for an external toxic insult does not characterize the process in the first area. Apoptosis can follow injurious stimuli, but it also occurs without them, for example to shape tissues in the embryo or to remove cells once the signal that sustained them is gone; it is necrosis that results from exogenous injury.",
+          "E": "A requirement for complement fixation describes neither process. Complement kills cells by assembling the membrane attack complex, which lyses the cell, whereas the shrunken, fragmented cells in the first area have undergone apoptosis, which is carried out by caspases inside the cell."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Apoptosis is ATP-dependent programmed cell death with cell shrinkage, chromatin condensation and formation of apoptotic bodies; the cell membrane typically remains intact without significant inflammation.",
+          "page": 204
+        },
+        {
+          "part": "right",
+          "statement": "Apoptosis is ATP-dependent programmed cell death; the intrinsic, extrinsic and perforin/granzyme B pathways activate caspases (cytosolic proteases); the intrinsic pathway is regulated by the Bcl-2 family of proteins.",
+          "page": 204
+        },
+        {
+          "part": "right",
+          "statement": "In necrosis, plasma membrane damage lets intracellular components leak and causes a local inflammatory reaction.",
+          "page": 205
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Decreased ATP reduces the activity of the Ca2+ and Na+/K+ ATPase pumps and causes cellular swelling, the earliest morphologic manifestation of cell injury.",
+          "page": 203
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Apoptosis is ATP-dependent.",
+          "page": 204
+        },
+        {
+          "part": "wrong.C",
+          "statement": "In irreversible injury the plasma membrane breaks down and cytosolic enzymes leak outside the cell.",
+          "page": 203
+        },
+        {
+          "part": "wrong.C",
+          "statement": "In apoptosis the cell membrane typically remains intact, apoptotic bodies form, and there is no significant inflammation.",
+          "page": 204
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The intrinsic pathway of apoptosis is involved in tissue remodeling in embryogenesis, occurs when a regulating factor is withdrawn, and also occurs after injurious stimuli (radiation, toxins, hypoxia).",
+          "page": 204
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Necrosis results from exogenous injury.",
+          "page": 205
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Complement C5b-9 forms the membrane attack complex, which causes cytolysis.",
+          "page": 104
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Apoptosis is carried out by caspases, which are cytosolic proteases.",
+          "page": 204
+        },
+        {
+          "part": "point",
+          "statement": "Cellular swelling is part of cell injury.",
+          "page": 203
+        },
+        {
+          "part": "point",
+          "statement": "In necrosis the plasma membrane is damaged, intracellular components leak, and there is a local inflammatory reaction.",
+          "page": 205
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Neutrophils release lysosomal enzymes (stated under liquefactive necrosis).",
+          "page": 205
+        }
+      ]
+    },
+    {
+      "id": "q111",
+      "status": "approved",
+      "questionHash": "7284b0bc7678d67c23dbdfab1f2abb9688009989e4b8c60e1e68975e4ae92217",
+      "text": "The number needed to treat is the reciprocal of the absolute risk reduction. Here the risk of stroke over 2 years falls from 12% with placebo to 8% with the anticoagulant.\n\nWhy D is correct: The absolute risk reduction is the risk in the control group minus the risk in the treated group: 12% minus 8% is 4%, or 0.04. The number needed to treat is 1 divided by 0.04, which is 25. Twenty-five patients must take the anticoagulant for 2 years to prevent one stroke.\n\nWhy A is not correct: Four is the absolute risk reduction in percentage points (12% minus 8%), not the number needed to treat. The number needed to treat is the reciprocal of that reduction expressed as a proportion: 1 divided by 0.04 is 25.\n\nWhy B is not correct: Eight is the percentage of participants in the anticoagulant group who had a stroke (and about 1 divided by 0.12, the placebo group's risk alone). The number needed to treat comes from the difference between the two groups' risks, 4%, and is 1 divided by 0.04, or 25.\n\nWhy C is not correct: Twelve is the percentage of participants in the placebo group who had a stroke (and about 1 divided by 0.08, the anticoagulant group's risk alone). The number needed to treat comes from the difference between the two groups' risks, 4%, and is 1 divided by 0.04, or 25.\n\nWhy E is not correct: Thirty-three is the relative risk reduction as a percentage: the 4% difference divided by the 12% risk with placebo is 0.33. The number needed to treat uses the absolute risk reduction, not the relative one: 1 divided by 0.04 is 25.\n\nWhy F is not correct: Fifty comes from spreading the 4% reduction over the 2 years (2% per year) and taking 1 divided by 0.02. The question asks how many must be treated for the full 2 years, so the reduction to use is 4%, and the number needed to treat is 25.",
+      "parts": {
+        "point": "The number needed to treat is the reciprocal of the absolute risk reduction. Here the risk of stroke over 2 years falls from 12% with placebo to 8% with the anticoagulant.",
+        "right": "The absolute risk reduction is the risk in the control group minus the risk in the treated group: 12% minus 8% is 4%, or 0.04. The number needed to treat is 1 divided by 0.04, which is 25. Twenty-five patients must take the anticoagulant for 2 years to prevent one stroke.",
+        "wrong": {
+          "A": "Four is the absolute risk reduction in percentage points (12% minus 8%), not the number needed to treat. The number needed to treat is the reciprocal of that reduction expressed as a proportion: 1 divided by 0.04 is 25.",
+          "B": "Eight is the percentage of participants in the anticoagulant group who had a stroke (and about 1 divided by 0.12, the placebo group's risk alone). The number needed to treat comes from the difference between the two groups' risks, 4%, and is 1 divided by 0.04, or 25.",
+          "C": "Twelve is the percentage of participants in the placebo group who had a stroke (and about 1 divided by 0.08, the anticoagulant group's risk alone). The number needed to treat comes from the difference between the two groups' risks, 4%, and is 1 divided by 0.04, or 25.",
+          "E": "Thirty-three is the relative risk reduction as a percentage: the 4% difference divided by the 12% risk with placebo is 0.33. The number needed to treat uses the absolute risk reduction, not the relative one: 1 divided by 0.04 is 25.",
+          "F": "Fifty comes from spreading the 4% reduction over the 2 years (2% per year) and taking 1 divided by 0.02. The question asks how many must be treated for the full 2 years, so the reduction to use is 4%, and the number needed to treat is 25."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:26:48Z",
+      "source": "firstpass PR #94: data/draft-explanations.json at commit c928e67, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "NNT = 1/ARR.",
+          "page": 258
+        },
+        {
+          "part": "right",
+          "statement": "Absolute risk reduction is the difference in risk between the control group and the treated group; NNT = 1/ARR is the number of patients who need to be treated for 1 patient to benefit.",
+          "page": 258
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Absolute risk reduction is the difference in risk between control and treatment, and NNT is its reciprocal.",
+          "page": 258
+        },
+        {
+          "part": "wrong.B",
+          "statement": "NNT is derived from the difference in risk between groups (1/ARR), not from one group's risk.",
+          "page": 258
+        },
+        {
+          "part": "wrong.C",
+          "statement": "NNT is derived from the difference in risk between groups (1/ARR), not from one group's risk.",
+          "page": 258
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Relative risk reduction = (risk in control − risk in treated) / risk in control; NNT uses the absolute risk reduction.",
+          "page": 258
+        },
+        {
+          "part": "wrong.F",
+          "statement": "NNT = 1/ARR, so an NNT of 50 corresponds to an ARR of 0.02.",
+          "page": 258
+        }
+      ]
     }
   ]
 }
