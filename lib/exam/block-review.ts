@@ -18,7 +18,7 @@
 // Design: docs/superpowers/specs/2026-11-15-student-analytics-design.md.
 import { pageOf } from './report';
 import { REPORTS_START, inPieces, readAll } from './report-core';
-import { approvedExplanation } from './explanations';
+import { approvedExplanation, approvedParts } from './explanations';
 import { buildBlockReview, type BlockReview, type ReviewItem } from './block-review-core';
 
 type Db = any;
@@ -71,6 +71,7 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
     optionHeaders: row.option_headers,
     media: row.media,
     explanation: approvedExplanation(row),
+    parts: approvedParts(row),
     system: row.system,
     disciplines: row.disciplines,
   }));

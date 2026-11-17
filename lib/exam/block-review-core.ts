@@ -37,9 +37,22 @@ export type BlockQuestion = {
   options: { label: string; text: string }[];
   figures: { src: string; alt: string }[];
   explanation: string | null;
+  // The explanation in the order it is read, when it is one written in
+  // parts: see teachingOf. null when it is not, or when there is none.
+  teaching: Teaching | null;
   // The bank's own keys for the question's system and disciplines. null and
   // [] when the row carries none.
   system: string | null; disciplines: string[];
+};
+
+// An explanation in parts, as it is read after the question was answered.
+export type Teaching = {
+  point: string;
+  // The answer that was given, when it was a wrong one: why it is not correct.
+  given: { label: string; why: string } | null;
+  right: { label: string; why: string };
+  // Every other wrong option, in the question's order.
+  others: { label: string; why: string }[];
 };
 
 // One part of a stem: words, or a chart given as its numbers.
@@ -65,6 +78,9 @@ export type BlockReview = {
 export type ReviewItem = {
   id: string; answer: string; stem: string;
   options: { label: string; text: string; cells?: unknown }[]; media: unknown; explanation: string | null;
+  // The explanation's parts, when it has them (lib/exam/explanations.ts,
+  // which has checked that they are this question's).
+  parts?: { point: string; right: string; wrong: Record<string, string> } | null;
   // The bank's own `stemBlocks` and `optionHeaders`, as stored.
   stemBlocks?: unknown; optionHeaders?: unknown;
   // The bank's own `system` and `disciplines`, as stored.
@@ -154,6 +170,25 @@ function optionsOf(item: ReviewItem): { label: string; text: string }[] {
   }));
 }
 
+// The order an explanation in parts is read in: the point of the question;
+// if a wrong answer was given, why that answer is wrong; why the key is
+// right; then every other wrong option, in the question's order. With a
+// right answer, or none, every wrong option is among the others.
+function teachingOf(item: ReviewItem, chosen: string | null): Teaching | null {
+  const parts = item.parts;
+  if (!parts) return null;
+  const why = (label: string) => ({ label, why: parts.wrong[label] });
+  const wrong = item.options.map((option) => option.label)
+    .filter((label) => label !== item.answer && typeof parts.wrong[label] === 'string');
+  const given = chosen !== null && wrong.includes(chosen) ? chosen : null;
+  return {
+    point: parts.point,
+    given: given === null ? null : why(given),
+    right: { label: item.answer, why: parts.right },
+    others: wrong.filter((label) => label !== given).map(why),
+  };
+}
+
 // The answers a question went through, if the record of them can be
 // trusted. It can when it ends where the stored answer is: a record that
 // stops short (a block open before recording began, an answer given on
@@ -217,6 +252,7 @@ export function buildBlockReview(input: {
       options,
       figures: figuresOf(item.media),
       explanation: item.explanation,
+      teaching: teachingOf(item, chosen),
       system: typeof item.system === 'string' && item.system ? item.system : null,
       disciplines: Array.isArray(item.disciplines)
         ? item.disciplines.filter((key): key is string => typeof key === 'string' && key !== '')

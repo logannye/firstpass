@@ -10,7 +10,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { readAll, inPieces, REPORTS_START } from '../../lib/exam/report-core.ts';
-import { questionHash, approvedExplanation } from '../../lib/exam/explanations.ts';
+import { questionHash, approvedExplanation, approvedParts, textOf } from '../../lib/exam/explanations.ts';
 import * as core from '../../lib/exam/block-review-core.ts';
 import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
 
@@ -79,7 +79,7 @@ function fixture() {
   const { loadBlockReview } = loadTypeScript(new URL('../../lib/exam/block-review.ts', import.meta.url), {
     './report': { pageOf: async (query) => { const r = await query; if (r.error) throw r.error; return { rows: r.data ?? [], total: r.count }; } },
     './report-core': { readAll, inPieces, REPORTS_START },
-    './explanations': { approvedExplanation },
+    './explanations': { approvedExplanation, approvedParts },
     './block-review-core': core,
   });
   return { tables, reads, state, load: (user = 'owner', id = OWNED) => loadBlockReview(db, user, id) };
@@ -128,6 +128,30 @@ test('the owner\'s finished study block is reviewed from its own rows only', asy
   assert.deepEqual(column('explanation'), ['Why A', null, null], 'only an approved explanation is shown');
   assert.deepEqual(column('stem'), ['Stem of q1', 'Stem of q2', 'Stem of q3']);
   assert.doesNotMatch(JSON.stringify(review), /questionHash|reviewedBy|test-only|NOT APPROVED|q9|Why E/);
+});
+
+test('an approved explanation in parts is read in its order; parts that do not fit the question show nothing', async () => {
+  const parts = { point: 'The point.', right: 'Why B.', wrong: { A: 'Not A.', C: 'Not C.', D: 'Not D.', E: 'Not E.' } };
+  const inParts = (f, over = {}) => {
+    const q = f.tables.items.find((row) => row.id === 'q2');
+    q.explanation = { status: 'approved', questionHash: questionHash(q), text: textOf(parts, q), parts,
+      reviewedBy: 'Fixture reviewer', reviewedAt: REPORTS_START, source: 'test-only', ...over };
+  };
+  const f = fixture();
+  inParts(f);
+  // The owner answered D to question 2, whose key is B.
+  const second = (await f.load()).questions[1];
+  assert.deepEqual(second.teaching, {
+    point: 'The point.', given: { label: 'D', why: 'Not D.' }, right: { label: 'B', why: 'Why B.' },
+    others: [{ label: 'A', why: 'Not A.' }, { label: 'C', why: 'Not C.' }, { label: 'E', why: 'Not E.' }],
+  });
+  assert.equal(second.explanation, textOf(parts, f.tables.items.find((row) => row.id === 'q2')));
+
+  const damaged = fixture();
+  inParts(damaged, { parts: { ...parts, wrong: { A: 'Not A.' } } });
+  const shown = (await damaged.load()).questions[1];
+  assert.equal(shown.teaching, null);
+  assert.equal(shown.explanation, null);
 });
 
 test('the names of a table\'s columns and the parts of a stem are read with the question', async () => {

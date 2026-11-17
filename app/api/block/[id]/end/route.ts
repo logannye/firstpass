@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
-import { approvedExplanation } from '@/lib/exam/explanations';
+import { approvedPoint } from '@/lib/exam/explanations';
 import { REPORTS_START } from '@/lib/exam/report-core';
 import {
   examSessionSnapshot,
@@ -230,7 +230,10 @@ export async function POST(
   }
   const keyById = Object.fromEntries((items ?? []).map((r) => [r.id, r.answer]));
   const optionsById = Object.fromEntries((items ?? []).map((r) => [r.id, r.options]));
-  const explanationById = Object.fromEntries(items.map(row => [row.id, approvedExplanation(row)]));
+  // Under a question the finished-block panel prints the point of its
+  // explanation, when it is one written in parts: the rest is read on the
+  // block's review page, which each question number links to.
+  const explanationById = Object.fromEntries(items.map(row => [row.id, approvedPoint(row)]));
   if (block.item_ids.some((itemId: string) =>
     !/^[A-Z]$/.test(keyById[itemId] ?? '') || optionText(optionsById[itemId], keyById[itemId]) === null
   )) return unavailable();

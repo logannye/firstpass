@@ -1,0 +1,110 @@
+# Explanations in parts: design
+
+2026-11-17. Approved by Logan the same day, by his answers to three questions
+(the format, who sees explanations, the size of the first batch).
+
+## Why
+
+A student who finishes a study block can read it again one question at a time
+(`/dashboard/blocks/<id>`), but no question has any teaching text. Logan asked
+for students to be able to study the reasoning behind each question. The order
+he was shown in a mockup: the point of the question; why the answer the
+student gave was wrong; why the correct answer is right; the other options.
+That order depends on the answer given, so an explanation has to be stored in
+parts, with one entry for every wrong option.
+
+## What Logan decided
+
+- **The format** below: parts beside the plain text, no migration.
+- **Explanations are free for every account.** The block review page already
+  is, so nothing is built for this.
+- **The first batch is 20 questions.**
+
+## Goals, and what is not one
+
+- An explanation is shown in the mockup's order on the block review page.
+- A draft cannot reach a student. It becomes an approved explanation only
+  after Logan has read it, with the name, time and source of that review
+  given by him and never written by a tool.
+- Every statement of fact in a draft is recorded with the page of First Aid
+  for the USMLE Step 1 2026 it was checked on, or is marked as having none.
+- Not in this change: the public wording that says firstpass has no answer
+  explanations (it stays true until some are approved and Logan approves new
+  wording); the exam-day review's layout; any load into the live database.
+
+## Approaches
+
+1. **Parts beside the text (chosen).** The stored record keeps its six fields
+   and gains `parts`. The column's check requires the six fields and allows
+   others (`supabase/migrations/20261114130000_approved_explanations.sql`), so
+   there is no migration. `text` is written from the parts by one function,
+   and a record whose text is not the one its parts give is not shown. The
+   places that print an explanation whole keep working unchanged.
+2. **Parts only.** A cleaner record, but the column's check requires `text`,
+   so it needs a migration, and the exam-day review and the end screen would
+   have to be rewritten before anything could be shown.
+3. **A table of its own.** A migration and new access rules for the same
+   content, with nothing gained at this size.
+
+## The format
+
+```
+{ status, questionHash, reviewedBy, reviewedAt, source,
+  text,                       // written from the parts: textOf()
+  parts: { point, right, wrong: { A: "...", C: "..." } } }
+```
+
+- `wrong` has exactly one entry for every option that is not the key, by its
+  letter. The options are never reordered for a student, and `questionHash`
+  binds their order, so a letter names one option for as long as the record is
+  shown at all.
+- Each part is one paragraph of plain words, at most 2,000 characters.
+- A record without `parts` is still valid and is shown as its paragraphs.
+- A record whose parts do not fit the question, or whose text is not theirs,
+  shows nothing: half of a damaged record would be worse than none.
+
+## Where it is shown
+
+- **Block review page**: Explanation; the point; "Why D is not correct" (the
+  answer given, when it was a wrong one); "Why B is correct"; "The other
+  options". With a right answer, or none, every wrong option is among the
+  others. The order is a rule of `lib/exam/block-review-core.ts`
+  (`teachingOf`).
+- **End screen of a study block**: the point only. Each question number there
+  already links to the question on the review page. (Before this, the whole
+  text would have been printed under every row of the answer key.)
+- **Exam-day review**: unchanged. It prints the text whole, which for a record
+  in parts reads: the point, why the key is correct, why each other option is
+  not.
+
+## Drafts
+
+- `data/draft-explanations.json`, apart from the manifest. A draft is
+  `{ id, questionHash, parts, checks }` and nothing else: any field of a
+  review on it is refused. `checks` holds each statement of fact, the part it
+  is in, and the page of the book (or `null` and why).
+- Nothing reads the file but `tools/draft-explanations.mjs`. It is not
+  seeded, and it is not a file the site serves.
+- `node tools/draft-explanations.mjs sheet` writes one page for Logan to read
+  the drafts on (not committed). `... approve --reviewed-by --reviewed-at
+  --source <ids>` moves the drafts he has read into the manifest.
+
+## Decisions in here that are Logan's to overrule
+
+- The end screen shows the point only.
+- The pages of First Aid stay in the repository (in the drafts, and on an
+  approved entry in the manifest). They are not stored in the database and
+  not shown to students.
+- The headings on the review page: "Why D is not correct", "Why B is
+  correct", "The other options".
+- The first batch is spread over all eleven systems and every shape of
+  question (a table of options, a chart in the stem, a figure, four to seven
+  options), not drawn from one system.
+
+## Known, and not solved here
+
+Once a few questions have approved explanations, a block that holds one of
+them says "An explanation is not available for this question." under each of
+its other questions (the review page's rule since PR #88). With 20 of 684
+explained that is most questions of most blocks. Whether to keep that line is
+a question for the day explanations are first loaded.

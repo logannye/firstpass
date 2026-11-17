@@ -188,16 +188,45 @@ function Question({ q, of, explained }: { q: BlockQuestion; of: number; explaine
         })}
       </ul>
 
-      {q.explanation
+      {q.teaching
+        // In parts, in the order they are read (teachingOf): the point, why
+        // the answer given is not correct, why the key is, the other options.
         ? (
-          <div className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
+          <section aria-label="Explanation" className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
             <h3 className="font-semibold">Explanation</h3>
-            {q.explanation.split(/\n\s*\n/).map((paragraph, index) => <p key={index} className="whitespace-pre-line">{paragraph}</p>)}
-          </div>
+            <p>{q.teaching.point}</p>
+            {q.teaching.given && (
+              <>
+                <h4 className="pt-2 font-semibold">{`Why ${q.teaching.given.label} is not correct`}</h4>
+                <p>{q.teaching.given.why}</p>
+              </>
+            )}
+            <h4 className="pt-2 font-semibold">{`Why ${q.teaching.right.label} is correct`}</h4>
+            <p>{q.teaching.right.why}</p>
+            {q.teaching.others.length > 0 && (
+              <>
+                <h4 className="pt-2 font-semibold">The other options</h4>
+                <ul className="space-y-2">
+                  {q.teaching.others.map((other) => (
+                    <li key={other.label}>
+                      <span className="font-semibold">{`${other.label}.`}</span>{` ${other.why}`}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </section>
         )
-        // Said only in a block where other questions have one: see
-        // BlockReview.explained.
-        : explained && <p className="mt-8 text-sm text-muted">An explanation is not available for this question.</p>}
+        : q.explanation
+          ? (
+            <section aria-label="Explanation" className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
+              <h3 className="font-semibold">Explanation</h3>
+              {q.explanation.split(/\n\s*\n/).map((paragraph, index) => <p key={index} className="whitespace-pre-line">{paragraph}</p>)}
+            </section>
+          )
+          // Said only in a block where other questions have one: see
+          // BlockReview.explained.
+          : explained && <p className="mt-8 text-sm text-muted">An explanation is not available for this question.</p>}
     </article>
   );
 }

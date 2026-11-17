@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { loadTypeScript } from '../load-typescript.mjs';
-import { questionHash, approvedExplanation } from '../../lib/exam/explanations.ts';
+import { questionHash, approvedPoint, textOf } from '../../lib/exam/explanations.ts';
 import { REPORTS_START } from '../../lib/exam/report-core.ts';
 
 const blockId = '00000000-0000-4000-8000-000000000001';
@@ -37,7 +37,7 @@ function setup() {
     '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: { id: 'owner' } } }) } }) },
     '@/lib/exam/db': { serviceClient: () => db },
     '@/lib/exam/session': {},
-    '@/lib/exam/explanations': { approvedExplanation },
+    '@/lib/exam/explanations': { approvedPoint },
     '@/lib/exam/report-core': { REPORTS_START },
   });
   const end = () => POST(new Request('http://local.test/end', {
@@ -99,6 +99,17 @@ test('Study returns only revision-verified explanation text after the saved bloc
   assert.equal(response.headers.get('cache-control'), 'private, no-store');
   q.stem = 'Changed after review';
   assert.equal((await (await end()).json()).results[0].explanation, null);
+});
+
+test('Study returns the point of an explanation in parts, and the rest stays on the server for the review page', async () => {
+  const { state, end } = setup();
+  const q = state.items.data[0];
+  const wrong = Object.fromEntries(q.options.filter((o) => o.label !== q.answer).map((o) => [o.label, `REST ${o.label}`]));
+  const parts = { point: 'The point of the question.', right: 'REST key', wrong };
+  q.explanation = { status: 'approved', questionHash: questionHash(q), text: textOf(parts, q), parts, reviewedBy: 'Test reviewer', reviewedAt: '2026-11-14T00:00:00Z', source: 'test-only' };
+  const body = await (await end()).json();
+  assert.equal(body.results[0].explanation, 'The point of the question.');
+  assert.doesNotMatch(JSON.stringify(body), /REST|parts|questionHash|reviewedBy|test-only/);
 });
 
 // Where the block can be read again (app/dashboard/blocks/[id]). The exam
