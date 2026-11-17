@@ -1,5 +1,14 @@
 # Approved explanation content
 
+**Status, 2026-11-17:** 20 of the bank's 684 questions have an approved
+explanation in `data/approved-explanations.json`
+(`node tools/approved-explanations.mjs` reports `approved: 20, missing: 664`).
+Logan read the 20 drafts and approved all of them on 2026-11-17; each entry
+records his name, the time of that approval and the version he read. Seeding
+them into a database is a separate step that this change does not take. The
+paragraph below describes the branch that first added the plumbing, when the
+manifest was empty.
+
 This branch supplies private storage, validation, and completed-answer display.
 It supplies **no medical explanation content**. The version-1 manifest at
 `data/approved-explanations.json` is intentionally empty: coverage is 0/604.
@@ -78,3 +87,44 @@ and the privacy page's data-use list. Preserve both authentication/terminal guar
 and the active-item whitelist. The private manifest must never become an allowed
 exam/sample asset or a client import. No credentials, provider configuration,
 question generation, or batch-5 resumption belongs in this change.
+
+## Explanations in parts, and drafts (2026-11-17)
+
+Design: `docs/superpowers/specs/2026-11-17-explanations-in-parts-design.md`.
+The bank is 684 questions. The first 20 explanations in parts were drafted,
+read by Logan and approved on 2026-11-17 (see the status at the top).
+
+An entry may carry `parts` beside its six fields:
+`{ point, right, wrong: { <letter>: ... } }`, with one `wrong` entry for every
+option that is not the key and none for the key. Each part is one paragraph of
+plain text, at most 2,000 characters. `text` must then be exactly what
+`textOf(parts, question)` in `lib/exam/explanations.ts` gives; the check and
+the runtime both refuse an entry whose parts do not fit the question or whose
+text is not theirs. An entry without `parts` is valid as before. No migration:
+the column's check requires the six fields and allows others.
+
+The block review page shows an entry in parts in order: the point, why the
+answer given is not correct, why the key is, the other options. The end of a
+study block prints the point only. The exam-day review prints `text` whole.
+
+Drafts are kept in `data/draft-explanations.json`, apart from the manifest:
+
+```sh
+node tools/draft-explanations.mjs            # check the drafts, count them
+node tools/draft-explanations.mjs sheet      # write explanation-drafts.html (not committed)
+node tools/draft-explanations.mjs approve --reviewed-by "<name>" \
+  --reviewed-at <UTC time of the review> --source "<the review's reference>" <id> [<id> ...]
+```
+
+A draft is `{ id, questionHash, parts, checks }` and nothing else: a status, a
+reviewer or a time on a draft is refused. `checks` lists each statement of
+fact in the draft with the part it is in and the page of the book named by the
+file's `pagesOf` on which it was checked, or `null` with a note saying why
+there is none. A page is the page printed in the physical book, and is shown as that alone. Every page is shown with the book's name beside it (the file's `citeAs`, "First Aid 2026, p. 296"): a page number alone names no book. An approved entry keeps `pagesOf` with its checks. Nothing but
+this tool reads the drafts file: it is not seeded and not served.
+
+`approve` moves the named drafts into the manifest. The reviewer's name, the
+time and the source are given on the command line by the person who did the
+review, as the rules at the top of this file require; the tool supplies none
+of them and refuses to run without all three. The moved entry keeps its
+`checks` in the manifest; they are not stored in the database.

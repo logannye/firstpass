@@ -14,3 +14,6 @@ next-env.d.ts
 supabase/.temp
 supabase/.branches
 supabase/.env
+
+# The page the draft explanations are read on (tools/draft-explanations.mjs sheet)
+/explanation-drafts.html

@@ -16,7 +16,7 @@ import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { questionHash } from '../../lib/exam/explanations.ts';
+import { questionHash, textOf } from '../../lib/exam/explanations.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const TOOL = join(root, 'tools/seed-items.mjs');
@@ -158,6 +158,17 @@ test('only approved revision-bound explanation content is seeded; mismatches sen
   assert.equal(good.code, 0, good.stderr);
   const rows = JSON.parse(good.db.sent('POST', '/rest/v1/items')[0].body);
   assert.equal(rows[0].explanation.text, approved.text); assert.equal(rows[1].explanation, null);
+  assert.equal('parts' in rows[0].explanation, false);
+  // In parts: the parts are stored beside the text written from them.
+  const wrong = Object.fromEntries(bank[1].options.filter((o) => o.label !== bank[1].answer).map((o) => [o.label, `Not ${o.label}.`]));
+  const parts = { point: 'The point.', right: 'Why the key.', wrong };
+  const inParts = { ...approved, id: 's2', questionHash: questionHash(bank[1]), text: textOf(parts, bank[1]), parts };
+  const both = await seed({ bank, record: recordOf(), explanations: [approved, inParts] });
+  assert.equal(both.code, 0, both.stderr);
+  const stored = JSON.parse(both.db.sent('POST', '/rest/v1/items')[0].body)[1].explanation;
+  assert.deepEqual(stored.parts, parts); assert.equal(stored.text, inParts.text);
+  const unfit = await seed({ bank, record: recordOf(), explanations: [{ ...inParts, parts: { ...parts, wrong: {} } }] });
+  assert.notEqual(unfit.code, 0); assert.deepEqual(unfit.db.requests, []);
   const bad = await seed({ bank, record: recordOf(), explanations: [{ ...approved, questionHash: '0'.repeat(64) }] });
   assert.notEqual(bad.code, 0); assert.deepEqual(bad.db.requests, []);
 });

@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { questionHash, validApproval } from '../lib/exam/explanations.ts';
+import { questionHash, validApproval, validParts, textOf } from '../lib/exam/explanations.ts';
 import { loadBank } from './right-answers.mjs';
 
 export const MANIFEST = new URL('../data/approved-explanations.json', import.meta.url);
@@ -14,8 +14,12 @@ export function validateManifest(bank, manifest, requireComplete = false) {
   for (const entry of manifest.explanations) {
     const question = questions.get(entry?.id);
     if (!question || approved.has(entry.id) || !validApproval(entry) || entry.questionHash !== questionHash(question)) throw Error(`unapproved or mismatched explanation: ${entry?.id ?? 'unknown'}`);
+    // An entry in parts (docs/APPROVED_EXPLANATIONS.md): the parts are this
+    // question's, and the text is the one written from them.
+    const inParts = entry.parts !== undefined;
+    if (inParts && !(validParts(entry.parts, question) && entry.text === textOf(entry.parts, question))) throw Error(`explanation parts do not fit the question: ${entry.id}`);
     const { status, questionHash: hash, text, reviewedBy, reviewedAt, source } = entry;
-    approved.set(entry.id, { status, questionHash: hash, text, reviewedBy, reviewedAt, source });
+    approved.set(entry.id, { status, questionHash: hash, text, ...(inParts ? { parts: entry.parts } : {}), reviewedBy, reviewedAt, source });
   }
   if (requireComplete && approved.size !== questions.size) throw Error(`approved explanations missing for ${questions.size - approved.size} questions`);
   return approved;

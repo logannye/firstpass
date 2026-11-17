@@ -400,20 +400,59 @@ test('a figure is shown from the exam image folder, with its question', async ()
   assert.doesNotMatch(await page({ q: '1' }), /<img/);
 });
 
-test('a block with no explanation says nothing about explanations; in a block with some, a question without one says so', async () => {
+test('a question without an explanation says nothing about explanations, whatever the rest of its block has', async () => {
   const some = blockPage(world());
   const first = await some({ q: '1' });
   assert.match(first, /<h3[^>]*>Explanation<\/h3>/);
   assert.ok(first.includes('Why A'));
-  const second = await some({ q: '2' });
-  assert.ok(second.includes('An explanation is not available for this question.'));
-  assert.doesNotMatch(second, /<h3[^>]*>Explanation<\/h3>/);
+  // Logan, 2026-11-17: a question that has none is not pointed out.
+  assert.doesNotMatch(await some({ q: '2' }), /[Ee]xplanation/);
 
   const none = core.buildBlockReview({
     block: BLOCK, items: ITEMS.map((q) => ({ ...q, explanation: null })), responses: RESPONSES, activity: ACTIVITY,
   });
   const page = blockPage(world({ review: none }));
   for (const q of ['1', '2', '3']) assert.doesNotMatch(await page({ q }), /[Ee]xplanation/, `question ${q}`);
+});
+
+// An explanation in parts. Question 2 (key B) was answered D; question 3
+// (key C) was left blank.
+const PARTS = { point: 'The point of it.', right: 'Why the key.', wrong: { A: 'Not A <b>x</b>.', C: 'Not C.', D: 'Not D.', E: 'Not E.' } };
+const IN_PARTS = core.buildBlockReview({
+  block: BLOCK, responses: RESPONSES, activity: ACTIVITY,
+  items: [ITEMS[0], { ...ITEMS[1], explanation: 'The plain text of it', parts: PARTS },
+    { ...ITEMS[2], parts: { ...PARTS, right: 'Why C.', wrong: { A: 'Not A.', B: 'Not B.', D: 'Not D.', E: 'Not E.' } } }],
+});
+// The explanation on the page: its headings in order, and its words.
+const explanationOf = (html) => {
+  const found = html.match(/<section aria-label="Explanation"[^>]*>(.*?)<\/section>/s);
+  assert.ok(found, 'no explanation on the page');
+  return {
+    headings: [...found[1].matchAll(/<h[34][^>]*>(.*?)<\/h[34]>/g)].map((m) => m[1]),
+    words: found[1].replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim(),
+    html: found[1],
+  };
+};
+
+test('an explanation in parts is shown in order: the point, why the answer given is not correct, why the key is, the other options', async () => {
+  const shown = explanationOf(await blockPage(world({ review: IN_PARTS }))({ q: '2' }));
+  assert.deepEqual(shown.headings, ['Explanation', 'Why D is not correct', 'Why B is correct', 'The other options']);
+  assert.equal(shown.words,
+    'Explanation The point of it. Why D is not correct Not D. Why B is correct Why the key. '
+    + 'The other options A. Not A &lt;b&gt;x&lt;/b&gt;. C. Not C. E. Not E.');
+  // The parts are shown, and the plain text written from them is not shown as well.
+  assert.ok(!shown.html.includes('The plain text of it'));
+  assert.doesNotMatch(shown.html, /<b>/);
+});
+
+test('with no wrong answer to explain first, the explanation is the point, the key and every other option', async () => {
+  const blank = explanationOf(await blockPage(world({ review: IN_PARTS }))({ q: '3' }));
+  assert.deepEqual(blank.headings, ['Explanation', 'Why C is correct', 'The other options']);
+  assert.equal(blank.words, 'Explanation The point of it. Why C is correct Why C. The other options A. Not A. B. Not B. D. Not D. E. Not E.');
+  // An explanation that is not in parts is shown as its paragraphs, as before.
+  const plain = explanationOf(await blockPage(world({ review: IN_PARTS }))({ q: '1' }));
+  assert.deepEqual(plain.headings, ['Explanation']);
+  assert.equal(plain.words, 'Explanation Why A');
 });
 
 // --- The list of every finished study block -------------------------------

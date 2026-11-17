@@ -121,7 +121,7 @@ function Rail({ id, review, filter, shown, current }: {
   );
 }
 
-function Question({ q, of, explained }: { q: BlockQuestion; of: number; explained: boolean }) {
+function Question({ q, of }: { q: BlockQuestion; of: number }) {
   // The bank's own names for what the question is about. A key the names do
   // not know is not printed.
   const disciplines = q.disciplines.map((key) => LABELS.disciplines[key]).filter(Boolean).join(', ');
@@ -188,16 +188,42 @@ function Question({ q, of, explained }: { q: BlockQuestion; of: number; explaine
         })}
       </ul>
 
-      {q.explanation
+      {q.teaching
+        // In parts, in the order they are read (teachingOf): the point, why
+        // the answer given is not correct, why the key is, the other options.
         ? (
-          <div className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
+          <section aria-label="Explanation" className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
+            <h3 className="font-semibold">Explanation</h3>
+            <p>{q.teaching.point}</p>
+            {q.teaching.given && (
+              <>
+                <h4 className="pt-2 font-semibold">{`Why ${q.teaching.given.label} is not correct`}</h4>
+                <p>{q.teaching.given.why}</p>
+              </>
+            )}
+            <h4 className="pt-2 font-semibold">{`Why ${q.teaching.right.label} is correct`}</h4>
+            <p>{q.teaching.right.why}</p>
+            {q.teaching.others.length > 0 && (
+              <>
+                <h4 className="pt-2 font-semibold">The other options</h4>
+                <ul className="space-y-2">
+                  {q.teaching.others.map((other) => (
+                    <li key={other.label}>
+                      <span className="font-semibold">{`${other.label}.`}</span>{` ${other.why}`}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </section>
+        )
+        // A question without an explanation shows nothing in its place.
+        : q.explanation && (
+          <section aria-label="Explanation" className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
             <h3 className="font-semibold">Explanation</h3>
             {q.explanation.split(/\n\s*\n/).map((paragraph, index) => <p key={index} className="whitespace-pre-line">{paragraph}</p>)}
-          </div>
-        )
-        // Said only in a block where other questions have one: see
-        // BlockReview.explained.
-        : explained && <p className="mt-8 text-sm text-muted">An explanation is not available for this question.</p>}
+          </section>
+        )}
     </article>
   );
 }
@@ -258,7 +284,7 @@ export default async function StudyBlockPage({ params, searchParams }: Props) {
             ? <p className="leading-relaxed text-muted">No questions here.</p>
             : (
               <div className="min-w-0">
-                <Question q={view.current} of={review.questions.length} explained={review.explained} />
+                <Question q={view.current} of={review.questions.length} />
                 {(previous || next) && (
                   <>
                     <nav aria-label="Previous and next question" className="mt-10 flex flex-wrap justify-between gap-4 border-t border-rule pt-5">

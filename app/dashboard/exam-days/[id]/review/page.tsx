@@ -28,8 +28,7 @@ export default async function ExamReviewPage({ params }: { params: Promise<{ id:
           <h3 className="font-semibold text-ink">Question {q.number}</h3>
           <p className="mt-3 leading-relaxed text-muted">Your answer: {q.chosen ? `${q.chosen}. ${q.chosenText ?? ''}` : 'Not answered'}</p>
           <p className="mt-2 leading-relaxed text-ink">Correct answer: {q.answer}. {q.answerText}</p>
-          {q.explanation ? <div className="mt-4 space-y-3 leading-relaxed text-ink"><h4 className="font-semibold">Explanation</h4>{q.explanation.split(/\n\s*\n/).map((paragraph,index) => <p key={index} className="whitespace-pre-line">{paragraph}</p>)}</div>
-            : <p className="mt-4 text-sm text-muted">An explanation is not available for this question.</p>}
+          {q.explanation && <div className="mt-4 space-y-3 leading-relaxed text-ink"><h4 className="font-semibold">Explanation</h4>{q.explanation.split(/\n\s*\n/).map((paragraph,index) => <p key={index} className="whitespace-pre-line">{paragraph}</p>)}</div>}
         </li>)}</ol>
       </section>)}
     </main>

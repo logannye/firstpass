@@ -348,12 +348,39 @@ test('a question says its system and its disciplines, as the bank names them', (
   assert.deepEqual(column(review, 'disciplines'), [['pathology', 'pharmacology'], [], ['pathology']]);
 });
 
-test('a review says whether any of its questions has an explanation', () => {
-  assert.equal(build().explained, true);
-  const one = build({ items: [item('q1', 'A', { explanation: null }), item('q2', 'B', { explanation: null }), ITEMS[2]] });
-  assert.equal(one.explained, true);
-  const none = build({ items: ITEMS.map((q) => ({ ...q, explanation: null })) });
-  assert.equal(none.explained, false);
+test('a review carries no word on which of its questions lack an explanation', () => {
+  // Nothing is shown for a question without one, so nothing has to be known
+  // about the block as a whole.
+  assert.equal('explained' in build(), false);
+});
+
+// An explanation in parts (lib/exam/explanations.ts), in the order it is read.
+const PARTS = { point: 'The point.', right: 'Why B.', wrong: { A: 'Not A.', C: 'Not C.', D: 'Not D.', E: 'Not E.' } };
+const IN_PARTS = [ITEMS[0], item('q2', 'B', { parts: PARTS }), ITEMS[2]];
+const teaching = (responses) => build({ items: IN_PARTS, responses }).questions[1].teaching;
+const others = (...labels) => labels.map((label) => ({ label, why: `Not ${label}.` }));
+
+test('an explanation in parts is read in order: the point, why the answer given is wrong, why the key is right, the other options', () => {
+  assert.deepEqual(teaching([answer('q2', 'D')]), {
+    point: 'The point.',
+    given: { label: 'D', why: 'Not D.' },
+    right: { label: 'B', why: 'Why B.' },
+    others: others('A', 'C', 'E'),
+  });
+});
+
+test('a right answer, and a question left blank, have no wrong answer to explain first: every wrong option is among the others', () => {
+  const whole = { point: 'The point.', given: null, right: { label: 'B', why: 'Why B.' }, others: others('A', 'C', 'D', 'E') };
+  assert.deepEqual(teaching([answer('q2', 'B')]), whole);
+  assert.deepEqual(teaching([]), whole);
+});
+
+test('a question whose explanation is not in parts has none to order, and still has its words', () => {
+  const review = build({ items: IN_PARTS, responses: [answer('q1', 'B')] });
+  assert.equal(review.questions[0].teaching, null);
+  assert.equal(review.questions[0].explanation, 'Why A');
+  // An item given no `parts` at all is the same.
+  assert.deepEqual(column(build(), 'teaching'), [null, null, null]);
 });
 
 test('the filters a block has: those about time only when a time was recorded', () => {
