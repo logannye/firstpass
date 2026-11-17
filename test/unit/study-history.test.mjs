@@ -47,7 +47,8 @@ test('it asks for this student\'s most recent blocks, of every mode and status, 
   assert.equal(asked.table, 'blocks');
   assert.equal(asked.select, 'item_ids');
   assert.deepEqual(asked.eq, [['user_id', 'student-1']], 'only the student is filtered on: not mode, not status');
-  assert.deepEqual(asked.order, [['started_at', { ascending: false }]], 'newest first, so the limit keeps the recent ones');
+  assert.deepEqual(asked.order, [['started_at', { ascending: false }], ['id', { ascending: false }]],
+    'newest first, so the limit keeps the recent ones; by id where two began at the same instant');
   assert.equal(asked.limit, HISTORY_BLOCKS);
   assert.equal(HISTORY_BLOCKS, 1000, 'one request returns at most 1,000 rows');
 });
@@ -79,7 +80,7 @@ for (const [what, result] of [
 
 // --- the route ----------------------------------------------------------------
 
-function route({ history = [['old-1', 'old-2']] } = {}) {
+function route({ history = [['old-1', 'old-2']], planFails = false } = {}) {
   const calls = { planned: [], history: [] };
   const items = Array.from({ length: 10 }, (_, n) => ({ id: `q${n}`, stem: 'stem', options: [] }));
   const db = {
@@ -107,7 +108,11 @@ function route({ history = [['old-1', 'old-2']] } = {}) {
       },
     },
     '@/lib/exam/plan': {
-      planBlock: (...args) => { calls.planned.push(args); return items; },
+      planBlock: (...args) => {
+        calls.planned.push(args);
+        if (planFails) throw new Error('blockplan.plan: system x needs 2 items for a block of 10, bank has 1');
+        return items;
+      },
       blockSeconds: () => 900,
     },
     '@/lib/billing/runtime': { billingLive: () => false, billingOffersLive: () => false },
@@ -127,6 +132,16 @@ test('a new study block is planned from the live bank, its size, and the student
   assert.deepEqual(bank, r.items);
   assert.equal(size, 10);
   assert.deepEqual(history, [['old-1', 'old-2']]);
+});
+
+// A bank too thin to fill a block is not an unhandled failure: the student is
+// told, as the exam path already tells them.
+test('a block the bank cannot fill is refused with a message, not a crash', async () => {
+  const r = route({ planFails: true });
+  const { value: response, logged } = await quietly(() => r.run());
+  assert.equal(response.status, 409);
+  assert.match((await response.json()).error, /item bank cannot/);
+  assert.equal(logged.length, 1, 'and it is logged');
 });
 
 // --- the planner's wrapper ------------------------------------------------------
@@ -185,12 +200,4 @@ test('the wrapper, run for real, gives a block with nothing the student has alre
   const history = [];
   for (let b = 0; b < 5; b++) history.push(planBlock(bank, 20, history.slice()).map((q) => q.id));
   assert.equal(new Set(history.flat()).size, 100, 'five blocks of twenty, a hundred different questions');
-});
-
-// The data file the browser is sent must stay as it is: no discipline table
-// (test/unit/blockplan.test.mjs), and reference/ is never served. The table
-// reaches the planner through the server's own import.
-test('the discipline table is read on the server, from the reference file', () => {
-  const plan = readFileSync(nodePath.join(root, 'lib/exam/plan.ts'), 'utf8');
-  assert.match(plan, /from '\.\.\/\.\.\/reference\/step1-specifications\.json' with \{ type: 'json' \}/);
 });

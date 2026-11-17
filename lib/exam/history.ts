@@ -2,9 +2,11 @@
 // (planStudyBlock in js/blockplan.js): the item ids of their earlier blocks,
 // oldest first.
 //
-// Every block counts, of either mode and whatever became of it. That is the
-// dashboard's rule for "New to you" (lib/exam/progress-core.ts): a question
+// Every block counts, of either mode and whatever became of it: a question
 // has been met once it has been put in front of the student, answered or not.
+// That is the dashboard's rule for "New to you" (lib/exam/progress-core.ts),
+// with one difference: the dashboard reads blocks from REPORTS_START on
+// (2026-11-13), and this reads them all.
 //
 // One request, so at most 1,000 rows come back; the query asks for the most
 // recent 1,000. A student with more than that is planned from those, and
@@ -24,6 +26,7 @@ export async function blocksGiven(db: Db, userId: string): Promise<string[][]> {
       .select('item_ids')
       .eq('user_id', userId)
       .order('started_at', { ascending: false })
+      .order('id', { ascending: false })
       .limit(HISTORY_BLOCKS);
     if (error) throw error;
     return ((data ?? []) as { item_ids: string[] | null }[])

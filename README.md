@@ -174,17 +174,23 @@ Cells no integer can satisfy, by size (computed in
 `planStudyBlock()` in `js/blockplan.js` builds a Study Mode block from the
 684-item bank **and from the blocks that student has already been given**
 (`lib/exam/history.ts` reads them; every block counts, of either mode and
-whatever became of it, which is the dashboard's rule for "New to you").
-Nothing is stored: the plan is a function of the bank and the history.
+whatever became of it. That is the dashboard's rule for "New to you", except
+that the dashboard counts blocks from 2026-11-13 on and the planner counts
+them all). Nothing is stored: the plan is a function of the bank and the
+history.
 
 1. **Seats.** Every system gets the whole part of its exact share of the
    block. The seats left over go to the systems this student is owed the
    most, counting everything they have been given so far. So a block's count
    for a system is always the floor or the ceiling of its own share, and the
-   running total follows the published mix. A first block is the
-   largest-remainder apportionment exactly.
+   running total follows the published mix. At the four sizes on offer a
+   first block is the largest-remainder apportionment exactly. A system is
+   never dealt a seat above that whole part that the bank has no question to
+   fill.
 2. **Draw.** Inside a system: questions the student has not been given, at
-   random, then the rest, given longest ago first.
+   random, then the rest, given longest ago first. "Longest ago" is counted
+   in spans of a quarter of the bank, at random inside a span, and nothing is
+   taken from the block just before while anything else will do.
 3. **Search.** Swap a drawn question for an undrawn one *of the same system*
    while that lowers, in this order: physician-task counts outside their
    published range; questions already met; distance from the physician-task
@@ -199,14 +205,14 @@ questions each; the live database was not read):
 
 | | Before | Now |
 |---|---|---|
-| Share of a 20-question block already met, after 200 / 340 / 680 questions | 26% / 42% / 65% | 0% / 0% / 5% |
+| Share of a student's 10th / 17th / 34th block of 20 that they had already met | 26% / 42% / 65% | 0% / 0% / 5% |
 | Share of the bank met after 680 questions, in blocks of 20 | 61% | 99% |
 | Questions from Human Development in a student's first 200, in blocks of 20 | 0 | 4 |
 | Social Sciences, running share in blocks of 20 (published 6–9%) | 5.0% | 7.4% |
 | Behavioral Sciences, running share in blocks of 20 (published 10–15%) | 7.3% | 10.7% |
 | The most favoured question in a first block of 20, against an even share | 10.0× | 1.4× |
 | Furthest a discipline's running total strayed outside its range, in blocks of 20 | 50 questions | 1 question |
-| Time to plan one block of 20 | 0.2 ms | 1.2 ms |
+| Time to plan one block of 20 | 0.2 ms | 1.7 ms for a new student, 3.2 ms with 1,000 earlier blocks |
 
 The old sampler planned every block from the bank alone. It had no memory;
 twenty seats split the same way every time, so a cell too small for a seat
@@ -217,24 +223,38 @@ blocks. Reversing the bank moved that to a different question.
 **What it costs, and what is held.**
 
 - *Below 40 questions, a block can sit one question outside a published
-  system range.* The old sampler never did, because at 20 questions the ten
-  cells that have a whole number inside their range pin all twenty seats —
-  which is exactly why Human Development was never served. Now a count is the
-  floor or the ceiling of its exact share, and in blocks of 20 about one cell
-  in five is one question outside its per-block range. From 100 questions on,
-  every system's and every physician task's running share was inside its
-  published range at every check, at every size and with sizes mixed
-  (489,000 checks over 500 simulated students).
+  system range even where a whole number would have fitted it.* The old
+  sampler always hit such a number, and paid for it in the cells that have
+  none: at 20 questions the nine systems that have one take nineteen of the
+  twenty seats, which left one seat for Social Sciences and none, ever, for
+  Human Development. Now a count is the floor or the ceiling of its exact
+  share. Of the system counts a whole number could have fitted, 21.7% are
+  one question outside it in blocks of 20 (about two of the nine in a
+  block), 10.5% in blocks of 10, and none in blocks of 40. From 100
+  questions on, every system's and every physician task's running share was
+  inside its published range at every check, at every size and with sizes
+  mixed (489,000 checks over 500 simulated students).
 - *A 40-question block still satisfies every published range*, whatever came
-  before it: at a size where every cell has a whole number inside its range,
-  the count is held there as well.
+  before it: at a size where every cell has a whole number inside its range
+  and the seats can all be dealt inside those numbers, the count is held
+  there as well. Of the four sizes on offer that is 40.
+- *After 34 blocks of 20 a student has met 99% of the bank*, so from then on
+  nearly every question is one they have met. Which ones come back is the
+  draw above. Measured over 100 students and 1,400 questions each: no
+  question came back from the block before; none came back sooner than 320
+  questions after it was last given (470 at 10, 480 at 20 and 30); and a
+  block shared 21 to 28% of its questions with any one earlier block on
+  average, 50% at the worst. Over 12 students: held to the exact block
+  instead of to spans, a block of 20, 30 or 40 was on average 67 to 80% one
+  earlier block; the old sampler, drawing at random, shared 16 to 21%, and 6
+  to 12% of its repeats came straight back from the block before.
 - *The published physician-task ranges rank above freshness.* At 20, 30 and
   40 questions that never cost a repeat in simulation. At 10 it does, late in
   a pass through the bank: the only whole number of Diagnosis questions
   inside 20–25% of ten is 2, so a student working in tens runs out of unmet
   Medical Knowledge questions while about thirty unmet Diagnosis questions
-  are still being given two at a time. Measured: 33 to 40 such repeats, in
-  blocks 66 to 76.
+  are still being given two at a time. Measured over 100 students: 22 to 37
+  such repeats each, all in blocks 66 to 74.
 - *Discipline is steered, not apportioned.* A question counts toward every
   discipline it is classified to, so that table is not a partition. The term
   has one question of slack, and the slack was measured: held to the range
@@ -244,7 +264,14 @@ blocks. Reversing the bank moved that to a different question.
   `data/step1-spec.js`, the copy the browser is sent, still has none.
 - *If a student's earlier blocks cannot be read, the block starts anyway*,
   planned as for a new student, and the failure is logged.
-- *Only the most recent 1,000 blocks are read* (one request).
+- *Only the most recent 1,000 blocks are read* (one request). Planning is
+  slowest at 40 questions with that many behind it: 6.7 ms on average and 10
+  ms at the worst, on the machine these were measured on.
+- *A bank too thin to fill a block refuses it with a message.* Being owed a
+  question the bank does not hold never stops a block: a system is not dealt
+  a seat above the whole part of its share that the bank cannot fill. If a
+  system cannot fill even that whole part, `/api/block` answers 409 with
+  "item bank cannot satisfy a block of this size" and logs it.
 - *Exam Mode is unchanged.* A day never repeats a question within itself, but
   it does not look at earlier days or at study blocks.
 

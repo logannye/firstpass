@@ -274,7 +274,18 @@ export async function POST(request: Request) {
   // Planned for this student: questions they have not been given come before
   // any repeat, and the mix carries over from their earlier blocks. A failed
   // read of those blocks is logged there and plans as for a new student.
-  const chosen = planBlock(bank, size, await blocksGiven(db, user.id));
+  let chosen;
+  try {
+    chosen = planBlock(bank, size, await blocksGiven(db, user.id));
+  } catch (problem) {
+    // Only reachable when the live bank holds fewer items in some system than
+    // a block of this size must take from it.
+    console.error(`study block of ${size} for ${user.id}: the bank cannot fill it`, problem);
+    return NextResponse.json(
+      { error: 'item bank cannot satisfy a block of this size' },
+      { status: 409 }
+    );
+  }
   const seconds = blockSeconds(size);
 
   let inserted: { id: string } | null;

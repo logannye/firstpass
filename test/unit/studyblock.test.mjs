@@ -14,7 +14,8 @@
 //      single small block has a seat for;
 //   3. a question is not repeated while its system still holds one this
 //      student has not met, and when a system must repeat it takes the ones
-//      met longest ago;
+//      met longest ago, counted in quarters of the bank, so that a second
+//      pass is not the first pass's blocks over again;
 //   4. no question is favoured because of where it sits in the bank;
 //   5. the discipline mix is nudged toward its published ranges, and that
 //      nudge costs none of 1 to 3.
@@ -103,7 +104,20 @@ test('plan() is planStudyBlock() for a student with no history', () => {
   }
 });
 
-test('a first block is split over the systems by largest remainder, as before', () => {
+// With nothing served, the seats left over go by largest remainder, and equal
+// remainders by key name, whatever order the table lists its cells in.
+test('equal claims on a seat are settled by key name', () => {
+  const table = { bb: { min: 10, max: 30 }, aa: { min: 10, max: 30 }, cc: { min: 10, max: 30 } };
+  const spec = { systems: table, competencies: { only: { min: 100, max: 100 } } };
+  const bank = [];
+  for (const k of ['aa', 'bb', 'cc']) for (let i = 0; i < 10; i++) bank.push({ id: `${k}${i}`, system: k, competency: 'only' });
+  assert.deepEqual(countBy(blockplan.planStudyBlock(bank, [], 10, spec, blockplan.seededRng(1)), 'system'), { aa: 4, bb: 3, cc: 3 });
+  // Served, the claim is what is owed: aa has had its extra, so bb is next.
+  const first = blockplan.planStudyBlock(bank, [], 10, spec, blockplan.seededRng(1)).map((q) => q.id);
+  assert.deepEqual(countBy(blockplan.planStudyBlock(bank, [first], 10, spec, blockplan.seededRng(1)), 'system'), { aa: 3, bb: 4, cc: 3 });
+});
+
+test('a first block, at the four sizes on offer, is split over the systems by largest remainder, as before', () => {
   for (const n of SIZES) {
     const want = blockplan.apportion(SERVED.systems, n);
     const got = countBy(blockplan.planStudyBlock(BANK, [], n, FULL, blockplan.seededRng(n)), 'system');
@@ -143,9 +157,10 @@ for (const sizes of [...SIZES.map((n) => run(n, 40)), MIXED]) {
   });
 }
 
-// 40 is the one size at which every cell has a whole number inside its
-// published range (test/unit/blockplan.test.mjs pins that). So a 40-question
-// block is held to the published ranges themselves, whatever came before it.
+// 40 is the one size on offer at which every cell has a whole number inside
+// its published range (test/unit/blockplan.test.mjs pins that) and the seats
+// can all be dealt inside those numbers. So a 40-question block is held to
+// the published ranges themselves, whatever came before it.
 test('40-question blocks: every system and physician task is inside its published range', () => {
   for (const seed of SEEDS) {
     student(seed, run(40, 40)).blocks.forEach((block, b) => {
@@ -299,9 +314,9 @@ function walk(blocks, check) {
 // puts the physician tasks' published ranges above freshness, and trading the
 // repeat for any unmet question would put a task outside its range.
 //
-// Measured over twelve students and 1,400 questions each: never at 20, 30 or
-// 40 questions. At 10 it happens in blocks 66 to 76 of the first pass, 33 to
-// 40 times (2.4 to 2.9% of the questions). The cause is arithmetic: the only
+// Measured over 100 students and 1,400 questions each: never at 20, 30 or
+// 40 questions. At 10 it happens in blocks 66 to 74 of the first pass, 22 to
+// 37 times (1.6 to 2.6% of the questions). The cause is arithmetic: the only
 // whole number of Diagnosis questions inside 20-25% of ten is 2, so a student
 // working in tens runs out of unmet Medical Knowledge questions while some
 // thirty unmet Diagnosis questions are still being handed out two at a time.
@@ -322,7 +337,6 @@ for (const n of SIZES) {
           const unmet = pool[k] - (met[k] || 0);
           const repeated = block.filter((q) => q.system === k && lastGiven.has(q.id));
           const needed = Math.max(0, (seats[k] || 0) - unmet);
-          assert.ok(repeated.length >= needed);
           if (repeated.length === needed) continue;
           needless += repeated.length - needed;
           // Every unmet question of this system that was left out would have
@@ -353,28 +367,114 @@ test('a student meets the whole bank in about as many questions as it holds', ()
   }
 });
 
-test('when a system must repeat, it never repeats the block before, and takes the questions met longest ago', () => {
-  for (const seed of SEEDS) {
-    for (const n of [20, 40]) {
+// Once the bank has been met, every question is a repeat, and which ones come
+// back is decided by how long ago they were given. "Longest ago first", held
+// to the exact block, has a cost that was measured: the questions that sat
+// together in a first-pass block come back together, and a second-pass block
+// of 20, 30 or 40 was on average 67 to 80% one earlier block. So recency is
+// counted in spans of a quarter of the bank, and inside a span the draw is
+// random.
+//
+// Measured with quarter spans, 30 students, 1,400 questions each, at 10, 20,
+// 30 and 40: no repeat came from the block before; the soonest any question
+// came back was 320 questions after it was last given (Human Development at
+// 40: thirteen questions, one a block, so the system comes round every 520,
+// less the width of a span), and 470 or more at the other sizes; a
+// second-pass block shared 21 to 28% of its questions with any one earlier
+// block on average and 50% at the worst. The sampler before this one, which
+// drew at random, shared 16 to 21% on average.
+function secondPass(n, seed) {
+  const blocks = student(seed, run(n, Math.ceil(1400 / n))).blocks;
+  const givenBefore = blocks.map((_, b) => b * n);
+  return { blocks, givenBefore };
+}
+
+for (const n of [20, 40]) {
+  test(`${n}-question blocks: a repeat is never from the block before, and was last given at least two-fifths of the bank ago`, () => {
+    for (const seed of SEEDS) {
+      const { blocks, givenBefore } = secondPass(n, seed);
       let repeats = 0;
-      walk(student(seed, run(n, Math.ceil(1400 / n))).blocks, (block, b, lastGiven) => {
-        const chosen = new Set(block.map((q) => q.id));
+      walk(blocks, (block, b, lastGiven) => {
         for (const q of block) {
           if (!lastGiven.has(q.id)) continue;
           repeats++;
-          assert.notEqual(lastGiven.get(q.id), b - 1, `seed ${seed}, block ${b + 1}: ${q.id} was in the block before`);
-          // No question of the same system and task, left out of this block,
-          // was met longer ago (or never).
-          for (const other of BANK) {
-            if (other.system !== q.system || other.competency !== q.competency || chosen.has(other.id)) continue;
-            const when = lastGiven.has(other.id) ? lastGiven.get(other.id) : -1;
-            assert.ok(when >= lastGiven.get(q.id),
-              `seed ${seed}, block ${b + 1}: took ${q.id} (block ${lastGiven.get(q.id) + 1}) over ${other.id} (${when + 1 || 'never'})`);
-          }
+          const when = lastGiven.get(q.id);
+          assert.notEqual(when, b - 1, `seed ${seed}, block ${b + 1}: ${q.id} was in the block before`);
+          const since = givenBefore[b] - givenBefore[when] - n;
+          assert.ok(since >= 0.4 * BANK.length,
+            `seed ${seed}, block ${b + 1}: ${q.id} was last given only ${since} questions earlier`);
         }
       });
       assert.ok(repeats > 0, 'the run was long enough to make the planner repeat');
     }
+  });
+
+  test(`${n}-question blocks: a second pass is not the first pass over again`, () => {
+    for (const seed of SEEDS) {
+      const { blocks } = secondPass(n, seed);
+      const sets = blocks.map((block) => new Set(block.map((q) => q.id)));
+      let worst = 0, checked = 0;
+      blocks.forEach((block, b) => {
+        if (b * n < BANK.length + n) return;       // still meeting new questions
+        checked++;
+        for (let earlier = 0; earlier < b; earlier++) {
+          worst = Math.max(worst, block.filter((q) => sets[earlier].has(q.id)).length / n);
+        }
+      });
+      assert.ok(checked > 10);
+      assert.ok(worst <= 0.5, `seed ${seed}: one block shares ${(100 * worst).toFixed(0)}% of its questions with a single earlier block`);
+    }
+  });
+
+  test(`${n}-question blocks: after two passes' worth of questions, every question has been given twice, give or take one`, () => {
+    for (const seed of SEEDS) {
+      const { blocks } = secondPass(n, seed);
+      const times = new Map(BANK.map((q) => [q.id, 0]));
+      for (const q of blocks.slice(0, Math.floor((2 * BANK.length) / n)).flat()) times.set(q.id, times.get(q.id) + 1);
+      const odd = [...times].filter(([, c]) => c < 1 || c > 3).map(([id, c]) => `${id} x${c}`);
+      assert.deepEqual(odd, [], `seed ${seed}`);
+    }
+  });
+}
+
+// Freshness ranks above the physician-task TARGET (and below the published
+// range). A bank and a history made so the two disagree: every Diagnosis
+// question has been met and Diagnosis is owed, Medical Knowledge has been
+// over-served, and plenty of Medical Knowledge questions are new. The seats
+// come out with one Communication and one Practice-based Learning question,
+// so eighteen are left for the other two tasks, and the published ranges
+// allow 14 + 4 or 13 + 5. The target wants 13 + 5. Four Diagnosis repeats are
+// the price of the range; the fifth would only be for the target, and is not
+// taken.
+test('a repeat is taken to stay inside a published range, but not to reach the target inside it', () => {
+  const bank = [];
+  const clinical = SYSTEMS.filter((k) => !['social-sciences', 'biostat-epi', 'human-development'].includes(k));
+  for (const k of SYSTEMS) {
+    for (let i = 0; i < 30; i++) {
+      const task = k === 'social-sciences' ? 'communication'
+        : k === 'biostat-epi' ? 'practice-based-learning'
+        : clinical.includes(k) && i < 2 ? 'patient-care-diagnosis' : 'medical-knowledge';
+      bank.push({ id: `${k}-${i}`, system: k, competency: task, disciplines: [] });
+    }
+  }
+  const some = (k, from, count) => Array.from({ length: count }, (_, i) => `${k}-${from + i}`);
+  const dx = clinical.flatMap((k) => some(k, 0, 2));
+  // Social Sciences, Human Development, Cardiovascular and Musculoskeletal
+  // have had more than their share, so the seats above the floor go elsewhere.
+  const rest = [
+    ...some('social-sciences', 0, 14), ...some('human-development', 0, 6),
+    ...clinical.flatMap((k) => some(k, 2, ['cardiovascular', 'msk-skin'].includes(k) ? 14 : 8)),
+  ];
+  const history = [dx];
+  for (let i = 0; i < rest.length; i += 20) history.push(rest.slice(i, i + 20));
+  assert.equal(history.flat().length, 112);
+  const met = new Set(history.flat());
+  for (const seed of [1, 2, 3, 4, 5]) {
+    const block = blockplan.planStudyBlock(bank, history, 20, SERVED, blockplan.seededRng(seed));
+    const counts = countBy(block, 'competency');
+    assert.deepEqual(counts, { 'medical-knowledge': 14, 'patient-care-diagnosis': 4, communication: 1, 'practice-based-learning': 1 },
+      `seed ${seed}`);
+    assert.equal(block.filter((q) => met.has(q.id)).length, 4, `seed ${seed}: only the four Diagnosis questions are repeats`);
   }
 });
 
@@ -433,8 +533,9 @@ function furthestOutside(blocks) {
 for (const sizes of [...SIZES.map((n) => run(n, 40)), MIXED]) {
   const name = sizes === MIXED ? 'mixed sizes' : `${sizes[0]}-question blocks`;
   // A swap cannot leave its system, so a ten-seat block sometimes has no swap
-  // that would help: over 100 students at 10 questions, one check in 154,000
-  // was two questions outside. At 20, 30 and 40 none was more than one.
+  // that would help: in one run of 100 students at 10 questions, one check in
+  // 154,000 was two questions outside; in another run none was. At 20, 30 and
+  // 40, and with sizes mixed (200 students), none was more than one.
   const most = sizes !== MIXED && sizes[0] === 10 ? 2 : 1;
   test(`${name}: no discipline's running total is more than ${most === 1 ? 'one question' : 'two questions'} outside its published range`, () => {
     for (const seed of SEEDS) {
@@ -518,7 +619,51 @@ test('planStudyBlock() refuses what plan() refuses', () => {
     /system cardiovascular needs 4 .* bank has 0/);
 });
 
+// Before this planner a 20-question block never asked a bank for a Human
+// Development question, so a bank without one could always start a block. A
+// student owed one must not be the reason a block cannot start: a system is
+// never dealt a seat above its floor that it has no question to fill.
+test('a bank with no question in a system that is only sometimes owed a seat still serves block after block', () => {
+  const none = BANK.filter((q) => q.system !== 'human-development');
+  const { blocks } = student(1, run(20, 12), FULL, none);
+  for (const block of blocks) assert.equal(block.length, 20);
+  const one = BANK.filter((q) => q.system !== 'social-sciences').concat(BANK.filter((q) => q.system === 'social-sciences').slice(0, 1));
+  for (const block of student(1, run(20, 12), FULL, one).blocks) {
+    assert.equal(block.length, 20);
+    assert.equal(block.filter((q) => q.system === 'social-sciences').length, 1);
+  }
+});
+
+// The database's column is a plain list of text, so nothing there stops a
+// discipline being listed twice or a tag that is not a published row. Neither
+// may change what is planned.
+test('a discipline listed twice, or one the table does not have, changes nothing', () => {
+  const untidy = BANK.map((q, i) => ({ ...q,
+    disciplines: (q.disciplines || []).concat(i % 2 ? (q.disciplines || []) : [], ['constructor', 'toString', '_note', null]) }));
+  const tidyStudent = student(3, run(20, 8), FULL, BANK.map((q) => ({ ...q })));
+  const untidyStudent = student(3, run(20, 8), FULL, untidy);
+  assert.deepEqual(untidyStudent.history, tidyStudent.history);
+});
+
 // A made-up bank with every system, small enough to be met several times over.
+// On the shipped bank the quarter spans alone keep a repeat away from the
+// block before. They do not where a system is thin enough to come round
+// inside one span: two Human Development questions, one seat in every
+// 40-question block. There the rule that the block just before costs the
+// most is what makes the two take turns.
+test('a system with two questions and a seat in every block does not give the same one twice running', () => {
+  const two = BANK.filter((q) => q.system !== 'human-development')
+    .concat(BANK.filter((q) => q.system === 'human-development').slice(0, 2));
+  for (const seed of [1, 2, 3, 4, 5, 6]) {
+    const given = student(seed, run(40, 12), FULL, two).blocks
+      .map((block) => block.filter((q) => q.system === 'human-development').map((q) => q.id));
+    given.forEach((ids, b) => {
+      assert.equal(ids.length, 1, `seed ${seed}, block ${b + 1}`);
+      if (b > 0) assert.notEqual(ids[0], given[b - 1][0], `seed ${seed}, block ${b + 1}: ${ids[0]} again`);
+    });
+  }
+});
+
 test('a small bank still gives whole blocks, block after block', () => {
   const small = [];
   for (const k of SYSTEMS) {

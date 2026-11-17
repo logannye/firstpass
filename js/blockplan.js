@@ -246,23 +246,40 @@
   //    they have had. A block's count is therefore always the floor or the
   //    ceiling of its own share, the running total follows the published mix,
   //    and a cell too small for a seat in any one block is served when its
-  //    turn comes. With no history this is apportion() exactly.
+  //    turn comes. At 10, 20, 30 and 40 items a first block is apportion()
+  //    exactly (test/unit/studyblock.test.mjs).
   //
   //    At a size where EVERY cell has a whole number inside its published
-  //    range (40, of the sizes on offer) the count is also held inside that
-  //    range, so such a block satisfies every published range whatever came
-  //    before it. At smaller sizes that is not attainable for every cell at
-  //    once, and holding it for some would starve the others for good: at 20
-  //    the ten cells that do have a window pin all twenty seats, which is
-  //    how Human Development came never to be served.
+  //    range, and the seats can all be dealt inside those ranges (40, of the
+  //    sizes on offer), the count is also held inside that range, so such a
+  //    block satisfies every published range whatever came before it. At
+  //    smaller sizes that is not attainable for every cell at once, and
+  //    holding it for some starves the rest: at 20 the nine systems that
+  //    have such a number take nineteen of the twenty seats between them,
+  //    leaving one for Social Sciences and Human Development, which are owed
+  //    1.9 between them. That is how Human Development came never to be
+  //    served.
+  //
+  //    A system is never dealt a seat above its floor that the bank has no
+  //    item to fill. Before this planner a 20-item block never asked for a
+  //    Human Development item, so a bank without one could start a block;
+  //    a student being owed one must not be what stops theirs.
   //
   // 2. DRAW. Inside a system: items this student has never been given, in
-  //    random order, then the rest, given longest ago first.
+  //    random order, then the rest, given longest ago first. "Longest ago"
+  //    is counted in spans of a quarter of the bank, and inside a span the
+  //    draw is random. Counted to the exact block, the items that sat
+  //    together in a first-pass block came back together: measured, a
+  //    second-pass block of 20, 30 or 40 was on average 67 to 80% one
+  //    earlier block. In quarter spans it shares 21 to 28% with any one
+  //    earlier block (a random draw: 16 to 21%), and no item came back
+  //    sooner than 320 items after it was last given. Nothing from the
+  //    block just before is taken while anything else will do.
   //
   // 3. SEARCH. Swap a drawn item for an undrawn one of the same system while
   //    that lowers, in this order:
   //      a. physician-task counts outside their published range at this n;
-  //      b. items the student has met, the most recently met counting most;
+  //      b. items the student has met, by the same spans as the draw;
   //      c. distance from the physician-task target, which carries its own
   //         rounding the way the seats do;
   //      d. disciplines whose running total is more than one question
@@ -282,12 +299,13 @@
   //    can supply it turned up as much as four times their even share, and
   //    at 10 questions some questions were never in a first block at all.
   //    With one question of slack no question got more than 1.4 times its
-  //    even share. Over 100 students and 1,400 questions each, no
-  //    discipline's running total was more than that one question outside
-  //    its range at 20, 30 or 40 questions; at 10 it was two questions
-  //    outside once, in 154,000 checks. A swap cannot leave its system, so a
-  //    ten-seat block sometimes has no swap that would help. With no
-  //    steering the running totals strayed by up to 13 questions.
+  //    even share (4,000 first blocks of 20). Over 100 students and 1,400
+  //    questions each, no discipline's running total was more than that one
+  //    question outside its range at 20, 30 or 40 questions. At 10, one run
+  //    of 100 students had it two questions outside once in 154,000 checks
+  //    and another run never: a swap cannot leave its system, so a ten-seat
+  //    block sometimes has no swap that would help. With no steering the
+  //    running totals strayed by up to 13 questions.
   //
   // 4. ARRANGE, as before.
   //
@@ -308,8 +326,8 @@
     return sum;
   }
 
-  // Step 1 above.
-  function dealStudySeats(table, n, served) {
+  // Step 1 above. `capacity[k]` is how many items the bank holds for cell k.
+  function dealStudySeats(table, n, served, capacity) {
     var t = weightsOf(table), keys = t.keys;
     var servedTotal = sumOf(served, keys);
     var lo = {}, hi = {}, everyCellHasAWindow = true;
@@ -329,6 +347,20 @@
         least += inLo[k]; most += inHi[k];
       });
       if (fits && least <= n && n <= most) { lo = inLo; hi = inHi; }
+    }
+
+    // No seat above the floor that the bank cannot fill. A cell whose FLOOR
+    // the bank cannot fill is left as it is: that block cannot be built, and
+    // the caller refuses it by name. If capping would leave too few seats to
+    // deal, nothing is capped, for the same reason.
+    if (capacity) {
+      var capped = {}, room = 0;
+      keys.forEach(function (k) {
+        var have = capacity[k] || 0;
+        capped[k] = have >= lo[k] ? Math.min(hi[k], have) : hi[k];
+        room += capped[k];
+      });
+      if (room >= n) hi = capped;
     }
 
     // What the student is owed of cell k once this block is counted, less
@@ -352,6 +384,10 @@
 
   // One question, in hundredths. See (d) above.
   var DISCIPLINE_SLACK = 100;
+
+  // How finely "given longest ago" is counted: in quarters of the bank. See
+  // step 2 above.
+  var RECENCY_SPANS = 4;
 
   function lexLess(a, b) {
     for (var i = 0; i < a.length; i++) {
@@ -395,17 +431,20 @@
         s[2] += ctx.taskOff(a, ca - 1) - ctx.taskOff(a, ca) + ctx.taskOff(b, cb + 1) - ctx.taskOff(b, cb);
       }
       if (ctx.disciplineKeys.length) {
+        // Applied to the counts one at a time and then undone, so a
+        // discipline the two items share cancels by itself.
         var leaving = ctx.disciplinesOf(out), joining = ctx.disciplinesOf(cand);
         leaving.forEach(function (d) {
-          if (joining.indexOf(d) !== -1) return;
-          var c = touched[d] || 0;
-          s[3] += ctx.runMiss(d, c - 1) - ctx.runMiss(d, c);
+          s[3] += ctx.runMiss(d, touched[d] - 1) - ctx.runMiss(d, touched[d]);
+          touched[d] -= 1;
         });
         joining.forEach(function (d) {
-          if (leaving.indexOf(d) !== -1) return;
           var c = touched[d] || 0;
           s[3] += ctx.runMiss(d, c + 1) - ctx.runMiss(d, c);
+          touched[d] = c + 1;
         });
+        joining.forEach(function (d) { touched[d] -= 1; });
+        leaving.forEach(function (d) { touched[d] += 1; });
       }
       return s;
     }
@@ -468,17 +507,33 @@
 
     var disciplines = spec.disciplines || {};
     var disciplineKeys = keysOf(disciplines);
+    // The published rows an item is classified to, each once. An item's list
+    // comes from a plain text column: a row listed twice must count once, and
+    // a tag that is not a row (or is the name of something every object has,
+    // like "constructor") must count for nothing.
+    var rowsOf = Object.create(null);
     function disciplinesOf(q) {
-      return (q.disciplines || []).filter(function (d) { return disciplines[d] && d.charAt(0) !== "_"; });
+      var rows = rowsOf[q.id];
+      if (rows) return rows;
+      rows = [];
+      (q.disciplines || []).forEach(function (d) {
+        if (typeof d === "string" && disciplineKeys.indexOf(d) !== -1 && rows.indexOf(d) === -1) rows.push(d);
+      });
+      rowsOf[q.id] = rows;
+      return rows;
     }
 
     // lastGiven[id] is the position in `history` of the most recent block
     // that held the item; absent means this student has never been given it.
-    var byId = {}, lastGiven = {};
+    // givenBefore[b] is how many items the blocks before block b held.
+    var byId = Object.create(null), lastGiven = Object.create(null);
     var servedSystems = {}, servedTasks = {}, servedDisciplines = {}, servedTotal = 0;
+    var givenBefore = [], given = 0;
     bank.forEach(function (q) { byId[q.id] = q; });
     history.forEach(function (ids, b) {
+      givenBefore[b] = given;
       if (!Array.isArray(ids)) return;
+      given += ids.length;
       ids.forEach(function (id) {
         var q = byId[id];
         if (!q) return;                            // retired since it was given
@@ -492,15 +547,24 @@
       });
     });
 
-    // An item never given costs nothing; one that was costs more the more
-    // recently it was given. A swap trades one item for one, so lowering the
-    // sum can only mean a fresher item in place of a staler one.
+    // An item never given costs nothing. One that was costs more the more
+    // recently, counted in spans of a quarter of the bank (see step 2), and
+    // one from the block just before costs the most of all. A swap trades one
+    // item for one, so lowering the sum can only mean a fresher item in place
+    // of a staler one.
+    var span = Math.max(1, Math.ceil(bank.length / RECENCY_SPANS));
+    var previous = history.length - 1;
     function cost(q) {
-      return lastGiven[q.id] === undefined ? 0 : lastGiven[q.id] + 1;
+      var b = lastGiven[q.id];
+      if (b === undefined) return 0;
+      if (b === previous) return 2 + Math.floor(given / span);
+      return 1 + Math.floor(givenBefore[b] / span);
     }
 
-    var seats = dealStudySeats(spec.systems, n, servedSystems);
     var pools = groupBy(bank, "system");
+    var capacity = {};
+    keysOf(spec.systems).forEach(function (k) { capacity[k] = (pools[k] || []).length; });
+    var seats = dealStudySeats(spec.systems, n, servedSystems, capacity);
 
     // Refuse rather than silently return a short block: a bank that has run
     // out of one system produces a block whose system mix is wrong, which is
