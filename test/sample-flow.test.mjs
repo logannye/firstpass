@@ -100,6 +100,18 @@ test('the sample does not load the recorder, and works without it', async () => 
   assert.equal(await page.evaluate(() => 'activity' in S1.state.get()), false);
 });
 
+test('the sample\'s last question ends the block from its own button', async () => {
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  for (let i = 0; i < 4; i++) {
+    assert.equal(await page.textContent('#ProceedBtn'), 'Proceed to Next Item');
+    await page.click('#ProceedBtn');
+  }
+  assert.equal(await page.textContent('#ProceedBtn'), 'End Block');
+  await page.click('#ProceedBtn');
+  await page.waitForSelector('#modal button[data-action="end"]');
+});
+
 test('the question that is a table of changes renders as one', async () => {
   await page.click('#beginBlock');
   await page.waitForSelector('.ITSStemText');

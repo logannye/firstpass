@@ -204,6 +204,12 @@ authorized break (or completes the examination after block 14) and never
 reveals correctness. In Study Mode it retains the explicit result panel and a
 *Return to Start Screen* Settings row. Display preferences survive transitions.
 
+**The last question.** The button under the answers reads *Proceed to Next
+Item* on every question but the last, where there is no next item. There it
+reads *End Block* and asks the question the footer's End Block asks; nothing
+ends until that is answered. This is the app's own choice, not something
+sampled from the driver.
+
 ## The question set
 
 `data/questions.js` ships a bank of 684 original items whose subject-matter mix
