@@ -220,8 +220,280 @@
     return out;
   }
 
-  function plan(bank, n, spec, rng) {
+  // ---------------------------------------------------------------------
+  // A study block, planned for one student
+  // ---------------------------------------------------------------------
+  // plan() used to build every block from the bank alone. Three things
+  // followed, all measured on the shipped bank before this was written:
+  //
+  // - No memory. By a student's tenth 20-question block, 27% of it was
+  //   questions they had already met; by the 34th, 64%, with 39% of the bank
+  //   still unmet.
+  // - The same rounding every block. Twenty seats always split the same way,
+  //   so Human Development (0.39 of a seat) was never served at 10 or 20
+  //   questions, and Social Sciences was always 5% of a 20-question block
+  //   against a published 6-9%.
+  // - A favoured question. Repair took the first suitable item in the order
+  //   the bank arrived in; one item turned up in 27% of 20-question blocks.
+  //
+  // planStudyBlock() plans from the bank AND the blocks this student has
+  // already been given. Nothing is stored: like the exam day below, the plan
+  // is a function of the bank and the history.
+  //
+  // 1. SEATS. Every system gets the whole part of its exact share of n. The
+  //    seats left over go to the systems this student is owed the most:
+  //    their share of everything served so far plus this block, less what
+  //    they have had. A block's count is therefore always the floor or the
+  //    ceiling of its own share, the running total follows the published mix,
+  //    and a cell too small for a seat in any one block is served when its
+  //    turn comes. At 10, 20, 30 and 40 items a first block is apportion()
+  //    exactly (test/unit/studyblock.test.mjs).
+  //
+  //    At a size where EVERY cell has a whole number inside its published
+  //    range, and the seats can all be dealt inside those ranges (40, of the
+  //    sizes on offer), the count is also held inside that range, so such a
+  //    block satisfies every published range whatever came before it. At
+  //    smaller sizes that is not attainable for every cell at once, and
+  //    holding it for some starves the rest: at 20 the nine systems that
+  //    have such a number take nineteen of the twenty seats between them,
+  //    leaving one for Social Sciences and Human Development, which are owed
+  //    1.9 between them. That is how Human Development came never to be
+  //    served.
+  //
+  //    A system is never dealt a seat above its floor that the bank has no
+  //    item to fill. Before this planner a 20-item block never asked for a
+  //    Human Development item, so a bank without one could start a block;
+  //    a student being owed one must not be what stops theirs.
+  //
+  // 2. DRAW. Inside a system: items this student has never been given, in
+  //    random order, then the rest, given longest ago first. "Longest ago"
+  //    is counted in spans of a quarter of the bank, and inside a span the
+  //    draw is random. Counted to the exact block, the items that sat
+  //    together in a first-pass block came back together: measured, a
+  //    second-pass block of 20, 30 or 40 was on average 67 to 80% one
+  //    earlier block. In quarter spans it shares 21 to 28% with any one
+  //    earlier block (a random draw: 16 to 21%), and no item came back
+  //    sooner than 320 items after it was last given. Nothing from the
+  //    block just before is taken while anything else will do.
+  //
+  // 3. SEARCH. Swap a drawn item for an undrawn one of the same system while
+  //    that lowers, in this order:
+  //      a. physician-task counts outside their published range at this n;
+  //      b. items the student has met, by the same spans as the draw;
+  //      c. distance from the physician-task target, which carries its own
+  //         rounding the way the seats do;
+  //      d. disciplines whose running total is more than one question
+  //         outside their published range.
+  //    Of the swaps that are equally the best, one is taken at random. That,
+  //    and not the order of the bank, decides between equals.
+  //
+  //    (d) applies only when the spec carries a discipline table. The copy
+  //    the browser is sent does not; the server adds it (lib/exam/plan.ts).
+  //    A question counts toward every discipline it is classified to, so
+  //    those ranges are not a partition and are steered, never apportioned.
+  //
+  //    The one question of slack in (d) is measured, not chosen for taste.
+  //    Held to the range exactly, a new student's first 20-question block
+  //    has one Social Sciences seat and so needs a second Behavioral Sciences
+  //    question from somewhere, every time: the handful of questions that
+  //    can supply it turned up as much as four times their even share, and
+  //    at 10 questions some questions were never in a first block at all.
+  //    With one question of slack no question got more than 1.4 times its
+  //    even share (4,000 first blocks of 20). Over 100 students and 1,400
+  //    questions each, no discipline's running total was more than that one
+  //    question outside its range at 20, 30 or 40 questions. At 10, one run
+  //    of 100 students had it two questions outside once in 154,000 checks
+  //    and another run never: a swap cannot leave its system, so a ten-seat
+  //    block sometimes has no swap that would help. With no steering the
+  //    running totals strayed by up to 13 questions.
+  //
+  // 4. ARRANGE, as before.
+  //
+  // Every score is a whole number, so "equally the best" is exact.
+
+  // A table's cells as whole-number weights. The exact share of n for cell k
+  // is n * w[k] / total; min + max is twice the midpoint, which keeps a
+  // half-point midpoint (Social Sciences, 6-9) whole.
+  function weightsOf(table) {
+    var keys = keysOf(table), w = {}, total = 0;
+    keys.forEach(function (k) { w[k] = table[k].min + table[k].max; total += w[k]; });
+    return { keys: keys, w: w, total: total };
+  }
+
+  function sumOf(counts, keys) {
+    var sum = 0;
+    keys.forEach(function (k) { sum += counts[k] || 0; });
+    return sum;
+  }
+
+  // Step 1 above. `capacity[k]` is how many items the bank holds for cell k.
+  function dealStudySeats(table, n, served, capacity) {
+    var t = weightsOf(table), keys = t.keys;
+    var servedTotal = sumOf(served, keys);
+    var lo = {}, hi = {}, everyCellHasAWindow = true;
+    keys.forEach(function (k) {
+      lo[k] = Math.floor((n * t.w[k]) / t.total);
+      hi[k] = (n * t.w[k]) % t.total === 0 ? lo[k] : lo[k] + 1;
+      if (!feasibleWindow(table[k], n)) everyCellHasAWindow = false;
+    });
+
+    if (everyCellHasAWindow) {
+      var inLo = {}, inHi = {}, least = 0, most = 0, fits = true;
+      keys.forEach(function (k) {
+        var win = feasibleWindow(table[k], n);
+        inLo[k] = Math.max(lo[k], win.lo);
+        inHi[k] = Math.min(hi[k], win.hi);
+        if (inLo[k] > inHi[k]) fits = false;
+        least += inLo[k]; most += inHi[k];
+      });
+      if (fits && least <= n && n <= most) { lo = inLo; hi = inHi; }
+    }
+
+    // No seat above the floor that the bank cannot fill. A cell whose FLOOR
+    // the bank cannot fill is left as it is: that block cannot be built, and
+    // the caller refuses it by name. If capping would leave too few seats to
+    // deal, nothing is capped, for the same reason.
+    if (capacity) {
+      var capped = {}, room = 0;
+      keys.forEach(function (k) {
+        var have = capacity[k] || 0;
+        capped[k] = have >= lo[k] ? Math.min(hi[k], have) : hi[k];
+        room += capped[k];
+      });
+      if (room >= n) hi = capped;
+    }
+
+    // What the student is owed of cell k once this block is counted, less
+    // what they have had and the seats already given above, in units of
+    // 1/total of a question.
+    var owed = {};
+    keys.forEach(function (k) {
+      owed[k] = (servedTotal + n) * t.w[k] - ((served[k] || 0) + lo[k]) * t.total;
+    });
+    var seats = {}, left = n;
+    keys.forEach(function (k) { seats[k] = lo[k]; left -= lo[k]; });
+    keys.filter(function (k) { return hi[k] > lo[k]; })
+      .sort(function (a, b) {
+        var d = owed[b] - owed[a];
+        return d !== 0 ? d : (a < b ? -1 : a > b ? 1 : 0);
+      })
+      .slice(0, Math.max(0, left))
+      .forEach(function (k) { seats[k] += 1; });
+    return seats;
+  }
+
+  // One question, in hundredths. See (d) above.
+  var DISCIPLINE_SLACK = 100;
+
+  // How finely "given longest ago" is counted: in quarters of the bank. See
+  // step 2 above.
+  var RECENCY_SPANS = 4;
+
+  function lexLess(a, b) {
+    for (var i = 0; i < a.length; i++) {
+      if (a[i] !== b[i]) return a[i] < b[i];
+    }
+    return false;
+  }
+
+  function lexEqual(a, b) {
+    for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false;
+    return true;
+  }
+
+  // Steps 3a-3d above, as one search. `chosen` is changed in place.
+  function improveBlock(chosen, pools, ctx, rng) {
+    var drawn = {}, tasks = {}, touched = {}, stale = 0;
+    chosen.forEach(function (q) {
+      drawn[q.id] = true;
+      tasks[q.competency] = (tasks[q.competency] || 0) + 1;
+      ctx.disciplinesOf(q).forEach(function (d) { touched[d] = (touched[d] || 0) + 1; });
+      stale += ctx.cost(q);
+    });
+
+    var score = [0, stale, 0, 0];
+    ctx.taskKeys.forEach(function (k) {
+      score[0] += ctx.taskOut(k, tasks[k] || 0);
+      score[2] += ctx.taskOff(k, tasks[k] || 0);
+    });
+    ctx.disciplineKeys.forEach(function (d) {
+      score[3] += ctx.runMiss(d, touched[d] || 0);
+    });
+
+    // What the score becomes if `out` leaves the block and `cand` joins it.
+    function after(out, cand) {
+      var s = score.slice();
+      s[1] += ctx.cost(cand) - ctx.cost(out);
+      if (cand.competency !== out.competency) {
+        var a = out.competency, b = cand.competency;
+        var ca = tasks[a] || 0, cb = tasks[b] || 0;
+        s[0] += ctx.taskOut(a, ca - 1) - ctx.taskOut(a, ca) + ctx.taskOut(b, cb + 1) - ctx.taskOut(b, cb);
+        s[2] += ctx.taskOff(a, ca - 1) - ctx.taskOff(a, ca) + ctx.taskOff(b, cb + 1) - ctx.taskOff(b, cb);
+      }
+      if (ctx.disciplineKeys.length) {
+        // Applied to the counts one at a time and then undone, so a
+        // discipline the two items share cancels by itself.
+        var leaving = ctx.disciplinesOf(out), joining = ctx.disciplinesOf(cand);
+        leaving.forEach(function (d) {
+          s[3] += ctx.runMiss(d, touched[d] - 1) - ctx.runMiss(d, touched[d]);
+          touched[d] -= 1;
+        });
+        joining.forEach(function (d) {
+          var c = touched[d] || 0;
+          s[3] += ctx.runMiss(d, c + 1) - ctx.runMiss(d, c);
+          touched[d] = c + 1;
+        });
+        joining.forEach(function (d) { touched[d] -= 1; });
+        leaving.forEach(function (d) { touched[d] += 1; });
+      }
+      return s;
+    }
+
+    // Terminating: every accepted swap strictly lowers a vector of whole
+    // numbers that is bounded below. The guard is for a defect, not a case.
+    for (var guard = chosen.length * 50; guard > 0; guard--) {
+      var best = null, bestScore = score, ties = 0;
+      for (var i = 0; i < chosen.length; i++) {
+        var out = chosen[i], pool = pools[out.system] || [];
+        for (var j = 0; j < pool.length; j++) {
+          var cand = pool[j];
+          if (drawn[cand.id]) continue;
+          var s = after(out, cand);
+          if (lexLess(s, bestScore)) {
+            best = { i: i, cand: cand }; bestScore = s; ties = 1;
+          } else if (best && lexEqual(s, bestScore)) {
+            // One of the equally best swaps, each with the same chance.
+            ties += 1;
+            if (rng() * ties < 1) best = { i: i, cand: cand };
+          }
+        }
+      }
+      if (!best) return chosen;
+
+      var gone = chosen[best.i], come = best.cand;
+      delete drawn[gone.id];
+      drawn[come.id] = true;
+      tasks[gone.competency] -= 1;
+      tasks[come.competency] = (tasks[come.competency] || 0) + 1;
+      ctx.disciplinesOf(gone).forEach(function (d) { touched[d] -= 1; });
+      ctx.disciplinesOf(come).forEach(function (d) { touched[d] = (touched[d] || 0) + 1; });
+      chosen[best.i] = come;
+      score = bestScore;
+    }
+    return chosen;
+  }
+
+  // A study block for one student.
+  //
+  //   bank     every live item ({ id, system, competency, disciplines, ... })
+  //   history  the item ids of every block this student has been given,
+  //            oldest first: [[id, ...], [id, ...], ...]. Ids the bank no
+  //            longer holds are passed over.
+  //
+  // Returns n distinct items. Throws on what plan() always threw on.
+  function planStudyBlock(bank, history, n, spec, rng) {
     bank = bank || [];
+    history = history || [];
     rng = rng || Math.random;
     if (!spec || !spec.systems || !spec.competencies) {
       throw new Error("blockplan.plan: spec with systems and competencies is required");
@@ -233,8 +505,66 @@
       throw new Error("blockplan.plan: asked for " + n + " items from a bank of " + bank.length);
     }
 
-    var seats = apportion(spec.systems, n);
+    var disciplines = spec.disciplines || {};
+    var disciplineKeys = keysOf(disciplines);
+    // The published rows an item is classified to, each once. An item's list
+    // comes from a plain text column: a row listed twice must count once, and
+    // a tag that is not a row (or is the name of something every object has,
+    // like "constructor") must count for nothing.
+    var rowsOf = Object.create(null);
+    function disciplinesOf(q) {
+      var rows = rowsOf[q.id];
+      if (rows) return rows;
+      rows = [];
+      (q.disciplines || []).forEach(function (d) {
+        if (typeof d === "string" && disciplineKeys.indexOf(d) !== -1 && rows.indexOf(d) === -1) rows.push(d);
+      });
+      rowsOf[q.id] = rows;
+      return rows;
+    }
+
+    // lastGiven[id] is the position in `history` of the most recent block
+    // that held the item; absent means this student has never been given it.
+    // givenBefore[b] is how many items the blocks before block b held.
+    var byId = Object.create(null), lastGiven = Object.create(null);
+    var servedSystems = {}, servedTasks = {}, servedDisciplines = {}, servedTotal = 0;
+    var givenBefore = [], given = 0;
+    bank.forEach(function (q) { byId[q.id] = q; });
+    history.forEach(function (ids, b) {
+      givenBefore[b] = given;
+      if (!Array.isArray(ids)) return;
+      given += ids.length;
+      ids.forEach(function (id) {
+        var q = byId[id];
+        if (!q) return;                            // retired since it was given
+        lastGiven[id] = b;
+        servedTotal += 1;
+        servedSystems[q.system] = (servedSystems[q.system] || 0) + 1;
+        servedTasks[q.competency] = (servedTasks[q.competency] || 0) + 1;
+        disciplinesOf(q).forEach(function (d) {
+          servedDisciplines[d] = (servedDisciplines[d] || 0) + 1;
+        });
+      });
+    });
+
+    // An item never given costs nothing. One that was costs more the more
+    // recently, counted in spans of a quarter of the bank (see step 2), and
+    // one from the block just before costs the most of all. A swap trades one
+    // item for one, so lowering the sum can only mean a fresher item in place
+    // of a staler one.
+    var span = Math.max(1, Math.ceil(bank.length / RECENCY_SPANS));
+    var previous = history.length - 1;
+    function cost(q) {
+      var b = lastGiven[q.id];
+      if (b === undefined) return 0;
+      if (b === previous) return 2 + Math.floor(given / span);
+      return 1 + Math.floor(givenBefore[b] / span);
+    }
+
     var pools = groupBy(bank, "system");
+    var capacity = {};
+    keysOf(spec.systems).forEach(function (k) { capacity[k] = (pools[k] || []).length; });
+    var seats = dealStudySeats(spec.systems, n, servedSystems, capacity);
 
     // Refuse rather than silently return a short block: a bank that has run
     // out of one system produces a block whose system mix is wrong, which is
@@ -249,12 +579,56 @@
 
     var chosen = [];
     keysOf(spec.systems).forEach(function (k) {
-      var pool = shuffle((pools[k] || []).slice(), rng);
+      // Shuffled first, so the draw among unmet items, and every tie between
+      // items met equally long ago, is random; the sort is stable.
+      var pool = shuffle((pools[k] || []).slice(), rng)
+        .sort(function (a, b) { return cost(a) - cost(b); });
       for (var i = 0; i < seats[k]; i++) chosen.push(pool[i]);
     });
 
-    repairCompetency(chosen, pools, spec, n);
+    // The physician-task target: the running total's share, held between the
+    // floor and the ceiling of this block's own, in units of 1/total of a
+    // question so that it stays a whole number.
+    var tasks = weightsOf(spec.competencies);
+    var taskBounds = {}, taskTarget = {};
+    tasks.keys.forEach(function (k) {
+      taskBounds[k] = feasibleWindow(spec.competencies[k], n);
+      var floor = Math.floor((n * tasks.w[k]) / tasks.total);
+      var ceil = (n * tasks.w[k]) % tasks.total === 0 ? floor : floor + 1;
+      var owed = (servedTotal + n) * tasks.w[k] - (servedTasks[k] || 0) * tasks.total;
+      taskTarget[k] = Math.min(ceil * tasks.total, Math.max(floor * tasks.total, owed));
+    });
+
+    var runTotal = servedTotal + n;
+
+    improveBlock(chosen, pools, {
+      cost: cost,
+      disciplinesOf: disciplinesOf,
+      taskKeys: tasks.keys,
+      disciplineKeys: disciplineKeys,
+      taskOut: function (k, c) {
+        var b = taskBounds[k];
+        return b ? Math.max(0, b.lo - c) + Math.max(0, c - b.hi) : 0;
+      },
+      taskOff: function (k, c) {
+        return taskTarget[k] === undefined ? 0 : Math.abs(c * tasks.total - taskTarget[k]);
+      },
+      // In hundredths of a question, because the published range is in
+      // percent: how far the running total is beyond one question outside it.
+      runMiss: function (d, c) {
+        var have = 100 * ((servedDisciplines[d] || 0) + c);
+        return Math.max(0, disciplines[d].min * runTotal - DISCIPLINE_SLACK - have) +
+               Math.max(0, have - disciplines[d].max * runTotal - DISCIPLINE_SLACK);
+      }
+    }, rng);
+
     return arrange(chosen, rng);
+  }
+
+  // One block with nothing known about who it is for: a student with no
+  // history. One code path, so everything above holds for it too.
+  function plan(bank, n, spec, rng) {
+    return planStudyBlock(bank, [], n, spec, rng);
   }
 
   // ---------------------------------------------------------------------
@@ -425,7 +799,7 @@
   function blockSeconds(n) { return n * SECONDS_PER_ITEM; }
 
   var api = {
-    plan: plan, planExamBlock: planExamBlock, EXAM_DAY: EXAM_DAY,
+    plan: plan, planStudyBlock: planStudyBlock, planExamBlock: planExamBlock, EXAM_DAY: EXAM_DAY,
     apportion: apportion, blockSeconds: blockSeconds,
     seededRng: seededRng, shuffle: shuffle,
     SECONDS_PER_ITEM: SECONDS_PER_ITEM

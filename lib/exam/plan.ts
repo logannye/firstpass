@@ -1,6 +1,7 @@
 import { createRequire } from 'node:module';
 import { join } from 'node:path';
 import { loadSpec } from './spec';
+import reference from '../../reference/step1-specifications.json' with { type: 'json' };
 
 // js/blockplan.js runs here UNMODIFIED — the same file the browser used to
 // load and the same file test/unit/blockplan.test.mjs gates. That is the whole
@@ -14,8 +15,29 @@ export const EXAM_BLOCK_COUNT: number = blockplan.EXAM_DAY.blocks;
 export const EXAM_BLOCK_SIZE: number = blockplan.EXAM_DAY.blockSize;
 export const EXAM_BLOCK_SECONDS = 30 * 60;
 
-export function planBlock(bank: any[], size: number): any[] {
-  return blockplan.plan(bank, size, loadSpec());
+// The published discipline ranges. data/step1-spec.js, the copy the browser is
+// sent, deliberately has none (tools/gen-spec.mjs says why), and nothing under
+// reference/ is ever served. The planner runs only here, so the table is read
+// here, the way lib/exam/report-labels.ts reads its names. The table's notes
+// about itself are under keys that start with "_".
+function disciplineRanges(): Record<string, { min: number; max: number }> {
+  return Object.fromEntries(
+    Object.entries(reference.disciplines)
+      .filter(([key]) => !key.startsWith('_'))
+      .map(([key, row]) => {
+        const { min, max } = row as { min: number; max: number };
+        return [key, { min, max }];
+      }),
+  );
+}
+
+// A Study Mode block. `history` is the item ids of every block this student
+// has already been given, oldest first (lib/exam/history.ts): the planner
+// gives questions not yet met before any repeat, and carries each block's
+// rounding into the next. See "A study block, planned for one student" in
+// js/blockplan.js.
+export function planBlock(bank: any[], size: number, history: string[][] = []): any[] {
+  return blockplan.planStudyBlock(bank, history, size, { ...loadSpec(), disciplines: disciplineRanges() });
 }
 
 export function blockSeconds(size: number): number {
