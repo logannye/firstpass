@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { NextResponse } from 'next/server';
 import { resolveAsset } from '@/lib/exam-assets';
+import { launchQuery } from '@/lib/exam/launch-link';
 
 export async function GET(
   request: Request,
@@ -19,10 +20,9 @@ export async function GET(
   // from it crosses origins and the client drops the session cookie on the way.
   if (!path || path.length === 0) {
     //
-    // One thing is carried over: a block size the dashboard's first button asks
-    // for, and only if it is one of the four the start screen offers.
-    const size = new URL(request.url).searchParams.get('size');
-    const query = size !== null && /^(10|20|30|40)$/.test(size) ? `?size=${size}` : '';
+    // What the dashboard's buttons ask of the start screen is carried over, and
+    // nothing else of the address is: lib/exam/launch-link.ts.
+    const query = launchQuery(new URL(request.url).searchParams);
     return new NextResponse(null, { status: 307, headers: { Location: `/exam/index.html${query}` } });
   }
 

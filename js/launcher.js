@@ -55,7 +55,17 @@
     });
   }
 
-  function markup(spec, selected) {
+  // What the study button says: the block it begins, by size.
+  function beginLabel(n) { return "Begin " + n + "-question block"; }
+
+  // A reader arrives for one half of this screen or the other. The dashboard's
+  // "Start a 10-question block" has already made the choice, so that half is
+  // drawn first, as the card, and this screen is the confirmation of it: the
+  // block named on its button, one press from starting. `opts.lead` is "study"
+  // for that reader and anything else for Exam Mode first, which is how the
+  // screen is drawn when the link asked for nothing.
+  function markup(spec, selected, opts) {
+    var studyLeads = !!opts && opts.lead === "study";
     var rows = SIZES.map(function (n) {
       var secs = root.S1.blockplan.blockSeconds(n);
       return '<li>' +
@@ -70,27 +80,41 @@
         '</label></li>';
     }).join("");
 
-    return '' +
-      '<div class="launchSheet">' +
-        '<p class="launchLead">Choose a full exam-day simulation or a shorter study block.</p>' +
-        '<section class="launchExam" aria-labelledby="examModeHeading">' +
-          '<h1 id="examModeHeading" class="launchHeading">Exam Mode</h1>' +
+    // The half that leads carries the page's one <h1> and the card.
+    function open(name, leads) {
+      var h = leads ? "h1" : "h2";
+      return '<section class="launch' + name + (leads ? " launchCard" : "") +
+        '" aria-labelledby="' + name.toLowerCase() + 'ModeHeading">' +
+        '<' + h + ' id="' + name.toLowerCase() + 'ModeHeading" class="launchHeading">' + name + ' Mode</' + h + '>';
+    }
+
+    var exam = open("Exam", !studyLeads) +
           '<p>Runs the post-May 14, 2026 Step 1 format: 14 timed blocks of 20 items, ' +
             'a five-minute optional tutorial, and a shared 55-minute break bank ' +
             'within an eight-hour testing day.</p>' +
           '<div class="launchFacts"><span>14 blocks</span><span>280 items</span>' +
             '<span>30 minutes per block</span><span>8 hours total</span></div>' +
           '<div class="launchGo"><button id="beginExam" type="button">Begin Exam</button></div>' +
-        '</section>' +
-        '<hr>' +
-        '<h2 class="launchHeading">Study Mode</h2>' +
+        '</section>';
+
+    var study = open("Study", studyLeads) +
         '<p class="launchStudyLead">Select the number of questions for one practice block. ' +
           'Study Mode keeps immediate end-of-block results and is not part of the exam-day simulation.</p>' +
         '<ol class="launchSizes">' + rows + '</ol>' +
         '<p class="launchNote">Only a 40-question block can satisfy every published content ' +
           'range. Shorter blocks use the closest whole-number mix: some ranges span less ' +
           'than one question at those lengths, so no count can represent them.</p>' +
-        '<div class="launchGo"><button id="beginBlock" type="button">Begin Block</button></div>' +
+        '<div class="launchGo"><button id="beginBlock" type="button">' + beginLabel(selected) + '</button></div>' +
+        '</section>';
+
+    return '' +
+      '<div class="launchSheet">' +
+        '<p class="launchLead">' + (studyLeads
+          ? 'Choose a study block or a full exam-day simulation.'
+          : 'Choose a full exam-day simulation or a shorter study block.') + '</p>' +
+        (studyLeads ? study : exam) +
+        '<hr>' +
+        (studyLeads ? exam : study) +
         '<hr>' +
         '<p class="launchFoot">Practice interface. Not affiliated with, endorsed by, or ' +
           'produced by the FSMB or the NBME.</p>' +
@@ -102,8 +126,8 @@
     return checked ? Number(checked.value) : DEFAULT_SIZE;
   }
 
-  function render(container, spec, selected) {
-    container.innerHTML = markup(spec, SIZES.indexOf(selected) !== -1 ? selected : DEFAULT_SIZE);
+  function render(container, spec, selected, opts) {
+    container.innerHTML = markup(spec, SIZES.indexOf(selected) !== -1 ? selected : DEFAULT_SIZE, opts);
     var exam = container.querySelector("#beginExam");
     if (exam) exam.addEventListener("click", function () {
       container.dispatchEvent(new CustomEvent("s1:beginexam", { bubbles: true }));
@@ -114,9 +138,13 @@
         detail: { size: selectedSize(container) }, bubbles: true
       }));
     });
-    // Enter on a focused radio is how a keyboard user starts, and a radio in
-    // a form-less container fires nothing on Enter by default.
     container.querySelectorAll('input[name="blockSize"]').forEach(function (r) {
+      // The button names the block it begins, so it follows the choice.
+      r.addEventListener("change", function () {
+        if (go) go.textContent = beginLabel(selectedSize(container));
+      });
+      // Enter on a focused radio is how a keyboard user starts, and a radio in
+      // a form-less container fires nothing on Enter by default.
       r.addEventListener("keydown", function (e) {
         if (e.key === "Enter" && go) { e.preventDefault(); go.click(); }
       });
@@ -124,7 +152,7 @@
   }
 
   var api = {
-    render: render, markup: markup, clockLabel: clockLabel,
+    render: render, markup: markup, clockLabel: clockLabel, beginLabel: beginLabel,
     fullySpecified: fullySpecified, selectedSize: selectedSize,
     SIZES: SIZES, DEFAULT_SIZE: DEFAULT_SIZE,
     EXAM_BLOCKS: 14, EXAM_BLOCK_SIZE: 20

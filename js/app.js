@@ -467,10 +467,18 @@
   // A link can ask for a block size: /exam?size=10, from the dashboard's
   // first button. It chooses the size on the start screen and starts nothing.
   // It is followed once: after that the start screen shows the last size used.
+  var addressQuery = (typeof window !== "undefined" && window.location && window.location.search) || "";
   var sizeAskedFor = (function () {
-    var m = /[?&]size=(10|20|30|40)(?:&|$)/.exec((typeof window !== "undefined" && window.location && window.location.search) || "");
+    var m = /[?&]size=(10|20|30|40)(?:&|$)/.exec(addressQuery);
     return m ? Number(m[1]) : null;
   })();
+  // A link can also say the reader came for a study block: by naming a size,
+  // or with /exam?start=study, from the dashboard's "Start a study block".
+  // The start screen then leads with Study Mode and puts the keyboard on its
+  // button, so the screen confirms what was pressed (js/launcher.js). Unlike
+  // the size, this holds for as long as the page is open: back on the start
+  // screen after a block, the reader is still someone who came to study.
+  var studyAskedFor = sizeAskedFor !== null || /[?&]start=study(?:&|$)/.test(addressQuery);
 
   function enterLauncher() {
     stopSessionClock();
@@ -483,10 +491,13 @@
     var el = document.getElementById("launcher");
     el.hidden = false;
     var st = S1.state.get();
-    S1.launcher.render(el, spec(), sizeAskedFor || (st && st.blockSize) || S1.launcher.DEFAULT_SIZE);
+    S1.launcher.render(el, spec(), sizeAskedFor || (st && st.blockSize) || S1.launcher.DEFAULT_SIZE,
+      { lead: studyAskedFor ? "study" : "exam" });
     sizeAskedFor = null;
     setShellBusy(false);
-    var first = el.querySelector && (el.querySelector("#beginExam") || el.querySelector("#beginBlock"));
+    // The keyboard starts on the button of the half that leads.
+    var order = studyAskedFor ? ["#beginBlock", "#beginExam"] : ["#beginExam", "#beginBlock"];
+    var first = el.querySelector && (el.querySelector(order[0]) || el.querySelector(order[1]));
     if (first && first.focus) first.focus();
   }
 

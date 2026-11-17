@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { LocalTime } from '@/components/site/LocalTime';
 import { buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
+import { EXAM_LINKS } from '@/lib/exam/launch-link';
 import type { OpenBlock } from '@/lib/exam/progress';
 import type { Progress, SubjectRow, WeekRow } from '@/lib/exam/progress-core';
 import type { DayList, DayListRow } from '@/lib/exam/report';
@@ -25,6 +26,11 @@ type Running = Extract<DayListRow, { kind: 'running' }>;
 // block yet, and everyone else. `started` is null when the figures could not
 // be read; the way into the exam is still here then.
 //
+// Each button opens the exam's start screen on the half it names: a study
+// block arrives with Study Mode first and its button under the keyboard, an
+// exam day with Exam Mode first (lib/exam/launch-link.ts). The start screen
+// is where the block is begun, so no button here starts a clock.
+//
 // The buttons are plain links: /exam is the exam shell, served by a route
 // handler, and not a page the router can move to. As a router link it was
 // fetched ahead of time on every visit here, and that request never finished.
@@ -48,7 +54,7 @@ export function Today({ running, open, started }: {
           {running.phase === 'tutorial' && <>You are in the tutorial.</>}
           {' '}The exam picks up where you stopped.
         </p>
-        <a href="/exam" className={`${buttonPrimary} mt-8`}>Open the exam</a>
+        <a href={EXAM_LINKS.day} className={`${buttonPrimary} mt-8`}>Open the exam</a>
       </>
     );
   }
@@ -60,7 +66,7 @@ export function Today({ running, open, started }: {
           A {open.size}-question study block, started on <LocalTime iso={open.startedAt} kind="date" />,
           with {open.answered} of {open.size} answered. It picks up where you stopped.
         </p>
-        <a href="/exam" className={`${buttonPrimary} mt-8`}>Resume your block</a>
+        <a href={EXAM_LINKS.study} className={`${buttonPrimary} mt-8`}>Resume your block</a>
       </>
     );
   }
@@ -73,8 +79,8 @@ export function Today({ running, open, started }: {
           and your numbers start here.
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-x-2 gap-y-3">
-          <a href="/exam?size=10" className={buttonPrimary}>Start a 10-question block</a>
-          <a href="/exam" className={buttonQuiet}>Sit a full exam day</a>
+          <a href={EXAM_LINKS.firstBlock} className={buttonPrimary}>Start a 10-question block</a>
+          <a href={EXAM_LINKS.day} className={buttonQuiet}>Sit a full exam day</a>
         </div>
       </>
     );
@@ -87,8 +93,8 @@ export function Today({ running, open, started }: {
         or a full exam day.
       </p>
       <div className="mt-8 flex flex-wrap items-center gap-x-2 gap-y-3">
-        <a href="/exam" className={buttonPrimary}>Start a study block</a>
-        <a href="/exam" className={buttonQuiet}>Sit a full exam day</a>
+        <a href={EXAM_LINKS.study} className={buttonPrimary}>Start a study block</a>
+        <a href={EXAM_LINKS.day} className={buttonQuiet}>Sit a full exam day</a>
       </div>
     </>
   );

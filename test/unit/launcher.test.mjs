@@ -127,3 +127,45 @@ test('Exam Mode advertises the exact post-May-2026 day shape', () => {
   assert.equal(launcher.EXAM_BLOCKS, 14);
   assert.equal(launcher.EXAM_BLOCK_SIZE, 20);
 });
+
+// A link can say which half of this screen the reader came for (js/app.js
+// reads it from the address). The half they came for is drawn first, as the
+// card, and the other half follows it plainly.
+const order = (html) => ['id="studyModeHeading"', 'id="examModeHeading"']
+  .sort((a, b) => html.indexOf(a) - html.indexOf(b));
+const sectionOf = (html, name) => html.match(new RegExp(`<section class="([^"]*)" aria-labelledby="${name}ModeHeading">`))?.[1];
+
+test('with nothing asked for, Exam Mode leads, as the card', () => {
+  for (const html of [launcher.markup(SPEC, 40), launcher.markup(SPEC, 40, {}), launcher.markup(SPEC, 40, { lead: 'exam' }), launcher.markup(SPEC, 40, { lead: 'something else' })]) {
+    assert.deepEqual(order(html), ['id="examModeHeading"', 'id="studyModeHeading"']);
+    assert.equal(sectionOf(html, 'exam'), 'launchExam launchCard');
+    assert.equal(sectionOf(html, 'study'), 'launchStudy');
+    assert.ok(html.includes('<p class="launchLead">Choose a full exam-day simulation or a shorter study block.</p>'));
+    assert.ok(html.includes('<h1 id="examModeHeading" class="launchHeading">Exam Mode</h1>'));
+    assert.ok(html.includes('<h2 id="studyModeHeading" class="launchHeading">Study Mode</h2>'));
+  }
+});
+
+test('a reader who came for a study block is shown Study Mode first, as the card', () => {
+  const html = launcher.markup(SPEC, 10, { lead: 'study' });
+  assert.deepEqual(order(html), ['id="studyModeHeading"', 'id="examModeHeading"']);
+  assert.equal(sectionOf(html, 'study'), 'launchStudy launchCard');
+  assert.equal(sectionOf(html, 'exam'), 'launchExam');
+  assert.ok(html.includes('<p class="launchLead">Choose a study block or a full exam-day simulation.</p>'));
+  assert.ok(html.includes('<h1 id="studyModeHeading" class="launchHeading">Study Mode</h1>'));
+  assert.ok(html.includes('<h2 id="examModeHeading" class="launchHeading">Exam Mode</h2>'));
+  // Nothing is lost by the reordering: one of each control, one page heading.
+  for (const once of ['id="beginExam"', 'id="beginBlock"', '<h1 ', 'class="launchFoot"', 'class="launchNote"']) {
+    assert.equal(html.split(once).length - 1, 1, once);
+  }
+  assert.equal((html.match(/name="blockSize"/g) || []).length, 4);
+});
+
+test('the study button says which block it begins', () => {
+  assert.equal(launcher.beginLabel(10), 'Begin 10-question block');
+  for (const n of launcher.SIZES) {
+    for (const lead of ['exam', 'study']) {
+      assert.ok(launcher.markup(SPEC, n, { lead }).includes(`<button id="beginBlock" type="button">Begin ${n}-question block</button>`), `${n}, ${lead}`);
+    }
+  }
+});

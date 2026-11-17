@@ -115,6 +115,90 @@ for (const asked of ['15', '0', '400', 'ten', '10.5', '']) {
   });
 }
 
+// The start screen as a confirm step. A reader who pressed "Start a
+// 10-question block" on the dashboard arrives with that block first on the
+// screen, chosen, named on its button, and under the keyboard: Enter begins
+// it. Before, the keyboard sat on Begin Exam, the eight-hour day.
+const startScreen = () => page.evaluate(() => {
+  const top = (id) => Math.round(document.getElementById(id).getBoundingClientRect().top);
+  return {
+    focus: document.activeElement.id,
+    first: top('beginBlock') < top('beginExam') ? 'study' : 'exam',
+    card: document.querySelector('.launchCard').getAttribute('aria-labelledby'),
+    cards: document.querySelectorAll('.launchCard').length,
+    lead: document.querySelector('.launchLead').textContent,
+    button: document.getElementById('beginBlock').textContent,
+  };
+});
+const open = async (query) => {
+  await page.goto('file://' + join(root, 'index.html') + query);
+  await page.waitForSelector('#beginBlock');
+};
+
+test('with nothing asked for, Exam Mode leads and holds the keyboard', async () => {
+  assert.deepEqual(await startScreen(), {
+    focus: 'beginExam', first: 'exam', card: 'examModeHeading', cards: 1,
+    lead: 'Choose a full exam-day simulation or a shorter study block.',
+    button: 'Begin 40-question block',
+  });
+});
+
+test('a link to a ten-question block opens on that block: first, chosen, named and under the keyboard', async () => {
+  await open('?size=10');
+  assert.deepEqual(await startScreen(), {
+    focus: 'beginBlock', first: 'study', card: 'studyModeHeading', cards: 1,
+    lead: 'Choose a study block or a full exam-day simulation.',
+    button: 'Begin 10-question block',
+  });
+  assert.deepEqual(await screens(), { launcher: true, exam: false }, 'the link starts nothing');
+  // Enter is the confirmation.
+  await page.keyboard.press('Enter');
+  await page.waitForSelector('.ITSStemText');
+  assert.equal((await examState()).items, 10);
+});
+
+test('a link to a study block with no size opens on Study Mode at the usual size', async () => {
+  await open('?start=study');
+  const seen = await startScreen();
+  assert.deepEqual([seen.focus, seen.first, seen.card, seen.button], ['beginBlock', 'study', 'studyModeHeading', 'Begin 40-question block']);
+  assert.deepEqual(await checkedSize(), ['40']);
+});
+
+for (const query of ['?start=exam', '?start=', '?start=studyhall', '?restart=study', '?size=15']) {
+  test(`the address "${query}" asks for nothing: Exam Mode leads`, async () => {
+    await open(query);
+    const seen = await startScreen();
+    assert.deepEqual([seen.focus, seen.first, seen.card], ['beginExam', 'exam', 'examModeHeading']);
+  });
+}
+
+test('the study button follows the size chosen', async () => {
+  for (const n of SIZES) {
+    await page.check('#size' + n);
+    assert.equal(await page.textContent('#beginBlock'), `Begin ${n}-question block`);
+  }
+  // By keyboard too: the arrow keys move the choice, and the button with it.
+  await page.focus('#size40');
+  await page.keyboard.press('ArrowUp');
+  assert.deepEqual(await checkedSize(), ['30']);
+  assert.equal(await page.textContent('#beginBlock'), 'Begin 30-question block');
+});
+
+test('back on the start screen after a block, a reader who came for a study block still has Study Mode first', async () => {
+  await open('?size=10');
+  await page.check('#size20');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  await page.click('#Tools');
+  await page.click('.tools-menu__item[data-action="restart"]');
+  await page.waitForSelector('#beginBlock');
+  const seen = await startScreen();
+  assert.deepEqual([seen.focus, seen.first, seen.card], ['beginBlock', 'study', 'studyModeHeading']);
+  // The link's size is followed once; after that it is the size last used.
+  assert.deepEqual(await checkedSize(), ['20']);
+  assert.equal(seen.button, 'Begin 20-question block');
+});
+
 test('Exam Mode runs tutorial → timed block → authorized break → next block without revealing a score', async () => {
   await page.click('#beginExam');
   await page.waitForSelector('.sessionTutorial');

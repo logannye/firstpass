@@ -327,6 +327,14 @@ test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 
   try {
     await page.goto(`${BASE}/exam?size=10`);
     await page.waitForSelector('#beginBlock');
+    // The dashboard's first button lands here: through the exam's redirect,
+    // the start screen confirms the block that was asked for.
+    assert.deepEqual(await page.evaluate(() => ({
+      focus: document.activeElement.id,
+      button: document.getElementById('beginBlock').textContent,
+      chosen: document.querySelector('input[name="blockSize"]:checked').value,
+      studyFirst: document.getElementById('beginBlock').getBoundingClientRect().top < document.getElementById('beginExam').getBoundingClientRect().top,
+    })), { focus: 'beginBlock', button: 'Begin 10-question block', chosen: '10', studyFirst: true });
     await page.check('input[name="blockSize"][value="10"]');
     await page.click('#beginBlock');
     await page.waitForSelector('.ITSStemText');
