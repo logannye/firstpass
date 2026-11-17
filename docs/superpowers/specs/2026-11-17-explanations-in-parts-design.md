@@ -136,3 +136,7 @@ message (2026-11-17T18:03:29Z) and the version he read
 (`data/draft-explanations.json` at commit `650ef4d`). The manifest holds 40.
 The drafts file is empty again. On his "Merge and load" the bank was seeded
 again at 18:12 UTC, and all 40 were read back from the live database.
+
+A third batch of 20 followed the same day: approved at 18:26:48 UTC as read
+at commit `c928e67`, merged (#94) and seeded at 18:30 UTC. The manifest holds
+60, and all 60 were read back from the live database.

@@ -171,9 +171,10 @@ file, or the document, that has the detail.
 - **Study blocks are planned for the student** (#87): questions they have
   not been given first, and the content mix carried across their blocks.
   **The pre-test screen**.
-- **Explanations** (#89, #92). An explanation is stored in parts, so the
+- **Explanations** (#89, #92, #94). An explanation is stored in parts, so the
   review page can lead with why the answer given was not correct. The first
-  40 were approved and loaded on November 17, in two batches of 20. A question without one shows nothing in its place.
+  60 were approved and loaded on November 17, in three batches of 20. A
+  question without one shows nothing in its place.
   **Explanations**.
 
 ## The pre-test screen
@@ -1224,12 +1225,12 @@ design and his decisions.
 **Where it is.** `data/approved-explanations.json` is the manifest of
 approved explanations, and the seed (`tools/seed-items.mjs --explanations`)
 writes each into its question's private `items.explanation` column. On
-2026-11-17 the manifest held 40 of the bank's 684 questions
-(`node tools/approved-explanations.mjs` prints the count), approved in two
-batches of 20. The live bank was seeded with the first batch that day at
-17:33 UTC and with the second at 18:12 UTC. Read back from the database
-after the second: 684 live questions, each the same as the bank's, 40 of
-them with a stored explanation, and each of the 40 passing the check the
+2026-11-17 the manifest held 60 of the bank's 684 questions
+(`node tools/approved-explanations.mjs` prints the count), approved in three
+batches of 20. The live bank was seeded with each batch that day (17:33,
+18:12 and 18:30 UTC). Read back from the database after the third: 684 live
+questions, each the same as the bank's, 60 of them with a stored
+explanation, and each of the 60 passing the check the
 site makes before it shows one. The pages have not been read with one of
 them in a signed-in browser on the live site. A later batch reaches a
 student the same way: approved into the manifest, then seeded.
