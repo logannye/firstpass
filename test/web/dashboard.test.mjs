@@ -247,6 +247,27 @@ test('the link to a ten-question block keeps its size through the exam\'s redire
   }
 });
 
+// The other way round: the exam's start screen has a link back here, for a
+// reader who decides against a block (js/launcher.js). The other account has
+// no block open, so the exam shows it the start screen.
+test('in a browser: the start screen\'s link comes back to the dashboard', { skip }, async () => {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  await context.addCookies(fixture.otherCookie.split('; ').map((pair) => {
+    const at = pair.indexOf('=');
+    return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
+  }));
+  const page = await context.newPage();
+  try {
+    await page.goto(`${BASE}/exam?start=study`);
+    await page.waitForSelector('#beginBlock');
+    assert.equal(await page.innerText('#toDashboard'), 'Back to your dashboard');
+    await page.click('#toDashboard');
+    await page.waitForURL(`${BASE}/dashboard`);
+    assert.equal(new URL(page.url()).pathname, '/dashboard');
+    assert.equal(await page.locator('h1').count(), 1);
+  } finally { await context.close(); }
+});
+
 test('signed out, the dashboard sends a visitor to sign in', { skip }, async () => {
   const res = await get('/dashboard');
   assert.ok(res.status >= 300 && res.status < 400, `status ${res.status}`);

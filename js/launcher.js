@@ -107,7 +107,14 @@
         '<div class="launchGo"><button id="beginBlock" type="button">' + beginLabel(selected) + '</button></div>' +
         '</section>';
 
+    // The way off this screen for a reader who decides against a block: an
+    // ordinary link to the dashboard. It is drawn before the sheet, in the
+    // space the sheet leaves above its title (css/launcher.css), so the sheet
+    // still opens on its title and a refusal written at the top of the sheet
+    // goes under the link. The public sample draws its own start screen
+    // (js/sample.js) and has no such link: its visitor has no account.
     return '' +
+      '<p class="launchHome"><a id="toDashboard" href="/dashboard">Back to your dashboard</a></p>' +
       '<div class="launchSheet">' +
         '<h1 class="launchTitle">' + (studyLeads
           ? 'Choose a study block or a full exam-day simulation.'

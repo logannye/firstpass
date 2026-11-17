@@ -155,12 +155,29 @@ test('a reader who came for a study block is shown Study Mode first, as the card
   assert.ok(html.includes('<h2 id="studyModeHeading" class="launchHeading">Study Mode</h2>'));
   assert.ok(html.includes('<h2 id="examModeHeading" class="launchHeading">Exam Mode</h2>'));
   // The line at the top is the screen's title: its one <h1>, and the first thing on the sheet.
-  assert.ok(html.startsWith('<div class="launchSheet"><h1 class="launchTitle">'));
+  assert.ok(html.includes('<div class="launchSheet"><h1 class="launchTitle">'));
   // Nothing is lost by the reordering: one of each control, one page heading.
   for (const once of ['id="beginExam"', 'id="beginBlock"', '<h1 ', 'class="launchFoot"', 'class="launchNote"']) {
     assert.equal(html.split(once).length - 1, 1, once);
   }
   assert.equal((html.match(/name="blockSize"/g) || []).length, 4);
+});
+
+// A reader who decides against a block needs a way off this screen that is
+// not the browser's Back button. It is one ordinary link to the dashboard,
+// drawn before the sheet, so the sheet still opens on its title.
+test('the start screen has one way back to the dashboard, before the sheet, whichever half leads', () => {
+  const HOME = '<p class="launchHome"><a id="toDashboard" href="/dashboard">Back to your dashboard</a></p>';
+  for (const n of launcher.SIZES) {
+    for (const opts of [undefined, {}, { lead: 'exam' }, { lead: 'study' }]) {
+      const html = launcher.markup(SPEC, n, opts);
+      const where = `${n}, ${JSON.stringify(opts)}`;
+      assert.ok(html.startsWith(HOME + '<div class="launchSheet"><h1 class="launchTitle">'), where);
+      assert.equal(html.split('/dashboard').length - 1, 1, where);
+      // It is the screen's only link: every other control begins something.
+      assert.equal(html.split('<a ').length - 1, 1, where);
+    }
+  }
 });
 
 test('the study button says which block it begins', () => {
