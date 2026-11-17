@@ -300,8 +300,8 @@ function walk(blocks, check) {
 // repeat for any unmet question would put a task outside its range.
 //
 // Measured over twelve students and 1,400 questions each: never at 20, 30 or
-// 40 questions. At 10 it happens in blocks 66 to 74 of the first pass, 28 to
-// 38 times (2.0 to 2.7% of the questions). The cause is arithmetic: the only
+// 40 questions. At 10 it happens in blocks 66 to 76 of the first pass, 33 to
+// 40 times (2.4 to 2.9% of the questions). The cause is arithmetic: the only
 // whole number of Diagnosis questions inside 20-25% of ten is 2, so a student
 // working in tens runs out of unmet Medical Knowledge questions while some
 // thirty unmet Diagnosis questions are still being handed out two at a time.

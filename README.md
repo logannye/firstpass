@@ -153,10 +153,12 @@ derives it from both and fails if they ever stop agreeing.
 **Only a 40-question block can satisfy every published content range**, and
 the reason is arithmetic rather than a shortcut in the selection. Human
 Development's published share is 1–3%; at 20 items that spans 0.2 to 0.6
-questions, so 0 is under and 1 is over and no whole number works. The gate
-states the achievable claim precisely: *every cell either lands inside its
-published range, or is one no integer count could satisfy at that size* — so
-a selection that missed a cell it **could** have hit still fails.
+questions, so 0 is under and 1 is over and no whole number works. For a
+student's first block the gate states the achievable claim precisely: *every
+cell either lands inside its published range, or is one no integer count
+could satisfy at that size* — so a selection that missed a cell it **could**
+have hit still fails. What is held for the blocks after the first is set out
+under "Every block is planned for the student who asked for it", below.
 
 Cells no integer can satisfy, by size (computed in
 `test/unit/blockplan.test.mjs`, not asserted from a table):
@@ -168,35 +170,91 @@ Cells no integer can satisfy, by size (computed in
 | 20 | Human Development, Social Sciences, Communication |
 | 10 | 7 of the 15 cells |
 
-**Every block is a different block.** `js/blockplan.js` draws each one at
-random from the 684-item bank, and two blocks of the same size will not hold
-the same items. The distribution survives that because the randomness is
-**confined inside each stratum**:
+**Every block is planned for the student who asked for it.**
+`planStudyBlock()` in `js/blockplan.js` builds a Study Mode block from the
+684-item bank **and from the blocks that student has already been given**
+(`lib/exam/history.ts` reads them; every block counts, of either mode and
+whatever became of it, which is the dashboard's rule for "New to you").
+Nothing is stored: the plan is a function of the bank and the history.
 
-1. Apportion the size over the system table by largest remainder — exact.
-2. Draw that many items at random from each system's own pool.
-3. Repair the competency mix by swapping *within* a system. Every swap is
-   intra-system, so step 3 cannot disturb step 1.
-4. Arrange the block so no two consecutive items share a system.
+1. **Seats.** Every system gets the whole part of its exact share of the
+   block. The seats left over go to the systems this student is owed the
+   most, counting everything they have been given so far. So a block's count
+   for a system is always the floor or the ceiling of its own share, and the
+   running total follows the published mix. A first block is the
+   largest-remainder apportionment exactly.
+2. **Draw.** Inside a system: questions the student has not been given, at
+   random, then the rest, given longest ago first.
+3. **Search.** Swap a drawn question for an undrawn one *of the same system*
+   while that lowers, in this order: physician-task counts outside their
+   published range; questions already met; distance from the physician-task
+   target, which carries its rounding as the seats do; and disciplines whose
+   running total is more than one question outside their published range. Of
+   the swaps that are equally the best, one is taken at random.
+4. **Arrange** the block so no two consecutive items share a system.
 
-Plain random sampling would not hold. At 40 items the Diagnosis count has a
-standard deviation of about 2.6 against a permitted window of 8–10 items, so an
-unrepaired draw lands outside its published range more often than not. Step 3
-is what makes "randomised *and* faithful" true rather than approximately true.
+What that changed, measured on the bank in this repository by running the
+old sampler and this one side by side (100 simulated students, 1,400
+questions each; the live database was not read):
 
-The system quota is held exactly; competency is the one allowed to move,
-because the two cannot both be guaranteed from a fixed bank — that is matrix
-rounding, not one-dimensional apportionment. Repair aims at the published
-**range**, not at the apportionment, and the difference matters: at 10 items
-the single Biostatistics seat forces a Practice-based Learning item into the
-block, leaving Medical Knowledge and Diagnosis 8 seats for targets summing to
-9. Repairing toward the apportionment leaves Diagnosis at 1 (10%, outside its
-20–25%); repairing toward the range puts it on 2 (20%, inside). Same distance
-from the apportionment, and only one of the two blocks conforms.
+| | Before | Now |
+|---|---|---|
+| Share of a 20-question block already met, after 200 / 340 / 680 questions | 26% / 42% / 65% | 0% / 0% / 5% |
+| Share of the bank met after 680 questions, in blocks of 20 | 61% | 99% |
+| Human Development questions in a student's first 200, in blocks of 20 | 0 | 4 |
+| Social Sciences, running share in blocks of 20 (published 6–9%) | 5.0% | 7.4% |
+| Behavioral Sciences, running share in blocks of 20 (published 10–15%) | 7.3% | 10.7% |
+| The most favoured question in a first block of 20, against an even share | 10.0× | 1.4× |
+| Furthest a discipline's running total strayed outside its range, in blocks of 20 | 50 questions | 1 question |
+| Time to plan one block of 20 | 0.2 ms | 1.2 ms |
 
-`plan()` takes an optional random source, so tests pin a block with a seed
-while the app gets a fresh one. Nothing needs to persist: a reloaded block is
-restored from its stored item ids, so resume is the same block for free.
+The old sampler planned every block from the bank alone. It had no memory;
+twenty seats split the same way every time, so a cell too small for a seat
+was never served; and its repair step took the first suitable question in the
+order the bank arrived in, so one question turned up in 27% of 20-question
+blocks. Reversing the bank moved that to a different question.
+
+**What it costs, and what is held.**
+
+- *Below 40 questions, a block can sit one question outside a published
+  system range.* The old sampler never did, because at 20 questions the ten
+  cells that have a whole number inside their range pin all twenty seats —
+  which is exactly why Human Development was never served. Now a count is the
+  floor or the ceiling of its exact share, and in blocks of 20 about one cell
+  in five is one question outside its per-block range. From 100 questions on,
+  every system's and every physician task's running share was inside its
+  published range at every check, at every size and with sizes mixed
+  (489,000 checks over 500 simulated students).
+- *A 40-question block still satisfies every published range*, whatever came
+  before it: at a size where every cell has a whole number inside its range,
+  the count is held there as well.
+- *The published physician-task ranges rank above freshness.* At 20, 30 and
+  40 questions that never cost a repeat in simulation. At 10 it does, late in
+  a pass through the bank: the only whole number of Diagnosis questions
+  inside 20–25% of ten is 2, so a student working in tens runs out of unmet
+  Medical Knowledge questions while about thirty unmet Diagnosis questions
+  are still being given two at a time. Measured: 33 to 40 such repeats, in
+  blocks 66 to 76.
+- *Discipline is steered, not apportioned.* A question counts toward every
+  discipline it is classified to, so that table is not a partition. The term
+  has one question of slack, and the slack was measured: held to the range
+  exactly, the few questions that could supply a missing discipline were
+  given up to four times as often as the rest in a first block. The table
+  reaches the planner on the server only (`lib/exam/plan.ts`);
+  `data/step1-spec.js`, the copy the browser is sent, still has none.
+- *If a student's earlier blocks cannot be read, the block starts anyway*,
+  planned as for a new student, and the failure is logged.
+- *Only the most recent 1,000 blocks are read* (one request).
+- *Exam Mode is unchanged.* A day never repeats a question within itself, but
+  it does not look at earlier days or at study blocks.
+
+`test/unit/studyblock.test.mjs` holds each of these on the shipped bank, by
+simulating students block after block; `test/unit/study-history.test.mjs`
+holds the read and the hand-off. `plan()` is the same call with no history,
+so `test/unit/blockplan.test.mjs` gates the same code. Both take an optional
+random source, so tests pin a block with a seed while the app gets a fresh
+one. A reloaded block is restored from its stored item ids, so resume is the
+same block for free.
 
 **Getting back.** A reload resumes the authoritative Exam Mode phase or the
 Study Mode block in progress. In Exam Mode, **End Block** advances to an

@@ -111,7 +111,7 @@ every mode and every status, and returns their item ids oldest first. The study 
   count is the floor or the ceiling of its exact share. Today's blocks never do, at the price above. The
   running total is inside every range from 100 questions on.
 - **At 10 questions, the published ranges cost some repeats late in a pass through the bank.** The only
-  whole number of Diagnosis questions inside 20 to 25% of ten is 2. Measured: in blocks 66 to 74, 28 to 38
+  whole number of Diagnosis questions inside 20 to 25% of ten is 2. Measured: in blocks 66 to 76, 33 to 40
   questions are repeated while unmet Diagnosis questions remain. Never at 20, 30 or 40.
 
 ## How it will be checked
