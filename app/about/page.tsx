@@ -10,7 +10,7 @@ import { LEGAL } from '@/lib/site/legal';
 import { pageMetadata } from '@/lib/site/page-metadata';
 import { POSITIONING } from '@/lib/site/positioning';
 import {
-  onePaymentPriceSentence, onePaymentRefundLine, priceSentence, shownOffer, signupLead,
+  offerPriceSentence, onePaymentRefundLine, renewingAccessSentence, renewingRefundLine, shownOffer, signupLead,
 } from '@/lib/site/pricing-copy';
 import { ALTERNATE_NAMES, aboutGraph } from '@/lib/site/structured-data';
 import { SITE_URL } from '@/lib/site/url';
@@ -50,13 +50,15 @@ function Cost() {
   if (!billingOffersLive()) {
     return <>{allowance}<p>New purchases of full access are paused.</p></>;
   }
-  const once = shownOffer() === 'one_payment';
+  const offer = shownOffer();
   return (
     <>
       {allowance}
       <p>
-        {once ? onePaymentPriceSentence() : priceSentence()}{' '}
-        {once
+        {offerPriceSentence(offer)}{' '}
+        {offer === 'renewing'
+          ? `${renewingAccessSentence()} ${renewingRefundLine()}`
+          : offer === 'one_payment'
           ? onePaymentRefundLine()
           : `Any payment is refunded in full if you ask within ${LEGAL.payments.refundDays} days of it.`}
       </p>

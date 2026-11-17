@@ -1,17 +1,17 @@
 import Link from 'next/link';
 import { LocalTime } from '@/components/site/LocalTime';
 import { LEGAL } from '@/lib/site/legal';
-import { ConfirmPayment, PlanAction, RefreshPlan } from './PlanActions';
+import { CancelRenewal, ConfirmPayment, PlanAction, RefreshPlan } from './PlanActions';
 import type { PaymentState } from '@/lib/billing/membership';
-import { onePaymentPriceSentence, priceSentence } from '@/lib/site/pricing-copy';
+import { offerPriceSentence } from '@/lib/site/pricing-copy';
 
 export type PlanSummary = {
   full: boolean;
   until: string | null;
   paymentsLeft: number;
-  source: 'stripe' | 'one_payment' | 'founding' | 'assistance' | 'promise' | null;
+  source: 'stripe' | 'one_payment' | 'renewing' | 'founding' | 'assistance' | 'promise' | null;
   // Which purchase this account is offered. Absent means the monthly one.
-  offer?: 'capped' | 'one_payment';
+  offer?: 'capped' | 'one_payment' | 'renewing';
   canManage: boolean;
   paymentState: PaymentState;
   initialInvoiceDelay: boolean;
@@ -21,6 +21,13 @@ export type PlanSummary = {
   // A one-payment page was opened and its outcome is not recorded yet, so
   // checking the payment status asks Stripe and confirms a payment made.
   onePaymentCheck?: boolean;
+  // The same for a renewing plan's page, and for a plan whose renewal has not
+  // been paid: the check also records a renewal payment made since.
+  renewingCheck?: boolean;
+  // The account's renewing plan, while it has not ended. `renewsAt` is the
+  // next charge; a cancelled plan has none, and `endsAt` is when it stops.
+  renewing?: { plan: 'monthly' | 'annual'; amountUsd: number; renewsAt: string | null; endsAt: string | null; unpaid: boolean };
+  canCancelRenewal?: boolean;
   canRecover: boolean;
   canStop: boolean;
   weekly: { served: number; left: number; retryAt?: string };
@@ -39,8 +46,10 @@ export function FullAccessPrompt({ offer }: { offer?: PlanSummary['offer'] }) {
     <aside aria-label="Full access" className="mt-12 flex flex-col gap-5 rounded-md border border-rule bg-mist p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
       <p className="max-w-[60ch] leading-relaxed text-muted">
         <strong className="font-semibold text-ink">You are on the free plan.</strong>{' '}
-        Full access opens the full exam day and its report, and study blocks without the weekly allowance.{' '}
-        {offer === 'one_payment' ? onePaymentPriceSentence() : priceSentence()}
+        {offer === 'renewing'
+          ? 'Full access gives you study blocks with no weekly allowance, and the full exam day and its report.'
+          : 'Full access opens the full exam day and its report, and study blocks without the weekly allowance.'}{' '}
+        {offerPriceSentence(offer)}
       </p>
       <div className="flex shrink-0 flex-wrap items-center gap-x-5 gap-y-3">
         <Link href="/full-access" className={purchaseLink}>Get full access</Link>
@@ -54,6 +63,14 @@ export function FullAccessPrompt({ offer }: { offer?: PlanSummary['offer'] }) {
 // everything else on the dashboard, where it cannot be missed.
 export function Plan({ plan, offersLive, accessLive = offersLive, canService, first = false }: { plan: PlanSummary | null; offersLive: boolean; accessLive?: boolean; canService: boolean; first?: boolean }) {
   const resume = offersLive && plan?.canResumeCheckout === true;
+  // A renewing plan that will be charged again says when and how much, in
+  // place of an end date: its access has none until it is cancelled.
+  const renewing = plan?.renewing ?? null;
+  const renews = renewing !== null && renewing.renewsAt !== null && !renewing.unpaid;
+  // Which check "Check payment status" makes: the one that confirms a payment
+  // at Stripe when a page or a renewal is waiting on one, a plain reread otherwise.
+  const statusCheck = plan?.onePaymentCheck === true ? <ConfirmPayment />
+    : plan?.renewingCheck === true ? <ConfirmPayment kind="renewing" /> : <RefreshPlan />;
   return (
     <section aria-labelledby="your-plan" className={first ? 'mb-12 border-b border-rule pb-10 sm:mb-16 sm:pb-12' : 'border-t border-rule py-10 sm:py-12'}>
       <h2 id="your-plan" className="font-display text-3xl font-medium tracking-tight text-ink">Your plan</h2>
@@ -77,13 +94,23 @@ export function Plan({ plan, offersLive, accessLive = offersLive, canService, fi
               {plan.paymentState === 'stopping' && <p>We are still checking that future payments have stopped. Please try stopping them again. Your account and remaining access stay in place.</p>}
               {plan.paymentState === 'canceled' && <p>Future payments have stopped. Your remaining paid or complimentary access is unchanged.</p>}
               {(plan.paymentState === 'failed' || plan.paymentState === 'action_required') && !plan.canRecover && <a href={`mailto:${LEGAL.contactEmail}`} className="inline-block font-semibold text-chrome underline underline-offset-4">Contact support</a>}
-              {plan.paymentState !== 'canceled' && (plan.onePaymentCheck === true ? <ConfirmPayment /> : <RefreshPlan />)}
+              {plan.paymentState !== 'canceled' && statusCheck}
             </div>}
             {!plan.paymentState && plan.onePaymentCheck === true && !plan.full && <div role="status" className="space-y-3">
               <p>You opened a payment page earlier. If you paid on it, check your payment status and your access will show here. You do not need to pay again.</p>
               <ConfirmPayment />
             </div>}
-            {plan.full && plan.until && <p>Full access until <LocalTime iso={plan.until} kind="date" />.</p>}
+            {!plan.paymentState && plan.renewingCheck === true && !renewing && !plan.full && <div role="status" className="space-y-3">
+              <p>You opened a payment page earlier. If you paid on it, check your payment status and your plan will show here. You do not need to pay again.</p>
+              <ConfirmPayment kind="renewing" />
+            </div>}
+            {plan.full && plan.until && !(renews && plan.source === 'renewing') && <p>Full access until <LocalTime iso={plan.until} kind="date" />.</p>}
+            {renewing && renews && <p>Your {renewing.plan === 'monthly' ? 'monthly' : 'annual'} plan renews on <LocalTime iso={renewing.renewsAt!} kind="date" /> at US${renewing.amountUsd}, and each {renewing.plan === 'monthly' ? 'month' : 'year'} after that until you cancel. Cancel renewal before then and you are not charged again.</p>}
+            {renewing && renewing.endsAt && <p>Your renewal is cancelled. You will not be charged again.</p>}
+            {renewing && renewing.unpaid && <div role="status" className="space-y-3">
+              <p>Your renewal payment did not go through, so your plan has not renewed. {plan.canManage && 'Choose Manage payment to check your card. '}If you have paid since, check your payment status.</p>
+              {!plan.paymentState && <ConfirmPayment kind="renewing" />}
+            </div>}
             {plan.source === 'founding' && plan.full && <p>You are a founding member. There is no reason to pay before your free access ends.</p>}
             {plan.source === 'assistance' && plan.full && <p>Your access is provided through fee assistance.</p>}
             {plan.source === 'promise' && plan.full && <p>Your access has been extended through the first-pass promise.</p>}
@@ -102,6 +129,7 @@ export function Plan({ plan, offersLive, accessLive = offersLive, canService, fi
             {canService && plan.canRecover && <PlanAction action="recover">Recover payment</PlanAction>}
             {plan.canManage && <PlanAction action="portal">Manage payment</PlanAction>}
             {canService && plan.canStop && <PlanAction action="cancel">{plan.paymentState === 'stopping' ? 'Retry stopping payments' : 'Stop future payments'}</PlanAction>}
+            {canService && plan.canCancelRenewal === true && <CancelRenewal />}
           </div>
         </div>
       )}

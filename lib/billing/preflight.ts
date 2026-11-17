@@ -1,14 +1,17 @@
 import type Stripe from 'stripe';
-import { ONE_PAYMENT_USD, PRICE_USD } from './terms.ts';
+import { ONE_PAYMENT_USD, PRICE_USD, RENEWING_PLANS, type RenewingPlan } from './terms.ts';
 import { MANAGED_PAYMENTS_TAX_CODE } from './managed-invoice.ts';
 import { billingLaunchAt } from './runtime.ts';
 import { verifiedOnePaymentPrice } from './one-payment.ts';
+import { verifiedRenewingPrice } from './renewing.ts';
 
 export type PreflightConfig = {
   mode: 'test' | 'live'; integration: 'standard' | 'managed_payments'; origin: string; key: string; priceId: string;
   webhookSecret: string; portalConfigurationId: string; accountId: string; launchAt?: string; livePurchasesEnabled?: boolean;
   // The one-payment purchase. Nothing is checked until one of these is set.
   onePaymentPriceId?: string | null; onePaymentSwitch?: boolean;
+  // The renewing plans. Nothing is checked until one of these is set.
+  renewingPrices?: { monthly: string; annual: string } | null; renewingSwitch?: boolean;
 };
 type Check = { name: string; status: 'pass' | 'fail' | 'manual' };
 export type PreflightReport = {
@@ -209,6 +212,39 @@ async function inspectOnePayment(stripe: Stripe, db: any, config: PreflightConfi
     { name: 'one_payment_purchase_and_refund_rehearsal', status: 'manual' }];
 }
 
+export const RENEWING_RPCS = ['reserve_billing_renewing', 'link_billing_renewing_customer', 'link_billing_renewing_session',
+  'hold_billing_renewing', 'activate_billing_renewing', 'sync_billing_renewing', 'close_billing_renewing'] as const;
+
+// The renewing plans (docs/BILLING.md, "Renewing plans"). Nothing is read and
+// the report is unchanged until the two prices or the switch are set. A
+// switch without both usable prices fails here, because the site would
+// otherwise keep the earlier offer without saying why. Each price is held to
+// the rule Checkout itself applies (verifiedRenewingPrice).
+async function inspectRenewing(stripe: Stripe, db: any, config: PreflightConfig): Promise<Check[]> {
+  if (!config.renewingPrices && config.renewingSwitch !== true) return [];
+  const priceOk: Record<RenewingPlan, boolean> = { monthly: false, annual: false };
+  let schemaOk = false;
+  for (const plan of ['monthly', 'annual'] as const) {
+    const id = config.renewingPrices?.[plan];
+    if (!id) continue;
+    try { await verifiedRenewingPrice(stripe, config, id, plan, RENEWING_PLANS[plan].usd * 100); priceOk[plan] = true; }
+    catch { /* A missing, unreadable or different price is a failed check. */ }
+  }
+  try {
+    const { data, error } = await db.rpc('billing_renewing_schema_health');
+    schemaOk = !error && data?.subscriptions === true && data?.unconfirmed_alert === true && RENEWING_RPCS.every(name => data?.rpcs?.[name] === true);
+  } catch { /* A database without the migration is a failed check. */ }
+  return [check('renewing_setting', !!config.renewingPrices && config.integration === 'managed_payments'),
+    check('renewing_monthly_price', priceOk.monthly), check('renewing_annual_price', priceOk.annual), check('renewing_schema', schemaOk),
+    // Stripe's Checkout page prints the product's name and description under
+    // the price, and Stripe sends the renewal emails. No read can show what a
+    // buyer is shown, or that a first payment, a renewal, a cancellation and
+    // a refund each do what the site says. That takes a test-mode purchase:
+    // SANDBOX_TESTING.md, "Renewing plans".
+    { name: 'renewing_product_wording', status: 'manual' },
+    { name: 'renewing_purchase_renewal_cancel_and_refund_rehearsal', status: 'manual' }];
+}
+
 // Every provider call is GET/list. Database RPCs are read-only schema and
 // purchase-health probes. No Checkout, portal session, event, membership or grant is
 // created, and raw provider/SDK responses never enter the returned report.
@@ -225,10 +261,10 @@ export async function runBillingPreflight(stripe: Stripe, db: any, config: Prefl
   checks.push(config.mode === 'live' && capability === undefined
     ? { name: 'card_payments', status: 'manual' }
     : check('card_payments', config.mode !== 'live' || capability === 'active'));
-  const [price, portal, webhook, binding, schema, launch, recovery, onePayment] = await Promise.all([
+  const [price, portal, webhook, binding, schema, launch, recovery, onePayment, renewing] = await Promise.all([
     inspectPrice(stripe, config), inspectPortal(stripe, config), inspectWebhook(stripe, config),
     inspectBinding(db, config), inspectSchema(db, config), inspectLaunch(db, config), inspectRecovery(db, config),
-    inspectOnePayment(stripe, db, config),
+    inspectOnePayment(stripe, db, config), inspectRenewing(stripe, db, config),
   ]);
-  return report([...checks, ...price, portal, webhook, binding, schema, launch.check, ...recovery, ...onePayment], config, launch.state);
+  return report([...checks, ...price, portal, webhook, binding, schema, launch.check, ...recovery, ...onePayment, ...renewing], config, launch.state);
 }

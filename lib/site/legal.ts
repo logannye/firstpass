@@ -43,6 +43,8 @@ export const LEGAL = {
     // Fixed days of full access the last payment buys.
     paidUpDays: 730,
     // Days after a payment within which it is refunded in full on request.
+    // On a renewing plan (below) this is the first payment only; a renewal
+    // payment is not refunded on request.
     refundDays: 14,
     // The one-payment purchase: US dollars, paid once, including tax. A new
     // buyer is offered it only while the server's BILLING_ONE_PAYMENT switch
@@ -50,6 +52,12 @@ export const LEGAL = {
     onePaymentUsd: 59,
     // Fixed days of full access that one payment buys.
     onePaymentDays: 730,
+    // The renewing plans: US dollars, including tax, charged again each month
+    // or each year until the buyer cancels. A new buyer is offered them only
+    // while the server's BILLING_RENEWING switch is on; a purchase already
+    // made another way keeps its own terms above.
+    monthlyUsd: 9,
+    annualUsd: 89,
     // The company that takes the payment, on its own pages.
     processor: 'Stripe',
   },

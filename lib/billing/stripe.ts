@@ -1,5 +1,6 @@
 import Stripe from 'stripe';
-import { billingLive, serviceConfigured, livePurchasesEnabled, onePaymentOffered, onePaymentPriceId, onePaymentSwitch } from './runtime.ts';
+import { billingLive, serviceConfigured, livePurchasesEnabled, onePaymentOffered, onePaymentPriceId, onePaymentSwitch,
+  renewingOffered, renewingPriceIds, renewingSwitch } from './runtime.ts';
 import { PRICE_USD } from './terms.ts';
 
 export type BillingConfig = {
@@ -9,6 +10,9 @@ export type BillingConfig = {
   // offered that way; a purchase already made that way is still serviced.
   // `onePaymentSwitch` is the switch as set, which the preflight reports on.
   onePaymentPriceId?: string | null; onePaymentOffered?: boolean; onePaymentSwitch?: boolean;
+  // The renewing plans (lib/billing/renewing.ts), on the same three terms:
+  // unset, nothing is offered that way and a plan already bought is serviced.
+  renewingPrices?: { monthly: string; annual: string } | null; renewingOffered?: boolean; renewingSwitch?: boolean;
 };
 export type SandboxConfig = BillingConfig;
 export const BILLING_API_VERSION = '2026-10-28.endive' as const;
@@ -34,6 +38,7 @@ export function billingConfig(requestUrl: string, env: Record<string, string | u
   return { mode, integration, origin: origin.origin, key: env.STRIPE_SECRET_KEY!, accountId: env.STRIPE_ACCOUNT_ID!, launchAt: env.BILLING_LAUNCH_AT,
     livePurchasesEnabled: livePurchasesEnabled(env),
     onePaymentPriceId: onePaymentPriceId(env), onePaymentOffered: onePaymentOffered(env), onePaymentSwitch: onePaymentSwitch(env),
+    renewingPrices: renewingPriceIds(env), renewingOffered: renewingOffered(env), renewingSwitch: renewingSwitch(env),
     priceId: env.STRIPE_PRICE_ID ?? '', webhookSecret: env.STRIPE_WEBHOOK_SECRET ?? '',
     portalConfigurationId: env.STRIPE_PORTAL_CONFIGURATION_ID ?? '' };
 }

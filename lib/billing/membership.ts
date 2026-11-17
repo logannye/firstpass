@@ -1,8 +1,9 @@
 import { emptyBillingState, entitlement, type BillingState, type Entitlement } from './entitlement-core.ts';
 import { weeklyAllowance } from './allowance-core.ts';
 import { PAYMENTS_TO_CAP, WEEK_MS, WEEKLY_QUESTION_LIMIT } from './terms.ts';
-import { billingLive, billingLaunchAt, onePaymentOffered, type FullAccessOffer } from './runtime.ts';
+import { billingLive, billingLaunchAt, onePaymentOffered, renewingOffered, type FullAccessOffer } from './runtime.ts';
 import { openOnePaymentAttempt } from './one-payment-store.ts';
+import { activeRenewing, openRenewingAttempt } from './renewing-store.ts';
 
 export type PaymentState = 'pending' | 'action_required' | 'failed' | 'canceled' | 'stopping' | null;
 export type PaymentStatus = { state: Exclude<PaymentState, 'stopping'>; invoiceId?: string; updatedAt: string; invoiceCreated?: number; recoverable?: boolean };
@@ -147,9 +148,13 @@ export async function planFor(db: any, userId: string, now = Date.now(), accessL
     !row.checkout_setup_pending && Date.parse(row.checkout_expires_at ?? '') > now &&
     storedState !== 'failed' && storedState !== 'action_required';
   const mayBuy = (!launch || launch.launched) && !access.full && !row?.deleting;
-  // Which purchase this account is offered. With the switch off it is always
-  // the monthly one and the one-payment record is never read.
-  const offer: FullAccessOffer = onePaymentOffered(env) && !monthlyPurchaseInProgress(row, now, access) ? 'one_payment' : 'capped';
+  // Which purchase this account is offered. An account part-way through a
+  // capped monthly purchase keeps it. Otherwise it is whatever the server's
+  // switches offer a new buyer: a renewing plan, one payment, or (with both
+  // switches off) the capped monthly purchase, in which case neither of the
+  // other two records is read.
+  const offer: FullAccessOffer = monthlyPurchaseInProgress(row, now, access) ? 'capped'
+    : renewingOffered(env) ? 'renewing' : onePaymentOffered(env) ? 'one_payment' : 'capped';
   // A one-payment Checkout page the buyer opened and has not finished. Like the
   // monthly one, the way back to that same page stays on screen for its hour.
   const opened = offer === 'one_payment' && mayBuy ? await openOnePaymentAttempt(db, userId) : null;
@@ -157,16 +162,38 @@ export async function planFor(db: any, userId: string, now = Date.now(), accessL
   // however old its lease is.
   const onePaymentOpen = !!opened && (Date.parse(opened.expires_at) > now || !!opened.pending_since);
   const pass = (row?.state.passes ?? []).find(p => p.status === 'paid' && access.until !== null && Date.parse(p.expiresAt) === Date.parse(access.until));
+  // A renewing plan. Its record is read when the plans are on offer, or when
+  // this account has ever paid for one, so a plan already bought is shown and
+  // can be cancelled with the offer switched off.
+  const readsRenewing = !row?.deleting && (renewingOffered(env) || (row?.state.passes ?? []).some(p => p.kind === 'renewing'));
+  const renewingPlan = readsRenewing ? await activeRenewing(db, userId) : null;
+  // The same for a renewing Checkout page opened and not finished.
+  const renewingOpened = offer === 'renewing' && mayBuy && !renewingPlan ? await openRenewingAttempt(db, userId) : null;
+  const renewingOpen = !!renewingOpened && (Date.parse(renewingOpened.expires_at) > now || !!renewingOpened.pending_since);
+  // Stripe's own word for a renewal that has not been paid.
+  const renewalUnpaid = !!renewingPlan && !['active', 'trialing', null].includes(renewingPlan.provider_status);
+  const pageOpen = onePaymentOpen || renewingOpen;
   return {
     ...access,
-    source: grant?.source ?? (pass ? 'one_payment' as const : row?.state.invoices.some(i => i.status === 'paid') ? 'stripe' as const : null),
-    canManage, paymentState: onePaymentOpen ? 'pending' as const : paymentState, initialInvoiceDelay: !onePaymentOpen && row?.checkout_flow === 'setup_schedule',
+    source: grant?.source ?? (pass ? (pass.kind === 'renewing' ? 'renewing' as const : 'one_payment' as const)
+      : row?.state.invoices.some(i => i.status === 'paid') ? 'stripe' as const : null),
+    canManage, paymentState: pageOpen ? 'pending' as const : paymentState, initialInvoiceDelay: !pageOpen && row?.checkout_flow === 'setup_schedule',
     offer,
     // A one-payment page was opened and its outcome is not recorded yet.
     // "Check payment status" then asks Stripe and confirms a payment made.
     ...(opened?.session_id ? { onePaymentCheck: true } : {}),
-    canCheckout: mayBuy && !onePaymentOpen && !['pending', 'failed', 'action_required', 'stopping'].includes(paymentState ?? ''),
-    canResumeCheckout: canResumeCheckout || (onePaymentOpen && !opened?.pending_since),
+    // The same for a renewing page, and for a plan whose renewal is unpaid:
+    // the check reads the plan at Stripe and records a payment made since.
+    ...(renewingOpened?.session_id || renewalUnpaid ? { renewingCheck: true } : {}),
+    // The account's renewing plan, as Stripe last reported it. `renewsAt` is
+    // the next charge; once the buyer has cancelled there is none, and
+    // `endsAt` says when the plan stops. No access is decided from this.
+    ...(renewingPlan ? { renewing: { plan: renewingPlan.plan, amountUsd: renewingPlan.amount_cents / 100,
+      renewsAt: renewingPlan.ends_at ? null : renewingPlan.current_period_end, endsAt: renewingPlan.ends_at, unpaid: renewalUnpaid },
+      canCancelRenewal: !renewingPlan.ends_at } : {}),
+    // A plan that has not ended is paid or cancelled, never bought again.
+    canCheckout: mayBuy && !pageOpen && !renewingPlan && !['pending', 'failed', 'action_required', 'stopping'].includes(paymentState ?? ''),
+    canResumeCheckout: canResumeCheckout || (onePaymentOpen && !opened?.pending_since) || (renewingOpen && !renewingOpened?.pending_since),
     canRecover: canManage && needsRecovery && !!row?.payment_status?.invoiceId && row?.payment_status?.recoverable === true,
     canStop: canManage && !row?.deleting && paymentState !== 'canceled' &&
       (!!row?.stripe_subscription_id || checkoutPending || paymentState !== null),

@@ -11,6 +11,24 @@ export const REFUND_DAYS = LEGAL.payments.refundDays;
 export const ONE_PAYMENT_USD = LEGAL.payments.onePaymentUsd;
 export const ONE_PAYMENT_DAYS = LEGAL.payments.onePaymentDays;
 export const DAY_MS = 24 * 60 * 60 * 1000;
+// The renewing plans (lib/billing/renewing.ts): charged again each period
+// until the buyer cancels. Each payment buys full access for the period it
+// pays for.
+export type RenewingPlan = 'monthly' | 'annual';
+export const RENEWING_PLANS = {
+  monthly: { usd: LEGAL.payments.monthlyUsd, interval: 'month' },
+  annual: { usd: LEGAL.payments.annualUsd, interval: 'year' },
+} as const satisfies Record<RenewingPlan, { usd: number; interval: 'month' | 'year' }>;
+export function renewingPlan(value: unknown): value is RenewingPlan {
+  return value === 'monthly' || value === 'annual';
+}
+// Stripe drafts a renewal invoice when a period ends and charges it afterwards
+// (about an hour later: https://docs.stripe.com/billing/invoices/subscription),
+// so the access a payment buys runs this much past the end of its period. A
+// buyer whose renewal is being charged is then not dropped to the free plan
+// in between. It is the same for a buyer who cancelled: a little more than
+// was paid for, never less.
+export const RENEWAL_GRACE_MS = 24 * 60 * 60 * 1000;
 export const WEEK_MS = 7 * DAY_MS;
 export const WEEKLY_QUESTION_LIMIT = 100;
 export const GRANT_DAYS = { founding: 365, assistance: 730, promise: 365 } as const;
@@ -47,3 +65,12 @@ export function supportedPaymentMandate(version: unknown): boolean {
 // proves the separation; docs/BILLING.md, "One-payment purchase", has the
 // deploy order.
 export const ONE_PAYMENT_TERMS_VERSION = 'firstpass-one-payment-step1-v1';
+
+// The wording a buyer agrees to for a renewing plan (RenewingPurchase in
+// app/dashboard/PlanActions.tsx); test/unit/renewing-screens.test.mjs holds
+// the two together. Like the one-payment wording it is NOT a payment mandate:
+// a renewing plan has no cap to enforce, never writes the managed checkout
+// columns and never reaches the recovery worker, so a new version of this
+// wording needs no worker redeploy. test/database/renewing.test.mjs proves
+// the separation; docs/BILLING.md, "Renewing plans", has the deploy order.
+export const RENEWING_TERMS_VERSION = 'firstpass-renewing-step1-v1';

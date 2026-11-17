@@ -15,6 +15,12 @@ and the US$15 price stays active in Stripe for it.
 [Live since November 16, 2026](#live-since-november-16-2026) has what was done
 and what was read on production that day.
 
+**Prepared on November 17, 2026, and not on sale:** [renewing plans](#renewing-plans),
+US$9 a month or US$89 a year, charged again each period until the buyer
+cancels, to replace the one-payment purchase for a new buyer. The code is
+behind a switch that is unset. The migration has not been applied to the live
+database, no live price exists for it, and nothing a visitor sees has changed.
+
 **What went live on November 15.** New purchases opened on 2026-11-15 at
 18:22:13 UTC, the launch cutoff recorded in `billing_launch`. The offer was the
 capped subscription under "Terms implemented": US$15 a month with tax included,
@@ -833,6 +839,274 @@ UTC, with one more test purchase and no event delivered at all:
   stands (a refunded or disputed one does not count). The Terms say so when the
   switch is on.
 
+## Renewing plans
+
+**Prepared on November 17, 2026. Not on sale.** Nothing in this section is live:
+the switch is unset in production, the migration has not been applied to the
+live database, and no live Stripe price exists for it. Until those three steps
+are taken, with the owner's yes for each, a new buyer is still offered the
+[one-payment purchase](#one-payment-purchase) and nothing a visitor sees has
+changed. [What is not verified](#what-is-not-verified-renewing-plans) lists what
+has and has not been run.
+
+### What they are
+
+Full access by the month or by the year: US$9 a month, or US$89 a year, tax
+included, charged when the buyer buys and again at the end of each period until
+they cancel. The owner asked for these prices, and for renewal on by default,
+on November 17, 2026, and made four decisions the same day:
+
+1. The two plans replace the US$59 one payment for a new buyer. They are not
+   offered beside it.
+2. The plans do not carry the first-pass promise.
+3. The 14-day full refund applies to the first payment only, not to renewals.
+4. The offer is described as "Study blocks with no weekly allowance, and the
+   full exam day", not as unlimited questions. The daily fair-use limit applies
+   to every account, and no page states or implies a size for the bank.
+
+Both figures are single constants, `monthlyUsd` and `annualUsd` in
+`lib/site/legal.ts`, read as `RENEWING_PLANS` in `lib/billing/terms.ts`.
+
+It is Stripe Checkout in subscription mode under Managed Payments
+(`mode: 'subscription'`, `managed_payments: { enabled: true }`,
+`subscription_data.billing_mode: flexible`), with one line: the configured
+recurring price for the plan chosen, quantity one. There is no trial, no
+coupon and no proration.
+
+The purchase screen at `/full-access` is one choice and one button: Monthly or
+Annual (Monthly is selected when the page opens), the sentence saying when the
+plan is charged, the button, the agreement sentence, and one paragraph with
+cancelling, the refund and the currency line. The wording, word for word, is in
+[the dated record](CURRENCY_DISCLOSURE.md#renewing-plans-v1). Its consent
+version is `firstpass-renewing-step1-v1` (`RENEWING_TERMS_VERSION`).
+
+### The switch
+
+The renewing plans are offered only when all of these hold:
+
+- `BILLING_RENEWING=1` (exactly `1`);
+- `STRIPE_RENEWING_MONTHLY_PRICE_ID` and `STRIPE_RENEWING_ANNUAL_PRICE_ID` are
+  both price ids (`price_…`) and are two different prices;
+- the integration is Managed Payments (`BILLING_INTEGRATION` unset or
+  `managed_payments`).
+
+Anything else, including a switch with one price or the same price twice, is
+whatever was offered before: the one-payment purchase if its switch is on,
+otherwise the capped monthly purchase. While the renewing plans are offered
+they are the only offer a new buyer sees, and `BILLING_ONE_PAYMENT` can stay as
+it is. As with the one-payment switch:
+
+- It does not put anything on sale. `BILLING_LIVE`, the launch cutoff and
+  `BILLING_LIVE_PURCHASES` decide that.
+- It is not read when servicing a plan. A plan already bought is renewed,
+  cancelled, refunded and disputed correctly with the switch off.
+
+Who reads it:
+
+| Where | How | Why |
+| --- | --- | --- |
+| `/pricing`, `/terms`, `/privacy`, `/about`, `llms.txt`, the structured data | `shownOffer()` in `lib/site/pricing-copy.ts` | Public pages describe what a new buyer is offered. |
+| `/full-access`, the dashboard prompt and plan | `plan.offer` from `planFor` | An account with a capped monthly purchase under way keeps that purchase and its screens. |
+| `POST /api/billing/renewing` | `renewingOffered()` | A 404 unless billing is live and the switch offers the plans. |
+| `POST /api/billing/renewing/confirm` | `billingLive()` and `serviceConfigured()` | "Check payment status" serves a plan already begun with the offer off. |
+| `POST /api/billing/renewing/cancel` | `serviceConfigured()` | "Cancel renewal" works with every sales switch off. |
+
+The browser is told nothing about the switch or the prices. The purchase screen
+posts its agreement and the plan chosen, and the server takes the account from
+the signed-in session and the price from its own settings.
+
+### How access is granted
+
+Access comes from the buyer's own payments and nothing else. Each paid invoice
+of the subscription is checked (the invoice against the plan, amount and price
+recorded when the buyer agreed; then its payment and its charge) and recorded
+once in `memberships.state` as a pass marked `kind: 'renewing'`. The pass is
+identified by the invoice and runs to the end of the period that invoice paid
+for, plus 24 hours (`RENEWAL_GRACE_MS`).
+
+The 24 hours are there because Stripe leaves a renewal invoice as a draft for
+about an hour before charging it. Without them a buyer whose renewal is being
+charged would drop to the free plan in between. The same 24 hours go to a buyer
+who cancelled: a little more than was paid for, never less. It is a constant,
+and a product decision the owner can change.
+
+The subscription's status at Stripe is copied to the plan's row for the
+dashboard (`provider_status`, `current_period_end`, `ends_at`) and never grants
+or removes access. A redelivered event records nothing twice: the pass is keyed
+by its invoice, and every event id is committed once through
+`commit_billing_state`.
+
+A renewing pass does not qualify an account for the first-pass promise grant.
+`applyGrant` in `lib/billing/entitlement-core.ts` refuses a promise grant unless the account has a completed capped
+purchase or a paid one-payment pass.
+
+### Renewal, a failed renewal, and cancelling
+
+- **Renewal.** `invoice.paid` for the next period adds a pass for that period.
+  The dashboard reads "Your monthly plan renews on <date> at US$9, and each
+  month after that until you cancel."
+- **A failed renewal.** No pass is added, so access ends when the paid period
+  and its 24 hours run out. The dashboard says the payment did not go through
+  and points to "Manage payment" (the Stripe portal, where the card is
+  changed). If Stripe later collects the payment, `invoice.paid` records the
+  period then. There is no button on the site that charges an unpaid renewal:
+  it relies on Stripe's own retries and emails, which are Stripe settings and
+  have not been looked at.
+- **Cancel renewal**, on the dashboard. When the latest invoice is paid the
+  subscription is set to stop at the end of the period
+  (`cancel_at_period_end`), nothing more is charged, and the access paid for is
+  kept. When the latest invoice is not paid, including the hour in which a
+  renewal is still a draft, the subscription is ended at once and that invoice
+  is voided, so cancelling during that hour stops that charge too. The request
+  is reported as done only after Stripe shows the subscription stopped or set
+  to stop.
+- **Cancelled somewhere else.** Stripe's documentation says a Managed Payments
+  buyer can also cancel from Link. `customer.subscription.updated` and
+  `.deleted` bring the plan's row up to date either way.
+
+### Refund and dispute
+
+A payment refunded in full, or disputed, reverses the pass for the period it
+paid for and ends the subscription at once, so a refunded buyer is not charged
+again. A partial refund reverses nothing. A later replay of the paid event does
+not bring the access back. This holds for a first payment and for a renewal
+alike; whether a renewal is refunded at all is the owner's decision, and the
+Terms say it is not unless the law requires it.
+
+A first payment that is already refunded or disputed when it is first confirmed
+is recorded as reversed and never grants.
+
+### One purchase at a time
+
+`reserve_billing_renewing` takes the membership row lock that the other two
+reservations take, and each of the three refuses while another kind of purchase
+is open, pending or running. This migration replaces the bodies of
+`reserve_billing_checkout` and `reserve_billing_one_payment` in place to add
+that check; with no renewing row for an account both behave as they did. An
+account with an active plan cannot buy a second one, and one whose renewal is
+unpaid pays or cancels it, never buys again on top.
+
+### Kept apart from cap recovery
+
+As with the one-payment purchase, nothing here writes a managed checkout column
+on `memberships`, creates a cap job, or asks the purchase-health gate for leave.
+The recovery worker never sees a renewing plan, and a new version of this
+wording needs **no worker redeploy**. The Stripe objects carry their own marker
+(`firstpass_offer: firstpass-renewing-step1`) and their own metadata keys
+(`renewing_user`, `renewing_attempt`, `renewing_terms`, `renewing_plan`), none
+of which the capped code looks for, so it reads a renewing subscription or
+invoice as not its own.
+
+One thing reaches the gate on purpose: a first payment Stripe reports as paid
+that a check here refuses is recorded as a billing alert of its own kind,
+`renewing_unconfirmed`, so the owner hears of money taken with nothing granted.
+Like every alert, it pauses new capped monthly purchases until it is reviewed
+([BILLING_INCIDENTS.md](BILLING_INCIDENTS.md)).
+
+An early fraud warning on a renewing payment is recorded as an
+`early_fraud_warning` alert against the account. It changes no access.
+
+### Account deletion
+
+Deleting an account ends every renewing subscription of its customer at once
+and expires any renewing Checkout page still open, before the account is
+removed. A deletion is refused while a finished Checkout page has not been
+confirmed, so a payment is never left with no record.
+
+### Deploy order
+
+None of these has been done. Each needs the owner's own yes. None takes a
+payment or costs money, and a purchase by the owner is not a step
+([why](#a-purchase-by-the-owner-is-not-required-to-ship)). Nothing here needs
+the recovery worker redeployed.
+
+1. **Apply the migration** `20261117010000_billing_renewing.sql`. It enables
+   nothing. It adds one table and eight functions, replaces the bodies of the
+   two earlier reservation functions in place, and adds one alert kind. Site
+   code deployed before the migration reads a missing table as "no renewing
+   plan".
+2. **Deploy the site with the switch unset.** Buyers see the one-payment
+   purchase, unchanged.
+3. **Create two live prices** on `prod_firstpass_step1_v1`: recurring, US
+   dollars, tax behaviour inclusive, licensed, per unit, no trial; US$9.00 every
+   month and US$89.00 every year. Read on November 17, 2026: that product is
+   named "FirstPass full access", has no description and has tax code
+   `txcd_20060058`, so Stripe's page would print that name over the price. A
+   price that differs in any of these is refused by Checkout and fails the
+   preflight.
+4. **Set `STRIPE_RENEWING_MONTHLY_PRICE_ID` and
+   `STRIPE_RENEWING_ANNUAL_PRICE_ID`** in production, switch still off, and run
+   the read-only preflight. `renewing_setting`, `renewing_monthly_price`,
+   `renewing_annual_price` and `renewing_schema` must pass. With only the
+   prices set, buyers still see the one-payment purchase.
+5. **Turn the switch on**: set `BILLING_RENEWING=1` and redeploy, with
+   `LEGAL.effective` in `lib/site/legal.ts` set to that day in the same
+   deployment, since the Terms and the privacy policy change with it.
+
+The webhook endpoint needs no change: every event this path uses is already in
+`REQUIRED_BILLING_EVENTS`. The preflight's `portal` check already requires the
+billing portal configuration to have cancellation switched off, so "Manage
+payment" changes the card and shows receipts, and cancelling happens on the
+dashboard.
+
+The existing live prices (US$59 one-time, US$15 monthly) stay active. Nothing
+in these steps changes what anyone is charged: read on November 17, 2026, the
+live account had no subscription, no PaymentIntent and two prices.
+
+**Turning it off.** Set `BILLING_RENEWING=0` and redeploy. New buyers see the
+earlier offer again; plans already bought keep renewing and can still be
+cancelled, refunded and disputed. With the switch off `/terms` and `/privacy`
+no longer describe the renewing plans. To pause sales without changing those
+pages, leave the switch on and set `BILLING_LIVE_PURCHASES=0`. Once a renewing
+plan exists, the site cannot be rolled back to a build from before this change:
+an older build would not record its renewals.
+
+### What the Terms say about the earlier purchases
+
+With the switch on, the Terms lead with "Monthly and annual plans" and keep the
+two earlier purchases under "Earlier purchases", because the one-payment
+purchase is on sale now and someone may buy it before the switch is turned on.
+The further-year promise appears only there, with the sentence "This applies to
+those two earlier purchases only." The plans page and the purchase screen do
+not mention it. If nobody has bought either earlier purchase by the day the
+switch goes on, that section can be removed; that is the owner's call.
+
+### What is not verified (renewing plans)
+
+- **No purchase has been run, in a sandbox or live.** The Stripe connector
+  available while this was built reaches the live account only, and the local
+  site is not set up with a database that has this migration. The first-time
+  risks are therefore untested against Stripe: that Checkout accepts the create
+  call for a recurring price under Managed Payments; the shape of a real
+  renewal invoice and its line period; how long a renewal stays a draft; and
+  what Stripe's page and emails say to the buyer.
+  [SANDBOX_TESTING.md](SANDBOX_TESTING.md#renewing-plans) has the rehearsal to
+  run first. If a real object differs from what the checks expect, the payment
+  is refused, not granted wrongly, and a refused first payment raises an alert.
+- What was run, locally, on November 17, 2026: the unit suite
+  (`npm run test:unit`: 1,509 tests, 1,506 passing, and the 3 skipped that were
+  skipped before this change), the type check, a production build
+  (`next build`), and the database file `test/database/renewing.test.mjs`
+  against an empty local PostgreSQL 16 with every migration applied, together
+  with the five earlier billing database files on the same migrations. The
+  Stripe side of the unit tests is an in-memory fake written from Stripe's
+  documented object shapes. Twelve behaviours were broken on purpose, one at a
+  time (the 24 hours, the refund ending the plan, the promise guard, the event
+  routing, cancelling, the switch on the purchase route among them), and each
+  made at least one of the new tests fail; one that did not at first led to a
+  test being added.
+- No screen has been seen in a browser. The screens are held by tests that
+  render them and compare the words.
+- Stripe's retry schedule and renewal emails for a failed renewal are settings
+  in the Stripe Dashboard and have not been read.
+- The wording has had no legal review, including against the laws on automatic
+  renewal that some places have. It states the price, the period, that it
+  renews until cancelled, how to cancel and the refund, where the buyer pays
+  and in the Terms.
+- The operator reconciliation command does not replay renewing events. A missed
+  webhook is retried by Stripe, and "Check payment status" reads the
+  subscription's latest invoice.
+
 ## Read-only configuration checks
 
 After configuring a disposable sandbox database and authorized test credentials:
@@ -965,8 +1239,23 @@ FIRSTPASS_ONE_PAYMENT_TEST_DATABASE_URL=postgresql://127.0.0.1/firstpass_one_pay
 
 It loads every migration, so it also shows the capped machinery is undisturbed
 with the one-payment migration present. `npm run test:unit` clears
-`BILLING_ONE_PAYMENT` for its run, so a switch left on in a local `.env.local`
-cannot change what the unit tier checks.
+`BILLING_ONE_PAYMENT` and `BILLING_RENEWING` for its run, so a switch left on
+in a local `.env.local` cannot change what the unit tier checks.
+
+The renewing plans have a database file and an empty database of their own, with
+the same guard (host `127.0.0.1`, database `firstpass_renewing_test`):
+
+```sh
+createdb -h 127.0.0.1 firstpass_renewing_test
+FIRSTPASS_RENEWING_TEST_DATABASE_URL=postgresql://127.0.0.1/firstpass_renewing_test node --test test/database/renewing.test.mjs
+```
+
+On November 17, 2026 it was run on a local PostgreSQL 16 with every migration
+applied: 23 tests, all passing. The five earlier billing database files were
+run the same day on the same migrations, each on its own empty database, and
+passed (ledger 48, one-payment 23, health 21, cap recovery 12, founding 9), so
+replacing the two reservation functions disturbed none of them. GitHub Actions
+did not run any of it.
 
 The public-page smoke test can run against a local server with placeholder
 Supabase public configuration. Set `BILLING_PAGE_BASE`, `BILLING_PAGE_LIVE=0|1`,

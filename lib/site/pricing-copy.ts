@@ -1,5 +1,6 @@
 import { LEGAL } from './legal.ts';
 import { fullAccessOffer, type FullAccessOffer } from '../billing/runtime.ts';
+import type { RenewingPlan } from '../billing/terms.ts';
 
 export function signupLead(live: boolean): string {
   return live ? 'Free to start. No card needed.' : 'Free. No card needed.';
@@ -106,6 +107,62 @@ export function onePaymentReassuranceLine(): string {
   return `${onePaymentRefundLine()} ${CHECKOUT_CURRENCY}`;
 }
 
+// THE RENEWING PLANS. A new buyer is offered them instead of either earlier
+// purchase while the server's BILLING_RENEWING switch is on
+// (lib/billing/runtime.ts). With the switch off none of this is shown.
+//
+// Two plans, one price each: a month or a year of full access, charged again
+// at the end of each until the buyer cancels.
+const RENEWING_USD: Record<RenewingPlan, number> = { monthly: LEGAL.payments.monthlyUsd, annual: LEGAL.payments.annualUsd };
+const PERIOD: Record<RenewingPlan, string> = { monthly: 'month', annual: 'year' };
+
+export function renewingPriceSentence(): string {
+  return `US$${LEGAL.payments.monthlyUsd} a month, or US$${LEGAL.payments.annualUsd} a year. Tax included.`;
+}
+
+export function renewingAccessSentence(): string {
+  return 'Your plan renews each month or each year until you cancel. Cancel any time on your dashboard.';
+}
+
+// Under the button on the plans page: the refund, in one line.
+export function renewingRefundLine(): string {
+  return `Your first payment is refunded in full if you ask within ${LEGAL.payments.refundDays} days of it. The refund covers the first payment only, not renewals.`;
+}
+
+export function renewingCancelLine(): string {
+  return 'Cancel any time on your dashboard. You are not charged again, and you keep full access to the end of the time you have paid for.';
+}
+
+// The purchase a buyer agrees to on /full-access when the offer is a renewing
+// plan, in the words they read there (RenewingPurchase in
+// app/dashboard/PlanActions.tsx). The plan chosen, these lines and the button
+// are the whole agreement; RENEWING_TERMS_VERSION in lib/billing/terms.ts
+// names them and test/unit/renewing-screens.test.mjs holds the two together.
+export function renewingPlanName(plan: RenewingPlan): string {
+  return plan === 'monthly' ? 'Monthly' : 'Annual';
+}
+
+export function renewingPriceLine(plan: RenewingPlan): string {
+  return `US$${RENEWING_USD[plan]} a ${PERIOD[plan]}, tax included`;
+}
+
+export function renewingRenewalLine(plan: RenewingPlan): string {
+  return `Charged when you buy, then every ${PERIOD[plan]} until you cancel.`;
+}
+
+export function renewingAgreementLine(plan: RenewingPlan): string {
+  return `By continuing you agree to pay US$${RENEWING_USD[plan]} now and US$${RENEWING_USD[plan]} every ${PERIOD[plan]} after that until you cancel,`;
+}
+
+export function renewingReassuranceLine(): string {
+  return `${renewingCancelLine()} ${renewingRefundLine()} ${CHECKOUT_CURRENCY}`;
+}
+
+// The price sentence for the offer a page is describing.
+export function offerPriceSentence(offer: FullAccessOffer | undefined): string {
+  return offer === 'renewing' ? renewingPriceSentence() : offer === 'one_payment' ? onePaymentPriceSentence() : priceSentence();
+}
+
 export function searchDescription(live: boolean): string {
   return live
     ? 'Rehearse USMLE Step 1 exactly as on test day: the same screen, tools, clock and eight-hour schedule. Practice until it feels familiar. Free to start.'
@@ -116,8 +173,7 @@ export function searchDescription(live: boolean): string {
 // and the price of the offer a new buyer is shown. A result cuts it near 160
 // characters; test/unit/about-page.test.mjs holds it to that.
 export function plansDescription(offer: FullAccessOffer): string {
-  const price = offer === 'one_payment' ? onePaymentPriceSentence() : priceSentence();
-  return `Plans for USMLE Step 1 practice on firstpass: start free, or rehearse the whole exam day. ${price}`;
+  return `Plans for USMLE Step 1 practice on firstpass: start free, or rehearse the whole exam day. ${offerPriceSentence(offer)}`;
 }
 
 // The words every guide closes on, above the sample block and account

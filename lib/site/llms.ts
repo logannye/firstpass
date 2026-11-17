@@ -2,7 +2,7 @@ import { ABOUT } from './about.ts';
 import { GUIDES, longDate } from './guides.ts';
 import { INDEPENDENCE } from './independence.ts';
 import { POSITIONING } from './positioning.ts';
-import { onePaymentPriceSentence, priceSentence } from './pricing-copy.ts';
+import { offerPriceSentence } from './pricing-copy.ts';
 import { ALTERNATE_NAMES, type ShownOffer } from './structured-data.ts';
 
 // /llms.txt: a short plain-text index of the pages worth reading, in the form
@@ -22,7 +22,7 @@ import { ALTERNATE_NAMES, type ShownOffer } from './structured-data.ts';
 export function llmsText(siteUrl: string, offer: ShownOffer): string {
   const host = new URL(siteUrl).host;
   const line = (label: string, path: string, says: string) => `- [${label}](${siteUrl}${path}): ${says}`;
-  const price = offer === 'one_payment' ? onePaymentPriceSentence() : offer === 'capped' ? priceSentence() : null;
+  const price = offer === 'none' ? null : offerPriceSentence(offer);
   return [
     '# firstpass',
     '',

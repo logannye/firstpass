@@ -21,7 +21,13 @@ const PAYMENT_ORDINAL = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth']
 // under their own heading for a purchase already started that way, and ends
 // with what is true of both. With the switch off the section is the monthly
 // terms alone, exactly as before.
-function sections(offersLive: boolean, servicing: boolean, onePayment = false): LegalSection[] {
+//
+// `renewing`: a new buyer is offered a monthly or annual plan that renews
+// until it is cancelled (BILLING_RENEWING). The section is then written for
+// that offer (RenewingTerms below): the plans first, each earlier purchase
+// under its own heading for anyone who bought that way, and last what is true
+// of every purchase.
+function sections(offersLive: boolean, servicing: boolean, onePayment = false, renewing = false): LegalSection[] {
   return [
   {
     id: 'what-firstpass-is',
@@ -139,6 +145,7 @@ function sections(offersLive: boolean, servicing: boolean, onePayment = false): 
         <p>
           {paidTermsIntroduction(offersLive, servicing)}
         </p>
+        {renewing ? <RenewingTerms /> : <>
         {onePayment && <>
           <h3>One payment</h3>
           <p>
@@ -228,6 +235,7 @@ function sections(offersLive: boolean, servicing: boolean, onePayment = false): 
           A report for an exam day you have sat stays yours, and you can read it whether or not you
           are paying.
         </p>
+        </>}
       </>
     ),
   },
@@ -324,12 +332,121 @@ function sections(offersLive: boolean, servicing: boolean, onePayment = false): 
 ];
 }
 
+// The paid-plans terms while a renewing plan is what a new buyer is offered.
+// What is charged, how often, how to cancel and what is refunded are each
+// their own paragraph, in that order, because those are what a buyer agrees
+// to on /full-access (RENEWING_TERMS_VERSION in lib/billing/terms.ts).
+// The further year after a failed sitting belongs to the two earlier
+// purchases only, and is stated under them.
+function RenewingTerms() {
+  const { monthlyUsd, annualUsd, refundDays, processor } = LEGAL.payments;
+  return (
+    <>
+      <h3>Monthly and annual plans</h3>
+      <p>
+        Full access is US${monthlyUsd} a month or US${annualUsd} a year, including tax. You choose the
+        plan when you buy.
+      </p>
+      <p>
+        Your plan renews automatically. The first payment is taken when you buy. A monthly plan is
+        then charged US${monthlyUsd} each month, and an annual plan US${annualUsd} each year, to your
+        payment method, until you cancel.
+      </p>
+      <p>
+        {onePaymentCurrencyDisclosure()}
+      </p>
+      <p>
+        Cancel any time with the Cancel renewal button on your dashboard. Cancelling stops every
+        future charge. You keep full access to the end of the month or year you have already paid
+        for. If you cannot sign in, write to <ContactEmail /> and we will cancel it for you.
+      </p>
+      <p>
+        If a renewal payment does not go through, the plan does not renew, and full access ends with
+        the time you have paid for. {processor} may try the payment again. Full access continues once
+        a renewal is paid.
+      </p>
+      <p>
+        We refund your first payment in full if you ask within {refundDays} days of it, by writing
+        to <ContactEmail />. The refund applies to the first payment only. A renewal payment is not
+        refunded unless the law requires it.
+      </p>
+      <p>
+        If a payment is refunded in full, or disputed with your bank or card issuer, the full access
+        it bought ends and the plan is cancelled.
+      </p>
+      <p>
+        When a plan ends and you have no remaining paid or complimentary access, your account returns
+        to the free plan. No new plan starts automatically.
+      </p>
+      <h3>Earlier purchases</h3>
+      <p>
+        Before monthly and annual plans were offered, full access was sold in two other ways. A
+        purchase made in either way keeps the terms under its heading below.
+      </p>
+      <h3>Earlier purchase: one payment</h3>
+      <p>
+        Full access was sold as one payment of US${LEGAL.payments.onePaymentUsd}, including tax, for{' '}
+        {LEGAL.payments.onePaymentDays} days of full access from that payment. Nothing renews and no
+        further payment is taken.
+      </p>
+      <p>
+        If that payment is refunded in full, or disputed with your bank or card issuer, the full
+        access it bought ends.
+      </p>
+      <h3>Earlier purchase: monthly payments with a last payment</h3>
+      <p>
+        Full access was sold at US${LEGAL.payments.priceUsd} a month, including tax, with the{' '}
+        {PAYMENT_ORDINAL} payment the last in that purchase. After it you have full access for{' '}
+        {LEGAL.payments.paidUpDays} days from that payment, with no further automatic payments.
+      </p>
+      <p>
+        The maximum FirstPass price for a complete purchase of this kind is US${LEGAL.payments.priceUsd * LEGAL.payments.paymentsToCap}.
+        {' '}{currencyDisclosure()}
+      </p>
+      <p>
+        Stop any time with the Stop future payments button on your dashboard. You keep all access you
+        have already paid for and any complimentary access. An unfinished purchase keeps its payment
+        count if you choose to resume it later.
+      </p>
+      <h3>Both earlier purchases</h3>
+      <p>
+        We refund any payment of an earlier purchase in full if you ask within {refundDays} days of
+        it, by writing to <ContactEmail />. A refunded monthly payment no longer counts toward the
+        last one.
+      </p>
+      <p>
+        After the access from an earlier purchase ends you may choose a monthly or annual plan, as
+        described above. No new purchase starts automatically.
+      </p>
+      <p>
+        This is not a promise that you will pass. If you paid for an earlier purchase in full, by the
+        one payment or by every monthly payment, sit Step 1 and do not pass, write to{' '}
+        <ContactEmail /> and you get a further year of full access at no charge. This applies to
+        those two earlier purchases only.
+      </p>
+      <h3>Every purchase</h3>
+      <p>
+        Paid access is sold through Link using {processor} Managed Payments.{' '}
+        {processor} is the merchant of record and handles payment-related support;
+        we provide firstpass and answer questions about your practice and access. You can contact{' '}
+        <a href="https://support.link.com/topics/sold-through-link">Link support</a> about a payment
+        or refund. {processor} may issue a refund under its own payment terms.
+      </p>
+      <p>
+        A report for an exam day you have sat stays yours, and you can read it whether or not you
+        are paying.
+      </p>
+    </>
+  );
+}
+
 export default function Terms() {
   const offersLive = billingOffersLive();
   const servicing = serviceConfigured();
   // The one-payment terms are shown where paid plans are on sale or being
   // serviced. Before any paid plan the section stays as it was.
-  const onePayment = (offersLive || servicing) && shownOffer() === 'one_payment';
+  const offer = offersLive || servicing ? shownOffer() : 'capped';
+  const onePayment = offer === 'one_payment';
   return (
     <LegalPage
       title="Terms of use"
@@ -345,7 +462,7 @@ export default function Terms() {
           </p>
         </>
       }
-      sections={sections(offersLive, servicing, onePayment)}
+      sections={sections(offersLive, servicing, onePayment, offer === 'renewing')}
     />
   );
 }

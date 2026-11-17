@@ -113,7 +113,17 @@ was read on production, and what is not yet proven. Since November 16, 2026,
 00:21 UTC (November 15 in Pacific time) a new buyer is offered one payment of
 US$59 for 730 days of full access in place of the monthly plan
 ([BILLING.md](BILLING.md#live-since-november-16-2026)). Three things from
-November 15 change this list:
+November 15 change this list, and one thing prepared on November 17 is waiting:
+
+- **Renewing plans are built and not on sale.** US$9 a month or US$89 a year,
+  charged again each period until the buyer cancels, to replace the one payment
+  for a new buyer. Five steps put them on sale, each needing Logan's own yes:
+  apply the migration, deploy with the switch unset, create two live prices,
+  set the two price settings and run the preflight, then turn the switch on
+  with the Terms date set to that day
+  ([BILLING.md](BILLING.md#deploy-order-1)). No purchase has been rehearsed, in
+  a sandbox or live ([what is not verified](BILLING.md#what-is-not-verified-renewing-plans)).
+  No recovery-worker redeploy is needed.
 
 - **A purchase by Logan is not required to ship.** His first instruction that
   day put a real-money purchase test last of all the go-live work. Later the

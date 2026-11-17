@@ -6,6 +6,7 @@ import { LEGAL } from '@/lib/site/legal';
 import {
   accessSentence, priceSentence,
   onePaymentAccessSentence, onePaymentPriceSentence, onePaymentRefundLine, plansDescription, shownOffer,
+  renewingAccessSentence, renewingPriceSentence, renewingRefundLine,
 } from '@/lib/site/pricing-copy';
 import { pageMetadata } from '@/lib/site/page-metadata';
 import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
@@ -45,15 +46,20 @@ const foldBody = 'mt-3 max-w-[68ch] space-y-3 leading-relaxed text-muted';
 
 export default function Pricing() {
   if (!billingOffersLive()) notFound();
-  // What a new buyer is offered: one payment while the server's switch is on
-  // (lib/billing/runtime.ts), the monthly purchase otherwise. Every heading
-  // keeps its place, and says what is true of the offer shown.
-  const onePayment = shownOffer() === 'one_payment';
+  // What a new buyer is offered: a renewing monthly or annual plan, or one
+  // payment, while the server's switch for it is on (lib/billing/runtime.ts),
+  // the earlier monthly purchase otherwise. Every heading keeps its place, and
+  // says what is true of the offer shown.
+  const offer = shownOffer();
+  const onePayment = offer === 'one_payment';
+  const renewing = offer === 'renewing';
   // The button a visitor, and a reader on the free plan, is offered. It leads
   // a signed-in reader straight to the purchase (app/full-access).
   const purchase = <>
     <Link href="/full-access" className={`${buttonPrimary} w-full sm:w-auto`}>Get full access</Link>
-    {onePayment
+    {renewing
+      ? <p className="mt-3 text-sm leading-relaxed text-muted">{renewingRefundLine()}</p>
+      : onePayment
       ? <p className="mt-3 text-sm leading-relaxed text-muted">{onePaymentRefundLine()}</p>
       : <p className="mt-3 text-sm leading-relaxed text-muted">Stop any time. Any payment is refunded in full if you ask within {LEGAL.payments.refundDays} days of it.</p>}
   </>;
@@ -91,7 +97,10 @@ export default function Pricing() {
           </section>
           <section aria-labelledby="full-plan" className="order-first rounded-md border-2 border-chrome p-7 sm:p-9 md:order-none">
             <h2 id="full-plan" className="font-display text-3xl font-medium text-ink">Full access</h2>
-            {onePayment ? <>
+            {renewing ? <>
+              <p className="mt-4 text-lg font-semibold text-chrome">{renewingPriceSentence()}</p>
+              <p className="mt-3 leading-relaxed text-muted">{renewingAccessSentence()}</p>
+            </> : onePayment ? <>
               <p className="mt-4 text-lg font-semibold text-chrome">{onePaymentPriceSentence()}</p>
               <p className="mt-3 leading-relaxed text-muted">{onePaymentAccessSentence()}</p>
             </> : <>
@@ -112,8 +121,13 @@ export default function Pricing() {
               />
             </div>
             <ul className="mt-6 space-y-3 border-t border-rule pt-6 leading-relaxed text-muted">
-              <li>The full exam day and a report when it is over.</li>
-              <li>Study blocks without the weekly allowance.</li>
+              {renewing ? <>
+                <li>Study blocks with no weekly allowance.</li>
+                <li>The full exam day and a report when it is over.</li>
+              </> : <>
+                <li>The full exam day and a report when it is over.</li>
+                <li>Study blocks without the weekly allowance.</li>
+              </>}
               <li>Your dashboard and every feature of the free plan.</li>
             </ul>
           </section>
@@ -122,8 +136,12 @@ export default function Pricing() {
           <h2 id="plan-details" className="font-display text-2xl font-medium text-ink">The details</h2>
           <div className="mt-4 divide-y divide-rule border-y border-rule">
             <details className={fold}>
-              <summary className={foldTitle}>{onePayment ? 'When your access ends' : 'Stop any time'}</summary>
-              {onePayment ? <div className={foldBody}>
+              <summary className={foldTitle}>{renewing ? 'Renewal and cancelling' : onePayment ? 'When your access ends' : 'Stop any time'}</summary>
+              {renewing ? <div className={foldBody}>
+                <p>A monthly plan is US${LEGAL.payments.monthlyUsd} when you buy and US${LEGAL.payments.monthlyUsd} each month after that. An annual plan is US${LEGAL.payments.annualUsd} when you buy and US${LEGAL.payments.annualUsd} each year after that. Each renews until you cancel.</p>
+                <p>Cancel any time with Cancel renewal on your dashboard. You are not charged again, and you keep full access to the end of the month or year you have paid for. You then return to the free plan unless other paid or complimentary access remains.</p>
+                <p>Reports for days you have already sat stay yours, whether or not you have full access. A day already in progress can be finished.</p>
+              </div> : onePayment ? <div className={foldBody}>
                 <p>Your full access runs for {LEGAL.payments.onePaymentDays} days from your payment. Nothing renews and no further payment is taken.</p>
                 <p>After those days end, you can buy again if you wish. A new purchase never starts automatically. You return to the free plan when no paid or complimentary access remains.</p>
                 <p>Reports for days you have already sat stay yours, whether or not you have full access. A day already in progress can be finished.</p>
@@ -134,21 +152,25 @@ export default function Pricing() {
               </div>}
             </details>
             <details className={fold}>
-              <summary className={foldTitle}>A full refund within {LEGAL.payments.refundDays} days</summary>
+              <summary className={foldTitle}>{renewing ? `A full refund of your first payment within ${LEGAL.payments.refundDays} days` : `A full refund within ${LEGAL.payments.refundDays} days`}</summary>
               <div className={foldBody}>
-                {onePayment
+                {renewing
+                  ? <p>Ask within {LEGAL.payments.refundDays} days of your first payment and we refund it in full. Your plan and the full access it bought end when it is refunded. The refund covers the first payment only: a renewal payment is not refunded. Write to <a href={`mailto:${LEGAL.contactEmail}`} className="font-semibold text-chrome underline underline-offset-4">{LEGAL.contactEmail}</a>.</p>
+                  : onePayment
                   ? <p>Ask within {LEGAL.payments.refundDays} days of your payment and we refund it in full. The full access it bought ends when it is refunded. Write to <a href={`mailto:${LEGAL.contactEmail}`} className="font-semibold text-chrome underline underline-offset-4">{LEGAL.contactEmail}</a>.</p>
                   : <p>Ask within {LEGAL.payments.refundDays} days of any payment and we refund it in full. A refunded payment no longer counts toward the last one. Write to <a href={`mailto:${LEGAL.contactEmail}`} className="font-semibold text-chrome underline underline-offset-4">{LEGAL.contactEmail}</a>.</p>}
               </div>
             </details>
-            <details className={fold}>
+            {/* The further year belongs to the two earlier purchases. A
+                renewing plan does not carry it, so it is not offered beside one. */}
+            {!renewing && <details className={fold}>
               <summary className={foldTitle}>More time if you sit Step 1 and do not pass</summary>
               <div className={foldBody}>
                 {onePayment
                   ? <p>If you have paid for full access, sit Step 1 and do not pass, write to us for a further year of full access free. This gives you more time; it does not promise a result.</p>
                   : <p>If you have made every payment, sit Step 1 and do not pass, write to us for a further year of full access free. This gives you more time; it does not promise a result.</p>}
               </div>
-            </details>
+            </details>}
             <details className={fold}>
               <summary className={foldTitle}>Fee assistance</summary>
               <div className={foldBody}>

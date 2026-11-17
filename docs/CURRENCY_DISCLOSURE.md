@@ -282,6 +282,154 @@ seven changed screens were compared with the revision before this change and
 rendered the same markup, byte for byte, in every state tried. No sandbox or
 live purchase has been run with it.
 
+## Renewing plans (v1)
+
+Prepared November 17, 2026. **Not on sale**: this is the wording a new buyer
+would see once the server's renewing switch is on (`BILLING_RENEWING`; see
+[BILLING.md](BILLING.md#renewing-plans)). **It has not had a legal review**, and
+no purchase has been run with it, in a sandbox or live. The owner asked for the
+prices and for renewal on by default on November 17, and decided the same day
+that these plans replace the one payment for a new buyer, do not carry the
+further-year promise, are refunded on the first payment only, and are described
+as study blocks with no weekly allowance and the full exam day.
+
+The offer it describes: US$9 a month, or US$89 a year, tax included, charged
+when the buyer buys and again at the end of each month or year until they
+cancel. The two earlier wordings above are unchanged, and each is still what an
+account that bought that way agreed to.
+
+Its consent version is `firstpass-renewing-step1-v1` (`RENEWING_TERMS_VERSION`
+in `lib/billing/terms.ts`). It is a series of its own: the server accepts it
+only for a renewing plan and records it on that plan's own row with the plan,
+the amount, the price and the time of agreement.
+
+### The purchase screen, word for word
+
+`/full-access`, for an account offered the renewing plans. The heading is "Full
+access" and the lead is "Study blocks with no weekly allowance, and the full
+exam day." Under them, a choice labelled "Choose your plan", with Monthly
+selected when the page opens:
+
+| | |
+| --- | --- |
+| Monthly | US$9 a month, tax included |
+| Annual | US$89 a year, tax included |
+
+Under the choice, one sentence that follows it:
+
+> Charged when you buy, then every month until you cancel.
+
+> Charged when you buy, then every year until you cancel.
+
+The button reads "Agree and continue to payment". Under it, the agreement
+sentence for the plan chosen:
+
+> By continuing you agree to pay US$9 now and US$9 every month after that until
+> you cancel, and to the terms of use.
+
+> By continuing you agree to pay US$89 now and US$89 every year after that
+> until you cancel, and to the terms of use.
+
+And one paragraph:
+
+> Cancel any time on your dashboard. You are not charged again, and you keep
+> full access to the end of the time you have paid for. Your first payment is
+> refunded in full if you ask within 14 days of it. The refund covers the first
+> payment only, not renewals. Prices are in US dollars. If you choose another
+> currency at checkout, Stripe converts the price at its own rate, which
+> includes a conversion fee, so the total in that currency is not fixed.
+
+So the screen where the buyer pays states what is charged, how often, that it
+continues until cancelled, how to cancel, and the refund.
+
+### The plans page
+
+The full-access card reads:
+
+> US$9 a month, or US$89 a year. Tax included.
+
+> Your plan renews each month or each year until you cancel. Cancel any time on
+> your dashboard.
+
+Under its button:
+
+> Your first payment is refunded in full if you ask within 14 days of it. The
+> refund covers the first payment only, not renewals.
+
+Its two points are "Study blocks with no weekly allowance." and "The full exam
+day and a report when it is over." The page's folds include "Renewal and
+cancelling" and "A full refund of your first payment within 14 days". The fold
+about a further year after not passing is not shown for this offer.
+
+### The Terms, "Paid plans"
+
+Under "Monthly and annual plans" the Terms state the two prices; that the plan
+renews automatically, with the first payment taken at purchase and the same
+amount charged each month or each year after that until the buyer cancels; the
+currency paragraph; that the Cancel renewal button on the dashboard stops every
+future charge and keeps the time already paid for, and that a buyer who cannot
+sign in can write in to have it cancelled; what happens when a renewal payment
+does not go through; and the refund:
+
+> We refund your first payment in full if you ask within 14 days of it, by
+> writing to [the contact address]. The refund applies to the first payment
+> only. A renewal payment is not refunded unless the law requires it.
+
+A payment refunded in full or disputed ends the access it bought and cancels
+the plan. No new plan starts automatically.
+
+The two earlier purchases follow, each under its own heading ("Earlier
+purchase: one payment", "Earlier purchase: monthly payments with a last
+payment"), for anyone who bought that way. The further year after not passing
+is stated only under "Both earlier purchases", and ends: "This applies to those
+two earlier purchases only."
+
+### Privacy
+
+One sentence is added where the policy lists the payment references FirstPass
+keeps:
+
+> For a monthly or annual plan, the references are to that plan, to each of its
+> payments, to whether a payment was refunded or disputed, and to when the plan
+> renews or ends.
+
+### The dashboard
+
+For an account that can buy, the prompt reads "Full access gives you study
+blocks with no weekly allowance, and the full exam day and its report."
+followed by the price sentence above. After paying, the plan shows, for a monthly plan,
+"Your monthly plan renews on [date] at US$9, and each month after that until
+you cancel. Cancel renewal before then and you are not charged again.", with a
+"Cancel renewal" button. Pressing it asks: "Cancel renewal? You are not charged
+again. You keep full access to the end of the time you have paid for, and your
+saved reports." After cancelling: "Your renewal is cancelled. You will not be
+charged again." When a renewal has not been paid: "Your renewal payment did not
+go through, so your plan has not renewed. Choose Manage payment to check your
+card. If you have paid since, check your payment status."
+
+### What decides which wording is shown
+
+The plans page, the Terms, the privacy policy, the about page, `llms.txt` and
+the structured data show this wording whenever the switch offers the renewing
+plans and a paid plan is on sale or being serviced. The purchase screen and the
+dashboard follow the account: one with a capped monthly purchase under way
+keeps the monthly screen and its v3 agreement. Before any paid plan is on sale
+the switch changes neither legal page.
+
+`LEGAL.effective` has to be set to the day the switch is turned on, in the same
+deployment, since the Terms and the privacy policy change that day.
+
+**Deploy order.** Like the one-payment version, this version needs **no
+recovery-worker redeploy**: a renewing plan has its own table, creates no cap
+job, and is never seen by the worker or the purchase-health gate. The order
+that does matter is in [BILLING.md](BILLING.md#deploy-order-1).
+
+Evidence for this version: unit tests hold the on-screen wording to the version
+for both plans, the figures to `lib/site/legal.ts`, and the pages with the
+switch off or half set to the earlier wording
+(`test/unit/renewing-screens.test.mjs`). No screen has been seen in a browser,
+and no sandbox or live purchase has been run with it.
+
 ## Remaining evidence, separately scoped
 
 - An initial EUR payment and app stop passed on source `45c7f4c`, verifying
