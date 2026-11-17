@@ -10169,6 +10169,2287 @@
           "page": 262
         }
       ]
+    },
+    {
+      "id": "q323",
+      "status": "approved",
+      "questionHash": "62fa77f6d5e32c2825f758950f04cb46f6474ab1ac22223660a9e3981dddbc76",
+      "text": "Nodules over both Achilles tendons and a corneal ring in a 34-year-old man with a myocardial infarction, a father who died of one at the age of 42 years, and a serum total cholesterol concentration of 412 mg/dL indicate familial hypercholesterolemia, which is caused by absent or defective LDL receptors.\n\nWhy D is correct: Cells take LDL out of the blood by receptor-mediated endocytosis, with apolipoprotein B-100 on the particle binding the LDL receptor. When that receptor is absent or defective, LDL and the cholesterol it carries build up in the blood; atherosclerosis is accelerated, and cholesterol collects in tendons, most typically the Achilles, and at the edge of the cornea while the patient is still young. The disorder is autosomal dominant, which fits this patient's father, and in its pure form it raises LDL and cholesterol but not triglycerides, as in this patient, whose triglyceride concentration of 110 mg/dL is not increased.\n\nWhy A is not correct: Apolipoprotein C-II is the cofactor that lipoprotein lipase needs in order to break down triglycerides. Its deficiency causes hyperchylomicronemia, in which triglycerides are increased and the usual problems are eruptive xanthomas and pancreatitis, with no added risk of atherosclerosis; this patient's triglyceride concentration of 110 mg/dL is not increased, his xanthomas are in tendons, and he has had a myocardial infarction at 34 years.\n\nWhy B is not correct: Apolipoprotein E mediates the uptake of lipoprotein remnants, and a defect in it causes dysbetalipoproteinemia. That disorder does cause premature atherosclerosis, but the remnants that accumulate raise triglycerides, and its xanthomas are tuberoeruptive and palmar; this patient's triglyceride concentration of 110 mg/dL is not increased, and his xanthomas are over the Achilles tendons.\n\nWhy C is not correct: Lipoprotein lipase hydrolyzes the triglycerides that chylomicrons and VLDL carry in the blood. Its deficiency causes hyperchylomicronemia, with increased triglycerides, pancreatitis and eruptive xanthomas, and it does not raise the risk of atherosclerosis; this patient has a triglyceride concentration that is not increased, tendon xanthomas and a myocardial infarction.\n\nWhy E is not correct: A mutation in the gene for microsomal triglyceride transfer protein causes abetalipoproteinemia, in which chylomicrons, VLDL and LDL are missing from the blood. It presents in infancy with fat malabsorption and poor growth, and with no LDL it cannot explain a serum total cholesterol concentration of 412 mg/dL.",
+      "parts": {
+        "point": "Nodules over both Achilles tendons and a corneal ring in a 34-year-old man with a myocardial infarction, a father who died of one at the age of 42 years, and a serum total cholesterol concentration of 412 mg/dL indicate familial hypercholesterolemia, which is caused by absent or defective LDL receptors.",
+        "right": "Cells take LDL out of the blood by receptor-mediated endocytosis, with apolipoprotein B-100 on the particle binding the LDL receptor. When that receptor is absent or defective, LDL and the cholesterol it carries build up in the blood; atherosclerosis is accelerated, and cholesterol collects in tendons, most typically the Achilles, and at the edge of the cornea while the patient is still young. The disorder is autosomal dominant, which fits this patient's father, and in its pure form it raises LDL and cholesterol but not triglycerides, as in this patient, whose triglyceride concentration of 110 mg/dL is not increased.",
+        "wrong": {
+          "A": "Apolipoprotein C-II is the cofactor that lipoprotein lipase needs in order to break down triglycerides. Its deficiency causes hyperchylomicronemia, in which triglycerides are increased and the usual problems are eruptive xanthomas and pancreatitis, with no added risk of atherosclerosis; this patient's triglyceride concentration of 110 mg/dL is not increased, his xanthomas are in tendons, and he has had a myocardial infarction at 34 years.",
+          "B": "Apolipoprotein E mediates the uptake of lipoprotein remnants, and a defect in it causes dysbetalipoproteinemia. That disorder does cause premature atherosclerosis, but the remnants that accumulate raise triglycerides, and its xanthomas are tuberoeruptive and palmar; this patient's triglyceride concentration of 110 mg/dL is not increased, and his xanthomas are over the Achilles tendons.",
+          "C": "Lipoprotein lipase hydrolyzes the triglycerides that chylomicrons and VLDL carry in the blood. Its deficiency causes hyperchylomicronemia, with increased triglycerides, pancreatitis and eruptive xanthomas, and it does not raise the risk of atherosclerosis; this patient has a triglyceride concentration that is not increased, tendon xanthomas and a myocardial infarction.",
+          "E": "A mutation in the gene for microsomal triglyceride transfer protein causes abetalipoproteinemia, in which chylomicrons, VLDL and LDL are missing from the blood. It presents in infancy with fat malabsorption and poor growth, and with no LDL it cannot explain a serum total cholesterol concentration of 412 mg/dL."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Tendon xanthomas, especially of the Achilles tendon, are associated with familial hypercholesterolemia.",
+          "page": 303
+        },
+        {
+          "part": "point",
+          "statement": "Corneal arcus is a lipid deposit in the cornea that appears earlier in life when cholesterol is high.",
+          "page": 303,
+          "note": "The stem's gray-white ring at the corneal margin is read as a corneal arcus; the page does not describe its color or position."
+        },
+        {
+          "part": "point",
+          "statement": "Familial hypercholesterolemia (type II) is caused by absent or defective LDL receptors and brings accelerated atherosclerosis with early myocardial infarction.",
+          "page": 92
+        },
+        {
+          "part": "point",
+          "statement": "ST-segment elevation on the ECG is a change of myocardial infarction (STEMI).",
+          "page": 309
+        },
+        {
+          "part": "right",
+          "statement": "LDL is taken up by target cells through receptor-mediated endocytosis.",
+          "page": 92
+        },
+        {
+          "part": "right",
+          "statement": "Apolipoprotein B-100 binds the LDL receptor.",
+          "page": 91
+        },
+        {
+          "part": "right",
+          "statement": "With absent or defective LDL receptors, LDL and cholesterol are increased in the blood, with accelerated atherosclerosis, tendon (Achilles) xanthomas and corneal arcus.",
+          "page": 92
+        },
+        {
+          "part": "right",
+          "statement": "Familial hypercholesterolemia is autosomal dominant.",
+          "page": 92
+        },
+        {
+          "part": "right",
+          "statement": "Type IIa raises LDL and cholesterol only; triglycerides are not listed as increased.",
+          "page": 92,
+          "note": "The table lists LDL and cholesterol for type IIa and adds VLDL for type IIb; it does not say in words that triglycerides are normal."
+        },
+        {
+          "part": "right",
+          "statement": "A serum triglyceride concentration of 110 mg/dL is not increased.",
+          "page": null,
+          "note": "not found in First Aid; searched: triglycerides reference range, laboratory values page (it gives a recommended total cholesterol below 200 mg/dL but no triglyceride range)"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Apolipoprotein C-II is the cofactor for lipoprotein lipase.",
+          "page": 91
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Apolipoprotein C-II deficiency causes type I hyperchylomicronemia: increased chylomicrons and triglycerides, pancreatitis, eruptive xanthomas, no increased risk of atherosclerosis.",
+          "page": 92
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A serum triglyceride concentration of 110 mg/dL is not increased.",
+          "page": null,
+          "note": "not found in First Aid; searched: triglycerides reference range, laboratory values page"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Apolipoprotein E mediates remnant uptake.",
+          "page": 91
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Defective apolipoprotein E causes type III dysbetalipoproteinemia: increased chylomicron and VLDL remnants and triglycerides, premature atherosclerosis, tuberoeruptive and palmar xanthomas.",
+          "page": 92
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A serum triglyceride concentration of 110 mg/dL is not increased.",
+          "page": null,
+          "note": "not found in First Aid; searched: triglycerides reference range, laboratory values page"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lipoprotein lipase degrades triglycerides in circulating chylomicrons and VLDL.",
+          "page": 91
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lipoprotein lipase deficiency causes type I hyperchylomicronemia: increased triglycerides, pancreatitis, eruptive xanthomas, no increased risk of atherosclerosis.",
+          "page": 92
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A serum triglyceride concentration of 110 mg/dL is not increased.",
+          "page": null,
+          "note": "not found in First Aid; searched: triglycerides reference range, laboratory values page"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Abetalipoproteinemia is caused by a mutation in the gene for microsomal transfer protein; chylomicrons, VLDL and LDL are absent; affected infants have severe fat malabsorption and failure to thrive.",
+          "page": 92,
+          "note": "The page calls the protein microsomal transfer protein (MTP); the option's fuller name, microsomal triglyceride transfer protein, is not printed there."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "LDL carries much of the blood's cholesterol, so its absence cannot give a high total cholesterol.",
+          "page": 92,
+          "note": "The page says LDL and HDL carry the most cholesterol; that serum cholesterol is low in abetalipoproteinemia is an inference, not stated."
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "status": "approved",
+      "questionHash": "946733d067998990e2d637dc0400375319f1e924d1b6d17865f01223a25c755d",
+      "text": "Respiratory distress one hour after birth in a newborn delivered at 29 weeks' gestation, with low lung volumes on chest x-ray, indicates neonatal respiratory distress syndrome, which results from too little surfactant. Surfactant is secreted by type II pneumocytes.\n\nWhy E is correct: Type II pneumocytes are the cuboidal cells of the alveolar wall that store surfactant in lamellar bodies and secrete it. Surfactant lowers the surface tension of the alveoli, which keeps them from collapsing and makes the lung more compliant. Its production starts at about 20 weeks of gestation but does not reach mature amounts until about 35 weeks, so a newborn delivered at 29 weeks has too little. His alveoli collapse, which accounts for the low lung volumes, the retractions, and the low oxygen saturation.\n\nWhy A is not correct: Alveolar macrophages are the resident phagocytes of the air spaces; they clear inhaled particles and microbes and signal to other immune cells. Surfactant is not one of their products, so a lack of what they make would not explain low lung volumes and respiratory distress one hour after birth at 29 weeks' gestation.\n\nWhy B is not correct: Ciliated columnar cells line the airways from the bronchi to the start of the terminal bronchioles and sweep mucus and trapped particles toward the throat. They do not make surfactant, and poor clearance of mucus would not explain low lung volumes and respiratory distress one hour after birth at 29 weeks' gestation.\n\nWhy C is not correct: Club cells lie in the bronchioles, where they break down toxins and act as reserve cells that renew the bronchiolar lining. They do secrete a surfactant-like material, but the surfactant that keeps the alveoli open, and that is lacking in a newborn delivered at 29 weeks' gestation, comes from type II pneumocytes in the alveoli.\n\nWhy D is not correct: Type I pneumocytes are thin squamous cells that cover nearly all of the alveolar surface and form the lining across which gas is exchanged. They do not secrete surfactant; that is done by the cuboidal type II pneumocytes.",
+      "parts": {
+        "point": "Respiratory distress one hour after birth in a newborn delivered at 29 weeks' gestation, with low lung volumes on chest x-ray, indicates neonatal respiratory distress syndrome, which results from too little surfactant. Surfactant is secreted by type II pneumocytes.",
+        "right": "Type II pneumocytes are the cuboidal cells of the alveolar wall that store surfactant in lamellar bodies and secrete it. Surfactant lowers the surface tension of the alveoli, which keeps them from collapsing and makes the lung more compliant. Its production starts at about 20 weeks of gestation but does not reach mature amounts until about 35 weeks, so a newborn delivered at 29 weeks has too little. His alveoli collapse, which accounts for the low lung volumes, the retractions, and the low oxygen saturation.",
+        "wrong": {
+          "A": "Alveolar macrophages are the resident phagocytes of the air spaces; they clear inhaled particles and microbes and signal to other immune cells. Surfactant is not one of their products, so a lack of what they make would not explain low lung volumes and respiratory distress one hour after birth at 29 weeks' gestation.",
+          "B": "Ciliated columnar cells line the airways from the bronchi to the start of the terminal bronchioles and sweep mucus and trapped particles toward the throat. They do not make surfactant, and poor clearance of mucus would not explain low lung volumes and respiratory distress one hour after birth at 29 weeks' gestation.",
+          "C": "Club cells lie in the bronchioles, where they break down toxins and act as reserve cells that renew the bronchiolar lining. They do secrete a surfactant-like material, but the surfactant that keeps the alveoli open, and that is lacking in a newborn delivered at 29 weeks' gestation, comes from type II pneumocytes in the alveoli.",
+          "D": "Type I pneumocytes are thin squamous cells that cover nearly all of the alveolar surface and form the lining across which gas is exchanged. They do not secrete surfactant; that is done by the cuboidal type II pneumocytes."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Neonatal respiratory distress syndrome is caused by surfactant deficiency.",
+          "page": 679
+        },
+        {
+          "part": "point",
+          "statement": "Prematurity is a risk factor for neonatal respiratory distress syndrome.",
+          "page": 679
+        },
+        {
+          "part": "point",
+          "statement": "Surfactant is secreted by type II pneumocytes.",
+          "page": 679
+        },
+        {
+          "part": "right",
+          "statement": "Type II pneumocytes are cuboidal alveolar cells that secrete surfactant from lamellar bodies.",
+          "page": 679
+        },
+        {
+          "part": "right",
+          "statement": "Surfactant lowers alveolar surface tension, reduces alveolar collapse and increases compliance.",
+          "page": 679
+        },
+        {
+          "part": "right",
+          "statement": "Surfactant synthesis begins at about 20 weeks of gestation and reaches mature amounts at about 35 weeks.",
+          "page": 679
+        },
+        {
+          "part": "right",
+          "statement": "In surfactant deficiency, higher surface tension leads to alveolar collapse.",
+          "page": 679
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alveolar macrophages phagocytose foreign material and release cytokines and alveolar proteases.",
+          "page": 679
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alveolar macrophages do not produce surfactant.",
+          "page": 679,
+          "note": "negative statement: the page gives surfactant secretion to type II pneumocytes and lists only phagocytosis and release of cytokines and proteases for macrophages; it does not say in words that macrophages make no surfactant"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Ciliated columnar cells make up the epithelium of the bronchi, extend to the beginning of the terminal bronchioles, and clear mucus and debris from the lungs.",
+          "page": 680
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Ciliated columnar cells do not make surfactant.",
+          "page": 679,
+          "note": "negative statement: First Aid 2026 p. 679 gives surfactant secretion to type II pneumocytes; First Aid 2026 p. 680 lists only clearance of mucus and debris for the ciliated cells"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Club cells are located in bronchioles, degrade toxins, act as stem cells for bronchiolar epithelium, and secrete a surfactant-like component.",
+          "page": 679
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The surfactant whose deficiency causes neonatal respiratory distress syndrome is the alveolar surfactant secreted by type II pneumocytes.",
+          "page": 679
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Type I pneumocytes are squamous, cover 97% of the alveolar surface, and thinly line the alveoli for gas exchange.",
+          "page": 679,
+          "note": "the text says 'nearly all' where the page gives 97%"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Type I pneumocytes do not secrete surfactant; type II pneumocytes (cuboidal) do.",
+          "page": 679,
+          "note": "the page assigns surfactant secretion to type II pneumocytes; it does not say in words that type I cells make none"
+        },
+        {
+          "part": "right",
+          "statement": "Alveolar collapse accounts for low lung volumes, retractions and a low oxygen saturation.",
+          "page": null,
+          "note": "not stated in First Aid as a chain; general physiology applied to the stem"
+        }
+      ]
+    },
+    {
+      "id": "q625",
+      "status": "approved",
+      "questionHash": "18f75a3a21b606428f79dc5faf7a710913f32a1f6749f78986048c3105fc6864",
+      "text": "Recurrent hematuria of glomerular origin in a boy with sensorineural hearing loss, a conical deformity of the anterior lens, and a maternal uncle who needed dialysis and wears hearing aids indicates Alport syndrome. The defect is in type IV collagen, and the glomerular basement membrane is irregularly thickened and split.\n\nWhy C is correct: Type IV collagen is the collagen of basement membranes, including those of the glomerulus, the cochlea, and the lens, so one abnormal collagen accounts for this boy's hematuria, hearing loss, and lens deformity. The disorder is most often X-linked, which fits an affected boy whose mother's brother has kidney failure and hearing loss. Dysmorphic erythrocytes show that the blood comes from the glomerulus, and immunofluorescence in this disorder usually shows no immune deposits. On electron microscopy the basement membrane varies in thickness and its dense central layer, the lamina densa, is split lengthwise into strands, a pattern called basket-weave.\n\nWhy A is not correct: Effacement of podocyte foot processes is the electron microscopic finding of minimal change disease and focal segmental glomerulosclerosis, which present as nephrotic syndrome with heavy proteinuria and edema. This boy has hematuria with dysmorphic erythrocytes, only 1+ protein, and no swelling of his face or legs, and his hearing loss and lens deformity point to a collagen defect of the basement membrane.\n\nWhy B is not correct: Mesangial electron-dense deposits are the immune complexes of IgA nephropathy. That disorder does cause hematuria at the time of a respiratory infection, as in this boy, but it does not account for his sensorineural hearing loss, the conical lenses, or the uncle with kidney failure and hearing loss, which together indicate an inherited defect of type IV collagen.\n\nWhy D is not correct: Subendothelial electron-dense deposits are immune complexes found in membranoproliferative glomerulonephritis and in the diffuse proliferative glomerulonephritis that often accompanies lupus. This boy's hearing loss, lens deformity, and affected maternal uncle indicate a hereditary disorder in which the basement membrane collagen itself is abnormal and immunofluorescence is usually negative.\n\nWhy E is not correct: Subepithelial humps are the immune complex deposits of infection-related glomerulonephritis, which in children appears about 2 to 4 weeks after a streptococcal infection of the throat or skin and lowers serum complement. This boy's hematuria began 1 or 2 days after each cold, this is his third episode in a year, and his C3 concentration is within the reference range; his hearing loss and lens deformity are also unexplained by that disorder.",
+      "parts": {
+        "point": "Recurrent hematuria of glomerular origin in a boy with sensorineural hearing loss, a conical deformity of the anterior lens, and a maternal uncle who needed dialysis and wears hearing aids indicates Alport syndrome. The defect is in type IV collagen, and the glomerular basement membrane is irregularly thickened and split.",
+        "right": "Type IV collagen is the collagen of basement membranes, including those of the glomerulus, the cochlea, and the lens, so one abnormal collagen accounts for this boy's hematuria, hearing loss, and lens deformity. The disorder is most often X-linked, which fits an affected boy whose mother's brother has kidney failure and hearing loss. Dysmorphic erythrocytes show that the blood comes from the glomerulus, and immunofluorescence in this disorder usually shows no immune deposits. On electron microscopy the basement membrane varies in thickness and its dense central layer, the lamina densa, is split lengthwise into strands, a pattern called basket-weave.",
+        "wrong": {
+          "A": "Effacement of podocyte foot processes is the electron microscopic finding of minimal change disease and focal segmental glomerulosclerosis, which present as nephrotic syndrome with heavy proteinuria and edema. This boy has hematuria with dysmorphic erythrocytes, only 1+ protein, and no swelling of his face or legs, and his hearing loss and lens deformity point to a collagen defect of the basement membrane.",
+          "B": "Mesangial electron-dense deposits are the immune complexes of IgA nephropathy. That disorder does cause hematuria at the time of a respiratory infection, as in this boy, but it does not account for his sensorineural hearing loss, the conical lenses, or the uncle with kidney failure and hearing loss, which together indicate an inherited defect of type IV collagen.",
+          "D": "Subendothelial electron-dense deposits are immune complexes found in membranoproliferative glomerulonephritis and in the diffuse proliferative glomerulonephritis that often accompanies lupus. This boy's hearing loss, lens deformity, and affected maternal uncle indicate a hereditary disorder in which the basement membrane collagen itself is abnormal and immunofluorescence is usually negative.",
+          "E": "Subepithelial humps are the immune complex deposits of infection-related glomerulonephritis, which in children appears about 2 to 4 weeks after a streptococcal infection of the throat or skin and lowers serum complement. This boy's hematuria began 1 or 2 days after each cold, this is his third episode in a year, and his C3 concentration is within the reference range; his hearing loss and lens deformity are also unexplained by that disorder."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Alport syndrome combines glomerulonephritis, sensorineural hearing loss, and eye abnormalities such as anterior lenticonus.",
+          "page": 615
+        },
+        {
+          "part": "point",
+          "statement": "Alport syndrome is caused by a type IV collagen mutation that alters the glomerular basement membrane, which shows irregular thickening and splitting.",
+          "page": 615
+        },
+        {
+          "part": "right",
+          "statement": "Type IV collagen is the collagen of basement membranes, including the glomerulus, cochlea, and lens, and is defective in Alport syndrome.",
+          "page": 48
+        },
+        {
+          "part": "right",
+          "statement": "Alport syndrome is most often X-linked.",
+          "page": 615,
+          "note": "The page says mostly X-linked dominant; the draft says only X-linked."
+        },
+        {
+          "part": "right",
+          "statement": "Dysmorphic erythrocytes in the urine result from damage to the glomerular basement membrane, that is, a glomerular source of bleeding.",
+          "page": 613
+        },
+        {
+          "part": "right",
+          "statement": "Immunofluorescence in Alport syndrome is usually negative.",
+          "page": 615,
+          "note": "The page says initially negative, nonspecific staining, usually stays negative."
+        },
+        {
+          "part": "right",
+          "statement": "Electron microscopy in Alport syndrome shows irregular thickening and longitudinal splitting of the glomerular basement membrane, a basket-weave appearance.",
+          "page": 615
+        },
+        {
+          "part": "right",
+          "statement": "The lamina densa is the dense central layer of the glomerular basement membrane, and it is this layer that splits in Alport syndrome.",
+          "page": null,
+          "note": "not found in First Aid; searched: lamina densa, lamina, Alport, basement membrane. First Aid 2026 p. 615 speaks of splitting of the GBM and does not use the option's term."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Effacement of podocyte foot processes is the electron microscopic finding of minimal change disease and focal segmental glomerulosclerosis.",
+          "page": 616
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Minimal change disease and focal segmental glomerulosclerosis are causes of nephrotic syndrome, which presents with massive proteinuria and edema.",
+          "page": 613
+        },
+        {
+          "part": "wrong.B",
+          "statement": "IgA nephropathy shows mesangial immune complex deposits containing IgA on electron microscopy and immunofluorescence.",
+          "page": 614
+        },
+        {
+          "part": "wrong.B",
+          "statement": "IgA nephropathy occurs at the same time as respiratory or gastrointestinal infections.",
+          "page": 614
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Subendothelial immune complex deposits are seen in membranoproliferative glomerulonephritis.",
+          "page": 615
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Diffuse proliferative glomerulonephritis is often due to lupus and shows subendothelial immune complexes on electron microscopy.",
+          "page": 614
+        },
+        {
+          "part": "wrong.D",
+          "statement": "In Alport syndrome the basement membrane collagen is abnormal and immunofluorescence is usually negative.",
+          "page": 615
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Infection-related glomerulonephritis shows subepithelial immune complex humps on electron microscopy.",
+          "page": 614
+        },
+        {
+          "part": "wrong.E",
+          "statement": "In children infection-related glomerulonephritis is seen about 2 to 4 weeks after group A streptococcal pharyngitis or skin infection and consumes complement.",
+          "page": 614
+        }
+      ]
+    },
+    {
+      "id": "q117",
+      "status": "approved",
+      "questionHash": "d3849cb9d2910753f6e6dbc9f48bfacceefc13c00aad1077e07184e389dc76a8",
+      "text": "This patient says he knows he should quit but enjoys smoking and depends on it to get through the workday: he accepts that there is a problem and is ambivalent about changing, which is the contemplation stage of change. The fitting response is an open-ended question that lets him state his own reasons for quitting.\n\nWhy E is correct: Asking what might be better for him if he stopped smoking is an open-ended question that hands the reasoning to the patient. Motivational interviewing is a way of counseling that helps a patient settle mixed feelings about a behavior; it does not wait for a commitment and is meant for someone who, like this man, sees a reason to change but is not ready to, and nicotine dependence is one of its uses. One of its methods is to have the patient consider why he might want to change, and with an ambivalent patient the useful conversation is about what he would gain by changing and what continuing costs him.\n\nWhy A is not correct: Asking whether he understands that smoking is the leading preventable cause of death is a closed question that restates a risk. Explaining risk is a strategy for a patient who does not accept that there is a problem; this patient has already said he knows he should quit, and a yes-or-no question gives him no room to voice his own reasons.\n\nWhy B is not correct: Asking him to set a quit date before he leaves presses a plan on a patient who has not decided to quit. Planning belongs to a later stage, when the patient is committed to changing, and goals proposed by the physician should follow the patient's readiness; this patient still says he enjoys smoking and that it gets him through the workday.\n\nWhy C is not correct: Offering to show him what his lungs will look like in 10 years tries to frighten him into quitting. It supplies the physician's argument in place of the patient's own, and this patient already accepts that he should quit; what an ambivalent patient is asked to do is examine his own reasons for wanting to change.\n\nWhy D is not correct: Putting the subject off until his blood pressure is controlled sets aside what the patient has just said. He has just said that he knows he should quit, which is an opening for counseling about change, and this response neither acknowledges his statement nor asks him anything about it.",
+      "parts": {
+        "point": "This patient says he knows he should quit but enjoys smoking and depends on it to get through the workday: he accepts that there is a problem and is ambivalent about changing, which is the contemplation stage of change. The fitting response is an open-ended question that lets him state his own reasons for quitting.",
+        "right": "Asking what might be better for him if he stopped smoking is an open-ended question that hands the reasoning to the patient. Motivational interviewing is a way of counseling that helps a patient settle mixed feelings about a behavior; it does not wait for a commitment and is meant for someone who, like this man, sees a reason to change but is not ready to, and nicotine dependence is one of its uses. One of its methods is to have the patient consider why he might want to change, and with an ambivalent patient the useful conversation is about what he would gain by changing and what continuing costs him.",
+        "wrong": {
+          "A": "Asking whether he understands that smoking is the leading preventable cause of death is a closed question that restates a risk. Explaining risk is a strategy for a patient who does not accept that there is a problem; this patient has already said he knows he should quit, and a yes-or-no question gives him no room to voice his own reasons.",
+          "B": "Asking him to set a quit date before he leaves presses a plan on a patient who has not decided to quit. Planning belongs to a later stage, when the patient is committed to changing, and goals proposed by the physician should follow the patient's readiness; this patient still says he enjoys smoking and that it gets him through the workday.",
+          "C": "Offering to show him what his lungs will look like in 10 years tries to frighten him into quitting. It supplies the physician's argument in place of the patient's own, and this patient already accepts that he should quit; what an ambivalent patient is asked to do is examine his own reasons for wanting to change.",
+          "D": "Putting the subject off until his blood pressure is controlled sets aside what the patient has just said. He has just said that he knows he should quit, which is an opening for counseling about change, and this response neither acknowledges his statement nor asks him anything about it."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A patient who acknowledges a problem but is ambivalent about changing is in the contemplation stage of the transtheoretical model of change.",
+          "page": 586
+        },
+        {
+          "part": "point",
+          "statement": "Appropriate responses to patients are open-ended and patient-centered.",
+          "page": 274
+        },
+        {
+          "part": "right",
+          "statement": "Motivational interviewing is a counseling technique that helps patients resolve ambivalence about change.",
+          "page": 272
+        },
+        {
+          "part": "right",
+          "statement": "Motivational interviewing is helpful when the patient has some desire to change and does not require that the patient be committed to changing.",
+          "page": 272
+        },
+        {
+          "part": "right",
+          "statement": "Nicotine dependence is one of the conditions for which motivational interviewing is useful.",
+          "page": 272
+        },
+        {
+          "part": "right",
+          "statement": "Motivational interviewing may involve asking patients to examine why they might want to change a behavior.",
+          "page": 272
+        },
+        {
+          "part": "right",
+          "statement": "For a patient who is ambivalent (contemplation stage), the strategy is to discuss the benefits of changing and the drawbacks of keeping the current behavior.",
+          "page": 586,
+          "note": "The same table on First Aid 2026 p. 586 prints the words 'employ motivational interviewing' in the row for the preparation stage, not the contemplation row; the draft rests the answer on the contemplation row's strategy and on the description of motivational interviewing on First Aid 2026 p. 272 (helps resolve ambivalence, does not require commitment)."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Explaining risks is the motivational strategy listed for precontemplation, the stage in which the patient denies the problem and its consequences.",
+          "page": 586
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Appropriate responses create open-ended dialogue (so a closed, yes-or-no question is a poorer choice).",
+          "page": 274,
+          "note": "The page says responses should be open-ended; that a closed question is therefore poorer is the draft's inference."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Being committed to and planning for a behavior change defines the preparation stage, which comes after contemplation.",
+          "page": 586
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Assessing the patient's readiness for change guides the goals a physician suggests.",
+          "page": 272
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Motivational interviewing may involve asking the patient to examine why he might want to change.",
+          "page": 272
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Appropriate responses are patient-centered and empathetic.",
+          "page": 274,
+          "note": "That a frightening demonstration is not patient-centered is the draft's characterization of the option; First Aid does not discuss scare tactics (searched: fear, scare, confront, motivational)."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Motivational interviewing is helpful when the patient has some desire to change.",
+          "page": 272
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Appropriate responses acknowledge what the patient says and open a dialogue with open-ended questions.",
+          "page": 274,
+          "note": "the page says to acknowledge obstacles, validate emotions and create open-ended dialogue; acknowledging what the patient says in general is an application of that"
+        }
+      ]
+    },
+    {
+      "id": "q429",
+      "status": "approved",
+      "questionHash": "7206b13698d756e70950f430bb078b51bdb0dcbc83981c93f8705c9bc349490e",
+      "text": "A purulent urethral discharge after intercourse with a new partner, with paired cocci inside neutrophils on the smear, is gonorrhea. It is treated with ceftriaxone, a β-lactam drug that inhibits the transpeptidases that cross-link peptidoglycan in the bacterial cell wall.\n\nWhy E is correct: The smear shows many neutrophils, several of which hold numerous small paired cocci in their cytoplasm. This is the appearance of Neisseria gonorrhoeae, a gram-negative diplococcus that is often found within neutrophils and that causes urethritis with a purulent discharge. The treatment is a single intramuscular dose of ceftriaxone, a third-generation cephalosporin; like the penicillins, cephalosporins are β-lactams that act on penicillin-binding proteins, which are the transpeptidases that cross-link peptidoglycan, and so stop cell wall synthesis.\n\nWhy A is not correct: Inhibition of dihydrofolate reductase is the mechanism of trimethoprim, which is combined with sulfamethoxazole for infections such as urinary tract infections. Burning with urination could suggest a urinary tract infection, but the purulent urethral discharge and the paired cocci inside neutrophils identify gonorrhea, which is treated with ceftriaxone, an inhibitor of cell wall synthesis.\n\nWhy B is not correct: Inhibition of DNA gyrase is the mechanism of the fluoroquinolones, such as ciprofloxacin, whose uses include infections of the urinary tract caused by gram-negative rods. The organism on this smear is a diplococcus within neutrophils, Neisseria gonorrhoeae, and the treatment for gonorrhea is ceftriaxone, which acts on the cell wall.\n\nWhy C is not correct: The tetracyclines and the aminoglycosides inhibit protein synthesis at the 30S ribosomal subunit. Doxycycline, a tetracycline, is added to the treatment of gonorrhea when chlamydial coinfection has not been excluded, but it is aimed at Chlamydia; the organism shown is the gonococcus, for which the drug is ceftriaxone.\n\nWhy D is not correct: Macrolides such as azithromycin inhibit protein synthesis at the 50S ribosomal subunit and are used for chlamydial sexually transmitted infection. Chlamydia can cause urethritis too, but the paired cocci within neutrophils on this smear are Neisseria gonorrhoeae, and the drug for that organism is ceftriaxone, which inhibits cell wall synthesis.",
+      "parts": {
+        "point": "A purulent urethral discharge after intercourse with a new partner, with paired cocci inside neutrophils on the smear, is gonorrhea. It is treated with ceftriaxone, a β-lactam drug that inhibits the transpeptidases that cross-link peptidoglycan in the bacterial cell wall.",
+        "right": "The smear shows many neutrophils, several of which hold numerous small paired cocci in their cytoplasm. This is the appearance of Neisseria gonorrhoeae, a gram-negative diplococcus that is often found within neutrophils and that causes urethritis with a purulent discharge. The treatment is a single intramuscular dose of ceftriaxone, a third-generation cephalosporin; like the penicillins, cephalosporins are β-lactams that act on penicillin-binding proteins, which are the transpeptidases that cross-link peptidoglycan, and so stop cell wall synthesis.",
+        "wrong": {
+          "A": "Inhibition of dihydrofolate reductase is the mechanism of trimethoprim, which is combined with sulfamethoxazole for infections such as urinary tract infections. Burning with urination could suggest a urinary tract infection, but the purulent urethral discharge and the paired cocci inside neutrophils identify gonorrhea, which is treated with ceftriaxone, an inhibitor of cell wall synthesis.",
+          "B": "Inhibition of DNA gyrase is the mechanism of the fluoroquinolones, such as ciprofloxacin, whose uses include infections of the urinary tract caused by gram-negative rods. The organism on this smear is a diplococcus within neutrophils, Neisseria gonorrhoeae, and the treatment for gonorrhea is ceftriaxone, which acts on the cell wall.",
+          "C": "The tetracyclines and the aminoglycosides inhibit protein synthesis at the 30S ribosomal subunit. Doxycycline, a tetracycline, is added to the treatment of gonorrhea when chlamydial coinfection has not been excluded, but it is aimed at Chlamydia; the organism shown is the gonococcus, for which the drug is ceftriaxone.",
+          "D": "Macrolides such as azithromycin inhibit protein synthesis at the 50S ribosomal subunit and are used for chlamydial sexually transmitted infection. Chlamydia can cause urethritis too, but the paired cocci within neutrophils on this smear are Neisseria gonorrhoeae, and the drug for that organism is ceftriaxone, which inhibits cell wall synthesis."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Gonorrhea causes urethritis with a creamy purulent discharge and is a sexually transmitted infection caused by Neisseria gonorrhoeae.",
+          "page": 179
+        },
+        {
+          "part": "point",
+          "statement": "Neisseria are gram-negative diplococci; N gonorrhoeae is often intracellular, within neutrophils.",
+          "page": 140
+        },
+        {
+          "part": "point",
+          "statement": "Gonorrhea is treated with ceftriaxone.",
+          "page": 140
+        },
+        {
+          "part": "point",
+          "statement": "Cephalosporins are β-lactam drugs that inhibit cell wall synthesis.",
+          "page": 185
+        },
+        {
+          "part": "point",
+          "statement": "β-lactams bind penicillin-binding proteins (transpeptidases) and block transpeptidase cross-linking of peptidoglycan; cephalosporins are grouped under peptidoglycan cross-linking.",
+          "page": 183,
+          "note": "The text states the mechanism under penicillin; the placement of cephalosporins under peptidoglycan cross-linking is carried by the figure on this page."
+        },
+        {
+          "part": "right",
+          "statement": "Neisseria gonorrhoeae is a gram-negative diplococcus often found within neutrophils.",
+          "page": 140
+        },
+        {
+          "part": "right",
+          "statement": "Gonorrhea causes urethritis with purulent discharge.",
+          "page": 179
+        },
+        {
+          "part": "right",
+          "statement": "Treatment of gonorrhea is a single intramuscular dose of ceftriaxone.",
+          "page": 140
+        },
+        {
+          "part": "right",
+          "statement": "Ceftriaxone is a third-generation cephalosporin used for gonorrhea; cephalosporins are β-lactams that inhibit cell wall synthesis, and their targets are penicillin-binding proteins (transpeptidases).",
+          "page": 185,
+          "note": "The page names penicillin-binding proteins (transpeptidases) for cephalosporins in the resistance row, not the mechanism row."
+        },
+        {
+          "part": "right",
+          "statement": "Penicillin-binding proteins are transpeptidases that cross-link peptidoglycan; β-lactams block this.",
+          "page": 183,
+          "note": "the mechanism is stated on this page for penicillin G and V, the prototype β-lactams; applying it to the class is a generalisation"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Trimethoprim inhibits bacterial dihydrofolate reductase and is used with sulfamethoxazole, including for urinary tract infections.",
+          "page": 190
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Gonorrhea is treated with ceftriaxone.",
+          "page": 140
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fluoroquinolones such as ciprofloxacin inhibit DNA gyrase (topoisomerase II) and are used for gram-negative rods of the urinary and gastrointestinal tracts.",
+          "page": 191
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Gonorrhea is treated with ceftriaxone.",
+          "page": 140,
+          "note": "First Aid does not discuss fluoroquinolone resistance in gonococci; the entry rests only on ceftriaxone being the listed treatment."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Aminoglycosides and tetracyclines are the 30S inhibitors.",
+          "page": 187
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Doxycycline is a tetracycline; tetracyclines are very effective against Chlamydia.",
+          "page": 188
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Doxycycline is added to ceftriaxone for gonorrhea if chlamydial coinfection is not excluded.",
+          "page": 140
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Macrolides (azithromycin and others) bind the 50S subunit and are used for chlamydial sexually transmitted infections.",
+          "page": 189
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Chlamydia causes urethritis.",
+          "page": 179
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Gonorrhea is treated with ceftriaxone.",
+          "page": 140
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Burning with urination is a symptom of urinary tract infection.",
+          "page": null,
+          "note": "a clinical commonplace; not checked against a page of First Aid"
+        }
+      ]
+    },
+    {
+      "id": "q515",
+      "status": "approved",
+      "questionHash": "f94903872d13342ae0f71a566d21240dff3a61fd78902d9befb5a84a33e5a918",
+      "text": "A weak stream, difficulty starting urination, and nocturia with a smooth, symmetrically enlarged prostate indicate benign prostatic hyperplasia. Relief within ten days points to a drug that relaxes smooth muscle and not one that shrinks the gland; light-headedness on standing and, above all, little or no semen at orgasm point to blockade of α1-adrenergic receptors.\n\nWhy D is correct: Smooth muscle in the prostate and bladder neck contracts through α1-adrenergic receptors, and its tone adds to the obstruction caused by the enlarged gland. Blocking these receptors relaxes that muscle and lets urine flow more easily without any change in the size of the prostate, which is why the stream improved so soon. These drugs also act, to a degree that varies by drug, on α1 receptors in blood vessels, so blood pressure can fall on standing. Blockade also weakens the contractions of the vas deferens and seminal vesicles that deliver semen to the urethra and leaves the bladder neck open, so what semen is delivered can pass back into the bladder; that explains why little or no semen comes out at orgasm.\n\nWhy A is not correct: A drug that activates gonadotropin-releasing hormone receptors, such as leuprolide, given continuously first stimulates and then suppresses pituitary release of LH and FSH, which lowers testosterone. It is used for conditions such as prostate cancer and does not relax smooth muscle, so it would not account for a stronger stream within ten days or for light-headedness on standing quickly.\n\nWhy B is not correct: Activation of β3-adrenergic receptors, as with mirabegron, relaxes the detrusor so that the bladder holds more urine; it is used for urinary urgency and overactive bladder. This patient's weak stream and difficulty starting urination come from obstruction of the urethra by the enlarged prostate, which a more relaxed detrusor does not relieve.\n\nWhy C is not correct: Blockade of muscarinic receptors, as with oxybutynin, relaxes the detrusor and is used for urgency incontinence. In a man with an enlarged prostate, muscarinic blockade can bring on urinary retention, so this mechanism would be expected to weaken his stream, not strengthen it.\n\nWhy E is not correct: Inhibition of 5α-reductase, as with finasteride, reduces the conversion of testosterone to dihydrotestosterone; it is a treatment for benign prostatic hyperplasia and can cause sexual dysfunction. It works by slowly shrinking the gland, which takes months, so it does not explain a stronger stream ten days after the drug was started. Finasteride can reduce the volume of semen, but it would not do so within ten days, and it is not expected to cause light-headedness on standing.\n\nWhy F is not correct: Inhibition of phosphodiesterase type 5 raises cGMP and relaxes smooth muscle, and tadalafil is used for benign prostatic hyperplasia, so this mechanism could explain a stronger stream. It can also lower blood pressure, mainly when taken with nitrates, and this patient takes no other medications. What it does not explain is the loss of semen at orgasm: phosphodiesterase type 5 inhibitors leave emission and closure of the bladder neck intact, whereas both depend on α1-adrenergic tone.",
+      "parts": {
+        "point": "A weak stream, difficulty starting urination, and nocturia with a smooth, symmetrically enlarged prostate indicate benign prostatic hyperplasia. Relief within ten days points to a drug that relaxes smooth muscle and not one that shrinks the gland; light-headedness on standing and, above all, little or no semen at orgasm point to blockade of α1-adrenergic receptors.",
+        "right": "Smooth muscle in the prostate and bladder neck contracts through α1-adrenergic receptors, and its tone adds to the obstruction caused by the enlarged gland. Blocking these receptors relaxes that muscle and lets urine flow more easily without any change in the size of the prostate, which is why the stream improved so soon. These drugs also act, to a degree that varies by drug, on α1 receptors in blood vessels, so blood pressure can fall on standing. Blockade also weakens the contractions of the vas deferens and seminal vesicles that deliver semen to the urethra and leaves the bladder neck open, so what semen is delivered can pass back into the bladder; that explains why little or no semen comes out at orgasm.",
+        "wrong": {
+          "A": "A drug that activates gonadotropin-releasing hormone receptors, such as leuprolide, given continuously first stimulates and then suppresses pituitary release of LH and FSH, which lowers testosterone. It is used for conditions such as prostate cancer and does not relax smooth muscle, so it would not account for a stronger stream within ten days or for light-headedness on standing quickly.",
+          "B": "Activation of β3-adrenergic receptors, as with mirabegron, relaxes the detrusor so that the bladder holds more urine; it is used for urinary urgency and overactive bladder. This patient's weak stream and difficulty starting urination come from obstruction of the urethra by the enlarged prostate, which a more relaxed detrusor does not relieve.",
+          "C": "Blockade of muscarinic receptors, as with oxybutynin, relaxes the detrusor and is used for urgency incontinence. In a man with an enlarged prostate, muscarinic blockade can bring on urinary retention, so this mechanism would be expected to weaken his stream, not strengthen it.",
+          "E": "Inhibition of 5α-reductase, as with finasteride, reduces the conversion of testosterone to dihydrotestosterone; it is a treatment for benign prostatic hyperplasia and can cause sexual dysfunction. It works by slowly shrinking the gland, which takes months, so it does not explain a stronger stream ten days after the drug was started. Finasteride can reduce the volume of semen, but it would not do so within ten days, and it is not expected to cause light-headedness on standing.",
+          "F": "Inhibition of phosphodiesterase type 5 raises cGMP and relaxes smooth muscle, and tadalafil is used for benign prostatic hyperplasia, so this mechanism could explain a stronger stream. It can also lower blood pressure, mainly when taken with nitrates, and this patient takes no other medications. What it does not explain is the loss of semen at orgasm: phosphodiesterase type 5 inhibitors leave emission and closure of the bladder neck intact, whereas both depend on α1-adrenergic tone."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Benign prostatic hyperplasia often presents with nocturia and difficulty starting and stopping the urine stream, with a smooth, firm enlarged prostate.",
+          "page": 672,
+          "note": "the page describes the enlargement as smooth, elastic, firm and nodular; the stem's prostate has no nodules. A weak stream is not named on the page"
+        },
+        {
+          "part": "point",
+          "statement": "α1-Antagonists are a treatment for benign prostatic hyperplasia.",
+          "page": 672
+        },
+        {
+          "part": "point",
+          "statement": "α1-Selective blockers cause orthostatic hypotension and dizziness.",
+          "page": 243
+        },
+        {
+          "part": "point",
+          "statement": "α1-Blockers improve urinary symptoms within days.",
+          "page": null,
+          "note": "not found in First Aid; searched: tamsulosin, terazosin, α1-antagonists, benign prostatic hyperplasia. The book gives no time to effect"
+        },
+        {
+          "part": "point",
+          "statement": "α1-Blockers can reduce or abolish the ejaculate (retrograde ejaculation or failure of emission).",
+          "page": null,
+          "note": "not found in First Aid; searched: ejaculat, retrograde, emission, tamsulosin. First Aid 2026 p. 645 says only that emission is sympathetic (hypogastric nerve)"
+        },
+        {
+          "part": "right",
+          "statement": "α1-Receptors on visceral smooth muscle cause contraction.",
+          "page": 236
+        },
+        {
+          "part": "right",
+          "statement": "α1-Antagonists relax smooth muscle of the bladder neck and prostate and reduce urinary obstruction.",
+          "page": 236
+        },
+        {
+          "part": "right",
+          "statement": "An α1-antagonist lowers prostatic smooth muscle tone and increases urine flow.",
+          "page": 676
+        },
+        {
+          "part": "right",
+          "statement": "α1-Blockers act without changing the size of the prostate, which is why relief is early.",
+          "page": null,
+          "note": "not found in First Aid; searched: tamsulosin, terazosin, benign prostatic hyperplasia. The book gives the mechanism as smooth muscle relaxation but says nothing about gland size or speed"
+        },
+        {
+          "part": "right",
+          "statement": "α1-Receptors on vascular smooth muscle cause vasoconstriction.",
+          "page": 236
+        },
+        {
+          "part": "right",
+          "statement": "α1-Blockers cause orthostatic hypotension.",
+          "page": 243
+        },
+        {
+          "part": "right",
+          "statement": "The bladder neck normally closes during ejaculation, and α1 blockade relaxes it and the smooth muscle that moves semen into the urethra, reducing the ejaculate.",
+          "page": null,
+          "note": "not found in First Aid; searched: ejaculat, retrograde, emission, bladder neck. First Aid 2026 p. 645 gives emission as sympathetic and First Aid 2026 p. 236 gives bladder neck relaxation with α1-antagonists; the link to reduced ejaculate is not in the book"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Leuprolide is a GnRH analog; used continuously it acts first as an agonist and then lowers FSH, LH and testosterone by downregulating pituitary GnRH receptors.",
+          "page": 673
+        },
+        {
+          "part": "wrong.A",
+          "statement": "GnRH analogs are used for prostate cancer.",
+          "page": 673
+        },
+        {
+          "part": "wrong.A",
+          "statement": "GnRH analogs do not relax smooth muscle and do not cause orthostatic light-headedness.",
+          "page": null,
+          "note": "negative statement, not stated in First Aid; First Aid 2026 p. 673 lists their adverse effects and orthostatic hypotension is not among them, and First Aid 2026 p. 672 does not list them among treatments for benign prostatic hyperplasia"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Mirabegron stimulates β3 receptors, relaxes the detrusor and increases bladder capacity.",
+          "page": 236
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Mirabegron is used for urinary urgency, incontinence or overactive bladder.",
+          "page": 241
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In benign prostatic hyperplasia the enlarged gland compresses the urethra.",
+          "page": 672
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Oxybutynin blocks muscarinic (M3) receptors, relaxes the detrusor and is used for urgency incontinence.",
+          "page": 236
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Muscarinic blockade can cause urinary retention in men with prostatic hyperplasia.",
+          "page": 240,
+          "note": "the page states this as an adverse effect of atropine, a muscarinic antagonist"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Finasteride inhibits 5α-reductase, reducing conversion of testosterone to DHT; it is used for benign prostatic hyperplasia and can cause sexual dysfunction.",
+          "page": 676
+        },
+        {
+          "part": "wrong.E",
+          "statement": "5α-Reductase inhibitors work by slowly shrinking the prostate over months.",
+          "page": null,
+          "note": "not found in First Aid; searched: finasteride, 5α-reductase, benign prostatic hyperplasia. The book gives the mechanism and use but no time course and does not say the gland shrinks"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Finasteride does not cause orthostatic light-headedness.",
+          "page": null,
+          "note": "negative statement, not stated in First Aid; First Aid 2026 p. 676 lists only gynecomastia and sexual dysfunction as its adverse effects"
+        },
+        {
+          "part": "wrong.F",
+          "statement": "PDE-5 inhibitors reduce hydrolysis of cGMP, raising cGMP and relaxing smooth muscle.",
+          "page": 245
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Tadalafil is used for benign prostatic hyperplasia.",
+          "page": 245
+        },
+        {
+          "part": "wrong.F",
+          "statement": "PDE-5 inhibitors do not reduce the ejaculate; reduced ejaculate reflects α1 blockade.",
+          "page": null,
+          "note": "not found in First Aid; searched: ejaculat, retrograde, tadalafil, PDE-5. First Aid 2026 p. 245 lists the adverse effects of PDE-5 inhibitors and an ejaculatory change is not among them"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Finasteride can reduce the volume of semen, but not within ten days.",
+          "page": null,
+          "note": "not found in First Aid, which lists sexual dysfunction for finasteride without detail"
+        },
+        {
+          "part": "wrong.F",
+          "statement": "PDE-5 inhibitors can cause hypotension when taken with nitrates.",
+          "page": 245
+        }
+      ]
+    },
+    {
+      "id": "q445",
+      "status": "approved",
+      "questionHash": "75e97f3b3fa4e400a871f88d9675153a9d52d743d76217e64216d130b1afb036",
+      "text": "An infant with thrush, pneumonia, persistent diarrhea, poor weight gain, no thymic shadow, and decreased T lymphocytes, B lymphocytes, and natural killer cells has severe combined immunodeficiency. Loss of all three cell types, with a sister who died of infection in infancy, points to adenosine deaminase deficiency, in which deoxyadenosine nucleotides accumulate and lymphocytes are lost.\n\nWhy A is correct: Adenosine deaminase breaks down adenosine and deoxyadenosine. When it is deficient, dATP rises and inhibits ribonucleotide reductase, the cell runs short of the precursors needed to make DNA, and lymphocyte numbers fall. Because the defect is metabolic and is not confined to one receptor or one cell line, T lymphocytes, B lymphocytes, and natural killer cells are all decreased, as in this patient. The disorder is autosomal recessive, so a sister can be affected as well as a brother, and flaring of the anterior rib ends is a skeletal change described in this form of the disease.\n\nWhy B is not correct: Defective signaling through the common γ chain, a subunit of the interleukin-2 receptor, is the most common cause of severe combined immunodeficiency and would explain this infant's infections and absent thymic shadow. It is X-linked recessive, so it would not be expected to affect a sister, and B lymphocytes are usually present in normal numbers in that form, whereas this patient's B lymphocytes are decreased. Natural killer cells are decreased in that form too, so they do not separate the two; the decreased B lymphocytes and the affected sister do.\n\nWhy C is not correct: Failure of V(D)J recombination, as with a RAG mutation, is a cause of severe combined immunodeficiency in which T and B lymphocytes cannot assemble their antigen receptors and are lost. Natural killer cells belong to innate immunity and do not depend on this rearrangement, so their number would not be expected to fall, whereas this patient's natural killer cells are decreased.\n\nWhy D is not correct: Lack of MHC class II expression, bare lymphocyte syndrome type II, decreases CD4+ T lymphocytes and impairs the function of antigen-presenting cells and B cells, and it can produce infections like those of severe combined immunodeficiency. It does not explain this patient's flow cytometry, because the defect is a loss of CD4+ helper cells with poorly functioning B cells, not decreased numbers of T lymphocytes, B lymphocytes, and natural killer cells together.\n\nWhy E is not correct: A mutation of Bruton tyrosine kinase blocks B-cell maturation and causes X-linked agammaglobulinemia, in which tonsils and lymph nodes are absent or scanty, as in this boy. That disorder is confined to B cells and typically brings bacterial infections after 6 months of age, when maternal IgG has declined; this infant has had thrush since the age of 6 weeks, no thymic shadow, and decreased T lymphocytes and natural killer cells.",
+      "parts": {
+        "point": "An infant with thrush, pneumonia, persistent diarrhea, poor weight gain, no thymic shadow, and decreased T lymphocytes, B lymphocytes, and natural killer cells has severe combined immunodeficiency. Loss of all three cell types, with a sister who died of infection in infancy, points to adenosine deaminase deficiency, in which deoxyadenosine nucleotides accumulate and lymphocytes are lost.",
+        "right": "Adenosine deaminase breaks down adenosine and deoxyadenosine. When it is deficient, dATP rises and inhibits ribonucleotide reductase, the cell runs short of the precursors needed to make DNA, and lymphocyte numbers fall. Because the defect is metabolic and is not confined to one receptor or one cell line, T lymphocytes, B lymphocytes, and natural killer cells are all decreased, as in this patient. The disorder is autosomal recessive, so a sister can be affected as well as a brother, and flaring of the anterior rib ends is a skeletal change described in this form of the disease.",
+        "wrong": {
+          "B": "Defective signaling through the common γ chain, a subunit of the interleukin-2 receptor, is the most common cause of severe combined immunodeficiency and would explain this infant's infections and absent thymic shadow. It is X-linked recessive, so it would not be expected to affect a sister, and B lymphocytes are usually present in normal numbers in that form, whereas this patient's B lymphocytes are decreased. Natural killer cells are decreased in that form too, so they do not separate the two; the decreased B lymphocytes and the affected sister do.",
+          "C": "Failure of V(D)J recombination, as with a RAG mutation, is a cause of severe combined immunodeficiency in which T and B lymphocytes cannot assemble their antigen receptors and are lost. Natural killer cells belong to innate immunity and do not depend on this rearrangement, so their number would not be expected to fall, whereas this patient's natural killer cells are decreased.",
+          "D": "Lack of MHC class II expression, bare lymphocyte syndrome type II, decreases CD4+ T lymphocytes and impairs the function of antigen-presenting cells and B cells, and it can produce infections like those of severe combined immunodeficiency. It does not explain this patient's flow cytometry, because the defect is a loss of CD4+ helper cells with poorly functioning B cells, not decreased numbers of T lymphocytes, B lymphocytes, and natural killer cells together.",
+          "E": "A mutation of Bruton tyrosine kinase blocks B-cell maturation and causes X-linked agammaglobulinemia, in which tonsils and lymph nodes are absent or scanty, as in this boy. That disorder is confined to B cells and typically brings bacterial infections after 6 months of age, when maternal IgG has declined; this infant has had thrush since the age of 6 weeks, no thymic shadow, and decreased T lymphocytes and natural killer cells."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Severe combined immunodeficiency presents with failure to thrive, chronic diarrhea, thrush, and recurrent infections, with an absent thymic shadow and absent T cells.",
+          "page": 115
+        },
+        {
+          "part": "point",
+          "statement": "Adenosine deaminase deficiency is an autosomal recessive cause of severe combined immunodeficiency.",
+          "page": 115
+        },
+        {
+          "part": "point",
+          "statement": "A decrease in T lymphocytes, B lymphocytes, and natural killer cells together is the pattern of adenosine deaminase deficiency among the forms of severe combined immunodeficiency.",
+          "page": null,
+          "note": "not found in First Aid; searched: adenosine deaminase, severe combined, natural killer. First Aid 2026 p. 35 says only that lymphocytes decrease and does not break the forms down by cell type."
+        },
+        {
+          "part": "right",
+          "statement": "Adenosine deaminase is required to degrade adenosine and deoxyadenosine; its deficiency raises dATP, which lowers ribonucleotide reductase activity, DNA precursors, and lymphocyte numbers.",
+          "page": 35
+        },
+        {
+          "part": "right",
+          "statement": "In adenosine deaminase deficiency T lymphocytes, B lymphocytes, and natural killer cells are all decreased.",
+          "page": 35,
+          "note": "The page says lymphocytes decrease without naming the subsets; that all three lines fall is not stated in the book."
+        },
+        {
+          "part": "right",
+          "statement": "Adenosine deaminase deficiency is autosomal recessive.",
+          "page": 35
+        },
+        {
+          "part": "right",
+          "statement": "Flaring of the anterior rib ends (costochondral junction abnormality) is a skeletal change described in adenosine deaminase deficiency.",
+          "page": null,
+          "note": "not found in First Aid; searched: rib, costochondral, adenosine deaminase, severe combined."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A defective IL-2 receptor gamma chain is the most common cause of severe combined immunodeficiency and is X-linked recessive.",
+          "page": 115,
+          "note": "The book calls it the IL-2R gamma chain; the option's term, common γ chain, is not used in the book."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Severe combined immunodeficiency shows an absent thymic shadow on chest x-ray.",
+          "page": 115
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In the γ-chain form of severe combined immunodeficiency B lymphocytes are usually present in normal numbers.",
+          "page": null,
+          "note": "not found in First Aid; searched: gamma chain, IL-2R, severe combined, natural killer."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A RAG mutation causes a V(D)J recombination defect and is one of the causes of severe combined immunodeficiency.",
+          "page": 115
+        },
+        {
+          "part": "wrong.C",
+          "statement": "V(D)J recombination generates receptor variation in the adaptive lymphocytes (T and B cells), whereas innate immunity, which includes natural killer cells, is germline encoded.",
+          "page": 97
+        },
+        {
+          "part": "wrong.C",
+          "statement": "In severe combined immunodeficiency from failed V(D)J recombination, T and B lymphocytes are lost and natural killer cell numbers are preserved.",
+          "page": null,
+          "note": "not found in First Aid as a stated phenotype; searched: RAG, VDJ, natural killer. It is inferred from the germline-encoded receptors of innate cells on First Aid 2026 p. 97."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Bare lymphocyte syndrome type II is a lack of MHC class II that decreases CD4+ T cells, impairs antigen-presenting cell and B-cell function, and gives SCID-like infections.",
+          "page": 98
+        },
+        {
+          "part": "wrong.D",
+          "statement": "In bare lymphocyte syndrome type II the numbers of B lymphocytes and natural killer cells are not decreased.",
+          "page": null,
+          "note": "not found in First Aid; First Aid 2026 p. 98 lists decreased CD4+ T cells, dysfunction of antigen-presenting cells and B cells, and decreased Ig, and gives no B-cell or natural killer cell counts."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A defect in BTK, a tyrosine kinase gene, prevents B-cell maturation and causes X-linked agammaglobulinemia, with absent or scanty lymph nodes and tonsils.",
+          "page": 114
+        },
+        {
+          "part": "wrong.E",
+          "statement": "X-linked agammaglobulinemia brings recurrent bacterial infections after 6 months of age, when maternal IgG has declined.",
+          "page": 114
+        },
+        {
+          "part": "wrong.E",
+          "statement": "X-linked agammaglobulinemia is confined to B cells; T lymphocytes are not decreased.",
+          "page": 114,
+          "note": "The page lists it under B-cell disorders with absent B cells; it does not state in words that T cells are spared."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Natural killer cells are decreased in the γ-chain form of severe combined immunodeficiency.",
+          "page": null,
+          "note": "not found in First Aid, which does not break severe combined immunodeficiency down by cell type"
+        }
+      ]
+    },
+    {
+      "id": "q533",
+      "status": "approved",
+      "questionHash": "195e833249a716b1dcb307f0597b721c6794e25b707fed4ad63b02ef106bfa9f",
+      "text": "Recurrent unwanted thoughts that the patient herself finds excessive and upsetting, answered by repetitive washing that takes about 3 hours each day and relieves her distress only briefly, are obsessions and compulsions. Together they indicate obsessive-compulsive disorder.\n\nWhy C is correct: Her thoughts that germs on her hands will make her family ill are intrusive, recur many times each day and distress her, which makes them obsessions. The handwashing 40 to 60 times daily and the fixed sequence of steps in the shower are compulsions: repeated, time-consuming acts that ease the distress only briefly. She regards the thoughts as excessive, so they run against her own beliefs (egodystonic), which is characteristic of this disorder.\n\nWhy A is not correct: Generalized anxiety disorder is excessive worry spread across many areas of everyday life on most days for at least 6 months, with accompanying symptoms such as poor sleep, muscle tension and trouble concentrating. A 6-month history could fit, but the worry described here is a single intrusive theme, germs on her hands, and it drives hours of ritual washing, which generalized anxiety disorder does not account for.\n\nWhy B is not correct: In illness anxiety disorder the patient is preoccupied with the idea that she has or will get a serious disease, typically with few or no bodily symptoms, and reassurance after medical evaluation often does not settle it. This patient's thoughts are about germs on her hands making her family ill, not about a serious illness of her own, and they are bound to washing rituals that take about 3 hours each day.\n\nWhy D is not correct: Obsessive-compulsive personality disorder is a pervasive pattern of perfectionism and a need for order and control that the person regards as in keeping with her own beliefs (egosyntonic). The fixed sequence of this patient's showers may suggest a concern with order, but she finds her thoughts excessive and upsetting, and her problem is intrusive thoughts with washing rituals, not a general style of perfectionism.\n\nWhy E is not correct: In a specific phobia a particular object or situation, present or expected, provokes severe fear that persists for 6 months or longer, and the person often knows the fear is out of proportion. Her insight fits and a 6-month history could, but her distress comes from recurrent intrusive thoughts and is handled by hours of repetitive washing; obsessions and compulsions are the defining features of obsessive-compulsive disorder, not of a phobia.",
+      "parts": {
+        "point": "Recurrent unwanted thoughts that the patient herself finds excessive and upsetting, answered by repetitive washing that takes about 3 hours each day and relieves her distress only briefly, are obsessions and compulsions. Together they indicate obsessive-compulsive disorder.",
+        "right": "Her thoughts that germs on her hands will make her family ill are intrusive, recur many times each day and distress her, which makes them obsessions. The handwashing 40 to 60 times daily and the fixed sequence of steps in the shower are compulsions: repeated, time-consuming acts that ease the distress only briefly. She regards the thoughts as excessive, so they run against her own beliefs (egodystonic), which is characteristic of this disorder.",
+        "wrong": {
+          "A": "Generalized anxiety disorder is excessive worry spread across many areas of everyday life on most days for at least 6 months, with accompanying symptoms such as poor sleep, muscle tension and trouble concentrating. A 6-month history could fit, but the worry described here is a single intrusive theme, germs on her hands, and it drives hours of ritual washing, which generalized anxiety disorder does not account for.",
+          "B": "In illness anxiety disorder the patient is preoccupied with the idea that she has or will get a serious disease, typically with few or no bodily symptoms, and reassurance after medical evaluation often does not settle it. This patient's thoughts are about germs on her hands making her family ill, not about a serious illness of her own, and they are bound to washing rituals that take about 3 hours each day.",
+          "D": "Obsessive-compulsive personality disorder is a pervasive pattern of perfectionism and a need for order and control that the person regards as in keeping with her own beliefs (egosyntonic). The fixed sequence of this patient's showers may suggest a concern with order, but she finds her thoughts excessive and upsetting, and her problem is intrusive thoughts with washing rituals, not a general style of perfectionism.",
+          "E": "In a specific phobia a particular object or situation, present or expected, provokes severe fear that persists for 6 months or longer, and the person often knows the fear is out of proportion. Her insight fits and a 6-month history could, but her distress comes from recurrent intrusive thoughts and is handled by hours of repetitive washing; obsessions and compulsions are the defining features of obsessive-compulsive disorder, not of a phobia."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Obsessive-compulsive disorder consists of obsessions (recurring intrusive thoughts that can cause severe distress) and/or compulsions (repetitive, often time-consuming actions that may relieve distress).",
+          "page": 580
+        },
+        {
+          "part": "right",
+          "statement": "Obsessions are recurring intrusive thoughts or sensations that can cause severe distress.",
+          "page": 580
+        },
+        {
+          "part": "right",
+          "statement": "Compulsions are repetitive, often time-consuming actions that may relieve distress.",
+          "page": 580
+        },
+        {
+          "part": "right",
+          "statement": "Obsessive-compulsive disorder is egodystonic: the behavior is inconsistent with the person's own beliefs and attitudes.",
+          "page": 580
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Generalized anxiety disorder is excessive anxiety and worry about different aspects of daily life on most days for at least 6 months, associated with symptoms that include sleep disturbance, muscle tension and difficulty concentrating.",
+          "page": 580
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Ritual washing is not part of generalized anxiety disorder.",
+          "page": 580,
+          "note": "The page's description of generalized anxiety disorder lists no compulsions; the exclusion is the draft's reading of that description, not a sentence on the page."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Illness anxiety disorder is preoccupation with acquiring or having a serious illness, often despite medical evaluation and reassurance, with minimal to no somatic symptoms.",
+          "page": 583
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Obsessive-compulsive personality disorder is preoccupation with order, perfectionism and control and is egosyntonic (behavior consistent with the person's own beliefs and attitudes), in contrast with obsessive-compulsive disorder.",
+          "page": 582
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Personality disorders are pervasive patterns of behavior.",
+          "page": 582
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A phobia is severe fear or anxiety, persisting at least 6 months, due to the presence or anticipation of a specific object or situation; the person often recognizes that the fear is excessive.",
+          "page": 580
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Obsessions and compulsions define obsessive-compulsive disorder.",
+          "page": 580
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The option's term 'specific phobia' appears in the book only as an example under behavioral therapy; the definition is given under the heading 'Phobias'.",
+          "page": 590,
+          "note": "First Aid 2026 p. 590 names specific phobia (systematic desensitization); the definition used is the general one for phobias on First Aid 2026 p. 580."
+        }
+      ]
+    },
+    {
+      "id": "q414",
+      "status": "approved",
+      "questionHash": "ae37963d1dc7ce179282c3557c2f5f858c2caf5823a9a5771453cf9911df7dc4",
+      "text": "Greasy, foul-smelling stools with bloating and flatus after drinking untreated stream water, and pear-shaped flagellated organisms with paired nuclei in the stool, indicate giardiasis. Metronidazole treats it by forming free radicals that damage DNA.\n\nWhy A is correct: This patient drank untreated stream water while backpacking and has fatty, foul-smelling stools without blood, bloating and flatus, which is how infection with Giardia lamblia presents after its cysts are swallowed in water. The organisms in the photomicrograph are pear-shaped, each with two nuclei side by side and several trailing flagella; these are Giardia trophozoites. Metronidazole is one of the drugs used for giardiasis, and it works by being converted inside the organism into reactive free radicals that injure its DNA.\n\nWhy B is not correct: Increased permeability of the parasite tegument to calcium is the action of praziquantel. Praziquantel is used against helminths, the flukes and tapeworms; the organisms in this patient's stool are flagellated protozoa, Giardia lamblia, which are treated with metronidazole.\n\nWhy C is not correct: Inhibition of dihydrofolate reductase is the action of trimethoprim and pyrimethamine. Trimethoprim with sulfamethoxazole is used for some bacterial intestinal infections, such as Shigella and Salmonella, and pyrimethamine with sulfadiazine for toxoplasmosis, but the organisms in this patient's stool are Giardia trophozoites, and giardiasis is treated with metronidazole.\n\nWhy D is not correct: Inhibition of ergosterol synthesis is the action of the azole antifungal drugs, such as fluconazole; ergosterol is a fungal sterol. Giardia lamblia is a protozoan, and metronidazole, despite the resemblance of its name, is not one of these drugs: it acts by damaging DNA.\n\nWhy E is not correct: Inhibition of heme polymerization describes chloroquine, which kills plasmodia by keeping them from converting heme, which is toxic to them, into hemozoin. Chloroquine is a treatment for malaria, a mosquito-borne infection of the blood with cyclic fevers; this patient has not had fever, and the organisms were recovered from his stool.",
+      "parts": {
+        "point": "Greasy, foul-smelling stools with bloating and flatus after drinking untreated stream water, and pear-shaped flagellated organisms with paired nuclei in the stool, indicate giardiasis. Metronidazole treats it by forming free radicals that damage DNA.",
+        "right": "This patient drank untreated stream water while backpacking and has fatty, foul-smelling stools without blood, bloating and flatus, which is how infection with Giardia lamblia presents after its cysts are swallowed in water. The organisms in the photomicrograph are pear-shaped, each with two nuclei side by side and several trailing flagella; these are Giardia trophozoites. Metronidazole is one of the drugs used for giardiasis, and it works by being converted inside the organism into reactive free radicals that injure its DNA.",
+        "wrong": {
+          "B": "Increased permeability of the parasite tegument to calcium is the action of praziquantel. Praziquantel is used against helminths, the flukes and tapeworms; the organisms in this patient's stool are flagellated protozoa, Giardia lamblia, which are treated with metronidazole.",
+          "C": "Inhibition of dihydrofolate reductase is the action of trimethoprim and pyrimethamine. Trimethoprim with sulfamethoxazole is used for some bacterial intestinal infections, such as Shigella and Salmonella, and pyrimethamine with sulfadiazine for toxoplasmosis, but the organisms in this patient's stool are Giardia trophozoites, and giardiasis is treated with metronidazole.",
+          "D": "Inhibition of ergosterol synthesis is the action of the azole antifungal drugs, such as fluconazole; ergosterol is a fungal sterol. Giardia lamblia is a protozoan, and metronidazole, despite the resemblance of its name, is not one of these drugs: it acts by damaging DNA.",
+          "E": "Inhibition of heme polymerization describes chloroquine, which kills plasmodia by keeping them from converting heme, which is toxic to them, into hemozoin. Chloroquine is a treatment for malaria, a mosquito-borne infection of the blood with cyclic fevers; this patient has not had fever, and the organisms were recovered from his stool."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Giardiasis causes bloating, flatulence and foul-smelling, fatty, nonbloody diarrhea, is often seen in campers and hikers, and is acquired from cysts in water.",
+          "page": 152
+        },
+        {
+          "part": "point",
+          "statement": "Giardia trophozoites are found in stool.",
+          "page": 152
+        },
+        {
+          "part": "point",
+          "statement": "Giardia trophozoites are pear-shaped with two nuclei and flagella.",
+          "page": null,
+          "note": "The shape, the paired nuclei and the flagella are taken from the question's own figure. First Aid 2026 p. 152 says only that multinucleated trophozoites are found in stool and shows them in a figure; searched: Giardia, trophozoite, flagella, pear."
+        },
+        {
+          "part": "point",
+          "statement": "Metronidazole treats Giardia and forms toxic free radical metabolites that damage DNA.",
+          "page": 191
+        },
+        {
+          "part": "right",
+          "statement": "Giardia lamblia causes fatty, foul-smelling, nonbloody diarrhea with bloating and flatulence and is transmitted by cysts in water.",
+          "page": 152
+        },
+        {
+          "part": "right",
+          "statement": "Giardia trophozoites are pear-shaped with two nuclei and flagella.",
+          "page": null,
+          "note": "Taken from the question's own figure. First Aid 2026 p. 152 says only that multinucleated trophozoites are found in stool; searched: Giardia, trophozoite, flagella, pear."
+        },
+        {
+          "part": "right",
+          "statement": "Treatment of giardiasis is tinidazole, nitazoxanide or metronidazole.",
+          "page": 152
+        },
+        {
+          "part": "right",
+          "statement": "Metronidazole forms free radical metabolites inside the organism that damage DNA; it is antiprotozoal.",
+          "page": 191
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Praziquantel increases calcium permeability.",
+          "page": 196,
+          "note": "The page says only that praziquantel increases Ca2+ permeability; the word tegument is the option's and is not in First Aid."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Praziquantel is used for trematodes (flukes) and cestodes (tapeworms).",
+          "page": 157
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Giardia lamblia is a protozoan treated with metronidazole.",
+          "page": 152
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Trimethoprim inhibits dihydrofolate reductase, as does pyrimethamine; trimethoprim-sulfamethoxazole is used for Shigella and Salmonella among others.",
+          "page": 190,
+          "note": "Pyrimethamine's action on dihydrofolate reductase is carried by the figure on this page."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Pyrimethamine with sulfadiazine is used for toxoplasmosis.",
+          "page": 195
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Giardiasis is treated with metronidazole.",
+          "page": 152
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Azoles such as fluconazole inhibit fungal ergosterol synthesis and are used for mycoses.",
+          "page": 195
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Giardia lamblia is a protozoan.",
+          "page": 152
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Metronidazole acts by damaging DNA through free radicals.",
+          "page": 191
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Metronidazole is not one of the azole antifungal drugs.",
+          "page": 195,
+          "note": "Inferred from the page's list of azoles, which does not include metronidazole; the page does not say so in words."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Chloroquine blocks the detoxification of heme into hemozoin; the accumulated heme is toxic to plasmodia.",
+          "page": 195,
+          "note": "The option's term, heme polymerization, is not in First Aid; the page describes the same step as detoxification of heme into hemozoin."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Malaria is caused by Plasmodium, is transmitted by the Anopheles mosquito, causes cyclic fevers, is diagnosed on a blood smear, and is treated with chloroquine when sensitive.",
+          "page": 154
+        }
+      ]
+    },
+    {
+      "id": "q510",
+      "status": "approved",
+      "questionHash": "43d815b82ca1536442182ff3cb67327b0f1b4772a74407581f810f664550549a",
+      "text": "Ghrelin is a hormone made in the stomach that stimulates hunger. After removal of about 80% of the stomach less of it is secreted, which fits this patient's lack of hunger even before meals.\n\nWhy B is correct: Ghrelin secretion normally rises during fasting and falls after eating, and the hormone acts on the lateral hypothalamus to increase appetite. Most of the cells that make ghrelin lie in the gastric fundus, which is removed when the stomach is resected along the greater curvature. With less ghrelin reaching the hypothalamus, the patient rarely feels hungry, even before meals, when ghrelin would ordinarily be rising.\n\nWhy A is not correct: Cholecystokinin comes from I cells of the duodenum and jejunum, which this operation left in place. It is the signal that fat and protein have reached the small intestine: bile and pancreatic enzymes are delivered and the stomach empties more slowly. It also promotes satiety, so a decrease in its secretion would not reduce appetite.\n\nWhy C is not correct: Glucagon-like peptide-1 is an incretin released after meals that increases insulin secretion, and drugs that act at its receptor increase satiety and cause weight loss. Decreased secretion would therefore be expected to increase appetite and worsen glucose control, whereas this patient is less hungry and takes a lower dose of metformin.\n\nWhy D is not correct: Leptin is made by adipose tissue and acts on the ventromedial hypothalamus to signal satiety. Her leptin secretion has probably decreased as she has lost fat, but the loss of a satiety signal would increase hunger, not reduce it.\n\nWhy E is not correct: Peptide YY is released from the distal small intestine and colon after a meal and reduces appetite. Decreased secretion would leave her hungrier, and the operation did not remove the bowel that produces it.",
+      "parts": {
+        "point": "Ghrelin is a hormone made in the stomach that stimulates hunger. After removal of about 80% of the stomach less of it is secreted, which fits this patient's lack of hunger even before meals.",
+        "right": "Ghrelin secretion normally rises during fasting and falls after eating, and the hormone acts on the lateral hypothalamus to increase appetite. Most of the cells that make ghrelin lie in the gastric fundus, which is removed when the stomach is resected along the greater curvature. With less ghrelin reaching the hypothalamus, the patient rarely feels hungry, even before meals, when ghrelin would ordinarily be rising.",
+        "wrong": {
+          "A": "Cholecystokinin comes from I cells of the duodenum and jejunum, which this operation left in place. It is the signal that fat and protein have reached the small intestine: bile and pancreatic enzymes are delivered and the stomach empties more slowly. It also promotes satiety, so a decrease in its secretion would not reduce appetite.",
+          "C": "Glucagon-like peptide-1 is an incretin released after meals that increases insulin secretion, and drugs that act at its receptor increase satiety and cause weight loss. Decreased secretion would therefore be expected to increase appetite and worsen glucose control, whereas this patient is less hungry and takes a lower dose of metformin.",
+          "D": "Leptin is made by adipose tissue and acts on the ventromedial hypothalamus to signal satiety. Her leptin secretion has probably decreased as she has lost fat, but the loss of a satiety signal would increase hunger, not reduce it.",
+          "E": "Peptide YY is released from the distal small intestine and colon after a meal and reduces appetite. Decreased secretion would leave her hungrier, and the operation did not remove the bowel that produces it."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ghrelin is produced by the stomach and stimulates hunger.",
+          "page": 340
+        },
+        {
+          "part": "point",
+          "statement": "Ghrelin secretion falls after stomach-reducing surgery.",
+          "page": 378,
+          "note": "the page says ghrelin decreases after gastric bypass surgery; it does not name sleeve gastrectomy"
+        },
+        {
+          "part": "right",
+          "statement": "Ghrelin increases in the fasting state and decreases with food.",
+          "page": 378
+        },
+        {
+          "part": "right",
+          "statement": "Ghrelin acts on the lateral hypothalamus (hunger center) to increase appetite.",
+          "page": 340
+        },
+        {
+          "part": "right",
+          "statement": "The lateral nucleus of the hypothalamus drives hunger and is stimulated by ghrelin.",
+          "page": 508
+        },
+        {
+          "part": "right",
+          "statement": "Most ghrelin-producing cells are in the gastric fundus, and a sleeve gastrectomy along the greater curvature removes the fundus.",
+          "page": null,
+          "note": "not found in First Aid; searched: ghrelin, fundus, sleeve, gastrectomy, bariatric. First Aid 2026 p. 340 and First Aid 2026 p. 378 give the source only as the stomach"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cholecystokinin is secreted by I cells of the duodenum and jejunum.",
+          "page": 378
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cholecystokinin increases pancreatic secretion and gallbladder contraction and decreases gastric emptying.",
+          "page": 378
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cholecystokinin promotes satiety.",
+          "page": null,
+          "note": "not found in First Aid; searched: cholecystokinin, CCK, satiety. First Aid 2026 p. 378 lists its actions and satiety is not among them"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "GLP-1 is an incretin released after meals that increases the insulin response.",
+          "page": 338
+        },
+        {
+          "part": "wrong.C",
+          "statement": "GLP-1 receptor analogs increase insulin secretion, increase satiety and cause weight loss.",
+          "page": 359
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Leptin is a satiety hormone produced by adipose tissue that acts on the ventromedial hypothalamus to decrease appetite.",
+          "page": 340
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Leptin secretion follows the amount of adipose tissue, so it falls with loss of fat.",
+          "page": 663,
+          "note": "First Aid 2026 p. 663 gives the fall in leptin with loss of fat; First Aid 2026 p. 340 describes the hormone"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Peptide YY is released from the distal small intestine and colon after a meal and reduces appetite.",
+          "page": null,
+          "note": "not found in First Aid; searched: peptide YY, PYY. The book does not mention this hormone"
+        }
+      ]
+    },
+    {
+      "id": "q454",
+      "status": "approved",
+      "questionHash": "559ed92779dc2083a74d99756993524acc1e351768a16fbe529f56476ecdba25",
+      "text": "Adalimumab neutralizes tumor necrosis factor-α, a cytokine that granulomas need in order to form and to stay intact. This patient emigrated from the Philippines and works in a long-term care facility, both of which raise the chance of latent tuberculosis, an infection that granulomas keep contained.\n\nWhy B is correct: Adalimumab is a monoclonal antibody against tumor necrosis factor-α. In a granuloma, activated macrophages release this cytokine, which drives their change into epithelioid cells and giant cells and keeps the structure intact around organisms that have been walled off but not eliminated. When the cytokine is blocked, granulomas can break down and a contained infection such as latent tuberculosis can reactivate and spread, which is why patients are tested for latent tuberculosis before the drug is started.\n\nWhy A is not correct: The membrane attack complex is assembled from complement components C5b through C9 and lyses target cells; its deficiency leads to recurrent Neisseria infections. Adalimumab binds tumor necrosis factor-α, not a complement protein, so this step is not what the drug impairs.\n\nWhy C is not correct: Opsonization of encapsulated bacteria depends mainly on C3b and IgG coating the organism and is impaired when the spleen is absent or not functioning. Adalimumab neutralizes tumor necrosis factor-α and does not remove these opsonins; the infection for which this drug is known is reactivation of latent tuberculosis.\n\nWhy D is not correct: The oxidative burst is the production of reactive oxygen species by NADPH oxidase in neutrophils and other phagocytes, and it is the function lost in chronic granulomatous disease. Adalimumab acts on tumor necrosis factor-α, not on this enzyme, and its recognized infectious risk comes from the breakdown of granulomas.\n\nWhy E is not correct: Secretory IgA is made by plasma cells beneath mucosal surfaces, including those of the Peyer patches, crosses the epithelium as a dimer, and blocks microbes from adhering to the mucosa. Its production follows isotype switching in B cells and is not the function for which tumor necrosis factor-α is needed; the cytokine that adalimumab blocks sustains granulomas.",
+      "parts": {
+        "point": "Adalimumab neutralizes tumor necrosis factor-α, a cytokine that granulomas need in order to form and to stay intact. This patient emigrated from the Philippines and works in a long-term care facility, both of which raise the chance of latent tuberculosis, an infection that granulomas keep contained.",
+        "right": "Adalimumab is a monoclonal antibody against tumor necrosis factor-α. In a granuloma, activated macrophages release this cytokine, which drives their change into epithelioid cells and giant cells and keeps the structure intact around organisms that have been walled off but not eliminated. When the cytokine is blocked, granulomas can break down and a contained infection such as latent tuberculosis can reactivate and spread, which is why patients are tested for latent tuberculosis before the drug is started.",
+        "wrong": {
+          "A": "The membrane attack complex is assembled from complement components C5b through C9 and lyses target cells; its deficiency leads to recurrent Neisseria infections. Adalimumab binds tumor necrosis factor-α, not a complement protein, so this step is not what the drug impairs.",
+          "C": "Opsonization of encapsulated bacteria depends mainly on C3b and IgG coating the organism and is impaired when the spleen is absent or not functioning. Adalimumab neutralizes tumor necrosis factor-α and does not remove these opsonins; the infection for which this drug is known is reactivation of latent tuberculosis.",
+          "D": "The oxidative burst is the production of reactive oxygen species by NADPH oxidase in neutrophils and other phagocytes, and it is the function lost in chronic granulomatous disease. Adalimumab acts on tumor necrosis factor-α, not on this enzyme, and its recognized infectious risk comes from the breakdown of granulomas.",
+          "E": "Secretory IgA is made by plasma cells beneath mucosal surfaces, including those of the Peyer patches, crosses the epithelium as a dimer, and blocks microbes from adhering to the mucosa. Its production follows isotype switching in B cells and is not the function for which tumor necrosis factor-α is needed; the cytokine that adalimumab blocks sustains granulomas."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Adalimumab is an anti-TNF-α monoclonal antibody, and TNF is important in the formation and stabilization of granulomas.",
+          "page": 498
+        },
+        {
+          "part": "point",
+          "statement": "Origin in a country where tuberculosis is common and work in a long-term care facility are risk factors for latent tuberculosis infection.",
+          "page": null,
+          "note": "not found in First Aid; searched: latent TB, tuberculosis, Philippines, endemic, health care worker, long-term care. First Aid 2026 p. 138 lists only immunocompromise as a risk for reactivation."
+        },
+        {
+          "part": "point",
+          "statement": "Granulomas wall off a resistant stimulus such as tuberculosis without eradicating it.",
+          "page": 213
+        },
+        {
+          "part": "right",
+          "statement": "Adalimumab is a monoclonal antibody against TNF-α used in rheumatoid arthritis.",
+          "page": 498
+        },
+        {
+          "part": "right",
+          "statement": "In granulomatous inflammation activated macrophages secrete TNF, which leads to the formation of epithelioid macrophages and giant cells.",
+          "page": 213
+        },
+        {
+          "part": "right",
+          "statement": "Granulomas contain a stimulus that has not been completely eradicated.",
+          "page": 213
+        },
+        {
+          "part": "right",
+          "statement": "Anti-TNF therapy can make granulomas break down, leading to disseminated disease, and patients should be tested for latent tuberculosis before it is started.",
+          "page": 213
+        },
+        {
+          "part": "right",
+          "statement": "TNF-α inhibitors predispose to reactivation of latent tuberculosis.",
+          "page": 498
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The membrane attack complex is C5b-9, causes cytolysis, and is important against Neisseria; its deficiency gives recurrent infection.",
+          "page": 104
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adalimumab's target is TNF-α, not a complement protein.",
+          "page": 498,
+          "note": "The page gives the drug's target as TNF-α; that it does not bind complement is the inference, not a statement on the page."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "C3b and IgG are the two main opsonins in defense against bacteria.",
+          "page": 104
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Splenic dysfunction or absence lowers C3b opsonization and raises susceptibility to encapsulated organisms.",
+          "page": 96,
+          "note": "The arrows in this passage did not extract; the sequence (splenic dysfunction, less IgM, less complement activation, less C3b opsonization, more susceptibility) is read from the order of the text."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The infection associated with TNF-α inhibitors is reactivation of latent tuberculosis; the drug does not act on C3b or IgG.",
+          "page": 498,
+          "note": "The page lists predisposition to infection, including reactivation of latent TB; that opsonins are unaffected is the inference from the drug's target."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The oxidative (respiratory) burst is activation of the phagocyte NADPH oxidase complex, in neutrophils and monocytes, with release of reactive oxygen species.",
+          "page": 107
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Chronic granulomatous disease is a defect of NADPH oxidase with a decreased respiratory burst in neutrophils.",
+          "page": 115
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Adalimumab's target is TNF-α, and its infectious risk is tied to the role of TNF in granulomas.",
+          "page": 498
+        },
+        {
+          "part": "wrong.E",
+          "statement": "IgA is produced in the gastrointestinal tract, for example by Peyer patches, is a dimer when secreted, and prevents attachment of bacteria and viruses to mucous membranes.",
+          "page": 103
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Plasma cells that secrete IgA arise from B cells by isotype switching.",
+          "page": 103
+        },
+        {
+          "part": "wrong.E",
+          "statement": "TNF-α is not required for production of secretory IgA.",
+          "page": null,
+          "note": "not stated in First Aid; it is a negative inferred from the drug's target on First Aid 2026 p. 498 and the account of IgA on First Aid 2026 p. 103, neither of which links TNF-α to IgA."
+        }
+      ]
+    },
+    {
+      "id": "q153",
+      "status": "approved",
+      "questionHash": "3b7b19c77b06e0ef3919a3ad7bd8c8a3f16f52bb3d330eac5ee7e53f0e956329",
+      "text": "An arm that hangs adducted and internally rotated with the elbow extended and the forearm pronated, after a delivery complicated by shoulder dystocia, is the posture of an upper trunk (C5-C6) brachial plexus injury, Erb palsy. The intact grasp shows that the lower trunk, which supplies the intrinsic muscles of the hand, is spared.\n\nWhy E is correct: In a newborn the upper trunk, which carries the C5 and C6 roots, is stretched or torn when the neck is pulled to the side during delivery, as can happen when the shoulders are difficult to deliver. Loss of the deltoid and supraspinatus removes abduction, so the arm hangs at the side; loss of the infraspinatus removes external rotation, so the arm turns inward; loss of the biceps removes elbow flexion and supination, so the elbow is extended and the forearm pronated. The Moro reflex requires the infant to abduct and extend the arms, which the right arm cannot do, whereas the grasp reflex, a curling of the fingers, is intact because the muscles that close the hand are supplied through the lower roots (C8-T1), which this injury spares. A birth weight above 4000 g, for which maternal diabetes is a risk factor, raises the risk of shoulder dystocia and trauma at birth.\n\nWhy A is not correct: The axillary nerve supplies the deltoid, and its injury weakens abduction of the arm and flattens the contour of the shoulder. That would account for an arm that is not raised, but not for the extended elbow and pronated forearm, which reflect loss of elbow flexion and supination, functions of the biceps supplied by the musculocutaneous nerve.\n\nWhy B is not correct: The long thoracic nerve supplies the serratus anterior, and its injury lets the scapula lift away from the chest wall and prevents abduction of the arm above the horizontal. This newborn's posture reflects loss of external rotation at the shoulder and of flexion and supination by the biceps, which depend on the infraspinatus and the biceps, muscles the long thoracic nerve does not supply.\n\nWhy C is not correct: Injury to the lower trunk (C8-T1), which in a newborn follows an upward pull on the arm during delivery, paralyzes the intrinsic muscles of the hand and produces a clawed hand, sometimes with Horner syndrome when T1 is involved. This newborn's grasp reflex is intact in both hands, and the abnormal posture is at the shoulder, elbow and forearm.\n\nWhy D is not correct: The posterior cord gives rise to the axillary and radial nerves, so its injury would weaken the deltoid and the extensors of the elbow, wrist and fingers. Weak abduction would fit, but this newborn's elbow is extended and the forearm pronated, a pattern produced by loss of the biceps, which is supplied by the musculocutaneous nerve and not by a branch of the posterior cord.",
+      "parts": {
+        "point": "An arm that hangs adducted and internally rotated with the elbow extended and the forearm pronated, after a delivery complicated by shoulder dystocia, is the posture of an upper trunk (C5-C6) brachial plexus injury, Erb palsy. The intact grasp shows that the lower trunk, which supplies the intrinsic muscles of the hand, is spared.",
+        "right": "In a newborn the upper trunk, which carries the C5 and C6 roots, is stretched or torn when the neck is pulled to the side during delivery, as can happen when the shoulders are difficult to deliver. Loss of the deltoid and supraspinatus removes abduction, so the arm hangs at the side; loss of the infraspinatus removes external rotation, so the arm turns inward; loss of the biceps removes elbow flexion and supination, so the elbow is extended and the forearm pronated. The Moro reflex requires the infant to abduct and extend the arms, which the right arm cannot do, whereas the grasp reflex, a curling of the fingers, is intact because the muscles that close the hand are supplied through the lower roots (C8-T1), which this injury spares. A birth weight above 4000 g, for which maternal diabetes is a risk factor, raises the risk of shoulder dystocia and trauma at birth.",
+        "wrong": {
+          "A": "The axillary nerve supplies the deltoid, and its injury weakens abduction of the arm and flattens the contour of the shoulder. That would account for an arm that is not raised, but not for the extended elbow and pronated forearm, which reflect loss of elbow flexion and supination, functions of the biceps supplied by the musculocutaneous nerve.",
+          "B": "The long thoracic nerve supplies the serratus anterior, and its injury lets the scapula lift away from the chest wall and prevents abduction of the arm above the horizontal. This newborn's posture reflects loss of external rotation at the shoulder and of flexion and supination by the biceps, which depend on the infraspinatus and the biceps, muscles the long thoracic nerve does not supply.",
+          "C": "Injury to the lower trunk (C8-T1), which in a newborn follows an upward pull on the arm during delivery, paralyzes the intrinsic muscles of the hand and produces a clawed hand, sometimes with Horner syndrome when T1 is involved. This newborn's grasp reflex is intact in both hands, and the abnormal posture is at the shoulder, elbow and forearm.",
+          "D": "The posterior cord gives rise to the axillary and radial nerves, so its injury would weaken the deltoid and the extensors of the elbow, wrist and fingers. Weak abduction would fit, but this newborn's elbow is extended and the forearm pronated, a pattern produced by loss of the biceps, which is supplied by the musculocutaneous nerve and not by a branch of the posterior cord."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Erb palsy is a traction injury or tear of the upper trunk (C5-C6 roots); the arm hangs by the side, medially rotated, extended and pronated.",
+          "page": 452
+        },
+        {
+          "part": "point",
+          "statement": "The lower trunk (C8-T1) supplies the intrinsic muscles of the hand.",
+          "page": 452
+        },
+        {
+          "part": "right",
+          "statement": "In infants, upper trunk injury is caused by lateral traction on the neck during delivery.",
+          "page": 452
+        },
+        {
+          "part": "right",
+          "statement": "Shoulder dystocia is a setting in which the neck is pulled to the side during delivery.",
+          "page": null,
+          "note": "not found in First Aid; searched: shoulder dystocia, dystocia, brachial, Erb. First Aid 2026 p. 452 gives lateral traction on the neck during delivery as the cause in infants and First Aid 2026 p. 652 names shoulder dystocia as trauma associated with macrosomia, but neither page links the two."
+        },
+        {
+          "part": "right",
+          "statement": "Loss of the deltoid and supraspinatus removes abduction (arm hangs by the side); loss of the infraspinatus removes lateral rotation (arm medially rotated); loss of the biceps removes flexion and supination (arm extended and pronated).",
+          "page": 452
+        },
+        {
+          "part": "right",
+          "statement": "In the Moro reflex the infant abducts and extends the arms when startled and then draws them together; it is present in healthy infants.",
+          "page": 523
+        },
+        {
+          "part": "right",
+          "statement": "The palmar (grasp) reflex is curling of the fingers when the palm is stroked.",
+          "page": 523
+        },
+        {
+          "part": "right",
+          "statement": "The intrinsic hand muscles are supplied through the lower trunk (C8-T1).",
+          "page": 452,
+          "note": "The page assigns the intrinsic hand muscles to the lower trunk. That the long finger flexors used in grasping also lie outside C5-C6 is not stated on the page; searched: grasp, finger flexion, flexor digitorum."
+        },
+        {
+          "part": "right",
+          "statement": "High birth weight (macrosomia) is a birth weight above 4000 g; maternal diabetes mellitus is a risk factor; it increases the risk of maternal or fetal trauma such as shoulder dystocia.",
+          "page": 652
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Axillary nerve injury causes a flattened deltoid and loss of arm abduction at the shoulder.",
+          "page": 450
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Musculocutaneous nerve injury causes loss of forearm flexion and supination and a decreased biceps reflex.",
+          "page": 450
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A lesion of the long thoracic nerve paralyzes the serratus anterior: the scapula cannot be anchored to the thoracic cage (winged scapula) and the arm cannot be abducted above the horizontal.",
+          "page": 452
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The infraspinatus externally rotates the arm and is supplied by the suprascapular nerve.",
+          "page": 451
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Forearm flexion and supination (biceps) are lost with musculocutaneous nerve injury, so the biceps is not supplied by the long thoracic nerve.",
+          "page": 450
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Klumpke palsy is a traction injury or tear of the lower trunk (C8-T1 roots), caused in infants by upward force on the arm during delivery; it affects the intrinsic hand muscles and gives a claw hand, with or without Horner syndrome if the T1 root or sympathetic chain is involved.",
+          "page": 452
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The posterior cord gives rise to the axillary and radial nerves (the extensors).",
+          "page": 452,
+          "note": "carried by the figure on this page (brachial plexus diagram)"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Radial nerve injury causes loss of elbow, wrist and finger extension (wrist drop); axillary nerve injury causes loss of arm abduction.",
+          "page": 450
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The biceps (forearm flexion and supination) is supplied by the musculocutaneous nerve, which does not arise from the posterior cord.",
+          "page": 452,
+          "note": "The origin of the musculocutaneous nerve from the lateral cord is carried by the figure on this page; its supply of forearm flexion and supination is in the text of First Aid 2026 p. 450."
+        }
+      ]
+    },
+    {
+      "id": "q393",
+      "status": "approved",
+      "questionHash": "556229483a306dad7980eaef037136d9636629e97ee51fd0dad1d159008c350a",
+      "text": "Raw egg whites contain avidin, which binds biotin and keeps it from being absorbed. A diet built on 10 to 12 raw egg whites daily, with dermatitis and thinning hair, indicates biotin deficiency, which lowers the activity of biotin-dependent carboxylases such as pyruvate carboxylase.\n\nWhy D is correct: Biotin (vitamin B7) is the cofactor for carboxylases, among them pyruvate carboxylase, which converts pyruvate to oxaloacetate in gluconeogenesis. For the past 6 months most of this patient's diet has been shakes made with raw egg whites, and the avidin in raw egg white binds biotin so that it is not absorbed. Her scaling rash and hair loss are the dermatitis and alopecia of biotin deficiency, and tingling of the hands and feet can also occur in it, so all three of her complaints fit. Without enough of its cofactor the activity of pyruvate carboxylase decreases.\n\nWhy A is not correct: Glucose-6-phosphate dehydrogenase is the enzyme of the pentose phosphate pathway that generates NADPH, and it is not one of the carboxylases that need biotin. Its deficiency is an X-linked disorder that causes hemolytic anemia under oxidant stress, not a problem brought on by eating raw egg whites.\n\nWhy B is not correct: Methionine synthase requires vitamin B12, and a lack of that vitamin can cause paresthesias, so the tingling is a fair reason to think of it. But vitamin B12 deficiency does not explain a scaling rash around the eyes, nose and mouth or thinning hair, the liver's reserve lasts for years and would not be exhausted by 6 months of this diet, and what raw egg whites take away is biotin, which avidin binds.\n\nWhy C is not correct: Prolyl hydroxylase adds hydroxyl groups to proline during collagen synthesis and requires vitamin C. A lack of vitamin C causes scurvy, with easy bruising, swollen gums and corkscrew hairs rather than thinning of the hair, none of which she has; the deficiency that raw egg whites specifically produce is of biotin.\n\nWhy E is not correct: Pyruvate dehydrogenase also acts on pyruvate, but it converts it to acetyl-CoA, and its cofactors are lipoic acid and vitamins B1, B2, B3 and B5; biotin (vitamin B7) is not among them. The avidin of uncooked egg white ties up biotin in the gut, so the enzyme that loses activity is the carboxylase, pyruvate carboxylase, which makes oxaloacetate. A diet short of thiamine (vitamin B1) would lower the activity of pyruvate dehydrogenase and can cause a polyneuropathy, but thiamine deficiency does not cause a rash around the eyes, nose and mouth or hair loss, and the exposure this stem describes is raw egg white.",
+      "parts": {
+        "point": "Raw egg whites contain avidin, which binds biotin and keeps it from being absorbed. A diet built on 10 to 12 raw egg whites daily, with dermatitis and thinning hair, indicates biotin deficiency, which lowers the activity of biotin-dependent carboxylases such as pyruvate carboxylase.",
+        "right": "Biotin (vitamin B7) is the cofactor for carboxylases, among them pyruvate carboxylase, which converts pyruvate to oxaloacetate in gluconeogenesis. For the past 6 months most of this patient's diet has been shakes made with raw egg whites, and the avidin in raw egg white binds biotin so that it is not absorbed. Her scaling rash and hair loss are the dermatitis and alopecia of biotin deficiency, and tingling of the hands and feet can also occur in it, so all three of her complaints fit. Without enough of its cofactor the activity of pyruvate carboxylase decreases.",
+        "wrong": {
+          "A": "Glucose-6-phosphate dehydrogenase is the enzyme of the pentose phosphate pathway that generates NADPH, and it is not one of the carboxylases that need biotin. Its deficiency is an X-linked disorder that causes hemolytic anemia under oxidant stress, not a problem brought on by eating raw egg whites.",
+          "B": "Methionine synthase requires vitamin B12, and a lack of that vitamin can cause paresthesias, so the tingling is a fair reason to think of it. But vitamin B12 deficiency does not explain a scaling rash around the eyes, nose and mouth or thinning hair, the liver's reserve lasts for years and would not be exhausted by 6 months of this diet, and what raw egg whites take away is biotin, which avidin binds.",
+          "C": "Prolyl hydroxylase adds hydroxyl groups to proline during collagen synthesis and requires vitamin C. A lack of vitamin C causes scurvy, with easy bruising, swollen gums and corkscrew hairs rather than thinning of the hair, none of which she has; the deficiency that raw egg whites specifically produce is of biotin.",
+          "E": "Pyruvate dehydrogenase also acts on pyruvate, but it converts it to acetyl-CoA, and its cofactors are lipoic acid and vitamins B1, B2, B3 and B5; biotin (vitamin B7) is not among them. The avidin of uncooked egg white ties up biotin in the gut, so the enzyme that loses activity is the carboxylase, pyruvate carboxylase, which makes oxaloacetate. A diet short of thiamine (vitamin B1) would lower the activity of pyruvate dehydrogenase and can cause a polyneuropathy, but thiamine deficiency does not cause a rash around the eyes, nose and mouth or hair loss, and the exposure this stem describes is raw egg white."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Avidin in raw egg whites binds biotin and prevents its absorption.",
+          "page": 63
+        },
+        {
+          "part": "point",
+          "statement": "Biotin deficiency causes dermatitis and alopecia and can be caused by excessive ingestion of raw egg whites.",
+          "page": 66,
+          "note": "The page says dermatitis without giving its distribution; the rash around the eyes, nostrils and mouth is the stem's description. Tingling of the hands and feet is not listed for biotin deficiency on this page."
+        },
+        {
+          "part": "point",
+          "statement": "Biotin is a cofactor for carboxylation enzymes, including pyruvate carboxylase.",
+          "page": 66
+        },
+        {
+          "part": "right",
+          "statement": "Biotin (vitamin B7) is the cofactor for pyruvate carboxylase, which converts pyruvate to oxaloacetate in gluconeogenesis.",
+          "page": 66
+        },
+        {
+          "part": "right",
+          "statement": "Pyruvate carboxylase requires biotin.",
+          "page": 76
+        },
+        {
+          "part": "right",
+          "statement": "Avidin in raw egg whites binds biotin and prevents absorption.",
+          "page": 63
+        },
+        {
+          "part": "right",
+          "statement": "Biotin deficiency causes dermatitis and alopecia.",
+          "page": 66
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Glucose-6-phosphate dehydrogenase catalyzes the NADPH-producing oxidative step of the pentose phosphate pathway.",
+          "page": 77,
+          "note": "The reaction is carried by the figure on this page."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Glucose-6-phosphate dehydrogenase deficiency is X-linked recessive and causes hemolytic anemia with oxidizing agents.",
+          "page": 77
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The biotin-dependent enzymes are carboxylases (pyruvate carboxylase, acetyl-CoA carboxylase, propionyl-CoA carboxylase).",
+          "page": 66,
+          "note": "That glucose-6-phosphate dehydrogenase does not need biotin is inferred from its absence from this list; the page does not say so directly."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Vitamin B12 is the cofactor for methionine synthase; deficiency causes megaloblastic anemia, paresthesias and subacute combined degeneration; the reserve pool lasts several years and is stored mainly in the liver.",
+          "page": 67
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Avidin in raw egg whites binds biotin.",
+          "page": 63
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hydroxylation of proline (and lysine) in collagen synthesis requires vitamin C.",
+          "page": 48,
+          "note": "The enzyme name prolyl hydroxylase is the option's; First Aid describes the reaction, hydroxylation of proline residues requiring vitamin C, without naming the enzyme."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Vitamin C deficiency causes scurvy with swollen gums, easy bruising and corkscrew hair.",
+          "page": 67
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Raw egg whites cause deficiency of biotin (vitamin B7).",
+          "page": 63
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Pyruvate dehydrogenase converts pyruvate to acetyl-CoA and uses vitamins B1, B2, B3, B5 and lipoic acid; pyruvate carboxylase uses B7 and makes oxaloacetate.",
+          "page": 75
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Avidin in raw egg whites binds biotin.",
+          "page": 63
+        },
+        {
+          "part": "right",
+          "statement": "Tingling of the hands and feet (paresthesias) can occur in biotin deficiency in adults.",
+          "page": null,
+          "note": "not found in First Aid; First Aid 2026 p. 66 lists dermatitis, enteritis and alopecia only. General medical knowledge, for the owner to confirm"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Vitamin B12 deficiency does not cause a rash around the eyes, nose and mouth or hair loss.",
+          "page": null,
+          "note": "an inference from the list of findings on First Aid 2026 p. 67, which names neither"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Thiamine deficiency can cause a polyneuropathy (dry beriberi), and pyruvate dehydrogenase requires thiamine.",
+          "page": 64
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Thiamine deficiency does not cause a rash around the eyes, nose and mouth or hair loss.",
+          "page": null,
+          "note": "an inference from the findings listed on First Aid 2026 p. 64, which names neither"
+        }
+      ]
+    },
+    {
+      "id": "q517",
+      "status": "approved",
+      "questionHash": "d6f21694a94fc235523523a44c65bc05ff76b8dfcc04377261889c1eebed753e",
+      "text": "Episodes of burning pain in the hands and feet, very little sweating, and clusters of small dark red papules consistent with angiokeratomas in a young man, with proteinuria and a maternal uncle who died of kidney failure, indicate Fabry disease. Fabry disease is caused by deficiency of α-galactosidase A.\n\nWhy E is correct: α-Galactosidase A is a lysosomal enzyme, and without it ceramide trihexoside (globotriaosylceramide) accumulates. Early in the disease this produces decreased sweating, angiokeratomas, and bouts of neuropathic pain in the limbs; kidney failure and cardiovascular disease follow later, which fits this patient's proteinuria and his uncle's death from kidney failure. The disease is X-linked recessive, which fits an affected male relative on the mother's side.\n\nWhy A is not correct: Deficiency of acid sphingomyelinase causes Niemann-Pick disease, an autosomal recessive disorder in which sphingomyelin accumulates and causes hepatosplenomegaly and progressive neurodegeneration. This patient's painful episodes in the hands and feet, dark red papules, reduced sweating, and proteinuria are the pattern of Fabry disease, and an affected maternal uncle fits X-linked inheritance better.\n\nWhy B is not correct: Deficiency of arylsulfatase A causes metachromatic leukodystrophy, an autosomal recessive disease in which cerebroside sulfate accumulates and myelin is lost in both the central and the peripheral nervous system, with ataxia and dementia. Peripheral nerves are affected in both diseases, but this patient's dark red papules, reduced sweating, and proteinuria, with kidney failure in a maternal uncle, point to Fabry disease.\n\nWhy C is not correct: Deficiency of galactocerebrosidase causes Krabbe disease, an autosomal recessive disease of infancy in which myelin-forming cells are destroyed and development regresses, with neuropathy and optic atrophy. Neuropathy is shared, but a 19-year-old with no history of serious illness whose other findings are dark red papules, reduced sweating, and proteinuria fits Fabry disease instead.\n\nWhy D is not correct: β-Galactosidase is a different lysosomal enzyme from α-galactosidase A; its deficiency causes GM1 gangliosidosis, an autosomal recessive storage disease dominated by neurodegeneration. Painful episodes in the hands and feet with reduced sweating, and kidney failure in a maternal uncle, are the pattern of Fabry disease, in which the deficient enzyme is α-galactosidase A.",
+      "parts": {
+        "point": "Episodes of burning pain in the hands and feet, very little sweating, and clusters of small dark red papules consistent with angiokeratomas in a young man, with proteinuria and a maternal uncle who died of kidney failure, indicate Fabry disease. Fabry disease is caused by deficiency of α-galactosidase A.",
+        "right": "α-Galactosidase A is a lysosomal enzyme, and without it ceramide trihexoside (globotriaosylceramide) accumulates. Early in the disease this produces decreased sweating, angiokeratomas, and bouts of neuropathic pain in the limbs; kidney failure and cardiovascular disease follow later, which fits this patient's proteinuria and his uncle's death from kidney failure. The disease is X-linked recessive, which fits an affected male relative on the mother's side.",
+        "wrong": {
+          "A": "Deficiency of acid sphingomyelinase causes Niemann-Pick disease, an autosomal recessive disorder in which sphingomyelin accumulates and causes hepatosplenomegaly and progressive neurodegeneration. This patient's painful episodes in the hands and feet, dark red papules, reduced sweating, and proteinuria are the pattern of Fabry disease, and an affected maternal uncle fits X-linked inheritance better.",
+          "B": "Deficiency of arylsulfatase A causes metachromatic leukodystrophy, an autosomal recessive disease in which cerebroside sulfate accumulates and myelin is lost in both the central and the peripheral nervous system, with ataxia and dementia. Peripheral nerves are affected in both diseases, but this patient's dark red papules, reduced sweating, and proteinuria, with kidney failure in a maternal uncle, point to Fabry disease.",
+          "C": "Deficiency of galactocerebrosidase causes Krabbe disease, an autosomal recessive disease of infancy in which myelin-forming cells are destroyed and development regresses, with neuropathy and optic atrophy. Neuropathy is shared, but a 19-year-old with no history of serious illness whose other findings are dark red papules, reduced sweating, and proteinuria fits Fabry disease instead.",
+          "D": "β-Galactosidase is a different lysosomal enzyme from α-galactosidase A; its deficiency causes GM1 gangliosidosis, an autosomal recessive storage disease dominated by neurodegeneration. Painful episodes in the hands and feet with reduced sweating, and kidney failure in a maternal uncle, are the pattern of Fabry disease, in which the deficient enzyme is α-galactosidase A."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fabry disease presents early with episodic peripheral neuropathy, angiokeratomas and hypohidrosis, and later with progressive renal failure.",
+          "page": 86
+        },
+        {
+          "part": "point",
+          "statement": "The deficient enzyme in Fabry disease is α-galactosidase A.",
+          "page": 86
+        },
+        {
+          "part": "right",
+          "statement": "Lysosomal storage diseases result from lysosomal enzyme deficiency; in Fabry disease ceramide trihexoside (globotriaosylceramide) accumulates.",
+          "page": 86
+        },
+        {
+          "part": "right",
+          "statement": "Early features of Fabry disease are hypohidrosis, angiokeratomas and episodic peripheral neuropathy; late features are progressive renal failure and cardiovascular disease.",
+          "page": 86
+        },
+        {
+          "part": "right",
+          "statement": "Fabry disease is X-linked recessive.",
+          "page": 86
+        },
+        {
+          "part": "right",
+          "statement": "X-linked recessive disease is passed through heterozygous mothers to their sons, with no male-to-male transmission, so affected males are related through the maternal line.",
+          "page": 57,
+          "note": "the page gives the rule (sons of heterozygous mothers have a 50% chance; no male-to-male transmission); the maternal uncle is an application of it"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Sphingomyelinase deficiency causes Niemann-Pick disease: autosomal recessive, sphingomyelin accumulates, with hepatosplenomegaly and progressive neurodegeneration.",
+          "page": 86
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The enzyme deficient in Niemann-Pick disease is called acid sphingomyelinase.",
+          "page": null,
+          "note": "the option's term; First Aid 2026 p. 86 names the enzyme only as sphingomyelinase"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Fabry disease is X-linked recessive, unlike the other sphingolipidoses.",
+          "page": 86
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Arylsulfatase A deficiency causes metachromatic leukodystrophy: autosomal recessive, cerebroside sulfate accumulates, central and peripheral demyelination with ataxia and dementia.",
+          "page": 86
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Galactocerebrosidase deficiency causes Krabbe disease: autosomal recessive, with peripheral neuropathy, destruction of oligodendrocytes, developmental delay and optic nerve atrophy.",
+          "page": 86
+        },
+        {
+          "part": "wrong.D",
+          "statement": "β-Galactosidase is a lysosomal enzyme whose deficiency causes GM1 gangliosidosis, an autosomal recessive storage disease dominated by neurodegeneration.",
+          "page": null,
+          "note": "not found in First Aid; searched: galactosidase, GM1, gangliosidosis, Morquio. The book does not mention β-galactosidase deficiency"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The enzyme deficient in Fabry disease is α-galactosidase A.",
+          "page": 86
+        }
+      ]
+    },
+    {
+      "id": "q142",
+      "status": "approved",
+      "questionHash": "6c6f944e080865279246dcba2e4fc5d83fda0c7f14c32209cb1342fa86b44264",
+      "text": "Analyzing participants in the groups to which they were randomly assigned, whatever they actually took, is intention-to-treat analysis. Its purpose is to keep the comparison between groups that randomization made alike, even though 22% of the supplement group stopped the supplement and 9% of the placebo group began taking it.\n\nWhy D is correct: Random assignment makes the two groups alike, on average, in everything that affects the risk of hip fracture, whether or not the investigators measured it. Participants who stop a supplement or obtain it on their own do not do so at random, so moving them to the other group or leaving them out could produce groups that differ in prognosis as well as in treatment. Counting every participant in the assigned group keeps the balance that randomization created, although it can underestimate the true effect of the supplement.\n\nWhy A is not correct: Blinding keeps participants and investigators unaware of group assignment so that their expectations do not influence how the trial is conducted or how outcomes are judged. Which group each participant's results are counted in is a separate matter, and analysis by original assignment does not make blinding unnecessary.\n\nWhy B is not correct: Analysis by original assignment tends to make the measured effect smaller, not larger. Here 22% of the supplement group stopped taking it and 9% of the placebo group took it, so the two groups' actual exposure to the supplement was closer than planned, which dilutes any difference in hip fractures between them.\n\nWhy C is not correct: Measuring efficacy only among participants who adhered to their assignment describes a per-protocol analysis, which leaves out those who did not complete the treatment as assigned and carries a higher risk of bias. These investigators did the opposite and kept all participants, adherent or not, in their original groups.\n\nWhy E is not correct: Statistical power rises with sample size and with the size of the expected effect. Because analysis by original assignment can dilute the observed effect, it does not allow a smaller trial and may call for a larger one.",
+      "parts": {
+        "point": "Analyzing participants in the groups to which they were randomly assigned, whatever they actually took, is intention-to-treat analysis. Its purpose is to keep the comparison between groups that randomization made alike, even though 22% of the supplement group stopped the supplement and 9% of the placebo group began taking it.",
+        "right": "Random assignment makes the two groups alike, on average, in everything that affects the risk of hip fracture, whether or not the investigators measured it. Participants who stop a supplement or obtain it on their own do not do so at random, so moving them to the other group or leaving them out could produce groups that differ in prognosis as well as in treatment. Counting every participant in the assigned group keeps the balance that randomization created, although it can underestimate the true effect of the supplement.",
+        "wrong": {
+          "A": "Blinding keeps participants and investigators unaware of group assignment so that their expectations do not influence how the trial is conducted or how outcomes are judged. Which group each participant's results are counted in is a separate matter, and analysis by original assignment does not make blinding unnecessary.",
+          "B": "Analysis by original assignment tends to make the measured effect smaller, not larger. Here 22% of the supplement group stopped taking it and 9% of the placebo group took it, so the two groups' actual exposure to the supplement was closer than planned, which dilutes any difference in hip fractures between them.",
+          "C": "Measuring efficacy only among participants who adhered to their assignment describes a per-protocol analysis, which leaves out those who did not complete the treatment as assigned and carries a higher risk of bias. These investigators did the opposite and kept all participants, adherent or not, in their original groups.",
+          "E": "Statistical power rises with sample size and with the size of the expected effect. Because analysis by original assignment can dilute the observed effect, it does not allow a smaller trial and may call for a larger one."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In intention-to-treat analysis all subjects are analyzed according to their original, randomly assigned treatment and no one is excluded.",
+          "page": 257
+        },
+        {
+          "part": "right",
+          "statement": "Randomization creates groups with similar distributions of known and unknown variables.",
+          "page": 263
+        },
+        {
+          "part": "right",
+          "statement": "Intention-to-treat analysis attempts to avoid bias from attrition, crossover, and nonrandom noncompliance.",
+          "page": 257
+        },
+        {
+          "part": "right",
+          "statement": "Analyzing by treatment actually received (as-treated) or excluding those who did not complete the assigned treatment (per-protocol) raises the risk of bias.",
+          "page": 257
+        },
+        {
+          "part": "right",
+          "statement": "Intention-to-treat analysis may dilute the true effect of the intervention.",
+          "page": 257
+        },
+        {
+          "part": "right",
+          "statement": "The principal reason for intention-to-treat analysis is to preserve the prognostic balance between groups that randomization created.",
+          "page": null,
+          "note": "not stated in these words in First Aid; First Aid 2026 p. 257 gives the purpose as avoiding bias from attrition, crossover, and nonrandom noncompliance, and First Aid 2026 p. 263 gives the effect of randomization. The phrase prognostic balance is the option's."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Blinding and placebo reduce the influence of participants and researchers on procedures and on interpretation of outcomes, because neither knows the group assignment.",
+          "page": 263
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Intention-to-treat analysis may dilute the true effect of the intervention.",
+          "page": 257
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Per-protocol analysis excludes subjects who fail to complete treatment as originally assigned and has an increased risk of bias.",
+          "page": 257
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Statistical power increases with larger sample size and with larger expected effect size.",
+          "page": 266
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Intention-to-treat analysis may dilute the effect, so it would tend to require more participants, not fewer.",
+          "page": 257,
+          "note": "The page states the dilution; the consequence for sample size is the inference from it and from First Aid 2026 p. 266, and is not stated in the book."
+        }
+      ]
+    },
+    {
+      "id": "q145",
+      "status": "approved",
+      "questionHash": "4724d54848a0f22c457aefcc45501213c46153ae368bdc5de1c22eb139242f53",
+      "text": "A 5-year-old who asks when her dead grandmother will wake up and come home, while eating, sleeping and playing normally, is showing the understanding of death expected at her age. The idea that death is final only starts to take hold between 5 and 7 years of age.\n\nWhy C is correct: The understanding that death cannot be reversed and that the body stops working altogether starts to develop at 5 to 7 years of age, so a child of 5 may still speak of a death as temporary. This girl's repeated question is that incomplete concept spoken aloud. The rest of the history is reassuring: 2 weeks after the death she is eating, sleeping and playing normally, and the examination shows no abnormalities.\n\nWhy A is not correct: In adjustment disorder a recognizable life stress is followed within 3 months by a disturbance of mood or behavior that no other psychiatric diagnosis accounts for. The death of a grandmother who lived with the family is such a stress, but the stem describes no disturbance: she is eating, sleeping and playing normally, and her questions are explained by her age.\n\nWhy B is not correct: Denial is a defense mechanism in which a person shuts a painful fact out of awareness. The girl's questions can look like a refusal to accept the death, but a fact has to be grasped before it can be refused; at 5 years the idea that death is permanent is only beginning to form, so her questions show what she does not yet understand, not what she is avoiding.\n\nWhy D is not correct: Prolonged grief disorder is grief that stays intense and persistent for at least 6 to 12 months and impairs functioning. Only 2 weeks have passed since the death, and this child is eating, sleeping and playing normally.\n\nWhy E is not correct: Regression is an involuntary return, under stress, to behavior from an earlier stage of maturation. The death is a stress, but the stem describes no return to earlier behavior: she is eating, sleeping and playing normally, and a child of 5 who asks when a dead relative will come home is speaking from an understanding that is still forming, not from one that has been lost.",
+      "parts": {
+        "point": "A 5-year-old who asks when her dead grandmother will wake up and come home, while eating, sleeping and playing normally, is showing the understanding of death expected at her age. The idea that death is final only starts to take hold between 5 and 7 years of age.",
+        "right": "The understanding that death cannot be reversed and that the body stops working altogether starts to develop at 5 to 7 years of age, so a child of 5 may still speak of a death as temporary. This girl's repeated question is that incomplete concept spoken aloud. The rest of the history is reassuring: 2 weeks after the death she is eating, sleeping and playing normally, and the examination shows no abnormalities.",
+        "wrong": {
+          "A": "In adjustment disorder a recognizable life stress is followed within 3 months by a disturbance of mood or behavior that no other psychiatric diagnosis accounts for. The death of a grandmother who lived with the family is such a stress, but the stem describes no disturbance: she is eating, sleeping and playing normally, and her questions are explained by her age.",
+          "B": "Denial is a defense mechanism in which a person shuts a painful fact out of awareness. The girl's questions can look like a refusal to accept the death, but a fact has to be grasped before it can be refused; at 5 years the idea that death is permanent is only beginning to form, so her questions show what she does not yet understand, not what she is avoiding.",
+          "D": "Prolonged grief disorder is grief that stays intense and persistent for at least 6 to 12 months and impairs functioning. Only 2 weeks have passed since the death, and this child is eating, sleeping and playing normally.",
+          "E": "Regression is an involuntary return, under stress, to behavior from an earlier stage of maturation. The death is a stress, but the stem describes no return to earlier behavior: she is eating, sleeping and playing normally, and a child of 5 who asks when a dead relative will come home is speaking from an understanding that is still forming, not from one that has been lost."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "At ages 5 to 7, children begin to understand that death is permanent.",
+          "page": 275
+        },
+        {
+          "part": "right",
+          "statement": "At ages 5 to 7, children begin to understand that death is permanent and that all life functions end completely at death.",
+          "page": 275
+        },
+        {
+          "part": "right",
+          "statement": "A child of 5 may therefore still speak of death as temporary.",
+          "page": 275,
+          "note": "The page gives the ages at which the understanding begins; that a child at the start of that range may not yet have it is the draft's inference, not a sentence on the page. The topic's term 'preoperational' and Piaget's stages are not in First Aid (searched: Piaget, preoperational) and are left out of the text."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adjustment disorder is emotional or behavioral symptoms occurring within 3 months of an identifiable psychosocial stressor, not meeting criteria for another psychiatric illness.",
+          "page": 581
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Denial is an ego defense: avoiding the awareness of a painful reality.",
+          "page": 570
+        },
+        {
+          "part": "wrong.B",
+          "statement": "At 5 years the understanding that death is permanent is only beginning.",
+          "page": 275
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A fact has to be understood before it can be denied.",
+          "page": null,
+          "note": "not found in First Aid; this is the draft's reasoning from the definition of denial on First Aid 2026 p. 570 and the ages on First Aid 2026 p. 275; searched: denial, death, children."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Prolonged grief disorder is diagnosed when grief remains intense, persistent and prolonged (at least 6 to 12 months) and significantly impairs functioning.",
+          "page": 572
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Regression is an involuntary turning back to behaviors shown at an earlier stage of maturation, under stress.",
+          "page": 571
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A child of 5 has not yet reached the understanding that death is permanent.",
+          "page": 275,
+          "note": "The page says the understanding begins at ages 5 to 7; see the note on the same inference under 'right'."
+        }
+      ]
+    },
+    {
+      "id": "q355",
+      "status": "approved",
+      "questionHash": "5fe8933f4f5952c420c576a88dfb751e697d4d363c9f2d56e7b5beab3f1510ad",
+      "text": "The immunoglobulin in breast milk that protects a breast-fed infant's intestine is IgA, which is secreted as a dimer and carried across epithelial cells into secretions.\n\nWhy E is correct: Most of the immunoglobulin in breast milk is IgA, and it gives the breast-fed infant passive immunity. The IgA that reaches secretions is made as two units joined by a J chain. Epithelial cells carry this dimer through to their luminal side (transcytosis) and add secretory component to it, which makes it resistant to the proteases it meets there. On mucosal surfaces IgA keeps bacteria and viruses from attaching, which is how this girl's mother's milk protects her against intestinal infection.\n\nWhy A is not correct: Binding to mast cells and basophils describes IgE, the antibody of immediate (type I) hypersensitivity, which also contributes to defense against parasites. The immunoglobulin in breast milk is mostly IgA, which protects the mucosa by blocking the attachment of microbes.\n\nWhy B is not correct: Crossing the placenta describes IgG, the only isotype that does so. Maternal IgG does give an infant passive immunity, but it reaches the child through the placenta before birth; the immunoglobulin delivered in breast milk is mostly IgA.\n\nWhy C is not correct: Fixing complement most efficiently describes IgM, which is secreted as a pentamer; IgG fixes complement as well. The immunoglobulin that predominates in breast milk is IgA, which does not fix complement; it protects by keeping microbes from adhering to the mucosal surface.\n\nWhy D is not correct: Expression on naive B lymphocytes together with IgM describes IgD, a surface immunoglobulin of mature B cells that have not yet been activated. The immunoglobulin in breast milk that protects the infant's intestine is mostly IgA, which is released into secretions.",
+      "parts": {
+        "point": "The immunoglobulin in breast milk that protects a breast-fed infant's intestine is IgA, which is secreted as a dimer and carried across epithelial cells into secretions.",
+        "right": "Most of the immunoglobulin in breast milk is IgA, and it gives the breast-fed infant passive immunity. The IgA that reaches secretions is made as two units joined by a J chain. Epithelial cells carry this dimer through to their luminal side (transcytosis) and add secretory component to it, which makes it resistant to the proteases it meets there. On mucosal surfaces IgA keeps bacteria and viruses from attaching, which is how this girl's mother's milk protects her against intestinal infection.",
+        "wrong": {
+          "A": "Binding to mast cells and basophils describes IgE, the antibody of immediate (type I) hypersensitivity, which also contributes to defense against parasites. The immunoglobulin in breast milk is mostly IgA, which protects the mucosa by blocking the attachment of microbes.",
+          "B": "Crossing the placenta describes IgG, the only isotype that does so. Maternal IgG does give an infant passive immunity, but it reaches the child through the placenta before birth; the immunoglobulin delivered in breast milk is mostly IgA.",
+          "C": "Fixing complement most efficiently describes IgM, which is secreted as a pentamer; IgG fixes complement as well. The immunoglobulin that predominates in breast milk is IgA, which does not fix complement; it protects by keeping microbes from adhering to the mucosal surface.",
+          "D": "Expression on naive B lymphocytes together with IgM describes IgD, a surface immunoglobulin of mature B cells that have not yet been activated. The immunoglobulin in breast milk that protects the infant's intestine is mostly IgA, which is released into secretions."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Breast milk contains immunoglobulins, mostly IgA, that confer passive immunity and reduce infant infections.",
+          "page": 653
+        },
+        {
+          "part": "point",
+          "statement": "IgA is a dimer with J chain when secreted, crosses epithelial cells by transcytosis, is released into secretions and breast milk, and protects against gut infections.",
+          "page": 103
+        },
+        {
+          "part": "right",
+          "statement": "Immunoglobulin in breast milk is mostly IgA and confers passive immunity.",
+          "page": 653
+        },
+        {
+          "part": "right",
+          "statement": "IgA in breast milk is an example of passive immunity.",
+          "page": 108
+        },
+        {
+          "part": "right",
+          "statement": "Secreted IgA is a dimer with a J chain, crosses epithelial cells by transcytosis, and picks up secretory component from epithelial cells, which protects it from luminal proteases.",
+          "page": 103
+        },
+        {
+          "part": "right",
+          "statement": "IgA prevents attachment of bacteria and viruses to mucous membranes.",
+          "page": 103
+        },
+        {
+          "part": "wrong.A",
+          "statement": "IgE binds mast cells and basophils, mediates immediate (type I) hypersensitivity, and contributes to immunity to parasites.",
+          "page": 103
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Immunoglobulin in breast milk is mostly IgA.",
+          "page": 653
+        },
+        {
+          "part": "wrong.B",
+          "statement": "IgG is the only isotype that crosses the placenta and gives infants passive immunity.",
+          "page": 103
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Immunoglobulin in breast milk is mostly IgA.",
+          "page": 653
+        },
+        {
+          "part": "wrong.C",
+          "statement": "IgG and IgM fix complement; IgA does not fix complement and prevents attachment of bacteria and viruses to mucous membranes.",
+          "page": 103,
+          "note": "The page says IgG and IgM fix complement but does not say which isotype does so most efficiently; the option's words 'most efficiently' have no page. Searched: complement, fixes, IgM, pentamer."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Immunoglobulin in breast milk is mostly IgA.",
+          "page": 653
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Mature, naive B cells express IgM and IgD on their surfaces before activation.",
+          "page": 103
+        },
+        {
+          "part": "wrong.D",
+          "statement": "IgA is released into secretions and breast milk.",
+          "page": 103
+        },
+        {
+          "part": "wrong.C",
+          "statement": "IgM is the immunoglobulin that fixes complement most efficiently.",
+          "page": null,
+          "note": "not stated in First Aid; First Aid 2026 p. 103 says only that IgG and IgM fix complement"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The immunoglobulin of breast milk is mostly IgA.",
+          "page": 653
+        }
+      ]
+    },
+    {
+      "id": "q525",
+      "status": "approved",
+      "questionHash": "5f7aa5ff5c5c1152a37e6cd4e52ec2becb95c353dfa04757de9c6af8c1beab21",
+      "text": "The foramen ovale closes functionally when left atrial pressure rises above right atrial pressure. This newborn is breathing regularly, which lowers pulmonary vascular resistance and raises left atrial pressure, and her umbilical cord has been clamped, which lowers right atrial pressure.\n\nWhy A is correct: As she begins to breathe, her lungs fill with air and their vessels open, so pulmonary vascular resistance decreases. More blood then flows through the lungs and returns to the left atrium, so left atrial pressure increases. Clamping the cord ends the return of placental blood, which reaches the right atrium by way of the umbilical vein and inferior vena cava, so right atrial pressure decreases. Once left atrial pressure exceeds right atrial pressure, the septum primum, which acts as a one-way valve, is pressed against the septum secundum and the foramen closes.\n\nWhy B is not correct: The first two columns are correct: pulmonary vascular resistance decreases and left atrial pressure increases. Right atrial pressure, however, decreases after birth, because clamping the cord stops the return of placental blood to the right atrium; an increase in right atrial pressure would oppose closure of the foramen.\n\nWhy C is not correct: Pulmonary vascular resistance does decrease, but the two atrial columns are reversed. A lower left atrial pressure with a higher right atrial pressure would drive blood from right to left through the foramen, as in the fetus, and hold it open.\n\nWhy D is not correct: The two atrial columns are correct, but pulmonary vascular resistance decreases, not increases, when the lungs fill with air. That decrease is what raises left atrial pressure; resistance that stays high after birth leads to right-to-left flow through the foramen ovale, not to its closure.\n\nWhy E is not correct: Each column is the opposite of what happens at birth. Pulmonary vascular resistance that rose, with left atrial pressure falling and right atrial pressure rising, would widen the fetal pressure difference that drives blood from right to left through the foramen ovale and holds it open; this newborn, who is breathing regularly and whose cord has been clamped, has the reverse.",
+      "parts": {
+        "point": "The foramen ovale closes functionally when left atrial pressure rises above right atrial pressure. This newborn is breathing regularly, which lowers pulmonary vascular resistance and raises left atrial pressure, and her umbilical cord has been clamped, which lowers right atrial pressure.",
+        "right": "As she begins to breathe, her lungs fill with air and their vessels open, so pulmonary vascular resistance decreases. More blood then flows through the lungs and returns to the left atrium, so left atrial pressure increases. Clamping the cord ends the return of placental blood, which reaches the right atrium by way of the umbilical vein and inferior vena cava, so right atrial pressure decreases. Once left atrial pressure exceeds right atrial pressure, the septum primum, which acts as a one-way valve, is pressed against the septum secundum and the foramen closes.",
+        "wrong": {
+          "B": "The first two columns are correct: pulmonary vascular resistance decreases and left atrial pressure increases. Right atrial pressure, however, decreases after birth, because clamping the cord stops the return of placental blood to the right atrium; an increase in right atrial pressure would oppose closure of the foramen.",
+          "C": "Pulmonary vascular resistance does decrease, but the two atrial columns are reversed. A lower left atrial pressure with a higher right atrial pressure would drive blood from right to left through the foramen, as in the fetus, and hold it open.",
+          "D": "The two atrial columns are correct, but pulmonary vascular resistance decreases, not increases, when the lungs fill with air. That decrease is what raises left atrial pressure; resistance that stays high after birth leads to right-to-left flow through the foramen ovale, not to its closure.",
+          "E": "Each column is the opposite of what happens at birth. Pulmonary vascular resistance that rose, with left atrial pressure falling and right atrial pressure rising, would widen the fetal pressure difference that drives blood from right to left through the foramen ovale and holds it open; this newborn, who is breathing regularly and whose cord has been clamped, has the reverse."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The foramen ovale closes soon after birth because left atrial pressure increases and right atrial pressure decreases.",
+          "page": 284
+        },
+        {
+          "part": "point",
+          "statement": "Breathing at birth lowers pulmonary vascular resistance, which raises left atrial pressure relative to right atrial pressure.",
+          "page": 286
+        },
+        {
+          "part": "point",
+          "statement": "Clamping the umbilical cord lowers right atrial pressure.",
+          "page": null,
+          "note": "not found in First Aid; searched: umbilical, cord clamp, placental, right atrial pressure. First Aid 2026 p. 284 states that right atrial pressure decreases but gives no cause"
+        },
+        {
+          "part": "right",
+          "statement": "At birth air replaces fluid in the lungs and pulmonary vascular resistance decreases.",
+          "page": 678
+        },
+        {
+          "part": "right",
+          "statement": "The fall in pulmonary vascular resistance increases pulmonary blood flow and venous return to the left atrium, which raises left atrial pressure.",
+          "page": 286,
+          "note": "the page gives the chain as decreased pulmonary resistance leading to increased left atrial pressure; the intermediate step (more pulmonary blood flow and venous return) is not written out in the book"
+        },
+        {
+          "part": "right",
+          "statement": "Placental blood reaches the heart through the umbilical vein, ductus venosus and inferior vena cava.",
+          "page": 286
+        },
+        {
+          "part": "right",
+          "statement": "Loss of placental venous return after cord clamping lowers right atrial pressure.",
+          "page": null,
+          "note": "not found in First Aid; searched: umbilical, cord clamp, placental, right atrial pressure. First Aid 2026 p. 284 states only that right atrial pressure decreases"
+        },
+        {
+          "part": "right",
+          "statement": "The septum primum forms the one-way valve of the foramen ovale and closes against the septum secundum when left atrial pressure increases and right atrial pressure decreases.",
+          "page": 284
+        },
+        {
+          "part": "wrong.B",
+          "statement": "After birth pulmonary vascular resistance decreases and left atrial pressure increases.",
+          "page": 286
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Right atrial pressure decreases after birth.",
+          "page": 284
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The decrease in right atrial pressure is due to loss of placental venous return with cord clamping.",
+          "page": null,
+          "note": "not found in First Aid; searched: umbilical, cord clamp, placental, right atrial pressure"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "In the fetus blood passes from the inferior vena cava and right atrium through the foramen ovale to the left atrium.",
+          "page": 286
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Closure requires increased left atrial and decreased right atrial pressure.",
+          "page": 284
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pulmonary vascular resistance decreases at birth when air replaces fluid in the lungs.",
+          "page": 678
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The decrease in pulmonary resistance leads to the rise in left atrial pressure.",
+          "page": 286
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pulmonary vascular resistance that persists after birth leads to right-to-left shunting through the foramen ovale.",
+          "page": 302
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Fetal pulmonary vascular resistance is high, and fetal blood passes from right to left through the foramen ovale.",
+          "page": 286
+        },
+        {
+          "part": "wrong.E",
+          "statement": "At birth pulmonary resistance decreases, left atrial pressure increases and right atrial pressure decreases.",
+          "page": 284,
+          "note": "the atrial changes are on First Aid 2026 p. 284; the fall in pulmonary resistance is on First Aid 2026 p. 286"
+        }
+      ]
+    },
+    {
+      "id": "q185",
+      "status": "approved",
+      "questionHash": "fddd465e3ea5c88304101a77175d81c8c3907b1e27589b00f47ddd9cf5bb3ed1",
+      "text": "A term infant is born with iron stored during fetal life, and breast milk supplies only a small amount of iron. In an exclusively breast-fed infant these stores run low toward the middle of the first year, so a food that contains iron is added before then.\n\nWhy C is correct: This term infant has grown steadily along the 50th percentile on breast milk alone. Growth enlarges her blood volume and red cell mass, and the iron for the added hemoglobin is drawn from stores laid down before birth, because breast milk contains little iron. Those stores generally last for about the first 4 to 6 months, so the physician advises an iron-fortified food by 6 months of age, before deficiency develops.\n\nWhy A is not correct: Erythropoietin is released by the kidney in response to hypoxia and stimulates red cell production. Its production does fall after birth, and the hemoglobin concentration declines in the first months of life as a result, but that decline is not caused by a lack of iron and is not the reason for adding an iron-fortified food.\n\nWhy B is not correct: Gastric acid aids the absorption of dietary iron, which is taken up in the duodenum in the ferrous form, and iron deficiency can follow gastrectomy. Nothing in the stem suggests impaired acid secretion in this healthy infant; the recommendation is a routine one for breast-fed infants and reflects their supply of iron, not a disorder of absorption.\n\nWhy D is not correct: Vitamin D increases intestinal absorption of calcium and phosphate and is given to breast-fed infants to prevent rickets. It does not inhibit the absorption of iron, so the daily supplement does not explain the need for an iron-fortified food.\n\nWhy E is not correct: Breast milk is a limited source of iron, but the limit is the small amount it contains: a larger fraction of the iron in breast milk is absorbed than of the iron in formula or cereal. Added iron is needed once the stores present at birth have been used and the small amount in milk can no longer meet the demands of growth.",
+      "parts": {
+        "point": "A term infant is born with iron stored during fetal life, and breast milk supplies only a small amount of iron. In an exclusively breast-fed infant these stores run low toward the middle of the first year, so a food that contains iron is added before then.",
+        "right": "This term infant has grown steadily along the 50th percentile on breast milk alone. Growth enlarges her blood volume and red cell mass, and the iron for the added hemoglobin is drawn from stores laid down before birth, because breast milk contains little iron. Those stores generally last for about the first 4 to 6 months, so the physician advises an iron-fortified food by 6 months of age, before deficiency develops.",
+        "wrong": {
+          "A": "Erythropoietin is released by the kidney in response to hypoxia and stimulates red cell production. Its production does fall after birth, and the hemoglobin concentration declines in the first months of life as a result, but that decline is not caused by a lack of iron and is not the reason for adding an iron-fortified food.",
+          "B": "Gastric acid aids the absorption of dietary iron, which is taken up in the duodenum in the ferrous form, and iron deficiency can follow gastrectomy. Nothing in the stem suggests impaired acid secretion in this healthy infant; the recommendation is a routine one for breast-fed infants and reflects their supply of iron, not a disorder of absorption.",
+          "D": "Vitamin D increases intestinal absorption of calcium and phosphate and is given to breast-fed infants to prevent rickets. It does not inhibit the absorption of iron, so the daily supplement does not explain the need for an iron-fortified food.",
+          "E": "Breast milk is a limited source of iron, but the limit is the small amount it contains: a larger fraction of the iron in breast milk is absorbed than of the iron in formula or cereal. Added iron is needed once the stores present at birth have been used and the small amount in milk can no longer meet the demands of growth."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A term infant is born with iron stores acquired during fetal life.",
+          "page": null,
+          "note": "not found in First Aid; searched: iron stores, iron, prenatal, breast milk, breastfed, infant, fetal erythropoiesis."
+        },
+        {
+          "part": "point",
+          "statement": "Exclusively breast-fed infants may need added iron.",
+          "page": 653,
+          "note": "First Aid 2026 p. 653 says only that exclusively breast-fed infants should get vitamin D and possibly iron"
+        },
+        {
+          "part": "point",
+          "statement": "In an exclusively breast-fed term infant the iron stores present at birth run low toward the middle of the first year.",
+          "page": null,
+          "note": "not found in First Aid; searched: iron stores, iron deficiency, breastfed, infant. The timing is not in the book."
+        },
+        {
+          "part": "right",
+          "statement": "Growth in infancy enlarges blood volume and red cell mass, and the iron needed is drawn from stores laid down before birth.",
+          "page": null,
+          "note": "not found in First Aid; searched: iron stores, iron, infant, growth. First Aid 2026 p. 424 lists increased demand as a cause of iron deficiency but gives pregnancy, not infancy, as its example."
+        },
+        {
+          "part": "right",
+          "statement": "Iron stores present at birth in a term infant generally last for about the first 4 to 6 months.",
+          "page": null,
+          "note": "not found in First Aid; the ages are not in the book. Searched: iron stores, iron, months, breastfed."
+        },
+        {
+          "part": "right",
+          "statement": "An iron-containing food or supplement is advised for exclusively breast-fed infants.",
+          "page": 653,
+          "note": "The page says vitamin D with or without iron supplementation; it does not give an age or name cereal."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Erythropoietin is released by renal peritubular interstitial cells in response to hypoxia and stimulates red cell proliferation in the bone marrow.",
+          "page": 607
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Erythropoietin production falls after birth and the hemoglobin concentration declines in the first months of life (physiologic anemia of infancy), independent of iron.",
+          "page": null,
+          "note": "not found in First Aid; searched: erythropoietin, physiologic anemia, nadir, fetal erythropoiesis, HbF."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Iron is absorbed in the duodenum as Fe2+.",
+          "page": 381
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Iron deficiency can follow gastrectomy.",
+          "page": 424
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Gastric acid aids the absorption of dietary iron.",
+          "page": null,
+          "note": "not stated in First Aid; searched: gastric acid, achlorhydria, Fe2+, ferrous. First Aid 2026 p. 67 says vitamin C aids iron absorption by reducing it to Fe2+, and First Aid 2026 p. 424 lists gastrectomy as a cause of iron deficiency, but neither names gastric acid."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Iron supplementation is a routine consideration for exclusively breast-fed infants.",
+          "page": 653
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Vitamin D increases intestinal absorption of calcium and phosphate; its deficiency causes rickets in children, and oral vitamin D is given to breast-fed infants.",
+          "page": 68
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Vitamin D does not inhibit iron absorption.",
+          "page": null,
+          "note": "not stated in First Aid; First Aid 2026 p. 68 describes no effect of vitamin D on iron. Searched: vitamin D, iron absorption."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Breast milk contains a small amount of iron, and a larger fraction of it is absorbed than of the iron in formula or cereal.",
+          "page": null,
+          "note": "not found in First Aid; searched: breast milk, breastfed, iron, bioavailability. First Aid 2026 p. 653 does not discuss the iron content or absorption of breast milk."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Added iron is needed once the stores present at birth have been used.",
+          "page": null,
+          "note": "not found in First Aid; searched: iron stores, iron, breastfed."
+        },
+        {
+          "part": "point",
+          "statement": "Breast milk contains only a small amount of iron.",
+          "page": null,
+          "note": "not found in First Aid; First Aid 2026 p. 653 says nothing about the iron content of breast milk"
+        }
+      ]
+    },
+    {
+      "id": "q565",
+      "status": "approved",
+      "questionHash": "36fa329466e8d9e7319e75b6e25895fbbeaa979435e662856b94b3b89bdf0309",
+      "text": "Serum creatinine concentration depends on how much creatinine muscle produces as well as on how fast the kidneys filter it. In this 84-year-old woman who weighs 48 kg and has an estimated creatinine clearance of 35 mL/min, loss of skeletal muscle has lowered production along with the fall in filtration, so the concentration is unchanged.\n\nWhy D is correct: Creatinine is produced by skeletal muscle, and at steady state its serum concentration equals its rate of production divided by its clearance. Aging lowers the glomerular filtration rate, and this patient's estimated creatinine clearance, an estimate that takes her age and weight into account because both predict how much creatinine she makes, is 35 mL/min, far below the normal filtration rate of about 100 mL/min; that fall alone would raise the serum concentration. Aging also reduces skeletal muscle mass, so less creatinine is produced, and the two changes offset each other. An unchanged serum creatinine concentration therefore does not show that filtration is preserved in an older patient, and drugs cleared by the kidney often need a reduced dose.\n\nWhy A is not correct: With age the liver becomes smaller and receives less blood, so less of a drug is removed on its first pass through it, but that process acts on drugs taken by mouth and is one reason less than the whole of an oral dose reaches the systemic circulation. It has no part in the production or renal filtration of creatinine, so it cannot explain the unchanged serum concentration.\n\nWhy B is not correct: The number of nephrons does fall with age, and this is why the glomerular filtration rate declines. With fewer nephrons, less plasma is cleared of creatinine each minute, which by itself would raise the serum concentration; this change explains the creatinine clearance of 35 mL/min, not why the serum concentration has stayed at 0.9 mg/dL.\n\nWhy C is not correct: Renal blood flow, and with it renal plasma flow, does fall with age, and the lower flow goes with a lower glomerular filtration rate. Like the loss of nephrons, it would tend to raise the serum creatinine concentration, so it helps account for the reduced clearance and not for the unchanged concentration.\n\nWhy E is not correct: Total body fat does increase with age, which enlarges the volume of distribution of lipophilic drugs and lengthens their half-life. Added fat does not lower the production of creatinine or change its filtration; the smaller production in this patient comes from loss of muscle.",
+      "parts": {
+        "point": "Serum creatinine concentration depends on how much creatinine muscle produces as well as on how fast the kidneys filter it. In this 84-year-old woman who weighs 48 kg and has an estimated creatinine clearance of 35 mL/min, loss of skeletal muscle has lowered production along with the fall in filtration, so the concentration is unchanged.",
+        "right": "Creatinine is produced by skeletal muscle, and at steady state its serum concentration equals its rate of production divided by its clearance. Aging lowers the glomerular filtration rate, and this patient's estimated creatinine clearance, an estimate that takes her age and weight into account because both predict how much creatinine she makes, is 35 mL/min, far below the normal filtration rate of about 100 mL/min; that fall alone would raise the serum concentration. Aging also reduces skeletal muscle mass, so less creatinine is produced, and the two changes offset each other. An unchanged serum creatinine concentration therefore does not show that filtration is preserved in an older patient, and drugs cleared by the kidney often need a reduced dose.",
+        "wrong": {
+          "A": "With age the liver becomes smaller and receives less blood, so less of a drug is removed on its first pass through it, but that process acts on drugs taken by mouth and is one reason less than the whole of an oral dose reaches the systemic circulation. It has no part in the production or renal filtration of creatinine, so it cannot explain the unchanged serum concentration.",
+          "B": "The number of nephrons does fall with age, and this is why the glomerular filtration rate declines. With fewer nephrons, less plasma is cleared of creatinine each minute, which by itself would raise the serum concentration; this change explains the creatinine clearance of 35 mL/min, not why the serum concentration has stayed at 0.9 mg/dL.",
+          "C": "Renal blood flow, and with it renal plasma flow, does fall with age, and the lower flow goes with a lower glomerular filtration rate. Like the loss of nephrons, it would tend to raise the serum creatinine concentration, so it helps account for the reduced clearance and not for the unchanged concentration.",
+          "E": "Total body fat does increase with age, which enlarges the volume of distribution of lipophilic drugs and lengthens their half-life. Added fat does not lower the production of creatinine or change its filtration; the smaller production in this patient comes from loss of muscle."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T21:24:11Z",
+      "source": "firstpass PR #100: data/draft-explanations.json at commit 247bffa, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Creatinine is produced by skeletal muscle, so its production falls when muscle mass falls.",
+          "page": null,
+          "note": "not found in First Aid; searched: creatinine, creatine, muscle mass, sarcopenia. First Aid 2026 p. 600 treats creatinine only as a marker of filtration, and First Aid 2026 p. 225 says muscle mass falls with age without mentioning creatinine. This is the fact on which the key rests."
+        },
+        {
+          "part": "point",
+          "statement": "Creatinine clearance is an approximate measure of glomerular filtration rate.",
+          "page": 600
+        },
+        {
+          "part": "right",
+          "statement": "Creatinine is produced by skeletal muscle.",
+          "page": null,
+          "note": "not found in First Aid; searched: creatinine, creatine, muscle mass, sarcopenia (same gap as under 'point')."
+        },
+        {
+          "part": "right",
+          "statement": "At steady state, serum concentration of a substance equals its production (excretion) rate divided by its clearance.",
+          "page": 600,
+          "note": "The page gives the clearance formula (clearance = urine concentration x urine flow / plasma concentration). The rearrangement, and the step that excretion equals production at steady state, are the draft's derivation, not sentences on the page."
+        },
+        {
+          "part": "right",
+          "statement": "Aging decreases glomerular filtration rate.",
+          "page": 225
+        },
+        {
+          "part": "right",
+          "statement": "Normal glomerular filtration rate is about 100 mL/min, and creatinine clearance approximates it (slightly overestimating it).",
+          "page": 600
+        },
+        {
+          "part": "right",
+          "statement": "A fall in glomerular filtration rate raises plasma creatinine concentration.",
+          "page": 600,
+          "note": "carried by the figure on this page (plasma creatinine plotted against glomerular filtration rate)"
+        },
+        {
+          "part": "right",
+          "statement": "Aging decreases skeletal muscle mass (sarcopenia).",
+          "page": 225
+        },
+        {
+          "part": "right",
+          "statement": "With aging, renal clearance of drugs falls and older patients often require reduced doses.",
+          "page": 229
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aging decreases hepatic mass and blood flow, which decreases first-pass metabolism.",
+          "page": 229
+        },
+        {
+          "part": "wrong.A",
+          "statement": "First-pass metabolism is one reason the bioavailability of an oral dose is typically less than 100%.",
+          "page": 229
+        },
+        {
+          "part": "wrong.A",
+          "statement": "First-pass metabolism has no part in the production or filtration of creatinine.",
+          "page": null,
+          "note": "not stated in First Aid; searched: creatinine, first-pass. It follows from first-pass metabolism being described only for oral drugs on First Aid 2026 p. 229 and creatinine being handled by the kidney on First Aid 2026 p. 600."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Aging decreases the number of nephrons, and this accompanies the decrease in glomerular filtration rate.",
+          "page": 225
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Less filtration raises the serum creatinine concentration.",
+          "page": 600,
+          "note": "carried by the figure on this page (plasma creatinine plotted against glomerular filtration rate)"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Aging decreases renal blood flow.",
+          "page": 225
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Renal blood flow equals renal plasma flow divided by (1 minus hematocrit), so a fall in renal blood flow means a fall in renal plasma flow.",
+          "page": 600,
+          "note": "The page gives the formula; that plasma flow falls with blood flow assumes an unchanged hematocrit and is the draft's step. The book's aging pages speak of renal blood flow, not renal plasma flow, the option's term."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "With aging, decreased renal mass and blood flow go with a decreased glomerular filtration rate.",
+          "page": 229
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Aging increases total body fat, which increases the volume of distribution of lipophilic drugs and their half-life.",
+          "page": 229
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Body fat does not lower creatinine production or change its filtration.",
+          "page": null,
+          "note": "not found in First Aid; searched: creatinine, body fat, muscle mass. Depends on the same unstated fact that creatinine comes from muscle."
+        },
+        {
+          "part": "right",
+          "statement": "An estimated creatinine clearance is calculated from age, weight and serum creatinine.",
+          "page": null,
+          "note": "the estimating equation is not in First Aid; general knowledge, for the owner to confirm"
+        }
+      ]
     }
   ]
 }
