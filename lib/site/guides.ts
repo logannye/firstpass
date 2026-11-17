@@ -50,14 +50,15 @@ export const GUIDES = {
     checked: '2026-11-16',
   },
   // "Practice exam" and "simulation" are what people search with, so the
-  // title and the description carry them. They are not what firstpass calls
+  // address, the title and the description carry "practice exam" and the
+  // description carries "simulation". They are not what firstpass calls
   // itself (docs/POSITIONING.md, "Words"); the page says "rehearsal".
   fullRehearsal: {
     path: '/step-1-practice-exam',
     title: 'Step 1 practice exam: a full test-day rehearsal',
     description:
       'How to take a full-length USMLE Step 1 practice exam as a test-day simulation: fourteen timed ' +
-      'blocks, real break time, the same screen. What to use, and how.',
+      'blocks, planned breaks, the same screen. What to use, and how.',
     link: 'A full rehearsal, step by step',
     short: 'A full rehearsal',
     checked: '2026-11-16',
@@ -86,9 +87,10 @@ export function longDate(iso: string): string {
 // Both guides send the reader there as well: firstpass is practice in
 // addition to the exam's own materials, never instead of them.
 export const USMLE_STEP1_MATERIALS = 'https://www.usmle.org/exam-resources/step-1-materials';
-// Where the USMLE states the format of the Step 1 day, and where it announced
-// the change of 2026-05-14. A page that says what the format is sends the
-// reader to both.
+// Where the USMLE states the format of the Step 1 day, and its notice of
+// 2026-05-14 that the new software, and with it the new format, is in place.
+// (It announced the change earlier, in notices of 2026-02-05 and 2026-03-10.)
+// A page that says what the format is sends the reader to both.
 export const USMLE_STEP1_FORMAT = 'https://www.usmle.org/step-exams/step-1';
 export const USMLE_2026_CHANGE = 'https://www.usmle.org/test-delivery-software-updates-place-step-1';
 // Where the NBME, which co-sponsors the USMLE, sells its self-assessments.

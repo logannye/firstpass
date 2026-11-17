@@ -1,5 +1,6 @@
 import { ABOUT } from './about.ts';
 import { GUIDES, longDate } from './guides.ts';
+import { INDEPENDENCE } from './independence.ts';
 import { POSITIONING } from './positioning.ts';
 import { onePaymentPriceSentence, priceSentence } from './pricing-copy.ts';
 import { ALTERNATE_NAMES, type ShownOffer } from './structured-data.ts';
@@ -7,10 +8,13 @@ import { ALTERNATE_NAMES, type ShownOffer } from './structured-data.ts';
 // /llms.txt: a short plain-text index of the pages worth reading, in the form
 // proposed at llmstxt.org for an assistant that fetches a site while it
 // answers. No assistant has said that it reads the file. It costs nearly
-// nothing, so it is here, and it is kept to what the pages already say: each
-// line is read from the page it points at, and nothing is written for this
-// file alone. app/llms.txt/route.ts serves it; test/unit/llms.test.mjs holds
-// it.
+// nothing, so it is here, and it is kept to what the pages already say: a
+// guide's line and the About page's are that page's own title and
+// description, and the tagline, the promise, the independence sentence and
+// the price are read from where the site keeps them. Three lines are typed
+// here: the sentence that says which firstpass this is, and what the sample
+// block and an account are. app/llms.txt/route.ts serves the file;
+// test/unit/llms.test.mjs holds it.
 //
 // A price is given only for an offer that is on sale, and the plans page is
 // listed only then, as everywhere else. A guide's line carries the search
@@ -27,7 +31,7 @@ export function llmsText(siteUrl: string, offer: ShownOffer): string {
     `firstpass (also written ${ALTERNATE_NAMES.join(' or ')}) is a practice tool for medical students ` +
       `preparing for USMLE Step 1, at ${host}. ${POSITIONING.promise}`,
     '',
-    'firstpass is independent. It is not affiliated with the FSMB or the NBME.',
+    INDEPENDENCE,
     '',
     '## Guides to the exam',
     '',

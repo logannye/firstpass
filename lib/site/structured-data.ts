@@ -1,6 +1,7 @@
 import type { FullAccessOffer } from '../billing/runtime.ts';
 import { ABOUT } from './about.ts';
 import type { Guide } from './guides.ts';
+import { NOT_AFFILIATED } from './independence.ts';
 import { LEGAL } from './legal.ts';
 import { POSITIONING } from './positioning.ts';
 import { onePaymentPriceSentence, priceSentence } from './pricing-copy.ts';
@@ -41,14 +42,27 @@ export function graphIds(siteUrl: string) {
 function offersOf(siteUrl: string, offer: ShownOffer) {
   const free = { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD', url: `${siteUrl}/signup` };
   if (offer === 'none') return [free];
-  const once = offer === 'one_payment';
+  const paid = { '@type': 'Offer', name: 'Full access' };
+  const url = `${siteUrl}/pricing`;
+  if (offer === 'one_payment') {
+    return [free, {
+      ...paid, price: String(LEGAL.payments.onePaymentUsd), priceCurrency: 'USD',
+      description: onePaymentPriceSentence(), url,
+    }];
+  }
+  // The monthly plan is several payments. One payment given as the price
+  // would read as the whole cost, so it is stated as a price for each month
+  // and the number of months it is billed.
   return [free, {
-    '@type': 'Offer',
-    name: 'Full access',
-    price: String(once ? LEGAL.payments.onePaymentUsd : LEGAL.payments.priceUsd),
-    priceCurrency: 'USD',
-    description: once ? onePaymentPriceSentence() : priceSentence(),
-    url: `${siteUrl}/pricing`,
+    ...paid,
+    priceSpecification: {
+      '@type': 'UnitPriceSpecification',
+      price: String(LEGAL.payments.priceUsd),
+      priceCurrency: 'USD',
+      unitCode: 'MON',
+      billingDuration: LEGAL.payments.paymentsToCap,
+    },
+    description: priceSentence(), url,
   }];
 }
 
@@ -81,7 +95,7 @@ export function siteGraph(siteUrl: string, offer: ShownOffer) {
         description: POSITIONING.promise,
         disambiguatingDescription:
           `An independent practice tool for USMLE Step 1, at ${new URL(siteUrl).host}. ` +
-          'Not affiliated with the FSMB or the NBME.',
+          `${NOT_AFFILIATED[0].toUpperCase()}${NOT_AFFILIATED.slice(1)}.`,
         applicationCategory: 'EducationalApplication',
         operatingSystem: 'Any',
         about: EXAM,

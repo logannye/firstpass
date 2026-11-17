@@ -89,10 +89,12 @@ for (const path of GUIDE_PATHS) {
     const links = [...main.matchAll(/<a [^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)]
       .map((m) => [m[1], visible(m[2]).trim()]);
     assert.deepEqual(links.slice(-2), [['/sample', 'Try a sample block'], ['/signup', 'Create account']]);
-    // Another guide is one click away, from the page's own words and not
-    // only from the footer.
-    const others = GUIDE_PATHS.filter((other) => other !== path);
-    assert.ok(links.some(([href]) => others.includes(href.split('#')[0])), `${path} links to no other guide`);
+    // Every other guide is one click away, from the page's own column and
+    // not only from the footer: the frame lists them under the last section,
+    // in the words every link to them uses.
+    const more = (main.match(/<nav aria-label="More guides"[\s\S]*?<\/nav>/) ?? [''])[0];
+    const listed = [...more.matchAll(/<a [^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => [m[1], visible(m[2]).trim()]);
+    assert.deepEqual(listed, Object.values(GUIDES).filter((g) => g.path !== path).map((g) => [g.path, g.link]), `${path} does not list the other guides`);
   });
 }
 

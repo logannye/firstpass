@@ -151,6 +151,9 @@ test('the guides keep to the limits of the positioning', () => {
       for (const [pattern, what] of banned) {
         assert.doesNotMatch(text, pattern, `GUIDES.${key}.${field} has ${what}`);
       }
+      // The pages may say "the real day" of the exam. A line in a search
+      // result has no room to say which is meant, so it does not say "real".
+      assert.doesNotMatch(text, /\b(real|authentic)\b/i, `GUIDES.${key}.${field} has a word from the "Not" column`);
     }
   }
 });
@@ -168,6 +171,27 @@ test('one sentence, on the rehearsal guide, says what others call a full rehears
     const says = /simulation/.test(guide.description);
     assert.equal(says, key === 'fullRehearsal', `GUIDES.${key}.description ${says ? 'says' : 'does not say'} "simulation"`);
   }
+});
+
+// "Practice exam" is the other search word. It is in the rehearsal guide's
+// address, title and description, which are what a search result, a shared
+// link, the page's structured data and /llms.txt print, and in the one
+// sentence above. docs/POSITIONING.md, "Words", says so in the same terms.
+test('"practice exam" is said where a search result is built, in the one sentence, and nowhere else', () => {
+  for (const file of WORD_FILES) {
+    assert.doesNotMatch(copy(file).replace(CALLED_ELSEWHERE, ' '), /practice exams?/i, `${file} says "practice exam" in its own words`);
+  }
+  for (const [key, guide] of Object.entries(GUIDES)) {
+    const rehearsal = key === 'fullRehearsal';
+    assert.equal(/practice-exam/.test(guide.path), rehearsal, `GUIDES.${key}.path`);
+    for (const field of ['title', 'description', 'link', 'short']) {
+      const says = /practice exam/i.test(guide[field]);
+      assert.equal(says, rehearsal && (field === 'title' || field === 'description'), `GUIDES.${key}.${field} ${says ? 'says' : 'does not say'} "practice exam"`);
+    }
+  }
+  const words = read('docs/POSITIONING.md').replace(/\s+/g, ' ');
+  assert.match(words, /`\/step-1-practice-exam` carries them in its address, its title and its description/);
+  assert.match(words, /One sentence on that page says them to a reader/);
 });
 
 test('the guides send the reader to the exam’s own practice materials too', () => {
@@ -259,7 +283,7 @@ test('the frame says when the page was checked, to a reader and to a machine', (
     './SiteChrome': { SiteFooter: () => jsx.jsx('footer', {}), buttonPrimary: '', buttonQuiet: '' },
     './Wordmark': { Wordmark: () => jsx.jsx('span', { children: 'firstpass' }) },
     './JsonLd': { JsonLd },
-    '@/lib/site/guides': { longDate },
+    '@/lib/site/guides': { longDate, GUIDES },
     '@/lib/site/structured-data': structured,
     '@/lib/site/url': { SITE_URL: 'https://firstpass.test' },
   });

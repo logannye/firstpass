@@ -148,12 +148,18 @@ questions.
 they belong in search keywords and page descriptions where they help someone
 find the site. They are not what firstpass calls itself.
 
-One sentence, on one page, says them to a reader. `/step-1-practice-exam` is
-the page for people who searched with those words, and it tells them once
-that they are in the right place: "You may have seen it called a full-length
-practice exam or a test-day simulation." Everywhere else on that page, and on
-every other, it is a rehearsal. `test/unit/guides.test.mjs` holds the
-sentence to that one place.
+One page is written for people who searched with those words.
+`/step-1-practice-exam` carries them in its address, its title and its
+description: "practice exam" in all three, "simulation" in the description.
+Those three are what a search result prints, and the same title and
+description are printed by a shared link's card, the page's structured data
+and `/llms.txt`, so the words appear in each of those too.
+
+One sentence on that page says them to a reader, once, so that someone who
+searched with them knows they are in the right place: "You may have seen it
+called a full-length practice exam or a test-day simulation." Everywhere else
+on that page, and on every other, it is a rehearsal.
+`test/unit/guides.test.mjs` holds the words to those places.
 
 The voice is calm, plain and specific, in the second person. Short
 sentences. No exclamation marks, no countdown clocks, no "don't fail". The
@@ -263,7 +269,8 @@ pretends to be.
 
 `/llms.txt` (`lib/site/llms.ts`) is a short plain-text index of the pages
 above for assistants that look for one. No assistant has said that it reads
-the file, so nothing is written for it alone.
+the file, so it is kept to what the pages already say, and it carries the
+independence sentence in full because it travels without a footer.
 
 Being found is checked on the first of each month. Ask ChatGPT, Claude,
 Gemini, Perplexity and Copilot each of these, and record whether firstpass is

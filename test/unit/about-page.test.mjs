@@ -150,6 +150,19 @@ test('the page says nothing about the operator’s profession, and gives no size
   }
 });
 
+// The questions are firstpass's own, and the exam's outline is the USMLE's.
+// A review found the page said "It shows Step 1 questions", which reads as the
+// exam's, and "that Step 1 publishes", which names the wrong publisher.
+test('the page says whose questions these are, and who publishes the exam’s outline', () => {
+  for (const [name, state] of Object.entries(STATES)) {
+    const page = text(state);
+    assert.match(page, /It shows practice questions for Step 1 on a screen laid out like the one at the test center/, name);
+    assert.doesNotMatch(page, /shows Step 1 questions/, name);
+    assert.match(page, /the bank is built to the share of the exam that the USMLE publishes for each organ system/, name);
+    assert.doesNotMatch(page, /Step 1 publishes/, name);
+  }
+});
+
 test('the day the page describes is the day the exam shell runs', () => {
   const minutes = (ms) => ms / 60000;
   const words = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen'];

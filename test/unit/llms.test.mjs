@@ -14,6 +14,7 @@ import { onePaymentPriceSentence, priceSentence } from '../../lib/site/pricing-c
 import { ALTERNATE_NAMES } from '../../lib/site/structured-data.ts';
 import { CRAWL_DISALLOWED } from '../../lib/site/url.ts';
 import { llmsText } from '../../lib/site/llms.ts';
+import { INDEPENDENCE, NOT_AFFILIATED } from '../../lib/site/independence.ts';
 
 const SITE = 'https://firstpass.test';
 const read = (rel) => readFileSync(new URL(`../../${rel}`, import.meta.url), 'utf8');
@@ -31,8 +32,22 @@ test('the file opens with the name, the one-line form, and which firstpass this 
       `firstpass (also written ${ALTERNATE_NAMES.join(' or ')}) is a practice tool for medical students ` +
       'preparing for USMLE Step 1, at firstpass.test.'), offer);
     assert.ok(text.includes(POSITIONING.promise), offer);
-    assert.ok(text.includes('firstpass is independent. It is not affiliated with the FSMB or the NBME.'), offer);
+    // The independence sentence in full, as the footer of every page has it
+    // (docs/POSITIONING.md, "No affiliation"): this file travels without one.
+    assert.ok(text.split('\n').includes(INDEPENDENCE), `${offer}: the independence sentence is not on a line of its own`);
     assert.ok(text.endsWith('\n') && !text.endsWith('\n\n'), `${offer}: the file does not end on one line break`);
+  }
+});
+
+// One sentence, said the same way wherever there is no footer to say it.
+test('the independence sentence is the footer’s, word for word, and is typed in one place', () => {
+  assert.equal(INDEPENDENCE, `firstpass is an independent practice tool. It is ${NOT_AFFILIATED}.`);
+  assert.equal(NOT_AFFILIATED, 'not affiliated with, endorsed by, or produced by the FSMB or the NBME');
+  const flat = (rel) => read(rel).replace(/\s+/g, ' ');
+  assert.ok(flat('components/site/SiteChrome.tsx').includes(INDEPENDENCE), 'the footer says something else');
+  assert.ok(flat('app/terms/page.tsx').includes(`It is ${NOT_AFFILIATED}`), 'the terms say something else');
+  for (const file of ['lib/site/llms.ts', 'lib/site/structured-data.ts']) {
+    assert.doesNotMatch(read(file), /affiliated with|endorsed by/, `${file} types the sentence instead of reading it`);
   }
 });
 

@@ -72,10 +72,10 @@ const sections: LegalSection[] = [
     body: (
       <>
         <p>
-          firstpass runs in a web browser. It shows Step 1 questions on a screen laid out like the one at
-          the test center, with the tools in the same places: the question list, Mark, strikeout,
-          highlighting, notes, lab values, the calculator and the clock. It is an independent rebuild of
-          the screen, the tools and the timing, with original questions.
+          firstpass runs in a web browser. It shows practice questions for Step 1 on a screen laid out
+          like the one at the test center, with the tools in the same places: the question list, Mark,
+          strikeout, highlighting, notes, lab values, the calculator and the clock. It is an independent
+          rebuild of the screen, the tools and the timing, with original questions.
         </p>
         <p>
           It also runs the whole test day in the current format: fourteen 30-minute blocks of 20
@@ -127,8 +127,8 @@ const sections: LegalSection[] = [
         </ul>
         <p>
           The questions are original. Each is a clinical vignette written in the form of the exam&rsquo;s
-          own sample questions, and the bank is built to the share of the exam that Step 1 publishes for
-          each organ system.
+          own sample questions, and the bank is built to the share of the exam that the USMLE publishes
+          for each organ system.
         </p>
         <p>
           Some questions show a photograph, a radiograph, a scan or a picture taken through a microscope.{' '}

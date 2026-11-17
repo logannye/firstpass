@@ -13,16 +13,21 @@ export const generateMetadata = guideMetadata(GUIDES.fullRehearsal);
 // rehearsal, here and everywhere else, and test/unit/guides.test.mjs holds
 // the page to that.
 //
-// Statements about the exam. The format is the one on /step-1-test-day, read
-// again at usmle.org/step-exams/step-1 on 2026-11-16. What the USMLE and the
-// NBME offer for practice was read the same day: the tutorial, the sample
-// questions and the practice session "at Prometric to become more familiar
-// with a real test center environment" at
-// usmle.org/exam-resources/step-1-materials, and the Comprehensive Basic
-// Science Self-Assessment, "for students planning to take the USMLE Step 1",
-// to "evaluate your readiness", at nbme.org/examinees/self-assessments. That
+// Statements about the exam, each read on 2026-11-16. The format is the one
+// at usmle.org/step-exams/step-1. That there is a block clock and a day
+// clock, and that break time is one total spent between blocks, is from
+// usmle.org/what-to-know/exam-day-information/break-time. What the USMLE and
+// the NBME offer for practice: the tutorial, the sample test questions and
+// the practice session "at Prometric to become more familiar with a real test
+// center environment" at usmle.org/exam-resources/step-1-materials; that the
+// session is for registered examinees, for a fee, and that the exam gives
+// laminated writing surfaces and a marker at an assigned testing station, at
+// usmle.org/common-questions; and the Comprehensive Basic Science
+// Self-Assessment, "for students planning to take the USMLE Step 1", to
+// "evaluate your readiness", at nbme.org/examinees/self-assessments. That
 // the NBME co-sponsors the USMLE is the USMLE's own phrase, in its notice of
-// 2026-05-14. The laminated writing surfaces are from /step-1-test-day.
+// 2026-05-14. test/unit/guide-pages.test.mjs holds the sentences a review
+// found had said more than these pages do.
 //
 // The steps under "How to run one" are this page's suggestions, not the
 // exam's rules, and the section says so before it gives them.
@@ -39,11 +44,11 @@ const MATCH: [string, string][] = [
 const KINDS: [string, string][] = [
   [
     'The USMLE’s tutorial and sample questions',
-    'The exam’s own questions, in its own software, free on its site. The closest look there is at how the exam asks.',
+    'The USMLE’s own sample test questions, in its own test software, on its site. A look at how the exam asks and how its screen works.',
   ],
   [
     'A practice session at a test center',
-    'The room: check-in, the locker, the proctor and the workstation. The USMLE offers one at Prometric test centers.',
+    'The test center itself. The USMLE offers registered examinees a practice session at a Prometric test center, for a fee, to become familiar with the place.',
   ],
   [
     'The NBME’s self-assessment',
@@ -109,8 +114,8 @@ const sections: GuideSection[] = [
           self-assessment is on <a href={NBME_SELF_ASSESSMENTS}>the NBME&rsquo;s site</a>.
         </p>
         <p>
-          A question bank and the exam&rsquo;s own materials teach you the medicine and measure it. A
-          rehearsal makes the exam itself familiar.
+          A question bank is for learning the medicine, and the self-assessment is for judging your
+          readiness. A rehearsal makes the day itself familiar.
         </p>
       </>
     ),
@@ -123,7 +128,7 @@ const sections: GuideSection[] = [
         <p>These are suggestions, not rules of the exam.</p>
         <ol>
           <li>Choose a day with eight free hours. If you have an appointment, start at its hour.</li>
-          <li>Sit at a desk, at a laptop or a desktop computer. The exam is taken at a test center workstation.</li>
+          <li>Sit at a desk, at a laptop or a desktop computer. The exam is taken at a testing station in a test center.</li>
           <li>
             Decide where your breaks go before you start. One plan that uses all 55 minutes is in{' '}
             <Link href={`${GUIDES.testDay.path}#hour-by-hour`}>the test day, hour by hour</Link>.
@@ -134,7 +139,7 @@ const sections: GuideSection[] = [
           </li>
           <li>Leave the screen for your breaks, and eat when you plan to eat on the day.</li>
           <li>
-            For notes and arithmetic, the exam gives you laminated writing surfaces and markers. A sheet
+            For notes and arithmetic, the exam gives you laminated writing surfaces and a marker. A sheet
             of paper and a pen is close enough.
           </li>
           <li>Stop when the eight hours are up, as the day does.</li>

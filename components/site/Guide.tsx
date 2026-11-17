@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { longDate, type Guide } from '@/lib/site/guides';
+import { GUIDES, longDate, type Guide } from '@/lib/site/guides';
 import { guideGraph } from '@/lib/site/structured-data';
 import { SITE_URL } from '@/lib/site/url';
 import { JsonLd } from './JsonLd';
@@ -25,6 +25,9 @@ export const guideTd = 'py-3 align-top text-muted';
 // last checked (`guide.checked`), and the same day is in the structured data
 // printed with it. A reader, a search engine and an assistant all weigh a
 // page about a changing exam by its date.
+//
+// Under the last section the page lists the other guides, so each one leads
+// to all the others from its own column and not only from the footer.
 export function GuidePage({ guide, title, lede, note, figure, sections, close }: {
   guide: Guide;
   title: string;
@@ -78,6 +81,14 @@ export function GuidePage({ guide, title, lede, note, figure, sections, close }:
                   {s.body}
                 </section>
               ))}
+              <nav aria-label="More guides">
+                <h2>The other guides</h2>
+                <ul>
+                  {Object.values(GUIDES).filter((other) => other.path !== guide.path).map((other) => (
+                    <li key={other.path}><Link href={other.path}>{other.link}</Link></li>
+                  ))}
+                </ul>
+              </nav>
             </div>
           </div>
         </div>

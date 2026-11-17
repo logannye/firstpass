@@ -12,10 +12,14 @@ export const generateMetadata = guideMetadata(GUIDES.changes2026);
 // new format, or who was told "seven blocks" and wants to know whether that
 // is still true. Every statement about the exam here was read on 2026-11-16
 // at the USMLE's own pages: its Step 1 page, which gives both formats side by
-// side; its notice of 2026-05-14 that the new software is in place; and its
+// side; its notice of 2026-05-14 that the new software is in place; its
 // notice of 2026-03-10, which has the table of old and new and its advice on
-// preparing. The words are this page's own; the pull request that added the
-// page lists the source of each fact.
+// preparing (the first announcement was a notice of 2026-02-05); its sample
+// test questions page; and its page on break time, which says breaks are the
+// time spent between blocks. The words are this page's own, and they say no
+// more than those pages do: the pull request that added the page lists the
+// source of each fact, and test/unit/guide-pages.test.mjs holds the sentences
+// a review found had said more.
 //
 // The "now" column is also the day firstpass runs. test/unit/guides.test.mjs
 // holds the two together, so a change to one without the other fails there.
@@ -56,9 +60,9 @@ const sections: GuideSection[] = [
           </tbody>
         </table>
         <p>
-          The blocks are half as long and there are twice as many of them. Ten minutes moved from the
-          tutorial to break time. The number of questions and the length of the day stayed where they
-          were.
+          The blocks are half as long and there are twice as many of them. The tutorial is ten minutes
+          shorter and the minimum break time is ten minutes longer. The number of questions and the
+          length of the day stayed where they were.
         </p>
       </>
     ),
@@ -77,8 +81,8 @@ const sections: GuideSection[] = [
           60 minutes, and it allows 90 seconds a question now, at 20 in 30.
         </p>
         <p>
-          So are the rules inside a block. You can move between its questions, change your answers and go
-          back to the ones you marked. Once a block is closed, it cannot be opened again.
+          So are the rules inside a block. You can review its questions while it is open. Once a block is
+          closed, it cannot be opened again.
         </p>
       </>
     ),
@@ -89,7 +93,7 @@ const sections: GuideSection[] = [
     body: (
       <>
         <p>
-          The blocks changed because the software did. In 2026 the USMLE moved all three Step exams to new
+          The blocks changed along with the software. In 2026 the USMLE moved all three Step exams to new
           test delivery software, and Step 1 was the last of them to move.
         </p>
         <p>
@@ -116,8 +120,8 @@ const sections: GuideSection[] = [
             when.
           </li>
           <li>
-            A block closes for good every half hour. A question you marked has to be settled within its
-            own 30 minutes.
+            A block closes for good every half hour. A question you left for later has to be settled
+            within its own 30 minutes.
           </li>
           <li>
             A slow start costs more of a block. Five minutes lost is a sixth of a 30-minute block. It was
@@ -141,13 +145,13 @@ const sections: GuideSection[] = [
     body: (
       <>
         <p>
-          Schedules, break plans and timing advice written before May 2026 describe the earlier format:
-          seven blocks, an hour each, up to 40 questions. A plan built for six gaps does not fit a day
-          with thirteen.
+          A schedule, a break plan or timing advice that says seven blocks describes the earlier format:
+          an hour a block, up to 40 questions. A plan built for six gaps does not fit a day with
+          thirteen.
         </p>
         <p>
           Check the date of anything you rely on. The USMLE states the current format on{' '}
-          <a href={USMLE_STEP1_FORMAT}>its Step 1 page</a>, and announced the change in{' '}
+          <a href={USMLE_STEP1_FORMAT}>its Step 1 page</a>, and said the new software was in place in{' '}
           <a href={USMLE_2026_CHANGE}>a notice of May 14, 2026</a>.
         </p>
       </>
@@ -160,9 +164,9 @@ const sections: GuideSection[] = [
       <>
         <h3>The exam&rsquo;s own materials</h3>
         <p>
-          The USMLE publishes <a href={USMLE_STEP1_MATERIALS}>a tutorial and practice blocks</a> in the new
-          software, and asks anyone testing on or after May 14, 2026 to use them to get used to the
-          30-minute blocks. Do that first.
+          The USMLE publishes <a href={USMLE_STEP1_MATERIALS}>a tutorial and sample test questions</a> in
+          the new software, and says anyone testing on or after May 14, 2026 should use them to become
+          familiar with the 30-minute blocks. Do that first.
         </p>
         <h3>firstpass</h3>
         <p>

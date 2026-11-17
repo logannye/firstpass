@@ -176,6 +176,9 @@ test('the landing page describes the site in structured data, and claims nothing
   assert.equal(app.applicationCategory, 'EducationalApplication');
   assert.equal(app.about.name, 'USMLE Step 1');
   assert.ok(app.disambiguatingDescription.includes(new URL(origin).host), 'the application does not say which host it is');
+  // The data travels without a footer, so it carries the independence
+  // sentence in full (docs/POSITIONING.md, "No affiliation").
+  assert.match(app.disambiguatingDescription, /Not affiliated with, endorsed by, or produced by the FSMB or the NBME\.$/);
   assert.deepEqual(app.offers.map((offer) => [offer.name, offer.price, offer.priceCurrency]), [['Free', '0', 'USD']]);
   assert.equal(new URL(app.offers[0].url).origin, origin);
   assert.equal((block.match(/"price"/g) ?? []).length, 1, 'a price is stated beyond the free account');
@@ -262,6 +265,8 @@ test('/llms.txt is plain text, on the sitemap’s host, and every page it lists 
   const body = await res.text();
   assert.match(body, /^# firstpass\n/);
   assert.doesNotMatch(body, /US\$|\/pricing/);
+  // No footer travels with this file, so it says the footer's sentence itself.
+  assert.match(body, /\nfirstpass is an independent practice tool\. It is not affiliated with, endorsed by, or produced by the FSMB or the NBME\.\n/);
   const listed = [...body.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1]);
   assert.ok(listed.length >= GUIDE_PATHS.length + 2);
   for (const url of listed) {

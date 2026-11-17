@@ -11,6 +11,7 @@ import { POSITIONING } from '../../lib/site/positioning.ts';
 import { onePaymentPriceSentence, priceSentence } from '../../lib/site/pricing-copy.ts';
 import { GUIDES } from '../../lib/site/guides.ts';
 import { ABOUT } from '../../lib/site/about.ts';
+import { NOT_AFFILIATED } from '../../lib/site/independence.ts';
 import { ALTERNATE_NAMES, aboutGraph, graphIds, guideGraph, jsonLdText, siteGraph } from '../../lib/site/structured-data.ts';
 
 const SITE = 'https://firstpass.test';
@@ -49,7 +50,8 @@ test('the application says which firstpass this is, what it is for and who it is
   });
   // The one line that separates it from the other products with the name.
   assert.equal(app.disambiguatingDescription,
-    'An independent practice tool for USMLE Step 1, at firstpass.test. Not affiliated with the FSMB or the NBME.');
+    'An independent practice tool for USMLE Step 1, at firstpass.test. ' +
+    'Not affiliated with, endorsed by, or produced by the FSMB or the NBME.');
 });
 
 test('a price is stated only for what is on sale', () => {
@@ -60,10 +62,21 @@ test('a price is stated only for what is on sale', () => {
     '@type': 'Offer', name: 'Full access', price: String(LEGAL.payments.onePaymentUsd), priceCurrency: 'USD',
     description: onePaymentPriceSentence(), url: `${SITE}/pricing`,
   }]);
+  // The monthly plan is several payments, so it is stated as a price for each
+  // month and the number of months it is billed (schema.org,
+  // UnitPriceSpecification: billingDuration, with the unit in unitCode; read
+  // 2026-11-16). A bare price of one payment would read as the whole cost.
+  const monthly = offersOf('capped')[1];
   assert.deepEqual(offersOf('capped'), [free, {
-    '@type': 'Offer', name: 'Full access', price: String(LEGAL.payments.priceUsd), priceCurrency: 'USD',
+    '@type': 'Offer', name: 'Full access',
+    priceSpecification: {
+      '@type': 'UnitPriceSpecification', price: String(LEGAL.payments.priceUsd), priceCurrency: 'USD',
+      unitCode: 'MON', billingDuration: LEGAL.payments.paymentsToCap,
+    },
     description: priceSentence(), url: `${SITE}/pricing`,
   }]);
+  assert.ok(!('price' in monthly), 'the monthly plan states one payment as its price');
+  assert.ok(LEGAL.payments.paymentsToCap > 1);
   assert.doesNotMatch(JSON.stringify(siteGraph(SITE, 'none')), /pricing|US\$/);
 });
 
@@ -71,7 +84,10 @@ test('nothing is claimed that firstpass does not have', () => {
   for (const offer of ['none', 'capped', 'one_payment']) {
     const text = JSON.stringify(siteGraph(SITE, offer));
     assert.doesNotMatch(text, /aggregateRating|ratingValue|"review"|reviewCount|userInteractionCount|award/i, offer);
-    assert.doesNotMatch(text, /official|endorsed|\bbest\b|\bleading\b/i, offer);
+    // The independence sentence is the one place "endorsed" belongs.
+    const said = NOT_AFFILIATED[0].toUpperCase() + NOT_AFFILIATED.slice(1);
+    assert.ok(text.includes(said), offer);
+    assert.doesNotMatch(text.replace(said, ' '), /official|endorsed|\bbest\b|\bleading\b/i, offer);
   }
 });
 

@@ -653,8 +653,14 @@ place, `lib/site/page-metadata.ts`, for the guides, `/about` and the plans
 page.
 
 `/llms.txt` is a short plain-text index of the guides and `/about` for
-assistants that look for one (`lib/site/llms.ts`). Every line is read from
-the page it points at.
+assistants that look for one (`lib/site/llms.ts`). A page's line is that
+page's own title and description, and the tagline, the promise, the
+independence sentence (`lib/site/independence.ts`) and the price are read
+from where the site keeps them.
+
+Every guide lists the other guides under its last section
+(`components/site/Guide.tsx`), so each leads to all the others from its own
+column and not only from the footer.
 
 Bing, and the search engines that share its IndexNow protocol, can be told
 which pages exist instead of being left to find them. Google does not take
