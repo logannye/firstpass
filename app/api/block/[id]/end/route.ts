@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
 import { approvedExplanation } from '@/lib/exam/explanations';
+import { REPORTS_START } from '@/lib/exam/report-core';
 import {
   examSessionSnapshot,
   normalizeExamSession,
@@ -90,7 +91,7 @@ export async function POST(
   const db = serviceClient();
   const { data: block } = await db
     .from('blocks')
-    .select('id, item_ids, status, mode, exam_session_id, block_index')
+    .select('id, item_ids, status, mode, exam_session_id, block_index, started_at')
     .eq('id', id)
     .eq('user_id', auth.user.id)
     .maybeSingle();
@@ -236,9 +237,9 @@ export async function POST(
   const chosenById = Object.fromEntries((responses ?? []).map((r) => [r.item_id, r.chosen]));
 
   // chosenText and answerText are the wording of the two options, for the
-  // answer key the finished-block panel prints (js/modals.js). The block's
-  // questions cannot be reopened, so a letter alone would tell the student
-  // little. Nothing new is disclosed: the options went to the browser with
+  // answer key the finished-block panel prints (js/modals.js). That panel
+  // cannot reopen the block's questions, so a letter alone would tell the
+  // student little. Nothing new is disclosed: the options went to the browser with
   // the block, and the key letter is already in this response.
   type Result = {
     itemId: string; chosen: string | null; answer: string | null; correct: boolean;
@@ -258,5 +259,12 @@ export async function POST(
   return NextResponse.json({
     results,
     score: { right: results.filter((r: Result) => r.correct).length, total: results.length },
+    // Where this block is read again, one question at a time
+    // (app/dashboard/blocks/[id]). The finished-block panel links to it and
+    // builds no address of its own (js/modals.js). That page shows no block
+    // begun before reports began (lib/exam/block-review.ts), and one left
+    // open since then can still be finished today: it is given no address,
+    // because the link would lead to "no such page".
+    ...(Date.parse(block.started_at) >= Date.parse(REPORTS_START) ? { review: `/dashboard/blocks/${block.id}` } : {}),
   }, { headers: { 'Cache-Control': 'private, no-store' } });
 }

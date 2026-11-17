@@ -660,6 +660,29 @@ html.white-on-black #timeWarning .closeButton svg { fill: #fff; }
 .answerKey .keyNone { font-style: italic; }
 .answerKey .keyWrong td:last-child { font-weight: bold; }
 html.white-on-black .answerKey th, html.white-on-black .answerKey td { border-bottom-color: #fff; }
+
+/* The two ways on from a finished block, side by side under the score and
+   above the key (js/modals.js's endBlock() says why above). "Review this
+   block" (reviewLinkMarkup()) is the way from a finished Study Mode block to
+   its review page: a link, drawn as the screen's own button because it is the
+   next thing to do. Like the panel, neither has a counterpart in the driver. */
+.blockEndedActions {
+  margin: 18px 0 0; display: flex; flex-wrap: wrap;
+  justify-content: center; align-items: center; gap: 12px;
+}
+a.reviewBlock {
+  display: inline-block; text-decoration: none;
+  font: bold 10pt var(--font-button); color: #fff;
+  padding: 6px 18px; border: 1px solid var(--chrome); border-radius: 3px;
+  background: linear-gradient(var(--chrome-accent), var(--chrome));
+}
+a.reviewBlock:hover { background: linear-gradient(var(--chrome), var(--chrome-accent)); }
+a.reviewBlock:focus-visible { outline: 2px solid var(--chrome); outline-offset: 2px; }
+html.white-on-black a.reviewBlock { background: #000; color: #fff; border-color: #fff; }
+html.white-on-black a.reviewBlock:hover { background: #fff; color: #000; }
+/* The key's question numbers, when each is a link to its question there. */
+.answerKey tbody th a { color: #283294; }
+html.white-on-black .answerKey tbody th a { color: var(--dark-accent); }
 #ElementDisplayFrameID[hidden] { display: none; }
 
 /* The tab strip is the frame's own <ul>, not the outer driver's larger

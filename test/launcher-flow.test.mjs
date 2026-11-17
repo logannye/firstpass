@@ -1710,6 +1710,8 @@ test('End Block finishes the block, and its Return to Start Screen goes back', a
     footerInert: document.getElementById('ControlPanelFrameID').hasAttribute('inert'),
     focused: document.activeElement.id,
   })), { railInert: true, headerInert: true, footerInert: true, focused: 'backToStart' });
+  // The stub's answer to /end names no review, so none is offered.
+  assert.equal(await page.$('#reviewBlock'), null);
 
   await page.click('#backToStart');
   await page.waitForSelector('#beginBlock');
@@ -1722,6 +1724,103 @@ test('End Block finishes the block, and its Return to Start Screen goes back', a
   await page.reload();
   await page.waitForSelector('#beginBlock');
   assert.deepEqual(await screens(), { launcher: true, exam: false });
+});
+
+// The way from a finished Study Mode block to its review page
+// (app/dashboard/blocks/[id]). The address is the server's, in its answer to
+// /end. The stub's answer carries none, so this test gives one.
+test('a graded block offers its review under the score, and its key links each question', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  const review = '/dashboard/blocks/00000000-0000-4000-8000-0000000000b1';
+  await page.evaluate((address) => {
+    const items = S1.state.railItems();
+    S1.api.endBlock = async () => ({
+      results: items.map((item) => ({ itemId: item.id, chosen: null, answer: 'A', answerText: 'First', correct: false })),
+      score: { right: 0, total: items.length },
+      review: address,
+    });
+  }, review);
+  await page.click('#EndBlock');
+  await page.click('.dialog button[data-action="end"]');
+  await page.waitForSelector('#blockEnded');
+
+  const seen = await page.evaluate(() => {
+    const top = (el) => Math.round(el.getBoundingClientRect().top);
+    const link = document.getElementById('reviewBlock');
+    const score = [...document.querySelectorAll('#blockEnded > p')].find((p) => /You answered/.test(p.textContent));
+    const footer = document.getElementById('ControlPanelFrameID').getBoundingClientRect();
+    return {
+      href: link.getAttribute('href'), text: link.textContent,
+      underScore: top(link) > top(score), aboveKey: top(link) < top(document.querySelector('.answerKey')),
+      focused: document.activeElement.id,
+      numbers: [...document.querySelectorAll('.answerKey tbody th a')].map((a) => [a.getAttribute('href'), a.textContent, a.getAttribute('aria-label')]),
+      footerOnScreen: Math.round(footer.bottom) <= window.innerHeight,
+    };
+  });
+  assert.deepEqual({ ...seen, numbers: seen.numbers.length }, {
+    href: review, text: 'Review this block', underScore: true, aboveKey: true,
+    // The keyboard stays where it was: Enter does not leave the exam.
+    focused: 'backToStart', numbers: 10, footerOnScreen: true,
+  });
+  assert.deepEqual(seen.numbers[0], [`${review}?q=1`, '1', 'Review question 1']);
+  assert.deepEqual(seen.numbers[9], [`${review}?q=10`, '10', 'Review question 10']);
+});
+
+// A key of forty rows is taller than the screen. The keyboard goes to "Return
+// to Start Screen", and the browser scrolls to whatever takes the keyboard:
+// while that button sat under the key, a block of twenty or more arrived
+// showing the foot of its key, with the score and the way to the review
+// scrolled out of sight above it. Ten questions fit, so the test above could
+// not see it.
+test('a long block arrives showing its score and both ways on, above the key', async () => {
+  await page.setViewportSize({ width: 1366, height: 768 });
+  try {
+    await page.check('#size40');
+    await page.click('#beginBlock');
+    await page.waitForSelector('.ITSStemText');
+    await page.evaluate(() => {
+      const items = S1.state.railItems();
+      S1.api.endBlock = async () => ({
+        results: items.map((item) => ({ itemId: item.id, chosen: null, answer: 'A', answerText: 'First', correct: false })),
+        score: { right: 0, total: items.length },
+        review: '/dashboard/blocks/00000000-0000-4000-8000-0000000000b2',
+      });
+    });
+    await page.click('#EndBlock');
+    await page.click('.dialog button[data-action="end"]');
+    await page.waitForSelector('#blockEnded');
+
+    const seen = await page.evaluate(() => {
+      const main = document.getElementById('MainContainerID').getBoundingClientRect();
+      const onScreen = (el) => {
+        const box = el.getBoundingClientRect();
+        return box.top >= main.top && box.bottom <= Math.min(main.bottom, window.innerHeight);
+      };
+      const top = (el) => Math.round(el.getBoundingClientRect().top);
+      const bottom = (el) => Math.round(el.getBoundingClientRect().bottom);
+      const score = [...document.querySelectorAll('#blockEnded > p')].find((p) => /You answered/.test(p.textContent));
+      const link = document.getElementById('reviewBlock'), back = document.getElementById('backToStart');
+      const key = document.querySelector('.answerKey');
+      return {
+        rows: document.querySelectorAll('.answerKey tbody tr').length,
+        score: onScreen(score), link: onScreen(link), back: onScreen(back),
+        focused: document.activeElement.id,
+        // One line: the link and the button are not the same height, so
+        // "one line" is that each is beside the other, not that their tops agree.
+        order: top(score) < top(link) && top(link) < bottom(back) && top(back) < bottom(link) && bottom(back) <= top(key),
+        linkFirst: link.getBoundingClientRect().left < back.getBoundingClientRect().left,
+        keyTallerThanScreen: key.getBoundingClientRect().height > window.innerHeight,
+      };
+    });
+    assert.deepEqual(seen, {
+      rows: 40, score: true, link: true, back: true, focused: 'backToStart',
+      order: true, linkFirst: true, keyTallerThanScreen: true,
+    });
+  } finally {
+    await page.setViewportSize({ width: 1280, height: 1024 });
+  }
 });
 
 // The End Block test above returned to the launcher and checked the SCREEN,

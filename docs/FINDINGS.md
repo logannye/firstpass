@@ -415,6 +415,29 @@ abandon the whole block". End Block — the driver's own control — also return
 to the launcher, so this is the lighter of two paths rather than the only one.
 It lives in a popup and changes no measured geometry.
 
+**The screen after a Study Mode block is ours, and it leads off the exam
+screen.** `endBlock()` in `js/modals.js` covers the frame with a panel: the
+score, *Return to Start Screen* and the answer key. Its comment says why a
+study tool shows what the exam does not at the end of a block. The panel also
+holds a link, *Review this block*, drawn as the exam's button, and each
+question number of the key links to that question on the site's review page
+(`/dashboard/blocks/<id>`), which is a page of the site and not of the exam
+screen. The address is the server's (`review` in the answer to
+`POST /api/block/<id>/end`); the shell checks its shape and builds none, so
+the sample and a block the server did not grade have no link. Exam Mode ends
+a block before this panel is drawn and has neither. Held by
+`test/launcher-flow.test.mjs`, `test/sample-flow.test.mjs` and
+`test/unit/modals.test.mjs`.
+
+**What takes the keyboard decides what is on the screen.** *Return to Start
+Screen* is given the keyboard when the panel appears, and a browser scrolls
+to whatever takes the keyboard. While the button sat under the key, a block
+of 40 at 1366 by 768 arrived showing the foot of its key and the button: the
+score, and the link to the review when it was added, were scrolled out of
+sight above. A block of 10 fits the screen, and the one test of the panel
+used 10. Both controls now sit under the score and above the key, and
+`test/launcher-flow.test.mjs` ends a block of 40.
+
 **Mark Question's words are inside a real `<label for="markBtn">`**, as in the
 driver (`itd-item-frame.txt:2134`): clicking the flag or the text toggles the
 checkbox. An earlier note here described a bare `<span>` and a deliberately

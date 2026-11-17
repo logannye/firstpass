@@ -176,23 +176,49 @@
   }
 
   // The answer key of a finished Study Mode block: one row a question, in the
-  // order the block was sat. /end is the only place the key reaches the
-  // browser, and this is the only place it is shown. An option's wording is
-  // printed beside its letter when the result carries it (answerText and
-  // chosenText), because the questions themselves cannot be reopened.
+  // order the block was sat. /end is the only place the key reaches this
+  // screen, and this is the only place this screen shows it. An option's
+  // wording is printed beside its letter when the result carries it
+  // (answerText and chosenText), because this screen cannot reopen the
+  // questions themselves: the block's review page, of the site, does that.
   function answerCell(letter, text) {
     if (letter == null || letter === "") return '<td class="keyNone">Not answered</td>';
     return '<td>' + esc(letter) + (text ? '. ' + esc(text) : '') + '</td>';
   }
 
-  function answerKeyMarkup(results) {
+  // Where a finished Study Mode block is read again, one question at a time:
+  // the review page of the site (app/dashboard/blocks/[id]). The address is
+  // the server's, from its answer to /end. Nothing here builds one, so the
+  // sample, which has no block on the server, has no review to link to. An
+  // address of any other shape is no address.
+  var REVIEW_ADDRESS = /^\/dashboard\/blocks\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+  function reviewAddress(result) {
+    var at = result && result.review;
+    return typeof at === "string" && REVIEW_ADDRESS.test(at) ? at : null;
+  }
+
+  // A DIVERGENCE, like the panel it sits in: the exam has nothing after a
+  // block but the next block. See docs/FINDINGS.md.
+  function reviewLinkMarkup(address) {
+    if (!address) return "";
+    return '<a id="reviewBlock" class="reviewBlock" href="' + esc(address) + '">Review this block</a>';
+  }
+
+  // `review` is reviewAddress()'s: with one, each question number links to
+  // that question on the review page.
+  function answerKeyMarkup(results, review) {
     if (!Array.isArray(results) || !results.length) return "";
+    var number = function (n) {
+      return review
+        ? '<a href="' + esc(review) + '?q=' + n + '" aria-label="Review question ' + n + '">' + n + '</a>'
+        : String(n);
+    };
     return '<table class="answerKey"><caption>Answer key</caption>' +
       '<thead><tr><th scope="col">Question</th><th scope="col">Your answer</th>' +
       '<th scope="col">Correct answer</th><th scope="col">Result</th></tr></thead><tbody>' +
       results.map(function (r, i) {
         return '<tr class="' + (r.correct ? "keyRight" : "keyWrong") + '">' +
-          '<th scope="row">' + (i + 1) + '</th>' +
+          '<th scope="row">' + number(i + 1) + '</th>' +
           answerCell(r.chosen, r.chosenText) +
           answerCell(r.answer, r.answerText) +
           '<td>' + (r.correct ? "Correct" : "Incorrect") + '</td></tr>' +
@@ -457,12 +483,19 @@
       ? '<p>You answered <strong>' + score.right + ' of ' + score.total + '</strong> correctly.</p>'
       : '<p>Your answers were saved, but the results could not be loaded. ' +
         'Nothing has been lost.</p>';
+    // Only a block the server graded has a review to go to. The two ways on
+    // sit together under the score and ABOVE the key: the key can be forty
+    // rows long, js/app.js gives the keyboard to "Return to Start Screen",
+    // and the browser scrolls to whatever takes the keyboard. Under the key,
+    // that button dragged the score and the link out of sight on arrival.
+    var review = score ? reviewAddress(result) : null;
     panel.innerHTML =
       '<h1>This block has ended.</h1>' +
       '<p>Answered ' + answered + ' of ' + total + ' items.</p>' +
       scoreLine +
-      answerKeyMarkup(result && result.results) +
-      '<p><button id="backToStart" type="button">Return to Start Screen</button></p>';
+      '<p class="blockEndedActions">' + reviewLinkMarkup(review) +
+      '<button id="backToStart" type="button">Return to Start Screen</button></p>' +
+      answerKeyMarkup(result && result.results, review);
     // A block that has ended must not be resumable: without clearing the
     // saved session, the next load would restore this finished block instead
     // of offering the launcher, and "you will not be able to revisit the
@@ -501,6 +534,7 @@
     submitCurrentBlock: submitCurrentBlock,
     serverUnreachable: serverUnreachable, helpMarkup: helpMarkup,
     answerKeyMarkup: answerKeyMarkup,
+    reviewAddress: reviewAddress, reviewLinkMarkup: reviewLinkMarkup,
     isOpen: isOpen, isSubmitting: function () { return submitting; },
     activeKind: function () { return activeKind; }
   };

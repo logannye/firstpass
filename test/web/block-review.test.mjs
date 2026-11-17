@@ -23,6 +23,7 @@ import { chromium } from 'playwright';
 import { BASE } from './server.mjs';
 import { sessionFor, userIdFor, forgetHistory, haveEnv } from './session.mjs';
 import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
+import { LABELS } from '../../lib/exam/report-labels.ts';
 
 // This file's OWN two users: see the warning in session.mjs.
 const OWNER = 'firstpass-blockreview-test@mailinator.com';
@@ -118,7 +119,7 @@ before(async () => {
   // An option that is a row of a table is shown with the names of its
   // columns, not as it is stored, so the questions here have plain options:
   // what this file expects to read, and expects not to read, is the stored text.
-  const bank = (await rowsOf('items?select=id,answer,stem,options,option_headers&status=eq.live&order=id&limit=200'))
+  const bank = (await rowsOf('items?select=id,answer,stem,options,option_headers,system,disciplines&status=eq.live&order=id&limit=200'))
     .filter((q) => !q.option_headers)
     .filter((q) => ['B', 'D'].every((label) => q.options.some((o) => o.label === label)));
   assert.ok(bank.length >= 40, 'the bank has fewer live questions with options B and D than this test uses');
@@ -175,30 +176,70 @@ let browser;
 before(async () => { browser = await chromium.launch(); });
 after(async () => { await browser.close(); });
 
-test('the owner\'s finished block: what was answered, how long it was open, and the answers it went through', { skip }, async () => {
+// An option of a question, as the page prints it: its letter, its words, and
+// the marks beside it.
+const optionLine = (q, label, marks) => `${label}. ${q.options.find((o) => o.label === label).text} ${marks}`;
+
+test('the owner\'s finished block: one question at a time, what was answered, how long it was open, and the answers it went through', { skip }, async () => {
   const res = await get(`/dashboard/blocks/${fixture.finished.id}`, fixture.ownerCookie);
   const html = await res.text();
   const text = textOf(html);
   assert.equal(res.status, 200, text.slice(0, 300));
-  const [first, second] = fixture.done;
+  const [first, second, third] = fixture.done;
   const correct = (first.answer === 'D' ? 1 : 0) + 1;
   for (const expected of [
     'Study block',
     `${correct} of 10 correct`,
+    'Question 1 of 10',
+    first.answer === 'D' ? 'Correct' : 'Incorrect',
     'Changed answer: B, then D',
     'Time open: 1:24',
-    `Your answer: D. ${first.options.find((o) => o.label === 'D').text}`,
-    `Correct answer: ${first.answer}. ${first.options.find((o) => o.label === first.answer).text}`,
-    `Correct answer: ${second.answer}. ${second.options.find((o) => o.label === second.answer).text}`,
-    'Question 10',
+    // The answer given and the key, marked on the options themselves.
+    first.answer === 'D'
+      ? optionLine(first, 'D', 'Your answer Correct answer')
+      : optionLine(first, 'D', 'Your answer'),
+    optionLine(first, first.answer, 'Correct answer'),
+    // The question's system, read from its own row and named as the report names it.
+    LABELS.systems[first.system],
     'Over 90 seconds (0)',
     'Changed answer (1)',
     'Incorrect (',
+    'Next: question 2',
   ]) {
     assert.ok(text.includes(expected), `the block's page does not say "${expected}". It says: ${text.slice(0, 1600)}`);
   }
+  assert.ok(LABELS.systems[first.system], `the bank's system "${first.system}" has no name`);
+  // The rail names every question of the block and its result.
+  for (const label of [
+    `Question 1: ${first.answer === 'D' ? 'correct' : 'incorrect'}`, 'Question 2: correct',
+    'Question 3: not answered', 'Question 10: not answered',
+  ]) {
+    assert.ok(html.includes(`aria-label="${label}"`), `the rail does not name "${label}"`);
+  }
+  // One question is on the page. The others are a link away.
+  assert.ok(!text.includes('Question 2 of 10'));
+  assert.ok(!text.includes(optionLine(second, second.answer, 'Your answer Correct answer')));
   assert.ok(!text.includes('Time on each question is recorded from'), 'a block with a time says recording had not begun');
+  // No question has an approved explanation, so the page says nothing about one.
+  assert.doesNotMatch(text, /[Ee]xplanation/);
   assert.match(res.headers.get('cache-control') ?? '', /no-store|private/, 'a private page may be kept by a cache');
+
+  const next = await get(`/dashboard/blocks/${fixture.finished.id}?q=2`, fixture.ownerCookie);
+  const nextText = textOf(await next.text());
+  assert.equal(next.status, 200);
+  for (const expected of [
+    'Question 2 of 10', optionLine(second, second.answer, 'Your answer Correct answer'),
+    'Previous: question 1', 'Next: question 3',
+  ]) {
+    assert.ok(nextText.includes(expected), `question 2's page does not say "${expected}". It says: ${nextText.slice(0, 1600)}`);
+  }
+  assert.ok(!nextText.includes('Changed answer: B, then D'), 'question 1 is on question 2\'s page');
+
+  // A question left blank: its key is marked, and nothing is marked as given.
+  const blank = textOf(await (await get(`/dashboard/blocks/${fixture.finished.id}?show=wrong&q=3`, fixture.ownerCookie)).text());
+  assert.ok(blank.includes('Question 3 of 10') && blank.includes('Not answered'));
+  assert.ok(blank.includes(optionLine(third, third.answer, 'Correct answer')));
+  assert.ok(!blank.includes('Your answer'));
 });
 
 test('another account asking for the same page is told there is no such page', { skip }, async () => {
@@ -310,6 +351,75 @@ test('the dashboard and the list link the finished block, and only it', { skip }
 
 // The only test that runs the whole chain: the exam screen makes a record,
 // the request carries it, the database keeps it, and the page shows it.
+// A phone, and a small one: the rail and what is above it fill most of the
+// screen, so a link that landed on the top of the page would begin every
+// question with a scroll. And the page keeps its path while its question
+// changes, so its title is what says that it changed.
+test('on a phone, Next and the rail land on their question, and the tab names it', { skip, timeout: 60_000 }, async () => {
+  const context = await browser.newContext({ viewport: { width: 375, height: 667 } });
+  await context.addCookies(fixture.ownerCookie.split('; ').map((pair) => {
+    const at = pair.indexOf('=');
+    return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
+  }));
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', (error) => errors.push(String(error)));
+  const id = fixture.finished.id;
+  const headingTop = () => page.evaluate(() => Math.round(document.querySelector('main article h2').getBoundingClientRect().top));
+  try {
+    await page.goto(`${BASE}/dashboard/blocks/${id}`);
+    assert.equal(await page.title(), 'Question 1 of 10 · Study block | firstpass');
+    await page.click('main nav[aria-label="Previous and next question"] a');
+    await page.waitForURL(`${BASE}/dashboard/blocks/${id}?q=2#question`);
+    await page.waitForFunction(() => document.querySelector('main article h2')?.textContent === 'Question 2 of 10');
+    await page.waitForFunction(() => document.title === 'Question 2 of 10 · Study block | firstpass');
+    await page.waitForTimeout(500);
+    const top = await headingTop();
+    assert.ok(top >= 0 && top <= 80, `question 2's heading is ${top}px from the top of the screen`);
+
+    // The rail lands on its question too.
+    await page.click('main nav[aria-label="Questions of this block"] a[aria-label^="Question 7:"]');
+    await page.waitForURL(`${BASE}/dashboard/blocks/${id}?q=7#question`);
+    await page.waitForFunction(() => document.querySelector('main article h2')?.textContent === 'Question 7 of 10');
+    await page.waitForTimeout(500);
+    const railTop = await headingTop();
+    assert.ok(railTop >= 0 && railTop <= 80, `question 7's heading is ${railTop}px from the top of the screen`);
+    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), true, 'the page scrolls sideways');
+    assert.deepEqual(errors, []);
+  } finally {
+    await context.close();
+  }
+});
+
+// A link in view is fetched ahead of time, and each such request is a
+// request to the server with a sign-in check in front of it. The rail has a
+// link for every question of the block and is in view the whole time: a block
+// of forty would ask forty times for each question read. Next is the one a
+// reader takes, and it alone is fetched ahead.
+test('the page fetches its next question ahead of time, and no other question', { skip, timeout: 60_000 }, async () => {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 1024 } });
+  await context.addCookies(fixture.ownerCookie.split('; ').map((pair) => {
+    const at = pair.indexOf('=');
+    return { name: pair.slice(0, at), value: pair.slice(at + 1), url: BASE };
+  }));
+  const page = await context.newPage();
+  const ahead = [];
+  page.on('request', (request) => {
+    const url = new URL(request.url());
+    if (url.pathname.startsWith('/dashboard/blocks/') && url.searchParams.has('_rsc')) ahead.push(url.searchParams.get('q'));
+  });
+  try {
+    await page.goto(`${BASE}/dashboard/blocks/${fixture.finished.id}?q=4`);
+    await page.waitForSelector('main nav[aria-label="Questions of this block"] a[aria-current="true"]');
+    // The rail, and Next under the question, are both on the screen.
+    await page.waitForTimeout(2500);
+    const questions = [...new Set(ahead.filter((q) => q !== null))].sort();
+    assert.deepEqual(questions, ['3', '5'], `fetched ahead: questions ${ahead.join(', ')}`);
+  } finally {
+    await context.close();
+  }
+});
+
 test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 }, async () => {
   // One study block can be open at a time, and the exam screen would resume
   // the one this file wrote.
@@ -379,14 +489,42 @@ test('in a browser, from the exam screen to the page', { skip, timeout: 120_000 
       assert.ok(moved.ok, `could not move the block past the start of recording: ${moved.status}`);
     }
 
-    await page.goto(`${BASE}/dashboard`);
-    await page.click(`a[href="/dashboard/blocks/${blockId}"]`);
+    // For a person to look at the finished-block panel: BLOCK_END_SHOT names
+    // a file to save a picture of it to. Nothing is saved unless it is set.
+    if (process.env.BLOCK_END_SHOT) await page.screenshot({ path: process.env.BLOCK_END_SHOT });
+    // The finished-block panel leads to the block's review: the link under
+    // the score, by the address the server gave.
+    assert.equal(await page.getAttribute('#reviewBlock', 'href'), `/dashboard/blocks/${blockId}`);
+    assert.equal(await page.getAttribute('.answerKey tbody tr:nth-child(2) th a', 'href'), `/dashboard/blocks/${blockId}?q=2`);
+    await page.click('#reviewBlock');
     await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}`);
-    const first = await page.locator('main ol > li').first().innerText();
-    assert.ok(first.includes('Question 1'), first.slice(0, 300));
+    const first = await page.locator('main article').innerText();
+    assert.ok(first.includes('Question 1 of 10'), first.slice(0, 300));
     assert.ok(first.includes('Changed answer: A, then B'), first.slice(0, 300));
     // At least the three seconds waited, and well under a minute.
     assert.match(first, /Time open: 0:(0[3-9]|[1-5]\d)/);
+    // B was given: it is marked on its option.
+    assert.match(await page.locator('main ul[aria-label="Answer options"] li', { hasText: 'Your answer' }).innerText(), /^B\. /);
+
+    // The right arrow is Next and the left arrow is Previous.
+    await page.keyboard.press('ArrowRight');
+    await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}?q=2#question`);
+    await page.waitForFunction(() => document.querySelector('main article h2')?.textContent === 'Question 2 of 10');
+    assert.equal(await page.getAttribute('main nav[aria-label="Questions of this block"] a[aria-current="true"]', 'aria-label'),
+      'Question 2: not answered');
+    await page.keyboard.press('ArrowLeft');
+    await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}?q=1#question`);
+    await page.waitForFunction(() => document.querySelector('main article h2')?.textContent === 'Question 1 of 10');
+    // With a modifier the key is the browser's: nothing moves.
+    await page.keyboard.press('Shift+ArrowRight');
+    await page.waitForTimeout(300);
+    assert.equal(page.url(), `${BASE}/dashboard/blocks/${blockId}?q=1#question`);
+
+    // The dashboard still leads to the same page.
+    await page.goto(`${BASE}/dashboard`);
+    await page.click(`a[href="/dashboard/blocks/${blockId}"]`);
+    await page.waitForURL(`${BASE}/dashboard/blocks/${blockId}`);
+    await page.waitForSelector('main article h2');
     // For a person to look at the page: BLOCK_REVIEW_SHOT names a file to
     // save a picture of it to. Nothing is saved unless it is set.
     if (process.env.BLOCK_REVIEW_SHOT) await page.screenshot({ path: process.env.BLOCK_REVIEW_SHOT, fullPage: true });

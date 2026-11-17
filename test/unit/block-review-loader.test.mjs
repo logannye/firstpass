@@ -145,6 +145,19 @@ test('the names of a table\'s columns and the parts of a stem are read with the 
   ]);
 });
 
+test('the system and the disciplines of a question are read with it', async () => {
+  const f = fixture();
+  const first = f.tables.items.find((q) => q.id === 'q1');
+  first.system = 'behavioral-nervous';
+  first.disciplines = ['pathology', 'pharmacology'];
+  const questions = (await f.load()).questions;
+  assert.equal(questions[0].system, 'behavioral-nervous');
+  assert.deepEqual(questions[0].disciplines, ['pathology', 'pharmacology']);
+  // A row with neither says neither.
+  assert.equal(questions[1].system, null);
+  assert.deepEqual(questions[1].disciplines, []);
+});
+
 test('a block the server closed without a stamp is dated by when it began', async () => {
   const f = fixture();
   f.tables.blocks[0].ended_at = null;

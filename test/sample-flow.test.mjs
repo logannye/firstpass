@@ -292,6 +292,11 @@ test('a finished sample block offers an account, and Return goes back to the sam
 
   assert.equal(await page.getAttribute('#blockEnded a.sampleSignup', 'href'), '/signup');
   assert.equal(await page.innerText('#blockEnded a.sampleSignup'), 'Create account');
+  // The sample has no block on the server, so there is no review to offer:
+  // its key's numbers are numbers.
+  assert.equal(await page.$('#reviewBlock'), null);
+  assert.equal(await page.$$eval('#blockEnded .answerKey a', (links) => links.length), 0);
+  assert.equal(await page.$$eval('#blockEnded .answerKey tbody tr', (rows) => rows.length), 5);
   // The exam's footer must stay on screen however long the panel is.
   const footer = await page.evaluate(() => {
     const box = document.getElementById('ControlPanelFrameID').getBoundingClientRect();

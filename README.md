@@ -542,7 +542,8 @@ driver does not and dropped rules it draws.
 Exam Mode (tutorial, 14 blocks, authorized breaks, authoritative eight-hour
 deadline, resume by phase, no scoring) · a report of each exam day on the
 dashboard once the day is over (totals only) · Study Mode (10/20/30/40 items
-and end-of-block score with the answer key) · a public five-question sample
+and end-of-block score with the answer key, which leads to the block's
+review) · a public five-question sample
 block at `/sample` · item/rail navigation · letter-key answers · Mark
 Question · button or right-click strikeout, cleared when the option is chosen
 · persistent highlights · per-item notes · structured prose, tables, and charts
@@ -1002,14 +1003,47 @@ npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
 
 ## A study block, opened again
 
-A finished study block is kept. `/dashboard/blocks/<id>` shows it question by
-question: the answer given, the key, the explanation when an approved one
-exists, whether the question was marked, how long it was open, and the
-answers it went through. Links at the top show only the questions that were
-incorrect, marked, open for more than 90 seconds, or changed.
-`/dashboard/blocks` lists every finished study block, newest first.
+A finished study block is kept. `/dashboard/blocks/<id>` shows it one
+question at a time, whole: the stem, its figures and the options, with the
+answer given and the correct answer marked on the options in words ("Your
+answer", "Correct answer"), the question's system and disciplines, whether it
+was marked, how long it was open, the answers it went through, and the
+explanation when an approved one exists. While no question of a block has an
+explanation the page says nothing about them.
 
-Each question can be read again on the page. An option that is a row of a
+A rail lists every question of the block with its result. Links at the top
+show only the questions that were incorrect, marked, open for more than 90
+seconds, or changed, and Previous, Next and the left and right arrow keys
+(`ReviewKeys.tsx`, held by `test/unit/review-keys.test.mjs`) walk the
+questions of that filter. The address says where the reader is:
+`?show=<filter>` for a filter, `?q=<n>` for a question, and a question its
+filter does not hold is shown with the filter dropped. What the address does
+not know is ignored. `/dashboard/blocks` lists every finished study block,
+newest first.
+
+Three things about the page were measured and are held by
+`test/web/block-review.test.mjs`:
+
+- A link to a question ends in `#question` and lands on the question. On a
+  375 by 667 screen, without it, the next question's heading arrived 493px
+  down the screen, under the rail.
+- The title names the question ("Question 4 of 10 · Study block"). The path
+  does not change from one question to the next, and the title is what a
+  screen reader is read when a link is followed.
+- The rail's links are not fetched ahead of time (`prefetch={false}`). With
+  the default, a block of ten made nine requests ahead for each question
+  read, each through the sign-in check. Previous and Next are fetched ahead.
+
+The end screen of a Study Mode block leads here. The server's answer to
+`POST /api/block/<id>/end` carries the block's review address (`review`), and
+the exam screen (`js/modals.js`) draws "Review this block" beside "Return to
+Start Screen", under the score and above the key, and makes each question
+number of the answer key a link to that question. The exam screen checks the
+address's shape and builds none of its own, so the sample, which has no block
+on the server, has no link. A block begun before `REPORTS_START` has no
+review page, and the server gives it no address.
+
+An option that is a row of a
 table is written with the names of its columns ("Serum Calcium: Increased;
 …"), as the exam screen reads it aloud, and a chart in a stem is shown as its
 numbers. A stem with a part the page cannot show (a table or a list in the
@@ -1071,7 +1105,8 @@ Recording must never cost an answer. So it has a path of its own, end to end:
 
 `test/web/block-review.test.mjs` reads the pages from the built site against
 the live database, as two accounts of its own, and its last test runs the
-whole chain in a browser: exam screen, request, database, page. It sends no
+whole chain in a browser: exam screen, request, database, and the page as
+reached from the end screen's own link. It sends no
 email and removes its rows, so it can be run alone:
 
 ```bash
