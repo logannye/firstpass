@@ -14,6 +14,7 @@ import { createRequire } from 'node:module';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
+import { viewerStandIn } from './viewer-stand-in.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
 import { POSITIONING } from '../../lib/site/positioning.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
@@ -37,7 +38,8 @@ const JsonLd = ({ data }) => jsx.jsx('script', {
 // served. Only the footer and the wordmark are stood in for.
 const legal = loadTypeScript(new URL('../../components/site/Legal.tsx', import.meta.url), {
   'react/jsx-runtime': jsx, 'next/link': Link, '@/lib/site/legal': { LEGAL },
-  './SiteChrome': { SiteFooter: empty, buttonPrimary: '', buttonQuiet: '' },
+  './SiteChrome': { SiteFooter: empty, SignedInLinks: empty, buttonPrimary: '', buttonQuiet: '' },
+  './Viewer': viewerStandIn(),
   './Wordmark': { Wordmark: empty },
 });
 

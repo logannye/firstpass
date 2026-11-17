@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
+import * as signedInCopy from '../../lib/site/signed-in-copy.ts';
+import { viewerStandIn } from './viewer-stand-in.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
 import * as pageMetadataModule from '../../lib/site/page-metadata.ts';
@@ -127,6 +129,7 @@ test('live release-off rendering hides paid offers while retaining earned access
   const { SiteFooter } = loadTypeScript(new URL('../../components/site/SiteChrome.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, '@/lib/billing/runtime': runtime,
     '@/lib/site/guides': { GUIDES }, './Wordmark': { Wordmark: empty },
+    '@/lib/site/signed-in-copy': signedInCopy, './Viewer': viewerStandIn(),
   });
   assert.throws(() => renderToStaticMarkup(jsx.jsx(Pricing, {})), /pricing unavailable/);
   assert.doesNotMatch(renderToStaticMarkup(jsx.jsx(SiteFooter, {})), /href="\/pricing"/);

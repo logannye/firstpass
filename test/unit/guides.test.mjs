@@ -14,6 +14,8 @@ import { dirname, join } from 'node:path';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
+import * as signedInCopy from '../../lib/site/signed-in-copy.ts';
+import { viewerStandIn } from './viewer-stand-in.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const read = (rel) => readFileSync(join(root, rel), 'utf8');
@@ -280,10 +282,12 @@ test('the frame says when the page was checked, to a reader and to a machine', (
   const JsonLd = ({ data }) => jsx.jsx('script', { type: 'application/ld+json', dangerouslySetInnerHTML: { __html: structured.jsonLdText(data) } });
   const { GuidePage } = loadTypeScript(new URL('../../components/site/Guide.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link,
-    './SiteChrome': { SiteFooter: () => jsx.jsx('footer', {}), buttonPrimary: '', buttonQuiet: '' },
+    './SiteChrome': { SiteFooter: () => jsx.jsx('footer', {}), SignedInLinks: () => null, buttonPrimary: '', buttonQuiet: '' },
+    './Viewer': viewerStandIn(),
     './Wordmark': { Wordmark: () => jsx.jsx('span', { children: 'firstpass' }) },
     './JsonLd': { JsonLd },
     '@/lib/site/guides': { longDate, GUIDES },
+    '@/lib/site/signed-in-copy': signedInCopy,
     '@/lib/site/structured-data': structured,
     '@/lib/site/url': { SITE_URL: 'https://firstpass.test' },
   });

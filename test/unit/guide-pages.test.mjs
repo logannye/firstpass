@@ -11,6 +11,8 @@ import assert from 'node:assert/strict';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
+import * as signedInCopy from '../../lib/site/signed-in-copy.ts';
+import { viewerStandIn } from './viewer-stand-in.mjs';
 import * as guides from '../../lib/site/guides.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
 import * as structured from '../../lib/site/structured-data.ts';
@@ -23,10 +25,12 @@ const empty = () => null;
 // The real frame. Its footer, wordmark and data block are stood in for.
 const frame = loadTypeScript(new URL('../../components/site/Guide.tsx', import.meta.url), {
   'react/jsx-runtime': jsx, 'next/link': Link,
-  './SiteChrome': { SiteFooter: empty, buttonPrimary: '', buttonQuiet: '' },
+  './SiteChrome': { SiteFooter: empty, SignedInLinks: empty, buttonPrimary: '', buttonQuiet: '' },
+  './Viewer': viewerStandIn(),
   './Wordmark': { Wordmark: empty },
   './JsonLd': { JsonLd: empty },
   '@/lib/site/guides': guides,
+  '@/lib/site/signed-in-copy': signedInCopy,
   '@/lib/site/structured-data': structured,
   '@/lib/site/url': { SITE_URL: 'https://firstpass.test' },
 });
