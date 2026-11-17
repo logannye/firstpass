@@ -120,6 +120,15 @@ const sections: LegalSection[] = [
             key when a block ends.
           </li>
           <li>
+            A review of each finished study block, one question at a time: your answer, the correct
+            answer and the time you spent.
+          </li>
+          <li>
+            In-depth explanations, read after a block has ended: what the question is testing, why the
+            right answer is right, and why each of the others is not. They are being added to the
+            questions in reviewed batches.
+          </li>
+          <li>
             The exam day: the full schedule under one clock. When the day is over, your dashboard has its
             report.
           </li>

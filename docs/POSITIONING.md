@@ -17,8 +17,9 @@ through the same eight-hour schedule, as many times as it takes for none of
 it to be new. Then the real exam is one more block.
 
 Everything else firstpass has (the question bank, the blueprint weighting,
-the score on a study block) is there to make that rehearsal real. None of it
-is the headline.
+the score on a study block, the in-depth explanations read after it) is there
+to make that rehearsal real and worth doing again. None of it is the
+headline.
 
 ### Who it is for
 
@@ -89,6 +90,34 @@ visitor can see for themselves on the landing page.
    published sample questions, weighted to its published content outline, so
    a block reads like the exam and not like a topic quiz.
 
+## After a block: in-depth explanations
+
+Added 2026-11-17, when the first explanations were loaded. Logan's decision
+that day: firstpass says that it includes in-depth explanations.
+
+- **The words.** "In-depth explanations". Where there is room, say what one
+  holds, in the order a student reads it: what the question is testing, why
+  the right answer is right, and why each of the others is not. After a wrong
+  answer, the review leads with why that answer is not correct.
+- **Where they are read.** After a study block or an exam day has ended,
+  never during one. A block is taken as the exam is taken.
+- **Where it is said.** `/about`, in "What is in it", and the README. It is
+  one of the things firstpass has. It is not the headline, and the lines in
+  `lib/site/positioning.ts` do not change for it.
+- **Where the claim stops.** Explanations are written and reviewed a batch
+  at a time, so today some questions have one and most do not. Say that they
+  are being added in reviewed batches. Never say or suggest that every
+  question has one, and give no count of them ("No numbers it cannot keep").
+  Both sentences are rewritten on the day every question has one.
+- **A question without one.** Nothing is shown in its place. No page points
+  out that an explanation is missing.
+- **Not a question bank, still.** Explanations make a rehearsal worth
+  reading afterwards. They do not make firstpass the answer to "which
+  question bank", and no page says so.
+
+`test/unit/positioning.test.mjs` holds the README's opening and `/about` to
+this section.
+
 ## Where the claim stops
 
 The word "exact" is about the screen, the tools, the clock and the schedule.
@@ -121,7 +150,8 @@ a hurry.
   reconstructed. It is not a secure browser and not a test center: no
   check-in, no proctor, no locker. The exam screen has one layout, the
   exam's, so a phone shows it small. The bank is smaller than a commercial
-  question bank and has no answer explanations.
+  question bank, and its in-depth explanations do not yet reach every
+  question.
 - **"Free" is true today.** Every line that says it has to be read again the
   day paid accounts start.
 
@@ -362,7 +392,7 @@ they are for, and firstpass by its one job.
 
 | They already have | It is for | What firstpass says |
 | --- | --- | --- |
-| A question bank | Learning the medicine, with explanations | Keep it. firstpass is where you rehearse the day, not where you learn the content. |
+| A question bank | Learning the medicine, question by question | Keep it. firstpass is where you rehearse the day, and its in-depth explanations are for the questions you met there. |
 | The exam's own sample questions and self-assessments | The closest look at real question style, and a score | Do them. firstpass is the same experience again, as often as you want it. |
 | A full-length practice exam from a prep company | Stamina, and a predicted score | firstpass rehearses the exam's own screen and schedule, measured from the exam software, and gives no predicted score. |
 

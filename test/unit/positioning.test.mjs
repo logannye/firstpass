@@ -230,3 +230,29 @@ test('the report promises no result: the words appear only in the sentence that 
   assert.equal(reportPage.split(sentence).length - 1, 1, 'the report says once that its number is not a predicted result');
   assert.doesNotMatch(reportPage.replace(sentence, ''), /pass|fail|predict/i);
 });
+
+// Since 2026-11-17 firstpass has explanations, and Logan's line for them is
+// "in-depth explanations". They are written and reviewed a batch at a time,
+// so some questions have one and most do not yet. The claim is said as it is
+// true: that firstpass has them and what one holds, never that every
+// question has one, and never with a count ("No numbers it cannot keep").
+// docs/POSITIONING.md, "After a block: in-depth explanations".
+test('explanations are called in-depth, said where the site says what is in it, and never claimed for every question', () => {
+  const positioning = flat(read('docs/POSITIONING.md'));
+  const readme = read('README.md');
+  const opening = flat(readme.slice(0, readme.indexOf('\n## Run it\n')));
+  const about = flat(read('app/about/page.tsx'));
+
+  assert.match(positioning, /## After a block: in-depth explanations/);
+  assert.doesNotMatch(positioning, /has no answer explanations/, 'the positioning still says there are no explanations');
+  assert.doesNotMatch(opening, /There are no answer explanations/, 'the README still says there are no explanations');
+  for (const [where, text] of [['the README\'s opening', opening], ['the About page', about]]) {
+    assert.match(text, /in-depth explanations?/i, `${where} does not say firstpass has in-depth explanations`);
+    // What one holds, in the order a student reads it.
+    assert.match(text, /what (a|the) question is testing, why the right answer is right, and why each of the others is not/, where);
+    // And that they are still being added, said once and as a fact.
+    assert.match(text, /in reviewed batches/, `${where} does not say explanations are still being added`);
+    assert.doesNotMatch(text, /(every|each|all) (of the |of its )?questions?[^.]{0,60}explanation|explanations? (for|to|on|with) (every|each|all)\b|fully explained|complete explanations/i,
+      `${where} says or suggests that every question has an explanation`);
+  }
+});

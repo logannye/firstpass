@@ -17,14 +17,18 @@ There are two ways to use it.
 - **A study block.** 10, 20, 30 or 40 questions on the exam screen, at exam
   pace: 90 seconds a question. Ending the block shows the score and the answer
   key, and the block is kept: it can be opened again one question at a time,
-  with the answer given, the correct answer, how long the question was open,
-  and an explanation where a reviewed one has been written.
+  with the answer given, the correct answer and how long the question was
+  open.
 - **An exam day.** The whole day in the current format: an optional
   five-minute tutorial, fourteen 30-minute blocks of 20 questions, 55 minutes
   of break time to spend between blocks, and eight hours on the clock. It ends
   the way the exam does, on a screen with no score. When the day is over, the
   dashboard has its report: how many questions were right, block by block and
   subject by subject, and how the clock was used.
+
+After a block has ended there are in-depth explanations to read: what the
+question is testing, why the right answer is right, and why each of the
+others is not. They are being added to the questions in reviewed batches.
 
 A student who signs in lands on a dashboard: what to do today, how they are
 doing, and which systems and disciplines are weakest. A study block is
@@ -95,9 +99,8 @@ by, or produced by the FSMB or the NBME.
   clock and the schedule. Every question is original.
 - **Not a promise.** An exam day's report gives the percent correct on that
   day's questions. Nothing here predicts a result on the exam.
-- **Not a question bank.** The bank is smaller than a commercial one. Answer
-  explanations are written and reviewed a batch at a time, and most questions
-  do not have one yet.
+- **Not a question bank.** The bank is smaller than a commercial one, and
+  its explanations do not yet reach every question.
 - **Not a test center.** There is no check-in and no proctor, and a web page
   cannot lock a computer the way a testing workstation is locked.
 - **Not for a phone.** The exam screen has one layout, the exam's, so it is
@@ -169,9 +172,9 @@ file, or the document, that has the detail.
   not been given first, and the content mix carried across their blocks.
   **The pre-test screen**.
 - **Explanations** (#89). An explanation is stored in parts, so the review
-  page can lead with why the answer given was not correct. The first 20 are
-  approved. A question without one shows nothing in its place.
-  **Explanations**.
+  page can lead with why the answer given was not correct. The first 20 were
+  approved and loaded on November 17. A question without one shows nothing
+  in its place. **Explanations**.
 
 ## The pre-test screen
 
@@ -1222,9 +1225,13 @@ design and his decisions.
 approved explanations, and the seed (`tools/seed-items.mjs --explanations`)
 writes each into its question's private `items.explanation` column. On
 2026-11-17 the manifest held 20 of the bank's 684 questions
-(`node tools/approved-explanations.mjs` prints the count). The manifest is in
-the repository; a student is shown an explanation only once the bank has been
-seeded with it, and `docs/GO-LIVE.md` says what has been loaded.
+(`node tools/approved-explanations.mjs` prints the count), and the live bank
+was seeded with them that day at 17:33 UTC. Read back from the database
+afterwards: 684 live questions, each the same as the bank's, 20 of them with
+a stored explanation, and each of the 20 passing the check the site makes
+before it shows one. The pages have not been read with one of them in a
+signed-in browser on the live site. A later batch reaches a student the same
+way: approved into the manifest, then seeded.
 
 **Its parts.** A record keeps the plain `text` it always had and, beside it,
 `parts`: the point of the question, why the correct answer is correct, and

@@ -4,8 +4,14 @@
 explanation in `data/approved-explanations.json`
 (`node tools/approved-explanations.mjs` reports `approved: 20, missing: 664`).
 Logan read the 20 drafts and approved all of them on 2026-11-17; each entry
-records his name, the time of that approval and the version he read. Seeding
-them into a database is a separate step that this change does not take. The
+records his name, the time of that approval and the version he read. On his
+instruction the live bank was seeded with them the same day, at 17:33 UTC
+(`node --env-file=.env.local tools/seed-items.mjs`). Read back from the
+database afterwards: 684 live questions, each the same as the bank's; 20 with
+a stored explanation; each of the 20 passes `approvedExplanation`,
+`approvedParts` and `approvedPoint`; a stored record holds the six fields and
+`parts`, and none of the pages it was checked on. The review pages have not
+been read with one of them in a signed-in browser on the live site. The
 paragraph below describes the branch that first added the plumbing, when the
 manifest was empty.
 
