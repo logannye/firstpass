@@ -134,4 +134,5 @@ UTC) and the public wording was changed to say "in-depth explanations",
 `approve` moved them into the manifest with his name, the time of that
 message (2026-11-17T18:03:29Z) and the version he read
 (`data/draft-explanations.json` at commit `650ef4d`). The manifest holds 40.
-The drafts file is empty again. The second 20 have not been seeded.
+The drafts file is empty again. On his "Merge and load" the bank was seeded
+again at 18:12 UTC, and all 40 were read back from the live database.

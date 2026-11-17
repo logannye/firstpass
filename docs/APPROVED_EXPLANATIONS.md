@@ -18,11 +18,14 @@ been read with one of them in a signed-in browser on the live site.
 The second batch (q459 q201 q205 q206 q160 q144 q554 q217 q137 q609 q147 q13
 q192 q85 q628 q26 q618 q313 q351 q28) was approved by Logan at 18:03:29 UTC
 ("Approve all 20"), as he read it at commit `650ef4d`: 256 statements, 229
-with a page of First Aid 2026 and 27 without. It is in the manifest only. The
-live bank has not been seeded with it (read at 18:05 UTC: 684 live questions,
-the 20 of the first batch with a stored explanation and no others), so no
-student sees these 20 until the bank is seeded again, which is Logan's to say. Run from the manifest, the
-site's own check passes for all 40. `data/draft-explanations.json` is empty.
+with a page of First Aid 2026 and 27 without. On his instruction
+("Merge and load") the live bank was seeded again at 18:12 UTC, from `main`
+after pull request #92 was merged. Read back from the database afterwards:
+684 live questions, each the same as the bank's; 40 with a stored
+explanation, each with the manifest's text and hash; each of the 40 passes
+the site's own check and is shown in parts; a stored record holds the six
+fields and `parts`. The review pages have not been read with one of these
+in a signed-in browser on the live site either. `data/draft-explanations.json` is empty.
 
 The paragraph below describes the branch that first added the plumbing, when the
 manifest was empty.

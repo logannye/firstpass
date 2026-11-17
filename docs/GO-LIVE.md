@@ -1236,15 +1236,15 @@ back on (see "Once the vendor accounts exist").
   questions first is a later piece of work.
 - A finished study block can be opened again from its end screen and from
   the dashboard, one question at a time. Forty questions have an approved
-  explanation since 2026-11-17. The first twenty were loaded into the live
-  bank that day at 17:33 UTC and read back from the database; the pages have
-  not been read with one in a signed-in browser on the live site. The second
-  twenty are approved and not loaded: the bank has to be seeded again. Time on each question is recorded only from the instant in
+  explanation since 2026-11-17. Twenty were loaded into the live bank that
+  day at 17:33 UTC and the other twenty at 18:12 UTC, each load read back
+  from the database; the pages have not been read with one in a signed-in
+  browser on the live site. Time on each question is recorded only from the instant in
   `ACTIVITY_START`; the reports built on it (pacing, answer changes,
   stamina) are a later piece of work.
 - The bank is a little more than one exam day. Its blind readers are
   automated. Logan, a physician, reads the questions himself; since
   2026-11-14 that reading is his own and no batch waits for it to ship.
   Explanations can be shown after a finished block or day, and approved
-  explanation text exists for 40 of the 684 questions, 20 of them in the
-  live bank (2026-11-17, `docs/APPROVED_EXPLANATIONS.md`).
+  explanation text exists for 40 of the 684 questions, all 40 in the live
+  bank (2026-11-17, `docs/APPROVED_EXPLANATIONS.md`).
