@@ -1,9 +1,9 @@
 # Approved explanation content
 
-**Status, 2026-11-17:** 40 of the bank's 684 questions have an approved
+**Status, 2026-11-17:** 100 of the bank's 684 questions have an approved
 explanation in `data/approved-explanations.json`
-(`node tools/approved-explanations.mjs` reports `approved: 40, missing: 644`),
-in two batches of 20. Each entry records Logan's name, the time of his
+(`node tools/approved-explanations.mjs` reports `approved: 100, missing: 584`),
+in five batches of 20, all loaded in the live bank. Each entry records Logan's name, the time of his
 approval and the version he read.
 
 The first batch (approved at 17:16:56 UTC, read at commit `aaf869a`) is in
@@ -18,11 +18,42 @@ been read with one of them in a signed-in browser on the live site.
 The second batch (q459 q201 q205 q206 q160 q144 q554 q217 q137 q609 q147 q13
 q192 q85 q628 q26 q618 q313 q351 q28) was approved by Logan at 18:03:29 UTC
 ("Approve all 20"), as he read it at commit `650ef4d`: 256 statements, 229
-with a page of First Aid 2026 and 27 without. It is in the manifest only. The
-live bank has not been seeded with it (read at 18:05 UTC: 684 live questions,
-the 20 of the first batch with a stored explanation and no others), so no
-student sees these 20 until the bank is seeded again, which is Logan's to say. Run from the manifest, the
-site's own check passes for all 40. `data/draft-explanations.json` is empty.
+with a page of First Aid 2026 and 27 without. On his instruction
+("Merge and load") the live bank was seeded again at 18:12 UTC, from `main`
+after pull request #92 was merged. Read back from the database afterwards:
+684 live questions, each the same as the bank's; 40 with a stored
+explanation, each with the manifest's text and hash; each of the 40 passes
+the site's own check and is shown in parts; a stored record holds the six
+fields and `parts`. The review pages have not been read with one of these
+in a signed-in browser on the live site either.
+
+The third batch (q72 q281 q133 q284 q288 q20 q556 q94 q95 q146 q234 q57 q151
+q07 q165 q199 q655 q408 q104 q111) was approved by Logan at 18:26:48 UTC
+("Approve all 20"), as he read it at commit `c928e67`: 215 statements, 182
+with a page of First Aid 2026 and 33 without. On his "Merge and load" the
+live bank was seeded at 18:30 UTC, from `main` after pull request #94 was
+merged. Read back from the database afterwards: 684 live questions, each the
+same as the bank's; 60 with a stored explanation, each with the manifest's
+text and hash; each of the 60 passes the site's own check and is shown in
+parts. Not read in a signed-in browser on the live site.
+
+The fourth batch (q324 q376 q256 q78 q81 q37 q97 q306 q168 q289 q447 q193
+q294 q669 q87 q63 q339 q173 q558 q112) was approved by Logan at 18:46:07 UTC
+("Approve all 20"), as he read it at commit `b842d58`: 207 statements, 179
+with a page of First Aid 2026 and 28 without. On his "Merge only" pull
+request #95 was merged and nothing was seeded.
+
+The fifth batch (q458 q249 q547 q465 q413 q115 q264 q268 q308 q46 q231 q195
+q240 q343 q587 q496 q198 q272 q222 q113) was approved by Logan at 18:58:46
+UTC ("Approve all 20"), as he read it at commit `b4e3831`: 271 statements,
+235 with a page of First Aid 2026 and 36 without. On his "Merge and load"
+the live bank was seeded at 18:59 UTC, from `main` after pull request #96
+was merged; that seed loaded the fourth and fifth batches together. Read
+back from the database afterwards: 684 live questions, each the same as the
+bank's; 100 with a stored explanation, each with the manifest's text and
+hash; each of the 100 passes the site's own check and is shown in parts.
+Not read in a signed-in browser on the live site.
+`data/draft-explanations.json` is empty.
 
 The paragraph below describes the branch that first added the plumbing, when the
 manifest was empty.
@@ -109,8 +140,8 @@ question generation, or batch-5 resumption belongs in this change.
 ## Explanations in parts, and drafts (2026-11-17)
 
 Design: `docs/superpowers/specs/2026-11-17-explanations-in-parts-design.md`.
-The bank is 684 questions. The first 40 explanations in parts were drafted,
-read by Logan and approved on 2026-11-17, in two batches of 20 (see the
+The bank is 684 questions. The first 100 explanations in parts were drafted,
+read by Logan and approved on 2026-11-17, in five batches of 20 (see the
 status at the top).
 
 An entry may carry `parts` beside its six fields:
