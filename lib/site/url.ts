@@ -24,9 +24,11 @@ export const SITE_URL = siteUrl();
 // (the `alternates` in its own metadata); test/web/findable.test.mjs holds
 // the two lists together. The sign-in and sign-up pages are here on purpose:
 // someone who searches for "firstpass sign in" should land on the form. The
-// two guides (lib/site/guides.ts) are the pages written to be found.
+// guides (lib/site/guides.ts) are the pages written to be found, and /about
+// is the page that says what firstpass is.
 const BASE_INDEXED_PATHS = [
-  '/', '/step-1-exam-screen', '/step-1-test-day', '/signup', '/login', '/privacy', '/terms', '/credits',
+  '/', '/step-1-exam-screen', '/step-1-test-day', '/step-1-2026-changes', '/step-1-practice-exam',
+  '/about', '/signup', '/login', '/privacy', '/terms', '/credits',
 ] as const;
 
 export function indexedPaths(live: boolean): readonly string[] {

@@ -298,6 +298,7 @@ const sections: GuideSection[] = [
 export default function ExamScreenGuide() {
   return (
     <GuidePage
+      guide={GUIDES.examScreen}
       title="The Step 1 exam screen, tool by tool"
       lede="On test day, Step 1 is one screen: a question list down the left, a toolbar across the top, and a clock along the bottom. Here is where each tool is and what it does, so that the first time you reach for one is not during the exam."
       figure={

@@ -514,10 +514,12 @@ social card all read them from there, and `test/unit/positioning.test.mjs`
 fails if one of those retypes a line, if a line outgrows a search result, or
 if the landing page loses the section that says what the site is not.
 
-Two pages are written for what students search for before the exam:
-`/step-1-exam-screen` (what the screen looks like, tool by tool) and
-`/step-1-test-day` (how the day runs, hour by hour). Their addresses, titles
-and descriptions are in `lib/site/guides.ts`. They share one frame,
+Four pages are written for what students search for, or ask an assistant,
+before the exam: `/step-1-exam-screen` (what the screen looks like, tool by
+tool), `/step-1-test-day` (how the day runs, hour by hour),
+`/step-1-2026-changes` (what changed on May 14, 2026) and
+`/step-1-practice-exam` (how to rehearse the whole day). Their addresses,
+titles and descriptions are in `lib/site/guides.ts`. They share one frame,
 `components/site/Guide.tsx`, which ends every guide at the sample block and
 at account creation, and the example day on the second page is data,
 `lib/site/day-plan.ts`. Each statement they make about the exam was checked
@@ -525,6 +527,17 @@ against `docs/STEP1-BLUEPRINT.md` or a page the USMLE publishes, and the pull
 request that added them lists the source of each one; a new statement gets
 the same check or is left out. `test/unit/guides.test.mjs` holds the pages to
 the positioning's limits and the example day to the exam day's own numbers.
+
+Each guide records the day its statements were last read against their
+sources: `checked`, in `lib/site/guides.ts`. The page prints it, its
+structured data and its card carry it, and the sitemap gives it as the
+page's last change. Read the sources again before moving it. A date that is
+not a real day fails `test/unit/guides.test.mjs`.
+
+`/about` says what firstpass is, who it is for, what is in it, what it costs
+and who runs it. Its price follows the billing switches, its operator and
+address come from `lib/site/legal.ts`, and the day it describes is held to
+the exam shell's by `test/unit/about-page.test.mjs`.
 
 The landing page and `/step-1-exam-screen` both show a working sample of the
 exam screen, `components/site/ExamPreview.tsx`, and invite the visitor to
@@ -618,12 +631,53 @@ canonical link, the structured data on the landing page and the address of
 the social card are all built from it, so moving the domain moves all of them
 at the next production build.
 
-Eight pages are meant to be found and are in the sitemap: `/`,
-`/step-1-exam-screen`, `/step-1-test-day`, `/signup`, `/login`, `/privacy`,
-`/terms`, `/credits`. Everything behind sign-in answers
+Eleven pages are meant to be found and are in the sitemap: `/`, the four
+guides (`/step-1-exam-screen`, `/step-1-test-day`, `/step-1-2026-changes`,
+`/step-1-practice-exam`), `/about`, `/signup`, `/login`, `/privacy`, `/terms`
+and `/credits`. `/pricing` joins them while a plan is on sale. Everything
+behind sign-in answers
 with `X-Robots-Tag: noindex`, and the pages nobody should land on from a
 search (the password reset, the goodbye page, the 404) say `noindex`
 themselves. `/sample` may be crawled.
+
+What the site is, in the vocabulary a search engine and an assistant read
+(schema.org), is built in `lib/site/structured-data.ts` and printed by
+`components/site/JsonLd.tsx`: on the landing page the site, its publisher and
+the application (which exam, for whom, and the price of what is on sale); on
+each guide an article with the day it was checked; on `/about` the page
+itself. No rating and no review is stated, because there is none.
+`test/unit/structured-data.test.mjs` holds it.
+
+A page's title, description, canonical address and card are built in one
+place, `lib/site/page-metadata.ts`, for the guides, `/about` and the plans
+page.
+
+`/llms.txt` is a short plain-text index of the guides and `/about` for
+assistants that look for one (`lib/site/llms.ts`). A page's line is that
+page's own title and description, and the tagline, the promise, the
+independence sentence (`lib/site/independence.ts`) and the price are read
+from where the site keeps them.
+
+Every guide lists the other guides under its last section
+(`components/site/Guide.tsx`), so each leads to all the others from its own
+column and not only from the footer.
+
+Bing, and the search engines that share its IndexNow protocol, can be told
+which pages exist instead of being left to find them. Google does not take
+part. After a release that adds or changes a public page:
+
+```bash
+npm run indexnow              # shows what would be sent; sends nothing
+npm run indexnow -- --send    # sends it
+```
+
+It sends the addresses in the live sitemap and the site's public key
+(`lib/site/indexnow.ts`, served from `public/`) to `api.indexnow.org`. That
+is a message to an outside service in the site's name, so it is sent by hand
+and never by a build. The tool refuses a site that is not `https` and any
+address on another host, and it checks that the key file is being served
+before it sends. `test/unit/indexnow.test.mjs` runs every path without the
+network.
 
 The favicon, the Apple touch icon and the two manifest icons are drawn from
 `app/icon.svg`. After changing the mark:

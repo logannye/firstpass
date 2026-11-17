@@ -10,7 +10,16 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { BASE } from './server.mjs';
 
-const INDEXED = ['/', '/step-1-exam-screen', '/step-1-test-day', '/signup', '/login', '/privacy', '/terms', '/credits'];
+const { GUIDES } = await import('../../lib/site/guides.ts');
+const { INDEXNOW_KEY } = await import('../../lib/site/indexnow.ts');
+
+const GUIDE_PATHS = Object.values(GUIDES).map((guide) => guide.path);
+const INDEXED = ['/', ...GUIDE_PATHS, '/about', '/signup', '/login', '/privacy', '/terms', '/credits'];
+const dataOf = (html) => {
+  const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+  assert.equal(blocks.length, 1, `expected one block of structured data, found ${blocks.length}`);
+  return Object.fromEntries(JSON.parse(blocks[0])['@graph'].map((node) => [node['@type'], node]));
+};
 const text = async (path) => (await fetch(BASE + path)).text();
 const canonicalOf = (html) => (html.match(/<link rel="canonical" href="([^"]+)"/) ?? [])[1] ?? null;
 const robotsMetaOf = (html) => (html.match(/<meta name="robots" content="([^"]+)"/) ?? [])[1] ?? null;
@@ -157,6 +166,122 @@ test('the landing page describes the site in structured data, and claims nothing
   assert.equal(trimSlash(byType.Organization.url), origin);
   const logo = await fetch(BASE + new URL(byType.Organization.logo).pathname);
   assert.equal(logo.status, 200, 'the logo named in the structured data is not served');
-  // No rating, review or price exists, so none may be claimed.
-  assert.doesNotMatch(block, /aggregateRating|ratingValue|"review"|"offers"|"price"/);
+  // No rating or review exists, so none may be claimed.
+  assert.doesNotMatch(block, /aggregateRating|ratingValue|"review"/);
+  // What firstpass is: an application for the exam, on this host. This tier
+  // runs with nothing on sale (test/web/server.mjs), so the one offer stated
+  // is the free account, and no other price may appear.
+  const app = byType.WebApplication;
+  assert.equal(app.name, 'firstpass');
+  assert.equal(app.applicationCategory, 'EducationalApplication');
+  assert.equal(app.about.name, 'USMLE Step 1');
+  assert.ok(app.disambiguatingDescription.includes(new URL(origin).host), 'the application does not say which host it is');
+  // The data travels without a footer, so it carries the independence
+  // sentence in full (docs/POSITIONING.md, "No affiliation").
+  assert.match(app.disambiguatingDescription, /Not affiliated with, endorsed by, or produced by the FSMB or the NBME\.$/);
+  assert.deepEqual(app.offers.map((offer) => [offer.name, offer.price, offer.priceCurrency]), [['Free', '0', 'USD']]);
+  assert.equal(new URL(app.offers[0].url).origin, origin);
+  assert.equal((block.match(/"price"/g) ?? []).length, 1, 'a price is stated beyond the free account');
+});
+
+// Each guide says the day its statements about the exam were last checked,
+// in three places that have to agree: on the page, in the page's structured
+// data, and as the page's last change in the sitemap.
+for (const guide of Object.values(GUIDES)) {
+  test(`${guide.path} is an article about the exam, dated the same day on the page, in its data and in the sitemap`, async () => {
+    const origin = new URL((await sitemapUrls())[0]).origin;
+    const html = await text(guide.path);
+    const { Article, BreadcrumbList } = dataOf(html);
+    assert.equal(Article.headline, guide.title);
+    assert.equal(Article.mainEntityOfPage, origin + guide.path);
+    assert.equal(Article.about.name, 'USMLE Step 1');
+    assert.match(Article.dateModified, /^\d{4}-\d{2}-\d{2}$/);
+    assert.equal(Article.dateModified, guide.checked);
+    assert.deepEqual(BreadcrumbList.itemListElement.map((step) => step.item), [`${origin}/`, origin + guide.path]);
+    const shown = (html.match(/Checked against what the USMLE publishes on <time dateTime="([^"]+)"/i) ?? [])[1];
+    assert.equal(shown, guide.checked, 'the page does not show the day it was checked');
+    assert.equal((html.match(/<meta property="article:modified_time" content="([^"]+)"/) ?? [])[1], guide.checked);
+
+    const sitemap = await text('/sitemap.xml');
+    const entry = (sitemap.match(new RegExp(`<url>\\s*<loc>${origin + guide.path}</loc>[\\s\\S]*?</url>`)) ?? [''])[0];
+    assert.equal((entry.match(/<lastmod>([^<]+)<\/lastmod>/) ?? [])[1], guide.checked, 'the sitemap gives another day');
+  });
+}
+
+test('only the guides have a date in the sitemap', async () => {
+  const sitemap = await text('/sitemap.xml');
+  assert.equal((sitemap.match(/<lastmod>/g) ?? []).length, GUIDE_PATHS.length);
+});
+
+// /about is the page that answers "what is firstpass". Its title carries the
+// name once, its data says which application it is about, and in this tier,
+// where nothing is on sale, it states no price and does not link to the plans.
+test('/about says what firstpass is, names who runs it, and states no price while nothing is on sale', async () => {
+  const origin = new URL((await sitemapUrls())[0]).origin;
+  const html = await text('/about');
+  const title = (html.match(/<title>([^<]*)<\/title>/) ?? [])[1] ?? '';
+  assert.match(title, /^About firstpass \| .*USMLE Step 1/);
+  assert.equal((title.match(/firstpass/g) ?? []).length, 1, `the title is "${title}"`);
+  assert.ok(title.length <= 60, `the title is ${title.length} characters`);
+  const description = (html.match(/<meta name="description" content="([^"]*)"/) ?? [])[1] ?? '';
+  assert.match(description, /USMLE Step 1/);
+  assert.equal((html.match(/<meta property="og:description" content="([^"]*)"/) ?? [])[1], description);
+  assert.ok((html.match(/<meta property="og:image" content="([^"]*)"/) ?? [])[1], '/about lost the social card');
+  assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1);
+
+  const { AboutPage, BreadcrumbList } = dataOf(html);
+  assert.equal(AboutPage.url, `${origin}/about`);
+  assert.equal(AboutPage.about['@id'], `${origin}/#application`);
+  assert.deepEqual(BreadcrumbList.itemListElement.map((step) => step.item), [`${origin}/`, `${origin}/about`]);
+
+  const main = (html.match(/<main[\s\S]*<\/main>/) ?? [''])[0];
+  assert.match(main, /firstpass is a practice tool for medical students preparing for USMLE Step 1\./);
+  assert.match(main, /firstpass is run by /);
+  assert.match(main, /href="mailto:[^"@]+@[^"@]+"/);
+  for (const path of GUIDE_PATHS) assert.ok(main.includes(`href="${path}"`), `/about does not link to ${path}`);
+  assert.doesNotMatch(main, /US\$|\$\d|href="\/pricing"/);
+  assert.match(main, /Everything on firstpass is free today\./);
+});
+
+// While nothing is on sale the plans page answers "not found". That answer
+// must not carry a price in its tags either (app/pricing/page.tsx).
+test('the plans page, while nothing is on sale, is not found and carries no price', async () => {
+  const res = await fetch(BASE + '/pricing', { redirect: 'manual' });
+  assert.equal(res.status, 404);
+  const html = await res.text();
+  assert.doesNotMatch(html, /US\$\d/);
+  assert.equal(canonicalOf(html), null);
+});
+
+// A plain-text index of the site for assistants (lib/site/llms.ts). Every
+// address in it is on the sitemap's host and leads to a page that is served.
+test('/llms.txt is plain text, on the sitemap’s host, and every page it lists is served', async () => {
+  const urls = await sitemapUrls();
+  const origin = new URL(urls[0]).origin;
+  const res = await fetch(BASE + '/llms.txt', { redirect: 'manual' });
+  assert.equal(res.status, 200);
+  assert.match(res.headers.get('content-type') ?? '', /^text\/plain/);
+  assert.equal(res.headers.get('x-robots-tag'), null);
+  const body = await res.text();
+  assert.match(body, /^# firstpass\n/);
+  assert.doesNotMatch(body, /US\$|\/pricing/);
+  // No footer travels with this file, so it says the footer's sentence itself.
+  assert.match(body, /\nfirstpass is an independent practice tool\. It is not affiliated with, endorsed by, or produced by the FSMB or the NBME\.\n/);
+  const listed = [...body.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1]);
+  assert.ok(listed.length >= GUIDE_PATHS.length + 2);
+  for (const url of listed) {
+    assert.equal(new URL(url).origin, origin, `${url} is not on the sitemap's host`);
+    const page = await fetch(BASE + new URL(url).pathname);
+    assert.equal(page.status, 200, `${url} returned ${page.status}`);
+  }
+  for (const path of [...GUIDE_PATHS, '/about']) assert.ok(listed.includes(origin + path), `${path} is not listed`);
+});
+
+// The key file a search engine reads to check that an IndexNow notice came
+// from this site (lib/site/indexnow.ts). It has to be served as it is.
+test('the IndexNow key file is served from the root and holds the key', async () => {
+  const res = await fetch(`${BASE}/${INDEXNOW_KEY}.txt`, { redirect: 'manual' });
+  assert.equal(res.status, 200);
+  assert.match(res.headers.get('content-type') ?? '', /^text\/plain/);
+  assert.equal((await res.text()).trim(), INDEXNOW_KEY);
 });

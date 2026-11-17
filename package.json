@@ -8,6 +8,7 @@
     "dev": "next dev",
     "build": "next build",
     "social-card": "node tools/social-card.mjs",
+    "indexnow": "node tools/indexnow.mjs",
     "test": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:driver && npm run test:labs && npm run test:panels && npm run test:flow && npm run test:activity && npm run test:sample",
     "test:all": "npm run test:unit && npm run test:geometry && npm run test:item && npm run test:driver && npm run test:labs && npm run test:panels && npm run test:flow && npm run test:activity && npm run test:sample && npm run test:pixel && npm run test:web",
     "test:unit": "BILLING_ONE_PAYMENT= node --env-file-if-exists=.env.local --test test/unit/*.test.mjs",

@@ -12,6 +12,7 @@ import { loadTypeScript } from '../load-typescript.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
 import * as terms from '../../lib/billing/terms.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
+import * as pageMetadataModule from '../../lib/site/page-metadata.ts';
 import { fullAccessOffer } from '../../lib/billing/runtime.ts';
 
 const read = file => readFileSync(new URL(`../../${file}`, import.meta.url), 'utf8');
@@ -207,6 +208,7 @@ function pricingPage() {
   const { default: Pricing } = loadTypeScript(new URL('../../app/pricing/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, 'next/navigation': { notFound() { throw new Error('unexpected 404'); } },
     '@/lib/billing/runtime': { billingOffersLive: () => true }, '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
+    '@/lib/site/page-metadata': pageMetadataModule,
     '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
   });
   return renderToStaticMarkup(jsx.jsx(Pricing, {}));

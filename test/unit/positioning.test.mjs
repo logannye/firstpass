@@ -56,7 +56,9 @@ test('no line claims a tie to the exam, a result, a rank or a number', () => {
 
 test('the pages, the browser manifest and the card read the positioning and do not retype it', () => {
   const uses = {
-    'app/page.tsx': ['POSITIONING.headline', 'POSITIONING.promise', 'POSITIONING.tagline'],
+    'app/page.tsx': ['POSITIONING.headline', 'POSITIONING.promise'],
+    // The one-line form and the promise are what structured data says the site is.
+    'lib/site/structured-data.ts': ['POSITIONING.tagline', 'POSITIONING.promise'],
     'app/layout.tsx': ['POSITIONING.title', 'POSITIONING.description'],
     'app/manifest.ts': ['POSITIONING.tagline'],
     'tools/social-card.mjs': ['POSITIONING.headline', 'POSITIONING.cardLine'],

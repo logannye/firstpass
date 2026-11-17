@@ -1,4 +1,8 @@
 import Link from 'next/link';
+import { GUIDES, longDate, type Guide } from '@/lib/site/guides';
+import { guideGraph } from '@/lib/site/structured-data';
+import { SITE_URL } from '@/lib/site/url';
+import { JsonLd } from './JsonLd';
 import { SiteFooter, buttonPrimary, buttonQuiet } from './SiteChrome';
 import { Wordmark } from './Wordmark';
 
@@ -16,7 +20,16 @@ export const guideTd = 'py-3 align-top text-muted';
 // sections in one readable column, with a list of them beside it at desktop
 // widths. Every guide ends the same way: at the sample block, and at account
 // creation.
-export function GuidePage({ title, lede, note, figure, sections, close }: {
+//
+// Under the answer the page says the day its statements about the exam were
+// last checked (`guide.checked`), and the same day is in the structured data
+// printed with it. A reader, a search engine and an assistant all weigh a
+// page about a changing exam by its date.
+//
+// Under the last section the page lists the other guides, so each one leads
+// to all the others from its own column and not only from the footer.
+export function GuidePage({ guide, title, lede, note, figure, sections, close }: {
+  guide: Guide;
   title: string;
   lede: React.ReactNode;
   note?: React.ReactNode;
@@ -26,6 +39,7 @@ export function GuidePage({ title, lede, note, figure, sections, close }: {
 }) {
   return (
     <div className="flex min-h-dvh flex-col">
+      <JsonLd data={guideGraph(guide, SITE_URL)} />
       <header className="border-b border-rule">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-5 py-4 sm:gap-6 sm:px-8">
           <Wordmark className="text-chrome" />
@@ -44,6 +58,9 @@ export function GuidePage({ title, lede, note, figure, sections, close }: {
             </h1>
             <p className="mt-6 max-w-[60ch] text-lg leading-relaxed text-muted sm:text-xl sm:leading-relaxed">{lede}</p>
             {note && <p className="mt-4 max-w-[60ch] text-[0.9375rem] leading-relaxed text-muted">{note}</p>}
+            <p className="mt-4 max-w-[60ch] text-[0.9375rem] leading-relaxed text-muted">
+              Checked against what the USMLE publishes on <time dateTime={guide.checked}>{longDate(guide.checked)}</time>.
+            </p>
           </div>
 
           {figure}
@@ -64,6 +81,14 @@ export function GuidePage({ title, lede, note, figure, sections, close }: {
                   {s.body}
                 </section>
               ))}
+              <nav aria-label="More guides">
+                <h2>The other guides</h2>
+                <ul>
+                  {Object.values(GUIDES).filter((other) => other.path !== guide.path).map((other) => (
+                    <li key={other.path}><Link href={other.path}>{other.link}</Link></li>
+                  ))}
+                </ul>
+              </nav>
             </div>
           </div>
         </div>

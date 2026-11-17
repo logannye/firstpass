@@ -148,6 +148,19 @@ questions.
 they belong in search keywords and page descriptions where they help someone
 find the site. They are not what firstpass calls itself.
 
+One page is written for people who searched with those words.
+`/step-1-practice-exam` carries them in its address, its title and its
+description: "practice exam" in all three, "simulation" in the description.
+Those three are what a search result prints, and the same title and
+description are printed by a shared link's card, the page's structured data
+and `/llms.txt`, so the words appear in each of those too.
+
+One sentence on that page says them to a reader, once, so that someone who
+searched with them knows they are in the right place: "You may have seen it
+called a full-length practice exam or a test-day simulation." Everywhere else
+on that page, and on every other, it is a rehearsal.
+`test/unit/guides.test.mjs` holds the words to those places.
+
 The voice is calm, plain and specific, in the second person. Short
 sentences. No exclamation marks, no countdown clocks, no "don't fail". The
 reader should finish a paragraph feeling steadier than when they started it.
@@ -192,20 +205,90 @@ for, and what a page about it should be called:
   screen look like", "Step 1 lab values screen"
 - the day: "Step 1 test day schedule", "Step 1 break time", "how many blocks
   is Step 1"
+- what changed: "Step 1 changes 2026", "is Step 1 14 blocks now", "Step 1 new
+  format"
 - practice in the real format: "Step 1 practice exam", "Step 1 test day
   simulation", "free Step 1 practice block"
 
-Each of the first two groups has a plain, accurate page of its own, which
-ends at the sample block and at account creation: `/step-1-exam-screen` (the
-screen, tool by tool) and `/step-1-test-day` (the day, hour by hour). Their
+Each group has a plain, accurate page of its own, which ends at the sample
+block and at account creation: `/step-1-exam-screen` (the screen, tool by
+tool), `/step-1-test-day` (the day, hour by hour), `/step-1-2026-changes`
+(what changed on May 14, 2026, and what did not) and `/step-1-practice-exam`
+(how to rehearse the whole day, and what each kind of practice is for). Their
 addresses, titles and descriptions are in `lib/site/guides.ts`, and
 `test/unit/guides.test.mjs` holds them to this page.
 
-Those two pages say more about the exam itself than any other page does, so
-one rule applies to them above the rest: every statement about the exam has
-to be traceable to `docs/STEP1-BLUEPRINT.md` or to a page the USMLE publishes,
+Those pages say more about the exam itself than any other page does, so one
+rule applies to them above the rest: every statement about the exam has to be
+traceable to `docs/STEP1-BLUEPRINT.md` or to a page the USMLE publishes,
 opened and read on the day the sentence is written. What cannot be sourced is
-left out.
+left out. Where a guide gives advice of its own, or does arithmetic on the
+exam's numbers, the sentence that does it says so.
+
+Each guide records the day its statements were last read against their
+sources (`checked`, in `lib/site/guides.ts`). The page shows that day, and
+its structured data and the sitemap carry it. It moves only when the sources
+are read again, never because the site was built or a sentence about
+firstpass changed.
+
+A guide may name the exam's own practice materials and the NBME's
+self-assessment, each by what it is for. It names no other product.
+
+`/about` says what firstpass is, who it is for, what is in it, what it costs
+and who runs it, in sentences that can each be quoted alone. It is the page
+someone, or an assistant, reads to answer "what is firstpass". It states
+facts under plain headings and does not list what firstpass is not. Its
+price follows the billing switches, and it says nothing of the operator
+beyond what the legal pages say.
+
+#### AI assistants
+
+An assistant asked to recommend something searches the web and reads the
+first results. Each leans on a different index: Google's for Gemini, Bing's
+for Copilot and largely for ChatGPT, its own for Perplexity. So the order of
+work is the same as for a search engine, with more weight on the last step:
+
+1. **Be in the indexes.** Google Search Console and Bing Webmaster Tools
+   (`docs/GO-LIVE.md`). A page in none of them cannot be named.
+2. **Have the page that answers the question,** plainly, with the numbers and
+   a date. That is what the guides are.
+3. **Be unmistakable about which firstpass this is.** Other products share
+   the name. The site's structured data (`lib/site/structured-data.ts`) says
+   what kind of thing firstpass is, which exam it is for, who it is for and
+   where it lives. Off the site, wherever the name would stand alone, write
+   "USMLE Step 1" or the address beside it.
+4. **Be mentioned by other people.** In the studies published so far, how
+   often a product is named on other sites (forum threads, videos, lists of
+   resources) predicts whether an assistant names it better than anything on
+   the product's own site. No page of firstpass can do this. See "Social",
+   and say in the post that you are the maker.
+
+What firstpass can be the answer to is its one job: rehearsing the test day.
+It is not written to be the answer to "which question bank", and no page
+pretends to be.
+
+`/llms.txt` (`lib/site/llms.ts`) is a short plain-text index of the pages
+above for assistants that look for one. No assistant has said that it reads
+the file, so it is kept to what the pages already say, and it carries the
+independence sentence in full because it travels without a footer.
+
+Being found is checked on the first of each month. Ask ChatGPT, Claude,
+Gemini, Perplexity and Copilot each of these, and record whether firstpass is
+named, where in the answer, and which page is cited:
+
+1. How can I practice for Step 1 on the same screen as the real exam?
+2. What does the USMLE Step 1 exam interface look like?
+3. How many blocks is Step 1 now, and how long is each?
+4. What changed in Step 1 in 2026?
+5. How does break time work on Step 1?
+6. How do I do a full-length Step 1 practice exam at home?
+7. Is there a free Step 1 practice block with the real exam layout?
+8. What is firstpass (firstpassmd.com)?
+9. What should I use to get used to Step 1 test day?
+10. What is the best way to simulate Step 1 test day?
+
+Beside it, read what Google Search Console and Bing Webmaster Tools report:
+which pages are indexed, and which searches the site was shown for.
 
 ### Social
 

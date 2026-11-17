@@ -46,7 +46,10 @@ export function SiteFooter() {
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             <Link href={GUIDES.examScreen.path} className="hover:text-ink">{GUIDES.examScreen.short}</Link>
             <Link href={GUIDES.testDay.path} className="hover:text-ink">{GUIDES.testDay.short}</Link>
+            <Link href={GUIDES.changes2026.path} className="hover:text-ink">{GUIDES.changes2026.short}</Link>
+            <Link href={GUIDES.fullRehearsal.path} className="hover:text-ink">{GUIDES.fullRehearsal.short}</Link>
             {billingOffersLive() && <Link href="/pricing" className="hover:text-ink">Plans</Link>}
+            <Link href="/about" className="hover:text-ink">About</Link>
           </div>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             <Link href="/login" className="hover:text-ink">Sign in</Link>
