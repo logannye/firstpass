@@ -42,6 +42,7 @@ function page(key, { live = true, offers = true } = {}) {
     '@/components/site/Guide': frame,
     '@/components/site/ExamPreview': { ExamPreview: empty },
     '@/components/site/Charts': { DayRuler: empty },
+    '@/components/site/Viewer': viewerStandIn(),
     '@/lib/site/day-plan': dayPlan,
     '@/lib/site/guides': guides,
     '@/lib/site/pricing-copy': pricingCopy,

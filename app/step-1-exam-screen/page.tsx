@@ -2,6 +2,7 @@ import { billingOffersLive } from '@/lib/billing/runtime';
 import Link from 'next/link';
 import { ExamPreview } from '@/components/site/ExamPreview';
 import { GuidePage, guideRow, guideTable, guideTd, guideTh, type GuideSection } from '@/components/site/Guide';
+import { ForViewer } from '@/components/site/Viewer';
 import { GUIDES, USMLE_STEP1_MATERIALS, guideMetadata } from '@/lib/site/guides';
 
 export const generateMetadata = guideMetadata(GUIDES.examScreen);
@@ -274,8 +275,9 @@ const sections: GuideSection[] = [
             clock running. It needs no account.
           </li>
           <li>
-            A study block on firstpass: 10 to 40 questions at exam pace, with every tool on this page.{' '}
-            <Link href="/signup">An account is free</Link>.
+            A study block on firstpass: 10 to 40 questions at exam pace, with every tool on this page.
+            {/* Said to a visitor only: a reader who is signed in has one. */}
+            <ForViewer signedIn={null} signedOut={<>{' '}<Link href="/signup">An account is free</Link>.</>} />
             {billingOffersLive() && <> Full exam days require <Link href="/pricing">full access</Link>.</>}
           </li>
           <li>
