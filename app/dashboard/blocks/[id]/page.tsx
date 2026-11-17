@@ -5,21 +5,27 @@ import { LocalTime } from '@/components/site/LocalTime';
 import { Wordmark } from '@/components/site/Wordmark';
 import { loadBlockReview } from '@/lib/exam/block-review';
 import {
-  FILTERS, asFilter, clock, filterQuestions,
-  type BlockQuestion, type ReviewFilter,
+  clock, filterQuestions, offeredFilters, reviewHref, viewOf,
+  type BlockQuestion, type BlockReview, type ReviewFilter,
 } from '@/lib/exam/block-review-core';
 import { serviceClient } from '@/lib/exam/db';
 import { percentOf } from '@/lib/exam/report-core';
+import { LABELS } from '@/lib/exam/report-labels';
 import { createClient } from '@/lib/supabase/server';
+import { ReviewKeys } from './ReviewKeys';
 
-// One finished study block, opened again: each question as it was answered,
-// its key and explanation, how long it was open and the answers it went
-// through. Every word of the page is in this file. What each value means is
-// in lib/exam/block-review-core.ts, and which rows are read, and whose, is in
-// lib/exam/block-review.ts.
+// One finished study block, opened again to study from: one question at a
+// time, drawn whole, with the answer given and the correct answer marked on
+// its options, how long it was open and the answers it went through, and its
+// explanation when it has one. A rail lists every question of the block with
+// its result. Every word of the page is in this file. What each value means,
+// and which question an address shows, is in lib/exam/block-review-core.ts;
+// which rows are read, and whose, is in lib/exam/block-review.ts.
 //
 // It states what happened and nothing else: no advice, no prediction, and
 // nothing about any other student.
+//
+// Design: docs/superpowers/specs/2026-11-16-block-review-study-page-design.md.
 
 export const metadata: Metadata = { title: 'Study block', robots: { index: false, follow: false } };
 export const dynamic = 'force-dynamic';
@@ -34,58 +40,125 @@ const NAMES: Record<ReviewFilter, string> = {
 
 const link = 'font-semibold text-chrome underline underline-offset-4';
 
-function Question({ q }: { q: BlockQuestion }) {
+const resultOf = (q: BlockQuestion) => q.chosen === null ? 'Not answered' : q.correct ? 'Correct' : 'Incorrect';
+
+// The rail: every question of the block, with its result as a sign beside
+// its number. The sign is for the eye; the link is named in words.
+function Rail({ id, review, filter, shown, current }: {
+  id: string; review: BlockReview; filter: ReviewFilter; shown: BlockQuestion[]; current: BlockQuestion | null;
+}) {
   return (
-    <li className="break-words border-t border-rule pt-5">
+    <nav aria-label="Questions of this block">
+      <ol className="grid grid-cols-5 gap-1 sm:grid-cols-10 lg:grid-cols-2">
+        {review.questions.map((q) => {
+          const here = q === current;
+          const within = shown.includes(q);
+          const sign = q.chosen === null ? '–' : q.correct ? '✓' : '✗';
+          return (
+            <li key={q.number}>
+              <Link
+                // A question outside the filter is still a question of the
+                // block: choosing it leaves the filter.
+                href={reviewHref(id, within ? filter : 'all', q.number)}
+                aria-label={`Question ${q.number}: ${resultOf(q).toLowerCase()}${q.marked ? ', marked' : ''}`}
+                aria-current={here ? 'true' : undefined}
+                className={`flex items-center gap-2 rounded px-2 py-1 tabular-nums hover:bg-mist ${
+                  here ? 'bg-mist font-semibold text-ink' : within ? 'text-ink' : 'text-muted'}`}
+              >
+                <span aria-hidden="true" className={q.chosen === null ? 'text-muted' : q.correct ? 'text-chrome' : 'text-alert'}>{sign}</span>
+                {q.number}
+                {q.marked && (
+                  <svg aria-hidden="true" viewBox="0 0 12 12" className="h-3 w-3 shrink-0 fill-current">
+                    <path d="M2 1h1.2v10H2zM4 1.5h6L8.6 3.75 10 6H4z" />
+                  </svg>
+                )}
+              </Link>
+            </li>
+          );
+        })}
+      </ol>
+    </nav>
+  );
+}
+
+function Question({ q, of, explained }: { q: BlockQuestion; of: number; explained: boolean }) {
+  // The bank's own names for what the question is about. A key the names do
+  // not know is not printed.
+  const disciplines = q.disciplines.map((key) => LABELS.disciplines[key]).filter(Boolean).join(', ');
+  const about = [q.system ? LABELS.systems[q.system] : null, disciplines].filter(Boolean).join(' · ');
+  return (
+    <article aria-labelledby="question-title" className="min-w-0 break-words">
       <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-        <h2 className="font-semibold text-ink">Question {q.number}</h2>
-        <span className="text-sm font-semibold text-ink">{q.chosen === null ? 'Not answered' : q.correct ? 'Correct' : 'Incorrect'}</span>
+        <h2 id="question-title" className="font-display text-2xl text-ink">{`Question ${q.number} of ${of}`}</h2>
+        <span className={`text-sm font-semibold ${q.chosen !== null && !q.correct ? 'text-alert' : 'text-ink'}`}>{resultOf(q)}</span>
         {q.marked && <span className="text-sm text-muted">Marked</span>}
       </div>
-      <p className="mt-3 leading-relaxed text-muted">Your answer: {q.chosen ? `${q.chosen}. ${q.chosenText ?? ''}` : 'Not answered'}</p>
-      <p className="mt-2 leading-relaxed text-ink">Correct answer: {q.answer}. {q.answerText}</p>
-      {q.seconds !== null && <p className="mt-2 leading-relaxed tabular-nums text-muted">Time open: {clock(q.seconds)}</p>}
-      {q.changed && <p className="mt-2 leading-relaxed text-muted">Changed answer: {q.letters.join(', then ')}</p>}
-      <details className="mt-4">
-        <summary className="cursor-pointer font-semibold text-chrome underline-offset-4 hover:underline">Show the question</summary>
-        <div className="mt-3 space-y-3 leading-relaxed text-ink">
-          {q.parts.map((part, index) => part.kind === 'text'
-            ? <p key={index} className="whitespace-pre-line">{part.text}</p>
-            : (
-              // A chart of the stem, as its numbers.
-              <figure key={index}>
-                <table>
-                  {part.title && <caption className="pb-2 text-left font-semibold">{part.title}</caption>}
-                  <tbody>
-                    {part.points.map((point, at) => (
-                      <tr key={at}>
-                        <th scope="row" className="pr-8 text-left font-normal">{point.label}</th>
-                        <td className="tabular-nums">{point.value}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-                {part.caption && <figcaption className="mt-2 text-sm text-muted">{part.caption}</figcaption>}
-              </figure>
-            ))}
-          {q.figures.map((figure) => (
-            // A plain image: the file is the exam's own, behind the same sign-in.
-            <img key={figure.src} src={figure.src} alt={figure.alt} className="max-w-full" />
+      {about && <p className="mt-2 text-sm text-muted">{about}</p>}
+      {(q.seconds !== null || q.changed) && (
+        <p className="mt-2 flex flex-wrap gap-x-6 gap-y-1 text-sm tabular-nums text-muted">
+          {q.seconds !== null && <span>{`Time open: ${clock(q.seconds)}`}</span>}
+          {q.changed && <span>{`Changed answer: ${q.letters.join(', then ')}`}</span>}
+        </p>
+      )}
+
+      <div className="mt-6 max-w-[70ch] space-y-3 leading-relaxed text-ink">
+        {q.parts.map((part, index) => part.kind === 'text'
+          ? <p key={index} className="whitespace-pre-line">{part.text}</p>
+          : (
+            // A chart of the stem, as its numbers.
+            <figure key={index}>
+              <table>
+                {part.title && <caption className="pb-2 text-left font-semibold">{part.title}</caption>}
+                <tbody>
+                  {part.points.map((point, at) => (
+                    <tr key={at}>
+                      <th scope="row" className="pr-8 text-left font-normal">{point.label}</th>
+                      <td className="tabular-nums">{point.value}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              {part.caption && <figcaption className="mt-2 text-sm text-muted">{part.caption}</figcaption>}
+            </figure>
           ))}
-          <ul className="space-y-1">
-            {q.options.map((option) => <li key={option.label}>{option.label}. {option.text}</li>)}
-          </ul>
-        </div>
-      </details>
+        {q.figures.map((figure) => (
+          // A plain image: the file is the exam's own, behind the same sign-in.
+          <img key={figure.src} src={figure.src} alt={figure.alt} className="max-w-full" />
+        ))}
+      </div>
+
+      {/* The answer given and the correct answer, marked where they are: in
+          words, with colour only beside them. */}
+      <ul aria-label="Answer options" className="mt-6 max-w-[70ch] space-y-2 leading-relaxed text-ink">
+        {q.options.map((option) => {
+          const key = option.label === q.answer;
+          const given = option.label === q.chosen;
+          return (
+            <li
+              key={option.label}
+              className={`flex flex-wrap items-baseline gap-x-4 gap-y-1 rounded border px-3 py-2 ${
+                key ? 'border-chrome bg-mist' : given ? 'border-alert' : 'border-rule'}`}
+            >
+              {/* The words take the room, so the marks sit together at the end. */}
+              <span className="mr-auto min-w-0">{`${option.label}. ${option.text}`}</span>
+              {given && <span className={`text-sm font-semibold ${key ? 'text-chrome' : 'text-alert'}`}>Your answer</span>}
+              {key && <span className="text-sm font-semibold text-chrome">Correct answer</span>}
+            </li>
+          );
+        })}
+      </ul>
+
       {q.explanation
         ? (
-          <div className="mt-4 space-y-3 leading-relaxed text-ink">
+          <div className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
             <h3 className="font-semibold">Explanation</h3>
             {q.explanation.split(/\n\s*\n/).map((paragraph, index) => <p key={index} className="whitespace-pre-line">{paragraph}</p>)}
           </div>
         )
-        : <p className="mt-4 text-sm text-muted">An explanation is not available for this question.</p>}
-    </li>
+        // Said only in a block where other questions have one: see
+        // BlockReview.explained.
+        : explained && <p className="mt-8 text-sm text-muted">An explanation is not available for this question.</p>}
+    </article>
   );
 }
 
@@ -97,27 +170,24 @@ export default async function StudyBlockPage({
   searchParams: Promise<{ [key: string]: string | string[] | undefined }>;
 }) {
   const { id } = await params;
-  const { show } = await searchParams;
+  const { show, q } = await searchParams;
   const auth = await createClient();
   const { data } = await auth.auth.getUser();
   if (!data.user) redirect('/login');
   const review = await loadBlockReview(serviceClient(), data.user.id, id);
   if (!review) notFound();
 
-  // A block with no time recorded has nothing to filter by time, so an
-  // address that asks for such a filter shows every question.
-  const offered = FILTERS.filter((filter) => review.timed || (filter !== 'slow' && filter !== 'changed'));
-  const asked = asFilter(show);
-  const current = offered.includes(asked) ? asked : 'all';
-  const shown = filterQuestions(review.questions, current);
+  const view = viewOf(review, show, q);
   const percent = percentOf(review.correct, review.given);
+  const previous = view.previous ? reviewHref(id, view.filter, view.previous.number) : null;
+  const next = view.next ? reviewHref(id, view.filter, view.next.number) : null;
 
   return (
     <div className="min-h-dvh">
       <header className="border-b border-rule px-5 py-4 sm:px-8">
-        <div className="mx-auto max-w-3xl"><Wordmark href="/dashboard" className="text-chrome" /></div>
+        <div className="mx-auto max-w-5xl"><Wordmark href="/dashboard" className="text-chrome" /></div>
       </header>
-      <main className="mx-auto max-w-3xl px-5 py-10 sm:px-8">
+      <main className="mx-auto max-w-5xl px-5 py-10 sm:px-8">
         <Link href="/dashboard" className={link}>Back to your dashboard</Link>
         <h1 className="mt-8 font-display text-3xl text-ink">Study block</h1>
         <p className="mt-4 leading-relaxed text-muted">
@@ -136,12 +206,12 @@ export default async function StudyBlockPage({
         )}
         <nav aria-label="Questions shown" className="mt-8">
           <ul className="flex flex-wrap gap-x-6 gap-y-2">
-            {offered.map((filter) => (
+            {offeredFilters(review).map((filter) => (
               <li key={filter}>
                 <Link
-                  href={filter === 'all' ? `/dashboard/blocks/${id}` : `/dashboard/blocks/${id}?show=${filter}`}
-                  aria-current={filter === current ? 'page' : undefined}
-                  className={filter === current ? 'font-semibold text-ink' : link}
+                  href={reviewHref(id, filter, null)}
+                  aria-current={filter === view.filter ? 'page' : undefined}
+                  className={filter === view.filter ? 'font-semibold text-ink' : link}
                 >
                   {`${NAMES[filter]} (${filterQuestions(review.questions, filter).length})`}
                 </Link>
@@ -149,9 +219,27 @@ export default async function StudyBlockPage({
             ))}
           </ul>
         </nav>
-        {shown.length === 0
-          ? <p className="mt-8 leading-relaxed text-muted">No questions here.</p>
-          : <ol className="mt-8 space-y-6">{shown.map((q) => <Question key={q.number} q={q} />)}</ol>}
+
+        <div className="mt-8 grid gap-8 border-t border-rule pt-8 lg:grid-cols-[9rem_minmax(0,1fr)] lg:gap-12">
+          <Rail id={id} review={review} filter={view.filter} shown={view.shown} current={view.current} />
+          {view.current === null
+            ? <p className="leading-relaxed text-muted">No questions here.</p>
+            : (
+              <div className="min-w-0">
+                <Question q={view.current} of={review.questions.length} explained={review.explained} />
+                {(previous || next) && (
+                  <>
+                    <nav aria-label="Previous and next question" className="mt-10 flex flex-wrap justify-between gap-4 border-t border-rule pt-5">
+                      {previous ? <Link href={previous} className={link}>{`Previous: question ${view.previous!.number}`}</Link> : <span />}
+                      {next ? <Link href={next} className={link}>{`Next: question ${view.next!.number}`}</Link> : <span />}
+                    </nav>
+                    <p className="mt-4 hidden text-sm text-muted sm:block">The left and right arrow keys move between questions.</p>
+                  </>
+                )}
+              </div>
+            )}
+        </div>
+        <ReviewKeys previous={previous} next={next} />
       </main>
     </div>
   );

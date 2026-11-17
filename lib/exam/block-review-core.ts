@@ -2,7 +2,9 @@
 // answered, with its key, its explanation, how long it was open and the
 // answers it went through. No database and no clock: rows in, a review out.
 //
-// Design: docs/superpowers/specs/2026-11-15-student-analytics-design.md.
+// Design: docs/superpowers/specs/2026-11-15-student-analytics-design.md, and
+// for which question an address shows (viewOf, at the foot of this file),
+// docs/superpowers/specs/2026-11-16-block-review-study-page-design.md.
 // What "correct" means is the dashboard's rule 2 (progress-core.ts): an
 // answer was given and it is the key. test/unit/block-review-core.test.mjs
 // holds every rule here with a block built by hand.
@@ -35,6 +37,9 @@ export type BlockQuestion = {
   options: { label: string; text: string }[];
   figures: { src: string; alt: string }[];
   explanation: string | null;
+  // The bank's own keys for the question's system and disciplines. null and
+  // [] when the row carries none.
+  system: string | null; disciplines: string[];
 };
 
 // One part of a stem: words, or a chart given as its numbers.
@@ -49,7 +54,12 @@ export type BlockReview = {
   timed: boolean;
   // Whether the block began before recording did (ACTIVITY_START). Nothing
   // recorded for such a block is shown: see buildBlockReview.
-  begunBefore: boolean; recordedFrom: string; questions: BlockQuestion[];
+  begunBefore: boolean; recordedFrom: string;
+  // Whether any question of the block has an explanation. A block with none
+  // says nothing about explanations; in a block with some, a question
+  // without one says so.
+  explained: boolean;
+  questions: BlockQuestion[];
 };
 
 export type ReviewItem = {
@@ -57,6 +67,8 @@ export type ReviewItem = {
   options: { label: string; text: string; cells?: unknown }[]; media: unknown; explanation: string | null;
   // The bank's own `stemBlocks` and `optionHeaders`, as stored.
   stemBlocks?: unknown; optionHeaders?: unknown;
+  // The bank's own `system` and `disciplines`, as stored.
+  system?: unknown; disciplines?: unknown;
 };
 
 // A picture is shown only if it is a file of the exam's own image folder,
@@ -205,6 +217,10 @@ export function buildBlockReview(input: {
       options,
       figures: figuresOf(item.media),
       explanation: item.explanation,
+      system: typeof item.system === 'string' && item.system ? item.system : null,
+      disciplines: Array.isArray(item.disciplines)
+        ? item.disciplines.filter((key): key is string => typeof key === 'string' && key !== '')
+        : [],
     };
   });
 
@@ -216,6 +232,7 @@ export function buildBlockReview(input: {
     timed: questions.some((q) => q.seconds !== null),
     begunBefore,
     recordedFrom: ACTIVITY_START,
+    explained: questions.some((q) => q.explanation !== null),
     questions,
   };
 }
@@ -239,4 +256,69 @@ export function asFilter(value: unknown): ReviewFilter {
 export function clock(seconds: number): string {
   const whole = Math.max(0, Math.floor(seconds));
   return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`;
+}
+
+// --- Which question an address shows ----------------------------------------
+//
+// The page shows one question at a time. Its address can name a filter
+// (`show`) and a question (`q`), and this is the whole of how they are read.
+
+// The filters a block has. One about time is offered only when a time was
+// recorded for the block: there is nothing to filter by otherwise.
+export function offeredFilters(review: BlockReview): ReviewFilter[] {
+  return FILTERS.filter((filter) => review.timed || (filter !== 'slow' && filter !== 'changed'));
+}
+
+// What an address named as its question: a whole number from 1 to the size
+// of the block, written the way the page writes it. Anything else is no
+// question.
+export function asQuestion(value: unknown, count: number): number | null {
+  if (typeof value !== 'string' || !/^[1-9]\d*$/.test(value)) return null;
+  const number = Number(value);
+  return number <= count ? number : null;
+}
+
+export type ReviewView = {
+  // The filter in force, which is not always the one the address named.
+  filter: ReviewFilter;
+  // The questions of that filter, in the order of the block.
+  shown: BlockQuestion[];
+  // The question on the page. null when the filter holds none.
+  current: BlockQuestion | null;
+  // Its neighbours within the filter: what Previous and Next go to.
+  previous: BlockQuestion | null; next: BlockQuestion | null;
+};
+
+// 1. A filter the block does not have is every question.
+// 2. A named question is the one shown. If its filter does not hold it, the
+//    question wins and the filter is dropped: a link to question 6 shows
+//    question 6.
+// 3. With no question named, the first question of the filter is shown.
+// 4. Previous and Next walk the filter, not the block.
+export function viewOf(review: BlockReview, show: unknown, q: unknown): ReviewView {
+  const asked = asFilter(show);
+  let filter: ReviewFilter = offeredFilters(review).includes(asked) ? asked : 'all';
+  let shown = filterQuestions(review.questions, filter);
+  const number = asQuestion(q, review.questions.length);
+  if (number !== null && !shown.some((question) => question.number === number)) {
+    filter = 'all';
+    shown = review.questions;
+  }
+  const at = number === null ? 0 : shown.findIndex((question) => question.number === number);
+  return {
+    filter, shown,
+    current: shown[at] ?? null,
+    previous: at > 0 ? shown[at - 1] : null,
+    next: shown[at + 1] ?? null,
+  };
+}
+
+// The address of a block's review: of a filter (its first question), or of
+// one question within a filter. The page reads it back with viewOf.
+export function reviewHref(blockId: string, filter: ReviewFilter, question: number | null): string {
+  const asked = [
+    filter === 'all' ? null : `show=${filter}`,
+    question === null ? null : `q=${question}`,
+  ].filter((part) => part !== null);
+  return `/dashboard/blocks/${blockId}${asked.length ? `?${asked.join('&')}` : ''}`;
 }

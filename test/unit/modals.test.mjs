@@ -211,3 +211,42 @@ test('no results, no answer key', () => {
   assert.equal(modals.answerKeyMarkup([]), '');
 });
 
+
+// The way from a finished Study Mode block to its review
+// (app/dashboard/blocks/[id]). The address comes from the server's answer to
+// /end; this module links to it and builds none of its own.
+const REVIEW = '/dashboard/blocks/00000000-0000-4000-8000-0000000000b1';
+
+test('a graded block links to its review, by the address the server gave', () => {
+  assert.equal(modals.reviewAddress({ review: REVIEW }), REVIEW);
+  assert.equal(modals.reviewLinkMarkup(REVIEW),
+    `<p class="reviewBlockLine"><a id="reviewBlock" class="reviewBlock" href="${REVIEW}">Review this block</a></p>`);
+});
+
+test('anything that is not the address of a block review is no address, and no link', () => {
+  for (const result of [
+    null, undefined, {}, { review: null }, { review: 7 }, { review: '' },
+    { review: '/dashboard' }, { review: '/dashboard/blocks/' }, { review: '/dashboard/blocks/not-an-id' },
+    { review: `https://example.com${REVIEW}` }, { review: `//example.com${REVIEW}` },
+    { review: `${REVIEW}?q=1` }, { review: `${REVIEW}"><script>` }, { review: `javascript:alert(1)` },
+  ]) {
+    assert.equal(modals.reviewAddress(result), null, JSON.stringify(result));
+  }
+  assert.equal(modals.reviewLinkMarkup(null), '');
+});
+
+test('with a review to go to, each question number of the answer key is a link to that question', () => {
+  const html = modals.answerKeyMarkup([
+    { itemId: 'q1', chosen: 'B', answer: 'B', correct: true },
+    { itemId: 'q2', chosen: null, answer: 'C', correct: false },
+  ], REVIEW);
+  const rows = html.match(/<tr class="key(Right|Wrong)">.*?<\/tr>/g);
+  assert.equal(rows.length, 2);
+  assert.ok(rows[0].startsWith(
+    `<tr class="keyRight"><th scope="row"><a href="${REVIEW}?q=1" aria-label="Review question 1">1</a></th><td>B</td>`), rows[0]);
+  assert.ok(rows[1].startsWith(
+    `<tr class="keyWrong"><th scope="row"><a href="${REVIEW}?q=2" aria-label="Review question 2">2</a></th>`), rows[1]);
+  // Without one, the numbers are numbers: the sample's key, and a block whose review is unknown.
+  assert.doesNotMatch(modals.answerKeyMarkup([{ itemId: 'q1', chosen: 'B', answer: 'B', correct: true }]), /<a /);
+  assert.doesNotMatch(modals.answerKeyMarkup([{ itemId: 'q1', chosen: 'B', answer: 'B', correct: true }], null), /<a /);
+});

@@ -185,14 +185,39 @@
     return '<td>' + esc(letter) + (text ? '. ' + esc(text) : '') + '</td>';
   }
 
-  function answerKeyMarkup(results) {
+  // Where a finished Study Mode block is read again, one question at a time:
+  // the review page of the site (app/dashboard/blocks/[id]). The address is
+  // the server's, from its answer to /end. Nothing here builds one, so the
+  // sample, which has no block on the server, has no review to link to. An
+  // address of any other shape is no address.
+  var REVIEW_ADDRESS = /^\/dashboard\/blocks\/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+  function reviewAddress(result) {
+    var at = result && result.review;
+    return typeof at === "string" && REVIEW_ADDRESS.test(at) ? at : null;
+  }
+
+  // A DIVERGENCE, like the panel it sits in: the exam has nothing after a
+  // block but the next block. See docs/FINDINGS.md.
+  function reviewLinkMarkup(address) {
+    if (!address) return "";
+    return '<p class="reviewBlockLine"><a id="reviewBlock" class="reviewBlock" href="' + esc(address) + '">Review this block</a></p>';
+  }
+
+  // `review` is reviewAddress()'s: with one, each question number links to
+  // that question on the review page.
+  function answerKeyMarkup(results, review) {
     if (!Array.isArray(results) || !results.length) return "";
+    var number = function (n) {
+      return review
+        ? '<a href="' + esc(review) + '?q=' + n + '" aria-label="Review question ' + n + '">' + n + '</a>'
+        : String(n);
+    };
     return '<table class="answerKey"><caption>Answer key</caption>' +
       '<thead><tr><th scope="col">Question</th><th scope="col">Your answer</th>' +
       '<th scope="col">Correct answer</th><th scope="col">Result</th></tr></thead><tbody>' +
       results.map(function (r, i) {
         return '<tr class="' + (r.correct ? "keyRight" : "keyWrong") + '">' +
-          '<th scope="row">' + (i + 1) + '</th>' +
+          '<th scope="row">' + number(i + 1) + '</th>' +
           answerCell(r.chosen, r.chosenText) +
           answerCell(r.answer, r.answerText) +
           '<td>' + (r.correct ? "Correct" : "Incorrect") + '</td></tr>' +
@@ -457,11 +482,15 @@
       ? '<p>You answered <strong>' + score.right + ' of ' + score.total + '</strong> correctly.</p>'
       : '<p>Your answers were saved, but the results could not be loaded. ' +
         'Nothing has been lost.</p>';
+    // Only a block the server graded has a review to go to: the link sits
+    // under the score, above a key that can be forty rows long.
+    var review = score ? reviewAddress(result) : null;
     panel.innerHTML =
       '<h1>This block has ended.</h1>' +
       '<p>Answered ' + answered + ' of ' + total + ' items.</p>' +
       scoreLine +
-      answerKeyMarkup(result && result.results) +
+      reviewLinkMarkup(review) +
+      answerKeyMarkup(result && result.results, review) +
       '<p><button id="backToStart" type="button">Return to Start Screen</button></p>';
     // A block that has ended must not be resumable: without clearing the
     // saved session, the next load would restore this finished block instead
@@ -501,6 +530,7 @@
     submitCurrentBlock: submitCurrentBlock,
     serverUnreachable: serverUnreachable, helpMarkup: helpMarkup,
     answerKeyMarkup: answerKeyMarkup,
+    reviewAddress: reviewAddress, reviewLinkMarkup: reviewLinkMarkup,
     isOpen: isOpen, isSubmitting: function () { return submitting; },
     activeKind: function () { return activeKind; }
   };

@@ -258,5 +258,9 @@ export async function POST(
   return NextResponse.json({
     results,
     score: { right: results.filter((r: Result) => r.correct).length, total: results.length },
+    // Where this block is read again, one question at a time
+    // (app/dashboard/blocks/[id]). The finished-block panel links to it and
+    // builds no address of its own (js/modals.js).
+    review: `/dashboard/blocks/${block.id}`,
   }, { headers: { 'Cache-Control': 'private, no-store' } });
 }

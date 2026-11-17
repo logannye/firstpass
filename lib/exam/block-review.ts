@@ -41,9 +41,10 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
   const itemIds: string[] = block.item_ids ?? [];
   const [rows, responses, activity] = await Promise.all([
     // The columns review.ts reads: the check on an explanation needs them.
+    // And the question's system and disciplines, which the page names.
     inPieces<any>([...new Set(itemIds)], 200, (piece) => readAll<any>((from, to) => pageOf(db
       .from('items')
-      .select('id, answer, options, stem, stem_blocks, option_headers, media, explanation', { count: 'exact' })
+      .select('id, answer, options, stem, stem_blocks, option_headers, media, explanation, system, disciplines', { count: 'exact' })
       .in('id', piece)
       .order('id')
       .range(from, to)))),
@@ -70,6 +71,8 @@ export async function loadBlockReview(db: Db, userId: string, blockId: string): 
     optionHeaders: row.option_headers,
     media: row.media,
     explanation: approvedExplanation(row),
+    system: row.system,
+    disciplines: row.disciplines,
   }));
 
   return buildBlockReview({

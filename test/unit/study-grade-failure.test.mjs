@@ -98,3 +98,19 @@ test('Study returns only revision-verified explanation text after the saved bloc
   q.stem = 'Changed after review';
   assert.equal((await (await end()).json()).results[0].explanation, null);
 });
+
+// Where the block can be read again (app/dashboard/blocks/[id]). The exam
+// screen links to it from the finished-block panel and builds no address of
+// its own, so a block that was not graded says nothing about a review.
+test('a graded Study block says where it is reviewed, and an ungraded one does not', async () => {
+  const { state, end } = setup();
+  const graded = await (await end()).json();
+  assert.equal(graded.review, `/dashboard/blocks/${blockId}`);
+
+  const failing = setup();
+  failing.state.items = { data: null, error: { message: 'unavailable' } };
+  const failed = await failing.end();
+  assert.equal(failed.status, 503);
+  assert.equal((await failed.json()).review, undefined);
+  assert.equal(state.block.status, 'ended');
+});

@@ -2,13 +2,16 @@
 // each against a block built by hand with every expected value written out.
 // The module reads no database and no clock.
 //
-// Design: docs/superpowers/specs/2026-11-15-student-analytics-design.md.
+// Design: docs/superpowers/specs/2026-11-15-student-analytics-design.md, and
+// for which question an address shows,
+// docs/superpowers/specs/2026-11-16-block-review-study-page-design.md.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import {
   buildBlockReview, filterQuestions, asFilter, clock, stemPartsOf, FILTERS,
+  offeredFilters, asQuestion, viewOf, reviewHref,
 } from '../../lib/exam/block-review-core.ts';
 import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
 
@@ -317,4 +320,113 @@ test('a clock reading, and a block whose key cannot be read', () => {
   const review = build({ responses: [answer('zz', 'A')], activity: [timed('zz', 50)] });
   assert.equal(review.questions.length, 3);
   assert.equal(review.timed, false);
+});
+
+// --- Which question an address shows ----------------------------------------
+// docs/superpowers/specs/2026-11-16-block-review-study-page-design.md.
+
+// Question 1 right, 2 wrong and marked, 3 blank; 2 was open for 91 seconds
+// and went from B to D.
+const WALKED = {
+  responses: [answer('q1', 'A'), answer('q2', 'D', true)],
+  activity: [timed('q1', 30, [[5, 'A']]), timed('q2', 91, [[12, 'B'], [40, 'D']])],
+};
+const shownOf = (view) => ({
+  filter: view.filter,
+  shown: view.shown.map((q) => q.number),
+  current: view.current?.number ?? null,
+  previous: view.previous?.number ?? null,
+  next: view.next?.number ?? null,
+});
+
+test('a question says its system and its disciplines, as the bank names them', () => {
+  const review = build({
+    items: [item('q1', 'A', { system: 'behavioral-nervous', disciplines: ['pathology', 'pharmacology'] }), ITEMS[1],
+      item('q3', 'C', { system: 7, disciplines: ['pathology', 3, null] })],
+  });
+  assert.deepEqual(column(review, 'system'), ['behavioral-nervous', null, null]);
+  assert.deepEqual(column(review, 'disciplines'), [['pathology', 'pharmacology'], [], ['pathology']]);
+});
+
+test('a review says whether any of its questions has an explanation', () => {
+  assert.equal(build().explained, true);
+  const one = build({ items: [item('q1', 'A', { explanation: null }), item('q2', 'B', { explanation: null }), ITEMS[2]] });
+  assert.equal(one.explained, true);
+  const none = build({ items: ITEMS.map((q) => ({ ...q, explanation: null })) });
+  assert.equal(none.explained, false);
+});
+
+test('the filters a block has: those about time only when a time was recorded', () => {
+  assert.deepEqual(offeredFilters(build(WALKED)), ['all', 'wrong', 'marked', 'slow', 'changed']);
+  assert.deepEqual(offeredFilters(build(PLAIN)), ['all', 'wrong', 'marked']);
+});
+
+test('a question number in an address is a whole number of the block, or nothing', () => {
+  assert.equal(asQuestion('1', 3), 1);
+  assert.equal(asQuestion('3', 3), 3);
+  assert.equal(asQuestion('10', 40), 10);
+  for (const value of ['0', '4', '-1', '1.5', '1e0', ' 2', '2 ', '02', 'two', '', undefined, null, 2, ['2'], {}]) {
+    assert.equal(asQuestion(value, 3), null, JSON.stringify(value));
+  }
+});
+
+test('with no question named, an address shows the first question of its filter', () => {
+  const review = build(WALKED);
+  assert.deepEqual(shownOf(viewOf(review, undefined, undefined)),
+    { filter: 'all', shown: [1, 2, 3], current: 1, previous: null, next: 2 });
+  assert.deepEqual(shownOf(viewOf(review, 'wrong', undefined)),
+    { filter: 'wrong', shown: [2, 3], current: 2, previous: null, next: 3 });
+  assert.deepEqual(shownOf(viewOf(review, 'marked', undefined)),
+    { filter: 'marked', shown: [2], current: 2, previous: null, next: null });
+});
+
+test('a named question is shown, and Previous and Next walk the filter', () => {
+  const review = build(WALKED);
+  assert.deepEqual(shownOf(viewOf(review, undefined, '2')),
+    { filter: 'all', shown: [1, 2, 3], current: 2, previous: 1, next: 3 });
+  assert.deepEqual(shownOf(viewOf(review, undefined, '3')),
+    { filter: 'all', shown: [1, 2, 3], current: 3, previous: 2, next: null });
+  assert.deepEqual(shownOf(viewOf(review, 'wrong', '3')),
+    { filter: 'wrong', shown: [2, 3], current: 3, previous: 2, next: null });
+});
+
+test('a named question that its filter does not hold is shown, and the filter is dropped', () => {
+  const review = build(WALKED);
+  assert.deepEqual(shownOf(viewOf(review, 'wrong', '1')),
+    { filter: 'all', shown: [1, 2, 3], current: 1, previous: null, next: 2 });
+  assert.deepEqual(shownOf(viewOf(review, 'marked', '3')),
+    { filter: 'all', shown: [1, 2, 3], current: 3, previous: 2, next: null });
+});
+
+test('a filter with no question shows none, and what an address does not know is ignored', () => {
+  const none = build({ responses: [answer('q1', 'A')] });
+  assert.deepEqual(shownOf(viewOf(none, 'marked', undefined)),
+    { filter: 'marked', shown: [], current: null, previous: null, next: null });
+
+  const review = build(WALKED);
+  const first = { filter: 'all', shown: [1, 2, 3], current: 1, previous: null, next: 2 };
+  assert.deepEqual(shownOf(viewOf(review, 'nonsense', undefined)), first);
+  assert.deepEqual(shownOf(viewOf(review, ['wrong', 'marked'], undefined)), first);
+  assert.deepEqual(shownOf(viewOf(review, undefined, '9')), first, 'a number that is not a question of the block');
+  assert.deepEqual(shownOf(viewOf(review, undefined, ['2', '3'])), first);
+  // A filter about time, asked of a block with no time recorded.
+  assert.deepEqual(shownOf(viewOf(build(PLAIN), 'slow', undefined)), first);
+  // A question number that is not one, beside a filter that is: the filter stands.
+  assert.deepEqual(shownOf(viewOf(review, 'wrong', 'x')),
+    { filter: 'wrong', shown: [2, 3], current: 2, previous: null, next: 3 });
+});
+
+test('the address of a question, of a filter, and of the block', () => {
+  const id = '00000000-0000-4000-8000-0000000000b1';
+  assert.equal(reviewHref(id, 'all', null), `/dashboard/blocks/${id}`);
+  assert.equal(reviewHref(id, 'wrong', null), `/dashboard/blocks/${id}?show=wrong`);
+  assert.equal(reviewHref(id, 'all', 6), `/dashboard/blocks/${id}?q=6`);
+  assert.equal(reviewHref(id, 'slow', 12), `/dashboard/blocks/${id}?show=slow&q=12`);
+  // Each address is read back as what it was written for.
+  const review = build(WALKED);
+  const read = (href) => { const p = new URL(href, 'http://x').searchParams; return shownOf(viewOf(review, p.get('show') ?? undefined, p.get('q') ?? undefined)); };
+  assert.equal(read(reviewHref(id, 'wrong', 3)).current, 3);
+  assert.equal(read(reviewHref(id, 'wrong', 3)).filter, 'wrong');
+  assert.equal(read(reviewHref(id, 'all', 2)).current, 2);
+  assert.equal(read(reviewHref(id, 'marked', null)).current, 2);
 });

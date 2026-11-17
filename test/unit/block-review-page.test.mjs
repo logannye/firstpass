@@ -6,7 +6,9 @@
 // (lib/exam/block-review-core.ts), so what is asserted here is what a student
 // would read.
 //
-// Design: docs/superpowers/specs/2026-11-15-student-analytics-design.md.
+// Design: docs/superpowers/specs/2026-11-15-student-analytics-design.md, and
+// for the block's page, one question at a time,
+// docs/superpowers/specs/2026-11-16-block-review-study-page-design.md.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import React from 'react';
@@ -15,6 +17,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
 import * as core from '../../lib/exam/block-review-core.ts';
 import * as reportCore from '../../lib/exam/report-core.ts';
+import { LABELS } from '../../lib/exam/report-labels.ts';
 import { ACTIVITY_START } from '../../lib/exam/activity-core.ts';
 
 const BLOCK_ID = '00000000-0000-4000-8000-0000000000b1';
@@ -22,7 +25,8 @@ const options = (first) => ['A', 'B', 'C', 'D', 'E'].map((label) => ({
   label, text: label === 'A' && first ? first : `Option ${label}`,
 }));
 const ITEMS = [
-  { id: 'q1', answer: 'A', stem: 'Stem of q1', options: options('<script>x</script>'), media: null, explanation: 'Why A' },
+  { id: 'q1', answer: 'A', stem: 'Stem of q1', options: options('<script>x</script>'), media: null, explanation: 'Why A',
+    system: 'behavioral-nervous', disciplines: ['pathology', 'pharmacology'] },
   { id: 'q2', answer: 'B', stem: 'Stem of q2\n\nIts second paragraph', options: options(), media: null, explanation: null },
   { id: 'q3', answer: 'C', stem: 'Stem of q3', options: options(),
     media: { src: 'img/q281-rhythm-strip.svg', alt: 'A rhythm strip' }, explanation: 'Why C' },
@@ -73,12 +77,38 @@ function blockPage(world) {
       return world.review;
     } },
     '@/lib/exam/block-review-core': core,
+    '@/lib/exam/report-labels': { LABELS },
+    // The arrow keys: what they are given is kept, to be read back.
+    './ReviewKeys': { ReviewKeys: (props) => { world.keys = props; return null; } },
   });
   return async (searchParams = {}) => renderToStaticMarkup(await Page({
     params: Promise.resolve({ id: BLOCK_ID }), searchParams: Promise.resolve(searchParams),
   }));
 }
 const world = (over = {}) => ({ user: { id: 'owner' }, review: TIMED, reads: 0, asked: [], ...over });
+
+// The parts of the page, by the names they are given to a screen reader.
+const navOf = (html, label) => {
+  const found = html.match(new RegExp(`<nav aria-label="${label}"[^>]*>(.*?)</nav>`, 's'));
+  assert.ok(found, `no "${label}" on the page`);
+  return found[1];
+};
+const linksOf = (fragment) => [...fragment.matchAll(/<a ([^>]*)>(.*?)<\/a>/gs)].map(([, attributes, inside]) => ({
+  href: attributes.match(/href="([^"]*)"/)?.[1].replaceAll('&amp;', '&'),
+  label: attributes.match(/aria-label="([^"]*)"/)?.[1],
+  current: attributes.match(/aria-current="([^"]*)"/)?.[1] ?? null,
+  text: inside.replace(/<[^>]*>/g, '').trim(),
+}));
+// The options of the question on the page: each as its words and its marks.
+const optionsOf = (html) => {
+  const list = html.match(/<ul aria-label="Answer options"[^>]*>(.*?)<\/ul>/s);
+  assert.ok(list, 'no options on the page');
+  return [...list[1].matchAll(/<li[^>]*>(.*?)<\/li>/gs)].map(([, inside]) => {
+    const words = [...inside.matchAll(/<span[^>]*>(.*?)<\/span>/gs)].map((m) => m[1].replace(/<[^>]*>/g, '').trim());
+    return { text: words[0], marks: words.slice(1) };
+  });
+};
+const at = (id, query = '') => `/dashboard/blocks/${id}${query}`;
 
 test('with nobody signed in the block page goes to sign-in before anything is read', async () => {
   const w = world({ user: null });
@@ -93,95 +123,184 @@ test('a block that is not this student\'s to review is not found', async () => {
   assert.deepEqual(w.asked, [{ userId: 'owner', blockId: BLOCK_ID }]);
 });
 
-test('the page says how long a question was open and the answers it went through, as text', async () => {
+test('the page shows one question, whole: its stem, its options, what happened and its explanation', async () => {
   const html = await blockPage(world())();
-  assert.ok(html.includes('Time open: 1:30'), 'question 1');
-  assert.ok(html.includes('Time open: 1:31'), 'question 2');
-  assert.ok(html.includes('Changed answer: B, then D'));
-  assert.ok(html.includes('Over 90 seconds'));
   assert.ok(html.includes('1 of 3 correct'));
-  assert.ok(html.includes('Your answer: A. &lt;script&gt;x&lt;/script&gt;'));
-  assert.doesNotMatch(html, /<script/);
-  assert.ok(html.includes('Your answer: D. Option D'));
-  assert.ok(html.includes('Correct answer: B. Option B'));
-  assert.ok(html.includes('Your answer: Not answered'));
-  assert.ok(html.includes('Show the question'));
-  assert.ok(html.includes('Its second paragraph'));
-  assert.ok(html.includes('Why A'));
-  assert.ok(html.includes('An explanation is not available for this question.'), 'question 2 has none');
   // A block of three has too few questions for a percent.
   assert.doesNotMatch(html, /\d%/);
+  assert.match(html, /<h2[^>]*>Question 1 of 3<\/h2>/);
+  assert.ok(html.includes('Stem of q1'));
+  assert.ok(html.includes('Time open: 1:30'));
+  assert.ok(html.includes('Why A'));
+  assert.deepEqual(optionsOf(html).map((option) => option.text),
+    ['A. &lt;script&gt;x&lt;/script&gt;', 'B. Option B', 'C. Option C', 'D. Option D', 'E. Option E']);
+  assert.doesNotMatch(html, /<script/);
+  // The question is open: nothing has to be pressed to read it.
+  assert.doesNotMatch(html, /<details|Show the question/);
+  // And it is the only one on the page.
+  assert.ok(!html.includes('Stem of q2') && !html.includes('Stem of q3'));
+  assert.equal(html.match(/<h2/g).length, 1);
+
+  const second = await blockPage(world())({ q: '2' });
+  assert.match(second, /<h2[^>]*>Question 2 of 3<\/h2>/);
+  assert.ok(second.includes('Stem of q2') && second.includes('Its second paragraph'));
+  assert.ok(second.includes('Time open: 1:31'));
+  assert.ok(second.includes('Changed answer: B, then D'));
+  assert.ok(!second.includes('Stem of q1'));
+});
+
+test('the answer given and the correct answer are marked on the options, in words', async () => {
+  const page = blockPage(world());
+  // Question 1: A was given, and A is the key.
+  assert.deepEqual(optionsOf(await page({ q: '1' })).map((option) => option.marks),
+    [['Your answer', 'Correct answer'], [], [], [], []]);
+  // Question 2: D was given, and B is the key.
+  assert.deepEqual(optionsOf(await page({ q: '2' })).map((option) => option.marks),
+    [[], ['Correct answer'], [], ['Your answer'], []]);
+  // Question 3: nothing was given, and C is the key.
+  const third = await page({ q: '3' });
+  assert.deepEqual(optionsOf(third).map((option) => option.marks), [[], [], ['Correct answer'], [], []]);
+  assert.ok(!third.includes('Your answer'));
 });
 
 test('each question says once whether it was correct, incorrect or not answered, and whether it was marked', async () => {
-  const html = await blockPage(world())();
-  const question = (n) => html.split(/(?=<li[ >])/).find((part) => part.includes(`>Question ${n}<`));
-  assert.match(question(1), />Correct</);
-  assert.doesNotMatch(question(1), />Incorrect<|>Marked</);
-  assert.match(question(2), />Incorrect</);
-  assert.match(question(2), />Marked</);
-  assert.doesNotMatch(question(2), />Correct</);
-  assert.match(question(3), />Not answered</);
-  assert.doesNotMatch(question(3), />Correct<|>Incorrect<|Time open|Changed answer/);
+  const page = blockPage(world());
+  const question = async (q) => (await page({ q })).match(/<article.*<\/article>/s)[0];
+  const first = await question('1');
+  assert.match(first, />Correct</);
+  assert.doesNotMatch(first, />Incorrect<|>Marked<|>Not answered</);
+  const second = await question('2');
+  assert.match(second, />Incorrect</);
+  assert.match(second, />Marked</);
+  assert.doesNotMatch(second, />Correct<|>Not answered</);
+  const third = await question('3');
+  assert.match(third, />Not answered</);
+  assert.doesNotMatch(third, />Correct<|>Incorrect<|>Marked<|Time open|Changed answer/);
 });
 
-test('a filter shows only its questions, and an address it does not know shows them all', async () => {
+test('the question names its system and its disciplines, and one that has neither names neither', async () => {
   const page = blockPage(world());
+  const first = await page({ q: '1' });
+  assert.ok(first.includes(`${LABELS.systems['behavioral-nervous']} · ${LABELS.disciplines.pathology}, ${LABELS.disciplines.pharmacology}`
+    .replaceAll('&', '&amp;')), 'question 1');
+  const second = await page({ q: '2' });
+  for (const label of [...Object.values(LABELS.systems), ...Object.values(LABELS.disciplines)]) {
+    assert.ok(!second.includes(`>${label.replaceAll('&', '&amp;')}<`), label);
+  }
+  // A key the labels do not know is not printed.
+  const odd = core.buildBlockReview({
+    block: BLOCK, responses: RESPONSES, activity: ACTIVITY,
+    items: [{ ...ITEMS[0], system: 'no-such-system', disciplines: ['no-such-discipline', 'pathology'] }, ITEMS[1], ITEMS[2]],
+  });
+  const html = await blockPage(world({ review: odd }))({ q: '1' });
+  assert.ok(!html.includes('no-such'));
+  assert.ok(html.includes(`>${LABELS.disciplines.pathology}<`));
+});
+
+test('the rail lists every question with its result, and names the one on the page', async () => {
+  const page = blockPage(world());
+  const rail = linksOf(navOf(await page(), 'Questions of this block'));
+  assert.deepEqual(rail.map((a) => a.href), [at(BLOCK_ID, '?q=1'), at(BLOCK_ID, '?q=2'), at(BLOCK_ID, '?q=3')]);
+  assert.deepEqual(rail.map((a) => a.label),
+    ['Question 1: correct', 'Question 2: incorrect, marked', 'Question 3: not answered']);
+  assert.deepEqual(rail.map((a) => a.current), ['true', null, null]);
+  assert.deepEqual(linksOf(navOf(await page({ q: '3' }), 'Questions of this block')).map((a) => a.current),
+    [null, null, 'true']);
+});
+
+test('under a filter, Previous and Next walk the filter, and a question outside it drops the filter', async () => {
+  const w = world();
+  const page = blockPage(w);
   const wrong = await page({ show: 'wrong' });
-  assert.ok(wrong.includes('Question 2') && wrong.includes('Question 3'));
-  assert.ok(!wrong.includes('Question 1'));
-  for (const show of ['nonsense', ['wrong', 'marked'], undefined]) {
-    const all = await page({ show });
-    for (const n of [1, 2, 3]) assert.ok(all.includes(`Question ${n}`), `question ${n} with ${JSON.stringify(show)}`);
+  assert.match(wrong, /<h2[^>]*>Question 2 of 3<\/h2>/, 'the first incorrect question');
+  // The rail keeps every question. The one outside the filter leaves it.
+  assert.deepEqual(linksOf(navOf(wrong, 'Questions of this block')).map((a) => a.href),
+    [at(BLOCK_ID, '?q=1'), at(BLOCK_ID, '?show=wrong&q=2'), at(BLOCK_ID, '?show=wrong&q=3')]);
+  assert.deepEqual(linksOf(navOf(wrong, 'Previous and next question')),
+    [{ href: at(BLOCK_ID, '?show=wrong&q=3'), label: undefined, current: null, text: 'Next: question 3' }]);
+  assert.deepEqual(w.keys, { previous: null, next: at(BLOCK_ID, '?show=wrong&q=3') });
+
+  const last = await page({ show: 'wrong', q: '3' });
+  assert.deepEqual(linksOf(navOf(last, 'Previous and next question')),
+    [{ href: at(BLOCK_ID, '?show=wrong&q=2'), label: undefined, current: null, text: 'Previous: question 2' }]);
+  assert.deepEqual(w.keys, { previous: at(BLOCK_ID, '?show=wrong&q=2'), next: null });
+
+  // Every question: 2 lies between 1 and 3.
+  const middle = await page({ q: '2' });
+  assert.deepEqual(linksOf(navOf(middle, 'Previous and next question')).map((a) => [a.href, a.text]),
+    [[at(BLOCK_ID, '?q=1'), 'Previous: question 1'], [at(BLOCK_ID, '?q=3'), 'Next: question 3']]);
+  assert.deepEqual(w.keys, { previous: at(BLOCK_ID, '?q=1'), next: at(BLOCK_ID, '?q=3') });
+
+  // Question 1 is not incorrect: it is shown, and the filter in force is All.
+  const outside = await page({ show: 'wrong', q: '1' });
+  assert.match(outside, /<h2[^>]*>Question 1 of 3<\/h2>/);
+  assert.deepEqual(linksOf(navOf(outside, 'Questions shown')).map((a) => a.current), ['page', null, null, null, null]);
+});
+
+test('a filter the page does not know, or a question the block does not have, shows the first question of them all', async () => {
+  const page = blockPage(world());
+  for (const asked of [{ show: 'nonsense' }, { show: ['wrong', 'marked'] }, { q: '9' }, { q: ['2', '3'] }, { q: 'x' }, {}]) {
+    const html = await page(asked);
+    assert.match(html, /<h2[^>]*>Question 1 of 3<\/h2>/, JSON.stringify(asked));
+    assert.deepEqual(linksOf(navOf(html, 'Questions shown')).map((a) => a.current), ['page', null, null, null, null]);
   }
 });
 
 test('the filters are links with their counts, and the current one is named as current', async () => {
   const page = blockPage(world());
-  const links = (html) => [...html.matchAll(/<a ([^>]*)>([^<]*)<\/a>/g)]
-    .map(([, attributes, text]) => ({ attributes, text })).filter((a) => /\?show=|href="\/dashboard\/blocks\/[0-9a-f-]+"/.test(a.attributes));
-  const all = links(await page());
+  const all = linksOf(navOf(await page(), 'Questions shown'));
   assert.deepEqual(all.map((a) => a.text),
     ['All (3)', 'Incorrect (2)', 'Marked (1)', 'Over 90 seconds (1)', 'Changed answer (1)']);
-  assert.deepEqual(all.map((a) => /aria-current="page"/.test(a.attributes)), [true, false, false, false, false]);
-  assert.match(all[1].attributes, new RegExp(`href="/dashboard/blocks/${BLOCK_ID}\\?show=wrong"`));
-  assert.match(all[0].attributes, new RegExp(`href="/dashboard/blocks/${BLOCK_ID}"`));
-
-  const slow = links(await page({ show: 'slow' }));
-  assert.deepEqual(slow.map((a) => /aria-current="page"/.test(a.attributes)), [false, false, false, true, false]);
+  assert.deepEqual(all.map((a) => a.current), ['page', null, null, null, null]);
+  assert.deepEqual(all.map((a) => a.href), [
+    at(BLOCK_ID), at(BLOCK_ID, '?show=wrong'), at(BLOCK_ID, '?show=marked'),
+    at(BLOCK_ID, '?show=slow'), at(BLOCK_ID, '?show=changed'),
+  ]);
+  const slow = linksOf(navOf(await page({ show: 'slow' }), 'Questions shown'));
+  assert.deepEqual(slow.map((a) => a.current), [null, null, null, 'page', null]);
 });
 
-test('a filter with no question says so', async () => {
+test('a filter with no question says so, and the rail still lists the block', async () => {
   const none = core.buildBlockReview({
     block: BLOCK, items: ITEMS, responses: [{ item_id: 'q1', chosen: 'A', marked: false }], activity: [],
   });
-  const html = await blockPage(world({ review: none }))({ show: 'marked' });
+  const w = world({ review: none });
+  const html = await blockPage(w)({ show: 'marked' });
   assert.ok(html.includes('No questions here.'));
-  assert.doesNotMatch(html, /Question \d/);
+  assert.doesNotMatch(html, /<article|<h2/);
+  assert.deepEqual(linksOf(navOf(html, 'Questions of this block')).map((a) => [a.href, a.current]),
+    [[at(BLOCK_ID, '?q=1'), null], [at(BLOCK_ID, '?q=2'), null], [at(BLOCK_ID, '?q=3'), null]]);
+  assert.deepEqual(w.keys, { previous: null, next: null });
 });
 
 test('a block begun before recording did says when recording begins, and shows nothing of its record', async () => {
   const page = blockPage(world({ review: BEFORE }));
-  const html = await page();
-  assert.ok(html.includes('Time on each question is recorded from'));
-  assert.ok(html.includes(ACTIVITY_START), 'the date is the one recording began on');
-  assert.ok(!html.includes('No time was recorded for this block.'));
-  assert.ok(!html.includes('Over 90 seconds'));
-  assert.ok(!html.includes('Changed answer'));
-  assert.ok(!html.includes('Time open'));
+  for (const q of ['1', '2']) {
+    const html = await page({ q });
+    assert.ok(html.includes('Time on each question is recorded from'));
+    assert.ok(html.includes(ACTIVITY_START), 'the date is the one recording began on');
+    assert.ok(!html.includes('No time was recorded for this block.'));
+    assert.ok(!html.includes('Over 90 seconds'));
+    assert.ok(!html.includes('Changed answer'));
+    assert.ok(!html.includes('Time open'));
+  }
   // An address that names a filter this block does not have shows every question.
   const asked = await page({ show: 'slow' });
-  for (const n of [1, 2, 3]) assert.ok(asked.includes(`Question ${n}`));
+  assert.deepEqual(linksOf(navOf(asked, 'Questions shown')).map((a) => [a.text, a.current]),
+    [['All (3)', 'page'], ['Incorrect (2)', null], ['Marked (1)', null]]);
   assert.ok(!asked.includes('No questions here.'));
 });
 
 test('a later block with nothing recorded says so, and does not say when recording begins', async () => {
-  const html = await blockPage(world({ review: UNRECORDED }))();
-  assert.ok(html.includes('No time was recorded for this block.'));
-  assert.ok(!html.includes('Time on each question is recorded from'));
-  assert.ok(!html.includes('Over 90 seconds'));
-  assert.ok(!html.includes('Changed answer'));
-  assert.ok(!html.includes('Time open'));
+  const page = blockPage(world({ review: UNRECORDED }));
+  for (const q of ['1', '2']) {
+    const html = await page({ q });
+    assert.ok(html.includes('No time was recorded for this block.'));
+    assert.ok(!html.includes('Time on each question is recorded from'));
+    assert.ok(!html.includes('Over 90 seconds'));
+    assert.ok(!html.includes('Changed answer'));
+    assert.ok(!html.includes('Time open'));
+  }
 });
 
 test('a question whose options are rows of a table names their columns, and a chart in a stem is shown as its numbers', async () => {
@@ -201,19 +320,21 @@ test('a question whose options are rows of a table names their columns, and a ch
     ],
     responses: RESPONSES, activity: ACTIVITY,
   });
-  const html = await blockPage(world({ review }))();
-  assert.ok(html.includes('Your answer: A. Serum Calcium: Increased; Serum Phosphorus: Decreased'));
-  assert.ok(html.includes('Correct answer: B. Serum Calcium: Decreased; Serum Phosphorus: Increased'));
-  assert.ok(html.includes('<li>A. Serum Calcium: Increased; Serum Phosphorus: Decreased</li>'));
+  const page = blockPage(world({ review }));
+  assert.deepEqual(optionsOf(await page({ q: '1' })), [
+    { text: 'A. Serum Calcium: Increased; Serum Phosphorus: Decreased', marks: ['Your answer'] },
+    { text: 'B. Serum Calcium: Decreased; Serum Phosphorus: Increased', marks: ['Correct answer'] },
+  ]);
 
+  const html = await page({ q: '2' });
   assert.match(html, /<caption[^>]*>Stroke volume at each volume<\/caption>/);
   assert.match(html, /<th scope="row"[^>]*>80<\/th><td[^>]*>38<\/td>/);
   assert.match(html, /<th scope="row"[^>]*>100<\/th><td[^>]*>54<\/td>/);
   assert.match(html, /<figcaption[^>]*>Volume in mL<\/figcaption>/);
   // In the order of the stem: words, the chart, words.
-  const at = (text) => { const index = html.indexOf(text); assert.ok(index >= 0, text); return index; };
-  assert.ok(at('The results are shown.') < at('<caption'));
-  assert.ok(at('<caption') < at('Which of the following?'));
+  const where = (text) => { const index = html.indexOf(text); assert.ok(index >= 0, text); return index; };
+  assert.ok(where('The results are shown.') < where('<caption'));
+  assert.ok(where('<caption') < where('Which of the following?'));
   // The plain stem of that question is not shown beside its parts.
   assert.ok(!html.includes('Its second paragraph'));
 });
@@ -224,12 +345,29 @@ test('a timed block says neither', async () => {
   assert.ok(!html.includes('No time was recorded for this block.'));
 });
 
-test('a figure is shown from the exam image folder', async () => {
-  const html = await blockPage(world())();
-  const images = [...html.matchAll(/<img ([^>]*)>/g)].map((m) => m[1]);
+test('a figure is shown from the exam image folder, with its question', async () => {
+  const page = blockPage(world());
+  const images = [...(await page({ q: '3' })).matchAll(/<img ([^>]*)>/g)].map((m) => m[1]);
   assert.equal(images.length, 1);
   assert.match(images[0], /src="\/exam\/img\/q281-rhythm-strip\.svg"/);
   assert.match(images[0], /alt="A rhythm strip"/);
+  assert.doesNotMatch(await page({ q: '1' }), /<img/);
+});
+
+test('a block with no explanation says nothing about explanations; in a block with some, a question without one says so', async () => {
+  const some = blockPage(world());
+  const first = await some({ q: '1' });
+  assert.match(first, /<h3[^>]*>Explanation<\/h3>/);
+  assert.ok(first.includes('Why A'));
+  const second = await some({ q: '2' });
+  assert.ok(second.includes('An explanation is not available for this question.'));
+  assert.doesNotMatch(second, /<h3[^>]*>Explanation<\/h3>/);
+
+  const none = core.buildBlockReview({
+    block: BLOCK, items: ITEMS.map((q) => ({ ...q, explanation: null })), responses: RESPONSES, activity: ACTIVITY,
+  });
+  const page = blockPage(world({ review: none }));
+  for (const q of ['1', '2', '3']) assert.doesNotMatch(await page({ q }), /[Ee]xplanation/, `question ${q}`);
 });
 
 // --- The list of every finished study block -------------------------------
