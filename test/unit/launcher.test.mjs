@@ -140,8 +140,8 @@ test('with nothing asked for, Exam Mode leads, as the card', () => {
     assert.deepEqual(order(html), ['id="examModeHeading"', 'id="studyModeHeading"']);
     assert.equal(sectionOf(html, 'exam'), 'launchExam launchCard');
     assert.equal(sectionOf(html, 'study'), 'launchStudy');
-    assert.ok(html.includes('<p class="launchLead">Choose a full exam-day simulation or a shorter study block.</p>'));
-    assert.ok(html.includes('<h1 id="examModeHeading" class="launchHeading">Exam Mode</h1>'));
+    assert.ok(html.includes('<h1 class="launchTitle">Choose a full exam-day simulation or a shorter study block.</h1>'));
+    assert.ok(html.includes('<h2 id="examModeHeading" class="launchHeading">Exam Mode</h2>'));
     assert.ok(html.includes('<h2 id="studyModeHeading" class="launchHeading">Study Mode</h2>'));
   }
 });
@@ -151,9 +151,11 @@ test('a reader who came for a study block is shown Study Mode first, as the card
   assert.deepEqual(order(html), ['id="studyModeHeading"', 'id="examModeHeading"']);
   assert.equal(sectionOf(html, 'study'), 'launchStudy launchCard');
   assert.equal(sectionOf(html, 'exam'), 'launchExam');
-  assert.ok(html.includes('<p class="launchLead">Choose a study block or a full exam-day simulation.</p>'));
-  assert.ok(html.includes('<h1 id="studyModeHeading" class="launchHeading">Study Mode</h1>'));
+  assert.ok(html.includes('<h1 class="launchTitle">Choose a study block or a full exam-day simulation.</h1>'));
+  assert.ok(html.includes('<h2 id="studyModeHeading" class="launchHeading">Study Mode</h2>'));
   assert.ok(html.includes('<h2 id="examModeHeading" class="launchHeading">Exam Mode</h2>'));
+  // The line at the top is the screen's title: its one <h1>, and the first thing on the sheet.
+  assert.ok(html.startsWith('<div class="launchSheet"><h1 class="launchTitle">'));
   // Nothing is lost by the reordering: one of each control, one page heading.
   for (const once of ['id="beginExam"', 'id="beginBlock"', '<h1 ', 'class="launchFoot"', 'class="launchNote"']) {
     assert.equal(html.split(once).length - 1, 1, once);

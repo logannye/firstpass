@@ -877,7 +877,7 @@ names (`lib/exam/launch-link.ts`):
 
 | Button | Address | The start screen |
 |---|---|---|
-| Start a 10-question block (a new account) | `/exam?size=10` | Study Mode first, ten chosen |
+| Start a question block (a new account) | `/exam?size=10` | Study Mode first, ten chosen |
 | Start a study block, Resume your block | `/exam?start=study` | Study Mode first, the size last used |
 | Sit a full exam day, Open the exam | `/exam` | Exam Mode first |
 

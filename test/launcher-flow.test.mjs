@@ -115,8 +115,8 @@ for (const asked of ['15', '0', '400', 'ten', '10.5', '']) {
   });
 }
 
-// The start screen as a confirm step. A reader who pressed "Start a
-// 10-question block" on the dashboard arrives with that block first on the
+// The start screen as a confirm step. A reader who pressed "Start a question
+// block" on a new account's dashboard arrives with that block first on the
 // screen, chosen, named on its button, and under the keyboard: Enter begins
 // it. Before, the keyboard sat on Begin Exam, the eight-hour day.
 const startScreen = () => page.evaluate(() => {
@@ -126,7 +126,7 @@ const startScreen = () => page.evaluate(() => {
     first: top('beginBlock') < top('beginExam') ? 'study' : 'exam',
     card: document.querySelector('.launchCard').getAttribute('aria-labelledby'),
     cards: document.querySelectorAll('.launchCard').length,
-    lead: document.querySelector('.launchLead').textContent,
+    lead: document.querySelector('h1.launchTitle').textContent,
     button: document.getElementById('beginBlock').textContent,
   };
 });
@@ -141,6 +141,26 @@ test('with nothing asked for, Exam Mode leads and holds the keyboard', async () 
     lead: 'Choose a full exam-day simulation or a shorter study block.',
     button: 'Begin 40-question block',
   });
+});
+
+// The line at the top is the screen's title. It was a paragraph in the body
+// face at the body size, and read as one more line of text.
+test('the line at the top is drawn as the title: the one h1, in the headings\' colour, larger than they are', async () => {
+  for (const query of ['', '?size=10']) {
+    await open(query);
+    const seen = await page.evaluate(() => {
+      const style = (el) => { const c = getComputedStyle(el); return { size: parseFloat(c.fontSize), weight: c.fontWeight, color: c.color }; };
+      const section = style(document.querySelector('h2.launchHeading'));
+      const body = style(document.querySelector('.launchStudyLead'));
+      const title = style(document.querySelector('h1.launchTitle'));
+      return { h1s: [...document.querySelectorAll('h1')].filter((h) => h.getClientRects().length).length, title, section, body, top: document.querySelector('.launchSheet').firstElementChild.className };
+    });
+    assert.equal(seen.h1s, 1, query);
+    assert.equal(seen.top, 'launchTitle', query);
+    assert.equal(seen.title.weight, '700', query);
+    assert.equal(seen.title.color, seen.section.color, query);
+    assert.ok(seen.title.size > seen.section.size && seen.section.size >= seen.body.size, `${query}: ${JSON.stringify(seen)}`);
+  }
 });
 
 test('a link to a ten-question block opens on that block: first, chosen, named and under the keyboard', async () => {

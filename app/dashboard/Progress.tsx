@@ -79,7 +79,7 @@ export function Today({ running, open, started }: {
           and your numbers start here.
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-x-2 gap-y-3">
-          <a href={EXAM_LINKS.firstBlock} className={buttonPrimary}>Start a 10-question block</a>
+          <a href={EXAM_LINKS.firstBlock} className={buttonPrimary}>Start a question block</a>
           <a href={EXAM_LINKS.day} className={buttonQuiet}>Sit a full exam day</a>
         </div>
       </>

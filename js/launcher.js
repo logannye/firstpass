@@ -59,7 +59,7 @@
   function beginLabel(n) { return "Begin " + n + "-question block"; }
 
   // A reader arrives for one half of this screen or the other. The dashboard's
-  // "Start a 10-question block" has already made the choice, so that half is
+  // "Start a question block" has already made the choice, so that half is
   // drawn first, as the card, and this screen is the confirmation of it: the
   // block named on its button, one press from starting. `opts.lead` is "study"
   // for that reader and anything else for Exam Mode first, which is how the
@@ -80,12 +80,12 @@
         '</label></li>';
     }).join("");
 
-    // The half that leads carries the page's one <h1> and the card.
+    // The half that leads carries the card. The page's one <h1> is the line
+    // at the top of the sheet, so each half is headed by an <h2>.
     function open(name, leads) {
-      var h = leads ? "h1" : "h2";
       return '<section class="launch' + name + (leads ? " launchCard" : "") +
         '" aria-labelledby="' + name.toLowerCase() + 'ModeHeading">' +
-        '<' + h + ' id="' + name.toLowerCase() + 'ModeHeading" class="launchHeading">' + name + ' Mode</' + h + '>';
+        '<h2 id="' + name.toLowerCase() + 'ModeHeading" class="launchHeading">' + name + ' Mode</h2>';
     }
 
     var exam = open("Exam", !studyLeads) +
@@ -109,9 +109,9 @@
 
     return '' +
       '<div class="launchSheet">' +
-        '<p class="launchLead">' + (studyLeads
+        '<h1 class="launchTitle">' + (studyLeads
           ? 'Choose a study block or a full exam-day simulation.'
-          : 'Choose a full exam-day simulation or a shorter study block.') + '</p>' +
+          : 'Choose a full exam-day simulation or a shorter study block.') + '</h1>' +
         (studyLeads ? study : exam) +
         '<hr>' +
         (studyLeads ? exam : study) +
