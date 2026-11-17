@@ -12,6 +12,9 @@ import { loadTypeScript } from '../load-typescript.mjs';
 import { startDecision } from '../../lib/billing/start-decision.ts';
 import { blocksGiven, HISTORY_BLOCKS } from '../../lib/exam/history.ts';
 import { loadSpec } from '../../lib/exam/spec.ts';
+import * as explanations from '../../lib/exam/explanations.ts';
+import { loadBank } from '../../tools/right-answers.mjs';
+import { loadExplanations, validateManifest } from '../../tools/approved-explanations.mjs';
 
 const root = nodePath.join(nodePath.dirname(fileURLToPath(import.meta.url)), '../..');
 const REFERENCE = JSON.parse(readFileSync(nodePath.join(root, 'reference/step1-specifications.json'), 'utf8'));
@@ -152,8 +155,21 @@ function planWith(blockplan) {
     'node:module': { createRequire: () => () => blockplan },
     'node:path': nodePath,
     './spec': { loadSpec },
+    './explanations': explanations,
     '../../reference/step1-specifications.json': REFERENCE,
   });
+}
+
+// A stored question with an explanation the site would show, and ways to
+// spoil it. The record is made the way the manifest's are: bound to the
+// question by its hash.
+function explained(id, change = {}) {
+  const q = { id, system: 'cardiovascular', stem: `Stem of ${id}`, answer: 'A', options: [{ label: 'A', text: 'First' }, { label: 'B', text: 'Second' }] };
+  const explanation = {
+    status: 'approved', questionHash: explanations.questionHash(q), text: 'Why A is correct.',
+    reviewedBy: 'A reviewer', reviewedAt: '2026-11-17T00:00:00Z', source: 'a test',
+  };
+  return { ...q, explanation, ...change };
 }
 
 test('the planner is handed the history and the published discipline ranges', () => {
@@ -162,10 +178,10 @@ test('the planner is handed the history and the published discipline ranges', ()
     EXAM_DAY: { blocks: 14, blockSize: 20 },
     planStudyBlock: (...args) => { seen.push(args); return ['planned']; },
   });
-  const bank = [{ id: 'q1' }], history = [['q0']];
+  const bank = [explained('q1')], history = [['q0']];
   assert.deepEqual(planBlock(bank, 20, history), ['planned']);
   const [gotBank, gotHistory, gotSize, spec] = seen[0];
-  assert.equal(gotBank, bank);
+  assert.deepEqual(gotBank, bank);
   assert.equal(gotHistory, history);
   assert.equal(gotSize, 20);
   assert.deepEqual(spec.systems, loadSpec().systems);
@@ -184,20 +200,78 @@ test('with no history given, the planner is handed none', () => {
     EXAM_DAY: { blocks: 14, blockSize: 20 },
     planStudyBlock: (...args) => { seen.push(args); return []; },
   });
-  planBlock([{ id: 'q1' }], 10);
+  planBlock([explained('q1')], 10);
   assert.deepEqual(seen[0][1], []);
 });
 
+// Logan, 2026-11-17: a study block deals only questions that have an
+// explanation, so every question of a finished block can be studied on its
+// review page. "Has an explanation" is the check the review page itself makes
+// before it shows one, so a question is dealt only if its explanation would
+// be shown.
+test('a study block is planned only from questions whose explanation would be shown', () => {
+  const seen = [];
+  const { planBlock } = planWith({
+    EXAM_DAY: { blocks: 14, blockSize: 20 },
+    planStudyBlock: (...args) => { seen.push(args); return []; },
+  });
+  const good = explained('q1'), alsoGood = explained('q2');
+  const bank = [
+    good,
+    { ...explained('q3'), explanation: null },                                                    // none
+    explained('q4', { stem: 'The stem was edited after the review.' }),                           // reviewed as another question
+    { ...explained('q5'), explanation: { ...explained('q5').explanation, status: 'draft' } },     // not approved
+    { ...explained('q6'), explanation: { ...explained('q6').explanation, parts: { point: 'p' } } }, // damaged parts
+    { id: 'q7', system: 'cardiovascular' },                                                       // not a whole question
+    alsoGood,
+  ];
+  planBlock(bank, 10);
+  assert.deepEqual(seen[0][0].map((q) => q.id), ['q1', 'q2']);
+  assert.equal(seen[0][0][0], good, 'the rows themselves, not copies');
+});
+
+test('an exam-day block is still planned from the whole bank', () => {
+  const seen = [];
+  const { planExamBlock } = planWith({
+    EXAM_DAY: { blocks: 14, blockSize: 20 },
+    planExamBlock: (...args) => { seen.push(args); return []; },
+  });
+  const bank = [explained('q1'), { id: 'q2' }];
+  planExamBlock(bank, []);
+  assert.equal(seen[0][0], bank);
+});
+
 // The real file, the real planner and the shipped bank, end to end.
-test('the wrapper, run for real, gives a block with nothing the student has already met', () => {
-  const win = {};
-  new Function('window', readFileSync(nodePath.join(root, 'data/questions.js'), 'utf8'))(win);
-  const bank = win.STEP1_QUESTIONS;
+test('the wrapper, run for real on the shipped bank, deals only explained questions at every size', () => {
+  // The bank as the seed stores it: each question with its approved
+  // explanation from the manifest, or none.
+  const questions = loadBank();
+  const approved = validateManifest(questions, loadExplanations());
+  const bank = questions.map((q) => ({ ...q, explanation: approved.get(q.id) ?? null }));
   const { planBlock } = loadTypeScript(new URL('../../lib/exam/plan.ts', import.meta.url), {
     'node:module': nodeModule, 'node:path': nodePath, './spec': { loadSpec },
+    './explanations': explanations,
     '../../reference/step1-specifications.json': REFERENCE,
   });
-  const history = [];
-  for (let b = 0; b < 5; b++) history.push(planBlock(bank, 20, history.slice()).map((q) => q.id));
-  assert.equal(new Set(history.flat()).size, 100, 'five blocks of twenty, a hundred different questions');
+  assert.ok(approved.size >= 120, 'the manifest held 120 when this was written');
+  // A student who has already met questions that have no explanation (every
+  // student before this rule) is planned for all the same.
+  const before = questions.filter((q) => !approved.has(q.id)).slice(0, 40).map((q) => q.id);
+  const history = [before];
+  for (let b = 0; b < 3; b++) history.push(planBlock(bank, 20, history.slice()).map((q) => q.id));
+  const dealt = history.slice(1).flat();
+  assert.equal(dealt.length, 60);
+  assert.ok(dealt.every((id) => approved.has(id)), 'every question dealt has an approved explanation');
+  for (const block of history.slice(1)) assert.equal(new Set(block).size, 20, 'no question twice in one block');
+  assert.ok(history[1].every((id) => !before.includes(id)));
+  // How soon a question comes round again is the planner's business
+  // (test/unit/studyblock.test.mjs); with this few explained questions it can
+  // be within three blocks, because the planner holds the physician-task
+  // ranges before it avoids a repeat.
+  // Every size on the start screen can be filled.
+  for (const size of [10, 20, 30, 40]) {
+    const block = planBlock(bank, size, []);
+    assert.equal(block.length, size);
+    assert.ok(block.every((q) => approved.has(q.id)));
+  }
 });

@@ -94,6 +94,10 @@ function approved(row: any): { text: string; parts: ExplanationParts | null } | 
 }
 
 export function approvedExplanation(row: any): string | null { return approved(row)?.text ?? null; }
+// Whether a stored question has an explanation a student would be shown.
+// The study-block planner asks this of every question (lib/exam/plan.ts), so
+// it is the same judgment the review page makes, and never a second one.
+export function hasShownExplanation(row: any): boolean { return approved(row) !== null; }
 export function approvedParts(row: any): ExplanationParts | null { return approved(row)?.parts ?? null; }
 
 // What the end of a study block prints under a question: the point, when the

@@ -176,6 +176,10 @@ file, or the document, that has the detail.
   120 were approved and loaded on November 17, in six batches of 20. A
   question without one shows nothing in its place.
   **Explanations**.
+- **Study blocks deal only explained questions.** A question is used in a
+  study block only once it has an approved explanation, so every question
+  of a finished block can be studied on its review page. The exam day still
+  deals from the whole bank. **Explanations**.
 
 ## The pre-test screen
 
@@ -1235,6 +1239,17 @@ explanation, and each of the 120 passing the check the
 site makes before it shows one. The pages have not been read with one of
 them in a signed-in browser on the live site. A later batch reaches a
 student the same way: approved into the manifest, then seeded.
+
+**What a study block may deal.** Only the questions that have an explanation
+the review page would show (`studyBank` in `lib/exam/plan.ts`, which asks
+`hasShownExplanation` in `lib/exam/explanations.ts`; Logan, 2026-11-17). A
+question joins study blocks when its explanation is seeded and leaves them if
+its wording changes after the review. The exam day is not narrowed: it needs
+280 questions and deals from the whole bank. Measured that day with 120
+explained: every size on the start screen can be filled, and a new student
+meets no repeat in two blocks of 20 or one block of 40. Design and the rest
+of the measurements:
+`docs/superpowers/specs/2026-11-17-study-blocks-explained-only-design.md`.
 
 **Its parts.** A record keeps the plain `text` it always had and, beside it,
 `parts`: the point of the question, why the correct answer is correct, and
