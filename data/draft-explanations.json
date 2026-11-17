@@ -2,5 +2,1761 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q458",
+      "questionHash": "de025e07f629baf3f3983a2b6ffcdbbe02b8a4dee957174ac8b5f40d6b03d9ce",
+      "parts": {
+        "point": "Flushing of the face and upper body that follows each dose of niacin is mediated by a prostaglandin, not by histamine. This patient's episodes of redness, warmth, and itching begin about 20 minutes after each dose of a drug he started 2 weeks ago.",
+        "right": "Niacin causes flushing and pruritus as adverse effects, and the flushing is produced by a prostaglandin; prostaglandin D2 is the one released in the skin. This patient's episodes follow each dose of niacin and resolve within 1 hour, and they began when he started the drug. Because the mediator is a prostaglandin, a drug that inhibits cyclooxygenase, such as aspirin taken before the niacin, can lessen the flushing.",
+        "wrong": {
+          "A": "Bradykinin rises in C1 inhibitor deficiency, which causes hereditary angioedema, and it also rises with ACE inhibitors. This patient has had no swelling of the lips, his hypertension is treated with amlodipine, and his episodes follow doses of niacin, whose flushing is mediated by a prostaglandin.",
+          "B": "Histamine released from mast cells can cause flushing and itching, so it fits the symptoms, and mast cell degranulation is what produces hives. The flushing caused by niacin, however, is mediated by a prostaglandin rather than by histamine, and this patient has had no hives or wheezing.",
+          "C": "Nitric oxide relaxes smooth muscle, so it can dilate vessels, but it is not the mediator of the flushing that niacin causes. This patient's episodes are tied to each dose of niacin, and that reaction is mediated by a prostaglandin.",
+          "D": "Platelet-activating factor is one of the signals that attract white blood cells into inflamed tissue. Although it can also act on vessels, it is not the mediator released by niacin and does not account for brief episodes of flushing after each dose of niacin, which are mediated by a prostaglandin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Flushing caused by niacin is induced by a prostaglandin, not by histamine.",
+          "page": 65
+        },
+        {
+          "part": "right",
+          "statement": "Flushing and pruritus are adverse effects of niacin (vitamin B3 excess).",
+          "page": 65
+        },
+        {
+          "part": "right",
+          "statement": "The niacin flush is prostaglandin mediated.",
+          "page": 325
+        },
+        {
+          "part": "right",
+          "statement": "The prostaglandin responsible is specifically prostaglandin D2, released in the skin.",
+          "page": null,
+          "note": "not found in First Aid; searched: 'prostaglandin D', 'PGD', niacin, flushing. First Aid 2026 p. 65 and First Aid 2026 p. 325 say only 'prostaglandin' without naming D2 or the skin as its source."
+        },
+        {
+          "part": "right",
+          "statement": "Taking aspirin before niacin can avoid the flushing; NSAIDs decrease it.",
+          "page": 65,
+          "note": "aspirin is named on First Aid 2026 p. 65; NSAIDs are named on First Aid 2026 p. 325"
+        },
+        {
+          "part": "right",
+          "statement": "Aspirin inhibits cyclooxygenase and so decreases prostaglandin synthesis.",
+          "page": 496
+        },
+        {
+          "part": "wrong.A",
+          "statement": "C1 inhibitor deficiency raises bradykinin and causes hereditary angioedema; ACE inhibitors also raise bradykinin.",
+          "page": 105
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The niacin flush is mediated by a prostaglandin.",
+          "page": 65
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Increased histamine from mast cells causes flushing and pruritus.",
+          "page": 414,
+          "note": "stated there in the context of mastocytosis"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Urticaria (hives) forms after mast cell degranulation.",
+          "page": 485
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Niacin flushing is induced by a prostaglandin, not by histamine.",
+          "page": 65
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Nitric oxide increases smooth muscle relaxation.",
+          "page": 378
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Nitric oxide can dilate blood vessels.",
+          "page": 460,
+          "note": "carried by the figure on this page (nitric oxide leading to smooth muscle relaxation); the text does not state vasodilation in words"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The niacin flush is mediated by a prostaglandin.",
+          "page": 325
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Platelet-activating factor is a chemotactic factor guiding leukocyte migration to a site of injury or infection.",
+          "page": 211
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The niacin flush is mediated by a prostaglandin.",
+          "page": 325
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Platelet-activating factor can also act on blood vessels.",
+          "page": null,
+          "note": "not found in First Aid; First Aid 2026 p. 211 gives it only as a chemotactic factor"
+        }
+      ]
+    },
+    {
+      "id": "q249",
+      "questionHash": "48e9bce1fed2ae9d3eabe5db41f78048bf890299bb7d12ae24030c160b3a4489",
+      "parts": {
+        "point": "During exercise the heart contracts more forcefully and stroke volume rises, vasodilation in working skeletal muscle lowers total peripheral resistance, and the tissues remove more oxygen from the blood, so the arteriovenous oxygen difference widens. The question asks for the direction of each of these three changes in a healthy woman at maximal exercise.",
+        "right": "Sympathetic stimulation of β1 receptors increases contractility and venous return increases, so stroke volume is higher than at rest, along with heart rate. Metabolites released by working skeletal muscle dilate its arterioles, the vessels that set most of the resistance of the systemic circulation, so total peripheral resistance decreases. Working muscle uses oxygen faster, so each volume of blood gives up more oxygen; the carbon dioxide and acid the muscle produces also lower hemoglobin's affinity for oxygen. Venous oxygen falls while arterial oxygen is maintained, so the arteriovenous oxygen difference increases.",
+        "wrong": {
+          "A": "The stroke volume column is correct, because exercise increases contractility. The other two columns are reversed: vasodilation in working muscle decreases total peripheral resistance during exercise, and the tissues unload and consume more oxygen, which increases rather than decreases the arteriovenous oxygen difference.",
+          "C": "The stroke volume and total peripheral resistance columns are correct, since contractility increases and working muscle vasodilates. The arteriovenous oxygen difference column is wrong: exercising tissue consumes more oxygen and lowers venous oxygen while arterial oxygen is maintained, so the difference increases.",
+          "D": "The arteriovenous oxygen difference column is correct, because oxygen consumption by the tissues rises. The other two columns are reversed: exercise increases contractility and therefore stroke volume, and local vasodilatory metabolites in skeletal muscle decrease total peripheral resistance.",
+          "E": "The total peripheral resistance and arteriovenous oxygen difference columns are correct, since working muscle vasodilates and extracts more oxygen. The stroke volume column is wrong: exercise increases contractility, and the rise in cardiac output comes from increases in both heart rate and stroke volume."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Stroke volume increases with increased contractility, and exercise is an example of increased contractility.",
+          "page": 288
+        },
+        {
+          "part": "point",
+          "statement": "Exercise decreases total peripheral resistance (and raises inotropy) to maximize cardiac output.",
+          "page": 290
+        },
+        {
+          "part": "point",
+          "statement": "In skeletal muscle, local metabolites during exercise are vasodilatory.",
+          "page": 299
+        },
+        {
+          "part": "point",
+          "statement": "During exercise oxygen consumption rises and the difference in oxygen between arteries and veins increases.",
+          "page": 688
+        },
+        {
+          "part": "right",
+          "statement": "Contractility (and stroke volume) increases with catecholamine stimulation via the β1 receptor; exercise increases contractility.",
+          "page": 288
+        },
+        {
+          "part": "right",
+          "statement": "Heart rate and stroke volume both increase in the response to exercise.",
+          "page": 688
+        },
+        {
+          "part": "right",
+          "statement": "Local metabolites in skeletal muscle during exercise are vasodilatory.",
+          "page": 299
+        },
+        {
+          "part": "right",
+          "statement": "Arterioles account for most of total peripheral resistance; exercise lowers total peripheral resistance.",
+          "page": 290,
+          "note": "The page gives the two facts separately; linking muscle vasodilation to the fall in total resistance through the arterioles is my inference."
+        },
+        {
+          "part": "right",
+          "statement": "In exercise, increased CO2 production and lower pH at the tissues shift the oxygen-hemoglobin dissociation curve to the right, more oxygen is offloaded, and the arteriovenous oxygen difference increases; arterial PO2 is maintained and venous PO2 decreases because of increased consumption.",
+          "page": 688,
+          "note": "The venous subscript did not extract on this page (it reads as a decrease in 'P O2 due to increased O2 consumption' directly after the line saying arterial values are maintained); I read it as venous PO2."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Exercise increases contractility and so stroke volume.",
+          "page": 288
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Exercise decreases total peripheral resistance.",
+          "page": 290
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Exercise increases tissue oxygen offloading and consumption and the arteriovenous oxygen difference.",
+          "page": 688
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Exercise increases contractility and stroke volume.",
+          "page": 288
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Working skeletal muscle vasodilates during exercise.",
+          "page": 299
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Exercise increases oxygen consumption, venous oxygen falls while arterial oxygen is maintained, and the arteriovenous difference increases.",
+          "page": 688,
+          "note": "Venous subscript did not extract on this page; see the note on the same statement under the right part."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Oxygen consumption by tissues rises in exercise and the arteriovenous oxygen difference increases.",
+          "page": 688
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Exercise increases contractility and therefore stroke volume.",
+          "page": 288
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Local vasodilatory metabolites act in skeletal muscle during exercise.",
+          "page": 299
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Exercise decreases total peripheral resistance.",
+          "page": 290
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Working skeletal muscle vasodilates during exercise.",
+          "page": 299
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Exercise increases the arteriovenous oxygen difference.",
+          "page": 688
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Exercise increases contractility.",
+          "page": 288
+        },
+        {
+          "part": "wrong.E",
+          "statement": "In exercise heart rate and stroke volume both increase, raising cardiac output.",
+          "page": 688
+        },
+        {
+          "part": "right",
+          "statement": "Venous return increases during exercise and contributes to the higher stroke volume.",
+          "page": null,
+          "note": "not checked against a page of First Aid; general physiology, added at the second reader's suggestion"
+        }
+      ]
+    },
+    {
+      "id": "q547",
+      "questionHash": "d67bbd707616fcaa46f1f92d681a47b8cfa5cbd49d7f288ea9fcbf22d8de1e18",
+      "parts": {
+        "point": "A premature infant with a runny nose followed by tachypnea, retractions, wheezes and crackles has bronchiolitis, and respiratory syncytial virus is the usual cause in infants. The monoclonal antibody given to prevent severe disease from this virus is directed at its fusion protein.",
+        "right": "Respiratory syncytial virus carries a surface fusion protein, which makes infected respiratory epithelial cells merge into multinucleated cells. Palivizumab is a monoclonal antibody against this protein, and premature infants receive it so that infection with this virus is less likely to progress to severe lower respiratory tract disease. This boy was born at 31 weeks' gestation, so he belongs to the group in which this prophylaxis is used.",
+        "wrong": {
+          "A": "Respiratory syncytial virus does have a separate surface glycoprotein for attachment to the host cell, so the choice is understandable. The antibody used to prevent severe disease in premature infants, however, binds the fusion protein and not the attachment glycoprotein.",
+          "C": "Hemagglutinin is a surface protein of influenza and parainfluenza viruses; it attaches the virus to sialic acid on the host cell so that the virus can get in. The preventive antibody for respiratory syncytial virus, the usual cause of bronchiolitis in an infant, is directed against the fusion protein instead.",
+          "D": "Neuraminidase is a surface protein of influenza and parainfluenza viruses that promotes release of new virions, and in influenza it is the target of drugs such as oseltamivir. The preventive antibody for respiratory syncytial virus, the usual cause of bronchiolitis in an infant, is directed against the fusion protein instead.",
+          "E": "A nucleocapsid protein coats the viral genome inside the virion, where an antibody given for prevention cannot reach it before infection of a cell. The antibody used against respiratory syncytial virus binds the fusion protein on the surface of the virus."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "RSV causes bronchiolitis in babies.",
+          "page": 164
+        },
+        {
+          "part": "point",
+          "statement": "A monoclonal antibody against the fusion (F) protein is used to prevent RSV disease.",
+          "page": 166
+        },
+        {
+          "part": "right",
+          "statement": "Paramyxoviruses including RSV carry a surface F (fusion) protein that causes respiratory epithelial cells to fuse into multinucleated cells.",
+          "page": 166
+        },
+        {
+          "part": "right",
+          "statement": "Palivizumab is a monoclonal antibody against F protein that prevents pneumonia caused by RSV in premature infants.",
+          "page": 166
+        },
+        {
+          "part": "wrong.A",
+          "statement": "RSV has a separate surface attachment glycoprotein (G protein) distinct from the fusion protein.",
+          "page": null,
+          "note": "not found in First Aid; searched: attachment, glycoprotein, G protein, RSV. First Aid 2026 p. 166 names only the F protein for RSV."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The preventive antibody (palivizumab) is against the F protein.",
+          "page": 166
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hemagglutinin of influenza virus binds sialic acid and promotes viral entry.",
+          "page": 166
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Parainfluenza virus membrane contains hemagglutinin that binds sialic acid and promotes viral entry.",
+          "page": 167
+        },
+        {
+          "part": "wrong.C",
+          "statement": "RSV causes bronchiolitis in babies and its preventive antibody is against F protein.",
+          "page": 166,
+          "note": "bronchiolitis in babies is also stated on First Aid 2026 p. 164"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Neuraminidase of influenza virus promotes progeny virion release; neuraminidase inhibitors (eg, oseltamivir) are used for influenza.",
+          "page": 166
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Parainfluenza virus membrane contains neuraminidase that promotes progeny virion release.",
+          "page": 167
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A nucleocapsid protein coats the genome inside the virion and is not exposed on the surface of an enveloped virus.",
+          "page": null,
+          "note": "not found in First Aid as a stated fact; searched: nucleocapsid, nucleoprotein. General virology; the physician reader should confirm the wording."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The fusion protein that the antibody binds is a surface protein.",
+          "page": 166
+        }
+      ]
+    },
+    {
+      "id": "q465",
+      "questionHash": "5b5cf27ed2f6e91f465f7af63843f3b7e25c6d89f44050be2fd10fc984b891ff",
+      "parts": {
+        "point": "Asthma, nasal polyps and bronchospasm after a cyclooxygenase inhibitor together make up aspirin-exacerbated respiratory disease, in which the airway narrowing is driven by excess leukotrienes. This patient has all three: a 6-year history of asthma, nasal polyps removed 2 years ago, and wheezing 1 hour after taking aspirin.",
+        "right": "Arachidonic acid is the common substrate of two pathways: cyclooxygenase, which leads to prostaglandins and thromboxane, and 5-lipoxygenase, which leads to leukotrienes. Aspirin irreversibly inhibits cyclooxygenase, and in patients with this sensitivity the result is overproduction of leukotrienes. The cysteinyl leukotrienes (LTC4, LTD4 and LTE4) constrict bronchial smooth muscle, which accounts for this patient's wheezing, tachypnea and low oxygen saturation soon after the dose.",
+        "wrong": {
+          "A": "Cross-linking of IgE on sensitized mast cells is the mechanism of a type I hypersensitivity reaction, which can follow a drug and can cause wheezing within minutes. In this patient the combination of asthma, nasal polyps and a reaction to a cyclooxygenase inhibitor points instead to a drug effect on arachidonic acid metabolism with leukotriene overproduction, and she has no rash and no swelling of the lips or tongue. Her nasal congestion and watery discharge are part of the same reaction in the upper airway.",
+          "C": "Thromboxane A₂ is a product of the cyclooxygenase pathway that promotes platelet aggregation and vasoconstriction. Aspirin inhibits cyclooxygenase and therefore decreases thromboxane A₂ synthesis, so its production would be reduced, not increased, 1 hour after the dose.",
+          "D": "Inhibition of bradykinin degradation is an effect of angiotensin-converting enzyme inhibitors and accounts for the dry cough and angioedema those drugs can cause. This patient takes only inhaled albuterol and aspirin, and aspirin acts on cyclooxygenase, not on bradykinin breakdown.",
+          "E": "Stimulation of muscarinic receptors in the airway is how inhaled methacholine acts when it is used as a challenge test for asthma. Aspirin does not act on muscarinic receptors; it inhibits cyclooxygenase, and the reaction in a patient with asthma and nasal polyps is attributed to leukotriene overproduction."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Aspirin- or NSAID-exacerbated respiratory disease is the combination of asthma, nasal polyps and COX-inhibitor sensitivity, with leukotriene overproduction causing airway constriction.",
+          "page": 693
+        },
+        {
+          "part": "right",
+          "statement": "Arachidonic acid feeds both the cyclooxygenase pathway (prostaglandins, prostacyclin, thromboxane) and the 5-lipoxygenase pathway (leukotrienes).",
+          "page": 495,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "Aspirin irreversibly inhibits cyclooxygenase (COX-1 and COX-2).",
+          "page": 496
+        },
+        {
+          "part": "right",
+          "statement": "In COX-inhibitor sensitivity, leukotrienes are overproduced and constrict the airway.",
+          "page": 693,
+          "note": "The page states leukotriene overproduction leading to airway constriction; it does not spell out that the cause is diversion of arachidonic acid toward 5-lipoxygenase, and the draft does not claim that step outright."
+        },
+        {
+          "part": "right",
+          "statement": "LTC4, LTD4 and LTE4 increase bronchial tone.",
+          "page": 495,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "In type I hypersensitivity, antigen cross-links preformed IgE on presensitized mast cells within minutes; examples include drug allergy with anaphylaxis and allergic asthma.",
+          "page": 110
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The reaction to aspirin in a patient with asthma and nasal polyps is attributed to leukotriene overproduction from COX-inhibitor sensitivity.",
+          "page": 693
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The aspirin reaction in this triad is a drug effect on arachidonic acid metabolism rather than an IgE-mediated allergy.",
+          "page": null,
+          "note": "not found in First Aid; searched: aspirin-exacerbated, Samter, IgE, pseudoallergy. First Aid 2026 p. 693 gives the leukotriene mechanism but does not say the reaction is not IgE mediated, and First Aid 2026 p. 496 lists 'allergic reactions' in patients with asthma or nasal polyps among aspirin's adverse effects."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Thromboxane A₂ is made through cyclooxygenase and increases platelet aggregation and vascular tone.",
+          "page": 495,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Aspirin decreases synthesis of thromboxane A₂.",
+          "page": 496
+        },
+        {
+          "part": "wrong.D",
+          "statement": "ACE inhibitors prevent inactivation of bradykinin, and the resulting increase in bradykinin causes dry cough and angioedema.",
+          "page": 628
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Aspirin acts by inhibiting cyclooxygenase.",
+          "page": 496
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Methacholine stimulates muscarinic receptors in the airway when inhaled and is used as a challenge test for asthma.",
+          "page": 239
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Aspirin inhibits cyclooxygenase; the page gives no muscarinic action.",
+          "page": 496
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The reaction in a patient with asthma and nasal polyps is attributed to leukotriene overproduction.",
+          "page": 693
+        }
+      ]
+    },
+    {
+      "id": "q413",
+      "questionHash": "3e3ac11b53a39ec763c03135a4e0032d493fe6b9b5bb38c35de5ca5fcbcf2531",
+      "parts": {
+        "point": "Among the four drugs used to treat tuberculosis, the rifamycins give body fluids an orange-red color, and they act by inhibiting DNA-dependent RNA polymerase. This patient's urine, sweat, and tears changed color 10 days after four-drug treatment was begun.",
+        "right": "Cough with blood-streaked sputum, night sweats, weight loss, and an upper lobe cavity, together with the slender red rods seen on the stained sputum smear, indicate infection with Mycobacterium tuberculosis. The four drugs used to treat it are isoniazid, rifampin, pyrazinamide, and ethambutol. Of these, rifampin is the one that turns urine, sweat, and tears orange-red, an effect that is not harmful. Rifampin inhibits DNA-dependent RNA polymerase, which decreases synthesis of messenger RNA.",
+        "wrong": {
+          "A": "Inhibition of arabinosyltransferase is the mechanism of ethambutol, which decreases arabinogalactan synthesis in the mycobacterial cell wall. Ethambutol is one of this patient's four drugs, but its characteristic adverse effect is optic neuropathy, not orange-red urine, sweat, and tears.",
+          "C": "Inhibition of mycolic acid synthesis is the mechanism of isoniazid, which is one of this patient's four drugs. Its adverse effects include vitamin B6 deficiency with peripheral neuropathy and hepatotoxicity, not orange-red discoloration of body fluids.",
+          "D": "Inhibition of protein synthesis at the 30S ribosomal subunit describes the aminoglycosides and the tetracyclines. Neither class is among the four drugs used first to treat tuberculosis, and the orange-red discoloration of this patient's body fluids is an effect of rifampin.",
+          "E": "Inhibition of topoisomerase II (DNA gyrase) is the mechanism of the fluoroquinolones. A fluoroquinolone is not one of the four drugs used first to treat tuberculosis, and the orange-red discoloration of this patient's body fluids is an effect of rifampin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Rifamycins cause red-orange discoloration of body fluids and inhibit DNA-dependent RNA polymerase.",
+          "page": 192
+        },
+        {
+          "part": "right",
+          "statement": "Tuberculosis causes fever, night sweats, weight loss, cough, and hemoptysis.",
+          "page": 138
+        },
+        {
+          "part": "right",
+          "statement": "Mycobacteria are acid-fast rods that appear as pink to red rods on a stained smear.",
+          "page": 138,
+          "note": "the text says 'acid-fast rods (pink rods)'; the draft describes the figure only as slender red rods on a stained smear, as the stem does not name the stain"
+        },
+        {
+          "part": "right",
+          "statement": "Cavitation of an upper lobe as a feature of tuberculosis.",
+          "page": 138,
+          "note": "the text says reactivation favors the apices of the lung; the cavity (usually upper lobes) is carried by the figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "Treatment of M tuberculosis is rifampin, isoniazid, pyrazinamide, and ethambutol.",
+          "page": 193
+        },
+        {
+          "part": "right",
+          "statement": "Rifamycins cause red-orange discoloration of body fluids, a nonhazardous adverse effect.",
+          "page": 192
+        },
+        {
+          "part": "right",
+          "statement": "Rifamycins inhibit DNA-dependent RNA polymerase, decreasing mRNA synthesis.",
+          "page": 192
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Ethambutol inhibits arabinosyltransferase, decreasing arabinogalactan and so cell wall synthesis; its adverse effect is optic neuropathy.",
+          "page": 192
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Isoniazid inhibits mycolic acid synthesis; adverse effects include vitamin B6 deficiency (peripheral neuropathy) and hepatotoxicity.",
+          "page": 192
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Aminoglycosides and tetracyclines are 30S inhibitors of protein synthesis.",
+          "page": 187
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The four drugs for tuberculosis are rifampin, isoniazid, pyrazinamide, and ethambutol (no 30S inhibitor among them).",
+          "page": 193
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Fluoroquinolones inhibit topoisomerase II (DNA gyrase) and topoisomerase IV.",
+          "page": 191
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The four drugs for tuberculosis are rifampin, isoniazid, pyrazinamide, and ethambutol (no fluoroquinolone among them).",
+          "page": 193
+        }
+      ]
+    },
+    {
+      "id": "q115",
+      "questionHash": "e7be9698202162c15829db9c597b28762f87a5f20589440fb486238579c2fced",
+      "parts": {
+        "point": "A refusal of treatment is honored when the patient has the capacity to make that decision, so capacity must be assessed when it is in doubt. This older man with pneumonia and hypoxemia has become acutely disoriented and believes the staff are poisoning him, which suggests delirium and makes his capacity to refuse antibiotics uncertain.",
+        "right": "Capacity is determined by the physician and applies to one specific decision, here the refusal of intravenous antibiotics. The physician asks whether he can describe his illness and the treatment offered, see how they apply to himself, weigh accepting against refusing, and settle on a decision he can communicate. An acute confusional state does not by itself remove capacity; the question is whether, at this moment, it prevents him from making this particular decision. Only once that is known is it clear whether his refusal stands or whether a surrogate who knows him should decide as he would have wanted.",
+        "wrong": {
+          "A": "Accepting the refusal and stopping the antibiotics would be correct for a patient who has decision-making capacity, because respect for autonomy includes honoring a decision not to accept care. This patient is acutely disoriented and gives a belief that he is being poisoned as his reason, so his capacity has to be assessed before his refusal is accepted.",
+          "B": "Giving antibiotics hidden in food deceives the patient, which conflicts with the truth-telling and informed consent that respect for autonomy requires. If he is found to lack capacity, consent is sought openly from a surrogate; if he has capacity, his refusal stands. In neither case is concealment appropriate.",
+          "D": "Discharge against medical advice treats the refusal as the informed decision of a patient with capacity and extends it to all hospital care. This patient has pneumonia with hypoxemia and is acutely disoriented, and he has refused only the antibiotics; his capacity must be assessed first.",
+          "E": "Someone else may indeed have to decide for this patient, but a court is not the first step. A physician at the bedside can decide whether a patient is able to make one particular medical decision; only a court can declare a person incompetent. If the patient is found to lack capacity and has no advance directive, family members who know him serve as surrogates."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Autonomy obliges the physician to honor a patient's preference in accepting or not accepting care; the physician must determine whether the patient is capable of making the particular healthcare decision.",
+          "page": 268
+        },
+        {
+          "part": "point",
+          "statement": "Delirium has an acute onset with disorganized thinking and cognitive dysfunction, and is usually secondary to another illness such as infection, especially in older adults; it is the most common presentation of altered mental status in inpatients.",
+          "page": 575,
+          "note": "The page lists hallucinations and misperceptions, not delusions; the text says only that the picture 'suggests delirium'. Hypoxemia is not named on the page as a cause, so the text names only the infection."
+        },
+        {
+          "part": "right",
+          "statement": "Capacity is determined by a physician for a specific healthcare-related decision, such as refusing medical care.",
+          "page": 268
+        },
+        {
+          "part": "right",
+          "statement": "The components of decision-making are understanding, appreciation, reasoning and expressing a choice.",
+          "page": 268
+        },
+        {
+          "part": "right",
+          "statement": "Mental illness does not exclude capacity unless the condition presently impairs the ability to make healthcare decisions.",
+          "page": 268,
+          "note": "The page says this of intellectual disabilities and mental illnesses; applying it to an acute confusional state is my extension."
+        },
+        {
+          "part": "right",
+          "statement": "When a patient lacks decision-making capacity and has no advance directive, surrogates who know the patient determine what the patient would have done.",
+          "page": 270
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Respect for autonomy includes honoring the patient's preference not to accept medical care.",
+          "page": 268
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Autonomy includes truth-telling and creating the conditions for informed consent.",
+          "page": 268
+        },
+        {
+          "part": "wrong.B",
+          "statement": "When a patient lacks decision-making capacity, consent is obtained from the legal surrogate.",
+          "page": 269
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Covert administration of medication is inappropriate.",
+          "page": null,
+          "note": "not found in First Aid; searched: covert, deception, hidden. The entry rests on the autonomy and surrogate-consent statements above."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Discharge against medical advice presupposes an informed decision by a patient with capacity.",
+          "page": null,
+          "note": "not found in First Aid; searched: against medical advice, AMA, discharge. Otherwise the entry applies the stem only."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Capacity is determined by a physician for a specific decision; competency is determined by a judge.",
+          "page": 268
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Competence is a legal determination, distinct from capacity.",
+          "page": 269
+        },
+        {
+          "part": "wrong.E",
+          "statement": "With no advance directive, surrogates who know the patient decide; the priority runs spouse, then adult children, then other relatives.",
+          "page": 270,
+          "note": "The stem does not say whether he has a spouse, so the text says 'family members who know him' and does not name the daughter as the surrogate. Guardianship itself is not discussed in First Aid; searched: guardian, guardianship."
+        }
+      ]
+    },
+    {
+      "id": "q264",
+      "questionHash": "3803353627c9889b8397366a3752ad292dd1a698cde08055656c7a11111e4027",
+      "parts": {
+        "point": "A uterus with two separate horns, a deeply indented fundus and a single cervix is a bicornuate uterus, which results from incomplete fusion of the paramesonephric (Müllerian) ducts. The pregnancy losses, preterm delivery and breech presentation are complications of such an anomaly.",
+        "right": "The paramesonephric ducts form the fallopian tubes, the uterus and the proximal vagina. When the two ducts fuse only in part, the result is a bicornuate uterus, which is what the MRI shows: two horns separated by a deep fundal indentation above a single cervix. Anomalies of this kind make miscarriage, preterm delivery and an abnormal fetal lie more likely, and this patient's history has all three.",
+        "wrong": {
+          "A": "The distal vagina arises from the urogenital sinus, and failed canalization there would obstruct the vagina. It would not divide the uterine fundus into two horns, and this patient has conceived three times and has a single cervix that could be seen on examination, which an obstructed vagina would not allow.",
+          "B": "In a female the mesonephric ducts normally degenerate, and a persisting remnant is a Gartner duct. A remnant of this duct does not alter the shape of the uterus and would not explain two uterine horns.",
+          "D": "Incomplete resorption of the septum produces a septate uterus, which also causes pregnancy loss, so the history alone does not separate the two. In a septate uterus the division is inside the cavity and the outer contour of the fundus is preserved, whereas this MRI shows two separate horns with a deep indentation of the fundus.",
+          "E": "Agenesis of the paramesonephric ducts leaves the uterus absent with a blind vaginal pouch and causes primary amenorrhea. This patient has a uterus and has been pregnant three times."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bicornuate uterus results from incomplete fusion of the Müllerian (paramesonephric) ducts.",
+          "page": 640
+        },
+        {
+          "part": "point",
+          "statement": "A bicornuate uterus has two horns with an indented fundus and one cervix.",
+          "page": 640,
+          "note": "carried by the figure on this page; the text gives only the cause. The single cervix is implied by contrast with uterus didelphys, for which the text states a double cervix."
+        },
+        {
+          "part": "point",
+          "statement": "Uterine anomalies raise the risk of spontaneous abortion, prematurity and malpresentation.",
+          "page": 640
+        },
+        {
+          "part": "right",
+          "statement": "The paramesonephric duct develops into the fallopian tubes, uterus and proximal vagina.",
+          "page": 639
+        },
+        {
+          "part": "right",
+          "statement": "Incomplete fusion of the Müllerian ducts gives a bicornuate uterus.",
+          "page": 640
+        },
+        {
+          "part": "right",
+          "statement": "Uterine anomalies increase the risk of spontaneous abortion, prematurity and malpresentation.",
+          "page": 640
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The distal vagina is derived from the urogenital sinus.",
+          "page": 639
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Failed canalization of the vaginal plate obstructs the vagina (eg, transverse vaginal septum or vaginal atresia) and does not change uterine shape.",
+          "page": null,
+          "note": "not found in First Aid; searched: vaginal plate, canalization, transverse vaginal septum, vaginal atresia. First Aid 2026 p. 662 covers only imperforate hymen."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In the female the mesonephric duct degenerates and its remnant is the Gartner duct.",
+          "page": 639
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A mesonephric remnant does not alter the shape of the uterus.",
+          "page": null,
+          "note": "not stated in First Aid; follows from First Aid 2026 p. 639, which derives the uterus from the paramesonephric duct, not the mesonephric duct."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Septate uterus results from incomplete resorption of the septum.",
+          "page": 640
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Septate uterus, as a uterine anomaly, carries a raised risk of spontaneous abortion.",
+          "page": 640
+        },
+        {
+          "part": "wrong.D",
+          "statement": "In a septate uterus the outer fundal contour is preserved, whereas a bicornuate uterus has an indented fundus.",
+          "page": 640,
+          "note": "carried by the figure on this page; not stated in the text"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Müllerian agenesis causes primary amenorrhea with an absent uterus and a blind vaginal pouch.",
+          "page": 639
+        }
+      ]
+    },
+    {
+      "id": "q268",
+      "questionHash": "a24f5fc73066508a3cb1bb77dc2f7849e4c116f89cecc90b60247a7240b3f878",
+      "parts": {
+        "point": "Gram-negative diplococci within neutrophils in urethral discharge identify Neisseria gonorrhoeae, which changes the antigens of its pilus proteins. He has had two earlier episodes that resolved with antibiotics and now has a third, in a man with several partners and inconsistent condom use, which shows that earlier infection left no protective immunity.",
+        "right": "Pili are surface appendages that mediate attachment of bacteria to host cells. The gonococcus varies the antigens of its pilus proteins, which is the reason no vaccine against it exists. The same variation explains this patient's history: an immune response raised against the pili of one infection does not protect against an organism that presents different pilus antigens at the next exposure.",
+        "wrong": {
+          "A": "Biofilm formation allows organisms such as Staphylococcus epidermidis on catheters and prosthetic devices, or Pseudomonas aeruginosa in the airways in cystic fibrosis, to persist at a site. It would explain an infection that does not clear, whereas this patient's symptoms resolved after each course of antibiotics and returned as separate episodes over 2 years.",
+          "B": "Intracellular dormancy would mean that the organism survived treatment inside host cells and later reactivated. Gonococci are often seen within neutrophils, as in this patient's Gram stains, but that reflects ingestion by phagocytes during acute infection; his episodes are separate infections in a man with four partners during the past year and inconsistent condom use.",
+          "C": "A polysaccharide capsule protects bacteria from phagocytosis and is a feature of Neisseria meningitidis. Neisseria gonorrhoeae has no polysaccharide capsule, so a capsule cannot explain this patient's repeated infections.",
+          "D": "Superantigens such as toxic shock syndrome toxin of Staphylococcus aureus bind the T-cell receptor and MHC class II together without regard to the peptide being presented, so that very many T cells are activated at once; the flood of cytokines produces high fever, a diffuse rash and hypotension. This patient has a localized urethritis with discharge, and the question concerns failure of specific immunity, which pilus antigenic variation explains."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Neisseria are gram-negative diplococci, and N gonorrhoeae is often intracellular within neutrophils.",
+          "page": 140
+        },
+        {
+          "part": "point",
+          "statement": "Gonococci show antigenic variation of pilus proteins.",
+          "page": 140
+        },
+        {
+          "part": "right",
+          "statement": "Pili (fimbriae) mediate adherence of bacteria to cell surfaces.",
+          "page": 122
+        },
+        {
+          "part": "right",
+          "statement": "There is no gonococcal vaccine because of antigenic variation of pilus proteins.",
+          "page": 140
+        },
+        {
+          "part": "right",
+          "statement": "Antigenic variation of pili also accounts for the absence of protective immunity after natural infection.",
+          "page": null,
+          "note": "not found in First Aid; searched: antigenic variation, pilus, pili, reinfection, gonorrhoeae. First Aid 2026 p. 140 ties pilus antigenic variation to the lack of a vaccine only; the extension to reinfection is an inference from that."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Biofilm-producing bacteria include S epidermidis (catheter and prosthetic device infections) and P aeruginosa (respiratory colonization in cystic fibrosis).",
+          "page": 126
+        },
+        {
+          "part": "wrong.B",
+          "statement": "N gonorrhoeae is often found within neutrophils.",
+          "page": 140
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The intracellular gonococci on Gram stain are organisms taken up by phagocytes in acute infection, not a dormant reservoir.",
+          "page": null,
+          "note": "not found in First Aid; searched: dormant, dormancy, latent, intracellular, gonorrhoeae. First Aid 2026 p. 140 says only that the organism is often intracellular within neutrophils."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A capsule protects bacteria against phagocytosis.",
+          "page": 122
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Meningococci have a polysaccharide capsule; gonococci do not.",
+          "page": 140
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The superantigen TSST-1 of S aureus cross-links the T-cell receptor to MHC class II on antigen-presenting cells outside the antigen-binding site, causing overwhelming cytokine release with fever, rash and shock.",
+          "page": 131
+        }
+      ]
+    },
+    {
+      "id": "q308",
+      "questionHash": "6d97afd604728e39fe45fab874f59cc60ead28292db3c5abd4a3204cd484fb2b",
+      "parts": {
+        "point": "A urethral opening on the ventral surface of the penis is hypospadias, which occurs when the urethral folds do not close completely along the underside of the penis. This newborn's urethra opens on the ventral shaft, 1 cm proximal to the glans.",
+        "right": "In the male, the urogenital (urethral) folds give rise to the ventral shaft of the penis and the penile urethra. When the folds do not fuse completely, the urethra opens on the ventral surface instead of at the tip of the glans. This newborn's opening on the ventral shaft is that defect.",
+        "wrong": {
+          "A": "Abnormal position of the genital tubercle causes epispadias, in which the urethra opens on the dorsal surface of the penis. This newborn's urethral opening is on the ventral surface.",
+          "B": "Incomplete closure of the processus vaginalis leads to a congenital hydrocele or an indirect inguinal hernia, which are abnormalities of the scrotum and groin. It does not change where the urethra opens, and the abnormality here is a ventral urethral opening on the shaft of the penis.",
+          "C": "The labioscrotal swellings form the scrotum, not the penile urethra. This newborn's abnormality is a urethral opening on the ventral shaft of the penis, which arises from the urethral folds.",
+          "E": "A urachus that does not obliterate leaves a connection between the bladder and the umbilicus, and urine can drain from the umbilicus. This newborn's abnormal opening is on the ventral shaft of the penis, not at the umbilicus."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hypospadias is an abnormal opening of the penile urethra on the ventral surface due to failure of the urethral folds to fuse.",
+          "page": 641
+        },
+        {
+          "part": "right",
+          "statement": "The urogenital folds give rise to the ventral shaft of the penis (penile urethra) in the male.",
+          "page": 641,
+          "note": "carried by the male/female genital homologs figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "Failure of the urethral folds to fuse leaves the urethral opening on the ventral surface.",
+          "page": 641
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Epispadias is an opening of the penile urethra on the dorsal surface due to faulty positioning of the genital tubercle.",
+          "page": 641
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Incomplete obliteration of the processus vaginalis causes congenital (communicating) hydrocele.",
+          "page": 670
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Failure of the processus vaginalis to close causes indirect inguinal hernia.",
+          "page": 377
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The labioscrotal swellings give rise to the scrotum in the male; the urogenital folds give rise to the ventral shaft and penile urethra.",
+          "page": 641,
+          "note": "carried by the male/female genital homologs figure on this page"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The urachus is a duct between the fetal bladder and the umbilicus; total failure to obliterate (patent urachus) causes urine discharge from the umbilicus.",
+          "page": 636
+        }
+      ]
+    },
+    {
+      "id": "q46",
+      "questionHash": "aad134a4c064dedcf6fcbb3b7eda9d522a3a5b76e1f8f7401f4a685448cec432",
+      "parts": {
+        "point": "A boy with recurrent bacterial infections beginning after 6 months of age, no visible tonsils or palpable lymph nodes, decreased immunoglobulins of every class, and no circulating B cells (CD19 is a B-cell marker) despite normal T-cell numbers has X-linked agammaglobulinemia, in which B cells fail to mature.",
+        "right": "X-linked agammaglobulinemia results from mutation of the gene for Bruton tyrosine kinase (BTK), and without it B-cell precursors in the bone marrow do not mature past the pre-B stage. No B cells reach the blood, so this patient has no CD19⁺ cells, makes very little immunoglobulin of any class, and has scant lymphoid tissue. Infections began after 6 months because maternal IgG acquired across the placenta had protected him until it waned. The disorder is X-linked recessive, which fits an affected boy with healthy sisters, and his normal CD3⁺ count shows that T-cell development is intact.",
+        "wrong": {
+          "A": "Failure of neutrophils to adhere to endothelium is leukocyte adhesion deficiency, a defect of the LFA-1 integrin (CD18) that impairs neutrophil migration and also causes recurrent bacterial infections. It is marked by an increased neutrophil count in blood with absent pus at sites of infection, and it does not explain this patient's absent CD19⁺ cells or his decreased immunoglobulins of every class.",
+          "B": "Failure of class switching is hyper-IgM syndrome, most often from defective CD40L on helper T cells, and it does cause early pyogenic infections with decreased IgG and IgA. IgM, however, is normal or increased in that disorder, whereas this patient's IgM is markedly decreased and he has no CD19⁺ cells at all.",
+          "D": "Positive selection takes place in the thymic cortex: developing T cells survive only if their receptors can bind the body's own MHC molecules. A failure of this step would affect T cells, and this patient has a normal number of CD3⁺ cells; his missing population is the B cells.",
+          "E": "Failure of the respiratory burst is chronic granulomatous disease, a defect of NADPH oxidase that reduces reactive oxygen species in neutrophils and leads to recurrent infections with catalase-positive organisms and to granulomas. It is a defect of killing by phagocytes and does not account for absent CD19⁺ cells or for decreased IgG, IgA, and IgM."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "X-linked (Bruton) agammaglobulinemia: no B-cell maturation; recurrent bacterial infections after 6 months; absent B cells in peripheral blood; decreased immunoglobulins of all classes; absent or scanty lymph nodes and tonsils.",
+          "page": 114
+        },
+        {
+          "part": "point",
+          "statement": "CD19 is a B-cell surface protein; CD3 is a T-cell surface protein.",
+          "page": 108
+        },
+        {
+          "part": "right",
+          "statement": "The defect is in BTK, a tyrosine kinase gene, and results in no B-cell maturation.",
+          "page": 114
+        },
+        {
+          "part": "right",
+          "statement": "B cells originate and mature in the bone marrow.",
+          "page": 415
+        },
+        {
+          "part": "right",
+          "statement": "The arrest is at the pre-B stage (precursors do not mature past pre-B cells).",
+          "page": null,
+          "note": "not found in First Aid; searched: pre-B, pro-B, BTK, Bruton. First Aid 2026 p. 114 says only 'no B-cell maturation'. The stage is needed to tie the explanation to the wording of the keyed option."
+        },
+        {
+          "part": "right",
+          "statement": "Absent B cells in blood, decreased immunoglobulin of all classes, absent or scanty lymph nodes and tonsils.",
+          "page": 114
+        },
+        {
+          "part": "right",
+          "statement": "Infections begin after 6 months as maternal IgG decreases.",
+          "page": 114
+        },
+        {
+          "part": "right",
+          "statement": "IgG is the only isotype that crosses the placenta and gives infants passive immunity that wanes after birth.",
+          "page": 103
+        },
+        {
+          "part": "right",
+          "statement": "X-linked recessive inheritance, more frequent in boys.",
+          "page": 114
+        },
+        {
+          "part": "right",
+          "statement": "CD3 marks T cells.",
+          "page": 108
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Leukocyte adhesion deficiency type 1: defect in LFA-1 integrin (CD18) on phagocytes impairs migration and chemotaxis; recurrent skin and mucosal bacterial infections; absent pus; increased neutrophils in blood.",
+          "page": 115
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Leukocyte adhesion deficiency does not cause absent B cells or decreased immunoglobulins.",
+          "page": 115,
+          "note": "Inference: the page lists no B-cell or immunoglobulin abnormality for this disorder; it does not state that they are normal."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Hyper-IgM syndrome: most commonly defective CD40L on helper T cells causing a class-switching defect; severe pyogenic infections early in life; IgM normal or increased; IgG and IgA markedly decreased.",
+          "page": 115
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Positive selection occurs in the thymic cortex; thymocytes expressing receptors that recognize self-peptide–MHC complexes receive a survival signal.",
+          "page": 100
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A failure of positive selection would affect T cells.",
+          "page": 100,
+          "note": "Inference from the page's description of positive selection as a step in T-cell development; the page does not describe a disease of failed positive selection."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "CD3 marks T cells; CD19 marks B cells.",
+          "page": 108
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Chronic granulomatous disease: NADPH oxidase defect, decreased reactive oxygen species and respiratory burst in neutrophils, susceptibility to catalase-positive organisms, recurrent infections and granulomas.",
+          "page": 115
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Chronic granulomatous disease does not cause absent B cells or decreased immunoglobulins.",
+          "page": 115,
+          "note": "Inference: the page lists no B-cell or immunoglobulin abnormality for this disorder; it does not state that they are normal."
+        }
+      ]
+    },
+    {
+      "id": "q231",
+      "questionHash": "0a2e0194187dee143cac6e49631ae37ed3ef5f8fcc329a869fa5ade5afc9b3cf",
+      "parts": {
+        "point": "A normocytic anemia in a patient with long-standing, active rheumatoid arthritis and no evidence of blood loss is anemia of chronic disease. Its serum pattern is decreased iron, decreased total iron-binding capacity and increased ferritin.",
+        "right": "Chronic inflammation makes the liver secrete more hepcidin. Hepcidin acts on ferroportin in gut epithelial cells and macrophages, so less dietary iron enters the blood and macrophages hold on to the iron they contain. Serum iron is therefore decreased while iron remains in storage and ferritin is increased. Total iron-binding capacity, an indirect measure of transferrin, is decreased. This patient's worsening joint inflammation, mean corpuscular volume of 82 μm³ and negative test for occult blood fit this mechanism.",
+        "wrong": {
+          "A": "None of the usual patterns gives this combination: an increased serum iron goes with iron overload, in which iron-binding capacity is decreased and ferritin is increased, whereas an increased iron-binding capacity with decreased ferritin goes with iron deficiency, in which serum iron is decreased. In anemia of chronic disease all three columns run the other way: iron is decreased, iron-binding capacity is decreased and ferritin is increased.",
+          "B": "Increased iron, decreased iron-binding capacity and increased ferritin is the pattern of iron overload such as hemochromatosis. The iron-binding capacity and ferritin columns match anemia of chronic disease, but in that condition iron is held in macrophages and serum iron is decreased, not increased.",
+          "C": "Decreased iron, increased iron-binding capacity and decreased ferritin is the pattern of iron deficiency, and the decreased iron column is shared with anemia of chronic disease. This patient is postmenopausal with a negative test for occult blood and has active chronic inflammation, in which iron-binding capacity is decreased and ferritin is increased.",
+          "E": "Decreased iron and decreased iron-binding capacity are both expected in this patient, so two of the three columns are correct. Ferritin is the storage protein for iron, and in anemia of chronic disease iron is retained in stores, so ferritin is increased; a decreased ferritin indicates depleted stores, as in iron deficiency, where iron-binding capacity would be increased."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Anemia of chronic disease is associated with autoimmune diseases such as rheumatoid arthritis and is normocytic (can become microcytic).",
+          "page": 427
+        },
+        {
+          "part": "point",
+          "statement": "Anemia of chronic disease shows decreased iron, decreased TIBC and increased ferritin.",
+          "page": 427
+        },
+        {
+          "part": "right",
+          "statement": "Inflammation increases hepcidin, which is released by the liver and binds ferroportin on intestinal mucosal cells and macrophages, decreasing iron release from macrophages and iron absorption from the gut.",
+          "page": 427
+        },
+        {
+          "part": "right",
+          "statement": "In chronic disease serum iron is decreased, TIBC is decreased and ferritin is increased.",
+          "page": 423
+        },
+        {
+          "part": "right",
+          "statement": "TIBC indirectly measures transferrin.",
+          "page": 423
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hemochromatosis (iron overload): iron increased, TIBC decreased, ferritin increased. Iron deficiency: iron decreased, TIBC increased, ferritin decreased. None of the conditions tabulated shows increased iron, increased TIBC and decreased ferritin together.",
+          "page": 423,
+          "note": "the statement that no common disorder gives this combination rests on the four columns of the table on this page; it is not itself stated in the book"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Chronic disease: iron decreased, TIBC decreased, ferritin increased.",
+          "page": 423
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Hemochromatosis shows increased iron, decreased TIBC and increased ferritin.",
+          "page": 423
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In anemia of chronic disease iron release from macrophages is decreased and serum iron is decreased.",
+          "page": 427
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Iron deficiency shows decreased iron, increased TIBC and decreased ferritin; chronic disease shows decreased iron, decreased TIBC and increased ferritin.",
+          "page": 423
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Ferritin is the primary iron storage protein.",
+          "page": 423
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Chronic disease: ferritin increased with decreased iron and TIBC. Iron deficiency: ferritin decreased with increased TIBC.",
+          "page": 423
+        },
+        {
+          "part": "wrong.E",
+          "statement": "In anemia of chronic disease iron is retained in macrophages (decreased release).",
+          "page": 427
+        }
+      ]
+    },
+    {
+      "id": "q195",
+      "questionHash": "0e322adcbbaf7ed7a68d7ed7996bbfc2cc90ec19fa73426aff1b11453a432b05",
+      "parts": {
+        "point": "An acute disturbance of attention and awareness that fluctuates over the day, with disorientation and visual hallucinations, in a hospitalized older adult is delirium. This patient is calm and appropriate in the morning but by evening cannot follow a conversation, does not know the day and sees children in her room, 2 days after hip surgery and after two nights of diphenhydramine.",
+        "right": "Delirium comes on over hours to days and varies through the day. Attention fails first; thinking becomes disordered, patients may see things that are not there, and the normal pattern of sleep and waking is lost. There is nearly always a cause outside the brain's own degenerative diseases, such as an acute illness, an injury or a drug, and elderly inpatients are the most susceptible. This patient has several such contributors: a fracture and operation, and diphenhydramine, a first-generation antihistamine with antimuscarinic effects. Her independent function before admission shows that the change is new.",
+        "wrong": {
+          "A": "Alzheimer disease is the most common cause of dementia in older adults, and dementia is a lasting loss of memory and other mental abilities in a person who remains alert. This patient managed her own finances and medications before admission, and her confusion appeared within 2 days of surgery and clears each morning, which is a fluctuating disturbance of attention and not an established cognitive decline.",
+          "B": "Brief psychotic disorder is a psychotic episode that lasts less than a month, typically after a major stress, and this patient does have hallucinations after a stressful event. However, she is also inattentive and disoriented with a course that changes between morning and evening, and seeing things, as opposed to hearing voices, should prompt a search for a medical, neurologic or drug-related cause before a primary psychiatric one.",
+          "D": "Dementia with Lewy bodies does produce fluctuating cognition and visual hallucinations, which this patient has. It is a progressive dementia, however, often with parkinsonism and REM sleep behavior disorder, and this patient was living alone and managing her own affairs until a change that began 2 days after surgery.",
+          "E": "Schizophrenia is a chronic illness whose diagnosis requires symptom onset at least 6 months earlier, and its hallucinations are often auditory. This patient's visual hallucinations began within 2 days of an operation, come with inattention and disorientation, and remit by morning."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Delirium is an acute, waxing and waning disturbance with decreased attention, and hallucinations that are often visual.",
+          "page": 575
+        },
+        {
+          "part": "right",
+          "statement": "Delirium has acute onset, a waxing and waning course, reduced attention, disorganized thinking, hallucinations (often visual) and sleep-wake cycle disturbance.",
+          "page": 575
+        },
+        {
+          "part": "right",
+          "statement": "Delirium is usually secondary to another identifiable illness (including trauma) or to medications such as anticholinergics, especially in older adults, and is the most common presentation of altered mental status in the inpatient setting.",
+          "page": 575
+        },
+        {
+          "part": "right",
+          "statement": "Diphenhydramine is a first-generation H1 antihistamine with antimuscarinic adverse effects.",
+          "page": 704
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alzheimer disease is the most common cause of dementia in older adults; dementia is a decline in cognitive ability with intact consciousness.",
+          "page": 534
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Brief psychotic disorder is one or more positive symptoms lasting between 1 day and 1 month, usually stress-related.",
+          "page": 577
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Visual hallucinations are more commonly due to neurologic disease, delirium or drug intoxication than to psychiatric illness.",
+          "page": 576
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Dementia with Lewy bodies is a progressive dementia with fluctuating cognition or alertness, visual hallucinations, REM sleep behavior disorder and parkinsonism.",
+          "page": 535
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Schizophrenia is a chronic illness; diagnosis requires symptom onset at least 6 months before diagnosis, and its hallucinations are often auditory.",
+          "page": 577,
+          "note": "First Aid does not describe a late-onset form; the entry rests on the general criteria for schizophrenia."
+        }
+      ]
+    },
+    {
+      "id": "q240",
+      "questionHash": "9c9788b38b78158e2348221b12d552042c20507daa40dbc1e124b50e725136fa",
+      "parts": {
+        "point": "One manic episode is enough for the diagnosis of bipolar I disorder, whether or not there has been a depressive episode. This patient has had 8 days of decreased need for sleep, constant rapid speech, grand plans, and reckless spending that have disrupted his life.",
+        "right": "A manic episode is a period of elevated mood and increased activity or energy that lasts at least 1 week, includes at least three typical features, and causes marked impairment. Over 8 days this patient has slept 2 hours nightly, talked constantly with speech that is difficult to interrupt, planned to start three companies, spent his savings, and messaged his professors in the middle of the night, and he was brought to the emergency department. A negative urine toxicology screening makes a substance an unlikely cause. A manic episode establishes bipolar I disorder; the 2-month period of low mood one year ago is consistent with it but is not required.",
+        "wrong": {
+          "A": "Attention-deficit/hyperactivity disorder also causes impulsivity and overactivity, but it begins before 12 years of age. This patient's symptoms are a distinct 8-day episode at 23 years of age, with elevated mood and a sharply decreased need for sleep.",
+          "C": "Bipolar II disorder does include depressive episodes, and this patient's low mood one year ago may have been one, but its other episodes are hypomanic and there is no history of mania. Hypomania does not cause marked impairment; this patient has spent his savings and sent his professors dozens of messages in the middle of the night, which is marked impairment and therefore mania.",
+          "D": "Cyclothymic disorder is at least 2 years of mild low and high mood swings. This patient's current symptoms have lasted 8 days and are severe enough to be a manic episode, which makes the diagnosis bipolar I disorder.",
+          "E": "Schizoaffective disorder combines mood episodes with the symptoms of schizophrenia, and it requires at least 2 weeks of psychotic symptoms in the absence of a manic or depressive episode. No hallucinations or delusions are described in this patient, and his symptoms are those of a mood episode."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bipolar I disorder requires at least one manic episode, with or without a hypomanic or depressive episode.",
+          "page": 578
+        },
+        {
+          "part": "right",
+          "statement": "A manic episode is a period of abnormally elevated, expansive, or irritable mood with increased activity or energy; diagnosis requires marked functional impairment with at least 3 characteristic features for at least 1 week.",
+          "page": 577
+        },
+        {
+          "part": "right",
+          "statement": "Decreased need for sleep, talkativeness or pressured speech, grandiosity, increased goal-directed activity, and impulsive pleasure-seeking without regard to consequences are features of a manic episode.",
+          "page": 577
+        },
+        {
+          "part": "right",
+          "statement": "A substance must be excluded as the cause of manic symptoms (the role of the negative toxicology screening).",
+          "page": null,
+          "note": "not found in First Aid; searched the manic episode and bipolar disorder entries on First Aid 2026 p. 577 and First Aid 2026 p. 578, which do not state a substance exclusion. The sentence only says what the stem's negative screening makes unlikely; it can be cut if a page is required."
+        },
+        {
+          "part": "right",
+          "statement": "Bipolar I requires only a manic episode; a depressive episode may be present but is not required.",
+          "page": 578
+        },
+        {
+          "part": "wrong.A",
+          "statement": "ADHD has onset before age 12 and is characterized by hyperactivity, impulsivity, and/or inattention.",
+          "page": 574
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Bipolar II disorder requires a hypomanic and a depressive episode, with no history of manic episodes.",
+          "page": 578
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A hypomanic episode is not severe enough to cause marked impairment in social or occupational functioning or to necessitate hospitalization.",
+          "page": 578
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Cyclothymic disorder is a milder form of bipolar disorder fluctuating between mild depressive and hypomanic symptoms, lasting at least 2 years.",
+          "page": 578
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Schizoaffective disorder shares symptoms with schizophrenia and mood disorders and requires at least 2 weeks of psychotic symptoms without a manic or depressive episode.",
+          "page": 577
+        }
+      ]
+    },
+    {
+      "id": "q343",
+      "questionHash": "eba4564d8d0494090c4ed8ab5f367d3535100c9e21bf117f54e05315879f756c",
+      "parts": {
+        "point": "A breast-fed newborn with jaundice, hepatomegaly, clouding of both lenses, Escherichia coli sepsis, and a urinary reducing substance that is not glucose has classic galactosemia, caused by deficiency of galactose-1-phosphate uridyltransferase.",
+        "right": "Breast milk contains lactose, which is made of galactose and glucose, so classic galactosemia shows itself as soon as milk feeding starts. Without the uridyltransferase, galactitol and other toxic products build up; galactitol in the lens produces cataracts, and jaundice and hepatomegaly are also part of the disorder. Affected newborns are also unusually prone to E coli sepsis, as in this patient. A urine test that is positive for reducing substances but negative for glucose indicates a sugar other than glucose, here consistent with galactose.",
+        "wrong": {
+          "A": "Aldolase B deficiency is hereditary fructose intolerance, which shares hypoglycemia, jaundice, and vomiting with this patient. Its symptoms appear only once fructose enters the diet, and this infant has been fed only breast milk, whose lactose is made of galactose and glucose.",
+          "B": "Fructose-1,6-bisphosphatase controls the rate of gluconeogenesis, so without it glucose cannot be made during fasting and hypoglycemia results, which this patient has. A defect in gluconeogenesis does not account for clouding of the lenses or for a reducing substance other than glucose in the urine of a breast-fed newborn.",
+          "C": "Galactokinase deficiency also causes galactose to appear in the urine and causes infantile cataracts, so it explains the lens clouding and the urine findings. It causes little illness beyond the cataracts, so it does not explain this patient's jaundice, hepatomegaly, and E coli sepsis, which point to the uridyltransferase defect.",
+          "E": "Glucose-6-phosphatase deficiency is von Gierke disease, which does cause severe fasting hypoglycemia and hepatomegaly. It is a glycogen storage disease in which the liver cannot release glucose from glucose-6-phosphate, and it does not account for clouding of the lenses or for a reducing substance other than glucose in the urine."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Classic galactosemia is deficiency of galactose-1-phosphate uridyltransferase; findings include jaundice, hepatomegaly, infantile cataracts, and predisposition of neonates to E coli sepsis.",
+          "page": 78
+        },
+        {
+          "part": "right",
+          "statement": "Lactose is galactose plus glucose; symptoms of classic galactosemia start when the infant is fed formula or breast milk.",
+          "page": 78
+        },
+        {
+          "part": "right",
+          "statement": "Damage is caused by accumulation of toxic substances such as galactitol; galactitol deposition in the lens causes infantile cataracts; jaundice and hepatomegaly occur.",
+          "page": 78
+        },
+        {
+          "part": "right",
+          "statement": "Classic galactosemia can predispose neonates to E coli sepsis.",
+          "page": 78
+        },
+        {
+          "part": "right",
+          "statement": "A urine dipstick tests for glucose only, while a reducing sugar in urine is a nonspecific test for inborn errors of carbohydrate metabolism.",
+          "page": 78,
+          "note": "The page states this in the table of fructose disorders, not the galactose table; applying it to galactosemia is my extension. The page states galactose in urine under galactokinase deficiency and does not repeat it under classic galactosemia, so the text says only 'consistent with galactose'."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hereditary fructose intolerance is aldolase B deficiency; it causes hypoglycemia, jaundice and vomiting; symptoms are present only after consumption of fruit, juice or honey.",
+          "page": 78
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Lactose is galactose plus glucose.",
+          "page": 78
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fructose-1,6-bisphosphatase 1 is the rate-determining enzyme of gluconeogenesis.",
+          "page": 71
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Deficiency of the key gluconeogenic enzymes causes hypoglycemia.",
+          "page": 76
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fructose-1,6-bisphosphatase deficiency does not cause cataracts or a non-glucose reducing substance in the urine of a breast-fed newborn.",
+          "page": null,
+          "note": "not found in First Aid; searched: fructose-1,6-bisphosphatase, bisphosphatase deficiency. First Aid describes the enzyme (First Aid 2026 p. 71 and First Aid 2026 p. 76) but not the clinical picture of its deficiency; the statement is my inference from the enzyme's role."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Galactokinase deficiency: galactose appears in blood and urine; infantile cataracts; relatively mild or benign.",
+          "page": 78
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Jaundice, hepatomegaly and predisposition to E coli sepsis are listed for classic galactosemia, not for galactokinase deficiency.",
+          "page": 78
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Von Gierke disease is glucose-6-phosphatase deficiency, a glycogen storage disease with severe fasting hypoglycemia and hepatomegaly, in which the liver does not regulate blood glucose.",
+          "page": 85
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Glucose-6-phosphatase converts glucose-6-phosphate to glucose.",
+          "page": 76
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Von Gierke disease does not cause cataracts or a non-glucose reducing substance in urine.",
+          "page": 85,
+          "note": "Inference: the page lists neither finding for this disease; it does not state their absence."
+        }
+      ]
+    },
+    {
+      "id": "q587",
+      "questionHash": "efd151cb8e2470b714bbc1804a7e907ff8cd228716eecf741388e695c940e087",
+      "parts": {
+        "point": "An irreducible, tender groin mass below and lateral to the pubic tubercle in an older woman with vomiting and abdominal distention is an incarcerated femoral hernia. A femoral hernia passes through the femoral canal, which lies below the inguinal ligament immediately medial to the femoral vein.",
+        "right": "Beneath the inguinal ligament the structures run nerve, artery, vein and then lymphatics from lateral to medial, and the femoral canal is the most medial compartment, next to the vein. In the drawing the site marked E lies below the ligament, medial to the vein and lateral to the pubic tubercle, which is the position of the femoral canal. Femoral hernias are more common in women than in men and are more likely than inguinal hernias to become incarcerated, as this one has.",
+        "wrong": {
+          "A": "This site lies above the inguinal ligament, over the middle part of the ligament and lateral to the pubic tubercle. Hernias that emerge above the ligament are inguinal hernias, which pass through the inguinal rings; this patient's mass is below and lateral to the pubic tubercle, which places it below the ligament.",
+          "B": "This site lies below the inguinal ligament but lateral to the femoral nerve, the most lateral of the three labeled structures. The femoral canal is at the opposite, medial end of that row, medial to the vein.",
+          "C": "This site lies below the inguinal ligament between the femoral nerve and the femoral artery. A femoral hernia does not pass between these structures; it passes through the femoral canal, which is medial to the vein.",
+          "D": "This site lies below the inguinal ligament between the femoral artery and the femoral vein, which travel together within the femoral sheath. The femoral canal is the next compartment medially, on the far side of the vein.",
+          "F": "This site lies above the medial end of the inguinal ligament, just above and lateral to the pubic tubercle, where an inguinal hernia leaving the superficial inguinal ring would appear. A mass in this region is a reasonable consideration, but this patient's mass is below and lateral to the pubic tubercle, which places it below the ligament, the position of a femoral hernia."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A femoral hernia protrudes below the inguinal ligament through the femoral canal, below and lateral to the pubic tubercle.",
+          "page": 377
+        },
+        {
+          "part": "point",
+          "statement": "A hernia that cannot be reduced is incarcerated.",
+          "page": 376
+        },
+        {
+          "part": "point",
+          "statement": "The femoral canal lies medial to the femoral vein.",
+          "page": 375,
+          "note": "the text gives the lateral-to-medial order nerve-artery-vein-lymphatics and says the canal holds the deep inguinal lymph nodes; the position of the femoral ring medial to the vein is carried by the figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "Lateral to medial order in the femoral region is nerve, artery, vein, lymphatics; the femoral canal contains the deep inguinal lymph nodes.",
+          "page": 375
+        },
+        {
+          "part": "right",
+          "statement": "Femoral hernias are more common in females and are more likely than inguinal hernias to present with incarceration or strangulation.",
+          "page": 377
+        },
+        {
+          "part": "right",
+          "statement": "In the figure, E is below the ligament, medial to the vein and lateral to the pubic tubercle.",
+          "page": null,
+          "note": "read from the question's own figure (SVG coordinates: vein at x=330.8, E at x=366.9, pubic tubercle at x=460; E is below the ligament line)"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "In the figure, A is above the ligament over its middle part.",
+          "page": null,
+          "note": "read from the question's own figure (A at 284.5,169; the ligament's midpoint is at 270,195). The figure does not label A as the deep inguinal ring, so the text does not name it."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Inguinal hernias pass through the inguinal rings, which lie above the inguinal ligament; a femoral hernia lies below the ligament.",
+          "page": 377,
+          "note": "the text states the rings for inguinal hernias and 'below inguinal ligament' for femoral hernia; that the rings lie above the ligament is carried by the figure on First Aid 2026 p. 376"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The femoral nerve is the most lateral structure and the canal (lymphatics) is the most medial.",
+          "page": 375
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A femoral hernia passes through the femoral canal; order is nerve, artery, vein, lymphatics.",
+          "page": 375,
+          "note": "the hernia's route through the femoral canal is stated on First Aid 2026 p. 377"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The femoral sheath contains the femoral vein, artery and canal; the canal is medial to the vein.",
+          "page": 375,
+          "note": "the contents of the sheath are stated; that the canal is medial to the vein is inferred from the lateral-to-medial order on this page"
+        },
+        {
+          "part": "wrong.F",
+          "statement": "An inguinal hernia emerges through the superficial inguinal ring, which lies above the medial end of the inguinal ligament, above and lateral to the pubic tubercle.",
+          "page": 377,
+          "note": "the text says inguinal hernias go through the superficial ring; the ring's position relative to the pubic tubercle is not stated in First Aid (searched: superficial inguinal ring, pubic tubercle) and is shown only approximately by the figure on First Aid 2026 p. 376. The figure for this question does not label F as the superficial ring."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "A femoral hernia lies below the inguinal ligament, below and lateral to the pubic tubercle.",
+          "page": 377
+        }
+      ]
+    },
+    {
+      "id": "q496",
+      "questionHash": "54de16f34ad373f6ba0c41ea20fdb6e3ff65dca5aa7757b209d10c75c69fd5b1",
+      "parts": {
+        "point": "Active tension depends on how the thick and thin filaments overlap at each sarcomere length. Thin filaments that cross the center of the sarcomere while the thick filaments still fall short of the Z discs place the fiber just below the plateau of the active curve, on the shallow part of its rising limb.",
+        "right": "Thin filaments are anchored at the Z discs and thick filaments lie in the middle of the sarcomere, so shortening the sarcomere first slides the thin filaments past the center, where those from the two halves overlap one another and interfere with cross-bridge formation. Tension then falls only modestly below maximum. On the graph the active curve leaves its plateau at about 2.0 μm and declines gently until its slope steepens at about 1.7 μm; the point at about 1.85 μm, where active tension is about 90% of maximum, lies on this gentle segment. The gap that remains between the thick filaments and the Z discs shows that the fiber has not shortened enough to reach the steeper segment.",
+        "wrong": {
+          "A": "This point lies at 1.5 μm, where active tension is somewhat under half of maximum, on the steep segment of the curve below the change in slope at about 1.7 μm. At such short lengths the thick filaments have reached the Z discs and are compressed against them, whereas the micrographs show a gap still present between the thick filaments and the Z discs. Thin filaments from the two halves do overlap at this length, even more than at the correct point, so the first finding fits; it is the gap that does not.",
+          "C": "This point lies at about 2.1 μm on the plateau, where active tension is 100% of maximum. At this point on the plateau the thin filaments overlap all of the cross-bridge-bearing parts of the thick filaments, but their tips have not yet passed one another at the center, whereas the micrographs show thin filaments from the two halves overlapping one another.",
+          "D": "This point lies at about 2.8 μm on the falling limb, where active tension is about 60% of maximum. At lengths beyond the plateau the thin filaments are drawn away from the center so that they overlap only part of each thick filament, which is the opposite of thin filaments overlapping one another at the center.",
+          "E": "This point lies at about 3.55 μm, near the end of the falling limb, where active tension is under 10% of maximum and passive tension is rising. At this stretch the thin filaments have been pulled almost entirely out from between the thick filaments, so they are far from one another at the center of the sarcomere."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Active tension at a given sarcomere length reflects the degree of thick and thin filament overlap; overlap of opposing thin filaments with thick filaments not yet at the Z discs corresponds to the shallow part of the ascending limb.",
+          "page": null,
+          "note": "not found in First Aid; searched: length-tension, sarcomere, optimal length, filament overlap. First Aid 2026 p. 459 shows sarcomere structure and the crossbridge cycle but not the length-tension relation."
+        },
+        {
+          "part": "right",
+          "statement": "Thin filaments attach at the Z line and thick filaments occupy the center of the sarcomere (A band, around the M line).",
+          "page": 459,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "Force is produced by myosin crossbridges pulling on the thin filament.",
+          "page": 459
+        },
+        {
+          "part": "right",
+          "statement": "Below the plateau, thin filaments from opposite halves overlap and interfere with cross-bridge formation, giving a gentle fall in tension; a steeper fall begins when thick filaments meet the Z discs.",
+          "page": null,
+          "note": "not found in First Aid; searched: length-tension, sarcomere, optimal length, filament overlap. Standard sliding-filament physiology (frog fiber length-tension relation)."
+        },
+        {
+          "part": "right",
+          "statement": "On the graph the active plateau runs from about 2.0 to about 2.25 μm at 100%, the slope of the rising limb changes at about 1.7 μm (about 80%), and point B is at about 1.85 μm and about 90% of maximum.",
+          "page": null,
+          "note": "read from the question's figure (SVG coordinates: axis 1.0 μm at x=64 and 4.0 μm at x=516; active line vertices at x=164.9, 214.7, 252.3; point B at x=192.1, y=73.1), not from First Aid"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Point A is at 1.5 μm with active tension about 46% of maximum, below the slope change at about 1.7 μm.",
+          "page": null,
+          "note": "read from the question's figure (point A at x=139.3, y=198), not from First Aid"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "On the steep segment at short sarcomere lengths the thick filaments abut and are compressed against the Z discs.",
+          "page": null,
+          "note": "not found in First Aid; searched: length-tension, sarcomere, optimal length, filament overlap"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Point C is at about 2.1 μm on the plateau at 100% of maximum.",
+          "page": null,
+          "note": "read from the question's figure (point C at x=232.7, y=47.8), not from First Aid"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "On the plateau, thin filaments fully overlap the cross-bridge region of the thick filaments without crossing the center of the sarcomere.",
+          "page": null,
+          "note": "not found in First Aid; searched: length-tension, sarcomere, optimal length, filament overlap"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Point D is at about 2.8 μm with active tension about 60% of maximum.",
+          "page": null,
+          "note": "read from the question's figure (point D at x=335.2, y=157.1), not from First Aid"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "On the descending limb, thin filaments overlap only part of each thick filament and are withdrawn from the center.",
+          "page": null,
+          "note": "not found in First Aid; searched: length-tension, sarcomere, optimal length, filament overlap"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Point E is at about 3.55 μm with active tension about 7% of maximum, where the passive curve is rising.",
+          "page": null,
+          "note": "read from the question's figure (point E at x=448.2, y=306.1; active line reaches zero at x=463.3, about 3.65 μm; passive line rises from about 2.6 μm), not from First Aid"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Near the end of the descending limb there is almost no overlap between thick and thin filaments.",
+          "page": null,
+          "note": "not found in First Aid; searched: length-tension, sarcomere, optimal length, filament overlap"
+        }
+      ]
+    },
+    {
+      "id": "q198",
+      "questionHash": "5949376970bb2422e28d9383f928e4572d21a5eb9be8ce0cbb79e3837c6fb911",
+      "parts": {
+        "point": "Tense bullae in an older adult with sparing of the oral mucosa and a linear band of IgG along the basement membrane zone indicate bullous pemphigoid, in which the autoantibodies are directed against hemidesmosomes.",
+        "right": "Hemidesmosomes attach the keratin of basal cells to the basement membrane beneath them. IgG against hemidesmosomes therefore deposits in a line along the junction of epidermis and dermis, as this patient's immunofluorescence shows, and the epidermis separates from the dermis as a whole. The resulting blisters are tense, do not extend with lateral pressure, and usually spare the oral mucosa, as in this 76-year-old man.",
+        "wrong": {
+          "A": "Adherens junctions use cadherins to tie each cell's actin filaments to those of the cell beside it. This patient's IgG lies in a line along the basement membrane zone, where basal cells attach to the basement membrane rather than to each other, and the structure responsible for that attachment is the hemidesmosome.",
+          "B": "Antibodies against desmosomes (desmoglein) cause pemphigus vulgaris, which is also an IgG-mediated blistering disease of older adults. Its bullae are flaccid, the epidermis separates with light pressure on the skin, the oral mucosa is involved, and immunofluorescence shows a net-like pattern around epidermal cells; this patient has tense bullae, a normal oral mucosa, and a linear band at the basement membrane zone.",
+          "C": "Gap junctions are pores between neighboring cells, built of connexons, through which ions and small molecules pass. They do not anchor the epidermis, and this patient's IgG lies in a line along the basement membrane zone, where hemidesmosomes attach basal cells.",
+          "E": "Tight junctions, built from claudin and occludin proteins, seal the space between cells and prevent solutes from passing between them. This patient's IgG lies in a line along the basement membrane zone, where hemidesmosomes attach basal cells to the basement membrane."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bullous pemphigoid: IgG antibodies against hemidesmosomes; tense blisters; oral mucosa spared; most commonly in older adults; linear immunofluorescence at the epidermal-dermal junction.",
+          "page": 489
+        },
+        {
+          "part": "right",
+          "statement": "Hemidesmosomes connect keratin in basal cells to the underlying basement membrane.",
+          "page": 482
+        },
+        {
+          "part": "right",
+          "statement": "In bullous pemphigoid immunofluorescence shows a linear pattern at the epidermal-dermal junction.",
+          "page": 489
+        },
+        {
+          "part": "right",
+          "statement": "IgG against hemidesmosomes leads to separation of the epidermis from the dermis.",
+          "page": 715
+        },
+        {
+          "part": "right",
+          "statement": "Blisters of bullous pemphigoid are tense, the Nikolsky sign is negative, and the oral mucosa is spared.",
+          "page": 489
+        },
+        {
+          "part": "right",
+          "statement": "A negative Nikolsky sign means the epidermis does not separate when the skin is stroked (the stem's 'do not rupture or extend with lateral pressure').",
+          "page": 487,
+          "note": "the sign is defined there, as separation of epidermis on manual stroking, under staphylococcal scalded skin syndrome"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adherens junctions connect the actin cytoskeletons of adjacent cells with cadherins.",
+          "page": 482
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hemidesmosomes attach basal cells to the basement membrane.",
+          "page": 482
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Pemphigus vulgaris: IgG against desmoglein, a component of desmosomes; most commonly in older adults; flaccid bullae; oral mucosa involved; Nikolsky sign positive; reticular immunofluorescence around epidermal cells.",
+          "page": 489
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Gap junctions are channel proteins called connexons that permit electrical and chemical communication between cells.",
+          "page": 482
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tight junctions are composed of claudins and occludins and prevent paracellular movement of solutes.",
+          "page": 482
+        }
+      ]
+    },
+    {
+      "id": "q272",
+      "questionHash": "4875dd761a36122c89484c3462c3a9f36c74b9a752f56d3b07253f0172077206",
+      "parts": {
+        "point": "Tall stature with long, slender fingers, intellectual disability, venous thrombosis, and downward displacement of the lenses with increased plasma homocysteine indicate homocystinuria. The increased methionine and the fall in both concentrations with pyridoxine place the defect at cystathionine β-synthase, the vitamin B6–dependent enzyme that removes homocysteine.",
+        "right": "Cystathionine β-synthase combines homocysteine with serine to form cystathionine and requires vitamin B6. When it is deficient, homocysteine accumulates, and because homocysteine can still be remethylated to methionine, methionine increases as well. In one form of the disorder the enzyme binds its cofactor, pyridoxal phosphate, poorly, and high doses of pyridoxine restore enough activity to lower both concentrations, as occurred in this patient. Deficiency of this enzyme is also the most common cause of homocystinuria.",
+        "wrong": {
+          "B": "Cystathionine γ-lyase acts one step beyond cystathionine β-synthase, converting cystathionine to cysteine, and that step also uses vitamin B6. A block there would cause cystathionine to accumulate rather than homocysteine and methionine, and it is not a cause of homocystinuria.",
+          "C": "Methionine adenosyltransferase converts methionine to S-adenosylmethionine, so its deficiency could increase methionine. The block lies before homocysteine is formed, so it would not increase homocysteine or produce the lens displacement, thrombosis, and body habitus of homocystinuria.",
+          "D": "Methionine synthase deficiency is a cause of homocystinuria, so it could explain the increased homocysteine. That enzyme remethylates homocysteine to methionine using vitamin B12, so in its deficiency methionine is low or normal, not increased, and pyridoxine would not be expected to help.",
+          "E": "Methylenetetrahydrofolate reductase deficiency is a cause of homocystinuria and increases homocysteine. It limits the methyl folate needed to remethylate homocysteine to methionine, so methionine is low or normal rather than increased, and it is treated with folate, not pyridoxine."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Homocystinuria: excess homocysteine, marfanoid habitus, downward and inward lens subluxation, thrombosis, intellectual disability.",
+          "page": 83
+        },
+        {
+          "part": "point",
+          "statement": "Homocystinuria presents like Marfan syndrome with tall stature and arachnodactyly, with decreased intellect and thrombosis.",
+          "page": 50
+        },
+        {
+          "part": "point",
+          "statement": "Cystathionine synthase converts homocysteine to cystathionine and uses vitamin B6.",
+          "page": 83,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "Cystathionine synthase forms cystathionine from homocysteine and serine with vitamin B6.",
+          "page": 83,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "Vitamin B6 (as pyridoxal phosphate) is needed for synthesis of cystathionine.",
+          "page": 66
+        },
+        {
+          "part": "right",
+          "statement": "Methionine synthase converts homocysteine to methionine.",
+          "page": 83,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "In cystathionine β-synthase deficiency methionine is increased because homocysteine is remethylated.",
+          "page": null,
+          "note": "not found in First Aid as a stated fact; searched: methionine, homocystinuria, cystathionine. It is my inference from the pathway figure on First Aid 2026 p. 83, supported by that page's treatment of this form with decreased dietary methionine."
+        },
+        {
+          "part": "right",
+          "statement": "One cause of homocystinuria is decreased affinity of cystathionine synthase for pyridoxal phosphate, treated with large increases in vitamin B6.",
+          "page": 83,
+          "note": "The page lists this form separately from 'cystathionine synthase deficiency' (whose listed treatment also includes increased B6); both are defects of the keyed enzyme."
+        },
+        {
+          "part": "right",
+          "statement": "Homocystinuria is most commonly due to cystathionine β-synthase deficiency.",
+          "page": 50
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The conversion of cystathionine to cysteine uses vitamin B6.",
+          "page": 83,
+          "note": "carried by the figure on this page; the figure does not name the enzyme"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The enzyme converting cystathionine to cysteine is cystathionine γ-lyase, and a block there would accumulate cystathionine.",
+          "page": null,
+          "note": "not found in First Aid; searched: lyase, cystathionase, cystathionine. The enzyme name is from general knowledge and the accumulation is my inference from the pathway."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The listed causes of homocystinuria do not include a defect of the cystathionine-to-cysteine step.",
+          "page": 83
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Methionine is converted to S-adenosylmethionine, which lies before homocysteine in the pathway.",
+          "page": 67,
+          "note": "carried by the figure on this page; the figure does not name the enzyme"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The enzyme is methionine adenosyltransferase; its deficiency could increase methionine without increasing homocysteine.",
+          "page": null,
+          "note": "not found in First Aid; searched: adenosyltransferase, S-adenosyl, SAM. The enzyme name is from general knowledge and the effect is my inference from the pathway."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Methionine synthase deficiency is a cause of homocystinuria; all forms result in excess homocysteine.",
+          "page": 83
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Vitamin B12 is the cofactor for methionine synthase, which converts homocysteine to methionine.",
+          "page": 67,
+          "note": "the text states the cofactor; the reaction from homocysteine to methionine is carried by the figure on this page"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Methionine is not increased in methionine synthase deficiency and the disorder is not expected to respond to pyridoxine.",
+          "page": 83,
+          "note": "Inference from the pathway figure and from the listed treatment of this form (increased dietary methionine) on this page; the page does not give the methionine concentration."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Methylenetetrahydrofolate reductase deficiency is a cause of homocystinuria, treated with increased folate; all forms result in excess homocysteine.",
+          "page": 83
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Remethylation of homocysteine to methionine requires methyl folate and vitamin B12.",
+          "page": 83,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The reductase supplies the methyl folate for remethylation, so methionine is not increased in its deficiency.",
+          "page": null,
+          "note": "not found in First Aid as a stated fact; searched: MTHFR, methylenetetrahydrofolate, methyl folate. Inference from the enzyme's name and the figure on First Aid 2026 p. 83."
+        }
+      ]
+    },
+    {
+      "id": "q222",
+      "questionHash": "d9e8724b68097fcb905420a78a730bf05c30be231a04100495168e1ce8b1f39f",
+      "parts": {
+        "point": "Fever every 48 hours with stippled erythrocytes on smear indicates Plasmodium vivax or Plasmodium ovale, species that leave a dormant form in the liver. Chloroquine alone does not clear this form, so the illness can return months later without new exposure.",
+        "right": "Plasmodium vivax and Plasmodium ovale produce a 48-hour fever cycle and stippling within infected erythrocytes, as in this patient, and both form hypnozoites that lie dormant in the liver. Chloroquine acts on the parasites in blood by blocking the conversion of heme to hemozoin, which explains why her symptoms resolved, but it leaves the liver forms in place. Primaquine must be added to target the hypnozoites; she received chloroquine alone, and the dormant forms later reactivated.",
+        "wrong": {
+          "A": "Antigenic variation of surface proteins is how Trypanosoma brucei produces recurring fever. This patient's 48-hour fever cycle and stippled erythrocytes indicate Plasmodium vivax or Plasmodium ovale, and a recurrence four months after chloroquine alone, without new travel, is explained by the dormant liver form of these species.",
+          "B": "Occlusion of capillaries by parasitized erythrocytes is a feature of Plasmodium falciparum and accounts for cerebral malaria and injury to the kidneys and lungs. It explains organ damage during an infection, not a return of symptoms months after treatment, and this patient's 48-hour cycle and stippled erythrocytes indicate Plasmodium vivax or Plasmodium ovale.",
+          "C": "Chloroquine resistance comes from a transporter that pumps the drug out of the parasite, which is the reason the drug is not relied on for Plasmodium falciparum. Parasites that pump chloroquine out would be expected to respond poorly or to return within weeks; this patient recovered fully and relapsed four months later, the timing of reactivated liver forms.",
+          "D": "Gametocytes are the sexual forms of the parasite that are taken up by the mosquito; they do not reseed the blood with the forms that cause fever. The dormant stage responsible for late recurrence of Plasmodium vivax or Plasmodium ovale infection is the hypnozoite, which resides in the liver, not the spleen."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "P vivax and P ovale have a 48-hour (tertian) fever cycle, Schüffner stippling in erythrocytes, and a dormant liver form (hypnozoite).",
+          "page": 154
+        },
+        {
+          "part": "point",
+          "statement": "Chloroquine alone does not clear the hypnozoite; primaquine is added to target it.",
+          "page": 154,
+          "note": "the page says to add primaquine to target hypnozoites; that chloroquine does not act on them is the implication, not a separate sentence"
+        },
+        {
+          "part": "right",
+          "statement": "P vivax/ovale: 48-hour fever cycle, stippling within erythrocytes, hypnozoites dormant in the liver; add primaquine to target hypnozoites.",
+          "page": 154
+        },
+        {
+          "part": "right",
+          "statement": "Chloroquine blocks detoxification of heme into hemozoin; heme accumulates and is toxic to plasmodia.",
+          "page": 195
+        },
+        {
+          "part": "right",
+          "statement": "Chloroquine acts on blood-stage parasites and does not eliminate liver hypnozoites.",
+          "page": null,
+          "note": "not stated in so many words in First Aid; searched: chloroquine, hypnozoite, blood schizonticide. Implied by First Aid 2026 p. 154 (add primaquine to target hypnozoites) and by the mechanism on First Aid 2026 p. 195 (heme detoxification)."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Trypanosoma brucei causes recurring fever due to antigenic variation.",
+          "page": 153
+        },
+        {
+          "part": "wrong.A",
+          "statement": "P vivax/ovale have a dormant liver form.",
+          "page": 154
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In P falciparum infection parasitized erythrocytes may occlude capillaries in the brain (cerebral malaria), kidneys and lungs.",
+          "page": 154
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A 48-hour cycle with stippling indicates P vivax/ovale.",
+          "page": 154
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Chloroquine resistance in P falciparum is due to a membrane pump that decreases the intracellular concentration of the drug.",
+          "page": 195
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Gametocytes are the sexual forms taken up by the mosquito and do not cause relapse.",
+          "page": null,
+          "note": "not found in First Aid; searched: gametocyte. First Aid 2026 p. 154 mentions gametocytes only as the crescent-shaped forms of P falciparum on smear."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The dormant form of P vivax/ovale (hypnozoite) is in the liver.",
+          "page": 154
+        }
+      ]
+    },
+    {
+      "id": "q113",
+      "questionHash": "138ee40c8bdc0e411242d8caaa7bf86cce2279509e78c8757f2afbbc65b058e4",
+      "parts": {
+        "point": "A confounder is a third variable that is tied to the exposure and independently affects the outcome, so that it makes the two look connected. When a factor that is not a consequence of the exposure accounts for an association, the association disappears within each category of that factor, as it does here among both the smokers and the nonsmokers.",
+        "right": "Smoking is related to the exposure, because people who drink coffee are more likely to smoke, and it is a cause of the outcome, lung cancer. In the unstratified analysis coffee drinking therefore stood in for smoking and appeared to be linked to cancer. Once smokers and nonsmokers are examined separately, smoking no longer differs between coffee drinkers and others within a stratum, and no association remains in either group.",
+        "wrong": {
+          "B": "An effect modifier changes the size of a true association between exposure and outcome, so the association differs from one stratum to another, for example strong in smokers and absent in nonsmokers. Here the association is absent in both strata, which means there was no true effect of coffee to modify.",
+          "C": "An intermediate variable lies on the causal pathway between exposure and outcome, which here would mean that coffee drinking leads to smoking and smoking then leads to cancer. Stratifying by such a variable would also remove the association, so the stratified result alone does not separate the two. What separates them is the direction of cause: people do not take up smoking because they drink coffee. Smoking is a separate habit that tends to accompany coffee drinking and causes lung cancer on its own, and a factor that is off the causal pathway but related to both exposure and outcome is a confounder.",
+          "D": "Random error is chance variation that reduces the precision of a measurement. It is not a role played by a measured variable such as smoking, and an association that is present in the whole group and disappears in both strata when one specific factor is controlled is explained by that factor, not by chance."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A confounder is related to both exposure and outcome and distorts the effect on the outcome; no association remains after stratification.",
+          "page": 264
+        },
+        {
+          "part": "right",
+          "statement": "Coffee drinkers tend to smoke more, and smoking is the true cause of the lung cancer in the coffee and lung cancer example.",
+          "page": 264
+        },
+        {
+          "part": "right",
+          "statement": "With confounding, the association disappears in each stratum after stratification.",
+          "page": 264
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In effect modification a true association exists and the exposure leads to different outcomes in subgroups defined by the factor, for example strong in one stratum and weak or absent in the other.",
+          "page": 264
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A confounder is not on the causal pathway between exposure and outcome.",
+          "page": 264
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An intermediate variable (mediator) is one through which the exposure causes the outcome.",
+          "page": null,
+          "note": "not found in First Aid; searched: intermediate, mediator, causal pathway. First Aid 2026 p. 264 says only that a confounder is not on a causal pathway."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Random error reduces precision.",
+          "page": 261
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Stratifying by an intermediate variable would also remove the association, and smoking is not a consequence of drinking coffee.",
+          "page": null,
+          "note": "not stated in First Aid; First Aid 2026 p. 264 says only that a confounder is not on the causal pathway and uses smoking with coffee as its example"
+        }
+      ]
+    }
+  ]
 }
