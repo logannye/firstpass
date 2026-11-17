@@ -150,3 +150,9 @@ back from the live database.
 A sixth batch of 20 was approved at 19:36:16 UTC as read at commit
 `8812910`, merged (#97) and seeded at 19:44 UTC. The manifest holds 120, and
 all 120 were read back from the live database.
+
+A seventh batch of 20, five of them human development, was approved at
+21:24:11 UTC as read at commit `247bffa` and merged (#100) without a seed.
+An eighth was approved at 21:50:41 UTC as read at commit `bb53005` and
+merged (#101); the live bank was then seeded at 21:51 UTC with both. The
+manifest holds 160, and all 160 were read back from the live database.
