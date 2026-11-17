@@ -8666,6 +8666,1509 @@
           "note": "not stated in First Aid; First Aid 2026 p. 264 says only that a confounder is not on the causal pathway and uses smoking with coffee as its example"
         }
       ]
+    },
+    {
+      "id": "q158",
+      "status": "approved",
+      "questionHash": "d84ef48da07d0d1faafb4b9793e7e8eff6f680ad9c0d8473101f642ca6a517a2",
+      "text": "The microscopic appearance of infarcted myocardium follows a timetable, so the interval since coronary occlusion predicts the histology. This patient died 2 days after the onset of an anterior ST-elevation infarction.\n\nWhy A is correct: Between about 1 and 3 days after an infarct, the dead myocardium shows widespread coagulative necrosis, and neutrophils of an acute inflammatory response appear in the tissue around it. This patient's pain began 2 days before death, which places the anterior wall in that interval. Ventricular arrhythmia is a recognized complication in the first days after infarction, and the cells that later clear and repair the area have not yet arrived.\n\nWhy B is not correct: A dense collagenous scar is the end result of healing and is complete only from about 2 weeks to several months after an infarct. This infarct was 2 days old, far too recent for scar to have formed.\n\nWhy C is not correct: Granulation tissue with new capillaries grows in from the margins of an infarct between about 3 and 14 days, after macrophages have arrived. At 2 days the tissue is still in the stage of necrosis with acute inflammation.\n\nWhy D is not correct: Macrophages that clear necrotic debris characterize the period from about 3 to 14 days after an infarct. At 2 days the inflammatory cells present are neutrophils, which precede the macrophages.\n\nWhy E is not correct: Light microscopy already shows changes during the first day after an infarct, beginning with wavy fibers and then early coagulative necrosis. By 2 days the necrosis is extensive, so the myocardium would not appear unremarkable.",
+      "parts": {
+        "point": "The microscopic appearance of infarcted myocardium follows a timetable, so the interval since coronary occlusion predicts the histology. This patient died 2 days after the onset of an anterior ST-elevation infarction.",
+        "right": "Between about 1 and 3 days after an infarct, the dead myocardium shows widespread coagulative necrosis, and neutrophils of an acute inflammatory response appear in the tissue around it. This patient's pain began 2 days before death, which places the anterior wall in that interval. Ventricular arrhythmia is a recognized complication in the first days after infarction, and the cells that later clear and repair the area have not yet arrived.",
+        "wrong": {
+          "B": "A dense collagenous scar is the end result of healing and is complete only from about 2 weeks to several months after an infarct. This infarct was 2 days old, far too recent for scar to have formed.",
+          "C": "Granulation tissue with new capillaries grows in from the margins of an infarct between about 3 and 14 days, after macrophages have arrived. At 2 days the tissue is still in the stage of necrosis with acute inflammation.",
+          "D": "Macrophages that clear necrotic debris characterize the period from about 3 to 14 days after an infarct. At 2 days the inflammatory cells present are neutrophils, which precede the macrophages.",
+          "E": "Light microscopy already shows changes during the first day after an infarct, beginning with wavy fibers and then early coagulative necrosis. By 2 days the necrosis is extensive, so the myocardium would not appear unremarkable."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Light-microscopic findings in a myocardial infarct change in a set sequence with time since onset.",
+          "page": 308
+        },
+        {
+          "part": "right",
+          "statement": "At 1 to 3 days an infarct shows extensive coagulative necrosis, and the tissue surrounding it shows acute inflammation with neutrophils.",
+          "page": 308
+        },
+        {
+          "part": "right",
+          "statement": "Ventricular arrhythmia is a complication in the first days after infarction.",
+          "page": 308,
+          "note": "First Aid 2026 p. 308 lists ventricular arrhythmia in the 0 to 24 hour row and arrhythmias again in the late row, not in the 1 to 3 day row; for day 2 this rests on general knowledge"
+        },
+        {
+          "part": "right",
+          "statement": "Macrophages and granulation tissue appear later, at 3 to 14 days.",
+          "page": 308
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A contracted scar is complete from 2 weeks to several months after infarction.",
+          "page": 308
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Granulation tissue appears at the margins at 3 to 14 days, after macrophages.",
+          "page": 308
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Granulation tissue contains new capillaries.",
+          "page": null,
+          "note": "applies the stem only (restates the option's wording)"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Macrophages characterize the 3 to 14 day period; neutrophils are the inflammatory cells at 1 to 3 days.",
+          "page": 308
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Wavy fibers are seen at 0 to 4 hours and early coagulative necrosis at 4 to 24 hours; necrosis is extensive at 1 to 3 days.",
+          "page": 308
+        }
+      ]
+    },
+    {
+      "id": "q248",
+      "status": "approved",
+      "questionHash": "0642665febe012903cc32cb04f6ad986a71a1ac584611869876d38e5b098f1a5",
+      "text": "Golden-brown granules that stain with Prussian blue are hemosiderin, an iron-containing pigment. In a man with long-standing left heart failure, orthopnea and rust-tinged sputum, the iron in his alveolar macrophages came from red blood cells that escaped into the air spaces of congested lungs.\n\nWhy B is correct: Left heart failure raises pulmonary venous pressure, and the congested lung vessels leak into the alveoli. Erythrocytes that escape are taken up by alveolar macrophages, and the iron of their hemoglobin is left behind in the cell as hemosiderin. The Prussian blue stain identifies that iron, and the rust-tinged sputum during the months before death is the same blood reaching the airways. Extravasated erythrocytes are therefore the source of the pigment.\n\nWhy A is not correct: Bile pigment is bilirubin, a yellow-brown product of heme breakdown that the liver conjugates and excretes in bile. The granules here stain with Prussian blue, which marks iron, so the pigment is hemosiderin and not bilirubin, and the stem describes congested lungs in heart failure and no disorder of bilirubin handling.\n\nWhy C is not correct: Inhaled carbon does collect in alveolar macrophages, as in coal miners or people who breathe polluted city air. Carbon is a black pigment and is not iron, so it would not appear as golden-brown granules that stain with Prussian blue.\n\nWhy D is not correct: Peroxidized membrane lipids are the proposed source of lipofuscin, a yellow-brown pigment that accumulates with normal aging in organs such as the heart and liver, so it is a reasonable pigment to think of at autopsy in a 68-year-old man. The Prussian blue stain identifies iron, which points to hemosiderin rather than a lipid-derived pigment, and the brown, heavy lungs with thickened septa fit long-standing congestion from heart failure.",
+      "parts": {
+        "point": "Golden-brown granules that stain with Prussian blue are hemosiderin, an iron-containing pigment. In a man with long-standing left heart failure, orthopnea and rust-tinged sputum, the iron in his alveolar macrophages came from red blood cells that escaped into the air spaces of congested lungs.",
+        "right": "Left heart failure raises pulmonary venous pressure, and the congested lung vessels leak into the alveoli. Erythrocytes that escape are taken up by alveolar macrophages, and the iron of their hemoglobin is left behind in the cell as hemosiderin. The Prussian blue stain identifies that iron, and the rust-tinged sputum during the months before death is the same blood reaching the airways. Extravasated erythrocytes are therefore the source of the pigment.",
+        "wrong": {
+          "A": "Bile pigment is bilirubin, a yellow-brown product of heme breakdown that the liver conjugates and excretes in bile. The granules here stain with Prussian blue, which marks iron, so the pigment is hemosiderin and not bilirubin, and the stem describes congested lungs in heart failure and no disorder of bilirubin handling.",
+          "C": "Inhaled carbon does collect in alveolar macrophages, as in coal miners or people who breathe polluted city air. Carbon is a black pigment and is not iron, so it would not appear as golden-brown granules that stain with Prussian blue.",
+          "D": "Peroxidized membrane lipids are the proposed source of lipofuscin, a yellow-brown pigment that accumulates with normal aging in organs such as the heart and liver, so it is a reasonable pigment to think of at autopsy in a 68-year-old man. The Prussian blue stain identifies iron, which points to hemosiderin rather than a lipid-derived pigment, and the brown, heavy lungs with thickened septa fit long-standing congestion from heart failure."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hemosiderin is iron and is identified with the Prussian blue stain.",
+          "page": 402
+        },
+        {
+          "part": "point",
+          "statement": "Orthopnea is a feature of left heart failure.",
+          "page": 316
+        },
+        {
+          "part": "right",
+          "statement": "Left heart failure raises pulmonary venous pressure, with distention of pulmonary veins and leakage of fluid, and hemosiderin-laden macrophages are found in the lungs.",
+          "page": 316
+        },
+        {
+          "part": "right",
+          "statement": "Hemosiderin-laden alveolar macrophages may be found in pulmonary edema and alveolar hemorrhage.",
+          "page": 679
+        },
+        {
+          "part": "right",
+          "statement": "Erythrocytes leak from congested pulmonary capillaries, are engulfed by alveolar macrophages, and the iron of their hemoglobin is stored as hemosiderin.",
+          "page": null,
+          "note": "not found in First Aid as a stated mechanism; searched: hemosiderin, heart failure cells, Prussian blue. First Aid 2026 p. 316 and First Aid 2026 p. 679 state only that these macrophages are present; First Aid 2026 p. 349 says hemosiderin is deposited from hemorrhages (in bone)."
+        },
+        {
+          "part": "right",
+          "statement": "Rust-tinged sputum in chronic heart failure reflects blood from congested lungs.",
+          "page": null,
+          "note": "not found in First Aid; searched: rust, sputum, hemosiderin."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bilirubin is a yellow-brown product of heme metabolism that the liver takes up, conjugates and excretes in bile.",
+          "page": 382
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bilirubin contains no iron and does not stain with Prussian blue.",
+          "page": null,
+          "note": "not found in First Aid; searched: bilirubin, Prussian blue. First Aid 2026 p. 402 supports only that Prussian blue identifies hemosiderin (iron)."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Prolonged coal dust exposure produces macrophages laden with carbon; anthracosis is found in urban dwellers exposed to sooty air.",
+          "page": 696
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Carbon pigment is black and does not stain with Prussian blue.",
+          "page": null,
+          "note": "First Aid 2026 p. 696 gives only the name black lung disease; the colour of carbon in tissue and its failure to stain are not stated. Searched: carbon, anthracosis."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Lipofuscin is a yellow-brown pigment of normal aging that may derive from peroxidation of membrane lipids and is found in several organs at autopsy of older adults.",
+          "page": 225
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Lipofuscin does not stain with Prussian blue.",
+          "page": null,
+          "note": "not stated in First Aid; the text argues only from First Aid 2026 p. 402 (Prussian blue identifies iron). Note also that First Aid 2026 p. 225 lists heart, colon, liver, kidney and eye for lipofuscin, not lung."
+        }
+      ]
+    },
+    {
+      "id": "q207",
+      "status": "approved",
+      "questionHash": "d45e030a489b143dfa5379863b08d923f8dbe399ac7c5892324cef74ee6ea112",
+      "text": "The caseating granulomas in this patient's cavitary apical lesion are built from macrophages that have been activated by helper T cells. The signal those T cells use to activate macrophages is interferon-γ.\n\nWhy A is correct: A persistent T-cell response to an organism such as Mycobacterium tuberculosis produces granulomas. Th1 cells release interferon-γ, which makes macrophages far better at destroying organisms they have taken up. The macrophages activated in this way become the epithelioid cells and, by fusing, the multinucleated giant cells seen in this patient's biopsy.\n\nWhy B is not correct: Interleukin-4 pushes helper T cells toward the Th2 type and promotes antibody class switching to IgE. It belongs to a different arm of the response from the Th1-driven granulomas seen in this patient's biopsy.\n\nWhy C is not correct: Interleukin-12 does take part in granuloma formation, but one step earlier: it is released by antigen-presenting cells and makes CD4+ T cells differentiate into Th1 cells. Those Th1 cells then release interferon-γ, which is the signal that acts on the macrophage itself.\n\nWhy D is not correct: Transforming growth factor-β is an anti-inflammatory cytokine that dampens immune responses and is produced by regulatory T cells. It does not activate the macrophages that form this patient's granulomas.\n\nWhy E is not correct: Tumor necrosis factor-α is released by macrophages after they have been activated; it promotes the formation of epithelioid and giant cells and helps keep the granuloma intact. It is a product of the activated macrophage, whereas the signal that activates the macrophage is interferon-γ from Th1 cells.",
+      "parts": {
+        "point": "The caseating granulomas in this patient's cavitary apical lesion are built from macrophages that have been activated by helper T cells. The signal those T cells use to activate macrophages is interferon-γ.",
+        "right": "A persistent T-cell response to an organism such as Mycobacterium tuberculosis produces granulomas. Th1 cells release interferon-γ, which makes macrophages far better at destroying organisms they have taken up. The macrophages activated in this way become the epithelioid cells and, by fusing, the multinucleated giant cells seen in this patient's biopsy.",
+        "wrong": {
+          "B": "Interleukin-4 pushes helper T cells toward the Th2 type and promotes antibody class switching to IgE. It belongs to a different arm of the response from the Th1-driven granulomas seen in this patient's biopsy.",
+          "C": "Interleukin-12 does take part in granuloma formation, but one step earlier: it is released by antigen-presenting cells and makes CD4+ T cells differentiate into Th1 cells. Those Th1 cells then release interferon-γ, which is the signal that acts on the macrophage itself.",
+          "D": "Transforming growth factor-β is an anti-inflammatory cytokine that dampens immune responses and is produced by regulatory T cells. It does not activate the macrophages that form this patient's granulomas.",
+          "E": "Tumor necrosis factor-α is released by macrophages after they have been activated; it promotes the formation of epithelioid and giant cells and helps keep the granuloma intact. It is a product of the activated macrophage, whereas the signal that activates the macrophage is interferon-γ from Th1 cells."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Th1 cells secrete interferon-γ, which activates macrophages in granuloma formation.",
+          "page": 213
+        },
+        {
+          "part": "point",
+          "statement": "Caseating granulomas with central necrosis and giant cells are characteristic of secondary tuberculosis, which favors the lung apices and forms cavitary lesions.",
+          "page": 138
+        },
+        {
+          "part": "right",
+          "statement": "Granulomatous inflammation can be induced by a persistent T-cell response to infections such as tuberculosis.",
+          "page": 213
+        },
+        {
+          "part": "right",
+          "statement": "Interferon-γ from Th1 cells enhances the ability of macrophages to kill microbes they have ingested.",
+          "page": 100
+        },
+        {
+          "part": "right",
+          "statement": "Epithelioid cells are activated macrophages, and multinucleated giant cells form by fusion of activated macrophages.",
+          "page": 213
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Interleukin-4 induces differentiation of T cells into Th2 cells and enhances class switching to IgE.",
+          "page": 106
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Antigen-presenting cells secrete interleukin-12, which makes CD4+ T cells differentiate into Th1 cells; Th1 cells then secrete interferon-γ, which activates macrophages.",
+          "page": 213
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Transforming growth factor-β attenuates the immune response.",
+          "page": 106
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Activated regulatory T cells produce anti-inflammatory cytokines including transforming growth factor-β.",
+          "page": 100
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Activated macrophages increase secretion of cytokines such as tumor necrosis factor, leading to formation of epithelioid macrophages and giant cells.",
+          "page": 213
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tumor necrosis factor-α is secreted by macrophages and maintains granulomas in tuberculosis.",
+          "page": 106
+        }
+      ]
+    },
+    {
+      "id": "q421",
+      "status": "approved",
+      "questionHash": "0ca585d39ee2f9d8cb780d0b283a6a28808ec3d51d6b5ed1dee9b71ac9d3bc85",
+      "text": "Hypertension in early adulthood, slowly failing kidneys, liver cysts, a ruptured cerebral aneurysm, an affected parent and two large kidneys replaced by cysts indicate autosomal dominant polycystic kidney disease. The polycystin proteins altered in this disease sit in the primary cilium of the tubular epithelial cell.\n\nWhy D is correct: The photograph shows both kidneys enlarged and studded with cysts of many sizes, and the mother's kidney failure fits dominant inheritance. This disease results from a mutation in PKD1 or PKD2, the genes for the polycystin proteins. Polycystins are found in the primary cilium, a nonmotile projection that senses signals and helps regulate cell growth; when the cilium does not work properly, tubular cells form cysts.\n\nWhy A is not correct: Lysosomes contain the digestive enzymes of the cell, and inherited lysosomal defects cause storage diseases in which undigested material builds up inside cells. This patient's disease is one of cyst formation in both kidneys and the liver with a cerebral aneurysm, which points to a defect of the primary cilium.\n\nWhy B is not correct: Mitochondrial disorders impair oxidative phosphorylation and mainly injure tissues with high energy needs, such as the central nervous system and skeletal muscle. Bilateral cystic kidneys with liver cysts and an affected mother indicate polycystic kidney disease, whose proteins belong to the primary cilium.\n\nWhy C is not correct: Peroxisomes break down very-long-chain and branched-chain fatty acids, and peroxisomal disorders lead to accumulation of these fatty acids with neurologic disease. They do not explain enlarged cystic kidneys, liver cysts and a cerebral aneurysm in a man whose mother needed dialysis.\n\nWhy E is not correct: Proteasomes degrade proteins that have been tagged with ubiquitin, and faults in this system have been linked to neurodegenerative disease. The protein altered in this patient's cystic kidney disease is a component of the primary cilium, not of the protein-degradation machinery.",
+      "parts": {
+        "point": "Hypertension in early adulthood, slowly failing kidneys, liver cysts, a ruptured cerebral aneurysm, an affected parent and two large kidneys replaced by cysts indicate autosomal dominant polycystic kidney disease. The polycystin proteins altered in this disease sit in the primary cilium of the tubular epithelial cell.",
+        "right": "The photograph shows both kidneys enlarged and studded with cysts of many sizes, and the mother's kidney failure fits dominant inheritance. This disease results from a mutation in PKD1 or PKD2, the genes for the polycystin proteins. Polycystins are found in the primary cilium, a nonmotile projection that senses signals and helps regulate cell growth; when the cilium does not work properly, tubular cells form cysts.",
+        "wrong": {
+          "A": "Lysosomes contain the digestive enzymes of the cell, and inherited lysosomal defects cause storage diseases in which undigested material builds up inside cells. This patient's disease is one of cyst formation in both kidneys and the liver with a cerebral aneurysm, which points to a defect of the primary cilium.",
+          "B": "Mitochondrial disorders impair oxidative phosphorylation and mainly injure tissues with high energy needs, such as the central nervous system and skeletal muscle. Bilateral cystic kidneys with liver cysts and an affected mother indicate polycystic kidney disease, whose proteins belong to the primary cilium.",
+          "C": "Peroxisomes break down very-long-chain and branched-chain fatty acids, and peroxisomal disorders lead to accumulation of these fatty acids with neurologic disease. They do not explain enlarged cystic kidneys, liver cysts and a cerebral aneurysm in a man whose mother needed dialysis.",
+          "E": "Proteasomes degrade proteins that have been tagged with ubiquitin, and faults in this system have been linked to neurodegenerative disease. The protein altered in this patient's cystic kidney disease is a component of the primary cilium, not of the protein-degradation machinery."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Autosomal dominant polycystic kidney disease causes bilateral enlarged kidneys with numerous cysts, hypertension and progressive renal failure, and is associated with berry aneurysms and benign hepatic cysts.",
+          "page": 622
+        },
+        {
+          "part": "point",
+          "statement": "Autosomal dominant polycystic kidney disease is inherited in an autosomal dominant pattern.",
+          "page": 58
+        },
+        {
+          "part": "point",
+          "statement": "Berry (saccular) aneurysms of the circle of Willis are associated with autosomal dominant polycystic kidney disease.",
+          "page": 530
+        },
+        {
+          "part": "right",
+          "statement": "The disease is caused by mutation in PKD1 or PKD2, genes that encode polycystin protein.",
+          "page": 622
+        },
+        {
+          "part": "right",
+          "statement": "Primary (nonmotile) cilia act as signal sensors with a role in control of cell growth, and their dysgenesis may lead to polycystic kidney disease.",
+          "page": 47
+        },
+        {
+          "part": "right",
+          "statement": "The polycystin proteins are located in the primary cilium of renal tubular epithelial cells.",
+          "page": null,
+          "note": "not found in First Aid as a statement of location; First Aid 2026 p. 47 links primary cilia to polycystic kidney disease and First Aid 2026 p. 622 names polycystin, but neither says where polycystin sits; searched: polycystin, primary cilia, ciliopathy"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Lysosomes hold digestive enzymes; in I-cell disease, a lysosomal storage disorder, lysosomes lack these enzymes and cellular debris accumulates.",
+          "page": 45
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Mitochondrial diseases arise from failure of oxidative phosphorylation and preferentially affect tissues with high energy requirements such as the CNS and skeletal muscle.",
+          "page": 60
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Peroxisomes oxidize very-long-chain and branched-chain fatty acids; peroxisomal disorders cause buildup of these fatty acids with neurologic findings.",
+          "page": 46
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The proteasome degrades polyubiquitin-tagged proteins, and defects of the ubiquitin-proteasome system are implicated in neurodegenerative diseases.",
+          "page": 46
+        }
+      ]
+    },
+    {
+      "id": "q624",
+      "status": "approved",
+      "questionHash": "21a9f968239e6238ae05b3d3260740bb61034ac76964684d0455f74e4252dc07",
+      "text": "A drug added to heart failure therapy to lower the risk of death, followed by tender breasts in a man, points to spironolactone. Its blockade of the mineralocorticoid receptor reduces potassium secretion by the kidney, and this patient now has a serum potassium concentration of 6.6 mEq/L with peaked T waves and muscle weakness.\n\nWhy C is correct: Aldosterone acts through the mineralocorticoid receptor on principal cells of the collecting tubule to increase sodium reabsorption, which makes the lumen negative and drives potassium secretion. Spironolactone competes with aldosterone at that receptor, so less potassium is secreted and it accumulates in the blood. In this patient the effect is added to lisinopril, which also can cause hyperkalemia, and to the potassium he has taken in freely with the salt substitute for 2 weeks. Peaked T waves and muscle weakness are expected findings of a high serum potassium concentration.\n\nWhy A is not correct: Blockade of androgen receptors is a real action of spironolactone and explains this patient's tender breasts, because breast tissue in men enlarges when estrogen activity outweighs androgen activity. It does not explain the potassium concentration: potassium secretion in the collecting tubule is governed by aldosterone acting on the mineralocorticoid receptor, not by androgens.\n\nWhy B is not correct: Blockade of luminal epithelial sodium channels is how amiloride and triamterene act, and it also can raise the serum potassium concentration. Those drugs are not the mineralocorticoid receptor blockers that lower mortality in heart failure with reduced ejection fraction, and the endocrine effects such as breast changes belong to spironolactone, which acts at the receptor and not at the channel.\n\nWhy D is not correct: Inhibition of Na⁺–Cl⁻ cotransport in the early distal tubule is the action of thiazide diuretics. Thiazides tend to lower the serum potassium concentration, they are used in heart failure mainly to relieve symptoms, and breast changes are not among their adverse effects.\n\nWhy E is not correct: Inhibition of Na⁺–K⁺–2Cl⁻ cotransport in the thick ascending limb is the action of furosemide, which this patient was already taking and which is not the drug added 2 months ago. Loop diuretics tend to cause hypokalemia, the opposite of this patient's finding.",
+      "parts": {
+        "point": "A drug added to heart failure therapy to lower the risk of death, followed by tender breasts in a man, points to spironolactone. Its blockade of the mineralocorticoid receptor reduces potassium secretion by the kidney, and this patient now has a serum potassium concentration of 6.6 mEq/L with peaked T waves and muscle weakness.",
+        "right": "Aldosterone acts through the mineralocorticoid receptor on principal cells of the collecting tubule to increase sodium reabsorption, which makes the lumen negative and drives potassium secretion. Spironolactone competes with aldosterone at that receptor, so less potassium is secreted and it accumulates in the blood. In this patient the effect is added to lisinopril, which also can cause hyperkalemia, and to the potassium he has taken in freely with the salt substitute for 2 weeks. Peaked T waves and muscle weakness are expected findings of a high serum potassium concentration.",
+        "wrong": {
+          "A": "Blockade of androgen receptors is a real action of spironolactone and explains this patient's tender breasts, because breast tissue in men enlarges when estrogen activity outweighs androgen activity. It does not explain the potassium concentration: potassium secretion in the collecting tubule is governed by aldosterone acting on the mineralocorticoid receptor, not by androgens.",
+          "B": "Blockade of luminal epithelial sodium channels is how amiloride and triamterene act, and it also can raise the serum potassium concentration. Those drugs are not the mineralocorticoid receptor blockers that lower mortality in heart failure with reduced ejection fraction, and the endocrine effects such as breast changes belong to spironolactone, which acts at the receptor and not at the channel.",
+          "D": "Inhibition of Na⁺–Cl⁻ cotransport in the early distal tubule is the action of thiazide diuretics. Thiazides tend to lower the serum potassium concentration, they are used in heart failure mainly to relieve symptoms, and breast changes are not among their adverse effects.",
+          "E": "Inhibition of Na⁺–K⁺–2Cl⁻ cotransport in the thick ascending limb is the action of furosemide, which this patient was already taking and which is not the drug added 2 months ago. Loop diuretics tend to cause hypokalemia, the opposite of this patient's finding."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Aldosterone receptor antagonists decrease mortality in heart failure with reduced ejection fraction.",
+          "page": 316
+        },
+        {
+          "part": "point",
+          "statement": "Spironolactone has endocrine adverse effects such as gynecomastia.",
+          "page": 627,
+          "note": "The book names gynecomastia; breast tenderness as such is not named. The stem says tender, not enlarged."
+        },
+        {
+          "part": "point",
+          "statement": "High serum potassium causes peaked T waves and muscle weakness.",
+          "page": 609
+        },
+        {
+          "part": "right",
+          "statement": "Aldosterone acts on the mineralocorticoid receptor in principal cells, increasing epithelial sodium channel activity, which produces lumen negativity and potassium secretion.",
+          "page": 603
+        },
+        {
+          "part": "right",
+          "statement": "Spironolactone is a competitive aldosterone receptor antagonist in the cortical collecting tubule and causes hyperkalemia.",
+          "page": 627
+        },
+        {
+          "part": "right",
+          "statement": "ACE inhibitors such as lisinopril can cause hyperkalemia.",
+          "page": 628
+        },
+        {
+          "part": "right",
+          "statement": "Salt substitutes contain potassium (potassium chloride).",
+          "page": null,
+          "note": "not found in First Aid; searched: salt substitute, potassium chloride, KCl. The only hits for potassium chloride concern pill esophagitis and are unrelated. The text says only 'the potassium he has taken in with the salt substitute'."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Spironolactone blocks androgen receptors.",
+          "page": 676
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Gynecomastia results from increased estrogen relative to androgen activity; spironolactone is a listed cause.",
+          "page": 667
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Collecting tubule potassium secretion is regulated by aldosterone through the mineralocorticoid receptor.",
+          "page": 603
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Amiloride and triamterene block sodium channels in the collecting tubule; potassium-sparing diuretics cause hyperkalemia; endocrine effects are attributed to spironolactone.",
+          "page": 627
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The mortality benefit in heart failure with reduced ejection fraction is stated for aldosterone receptor antagonists.",
+          "page": 316,
+          "note": "The page does not say that amiloride or triamterene lack a mortality benefit; it simply does not list them among the drugs that lower mortality."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Thiazides inhibit NaCl reabsorption in the early distal convoluted tubule and cause hypokalemia.",
+          "page": 627
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Loop and thiazide diuretics are used mainly for symptomatic relief in heart failure.",
+          "page": 316
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Thiazides do not cause breast tenderness.",
+          "page": 627,
+          "note": "Supported only by absence: the thiazide adverse effects listed on this page do not include gynecomastia or other breast effects."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Furosemide is a loop diuretic that inhibits the Na+/K+/2Cl- cotransporter of the thick ascending limb and causes hypokalemia.",
+          "page": 626
+        }
+      ]
+    },
+    {
+      "id": "q116",
+      "status": "approved",
+      "questionHash": "c71da14f21148f1223e1ed3a4b0d68bc04ede7fc8704d4048b59939eda898d98",
+      "text": "A medical error is disclosed to the patient whether or not it caused harm. This patient received twice the intended anticoagulant dose, has had no bleeding, and does not know.\n\nWhy A is correct: The duty to tell a patient about an error does not depend on its outcome, so the absence of bleeding and the unchanged hemoglobin concentration do not remove it. The physician should tell this patient directly what happened and apologize for it.\n\nWhy B is not correct: Documenting the error without informing the patient records it in the chart but leaves the patient unaware of something that happened in his own care. An error should be disclosed to the patient, and a chart entry does not do that.\n\nWhy C is not correct: Informing the patient only if bleeding occurs makes disclosure depend on harm. An error is disclosed whether or not it has caused harm, so the lack of bleeding so far is not a reason to wait.\n\nWhy D is not correct: Informing the patient's family instead of the patient gives his medical information to relatives without his permission and still leaves him uninformed. Disclosure is owed to the patient, and the stem describes a man who feels well, with nothing to suggest he cannot be told himself.\n\nWhy E is not correct: Risk management can be told about the error, but that does not replace or delay telling the patient. Whether to tell him is not an open question, since errors are disclosed regardless of outcome.",
+      "parts": {
+        "point": "A medical error is disclosed to the patient whether or not it caused harm. This patient received twice the intended anticoagulant dose, has had no bleeding, and does not know.",
+        "right": "The duty to tell a patient about an error does not depend on its outcome, so the absence of bleeding and the unchanged hemoglobin concentration do not remove it. The physician should tell this patient directly what happened and apologize for it.",
+        "wrong": {
+          "B": "Documenting the error without informing the patient records it in the chart but leaves the patient unaware of something that happened in his own care. An error should be disclosed to the patient, and a chart entry does not do that.",
+          "C": "Informing the patient only if bleeding occurs makes disclosure depend on harm. An error is disclosed whether or not it has caused harm, so the lack of bleeding so far is not a reason to wait.",
+          "D": "Informing the patient's family instead of the patient gives his medical information to relatives without his permission and still leaves him uninformed. Disclosure is owed to the patient, and the stem describes a man who feels well, with nothing to suggest he cannot be told himself.",
+          "E": "Risk management can be told about the error, but that does not replace or delay telling the patient. Whether to tell him is not an open question, since errors are disclosed regardless of outcome."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Medical errors should be disclosed to patients regardless of the immediate outcome, harmful or not.",
+          "page": 278
+        },
+        {
+          "part": "right",
+          "statement": "Medical errors should be disclosed to patients independent of outcome.",
+          "page": 278
+        },
+        {
+          "part": "right",
+          "statement": "An apology is part of how a physician responds to a patient after something has gone wrong.",
+          "page": 271,
+          "note": "First Aid 2026 p. 271 lists apology as an element of rapport, not specifically for errors"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Medical errors should be disclosed to patients.",
+          "page": 278
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Disclosure of an error is independent of whether harm occurred.",
+          "page": 278
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A patient's issues should not be discussed with relatives without the patient's permission.",
+          "page": 274
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Errors are disclosed to the patient.",
+          "page": 278
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Errors are disclosed regardless of outcome.",
+          "page": 278
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Telling risk management does not replace or delay telling the patient.",
+          "page": null,
+          "note": "not stated in First Aid; First Aid 2026 p. 278 says only that errors are disclosed to patients"
+        }
+      ]
+    },
+    {
+      "id": "q348",
+      "status": "approved",
+      "questionHash": "13aed37df7cd9c9fd9cc2e33f134b23f6eecf013be8d628eb2ae93cf515437ea",
+      "text": "A compressible mass of dilated veins above the left testis that enlarges with the Valsalva maneuver and disappears when the patient lies down is a varicocele. The left testicular vein empties into the left renal vein, so pressure in that vein passes straight back to the veins around the testis.\n\nWhy D is correct: A varicocele is dilation of the veins of the pampiniform plexus caused by increased venous pressure. On the left, the testicular vein ends in the left renal vein, which it joins at a right angle; this arrangement makes venous pressure higher on the left than on the right, and it is why varicoceles are most often left-sided, as in this patient. Anything that raises pressure in the left renal vein, such as its compression between the superior mesenteric artery and the aorta, can therefore produce a left-sided varicocele.\n\nWhy A is not correct: The inferior vena cava receives the right testicular vein directly, but blood from the left testis reaches it only after passing through the left renal vein. Obstruction of the inferior vena cava is a consideration when a varicocele is on the right, and this patient's right side shows no abnormalities.\n\nWhy B is not correct: The left common iliac vein carries blood from the left internal iliac vein toward the inferior vena cava. The left testicular vein does not join it; it runs up to the left renal vein, so pressure in the common iliac vein is not passed directly to the veins above the testis.\n\nWhy C is not correct: The left internal iliac vein drains pelvic structures; for example, blood from the inferior rectal vein reaches it through the internal pudendal vein. The testis drains instead through the testicular vein to the left renal vein, so the dilated vessels in this patient are not in the internal iliac territory.\n\nWhy E is not correct: The superior mesenteric vein belongs to the portal venous system, not the systemic veins that the testicular vein joins. The left testicular vein ends in the left renal vein, so pressure in the superior mesenteric vein is not transmitted to it.",
+      "parts": {
+        "point": "A compressible mass of dilated veins above the left testis that enlarges with the Valsalva maneuver and disappears when the patient lies down is a varicocele. The left testicular vein empties into the left renal vein, so pressure in that vein passes straight back to the veins around the testis.",
+        "right": "A varicocele is dilation of the veins of the pampiniform plexus caused by increased venous pressure. On the left, the testicular vein ends in the left renal vein, which it joins at a right angle; this arrangement makes venous pressure higher on the left than on the right, and it is why varicoceles are most often left-sided, as in this patient. Anything that raises pressure in the left renal vein, such as its compression between the superior mesenteric artery and the aorta, can therefore produce a left-sided varicocele.",
+        "wrong": {
+          "A": "The inferior vena cava receives the right testicular vein directly, but blood from the left testis reaches it only after passing through the left renal vein. Obstruction of the inferior vena cava is a consideration when a varicocele is on the right, and this patient's right side shows no abnormalities.",
+          "B": "The left common iliac vein carries blood from the left internal iliac vein toward the inferior vena cava. The left testicular vein does not join it; it runs up to the left renal vein, so pressure in the common iliac vein is not passed directly to the veins above the testis.",
+          "C": "The left internal iliac vein drains pelvic structures; for example, blood from the inferior rectal vein reaches it through the internal pudendal vein. The testis drains instead through the testicular vein to the left renal vein, so the dilated vessels in this patient are not in the internal iliac territory.",
+          "E": "The superior mesenteric vein belongs to the portal venous system, not the systemic veins that the testicular vein joins. The left testicular vein ends in the left renal vein, so pressure in the superior mesenteric vein is not transmitted to it."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A varicocele is distension of scrotal veins found on standing examination and augmented by the Valsalva maneuver.",
+          "page": 669
+        },
+        {
+          "part": "point",
+          "statement": "The left gonadal vein drains into the left renal vein.",
+          "page": 642
+        },
+        {
+          "part": "right",
+          "statement": "A varicocele is dilated veins of the pampiniform plexus due to increased venous pressure, most often on the left.",
+          "page": 669
+        },
+        {
+          "part": "right",
+          "statement": "The left testicular vein enters the left renal vein at a 90-degree angle, so left venous pressure exceeds right and varicocele is more common on the left.",
+          "page": 642
+        },
+        {
+          "part": "right",
+          "statement": "Compression of the left renal vein between the superior mesenteric artery and the aorta may cause a left-sided varicocele.",
+          "page": 370
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The right gonadal vein drains directly into the inferior vena cava; the left gonadal vein drains to the left renal vein and then to the inferior vena cava.",
+          "page": 642
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A right-sided varicocele may indicate obstruction of the inferior vena cava.",
+          "page": 669
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The internal iliac vein drains into the common iliac vein, which drains into the inferior vena cava.",
+          "page": 373
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The left testicular vein drains to the left renal vein (not to an iliac vein).",
+          "page": 642
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The inferior rectal vein drains to the internal pudendal vein and then to the internal iliac vein.",
+          "page": 373
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The left testis drains through the left gonadal vein to the left renal vein.",
+          "page": 642
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The superior mesenteric vein is part of the portal venous system.",
+          "page": 372,
+          "note": "carried by the figure on this page; that the portal system carries intestinal blood to the liver is not stated in words there"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The left gonadal vein drains into the left renal vein and then the inferior vena cava (systemic veins).",
+          "page": 642,
+          "note": "the drainage route is stated; that these are systemic veins is an inference from it"
+        }
+      ]
+    },
+    {
+      "id": "q435",
+      "status": "approved",
+      "questionHash": "5cd1ef53d691aa1507c6e1390ea2a3fcbfd1ca60a220cbf5654a21c8dcfaca8a",
+      "text": "A thin, gray, malodorous discharge without signs of inflammation, a vaginal pH above 4.5, and epithelial cells coated with bacteria on wet mount indicate bacterial vaginosis.\n\nWhy A is correct: The photomicrograph shows squamous epithelial cells whose surfaces are stippled with small adherent organisms; these are clue cells, vaginal epithelial cells covered with bacteria such as Gardnerella vaginalis. Bacterial vaginosis reflects a fall in lactobacilli with overgrowth of anaerobic bacteria, which produces a thin discharge with a fishy odor and raises the pH above 4.5. It is not an inflammatory condition, which fits the absence of itching and of erythema of the vaginal mucosa and cervix in this patient.\n\nWhy B is not correct: Candidal vulvovaginitis causes inflammation and a thick, white, clumped discharge, the wet mount shows pseudohyphae, and the vaginal pH stays in the normal range. This patient has a thin gray discharge, no erythema, a pH of 5.5 and bacteria-coated epithelial cells.\n\nWhy C is not correct: Chlamydia trachomatis can cause cervicitis, but cervicitis does not produce bacteria-coated epithelial cells, a fishy odor or a thin gray discharge. Those findings with a pH of 5.5 identify bacterial vaginosis as the cause of her discharge.\n\nWhy D is not correct: Gonorrhea can cause cervicitis and typically produces a thick discharge of pus. This patient's discharge is thin and gray, and the wet mount shows clue cells, which are the finding of bacterial vaginosis.\n\nWhy E is not correct: Trichomoniasis also raises the vaginal pH above 4.5 and produces a discharge with a bad odor, but the discharge is bubbly and greenish yellow, the mucosa is irritated and itchy, and the wet mount shows swimming flagellated protozoa. This patient has no itching or erythema, and the wet mount shows bacteria-coated epithelial cells.",
+      "parts": {
+        "point": "A thin, gray, malodorous discharge without signs of inflammation, a vaginal pH above 4.5, and epithelial cells coated with bacteria on wet mount indicate bacterial vaginosis.",
+        "right": "The photomicrograph shows squamous epithelial cells whose surfaces are stippled with small adherent organisms; these are clue cells, vaginal epithelial cells covered with bacteria such as Gardnerella vaginalis. Bacterial vaginosis reflects a fall in lactobacilli with overgrowth of anaerobic bacteria, which produces a thin discharge with a fishy odor and raises the pH above 4.5. It is not an inflammatory condition, which fits the absence of itching and of erythema of the vaginal mucosa and cervix in this patient.",
+        "wrong": {
+          "B": "Candidal vulvovaginitis causes inflammation and a thick, white, clumped discharge, the wet mount shows pseudohyphae, and the vaginal pH stays in the normal range. This patient has a thin gray discharge, no erythema, a pH of 5.5 and bacteria-coated epithelial cells.",
+          "C": "Chlamydia trachomatis can cause cervicitis, but cervicitis does not produce bacteria-coated epithelial cells, a fishy odor or a thin gray discharge. Those findings with a pH of 5.5 identify bacterial vaginosis as the cause of her discharge.",
+          "D": "Gonorrhea can cause cervicitis and typically produces a thick discharge of pus. This patient's discharge is thin and gray, and the wet mount shows clue cells, which are the finding of bacterial vaginosis.",
+          "E": "Trichomoniasis also raises the vaginal pH above 4.5 and produces a discharge with a bad odor, but the discharge is bubbly and greenish yellow, the mucosa is irritated and itchy, and the wet mount shows swimming flagellated protozoa. This patient has no itching or erythema, and the wet mount shows bacteria-coated epithelial cells."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bacterial vaginosis: no inflammation, thin discharge with fishy odor, clue cells, pH above 4.5.",
+          "page": 178
+        },
+        {
+          "part": "point",
+          "statement": "The discharge of bacterial vaginosis is described as gray.",
+          "page": 147
+        },
+        {
+          "part": "right",
+          "statement": "Clue cells are vaginal epithelial cells covered with Gardnerella and have a stippled appearance.",
+          "page": 147
+        },
+        {
+          "part": "right",
+          "statement": "Bacterial vaginosis involves decreased lactobacilli with overgrowth of anaerobic bacteria; vaginal pH is above 4.5; discharge has a fishy smell and the condition is nonpainful.",
+          "page": 147
+        },
+        {
+          "part": "right",
+          "statement": "Bacterial vaginosis is not associated with inflammation.",
+          "page": 178
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Candida vulvovaginitis: inflammation, thick white discharge, pseudohyphae, normal pH (4.0-4.5).",
+          "page": 178
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Chlamydia trachomatis causes cervicitis.",
+          "page": 179
+        },
+        {
+          "part": "wrong.C",
+          "statement": "That an erythematous cervix would be expected in chlamydial cervicitis.",
+          "page": null,
+          "note": "not found in First Aid; First Aid 2026 p. 179 lists cervicitis for chlamydia without describing the cervix or the discharge; searched: cervicitis, Chlamydia. The entry rests on the positive findings of bacterial vaginosis"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Gonorrhea causes cervicitis and a creamy purulent discharge.",
+          "page": 179
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Trichomonas vaginitis: inflammation, frothy yellow-green foul-smelling discharge, motile pear-shaped trichomonads, pH above 4.5.",
+          "page": 178
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Trichomonas vaginitis causes itching and burning.",
+          "page": 155
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "status": "approved",
+      "questionHash": "5ce24eeefd0d5883004203bbb9002529017f6346cf578d347cf4005e537b6920",
+      "text": "Metformin lowers blood glucose in large part by reducing glucose production in the liver. This patient's hemoglobin A1c fell from 8.4% to 7.1% on metformin alone, with no hypoglycemia and no change in weight.\n\nWhy A is correct: Inside the hepatocyte metformin raises AMP-activated protein kinase activity and blocks the mitochondrial form of glycerol-3-phosphate dehydrogenase, and both changes slow gluconeogenesis. It also improves the sensitivity of peripheral tissues to insulin, so glucose uptake rises without any increase in insulin release. A fall in hemoglobin A1c without hypoglycemia, as in this patient, fits a drug that works this way and does not push insulin secretion.\n\nWhy B is not correct: Decreased pancreatic glucagon secretion is an effect of GLP-1 receptor analogs, DPP-4 inhibitors, and amylin analogs. Metformin blunts the action of glucagon on the liver but does not act on the pancreas to reduce its release.\n\nWhy C is not correct: Increased pancreatic insulin secretion is the mechanism of sulfonylureas and meglitinides, which close potassium channels in the β cell and can cause hypoglycemia and weight gain. Metformin increases sensitivity to insulin and does not increase its secretion; this patient has had no hypoglycemia and her weight is unchanged.\n\nWhy D is not correct: Increased renal glucose excretion is the mechanism of SGLT2 inhibitors such as empagliflozin, which block glucose reabsorption in the proximal convoluted tubule. Metformin does not act on renal glucose handling; its main site of action is the liver.\n\nWhy E is not correct: Inhibition of intestinal α-glucosidase is the mechanism of acarbose and miglitol, which slow the breakdown of carbohydrate at the brush border and so blunt the rise in glucose after meals. Metformin does not inhibit this enzyme; it reduces hepatic glucose production.",
+      "parts": {
+        "point": "Metformin lowers blood glucose in large part by reducing glucose production in the liver. This patient's hemoglobin A1c fell from 8.4% to 7.1% on metformin alone, with no hypoglycemia and no change in weight.",
+        "right": "Inside the hepatocyte metformin raises AMP-activated protein kinase activity and blocks the mitochondrial form of glycerol-3-phosphate dehydrogenase, and both changes slow gluconeogenesis. It also improves the sensitivity of peripheral tissues to insulin, so glucose uptake rises without any increase in insulin release. A fall in hemoglobin A1c without hypoglycemia, as in this patient, fits a drug that works this way and does not push insulin secretion.",
+        "wrong": {
+          "B": "Decreased pancreatic glucagon secretion is an effect of GLP-1 receptor analogs, DPP-4 inhibitors, and amylin analogs. Metformin blunts the action of glucagon on the liver but does not act on the pancreas to reduce its release.",
+          "C": "Increased pancreatic insulin secretion is the mechanism of sulfonylureas and meglitinides, which close potassium channels in the β cell and can cause hypoglycemia and weight gain. Metformin increases sensitivity to insulin and does not increase its secretion; this patient has had no hypoglycemia and her weight is unchanged.",
+          "D": "Increased renal glucose excretion is the mechanism of SGLT2 inhibitors such as empagliflozin, which block glucose reabsorption in the proximal convoluted tubule. Metformin does not act on renal glucose handling; its main site of action is the liver.",
+          "E": "Inhibition of intestinal α-glucosidase is the mechanism of acarbose and miglitol, which slow the breakdown of carbohydrate at the brush border and so blunt the rise in glucose after meals. Metformin does not inhibit this enzyme; it reduces hepatic glucose production."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Metformin decreases hepatic gluconeogenesis (glucose production by the liver).",
+          "page": 359,
+          "note": "First Aid 2026 p. 359 lists decreased hepatic gluconeogenesis first among metformin's effects but does not use the word 'primary' or 'chiefly'; the figure on First Aid 2026 p. 358 also places metformin at both liver glucose production and insulin sensitivity."
+        },
+        {
+          "part": "right",
+          "statement": "Metformin inhibits mitochondrial glycerol-3-phosphate dehydrogenase and activates AMP-activated protein kinase, leading to decreased hepatic gluconeogenesis.",
+          "page": 359
+        },
+        {
+          "part": "right",
+          "statement": "Metformin increases peripheral glucose uptake and insulin sensitivity; it is classed with drugs that increase insulin sensitivity, not insulin secretion.",
+          "page": 359
+        },
+        {
+          "part": "right",
+          "statement": "Hypoglycemia is not among metformin's listed adverse effects.",
+          "page": 359,
+          "note": "Supported by absence from the adverse-effect list on this page (GI upset, lactic acidosis, vitamin B12 deficiency); the page does not say outright that metformin does not cause hypoglycemia."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "GLP-1 receptor analogs, DPP-4 inhibitors and amylin analogs decrease glucagon secretion or release.",
+          "page": 359
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Metformin decreases glucagon action.",
+          "page": 359,
+          "note": "The page says only 'decreased glucagon action'; that this is an effect on the liver and not on pancreatic release is my reading, not the page's words."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Sulfonylureas and meglitinides close potassium channels in the pancreatic β cell membrane, causing insulin release; adverse effects include hypoglycemia and weight gain.",
+          "page": 359
+        },
+        {
+          "part": "wrong.D",
+          "statement": "SGLT2 inhibitors (eg, empagliflozin) block glucose reabsorption in the proximal convoluted tubule, causing glucosuria.",
+          "page": 359
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Acarbose and miglitol inhibit intestinal brush-border α-glucosidases, delaying carbohydrate hydrolysis and glucose absorption and lowering postprandial hyperglycemia.",
+          "page": 359
+        }
+      ]
+    },
+    {
+      "id": "q47",
+      "status": "approved",
+      "questionHash": "518068a0b39e80da1625b23b543b0afafe13ac0605a79f503d0391890ae2f9ab",
+      "text": "A low serum calcium concentration, an absent thymic shadow, a cardiac defect and a cleft palate in a newborn together indicate failure of the third and fourth pharyngeal pouches to develop, as in a 22q11 microdeletion.\n\nWhy D is correct: The third pharyngeal pouch gives rise to the thymus and the inferior parathyroid glands, and the fourth pouch gives rise to the superior parathyroid glands. When these pouches do not develop, the thymus is missing, which explains the absent thymic shadow, and the parathyroid glands are missing, which explains the serum calcium concentration of 5.8 mg/dL and the seizure. Cardiac defects, a cleft palate and abnormal facial features, here a small mandible, belong to the same syndrome.\n\nWhy A is not correct: The dorsal pancreatic bud contributes to the pancreas, including part of its head and main duct. Abnormal development of it would not account for an absent thymus, a low serum calcium concentration or a heart defect.\n\nWhy B is not correct: The first pharyngeal pouch forms the middle ear cavity and eustachian tube, and the second forms the epithelial lining of the palatine tonsil. A small mandible and cleft palate may bring the first and second parts of the pharyngeal apparatus to mind, but neither of these pouches forms the thymus or the parathyroid glands, so they cannot explain the absent thymic shadow or the hypocalcemia.\n\nWhy C is not correct: The first pharyngeal cleft develops into the external auditory meatus. It contributes nothing to the thymus, the parathyroid glands or the heart, which are the structures affected in this newborn.\n\nWhy E is not correct: The ureteric bud forms the collecting system of the kidney, from the ureter through the collecting ducts. This newborn's findings involve the thymus, calcium regulation, the heart and the face, and the stem describes no abnormality of the urinary tract.",
+      "parts": {
+        "point": "A low serum calcium concentration, an absent thymic shadow, a cardiac defect and a cleft palate in a newborn together indicate failure of the third and fourth pharyngeal pouches to develop, as in a 22q11 microdeletion.",
+        "right": "The third pharyngeal pouch gives rise to the thymus and the inferior parathyroid glands, and the fourth pouch gives rise to the superior parathyroid glands. When these pouches do not develop, the thymus is missing, which explains the absent thymic shadow, and the parathyroid glands are missing, which explains the serum calcium concentration of 5.8 mg/dL and the seizure. Cardiac defects, a cleft palate and abnormal facial features, here a small mandible, belong to the same syndrome.",
+        "wrong": {
+          "A": "The dorsal pancreatic bud contributes to the pancreas, including part of its head and main duct. Abnormal development of it would not account for an absent thymus, a low serum calcium concentration or a heart defect.",
+          "B": "The first pharyngeal pouch forms the middle ear cavity and eustachian tube, and the second forms the epithelial lining of the palatine tonsil. A small mandible and cleft palate may bring the first and second parts of the pharyngeal apparatus to mind, but neither of these pouches forms the thymus or the parathyroid glands, so they cannot explain the absent thymic shadow or the hypocalcemia.",
+          "C": "The first pharyngeal cleft develops into the external auditory meatus. It contributes nothing to the thymus, the parathyroid glands or the heart, which are the structures affected in this newborn.",
+          "E": "The ureteric bud forms the collecting system of the kidney, from the ureter through the collecting ducts. This newborn's findings involve the thymus, calcium regulation, the heart and the face, and the stem describes no abnormality of the urinary tract."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A 22q11 microdeletion causes failure of development of the third and fourth pharyngeal pouches, with absent thymus and parathyroids, cardiac defects, cleft palate, hypocalcemia and an absent thymic shadow on chest x-ray.",
+          "page": 114
+        },
+        {
+          "part": "right",
+          "statement": "The third pouch forms the thymus and inferior parathyroids; the fourth pouch forms the superior parathyroids.",
+          "page": 637
+        },
+        {
+          "part": "right",
+          "statement": "Absent parathyroids lower parathyroid hormone and serum calcium; the thymic shadow is absent on chest x-ray.",
+          "page": 114
+        },
+        {
+          "part": "right",
+          "statement": "Hypocalcemia can cause seizures in a newborn.",
+          "page": null,
+          "note": "not found in First Aid; First Aid 2026 p. 114 and First Aid 2026 p. 348 name tetany, not seizure, as the result of hypocalcemia. Searched: hypocalcemia with seizure."
+        },
+        {
+          "part": "right",
+          "statement": "Cardiac defects, cleft palate and abnormal facies are part of the 22q11 syndromes.",
+          "page": 114,
+          "note": "First Aid 2026 p. 114 gives conotruncal defects (tetralogy of Fallot, truncus arteriosus) as its examples; interrupted aortic arch is not named anywhere in First Aid (searched: interrupted, aortic arch), and a small mandible is not named specifically, only abnormal facies."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The dorsal pancreatic bud, with the ventral bud, contributes to the pancreatic head and main pancreatic duct.",
+          "page": 367
+        },
+        {
+          "part": "wrong.B",
+          "statement": "First pouch: middle ear cavity and eustachian tube; second pouch: epithelial lining of the palatine tonsil; neither forms thymus or parathyroids.",
+          "page": 637
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The first pharyngeal cleft develops into the external auditory meatus.",
+          "page": 637
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The ureteric bud forms the ureters, renal pelvises, calyces and collecting ducts.",
+          "page": 596
+        }
+      ]
+    },
+    {
+      "id": "q233",
+      "status": "approved",
+      "questionHash": "c4719f1d513d7be08072d732278379fca14724249dc0a0ade8b09a791c01e651",
+      "text": "Gram-negative diplococci in the cerebrospinal fluid of a patient with petechiae indicate Neisseria meningitidis. A second episode of bacterial meningitis in this patient, whose brother had meningococcal sepsis, points to a deficiency of one of the terminal complement components, C5 through C9.\n\nWhy C is correct: C8 is one of the components that assemble into the membrane attack complex, which lyses bacteria and is particularly important for defense against Neisseria species. Deficiency of a terminal component therefore causes recurrent Neisseria infection, including bacteremia. This patient's serum immunoglobulin concentrations are within the reference ranges, which makes an antibody deficiency an unlikely explanation for his infections.\n\nWhy A is not correct: Adenosine deaminase deficiency is a cause of severe combined immunodeficiency, in which lymphocytes are depleted and patients fail to thrive from infancy and are infected repeatedly by every class of organism. The infections described in this patient are two episodes of bacterial meningitis, the current one caused by Neisseria, which is the pattern of a terminal complement deficiency.\n\nWhy B is not correct: Deficiency of C1 esterase inhibitor causes hereditary angioedema through unchecked kallikrein activity and increased bradykinin. It is a disorder of complement regulation that produces swelling, not susceptibility to Neisseria infection.\n\nWhy D is not correct: CD18 deficiency is leukocyte adhesion deficiency type 1, in which phagocytes cannot migrate to sites of infection. It causes recurrent bacterial infections of the skin and mucosa without pus and delayed separation of the umbilical cord, not the selective susceptibility to Neisseria that this patient's history suggests.\n\nWhy E is not correct: Myeloperoxidase is the phagocyte enzyme that makes hypochlorite from hydrogen peroxide during the respiratory burst. Recurrent infection with Neisseria reflects a failure of complement-mediated lysis by the membrane attack complex, not a defect in killing inside phagocytes.",
+      "parts": {
+        "point": "Gram-negative diplococci in the cerebrospinal fluid of a patient with petechiae indicate Neisseria meningitidis. A second episode of bacterial meningitis in this patient, whose brother had meningococcal sepsis, points to a deficiency of one of the terminal complement components, C5 through C9.",
+        "right": "C8 is one of the components that assemble into the membrane attack complex, which lyses bacteria and is particularly important for defense against Neisseria species. Deficiency of a terminal component therefore causes recurrent Neisseria infection, including bacteremia. This patient's serum immunoglobulin concentrations are within the reference ranges, which makes an antibody deficiency an unlikely explanation for his infections.",
+        "wrong": {
+          "A": "Adenosine deaminase deficiency is a cause of severe combined immunodeficiency, in which lymphocytes are depleted and patients fail to thrive from infancy and are infected repeatedly by every class of organism. The infections described in this patient are two episodes of bacterial meningitis, the current one caused by Neisseria, which is the pattern of a terminal complement deficiency.",
+          "B": "Deficiency of C1 esterase inhibitor causes hereditary angioedema through unchecked kallikrein activity and increased bradykinin. It is a disorder of complement regulation that produces swelling, not susceptibility to Neisseria infection.",
+          "D": "CD18 deficiency is leukocyte adhesion deficiency type 1, in which phagocytes cannot migrate to sites of infection. It causes recurrent bacterial infections of the skin and mucosa without pus and delayed separation of the umbilical cord, not the selective susceptibility to Neisseria that this patient's history suggests.",
+          "E": "Myeloperoxidase is the phagocyte enzyme that makes hypochlorite from hydrogen peroxide during the respiratory burst. Recurrent infection with Neisseria reflects a failure of complement-mediated lysis by the membrane attack complex, not a defect in killing inside phagocytes."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Neisseria are gram-negative diplococci; meningococci cause meningitis and meningococcemia with petechial hemorrhages.",
+          "page": 140
+        },
+        {
+          "part": "point",
+          "statement": "Terminal complement deficiencies (C5-C9) increase susceptibility to recurrent Neisseria bacteremia.",
+          "page": 105
+        },
+        {
+          "part": "right",
+          "statement": "C5b-9 forms the membrane attack complex, which causes cytolysis; C8 is one of its components.",
+          "page": 104,
+          "note": "the text gives C5b-9 (MAC); C8 as a named member is carried by the figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "The membrane attack complex is important for neutralizing Neisseria species, and its deficiency results in recurrent infection.",
+          "page": 104
+        },
+        {
+          "part": "right",
+          "statement": "Normal serum immunoglobulin concentrations argue against an antibody deficiency.",
+          "page": null,
+          "note": "applies the stem only"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adenosine deaminase deficiency reduces lymphocytes and is a major cause of autosomal recessive severe combined immunodeficiency.",
+          "page": 35
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Severe combined immunodeficiency presents with failure to thrive and recurrent viral, bacterial, fungal, and protozoal infections.",
+          "page": 115
+        },
+        {
+          "part": "wrong.B",
+          "statement": "C1 inhibitor deficiency causes hereditary angioedema due to unregulated kallikrein activation and increased bradykinin; it is a complement regulatory protein deficiency.",
+          "page": 105
+        },
+        {
+          "part": "wrong.B",
+          "statement": "C1 inhibitor was formerly called C1 esterase inhibitor.",
+          "page": 104
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Leukocyte adhesion deficiency type 1 is a defect of the LFA-1 integrin (CD18) on phagocytes that impairs migration; it presents with late separation of the umbilical cord, absent pus, and recurrent skin and mucosal bacterial infections.",
+          "page": 115
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Myeloperoxidase produces hypochlorite from hydrogen peroxide in the phagocyte respiratory burst.",
+          "page": 107,
+          "note": "carried by the figure on this page; the clinical picture of myeloperoxidase deficiency is not found in First Aid (searched: myeloperoxidase, MPO deficiency) and is deliberately not stated"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Susceptibility to Neisseria follows loss of the membrane attack complex.",
+          "page": 104
+        }
+      ]
+    },
+    {
+      "id": "q338",
+      "status": "approved",
+      "questionHash": "f1c9fb63419b347d5d2919de464d054956d972d20348edbcecbe774a72042b94",
+      "text": "Repeated panic attacks that come without warning, followed by a month or more of persistent worry about another attack and a change in behavior because of it, define panic disorder once a medical or substance cause has been excluded.\n\nWhy D is correct: This patient has had eight abrupt episodes of palpitations, shortness of breath, trembling and fear of dying that peak within 10 minutes, which are panic attacks. Between attacks during these 3 months she has worried constantly about the next one and has stopped driving, so the attacks have been followed by lasting concern and by avoidance. An anxiety disorder is diagnosed only when the symptoms are not explained by another medical condition or a substance; her thyroid-stimulating hormone concentration and ECG show no abnormalities, and she uses no caffeine or illicit drugs.\n\nWhy A is not correct: Agoraphobia is fear or avoidance of at least two kinds of situations, such as buses, shops or queues, because the person fears being trapped or without aid; it often accompanies panic disorder. This patient has given up one activity, driving, out of concern about another attack, and her main problem is the unexpected attacks themselves.\n\nWhy B is not correct: Generalized anxiety disorder is excessive worry about many areas of daily life on most days for at least 6 months, accompanied by findings such as muscle tension, restlessness and disturbed sleep. This patient's worry is confined to having another attack, began only 3 months ago, and occurs with discrete episodes that peak within 10 minutes.\n\nWhy C is not correct: In illness anxiety disorder a person with little or nothing in the way of physical symptoms remains convinced, even after a normal workup, that a serious disease is present or coming. This patient has marked physical symptoms during discrete episodes, and her worry is about another episode occurring.\n\nWhy E is not correct: Social anxiety disorder is marked fear of being judged or humiliated when dealing with or performing in front of other people. This patient's episodes begin without warning and two awakened her from sleep, so they are not tied to being observed by others.\n\nWhy F is not correct: A specific phobia is lasting, intense fear set off by one identifiable thing or circumstance, whether encountered or merely expected. This patient's episodes begin without warning, including during sleep, and she stopped driving out of concern about another episode, not because driving itself is what she fears.",
+      "parts": {
+        "point": "Repeated panic attacks that come without warning, followed by a month or more of persistent worry about another attack and a change in behavior because of it, define panic disorder once a medical or substance cause has been excluded.",
+        "right": "This patient has had eight abrupt episodes of palpitations, shortness of breath, trembling and fear of dying that peak within 10 minutes, which are panic attacks. Between attacks during these 3 months she has worried constantly about the next one and has stopped driving, so the attacks have been followed by lasting concern and by avoidance. An anxiety disorder is diagnosed only when the symptoms are not explained by another medical condition or a substance; her thyroid-stimulating hormone concentration and ECG show no abnormalities, and she uses no caffeine or illicit drugs.",
+        "wrong": {
+          "A": "Agoraphobia is fear or avoidance of at least two kinds of situations, such as buses, shops or queues, because the person fears being trapped or without aid; it often accompanies panic disorder. This patient has given up one activity, driving, out of concern about another attack, and her main problem is the unexpected attacks themselves.",
+          "B": "Generalized anxiety disorder is excessive worry about many areas of daily life on most days for at least 6 months, accompanied by findings such as muscle tension, restlessness and disturbed sleep. This patient's worry is confined to having another attack, began only 3 months ago, and occurs with discrete episodes that peak within 10 minutes.",
+          "C": "In illness anxiety disorder a person with little or nothing in the way of physical symptoms remains convinced, even after a normal workup, that a serious disease is present or coming. This patient has marked physical symptoms during discrete episodes, and her worry is about another episode occurring.",
+          "E": "Social anxiety disorder is marked fear of being judged or humiliated when dealing with or performing in front of other people. This patient's episodes begin without warning and two awakened her from sleep, so they are not tied to being observed by others.",
+          "F": "A specific phobia is lasting, intense fear set off by one identifiable thing or circumstance, whether encountered or merely expected. This patient's episodes begin without warning, including during sleep, and she stopped driving out of concern about another episode, not because driving itself is what she fears."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Panic disorder: recurrent panic attacks, with or without a known trigger, with at least one attack followed by at least 1 month of persistent concern about further attacks, worry about consequences, or behavioral change related to attacks.",
+          "page": 580
+        },
+        {
+          "part": "point",
+          "statement": "Anxiety disorders are diagnosed when symptoms are not attributable to another medical condition (eg, hyperthyroidism) or substance use.",
+          "page": 579
+        },
+        {
+          "part": "right",
+          "statement": "Panic attacks typically peak in 10 minutes and include palpitations, shortness of breath, shaking and intense fear of dying.",
+          "page": 580
+        },
+        {
+          "part": "right",
+          "statement": "Diagnosis requires an attack followed by at least 1 month of persistent concern about additional attacks or behavioral change related to the attacks.",
+          "page": 580
+        },
+        {
+          "part": "right",
+          "statement": "Symptoms of an anxiety disorder must not be attributable to another medical condition such as hyperthyroidism or to substance use.",
+          "page": 579
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Agoraphobia: fear, anxiety or avoidance of two or more specific situations (eg, public transportation, crowds, being outside the home alone) from concern that help or escape may be unavailable; associated with panic disorder.",
+          "page": 580
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Generalized anxiety disorder: excessive worry about different aspects of daily life on most days for at least 6 months, with associated findings such as muscle tension, restlessness and sleep disturbance.",
+          "page": 580
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Illness anxiety disorder: preoccupation with acquiring or having a serious illness, often despite medical evaluation and reassurance, with minimal to no somatic symptoms.",
+          "page": 583
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Social anxiety disorder: exaggerated fear of embarrassment in social situations such as public speaking.",
+          "page": 580
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Phobia: severe, persistent fear or anxiety due to the presence or anticipation of a specific object or situation.",
+          "page": 580
+        }
+      ]
+    },
+    {
+      "id": "q491",
+      "status": "approved",
+      "questionHash": "7070797c0fa70815d4410f64427b882489bc3d2454b4483d0c56815ce7ee384a",
+      "text": "Posttraumatic stress disorder follows exposure to a life-threatening event and combines re-experiencing, avoidance, heightened arousal, and negative changes in mood or thinking that last longer than 1 month. This patient was held at gunpoint 3 months ago and has nightmares of the robbery, avoids the street where it happened, startles easily, feels cut off from others, and blames herself.\n\nWhy D is correct: Being held at gunpoint is a life-threatening event. Since then this patient has re-experienced it in nightmares, avoided reminders of it, shown heightened arousal with an exaggerated startle, and had changes in mood and thinking in the form of detachment and self-blame. The symptoms have lasted 3 months, which is longer than the 1 month required, and they have impaired her functioning, since she has not returned to work.\n\nWhy A is not correct: Acute stress disorder produces the same kind of symptoms after a traumatic event, but it lasts between 3 days and 1 month. This patient's symptoms have continued for 3 months, which is beyond that limit.\n\nWhy B is not correct: Adjustment disorder with anxiety also follows a stressor within a few months, as here, but it applies only when no more specific disorder accounts for the symptoms, and her nightmares, avoidance, startle, and detachment after a life-threatening event meet the criteria for a more specific one.\n\nWhy C is not correct: Major depressive disorder can include disturbed sleep and guilt, both of which this patient reports. It requires at least five of nine depressive symptoms, including depressed mood or loss of interest, for at least 2 weeks, and the stem instead describes nightmares of a specific event, avoidance of its reminders, and an exaggerated startle, all dating from a life-threatening experience.\n\nWhy E is not correct: A specific phobia is marked, lasting fear tied to one object or situation and must have been present for 6 months or more. This patient does avoid the street where the bank is located, but her symptoms have lasted 3 months and extend to nightmares, an exaggerated startle, detachment, and self-blame, which a phobia does not explain.",
+      "parts": {
+        "point": "Posttraumatic stress disorder follows exposure to a life-threatening event and combines re-experiencing, avoidance, heightened arousal, and negative changes in mood or thinking that last longer than 1 month. This patient was held at gunpoint 3 months ago and has nightmares of the robbery, avoids the street where it happened, startles easily, feels cut off from others, and blames herself.",
+        "right": "Being held at gunpoint is a life-threatening event. Since then this patient has re-experienced it in nightmares, avoided reminders of it, shown heightened arousal with an exaggerated startle, and had changes in mood and thinking in the form of detachment and self-blame. The symptoms have lasted 3 months, which is longer than the 1 month required, and they have impaired her functioning, since she has not returned to work.",
+        "wrong": {
+          "A": "Acute stress disorder produces the same kind of symptoms after a traumatic event, but it lasts between 3 days and 1 month. This patient's symptoms have continued for 3 months, which is beyond that limit.",
+          "B": "Adjustment disorder with anxiety also follows a stressor within a few months, as here, but it applies only when no more specific disorder accounts for the symptoms, and her nightmares, avoidance, startle, and detachment after a life-threatening event meet the criteria for a more specific one.",
+          "C": "Major depressive disorder can include disturbed sleep and guilt, both of which this patient reports. It requires at least five of nine depressive symptoms, including depressed mood or loss of interest, for at least 2 weeks, and the stem instead describes nightmares of a specific event, avoidance of its reminders, and an exaggerated startle, all dating from a life-threatening experience.",
+          "E": "A specific phobia is marked, lasting fear tied to one object or situation and must have been present for 6 months or more. This patient does avoid the street where the bank is located, but her symptoms have lasted 3 months and extend to nightmares, an exaggerated startle, detachment, and self-blame, which a phobia does not explain."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Posttraumatic stress disorder follows a life-threatening situation and features persistent hyperarousal, avoidance of associated stimuli, intrusive re-experiencing (eg, nightmares), and changes in cognition or mood, lasting more than 1 month.",
+          "page": 581
+        },
+        {
+          "part": "right",
+          "statement": "The disturbance must last more than 1 month and cause significant distress or impaired functioning.",
+          "page": 581
+        },
+        {
+          "part": "right",
+          "statement": "Exaggerated startle is a sign of hyperarousal; detachment and self-blame are changes in mood and cognition.",
+          "page": null,
+          "note": "not found in First Aid; searched: startle, detach, blame. First Aid 2026 p. 581 names the four symptom groups but gives as examples only nightmares, flashbacks, fear, horror and distress; assigning startle, detachment and self-blame to those groups is from DSM-5 knowledge."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute stress disorder lasts between 3 days and 1 month.",
+          "page": 581
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute stress disorder produces the same kind of symptoms as posttraumatic stress disorder.",
+          "page": 581,
+          "note": "Implied by the page's layout (acute stress disorder is listed under posttraumatic stress disorder and distinguished only by duration), not stated in words."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Adjustment disorder: emotional or behavioral symptoms within 3 months of an identifiable psychosocial stressor; symptoms do not meet criteria for another psychiatric illness.",
+          "page": 581
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Major depressive disorder requires at least 5 of 9 symptoms including depressed mood or anhedonia, in episodes lasting at least 2 weeks; sleep disturbance and guilt are among the symptoms.",
+          "page": 578
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Phobia is severe fear or anxiety, persistent for at least 6 months, due to the presence or anticipation of a specific object or situation.",
+          "page": 580
+        }
+      ]
+    },
+    {
+      "id": "q668",
+      "status": "approved",
+      "questionHash": "6dacea07f7d23a4f202b9a46a5c176887f290b66a60edbe69b10ea26c51e3f49",
+      "text": "Green (bilious) vomiting in a previously well 6-day-old whose duodenum does not cross the midline and ends in a corkscrew-shaped loop indicates a midgut that did not rotate normally and has most likely now twisted.\n\nWhy D is correct: During fetal development the midgut returns to the abdomen while rotating counterclockwise around the superior mesenteric artery. When that rotation is abnormal, the bowel lies in the wrong position, with the small bowel gathered on the right, and fibrous bands form; the result can be duodenal obstruction or volvulus, in which a loop of bowel turns on its own mesentery and can lose both its lumen and its blood supply. This infant's duodenum stays on one side of the midline and spirals, and her sudden bilious vomiting with a tender, distended abdomen and a pulse of 168/min fits a midgut volvulus, the form of volvulus seen mainly in infants and children.\n\nWhy A is not correct: Failed migration of neural crest cells into the colon causes Hirschsprung disease, in which the distal colon lacks ganglion cells. It can also cause bilious vomiting and abdominal distention, but it presents with failure to pass meconium and then constipation, whereas this infant has passed normal stools since birth and her contrast study shows an abnormality of the duodenum.\n\nWhy B is not correct: Failure of the vitelline duct to obliterate leaves a Meckel diverticulum near the terminal ileum, which can bleed or cause obstruction, intussusception or volvulus. It does not change the position of the duodenum, and the finding here is a duodenum that does not cross the midline and ends in a corkscrew-shaped loop.\n\nWhy C is not correct: Failure of the duodenal lumen to recanalize causes duodenal atresia, which also produces bilious vomiting and abdominal distention. Atresia is a complete blockage, so it shows itself within the first 1 to 2 days of life, whereas this infant was well until day 6, and her study shows a duodenum in an abnormal position with a corkscrew course rather than a blind-ending duodenum.",
+      "parts": {
+        "point": "Green (bilious) vomiting in a previously well 6-day-old whose duodenum does not cross the midline and ends in a corkscrew-shaped loop indicates a midgut that did not rotate normally and has most likely now twisted.",
+        "right": "During fetal development the midgut returns to the abdomen while rotating counterclockwise around the superior mesenteric artery. When that rotation is abnormal, the bowel lies in the wrong position, with the small bowel gathered on the right, and fibrous bands form; the result can be duodenal obstruction or volvulus, in which a loop of bowel turns on its own mesentery and can lose both its lumen and its blood supply. This infant's duodenum stays on one side of the midline and spirals, and her sudden bilious vomiting with a tender, distended abdomen and a pulse of 168/min fits a midgut volvulus, the form of volvulus seen mainly in infants and children.",
+        "wrong": {
+          "A": "Failed migration of neural crest cells into the colon causes Hirschsprung disease, in which the distal colon lacks ganglion cells. It can also cause bilious vomiting and abdominal distention, but it presents with failure to pass meconium and then constipation, whereas this infant has passed normal stools since birth and her contrast study shows an abnormality of the duodenum.",
+          "B": "Failure of the vitelline duct to obliterate leaves a Meckel diverticulum near the terminal ileum, which can bleed or cause obstruction, intussusception or volvulus. It does not change the position of the duodenum, and the finding here is a duodenum that does not cross the midline and ends in a corkscrew-shaped loop.",
+          "C": "Failure of the duodenal lumen to recanalize causes duodenal atresia, which also produces bilious vomiting and abdominal distention. Atresia is a complete blockage, so it shows itself within the first 1 to 2 days of life, whereas this infant was well until day 6, and her study shows a duodenum in an abnormal position with a corkscrew course rather than a blind-ending duodenum."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A duodenum that fails to cross the midline and a corkscrew-shaped loop on contrast study indicate malrotation with midgut volvulus.",
+          "page": null,
+          "note": "not found in First Aid; searched: corkscrew, ligament of Treitz, malrotation, volvulus. First Aid 2026 p. 392 describes malrotation without imaging findings."
+        },
+        {
+          "part": "right",
+          "statement": "The midgut returns to the abdominal cavity rotating counterclockwise around the superior mesenteric artery.",
+          "page": 364
+        },
+        {
+          "part": "right",
+          "statement": "Malrotation is an anomaly of midgut rotation causing improper positioning of bowel (small bowel on the right), fibrous bands, and can lead to volvulus and duodenal obstruction.",
+          "page": 392
+        },
+        {
+          "part": "right",
+          "statement": "Volvulus is twisting of bowel around its mesentery that can cause obstruction and infarction; midgut volvulus is more common in infants and children.",
+          "page": 392
+        },
+        {
+          "part": "right",
+          "statement": "Malrotation with volvulus presents with bilious vomiting.",
+          "page": null,
+          "note": "not stated in First Aid; First Aid 2026 p. 392 says only that malrotation can lead to volvulus and duodenal obstruction. Searched: bilious."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hirschsprung disease is due to failed neural crest cell migration with absent ganglion cells in the distal colon; it presents with bilious emesis, abdominal distention, failure to pass meconium and later chronic constipation.",
+          "page": 391
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Meckel diverticulum is persistence of the vitelline duct; it can cause bleeding, intussusception, volvulus or obstruction near the terminal ileum.",
+          "page": 391
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Duodenal atresia is failure to recanalize the lumen; intestinal atresia presents with bilious vomiting and abdominal distention within the first 1 to 2 days of life.",
+          "page": 366
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Duodenal atresia would appear as a blind-ending duodenum on a contrast study.",
+          "page": null,
+          "note": "not stated in First Aid; First Aid 2026 p. 366 gives the x-ray finding of a dilated stomach and proximal duodenum (double bubble), not a contrast-study appearance."
+        }
+      ]
+    },
+    {
+      "id": "q33",
+      "status": "approved",
+      "questionHash": "7f4fbbfed78d9d7608b4e2b86e5610cacf6594590749aca7842e8d12560bcef6",
+      "text": "Bloating, flatulence, and watery diarrhea that follow drinking milk, with acidic stool and an increased stool osmotic gap, indicate that lactose is not being digested. The cause is a deficiency of lactase, a disaccharidase of the intestinal brush border.\n\nWhy A is correct: Lactase sits on the brush border and splits lactose from milk into glucose and galactose. When the enzyme is deficient, lactose stays in the lumen and holds water there, producing an osmotic diarrhea, and colonic bacteria ferment it, which generates gas and lowers the stool pH; this accounts for the stool pH of 5.0 and the increased osmotic gap. Lactase activity commonly declines after childhood, which fits onset in a 16-year-old boy who is growing normally.\n\nWhy B is not correct: Immune-mediated destruction of intestinal villi describes celiac disease, in which an immune reaction to gluten flattens the villi and fat is lost in the stool. This patient's symptoms follow milk, and he has not lost weight and is at the 60th percentile for height and the 55th percentile for weight.\n\nWhy C is not correct: Increased intestinal motility causes diarrhea in conditions such as hyperthyroidism. It does not account for symptoms that begin after drinking milk or for the acidic stool, which reflects bacterial fermentation of an unabsorbed sugar.\n\nWhy D is not correct: Inflammatory exudation from the mucosa occurs in inflammatory bowel disease, in which diarrhea is often bloody. This patient has no blood in his stools, and mucosal inflammation would not explain the relation of his symptoms to milk or a stool pH of 5.0.\n\nWhy E is not correct: Toxin-mediated activation of adenylate cyclase is the mechanism of cholera toxin and the heat-labile toxin of enterotoxigenic Escherichia coli, which raise cAMP and drive chloride and water into the lumen. That is a secretory diarrhea of infection, which does not increase the stool osmotic gap, and it would not recur for a year in relation to milk.",
+      "parts": {
+        "point": "Bloating, flatulence, and watery diarrhea that follow drinking milk, with acidic stool and an increased stool osmotic gap, indicate that lactose is not being digested. The cause is a deficiency of lactase, a disaccharidase of the intestinal brush border.",
+        "right": "Lactase sits on the brush border and splits lactose from milk into glucose and galactose. When the enzyme is deficient, lactose stays in the lumen and holds water there, producing an osmotic diarrhea, and colonic bacteria ferment it, which generates gas and lowers the stool pH; this accounts for the stool pH of 5.0 and the increased osmotic gap. Lactase activity commonly declines after childhood, which fits onset in a 16-year-old boy who is growing normally.",
+        "wrong": {
+          "B": "Immune-mediated destruction of intestinal villi describes celiac disease, in which an immune reaction to gluten flattens the villi and fat is lost in the stool. This patient's symptoms follow milk, and he has not lost weight and is at the 60th percentile for height and the 55th percentile for weight.",
+          "C": "Increased intestinal motility causes diarrhea in conditions such as hyperthyroidism. It does not account for symptoms that begin after drinking milk or for the acidic stool, which reflects bacterial fermentation of an unabsorbed sugar.",
+          "D": "Inflammatory exudation from the mucosa occurs in inflammatory bowel disease, in which diarrhea is often bloody. This patient has no blood in his stools, and mucosal inflammation would not explain the relation of his symptoms to milk or a stool pH of 5.0.",
+          "E": "Toxin-mediated activation of adenylate cyclase is the mechanism of cholera toxin and the heat-labile toxin of enterotoxigenic Escherichia coli, which raise cAMP and drive chloride and water into the lumen. That is a secretory diarrhea of infection, which does not increase the stool osmotic gap, and it would not recur for a year in relation to milk."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Lactase deficiency causes osmotic diarrhea with decreased stool pH.",
+          "page": 388
+        },
+        {
+          "part": "point",
+          "statement": "An increased stool osmotic gap indicates osmotic diarrhea from an unabsorbed solute.",
+          "page": null,
+          "note": "not found in First Aid; searched: osmotic gap, stool osm, osmotic diarrhea. The book names osmotic diarrhea for lactase deficiency on First Aid 2026 p. 79 and First Aid 2026 p. 388 but does not mention the stool osmotic gap"
+        },
+        {
+          "part": "point",
+          "statement": "Lactase acts on the intestinal brush border and digests the disaccharide lactose.",
+          "page": 79
+        },
+        {
+          "part": "right",
+          "statement": "Lactase on the brush border digests lactose in milk into glucose and galactose.",
+          "page": 79
+        },
+        {
+          "part": "right",
+          "statement": "Undigested lactose causes osmotic diarrhea; colonic bacteria ferment it, producing gas (bloating, flatulence) and a decreased stool pH.",
+          "page": 79
+        },
+        {
+          "part": "right",
+          "statement": "Primary lactase deficiency is an age-dependent decline after childhood.",
+          "page": 79
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Celiac disease is an autoimmune-mediated intolerance of gliadin (wheat, barley, rye) with loss of villi, malabsorption, and steatorrhea.",
+          "page": 388
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hyperthyroidism causes diarrhea through increased gastrointestinal motility.",
+          "page": 344
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Decreased stool pH in lactose intolerance results from colonic bacterial fermentation of lactose.",
+          "page": 388
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ulcerative colitis causes bloody diarrhea, and diarrhea in Crohn disease may or may not be bloody.",
+          "page": 389
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Cholera toxin and the heat-labile toxin of enterotoxigenic E coli overactivate adenylate cyclase, raising cAMP and increasing chloride secretion and water efflux in the gut, with watery diarrhea.",
+          "page": 130,
+          "note": "both toxins are stated to overactivate adenylate cyclase; chloride secretion and water efflux are written only in the heat-labile toxin row"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Secretory diarrhea does not increase the stool osmotic gap.",
+          "page": null,
+          "note": "not found in First Aid; searched: osmotic gap, secretory diarrhea"
+        }
+      ]
+    },
+    {
+      "id": "q456",
+      "status": "approved",
+      "questionHash": "5bb4549c4d750a27431e2b1087ab34d18a6c035d32b50b3d08e1066c8d4d8ee5",
+      "text": "Isotretinoin, a vitamin A derivative used for severe cystic acne, is a teratogen whose characteristic effects include craniofacial malformations, among them small or absent external ears.\n\nWhy A is correct: This patient is about to start oral isotretinoin for scarring nodular and cystic acne, which is why contraception and repeated pregnancy testing are required. Exposure of the embryo to this drug causes craniofacial defects, including microtia and facial dysmorphism, as well as defects of the central nervous system, heart and thymus. Of the options, only malformed or absent external ears belongs to this pattern.\n\nWhy B is not correct: Ebstein anomaly is the cardiac defect linked to lithium exposure during pregnancy. Isotretinoin can cause cardiac defects, but its characteristic injury among these options is to the ears and face, and this patient is not taking lithium.\n\nWhy C is not correct: Limb defects such as markedly shortened limbs with hands or feet arising close to the trunk are the hallmark of thalidomide exposure during pregnancy. The malformations caused by isotretinoin involve the face and ears, central nervous system, heart and thymus.\n\nWhy D is not correct: Renal tubular dysgenesis, with fetal renal failure and reduced amniotic fluid, follows exposure to ACE inhibitors during pregnancy. Isotretinoin does not target the fetal kidney; its defects are craniofacial, neurologic, cardiac and thymic.\n\nWhy E is not correct: Clear cell adenocarcinoma of the vagina occurs in women who were exposed before birth to diethylstilbestrol, which also causes Müllerian anomalies. It is not an effect of isotretinoin, which produces structural malformations of the ears and face, central nervous system, heart and thymus.",
+      "parts": {
+        "point": "Isotretinoin, a vitamin A derivative used for severe cystic acne, is a teratogen whose characteristic effects include craniofacial malformations, among them small or absent external ears.",
+        "right": "This patient is about to start oral isotretinoin for scarring nodular and cystic acne, which is why contraception and repeated pregnancy testing are required. Exposure of the embryo to this drug causes craniofacial defects, including microtia and facial dysmorphism, as well as defects of the central nervous system, heart and thymus. Of the options, only malformed or absent external ears belongs to this pattern.",
+        "wrong": {
+          "B": "Ebstein anomaly is the cardiac defect linked to lithium exposure during pregnancy. Isotretinoin can cause cardiac defects, but its characteristic injury among these options is to the ears and face, and this patient is not taking lithium.",
+          "C": "Limb defects such as markedly shortened limbs with hands or feet arising close to the trunk are the hallmark of thalidomide exposure during pregnancy. The malformations caused by isotretinoin involve the face and ears, central nervous system, heart and thymus.",
+          "D": "Renal tubular dysgenesis, with fetal renal failure and reduced amniotic fluid, follows exposure to ACE inhibitors during pregnancy. Isotretinoin does not target the fetal kidney; its defects are craniofacial, neurologic, cardiac and thymic.",
+          "E": "Clear cell adenocarcinoma of the vagina occurs in women who were exposed before birth to diethylstilbestrol, which also causes Müllerian anomalies. It is not an effect of isotretinoin, which produces structural malformations of the ears and face, central nervous system, heart and thymus."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Oral isotretinoin, a vitamin A derivative, is used to treat severe cystic acne and is teratogenic; a negative pregnancy test and two forms of contraception are required.",
+          "page": 64
+        },
+        {
+          "part": "point",
+          "statement": "Isotretinoin causes craniofacial defects such as microtia.",
+          "page": 632
+        },
+        {
+          "part": "point",
+          "statement": "Microtia means a small or malformed external ear, and the retinoid pattern can include absent ears.",
+          "page": null,
+          "note": "not found in First Aid; First Aid 2026 p. 632 names microtia as an isotretinoin effect without defining it and does not mention absent ears; searched: microtia, anotia, external ear"
+        },
+        {
+          "part": "right",
+          "statement": "Isotretinoin causes craniofacial (eg, microtia, dysmorphism), CNS, cardiac and thymic defects; contraception is mandatory.",
+          "page": 632
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Lithium exposure in pregnancy causes Ebstein anomaly; isotretinoin causes cardiac defects among others.",
+          "page": 632
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Thalidomide causes limb defects such as phocomelia (flipperlike limbs).",
+          "page": 632
+        },
+        {
+          "part": "wrong.D",
+          "statement": "ACE inhibitors in pregnancy cause fetal renal failure and oligohydramnios.",
+          "page": 632,
+          "note": "the page says renal failure and oligohydramnios; the option's term 'renal tubular dysgenesis' does not appear in First Aid (searched: tubular dysgenesis), so the entry describes the effect in the page's terms"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Isotretinoin does not target the fetal kidney.",
+          "page": 632,
+          "note": "an absence: the isotretinoin entry on this page lists craniofacial, CNS, cardiac and thymic defects and no renal defect; no page states the negative outright"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Diethylstilbestrol exposure before birth causes vaginal clear cell adenocarcinoma and congenital Müllerian anomalies.",
+          "page": 632
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Renal tubular dysgenesis is the name of the fetal kidney lesion caused by ACE inhibitors.",
+          "page": null,
+          "note": "the term is not in First Aid; First Aid 2026 p. 632 gives renal failure and oligohydramnios for ACE inhibitors"
+        }
+      ]
+    },
+    {
+      "id": "q340",
+      "status": "approved",
+      "questionHash": "e959735e7d71d44c5c535928f3c53a25a53dac9793d3e7bc54d59a49b6dd16f1",
+      "text": "Achondroplasia is a failure of endochondral bone growth caused by an overactive fibroblast growth factor receptor 3 that suppresses chondrocyte proliferation at the growth plate. This boy has short stature with short upper arms and thighs, a large head, parents of average height, and a father who was 46 years old at his birth.\n\nWhy B is correct: Long bones lengthen by endochondral ossification, which depends on chondrocytes multiplying in the growth plate. In achondroplasia fibroblast growth factor receptor 3 is constitutively active, and its signal inhibits that proliferation, so the limbs are short. The skull vault forms by membranous ossification, which is spared, and the head is therefore large relative to the limbs. Most cases arise from new mutations in children of unaffected parents, and the condition is associated with advanced paternal age, as in this patient.\n\nWhy A is not correct: Impaired mineralization of osteoid matrix and of growth plate cartilage is the defect in rickets, most often from vitamin D deficiency. Rickets is recognized by a soft skull, beading where the ribs meet their cartilages, and bowing of the legs; it does not explain a large head with short proximal limbs in the child of an older father.\n\nWhy C is not correct: Impaired resorption of bone by osteoclasts is the defect in osteopetrosis, which produces bones that are dense yet brittle, marrow failure as the cavity is crowded out, and compression of cranial nerves where their bony canals narrow. It does not produce the short limbs with a large head seen in this patient.\n\nWhy D is not correct: Defective fibrillin-1 causes Marfan syndrome, in which patients are tall and long-limbed with slender, spidery fingers. This patient has the opposite build, with height below the 3rd percentile and short limbs.\n\nWhy E is not correct: Decreased synthesis of type I collagen is the usual defect in osteogenesis imperfecta, which presents with bones that break under trivial force, often with a blue tint to the sclerae and with hearing or dental problems. This patient's presentation is one of short limbs and a large head, which points to a disorder of growth plate cartilage and not of bone matrix collagen.",
+      "parts": {
+        "point": "Achondroplasia is a failure of endochondral bone growth caused by an overactive fibroblast growth factor receptor 3 that suppresses chondrocyte proliferation at the growth plate. This boy has short stature with short upper arms and thighs, a large head, parents of average height, and a father who was 46 years old at his birth.",
+        "right": "Long bones lengthen by endochondral ossification, which depends on chondrocytes multiplying in the growth plate. In achondroplasia fibroblast growth factor receptor 3 is constitutively active, and its signal inhibits that proliferation, so the limbs are short. The skull vault forms by membranous ossification, which is spared, and the head is therefore large relative to the limbs. Most cases arise from new mutations in children of unaffected parents, and the condition is associated with advanced paternal age, as in this patient.",
+        "wrong": {
+          "A": "Impaired mineralization of osteoid matrix and of growth plate cartilage is the defect in rickets, most often from vitamin D deficiency. Rickets is recognized by a soft skull, beading where the ribs meet their cartilages, and bowing of the legs; it does not explain a large head with short proximal limbs in the child of an older father.",
+          "C": "Impaired resorption of bone by osteoclasts is the defect in osteopetrosis, which produces bones that are dense yet brittle, marrow failure as the cavity is crowded out, and compression of cranial nerves where their bony canals narrow. It does not produce the short limbs with a large head seen in this patient.",
+          "D": "Defective fibrillin-1 causes Marfan syndrome, in which patients are tall and long-limbed with slender, spidery fingers. This patient has the opposite build, with height below the 3rd percentile and short limbs.",
+          "E": "Decreased synthesis of type I collagen is the usual defect in osteogenesis imperfecta, which presents with bones that break under trivial force, often with a blue tint to the sclerae and with hearing or dental problems. This patient's presentation is one of short limbs and a large head, which points to a disorder of growth plate cartilage and not of bone matrix collagen."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Achondroplasia is a failure of longitudinal bone growth (endochondral ossification) due to constitutive activation of FGFR3, which inhibits chondrocyte proliferation.",
+          "page": 467
+        },
+        {
+          "part": "right",
+          "statement": "Endochondral ossification fails, giving short limbs; membranous ossification is not affected, giving a large head relative to the limbs.",
+          "page": 467
+        },
+        {
+          "part": "right",
+          "statement": "Long bones lengthen through chondrocyte proliferation in the growth plate; the skull vault forms by membranous ossification.",
+          "page": null,
+          "note": "not checked on a page of its own: First Aid 2026 p. 467 states the two types of ossification and their consequences in achondroplasia, but I did not open a page that says where chondrocytes proliferate (growth plate) or which bones form by membranous ossification. Searched only the achondroplasia entry."
+        },
+        {
+          "part": "right",
+          "statement": "More than 85% of mutations are sporadic; associated with increased paternal age.",
+          "page": 467,
+          "note": "The text says 'most cases' and does not give the percentage."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Rickets is defective mineralization of cartilaginous growth plates (osteomalacia: of osteoid), most commonly due to vitamin D deficiency; children have bow legs, rachitic rosary, and craniotabes.",
+          "page": 468
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Osteopetrosis: defective osteoclasts fail to resorb bone, giving thickened dense bones prone to fracture, marrow space filling with pancytopenia, and cranial nerve palsies from narrowed foramina.",
+          "page": 468
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Marfan syndrome results from defective fibrillin-1; patients are tall with long extremities and long, tapering fingers.",
+          "page": 50
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Osteogenesis imperfecta most commonly involves decreased production of type I collagen; findings are multiple fractures after minimal trauma, blue sclerae, dental imperfections, and hearing loss.",
+          "page": 49
+        }
+      ]
+    },
+    {
+      "id": "q103",
+      "status": "approved",
+      "questionHash": "c70ad58337254552b93a4b99b66a6f5a3e1f0166b23265eb20a7d72baf1ef5e8",
+      "text": "Confusion, nystagmus with lateral rectus palsy, and an unsteady broad-based gait in a poorly nourished man with heavy alcohol use indicate Wernicke encephalopathy from thiamine (vitamin B1) deficiency. Thiamine is a cofactor for pyruvate dehydrogenase.\n\nWhy D is correct: The vitamin given before glucose is thiamine, because glucose given to a thiamine-deficient patient can bring on or worsen the encephalopathy. As thiamine pyrophosphate it is a cofactor for pyruvate dehydrogenase, the enzyme that connects glycolysis to the citric acid cycle. Without it glucose cannot be broken down fully for energy, and the brain, which depends heavily on aerobic metabolism of glucose, is among the first tissues to fail, which explains this patient's neurologic findings.\n\nWhy A is not correct: Glucose-6-phosphate dehydrogenase catalyzes the oxidative step of the pentose phosphate pathway and uses NADP+, producing NADPH. Thiamine does act in that pathway, but as the cofactor for transketolase in its nonoxidative part, not for this enzyme.\n\nWhy B is not correct: Methionine synthase requires vitamin B12 (cobalamin) as its cofactor. This patient's confusion, eye findings and ataxia, treated with a vitamin given before glucose, point to thiamine, which has no role in that reaction.\n\nWhy C is not correct: Pyruvate carboxylase also acts on pyruvate, converting it to oxaloacetate in the mitochondria, but its cofactor is biotin. The vitamin given to this patient before glucose is thiamine, which serves the dehydrogenase that acts on pyruvate, not the carboxylase.\n\nWhy E is not correct: Succinate dehydrogenase is a citric acid cycle enzyme that uses FAD, which is derived from riboflavin (vitamin B2). The citric acid cycle enzyme that requires thiamine is alpha-ketoglutarate dehydrogenase.",
+      "parts": {
+        "point": "Confusion, nystagmus with lateral rectus palsy, and an unsteady broad-based gait in a poorly nourished man with heavy alcohol use indicate Wernicke encephalopathy from thiamine (vitamin B1) deficiency. Thiamine is a cofactor for pyruvate dehydrogenase.",
+        "right": "The vitamin given before glucose is thiamine, because glucose given to a thiamine-deficient patient can bring on or worsen the encephalopathy. As thiamine pyrophosphate it is a cofactor for pyruvate dehydrogenase, the enzyme that connects glycolysis to the citric acid cycle. Without it glucose cannot be broken down fully for energy, and the brain, which depends heavily on aerobic metabolism of glucose, is among the first tissues to fail, which explains this patient's neurologic findings.",
+        "wrong": {
+          "A": "Glucose-6-phosphate dehydrogenase catalyzes the oxidative step of the pentose phosphate pathway and uses NADP+, producing NADPH. Thiamine does act in that pathway, but as the cofactor for transketolase in its nonoxidative part, not for this enzyme.",
+          "B": "Methionine synthase requires vitamin B12 (cobalamin) as its cofactor. This patient's confusion, eye findings and ataxia, treated with a vitamin given before glucose, point to thiamine, which has no role in that reaction.",
+          "C": "Pyruvate carboxylase also acts on pyruvate, converting it to oxaloacetate in the mitochondria, but its cofactor is biotin. The vitamin given to this patient before glucose is thiamine, which serves the dehydrogenase that acts on pyruvate, not the carboxylase.",
+          "E": "Succinate dehydrogenase is a citric acid cycle enzyme that uses FAD, which is derived from riboflavin (vitamin B2). The citric acid cycle enzyme that requires thiamine is alpha-ketoglutarate dehydrogenase."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Wernicke encephalopathy presents with confusion, ophthalmoplegia or nystagmus, and ataxia; it occurs with chronic alcohol overuse or malnutrition and thiamine deficiency.",
+          "page": 64
+        },
+        {
+          "part": "point",
+          "statement": "Thiamine (as thiamine pyrophosphate) is a cofactor for pyruvate dehydrogenase.",
+          "page": 64
+        },
+        {
+          "part": "right",
+          "statement": "In patients with chronic alcohol overuse or malnutrition, thiamine is given before dextrose to lower the risk of precipitating Wernicke encephalopathy; glucose infusion worsens the ATP depletion.",
+          "page": 64
+        },
+        {
+          "part": "right",
+          "statement": "Pyruvate dehydrogenase links glycolysis to the citric acid cycle and requires thiamine pyrophosphate.",
+          "page": 64
+        },
+        {
+          "part": "right",
+          "statement": "Thiamine deficiency impairs glucose breakdown and depletes ATP, affecting highly aerobic tissues such as brain first.",
+          "page": 64
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Glucose-6-phosphate dehydrogenase catalyzes the oxidative reaction of the pentose phosphate pathway, converting NADP+ to NADPH; transketolase in the nonoxidative phase requires vitamin B1.",
+          "page": 77,
+          "note": "the NADP+/NADPH and B1 labels are carried by the reaction diagram on this page"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Vitamin B12 is the cofactor for methionine synthase.",
+          "page": 67
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Pyruvate carboxylase converts pyruvate to oxaloacetate in mitochondria and requires biotin.",
+          "page": 76
+        },
+        {
+          "part": "wrong.E",
+          "statement": "FAD, derived from riboflavin, is the cofactor used in the succinate dehydrogenase reaction of the citric acid cycle.",
+          "page": 65
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Alpha-ketoglutarate dehydrogenase, a citric acid cycle enzyme, requires thiamine.",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "id": "q424",
+      "status": "approved",
+      "questionHash": "810640e8fbd5a168d13079cc5cebe00ab0e2c821526a75e327654b4b8aafaa3e",
+      "text": "The wet mount shows oval budding yeast cells attached to elongated filaments that are constricted where the cells join, which are pseudohyphae. Budding yeast with pseudohyphae in a patient with very few neutrophils, followed by growth of the organism in blood cultures, indicates disseminated infection with Candida albicans.\n\nWhy B is correct: Candida albicans forms both budding yeast cells and pseudohyphae, the combination seen in this preparation. Neutrophils and other phagocytes are what hold Candida in check, so a patient with almost none is at risk of spread through the blood; this patient has a leukocyte count of 300/mm³ with 5% segmented neutrophils during induction chemotherapy. The large, round, thick-walled cells at the ends of some filaments are chlamydospores, which are also a feature of this species.\n\nWhy A is not correct: Aspergillus fumigatus does cause invasive infection in patients whose neutrophils function poorly, so the setting fits. It appears as septate hyphae that branch at acute angles, however, and the budding yeast cells on constricted filaments in this preparation are not that form.\n\nWhy C is not correct: Cryptococcus neoformans grows only as a yeast, with a thick capsule and buds attached by a narrow neck. The elongated branching filaments in this preparation do not fit an organism seen only as yeast cells.\n\nWhy D is not correct: Histoplasma capsulatum is a dimorphic fungus that is a yeast at body temperature, and in tissue it is seen as small yeast cells, smaller than a red blood cell, packed inside macrophages. The preparation shows free budding yeast attached to long filaments, not small intracellular yeast.\n\nWhy E is not correct: Rhizopus causes mucormycosis, and neutropenia from leukemia is a recognized setting, so the host fits. Its hyphae are wide and ribbon-like, lack cross-walls, and branch at close to right angles, and it does not form the budding yeast cells seen in this preparation.",
+      "parts": {
+        "point": "The wet mount shows oval budding yeast cells attached to elongated filaments that are constricted where the cells join, which are pseudohyphae. Budding yeast with pseudohyphae in a patient with very few neutrophils, followed by growth of the organism in blood cultures, indicates disseminated infection with Candida albicans.",
+        "right": "Candida albicans forms both budding yeast cells and pseudohyphae, the combination seen in this preparation. Neutrophils and other phagocytes are what hold Candida in check, so a patient with almost none is at risk of spread through the blood; this patient has a leukocyte count of 300/mm³ with 5% segmented neutrophils during induction chemotherapy. The large, round, thick-walled cells at the ends of some filaments are chlamydospores, which are also a feature of this species.",
+        "wrong": {
+          "A": "Aspergillus fumigatus does cause invasive infection in patients whose neutrophils function poorly, so the setting fits. It appears as septate hyphae that branch at acute angles, however, and the budding yeast cells on constricted filaments in this preparation are not that form.",
+          "C": "Cryptococcus neoformans grows only as a yeast, with a thick capsule and buds attached by a narrow neck. The elongated branching filaments in this preparation do not fit an organism seen only as yeast cells.",
+          "D": "Histoplasma capsulatum is a dimorphic fungus that is a yeast at body temperature, and in tissue it is seen as small yeast cells, smaller than a red blood cell, packed inside macrophages. The preparation shows free budding yeast attached to long filaments, not small intracellular yeast.",
+          "E": "Rhizopus causes mucormycosis, and neutropenia from leukemia is a recognized setting, so the host fits. Its hyphae are wide and ribbon-like, lack cross-walls, and branch at close to right angles, and it does not form the budding yeast cells seen in this preparation."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Candida albicans forms pseudohyphae and budding yeasts.",
+          "page": 150
+        },
+        {
+          "part": "point",
+          "statement": "Filaments made of elongated cells constricted at their junctions are pseudohyphae.",
+          "page": null,
+          "note": "not found in First Aid; searched: pseudohyphae, constrict. First Aid 2026 p. 150 names pseudohyphae but does not define them"
+        },
+        {
+          "part": "right",
+          "statement": "Disseminated candidiasis occurs especially in neutropenic patients because host defense relies on phagocytes.",
+          "page": 150
+        },
+        {
+          "part": "right",
+          "statement": "Large, round, thick-walled terminal cells are chlamydospores, a feature of Candida albicans.",
+          "page": null,
+          "note": "not found in First Aid; searched: chlamydospore"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aspergillus fumigatus has septate hyphae branching at acute angles and causes invasive aspergillosis in immunocompromised patients, especially with neutrophil dysfunction.",
+          "page": 150
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Cryptococcus neoformans is a heavily encapsulated yeast with narrow budding and is not dimorphic.",
+          "page": 150
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Histoplasma is a dimorphic fungus (yeast at 37°C) seen as yeast smaller than a red blood cell filling macrophages.",
+          "page": 149
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Mucor and Rhizopus have irregular, broad, nonseptate hyphae branching at wide angles and cause mucormycosis mostly in patients with diabetic ketoacidosis and/or neutropenia (eg, leukemia).",
+          "page": 150
+        }
+      ]
+    },
+    {
+      "id": "q114",
+      "status": "approved",
+      "questionHash": "faafc3359abcef6a69fadac33b39303441c8a691b81ce32786f2b20e073b27fc",
+      "text": "Incidence counts new cases arising in the population at risk over a period, whereas prevalence counts all existing cases at one time. A treatment that lengthens survival without curing or preventing the disease leaves incidence alone and raises prevalence.\n\nWhy D is correct: The treatment has no effect on the development of new cases, so incidence does not change. Because patients live longer and are not cured, each case remains in the population for a longer time, and prevalence rises with the duration of disease when incidence is constant. Five years on, more people are living with the disease although new cases arise at the same rate as before.\n\nWhy A is not correct: An increase in both columns would require more new cases as well as more existing cases. The stem states that the treatment has no effect on the development of new cases, so incidence is unchanged; only prevalence rises.\n\nWhy B is not correct: Incidence would rise only if new cases developed more often, which the stem excludes. Prevalence cannot stay the same when patients with an incurable disease survive longer, because existing cases accumulate.\n\nWhy C is not correct: Unchanged incidence is correct, but with incidence unchanged, prevalence falls only when cases leave the population faster, through cure or death. This treatment prolongs survival without curing, so cases persist longer and prevalence increases.\n\nWhy E is not correct: Increased prevalence is correct, but incidence falls only when fewer new cases arise, as with prevention or removal of risk factors. The stem states that the treatment does not affect the development of new cases.\n\nWhy F is not correct: A decrease in both columns is the pattern of a preventive measure such as widespread vaccination, which reduces new cases and, with them, existing cases. This treatment prevents nothing and keeps patients alive with the disease longer, so incidence is unchanged and prevalence rises.",
+      "parts": {
+        "point": "Incidence counts new cases arising in the population at risk over a period, whereas prevalence counts all existing cases at one time. A treatment that lengthens survival without curing or preventing the disease leaves incidence alone and raises prevalence.",
+        "right": "The treatment has no effect on the development of new cases, so incidence does not change. Because patients live longer and are not cured, each case remains in the population for a longer time, and prevalence rises with the duration of disease when incidence is constant. Five years on, more people are living with the disease although new cases arise at the same rate as before.",
+        "wrong": {
+          "A": "An increase in both columns would require more new cases as well as more existing cases. The stem states that the treatment has no effect on the development of new cases, so incidence is unchanged; only prevalence rises.",
+          "B": "Incidence would rise only if new cases developed more often, which the stem excludes. Prevalence cannot stay the same when patients with an incurable disease survive longer, because existing cases accumulate.",
+          "C": "Unchanged incidence is correct, but with incidence unchanged, prevalence falls only when cases leave the population faster, through cure or death. This treatment prolongs survival without curing, so cases persist longer and prevalence increases.",
+          "E": "Increased prevalence is correct, but incidence falls only when fewer new cases arise, as with prevention or removal of risk factors. The stem states that the treatment does not affect the development of new cases.",
+          "F": "A decrease in both columns is the pattern of a preventive measure such as widespread vaccination, which reduces new cases and, with them, existing cases. This treatment prevents nothing and keeps patients alive with the disease longer, so incidence is unchanged and prevalence rises."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T19:36:16Z",
+      "source": "firstpass PR #97: data/draft-explanations.json at commit 8812910, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Incidence = new cases divided by people at risk per unit of time; prevalence = existing cases divided by total population at a point in time.",
+          "page": 262
+        },
+        {
+          "part": "point",
+          "statement": "Increased survival time leaves incidence unchanged and increases prevalence.",
+          "page": 262,
+          "note": "the arrows in the table on this page extracted, but the row is a table entry, not prose"
+        },
+        {
+          "part": "right",
+          "statement": "Prevalence is approximately incidence multiplied by the duration of the disease.",
+          "page": 262
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Increased survival changes prevalence but not incidence.",
+          "page": 262
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Longer duration of disease raises prevalence at constant incidence.",
+          "page": 262
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Higher mortality or faster recovery lowers prevalence without changing incidence.",
+          "page": 262
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Reduction of risk factors lowers incidence.",
+          "page": 262
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Extensive vaccination lowers both incidence and prevalence.",
+          "page": 262
+        }
+      ]
     }
   ]
 }
