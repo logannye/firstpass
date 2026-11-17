@@ -23,10 +23,9 @@ import { loadExplanations, validateManifest, MANIFEST } from './approved-explana
 
 export const DRAFTS = new URL('../data/draft-explanations.json', import.meta.url);
 export const SHEET = new URL('../explanation-drafts.html', import.meta.url);
-// The book the pages are pages of is a PDF of 869 pages, and a page of the
-// book is 22 less than the page of the PDF it is on.
-const PDF_OFFSET = 22;
-export const LAST_BOOK_PAGE = 869 - PDF_OFFSET;
+// A page is always the page printed in the physical book. This is the last
+// one the book has.
+export const LAST_BOOK_PAGE = 847;
 
 export function loadDrafts(file = DRAFTS) { return JSON.parse(readFileSync(file, 'utf8')); }
 
@@ -131,7 +130,7 @@ function partMarkup(heading, text, checks) {
   const list = checks.map((check) => `<li${check.page === null ? ' class="nopage"' : ''}>${esc(check.statement)} <span class="page">`
     + (check.page === null
       ? `No page: ${esc(check.note)}`
-      : `p. ${check.page} (PDF p. ${check.page + PDF_OFFSET})`)
+      : `p. ${check.page}`)
     + `</span>${check.page !== null && check.note ? ` <span class="note">${esc(check.note)}</span>` : ''}</li>`).join('');
   return `<section class="part"><h3>${esc(heading)}</h3><p class="words">${esc(text)}</p><ul class="checks">${list}</ul></section>`;
 }

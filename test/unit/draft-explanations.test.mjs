@@ -102,8 +102,9 @@ test('the sheet shows each draft with its question, its key and its pages, and r
   assert.ok(html.includes('Not the &lt;i&gt;third&lt;/i&gt;.'));
   assert.doesNotMatch(html, /<b>question|<i>third/);
   assert.ok(html.includes('Fixture book, 2026'));
-  // A book page is shown with the page of the PDF it is on.
-  assert.ok(html.includes('p. 296 (PDF p. 318)'));
+  // A page is the page of the physical book, and only that: no page of a PDF.
+  assert.match(html, /<span class="page">p\. 296<\/span>/);
+  assert.doesNotMatch(html, /PDF/);
   assert.ok(html.includes('No page: not found in the book'));
   assert.match(html, /B\. Second[^<]*<span[^>]*>Correct answer/);
   // A figure of the bank's is written into the page, so the page is whole

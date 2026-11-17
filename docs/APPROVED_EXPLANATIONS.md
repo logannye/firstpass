@@ -111,7 +111,7 @@ A draft is `{ id, questionHash, parts, checks }` and nothing else: a status, a
 reviewer or a time on a draft is refused. `checks` lists each statement of
 fact in the draft with the part it is in and the page of the book named by the
 file's `pagesOf` on which it was checked, or `null` with a note saying why
-there is none. Pages are pages of the book, not of a PDF of it. Nothing but
+there is none. A page is the page printed in the physical book, and is shown as that alone. Nothing but
 this tool reads the drafts file: it is not seeded and not served.
 
 `approve` moves the named drafts into the manifest. The reviewer's name, the

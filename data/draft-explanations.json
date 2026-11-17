@@ -251,7 +251,7 @@
           "part": "point",
           "statement": "A serum albumin concentration of 1.9 g/dL is low (reference range 3.5-5.5 g/dL).",
           "page": null,
-          "note": "Found in the front matter, page xviii ('Selected USMLE Laboratory Values', file pdf020_book-02.txt), which has no arabic book page number."
+          "note": "Found in the front matter, page xviii ('Selected USMLE Laboratory Values'), which has no arabic book page number."
         },
         {
           "part": "point",
@@ -343,7 +343,7 @@
           "part": "wrong.F",
           "statement": "A serum creatinine concentration of 0.4 mg/dL is not increased (reference range 0.6-1.2 mg/dL).",
           "page": null,
-          "note": "The reference range is in the front matter, page xviii (file pdf020_book-02.txt), which has no arabic book page number; it is the adult range, and First Aid gives no pediatric range."
+          "note": "The reference range is in the front matter, page xviii, which has no arabic book page number; it is the adult range, and First Aid gives no pediatric range."
         },
         {
           "part": "wrong.F",
