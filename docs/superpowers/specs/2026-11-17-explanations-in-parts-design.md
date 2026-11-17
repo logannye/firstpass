@@ -112,3 +112,12 @@ them says "An explanation is not available for this question." under each of
 its other questions (the review page's rule since PR #88). With 20 of 684
 explained that is most questions of most blocks. Whether to keep that line is
 a question for the day explanations are first loaded.
+
+## Afterwards: the first batch was approved (2026-11-17)
+
+Logan read the 20 drafts on the reading page and said: "They look good,
+approve all 20". `approve` moved all 20 into the manifest with his name, the
+time of that message (2026-11-17T17:16:56Z) and the version he read
+(`data/draft-explanations.json` at commit `aaf869a`). The drafts file is
+empty again. Nothing was seeded into a database, and the public wording that
+says firstpass has no answer explanations was not changed.

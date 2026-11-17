@@ -1,5 +1,14 @@
 # Approved explanation content
 
+**Status, 2026-11-17:** 20 of the bank's 684 questions have an approved
+explanation in `data/approved-explanations.json`
+(`node tools/approved-explanations.mjs` reports `approved: 20, missing: 664`).
+Logan read the 20 drafts and approved all of them on 2026-11-17; each entry
+records his name, the time of that approval and the version he read. Seeding
+them into a database is a separate step that this change does not take. The
+paragraph below describes the branch that first added the plumbing, when the
+manifest was empty.
+
 This branch supplies private storage, validation, and completed-answer display.
 It supplies **no medical explanation content**. The version-1 manifest at
 `data/approved-explanations.json` is intentionally empty: coverage is 0/604.
@@ -82,8 +91,8 @@ question generation, or batch-5 resumption belongs in this change.
 ## Explanations in parts, and drafts (2026-11-17)
 
 Design: `docs/superpowers/specs/2026-11-17-explanations-in-parts-design.md`.
-The bank is 684 questions and the manifest is still empty
-(`node tools/approved-explanations.mjs` reports `approved: 0`).
+The bank is 684 questions. The first 20 explanations in parts were drafted,
+read by Logan and approved on 2026-11-17 (see the status at the top).
 
 An entry may carry `parts` beside its six fields:
 `{ point, right, wrong: { <letter>: ... } }`, with one `wrong` entry for every

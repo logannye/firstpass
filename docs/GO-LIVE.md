@@ -1075,8 +1075,9 @@ In the order that unblocks the most.
 - **A finished study block is kept and can be opened again**, from the end
   screen of the block, from the dashboard's recent blocks and from
   `/dashboard/blocks`: one question at a time, with the answer given and the
-  key marked on its options, and the explanation when one is approved (none
-  is in `data/approved-explanations.json` today). Its score is not stored;
+  key marked on its options, and the explanation when one is approved (20 are in
+  `data/approved-explanations.json` since 2026-11-17; a question shows one
+  only after the bank is seeded with them, which is a separate step). Its score is not stored;
   the page and the dashboard count it again from the stored answers and
   today's key. From the instant in `ACTIVITY_START`
   (`lib/exam/activity-core.ts`) the time on each question and each change of
@@ -1234,12 +1235,14 @@ back on (see "Once the vendor accounts exist").
   repeats and scores the new questions separately; choosing new
   questions first is a later piece of work.
 - A finished study block can be opened again from its end screen and from
-  the dashboard, one question at a time. No question has an explanation
-  yet. Time on each question is recorded only from the instant in
+  the dashboard, one question at a time. Twenty questions have an approved
+  explanation in the repository since 2026-11-17; they are shown only after
+  the bank is seeded with them, which is a separate step. Time on each question is recorded only from the instant in
   `ACTIVITY_START`; the reports built on it (pacing, answer changes,
   stamina) are a later piece of work.
 - The bank is a little more than one exam day. Its blind readers are
   automated. Logan, a physician, reads the questions himself; since
   2026-11-14 that reading is his own and no batch waits for it to ship.
-  Explanations can be shown after a finished block or day, but no approved
-  explanation text exists yet for any question.
+  Explanations can be shown after a finished block or day, and approved
+  explanation text exists for 20 of the 684 questions (2026-11-17,
+  `docs/APPROVED_EXPLANATIONS.md`).
