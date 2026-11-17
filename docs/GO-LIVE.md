@@ -1076,8 +1076,8 @@ In the order that unblocks the most.
   screen of the block, from the dashboard's recent blocks and from
   `/dashboard/blocks`: one question at a time, with the answer given and the
   key marked on its options, and the explanation when one is approved (20 are in
-  `data/approved-explanations.json` since 2026-11-17; a question shows one
-  only after the bank is seeded with them, which is a separate step). Its score is not stored;
+  `data/approved-explanations.json` since 2026-11-17, and the live bank was
+  seeded with them that day at 17:33 UTC). Its score is not stored;
   the page and the dashboard count it again from the stored answers and
   today's key. From the instant in `ACTIVITY_START`
   (`lib/exam/activity-core.ts`) the time on each question and each change of
@@ -1236,8 +1236,9 @@ back on (see "Once the vendor accounts exist").
   questions first is a later piece of work.
 - A finished study block can be opened again from its end screen and from
   the dashboard, one question at a time. Twenty questions have an approved
-  explanation in the repository since 2026-11-17; they are shown only after
-  the bank is seeded with them, which is a separate step. Time on each question is recorded only from the instant in
+  explanation since 2026-11-17, loaded into the live bank that day at 17:33
+  UTC and read back from the database; the pages have not been read with one
+  in a signed-in browser on the live site. Time on each question is recorded only from the instant in
   `ACTIVITY_START`; the reports built on it (pacing, answer changes,
   stamina) are a later piece of work.
 - The bank is a little more than one exam day. Its blind readers are
