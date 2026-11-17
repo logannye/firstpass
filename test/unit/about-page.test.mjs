@@ -14,7 +14,8 @@ import { createRequire } from 'node:module';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
-import { viewerStandIn } from './viewer-stand-in.mjs';
+import * as signedInCopy from '../../lib/site/signed-in-copy.ts';
+import { planStandIn, viewerStandIn } from './viewer-stand-in.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
 import { POSITIONING } from '../../lib/site/positioning.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
@@ -250,6 +251,7 @@ test('the plans page gives a search result its own line only while something is 
     '@/lib/site/pricing-copy': { ...pricingCopy, shownOffer: () => offer },
     '@/lib/site/page-metadata': pageMetadataModule,
     '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
+    '@/components/site/Wordmark': { Mark: () => null }, '@/lib/site/signed-in-copy': signedInCopy, './PlanHeld': planStandIn(),
   });
   for (const offer of ['one_payment', 'capped']) {
     const meta = await pricing(true, offer).generateMetadata({}, layout);

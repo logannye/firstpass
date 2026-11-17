@@ -93,7 +93,7 @@ sentence "An account is free.", in the two guides that have it, is left out.
 free account"; the Full access card is unchanged, and its button already leads a signed-in reader straight
 to the purchase. Full access held: the Full access card says "You have full access." with "See your plan"
 (to the dashboard's plan section) in place of the button and the refund line, and the Free card has no
-action. Access unreadable: the Free card offers "Go to your dashboard" and the rest is unchanged.
+action. Access unreadable: the Free card has no action, no plan is named as theirs, and the rest is unchanged.
 
 **`/about`, `/privacy`, `/terms`, `/credits`, "not found".** Header and footer as above. "Not found" offers
 "Go to your dashboard" in place of "Sign in".

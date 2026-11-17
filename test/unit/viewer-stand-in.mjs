@@ -10,3 +10,9 @@ export const viewerStandIn = (who = () => null) => ({
   SignedInAs: ({ className }) => (who() ? jsx.jsx('p', { className, children: signedInAs(who().email) }) : null),
   ViewerEmail: ({ className }) => (who()?.email ? jsx.jsx('span', { className, children: who().email }) : null),
 });
+
+// The same for app/pricing/PlanHeld.tsx: `which` answers what plan the reader
+// holds ('signed_out', 'free', 'full' or 'unknown').
+export const planStandIn = (which = () => 'signed_out') => ({
+  ForPlan: ({ signedOut, free, full, unknown }) => ({ signed_out: signedOut, free, full, unknown })[which()] ?? null,
+});

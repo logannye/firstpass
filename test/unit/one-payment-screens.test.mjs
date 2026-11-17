@@ -9,6 +9,8 @@ import assert from 'node:assert/strict';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
+import * as signedInCopy from '../../lib/site/signed-in-copy.ts';
+import { planStandIn } from './viewer-stand-in.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
 import * as terms from '../../lib/billing/terms.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
@@ -210,6 +212,7 @@ function pricingPage() {
     '@/lib/billing/runtime': { billingOffersLive: () => true }, '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
     '@/lib/site/page-metadata': pageMetadataModule,
     '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
+    '@/components/site/Wordmark': { Mark: () => null }, '@/lib/site/signed-in-copy': signedInCopy, './PlanHeld': planStandIn(),
   });
   return renderToStaticMarkup(jsx.jsx(Pricing, {}));
 }
