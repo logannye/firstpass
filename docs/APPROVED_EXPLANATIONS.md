@@ -1,18 +1,30 @@
 # Approved explanation content
 
-**Status, 2026-11-17:** 20 of the bank's 684 questions have an approved
+**Status, 2026-11-17:** 40 of the bank's 684 questions have an approved
 explanation in `data/approved-explanations.json`
-(`node tools/approved-explanations.mjs` reports `approved: 20, missing: 664`).
-Logan read the 20 drafts and approved all of them on 2026-11-17; each entry
-records his name, the time of that approval and the version he read. On his
-instruction the live bank was seeded with them the same day, at 17:33 UTC
+(`node tools/approved-explanations.mjs` reports `approved: 40, missing: 644`),
+in two batches of 20. Each entry records Logan's name, the time of his
+approval and the version he read.
+
+The first batch (approved at 17:16:56 UTC, read at commit `aaf869a`) is in
+the live bank: on his instruction it was seeded the same day, at 17:33 UTC
 (`node --env-file=.env.local tools/seed-items.mjs`). Read back from the
 database afterwards: 684 live questions, each the same as the bank's; 20 with
 a stored explanation; each of the 20 passes `approvedExplanation`,
 `approvedParts` and `approvedPoint`; a stored record holds the six fields and
 `parts`, and none of the pages it was checked on. The review pages have not
-been read with one of them in a signed-in browser on the live site. The
-paragraph below describes the branch that first added the plumbing, when the
+been read with one of them in a signed-in browser on the live site.
+
+The second batch (q459 q201 q205 q206 q160 q144 q554 q217 q137 q609 q147 q13
+q192 q85 q628 q26 q618 q313 q351 q28) was approved by Logan at 18:03:29 UTC
+("Approve all 20"), as he read it at commit `650ef4d`: 256 statements, 229
+with a page of First Aid 2026 and 27 without. It is in the manifest only. The
+live bank has not been seeded with it (read at 18:05 UTC: 684 live questions,
+the 20 of the first batch with a stored explanation and no others), so no
+student sees these 20 until the bank is seeded again, which is Logan's to say. Run from the manifest, the
+site's own check passes for all 40. `data/draft-explanations.json` is empty.
+
+The paragraph below describes the branch that first added the plumbing, when the
 manifest was empty.
 
 This branch supplies private storage, validation, and completed-answer display.
@@ -97,8 +109,9 @@ question generation, or batch-5 resumption belongs in this change.
 ## Explanations in parts, and drafts (2026-11-17)
 
 Design: `docs/superpowers/specs/2026-11-17-explanations-in-parts-design.md`.
-The bank is 684 questions. The first 20 explanations in parts were drafted,
-read by Logan and approved on 2026-11-17 (see the status at the top).
+The bank is 684 questions. The first 40 explanations in parts were drafted,
+read by Logan and approved on 2026-11-17, in two batches of 20 (see the
+status at the top).
 
 An entry may carry `parts` beside its six fields:
 `{ point, right, wrong: { <letter>: ... } }`, with one `wrong` entry for every

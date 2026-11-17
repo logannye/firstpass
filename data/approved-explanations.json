@@ -1874,6 +1874,1788 @@
           "note": "the book gives no age for two-word phrases; the entry rests on the ages it does give for first words and for a vocabulary of 50 to 200 words"
         }
       ]
+    },
+    {
+      "id": "q459",
+      "status": "approved",
+      "questionHash": "311aa28562f153f8b32e343edf929aac0ec7324f0a4ca5cf0e96837664a7b7a3",
+      "text": "Shock with pulmonary and systemic venous congestion after a large anterior myocardial infarction is cardiogenic shock. Cardiac output is decreased, and both systemic vascular resistance and pulmonary capillary wedge pressure are increased.\n\nWhy D is correct: This patient has ST-segment elevation across the anterior leads with hypotension, cool and clammy extremities, and almost no urine output, which indicates that the infarcted left ventricle is not perfusing the organs. Because the left ventricle cannot eject normally, cardiac output falls and pressure rises behind it; the wedge pressure is a measure of the pressure in the left atrium, and so of the filling pressure of the left ventricle, and the crackles and S3 are the signs that it is raised. The jugular venous distention shows that pressure has risen in the systemic veins as well. The low arterial pressure triggers sympathetic vasoconstriction, which raises systemic vascular resistance and accounts for the cool, clammy skin.\n\nWhy A is not correct: Cardiac output is decreased, not increased, when a large infarct impairs left ventricular pumping, and the wedge pressure is increased, not decreased, as the crackles in both lungs show. Only the increase in systemic vascular resistance in this set fits the patient.\n\nWhy B is not correct: An increased cardiac output driven by low systemic vascular resistance, with venous congestion, describes high-output heart failure, which is seen with conditions such as severe anemia, hyperthyroidism and arteriovenous shunting. This patient's hypotension, cool extremities and minimal urine output after an anterior infarction indicate a low cardiac output with vasoconstriction.\n\nWhy C is not correct: Increased cardiac output with decreased systemic vascular resistance and a low wedge pressure is the pattern of distributive shock, as in the first phase of sepsis or in a severe allergic reaction, in which systemic vasodilation leaves the skin warm and dry. This patient's extremities are cool and clammy, and the jugular venous distention and crackles indicate high filling pressures.\n\nWhy E is not correct: Decreased cardiac output with increased systemic vascular resistance and a low wedge pressure is the pattern of hypovolemic shock, in which loss of blood or body fluid lowers filling pressures. This patient's crackles and S3 show that the pressure behind the left ventricle is increased, not decreased, and his distended neck veins rule out volume depletion.\n\nWhy F is not correct: The decreased cardiac output and increased wedge pressure in this set fit a failing left ventricle, but systemic vascular resistance increases in cardiogenic shock. Shock with low resistance from systemic vasodilation leaves the skin warm and dry, whereas this patient's extremities are cool and clammy.",
+      "parts": {
+        "point": "Shock with pulmonary and systemic venous congestion after a large anterior myocardial infarction is cardiogenic shock. Cardiac output is decreased, and both systemic vascular resistance and pulmonary capillary wedge pressure are increased.",
+        "right": "This patient has ST-segment elevation across the anterior leads with hypotension, cool and clammy extremities, and almost no urine output, which indicates that the infarcted left ventricle is not perfusing the organs. Because the left ventricle cannot eject normally, cardiac output falls and pressure rises behind it; the wedge pressure is a measure of the pressure in the left atrium, and so of the filling pressure of the left ventricle, and the crackles and S3 are the signs that it is raised. The jugular venous distention shows that pressure has risen in the systemic veins as well. The low arterial pressure triggers sympathetic vasoconstriction, which raises systemic vascular resistance and accounts for the cool, clammy skin.",
+        "wrong": {
+          "A": "Cardiac output is decreased, not increased, when a large infarct impairs left ventricular pumping, and the wedge pressure is increased, not decreased, as the crackles in both lungs show. Only the increase in systemic vascular resistance in this set fits the patient.",
+          "B": "An increased cardiac output driven by low systemic vascular resistance, with venous congestion, describes high-output heart failure, which is seen with conditions such as severe anemia, hyperthyroidism and arteriovenous shunting. This patient's hypotension, cool extremities and minimal urine output after an anterior infarction indicate a low cardiac output with vasoconstriction.",
+          "C": "Increased cardiac output with decreased systemic vascular resistance and a low wedge pressure is the pattern of distributive shock, as in the first phase of sepsis or in a severe allergic reaction, in which systemic vasodilation leaves the skin warm and dry. This patient's extremities are cool and clammy, and the jugular venous distention and crackles indicate high filling pressures.",
+          "E": "Decreased cardiac output with increased systemic vascular resistance and a low wedge pressure is the pattern of hypovolemic shock, in which loss of blood or body fluid lowers filling pressures. This patient's crackles and S3 show that the pressure behind the left ventricle is increased, not decreased, and his distended neck veins rule out volume depletion.",
+          "F": "The decreased cardiac output and increased wedge pressure in this set fit a failing left ventricle, but systemic vascular resistance increases in cardiogenic shock. Shock with low resistance from systemic vasodilation leaves the skin warm and dry, whereas this patient's extremities are cool and clammy."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cardiogenic shock (causes include myocardial infarction) has decreased cardiac output, increased systemic vascular resistance and increased pulmonary capillary wedge pressure.",
+          "page": 317,
+          "note": "read from the arrows in the shock table on this page; the arrows extracted legibly"
+        },
+        {
+          "part": "point",
+          "statement": "ST-segment elevation in V1-V2, V3-V4 and V5-V6 localizes to the anteroseptal, anteroapical and anterolateral wall, so elevation in V1 through V5 is an anterior ST-elevation infarct.",
+          "page": 309
+        },
+        {
+          "part": "right",
+          "statement": "Shock is inadequate organ perfusion; in cardiogenic shock the mechanism is left heart dysfunction.",
+          "page": 317
+        },
+        {
+          "part": "right",
+          "statement": "The wedge pressure stands for left atrial pressure and the end-diastolic pressure of the left ventricle.",
+          "page": 298
+        },
+        {
+          "part": "right",
+          "statement": "An S3, rales and jugular venous distention are signs of heart failure; increased pulmonary venous pressure causes transudation of fluid into the lungs.",
+          "page": 316
+        },
+        {
+          "part": "right",
+          "statement": "A fall in arterial pressure reduces baroreceptor firing, which increases sympathetic outflow and causes vasoconstriction.",
+          "page": 298,
+          "note": "the page describes this reflex as the compensatory response in hypovolemic shock; it is applied here to cardiogenic shock, where the increase in systemic vascular resistance itself is on First Aid 2026 p. 317"
+        },
+        {
+          "part": "right",
+          "statement": "The skin is cold and clammy in cardiogenic shock.",
+          "page": 317
+        },
+        {
+          "part": "wrong.A",
+          "statement": "In cardiogenic shock cardiac output is decreased and pulmonary capillary wedge pressure is increased.",
+          "page": 317
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Pulmonary edema results from increased pulmonary venous pressure.",
+          "page": 316
+        },
+        {
+          "part": "wrong.B",
+          "statement": "High-output heart failure has increased cardiac output due to decreased systemic vascular resistance (vasodilation or arteriovenous shunting), presents with pulmonary and/or systemic venous congestion, and is caused by severe anemia and hyperthyroidism among others.",
+          "page": 317
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Distributive shock from early sepsis or anaphylaxis is due to systemic vasodilation, with increased cardiac output, decreased systemic vascular resistance, decreased wedge pressure and warm, dry skin.",
+          "page": 317
+        },
+        {
+          "part": "wrong.E",
+          "statement": "In hypovolemic shock, from loss of blood or fluid, cardiac output is decreased, systemic vascular resistance is increased, and central venous and wedge pressures are decreased.",
+          "page": 317
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Jugular venous distention reflects increased venous pressure.",
+          "page": 316
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Systemic vascular resistance is increased in cardiogenic shock; the forms of shock with decreased resistance are those due to systemic vasodilation, in which the skin is warm and dry.",
+          "page": 317
+        }
+      ]
+    },
+    {
+      "id": "q201",
+      "status": "approved",
+      "questionHash": "11058cfd0adc0ba676397e744047c885ed72ba316bf944517ba5a3aa827528ff",
+      "text": "Severe hypertriglyceridemia with pancreatitis, eruptive xanthomas, an enlarged liver, and a creamy layer on stored blood indicates accumulation of chylomicrons caused by deficient lipoprotein lipase activity. The fall in triglyceride concentration on a diet very low in fat fits, because chylomicrons carry dietary triglyceride.\n\nWhy E is correct: Lipoprotein lipase clears triglyceride from chylomicrons and VLDL in the bloodstream. Without it, chylomicrons remain in the blood, which accounts for the creamy layer that forms on the stored sample and for a triglyceride concentration of 3400 mg/dL. The disorder is autosomal recessive, consistent with an affected sister, and it presents with pancreatitis, eruptive xanthomas, and enlargement of the liver and spleen. Because chylomicrons are the particles that carry dietary triglyceride, the triglyceride concentration decreased when dietary fat was restricted.\n\nWhy A is not correct: HMG-CoA reductase is the rate-determining enzyme of cholesterol synthesis. Reduced activity would lower cholesterol production; it would not leave dietary triglyceride circulating as chylomicrons, which is what the creamy layer and the response to a low-fat diet show.\n\nWhy B is not correct: Hormone-sensitive lipase releases fatty acids from the triglyceride held in fat cells. A deficiency would affect the release of stored fat, not the removal of chylomicrons from the blood, and would not explain a triglyceride concentration that falls when dietary fat is restricted.\n\nWhy C is not correct: Familial hypercholesterolemia results from LDL receptors that are missing or do not work. LDL cholesterol is high, and patients develop xanthomas over tendons, a corneal arcus, and early atherosclerosis. This boy has a triglyceride concentration of 3400 mg/dL, eruptive xanthomas, and pancreatitis, which is the pattern of chylomicron accumulation.\n\nWhy D is not correct: Lecithin-cholesterol acyltransferase converts free cholesterol in plasma to cholesteryl ester, a step HDL needs in order to mature. The triglycerides of chylomicrons are broken down by lipoprotein lipase, not by this enzyme, so its deficiency would not explain severe hypertriglyceridemia with a creamy layer on stored blood.",
+      "parts": {
+        "point": "Severe hypertriglyceridemia with pancreatitis, eruptive xanthomas, an enlarged liver, and a creamy layer on stored blood indicates accumulation of chylomicrons caused by deficient lipoprotein lipase activity. The fall in triglyceride concentration on a diet very low in fat fits, because chylomicrons carry dietary triglyceride.",
+        "right": "Lipoprotein lipase clears triglyceride from chylomicrons and VLDL in the bloodstream. Without it, chylomicrons remain in the blood, which accounts for the creamy layer that forms on the stored sample and for a triglyceride concentration of 3400 mg/dL. The disorder is autosomal recessive, consistent with an affected sister, and it presents with pancreatitis, eruptive xanthomas, and enlargement of the liver and spleen. Because chylomicrons are the particles that carry dietary triglyceride, the triglyceride concentration decreased when dietary fat was restricted.",
+        "wrong": {
+          "A": "HMG-CoA reductase is the rate-determining enzyme of cholesterol synthesis. Reduced activity would lower cholesterol production; it would not leave dietary triglyceride circulating as chylomicrons, which is what the creamy layer and the response to a low-fat diet show.",
+          "B": "Hormone-sensitive lipase releases fatty acids from the triglyceride held in fat cells. A deficiency would affect the release of stored fat, not the removal of chylomicrons from the blood, and would not explain a triglyceride concentration that falls when dietary fat is restricted.",
+          "C": "Familial hypercholesterolemia results from LDL receptors that are missing or do not work. LDL cholesterol is high, and patients develop xanthomas over tendons, a corneal arcus, and early atherosclerosis. This boy has a triglyceride concentration of 3400 mg/dL, eruptive xanthomas, and pancreatitis, which is the pattern of chylomicron accumulation.",
+          "D": "Lecithin-cholesterol acyltransferase converts free cholesterol in plasma to cholesteryl ester, a step HDL needs in order to mature. The triglycerides of chylomicrons are broken down by lipoprotein lipase, not by this enzyme, so its deficiency would not explain severe hypertriglyceridemia with a creamy layer on stored blood."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Lipoprotein lipase deficiency (type I hyperchylomicronemia) raises blood chylomicrons and triglycerides and causes pancreatitis, hepatosplenomegaly, eruptive xanthomas, and a creamy layer in the supernatant of a blood sample.",
+          "page": 92
+        },
+        {
+          "part": "point",
+          "statement": "Chylomicrons deliver dietary triglycerides to peripheral tissues.",
+          "page": 92
+        },
+        {
+          "part": "right",
+          "statement": "Lipoprotein lipase breaks down the triglyceride of chylomicrons and VLDL in the circulation.",
+          "page": 91
+        },
+        {
+          "part": "right",
+          "statement": "In lipoprotein lipase deficiency chylomicrons and triglycerides are increased in the blood and a creamy layer forms in the supernatant.",
+          "page": 92
+        },
+        {
+          "part": "right",
+          "statement": "Type I hyperchylomicronemia is autosomal recessive and presents with pancreatitis, hepatosplenomegaly, and eruptive xanthomas.",
+          "page": 92
+        },
+        {
+          "part": "right",
+          "statement": "Chylomicrons carry dietary triglyceride and are secreted by intestinal epithelial cells.",
+          "page": 92,
+          "note": "The page does not give dietary fat restriction as treatment; the text only links the stem's response to diet to the fact that chylomicrons carry dietary triglyceride."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "HMG-CoA reductase is the rate-determining enzyme of cholesterol synthesis.",
+          "page": 71
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Reduced HMG-CoA reductase activity lowers cholesterol synthesis.",
+          "page": 324,
+          "note": "Reasoning from the fact that this enzyme sets the rate of cholesterol synthesis (First Aid 2026 p. 71). This page says it of statins, which inhibit the enzyme; the arrow in its table did not extract."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Hormone-sensitive lipase breaks down the triglyceride stored in adipocytes.",
+          "page": 91
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Familial hypercholesterolemia: LDL receptors are missing or faulty; LDL and cholesterol are increased, with tendon xanthomas, corneal arcus and early atherosclerosis.",
+          "page": 92
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Lecithin-cholesterol acyltransferase esterifies cholesterol in plasma, and HDL cannot mature without it.",
+          "page": 91
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The triglycerides of circulating chylomicrons are degraded by lipoprotein lipase.",
+          "page": 91
+        }
+      ]
+    },
+    {
+      "id": "q205",
+      "status": "approved",
+      "questionHash": "ef31e1211926bbb1e96c27249afa6cf4727a33d02ebdaea0fd4c17702b420e91",
+      "text": "Constricting the efferent arteriole alone decreases renal plasma flow and increases the glomerular filtration rate, so the filtration fraction increases. The stem isolates this effect by stating that the infusion constricts the efferent arterioles and leaves the afferent arterioles unaffected.\n\nWhy D is correct: The efferent arteriole carries blood out of the glomerulus. Narrowing it adds resistance to flow through the kidney, so renal plasma flow decreases, and it raises the hydrostatic pressure in the glomerular capillaries upstream of the narrowing, so the glomerular filtration rate increases. Filtration fraction is the glomerular filtration rate divided by renal plasma flow; with the numerator increased and the denominator decreased, it must increase.\n\nWhy A is not correct: An increase in both renal plasma flow and glomerular filtration rate with no change in filtration fraction is the pattern of afferent arteriolar dilation, as prostaglandins produce. In this experiment the afferent arterioles are unaffected, and constriction of the efferent arterioles decreases renal plasma flow.\n\nWhy B is not correct: An increase in renal plasma flow with a decrease in glomerular filtration rate and filtration fraction is the reverse of every change that efferent constriction produces; it is what dilation of the efferent arteriole would be expected to do. The infusion in this experiment constricts that vessel.\n\nWhy C is not correct: An increase in glomerular filtration rate and filtration fraction with no change in renal plasma flow is the pattern of a decrease in plasma protein concentration, which increases filtration without altering flow. Constriction of the efferent arteriole does alter flow: renal plasma flow decreases.\n\nWhy E is not correct: A decrease in both renal plasma flow and glomerular filtration rate with no change in filtration fraction is the pattern of afferent arteriolar constriction. The stem states that the afferent arterioles are not affected, and efferent constriction increases the glomerular filtration rate.",
+      "parts": {
+        "point": "Constricting the efferent arteriole alone decreases renal plasma flow and increases the glomerular filtration rate, so the filtration fraction increases. The stem isolates this effect by stating that the infusion constricts the efferent arterioles and leaves the afferent arterioles unaffected.",
+        "right": "The efferent arteriole carries blood out of the glomerulus. Narrowing it adds resistance to flow through the kidney, so renal plasma flow decreases, and it raises the hydrostatic pressure in the glomerular capillaries upstream of the narrowing, so the glomerular filtration rate increases. Filtration fraction is the glomerular filtration rate divided by renal plasma flow; with the numerator increased and the denominator decreased, it must increase.",
+        "wrong": {
+          "A": "An increase in both renal plasma flow and glomerular filtration rate with no change in filtration fraction is the pattern of afferent arteriolar dilation, as prostaglandins produce. In this experiment the afferent arterioles are unaffected, and constriction of the efferent arterioles decreases renal plasma flow.",
+          "B": "An increase in renal plasma flow with a decrease in glomerular filtration rate and filtration fraction is the reverse of every change that efferent constriction produces; it is what dilation of the efferent arteriole would be expected to do. The infusion in this experiment constricts that vessel.",
+          "C": "An increase in glomerular filtration rate and filtration fraction with no change in renal plasma flow is the pattern of a decrease in plasma protein concentration, which increases filtration without altering flow. Constriction of the efferent arteriole does alter flow: renal plasma flow decreases.",
+          "E": "A decrease in both renal plasma flow and glomerular filtration rate with no change in filtration fraction is the pattern of afferent arteriolar constriction. The stem states that the afferent arterioles are not affected, and efferent constriction increases the glomerular filtration rate."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Efferent arteriole constriction increases GFR, decreases RPF and increases filtration fraction.",
+          "page": 601
+        },
+        {
+          "part": "right",
+          "statement": "The efferent arteriole is the vessel leaving the glomerulus.",
+          "page": 601,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "right",
+          "statement": "Efferent constriction decreases renal plasma flow and increases the glomerular filtration rate.",
+          "page": 601
+        },
+        {
+          "part": "right",
+          "statement": "Efferent constriction adds resistance to renal blood flow and raises glomerular capillary hydrostatic pressure, which is why flow falls and filtration rises.",
+          "page": null,
+          "note": "not found in First Aid in words; searched: efferent arteriole, filtration, net filtration pressure. First Aid 2026 p. 601 gives the net filtration pressure formula (which contains glomerular capillary hydrostatic pressure) and the table of resulting changes, but does not state the mechanism."
+        },
+        {
+          "part": "right",
+          "statement": "Filtration fraction = GFR / RPF.",
+          "page": 601
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Prostaglandins preferentially dilate the afferent arteriole; RPF and GFR both increase, so filtration fraction does not change.",
+          "page": 601,
+          "note": "carried by a figure label on this page whose arrows did not extract (the words 'so no ∆ FF' did); the direction is also the reverse of the table row for afferent constriction on the same page"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Efferent constriction decreases renal plasma flow.",
+          "page": 601
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Efferent constriction decreases RPF and increases GFR and filtration fraction, so the option is the reverse of all three.",
+          "page": 601
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Dilation of the efferent arteriole would be expected to increase RPF and decrease GFR and filtration fraction.",
+          "page": null,
+          "note": "inference, not stated: First Aid 2026 p. 601 prints a table row for efferent constriction only; the pattern for efferent dilation is taken as its reverse. Searched: efferent arteriole, ACE inhibitors."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A decrease in plasma protein concentration increases GFR, leaves RPF unchanged and increases filtration fraction.",
+          "page": 601
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Efferent constriction decreases renal plasma flow.",
+          "page": 601
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Afferent arteriole constriction decreases GFR and RPF and leaves filtration fraction unchanged.",
+          "page": 601
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Efferent constriction increases GFR.",
+          "page": 601
+        }
+      ]
+    },
+    {
+      "id": "q206",
+      "status": "approved",
+      "questionHash": "a1225082e0bea0bfaf8a81cfc52c9833a35e5ed6f687d15f68966207816ca70a",
+      "text": "An abrupt change to a hemagglutinin of a new subtype, with the rest of the genome carried over from a circulating human strain, is antigenic shift, which arises when influenza viruses exchange genome segments. The swine infected with both human and avian viruses are a host in which two different strains could meet in one cell.\n\nWhy E is correct: Influenza virus has a segmented RNA genome. When two different influenza viruses infect the same cell, they can exchange segments, yielding a virus that carries segments from both. The new strain kept the genes of the previous year's human strain but acquired a hemagglutinin of a subtype new to humans, which is what the swap of the segment carrying the hemagglutinin gene in a co-infected animal would produce. A virus changed this abruptly can cause a pandemic, as in this outbreak.\n\nWhy A is not correct: Point mutations accumulating in the hemagglutinin or neuraminidase genes produce antigenic drift: gradual small changes in those proteins, responsible for the ordinary epidemics of each influenza season. This strain has a hemagglutinin of an entirely different subtype while its other genes are nearly unchanged, and it is causing a pandemic, which is the pattern of shift, not drift.\n\nWhy B is not correct: Complementation describes a virus with a mutation that leaves one of its proteins nonfunctional being rescued by a working copy of that protein made by a second virus in the same cell. It explains how a defective virus manages to replicate; it does not explain a strain whose hemagglutinin is of a new subtype while its remaining genes match last year's human strain.\n\nWhy C is not correct: Homologous recombination swaps stretches of sequence between two similar nucleic acid molecules where they cross over. Here one whole gene has been replaced and every other gene is unchanged, which is a whole segment of the divided influenza genome changing hands between co-infecting viruses, not a crossover within a molecule; that is reassortment.\n\nWhy D is not correct: In phenotypic mixing, a cell infected by two viruses releases progeny in which the genome of one virus is packaged inside the outer proteins of the other. The borrowed coat is not encoded by the genome inside it, so it is lost after the next round of infection; a hemagglutinin found in a strain that is spreading from patient to patient must be encoded by that strain's own genes.",
+      "parts": {
+        "point": "An abrupt change to a hemagglutinin of a new subtype, with the rest of the genome carried over from a circulating human strain, is antigenic shift, which arises when influenza viruses exchange genome segments. The swine infected with both human and avian viruses are a host in which two different strains could meet in one cell.",
+        "right": "Influenza virus has a segmented RNA genome. When two different influenza viruses infect the same cell, they can exchange segments, yielding a virus that carries segments from both. The new strain kept the genes of the previous year's human strain but acquired a hemagglutinin of a subtype new to humans, which is what the swap of the segment carrying the hemagglutinin gene in a co-infected animal would produce. A virus changed this abruptly can cause a pandemic, as in this outbreak.",
+        "wrong": {
+          "A": "Point mutations accumulating in the hemagglutinin or neuraminidase genes produce antigenic drift: gradual small changes in those proteins, responsible for the ordinary epidemics of each influenza season. This strain has a hemagglutinin of an entirely different subtype while its other genes are nearly unchanged, and it is causing a pandemic, which is the pattern of shift, not drift.",
+          "B": "Complementation describes a virus with a mutation that leaves one of its proteins nonfunctional being rescued by a working copy of that protein made by a second virus in the same cell. It explains how a defective virus manages to replicate; it does not explain a strain whose hemagglutinin is of a new subtype while its remaining genes match last year's human strain.",
+          "C": "Homologous recombination swaps stretches of sequence between two similar nucleic acid molecules where they cross over. Here one whole gene has been replaced and every other gene is unchanged, which is a whole segment of the divided influenza genome changing hands between co-infecting viruses, not a crossover within a molecule; that is reassortment.",
+          "D": "In phenotypic mixing, a cell infected by two viruses releases progeny in which the genome of one virus is packaged inside the outer proteins of the other. The borrowed coat is not encoded by the genome inside it, so it is lost after the next round of infection; a hemagglutinin found in a strain that is spreading from patient to patient must be encoded by that strain's own genes."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Reassortment of the genome segments of influenza virus has the potential to cause antigenic shift.",
+          "page": 159
+        },
+        {
+          "part": "point",
+          "statement": "Antigenic shift follows infection of one cell by two different segmented viruses (for example swine and human influenza viruses).",
+          "page": 166
+        },
+        {
+          "part": "right",
+          "statement": "Influenza viruses have a segmented RNA genome.",
+          "page": 166
+        },
+        {
+          "part": "right",
+          "statement": "When two different segmented viruses infect one cell, RNA segments reassort and a dramatically different virus results.",
+          "page": 166
+        },
+        {
+          "part": "right",
+          "statement": "Antigenic shift causes major global outbreaks (pandemics).",
+          "page": 166
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Random mutation in the hemagglutinin or neuraminidase genes causes minor changes in those proteins (antigenic drift) and local seasonal outbreaks.",
+          "page": 166
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In complementation, one of two viruses infecting a cell has a mutation giving a nonfunctional protein, and the other virus makes a functional protein that serves both.",
+          "page": 159
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Recombination exchanges genes between two molecules by crossing over where their sequences are alike.",
+          "page": 159
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Influenza virus has a segmented genome, and exchange of genetic material between segmented viruses is reassortment.",
+          "page": 159
+        },
+        {
+          "part": "wrong.D",
+          "statement": "In phenotypic mixing, with simultaneous infection of a cell by two viruses, the genome of one can be coated with the surface proteins of the other.",
+          "page": 159
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Progeny from the next infection by such a virus have the coat encoded by their own genetic material, so the borrowed coat is not inherited.",
+          "page": 159
+        },
+        {
+          "part": "right",
+          "statement": "The hemagglutinin gene is carried on a genome segment of its own.",
+          "page": null,
+          "note": "not stated in the book; searched: hemagglutinin, segment, reassortment"
+        }
+      ]
+    },
+    {
+      "id": "q160",
+      "status": "approved",
+      "questionHash": "8f489703fbb09ec24a2df8459c748f94b454930eed1fb1c5ebe8e3ac4039a793",
+      "text": "The right main bronchus is the wider of the two and continues more nearly in line with the trachea, so an inhaled object usually ends up in the right lung. Sudden coughing and wheezing while eating, with findings limited to one lung, indicate aspiration.\n\nWhy E is correct: This child's abrupt cough and wheeze while eating peanuts, with decreased breath sounds and hyperinflation confined to the right lung, indicate a peanut lodged in the right main bronchus. The right main bronchus has a larger caliber than the left and descends more vertically, so it lies closer to a straight continuation of the trachea. An inhaled object therefore passes into it more readily than into the left main bronchus.\n\nWhy A is not correct: A course beneath the aortic arch describes the left main bronchus, not the right. A relation to the aorta also would not direct an inhaled object; the caliber and angle of the bronchus do.\n\nWhy B is not correct: The right main bronchus is shorter than the left and so does have fewer rings of cartilage, but the number of rings has no bearing on which way an inhaled object goes. The object enters the right side because that bronchus is wider and runs more vertically.\n\nWhy C is not correct: A longer length and narrower lumen describe the left main bronchus. The right main bronchus is shorter and wider than the left, and its wider lumen is one of the reasons an inhaled object enters it.\n\nWhy D is not correct: The trachea divides into the two main bronchi at a single point, the carina, so the right main bronchus does not arise more posteriorly than the left. The object enters the right side because that bronchus is wider and more vertical.",
+      "parts": {
+        "point": "The right main bronchus is the wider of the two and continues more nearly in line with the trachea, so an inhaled object usually ends up in the right lung. Sudden coughing and wheezing while eating, with findings limited to one lung, indicate aspiration.",
+        "right": "This child's abrupt cough and wheeze while eating peanuts, with decreased breath sounds and hyperinflation confined to the right lung, indicate a peanut lodged in the right main bronchus. The right main bronchus has a larger caliber than the left and descends more vertically, so it lies closer to a straight continuation of the trachea. An inhaled object therefore passes into it more readily than into the left main bronchus.",
+        "wrong": {
+          "A": "A course beneath the aortic arch describes the left main bronchus, not the right. A relation to the aorta also would not direct an inhaled object; the caliber and angle of the bronchus do.",
+          "B": "The right main bronchus is shorter than the left and so does have fewer rings of cartilage, but the number of rings has no bearing on which way an inhaled object goes. The object enters the right side because that bronchus is wider and runs more vertically.",
+          "C": "A longer length and narrower lumen describe the left main bronchus. The right main bronchus is shorter and wider than the left, and its wider lumen is one of the reasons an inhaled object enters it.",
+          "D": "The trachea divides into the two main bronchi at a single point, the carina, so the right main bronchus does not arise more posteriorly than the left. The object enters the right side because that bronchus is wider and more vertical."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Inhaled foreign bodies go to the right lung more often, since the right main bronchus is wider, more vertical and shorter than the left.",
+          "page": 681
+        },
+        {
+          "part": "point",
+          "statement": "Foreign body aspiration in a child presents with sudden onset while eating or playing and unilateral wheezing.",
+          "page": 743
+        },
+        {
+          "part": "right",
+          "statement": "The right main bronchus is wider and more vertical than the left.",
+          "page": 681
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The left main bronchus, not the right, passes beneath the aortic arch.",
+          "page": null,
+          "note": "not found in First Aid; searched: aortic arch, left main, left bronchus, main stem, mainstem. First Aid 2026 p. 681 gives only the relation of the carina to the ascending and descending aorta"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cartilage extends through the bronchi.",
+          "page": 680
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The right main bronchus is shorter than the left.",
+          "page": 681
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The number of cartilaginous rings follows the length of a bronchus (so the shorter right main bronchus has fewer).",
+          "page": null,
+          "note": "not found in First Aid; searched: cartilage, rings. This option is literally true of the right main bronchus but does not explain the aspiration; see report"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The right main bronchus is shorter and wider than the left, so longer and narrower describes the left.",
+          "page": 681
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The trachea bifurcates into the two main bronchi at the carina.",
+          "page": 681,
+          "note": "the text on this page states that the trachea bifurcates; the carina with the right and left bronchi arising from it is carried by the figure on this page"
+        }
+      ]
+    },
+    {
+      "id": "q144",
+      "status": "approved",
+      "questionHash": "f0f708678277943af0332c8cd6f0a1f6c9844a0df29f6eeab0f37641f88d43ba",
+      "text": "A sensitive topic that the patient has not raised himself is best opened by asking whether he is willing to discuss it. This man has gained weight over 2 years and has never mentioned it, so the physician does not yet know how he sees his weight or how ready he is to change.\n\nWhy D is correct: Asking whether it would be all right to talk about his weight makes the topic a shared item on the agenda of the visit instead of one imposed on him, and it leaves the choice with the patient. The question is neutral, and it opens a conversation in which the physician can learn how ready he is to change before any goal is proposed. Motivational interviewing, a counseling method used in obesity, starts from the patient's own mixed feelings about change and helps him work through them.\n\nWhy A is not correct: Asking how his eating habits affect his family assumes that his eating is the cause of his weight gain and implies that he is harming his family, before he has agreed to discuss his weight at all. Exploring what a habit costs the patient can have a place later in counseling, but as an opening this is a leading question that carries blame.\n\nWhy B is not correct: Announcing a referral to a dietitian who will tell him what to eat states a decision without asking the patient what he thinks or wants, and it hands the conversation to someone else. Concerns and solutions are meant to be worked out together with the patient, which cannot happen if he is simply told what will be done.\n\nWhy C is not correct: Saying that most people his size eat too much and move too little is a judgment about the patient based on his body size, made without asking anything about his own habits or circumstances. It is neither empathetic nor open-ended, and it gives him nothing to respond to except the criticism.\n\nWhy E is not correct: Telling him that he needs to lose at least 30 pounds sets a goal for the patient before the physician knows whether he is ready to change or what obstacles he faces. A goal suggested by the physician should follow an assessment of readiness and should be achievable for that patient; a directive given at the outset does neither.",
+      "parts": {
+        "point": "A sensitive topic that the patient has not raised himself is best opened by asking whether he is willing to discuss it. This man has gained weight over 2 years and has never mentioned it, so the physician does not yet know how he sees his weight or how ready he is to change.",
+        "right": "Asking whether it would be all right to talk about his weight makes the topic a shared item on the agenda of the visit instead of one imposed on him, and it leaves the choice with the patient. The question is neutral, and it opens a conversation in which the physician can learn how ready he is to change before any goal is proposed. Motivational interviewing, a counseling method used in obesity, starts from the patient's own mixed feelings about change and helps him work through them.",
+        "wrong": {
+          "A": "Asking how his eating habits affect his family assumes that his eating is the cause of his weight gain and implies that he is harming his family, before he has agreed to discuss his weight at all. Exploring what a habit costs the patient can have a place later in counseling, but as an opening this is a leading question that carries blame.",
+          "B": "Announcing a referral to a dietitian who will tell him what to eat states a decision without asking the patient what he thinks or wants, and it hands the conversation to someone else. Concerns and solutions are meant to be worked out together with the patient, which cannot happen if he is simply told what will be done.",
+          "C": "Saying that most people his size eat too much and move too little is a judgment about the patient based on his body size, made without asking anything about his own habits or circumstances. It is neither empathetic nor open-ended, and it gives him nothing to respond to except the criticism.",
+          "E": "Telling him that he needs to lose at least 30 pounds sets a goal for the patient before the physician knows whether he is ready to change or what obstacles he faces. A goal suggested by the physician should follow an assessment of readiness and should be achievable for that patient; a directive given at the outset does neither."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The physician should ask the patient's permission before raising a sensitive topic, such as weight, that the patient has not raised.",
+          "page": null,
+          "note": "Not stated for weight counseling in First Aid. First Aid 2026 p. 272 says to ask permission before discussing trauma, and First Aid 2026 p. 273 says to obtain the patient's permission before disclosing bad news; neither names weight. Searched: permission, motivational interviewing, obesity, weight, agenda, open-ended."
+        },
+        {
+          "part": "right",
+          "statement": "In patient-centered interviewing, concerns are identified and goals are set by developing a joint agenda between the physician and the patient.",
+          "page": 271
+        },
+        {
+          "part": "right",
+          "statement": "Appropriate responses are patient-centered and reflect ethical principles including autonomy.",
+          "page": 274
+        },
+        {
+          "part": "right",
+          "statement": "Assessing a patient's readiness for change is important for guiding the goals the physician suggests.",
+          "page": 272
+        },
+        {
+          "part": "right",
+          "statement": "Motivational interviewing supports a change of behavior by working on the patient's ambivalence about it, and is of use in obesity.",
+          "page": 272
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Motivational interviewing can include having the patient look at what a behavior is costing him.",
+          "page": 272
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The patient should be encouraged to speak freely without leading questions.",
+          "page": 271
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The physician works together with the patient to identify primary concerns and develop preferred solutions.",
+          "page": 271
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Appropriate responses are patient-centered, open-ended, and empathetic.",
+          "page": 274
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Assessing readiness for change guides physician-suggested goals, those goals should be achievable, and barriers that make behavior change difficult should be assessed.",
+          "page": 272
+        }
+      ]
+    },
+    {
+      "id": "q554",
+      "status": "approved",
+      "questionHash": "ffce6906d4350f66f07a83834e4fe35f21bca861843438b96fdd821e91bcd6b0",
+      "text": "In placenta accreta the chorionic villi attach directly to the myometrium because the decidua basalis that normally lies between them is deficient. The findings that give it away are a placenta implanted over the scar of earlier cesarean incisions, a placenta that does not separate, brisk bleeding on attempted manual removal, and villi attached to myometrium on pathologic examination.\n\nWhy A is correct: The decidua basalis is the maternal component of the placenta and is derived from the endometrium; the placenta normally attaches to it. Decidua forms poorly over scar tissue, such as the site of this patient's two earlier cesarean incisions, so a placenta that implants there anchors to the myometrium instead. That is what happened here: the placenta would not come away after the newborn was delivered, and pulling on it caused heavy bleeding. Hysterectomy is the treatment.\n\nWhy B is not correct: The decidua capsularis is the part of the decidua that covers the conceptus on the side facing the uterine cavity; the placenta does not form there. In this uterus the villi are fixed to the uterine wall at the implantation site, where the decidua basalis should lie.\n\nWhy C is not correct: The decidua parietalis lines the rest of the uterine cavity away from the implantation site and takes no part in attachment of the placenta. The abnormality in this patient is at the placental bed over the cesarean scar, where the decidua basalis should lie.\n\nWhy D is not correct: The myometrium is present in this uterus: it is the layer to which the villi are attached. In placenta accreta the placenta attaches to the myometrium without invading it, and what is missing is the decidual layer that should lie between the two.\n\nWhy E is not correct: The syncytiotrophoblast is fetal tissue: it covers the surface of the chorionic villi and makes hormones, hCG among them. In placenta accreta the trophoblast is present and anchors too deeply because the maternal decidua is deficient; nothing is missing on the fetal side, and the villi in this specimen are formed and attached.",
+      "parts": {
+        "point": "In placenta accreta the chorionic villi attach directly to the myometrium because the decidua basalis that normally lies between them is deficient. The findings that give it away are a placenta implanted over the scar of earlier cesarean incisions, a placenta that does not separate, brisk bleeding on attempted manual removal, and villi attached to myometrium on pathologic examination.",
+        "right": "The decidua basalis is the maternal component of the placenta and is derived from the endometrium; the placenta normally attaches to it. Decidua forms poorly over scar tissue, such as the site of this patient's two earlier cesarean incisions, so a placenta that implants there anchors to the myometrium instead. That is what happened here: the placenta would not come away after the newborn was delivered, and pulling on it caused heavy bleeding. Hysterectomy is the treatment.",
+        "wrong": {
+          "B": "The decidua capsularis is the part of the decidua that covers the conceptus on the side facing the uterine cavity; the placenta does not form there. In this uterus the villi are fixed to the uterine wall at the implantation site, where the decidua basalis should lie.",
+          "C": "The decidua parietalis lines the rest of the uterine cavity away from the implantation site and takes no part in attachment of the placenta. The abnormality in this patient is at the placental bed over the cesarean scar, where the decidua basalis should lie.",
+          "D": "The myometrium is present in this uterus: it is the layer to which the villi are attached. In placenta accreta the placenta attaches to the myometrium without invading it, and what is missing is the decidual layer that should lie between the two.",
+          "E": "The syncytiotrophoblast is fetal tissue: it covers the surface of the chorionic villi and makes hormones, hCG among them. In placenta accreta the trophoblast is present and anchors too deeply because the maternal decidua is deficient; nothing is missing on the fetal side, and the villi in this specimen are formed and attached."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In placenta accreta the placenta attaches to the myometrium instead of the overlying decidua basalis.",
+          "page": 657
+        },
+        {
+          "part": "right",
+          "statement": "The decidua basalis is the maternal component of the placenta and is derived from endometrium.",
+          "page": 634
+        },
+        {
+          "part": "right",
+          "statement": "The placenta normally attaches to the decidua basalis, which overlies the myometrium.",
+          "page": 657
+        },
+        {
+          "part": "right",
+          "statement": "Earlier cesarean delivery or other uterine surgery is a risk factor, because decidua forms poorly where the uterus is scarred.",
+          "page": 657
+        },
+        {
+          "part": "right",
+          "statement": "In placenta accreta the placenta is hard to separate after delivery, manual removal causes severe hemorrhage, and hysterectomy is the treatment.",
+          "page": 657
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The decidua capsularis covers the conceptus on the side facing the uterine cavity and is not the site where the placenta forms.",
+          "page": null,
+          "note": "not found in First Aid; searched: capsularis, parietalis, decidua vera, decidua. First Aid names only the decidua basalis (First Aid 2026 p. 634 and First Aid 2026 p. 657)."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The placenta's maternal component is the decidua basalis.",
+          "page": 634
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The decidua parietalis lines the uterine cavity away from the implantation site and takes no part in placental attachment.",
+          "page": null,
+          "note": "not found in First Aid; searched: capsularis, parietalis, decidua vera, decidua. First Aid names only the decidua basalis (First Aid 2026 p. 634 and First Aid 2026 p. 657)."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "In placenta accreta the placenta attaches to the myometrium without invading it.",
+          "page": 657
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The syncytiotrophoblast is the outer layer of the chorionic villi, a fetal component of the placenta, and secretes hormones such as hCG.",
+          "page": 634
+        },
+        {
+          "part": "wrong.E",
+          "statement": "In the placenta accreta spectrum trophoblastic tissue attaches or invades abnormally deeply into the uterine wall, where scarring has left the decidua deficient.",
+          "page": 657
+        }
+      ]
+    },
+    {
+      "id": "q217",
+      "status": "approved",
+      "questionHash": "edb76f69bf7a226914a7f1598bcb90b062720af92d47901c42ea016755ef1005",
+      "text": "Abruptly stopping long-term glucocorticoid treatment exposes a suppressed hypothalamic-pituitary-adrenal axis. This patient took prednisone for 2 years, has the round face, thin skin and bruising of glucocorticoid excess, and became weak, nauseated and hypotensive within days of running out.\n\nWhy E is correct: Exogenous glucocorticoid suppresses ACTH secretion, and without ACTH both adrenal glands atrophy, so once the drug is gone ACTH and cortisol are both decreased. Aldosterone is made in the zona glomerulosa, which is regulated mainly by angiotensin II and not by ACTH, so its secretion is preserved; this is consistent with the normal serum potassium concentration. The low blood pressure fits the loss of cortisol, without which arterioles respond poorly to catecholamines.\n\nWhy A is not correct: Increased ACTH together with increased cortisol is the pattern of an ACTH-secreting tumor, such as a pituitary adenoma, driving both adrenal glands. This patient's signs of glucocorticoid excess came from prednisone, which lowers ACTH, and she stopped it 4 days ago, so ACTH and cortisol are both decreased; aldosterone, which is regulated mainly by angiotensin II and not by ACTH, is unchanged, not increased.\n\nWhy B is not correct: Decreased cortisol with increased ACTH means the adrenal glands themselves have failed and the pituitary is no longer held back by negative feedback from cortisol. In this patient the failure lies above the adrenal glands: 2 years of prednisone suppressed ACTH secretion, and the decreased cortisol follows from that, so ACTH is decreased, not increased.\n\nWhy C is not correct: Increased ACTH with decreased cortisol and decreased aldosterone is the pattern of primary adrenal insufficiency, in which the glands themselves fail; it brings hyperkalemia and hyponatremia, and the high ACTH is accompanied by hyperpigmentation. This patient's sodium and potassium concentrations are normal, and her insufficiency comes from suppression of ACTH by long-term prednisone, which leaves aldosterone secretion intact.\n\nWhy D is not correct: Decreased ACTH with increased cortisol is the pattern of a cortisol-secreting adrenal tumor, which suppresses ACTH. This patient's glucocorticoid was prednisone, not cortisol from her own glands, and after 2 years of suppressed ACTH her adrenal glands are atrophied; with the drug stopped, cortisol is decreased, and she has the weakness, nausea and hypotension of insufficiency.\n\nWhy F is not correct: Decreased ACTH and decreased cortisol are expected when long-term prednisone is stopped abruptly, but aldosterone does not fall with them. Aldosterone secretion is regulated mainly by angiotensin II, not ACTH, so it is preserved when adrenal insufficiency results from loss of ACTH; the normal potassium concentration is consistent with this.",
+      "parts": {
+        "point": "Abruptly stopping long-term glucocorticoid treatment exposes a suppressed hypothalamic-pituitary-adrenal axis. This patient took prednisone for 2 years, has the round face, thin skin and bruising of glucocorticoid excess, and became weak, nauseated and hypotensive within days of running out.",
+        "right": "Exogenous glucocorticoid suppresses ACTH secretion, and without ACTH both adrenal glands atrophy, so once the drug is gone ACTH and cortisol are both decreased. Aldosterone is made in the zona glomerulosa, which is regulated mainly by angiotensin II and not by ACTH, so its secretion is preserved; this is consistent with the normal serum potassium concentration. The low blood pressure fits the loss of cortisol, without which arterioles respond poorly to catecholamines.",
+        "wrong": {
+          "A": "Increased ACTH together with increased cortisol is the pattern of an ACTH-secreting tumor, such as a pituitary adenoma, driving both adrenal glands. This patient's signs of glucocorticoid excess came from prednisone, which lowers ACTH, and she stopped it 4 days ago, so ACTH and cortisol are both decreased; aldosterone, which is regulated mainly by angiotensin II and not by ACTH, is unchanged, not increased.",
+          "B": "Decreased cortisol with increased ACTH means the adrenal glands themselves have failed and the pituitary is no longer held back by negative feedback from cortisol. In this patient the failure lies above the adrenal glands: 2 years of prednisone suppressed ACTH secretion, and the decreased cortisol follows from that, so ACTH is decreased, not increased.",
+          "C": "Increased ACTH with decreased cortisol and decreased aldosterone is the pattern of primary adrenal insufficiency, in which the glands themselves fail; it brings hyperkalemia and hyponatremia, and the high ACTH is accompanied by hyperpigmentation. This patient's sodium and potassium concentrations are normal, and her insufficiency comes from suppression of ACTH by long-term prednisone, which leaves aldosterone secretion intact.",
+          "D": "Decreased ACTH with increased cortisol is the pattern of a cortisol-secreting adrenal tumor, which suppresses ACTH. This patient's glucocorticoid was prednisone, not cortisol from her own glands, and after 2 years of suppressed ACTH her adrenal glands are atrophied; with the drug stopped, cortisol is decreased, and she has the weakness, nausea and hypotension of insufficiency.",
+          "F": "Decreased ACTH and decreased cortisol are expected when long-term prednisone is stopped abruptly, but aldosterone does not fall with them. Aldosterone secretion is regulated mainly by angiotensin II, not ACTH, so it is preserved when adrenal insufficiency results from loss of ACTH; the normal potassium concentration is consistent with this."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Abrupt cessation of chronic glucocorticoid therapy causes (tertiary) adrenal insufficiency through suppression of the hypothalamic-pituitary-adrenal axis.",
+          "page": 353
+        },
+        {
+          "part": "point",
+          "statement": "A round face, thinning of the skin and ecchymoses are findings of glucocorticoid excess (Cushing syndrome), of which exogenous glucocorticoids are a cause.",
+          "page": 352
+        },
+        {
+          "part": "point",
+          "statement": "Adrenal insufficiency causes weakness, gastrointestinal disturbance and (orthostatic) hypotension.",
+          "page": 353,
+          "note": "The page lists GI disturbances in general and nausea under acute adrenal insufficiency; hypotension is given as orthostatic hypotension."
+        },
+        {
+          "part": "right",
+          "statement": "Exogenous glucocorticoids decrease ACTH, which leads to bilateral adrenal atrophy.",
+          "page": 352
+        },
+        {
+          "part": "right",
+          "statement": "Excess glucocorticoid (cortisol) decreases CRH, ACTH and cortisol secretion.",
+          "page": 340
+        },
+        {
+          "part": "right",
+          "statement": "In adrenal insufficiency from loss of pituitary or hypothalamic drive, ACTH is decreased and cortisol is decreased.",
+          "page": 353,
+          "note": "The algorithm on this page gives ACTH as decreased or inappropriately normal in secondary and tertiary adrenal insufficiency; the draft says decreased, as the keyed row does."
+        },
+        {
+          "part": "right",
+          "statement": "Aldosterone is produced in the zona glomerulosa, which is regulated primarily by angiotensin II; the cortisol-producing zona fasciculata is regulated by ACTH.",
+          "page": 331,
+          "note": "Carried by the table within the figure on this page."
+        },
+        {
+          "part": "right",
+          "statement": "In secondary and tertiary adrenal insufficiency aldosterone synthesis is preserved and there is no hyperkalemia.",
+          "page": 353
+        },
+        {
+          "part": "right",
+          "statement": "Cortisol upregulates alpha-1 receptors on arterioles, increasing their sensitivity to norepinephrine and epinephrine.",
+          "page": 340
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An ACTH-secreting pituitary adenoma causes increased ACTH with increased cortisol and bilateral adrenal hyperplasia.",
+          "page": 352
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Exogenous glucocorticoids decrease ACTH.",
+          "page": 352
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aldosterone secretion is regulated primarily by angiotensin II, not ACTH.",
+          "page": 331,
+          "note": "Carried by the table within the figure on this page."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In primary adrenal insufficiency, decreased cortisol reduces negative feedback on the pituitary and ACTH production increases.",
+          "page": 353
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Adrenal insufficiency after stopping chronic glucocorticoid therapy is due to suppression of the axis above the adrenal glands, with decreased ACTH.",
+          "page": 353,
+          "note": "The page classes the state after long glucocorticoid treatment as tertiary (decreased hypothalamic CRH) and gives ACTH as decreased or inappropriately normal; the draft says decreased, as the keyed row does."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Primary adrenal insufficiency: decreased gland function gives decreased cortisol and decreased aldosterone, with hyponatremia, hyperkalemia, and hyperpigmentation that accompanies increased ACTH.",
+          "page": 353,
+          "note": "The page attributes the hyperpigmentation to MSH, which rises together with ACTH as a derivative of the same precursor."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Secondary and tertiary adrenal insufficiency preserve aldosterone synthesis.",
+          "page": 353
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A primary adrenal tumor that secretes cortisol decreases ACTH.",
+          "page": 352
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Exogenous glucocorticoids decrease ACTH and cause bilateral adrenal atrophy.",
+          "page": 352
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Aldosterone secretion is regulated primarily by angiotensin II, not ACTH.",
+          "page": 331,
+          "note": "Carried by the table within the figure on this page."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Aldosterone synthesis is preserved, and there is no hyperkalemia, in adrenal insufficiency that results from decreased ACTH or CRH.",
+          "page": 353
+        }
+      ]
+    },
+    {
+      "id": "q137",
+      "status": "approved",
+      "questionHash": "c1e38ecb555da5a5208d050964c3a2dafb4bdbea249f35fa362b09f3ec5fe451",
+      "text": "Valproate taken during pregnancy is associated with neural tube defects, which arise when the neural tube fails to close. High-dose folic acid begun before conception is recommended to lower that risk.\n\nWhy A is correct: The neural tube normally closes by week 4 of development; failure of the rostral neuropore to close causes anencephaly, and failure of the caudal neuropore to close causes the spina bifida group of defects. These defects are more frequent when the mother is short of folate and when the embryo is exposed to valproate, so this patient's pregnancy would be at increased risk. Because closure occurs so early, folic acid is started at least 1 month before conception and continued during pregnancy, and a high dose is recommended for women taking antiepileptic drugs.\n\nWhy B is not correct: Failure of the maxillary prominence to fuse with the merged medial nasal prominences produces a cleft lip. Antiepileptic drugs are associated with clefts as well, but preventing clefts is not the main purpose of folic acid before conception; it is given to lower the risk of neural tube defects.\n\nWhy C is not correct: Failure of neural crest cells to migrate to the distal colon leaves that segment without ganglion cells, which is Hirschsprung disease. That disorder is associated with RET mutations and Down syndrome, whereas the supplement recommended to this patient is given to support closure of the neural tube.\n\nWhy D is not correct: When the midgut does not rotate normally the bowel comes to rest in the wrong position, held by fibrous bands that can obstruct the duodenum, and it can twist on itself. Folic acid before conception is given to lower the risk of neural tube defects, the malformation most closely linked to valproate.\n\nWhy E is not correct: Neural crest cells migrate into the outflow tract to form the spiral septum that divides the truncus arteriosus into the ascending aorta and pulmonary trunk; failure leaves a persistent truncus arteriosus. Antiepileptic drugs are associated with cardiac defects as well, but folic acid before conception is given to lower the risk of neural tube defects.",
+      "parts": {
+        "point": "Valproate taken during pregnancy is associated with neural tube defects, which arise when the neural tube fails to close. High-dose folic acid begun before conception is recommended to lower that risk.",
+        "right": "The neural tube normally closes by week 4 of development; failure of the rostral neuropore to close causes anencephaly, and failure of the caudal neuropore to close causes the spina bifida group of defects. These defects are more frequent when the mother is short of folate and when the embryo is exposed to valproate, so this patient's pregnancy would be at increased risk. Because closure occurs so early, folic acid is started at least 1 month before conception and continued during pregnancy, and a high dose is recommended for women taking antiepileptic drugs.",
+        "wrong": {
+          "B": "Failure of the maxillary prominence to fuse with the merged medial nasal prominences produces a cleft lip. Antiepileptic drugs are associated with clefts as well, but preventing clefts is not the main purpose of folic acid before conception; it is given to lower the risk of neural tube defects.",
+          "C": "Failure of neural crest cells to migrate to the distal colon leaves that segment without ganglion cells, which is Hirschsprung disease. That disorder is associated with RET mutations and Down syndrome, whereas the supplement recommended to this patient is given to support closure of the neural tube.",
+          "D": "When the midgut does not rotate normally the bowel comes to rest in the wrong position, held by fibrous bands that can obstruct the duodenum, and it can twist on itself. Folic acid before conception is given to lower the risk of neural tube defects, the malformation most closely linked to valproate.",
+          "E": "Neural crest cells migrate into the outflow tract to form the spiral septum that divides the truncus arteriosus into the ascending aorta and pulmonary trunk; failure leaves a persistent truncus arteriosus. Antiepileptic drugs are associated with cardiac defects as well, but folic acid before conception is given to lower the risk of neural tube defects."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Neural tube defects are a failure of the neural tube to close completely and are associated with maternal folate deficiency or exposure to teratogens such as valproate.",
+          "page": 501
+        },
+        {
+          "part": "point",
+          "statement": "Antiepileptic drugs (most commonly valproate, carbamazepine, phenytoin, phenobarbital) cause neural tube defects, and high-dose folate supplementation is recommended.",
+          "page": 632
+        },
+        {
+          "part": "right",
+          "statement": "The neural tube closes by week 4 of development.",
+          "page": 501
+        },
+        {
+          "part": "right",
+          "statement": "Failure of the rostral neuropore to close causes anencephaly.",
+          "page": 501
+        },
+        {
+          "part": "right",
+          "statement": "Failure of the caudal neuropore to fuse by the 4th week causes spina bifida occulta, meningocele, myelomeningocele and myeloschisis.",
+          "page": 715
+        },
+        {
+          "part": "right",
+          "statement": "Supplemental folic acid is given at least 1 month before conception and during pregnancy to decrease the risk of neural tube defects.",
+          "page": 66
+        },
+        {
+          "part": "right",
+          "statement": "High-dose folate supplementation is recommended with antiepileptic drugs.",
+          "page": 632
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cleft lip is failure of fusion of the maxillary process with the intermaxillary segment (the merged medial nasal processes); cleft palate is a separate failure of fusion involving the palatine shelves.",
+          "page": 639
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Antiepileptic drugs are associated with cleft palate.",
+          "page": 632,
+          "note": "The page lists cleft palate among the effects of antiepileptic drugs; it does not mention cleft lip."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Folic acid before conception is given to decrease the risk of neural tube defects.",
+          "page": 66
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hirschsprung disease is a lack of ganglion cells in the distal colon due to failure of neural crest cell migration, associated with loss-of-function RET mutations, with risk increased in Down syndrome.",
+          "page": 391
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Malrotation: the midgut rotates abnormally, the bowel lies in the wrong position with fibrous bands, and volvulus or duodenal obstruction can follow.",
+          "page": 392
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Folic acid before conception is given to decrease the risk of neural tube defects, which are associated with valproate.",
+          "page": 66,
+          "note": "the association with valproate is on First Aid 2026 p. 501"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Neural crest cell migration forms the truncal and bulbar ridges that spiral and fuse into the aorticopulmonary septum, dividing the outflow tract into ascending aorta and pulmonary trunk; failure of migration is associated with persistent truncus arteriosus.",
+          "page": 284
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Antiepileptic drugs are associated with cardiac defects.",
+          "page": 632
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Folic acid before conception is given to decrease the risk of neural tube defects.",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "id": "q609",
+      "status": "approved",
+      "questionHash": "0e5e52db73c0dd7da50e8680cc07ee8a66a662c085665df9c235de602b681216",
+      "text": "Affinity maturation takes place in the germinal center, the pale center of an active follicle in the outer cortex of a lymph node. The follicles in this drawing have pale centers, which marks them as active follicles responding to the booster.\n\nWhy B is correct: The correct region lies in the pale center of one of the round follicles beneath the capsule. Follicles are the B-cell areas of the node, where B cells gather and divide; a follicle that has developed a pale center, the germinal center, is an active one. After help from T cells, activated B cells undergo class switching and affinity maturation, in which somatic hypermutation of the antibody variable region refines antigen binding. These changes take place in the germinal center.\n\nWhy A is not correct: The narrow space between the capsule and the thin line drawn just inside it is the subcapsular sinus, which receives lymph entering the node. It lies outside the follicles. Affinity maturation takes place in the germinal center of a follicle, not here.\n\nWhy C is not correct: The dark rim of a follicle is the mantle zone, which surrounds the germinal center. The rim is part of the follicle, but an active follicle is recognized by its pale central germinal center, and that center, not the surrounding rim, is where B cells undergo affinity maturation.\n\nWhy D is not correct: The stippled zone between the follicles and the gray cords in the middle of the node is the paracortex. It is the T-cell zone, and the small open rings drawn in it are high endothelial venules, where lymphocytes leave the blood to enter the node. Affinity maturation takes place in the germinal center of a follicle, not here.\n\nWhy E is not correct: The gray bands in the middle of the node are medullary cords, strands of tissue dense with lymphocytes and plasma cells. Plasma cells are B cells that have differentiated to secrete antibody; the cords are not where antibody binding is refined.\n\nWhy F is not correct: The pale space between the gray cords, at their end nearest the indentation where the one wider vessel is attached, is a medullary sinus. Medullary sinuses are channels lined by reticular cells and macrophages that carry lymph toward the efferent lymphatic. Affinity maturation takes place in the germinal center of a follicle, not here.",
+      "parts": {
+        "point": "Affinity maturation takes place in the germinal center, the pale center of an active follicle in the outer cortex of a lymph node. The follicles in this drawing have pale centers, which marks them as active follicles responding to the booster.",
+        "right": "The correct region lies in the pale center of one of the round follicles beneath the capsule. Follicles are the B-cell areas of the node, where B cells gather and divide; a follicle that has developed a pale center, the germinal center, is an active one. After help from T cells, activated B cells undergo class switching and affinity maturation, in which somatic hypermutation of the antibody variable region refines antigen binding. These changes take place in the germinal center.",
+        "wrong": {
+          "A": "The narrow space between the capsule and the thin line drawn just inside it is the subcapsular sinus, which receives lymph entering the node. It lies outside the follicles. Affinity maturation takes place in the germinal center of a follicle, not here.",
+          "C": "The dark rim of a follicle is the mantle zone, which surrounds the germinal center. The rim is part of the follicle, but an active follicle is recognized by its pale central germinal center, and that center, not the surrounding rim, is where B cells undergo affinity maturation.",
+          "D": "The stippled zone between the follicles and the gray cords in the middle of the node is the paracortex. It is the T-cell zone, and the small open rings drawn in it are high endothelial venules, where lymphocytes leave the blood to enter the node. Affinity maturation takes place in the germinal center of a follicle, not here.",
+          "E": "The gray bands in the middle of the node are medullary cords, strands of tissue dense with lymphocytes and plasma cells. Plasma cells are B cells that have differentiated to secrete antibody; the cords are not where antibody binding is refined.",
+          "F": "The pale space between the gray cords, at their end nearest the indentation where the one wider vessel is attached, is a medullary sinus. Medullary sinuses are channels lined by reticular cells and macrophages that carry lymph toward the efferent lymphatic. Affinity maturation takes place in the germinal center of a follicle, not here."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Affinity maturation takes place in the germinal center.",
+          "page": null,
+          "note": "Not stated directly in First Aid. First Aid 2026 p. 103 places isotype switching in the germinal centers of lymph nodes, and First Aid 2026 p. 101 pairs class switching with affinity maturation in activated B cells; the site of affinity maturation itself is not named. Searched: affinity maturation, somatic hypermutation, germinal center, follicle."
+        },
+        {
+          "part": "point",
+          "statement": "Follicles are in the outer cortex; secondary follicles have pale central germinal centers and are active.",
+          "page": 94
+        },
+        {
+          "part": "right",
+          "statement": "Follicles are where B cells settle and multiply; a secondary follicle has a pale germinal center and is active.",
+          "page": 94
+        },
+        {
+          "part": "right",
+          "statement": "After interaction with helper T cells (CD40 with CD40 ligand, and cytokines), activated B cells undergo class switching and affinity maturation.",
+          "page": 101
+        },
+        {
+          "part": "right",
+          "statement": "Somatic hypermutation and affinity maturation act on the variable region and are antigen dependent.",
+          "page": 102
+        },
+        {
+          "part": "right",
+          "statement": "B cells undergo somatic hypermutation to optimize antigen specificity.",
+          "page": 99
+        },
+        {
+          "part": "right",
+          "statement": "B cells differentiate in the germinal centers of lymph nodes by isotype switching.",
+          "page": 103
+        },
+        {
+          "part": "right",
+          "statement": "Affinity maturation, like class switching, takes place in the germinal center.",
+          "page": null,
+          "note": "Not stated directly in First Aid, which places isotype switching in the germinal centers of lymph nodes (First Aid 2026 p. 103) and pairs class switching with affinity maturation (First Aid 2026 p. 101) without naming the site of affinity maturation."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The space beneath the capsule is the subcapsular sinus, which receives lymph entering the node.",
+          "page": null,
+          "note": "Not found in First Aid; searched: subcapsular, sinus, afferent. First Aid 2026 p. 94 labels the capsule and the afferent lymphatic in its figure but does not name the subcapsular sinus."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The mantle zone is the part of a secondary follicle that surrounds the germinal center.",
+          "page": 94,
+          "note": "Carried by the figure on this page, which labels the mantle zone and the germinal center of a secondary follicle; the text does not describe the mantle zone."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Secondary follicles have pale central germinal centers and are active.",
+          "page": 94
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Affinity maturation occurs in the germinal center and not in the mantle zone.",
+          "page": null,
+          "note": "Not stated directly in First Aid, which places isotype switching in the germinal centers of lymph nodes (First Aid 2026 p. 103) and pairs class switching with affinity maturation (First Aid 2026 p. 101) without naming the site of affinity maturation."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The paracortex lies between the follicles and the medulla; it holds T cells and the high endothelial venules by which T and B cells come in from the blood.",
+          "page": 94
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Medullary cords are made of densely packed lymphocytes and plasma cells.",
+          "page": 94
+        },
+        {
+          "part": "wrong.E",
+          "statement": "B cells differentiate into plasma cells, which secrete immunoglobulins.",
+          "page": 99
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Affinity maturation occurs in the germinal center and not in the medullary cords.",
+          "page": null,
+          "note": "Not stated directly in First Aid, which places isotype switching in the germinal centers of lymph nodes (First Aid 2026 p. 103) and pairs class switching with affinity maturation (First Aid 2026 p. 101) without naming the site of affinity maturation."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Medullary sinuses hold reticular cells and macrophages and lead to the efferent lymphatics.",
+          "page": 94
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Affinity maturation takes place in the germinal center and not in the subcapsular sinus.",
+          "page": null,
+          "note": "Not stated directly in First Aid, which places isotype switching in the germinal centers of lymph nodes (First Aid 2026 p. 103) and pairs class switching with affinity maturation (First Aid 2026 p. 101) without naming the site of affinity maturation."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Affinity maturation takes place in the germinal center and not in the paracortex.",
+          "page": null,
+          "note": "Not stated directly in First Aid, which places isotype switching in the germinal centers of lymph nodes (First Aid 2026 p. 103) and pairs class switching with affinity maturation (First Aid 2026 p. 101) without naming the site of affinity maturation."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Affinity maturation takes place in the germinal center and not in a medullary sinus.",
+          "page": null,
+          "note": "Not stated directly in First Aid, which places isotype switching in the germinal centers of lymph nodes (First Aid 2026 p. 103) and pairs class switching with affinity maturation (First Aid 2026 p. 101) without naming the site of affinity maturation."
+        }
+      ]
+    },
+    {
+      "id": "q147",
+      "status": "approved",
+      "questionHash": "d51b0254f494a1385dddda98ca7f5c8b696e25be4d75d5a67a3009d06a0bc306",
+      "text": "The spleen filters bacteria from the blood once they have been coated with antibody and complement. Encapsulated bacteria depend on this route, so a patient without a spleen is at increased risk of severe infection with them. This patient had a splenectomy and no immunizations afterward, and his blood cultures grow lancet-shaped, gram-positive diplococci, the appearance of Streptococcus pneumoniae.\n\nWhy B is correct: Streptococcus pneumoniae is encapsulated, and a capsule protects a bacterium against phagocytosis. Encapsulated organisms are coated with opsonins, chiefly C3b and IgG, which enhance phagocytosis, and the spleen, which contains macrophages that ingest bacteria, then removes them from the blood. After splenectomy this clearance is lost and opsonizing ability is also reduced. That is why patients without a spleen should be vaccinated against Streptococcus pneumoniae, Neisseria meningitidis and Haemophilus influenzae type b; this patient was not.\n\nWhy A is not correct: The spleen does contain antigen-presenting cells that capture blood-borne antigens for recognition by lymphocytes, but T lymphocytes recognize peptides, and a capsule is polysaccharide, so the capsule by itself gives them nothing to respond to. Defense against encapsulated bacteria depends on coating them with opsonins and filtering them out in the spleen, which is the function this patient has lost.\n\nWhy C is not correct: Splenic macrophages do clear erythrocytes and remove their nuclear remnants, and loss of this function accounts for the Howell-Jolly bodies seen after splenectomy; target cells also appear. It changes the appearance of erythrocytes on a blood smear, not the clearance of bacteria from the blood.\n\nWhy D is not correct: The spleen normally holds roughly a third of the body's platelets, so the platelet count rises after splenectomy. A change in the platelet count does not explain susceptibility to this bacterial infection.\n\nWhy E is not correct: Complement proteins are synthesized by the liver, not the spleen, so splenectomy does not remove them. Patients who lack the terminal components get repeated bloodstream infections with Neisseria, and Neisseria are gram-negative diplococci, whereas the organism in this patient's blood is gram-positive.",
+      "parts": {
+        "point": "The spleen filters bacteria from the blood once they have been coated with antibody and complement. Encapsulated bacteria depend on this route, so a patient without a spleen is at increased risk of severe infection with them. This patient had a splenectomy and no immunizations afterward, and his blood cultures grow lancet-shaped, gram-positive diplococci, the appearance of Streptococcus pneumoniae.",
+        "right": "Streptococcus pneumoniae is encapsulated, and a capsule protects a bacterium against phagocytosis. Encapsulated organisms are coated with opsonins, chiefly C3b and IgG, which enhance phagocytosis, and the spleen, which contains macrophages that ingest bacteria, then removes them from the blood. After splenectomy this clearance is lost and opsonizing ability is also reduced. That is why patients without a spleen should be vaccinated against Streptococcus pneumoniae, Neisseria meningitidis and Haemophilus influenzae type b; this patient was not.",
+        "wrong": {
+          "A": "The spleen does contain antigen-presenting cells that capture blood-borne antigens for recognition by lymphocytes, but T lymphocytes recognize peptides, and a capsule is polysaccharide, so the capsule by itself gives them nothing to respond to. Defense against encapsulated bacteria depends on coating them with opsonins and filtering them out in the spleen, which is the function this patient has lost.",
+          "C": "Splenic macrophages do clear erythrocytes and remove their nuclear remnants, and loss of this function accounts for the Howell-Jolly bodies seen after splenectomy; target cells also appear. It changes the appearance of erythrocytes on a blood smear, not the clearance of bacteria from the blood.",
+          "D": "The spleen normally holds roughly a third of the body's platelets, so the platelet count rises after splenectomy. A change in the platelet count does not explain susceptibility to this bacterial infection.",
+          "E": "Complement proteins are synthesized by the liver, not the spleen, so splenectomy does not remove them. Patients who lack the terminal components get repeated bloodstream infections with Neisseria, and Neisseria are gram-negative diplococci, whereas the organism in this patient's blood is gram-positive."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The spleen clears encapsulated bacteria after they have been opsonized, and patients without a spleen are at increased risk of severe infection.",
+          "page": 125
+        },
+        {
+          "part": "point",
+          "statement": "Streptococcus pneumoniae appears as gram-positive, lancet-shaped diplococci.",
+          "page": 134
+        },
+        {
+          "part": "right",
+          "statement": "Streptococcus pneumoniae is encapsulated, and patients with asplenia are predisposed to infection with it.",
+          "page": 134
+        },
+        {
+          "part": "right",
+          "statement": "Bacterial capsules serve as an antiphagocytic virulence factor.",
+          "page": 125
+        },
+        {
+          "part": "right",
+          "statement": "C3b and IgG are the two primary opsonins in bacterial defense and enhance phagocytosis.",
+          "page": 104
+        },
+        {
+          "part": "right",
+          "statement": "The spleen clears encapsulated bacteria after they have been opsonized.",
+          "page": 125
+        },
+        {
+          "part": "right",
+          "statement": "The spleen contains macrophages, and macrophages phagocytose bacteria.",
+          "page": 96,
+          "note": "First Aid 2026 p. 96 places macrophages in the splenic marginal zone; First Aid 2026 p. 413 says macrophages phagocytose bacteria. Neither page says in so many words that splenic macrophages ingest opsonized bacteria; the wording of the keyed option joins these two statements with the clearance statement on First Aid 2026 p. 125."
+        },
+        {
+          "part": "right",
+          "statement": "Asplenic patients have decreased opsonizing ability (splenic dysfunction: decreased IgM, decreased complement activation, decreased C3b opsonization).",
+          "page": 125,
+          "note": "the decreased opsonizing ability is in the text of this page; the IgM, complement, C3b chain is on First Aid 2026 p. 96, where the arrows did not extract"
+        },
+        {
+          "part": "right",
+          "statement": "Patients with splenic dysfunction should be vaccinated against pneumococci, meningococci and Haemophilus influenzae type b.",
+          "page": 96
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The splenic marginal zone is where antigen-presenting cells capture blood-borne antigens for recognition by lymphocytes.",
+          "page": 96
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A polysaccharide by itself is not an antigen that T cells can be shown.",
+          "page": 125
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The spleen clears encapsulated bacteria after they have been opsonized.",
+          "page": 125
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Macrophages in the spleen clear erythrocytes.",
+          "page": 427,
+          "note": "stated on this page as the mechanism of extravascular hemolysis; First Aid 2026 p. 413 says macrophages in general phagocytose senescent erythrocytes. No page says in one sentence that the spleen removes senescent erythrocytes."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Howell-Jolly bodies are nuclear remnants usually removed by splenic macrophages and are seen in asplenia.",
+          "page": 421
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Findings after splenectomy include Howell-Jolly bodies and target cells.",
+          "page": 96
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The spleen stores about a third of the platelets.",
+          "page": 413
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Thrombocytosis follows splenectomy because of loss of sequestration and removal.",
+          "page": 96
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Complement is a system of plasma proteins synthesized by the liver.",
+          "page": 104
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Deficiency of the terminal components (C5 to C9) brings repeated Neisseria bacteremia.",
+          "page": 105
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Neisseria are gram-negative diplococci.",
+          "page": 140
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "status": "approved",
+      "questionHash": "fcc45a668b96f5ff1da4117ad593dd7364d9602b83fc6e825f6b79c7905bdfaa",
+      "text": "A depressive episode that meets the full criteria is diagnosed as major depressive disorder even when it follows the death of a loved one. In the 8 weeks since her husband died, this patient has had depressed mood and loss of interest on most days together with insomnia, poor concentration, weight loss and feelings of worthlessness.\n\nWhy B is correct: Major depressive disorder requires at least five of nine symptoms for at least 2 weeks, one of which must be depressed mood or loss of interest. This patient has both of those plus sleep disturbance, impaired concentration, weight loss and feelings of worthlessness, and they have lasted 8 weeks. Her remark that her children would be better off without her is about her own worth, not about rejoining her husband. The death of her husband does not rule the diagnosis out: a depressive syndrome that fulfills the criteria is major depressive disorder whatever set it off.\n\nWhy A is not correct: Adjustment disorder describes distress or a change in behavior that appears within 3 months of a clear life stressor and that falls short of the criteria for any other psychiatric disorder. This patient's symptoms did follow a stressor, but they satisfy the criteria for major depressive disorder, and that excludes adjustment disorder.\n\nWhy C is not correct: Grief is the expected response to a death and is not a disorder; sadness, guilt and even brief wishes to have died too can all be part of it. Eight weeks is well within the time that grief normally lasts, so timing does not separate the two. What does is the full depressive syndrome: this patient's depressed mood, loss of interest in nearly all activities, insomnia, poor concentration, weight loss and worthlessness satisfy the criteria for major depressive disorder, and that diagnosis is made when the criteria are met, even after a bereavement.\n\nWhy D is not correct: Persistent depressive disorder is a long-lasting, often milder depression, defined in adults by depressive symptoms that continue for at least 2 years. This patient's symptoms began 8 weeks ago and are numerous enough to meet the criteria for major depressive disorder.",
+      "parts": {
+        "point": "A depressive episode that meets the full criteria is diagnosed as major depressive disorder even when it follows the death of a loved one. In the 8 weeks since her husband died, this patient has had depressed mood and loss of interest on most days together with insomnia, poor concentration, weight loss and feelings of worthlessness.",
+        "right": "Major depressive disorder requires at least five of nine symptoms for at least 2 weeks, one of which must be depressed mood or loss of interest. This patient has both of those plus sleep disturbance, impaired concentration, weight loss and feelings of worthlessness, and they have lasted 8 weeks. Her remark that her children would be better off without her is about her own worth, not about rejoining her husband. The death of her husband does not rule the diagnosis out: a depressive syndrome that fulfills the criteria is major depressive disorder whatever set it off.",
+        "wrong": {
+          "A": "Adjustment disorder describes distress or a change in behavior that appears within 3 months of a clear life stressor and that falls short of the criteria for any other psychiatric disorder. This patient's symptoms did follow a stressor, but they satisfy the criteria for major depressive disorder, and that excludes adjustment disorder.",
+          "C": "Grief is the expected response to a death and is not a disorder; sadness, guilt and even brief wishes to have died too can all be part of it. Eight weeks is well within the time that grief normally lasts, so timing does not separate the two. What does is the full depressive syndrome: this patient's depressed mood, loss of interest in nearly all activities, insomnia, poor concentration, weight loss and worthlessness satisfy the criteria for major depressive disorder, and that diagnosis is made when the criteria are met, even after a bereavement.",
+          "D": "Persistent depressive disorder is a long-lasting, often milder depression, defined in adults by depressive symptoms that continue for at least 2 years. This patient's symptoms began 8 weeks ago and are numerous enough to meet the criteria for major depressive disorder."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A response to a significant loss such as bereavement may resemble a depressive episode; major depressive disorder is diagnosed if its criteria are met.",
+          "page": 578
+        },
+        {
+          "part": "right",
+          "statement": "Major depressive disorder: episodes lasting at least 2 weeks with at least 5 of 9 symptoms, including depressed mood or anhedonia.",
+          "page": 578
+        },
+        {
+          "part": "right",
+          "statement": "Sleep disturbance, loss of interest, feelings of worthlessness, decreased concentration and appetite or weight change are among the diagnostic symptoms.",
+          "page": 578
+        },
+        {
+          "part": "right",
+          "statement": "A response to bereavement may resemble a depressive episode; the diagnosis of major depressive disorder is made if criteria are met.",
+          "page": 578
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adjustment disorder: emotional or behavioral symptoms within 3 months of an identifiable psychosocial stressor that do not meet criteria for another psychiatric illness.",
+          "page": 581
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Grief is a natural response to the death of a loved one; typical acute grief is not a disorder.",
+          "page": 572
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Guilt, sadness and passing wishes to have died with the person can be part of grief.",
+          "page": 572
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Major depressive disorder is diagnosed if criteria are met even when the symptoms follow a bereavement.",
+          "page": 578
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Persistent depressive disorder is often milder than major depressive disorder and requires depressive symptoms lasting at least 2 years (at least 1 year in children).",
+          "page": 578
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Ordinary acute grief is time limited, with adaptation within 6 months, so 8 weeks is within it.",
+          "page": 572
+        }
+      ]
+    },
+    {
+      "id": "q192",
+      "status": "approved",
+      "questionHash": "b47f450b563e1eae6aee1c248101c6ce1f28c39b29e935a737a136f4bc39f862",
+      "text": "Developmental delay, seizures, light skin and hair, eczema and a musty body odor in a child who was never screened as a newborn indicate phenylketonuria. With phenylalanine hydroxylase deficient, tyrosine can no longer be made from phenylalanine and becomes an essential amino acid.\n\nWhy E is correct: Phenylalanine hydroxylase converts phenylalanine to tyrosine, so its deficiency causes phenylalanine to accumulate and removes the body's own source of tyrosine. Treatment restricts phenylalanine in the diet and increases tyrosine, which must now come from food. Tyrosine is also the precursor of melanin, which is consistent with this patient's skin and hair being lighter than those of his family.\n\nWhy A is not correct: Alanine is formed from pyruvate by alanine aminotransferase, a reaction that does not involve the enzyme deficient in this patient. It is not an essential amino acid, and restricting phenylalanine does not make it one.\n\nWhy B is not correct: Cysteine is made from methionine by way of homocysteine and cystathionine, and it must be supplied in the diet in homocystinuria caused by cystathionine synthase deficiency. That disorder can also cause intellectual disability and hypopigmented skin, but this patient's musty body odor and eczema indicate phenylketonuria.\n\nWhy C is not correct: Glutamine is formed from glutamate by the addition of ammonia, a reaction that does not involve the enzyme deficient in this patient. Restricting phenylalanine does not create a dietary requirement for glutamine.\n\nWhy D is not correct: Serine is not an essential amino acid, and its supply does not depend on phenylalanine hydroxylase, which acts on phenylalanine to form tyrosine. Only tyrosine, the product of the blocked reaction, becomes a dietary requirement.",
+      "parts": {
+        "point": "Developmental delay, seizures, light skin and hair, eczema and a musty body odor in a child who was never screened as a newborn indicate phenylketonuria. With phenylalanine hydroxylase deficient, tyrosine can no longer be made from phenylalanine and becomes an essential amino acid.",
+        "right": "Phenylalanine hydroxylase converts phenylalanine to tyrosine, so its deficiency causes phenylalanine to accumulate and removes the body's own source of tyrosine. Treatment restricts phenylalanine in the diet and increases tyrosine, which must now come from food. Tyrosine is also the precursor of melanin, which is consistent with this patient's skin and hair being lighter than those of his family.",
+        "wrong": {
+          "A": "Alanine is formed from pyruvate by alanine aminotransferase, a reaction that does not involve the enzyme deficient in this patient. It is not an essential amino acid, and restricting phenylalanine does not make it one.",
+          "B": "Cysteine is made from methionine by way of homocysteine and cystathionine, and it must be supplied in the diet in homocystinuria caused by cystathionine synthase deficiency. That disorder can also cause intellectual disability and hypopigmented skin, but this patient's musty body odor and eczema indicate phenylketonuria.",
+          "C": "Glutamine is formed from glutamate by the addition of ammonia, a reaction that does not involve the enzyme deficient in this patient. Restricting phenylalanine does not create a dietary requirement for glutamine.",
+          "D": "Serine is not an essential amino acid, and its supply does not depend on phenylalanine hydroxylase, which acts on phenylalanine to form tyrosine. Only tyrosine, the product of the blocked reaction, becomes a dietary requirement."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Phenylketonuria is caused by decreased phenylalanine hydroxylase; findings include intellectual disability, seizures, hypopigmented skin, eczema and musty body odor, and are rare where neonatal screening is done.",
+          "page": 82
+        },
+        {
+          "part": "point",
+          "statement": "In phenylketonuria tyrosine becomes essential.",
+          "page": 82
+        },
+        {
+          "part": "right",
+          "statement": "Phenylalanine hydroxylase converts phenylalanine to tyrosine; its deficiency increases phenylalanine.",
+          "page": 82,
+          "note": "the conversion is carried by the figure on this page; the increase in phenylalanine is in the text"
+        },
+        {
+          "part": "right",
+          "statement": "Treatment of phenylketonuria is decreased phenylalanine and increased tyrosine in the diet.",
+          "page": 82
+        },
+        {
+          "part": "right",
+          "statement": "Tyrosine is the precursor of melanin.",
+          "page": 81,
+          "note": "carried by the figure on this page. The page does not state why skin is hypopigmented in phenylketonuria, so the draft says only that the pigment finding is consistent"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alanine is formed from pyruvate by alanine aminotransferase.",
+          "page": 75
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alanine is not an essential amino acid.",
+          "page": 79,
+          "note": "by exclusion: alanine is absent from the list of essential amino acids on this page"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cysteine is formed from methionine through homocysteine and cystathionine; homocystinuria from cystathionine synthase deficiency is treated with increased dietary cysteine; findings of homocystinuria include intellectual disability and hypopigmented skin.",
+          "page": 83,
+          "note": "the pathway is carried by the figure on this page; the treatment and findings are in the text"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Musty body odor and eczema are findings of phenylketonuria.",
+          "page": 82
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Glutamine is formed from glutamate by the addition of ammonia.",
+          "page": 80,
+          "note": "carried by the figure on this page"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Serine is not an essential amino acid.",
+          "page": 79,
+          "note": "by exclusion: serine is absent from the list of essential amino acids on this page. How serine is synthesized was not found in First Aid (searched: serine), so the draft does not state it"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Phenylalanine hydroxylase acts on phenylalanine to form tyrosine, and tyrosine becomes essential when it is deficient.",
+          "page": 82,
+          "note": "That tyrosine becomes essential is in the text of this page; the conversion of phenylalanine to tyrosine is carried by its figure."
+        }
+      ]
+    },
+    {
+      "id": "q85",
+      "status": "approved",
+      "questionHash": "f821606326a78f1c7642fce9f6f7db42349b65abaabd0355bad855525d845045",
+      "text": "Helicobacter pylori survives gastric acid by producing urease, which hydrolyzes urea to ammonia and raises the pH around the organism. Curved gram-negative rods in the antral mucus of a patient with a duodenal ulcer identify the organism.\n\nWhy B is correct: Urease splits urea into ammonia and carbon dioxide. The ammonia makes the surroundings of the organism alkaline, which helps it survive in the acidic stomach and colonize the antrum, where the biopsy found it. Of the properties listed, hydrolysis of urea is the only one that neutralizes acid.\n\nWhy A is not correct: Endospores are dormant forms that some gram-positive bacteria, such as Bacillus and Clostridium species, produce when starved; they withstand heat and disinfectants. The organism in this biopsy is a curved gram-negative rod, and its defense against acid is an enzyme, not a spore.\n\nWhy C is not correct: The biopsy shows the organisms lying in the surface mucus, outside the cells, and nothing in the findings places them inside parietal cells. The organism tolerates acid by making its surroundings alkaline, not by sheltering inside a cell.\n\nWhy D is not correct: Heat-labile enterotoxin, made by enterotoxigenic Escherichia coli, drives adenylate cyclase in intestinal cells so that they secrete chloride and water, producing watery diarrhea. It causes fluid secretion in the intestine and gives a bacterium no protection against gastric acid.\n\nWhy E is not correct: IgA protease destroys the IgA that coats mucosal surfaces, which lets some bacteria, such as Neisseria species and Haemophilus influenzae type b, attach there. It acts against an antibody, not against acid, so it does not explain survival in the gastric lumen.",
+      "parts": {
+        "point": "Helicobacter pylori survives gastric acid by producing urease, which hydrolyzes urea to ammonia and raises the pH around the organism. Curved gram-negative rods in the antral mucus of a patient with a duodenal ulcer identify the organism.",
+        "right": "Urease splits urea into ammonia and carbon dioxide. The ammonia makes the surroundings of the organism alkaline, which helps it survive in the acidic stomach and colonize the antrum, where the biopsy found it. Of the properties listed, hydrolysis of urea is the only one that neutralizes acid.",
+        "wrong": {
+          "A": "Endospores are dormant forms that some gram-positive bacteria, such as Bacillus and Clostridium species, produce when starved; they withstand heat and disinfectants. The organism in this biopsy is a curved gram-negative rod, and its defense against acid is an enzyme, not a spore.",
+          "C": "The biopsy shows the organisms lying in the surface mucus, outside the cells, and nothing in the findings places them inside parietal cells. The organism tolerates acid by making its surroundings alkaline, not by sheltering inside a cell.",
+          "D": "Heat-labile enterotoxin, made by enterotoxigenic Escherichia coli, drives adenylate cyclase in intestinal cells so that they secrete chloride and water, producing watery diarrhea. It causes fluid secretion in the intestine and gives a bacterium no protection against gastric acid.",
+          "E": "IgA protease destroys the IgA that coats mucosal surfaces, which lets some bacteria, such as Neisseria species and Haemophilus influenzae type b, attach there. It acts against an antibody, not against acid, so it does not explain survival in the gastric lumen."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Helicobacter pylori urease produces ammonia, creating an alkaline environment that helps the organism survive in acidic mucosa.",
+          "page": 144
+        },
+        {
+          "part": "point",
+          "statement": "Urease hydrolyzes urea to release ammonia and carbon dioxide, raising pH.",
+          "page": 125
+        },
+        {
+          "part": "point",
+          "statement": "Helicobacter pylori is a curved gram-negative rod that colonizes mainly the antrum of the stomach and causes peptic ulcers, especially duodenal ulcers.",
+          "page": 144
+        },
+        {
+          "part": "right",
+          "statement": "Urease hydrolyzes urea to release ammonia and carbon dioxide, raising pH.",
+          "page": 125
+        },
+        {
+          "part": "right",
+          "statement": "The ammonia produced by urease creates an alkaline environment that helps Helicobacter pylori survive in acidic mucosa; the organism colonizes mainly the antrum.",
+          "page": 144
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Certain gram-positive bacteria, Bacillus and Clostridium among them, make spores when short of nutrients; a spore has no metabolism and withstands heat and chemicals.",
+          "page": 126
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Helicobacter pylori is a curved gram-negative rod.",
+          "page": 144
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Helicobacter pylori urease creates an alkaline environment that helps it survive in acidic mucosa.",
+          "page": 144
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The heat-labile toxin of enterotoxigenic Escherichia coli raises adenylate cyclase activity, so the gut secretes chloride and water follows, giving watery diarrhea.",
+          "page": 130
+        },
+        {
+          "part": "wrong.E",
+          "statement": "IgA protease breaks down IgA so that bacteria can attach to and colonize mucosa; Neisseria and Haemophilus influenzae type b are among the bacteria that make it.",
+          "page": 127
+        }
+      ]
+    },
+    {
+      "id": "q628",
+      "status": "approved",
+      "questionHash": "585f27d17099b0a40c72f4eaaf4eb2fcd324fcfff334abad68f7a93c926c1083",
+      "text": "Acid in the lumen of the duodenum releases secretin from duodenal S cells, and secretin increases pancreatic bicarbonate secretion. In the figure, infusing acid into the duodenum raises the plasma hormone concentration and pancreatic bicarbonate output together, and both return to baseline after the infusion stops.\n\nWhy D is correct: During the 30-minute acid infusion the plasma hormone concentration rises from about 4 pg/mL to about 26 pg/mL and pancreatic bicarbonate output rises from about 2 mEq/h to about 25 mEq/h; both are back at their starting values by 60 minutes. A hormone that is released by acid in the duodenum and that increases pancreatic bicarbonate secretion is secretin, which is secreted by S cells of the duodenum. The bicarbonate raises the pH of the acidic contents arriving from the stomach to a level at which the pancreatic enzymes can work.\n\nWhy A is not correct: Antral G cells secrete gastrin. Acid does not release gastrin (acid in the stomach suppresses it), and the action of gastrin is on gastric acid secretion, not pancreatic bicarbonate. The hormone here rises with acid in the duodenum and tracks bicarbonate output, so it is not gastrin.\n\nWhy B is not correct: Duodenal I cells secrete cholecystokinin, which is released by fatty acids and amino acids and stimulates secretion of pancreatic enzymes from acinar cells, as well as contracting the gallbladder. The stimulus in this experiment is acid and the response measured is bicarbonate output, which is the action of secretin.\n\nWhy C is not correct: Duodenal K cells secrete glucose-dependent insulinotropic peptide. Its release is driven by nutrients (fat, amino acids and glucose taken by mouth) and its main action is on insulin release; neither matches an acid stimulus with a bicarbonate response.\n\nWhy E is not correct: Pancreatic δ cells secrete somatostatin. Somatostatin release does increase with acid, but somatostatin decreases pancreatic fluid secretion and inhibits the secretion of secretin. In the figure pancreatic bicarbonate output rises with the hormone, the opposite of the effect somatostatin would have.",
+      "parts": {
+        "point": "Acid in the lumen of the duodenum releases secretin from duodenal S cells, and secretin increases pancreatic bicarbonate secretion. In the figure, infusing acid into the duodenum raises the plasma hormone concentration and pancreatic bicarbonate output together, and both return to baseline after the infusion stops.",
+        "right": "During the 30-minute acid infusion the plasma hormone concentration rises from about 4 pg/mL to about 26 pg/mL and pancreatic bicarbonate output rises from about 2 mEq/h to about 25 mEq/h; both are back at their starting values by 60 minutes. A hormone that is released by acid in the duodenum and that increases pancreatic bicarbonate secretion is secretin, which is secreted by S cells of the duodenum. The bicarbonate raises the pH of the acidic contents arriving from the stomach to a level at which the pancreatic enzymes can work.",
+        "wrong": {
+          "A": "Antral G cells secrete gastrin. Acid does not release gastrin (acid in the stomach suppresses it), and the action of gastrin is on gastric acid secretion, not pancreatic bicarbonate. The hormone here rises with acid in the duodenum and tracks bicarbonate output, so it is not gastrin.",
+          "B": "Duodenal I cells secrete cholecystokinin, which is released by fatty acids and amino acids and stimulates secretion of pancreatic enzymes from acinar cells, as well as contracting the gallbladder. The stimulus in this experiment is acid and the response measured is bicarbonate output, which is the action of secretin.",
+          "C": "Duodenal K cells secrete glucose-dependent insulinotropic peptide. Its release is driven by nutrients (fat, amino acids and glucose taken by mouth) and its main action is on insulin release; neither matches an acid stimulus with a bicarbonate response.",
+          "E": "Pancreatic δ cells secrete somatostatin. Somatostatin release does increase with acid, but somatostatin decreases pancreatic fluid secretion and inhibits the secretion of secretin. In the figure pancreatic bicarbonate output rises with the hormone, the opposite of the effect somatostatin would have."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Secretin is secreted by S cells of the duodenum, is increased by acid (and fatty acids) in the lumen of the duodenum, and increases pancreatic bicarbonate secretion.",
+          "page": 378
+        },
+        {
+          "part": "right",
+          "statement": "Figure values: acid infused from 0 to 30 minutes; hormone about 4 pg/mL at baseline, about 26 pg/mL at 20 and 30 minutes, about 4 pg/mL at 60 minutes; bicarbonate output about 2 mEq/h at baseline, about 25 mEq/h at 30 minutes, about 2 mEq/h at 60 minutes.",
+          "page": null,
+          "note": "applies the stem only: values read from the plotted points of the question's own figure (computed from the SVG coordinates against the axis ticks), not from any book"
+        },
+        {
+          "part": "right",
+          "statement": "Secretin is secreted by duodenal S cells in response to acid and increases pancreatic bicarbonate secretion.",
+          "page": 378
+        },
+        {
+          "part": "right",
+          "statement": "Pancreatic bicarbonate neutralizes gastric acid in the duodenum so that the pancreatic enzymes can act.",
+          "page": 378
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Gastrin comes from G cells of the antrum, increases gastric acid secretion, and its release falls when gastric pH is very low.",
+          "page": 378
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cholecystokinin comes from I cells (duodenum, jejunum), is increased by fatty acids and amino acids, and increases pancreatic secretion and gallbladder contraction.",
+          "page": 378
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cholecystokinin brings about enzyme secretion from pancreatic acinar cells, which hold the zymogen granules.",
+          "page": 380,
+          "note": "The figure on this page draws cholecystokinin acting on a receptor of the acinar cell; the text of First Aid 2026 p. 378 says it acts through neural muscarinic pathways to cause pancreatic secretion. The sentence is true by either route."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Increased pancreatic bicarbonate secretion is the action of secretin.",
+          "page": 378
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Glucose-dependent insulinotropic peptide comes from K cells of the duodenum and jejunum, is released by fat, amino acids and oral glucose, and increases insulin release.",
+          "page": 378
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Acid is not listed among the stimuli of glucose-dependent insulinotropic peptide, and pancreatic bicarbonate secretion is not listed among its actions.",
+          "page": 378,
+          "note": "an absence from the table on this page, not a positive statement"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Somatostatin comes from D cells (pancreatic islets, GI mucosa), is increased by acid, and decreases pancreatic and small intestine fluid secretion.",
+          "page": 378
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Pancreatic δ cells produce somatostatin, and somatostatin decreases the secretion of secretin.",
+          "page": 357,
+          "note": "stated on this page in the description of somatostatinoma (overproduction of somatostatin by a tumor of pancreatic δ cells decreases secretion of secretin and other hormones)"
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "status": "approved",
+      "questionHash": "3f60b9afc29e3a9f6cc3ab175797c7fc41d1f5f3408b1f04d786ae9107af728d",
+      "text": "Alendronate is a bisphosphonate, a class that slows bone resorption by acting on osteoclasts. It is started here for osteoporosis, shown by a lumbar spine T-score of −2.8 in a postmenopausal woman.\n\nWhy A is correct: Alendronate resembles pyrophosphate and attaches to the hydroxyapatite mineral of bone. Osteoclasts exposed to it resorb less bone and undergo apoptosis; the enzyme it inhibits in these cells is farnesyl pyrophosphate synthase. After menopause, lower estrogen lets osteoclasts resorb more bone, so a drug that disables osteoclasts acts on the process behind this patient's bone loss.\n\nWhy B is not correct: Inhibition of RANK ligand is the action of denosumab, a monoclonal antibody against RANK ligand, the signal from osteoblasts that switches on osteoclasts and drives their formation. Alendronate is not an antibody against this signal; it is a bisphosphonate that binds bone mineral and acts on the osteoclast itself.\n\nWhy C is not correct: Renal 1α-hydroxylase, in the proximal tubule, produces 1,25-dihydroxyvitamin D (calcitriol), which increases intestinal absorption of calcium and phosphate. Inhibiting it would lower active vitamin D and with it calcium absorption, working against her supplements, not helping her bones. The target of alendronate is the osteoclast in bone, not this renal enzyme.\n\nWhy D is not correct: Modulation of estrogen receptors describes raloxifene, a selective estrogen receptor modulator that acts as an agonist at bone and an antagonist at breast and uterus and is used for postmenopausal osteoporosis. Alendronate belongs to a different class, the bisphosphonates, which bind bone mineral and inhibit osteoclasts.\n\nWhy E is not correct: Stimulation of parathyroid hormone receptors describes teriparatide and abaloparatide, peptides that activate the parathyroid hormone receptor and increase osteoblast activity when given in pulses. Alendronate is an antiresorptive drug: it is a bisphosphonate that reduces osteoclast activity.",
+      "parts": {
+        "point": "Alendronate is a bisphosphonate, a class that slows bone resorption by acting on osteoclasts. It is started here for osteoporosis, shown by a lumbar spine T-score of −2.8 in a postmenopausal woman.",
+        "right": "Alendronate resembles pyrophosphate and attaches to the hydroxyapatite mineral of bone. Osteoclasts exposed to it resorb less bone and undergo apoptosis; the enzyme it inhibits in these cells is farnesyl pyrophosphate synthase. After menopause, lower estrogen lets osteoclasts resorb more bone, so a drug that disables osteoclasts acts on the process behind this patient's bone loss.",
+        "wrong": {
+          "B": "Inhibition of RANK ligand is the action of denosumab, a monoclonal antibody against RANK ligand, the signal from osteoblasts that switches on osteoclasts and drives their formation. Alendronate is not an antibody against this signal; it is a bisphosphonate that binds bone mineral and acts on the osteoclast itself.",
+          "C": "Renal 1α-hydroxylase, in the proximal tubule, produces 1,25-dihydroxyvitamin D (calcitriol), which increases intestinal absorption of calcium and phosphate. Inhibiting it would lower active vitamin D and with it calcium absorption, working against her supplements, not helping her bones. The target of alendronate is the osteoclast in bone, not this renal enzyme.",
+          "D": "Modulation of estrogen receptors describes raloxifene, a selective estrogen receptor modulator that acts as an agonist at bone and an antagonist at breast and uterus and is used for postmenopausal osteoporosis. Alendronate belongs to a different class, the bisphosphonates, which bind bone mineral and inhibit osteoclasts.",
+          "E": "Stimulation of parathyroid hormone receptors describes teriparatide and abaloparatide, peptides that activate the parathyroid hormone receptor and increase osteoblast activity when given in pulses. Alendronate is an antiresorptive drug: it is a bisphosphonate that reduces osteoclast activity."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Alendronate is a bisphosphonate; bisphosphonates inhibit osteoclast activity.",
+          "page": 496
+        },
+        {
+          "part": "point",
+          "statement": "Osteoporosis is diagnosed by a T-score of −2.5 or lower on bone densitometry (lumbar spine, total hip or femoral neck), and bisphosphonates are a treatment.",
+          "page": 467
+        },
+        {
+          "part": "right",
+          "statement": "Bisphosphonates are pyrophosphate analogs that bind hydroxyapatite in bone, inhibit osteoclast activity and promote osteoclast apoptosis.",
+          "page": 496
+        },
+        {
+          "part": "right",
+          "statement": "Alendronate (a nitrogen-containing bisphosphonate) inhibits farnesyl pyrophosphate synthase in osteoclasts.",
+          "page": null,
+          "note": "Not found in First Aid; searched: farnesyl, mevalonate, geranyl, prenyl, pyrophosphate, bisphosphonate. First Aid 2026 p. 496 gives the mechanism only as pyrophosphate analogs that bind hydroxyapatite, inhibit osteoclast activity and promote osteoclast apoptosis. This is the keyed option, so the fact cannot be dropped."
+        },
+        {
+          "part": "right",
+          "statement": "The usual cause of osteoporosis is more bone resorption by osteoclasts, tied to lower estrogen and to age.",
+          "page": 467
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Denosumab is a monoclonal antibody against RANK ligand, used for osteoporosis.",
+          "page": 467
+        },
+        {
+          "part": "wrong.B",
+          "statement": "RANK ligand comes from osteoblasts and acts through RANK on osteoclasts and their precursors to stimulate them.",
+          "page": 336
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Bisphosphonates bind hydroxyapatite in bone and inhibit osteoclasts.",
+          "page": 496
+        },
+        {
+          "part": "wrong.C",
+          "statement": "1α-hydroxylase in the proximal convoluted tubule produces 1,25-dihydroxyvitamin D3 (calcitriol).",
+          "page": 336
+        },
+        {
+          "part": "wrong.C",
+          "statement": "1,25-dihydroxyvitamin D3 increases intestinal absorption of calcium and phosphate.",
+          "page": 336,
+          "note": "Carried by the figure on this page."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Bisphosphonates act on osteoclasts in bone.",
+          "page": 496
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Raloxifene is a selective estrogen receptor modulator: antagonist at breast and uterus, agonist at bone, used primarily for postmenopausal osteoporosis.",
+          "page": 674
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Bisphosphonates bind hydroxyapatite and inhibit osteoclast activity.",
+          "page": 496
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Teriparatide and abaloparatide increase osteoblast activity when given in pulses.",
+          "page": 497,
+          "note": "The page calls both parathyroid hormone analogs. That they act at the parathyroid hormone receptor is implied there, not stated, and abaloparatide is an analog of parathyroid hormone-related peptide, which the page does not say."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Bisphosphonates are antiresorptive therapy.",
+          "page": 497
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Bisphosphonates inhibit osteoclast activity.",
+          "page": 496
+        }
+      ]
+    },
+    {
+      "id": "q618",
+      "status": "approved",
+      "questionHash": "907f9cba6d70c2632b053bbd6dd886ec94d9c11bcf10edd0affef2de400640da",
+      "text": "In jaundice the pigment is bilirubin, which stains the whites of the eyes as well as the skin and is increased in the serum; yellow-orange skin with white sclerae and a bilirubin concentration that is not increased therefore has another cause. In a thriving infant with pigment concentrated on the palms, soles and nasolabial folds, that cause is most likely carotene from the diet.\n\nWhy C is correct: Carrots and other orange and yellow vegetables are rich in carotene, and a high intake deposits the pigment in the skin. The color is most marked on the palms, soles and nasolabial folds and does not involve the sclerae, which is the pattern in this infant. The condition is harmless and fades over weeks to months once intake is reduced, consistent with her normal feeding, activity, growth and examination.\n\nWhy A is not correct: Clay-colored stools mean that bile is not reaching the gut. In an infant the cause to exclude is biliary atresia, in which jaundice lasts beyond the first 2 weeks of life, the urine turns dark, the liver is large and the direct bilirubin concentration is increased. This infant's bilirubin concentration is not increased, her sclerae are white and her liver is not enlarged.\n\nWhy B is not correct: Constipation and prolonged sleeping in an infant suggest hypothyroidism, which when present from birth also causes a coarse, swollen face, a large tongue, a distended abdomen and delayed development. This infant feeds eagerly, is active and is growing normally.\n\nWhy D is not correct: A relative's splenectomy would suggest hereditary spherocytosis, an inherited hemolytic anemia treated by removing the spleen. In that disorder red cells are destroyed in the spleen, which increases the unconjugated bilirubin concentration and enlarges the spleen, but this infant's bilirubin concentration is not increased, her spleen is not enlarged and her sclerae are white.",
+      "parts": {
+        "point": "In jaundice the pigment is bilirubin, which stains the whites of the eyes as well as the skin and is increased in the serum; yellow-orange skin with white sclerae and a bilirubin concentration that is not increased therefore has another cause. In a thriving infant with pigment concentrated on the palms, soles and nasolabial folds, that cause is most likely carotene from the diet.",
+        "right": "Carrots and other orange and yellow vegetables are rich in carotene, and a high intake deposits the pigment in the skin. The color is most marked on the palms, soles and nasolabial folds and does not involve the sclerae, which is the pattern in this infant. The condition is harmless and fades over weeks to months once intake is reduced, consistent with her normal feeding, activity, growth and examination.",
+        "wrong": {
+          "A": "Clay-colored stools mean that bile is not reaching the gut. In an infant the cause to exclude is biliary atresia, in which jaundice lasts beyond the first 2 weeks of life, the urine turns dark, the liver is large and the direct bilirubin concentration is increased. This infant's bilirubin concentration is not increased, her sclerae are white and her liver is not enlarged.",
+          "B": "Constipation and prolonged sleeping in an infant suggest hypothyroidism, which when present from birth also causes a coarse, swollen face, a large tongue, a distended abdomen and delayed development. This infant feeds eagerly, is active and is growing normally.",
+          "D": "A relative's splenectomy would suggest hereditary spherocytosis, an inherited hemolytic anemia treated by removing the spleen. In that disorder red cells are destroyed in the spleen, which increases the unconjugated bilirubin concentration and enlarges the spleen, but this infant's bilirubin concentration is not increased, her spleen is not enlarged and her sclerae are white."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Jaundice is a yellow color of the skin, the sclerae or both, caused by bilirubin when its serum concentration is increased.",
+          "page": 400
+        },
+        {
+          "part": "point",
+          "statement": "A serum total bilirubin concentration of 0.5 mg/dL is not increased.",
+          "page": null,
+          "note": "not found in First Aid, which prints no reference range for bilirubin; searched: bilirubin with mg/dL, total bilirubin. The exam's own laboratory reference table gives the range"
+        },
+        {
+          "part": "point",
+          "statement": "Dietary carotene can color the skin yellow-orange, most on the palms, soles and nasolabial folds, in an otherwise well infant.",
+          "page": null,
+          "note": "not found in First Aid; searched: carotene, carotenemia, carrot, and the vitamin A entry on First Aid 2026 p. 64, which does not mention skin color from carotene"
+        },
+        {
+          "part": "right",
+          "statement": "Carrots and other orange and yellow vegetables are rich in carotene, and high intake deposits the pigment in the skin.",
+          "page": null,
+          "note": "not found in First Aid; searched: carotene, carotenemia, carrot"
+        },
+        {
+          "part": "right",
+          "statement": "The skin color from carotene is most marked on the palms, soles and nasolabial folds and spares the sclerae.",
+          "page": null,
+          "note": "not found in First Aid; searched: carotene, carotenemia, sclera"
+        },
+        {
+          "part": "right",
+          "statement": "The condition is harmless and fades over weeks to months once carotene intake is reduced.",
+          "page": null,
+          "note": "not found in First Aid; searched: carotene, carotenemia"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Biliary atresia: cholestasis in a newborn, with jaundice that persists after 2 weeks of life, dark urine, pale stools, a large liver and an increased direct bilirubin concentration.",
+          "page": 401
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Hypothyroidism causes constipation, hypoactivity and lethargy.",
+          "page": 344
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Congenital hypothyroidism: a swollen face, a large tongue, a distended abdomen and impaired brain development are among its findings.",
+          "page": 345
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hereditary spherocytosis is inherited (primarily autosomal dominant), causes extravascular hemolysis with splenomegaly, and is treated with splenectomy.",
+          "page": 428
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hemolysis increases unconjugated bilirubin.",
+          "page": 427
+        }
+      ]
+    },
+    {
+      "id": "q313",
+      "status": "approved",
+      "questionHash": "0804f279917e853646df16e5f4548d646f454d4343764b442b9675a4cfffe7d6",
+      "text": "In a population in Hardy-Weinberg equilibrium, the frequency of people affected by an autosomal recessive disorder is q² and the carrier frequency is 2pq. A healthy man with no family history has the carrier risk of the general population, so the calculation starts from the incidence of 1 in 2500.\n\nWhy C is correct: The disorder affects 1 in 2500 newborns, so q² = 1/2500 and q = 1/50, or 0.02. Because p + q = 1, p = 0.98, which is close to 1, as expected for a rare disorder. The carrier frequency is 2pq = 2 × 0.98 × 0.02 = 0.039, or about 4%; taking p as 1 gives 2 × 1/50 = 4%. His wife's carrier status bears on the risk to their children, not on whether he is a carrier.\n\nWhy A is not correct: 0.04% is 1 in 2500 written as a percentage, which is q², the frequency of people who have two mutant alleles and are affected. The question asks about carriers, who have one mutant allele, and their frequency is 2pq.\n\nWhy B is not correct: 2% is q, the frequency of the mutant allele, obtained as the square root of 1/2500. The frequency of carriers is 2pq, about twice the allele frequency, because a carrier may have received the mutant allele from either parent.\n\nWhy D is not correct: 50% is the chance that a child of two carrier parents is a carrier. It does not apply to an untested man with no family history of the disorder, whose risk is the carrier frequency in the general population.",
+      "parts": {
+        "point": "In a population in Hardy-Weinberg equilibrium, the frequency of people affected by an autosomal recessive disorder is q² and the carrier frequency is 2pq. A healthy man with no family history has the carrier risk of the general population, so the calculation starts from the incidence of 1 in 2500.",
+        "right": "The disorder affects 1 in 2500 newborns, so q² = 1/2500 and q = 1/50, or 0.02. Because p + q = 1, p = 0.98, which is close to 1, as expected for a rare disorder. The carrier frequency is 2pq = 2 × 0.98 × 0.02 = 0.039, or about 4%; taking p as 1 gives 2 × 1/50 = 4%. His wife's carrier status bears on the risk to their children, not on whether he is a carrier.",
+        "wrong": {
+          "A": "0.04% is 1 in 2500 written as a percentage, which is q², the frequency of people who have two mutant alleles and are affected. The question asks about carriers, who have one mutant allele, and their frequency is 2pq.",
+          "B": "2% is q, the frequency of the mutant allele, obtained as the square root of 1/2500. The frequency of carriers is 2pq, about twice the allele frequency, because a carrier may have received the mutant allele from either parent.",
+          "D": "50% is the chance that a child of two carrier parents is a carrier. It does not apply to an untested man with no family history of the disorder, whose risk is the carrier frequency in the general population."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "With allele frequencies p and q, q² is the frequency of homozygosity for allele a (affected, for an autosomal recessive disease) and 2pq is the frequency of heterozygosity (the carrier frequency).",
+          "page": 56
+        },
+        {
+          "part": "right",
+          "statement": "p + q = 1; disease frequency = q²; carrier frequency = 2pq.",
+          "page": 56
+        },
+        {
+          "part": "right",
+          "statement": "In rare autosomal recessive diseases p is approximately 1, and approximating p as 1 gives a similar carrier frequency.",
+          "page": 56
+        },
+        {
+          "part": "right",
+          "statement": "Arithmetic: square root of 1/2500 = 1/50 = 0.02; 2 × 0.98 × 0.02 = 0.0392; 2 × 1/50 = 0.04.",
+          "page": null,
+          "note": "applies the stem only (arithmetic on the stem's incidence using the formulas above)"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "q² is the frequency of homozygosity for the mutant allele; 2pq is the carrier frequency.",
+          "page": 56
+        },
+        {
+          "part": "wrong.B",
+          "statement": "q is the frequency of the mutant allele and the carrier frequency is 2pq; heterozygotes arise in two ways, with the mutant allele coming from either parent.",
+          "page": 56,
+          "note": "The formula is in the text; that the heterozygote arises two ways (pq + pq) is carried by the Punnett square on this page."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "With two carrier parents, each child has a 50% chance of being a carrier.",
+          "page": 57
+        }
+      ]
+    },
+    {
+      "id": "q351",
+      "status": "approved",
+      "questionHash": "2e2f6250a817a768dd1d36902e596aae7dacf58bb661144ec2cd57b5d066b28a",
+      "text": "Alternative splicing combines different exons from the same primary transcript, so one gene can give mature mRNAs of different sizes in different tissues. Here the gene's DNA and its transcription start site are the same in thyroid and brain, yet the Northern blot shows an mRNA of a different size in each tissue.\n\nWhy A is correct: The Southern blot, which examines DNA, is the same in both tissues, so the gene itself is not altered, and transcription begins at the same nucleotide, so the two transcripts start identically. The Northern blot, which shows the size of an mRNA, has a single band in each lane: at the 1-kb marker in thyroid and between the 1-kb and 1.5-kb markers in brain. The probe for the first exon detects both, so the two mRNAs share that exon and differ in what is joined after it. Alternative splicing, in which different exons from one primary transcript are combined, accounts for this.\n\nWhy B is not correct: Gene amplification is an increase in the number of copies of a gene in the DNA. It would be expected to make the gene's bands on the Southern blot more intense in the tissue that carries the extra copies, and it would change the amount of transcript rather than its size.\n\nWhy C is not correct: In genomic imprinting the allele inherited from one particular parent is switched off by methylation, so the gene is expressed from the other parent's allele alone. It determines which copy is transcribed, not the size of the mRNA, so it does not explain bands of different sizes in two tissues.\n\nWhy D is not correct: A methylated promoter is usually a silent one: the gene is transcribed less or not at all. It would be expected to weaken or abolish the band in one tissue rather than shift it to a different size, and both tissues here show a band.\n\nWhy E is not correct: Somatic gene rearrangement is recombination of gene segments in the DNA, as in the V(D)J recombination of developing lymphocytes. A rearranged gene would give a different pattern on the Southern blot, and the pattern is the same in thyroid and brain.",
+      "parts": {
+        "point": "Alternative splicing combines different exons from the same primary transcript, so one gene can give mature mRNAs of different sizes in different tissues. Here the gene's DNA and its transcription start site are the same in thyroid and brain, yet the Northern blot shows an mRNA of a different size in each tissue.",
+        "right": "The Southern blot, which examines DNA, is the same in both tissues, so the gene itself is not altered, and transcription begins at the same nucleotide, so the two transcripts start identically. The Northern blot, which shows the size of an mRNA, has a single band in each lane: at the 1-kb marker in thyroid and between the 1-kb and 1.5-kb markers in brain. The probe for the first exon detects both, so the two mRNAs share that exon and differ in what is joined after it. Alternative splicing, in which different exons from one primary transcript are combined, accounts for this.",
+        "wrong": {
+          "B": "Gene amplification is an increase in the number of copies of a gene in the DNA. It would be expected to make the gene's bands on the Southern blot more intense in the tissue that carries the extra copies, and it would change the amount of transcript rather than its size.",
+          "C": "In genomic imprinting the allele inherited from one particular parent is switched off by methylation, so the gene is expressed from the other parent's allele alone. It determines which copy is transcribed, not the size of the mRNA, so it does not explain bands of different sizes in two tissues.",
+          "D": "A methylated promoter is usually a silent one: the gene is transcribed less or not at all. It would be expected to weaken or abolish the band in one tissue rather than shift it to a different size, and both tissues here show a band.",
+          "E": "Somatic gene rearrangement is recombination of gene segments in the DNA, as in the V(D)J recombination of developing lymphocytes. A rearranged gene would give a different pattern on the Southern blot, and the pattern is the same in thyroid and brain."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Different exons are frequently combined by alternative splicing, which can produce a variety of products from a single hnRNA (primary transcript).",
+          "page": 41
+        },
+        {
+          "part": "point",
+          "statement": "Alternatively spliced mRNAs from one gene contain different sets of exons and so differ in size.",
+          "page": 41,
+          "note": "carried by the figure on this page (three mRNAs with different exon combinations drawn at different lengths); the text speaks of different protein products, not of mRNA size"
+        },
+        {
+          "part": "right",
+          "statement": "A Southern blot analyzes DNA.",
+          "page": 51
+        },
+        {
+          "part": "right",
+          "statement": "A Northern blot analyzes RNA and is useful for studying mRNA size.",
+          "page": 51
+        },
+        {
+          "part": "right",
+          "statement": "Figure reading: one band per lane; thyroid band level with the 1-kb marker; brain band between the 1-kb and 1.5-kb markers.",
+          "page": null,
+          "note": "applies the stem only: band positions read from the question's own figure (SVG coordinates compared with the marker bands), not from any book"
+        },
+        {
+          "part": "right",
+          "statement": "Alternative splicing combines different exons from one primary transcript.",
+          "page": 41
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Gene amplification is an increase in the number of copies of a gene in the DNA and would be expected to change the amount, not the size, of the transcript.",
+          "page": null,
+          "note": "First Aid does not define gene amplification; it uses the term for oncogenes (for example First Aid 2026 p. 354 and First Aid 2026 p. 540)."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A Southern blot analyzes DNA, so extra copies of a gene would show on it.",
+          "page": 51,
+          "note": "The page states that a Southern blot analyzes DNA. That amplification would make the bands more intense is an inference from that, not a statement of the page."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Imprinting switches off one parent's copy of a gene by methylation, leaving the other parent's copy as the one expressed.",
+          "page": 56
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Methylation of a gene's promoter usually silences its transcription.",
+          "page": 32
+        },
+        {
+          "part": "wrong.E",
+          "statement": "V(D)J recombination occurs during lymphocyte development.",
+          "page": 97
+        },
+        {
+          "part": "wrong.E",
+          "statement": "V(D)J recombination is recombination of gene segments at the DNA level (light-chain VJ and heavy-chain V(D)J genes, by RAG1 and RAG2, with nucleotides added to DNA during recombination).",
+          "page": 102
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A Southern blot analyzes DNA, so a rearranged gene would give a different pattern.",
+          "page": 51,
+          "note": "the page states that a Southern blot analyzes DNA; that rearrangement would alter the pattern is an inference from that"
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "status": "approved",
+      "questionHash": "4f220bc2282269326cd4f7336dc0dfd8b93bb5dfff04c874915c406d4a07fac0",
+      "text": "Recall bias arises when knowing one has a disease changes how thoroughly past exposures are remembered and reported. Here exposure is established by interview about the preceding 20 years, and the participants with lymphoma, who have already thought about possible causes, give more detailed histories than the controls.\n\nWhy C is correct: A case-control study starts from who has the disease and looks back at earlier exposure; when exposure is established by interview, as here, the result depends on what participants remember, and recall bias is common in retrospective designs. Because the participants with lymphoma search their memories harder than the controls, exposure is reported unequally in the two groups for a reason unrelated to how much each was actually exposed. This can make pesticide exposure appear more strongly associated with lymphoma than it is.\n\nWhy A is not correct: Confounding means that an outside variable, linked to both the exposure and the disease without lying on the causal path between them, accounts for some or all of the apparent association. The flaw described here involves no third variable; it is a difference in how completely the two groups remember and report the exposure itself.\n\nWhy B is not correct: Lead-time bias is the appearance of longer survival that results only from detecting a disease earlier, with no change in the course of the disease. This study does not measure survival and involves no early detection; its flaw lies in how past exposure is reported.\n\nWhy D is not correct: Selection bias comes from how participants get into a study or into its groups: when that is not random, the people studied do not represent the population of interest. It usually enters when participants are chosen. The flaw described here arises later, when exposure information is collected, and comes from participants with lymphoma and controls remembering differently, not from how they were chosen.",
+      "parts": {
+        "point": "Recall bias arises when knowing one has a disease changes how thoroughly past exposures are remembered and reported. Here exposure is established by interview about the preceding 20 years, and the participants with lymphoma, who have already thought about possible causes, give more detailed histories than the controls.",
+        "right": "A case-control study starts from who has the disease and looks back at earlier exposure; when exposure is established by interview, as here, the result depends on what participants remember, and recall bias is common in retrospective designs. Because the participants with lymphoma search their memories harder than the controls, exposure is reported unequally in the two groups for a reason unrelated to how much each was actually exposed. This can make pesticide exposure appear more strongly associated with lymphoma than it is.",
+        "wrong": {
+          "A": "Confounding means that an outside variable, linked to both the exposure and the disease without lying on the causal path between them, accounts for some or all of the apparent association. The flaw described here involves no third variable; it is a difference in how completely the two groups remember and report the exposure itself.",
+          "B": "Lead-time bias is the appearance of longer survival that results only from detecting a disease earlier, with no change in the course of the disease. This study does not measure survival and involves no early detection; its flaw lies in how past exposure is reported.",
+          "D": "Selection bias comes from how participants get into a study or into its groups: when that is not random, the people studied do not represent the population of interest. It usually enters when participants are chosen. The flaw described here arises later, when exposure information is collected, and comes from participants with lymphoma and controls remembering differently, not from how they were chosen."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-17T18:03:29Z",
+      "source": "firstpass PR #92: data/draft-explanations.json at commit 650ef4d, read as explanation-drafts.html",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Recall bias: awareness of a disorder alters recall by subjects; for example, patients with disease recall exposure.",
+          "page": 263
+        },
+        {
+          "part": "right",
+          "statement": "A case-control study retrospectively compares people with a disease to people without it and looks at prior exposure.",
+          "page": 256
+        },
+        {
+          "part": "right",
+          "statement": "Recall bias is common in retrospective studies.",
+          "page": 263
+        },
+        {
+          "part": "right",
+          "statement": "More complete reporting of exposure by cases than by controls can exaggerate the measured association between exposure and disease.",
+          "page": null,
+          "note": "Not stated in First Aid; searched: recall bias, case-control, odds ratio. It follows from the stem: cases report exposure in more detail than controls. First Aid 2026 p. 263 defines recall bias but does not give the direction of its effect."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Confounding: a factor related to both exposure and outcome, not on the causal pathway, distorts the apparent effect.",
+          "page": 264
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Lead-time bias: early detection is interpreted as increased survival although the disease course has not changed.",
+          "page": 263
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Selection bias: sampling or allocation that is not random leaves a study group unlike the population it is meant to stand for.",
+          "page": 263
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Selection bias is classed as arising when participants are recruited, and recall bias as arising while the study is performed.",
+          "page": 263
+        }
+      ]
     }
   ]
 }
