@@ -184,3 +184,18 @@ test('unsafe media URLs do not put an item into viewer layout', () => {
   assert.equal(item.hasMedia(question), false);
   assert.ok(!item.markup(question, { struck: [], strikeoutVisible: true }).includes('ITSStemRight'));
 });
+
+// On the last question of a block there is no next item: "Proceed to Next
+// Item" went nowhere. The same button there ends the block, and says so in
+// the words the footer's own control uses.
+test('the button under the answers reads "Proceed to Next Item", and "End Block" on the last question', () => {
+  const button = (opts) => item.markup(Q, { struck: [], strikeoutVisible: true, ...opts })
+    .match(/<button id="ProceedBtn"[^>]*>([^<]*)<\/button>/);
+  assert.equal(button({})[1], 'Proceed to Next Item');
+  assert.equal(button({ last: false })[1], 'Proceed to Next Item');
+  assert.equal(button({ last: true })[1], 'End Block');
+  // One button, in the same place, with the same id and class either way.
+  for (const opts of [{}, { last: true }]) {
+    assert.match(button(opts)[0], /^<button id="ProceedBtn" class="nextBtn" type="button">/);
+  }
+});

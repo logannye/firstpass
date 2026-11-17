@@ -279,7 +279,11 @@
       ? '<div class="optionOutline' + (Array.isArray(q.optionHeaders) && q.optionHeaders.length ? ' s1-option-grid' : '') +
         '">' + optionHeaderRow(q, opts) + options + '</div>'
       : '';
-    var proceed = '<div class="nextBtnContainer"><button id="ProceedBtn" class="nextBtn" type="button">Proceed to Next Item</button></div>';
+    // The last question of a block has no next item, so there the button
+    // ends the block, in the words of the footer's own control (js/footer.js).
+    // `opts.last` is js/app.js's: this module does not know the block.
+    var proceed = '<div class="nextBtnContainer"><button id="ProceedBtn" class="nextBtn" type="button">' +
+      (opts.last ? 'End Block' : 'Proceed to Next Item') + '</button></div>';
 
     // In the captured driver the stem, options, and Proceed button all live in
     // ITSStemLeft; the gallery is their ITSStemRight sibling. This lets the
@@ -385,7 +389,7 @@
 
     var proceed = container.querySelector("#ProceedBtn");
     if (proceed) proceed.addEventListener("click", function () {
-      container.dispatchEvent(new CustomEvent("s1:next", { bubbles: true }));
+      container.dispatchEvent(new CustomEvent(opts.last ? "s1:endblock" : "s1:next", { bubbles: true }));
     });
   }
 

@@ -254,6 +254,50 @@ test('a refusal is brought into view when the button pressed was below it', asyn
   assert.ok(seen.top >= 0 && seen.bottom <= seen.height, `the message is out of view: ${JSON.stringify(seen)}`);
 });
 
+// The last question of a block has no next item. Its button ends the block,
+// by the same confirmation the footer's End Block opens, instead of reading
+// "Proceed to Next Item" and going nowhere.
+test('the button under the last question reads "End Block" and opens the end-of-block confirmation', async () => {
+  await page.check('#size10');
+  await page.click('#beginBlock');
+  await page.waitForSelector('.ITSStemText');
+  const label = () => page.textContent('#ProceedBtn');
+  const at = () => page.evaluate(() => S1.state.get().currentIndex);
+
+  for (let i = 0; i < 9; i++) {
+    assert.equal(await label(), 'Proceed to Next Item', `question ${i + 1}`);
+    await page.click('#ProceedBtn');
+  }
+  assert.equal(await at(), 9);
+  assert.equal(await label(), 'End Block');
+
+  // Back one question and it is an ordinary "next" again.
+  await page.click('#leftnav li[data-index="8"]');
+  assert.equal(await label(), 'Proceed to Next Item');
+  await page.click('#leftnav li[data-index="9"]');
+  assert.equal(await label(), 'End Block');
+
+  // It asks first, as the footer's button does, and ends nothing by itself.
+  await page.click('#ProceedBtn');
+  await page.waitForSelector('#modal button[data-action="end"]');
+  assert.deepEqual([await at(), await screens()], [9, { launcher: false, exam: true }]);
+  await page.click('#modal button[data-action="end"]');
+  await page.waitForSelector('#blockEnded');
+});
+
+test('in Exam Mode the last question\'s button ends the block the same way', async () => {
+  await page.click('#beginExam');
+  await page.waitForSelector('.sessionTutorial');
+  await page.click('[data-session-action="finish-tutorial"]');
+  await page.waitForSelector('.ITSStemText');
+  await page.click('#leftnav li[data-index="19"]');
+  assert.equal(await page.textContent('#ProceedBtn'), 'End Block');
+  await page.click('#ProceedBtn');
+  await page.waitForSelector('#modal button[data-action="end"]');
+  await page.click('#modal button[data-action="end"]');
+  await page.waitForSelector('.sessionBreak');
+});
+
 test('Exam Mode runs tutorial → timed block → authorized break → next block without revealing a score', async () => {
   await page.click('#beginExam');
   await page.waitForSelector('.sessionTutorial');

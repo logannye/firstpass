@@ -29,7 +29,9 @@
         marked: !!st.marked[q.id],
         struck: st.strikeouts[q.id] || [],
         strikeoutVisible: st.strikeoutVisible,
-        highlights: st.annotations && st.annotations[q.id] || []
+        highlights: st.annotations && st.annotations[q.id] || [],
+        // The last question's button ends the block (js/item.js).
+        last: st.currentIndex === S1.state.count() - 1
       });
     }
     if (S1.footer.setComplete) {
@@ -797,6 +799,11 @@
     });
     document.addEventListener("s1:next", function () {
       go(S1.state.get().currentIndex + 1);
+    });
+    // The last question's own button. It asks the question the footer's End
+    // Block asks, and ends nothing until that is answered.
+    document.addEventListener("s1:endblock", function () {
+      S1.modals.show(S1.modals.endBlockKind());
     });
 
     // Individual letter keys are exam-level shortcuts. The item module also
