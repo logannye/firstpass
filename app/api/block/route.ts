@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { serviceClient } from '@/lib/exam/db';
 import { planBlock, planExamBlock, blockSeconds, EXAM_BLOCK_SIZE } from '@/lib/exam/plan';
+import { blocksGiven } from '@/lib/exam/history';
 import {
   examSessionSnapshot,
   findActiveExamSession,
@@ -270,7 +271,10 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: 'no items' }, { status: 500 });
   }
 
-  const chosen = planBlock(bank, size);
+  // Planned for this student: questions they have not been given come before
+  // any repeat, and the mix carries over from their earlier blocks. A failed
+  // read of those blocks is logged there and plans as for a new student.
+  const chosen = planBlock(bank, size, await blocksGiven(db, user.id));
   const seconds = blockSeconds(size);
 
   let inserted: { id: string } | null;

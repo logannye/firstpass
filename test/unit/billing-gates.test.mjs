@@ -109,6 +109,7 @@ function routeFixture({ mode, resuming = false, full = false, live = true, offer
     '@/lib/billing/membership': {accessFor:async()=>{counts.checks++;return{full};},
       weeklyFor:async()=> weeklyUsed ? {allowed:false,served:100,left:0,retryAt:'2026-12-01T00:00:00Z'} : {allowed:true,served:0,left:100}},
     '@/lib/exam/plan': {planBlock:bank=>bank,blockSeconds:()=>900,EXAM_BLOCK_SIZE:20},
+    '@/lib/exam/history': {blocksGiven:async()=>[]},
   };
   const path = mode === 'exam' ? '../../app/api/exam-session/route.ts' : '../../app/api/block/route.ts';
   const {POST} = loadTypeScript(new URL(path, import.meta.url), deps);
