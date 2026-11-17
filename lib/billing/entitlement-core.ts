@@ -16,7 +16,12 @@ export type AccessGrant = { id: string; source: GrantSource; startsAt: string; e
 // A one-payment purchase: one charge that buys a fixed span of full access.
 // `id` is the payment's own identity (its PaymentIntent), so the same payment
 // can never be counted twice. Like an invoice it is never deleted on reversal.
-export type AccessPass = { id: string; paidAt: string; expiresAt: string; status: InvoiceStatus };
+//
+// A renewing plan (lib/billing/renewing.ts) records each of its paid invoices
+// as a pass of its own, marked `kind: 'renewing'`: `id` is that invoice, and
+// the span is the period it paid for. A pass without a kind is a one-payment
+// purchase, as every pass written before the renewing plans is.
+export type AccessPass = { id: string; paidAt: string; expiresAt: string; status: InvoiceStatus; kind?: 'renewing' };
 export type PassInput = Omit<AccessPass, 'status'>;
 // `passes` is absent until an account's first one-payment purchase, so every
 // state written before it existed is still valid and reads the same.
@@ -87,6 +92,7 @@ export function validateBillingState(state: BillingState): void {
     for (const pass of state.passes) {
       if (date(pass.expiresAt) <= date(pass.paidAt)) throw new Error('invalid pass period');
       if (!['paid', 'refunded', 'disputed'].includes(pass.status)) throw new Error('invalid pass status');
+      if (pass.kind !== undefined && pass.kind !== 'renewing') throw new Error('invalid pass kind');
     }
   }
 }
@@ -204,7 +210,7 @@ export function applyDispute(state: BillingState, invoice: InvoiceInput): Billin
 }
 
 function samePass(a: PassInput, b: PassInput): boolean {
-  return a.id === b.id && date(a.paidAt) === date(b.paidAt) && date(a.expiresAt) === date(b.expiresAt);
+  return a.id === b.id && date(a.paidAt) === date(b.paidAt) && date(a.expiresAt) === date(b.expiresAt) && a.kind === b.kind;
 }
 
 // Idempotent by the payment's identity: the same pass applied again changes
@@ -252,10 +258,12 @@ export function applyGrant(
     if (existing.source !== request.source || date(existing.startsAt) !== request.from) throw new Error('grant identity changed');
     return state;
   }
-  // The promise follows a completed purchase of either kind: every payment of
-  // a monthly purchase, or the one payment of a one-payment purchase.
+  // The promise follows a completed purchase of either earlier kind: every
+  // payment of a capped monthly purchase, or the one payment of a one-payment
+  // purchase. A renewing plan does not carry it (the owner's decision of
+  // 2026-11-17), so a renewing pass never qualifies.
   if (request.source === 'promise' && !state.cycles.some((cycle) => cycleAccess(state, cycle.id, request.from).count === PAYMENTS_TO_CAP) &&
-      !paidPasses(state, request.from).length) {
+      !paidPasses(state, request.from).some((pass) => pass.kind !== 'renewing')) {
     throw new Error('the promise requires a paid-up cycle');
   }
   const start = request.source === 'promise' ? Math.max(request.from, accessUntil(state, request.from)) : request.from;

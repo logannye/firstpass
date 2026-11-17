@@ -4,7 +4,7 @@ import type { Guide } from './guides.ts';
 import { NOT_AFFILIATED } from './independence.ts';
 import { LEGAL } from './legal.ts';
 import { POSITIONING } from './positioning.ts';
-import { onePaymentPriceSentence, priceSentence } from './pricing-copy.ts';
+import { onePaymentPriceSentence, priceSentence, renewingPriceLine } from './pricing-copy.ts';
 
 // What a search engine and an AI assistant are told firstpass is, in the
 // vocabulary they read (schema.org). Built here and printed by
@@ -49,6 +49,16 @@ function offersOf(siteUrl: string, offer: ShownOffer) {
       ...paid, price: String(LEGAL.payments.onePaymentUsd), priceCurrency: 'USD',
       description: onePaymentPriceSentence(), url,
     }];
+  }
+  // A renewing plan is a price for each month or each year, charged until it
+  // is cancelled, so each is its own offer with the period it is billed for
+  // (UN/CEFACT codes: MON a month, ANN a year).
+  if (offer === 'renewing') {
+    return [free, ...([['monthly', 'MON', LEGAL.payments.monthlyUsd], ['annual', 'ANN', LEGAL.payments.annualUsd]] as const).map(([plan, unitCode, usd]) => ({
+      ...paid, name: `Full access, ${plan}`,
+      priceSpecification: { '@type': 'UnitPriceSpecification', price: String(usd), priceCurrency: 'USD', unitCode, billingIncrement: 1 },
+      description: `${renewingPriceLine(plan)}. Renews until cancelled.`, url,
+    }))];
   }
   // The monthly plan is several payments. One payment given as the price
   // would read as the whole cost, so it is stated as a price for each month

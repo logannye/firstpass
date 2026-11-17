@@ -486,7 +486,11 @@ test('only the public pages read the switch, and they read it through one functi
   }
   assert.match(read('app/full-access/page.tsx'), /plan\.offer === 'one_payment' \? <OnePaymentPurchase \/> : <FullAccessPurchase paymentsLeft=\{plan\.paymentsLeft\} \/>/);
   assert.match(read('app/dashboard/page.tsx'), /<FullAccessPrompt offer=\{plan\.offer\} \/>/);
-  for (const file of ['app/pricing/page.tsx', 'app/terms/page.tsx', 'app/privacy/page.tsx']) assert.match(read(file), /shownOffer\(\) === 'one_payment'/, file);
+  // Each public page reads the offer once and branches on what it read.
+  for (const file of ['app/pricing/page.tsx', 'app/terms/page.tsx', 'app/privacy/page.tsx']) {
+    assert.equal(read(file).match(/shownOffer\(\)/g)?.length, file === 'app/pricing/page.tsx' ? 2 : 1, file);
+    assert.match(read(file), /const offer = [^;]*shownOffer\(\)[^;]*;[\s\S]*offer === 'one_payment'/, file);
+  }
   assert.equal(read('app/dashboard/PlanActions.tsx').match(/termsVersion: ONE_PAYMENT_TERMS_VERSION/g)?.length, 1, 'one agreement, in one place');
 });
 
@@ -494,5 +498,5 @@ test('only the public pages read the switch, and they read it through one functi
 // it, so a local settings file that turns the offer on for a trial purchase
 // cannot change what the monthly tests beside this file see.
 test('the unit tier runs with the switch off whatever a local settings file says', () => {
-  assert.match(read('package.json'), /"test:unit": "BILLING_ONE_PAYMENT= node --env-file-if-exists=\.env\.local --test test\/unit\/\*\.test\.mjs"/);
+  assert.match(read('package.json'), /"test:unit": "BILLING_ONE_PAYMENT= BILLING_RENEWING= node --env-file-if-exists=\.env\.local --test test\/unit\/\*\.test\.mjs"/);
 });

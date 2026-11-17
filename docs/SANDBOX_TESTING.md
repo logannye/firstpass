@@ -404,6 +404,94 @@ Record the date, the tested commit, the object identities and the result in the
 review evidence, as for the other scenarios. Do not record keys, the signing
 secret, hosted URLs or card details.
 
+## Renewing plans
+
+**Not run.** The renewing plans ([BILLING.md](BILLING.md#renewing-plans)) were
+built on November 17, 2026 in a separate worktree. The session that built them
+could reach the live Stripe account read-only and no sandbox, and the worktree
+has no `.env.local`, so no test-mode purchase was made. What was run instead is
+listed in
+[BILLING.md](BILLING.md#what-is-not-verified-renewing-plans). This section is
+the rehearsal to run before the switch is turned on for buyers. None of it has
+been tried, so treat each step as a plan and not as a record.
+
+Everything below is test mode, on localhost, against the disposable local
+database, with Stripe's published test cards only. Nothing here touches the
+live account or the production project, and nothing here costs money.
+
+### What to run
+
+Use a checkout of the branch with the sandbox `.env.local` in it, as for the
+[one-payment rehearsal](#what-to-run). Do not use the main checkout's
+`.env.local`, which points at the production project.
+
+1. Apply `supabase/migrations/20261117010000_billing_renewing.sql` to the
+   **local** sandbox database, and only that one, then reload the schema, the
+   same way as step 1 of the one-payment rehearsal.
+2. Create two test prices in the sandbox, on the product the other test prices
+   use. Each is recurring, US dollars, tax behaviour inclusive, licensed, per
+   unit, with no trial:
+
+   | Plan | Amount | Interval |
+   | --- | --- | --- |
+   | Monthly | 900 | every 1 month |
+   | Annual | 8900 | every 1 year |
+
+3. Add three lines to that `.env.local`, then run the preflight.
+   `renewing_setting`, `renewing_monthly_price`, `renewing_annual_price` and
+   `renewing_schema` must pass.
+
+   ```sh
+   STRIPE_RENEWING_MONTHLY_PRICE_ID=<the monthly price_…>
+   STRIPE_RENEWING_ANNUAL_PRICE_ID=<the annual price_…>
+   BILLING_RENEWING=1
+   ```
+
+   ```sh
+   node --env-file-if-exists=.env.local tools/billing-preflight.mjs
+   ```
+
+4. Start the forwarder and the app, sign up with a new address created after
+   the sandbox launch cutoff, and open `http://localhost:3000/full-access`, as
+   in steps 4 to 6 of the one-payment rehearsal.
+5. Buy the monthly plan with `4242 4242 4242 4242`.
+6. Replay the `checkout.session.completed` event.
+7. Press "Cancel renewal" on the dashboard, and confirm.
+8. With a second new account, buy the annual plan, then refund its payment in
+   full from the sandbox Dashboard.
+9. With a third new account, buy the monthly plan and let a renewal happen.
+   That needs time to pass at Stripe. The earlier monthly rehearsal advanced a
+   Stripe test clock ([SANDBOX_RESULTS.md](SANDBOX_RESULTS.md)); whether a
+   subscription made by this Checkout can be put on one has not been tried. A
+   test clock does not advance the application's or the database's clock.
+10. Remove the three lines from `.env.local` afterwards if the sandbox is to go
+    back to the earlier offer.
+
+### What to look for
+
+| Step | Required observation |
+| --- | --- |
+| Plans page and `/full-access` | The two prices, that the plan renews until cancelled, how to cancel, and the refund of the first payment only. Nothing about a further year after not passing, and no count of questions. |
+| Checkout | Stripe's page shows the plan chosen at US$9.00 a month or US$89.00 a year with tax included. Write down what it prints under the price and what it says about renewal: the product's name and description are printed there. |
+| Return | The dashboard shows "Payment pending" until the event arrives. The `billing=processing` return grants nothing by itself. |
+| After the event | The forwarder shows `200` for `checkout.session.completed` and for `invoice.paid`. The dashboard shows full access, the date the plan renews and its price, and a "Cancel renewal" button. |
+| Database | One row in `billing_renewing_subscriptions` with `status = 'active'`, the plan, the amount, the subscription and `current_period_end`. One pass in `memberships.state -> 'passes'` with `kind` `renewing`, ending 24 hours after the period Stripe's invoice line states. No new row in `billing_cap_jobs` or `billing_alerts`. |
+| Replayed event | `200`, and the pass and the dashboard date do not move. |
+| A second purchase | `/full-access` sends the account back to its dashboard. A direct request to `/api/billing/renewing` is refused. |
+| Cancel renewal | The subscription at Stripe has `cancel_at_period_end` set. The dashboard says the renewal is cancelled, and full access is still shown to the same date. |
+| Refund | The forwarder shows `200` for `charge.refunded`. The pass is `refunded`, the subscription at Stripe is cancelled, the row is `ended`, and the dashboard is back on the free plan. Replaying the paid event does not bring the access back. |
+| Renewal | A second pass for the next period after `invoice.paid`. Note how long the renewal invoice stayed a draft, and whether the buyer kept full access through it. |
+| Stripe's emails | What Stripe sends the buyer at purchase, before a renewal and after a failed one. The site sends none of these. |
+
+```sql
+select status, plan, amount_cents, subscription_id, provider_status, current_period_end, ends_at, ended_at
+  from billing_renewing_subscriptions order by created_at desc limit 1;
+select state -> 'passes' from memberships
+  where user_id = (select user_id from billing_renewing_subscriptions order by created_at desc limit 1);
+select count(*) from billing_cap_jobs;
+select count(*) from billing_alerts;
+```
+
 ## Coherent mode-aware live release — not yet enabled
 
 The isolated live-wiring change adds the server-only `BILLING_LIVE_PURCHASES`

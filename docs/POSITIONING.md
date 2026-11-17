@@ -413,3 +413,17 @@ The price is $15 a month, including tax. The fourth payment is the last automati
 payment in that purchase. It grants exactly 730 days from that payment. A student may explicitly
 buy a new cycle after capped access expires; nothing renews into another cycle
 automatically. Payments during a pause remain part of the same purchase.
+
+That paragraph describes the capped monthly purchase, which a new buyer has not
+been offered since November 16, 2026. What a new buyer is offered follows the
+server's switches ([BILLING.md](BILLING.md#live-state-november-15-2026)): one
+payment of US$59 today, and, once their switch is on, the renewing plans.
+
+The renewing plans (prepared November 17, 2026; not on sale) are US$9 a month
+or US$89 a year, tax included, charged again each period until the buyer
+cancels. The owner's wording for what they buy is "Study blocks with no weekly
+allowance, and the full exam day." No page says "unlimited", and no page states
+or implies how many questions there are. The plans page and the purchase screen
+say that the plan renews, how to cancel, and that the 14-day full refund covers
+the first payment only. The plans do not carry the further-year promise, so
+neither of those two screens mentions it.

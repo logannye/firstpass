@@ -34,7 +34,7 @@ export function billingOffersLive(env: Record<string, string | undefined> = proc
 // It decides the offer only. Access already earned, and the servicing of a
 // purchase already made (either kind: its webhooks, refunds and disputes), do
 // not read it.
-export type FullAccessOffer = 'capped' | 'one_payment';
+export type FullAccessOffer = 'capped' | 'one_payment' | 'renewing';
 export function onePaymentPriceId(env: Record<string, string | undefined> = process.env): string | null {
   const value = env.STRIPE_ONE_PAYMENT_PRICE_ID ?? '';
   return /^price_[A-Za-z0-9_]+$/.test(value) ? value : null;
@@ -45,11 +45,36 @@ export function onePaymentSwitch(env: Record<string, string | undefined> = proce
   return env.BILLING_ONE_PAYMENT === '1';
 }
 export function onePaymentOffered(env: Record<string, string | undefined> = process.env): boolean {
-  return onePaymentSwitch(env) && onePaymentPriceId(env) !== null &&
+  return onePaymentSwitch(env) && onePaymentPriceId(env) !== null && !renewingOffered(env) &&
+    (env.BILLING_INTEGRATION ?? 'managed_payments') === 'managed_payments';
+}
+
+// The renewing plans: US$9 a month or US$89 a year, charged again each period
+// until the buyer cancels (lib/billing/renewing.ts). Off by default. On needs
+// the switch and BOTH recurring prices, two different ones, so a half-made
+// setting falls back to whatever was offered before and never to a plan that
+// cannot open Checkout. While it is on it is the one offer a new buyer sees:
+// the one-payment switch may stay as it is and is not offered.
+//
+// Like the one-payment switch it decides the offer only. Access already
+// earned and the servicing of a purchase already made (its renewals, its
+// cancellation, refunds and disputes) do not read it.
+export function renewingPriceIds(env: Record<string, string | undefined> = process.env): { monthly: string; annual: string } | null {
+  const monthly = env.STRIPE_RENEWING_MONTHLY_PRICE_ID ?? '', annual = env.STRIPE_RENEWING_ANNUAL_PRICE_ID ?? '';
+  const valid = (value: string) => /^price_[A-Za-z0-9_]+$/.test(value);
+  return valid(monthly) && valid(annual) && monthly !== annual ? { monthly, annual } : null;
+}
+// The switch as it was set, before asking whether it can take effect. Only
+// the preflight reads this by itself.
+export function renewingSwitch(env: Record<string, string | undefined> = process.env): boolean {
+  return env.BILLING_RENEWING === '1';
+}
+export function renewingOffered(env: Record<string, string | undefined> = process.env): boolean {
+  return renewingSwitch(env) && renewingPriceIds(env) !== null &&
     (env.BILLING_INTEGRATION ?? 'managed_payments') === 'managed_payments';
 }
 export function fullAccessOffer(env: Record<string, string | undefined> = process.env): FullAccessOffer {
-  return onePaymentOffered(env) ? 'one_payment' : 'capped';
+  return renewingOffered(env) ? 'renewing' : onePaymentOffered(env) ? 'one_payment' : 'capped';
 }
 
 // Servicing existing purchases must survive a pause in new offers.

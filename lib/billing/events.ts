@@ -9,6 +9,7 @@ import { refreshPaymentStatus, recordBillingAlert } from './payment-status.ts';
 import { completeManagedCheckout, enforceManagedCap, inspectManagedCap, managedMandateFor, verifyManagedSubscription } from './managed-checkout.ts';
 import { verifyManagedInvoiceAmounts, verifyManagedPayment } from './managed-invoice.ts';
 import { failOnePaymentSession, isOnePaymentSession, reverseOnePaymentCharge, settleOnePaymentSession } from './one-payment.ts';
+import { failRenewingSession, isRenewingMetadata, isRenewingSession, reconcileRenewingInvoice, renewingInvoiceOwner, settleRenewingSession, syncRenewingSubscription } from './renewing.ts';
 
 export const MAX_EVENT_BYTES = 256 * 1024;
 
@@ -131,6 +132,10 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
       // this event with the access it grants. It has no cap, subscription or
       // payment status to refresh, so it never reaches the rest of this file.
       if (isOnePaymentSession(session)) { await settleOnePaymentSession(db, stripe, config, session.id, event.id); return; }
+      // So is a renewing plan (lib/billing/renewing.ts): its Checkout, its
+      // invoices and its subscription are each handled there and recorded with
+      // their event, and none of them reaches the capped code below.
+      if (isRenewingSession(session)) { await settleRenewingSession(db, stripe, config, session.id, event.id); return; }
       if (!['setup', 'subscription'].includes(session.mode) || (!session.metadata?.firstpass_plan && !session.metadata?.user_id && !session.metadata?.cycle_id)) return;
       const customer = objectId(session.customer);
       if (!customer) throw new Error('setup has no customer');
@@ -155,6 +160,7 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
     case 'checkout.session.async_payment_failed': {
       const session = event.data.object;
       if (isOnePaymentSession(session)) { await failOnePaymentSession(db, stripe, config, session.id, event.id); return; }
+      if (isRenewingSession(session)) { await failRenewingSession(db, stripe, config, session.id, event.id); return; }
       const subscriptionId = objectId(session.subscription);
       if (!subscriptionId || session.mode !== 'subscription') return;
       const owned = await resolveOwnedSubscription(db, stripe, config, subscriptionId);
@@ -170,6 +176,13 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
     case 'invoice.finalization_failed':
     case 'invoice.voided':
     case 'invoice.marked_uncollectible': {
+      // The event's copy only says which path to take. That path reads the
+      // invoice and its subscription afresh and checks them against the
+      // account's own record before anything is written.
+      if (isRenewingMetadata(event.data.object.parent?.subscription_details?.metadata)) {
+        await reconcileRenewingInvoice(db, stripe, config, event.data.object.id, event.id);
+        return;
+      }
       userId = await reconcileInvoice(db, stripe, config, event.data.object.id);
       if (userId && event.type === 'invoice.finalization_failed') {
         const current = await resolveOwnedInvoice(db, stripe, config, event.data.object.id);
@@ -185,7 +198,10 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
       if (charge.amount_refunded < charge.amount) return; // A partial refund is not a full access reversal.
       const invoiceId = await invoiceForCharge(stripe, charge);
       if (invoiceId) userId = await reconcileInvoice(db, stripe, config, invoiceId, 'refunded');
-      // Not a monthly payment: a one-payment purchase's refund ends its access.
+      // Not a capped payment: a renewing plan's refund ends the period that
+      // payment bought, and the plan with it.
+      if (!userId && invoiceId && await reconcileRenewingInvoice(db, stripe, config, invoiceId, event.id, 'refunded')) return;
+      // Nor an invoice at all: a one-payment purchase's refund ends its access.
       if (!userId && await reverseOnePaymentCharge(db, config, charge, 'refunded', event.id)) return;
       break;
     }
@@ -196,6 +212,7 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
       if (charge.livemode !== (config.mode === 'live')) throw new Error('charge mode mismatch');
       const invoiceId = await invoiceForCharge(stripe, charge);
       if (invoiceId) userId = await reconcileInvoice(db, stripe, config, invoiceId, 'disputed');
+      if (!userId && invoiceId && await reconcileRenewingInvoice(db, stripe, config, invoiceId, event.id, 'disputed')) return;
       if (!userId && await reverseOnePaymentCharge(db, config, charge, 'disputed', event.id)) return;
       break;
     }
@@ -206,13 +223,26 @@ export async function handleBillingEvent(db: any, stripe: Stripe, config: Billin
       if (charge.livemode !== (config.mode === 'live')) throw new Error('charge mode mismatch');
       const invoiceId = await invoiceForCharge(stripe, charge);
       const owned = invoiceId ? await resolveOwnedInvoice(db, stripe, config, invoiceId) : null;
-      if (!owned || owned.member.deleting) return;
+      if (!owned) {
+        // A renewing plan's payment: the owner is told the same way, and
+        // nothing of the capped purchase is refreshed for it.
+        const buyer = invoiceId ? await renewingInvoiceOwner(db, stripe, config, invoiceId) : null;
+        if (!buyer) return;
+        await recordBillingAlert(db, buyer, event.id, 'early_fraud_warning', event.data.object.id);
+        await changeMembership(db, buyer, state => state, event.id);
+        return;
+      }
+      if (owned.member.deleting) return;
       userId = owned.userId;
       await recordBillingAlert(db, userId, event.id, 'early_fraud_warning', event.data.object.id);
       break;
     }
     case 'customer.subscription.updated':
     case 'customer.subscription.deleted': {
+      if (isRenewingMetadata(event.data.object.metadata)) {
+        await syncRenewingSubscription(db, stripe, config, event.data.object.id, event.id);
+        return;
+      }
       const owned = await resolveOwnedSubscription(db, stripe, config, event.data.object.id);
       if (!owned || owned.member.deleting) return;
       userId = owned.userId;

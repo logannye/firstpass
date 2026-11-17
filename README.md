@@ -962,6 +962,12 @@ that is no longer offered to a new buyer, and what has not been proven on
 production: a completed purchase, for one. Read its first section, "Live
 state", before changing anything here.
 
+Renewing plans (US$9 a month or US$89 a year, charged again each period until
+the buyer cancels) were built on 2026-11-17 to replace the one payment for a
+new buyer. They are behind `BILLING_RENEWING`, which is unset, and are not on
+sale: `docs/BILLING.md`, "Renewing plans", has the steps that put them on sale
+and what has not been run.
+
 Setting `BILLING_LIVE_PURCHASES=0` pauses new purchases and keeps everything
 else running. A health check at `/api/billing/health` is asked every ten
 minutes by an outside monitor, which emails the support address when the
