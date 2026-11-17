@@ -171,9 +171,9 @@ file, or the document, that has the detail.
 - **Study blocks are planned for the student** (#87): questions they have
   not been given first, and the content mix carried across their blocks.
   **The pre-test screen**.
-- **Explanations** (#89, #92, #94, #95, #96, #97). An explanation is stored in parts, so the
+- **Explanations** (#89, #92, #94, #95, #96, #97, #100, #101). An explanation is stored in parts, so the
   review page can lead with why the answer given was not correct. The first
-  120 were approved and loaded on November 17, in six batches of 20. A
+  160 were approved and loaded on November 17, in eight batches of 20. A
   question without one shows nothing in its place.
   **Explanations**.
 - **Study blocks deal only explained questions.** A question is used in a
@@ -1229,13 +1229,14 @@ design and his decisions.
 **Where it is.** `data/approved-explanations.json` is the manifest of
 approved explanations, and the seed (`tools/seed-items.mjs --explanations`)
 writes each into its question's private `items.explanation` column. On
-2026-11-17 the manifest held 120 of the bank's 684 questions
-(`node tools/approved-explanations.mjs` prints the count), approved in six
-batches of 20. The live bank was seeded five times that day (17:33, 18:12,
-18:30, 18:59 and 19:44 UTC; the 18:59 load carried the fourth and fifth
-batches). Read back from the database after the last: 684 live
-questions, each the same as the bank's, 120 of them with a stored
-explanation, and each of the 120 passing the check the
+2026-11-17 the manifest held 160 of the bank's 684 questions
+(`node tools/approved-explanations.mjs` prints the count), approved in eight
+batches of 20. The live bank was seeded six times that day (17:33, 18:12,
+18:30, 18:59, 19:44 and 21:51 UTC; the 18:59 load carried the fourth and
+fifth batches, the 21:51 load the seventh and eighth). Read back from the
+database after the last: 684 live
+questions, each the same as the bank's, 160 of them with a stored
+explanation, and each of the 160 passing the check the
 site makes before it shows one. The pages have not been read with one of
 them in a signed-in browser on the live site. A later batch reaches a
 student the same way: approved into the manifest, then seeded.
@@ -1245,8 +1246,8 @@ the review page would show (`studyBank` in `lib/exam/plan.ts`, which asks
 `hasShownExplanation` in `lib/exam/explanations.ts`; Logan, 2026-11-17). A
 question joins study blocks when its explanation is seeded and leaves them if
 its wording changes after the review. The exam day is not narrowed: it needs
-280 questions and deals from the whole bank. Measured that day with 120
-explained: every size on the start screen can be filled, and a new student
+280 questions and deals from the whole bank. Measured that day when 120
+were explained (not measured again at 160): every size on the start screen can be filled, and a new student
 meets no repeat in two blocks of 20 or one block of 40. Design and the rest
 of the measurements:
 `docs/superpowers/specs/2026-11-17-study-blocks-explained-only-design.md`.
