@@ -124,3 +124,14 @@ time of that message (2026-11-17T17:16:56Z) and the version he read
 (`data/draft-explanations.json` at commit `aaf869a`). The drafts file is
 empty again. Nothing was seeded into a database, and the public wording that
 says firstpass has no answer explanations was not changed.
+
+## Afterwards: a second batch was approved (2026-11-17)
+
+Since the first approval the first 20 were seeded into the live bank (17:33
+UTC) and the public wording was changed to say "in-depth explanations",
+"being added in reviewed batches" (`docs/POSITIONING.md`). A second batch of
+20 was drafted and checked the same way. Logan said "Approve all 20", and
+`approve` moved them into the manifest with his name, the time of that
+message (2026-11-17T18:03:29Z) and the version he read
+(`data/draft-explanations.json` at commit `650ef4d`). The manifest holds 40.
+The drafts file is empty again. The second 20 have not been seeded.
