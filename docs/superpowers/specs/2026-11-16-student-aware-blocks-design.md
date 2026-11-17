@@ -103,8 +103,10 @@ every mode and every status, and returns their item ids oldest first. The study 
 - Discipline is a nudge: it never causes a repeat and never moves a system or physician-task count. It
   allows one question of slack, which was measured: held to the range exactly, the few questions that can
   supply a missing discipline were given up to four times as often as the rest in a new student's first
-  block. With the slack, no question gets twice its even share and no discipline's running total is ever
-  more than that one question outside its range. With no steering the totals strayed by up to 13.
+  block. With the slack, no question got more than 1.4 times its even share, and over 100 students and
+  1,400 questions each no discipline's running total was more than that one question outside its range at
+  20, 30 or 40 questions (at 10: two questions, once in 154,000 checks). With no steering the totals
+  strayed by up to 13.
 - **Below 40 questions a single block can sit one question outside a published system range**, because a
   count is the floor or the ceiling of its exact share. Today's blocks never do, at the price above. The
   running total is inside every range from 100 questions on.

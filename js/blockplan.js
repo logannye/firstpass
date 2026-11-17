@@ -281,9 +281,13 @@
   //    question from somewhere, every time: the handful of questions that
   //    can supply it turned up as much as four times their even share, and
   //    at 10 questions some questions were never in a first block at all.
-  //    With one question of slack no question got twice its even share, and
-  //    no discipline's running total was ever more than that one question
-  //    out. With no steering the running totals strayed by up to 13.
+  //    With one question of slack no question got more than 1.4 times its
+  //    even share. Over 100 students and 1,400 questions each, no
+  //    discipline's running total was more than that one question outside
+  //    its range at 20, 30 or 40 questions; at 10 it was two questions
+  //    outside once, in 154,000 checks. A swap cannot leave its system, so a
+  //    ten-seat block sometimes has no swap that would help. With no
+  //    steering the running totals strayed by up to 13 questions.
   //
   // 4. ARRANGE, as before.
   //
