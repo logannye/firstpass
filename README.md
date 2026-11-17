@@ -201,7 +201,7 @@ questions each; the live database was not read):
 |---|---|---|
 | Share of a 20-question block already met, after 200 / 340 / 680 questions | 26% / 42% / 65% | 0% / 0% / 5% |
 | Share of the bank met after 680 questions, in blocks of 20 | 61% | 99% |
-| Human Development questions in a student's first 200, in blocks of 20 | 0 | 4 |
+| Questions from Human Development in a student's first 200, in blocks of 20 | 0 | 4 |
 | Social Sciences, running share in blocks of 20 (published 6–9%) | 5.0% | 7.4% |
 | Behavioral Sciences, running share in blocks of 20 (published 10–15%) | 7.3% | 10.7% |
 | The most favoured question in a first block of 20, against an even share | 10.0× | 1.4× |
