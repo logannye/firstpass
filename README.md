@@ -128,7 +128,9 @@ npm start   # static visual shell only, http://localhost:8123
 The app opens on a launcher with two paths: **Exam Mode** runs the post-May 14,
 2026 day (optional five-minute tutorial, fourteen 20-item/30-minute blocks,
 55-minute shared break bank, eight-hour authoritative deadline); **Study
-Mode** offers four single-block lengths. Its layout is taken
+Mode** offers four single-block lengths. Exam Mode is drawn first unless the
+link that opened the page asked for a study block (see **The daily dashboard**
+below), in which case Study Mode is. Its layout is taken
 from the driver's own launcher, `reference/step1-orientation-01.png` — page
 ground, rule colour, section-heading colour and the 1024px column were all
 sampled from that capture (see `css/launcher.css` for the per-value
@@ -870,9 +872,24 @@ and answers and counts them (`lib/exam/progress.ts`), with the service key, so
 every query on blocks and exam days carries the signed-in student's id. The
 page holds totals only: no question id, stem, option or key.
 
-The first button of a new account links to `/exam?size=10`. The exam's
-redirect carries a size over only if it is 10, 20, 30 or 40, and the start
-screen then has that size chosen. It starts nothing.
+Each of the dashboard's buttons opens the exam's start screen on the half it
+names (`lib/exam/launch-link.ts`):
+
+| Button | Address | The start screen |
+|---|---|---|
+| Start a 10-question block (a new account) | `/exam?size=10` | Study Mode first, ten chosen |
+| Start a study block, Resume your block | `/exam?start=study` | Study Mode first, the size last used |
+| Sit a full exam day, Open the exam | `/exam` | Exam Mode first |
+
+The exam's redirect carries a size over only if it is 10, 20, 30 or 40, the
+word `study` only as `start`, and nothing else of the address. Neither starts
+anything: the start screen is the confirm step. The half that leads is drawn
+as the card and has the keyboard on its button, so Enter begins what the
+dashboard's button named. The study button says which block it begins
+("Begin 10-question block") and follows the size chosen. A size in the address
+is followed once; that the reader came for a study block holds for as long as
+the page is open, so the start screen after a block still leads with Study
+Mode.
 
 A study block's clock runs in the browser, and the dashboard shows no time.
 A study block's score is not stored: a recent block's line is counted again

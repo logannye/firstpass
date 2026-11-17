@@ -199,6 +199,41 @@ test('back on the start screen after a block, a reader who came for a study bloc
   assert.equal(seen.button, 'Begin 20-question block');
 });
 
+// The card puts 50px of padding and border around the size list, so the
+// sheet has to be wider before a row fits on one line than it did without it.
+// The exam's page sets no viewport, so this is a narrow window, not a phone.
+for (const width of [375, 600, 641, 650, 660, 700, 768]) {
+  test(`with Study Mode first, nothing runs past the sheet in a window ${width}px wide`, async () => {
+    await page.setViewportSize({ width, height: 900 });
+    await open('?size=10');
+    assert.deepEqual(await page.evaluate(() => {
+      const l = document.getElementById('launcher');
+      const right = (sel) => Math.round(document.querySelector(sel).getBoundingClientRect().right);
+      return { sideways: l.scrollWidth - l.clientWidth, listInsideCard: right('.launchSizes') <= right('.launchCard') };
+    }), { sideways: 0, listInsideCard: true });
+  });
+}
+
+// A refusal is written at the top of the sheet. The button that was pressed
+// can be a screen below it: Begin Exam is the last control when Study Mode
+// leads. A message the reader cannot see is a button that did nothing.
+test('a refusal is brought into view when the button pressed was below it', async () => {
+  await page.setViewportSize({ width: 1280, height: 420 });
+  await open('?size=10');
+  await page.evaluate(() => {
+    S1.api.startExamSession = () => Promise.reject(Object.assign(new Error('plan required'), {
+      status: 402, body: { code: 'plan', pricing: '/pricing' },
+    }));
+  });
+  await page.click('#beginExam');
+  await page.waitForSelector('#launcher .launchError a');
+  const seen = await page.evaluate(() => {
+    const r = document.querySelector('#launcher .launchError').getBoundingClientRect();
+    return { top: Math.round(r.top), bottom: Math.round(r.bottom), height: window.innerHeight };
+  });
+  assert.ok(seen.top >= 0 && seen.bottom <= seen.height, `the message is out of view: ${JSON.stringify(seen)}`);
+});
+
 test('Exam Mode runs tutorial → timed block → authorized break → next block without revealing a score', async () => {
   await page.click('#beginExam');
   await page.waitForSelector('.sessionTutorial');

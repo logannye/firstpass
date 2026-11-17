@@ -165,6 +165,10 @@
       message.appendChild(document.createTextNode(" "));
       message.appendChild(link);
     }
+    // The message is at the top of the sheet and the button that was pressed
+    // can be a screen below it: Begin Exam is the last control when Study Mode
+    // leads. Unseen, it would be a button that did nothing.
+    if (message.scrollIntoView) message.scrollIntoView({ block: "nearest" });
   }
 
   // The server refuses a new block or a new exam day (HTTP 429) once an
