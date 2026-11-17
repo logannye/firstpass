@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from 'react';
 import { useFormStatus } from 'react-dom';
-import { buttonPrimary } from './SiteChrome';
+import { buttonPrimary } from './buttons';
 import { Mark } from './Wordmark';
 
 // Sized for a reader who is not squinting: 16px labels and text, and fields

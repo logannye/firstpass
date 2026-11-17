@@ -130,7 +130,7 @@ test('live release-off rendering hides paid offers while retaining earned access
   const { SiteFooter } = loadTypeScript(new URL('../../components/site/SiteChrome.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, '@/lib/billing/runtime': runtime,
     '@/lib/site/guides': { GUIDES }, './Wordmark': { Wordmark: empty },
-    '@/lib/site/signed-in-copy': signedInCopy, './Viewer': viewerStandIn(),
+    '@/lib/site/signed-in-copy': signedInCopy, './Viewer': viewerStandIn(), './buttons': { buttonPrimary: '', buttonQuiet: '' },
   });
   assert.throws(() => renderToStaticMarkup(jsx.jsx(Pricing, {})), /pricing unavailable/);
   assert.doesNotMatch(renderToStaticMarkup(jsx.jsx(SiteFooter, {})), /href="\/pricing"/);

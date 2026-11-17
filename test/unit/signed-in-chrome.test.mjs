@@ -15,6 +15,7 @@ import { loadTypeScript } from '../load-typescript.mjs';
 import * as guides from '../../lib/site/guides.ts';
 import * as structured from '../../lib/site/structured-data.ts';
 import * as copy from '../../lib/site/signed-in-copy.ts';
+import * as buttons from '../../components/site/buttons.ts';
 import { LEGAL } from '../../lib/site/legal.ts';
 import { viewerStandIn } from './viewer-stand-in.mjs';
 
@@ -32,6 +33,7 @@ const chrome = loadTypeScript(new URL('../../components/site/SiteChrome.tsx', im
   '@/lib/billing/runtime': { billingOffersLive: () => true },
   '@/lib/site/guides': guides,
   '@/lib/site/signed-in-copy': copy,
+  './buttons': buttons,
   './Viewer': viewer,
   './Wordmark': wordmark,
 });

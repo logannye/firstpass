@@ -2,15 +2,13 @@ import { billingOffersLive } from '@/lib/billing/runtime';
 import Link from 'next/link';
 import { GUIDES } from '@/lib/site/guides';
 import { SIGNED_IN } from '@/lib/site/signed-in-copy';
+import { buttonPrimary, buttonQuiet } from './buttons';
 import { ForViewer, ViewerEmail } from './Viewer';
 import { Wordmark } from './Wordmark';
 
-export const buttonPrimary =
-  'inline-flex items-center justify-center whitespace-nowrap rounded-md bg-chrome px-5 py-3 text-base font-semibold text-white ' +
-  'transition-colors hover:bg-chrome-deep disabled:cursor-not-allowed disabled:opacity-60';
-export const buttonQuiet =
-  'inline-flex items-center justify-center whitespace-nowrap rounded-md px-4 py-3 text-base font-semibold text-chrome ' +
-  'underline-offset-4 hover:underline';
+// For the server files that have always taken the buttons from here. A file
+// that runs in the browser takes them from ./buttons (see the note there).
+export { buttonPrimary, buttonQuiet };
 
 // What every public header shows a reader who is signed in, in place of
 // "Sign in" and "Create account": which account this is, and the one step to

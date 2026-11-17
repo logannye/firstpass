@@ -6,6 +6,9 @@
 // can never break a page: whatever goes wrong, the answer is "signed out".
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
+import { dirname, join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import * as jsx from 'react/jsx-runtime';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
@@ -111,4 +114,57 @@ test('ViewerEmail is the email alone, and nothing when there is none', async () 
   assert.equal(await html(components({ id: 'u1', email: 'a<b>@c.d' }).ViewerEmail({ className: 'k' })), '<span class="k">a&lt;b&gt;@c.d</span>');
   assert.equal(await html(components({ id: 'u1', email: null }).ViewerEmail({})), '');
   assert.equal(await html(components(null).ViewerEmail({})), '');
+});
+
+// The reading of the session is server code: it opens the request's cookies.
+// A file that runs in the browser ('use client') is bundled with everything it
+// imports, so one import of the shared header file from such a file would pull
+// the cookie reader into the browser's bundle and stop the build. The unit
+// tier renders components with stand-ins and cannot see that, so this walks
+// the real imports.
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..');
+const SERVER_ONLY = ['lib/supabase/server.ts', 'lib/site/viewer.ts', 'components/site/Viewer.tsx', 'app/pricing/PlanHeld.tsx', 'lib/exam/db.ts'];
+
+function sources(dir) {
+  return readdirSync(join(ROOT, dir), { withFileTypes: true }).flatMap((entry) => {
+    const path = `${dir}/${entry.name}`;
+    if (entry.isDirectory()) return sources(path);
+    return /\.(ts|tsx)$/.test(entry.name) ? [path] : [];
+  });
+}
+function resolve(from, name) {
+  const base = name.startsWith('@/') ? name.slice(2) : name.startsWith('.') ? relative(ROOT, join(ROOT, dirname(from), name)) : null;
+  if (base === null) return null;
+  for (const candidate of [base, `${base}.ts`, `${base}.tsx`, `${base}/index.ts`, `${base}/index.tsx`]) {
+    const full = join(ROOT, candidate);
+    if (existsSync(full) && statSync(full).isFile()) return candidate;
+  }
+  return null;
+}
+// Imports that bring code along: a type-only import is erased before bundling.
+const importsOf = (file) => [...readFileSync(join(ROOT, file), 'utf8').matchAll(/^import\s+(?!type\b)[^'"]*?['"]([^'"]+)['"]/gm)]
+  .map((m) => resolve(file, m[1])).filter(Boolean);
+function reach(file, seen = new Map(), trail = [file]) {
+  for (const next of importsOf(file)) {
+    if (seen.has(next)) continue;
+    seen.set(next, [...trail, next]);
+    // A server action is called from the browser, not bundled into it.
+    if (/^['"]use server['"]/.test(readFileSync(join(ROOT, next), 'utf8'))) continue;
+    reach(next, seen, [...trail, next]);
+  }
+  return seen;
+}
+
+test('no file that runs in the browser imports, at any remove, the code that reads the session', () => {
+  const clients = [...sources('app'), ...sources('components')]
+    .filter((file) => /^['"]use client['"]/.test(readFileSync(join(ROOT, file), 'utf8')));
+  assert.ok(clients.includes('app/error.tsx') && clients.includes('components/site/FormControls.tsx'), 'the walk found no client files');
+  for (const client of clients) {
+    const reached = reach(client);
+    for (const target of SERVER_ONLY) {
+      assert.ok(!reached.has(target), `${client} reaches ${target}: ${(reached.get(target) ?? []).join(' -> ')}`);
+    }
+  }
+  // The walk can see the chain it is here for.
+  assert.ok(reach('components/site/SiteChrome.tsx').has('lib/supabase/server.ts'), 'the walk no longer follows the header to the cookie reader');
 });
