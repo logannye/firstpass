@@ -234,8 +234,12 @@ test('the link to a ten-question block keeps its size through the exam\'s redire
   const kept = await get('/exam?size=10', fixture.otherCookie);
   assert.equal(kept.status, 307);
   assert.equal(kept.headers.get('location'), '/exam/index.html?size=10');
-  // Nothing but one of the four sizes is carried over.
-  for (const query of ['', '?size=15', '?size=10&next=//elsewhere.example', '?size=10%0d%0aSet-Cookie:x=1', '?other=10']) {
+  // So does a plain request for a study block, from "Start a study block".
+  const study = await get('/exam?start=study', fixture.otherCookie);
+  assert.equal(study.status, 307);
+  assert.equal(study.headers.get('location'), '/exam/index.html?start=study');
+  // Nothing but one of the four sizes, or that one word, is carried over.
+  for (const query of ['', '?size=15', '?size=10&next=//elsewhere.example', '?size=10%0d%0aSet-Cookie:x=1', '?other=10', '?start=exam', '?start=study%0d%0aSet-Cookie:x=1']) {
     const res = await get(`/exam${query}`, fixture.otherCookie);
     assert.equal(res.status, 307, query);
     const expected = query.startsWith('?size=10&') ? '/exam/index.html?size=10' : '/exam/index.html';

@@ -9,6 +9,7 @@ const { HowYouAreDoing } = loadTypeScript(new URL('../../app/dashboard/Progress.
   'react/jsx-runtime': jsxRuntime,
   'next/link': { default: ({ children }) => React.createElement('a', null, children) },
   '@/components/site/LocalTime': { LocalTime: () => null },
+  '@/lib/exam/launch-link': { EXAM_LINKS: { day: '/exam', study: '/exam?start=study', firstBlock: '/exam?size=10' } },
   '@/components/site/SiteChrome': {},
   '@/lib/exam/report-core': { percentOf: () => null },
   '@/lib/exam/report-labels': { LABELS: {} },

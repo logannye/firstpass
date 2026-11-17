@@ -33,7 +33,7 @@
     return '' +
       '<div class="launchSheet">' +
         '<p class="launchLead">This is a sample of firstpass. You do not need an account.</p>' +
-        '<section class="launchExam" aria-labelledby="sampleHeading">' +
+        '<section class="launchExam launchCard" aria-labelledby="sampleHeading">' +
           '<h1 id="sampleHeading" class="launchHeading">Sample Block</h1>' +
           '<p>A short block on the exam screen, timed at exam pace. The clock starts ' +
             'when you begin. When you end the block, you see your score and the answer key.</p>' +

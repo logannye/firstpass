@@ -40,14 +40,17 @@
 }
 html.white-on-black .launchHeading { color: var(--dark-accent); }
 
-.launchExam {
-  max-width: 740px;
-  margin: 22px auto 0;
+/* The two halves, Exam Mode and Study Mode. The one the reader came for is
+   drawn first and is the card (js/launcher.js); the other follows the rule
+   under it with no frame of its own. */
+.launchExam, .launchStudy { max-width: 740px; margin: 0 auto; }
+.launchExam { text-align: center; }
+.launchCard {
+  margin-top: 22px;
   padding: 18px 24px 20px;
   border: 1px solid #3852a4;
   background: #fff;
   box-shadow: 0 2px 5px rgba(0, 0, 0, .12);
-  text-align: center;
 }
 .launchExam p { max-width: 64ch; margin: 8px auto 12px; }
 .launchFacts {
@@ -82,7 +85,7 @@ html.white-on-black .launchHeading { color: var(--dark-accent); }
 
 .launchGo { text-align: center; margin: 26px 0 0; }
 /* Same chrome as #ProceedBtn (css/item.css) — the driver's own button
-   treatment — so the launcher's one control does not introduce a second
+   treatment — so the launcher's two buttons do not introduce a second
    button style into a replica that has exactly one. */
 #beginBlock, #beginExam {
   font: bold 10pt var(--font-button); color: #fff; cursor: pointer;
@@ -101,8 +104,19 @@ html.white-on-black #beginBlock:hover, html.white-on-black #beginExam:hover { ba
 
 html.white-on-black #launcher { background: #000; color: #fff; }
 html.white-on-black .launchSheet hr { border-top-color: #fff; }
-html.white-on-black .launchExam { background: #000; border-color: #fff; }
+html.white-on-black .launchCard { background: #000; border-color: #fff; }
 
 @media (max-width: 1080px) {
   .launchSheet { width: auto; margin: 0 34px; }
+}
+/* In a narrow window a row of the size list is wider than the sheet: 536px
+   measured at 375px, where the sheet is 307px. The count and the clock stay
+   on one line and the note about the mix goes under them. The exam's page
+   sets no viewport, so a phone lays it out at desktop width and never meets
+   this rule; it is for a window drawn narrow. */
+@media (max-width: 640px) {
+  .launchSizes { width: auto; min-width: 0; max-width: max-content; }
+  .launchSizes label { flex-wrap: wrap; row-gap: 0; }
+  .sizeCount, .sizeClock { min-width: 6.5em; }
+  .sizeNote { flex-basis: 100%; }
 }
