@@ -16,7 +16,9 @@ There are two ways to use it.
 
 - **A study block.** 10, 20, 30 or 40 questions on the exam screen, at exam
   pace: 90 seconds a question. Ending the block shows the score and the answer
-  key.
+  key, and the block is kept: it can be opened again one question at a time,
+  with the answer given, the correct answer, how long the question was open,
+  and an explanation where a reviewed one has been written.
 - **An exam day.** The whole day in the current format: an optional
   five-minute tutorial, fourteen 30-minute blocks of 20 questions, 55 minutes
   of break time to spend between blocks, and eight hours on the clock. It ends
@@ -24,10 +26,18 @@ There are two ways to use it.
   dashboard has its report: how many questions were right, block by block and
   subject by subject, and how the clock was used.
 
+A student who signs in lands on a dashboard: what to do today, how they are
+doing, and which systems and disciplines are weakest. A study block is
+planned for the student it is given to, with the questions they have not
+been given first.
+
 A five-question sample block at
 [firstpassmd.com/sample](https://firstpassmd.com/sample) opens the whole
 screen without an account. An account takes an email address and a password,
-and it is free.
+and it is free to start: a free account has a weekly allowance of study
+questions. Full access adds the exam day and study blocks without the
+allowance, for one payment of US$59, refunded in full on request within 14
+days.
 
 "Exact" is a list, and each item on it can be checked in the product:
 
@@ -85,8 +95,9 @@ by, or produced by the FSMB or the NBME.
   clock and the schedule. Every question is original.
 - **Not a promise.** An exam day's report gives the percent correct on that
   day's questions. Nothing here predicts a result on the exam.
-- **Not a question bank.** There are no answer explanations, and the bank is
-  smaller than a commercial one.
+- **Not a question bank.** The bank is smaller than a commercial one. Answer
+  explanations are written and reviewed a batch at a time, and most questions
+  do not have one yet.
 - **Not a test center.** There is no check-in and no proctor, and a web page
   cannot lock a computer the way a testing workstation is locked.
 - **Not for a phone.** The exam screen has one layout, the exam's, so it is
@@ -99,7 +110,9 @@ file is for whoever works on it: how to run it, how the exam screen and the
 question bank are built and measured, how the site and its accounts work, and
 how all of it is tested. `docs/POSITIONING.md` is the reference for how
 firstpass is described anywhere else, and `docs/GO-LIVE.md` lists what is done
-and what is left for the site to be fully live.
+and what is left for the site to be fully live. `docs/BILLING.md` is the
+record of the paid plan, and `docs/APPROVED_EXPLANATIONS.md` of how an
+explanation is reviewed and loaded.
 
 The repository is private and has to stay private. `reference/` holds
 captures of the exam software, kept as what the screen is measured against
@@ -122,6 +135,43 @@ for visual work, but API-backed blocks and Exam Mode require Next.js:
 ```bash
 npm start   # static visual shell only, http://localhost:8123
 ```
+
+## What changed from November 13 to 17, 2026
+
+Roughly in the order it was merged. Each line names the section of this
+file, or the document, that has the detail.
+
+- **A live question's right answer keeps its letter** (pull request #48),
+  so an old answer stays comparable with today's key: **Editing a question
+  that is live**.
+- **The exam-day report** (#49). A finished day has a report on the
+  dashboard: **The report after an exam day**.
+- **The daily dashboard** (#53): what to do today, how the student is doing,
+  and where they are weakest. **The daily dashboard**.
+- **The bank grew from 444 questions to 684** (#56 to #59, #73, #74): **The
+  question set**.
+- **Paid plans** (#60 to #79). A free account and full access; new purchases
+  opened on November 15, and since November 16 a new buyer is offered one
+  payment. **Plans and payment**, and `docs/BILLING.md`.
+- **How a block is taken is recorded, and a finished study block can be
+  opened again** (#81), then read one question at a time and reached from
+  the end screen (#88): **A study block, opened again**.
+- **Findability** (#82): two more guides, an About page, and the files
+  crawlers and assistants read. **What the site says it is** and **What a
+  search engine and a browser are told**.
+- **The public pages know when the reader is signed in** (#83): **What a
+  signed-in reader is shown**.
+- **The start screen is the confirm step** for the block a dashboard button
+  asked for (#84, #85), the last question's button reads "End Block" (#86),
+  and the start screen has a link back to the dashboard (#90): **The
+  pre-test screen** and **The daily dashboard**.
+- **Study blocks are planned for the student** (#87): questions they have
+  not been given first, and the content mix carried across their blocks.
+  **The pre-test screen**.
+- **Explanations** (#89). An explanation is stored in parts, so the review
+  page can lead with why the answer given was not correct. The first 20 are
+  approved. A question without one shows nothing in its place.
+  **Explanations**.
 
 ## The pre-test screen
 
@@ -547,7 +597,10 @@ Exam Mode (tutorial, 14 blocks, authorized breaks, authoritative eight-hour
 deadline, resume by phase, no scoring) · a report of each exam day on the
 dashboard once the day is over (totals only) · Study Mode (10/20/30/40 items
 and end-of-block score with the answer key, which leads to the block's
-review) · a public five-question sample
+review) · a finished study block opened again one question at a time, with
+its explanation where one is approved · the daily dashboard · a free plan
+with a weekly allowance of study questions, and full access by one payment
+· a public five-question sample
 block at `/sample` · item/rail navigation · letter-key answers · Mark
 Question · button or right-click strikeout, cleared when the option is chosen
 · persistent highlights · per-item notes · structured prose, tables, and charts
@@ -870,6 +923,44 @@ An account is deleted by its owner at `/account/delete`, after typing its
 email address. The action deletes the sign-in record, and the database's own
 rules delete every block, answer and exam day with it.
 
+
+## Plans and payment
+
+There are two plans, and what an account may start is decided in
+`lib/billing/start-decision.ts`:
+
+- **A free account** may start study blocks until it has been given 100
+  study questions in the last seven days (`WEEKLY_QUESTION_LIMIT` in
+  `lib/billing/terms.ts`, counted by `lib/billing/allowance-core.ts`). A
+  block started below the allowance is served whole, a block under way can
+  always be resumed, and a refusal says when the account can start again. An
+  exam day needs full access.
+- **Full access** adds the exam day and study blocks without the weekly
+  allowance. The limit under **Limits on an account** still holds.
+
+Reading a finished block, the dashboard and the exam-day report are not
+behind either plan.
+
+What a new buyer is offered follows the server's billing switches
+(`lib/billing/runtime.ts`). The amounts are written once, in
+`lib/site/legal.ts`, and the sentences that state them in
+`lib/site/pricing-copy.ts`, which `/pricing`, `/about` and the purchase
+screen at `/full-access` share. On 2026-11-17 the live `/about` page read: a free account
+has 100 study questions a week, and full access is one payment of US$59,
+including tax, for 730 days, refunded in full on request within 14 days.
+`docs/BILLING.md` records that this offer has been live since 2026-11-16,
+that new purchases first opened on 2026-11-15 with a capped monthly offer
+that is no longer offered to a new buyer, and what has not been proven on
+production: a completed purchase, for one. Read its first section, "Live
+state", before changing anything here.
+
+Setting `BILLING_LIVE_PURCHASES=0` pauses new purchases and keeps everything
+else running. A health check at `/api/billing/health` is asked every ten
+minutes by an outside monitor, which emails the support address when the
+answer stops being healthy (`docs/BILLING_WATCHDOG.md`). The recovery worker
+is deployed on its own and before the site whenever the consent wording's
+version changes (`docs/BILLING_CAP_WORKER.md`).
+
 ## The report after an exam day
 
 Exam Mode's last screen shows no score, as the exam's does, and links to the
@@ -1012,8 +1103,9 @@ question at a time, whole: the stem, its figures and the options, with the
 answer given and the correct answer marked on the options in words ("Your
 answer", "Correct answer"), the question's system and disciplines, whether it
 was marked, how long it was open, the answers it went through, and the
-explanation when an approved one exists. While no question of a block has an
-explanation the page says nothing about them.
+explanation when an approved one exists. A question without one shows
+nothing in its place: no line says that an explanation is missing (see
+**Explanations** below).
 
 A rail lists every question of the block with its result. Links at the top
 show only the questions that were incorrect, marked, open for more than 90
@@ -1117,6 +1209,63 @@ email and removes its rows, so it can be run alone:
 npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
   --test-global-setup=./test/web/global-setup.mjs --test test/web/block-review.test.mjs
 ```
+
+## Explanations
+
+An explanation is the teaching text of one question. It is written as a
+draft, read by Logan, and shown to a student only after his review is
+recorded with it. `docs/APPROVED_EXPLANATIONS.md` is the reference, and
+`docs/superpowers/specs/2026-11-17-explanations-in-parts-design.md` has the
+design and his decisions.
+
+**Where it is.** `data/approved-explanations.json` is the manifest of
+approved explanations, and the seed (`tools/seed-items.mjs --explanations`)
+writes each into its question's private `items.explanation` column. On
+2026-11-17 the manifest held 20 of the bank's 684 questions
+(`node tools/approved-explanations.mjs` prints the count). The manifest is in
+the repository; a student is shown an explanation only once the bank has been
+seeded with it, and `docs/GO-LIVE.md` says what has been loaded.
+
+**Its parts.** A record keeps the plain `text` it always had and, beside it,
+`parts`: the point of the question, why the correct answer is correct, and
+one entry for every other option, by its letter. The text is written from the
+parts by one function (`textOf` in `lib/exam/explanations.ts`). A record is
+shown only if its `questionHash` is the question's as it is today, its parts
+fit the question's options, and its text is the one its parts give.
+Otherwise nothing of it is shown. The column allows the added field, so the
+format needed no migration.
+
+**Where it is shown.**
+
+- The block review page, in this order: the point; why the answer the
+  student gave is not correct, when it was a wrong one; why the correct
+  answer is; the other options (`teachingOf` in
+  `lib/exam/block-review-core.ts`). The page is open to every account.
+- The end screen of a study block: the point, under the question's row of
+  the answer key. The question number beside it links to that question on
+  the review page.
+- The exam-day review (`/dashboard/exam-days/<id>/review`): the text whole.
+- A question without an approved explanation shows nothing in its place on
+  any of the three.
+
+**Drafts.** `data/draft-explanations.json` holds what has been written and
+not yet read. A draft carries no approval, and the file is neither seeded
+nor served. Each statement of fact in a draft is listed with the page of
+First Aid for the USMLE Step 1 2026 it was checked on, written "First Aid
+2026, p. 296" (the page printed in the book), or marked as not in the book
+with the reason. The book is used to check a statement and never copied
+from. The pages stay in the repository and are not shown to students.
+
+```bash
+node tools/draft-explanations.mjs          # check the drafts against the bank and the manifest
+node tools/draft-explanations.mjs sheet    # write explanation-drafts.html, one page to read and mark
+node tools/draft-explanations.mjs approve --reviewed-by "…" --reviewed-at <UTC time> --source "…" q01 q02
+```
+
+`approve` moves the named drafts into the manifest. The reviewer's name, the
+time of the review and the version that was read are given to it and are
+never written by a tool. `test/unit/explanation-parts.test.mjs` and
+`test/unit/draft-explanations.test.mjs` hold the format and the drafts.
 
 ## Resetting a password
 
