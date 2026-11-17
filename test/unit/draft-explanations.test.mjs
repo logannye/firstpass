@@ -106,6 +106,11 @@ test('the sheet shows each draft with its question, its key and its pages, and r
   assert.ok(html.includes('p. 296 (PDF p. 318)'));
   assert.ok(html.includes('No page: not found in the book'));
   assert.match(html, /B\. Second[^<]*<span[^>]*>Correct answer/);
+  // A figure of the bank's is written into the page, so the page is whole
+  // wherever it is opened.
+  const pictured = { ...q, media: { src: 'img/q379-forced-expiration.svg', alt: 'Four curves' } };
+  const withFigure = sheetOf([pictured], file(draft(pictured)));
+  assert.match(withFigure, /<img src="data:image\/svg\+xml;base64,[A-Za-z0-9+\/=]+" alt="Four curves">/);
   // Its script holds no draft text a browser would read as markup.
   const script = html.slice(html.indexOf('<script>'));
   assert.doesNotMatch(script.replace(/<\/script>\s*<\/body>\s*<\/html>\s*$/, ''), /<\/script/);

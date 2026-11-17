@@ -14,7 +14,7 @@
 //       node tools/draft-explanations.mjs approve --reviewed-by <name> --reviewed-at <UTC time>
 //            --source <the review's reference> <id> [<id> ...]
 import { readFileSync, writeFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { extname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { questionHash, validApproval, validParts, textOf } from '../lib/exam/explanations.ts';
 import { stemPartsOf } from '../lib/exam/block-review-core.ts';
@@ -105,14 +105,22 @@ export function approveDrafts({ bank, drafts, manifest, ids, reviewedBy, reviewe
 
 const esc = (value) => String(value).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+const FIGURE_TYPES = { '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp' };
+function figureData(src) {
+  const type = FIGURE_TYPES[extname(src).toLowerCase()];
+  try { return type ? `data:${type};base64,${readFileSync(new URL(`../${src}`, import.meta.url)).toString('base64')}` : src; }
+  catch { return src; }
+}
+
 function questionMarkup(q) {
   const stem = stemPartsOf(q.stem, q.stemBlocks).map((part) => part.kind === 'text'
     ? part.text.split(/\n\s*\n/).map((text) => `<p>${esc(text)}</p>`).join('')
     : `<table class="chart"><caption>${esc(part.title)}</caption>${part.points.map((point) => `<tr><th>${esc(point.label)}</th><td>${esc(point.value)}</td></tr>`).join('')}</table>`
       + (part.caption ? `<p class="quiet">${esc(part.caption)}</p>` : '')).join('');
-  // The page is written beside img/, so a figure is the bank's own file.
+  // A figure is the bank's own file, written into the page so that the page
+  // is whole wherever it is opened.
   const figures = (q.media ? [q.media] : []).filter((figure) => /^img\/[A-Za-z0-9._-]+$/.test(figure.src ?? ''))
-    .map((figure) => `<figure><img src="${esc(figure.src)}" alt="${esc(figure.alt ?? '')}"><figcaption class="quiet">${esc(figure.alt ?? '')}</figcaption></figure>`).join('');
+    .map((figure) => `<figure><img src="${esc(figureData(figure.src))}" alt="${esc(figure.alt ?? '')}"><figcaption class="quiet">${esc(figure.alt ?? '')}</figcaption></figure>`).join('');
   const headers = Array.isArray(q.optionHeaders) ? `<p class="quiet">Columns: ${esc(q.optionHeaders.join(', '))}</p>` : '';
   const options = q.options.map((option) => `<li${option.label === q.answer ? ' class="key"' : ''}>${esc(`${option.label}. ${option.text}`)}`
     + `${option.label === q.answer ? ' <span class="mark">Correct answer</span>' : ''}</li>`).join('');
@@ -123,8 +131,8 @@ function partMarkup(heading, text, checks) {
   const list = checks.map((check) => `<li${check.page === null ? ' class="nopage"' : ''}>${esc(check.statement)} <span class="page">`
     + (check.page === null
       ? `No page: ${esc(check.note)}`
-      : `p. ${check.page} (PDF p. ${check.page + PDF_OFFSET})${check.note ? `. ${esc(check.note)}` : ''}`)
-    + '</span></li>').join('');
+      : `p. ${check.page} (PDF p. ${check.page + PDF_OFFSET})`)
+    + `</span>${check.page !== null && check.note ? ` <span class="note">${esc(check.note)}</span>` : ''}</li>`).join('');
   return `<section class="part"><h3>${esc(heading)}</h3><p class="words">${esc(text)}</p><ul class="checks">${list}</ul></section>`;
 }
 
@@ -158,11 +166,12 @@ main{max-width:76ch;margin:0 auto;padding:16px 16px 220px}h1{font-size:1.4rem}h2
 .options{list-style:none;padding:0;margin:.5rem 0 0}.options li{padding:2px 0}.options .key{font-weight:600;color:var(--key)}.mark{font-size:.85rem}
 .chart th{text-align:left;padding-right:2rem;font-weight:400}.words{margin:.25rem 0}
 .checks{margin:.25rem 0 0;padding-left:1.2rem;font-size:.88rem;color:var(--quiet)}.page{white-space:nowrap;color:var(--key);font-weight:600}
+.note{font-style:italic}
 .nopage{color:var(--warn);background:var(--warnbg)}.nopage .page{color:var(--warn);white-space:normal}
 .marks{margin-top:1rem;border:1px solid var(--rule);border-radius:6px;padding:8px 12px}.marks label{margin-right:1.5rem;white-space:nowrap}
 textarea{display:block;width:100%;margin-top:.5rem;font:inherit;color:inherit;background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:6px}
 #bar{position:fixed;left:0;right:0;bottom:0;background:var(--tint);border-top:1px solid var(--rule);padding:10px 16px}
-#bar div{max-width:76ch;margin:0 auto}#bar textarea{height:5.5rem;font:13px/1.4 ui-monospace,monospace}button{font:inherit;padding:4px 12px}`;
+#bar div{max-width:76ch;margin:0 auto}#bar textarea{height:4.2rem;font:13px/1.4 ui-monospace,monospace}button{font:inherit;padding:4px 12px}`;
 
 // One page, with nothing fetched: each draft under its question, each
 // statement with its page, and a place to mark it. The marks are kept in the
