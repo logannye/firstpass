@@ -19,6 +19,11 @@ parts, with one entry for every wrong option.
 - **Explanations are free for every account.** The block review page already
   is, so nothing is built for this.
 - **The first batch is 20 questions.**
+- **The pages of First Aid are for review only** (his answer to "Should
+  students also see the First Aid page under each explanation?", the same
+  day). They stay in the repository, in the drafts and on an approved entry
+  in the manifest; they are not stored in the database and not shown to
+  students.
 
 ## Goals, and what is not one
 
@@ -94,9 +99,6 @@ parts, with one entry for every wrong option.
 ## Decisions in here that are Logan's to overrule
 
 - The end screen shows the point only.
-- The pages of First Aid stay in the repository (in the drafts, and on an
-  approved entry in the manifest). They are not stored in the database and
-  not shown to students.
 - The headings on the review page: "Why D is not correct", "Why B is
   correct", "The other options".
 - The first batch is spread over all eleven systems and every shape of
