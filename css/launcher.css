@@ -29,6 +29,16 @@
 
 .launchSheet { max-width: 1024px; margin: 0 auto; padding: 56px 0 0; }
 
+/* The line at the top of the exam's start screen is its title: the page's
+   one <h1>, in the section headings' colour and a step larger than they are.
+   It keeps the left edge the instruction block has in the capture.
+   .launchLead is the public sample's opening sentence (js/sample.js), which
+   is a sentence and stays one. */
+.launchTitle {
+  color: #283294; font-weight: bold; font-size: 1.375em; line-height: 1.25;
+  margin: 0 0 6px;
+}
+html.white-on-black .launchTitle { color: var(--dark-accent); }
 .launchLead { font-weight: bold; margin: 0 0 4px; }
 .launchSheet hr {
   border: 0; border-top: 1px solid #3852a4; margin: 22px 0;

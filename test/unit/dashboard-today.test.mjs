@@ -24,7 +24,7 @@ const links = (props) => [...renderToStaticMarkup(React.createElement(Today, { r
   .matchAll(/<a href="([^"]*)"[^>]*>([^<]*)<\/a>/g)].map((m) => [m[2], m[1]]);
 
 test('a new account: the first block opens at ten questions, the exam day on its own half', () => {
-  assert.deepEqual(links({ started: false }), [['Start a 10-question block', '/exam?size=10'], ['Sit a full exam day', '/exam']]);
+  assert.deepEqual(links({ started: false }), [['Start a question block', '/exam?size=10'], ['Sit a full exam day', '/exam']]);
 });
 
 test('everyone else: a study block and an exam day open on different halves of the start screen', () => {

@@ -151,7 +151,7 @@ test('a new account is told where to start, and has no figures', { skip }, async
   assert.equal(res.status, 200, text.slice(0, 300));
   for (const expected of [
     'Start with 10 questions.',
-    'Start a 10-question block',
+    'Start a question block',
     'Your numbers appear here after your first block.',
     'Your exam-day reports appear here.',
   ]) {
