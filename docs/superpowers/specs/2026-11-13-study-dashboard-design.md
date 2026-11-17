@@ -322,6 +322,12 @@ Claude's calls, for Logan to strike or change.
     one), and time per question (not stored).
 14. **Decision 3 was not answered** when Logan read the first version, so "New to you"
     stays a number. He approved the design with it so.
+15. **Decision 3 was answered on 2026-11-17:** Logan asked that the size of the bank be
+    disclosed nowhere on the site. "New to you" was removed from the dashboard and from
+    `lib/exam/progress-core.ts` (rules 6 and 7 no longer produce a figure). A share was
+    not used in its place: a share beside the student's own count gives the size as
+    well. `test/unit/progress-core.test.mjs` holds that no figure depends on how many
+    questions the bank holds.
 
 ## Left to the builder
 

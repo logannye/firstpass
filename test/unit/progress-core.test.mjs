@@ -200,8 +200,6 @@ test('rules 6 and 7: new to you is the live questions in none of the blocks, and
     block('exam', 21, 'ccccc', 3 * HOUR, { mode: 'exam', deadline_at: at(4 * HOUR), dayOver: false }),
   ], { live });
   assert.deepEqual(p.allTime, tally(10, 10, 100));       // question 5 among them
-  // Questions 1 to 25 are in some block; 24 of those are live. 39 - 24.
-  assert.equal(p.newToYou, 15);
 });
 
 test('rule 8: fewer than ten given shows no percent', () => {
@@ -251,7 +249,6 @@ test('rule 10: a block that began before reports did is not there at all', () =>
   assert.equal(p.started, false);
   assert.deepEqual(p.allTime, tally(0, 0, null));
   assert.deepEqual(p.recent, []);
-  assert.equal(p.newToYou, 20);
 });
 
 test('rule 11: weeks begin on Monday in UTC and add up to all time', () => {
@@ -290,3 +287,20 @@ test('a question that is not in the bank stops the figures: there is no total th
   const made = [block('a', 1, 'cccccccccc', 0)];
   assert.throws(() => progressOf(made, { items: ITEMS.slice(1) }), /t001/);
 });
+
+// The size of the bank is not disclosed anywhere on the site, signed-in pages
+// included (Logan, 2026-11-17). A count of the questions a student has not
+// met, added to the count they have, is the size of the bank.
+test('no figure depends on how many questions the bank holds', () => {
+  const made = [
+    block('a', 1, 'ccwwbcccwwcc', 0),
+    block('b', 13, 'cwcwcwcwcwcw', 2 * HOUR),
+    block('exam', 25, 'ccccc', 3 * HOUR, { mode: 'exam', deadline_at: at(4 * HOUR), dayOver: true }),
+  ];
+  const small = progressOf(made, { live: liveOf(ITEMS.slice(0, 39)) });
+  const large = progressOf(made, { live: liveOf(ITEMS) });
+  assert.equal(small.started, true);
+  assert.deepEqual(small, large);
+  assert.equal('newToYou' in small, false);
+});
+

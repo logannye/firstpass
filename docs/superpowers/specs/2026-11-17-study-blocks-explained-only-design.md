@@ -68,7 +68,9 @@ explained, most questions of most blocks had nothing to study.
 
 - The dashboard's "New to you" still counts every live question the student
   has not been given, which an exam day can still deal. A study block draws
-  from fewer.
+  from fewer. (Later the same day Logan decided that the size of the bank is
+  disclosed nowhere on the site, and the figure was removed from the
+  dashboard.)
 - If the explained questions cannot fill a block of the size asked for, the
   start is refused as before ("item bank cannot satisfy a block of this
   size"). With 120 explained that does not happen at any size offered.

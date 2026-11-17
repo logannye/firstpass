@@ -100,14 +100,13 @@ export function Today({ running, open, started }: {
   );
 }
 
-function Figure({ label, children, note }: { label: string; children: React.ReactNode; note?: string }) {
+function Figure({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div>
       <dt className="text-sm font-semibold text-muted">{label}</dt>
       <dd className="mt-1 font-display text-[1.75rem] font-medium leading-tight tracking-[-0.01em] tabular-nums text-ink">
         {children}
       </dd>
-      {note && <dd className="mt-1 text-sm text-muted">{note}</dd>}
     </div>
   );
 }
@@ -197,9 +196,6 @@ export function HowYouAreDoing({ progress, examDays }: { progress: Progress | nu
           <dl className="mt-6 grid gap-x-12 gap-y-8 sm:grid-cols-3">
             <Figure label="All time"><Correct tally={progress.allTime} /></Figure>
             <Figure label="Last 7 days"><Correct tally={progress.last7Days} /></Figure>
-            <Figure label="New to you" note="Questions you have not been given yet.">
-              {progress.newToYou.toLocaleString('en-US')}
-            </Figure>
           </dl>
           <p className="mt-6 max-w-[62ch] text-sm leading-relaxed text-muted">
             Each question counts once, the first time you were given it, and a question left blank counts
