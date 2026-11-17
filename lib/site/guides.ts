@@ -1,4 +1,5 @@
 import type { Metadata, ResolvingMetadata } from 'next';
+import { pageMetadata } from './page-metadata.ts';
 
 // The pages written for what students type into a search box, or ask an
 // assistant, before Step 1: what the exam screen looks like, how the test day
@@ -94,36 +95,9 @@ export const USMLE_2026_CHANGE = 'https://www.usmle.org/test-delivery-software-u
 export const NBME_SELF_ASSESSMENTS = 'https://www.nbme.org/examinees/self-assessments';
 
 // What a guide tells a search engine and a link preview: a page exports the
-// result as its `generateMetadata`.
-//
-// A page's own `openGraph` and `twitter` replace the layout's whole objects
-// rather than adding to them, and that takes the picture of the site's card
-// (app/opengraph-image.png, app/twitter-image.png) with it. So the site name
-// and the type are said again here, and the picture is read back from the
-// layout and carried over. test/web/site.test.mjs holds each guide to the
-// landing page's picture.
+// result as its `generateMetadata`. The card is an article's, dated the day
+// the guide was checked (lib/site/page-metadata.ts builds it).
 export function guideMetadata(guide: Guide) {
-  return async (_props: unknown, parent: ResolvingMetadata): Promise<Metadata> => {
-    const { openGraph, twitter } = await parent;
-    return {
-      title: guide.title,
-      description: guide.description,
-      alternates: { canonical: guide.path },
-      openGraph: {
-        title: guide.title,
-        description: guide.description,
-        url: guide.path,
-        siteName: 'firstpass',
-        type: 'article',
-        modifiedTime: guide.checked,
-        images: openGraph?.images,
-      },
-      twitter: {
-        card: 'summary_large_image',
-        title: guide.title,
-        description: guide.description,
-        images: twitter?.images,
-      },
-    };
-  };
+  return (_props: unknown, parent: ResolvingMetadata): Promise<Metadata> =>
+    pageMetadata(guide, parent, { modifiedTime: guide.checked });
 }

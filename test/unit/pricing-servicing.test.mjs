@@ -5,6 +5,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { loadTypeScript } from '../load-typescript.mjs';
 import { LEGAL } from '../../lib/site/legal.ts';
 import * as pricingCopy from '../../lib/site/pricing-copy.ts';
+import * as pageMetadataModule from '../../lib/site/page-metadata.ts';
 import { billingLive, billingOffersLive, serviceConfigured } from '../../lib/billing/runtime.ts';
 import { GUIDES } from '../../lib/site/guides.ts';
 
@@ -120,6 +121,7 @@ test('live release-off rendering hides paid offers while retaining earned access
   const { default: Pricing } = loadTypeScript(new URL('../../app/pricing/page.tsx', import.meta.url), {
     'react/jsx-runtime': jsx, 'next/link': Link, 'next/navigation': { notFound() { throw new Error('pricing unavailable'); } },
     '@/lib/billing/runtime': runtime, '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
+    '@/lib/site/page-metadata': pageMetadataModule,
     '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
   });
   const { SiteFooter } = loadTypeScript(new URL('../../components/site/SiteChrome.tsx', import.meta.url), {
@@ -246,6 +248,7 @@ test('rendered pricing keeps earned access and specifies the same inclusive pric
     'next/navigation': { notFound() { throw new Error('unexpected 404'); } },
     '@/lib/billing/runtime': { billingOffersLive: () => true },
     '@/lib/site/legal': { LEGAL }, '@/lib/site/pricing-copy': pricingCopy,
+    '@/lib/site/page-metadata': pageMetadataModule,
     '@/components/site/SiteChrome': { SiteFooter: empty, SiteHeader: empty, buttonPrimary: '', buttonQuiet: '' },
   });
   const pricing = renderToStaticMarkup(jsx.jsx(Pricing, {}));

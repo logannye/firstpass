@@ -1,15 +1,22 @@
-import type { Metadata } from 'next';
+import type { Metadata, ResolvingMetadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { billingOffersLive } from '@/lib/billing/runtime';
 import { LEGAL } from '@/lib/site/legal';
 import {
   accessSentence, priceSentence,
-  onePaymentAccessSentence, onePaymentPriceSentence, onePaymentRefundLine, shownOffer,
+  onePaymentAccessSentence, onePaymentPriceSentence, onePaymentRefundLine, plansDescription, shownOffer,
 } from '@/lib/site/pricing-copy';
+import { pageMetadata } from '@/lib/site/page-metadata';
 import { SiteFooter, SiteHeader, buttonPrimary, buttonQuiet } from '@/components/site/SiteChrome';
 
-export const metadata: Metadata = { title: 'Plans', alternates: { canonical: '/pricing' } };
+// The page's own line in a search result names the exam and carries the price
+// of the offer shown. While nothing is on sale the page answers "not found"
+// (below), and that answer's tags must not carry a price, so it gets none.
+export function generateMetadata(_props: unknown, parent: ResolvingMetadata): Metadata | Promise<Metadata> {
+  if (!billingOffersLive()) return {};
+  return pageMetadata({ path: '/pricing', title: 'Plans', description: plansDescription(shownOffer()) }, parent);
+}
 export const dynamic = 'force-dynamic';
 
 // Two plans, one button each, and the price in one line. Everything a buyer

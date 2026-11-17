@@ -1,4 +1,5 @@
 import type { FullAccessOffer } from '../billing/runtime.ts';
+import { ABOUT } from './about.ts';
 import type { Guide } from './guides.ts';
 import { LEGAL } from './legal.ts';
 import { POSITIONING } from './positioning.ts';
@@ -122,6 +123,32 @@ export function guideGraph(guide: Guide, siteUrl: string) {
       },
       { '@type': 'Organization', '@id': ids.organization, name: NAME, alternateName: [...ALTERNATE_NAMES], url: `${siteUrl}/` },
       breadcrumb(siteUrl, guide.short, url),
+    ],
+  };
+}
+
+// /about's data: that this is the page about the application, and who
+// publishes it. The application is described once, on the landing page, and
+// named here by its id.
+export function aboutGraph(siteUrl: string) {
+  const ids = graphIds(siteUrl);
+  const url = `${siteUrl}${ABOUT.path}`;
+  return {
+    '@context': CONTEXT,
+    '@graph': [
+      {
+        '@type': 'AboutPage',
+        '@id': `${url}#page`,
+        url,
+        name: ABOUT.heading,
+        description: ABOUT.description,
+        inLanguage: 'en',
+        about: { '@id': ids.application },
+        publisher: { '@id': ids.organization },
+        isPartOf: { '@id': ids.website },
+      },
+      { '@type': 'Organization', '@id': ids.organization, name: NAME, alternateName: [...ALTERNATE_NAMES], url: `${siteUrl}/` },
+      breadcrumb(siteUrl, ABOUT.short, url),
     ],
   };
 }

@@ -10,7 +10,8 @@ import { LEGAL } from '../../lib/site/legal.ts';
 import { POSITIONING } from '../../lib/site/positioning.ts';
 import { onePaymentPriceSentence, priceSentence } from '../../lib/site/pricing-copy.ts';
 import { GUIDES } from '../../lib/site/guides.ts';
-import { ALTERNATE_NAMES, guideGraph, jsonLdText, siteGraph } from '../../lib/site/structured-data.ts';
+import { ABOUT } from '../../lib/site/about.ts';
+import { ALTERNATE_NAMES, aboutGraph, graphIds, guideGraph, jsonLdText, siteGraph } from '../../lib/site/structured-data.ts';
 
 const SITE = 'https://firstpass.test';
 const read = (rel) => readFileSync(new URL(`../../${rel}`, import.meta.url), 'utf8');
@@ -110,4 +111,34 @@ test('a guide is an article about the exam, dated the day it was checked, one st
       },
     ],
   });
+});
+
+// /about is where "what is firstpass" is answered in sentences. Its data says
+// that this is that page, and which application and publisher it is about.
+// The application itself is described once, on the landing page.
+test('the About page is marked as the page about this application, one step below the site', () => {
+  const graph = aboutGraph(SITE);
+  assert.equal(graph['@context'], 'https://schema.org');
+  assert.deepEqual(graph['@graph'].map((node) => node['@type']), ['AboutPage', 'Organization', 'BreadcrumbList']);
+  const { AboutPage, Organization, BreadcrumbList } = nodes(graph);
+  const ids = graphIds(SITE);
+  assert.deepEqual(AboutPage, {
+    '@type': 'AboutPage',
+    '@id': `${SITE}/about#page`,
+    url: `${SITE}/about`,
+    name: ABOUT.heading,
+    description: ABOUT.description,
+    inLanguage: 'en',
+    about: { '@id': ids.application },
+    publisher: { '@id': ids.organization },
+    isPartOf: { '@id': ids.website },
+  });
+  assert.equal(Organization['@id'], ids.organization);
+  assert.equal(Organization.name, 'firstpass');
+  assert.deepEqual(Organization.alternateName, ['FirstPass', 'FirstPass MD']);
+  assert.deepEqual(BreadcrumbList.itemListElement, [
+    { '@type': 'ListItem', position: 1, name: 'firstpass', item: `${SITE}/` },
+    { '@type': 'ListItem', position: 2, name: 'About', item: `${SITE}/about` },
+  ]);
+  assert.doesNotMatch(JSON.stringify(graph), /aggregateRating|ratingValue|"review"|"price"/);
 });

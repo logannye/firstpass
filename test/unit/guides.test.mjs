@@ -36,6 +36,12 @@ const COPY_FILES = [
   ...Object.values(GUIDES).map(pageFile),
   'components/site/Guide.tsx', 'lib/site/guides.ts', 'lib/site/day-plan.ts',
 ];
+// The files held to the positioning's words. /about is not a guide, but it is
+// read the same way: by someone who has never heard of firstpass.
+const WORD_FILES = [
+  ...COPY_FILES.filter((f) => f !== 'lib/site/guides.ts'),
+  'app/about/page.tsx', 'lib/site/about.ts',
+];
 
 test('each guide has a plain address, a title and a description that fit a results page', () => {
   for (const [key, guide] of Object.entries(GUIDES)) {
@@ -57,7 +63,8 @@ test('each guide is a page, names itself as canonical, and is in the sitemap', (
       `${pageFile(guide)} does not take its title, description and canonical address from GUIDES.${key}`);
     assert.ok(INDEXED_PATHS.includes(guide.path), `${guide.path} is not in the sitemap`);
   }
-  assert.match(read('lib/site/guides.ts'), /alternates: \{ canonical: guide\.path \}/);
+  // The canonical address itself is held in the next test, by what the
+  // page's metadata returns.
 });
 
 // A page that sets `openGraph` replaces the layout's whole object, and the
@@ -125,7 +132,7 @@ test('the guides keep to the limits of the positioning', () => {
     [/\buworld\b|\bamboss\b|\bkaplan\b|\btruelearn\b|\busmle-?rx\b|\bboards and beyond\b|\bpathoma\b|\bsketchy\b|\banki\b/i, 'another product by name'],
     [/!(?![=\w(.[-])/, 'an exclamation mark'],
   ];
-  for (const file of COPY_FILES.filter((f) => f !== 'lib/site/guides.ts')) {
+  for (const file of WORD_FILES) {
     // One sentence, on one page, says what other people call a full
     // rehearsal. It is set aside here and held to its place below.
     const text = copy(file).replace(CALLED_ELSEWHERE, ' ');
@@ -153,7 +160,7 @@ test('the guides keep to the limits of the positioning', () => {
 // still calls it a rehearsal everywhere else.
 const CALLED_ELSEWHERE = 'You may have seen it called a full-length practice exam or a test-day simulation.';
 test('one sentence, on the rehearsal guide, says what others call a full rehearsal', () => {
-  for (const file of COPY_FILES.filter((f) => f !== 'lib/site/guides.ts')) {
+  for (const file of WORD_FILES) {
     const count = copy(file).split(CALLED_ELSEWHERE).length - 1;
     assert.equal(count, file === pageFile(GUIDES.fullRehearsal) ? 1 : 0, `${file} says it ${count} times`);
   }
