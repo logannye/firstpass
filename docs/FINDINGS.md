@@ -415,6 +415,21 @@ abandon the whole block". End Block — the driver's own control — also return
 to the launcher, so this is the lighter of two paths rather than the only one.
 It lives in a popup and changes no measured geometry.
 
+**The start screen has a link off the exam, which the driver's does not.**
+The driver's launcher (`reference/step1-orientation-01.png`) offers nothing
+but beginning. Ours is reached from the dashboard, and a reader who decided
+against a block had only the browser's Back button. `markup()` in
+`js/launcher.js` now draws one link, *Back to your dashboard*, before the
+sheet, in the 56px the sheet left above its title; the sheet gives up that
+padding when the link is there, so the title is where it was (56px down at
+1280, 1000 and 375px wide, measured before and after on 2026-11-17). The link
+shares the title's left edge and colour. A refusal is written at the top of
+the sheet, so it goes under the link. The sample draws its own start screen
+and has no such link: its visitor has no account. Held by
+`test/launcher-flow.test.mjs`, `test/unit/launcher.test.mjs`,
+`test/sample-flow.test.mjs` and, in a signed-in browser,
+`test/web/dashboard.test.mjs`.
+
 **The screen after a Study Mode block is ours, and it leads off the exam
 screen.** `endBlock()` in `js/modals.js` covers the frame with a panel: the
 score, *Return to Start Screen* and the answer key. Its comment says why a

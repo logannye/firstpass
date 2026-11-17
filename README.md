@@ -137,6 +137,10 @@ sampled from that capture (see `css/launcher.css` for the per-value
 citations). The USMLE wordmark, the formal examination name and the
 FSMB/NBME copyright line that surround it there are **not** reproduced:
 trademarks, and `NOTICE` commits that this application ships no NBME content.
+One thing on it is not in the capture: a link above the title, "Back to your
+dashboard", for a reader who decides against a block. It sits in the space
+the sheet left above its title, so nothing else on the screen moved. The
+sample's start screen has no such link.
 
 | Choose | Clock | Content mix |
 |---|---|---|

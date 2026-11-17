@@ -29,6 +29,23 @@
 
 .launchSheet { max-width: 1024px; margin: 0 auto; padding: 56px 0 0; }
 
+/* The link back to the dashboard (js/launcher.js). It is not in the driver's
+   capture: there, the only way off this screen is to begin. It takes the 56px
+   the sheet leaves above its title and gives the sheet none, so the title is
+   where it was: 56px down, measured before and after at 1280, 1000 and 375px.
+   It shares the title's left edge and colour. The sample's start screen has
+   no such line and keeps the sheet's own 56px. */
+.launchHome {
+  box-sizing: border-box; height: 56px; max-width: 1024px;
+  margin: 0 auto; padding: 18px 0 0; font-size: .9em;
+}
+.launchHome + .launchSheet { padding-top: 0; }
+.launchHome a { color: #283294; font-weight: bold; text-decoration: none; }
+.launchHome a:hover { text-decoration: underline; }
+.launchHome a:focus-visible { outline: 2px solid var(--chrome); outline-offset: 2px; }
+html.white-on-black .launchHome a { color: var(--dark-accent); }
+html.white-on-black .launchHome a:focus-visible { outline-color: #fff; }
+
 /* The line at the top of the exam's start screen is its title: the page's
    one <h1>, in the section headings' colour and a step larger than they are.
    It keeps the left edge the instruction block has in the capture.
@@ -118,6 +135,7 @@ html.white-on-black .launchCard { background: #000; border-color: #fff; }
 
 @media (max-width: 1080px) {
   .launchSheet { width: auto; margin: 0 34px; }
+  .launchHome { margin: 0 34px; }
 }
 /* In a narrow window a row of the size list is wider than the sheet: 536px
    measured at 375px, where the sheet is 307px. The count and the clock stay

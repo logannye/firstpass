@@ -66,6 +66,9 @@ test('the sample opens on its own start screen, not the launcher', async () => {
   assert.match(text, /Not affiliated with, endorsed by, or produced by the FSMB or the NBME/);
   assert.equal(await page.$('#beginExam'), null, 'the sample must not offer Exam Mode');
   assert.equal(await page.$('input[name="blockSize"]'), null, 'the sample must not offer block sizes');
+  // A visitor has no account, so the sample has no link to a dashboard, and its first line is where it was.
+  assert.equal(await page.$('#toDashboard'), null, 'the sample must not link to a dashboard');
+  assert.equal(await page.evaluate(() => Math.round(document.querySelector('.launchLead').getBoundingClientRect().top)), 56);
   assert.equal(await page.getAttribute('#launcher a[href="/signup"]', 'href'), '/signup');
 });
 

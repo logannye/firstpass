@@ -254,6 +254,8 @@ test('the sample start screen says what the block is and offers no other mode', 
   assert.match(html, /90 seconds per question/);
   assert.match(html, /id="beginBlock"/);
   assert.doesNotMatch(html, /beginExam|name="blockSize"/);
+  // A visitor to the sample has no account, so no dashboard to go back to.
+  assert.doesNotMatch(html, /dashboard|launchHome/);
   assert.match(html, /href="\/signup"/);
   assert.match(html, /Not affiliated with, endorsed by, or produced by the FSMB or the NBME/);
 });

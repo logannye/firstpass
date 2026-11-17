@@ -163,6 +163,101 @@ test('the line at the top is drawn as the title: the one h1, in the headings\' c
   }
 });
 
+// The way off the start screen for a reader who decides against a block: one
+// link to the dashboard, in the space the sheet already left above its title.
+// Before it, the only way back was the browser's own Back button. The title
+// was at 56px before the link was added (measured 2026-11-17 at each of these
+// windows) and has to be there after.
+const homeLink = () => page.evaluate(() => {
+  const box = (el) => { const r = el.getBoundingClientRect(); return { top: Math.round(r.top), bottom: Math.round(r.bottom), left: Math.round(r.left), right: Math.round(r.right) }; };
+  const link = document.getElementById('toDashboard');
+  const launcher = document.getElementById('launcher');
+  return {
+    tag: link.tagName, text: link.textContent, href: link.getAttribute('href'),
+    links: launcher.querySelectorAll('a').length,
+    link: box(link), title: box(document.querySelector('h1.launchTitle')),
+    color: getComputedStyle(link).color, titleColor: getComputedStyle(document.querySelector('h1.launchTitle')).color,
+    sideways: launcher.scrollWidth - launcher.clientWidth,
+    focus: document.activeElement.id,
+  };
+});
+
+test('the start screen has a link back to the dashboard, above the title, and the title has not moved', async () => {
+  for (const [query, focus] of [['', 'beginExam'], ['?size=10', 'beginBlock'], ['?start=study', 'beginBlock']]) {
+    await open(query);
+    const seen = await homeLink();
+    assert.deepEqual({ tag: seen.tag, text: seen.text, href: seen.href, links: seen.links },
+      { tag: 'A', text: 'Back to your dashboard', href: '/dashboard', links: 1 }, query);
+    assert.equal(await page.isVisible('#toDashboard'), true, query);
+    assert.equal(seen.title.top, 56, `${query}: the title moved: ${JSON.stringify(seen)}`);
+    assert.ok(seen.link.top >= 0 && seen.link.bottom <= seen.title.top, `${query}: ${JSON.stringify(seen)}`);
+    assert.equal(seen.link.left, seen.title.left, `${query}: the link does not share the title's left edge`);
+    assert.equal(seen.color, seen.titleColor, query);
+    assert.equal(seen.color, 'rgb(40, 50, 148)', query);
+    // The keyboard still starts on the button of the half that leads.
+    assert.equal(seen.focus, focus, query);
+  }
+});
+
+// The link is an ordinary one: nothing on the page takes the click from the
+// browser. The listener here is the last to hear the click; it notes whether
+// anything cancelled it and then cancels it itself, so this page stays open.
+test('the link back to the dashboard is left to the browser, and the keyboard reaches it', async () => {
+  const cancelled = await page.evaluate(() => {
+    let seen = null;
+    window.addEventListener('click', (e) => { seen = e.defaultPrevented; e.preventDefault(); });
+    document.getElementById('toDashboard').click();
+    return seen;
+  });
+  assert.equal(cancelled, false);
+  assert.deepEqual(await screens(), { launcher: true, exam: false });
+  // It comes before every control of the sheet, so one Shift+Tab from the
+  // first button reaches it, and it shows where the keyboard is.
+  await page.keyboard.press('Shift+Tab');
+  const focused = await page.evaluate(() => {
+    const el = document.activeElement, cs = getComputedStyle(el);
+    return { id: el.id, outline: cs.outlineStyle, width: cs.outlineWidth };
+  });
+  assert.deepEqual(focused, { id: 'toDashboard', outline: 'solid', width: '2px' });
+});
+
+test('in a narrow window the link back to the dashboard stays inside it, and nothing scrolls sideways', async () => {
+  await page.setViewportSize({ width: 375, height: 667 });
+  await open('');
+  const seen = await homeLink();
+  assert.ok(seen.link.left >= 0 && seen.link.right <= 375, JSON.stringify(seen));
+  assert.equal(seen.link.left, seen.title.left);
+  assert.equal(seen.title.top, 56, JSON.stringify(seen));
+  assert.ok(seen.link.bottom <= seen.title.top, JSON.stringify(seen));
+  assert.equal(seen.sideways, 0);
+});
+
+test('in the white-on-black scheme the link back to the dashboard takes the title\'s colour', async () => {
+  await page.evaluate(() => { S1.tools.setTheme('white-on-black'); });
+  const seen = await homeLink();
+  assert.equal(seen.color, 'rgb(148, 234, 255)');
+  assert.equal(seen.color, seen.titleColor);
+});
+
+// A refusal is written at the top of the sheet, which pushes the sheet's own
+// lines down. The link is not on the sheet, so it stays where it was, above.
+test('a refusal on the start screen is written under the link back to the dashboard, not over it', async () => {
+  await page.evaluate(() => {
+    S1.api.startExamSession = () => Promise.reject(Object.assign(new Error('plan required'), {
+      status: 402, body: { code: 'plan', pricing: '/pricing' },
+    }));
+  });
+  await page.click('#beginExam');
+  await page.waitForSelector('#launcher .launchError');
+  const seen = await page.evaluate(() => {
+    const top = (sel) => Math.round(document.querySelector(sel).getBoundingClientRect().top);
+    const bottom = (sel) => Math.round(document.querySelector(sel).getBoundingClientRect().bottom);
+    return { linkBottom: bottom('#toDashboard'), errorTop: top('#launcher .launchError'), errorBottom: bottom('#launcher .launchError'), titleTop: top('h1.launchTitle') };
+  });
+  assert.equal(await page.isVisible('#toDashboard'), true);
+  assert.ok(seen.linkBottom <= seen.errorTop && seen.errorBottom <= seen.titleTop, JSON.stringify(seen));
+});
+
 test('a link to a ten-question block opens on that block: first, chosen, named and under the keyboard', async () => {
   await open('?size=10');
   assert.deepEqual(await startScreen(), {
@@ -1717,6 +1812,8 @@ test('End Block finishes the block, and its Return to Start Screen goes back', a
   await page.waitForSelector('#beginBlock');
   assert.deepEqual(await screens(), { launcher: true, exam: false });
   assert.equal(await page.evaluate(() => document.activeElement.id), 'beginExam');
+  // The start screen a block returns to has the way back to the dashboard too.
+  assert.equal(await page.isVisible('#toDashboard'), true);
 
   // reference/itd-dom.html:452 — "you will not be able to revisit the
   // questions". A reload that restored the finished block would make that
