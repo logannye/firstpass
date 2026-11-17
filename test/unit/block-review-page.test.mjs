@@ -400,14 +400,13 @@ test('a figure is shown from the exam image folder, with its question', async ()
   assert.doesNotMatch(await page({ q: '1' }), /<img/);
 });
 
-test('a block with no explanation says nothing about explanations; in a block with some, a question without one says so', async () => {
+test('a question without an explanation says nothing about explanations, whatever the rest of its block has', async () => {
   const some = blockPage(world());
   const first = await some({ q: '1' });
   assert.match(first, /<h3[^>]*>Explanation<\/h3>/);
   assert.ok(first.includes('Why A'));
-  const second = await some({ q: '2' });
-  assert.ok(second.includes('An explanation is not available for this question.'));
-  assert.doesNotMatch(second, /<h3[^>]*>Explanation<\/h3>/);
+  // Logan, 2026-11-17: a question that has none is not pointed out.
+  assert.doesNotMatch(await some({ q: '2' }), /[Ee]xplanation/);
 
   const none = core.buildBlockReview({
     block: BLOCK, items: ITEMS.map((q) => ({ ...q, explanation: null })), responses: RESPONSES, activity: ACTIVITY,

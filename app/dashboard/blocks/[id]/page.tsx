@@ -121,7 +121,7 @@ function Rail({ id, review, filter, shown, current }: {
   );
 }
 
-function Question({ q, of, explained }: { q: BlockQuestion; of: number; explained: boolean }) {
+function Question({ q, of }: { q: BlockQuestion; of: number }) {
   // The bank's own names for what the question is about. A key the names do
   // not know is not printed.
   const disciplines = q.disciplines.map((key) => LABELS.disciplines[key]).filter(Boolean).join(', ');
@@ -217,16 +217,13 @@ function Question({ q, of, explained }: { q: BlockQuestion; of: number; explaine
             )}
           </section>
         )
-        : q.explanation
-          ? (
-            <section aria-label="Explanation" className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
-              <h3 className="font-semibold">Explanation</h3>
-              {q.explanation.split(/\n\s*\n/).map((paragraph, index) => <p key={index} className="whitespace-pre-line">{paragraph}</p>)}
-            </section>
-          )
-          // Said only in a block where other questions have one: see
-          // BlockReview.explained.
-          : explained && <p className="mt-8 text-sm text-muted">An explanation is not available for this question.</p>}
+        // A question without an explanation shows nothing in its place.
+        : q.explanation && (
+          <section aria-label="Explanation" className="mt-8 max-w-[70ch] space-y-3 leading-relaxed text-ink">
+            <h3 className="font-semibold">Explanation</h3>
+            {q.explanation.split(/\n\s*\n/).map((paragraph, index) => <p key={index} className="whitespace-pre-line">{paragraph}</p>)}
+          </section>
+        )}
     </article>
   );
 }
@@ -287,7 +284,7 @@ export default async function StudyBlockPage({ params, searchParams }: Props) {
             ? <p className="leading-relaxed text-muted">No questions here.</p>
             : (
               <div className="min-w-0">
-                <Question q={view.current} of={review.questions.length} explained={review.explained} />
+                <Question q={view.current} of={review.questions.length} />
                 {(previous || next) && (
                   <>
                     <nav aria-label="Previous and next question" className="mt-10 flex flex-wrap justify-between gap-4 border-t border-rule pt-5">

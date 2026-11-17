@@ -105,13 +105,16 @@ parts, with one entry for every wrong option.
   question (a table of options, a chart in the stem, a figure, four to seven
   options), not drawn from one system.
 
-## Known, and not solved here
+## A question without an explanation shows nothing
 
-Once a few questions have approved explanations, a block that holds one of
-them says "An explanation is not available for this question." under each of
-its other questions (the review page's rule since PR #88). With 20 of 684
-explained that is most questions of most blocks. Whether to keep that line is
-a question for the day explanations are first loaded.
+When this was designed, a block that held an explained question said "An
+explanation is not available for this question." under each of its other
+questions (the review page's rule since PR #88), and the exam-day review said
+it under every question without one. With 20 of 684 explained that would
+have been most questions of most blocks. Logan decided on 2026-11-17: "if an
+explanation is not available, simply don't highlight that". Both pages now
+show nothing in its place, and `BlockReview.explained`, which only that line
+read, is gone.
 
 ## Afterwards: the first batch was approved (2026-11-17)
 

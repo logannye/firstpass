@@ -68,10 +68,6 @@ export type BlockReview = {
   // Whether the block began before recording did (ACTIVITY_START). Nothing
   // recorded for such a block is shown: see buildBlockReview.
   begunBefore: boolean; recordedFrom: string;
-  // Whether any question of the block has an explanation. A block with none
-  // says nothing about explanations; in a block with some, a question
-  // without one says so.
-  explained: boolean;
   questions: BlockQuestion[];
 };
 
@@ -268,7 +264,6 @@ export function buildBlockReview(input: {
     timed: questions.some((q) => q.seconds !== null),
     begunBefore,
     recordedFrom: ACTIVITY_START,
-    explained: questions.some((q) => q.explanation !== null),
     questions,
   };
 }

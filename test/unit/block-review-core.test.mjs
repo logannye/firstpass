@@ -348,12 +348,10 @@ test('a question says its system and its disciplines, as the bank names them', (
   assert.deepEqual(column(review, 'disciplines'), [['pathology', 'pharmacology'], [], ['pathology']]);
 });
 
-test('a review says whether any of its questions has an explanation', () => {
-  assert.equal(build().explained, true);
-  const one = build({ items: [item('q1', 'A', { explanation: null }), item('q2', 'B', { explanation: null }), ITEMS[2]] });
-  assert.equal(one.explained, true);
-  const none = build({ items: ITEMS.map((q) => ({ ...q, explanation: null })) });
-  assert.equal(none.explained, false);
+test('a review carries no word on which of its questions lack an explanation', () => {
+  // Nothing is shown for a question without one, so nothing has to be known
+  // about the block as a whole.
+  assert.equal('explained' in build(), false);
 });
 
 // An explanation in parts (lib/exam/explanations.ts), in the order it is read.

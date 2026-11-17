@@ -52,11 +52,13 @@ test('review page authenticates before private reads and renders text without ex
     'next/navigation':{redirect:path=>{throw Error(path);},notFound:()=>{throw Error('not found');}},
     '@/lib/supabase/server':{createClient:async()=>({auth:{getUser:async()=>({data:{user}})}})},
     '@/lib/exam/db':{serviceClient:()=>{reads++;return{};}},
-    '@/lib/exam/review':{loadExamReview:async()=>({blocks:[{number:1,questions:[{number:1,chosen:null,answer:'B',answerText:'<script>fixture</script>',explanation:'<img src=x onerror=alert(1)>\n\nFixture paragraph'}]}]})},
+    '@/lib/exam/review':{loadExamReview:async()=>({blocks:[{number:1,questions:[{number:1,chosen:null,answer:'B',answerText:'<script>fixture</script>',explanation:'<img src=x onerror=alert(1)>\n\nFixture paragraph'},{number:2,chosen:'A',chosenText:'First',answer:'B',answerText:'Second',explanation:null}]}]})},
     '@/components/site/Wordmark':{Wordmark:()=>React.createElement('span',null,'firstpass')},
   });
   await assert.rejects(Page({params:Promise.resolve({id:'day'})}),/login/);assert.equal(reads,0);
   user={id:'owner'};const html=renderToStaticMarkup(await Page({params:Promise.resolve({id:'day'})}));
   assert.ok(html.includes('&lt;script&gt;fixture&lt;/script&gt;'));assert.ok(html.includes('&lt;img'));
   assert.doesNotMatch(html,/<script|<img/);assert.ok(html.includes('Not answered'));
+  // A question without an explanation is not pointed out (Logan, 2026-11-17).
+  assert.equal(html.match(/<h4[^>]*>Explanation<\/h4>/g).length,1);assert.doesNotMatch(html,/not available/);
 });
