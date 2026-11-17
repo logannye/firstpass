@@ -262,7 +262,7 @@
   // 3. SEARCH. Swap a drawn item for an undrawn one of the same system while
   //    that lowers, in this order:
   //      a. physician-task counts outside their published range at this n;
-  //      b. items the student has met (how many, then how recently);
+  //      b. items the student has met, the most recently met counting most;
   //      c. distance from the physician-task target, which carries its own
   //         rounding the way the seats do;
   //      d. disciplines whose running total is more than one question
@@ -492,11 +492,11 @@
       });
     });
 
-    // An item never given costs nothing. One that was costs more than every
-    // recency put together, so that FEWER met items always beats OLDER ones.
-    var met = n * (history.length + 1) + 1;
+    // An item never given costs nothing; one that was costs more the more
+    // recently it was given. A swap trades one item for one, so lowering the
+    // sum can only mean a fresher item in place of a staler one.
     function cost(q) {
-      return lastGiven[q.id] === undefined ? 0 : met + lastGiven[q.id] + 1;
+      return lastGiven[q.id] === undefined ? 0 : lastGiven[q.id] + 1;
     }
 
     var seats = dealStudySeats(spec.systems, n, servedSystems);

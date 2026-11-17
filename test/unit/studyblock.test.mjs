@@ -266,6 +266,23 @@ test('20-question blocks: no system is ever a whole question away from its exact
   assert.ok(worst < 1, `furthest from the exact running share: ${worst.toFixed(3)} questions`);
 });
 
+// The physician-task target carries its rounding as the seats do. 22.5% of 30
+// is 6.75 Diagnosis questions, so without the carry every block rounds the
+// same way and the total drifts (2.3 questions out within 510, measured);
+// with it the total is never more than one question from its exact share.
+// While unmet questions are plentiful, that is: freshness ranks above it.
+test('30-question blocks: Diagnosis is never more than one question from its exact running share', () => {
+  for (const seed of SEEDS) {
+    let dx = 0, total = 0;
+    student(seed, run(30, 40)).blocks.slice(0, 17).forEach((block, b) => {
+      dx += block.filter((q) => q.competency === 'patient-care-diagnosis').length;
+      total += 30;
+      const exact = shareOf(SERVED.competencies, 'patient-care-diagnosis', total).exact;
+      assert.ok(Math.abs(dx - exact) <= 1, `seed ${seed}, after block ${b + 1}: ${dx} against ${exact.toFixed(2)}`);
+    });
+  }
+});
+
 // --- what the student has met ------------------------------------------------
 
 // Walks a student's blocks, handing each to `check` with what was true just
@@ -469,6 +486,18 @@ test('ids the bank no longer holds, and blocks with nothing in them, are passed 
   // blocks earn.
   const tidy = blockplan.planStudyBlock(BANK, real, 20, FULL, blockplan.seededRng(3));
   assert.deepEqual(countBy(block, 'system'), countBy(tidy, 'system'));
+});
+
+// A retired question's system, task and disciplines are not known any more, so
+// it can count toward nothing: not the seats, not the task target, not the
+// discipline totals.
+test('a history of nothing but retired questions plans the block a new student gets', () => {
+  const retired = Array.from({ length: 30 }, (_, b) => Array.from({ length: 20 }, (_, i) => `retired-${b}-${i}`));
+  for (const n of SIZES) {
+    const fresh = blockplan.planStudyBlock(BANK, [], n, FULL, blockplan.seededRng(12)).map((q) => q.id);
+    const after = blockplan.planStudyBlock(BANK, retired, n, FULL, blockplan.seededRng(12)).map((q) => q.id);
+    assert.deepEqual(after, fresh, `size ${n}`);
+  }
 });
 
 test('a history is not changed by planning from it', () => {
