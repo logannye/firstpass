@@ -21470,5 +21470,325 @@
   "diagnosis": "Medication continuity when returning to the community after incarceration",
   "concept": "Arrange a consented clinical handoff and an obtainable bridge supply before an impending interruption of essential therapy",
   "asks": "communication about transition of care"
+ },
+ {
+  "id": "q2685",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recycling of milk urea nitrogen in infancy",
+  "concept": "Infer intestinal microbial incorporation of nitrogen from dietary urea into lysine from position-specific isotope tracing in an infant",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2686",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of surrogate light chain assembly",
+  "concept": "Use productive heavy-chain rearrangement with early arrest before conventional light chain expression to specify the temporary binding partner of the pre-B receptor",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2687",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet serotonin uptake during SSRI therapy",
+  "concept": "Identify altered acquisition of serotonin from plasma as the cause of reduced platelet serotonin content following treatment with a selective serotonin reuptake inhibitor",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2688",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rh-null erythrocyte phenotype",
+  "concept": "Separate complete loss of erythrocyte Rh antigens with membrane-associated hemolysis from ordinary D negativity and other absent blood group antigens",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2689",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "RNA processing of secreted immunoglobulin M",
+  "concept": "Read a μ-chain precursor diagram to select the RNA processing site that produces a secreted immunoglobulin without altering its rearranged antigen-binding sequence",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2690",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Classical infratentorial superficial siderosis",
+  "concept": "Recognize chronic superficial deposition of blood breakdown products from progressive bilateral sensorineural loss, ataxia and susceptibility outlining posterior fossa structures",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2691",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Functional vitamin B6 deficiency in ALDH7A1-related seizures",
+  "concept": "Identify sequestration of pyridoxal phosphate by a lysine degradation intermediate despite adequate vitamin provision and an intact pathway for vitamin activation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2692",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Weber fraction in vibration intensity discrimination",
+  "concept": "Identify where the minimum discriminable increment changes relative to its baseline amplitude instead of simply comparing absolute detection thresholds",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2693",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intrathecal Borrelia-specific antibody production",
+  "concept": "Distinguish selective intrathecal antibody enrichment from passage of serum IgG using simultaneously obtained paired cerebrospinal fluid and serum measures",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2694",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Paroxysmal kinesigenic dyskinesia",
+  "concept": "Recognize brief movement-triggered dystonic attacks after rest with preserved awareness and normal interictal examination",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2695",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Origin of the trimethylammonium group in carnitine",
+  "concept": "Trace the methyl substituents of endogenous carnitine to a dietary methyl donor and distinguish them from the lysine-derived precursor backbone",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2696",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isoniazid-associated pellagra",
+  "concept": "Identify reduced synthesis of niacin from dietary tryptophan as a contributing mechanism when pyridoxine availability is reduced and preformed niacin intake is marginal",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2697",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pseudomonal toe web infection",
+  "concept": "Identify the common bacterial cause of a new moist, painful interdigital eruption with green exudate on skin previously damaged by tinea",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2698",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lipomatous hypertrophy of the interatrial septum",
+  "concept": "Distinguish nonencapsulated septal fat deposition from a myxoma, lipoma, thrombus or invasive neoplasm by fossa ovalis sparing and tissue signal",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2699",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "High-output physiology from intrahepatic arteriovenous shunting",
+  "concept": "Localize the source of arterialized venous blood using sampling above and below the hepatic veins rather than treating all high-output states as equivalent",
+  "asks": "localization"
+ },
+ {
+  "id": "q2700",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Central hypovolemia during lower-body negative pressure",
+  "concept": "Distinguish decreased central filling from increased ventricular afterload during redistribution of blood into lower-body capacitance vessels without actual blood loss",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2701",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure recovery downstream of a stenotic aortic valve",
+  "concept": "Distinguish the maximal instantaneous pressure drop at the narrow jet from the net pressure drop farther downstream using measurements at the same moment in systole",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2702",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute kidney injury from lymphomatous interstitial infiltration",
+  "concept": "Recognize the cause of declining filtration in bilateral nephromegaly with a monomorphic clonal interstitial infiltrate and relatively preserved glomeruli",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2703",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spurious hypoxemia from cellular oxygen consumption after collection",
+  "concept": "Explain specimen-dependent loss of dissolved oxygen when a leukemic whole blood sample waits before analysis despite stable in-vivo oxygenation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2704",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rate of erythrocyte carbon dioxide hydration",
+  "concept": "Predict how inhibition of carbonic anhydrase alters the early and late bicarbonate responses of buffered red-cell lysates to the same sustained carbon dioxide step",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2705",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary alveolar microlithiasis",
+  "concept": "Identify an inherited intra-alveolar calcium phosphate disorder from a marked mismatch between tiny diffuse opacities and mild symptoms",
+  "asks": "diagnose a diffuse pulmonary process"
+ },
+ {
+  "id": "q2706",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glomerular passage and tubular reclamation of albumin",
+  "concept": "Combine glomerular albumin passage with the fraction subsequently excreted to quantify urinary output and isolate a tubular defect",
+  "asks": "interpret paired renal measurements"
+ },
+ {
+  "id": "q2707",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gallbladder volvulus",
+  "concept": "Recognize rotation and vascular compromise of a displaced mobile gallbladder from the pattern of pain, anatomy and perfusion",
+  "asks": "diagnose an ischemic biliary emergency"
+ },
+ {
+  "id": "q2708",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regeneration of retained liver after partial hepatectomy",
+  "concept": "Interpret lineage-label retention and absolute cell counts to determine the cellular source of regenerated liver mass",
+  "asks": "identify the regenerative response"
+ },
+ {
+  "id": "q2709",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Physical form of casein and postprandial amino acid appearance",
+  "concept": "Infer selective slowing of protein delivery from the stomach despite preserved liquid-phase emptying and subsequent amino acid recovery",
+  "asks": "explain a difference between two meals"
+ },
+ {
+  "id": "q2710",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced thyrotropin bioactivity in central hypothyroidism",
+  "concept": "Explain low thyroid output when immunoreactive TSH from a patient with hypothalamic injury has diminished receptor-stimulating activity",
+  "asks": "reconcile an assay result with a physiologic response"
+ },
+ {
+  "id": "q2711",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative timing of bone turnover responses to PTH exposure",
+  "concept": "Read serum marker trajectories to identify an early formation response preceding resorption and estimate its magnitude at the first visit",
+  "asks": "interpret bone formation and resorption measures"
+ },
+ {
+  "id": "q2712",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hormonal phases of testicular descent",
+  "concept": "Distinguish intact transabdominal positioning from impaired inguinoscrotal descent in an androgen-response model",
+  "asks": "predict the anatomical position"
+ },
+ {
+  "id": "q2713",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal growth in maternal glucokinase monogenic diabetes",
+  "concept": "Compare fetal growth at matched maternal glycemia according to whether the fetus inherits its mother’s raised glucose threshold for insulin secretion",
+  "asks": "predict a fetal growth difference"
+ },
+ {
+  "id": "q2714",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovarian stimulation in longstanding childhood hypothyroidism",
+  "concept": "Select the hormone-depletion and receptor assay that directly tests a proposed cause of ovarian stimulation in longstanding hypothyroidism",
+  "asks": "identify the endocrine mechanism"
+ },
+ {
+  "id": "q2715",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "HPV-independent vulvar intraepithelial neoplasia with abnormal p53",
+  "concept": "Use histology and p16/p53 staining to distinguish a vulvar squamous precursor in lichen sclerosus from HPV-associated HSIL and uncomplicated dermatosis",
+  "asks": "classification of a vulvar epithelial lesion"
+ },
+ {
+  "id": "q2716",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thermoregulatory responses on the rising and falling limbs of a fever",
+  "concept": "Predict different cutaneous responses at the same measured core temperature based on the defended temperature during fever onset and defervescence",
+  "asks": "cutaneous effector response during fever"
+ },
+ {
+  "id": "q2717",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ascorbate recycling of membrane alpha-tocopherol",
+  "concept": "Determine electron donor and acceptor during recovery of alpha-tocopherol after termination of a lipid peroxidation chain",
+  "asks": "cooperation between water- and lipid-soluble antioxidants"
+ },
+ {
+  "id": "q2718",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glycan processing along the secretory pathway",
+  "concept": "Use acquisition of endoglycosidase resistance during passage through the Golgi to interpret delayed processing of an intracellular glycoprotein",
+  "asks": "subcellular processing of a membrane protein"
+ },
+ {
+  "id": "q2719",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Deficient intracellular lysine hydroxylation in kyphoscoliotic Ehlers-Danlos syndrome",
+  "concept": "Distinguish loss of a collagen side-chain modification before secretion from defective extracellular oxidative deamination during cross-link formation",
+  "asks": "stage of collagen maturation"
+ },
+ {
+  "id": "q2720",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Risk-set accounting in a time-to-event study",
+  "concept": "Infer the number censored between two prespecified times from the risk set and the number of first events in a closed cohort",
+  "asks": "number of unobserved follow-up times in a survival study"
+ },
+ {
+  "id": "q2721",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing classifiers under a constrained false-positive rate",
+  "concept": "Read crossing receiver operating characteristic curves within a prespecified false-positive range when downstream testing capacity limits choice of an operating point",
+  "asks": "test selection under a false-positive constraint"
+ },
+ {
+  "id": "q2722",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Research consent after reaching the legal age of consent",
+  "concept": "Explain the transition from parental permission and assent to independent informed consent for an ongoing study intervention when the participant reaches the legal age of consent",
+  "asks": "response at the first adult study visit"
+ },
+ {
+  "id": "q2723",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Counseling about a visible shell from an osmotic-release tablet",
+  "concept": "Use the formulation, measured response and patient’s observation to explain why an empty delivery shell may be passed intact and why a replacement dose is inappropriate",
+  "asks": "response to concern that a medication was not absorbed"
+ },
+ {
+  "id": "q2724",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Distinguishing a greeting preference from consent to physical examination",
+  "concept": "Invite the patient to specify acceptable examination contact without inferring a broad prohibition from a declined handshake",
+  "asks": "seeking the patient’s preferences before examining"
  }
 ]
