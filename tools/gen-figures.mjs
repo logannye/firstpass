@@ -7893,6 +7893,102 @@ function forest2164() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="421" height="180" viewBox="0 0 421 180" role="img" aria-label="Trial A estimates plus eight with standard error two; trial B estimates minus four with standard error four."><rect width="421" height="180" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#294652"><text x="14" y="24">Trial</text><text x="183" y="24" text-anchor="middle">Mean difference and 95% interval</text><text x="322" y="24">Effect</text><text x="384" y="24">SE</text><path d="M190 38V128" stroke="#809297" stroke-dasharray="4 3"/>' + rs + ticks + '<text x="190" y="166" text-anchor="middle">Improvement difference (points)</text></g></svg>';
 }
 
+function hearing2204() {
+  const x = i => 65 + i * 77,
+    y = v => 49 + 2.15 * v;
+  const grid = [0, 10, 20, 30, 40, 50, 60].map(v => '<path d="M49 ' + y(v) + ' H315" stroke="#d8e0e5"/><text x="40" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  function line(v, bone) {
+    return '<polyline points="' + v.map((n, i) => x(i) + ',' + y(n)).join(' ') + '" fill="none" stroke="' + (bone ? '#694d4b' : '#2b546b') + '" stroke-width="2" ' + (bone ? 'stroke-dasharray="4 3"' : '') + '/>' + v.map((n, i) => bone ? '<rect x="' + (x(i) - 3) + '" y="' + (y(n) - 3) + '" width="6" height="6" fill="white" stroke="#694d4b"/>' : '<circle cx="' + x(i) + '" cy="' + y(n) + '" r="3.5" fill="#2b546b"/>').join('');
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="348" height="231" viewBox="0 0 348 231" role="img" aria-label="Left ear air and bone thresholds"><rect width="348" height="231" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#26343c"><text x="12" y="16" font-weight="bold">Left-ear hearing thresholds (dB HL)</text><path d="M28 31 H49" stroke="#2b546b" stroke-width="2"/><circle cx="38" cy="31" r="3" fill="#2b546b"/><text x="55" y="35">Air conduction</text><path d="M172 31 H193" stroke="#694d4b" stroke-dasharray="4 3"/><rect x="179" y="28" width="6" height="6" stroke="#694d4b" fill="white"/><text x="199" y="35">Masked bone</text>' + grid + line([50, 45, 45, 40], false) + line([10, 10, 25, 10], true) + [500, 1000, 2000, 4000].map((n, i) => '<text x="' + x(i) + '" y="197" text-anchor="middle">' + n + '</text>').join('') + '<text x="181" y="219" text-anchor="middle">Frequency (Hz)</text></g></svg>';
+}
+function tapDiary2204() {
+  const x = i => 45 + i * 40,
+    y = n => 170 - 2.55 * n,
+    values = [18, 42, 40, 28, 17, 43, 39, 26];
+  const grid = [0, 10, 20, 30, 40, 50].map(n => '<path d="M40 ' + y(n) + ' H333" stroke="#d6dfe3"/><text x="33" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>').join('');
+  const dots = values.map((n, i) => '<circle cx="' + x(i) + '" cy="' + y(n) + '" r="3.4" fill="#2f5367"/>').join('');
+  const doses = [0, 4].map(i => '<path d="M' + x(i) + ' 38 V158" stroke="#83563c" stroke-dasharray="4 3"/><text x="' + (x(i) + 5) + '" y="32" fill="#724c34">Dose</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="348" height="213" viewBox="0 0 348 213" role="img" aria-label="Serial finger tap counts around two doses"><rect width="348" height="213" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#273941"><text x="12" y="16" font-weight="bold">Finger taps in 30 seconds</text>' + grid + doses + '<polyline points="' + values.map((n, i) => x(i) + ',' + y(n)).join(' ') + '" fill="none" stroke="#2f5367" stroke-width="2"/>' + dots + values.map((n, i) => '<text x="' + x(i) + '" y="187" text-anchor="middle">' + i + '</text>').join('') + '<text x="184" y="206" text-anchor="middle">Time (hours)</text></g></svg>';
+}
+
+function mealResponse2204() {
+  const b = [],
+    x = v => 76 + 526 * v,
+    y = v => 208 - 3100 * (v - .035);
+  b.push(text(230, 20, 'Myofibrillar synthesis after a single meal', {
+    bold: true,
+    size: 15
+  }));
+  for (const v of [.04, .05, .06, .07, .08]) b.push(line(x(0), y(v), x(.61), y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(64, y(v) + 4, v.toFixed(2), {
+    anchor: 'end'
+  }));
+  b.push(line(x(0), y(.035), x(0), y(.085)), line(x(0), y(.035), x(.61), y(.035)), text(17, 132, 'Fraction synthesized (%/hour)', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const v of [0, .1, .2, .3, .4, .5, .6]) b.push(text(x(v), 227, v.toFixed(1)));
+  b.push(text(230, 249, 'Meal protein (g/kg body weight)'));
+  for (const [dose, dash, name, ly] of [[.25, false, 'Younger', 103], [.45, true, 'Older', 121]]) {
+    const pts = [[x(0), y(.04)], [x(dose), y(.08)], [x(.6), y(.08)]];
+    b.push(path(pts, {
+      w: 2.7,
+      stroke: dash ? '#777' : '#151515',
+      dash: dash ? '7 4' : undefined
+    }));
+    b.push(line(315, ly, 337, ly, {
+      w: 2.6,
+      stroke: dash ? '#777' : '#151515',
+      dash: dash ? '7 4' : undefined
+    }), text(344, ly + 4, name, {
+      anchor: 'start',
+      size: 12
+    }));
+  }
+  return doc(434, 264, b);
+}
+
+function fluidSeries2191() {
+  const xp = [88, 210, 332],
+    yp = v => 220 - 16 * v;
+  let grid = '',
+    points = '',
+    labels = '';
+  for (let y = 0; y <= 10; y += 2) {
+    grid += '<path d="M 65 ' + yp(y) + ' H 350" stroke="#d2dcdf"/><text x="54" y="' + (yp(y) + 4) + '" text-anchor="end">' + y + '</text>';
+  }
+  for (const [series, values, color] of [['A', [4, 2.5, 1], '#285c77'], ['B', [4, 6, 10], '#94602c']]) {
+    points += '<polyline points="' + values.map((v, i) => xp[i] + ',' + yp(v)).join(' ') + '" fill="none" stroke="' + color + '" stroke-width="3"/>';
+    values.forEach((v, i) => {
+      points += series === 'A' ? '<circle cx="' + xp[i] + '" cy="' + yp(v) + '" r="4.5" fill="' + color + '"/>' : '<rect x="' + (xp[i] - 3) + '" y="' + (yp(v) - 3) + '" width="6" height="6" fill="' + color + '"/>';
+    });
+    labels += '<text x="354" y="' + (yp(values[2]) + 4) + '" fill="' + color + '">Sac ' + series + '</text>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 418 274" width="418" height="274"><rect width="418" height="274" fill="white"/><g fill="#213d4d" font-family="Arial,sans-serif" font-size="13"><text x="30" y="23">Deepest vertical fluid pocket (cm)</text>' + grid + points + labels + xp.map((x, i) => '<text x="' + x + '" y="241" text-anchor="middle">' + (16 + i * 2) + '</text>').join('') + '<text x="210" y="263" text-anchor="middle">Gestational age (weeks)</text></g></svg>';
+}
+
+function purineReactions2198() {
+  const rows = [['Adenosine → inosine', 98], ['Deoxyguanosine → guanine', 3], ['Hypoxanthine → xanthine', 103]];
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 462 205" width="462" height="205"><rect width="462" height="205" fill="white"/><g fill="#264652" font-family="Arial,sans-serif" font-size="13"><text x="16" y="24">Product formation (% of reference mean)</text>' + [0, 25, 50, 75, 100].map(v => '<path d="M' + (188 + v * 2) + ' 42 V156" stroke="#d5dedf"/><text x="' + (188 + v * 2) + '" y="178" text-anchor="middle">' + v + '</text>').join('') + rows.map(([name, v], i) => '<text x="176" y="' + (65 + 38 * i) + '" text-anchor="end">' + name + '</text><rect x="188" y="' + (51 + 38 * i) + '" width="' + v * 2 + '" height="17" fill="#3c7181"/><text x="' + (196 + v * 2) + '" y="' + (65 + 38 * i) + '">' + v + '</text>').join('') + '</g></svg>';
+}
+function observedDurations2200() {
+  const x = t => 66 + t * 37;
+  const data = [['A', 0.5, 7], ['B', 1, 4], ['C', 2, 8], ['D', 5, 8], ['E', 2, 3], ['F', 3.5, 6]];
+  let g = '',
+    s = '';
+  for (let m = 0; m <= 8; m++) {
+    g += '<path d="M' + x(m) + ' 32 V198" stroke="#e0e6e7"/><text x="' + x(m) + '" y="219" text-anchor="middle">' + m + '</text>';
+  }
+  data.forEach(([p, a, b], i) => {
+    let y = 46 + 27 * i;
+    s += '<text x="40" y="' + (y + 4) + '" text-anchor="middle">' + p + '</text><path d="M' + x(a) + ' ' + (y - 5) + ' V' + (y + 5) + ' M' + x(a) + ' ' + y + ' H' + x(b) + '" stroke="#406a7c" stroke-width="2.3"/><circle cx="' + x(b) + '" cy="' + y + '" r="5" fill="' + (p === 'B' ? '#254b60' : 'white') + '" stroke="#254b60" stroke-width="1.8"/>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 280" width="412" height="280"><rect width="412" height="280" fill="white"/><g fill="#234557" font-family="Arial,sans-serif" font-size="13"><text x="17" y="20">Patient</text>' + g + s + '<text x="210" y="241" text-anchor="middle">Months after diagnosis</text><circle cx="65" cy="265" r="4.5" fill="#254b60"/><text x="76" y="269">Recurrence</text><circle cx="206" cy="265" r="4.5" fill="white" stroke="#254b60" stroke-width="1.8"/><text x="218" y="269">Censored</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -8204,6 +8300,12 @@ export const FIGURES = {
   'q2154-hepatic-product.svg': hepaticProduct2164,
   'q2156-solute-handling.svg': carnitinePanels2164,
   'q2160-two-estimates.svg': forest2164,
+  'q2170-hearing-thresholds.svg': hearing2204,
+  'q2172-serial-taps.svg': tapDiary2204,
+  'q2175-feeding-study.svg': mealResponse2204,
+  'q2191-fluid-series.svg': fluidSeries2191,
+  'q2198-three-reactions.svg': purineReactions2198,
+  'q2200-observed-durations.svg': observedDurations2200,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

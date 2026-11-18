@@ -1081,6 +1081,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2177-dermal-field.jpg",
+      "sha256": "ecdbc73e5f6ef2677b46db25cde1c5a1429697d69d3932d96f68a7602a6f83e5",
+      "bytes": 245255,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of ruptured epidermoid cyst.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_ruptured_epidermoid_cyst.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }

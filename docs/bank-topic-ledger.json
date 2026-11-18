@@ -17310,5 +17310,325 @@
   "diagnosis": "Explaining a positive examination for functional tremor",
   "concept": "Use a positive examination sign to explain involuntary functional symptoms and a rationale for motor retraining",
   "asks": "best clinician response"
+ },
+ {
+  "id": "q2165",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Splenic marginal zone lymphoma",
+  "concept": "Recognize a mature B-cell neoplasm centered on marginal zones of splenic white pulp with villous circulating cells and little peripheral adenopathy",
+  "asks": "hematopathologic diagnosis"
+ },
+ {
+  "id": "q2166",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective lymphocyte loss during persistent postoperative chylothorax",
+  "concept": "Trace falling circulating T cells during persistent loss of thoracic lymph to interrupted return of recirculating cells to venous blood",
+  "asks": "lymphatic physiology"
+ },
+ {
+  "id": "q2167",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sirolimus blockade of the T-cell response to IL-2",
+  "concept": "Distinguish failure of IL-2-driven proliferation from defective IL-2 synthesis using preserved cytokine secretion and lack of rescue with exogenous IL-2",
+  "asks": "drug mechanism"
+ },
+ {
+  "id": "q2168",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscle phosphofructokinase deficiency with hemolysis",
+  "concept": "Localize a shared loss of glycolytic ATP production in skeletal muscle and erythrocytes from exertional intolerance, hemolysis and upstream sugar phosphate accumulation",
+  "asks": "metabolic pathway"
+ },
+ {
+  "id": "q2169",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Properdin prolongs alternative-pathway convertase activity",
+  "concept": "Infer loss of positive stabilization of alternative-pathway C3 convertase from normal assembly but accelerated decay after removal of unbound components",
+  "asks": "complement kinetics"
+ },
+ {
+  "id": "q2170",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical contribution to the 2-kHz bone threshold in stapes fixation",
+  "concept": "Read the frequency-dependent air-bone gap in conductive hearing loss, then explain improvement in an apparently abnormal bone threshold after restoring the middle-ear mechanical contribution",
+  "asks": "audiogram interpretation"
+ },
+ {
+  "id": "q2171",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cluster headache in active bout",
+  "concept": "Distinguish cluster headache from other unilateral headaches using the combination of attack duration, periodic bouts, same-side autonomic findings and motor restlessness",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q2172",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Shortening duration of motor benefit from a levodopa dose",
+  "concept": "Use a paired-dose motor diary to localize decline to end-of-dose wearing off and relate the change over years to reduced striatal buffering of intermittent precursor delivery",
+  "asks": "interpret medication time course"
+ },
+ {
+  "id": "q2173",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Restless legs syndrome with depleted iron stores",
+  "concept": "Use the urge to move, evening predominance and relief specifically during movement to identify the syndrome in a patient with low iron stores",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q2174",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Different disappearance rates after interruption of two SSRIs",
+  "concept": "Explain different short-interruption effects of paroxetine and fluoxetine using persistence of the parent drug and pharmacologically active norfluoxetine",
+  "asks": "pharmacokinetic mechanism"
+ },
+ {
+  "id": "q2175",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sensitivity of older skeletal muscle to dietary protein",
+  "concept": "Interpret relative protein dose required for a given fed-state synthesis rate separately from maximal measured response",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2176",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Freshwater cercarial dermatitis",
+  "concept": "Use the distribution and timing of an aquatic papular eruption to distinguish freshwater cercarial dermatitis from seabather eruption and bacterial folliculitis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2177",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Foreign-body response following epidermoid cyst rupture",
+  "concept": "Combine the cellular pattern in a dermal micrograph with a separate squamous-lined cyst to infer the displaced material",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2178",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Longitudinal radioulnar dissociation after a radial head fracture",
+  "concept": "Locate interosseous membrane disruption from proximal radial migration and distal radioulnar instability accompanying a radial head fracture",
+  "asks": "localization"
+ },
+ {
+  "id": "q2179",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apical-radial pulse deficit in atrial fibrillation",
+  "concept": "Explain selective loss of the peripheral pulse after the shortest ventricular filling intervals despite a recorded QRS and apical contraction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2180",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Posterior esophageal compression by an aberrant right subclavian artery",
+  "concept": "Trace an anomalous terminal vessel from a left aortic arch across the posterior mediastinum in a patient with progressive solid-food dysphagia",
+  "asks": "localization"
+ },
+ {
+  "id": "q2181",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Second-degree sinoatrial exit block",
+  "concept": "Use the integral timing of missing whole cardiac cycles with constant conducted PR intervals to infer intermittent failure of sinus impulse exit",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2182",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary chloride depletion in formula-fed infants",
+  "concept": "Localize chloride depletion to inadequate intake using formula-lot clustering, renal chloride conservation, and absent gastrointestinal or sweat loss",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2183",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inspiratory lower-rib retraction in hyperinflated obstructive disease",
+  "concept": "Explain inspiratory lower-rib retraction from reduced diaphragm–chest wall apposition, differentiating paralysis and a floating rib segment",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2184",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tracheobronchomalacia with expiratory collapse of central airway cartilage",
+  "concept": "Differentiate anterolateral collapse of central airway support from isolated posterior membrane invagination and laryngeal obstruction",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2185",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Permeability pulmonary edema",
+  "concept": "Use edema-fluid protein relative to plasma and the pulmonary filling pressure to identify barrier injury as the predominant mechanism",
+  "asks": "interpret paired samples"
+ },
+ {
+  "id": "q2186",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Polar renal scarring in reflux nephropathy",
+  "concept": "Relate recurrent ascending urinary infection and polar cortical scars to retrograde entry of urine through susceptible renal papillae",
+  "asks": "mechanism of localized scars"
+ },
+ {
+  "id": "q2187",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Malignant pseudoachalasia from cardia infiltration",
+  "concept": "Recognize malignant infiltration masquerading as a primary motility disorder when a superficial biopsy is unrevealing",
+  "asks": "most likely underlying diagnosis"
+ },
+ {
+  "id": "q2188",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric acid hypersecretion and intraluminal fat maldigestion",
+  "concept": "Connect acidic duodenal contents to loss of intraluminal lipase activity despite preserved enzyme delivery",
+  "asks": "mechanism of impaired nutrient digestion"
+ },
+ {
+  "id": "q2189",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Food protein-induced allergic proctocolitis",
+  "concept": "Infer a localized non-IgE-mediated inflammatory response to dietary protein in a thriving infant with reproducible hematochezia",
+  "asks": "mechanism of bleeding"
+ },
+ {
+  "id": "q2190",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pregnancy-associated lymphocytic hypophysitis",
+  "concept": "Distinguish a symmetric inflammatory pituitary lesion after delivery from pituitary infarction or a focal adenoma",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q2191",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal response to twin-to-twin transfusion",
+  "concept": "Read progressive fluid discordance on serial imaging and infer corresponding fetal urine production in a monochorionic diamniotic pair",
+  "asks": "predict fetal physiological responses"
+ },
+ {
+  "id": "q2192",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovarian dysgerminoma",
+  "concept": "Infer germ-cell lineage from ovarian tumor morphology, age and tumor-marker profile",
+  "asks": "cell lineage"
+ },
+ {
+  "id": "q2193",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accessory axillary mammary tissue during lactation",
+  "concept": "Trace hormonally responsive milk-secreting axillary tissue separate from the pectoral breast to its embryonic origin",
+  "asks": "embryologic process"
+ },
+ {
+  "id": "q2194",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Triphasic water balance after pituitary stalk injury",
+  "concept": "Infer transient unregulated discharge of stored vasopressin during the antidiuretic phase of a postsurgical triphasic course",
+  "asks": "mechanism of middle-phase hyponatremia"
+ },
+ {
+  "id": "q2195",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "CYP24A1 loss and infantile hypercalcemia",
+  "concept": "Use the ratio of vitamin D catabolite to its substrate to localize impaired vitamin D inactivation",
+  "asks": "defective metabolic step"
+ },
+ {
+  "id": "q2196",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Strictly ketogenic versus glucogenic amino acids",
+  "concept": "Identify why leucine carbon cannot supply net glucose relative to alanine after depletion of glycogen",
+  "asks": "metabolic carbon balance"
+ },
+ {
+  "id": "q2197",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Subacute sclerosing panencephalitis",
+  "concept": "Identify a delayed progressive neurologic complication using the childhood disease history, evolution and periodic EEG findings",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q2198",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Purine nucleoside phosphorylase deficiency",
+  "concept": "Read the residual activity of the abnormal purine reaction and infer the nucleotide that accumulates in developing T cells",
+  "asks": "residual activity and intracellular consequence"
+ },
+ {
+  "id": "q2199",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paradoxical tuberculosis immune reconstitution inflammatory syndrome",
+  "concept": "Explain worsening inflammatory findings at a known disease site despite microbiological response after recovery of cellular immunity",
+  "asks": "mechanism of paradoxical deterioration"
+ },
+ {
+  "id": "q2200",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Delayed entry and event-time risk set",
+  "concept": "Use a survival diagram with staggered entry to compute the conditional event fraction at a given disease duration",
+  "asks": "interpret a survival figure"
+ },
+ {
+  "id": "q2201",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Within-person covariance and precision of paired mean change",
+  "concept": "Use covariance of repeated measurements to calculate the standard error of within-person differences rather than treating paired observations as independent",
+  "asks": "estimate sampling precision"
+ },
+ {
+  "id": "q2202",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discriminatory request to replace a treating clinician",
+  "concept": "Address a race-based refusal directly while distinguishing clinical concerns from prejudice and supporting a respectful care environment",
+  "asks": "best attending response"
+ },
+ {
+  "id": "q2203",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing relief of breathlessness when ventilatory support ends",
+  "concept": "Explain how ongoing assessment and proportionate symptom care distinguish a comfort plan from an attempt to hasten death",
+  "asks": "best response to the daughter"
+ },
+ {
+  "id": "q2204",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Distinguishing a support person from a trained examination chaperone",
+  "concept": "Honor requests for both a personal support person and a trained chaperone and clarify their different roles before an intimate examination",
+  "asks": "best clinician response"
  }
 ]

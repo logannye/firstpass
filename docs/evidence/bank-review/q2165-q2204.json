@@ -1,0 +1,258 @@
+{
+  "range": [
+    2165,
+    2204
+  ],
+  "reviewedRevision": "6baafb2d84ff2103ec5a70e81131185f7bc2e5c3",
+  "reviewedAt": "2026-11-18T18:02:30Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "635bba4d179bbc4afb2a23dafa05c1268edd11f10b11d3a91d2a264972d0144f",
+  "sourceChecks": {
+    "total": 242,
+    "printedFirstAidPage": 123,
+    "caseOrSupplementalSource": 119
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 56,
+    "quartiles": [
+      77,
+      92,
+      118
+    ],
+    "maximum": 159,
+    "optionMedian": 5.0,
+    "choices": {
+      "5": 30,
+      "4": 4,
+      "6": 6
+    },
+    "figures": 7,
+    "tables": 4,
+    "labs": 1,
+    "competencies": {
+      "patient-care-diagnosis": 9,
+      "medical-knowledge": 26,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q2165",
+      "selected": "E",
+      "reason": "Mature villous B cells, bright IgM, slow lymphocytosis, marked splenomegaly without significant nodes, and marginal expansion surrounding white pulp follicles identify splenic marginal zone lymphoma."
+    },
+    {
+      "id": "q2166",
+      "selected": "B",
+      "reason": "Lymphatic drainage rich in chylomicrons and viable naive T cells is leaving the body, interrupting return of recirculating lymphocytes via the central lymphatic system to the veins."
+    },
+    {
+      "id": "q2167",
+      "selected": "D",
+      "reason": "Preserved IL-2 production and receptor expression but failure of an intracellular kinase to drive protein synthesis and cell-cycle entry localize the defect to mTOR signaling inhibited by sirolimus."
+    },
+    {
+      "id": "q2168",
+      "selected": "D",
+      "reason": "Accumulation just upstream of fructose-1,6-bisphosphate identifies PFK-1 deficiency. The muscle isoenzyme contributes to erythrocyte PFK activity, accounting for exertional intolerance and hemolysis together."
+    },
+    {
+      "id": "q2169",
+      "selected": "F",
+      "reason": "Initial alternative-pathway convertase assembly works. Properdin stabilizes the assembled C3bBb complex, which fits the rescued persistence without a change in assembly rate."
+    },
+    {
+      "id": "q2170",
+      "selected": "B",
+      "reason": "The plotted masked bone thresholds of 10, 25 and 10 dB give a 15-dB excess at 2000 Hz. Stapes mobilization can restore the ossicles’ inertial contribution to bone conduction."
+    },
+    {
+      "id": "q2171",
+      "selected": "B",
+      "reason": "Severe unilateral orbital pain lasting 45–75 minutes with ipsilateral lacrimation/ptosis and restlessness recurs in seasonal bouts. The duration exceeds that typical for paroxysmal hemicrania."
+    },
+    {
+      "id": "q2172",
+      "selected": "B",
+      "reason": "Tap counts fall from 42 to 17 near hour 4, then rise to 43 at hour 5 after the second dose. Loss of presynaptic striatal dopamine buffering can shorten the motor response window."
+    },
+    {
+      "id": "q2173",
+      "selected": "E",
+      "reason": "The urge to move her legs begins at rest, improves with walking, and preferentially occurs in the evening despite longer periods of sitting in the morning. This pattern identifies restless legs syndrome. A ferritin of 9 ng/mL indicates depleted iron stores despite a normal hemoglobin and supports the diagnosis."
+    },
+    {
+      "id": "q2174",
+      "selected": "C",
+      "reason": "Long-lived norfluoxetine remains active after a brief interruption; paroxetine declines faster and commonly produces earlier discontinuation symptoms."
+    },
+    {
+      "id": "q2175",
+      "selected": "B",
+      "reason": "Both synthesis curves level out around 0.08%/hour, at approximately 0.45 g/kg for the older group versus 0.25 g/kg for the younger group."
+    },
+    {
+      "id": "q2176",
+      "selected": "A",
+      "reason": "Intense pruritic papules on exposed freshwater-wading skin after exposure near waterfowl, sparing the swimsuit, fit cercarial dermatitis."
+    },
+    {
+      "id": "q2177",
+      "selected": "B",
+      "reason": "Multinucleated giant cells in the field indicate a foreign-body response. A ruptured granular-layer squamous-lined cyst spills keratin into surrounding dermis."
+    },
+    {
+      "id": "q2178",
+      "selected": "B",
+      "reason": "A radial-head fracture, proximal radial migration and distal radioulnar instability implicate the central interosseous membrane in an Essex-Lopresti injury."
+    },
+    {
+      "id": "q2179",
+      "selected": "B",
+      "reason": "The shortest diastoles allow inadequate ventricular filling, lowering end-diastolic volume and stroke volume enough to generate an impalpable radial pulse."
+    },
+    {
+      "id": "q2180",
+      "selected": "E",
+      "reason": "A last branch from a left arch that reaches the opposite arm behind the esophagus is an aberrant right subclavian artery."
+    },
+    {
+      "id": "q2181",
+      "selected": "B",
+      "reason": "Repeated absent entire P-QRS cycles lasting exact multiples of the basic P-P interval favor intermittent sinoatrial exit block."
+    },
+    {
+      "id": "q2182",
+      "selected": "A",
+      "reason": "Low urinary chloride in a hypokalemic hypochloremic alkalosis indicates renal chloride conservation. Formula-lot clustering without GI loss implicates inadequate dietary chloride."
+    },
+    {
+      "id": "q2183",
+      "selected": "D",
+      "reason": "Hyperinflation flattens an actively contracting diaphragm and decreases its zone of apposition, allowing the lateral lower ribs to move inward on inspiration."
+    },
+    {
+      "id": "q2184",
+      "selected": "E",
+      "reason": "Collapse of the anterolateral central airways on expiration, sparing the posterior membrane and resolving with inspiration or positive pressure, localizes the defect to cartilaginous support."
+    },
+    {
+      "id": "q2185",
+      "selected": "C",
+      "reason": "A distal edema-fluid/plasma protein ratio of 4.8/6.0 = 0.80 with occlusion pressure 11 mm Hg after aspiration indicates protein-rich permeability edema."
+    },
+    {
+      "id": "q2186",
+      "selected": "C",
+      "reason": "Upper and lower polar scars over calyceal deformity in vesicoureteral reflux reflect intrarenal reflux through susceptible compound papillary ducts."
+    },
+    {
+      "id": "q2187",
+      "selected": "A",
+      "reason": "Rapid-onset dysphagia and weight loss, resistance at the junction, asymmetric cardia thickening and nodes despite normal mucosal sampling indicate malignant pseudoachalasia."
+    },
+    {
+      "id": "q2188",
+      "selected": "D",
+      "reason": "Normal lipase delivery, depressed activity at native low duodenal pH and restoration of triglyceride hydrolysis with acid suppression indicate luminal lipase inactivation."
+    },
+    {
+      "id": "q2189",
+      "selected": "C",
+      "reason": "A thriving infant with distal bleeding that follows cow's-milk protein exposure and clears with hydrolysis has food protein-induced allergic proctocolitis."
+    },
+    {
+      "id": "q2190",
+      "selected": "C",
+      "reason": "Peripartum anterior pituitary deficits, chiasmal compression and diffuse symmetric enhancing enlargement with a thick midline stalk favor lymphocytic hypophysitis."
+    },
+    {
+      "id": "q2191",
+      "selected": "B",
+      "reason": "At week 20 sac A has a 1-cm pocket and sac B a 10-cm pocket. The A donor makes less urine with reduced renal perfusion, while the B recipient makes more with volume expansion."
+    },
+    {
+      "id": "q2192",
+      "selected": "D",
+      "reason": "A young patient with an LDH-producing ovarian mass composed of large clear cells and lymphocyte-rich septa has dysgerminoma, from primordial germ cells."
+    },
+    {
+      "id": "q2193",
+      "selected": "C",
+      "reason": "Axillary lactating tissue draining through its own pore and separated by fat from the breast is ectopic mammary tissue from incomplete regression of the milk line."
+    },
+    {
+      "id": "q2194",
+      "selected": "E",
+      "reason": "The water-retaining middle stage of the triphasic response after stalk injury reflects release of preformed vasopressin from damaged axons before depletion."
+    },
+    {
+      "id": "q2195",
+      "selected": "C",
+      "reason": "Hypercalcemia with suppressed PTH, high calcitriol and a nearly absent specific 24-hydroxylation product despite normal substrate indicates impaired vitamin D catabolism."
+    },
+    {
+      "id": "q2196",
+      "selected": "D",
+      "reason": "Alanine yields pyruvate, whereas ketogenic leucine forms acetyl-CoA and acetoacetate without net contribution to gluconeogenic intermediates in humans."
+    },
+    {
+      "id": "q2197",
+      "selected": "F",
+      "reason": "Prior childhood measles followed years later by progressive cognitive decline, myoclonus, periodic EEG complexes and antiviral CSF antibodies fits subacute sclerosing panencephalitis."
+    },
+    {
+      "id": "q2198",
+      "selected": "B",
+      "reason": "The figure shows deoxyguanosine-to-guanine activity at 3% of the reference, with adenosine deamination and hypoxanthine oxidation nearly normal. Deficient purine nucleoside phosphorylase permits deoxyguanosine to build up and be phosphorylated to dGTP, affecting T cells. The required residual activity is 3%, not the fraction lost."
+    },
+    {
+      "id": "q2199",
+      "selected": "D",
+      "reason": "Improved infection followed by inflammatory enlargement during virologic suppression and CD4 recovery is paradoxical TB-associated immune reconstitution inflammatory syndrome."
+    },
+    {
+      "id": "q2200",
+      "selected": "C",
+      "reason": "A, B, C and F are under observation just before month 4. E was censored, D has not entered and B is the only recurrence, giving 1/4 = 0.25."
+    },
+    {
+      "id": "q2201",
+      "selected": "B",
+      "reason": "The variance of a paired difference is 100 + 100 − 2×0.82×100 = 36 s². Dividing the SD of 6 s by √36 gives a standard error of 1 s."
+    },
+    {
+      "id": "q2202",
+      "selected": "C",
+      "reason": "Set a non-discrimination boundary, invite genuine clinical concerns and continue clinically indicated care without making the targeted resident resolve the request."
+    },
+    {
+      "id": "q2203",
+      "selected": "D",
+      "reason": "Respect withdrawal chosen by the capable patient, anticipate and monitor dyspnea and titrate treatment to relieve distress while continuing bedside involvement."
+    },
+    {
+      "id": "q2204",
+      "selected": "D",
+      "reason": "The patient can have both her chosen support person and an available trained chaperone. Explain the roles and confirm consent before the examination."
+    }
+  ]
+}
