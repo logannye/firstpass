@@ -480,6 +480,46 @@ test('a repeat is taken to stay inside a published range, but not to reach the t
   }
 });
 
+test('equivalent fresh choices leave both this block and the following block inside the task ranges', () => {
+  const exact = (pct) => ({ min: pct, max: pct });
+  const spec = {
+    systems: { a: exact(50), b: exact(25), c: exact(25) },
+    competencies: { diagnosis: exact(50), knowledge: exact(50) },
+  };
+  const bank = [], previous = [];
+  function add(system, competency, seen = false) {
+    const id = system + '-' + bank.length;
+    bank.push({ id, system, competency });
+    if (seen) previous.push(id);
+  }
+  add('a', 'diagnosis', true);
+  add('a', 'knowledge', true);
+  add('b', 'diagnosis', true);
+  add('c', 'knowledge', true);
+
+  // Each block needs two seats from A and one each from B and C. A has
+  // exactly four fresh items for those two blocks, three of them diagnosis.
+  // Across both blocks, the four diagnosis seats must therefore come from
+  // A (three) and C (at least one, since C has only one fresh knowledge item).
+  // Taking B's diagnosis item early would force a repeat in the second block.
+  for (const [system, diagnosis, knowledge] of [['a', 3, 1], ['b', 1, 2], ['c', 2, 1]]) {
+    for (let i = 0; i < diagnosis; i++) add(system, 'diagnosis');
+    for (let i = 0; i < knowledge; i++) add(system, 'knowledge');
+  }
+
+  for (let seed = 1; seed <= 40; seed++) {
+    const history = [previous], rng = blockplan.seededRng(seed);
+    for (let index = 0; index < 2; index++) {
+      const block = blockplan.planStudyBlock(bank, history, 4, spec, rng);
+      assert.deepEqual(countBy(block, 'system'), { a: 2, b: 1, c: 1 });
+      assert.deepEqual(countBy(block, 'competency'), { diagnosis: 2, knowledge: 2 });
+      const seen = new Set(history.flat());
+      assert.ok(block.every((q) => !seen.has(q.id)), `seed ${seed}, block ${index + 1}`);
+      history.push(block.map((q) => q.id));
+    }
+  }
+});
+
 // --- no favoured question ----------------------------------------------------
 
 // The defect this replaces: the swap step took the first suitable question in

@@ -307,6 +307,10 @@
   //    block sometimes has no swap that would help. With no steering the
   //    running totals strayed by up to 13 questions.
   //
+  //    If history predicts a conflict between freshness and a task range in
+  //    the next block of this size, exchange pairs of equally fresh choices
+  //    across two systems without worsening the current block's scores.
+  //
   // 4. ARRANGE, as before.
   //
   // Every score is a whole number, so "equally the best" is exact.
@@ -483,6 +487,107 @@
     return chosen;
   }
 
+  // Choose between equally good current blocks when one leaves the next
+  // block of the same size unable to fill its task ranges with fresh items.
+  function reserveNextBlock(chosen, pools, nextSeats, ctx, rng) {
+    var chosenIds = Object.create(null);
+    chosen.forEach(function (q) { chosenIds[q.id] = true; });
+    var systems = Object.keys(nextSeats), remaining = {}, freshCount = {}, bankCount = {};
+    systems.forEach(function (k) {
+      var pool = pools[k] || [];
+      remaining[k] = pool.filter(function (q) { return !chosenIds[q.id] && !ctx.cost(q); });
+      freshCount[k] = countBy(remaining[k], "competency");
+      bankCount[k] = countBy(pool, "competency");
+    });
+
+    function nextRangeMiss() {
+      var miss = 0;
+      ctx.taskKeys.forEach(function (task) {
+        var window = ctx.taskBounds[task];
+        if (!window) return;
+        var minCount = 0, maxCount = 0;
+        systems.forEach(function (k) {
+          var fresh = remaining[k].length, seen = (pools[k] || []).length - fresh;
+          var freshTask = freshCount[k][task] || 0, seenTask = (bankCount[k][task] || 0) - freshTask;
+          var freshSeats = Math.min(nextSeats[k], fresh), repeatSeats = nextSeats[k] - freshSeats;
+          // Each group must fill its seats. Even avoiding this task cannot
+          // take more than the group's supply of items from other tasks.
+          minCount += Math.max(0, freshSeats - (fresh - freshTask)) + Math.max(0, repeatSeats - (seen - seenTask));
+          maxCount += Math.min(freshSeats, freshTask) + Math.min(repeatSeats, seenTask);
+        });
+        miss += Math.max(0, minCount - window.hi) + Math.max(0, window.lo - maxCount);
+      });
+      return miss;
+    }
+    var shortfall = nextRangeMiss();
+    if (!shortfall) return;
+
+    var touched = {};
+    function adjustDisciplines(q, delta) {
+      ctx.disciplinesOf(q).forEach(function (d) { touched[d] = (touched[d] || 0) + delta; });
+    }
+    chosen.forEach(function (q) { adjustDisciplines(q, 1); });
+
+    function replaceFresh(system, from, to) {
+      freshCount[system][from] -= 1;
+      freshCount[system][to] = (freshCount[system][to] || 0) + 1;
+    }
+
+    // Exchange tasks across two systems: both system quotas and all current
+    // task counts stay exact. Only consider questions the student hasn't seen.
+    while (shortfall) {
+      var best = null, least = shortfall, ties = 0;
+      var before = ctx.disciplineKeys.map(function (d) { return ctx.runMiss(d, touched[d] || 0); });
+      for (var i = 0; i < chosen.length; i++) {
+        var left = chosen[i], leftTask = left.competency;
+        if (ctx.cost(left)) continue;
+        for (var j = i + 1; j < chosen.length; j++) {
+          var right = chosen[j], rightTask = right.competency;
+          if (left.system === right.system || leftTask === rightTask || ctx.cost(right)) continue;
+          if (!freshCount[left.system][rightTask] || !freshCount[right.system][leftTask]) continue;
+          replaceFresh(left.system, rightTask, leftTask);
+          replaceFresh(right.system, leftTask, rightTask);
+          var trial = nextRangeMiss();
+          replaceFresh(left.system, leftTask, rightTask);
+          replaceFresh(right.system, rightTask, leftTask);
+          if (trial >= shortfall || trial > least) continue;
+
+          adjustDisciplines(left, -1);
+          adjustDisciplines(right, -1);
+          remaining[left.system].forEach(function (newLeft, leftSlot) {
+            if (newLeft.competency !== rightTask) return;
+            adjustDisciplines(newLeft, 1);
+            remaining[right.system].forEach(function (newRight, rightSlot) {
+              if (newRight.competency !== leftTask) return;
+              adjustDisciplines(newRight, 1);
+              var preserves = ctx.disciplineKeys.every(function (d, index) {
+                return ctx.runMiss(d, touched[d] || 0) <= before[index];
+              });
+              adjustDisciplines(newRight, -1);
+              if (!preserves) return;
+              if (trial < least) { least = trial; ties = 0; }
+              ties++;
+              if (ties === 1 || rng() < 1 / ties) best = [[i, leftSlot], [j, rightSlot]];
+            });
+            adjustDisciplines(newLeft, -1);
+          });
+          adjustDisciplines(left, 1);
+          adjustDisciplines(right, 1);
+        }
+      }
+      if (!best) return;
+      best.forEach(function (swap) {
+        var out = chosen[swap[0]], pool = remaining[out.system], replacement = pool[swap[1]];
+        replaceFresh(out.system, replacement.competency, out.competency);
+        adjustDisciplines(out, -1);
+        adjustDisciplines(replacement, 1);
+        chosen[swap[0]] = replacement;
+        pool[swap[1]] = out;
+      });
+      shortfall = least;
+    }
+  }
+
   // A study block for one student.
   //
   //   bank     every live item ({ id, system, competency, disciplines, ... })
@@ -601,7 +706,8 @@
 
     var runTotal = servedTotal + n;
 
-    improveBlock(chosen, pools, {
+    var ctx = {
+      taskBounds: taskBounds,
       cost: cost,
       disciplinesOf: disciplinesOf,
       taskKeys: tasks.keys,
@@ -620,7 +726,13 @@
         return Math.max(0, disciplines[d].min * runTotal - DISCIPLINE_SLACK - have) +
                Math.max(0, have - disciplines[d].max * runTotal - DISCIPLINE_SLACK);
       }
-    }, rng);
+    };
+    improveBlock(chosen, pools, ctx, rng);
+    if (servedTotal && bank.length - Object.keys(lastGiven).length > n) {
+      var servedAfter = {};
+      Object.keys(seats).forEach(function (k) { servedAfter[k] = (servedSystems[k] || 0) + seats[k]; });
+      reserveNextBlock(chosen, pools, dealStudySeats(spec.systems, n, servedAfter, capacity), ctx, rng);
+    }
 
     return arrange(chosen, rng);
   }

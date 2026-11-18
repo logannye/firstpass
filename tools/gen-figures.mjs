@@ -4394,6 +4394,89 @@ function trioMarkerDisplay1244() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="465" height="228" viewBox="0 0 465 228" role="img" aria-label="Mother and child share both distinct alleles at each of three markers. Father: 109/113, 146/150, 172/176. Mother and child: 101/105, 134/142, 162/168."><rect width="465" height="228" fill="white"/><g fill="#293e4d" font-family="Arial,sans-serif" font-size="14"><text x="232" y="28" text-anchor="middle" font-size="17" font-weight="bold">Alleles at markers in one autosomal region</text>' + ['Person', 'Marker 1', 'Marker 2', 'Marker 3'].map((s, k) => '<text x="' + [23, 171, 274, 377][k] + '" y="65" text-anchor="' + (k ? 'middle' : 'start') + '" font-weight="bold">' + s + '</text>').join('') + '<path d="M14 77h435M14 179h435" stroke="#81939c"/>' + grid + '<text x="23" y="206" font-size="12">Numbers indicate allele lengths in base pairs.</text></g></svg>';
 }
 
+function marrowContent1284() {
+  const b = [text(226, 19, 'DNA per intact cell', {
+      size: 15,
+      bold: true
+    })],
+    x = k => 75 + k * 66,
+    y = v => 185 - v * 119;
+  b.push(line(55, 48, 55, 185), line(55, 185, 390, 185), text(12, 113, 'Fraction of cells', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const v of [0, .25, .50, .75, 1]) b.push(line(51, y(v), 55, y(v)), text(46, y(v) + 4, String(v), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (let k = 0; k < 5; k++) {
+    const ref = [1, 0, 0, 0, 0][k],
+      prec = [.02, .07, .25, .45, .21][k];
+    b.push(rect(x(k), y(ref), 13, 119 * ref, {
+      fill: '#555',
+      w: .7
+    }), rect(x(k) + 15, y(prec), 13, 119 * prec, {
+      fill: '#fff',
+      w: 1
+    }), text(x(k) + 14, 204, String(2 ** (k + 1)) + 'N', {
+      size: 12
+    }));
+  }
+  b.push(rect(71, 222, 12, 12, {
+    fill: '#555',
+    w: .7
+  }), text(90, 232, 'Neutrophils', {
+    size: 12,
+    anchor: 'start'
+  }), rect(226, 222, 12, 12, {
+    fill: '#fff',
+    w: 1
+  }), text(245, 232, 'Precursors', {
+    size: 12,
+    anchor: 'start'
+  }));
+  return doc(425, 250, b);
+}
+function horizontalGaze1284() {
+  const b = [text(241, 20, 'Horizontal eye position', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 139 + 43 * t;
+  for (const [i, title] of ['Target', 'Left eye', 'Right eye'].entries()) {
+    const yy = 68 + i * 67,
+      pts = [[0, 0], [1, 0], [1.05, 1], [2.6, 1], [2.65, 0], [3.5, 0], [3.55, -1], [5.15, -1], [5.2, 0], [6.2, 0]];
+    const linepts = pts.map(([t, v]) => [x(t + (i && t > 0 ? .13 : 0)), yy - 18 * (i && v < 0 ? 0 : v)]);
+    b.push(text(74, yy + 4, title, {
+      anchor: 'end',
+      size: 12
+    }), text(124, yy - 15, 'R', {
+      size: 10
+    }), text(124, yy + 21, 'L', {
+      size: 10
+    }), line(x(0), yy, x(6.4), yy, {
+      w: .7,
+      stroke: '#aaa',
+      dash: '2 3'
+    }), path(linepts, {
+      w: 2
+    }));
+  }
+  b.push(line(x(0), 237, x(6.4), 237), text(274, 258, 'Time →', {
+    size: 12
+  }));
+  return doc(440, 274, b);
+}
+
+function enzymeActivity1284() {
+  const rows = [['Normal + normal', 100], ['Normal + empty', 51], ['Normal + variant', 13], ['Variant + empty', 2]];
+  const bars = rows.map(([s, v], i) => {
+    const y = 66 + i * 38;
+    return '<text x="126" y="' + (y + 13) + '" text-anchor="end">' + s + '</text><rect x="136" y="' + y + '" width="' + 2.25 * v + '" height="19" fill="#4e7488"/><text x="' + (143 + 2.25 * v) + '" y="' + (y + 14) + '">' + v + '</text>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="430" height="257" viewBox="0 0 430 257" role="img" aria-label="Activities as percent of normal: normal/normal 100, normal/empty 51, normal/variant 13, variant/empty 2."><rect width="430" height="257" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#263e4a"><text x="215" y="26" text-anchor="middle" font-size="16" font-weight="bold">Enzyme activity by expressed copies</text><path d="M136 53v147" stroke="#6c808a"/>' + bars + '<text x="215" y="233" text-anchor="middle">Activity (% of normal + normal)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -4565,6 +4648,9 @@ export const FIGURES = {
   'q1221-ejection-velocity.svg': jetVelocity1244,
   'q1225-flow-diary.svg': workdayPeakFlow1244,
   'q1238-family-markers.svg': trioMarkerDisplay1244,
+  'q1247-cellular-content.svg': marrowContent1284,
+  'q1253-gaze-recordings.svg': horizontalGaze1284,
+  'q1279-expression-results.svg': enzymeActivity1284,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

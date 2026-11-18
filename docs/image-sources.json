@@ -745,6 +745,54 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1256-superficial-nodule.jpg",
+      "sha256": "4a3988489d38611edc56dc26947bd536c0ba3239d4373690e17f489fb46107f7",
+      "bytes": 293834,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of pilomatricoma, high magnification.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pilomatricoma,_high_magnification.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1265-deep-section.jpg",
+      "sha256": "aac69671b94e663f82909db846eebf4b94c5a26810c3ecf647fffce52614e9a7",
+      "bytes": 253973,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of urothelial carcinoma invading the detrusor muscle.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_urothelial_carcinoma_invading_the_detrusor_muscle.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1268-polyp-field.jpg",
+      "sha256": "a939e4bbb9c9d3a2360df41b54e99d425cb20e2b3508abebc1cb52d76bc76d9e",
+      "bytes": 158510,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of high-grade dysplasia in tubulovillous adenoma, annotated.png",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_high-grade_dysplasia_in_tubulovillous_adenoma,_annotated.png",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
