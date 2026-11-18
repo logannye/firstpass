@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="539" height="213" viewBox="0 0 539 213" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="539" height="213" fill="#fff"/>
+<text x="274" y="22" text-anchor="middle" font-size="15" font-weight="bold">Ordinary venous drainage of two mapped myocardial regions</text>
+<rect x="18" y="57" width="142" height="42" fill="#eee" stroke="#777" stroke-width="1.5"/>
+<text x="89" y="74" text-anchor="middle" font-weight="bold">Region A</text>
+<text x="89" y="90" text-anchor="middle">Left ventricular wall</text>
+<rect x="18" y="143" width="142" height="42" fill="#eee" stroke="#777" stroke-width="1.5"/>
+<text x="89" y="160" text-anchor="middle" font-weight="bold">Region B</text>
+<text x="89" y="176" text-anchor="middle">Anterior RV wall</text>
+<rect x="220" y="57" width="125" height="42" fill="#fff" stroke="#777" stroke-width="1.5"/>
+<text x="282.5" y="82" text-anchor="middle" font-weight="bold">Coronary sinus</text>
+<rect x="410" y="99" width="103" height="50" fill="#eee" stroke="#777" stroke-width="1.5"/>
+<text x="461.5" y="128" text-anchor="middle" font-weight="bold">Right atrium</text>
+<path d="M160 78L219 78" fill="none" stroke="#000" stroke-width="1.7" stroke-linejoin="round"/>
+<line x1="219" y1="78" x2="212" y2="81.8" stroke="#000" stroke-width="1.5"/>
+<line x1="219" y1="78" x2="212" y2="74.2" stroke="#000" stroke-width="1.5"/>
+<path d="M345 78L410 110" fill="none" stroke="#000" stroke-width="1.7" stroke-linejoin="round"/>
+<line x1="410" y1="110" x2="402" y2="110.3" stroke="#000" stroke-width="1.5"/>
+<line x1="410" y1="110" x2="405.4" y2="103.5" stroke="#000" stroke-width="1.5"/>
+<path d="M160 164L410 136" fill="none" stroke="#000" stroke-width="1.7" stroke-linejoin="round"/>
+<line x1="410" y1="136" x2="403.4" y2="140.6" stroke="#000" stroke-width="1.5"/>
+<line x1="410" y1="136" x2="402.6" y2="133" stroke="#000" stroke-width="1.5"/>
+<text x="283" y="196" text-anchor="middle">Arrows indicate the direction of venous return.</text>
+</svg>

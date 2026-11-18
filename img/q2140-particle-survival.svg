@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="247" viewBox="0 0 420 247" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="420" height="247" fill="#fff"/>
+<text x="219" y="21" text-anchor="middle" font-size="16" font-weight="bold">Disappearance of labeled LDL apoB</text>
+<line x1="75" y1="195" x2="376.5" y2="195" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="199" text-anchor="end">0</text>
+<line x1="75" y1="161" x2="376.5" y2="161" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="165" text-anchor="end">25</text>
+<line x1="75" y1="127" x2="376.5" y2="127" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="131" text-anchor="end">50</text>
+<line x1="75" y1="93" x2="376.5" y2="93" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="97" text-anchor="end">75</text>
+<line x1="75" y1="59" x2="376.5" y2="59" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="63" text-anchor="end">100</text>
+<line x1="75" y1="195" x2="75" y2="52.2" stroke="#000" stroke-width="1.5"/>
+<line x1="75" y1="195" x2="376.5" y2="195" stroke="#000" stroke-width="1.5"/>
+<text x="18" y="126" text-anchor="middle" font-size="12" transform="rotate(-90 18 126)">Initial tracer remaining (%)</text>
+<text x="75" y="213" text-anchor="middle">0</text>
+<text x="165" y="213" text-anchor="middle">1</text>
+<text x="255" y="213" text-anchor="middle">2</text>
+<text x="345" y="213" text-anchor="middle">3</text>
+<text x="220" y="235" text-anchor="middle">Time (days)</text>
+<path d="M75 59L84 62.5L93 65.9L102 69.2L111 72.4L120 75.6L129 78.6L138 81.6L147 84.5L156 87.4L165 90.1L174 92.8L183 95.5L192 98L201 100.5L210 102.9L219 105.3L228 107.6L237 109.8L246 112L255 114.1L264 116.2L273 118.2L282 120.2L291 122.1L300 124L309 125.8L318 127.6L327 129.3L336 131L345 132.7" fill="none" stroke="#000" stroke-width="2.3" stroke-linejoin="round"/>
+<line x1="243" y1="32" x2="267" y2="32" stroke="#000" stroke-width="2.3"/>
+<text x="271" y="36" text-anchor="start" font-size="12">Saturated fat</text>
+<path d="M75 59L84 63.9L93 68.7L102 73.3L111 77.7L120 82L129 86.1L138 90L147 93.8L156 97.5L165 101.1L174 104.5L183 107.8L192 110.9L201 114L210 116.9L219 119.8L228 122.5L237 125.1L246 127.7L255 130.1L264 132.5L273 134.7L282 136.9L291 139L300 141.1L309 143L318 144.9L327 146.7L336 148.5L345 150.2" fill="none" stroke="#000" stroke-width="2.3" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="243" y1="44" x2="267" y2="44" stroke="#000" stroke-width="2.3" stroke-dasharray="6 4"/>
+<text x="271" y="48" text-anchor="start" font-size="12">Olive oil</text>
+</svg>

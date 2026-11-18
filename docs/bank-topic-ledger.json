@@ -16990,5 +16990,325 @@
   "diagnosis": "A clinician’s personal royalties from a proposed device",
   "concept": "Disclose a directly relevant financial interest and facilitate consideration of alternatives before consent",
   "asks": "best physician response"
+ },
+ {
+  "id": "q2125",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Frequency of dietary fermentable carbohydrate and enamel demineralization",
+  "concept": "Use plaque pH curves to determine which feeding pattern permits less recovery above a specified enamel threshold",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2126",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating a PNH clone after red-cell transfusion",
+  "concept": "Determine why granulocyte-based testing can reveal a larger deficient clone than erythrocyte-based testing after active hemolysis and transfusion",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2127",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Catheter-related bloodstream infection by differential time to positivity",
+  "concept": "Distinguish catheter-associated bloodstream infection from contamination or a noncatheter source using paired culture timing",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2128",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early response of reticulocyte hemoglobin to iron repletion",
+  "concept": "Distinguish improved iron delivery to newly produced erythrocytes from correction of hemoglobin content in older circulating cells",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2129",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of inhibitory self recognition by natural killer cells",
+  "concept": "Predict how selective removal and restoration of an inhibitory HLA class I ligand alters NK responses with unchanged activating signals",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2130",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Jugular foramen syndrome",
+  "concept": "Localize combined ipsilateral pharyngeal, laryngeal and shoulder weakness while distinguishing an intact adjacent hypoglossal nerve",
+  "asks": "localization"
+ },
+ {
+  "id": "q2131",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Segmental timing of auditory brainstem responses",
+  "concept": "Locate a side-specific delay to the I-to-III interval rather than the later III-to-V interval from paired evoked potentials",
+  "asks": "localization"
+ },
+ {
+  "id": "q2132",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Baroreflex contribution to bradycardia during intracranial hypertension",
+  "concept": "Identify the reflex limb responsible for slowing the heart after a pressor response when isolated arterial baroreceptor input is removed",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2133",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Separation anxiety disorder in a school-aged child",
+  "concept": "Identify developmentally excessive fear about loss of an attachment figure across separation settings rather than school-specific performance fears",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2134",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Binocular depth from interocular disparity",
+  "concept": "Identify the visual cue lost when interocular correspondence is removed from otherwise matched random-dot fields",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2135",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lumbar disc desiccation on T2-weighted MRI",
+  "concept": "Compare central signal in the lowest lumbar discs with higher discs to infer a change in the hydrated nuclear matrix",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2136",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Plantar wart caused by human papillomavirus",
+  "concept": "Distinguish HPV-associated plantar epidermal proliferation from pressure callus and corn using skin lines and focal thrombosed capillaries",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2137",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Morton interdigital neuroma",
+  "concept": "Localize activity-related third web-space pain radiating into adjacent toes to a common plantar digital nerve",
+  "asks": "localization"
+ },
+ {
+  "id": "q2138",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Defective osteoid formation in childhood scurvy",
+  "concept": "Distinguish deficient organic matrix formation from defective mineralization when dietary deficiency causes subperiosteal bleeding and a dense metaphyseal line",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2139",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional coronary venous return that bypasses the coronary sinus",
+  "concept": "Use a coronary venous drainage diagram to identify which ventricular region lacks a direct retrograde route from an isolated coronary sinus",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2140",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "LDL particle turnover after a change in dietary fat",
+  "concept": "Distinguish a change in fractional removal of LDL apoB from a change in production using a paired tracer disappearance curve",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2141",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic activation of bempedoic acid",
+  "concept": "Use selective restoration by an active CoA thioester to distinguish tissue-specific prodrug activation from differences in the target enzyme",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2142",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Orthodromic AV reentry using a concealed accessory pathway",
+  "concept": "Explain a narrow reentrant rhythm without resting preexcitation using direction-specific atrioventricular conduction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2143",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Polyuria during recovery from ischemic acute tubular injury",
+  "concept": "Reconcile improving filtration with high urine output and ongoing electrolyte loss after an oliguric tubular insult",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2144",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Obesity hypoventilation syndrome with persistent daytime hypercapnia",
+  "concept": "Distinguish sustained awake hypoventilation in obesity from sleep-only obstruction and other ventilatory disorders",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2145",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net water retention after isotonic saline during inappropriate antidiuresis",
+  "concept": "Infer the direction of serum sodium change when the infused electrolyte load leaves in a smaller volume of urine and total body water increases",
+  "asks": "fluid balance calculation"
+ },
+ {
+  "id": "q2146",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of proximal protein endocytosis in Dent disease",
+  "concept": "Connect predominance of small filtered proteins and preserved circulating albumin with defective proximal endocytic uptake in an X-linked stone-forming disorder",
+  "asks": "cellular mechanism"
+ },
+ {
+  "id": "q2147",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early donor bronchial ischemia after lung transplantation",
+  "concept": "Use focal donor-airway injury despite normal pulmonary arterial inflow to identify the interrupted systemic nutrient supply",
+  "asks": "vascular anatomy"
+ },
+ {
+  "id": "q2148",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gastric-type mucosal metaplasia in a chronically inflamed gallbladder",
+  "concept": "Distinguish acquired gastric-type mucous differentiation of gallbladder lining from intestinal-type change and invasive or lipid-laden lesions using an actual biopsy field",
+  "asks": "histopathologic diagnosis"
+ },
+ {
+  "id": "q2149",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early dumping and intraluminal water shift",
+  "concept": "Infer rapid loss of intravascular water from the timing of food exposure, hemoconcentration and maintained glucose after gastric surgery",
+  "asks": "fluid compartment physiology"
+ },
+ {
+  "id": "q2150",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arterial source of colonic diverticular hemorrhage",
+  "concept": "Trace a vessel exposed at the dome of a false colonic diverticulum to a penetrating branch of the marginal arterial supply",
+  "asks": "vascular anatomy"
+ },
+ {
+  "id": "q2151",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Communicating congenital hydrocele",
+  "concept": "Differentiate a fluid-only peritoneoscrotal communication from a herniated viscus, encysted cord collection and other scrotal masses",
+  "asks": "pediatric diagnosis"
+ },
+ {
+  "id": "q2152",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective follicle-stimulating hormone rise after seminiferous injury",
+  "concept": "Predict gonadotropin changes after acquired seminiferous epithelium damage with demonstrably preserved testicular androgen output and pituitary function",
+  "asks": "endocrine feedback"
+ },
+ {
+  "id": "q2153",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mesonephric remnant in the upper lateral vaginal wall",
+  "concept": "Trace a high anterolateral vaginal cyst and ipsilateral renal malformation to the embryologic duct that normally regresses in females",
+  "asks": "developmental anatomy"
+ },
+ {
+  "id": "q2154",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extrathyroidal action of propylthiouracil",
+  "concept": "Distinguish peripheral deiodination from the synthesis steps shared by thionamides using T3 production from labeled T4 in a tissue without thyroid follicles",
+  "asks": "experimental pharmacology"
+ },
+ {
+  "id": "q2155",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pramlintide and delivery of dietary carbohydrate",
+  "concept": "Localize a reduced early appearance of orally ingested glucose after pramlintide when intestinal delivery and peripheral disposal are separately controlled",
+  "asks": "postprandial drug effect"
+ },
+ {
+  "id": "q2156",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal wasting in primary systemic carnitine deficiency",
+  "concept": "Use a paired plot of plasma free carnitine and its fractional urinary excretion to recognize failed renal conservation despite a low circulating level",
+  "asks": "interpret nutrient handling"
+ },
+ {
+  "id": "q2157",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nocardiosis involving lung and brain",
+  "concept": "Diagnose a pulmonary and central nervous system infection in an immunosuppressed adult using imaging and clinical specimen morphology",
+  "asks": "most likely organism"
+ },
+ {
+  "id": "q2158",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Human inability to complete ascorbate synthesis",
+  "concept": "Localize the enzymatic basis of the human vitamin C requirement using labeled precursor and end-product rescue",
+  "asks": "nutrient biosynthesis"
+ },
+ {
+  "id": "q2159",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute febrile reaction after treatment for early syphilis",
+  "concept": "Distinguish transient posttreatment inflammation from immediate allergy or a delayed immune-complex syndrome using timing, skin findings and subsequent course",
+  "asks": "mechanism of new symptoms"
+ },
+ {
+  "id": "q2160",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Inverse-variance weighting of two trial estimates",
+  "concept": "Calculate a pooled absolute difference from two points and unequal standard errors on a forest diagram",
+  "asks": "interpret a meta-analysis figure"
+ },
+ {
+  "id": "q2161",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Scale invariance of standardized mean differences",
+  "concept": "Predict the effect of a multiplicative unit change on raw and standardized treatment contrasts",
+  "asks": "interpret a change of measurement units"
+ },
+ {
+  "id": "q2162",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining sickle cell trait after confirmatory testing",
+  "concept": "Distinguish a stable carrier state from future progression to sickle cell disease and identify family implications without dismissing the concern",
+  "asks": "best initial response"
+ },
+ {
+  "id": "q2163",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a study median during prognosis counseling",
+  "concept": "Translate group median survival into a useful individualized conversation without predicting a personal deadline",
+  "asks": "best clinician response"
+ },
+ {
+  "id": "q2164",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a positive examination for functional tremor",
+  "concept": "Use a positive examination sign to explain involuntary functional symptoms and a rationale for motor retraining",
+  "asks": "best clinician response"
  }
 ]
