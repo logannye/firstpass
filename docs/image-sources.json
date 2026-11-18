@@ -1178,6 +1178,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2628-cell-detail.jpg",
+      "sha256": "bb9b8f32800cb600b8a21a9eafd7dc0db2e2f39cf10a346b5605129d3597716c",
+      "bytes": 118593,
+      "width": 761,
+      "height": 980,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of pleomorphic adenoma (high magnification).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pleomorphic_adenoma_(high_magnification).jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }

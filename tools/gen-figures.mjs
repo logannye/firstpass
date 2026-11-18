@@ -9433,6 +9433,234 @@ function quantile2600() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 278" width="408" height="278"><rect width="408" height="278" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#263c46"><text x="15" y="24">Observed residual quantile</text>' + a + '<path d="M62 35 V218 H353" fill="none" stroke="#415661"/><text x="208" y="259" text-anchor="middle">Expected standard normal quantile</text></g></svg>';
 }
 
+function labelDistribution2644() {
+  const body = [text(228, 23, 'Distribution of labeled T cells', {
+      size: 16,
+      bold: true
+    })],
+    y = v => 207 - 1.65 * v;
+  for (const v of [0, 20, 40, 60, 80, 100]) body.push(line(66, y(v), 393, y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(56, y(v) + 4, v, {
+    anchor: 'end',
+    size: 11
+  }));
+  body.push(line(66, y(0), 393, y(0)), line(66, y(100), 66, y(0)), text(17, 130, 'Cells collected', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const [i, v] of [60, 40, 80].entries()) {
+    const x = 97 + i * 108;
+    body.push(rect(x, y(v), 46, y(0) - y(v), {
+      fill: '#aaa'
+    }), text(x + 23, y(v) - 7, v, {
+      size: 12,
+      bold: true
+    }), text(x + 23, 226, ['Full', 'Half', 'Quarter'][i], {
+      size: 12
+    }));
+  }
+  body.push(text(229, 249, 'Fluorescence relative to starting intensity', {
+    size: 12
+  }));
+  return doc(446, 263, body);
+}
+function binauralTest2644() {
+  const body = [text(246, 21, 'Left–right sound localization', {
+      size: 16,
+      bold: true
+    })],
+    y = p => 218 - p * 1.6;
+  for (const v of [0, 25, 50, 75, 100]) body.push(line(65, y(v), 435, y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(54, y(v) + 4, v, {
+    anchor: 'end',
+    size: 11
+  }));
+  body.push(line(65, y(0), 435, y(0)), line(65, y(100), 65, y(0)), text(14, 140, 'Correct responses (%)', {
+    rotate: -90,
+    size: 12
+  }));
+  const shades = ['#333', '#aaa', '#fff'];
+  for (const [i, values] of [[0, [92, 55, 87]], [1, [92, 88, 54]]]) {
+    values.forEach((value, j) => {
+      const x = 103 + i * 187 + j * 32;
+      body.push(rect(x, y(value), 28, 218 - y(value), {
+        fill: shades[j]
+      }), text(x + 14, y(value) - 6, value, {
+        size: 10
+      }));
+    });
+    body.push(text(149 + 187 * i, 238, i ? '5,000 Hz' : '500 Hz', {
+      bold: true,
+      size: 12
+    }));
+  }
+  for (const [i, c] of ['Both cues', 'No fine timing', 'No level difference'].entries()) {
+    const x = [56, 188, 335][i];
+    body.push(rect(x, 260, 12, 11, {
+      fill: shades[i]
+    }), text(x + 17, 270, c, {
+      anchor: 'start',
+      size: 11
+    }));
+  }
+  return doc(480, 287, body);
+}
+
+function internalNuclei2644() {
+  const b = [text(227, 20, 'Nuclei inside the sarcolemma', {
+      size: 15,
+      bold: true
+    })],
+    y = v => 217 - v * .74;
+  for (const v of [0, 50, 100, 150, 200, 250]) b.push(line(67, y(v), 390, y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(56, y(v) + 4, v, {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(line(67, y(0), 390, y(0)), line(67, y(250), 67, y(0)), text(14, 133, 'Nuclei per 100 fibers', {
+    size: 12,
+    rotate: -90
+  }));
+  for (const [i, group] of [[0, [0, 200]], [1, [65, 215]]]) {
+    for (const [j, v] of group.entries()) {
+      const x = 109 + 144 * i + 37 * j;
+      if (v) b.push(rect(x, y(v), 34, y(0) - y(v), {
+        fill: j ? '#fff' : '#555'
+      }));
+      b.push(text(x + 17, y(v) - 6, v, {
+        size: 11
+      }));
+    }
+    b.push(text(145 + 144 * i, 237, i ? 'After injury' : 'Baseline', {
+      size: 12
+    }));
+  }
+  b.push(rect(102, 254, 11, 11, {
+    fill: '#555'
+  }), text(119, 264, 'Marked', {
+    anchor: 'start',
+    size: 12
+  }), rect(250, 254, 11, 11), text(267, 264, 'Unmarked', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(439, 282, b);
+}
+function arterialClosure2644() {
+  const b = [text(257, 22, 'Simultaneous central recordings', {
+      bold: true,
+      size: 15
+    })],
+    x = t => 101 + t * .63;
+  const defs = [[[0, 0], [35, .03], [65, .62], [110, 1.0], [175, .56], [250, .85], [293, .64], [325, .4], [330, .32], [345, .41], [410, .27], [510, .12], [580, .02]], [[0, 0], [35, .03], [65, .62], [110, 1], [175, .82], [250, .65], [300, .48], [325, .4], [330, .25], [380, .56], [440, .34], [510, .13], [580, .02]]];
+  for (const [i, pts] of defs.entries()) {
+    const p = 105 + 134 * i,
+      h = p + 36;
+    b.push(text(25, p - 24, i ? 'B' : 'A', {
+      bold: true,
+      size: 17
+    }), text(92, p - 19, 'Pressure', {
+      size: 11,
+      anchor: 'end'
+    }), text(92, h + 4, 'Sound', {
+      size: 11,
+      anchor: 'end'
+    }), smooth(pts.map(([t, v]) => [x(t), p - 55 * v]), {
+      w: 2.2
+    }), line(x(0), h, x(580), h, {
+      stroke: '#888',
+      w: .8
+    }));
+    const burst = [[317, 0], [320, -2], [324, 7], [327, -10], [330, 12], [333, -7], [336, 3], [340, 0]].map(([t, v]) => [x(t), h + v]);
+    b.push(path(burst, {
+      w: 1.4
+    }), text(x(330) + 18, h + 17, 'A2', {
+      size: 10
+    }), line(x(330), p - 61, x(330), h - 12, {
+      dash: '2 4',
+      stroke: '#999',
+      w: .8
+    }));
+  }
+  b.push(line(x(0), 305, x(580), 305));
+  for (let t = 0; t <= 500; t += 100) b.push(line(x(t), 305, x(t), 309), text(x(t), 322, t, {
+    size: 10
+  }));
+  b.push(text(278, 342, 'Time (ms)', {
+    size: 12
+  }));
+  return doc(505, 354, b);
+}
+function electricalMarks2644() {
+  const b = [text(266, 22, 'Intracardiac event timing', {
+      bold: true,
+      size: 15
+    })],
+    x = t => 85 + t * .159;
+  for (const [i, times] of [[0, [0, 800, 1600, 2400]], [1, [160, 960, 1280, 1840, 2560]]]) {
+    const y = 78 + i * 78;
+    b.push(text(76, y + 4, i ? 'Ventricle' : 'Atrium', {
+      anchor: 'end',
+      size: 12
+    }), line(x(0), y, x(2650), y, {
+      stroke: '#999',
+      w: 1
+    }));
+    for (const t of times) {
+      b.push(line(x(t), y, x(t), y - 19, {
+        w: t === 1280 ? 4 : 2
+      }), text(x(t), y - 25, t, {
+        size: 10
+      }));
+      if (t === 1280) b.push(text(x(t), y + 17, 'Ectopic', {
+        size: 10
+      }));
+    }
+  }
+  b.push(line(x(0), 200, x(2650), 200));
+  for (const t of [0, 400, 800, 1200, 1600, 2000, 2400]) b.push(line(x(t), 200, x(t), 205), text(x(t), 219, t, {
+    size: 10
+  }));
+  b.push(text(285, 241, 'Time (ms)', {
+    size: 12
+  }));
+  return doc(534, 253, b);
+}
+
+function pressure2626() {
+  const vol = [.1, .2, .3, .4, .5],
+    base = [.53, .50, .44, .34, .20],
+    higher = [.83, .80, .69, .55, .36],
+    same = [.54, .50, .44, .35, .20];
+  let a = '';
+  for (let j = 0; j < 2; j++) {
+    let l = 48 + j * 207,
+      x = v => l + (v - .1) * 355,
+      y = f => 185 - f * 140;
+    a += '<text x="' + (l + 73) + '" y="27" text-anchor="middle" font-weight="bold">Patient ' + (j ? 'Y' : 'X') + '</text>';
+    for (const n of [0, .4, .8]) a += '<path d="M' + l + ' ' + y(n) + ' h143" stroke="#d7e0e2"/><text x="' + (l - 8) + '" y="' + (y(n) + 4) + '" text-anchor="end">' + n.toFixed(1) + '</text>';
+    for (const n of [.1, .3, .5]) a += '<text x="' + x(n) + '" y="204" text-anchor="middle">' + n.toFixed(1) + '</text>';
+    for (const [arr, c, d] of [[base, '#29586b', ''], [j ? same : higher, '#b15f35', '6 4']]) a += '<polyline points="' + arr.map((v, i) => x(vol[i]) + ',' + y(v)).join(' ') + '" stroke="' + c + '" stroke-width="3" stroke-dasharray="' + d + '" fill="none"/>';
+    a += '<path d="M' + l + ' 47 V185 h143" stroke="#425763" fill="none"/>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 271" width="424" height="271"><rect width="424" height="271" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#263e48"><text x="8" y="39">Flow (L/s)</text>' + a + '<text x="212" y="225" text-anchor="middle">Volume expired from start of breath (L)</text><path d="M43 250 h25" stroke="#29586b" stroke-width="3"/><text x="75" y="254">Usual breath</text><path d="M209 250 h25" stroke="#b15f35" stroke-dasharray="6 4" stroke-width="3"/><text x="241" y="254">Negative mouth pressure</text></g></svg>';
+}
+
+function strands2644() {
+  const rows = [['Before replication', '91', '—'], ['Division 1, condition A', '90', '87'], ['Division 1, condition B', '89', '8']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="396" height="147" viewBox="0 0 396 147"><rect width="396" height="147" fill="white"/><g font-family="Arial,sans-serif" fill="#233842" font-size="12"><text x="10" y="18" font-weight="bold" font-size="14">Methylated CpG sites (%)</text><rect x="8" y="28" width="380" height="26" fill="#e3eef2"/><text x="13" y="46">Sample</text><text x="226" y="46" text-anchor="middle">Preexisting strand</text><text x="335" y="46" text-anchor="middle">New strand</text>' + rows.map((r, i) => '<path d="M8 ' + (57 + 28 * i) + ' H388" stroke="#c5d6dd"/><text x="13" y="' + (76 + 28 * i) + '">' + r[0] + '</text><text x="226" y="' + (76 + 28 * i) + '" text-anchor="middle">' + r[1] + '</text><text x="335" y="' + (76 + 28 * i) + '" text-anchor="middle">' + r[2] + '</text>').join('') + '</g></svg>';
+}
+function verify2644() {
+  const rows = [['Positive', '100', '100', '30'], ['Negative', '900', '90', '3']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="392" height="132" viewBox="0 0 392 132"><rect width="392" height="132" fill="white"/><g font-family="Arial,sans-serif" fill="#233842" font-size="12"><text x="10" y="18" font-weight="bold" font-size="14">Screening and reference assessment</text><rect x="8" y="28" width="376" height="41" fill="#e3eef2"/><text x="13" y="53">Screen</text><text x="133" y="53" text-anchor="middle">Screened</text><text x="226" y="45" text-anchor="middle">Reference</text><text x="226" y="60" text-anchor="middle">performed</text><text x="329" y="45" text-anchor="middle">Disease on</text><text x="329" y="60" text-anchor="middle">reference test</text>' + rows.map((r, i) => '<path d="M8 ' + (72 + 28 * i) + ' H384" stroke="#c5d6dd"/><text x="13" y="' + (90 + 28 * i) + '">' + r[0] + '</text><text x="133" y="' + (90 + 28 * i) + '" text-anchor="middle">' + r[1] + '</text><text x="226" y="' + (90 + 28 * i) + '" text-anchor="middle">' + r[2] + '</text><text x="329" y="' + (90 + 28 * i) + '" text-anchor="middle">' + r[3] + '</text>').join('') + '</g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -9813,6 +10041,14 @@ export const FIGURES = {
   'q2580-arterial-records.svg': arterialDamping2604,
   'q2583-regional-attenuation.svg': regionalAttenuation2604,
   'q2600-residuals.svg': quantile2600,
+  'q2607-label-distribution.svg': labelDistribution2644,
+  'q2613-localization-performance.svg': binauralTest2644,
+  'q2619-internal-nuclei.svg': internalNuclei2644,
+  'q2620-simultaneous-pulses.svg': arterialClosure2644,
+  'q2622-event-timing.svg': electricalMarks2644,
+  'q2626-tidal-traces.svg': pressure2626,
+  'q2639-division-records.svg': strands2644,
+  'q2640-verification.svg': verify2644,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

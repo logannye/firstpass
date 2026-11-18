@@ -20830,5 +20830,325 @@
   "diagnosis": "Requests for medically unnecessary directed blood donation",
   "concept": "Correct a belief about the safety of blood from a known relative and preserve choice without delaying indicated care",
   "asks": "choose the appropriate response"
+ },
+ {
+  "id": "q2605",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Individualized milk protein fortification",
+  "concept": "Determine additional grams of protein per 100 mL from measured donor milk composition, feeding volume and protein target",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2606",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aceruloplasminemia and iron-restricted erythropoiesis",
+  "concept": "Distinguish nutritional iron depletion from impaired mobilization of tissue iron in a patient with anemia, high ferritin and basal ganglia iron loading",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2607",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dye dilution and frequency of responding lymphocyte precursors",
+  "concept": "Estimate the proportion of original T cells that entered division rather than the proportion of their descendants at the end of the observation",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2608",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preformed endothelial adhesion receptor stores",
+  "concept": "Identify the source of a rapidly mobilized endothelial rolling receptor discriminating granule exocytosis from later de novo surface protein synthesis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2609",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dermatopathic lymphadenopathy",
+  "concept": "Interpret paracortical dendritic proliferation and pigment-bearing macrophages in a node draining chronic dermatitis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2610",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Splenic abscess evolving at a splenic embolic infarct",
+  "concept": "Use the clinical and imaging evolution of a splenic lesion during infective endocarditis to distinguish infected cavitation from an uncomplicated bland infarct",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2611",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Optic ataxia and visually guided reaching",
+  "concept": "Distinguish impaired visual transformation for hand guidance from general weakness, primary sensory loss or cerebellar limb dysmetria",
+  "asks": "localization"
+ },
+ {
+  "id": "q2612",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Convergence-induced accommodation",
+  "concept": "Estimate the accommodative change driven by a known change in binocular convergence when the optical focusing stimulus is held constant",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2613",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Frequency dependence of binaural localization cues",
+  "concept": "Interpret a within-frequency change in localization when interaural level or fine-structure timing differences are selectively removed",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2614",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Palinopsia after posterior visual pathway injury",
+  "concept": "Distinguish a delayed recurrence of a previously seen formed image from a belief, a primary object recognition deficit or a simple retinal afterimage",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2615",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thiamine loss through peritoneal dialysis",
+  "concept": "Use paired inflow and outflow measurements to identify an additional route of thiamine loss in a patient with limited dietary intake and neurologic dysfunction",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2616",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calcitriol target-tissue resistance in calciopenic rickets",
+  "concept": "Localize a mineralization disorder downstream of vitamin D activation using hormone concentrations and a parallel patient-control response to a fixed active hormone concentration",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2617",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Quadriceps pyomyositis",
+  "concept": "Localize a suppurative infection to skeletal muscle using the pattern of pain, bacteremia, and compartment of the collection on contrast MRI",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2618",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Resorptive calcific tendinopathy of the supraspinatus",
+  "concept": "Recognize the acutely painful resorptive phase of a tendon mineral deposit using its location and serial change in appearance",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2619",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lineage contribution to regeneration of adult skeletal muscle",
+  "concept": "Determine how many labeled myonuclei have been added during regeneration and infer how an initially external cell lineage came to reside inside the fiber membrane",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2620",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of two-peaked arterial pulses",
+  "concept": "Differentiate a bisferiens pulse from a dicrotic pulse by locating the second arterial maximum relative to the aortic component of the second heart sound",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2621",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure-derived coronary collateral flow index",
+  "concept": "Calculate the proportion of coronary driving pressure supplied by collaterals during temporary complete occlusion using distal, aortic and venous pressures",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2622",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpolated ventricular ectopy and concealed AV nodal conduction",
+  "concept": "Use a displayed atrial and ventricular timing record to determine the PR change following a premature ventricular beat and explain incomplete retrograde penetration of the AV node",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2623",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial hypomagnesemia with hypercalciuria and nephrocalcinosis",
+  "concept": "Identify renal loss of divalent cations through a thick ascending limb tight junction defect using urinary magnesium and calcium together with familial nephrocalcinosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2624",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pseudohypobicarbonatemia due to lipemia",
+  "concept": "Resolve discordance between enzymatic chemistry total CO2 and blood gas by testing for a light-scattering interference instead of diagnosing an unobserved acid-base disturbance",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2625",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tubulointerstitial nephritis and uveitis syndrome",
+  "concept": "Unify biopsy-proven interstitial renal inflammation with delayed bilateral anterior ocular inflammation in an adolescent",
+  "asks": "identify the disorder"
+ },
+ {
+  "id": "q2626",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tidal flow limitation during negative expiratory pressure",
+  "concept": "Distinguish flow-limited from non-flow-limited breathing using pressure perturbation at matched expired volumes",
+  "asks": "interpret a test of expiratory flow"
+ },
+ {
+  "id": "q2627",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypertonic hyponatremia from retained mannitol",
+  "concept": "Predict intracellular water and true plasma tonicity during an acute sodium decline caused by an extracellular effective osmole",
+  "asks": "infer an osmotic water shift"
+ },
+ {
+  "id": "q2628",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clonal compartments in a salivary mixed neoplasm",
+  "concept": "Pair epithelial and myoepithelial differentiation on high-power histology with a shared somatic marker specifically localized to individually identified cells",
+  "asks": "interpret cellular morphology and lineage"
+ },
+ {
+  "id": "q2629",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Deamidation of dietary gluten peptides in celiac disease",
+  "concept": "Identify a gluten peptide side-chain modification that favors presentation by HLA-DQ2 to intestinal T cells",
+  "asks": "identify a biochemical modification"
+ },
+ {
+  "id": "q2630",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute organoaxial gastric volvulus",
+  "concept": "Diagnose organoaxial rotation from inverted greater and lesser curvatures and obstruction in a paraesophageal hernia",
+  "asks": "identify the mechanical disorder"
+ },
+ {
+  "id": "q2631",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Familial isolated adrenal ACTH resistance",
+  "concept": "Localize ACTH-resistant isolated glucocorticoid deficiency from very high ACTH with poor cortisol response, preserved mineralocorticoids and normal steroid precursors",
+  "asks": "identify a signaling defect"
+ },
+ {
+  "id": "q2632",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of sympathetic seminal emission after retroperitoneal surgery",
+  "concept": "Differentiate failure of emission from retrograde ejaculation by preserved erection and orgasm without sperm or seminal material reaching the bladder",
+  "asks": "localize autonomic injury"
+ },
+ {
+  "id": "q2633",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxytocin-associated antidiuresis",
+  "concept": "Infer renal antidiuretic signaling by exogenous oxytocin when hypotonic plasma and concentrated urine coexist despite suppressed endogenous vasopressin",
+  "asks": "explain impaired water excretion"
+ },
+ {
+  "id": "q2634",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Constitutive TSH receptor signaling in a functioning thyroid nodule",
+  "concept": "Explain unsuppressed nodule activity and suppressed extranodular tissue by a ligand-independent signaling defect in a somatic nodule",
+  "asks": "infer a receptor change"
+ },
+ {
+  "id": "q2635",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonhormonal modulation of menopausal vasomotor symptoms",
+  "concept": "Identify the thermoregulatory action of blocking central NK3 receptors despite unchanged circulating estradiol in menopause",
+  "asks": "target of a vasomotor symptom treatment"
+ },
+ {
+  "id": "q2636",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Downregulation of estrogen receptor protein by fulvestrant",
+  "concept": "Identify receptor-directed endocrine therapy from serial tumor receptor abundance and retained estrogen production rather than infer ovarian suppression",
+  "asks": "drug mechanism in a hormone-sensitive breast tumor"
+ },
+ {
+  "id": "q2637",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separation of vitamin A effects on visual pigment and epithelial differentiation",
+  "concept": "Predict which function remains impaired during isolated retinoic acid replacement of a retinoid-deficient diet",
+  "asks": "functional consequence of supplying one retinoid form"
+ },
+ {
+  "id": "q2638",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inherited glutathione synthetase deficiency",
+  "concept": "Recognize combined 5-oxoprolinuria, low erythrocyte glutathione, hemolysis and severe anion gap acidosis in infancy",
+  "asks": "cause of an organic acidemia with hemolysis"
+ },
+ {
+  "id": "q2639",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maintenance of cytosine methylation after DNA replication",
+  "concept": "Use separately traced new and preexisting strands to distinguish failure of post-replicative methylation copying from erasure of marks on parental strands",
+  "asks": "maintenance of an epigenetic mark"
+ },
+ {
+  "id": "q2640",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Two-phase sampling for reference verification",
+  "concept": "Estimate disease prevalence in the full sample by using known probabilities of definitive assessment within screen result strata",
+  "asks": "estimation with incomplete verification"
+ },
+ {
+  "id": "q2641",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Exact conditional comparison of two independent event proportions",
+  "concept": "Select Fisher exact inference from the sparse independent two-by-two table and the requested conditioning on both margins",
+  "asks": "statistical test selection"
+ },
+ {
+  "id": "q2642",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Scope of a student pelvic examination under anesthesia",
+  "concept": "Explain the limits of learner involvement when an observer requests a second examination unrelated to the planned surgery",
+  "asks": "response to a question about learner participation"
+ },
+ {
+  "id": "q2643",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Initial response to distressing auditory experiences",
+  "concept": "Acknowledge distress and elicit voice content and perceived ability to resist before deciding on immediate safety measures",
+  "asks": "response to a new disclosure"
+ },
+ {
+  "id": "q2644",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Medication access when hand disability limits opening containers",
+  "concept": "Identify the physical barrier despite understanding the schedule and plan packaging the patient can operate with safe storage around children",
+  "asks": "collaborative response to a medication-access barrier"
  }
 ]
