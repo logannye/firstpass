@@ -224,7 +224,11 @@ approved explanation. Submit the pair for editorial review together. The
 production seed requires an approved explanation for every live question and
 writes each pair in the same row.
 
-## 10. Bank expansion through q2804
+## 10. Bank expansion through q2844
+
+### q2805–q2844
+
+The cumulative 2,844-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 26 foundational-science questions, 9 diagnostic questions, 3 communication questions and 2 questions on interpreting studies. Median vignette length is 86 words, with the middle half at 76–97. It includes 5 exhibits (4 original drawings and 1 licensed clinical images) and 6 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q2805-q2844.json).
 
 ### q2765–q2804
 
