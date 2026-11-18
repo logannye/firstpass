@@ -365,12 +365,12 @@ percentage ranges recorded, with source URLs and a retrieval date, in
 `reference/step1-specifications.json`.
 
 The system counts use largest-remainder apportionment of 844 seats over
-the published midpoints. This review branch preserves the planner’s pairing
-of Social Sciences with Communication. Rounding the two tables independently
-would require 63 Communication items and 62 Social Sciences items.
-All published ranges pass. The exact-apportionment release check holds the
-draft until the bank reaches a compatible size. See section 10 of
-`docs/STEP1-BLUEPRINT.md` for the next three seats.
+the published range midpoints. The planners pair Social Sciences with
+Communication and Biostatistics with Practice-based Learning. When the
+independently rounded tables disagree, these two systems determine their
+competency counts. Medical Knowledge and Diagnosis divide the remaining
+seats by their range midpoints. The release checks verify both the exact
+counts and every published range.
 
 | System | n | % | published |
 |---|---:|---:|---|
@@ -1226,10 +1226,10 @@ npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
 
 ## Explanations
 
-The development bank contains 40 draft explanations for q805–q844. Run
-`node tools/draft-explanations.mjs sheet` to read them together. The previous
-release included 804 live questions and 300 approved explanations.
-See `docs/APPROVED_EXPLANATIONS.md` for the review record.
+Logan approved the 40 explanations for q805–q844 together. The bank contains
+844 questions and 340 approved explanations. The remaining 504 questions
+await their first approved explanation. See `docs/APPROVED_EXPLANATIONS.md`
+for the review record.
 
 An explanation is the teaching text of one question. It is written as a
 draft, read by Logan, and shown to a student only after his review is

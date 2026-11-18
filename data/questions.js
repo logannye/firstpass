@@ -6,12 +6,12 @@
 // ---------------------------------------------------------------------------
 // The percentage ranges live in reference/step1-specifications.json, recorded
 // from usmle.org on 2026-08-18 with the source URLs. System counts use the
-// largest-remainder allocation over the published range midpoints. The 844
-// items below form a review draft. Independent system and competency rounding
-// disagree on one Communication seat. All published ranges pass. The exact
-// release check in test/unit/questions.test.mjs remains in force.
+// largest-remainder allocation over the published range midpoints. At 844
+// items, paired system seats set the Communication and Practice-based
+// Learning counts. Medical Knowledge and Diagnosis divide the remaining
+// seats according to their published midpoints.
 //
-////   System                                                    n       %  range
+//   System                                                    n       %  range
 //   Human Development                                        17   2.01%  1-3
 //   Blood & Lymphoreticular/Immune Systems                   91  10.78%  9-13
 //   Behavioral Health & Nervous Systems/Special Senses       100  11.85%  10-14

@@ -1,10 +1,11 @@
 # Approved explanation content
 
-**q805–q844 ready for review, November 17, 2026 (Pacific).** The development
-bank contains 844 questions. Each of the 40 new explanations includes a teaching
-point and the reasoning for every answer choice. The 285 statement checks
-include 164 with printed First Aid 2026 pages and 121 with external-source
-or case-reasoning notes. Production contains 300 approved explanations.
+**q805–q844 approved, November 17, 2026 (Pacific).** Logan Nye requested
+publication of all 40 at 02:26:15.012 UTC on November 18. The manifest
+records the reviewed revision `03155a5` from PR #112 and the SHA-256 of the
+reading sheet. The 285 statement checks include 164 with printed First Aid
+2026 pages and 121 with external sources or reasoning from the case. The
+release contains 844 questions and 340 approved explanations.
 
 **q765–q804 approved, November 17, 2026 (Pacific).** Logan Nye approved all
 40 explanations on November 18 at 02:04:18.336 UTC and requested publication.
