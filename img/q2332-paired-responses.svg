@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="465" height="260" viewBox="0 0 465 260" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="465" height="260" fill="#fff"/>
+<text x="240" y="22" text-anchor="middle" font-size="15" font-weight="bold">Peak currents after paired axonal stimuli</text>
+<line x1="69" y1="207" x2="421.5" y2="207" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="211" text-anchor="end" font-size="12">0.0</text>
+<line x1="69" y1="166.5" x2="421.5" y2="166.5" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="170.5" text-anchor="end" font-size="12">0.5</text>
+<line x1="69" y1="126" x2="421.5" y2="126" stroke="#777" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="58" y="130" text-anchor="end" font-size="12">1.0</text>
+<line x1="69" y1="85.5" x2="421.5" y2="85.5" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="89.5" text-anchor="end" font-size="12">1.5</text>
+<line x1="69" y1="45" x2="421.5" y2="45" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="49" text-anchor="end" font-size="12">2.0</text>
+<line x1="69" y1="207" x2="69" y2="45" stroke="#000" stroke-width="1.5"/>
+<line x1="69" y1="207" x2="421.5" y2="207" stroke="#000" stroke-width="1.5"/>
+<text x="19" y="127" text-anchor="middle" font-size="12" transform="rotate(-90 19 127)">Second / first peak current</text>
+<line x1="69" y1="207" x2="69" y2="211" stroke="#000" stroke-width="1.5"/>
+<text x="69" y="227" text-anchor="middle" font-size="11">0</text>
+<line x1="104.3" y1="207" x2="104.3" y2="211" stroke="#000" stroke-width="1.5"/>
+<text x="104.3" y="227" text-anchor="middle" font-size="11">25</text>
+<line x1="139.5" y1="207" x2="139.5" y2="211" stroke="#000" stroke-width="1.5"/>
+<text x="139.5" y="227" text-anchor="middle" font-size="11">50</text>
+<line x1="210" y1="207" x2="210" y2="211" stroke="#000" stroke-width="1.5"/>
+<text x="210" y="227" text-anchor="middle" font-size="11">100</text>
+<line x1="280.5" y1="207" x2="280.5" y2="211" stroke="#000" stroke-width="1.5"/>
+<text x="280.5" y="227" text-anchor="middle" font-size="11">150</text>
+<line x1="351" y1="207" x2="351" y2="211" stroke="#000" stroke-width="1.5"/>
+<text x="351" y="227" text-anchor="middle" font-size="11">200</text>
+<line x1="421.5" y1="207" x2="421.5" y2="211" stroke="#000" stroke-width="1.5"/>
+<text x="421.5" y="227" text-anchor="middle" font-size="11">250</text>
+<path d="M104.3 61.2L139.5 85.5L210 109.8L421.5 126" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="104.3" cy="61.2" r="3.5" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="111.3" y="52.2" text-anchor="start" font-size="11">1.8</text>
+<circle cx="139.5" cy="85.5" r="3.5" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="146.5" y="76.5" text-anchor="start" font-size="11">1.5</text>
+<circle cx="210" cy="109.8" r="3.5" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="217" y="100.8" text-anchor="start" font-size="11">1.2</text>
+<circle cx="421.5" cy="126" r="3.5" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="428.5" y="117" text-anchor="start" font-size="11">1.0</text>
+<text x="247" y="246" text-anchor="middle" font-size="13">Interval between stimuli (ms)</text>
+</svg>
