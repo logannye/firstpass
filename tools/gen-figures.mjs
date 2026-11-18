@@ -8144,6 +8144,115 @@ function ageComposition2244() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="346" height="211" viewBox="0 0 346 211" role="img" aria-label="Age composition within the 70 to 79 year stratum"><rect width="346" height="211" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#263742"><text x="12" y="18" font-weight="bold">Participants in each age band</text><rect x="48" y="31" width="13" height="11" fill="#41657a"/><text x="66" y="41">Age 70–74</text><rect x="185" y="31" width="13" height="11" stroke="#355265" fill="#dce8ec"/><text x="203" y="41">Age 75–79</text>' + grid + bar(78, 28, '#41657a') + bar(114, 72, '#dce8ec') + bar(222, 75, '#41657a') + bar(258, 25, '#dce8ec') + '<text x="111" y="187" text-anchor="middle">Aid users</text><text x="255" y="187" text-anchor="middle">Nonusers</text></g></svg>';
 }
 
+function osmoticResponses2284() {
+  const b = [],
+    x = v => 78 + (v - .2) * 506,
+    y = v => 205 - v * 1.53;
+  b.push(text(235, 21, 'Erythrocyte lysis in saline', {
+    bold: true,
+    size: 15
+  }));
+  for (const v of [0, 25, 50, 75, 100]) b.push(line(x(.2), y(v), x(.85), y(v), {
+    stroke: v === 50 ? '#aaa' : '#ddd',
+    w: 1
+  }), text(63, y(v) + 4, v, {
+    anchor: 'end',
+    size: 12
+  }));
+  b.push(line(x(.2), y(0), x(.2), y(100)), line(x(.2), y(0), x(.85), y(0)), text(19, 130, 'Cells lysed (%)', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const v of [.2, .3, .4, .5, .6, .7, .8]) b.push(text(x(v), 224, v.toFixed(1), {
+    size: 12
+  }));
+  for (const [m, ds] of [[.43, false], [.58, true]]) {
+    const pts = Array.from({
+      length: 66
+    }, (_, i) => {
+      let v = .2 + i * .01;
+      return [x(v), y(100 / (1 + Math.exp((v - m) / .025)))];
+    });
+    b.push(path(pts, {
+      w: 2.5,
+      dash: ds ? '7 4' : undefined
+    }));
+    const sy = ds ? 84 : 66;
+    b.push(line(333, sy, 357, sy, {
+      w: 2.5,
+      dash: ds ? '7 4' : undefined
+    }), text(364, sy + 4, ds ? 'B' : 'A', {
+      anchor: 'start'
+    }));
+  }
+  b.push(text(240, 247, 'Sodium chloride concentration (%)'));
+  return doc(440, 263, b);
+}
+
+function cueStudy2284() {
+  const y = v => 168 - 220 * v;
+  const grids = [0, .1, .2, .3, .4, .5].map(v => '<path d="M45 ' + y(v) + ' H320" stroke="#d9e1e5"/><text x="39" y="' + (y(v) + 4) + '" text-anchor="end">' + v.toFixed(1) + '</text>').join('');
+  function bar(x, n, c) {
+    return '<rect x="' + x + '" y="' + y(n) + '" width="31" height="' + (168 - y(n)) + '" fill="' + c + '" stroke="#3c5866"/>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="350" height="211" viewBox="0 0 350 211" role="img" aria-label="Skin conductance responses to both cues in two test rooms"><rect width="350" height="211" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#293b45"><text x="12" y="17" font-weight="bold">Mean skin conductance response (µS)</text><rect x="43" y="29" width="12" height="10" fill="#436579"/><text x="61" y="39">Formerly predictive cue</text><rect x="218" y="29" width="12" height="10" fill="#dce7ec" stroke="#3c5866"/><text x="236" y="39">Neutral cue</text>' + grids + bar(78, .46, '#436579') + bar(116, .10, '#dce7ec') + bar(221, .11, '#436579') + bar(259, .09, '#dce7ec') + '<text x="111" y="191" text-anchor="middle">Room X</text><text x="255" y="191" text-anchor="middle">Room Y</text></g></svg>';
+}
+function stressValves2284() {
+  const r = [['R', '0.80', '0.82', '22', '43'], ['S', '0.78', '1.30', '23', '27']];
+  const vals = r.map((row, i) => row.map((v, j) => '<text x="' + [41, 111, 174, 259, 323][j] + '" y="' + (116 + i * 35) + '" text-anchor="middle">' + v + '</text>').join('')).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="370" height="168" viewBox="0 0 370 168" role="img" aria-label="Paired valve area and pressure measurements before and during stress"><rect width="370" height="168" fill="white"/><g font-family="Arial,sans-serif" fill="#233640" font-size="12"><text x="12" y="19" font-size="14" font-weight="bold">Doppler measurements at two flow states</text><rect x="9" y="32" width="351" height="53" fill="#e7eff2"/><text x="142" y="52" text-anchor="middle">Valve area (cm²)</text><text x="289" y="52" text-anchor="middle">Mean gradient (mm Hg)</text><text x="41" y="75" text-anchor="middle" font-weight="bold">Patient</text>' + [111, 174, 259, 323].map((v, i) => '<text x="' + v + '" y="75" text-anchor="middle">' + (i % 2 ? 'Stress' : 'Rest') + '</text>').join('') + '<path d="M9 85 H360 M9 128 H360 M9 159 H360 M75 32 V159 M212 32 V159" fill="none" stroke="#c3cfd5"/>' + vals + '</g></svg>';
+}
+
+function intestinalReporter2270() {
+  const vals = [[100, 18], [99, 95]],
+    colors = ['#365f78', '#a16f44'],
+    xp = [120, 265],
+    y = v => 191 - 1.35 * v;
+  let grid = '',
+    bars = '';
+  for (let v = 0; v <= 100; v += 25) grid += '<path stroke="#d9e1e2" d="M60 ' + y(v) + ' H350"/><text x="50" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>';
+  vals.forEach((arr, i) => {
+    arr.forEach((v, j) => {
+      let x = xp[i] + j * 37;
+      bars += '<rect fill="' + colors[j] + '" x="' + x + '" y="' + y(v) + '" width="24" height="' + (191 - y(v)) + '"/><text x="' + (x + 12) + '" y="' + (y(v) - 6) + '" text-anchor="middle">' + v + '</text>';
+    });
+    bars += '<text x="' + (xp[i] + 31) + '" y="213" text-anchor="middle">Variant ' + (i ? 'B' : 'A') + '</text>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 382 250" width="382" height="250"><rect width="382" height="250" fill="white"/><g fill="#264550" font-family="Arial,sans-serif" font-size="13"><text x="12" y="22">Normalized reporter signal (units)</text>' + grid + bars + '<rect x="72" y="232" width="12" height="10" fill="' + colors[0] + '"/><text x="90" y="242">Milk feeding</text><rect x="203" y="232" width="12" height="10" fill="' + colors[1] + '"/><text x="221" y="242">After maturation</text></g></svg>';
+}
+
+function forearmResponses2278() {
+  const y = n => 176 - n * 25,
+    xs = [104, 286],
+    panels = [['Lactate', 4.3, 4.1], ['Ammonia', 4, 1.1]],
+    c = ['#345e79', '#ac6e3c'];
+  let data = '';
+  panels.forEach(([name, ref, patient], i) => {
+    let x = xs[i];
+    data += '<text x="' + (x + 29) + '" y="38" text-anchor="middle">' + name + '</text>';
+    for (let n = 0; n <= 5; n++) data += '<path d="M' + (x - 33) + ' ' + y(n) + 'H' + (x + 101) + '" stroke="#d8e0e2"/><text x="' + (x - 40) + '" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>';
+    [[ref, 0], [patient, 1]].forEach(([v, j]) => {
+      const z = x + 60;
+      data += '<path d="M' + x + ' ' + y(1) + ' L' + z + ' ' + y(v) + '" stroke="' + c[j] + '" fill="none" stroke-width="2.5" ' + (j ? 'stroke-dasharray="5 3"' : '') + '/>';
+      if (j) data += '<rect x="' + (z - 3.5) + '" y="' + (y(v) - 3.5) + '" width="7" height="7" fill="' + c[j] + '"/>';else data += '<circle cx="' + z + '" cy="' + y(v) + '" r="3.5" fill="' + c[j] + '"/>';
+      data += '<text x="' + (z + 7) + '" y="' + (y(v) + (j && i === 0 ? 13 : 0)) + '" fill="' + c[j] + '">' + v.toFixed(1) + '</text>';
+    });
+    data += '<circle cx="' + x + '" cy="' + y(1) + '" r="3.2" fill="#31434e"/><text x="' + x + '" y="197" text-anchor="middle">Before</text><text x="' + (x + 60) + '" y="197" text-anchor="middle">After</text>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 239" width="420" height="239"><rect width="420" height="239" fill="white"/><g fill="#254654" font-family="Arial,sans-serif" font-size="12"><text x="12" y="17">Multiple of the individual’s pre-exercise concentration</text>' + data + '<path d="M82 221 H104" stroke="' + c[0] + '" stroke-width="2.5"/><text x="110" y="225">Volunteer</text><path d="M224 221 H246" stroke="' + c[1] + '" stroke-width="2.5" stroke-dasharray="5 3"/><text x="252" y="225">Patient</text></g></svg>';
+}
+function factorialMeans2281() {
+  let g = '';
+  const x = v => 170 + v * 8,
+    y = i => 69 + 33 * i;
+  for (let v = 0; v <= 25; v += 5) g += '<path d="M' + x(v) + ' 46 V188" stroke="#dce3e4"/><text x="' + x(v) + '" y="205" text-anchor="middle">' + v + '</text>';
+  const labels = ['Neither A nor B', 'A alone', 'B alone', 'A and B'];
+  [13, 17, 15, 24].forEach((v, i) => {
+    g += '<text x="151" y="' + (y(i) + 3) + '" text-anchor="end">' + labels[i] + '</text><rect x="170" y="' + (y(i) - 10) + '" width="' + v * 8 + '" height="16" fill="' + ['#5f8595', '#5f8595', '#355e72', '#355e72'][i] + '"/><text x="' + (x(v) + 7) + '" y="' + (y(i) + 3) + '">' + v + '</text>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 431 239" width="431" height="239"><rect width="431" height="239" fill="white"/><g fill="#294754" font-family="Arial,sans-serif" font-size="13"><text x="20" y="25">Mean symptom-free days during 30 days</text>' + g + '<text x="266" y="226" text-anchor="middle">Symptom-free days</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -8466,6 +8575,12 @@ export const FIGURES = {
   'q2219-regional-motion.svg': regionalMotion2244,
   'q2225-breath-onset.svg': thresholdBreath2244,
   'q2240-age-composition.svg': ageComposition2244,
+  'q2247-two-cell-samples.svg': osmoticResponses2284,
+  'q2255-cue-responses.svg': cueStudy2284,
+  'q2260-stress-valves.svg': stressValves2284,
+  'q2270-intestinal-reporter.svg': intestinalReporter2270,
+  'q2278-forearm-response.svg': forearmResponses2278,
+  'q2281-factorial-means.svg': factorialMeans2281,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -17950,5 +17950,325 @@
   "diagnosis": "Returning a preliminary research finding for clinical confirmation",
   "concept": "Respond to an opted-in research participant by explaining uncertainty and arranging an available independent clinical confirmation before treating a research signal as a diagnosis",
   "asks": "research communication"
+ },
+ {
+  "id": "q2245",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary taurine and bile acid ionization in preterm infants",
+  "concept": "Combine a feeding-associated change in conjugate composition with acid dissociation properties to predict the more highly ionized bile acid mixture",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2246",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Heme-regulated control of globin synthesis during dietary iron restriction",
+  "concept": "Infer the protective effect of suppressing translation initiation when a shortage of dietary iron limits heme supply to erythroblasts",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2247",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Red cell membrane surface reserve and osmotic fragility",
+  "concept": "Interpret saline concentration at half-maximal lysis to identify the sample with less available surface for swelling at similar starting cell volume",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2248",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "African histoplasmosis involving lymph node, skin and bone",
+  "concept": "Use the morphology of budding forms in a genuine tissue section with the clinical distribution to distinguish African histoplasmosis from competing causes of chronic nodal disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2249",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Defective lymphocyte actin remodeling in Wiskott-Aldrich syndrome",
+  "concept": "Identify the cytoskeletal event impaired during stimulated T-cell spreading in a boy with microthrombocytopenia, eczema and recurrent infection",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2250",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Free and total IgE during omalizumab treatment",
+  "concept": "Explain increased total measured IgE with a simultaneous decrease in receptor-accessible IgE during anti-IgE treatment",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2251",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Juvenile myoclonic epilepsy",
+  "concept": "Identify a generalized epilepsy syndrome from a history of morning myoclonus preceding a convulsion, supported by generalized polyspike-wave activity",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2252",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary orthostatic tremor",
+  "concept": "Recognize a weight-bearing leg tremor from unsteadiness restricted to quiet standing and fast coherent rhythmic activity across the legs",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2253",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sign-inverting transmission to ON bipolar cells",
+  "concept": "Distinguish opposing bipolar responses to reduced cone glutamate using a channel downstream of the ON bipolar metabotropic receptor",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2254",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Segmental inhibition of ascending nociceptive input by touch",
+  "concept": "Infer the spinal site and sign of tactile pain modulation from unchanged nociceptor input with suppressed projection-cell firing",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2255",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Context-dependent renewal after extinction",
+  "concept": "Compare cue-specific arousal in masked test settings to distinguish retrieval of an inhibitory association from erasure of the original association",
+  "asks": "interpret a learning experiment"
+ },
+ {
+  "id": "q2256",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localized granuloma annulare",
+  "concept": "Identify a smooth annular arrangement of dermal papules by palisading histiocytes, altered collagen and abundant dermal mucin",
+  "asks": "clinical and tissue diagnosis"
+ },
+ {
+  "id": "q2257",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired sulfate transport in diastrophic dysplasia",
+  "concept": "Predict loss of sulfate ester groups on cartilage glycosaminoglycan chains when cellular sulfate uptake fails but synthesis of proteoglycan core protein is preserved",
+  "asks": "cartilage biochemistry"
+ },
+ {
+  "id": "q2258",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rebound resorption after loss of denosumab effect",
+  "concept": "Explain why osteoclast inhibition can reverse rapidly after missing a denosumab dose despite the more persistent skeletal effects of a mineral-bound bisphosphonate",
+  "asks": "pharmacologic mechanism"
+ },
+ {
+  "id": "q2259",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Displaced posterior elbow fat pad after intra-articular trauma",
+  "concept": "Identify how blood within the elbow joint lifts the posterior intracapsular extrasynovial fat pad into view despite an initially invisible fracture line",
+  "asks": "radiologic anatomy"
+ },
+ {
+  "id": "q2260",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Flow-dependent gradients across a narrowed aortic valve",
+  "concept": "Use stress changes in both valve area and mean pressure gradient to distinguish a fixed obstruction from incomplete opening caused by low resting forward flow",
+  "asks": "interpret stress hemodynamics"
+ },
+ {
+  "id": "q2261",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transvenous lead interference with tricuspid closure",
+  "concept": "Distinguish focal mechanical lead impingement from annular dilation or paravalvular infection when new regurgitation follows device implantation",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q2262",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sustained abdominojugular response to augmented venous return",
+  "concept": "Interpret persistent versus brief elevation of jugular venous pressure during an increase in central venous return without breath holding",
+  "asks": "physical examination physiology"
+ },
+ {
+  "id": "q2263",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bilateral renal cortical necrosis after obstetric shock",
+  "concept": "Recognize the characteristic bilateral perfusion distribution behind persistent anuria after severe obstetric hemorrhage and disseminated coagulation",
+  "asks": "clinicopathologic diagnosis"
+ },
+ {
+  "id": "q2264",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Multifocal nerve ischemia in eosinophilic small-vessel vasculitis",
+  "concept": "Localize sequential painful axonal mononeuropathies to occlusion of epineurial vessels in a biopsy-proven vasculitic phenotype",
+  "asks": "peripheral nerve pathology"
+ },
+ {
+  "id": "q2265",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Squamous papilloma of the nasal vestibule",
+  "concept": "Read the direction of papillary growth and squamous surface differentiation in an actual nasal specimen to classify the lesion",
+  "asks": "interpret a tissue specimen"
+ },
+ {
+  "id": "q2266",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Posthypercapnic alkalosis",
+  "concept": "Read consecutive blood gases to explain alkalemia immediately after rapid correction of longstanding respiratory acidosis",
+  "asks": "mechanism of the second blood gas"
+ },
+ {
+  "id": "q2267",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Peritransplant lymphocele",
+  "concept": "Differentiate a lymphocele causing extrinsic graft ureter obstruction from a urine leak using sampled fluid chemistry and anatomic findings",
+  "asks": "most likely nature of the collection"
+ },
+ {
+  "id": "q2268",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Osmotic nephrosis after sucrose-stabilized immunoglobulin",
+  "concept": "Infer uptake of filtered stabilizer into proximal tubular lysosomes from vacuolization and kidney injury after a change of immunoglobulin formulation",
+  "asks": "basis of the biopsy finding"
+ },
+ {
+  "id": "q2269",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delta bilirubin after relief of biliary obstruction",
+  "concept": "Use prolonged direct-reacting serum bilirubin with resolving bilirubinuria to identify a circulating albumin-bound fraction",
+  "asks": "persistent laboratory abnormality"
+ },
+ {
+  "id": "q2270",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental regulation of lactase persistence",
+  "concept": "Interpret developmental reporter data to distinguish continuing enhancer-dependent transcription from altered catalytic properties of lactase",
+  "asks": "mechanism of dietary lactose tolerance"
+ },
+ {
+  "id": "q2271",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antigen-dependent gastric MALT lymphoma",
+  "concept": "Explain regression of an early gastric B-cell lymphoma after eradication of Helicobacter pylori",
+  "asks": "mechanism of tumor regression"
+ },
+ {
+  "id": "q2272",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Central ACTH gradient in pituitary Cushing disease",
+  "concept": "Interpret inferior petrosal-to-peripheral ratios to localize ACTH secretion despite an equivocal pituitary image",
+  "asks": "localization by venous sampling"
+ },
+ {
+  "id": "q2273",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fluid reclamation in the efferent ductules",
+  "concept": "Use preserved sperm output and excess fluid between the rete testis and epididymis to infer failed epithelial reabsorption in the efferent ductules",
+  "asks": "localize altered fluid handling"
+ },
+ {
+  "id": "q2274",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Red degeneration of a uterine leiomyoma in pregnancy",
+  "concept": "Infer hemorrhagic infarction within a known leiomyoma from local pain, evolution during pregnancy and a peripheral blood-product signal",
+  "asks": "pathologic basis of the acute change"
+ },
+ {
+  "id": "q2275",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucagon and hepatic glycogen availability during fasting",
+  "concept": "Interpret a brief glucagon challenge across nutritional states with differing liver glycogen but preserved hepatic signaling",
+  "asks": "reason for attenuated acute response"
+ },
+ {
+  "id": "q2276",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient neonatal uterine bleeding",
+  "concept": "Infer withdrawal of placental sex steroid support from brief vaginal spotting in a clinically well neonate",
+  "asks": "immediate physiological trigger"
+ },
+ {
+  "id": "q2277",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "HHV-8-associated primary effusion lymphoma",
+  "concept": "Diagnose a malignant serous-cavity lymphoid proliferation using cell lineage, viral staining and absence of a mass",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q2278",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscle AMP deaminase deficiency",
+  "concept": "Use relative lactate and ammonia responses during controlled exercise to identify the impaired muscle reaction",
+  "asks": "interpret paired exercise responses"
+ },
+ {
+  "id": "q2279",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced acetaldehyde oxidation after dietary ethanol",
+  "concept": "Use similar circulating ethanol profiles and prolonged acetaldehyde accumulation to localize a metabolic bottleneck after a small alcoholic drink",
+  "asks": "impaired conversion"
+ },
+ {
+  "id": "q2280",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Electrolyte-exclusion pseudohyponatremia in severe lipemia",
+  "concept": "Explain discordant sodium results in prediluted and undiluted plasma under conditions of a reduced plasma water fraction",
+  "asks": "basis of the discrepant values"
+ },
+ {
+  "id": "q2281",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Additive interaction in a factorial trial",
+  "concept": "Use all four randomized treatment means to calculate the interaction contrast as a difference of two treatment effects",
+  "asks": "interpret a factorial trial graph"
+ },
+ {
+  "id": "q2282",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Household radiation concern after a conventional radiograph",
+  "concept": "Address whether an external-beam x-ray leaves radioactive material in the patient and distinguish it from procedures using a radiopharmaceutical",
+  "asks": "best explanation"
+ },
+ {
+  "id": "q2283",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Distinguishing an adverse drug effect from an allergy",
+  "concept": "Clarify a recorded reaction and preserve the specific intolerance in the record while explaining why it does not establish an immediate allergy",
+  "asks": "best response"
+ },
+ {
+  "id": "q2284",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Unexpected oral intake before elective anesthesia",
+  "concept": "Elicit the type, amount and timing of oral intake and communicate it to the anesthesia team for individualized reassessment without shaming the patient",
+  "asks": "best response"
  }
 ]
