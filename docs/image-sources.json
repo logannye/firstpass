@@ -681,6 +681,54 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1174-wrist-reconstruction.jpg",
+      "sha256": "97967ad7677a4ea36aa00c8baac5cbcaeff10a1d26b7fff1d8be06c53b8fe3eb",
+      "bytes": 51935,
+      "width": 593,
+      "height": 741,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:3D-rendered CT of Barton's fracture.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:3D-rendered_CT_of_Barton%27s_fracture.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1188-tissue-field.jpg",
+      "sha256": "98ce75fcd77221a2bf38f7a6ee676120aafd931dad38d88b06fa6e52c7bf2062",
+      "bytes": 263928,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of necrotizing appendicitis, high magnification.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_necrotizing_appendicitis,_high_magnification.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1190-resection-field.jpg",
+      "sha256": "7af992fda215b32471ec54c349986d621a29954d788ea2acd388de692c628256",
+      "bytes": 115037,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of seminoma, high magnification.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_seminoma,_high_magnification.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }

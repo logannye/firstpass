@@ -1,5 +1,5 @@
 {
-  "total": 41,
+  "total": 44,
   "cdc": {
     "count": 13,
     "library": "https://phil.cdc.gov/",
@@ -25,7 +25,7 @@
     ]
   },
   "cc0": {
-    "count": 12,
+    "count": 15,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="455" height="260" viewBox="0 0 455 260" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="455" height="260" fill="#fff"/>
+<text x="247" y="19" text-anchor="middle" font-size="15" font-weight="bold">Left atrial pressure</text>
+<rect x="157" y="37" width="140.4" height="157" fill="#eee" stroke="none" stroke-width="0"/>
+<text x="227.2" y="52" text-anchor="middle" font-size="11">Ventricular systole</text>
+<line x1="67" y1="37" x2="67" y2="194" stroke="#000" stroke-width="1.5"/>
+<line x1="67" y1="194" x2="427" y2="194" stroke="#000" stroke-width="1.5"/>
+<text x="18" y="121" text-anchor="middle" font-size="12" transform="rotate(-90 18 121)">Pressure (mm Hg)</text>
+<line x1="62" y1="194" x2="67" y2="194" stroke="#000" stroke-width="1.5"/>
+<text x="55" y="198" text-anchor="end" font-size="11">0</text>
+<line x1="62" y1="157" x2="67" y2="157" stroke="#000" stroke-width="1.5"/>
+<text x="55" y="161" text-anchor="end" font-size="11">10</text>
+<line x1="62" y1="120" x2="67" y2="120" stroke="#000" stroke-width="1.5"/>
+<text x="55" y="124" text-anchor="end" font-size="11">20</text>
+<line x1="62" y1="83" x2="67" y2="83" stroke="#000" stroke-width="1.5"/>
+<text x="55" y="87" text-anchor="end" font-size="11">30</text>
+<line x1="62" y1="46" x2="67" y2="46" stroke="#000" stroke-width="1.5"/>
+<text x="55" y="50" text-anchor="end" font-size="11">40</text>
+<path d="M67 168.1 L95.8 168.1 L117.4 153.3 L139 164.4 L157 160.7 L175 157 L203.8 168.1 L232.6 166.3 L265 160.7 L295.6 153.3 L315.4 164.4 L344.2 168.1 L427 168.1" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M67 157 L95.8 157 L117.4 145.9 L139 157 L157 153.3 L178.6 149.6 L221.8 127.4 L257.8 97.8 L292 64.5 L301 75.6 L319 123.7 L337 149.6 L358.6 157 L427 157" fill="none" stroke="#111" stroke-width="2"/>
+<text x="246" y="217" text-anchor="middle" font-size="12">Time through one cardiac cycle</text>
+<line x1="111" y1="237" x2="139" y2="237" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="146" y="242" text-anchor="start" font-size="12">Before</text>
+<line x1="248" y1="237" x2="276" y2="237" stroke="#000" stroke-width="2"/>
+<text x="283" y="242" text-anchor="start" font-size="12">After</text>
+</svg>
