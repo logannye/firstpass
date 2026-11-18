@@ -19870,5 +19870,325 @@
   "diagnosis": "Request to assume a close relative’s ongoing medical care",
   "concept": "Respond to an adult sibling seeking regular treatment for a sensitive condition by facilitating independent ongoing assessment while offering appropriate support",
   "asks": "choose a response to a family request"
+ },
+ {
+  "id": "q2485",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary protein needed during catch-up growth",
+  "concept": "Convert protein deposited as new tissue to dietary protein using a supplied growth utilization fraction before adding the dietary maintenance requirement",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2486",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte lipid peroxidation in abetalipoproteinemia",
+  "concept": "Localize the nutritional defect in membrane oxidative protection using serum lipoproteins and a controlled membrane antioxidant rescue",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2487",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet-type von Willebrand disorder",
+  "concept": "Localize enhanced low-dose ristocetin responsiveness to the platelet receptor versus the plasma ligand using reciprocal mixtures",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2488",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inguinal lymphogranuloma venereum",
+  "concept": "Distinguish staged genital and unilateral nodal illness from other infectious causes of genital ulcers and adenopathy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2489",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Defective cytotoxic lymphocyte degranulation",
+  "concept": "Separate failure of granule exocytosis from low perforin synthesis using stimulated surface CD107a and intracellular protein content",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2490",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pyruvate kinase assay after red cell transfusion",
+  "concept": "Interpret a normal mixed-sample red cell enzyme activity after transfusion in a child with chronic nonspherocytic hemolysis",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2491",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Renal salt wasting after subarachnoid hemorrhage",
+  "concept": "Use directly measured sodium balance and volume contraction to differentiate natriuretic hyponatremia from predominantly water-retaining causes",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2492",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tick paralysis",
+  "concept": "Recognize rapidly reversible ascending weakness with areflexia after removal of an attached tick in a North American child",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2493",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vertical gaze holding by the interstitial nucleus of Cajal",
+  "concept": "Distinguish an impaired vertical eye-position integrator from impairment of burst generation, visual detection or extraocular muscle action",
+  "asks": "localization"
+ },
+ {
+  "id": "q2494",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Audiovisual fusion during speech perception",
+  "concept": "Distinguish integration of conflicting visual and auditory phonetic cues from simple dominance of either input",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2495",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased urinary calcium during a higher-protein diet",
+  "concept": "Use calcium isotope balance to determine the source of additional urinary calcium during controlled feeding",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2496",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscle composition during nutritional assessment",
+  "concept": "Use a calibrated CT attenuation distribution to distinguish lipid infiltration from preserved contractile tissue despite equal thigh area",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2497",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pyogenic sacroiliitis",
+  "concept": "Localize bacteremic posterior pelvic pain to the sacroiliac joint rather than the hip, lumbar disc or psoas compartment",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2498",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Complete distal biceps tendon avulsion",
+  "concept": "Identify which tendon injury disproportionately reduces resisted supination with residual elbow flexion after eccentric loading",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2499",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Collateral flow in aortic coarctation",
+  "concept": "Reconcile a modest arm-leg pressure difference with focal isthmic narrowing and extensive vessels supplying the descending aorta",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2500",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coronary plaque erosion",
+  "concept": "Identify the substrate for acute thrombosis when serial sections preserve the fibrous cap and show surface endothelial loss",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2501",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional contraction timing in left bundle branch block",
+  "concept": "Use segmental strain during ejection to identify mechanically early septal shortening and delayed lateral contraction",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2502",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Forward flow during afterload reduction in mitral regurgitation",
+  "concept": "Interpret increased aortic flow during a fall in systemic resistance when total ventricular stroke volume is unchanged",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2503",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pleuroperitoneal communication during peritoneal dialysis",
+  "concept": "Diagnose a dextrose-rich dialysate leak from incomplete fluid recovery and a unilateral transudate with glucose substantially above serum",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2504",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Unbound filtration versus net renal secretion",
+  "concept": "Compare urinary drug excretion with its unbound filtered load even when clearance defined using total concentration lies below GFR",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2505",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Renal oncocytoma",
+  "concept": "Diagnose an oncocytic renal epithelial neoplasm using bland nested morphology, abundant mitochondria and sparse CK7 rather than gross appearance alone",
+  "asks": "identify the renal tumor"
+ },
+ {
+  "id": "q2506",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bicarbonate buffering at the exercise gas-exchange threshold",
+  "concept": "Locate the V-slope breakpoint and identify the source of carbon dioxide output above the earlier linear oxygen relationship",
+  "asks": "read an exercise gas-exchange plot"
+ },
+ {
+  "id": "q2507",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prolyl hydroxylase inhibition during treatment of renal anemia",
+  "concept": "Identify HIF-alpha stabilization as the cause of increased endogenous erythropoietin after therapy in adequately oxygenated blood",
+  "asks": "infer a drug mechanism"
+ },
+ {
+  "id": "q2508",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Main-duct intraductal papillary mucinous neoplasm",
+  "concept": "Distinguish a mucin-producing main pancreatic duct neoplasm from cystic lesions that do not typically communicate with the duct",
+  "asks": "identify a pancreatic lesion"
+ },
+ {
+  "id": "q2509",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron-refractory iron deficiency anemia",
+  "concept": "Identify excessive hepcidin relative to iron status in hereditary iron-refractory anemia with poor oral absorption and a partial intravenous response",
+  "asks": "infer dysregulation of an iron-control signal"
+ },
+ {
+  "id": "q2510",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic hepatitis E during transplant immunosuppression",
+  "concept": "Classify an ongoing hepatitis E infection using persistent viremia despite an inadequate serologic response",
+  "asks": "interpret virologic follow-up"
+ },
+ {
+  "id": "q2511",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pregnancy-limited hyperthyroidism from increased TSH receptor sensitivity to hCG",
+  "concept": "Read the relative hCG concentrations at half receptor activation and differentiate ligand hypersensitivity from increased ligand production",
+  "asks": "interpret an endocrine dose-response plot"
+ },
+ {
+  "id": "q2512",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Familial dysalbuminemic hyperthyroxinemia",
+  "concept": "Reconcile assay-dependent free hormone, normal TSH and increased albumin binding in a clinically euthyroid family",
+  "asks": "infer a hormone-binding abnormality"
+ },
+ {
+  "id": "q2513",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Insulin-derived amyloidosis at a repeatedly used injection site",
+  "concept": "Pair the identity of a local amyloid precursor with altered insulin absorption after moving injections away from the lesion",
+  "asks": "predict the consequence of a site change"
+ },
+ {
+  "id": "q2514",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective final oxidation defect in aldosterone synthesis",
+  "concept": "Localize an isolated mineralocorticoid defect from high renin and a marked rise of 18-hydroxycorticosterone relative to aldosterone",
+  "asks": "identify a steroid pathway reaction"
+ },
+ {
+  "id": "q2515",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal dietary iodide and milk production",
+  "concept": "Infer active delivery of maternal iodide to human milk against a concentration gradient during lactation",
+  "asks": "explain nutrient transfer"
+ },
+ {
+  "id": "q2516",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Flea-borne murine typhus",
+  "concept": "Diagnose typhus-group infection in a coastal Texas patient using epidemiology, exposure and paired serology",
+  "asks": "identify a febrile illness"
+ },
+ {
+  "id": "q2517",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "First-pass intestinal metabolism of glutamate",
+  "concept": "Use portal tracer recovery before hepatic passage to determine the site and amount of conversion of dietary glutamate carbon",
+  "asks": "interpret intestinal nutrient handling"
+ },
+ {
+  "id": "q2518",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dihydropyrimidine dehydrogenase deficiency during fluorouracil therapy",
+  "concept": "Link unusually early fluorouracil toxicity to deficient reductive pyrimidine catabolism in a patient with abnormal endogenous uracil metabolism",
+  "asks": "infer a drug metabolism defect"
+ },
+ {
+  "id": "q2519",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Epidermolysis bullosa acquisita affecting anchoring fibrils",
+  "concept": "Infer the extracellular target of a mechanobullous disorder using scarring, milia and dermal-floor staining on split skin",
+  "asks": "identify a structural protein"
+ },
+ {
+  "id": "q2520",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Individual prediction and mean response intervals",
+  "concept": "Compare the half-widths of individual prediction and conditional mean confidence intervals at a specified predictor value",
+  "asks": "interpret two regression intervals"
+ },
+ {
+  "id": "q2521",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Complier treatment effect in a randomized encouragement trial",
+  "concept": "Divide the effect of randomized encouragement on outcome by the change in treatment uptake under valid instrumental variable assumptions",
+  "asks": "estimate a causal risk difference"
+ },
+ {
+  "id": "q2522",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Access for a service dog during a surgical admission",
+  "concept": "Plan care for a service animal during a sterile procedure without unnecessarily excluding it throughout the admission",
+  "asks": "select the most appropriate response"
+ },
+ {
+  "id": "q2523",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Mediating contact with a deceased organ donor’s family",
+  "concept": "Offer confidential correspondence while respecting separate decisions about exchanging identities",
+  "asks": "select the appropriate response"
+ },
+ {
+  "id": "q2524",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Assessing caregiver capability before a home care plan",
+  "concept": "Address a specific demonstrated limitation before relying on a willing family member for ongoing technical care at home",
+  "asks": "choose the appropriate response"
  }
 ]
