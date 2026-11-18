@@ -108,7 +108,15 @@ test('every picture has a source on record, and the record matches the file', ()
       assert.ok(i.creditTitle, `${i.file}: a CC BY work must be credited by title`);
       assert.match(i.originUrl ?? '', /^https:\/\/(doi\.org|www\.flickr\.com)\//, `${i.file}: a CC BY work must link to its source`);
     }
-    if (i.group === 'cdc') assert.match(i.author, /^CDC\/\S/, `${i.file}: a CDC image is credited to CDC and its provider`);
+    if (i.group === 'cdc') {
+      if (i.author === 'CDC') {
+        assert.equal(i.contentProvider, 'CDC', `${i.file}: record the sole provider named by PHIL`);
+        assert.equal(i.photoCredit, null, `${i.file}: record the absence of an individual photo credit`);
+        assert.match(i.originUrl ?? '', /^https:\/\/phil\.cdc\.gov\/Details\.aspx\?pid=\d+$/, `${i.file}: link the individual PHIL record`);
+      } else {
+        assert.match(i.author, /^CDC\/\S/, `${i.file}: credit CDC and its named provider`);
+      }
+    }
   }
 });
 

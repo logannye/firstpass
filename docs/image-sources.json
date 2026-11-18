@@ -1194,6 +1194,40 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2665-bladder-section.jpg",
+      "sha256": "cbb97a3df63df8945c2314c2ce92302d830370e24321a98f09166bfe13d082cd",
+      "bytes": 272470,
+      "width": 980,
+      "height": 654,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Edwin P. Ewing, Jr.",
+      "commonsTitle": "File:Schistosoma bladder histopathology.jpeg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Schistosoma_bladder_histopathology.jpeg",
+      "origin": "CDC Public Health Image Library, image 34",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=34",
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2679-peripheral-field.jpg",
+      "sha256": "bed6277c911490b3a4953263be8351e5204c6287ca38826646d2a49047c539fa",
+      "bytes": 92873,
+      "width": 980,
+      "height": 645,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC",
+      "commonsTitle": "File:T. cruzi trypomastigotes in peripheral blood smear.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:T._cruzi_trypomastigotes_in_peripheral_blood_smear.jpg",
+      "origin": "CDC Public Health Image Library, image 21029",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=21029",
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer.",
+      "contentProvider": "CDC",
+      "photoCredit": null
     }
   ]
 }

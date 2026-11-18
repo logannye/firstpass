@@ -1,0 +1,259 @@
+{
+  "range": [
+    2645,
+    2684
+  ],
+  "reviewedRevision": "88d6476e07b537701d0298f5a724602a5041a762",
+  "reviewedAt": "2026-11-18T20:05:00Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "52b6b50307c6910eaa89d0e8ea97f7cb6c0ef263c83b0e96ca212d194d4ec885",
+  "sourceChecks": {
+    "total": 241,
+    "printedFirstAidPage": 94,
+    "caseOrSupplementalSource": 147
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 56,
+    "quartiles": [
+      76,
+      86,
+      110
+    ],
+    "maximum": 143,
+    "optionMedian": 7,
+    "choices": {
+      "5": 27,
+      "6": 7,
+      "4": 6
+    },
+    "figures": 7,
+    "tables": 4,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 4,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 5
+  },
+  "blindReview": [
+    {
+      "id": "q2645",
+      "selected": "C",
+      "reason": "Protein-triggered hyperinsulinemic hypoketotic hypoglycemia with persistent hyperammonemia points to gain of glutamate dehydrogenase activity, which leucine activates."
+    },
+    {
+      "id": "q2646",
+      "selected": "C",
+      "reason": "Retinoic acid during intestinal priming programs T-cell expression of alpha4beta7 integrin and CCR9, enabling gut homing."
+    },
+    {
+      "id": "q2647",
+      "selected": "D",
+      "reason": "Red-cell cation and water loss concentrates hemoglobin and permits greater swelling before osmotic lysis."
+    },
+    {
+      "id": "q2648",
+      "selected": "A",
+      "reason": "Binucleated late erythroblasts, ineffective erythropoiesis and the discontinuous subplasmalemmal double membrane identify CDA II."
+    },
+    {
+      "id": "q2649",
+      "selected": "A",
+      "reason": "Wall adhesion rises from 24 to 48. Increasing hematocrit increases platelet margination with a fixed platelet count."
+    },
+    {
+      "id": "q2650",
+      "selected": "D",
+      "reason": "Selective interruption of preganglionic lacrimal secretomotor fibers in the middle fossa implicates the greater petrosal nerve."
+    },
+    {
+      "id": "q2651",
+      "selected": "A",
+      "reason": "Early macrocephaly with frontotemporal CSF enlargement precedes illness-triggered striatal injury and dystonia in glutaric acidemia type 1."
+    },
+    {
+      "id": "q2652",
+      "selected": "B",
+      "reason": "The level gap declines from 40 dB (60−20) to 4 dB (94−90), consistent with abnormal rapid loudness growth in the affected ear."
+    },
+    {
+      "id": "q2653",
+      "selected": "E",
+      "reason": "She remembers the rule and recognizes the cue but fails to initiate the planned action, an event-based prospective memory failure."
+    },
+    {
+      "id": "q2654",
+      "selected": "E",
+      "reason": "Pruritic monomorphic follicular pustules without comedones, with yeast on microscopy after antibiotics, indicate Malassezia folliculitis."
+    },
+    {
+      "id": "q2655",
+      "selected": "D",
+      "reason": "Stable independent clearance and rising excreted creatinine at the new steady state indicate increased creatinine generation from dietary creatine."
+    },
+    {
+      "id": "q2656",
+      "selected": "D",
+      "reason": "The fixed-geometry strontium phantom attenuates more strongly, biasing the reported areal bone mineral density upward."
+    },
+    {
+      "id": "q2657",
+      "selected": "D",
+      "reason": "Axillary adherent yellow sheaths containing gram-positive coryneform rods indicate trichobacteriosis."
+    },
+    {
+      "id": "q2658",
+      "selected": "A",
+      "reason": "At fixed voltage, a fivefold increase in current indicates resistance has fallen from 500 to 100 ohms. An intermittent path through worn insulation explains local paced pectoral stimulation and the positional change. A conductor gap would raise resistance, and a displaced intracardiac tip is not seen."
+    },
+    {
+      "id": "q2659",
+      "selected": "A",
+      "reason": "Absolute perfusion in the collateral bed falls from 0.9 to 0.6 with stress while the reference bed rises, supporting steal."
+    },
+    {
+      "id": "q2660",
+      "selected": "C",
+      "reason": "Subtract the normal 880-ms sinus cycle from the 1,570-ms interval between last paced atrial activation and spontaneous sinus activity."
+    },
+    {
+      "id": "q2661",
+      "selected": "C",
+      "reason": "Familial preexcitation, later conduction block and glycogen-filled hypertrophied cardiomyocytes indicate PRKAG2 syndrome."
+    },
+    {
+      "id": "q2662",
+      "selected": "A",
+      "reason": "A chronic rheumatoid effusion with cholesterol crystals, low triglycerides and absent chylomicrons is a pseudochylothorax."
+    },
+    {
+      "id": "q2663",
+      "selected": "D",
+      "reason": "The transplanted ureter depends on donor renal artery branches accompanying periureteral tissue; native pelvic sources are severed."
+    },
+    {
+      "id": "q2664",
+      "selected": "C",
+      "reason": "Average speed is 240 cm³/s divided by 120 cm² = 2 cm/s. Slower convective transport increases the relative importance of diffusion downstream."
+    },
+    {
+      "id": "q2665",
+      "selected": "D",
+      "reason": "The section shows clusters of outlined oval eggs in the bladder wall. Endemic freshwater exposure, terminal hematuria, and bilateral intrinsic distal ureteral narrowing fit chronic urogenital schistosomiasis with granulomatous inflammation healing by fibrosis."
+    },
+    {
+      "id": "q2666",
+      "selected": "E",
+      "reason": "A contrast focus within an old tuberculous cavity fills directly with a pulmonary arterial branch before the left atrium, indicating a Rasmussen pseudoaneurysm."
+    },
+    {
+      "id": "q2667",
+      "selected": "F",
+      "reason": "Disseminated stable peritoneal nodules after traumatic splenic rupture sequester heat-damaged autologous red cells, indicating implanted splenic tissue."
+    },
+    {
+      "id": "q2668",
+      "selected": "B",
+      "reason": "Excess active trypsin generated by mutant cationic trypsinogen favors premature intrapancreatic activation of digestive enzymes and acinar injury."
+    },
+    {
+      "id": "q2669",
+      "selected": "C",
+      "reason": "Pancreatic lipase preferentially removes outer acyl groups, leaving central palmitate esterified in 2-monoacylglycerol and less available for calcium soap formation."
+    },
+    {
+      "id": "q2670",
+      "selected": "B",
+      "reason": "Crofelemer inhibits apical chloride secretion downstream of both calcium and cAMP signaling, reducing osmotic water secretion."
+    },
+    {
+      "id": "q2671",
+      "selected": "E",
+      "reason": "During the stable collection period, plasma glucose times measured GFR gives a filtered glucose load of about 156 mg/min in the carrier and 158 mg/min in the sibling. The carrier excretes glucose despite the slightly lower load. This points to reduced proximal tubular reabsorption and fits the lower renal glucose threshold associated with HNF1A variants."
+    },
+    {
+      "id": "q2672",
+      "selected": "B",
+      "reason": "Previously normal digits subsequently lose perfusion and tissue from a constricting amniotic band, a disruption."
+    },
+    {
+      "id": "q2673",
+      "selected": "C",
+      "reason": "Acute chorioamnionitis in reflected membranes reflects a maternal inflammatory response; funisitis reflects fetal neutrophils leaving umbilical vessels."
+    },
+    {
+      "id": "q2674",
+      "selected": "B",
+      "reason": "Transplacental methimazole wears off while maternal stimulatory IgG persists, unmasking neonatal Graves hyperthyroidism."
+    },
+    {
+      "id": "q2675",
+      "selected": "A",
+      "reason": "The plasma activity assay depends on substrate as well as enzyme. More hepatic angiotensinogen can raise product formation despite less circulating renin."
+    },
+    {
+      "id": "q2676",
+      "selected": "A",
+      "reason": "A N-acetylglutamate analogue restores the allosteric activation required by preexisting CPS I."
+    },
+    {
+      "id": "q2677",
+      "selected": "C",
+      "reason": "ApoB100 persists but postprandial apoB48 disappears and intestinal triglyceride accumulates, localizing the defect to enterocyte chylomicron export."
+    },
+    {
+      "id": "q2678",
+      "selected": "A",
+      "reason": "Lonafarnib inhibits farnesyltransferase and reduces abnormal progerin membrane anchoring without correcting splicing."
+    },
+    {
+      "id": "q2679",
+      "selected": "E",
+      "reason": "Extracellular curved flagellated trypomastigotes with kinetoplasts plus unilateral eyelid swelling and acute systemic illness in Bolivia fit T cruzi."
+    },
+    {
+      "id": "q2680",
+      "selected": "D",
+      "reason": "Individual patients are randomized. Repeated fields and biopsies within a patient supply nested observations."
+    },
+    {
+      "id": "q2681",
+      "selected": "C",
+      "reason": "Baseline odds of 1/4 and 1 are halved to 1/8 and 1/2. Conversion back to risk gives about 11% and 33%."
+    },
+    {
+      "id": "q2682",
+      "selected": "C",
+      "reason": "The patient requests an independent interpreter and needs tactile signing for complex decisions. Arrange that accommodation and contact her accessibly."
+    },
+    {
+      "id": "q2683",
+      "selected": "C",
+      "reason": "Stop the optional tool when consent is withdrawn and continue the conversation using manual documentation."
+    },
+    {
+      "id": "q2684",
+      "selected": "D",
+      "reason": "Confirm an accessible bridge supply through follow-up and arrange an authorized handoff so antiseizure treatment continues."
+    }
+  ]
+}

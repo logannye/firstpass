@@ -1,9 +1,10 @@
 {
-  "total": 73,
+  "total": 75,
   "cdc": {
-    "count": 15,
+    "count": 17,
     "library": "https://phil.cdc.gov/",
     "contributors": [
+      "CDC",
       "Dr. Brinkman",
       "Dr. D.S. Martin",
       "Dr. Daniel P. Perl",
