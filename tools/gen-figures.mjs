@@ -7295,6 +7295,191 @@ function ribosomeDistribution2004() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="385" height="219" viewBox="0 0 385 219" role="img" aria-label="Ribosomes occupy the whole coding region before the change. The first quarter then the first half lose occupancy, while downstream parts retain ribosomes."><rect width="385" height="219" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#294652"><text x="14" y="24">Ribosome occupancy by position on messenger RNA</text>' + tracks + '<text x="90" y="186">Start codon</text><text x="328" y="186" text-anchor="end">Stop codon</text><text x="208" y="208" text-anchor="middle">Position along coding region →</text></g></svg>';
 }
 
+function volumeDistributions2044() {
+  const b = [],
+    x = v => 53 + (v - 35) * 3.23,
+    y = v => 194 - v * 2550;
+  b.push(text(232, 19, 'Red-cell volume distributions', {
+    bold: true,
+    size: 16
+  }));
+  b.push(line(x(35), 194, x(145), 194), line(x(35), 194, x(35), 42));
+  for (const v of [40, 65, 90, 115, 140]) b.push(line(x(v), 194, x(v), 200), text(x(v), 216, v));
+  b.push(text(232, 237, 'Red-cell volume (fL)'), text(18, 119, 'Relative frequency', {
+    rotate: -90
+  }));
+  const density = (v, m, s) => Math.exp(-0.5 * ((v - m) / s) ** 2) / (s * Math.sqrt(2 * Math.PI));
+  const vs = Array.from({
+    length: 111
+  }, (_, i) => 35 + i);
+  b.push(path(vs.map(v => [x(v), y(0.5 * density(v, 65, 7) + 0.5 * density(v, 115, 7))]), {
+    w: 2.7
+  }));
+  b.push(path(vs.map(v => [x(v), y(density(v, 90, 7))]), {
+    dash: '7 4',
+    w: 2.5
+  }));
+  b.push(line(73, 38, 99, 38, {
+    w: 2.5
+  }), text(105, 42, 'Patient 1', {
+    anchor: 'start'
+  }), line(276, 38, 302, 38, {
+    w: 2.5,
+    dash: '7 4'
+  }), text(308, 42, 'Patient 2', {
+    anchor: 'start'
+  }));
+  return doc(460, 251, b);
+}
+function hearingThresholds2044() {
+  const b = [],
+    xs = [77, 143, 209, 275, 341],
+    y = v => 69 + v * 4.1;
+  b.push(text(203, 19, 'Pure-tone thresholds in the left ear', {
+    bold: true,
+    size: 16
+  }));
+  for (const d of [0, 5, 10, 15, 20, 25, 30]) {
+    b.push(line(65, y(d), 357, y(d), {
+      stroke: '#ccc',
+      w: 1
+    }), text(56, y(d) + 4, d, {
+      anchor: 'end'
+    }));
+  }
+  b.push(line(65, y(0), 65, y(30)), text(17, 134, 'Threshold (dB HL)', {
+    rotate: -90
+  }));
+  [1, 2, 3, 4, 6].forEach((v, i) => b.push(text(xs[i], 211, v)));
+  b.push(text(208, 231, 'Frequency (kHz)'));
+  const orig = [5, 5, 5, 10, 10],
+    after = [5, 10, 15, 25, 15];
+  b.push(path(xs.map((v, i) => [v, y(orig[i])]), {
+    w: 1.8,
+    dash: '5 4'
+  }), path(xs.map((v, i) => [v, y(after[i])]), {
+    w: 1.8
+  }));
+  xs.forEach((v, i) => {
+    b.push(circle(v, y(orig[i]), 5.6), rect(v - 2.4, y(after[i]) - 2.4, 4.8, 4.8, {
+      fill: '#111'
+    }));
+  });
+  b.push(circle(42, 40, 5), text(52, 44, 'Baseline and 1 week', {
+    anchor: 'start'
+  }), rect(229, 37, 6, 6, {
+    fill: '#111'
+  }), text(241, 44, 'After concert', {
+    anchor: 'start'
+  }));
+  return doc(413, 245, b);
+}
+
+function kneeSpaces2044() {
+  const b = [],
+    y = v => 188 - v * 13;
+  b.push(text(216, 20, 'Medial compartment under stress', {
+    bold: true,
+    size: 16
+  }));
+  for (const v of [0, 2, 4, 6, 8, 10]) b.push(line(63, y(v), 383, y(v), {
+    w: 1,
+    stroke: '#ccc'
+  }), text(54, y(v) + 4, v, {
+    anchor: 'end'
+  }));
+  b.push(line(63, y(0), 63, y(10)), text(19, 126, 'Joint space (mm)', {
+    rotate: -90
+  }));
+  [[103, 4, '#fff'], [151, 6, '#777'], [252, 5, '#fff'], [300, 9, '#777']].forEach(([x, v, fill]) => {
+    b.push(rect(x, y(v), 40, 188 - y(v), {
+      fill
+    }), text(x + 20, y(v) - 5, v, {
+      size: 12
+    }));
+  });
+  b.push(text(145, 210, 'Extension'), text(297, 210, '20° flexion'), rect(130, 32, 14, 10), text(148, 42, 'Left', {
+    anchor: 'start'
+  }), rect(215, 32, 14, 10, {
+    fill: '#777'
+  }), text(233, 42, 'Right', {
+    anchor: 'start'
+  }));
+  return doc(420, 225, b);
+}
+function stressPressures2044() {
+  const b = [],
+    y = v => 218 - v * .78;
+  b.push(text(262, 19, 'Simultaneous ventricular and arterial pressures', {
+    bold: true,
+    size: 16
+  }));
+  for (const v of [0, 50, 100, 150, 200]) b.push(line(60, y(v), 465, y(v), {
+    stroke: '#ccc',
+    w: 1
+  }), text(51, y(v) + 4, v, {
+    anchor: 'end'
+  }));
+  b.push(line(60, y(0), 60, y(200)), text(17, 139, 'Pressure (mm Hg)', {
+    rotate: -90
+  }));
+  for (const [x, lv, as, ad] of [[160, 150, 120, 75], [370, 190, 100, 75]]) {
+    b.push(circle(x - 24, y(lv), 4.7, {
+      fill: '#151515'
+    }), text(x - 33, y(lv) + 4, lv, {
+      anchor: 'end'
+    }));
+    b.push(line(x + 18, y(as), x + 18, y(ad), {
+      w: 2.5
+    }), line(x + 10, y(as), x + 26, y(as)), line(x + 10, y(ad), x + 26, y(ad)), text(x + 32, y(as) + 4, as, {
+      anchor: 'start'
+    }), text(x + 32, y(ad) + 4, ad, {
+      anchor: 'start'
+    }));
+  }
+  b.push(circle(79, 37, 4, {
+    fill: '#111'
+  }), text(90, 41, 'Ventricular peak', {
+    anchor: 'start'
+  }), line(254, 33, 254, 41), line(248, 33, 260, 33), line(248, 41, 260, 41), text(270, 41, 'Aortic systolic–diastolic range', {
+    anchor: 'start'
+  }));
+  b.push(text(162, 241, 'Ordinary sinus beat'), text(365, 241, 'First sinus beat after pause'));
+  return doc(510, 258, b);
+}
+
+function reciprocalLines2044() {
+  const X = v => 61 + 91 * v,
+    Y = v => 177 - 18 * v;
+  const ticks = [0, 1, 2, 3].map(v => '<text x="' + X(v) + '" y="196" text-anchor="middle">' + v + '</text>').join('');
+  const grid = [0, 2, 4, 6, 8].map(v => '<path d="M61 ' + Y(v) + 'H339" stroke="#e0e7e8"/><text x="49" y="' + (Y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="406" height="219" viewBox="0 0 406 219" role="img" aria-label="Patient and control lines have equal slopes. The patient intercepts the vertical axis at four and the control at two."><rect width="406" height="219" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#294651"><text x="12" y="19">Reciprocal diffusing capacity (relative units)</text>' + grid + ticks + '<path d="M61 ' + Y(2) + 'L334 ' + Y(5) + '" stroke="#21576e" stroke-width="3" fill="none"/><path d="M61 ' + Y(4) + 'L334 ' + Y(7) + '" stroke="#915344" stroke-width="3" stroke-dasharray="7 3" fill="none"/><text x="340" y="' + (Y(5) + 3) + '">Control</text><text x="340" y="' + (Y(7) + 3) + '">Patient</text><text x="200" y="214" text-anchor="middle">Reciprocal blood reaction rate (relative units)</text></g></svg>';
+}
+function LHSeries2044() {
+  const xx = t => 67 + 44 * t;
+  function trace(base, peaks) {
+    let p = '';
+    for (let i = 0; i <= 150; i++) {
+      const t = i / 25;
+      let v = .14 + .035 * Math.sin(6 * t) + peaks.reduce((a, k) => a + .89 * Math.exp(-((t - k) ** 2) / .017), 0);
+      p += (i ? ' L' : 'M') + xx(t).toFixed(1) + ' ' + (base - 32 * v).toFixed(1);
+    }
+    return '<path d="' + p + '" stroke="#28677e" fill="none" stroke-width="2.2"/>';
+  }
+  const labels = [0, 1, 2, 3, 4, 5, 6].map(t => '<text x="' + xx(t) + '" y="190" text-anchor="middle">' + t + '</text>').join('');
+  const arrows = [.5, 2, 3.5, 5].map(t => '<path d="M' + xx(t) + ' 116v12m-3-4 3 4 3-4" stroke="#88583e" fill="none" stroke-width="1.4"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="396" height="216" viewBox="0 0 396 216" role="img" aria-label="Baseline has a single pulse. Following four marked GnRH doses, four LH pulses occur."><rect width="396" height="216" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#294653"><text x="12" y="19">Plasma LH (same relative scale)</text><text x="14" y="40">Baseline</text><path d="M66 86H333M66 174H333" stroke="#afc0c3"/>' + trace(86, [3.1]) + '<text x="14" y="109">GnRH doses (arrows)</text>' + arrows + trace(174, [.76, 2.26, 3.76, 5.26]) + labels + '<text x="198" y="209" text-anchor="middle">Time (hours)</text></g></svg>';
+}
+
+function transcriptSites2044() {
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="177" viewBox="0 0 420 177" role="img" aria-label="A is the last exon 1 base. B is the first intron base. C is an internal branchpoint adenosine and D the first exon 2 base."><rect width="420" height="177" fill="white"/><g font-family="Arial,sans-serif" fill="#274652" font-size="13"><text x="15" y="23">Precursor RNA, 5′ to 3′</text><rect x="31" y="65" width="78" height="28" fill="#d8e8ee" stroke="#476173"/><rect x="109" y="65" width="192" height="28" fill="#f4eee1" stroke="#957d53"/><rect x="301" y="65" width="81" height="28" fill="#d8e8ee" stroke="#476173"/><text x="67" y="84" text-anchor="middle">Exon 1</text><text x="171" y="84" text-anchor="middle">Intron</text><text x="343" y="84" text-anchor="middle">Exon 2</text><path d="M105 94l-12 22M113 94l13 22M250 94v22M305 94v22" stroke="#465f68" fill="none"/><text x="89" y="132" text-anchor="middle">A</text><text x="130" y="132" text-anchor="middle">B</text><text x="250" y="132" text-anchor="middle">C</text><text x="305" y="132" text-anchor="middle">D</text><text x="246" y="55" text-anchor="middle" font-size="12">Branchpoint A</text><path d="M250 58v10" stroke="#465f68"/><text x="12" y="84">5′</text><text x="387" y="84">3′</text></g></svg>';
+}
+function meanLog2044() {
+  const xx = v => 72 + 44 * v;
+  const ticks = [0, 1, 2, 3, 4, 5, 6].map(v => '<path d="M' + xx(v) + ' 43v93" stroke="#e2e8e9"/><text x="' + xx(v) + '" y="153" text-anchor="middle">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="385" height="189" viewBox="0 0 385 189" role="img" aria-label="On a log-base-two mean scale group X is at three and group Y at five."><rect width="385" height="189" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#294652"><text x="12" y="23">Mean of the transformed concentrations</text>' + ticks + '<text x="59" y="72" text-anchor="end">Group X</text><text x="59" y="117" text-anchor="end">Group Y</text><circle cx="' + xx(3) + '" cy="68" r="5" fill="#2a6479"/><circle cx="' + xx(5) + '" cy="113" r="5" fill="#2a6479"/><text x="204" y="177" text-anchor="middle">Mean log₂ concentration</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -7581,6 +7766,14 @@ export const FIGURES = {
   'q1987-pleural-curves.svg': pleuralCurves2004,
   'q1992-meal-study.svg': insulinPanels2004,
   'q1999-occupancy.svg': ribosomeDistribution2004,
+  'q2007-volumes.svg': volumeDistributions2044,
+  'q2012-hearing.svg': hearingThresholds2044,
+  'q2017-knee-gaps.svg': kneeSpaces2044,
+  'q2019-pressure-pairs.svg': stressPressures2044,
+  'q2026-gas-lines.svg': reciprocalLines2044,
+  'q2033-hormone-traces.svg': LHSeries2044,
+  'q2039-transcript-sites.svg': transcriptSites2044,
+  'q2041-marker-scale.svg': meanLog2044,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
