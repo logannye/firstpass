@@ -10590,5 +10590,325 @@
   "diagnosis": "Granular proxy access for a patient portal",
   "concept": "Match a capacitated adult’s desired caregiver role to authorized limited proxy access using a separately identified account",
   "asks": "physician response"
+ },
+ {
+  "id": "q1325",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-dependent fasting adaptation in early childhood",
+  "concept": "Explain earlier ketogenesis in young children by a high glucose requirement relative to available hepatic glycogen",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1326",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "B7–CD28 costimulation of naive T cells",
+  "concept": "Distinguish blockade of costimulation from failure of peptide presentation using a direct CD28 rescue in a benign model antigen assay",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1327",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thrombotic antiphospholipid syndrome",
+  "concept": "Recognize recurrent thrombosis with a persistent phospholipid-dependent inhibitor whose apparent anticoagulant effect occurs in vitro",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1328",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rheumatoid-factor activity in mixed cryoglobulinemia",
+  "concept": "Identify the immunoglobulin domain bound by monoclonal IgM in a mixed cryoglobulin containing polyclonal IgG",
+  "asks": "structure"
+ },
+ {
+  "id": "q1329",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Soft tick-borne relapsing fever",
+  "concept": "Diagnose a relapsing febrile spirochetal illness after overnight exposure in a western mountain cabin",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1330",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Light response of rod photoreceptors",
+  "concept": "Infer closure of cyclic-GMP-gated outer-segment cation channels from hyperpolarization and reduced transmitter output during illumination",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1331",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Prolonged grief disorder",
+  "concept": "Distinguish persistent loss-focused yearning, identity disruption and functional impairment beyond cultural expectations from major depression and ordinary grief",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1332",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conditioned autonomic fear with preserved declarative knowledge",
+  "concept": "Localize dissociation between learning of an autonomic conditioned response and explicit recognition of cue contingency",
+  "asks": "structure"
+ },
+ {
+  "id": "q1333",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Facial sweating in a postganglionic Horner syndrome",
+  "concept": "Explain preserved hemifacial sweating during disruption of oculosympathetic fibers traveling with the internal carotid artery",
+  "asks": "structure"
+ },
+ {
+  "id": "q1334",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced urate clearance after ethanol consumption",
+  "concept": "Use a purine-free dietary comparison and unchanged production to distinguish renal urate retention from increased urate generation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1335",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Skeletal calcium mobilization during mechanical unloading",
+  "concept": "Identify increased bone resorption as the source of urinary calcium after prolonged bed rest despite reduced PTH",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1336",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pasteurella cellulitis after a cat bite",
+  "concept": "Recognize rapidly progressive bite-associated cellulitis with a small gram-negative coccobacillus",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1337",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anterior interosseous motor neuropathy",
+  "concept": "Localize loss of thumb IP and index DIP flexion with preserved cutaneous sensation and thumb opposition",
+  "asks": "structure"
+ },
+ {
+  "id": "q1338",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Double aortic arch causing a complete vascular ring",
+  "concept": "Diagnose a complete vascular ring from respiratory and swallowing symptoms and paired aortic channels encircling the trachea and esophagus",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1339",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transfer of carbohydrate-derived acetyl units for hepatic fatty acid synthesis",
+  "concept": "Identify citrate as the mitochondrial export form that supplies cytosolic acetyl-CoA during carbohydrate-driven de novo lipogenesis",
+  "asks": "structure"
+ },
+ {
+  "id": "q1340",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical pulsus alternans in systolic dysfunction",
+  "concept": "Distinguish beat-to-beat variation in effective stroke volume from ectopy, respiration and electrical alternans",
+  "asks": "finding"
+ },
+ {
+  "id": "q1341",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Combined series and parallel vascular resistance",
+  "concept": "Calculate the resistance of a supplying segment in series with two parallel vascular beds receiving the same pressure difference",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1342",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hepatopulmonary syndrome with positional desaturation",
+  "concept": "Localize hypoxemia to intrapulmonary vascular dilatation using cirrhosis, orthodeoxia and delayed left-sided bubble appearance",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1343",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net renal acid excretion during a dietary acid load",
+  "concept": "Calculate diet-associated change in net acid excretion from ammonium, titratable acid and bicarbonate losses rather than urine pH alone",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1344",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myogenic autoregulation of an afferent arteriole",
+  "concept": "Infer intrinsic afferent smooth-muscle contraction from restoration of flow after a pressure step in a denervated preparation lacking tubular feedback",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1345",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interstitial pulmonary edema seen on chest radiograph",
+  "concept": "Interpret short horizontal peripheral lines on a genuine chest radiograph as fluid distending interlobular septa",
+  "asks": "radiographic anatomy"
+ },
+ {
+  "id": "q1346",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Medullary sponge kidney causing recurrent nephrolithiasis",
+  "concept": "Identify papillary collecting-duct ectasia from delayed contrast retention in the renal pyramids with medullary calcifications",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1347",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual starch intolerance with sacrosidase replacement",
+  "concept": "Distinguish sucrose hydrolysis restored by oral sacrosidase from persistent impairment of alpha-1,6 cleavage in starch-derived limit dextrins",
+  "asks": "nutrient digestion mechanism"
+ },
+ {
+  "id": "q1348",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Flow across a rectal portosystemic collateral",
+  "concept": "Trace portal-to-systemic flow through two labeled vessels at the rectum when portal pressure rises relative to iliac venous pressure",
+  "asks": "paired flow directions"
+ },
+ {
+  "id": "q1349",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute hepatitis E during pregnancy",
+  "concept": "Identify the enterically transmitted viral hepatitis associated with outbreak exposure and increased risk of serious illness in pregnancy after exclusion of hepatitis A and B",
+  "asks": "cause of hepatitis"
+ },
+ {
+  "id": "q1350",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Black pigment stones in chronic hemolysis",
+  "concept": "Connect increased bilirubin turnover to the predominant calcium salt in black gallbladder stones during chronic hemolysis",
+  "asks": "stone composition"
+ },
+ {
+  "id": "q1351",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Growth hormone receptor blockade in acromegaly",
+  "concept": "Use discordant circulating GH and IGF-1 changes with stable tumor size to infer peripheral GH receptor antagonism",
+  "asks": "site of drug action"
+ },
+ {
+  "id": "q1352",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cricothyroid denervation after superior thyroid pole surgery",
+  "concept": "Localize a selective loss of pitch elevation with preserved vocal fold abduction to the external superior laryngeal branch",
+  "asks": "nerve localization"
+ },
+ {
+  "id": "q1353",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ileal fat and peptide YY feedback on gastric emptying",
+  "concept": "Integrate distal nutrient stimulation and Y-receptor-dependent slowing of gastric emptying to identify a peptide YY contribution",
+  "asks": "gut hormone"
+ },
+ {
+  "id": "q1354",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient neonatal parathyroid suppression from maternal hypercalcemia",
+  "concept": "Infer fetal PTH suppression with subsequent fall in calcium after birth to a mother with primary hyperparathyroidism",
+  "asks": "neonatal endocrine response"
+ },
+ {
+  "id": "q1355",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Zonal anatomy of two coexisting prostatic lesions",
+  "concept": "Use periurethral obstruction and a separate firm posterior nodule to distinguish transition-zone hyperplasia from a peripheral-zone carcinoma",
+  "asks": "paired anatomic localization"
+ },
+ {
+  "id": "q1356",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Colonic fermentation of dietary resistant starch",
+  "concept": "Track a four-carbon luminal fuel for colonocytes to microbial fermentation of starch escaping small-bowel digestion",
+  "asks": "nutrient metabolism"
+ },
+ {
+  "id": "q1357",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bacillary angiomatosis in advanced HIV",
+  "concept": "Use neutrophil-rich vascular proliferation and clumped bacilli in an immunocompromised adult to distinguish a treatable infectious angiomatous lesion from Kaposi sarcoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1358",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of a coding exon from mature RNA with preserved genomic sequence",
+  "concept": "Read a mature RNA exon junction against an intact genomic map to infer exon skipping and an in-frame protein deletion",
+  "asks": "RNA processing and reading frame"
+ },
+ {
+  "id": "q1359",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limited whole-body drug removal during hemodialysis",
+  "concept": "Reconcile efficient removal of drug from blood crossing the dialyzer with small removal of total body stores due to a large volume of distribution",
+  "asks": "drug disposition"
+ },
+ {
+  "id": "q1360",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interpretation of a composite endpoint driven by nonfatal events",
+  "concept": "Separate the observed composite benefit from an imprecise estimate for its uncommon mortality component",
+  "asks": "trial interpretation"
+ },
+ {
+  "id": "q1361",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Hospital-control selection bias",
+  "concept": "Recognize distortion toward an apparent protective association when exposure disproportionately brings controls into the sampled hospital population",
+  "asks": "bias identification"
+ },
+ {
+  "id": "q1362",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Self-report of symptoms by an awake intubated patient",
+  "concept": "Establish a reliable nonvocal response and support direct symptom self-report before relying on family or behavioral impressions",
+  "asks": "physician next step"
+ },
+ {
+  "id": "q1363",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Confidential withdrawal from living kidney donor evaluation",
+  "concept": "Support an adult donor’s right to withdraw privately and offer the independent donor advocate without revealing a reason to the intended recipient",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1364",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to suspected inappropriate chart access",
+  "concept": "Address a possible confidentiality breach using an institutional access-log review without asserting wrongdoing or speculating about a staff member",
+  "asks": "physician response"
  }
 ]
