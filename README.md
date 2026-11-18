@@ -99,8 +99,7 @@ by, or produced by the FSMB or the NBME.
   clock and the schedule. Every question is original.
 - **Not a promise.** An exam day's report gives the percent correct on that
   day's questions. Nothing here predicts a result on the exam.
-- **Not a question bank.** The bank is smaller than a commercial one. Each question
-  has an approved explanation.
+- **Not a question bank.** The bank is smaller than a commercial one.
 - **Not a test center.** There is no check-in and no proctor, and a web page
   cannot lock a computer the way a testing workstation is locked.
 - **Not for a phone.** The exam screen has one layout, the exam's, so it is
