@@ -1228,8 +1228,9 @@ npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
 
 Logan approved the 40 explanations for q805–q844 together. The bank contains
 844 questions and 340 approved explanations. The remaining 504 questions
-await their first approved explanation. See `docs/APPROVED_EXPLANATIONS.md`
-for the review record.
+now have draft explanations in 25 review packets of 20 and one packet of four.
+The packet IDs and editorial notes are in `docs/EXPLANATION_REVIEW_PACKETS.md`.
+Prior approvals are recorded in `docs/APPROVED_EXPLANATIONS.md`.
 
 An explanation is the teaching text of one question. It is written as a
 draft, read by Logan, and shown to a student only after his review is
