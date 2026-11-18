@@ -1,0 +1,259 @@
+{
+  "range": [
+    1165,
+    1204
+  ],
+  "reviewedRevision": "a05c8c212498edd777a0eb2c0bc9e5b13093d23c",
+  "reviewedAt": "2026-11-18T11:19:22Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "cc9a6ea06834607aa80a2db09b3e0e005060ea73d722d391e0c4e22041b6b025",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 181,
+    "caseOrSupplementalSource": 59
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 54,
+    "quartiles": [
+      72,
+      95,
+      130
+    ],
+    "maximum": 153,
+    "optionMedian": 5.0,
+    "choices": {
+      "5": 32,
+      "6": 4,
+      "4": 4
+    },
+    "figures": 7,
+    "tables": 2,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 4
+  },
+  "blindReview": [
+    {
+      "id": "q1165",
+      "selected": "A",
+      "reason": "Dilute formula and extra bottles cause excess free-water intake, weight gain and hypotonic hyponatremia with neurologic symptoms."
+    },
+    {
+      "id": "q1166",
+      "selected": "D",
+      "reason": "The curves overlap during fibrin formation but diverge after tPA. Preserved clot turbidity indicates inhibition of fibrinolysis, as when tranexamic acid prevents plasminogen binding to fibrin."
+    },
+    {
+      "id": "q1167",
+      "selected": "E",
+      "reason": "Profound isolated thrombocytopenia eight days after transfusion, poor donor platelet increment and an alloantibody after prior pregnancies fit posttransfusion purpura."
+    },
+    {
+      "id": "q1168",
+      "selected": "B",
+      "reason": "Hemoconcentration, falling platelets and new serosal fluid at defervescence indicate the plasma-leak phase of dengue."
+    },
+    {
+      "id": "q1169",
+      "selected": "A",
+      "reason": "Idarucizumab is an antibody fragment that rapidly binds dabigatran and neutralizes its thrombin-inhibiting activity."
+    },
+    {
+      "id": "q1170",
+      "selected": "C",
+      "reason": "Poor intake and infection increase tissue protein catabolism, releasing leucine despite minimal dietary protein."
+    },
+    {
+      "id": "q1171",
+      "selected": "E",
+      "reason": "Right hypertropia worsens during depression of the adducted right eye and ipsilateral head tilt. This localizes to right superior oblique weakness."
+    },
+    {
+      "id": "q1172",
+      "selected": "B",
+      "reason": "Preserved elementary sensation with inability to recognize or visually match familiar objects palpated in the right hand localizes to the left parietal somatosensory association area."
+    },
+    {
+      "id": "q1173",
+      "selected": "D",
+      "reason": "Either ear can trigger the left stapedius reflex, confirming bilateral afferent function. Absent right-sided contraction with either stimulus localizes to the right facial motor supply to stapedius."
+    },
+    {
+      "id": "q1174",
+      "selected": "A",
+      "reason": "The reconstruction shows an intra-articular distal radial fragment. The proximal carpal row moves with the displaced rim fragment, establishing a Barton-type fracture-dislocation."
+    },
+    {
+      "id": "q1175",
+      "selected": "C",
+      "reason": "Asymmetric deep finger-flexor and quadriceps weakness with endomysial invasion and rimmed vacuoles indicates inclusion body myositis."
+    },
+    {
+      "id": "q1176",
+      "selected": "D",
+      "reason": "Increasing compartment pressure obstructs low-pressure venous outflow, raises venous pressure and narrows the arteriovenous capillary perfusion gradient before palpable pulses are lost."
+    },
+    {
+      "id": "q1177",
+      "selected": "B",
+      "reason": "Twisting injury followed by medial joint-line pain and a true fixed block to extension suggests a displaced bucket-handle fragment of the medial meniscus."
+    },
+    {
+      "id": "q1178",
+      "selected": "C",
+      "reason": "Tyramine in aged food enters adrenergic neurons and displaces vesicular norepinephrine when MAO is inhibited."
+    },
+    {
+      "id": "q1179",
+      "selected": "C",
+      "reason": "QTc changes from 0.400/√1.00 = 0.400 s to 0.360/√0.64 = 0.450 s. The increase is 50 ms."
+    },
+    {
+      "id": "q1180",
+      "selected": "D",
+      "reason": "An intramural hematoma compressing a nonatherosclerotic coronary artery postpartum is characteristic of spontaneous coronary dissection."
+    },
+    {
+      "id": "q1181",
+      "selected": "C",
+      "reason": "Acute mitral regurgitation after infarction sends left ventricular blood into the atrium during systole, giving the marked systolic V wave and pulmonary edema."
+    },
+    {
+      "id": "q1182",
+      "selected": "A",
+      "reason": "A pulmonary lesion with verrucous cutaneous dissemination and thick-walled, broad-based budding yeast after Great Lakes exposure favors Blastomyces dermatitidis."
+    },
+    {
+      "id": "q1183",
+      "selected": "B",
+      "reason": "Osmolar clearance is 2 × 450/300 = 3 mL/min. Free-water clearance is urine flow minus osmolar clearance, giving −1 mL/min."
+    },
+    {
+      "id": "q1184",
+      "selected": "A",
+      "reason": "The intestinal binder can capture dietary phosphate while the meal and polymer are in the lumen together."
+    },
+    {
+      "id": "q1185",
+      "selected": "B",
+      "reason": "Acanthocytes, red-cell casts and albuminuria place this bleeding at the glomerular capillary barrier."
+    },
+    {
+      "id": "q1186",
+      "selected": "C",
+      "reason": "Transient inspiratory glottic narrowing during peak exertion with rapid recovery identifies exercise-induced laryngeal obstruction."
+    },
+    {
+      "id": "q1187",
+      "selected": "D",
+      "reason": "The combined apparent absorption is (300 − 54)/300 = 0.82."
+    },
+    {
+      "id": "q1188",
+      "selected": "B",
+      "reason": "The actual field shows injured glands amid many acute inflammatory cells. Neutrophils between muscularis propria fibers would establish muscular involvement."
+    },
+    {
+      "id": "q1189",
+      "selected": "B",
+      "reason": "Prolonged relapsing diarrhea after uncooked produce, together with 9-µm spherical variably acid-fast oocysts, identifies Cyclospora."
+    },
+    {
+      "id": "q1190",
+      "selected": "C",
+      "reason": "The actual field shows seminoma-like large pale cells and smaller lymphocytes. The substantial AFP elevation supports an unsampled nonseminomatous component such as yolk sac tumor."
+    },
+    {
+      "id": "q1191",
+      "selected": "A",
+      "reason": "Calcium carbonate reduces levothyroxine absorption when taken concurrently. Lower free T4 and compensatory higher TSH follow."
+    },
+    {
+      "id": "q1192",
+      "selected": "A",
+      "reason": "The familial chimeric gene places aldosterone synthase expression under ACTH-responsive control. Suppressing ACTH therefore reduces aldosterone even with low renin."
+    },
+    {
+      "id": "q1193",
+      "selected": "B",
+      "reason": "Familial true hyperthyroxinemia without TSH suppression supports impaired pituitary thyroid hormone feedback."
+    },
+    {
+      "id": "q1194",
+      "selected": "D",
+      "reason": "After the ER signal peptide is removed, proinsulin travels through the Golgi and undergoes cleavage to insulin and C-peptide in maturing secretory granules."
+    },
+    {
+      "id": "q1195",
+      "selected": "B",
+      "reason": "A thyroid neuroendocrine neoplasm with localized Congo red-positive material suggests medullary thyroid carcinoma and calcitonin-derived amyloid."
+    },
+    {
+      "id": "q1196",
+      "selected": "A",
+      "reason": "Phenylalanine is converted to tyrosine upstream of nitisinone inhibition, adding to the tyrosine pool."
+    },
+    {
+      "id": "q1197",
+      "selected": "A",
+      "reason": "Prominent symmetric small-joint arthritis persisting well beyond a Caribbean febrile illness is typical of chikungunya."
+    },
+    {
+      "id": "q1198",
+      "selected": "C",
+      "reason": "Segmental overgrowth and differing variant allele fractions between tissues support a postzygotic activating variant in a subset of developing cells."
+    },
+    {
+      "id": "q1199",
+      "selected": "D",
+      "reason": "Competition by extracellular mannose-6-phosphate identifies surface receptor-mediated uptake of the soluble tagged enzyme."
+    },
+    {
+      "id": "q1200",
+      "selected": "B",
+      "reason": "Recovery is higher at A in both strata (90% versus 85%, 60% versus 50%). Hospital A's larger high-risk share reverses the pooled comparison (66% versus 78%)."
+    },
+    {
+      "id": "q1201",
+      "selected": "E",
+      "reason": "Conditional independence makes the joint false-negative rate 0.20 × 0.30 = 0.06. The sensitivity of the parallel screen is 94%."
+    },
+    {
+      "id": "q1202",
+      "selected": "C",
+      "reason": "Her current, informed product-by-product choices should guide the plan and its documentation."
+    },
+    {
+      "id": "q1203",
+      "selected": "C",
+      "reason": "Accessible pharmacy labeling plus a practical check that she can identify each container respects independence and remains usable when pill appearance changes."
+    },
+    {
+      "id": "q1204",
+      "selected": "B",
+      "reason": "The inpatient team takes ownership of a timed callback and external transmission, with a backup contact for the patient."
+    }
+  ]
+}
