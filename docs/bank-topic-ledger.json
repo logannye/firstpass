@@ -15070,5 +15070,325 @@
   "diagnosis": "Continuity when a treating physician leaves a practice",
   "concept": "Make a patient-selected transfer and interim follow-up plan before the treating clinician departs rather than assuming the records alone will provide continuity",
   "asks": "physician response"
+ },
+ {
+  "id": "q1885",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of the childhood BMI rebound",
+  "concept": "Compare repeated childhood BMI measurements to infer which trajectory carries the risk association of early adiposity rebound",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1886",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cyclic neutropenia",
+  "concept": "Distinguish regularly recurring severe neutrophil nadirs from persistent congenital or acquired neutropenia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1887",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passive hepatitis B core antibody after pooled immunoglobulin",
+  "concept": "Interpret a newly positive core antibody with a verified negative pretreatment sample and subsequent disappearance",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1888",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Quartan malaria due to Plasmodium malariae",
+  "concept": "Integrate blood-stage morphology and recurrent fever timing to distinguish malariae from other human malaria parasites",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1889",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rapid redistribution of marginated neutrophils",
+  "concept": "Use paired vascular-pool tracking results to distinguish mobilization of mature marginated cells from new granulopoiesis",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1890",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Astrocytic nitrogen trapping in acute hyperammonemia",
+  "concept": "Identify the brain amino acid that initially traps extra ammonia during a symptomatic enteral protein load and can accumulate in astrocytes",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1891",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Traumatic carotid-cavernous fistula",
+  "concept": "Recognize direct arterial inflow into the cavernous venous system from delayed orbital congestion after trauma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1892",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rehearsal within verbal working memory",
+  "concept": "Identify the selectively interrupted cognitive process from immediate serial recall under two matched secondary tasks",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1893",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aftereffect of visual prism adaptation",
+  "concept": "Use directional pointing errors at prism introduction and removal to identify persistence of a learned visuomotor correction",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1894",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolated gastrocnemius tightness on passive ankle testing",
+  "concept": "Localize knee-position-dependent ankle dorsiflexion restriction to a muscle crossing both joints",
+  "asks": "localization"
+ },
+ {
+  "id": "q1895",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ecthyma",
+  "concept": "Recognize a deeper impetigo-like infection by ulceration extending into the dermis and healing with a scar",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1896",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Indicator amino acid oxidation breakpoint in feeding studies",
+  "concept": "Estimate a dietary indispensable amino acid requirement from a transition between falling and stable indicator oxidation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1897",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Closed internal degloving injury",
+  "concept": "Identify a post-traumatic collection between subcutaneous tissue and deep fascia with delayed fluctuance and excessive skin mobility",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1898",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Persistent left superior vena cava draining through the coronary sinus",
+  "concept": "Localize anomalous left upper-body venous return from the sequence of contrast entry after bilateral arm injections",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1899",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Falsely elevated ankle pressure from noncompressible arteries",
+  "concept": "Explain discordant high ankle pressure and low toe pressure despite objective distal arterial disease",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1900",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Right and left arm electrode exchange",
+  "concept": "Use altered frontal lead geometry with preserved precordial signals to identify the technical cause of an ECG change",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1901",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interstitial protein washdown as an edema safety factor",
+  "concept": "Infer how increased lymph flow and diminished interstitial protein concentration limit further fluid accumulation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1902",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urinary dilution and calcium oxalate activity product",
+  "concept": "Predict the effect of changing dietary water intake at matched calcium and oxalate excretion on a salt activity product",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1903",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Position-dependent vital capacity with diaphragmatic weakness",
+  "concept": "Use paired spirometry at two postures and preserved expiratory strength to distinguish inspiratory muscle weakness from obstruction",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1904",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pure water deficit in hypernatremia",
+  "concept": "Estimate the water addition that would restore a specified sodium concentration while body solute remains constant",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1905",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Emphysematous pyelonephritis",
+  "concept": "Identify a severe upper tract infection by recognizing intraparenchymal gas, separating it from infection confined to collecting-system or bladder lumens",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1906",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interregional gas redistribution during an airway occlusion",
+  "concept": "Infer intrapulmonary movement of gas between regions from opposite regional volume changes in a closed lung preparation while total volume stays fixed",
+  "asks": "physiologic tracing"
+ },
+ {
+  "id": "q1907",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intermittent afferent loop obstruction after Billroth II reconstruction",
+  "concept": "Localize intermittent obstruction to the limb carrying biliary and pancreatic secretions from postprandial pain, bilious decompression and selective dilation",
+  "asks": "most likely anatomic complication"
+ },
+ {
+  "id": "q1908",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Premature hydrolysis of conjugated bile acids in small intestinal bacterial overgrowth",
+  "concept": "Identify the specific bacterial reaction causing loss of glycocholate after bile enters the proximal small bowel, affecting dietary fat absorption",
+  "asks": "nutritional physiology"
+ },
+ {
+  "id": "q1909",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Direction of the intrinsic intestinal peristaltic reflex",
+  "concept": "Use opposite circular-muscle responses around a focal stretch to infer the favored direction of propulsion while accounting for orientation on the exhibit",
+  "asks": "motility tracing"
+ },
+ {
+  "id": "q1910",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pollen-food allergy syndrome and food preparation",
+  "concept": "Infer why raw apple triggers an immediate local reaction while baked apple is tolerated in a patient with birch pollen sensitization",
+  "asks": "dietary antigen processing"
+ },
+ {
+  "id": "q1911",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Umbilical artery diastolic flow and placental vascular resistance",
+  "concept": "Infer increasing downstream placental impedance from progressive loss of forward diastolic flow during fetal growth restriction",
+  "asks": "fetoplacental hemodynamics"
+ },
+ {
+  "id": "q1912",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Osmotic role of lactose in mammary water secretion",
+  "concept": "Infer how a selective reduction in milk lactose can reduce the water component and raise viscosity despite preserved myoepithelial emptying",
+  "asks": "secretory physiology"
+ },
+ {
+  "id": "q1913",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovarian action of an hCG trigger during pituitary GnRH blockade",
+  "concept": "Distinguish direct ovarian LH-receptor signaling from restoration of an endogenous pituitary surge during a stimulated fertility cycle",
+  "asks": "endocrine pharmacology"
+ },
+ {
+  "id": "q1914",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proteolytic liquefaction of semen by prostate-specific antigen",
+  "concept": "Infer a deficiency of prostatic semenogelin cleavage from normal initial gel formation but defective delayed liquefaction, with rescue by a prostate-derived protease",
+  "asks": "reproductive secretion"
+ },
+ {
+  "id": "q1915",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Juvenile hypothyroidism with incomplete precocious puberty",
+  "concept": "Identify longstanding thyroid hormone deficiency from estrogenization despite delayed skeletal maturation and poor linear growth",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1916",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Free-living energy expenditure by doubly labeled water",
+  "concept": "Separate changes in water turnover and carbon dioxide production by comparing corrected loss of two stable isotopes during two activity periods",
+  "asks": "data interpretation"
+ },
+ {
+  "id": "q1917",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reactive erythema nodosum in pulmonary coccidioidomycosis",
+  "concept": "Distinguish immune-mediated shin nodules early in pulmonary disease from a focus of viable extrapulmonary infection",
+  "asks": "host response"
+ },
+ {
+  "id": "q1918",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inhibitor-resistant plasma butyrylcholinesterase phenotype",
+  "concept": "Calculate fractional enzyme inhibition despite similarly low baseline activity and separate altered inhibitor sensitivity from low enzyme quantity",
+  "asks": "pharmacogenetic assay"
+ },
+ {
+  "id": "q1919",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localizing impaired hepatic mitochondrial ketone synthesis",
+  "concept": "Use preservation of ketone production after a substrate bypass to distinguish the synthetic and cleavage steps of hepatic ketogenesis",
+  "asks": "metabolic localization"
+ },
+ {
+  "id": "q1920",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Randomization inference under a sharp no-effect null",
+  "concept": "Construct the reference distribution by repeating the original randomized allocation on the same participant-level outcomes",
+  "asks": "study analysis"
+ },
+ {
+  "id": "q1921",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Extreme-case sensitivity analysis for a missing binary endpoint",
+  "concept": "Bound the randomized-group risk difference by assigning missing outcomes in opposite directions within each treatment arm",
+  "asks": "trial interpretation"
+ },
+ {
+  "id": "q1922",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Offering sighted-guide assistance in an unfamiliar clinic",
+  "concept": "Invite a patient using a working guide dog to choose assistance and offer the clinician’s arm without taking the harness",
+  "asks": "patient communication"
+ },
+ {
+  "id": "q1923",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Privacy when a patient posts a public review",
+  "concept": "Distinguish a response to a public service complaint from confirming a reviewer’s care or disclosing clinical details in the same forum",
+  "asks": "patient communication"
+ },
+ {
+  "id": "q1924",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a proposed off-label use in a treatment discussion",
+  "concept": "Distinguish approval of a marketed medication from approval of a particular indication while discussing evidence and alternatives",
+  "asks": "patient communication"
  }
 ]

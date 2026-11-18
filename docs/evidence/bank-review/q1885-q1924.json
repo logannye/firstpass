@@ -1,0 +1,259 @@
+{
+  "range": [
+    1885,
+    1924
+  ],
+  "reviewedRevision": "3a4d3bff6ea1b55af3aa1707a7a6d2d85a615bf4",
+  "reviewedAt": "2026-11-18T14:37:09Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "ac7ca8b8d9c25f0022a9b393aa19b1b1879df832b8febf13e19c90efa0ec557c",
+  "sourceChecks": {
+    "total": 242,
+    "printedFirstAidPage": 75,
+    "caseOrSupplementalSource": 167
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 67,
+    "quartiles": [
+      81,
+      95,
+      125
+    ],
+    "maximum": 149,
+    "optionMedian": 5.0,
+    "choices": {
+      "5": 26,
+      "6": 8,
+      "4": 6
+    },
+    "figures": 9,
+    "tables": 5,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 4,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 9
+  },
+  "blindReview": [
+    {
+      "id": "q1885",
+      "selected": "A",
+      "reason": "X reaches her lowest BMI at age four, then rises persistently. This earlier adiposity rebound carries a cohort association even at similar current BMI."
+    },
+    {
+      "id": "q1886",
+      "selected": "B",
+      "reason": "Recurrent short-lived severe neutrophil nadirs roughly 21 days apart with recovery and synchronized oral ulceration are characteristic of cyclic neutropenia."
+    },
+    {
+      "id": "q1887",
+      "selected": "D",
+      "reason": "The anti-HBc appears after IVIG, without HBV DNA, IgM or antigen, and subsequently disappears. Pooled donor IgG explains the acquired assay result."
+    },
+    {
+      "id": "q1888",
+      "selected": "C",
+      "reason": "A quartan fever interval, band forms in normal-sized red cells, and rosette schizonts point to P. malariae."
+    },
+    {
+      "id": "q1889",
+      "selected": "C",
+      "reason": "The dashed pool loses 25 of its starting 60 units. The solid pool gains the same 25, or about 42% of the starting wall pool."
+    },
+    {
+      "id": "q1890",
+      "selected": "E",
+      "reason": "Astrocyte glutamine synthetase adds ammonium to the side chain of glutamate to form the new amide in glutamine."
+    },
+    {
+      "id": "q1891",
+      "selected": "A",
+      "reason": "Delayed pulsatile proptosis, orbital venous congestion, abducens palsy and early arterial-phase cavernous sinus filling after skull trauma localize an arteriovenous carotid-cavernous fistula."
+    },
+    {
+      "id": "q1892",
+      "selected": "B",
+      "reason": "Speaking disrupts subvocal maintenance of the letter sequence selectively during the delay. Visual recognition and spatial span serve as controls."
+    },
+    {
+      "id": "q1893",
+      "selected": "A",
+      "reason": "The initial prism error is rightward (~+7 cm), but after training the first unassisted post-removal reach errs leftward (~−7 cm). The retained leftward motor adjustment accounts for the aftereffect."
+    },
+    {
+      "id": "q1894",
+      "selected": "C",
+      "reason": "Flexing the knee slackens the biarticular gastrocnemius, restoring dorsiflexion; soleus tightness would remain with either knee position."
+    },
+    {
+      "id": "q1895",
+      "selected": "B",
+      "reason": "An adherent crust over a purulent ulcer, later healing with a scar, indicates dermal streptococcal infection or ecthyma. Superficial impetigo usually heals without scarring."
+    },
+    {
+      "id": "q1896",
+      "selected": "C",
+      "reason": "The fitted decline meets a plateau at 30 mg/kg/day, where adding the formerly limiting amino acid no longer changes indicator oxidation."
+    },
+    {
+      "id": "q1897",
+      "selected": "A",
+      "reason": "Shearing trauma and a compressible, avascular collection between subcutaneous tissue and deep fascia with hypermobile overlying skin indicate a closed degloving or Morel-Lavallée lesion."
+    },
+    {
+      "id": "q1898",
+      "selected": "D",
+      "reason": "Left-arm injection fills a dilated coronary sinus first; right-arm injection reaches the right atrium by the normal route. A persistent left SVC draining to the coronary sinus accounts for this asymmetry."
+    },
+    {
+      "id": "q1899",
+      "selected": "B",
+      "reason": "In diabetes and kidney disease, calcified, poorly compressible ankle arteries can produce spuriously high cuff pressures and ABIs despite demonstrable obstructive disease and a low toe index."
+    },
+    {
+      "id": "q1900",
+      "selected": "B",
+      "reason": "The first limb lead inverts and the second and third interchange with stable precordial signals, the lead geometry of swapping arm electrodes."
+    },
+    {
+      "id": "q1901",
+      "selected": "A",
+      "reason": "More water with no extra interstitial albumin reduces interstitial oncotic attraction, which opposes further outward filtration when other forces are held fixed."
+    },
+    {
+      "id": "q1902",
+      "selected": "B",
+      "reason": "The new concentration of each ion is 1.5/2.5 of the old. Their product is 0.6 squared or 36%."
+    },
+    {
+      "id": "q1903",
+      "selected": "A",
+      "reason": "A falls from 3.2 to 1.8 L, far more proportionally than B. The weakened diaphragm has greater difficulty displacing the abdominal contents when supine."
+    },
+    {
+      "id": "q1904",
+      "selected": "C",
+      "reason": "With effective exchangeable solute fixed, 160 × 28 = 140 × final water. Final water is 32 L, requiring 4 L added."
+    },
+    {
+      "id": "q1905",
+      "selected": "C",
+      "reason": "Gas in both cortex and medulla in a septic diabetic with flank tenderness supports emphysematous pyelonephritis rather than pyelitis limited to the collecting system."
+    },
+    {
+      "id": "q1906",
+      "selected": "B",
+      "reason": "A loses about 35 mL while B gains about 35 mL and total gas stays constant during occlusion. Internal gas transfer is from A to B."
+    },
+    {
+      "id": "q1907",
+      "selected": "A",
+      "reason": "Bilious vomiting that relieves postprandial pressure plus a selectively dilated duodenojejunal segment with patent gastric outflow indicates afferent limb obstruction after Billroth II reconstruction."
+    },
+    {
+      "id": "q1908",
+      "selected": "B",
+      "reason": "Conversion of glycocholate to cholic acid with preservation of the steroid hydroxyls releases glycine by hydrolysis of the side-chain amide."
+    },
+    {
+      "id": "q1909",
+      "selected": "B",
+      "reason": "X contracts and Y relaxes after distention. An intact myenteric peristaltic reflex contracts the oral segment and relaxes the aboral segment, making X gastric and favoring movement toward Y."
+    },
+    {
+      "id": "q1910",
+      "selected": "B",
+      "reason": "Birch-associated oral allergy to raw apple with tolerance of heating reflects heat lability of a cross-reactive pollen homolog in the fruit."
+    },
+    {
+      "id": "q1911",
+      "selected": "B",
+      "reason": "Increasing terminal placental vascular resistance can reduce, abolish and reverse end-diastolic umbilical arterial flow despite forward systolic flow."
+    },
+    {
+      "id": "q1912",
+      "selected": "A",
+      "reason": "Lactose contributes significantly to milk osmolality. Less lactose synthesis reduces osmotic water entry, concentrating other milk constituents despite preserved blood supply and ejection."
+    },
+    {
+      "id": "q1913",
+      "selected": "A",
+      "reason": "hCG activates the ovarian LH/CG receptor, substituting for a pituitary LH surge in triggering final oocyte maturation."
+    },
+    {
+      "id": "q1914",
+      "selected": "D",
+      "reason": "Prostate-specific antigen is a prostatic serine protease that cleaves semenogelin, causing the postejaculatory semen coagulum to liquefy."
+    },
+    {
+      "id": "q1915",
+      "selected": "F",
+      "reason": "Severe juvenile primary hypothyroidism can cause estrogenic pubertal changes, ovarian cysts and bleeding despite poor linear growth and markedly delayed bone age (Van Wyk–Grumbach syndrome)."
+    },
+    {
+      "id": "q1916",
+      "selected": "C",
+      "reason": "Hydrogen label loss rises from 120 to 150. The oxygen-minus-hydrogen loss increases from 30 to 50 units, indicating increases in both water turnover and CO₂ production."
+    },
+    {
+      "id": "q1917",
+      "selected": "E",
+      "reason": "Transient tender symmetric pretibial nodules after pulmonary coccidioidomycosis indicate reactive erythema nodosum, an immune-mediated panniculitis."
+    },
+    {
+      "id": "q1918",
+      "selected": "B",
+      "reason": "In B the inhibitor reduces activity from 40 to 34. Inhibition is 6/40, or 15%. Doubling enzyme scales both activities proportionally under the specified excess conditions, preserving the percentage."
+    },
+    {
+      "id": "q1919",
+      "selected": "D",
+      "reason": "Supplying HMG-CoA bypasses the deficient reaction, showing that lyase can make acetoacetate. The missing upstream condensation is catalyzed by mitochondrial HMG-CoA synthase."
+    },
+    {
+      "id": "q1920",
+      "selected": "C",
+      "reason": "Under the sharp null each healing time remains the same across assignments. The randomization distribution reassigns exactly 12 labels of each treatment to the fixed outcomes."
+    },
+    {
+      "id": "q1921",
+      "selected": "A",
+      "reason": "The lowest difference assumes no additional new-drug hospitalizations and four additional controls, 12−24 = −12 points. The highest assumes 16 additional drug events and no additional controls, 28−20 = +8 points."
+    },
+    {
+      "id": "q1922",
+      "selected": "D",
+      "reason": "Offer a choice of directions or the clinician's elbow and describe the route. This respects the patient's preference and allows the guide dog to continue working."
+    },
+    {
+      "id": "q1923",
+      "selected": "C",
+      "reason": "A general invitation to use the private patient-relations channel avoids confirming that the named reviewer received care or publicly sharing any clinical facts."
+    },
+    {
+      "id": "q1924",
+      "selected": "C",
+      "reason": "The medication is approved for another indication. Discuss the evidence and uncertainty for its proposed use, risks and alternatives so the patient can make an informed decision."
+    }
+  ]
+}

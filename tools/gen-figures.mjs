@@ -6692,6 +6692,239 @@ function firstSpec1884() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="390" height="164" viewBox="0 0 390 164" role="img" aria-label="Of 80 reference-positive patients, first reports are 68 positive, 4 negative, and 8 inconclusive."><rect width="390" height="164" fill="white"/><g fill="#294651" font-family="Arial,sans-serif" font-size="13">' + box(80, 14, 230, '#64868f', '#eaf2f4', 'Reference-positive patients: 80') + '<path d="M195 51V74M65 90V74H320V90M195 74V90" stroke="#678790" fill="none"/>' + box(12, 90, 106, '#739ba3', '#edf5f6', 'Positive: 68') + box(139, 90, 108, '#739ba3', '#edf5f6', 'Negative: 4') + box(261, 90, 120, '#739ba3', '#edf5f6', 'Inconclusive: 8') + '<text x="195" y="151" text-anchor="middle">First specimen</text></g></svg>';
 }
 
+function vascularPools1924() {
+  const b = [text(230, 20, 'Tracked mature neutrophils', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 77 + (t + 8) * 9,
+    y = v => 174 - (v - 20) * 2.5;
+  b.push(line(x(-8), y(20), x(28), y(20)), line(x(-8), y(20), x(-8), y(74)), line(x(0), 30, x(0), y(20), {
+    dash: '2 3',
+    stroke: '#888'
+  }), text(x(0), 30, 'Stimulus', {
+    size: 10
+  }), text(19, 102, 'Labeled cells (relative units)', {
+    size: 10,
+    rotate: -90
+  }));
+  for (const t of [-5, 0, 5, 10, 15, 20, 25]) b.push(line(x(t), y(20), x(t), y(20) + 3), text(x(t), y(20) + 15, String(t), {
+    size: 10
+  }));
+  for (const v of [20, 30, 40, 50, 60, 70]) b.push(line(x(-8) - 3, y(v), x(-8), y(v)), text(x(-8) - 6, y(v) + 3, String(v), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const [initial, end, ds] of [[40, 65, null], [60, 35, '5 3']]) {
+    const pts = [];
+    for (let t = -8; t <= 27; t += .25) {
+      const z = t < 0 ? 0 : Math.min(1, t / 10),
+        f = z * z * (3 - 2 * z);
+      pts.push([x(t), y(initial + (end - initial) * f)]);
+    }
+    b.push(path(pts, {
+      dash: ds
+    }));
+  }
+  b.push(text(232, 208, 'Time (min)', {
+    size: 11
+  }), line(65, 224, 86, 224), text(94, 228, 'Freely circulating', {
+    size: 10,
+    anchor: 'start'
+  }), line(229, 224, 250, 224, {
+    dash: '5 3'
+  }), text(258, 228, 'Wall-associated', {
+    size: 10,
+    anchor: 'start'
+  }));
+  return doc(429, 242, b);
+}
+function prismErrors1924() {
+  const b = [text(236, 18, 'Horizontal endpoint error', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 64 + 10 * t,
+    y = e => 113 - e * 8;
+  b.push(line(x(0), y(0), x(35), y(0), {
+    stroke: '#888',
+    w: 1
+  }), line(x(0), y(-8), x(0), y(8)), line(x(5.5), 36, x(5.5), y(-8), {
+    dash: '3 3',
+    stroke: '#888'
+  }), line(x(23.5), 36, x(23.5), y(-8), {
+    dash: '3 3',
+    stroke: '#888'
+  }), text(x(3), 37, 'Baseline', {
+    size: 9
+  }), text(x(14), 37, 'Prisms on', {
+    size: 10
+  }), text(x(29), 37, 'Prisms off', {
+    size: 10
+  }), text(16, 111, 'Error (cm)', {
+    size: 10,
+    rotate: -90
+  }));
+  for (const e of [-8, -4, 0, 4, 8]) b.push(line(x(0) - 3, y(e), x(0), y(e)), text(x(0) - 6, y(e) + 3, String(e), {
+    size: 10,
+    anchor: 'end'
+  }));
+  const vals = [0, .2, -.1, .1, 0, 7.3, 6.1, 4.7, 3.4, 2.8, 2.1, 1.5, 1, .6, .2, .1, 0, .1, -.1, 0, .2, 0, .1, -6.9, -5.3, -3.6, -2.8, -2, -1.3, -1, -.7, -.3, -.2, -.1, 0];
+  vals.forEach((e, i) => b.push(circle(x(i + 1), y(e), 2.5, {
+    fill: '#333'
+  })));
+  b.push(text(237, 200, 'Successive reaches   (+ = rightward)', {
+    size: 11
+  }));
+  return doc(437, 215, b);
+}
+
+function dietBreakpoint1924() {
+  const b = [text(225, 18, 'Indicator oxidation across diets', {
+      size: 14,
+      bold: true
+    })],
+    x = v => 72 + 6.4 * v,
+    y = v => 183 - 2 * v;
+  b.push(line(x(0), y(0), x(52), y(0)), line(x(0), y(0), x(0), y(70)), text(19, 108, 'Oxidation (relative units)', {
+    size: 10,
+    rotate: -90
+  }));
+  for (const n of [0, 10, 20, 30, 40, 50]) b.push(line(x(n), y(0), x(n), y(0) + 3), text(x(n), y(0) + 15, String(n), {
+    size: 10
+  }));
+  for (const n of [0, 20, 40, 60]) b.push(line(x(0) - 4, y(n), x(0), y(n)), text(x(0) - 6, y(n) + 3, String(n), {
+    size: 10,
+    anchor: 'end'
+  }));
+  b.push(path([[x(10), y(60)], [x(30), y(20)], [x(50), y(20)]], {
+    w: 1.6
+  }));
+  for (const [i, v] of [[10, 59], [15, 51], [20, 40], [25, 29], [30, 20], [35, 19], [40, 20.5], [45, 19.5], [50, 21]]) b.push(circle(x(i), y(v), 2.8, {
+    fill: '#333'
+  }));
+  b.push(text(240, 221, 'Test amino acid intake (mg/kg/day)', {
+    size: 11
+  }));
+  return doc(432, 235, b);
+}
+function frontalRecords1924() {
+  const b = [text(255, 18, 'Frontal-plane recordings', {
+      bold: true,
+      size: 15
+    })],
+    g = (t, c, w) => Math.exp(-1 * ((t - c) / w) ** 2);
+  function sig(t, k) {
+    const a = .15 * g(t, .18, .032) - .12 * g(t, .36, .012) + .95 * g(t, .39, .012) - .16 * g(t, .415, .016) + .25 * g(t, .65, .074),
+      c = .08 * g(t, .18, .037) - .20 * g(t, .365, .014) + .37 * g(t, .392, .014) - .40 * g(t, .424, .018) + .10 * g(t, .64, .080);
+    return k === 0 ? a : k === 1 ? a + c : c;
+  }
+  ['I', 'II', 'III'].forEach((z, j) => b.push(text(123 + j * 132, 41, 'Lead ' + z, {
+    bold: true,
+    size: 11
+  })));
+  for (let i = 0; i < 2; i++) {
+    const y = 96 + 84 * i;
+    b.push(text(55, y - 6, 'Record ' + (i + 1), {
+      size: 10,
+      anchor: 'end'
+    }));
+    for (let j = 0; j < 3; j++) {
+      const x = 64 + j * 132,
+        pts = [];
+      for (let u = 0; u <= 125; u++) {
+        const t = u / 125,
+          k = i && j ? 3 - j : j,
+          sign = i && j === 0 ? -1 : 1;
+        pts.push([x + u, y - 31 * sign * sig(t, k)]);
+      }
+      b.push(line(x, y, x + 125, y, {
+        stroke: '#ccc',
+        w: .6
+      }), path(pts, {
+        w: 1.7
+      }));
+    }
+  }
+  b.push(text(249, 218, 'Identical gain, scale and beat alignment in both records', {
+    size: 10
+  }));
+  return doc(474, 234, b);
+}
+function postureCapacity1924() {
+  const b = [text(215, 18, 'Vital capacity by posture', {
+      size: 14,
+      bold: true
+    })],
+    y = v => 174 - v * 34;
+  b.push(line(69, 174, 375, 174), line(69, 174, 69, 32), text(20, 103, 'Vital capacity (L)', {
+    rotate: -90,
+    size: 11
+  }));
+  for (const v of [0, 1, 2, 3, 4]) b.push(line(65, y(v), 69, y(v)), text(62, y(v) + 4, String(v), {
+    anchor: 'end',
+    size: 10
+  }));
+  for (const [i, sup] of [[0, 1.8], [1, 3.0]]) {
+    const x = 110 + i * 135;
+    [3.2, sup].forEach((v, j) => {
+      b.push(rect(x + 34 * j, y(v), 29, 174 - y(v), {
+        fill: j ? '#ddd' : '#333'
+      }), text(x + 34 * j + 14.5, y(v) - 5, v.toFixed(1), {
+        size: 10
+      }));
+    });
+    b.push(text(x + 32, 191, i ? 'B' : 'A', {
+      bold: true,
+      size: 12
+    }));
+  }
+  b.push(rect(112, 205, 13, 10, {
+    fill: '#333'
+  }), text(131, 214, 'Seated', {
+    size: 11,
+    anchor: 'start'
+  }), rect(209, 205, 13, 10, {
+    fill: '#ddd'
+  }), text(228, 214, 'Supine', {
+    size: 11,
+    anchor: 'start'
+  }));
+  return doc(414, 228, b);
+}
+
+function regionVolumes1924() {
+  const x = t => 59 + 238 * t,
+    y = v => 111 - 1.48 * v,
+    grid = [-35, 0, 35].map(v => '<path d="M59 ' + y(v) + 'H297" stroke="#dce4e7"/><text x="49" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  function curve(sign) {
+    return Array.from({
+      length: 31
+    }, (_, i) => {
+      const t = i / 30,
+        v = sign * 35 * (1 - Math.exp(-3 * t)) / (1 - Math.exp(-3));
+      return (i ? 'L' : 'M') + x(t).toFixed(1) + ' ' + y(v).toFixed(1);
+    }).join('');
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="388" height="218" viewBox="0 0 388 218" role="img" aria-label="After occlusion A loses 35 mL, B gains 35 mL and total volume does not change."><rect width="388" height="218" fill="white"/><g fill="#294652" font-family="Arial,sans-serif" font-size="12"><text x="15" y="24">Change in regional gas volume (mL)</text>' + grid + '<path d="' + curve(-1) + '" stroke="#945039" fill="none" stroke-width="3"/><path d="' + curve(1) + '" stroke="#286a7e" fill="none" stroke-width="3"/><path d="M59 111H297" stroke="#617779" stroke-dasharray="4 4" stroke-width="2"/><text x="304" y="62">B</text><text x="304" y="115">Total</text><text x="304" y="166">A</text><text x="59" y="187" text-anchor="middle">0</text><text x="297" y="187" text-anchor="middle">1</text><text x="177" y="207" text-anchor="middle">Time after occlusion (s)</text></g></svg>';
+}
+function twoTension1924() {
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="374" height="211" viewBox="0 0 374 211" role="img" aria-label="Stretch raises tension on side X and lowers tension on side Y."><rect width="374" height="211" fill="white"/><g fill="#294652" font-family="Arial,sans-serif" font-size="12"><text x="15" y="25">Circular-muscle tension (relative units)</text><path d="M59 55H307M59 104H307M59 153H307" stroke="#dce4e7"/><text x="48" y="59" text-anchor="end">1.5</text><text x="48" y="108" text-anchor="end">1.0</text><text x="48" y="157" text-anchor="end">0.5</text><path d="M59 104H126C142 103 145 54 175 54S241 64 269 80L307 84" fill="none" stroke="#296879" stroke-width="3"/><path d="M59 104H126C143 105 151 151 176 152S243 144 272 135L307 130" fill="none" stroke="#905944" stroke-width="3" stroke-dasharray="6 3"/><text x="315" y="88">X</text><text x="315" y="134">Y</text><path d="M126 45V165" stroke="#728b91" stroke-dasharray="3 4"/><text x="126" y="184" text-anchor="middle">Stretch begins</text><text x="276" y="184" text-anchor="middle">Time →</text></g></svg>';
+}
+
+function waterLabelFlux1924() {
+  const y = v => 178 - 0.60 * v;
+  const grid = [0, 50, 100, 150, 200].map(v => '<path d="M51 ' + y(v) + ' H360" stroke="#dce3e6"/><text x="44" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const bars = [[81, 120, '#bacad0'], [119, 150, '#38647d'], [232, 150, '#bacad0'], [270, 200, '#38647d']].map(([x, v, c]) => '<rect x="' + x + '" y="' + y(v) + '" width="28" height="' + (178 - y(v)) + '" fill="' + c + '"/><text x="' + (x + 14) + '" y="' + (y(v) - 5) + '" text-anchor="middle">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="382" height="232" viewBox="0 0 382 232" role="img" aria-label="Corrected isotope elimination for two observation periods"><rect width="382" height="232" fill="white"/><g font-family="Arial, sans-serif" font-size="12" fill="#20333e"><text x="12" y="19" font-weight="bold">Isotope loss from body water</text><text x="12" y="37">Corrected flux (common units per day)</text>' + grid + '<path d="M51 50 V178 H360" fill="none" stroke="#526773"/>' + bars + '<text x="114" y="197" text-anchor="middle">Period 1</text><text x="265" y="197" text-anchor="middle">Period 2</text><rect x="51" y="212" width="12" height="10" fill="#bacad0"/><text x="68" y="222">Hydrogen label</text><rect x="212" y="212" width="12" height="10" fill="#38647d"/><text x="229" y="222">Oxygen label</text></g></svg>';
+}
+function plasmaActivity1924() {
+  const y = value => 167 - 2.45 * value;
+  const grid = [0, 10, 20, 30, 40].map(value => '<path d="M45 ' + y(value) + ' H354" stroke="#dbe3e7"/><text x="38" y="' + (y(value) + 4) + '" text-anchor="end">' + value + '</text>').join('');
+  const bars = [[90, 40, '#bacad0'], [127, 8, '#38647d'], [238, 40, '#bacad0'], [275, 34, '#38647d']].map(([x, v, color]) => '<rect x="' + x + '" y="' + y(v) + '" width="25" height="' + (167 - y(v)) + '" fill="' + color + '"/><text x="' + (x + 12.5) + '" y="' + (y(v) - 5) + '" text-anchor="middle">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="375" height="221" viewBox="0 0 375 221" role="img" aria-label="Paired measurements of plasma enzyme activity in samples A and B."><rect width="375" height="221" fill="white"/><g font-family="Arial, sans-serif" font-size="12" fill="#20333e"><text x="12" y="19" font-weight="bold">Plasma enzyme activity (units)</text>' + grid + '<path d="M45 57 V167 H354" fill="none" stroke="#526773"/>' + bars + '<text x="122" y="185" text-anchor="middle">Sample A</text><text x="270" y="185" text-anchor="middle">Sample B</text><rect x="57" y="201" width="12" height="10" fill="#bacad0"/><text x="74" y="211">Baseline</text><rect x="183" y="201" width="12" height="10" fill="#38647d"/><text x="200" y="211">After dibucaine</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -6956,6 +7189,15 @@ export const FIGURES = {
   'q1858-tendon-recordings.svg': tendonPairs1884,
   'q1860-returning-waves.svg': reflectedWave1884,
   'q1880-first-specimen.svg': firstSpec1884,
+  'q1889-vascular-tracking.svg': vascularPools1924,
+  'q1893-pointing-errors.svg': prismErrors1924,
+  'q1896-diet-response.svg': dietBreakpoint1924,
+  'q1900-frontal-records.svg': frontalRecords1924,
+  'q1903-postural-capacities.svg': postureCapacity1924,
+  'q1906-region-volumes.svg': regionVolumes1924,
+  'q1909-two-tension-traces.svg': twoTension1924,
+  'q1916-tracer-response.svg': waterLabelFlux1924,
+  'q1918-activity-pairs.svg': plasmaActivity1924,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
