@@ -23070,5 +23070,325 @@
   "diagnosis": "Supporting a bereaved relative’s choice about viewing the body",
   "concept": "Offer an honest description and supported opportunity to view after death while leaving the choice and timing with the family member",
   "asks": "communication following an unexpected death"
+ },
+ {
+  "id": "q2885",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Caloric compensation in preschool children",
+  "concept": "Use a crossover meal experiment to estimate energy compensation for a preceding drink",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2886",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neonatal alloimmune neutropenia",
+  "concept": "Distinguish an antibody to a paternally inherited neutrophil antigen from maternal autoimmunity and primary marrow disorders",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2887",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apparent heparin resistance with acute-phase factor VIII elevation",
+  "concept": "Explain discordance of a subtarget clotting time and therapeutic functional heparin activity",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2888",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "EBV DNAemia after hematopoietic cell transplantation",
+  "concept": "Interpret an increased blood EBV DNA concentration relative to lesion architecture and localization of viral RNA",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2889",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plasma exchange for IgM-related hyperviscosity",
+  "concept": "Distinguish the immediate effect of removing circulating macroglobulin from the response of the marrow clone",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2890",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary uridine and neuronal phosphatidylcholine synthesis",
+  "concept": "Track the pyrimidine ring of uridine through the activated CDP-choline intermediate to the nucleotide released during transfer",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2891",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Size-weight illusion after learning the true lifting load",
+  "concept": "Differentiate force prediction from persistent perceived heaviness during repeated lifting of equal masses",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2892",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Serial position in free recall",
+  "concept": "Read recall curves to quantify the position-specific effect of an intervening distractor task",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2893",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Documented functional seizures",
+  "concept": "Distinguish positive evidence in a typical captured motor event from an isolated normal interictal EEG",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2894",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Childhood-onset fluency disorder",
+  "concept": "Recognize developmental stuttering from age at onset, sound-level repetitions, blocks and associated physical struggle",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2895",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary calcium and mobilization of maternal skeletal lead",
+  "concept": "Distinguish reduced release of previously stored lead during mineral turnover from altered uptake of current dietary lead using two isotopic sources",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2896",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postprandial net skeletal muscle phenylalanine balance",
+  "concept": "Calculate limb phenylalanine balance and distinguish net retention from separate synthesis and breakdown rates",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2897",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Occult physeal crush injury",
+  "concept": "Identify a compression injury of the physis from delayed asymmetric growth following initially unrevealing radiographs",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2898",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Disseminated fusariosis in profound neutropenia",
+  "concept": "Differentiate invasive hyaline molds using an immunocompromised host’s skin and blood findings plus laboratory morphology",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2899",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Improved intercirculatory mixing after balloon atrial septostomy",
+  "concept": "Identify the immediately useful transfer of oxygenated pulmonary venous blood into the aortic circuit after atrial septostomy in transposition",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2900",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myocardial extracellular volume fraction on contrast MRI",
+  "concept": "Combine tissue and blood changes in relaxation rate with the plasma fraction to interpret an abnormal myocardial extracellular volume",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2901",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversible pulmonary interstitial congestion on serial ultrasound",
+  "concept": "Integrate a changing lung artifact pattern with left-heart filling pressures to identify the reversible abnormality in decompensated heart failure",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2902",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symptomatic hypermagnesemia with reduced renal clearance",
+  "concept": "Recognize the electrolyte responsible for neuromuscular depression and conduction slowing after laxative exposure in advanced kidney disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2903",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucocorticoid-associated elevation of serum cystatin C",
+  "concept": "Distinguish a nonfiltration rise in serum cystatin C from declining GFR when an independent filtration measurement is stable",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2904",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postdialysis urea rebound",
+  "concept": "Calculate equilibrated reduction of circulating urea and attribute a rapid postdialysis rebound to intercompartmental redistribution",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2905",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary artery sling",
+  "concept": "Identify the anomalous hilar branch and its relationship to the compressed airway from a reconstruction",
+  "asks": "characterize the vascular anomaly"
+ },
+ {
+  "id": "q2906",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urinary pneumococcal antigen during asymptomatic carriage",
+  "concept": "Use uninfected pediatric controls and organism carriage to distinguish detection of pneumococcal material from attribution of lung disease",
+  "asks": "interpret age-specific antigen performance"
+ },
+ {
+  "id": "q2907",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prenatal protein loss in congenital nephrosis",
+  "concept": "Identify fetal urinary transfer behind high amniotic AFP in a pregnancy with intact fetal body walls and postnatal nephrotic protein loss",
+  "asks": "trace the source of a prenatal marker"
+ },
+ {
+  "id": "q2908",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mirizzi syndrome",
+  "concept": "Localize extrinsic biliary obstruction by comparing dilatation above and below an impacted gallbladder-neck stone",
+  "asks": "identify the obstructing lesion"
+ },
+ {
+  "id": "q2909",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired hepatic incorporation of copper into ceruloplasmin",
+  "concept": "Interpret a normal early circulating oral copper tracer pulse without the later ceruloplasmin-associated recovery",
+  "asks": "localize a trace element handling defect"
+ },
+ {
+  "id": "q2910",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatitis C reinfection after virologic cure",
+  "concept": "Use the changing viral genotype and documented interval of negative RNA to interpret recurrent viremia with persistent antibody",
+  "asks": "interpret follow-up tests"
+ },
+ {
+  "id": "q2911",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Corticotroph tumor progression following bilateral adrenalectomy",
+  "concept": "Attribute serial pituitary growth and ACTH excess after adrenalectomy for Cushing disease to a residual corticotroph tumor",
+  "asks": "identify the cell population responsible"
+ },
+ {
+  "id": "q2912",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired osmotic perception of thirst",
+  "concept": "Separate loss of thirst from loss of endogenous antidiuretic secretion or renal response during matched osmotic stimuli",
+  "asks": "localize abnormal water regulation"
+ },
+ {
+  "id": "q2913",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Primary ovarian insufficiency in classic galactosemia",
+  "concept": "Interpret gonadal function after early dietary protection from acute galactose toxicity",
+  "asks": "explain isolated pubertal failure"
+ },
+ {
+  "id": "q2914",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cardiac fibrosis in neonatal lupus",
+  "concept": "Explain persistence of complete heart block after maternal antibodies clear and an infant’s cutaneous eruption resolves",
+  "asks": "interpret the divergent time course"
+ },
+ {
+  "id": "q2915",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Placental site trophoblastic tumor following a term pregnancy",
+  "concept": "Use intermediate trophoblast infiltrating myometrium, diffuse placental lactogen and a modest hCG concentration to classify a uterine trophoblastic tumor",
+  "asks": "diagnosis of a postpartum uterine mass"
+ },
+ {
+  "id": "q2916",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protection after recovery from clinical tetanus",
+  "concept": "Distinguish immunity generated by active toxoid vaccination from transient passive antitoxin during recovery after tetanus in an unimmunized patient",
+  "asks": "reason for immunization during recovery"
+ },
+ {
+  "id": "q2917",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "A shared mitochondrial E3 defect affecting multiple ketoacid dehydrogenases",
+  "concept": "Localize failure to regenerate oxidized lipoamide across three distinct dehydrogenase complexes despite intact substrate-specific steps",
+  "asks": "shared enzyme activity in energy and amino acid metabolism"
+ },
+ {
+  "id": "q2918",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxygen occupancy of functional versus total heme in methemoglobinemia",
+  "concept": "Combine residual ferrous site fraction with measured occupancy and distinguish fractional binding among surviving sites from maximum capacity per total heme",
+  "asks": "oxygen bound at a specified pressure and maximum carrying capacity"
+ },
+ {
+  "id": "q2919",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Metabolic carbon dioxide output and arterial carbon dioxide at fixed ventilation",
+  "concept": "Use measured CO2 production across two nutrition periods to predict the change in arterial PCO2 at a steady, unchanged alveolar ventilation",
+  "asks": "arterial gas response to a measured metabolic change"
+ },
+ {
+  "id": "q2920",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Case detection across a screening invitation pathway",
+  "concept": "Calculate the fraction of all invited people with disease who complete detection and confirmation and distinguish it from sensitivity of the screening test among tested individuals",
+  "asks": "expected proportion detected through a program"
+ },
+ {
+  "id": "q2921",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Cause-specific death rate and proportionate mortality",
+  "concept": "Use absolute cause-specific and other-cause death counts with person-time to distinguish a change in the share of deaths from a change in risk of death from one cause",
+  "asks": "cardiovascular death rate and fraction of all deaths"
+ },
+ {
+  "id": "q2922",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Distinguishing tumor-only sequencing from a germline cancer test",
+  "concept": "Offer germline confirmation and counseling before assigning an inherited risk to relatives on the basis of a pathogenic variant found in tumor tissue",
+  "asks": "communication about a tumor sequencing result"
+ },
+ {
+  "id": "q2923",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Voluntary trial follow-up after discontinuing study medication",
+  "concept": "Explain independent choices about treatment discontinuation and continued data collection under a study protocol while coordinating ordinary clinical care",
+  "asks": "response about follow-up when an investigational drug stops"
+ },
+ {
+  "id": "q2924",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to embarrassment after urinary leakage during an examination",
+  "concept": "Offer immediate privacy and practical assistance, then invite the patient to decide whether to discuss the symptom or proceed with the visit",
+  "asks": "initial response to an embarrassing event"
  }
 ]

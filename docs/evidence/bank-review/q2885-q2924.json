@@ -1,0 +1,259 @@
+{
+  "range": [
+    2885,
+    2924
+  ],
+  "reviewedRevision": "47daebc7d39566a37909cee5bece0e47be5a34aa",
+  "reviewedAt": "2026-11-18T20:40:22Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "4a76be0b5763575f6acd5021b8a701d3a6a4e708a9fefb3b9f65bebd87d56ce6",
+  "sourceChecks": {
+    "total": 241,
+    "printedFirstAidPage": 77,
+    "caseOrSupplementalSource": 164
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 50,
+    "quartiles": [
+      74,
+      86,
+      126
+    ],
+    "maximum": 147,
+    "optionMedian": 7,
+    "choices": {
+      "4": 5,
+      "5": 29,
+      "6": 6
+    },
+    "figures": 7,
+    "tables": 4,
+    "labs": 4,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 6,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q2885",
+      "selected": "B",
+      "reason": "Lunch intake falls from 420 to 360 kcal, offsetting 60 of the 120 extra drink kcal, or 50%, in the stated period."
+    },
+    {
+      "id": "q2886",
+      "selected": "D",
+      "reason": "Maternal antibody reacts with the inherited paternal neutrophil antigen but spares her own neutrophils. Transient severe isolated neonatal neutropenia fits neonatal alloimmunization."
+    },
+    {
+      "id": "q2887",
+      "selected": "E",
+      "reason": "Normal antithrombin and therapeutic anti-Xa indicate functional heparin despite a short aPTT response; elevated acute-phase factor VIII shortens the clotting test."
+    },
+    {
+      "id": "q2888",
+      "selected": "D",
+      "reason": "Viral small RNA localized to the atypical B cells that efface nodal architecture links EBV to the lesion. Circulating DNA and scattered positive reactive cells do not establish the same lesion."
+    },
+    {
+      "id": "q2889",
+      "selected": "B",
+      "reason": "Plasma exchange removes the intravascular IgM causing hyperviscosity, but does not remove the marrow clone that produced it."
+    },
+    {
+      "id": "q2890",
+      "selected": "B",
+      "reason": "In the final Kennedy pathway step CDP-choline transfers its phosphocholine to diacylglycerol and releases CMP carrying the labeled pyrimidine ring."
+    },
+    {
+      "id": "q2891",
+      "selected": "D",
+      "reason": "Grip-force adaptation to equal masses despite a persistent smaller-is-heavier experience shows separable motor calibration and perceptual bias."
+    },
+    {
+      "id": "q2892",
+      "selected": "D",
+      "reason": "At immediate recall the final-third advantage over middle is 85−40=45 points. After counting it is 40−38=2. The marked selective loss concerns recency."
+    },
+    {
+      "id": "q2893",
+      "selected": "D",
+      "reason": "The typical captured event shows positive semiologic features and preserved waking activity during apparent unresponsiveness, favoring a functional seizure following expert video-EEG review."
+    },
+    {
+      "id": "q2894",
+      "selected": "B",
+      "reason": "Repeated initial sounds, prolongations, effortful blocks and avoidance over 18 months fit childhood-onset fluency disorder rather than age-typical disfluency."
+    },
+    {
+      "id": "q2895",
+      "selected": "E",
+      "reason": "Isotope matching localizes the fall to stored childhood lead, not present food. Calcium lowers bone resorption and thereby mobilization from the skeleton during lactation."
+    },
+    {
+      "id": "q2896",
+      "selected": "D",
+      "reason": "After the meal arterial 80 minus venous 60 µmol/L times 0.50 L/min gives 10 µmol/min net uptake. With the supplied assumptions synthesis exceeds breakdown, but gross fluxes are unknown."
+    },
+    {
+      "id": "q2897",
+      "selected": "B",
+      "reason": "A compressive injury to the distal tibial physis can initially be radiographically occult and later cause a focal physeal bar, asymmetric growth and shortening."
+    },
+    {
+      "id": "q2898",
+      "selected": "D",
+      "reason": "Angioinvasive septate hyphae with disseminated skin lesions, pulmonary nodules, frequent positive blood cultures and curved multicellular macroconidia fit Fusarium."
+    },
+    {
+      "id": "q2899",
+      "selected": "B",
+      "reason": "Atrial septostomy allows more oxygenated pulmonary venous return in the left atrium to join right atrial blood that goes through the RV to the transposed aorta."
+    },
+    {
+      "id": "q2900",
+      "selected": "C",
+      "reason": "The ECV estimate is 0.90/1.50 × (1−0.40) = 0.36. This indicates an expanded extracellular fraction relative to the given site reference."
+    },
+    {
+      "id": "q2901",
+      "selected": "B",
+      "reason": "Dynamic bilateral B-lines that fall with wedge pressure and symptomatic improvement signal falling extravascular lung water. Chronic collagen changes would not clear within hours."
+    },
+    {
+      "id": "q2902",
+      "selected": "D",
+      "reason": "Large magnesium laxative exposure with little renal clearance causes high magnesium, producing hyporeflexia, weakness, hypotension, bradycardia and conduction delay."
+    },
+    {
+      "id": "q2903",
+      "selected": "E",
+      "reason": "Stable measured iohexol clearance with a rise in serum cystatin C on glucocorticoids favors increased marker production rather than a true fall in filtration."
+    },
+    {
+      "id": "q2904",
+      "selected": "B",
+      "reason": "The equilibrated reduction is (80−28)/80 = 65%. Urea moving from less well-cleared tissues into blood explains the rebound from the immediate 20."
+    },
+    {
+      "id": "q2905",
+      "selected": "B",
+      "reason": "The branch directed to the left hilum originates from the right pulmonary artery and loops behind the trachea and in front of the esophagus, as in a pulmonary artery sling."
+    },
+    {
+      "id": "q2906",
+      "selected": "A",
+      "reason": "At 30% versus roughly 3%, carriage is associated with positive urinary antigen even in asymptomatic children. The test cannot by itself attribute lower airway disease to pneumococcus."
+    },
+    {
+      "id": "q2907",
+      "selected": "C",
+      "reason": "Congenital nephrotic barrier failure permits fetal plasma AFP to enter urine, which contributes to amniotic fluid. Postnatal albuminuria and placentomegaly support this route."
+    },
+    {
+      "id": "q2908",
+      "selected": "B",
+      "reason": "An impacted gallbladder neck stone compressing the adjacent common hepatic duct produces proximal dilation with a normal distal CBD, typical of Mirizzi syndrome."
+    },
+    {
+      "id": "q2909",
+      "selected": "D",
+      "reason": "In Wilson disease copper can reach plasma after oral dosing but fails ATP7B-dependent incorporation into apoceruloplasmin in the liver; the delayed ceruloplasmin-bound fraction does not appear."
+    },
+    {
+      "id": "q2910",
+      "selected": "D",
+      "reason": "Two confirmed RNA-negative follow-ups and a new genotype after a new exposure favor reinfection following clearance. Anti-HCV can remain positive after cure."
+    },
+    {
+      "id": "q2911",
+      "selected": "B",
+      "reason": "Progressive residual corticotroph tumor following bilateral adrenalectomy accounts for rising ACTH, pigmentation and visual-field compression."
+    },
+    {
+      "id": "q2912",
+      "selected": "C",
+      "reason": "At higher plasma osmolality, copeptin rises appropriately and the urine is concentrated, whereas reported thirst remains zero. The conscious thirst response is defective."
+    },
+    {
+      "id": "q2913",
+      "selected": "E",
+      "reason": "Classic galactosemia can lead to ovarian insufficiency despite dietary treatment. High FSH, low estradiol, low AMH and sparse follicles localize the deficit to follicular reserve."
+    },
+    {
+      "id": "q2914",
+      "selected": "D",
+      "reason": "Passive anti-Ro and the associated rash can disappear, while permanent fetal inflammatory damage and fibrosis of the cardiac conduction system persist."
+    },
+    {
+      "id": "q2915",
+      "selected": "D",
+      "reason": "Placental site trophoblastic tumor consists of infiltrating intermediate trophoblast in myometrium and vessel walls. Diffuse hPL with limited hCG staining explains the modest serum level."
+    },
+    {
+      "id": "q2916",
+      "selected": "E",
+      "reason": "Passive immunoglobulin has finite persistence and does not induce memory. The amount of toxin causing tetanus can be below that needed to confer reliable immunity, supporting vaccination in recovery."
+    },
+    {
+      "id": "q2917",
+      "selected": "B",
+      "reason": "The shared E3 dihydrolipoamide dehydrogenase reoxidizes reduced lipoamide. A common defect there stalls all three complexes after intact substrate-specific steps."
+    },
+    {
+      "id": "q2918",
+      "selected": "B",
+      "reason": "At 30 mm Hg the blue trace shows 80% of available ferrous sites occupied. Only 75% of total sites are usable, so 60% of all sites carry oxygen now and 75% can at maximum."
+    },
+    {
+      "id": "q2919",
+      "selected": "B",
+      "reason": "At constant alveolar ventilation, alveolar PCO₂ follows CO₂ production. A fall from 250 to 200 scales 45 to 36 mm Hg."
+    },
+    {
+      "id": "q2920",
+      "selected": "C",
+      "reason": "Sensitivity in diseased attendees is stated as 90%. The complete program detects 0.80 × 0.90 × 0.75 = 54% of all diseased invitees."
+    },
+    {
+      "id": "q2921",
+      "selected": "A",
+      "reason": "Forty CV deaths in 20,000 person-years equals 2 per 1,000. CV deaths account for 40/200 and 40/100 across the years, a 20-percentage-point rise."
+    },
+    {
+      "id": "q2922",
+      "selected": "D",
+      "reason": "A pathogenic tumor variant could be somatic or germline. Maternal normal-tissue testing can establish whether to assess relatives; even a germline variant would not establish the daughter's status."
+    },
+    {
+      "id": "q2923",
+      "selected": "D",
+      "reason": "She can decide separately on the optional research elements. Discuss the precise scope of each and assure continued clinical care."
+    },
+    {
+      "id": "q2924",
+      "selected": "E",
+      "reason": "She explicitly requests a pause. Offer privacy and dry clothing, then ask when she wishes to resume or discuss the leakage."
+    }
+  ]
+}
