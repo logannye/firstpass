@@ -22110,5 +22110,325 @@
   "diagnosis": "Explaining a decision to stop routine inpatient phlebotomy",
   "concept": "Use clinical stability and specific triggers for retesting to address fear that foregoing routine daily blood tests means reduced bedside monitoring",
   "asks": "response about hospital monitoring"
+ },
+ {
+  "id": "q2765",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tea timing and intestinal nonheme iron absorption",
+  "concept": "Use an oral and intravenous iron comparison to distinguish a meal-dependent absorption effect from altered systemic incorporation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2766",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Foot-strike hemolysis",
+  "concept": "Distinguish impact-related red-cell fragmentation from urinary bleeding and exertional muscle breakdown by comparing metabolically matched running and cycling",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2767",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Parvovirus B19-associated red-cell aplasia after B-cell depletion",
+  "concept": "Reconcile negative antibody testing with prolonged infection and selective erythroid arrest in a patient whose humoral response is impaired",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2768",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of erythrocyte 2,3-bisphosphoglycerate after transfusion",
+  "concept": "Interpret serial oxygen-equilibrium curves obtained from the same previously stored red cells to determine the direction of change in intracellular oxygen-affinity modifier",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2769",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Branched-chain ketoacid dehydrogenase kinase deficiency",
+  "concept": "Use depletion of three indispensable dietary amino acids and failure of inhibitory phosphorylation to distinguish increased disposal from blocked oxidation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2770",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Brief visual sensory memory in partial report",
+  "concept": "Interpret random postdisplay row cues presented at different delays to distinguish a fleeting broad visual representation from preselection of a single row",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2771",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Predictive attenuation of self-generated touch",
+  "concept": "Differentiate sensory attenuation linked to the expected timing of a motor command from peripheral sensory adaptation at fixed tactile intensity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2772",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative afferent pupillary defect following an optic tract lesion",
+  "concept": "Predict the side of weaker full-field pupillary drive after unilateral optic tract injury from the relative weighting of the lost temporal and nasal hemifields",
+  "asks": "localization"
+ },
+ {
+  "id": "q2773",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Skew deviation in an acute vestibular syndrome",
+  "concept": "Use vertical realignment during alternate eye cover and a normal horizontal head impulse during continuous vertigo to distinguish central from peripheral vestibular dysfunction",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2774",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pigmented purpuric dermatosis",
+  "concept": "Diagnose superficial capillary leakage from chronic nonpalpable cayenne-colored puncta, preserved systemic hemostasis and dermal extravasation with hemosiderin",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2775",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bone response to chronic intestinal phosphate depletion",
+  "concept": "Predict the histologic mineralization defect in a symptomatic adult with reduced dietary phosphate availability and renal conservation, contrasting it with loss of normally mineralized bone",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2776",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary contribution to urinary 3-methylhistidine",
+  "concept": "Separate dietary from endogenous myofibrillar-marker excretion using measured intake and a time-resolved urinary collection",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2777",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Trichodysplasia spinulosa after transplantation",
+  "concept": "Recognize a polyomavirus-associated follicular eruption by the combination of keratin spicules, eyebrow involvement and inner root sheath abnormalities",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2778",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Coronary artery–right ventricular fistula",
+  "concept": "Locate a low-resistance source of coronary runoff from the first right-heart oxygen step-up, a continuous ventricular jet and unimpeded epicardial arteries",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2779",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dependence of mitral pressure half-time on chamber compliance",
+  "concept": "Estimate the direction of valve-area bias when pressure equilibration changes at a fixed orifice and the same initial gradient",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2780",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diastolic pressure-time opportunity for left ventricular subendocardial perfusion",
+  "concept": "Integrate diastolic gradient per beat over paced heart rate to assess pressure-time per minute while separating the index from measured flow",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2781",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of unilateral femoral venous respiratory phasicity",
+  "concept": "Use a side-to-side flow comparison and local compressibility to localize an obstruction proximal to the tested femoral segment",
+  "asks": "localization"
+ },
+ {
+  "id": "q2782",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nonasthmatic eosinophilic bronchitis",
+  "concept": "Diagnose symptomatic eosinophilic airway inflammation when repeated spirometry, serial flow variation and bronchial challenge do not demonstrate asthma physiology",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2783",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Differential renal contribution to total filtration",
+  "concept": "Calculate immediate remaining GFR from the measured contribution of the contralateral kidney, apart from later compensatory changes",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2784",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proximal citrate reabsorption during potassium depletion",
+  "concept": "Interpret reduced citrate excretion at unchanged filtered load in potassium depletion and localize the relevant transport step",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2785",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "IgA-dominant staphylococcal infection-associated glomerulonephritis",
+  "concept": "Unify active deep staphylococcal infection with a neutrophil-rich glomerular lesion, IgA/C3 deposits and subepithelial humps",
+  "asks": "identify the cause of a nephritic syndrome"
+ },
+ {
+  "id": "q2786",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Respiratory arousal threshold during obstructive sleep apnea",
+  "concept": "Identify the subject who awakens at less negative pressure and use the median observed pressure to quantify the effort at arousal",
+  "asks": "compare physiologic arousal thresholds"
+ },
+ {
+  "id": "q2787",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tropical sprue after prolonged residence in a tropical region",
+  "concept": "Distinguish diffuse acquired small-intestinal malabsorption after tropical residence by deficiency pattern, villous histology and exclusions",
+  "asks": "identify the cause of diarrhea and anemia"
+ },
+ {
+  "id": "q2788",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prostaglandin-dependent protection of the gastric epithelial surface",
+  "concept": "Use equal bulk luminal acid concentrations and differing surface pH to distinguish a local mucosal protective effect from acid suppression",
+  "asks": "identify a compartment-specific gastric response"
+ },
+ {
+  "id": "q2789",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired red cell membrane cholesterol excess in advanced cirrhosis",
+  "concept": "Distinguish a circulating lipid-mediated red-cell membrane defect from immune or intrinsic hemolysis in decompensated liver disease",
+  "asks": "identify a red cell membrane change"
+ },
+ {
+  "id": "q2790",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Duration of action of a long-acting follicle-stimulating hormone",
+  "concept": "Read concentration decay to estimate the extension of a follicle stimulant’s half-life and distinguish disposition from receptor potency",
+  "asks": "compare hormone preparations"
+ },
+ {
+  "id": "q2791",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired regeneration of cortisol from cortisone",
+  "concept": "Explain compensatory adrenal androgen excess from altered peripheral glucocorticoid regeneration using metabolite measurements and preserved stimulated adrenal output",
+  "asks": "localize a steroid conversion defect"
+ },
+ {
+  "id": "q2792",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pregnancy-associated endometrial changes with implantation site unconfirmed",
+  "concept": "Interpret a decidualized uterine sample with hormonally altered glands but no chorionic villi without using it to assign an implantation site",
+  "asks": "distinguish maternal endometrium from conception tissue"
+ },
+ {
+  "id": "q2793",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Female infertility with primary motile ciliary dyskinesia",
+  "concept": "Distinguish tubal patency from functional oocyte transport in a woman with airway ciliary disease",
+  "asks": "localize impaired reproductive function"
+ },
+ {
+  "id": "q2794",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Androgen receptor DNA recognition after nuclear entry",
+  "concept": "Identify impaired DNA binding from normal androgen binding and nuclear localization but absent association with an androgen-response sequence",
+  "asks": "locate the defective signaling function"
+ },
+ {
+  "id": "q2795",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Galactocele following weaning",
+  "concept": "Distinguish a milk retention cyst from solid lactational and inflammatory breast lesions using a fat–fluid level and clinical timing",
+  "asks": "diagnosis of a lactational breast mass"
+ },
+ {
+  "id": "q2796",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Medication-induced change in CYP2D6 functional phenotype",
+  "concept": "Infer reduced conversion of codeine to morphine despite a normal CYP2D6 genotype after introduction of an enzyme inhibitor",
+  "asks": "mechanism of an altered drug-metabolite ratio"
+ },
+ {
+  "id": "q2797",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal antibody transfer in assessment of a syphilis-exposed newborn",
+  "concept": "Interpret concordant maternal and neonatal nontreponemal titers and neonatal treponemal IgG in the context of untreated maternal infection, distinguishing passive antibody from proof or exclusion of congenital infection",
+  "asks": "interpretation of paired maternal and neonatal serology"
+ },
+ {
+  "id": "q2798",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Electron transfer during peroxisomal fatty acid oxidation",
+  "concept": "Differentiate the first oxidative step in peroxisomal chain shortening from respiratory-chain capture of reducing equivalents during mitochondrial fatty acid oxidation",
+  "asks": "initial electron acceptor and immediate product"
+ },
+ {
+  "id": "q2799",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Complementation of limiting dietary amino acids",
+  "concept": "Use the weighted digestible amino-acid contributions of two protein sources to identify a mixture meeting each requirement at fixed total protein",
+  "asks": "composition of a protein mixture"
+ },
+ {
+  "id": "q2800",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Bias from carrying earlier symptom values forward during recovery",
+  "concept": "Quantify how carrying earlier values forward changes a trial estimate using recovered later observations from participants who missed a visit",
+  "asks": "effect of a missing-data procedure on a mean"
+ },
+ {
+  "id": "q2801",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Incorporation of an index test into the diagnostic reference",
+  "concept": "Recognize inflated apparent agreement when a candidate measurement helps define its own disease reference even if all patients undergo the same evaluation",
+  "asks": "bias in a diagnostic accuracy study"
+ },
+ {
+  "id": "q2802",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a normal routine EEG after a suspected seizure",
+  "concept": "Explain the timing limits of an interictal EEG while keeping the clinical history and planned specialist assessment central after a first event",
+  "asks": "response about a normal result"
+ },
+ {
+  "id": "q2803",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Checking excipients when the dispensed manufacturer changes",
+  "concept": "Distinguish sameness of active drug from formulation-specific inactive ingredients for a patient with confirmed excipient hypersensitivity",
+  "asks": "response to a substitution concern"
+ },
+ {
+  "id": "q2804",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining conditional acceptance for an anatomical donation program",
+  "concept": "Explain the difference between enrolling as a prospective anatomical donor and the program confirming acceptance at death, and help the patient plan contingencies",
+  "asks": "communication about a future body donation"
  }
 ]

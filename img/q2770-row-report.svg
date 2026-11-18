@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="449" height="303" viewBox="0 0 449 303" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="449" height="303" fill="#fff"/>
+<text x="237" y="24" text-anchor="middle" font-size="15" font-weight="bold">Letters correctly reported from the cued row</text>
+<line x1="66" y1="242" x2="402" y2="242" stroke="#ddd" stroke-width="1"/>
+<text x="57" y="246" text-anchor="end" font-size="11">0</text>
+<line x1="66" y1="198" x2="402" y2="198" stroke="#ddd" stroke-width="1"/>
+<text x="57" y="202" text-anchor="end" font-size="11">1</text>
+<line x1="66" y1="154" x2="402" y2="154" stroke="#ddd" stroke-width="1"/>
+<text x="57" y="158" text-anchor="end" font-size="11">2</text>
+<line x1="66" y1="110" x2="402" y2="110" stroke="#ddd" stroke-width="1"/>
+<text x="57" y="114" text-anchor="end" font-size="11">3</text>
+<line x1="66" y1="66" x2="402" y2="66" stroke="#ddd" stroke-width="1"/>
+<text x="57" y="70" text-anchor="end" font-size="11">4</text>
+<line x1="66" y1="66" x2="66" y2="242" stroke="#000" stroke-width="1.5"/>
+<line x1="66" y1="242" x2="402" y2="242" stroke="#000" stroke-width="1.5"/>
+<text x="19" y="151" text-anchor="middle" font-size="12" transform="rotate(-90 19 151)">Letters (maximum 4)</text>
+<text x="241" y="282" text-anchor="middle" font-size="12">Cue delay after array offset (ms)</text>
+<path d="M66 83.6L101 105.6L171 145.2L381 180.4" fill="none" stroke="#1d6173" stroke-width="2.1" stroke-linejoin="round"/>
+<circle cx="66" cy="83.6" r="4" fill="#1d6173" stroke="#000" stroke-width="1.5"/>
+<text x="74" y="74.6" text-anchor="middle" font-size="11">3.6</text>
+<line x1="66" y1="242" x2="66" y2="247" stroke="#000" stroke-width="1"/>
+<text x="66" y="260" text-anchor="middle" font-size="11">0</text>
+<circle cx="101" cy="105.6" r="4" fill="#1d6173" stroke="#000" stroke-width="1.5"/>
+<text x="109" y="96.6" text-anchor="middle" font-size="11">3.1</text>
+<line x1="101" y1="242" x2="101" y2="247" stroke="#000" stroke-width="1"/>
+<text x="101" y="260" text-anchor="middle" font-size="11">100</text>
+<circle cx="171" cy="145.2" r="4" fill="#1d6173" stroke="#000" stroke-width="1.5"/>
+<text x="179" y="136.2" text-anchor="middle" font-size="11">2.2</text>
+<line x1="171" y1="242" x2="171" y2="247" stroke="#000" stroke-width="1"/>
+<text x="171" y="260" text-anchor="middle" font-size="11">300</text>
+<circle cx="381" cy="180.4" r="4" fill="#1d6173" stroke="#000" stroke-width="1.5"/>
+<text x="389" y="171.4" text-anchor="middle" font-size="11">1.4</text>
+<line x1="381" y1="242" x2="381" y2="247" stroke="#000" stroke-width="1"/>
+<text x="381" y="260" text-anchor="middle" font-size="11">900</text>
+</svg>
