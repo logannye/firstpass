@@ -1,0 +1,259 @@
+{
+  "range": [
+    2285,
+    2324
+  ],
+  "reviewedRevision": "cb716b786f5922aacec407592bec46349910741d",
+  "reviewedAt": "2026-11-18T18:26:40Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "a32077ff6343336e767b8131728dde998386f112ca8a1d4b882e996a1b32ddbc",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 92,
+    "caseOrSupplementalSource": 147
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 61,
+    "quartiles": [
+      73,
+      88,
+      131
+    ],
+    "maximum": 151,
+    "optionMedian": 6,
+    "choices": {
+      "4": 5,
+      "5": 31,
+      "6": 4
+    },
+    "figures": 7,
+    "tables": 6,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q2285",
+      "selected": "D",
+      "reason": "The toddler actively imitates play alongside a peer with brief interaction but no shared rules or divided roles, which is parallel play."
+    },
+    {
+      "id": "q2286",
+      "selected": "C",
+      "reason": "IgG-positive warm autoimmune hemolysis with spherocytes plus recurrent immune thrombocytopenia is Evans syndrome."
+    },
+    {
+      "id": "q2287",
+      "selected": "A",
+      "reason": "R's serum–plasma potassium difference is 1.9 mmol/L, versus 0.2 in S. Release from abundant platelets during sample clotting preferentially increases serum potassium in R."
+    },
+    {
+      "id": "q2288",
+      "selected": "B",
+      "reason": "The washed sample contains A-positive recipient erythrocytes that agglutinate and transfused O cells without A antigen that stay free."
+    },
+    {
+      "id": "q2289",
+      "selected": "B",
+      "reason": "Diffuse pancreatic and salivary gland involvement with storiform fibrosis, obliterative phlebitis and polytypic IgG4-rich plasma cells is IgG4-related disease."
+    },
+    {
+      "id": "q2290",
+      "selected": "A",
+      "reason": "Patient K has six moderate or severe symptoms before each period and zero or one afterward. Patient L has five even after menses in both cycles. K therefore shows the more characteristic cyclic remission. The figure is necessary to associate the pattern with the patient, and the answer is unique."
+    },
+    {
+      "id": "q2291",
+      "selected": "A",
+      "reason": "Hearing, reflex blinking and explicit learning are preserved while anticipatory response timing fails, implicating cerebellar conditioned-eyeblink circuitry."
+    },
+    {
+      "id": "q2292",
+      "selected": "C",
+      "reason": "Bilateral arms are much weaker than legs with sacral sparing after hyperextension in a stenotic neck, consistent with an incomplete central cord injury."
+    },
+    {
+      "id": "q2293",
+      "selected": "C",
+      "reason": "Increased D1 direct-pathway firing increases striatal GABA release onto pallidal output neurons. Their resulting inhibition decreases pallidal GABA release onto thalamus."
+    },
+    {
+      "id": "q2294",
+      "selected": "A",
+      "reason": "High next-day item recognition but chance performance for the speaker with intact immediate identification indicates impaired source or context memory."
+    },
+    {
+      "id": "q2295",
+      "selected": "D",
+      "reason": "The dashed B curve sits clearly above A at the two highest intake rates, while their low-intake responses nearly coincide. At a high glucose load, uptake of fructose through an additional apical transporter, GLUT5, increases the total intestinal carbohydrate delivery available for subsequent oxidation."
+    },
+    {
+      "id": "q2296",
+      "selected": "A",
+      "reason": "Chronic verrucous nodules after vegetation-associated trauma and pigmented thick-walled cells divided in two planes (muriform bodies) indicate chromoblastomycosis."
+    },
+    {
+      "id": "q2297",
+      "selected": "D",
+      "reason": "Selective infraspinatus denervation with spared supraspinatus localizes suprascapular nerve compression distal to its supraspinatus branch at the spinoglenoid notch."
+    },
+    {
+      "id": "q2298",
+      "selected": "A",
+      "reason": "The effect occurs only when calcium is in the gut with alendronate, with preserved IV clearance. Complexation reduces oral absorption."
+    },
+    {
+      "id": "q2299",
+      "selected": "E",
+      "reason": "Apolipoprotein(a) has plasminogen-like kringle repeats and is disulfide-linked to apoB-100 in lipoprotein(a)."
+    },
+    {
+      "id": "q2300",
+      "selected": "B",
+      "reason": "Repeated validated out-of-office hypertension with consistently normal clinic measurements is masked hypertension."
+    },
+    {
+      "id": "q2301",
+      "selected": "B",
+      "reason": "A varies from 32 to 48 mm Hg: 16/40=40%. B varies from 38 to 42: 4/40=10%. A has the greater predicted preload responsiveness under the stated ventilation conditions."
+    },
+    {
+      "id": "q2302",
+      "selected": "A",
+      "reason": "Compared with spironolactone, eplerenone causes less antiandrogenic activity despite maintained mineralocorticoid antagonism, explaining resolving gynecomastia."
+    },
+    {
+      "id": "q2303",
+      "selected": "A",
+      "reason": "Acute respiratory hypoxemia near smoking initiation, no major early blood eosinophilia, diffuse opacities with effusions and lavage eosinophils of 38% favor acute eosinophilic pneumonia."
+    },
+    {
+      "id": "q2304",
+      "selected": "B",
+      "reason": "Each cyst has an independent second hit in the previously functional local PKD1 allele, explaining patchy clonal cyst formation on a common germline background."
+    },
+    {
+      "id": "q2305",
+      "selected": "B",
+      "reason": "ERV is 3.0−1.2 = 1.8 L in the comparison group and 1.9−1.1=0.8 L with greater truncal fat. It decreases by 1.0 L."
+    },
+    {
+      "id": "q2306",
+      "selected": "D",
+      "reason": "Mature adipocytes, smooth muscle and thick-walled abnormal vessels in a macroscopic-fat-containing renal cortical tumor identify a bleeding angiomyolipoma."
+    },
+    {
+      "id": "q2307",
+      "selected": "C",
+      "reason": "Compression of peripheral veins increases central blood volume and atrial stretch. ANP rises while plasma renin activity falls."
+    },
+    {
+      "id": "q2308",
+      "selected": "A",
+      "reason": "Mucinous epithelium in gelatinous ascites, superficial ovarian implants and a dilated fibrotic structure at the cecal pole favor an appendiceal primary producing pseudomyxoma peritonei."
+    },
+    {
+      "id": "q2309",
+      "selected": "B",
+      "reason": "Intact plant cell walls keep part of the oil in whole almonds inaccessible to digestion, consistent with fecal lipid within plant fragments."
+    },
+    {
+      "id": "q2310",
+      "selected": "B",
+      "reason": "Polymicrobial fluid with anaerobes, high protein and LDH, low glucose, localized tenderness and poor treatment response suggest secondary peritonitis from bowel perforation."
+    },
+    {
+      "id": "q2311",
+      "selected": "B",
+      "reason": "The micrograph has cell rings around rounded pink-filled spaces. Despite this follicular appearance, a lesion producing the excess parathyroid hormone should stain for PTH."
+    },
+    {
+      "id": "q2312",
+      "selected": "A",
+      "reason": "Early motile sperm progressively disappearing despite continued vas interruption fit clearance of preexisting sperm distal to the interruption sites."
+    },
+    {
+      "id": "q2313",
+      "selected": "B",
+      "reason": "Group O mothers can already have IgG anti-A that crosses the placenta and hemolyzes A-positive fetal erythrocytes in a firstborn."
+    },
+    {
+      "id": "q2314",
+      "selected": "C",
+      "reason": "Residual ovarian follicles can respond to rising FSH when estrogen synthesis inhibition relaxes negative feedback; amenorrhea after chemotherapy alone did not establish permanent ovarian failure."
+    },
+    {
+      "id": "q2315",
+      "selected": "B",
+      "reason": "The gap and beta-hydroxybutyrate fall with treatment. Oxidation to acetoacetate transiently increases the signal of an acetoacetate-sensitive nitroprusside test."
+    },
+    {
+      "id": "q2316",
+      "selected": "E",
+      "reason": "Conversion of the terminal methyl group to the second carboxyl begins by microsomal omega hydroxylation in the smooth endoplasmic reticulum."
+    },
+    {
+      "id": "q2317",
+      "selected": "B",
+      "reason": "Chronic West African fever with posterior cervical lymphadenopathy followed by sleep-wake disruption and meningoencephalitic findings supports gambiense trypanosomiasis."
+    },
+    {
+      "id": "q2318",
+      "selected": "C",
+      "reason": "Cysteine spares methionine from its irreversible transsulfuration pathway; cysteine cannot supply every function that requires methionine itself."
+    },
+    {
+      "id": "q2319",
+      "selected": "C",
+      "reason": "The fibrate pattern of lower apoC-III and higher lipoprotein lipase activity implicates transcription through PPAR-alpha."
+    },
+    {
+      "id": "q2320",
+      "selected": "C",
+      "reason": "Both matrices have 44/60 exact matches and identical marginal totals of 20 per category. Set 2 places 12 mismatches two grades apart, decreasing weighted agreement."
+    },
+    {
+      "id": "q2321",
+      "selected": "B",
+      "reason": "Each of the person’s visits has equal sampling chance. Inverse multiplicity offsets the overrepresentation of people who attend more frequently."
+    },
+    {
+      "id": "q2322",
+      "selected": "D",
+      "reason": "Shock therapy can be deactivated selectively while keeping bradycardia pacing. The patient's resuscitation order alone does not reprogram the device."
+    },
+    {
+      "id": "q2323",
+      "selected": "C",
+      "reason": "A past treatment balance is separate from access to the verified patient's ordinary chart in the available electronic form."
+    },
+    {
+      "id": "q2324",
+      "selected": "D",
+      "reason": "Concurrent palliative care can relieve ongoing symptoms during disease-directed therapy. The referral does not determine whether that therapy will work."
+    }
+  ]
+}

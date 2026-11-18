@@ -8253,6 +8253,130 @@ function factorialMeans2281() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 431 239" width="431" height="239"><rect width="431" height="239" fill="white"/><g fill="#294754" font-family="Arial,sans-serif" font-size="13"><text x="20" y="25">Mean symptom-free days during 30 days</text>' + g + '<text x="266" y="226" text-anchor="middle">Symptom-free days</text></g></svg>';
 }
 
+function potassium2324() {
+  const rows = [['Platelets (thousands/µL)', '1,110', '1,080'], ['Serum potassium (mmol/L)', '6.3', '6.3'], ['Plasma potassium (mmol/L)', '4.4', '6.1']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="380" height="151" viewBox="0 0 380 151"><rect width="380" height="151" fill="white"/><g font-family="Arial,sans-serif" fill="#243942" font-size="12"><text x="12" y="19" font-weight="bold" font-size="14">Counts and paired potassium results</text><rect x="8" y="32" width="364" height="27" fill="#e9f0f3"/><text x="15" y="50" font-weight="bold">Measurement</text><text x="234" y="50" text-anchor="middle">Patient R</text><text x="320" y="50" text-anchor="middle">Patient S</text>' + rows.map((a, i) => '<path d="M8 ' + (60 + 28 * i) + ' H372" stroke="#d4dfe4"/><text x="15" y="' + (79 + 28 * i) + '">' + a[0] + '</text><text x="234" y="' + (79 + 28 * i) + '" text-anchor="middle">' + a[1] + '</text><text x="320" y="' + (79 + 28 * i) + '" text-anchor="middle">' + a[2] + '</text>').join('') + '</g></svg>';
+}
+function cycleDiaries2324() {
+  const r = [['Patient K', 0, 6, 1, 6], ['Patient L', 5, 7, 5, 7]];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="365" height="180" viewBox="0 0 365 180"><rect width="365" height="180" fill="white"/><g font-family="Arial,sans-serif" fill="#233942" font-size="12"><text x="10" y="18" font-weight="bold" font-size="14">Moderate or severe symptoms per day</text><rect x="8" y="30" width="350" height="54" fill="#e9f0f3"/><text x="150" y="48" text-anchor="middle" font-weight="bold">Cycle 1</text><text x="284" y="48" text-anchor="middle" font-weight="bold">Cycle 2</text>' + [117, 181, 250, 315].map((x, i) => '<text x="' + x + '" y="73" text-anchor="middle">' + (i % 2 ? 'Before' : 'After') + '</text>').join('') + '<path d="M8 84 H358 M8 116 H358 M8 146 H358 M86 31 V146 M216 31 V146" fill="none" stroke="#c7d4db"/>' + r.map((a, i) => a.map((v, j) => '<text x="' + [42, 117, 181, 250, 315][j] + '" y="' + (105 + i * 32) + '" text-anchor="middle">' + v + '</text>').join('')).join('') + '<text x="9" y="165" font-size="11">After = week after menses begins; Before = week before next menses.</text></g></svg>';
+}
+
+function drinkOxidation2324() {
+  const b = [],
+    x = v => 76 + 191 * v,
+    y = v => 204 - 99 * v;
+  b.push(text(248, 22, 'Oxidation of ingested carbohydrate during exercise', {
+    bold: true,
+    size: 15
+  }));
+  for (const v of [0, .4, .8, 1.2, 1.6]) b.push(line(x(0), y(v), x(1.9), y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(64, y(v) + 4, v.toFixed(1), {
+    anchor: 'end',
+    size: 12
+  }));
+  b.push(line(x(0), y(0), x(0), y(1.6)), line(x(0), y(0), x(1.9), y(0)), text(18, 132, 'Oxidation (g/min)', {
+    size: 12,
+    rotate: -90
+  }));
+  for (const v of [0, .6, 1.2, 1.8]) b.push(text(x(v), 224, v.toFixed(1), {
+    size: 12
+  }));
+  const vals = [[0, 0], [.6, .47], [1.2, .83], [1.8, .91]],
+    other = [[0, 0], [.6, .48], [1.2, .97], [1.8, 1.30]];
+  for (const [pts, d, lab] of [[vals, false, 'A'], [other, true, 'B']]) {
+    b.push(path(pts.map(([u, v]) => [x(u), y(v)]), {
+      w: 2.5,
+      dash: d ? '7 4' : undefined
+    }));
+    const v = pts[3][1];
+    b.push(text(x(1.8) + 9, y(v) + 5, lab, {
+      bold: true,
+      anchor: 'start'
+    }));
+  }
+  b.push(text(248, 246, 'Total dietary carbohydrate intake (g/min)'));
+  return doc(473, 263, b);
+}
+function arterialPressure2324() {
+  const b = [],
+    x = i => 70 + 44 * i,
+    y = v => 204 - 5.2 * (v - 24);
+  b.push(text(235, 22, 'Arterial beats within one ventilator cycle', {
+    bold: true,
+    size: 15
+  }));
+  for (const v of [24, 28, 32, 36, 40, 44, 48, 52]) b.push(line(x(0), y(v), x(8), y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(58, y(v) + 4, v, {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(line(x(0), y(24), x(0), y(52)), line(x(0), y(24), x(8), y(24)), text(16, 130, 'Pulse pressure (mm Hg)', {
+    size: 12,
+    rotate: -90
+  }));
+  for (const [a, d, name] of [[[32, 36, 42, 46, 48, 44, 40, 36, 32], false, 'A'], [[38, 39, 40, 41, 42, 41, 40, 39, 38], true, 'B']]) {
+    const ps = a.map((v, i) => [x(i), y(v)]);
+    b.push(path(ps, {
+      w: 2,
+      dash: d ? '6 4' : undefined
+    }));
+    for (const [u, v] of ps) b.push(circle(u, v, 2.3, {
+      fill: d ? '#fff' : '#222',
+      stroke: '#222'
+    }));
+    b.push(text(x(8) + 9, y(a[8]) + 4, name, {
+      anchor: 'start',
+      bold: true
+    }));
+  }
+  for (let i = 0; i < 9; i++) b.push(text(x(i), 224, i + 1, {
+    size: 11
+  }));
+  b.push(text(246, 244, 'Consecutive arterial beat'));
+  return doc(469, 258, b);
+}
+
+function lungVolumes2305() {
+  const vals = [[3, 1.2], [1.9, 1.1]],
+    names = ['Comparison group', 'Greater truncal fat'],
+    colors = ['#39718b', '#a16741'],
+    co = v => 172 - v * 33;
+  let a = '';
+  for (let v = 0; v <= 3; v++) a += '<path d="M64 ' + co(v) + ' H348" stroke="#d7e0e2"/><text x="53" y="' + (co(v) + 4) + '" text-anchor="end">' + v + '</text>';
+  vals.forEach((pair, i) => {
+    let x = 100 + 148 * i;
+    pair.forEach((v, j) => {
+      a += '<rect x="' + (x + j * 33) + '" y="' + co(v) + '" width="23" height="' + (172 - co(v)) + '" fill="' + colors[j] + '"/><text x="' + (x + j * 33 + 11.5) + '" y="' + (co(v) - 6) + '" text-anchor="middle">' + v.toFixed(1) + '</text>';
+    });
+    a += '<text x="' + (x + 28) + '" y="193" text-anchor="middle">' + names[i] + '</text>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 247" width="400" height="247"><rect width="400" height="247" fill="white"/><g fill="#284650" font-family="Arial,sans-serif" font-size="13"><text x="24" y="25">Gas remaining in chest (L)</text>' + a + '<rect x="37" y="218" width="12" height="10" fill="' + colors[0] + '"/><text x="55" y="228">After passive expiration</text><rect x="215" y="218" width="12" height="10" fill="' + colors[1] + '"/><text x="233" y="228">After maximal expiration</text></g></svg>';
+}
+
+function ordinalGrades2320() {
+  const matrices = [[[16, 4, 0], [4, 12, 4], [0, 4, 16]], [[14, 0, 6], [0, 18, 2], [6, 2, 12]]],
+    names = ['Mild', 'Moderate', 'Severe'];
+  let g = '';
+  matrices.forEach((m, k) => {
+    let dx = k * 260;
+    g += '<text x="' + (dx + 146) + '" y="26" text-anchor="middle" font-weight="bold">Set ' + (k + 1) + '</text><text x="' + (dx + 148) + '" y="48" text-anchor="middle">Reviewer 2</text>';
+    names.forEach((name, i) => {
+      g += '<text x="' + (dx + 96 + i * 61) + '" y="72" text-anchor="middle">' + name + '</text><text x="' + (dx + 61) + '" y="' + (103 + i * 36) + '" text-anchor="end">' + name + '</text>';
+    });
+    m.forEach((row, i) => row.forEach((v, j) => {
+      let x = dx + 66 + j * 61,
+        y = 80 + i * 36;
+      g += '<rect x="' + x + '" y="' + y + '" width="60" height="35" fill="' + (i === j ? '#dceaf0' : '#f3f6f7') + '" stroke="white"/><text x="' + (x + 30) + '" y="' + (y + 23) + '" text-anchor="middle">' + v + '</text>';
+    }));
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 218" width="520" height="218"><rect width="520" height="218" fill="white"/><g fill="#284655" font-family="Arial,sans-serif" font-size="13">' + g + '<text x="260" y="207" text-anchor="middle">Rows: reviewer 1 grades</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -8581,6 +8705,12 @@ export const FIGURES = {
   'q2270-intestinal-reporter.svg': intestinalReporter2270,
   'q2278-forearm-response.svg': forearmResponses2278,
   'q2281-factorial-means.svg': factorialMeans2281,
+  'q2287-paired-potassium.svg': potassium2324,
+  'q2290-daily-diaries.svg': cycleDiaries2324,
+  'q2295-exercise-drinks.svg': drinkOxidation2324,
+  'q2301-arterial-recording.svg': arterialPressure2324,
+  'q2305-two-volumes.svg': lungVolumes2305,
+  'q2320-grade-pairs.svg': ordinalGrades2320,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

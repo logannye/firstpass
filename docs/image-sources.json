@@ -1146,6 +1146,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2311-neck-section.jpg",
+      "sha256": "3287766f3143d7d83ee9fd85f0067fc06f94837f27fd6eba9ea057eba747a59e",
+      "bytes": 193699,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of parathyroid adenoma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_parathyroid_adenoma.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }

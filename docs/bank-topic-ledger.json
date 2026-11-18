@@ -18270,5 +18270,325 @@
   "diagnosis": "Unexpected oral intake before elective anesthesia",
   "concept": "Elicit the type, amount and timing of oral intake and communicate it to the anesthesia team for individualized reassessment without shaming the patient",
   "asks": "best response"
+ },
+ {
+  "id": "q2285",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parallel play in a toddler",
+  "concept": "Distinguish independent side-by-side activity with occasional imitation from reciprocal role assignment during a shared game",
+  "asks": "developmental behavior"
+ },
+ {
+  "id": "q2286",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Evans syndrome",
+  "concept": "Unify warm antibody-mediated hemolysis and otherwise unexplained immune thrombocytopenia after excluding fragmentation and consumption",
+  "asks": "hematologic diagnosis"
+ },
+ {
+  "id": "q2287",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thrombocytosis-associated pseudohyperkalemia",
+  "concept": "Use paired anticoagulated and clotted potassium results to distinguish platelet potassium release in the specimen from an elevated circulating concentration",
+  "asks": "paired specimen interpretation"
+ },
+ {
+  "id": "q2288",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mixed-field red-cell typing after nonidentical compatible transfusion",
+  "concept": "Explain a split forward-grouping reaction using simultaneous presence of red cells bearing A antigen and surviving transfused O red cells lacking it",
+  "asks": "blood group testing"
+ },
+ {
+  "id": "q2289",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Multiorgan IgG4-related disease",
+  "concept": "Distinguish a multi-organ fibroinflammatory disorder from lymphoma, Sjögren disease and primary biliary disease using tissue architecture rather than serum IgG4 alone",
+  "asks": "clinicopathologic diagnosis"
+ },
+ {
+  "id": "q2290",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Premenstrual dysphoric disorder versus premenstrual exacerbation",
+  "concept": "Distinguish symptoms confined to the late luteal phase from cyclical worsening of an underlying persistent mood disorder using two prospective diaries",
+  "asks": "diagnostic interpretation of two diaries"
+ },
+ {
+  "id": "q2291",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cerebellar control of the learned eyelid response",
+  "concept": "Localize an impairment of timed anticipatory eyelid closure despite intact reflex closure and perception of the conditioning events",
+  "asks": "learning circuit"
+ },
+ {
+  "id": "q2292",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute traumatic central cord syndrome",
+  "concept": "Localize arm-predominant weakness and sacral sparing after cervical hyperextension in a stenotic canal to an incomplete cervical cord injury",
+  "asks": "anatomical injury pattern"
+ },
+ {
+  "id": "q2293",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Striatal direct-pathway synaptic signaling",
+  "concept": "Predict transmitter release at two specified inhibitory synapses when D1-expressing striatal projection neurons increase firing",
+  "asks": "paired synaptic changes"
+ },
+ {
+  "id": "q2294",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dissociation of source memory from item recognition",
+  "concept": "Differentiate memory for the contextual origin of a fact from recognition of the studied item after a delayed two-speaker test",
+  "asks": "cognitive process"
+ },
+ {
+  "id": "q2295",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delivery of mixed dietary sugars during endurance exercise",
+  "concept": "Interpret plateauing exogenous carbohydrate oxidation after glucose alone versus a mixed glucose-fructose load at matched energy delivery",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2296",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chromoblastomycosis",
+  "concept": "Distinguish chronic verrucous fungal implantation disease containing dark multicellular muriform bodies from subcutaneous infections with grains, hyphae or small yeasts",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2297",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distal suprascapular nerve compression at the spinoglenoid notch",
+  "concept": "Localize a single-branch denervation pattern from impaired external rotation with preserved supraspinatus and deltoid function",
+  "asks": "localization"
+ },
+ {
+  "id": "q2298",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary calcium interference with oral alendronate uptake",
+  "concept": "Infer a local interaction with calcium in the gut from reduced appearance of oral drug only during concurrent intake and unaltered disposition after intravenous delivery",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2299",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apolipoprotein composition of lipoprotein(a)",
+  "concept": "Identify the protein disulfide-linked to apoB-100 on an LDL-like particle from a family with premature atherosclerotic disease",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2300",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Masked hypertension",
+  "concept": "Recognize hypertension outside the office despite repeated normal clinic readings, separating true setting-dependent pressure from measurement error",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2301",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dynamic arterial pulse pressure variation during controlled ventilation",
+  "concept": "Read respiratory variation in repeated arterial pulse pressures to infer differential preload responsiveness in a supported comparison",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2302",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antiandrogen activity during mineralocorticoid antagonism",
+  "concept": "Distinguish an off-target endocrine effect of spironolactone from mineralocorticoid receptor blockade shared with eplerenone",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2303",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute eosinophilic pneumonia",
+  "concept": "Distinguish acute pulmonary eosinophilia from chronic eosinophilic disease and ordinary infection when peripheral eosinophils are initially normal",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2304",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Independent focal second hits in polycystic kidney disease",
+  "concept": "Infer separate cyst-initiating events from different acquired PKD1 variants on initially functional alleles in individually sampled cyst linings",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2305",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Obesity and expiratory reserve volume",
+  "concept": "Use resting and maximal expiration volumes in two matched groups to calculate the change in expiratory reserve caused by truncal loading",
+  "asks": "calculate a lung volume change"
+ },
+ {
+  "id": "q2306",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hemorrhage from a classic renal angiomyolipoma",
+  "concept": "Diagnose an intrarenal fat-containing neoplasm with abnormal vessels as the source of a spontaneous retroperitoneal hemorrhage",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q2307",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Atrial and renal response to thermoneutral immersion",
+  "concept": "Infer changes in atrial natriuretic peptide and renin after movement of blood from peripheral veins into the thorax during head-out immersion",
+  "asks": "predict hormonal response"
+ },
+ {
+  "id": "q2308",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Appendiceal mucinous neoplasm with pseudomyxoma peritonei",
+  "concept": "Identify the likely primary source of extensive intraperitoneal mucin and bilateral ovarian surface implants",
+  "asks": "most likely primary site"
+ },
+ {
+  "id": "q2309",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Food structure and energy absorption from dietary lipid",
+  "concept": "Use fat recovery and tissue structure after otherwise matched meals to explain the effect of mechanical processing on lipid availability",
+  "asks": "mechanism of different absorbed energy"
+ },
+ {
+  "id": "q2310",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secondary bacterial peritonitis from a perforated viscus in cirrhosis",
+  "concept": "Differentiate direct peritoneal contamination from spontaneous bacterial peritonitis using the culture, fluid chemistry and pattern of pain",
+  "asks": "source of peritoneal infection"
+ },
+ {
+  "id": "q2311",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parathyroid tissue with follicle-like architecture",
+  "concept": "Identify the visible arrangement in a neck lesion and use immunophenotype to distinguish parathyroid from thyroid follicular lineage",
+  "asks": "interpret a tissue section"
+ },
+ {
+  "id": "q2312",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed clearance of sperm after vasectomy",
+  "concept": "Use serial semen results to distinguish evacuation of sperm already distal to successful vasal interruption from ongoing transport of newly formed sperm",
+  "asks": "source of sperm early after the procedure"
+ },
+ {
+  "id": "q2313",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "ABO-mediated hemolysis in a first pregnancy",
+  "concept": "Identify the antibody class and source that permit ABO disease in an infant of a previously untransfused primigravida",
+  "asks": "basis of neonatal red-cell injury"
+ },
+ {
+  "id": "q2314",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovarian feedback during aromatase inhibitor treatment",
+  "concept": "Interpret follicular recruitment after aromatase inhibition when functional ovaries persist despite treatment-associated amenorrhea",
+  "asks": "mechanism of estradiol recovery"
+ },
+ {
+  "id": "q2315",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apparent rise in urine ketones during recovery from diabetic ketoacidosis",
+  "concept": "Explain discordant urine ketone and quantitative blood ketone trends during clinical recovery",
+  "asks": "mechanism of the laboratory change"
+ },
+ {
+  "id": "q2316",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary medium-chain fat and dicarboxylic acid excretion",
+  "concept": "Trace the terminal carbon of a dietary fatty acid to a dicarboxylate and localize the initiating omega hydroxylation",
+  "asks": "cellular site of initial hydroxylation"
+ },
+ {
+  "id": "q2317",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neurologic-stage gambiense human African trypanosomiasis",
+  "concept": "Recognize a months-long illness combining intermittent fever, posterior cervical adenopathy and progressive disturbance of the sleep–wake cycle",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q2318",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cysteine sparing of dietary methionine",
+  "concept": "Use the direction of sulfur amino acid metabolism to explain partial but incomplete substitution of dietary cysteine for methionine",
+  "asks": "interpret a nutrition study"
+ },
+ {
+  "id": "q2319",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibrate-induced clearance of triglyceride-rich lipoproteins",
+  "concept": "Identify the receptor underlying increased lipoprotein lipase activity, lower apoC-III and increased triglyceride clearance after fibrate exposure",
+  "asks": "drug target"
+ },
+ {
+  "id": "q2320",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Severity-weighted interrater agreement",
+  "concept": "Use two ordinal rating matrices to infer how equal exact agreement but more distant disagreements affect weighted kappa",
+  "asks": "interpret agreement statistics"
+ },
+ {
+  "id": "q2321",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Visit-based sampling and patient-level estimates",
+  "concept": "Use visit frequency to correct unequal representation of individuals in a visit sample",
+  "asks": "choose patient-level analysis"
+ },
+ {
+  "id": "q2322",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Defibrillator shocks, pacing and a DNR order",
+  "concept": "Separate the patient’s preferences regarding ICD shocks from continuing bradycardia pacing and arrange a device-specific discussion",
+  "asks": "best clinician response"
+ },
+ {
+  "id": "q2323",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Access to existing medical records despite a treatment balance",
+  "concept": "Respond to an access request under US HIPAA without conditioning a copy of existing records on payment for prior treatment",
+  "asks": "best response"
+ },
+ {
+  "id": "q2324",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Concurrent palliative and disease-directed cancer care",
+  "concept": "Explain why specialist symptom and goals support can be added while anticancer treatment continues",
+  "asks": "best explanation of referral"
  }
 ]

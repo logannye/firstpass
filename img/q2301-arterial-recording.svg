@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="469" height="258" viewBox="0 0 469 258" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="469" height="258" fill="#fff"/>
+<text x="235" y="22" text-anchor="middle" font-size="15" font-weight="bold">Arterial beats within one ventilator cycle</text>
+<line x1="70" y1="204" x2="422" y2="204" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="208" text-anchor="end" font-size="11">24</text>
+<line x1="70" y1="183.2" x2="422" y2="183.2" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="187.2" text-anchor="end" font-size="11">28</text>
+<line x1="70" y1="162.4" x2="422" y2="162.4" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="166.4" text-anchor="end" font-size="11">32</text>
+<line x1="70" y1="141.6" x2="422" y2="141.6" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="145.6" text-anchor="end" font-size="11">36</text>
+<line x1="70" y1="120.8" x2="422" y2="120.8" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="124.8" text-anchor="end" font-size="11">40</text>
+<line x1="70" y1="100" x2="422" y2="100" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="104" text-anchor="end" font-size="11">44</text>
+<line x1="70" y1="79.2" x2="422" y2="79.2" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="83.2" text-anchor="end" font-size="11">48</text>
+<line x1="70" y1="58.4" x2="422" y2="58.4" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="62.4" text-anchor="end" font-size="11">52</text>
+<line x1="70" y1="204" x2="70" y2="58.4" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="204" x2="422" y2="204" stroke="#000" stroke-width="1.5"/>
+<text x="16" y="130" text-anchor="middle" font-size="12" transform="rotate(-90 16 130)">Pulse pressure (mm Hg)</text>
+<path d="M70 162.4L114 141.6L158 110.4L202 89.6L246 79.2L290 100L334 120.8L378 141.6L422 162.4" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="70" cy="162.4" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="114" cy="141.6" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="158" cy="110.4" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="202" cy="89.6" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="246" cy="79.2" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="290" cy="100" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="334" cy="120.8" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="378" cy="141.6" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="422" cy="162.4" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="431" y="166.4" text-anchor="start" font-weight="bold">A</text>
+<path d="M70 131.2L114 126L158 120.8L202 115.6L246 110.4L290 115.6L334 120.8L378 126L422 131.2" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="70" cy="131.2" r="2.3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="114" cy="126" r="2.3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="158" cy="120.8" r="2.3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="202" cy="115.6" r="2.3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="246" cy="110.4" r="2.3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="290" cy="115.6" r="2.3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="334" cy="120.8" r="2.3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="378" cy="126" r="2.3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<circle cx="422" cy="131.2" r="2.3" fill="#fff" stroke="#222" stroke-width="1.5"/>
+<text x="431" y="135.2" text-anchor="start" font-weight="bold">B</text>
+<text x="70" y="224" text-anchor="middle" font-size="11">1</text>
+<text x="114" y="224" text-anchor="middle" font-size="11">2</text>
+<text x="158" y="224" text-anchor="middle" font-size="11">3</text>
+<text x="202" y="224" text-anchor="middle" font-size="11">4</text>
+<text x="246" y="224" text-anchor="middle" font-size="11">5</text>
+<text x="290" y="224" text-anchor="middle" font-size="11">6</text>
+<text x="334" y="224" text-anchor="middle" font-size="11">7</text>
+<text x="378" y="224" text-anchor="middle" font-size="11">8</text>
+<text x="422" y="224" text-anchor="middle" font-size="11">9</text>
+<text x="246" y="244" text-anchor="middle">Consecutive arterial beat</text>
+</svg>
