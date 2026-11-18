@@ -1,0 +1,259 @@
+{
+  "range": [
+    1765,
+    1804
+  ],
+  "reviewedRevision": "f1c5782e40031f78d637aeef326399c130bb7db1",
+  "reviewedAt": "2026-11-18T14:07:03Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "fa5578c84a8534906245c76bdf2aadf27a3666362f7df6d638967480f295efdd",
+  "sourceChecks": {
+    "total": 244,
+    "printedFirstAidPage": 82,
+    "caseOrSupplementalSource": 162
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 60,
+    "quartiles": [
+      77,
+      84,
+      136
+    ],
+    "maximum": 156,
+    "optionMedian": 5.0,
+    "choices": {
+      "5": 28,
+      "6": 8,
+      "4": 4
+    },
+    "figures": 8,
+    "tables": 6,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 8
+  },
+  "blindReview": [
+    {
+      "id": "q1765",
+      "selected": "A",
+      "reason": "Symmetric defects in permanent teeth of a child formerly exposed to high water fluoride developed during enamel formation, when systemically absorbed fluoride can alter mineralization."
+    },
+    {
+      "id": "q1766",
+      "selected": "B",
+      "reason": "Few naive cells and a restricted expanded repertoire support proliferation of a limited mature population. Nonreplicating circles are diluted during division even as the circulating cell count recovers."
+    },
+    {
+      "id": "q1767",
+      "selected": "C",
+      "reason": "A child contact's malar and lacy rash accompanies the teacher's acute, self-limited symmetric polyarthritis, fitting adult parvovirus arthropathy."
+    },
+    {
+      "id": "q1768",
+      "selected": "D",
+      "reason": "Circulating transferrin binds ferric iron. The relevant enterocyte ferroxidase converts exported ferrous iron to ferric iron."
+    },
+    {
+      "id": "q1769",
+      "selected": "B",
+      "reason": "Eleven years of stable isolated mild neutropenia, a matching family/genotype pattern and appropriate neutrophil response during pneumonia support a lower circulating baseline with clinically preserved availability."
+    },
+    {
+      "id": "q1770",
+      "selected": "A",
+      "reason": "Formed visual hallucinations after major visual loss with preserved insight, attention and cognition fit Charles Bonnet syndrome."
+    },
+    {
+      "id": "q1771",
+      "selected": "C",
+      "reason": "Less steady current for a given voltage implies greater resistance. Less charge for the same voltage change means lower capacitance."
+    },
+    {
+      "id": "q1772",
+      "selected": "A",
+      "reason": "Relative dim-to-daylight sensitivity is greatest at X, intermediate at Y and nearly zero at Z. Equal initial brightness therefore becomes X, then Y, then Z."
+    },
+    {
+      "id": "q1773",
+      "selected": "A",
+      "reason": "Trial I maintains spikes during extrafusal shortening while trial II falls silent. Intrafusal pole contraction maintains higher central tension in I."
+    },
+    {
+      "id": "q1774",
+      "selected": "D",
+      "reason": "The quadrangular space carries the axillary nerve and posterior circumflex humeral artery. The sensory and motor distribution matches this localization."
+    },
+    {
+      "id": "q1775",
+      "selected": "B",
+      "reason": "Young age, preceding respiratory illness, relatively mild systemic findings, initially negative cultures and detection of a Neisseriaceae coccobacillus point to Kingella."
+    },
+    {
+      "id": "q1776",
+      "selected": "C",
+      "reason": "Plantar bruising and load-dependent separation between the medial cuneiform and second metatarsal localize a Lisfranc ligament injury."
+    },
+    {
+      "id": "q1777",
+      "selected": "C",
+      "reason": "Patient 1 can use circulating glucose downstream of defective muscle glycogen phosphorylase. Patient 2 cannot bypass a muscle PFK-1 block with glucose, and insulin suppresses alternative circulating fatty acids after the carbohydrate drink, worsening exercise tolerance."
+    },
+    {
+      "id": "q1778",
+      "selected": "C",
+      "reason": "In the symptomatic upright position bubbles cross a flap directly from right to left atrium, demonstrating a position-dependent shunt through a patent foramen ovale."
+    },
+    {
+      "id": "q1779",
+      "selected": "A",
+      "reason": "Flow and shear are comparable and exogenous NO produces normal dilation. The defective response is upstream in endothelium-dependent dilation to the shear stimulus."
+    },
+    {
+      "id": "q1780",
+      "selected": "D",
+      "reason": "Inspiratory acceleration is attenuated by muscarinic blockade, supporting periodic withdrawal of resting vagal effects on the SA node."
+    },
+    {
+      "id": "q1781",
+      "selected": "C",
+      "reason": "Y is the narrow spike matching the patient's reference complex, unlike X and the surrounding broad tachycardia beats. This is a full capture beat conducted through the normal His–Purkinje system rather than a hybrid fusion complex."
+    },
+    {
+      "id": "q1782",
+      "selected": "D",
+      "reason": "Gastric minus esophageal pressure rises from 6 minus negative 4, or 10, to 13 minus negative 21, or 34. The increase is 24 cm water."
+    },
+    {
+      "id": "q1783",
+      "selected": "A",
+      "reason": "Greater early kaliuresis after oral potassium despite matched systemic potassium, aldosterone and GFR supports an additional gut-associated signal without establishing its identity."
+    },
+    {
+      "id": "q1784",
+      "selected": "C",
+      "reason": "The equal-area divider lies at 150 mL. A single-breath nitrogen washout measures anatomic conducting-airway dead space."
+    },
+    {
+      "id": "q1785",
+      "selected": "E",
+      "reason": "A young smoker with evolving upper and middle lung nodules and bizarre cysts, basal sparing and pneumothorax has pulmonary Langerhans cell histiocytosis."
+    },
+    {
+      "id": "q1786",
+      "selected": "A",
+      "reason": "The slope in the diseased tuft is 2 versus 4 nL/min/mm Hg in the control. Conductivity per unit area is preserved, so effective filtering area must be smaller."
+    },
+    {
+      "id": "q1787",
+      "selected": "A",
+      "reason": "Linear bleeding erosions along gastric fold crests at the diaphragmatic pinch in a large hiatal hernia are Cameron lesions."
+    },
+    {
+      "id": "q1788",
+      "selected": "C",
+      "reason": "Improved absorption and growth of villi and crypts during rehabilitation of a short-bowel remnant are characteristic of a GLP-2 analogue."
+    },
+    {
+      "id": "q1789",
+      "selected": "C",
+      "reason": "Years of HBsAg positivity precede newly detectable HDV RNA, with earlier HDV testing negative. This supports HDV superinfection on chronic HBV."
+    },
+    {
+      "id": "q1790",
+      "selected": "B",
+      "reason": "Anemia lowers viscosity and increases compensatory cardiac output. These both favor higher cerebral artery flow velocity."
+    },
+    {
+      "id": "q1791",
+      "selected": "B",
+      "reason": "The patient's IgG reversibly reduces ligand binding and receptor signaling in unaffected cells. A circulating antagonistic receptor antibody best explains acquired severe insulin resistance."
+    },
+    {
+      "id": "q1792",
+      "selected": "B",
+      "reason": "The representative pregnancy population median falls in the supplied adequacy range. A spot value fluctuates and cannot establish an individual's long-term intake."
+    },
+    {
+      "id": "q1793",
+      "selected": "B",
+      "reason": "P depicts envelopment of a globule by apical membrane while Q depicts release of particulate secretory-vesicle cargo into the lumen. These correspond to milk lipid and casein, respectively."
+    },
+    {
+      "id": "q1794",
+      "selected": "C",
+      "reason": "Placental oxidation converting prednisolone to inactive prednisone explains less active prednisolone crossing the isolated preparation, relative to dexamethasone."
+    },
+    {
+      "id": "q1795",
+      "selected": "D",
+      "reason": "Venous reflux impairs the pampiniform plexus countercurrent cooling of the testicular artery. Warmer inflow and testis temperature can impair spermatogenesis."
+    },
+    {
+      "id": "q1796",
+      "selected": "E",
+      "reason": "Fluorescence recovered from 20 to 72 after a drop from 100 to 20, so the mobile fraction is 52/80 = 65%."
+    },
+    {
+      "id": "q1797",
+      "selected": "B",
+      "reason": "Translation continues beyond UGA by insertion of selenocysteine with a specialized tRNA and a 3-prime UTR element."
+    },
+    {
+      "id": "q1798",
+      "selected": "C",
+      "reason": "A myalgic febrile prodrome followed by abrupt noncardiogenic pulmonary edema, hypotension, hemoconcentration and thrombocytopenia after rodent exposure suggests hantavirus pulmonary syndrome."
+    },
+    {
+      "id": "q1799",
+      "selected": "E",
+      "reason": "The Okazaki fragments have DNA-filled primer sites and adjacent ends. Ligase must make the remaining phosphodiester bond between those ends."
+    },
+    {
+      "id": "q1800",
+      "selected": "C",
+      "reason": "Expected risk with both exposures is 5 + (9-5) + (12-5) = 16 percent. Observed risk is 25 percent, yielding 9 excess percentage points."
+    },
+    {
+      "id": "q1801",
+      "selected": "E",
+      "reason": "The within-patient changes are symmetric, continuous and heavy-tailed. The signed-rank test uses signs and ranks of absolute paired differences."
+    },
+    {
+      "id": "q1802",
+      "selected": "D",
+      "reason": "Acknowledging her prior experience and evaluating this exertional symptom on its own avoids premature attribution to panic and opens the medical history."
+    },
+    {
+      "id": "q1803",
+      "selected": "D",
+      "reason": "The value of a long-term preventive statin depends on time to benefit, present pill burden and the patient's goals, even if cholesterol rises upon stopping."
+    },
+    {
+      "id": "q1804",
+      "selected": "C",
+      "reason": "With a suitable space and a support clinician, offer the wife a voluntary, supported way to observe her husband's resuscitation."
+    }
+  ]
+}

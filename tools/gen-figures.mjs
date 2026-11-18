@@ -6193,6 +6193,213 @@ function survivalWindow1764() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="381" height="244" viewBox="0 0 381 244" role="img" aria-label="Both groups start at one. The solid curve steps to 0.8 and then 0.6; the dashed curve to 0.6 and then 0.4."><rect width="381" height="244" fill="white"/><g fill="#294450" font-family="Arial,sans-serif" font-size="13"><text x="16" y="25">Fraction surviving</text><path d="M171 22h25" stroke="#21637a" stroke-width="3"/><text x="201" y="26">A</text><path d="M246 22h25" stroke="#994b37" stroke-width="3" stroke-dasharray="6 4"/><text x="276" y="26">B</text>' + axes + xt + '<path d="' + arm(.8, .6) + '" stroke="#21637a" stroke-width="3" fill="none"/><path d="' + arm(.6, .4) + '" stroke="#994b37" stroke-width="3" stroke-dasharray="6 4" fill="none"/><text x="202" y="234" text-anchor="middle">Time since assignment (years)</text></g></svg>';
 }
 
+function spectralResponses1804() {
+  const b = [text(240, 19, 'Normalized spectral sensitivity', {
+      size: 14,
+      bold: true
+    })],
+    x = v => 63 + (v - 420) * 1.32,
+    y = z => 164 - 110 * z;
+  b.push(line(x(420), y(0), x(690), y(0)), line(x(420), y(0), x(420), y(1.06)));
+  for (const z of [0, .5, 1]) b.push(line(x(420) - 4, y(z), x(420), y(z)), text(x(420) - 7, y(z) + 4, String(z), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const v of [450, 500, 550, 600, 650]) b.push(line(x(v), y(0), x(v), y(0) + 4), text(x(v), y(0) + 16, String(v), {
+    size: 10
+  }));
+  const daytime = [[420, .004], [440, .023], [460, .06], [480, .139], [500, .323], [505, .407], [520, .71], [540, .954], [555, 1], [570, .952], [590, .757], [610, .503], [630, .265], [640, .175], [650, .107], [670, .032], [690, .008]];
+  const dim = [[420, .096], [440, .328], [460, .567], [480, .793], [500, .982], [505, .998], [510, .997], [520, .935], [540, .65], [555, .402], [570, .208], [590, .066], [610, .016], [630, .0033], [640, .0015], [650, .00068], [670, .00015], [690, .00004]];
+  b.push(smooth(daytime.map(([v, z]) => [x(v), y(z)]), {
+    w: 2
+  }), smooth(dim.map(([v, z]) => [x(v), y(z)]), {
+    w: 2,
+    dash: '5 3'
+  }));
+  for (const [tag, v] of [['X', 505], ['Y', 555], ['Z', 640]]) b.push(line(x(v), 43, x(v), y(0), {
+    w: .7,
+    dash: '2 3',
+    stroke: '#777'
+  }), text(x(v), 39, tag, {
+    size: 11,
+    bold: true
+  }));
+  b.push(text(240, 198, 'Wavelength (nm)', {
+    size: 12
+  }), line(105, 217, 129, 217), text(135, 221, 'Daylight', {
+    anchor: 'start',
+    size: 11
+  }), line(249, 217, 273, 217, {
+    dash: '5 3'
+  }), text(280, 221, 'Dim', {
+    anchor: 'start',
+    size: 11
+  }));
+  return doc(449, 237, b);
+}
+function spindleTraces1804() {
+  const b = [text(222, 20, 'Primary spindle afferent', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 86 + t * 61;
+  b.push(rect(x(1.6), 34, x(4) - x(1.6), 128, {
+    fill: '#eee',
+    stroke: '#eee'
+  }), text(x(2.8), 47, 'Shortening', {
+    size: 11
+  }));
+  for (const [name, y, quiet] of [['I', 85, false], ['II', 143, true]]) {
+    b.push(text(55, y + 2, 'Trial ' + name, {
+      size: 11,
+      anchor: 'end'
+    }), line(x(0), y, x(5.3), y, {
+      w: 1
+    }));
+    for (let t = .12; t < 5.28; t += .19) {
+      if (quiet && t >= 1.6 && t <= 4) continue;
+      b.push(line(x(t), y, x(t), y - 19, {
+        w: 1.15
+      }));
+    }
+  }
+  b.push(line(x(0), 174, x(5.3), 174));
+  for (let t = 0; t <= 5; t++) b.push(line(x(t), 174, x(t), 178), text(x(t), 191, String(t), {
+    size: 10
+  }));
+  b.push(text(245, 212, 'Time (s)', {
+    size: 12
+  }));
+  return doc(435, 225, b);
+}
+
+function captureRecording1804() {
+  const b = [text(265, 18, 'Simultaneous chamber recordings', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 91 + 130 * t;
+  for (const [y, l] of [[72, 'Atrial'], [145, 'Ventricular']]) b.push(text(77, y + 4, l, {
+    anchor: 'end',
+    size: 11
+  }), line(x(0), y, x(2.82), y, {
+    w: .7,
+    stroke: '#bbb'
+  }));
+  const atr = [.07, .74, 1.41, 2.08, 2.75],
+    vent = [.11, .47, .83, 1.19, 1.51, 1.91, 2.27, 2.63],
+    g = (t, m, sd) => Math.exp(-((t - m) ** 2) / (2 * sd * sd));
+  const aa = [],
+    vv = [];
+  for (let j = 0; j <= 1410; j++) {
+    const t = j / 500;
+    let a = 0,
+      v = 0;
+    for (const e of atr) a += 13 * g(t, e, .013) - 5 * g(t, e + .025, .015);
+    for (const e of vent) {
+      const k = t - e;
+      if (e === 1.51) v += -6 * g(k, -.016, .005) + 37 * g(k, 0, .007) - 9 * g(k, .018, .006);else v += 23 * g(k, -.029, .021) - 23 * g(k, .027, .033);
+    }
+    aa.push([x(t), 72 - a]);
+    vv.push([x(t), 145 - v]);
+  }
+  b.push(path(aa, {
+    w: 1.5
+  }), path(vv, {
+    w: 1.7
+  }));
+  for (const [s, t] of [['X', .83], ['Y', 1.51]]) b.push(text(x(t), 97, s, {
+    size: 12,
+    bold: true
+  }), line(x(t), 101, x(t), 108, {
+    w: 1
+  }));
+  b.push(line(x(0), 185, x(2.82), 185));
+  for (const t of [0, .5, 1, 1.5, 2, 2.5]) b.push(line(x(t), 185, x(t), 189), text(x(t), 202, String(t), {
+    size: 10
+  }));
+  b.push(text(267, 216, 'Time (s)', {
+    size: 11
+  }));
+  const ref = [];
+  for (let j = 0; j <= 80; j++) {
+    const k = (j - 40) / 500;
+    ref.push([302 + 130 * k, 245 - (-6 * g(k, -.016, .005) + 37 * g(k, 0, .007) - 9 * g(k, .018, .006)) * .65]);
+  }
+  b.push(text(276, 247, 'Normal QRS reference', {
+    anchor: 'end',
+    size: 11
+  }), path(ref, {
+    w: 1.4
+  }));
+  return doc(479, 262, b);
+}
+function nitrogenBoundary1804() {
+  const b = [text(244, 20, 'Single-breath nitrogen washout', {
+      size: 15,
+      bold: true
+    })],
+    x = v => 68 + .93 * v,
+    y = n => 166 - 2.3 * n;
+  b.push(path([[x(90), y(0)], [x(150), y(0)], [x(150), y(21)], [x(90), y(0)]], {
+    fill: '#bbb',
+    stroke: '#bbb',
+    w: 1
+  }), path([[x(150), y(21)], [x(150), y(42)], [x(210), y(42)], [x(150), y(21)]], {
+    fill: '#bbb',
+    stroke: '#bbb',
+    w: 1
+  }), line(x(90), y(42), x(355), y(42), {
+    dash: '3 3',
+    stroke: '#999',
+    w: 1
+  }), line(x(150), y(0), x(150), y(42), {
+    w: 1.4
+  }));
+  b.push(line(x(0), y(0), x(0), y(48)), line(x(0), y(0), x(360), y(0)), text(6, 43, 'Nitrogen (%)', {
+    size: 10,
+    anchor: 'start'
+  }));
+  for (const v of [0, 10, 20, 30, 40]) b.push(line(x(0) - 4, y(v), x(0), y(v)), text(x(0) - 7, y(v) + 3, String(v), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const v of [0, 50, 100, 150, 200, 250, 300, 350]) b.push(line(x(v), y(0), x(v), y(0) + 4), text(x(v), y(0) + 17, String(v), {
+    size: 10
+  }));
+  b.push(path([[x(0), y(0)], [x(90), y(0)], [x(210), y(42)], [x(360), y(42)]], {
+    w: 2.2
+  }), text(235, 204, 'Cumulative expired volume (mL)', {
+    size: 12
+  }));
+  return doc(432, 221, b);
+}
+
+function apicalMilk1804() {
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="430" height="236" viewBox="0 0 430 236" role="img" aria-label="P shows a large droplet wrapped by an outward bulge of the apical membrane. Q shows an open vesicle expelling small particles."><rect width="430" height="236" fill="white"/><g font-family="Arial,sans-serif" fill="#2b4452"><text x="16" y="25">Lumen</text><text x="16" y="220">Cell interior</text><text x="113" y="38" text-anchor="middle" font-size="18">P</text><text x="313" y="38" text-anchor="middle" font-size="18">Q</text><path d="M15 139H79Q101 139 101 129C58 108 71 62 108 60C160 52 173 105 134 128Q131 139 154 139H276Q294 138 294 142C262 188 348 197 335 151Q326 137 346 139H414V198H15Z" fill="#e0eff0"/><path d="M15 139H79Q101 139 101 129C58 108 71 62 108 60C160 52 173 105 134 128Q131 139 154 139H276Q294 138 294 142C262 188 348 197 335 151Q326 137 346 139H414" fill="none" stroke="#527d86" stroke-width="3"/><ellipse cx="116" cy="96" rx="34" ry="30" fill="#e8c779" stroke="#967a42" stroke-width="2"/><g fill="#836395"><circle cx="311" cy="159" r="4"/><circle cx="320" cy="150" r="4"/><circle cx="311" cy="135" r="4"/><circle cx="321" cy="119" r="4"/><circle cx="302" cy="103" r="4"/><circle cx="326" cy="88" r="4"/></g></g></svg>';
+}
+function filtration1804() {
+  const x = v => 68 + 24 * v,
+    y = v => 180 - 3 * v;
+  const grid = [0, 10, 20, 30, 40].map(v => '<path d="M68 ' + y(v) + 'H309" stroke="#dae3e6"/><text x="56" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="235" viewBox="0 0 400 235" role="img" aria-label="Control and disease filtration lines rise from zero to 40 and 20 nanoliters per minute, respectively, at 10 millimeters of mercury."><rect width="400" height="235" fill="white"/><g fill="#294550" font-family="Arial,sans-serif" font-size="13"><text x="14" y="28">Filtration (nL/min)</text>' + grid + '<path d="M68 180L308 60" fill="none" stroke="#216579" stroke-width="3"/><path d="M68 180L308 120" fill="none" stroke="#975642" stroke-dasharray="6 3" stroke-width="3"/><text x="315" y="65">Control</text><text x="315" y="124">Disease</text><text x="68" y="199" text-anchor="middle">0</text><text x="188" y="199" text-anchor="middle">5</text><text x="308" y="199" text-anchor="middle">10</text><text x="188" y="223" text-anchor="middle">Net filtration pressure (mm Hg)</text></g></svg>';
+}
+
+function patch1804() {
+  const y = v => 174 - 1.16 * v;
+  const grid = [0, 20, 40, 60, 72, 80, 100].map(v => '<path d="M63 ' + y(v) + 'H329" stroke="' + (v === 72 ? '#9daeb1' : '#e0e5e7') + '" stroke-dasharray="' + (v === 72 ? '4 3' : 'none') + '"/><text x="53" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="365" height="222" viewBox="0 0 365 222" role="img" aria-label="The intensity begins at 100, falls to 20 with bleaching, and later recovers to a plateau of 72."><rect width="365" height="222" fill="white"/><g fill="#2a4650" font-family="Arial,sans-serif" font-size="12"><text x="12" y="25">Patch intensity (corrected units)</text>' + grid + '<path d="M64 58H105V150.8C117 129 131 110 153 100S198 90.48 217 90.48H328" fill="none" stroke="#2b677b" stroke-width="3"/><text x="105" y="196" text-anchor="middle">Bleach</text><text x="312" y="196" text-anchor="middle">60 s</text></g></svg>';
+}
+function riskGroups1804() {
+  const x = [102, 170, 238, 306],
+    vals = [5, 9, 12, 25],
+    names = ['Neither', 'A only', 'B only', 'Both'],
+    y = v => 178 - 4.7 * v;
+  const grid = [0, 5, 10, 15, 20, 25].map(v => '<path d="M64 ' + y(v) + 'H340" stroke="#dce4e6"/><text x="53" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const bars = vals.map((v, i) => '<rect x="' + (x[i] - 16) + '" y="' + y(v) + '" width="32" height="' + (178 - y(v)) + '" fill="#60919b"/><text x="' + x[i] + '" y="' + (y(v) - 6) + '" text-anchor="middle">' + v + '</text><text x="' + x[i] + '" y="198" text-anchor="middle">' + names[i] + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="368" height="217" viewBox="0 0 368 217" role="img" aria-label="Risks by exposure are 5 percent for neither exposure, 9 percent for A only, 12 percent for B only, and 25 percent for both."><rect width="368" height="217" fill="white"/><g fill="#294550" font-family="Arial,sans-serif" font-size="12"><text x="14" y="24">One-year incidence (%)</text>' + grid + bars + '</g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -6438,6 +6645,14 @@ export const FIGURES = {
   'q1746-voiding-traces.svg': voidTraces1764,
   'q1749-lobular-map.svg': lobularMap1764,
   'q1760-window-survival.svg': survivalWindow1764,
+  'q1772-spectral-responses.svg': spectralResponses1804,
+  'q1773-shortening-trials.svg': spindleTraces1804,
+  'q1781-chamber-recordings.svg': captureRecording1804,
+  'q1784-expired-nitrogen.svg': nitrogenBoundary1804,
+  'q1786-filtration-curves.svg': filtration1804,
+  'q1793-apical-events.svg': apicalMilk1804,
+  'q1796-patch-intensity.svg': patch1804,
+  'q1800-group-risk.svg': riskGroups1804,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
