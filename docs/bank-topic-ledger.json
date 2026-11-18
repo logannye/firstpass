@@ -23710,5 +23710,325 @@
   "diagnosis": "Protecting another family’s privacy in a newborn photograph",
   "concept": "Accommodate a family’s wish to take a photograph while keeping another patient and identifying details out of the image",
   "asks": "response to a visitor about a photograph"
+ },
+ {
+  "id": "q2965",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Benign transient hyperphosphatasemia of childhood",
+  "concept": "Distinguish an isolated developmental-period ALP disturbance from active mineral or hepatobiliary disease during follow-up",
+  "asks": "interpret a childhood laboratory finding"
+ },
+ {
+  "id": "q2966",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced haptocorrin-binding pool and low total cobalamin",
+  "concept": "Interpret a low total vitamin B12 with intact delivery and functional cofactor indices",
+  "asks": "identify the altered transport pool"
+ },
+ {
+  "id": "q2967",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thymoma-associated immunodeficiency",
+  "concept": "Identify Good syndrome from acquired humoral and cellular defects with thymoma",
+  "asks": "diagnose the immune disorder"
+ },
+ {
+  "id": "q2968",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myelokathexis with retention of mature marrow neutrophils",
+  "concept": "Localize chronic neutropenia to impaired marrow release rather than absent maturation",
+  "asks": "explain distribution of mature leukocytes"
+ },
+ {
+  "id": "q2969",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anti-i cold agglutination during infectious mononucleosis",
+  "concept": "Interpret age-specific erythrocyte agglutination with acute EBV markers to select antigen specificity",
+  "asks": "characterize an infection-associated antibody"
+ },
+ {
+  "id": "q2970",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time-dependent contact activation in prekallikrein deficiency",
+  "concept": "Distinguish an isolated prekallikrein deficiency from complete factor XII loss with two matched plasma time courses",
+  "asks": "interpret a coagulation assay"
+ },
+ {
+  "id": "q2971",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Afferent lesion of the left corneal reflex",
+  "concept": "Distinguish a unilateral sensory-input lesion from unilateral facial motor loss by the pattern of bilateral reflex closure",
+  "asks": "localize a cranial nerve deficit"
+ },
+ {
+  "id": "q2972",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Temporal dispersion in nerve conduction",
+  "concept": "Distinguish asynchronous recruitment of conducting fibers from loss of a large fraction of conducting axons by amplitude, duration and area",
+  "asks": "explain a motor response waveform"
+ },
+ {
+  "id": "q2973",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Foster Kennedy syndrome",
+  "concept": "Recognize combined direct optic nerve compression and contralateral papilledema in an anterior cranial fossa mass",
+  "asks": "identify the syndrome"
+ },
+ {
+  "id": "q2974",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Crossed cerebellar diaschisis",
+  "concept": "Relate cerebral-to-cerebellar metabolic asymmetry after a cortical infarct to interruption of excitatory input through the pons",
+  "asks": "interpret remote changes on functional imaging"
+ },
+ {
+  "id": "q2975",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient epileptic amnesia",
+  "concept": "Distinguish recurrent brief amnestic seizures on waking from a prolonged isolated amnestic syndrome using collateral history and an olfactory aura",
+  "asks": "diagnosis of recurrent lapses of memory"
+ },
+ {
+  "id": "q2976",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Basic calcium phosphate-associated destructive shoulder arthropathy",
+  "concept": "Recognize apatite-associated shoulder destruction from a massive rotator cuff defect and recurrent low-cell hemorrhagic fluid containing submicroscopic mineral aggregates",
+  "asks": "cause of a persistent destructive shoulder effusion"
+ },
+ {
+  "id": "q2977",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Progressive recruitment of collagen in a tendon",
+  "concept": "Relate the low initial slope of a tendon tensile curve to reversible straightening and recruitment of collagen bundles",
+  "asks": "structural change during early tendon loading"
+ },
+ {
+  "id": "q2978",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Volar lunate dislocation with carpal tunnel compression",
+  "concept": "Recover the identity of the rotated volar carpal bone from the alignment of the radius and distal carpal row and predict its local effect",
+  "asks": "displaced carpal bone after a hyperextension injury"
+ },
+ {
+  "id": "q2979",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonfluorescent endothrix tinea capitis",
+  "concept": "Infer the site of fungal invasion from affected hair shafts containing arthroconidia despite a negative Wood lamp examination",
+  "asks": "microanatomic site of dermatophyte growth"
+ },
+ {
+  "id": "q2980",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Innocent cervical venous hum",
+  "concept": "Identify a continuous supraclavicular sound whose disappearance with ipsilateral jugular compression and recumbency localizes its source to venous flow",
+  "asks": "source of a continuous sound in a child"
+ },
+ {
+  "id": "q2981",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Post-strain arterial pressure overshoot during a Valsalva maneuver",
+  "concept": "Combine continued arteriolar constriction with restored stroke volume to explain an arterial pressure overshoot after strain is released",
+  "asks": "mechanism at the marked post-release peak"
+ },
+ {
+  "id": "q2982",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordance between total and free digoxin after digoxin immune Fab",
+  "concept": "Distinguish a rise in measured total digoxin after antibody treatment from an increase in the unbound biologically active pool",
+  "asks": "explanation of discordant drug levels after an antidote"
+ },
+ {
+  "id": "q2983",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Positional oxygenation change with unilateral lobar disease",
+  "concept": "Integrate a measured perfusion redistribution with unilateral ventilation impairment to explain improved oxygenation on turning onto the healthier lung",
+  "asks": "mechanism for a posture-related rise in arterial oxygen tension"
+ },
+ {
+  "id": "q2984",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urine anion gap during renal excretion of ketoanions",
+  "concept": "Use measured ammonium and urinary charge balance to explain a positive urine anion gap when ketoanions replace chloride as counterions",
+  "asks": "reason urine chloride fails to track urinary ammonium"
+ },
+ {
+  "id": "q2985",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rounded atelectasis in prior pleural disease",
+  "concept": "Interpret branch configuration and volume change at a pleural-based opacity",
+  "asks": "explain paired anatomic findings"
+ },
+ {
+  "id": "q2986",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Genitourinary tuberculosis",
+  "concept": "Distinguish indolent mycobacterial urinary disease from recurrent ordinary cystitis using urinary and imaging findings",
+  "asks": "diagnose the urinary tract disease"
+ },
+ {
+  "id": "q2987",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreaticopleural fistula",
+  "concept": "Determine the origin of a recurrent amylase-rich effusion from enzyme isoform, fluid lipase and duct anatomy",
+  "asks": "identify the route to the pleural space"
+ },
+ {
+  "id": "q2988",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Biopsy-negative gastric linitis plastica",
+  "concept": "Identify tissue compartment containing diffuse gastric carcinoma despite negative superficial mucosal biopsies",
+  "asks": "localize cells causing wall rigidity"
+ },
+ {
+  "id": "q2989",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary epiploic appendagitis",
+  "concept": "Identify infarction of a pericolonic fat appendage from a small rimmed fatty lesion and relatively spared bowel",
+  "asks": "diagnose focal acute abdominal pain"
+ },
+ {
+  "id": "q2990",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Viscosity of dietary oat beta-glucan",
+  "concept": "Identify the acute physical property of a soluble fiber that changes early carbohydrate delivery at fixed dietary composition",
+  "asks": "explain a postprandial response"
+ },
+ {
+  "id": "q2991",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolated deficiency of biologically active FSH",
+  "concept": "Differentiate absent ligand from complete Sertoli-cell receptor unresponsiveness by the testicular response to recombinant hormone",
+  "asks": "interpret a selective gonadotropin challenge"
+ },
+ {
+  "id": "q2992",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Internal spermatic fascia and deep inguinal ring",
+  "concept": "Relate the innermost fascial cord sleeve to its origin and the relationship of the deep ring to epigastric vessels",
+  "asks": "identify two linked inguinal landmarks"
+ },
+ {
+  "id": "q2993",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Riedel thyroiditis with parathyroid involvement",
+  "concept": "Explain combined thyroid compression and parathyroid failure by a fibroinflammatory process that crosses the gland capsule",
+  "asks": "identify the structural mechanism"
+ },
+ {
+  "id": "q2994",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fimbrial precursor of pelvic high-grade serous carcinoma",
+  "concept": "Use site-specific intraepithelial neoplasia and shared clonal features to identify the likely site of origin of widespread high-grade serous disease",
+  "asks": "localize the precursor lesion"
+ },
+ {
+  "id": "q2995",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lingual thyroid with an empty thyroid bed",
+  "concept": "Identify the only functioning thyroid tissue from the location of an iodine-concentrating solid mass in an adolescent with dysphagia",
+  "asks": "diagnosis of a tongue-base mass"
+ },
+ {
+  "id": "q2996",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mumps in a previously vaccinated person",
+  "concept": "Explain negative acute IgM despite buccal detection of mumps RNA during parotitis in a previously immunized adult",
+  "asks": "interpretation of virus-specific tests"
+ },
+ {
+  "id": "q2997",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Light-sensitive vitamin loss during parenteral nutrition",
+  "concept": "Identify the cofactor linking light-induced loss of riboflavin to impaired conversion of a delivered vitamin B6 precursor to its active form",
+  "asks": "cofactor for vitamin B6 activation"
+ },
+ {
+  "id": "q2998",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased ceruloplasmin-associated copper during oral estrogen exposure",
+  "concept": "Identify the circulating copper compartment responsible for rising total serum copper with unchanged exchangeable and urinary copper",
+  "asks": "mechanism of a trace-metal measurement"
+ },
+ {
+  "id": "q2999",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absorption-limited disappearance after a long-acting injection",
+  "concept": "Use an intravenous tracer during late depot exposure to identify continued input as the determinant of a long apparent half-life",
+  "asks": "source of a slow terminal drug concentration decline"
+ },
+ {
+  "id": "q3000",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Paired differences despite overlap of confidence intervals for individual means",
+  "concept": "Interpret the interval for a within-person change when separate intervals for two population means overlap",
+  "asks": "inference from a paired comparison"
+ },
+ {
+  "id": "q3001",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Directional reclassification across a referral threshold",
+  "concept": "Compute changes in sensitivity and specificity from paired threshold crossings stratified by observed outcome",
+  "asks": "effect of replacing a referral rule"
+ },
+ {
+  "id": "q3002",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing drowsy driving after a near collision",
+  "concept": "Give an immediate, specific driving safety recommendation while arranging evaluation and practical transportation in a high-risk sleepy driver",
+  "asks": "initial response to a patient concerned about getting to work"
+ },
+ {
+  "id": "q3003",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Adapting consent discussions to a preference about numbers",
+  "concept": "Elicit the outcomes that matter to a patient and communicate material risks in a requested understandable format while checking comprehension",
+  "asks": "response to an informed-consent preference"
+ },
+ {
+  "id": "q3004",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Counseling after a negative penicillin allergy evaluation",
+  "concept": "Explain the meaning of negative skin and observed oral testing and coordinate removal of a stale allergy alert across records",
+  "asks": "response to a patient confronting a pharmacy allergy warning"
  }
 ]
