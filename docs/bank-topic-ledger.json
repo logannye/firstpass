@@ -12190,5 +12190,325 @@
   "diagnosis": "Communicating uncertainty when verifying a clinical detail",
   "concept": "Explain why a point requires verification, check a reliable reference and give a specific plan for conveying the answer",
   "asks": "physician response"
+ },
+ {
+  "id": "q1525",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alpha-lactalbumin and lactose synthesis in lactating mammary epithelium",
+  "concept": "Infer the protein that changes galactosyltransferase acceptor specificity to free glucose and permits lactose synthesis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1526",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "HLA alloimmune platelet refractoriness",
+  "concept": "Explain poor early platelet recovery from ABO-compatible donors with restoration when donor class I HLA is matched",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1527",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Factor XI deficiency",
+  "concept": "Distinguish inherited factor XI deficiency from other intrinsic pathway abnormalities using mucosal operative bleeding, inhibitor exclusion and factor assays",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1528",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transfer of dietary cobalamin from haptocorrin to intrinsic factor",
+  "concept": "Localize impaired dietary vitamin B12 uptake in exocrine pancreatic insufficiency to failure to digest the salivary binding protein",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1529",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Indirect antiglobulin detection of maternal red cell alloantibody",
+  "concept": "Select the material that must first be incubated with known antigen-positive erythrocytes to detect a circulating maternal IgG alloantibody",
+  "asks": "assay interpretation"
+ },
+ {
+  "id": "q1530",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recurrent HSV-2 lymphocytic meningitis",
+  "concept": "Identify HSV-2 as the most likely cause of recurring discrete aseptic meningitis episodes with full recovery and a prior compatible mucocutaneous history",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1531",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired prosopagnosia after occipitotemporal infarction",
+  "concept": "Distinguish a selective face-recognition deficit from delusional misidentification, semantic loss and generalized visual impairment",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1532",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inferior olivary input to a Purkinje cell",
+  "concept": "Identify the source of a powerful climbing-fiber input from a characteristic all-or-none complex spike rather than graded simple-spike responses",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1533",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of monoamine oxidase B after irreversible inhibition",
+  "concept": "Infer recovery by enzyme replacement when inhibition of dopamine catabolism persists after extracellular selegiline is removed",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1534",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anterograde axonal transport of vesicle precursors",
+  "concept": "Infer motor and direction from accumulation of newly synthesized membrane cargo on the soma side of a temporary axonal interruption",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1535",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary linoleate in epidermal barrier acylceramides",
+  "concept": "Identify the epidermal lipid pool in which replenishment of dietary linoleate restores a structural water barrier",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1536",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Posterior glenohumeral dislocation after seizure",
+  "concept": "Recognize fixed internal rotation and mechanical loss of passive external rotation as posterior shoulder displacement",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1537",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localized orf after sheep contact",
+  "concept": "Distinguish a parapoxvirus hand nodule from bacterial and fungal inoculation infections after contact with lamb oral lesions",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1538",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Collateral perfusion of the hand through the superficial palmar arch",
+  "concept": "Identify the ulnar arterial pathway restoring palmar and digital color while the radial artery remains compressed",
+  "asks": "localization"
+ },
+ {
+  "id": "q1539",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary eicosapentaenoate and platelet thromboxane series",
+  "concept": "Identify the immediate fatty acid precursor of the thromboxane series that increases in platelets after an isocaloric change in dietary lipid",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1540",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tricuspid atresia with obligatory atrial right-to-left shunt",
+  "concept": "Identify absent tricuspid connection from neonatal cyanosis, a hypoplastic right ventricle and obligatory atrial-level bypass",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1541",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dual atrioventricular nodal conduction and an AH jump",
+  "concept": "Infer a switch to slower conduction through a pathway with a shorter refractory period from abrupt lengthening of the atrium-to-His interval",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1542",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Atrioventricular timing and filling of a noncompliant ventricle",
+  "concept": "Infer the stroke volume advantage of atrial contraction immediately before ventricular systole at matched ventricular rate",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1543",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Escape from progressive sodium retention during mineralocorticoid excess",
+  "concept": "Infer restored natriuresis after transient volume expansion despite continued mineralocorticoid stimulation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1544",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute central chemoreceptor response to carbon dioxide",
+  "concept": "Distinguish the near-term brain extracellular hydrogen-ion response to respiratory versus metabolic arterial acidemia of the same pH",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1545",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposing effects of inflation on pulmonary vascular segments",
+  "concept": "Identify the vessel population represented by the falling resistance curve as lung volume increases",
+  "asks": "graph interpretation"
+ },
+ {
+  "id": "q1546",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Retroperitoneal fibrosis causing bilateral ureteral obstruction",
+  "concept": "Diagnose a periaortic fibroinflammatory process using the distribution of tissue and ureteral displacement",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1547",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced renal bicarbonate threshold",
+  "concept": "Localize the defect using bicarbonate wasting during correction and intact urine acidification at a lower serum bicarbonate",
+  "asks": "renal physiology"
+ },
+ {
+  "id": "q1548",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired hydrolysis of food folates in the jejunum",
+  "concept": "Differentiate failure to process polyglutamyl folate from defective uptake of free monoglutamyl folate",
+  "asks": "nutrient absorption"
+ },
+ {
+  "id": "q1549",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intestinal strongyloidiasis with pulmonary hyperinfection",
+  "concept": "Diagnose longstanding intestinal helminth infection when gastrointestinal and pulmonary signs worsen after corticosteroids",
+  "asks": "most likely infection"
+ },
+ {
+  "id": "q1550",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fasting gastrointestinal motor activity",
+  "concept": "Identify the consequence of losing motilin signaling from cyclical fasted antral-to-small bowel contractions",
+  "asks": "motor physiology"
+ },
+ {
+  "id": "q1551",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mature ovarian teratoma and ovarian germ-cell origin",
+  "concept": "Interpret a histologic field and constitutional versus ovarian tumor allele patterns to infer the tissue and likely cell of origin",
+  "asks": "histology and lineage"
+ },
+ {
+  "id": "q1552",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fasting intolerance in fructose-1,6-bisphosphatase deficiency",
+  "concept": "Localize an interruption in gluconeogenesis from precursor studies when liver glycogen can initially supply glucose",
+  "asks": "fasting metabolism"
+ },
+ {
+  "id": "q1553",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Autosomal dominant hypocalcemia with relative hypercalciuria",
+  "concept": "Infer inappropriate activation of calcium sensing from suppressed PTH and renal calcium loss at a low serum calcium",
+  "asks": "receptor physiology"
+ },
+ {
+  "id": "q1554",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of uterine septum resorption",
+  "concept": "Infer failed midline septum resorption from two endometrial cavities beneath a single normal external fundal contour",
+  "asks": "embryologic event"
+ },
+ {
+  "id": "q1555",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental relationship of chromaffin cells and peripheral sympathetic neurons",
+  "concept": "Identify the population developmentally related to adrenal medullary neuroendocrine cells from its neural input and secretory behavior",
+  "asks": "developmental lineage"
+ },
+ {
+  "id": "q1556",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Food matrix inhibition of zinc absorption",
+  "concept": "Infer chelation of dietary zinc from paired isotope meals with and without phytate hydrolysis",
+  "asks": "nutrient bioavailability"
+ },
+ {
+  "id": "q1557",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cytomegalovirus retinitis in severe cellular immunodeficiency",
+  "concept": "Identify the opportunistic cause of slowly advancing hemorrhagic retinal necrosis with little ocular inflammation",
+  "asks": "most likely organism"
+ },
+ {
+  "id": "q1558",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Base excision after cytosine deamination",
+  "concept": "Predict the immediate DNA product of uracil DNA glycosylase activity before incision of the sugar-phosphate backbone",
+  "asks": "DNA repair intermediate"
+ },
+ {
+  "id": "q1559",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maximum velocity, enzyme abundance and turnover number",
+  "concept": "Distinguish a change in total catalytic capacity from a change in turnover per molecule using enzyme concentration and velocity data",
+  "asks": "enzyme kinetics"
+ },
+ {
+  "id": "q1560",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Disagreement between two clinical measurement methods",
+  "concept": "Interpret mean paired bias and the range of individual disagreement against clinical exchangeability limits",
+  "asks": "measurement comparison"
+ },
+ {
+  "id": "q1561",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Periodic ordering in systematic sampling",
+  "concept": "Recognize that a random start plus a fixed sampling interval aligned with the list cycle can select a single recurring category",
+  "asks": "sampling design"
+ },
+ {
+  "id": "q1562",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing residual risk after a limited carrier panel",
+  "concept": "Explain a negative panel to the unaffected sibling of a patient without a known familial variant and propose family-informed evaluation",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1563",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing rebound nasal congestion without stigma",
+  "concept": "Explore what repeatedly prompts topical decongestant use while explaining the physical rebound symptom without equating it with addiction",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1564",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling unexplained differences between home and clinic blood pressure",
+  "concept": "Invite demonstration of measurement technique and comparison of devices before interpreting discordant blood pressure readings",
+  "asks": "physician response"
  }
 ]

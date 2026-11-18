@@ -2,5 +2,2040 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q1525",
+      "questionHash": "8b965503b3117a429df2211f76bc8981c88ff94c8c30c6047fdec016d793c582",
+      "parts": {
+        "point": "In lactating mammary epithelium, alpha-lactalbumin associates with beta-1,4-galactosyltransferase and favors glucose as an acceptor. The resulting lactose synthase complex produces lactose from UDP-galactose and glucose.",
+        "right": "The enzyme still uses the same galactose donor but gains efficient activity with free glucose. This change in acceptor specificity identifies alpha-lactalbumin, not a digestive enzyme or an iron-binding milk protein.",
+        "wrong": {
+          "B": "This milk protein contributes to casein micelles and nutrition but does not alter galactosyltransferase acceptor specificity.",
+          "C": "Brush-border lactase splits lactose in the infant intestine. The experiment takes place during mammary lactose synthesis.",
+          "D": "Lactoferrin binds iron in milk and secretions. It is not the regulatory partner of lactose synthase.",
+          "E": "Secretory component helps protect polymeric immunoglobulin in mucosal secretions. It does not act as the regulatory partner of mammary lactose synthase."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In lactating mammary epithelium, alpha-lactalbumin associates with beta-1,4-galactosyltransferase and favors glucose as an acceptor. The resulting lactose synthase complex produces lactose from UDP-galactose and glucose.",
+          "page": null,
+          "note": "Human alpha-lactalbumin, annotated function and lactose synthase specificity: https://www.uniprot.org/uniprotkb/P00709/entry. NCBI human LALBA gene, lactating mammary gland and acceptor specificity: https://www.ncbi.nlm.nih.gov/gene/3906."
+        },
+        {
+          "part": "right",
+          "statement": "The enzyme still uses the same galactose donor but gains efficient activity with free glucose. This change in acceptor specificity identifies alpha-lactalbumin, not a digestive enzyme or an iron-binding milk protein.",
+          "page": null,
+          "note": "Human alpha-lactalbumin, annotated function and lactose synthase specificity: https://www.uniprot.org/uniprotkb/P00709/entry. NCBI human LALBA gene, lactating mammary gland and acceptor specificity: https://www.ncbi.nlm.nih.gov/gene/3906."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This milk protein contributes to casein micelles and nutrition but does not alter galactosyltransferase acceptor specificity.",
+          "page": null,
+          "note": "Human alpha-lactalbumin, annotated function and lactose synthase specificity: https://www.uniprot.org/uniprotkb/P00709/entry."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Brush-border lactase splits lactose in the infant intestine. The experiment takes place during mammary lactose synthesis.",
+          "page": 79,
+          "note": "Human alpha-lactalbumin, annotated function and lactose synthase specificity: https://www.uniprot.org/uniprotkb/P00709/entry."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Lactoferrin binds iron in milk and secretions. It is not the regulatory partner of lactose synthase.",
+          "page": null,
+          "note": "Human alpha-lactalbumin, annotated function and lactose synthase specificity: https://www.uniprot.org/uniprotkb/P00709/entry."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Secretory component helps protect polymeric immunoglobulin in mucosal secretions. It does not act as the regulatory partner of mammary lactose synthase.",
+          "page": 103,
+          "note": "Human alpha-lactalbumin, annotated function and lactose synthase specificity: https://www.uniprot.org/uniprotkb/P00709/entry."
+        }
+      ]
+    },
+    {
+      "id": "q1526",
+      "questionHash": "74cf49ed368a9e5bf4ef939bdf0ac472677aaf400b5053d3886699c6745282c6",
+      "parts": {
+        "point": "Platelets express class I HLA, particularly HLA-A and HLA-B. Alloantibodies acquired through pregnancy or previous transfusion can clear incompatible donor platelets soon after administration.",
+        "right": "Repeated poor early increments despite adequate ABO-identical doses suggest refractoriness. The response to class I-matched platelets, in the absence of evident consumption or pooling, supports HLA alloimmunization.",
+        "wrong": {
+          "B": "Ordinary donor erythrocytes do not express class II HLA. They are not the platelet target implicated by HLA-A/B matching.",
+          "C": "Marrow suppression explains the underlying need for platelets but not prompt removal of transfused platelets or selective improvement with matched products.",
+          "D": "A large spleen can reduce increments for nonimmune reasons. The spleen is not enlarged, and the reproducible donor-type dependence points to an immune cause.",
+          "E": "This would reduce endogenous platelet production over time. It would not directly explain the early failure of unmatched transfused platelets to circulate."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Platelets express class I HLA, particularly HLA-A and HLA-B. Alloantibodies acquired through pregnancy or previous transfusion can clear incompatible donor platelets soon after administration.",
+          "page": null,
+          "note": "American Society of Hematology, diagnosis and management of platelet alloimmunization: https://doi.org/10.1182/hem.V10.6.1023. American Society of Hematology, recognizing platelet refractoriness and evaluating HLA and nonimmune causes: https://pmc.ncbi.nlm.nih.gov/articles/PMC7727584/."
+        },
+        {
+          "part": "right",
+          "statement": "Repeated poor early increments despite adequate ABO-identical doses suggest refractoriness. The response to class I-matched platelets, in the absence of evident consumption or pooling, supports HLA alloimmunization.",
+          "page": null,
+          "note": "American Society of Hematology, diagnosis and management of platelet alloimmunization: https://doi.org/10.1182/hem.V10.6.1023. American Society of Hematology, recognizing platelet refractoriness and evaluating HLA and nonimmune causes: https://pmc.ncbi.nlm.nih.gov/articles/PMC7727584/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Ordinary donor erythrocytes do not express class II HLA. They are not the platelet target implicated by HLA-A/B matching.",
+          "page": 98,
+          "note": "American Society of Hematology, diagnosis and management of platelet alloimmunization: https://doi.org/10.1182/hem.V10.6.1023."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Marrow suppression explains the underlying need for platelets but not prompt removal of transfused platelets or selective improvement with matched products.",
+          "page": null,
+          "note": "American Society of Hematology, diagnosis and management of platelet alloimmunization: https://doi.org/10.1182/hem.V10.6.1023."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A large spleen can reduce increments for nonimmune reasons. The spleen is not enlarged, and the reproducible donor-type dependence points to an immune cause.",
+          "page": null,
+          "note": "American Society of Hematology, diagnosis and management of platelet alloimmunization: https://doi.org/10.1182/hem.V10.6.1023. American Society of Hematology, recognizing platelet refractoriness and evaluating HLA and nonimmune causes: https://pmc.ncbi.nlm.nih.gov/articles/PMC7727584/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This would reduce endogenous platelet production over time. It would not directly explain the early failure of unmatched transfused platelets to circulate.",
+          "page": null,
+          "note": "American Society of Hematology, diagnosis and management of platelet alloimmunization: https://doi.org/10.1182/hem.V10.6.1023."
+        }
+      ]
+    },
+    {
+      "id": "q1527",
+      "questionHash": "186b7dde438f2836f73422047dcc95e184127ade2afdc2f3735206b3768f5d2e",
+      "parts": {
+        "point": "Factor XI deficiency can cause variable bleeding, particularly after procedures involving tissues with high fibrinolytic activity such as the oral or nasal mucosa. Spontaneous hemarthroses are less characteristic than in severe hemophilia A or B.",
+        "right": "The isolated corrected aPTT supports an intrinsic factor deficiency rather than an inhibitor. Normal VIII, IX and XII activities, familial postprocedural mucosal bleeding, and preserved PT point to factor XI.",
+        "wrong": {
+          "A": "Prothrombin is in the common pathway, so substantial deficiency would generally affect PT as well as aPTT.",
+          "B": "Factor VII deficiency prolongs PT through the extrinsic pathway, not an isolated aPTT.",
+          "D": "Factor XII deficiency can markedly prolong aPTT without a corresponding bleeding tendency. Its measured activity is normal.",
+          "E": "Factor XIII acts after initial fibrin formation and typically leaves PT and aPTT normal. It does not explain the repeatedly prolonged corrected aPTT."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Factor XI deficiency can cause variable bleeding, particularly after procedures involving tissues with high fibrinolytic activity such as the oral or nasal mucosa. Spontaneous hemarthroses are less characteristic than in severe hemophilia A or B.",
+          "page": 418,
+          "note": "European Haemophilia Consortium, factor XI deficiency bleeding pattern and laboratory assessment: https://www.ehc.eu/bleeding-disorder/factor-xi-deficiency/."
+        },
+        {
+          "part": "right",
+          "statement": "The isolated corrected aPTT supports an intrinsic factor deficiency rather than an inhibitor. Normal VIII, IX and XII activities, familial postprocedural mucosal bleeding, and preserved PT point to factor XI.",
+          "page": 418,
+          "note": "European Haemophilia Consortium, factor XI deficiency bleeding pattern and laboratory assessment: https://www.ehc.eu/bleeding-disorder/factor-xi-deficiency/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Prothrombin is in the common pathway, so substantial deficiency would generally affect PT as well as aPTT.",
+          "page": 418,
+          "note": "European Haemophilia Consortium, factor XI deficiency bleeding pattern and laboratory assessment: https://www.ehc.eu/bleeding-disorder/factor-xi-deficiency/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Factor VII deficiency prolongs PT through the extrinsic pathway, not an isolated aPTT.",
+          "page": 418,
+          "note": "European Haemophilia Consortium, factor XI deficiency bleeding pattern and laboratory assessment: https://www.ehc.eu/bleeding-disorder/factor-xi-deficiency/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Factor XII deficiency can markedly prolong aPTT without a corresponding bleeding tendency. Its measured activity is normal.",
+          "page": 418,
+          "note": "European Haemophilia Consortium, factor XI deficiency bleeding pattern and laboratory assessment: https://www.ehc.eu/bleeding-disorder/factor-xi-deficiency/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Factor XIII acts after initial fibrin formation and typically leaves PT and aPTT normal. It does not explain the repeatedly prolonged corrected aPTT.",
+          "page": 418,
+          "note": "European Haemophilia Consortium, factor XI deficiency bleeding pattern and laboratory assessment: https://www.ehc.eu/bleeding-disorder/factor-xi-deficiency/."
+        }
+      ]
+    },
+    {
+      "id": "q1528",
+      "questionHash": "904a1b319b519e6ba1d10a42ce4dfe633aba320444f3c38b232b07e6d50f51da",
+      "parts": {
+        "point": "After food cobalamin binds salivary haptocorrin, pancreatic proteases digest the binding protein in the small intestine. Released cobalamin can then bind intrinsic factor for uptake in the terminal ileum.",
+        "right": "The patient has adequate gastric and ileal function, but the label remains on haptocorrin until pancreatic enzymes are supplied. Failure to digest this carrier explains impaired absorption of dietary cobalamin.",
+        "wrong": {
+          "A": "The labeled cobalamin has already reached the duodenum bound to the salivary carrier, and gastric acid secretion is adequate. The missing step follows initial release from food.",
+          "B": "Uptake of the preformed intrinsic factor complex is normal. The impaired transfer from salivary carrier to intrinsic factor occurs before the ileal receptor step.",
+          "D": "Free intrinsic factor is present, and gastric output is adequate. The vitamin remains unavailable to that intrinsic factor until the salivary carrier is degraded.",
+          "E": "A blood transport defect occurs after intestinal uptake. It would not explain retention of label on a luminal salivary carrier or the response to pancreatic enzymes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "After food cobalamin binds salivary haptocorrin, pancreatic proteases digest the binding protein in the small intestine. Released cobalamin can then bind intrinsic factor for uptake in the terminal ileum.",
+          "page": 381,
+          "note": "Human study of persistent R-protein binding and dietary cobalamin malabsorption in pancreatic insufficiency: https://www.jci.org/articles/view/109873."
+        },
+        {
+          "part": "right",
+          "statement": "The patient has adequate gastric and ileal function, but the label remains on haptocorrin until pancreatic enzymes are supplied. Failure to digest this carrier explains impaired absorption of dietary cobalamin.",
+          "page": 381,
+          "note": "Human study of persistent R-protein binding and dietary cobalamin malabsorption in pancreatic insufficiency: https://www.jci.org/articles/view/109873."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The labeled cobalamin has already reached the duodenum bound to the salivary carrier, and gastric acid secretion is adequate. The missing step follows initial release from food.",
+          "page": 67,
+          "note": "Human study of persistent R-protein binding and dietary cobalamin malabsorption in pancreatic insufficiency: https://www.jci.org/articles/view/109873."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Uptake of the preformed intrinsic factor complex is normal. The impaired transfer from salivary carrier to intrinsic factor occurs before the ileal receptor step.",
+          "page": 67,
+          "note": "Human study of persistent R-protein binding and dietary cobalamin malabsorption in pancreatic insufficiency: https://www.jci.org/articles/view/109873."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Free intrinsic factor is present, and gastric output is adequate. The vitamin remains unavailable to that intrinsic factor until the salivary carrier is degraded.",
+          "page": 67,
+          "note": "Human study of persistent R-protein binding and dietary cobalamin malabsorption in pancreatic insufficiency: https://www.jci.org/articles/view/109873."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A blood transport defect occurs after intestinal uptake. It would not explain retention of label on a luminal salivary carrier or the response to pancreatic enzymes.",
+          "page": null,
+          "note": "Human study of persistent R-protein binding and dietary cobalamin malabsorption in pancreatic insufficiency: https://www.jci.org/articles/view/109873."
+        }
+      ]
+    },
+    {
+      "id": "q1529",
+      "questionHash": "61083be7bca9ad247d4e4354957a74aeaa7127cd67df7b3cc3076ecadd3a874d",
+      "parts": {
+        "point": "A direct antiglobulin test detects immunoglobulin or complement already bound to a patient's red cells. An indirect test exposes reagent red cells to patient serum, then detects immunoglobulin that bound in vitro.",
+        "right": "A negative direct test on the mother's antigen-negative cells does not exclude circulating alloantibody. Maternal serum supplies any free IgG that can coat the antigen-positive reagent cells but spare antigen-negative controls.",
+        "wrong": {
+          "A": "The maternal red cells lack the antigen, and lysing them does not select circulating unbound antibody. The indirect assay uses the fluid containing any maternal alloantibody.",
+          "C": "The question concerns antibody circulating in the mother. Paternal serum would test a different person and need not contain the relevant antibody.",
+          "D": "Platelets are not the source used to test circulating red-cell alloantibodies. The reagent erythrocytes must first be exposed to maternal serum."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A direct antiglobulin test detects immunoglobulin or complement already bound to a patient's red cells. An indirect test exposes reagent red cells to patient serum, then detects immunoglobulin that bound in vitro.",
+          "page": 416,
+          "note": "Direct and indirect antiglobulin testing in transfusion medicine: https://www.ncbi.nlm.nih.gov/books/NBK547707/."
+        },
+        {
+          "part": "right",
+          "statement": "A negative direct test on the mother's antigen-negative cells does not exclude circulating alloantibody. Maternal serum supplies any free IgG that can coat the antigen-positive reagent cells but spare antigen-negative controls.",
+          "page": 416,
+          "note": "Direct and indirect antiglobulin testing in transfusion medicine: https://www.ncbi.nlm.nih.gov/books/NBK547707/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The maternal red cells lack the antigen, and lysing them does not select circulating unbound antibody. The indirect assay uses the fluid containing any maternal alloantibody.",
+          "page": 416,
+          "note": "Direct and indirect antiglobulin testing in transfusion medicine: https://www.ncbi.nlm.nih.gov/books/NBK547707/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The question concerns antibody circulating in the mother. Paternal serum would test a different person and need not contain the relevant antibody.",
+          "page": null,
+          "note": "Direct and indirect antiglobulin testing in transfusion medicine: https://www.ncbi.nlm.nih.gov/books/NBK547707/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Platelets are not the source used to test circulating red-cell alloantibodies. The reagent erythrocytes must first be exposed to maternal serum.",
+          "page": null,
+          "note": "Direct and indirect antiglobulin testing in transfusion medicine: https://www.ncbi.nlm.nih.gov/books/NBK547707/."
+        }
+      ]
+    },
+    {
+      "id": "q1530",
+      "questionHash": "83379679c4254b231e062342f3efae1b23d156490dfe638ec7763f4dea0022d9",
+      "parts": {
+        "point": "HSV-2 can cause recurrent episodes of aseptic meningitis. Typical features include headache, meningismus, lymphocytic CSF, modestly elevated protein, and relatively preserved glucose.",
+        "right": "Full recovery between attacks, absence of sustained encephalopathy, and the history of recurrent painful genital lesions support HSV-2. Current genital lesions are not required for CNS recurrence.",
+        "wrong": {
+          "A": "Cryptococcal meningitis more often has a subacute or progressive course, particularly with compromised cell-mediated immunity. Repeated brief attacks with complete intervening recovery are less typical.",
+          "C": "Listeria can cause bacterial meningitis, but self-limited recurrent lymphocytic attacks with normal intervening function and genital vesicle history favor HSV-2.",
+          "D": "Tuberculous meningitis generally progresses without treatment and frequently lowers CSF glucose. It does not explain these separated, resolving attacks.",
+          "E": "Meningococcal meningitis usually presents as an acute bacterial illness with neutrophilic CSF and low glucose. The recurrent aseptic profile points elsewhere."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "HSV-2 can cause recurrent episodes of aseptic meningitis. Typical features include headache, meningismus, lymphocytic CSF, modestly elevated protein, and relatively preserved glucose.",
+          "page": 162,
+          "note": "CDC STI Treatment Guidelines, HSV-2 meningitis and recurrent episodes: https://www.cdc.gov/std/treatment-guidelines/herpes.htm."
+        },
+        {
+          "part": "right",
+          "statement": "Full recovery between attacks, absence of sustained encephalopathy, and the history of recurrent painful genital lesions support HSV-2. Current genital lesions are not required for CNS recurrence.",
+          "page": null,
+          "note": "CDC STI Treatment Guidelines, HSV-2 meningitis and recurrent episodes: https://www.cdc.gov/std/treatment-guidelines/herpes.htm."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cryptococcal meningitis more often has a subacute or progressive course, particularly with compromised cell-mediated immunity. Repeated brief attacks with complete intervening recovery are less typical.",
+          "page": 150,
+          "note": "CDC STI Treatment Guidelines, HSV-2 meningitis and recurrent episodes: https://www.cdc.gov/std/treatment-guidelines/herpes.htm."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Listeria can cause bacterial meningitis, but self-limited recurrent lymphocytic attacks with normal intervening function and genital vesicle history favor HSV-2.",
+          "page": 137,
+          "note": "CDC STI Treatment Guidelines, HSV-2 meningitis and recurrent episodes: https://www.cdc.gov/std/treatment-guidelines/herpes.htm."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Tuberculous meningitis generally progresses without treatment and frequently lowers CSF glucose. It does not explain these separated, resolving attacks.",
+          "page": 138,
+          "note": "CDC STI Treatment Guidelines, HSV-2 meningitis and recurrent episodes: https://www.cdc.gov/std/treatment-guidelines/herpes.htm."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Meningococcal meningitis usually presents as an acute bacterial illness with neutrophilic CSF and low glucose. The recurrent aseptic profile points elsewhere.",
+          "page": 140,
+          "note": "CDC STI Treatment Guidelines, HSV-2 meningitis and recurrent episodes: https://www.cdc.gov/std/treatment-guidelines/herpes.htm."
+        }
+      ]
+    },
+    {
+      "id": "q1531",
+      "questionHash": "2b49a8dbbc419865de5c9e6e098d1f6dee8933d7bf4f96eb4a97e75c2cf72e36",
+      "parts": {
+        "point": "Prosopagnosia is a disproportionate failure to recognize facial identity. Acquired cases can follow damage to ventral occipitotemporal face-processing networks, often involving the right hemisphere or bilateral regions.",
+        "right": "Perception of expression, object recognition, and recognition of identity through voices remain possible. Failure to recognize familiar people specifically from their faces establishes prosopagnosia.",
+        "wrong": {
+          "B": "Anomia would impair word retrieval more broadly. She recognizes people by voice and can identify nonface objects, while visual face familiarity itself is lost.",
+          "C": "In Capgras syndrome the person can recognize the physical resemblance but maintains the familiar individual is a double. She reports failure of recognition without a replacement belief.",
+          "D": "General object recognition and matching are intact. The deficit disproportionately affects recognition of familiar faces.",
+          "E": "Neglect impairs attention to one side of space across different stimulus types. It does not selectively impair facial identity with preserved visual fields and object performance."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Prosopagnosia is a disproportionate failure to recognize facial identity. Acquired cases can follow damage to ventral occipitotemporal face-processing networks, often involving the right hemisphere or bilateral regions.",
+          "page": 526,
+          "note": "Clinical lesion series of acquired prosopagnosia: https://doi.org/10.1348/174866407X214172. Acquired prosopagnosia in ten patients with brain injury: https://pubmed.ncbi.nlm.nih.gov/19334311/."
+        },
+        {
+          "part": "right",
+          "statement": "Perception of expression, object recognition, and recognition of identity through voices remain possible. Failure to recognize familiar people specifically from their faces establishes prosopagnosia.",
+          "page": null,
+          "note": "Clinical lesion series of acquired prosopagnosia: https://doi.org/10.1348/174866407X214172. Acquired prosopagnosia in ten patients with brain injury: https://pubmed.ncbi.nlm.nih.gov/19334311/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Anomia would impair word retrieval more broadly. She recognizes people by voice and can identify nonface objects, while visual face familiarity itself is lost.",
+          "page": 526,
+          "note": "Clinical lesion series of acquired prosopagnosia: https://doi.org/10.1348/174866407X214172."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "In Capgras syndrome the person can recognize the physical resemblance but maintains the familiar individual is a double. She reports failure of recognition without a replacement belief.",
+          "page": null,
+          "note": "Clinical lesion series of acquired prosopagnosia: https://doi.org/10.1348/174866407X214172."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "General object recognition and matching are intact. The deficit disproportionately affects recognition of familiar faces.",
+          "page": null,
+          "note": "Clinical lesion series of acquired prosopagnosia: https://doi.org/10.1348/174866407X214172."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Neglect impairs attention to one side of space across different stimulus types. It does not selectively impair facial identity with preserved visual fields and object performance.",
+          "page": 526,
+          "note": "Clinical lesion series of acquired prosopagnosia: https://doi.org/10.1348/174866407X214172."
+        }
+      ]
+    },
+    {
+      "id": "q1532",
+      "questionHash": "e4c1032e1276614171712b33fe1ef82ca94ff928ffedabe6574241f5450596af",
+      "parts": {
+        "point": "Each mature Purkinje cell receives a powerful excitatory climbing-fiber input from the contralateral inferior olive. Activation produces a complex spike, often followed by a pause in simple spikes.",
+        "right": "The multicomponent, largely all-or-none response identifies climbing-fiber activation. Parallel fibers from granule cells instead provide many smaller inputs that influence simple-spike firing.",
+        "wrong": {
+          "A": "Basket cells are inhibitory interneurons. They do not provide the powerful excitatory climbing-fiber input that evokes a complex spike.",
+          "B": "Granule-cell axons form parallel fibers and modify simple-spike firing in Purkinje cells. Individual parallel fibers do not ordinarily evoke the characteristic complex spike.",
+          "D": "Deep nuclei receive inhibitory Purkinje output. The direct excitatory climbing fibers producing complex spikes arise from the inferior olive.",
+          "E": "Pontine fibers supply mossy-fiber inputs that act through granule cells. They do not directly form the climbing-fiber synapse on the Purkinje cell."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Each mature Purkinje cell receives a powerful excitatory climbing-fiber input from the contralateral inferior olive. Activation produces a complex spike, often followed by a pause in simple spikes.",
+          "page": null,
+          "note": "Direct Purkinje electrophysiology and climbing-fiber effects: https://www.nature.com/articles/s41593-020-0701-z."
+        },
+        {
+          "part": "right",
+          "statement": "The multicomponent, largely all-or-none response identifies climbing-fiber activation. Parallel fibers from granule cells instead provide many smaller inputs that influence simple-spike firing.",
+          "page": null,
+          "note": "Direct Purkinje electrophysiology and climbing-fiber effects: https://www.nature.com/articles/s41593-020-0701-z."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Basket cells are inhibitory interneurons. They do not provide the powerful excitatory climbing-fiber input that evokes a complex spike.",
+          "page": null,
+          "note": "Direct Purkinje electrophysiology and climbing-fiber effects: https://www.nature.com/articles/s41593-020-0701-z."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Granule-cell axons form parallel fibers and modify simple-spike firing in Purkinje cells. Individual parallel fibers do not ordinarily evoke the characteristic complex spike.",
+          "page": null,
+          "note": "Direct Purkinje electrophysiology and climbing-fiber effects: https://www.nature.com/articles/s41593-020-0701-z."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Deep nuclei receive inhibitory Purkinje output. The direct excitatory climbing fibers producing complex spikes arise from the inferior olive.",
+          "page": null,
+          "note": "Direct Purkinje electrophysiology and climbing-fiber effects: https://www.nature.com/articles/s41593-020-0701-z."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Pontine fibers supply mossy-fiber inputs that act through granule cells. They do not directly form the climbing-fiber synapse on the Purkinje cell.",
+          "page": null,
+          "note": "Direct Purkinje electrophysiology and climbing-fiber effects: https://www.nature.com/articles/s41593-020-0701-z."
+        }
+      ]
+    },
+    {
+      "id": "q1533",
+      "questionHash": "ad103ad7706595855edffec9631edc6e00d44462d1cdaaef8f3539d386da0102",
+      "parts": {
+        "point": "Selegiline irreversibly inhibits MAO-B at selective exposure levels. Recovery of catalytic activity therefore depends on replacement with newly synthesized functional enzyme rather than elimination of free drug alone.",
+        "right": "Washing fails to reactivate existing molecules, while living cells regain activity on the measured enzyme-replacement timescale. New synthesis explains recovery after the inhibitor has been removed.",
+        "wrong": {
+          "A": "Washing and fresh substrate should favor recovery from ordinary reversible competition. The purified exposed enzyme remains inactive.",
+          "B": "Added substrate does not restore the purified enzyme. Substrate excess cannot reactivate a covalently inactivated enzyme molecule.",
+          "C": "Dopamine release affects substrate availability in vivo. It does not explain recovery of the assayed enzyme activity under standardized conditions."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Selegiline irreversibly inhibits MAO-B at selective exposure levels. Recovery of catalytic activity therefore depends on replacement with newly synthesized functional enzyme rather than elimination of free drug alone.",
+          "page": 563,
+          "note": "US selegiline prescribing information, irreversible inhibition and enzyme turnover: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4848270a-1179-410c-b4e6-a7e555b3a988&type=display."
+        },
+        {
+          "part": "right",
+          "statement": "Washing fails to reactivate existing molecules, while living cells regain activity on the measured enzyme-replacement timescale. New synthesis explains recovery after the inhibitor has been removed.",
+          "page": null,
+          "note": "US selegiline prescribing information, irreversible inhibition and enzyme turnover: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4848270a-1179-410c-b4e6-a7e555b3a988&type=display."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Washing and fresh substrate should favor recovery from ordinary reversible competition. The purified exposed enzyme remains inactive.",
+          "page": null,
+          "note": "US selegiline prescribing information, irreversible inhibition and enzyme turnover: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4848270a-1179-410c-b4e6-a7e555b3a988&type=display."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Added substrate does not restore the purified enzyme. Substrate excess cannot reactivate a covalently inactivated enzyme molecule.",
+          "page": null,
+          "note": "US selegiline prescribing information, irreversible inhibition and enzyme turnover: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4848270a-1179-410c-b4e6-a7e555b3a988&type=display."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dopamine release affects substrate availability in vivo. It does not explain recovery of the assayed enzyme activity under standardized conditions.",
+          "page": null,
+          "note": "US selegiline prescribing information, irreversible inhibition and enzyme turnover: https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=4848270a-1179-410c-b4e6-a7e555b3a988&type=display."
+        }
+      ]
+    },
+    {
+      "id": "q1534",
+      "questionHash": "920015205a2260712864b18025892f6686b8aea1147113641171f9cec7fe2ff2",
+      "parts": {
+        "point": "Kinesin motors drive anterograde axonal transport of many soma-derived membranous organelles toward plus-end-distal microtubules. Cytoplasmic dynein commonly supports retrograde transport toward the soma.",
+        "right": "Cargo A accumulates on the soma side of the interruption, so it had been moving toward the terminal. That pattern fits anterograde transport of newly synthesized material by kinesin. Cargo B shows the reverse pattern.",
+        "wrong": {
+          "A": "Axonal dynein ordinarily moves toward microtubule minus ends, which lie toward the soma in this axon. It does not carry the newly synthesized cargo outward.",
+          "B": "This fits retrograde transport of the terminal-derived cargo, which accumulates on the distal side of the interruption. Cargo A accumulates on the opposite side.",
+          "D": "The kinesin-dependent outward vesicle transport here moves along plus-end-distal microtubules. A soma-directed motor would accumulate its cargo on the other side.",
+          "E": "Myosins act on actin filaments. The fast long-distance vesicle transport and stipulated polarity refer to microtubule motors."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Kinesin motors drive anterograde axonal transport of many soma-derived membranous organelles toward plus-end-distal microtubules. Cytoplasmic dynein commonly supports retrograde transport toward the soma.",
+          "page": 46,
+          "note": "Axonal ligation and association of kinesin with anterogradely transported membranous organelles: https://doi.org/10.1083/jcb.114.2.295."
+        },
+        {
+          "part": "right",
+          "statement": "Cargo A accumulates on the soma side of the interruption, so it had been moving toward the terminal. That pattern fits anterograde transport of newly synthesized material by kinesin. Cargo B shows the reverse pattern.",
+          "page": null,
+          "note": "Axonal ligation and association of kinesin with anterogradely transported membranous organelles: https://doi.org/10.1083/jcb.114.2.295."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Axonal dynein ordinarily moves toward microtubule minus ends, which lie toward the soma in this axon. It does not carry the newly synthesized cargo outward.",
+          "page": 46,
+          "note": "Axonal ligation and association of kinesin with anterogradely transported membranous organelles: https://doi.org/10.1083/jcb.114.2.295."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This fits retrograde transport of the terminal-derived cargo, which accumulates on the distal side of the interruption. Cargo A accumulates on the opposite side.",
+          "page": 46,
+          "note": "Axonal ligation and association of kinesin with anterogradely transported membranous organelles: https://doi.org/10.1083/jcb.114.2.295."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The kinesin-dependent outward vesicle transport here moves along plus-end-distal microtubules. A soma-directed motor would accumulate its cargo on the other side.",
+          "page": 46,
+          "note": "Axonal ligation and association of kinesin with anterogradely transported membranous organelles: https://doi.org/10.1083/jcb.114.2.295."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Myosins act on actin filaments. The fast long-distance vesicle transport and stipulated polarity refer to microtubule motors.",
+          "page": 46,
+          "note": "Axonal ligation and association of kinesin with anterogradely transported membranous organelles: https://doi.org/10.1083/jcb.114.2.295."
+        }
+      ]
+    },
+    {
+      "id": "q1535",
+      "questionHash": "873bbc4e9605fdad8e733f9536c457b4f10390b4923695c2966df2fd54ca038f",
+      "parts": {
+        "point": "Epidermal omega-O-acylceramides contain an omega-hydroxy fatty acid amide-linked to a sphingoid base and esterified to linoleate. Adequate dietary essential fatty acid supply supports assembly of the stratum corneum water barrier.",
+        "right": "Restored barrier function follows incorporation of linoleate into a skin-specific lipid with a ceramide backbone and terminal ester. That structure distinguishes epidermal acylceramide from the other circulating, storage, and membrane pools.",
+        "wrong": {
+          "A": "A cholesteryl ester links a fatty acid to cholesterol. It lacks a sphingoid base and the omega-hydroxy fatty acid of the epidermal molecule.",
+          "C": "Triglycerides store fatty acids esterified to glycerol. They do not have a ceramide backbone or the described epidermal barrier location.",
+          "D": "Phosphatidylcholine has a glycerophospholipid backbone and a choline head group. It does not fit the amide-linked sphingoid structure.",
+          "E": "Cerebrosides contain a ceramide backbone and a sugar head group, but myelin galactocerebrosides do not constitute the linoleate-esterified epidermal pool in this experiment."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Epidermal omega-O-acylceramides contain an omega-hydroxy fatty acid amide-linked to a sphingoid base and esterified to linoleate. Adequate dietary essential fatty acid supply supports assembly of the stratum corneum water barrier.",
+          "page": null,
+          "note": "Primary measurements of dietary essential fatty acids in epidermal lipids: https://pubmed.ncbi.nlm.nih.gov/3922425/. Epidermal omega-O-acylceramides and linoleates: https://pmc.ncbi.nlm.nih.gov/articles/PMC10209020/."
+        },
+        {
+          "part": "right",
+          "statement": "Restored barrier function follows incorporation of linoleate into a skin-specific lipid with a ceramide backbone and terminal ester. That structure distinguishes epidermal acylceramide from the other circulating, storage, and membrane pools.",
+          "page": null,
+          "note": "Primary measurements of dietary essential fatty acids in epidermal lipids: https://pubmed.ncbi.nlm.nih.gov/3922425/. Epidermal omega-O-acylceramides and linoleates: https://pmc.ncbi.nlm.nih.gov/articles/PMC10209020/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A cholesteryl ester links a fatty acid to cholesterol. It lacks a sphingoid base and the omega-hydroxy fatty acid of the epidermal molecule.",
+          "page": 91,
+          "note": "Primary measurements of dietary essential fatty acids in epidermal lipids: https://pubmed.ncbi.nlm.nih.gov/3922425/. Epidermal omega-O-acylceramides and linoleates: https://pmc.ncbi.nlm.nih.gov/articles/PMC10209020/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Triglycerides store fatty acids esterified to glycerol. They do not have a ceramide backbone or the described epidermal barrier location.",
+          "page": 87,
+          "note": "Primary measurements of dietary essential fatty acids in epidermal lipids: https://pubmed.ncbi.nlm.nih.gov/3922425/. Epidermal omega-O-acylceramides and linoleates: https://pmc.ncbi.nlm.nih.gov/articles/PMC10209020/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Phosphatidylcholine has a glycerophospholipid backbone and a choline head group. It does not fit the amide-linked sphingoid structure.",
+          "page": null,
+          "note": "Primary measurements of dietary essential fatty acids in epidermal lipids: https://pubmed.ncbi.nlm.nih.gov/3922425/. Epidermal omega-O-acylceramides and linoleates: https://pmc.ncbi.nlm.nih.gov/articles/PMC10209020/. Lipid class and structure, LIPID MAPS reference record for phosphatidylcholine: https://www.lipidmaps.org/databases/lmsd/LMGP01010000."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Cerebrosides contain a ceramide backbone and a sugar head group, but myelin galactocerebrosides do not constitute the linoleate-esterified epidermal pool in this experiment.",
+          "page": 86,
+          "note": "Primary measurements of dietary essential fatty acids in epidermal lipids: https://pubmed.ncbi.nlm.nih.gov/3922425/. Epidermal omega-O-acylceramides and linoleates: https://pmc.ncbi.nlm.nih.gov/articles/PMC10209020/."
+        }
+      ]
+    },
+    {
+      "id": "q1536",
+      "questionHash": "415184a4d9cab1d6d8518589e47cb03c1d57b5eb561d1df99cd17ec6a2e3cf75",
+      "parts": {
+        "point": "Strong internal rotators during a seizure can drive the humeral head posteriorly. Posterior dislocation often presents with adduction, internal rotation, and restricted passive external rotation, and can be missed on an isolated AP view.",
+        "right": "The mechanical block persists after pain relief, while elbow function and distal neurovascular findings are preserved. The postseizure position points to posterior glenohumeral dislocation and explains the need for an orthogonal view.",
+        "wrong": {
+          "A": "Separation usually produces focal superior tenderness and sometimes a step-off. It does not characteristically lock the humerus in internal rotation.",
+          "B": "Anterior dislocation more often leaves the arm abducted and externally rotated. The posture and blocked external rotation favor the opposite displacement.",
+          "C": "A cuff tear impairs active abduction more than passive external rotation. It would not ordinarily create the fixed bony block described.",
+          "E": "Biceps rupture may cause bruising and a change in arm contour. It does not explain the humeral position and fixed loss of outward rotation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Strong internal rotators during a seizure can drive the humeral head posteriorly. Posterior dislocation often presents with adduction, internal rotation, and restricted passive external rotation, and can be missed on an isolated AP view.",
+          "page": null,
+          "note": "Clinical examination and orthogonal imaging in posterior shoulder dislocation: https://www.ncbi.nlm.nih.gov/books/NBK441919/."
+        },
+        {
+          "part": "right",
+          "statement": "The mechanical block persists after pain relief, while elbow function and distal neurovascular findings are preserved. The postseizure position points to posterior glenohumeral dislocation and explains the need for an orthogonal view.",
+          "page": null,
+          "note": "Clinical examination and orthogonal imaging in posterior shoulder dislocation: https://www.ncbi.nlm.nih.gov/books/NBK441919/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Separation usually produces focal superior tenderness and sometimes a step-off. It does not characteristically lock the humerus in internal rotation.",
+          "page": null,
+          "note": "Clinical examination and orthogonal imaging in posterior shoulder dislocation: https://www.ncbi.nlm.nih.gov/books/NBK441919/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Anterior dislocation more often leaves the arm abducted and externally rotated. The posture and blocked external rotation favor the opposite displacement.",
+          "page": null,
+          "note": "Clinical examination and orthogonal imaging in posterior shoulder dislocation: https://www.ncbi.nlm.nih.gov/books/NBK441919/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A cuff tear impairs active abduction more than passive external rotation. It would not ordinarily create the fixed bony block described.",
+          "page": null,
+          "note": "Clinical examination and orthogonal imaging in posterior shoulder dislocation: https://www.ncbi.nlm.nih.gov/books/NBK441919/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Biceps rupture may cause bruising and a change in arm contour. It does not explain the humeral position and fixed loss of outward rotation.",
+          "page": null,
+          "note": "Clinical examination and orthogonal imaging in posterior shoulder dislocation: https://www.ncbi.nlm.nih.gov/books/NBK441919/."
+        }
+      ]
+    },
+    {
+      "id": "q1537",
+      "questionHash": "8fec97e7d50c6db7df5aab8005dbfb16482cbaab1926957966f451716fc82979",
+      "parts": {
+        "point": "Orf is a zoonotic parapoxvirus infection associated with sheep and goats. In an immunocompetent person, inoculation through broken skin can cause a localized evolving papule or nodule, often on a hand.",
+        "right": "The lesion arises where the student handled lambs with oral crusts, passes through a moist target-like stage, and begins resolving without abscess formation or systemic illness.",
+        "wrong": {
+          "A": "Cat-scratch disease usually follows cat exposure and is marked by regional adenopathy. The growing target-like nodule after handling affected lambs is more characteristic of orf.",
+          "B": "Erysipeloid causes a slowly expanding tender or burning violaceous plaque after handling animal products. It does not typically evolve as the isolated proliferative nodule described.",
+          "D": "Sporotrichosis often causes nodules tracking up lymphatics after soil or plant inoculation. No such chain develops, and the animal exposure is highly specific.",
+          "E": "A pyogenic skin infection would more often be tender, suppurative, or fluctuant. The self-limited nodule follows contact with sheep with characteristic oral lesions."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Orf is a zoonotic parapoxvirus infection associated with sheep and goats. In an immunocompetent person, inoculation through broken skin can cause a localized evolving papule or nodule, often on a hand.",
+          "page": null,
+          "note": "CDC, human orf associated with sheep and goats: https://www.cdc.gov/orf-virus/about/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "The lesion arises where the student handled lambs with oral crusts, passes through a moist target-like stage, and begins resolving without abscess formation or systemic illness.",
+          "page": null,
+          "note": "CDC, human orf associated with sheep and goats: https://www.cdc.gov/orf-virus/about/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cat-scratch disease usually follows cat exposure and is marked by regional adenopathy. The growing target-like nodule after handling affected lambs is more characteristic of orf.",
+          "page": 147,
+          "note": "CDC, human orf associated with sheep and goats: https://www.cdc.gov/orf-virus/about/index.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Erysipeloid causes a slowly expanding tender or burning violaceous plaque after handling animal products. It does not typically evolve as the isolated proliferative nodule described.",
+          "page": null,
+          "note": "CDC, human orf associated with sheep and goats: https://www.cdc.gov/orf-virus/about/index.html. Clinical report of erysipeloid: https://pubmed.ncbi.nlm.nih.gov/16859614/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Sporotrichosis often causes nodules tracking up lymphatics after soil or plant inoculation. No such chain develops, and the animal exposure is highly specific.",
+          "page": 151,
+          "note": "CDC, human orf associated with sheep and goats: https://www.cdc.gov/orf-virus/about/index.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A pyogenic skin infection would more often be tender, suppurative, or fluctuant. The self-limited nodule follows contact with sheep with characteristic oral lesions.",
+          "page": 133,
+          "note": "CDC, human orf associated with sheep and goats: https://www.cdc.gov/orf-virus/about/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q1538",
+      "questionHash": "1d9db13d772382642ce498421215a2138a86fb198fa4193ff6f183450f220636",
+      "parts": {
+        "point": "The ulnar artery commonly forms most of the superficial palmar arch, which supplies common and proper palmar digital arteries. Collateral patterns vary between individuals.",
+        "right": "With the radial artery still compressed, rapid reperfusion following release of the ulnar artery demonstrates functional ulnar supply to the palm and digits, chiefly through the superficial arch in usual anatomy.",
+        "wrong": {
+          "A": "The anterior interosseous artery contributes to carpal networks, but is not the principal ulnar-to-palmar digital route demonstrated by release of ulnar compression.",
+          "B": "Radial inflow remains occluded during the observation. The experiment specifically demonstrates perfusion arriving by the released ulnar route.",
+          "C": "These vessels supply the region around the elbow. They are not the main digital pathway in the palm after releasing the ulnar artery at the wrist."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The ulnar artery commonly forms most of the superficial palmar arch, which supplies common and proper palmar digital arteries. Collateral patterns vary between individuals.",
+          "page": null,
+          "note": "Hand arterial anatomy and palmar anastomoses: https://www.ncbi.nlm.nih.gov/books/NBK546583/. Clinical Allen test: https://www.ncbi.nlm.nih.gov/books/NBK507816/."
+        },
+        {
+          "part": "right",
+          "statement": "With the radial artery still compressed, rapid reperfusion following release of the ulnar artery demonstrates functional ulnar supply to the palm and digits, chiefly through the superficial arch in usual anatomy.",
+          "page": null,
+          "note": "Hand arterial anatomy and palmar anastomoses: https://www.ncbi.nlm.nih.gov/books/NBK546583/. Clinical Allen test: https://www.ncbi.nlm.nih.gov/books/NBK507816/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The anterior interosseous artery contributes to carpal networks, but is not the principal ulnar-to-palmar digital route demonstrated by release of ulnar compression.",
+          "page": null,
+          "note": "Hand arterial anatomy and palmar anastomoses: https://www.ncbi.nlm.nih.gov/books/NBK546583/. Clinical Allen test: https://www.ncbi.nlm.nih.gov/books/NBK507816/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Radial inflow remains occluded during the observation. The experiment specifically demonstrates perfusion arriving by the released ulnar route.",
+          "page": null,
+          "note": "Hand arterial anatomy and palmar anastomoses: https://www.ncbi.nlm.nih.gov/books/NBK546583/. Clinical Allen test: https://www.ncbi.nlm.nih.gov/books/NBK507816/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "These vessels supply the region around the elbow. They are not the main digital pathway in the palm after releasing the ulnar artery at the wrist.",
+          "page": null,
+          "note": "Hand arterial anatomy and palmar anastomoses: https://www.ncbi.nlm.nih.gov/books/NBK546583/. Clinical Allen test: https://www.ncbi.nlm.nih.gov/books/NBK507816/."
+        }
+      ]
+    },
+    {
+      "id": "q1539",
+      "questionHash": "c056f3bcf91d6283a593b1a49dc9ae727fd98a3e55f0a72eabf1e3000dee1773",
+      "parts": {
+        "point": "Dietary eicosapentaenoic acid can enter platelet membrane lipids. On release, this 20-carbon omega-3 fatty acid can serve as the substrate for three-series thromboxane formation, whereas arachidonic acid yields two-series products.",
+        "right": "The product that rises on the second menu is TXB₃, the stable hydrolysis product of TXA₃. TXA₃ forms from the 20-carbon EPA substrate through the cyclooxygenase pathway and then hydrolyzes to measured TXB₃. Shorter omega-3 fatty acids can contribute to EPA synthesis further upstream.",
+        "wrong": {
+          "A": "Alpha-linolenate is an 18-carbon omega-3 precursor that can be elongated and desaturated to EPA. It is not the immediate cyclooxygenase substrate yielding the three-series thromboxane.",
+          "B": "Arachidonate is the 20-carbon omega-6 substrate for two-series thromboxanes. The graph shows an increase in the three-series metabolite instead.",
+          "C": "DHA is a 22-carbon omega-3 fatty acid. It does not directly supply the 20-carbon three-series thromboxane through the standard platelet cyclooxygenase pathway.",
+          "E": "Linoleate is the 18-carbon omega-6 precursor of arachidonate. Neither the chain length nor the omega family fits the immediate three-series precursor.",
+          "F": "Oleate is an 18-carbon monounsaturated fatty acid. It is not a direct substrate for formation of the three-series thromboxane."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Dietary eicosapentaenoic acid can enter platelet membrane lipids. On release, this 20-carbon omega-3 fatty acid can serve as the substrate for three-series thromboxane formation, whereas arachidonic acid yields two-series products.",
+          "page": null,
+          "note": "Direct identification of TXA₃ production from human platelets after dietary EPA: https://pubmed.ncbi.nlm.nih.gov/6316965/."
+        },
+        {
+          "part": "right",
+          "statement": "The product that rises on the second menu is TXB₃, the stable hydrolysis product of TXA₃. TXA₃ forms from the 20-carbon EPA substrate through the cyclooxygenase pathway and then hydrolyzes to measured TXB₃. Shorter omega-3 fatty acids can contribute to EPA synthesis further upstream.",
+          "page": null,
+          "note": "Direct identification of TXA₃ production from human platelets after dietary EPA: https://pubmed.ncbi.nlm.nih.gov/6316965/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alpha-linolenate is an 18-carbon omega-3 precursor that can be elongated and desaturated to EPA. It is not the immediate cyclooxygenase substrate yielding the three-series thromboxane.",
+          "page": 63,
+          "note": "Direct identification of TXA₃ production from human platelets after dietary EPA: https://pubmed.ncbi.nlm.nih.gov/6316965/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Arachidonate is the 20-carbon omega-6 substrate for two-series thromboxanes. The graph shows an increase in the three-series metabolite instead.",
+          "page": 63,
+          "note": "Direct identification of TXA₃ production from human platelets after dietary EPA: https://pubmed.ncbi.nlm.nih.gov/6316965/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "DHA is a 22-carbon omega-3 fatty acid. It does not directly supply the 20-carbon three-series thromboxane through the standard platelet cyclooxygenase pathway.",
+          "page": 63,
+          "note": "Direct identification of TXA₃ production from human platelets after dietary EPA: https://pubmed.ncbi.nlm.nih.gov/6316965/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Linoleate is the 18-carbon omega-6 precursor of arachidonate. Neither the chain length nor the omega family fits the immediate three-series precursor.",
+          "page": 63,
+          "note": "Direct identification of TXA₃ production from human platelets after dietary EPA: https://pubmed.ncbi.nlm.nih.gov/6316965/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Oleate is an 18-carbon monounsaturated fatty acid. It is not a direct substrate for formation of the three-series thromboxane.",
+          "page": null,
+          "note": "Direct identification of TXA₃ production from human platelets after dietary EPA: https://pubmed.ncbi.nlm.nih.gov/6316965/."
+        }
+      ]
+    },
+    {
+      "id": "q1540",
+      "questionHash": "514fde2db8fc3f66d0e2049e65b2c84822031bcbff67f2c94c4717448d456b3a",
+      "parts": {
+        "point": "In tricuspid atresia the right atrium has no patent opening into the right ventricle. Systemic venous blood must cross an atrial communication, and the right ventricle is usually hypoplastic.",
+        "right": "The obligatory atrial bypass, lack of direct right-sided atrioventricular flow and very small right ventricle identify tricuspid atresia. Pulmonary flow may then depend on a VSD or ductal connection.",
+        "wrong": {
+          "A": "Apical displacement of tricuspid leaflets produces an atrialized portion of the right ventricle, but a tricuspid orifice is still present. Here the atrioventricular connection is absent.",
+          "B": "An isolated ASD ordinarily produces a left-to-right shunt and right-sided volume loading. It does not eliminate right atrial inflow to the ventricle.",
+          "C": "Pulmonary stenosis obstructs right ventricular outflow. It does not by itself remove the direct tricuspid inflow connection.",
+          "D": "Tetralogy includes an overriding aorta and right ventricular outflow obstruction with a VSD. A small RV lacking a direct right atrial inlet is not the defining arrangement."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In tricuspid atresia the right atrium has no patent opening into the right ventricle. Systemic venous blood must cross an atrial communication, and the right ventricle is usually hypoplastic.",
+          "page": 300,
+          "note": "Texas Children’s Hospital Handbook, anatomy and obligatory atrial communication in tricuspid atresia: https://www.texaschildrens.org/sites/default/files/uploads/documents/heart/Tricuspid%20Atresia.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The obligatory atrial bypass, lack of direct right-sided atrioventricular flow and very small right ventricle identify tricuspid atresia. Pulmonary flow may then depend on a VSD or ductal connection.",
+          "page": 300,
+          "note": "Texas Children’s Hospital Handbook, anatomy and obligatory atrial communication in tricuspid atresia: https://www.texaschildrens.org/sites/default/files/uploads/documents/heart/Tricuspid%20Atresia.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Apical displacement of tricuspid leaflets produces an atrialized portion of the right ventricle, but a tricuspid orifice is still present. Here the atrioventricular connection is absent.",
+          "page": 300,
+          "note": "Texas Children’s Hospital Handbook, anatomy and obligatory atrial communication in tricuspid atresia: https://www.texaschildrens.org/sites/default/files/uploads/documents/heart/Tricuspid%20Atresia.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An isolated ASD ordinarily produces a left-to-right shunt and right-sided volume loading. It does not eliminate right atrial inflow to the ventricle.",
+          "page": 301,
+          "note": "Texas Children’s Hospital Handbook, anatomy and obligatory atrial communication in tricuspid atresia: https://www.texaschildrens.org/sites/default/files/uploads/documents/heart/Tricuspid%20Atresia.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Pulmonary stenosis obstructs right ventricular outflow. It does not by itself remove the direct tricuspid inflow connection.",
+          "page": 300,
+          "note": "Texas Children’s Hospital Handbook, anatomy and obligatory atrial communication in tricuspid atresia: https://www.texaschildrens.org/sites/default/files/uploads/documents/heart/Tricuspid%20Atresia.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Tetralogy includes an overriding aorta and right ventricular outflow obstruction with a VSD. A small RV lacking a direct right atrial inlet is not the defining arrangement.",
+          "page": 300,
+          "note": "Texas Children’s Hospital Handbook, anatomy and obligatory atrial communication in tricuspid atresia: https://www.texaschildrens.org/sites/default/files/uploads/documents/heart/Tricuspid%20Atresia.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1541",
+      "questionHash": "6c97b7f930448bd039ed96c61daa0025f89c5b4b5544816cf6ef2c9cb45d32f2",
+      "parts": {
+        "point": "With dual AV nodal physiology, early impulses may find the fast pathway refractory while a more slowly conducting pathway has recovered. Switching routes can cause an abrupt jump in atrium-to-His conduction time.",
+        "right": "A small change in atrial coupling produces a large step in the AH interval, with no corresponding HV or QRS change. This localizes the new delay before the His bundle and supports a switch from fast to slow nodal conduction.",
+        "wrong": {
+          "A": "Ventricular preexcitation would alter the relationship of the His signal to ventricular activation or the QRS configuration. The abrupt change is confined to conduction before His activation.",
+          "C": "A distal conduction delay would lengthen the HV interval or prevent ventricular activation, neither of which occurs.",
+          "D": "Atrial capture is confirmed and a His deflection follows every test stimulus. Failure of capture cannot explain the longer measured AH interval.",
+          "E": "Faster conduction would shorten the AH interval. The graph shows abrupt prolongation over a small decrement in coupling, superimposed on an initially gradual trend."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "With dual AV nodal physiology, early impulses may find the fast pathway refractory while a more slowly conducting pathway has recovered. Switching routes can cause an abrupt jump in atrium-to-His conduction time.",
+          "page": null,
+          "note": "Clinical electrophysiologic evidence of dual AV nodal pathways and prolonged AH during slow pathway conduction: https://pubmed.ncbi.nlm.nih.gov/4031309/."
+        },
+        {
+          "part": "right",
+          "statement": "A small change in atrial coupling produces a large step in the AH interval, with no corresponding HV or QRS change. This localizes the new delay before the His bundle and supports a switch from fast to slow nodal conduction.",
+          "page": null,
+          "note": "Clinical electrophysiologic evidence of dual AV nodal pathways and prolonged AH during slow pathway conduction: https://pubmed.ncbi.nlm.nih.gov/4031309/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Ventricular preexcitation would alter the relationship of the His signal to ventricular activation or the QRS configuration. The abrupt change is confined to conduction before His activation.",
+          "page": null,
+          "note": "Clinical electrophysiologic evidence of dual AV nodal pathways and prolonged AH during slow pathway conduction: https://pubmed.ncbi.nlm.nih.gov/4031309/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A distal conduction delay would lengthen the HV interval or prevent ventricular activation, neither of which occurs.",
+          "page": null,
+          "note": "Clinical electrophysiologic evidence of dual AV nodal pathways and prolonged AH during slow pathway conduction: https://pubmed.ncbi.nlm.nih.gov/4031309/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Atrial capture is confirmed and a His deflection follows every test stimulus. Failure of capture cannot explain the longer measured AH interval.",
+          "page": null,
+          "note": "Clinical electrophysiologic evidence of dual AV nodal pathways and prolonged AH during slow pathway conduction: https://pubmed.ncbi.nlm.nih.gov/4031309/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Faster conduction would shorten the AH interval. The graph shows abrupt prolongation over a small decrement in coupling, superimposed on an initially gradual trend.",
+          "page": null,
+          "note": "Clinical electrophysiologic evidence of dual AV nodal pathways and prolonged AH during slow pathway conduction: https://pubmed.ncbi.nlm.nih.gov/4031309/."
+        }
+      ]
+    },
+    {
+      "id": "q1542",
+      "questionHash": "72e8ca163db740046d870d1ffe29c66949fdb60d0d922d156850eea70b56d387",
+      "parts": {
+        "point": "Properly timed atrial systole can augment ventricular filling, especially when ventricular compliance is reduced. Moving atrial contraction into ventricular systole removes its contribution to forward filling through the open AV valve.",
+        "right": "A late mitral inflow wave accompanies the larger stroke volume despite matched rate and ventricular activation. Effective atrial contraction before mitral closure increases preload in the stiff ventricle.",
+        "wrong": {
+          "B": "The ventricular rate is identical, so RR duration is unchanged. The differing feature is the timing of atrial systole relative to valve opening.",
+          "C": "The mitral valve closes during ventricular systole. Atrial contraction then cannot add normal antegrade filling.",
+          "D": "Arterial resistance remains similar across settings. The return of late mitral inflow locates the benefit in filling rather than arterial load.",
+          "E": "Ventricular pacing site and activation pattern are unchanged. The intervention changes atrial timing alone."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Properly timed atrial systole can augment ventricular filling, especially when ventricular compliance is reduced. Moving atrial contraction into ventricular systole removes its contribution to forward filling through the open AV valve.",
+          "page": 291,
+          "note": "Human Doppler study of AV sequential pacing, ventricular filling and output: https://pubmed.ncbi.nlm.nih.gov/3795453/."
+        },
+        {
+          "part": "right",
+          "statement": "A late mitral inflow wave accompanies the larger stroke volume despite matched rate and ventricular activation. Effective atrial contraction before mitral closure increases preload in the stiff ventricle.",
+          "page": null,
+          "note": "Human Doppler study of AV sequential pacing, ventricular filling and output: https://pubmed.ncbi.nlm.nih.gov/3795453/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The ventricular rate is identical, so RR duration is unchanged. The differing feature is the timing of atrial systole relative to valve opening.",
+          "page": null,
+          "note": "Human Doppler study of AV sequential pacing, ventricular filling and output: https://pubmed.ncbi.nlm.nih.gov/3795453/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The mitral valve closes during ventricular systole. Atrial contraction then cannot add normal antegrade filling.",
+          "page": null,
+          "note": "Human Doppler study of AV sequential pacing, ventricular filling and output: https://pubmed.ncbi.nlm.nih.gov/3795453/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Arterial resistance remains similar across settings. The return of late mitral inflow locates the benefit in filling rather than arterial load.",
+          "page": null,
+          "note": "Human Doppler study of AV sequential pacing, ventricular filling and output: https://pubmed.ncbi.nlm.nih.gov/3795453/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Ventricular pacing site and activation pattern are unchanged. The intervention changes atrial timing alone.",
+          "page": null,
+          "note": "Human Doppler study of AV sequential pacing, ventricular filling and output: https://pubmed.ncbi.nlm.nih.gov/3795453/."
+        }
+      ]
+    },
+    {
+      "id": "q1543",
+      "questionHash": "a300473494a5cf05a9f64dd650b6f8c2a38e5899ee476fc11c7c3c2f6d6d9255",
+      "parts": {
+        "point": "Mineralocorticoid excess can cause an initial period of positive sodium balance followed by escape from further net retention. Volume expansion, increased arterial pressure and other natriuretic influences restore sodium excretion toward intake despite ongoing hormone action.",
+        "right": "Stable weight above baseline and urinary sodium matching intake indicate a new balance, not reversal of the initial gain. Suppressed renin and persistent potassium loss support continuing mineralocorticoid exposure.",
+        "wrong": {
+          "A": "The same dose continues and a potassium-losing effect persists. Escape from progressive sodium retention does not require complete loss of mineralocorticoid receptor signaling.",
+          "C": "Measured renin is suppressed, and extracellular volume has expanded. Stimulating the renin system would generally favor further sodium retention.",
+          "D": "A major fall in filtration would not explain restoration of sodium excretion to match intake during volume expansion.",
+          "E": "Weight remains above baseline. Sodium balance can be reestablished at a new expanded volume without removal of the entire initial gain."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Mineralocorticoid excess can cause an initial period of positive sodium balance followed by escape from further net retention. Volume expansion, increased arterial pressure and other natriuretic influences restore sodium excretion toward intake despite ongoing hormone action.",
+          "page": 354,
+          "note": "Human mineralocorticoid administration, sodium excretion and natriuretic responses: https://pubmed.ncbi.nlm.nih.gov/2966064/."
+        },
+        {
+          "part": "right",
+          "statement": "Stable weight above baseline and urinary sodium matching intake indicate a new balance, not reversal of the initial gain. Suppressed renin and persistent potassium loss support continuing mineralocorticoid exposure.",
+          "page": 354,
+          "note": "Human mineralocorticoid administration, sodium excretion and natriuretic responses: https://pubmed.ncbi.nlm.nih.gov/2966064/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The same dose continues and a potassium-losing effect persists. Escape from progressive sodium retention does not require complete loss of mineralocorticoid receptor signaling.",
+          "page": null,
+          "note": "Human mineralocorticoid administration, sodium excretion and natriuretic responses: https://pubmed.ncbi.nlm.nih.gov/2966064/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Measured renin is suppressed, and extracellular volume has expanded. Stimulating the renin system would generally favor further sodium retention.",
+          "page": null,
+          "note": "Human mineralocorticoid administration, sodium excretion and natriuretic responses: https://pubmed.ncbi.nlm.nih.gov/2966064/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A major fall in filtration would not explain restoration of sodium excretion to match intake during volume expansion.",
+          "page": null,
+          "note": "Human mineralocorticoid administration, sodium excretion and natriuretic responses: https://pubmed.ncbi.nlm.nih.gov/2966064/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Weight remains above baseline. Sodium balance can be reestablished at a new expanded volume without removal of the entire initial gain.",
+          "page": null,
+          "note": "Human mineralocorticoid administration, sodium excretion and natriuretic responses: https://pubmed.ncbi.nlm.nih.gov/2966064/."
+        }
+      ]
+    },
+    {
+      "id": "q1544",
+      "questionHash": "638c9d273275a572499f20da8433cb0e0a88dac45ace16ee9a70a318df1d00b9",
+      "parts": {
+        "point": "CO₂ crosses the blood–brain barrier readily and can acidify brain extracellular fluid and CSF after hydration. Acute central chemoreceptor drive therefore responds strongly to increased arterial CO₂ even at an arterial pH matched to a metabolic acidosis.",
+        "right": "In trial 1 rapid CO₂ entry increases local hydrogen-ion concentration before substantial buffering adjustment. In trial 2 an acute arterial hydrogen-ion increase is transmitted much less readily across the barrier.",
+        "wrong": {
+          "A": "The early central stimulus reflects changes in local hydrogen ion associated with CO₂. Bicarbonate does not deliver oxygen in this way.",
+          "C": "Free arterial hydrogen ions do not rapidly cross the blood–brain barrier to the same extent as CO₂. If they did, matched arterial pH would give more similar early central effects.",
+          "D": "Arterial oxygen is matched. Acute hypoxemia acts largely through peripheral carotid bodies rather than being the discriminating central signal.",
+          "E": "Major plasma proteins are restricted by the barrier. Dissolved CO₂ itself can rapidly enter brain fluid without a protein carrier."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "CO₂ crosses the blood–brain barrier readily and can acidify brain extracellular fluid and CSF after hydration. Acute central chemoreceptor drive therefore responds strongly to increased arterial CO₂ even at an arterial pH matched to a metabolic acidosis.",
+          "page": 298,
+          "note": "Central chemoreceptor physiology and local hydrogen-ion responses to CO₂: https://pmc.ncbi.nlm.nih.gov/articles/PMC4802370/."
+        },
+        {
+          "part": "right",
+          "statement": "In trial 1 rapid CO₂ entry increases local hydrogen-ion concentration before substantial buffering adjustment. In trial 2 an acute arterial hydrogen-ion increase is transmitted much less readily across the barrier.",
+          "page": null,
+          "note": "Central chemoreceptor physiology and local hydrogen-ion responses to CO₂: https://pmc.ncbi.nlm.nih.gov/articles/PMC4802370/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The early central stimulus reflects changes in local hydrogen ion associated with CO₂. Bicarbonate does not deliver oxygen in this way.",
+          "page": null,
+          "note": "Central chemoreceptor physiology and local hydrogen-ion responses to CO₂: https://pmc.ncbi.nlm.nih.gov/articles/PMC4802370/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Free arterial hydrogen ions do not rapidly cross the blood–brain barrier to the same extent as CO₂. If they did, matched arterial pH would give more similar early central effects.",
+          "page": null,
+          "note": "Central chemoreceptor physiology and local hydrogen-ion responses to CO₂: https://pmc.ncbi.nlm.nih.gov/articles/PMC4802370/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Arterial oxygen is matched. Acute hypoxemia acts largely through peripheral carotid bodies rather than being the discriminating central signal.",
+          "page": 298,
+          "note": "Central chemoreceptor physiology and local hydrogen-ion responses to CO₂: https://pmc.ncbi.nlm.nih.gov/articles/PMC4802370/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Major plasma proteins are restricted by the barrier. Dissolved CO₂ itself can rapidly enter brain fluid without a protein carrier.",
+          "page": null,
+          "note": "Central chemoreceptor physiology and local hydrogen-ion responses to CO₂: https://pmc.ncbi.nlm.nih.gov/articles/PMC4802370/."
+        }
+      ]
+    },
+    {
+      "id": "q1545",
+      "questionHash": "745102e2391754ef18f035a258038e4fc6eac47bc3832b216880b44544644c08",
+      "parts": {
+        "point": "Inflation stretches alveolar septa and can narrow their capillaries. At the same time, outward traction from surrounding lung tissue widens extra-alveolar vessels. Their opposing responses help explain why total pulmonary vascular resistance is lowest at an intermediate lung volume.",
+        "right": "Resistance Y falls as lung volume increases. The extra-alveolar vessels are pulled open as surrounding parenchyma expands, accounting for the falling contribution.",
+        "wrong": {
+          "A": "Compression raises resistance and is more consistent with the rising curve.",
+          "B": "Flow-driven recruitment requires a change in perfusion conditions. The experiment varies inflation, which stretches alveolar septa.",
+          "D": "Narrowing would raise resistance. Inflation under normal outward traction has the opposite effect on these vessels."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Inflation stretches alveolar septa and can narrow their capillaries. At the same time, outward traction from surrounding lung tissue widens extra-alveolar vessels. Their opposing responses help explain why total pulmonary vascular resistance is lowest at an intermediate lung volume.",
+          "page": null,
+          "note": "Guide for pulmonary vascular physiology. Effects of inflation on the two vessel populations: https://pmc.ncbi.nlm.nih.gov/articles/PMC7432532/. Curves are schematic."
+        },
+        {
+          "part": "right",
+          "statement": "Resistance Y falls as lung volume increases. The extra-alveolar vessels are pulled open as surrounding parenchyma expands, accounting for the falling contribution.",
+          "page": null,
+          "note": "Guide for pulmonary vascular physiology. Effects of inflation on the two vessel populations: https://pmc.ncbi.nlm.nih.gov/articles/PMC7432532/. Curves are schematic."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Compression raises resistance and is more consistent with the rising curve.",
+          "page": null,
+          "note": "Guide for pulmonary vascular physiology. Effects of inflation on the two vessel populations: https://pmc.ncbi.nlm.nih.gov/articles/PMC7432532/. Curves are schematic."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Flow-driven recruitment requires a change in perfusion conditions. The experiment varies inflation, which stretches alveolar septa.",
+          "page": null,
+          "note": "Guide for pulmonary vascular physiology. Effects of inflation on the two vessel populations: https://pmc.ncbi.nlm.nih.gov/articles/PMC7432532/. Curves are schematic."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Narrowing would raise resistance. Inflation under normal outward traction has the opposite effect on these vessels.",
+          "page": null,
+          "note": "Guide for pulmonary vascular physiology. Effects of inflation on the two vessel populations: https://pmc.ncbi.nlm.nih.gov/articles/PMC7432532/. Curves are schematic."
+        }
+      ]
+    },
+    {
+      "id": "q1546",
+      "questionHash": "da420395b7872ae8605d15210cd86bbd9ed212d5fe624f5b67242880e287b794",
+      "parts": {
+        "point": "Retroperitoneal fibrosis can form a plaque around the infrarenal aorta and iliac vessels. Entrapment and medial deviation of both ureters can cause hydronephrosis and loss of kidney function.",
+        "right": "The obstruction is above the bladder and involves both ureters at a periaortic plaque. This distribution, the back pain, and the gradual decline in function fit retroperitoneal fibrosis.",
+        "wrong": {
+          "A": "Calculi can cause upper tract dilation but would give focal intraluminal obstructions rather than a continuous periaortic plaque.",
+          "B": "A substantial residual and distended bladder would support outlet obstruction. Here the ureters narrow at the midureteral plaque.",
+          "C": "Periaortic inflammation can accompany an aneurysm, but the aorta is of normal caliber.",
+          "E": "Lymphoma can encase vessels and obstruct ureters. The thin periaortic distribution, medial traction on both ureters, and lack of a bulky nodal mass favor fibrosis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Retroperitoneal fibrosis can form a plaque around the infrarenal aorta and iliac vessels. Entrapment and medial deviation of both ureters can cause hydronephrosis and loss of kidney function.",
+          "page": 477,
+          "note": "Guide lists retroperitoneal fibrosis as a cause of bilateral obstruction. Human imaging patterns and mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC4926988/."
+        },
+        {
+          "part": "right",
+          "statement": "The obstruction is above the bladder and involves both ureters at a periaortic plaque. This distribution, the back pain, and the gradual decline in function fit retroperitoneal fibrosis.",
+          "page": 477,
+          "note": "Guide lists retroperitoneal fibrosis as a cause of bilateral obstruction. Human imaging patterns and mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC4926988/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Calculi can cause upper tract dilation but would give focal intraluminal obstructions rather than a continuous periaortic plaque.",
+          "page": 618,
+          "note": "Guide lists retroperitoneal fibrosis as a cause of bilateral obstruction. Human imaging patterns and mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC4926988/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A substantial residual and distended bladder would support outlet obstruction. Here the ureters narrow at the midureteral plaque.",
+          "page": 618,
+          "note": "Guide lists retroperitoneal fibrosis as a cause of bilateral obstruction. Human imaging patterns and mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC4926988/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Periaortic inflammation can accompany an aneurysm, but the aorta is of normal caliber.",
+          "page": 618,
+          "note": "Guide lists retroperitoneal fibrosis as a cause of bilateral obstruction. Human imaging patterns and mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC4926988/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Lymphoma can encase vessels and obstruct ureters. The thin periaortic distribution, medial traction on both ureters, and lack of a bulky nodal mass favor fibrosis.",
+          "page": 618,
+          "note": "Guide lists retroperitoneal fibrosis as a cause of bilateral obstruction. Human imaging patterns and mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC4926988/."
+        }
+      ]
+    },
+    {
+      "id": "q1547",
+      "questionHash": "e86471bd80c84ab15d11086086e09884798d53a5caaacdcc71ffdc288927dee1",
+      "parts": {
+        "point": "When proximal bicarbonate reabsorption is impaired, bicarbonate spills into the urine at plasma concentrations ordinarily well below the normal reabsorptive threshold. At a lower steady plasma bicarbonate concentration, intact distal acidification can still produce acidic urine.",
+        "right": "The high fractional loss during bicarbonate replacement identifies proximal wasting. When the filtered load falls, little bicarbonate reaches the distal nephron and the remaining hydrogen secretory mechanism can lower urine pH.",
+        "wrong": {
+          "A": "Aldosterone deficiency impairs potassium and net acid excretion. It does not account for such a large fractional loss of filtered bicarbonate during correction.",
+          "C": "A distal acidification defect would make it difficult to lower the urine pH appropriately during systemic acidosis.",
+          "D": "Gastric hydrochloric acid loss tends to produce metabolic alkalosis and does not explain the bicarbonate-loading response.",
+          "E": "Intestinal loss can cause a similar serum acid-base pattern, but the kidneys should conserve filtered bicarbonate at these concentrations."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When proximal bicarbonate reabsorption is impaired, bicarbonate spills into the urine at plasma concentrations ordinarily well below the normal reabsorptive threshold. At a lower steady plasma bicarbonate concentration, intact distal acidification can still produce acidic urine.",
+          "page": 611,
+          "note": "Guide pp 610–611 and clinical bicarbonate loading interpretation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1281453/."
+        },
+        {
+          "part": "right",
+          "statement": "The high fractional loss during bicarbonate replacement identifies proximal wasting. When the filtered load falls, little bicarbonate reaches the distal nephron and the remaining hydrogen secretory mechanism can lower urine pH.",
+          "page": 611,
+          "note": "Guide pp 610–611 and clinical bicarbonate loading interpretation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1281453/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aldosterone deficiency impairs potassium and net acid excretion. It does not account for such a large fractional loss of filtered bicarbonate during correction.",
+          "page": 611,
+          "note": "Guide pp 610–611 and clinical bicarbonate loading interpretation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1281453/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A distal acidification defect would make it difficult to lower the urine pH appropriately during systemic acidosis.",
+          "page": 611,
+          "note": "Guide pp 610–611 and clinical bicarbonate loading interpretation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1281453/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Gastric hydrochloric acid loss tends to produce metabolic alkalosis and does not explain the bicarbonate-loading response.",
+          "page": 609
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Intestinal loss can cause a similar serum acid-base pattern, but the kidneys should conserve filtered bicarbonate at these concentrations.",
+          "page": 610,
+          "note": "Guide pp 610–611 and clinical bicarbonate loading interpretation: https://pmc.ncbi.nlm.nih.gov/articles/PMC1281453/."
+        }
+      ]
+    },
+    {
+      "id": "q1548",
+      "questionHash": "f8edae89dd414daacd8334a2cfba6ff3995ee21783f7e653d253cc8c532eb277",
+      "parts": {
+        "point": "Much of the folate in food carries a polyglutamate tail. Jejunal brush-border folate hydrolase removes extra glutamate residues before the monoglutamate form enters the enterocyte.",
+        "right": "Normal uptake of the monoglutamate localizes the defect to preparation of the dietary form. Failure to trim its glutamate chain would reduce absorption of the first meal while sparing the second.",
+        "wrong": {
+          "A": "Intrinsic factor carries cobalamin to the terminal ileum. It does not process the folate preparations.",
+          "C": "Both meal preparations ultimately need apical transport of monoglutamate. Its direct oral uptake is normal.",
+          "D": "Intracellular reduction occurs after uptake and would not selectively prevent absorption of the polyglutamate meal.",
+          "E": "Impaired basolateral export would also diminish the appearance of the second meal’s label."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Much of the folate in food carries a polyglutamate tail. Jejunal brush-border folate hydrolase removes extra glutamate residues before the monoglutamate form enters the enterocyte.",
+          "page": 66,
+          "note": "Guide for vitamin B9, supplemented by direct human jejunal folate hydrolase measurements https://pubmed.ncbi.nlm.nih.gov/20663/ and intestinal transport review https://pmc.ncbi.nlm.nih.gov/articles/PMC3982215/."
+        },
+        {
+          "part": "right",
+          "statement": "Normal uptake of the monoglutamate localizes the defect to preparation of the dietary form. Failure to trim its glutamate chain would reduce absorption of the first meal while sparing the second.",
+          "page": 66,
+          "note": "Guide for vitamin B9, supplemented by direct human jejunal folate hydrolase measurements https://pubmed.ncbi.nlm.nih.gov/20663/ and intestinal transport review https://pmc.ncbi.nlm.nih.gov/articles/PMC3982215/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Intrinsic factor carries cobalamin to the terminal ileum. It does not process the folate preparations.",
+          "page": 67
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both meal preparations ultimately need apical transport of monoglutamate. Its direct oral uptake is normal.",
+          "page": 66,
+          "note": "Guide for vitamin B9, supplemented by direct human jejunal folate hydrolase measurements https://pubmed.ncbi.nlm.nih.gov/20663/ and intestinal transport review https://pmc.ncbi.nlm.nih.gov/articles/PMC3982215/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Intracellular reduction occurs after uptake and would not selectively prevent absorption of the polyglutamate meal.",
+          "page": 66
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Impaired basolateral export would also diminish the appearance of the second meal’s label.",
+          "page": 66,
+          "note": "Guide for vitamin B9, supplemented by direct human jejunal folate hydrolase measurements https://pubmed.ncbi.nlm.nih.gov/20663/ and intestinal transport review https://pmc.ncbi.nlm.nih.gov/articles/PMC3982215/."
+        }
+      ]
+    },
+    {
+      "id": "q1549",
+      "questionHash": "58715636e4b44ffaaf4df89fe5d5ffe893df8f51616bc530980009f242f22107",
+      "parts": {
+        "point": "Strongyloides stercoralis can persist for decades through autoinfection. Corticosteroids can precipitate hyperinfection in the intestinal and pulmonary sites, sometimes with enteric bacteremia and an absent eosinophil response.",
+        "right": "Remote exposure, prior eosinophilia, and years of intermittent bowel symptoms preceded prednisone. Abundant larvae in respiratory and stool specimens during the abrupt deterioration fit hyperinfection.",
+        "wrong": {
+          "A": "Ascaris can cause transient pulmonary symptoms during larval migration. Chronic intestinal infection usually produces eggs in stool and does not have this characteristic steroid-associated autoinfection syndrome.",
+          "B": "Skin and lung migration can precede intestinal blood loss, but chronic infection usually yields eggs in stool and iron deficiency rather than this decades-later syndrome.",
+          "C": "Disease from schistosome eggs can persist, but the matching nematode larvae in stool and airway secretions are inconsistent.",
+          "E": "In humans the larvae migrate through tissues without developing into intestinal adults. A stool specimen would not show the intestinal shedding seen here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Strongyloides stercoralis can persist for decades through autoinfection. Corticosteroids can precipitate hyperinfection in the intestinal and pulmonary sites, sometimes with enteric bacteremia and an absent eosinophil response.",
+          "page": 156,
+          "note": "CDC clinical diagnosis and manifestations: https://www.cdc.gov/strongyloides/hcp/clinical-overview/."
+        },
+        {
+          "part": "right",
+          "statement": "Remote exposure, prior eosinophilia, and years of intermittent bowel symptoms preceded prednisone. Abundant larvae in respiratory and stool specimens during the abrupt deterioration fit hyperinfection.",
+          "page": 156,
+          "note": "CDC clinical diagnosis and manifestations: https://www.cdc.gov/strongyloides/hcp/clinical-overview/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Ascaris can cause transient pulmonary symptoms during larval migration. Chronic intestinal infection usually produces eggs in stool and does not have this characteristic steroid-associated autoinfection syndrome.",
+          "page": 156
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Skin and lung migration can precede intestinal blood loss, but chronic infection usually yields eggs in stool and iron deficiency rather than this decades-later syndrome.",
+          "page": 156
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Disease from schistosome eggs can persist, but the matching nematode larvae in stool and airway secretions are inconsistent.",
+          "page": 157
+        },
+        {
+          "part": "wrong.E",
+          "statement": "In humans the larvae migrate through tissues without developing into intestinal adults. A stool specimen would not show the intestinal shedding seen here.",
+          "page": 156
+        }
+      ]
+    },
+    {
+      "id": "q1550",
+      "questionHash": "3792c3fe4e597908fa8437f059f9598b8b21973ceb91c8802e7738cf1fbce5d5",
+      "parts": {
+        "point": "Motilin coordinates the migrating motor complex between meals. The propagated contractions clear residual material from the stomach and small intestine during fasting.",
+        "right": "The timing and the distal propagation identify the fasting motor complex. Blocking its signal compromises interdigestive clearance, while postprandial mixing is a different pattern.",
+        "wrong": {
+          "A": "Receptive relaxation accommodates a meal during feeding, whereas the recorded bands occur during fasting.",
+          "C": "Gallbladder epithelial water absorption is separate from a wave of antral and small-intestinal muscle activity.",
+          "D": "Segmentation redistributes chyme after a meal. It does not explain the fasting wave that stops with eating.",
+          "E": "Acid triggers secretin-dependent bicarbonate delivery, a secretory response rather than the observed propagating contractions."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Motilin coordinates the migrating motor complex between meals. The propagated contractions clear residual material from the stomach and small intestine during fasting.",
+          "page": 378
+        },
+        {
+          "part": "right",
+          "statement": "The timing and the distal propagation identify the fasting motor complex. Blocking its signal compromises interdigestive clearance, while postprandial mixing is a different pattern.",
+          "page": 378
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Receptive relaxation accommodates a meal during feeding, whereas the recorded bands occur during fasting.",
+          "page": null,
+          "note": "Human gastric accommodation measured during meals: https://pubmed.ncbi.nlm.nih.gov/16638696/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Gallbladder epithelial water absorption is separate from a wave of antral and small-intestinal muscle activity.",
+          "page": 382
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Segmentation redistributes chyme after a meal. It does not explain the fasting wave that stops with eating.",
+          "page": 378
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Acid triggers secretin-dependent bicarbonate delivery, a secretory response rather than the observed propagating contractions.",
+          "page": 378
+        }
+      ]
+    },
+    {
+      "id": "q1551",
+      "questionHash": "08fe7a98ea1d93c90b2b60f609a6e7b5880588fed908b5dbc3aedb0265cd3b85",
+      "parts": {
+        "point": "Mature ovarian teratomas can contain derivatives of multiple germ layers, including hyaline cartilage. Homozygosity at centromeric markers that are heterozygous in constitutional tissue supports origin from a germ cell after the first meiotic division.",
+        "right": "Rounded cells occupy lacunae in a homogeneous matrix, identifying cartilage. All three components share loss of constitutional heterozygosity at multiple centromeres, consistent with a tumor formed from an unfertilized ovarian germ cell.",
+        "wrong": {
+          "A": "The tumor marker pattern fits germ-cell origin, but the field lacks lamellar osteons and instead has rounded chondrocytes in lacunae.",
+          "B": "Dense connective tissue ordinarily has elongated cells among collagen bundles. A somatic fibroblast origin also fails to account as readily for the multi-lineage tumor and centromeric pattern.",
+          "D": "The tissue identification is correct. An ordinary somatic precursor would start with both constitutional alleles and does not readily explain these multiple mature tissues and consistent centromeric homozygosity.",
+          "E": "Germ-cell origin fits the molecular data. Smooth muscle would show fascicles of elongated cells instead of rounded cells enclosed in lacunae."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Mature ovarian teratomas can contain derivatives of multiple germ layers, including hyaline cartilage. Homozygosity at centromeric markers that are heterozygous in constitutional tissue supports origin from a germ cell after the first meiotic division.",
+          "page": 664,
+          "note": "Source CC0 mature ovarian teratoma histology in ovarian-field source record. Human tumor/constitutional marker analysis: https://pubmed.ncbi.nlm.nih.gov/1970513/."
+        },
+        {
+          "part": "right",
+          "statement": "Rounded cells occupy lacunae in a homogeneous matrix, identifying cartilage. All three components share loss of constitutional heterozygosity at multiple centromeres, consistent with a tumor formed from an unfertilized ovarian germ cell.",
+          "page": 664,
+          "note": "Source CC0 mature ovarian teratoma histology in ovarian-field source record. Human tumor/constitutional marker analysis: https://pubmed.ncbi.nlm.nih.gov/1970513/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The tumor marker pattern fits germ-cell origin, but the field lacks lamellar osteons and instead has rounded chondrocytes in lacunae.",
+          "page": 664,
+          "note": "Source CC0 mature ovarian teratoma histology in ovarian-field source record. Human tumor/constitutional marker analysis: https://pubmed.ncbi.nlm.nih.gov/1970513/. OpenStax tissue histology, identifying cartilage, bone and dense connective tissue: https://openstax.org/books/anatomy-and-physiology/pages/4-3-connective-tissue-supports-and-protects."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Dense connective tissue ordinarily has elongated cells among collagen bundles. A somatic fibroblast origin also fails to account as readily for the multi-lineage tumor and centromeric pattern.",
+          "page": 664,
+          "note": "Source CC0 mature ovarian teratoma histology in ovarian-field source record. Human tumor/constitutional marker analysis: https://pubmed.ncbi.nlm.nih.gov/1970513/. OpenStax tissue histology, identifying cartilage, bone and dense connective tissue: https://openstax.org/books/anatomy-and-physiology/pages/4-3-connective-tissue-supports-and-protects."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The tissue identification is correct. An ordinary somatic precursor would start with both constitutional alleles and does not readily explain these multiple mature tissues and consistent centromeric homozygosity.",
+          "page": 664,
+          "note": "Source CC0 mature ovarian teratoma histology in ovarian-field source record. Human tumor/constitutional marker analysis: https://pubmed.ncbi.nlm.nih.gov/1970513/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Germ-cell origin fits the molecular data. Smooth muscle would show fascicles of elongated cells instead of rounded cells enclosed in lacunae.",
+          "page": 664,
+          "note": "Source CC0 mature ovarian teratoma histology in ovarian-field source record. Human tumor/constitutional marker analysis: https://pubmed.ncbi.nlm.nih.gov/1970513/."
+        }
+      ]
+    },
+    {
+      "id": "q1552",
+      "questionHash": "f46232e37a5c17daf09922ce6571cf1c5b5b481e5556a1797b7294b517502007",
+      "parts": {
+        "point": "During fasting, fructose-1,6-bisphosphatase converts fructose-1,6-bisphosphate into fructose-6-phosphate in gluconeogenesis. A deficiency impairs conversion of lactate and glycerol to glucose and can produce fasting hypoglycemia with lactic acidosis and ketosis.",
+        "right": "Glycogen can initially supply glucose. Both tested precursors reach the blocked gluconeogenic step, where substrate accumulates. This accounts for the loss of glucose production as fasting continues.",
+        "wrong": {
+          "A": "Aldolase B deficiency typically causes symptoms after fructose or sucrose intake. The cell experiment localizes the block to a different phosphorylated substrate.",
+          "C": "A block in hepatic glycogen breakdown would impair the preserved early glucose release and would not directly explain the precursor study.",
+          "D": "Glycerol enters gluconeogenesis above this reaction. A block here would not prevent both precursors from forming glucose or explain the indicated accumulated substrate.",
+          "E": "This step is needed for lactate-derived carbon to enter gluconeogenesis. Glycerol bypasses it."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "During fasting, fructose-1,6-bisphosphatase converts fructose-1,6-bisphosphate into fructose-6-phosphate in gluconeogenesis. A deficiency impairs conversion of lactate and glycerol to glucose and can produce fasting hypoglycemia with lactic acidosis and ketosis.",
+          "page": 72,
+          "note": "Guide pp 71–72 gluconeogenic intermediates. Clinical fasting intolerance, ketosis, lactate and diagnostic features: https://www.ncbi.nlm.nih.gov/books/NBK550349/."
+        },
+        {
+          "part": "right",
+          "statement": "Glycogen can initially supply glucose. Both tested precursors reach the blocked gluconeogenic step, where substrate accumulates. This accounts for the loss of glucose production as fasting continues.",
+          "page": 72,
+          "note": "Guide pp 71–72 gluconeogenic intermediates. Clinical fasting intolerance, ketosis, lactate and diagnostic features: https://www.ncbi.nlm.nih.gov/books/NBK550349/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aldolase B deficiency typically causes symptoms after fructose or sucrose intake. The cell experiment localizes the block to a different phosphorylated substrate.",
+          "page": 78
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A block in hepatic glycogen breakdown would impair the preserved early glucose release and would not directly explain the precursor study.",
+          "page": 84
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Glycerol enters gluconeogenesis above this reaction. A block here would not prevent both precursors from forming glucose or explain the indicated accumulated substrate.",
+          "page": 72
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This step is needed for lactate-derived carbon to enter gluconeogenesis. Glycerol bypasses it.",
+          "page": 72
+        }
+      ]
+    },
+    {
+      "id": "q1553",
+      "questionHash": "53f587e4033d63299d4d680ef5a073f49141eeda411f30e9f3ec9f6b514ac0cb",
+      "parts": {
+        "point": "Activating variants of the calcium-sensing receptor can suppress PTH release at an unusually low ionized calcium concentration. Increased renal calcium sensing can also promote urinary calcium loss despite hypocalcemia.",
+        "right": "The family has hypocalcemia with inappropriately low PTH and relative hypercalciuria. A receptor that signals strongly at a lower ionized calcium concentration accounts for both observations.",
+        "wrong": {
+          "A": "Weaker sensing raises the calcium concentration required to suppress PTH. Inactivating variants are classically associated with hypercalcemia and low urinary calcium.",
+          "B": "End-organ resistance produces increased PTH in response to hypocalcemia. The patient’s PTH is suppressed.",
+          "D": "Reduced vitamin D action would favor a compensatory increase in PTH when calcium falls.",
+          "E": "The normal parathyroid response to calcium malabsorption is to increase PTH secretion and conserve urinary calcium."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Activating variants of the calcium-sensing receptor can suppress PTH release at an unusually low ionized calcium concentration. Increased renal calcium sensing can also promote urinary calcium loss despite hypocalcemia.",
+          "page": 361,
+          "note": "Guide for receptor sensitivity and PTH; human activating CASR variants, biochemical pattern and renal effects: https://medlineplus.gov/genetics/condition/autosomal-dominant-hypocalcemia/."
+        },
+        {
+          "part": "right",
+          "statement": "The family has hypocalcemia with inappropriately low PTH and relative hypercalciuria. A receptor that signals strongly at a lower ionized calcium concentration accounts for both observations.",
+          "page": 361,
+          "note": "Guide for receptor sensitivity and PTH; human activating CASR variants, biochemical pattern and renal effects: https://medlineplus.gov/genetics/condition/autosomal-dominant-hypocalcemia/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Weaker sensing raises the calcium concentration required to suppress PTH. Inactivating variants are classically associated with hypercalcemia and low urinary calcium.",
+          "page": 349,
+          "note": "Guide for receptor sensitivity and PTH; human activating CASR variants, biochemical pattern and renal effects: https://medlineplus.gov/genetics/condition/autosomal-dominant-hypocalcemia/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "End-organ resistance produces increased PTH in response to hypocalcemia. The patient’s PTH is suppressed.",
+          "page": 348
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Reduced vitamin D action would favor a compensatory increase in PTH when calcium falls.",
+          "page": 347
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The normal parathyroid response to calcium malabsorption is to increase PTH secretion and conserve urinary calcium.",
+          "page": 347
+        }
+      ]
+    },
+    {
+      "id": "q1554",
+      "questionHash": "30e4ea3e1328fcbadeb28717bae9d85f67a00da0e2cdc580ce7f35ffb1396256",
+      "parts": {
+        "point": "After the paired müllerian ducts fuse, the midline uterine septum normally resorbs. Persistence produces a septate cavity beneath a largely normal external fundal contour.",
+        "right": "The smooth external fundus indicates that the ductal bodies joined. An internal division despite this normal exterior points to incomplete resorption of the intervening septum.",
+        "wrong": {
+          "A": "Failure of vaginal canalization can obstruct outflow but does not produce a divided uterine cavity beneath a smooth fundus.",
+          "B": "Abnormal ovarian descent concerns ovarian position and cannot explain the uterine septum.",
+          "C": "A missing duct can give rise to a unicornuate uterus. Two developed cavity halves beneath one fundus argue against this.",
+          "D": "Incomplete fusion causes a bicornuate or more extensively duplicated uterus, often with a deep outer fundal cleft.",
+          "E": "This event separates the anorectal canal from the urogenital sinus. A disturbance would not selectively divide a normally contoured uterine body."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "After the paired müllerian ducts fuse, the midline uterine septum normally resorbs. Persistence produces a septate cavity beneath a largely normal external fundal contour.",
+          "page": 640,
+          "note": "American Society for Reproductive Medicine, septate uterine cavity and external contour: https://www.asrm.org/practice-guidance/practice-committee-documents/evidence-based-diagnosis-and-treatment-for-uterine-septum-a-guideline-2024/."
+        },
+        {
+          "part": "right",
+          "statement": "The smooth external fundus indicates that the ductal bodies joined. An internal division despite this normal exterior points to incomplete resorption of the intervening septum.",
+          "page": 640,
+          "note": "American Society for Reproductive Medicine, septate uterine cavity and external contour: https://www.asrm.org/practice-guidance/practice-committee-documents/evidence-based-diagnosis-and-treatment-for-uterine-septum-a-guideline-2024/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Failure of vaginal canalization can obstruct outflow but does not produce a divided uterine cavity beneath a smooth fundus.",
+          "page": 640
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Abnormal ovarian descent concerns ovarian position and cannot explain the uterine septum.",
+          "page": 641
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A missing duct can give rise to a unicornuate uterus. Two developed cavity halves beneath one fundus argue against this.",
+          "page": 640,
+          "note": "American Society for Reproductive Medicine, septate uterine cavity and external contour: https://www.asrm.org/practice-guidance/practice-committee-documents/evidence-based-diagnosis-and-treatment-for-uterine-septum-a-guideline-2024/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Incomplete fusion causes a bicornuate or more extensively duplicated uterus, often with a deep outer fundal cleft.",
+          "page": 640,
+          "note": "American Society for Reproductive Medicine, septate uterine cavity and external contour: https://www.asrm.org/practice-guidance/practice-committee-documents/evidence-based-diagnosis-and-treatment-for-uterine-septum-a-guideline-2024/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This event separates the anorectal canal from the urogenital sinus. A disturbance would not selectively divide a normally contoured uterine body.",
+          "page": 366
+        }
+      ]
+    },
+    {
+      "id": "q1555",
+      "questionHash": "06994456088973cd4faf0cc38f0ed0d4219850d3b75fcfccb7de62e582027fcc",
+      "parts": {
+        "point": "Adrenal chromaffin cells belong to a neural crest-derived sympathoadrenal lineage. Like sympathetic postganglionic neurons they receive preganglionic cholinergic input, but chromaffin cells release catecholamines into the circulation.",
+        "right": "The input and secretory granules locate the lesion in the adrenal medulla. Sympathetic ganglion neurons share the neural crest origin of its endocrine cells.",
+        "wrong": {
+          "A": "These cells arise from oral ectoderm in Rathke pouch. They release ACTH, a peptide hormone.",
+          "B": "Islet cells derive from pancreatic endoderm. Their endocrine function does not indicate a common neural crest origin.",
+          "C": "Spinal motor neurons develop in the basal plate of the neural tube, a different precursor from neural crest cells.",
+          "E": "Follicular cells develop from pharyngeal endoderm. They synthesize thyroid hormone and lack this sympathetic innervation pattern.",
+          "F": "The adrenal cortex develops from mesoderm and secretes steroid hormones. The medulla has a different origin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Adrenal chromaffin cells belong to a neural crest-derived sympathoadrenal lineage. Like sympathetic postganglionic neurons they receive preganglionic cholinergic input, but chromaffin cells release catecholamines into the circulation.",
+          "page": 331,
+          "note": "Adrenal medullary developmental origin. Chromaffin cells and sympathetic ganglion neurons: https://www.ncbi.nlm.nih.gov/mesh/68019439."
+        },
+        {
+          "part": "right",
+          "statement": "The input and secretory granules locate the lesion in the adrenal medulla. Sympathetic ganglion neurons share the neural crest origin of its endocrine cells.",
+          "page": 331,
+          "note": "Adrenal medullary developmental origin. Chromaffin cells and sympathetic ganglion neurons: https://www.ncbi.nlm.nih.gov/mesh/68019439."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "These cells arise from oral ectoderm in Rathke pouch. They release ACTH, a peptide hormone.",
+          "page": 331
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Islet cells derive from pancreatic endoderm. Their endocrine function does not indicate a common neural crest origin.",
+          "page": 367
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Spinal motor neurons develop in the basal plate of the neural tube, a different precursor from neural crest cells.",
+          "page": 500
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Follicular cells develop from pharyngeal endoderm. They synthesize thyroid hormone and lack this sympathetic innervation pattern.",
+          "page": 330
+        },
+        {
+          "part": "wrong.F",
+          "statement": "The adrenal cortex develops from mesoderm and secretes steroid hormones. The medulla has a different origin.",
+          "page": 331
+        }
+      ]
+    },
+    {
+      "id": "q1556",
+      "questionHash": "7aa273fcb21f95f3fcbfa8ebfb95cc7e52452941c25db9e575550a82e2a18e50",
+      "parts": {
+        "point": "Phytate can bind zinc in the intestinal lumen and reduce the amount available for absorption. Total zinc intake can therefore overstate available zinc in diets dominated by high-phytate foods.",
+        "right": "Both meals contain the same zinc and most other constituents. Breaking down the binding compound before ingestion increases the proportion of ingested zinc available for uptake.",
+        "wrong": {
+          "B": "A systemic handling difference is not supported by the intravenous control, and removing phytate acts on the ingested meal.",
+          "C": "Greater secretion would increase endogenous loss and does not account for greater uptake of the orally administered isotope.",
+          "D": "The same participants eat both meals in random order. Long-term adaptation to low stores does not explain a meal-specific difference.",
+          "E": "The total zinc in the portions was matched. The absorbed proportion is what differs."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Phytate can bind zinc in the intestinal lumen and reduce the amount available for absorption. Total zinc intake can therefore overstate available zinc in diets dominated by high-phytate foods.",
+          "page": 69,
+          "note": "Guide for zinc physiology. Human stable-isotope test meals after phytase treatment: https://pubmed.ncbi.nlm.nih.gov/24966411/. Absorption mechanism: NIH ODS https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/."
+        },
+        {
+          "part": "right",
+          "statement": "Both meals contain the same zinc and most other constituents. Breaking down the binding compound before ingestion increases the proportion of ingested zinc available for uptake.",
+          "page": 69,
+          "note": "Guide for zinc physiology. Human stable-isotope test meals after phytase treatment: https://pubmed.ncbi.nlm.nih.gov/24966411/. Absorption mechanism: NIH ODS https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A systemic handling difference is not supported by the intravenous control, and removing phytate acts on the ingested meal.",
+          "page": 69,
+          "note": "Guide for zinc physiology. Human stable-isotope test meals after phytase treatment: https://pubmed.ncbi.nlm.nih.gov/24966411/. Absorption mechanism: NIH ODS https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Greater secretion would increase endogenous loss and does not account for greater uptake of the orally administered isotope.",
+          "page": 69,
+          "note": "Guide for zinc physiology. Human stable-isotope test meals after phytase treatment: https://pubmed.ncbi.nlm.nih.gov/24966411/. Absorption mechanism: NIH ODS https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The same participants eat both meals in random order. Long-term adaptation to low stores does not explain a meal-specific difference.",
+          "page": 69,
+          "note": "Guide for zinc physiology. Human stable-isotope test meals after phytase treatment: https://pubmed.ncbi.nlm.nih.gov/24966411/. Absorption mechanism: NIH ODS https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The total zinc in the portions was matched. The absorbed proportion is what differs.",
+          "page": 69,
+          "note": "Guide for zinc physiology. Human stable-isotope test meals after phytase treatment: https://pubmed.ncbi.nlm.nih.gov/24966411/. Absorption mechanism: NIH ODS https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/."
+        }
+      ]
+    },
+    {
+      "id": "q1557",
+      "questionHash": "fd227a2a6081587aa9c902c201b72510065f5e81da43edad87ba1e730b27c84d",
+      "parts": {
+        "point": "Cytomegalovirus can cause full-thickness necrotizing retinitis with hemorrhage in severe cellular immunodeficiency. A peripheral lesion can enlarge relatively quietly before central visual acuity declines.",
+        "right": "The retinal lesion accounts for the opposite visual field deficit. Slowly advancing granular whitening and hemorrhage with little vitritis in a patient with a CD4 count below 50 strongly favor cytomegalovirus.",
+        "wrong": {
+          "A": "Candida more often produces chorioretinal nodules, sometimes with fluffy extension into the vitreous after bloodstream infection. The vascular distribution of the hemorrhagic necrosis favors another pathogen.",
+          "C": "Herpetic acute retinal necrosis typically evolves rapidly and has more conspicuous intraocular inflammation and occlusive arteritis. The indolent hemorrhagic pattern here favors CMV.",
+          "D": "Ocular toxoplasmosis can cause necrotizing retinochoroiditis; a focal lesion with overlying vitritis and an adjacent scar would be more characteristic.",
+          "E": "Progressive outer retinal necrosis in profound immunosuppression tends to progress rapidly with multifocal outer retinal opacities. The slower perivascular hemorrhagic pattern favors CMV."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cytomegalovirus can cause full-thickness necrotizing retinitis with hemorrhage in severe cellular immunodeficiency. A peripheral lesion can enlarge relatively quietly before central visual acuity declines.",
+          "page": 173,
+          "note": "NIH adult HIV opportunistic infection guideline, retinal morphology, CD4 threshold, differential: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus."
+        },
+        {
+          "part": "right",
+          "statement": "The retinal lesion accounts for the opposite visual field deficit. Slowly advancing granular whitening and hemorrhage with little vitritis in a patient with a CD4 count below 50 strongly favor cytomegalovirus.",
+          "page": 173,
+          "note": "NIH adult HIV opportunistic infection guideline, retinal morphology, CD4 threshold, differential: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Candida more often produces chorioretinal nodules, sometimes with fluffy extension into the vitreous after bloodstream infection. The vascular distribution of the hemorrhagic necrosis favors another pathogen.",
+          "page": 150,
+          "note": "IDSA guideline, ophthalmic candidiasis: https://www.idsociety.org/practice-guideline/candidiasis/"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Herpetic acute retinal necrosis typically evolves rapidly and has more conspicuous intraocular inflammation and occlusive arteritis. The indolent hemorrhagic pattern here favors CMV.",
+          "page": 162,
+          "note": "Clinical description and diagnostic criteria for acute retinal necrosis, AAO: https://www.aao.org/eyenet/article/diagnosis-and-treatment-of-acute-retinal-necrosis."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ocular toxoplasmosis can cause necrotizing retinochoroiditis; a focal lesion with overlying vitritis and an adjacent scar would be more characteristic.",
+          "page": 153,
+          "note": "CDC ocular toxoplasmosis clinical description: https://www.cdc.gov/toxoplasmosis/hcp/clinical-overview/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Progressive outer retinal necrosis in profound immunosuppression tends to progress rapidly with multifocal outer retinal opacities. The slower perivascular hemorrhagic pattern favors CMV.",
+          "page": 162,
+          "note": "NIH adult HIV opportunistic infection guideline for VZV ocular disease: https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/varicella-zoster"
+        }
+      ]
+    },
+    {
+      "id": "q1558",
+      "questionHash": "8211425355c41e233e96b0e9f27e6f9e182a8b48f7151f74c66a9ef6a5e89c8c",
+      "parts": {
+        "point": "In base excision repair, a DNA glycosylase removes the damaged base while initially leaving its deoxyribose in the strand. An AP endonuclease can subsequently incise the backbone near the resulting abasic site.",
+        "right": "Removing uracil without removing its sugar leaves a base-free deoxyribose opposite guanine. Strand incision, replacement synthesis, and ligation occur afterward.",
+        "wrong": {
+          "B": "Excision of a short oligonucleotide is characteristic of nucleotide excision repair. The glycosylase step alone removes one base.",
+          "C": "A nick next to replacement DNA occurs after incision and synthesis, both later than the isolated reaction specified here.",
+          "D": "Glycosylase cleaves the base–sugar bond. This action neither cuts both backbones nor creates flanking double-strand breaks."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In base excision repair, a DNA glycosylase removes the damaged base while initially leaving its deoxyribose in the strand. An AP endonuclease can subsequently incise the backbone near the resulting abasic site.",
+          "page": 37
+        },
+        {
+          "part": "right",
+          "statement": "Removing uracil without removing its sugar leaves a base-free deoxyribose opposite guanine. Strand incision, replacement synthesis, and ligation occur afterward.",
+          "page": 37
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Excision of a short oligonucleotide is characteristic of nucleotide excision repair. The glycosylase step alone removes one base.",
+          "page": 37
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A nick next to replacement DNA occurs after incision and synthesis, both later than the isolated reaction specified here.",
+          "page": 37
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Glycosylase cleaves the base–sugar bond. This action neither cuts both backbones nor creates flanking double-strand breaks.",
+          "page": 37
+        }
+      ]
+    },
+    {
+      "id": "q1559",
+      "questionHash": "fd201d5231ae500e318de44e86a56509a65ba61ab904ad131fd1797bce72a39c",
+      "parts": {
+        "point": "For simple Michaelis–Menten kinetics, half-maximal velocity occurs at the Michaelis constant, and maximum velocity is turnover number times active enzyme concentration.",
+        "right": "Both preparations reach half their own plateau at 2 mmol/L. The plateaus are approximately 6 and 12 micromoles/L/min, while active enzyme concentrations are 1 and 2 micromoles/L. Both therefore turn over about 6 substrate molecules per active site per minute.",
+        "wrong": {
+          "A": "Neither result follows: the half-maximum occurs at the same substrate concentration and the maximum rate rises only in proportion to enzyme abundance.",
+          "B": "Turnover is unchanged, but the graph shows the same substrate concentration at each preparation’s half-maximum.",
+          "C": "The increased total velocity does not imply greater affinity or greater individual turnover. Both comparisons require normalizing to the relevant plateau or enzyme concentration.",
+          "D": "The half-maximum concentrations match. The higher plateau is accounted for by twice as many active sites, leaving turnover per site unchanged."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "For simple Michaelis–Menten kinetics, half-maximal velocity occurs at the Michaelis constant, and maximum velocity is turnover number times active enzyme concentration.",
+          "page": 228,
+          "note": "Guide for maximum velocity and affinity. Simple Michaelis–Menten model: https://www.ncbi.nlm.nih.gov/books/NBK22430/. Values and calculations based on original graph."
+        },
+        {
+          "part": "right",
+          "statement": "Both preparations reach half their own plateau at 2 mmol/L. The plateaus are approximately 6 and 12 micromoles/L/min, while active enzyme concentrations are 1 and 2 micromoles/L. Both therefore turn over about 6 substrate molecules per active site per minute.",
+          "page": 228,
+          "note": "Guide for maximum velocity and affinity. Simple Michaelis–Menten model: https://www.ncbi.nlm.nih.gov/books/NBK22430/. Values and calculations based on original graph."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Neither result follows: the half-maximum occurs at the same substrate concentration and the maximum rate rises only in proportion to enzyme abundance.",
+          "page": 228,
+          "note": "Guide for maximum velocity and affinity. Simple Michaelis–Menten model: https://www.ncbi.nlm.nih.gov/books/NBK22430/. Values and calculations based on original graph."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Turnover is unchanged, but the graph shows the same substrate concentration at each preparation’s half-maximum.",
+          "page": 228,
+          "note": "Guide for maximum velocity and affinity. Simple Michaelis–Menten model: https://www.ncbi.nlm.nih.gov/books/NBK22430/. Values and calculations based on original graph."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The increased total velocity does not imply greater affinity or greater individual turnover. Both comparisons require normalizing to the relevant plateau or enzyme concentration.",
+          "page": 228,
+          "note": "Guide for maximum velocity and affinity. Simple Michaelis–Menten model: https://www.ncbi.nlm.nih.gov/books/NBK22430/. Values and calculations based on original graph."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The half-maximum concentrations match. The higher plateau is accounted for by twice as many active sites, leaving turnover per site unchanged.",
+          "page": 228,
+          "note": "Guide for maximum velocity and affinity. Simple Michaelis–Menten model: https://www.ncbi.nlm.nih.gov/books/NBK22430/. Values and calculations based on original graph."
+        }
+      ]
+    },
+    {
+      "id": "q1560",
+      "questionHash": "a1bb00c8fb2d511f5b2cc9d3dc7992b18aed35681f3d2e1f43ed85c8f2203835",
+      "parts": {
+        "point": "A small mean paired difference indicates little overall bias. The limits of agreement quantify how far individual measurements may differ and must be compared with a clinically acceptable range.",
+        "right": "Mean bias is close to zero, but the plotted limits are about −8 and +8 units, substantially wider than the allowed ±3. A high correlation can coexist with unacceptable individual differences.",
+        "wrong": {
+          "A": "Correlation reflects joint variation across patients and does not ensure agreement at an individual reading.",
+          "C": "The mean difference is zero; variation around it, not a large fixed offset, is the principal issue.",
+          "D": "Subtracting a near-zero mean cannot reduce the spread of individual differences.",
+          "E": "Differences are distributed above and below zero across the measurement range without an increasing trend."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A small mean paired difference indicates little overall bias. The limits of agreement quantify how far individual measurements may differ and must be compared with a clinically acceptable range.",
+          "page": null,
+          "note": "Bland and Altman, paired clinical measurements, bias, limits of agreement, and clinical interpretation: https://pubmed.ncbi.nlm.nih.gov/2868172/. Differences, means and acceptable error limits are stipulated in the case."
+        },
+        {
+          "part": "right",
+          "statement": "Mean bias is close to zero, but the plotted limits are about −8 and +8 units, substantially wider than the allowed ±3. A high correlation can coexist with unacceptable individual differences.",
+          "page": null,
+          "note": "Bland and Altman, paired clinical measurements, bias, limits of agreement, and clinical interpretation: https://pubmed.ncbi.nlm.nih.gov/2868172/. Differences, means and acceptable error limits are stipulated in the case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Correlation reflects joint variation across patients and does not ensure agreement at an individual reading.",
+          "page": null,
+          "note": "Bland and Altman, paired clinical measurements, bias, limits of agreement, and clinical interpretation: https://pubmed.ncbi.nlm.nih.gov/2868172/. Differences, means and acceptable error limits are stipulated in the case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The mean difference is zero; variation around it, not a large fixed offset, is the principal issue.",
+          "page": null,
+          "note": "Bland and Altman, paired clinical measurements, bias, limits of agreement, and clinical interpretation: https://pubmed.ncbi.nlm.nih.gov/2868172/. Differences, means and acceptable error limits are stipulated in the case."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Subtracting a near-zero mean cannot reduce the spread of individual differences.",
+          "page": null,
+          "note": "Bland and Altman, paired clinical measurements, bias, limits of agreement, and clinical interpretation: https://pubmed.ncbi.nlm.nih.gov/2868172/. Differences, means and acceptable error limits are stipulated in the case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Differences are distributed above and below zero across the measurement range without an increasing trend.",
+          "page": null,
+          "note": "Bland and Altman, paired clinical measurements, bias, limits of agreement, and clinical interpretation: https://pubmed.ncbi.nlm.nih.gov/2868172/. Differences, means and acceptable error limits are stipulated in the case."
+        }
+      ]
+    },
+    {
+      "id": "q1561",
+      "questionHash": "5aa5ddb4b7a77c2614b8437a411a553789a7cabf74c24d11a5802e50b60427c6",
+      "parts": {
+        "point": "A random start gives each position a chance of selection, but systematic sampling with an interval matching a recurring list pattern repeatedly selects the same position. A single resulting sample can poorly represent the different categories.",
+        "right": "The starting position determines the visit type for the entire sample. In five of six possible starting positions, every urgent visit is missed even with full response.",
+        "wrong": {
+          "A": "Every selected patient participated. Urgent visits were missed during selection, before a patient was contacted.",
+          "B": "Each position has one chance in six through the random start. The problem is dependence among selections after that start.",
+          "C": "No association with age is needed. The schedule and sampling interval alone determine which visit types appear.",
+          "E": "No replacement or nonresponse occurs. The missing category results from the positions selected."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A random start gives each position a chance of selection, but systematic sampling with an interval matching a recurring list pattern repeatedly selects the same position. A single resulting sample can poorly represent the different categories.",
+          "page": null,
+          "note": "Statistics Canada, probability sampling, systematic sampling and periodicity: https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm. The proportion of starting positions follows from the case."
+        },
+        {
+          "part": "right",
+          "statement": "The starting position determines the visit type for the entire sample. In five of six possible starting positions, every urgent visit is missed even with full response.",
+          "page": null,
+          "note": "Statistics Canada, probability sampling, systematic sampling and periodicity: https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm. The proportion of starting positions follows from the case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Every selected patient participated. Urgent visits were missed during selection, before a patient was contacted.",
+          "page": null,
+          "note": "Statistics Canada, probability sampling, systematic sampling and periodicity: https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm. The proportion of starting positions follows from the case."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Each position has one chance in six through the random start. The problem is dependence among selections after that start.",
+          "page": null,
+          "note": "Statistics Canada, probability sampling, systematic sampling and periodicity: https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm. The proportion of starting positions follows from the case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "No association with age is needed. The schedule and sampling interval alone determine which visit types appear.",
+          "page": null,
+          "note": "Statistics Canada, probability sampling, systematic sampling and periodicity: https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm. The proportion of starting positions follows from the case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "No replacement or nonresponse occurs. The missing category results from the positions selected.",
+          "page": null,
+          "note": "Statistics Canada, probability sampling, systematic sampling and periodicity: https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm. The proportion of starting positions follows from the case."
+        }
+      ]
+    },
+    {
+      "id": "q1562",
+      "questionHash": "086cdb4a1f9698e076aa1045e22cba6cb71b73fc6e90748d4a01649218c460e1",
+      "parts": {
+        "point": "A negative carrier panel reduces risk for variants it can detect. When an affected relative’s variants are unknown, reviewing the relative’s testing can help determine whether a negative result in another family member is informative.",
+        "right": "Her result describes the tested variants in her, not the entire family. Connecting those limits to her brother’s records explains the apparent discrepancy and identifies how to refine her own risk.",
+        "wrong": {
+          "A": "An unaffected sibling of an affected person is at increased risk but is not an obligate carrier solely on that basis.",
+          "B": "A partner’s result can contribute to reproductive risk assessment but cannot establish which alleles she inherited.",
+          "C": "Repeating the same limited panel would still miss any family variant outside its scope.",
+          "E": "Different tests in different siblings do not establish an error in his diagnosis. Reviewing the family's actual findings is more informative."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A negative carrier panel reduces risk for variants it can detect. When an affected relative’s variants are unknown, reviewing the relative’s testing can help determine whether a negative result in another family member is informative.",
+          "page": null,
+          "note": "ACOG carrier screening, limitations of a negative result and familial carrier workup: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/03/carrier-screening-for-genetic-conditions. Responses interpreted in case context. ACMG practice resource on residual risk and testing in the context of family history: https://www.nature.com/articles/s41436-021-01203-z."
+        },
+        {
+          "part": "right",
+          "statement": "Her result describes the tested variants in her, not the entire family. Connecting those limits to her brother’s records explains the apparent discrepancy and identifies how to refine her own risk.",
+          "page": null,
+          "note": "ACOG carrier screening, limitations of a negative result and familial carrier workup: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/03/carrier-screening-for-genetic-conditions. Responses interpreted in case context. ACMG practice resource on residual risk and testing in the context of family history: https://www.nature.com/articles/s41436-021-01203-z."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An unaffected sibling of an affected person is at increased risk but is not an obligate carrier solely on that basis.",
+          "page": null,
+          "note": "ACOG carrier screening, limitations of a negative result and familial carrier workup: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/03/carrier-screening-for-genetic-conditions. Responses interpreted in case context. ACMG practice resource on residual risk and testing in the context of family history: https://www.nature.com/articles/s41436-021-01203-z."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A partner’s result can contribute to reproductive risk assessment but cannot establish which alleles she inherited.",
+          "page": null,
+          "note": "ACOG carrier screening, limitations of a negative result and familial carrier workup: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/03/carrier-screening-for-genetic-conditions. Responses interpreted in case context. ACMG practice resource on residual risk and testing in the context of family history: https://www.nature.com/articles/s41436-021-01203-z."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Repeating the same limited panel would still miss any family variant outside its scope.",
+          "page": null,
+          "note": "ACOG carrier screening, limitations of a negative result and familial carrier workup: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/03/carrier-screening-for-genetic-conditions. Responses interpreted in case context. ACMG practice resource on residual risk and testing in the context of family history: https://www.nature.com/articles/s41436-021-01203-z."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Different tests in different siblings do not establish an error in his diagnosis. Reviewing the family's actual findings is more informative.",
+          "page": null,
+          "note": "ACOG carrier screening, limitations of a negative result and familial carrier workup: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2017/03/carrier-screening-for-genetic-conditions. Responses interpreted in case context. ACMG practice resource on residual risk and testing in the context of family history: https://www.nature.com/articles/s41436-021-01203-z."
+        }
+      ]
+    },
+    {
+      "id": "q1563",
+      "questionHash": "c4aaefcf2d5c8fcf5980af979f6b5de44a0ddab38f42a6089518b3f41b3d44b6",
+      "parts": {
+        "point": "Repeated use of a topical alpha-adrenergic decongestant can lead to rebound nasal congestion. Explaining the cycle and exploring the patient’s experience helps distinguish a physical drug effect from an unsupported substance-use label.",
+        "right": "He needs a direct explanation of why symptoms recur and an opportunity to describe the pattern. This response addresses his fear and sets up a shared plan for managing the congestion.",
+        "wrong": {
+          "A": "This sequence reinforces the feared label before explaining a likely physical medication effect.",
+          "B": "A concentration change is not a diagnostic test for addiction and does not explain the rebound cycle.",
+          "D": "Allergy can coexist, but this defers the patient’s direct question about the characteristic medication-related timing.",
+          "E": "A sleep diary does not address the daytime pattern or the concern the patient has disclosed now."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Repeated use of a topical alpha-adrenergic decongestant can lead to rebound nasal congestion. Explaining the cycle and exploring the patient’s experience helps distinguish a physical drug effect from an unsupported substance-use label.",
+          "page": 234,
+          "note": "Topical decongestants and rebound congestion. Medication history and management: https://www.ncbi.nlm.nih.gov/books/NBK538318/. Guide pp 271–272 for patient-centered communication."
+        },
+        {
+          "part": "right",
+          "statement": "He needs a direct explanation of why symptoms recur and an opportunity to describe the pattern. This response addresses his fear and sets up a shared plan for managing the congestion.",
+          "page": 234,
+          "note": "Topical decongestants and rebound congestion. Medication history and management: https://www.ncbi.nlm.nih.gov/books/NBK538318/. Guide pp 271–272 for patient-centered communication."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This sequence reinforces the feared label before explaining a likely physical medication effect.",
+          "page": 234,
+          "note": "Topical decongestants and rebound congestion. Medication history and management: https://www.ncbi.nlm.nih.gov/books/NBK538318/. Guide pp 271–272 for patient-centered communication."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A concentration change is not a diagnostic test for addiction and does not explain the rebound cycle.",
+          "page": 234,
+          "note": "Topical decongestants and rebound congestion. Medication history and management: https://www.ncbi.nlm.nih.gov/books/NBK538318/. Guide pp 271–272 for patient-centered communication."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Allergy can coexist, but this defers the patient’s direct question about the characteristic medication-related timing.",
+          "page": 234,
+          "note": "Topical decongestants and rebound congestion. Medication history and management: https://www.ncbi.nlm.nih.gov/books/NBK538318/. Guide pp 271–272 for patient-centered communication."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A sleep diary does not address the daytime pattern or the concern the patient has disclosed now.",
+          "page": 234,
+          "note": "Topical decongestants and rebound congestion. Medication history and management: https://www.ncbi.nlm.nih.gov/books/NBK538318/. Guide pp 271–272 for patient-centered communication."
+        }
+      ]
+    },
+    {
+      "id": "q1564",
+      "questionHash": "719a5adf1216f0f64d1bf72fb9cbdb01e4c0e595610ca0728bed075c3771c40d",
+      "parts": {
+        "point": "Disagreement between home and office blood pressure can be clinically relevant. A respectful review of the timing, technique, cuff fit, and device comparison can make the subsequent out-of-office assessment more informative.",
+        "right": "Acknowledging the readings encourages her participation. Observing her usual technique and comparing equipment are practical ways to investigate the discrepancy before changing treatment.",
+        "wrong": {
+          "A": "Anxiety is one possible influence, but attributing the discrepancy to it before assessing the measurements repeats the patient’s experience of dismissal.",
+          "B": "Home hypertension can be asymptomatic. Ignoring the log leaves a potentially important discrepancy unresolved.",
+          "D": "Dosing from the highest unverified values risks overcorrecting before the measurement conditions are understood.",
+          "E": "Combining values from unassessed methods can hide a real pattern or a systematic measurement difference."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Disagreement between home and office blood pressure can be clinically relevant. A respectful review of the timing, technique, cuff fit, and device comparison can make the subsequent out-of-office assessment more informative.",
+          "page": 272,
+          "note": "AHA scientific statement on high-quality oscillometric blood pressure measurement and home technique: https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/. Patient-centered response is case-specific."
+        },
+        {
+          "part": "right",
+          "statement": "Acknowledging the readings encourages her participation. Observing her usual technique and comparing equipment are practical ways to investigate the discrepancy before changing treatment.",
+          "page": 272,
+          "note": "AHA scientific statement on high-quality oscillometric blood pressure measurement and home technique: https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/. Patient-centered response is case-specific."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Anxiety is one possible influence, but attributing the discrepancy to it before assessing the measurements repeats the patient’s experience of dismissal.",
+          "page": 272,
+          "note": "AHA scientific statement on high-quality oscillometric blood pressure measurement and home technique: https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/. Patient-centered response is case-specific."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Home hypertension can be asymptomatic. Ignoring the log leaves a potentially important discrepancy unresolved.",
+          "page": 272,
+          "note": "AHA scientific statement on high-quality oscillometric blood pressure measurement and home technique: https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/. Patient-centered response is case-specific."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Dosing from the highest unverified values risks overcorrecting before the measurement conditions are understood.",
+          "page": 272,
+          "note": "AHA scientific statement on high-quality oscillometric blood pressure measurement and home technique: https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/. Patient-centered response is case-specific."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Combining values from unassessed methods can hide a real pattern or a systematic measurement difference.",
+          "page": 272,
+          "note": "AHA scientific statement on high-quality oscillometric blood pressure measurement and home technique: https://pmc.ncbi.nlm.nih.gov/articles/PMC11409525/. Patient-centered response is case-specific."
+        }
+      ]
+    }
+  ]
 }

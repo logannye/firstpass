@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="218" viewBox="0 0 410 218" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="410" height="218" fill="#fff"/>
+<text x="227" y="19" text-anchor="middle" font-size="14" font-weight="bold">Premature atrial stimulation</text>
+<line x1="77" y1="40" x2="77" y2="171" stroke="#000" stroke-width="1.5"/>
+<line x1="77" y1="171" x2="374" y2="171" stroke="#000" stroke-width="1.5"/>
+<text x="13" y="104" text-anchor="middle" font-size="11" transform="rotate(-90 13 104)">Atrium to His (ms)</text>
+<line x1="73" y1="166.2" x2="77" y2="166.2" stroke="#000" stroke-width="1.5"/>
+<text x="66" y="169.2" text-anchor="end" font-size="9">80</text>
+<line x1="73" y1="127.4" x2="77" y2="127.4" stroke="#000" stroke-width="1.5"/>
+<text x="66" y="130.4" text-anchor="end" font-size="9">120</text>
+<line x1="73" y1="88.6" x2="77" y2="88.6" stroke="#000" stroke-width="1.5"/>
+<text x="66" y="91.6" text-anchor="end" font-size="9">160</text>
+<line x1="73" y1="49.8" x2="77" y2="49.8" stroke="#000" stroke-width="1.5"/>
+<text x="66" y="52.8" text-anchor="end" font-size="9">200</text>
+<line x1="77" y1="171" x2="77" y2="175" stroke="#000" stroke-width="1.5"/>
+<text x="77" y="187" text-anchor="middle" font-size="9">440</text>
+<line x1="138.5" y1="171" x2="138.5" y2="175" stroke="#000" stroke-width="1.5"/>
+<text x="138.5" y="187" text-anchor="middle" font-size="9">410</text>
+<line x1="200" y1="171" x2="200" y2="175" stroke="#000" stroke-width="1.5"/>
+<text x="200" y="187" text-anchor="middle" font-size="9">380</text>
+<line x1="261.5" y1="171" x2="261.5" y2="175" stroke="#000" stroke-width="1.5"/>
+<text x="261.5" y="187" text-anchor="middle" font-size="9">350</text>
+<line x1="323" y1="171" x2="323" y2="175" stroke="#000" stroke-width="1.5"/>
+<text x="323" y="187" text-anchor="middle" font-size="9">320</text>
+<line x1="364" y1="171" x2="364" y2="175" stroke="#000" stroke-width="1.5"/>
+<text x="364" y="187" text-anchor="middle" font-size="9">300</text>
+<path d="M77 156.5L138.5 154.5L200 150.6L261.5 144.8L282 140.9L302.5 73L323 69.2L364 61.4" fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/>
+<circle cx="77" cy="156.5" r="2.4" fill="#333" stroke="#000" stroke-width="1"/>
+<circle cx="138.5" cy="154.5" r="2.4" fill="#333" stroke="#000" stroke-width="1"/>
+<circle cx="200" cy="150.6" r="2.4" fill="#333" stroke="#000" stroke-width="1"/>
+<circle cx="261.5" cy="144.8" r="2.4" fill="#333" stroke="#000" stroke-width="1"/>
+<circle cx="282" cy="140.9" r="2.4" fill="#333" stroke="#000" stroke-width="1"/>
+<circle cx="302.5" cy="73" r="2.4" fill="#333" stroke="#000" stroke-width="1"/>
+<circle cx="323" cy="69.2" r="2.4" fill="#333" stroke="#000" stroke-width="1"/>
+<circle cx="364" cy="61.4" r="2.4" fill="#333" stroke="#000" stroke-width="1"/>
+<text x="226" y="205" text-anchor="middle" font-size="11">Atrial coupling interval (ms)</text>
+</svg>
