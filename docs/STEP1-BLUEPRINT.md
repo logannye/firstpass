@@ -204,7 +204,40 @@ database, which needs the migration
 `supabase/migrations/20261110000000_item_disciplines_and_option_headers.sql`
 applied first. `disciplines` is never sent to the browser.
 
-## 10. Bank expansion through q724
+## 10. Bank expansion through q764
+
+### q725–q764, November 17, 2026 (Pacific)
+
+The 40 new items span all 11 system categories. They add 26 foundational
+science questions, nine diagnostic questions, three communication questions and
+two on practice-based learning. The full bank falls inside all 26 system,
+competency and discipline ranges in the published tables. The tables were
+checked on November 17. [USMLE Step 1 exam content](https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications)
+
+Eight original exhibits require students to interpret a platelet response,
+splenic anatomy, a bone lesion, a rhythm strip, two blood gas curves, ovarian
+hormones, an enzyme distribution or trial confidence intervals. Six items use
+tabular answer choices. Four contain laboratory panels. Seven items have four
+options, 29 have five and four have six.
+
+Four writers checked concepts against the 724-item ledger. Editorial review
+replaced an antithrombin question with two defensible answers, and adjusted
+the batch to include more clinical microbiology. Automated readers solved
+questions written by others from stems, choices and exhibits, without keys
+or rationales. Their comments led to revisions including comparable hip
+examination findings, a rhythm strip with visible flutter waves between QRS
+complexes, and a positional vertigo item that distinguishes eye movements
+by direction. A separate reader then solved the complete batch and re-read
+the final edits. All 40 final answers matched their recorded keys.
+A 12-word overlap check on the new stems, choices and teaching paragraphs
+found no matches in the local First Aid 2026 text or in the three captured
+reference files used by `tools/check-verbatim.mjs`.
+
+Each question has a draft teaching point, a rationale for the key and a
+rationale for every other choice. Logan approved all 40 together on November 17.
+See `docs/APPROVED_EXPLANATIONS.md` for the review record.
+
+### Previous expansion through q724
 
 The third 40-question batch in the 604-to-724 plan is q685–q724. The development
 bank now contains 724 questions. Its 11 system rows, four competency rows and

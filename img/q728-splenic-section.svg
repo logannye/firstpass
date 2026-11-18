@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="511" height="281" viewBox="0 0 511 281" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="511" height="281" fill="#fff"/>
+<rect x="85" y="43" width="347" height="186" fill="#eee" stroke="#222" stroke-width="1.5"/>
+<ellipse cx="108" cy="63" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="153" cy="63" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="198" cy="63" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="243" cy="63" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="288" cy="63" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="333" cy="63" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="378" cy="63" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="115" cy="96" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="160" cy="96" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="205" cy="96" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="385" cy="96" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="108" cy="129" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="153" cy="129" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="378" cy="129" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="115" cy="162" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="160" cy="162" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="385" cy="162" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="108" cy="195" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="153" cy="195" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="198" cy="195" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="243" cy="195" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="333" cy="195" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="378" cy="195" rx="12" ry="3" fill="#fff" stroke="#888" stroke-width="1.5"/>
+<ellipse cx="280" cy="135" rx="98" ry="70" fill="#f7f7f7" stroke="#333" stroke-width="1.5"/>
+<ellipse cx="280" cy="135" rx="85" ry="57" fill="#a8a8a8" stroke="#555" stroke-width="1.5"/>
+<ellipse cx="247" cy="125" rx="40" ry="40" fill="#777" stroke="#333" stroke-width="1.5"/>
+<ellipse cx="243" cy="122" rx="23" ry="23" fill="#e4e4e4" stroke="#555" stroke-width="1.5"/>
+<ellipse cx="316" cy="141" rx="12" ry="12" fill="#777" stroke="#222" stroke-width="1.5"/>
+<ellipse cx="316" cy="141" rx="7" ry="7" fill="#fff" stroke="#444" stroke-width="1.5"/>
+<rect x="85" y="43" width="347" height="10" fill="#ccc" stroke="#222" stroke-width="1.5"/>
+<text x="50" y="72" text-anchor="end" font-size="15" font-weight="bold">D</text>
+<polyline points="55,68 74,68 130,77" fill="none" stroke="#111" stroke-width="1.25"/>
+<circle cx="130" cy="77" r="2.1" fill="#111" stroke="#000" stroke-width="0.4"/>
+<text x="457" y="72" text-anchor="start" font-size="15" font-weight="bold">B</text>
+<polyline points="452,68 438,68 329,81" fill="none" stroke="#111" stroke-width="1.25"/>
+<circle cx="329" cy="81" r="2.1" fill="#111" stroke="#000" stroke-width="0.4"/>
+<text x="50" y="136" text-anchor="end" font-size="15" font-weight="bold">C</text>
+<polyline points="55,132 125,132 242,124" fill="none" stroke="#111" stroke-width="1.25"/>
+<circle cx="242" cy="124" r="2.1" fill="#111" stroke="#000" stroke-width="0.4"/>
+<text x="457" y="174" text-anchor="start" font-size="15" font-weight="bold">A</text>
+<polyline points="452,170 435,170 330,159" fill="none" stroke="#111" stroke-width="1.25"/>
+<circle cx="330" cy="159" r="2.1" fill="#111" stroke="#000" stroke-width="0.4"/>
+<text x="457" y="38" text-anchor="start" font-size="15" font-weight="bold">E</text>
+<polyline points="452,34 436,34 402,47" fill="none" stroke="#111" stroke-width="1.25"/>
+<circle cx="402" cy="47" r="2.1" fill="#111" stroke="#000" stroke-width="0.4"/>
+<text x="328" y="266" text-anchor="middle" font-size="14">Central arteriole</text>
+<polyline points="328,251 328,212 316,141" fill="none" stroke="#111" stroke-width="1.25"/>
+<circle cx="316" cy="141" r="2" fill="#111" stroke="#000" stroke-width="0.4"/>
+</svg>
