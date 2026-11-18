@@ -18910,5 +18910,325 @@
   "diagnosis": "Responding to family distress about reduced appetite near death",
   "concept": "Support a capable dying patient’s preferences about intake while helping the family offer comfort without pressure",
   "asks": "best clinician response"
+ },
+ {
+  "id": "q2365",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte incorporation of dietary iron",
+  "concept": "Estimate absorbed dietary iron after correcting whole-blood recovery for the fraction incorporated into red cells",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2366",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte membrane measurement of long-chain omega-3 fatty acids",
+  "concept": "Identify material that reflects longer-term dietary marine fatty acid intake following an unplanned recent supplement",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2367",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Deletional hereditary persistence of fetal hemoglobin",
+  "concept": "Interpret broad cellular distribution of persistent HbF in a healthy parent with normal indices",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2368",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hepatosplenic candidiasis",
+  "concept": "Recognize hepatic and splenic lesions appearing with neutrophil recovery after leukemia induction",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2369",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Osmotic fragility of mixed red cell populations after transfusion",
+  "concept": "Use known reference lysis profiles to estimate normal donor contribution in a post-transfusion recipient with hereditary spherocytosis",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2370",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hypertrophic olivary degeneration",
+  "concept": "Recognize delayed enlargement of the inferior olive following ipsilateral pontine tegmental injury",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2371",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intermanual conflict from callosal injury",
+  "concept": "Localize competing goal-directed movements of the two hands following a midline infarct",
+  "asks": "localization"
+ },
+ {
+  "id": "q2372",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Central motor conduction time",
+  "concept": "Calculate an abnormal side-specific central motor latency after subtracting the peripheral contribution",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2373",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sequence effect in parkinsonian bradykinesia",
+  "concept": "Recognize progressively reduced excursion during repeated movements at preserved pacing and voluntary strength",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2374",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bell phenomenon during attempted eyelid closure",
+  "concept": "Distinguish upward ocular rotation accompanying attempted closure from a primary extraocular palsy in facial weakness",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2375",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Potassium retention during recovery of depleted cell mass",
+  "concept": "Reconcile normal serum potassium with a growing whole-body potassium pool when controlled balance and lean-tissue data are available",
+  "asks": "nutrition balance interpretation"
+ },
+ {
+  "id": "q2376",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Strength-duration behavior after loss of motor innervation",
+  "concept": "Use pulse duration at twice an individual muscle’s long-duration threshold to identify the profile most compatible with complete motor denervation",
+  "asks": "comparison of excitability measurements"
+ },
+ {
+  "id": "q2377",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pediatric lumbar spondylodiscitis",
+  "concept": "Diagnose infection involving the disc and opposing endplates in a child who refuses to sit or walk despite a painless hip examination",
+  "asks": "spinal localization"
+ },
+ {
+  "id": "q2378",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symptomatic os trigonum with posterior ankle impingement",
+  "concept": "Localize dance-related posterior ankle pain to an accessory posterior talar ossicle when pain provocation and MRI changes coincide",
+  "asks": "mechanical ankle diagnosis"
+ },
+ {
+  "id": "q2379",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systolic redistribution of right coronary flow in pulmonary hypertension",
+  "concept": "Compare right coronary flow in two phases and localize the selective change to greater extravascular compression by the pressure-loaded right ventricle",
+  "asks": "coronary perfusion mechanism"
+ },
+ {
+  "id": "q2380",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "High-pressure pulmonary regurgitation",
+  "concept": "Identify the incompetent valve from an early diastolic murmur whose location, inspiratory response and accompanying pulmonary pressure findings point to the right outflow tract",
+  "asks": "valvular diagnosis"
+ },
+ {
+  "id": "q2381",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary artery pulsatility index in right ventricular injury",
+  "concept": "Use pressure pulsatility relative to right atrial filling pressure to identify reduced right ventricular forward pressure generation after an inferior infarction",
+  "asks": "invasive pressure interpretation"
+ },
+ {
+  "id": "q2382",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of inspired humidity on exercise-induced bronchoconstriction",
+  "concept": "Isolate airway surface drying as a trigger from matched eucapnic ventilation with different inspired water content and delayed expiratory airflow loss",
+  "asks": "airway physiology"
+ },
+ {
+  "id": "q2383",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Basolateral exit of reabsorbed urate from the proximal tubule",
+  "concept": "Localize an urate transport defect to the blood-facing membrane using preserved uptake from the lumen and impaired exit after matched intracellular loading",
+  "asks": "polarized epithelial transport"
+ },
+ {
+  "id": "q2384",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute phosphate nephropathy following a phosphate load",
+  "concept": "Explain tubular calcium phosphate deposition after an oral bowel preparation by abrupt phosphate delivery in a volume-depleted patient",
+  "asks": "mechanism of renal injury"
+ },
+ {
+  "id": "q2385",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Position-dependent pulmonary aspiration",
+  "concept": "Identify the dependent bronchopulmonary segments at risk during aspiration in two different postures",
+  "asks": "predict segmental distribution"
+ },
+ {
+  "id": "q2386",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced bladder compliance during filling",
+  "concept": "Calculate bladder compliance from sustained detrusor pressure change across a measured filling interval",
+  "asks": "calculate a storage property"
+ },
+ {
+  "id": "q2387",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retroperitoneal hollow-viscus injury",
+  "concept": "Localize a fixed intestinal segment from a contrast leak in the right anterior pararenal space",
+  "asks": "identify injured segment"
+ },
+ {
+  "id": "q2388",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intestinal trehalase deficiency",
+  "concept": "Identify the bond joining the two glucose molecules in a poorly digested dietary sugar from mushroom-specific symptoms and substrate testing",
+  "asks": "identify the dietary carbohydrate linkage"
+ },
+ {
+  "id": "q2389",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Balantidiasis",
+  "concept": "Diagnose invasive colitis from the morphology of a large motile ciliated protozoan and compatible animal exposure",
+  "asks": "identify the causative organism"
+ },
+ {
+  "id": "q2390",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postpartum ovarian vein thrombosis",
+  "concept": "Localize a postpartum thrombosed vessel by its appearance and right retroperitoneal course from the adnexa toward the inferior vena cava",
+  "asks": "diagnose a postpartum complication"
+ },
+ {
+  "id": "q2391",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early fetal androgen production with pituitary gonadotropin deficiency",
+  "concept": "Identify the placental signal that sustains early testicular testosterone production despite absent fetal pituitary gonadotropin stimulation",
+  "asks": "identify an early developmental signal"
+ },
+ {
+  "id": "q2392",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calcium responsiveness during cinacalcet treatment",
+  "concept": "Read the calcium set point on the treated PTH curve and infer how the drug changes calcium sensing",
+  "asks": "interpret a dose-response relationship"
+ },
+ {
+  "id": "q2393",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cycle timing of levonorgestrel emergency contraception",
+  "concept": "Distinguish prevention of ovulation from a postovulatory mechanism using hormone-timed observations of pregnancies",
+  "asks": "identify the timing-sensitive effect"
+ },
+ {
+  "id": "q2394",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mismatch repair protein pairing in endometrial cancer",
+  "concept": "Explain combined MLH1 and PMS2 loss with selective MLH1 promoter methylation by destabilization of a heterodimeric protein partner",
+  "asks": "explain a paired immunohistochemical loss"
+ },
+ {
+  "id": "q2395",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Insulin-stimulated glucose disposal in a steady-state clamp",
+  "concept": "Identify higher insulin-stimulated glucose disposal from the amount of infused glucose needed to maintain the same measured plasma glucose and insulin concentrations",
+  "asks": "interpretation of metabolic measurements"
+ },
+ {
+  "id": "q2396",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intestinal digoxin efflux after transporter induction",
+  "concept": "Localize a route-specific change in digoxin exposure using oral and intravenous measurements and the basic direction of brush border P-glycoprotein transport",
+  "asks": "intestinal pharmacokinetics"
+ },
+ {
+  "id": "q2397",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pseudoxanthoma elasticum",
+  "concept": "Identify systemic mineralization of elastic tissue linking characteristic flexural skin changes, angioid streaks and early peripheral vascular symptoms",
+  "asks": "multisystem diagnosis"
+ },
+ {
+  "id": "q2398",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net phosphate cost of the Cori cycle",
+  "concept": "Combine ATP from anaerobic glycolysis of free glucose with hepatic ATP and GTP use in regenerating that glucose from circulating lactate",
+  "asks": "energy accounting across organs"
+ },
+ {
+  "id": "q2399",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intracellular diacylglycerol hydrolysis during adipose lipolysis",
+  "concept": "Localize impaired mobilization of stored lipid from normal removal of the first fatty acid and accumulation of the intermediate with two acyl chains",
+  "asks": "metabolic intermediate localization"
+ },
+ {
+  "id": "q2400",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Negative control exposure for confounding in observational data",
+  "concept": "Interpret an association with a causally irrelevant exposure chosen to share determinants of receipt of the main exposure",
+  "asks": "interpretation of a bias check"
+ },
+ {
+  "id": "q2401",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Joint likelihood ratio of correlated positive diagnostic tests",
+  "concept": "Use observed paired test outcomes in both reference groups to avoid treating shared false positives as independent evidence",
+  "asks": "interpretation of paired diagnostic tests"
+ },
+ {
+  "id": "q2402",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Revoking permission for future disclosures to a designated recipient",
+  "concept": "Explain the prospective effect of withdrawing a standing written release and distinguish it from undoing a prior authorized disclosure",
+  "asks": "patient communication"
+ },
+ {
+  "id": "q2403",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing shellfish allergy before iodinated contrast",
+  "concept": "Address concern about cross-reactivity by distinguishing seafood proteins from contrast exposure, obtaining prior contrast history and acknowledging residual risk",
+  "asks": "preprocedure communication"
+ },
+ {
+  "id": "q2404",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Counseling a couple with positive carrier screens in different genes",
+  "concept": "Explain partnership-specific recessive risk by matching conditions rather than counting two positive panel reports, and discuss what each negative result can miss",
+  "asks": "preconception counseling"
  }
 ]
