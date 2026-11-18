@@ -1,4 +1,4 @@
-// A 1444-item BANK whose content mix matches the published USMLE Step 1 test
+// A 1484-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -6,29 +6,29 @@
 // ---------------------------------------------------------------------------
 // The percentage ranges live in reference/step1-specifications.json, recorded
 // from usmle.org on 2026-08-18 with the source URLs. System counts use the
-// largest-remainder allocation over the published range midpoints. At 1444
+// largest-remainder allocation over the published range midpoints. At 1484
 // items, paired system seats set the Communication and Practice-based
 // Learning counts. Medical Knowledge and Diagnosis divide the remaining
 // seats according to their published midpoints.
 //
 //   System                                                    n       %  range
-//   Human Development                                        28   1.94%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   157  10.87%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       171  11.84%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              142   9.83%  8-12
-//   Cardiovascular System                                    128   8.86%  7-11
-//   Respiratory & Renal/Urinary Systems                      185  12.81%  11-15
-//   Gastrointestinal System                                  114   7.89%  6-10
-//   Reproductive & Endocrine Systems                         199  13.78%  12-16
-//   Multisystem Processes & Disorders                        142   9.83%  8-12
-//   Biostatistics & Epidemiology/Population Health           71   4.92%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  107   7.41%  6-9
+//   Human Development                                        29   1.95%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   161  10.85%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       175  11.79%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              146   9.84%  8-12
+//   Cardiovascular System                                    132   8.89%  7-11
+//   Respiratory & Renal/Urinary Systems                      190  12.80%  11-15
+//   Gastrointestinal System                                  117   7.88%  6-10
+//   Reproductive & Endocrine Systems                         205  13.81%  12-16
+//   Multisystem Processes & Disorders                        146   9.84%  8-12
+//   Biostatistics & Epidemiology/Population Health           73   4.92%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  110   7.41%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 940  65.10%  60-70
-//   Patient Care: Diagnosis                                   326  22.58%  20-25
-//   Communication and Interpersonal Skills                     107   7.41%  6-9
-//   Practice-based Learning & Improvement                      71   4.92%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 966  65.09%  60-70
+//   Patient Care: Diagnosis                                   335  22.57%  20-25
+//   Communication and Interpersonal Skills                     110   7.41%  6-9
+//   Practice-based Learning & Improvement                      73   4.92%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -22106,5 +22106,606 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "“You need to show that you can change the appliance today so we can keep the discharge date.”" }
     ],
     answer: "C"
+  },
+  {
+    id: "q1445",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 9-month-old infant had prolonged difficulty feeding and gained little weight over several months. Length tracked along the previous growth curve. After treatment of the feeding problem, the infant is tolerating maintenance intake, has no edema, and is ready for a supervised catch-up feeding plan. Current weight is 6.0 kg. The reference weight appropriate for the measured length is 7.8 kg. The team sets a daily energy target of 100 kcal for each kilogram of reference weight. At the current weight, what daily intake per kilogram of actual weight would meet that target?",
+    options: [
+      { label: "A", text: "77 kcal/kg" },
+      { label: "B", text: "100 kcal/kg" },
+      { label: "C", text: "130 kcal/kg" },
+      { label: "D", text: "180 kcal/kg" },
+      { label: "E", text: "780 kcal/kg" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q1446",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "histology-cell-biology"],
+    stem: "Two prominent leukocytes in a peripheral blood specimen are shown in the photograph. Investigators isolate additional cells with this appearance from another aliquot. They compare the content of the cells' granules before and after a brief rise in intracellular calcium. One substance is already abundant in the granule fraction before stimulation and then appears rapidly in the surrounding fluid. Which substance is most characteristic of the granules that discharged from the pictured cells?",
+    options: [
+      { label: "A", text: "Eosinophil major basic protein" },
+      { label: "B", text: "Granzyme B" },
+      { label: "C", text: "Histamine" },
+      { label: "D", text: "Leukotriene C4" },
+      { label: "E", text: "Myeloperoxidase" }
+    ],
+    answer: "C",
+    media: { src: "img/q1446-peripheral-field.jpg", alt: "Two leukocytes among erythrocytes contain numerous coarse dark purple granules that partly overlie the nuclei." }
+  },
+  {
+    id: "q1447",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology", "pharmacology"],
+    stem: "A 36-year-old woman with paroxysmal nocturnal hemoglobinuria begins treatment with a monoclonal antibody that prevents cleavage of C5. Episodes of dark urine stop, and plasma free hemoglobin falls to nearly normal. Three months later she still has anemia, increased reticulocytes, mild indirect hyperbilirubinemia, and a palpable spleen. There is no overt bleeding, no fragmentation on the blood film, and no recent transfusion. The laboratory compares the current hemolysis profile with measurements from the month before treatment, when both plasma free hemoglobin and lactate dehydrogenase were markedly elevated. Her direct antiglobulin test is positive for C3 fragments and negative for IgG. A functional assay confirms complete blockade of terminal complement activity throughout the dosing interval. Iron stores are sufficient and the marrow shows erythroid hyperplasia. Which process most likely contributes to her persistent anemia?",
+    options: [
+      { label: "A", text: "Antibody-dependent lysis by natural killer cells" },
+      { label: "B", text: "Inadequate erythroid production from marrow failure" },
+      { label: "C", text: "Intravascular lysis from renewed C5b-9 assembly" },
+      { label: "D", text: "Macrophage clearance of erythrocytes bearing upstream C3 fragments" },
+      { label: "E", text: "Mechanical fragmentation at a stenotic heart valve" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1448",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "immunology", "pathology"],
+    stem: "A 42-year-old man with treated HIV infection has several episodes of fever, drenching sweats, and swelling of cervical and inguinal nodes over five months. Symptoms recede between episodes. During the latest flare he develops ankle edema and splenomegaly. His HIV RNA remains suppressed. Testing shows anemia, hypoalbuminemia, and a markedly elevated C-reactive protein. Imaging shows enlarged nodes above and below the diaphragm and small bilateral pleural effusions, without a dominant mass. He previously completed treatment for an unrelated skin lesion, but examination now shows no active cutaneous vascular lesions. Two prior febrile episodes also produced transient hypoalbuminemia and ankle edema that improved between episodes. Fluid cytology shows no malignant cells. An excised node has regressed germinal centers, increased interfollicular vascularity and plasma cells, and clusters of plasmablasts in mantle zones that stain for human herpesvirus 8. There are no confluent sheets of tumor cells. Which diagnosis best explains the nodal and systemic findings?",
+    options: [
+      { label: "A", text: "Burkitt lymphoma" },
+      { label: "B", text: "HHV-8-associated multicentric Castleman disease" },
+      { label: "C", text: "Kaposi sarcoma" },
+      { label: "D", text: "Primary effusion lymphoma" },
+      { label: "E", text: "Unicentric Castleman disease" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1449",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 60-year-old woman has persistent focal pain in a lower rib after a minor fall. Radiography shows an expansile lucent lesion, and biopsy demonstrates sheets of plasma cells expressing a single light-chain type. The team examines whether this represents a localized or a disseminated process. Whole-body PET/CT and spine MRI identify no additional focal lesions. A marrow sample from the iliac crest contains 3% plasma cells with a polytypic light-chain distribution and no detectable clonal population. A small serum monoclonal component is present, but the involved-to-uninvolved free light-chain ratio is 2.4. Hemoglobin, creatinine, and calcium are normal. Comparison with earlier records shows no unexplained anemia or renal decline. She reports no other sites of pain, weight loss, recurrent infections, or symptoms of hyperviscosity. Which diagnosis best fits the completed evaluation?",
+    options: [
+      { label: "A", text: "Monoclonal gammopathy of undetermined significance" },
+      { label: "B", text: "Multiple myeloma" },
+      { label: "C", text: "Smoldering multiple myeloma" },
+      { label: "D", text: "Solitary bone plasmacytoma" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1450",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A patient with profound metabolic encephalopathy is unresponsive to voice. The tympanic membranes are intact, the pupils react, and testing is not confounded by a vestibular disorder, sedative, or paralytic. A clinician performs an oculovestibular assessment with the head positioned to assess the horizontal canals. Cold stimulation is applied to the right ear. The brainstem vestibulo-ocular pathways are intact, but the fast corrective component seen in an awake person is absent. Which eye movement is expected?",
+    options: [
+      { label: "A", text: "Conjugate slow deviation toward the left ear" },
+      { label: "B", text: "Conjugate slow deviation toward the right ear" },
+      { label: "C", text: "Divergence with abduction of both eyes" },
+      { label: "D", text: "Vertical upward deviation of both eyes" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1451",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "Seven months after a severe left peripheral facial palsy, a man recovers most facial movement. He now notices that tears stream from the left eye whenever he starts chewing a meal, including bland foods that produce no irritation. His eye is comfortable between meals, the eyelids close fully, and dye drains normally through the nasolacrimal duct. Saliva production from the left submandibular region was reduced during the initial illness. Which process most likely caused the new tearing?",
+    options: [
+      { label: "A", text: "Aberrant regrowth of secretomotor axons toward the lacrimal gland" },
+      { label: "B", text: "Failure of nasolacrimal drainage from duct scarring" },
+      { label: "C", text: "Inadequate eyelid closure with corneal exposure" },
+      { label: "D", text: "Loss of autonomic outflow to the lacrimal gland" },
+      { label: "E", text: "Trigeminal irritation from contact with pungent food" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1452",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 56-year-old woman seeks help after her building manager says a plumber cannot reach her kitchen sink. Newspapers, empty jars, and duplicate appliances fill the kitchen and half the hallway. She remembers purchasing or keeping the objects and can explain what each might be used for. She becomes intensely distressed when her sister offers to discard even broken items, saying that she might need them someday or lose information they contain. She has felt this way for years, including during periods of good mood and steady employment. She does not believe that anyone has hidden messages in the objects and does not describe a repetitive checking or counting ritual. She recognizes the clutter as a problem and now cooks at her sister's home. Which diagnosis best explains her difficulty?",
+    options: [
+      { label: "A", text: "Delusional disorder" },
+      { label: "B", text: "Hoarding disorder" },
+      { label: "C", text: "Major depressive disorder" },
+      { label: "D", text: "Obsessive-compulsive disorder" },
+      { label: "E", text: "Obsessive-compulsive personality disorder" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1453",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 28-year-old woman experiences sudden rising abdominal discomfort followed by a feeling that her surroundings are strangely familiar. Her partner then sees her stop responding and repeatedly rub her fingers together. After about a minute she begins answering again but cannot recall the episode. During an inpatient recording she signals the familiar sensation; the figure shows simultaneously recorded channels from the frontal and temporal regions on each side. The earliest sustained evolving rhythm is followed by recruitment of the other channels. In which region does the recorded seizure most likely begin?",
+    options: [
+      { label: "A", text: "Left frontal region" },
+      { label: "B", text: "Left temporal region" },
+      { label: "C", text: "Right frontal region" },
+      { label: "D", text: "Right temporal region" }
+    ],
+    answer: "B",
+    media: { src: "img/q1453-event-recording.svg", alt: "Four simultaneous traces are labeled left frontal, left temporal, right frontal, and right temporal. The left temporal trace changes first, followed later by the others." }
+  },
+  {
+    id: "q1454",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "Healthy adults participate in a controlled feeding study during a period of stable training. One group receives beta-alanine, while a comparison group receives a taste-matched placebo. At follow-up the two groups have similar muscle glycogen and resting phosphocreatine concentrations. In the supplemented group, a dipeptide has increased in skeletal muscle and the tissue buffers an added acid load more effectively. Hydrolysis of this specific dipeptide yields beta-alanine and unmodified L-histidine. Which compound most directly accounts for this change?",
+    options: [
+      { label: "A", text: "Anserine" },
+      { label: "B", text: "Carnosine" },
+      { label: "C", text: "Creatine phosphate" },
+      { label: "D", text: "Glutathione" },
+      { label: "E", text: "Myoglobin" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1455",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 26-year-old man seeks care because his feet develop a strong odor over the course of his work shift. He works long days in waterproof boots, changes his socks after work, and has noticed that the soles of both feet turn white and spongy when wet. On examination the heels, balls of the feet, and pads of the great toes contain numerous shallow round depressions that merge in places. The intervening arch is relatively spared. There is no thick scale between the toes, no black dots in the lesions, and no pain when the examiner squeezes the affected skin from the sides. A scraping from the edge of a lesion shows no fungal hyphae. He has no fever or puncture wound, and pedal pulses and sensation are normal. Which diagnosis best explains the odor and surface changes?",
+    options: [
+      { label: "A", text: "Dyshidrotic eczema" },
+      { label: "B", text: "Pitted keratolysis" },
+      { label: "C", text: "Plantar verrucae" },
+      { label: "D", text: "Tinea pedis" },
+      { label: "E", text: "Traumatic calluses" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1456",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "In a controlled feeding study, volunteers first receive adequate dietary phylloquinone and then a menu with markedly less phylloquinone. Energy, protein, calcium, and vitamin D are held constant. Osteoblast synthesis of osteocalcin continues, but a larger fraction of newly circulating osteocalcin lacks an additional carboxyl group on several glutamate residues. The investigators compare the incompletely modified protein with an equal amount of fully modified protein. Which interaction should be weaker in the incompletely modified fraction?",
+    options: [
+      { label: "A", text: "Binding of osteocalcin to calcium in hydroxyapatite" },
+      { label: "B", text: "Binding of parathyroid hormone to its osteoblast receptor" },
+      { label: "C", text: "Cross-linking of neighboring collagen fibrils by lysyl oxidase" },
+      { label: "D", text: "Hydroxylation of procollagen proline in the endoplasmic reticulum" },
+      { label: "E", text: "Recognition of calcitriol by its nuclear receptor" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1457",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 44-year-old cabinetmaker notices that the fingers of his right hand catch on his pocket when he reaches for tools. He can make a fist and manipulate small screws, but he has difficulty lifting the fingers off a table with the palm down. He has had aching near the outer elbow after repetitive forearm rotation. Examination shows weak metacarpophalangeal extension of the fingers and weak thumb extension. Wrist extension is possible, but the wrist deviates toward the thumb when he extends it against resistance. Elbow extension and flexion are strong, and the triceps and brachioradialis reflexes are symmetric. Light touch and pinprick are normal, including the skin between the dorsal thumb and index finger. Neck movement does not reproduce the deficit. Which lesion best explains this pattern?",
+    options: [
+      { label: "A", text: "C7 radiculopathy" },
+      { label: "B", text: "Median nerve injury at the wrist" },
+      { label: "C", text: "Posterior interosseous nerve lesion" },
+      { label: "D", text: "Radial nerve injury in the axilla" },
+      { label: "E", text: "Superficial radial nerve lesion" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q1458",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 62-year-old man undergoes repair of a severely regurgitant mitral valve. Before the operation, angiography showed unobstructed arteries and a left-dominant coronary circulation. Immediately after the annuloplasty ring is secured, transesophageal echocardiography shows new hypokinesis of the inferolateral left ventricular wall. The anterior wall still contracts normally, and there is no residual regurgitation or obstruction at the mitral orifice. A previously patent epicardial artery now appears narrowed immediately adjacent to the posterior portion of the mitral annulus. Which artery is most likely affected?",
+    options: [
+      { label: "A", text: "Left anterior descending artery" },
+      { label: "B", text: "Left circumflex artery" },
+      { label: "C", text: "Right coronary artery" },
+      { label: "D", text: "Right marginal artery" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1459",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "microbiology"],
+    stem: "During a study of circulating metabolites derived from food, volunteers consume a meal containing a small amount of isotopically labeled L-carnitine. The test is repeated after a course of antibiotics has markedly reduced intestinal bacterial activity. The figure shows labeled products appearing in plasma after the same meal in each condition. Absorption of labeled carnitine itself and renal function remain similar. In a separate assay using liver cells from the same participants, conversion of supplied trimethylamine to trimethylamine N-oxide is preserved. Which step most directly accounts for the change following antibiotics?",
+    options: [
+      { label: "A", text: "Bacterial formation of trimethylamine from dietary carnitine" },
+      { label: "B", text: "Hepatic oxidation of trimethylamine to its N-oxide" },
+      { label: "C", text: "Intestinal absorption of intact carnitine" },
+      { label: "D", text: "Renal filtration of trimethylamine N-oxide" },
+      { label: "E", text: "Skeletal muscle uptake of carnitine for fatty acid transport" }
+    ],
+    answer: "A",
+    media: { src: "img/q1459-meal-response.svg", alt: "Labeled trimethylamine and labeled N-oxide appear after the meal before antibiotics. Their relative appearances are much lower after antibiotics; each initial value is normalized to 100%." }
+  },
+  {
+    id: "q1460",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 35-year-old woman reports an occasional sensation of a skipped heartbeat when sitting quietly. She has no syncope or exertional symptoms. Her resting examination and echocardiogram are normal. An ambulatory recording obtained during the symptom is shown in the figure. Most beats have the same PR interval and a narrow QRS complex. The deflection following the third QRS differs from the corresponding deflection after the first two complexes. Which diagnosis best explains the subsequent pause?",
+    options: [
+      { label: "A", text: "Blocked premature atrial contraction" },
+      { label: "B", text: "Complete atrioventricular block" },
+      { label: "C", text: "Premature ventricular contraction" },
+      { label: "D", text: "Second-degree atrioventricular block with fixed sinus timing" },
+      { label: "E", text: "Sinus arrest" }
+    ],
+    answer: "A",
+    media: { src: "img/q1460-ambulatory-segment.svg", alt: "A regular series of narrow complexes is interrupted after the third beat. Its T wave has a superimposed sharp deflection, followed by a longer interval before the next narrow complex." }
+  },
+  {
+    id: "q1461",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "In a model of a compliant arterial segment, fluid already fills the tubing between two transducers 0.60 m apart. At the entrance a pump produces a brief systolic pressure upstroke and a small amount of inert dye enters the moving fluid. The distal transducer records the leading pressure upstroke 0.10 second after the proximal transducer. A fast optical detector at the same distal site first detects the dye much later. The optical detector also demonstrates ordinary downstream passage of a previously injected marker, excluding failure of the dye to travel with the stream. Connections are sealed, and the delay of each detector has been checked independently. Which interpretation best explains the two arrival times?",
+    options: [
+      { label: "A", text: "A pressure wave travels through the fluid–wall system faster than tagged fluid travels downstream" },
+      { label: "B", text: "Dye and pressure must reach the distal site together in incompressible fluid" },
+      { label: "C", text: "Dye first moves backward throughout systole while the pressure signal travels forward" },
+      { label: "D", text: "The 6-m/s estimate measures mean axial velocity of all fluid in the segment" },
+      { label: "E", text: "The distal transducer detects only displacement of the dye front" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1462",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A patient with advanced liver disease is admitted with a new metabolic acidosis. The chemistry panel and blood gas are obtained at the same time. Lactate is elevated, but the uncorrected anion gap appears only slightly above the laboratory's usual range. The laboratory estimates that each 1-g/dL decrease in albumin below 4.0 g/dL lowers the measured gap by 2.5 mEq/L. Its gap calculation excludes potassium. The results are shown below.\n\nSodium: 136 mEq/L\nChloride: 105 mEq/L\nBicarbonate: 18 mEq/L\nAlbumin: 1.2 g/dL\n\nWhat is the albumin-corrected anion gap, in mEq/L?",
+    options: [
+      { label: "A", text: "6" },
+      { label: "B", text: "10" },
+      { label: "C", text: "13" },
+      { label: "D", text: "16" },
+      { label: "E", text: "20" },
+      { label: "F", text: "23" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q1463",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A patient with severe airflow obstruction receives controlled ventilation during an operation. There is no spontaneous respiratory effort. When the respiratory rate is increased with tidal volume and applied positive end-expiratory pressure unchanged, expiratory flow on the ventilator display continues until the next inspiration begins. The airway pressure during an end-expiratory occlusion equilibrates at 12 cm H₂O, although applied PEEP is 5 cm H₂O. A suction catheter passes freely, the tubing is intact, and no inspiratory gas leak is detected. The clinician repeats the maneuver after extending the expiratory time at the same tidal volume and applied PEEP. Flow now nearly returns to zero before the next breath, and the occlusion pressure approaches 6 cm H₂O. Which process best accounts for the difference between applied and occlusion pressures at the higher rate?",
+    options: [
+      { label: "A", text: "Dynamic trapping of gas in slowly emptying lung units" },
+      { label: "B", text: "Increased airway pressure from active expiratory muscle contraction" },
+      { label: "C", text: "Loss of alveolar gas through a large circuit leak" },
+      { label: "D", text: "Reduced elastic recoil caused by opening the occlusion valve" },
+      { label: "E", text: "Spontaneous inspiratory effort during the expiratory hold" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1464",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A physician asks a febrile patient to whisper a short sequence of numbers while auscultating symmetric positions on the posterior chest. The syllables are faint and indistinct over the left lower chest but unexpectedly clear over the right. Percussion is dull in the same right-sided region, where fine crackles are present. Imaging shows contiguous airspace opacity extending to the chest wall, with air still visible within the supplying bronchus. The contralateral lung has normal markings. When the patient repeats the maneuver after resting, the same difference persists despite equal speaking effort on both sides. There is no pleural fluid. Which change best explains the difference in the whispered sounds?",
+    options: [
+      { label: "A", text: "Greater attenuation of speech vibrations within consolidated tissue" },
+      { label: "B", text: "Improved transmission of airway sound through less aerated lung" },
+      { label: "C", text: "Interruption of sound by an obstructed supplying bronchus" },
+      { label: "D", text: "Reflection of sound by an intervening pleural air layer" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1465",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 4-month-old infant is referred after a second episode of right-sided pneumonia. Since birth the parents have noticed a sudden cough during some bottle feeds, particularly with thin liquid. Weight gain has been slower than expected. Changing the nipple and pacing the feeds have not eliminated the problem. The infant is comfortable between feeds but occasionally develops a tympanitic abdomen during vigorous crying. The symptoms persist when the infant is fed upright by an experienced nurse, and the same pattern occurs with expressed breast milk and formula. No cough is present before feeds. There is no persistent drooling, bilious vomiting, or stridor. A feeding tube passes freely into the stomach. The palate is intact, and an observed swallow shows coordinated initiation without material entering the larynx during the pharyngeal phase. Symptoms begin just after that phase. Which congenital abnormality most likely accounts for the recurrent respiratory and abdominal findings?",
+    options: [
+      { label: "A", text: "Complete esophageal atresia without fistula" },
+      { label: "B", text: "Distal esophageal fistula with proximal esophageal atresia" },
+      { label: "C", text: "Isolated tracheoesophageal fistula" },
+      { label: "D", text: "Laryngomalacia" },
+      { label: "E", text: "Pyloric stenosis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q1466",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "A kidney preparation is perfused first at 95 mm Hg and then at 125 mm Hg. Renal hormone concentrations, plasma sodium, and measured GFR are unchanged. No diuretic is added. When the higher pressure is maintained, urinary sodium excretion rises from 0.10 to 0.35 mmol/min. The filtered sodium load is 15 mmol/min at both pressures. Which change accounts for the increased sodium output?",
+    options: [
+      { label: "A", text: "Decreased fractional tubular sodium reabsorption" },
+      { label: "B", text: "Decreased sodium filtered per minute" },
+      { label: "C", text: "Increased absolute tubular sodium reabsorption" },
+      { label: "D", text: "Increased glomerular filtration of protein-bound sodium" },
+      { label: "E", text: "Increased plasma sodium concentration" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1467",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A man has had his entire stomach removed. The terminal ileum is intact. He can absorb almost none of the small amount of free cobalamin given in a physiologic-dose tracer test without intrinsic factor. While receiving a much larger oral dose of crystalline cobalamin, however, his cobalamin concentration and methylmalonic acid return to normal. He has not received injections, and testing shows no endogenous intrinsic factor. Which mechanism best accounts for the response to the large oral dose?",
+    options: [
+      { label: "A", text: "Accelerated binding to newly secreted gastric intrinsic factor" },
+      { label: "B", text: "Enhanced gastric acid release of protein-bound vitamin" },
+      { label: "C", text: "Passive absorption of a small fraction of the administered dose" },
+      { label: "D", text: "Replacement of intrinsic factor by pancreatic proteases" },
+      { label: "E", text: "Restoration of cobalamin synthesis by human enterocytes" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q1468",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 49-year-old woman develops a dull ache beneath her right ribs and early satiety. She grew up in a sheep-raising region and moved away 17 years ago. Her family kept several herding dogs. She has not recently had diarrhea, fever, rigors, weight loss, or a biliary procedure. Examination shows a smooth, mildly enlarged liver. WBC count is normal and serum bilirubin is not elevated. Ultrasound shows one large round hepatic cyst with several smaller separate fluid-filled compartments along its inner wall. Some internal membranes appear detached from the wall. There is no solid enhancing mural nodule, gas, or surrounding hepatic inflammation. Liver tests had been normal during a recent preventive visit, and the radiologist sees no communication between the compartments and the biliary tree. An older scan documents slow enlargement over five years. Which diagnosis best explains these findings?",
+    options: [
+      { label: "A", text: "Amebic liver abscess" },
+      { label: "B", text: "Cystic echinococcosis" },
+      { label: "C", text: "Hepatic cavernous hemangioma" },
+      { label: "D", text: "Pyogenic liver abscess" },
+      { label: "E", text: "Simple hepatic cyst" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1469",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A patient develops early satiety after surgery near the distal esophagus. Endoscopy shows a patent lumen and no obstruction of the gastric outlet. An intragastric balloon is placed in the proximal stomach and maintained at constant pressure. The figure shows its volume before and after a small standardized meal, compared with a control. The balloon remains in the same position throughout. What is the approximate increase from baseline to peak in the patient, and which change in the patient’s response does that increase suggest?",
+    optionHeaders: ["Patient volume increase", "Patient response relative to control"],
+    options: [
+      { label: "A", text: "30 mL, Impaired postmeal relaxation", cells: ["30 mL", "Impaired postmeal relaxation"] },
+      { label: "B", text: "30 mL, Enhanced postmeal relaxation", cells: ["30 mL", "Enhanced postmeal relaxation"] },
+      { label: "C", text: "160 mL, Impaired postmeal relaxation", cells: ["160 mL", "Impaired postmeal relaxation"] },
+      { label: "D", text: "160 mL, Enhanced postmeal relaxation", cells: ["160 mL", "Enhanced postmeal relaxation"] }
+    ],
+    answer: "A",
+    media: { src: "img/q1469-meal-tracing.svg", alt: "At constant pressure the two traces start near 150 mL. After food the control trace peaks near 310 mL, while the patient trace reaches approximately 180 mL." }
+  },
+  {
+    id: "q1470",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "physiology", "genetics"],
+    stem: "A child with a 46,XY karyotype has undervirilized external genitalia and inguinal testes. Imaging shows no uterus. Adrenal function and blood pressure are normal. Serum anti-Müllerian hormone is in the range expected for functioning testicular tissue. Baseline testosterone alone is difficult to interpret at the child’s age, so the endocrine team assesses paired steroid concentrations after stimulation. Following hCG administration, the serum testosterone concentration changes little. The androstenedione concentration increases more than eightfold and exceeds the expected stimulated range. Deficient activity of which enzyme best explains these findings?",
+    options: [
+      { label: "A", text: "Aromatase" },
+      { label: "B", text: "Cholesterol side-chain cleavage enzyme" },
+      { label: "C", text: "Hydroxysteroid dehydrogenase, 3β type 2" },
+      { label: "D", text: "Steroid 5α-reductase type 2" },
+      { label: "E", text: "Testicular 17β-hydroxysteroid dehydrogenase type 3" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q1471",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology", "biochemistry"],
+    stem: "A 17-year-old girl has lived for years in a community that uses locally harvested noniodized salt and consumes little seafood or dairy. She has a smooth diffuse goiter but no ophthalmopathy or thyroid tenderness. Repeated population urine surveys show low iodine intake in this community. Her TSH is mildly increased, free T4 is low, and the circulating T3 concentration is relatively preserved. Her mother and two neighbors have similarly enlarged thyroid glands. The patient has not used thyroid hormone or iodine-containing medication. Ultrasound shows symmetric gland enlargement without a dominant nodule. Tests for thyroid receptor antibodies are negative. After iodine intake improves, the laboratory pattern gradually resolves. Which adaptation most directly helps preserve thyroid hormone activity when iodine availability is limited?",
+    options: [
+      { label: "A", text: "A shift toward T3 formation relative to T4 formation" },
+      { label: "B", text: "A shift toward T4 formation relative to T3 formation" },
+      { label: "C", text: "Abolition of pituitary TSH secretion" },
+      { label: "D", text: "Decreased transport of iodide into thyroid follicular cells" },
+      { label: "E", text: "Production of uniodinated thyroglobulin as an active thyroid hormone" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1472",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "immunology"],
+    stem: "After a difficult delivery, a maternal peripheral smear is treated to elute adult hemoglobin. Cells retaining fetal hemoglobin stain strongly. Reference testing excludes a maternal condition with increased fetal-hemoglobin-containing cells. Forty of 5,000 counted red cells stain strongly. For this simplified estimate, use a total circulating mixed blood volume of 5.0 L and assume fetal and maternal whole blood contain the same number of red cells per milliliter. What volume of fetal whole blood is present in the maternal circulation?",
+    options: [
+      { label: "A", text: "4 mL" },
+      { label: "B", text: "20 mL" },
+      { label: "C", text: "40 mL" },
+      { label: "D", text: "80 mL" },
+      { label: "E", text: "400 mL" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q1473",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "An investigational weak base can cross a membrane separating plasma from human milk only in its uncharged form. A laboratory study holds plasma at pH 7.4 and milk at pH 7.0. Protein and lipid binding are negligible, active transport is absent, and the system reaches equilibrium. The uncharged concentrations are then equal on both sides. Which pair correctly describes the fraction protonated and the total drug concentration in milk relative to plasma?",
+    optionHeaders: ["Fraction protonated in milk", "Total concentration in milk"],
+    options: [
+      { label: "A", text: "Higher, Higher", cells: ["Higher", "Higher"] },
+      { label: "B", text: "Higher, Lower", cells: ["Higher", "Lower"] },
+      { label: "C", text: "Lower, Higher", cells: ["Lower", "Higher"] },
+      { label: "D", text: "Lower, Lower", cells: ["Lower", "Lower"] }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1474",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "histology-cell-biology"],
+    stem: "A healthy patient has an alkaline phosphatase concentration nearly three times the nonpregnant upper limit at 36 weeks of gestation. She has no pruritus, jaundice, localized bone pain, hypertension, or abdominal tenderness. Gamma-glutamyltransferase, aminotransferases, bilirubin, calcium, and phosphate are within reference ranges. Ultrasonography shows no biliary dilation. Isoenzyme testing demonstrates that the excess activity is heat stable. An earlier value obtained before pregnancy was normal. The elevation resolves over the weeks following delivery. Which tissue most likely produced the excess enzyme?",
+    options: [
+      { label: "A", text: "Biliary epithelium" },
+      { label: "B", text: "Osteoblasts" },
+      { label: "C", text: "Pancreatic acinar cells" },
+      { label: "D", text: "Placental trophoblast" },
+      { label: "E", text: "Skeletal muscle fibers" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1475",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "pharmacology"],
+    stem: "In 1987, a 22-year-old woman is evaluated for intermittent vaginal bleeding unrelated to menstruation. Examination reveals a friable upper vaginal wall lesion separate from the cervix. Cytology from the cervix is normal. Biopsy of the vaginal lesion shows a tubulocystic adenocarcinoma containing clear cells and cells with nuclei protruding into glandular lumina. Her mother recalls receiving a medication during this pregnancy because of a prior pregnancy loss. Which prenatal exposure most strongly raises the risk of this tumor?",
+    options: [
+      { label: "A", text: "Diethylstilbestrol" },
+      { label: "B", text: "Isotretinoin" },
+      { label: "C", text: "Phenytoin" },
+      { label: "D", text: "Thalidomide" },
+      { label: "E", text: "Warfarin" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1476",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "histology-cell-biology"],
+    stem: "A patient with depleted iron stores has consumed very little dietary iron for several months. Enterocytes respond by conserving iron for immediate use. A study of matched cells maintained at low or adequate iron concentration finds similar amounts of ferritin heavy-chain mRNA in both. In the low-iron cells a regulatory protein binds a stem-loop near the 5′ end of that transcript, upstream of the coding region. What effect does binding most directly have on ferritin production?",
+    options: [
+      { label: "A", text: "Accelerates elongation of newly initiated ferritin polypeptides" },
+      { label: "B", text: "Decreases initiation of ferritin translation" },
+      { label: "C", text: "Increases ferritin gene transcription" },
+      { label: "D", text: "Promotes secretion of preformed ferritin" },
+      { label: "E", text: "Stabilizes ferritin by blocking protein degradation" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1477",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 38-year-old man who has been out of HIV care for nearly two years develops increasing clumsiness of the right hand. Over the next five weeks he begins dragging the right foot and has trouble finding words. His partner notes no sudden onset, loss of consciousness, or fluctuation in alertness. He has no headache, fever, meningismus, or recent seizure. Examination shows right-sided weakness and expressive language difficulty. He has not recently started or changed antiretroviral therapy, and his partner has not seen episodes of brief weakness followed by recovery. His CD4 count is 42/mm³. MRI shows several asymmetric areas of T2 hyperintensity in the subcortical white matter, including the left frontal and parietal regions. They extend to the juxtacortical fibers with little enhancement and no substantial edema or mass effect. Diffusion and vascular imaging do not show a single arterial-territory infarct. Which diagnosis best explains this course?",
+    options: [
+      { label: "A", text: "Cerebral toxoplasmosis" },
+      { label: "B", text: "Cryptococcal meningitis" },
+      { label: "C", text: "HIV-associated neurocognitive disorder" },
+      { label: "D", text: "Ischemic stroke" },
+      { label: "E", text: "Primary central nervous system lymphoma" },
+      { label: "F", text: "Progressive multifocal leukoencephalopathy" }
+    ],
+    answer: "F"
+  },
+  {
+    id: "q1478",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "histology-cell-biology"],
+    stem: "Fibroblasts from a patient make less of a particular protein than control fibroblasts. Direct measurements show the same rate of new transcription from its gene in both samples. Investigators label a cohort of mature mRNA molecules and then follow only that cohort after the labeling period ends. Newly synthesized RNA does not contribute to the plotted signal. The figure shows the percentage of the initial labeled cohort still present. What is the approximate half-life of the patient’s mature mRNA, and which process differs from the control?",
+    optionHeaders: ["Patient half-life", "Difference in patient cells"],
+    options: [
+      { label: "A", text: "1 hour, Faster loss of mature RNA", cells: ["1 hour", "Faster loss of mature RNA"] },
+      { label: "B", text: "1 hour, Slower transcription initiation", cells: ["1 hour", "Slower transcription initiation"] },
+      { label: "C", text: "4 hours, Faster loss of mature RNA", cells: ["4 hours", "Faster loss of mature RNA"] },
+      { label: "D", text: "4 hours, Slower transcription initiation", cells: ["4 hours", "Slower transcription initiation"] }
+    ],
+    answer: "A",
+    media: { src: "img/q1478-transcript-traces.svg", alt: "Both curves start at 100%. Patient RNA falls to 50% by 1 hour and about 6% by 4 hours. Control RNA reaches 50% at 4 hours." }
+  },
+  {
+    id: "q1479",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "Cultured mammalian cells express a receptor that stimulates cyclic AMP production even in a medium with no agonist present. An otherwise identical cell line lacks the receptor. Investigators wash the cells and confirm that neither line releases an endogenous agonist during the study. The receptor-expressing cells have a higher resting cyclic AMP level than the control cells. A new compound lowers cyclic AMP from that resting level only in the receptor-expressing cells. The concentration returns to baseline promptly after washout. Surface measurements detect no change in the number of receptors. A known neutral antagonist has no effect by itself but prevents the new compound from lowering the signal when the two are present together. Which term best describes the new compound at this receptor?",
+    options: [
+      { label: "A", text: "Full agonist" },
+      { label: "B", text: "Inverse agonist" },
+      { label: "C", text: "Neutral antagonist" },
+      { label: "D", text: "Partial agonist with positive intrinsic efficacy" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1480",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A test assigns higher numerical scores to samples thought more likely to have disease. The figure shows results from three independently verified cases and three independently verified controls. Every case is compared with every control, with no ties. Using this empirical sample, what is the probability that a randomly selected case scores higher than a randomly selected control?",
+    options: [
+      { label: "A", text: "33.3%" },
+      { label: "B", text: "50.0%" },
+      { label: "C", text: "66.7%" },
+      { label: "D", text: "83.3%" },
+      { label: "E", text: "100.0%" }
+    ],
+    answer: "C",
+    media: { src: "img/q1480-score-distributions.svg", alt: "The three case scores are 2, 5 and 7. The three control scores are 1, 4 and 6." }
+  },
+  {
+    id: "q1481",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Investigators compare workers newly hired for physically demanding jobs with residents of the same age and sex in the surrounding counties. The jobs require a preemployment fitness test. During the first six months after hiring, all-cause mortality is lower among workers. There has been too little time for the new workplace exposure under study to plausibly prevent chronic disease. Death records are complete for both populations. Which explanation best accounts for the baseline difference?",
+    options: [
+      { label: "A", text: "Differential recall of the workplace exposure" },
+      { label: "B", text: "Earlier detection of chronic disease among workers" },
+      { label: "C", text: "Inclusion of healthier people in the employed cohort" },
+      { label: "D", text: "Preferential loss of severely ill workers during follow-up" },
+      { label: "E", text: "Random assignment of unusually healthy people to the exposure" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q1482",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient requests a professional interpreter for a visit about infertility. The interpreter who arrives is someone the patient knows through a small local community. The patient pauses before answering and tells the physician in basic English, “He knows my family. I know he has rules, but I would rather not talk about this with him.” A qualified remote interpreter who does not know the patient is available. The patient can manage short conversations in English but says that discussing past procedures and test results would be difficult without accurate interpretation. The patient wants to continue the visit today. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Could you try the first few questions with him and then decide if you still feel uneasy?”" },
+      { label: "B", text: "“He is bound by confidentiality, so we should use him rather than delay a personal discussion.”" },
+      { label: "C", text: "“I can ask a family member to interpret instead so you can stay with someone you trust.”" },
+      { label: "D", text: "“We can switch to the remote professional interpreter now. Would you like me to arrange that before we continue?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1483",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient in sustained recovery from an eating disorder needs a weight measurement to calculate the dose of an infusion. The patient says, “I understand why you need it. Hearing the number read out loud brings back old habits. Could we keep it private?” At previous visits another clinician had written the result down and shown it during discharge counseling, which the patient would also like to avoid today. The patient has no objection to the clinician using it for dosing. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“I can estimate your weight from your last visit so you do not have to use the scale.”" },
+      { label: "B", text: "“I can weigh you facing away from the display and record the number without saying it aloud.”" },
+      { label: "C", text: "“Knowing the number may help you practice coping, so I would like to say it once and see how you feel.”" },
+      { label: "D", text: "“We can weigh you privately and decide afterward whether seeing the result would help your recovery.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1484",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient is recovering from a respiratory illness and needs documentation for an employer. This is the first time the clinician has seen the patient since the illness began. The patient reports fever and cough starting on Monday, three days before today’s visit. Examination today supports a resolving illness. The employer’s form asks for the date of examination and a separate description of the reported illness. The patient explains that a supervisor rejected an earlier note because it gave only a return-to-work date. The clinician can contact the employer with the patient’s permission to clarify the form if needed. The patient says, “Can you put Monday as the date you saw me? Otherwise they might think I just decided to stay home.” The clinician has no record of any evaluation on Monday. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“I can date the examination Monday because your symptoms today are consistent with your account.”" },
+      { label: "B", text: "“I can document today’s examination and state that you report symptoms starting Monday.”" },
+      { label: "C", text: "“I can leave the examination date blank so your employer can decide which date to use.”" },
+      { label: "D", text: "“I can write only that you are well enough to work now; there is no place for information about earlier symptoms.”" },
+      { label: "E", text: "“We can list the earlier date if you bring someone who saw you ill on Monday.”" }
+    ],
+    answer: "B"
   }
 ];

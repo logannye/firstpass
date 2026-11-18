@@ -889,6 +889,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1446-peripheral-field.jpg",
+      "sha256": "93bd4ccf9a2421ce7ded02c8cff1f2a55bdb1a9bca4393ea615d47ff8aa9b098",
+      "bytes": 115541,
+      "width": 980,
+      "height": 906,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Makysm",
+      "commonsTitle": "File:Базофіли.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%B7%D0%BE%D1%84%D1%96%D0%BB%D0%B8.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }

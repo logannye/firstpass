@@ -11550,5 +11550,325 @@
   "diagnosis": "Supporting adjustment to a new ostomy",
   "concept": "Explore body-image distress and agree on a manageable first step toward ostomy care while maintaining the patient’s agency",
   "asks": "physician response"
+ },
+ {
+  "id": "q1445",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Energy requirements for infant catch-up growth",
+  "concept": "Convert the energy prescribed for a target weight-for-length into an intake per kilogram of actual current weight",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1446",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preformed mediator in circulating basophil granules",
+  "concept": "Identify a circulating granular leukocyte in a blood film and distinguish a rapidly discharged granule constituent from de novo lipid mediators and other leukocyte granule contents",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1447",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "C3-mediated extravascular hemolysis during C5 blockade",
+  "concept": "Explain persistent anemia with C3-coated erythrocytes despite effective terminal complement inhibition during treatment of paroxysmal nocturnal hemoglobinuria",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1448",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "HHV-8-associated multicentric Castleman disease",
+  "concept": "Distinguish an HHV-8-associated inflammatory nodal syndrome from other HIV-associated tumors by distribution, episodic course and mantle-zone plasmablasts",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1449",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Solitary bone plasmacytoma",
+  "concept": "Distinguish a localized clonal plasma-cell tumor from MGUS and multiple myeloma using complete imaging, distant marrow and myeloma-defining events",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1450",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tonic vestibulo-ocular response to cold caloric stimulation in coma",
+  "concept": "Infer the direction of conjugate slow eye deviation when caloric stimulation activates an intact brainstem reflex without a cortical fast phase",
+  "asks": "localization"
+ },
+ {
+  "id": "q1451",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gustatory lacrimation after facial nerve injury",
+  "concept": "Trace meal-triggered tearing after facial palsy recovery to aberrant parasympathetic regeneration",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1452",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hoarding disorder",
+  "concept": "Distinguish active distress over discarding and loss of usable living space from depression, delusional collection or a circumscribed hobby",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1453",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Temporal onset of focal impaired-awareness seizures",
+  "concept": "Combine unilateral early temporal ictal evolution with epigastric aura and automatisms to localize the seizure focus",
+  "asks": "localization"
+ },
+ {
+  "id": "q1454",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Beta-alanine and the muscle carnosine buffer",
+  "concept": "Explain the rise in intracellular buffering capacity after beta-alanine feeding by increased carnosine synthesis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1455",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pitted keratolysis of the soles",
+  "concept": "Identify a superficial bacterial keratolysis by pressure-bearing pits, odor and prolonged sweat exposure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1456",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary vitamin K and osteocalcin binding to mineral",
+  "concept": "Infer the effect of incomplete osteocalcin gamma-carboxylation on its affinity for bone hydroxyapatite",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1457",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Posterior interosseous neuropathy",
+  "concept": "Distinguish selective finger extensor denervation from a proximal radial nerve lesion by wrist deviation and sensory sparing",
+  "asks": "localization"
+ },
+ {
+  "id": "q1458",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Circumflex coronary course near the posterior mitral annulus",
+  "concept": "Identify the coronary artery vulnerable to mitral annular repair using dominance and the immediate inferolateral ischemic territory",
+  "asks": "localization"
+ },
+ {
+  "id": "q1459",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gut contribution to diet-derived trimethylamine N-oxide",
+  "concept": "Localize loss of trimethylamine-N-oxide formation from orally ingested carnitine to microbial trimethylamine generation rather than hepatic oxidation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1460",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Blocked premature atrial contraction",
+  "concept": "Distinguish an atrial extrasystole hidden in the preceding T wave from sinus arrest, AV block and ventricular ectopy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1461",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arterial pulse propagation and bulk blood velocity",
+  "concept": "Distinguish pressure-wave propagation from forward material transport using simultaneous pressure and tracer arrival times",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1462",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Albumin correction of the serum anion gap",
+  "concept": "Recognize the contribution of low serum albumin to an apparently borderline measured anion gap",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1463",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intrinsic positive end-expiratory pressure in obstructive disease",
+  "concept": "Relate positive pressure above applied PEEP during an end-expiratory hold to continued expiratory flow and inadequate emptying time",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1464",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Whispered sound transmission through consolidated lung",
+  "concept": "Explain clear transmission of whispered syllables over focal consolidation by reduced acoustic attenuation along a patent airway-to-chest-wall path",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1465",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Isolated tracheoesophageal fistula with a patent esophagus",
+  "concept": "Distinguish an H-type fistula from esophageal atresia and other congenital causes of aspiration by coupling tube passage with intermittent bidirectional airway–esophageal symptoms",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1466",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure natriuresis with a stable filtered sodium load",
+  "concept": "Infer reduced fractional tubular sodium reabsorption from increased excretion while renal perfusion pressure changes but GFR and plasma sodium do not",
+  "asks": "renal mechanism"
+ },
+ {
+  "id": "q1467",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passive oral cobalamin absorption after total gastrectomy",
+  "concept": "Infer a small intrinsic-factor-independent absorption pathway from continuing uptake of a very large oral B12 dose after complete loss of gastric tissue",
+  "asks": "nutrient absorption"
+ },
+ {
+  "id": "q1468",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hepatic cystic echinococcosis",
+  "concept": "Distinguish a multivesicular hepatic hydatid cyst from simple cysts, pyogenic abscess and cystic neoplasm using morphology and remote exposure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1469",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of proximal gastric accommodation after a meal",
+  "concept": "Read constant-pressure proximal gastric balloon volume changes to distinguish a failure of postmeal relaxation from obstruction or increased compliance",
+  "asks": "functional interpretation"
+ },
+ {
+  "id": "q1470",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Deficient testicular conversion of androstenedione to testosterone",
+  "concept": "Use the selective disproportion of androstenedione and testosterone after hCG stimulation to identify the blocked testicular steroid reaction",
+  "asks": "steroid conversion"
+ },
+ {
+  "id": "q1471",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative preservation of T3 in chronic dietary iodine deficiency",
+  "concept": "Explain preferential T3 production compared with T4 under limited iodine availability while laboratory markers show an intact and stimulated thyroid",
+  "asks": "nutrient conservation"
+ },
+ {
+  "id": "q1472",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantifying fetomaternal hemorrhage from fetal hemoglobin-containing cells",
+  "concept": "Translate the fraction of acid-elution-resistant fetal red cells in maternal blood into a fetal whole-blood volume under explicit packed-cell assumptions",
+  "asks": "volume estimation"
+ },
+ {
+  "id": "q1473",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "pH partition of a weak base into milk",
+  "concept": "Predict total drug partition at passive equilibrium between milk and plasma differing in pH, with equal unbound uncharged drug concentrations",
+  "asks": "distribution mechanism"
+ },
+ {
+  "id": "q1474",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental alkaline phosphatase in pregnancy",
+  "concept": "Localize an isolated heat-stable alkaline phosphatase elevation in late gestation using biliary, bone and postpartum evidence",
+  "asks": "enzyme source"
+ },
+ {
+  "id": "q1475",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "In utero diethylstilbestrol exposure and vaginal clear cell adenocarcinoma",
+  "concept": "Connect historical prenatal exposure to a nonsteroidal estrogen with clear cell carcinoma localized to the upper vagina in early adulthood",
+  "asks": "developmental risk factor"
+ },
+ {
+  "id": "q1476",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron-responsive control of ferritin translation during low dietary iron availability",
+  "concept": "Predict repression of ferritin translation when an iron regulatory protein binds its 5-prime untranslated region during dietary iron deficiency",
+  "asks": "posttranscriptional nutrient regulation"
+ },
+ {
+  "id": "q1477",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Progressive multifocal leukoencephalopathy in advanced HIV",
+  "concept": "Distinguish progressive focal deficits from mass-forming CNS disease or a vascular event by interpreting an asymmetric white-matter lesion distribution with little enhancement",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1478",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating mature mRNA stability from a pulse-chase study",
+  "concept": "Use a directly tracked cohort of mature transcripts and matched nascent transcription to identify a shorter RNA half-life in patient cells",
+  "asks": "RNA kinetics"
+ },
+ {
+  "id": "q1479",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inverse agonism at a constitutively active receptor",
+  "concept": "Distinguish negative intrinsic efficacy from simple antagonism using a ligand-free baseline, an unchanged receptor count, and a receptor-null control",
+  "asks": "receptor pharmacology"
+ },
+ {
+  "id": "q1480",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Empirical ROC area from case–control rankings",
+  "concept": "Count correctly ordered case-control pairs to estimate rank discrimination without choosing a diagnostic cutoff",
+  "asks": "discrimination calculation"
+ },
+ {
+  "id": "q1481",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Healthy worker selection before hazardous exposure accumulates",
+  "concept": "Identify selection of healthier people into employment as a reason a newly employed cohort appears healthier than an age-matched general population",
+  "asks": "study interpretation"
+ },
+ {
+  "id": "q1482",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Interpreter choice in a small language community",
+  "concept": "Offer a different qualified interpreter after a patient identifies a personal relationship that makes disclosure difficult",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1483",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Private weight measurement during recovery from an eating disorder",
+  "concept": "Honor a request to avoid hearing a weight while obtaining a clinically indicated measurement for dosing",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1484",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Distinguishing reported illness onset from observed findings on a work note",
+  "concept": "Provide accurate certification of the visit and a clearly attributed earlier symptom history without falsely backdating an examination",
+  "asks": "physician response"
  }
 ]
