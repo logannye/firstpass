@@ -7480,6 +7480,187 @@ function meanLog2044() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="385" height="189" viewBox="0 0 385 189" role="img" aria-label="On a log-base-two mean scale group X is at three and group Y at five."><rect width="385" height="189" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#294652"><text x="12" y="23">Mean of the transformed concentrations</text>' + ticks + '<text x="59" y="72" text-anchor="end">Group X</text><text x="59" y="117" text-anchor="end">Group Y</text><circle cx="' + xx(3) + '" cy="68" r="5" fill="#2a6479"/><circle cx="' + xx(5) + '" cy="113" r="5" fill="#2a6479"/><text x="204" y="177" text-anchor="middle">Mean log₂ concentration</text></g></svg>';
 }
 
+function familyHla2084() {
+  const b = [],
+    data = [['Mother', '1', 'A1', 'B8', 'DR3'], ['Mother', '2', 'A2', 'B7', 'DR15'], ['Father', '1', 'A3', 'B44', 'DR7'], ['Father', '2', 'A24', 'B35', 'DR4']];
+  b.push(text(234, 19, 'Parental HLA haplotypes and sibling marker pairs', {
+    bold: true,
+    size: 16
+  }));
+  const x = [72, 148, 230, 310, 389];
+  ['Parent', 'Haplotype', 'HLA-A', 'HLA-B', 'HLA-DR'].forEach((v, i) => b.push(text(x[i], 48, v, {
+    bold: true
+  })));
+  b.push(line(33, 55, 431, 55, {
+    stroke: '#888'
+  }));
+  data.forEach((r, j) => r.forEach((v, i) => b.push(text(x[i], 76 + j * 20, v))));
+  b.push(line(33, 148, 431, 148, {
+    stroke: '#888'
+  }), text(232, 171, 'HLA-B alleles inherited by each sibling', {
+    bold: true
+  }));
+  [['I', '8, 44'], ['II', '8, 35'], ['III', '7, 44'], ['IV', '7, 35']].forEach(([k, v], i) => {
+    const a = 73 + i * 105;
+    b.push(text(a, 196, 'Sibling ' + k), text(a, 216, v, {
+      bold: true
+    }));
+  });
+  return doc(464, 231, b);
+}
+function napTimeline2084() {
+  const b = [],
+    x = m => 76 + m * 12,
+    lat = [4, 6, 3, 7, 5];
+  b.push(text(224, 20, 'Daytime nap recordings', {
+    bold: true,
+    size: 16
+  }));
+  b.push(rect(81, 32, 15, 9, {
+    fill: '#fff'
+  }), text(104, 42, 'Awake', {
+    anchor: 'start'
+  }), rect(192, 32, 15, 9, {
+    fill: '#777'
+  }), text(216, 42, 'Non-REM sleep', {
+    anchor: 'start'
+  }));
+  lat.forEach((v, i) => {
+    const y = 60 + i * 26;
+    b.push(text(57, y + 12, 'Nap ' + (i + 1), {
+      anchor: 'end'
+    }), rect(x(0), y, v * 12, 14), rect(x(v), y, 15 * 12, 14, {
+      fill: '#777'
+    }), text(x(v), y - 2, v, {
+      size: 10
+    }));
+  });
+  for (const m of [0, 5, 10, 15, 20]) b.push(text(x(m), 207, m));
+  b.push(text(218, 229, 'Minutes from lights out'));
+  return doc(431, 243, b);
+}
+
+function pacingResponse2084() {
+  const b = [],
+    xs = [108, 184, 260, 336, 412],
+    base = 132;
+  b.push(text(256, 19, 'Simultaneous ventricular pacing and ECG', {
+    bold: true,
+    size: 16
+  }));
+  b.push(text(15, 57, 'Output', {
+    anchor: 'start'
+  }), text(15, 72, 'markers', {
+    anchor: 'start'
+  }), text(15, 135, 'ECG', {
+    anchor: 'start'
+  }));
+  b.push(line(85, 65, 477, 65, {
+    stroke: '#777',
+    w: 1
+  }), line(85, base, 477, base, {
+    stroke: '#777',
+    w: 1
+  }));
+  xs.forEach((x, i) => {
+    b.push(line(x, 65, x, 46, {
+      w: 2.3
+    }), text(x, 41, i + 1, {
+      size: 11
+    }));
+    const beat = [[x - 4, base], [x, base], [x + 1, base - 22], [x + 2, base], [x + 4, base]];
+    if (i % 2 === 0) beat.push([x + 7, base + 4], [x + 11, base - 19], [x + 18, base + 13], [x + 22, base], [x + 30, base], [x + 36, base - 5], [x + 42, base - 7], [x + 49, base]);
+    b.push(path(beat, {
+      w: 1.8
+    }));
+  });
+  b.push(line(xs[0], 177, xs[1], 177), line(xs[0], 173, xs[0], 181), line(xs[1], 173, xs[1], 181), text((xs[0] + xs[1]) / 2, 195, '1 second'));
+  return doc(493, 212, b);
+}
+function saltResponses2084() {
+  const b = [],
+    x = v => 75 + (v - 80) * 2.12,
+    y = v => 188 - (v - 87) * 5.4;
+  b.push(text(231, 20, 'Steady-state dietary sodium periods', {
+    bold: true,
+    size: 16
+  }));
+  for (const v of [90, 95, 100, 105, 110]) b.push(line(64, y(v), 386, y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(56, y(v) + 4, v, {
+    anchor: 'end'
+  }));
+  b.push(line(64, y(87), 64, y(113)), line(64, y(87), 386, y(87)), text(17, 115, 'Mean arterial pressure (mm Hg)', {
+    rotate: -90,
+    size: 12
+  }));
+  [80, 150, 220].forEach(v => b.push(text(x(v), 209, v)));
+  b.push(text(235, 230, 'Urinary sodium excretion (mmol/day)'));
+  for (const [name, arr, type] of [['A', [90, 92, 94], 0], ['B', [90, 100, 110], 1]]) {
+    const p = arr.map((v, i) => [x([80, 150, 220][i]), y(v)]);
+    b.push(path(p, {
+      w: 2,
+      dash: type ? '5 3' : undefined
+    }));
+    p.forEach(([u, v]) => {
+      b.push(type ? rect(u - 2.3, v - 2.3, 4.6, 4.6, {
+        fill: '#111'
+      }) : circle(u, v, 4));
+    });
+    b.push(text(382, y(arr[2]) + 4, name, {
+      anchor: 'start',
+      bold: true
+    }));
+  }
+  return doc(428, 244, b);
+}
+
+function motionStrip2084() {
+  const x0 = 77;
+  let deep = '',
+    seed = 28371;
+  for (let r = 0; r < 24; r++) for (let c = 0; c < 91; c++) {
+    let x = x0 + 3 * c,
+      y = 76 + 2.6 * r,
+      phase = c % 30;
+    if (phase < 12 || phase > 24) {
+      if (r % 3 === 0) deep += '<rect x="' + x + '" y="' + y.toFixed(1) + '" width="3.3" height="1.5" fill="#516774"/>';
+    } else {
+      seed = Math.imul(seed, 1664525) + 1013904223 >>> 0;
+      let tint = ['#475963', '#9fafb7', '#dbe2e4', '#6b7f88', '#eef1f2'][Math.floor(seed / 4294967296 * 5)];
+      deep += '<rect x="' + x + '" y="' + y.toFixed(1) + '" width="3.05" height="2.65" fill="' + tint + '"/>';
+    }
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="398" height="205" viewBox="0 0 398 205" role="img" aria-label="At a fixed M-mode line, superficial tissues stay unchanged while the deeper pattern alternates between horizontal lines and granular texture over three respiratory cycles."><rect width="398" height="205" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#284650"><text x="12" y="22">M-mode at one chest-wall position</text><rect x="77" y="40" width="273" height="100" fill="#ebeff0"/><path d="M77 47h273M77 56h273M77 64h273" stroke="#86979f"/><path d="M77 73h273" stroke="#314a57" stroke-width="2"/>' + deep + '<text x="67" y="71" text-anchor="end">Pleural</text><text x="67" y="85" text-anchor="end">line</text><path d="M82 154h78m9 0h79m9 0h83" stroke="#647b84"/><text x="123" y="172" text-anchor="middle">Breath 1</text><text x="211" y="172" text-anchor="middle">Breath 2</text><text x="300" y="172" text-anchor="middle">Breath 3</text><text x="212" y="194" text-anchor="middle">Time →</text></g></svg>';
+}
+function pairedBladder2084() {
+  const grid = [0, 20, 40, 60].map(v => '<path d="M58 ' + (157 - v * 1.65) + 'H296" stroke="#dae4e7"/><text x="49" y="' + (161 - v * 1.65) + '" text-anchor="end">' + v + '</text>').join('');
+  function trace(base) {
+    let d = '';
+    for (let i = 0; i <= 125; i++) {
+      const t = i / 125,
+        v = base + 40 * Math.exp(-((t - .50) ** 2) / .0027);
+      d += (i ? ' L' : 'M') + (58 + t * 233).toFixed(1) + ' ' + (157 - v * 1.65).toFixed(1);
+    }
+    return d;
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="402" height="211" viewBox="0 0 402 211" role="img" aria-label="At the marked leakage event, vesical pressure rises from 15 to 55 and abdominal pressure from 5 to 45 cm of water."><rect width="402" height="211" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#294651"><text x="12" y="20">Pressure (cm H₂O)</text>' + grid + '<path d="M175 48V164" stroke="#657b84" stroke-dasharray="3 4"/><text x="175" y="40" text-anchor="middle">Leakage</text><path d="' + trace(15) + '" fill="none" stroke="#225f75" stroke-width="2.6"/><path d="' + trace(5) + '" fill="none" stroke="#9b5944" stroke-width="2.6" stroke-dasharray="5 3"/><text x="300" y="135">Intravesical</text><text x="300" y="155">Abdominal</text><text x="177" y="190" text-anchor="middle">Time →</text></g></svg>';
+}
+
+function dischargeSeries2084() {
+  const x = i => 54 + 53 * i,
+    y = p => 164 - 6 * p;
+  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+    values = [10.5, 9.25, 11, 9.5, 17, 14];
+  const grid = [0, 5, 10, 15, 20].map(p => '<path d="M45 ' + y(p) + ' H338" stroke="#dce2e5"/><text x="37" y="' + (y(p) + 4) + '" text-anchor="end">' + p + '</text>').join('');
+  const marks = values.map((p, i) => '<circle cx="' + x(i) + '" cy="' + y(p) + '" r="3.6" stroke="white" fill="#192e3c"/><text x="' + x(i) + '" y="184" text-anchor="middle">' + months[i] + '</text>').join('');
+  function boundary(low, mid, last) {
+    return 'M45 ' + y(low) + ' H240 V' + y(mid) + ' H293 V' + y(last) + ' H338';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="376" height="219" viewBox="0 0 376 219" role="img" aria-label="Monthly discharge-summary completion measure and volume-adjusted limits"><rect width="376" height="219" fill="white"/><g font-family="Arial, sans-serif" font-size="12" fill="#243744"><text x="12" y="18" font-weight="bold">Discharge summaries unsigned at 48 hours (%)</text>' + grid + '<path d="M45 42 V164 H338" fill="none" stroke="#657987"/><path d="' + boundary(14.5, 19, 12.85) + ' ' + boundary(5.5, 1, 7.15) + '" fill="none" stroke="#8c5029" stroke-width="2" stroke-dasharray="5 3"/><path d="M45 ' + y(10) + ' H338" stroke="#486e83"/>' + marks + '<circle cx="24" cy="203" r="3" fill="#192e3c"/><text x="32" y="207">Monthly rate</text><path d="M123 203 H143" stroke="#486e83"/><text x="148" y="207">Baseline</text><path d="M228 203 H248" stroke="#8c5029" stroke-width="2" stroke-dasharray="5 3"/><text x="254" y="207">Control limits</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -7774,6 +7955,13 @@ export const FIGURES = {
   'q2033-hormone-traces.svg': LHSeries2044,
   'q2039-transcript-sites.svg': transcriptSites2044,
   'q2041-marker-scale.svg': meanLog2044,
+  'q2048-family-markers.svg': familyHla2084,
+  'q2050-nap-trials.svg': napTimeline2084,
+  'q2058-pacing.svg': pacingResponse2084,
+  'q2061-sodium-pressure.svg': saltResponses2084,
+  'q2066-motion-strip.svg': motionStrip2084,
+  'q2072-paired-pressures.svg': pairedBladder2084,
+  'q2080-discharge-series.svg': dischargeSeries2084,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

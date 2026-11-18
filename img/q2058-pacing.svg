@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="493" height="212" viewBox="0 0 493 212" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="493" height="212" fill="#fff"/>
+<text x="256" y="19" text-anchor="middle" font-size="16" font-weight="bold">Simultaneous ventricular pacing and ECG</text>
+<text x="15" y="57" text-anchor="start">Output</text>
+<text x="15" y="72" text-anchor="start">markers</text>
+<text x="15" y="135" text-anchor="start">ECG</text>
+<line x1="85" y1="65" x2="477" y2="65" stroke="#777" stroke-width="1"/>
+<line x1="85" y1="132" x2="477" y2="132" stroke="#777" stroke-width="1"/>
+<line x1="108" y1="65" x2="108" y2="46" stroke="#000" stroke-width="2.3"/>
+<text x="108" y="41" text-anchor="middle" font-size="11">1</text>
+<path d="M104 132L108 132L109 110L110 132L112 132L115 136L119 113L126 145L130 132L138 132L144 127L150 125L157 132" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="184" y1="65" x2="184" y2="46" stroke="#000" stroke-width="2.3"/>
+<text x="184" y="41" text-anchor="middle" font-size="11">2</text>
+<path d="M180 132L184 132L185 110L186 132L188 132" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="260" y1="65" x2="260" y2="46" stroke="#000" stroke-width="2.3"/>
+<text x="260" y="41" text-anchor="middle" font-size="11">3</text>
+<path d="M256 132L260 132L261 110L262 132L264 132L267 136L271 113L278 145L282 132L290 132L296 127L302 125L309 132" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="336" y1="65" x2="336" y2="46" stroke="#000" stroke-width="2.3"/>
+<text x="336" y="41" text-anchor="middle" font-size="11">4</text>
+<path d="M332 132L336 132L337 110L338 132L340 132" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="412" y1="65" x2="412" y2="46" stroke="#000" stroke-width="2.3"/>
+<text x="412" y="41" text-anchor="middle" font-size="11">5</text>
+<path d="M408 132L412 132L413 110L414 132L416 132L419 136L423 113L430 145L434 132L442 132L448 127L454 125L461 132" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="108" y1="177" x2="184" y2="177" stroke="#000" stroke-width="1.5"/>
+<line x1="108" y1="173" x2="108" y2="181" stroke="#000" stroke-width="1.5"/>
+<line x1="184" y1="173" x2="184" y2="181" stroke="#000" stroke-width="1.5"/>
+<text x="146" y="195" text-anchor="middle">1 second</text>
+</svg>
