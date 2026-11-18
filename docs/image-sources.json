@@ -1017,6 +1017,38 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2095-skin-biopsy.jpg",
+      "sha256": "a2726ecf17be22b125997f969ed6fe9d8b31fcd86bd55f721552c54d4f1e32b5",
+      "bytes": 265314,
+      "width": 980,
+      "height": 831,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of actinic keratosis with moderate atypia.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_actinic_keratosis_with_moderate_atypia.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2110-antral-biopsy.jpg",
+      "sha256": "53ac5c13e030a4f4533546a24ba59a0b1ec07f702a6cdebfd665b7d854ed8aad",
+      "bytes": 183660,
+      "width": 980,
+      "height": 724,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of reactive gastropathy.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_reactive_gastropathy.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
