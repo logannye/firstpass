@@ -1,0 +1,256 @@
+{
+  "range": [
+    845,
+    884
+  ],
+  "reviewedRevision": "50baac2a306231459fd587c4c148f0e4e68b2ab2",
+  "reviewedAt": "2026-11-18T06:50:07Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "393f714057f23b0b53571aa907797b502be53f29a0786ad83a3a73c1f99abb11",
+  "sourceChecks": {
+    "total": 247,
+    "printedFirstAidPage": 193,
+    "caseOrSupplementalSource": 54
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 39,
+    "quartiles": [
+      69,
+      88,
+      113
+    ],
+    "maximum": 136,
+    "optionMedian": 3.0,
+    "choices": {
+      "5": 32,
+      "4": 4,
+      "6": 4
+    },
+    "figures": 7,
+    "tables": 4,
+    "labs": 3,
+    "competencies": {
+      "patient-care-diagnosis": 9,
+      "medical-knowledge": 26,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    }
+  },
+  "blindReview": [
+    {
+      "id": "q845",
+      "selected": "E",
+      "reason": "Isolated severe reticulocytopenic anemia with near-absence of marrow erythroid precursors and preserved other lineages defines pure red cell aplasia. Prior thymoma supports the diagnosis."
+    },
+    {
+      "id": "q846",
+      "selected": "A",
+      "reason": "Uridine salvage supplies UMP downstream of the block in de novo pyrimidine synthesis. Orotic acid accumulation and refractory megaloblastic anemia with normal ammonia fit UMP synthase deficiency."
+    },
+    {
+      "id": "q847",
+      "selected": "B",
+      "reason": "Acute fever and rigors without hemolysis, positive cultures, or pulmonary findings favor a febrile nonhemolytic transfusion reaction. Accumulated inflammatory cytokines are a recognized mechanism."
+    },
+    {
+      "id": "q848",
+      "selected": "B",
+      "reason": "The patient's CD4 T-cell marker falls below its age-matched interval. Positive selection of conventional CD4 precursors requires recognition of self peptide–MHC II on cortical thymic epithelial cells."
+    },
+    {
+      "id": "q849",
+      "selected": "D",
+      "reason": "Rapid splenic enlargement and acute anemia in sickle cell disease indicate splenic sequestration. Platelet trapping lowers the platelet count and ongoing erythropoiesis produces reticulocytosis relative to healthy children."
+    },
+    {
+      "id": "q850",
+      "selected": "C",
+      "reason": "The small reproducible defect centered about 15 degrees temporally corresponds to the optic disc on the nasal retina. The disc lacks rods and cones."
+    },
+    {
+      "id": "q851",
+      "selected": "B",
+      "reason": "A month of syndromal depression accompanies a history of five days of elevated mood, decreased need for sleep, pressured speech, and increased goal-directed activity with an observable change in function. This supports hypomania and a major depressive episode."
+    },
+    {
+      "id": "q852",
+      "selected": "D",
+      "reason": "Levetiracetam binds presynaptic vesicle protein SV2A."
+    },
+    {
+      "id": "q853",
+      "selected": "A",
+      "reason": "A tendon tap briefly stretches quadriceps muscle spindles. Their primary annulospiral endings initiate the group Ia sensory signal."
+    },
+    {
+      "id": "q854",
+      "selected": "C",
+      "reason": "Acute fever, aphasia, focal seizure, lymphocytic CSF, and involvement of medial temporal and inferior frontal cortex form the classic pattern of herpes simplex encephalitis."
+    },
+    {
+      "id": "q855",
+      "selected": "B",
+      "reason": "A herald patch precedes smaller oval truncal plaques with inner collarette scale aligned along cleavage lines, characteristic of pityriasis rosea."
+    },
+    {
+      "id": "q856",
+      "selected": "D",
+      "reason": "The small mineralized cortical nidus and nocturnal localized pain identify osteoid osteoma. Prostaglandin E2 produced in the nidus sensitizes nociceptors."
+    },
+    {
+      "id": "q857",
+      "selected": "E",
+      "reason": "Posterior sag and a positive posterior drawer after impact on the proximal tibia indicate a posterior cruciate ligament injury. Its distal attachment is on the posterior intercondylar tibia."
+    },
+    {
+      "id": "q858",
+      "selected": "E",
+      "reason": "Postweaning diarrhea, alopecia, and periorificial and acral dermatitis with a similarly affected sibling suggest inherited intestinal zinc malabsorption."
+    },
+    {
+      "id": "q859",
+      "selected": "A",
+      "reason": "Adenosine increases potassium conductance and reduces inward calcium current in AV nodal cells, slowing or transiently blocking conduction."
+    },
+    {
+      "id": "q860",
+      "selected": "C",
+      "reason": "The plotted peak systolic pressures are approximately 78 mm Hg immediately below the pulmonary valve and 24 mm Hg in the main pulmonary artery. This large systolic gradient is consistent with pulmonary valve stenosis."
+    },
+    {
+      "id": "q861",
+      "selected": "E",
+      "reason": "Triglyceride hydrolysis is intact, but hepatic clearance of cholesterol-rich chylomicron remnants is impaired. Apolipoprotein E mediates their uptake, and palmar xanthomas support dysbetalipoproteinemia."
+    },
+    {
+      "id": "q862",
+      "selected": "A",
+      "reason": "Subacute kidney injury after arterial instrumentation, livedo, blue toes, preserved pedal pulses and eosinophilia favor small-vessel embolization of cholesterol crystals."
+    },
+    {
+      "id": "q863",
+      "selected": "C",
+      "reason": "Zero-flow transpulmonary pressures are 8 minus 4 at end expiration and 28 minus 9 at end inspiration. Static lung compliance is 600 divided by the 15 cm H₂O change, or 40 mL/cm H₂O."
+    },
+    {
+      "id": "q864",
+      "selected": "A",
+      "reason": "Primary vesicoureteral reflux with normal voiding pressures results when a short intramural ureter fails to provide an effective flap valve."
+    },
+    {
+      "id": "q865",
+      "selected": "B",
+      "reason": "Total body water increases by 0.5 L while intracellular water falls by 1.0 L. Hypertonic saline adds extracellular volume and draws water out of cells."
+    },
+    {
+      "id": "q866",
+      "selected": "E",
+      "reason": "A systemically supplied lung segment without a normal bronchial connection establishes pulmonary sequestration and accounts for recurrent infection in the same region."
+    },
+    {
+      "id": "q867",
+      "selected": "D",
+      "reason": "Atopy, chronic solid-food dysphagia with compensatory eating behaviors, food impaction, and multiple rings with longitudinal furrows support eosinophilic esophagitis. A Schatzki ring is usually solitary and distal."
+    },
+    {
+      "id": "q868",
+      "selected": "A",
+      "reason": "Pancreatic tissue encircling the second part of the duodenum establishes annular pancreas, a consequence of abnormal migration of the rotating ventral bud. Partial obstruction allows gas distally."
+    },
+    {
+      "id": "q869",
+      "selected": "B",
+      "reason": "Early familial diffuse gastric carcinoma with discohesive signet-ring cells suggests loss of E-cadherin, which mediates adhesion between adjacent epithelial cells at adherens junctions."
+    },
+    {
+      "id": "q870",
+      "selected": "C",
+      "reason": "Neonatal salt wasting, hypoglycemia, and markedly elevated 17-hydroxyprogesterone indicate classic 21-hydroxylase deficiency. Low intra-adrenal cortisol reduces induction of phenylethanolamine N-methyltransferase, which converts norepinephrine to epinephrine in chromaffin cells."
+    },
+    {
+      "id": "q871",
+      "selected": "C",
+      "reason": "Undernutrition in anorexia nervosa produces acquired resistance to growth hormone. Hepatic IGF-1 falls while daily GH secretion typically rises."
+    },
+    {
+      "id": "q872",
+      "selected": "D",
+      "reason": "The two villous populations, scalloping, focal proliferation and fetal tissue favor partial mole. Hydropic abortion can contain fetal tissue, but the described combination of villous architecture and trophoblastic proliferation favors a mole."
+    },
+    {
+      "id": "q873",
+      "selected": "C",
+      "reason": "During ejaculation, sympathetic contraction at the bladder neck prevents semen from moving into the bladder. A dry orgasm with abundant sperm in postorgasm urine following prostate resection supports retrograde ejaculation."
+    },
+    {
+      "id": "q874",
+      "selected": "B",
+      "reason": "The rendered scan shows an intense solitary focus on the patient's left, with faint uptake in surrounding tissue and the contralateral lobe. An autonomously functioning follicular clone produces thyroid hormone and suppresses TSH-dependent uptake throughout the remainder."
+    },
+    {
+      "id": "q875",
+      "selected": "C",
+      "reason": "Perineal analgesia with retained contraction sensation localizes to bilateral pudendal blocks. The pudendal nerve crosses near the palpable ischial spine and sacrospinous ligament."
+    },
+    {
+      "id": "q876",
+      "selected": "D",
+      "reason": "Cardiac mitochondrial succinyl-CoA:acetoacetate CoA transferase activates acetoacetate for ketolysis. Hepatocytes lack this enzyme and can carry out the other three reactions."
+    },
+    {
+      "id": "q877",
+      "selected": "B",
+      "reason": "Reduced galactose phosphorylation implicates galactokinase deficiency. Lens aldose reductase reduces free galactose to galactitol. Sorbitol derives from glucose."
+    },
+    {
+      "id": "q878",
+      "selected": "B",
+      "reason": "Familial marrow failure and pulmonary fibrosis, premature graying, and very short age-adjusted telomeres support a telomere biology disorder. The catalytic telomerase subunit TERT extends the 3′ end of DNA by copying a template sequence in the complex's own RNA."
+    },
+    {
+      "id": "q879",
+      "selected": "E",
+      "reason": "The IV loading dose equals target concentration times volume of distribution and therefore doubles. The maintenance infusion rate equals target concentration times clearance and stays the same."
+    },
+    {
+      "id": "q880",
+      "selected": "D",
+      "reason": "The rendered graph shows both sequences starting at 150 mm Hg. Before the second period the drug-first group has recovered only to 138, while the placebo-first group remains at 150. This pattern supports concern about pharmacodynamic carryover."
+    },
+    {
+      "id": "q881",
+      "selected": "B",
+      "reason": "There were 50 first cases among 1,000 initially unaffected employees, yielding 5.0%. Recurrences in employees with baseline disease do not enter this risk calculation."
+    },
+    {
+      "id": "q882",
+      "selected": "D",
+      "reason": "The response recognizes the patient's guilt and invites her to explore a feasible respite arrangement. The other replies shift attention toward logistics or her father's longer-term care."
+    },
+    {
+      "id": "q883",
+      "selected": "B",
+      "reason": "Her request specifies rapid notification and identifies two unsafe contact channels. Collaboratively choosing a private channel and recording her preference satisfies both requirements. The revised stem no longer echoes the action in B."
+    },
+    {
+      "id": "q884",
+      "selected": "C",
+      "reason": "A brief, truthful description and a concrete comfort choice answer the child's question at an age-appropriate level. The competing responses evade the question, exert social pressure, or promise painless distraction."
+    }
+  ]
+}
