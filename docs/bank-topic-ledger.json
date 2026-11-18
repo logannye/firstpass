@@ -13150,5 +13150,325 @@
   "diagnosis": "Requesting source-patient consent after an occupational exposure",
   "concept": "Explain that testing is requested because a clinician had an occupational blood exposure, describe its purpose, and ask for the source patient’s voluntary consent",
   "asks": "physician response"
+ },
+ {
+  "id": "q1645",
+  "system": "human-development",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute food protein-induced enterocolitis syndrome",
+  "concept": "Recognize delayed gastrointestinal reactions to a newly introduced food without the immediate cutaneous or respiratory manifestations of an IgE-mediated reaction",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1646",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibrinogen and erythrocyte sedimentation",
+  "concept": "Explain faster sedimentation of the same normal erythrocytes after transfer to high-fibrinogen plasma",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1647",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Heparin effect on thrombin and reptilase times",
+  "concept": "Distinguish selective thrombin inhibition in a line specimen from impaired fibrinogen cleavage or polymerization",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1648",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "T-cell large granular lymphocytic leukemia",
+  "concept": "Distinguish a persistent clonal cytotoxic T-cell proliferation from nonclonal rheumatoid-associated neutropenia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1649",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing maternal Toxoplasma infection with high IgG avidity",
+  "concept": "Interpret a validated high-avidity result early in gestation despite persistent detectable IgM",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1650",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immature platelet fraction as a marrow response indicator",
+  "concept": "Compare compensatory platelet production using the proportions of RNA-rich platelets in two samples at comparable total counts",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1651",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Posterior reversible encephalopathy syndrome",
+  "concept": "Recognize acute hypertensive encephalopathy with posterior vasogenic edema rather than arterial infarction",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1652",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal fat and intestinal delivery of provitamin A carotenoids",
+  "concept": "Identify the digestive step by which adding fat changes carotenoid availability from an equal vegetable dose",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1653",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cross-hearing during bone conduction testing",
+  "concept": "Explain apparent bone conduction on the profoundly deaf side that disappears when the contralateral normal ear is masked",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1654",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parietal optic radiation and inferior homonymous quadrantanopia",
+  "concept": "Localize a white-matter visual pathway lesion from the matched quadrant missing on separate monocular fields",
+  "asks": "localization"
+ },
+ {
+  "id": "q1655",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conditioned taste aversion",
+  "concept": "Interpret a novel flavor eliciting nausea in the absence of the later illness it predicted",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1656",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hand-foot-and-mouth disease",
+  "concept": "Recognize an enteroviral syndrome from oral lesions plus acral vesicles in a preschool cluster",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1657",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Micronodular growth and occult lateral extension of basal cell carcinoma",
+  "concept": "Use the arrangement of small tumor nests to identify why gross inspection can underestimate a basal cell carcinoma margin",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1658",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Juvenile osteochondritis dissecans of the knee",
+  "concept": "Distinguish a gradually separating osteochondral fragment of a femoral condyle from a meniscal tear or traction apophysitis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1659",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tracing ingested carbohydrate oxidation during exercise",
+  "concept": "Separate exogenous glucose oxidation from total carbohydrate oxidation during prolonged exercise",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1660",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arterial stiffness and pulse-wave velocity",
+  "concept": "Interpret different pulse transit times at matched carotid–femoral distance and distending pressure",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1661",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital absence of the left pericardium",
+  "concept": "Identify loss of left pericardial support from extreme leftward rotation and interposition of lung between the main great vessels",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1662",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cardiac power output from mean pressure and flow",
+  "concept": "Calculate hydraulic cardiac power when one patient maintains arterial pressure with lower forward flow",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1663",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient sodium imbalance after dietary sodium restriction",
+  "concept": "Integrate successive intake–excretion differences following an abrupt dietary change rather than treating one new steady-state day as evidence of complete store replacement",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1664",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Expiratory time constant of regional lung emptying",
+  "concept": "Infer relative resistance from passive monoexponential deflation at equal compliance and the same initial volume increment",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1665",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute renal vein thrombosis in nephrotic syndrome",
+  "concept": "Diagnose a renal venous outflow obstruction using unilateral congestion, gross hematuria, a new filtration decline and a nephrotic prothrombotic state",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1666",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure-driven motion of a flail chest segment",
+  "concept": "Infer the direction of motion of a mechanically disconnected rib segment from pleural pressure during spontaneous and positive-pressure breaths",
+  "asks": "pressure tracing"
+ },
+ {
+  "id": "q1667",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Excess thiazide-sensitive sodium chloride reabsorption in Gordon syndrome",
+  "concept": "Identify hyperactivity of the distal convoluted tubule sodium chloride cotransporter from inherited hyperkalemic hypertension and response to selective blockade",
+  "asks": "nephron mechanism"
+ },
+ {
+  "id": "q1668",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Norovirus gastroenteritis in adults",
+  "concept": "Distinguish an acute transmissible viral gastroenteritis from preformed food toxins and inflammatory enteritis using incubation and successive related cases",
+  "asks": "most likely agent"
+ },
+ {
+  "id": "q1669",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inflammation and interpretation of serum retinol",
+  "concept": "Distinguish a transient reduction in circulating vitamin A transport during an acute-phase response from evidence of hepatic vitamin A depletion",
+  "asks": "nutrient biomarker interpretation"
+ },
+ {
+  "id": "q1670",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dyssynergic defecation on anorectal manometry",
+  "concept": "Interpret adequate rectal propulsion with concurrent paradoxical anal pressure rise as failure of coordinated outlet relaxation",
+  "asks": "manometric mechanism"
+ },
+ {
+  "id": "q1671",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of vaginal acidity after menopause",
+  "concept": "Relate a reduction in epithelial glycogen and lactobacillus activity to higher vaginal pH after estrogen withdrawal",
+  "asks": "mucosal physiology"
+ },
+ {
+  "id": "q1672",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adaptation of intestinal transcellular calcium transport to low intake",
+  "concept": "Identify induced duodenal transport that raises fractional calcium absorption during low dietary calcium intake with intact vitamin D metabolism",
+  "asks": "nutritional adaptation"
+ },
+ {
+  "id": "q1673",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Autonomous Leydig-cell stimulation in testotoxicosis",
+  "concept": "Identify a gonadotropin receptor gain of function in familial male-limited precocity with suppressed basal and stimulated gonadotropins",
+  "asks": "receptor mechanism"
+ },
+ {
+  "id": "q1674",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Periovulatory cervical mucus and sperm passage",
+  "concept": "Relate the mucus response to estradiol near ovulation to stretch, crystallization and sperm passage versus luteal mucus",
+  "asks": "cyclic hormone physiology"
+ },
+ {
+  "id": "q1675",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hormone-mediated suppression in somatostatinoma syndrome",
+  "concept": "Unify deficient stimulated insulin, exocrine secretion and gallbladder contraction as effects of one pancreatic neuroendocrine tumor",
+  "asks": "hormone mechanism"
+ },
+ {
+  "id": "q1676",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Metabolizable energy of a mixed diet",
+  "concept": "Distinguish gross ingested, digestible and metabolizable energy using measured stool and urinary losses over a full collection period",
+  "asks": "energy balance"
+ },
+ {
+  "id": "q1677",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Oral hairy leukoplakia",
+  "concept": "Diagnose an EBV-associated corrugated adherent lateral oral lesion in advanced HIV when candidiasis treatment resolves a separate removable plaque",
+  "asks": "oral diagnosis"
+ },
+ {
+  "id": "q1678",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intron retention after a splice donor mutation",
+  "concept": "Localize a loss of normal splicing from the length and sequence of retained RNA between two intact coding exons",
+  "asks": "transcript processing"
+ },
+ {
+  "id": "q1679",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hematocrit dependence of total whole-blood drug concentration",
+  "concept": "Infer a lower measured whole-blood drug level from reduced erythrocyte volume fraction despite unchanged concentration in plasma and in packed cells",
+  "asks": "compartment mass balance"
+ },
+ {
+  "id": "q1680",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing recurrent event rates over unequal observation times",
+  "concept": "Select a count model with exposure-time offset to estimate an event rate ratio from independent counts over person-specific follow-up",
+  "asks": "statistical analysis"
+ },
+ {
+  "id": "q1681",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Change in a group mean with selective repeat measurements",
+  "concept": "Compare the available-visit mean with the paired change among patients observed twice and determine what can be concluded about the missing follow-ups",
+  "asks": "longitudinal data interpretation"
+ },
+ {
+  "id": "q1682",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing an uncertain equipment recall",
+  "concept": "Use lot-specific recall information and an available reliable measurement to address a patient’s concern about a home device without guessing whether their supplies are affected",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1683",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a patient’s hand-hygiene safety concern",
+  "concept": "Acknowledge a patient who speaks up about a missed precaution and correct the immediate omission without shifting responsibility to the patient",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1684",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Resolving confusion about measuring a pediatric oral liquid",
+  "concept": "Elicit how the caregiver is measuring a dose and demonstrate the prescribed volume using a properly graduated oral syringe",
+  "asks": "physician response"
  }
 ]
