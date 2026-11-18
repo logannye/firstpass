@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="207" viewBox="0 0 464 207" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="464" height="207" fill="#fff"/>
+<text x="242" y="20" text-anchor="middle" font-size="15" font-weight="bold">Ganglion cell response</text>
+<text x="13" y="44" text-anchor="start" font-size="11">Spikes/s</text>
+<line x1="68" y1="169" x2="68" y2="45" stroke="#000" stroke-width="1.5"/>
+<line x1="68" y1="169" x2="448" y2="169" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="169" x2="68" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="58" y="173" text-anchor="end" font-size="10">0</text>
+<line x1="64" y1="139" x2="68" y2="139" stroke="#000" stroke-width="1.5"/>
+<text x="58" y="143" text-anchor="end" font-size="10">15</text>
+<line x1="64" y1="109" x2="68" y2="109" stroke="#000" stroke-width="1.5"/>
+<text x="58" y="113" text-anchor="end" font-size="10">30</text>
+<line x1="64" y1="79" x2="68" y2="79" stroke="#000" stroke-width="1.5"/>
+<text x="58" y="83" text-anchor="end" font-size="10">45</text>
+<line x1="64" y1="49" x2="68" y2="49" stroke="#000" stroke-width="1.5"/>
+<text x="58" y="53" text-anchor="end" font-size="10">60</text>
+<rect x="91" y="121" width="45" height="48" fill="#888" stroke="#000" stroke-width="1.5"/>
+<text x="114" y="189" text-anchor="middle" font-size="11">Background</text>
+<rect x="182" y="53" width="45" height="116" fill="#888" stroke="#000" stroke-width="1.5"/>
+<text x="205" y="189" text-anchor="middle" font-size="11">Disk</text>
+<rect x="273" y="155" width="45" height="14" fill="#888" stroke="#000" stroke-width="1.5"/>
+<text x="296" y="189" text-anchor="middle" font-size="11">Ring</text>
+<rect x="364" y="111" width="45" height="58" fill="#888" stroke="#000" stroke-width="1.5"/>
+<text x="387" y="189" text-anchor="middle" font-size="11">Disk + ring</text>
+</svg>

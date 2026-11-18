@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="435" height="222" viewBox="0 0 435 222" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="435" height="222" fill="#fff"/>
+<text x="225" y="19" text-anchor="middle" font-size="14" font-weight="bold">Intracranial pressure response</text>
+<line x1="72" y1="169" x2="72" y2="39.5" stroke="#000" stroke-width="1.5"/>
+<line x1="72" y1="169" x2="408" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="9" y="38" text-anchor="start" font-size="10">mm Hg</text>
+<line x1="68" y1="169" x2="72" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="64" y="173" text-anchor="end" font-size="10">0</text>
+<line x1="68" y1="134" x2="72" y2="134" stroke="#000" stroke-width="1.5"/>
+<text x="64" y="138" text-anchor="end" font-size="10">10</text>
+<line x1="68" y1="99" x2="72" y2="99" stroke="#000" stroke-width="1.5"/>
+<text x="64" y="103" text-anchor="end" font-size="10">20</text>
+<line x1="68" y1="64" x2="72" y2="64" stroke="#000" stroke-width="1.5"/>
+<text x="64" y="68" text-anchor="end" font-size="10">30</text>
+<line x1="72" y1="169" x2="72" y2="173" stroke="#000" stroke-width="1.5"/>
+<text x="72" y="186" text-anchor="middle" font-size="11">0</text>
+<line x1="152" y1="169" x2="152" y2="173" stroke="#000" stroke-width="1.5"/>
+<text x="152" y="186" text-anchor="middle" font-size="11">10</text>
+<line x1="232" y1="169" x2="232" y2="173" stroke="#000" stroke-width="1.5"/>
+<text x="232" y="186" text-anchor="middle" font-size="11">20</text>
+<line x1="312" y1="169" x2="312" y2="173" stroke="#000" stroke-width="1.5"/>
+<text x="312" y="186" text-anchor="middle" font-size="11">30</text>
+<line x1="392" y1="169" x2="392" y2="173" stroke="#000" stroke-width="1.5"/>
+<text x="392" y="186" text-anchor="middle" font-size="11">40</text>
+<path d="M72 148L76 147.8L80 147.7L84 147.5L88 147.3L92 147.1L96 147L100 146.8L104 146.5L108 146.3L112 146.1L116 145.9L120 145.6L124 145.4L128 145.1L132 144.8L136 144.5L140 144.2L144 143.9L148 143.6L152 143.2L156 142.9L160 142.5L164 142.1L168 141.7L172 141.3L176 140.8L180 140.4L184 139.9L188 139.4L192 138.8L196 138.3L200 137.7L204 137.1L208 136.5L212 135.9L216 135.2L220 134.5L224 133.8L228 133L232 132.2L236 131.4L240 130.5L244 129.6L248 128.7L252 127.7L256 126.7L260 125.6L264 124.5L268 123.4L272 122.2L276 120.9L280 119.6L284 118.2L288 116.8L292 115.3L296 113.8L300 112.2L304 110.5L308 108.7L312 106.9L316 105L320 103L324 100.9L328 98.8L332 96.5L336 94.2L340 91.7L344 89.2L348 86.5L352 83.8L356 80.9L360 77.9L364 74.7L368 71.4L372 68L376 64.5L380 60.8L384 56.9L388 52.9L392 48.7" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="237" y="207" text-anchor="middle" font-size="12">Additional intracranial volume (mL)</text>
+</svg>

@@ -2,5 +2,2055 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q1685",
+      "questionHash": "d23029e6bff8d567592a6614fffe38b0ccccba7ac72c087b700ca9866c213ec1",
+      "parts": {
+        "point": "Wasting is low weight for length or height; stunting is low length or height for age. The indices can change at different rates during nutritional recovery, and low weight for age alone does not separate the two.",
+        "right": "Weight for length improves from −2.7 to −0.8, crossing above the wasting threshold, while length for age remains below −2. The child has recovered weight relative to length but remains short for age.",
+        "wrong": {
+          "A": "Weight for length has recovered, but length for age remains below −2. Improved body proportionality does not imply normalization of linear growth.",
+          "B": "Both indices were below −2 at enrollment. The baseline measurements support both anthropometric deficits.",
+          "C": "This reverses the two indices. Length for age remains low, while weight for length has crossed into the reference range.",
+          "D": "A low weight for age alone cannot distinguish a thin child from a short child of appropriate weight for length. The follow-up weight-for-length score is no longer below −2."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Wasting is low weight for length or height; stunting is low length or height for age. The indices can change at different rates during nutritional recovery, and low weight for age alone does not separate the two.",
+          "page": null,
+          "note": "WHO distinguishes low length/height for age, low weight for length/height, and low weight for age in the child growth indicators at https://www.who.int/data/nutrition/nlis/info/malnutrition-in-children. The category changes follow the case’s measured z scores."
+        },
+        {
+          "part": "right",
+          "statement": "Weight for length improves from −2.7 to −0.8, crossing above the wasting threshold, while length for age remains below −2. The child has recovered weight relative to length but remains short for age.",
+          "page": null,
+          "note": "WHO distinguishes low length/height for age, low weight for length/height, and low weight for age in the child growth indicators at https://www.who.int/data/nutrition/nlis/info/malnutrition-in-children. The category changes follow the case’s measured z scores."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Weight for length has recovered, but length for age remains below −2. Improved body proportionality does not imply normalization of linear growth.",
+          "page": null,
+          "note": "WHO distinguishes low length/height for age, low weight for length/height, and low weight for age in the child growth indicators at https://www.who.int/data/nutrition/nlis/info/malnutrition-in-children. The category changes follow the case’s measured z scores."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Both indices were below −2 at enrollment. The baseline measurements support both anthropometric deficits.",
+          "page": null,
+          "note": "WHO distinguishes low length/height for age, low weight for length/height, and low weight for age in the child growth indicators at https://www.who.int/data/nutrition/nlis/info/malnutrition-in-children. The category changes follow the case’s measured z scores."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This reverses the two indices. Length for age remains low, while weight for length has crossed into the reference range.",
+          "page": null,
+          "note": "WHO distinguishes low length/height for age, low weight for length/height, and low weight for age in the child growth indicators at https://www.who.int/data/nutrition/nlis/info/malnutrition-in-children. The category changes follow the case’s measured z scores."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A low weight for age alone cannot distinguish a thin child from a short child of appropriate weight for length. The follow-up weight-for-length score is no longer below −2.",
+          "page": null,
+          "note": "WHO distinguishes low length/height for age, low weight for length/height, and low weight for age in the child growth indicators at https://www.who.int/data/nutrition/nlis/info/malnutrition-in-children. The category changes follow the case’s measured z scores."
+        }
+      ]
+    },
+    {
+      "id": "q1686",
+      "questionHash": "10616f1a585876dee233c4a196abb14e2577ce2124f467b56c5a30ce25420fbd",
+      "parts": {
+        "point": "Nontuberculous mycobacterial cervicofacial lymphadenitis typically affects otherwise well young children and causes slowly progressive, painless unilateral nodal enlargement. The overlying skin can become violaceous as the involved node softens.",
+        "right": "The anatomic site, age, indolent course and minimal systemic illness favor this infection over pyogenic adenitis. Acid-fast organisms narrow the cause to mycobacteria, while species-level testing would settle the distinction from tuberculosis.",
+        "wrong": {
+          "A": "Acute bacterial adenitis more commonly causes tender, warm swelling and fever over days, rather than a painless gradually violaceous node with acid-fast organisms.",
+          "B": "Bartonella can cause subacute regional nodes and granulomas, but acid-fast organisms and this characteristic preschool cervicofacial pattern favor a mycobacterial process.",
+          "C": "Lymphoma can cause persistent nontender nodes, but granulomatous inflammation containing acid-fast organisms and violaceous skin over a softening solitary node support infection.",
+          "E": "Tuberculosis can also cause granulomas with acid-fast bacilli. The isolated, minimally inflammatory submandibular lesion in a healthy preschooler without exposure or thoracic disease favors nontuberculous lymphadenitis; organism identification distinguishes them definitively."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Nontuberculous mycobacterial cervicofacial lymphadenitis typically affects otherwise well young children and causes slowly progressive, painless unilateral nodal enlargement. The overlying skin can become violaceous as the involved node softens.",
+          "page": null,
+          "note": "Pediatric practice guideline: https://doi.org/10.1136/archdischild-2024-328059."
+        },
+        {
+          "part": "right",
+          "statement": "The anatomic site, age, indolent course and minimal systemic illness favor this infection over pyogenic adenitis. Acid-fast organisms narrow the cause to mycobacteria, while species-level testing would settle the distinction from tuberculosis.",
+          "page": null,
+          "note": "Pediatric practice guideline: https://doi.org/10.1136/archdischild-2024-328059."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute bacterial adenitis more commonly causes tender, warm swelling and fever over days, rather than a painless gradually violaceous node with acid-fast organisms.",
+          "page": null,
+          "note": "Pediatric practice guideline: https://doi.org/10.1136/archdischild-2024-328059."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Bartonella can cause subacute regional nodes and granulomas, but acid-fast organisms and this characteristic preschool cervicofacial pattern favor a mycobacterial process.",
+          "page": null,
+          "note": "Pediatric practice guideline: https://doi.org/10.1136/archdischild-2024-328059."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lymphoma can cause persistent nontender nodes, but granulomatous inflammation containing acid-fast organisms and violaceous skin over a softening solitary node support infection.",
+          "page": null,
+          "note": "Pediatric practice guideline: https://doi.org/10.1136/archdischild-2024-328059."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tuberculosis can also cause granulomas with acid-fast bacilli. The isolated, minimally inflammatory submandibular lesion in a healthy preschooler without exposure or thoracic disease favors nontuberculous lymphadenitis; organism identification distinguishes them definitively.",
+          "page": null,
+          "note": "Pediatric practice guideline: https://doi.org/10.1136/archdischild-2024-328059."
+        }
+      ]
+    },
+    {
+      "id": "q1687",
+      "questionHash": "8b357983555697318d750ed043462a482c8cd7e34b178b3e2ebf5e4e533b0031",
+      "parts": {
+        "point": "Vitamin K is needed for functional factors II, VII, IX and X, but not for factor V. Preserved factor V alongside reduced vitamin K–dependent factor activity supports a selective vitamin K problem over profound generalized hepatic synthetic failure.",
+        "right": "Biliary obstruction can impair fat-soluble vitamin absorption. A normal vitamin K–independent liver-derived factor provides a useful internal comparison with the low activities listed.",
+        "wrong": {
+          "A": "Factor V is synthesized in the liver but is not vitamin K dependent. A similar reduction would raise concern for impaired hepatic synthesis or another process.",
+          "C": "Generalized reduction would support broad synthetic or protein-loss dysfunction and would not specifically support a vitamin K–dependent defect.",
+          "D": "Protein C also depends on vitamin K and is produced in the liver. A low level alone does not separate the competing explanations as well as normal factor V."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Vitamin K is needed for functional factors II, VII, IX and X, but not for factor V. Preserved factor V alongside reduced vitamin K–dependent factor activity supports a selective vitamin K problem over profound generalized hepatic synthetic failure.",
+          "page": 69,
+          "note": "Vitamin K dependent factors and differential diagnosis: https://www.merckmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-k-deficiency. The absence of a coexisting condition ordinarily preserves non-vitamin K-dependent factor V in isolated deficiency. See the laboratory findings table at https://pmc.ncbi.nlm.nih.gov/articles/PMC12187499/."
+        },
+        {
+          "part": "right",
+          "statement": "Biliary obstruction can impair fat-soluble vitamin absorption. A normal vitamin K–independent liver-derived factor provides a useful internal comparison with the low activities listed.",
+          "page": 69,
+          "note": "Vitamin K dependent factors and differential diagnosis: https://www.merckmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-k-deficiency. The absence of a coexisting condition ordinarily preserves non-vitamin K-dependent factor V in isolated deficiency. See the laboratory findings table at https://pmc.ncbi.nlm.nih.gov/articles/PMC12187499/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Factor V is synthesized in the liver but is not vitamin K dependent. A similar reduction would raise concern for impaired hepatic synthesis or another process.",
+          "page": 69,
+          "note": "Vitamin K dependent factors and differential diagnosis: https://www.merckmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-k-deficiency. The absence of a coexisting condition ordinarily preserves non-vitamin K-dependent factor V in isolated deficiency. See the laboratory findings table at https://pmc.ncbi.nlm.nih.gov/articles/PMC12187499/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Generalized reduction would support broad synthetic or protein-loss dysfunction and would not specifically support a vitamin K–dependent defect.",
+          "page": 69,
+          "note": "Vitamin K dependent factors and differential diagnosis: https://www.merckmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-k-deficiency. The absence of a coexisting condition ordinarily preserves non-vitamin K-dependent factor V in isolated deficiency. See the laboratory findings table at https://pmc.ncbi.nlm.nih.gov/articles/PMC12187499/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Protein C also depends on vitamin K and is produced in the liver. A low level alone does not separate the competing explanations as well as normal factor V.",
+          "page": 69,
+          "note": "Vitamin K dependent factors and differential diagnosis: https://www.merckmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/vitamin-k-deficiency. The absence of a coexisting condition ordinarily preserves non-vitamin K-dependent factor V in isolated deficiency. See the laboratory findings table at https://pmc.ncbi.nlm.nih.gov/articles/PMC12187499/."
+        }
+      ]
+    },
+    {
+      "id": "q1688",
+      "questionHash": "c1bff56c2373ab7da940cd5283c51bc7ee59d810132825b1bb322382fa372e5d",
+      "parts": {
+        "point": "Inflammation can increase hepatic thrombopoietin production through interleukin-6 signaling. Thrombopoietin stimulates megakaryocyte maturation and platelet production via MPL.",
+        "right": "The mediator is released by hepatocytes and remains effective after interleukin-6 is removed. Loss of the effect with MPL blockade identifies thrombopoietin as the intervening signal.",
+        "wrong": {
+          "A": "Erythropoietin acts principally on erythroid progenitors through its own receptor. It does not account for an MPL-dependent megakaryocyte response.",
+          "B": "G-CSF primarily promotes neutrophil lineage production through the G-CSF receptor. The measured response involves platelet precursors and MPL.",
+          "C": "This protein modulates interleukin-1 signaling rather than serving as the principal MPL ligand for megakaryocyte maturation.",
+          "D": "Stem cell factor acts through KIT on hematopoietic progenitors. MPL blockade specifically implicates a different ligand."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Inflammation can increase hepatic thrombopoietin production through interleukin-6 signaling. Thrombopoietin stimulates megakaryocyte maturation and platelet production via MPL.",
+          "page": null,
+          "note": "Primary mechanistic study of IL-6, hepatic thrombopoietin and inflammatory thrombocytosis: https://pubmed.ncbi.nlm.nih.gov/11675343/."
+        },
+        {
+          "part": "right",
+          "statement": "The mediator is released by hepatocytes and remains effective after interleukin-6 is removed. Loss of the effect with MPL blockade identifies thrombopoietin as the intervening signal.",
+          "page": null,
+          "note": "Primary mechanistic study of IL-6, hepatic thrombopoietin and inflammatory thrombocytosis: https://pubmed.ncbi.nlm.nih.gov/11675343/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Erythropoietin acts principally on erythroid progenitors through its own receptor. It does not account for an MPL-dependent megakaryocyte response.",
+          "page": 119,
+          "note": "Primary mechanistic study of IL-6, hepatic thrombopoietin and inflammatory thrombocytosis: https://pubmed.ncbi.nlm.nih.gov/11675343/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "G-CSF primarily promotes neutrophil lineage production through the G-CSF receptor. The measured response involves platelet precursors and MPL.",
+          "page": 119,
+          "note": "Primary mechanistic study of IL-6, hepatic thrombopoietin and inflammatory thrombocytosis: https://pubmed.ncbi.nlm.nih.gov/11675343/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This protein modulates interleukin-1 signaling rather than serving as the principal MPL ligand for megakaryocyte maturation.",
+          "page": null,
+          "note": "Primary mechanistic study of IL-6, hepatic thrombopoietin and inflammatory thrombocytosis: https://pubmed.ncbi.nlm.nih.gov/11675343/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Stem cell factor acts through KIT on hematopoietic progenitors. MPL blockade specifically implicates a different ligand.",
+          "page": null,
+          "note": "Primary mechanistic study of IL-6, hepatic thrombopoietin and inflammatory thrombocytosis: https://pubmed.ncbi.nlm.nih.gov/11675343/."
+        }
+      ]
+    },
+    {
+      "id": "q1689",
+      "questionHash": "b00ae88bd065ef206bd5af0e478e58d0e71f78d930337597aa427c5c2b6e2558",
+      "parts": {
+        "point": "MYH9-related disease causes congenital macrothrombocytopenia with characteristic myosin-containing neutrophil inclusions. Sensorineural hearing loss, glomerular disease or cataracts may develop.",
+        "right": "Giant platelets can be undercounted by automated analyzers. The inherited pattern plus neutrophil inclusions and renal and auditory findings distinguish the disorder from isolated platelet destruction or a platelet adhesion defect.",
+        "wrong": {
+          "A": "Alport syndrome can produce kidney and auditory disease, but it does not account for inherited giant platelets and neutrophil inclusions.",
+          "B": "Bernard–Soulier syndrome can cause large platelets, but the characteristic neutrophil inclusions, hearing loss and renal involvement favor MYH9-related disease.",
+          "C": "ITP may produce large young platelets, but it does not explain a familial lifelong phenotype with characteristic leukocyte inclusions and extrahematologic findings.",
+          "E": "Wiskott–Aldrich syndrome is an X-linked immunodeficiency that typically produces small rather than giant platelets and often eczema or recurrent infections."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "MYH9-related disease causes congenital macrothrombocytopenia with characteristic myosin-containing neutrophil inclusions. Sensorineural hearing loss, glomerular disease or cataracts may develop.",
+          "page": null,
+          "note": "GeneReviews, MYH9-related disease: https://www.ncbi.nlm.nih.gov/books/NBK2689/."
+        },
+        {
+          "part": "right",
+          "statement": "Giant platelets can be undercounted by automated analyzers. The inherited pattern plus neutrophil inclusions and renal and auditory findings distinguish the disorder from isolated platelet destruction or a platelet adhesion defect.",
+          "page": null,
+          "note": "GeneReviews, MYH9-related disease: https://www.ncbi.nlm.nih.gov/books/NBK2689/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alport syndrome can produce kidney and auditory disease, but it does not account for inherited giant platelets and neutrophil inclusions.",
+          "page": 615,
+          "note": "GeneReviews, MYH9-related disease: https://www.ncbi.nlm.nih.gov/books/NBK2689/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Bernard–Soulier syndrome can cause large platelets, but the characteristic neutrophil inclusions, hearing loss and renal involvement favor MYH9-related disease.",
+          "page": 432,
+          "note": "GeneReviews, MYH9-related disease: https://www.ncbi.nlm.nih.gov/books/NBK2689/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "ITP may produce large young platelets, but it does not explain a familial lifelong phenotype with characteristic leukocyte inclusions and extrahematologic findings.",
+          "page": 432,
+          "note": "GeneReviews, MYH9-related disease: https://www.ncbi.nlm.nih.gov/books/NBK2689/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Wiskott–Aldrich syndrome is an X-linked immunodeficiency that typically produces small rather than giant platelets and often eczema or recurrent infections.",
+          "page": 115,
+          "note": "GeneReviews, MYH9-related disease: https://www.ncbi.nlm.nih.gov/books/NBK2689/."
+        }
+      ]
+    },
+    {
+      "id": "q1690",
+      "questionHash": "e30cfd260b61174aec27a3395c2749ef3b3043b37d689d00a269662472e8f5e1",
+      "parts": {
+        "point": "The Richardson phenotype of progressive supranuclear palsy features early postural instability with falls, axial parkinsonism and vertical supranuclear gaze dysfunction. Reflex vertical movements may initially exceed voluntary range.",
+        "right": "His impaired voluntary downgaze, relatively preserved vestibularly elicited movement and early backward falls identify a supranuclear ocular motor and postural syndrome, supported by limited levodopa benefit.",
+        "wrong": {
+          "A": "Corticobasal syndrome usually produces markedly asymmetric limb dysfunction, apraxia, cortical sensory loss or alien-limb phenomena. Early axial falls with a vertical supranuclear gaze disorder favor the Richardson presentation.",
+          "B": "Early repeated backward falls, severe axial features, vertical supranuclear gaze palsy and poor levodopa response are atypical for early idiopathic Parkinson disease.",
+          "C": "Lewy body dementia often has early cognitive fluctuations, visual hallucinations or REM sleep behavior symptoms. The defining signs here are the eye-movement disorder and early postural instability.",
+          "D": "Multiple system atrophy commonly features early autonomic failure, and can include cerebellar signs. Vertical supranuclear paresis with early backward falls favors PSP.",
+          "E": "Gait and cognition can be affected in hydrocephalus, but disproportionate voluntary vertical gaze impairment and axial rigidity are not its characteristic syndrome."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The Richardson phenotype of progressive supranuclear palsy features early postural instability with falls, axial parkinsonism and vertical supranuclear gaze dysfunction. Reflex vertical movements may initially exceed voluntary range.",
+          "page": 534,
+          "note": "Movement Disorder Society clinical diagnostic criteria: https://doi.org/10.1002/mds.26987."
+        },
+        {
+          "part": "right",
+          "statement": "His impaired voluntary downgaze, relatively preserved vestibularly elicited movement and early backward falls identify a supranuclear ocular motor and postural syndrome, supported by limited levodopa benefit.",
+          "page": 534,
+          "note": "Movement Disorder Society clinical diagnostic criteria: https://doi.org/10.1002/mds.26987."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Corticobasal syndrome usually produces markedly asymmetric limb dysfunction, apraxia, cortical sensory loss or alien-limb phenomena. Early axial falls with a vertical supranuclear gaze disorder favor the Richardson presentation.",
+          "page": null,
+          "note": "Primary consensus criteria for corticobasal degeneration: https://doi.org/10.1212/WNL.0b013e31827f0fd1. Movement Disorder Society clinical diagnostic criteria: https://doi.org/10.1002/mds.26987."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Early repeated backward falls, severe axial features, vertical supranuclear gaze palsy and poor levodopa response are atypical for early idiopathic Parkinson disease.",
+          "page": 534,
+          "note": "Movement Disorder Society clinical diagnostic criteria: https://doi.org/10.1002/mds.26987."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lewy body dementia often has early cognitive fluctuations, visual hallucinations or REM sleep behavior symptoms. The defining signs here are the eye-movement disorder and early postural instability.",
+          "page": 535,
+          "note": "Movement Disorder Society clinical diagnostic criteria: https://doi.org/10.1002/mds.26987."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Multiple system atrophy commonly features early autonomic failure, and can include cerebellar signs. Vertical supranuclear paresis with early backward falls favors PSP.",
+          "page": null,
+          "note": "Movement Disorder Society clinical diagnostic criteria: https://doi.org/10.1002/mds.26987."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Gait and cognition can be affected in hydrocephalus, but disproportionate voluntary vertical gaze impairment and axial rigidity are not its characteristic syndrome.",
+          "page": null,
+          "note": "Movement Disorder Society clinical diagnostic criteria: https://doi.org/10.1002/mds.26987."
+        }
+      ]
+    },
+    {
+      "id": "q1691",
+      "questionHash": "26df39b478d187f7abdee3acb1def7fdafdbbe776415159977aaaaad8d8bc890",
+      "parts": {
+        "point": "Circulating alpha-tocopherol is carried with lipoproteins. In marked hyperlipidemia, its absolute serum concentration may look adequate despite a low vitamin E-to-total-lipid ratio and tissue deficiency.",
+        "right": "Cholestasis raises concern for malabsorption, while neurologic findings are compatible with vitamin E deficiency. Comparing tocopherol with total lipids addresses the specific analytical problem raised by hyperlipidemia.",
+        "wrong": {
+          "A": "A high ratio indicates relatively abundant vitamin E for the circulating lipid pool. It would not support deficiency as the cause of the neuropathy.",
+          "C": "Reduced retinol relative to its carrier raises a question about vitamin A status. Vitamin A deficiency primarily causes visual and epithelial findings rather than this sensory ataxic neuropathy.",
+          "D": "Repeating the unadjusted concentration would reproduce the original limitation: increased circulating lipids can conceal insufficient vitamin E relative to its carrier pool.",
+          "E": "This pattern reflects increased circulating lipid carrier with preserved relative vitamin E status. It is less supportive of a vitamin E deficiency neuropathy."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Circulating alpha-tocopherol is carried with lipoproteins. In marked hyperlipidemia, its absolute serum concentration may look adequate despite a low vitamin E-to-total-lipid ratio and tissue deficiency.",
+          "page": null,
+          "note": "Primary clinical study of cholestatic children with normal absolute serum vitamin E despite deficiency: https://pubmed.ncbi.nlm.nih.gov/6709026/."
+        },
+        {
+          "part": "right",
+          "statement": "Cholestasis raises concern for malabsorption, while neurologic findings are compatible with vitamin E deficiency. Comparing tocopherol with total lipids addresses the specific analytical problem raised by hyperlipidemia.",
+          "page": null,
+          "note": "Primary clinical study of cholestatic children with normal absolute serum vitamin E despite deficiency: https://pubmed.ncbi.nlm.nih.gov/6709026/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A high ratio indicates relatively abundant vitamin E for the circulating lipid pool. It would not support deficiency as the cause of the neuropathy.",
+          "page": null,
+          "note": "Primary clinical study of cholestatic children with normal absolute serum vitamin E despite deficiency: https://pubmed.ncbi.nlm.nih.gov/6709026/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Reduced retinol relative to its carrier raises a question about vitamin A status. Vitamin A deficiency primarily causes visual and epithelial findings rather than this sensory ataxic neuropathy.",
+          "page": 64,
+          "note": "Primary clinical study of cholestatic children with normal absolute serum vitamin E despite deficiency: https://pubmed.ncbi.nlm.nih.gov/6709026/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Repeating the unadjusted concentration would reproduce the original limitation: increased circulating lipids can conceal insufficient vitamin E relative to its carrier pool.",
+          "page": null,
+          "note": "Primary clinical study of cholestatic children with normal absolute serum vitamin E despite deficiency: https://pubmed.ncbi.nlm.nih.gov/6709026/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This pattern reflects increased circulating lipid carrier with preserved relative vitamin E status. It is less supportive of a vitamin E deficiency neuropathy.",
+          "page": null,
+          "note": "Primary clinical study of cholestatic children with normal absolute serum vitamin E despite deficiency: https://pubmed.ncbi.nlm.nih.gov/6709026/."
+        }
+      ]
+    },
+    {
+      "id": "q1692",
+      "questionHash": "a33a0df340f6a75ba19e518391db53815b883c5534af19f87ba41c4435f0e3a1",
+      "parts": {
+        "point": "Ideomotor apraxia impairs performance of learned skilled gestures, especially pantomime, despite sufficient strength, sensation, understanding and recognition. Dominant-hemisphere praxis networks are commonly involved.",
+        "right": "Correctly naming the object and demonstrating better use of the actual tool separate the command-based gesture deficit from agnosia, aphasia or paresis.",
+        "wrong": {
+          "B": "The patient correctly identifies the key and its use, excluding a visual object-recognition deficit as the explanation.",
+          "C": "Position sense in the tested hand is normal. A proprioceptive deficit would also interfere more broadly with coordinated movement.",
+          "D": "The tested hand has normal strength and can turn the actual key. Weakness would not selectively affect pantomime.",
+          "E": "His naming and appropriate explanation of the task indicate comprehension; the errors concern the configuration of a learned action."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ideomotor apraxia impairs performance of learned skilled gestures, especially pantomime, despite sufficient strength, sensation, understanding and recognition. Dominant-hemisphere praxis networks are commonly involved.",
+          "page": null,
+          "note": "Large lesion–symptom mapping study of ideomotor apraxia: https://pubmed.ncbi.nlm.nih.gov/22989580/."
+        },
+        {
+          "part": "right",
+          "statement": "Correctly naming the object and demonstrating better use of the actual tool separate the command-based gesture deficit from agnosia, aphasia or paresis.",
+          "page": null,
+          "note": "Large lesion–symptom mapping study of ideomotor apraxia: https://pubmed.ncbi.nlm.nih.gov/22989580/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The patient correctly identifies the key and its use, excluding a visual object-recognition deficit as the explanation.",
+          "page": null,
+          "note": "Large lesion–symptom mapping study of ideomotor apraxia: https://pubmed.ncbi.nlm.nih.gov/22989580/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Position sense in the tested hand is normal. A proprioceptive deficit would also interfere more broadly with coordinated movement.",
+          "page": null,
+          "note": "Large lesion–symptom mapping study of ideomotor apraxia: https://pubmed.ncbi.nlm.nih.gov/22989580/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The tested hand has normal strength and can turn the actual key. Weakness would not selectively affect pantomime.",
+          "page": null,
+          "note": "Large lesion–symptom mapping study of ideomotor apraxia: https://pubmed.ncbi.nlm.nih.gov/22989580/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "His naming and appropriate explanation of the task indicate comprehension; the errors concern the configuration of a learned action.",
+          "page": null,
+          "note": "Large lesion–symptom mapping study of ideomotor apraxia: https://pubmed.ncbi.nlm.nih.gov/22989580/."
+        }
+      ]
+    },
+    {
+      "id": "q1693",
+      "questionHash": "4ce940f924b7d359d8555fd937d3b07d8fce5add974ec7bc743b2568df9df43e",
+      "parts": {
+        "point": "On-center retinal ganglion cells increase firing when the center is illuminated and are opposed by illumination of the surrounding region. Uniform illumination can evoke a smaller response than an isolated contrast edge.",
+        "right": "Center light alone raises firing above background, while the ring alone suppresses it. Combining them moves the firing rate toward baseline, demonstrating center–surround antagonism.",
+        "wrong": {
+          "A": "If both regions were excitatory, adding the surround would generally increase rather than reduce the response to center illumination.",
+          "C": "This organization predicts reduced firing to center light and increased firing to surround light, the reverse of the observations.",
+          "D": "The large rise above baseline with center illumination contradicts an inhibitory center."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "On-center retinal ganglion cells increase firing when the center is illuminated and are opposed by illumination of the surrounding region. Uniform illumination can evoke a smaller response than an isolated contrast edge.",
+          "page": null,
+          "note": "Neuroscience, retinal ganglion center-surround responses: https://www.ncbi.nlm.nih.gov/books/NBK11064/. The original mammalian ganglion-cell receptive-field study characterizes center–surround antagonism: https://doi.org/10.1152/jn.1953.16.1.37."
+        },
+        {
+          "part": "right",
+          "statement": "Center light alone raises firing above background, while the ring alone suppresses it. Combining them moves the firing rate toward baseline, demonstrating center–surround antagonism.",
+          "page": null,
+          "note": "Neuroscience, retinal ganglion center-surround responses: https://www.ncbi.nlm.nih.gov/books/NBK11064/. The original mammalian ganglion-cell receptive-field study characterizes center–surround antagonism: https://doi.org/10.1152/jn.1953.16.1.37."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "If both regions were excitatory, adding the surround would generally increase rather than reduce the response to center illumination.",
+          "page": null,
+          "note": "Neuroscience, retinal ganglion center-surround responses: https://www.ncbi.nlm.nih.gov/books/NBK11064/. The original mammalian ganglion-cell receptive-field study characterizes center–surround antagonism: https://doi.org/10.1152/jn.1953.16.1.37."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This organization predicts reduced firing to center light and increased firing to surround light, the reverse of the observations.",
+          "page": null,
+          "note": "Neuroscience, retinal ganglion center-surround responses: https://www.ncbi.nlm.nih.gov/books/NBK11064/. The original mammalian ganglion-cell receptive-field study characterizes center–surround antagonism: https://doi.org/10.1152/jn.1953.16.1.37."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The large rise above baseline with center illumination contradicts an inhibitory center.",
+          "page": null,
+          "note": "Neuroscience, retinal ganglion center-surround responses: https://www.ncbi.nlm.nih.gov/books/NBK11064/. The original mammalian ganglion-cell receptive-field study characterizes center–surround antagonism: https://doi.org/10.1152/jn.1953.16.1.37."
+        }
+      ]
+    },
+    {
+      "id": "q1694",
+      "questionHash": "b20a7a30d0e1e428360e869f7db1dcfaee79d350be58e32e47ca744b88157e58",
+      "parts": {
+        "point": "An intact skull has limited capacity to accommodate additional volume. Early displacement of CSF and venous blood buffers pressure; as that reserve is used up, intracranial compliance falls and pressure rises steeply.",
+        "right": "The plotted equal volume increments produce increasingly unequal pressure changes. The smaller late value of ΔV/ΔP indicates exhausted compensation, even without increased CSF formation.",
+        "wrong": {
+          "A": "More available compensatory displacement would reduce the pressure rise for a given added volume. The late segment is steeper.",
+          "B": "Greater remaining venous reserve would improve accommodation. The steep segment indicates that compensatory reserve has diminished.",
+          "D": "An expanding skull would increase the space available and blunt pressure changes. The adult skull is intact over this short interval.",
+          "E": "Compliance is volume change divided by pressure change. A larger pressure rise for the same volume increment means lower compliance."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An intact skull has limited capacity to accommodate additional volume. Early displacement of CSF and venous blood buffers pressure; as that reserve is used up, intracranial compliance falls and pressure rises steeply.",
+          "page": null,
+          "note": "Monro–Kellie physiology and intracranial compliance: https://www.ncbi.nlm.nih.gov/books/NBK542298/."
+        },
+        {
+          "part": "right",
+          "statement": "The plotted equal volume increments produce increasingly unequal pressure changes. The smaller late value of ΔV/ΔP indicates exhausted compensation, even without increased CSF formation.",
+          "page": null,
+          "note": "Monro–Kellie physiology and intracranial compliance: https://www.ncbi.nlm.nih.gov/books/NBK542298/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "More available compensatory displacement would reduce the pressure rise for a given added volume. The late segment is steeper.",
+          "page": null,
+          "note": "Monro–Kellie physiology and intracranial compliance: https://www.ncbi.nlm.nih.gov/books/NBK542298/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Greater remaining venous reserve would improve accommodation. The steep segment indicates that compensatory reserve has diminished.",
+          "page": null,
+          "note": "Monro–Kellie physiology and intracranial compliance: https://www.ncbi.nlm.nih.gov/books/NBK542298/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An expanding skull would increase the space available and blunt pressure changes. The adult skull is intact over this short interval.",
+          "page": null,
+          "note": "Monro–Kellie physiology and intracranial compliance: https://www.ncbi.nlm.nih.gov/books/NBK542298/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Compliance is volume change divided by pressure change. A larger pressure rise for the same volume increment means lower compliance.",
+          "page": null,
+          "note": "Monro–Kellie physiology and intracranial compliance: https://www.ncbi.nlm.nih.gov/books/NBK542298/."
+        }
+      ]
+    },
+    {
+      "id": "q1695",
+      "questionHash": "eb45b9dbfdc22f5886d2d6b9c5f5a4587fe71f5dc971dee10d34000252415c3f",
+      "parts": {
+        "point": "A Monteggia injury pairs ulnar fracture or plastic deformation with radial head dislocation. A line through the proximal radius should meet the capitellum on appropriate views.",
+        "right": "Both elbow projections show loss of radiocapitellar alignment in addition to the proximal ulnar fracture. Imaging only the site of the shaft fracture can miss the joint injury.",
+        "wrong": {
+          "A": "A Galeazzi injury combines a radial shaft fracture with distal radioulnar joint disruption. The fractured shaft here is ulnar and the disrupted articulation is proximal.",
+          "B": "This would leave radiocapitellar alignment intact. The abnormal relationship of the radial head and capitellum is an additional injury.",
+          "D": "Traction-related radial head subluxation in a younger child does not account for an angulated proximal ulnar fracture after a fall.",
+          "E": "This involves the distal humerus. The imaging localizes the fracture to the proximal ulna with a dislocated radial head."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A Monteggia injury pairs ulnar fracture or plastic deformation with radial head dislocation. A line through the proximal radius should meet the capitellum on appropriate views.",
+          "page": null,
+          "note": "Royal Children’s Hospital guideline: https://www.rch.org.au/clinicalguide/guideline_index/fractures/Monteggia_fracturedislocations_Emergency_Department_setting/."
+        },
+        {
+          "part": "right",
+          "statement": "Both elbow projections show loss of radiocapitellar alignment in addition to the proximal ulnar fracture. Imaging only the site of the shaft fracture can miss the joint injury.",
+          "page": null,
+          "note": "Royal Children’s Hospital guideline: https://www.rch.org.au/clinicalguide/guideline_index/fractures/Monteggia_fracturedislocations_Emergency_Department_setting/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A Galeazzi injury combines a radial shaft fracture with distal radioulnar joint disruption. The fractured shaft here is ulnar and the disrupted articulation is proximal.",
+          "page": null,
+          "note": "Royal Children’s Hospital guideline: https://www.rch.org.au/clinicalguide/guideline_index/fractures/Monteggia_fracturedislocations_Emergency_Department_setting/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would leave radiocapitellar alignment intact. The abnormal relationship of the radial head and capitellum is an additional injury.",
+          "page": null,
+          "note": "Royal Children’s Hospital guideline: https://www.rch.org.au/clinicalguide/guideline_index/fractures/Monteggia_fracturedislocations_Emergency_Department_setting/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Traction-related radial head subluxation in a younger child does not account for an angulated proximal ulnar fracture after a fall.",
+          "page": null,
+          "note": "Royal Children’s Hospital guideline: https://www.rch.org.au/clinicalguide/guideline_index/fractures/Monteggia_fracturedislocations_Emergency_Department_setting/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This involves the distal humerus. The imaging localizes the fracture to the proximal ulna with a dislocated radial head.",
+          "page": null,
+          "note": "Royal Children’s Hospital guideline: https://www.rch.org.au/clinicalguide/guideline_index/fractures/Monteggia_fracturedislocations_Emergency_Department_setting/."
+        }
+      ]
+    },
+    {
+      "id": "q1696",
+      "questionHash": "73ae1c378d39d5fc83dab51ec65df566a9b38db8cc7223f69c64804090efc088",
+      "parts": {
+        "point": "The short head of biceps femoris originates on the femur and crosses only the knee. Unlike the true hamstrings arising from the ischial tuberosity, its proximal attachment is spared by an ischial avulsion.",
+        "right": "The preserved contraction must flex the knee laterally despite loss of pelvic attachments. That combination identifies the short head rather than the long head or medial hamstrings.",
+        "wrong": {
+          "A": "The long head originates at the ischial tuberosity, crosses hip and knee, and is affected by the proximal avulsion.",
+          "C": "Semimembranosus originates on the ischial tuberosity and contributes to medial knee flexion. The preserved component lies laterally and has no pelvic origin.",
+          "D": "Semitendinosus also arises from the ischial tuberosity, so its proximal attachment is disrupted."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The short head of biceps femoris originates on the femur and crosses only the knee. Unlike the true hamstrings arising from the ischial tuberosity, its proximal attachment is spared by an ischial avulsion.",
+          "page": null,
+          "note": "Anatomy of the posterior thigh: https://www.ncbi.nlm.nih.gov/books/NBK542215/."
+        },
+        {
+          "part": "right",
+          "statement": "The preserved contraction must flex the knee laterally despite loss of pelvic attachments. That combination identifies the short head rather than the long head or medial hamstrings.",
+          "page": null,
+          "note": "Anatomy of the posterior thigh: https://www.ncbi.nlm.nih.gov/books/NBK542215/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The long head originates at the ischial tuberosity, crosses hip and knee, and is affected by the proximal avulsion.",
+          "page": null,
+          "note": "Anatomy of the posterior thigh: https://www.ncbi.nlm.nih.gov/books/NBK542215/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Semimembranosus originates on the ischial tuberosity and contributes to medial knee flexion. The preserved component lies laterally and has no pelvic origin.",
+          "page": null,
+          "note": "Anatomy of the posterior thigh: https://www.ncbi.nlm.nih.gov/books/NBK542215/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Semitendinosus also arises from the ischial tuberosity, so its proximal attachment is disrupted.",
+          "page": null,
+          "note": "Anatomy of the posterior thigh: https://www.ncbi.nlm.nih.gov/books/NBK542215/."
+        }
+      ]
+    },
+    {
+      "id": "q1697",
+      "questionHash": "d85b6ed1138cb0875da5c8afa69951ac7fc754cd0347086f1bb2eec10f0236ed",
+      "parts": {
+        "point": "Eczema herpeticum is cutaneous HSV infection arising on vulnerable skin, often at sites of atopic dermatitis. Painful monomorphic vesicles and punched-out erosions with fever help identify it.",
+        "right": "The change from familiar pruritic plaques to rapidly spreading tender round erosions, together with recent HSV contact, favors eczema herpeticum rather than uncomplicated eczema or impetigo.",
+        "wrong": {
+          "A": "Bullous impetigo generally produces fragile larger blisters that rupture with collarettes or crust. Painful uniform punched-out erosions on eczematous skin favor HSV.",
+          "C": "Molluscum produces more persistent dome-shaped umbilicated papules. It would not explain an abrupt febrile eruption of painful erosions.",
+          "D": "Enterovirus can affect eczematous skin, but typical oral or acral involvement would lend support. The lesion morphology, pain, and household HSV exposure favor eczema herpeticum.",
+          "E": "Varicella characteristically causes successive crops of lesions in different stages with prominent truncal involvement. Here the lesions are monomorphic and concentrated in painful eczematous skin.",
+          "F": "A typical flare is pruritic and eczematous; high fever and uniform painful erosions suggest superimposed infection."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Eczema herpeticum is cutaneous HSV infection arising on vulnerable skin, often at sites of atopic dermatitis. Painful monomorphic vesicles and punched-out erosions with fever help identify it.",
+          "page": null,
+          "note": "DermNet clinical review: https://dermnetnz.org/topics/eczema-herpeticum."
+        },
+        {
+          "part": "right",
+          "statement": "The change from familiar pruritic plaques to rapidly spreading tender round erosions, together with recent HSV contact, favors eczema herpeticum rather than uncomplicated eczema or impetigo.",
+          "page": null,
+          "note": "DermNet clinical review: https://dermnetnz.org/topics/eczema-herpeticum."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bullous impetigo generally produces fragile larger blisters that rupture with collarettes or crust. Painful uniform punched-out erosions on eczematous skin favor HSV.",
+          "page": null,
+          "note": "DermNet clinical review: https://dermnetnz.org/topics/eczema-herpeticum."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Molluscum produces more persistent dome-shaped umbilicated papules. It would not explain an abrupt febrile eruption of painful erosions.",
+          "page": 487,
+          "note": "DermNet clinical review: https://dermnetnz.org/topics/eczema-herpeticum."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Enterovirus can affect eczematous skin, but typical oral or acral involvement would lend support. The lesion morphology, pain, and household HSV exposure favor eczema herpeticum.",
+          "page": null,
+          "note": "DermNet clinical review: https://dermnetnz.org/topics/eczema-herpeticum."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Varicella characteristically causes successive crops of lesions in different stages with prominent truncal involvement. Here the lesions are monomorphic and concentrated in painful eczematous skin.",
+          "page": 162,
+          "note": "DermNet clinical review: https://dermnetnz.org/topics/eczema-herpeticum."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "A typical flare is pruritic and eczematous; high fever and uniform painful erosions suggest superimposed infection.",
+          "page": null,
+          "note": "DermNet clinical review: https://dermnetnz.org/topics/eczema-herpeticum."
+        }
+      ]
+    },
+    {
+      "id": "q1698",
+      "questionHash": "7d54b334f1c3b1f3fd3fa5dff93f5a1227f55867e5668e99ee2e06090d9e53db",
+      "parts": {
+        "point": "Restoring muscle glycogen after exercise is accompanied by increased muscle water. Consequently short-term weight gain during carbohydrate repletion can exceed the mass of stored carbohydrate itself.",
+        "right": "The matched energy intake and stable fat mass argue against adipose gain. Documented glycogen recovery and the rise in total body water explain the early increase in scale weight.",
+        "wrong": {
+          "A": "Energy intake is matched to expenditure, and measured fat mass is stable. The rapid increase tracks water and glycogen recovery instead.",
+          "B": "Sodium intake and serum sodium are stable, and edema is absent. The observed muscle and water changes point to glycogen-associated water.",
+          "D": "New contractile protein is not the dominant explanation for this magnitude of acute weight change. Water increases while muscle glycogen is being restored."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Restoring muscle glycogen after exercise is accompanied by increased muscle water. Consequently short-term weight gain during carbohydrate repletion can exceed the mass of stored carbohydrate itself.",
+          "page": null,
+          "note": "Human exercise recovery measurements of glycogen and water: https://pubmed.ncbi.nlm.nih.gov/25911631/."
+        },
+        {
+          "part": "right",
+          "statement": "The matched energy intake and stable fat mass argue against adipose gain. Documented glycogen recovery and the rise in total body water explain the early increase in scale weight.",
+          "page": null,
+          "note": "Human exercise recovery measurements of glycogen and water: https://pubmed.ncbi.nlm.nih.gov/25911631/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Energy intake is matched to expenditure, and measured fat mass is stable. The rapid increase tracks water and glycogen recovery instead.",
+          "page": null,
+          "note": "Human exercise recovery measurements of glycogen and water: https://pubmed.ncbi.nlm.nih.gov/25911631/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Sodium intake and serum sodium are stable, and edema is absent. The observed muscle and water changes point to glycogen-associated water.",
+          "page": null,
+          "note": "Human exercise recovery measurements of glycogen and water: https://pubmed.ncbi.nlm.nih.gov/25911631/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "New contractile protein is not the dominant explanation for this magnitude of acute weight change. Water increases while muscle glycogen is being restored.",
+          "page": null,
+          "note": "Human exercise recovery measurements of glycogen and water: https://pubmed.ncbi.nlm.nih.gov/25911631/."
+        }
+      ]
+    },
+    {
+      "id": "q1699",
+      "questionHash": "a4ecba7ddfa04970e13fef3b40efe9aff92153db03f751fa3d11fe74609cc63f",
+      "parts": {
+        "point": "In cor triatriatum sinistrum, a membrane divides the left atrium into a pulmonary venous compartment and a compartment containing the appendage and mitral valve. Restriction at its opening can mimic mitral stenosis.",
+        "right": "The gradient and accelerated flow occur at the intra-atrial membrane, and both the appendage and normal mitral valve lie downstream. Their anatomical relation distinguishes this defect from a supramitral ring.",
+        "wrong": {
+          "A": "An atrial septal defect permits flow between right and left atria. It does not partition the left atrium into pulmonary venous and mitral compartments.",
+          "C": "This anomaly routes all pulmonary veins to a systemic vein or the right atrium. Here all four veins reach a left atrial chamber.",
+          "D": "Rheumatic disease causes leaflet and commissural abnormalities at the valve. The observed gradient lies upstream of a structurally normal mitral valve.",
+          "E": "A supramitral ring is typically close to the mitral valve and distal to the left atrial appendage. The appendage here lies with the mitral valve, separated from the pulmonary venous chamber."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In cor triatriatum sinistrum, a membrane divides the left atrium into a pulmonary venous compartment and a compartment containing the appendage and mitral valve. Restriction at its opening can mimic mitral stenosis.",
+          "page": null,
+          "note": "Human echocardiographic assessment of pulmonary venous flow in cor triatriatum: https://pubmed.ncbi.nlm.nih.gov/8291291/."
+        },
+        {
+          "part": "right",
+          "statement": "The gradient and accelerated flow occur at the intra-atrial membrane, and both the appendage and normal mitral valve lie downstream. Their anatomical relation distinguishes this defect from a supramitral ring.",
+          "page": null,
+          "note": "Human echocardiographic assessment of pulmonary venous flow in cor triatriatum: https://pubmed.ncbi.nlm.nih.gov/8291291/. The Society of Thoracic Surgeons describes the membrane and pulmonary venous chamber at https://consult.sts.org/sts/view/Cardiac-and-Congenital/1864103/1.8.0/Anomalies_of_Pulmonary_Venous_Connection_and_Cor_Triatriatum."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An atrial septal defect permits flow between right and left atria. It does not partition the left atrium into pulmonary venous and mitral compartments.",
+          "page": 301,
+          "note": "Human echocardiographic assessment of pulmonary venous flow in cor triatriatum: https://pubmed.ncbi.nlm.nih.gov/8291291/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This anomaly routes all pulmonary veins to a systemic vein or the right atrium. Here all four veins reach a left atrial chamber.",
+          "page": null,
+          "note": "Human echocardiographic assessment of pulmonary venous flow in cor triatriatum: https://pubmed.ncbi.nlm.nih.gov/8291291/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Rheumatic disease causes leaflet and commissural abnormalities at the valve. The observed gradient lies upstream of a structurally normal mitral valve.",
+          "page": 295,
+          "note": "Human echocardiographic assessment of pulmonary venous flow in cor triatriatum: https://pubmed.ncbi.nlm.nih.gov/8291291/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A supramitral ring is typically close to the mitral valve and distal to the left atrial appendage. The appendage here lies with the mitral valve, separated from the pulmonary venous chamber.",
+          "page": null,
+          "note": "Human echocardiographic assessment of pulmonary venous flow in cor triatriatum: https://pubmed.ncbi.nlm.nih.gov/8291291/. The Society of Thoracic Surgeons describes the membrane and pulmonary venous chamber at https://consult.sts.org/sts/view/Cardiac-and-Congenital/1864103/1.8.0/Anomalies_of_Pulmonary_Venous_Connection_and_Cor_Triatriatum."
+        }
+      ]
+    },
+    {
+      "id": "q1700",
+      "questionHash": "eba15b57451160de00c5689fdf14b4f993cc913f4e5aa4229245ae89d1a5afb9",
+      "parts": {
+        "point": "Carbohydrate-derived carbon can be used for hepatic de novo fatty acid synthesis. The liver exports triglyceride in VLDL containing one nonexchangeable apoB-100 molecule per particle, whereas intestinal chylomicrons contain apoB-48.",
+        "right": "The tracer identifies palmitate made from dietary carbohydrate and the sample identifies hepatic secretion before remodeling. These conditions make apoB-100 the appropriate structural marker of the nascent carrier.",
+        "wrong": {
+          "A": "ApoA-I is the major structural protein of HDL and activates LCAT. It is not the nonexchangeable structural protein of newly secreted hepatic triglyceride-rich particles.",
+          "B": "ApoB-48 is the structural protein of intestinal chylomicrons. The labeled fatty acid here has been synthesized and exported by liver.",
+          "D": "ApoC-II activates lipoprotein lipase and is exchangeable between particles. It would not specifically capture the requested hepatic structural scaffold.",
+          "E": "ApoE mediates remnant recognition and can be exchanged among lipoproteins. It is not the nonexchangeable structural protein of nascent VLDL."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Carbohydrate-derived carbon can be used for hepatic de novo fatty acid synthesis. The liver exports triglyceride in VLDL containing one nonexchangeable apoB-100 molecule per particle, whereas intestinal chylomicrons contain apoB-48.",
+          "page": 91,
+          "note": "Human stable isotope tracing of VLDL-triglyceride sources: https://pubmed.ncbi.nlm.nih.gov/16929033/. Direct measurement established a single apoB molecule per plasma VLDL particle: https://pubmed.ncbi.nlm.nih.gov/3241122/."
+        },
+        {
+          "part": "right",
+          "statement": "The tracer identifies palmitate made from dietary carbohydrate and the sample identifies hepatic secretion before remodeling. These conditions make apoB-100 the appropriate structural marker of the nascent carrier.",
+          "page": 91,
+          "note": "Human stable isotope tracing of VLDL-triglyceride sources: https://pubmed.ncbi.nlm.nih.gov/16929033/. Direct measurement established a single apoB molecule per plasma VLDL particle: https://pubmed.ncbi.nlm.nih.gov/3241122/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "ApoA-I is the major structural protein of HDL and activates LCAT. It is not the nonexchangeable structural protein of newly secreted hepatic triglyceride-rich particles.",
+          "page": 91,
+          "note": "Human stable isotope tracing of VLDL-triglyceride sources: https://pubmed.ncbi.nlm.nih.gov/16929033/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "ApoB-48 is the structural protein of intestinal chylomicrons. The labeled fatty acid here has been synthesized and exported by liver.",
+          "page": 91,
+          "note": "Human stable isotope tracing of VLDL-triglyceride sources: https://pubmed.ncbi.nlm.nih.gov/16929033/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "ApoC-II activates lipoprotein lipase and is exchangeable between particles. It would not specifically capture the requested hepatic structural scaffold.",
+          "page": 91,
+          "note": "Human stable isotope tracing of VLDL-triglyceride sources: https://pubmed.ncbi.nlm.nih.gov/16929033/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "ApoE mediates remnant recognition and can be exchanged among lipoproteins. It is not the nonexchangeable structural protein of nascent VLDL.",
+          "page": 91,
+          "note": "Human stable isotope tracing of VLDL-triglyceride sources: https://pubmed.ncbi.nlm.nih.gov/16929033/."
+        }
+      ]
+    },
+    {
+      "id": "q1701",
+      "questionHash": "894db0685df5fece63402598b544917a0e599191b3fb69e1d71e85e4c46867d9",
+      "parts": {
+        "point": "The artery supplying the posterior interventricular region defines coronary dominance. The AV nodal artery commonly arises near the crux from the right coronary artery in a right-dominant heart.",
+        "right": "The course in the right atrioventricular groove and origin of the posterior interventricular artery establish right dominance. An AV nodal ischemic block then implicates the right coronary parent vessel.",
+        "wrong": {
+          "A": "A diagonal branch of the LAD usually supplies anterolateral left ventricular muscle. It does not reach the nodal region at the crux.",
+          "B": "Septal branches from the LAD supply much of the interventricular septum and bundle branches. The block is nodal in a right-dominant circulation.",
+          "C": "The circumflex can provide the AV nodal branch in a left-dominant arrangement. The posterior interventricular artery arises from the right-sided vessel in this patient."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The artery supplying the posterior interventricular region defines coronary dominance. The AV nodal artery commonly arises near the crux from the right coronary artery in a right-dominant heart.",
+          "page": null,
+          "note": "Anatomic description of coronary dominance and AV nodal perfusion: https://www.ncbi.nlm.nih.gov/books/NBK537207/."
+        },
+        {
+          "part": "right",
+          "statement": "The course in the right atrioventricular groove and origin of the posterior interventricular artery establish right dominance. An AV nodal ischemic block then implicates the right coronary parent vessel.",
+          "page": null,
+          "note": "Anatomic description of coronary dominance and AV nodal perfusion: https://www.ncbi.nlm.nih.gov/books/NBK537207/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A diagonal branch of the LAD usually supplies anterolateral left ventricular muscle. It does not reach the nodal region at the crux.",
+          "page": null,
+          "note": "Anatomic description of coronary dominance and AV nodal perfusion: https://www.ncbi.nlm.nih.gov/books/NBK537207/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Septal branches from the LAD supply much of the interventricular septum and bundle branches. The block is nodal in a right-dominant circulation.",
+          "page": null,
+          "note": "Anatomic description of coronary dominance and AV nodal perfusion: https://www.ncbi.nlm.nih.gov/books/NBK537207/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The circumflex can provide the AV nodal branch in a left-dominant arrangement. The posterior interventricular artery arises from the right-sided vessel in this patient.",
+          "page": null,
+          "note": "Anatomic description of coronary dominance and AV nodal perfusion: https://www.ncbi.nlm.nih.gov/books/NBK537207/."
+        }
+      ]
+    },
+    {
+      "id": "q1702",
+      "questionHash": "d81201671c848ae3cb392516d426dfcde6100eaf327938693ce85cdfe302ffd4",
+      "parts": {
+        "point": "During isovolumetric contraction, the ventricle generates rising pressure with both valves closed. At comparable loading and heart rate, a steeper pressure–time slope indicates faster ventricular pressure development and supports greater inotropic performance.",
+        "right": "B traverses the same pressure range in less time. ΔP/Δt is higher even though the ventricle has not yet ejected; the tracing does not measure a stroke-volume difference.",
+        "wrong": {
+          "A": "B reaches the same pressure change sooner, so its pressure slope is higher. A closed, nonregurgitant ventricle has no change in chamber volume in this phase.",
+          "B": "The volume change is zero in both beats, but the pressure rises faster in B.",
+          "C": "B has the steeper pressure slope; volume, however, cannot fall before aortic opening if the mitral valve is closed and there is no regurgitation.",
+          "D": "The pressure slope rises but both valves are closed during the entire comparison, precluding filling and a volume increase.",
+          "F": "Both chambers retain their initial volume. The greater steepness of B's pressure tracing contradicts equal rates of pressure development."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "During isovolumetric contraction, the ventricle generates rising pressure with both valves closed. At comparable loading and heart rate, a steeper pressure–time slope indicates faster ventricular pressure development and supports greater inotropic performance.",
+          "page": 291,
+          "note": "Experimental ventricular pressure-slope analysis: https://pubmed.ncbi.nlm.nih.gov/8660267/."
+        },
+        {
+          "part": "right",
+          "statement": "B traverses the same pressure range in less time. ΔP/Δt is higher even though the ventricle has not yet ejected; the tracing does not measure a stroke-volume difference.",
+          "page": null,
+          "note": "Experimental ventricular pressure-slope analysis: https://pubmed.ncbi.nlm.nih.gov/8660267/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "B reaches the same pressure change sooner, so its pressure slope is higher. A closed, nonregurgitant ventricle has no change in chamber volume in this phase.",
+          "page": null,
+          "note": "Experimental ventricular pressure-slope analysis: https://pubmed.ncbi.nlm.nih.gov/8660267/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The volume change is zero in both beats, but the pressure rises faster in B.",
+          "page": null,
+          "note": "Experimental ventricular pressure-slope analysis: https://pubmed.ncbi.nlm.nih.gov/8660267/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "B has the steeper pressure slope; volume, however, cannot fall before aortic opening if the mitral valve is closed and there is no regurgitation.",
+          "page": null,
+          "note": "Experimental ventricular pressure-slope analysis: https://pubmed.ncbi.nlm.nih.gov/8660267/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The pressure slope rises but both valves are closed during the entire comparison, precluding filling and a volume increase.",
+          "page": null,
+          "note": "Experimental ventricular pressure-slope analysis: https://pubmed.ncbi.nlm.nih.gov/8660267/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Both chambers retain their initial volume. The greater steepness of B's pressure tracing contradicts equal rates of pressure development.",
+          "page": null,
+          "note": "Experimental ventricular pressure-slope analysis: https://pubmed.ncbi.nlm.nih.gov/8660267/."
+        }
+      ]
+    },
+    {
+      "id": "q1703",
+      "questionHash": "b4273592348ced5bdb50c918028ae976e784ea7d09b52cd711ac496d135d8550",
+      "parts": {
+        "point": "A dilated renal pelvis can behave as a reservoir and drain slowly with the patient supine or the bladder full. Postvoid gravity-assisted drainage adds information that a single supine washout time cannot provide.",
+        "right": "Prompt cortical uptake indicates preserved tracer delivery and extraction. Near-complete pelvic clearance after walking and voiding favors reservoir-related retention over a fixed high-grade outflow obstruction.",
+        "wrong": {
+          "A": "Near-complete clearance with gravity and bladder emptying provides strong evidence against a fixed obstruction that prevents effective drainage.",
+          "B": "Tracer arrives promptly and cortical uptake is symmetric; severe unilateral perfusion failure would impair the early phase.",
+          "C": "Normal early cortical uptake with activity subsequently in the pelvis localizes the delay downstream from tracer extraction.",
+          "E": "The kidneys contribute similarly to tracer uptake. Preserved function and effective postvoid emptying contradict severe unilateral functional loss."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A dilated renal pelvis can behave as a reservoir and drain slowly with the patient supine or the bladder full. Postvoid gravity-assisted drainage adds information that a single supine washout time cannot provide.",
+          "page": null,
+          "note": "SNMMI/EANM diuretic renal scintigraphy guideline, postvoid drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC6020824/."
+        },
+        {
+          "part": "right",
+          "statement": "Prompt cortical uptake indicates preserved tracer delivery and extraction. Near-complete pelvic clearance after walking and voiding favors reservoir-related retention over a fixed high-grade outflow obstruction.",
+          "page": null,
+          "note": "SNMMI/EANM diuretic renal scintigraphy guideline, postvoid drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC6020824/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Near-complete clearance with gravity and bladder emptying provides strong evidence against a fixed obstruction that prevents effective drainage.",
+          "page": null,
+          "note": "SNMMI/EANM diuretic renal scintigraphy guideline, postvoid drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC6020824/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Tracer arrives promptly and cortical uptake is symmetric; severe unilateral perfusion failure would impair the early phase.",
+          "page": null,
+          "note": "SNMMI/EANM diuretic renal scintigraphy guideline, postvoid drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC6020824/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Normal early cortical uptake with activity subsequently in the pelvis localizes the delay downstream from tracer extraction.",
+          "page": null,
+          "note": "SNMMI/EANM diuretic renal scintigraphy guideline, postvoid drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC6020824/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The kidneys contribute similarly to tracer uptake. Preserved function and effective postvoid emptying contradict severe unilateral functional loss.",
+          "page": null,
+          "note": "SNMMI/EANM diuretic renal scintigraphy guideline, postvoid drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC6020824/."
+        }
+      ]
+    },
+    {
+      "id": "q1704",
+      "questionHash": "346d5fc6edf064bea251259bc44d71aba39ba9f77bd8e4c475cb3690ad27cfe0",
+      "parts": {
+        "point": "Air-filled lungs exhibit pronounced pressure–volume hysteresis related to the air–liquid interface, surface tension and recruitment. Saline filling removes the air–liquid interface, reducing this component while preserving tissue elasticity.",
+        "right": "B is the wider loop and needs more distending pressure at a shared volume, as expected with air filling. Its width indicates a larger difference between inflation and deflation at a given volume. A smaller residual saline loop is compatible with remaining tissue mechanical effects.",
+        "wrong": {
+          "A": "An air–liquid interface would give a greater interfacial contribution, but A has the lower pressure requirement and the narrower loop. Those properties favor saline filling.",
+          "B": "A is consistent with the saline-filled preparation. The air-filled preparation has an additional interfacial contribution to recoil.",
+          "D": "B has the greater pressure requirement and wider loop expected with air filling. Its air–liquid interface adds to recoil rather than subtracting from it."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Air-filled lungs exhibit pronounced pressure–volume hysteresis related to the air–liquid interface, surface tension and recruitment. Saline filling removes the air–liquid interface, reducing this component while preserving tissue elasticity.",
+          "page": null,
+          "note": "Experimental comparison of air- and saline-filled lungs, tissue and interfacial mechanics: https://pubmed.ncbi.nlm.nih.gov/7111918/."
+        },
+        {
+          "part": "right",
+          "statement": "B is the wider loop and needs more distending pressure at a shared volume, as expected with air filling. Its width indicates a larger difference between inflation and deflation at a given volume. A smaller residual saline loop is compatible with remaining tissue mechanical effects.",
+          "page": null,
+          "note": "Experimental comparison of air- and saline-filled lungs, tissue and interfacial mechanics: https://pubmed.ncbi.nlm.nih.gov/7111918/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An air–liquid interface would give a greater interfacial contribution, but A has the lower pressure requirement and the narrower loop. Those properties favor saline filling.",
+          "page": null,
+          "note": "Experimental comparison of air- and saline-filled lungs, tissue and interfacial mechanics: https://pubmed.ncbi.nlm.nih.gov/7111918/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A is consistent with the saline-filled preparation. The air-filled preparation has an additional interfacial contribution to recoil.",
+          "page": null,
+          "note": "Experimental comparison of air- and saline-filled lungs, tissue and interfacial mechanics: https://pubmed.ncbi.nlm.nih.gov/7111918/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "B has the greater pressure requirement and wider loop expected with air filling. Its air–liquid interface adds to recoil rather than subtracting from it.",
+          "page": null,
+          "note": "Experimental comparison of air- and saline-filled lungs, tissue and interfacial mechanics: https://pubmed.ncbi.nlm.nih.gov/7111918/."
+        }
+      ]
+    },
+    {
+      "id": "q1705",
+      "questionHash": "a46a7062eb65108beb3c81982a0a475e390a3b5446020176912e125bd00d177c",
+      "parts": {
+        "point": "Rapid nucleic acid breakdown during tumor lysis can generate large quantities of uric acid. In acidic urine, uric acid can precipitate in distal tubular lumina and cause acute kidney injury.",
+        "right": "The timing, combined potassium/phosphate/urate rise, and abundant uric acid crystals localize the obstruction to intrarenal tubules. An unobstructed collecting system is compatible with microscopic tubular plugging.",
+        "wrong": {
+          "A": "Imaging does not show collecting-system dilation. The widespread urinary crystals and abrupt tumor lysis favor intratubular deposition.",
+          "B": "A medication reaction can cause acute kidney injury, but the temporal burst of tumor products and crystal morphology identify a more specific lesion.",
+          "C": "This would more often cause proteinuria, hematuria, and an active glomerular sediment rather than the observed crystal load.",
+          "D": "Severe sustained hypoperfusion is absent. The metabolic abnormalities and urate crystals provide a direct alternative.",
+          "E": "Calcium phosphate can also contribute to tumor lysis kidney injury. The very high urate, acidic urine and characteristic uric acid crystals provide more direct evidence for urate deposition here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Rapid nucleic acid breakdown during tumor lysis can generate large quantities of uric acid. In acidic urine, uric acid can precipitate in distal tubular lumina and cause acute kidney injury.",
+          "page": 440,
+          "note": "Guide pp 440, 447, 621 for tumor lysis/urate. Clinical review and pathophysiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/."
+        },
+        {
+          "part": "right",
+          "statement": "The timing, combined potassium/phosphate/urate rise, and abundant uric acid crystals localize the obstruction to intrarenal tubules. An unobstructed collecting system is compatible with microscopic tubular plugging.",
+          "page": 440,
+          "note": "Guide pp 440, 447, 621 for tumor lysis/urate. Clinical review and pathophysiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Imaging does not show collecting-system dilation. The widespread urinary crystals and abrupt tumor lysis favor intratubular deposition.",
+          "page": 440,
+          "note": "Guide pp 440, 447, 621 for tumor lysis/urate. Clinical review and pathophysiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A medication reaction can cause acute kidney injury, but the temporal burst of tumor products and crystal morphology identify a more specific lesion.",
+          "page": 620
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This would more often cause proteinuria, hematuria, and an active glomerular sediment rather than the observed crystal load.",
+          "page": 612
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Severe sustained hypoperfusion is absent. The metabolic abnormalities and urate crystals provide a direct alternative.",
+          "page": 440,
+          "note": "Guide pp 440, 447, 621 for tumor lysis/urate. Clinical review and pathophysiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Calcium phosphate can also contribute to tumor lysis kidney injury. The very high urate, acidic urine and characteristic uric acid crystals provide more direct evidence for urate deposition here.",
+          "page": 440,
+          "note": "Guide pp 440, 447, 621 for tumor lysis/urate. Clinical review and pathophysiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/."
+        }
+      ]
+    },
+    {
+      "id": "q1706",
+      "questionHash": "5b6c4299b24c21986a1fe680ec0225b0b7cb5e22dfc8324bfed643a22af5af84",
+      "parts": {
+        "point": "When upper airway obstruction prevents airflow, inspiratory effort persists. In a central apnea, absence of inspiratory drive results in loss of both airflow and respiratory effort.",
+        "right": "During event A, the effort tracing continues despite a flat airflow channel. In event B, airflow and effort both cease. The mechanisms are therefore upper airway obstruction in A and transient loss of inspiratory drive in B.",
+        "wrong": {
+          "A": "The chest continues to generate effort in A, which is inconsistent with loss of drive throughout that event.",
+          "B": "This reverses the recorded effort patterns. Effort is present in A and absent throughout B.",
+          "D": "B lacks respiratory effort for the entire pause. Isolated upper airway obstruction ordinarily preserves effort."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When upper airway obstruction prevents airflow, inspiratory effort persists. In a central apnea, absence of inspiratory drive results in loss of both airflow and respiratory effort.",
+          "page": 697,
+          "note": "Guide for sleep apnea physiology. Respiratory effort classification in polysomnographic events: AASM scoring task force https://pmc.ncbi.nlm.nih.gov/articles/PMC3459210/. Synthetic traces show two 15-second events."
+        },
+        {
+          "part": "right",
+          "statement": "During event A, the effort tracing continues despite a flat airflow channel. In event B, airflow and effort both cease. The mechanisms are therefore upper airway obstruction in A and transient loss of inspiratory drive in B.",
+          "page": 697,
+          "note": "Guide for sleep apnea physiology. Respiratory effort classification in polysomnographic events: AASM scoring task force https://pmc.ncbi.nlm.nih.gov/articles/PMC3459210/. Synthetic traces show two 15-second events."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The chest continues to generate effort in A, which is inconsistent with loss of drive throughout that event.",
+          "page": 697,
+          "note": "Guide for sleep apnea physiology. Respiratory effort classification in polysomnographic events: AASM scoring task force https://pmc.ncbi.nlm.nih.gov/articles/PMC3459210/. Synthetic traces show two 15-second events."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This reverses the recorded effort patterns. Effort is present in A and absent throughout B.",
+          "page": 697,
+          "note": "Guide for sleep apnea physiology. Respiratory effort classification in polysomnographic events: AASM scoring task force https://pmc.ncbi.nlm.nih.gov/articles/PMC3459210/. Synthetic traces show two 15-second events."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "B lacks respiratory effort for the entire pause. Isolated upper airway obstruction ordinarily preserves effort.",
+          "page": 697,
+          "note": "Guide for sleep apnea physiology. Respiratory effort classification in polysomnographic events: AASM scoring task force https://pmc.ncbi.nlm.nih.gov/articles/PMC3459210/. Synthetic traces show two 15-second events."
+        }
+      ]
+    },
+    {
+      "id": "q1707",
+      "questionHash": "cdd1f3d9585a82bab2006e9f205ce031334a00cde33db03aa84933c84b2cb7dc",
+      "parts": {
+        "point": "Fractional sodium excretion is sodium clearance divided by filtration rate. Urine flow cancels when sodium clearance is divided by creatinine clearance.",
+        "right": "The fractional excretion is (14 × 2)/(140 × 100) × 100 = 0.2%. In this volume-depleted patient before treatment, the low fraction is consistent with avid tubular sodium conservation.",
+        "wrong": {
+          "B": "The calculated value is correct, but excretion of only two-thousandths of the filtered sodium load supports conservation.",
+          "C": "This result is tenfold too high; both plasma and urine creatinine terms are needed to express the fraction of the filtered load.",
+          "D": "Ten percent is the urine-to-plasma sodium ratio alone; it ignores filtration and water handling.",
+          "E": "This magnitude is inconsistent with the clearance calculation and would represent very substantial loss of filtered sodium."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fractional sodium excretion is sodium clearance divided by filtration rate. Urine flow cancels when sodium clearance is divided by creatinine clearance.",
+          "page": 602,
+          "note": "Fractional excretion equation, U sodium × P creatinine divided by P sodium × U creatinine. Interpretation depends on timing and clinical context."
+        },
+        {
+          "part": "right",
+          "statement": "The fractional excretion is (14 × 2)/(140 × 100) × 100 = 0.2%. In this volume-depleted patient before treatment, the low fraction is consistent with avid tubular sodium conservation.",
+          "page": 602,
+          "note": "Fractional excretion equation, U sodium × P creatinine divided by P sodium × U creatinine. Interpretation depends on timing and clinical context."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The calculated value is correct, but excretion of only two-thousandths of the filtered sodium load supports conservation.",
+          "page": 602,
+          "note": "Fractional excretion equation, U sodium × P creatinine divided by P sodium × U creatinine. Interpretation depends on timing and clinical context."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This result is tenfold too high; both plasma and urine creatinine terms are needed to express the fraction of the filtered load.",
+          "page": 602,
+          "note": "Fractional excretion equation, U sodium × P creatinine divided by P sodium × U creatinine. Interpretation depends on timing and clinical context."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ten percent is the urine-to-plasma sodium ratio alone; it ignores filtration and water handling.",
+          "page": 602,
+          "note": "Fractional excretion equation, U sodium × P creatinine divided by P sodium × U creatinine. Interpretation depends on timing and clinical context."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This magnitude is inconsistent with the clearance calculation and would represent very substantial loss of filtered sodium.",
+          "page": 602,
+          "note": "Fractional excretion equation, U sodium × P creatinine divided by P sodium × U creatinine. Interpretation depends on timing and clinical context."
+        }
+      ]
+    },
+    {
+      "id": "q1708",
+      "questionHash": "9cf23323444681d3c40b54ca15f4e4abf6c12bdac025c5ab1eb91ab23ee0a056",
+      "parts": {
+        "point": "Entamoeba histolytica can reach the liver through the portal circulation and cause an abscess after intestinal symptoms have resolved. A symptomatic solitary right-lobe lesion in the appropriate clinical setting is characteristic.",
+        "right": "The remote dysentery, relevant travel, and isolated liver lesion without a biliary source favor an amebic abscess. Active diarrhea is not necessary at the time of liver presentation.",
+        "wrong": {
+          "B": "Disseminated candidiasis classically produces multiple small hepatic or splenic lesions in severely immunocompromised hosts.",
+          "C": "Daughter cysts or membranes can suggest echinococcosis. Prior dysentery and the present febrile abscess pattern favor amebiasis.",
+          "D": "Cholangitis can cause liver abscesses, but no biliary obstruction or characteristic biliary illness is evident, and the history supports extraintestinal protozoal disease.",
+          "E": "An uncomplicated cyst is typically incidental and does not explain systemic fever, rim inflammation, and tender hepatomegaly."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Entamoeba histolytica can reach the liver through the portal circulation and cause an abscess after intestinal symptoms have resolved. A symptomatic solitary right-lobe lesion in the appropriate clinical setting is characteristic.",
+          "page": 152,
+          "note": "CDC morphology, clinical and diagnostic information for extraintestinal amebiasis https://www.cdc.gov/dpdx/amebiasis/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "The remote dysentery, relevant travel, and isolated liver lesion without a biliary source favor an amebic abscess. Active diarrhea is not necessary at the time of liver presentation.",
+          "page": 152,
+          "note": "CDC morphology, clinical and diagnostic information for extraintestinal amebiasis https://www.cdc.gov/dpdx/amebiasis/index.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Disseminated candidiasis classically produces multiple small hepatic or splenic lesions in severely immunocompromised hosts.",
+          "page": 150,
+          "note": "Chronic disseminated candidiasis with hepatic and splenic lesions in patients recovering from prolonged neutropenia is covered in the IDSA candidiasis guideline at https://www.idsociety.org/practice-guideline/candidiasis/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Daughter cysts or membranes can suggest echinococcosis. Prior dysentery and the present febrile abscess pattern favor amebiasis.",
+          "page": 157
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Cholangitis can cause liver abscesses, but no biliary obstruction or characteristic biliary illness is evident, and the history supports extraintestinal protozoal disease.",
+          "page": 402
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An uncomplicated cyst is typically incidental and does not explain systemic fever, rim inflammation, and tender hepatomegaly.",
+          "page": 152,
+          "note": "CDC morphology, clinical and diagnostic information for extraintestinal amebiasis https://www.cdc.gov/dpdx/amebiasis/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q1709",
+      "questionHash": "812b93c76d68e4c4b0b100c0b9a55d4c2e68159a4db242a06abd4ebc916b3f83",
+      "parts": {
+        "point": "Intestinal chylomicrons can carry different dietary tocopherols. Hepatic alpha-tocopherol transfer protein selectively favors alpha-tocopherol for retention and resecretion into circulating lipoproteins.",
+        "right": "Initial delivery by intestinal chylomicrons is similar. The enrichment occurs after hepatic uptake, pointing to selective hepatic handling of alpha-tocopherol rather than preferential intestinal absorption.",
+        "wrong": {
+          "A": "Tocopherols are vitamin E compounds; they are not precursors for retinol. Initial uptake of the two labels is also similar.",
+          "B": "The first measurements directly show comparable amounts in newly secreted chylomicrons.",
+          "D": "Alpha-tocopherol is demonstrably present and enriched in the hepatocyte-derived particles.",
+          "E": "Luminal trapping would reduce its early appearance in chylomicrons, not enrich it in later hepatic particles."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Intestinal chylomicrons can carry different dietary tocopherols. Hepatic alpha-tocopherol transfer protein selectively favors alpha-tocopherol for retention and resecretion into circulating lipoproteins.",
+          "page": 68,
+          "note": "NIH ODS Vitamin E transport and selective hepatic re-secretion of alpha-tocopherol https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/. Human vitamin E trafficking https://doi.org/10.1196/annals.1331.001."
+        },
+        {
+          "part": "right",
+          "statement": "Initial delivery by intestinal chylomicrons is similar. The enrichment occurs after hepatic uptake, pointing to selective hepatic handling of alpha-tocopherol rather than preferential intestinal absorption.",
+          "page": 68,
+          "note": "NIH ODS Vitamin E transport and selective hepatic re-secretion of alpha-tocopherol https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/. Human vitamin E trafficking https://doi.org/10.1196/annals.1331.001."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Tocopherols are vitamin E compounds; they are not precursors for retinol. Initial uptake of the two labels is also similar.",
+          "page": 64
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The first measurements directly show comparable amounts in newly secreted chylomicrons.",
+          "page": 68,
+          "note": "NIH ODS Vitamin E transport and selective hepatic re-secretion of alpha-tocopherol https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/. Human vitamin E trafficking https://doi.org/10.1196/annals.1331.001."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Alpha-tocopherol is demonstrably present and enriched in the hepatocyte-derived particles.",
+          "page": 68,
+          "note": "NIH ODS Vitamin E transport and selective hepatic re-secretion of alpha-tocopherol https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/. Human vitamin E trafficking https://doi.org/10.1196/annals.1331.001."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Luminal trapping would reduce its early appearance in chylomicrons, not enrich it in later hepatic particles.",
+          "page": 68,
+          "note": "NIH ODS Vitamin E transport and selective hepatic re-secretion of alpha-tocopherol https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional/. Human vitamin E trafficking https://doi.org/10.1196/annals.1331.001."
+        }
+      ]
+    },
+    {
+      "id": "q1710",
+      "questionHash": "ddac5dfd94f1b98863ae3d94b399cceca011107f76af2ba67ee45c84a26f7fda",
+      "parts": {
+        "point": "Secretin stimulates a bicarbonate-rich fluid from pancreatic duct cells. Bicarbonate rises as chloride falls in the final secretion while total osmolality remains close to plasma.",
+        "right": "Reciprocal anion changes and increased fluid flow without an enzyme-rich response indicate stimulation of ductal bicarbonate secretion, distinct from the principal acinar response to CCK.",
+        "wrong": {
+          "A": "This would preferentially stimulate an enzyme-rich secretion rather than the prominent reciprocal anion shift.",
+          "B": "Parietal cells secrete gastric acid. The collection is pancreatic and becomes richer in bicarbonate.",
+          "C": "Motilin primarily promotes interdigestive motility rather than producing this pancreatic electrolyte pattern.",
+          "E": "Inhibition does not explain the observed increase in volume and bicarbonate delivery."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Secretin stimulates a bicarbonate-rich fluid from pancreatic duct cells. Bicarbonate rises as chloride falls in the final secretion while total osmolality remains close to plasma.",
+          "page": 378,
+          "note": "Pancreatic duct chloride and bicarbonate, secretin response: https://doi.org/10.1152/physrev.00011.2011."
+        },
+        {
+          "part": "right",
+          "statement": "Reciprocal anion changes and increased fluid flow without an enzyme-rich response indicate stimulation of ductal bicarbonate secretion, distinct from the principal acinar response to CCK.",
+          "page": 378,
+          "note": "Pancreatic duct chloride and bicarbonate, secretin response: https://doi.org/10.1152/physrev.00011.2011."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This would preferentially stimulate an enzyme-rich secretion rather than the prominent reciprocal anion shift.",
+          "page": 378
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Parietal cells secrete gastric acid. The collection is pancreatic and becomes richer in bicarbonate.",
+          "page": 379
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Motilin primarily promotes interdigestive motility rather than producing this pancreatic electrolyte pattern.",
+          "page": 378
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Inhibition does not explain the observed increase in volume and bicarbonate delivery.",
+          "page": 378
+        }
+      ]
+    },
+    {
+      "id": "q1711",
+      "questionHash": "2d2c88eaaf7a858575f26e7d69e13fdbf7ced49fcf5c8cd4a3bbc05c094a0c7d",
+      "parts": {
+        "point": "In a subcutaneous depot, regular insulin can self-associate and must dissociate before efficient absorption. Rapid-acting analogs have reduced self-association or faster dissociation, providing absorbable insulin sooner.",
+        "right": "The difference appears after a subcutaneous dose but not after intravenous exposure. More rapid release of small insulin species from the depot explains the earlier plasma appearance.",
+        "wrong": {
+          "A": "A clearance difference should also be apparent after intravenous administration; the elimination curves are similar.",
+          "C": "Equal free concentrations produce similar immediate effects, making receptor efficacy an unlikely explanation.",
+          "D": "This would alter systemic elimination rather than selectively accelerate early subcutaneous appearance.",
+          "E": "Slower diffusion would delay the plasma rise rather than bring it forward."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In a subcutaneous depot, regular insulin can self-associate and must dissociate before efficient absorption. Rapid-acting analogs have reduced self-association or faster dissociation, providing absorbable insulin sooner.",
+          "page": 358,
+          "note": "Rapid-acting insulin self-association after injection and pharmacokinetics, FDA insulin lispro labeling https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020563Orig1s202%2C205747Orig1s028Lbl.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The difference appears after a subcutaneous dose but not after intravenous exposure. More rapid release of small insulin species from the depot explains the earlier plasma appearance.",
+          "page": 358,
+          "note": "Rapid-acting insulin self-association after injection and pharmacokinetics, FDA insulin lispro labeling https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020563Orig1s202%2C205747Orig1s028Lbl.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A clearance difference should also be apparent after intravenous administration; the elimination curves are similar.",
+          "page": 358,
+          "note": "Rapid-acting insulin self-association after injection and pharmacokinetics, FDA insulin lispro labeling https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020563Orig1s202%2C205747Orig1s028Lbl.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Equal free concentrations produce similar immediate effects, making receptor efficacy an unlikely explanation.",
+          "page": 358,
+          "note": "Rapid-acting insulin self-association after injection and pharmacokinetics, FDA insulin lispro labeling https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020563Orig1s202%2C205747Orig1s028Lbl.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This would alter systemic elimination rather than selectively accelerate early subcutaneous appearance.",
+          "page": 358,
+          "note": "Rapid-acting insulin self-association after injection and pharmacokinetics, FDA insulin lispro labeling https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020563Orig1s202%2C205747Orig1s028Lbl.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Slower diffusion would delay the plasma rise rather than bring it forward.",
+          "page": 358,
+          "note": "Rapid-acting insulin self-association after injection and pharmacokinetics, FDA insulin lispro labeling https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/020563Orig1s202%2C205747Orig1s028Lbl.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1712",
+      "questionHash": "7ca4496a7d526dba6afd53aa556c12e29b6a6bfc69e8904a5db7cf1647d2fa77",
+      "parts": {
+        "point": "Only a limited amount of vitamin K crosses the placenta. Consequently, a newborn can begin life with low vitamin K stores despite adequate maternal intake. Low milk vitamin K and sparse early intestinal flora influence subsequent supply.",
+        "right": "The simultaneous maternal and fetal measurements precede feeding and intestinal colonization. Limited delivery across the placenta therefore best explains the low fetal concentration at birth.",
+        "wrong": {
+          "A": "The samples precede feeding, so stool losses after feeding cannot account for the cord values.",
+          "B": "Phylloquinone is a fat-soluble vitamin transported with lipoproteins. Extensive filtration as a free water-soluble vitamin does not explain the usual low cord concentration.",
+          "C": "The mothers have adequate circulating concentrations and no evidence of a shared malabsorptive disorder.",
+          "E": "This matters after birth but cannot produce the difference in predelivery circulation seen in cord samples.",
+          "F": "Lack of early microbial synthesis affects the newborn’s subsequent supply; it cannot explain the low transfer observed before those organisms colonize."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Only a limited amount of vitamin K crosses the placenta. Consequently, a newborn can begin life with low vitamin K stores despite adequate maternal intake. Low milk vitamin K and sparse early intestinal flora influence subsequent supply.",
+          "page": 69,
+          "note": "Paired maternal and neonatal vitamin K1 measurements: https://pubmed.ncbi.nlm.nih.gov/3840063/. CDC prevention and mechanisms: https://www.cdc.gov/vitamin-k-deficiency/about/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "The simultaneous maternal and fetal measurements precede feeding and intestinal colonization. Limited delivery across the placenta therefore best explains the low fetal concentration at birth.",
+          "page": 69,
+          "note": "Paired maternal and neonatal vitamin K1 measurements: https://pubmed.ncbi.nlm.nih.gov/3840063/. CDC prevention and mechanisms: https://www.cdc.gov/vitamin-k-deficiency/about/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The samples precede feeding, so stool losses after feeding cannot account for the cord values.",
+          "page": 69,
+          "note": "Paired maternal and neonatal vitamin K1 measurements: https://pubmed.ncbi.nlm.nih.gov/3840063/. CDC prevention and mechanisms: https://www.cdc.gov/vitamin-k-deficiency/about/index.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Phylloquinone is a fat-soluble vitamin transported with lipoproteins. Extensive filtration as a free water-soluble vitamin does not explain the usual low cord concentration.",
+          "page": 69,
+          "note": "NIH vitamin K absorption and lipoprotein transport: https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The mothers have adequate circulating concentrations and no evidence of a shared malabsorptive disorder.",
+          "page": 69,
+          "note": "Paired maternal and neonatal vitamin K1 measurements: https://pubmed.ncbi.nlm.nih.gov/3840063/. CDC prevention and mechanisms: https://www.cdc.gov/vitamin-k-deficiency/about/index.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This matters after birth but cannot produce the difference in predelivery circulation seen in cord samples.",
+          "page": 69,
+          "note": "Paired maternal and neonatal vitamin K1 measurements: https://pubmed.ncbi.nlm.nih.gov/3840063/. CDC prevention and mechanisms: https://www.cdc.gov/vitamin-k-deficiency/about/index.html."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Lack of early microbial synthesis affects the newborn’s subsequent supply; it cannot explain the low transfer observed before those organisms colonize.",
+          "page": 69,
+          "note": "Paired maternal and neonatal vitamin K1 measurements: https://pubmed.ncbi.nlm.nih.gov/3840063/. CDC prevention and mechanisms: https://www.cdc.gov/vitamin-k-deficiency/about/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q1713",
+      "questionHash": "52db2199774d207579f209ea829529db60352ebdaa81f8291c70f3031d082e00",
+      "parts": {
+        "point": "Some large mesenchymal tumors produce incompletely processed IGF-II with insulin-like activity. This can suppress lipolysis and ketogenesis while endogenous insulin and C-peptide are appropriately suppressed during hypoglycemia.",
+        "right": "Fasting hypoglycemia would usually stimulate fat mobilization and ketone production at such a low insulin concentration. A tumor-derived insulin-like signal accounts for their suppression and fits the tumor type.",
+        "wrong": {
+          "A": "Endogenous hyperinsulinism would give inappropriate measurable insulin and C-peptide during the episode.",
+          "B": "With low insulin, isolated glycogen depletion generally allows fat mobilization and ketosis.",
+          "C": "More fatty acid available for oxidation would support ketogenesis instead of suppressing it.",
+          "E": "Insulin in the specimen is below the measurement limit. The pattern does not require excess pancreatic insulin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Some large mesenchymal tumors produce incompletely processed IGF-II with insulin-like activity. This can suppress lipolysis and ketogenesis while endogenous insulin and C-peptide are appropriately suppressed during hypoglycemia.",
+          "page": null,
+          "note": "Non-islet cell tumor hypoglycemia, insulin-like effects and characteristic suppressed insulin, C-peptide and ketones https://pmc.ncbi.nlm.nih.gov/articles/pmid/24423303/. The linked non-islet cell tumor hypoglycemia clinical study review provides the tumor-specific IGF-II mechanism, with the insulin and ketone measurements supplied by the case."
+        },
+        {
+          "part": "right",
+          "statement": "Fasting hypoglycemia would usually stimulate fat mobilization and ketone production at such a low insulin concentration. A tumor-derived insulin-like signal accounts for their suppression and fits the tumor type.",
+          "page": null,
+          "note": "Non-islet cell tumor hypoglycemia, insulin-like effects and characteristic suppressed insulin, C-peptide and ketones https://pmc.ncbi.nlm.nih.gov/articles/pmid/24423303/. The linked non-islet cell tumor hypoglycemia clinical study review provides the tumor-specific IGF-II mechanism, with the insulin and ketone measurements supplied by the case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Endogenous hyperinsulinism would give inappropriate measurable insulin and C-peptide during the episode.",
+          "page": 357
+        },
+        {
+          "part": "wrong.B",
+          "statement": "With low insulin, isolated glycogen depletion generally allows fat mobilization and ketosis.",
+          "page": 89
+        },
+        {
+          "part": "wrong.C",
+          "statement": "More fatty acid available for oxidation would support ketogenesis instead of suppressing it.",
+          "page": 89
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Insulin in the specimen is below the measurement limit. The pattern does not require excess pancreatic insulin.",
+          "page": null,
+          "note": "Non-islet cell tumor hypoglycemia, insulin-like effects and characteristic suppressed insulin, C-peptide and ketones https://pmc.ncbi.nlm.nih.gov/articles/pmid/24423303/. The linked non-islet cell tumor hypoglycemia clinical study review provides the tumor-specific IGF-II mechanism, with the insulin and ketone measurements supplied by the case."
+        }
+      ]
+    },
+    {
+      "id": "q1714",
+      "questionHash": "f9b9ab3337abd005c260bb06dbf1d51b7ec5de3425d7dbe98cfa2c8a0d4a7aec",
+      "parts": {
+        "point": "A progestin-withdrawal bleed indicates an endometrium that had sufficient prior estrogen exposure to proliferate and an outflow tract that permits bleeding. A response is compatible with anovulation and does not by itself document ovulation.",
+        "right": "The exogenous progestin acted on hormonally responsive endometrium. Withdrawal produced shedding that could reach the vagina, establishing functional endometrial and outflow components.",
+        "wrong": {
+          "A": "A substantially nonresponsive cavity would be unlikely to generate this withdrawal bleed.",
+          "B": "Blood successfully passed from the uterus after hormone withdrawal.",
+          "D": "The administered hormone itself can produce withdrawal bleeding in an anovulatory cycle.",
+          "E": "Continued high progesterone would oppose withdrawal-driven shedding. The observed pattern does not establish an active corpus luteum."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A progestin-withdrawal bleed indicates an endometrium that had sufficient prior estrogen exposure to proliferate and an outflow tract that permits bleeding. A response is compatible with anovulation and does not by itself document ovulation.",
+          "page": null,
+          "note": "The ASRM Practice Committee describes withdrawal bleeding after progestin as consistent with anovulation in the setting of an estrogenized endometrium. The recorded bleed also shows an open outflow path. https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea"
+        },
+        {
+          "part": "right",
+          "statement": "The exogenous progestin acted on hormonally responsive endometrium. Withdrawal produced shedding that could reach the vagina, establishing functional endometrial and outflow components.",
+          "page": null,
+          "note": "The ASRM Practice Committee describes withdrawal bleeding after progestin as consistent with anovulation in the setting of an estrogenized endometrium. The recorded bleed also shows an open outflow path. https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A substantially nonresponsive cavity would be unlikely to generate this withdrawal bleed.",
+          "page": null,
+          "note": "The ASRM Practice Committee describes withdrawal bleeding after progestin as consistent with anovulation in the setting of an estrogenized endometrium. The recorded bleed also shows an open outflow path. https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Blood successfully passed from the uterus after hormone withdrawal.",
+          "page": null,
+          "note": "The ASRM Practice Committee describes withdrawal bleeding after progestin as consistent with anovulation in the setting of an estrogenized endometrium. The recorded bleed also shows an open outflow path. https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The administered hormone itself can produce withdrawal bleeding in an anovulatory cycle.",
+          "page": null,
+          "note": "The ASRM Practice Committee describes withdrawal bleeding after progestin as consistent with anovulation in the setting of an estrogenized endometrium. The recorded bleed also shows an open outflow path. https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Continued high progesterone would oppose withdrawal-driven shedding. The observed pattern does not establish an active corpus luteum.",
+          "page": null,
+          "note": "The ASRM Practice Committee describes withdrawal bleeding after progestin as consistent with anovulation in the setting of an estrogenized endometrium. The recorded bleed also shows an open outflow path. https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea"
+        }
+      ]
+    },
+    {
+      "id": "q1715",
+      "questionHash": "2301a92c1edc2bbd6d65cb1b3b86da74435b65177fd7820e2038b6d6cdda2b88",
+      "parts": {
+        "point": "Long-standing secondary hyperparathyroidism may progress to autonomous secretion by hyperplastic glands. Tertiary hyperparathyroidism can persist after successful kidney transplantation and cause hypercalcemia with PTH-mediated phosphate loss.",
+        "right": "The high ionized calcium should suppress normal glands. Continued PTH secretion with recovered filtration, low phosphate, and a history of prolonged secondary stimulation supports autonomy.",
+        "wrong": {
+          "B": "A normal calcium-sensing system would suppress PTH at the measured high ionized calcium.",
+          "C": "Filtration is relatively preserved and the phosphate level is low, inconsistent with phosphate retention as the driving stimulus.",
+          "D": "A PTHrP-mediated process elevates calcium but generally suppresses endogenous intact PTH.",
+          "E": "Vitamin D excess can cause hypercalcemia, but intact PTH should then be suppressed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Long-standing secondary hyperparathyroidism may progress to autonomous secretion by hyperplastic glands. Tertiary hyperparathyroidism can persist after successful kidney transplantation and cause hypercalcemia with PTH-mediated phosphate loss.",
+          "page": 348,
+          "note": "Persistent autonomous hyperparathyroidism after transplantation, human epidemiology and clinical definition https://pubmed.ncbi.nlm.nih.gov/34266650/."
+        },
+        {
+          "part": "right",
+          "statement": "The high ionized calcium should suppress normal glands. Continued PTH secretion with recovered filtration, low phosphate, and a history of prolonged secondary stimulation supports autonomy.",
+          "page": 348,
+          "note": "Persistent autonomous hyperparathyroidism after transplantation, human epidemiology and clinical definition https://pubmed.ncbi.nlm.nih.gov/34266650/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A normal calcium-sensing system would suppress PTH at the measured high ionized calcium.",
+          "page": 348,
+          "note": "Persistent autonomous hyperparathyroidism after transplantation, human epidemiology and clinical definition https://pubmed.ncbi.nlm.nih.gov/34266650/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Filtration is relatively preserved and the phosphate level is low, inconsistent with phosphate retention as the driving stimulus.",
+          "page": 348,
+          "note": "Persistent autonomous hyperparathyroidism after transplantation, human epidemiology and clinical definition https://pubmed.ncbi.nlm.nih.gov/34266650/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A PTHrP-mediated process elevates calcium but generally suppresses endogenous intact PTH.",
+          "page": 224
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vitamin D excess can cause hypercalcemia, but intact PTH should then be suppressed.",
+          "page": 68
+        }
+      ]
+    },
+    {
+      "id": "q1716",
+      "questionHash": "619e625aae0a2e3bb4344679f26ed2eb5523f55c86979fadb338a7c0a2585940",
+      "parts": {
+        "point": "Pantothenic acid is a precursor of coenzyme A and of the 4′-phosphopantetheine arm of acyl carrier protein. This flexible arm holds acyl intermediates in thioester linkage during fatty acid synthesis.",
+        "right": "The combination of labeling of coenzyme A and an attached thiol-bearing carrier on fatty acid synthase identifies vitamin B5.",
+        "wrong": {
+          "A": "Biotin carries activated carbon dioxide in carboxylation reactions; it is used by acetyl-CoA carboxylase but is not the acyl carrier arm.",
+          "B": "Niacin is a precursor of NAD and NADP, including the reducing equivalent donor used by fatty acid synthase. It does not supply the tethered thiol.",
+          "D": "The PLP coenzyme derived from pyridoxine is important in amino acid metabolism, not the specified acyl carrier arm.",
+          "E": "Riboflavin supplies FAD and FMN used for electron transfer, not phosphopantetheine.",
+          "F": "Thiamine pyrophosphate participates in oxidative decarboxylation and transketolase reactions. It does not form the thiol carrier on fatty acid synthase."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pantothenic acid is a precursor of coenzyme A and of the 4′-phosphopantetheine arm of acyl carrier protein. This flexible arm holds acyl intermediates in thioester linkage during fatty acid synthesis.",
+          "page": 65,
+          "note": "Pantothenate is part of coenzyme A and acyl carrier protein; NIH ODS https://ods.od.nih.gov/factsheets/PantothenicAcid-HealthProfessional/. Fatty-acid synthase uses phosphopantetheine as an attached flexible arm."
+        },
+        {
+          "part": "right",
+          "statement": "The combination of labeling of coenzyme A and an attached thiol-bearing carrier on fatty acid synthase identifies vitamin B5.",
+          "page": 65,
+          "note": "Pantothenate is part of coenzyme A and acyl carrier protein; NIH ODS https://ods.od.nih.gov/factsheets/PantothenicAcid-HealthProfessional/. Fatty-acid synthase uses phosphopantetheine as an attached flexible arm."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Biotin carries activated carbon dioxide in carboxylation reactions; it is used by acetyl-CoA carboxylase but is not the acyl carrier arm.",
+          "page": 66
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Niacin is a precursor of NAD and NADP, including the reducing equivalent donor used by fatty acid synthase. It does not supply the tethered thiol.",
+          "page": 65
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The PLP coenzyme derived from pyridoxine is important in amino acid metabolism, not the specified acyl carrier arm.",
+          "page": 66
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Riboflavin supplies FAD and FMN used for electron transfer, not phosphopantetheine.",
+          "page": 65
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Thiamine pyrophosphate participates in oxidative decarboxylation and transketolase reactions. It does not form the thiol carrier on fatty acid synthase.",
+          "page": 64
+        }
+      ]
+    },
+    {
+      "id": "q1717",
+      "questionHash": "38295f3ef27a4dcbd0698f13b4f955428fcfe2615c53ef46be96899b11fe8bd5",
+      "parts": {
+        "point": "BK polyomavirus can reactivate in immunosuppressed kidney transplant recipients. Infection of tubular epithelium causes intranuclear viral changes, urinary decoy cells, and tubulointerstitial nephropathy that can resemble rejection.",
+        "right": "Graft dysfunction after greater immunosuppression is accompanied by viral nuclear inclusions and polyomavirus antigen in tubular cells. This identifies BK-associated nephropathy among the choices.",
+        "wrong": {
+          "A": "Cellular rejection can cause tubulitis but does not produce cells positive for viral large T antigen. The earlier episode does not establish the cause of the new decline.",
+          "C": "Drug toxicity can raise creatinine and cause vascular or tubular changes; it cannot explain viral inclusions and matching large T antigen.",
+          "D": "CMV may produce enlarged cells and inclusions in immunocompromised patients, but its tissue does not stain for polyomavirus large T antigen.",
+          "E": "This would primarily affect glomeruli and would not explain viral infection of tubular epithelial cells."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "BK polyomavirus can reactivate in immunosuppressed kidney transplant recipients. Infection of tubular epithelium causes intranuclear viral changes, urinary decoy cells, and tubulointerstitial nephropathy that can resemble rejection.",
+          "page": 161,
+          "note": "BK virus targets the graft kidney in transplant recipients. Clinical histopathology and diagnostic criteria https://pmc.ncbi.nlm.nih.gov/articles/PMC11335089/."
+        },
+        {
+          "part": "right",
+          "statement": "Graft dysfunction after greater immunosuppression is accompanied by viral nuclear inclusions and polyomavirus antigen in tubular cells. This identifies BK-associated nephropathy among the choices.",
+          "page": 161,
+          "note": "BK virus targets the graft kidney in transplant recipients. Clinical histopathology and diagnostic criteria https://pmc.ncbi.nlm.nih.gov/articles/PMC11335089/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cellular rejection can cause tubulitis but does not produce cells positive for viral large T antigen. The earlier episode does not establish the cause of the new decline.",
+          "page": 161,
+          "note": "BK virus targets the graft kidney in transplant recipients. Clinical histopathology and diagnostic criteria https://pmc.ncbi.nlm.nih.gov/articles/PMC11335089/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Drug toxicity can raise creatinine and cause vascular or tubular changes; it cannot explain viral inclusions and matching large T antigen.",
+          "page": 161,
+          "note": "BK virus targets the graft kidney in transplant recipients. Clinical histopathology and diagnostic criteria https://pmc.ncbi.nlm.nih.gov/articles/PMC11335089/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "CMV may produce enlarged cells and inclusions in immunocompromised patients, but its tissue does not stain for polyomavirus large T antigen.",
+          "page": 162
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This would primarily affect glomeruli and would not explain viral infection of tubular epithelial cells.",
+          "page": 161,
+          "note": "BK virus targets the graft kidney in transplant recipients. Clinical histopathology and diagnostic criteria https://pmc.ncbi.nlm.nih.gov/articles/PMC11335089/."
+        }
+      ]
+    },
+    {
+      "id": "q1718",
+      "questionHash": "87c4638133219ab99351f6f79c4919d6bedd6657c667a3dd1722af3f4023c93f",
+      "parts": {
+        "point": "Thiopurine S-methyltransferase diverts thiopurines into methylated metabolites. A deficiency can favor formation of active thioguanine nucleotides and cause severe myelosuppression at usual doses.",
+        "right": "The patient has a marked reduction in the methylated branch alongside increased active thioguanine nucleotides. A block in thiopurine methylation explains both directions.",
+        "wrong": {
+          "A": "This enzyme processes aldehydes. It is not the branch enzyme producing methylated thiopurine metabolites.",
+          "B": "This enzyme affects fluoropyrimidine degradation rather than thiopurine methylation.",
+          "C": "HGPRT participates in activating mercaptopurine. Impaired activation would tend to decrease thioguanine nucleotides.",
+          "E": "Reduced oxidative inactivation can increase thiopurine exposure but does not selectively abolish the methylation branch illustrated here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Thiopurine S-methyltransferase diverts thiopurines into methylated metabolites. A deficiency can favor formation of active thioguanine nucleotides and cause severe myelosuppression at usual doses.",
+          "page": 444,
+          "note": "Thiopurine metabolism and enzyme activity are detailed in the CPIC guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC6576267/. Relative metabolite values from original illustrative chart. Current CPIC thiopurine pharmacogenetics guideline: https://files.cpicpgx.org/data/guideline/publication/thiopurines/2026/41618934.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The patient has a marked reduction in the methylated branch alongside increased active thioguanine nucleotides. A block in thiopurine methylation explains both directions.",
+          "page": 444,
+          "note": "Thiopurine metabolism and enzyme activity are detailed in the CPIC guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC6576267/. Relative metabolite values from original illustrative chart. Current CPIC thiopurine pharmacogenetics guideline: https://files.cpicpgx.org/data/guideline/publication/thiopurines/2026/41618934.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This enzyme processes aldehydes. It is not the branch enzyme producing methylated thiopurine metabolites.",
+          "page": 70
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This enzyme affects fluoropyrimidine degradation rather than thiopurine methylation.",
+          "page": null,
+          "note": "CPIC's separate fluoropyrimidine guideline describes DPYD and fluorouracil degradation at https://doi.org/10.1002/cpt.911."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "HGPRT participates in activating mercaptopurine. Impaired activation would tend to decrease thioguanine nucleotides.",
+          "page": 444,
+          "note": "Thiopurine metabolism and enzyme activity are detailed in the CPIC guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC6576267/. Relative metabolite values from original illustrative chart. Current CPIC thiopurine pharmacogenetics guideline: https://files.cpicpgx.org/data/guideline/publication/thiopurines/2026/41618934.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Reduced oxidative inactivation can increase thiopurine exposure but does not selectively abolish the methylation branch illustrated here.",
+          "page": 444,
+          "note": "Thiopurine metabolism and enzyme activity are detailed in the CPIC guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC6576267/. Relative metabolite values from original illustrative chart. Current CPIC thiopurine pharmacogenetics guideline: https://files.cpicpgx.org/data/guideline/publication/thiopurines/2026/41618934.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1719",
+      "questionHash": "926605e9a8ab3b182de3420c679acde9b1df4d3ad99959486aa07460bf435771",
+      "parts": {
+        "point": "Hypophosphorylated RB restrains E2F transcription factors. Cyclin-dependent phosphorylation of RB permits E2F-dependent transcription of genes needed for entry into S phase.",
+        "right": "The transition from a repressive RB complex in G1 to transcription of replication genes identifies release of E2F. Later thymidine incorporation marks DNA synthesis downstream of that event.",
+        "wrong": {
+          "A": "p21 inhibits cyclin-dependent kinase activity and can enforce G1 arrest rather than promote the specified transition.",
+          "B": "Binding represses E2F targets. The stem describes separation of the complex.",
+          "C": "Cyclin B degradation contributes to mitotic exit; the experiment examines entry into S phase.",
+          "E": "This event occurs at anaphase, after DNA replication and chromosome alignment."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hypophosphorylated RB restrains E2F transcription factors. Cyclin-dependent phosphorylation of RB permits E2F-dependent transcription of genes needed for entry into S phase.",
+          "page": 44,
+          "note": "Guide for RB and cell cycle. NCBI Bookshelf, molecular control of the G1/S transition: https://www.ncbi.nlm.nih.gov/books/NBK26856/."
+        },
+        {
+          "part": "right",
+          "statement": "The transition from a repressive RB complex in G1 to transcription of replication genes identifies release of E2F. Later thymidine incorporation marks DNA synthesis downstream of that event.",
+          "page": 44,
+          "note": "Guide for RB and cell cycle. NCBI Bookshelf, molecular control of the G1/S transition: https://www.ncbi.nlm.nih.gov/books/NBK26856/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "p21 inhibits cyclin-dependent kinase activity and can enforce G1 arrest rather than promote the specified transition.",
+          "page": 44
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Binding represses E2F targets. The stem describes separation of the complex.",
+          "page": 44,
+          "note": "Guide for RB and cell cycle. NCBI Bookshelf, molecular control of the G1/S transition: https://www.ncbi.nlm.nih.gov/books/NBK26856/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Cyclin B degradation contributes to mitotic exit; the experiment examines entry into S phase.",
+          "page": 44
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This event occurs at anaphase, after DNA replication and chromosome alignment.",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "id": "q1720",
+      "questionHash": "dafdc36be47ae7020db6f574ea21cb50132d559f704c31635115d5082dfaaec6",
+      "parts": {
+        "point": "In a fixed-sequence testing procedure, later hypotheses are eligible for confirmatory testing only if all prior hypotheses in the sequence are rejected. The prespecified order cannot be rearranged in light of nominal P values.",
+        "right": "Clinical remission passes the first test, but joint function does not pass the second. The biomarker difference can be described, but its small nominal P value does not support a confirmatory claim under this hierarchy.",
+        "wrong": {
+          "A": "Direction of the estimates does not override the nonsignificant second test.",
+          "B": "Biomarker change follows the unsuccessful joint-function test and cannot be advanced to a confirmatory claim in this sequence.",
+          "D": "Failure at the second test does not invalidate an earlier hypothesis that was already rejected.",
+          "E": "Ranking hypotheses by their observed P values would change the prespecified procedure."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In a fixed-sequence testing procedure, later hypotheses are eligible for confirmatory testing only if all prior hypotheses in the sequence are rejected. The prespecified order cannot be rearranged in light of nominal P values.",
+          "page": null,
+          "note": "FDA Multiple Endpoints in Clinical Trials, fixed-sequence method and consequences for downstream confirmatory hypotheses: https://www.fda.gov/files/drugs/published/Multiple-Endpoints-in-Clinical-Trials-Guidance-for-Industry.pdf. P values from the case."
+        },
+        {
+          "part": "right",
+          "statement": "Clinical remission passes the first test, but joint function does not pass the second. The biomarker difference can be described, but its small nominal P value does not support a confirmatory claim under this hierarchy.",
+          "page": null,
+          "note": "FDA Multiple Endpoints in Clinical Trials, fixed-sequence method and consequences for downstream confirmatory hypotheses: https://www.fda.gov/files/drugs/published/Multiple-Endpoints-in-Clinical-Trials-Guidance-for-Industry.pdf. P values from the case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Direction of the estimates does not override the nonsignificant second test.",
+          "page": null,
+          "note": "FDA Multiple Endpoints in Clinical Trials, fixed-sequence method and consequences for downstream confirmatory hypotheses: https://www.fda.gov/files/drugs/published/Multiple-Endpoints-in-Clinical-Trials-Guidance-for-Industry.pdf. P values from the case."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Biomarker change follows the unsuccessful joint-function test and cannot be advanced to a confirmatory claim in this sequence.",
+          "page": null,
+          "note": "FDA Multiple Endpoints in Clinical Trials, fixed-sequence method and consequences for downstream confirmatory hypotheses: https://www.fda.gov/files/drugs/published/Multiple-Endpoints-in-Clinical-Trials-Guidance-for-Industry.pdf. P values from the case."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Failure at the second test does not invalidate an earlier hypothesis that was already rejected.",
+          "page": null,
+          "note": "FDA Multiple Endpoints in Clinical Trials, fixed-sequence method and consequences for downstream confirmatory hypotheses: https://www.fda.gov/files/drugs/published/Multiple-Endpoints-in-Clinical-Trials-Guidance-for-Industry.pdf. P values from the case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Ranking hypotheses by their observed P values would change the prespecified procedure.",
+          "page": null,
+          "note": "FDA Multiple Endpoints in Clinical Trials, fixed-sequence method and consequences for downstream confirmatory hypotheses: https://www.fda.gov/files/drugs/published/Multiple-Endpoints-in-Clinical-Trials-Guidance-for-Industry.pdf. P values from the case."
+        }
+      ]
+    },
+    {
+      "id": "q1721",
+      "questionHash": "af68ef60ed5b0be81c3a95f708304a74cb057bec5bff99110ba38d380f7eefd3",
+      "parts": {
+        "point": "Prospective stratification can distribute important known prognostic characteristics evenly across treatment arms. Random allocation within strata does not make a specialty clinic sample representative of the general population.",
+        "right": "Ten of the 20 severely impaired participants receive treatment B. Each severity category contributes equal numbers to the two treatments, so unequal baseline severity is less likely to distort the comparison or reduce precision. The overall prevalence of severe disease still reflects recruitment.",
+        "wrong": {
+          "B": "Concealed assignment before enrollment does not imply that a participant remains blinded afterward.",
+          "C": "Twenty is the entire severe stratum. Ten severely impaired participants enter B, and assignment cannot guarantee follow-up.",
+          "D": "Twenty is the severe enrollment total, split ten to each arm. Stratification within one practice cannot make participants representative of other settings.",
+          "E": "Thirty refers to one treatment group within the mild stratum. Balancing severity at allocation cannot make treatment effects identical across strata."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Prospective stratification can distribute important known prognostic characteristics evenly across treatment arms. Random allocation within strata does not make a specialty clinic sample representative of the general population.",
+          "page": 263,
+          "note": "FDA guidance, covariate adjustment and randomization within prognostic strata: https://www.fda.gov/media/148910/download. The diagram specifies the actual allocation."
+        },
+        {
+          "part": "right",
+          "statement": "Ten of the 20 severely impaired participants receive treatment B. Each severity category contributes equal numbers to the two treatments, so unequal baseline severity is less likely to distort the comparison or reduce precision. The overall prevalence of severe disease still reflects recruitment.",
+          "page": 263,
+          "note": "FDA guidance, covariate adjustment and randomization within prognostic strata: https://www.fda.gov/media/148910/download. The diagram specifies the actual allocation."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Concealed assignment before enrollment does not imply that a participant remains blinded afterward.",
+          "page": 263,
+          "note": "FDA guidance, covariate adjustment and randomization within prognostic strata: https://www.fda.gov/media/148910/download. The diagram specifies the actual allocation."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Twenty is the entire severe stratum. Ten severely impaired participants enter B, and assignment cannot guarantee follow-up.",
+          "page": 263,
+          "note": "FDA guidance, covariate adjustment and randomization within prognostic strata: https://www.fda.gov/media/148910/download. The diagram specifies the actual allocation."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Twenty is the severe enrollment total, split ten to each arm. Stratification within one practice cannot make participants representative of other settings.",
+          "page": 263,
+          "note": "FDA guidance, covariate adjustment and randomization within prognostic strata: https://www.fda.gov/media/148910/download. The diagram specifies the actual allocation."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Thirty refers to one treatment group within the mild stratum. Balancing severity at allocation cannot make treatment effects identical across strata.",
+          "page": 263,
+          "note": "FDA guidance, covariate adjustment and randomization within prognostic strata: https://www.fda.gov/media/148910/download. The diagram specifies the actual allocation."
+        }
+      ]
+    },
+    {
+      "id": "q1722",
+      "questionHash": "a02ef47c4e120726ab42dacf67182dbb13ea36628e43c42d0287ad4916864c81",
+      "parts": {
+        "point": "Progression-free survival measures time until disease progresses or death occurs. Overall survival measures time to death. Improvement in the former does not by itself establish the magnitude of any overall survival benefit.",
+        "right": "She asks specifically about living longer. Explaining the endpoint in ordinary language and stating what the current follow-up can establish lets her describe the result accurately.",
+        "wrong": {
+          "A": "A difference in progression-free medians is neither an individual prediction nor evidence of an equal gain in overall survival.",
+          "C": "Avoiding an individual promise is appropriate, but longer overall survival has not been established by these results.",
+          "D": "The trial does provide information about progression-free survival. Its limitation concerns what can be concluded about overall survival.",
+          "E": "This avoids the patient’s request for a clear interpretation of the reported endpoint."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Progression-free survival measures time until disease progresses or death occurs. Overall survival measures time to death. Improvement in the former does not by itself establish the magnitude of any overall survival benefit.",
+          "page": null,
+          "note": "NCI definitions of progression-free and overall survival: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/progression-free-survival and https://www.cancer.gov/publications/dictionaries/cancer-terms/def/overall-survival."
+        },
+        {
+          "part": "right",
+          "statement": "She asks specifically about living longer. Explaining the endpoint in ordinary language and stating what the current follow-up can establish lets her describe the result accurately.",
+          "page": null,
+          "note": "NCI definitions of progression-free and overall survival: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/progression-free-survival and https://www.cancer.gov/publications/dictionaries/cancer-terms/def/overall-survival."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A difference in progression-free medians is neither an individual prediction nor evidence of an equal gain in overall survival.",
+          "page": null,
+          "note": "NCI definitions of progression-free and overall survival: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/progression-free-survival and https://www.cancer.gov/publications/dictionaries/cancer-terms/def/overall-survival."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Avoiding an individual promise is appropriate, but longer overall survival has not been established by these results.",
+          "page": null,
+          "note": "NCI definitions of progression-free and overall survival: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/progression-free-survival and https://www.cancer.gov/publications/dictionaries/cancer-terms/def/overall-survival."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The trial does provide information about progression-free survival. Its limitation concerns what can be concluded about overall survival.",
+          "page": null,
+          "note": "NCI definitions of progression-free and overall survival: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/progression-free-survival and https://www.cancer.gov/publications/dictionaries/cancer-terms/def/overall-survival."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This avoids the patient’s request for a clear interpretation of the reported endpoint.",
+          "page": null,
+          "note": "NCI definitions of progression-free and overall survival: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/progression-free-survival and https://www.cancer.gov/publications/dictionaries/cancer-terms/def/overall-survival."
+        }
+      ]
+    },
+    {
+      "id": "q1723",
+      "questionHash": "71d53cae98ae9ddf94fef06a477899562778492940015a3b5e14b9eb4aeec492",
+      "parts": {
+        "point": "Use person-first language about substance use disorder and describe observed behaviors and clinical findings. An unsupported stigmatizing label can bias assessment while concealing the information needed to give safe care.",
+        "right": "The colleague’s language gives no concrete account of the pain or medication use. Redirecting the discussion to observations and the agreed pain plan addresses the immediate handoff and models respectful care.",
+        "wrong": {
+          "A": "Omitting a relevant treated disorder can also impair care. Accurate, neutral language preserves useful information.",
+          "C": "Repeating the unsupported label risks biasing the very assessment that could clarify events.",
+          "D": "Staff language influences clinical decisions even when the patient is absent.",
+          "E": "The patient’s symptoms, observed behavior, and treatment plan are needed to make that assessment fairly."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Use person-first language about substance use disorder and describe observed behaviors and clinical findings. An unsupported stigmatizing label can bias assessment while concealing the information needed to give safe care.",
+          "page": null,
+          "note": "NIDA Words Matter, precise person-first language in clinical discussion of addiction https://nida.nih.gov/nidamed-medical-health-professionals/health-professions-education/words-matter-terms-to-use-avoid-when-talking-about-addiction."
+        },
+        {
+          "part": "right",
+          "statement": "The colleague’s language gives no concrete account of the pain or medication use. Redirecting the discussion to observations and the agreed pain plan addresses the immediate handoff and models respectful care.",
+          "page": null,
+          "note": "NIDA Words Matter, precise person-first language in clinical discussion of addiction https://nida.nih.gov/nidamed-medical-health-professionals/health-professions-education/words-matter-terms-to-use-avoid-when-talking-about-addiction."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Omitting a relevant treated disorder can also impair care. Accurate, neutral language preserves useful information.",
+          "page": null,
+          "note": "NIDA Words Matter, precise person-first language in clinical discussion of addiction https://nida.nih.gov/nidamed-medical-health-professionals/health-professions-education/words-matter-terms-to-use-avoid-when-talking-about-addiction."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Repeating the unsupported label risks biasing the very assessment that could clarify events.",
+          "page": null,
+          "note": "NIDA Words Matter, precise person-first language in clinical discussion of addiction https://nida.nih.gov/nidamed-medical-health-professionals/health-professions-education/words-matter-terms-to-use-avoid-when-talking-about-addiction."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Staff language influences clinical decisions even when the patient is absent.",
+          "page": null,
+          "note": "NIDA Words Matter, precise person-first language in clinical discussion of addiction https://nida.nih.gov/nidamed-medical-health-professionals/health-professions-education/words-matter-terms-to-use-avoid-when-talking-about-addiction."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The patient’s symptoms, observed behavior, and treatment plan are needed to make that assessment fairly.",
+          "page": null,
+          "note": "NIDA Words Matter, precise person-first language in clinical discussion of addiction https://nida.nih.gov/nidamed-medical-health-professionals/health-professions-education/words-matter-terms-to-use-avoid-when-talking-about-addiction."
+        }
+      ]
+    },
+    {
+      "id": "q1724",
+      "questionHash": "401acc73067b9e06a74ec2f027781b8250d9398f09296c100ee0a17921911d70",
+      "parts": {
+        "point": "Sexual symptoms can be important consequences of cancer treatment and merit discussion during survivorship care. Validation and a patient-centered history precede selection of a treatment or referral.",
+        "right": "She is uncertain whether it is legitimate to raise the symptom. Giving explicit permission and asking about the pain and her goals can guide evaluation without assuming that the concern is solely psychological or that one treatment suits her.",
+        "wrong": {
+          "A": "A normal scan does not exclude important treatment-related sexual symptoms, and this response dismisses her concern.",
+          "B": "Partner involvement can help if she wants it. Her own painful symptom can be assessed now.",
+          "D": "Selecting a therapy before characterizing the symptom and reviewing cancer-specific considerations is premature.",
+          "E": "A specialist may eventually be useful, but deferring discussion reinforces her worry that the issue does not belong in survivorship care."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Sexual symptoms can be important consequences of cancer treatment and merit discussion during survivorship care. Validation and a patient-centered history precede selection of a treatment or referral.",
+          "page": null,
+          "note": "ASCO guideline on discussing sexual health and cancer treatment effects https://pubmed.ncbi.nlm.nih.gov/29227723/. The patient’s concerns guide the conversation."
+        },
+        {
+          "part": "right",
+          "statement": "She is uncertain whether it is legitimate to raise the symptom. Giving explicit permission and asking about the pain and her goals can guide evaluation without assuming that the concern is solely psychological or that one treatment suits her.",
+          "page": null,
+          "note": "ASCO guideline on discussing sexual health and cancer treatment effects https://pubmed.ncbi.nlm.nih.gov/29227723/. The patient’s concerns guide the conversation."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A normal scan does not exclude important treatment-related sexual symptoms, and this response dismisses her concern.",
+          "page": null,
+          "note": "ASCO guideline on discussing sexual health and cancer treatment effects https://pubmed.ncbi.nlm.nih.gov/29227723/. The patient’s concerns guide the conversation."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Partner involvement can help if she wants it. Her own painful symptom can be assessed now.",
+          "page": null,
+          "note": "ASCO guideline on discussing sexual health and cancer treatment effects https://pubmed.ncbi.nlm.nih.gov/29227723/. The patient’s concerns guide the conversation."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Selecting a therapy before characterizing the symptom and reviewing cancer-specific considerations is premature.",
+          "page": null,
+          "note": "ASCO guideline on discussing sexual health and cancer treatment effects https://pubmed.ncbi.nlm.nih.gov/29227723/. The patient’s concerns guide the conversation."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A specialist may eventually be useful, but deferring discussion reinforces her worry that the issue does not belong in survivorship care.",
+          "page": null,
+          "note": "ASCO guideline on discussing sexual health and cancer treatment effects https://pubmed.ncbi.nlm.nih.gov/29227723/. The patient’s concerns guide the conversation."
+        }
+      ]
+    }
+  ]
 }
