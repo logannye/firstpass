@@ -14750,5 +14750,325 @@
   "diagnosis": "Correcting confusion about clinical team roles",
   "concept": "Identify the attending and student accurately after a patient directs a treatment decision to the learner, then invite the patient’s question to the responsible physician",
   "asks": "physician response"
+ },
+ {
+  "id": "q1845",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maturation of preterm oral feeding",
+  "concept": "Use a feeding-specific disturbance to distinguish coordination of suck, swallow and respiration from isolated intestinal or oral motor immaturity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1846",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Autoimmune lymphoproliferative syndrome",
+  "concept": "Diagnose defective lymphocyte homeostasis from chronic nonmalignant lymphoid enlargement, fluctuating autoimmune cytopenias and mature double-negative alpha-beta T cells",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1847",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dose- and body-surface-normalized platelet increment",
+  "concept": "Compute an early corrected count increment from a paired platelet count, body surface area and a measured transfused platelet dose",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1848",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Directional and nondirectional neutrophil migration",
+  "concept": "Distinguish loss of gradient-directed movement from an intact generalized increase in locomotor speed",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1849",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dog-associated Capnocytophaga sepsis after splenectomy",
+  "concept": "Identify the organism suited to rapidly progressive sepsis after a small saliva-exposed wound in an asplenic host",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1850",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tryptophan availability and neuronal transmitter synthesis",
+  "concept": "Predict the transmitter synthesis change after an amino acid challenge depletes available tryptophan while preserving other precursors",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1851",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Simultanagnosia after bilateral posterior cerebral injury",
+  "concept": "Recognize failure of multi-object perception with preserved identification of individual objects and no consistent contralateral omissions",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1852",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Flow-metabolism coupling and venous deoxyhemoglobin",
+  "concept": "Integrate paired changes in oxygen consumption and blood flow to infer the venous basis of a positive BOLD response",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1853",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spinal recurrent inhibition through a Renshaw interneuron",
+  "concept": "Identify the inhibitory feedback circuit activated by a motor-axon collateral without requiring sensory input",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1854",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Slow and fast phases of an optokinetic response",
+  "concept": "Determine the paired eye movements during sustained full-field visual motion with the head stationary",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1855",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fungal invasion of the nail plate",
+  "concept": "Distinguish nail plate invasion from plaque psoriasis or mechanical dystrophy using separately attributed nail and skin specimens",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1856",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tibial tubercle traction apophysitis",
+  "concept": "Localize activity-related anterior knee pain to the tibial attachment of the patellar tendon during growth",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1857",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oral carbohydrate sensing during exercise",
+  "concept": "Distinguish preabsorptive modulation of voluntary motor performance from delivery of ingested carbohydrate as muscle fuel",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1858",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Viscoelastic relaxation of tendon under fixed strain",
+  "concept": "Distinguish stress relaxation from creep by identifying which trace is held constant during a sustained tendon deformation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1859",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Stress cardiomyopathy with circumferential mid-apical dysfunction",
+  "concept": "Distinguish transient stress-related myocardial stunning from focal infarction or inflammatory myocardial injury",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1860",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of reflected central arterial pressure waves",
+  "concept": "Infer how return of a reflected wave during ventricular ejection adds to central systolic pressure",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1861",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limited extraction reserve of myocardium",
+  "concept": "Estimate the necessary increase in coronary flow from high resting oxygen extraction and a larger rise in oxygen consumption",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1862",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extrarenal adaptation to dietary potassium in chronic kidney disease",
+  "concept": "Locate the compensating route for potassium balance when dietary potassium is unchanged and measured urinary loss is reduced",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1863",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early inspiratory occlusion pressure and respiratory drive",
+  "concept": "Interpret greater initial pressure generation against an unexpectedly occluded airway with stable inspiratory muscle mechanics",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1864",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tubular origin of the matrix of hyaline casts",
+  "concept": "Identify the principal source of protein in bland acellular casts with normal glomerular albumin handling",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1865",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Negative-pressure pulmonary edema after transient upper-airway obstruction",
+  "concept": "Diagnose edema generated by forceful inspiration against a closed upper airway using perioperative timing and preserved left ventricular function",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1866",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Instability of ventilatory feedback in systolic heart failure",
+  "concept": "Infer why prolonged lung-to-chemoreceptor circulation time permits repeated overcorrection of carbon dioxide and central pauses during sleep",
+  "asks": "respiratory feedback"
+ },
+ {
+  "id": "q1867",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gastric anisakiasis",
+  "concept": "Distinguish acute focal gastric parasitic inflammation after raw marine fish from food intolerance, histamine reactions and other fish-associated parasites",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1868",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Malignant lineage associated with an acquired distal esophageal epithelial transition",
+  "concept": "Use a biopsy from above the esophagogastric junction to connect the observed intestinal-type epithelium with the lineage of a potential invasive malignancy",
+  "asks": "tissue interpretation"
+ },
+ {
+  "id": "q1869",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intestinal-renal pathway for arginine synthesis after feeding",
+  "concept": "Follow a nitrogen tracer from enteral glutamine through a circulating amino acid released by intestine and consumed by kidney for arginine synthesis",
+  "asks": "interorgan nutrient metabolism"
+ },
+ {
+  "id": "q1870",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alkalemia and the circulating calcium binding equilibrium",
+  "concept": "Explain rapidly reversible tetany during hyperventilation with preserved total serum calcium by a shift between ionized and albumin-bound calcium",
+  "asks": "electrolyte mechanism"
+ },
+ {
+  "id": "q1871",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased electrical coupling of myometrial cells near labor",
+  "concept": "Identify the junction responsible for synchronized myometrial activity by separating intercellular propagation from the contractile response of single cells",
+  "asks": "uterine physiology"
+ },
+ {
+  "id": "q1872",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adenomyosis and cyclic bleeding within myometrium",
+  "concept": "Explain diffuse uterine enlargement and painful heavy menses by tracking cycling endometrial tissue within the muscular wall",
+  "asks": "pathologic mechanism"
+ },
+ {
+  "id": "q1873",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intratumoral production of metanephrines between catecholamine spells",
+  "concept": "Explain persistent elevation of catecholamine O-methylated metabolites when direct sampling between episodes finds little excess parent hormone",
+  "asks": "biochemical testing"
+ },
+ {
+  "id": "q1874",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distal tubal occlusion after pelvic inflammation",
+  "concept": "Localize failure of contrast spill from the distal fallopian tube when proximal filling and ampullary distention are preserved",
+  "asks": "reproductive anatomy"
+ },
+ {
+  "id": "q1875",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lower osmotic thresholds for thirst and vasopressin during pregnancy",
+  "concept": "Distinguish a shift of the regulated plasma osmolality from loss of concentrating ability using paired preconception and gestational responses",
+  "asks": "integrated endocrine physiology"
+ },
+ {
+  "id": "q1876",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pyridoxine-dependent metabolism of dietary tryptophan",
+  "concept": "Relate increased xanthurenate after a dietary tryptophan load to deficient PLP-dependent handling of hydroxykynurenine",
+  "asks": "nutrient cofactor"
+ },
+ {
+  "id": "q1877",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Scrub typhus",
+  "concept": "Identify an eschar-associated febrile rickettsial illness after exposure in endemic southern Asia from the skin lesion, regional nodes, rash and blood counts",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1878",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Position-dependent nonsense-mediated mRNA decay",
+  "concept": "Predict differential stability of transcripts with comparable premature termination but different positions relative to the final exon junction",
+  "asks": "RNA surveillance"
+ },
+ {
+  "id": "q1879",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Human desaturation limit and dietary linoleic acid",
+  "concept": "Infer why an intact pathway can convert dietary linoleate into longer n-6 products but cannot make linoleate from oleate de novo",
+  "asks": "essential nutrient synthesis"
+ },
+ {
+  "id": "q1880",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "First-specimen diagnostic performance with indeterminate results",
+  "concept": "Determine the proportion of reference-positive patients receiving a correct positive answer on the first attempt while retaining technically indeterminate specimens in the intended pathway",
+  "asks": "diagnostic pathway calculation"
+ },
+ {
+  "id": "q1881",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Bootstrap uncertainty of a cohort median",
+  "concept": "Select a patient-level resampling procedure that approximates sampling variation of a median from independent observations without assuming a normal distribution",
+  "asks": "statistical inference"
+ },
+ {
+  "id": "q1882",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Addressing expectations for moderate procedural sedation",
+  "concept": "Clarify intended responsiveness and variable recall during moderate sedation after a patient equates memory of a previous procedure with inadequate sedation",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1883",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Counseling about sharing leftover prescription medicines",
+  "concept": "Respond to a patient wanting to share a prescription by recognizing their wish to help, directing the relative to individual assessment and arranging safe handling of unused tablets",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1884",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Continuity when a treating physician leaves a practice",
+  "concept": "Make a patient-selected transfer and interim follow-up plan before the treating clinician departs rather than assuming the records alone will provide continuity",
+  "asks": "physician response"
  }
 ]

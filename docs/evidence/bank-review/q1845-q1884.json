@@ -1,0 +1,259 @@
+{
+  "range": [
+    1845,
+    1884
+  ],
+  "reviewedRevision": "071f246383e6936fcd81133a12ce923921063f0b",
+  "reviewedAt": "2026-11-18T14:28:44Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "204e676510827623084ab09545bbca2b826bcf8fc0c3d317e9aed122846414c4",
+  "sourceChecks": {
+    "total": 242,
+    "printedFirstAidPage": 89,
+    "caseOrSupplementalSource": 153
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 63,
+    "quartiles": [
+      77,
+      94,
+      122
+    ],
+    "maximum": 142,
+    "optionMedian": 6.0,
+    "choices": {
+      "5": 30,
+      "6": 6,
+      "4": 4
+    },
+    "figures": 5,
+    "tables": 5,
+    "labs": 3,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 4
+  },
+  "blindReview": [
+    {
+      "id": "q1845",
+      "selected": "A",
+      "reason": "Milk-flow interruption restores breathing while nonnutritive suck and gastric delivery are tolerated, isolating immature suck–swallow–breathe coordination."
+    },
+    {
+      "id": "q1846",
+      "selected": "A",
+      "reason": "Chronic polyclonal lymphoid enlargement, autoimmune multilineage cytopenias and elevated mature alpha-beta double-negative T cells typify ALPS."
+    },
+    {
+      "id": "q1847",
+      "selected": "B",
+      "reason": "The 18,000 increase times 1.8 square meters divided by 3.0 dose units equals 10,800."
+    },
+    {
+      "id": "q1848",
+      "selected": "A",
+      "reason": "Speed and cumulative distance are preserved; the missing directional bias in a reversible gradient isolates deficient chemotaxis."
+    },
+    {
+      "id": "q1849",
+      "selected": "A",
+      "reason": "Septic purpura after canine saliva entered a minor wound in an asplenic person, with slender gram-negative bacilli, favors Capnocytophaga canimorsus."
+    },
+    {
+      "id": "q1850",
+      "selected": "E",
+      "reason": "Lower plasma tryptophan and competition for blood–brain transport limit synthesis of its direct monoamine derivative serotonin."
+    },
+    {
+      "id": "q1851",
+      "selected": "D",
+      "reason": "Recognition of isolated elements is intact but awareness of multiple simultaneous elements is impaired bilaterally, indicating simultanagnosia."
+    },
+    {
+      "id": "q1852",
+      "selected": "B",
+      "reason": "At A flow rises to 150% while oxygen use rises to 110%, lowering extraction and venous deoxyhemoglobin. The equal percentage increments at B leave extraction unchanged."
+    },
+    {
+      "id": "q1853",
+      "selected": "E",
+      "reason": "Antidromic activation of motor axons propagates into their recurrent collaterals to recruit glycinergic Renshaw interneurons despite disconnection of sensory roots."
+    },
+    {
+      "id": "q1854",
+      "selected": "C",
+      "reason": "The slow optokinetic phase follows the stripes rightward and the saccadic reset is leftward."
+    },
+    {
+      "id": "q1855",
+      "selected": "B",
+      "reason": "Septate hyphae throughout keratin from the advancing distal border establish a true nail fungal infection despite coexisting psoriatic pits."
+    },
+    {
+      "id": "q1856",
+      "selected": "A",
+      "reason": "Load-dependent pain localized to the tibial tubercle in a growing jumping athlete fits repetitive traction apophysitis at the patellar tendon insertion."
+    },
+    {
+      "id": "q1857",
+      "selected": "A",
+      "reason": "The rinse was recovered, systemic measures did not rise, and only voluntary force improved. Sensory input modulating motor drive fits the immediate effect."
+    },
+    {
+      "id": "q1858",
+      "selected": "B",
+      "reason": "Protocol I clamps extension and shows force falling after its initial peak; at constant strain a falling stress defines relaxation."
+    },
+    {
+      "id": "q1859",
+      "selected": "E",
+      "reason": "Transient circumferential apical and midventricular stunning with basal hyperkinesis after severe stress is characteristic of Takotsubo syndrome."
+    },
+    {
+      "id": "q1860",
+      "selected": "B",
+      "reason": "At A, the reflected pressure pulse peaks before the valve-closure mark, allowing addition to the forward pressure during ejection."
+    },
+    {
+      "id": "q1861",
+      "selected": "D",
+      "reason": "Myocardial oxygen consumption equals coronary flow times extraction. The ratio is 2 times 15/18, or approximately 1.67."
+    },
+    {
+      "id": "q1862",
+      "selected": "A",
+      "reason": "Greater rectal blood-to-lumen flux identifies compensatory intestinal potassium secretion in stable advanced kidney disease."
+    },
+    {
+      "id": "q1863",
+      "selected": "C",
+      "reason": "A larger pressure decline during initial occlusion indicates increased early inspiratory drive when mechanics and muscle strength are held constant."
+    },
+    {
+      "id": "q1864",
+      "selected": "E",
+      "reason": "Transient acellular smooth hyaline casts after exercise consist chiefly of tubular uromodulin (Tamm–Horsfall protein)."
+    },
+    {
+      "id": "q1865",
+      "selected": "C",
+      "reason": "Forceful inspiration against a transient obstruction immediately precedes edema. Echocardiographic findings and brisk recovery favor postobstructive negative-pressure edema."
+    },
+    {
+      "id": "q1866",
+      "selected": "B",
+      "reason": "Delayed feedback prolongs the response to the previous gas tension after current alveolar CO2 has changed, permitting cyclic overcorrection."
+    },
+    {
+      "id": "q1867",
+      "selected": "A",
+      "reason": "Acute focal epigastric symptoms after raw marine fish and a larva attached to the inflamed gastric lining identify anisakiasis."
+    },
+    {
+      "id": "q1868",
+      "selected": "A",
+      "reason": "The micrograph shows squamous epithelium abutting columnar epithelium with goblet cells. This is the metaplastic precursor associated with esophageal gland-forming adenocarcinoma."
+    },
+    {
+      "id": "q1869",
+      "selected": "C",
+      "reason": "Gut-derived citrulline bypasses substantial first-pass removal and acts as the renal substrate for argininosuccinate and subsequently arginine."
+    },
+    {
+      "id": "q1870",
+      "selected": "B",
+      "reason": "Acute hypocapnic alkalosis increases albumin calcium binding. The resulting fall in ionized calcium explains spasm with unchanged total calcium."
+    },
+    {
+      "id": "q1871",
+      "selected": "B",
+      "reason": "Selective spread of a small intracellular dye plus synchronous electrical activity at matched intrinsic force requires increased intercellular coupling through connexin gap-junction channels."
+    },
+    {
+      "id": "q1872",
+      "selected": "A",
+      "reason": "Cyclic bleeding from benign glands and endometrial stroma within the muscle accounts for foci of different ages and the thickened junctional zone."
+    },
+    {
+      "id": "q1873",
+      "selected": "A",
+      "reason": "Catecholamine leaking from storage vesicles enters the cytoplasm, undergoing continuous intratumoral O-methylation even between bursts of catecholamine secretion."
+    },
+    {
+      "id": "q1874",
+      "selected": "B",
+      "reason": "Contrast reaches and dilates the left distal tube but cannot spill into the peritoneum, localizing the block to the fimbrial ostium."
+    },
+    {
+      "id": "q1875",
+      "selected": "A",
+      "reason": "The paired observations show two thresholds each shift down seven units. The slope and ability to concentrate and dilute remain intact."
+    },
+    {
+      "id": "q1876",
+      "selected": "D",
+      "reason": "Kynureninase depends on pyridoxal phosphate; B6 deficiency impairs the kynurenine pathway and increases postload xanthurenate."
+    },
+    {
+      "id": "q1877",
+      "selected": "E",
+      "reason": "An inoculation eschar with regional nodes, fever and rash after exposure to scrub in southern India points to scrub typhus."
+    },
+    {
+      "id": "q1878",
+      "selected": "A",
+      "reason": "Translation terminates sufficiently upstream of the final splice junction in P that a downstream exon-junction complex remains to trigger classical decay."
+    },
+    {
+      "id": "q1879",
+      "selected": "C",
+      "reason": "Converting oleate to linoleate requires insertion of a second double bond at the delta-12 position; human enzymes lack this activity."
+    },
+    {
+      "id": "q1880",
+      "selected": "C",
+      "reason": "Of all 80 reference-positive patients shown, including the 8 initially inconclusive, 68 received a correct first-specimen positive result, or 0.85."
+    },
+    {
+      "id": "q1881",
+      "selected": "A",
+      "reason": "Sampling 85 patients with replacement creates bootstrap replicates; calculating a median each time approximates its empirical sampling distribution."
+    },
+    {
+      "id": "q1882",
+      "selected": "E",
+      "reason": "She asks whether recall is compatible with planned moderate sedation and whether she can communicate. The response mirrors her preference and accurately describes responsiveness and possible recall."
+    },
+    {
+      "id": "q1883",
+      "selected": "C",
+      "reason": "Acknowledge his wish to help, advise safe disposal and assist his sister in obtaining assessment specific to her symptoms instead of sharing prescription drugs."
+    },
+    {
+      "id": "q1884",
+      "selected": "C",
+      "reason": "Discuss both acceptable follow-up options and arrange responsibility for the imminent laboratory check during the transition."
+    }
+  ]
+}

@@ -1001,6 +1001,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1868-junction-field.jpg",
+      "sha256": "ec2ee7de20361096c7871e0304b65f5ab35bf08956767534c66cf1c46634dca3",
+      "bytes": 173239,
+      "width": 980,
+      "height": 861,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of Barrett's esophagus, original.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_Barrett%27s_esophagus,_original.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
