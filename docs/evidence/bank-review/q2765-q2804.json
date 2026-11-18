@@ -1,0 +1,258 @@
+{
+  "range": [
+    2765,
+    2804
+  ],
+  "reviewedRevision": "ea8e9bf7859fa5828c6456eb987584c53ff37aac",
+  "reviewedAt": "2026-11-18T20:23:47Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "9cae6b15fc57f32c7a1def43ad04fac032c259b60be091d978592b9c07cfc301",
+  "sourceChecks": {
+    "total": 244,
+    "printedFirstAidPage": 76,
+    "caseOrSupplementalSource": 168
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 49,
+    "quartiles": [
+      79,
+      92,
+      102
+    ],
+    "maximum": 151,
+    "optionMedian": 7.0,
+    "choices": {
+      "5": 28,
+      "4": 4,
+      "6": 8
+    },
+    "figures": 7,
+    "tables": 2,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q2765",
+      "selected": "B",
+      "reason": "Taking tea concurrently selectively reduces incorporation of oral nonheme iron, consistent with luminal complexation by polyphenols; the IV control remains normal."
+    },
+    {
+      "id": "q2766",
+      "selected": "C",
+      "reason": "Isolated plasma free hemoglobin with lower haptoglobin and heme-positive urine containing almost no RBCs indicates intravascular hemolysis. Matched exertion on the bicycle produces less hemolysis, pointing to repetitive foot impact during running."
+    },
+    {
+      "id": "q2767",
+      "selected": "C",
+      "reason": "Loss of antibody-producing capacity after B-cell depletion permits persistent B19 infection of erythroid progenitors despite negative IgM."
+    },
+    {
+      "id": "q2768",
+      "selected": "D",
+      "reason": "The plotted P50 rises from approximately 19 to 26 mm Hg in the recovered cells. Repletion of 2,3-BPG stabilizes deoxyhemoglobin and reduces affinity."
+    },
+    {
+      "id": "q2769",
+      "selected": "E",
+      "reason": "Loss of inhibitory BCKD kinase activity leaves E1 dephosphorylated, increasing catabolism and lowering the circulating branched-chain amino acids."
+    },
+    {
+      "id": "q2770",
+      "selected": "E",
+      "reason": "At zero delay participants recall 3.6 of four letters from an unpredictable row, but only 1.4 after 900 ms. Substantial information about multiple rows was briefly available."
+    },
+    {
+      "id": "q2771",
+      "selected": "C",
+      "reason": "An efference copy allows predicted self-generated stimulation to be attenuated; an unexpected timing change reduces prediction accuracy."
+    },
+    {
+      "id": "q2772",
+      "selected": "A",
+      "reason": "The affected right tract carries crossed left nasal retinal fibers representing the temporal field. The left eye therefore loses a greater fraction of afferent drive and both pupils respond less."
+    },
+    {
+      "id": "q2773",
+      "selected": "C",
+      "reason": "A normal bilateral head impulse plus vertical refixation on alternate cover indicates skew and favors central vestibular disease in this acute continuous syndrome."
+    },
+    {
+      "id": "q2774",
+      "selected": "D",
+      "reason": "Extravasation and hemosiderin-laden macrophages without destructive vasculitis explain the flat cayenne-pepper petechiae on a brown background."
+    },
+    {
+      "id": "q2775",
+      "selected": "A",
+      "reason": "Poor intestinal phosphorus absorption with renal conservation can cause hypophosphatemic osteomalacia. Wide unmineralized osteoid seams distinguish defective mineralization from a reduced quantity of normally mineralized bone."
+    },
+    {
+      "id": "q2776",
+      "selected": "C",
+      "reason": "The increment is 95 µmol/day vs 98 µmol/day supplied in meat with substantial recovery. The observed urinary change can largely reflect exogenous marker."
+    },
+    {
+      "id": "q2777",
+      "selected": "E",
+      "reason": "An immunosuppressed transplant recipient with central facial follicular spicules, eyebrow loss and enlarged trichohyalin-rich inner-root-sheath cells has trichodysplasia spinulosa."
+    },
+    {
+      "id": "q2778",
+      "selected": "D",
+      "reason": "Coronary runoff into the RV produces a continuous free-wall jet, RV oxygen step-up and coronary steal distal to the enlarged feeding artery."
+    },
+    {
+      "id": "q2779",
+      "selected": "C",
+      "reason": "On the actual plot Run II falls from 16 to 8 mm Hg at 100 ms. The observer obtains 220/100 = 2.2 square centimeters, larger than the unchanged observed 1.1. Curve identifiers and axes are legible."
+    },
+    {
+      "id": "q2780",
+      "selected": "A",
+      "reason": "Per-minute pressure area falls from 40 × 60 = 2400 to 19 × 100 = 1900, a drop of 20.8%. The measurements do not establish actual coronary flow."
+    },
+    {
+      "id": "q2781",
+      "selected": "E",
+      "reason": "The left signal lacks the right side's normal respiratory phasicity despite a compressible local vein, supporting ipsilateral pelvic outflow obstruction."
+    },
+    {
+      "id": "q2782",
+      "selected": "D",
+      "reason": "Persistent cough and repeatedly eosinophilic sputum with no variable airflow limitation or challenge-induced hyperresponsiveness support nonasthmatic eosinophilic bronchitis."
+    },
+    {
+      "id": "q2783",
+      "selected": "B",
+      "reason": "Only the right kidney continues filtering during the observation. It supplies 0.35 × 80 = 28 mL/min."
+    },
+    {
+      "id": "q2784",
+      "selected": "E",
+      "reason": "Filtered supply is held constant; greater sodium-gradient-dependent uptake in proximal brush-border vesicles explains the fall in luminal citrate and urinary excretion."
+    },
+    {
+      "id": "q2785",
+      "selected": "F",
+      "reason": "Ongoing staphylococcal bacteremia plus an acute exudative nephritis, IgA and C3 deposits, and subepithelial humps support staphylococcal infection-associated GN."
+    },
+    {
+      "id": "q2786",
+      "selected": "A",
+      "reason": "The five blue H magnitudes are around 10, 12, 9, 11, and 13 cm H₂O. The median is 11, well below the J series."
+    },
+    {
+      "id": "q2787",
+      "selected": "E",
+      "reason": "Geographic acquisition, intestinal malabsorption of both vitamins, negative evaluation for mimics and lasting improvement on tetracycline while consuming gluten fit tropical sprue."
+    },
+    {
+      "id": "q2788",
+      "selected": "C",
+      "reason": "Surface pH rises while bulk pH and acid output stay fixed. The mucosal bicarbonate–mucus barrier can locally buffer hydrogen ions."
+    },
+    {
+      "id": "q2789",
+      "selected": "C",
+      "reason": "Acquired spur-cell hemolysis in severe liver disease involves an increased cholesterol-to-phospholipid ratio; abnormal cells are remodeled and removed by the spleen."
+    },
+    {
+      "id": "q2790",
+      "selected": "D",
+      "reason": "Trace Y reaches half at 60 h vs 24 h for X, a 2.5-fold longer half-life favoring prolonged receptor stimulation."
+    },
+    {
+      "id": "q2791",
+      "selected": "B",
+      "reason": "Reduced peripheral regeneration of cortisol from cortisone increases HPA drive and adrenal androgens despite intact adrenal steroid synthesis."
+    },
+    {
+      "id": "q2792",
+      "selected": "D",
+      "reason": "The glands show a pregnancy-associated Arias-Stella change. Without villi or trophoblast in this sample the site of implantation is undetermined."
+    },
+    {
+      "id": "q2793",
+      "selected": "D",
+      "reason": "Uterine-tube cilia propel the oocyte toward the uterine cavity; patent tubes do not prove normal transport."
+    },
+    {
+      "id": "q2794",
+      "selected": "E",
+      "reason": "Normal ligand binding and nuclear entry with failure to bind an isolated response element implicate sequence-specific DNA recognition."
+    },
+    {
+      "id": "q2795",
+      "selected": "C",
+      "reason": "Weaning can leave milk trapped in a duct. The upper fat layer in a circumscribed cyst gives the characteristic fat–fluid level of a galactocele."
+    },
+    {
+      "id": "q2796",
+      "selected": "D",
+      "reason": "Paroxetine inhibits CYP2D6 and reduces conversion of codeine to morphine. Parent exposure rises and the metabolite-to-parent ratio falls despite the normal inherited phenotype."
+    },
+    {
+      "id": "q2797",
+      "selected": "D",
+      "reason": "Maternal treponemal and nontreponemal IgG pass through the placenta, including into neonatal peripheral blood. A neonatal RPR identical to the maternal titer cannot distinguish passive antibody from congenital infection. The untreated maternal infection remains clinically important despite a normal newborn examination."
+    },
+    {
+      "id": "q2798",
+      "selected": "C",
+      "reason": "Peroxisomal acyl-CoA oxidase transfers the reducing equivalents from its flavin directly to oxygen, producing hydrogen peroxide."
+    },
+    {
+      "id": "q2799",
+      "selected": "D",
+      "reason": "I read lysine as 0.50 in V and 1.40 in W and sulfur amino acids as 1.50 and 0.70. If W contributes fraction w, the two thresholds are w ≥ 5/9 and w ≤ 5/8. Of the listed doses only 60% satisfies both."
+    },
+    {
+      "id": "q2800",
+      "selected": "A",
+      "reason": "The analysis substitutes 4 for a true average of 1 in eight of 24 patients. The excess of 24 score-points over 24 patients raises the reported mean by one."
+    },
+    {
+      "id": "q2801",
+      "selected": "B",
+      "reason": "A high marker value helps define the reference-positive cases, so evaluating that same marker against the panel classification incurs incorporation bias."
+    },
+    {
+      "id": "q2802",
+      "selected": "D",
+      "reason": "This recording sampled a symptom-free interictal interval; a routine EEG may remain normal in someone who has had a focal seizure. The witnessed behavioral arrest, unilateral head turning, hand automatisms and subsequent confusion merit the planned clinical evaluation, where the witness can help reconstruct the event. A repeat EEG does not determine whether that history merits review. The available information is not sufficient to presume long-term medication is already indicated."
+    },
+    {
+      "id": "q2803",
+      "selected": "C",
+      "reason": "The new product can contain different excipients at the same active drug strength. Checking the particular formulation with the pharmacist before exposure addresses the documented immediate hypersensitivity and allows a safe alternative to be arranged."
+    },
+    {
+      "id": "q2804",
+      "selected": "D",
+      "reason": "Acceptance is expressly conditional. Discussing notification contacts and recording a fallback preference directly addresses the practical burden the patient wants his daughter to avoid."
+    }
+  ]
+}
