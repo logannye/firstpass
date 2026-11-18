@@ -13470,5 +13470,325 @@
   "diagnosis": "Resolving confusion about measuring a pediatric oral liquid",
   "concept": "Elicit how the caregiver is measuring a dose and demonstrate the prescribed volume using a properly graduated oral syringe",
   "asks": "physician response"
+ },
+ {
+  "id": "q1685",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Longitudinal anthropometry during nutritional recovery",
+  "concept": "Use changes in weight-for-length and length-for-age to distinguish recovery from wasting from persistent linear growth faltering",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1686",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nontuberculous mycobacterial cervicofacial lymphadenitis of childhood",
+  "concept": "Distinguish indolent unilateral lymphadenitis with violaceous skin in an otherwise healthy preschooler from pyogenic, malignant and systemic causes",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1687",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved factor V activity in vitamin K deficiency",
+  "concept": "Distinguish vitamin K–dependent factor dysfunction from severe generalized hepatic synthetic failure using a factor activity profile",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1688",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "IL-6 regulation of hepatic thrombopoietin in inflammatory thrombocytosis",
+  "concept": "Trace a cytokine-induced rise in hepatic thrombopoietin to compensatory marrow megakaryocyte stimulation during inflammation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1689",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "MYH9-related macrothrombocytopenia",
+  "concept": "Recognize an inherited macrothrombocytopenia from neutrophil cytoplasmic inclusions and renal or auditory involvement",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1690",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Progressive supranuclear palsy, Richardson syndrome",
+  "concept": "Use early backward falls and dissociation between voluntary and reflex vertical gaze to distinguish atypical parkinsonism",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1691",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lipid adjustment of vitamin E status in cholestasis",
+  "concept": "Interpret a misleadingly normal absolute serum alpha-tocopherol concentration in cholestatic hyperlipidemia",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1692",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ideomotor apraxia",
+  "concept": "Identify an impaired learned action program despite intact primary motor function, comprehension and object recognition",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1693",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Center–surround antagonism in a retinal ganglion cell",
+  "concept": "Interpret firing to separately illuminated receptive-field center and annulus to determine response organization",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1694",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intracranial pressure–volume reserve",
+  "concept": "Infer declining intracranial compliance from progressively larger pressure responses to identical volume increments",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1695",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Monteggia fracture-dislocation",
+  "concept": "Identify associated loss of radiocapitellar alignment when a child has a proximal ulnar fracture",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1696",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Short head of biceps femoris after proximal hamstring avulsion",
+  "concept": "Use differences in proximal attachment and joint span to infer preserved muscle function after an ischial hamstring avulsion",
+  "asks": "localization"
+ },
+ {
+  "id": "q1697",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Eczema herpeticum",
+  "concept": "Distinguish widespread cutaneous HSV on atopic skin by rapid onset of painful monomorphic punched-out erosions",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1698",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Water associated with postexercise glycogen repletion",
+  "concept": "Interpret rapid lean-mass and body-water changes during carbohydrate repletion after documented muscle-glycogen depletion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1699",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cor triatriatum sinistrum",
+  "concept": "Localize pulmonary venous inflow obstruction to a membrane within the left atrium when the mitral valve is normal",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1700",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic carrier of triglyceride synthesized from dietary carbohydrate",
+  "concept": "Distinguish the structural apolipoprotein of a newly secreted hepatic triglyceride-rich particle from that of particles carrying absorbed dietary fat",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1701",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Atrioventricular node supply in right-dominant coronary circulation",
+  "concept": "Trace an ischemic AV conduction disturbance to the parent vessel of the nodal branch near the crux in documented right dominance",
+  "asks": "localization"
+ },
+ {
+  "id": "q1702",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular pressure rise with matched loading",
+  "concept": "Compare early systolic pressure slopes as an index of contractility over the same closed-valve pressure interval",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1703",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gravity-assisted postvoid drainage of a dilated renal collecting system",
+  "concept": "Interpret delayed supine tracer clearance in light of near-complete postvoid drainage and preserved differential function",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1704",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Air–liquid interface and pulmonary pressure–volume hysteresis",
+  "concept": "Identify the mechanical contribution reduced when saline replaces air in an isolated lung pressure–volume experiment",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1705",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute uric acid nephropathy after tumor lysis",
+  "concept": "Identify intrarenal urate precipitation in a patient with rapid tumor breakdown, oliguria and characteristic urinary crystals",
+  "asks": "most likely cause of kidney injury"
+ },
+ {
+  "id": "q1706",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing absent inspiratory drive from upper airway obstruction",
+  "concept": "Interpret paired airflow and respiratory effort traces during two apneas to determine when inspiratory drive persists despite lack of ventilation",
+  "asks": "physiologic recording"
+ },
+ {
+  "id": "q1707",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fractional sodium excretion during volume depletion",
+  "concept": "Compute sodium clearance relative to creatinine clearance and interpret avid conservation in acute extracellular fluid loss",
+  "asks": "renal clearance calculation"
+ },
+ {
+  "id": "q1708",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Amebic liver abscess",
+  "concept": "Recognize extraintestinal Entamoeba infection using a solitary hepatic lesion and delayed liver symptoms after travel-associated dysentery",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1709",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic selection of dietary alpha-tocopherol",
+  "concept": "Localize discrimination between dietary tocopherol forms to hepatic resecretion after comparable intestinal uptake",
+  "asks": "vitamin trafficking"
+ },
+ {
+  "id": "q1710",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bicarbonate-rich secretion from pancreatic ducts",
+  "concept": "Distinguish stimulated pancreatic duct electrolyte secretion from acinar protein release using reciprocal changes in bicarbonate and chloride",
+  "asks": "secretory physiology"
+ },
+ {
+  "id": "q1711",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subcutaneous absorption of a rapid-acting insulin analog",
+  "concept": "Infer reduced self-association in the injection depot from route-specific early differences with matched intravenous activity and elimination",
+  "asks": "drug formulation"
+ },
+ {
+  "id": "q1712",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limited prenatal transfer of vitamin K",
+  "concept": "Distinguish limited maternal-fetal vitamin K transfer before feeding from postnatal milk and microbiome effects",
+  "asks": "maternal-fetal nutrition"
+ },
+ {
+  "id": "q1713",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Insulin-like signaling in non-islet cell tumor hypoglycemia",
+  "concept": "Infer an insulin-mimetic tumor factor rather than endogenous insulin using low insulin and C-peptide with suppressed fasting ketone production",
+  "asks": "mechanism of hypoglycemia"
+ },
+ {
+  "id": "q1714",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpretation of progestin withdrawal bleeding",
+  "concept": "Infer a previously estrogenized endometrium with a patent outflow tract after an amenorrheic patient bleeds on withdrawal of an administered progestin",
+  "asks": "cycle assessment"
+ },
+ {
+  "id": "q1715",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Autonomous parathyroid function after renal transplantation",
+  "concept": "Distinguish autonomous secretion after long-standing secondary hyperparathyroidism from an adaptive response to ongoing phosphate retention",
+  "asks": "endocrine physiology"
+ },
+ {
+  "id": "q1716",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pantothenate as an acyl carrier prosthetic-group precursor",
+  "concept": "Trace a dietary B vitamin into the covalently tethered thiol arm of fatty acid synthase that carries intermediates between active sites",
+  "asks": "coenzyme function"
+ },
+ {
+  "id": "q1717",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "BK polyomavirus nephropathy in a kidney graft",
+  "concept": "Distinguish a viral tubulointerstitial nephropathy from rejection when graft dysfunction follows intensified immunosuppression and urinary decoy cells appear",
+  "asks": "graft pathology"
+ },
+ {
+  "id": "q1718",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thiopurine methylation and active metabolite accumulation",
+  "concept": "Infer a selective defect in thiopurine methylation from low methylated branch metabolites and high thioguanine nucleotide production after equivalent exposure",
+  "asks": "metabolite comparison"
+ },
+ {
+  "id": "q1719",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Release of the RB cell-cycle checkpoint",
+  "concept": "Infer which transcription factor is freed after cyclin-dependent phosphorylation of retinoblastoma protein during the G1-to-S transition",
+  "asks": "cell-cycle control"
+ },
+ {
+  "id": "q1720",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interpreting a prespecified fixed-sequence testing hierarchy",
+  "concept": "Determine which endpoints support confirmatory claims after a failed intermediate test in a fixed-sequence familywise-error procedure",
+  "asks": "trial result interpretation"
+ },
+ {
+  "id": "q1721",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Stratification before random allocation",
+  "concept": "Infer the protected prognostic comparison from a trial scheme allocating treatments within severity groups without changing how participants enter the trial",
+  "asks": "trial design"
+ },
+ {
+  "id": "q1722",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing progression-free and overall survival",
+  "concept": "Explain what a reported delay in cancer progression means for a patient asking whether the study proves longer life",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1723",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to stigmatizing language in a clinical handoff",
+  "concept": "Replace a stigmatizing label with respectful, clinically specific observations to preserve accurate communication about pain and substance use",
+  "asks": "team communication"
+ },
+ {
+  "id": "q1724",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Inviting discussion of sexual concerns during cancer survivorship",
+  "concept": "Respond to new dyspareunia after cancer therapy by validating its importance and inviting the patient to define symptoms and goals before deciding on treatment",
+  "asks": "physician response"
  }
 ]

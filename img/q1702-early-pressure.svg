@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="426" height="221" viewBox="0 0 426 221" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="426" height="221" fill="#fff"/>
+<text x="228" y="18" text-anchor="middle" font-size="15" font-weight="bold">Closed-valve interval</text>
+<line x1="68" y1="166" x2="68" y2="44.2" stroke="#000" stroke-width="1.5"/>
+<line x1="68" y1="166" x2="393" y2="166" stroke="#000" stroke-width="1.5"/>
+<text x="10" y="37" text-anchor="start" font-size="11">mm Hg</text>
+<line x1="64" y1="166" x2="68" y2="166" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="170" text-anchor="end" font-size="10">0</text>
+<line x1="64" y1="137" x2="68" y2="137" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="141" text-anchor="end" font-size="10">20</text>
+<line x1="64" y1="108" x2="68" y2="108" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="112" text-anchor="end" font-size="10">40</text>
+<line x1="64" y1="79" x2="68" y2="79" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="83" text-anchor="end" font-size="10">60</text>
+<line x1="64" y1="50" x2="68" y2="50" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="54" text-anchor="end" font-size="10">80</text>
+<line x1="68" y1="166" x2="68" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="68" y="183" text-anchor="middle" font-size="11">0</text>
+<line x1="168" y1="166" x2="168" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="168" y="183" text-anchor="middle" font-size="11">20</text>
+<line x1="268" y1="166" x2="268" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="268" y="183" text-anchor="middle" font-size="11">40</text>
+<line x1="368" y1="166" x2="368" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="368" y="183" text-anchor="middle" font-size="11">60</text>
+<path d="M68 151.5L71 151.2L74 150.8L77 150.5L80 150.1L83 149.8L86 149.4L89 149L92 148.6L95 148.2L98 147.8L101 147.3L104 146.9L107 146.4L110 145.9L113 145.5L116 145L119 144.5L122 143.9L125 143.4L128 142.9L131 142.3L134 141.7L137 141.2L140 140.6L143 140L146 139.4L149 138.7L152 138.1L155 137.5L158 136.8L161 136.1L164 135.4L167 134.8L170 134L173 133.3L176 132.6L179 131.9L182 131.1L185 130.3L188 129.6L191 128.8L194 128L197 127.2L200 126.3L203 125.5L206 124.7L209 123.8L212 122.9L215 122.1L218 121.2L221 120.3L224 119.3L227 118.4L230 117.5L233 116.5L236 115.6L239 114.6L242 113.6L245 112.6L248 111.6L251 110.6L254 109.5L257 108.5L260 107.4L263 106.4L266 105.3L269 104.2L272 103.1L275 102L278 100.8L281 99.7L284 98.6L287 97.4L290 96.2L293 95L296 93.8L299 92.6L302 91.4L305 90.2L308 88.9L311 87.7L314 86.4L317 85.1L320 83.8L323 82.5L326 81.2L329 79.9L332 78.6L335 77.2L338 75.8L341 74.5L344 73.1L347 71.7L350 70.3L353 68.9L356 67.4L359 66L362 64.5L365 63.1L368 61.6" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="378" y="61.6" text-anchor="middle" font-size="13" font-weight="bold">A</text>
+<path d="M68 151.5L70 151.2L72 150.8L74 150.5L76 150.1L78 149.8L80 149.4L82 149L84 148.6L86 148.2L88 147.8L90 147.3L92 146.9L94 146.4L96 145.9L98 145.5L100 145L102 144.5L104 143.9L106 143.4L108 142.9L110 142.3L112 141.7L114 141.2L116 140.6L118 140L120 139.4L122 138.7L124 138.1L126 137.5L128 136.8L130 136.1L132 135.4L134 134.8L136 134L138 133.3L140 132.6L142 131.9L144 131.1L146 130.3L148 129.6L150 128.8L152 128L154 127.2L156 126.3L158 125.5L160 124.7L162 123.8L164 122.9L166 122.1L168 121.2L170 120.3L172 119.3L174 118.4L176 117.5L178 116.5L180 115.6L182 114.6L184 113.6L186 112.6L188 111.6L190 110.6L192 109.5L194 108.5L196 107.4L198 106.4L200 105.3L202 104.2L204 103.1L206 102L208 100.8L210 99.7L212 98.6L214 97.4L216 96.2L218 95L220 93.8L222 92.6L224 91.4L226 90.2L228 88.9L230 87.7L232 86.4L234 85.1L236 83.8L238 82.5L240 81.2L242 79.9L244 78.6L246 77.2L248 75.8L250 74.5L252 73.1L254 71.7L256 70.3L258 68.9L260 67.4L262 66L264 64.5L266 63.1L268 61.6" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="278" y="61.6" text-anchor="middle" font-size="13" font-weight="bold">B</text>
+<text x="229" y="206" text-anchor="middle" font-size="12">Time after mitral closure (ms)</text>
+</svg>

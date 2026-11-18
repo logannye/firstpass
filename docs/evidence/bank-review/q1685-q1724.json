@@ -1,0 +1,259 @@
+{
+  "range": [
+    1685,
+    1724
+  ],
+  "reviewedRevision": "f6fc8bfbb4a485ae1afa7e79878f6c09d60caf9a",
+  "reviewedAt": "2026-11-18T13:43:57Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "8c481259cbf91b9266f43339d21d041c7c1f76570eb4760ad77f08476f5c630f",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 115,
+    "caseOrSupplementalSource": 124
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 59,
+    "quartiles": [
+      79,
+      88,
+      126
+    ],
+    "maximum": 154,
+    "optionMedian": 5,
+    "choices": {
+      "5": 27,
+      "4": 7,
+      "6": 6
+    },
+    "figures": 7,
+    "tables": 6,
+    "labs": 5,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q1685",
+      "selected": "E",
+      "reason": "Weight for length increased from below −2 to −0.8, resolving wasting by the stated threshold. Length for age remains below −2 at −2.4, so stunting persists."
+    },
+    {
+      "id": "q1686",
+      "selected": "D",
+      "reason": "Indolent unilateral, nontender violaceous submandibular adenitis in an otherwise well preschooler, with scant acid-fast bacilli, matches nontuberculous mycobacterial adenitis."
+    },
+    {
+      "id": "q1687",
+      "selected": "B",
+      "reason": "Factor V is synthesized in the liver but is not vitamin K dependent, so selective depression of II, VII, IX and X with preserved V supports vitamin K deficiency."
+    },
+    {
+      "id": "q1688",
+      "selected": "E",
+      "reason": "Inflammatory IL-6 increases hepatic thrombopoietin, which signals through MPL to stimulate megakaryocyte maturation."
+    },
+    {
+      "id": "q1689",
+      "selected": "D",
+      "reason": "Inherited giant platelets, neutrophil Döhle-like inclusions, hearing impairment and nephropathy form the MYH9-related disease phenotype."
+    },
+    {
+      "id": "q1690",
+      "selected": "F",
+      "reason": "Early backward falls, axial rigidity, disproportionately slow voluntary downward saccades with relatively preserved reflex eye movement, and poor levodopa benefit support progressive supranuclear palsy."
+    },
+    {
+      "id": "q1691",
+      "selected": "B",
+      "reason": "Chronic cholestasis can impair absorption of vitamin E and produce sensory ataxia and hyporeflexia. Alpha-tocopherol circulates in lipoproteins, so marked hyperlipidemia can mask deficiency on an absolute assay. A low tocopherol-to-total-lipid ratio supports deficiency."
+    },
+    {
+      "id": "q1692",
+      "selected": "A",
+      "reason": "A person with adequate strength, proprioception and comprehension who fails learned pantomimes yet performs better with a real object has ideomotor apraxia."
+    },
+    {
+      "id": "q1693",
+      "selected": "B",
+      "reason": "Relative to background the disk raises firing from about 24 to 58 spikes/s, the ring lowers firing to around 7, and both together largely cancel."
+    },
+    {
+      "id": "q1694",
+      "selected": "C",
+      "reason": "The plotted pressure response steepens with increasing volume. Initially venous blood and CSF can be displaced inside a rigid skull, buffering pressure. Exhaustion of compensatory volume reserve lowers compliance, producing the steeper late response."
+    },
+    {
+      "id": "q1695",
+      "selected": "C",
+      "reason": "Proximal ulnar shaft fracture plus disruption of radiocapitellar alignment defines a Monteggia fracture-dislocation."
+    },
+    {
+      "id": "q1696",
+      "selected": "B",
+      "reason": "The short head of biceps femoris originates on the femur. It retains a lateral knee-flexion contribution despite avulsion at the ischial tuberosity."
+    },
+    {
+      "id": "q1697",
+      "selected": "B",
+      "reason": "Fever and abruptly painful, monomorphic, punched-out erosions superimposed on atopic skin after herpes simplex exposure are characteristic of eczema herpeticum."
+    },
+    {
+      "id": "q1698",
+      "selected": "C",
+      "reason": "Restoring depleted glycogen retains water in muscle, accounting for a rapid lean-mass and body-water increase at energy balance."
+    },
+    {
+      "id": "q1699",
+      "selected": "B",
+      "reason": "In cor triatriatum sinistrum the pulmonary veins drain to a proximal left atrial chamber separated from the appendage and mitral valve by a restrictive membrane."
+    },
+    {
+      "id": "q1700",
+      "selected": "C",
+      "reason": "Newly secreted hepatic triglyceride-rich VLDL particles contain a nonexchangeable molecule of apolipoprotein B-100."
+    },
+    {
+      "id": "q1701",
+      "selected": "D",
+      "reason": "The posterior interventricular artery arises from the right coronary artery in this right-dominant heart. The AV nodal branch generally arises from that artery at the crux."
+    },
+    {
+      "id": "q1702",
+      "selected": "E",
+      "reason": "B reaches the same pressure by 40 ms as A does by 60 ms. With both valves closed and no leak, volume remains constant during B's faster pressure rise."
+    },
+    {
+      "id": "q1703",
+      "selected": "D",
+      "reason": "Nearly complete dependent drainage following upright activity and bladder emptying, with preserved symmetric uptake, favors nonobstructive transient pelvic retention."
+    },
+    {
+      "id": "q1704",
+      "selected": "C",
+      "reason": "Loop B requires higher transpulmonary pressure for a given high volume and shows much greater hysteresis. It represents the air-filled preparation, where the air–liquid interface contributes surface tension to recoil. Removing air with saline largely removes that contribution."
+    },
+    {
+      "id": "q1705",
+      "selected": "F",
+      "reason": "The yellow-brown rhomboid and rosette crystals, acidic urine and uric acid of 20 mg/dL after tumor lysis favor intratubular uric acid over calcium phosphate precipitation."
+    },
+    {
+      "id": "q1706",
+      "selected": "C",
+      "reason": "In event A, effort persists through the shaded pause in airflow, signaling upper-airway obstruction. In event B, both effort and airflow stop, indicating absent inspiratory drive."
+    },
+    {
+      "id": "q1707",
+      "selected": "A",
+      "reason": "FENa = 100 × (14 × 2)/(140 × 100) = 0.2%. This reflects renal sodium conservation during hypovolemia."
+    },
+    {
+      "id": "q1708",
+      "selected": "A",
+      "reason": "Prior dysentery in an endemic area followed months later by fever, tender liver and a solitary right-lobe abscess supports an amebic liver abscess. Current normal stool and a negative single microscopy do not exclude this extraintestinal presentation."
+    },
+    {
+      "id": "q1709",
+      "selected": "C",
+      "reason": "The early intestinal labels are equivalent. Enrichment first appears in hepatic particles after remnant delivery, consistent with hepatic alpha-tocopherol transfer protein preferentially handling the alpha form."
+    },
+    {
+      "id": "q1710",
+      "selected": "D",
+      "reason": "Secretin promotes isotonic ductal fluid rich in bicarbonate; the reciprocal chloride decline and absence of a corresponding enzyme rise localize the response to ducts."
+    },
+    {
+      "id": "q1711",
+      "selected": "B",
+      "reason": "Earlier entry into blood only after subcutaneous administration, despite similar exposure and IV effects, points to faster liberation from the depot. Rapid-acting analogs reduce self-association and make absorbable monomers available earlier."
+    },
+    {
+      "id": "q1712",
+      "selected": "D",
+      "reason": "Low cord vitamin K before any feeding or postnatal intestinal loss despite adequate maternal levels indicates limited placental transfer. Breast milk composition and postnatal microbiota cannot account for a pre-feed cord sample."
+    },
+    {
+      "id": "q1713",
+      "selected": "D",
+      "reason": "A large solitary fibrous tumor can secrete bioactive insulin-like growth factor II, suppressing ketogenesis despite appropriately suppressed endogenous insulin and C-peptide."
+    },
+    {
+      "id": "q1714",
+      "selected": "C",
+      "reason": "A progestin withdrawal bleed requires an endometrium previously stimulated by estrogen and an open outflow tract. Prior ovulation is not required."
+    },
+    {
+      "id": "q1715",
+      "selected": "A",
+      "reason": "Chronic renal secondary hyperparathyroidism followed by high PTH despite sustained hypercalcemia and a working transplant indicates tertiary autonomous secretion by previously hyperplastic glands."
+    },
+    {
+      "id": "q1716",
+      "selected": "C",
+      "reason": "Pantothenate supplies the 4′-phosphopantetheine arm of acyl carrier protein and CoA. Its thiol carries acyl intermediates."
+    },
+    {
+      "id": "q1717",
+      "selected": "B",
+      "reason": "New allograft dysfunction after more immunosuppression, urine decoy cells and intranuclear viral inclusions staining with the SV40 antibody favor polyomavirus nephropathy. BK is the characteristic cause among these choices."
+    },
+    {
+      "id": "q1718",
+      "selected": "D",
+      "reason": "The figure shows low methylated thiopurine metabolites and high thioguanine metabolites at matched exposure. Reduced thiopurine S-methyltransferase diverts metabolism away from the methylated branch and raises myelotoxic thioguanine nucleotide exposure."
+    },
+    {
+      "id": "q1719",
+      "selected": "D",
+      "reason": "Late G1 phosphorylation of RB releases E2F and allows transcription of S-phase genes."
+    },
+    {
+      "id": "q1720",
+      "selected": "C",
+      "reason": "In fixed-sequence testing, the first remission endpoint crosses the confirmatory threshold. The second endpoint does not, stopping confirmatory inference before the nominally significant downstream biomarker."
+    },
+    {
+      "id": "q1721",
+      "selected": "A",
+      "reason": "The figure splits 20 severe participants into 10 per arm. Stratifying assignment by severity improves balance of this prognostic baseline characteristic without determining blinding or external validity."
+    },
+    {
+      "id": "q1722",
+      "selected": "B",
+      "reason": "Progression-free survival records time to disease progression or death. A median gain in this endpoint cannot establish the length of overall survival while those data remain immature."
+    },
+    {
+      "id": "q1723",
+      "selected": "B",
+      "reason": "Person-first terminology and a factual handoff of the assessed pain, behavior and management plan preserve clinically relevant information without perpetuating an unsupported stigmatizing label."
+    },
+    {
+      "id": "q1724",
+      "selected": "C",
+      "reason": "Acknowledge the sexual symptom as relevant to cancer recovery and ask permission to explore the pain and her goals before proposing treatment."
+    }
+  ]
+}
