@@ -1162,6 +1162,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2591-gland-section.jpg",
+      "sha256": "17fb33ac27ad90822714c3b0aaa8f66f72a1947fdb7e51c4f4533fc29991e515",
+      "bytes": 150651,
+      "width": 980,
+      "height": 724,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of thyroid colloid nodule.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_thyroid_colloid_nodule.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }

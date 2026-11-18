@@ -20510,5 +20510,325 @@
   "diagnosis": "Emergency unblinding for care of an individual research participant",
   "concept": "Choose individual emergency unblinding through the trial system when current treatment depends on the concealed assignment",
   "asks": "choose the appropriate action"
+ },
+ {
+  "id": "q2565",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron supplied by cookware to a mixed meal",
+  "concept": "Distinguish the mass of dietary iron absorbed from fractional absorption when utensils alter the measured iron content of otherwise equal servings",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2566",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parenteral vitamin K response in cholestasis",
+  "concept": "Localize a route-dependent nutritional coagulation defect by comparing observed oral dosing with parenteral restoration of functional coagulation factors",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2567",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired alpha-thalassemia in a myelodysplastic clone",
+  "concept": "Distinguish an acquired red-cell globin synthesis change emerging with marrow dysplasia from a lifelong constitutional globin deletion",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2568",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transferrin charge in defective N-glycosylation",
+  "concept": "Predict an isoelectric-point shift from reduced terminal acidic groups without a change in the transferrin polypeptide",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2569",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of virologic evidence for congenital cytomegalovirus",
+  "concept": "Choose a specimen and time that establish congenital rather than later CMV acquisition in a child with delayed sensorineural hearing loss",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2570",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Categorical perception of a stop consonant",
+  "concept": "Compare discrimination across equal physical intervals that do or do not cross a phoneme classification boundary",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2571",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nihilistic delusions in Cotard syndrome",
+  "concept": "Recognize an unshakeable belief in nonexistence of organs within a severe depressive episode despite intact recognition and sensation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2572",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Afferent baroreflex failure after bilateral neck irradiation",
+  "concept": "Distinguish absent pressure buffering with preserved centrally evoked sympathetic activation from efferent autonomic failure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2573",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Central vestibular velocity storage",
+  "concept": "Distinguish central persistence of vestibular drive from the shorter decay of semicircular canal afferent responses after a rotation step",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2574",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Eosinophilic fasciitis",
+  "concept": "Identify an inflammatory fascial disorder from limb induration, venous furrowing, spared digits and compartment localization on deep biopsy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2575",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pre-exercise calcium intake and an acute parathyroid response",
+  "concept": "Predict the acute PTH response to a calcium-rich meal that limits the fall in ionized calcium at the same exercise workload",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2576",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lower circulating vitamin D response at higher adiposity",
+  "concept": "Separate reduced circulating availability of vitamin D from an intrinsic defect of cutaneous precursor conversion in a controlled oral and skin comparison",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2577",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Subcutaneous phaeohyphomycotic cyst",
+  "concept": "Classify a localized cystic fungal implantation lesion with pigmented septate hyphae as phaeohyphomycosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2578",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Atrial functional mitral regurgitation",
+  "concept": "Identify the mechanism of leaflet malcoaptation from longstanding atrial fibrillation with annular enlargement and preserved ventricular geometry",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2579",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systemic resistance during sustained isometric effort",
+  "concept": "Calculate the whole-circulation pressure-to-flow ratio during sustained handgrip and distinguish it from the percentage rise in arterial pressure alone",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2580",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Overdamping of an arterial pressure recording",
+  "concept": "Relate a narrowed peripheral pulse-pressure trace with preserved beat-averaged pressure to loss of high-frequency response in fluid-filled tubing",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2581",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Secondary myocardial infarction during acute blood loss and tachycardia",
+  "concept": "Distinguish secondary infarction in an obstructed but stable coronary circulation from acute nonischemic myocardial injury during hemorrhage",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2582",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adenine phosphoribosyltransferase deficiency",
+  "concept": "Distinguish 2,8-dihydroxyadenine crystal nephropathy from uric acid stones by the specific urinary crystal and stone composition",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2583",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Expiratory air trapping in mosaic lung attenuation",
+  "concept": "Use paired attenuation shifts during expiration to distinguish a poorly emptying region from normally emptying lung",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2584",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal functional reserve after a protein load",
+  "concept": "Compare increases in measured GFR above individual baseline rather than assuming equal basal function implies an equal response to protein",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2585",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Size-dependent fractional clearance of neutral glomerular tracers",
+  "concept": "Localize selective increase in clearance of larger neutral probes to reduced size restriction while filtration rate and small-probe clearance remain stable",
+  "asks": "interpretation of glomerular permeability measurements"
+ },
+ {
+  "id": "q2586",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Influence of venous oxygen content on arterial mixing at a fixed shunt",
+  "concept": "Predict the isolated arterial oxygen content change caused by increased tissue extraction in the blood that bypasses ventilated alveoli",
+  "asks": "oxygen content after venous admixture"
+ },
+ {
+  "id": "q2587",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital segmental bronchial atresia",
+  "concept": "Identify interrupted segmental airway with distal mucocele and hyperinflation via collateral ventilation in an incidental congenital lung anomaly",
+  "asks": "cause of a focal bronchial abnormality"
+ },
+ {
+  "id": "q2588",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Water dilution of fecal pancreatic elastase concentration",
+  "concept": "Explain why pancreatic exocrine function cannot be inferred from an isolated low fecal elastase concentration when stool water content is markedly elevated",
+  "asks": "interpretation of a malabsorption test"
+ },
+ {
+  "id": "q2589",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibrotic remodeling in a Crohn disease stricture",
+  "concept": "Identify a structural contribution to persistent obstruction from a markedly narrowed poorly distensible bowel segment and substantial collagen deposition despite improved mucosal inflammation",
+  "asks": "basis of persistent intestinal obstruction"
+ },
+ {
+  "id": "q2590",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Defective canalicular bile salt transport in progressive familial intrahepatic cholestasis",
+  "concept": "Localize a selective defect in secretion of bile salts using normal extrahepatic ducts, cholestatic blood findings and selective loss of the canalicular bile salt export protein",
+  "asks": "defective step lowering intraluminal bile salts"
+ },
+ {
+  "id": "q2591",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extracellular luminal hormone precursor storage in thyroid follicles",
+  "concept": "Identify colloid in distended epithelial follicles and relate its location to storage and later retrieval of a hormone precursor",
+  "asks": "identity of material in the displayed gland"
+ },
+ {
+  "id": "q2592",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Subinvolution of vessels at the placental implantation site",
+  "concept": "Differentiate abnormally persistent large uteroplacental vessels as a cause of delayed bleeding from retained villi and immediate diffuse atony",
+  "asks": "histologic cause of recurrent postpartum hemorrhage"
+ },
+ {
+  "id": "q2593",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired free water excretion in isolated ACTH deficiency",
+  "concept": "Connect cortisol deficiency and sustained vasopressin at low plasma tonicity with onset of water diuresis after glucocorticoid replacement despite preserved aldosterone",
+  "asks": "mechanism of hyponatremia in central adrenal insufficiency"
+ },
+ {
+  "id": "q2594",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clonidine suppression in evaluation of borderline normetanephrine elevation",
+  "concept": "Connect reduced central sympathetic outflow to suppression of neuronally driven normetanephrine while autonomous tumoral production may persist",
+  "asks": "physiologic basis of a suppression test"
+ },
+ {
+  "id": "q2595",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prostate-specific antigen during long-term finasteride use",
+  "concept": "Interpret a confirmed PSA rise from a new finasteride-associated nadir despite a value inside the general reference interval",
+  "asks": "interpret a tumor marker during treatment"
+ },
+ {
+  "id": "q2596",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mixed connective tissue disease",
+  "concept": "Diagnose a systemic overlap disorder from Raynaud phenomenon, swollen hands, myositis, esophageal disease and an anti-U1 RNP-predominant serologic profile",
+  "asks": "identify the systemic disorder"
+ },
+ {
+  "id": "q2597",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Specific antibody deficiency with quantitatively normal immunoglobulins",
+  "concept": "Detect selective failure of an antipolysaccharide antibody response despite preserved protein antigen responses and normal amounts of circulating immunoglobulins",
+  "asks": "identify the missing immune function"
+ },
+ {
+  "id": "q2598",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of cobalamin delivery in transcobalamin deficiency",
+  "concept": "Distinguish loss of the circulating cellular-delivery carrier from impaired dietary uptake when functional deficiency coexists with a normal total B12 level",
+  "asks": "identify a nutritional transport defect"
+ },
+ {
+  "id": "q2599",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peripheral capture of rocuronium by sugammadex",
+  "concept": "Infer reversal of a competitive neuromuscular blocker by peripheral binding and redistribution from the junction rather than by acetylcholinesterase inhibition",
+  "asks": "identify a reversal mechanism"
+ },
+ {
+  "id": "q2600",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Two heavy tails on a normal quantile plot",
+  "concept": "Infer excess observations at both extremes from direction-specific deviations of observed quantiles from an expected normal reference",
+  "asks": "interpret a distributional diagnostic"
+ },
+ {
+  "id": "q2601",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Adjustment for a variable on the causal pathway",
+  "concept": "Identify a postintervention adjustment that blocks part of the total effect being estimated versus adjustment for a baseline confounder",
+  "asks": "interpret an analytical choice"
+ },
+ {
+  "id": "q2602",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Disclosure of computer assistance in imaging interpretation",
+  "concept": "Explain the clinical role and limits of a software alert and the actual human interpretation in response to a patient’s concern",
+  "asks": "choose the appropriate response"
+ },
+ {
+  "id": "q2603",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Limits of an informal clinical consultation",
+  "concept": "Arrange a timely direct evaluation when advice based on a hallway account would be insufficient for a consequential decision",
+  "asks": "choose a response to a colleague"
+ },
+ {
+  "id": "q2604",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Requests for medically unnecessary directed blood donation",
+  "concept": "Correct a belief about the safety of blood from a known relative and preserve choice without delaying indicated care",
+  "asks": "choose the appropriate response"
  }
 ]
