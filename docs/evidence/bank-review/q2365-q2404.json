@@ -1,0 +1,258 @@
+{
+  "range": [
+    2365,
+    2404
+  ],
+  "reviewedRevision": "1b24e2f99dfa3b0666c1f86cee5f9c160b6ea80b",
+  "reviewedAt": "2026-11-18T18:54:33Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "35ca31e1c17091a7eb0805b1c16b9fe5840c156d09a980ba882b122cb1501d3f",
+  "sourceChecks": {
+    "total": 236,
+    "printedFirstAidPage": 71,
+    "caseOrSupplementalSource": 165
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 59,
+    "quartiles": [
+      73,
+      83,
+      105
+    ],
+    "maximum": 151,
+    "optionMedian": 5.0,
+    "choices": {
+      "5": 28,
+      "6": 4,
+      "4": 8
+    },
+    "figures": 9,
+    "tables": 6,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 9
+  },
+  "blindReview": [
+    {
+      "id": "q2365",
+      "selected": "D",
+      "reason": "0.32/0.80 = 0.40 mg absorbed; dividing by the administered 2.0 mg gives 20%."
+    },
+    {
+      "id": "q2366",
+      "selected": "C",
+      "reason": "Membrane fatty acid composition integrates exposure as erythrocytes circulate; the morning dose chiefly affects lipoprotein pools in plasma."
+    },
+    {
+      "id": "q2367",
+      "selected": "C",
+      "reason": "Persistent 25% HbF throughout essentially all cells, normal MCV and hemoglobin, and the same benign parental phenotype favor heterozygous deletional HPFH over delta-beta thalassemia."
+    },
+    {
+      "id": "q2368",
+      "selected": "C",
+      "reason": "Prolonged neutropenia and mucosal breakdown precede fever during neutrophil recovery with hepatic and splenic microabscesses and a disproportionate rise in alkaline phosphatase."
+    },
+    {
+      "id": "q2369",
+      "selected": "C",
+      "reason": "At the marked 0.50% saline, the plotted mixture lyses 60% against 100% for recipient and zero for donor. With equal hemoglobin per cell, 40% of circulating cells came from the donor."
+    },
+    {
+      "id": "q2370",
+      "selected": "C",
+      "reason": "Delayed ipsilateral inferior olive enlargement and palatal tremor follow afferent interruption in the pontine tegmentum."
+    },
+    {
+      "id": "q2371",
+      "selected": "B",
+      "reason": "Each hand functions independently but the two execute opposing actions during bimanual tasks, suggesting interhemispheric motor disconnection in the callosal body."
+    },
+    {
+      "id": "q2372",
+      "selected": "D",
+      "reason": "The affected right hand has 29 minus 14 = 15 ms of central motor conduction, exceeding the 10-ms limit."
+    },
+    {
+      "id": "q2373",
+      "selected": "D",
+      "reason": "In the figure the right hand falls from 30 to 13 mm while the left trace stays near 30 mm; timing remains fixed by the metronome."
+    },
+    {
+      "id": "q2374",
+      "selected": "D",
+      "reason": "The usual upward globe excursion on attempted eyelid closure becomes visible when peripheral facial weakness leaves a lid gap. Voluntary eye movement remains normal."
+    },
+    {
+      "id": "q2375",
+      "selected": "C",
+      "reason": "Intake minus losses is positive 130 mmol. Rebuilding cell mass can store potassium intracellularly while the extracellular concentration remains stable."
+    },
+    {
+      "id": "q2376",
+      "selected": "D",
+      "reason": "At twice the 3-mA threshold the table shows Q needs 12 ms versus 0.3 for P. The longer pulse requirement fits direct excitation of denervated muscle."
+    },
+    {
+      "id": "q2377",
+      "selected": "C",
+      "reason": "Fever with refusal to sit or bend, tenderness localized to the lumbar spine and an abnormal disc flanked by involved endplates point to spondylodiscitis."
+    },
+    {
+      "id": "q2378",
+      "selected": "D",
+      "reason": "Pain at terminal plantar flexion in a dancer with edema across the posterior talar ossicle and its junction localizes symptomatic os trigonum impingement."
+    },
+    {
+      "id": "q2379",
+      "selected": "C",
+      "reason": "The figure identifies Y as the profile with selectively reduced systolic flow. During pressure overload, higher systolic RV wall pressure compresses intramyocardial vessels and limits coronary inflow."
+    },
+    {
+      "id": "q2380",
+      "selected": "C",
+      "reason": "A post-P2 early diastolic decrescendo murmur augmented by inspiration in severe pulmonary hypertension is pulmonic regurgitation."
+    },
+    {
+      "id": "q2381",
+      "selected": "A",
+      "reason": "The pressure table gives R (24−18)/15 = 0.4 and S (32−14)/6 = 3.0. R is lower."
+    },
+    {
+      "id": "q2382",
+      "selected": "A",
+      "reason": "Dry inspired air increases evaporation at matched ventilation, leading to airway-surface hyperosmolarity and post-exertional bronchoconstriction."
+    },
+    {
+      "id": "q2383",
+      "selected": "A",
+      "reason": "The assay localizes the defect to urate exit into peritubular blood after intact luminal entry. Basolateral GLUT9 normally carries urate out of proximal tubular cells during reabsorption."
+    },
+    {
+      "id": "q2384",
+      "selected": "A",
+      "reason": "A phosphate load raises filtered phosphate, and low tubular volume favors calcium phosphate precipitation and tubular injury."
+    },
+    {
+      "id": "q2385",
+      "selected": "D",
+      "reason": "A supine patient aspirates to dependent posterior upper or superior lower lobe segments, and the upright patient to basal lower segments."
+    },
+    {
+      "id": "q2386",
+      "selected": "C",
+      "reason": "The bladder-minus-abdomen pressure rises from 12−6 = 6 to 36−10 = 26. Compliance is 200/20 = 10 mL/cm H₂O."
+    },
+    {
+      "id": "q2387",
+      "selected": "A",
+      "reason": "Intestinal contrast and air in the right retroperitoneum by the pancreatic head after handlebar trauma localize to the descending duodenum."
+    },
+    {
+      "id": "q2388",
+      "selected": "E",
+      "reason": "A selective inability to digest the mushroom disaccharide, with preservation of the other tested brush-border activities, points to trehalase deficiency. Trehalose consists of two glucose residues joined through both anomeric carbons in an alpha,alpha-1,1 linkage. Isomaltose and maltose link one anomeric carbon to a nonanomeric position, and lactose contains galactose."
+    },
+    {
+      "id": "q2389",
+      "selected": "A",
+      "reason": "Pig exposure and dysentery with ciliated motile trophozoites bearing a kidney-shaped macronucleus identify Balantidium coli."
+    },
+    {
+      "id": "q2390",
+      "selected": "C",
+      "reason": "A thrombosed enhancing-walled vessel from the right adnexa along the psoas to the IVC accounts for lateral pain and persistent postpartum fever."
+    },
+    {
+      "id": "q2391",
+      "selected": "C",
+      "reason": "Placental hCG can activate fetal Leydig-cell LH receptors early in gestation, supplying the testosterone required for Wolffian derivatives despite pituitary failure."
+    },
+    {
+      "id": "q2392",
+      "selected": "C",
+      "reason": "The drug trace crosses 50% PTH at calcium 1.2 mmol/L versus 1.3 at baseline. A lower concentration suppresses PTH to the same fractional level, indicating increased calcium sensitivity."
+    },
+    {
+      "id": "q2393",
+      "selected": "C",
+      "reason": "Preovulatory efficacy and absent detectable postovulatory benefit are explained by levonorgestrel delaying ovulation before follicle rupture."
+    },
+    {
+      "id": "q2394",
+      "selected": "A",
+      "reason": "MLH1 transcription is silenced but PMS2 transcript and gene are intact. Loss of the MLH1 partner destabilizes PMS2 protein."
+    },
+    {
+      "id": "q2395",
+      "selected": "C",
+      "reason": "The table shows that H requires 8.0 versus 4.0 mg/kg/min in G. At stable glucose with negligible hepatic output and no urinary loss, glucose disposal matches infusion."
+    },
+    {
+      "id": "q2396",
+      "selected": "C",
+      "reason": "Apical P-glycoprotein pumps digoxin from enterocytes back into the intestinal lumen, lowering oral bioavailability. Intravenous dosing bypasses absorption, which accounts for the preserved intravenous exposure and half-life."
+    },
+    {
+      "id": "q2397",
+      "selected": "E",
+      "reason": "Angioid streaks from breaks in Bruch membrane, calcified fragmented dermal elastic fibers and claudication suggest pseudoxanthoma elasticum."
+    },
+    {
+      "id": "q2398",
+      "selected": "A",
+      "reason": "Erythrocyte glycolysis earns two ATP, while hepatic gluconeogenesis consumes four ATP plus two GTP; net cost is four equivalents."
+    },
+    {
+      "id": "q2399",
+      "selected": "B",
+      "reason": "An intact first TAG cleavage plus accumulated diacylglycerol and normal monoglyceride breakdown identify a defect in DAG hydrolysis."
+    },
+    {
+      "id": "q2400",
+      "selected": "D",
+      "reason": "An elective negative-control exposure with a shared health-seeking determinant also predicts injury, suggesting residual confounding without quantifying the program's causal effect."
+    },
+    {
+      "id": "q2401",
+      "selected": "C",
+      "reason": "The table gives both-positive conditional proportions 120/200 and 24/400, leading to a joint LR of 10; independence of the two tests is unwarranted."
+    },
+    {
+      "id": "q2402",
+      "selected": "D",
+      "reason": "Revocation received before the next transmission can prevent that disclosure. The prior release occurred under an authorization that was valid at that time."
+    },
+    {
+      "id": "q2403",
+      "selected": "B",
+      "reason": "Shellfish allergy is directed against food proteins. Transient warmth and altered taste during contrast injection are physiologic effects. Neither history by itself indicates contrast premedication."
+    },
+    {
+      "id": "q2404",
+      "selected": "D",
+      "reason": "A one-in-four risk for a given autosomal recessive condition applies when both partners carry pathogenic variants in the same gene. The known variants here affect different genes. Each negative screen lowers the other partner’s carrier probability for that condition, but incomplete detection leaves residual risk."
+    }
+  ]
+}
