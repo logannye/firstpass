@@ -1,0 +1,259 @@
+{
+  "range": [
+    1645,
+    1684
+  ],
+  "reviewedRevision": "9ca35ad5232bf7529e4212e785a132e59ef36f89",
+  "reviewedAt": "2026-11-18T13:41:26Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "a81e2c56b6ab63fb8f1cd198f207be42c4673a74d46fa1ffdb41a7676afc3f23",
+  "sourceChecks": {
+    "total": 236,
+    "printedFirstAidPage": 102,
+    "caseOrSupplementalSource": 134
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 53,
+    "quartiles": [
+      78,
+      96,
+      132
+    ],
+    "maximum": 150,
+    "optionMedian": 5.0,
+    "choices": {
+      "6": 4,
+      "5": 28,
+      "4": 8
+    },
+    "figures": 9,
+    "tables": 2,
+    "labs": 3,
+    "competencies": {
+      "patient-care-diagnosis": 9,
+      "medical-knowledge": 26,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 8
+  },
+  "blindReview": [
+    {
+      "id": "q1645",
+      "selected": "A",
+      "reason": "The infant develops reproducible delayed vomiting, pallor and lethargy about two hours after oats, with later diarrhea and no immediate cutaneous or respiratory allergy findings. The episodic trigger-specific pattern and normal growth between exposures fit acute FPIES."
+    },
+    {
+      "id": "q1646",
+      "selected": "C",
+      "reason": "Inflammation increases plasma fibrinogen, promoting reversible rouleaux and faster sedimentation at fixed hematocrit."
+    },
+    {
+      "id": "q1647",
+      "selected": "C",
+      "reason": "Only the line draw prolongs thrombin time while reptilase time is preserved. Heparin contamination inhibits thrombin-dependent clotting, while adequate fibrinogen remains available for the alternate assay."
+    },
+    {
+      "id": "q1648",
+      "selected": "E",
+      "reason": "Persistent clonal CD3-positive, CD8-positive, CD57-positive large granular lymphocytes with a matching marrow infiltrate distinguish T-LGL leukemia from a reactive expansion."
+    },
+    {
+      "id": "q1649",
+      "selected": "B",
+      "reason": "The validated high-avidity result excludes primary infection during the prior three months, including the current nine-week gestation."
+    },
+    {
+      "id": "q1650",
+      "selected": "C",
+      "reason": "At the same platelet count, the far higher RNA-rich platelet fraction in A indicates increased release of newly formed platelets in response to peripheral losses."
+    },
+    {
+      "id": "q1651",
+      "selected": "D",
+      "reason": "Severe hypertension, reversible cortical visual loss and posterior vasogenic edema with increased ADC fit PRES."
+    },
+    {
+      "id": "q1652",
+      "selected": "C",
+      "reason": "Fat digestion promotes mixed-micelle incorporation of lipophilic carotenoid, making it available for enterocyte uptake before chylomicron assembly."
+    },
+    {
+      "id": "q1653",
+      "selected": "D",
+      "reason": "Bone-conducted mastoid vibrations crossed the skull to the hearing left cochlea, as shown by loss of the perceived sound during effective masking."
+    },
+    {
+      "id": "q1654",
+      "selected": "B",
+      "reason": "The schematic shows the right inferior visual quadrant missing in both eyes. With the occipital cortex spared, a left parietal optic radiation lesion interrupts the contralateral inferior field fibers."
+    },
+    {
+      "id": "q1655",
+      "selected": "A",
+      "reason": "The custard taste was paired with treatment-induced nausea and subsequently elicited nausea by itself, a conditioned taste aversion."
+    },
+    {
+      "id": "q1656",
+      "selected": "B",
+      "reason": "Concurrent painful oral ulcers and oval palmar/plantar vesicles in several preschool children strongly favor hand-foot-and-mouth disease."
+    },
+    {
+      "id": "q1657",
+      "selected": "B",
+      "reason": "The photograph shows numerous small, dark, rounded tumor nests in the dermis beneath the epidermis, as the alt text describes. Dermal growth can extend beyond the clinically visible edge. The question asks about that possibility, and the photograph shows no convincing lymphatic, perineural, or pagetoid spread."
+    },
+    {
+      "id": "q1658",
+      "selected": "D",
+      "reason": "An adolescent with mechanical locking and a subchondral osteochondral fragment at the lateral aspect of the medial femoral condyle has osteochondritis dissecans."
+    },
+    {
+      "id": "q1659",
+      "selected": "B",
+      "reason": "The drink contributes 0.30 × 2.4 = 0.72 g/min, leaving 1.68 g/min from endogenous carbohydrate."
+    },
+    {
+      "id": "q1660",
+      "selected": "A",
+      "reason": "B has a shorter carotid-to-femoral foot-to-foot delay over the same distance, indicating greater pulse-wave velocity and arterial stiffness."
+    },
+    {
+      "id": "q1661",
+      "selected": "B",
+      "reason": "Interposed lung between the aorta and pulmonary trunk and beneath a chronically left-rotated heart is characteristic of congenital left pericardial absence."
+    },
+    {
+      "id": "q1662",
+      "selected": "D",
+      "reason": "B generates (65×4.5)/451 ≈ 0.65 W and A generates (75×3)/451 ≈ 0.50 W, a difference of about 0.15 W."
+    },
+    {
+      "id": "q1663",
+      "selected": "B",
+      "reason": "Three-day intake is 180 mmol and urinary excretion 270 mmol, producing a cumulative loss of 90 mmol despite day-3 balance."
+    },
+    {
+      "id": "q1664",
+      "selected": "A",
+      "reason": "B empties more slowly and therefore has the longer resistance–compliance time constant. With matched compliance, B's airway resistance must be greater."
+    },
+    {
+      "id": "q1665",
+      "selected": "E",
+      "reason": "Severe nephrotic protein loss predisposes to renal vein thrombosis. Sudden pain, hematuria, unilateral enlargement and impaired renal venous flow support it."
+    },
+    {
+      "id": "q1666",
+      "selected": "B",
+      "reason": "The first inspiratory tracing lowers pleural pressure below ambient, pulling the detached segment inward. Positive intrapleural pressure in B pushes it outward."
+    },
+    {
+      "id": "q1667",
+      "selected": "B",
+      "reason": "Familial hyperkalemic hypertension with suppressed renin, hyperchloremic acidosis and dramatic thiazide response points to excessive distal convoluted tubule NaCl cotransport."
+    },
+    {
+      "id": "q1668",
+      "selected": "E",
+      "reason": "Sequential cases across households, a short vomiting-predominant course and no common meal exposure favor person-to-person norovirus infection."
+    },
+    {
+      "id": "q1669",
+      "selected": "E",
+      "reason": "A short-lived retinol decrease during high-CRP pneumonia, followed by recovery without supplements, points to reduced circulating retinol-binding protein during the acute-phase response rather than suddenly depleted vitamin A stores."
+    },
+    {
+      "id": "q1670",
+      "selected": "B",
+      "reason": "Rectal pressure rises by 65 mm Hg, exceeding the stated propulsion threshold, but anal pressure paradoxically increases instead of falling during evacuation."
+    },
+    {
+      "id": "q1671",
+      "selected": "A",
+      "reason": "Less estrogen leads to reduced vaginal epithelial glycogen, less substrate for lactobacillus-associated lactic acid formation and higher pH."
+    },
+    {
+      "id": "q1672",
+      "selected": "C",
+      "reason": "Increased calcitriol enhances active transcellular calcium handling in the duodenum during low intake; paracellular marker permeability is unchanged."
+    },
+    {
+      "id": "q1673",
+      "selected": "A",
+      "reason": "Sex-limited familial gonadotropin-independent precocious puberty with adult testosterone and no hCG points to constitutive LH receptor activity in Leydig cells."
+    },
+    {
+      "id": "q1674",
+      "selected": "B",
+      "reason": "Estrogen-dominant periovulatory cervical mucus shows greater spinnbarkeit and ferning than progesterone-dominant luteal mucus."
+    },
+    {
+      "id": "q1675",
+      "selected": "D",
+      "reason": "Somatostatin excess suppresses insulin secretion, pancreatic exocrine secretion and gallbladder contraction, linking diabetes, steatorrhea and gallstones."
+    },
+    {
+      "id": "q1676",
+      "selected": "A",
+      "reason": "Metabolizable dietary energy is 2,600 − 180 − 120 = 2,300 kcal/day before metabolic expenditure."
+    },
+    {
+      "id": "q1677",
+      "selected": "C",
+      "reason": "Persistent corrugated non-scrapable lateral tongue plaques in HIV, after separate wipeable fungal lesions resolve, fit oral hairy leukoplakia."
+    },
+    {
+      "id": "q1678",
+      "selected": "D",
+      "reason": "The diagram places the sequence change at the first base of the retained stretch immediately after exon 1. This is the 5′ end of the intron; failure of donor recognition can produce intron retention despite intact transcript capping and polyadenylation."
+    },
+    {
+      "id": "q1679",
+      "selected": "C",
+      "reason": "At hematocrit 0.25, the mixed whole-blood concentration is 0.25 × 9 + 0.75 × 1 = 3 mg/L."
+    },
+    {
+      "id": "q1680",
+      "selected": "C",
+      "reason": "Events can recur and follow-up is unequal. Under the stated mean–variance and interval assumptions, a Poisson model with log exposure time as a fixed offset estimates a group rate ratio while retaining each episode."
+    },
+    {
+      "id": "q1681",
+      "selected": "B",
+      "reason": "Both observed pairs worsen by two points. The missing higher-baseline patients lower the second-visit group mean, while their individual changes cannot be determined."
+    },
+    {
+      "id": "q1682",
+      "selected": "C",
+      "reason": "Check the specific lot against the recall and arrange a reliable alternate glucose assessment if needed before acting on questionable readings."
+    },
+    {
+      "id": "q1683",
+      "selected": "D",
+      "reason": "The patient is appropriately reminding the physician about hand hygiene. Acknowledging the missed step and immediately removing the gloves, cleaning the hands and using new gloves addresses the risk before contact."
+    },
+    {
+      "id": "q1684",
+      "selected": "C",
+      "reason": "An appropriately sized mL oral syringe with observed demonstration and return demonstration addresses the exact-dose measurement problem."
+    }
+  ]
+}
