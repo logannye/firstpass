@@ -234,7 +234,7 @@ found no matches in the local First Aid 2026 text or in the three captured
 reference files used by `tools/check-verbatim.mjs`.
 
 Each question has a draft teaching point, a rationale for the key and a
-rationale for every other choice. All 40 are ready for Logan's review.
+rationale for every other choice. Logan approved all 40 together on November 17.
 See `docs/APPROVED_EXPLANATIONS.md` for the review record.
 
 ### Previous expansion through q724

@@ -1,12 +1,11 @@
 # Approved explanation content
 
-**q725–q764 ready for review, November 17, 2026 (Pacific).** All 40 new questions
-have complete draft explanations in a single reading sheet. The 326 statement
-checks include 183 printed First Aid 2026 page references and 143 notes covering
-other sources or inferences from the case or exhibit. Generate the sheet with
-`node tools/draft-explanations.mjs sheet`. The development bank contains 764
-questions, 220 approved explanations and these 40 drafts. Another 504 questions
-are awaiting their first approved explanation outside this batch.
+**q725–q764 approved, November 17, 2026 (Pacific).** Logan Nye approved all
+40 explanations together on November 18 at 01:45:03.222 UTC. The manifest
+records the reviewed PR #110 revision `c3d86aa` and the reading sheet's
+SHA-256 digest. The 326 statement checks include 183 printed First Aid 2026
+page references and 143 notes. The bank contains 764 questions and 260 approved
+explanations. The remaining 504 questions await their first approved explanation.
 
 **q685–q724 approved, November 17, 2026 (Pacific).** Logan Nye approved the
 40 explanations as a single batch on November 18 at 00:29:49.707 UTC and
