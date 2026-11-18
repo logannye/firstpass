@@ -3782,6 +3782,196 @@ function waitingTimeSeries1084() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="412" height="278" viewBox="0 0 412 278" role="img" aria-label="Weekly means are 40,39,38,37,36,35 and then 24,23,22,21,20,19 minutes. System implementation between weeks 6 and 7."><rect width="412" height="278" fill="white"/><g fill="#253c47" font-family="Arial,sans-serif" font-size="13"><text x="206" y="25" text-anchor="middle" font-weight="bold" font-size="16">Mean waiting time by week</text>' + grids + ticks + '<path d="M73 60V218H373" fill="none" stroke="#344f5d"/><path d="M221.5 61V218" stroke="#88694e" stroke-dasharray="5 4"/><text x="221.5" y="54" text-anchor="middle" fill="#70563e">New system</text>' + series(0, 6) + series(6, 12) + dots + '<text x="220" y="267" text-anchor="middle">Week</text><text x="19" y="141" text-anchor="middle" transform="rotate(-90 19 141)">Waiting time (minutes)</text></g></svg>';
 }
 
+function serumFractions1124() {
+  const out = [],
+    x = t => 65 + 335 * t,
+    y = v => 206 - 140 * v;
+  out.push(text(237, 22, 'Serum protein electrophoresis', {
+    bold: true,
+    size: 15
+  }), line(65, 43, 65, 206), line(65, 206, 407, 206));
+  const g = (a, m, s, t) => a * Math.exp(-((t - m) ** 2) / (2 * s * s));
+  for (const [patient, dash] of [[false, '6 4'], [true, null]]) {
+    const pts = [];
+    for (let i = 0; i <= 170; i++) {
+      const t = i / 170,
+        v = g(patient ? 0.90 : 0.96, .12, .032, t) + g(.125, .30, .025, t) + g(.19, .41, .034, t) + g(.20, .55, .040, t) + g(patient ? .49 : .145, .80, patient ? .095 : .073, t);
+      pts.push([x(t), y(v)]);
+    }
+    // The native path helper is solid; use its SVG line shape for each dashable trace.
+    const d = pts.map(([xx, yy], i) => (i ? 'L' : 'M') + n(xx) + ' ' + n(yy)).join(' ');
+    out.push('<path d="' + d + '" fill="none" stroke="#111" stroke-width="2"' + (dash ? ' stroke-dasharray="' + dash + '"' : '') + '/>');
+  }
+  out.push(text(20, 125, 'Relative signal', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const [name, at] of [['Albumin', .12], ['α1', .30], ['α2', .41], ['β', .55], ['γ', .80]]) out.push(text(x(at), 226, name, {
+    size: 12
+  }));
+  out.push(line(109, 252, 141, 252, {
+    w: 2
+  }), text(147, 256, 'Patient', {
+    anchor: 'start',
+    size: 12
+  }), line(226, 252, 258, 252, {
+    w: 2,
+    dash: '6 4'
+  }), text(264, 256, 'Reference', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(434, 274, out);
+}
+function fingertipResponse1124() {
+  const out = [],
+    x = s => 114 + 75 * s;
+  out.push(text(253, 22, 'Response to stationary indentation', {
+    bold: true,
+    size: 15
+  }), text(100, 68, 'Indentation', {
+    anchor: 'end',
+    size: 12
+  }));
+  out.push(path([[x(0), 82], [x(1), 82], [x(1), 48], [x(3), 48], [x(3), 82], [x(4), 82]], {
+    w: 2
+  }));
+  out.push(text(100, 142, 'Afferent impulses', {
+    anchor: 'end',
+    size: 12
+  }), line(x(0), 150, x(4), 150, {
+    w: 1
+  }));
+  const spikes = [1.01, 1.05, 1.10, 1.16, 1.24, 1.33, 1.42, 1.55, 1.69, 1.79, 1.93, 2.04, 2.18, 2.32, 2.44, 2.59, 2.72, 2.85, 2.97];
+  for (const t of spikes) out.push(line(x(t), 150, x(t), 125, {
+    w: 1.5
+  }));
+  out.push(line(x(0), 177, x(4), 177, {
+    w: 1
+  }));
+  for (let i = 0; i <= 4; i++) out.push(line(x(i), 177, x(i), 182), text(x(i), 197, String(i), {
+    size: 11
+  }));
+  out.push(text(262, 220, 'Time (s)', {
+    size: 12
+  }));
+  return doc(447, 237, out);
+}
+
+function segmentFilling1124() {
+  const a = [],
+    x = v => 75 + 74 * v,
+    y = p => 222 - (p - 70) * 3.05;
+  a.push(line(75, 31, 75, 222), line(75, 222, 399, 222));
+  for (const v of [0, 1, 2, 3, 4]) a.push(line(x(v), 222, x(v), 227), text(x(v), 244, String(v), {
+    size: 12
+  }));
+  for (const p of [70, 80, 90, 100, 110, 120, 130]) a.push(line(70, y(p), 75, y(p)), text(65, y(p) + 4, String(p), {
+    anchor: 'end',
+    size: 12
+  }));
+  a.push(text(234, 265, 'Added volume (mL)', {
+    size: 14
+  }), text(19, 125, 'Pressure (mm Hg)', {
+    rotate: -90,
+    size: 13
+  }));
+  const samples = [0, 1, 2, 3, 4];
+  for (const [name, slope, dash] of [['X', 5, ''], ['Y', 10, '6 4']]) {
+    a.push(path(samples.map(v => [x(v), y(80 + slope * v)]), {
+      w: 2.2,
+      dash
+    }));
+    for (const v of samples) a.push(name === 'X' ? circle(x(v), y(80 + slope * v), 3.2, {
+      fill: '#222',
+      w: 1
+    }) : rect(x(v) - 3.5, y(80 + slope * v) - 3.5, 7, 7, {
+      fill: '#fff',
+      w: 1.7
+    }));
+    a.push(text(386, y(80 + slope * 4) + 4, name, {
+      size: 13
+    }));
+  }
+  return doc(417, 283, a);
+}
+function breathPressures1124() {
+  const a = [],
+    x = t => 71 + 131 * t,
+    y = p => 218 - 4.05 * p,
+    base = y(5),
+    peak = x(1.1),
+    settle = x(1.16),
+    end = x(1.72);
+  a.push(line(71, 47, 71, 218), line(71, 218, 430, 218));
+  for (const p of [0, 5, 10, 15, 20, 25, 30, 35, 40]) a.push(line(67, y(p), 71, y(p)), text(62, y(p) + 4, String(p), {
+    anchor: 'end',
+    size: 12
+  }));
+  for (const t of [0, 0.5, 1, 1.5, 2, 2.5]) a.push(line(x(t), 218, x(t), 222), text(x(t), 237, String(t), {
+    size: 12
+  }));
+  a.push(text(235, 259, 'Time (s)', {
+    size: 14
+  }), text(17, 132, 'Airway pressure (cm H₂O)', {
+    rotate: -90,
+    size: 12
+  }));
+  a.push(line(103, 20, 130, 20, {
+    w: 2
+  }), text(138, 24, 'Initial', {
+    anchor: 'start',
+    size: 12
+  }), line(205, 20, 232, 20, {
+    w: 2,
+    dash: '7 4'
+  }), text(240, 24, 'Later', {
+    anchor: 'start',
+    size: 12
+  }));
+  const wave = (initial, high) => [[x(0), base], [x(.1), base], [x(.1), y(initial)], [peak, y(high)], [settle, y(18)], [end, y(18)], [end + 2, base], [x(2.65), base]];
+  a.push(path(wave(11, 24), {
+    w: 2.1
+  }), path(wave(23, 36), {
+    w: 2.1,
+    dash: '7 4'
+  }));
+  a.push(line(peak, 52, peak, 161, {
+    w: 0.8,
+    stroke: '#aaa',
+    dash: '2 3'
+  }), line(end, 52, end, 161, {
+    w: 0.8,
+    stroke: '#aaa',
+    dash: '2 3'
+  }), text((peak + end) / 2, 45, 'No-flow hold', {
+    size: 11
+  }));
+  return doc(448, 276, a);
+}
+
+function flankSection1124() {
+  const fascia = 'M79 145Q97 101 159 92Q228 80 298 116Q334 138 333 158Q312 194 242 206Q148 224 92 182Q74 169 79 145Z';
+  const kidney = 'M139 137Q148 112 183 108Q213 104 235 116Q243 120 250 124Q253 130 241 134Q227 138 226 145Q230 154 243 157Q250 162 240 171Q216 188 185 186Q150 183 140 162Q134 150 139 137Z';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="433" height="294" viewBox="0 0 433 294" role="img" aria-label="Collection lies external to the kidney capsule, inside the surrounding renal fascia."><rect width="433" height="294" fill="white"/><g font-family="Arial,sans-serif" fill="#263944"><text x="216" y="24" text-anchor="middle" font-size="16" font-weight="bold">Right renal region, axial section</text><text x="214" y="48" font-size="12" text-anchor="middle">Anterior</text><path d="M39 144Q70 57 197 59Q323 64 387 139Q417 184 346 224Q197 281 73 220Q24 193 39 144Z" fill="#eadfd4" stroke="#b8aaa0"/><path d="' + fascia + '" fill="#e9d7a9" stroke="#586d75" stroke-width="2.5"/><path d="' + kidney + '" stroke="#865f5c" fill="#cb9a8e" stroke-width="2.2"/><path d="M102 132Q110 114 137 108Q116 135 121 151Q126 175 151 191Q116 185 105 168Q95 151 102 132Z" fill="#615570" stroke="#4d415c"/><path d="M65 108L105 127" stroke="#3d4652"/><text x="36" y="103" font-size="12">Collection</text><path d="M304 82L288 112" stroke="#3d4652"/><text x="289" y="77" font-size="12">Renal fascia</text><path d="M313 204L235 173" stroke="#3d4652"/><text x="316" y="209" font-size="12">Renal capsule</text><text x="185" y="152" text-anchor="middle" font-size="12">Kidney</text><text x="215" y="271" text-anchor="middle" font-size="12">Posterior</text></g></svg>';
+}
+function reconstructedGut1124() {
+  const label = (x, y, i) => '<circle cx="' + x + '" cy="' + y + '" r="11" fill="white" stroke="#344d58" stroke-width="1.4"/><text x="' + x + '" y="' + (y + 4) + '" text-anchor="middle" font-size="12" font-weight="bold">' + i + '</text>';
+  const food = 'M108 43V73Q106 81 119 97Q132 109 135 126C135 155 205 144 208 182L220 206';
+  const bile = 'M237 100C261 108 267 119 263 134C259 153 276 164 259 177Q240 188 220 206';
+  const common = 'M220 206Q206 223 216 252';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="410" height="292" viewBox="0 0 410 292" role="img" aria-label="Site 1 in gastric pouch drains to site 2. Excluded stomach drains past pancreatic juice entry at site 3 and then site 4. Both limbs meet before site 5."><rect width="410" height="292" fill="white"/><g font-family="Arial,sans-serif" fill="#243a44"><text x="205" y="25" text-anchor="middle" font-weight="bold" font-size="16">Reconstructed upper digestive tract</text><path d="M137 68Q160 57 179 69Q189 74 202 78Q223 79 235 95Q242 113 226 117Q210 123 196 113Q185 102 175 107Q154 115 143 95Q135 82 137 68Z" fill="#ebc6b1" stroke="#a77d6a" stroke-width="2"/><path d="' + food + '" fill="none" stroke="#ac8271" stroke-width="21" stroke-linecap="round"/><path d="' + food + '" fill="none" stroke="#f7d2b9" stroke-width="17" stroke-linecap="round"/><path d="' + bile + '" fill="none" stroke="#aa8970" stroke-width="17" stroke-linecap="round"/><path d="' + bile + '" fill="none" stroke="#ebceaa" stroke-width="13" stroke-linecap="round"/><path d="' + common + '" fill="none" stroke="#a18471" stroke-width="19" stroke-linecap="round"/><path d="' + common + '" fill="none" stroke="#efd1b9" stroke-width="15" stroke-linecap="round"/><path d="M339 111L280 135l7 -8m-7 8 11 1" fill="none" stroke="#3f5566" stroke-width="1.6"/><g font-size="12"><text x="39" y="55">Esophagus</text><text x="156" y="54">Excluded stomach</text><text x="292" y="89">Pancreatic</text><text x="292" y="104">secretion</text><text x="221" y="277" text-anchor="middle">Distal small intestine</text></g>' + label(115, 87, 1) + label(151, 141, 2) + label(263, 135, 3) + label(255, 179, 4) + label(213, 232, 5) + '</g></svg>';
+}
+
+function segmentTransmission1124() {
+  const row = (label, y, c, d, yes) => {
+    const first = c === 3 ? '#a5bccf' : '#d1b79b',
+      last = d === 3 ? '#9bb6ca' : '#d1b79b';
+    return '<text x="19" y="' + (y + 5) + '">' + label + '</text><path d="M144 ' + (y - 9) + 'H190L199 ' + (y - 3) + 'L208 ' + (y - 9) + 'H247V' + (y + 9) + 'H208L199 ' + (y + 3) + 'L190 ' + (y + 9) + 'H144Z" fill="' + first + '" stroke="#4e6268"/><rect x="247" y="' + (y - 9) + '" width="61" height="18" fill="' + last + '" stroke="#4e6268"/><text font-size="11" x="276" y="' + (y + 4) + '" text-anchor="middle">distal ' + d + '</text><text x="365" y="' + (y + 5) + '" text-anchor="middle">' + (yes ? 'Yes' : 'No') + '</text>';
+  };
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="421" height="265" viewBox="0 0 421 265" role="img" aria-label="Derivative 3 with distal 7 and normal 7 with distal 7 were transmitted. Normal 3 and derivative 7 with distal 3 were not transmitted."><rect width="421" height="265" fill="white"/><g fill="#253c47" font-family="Arial,sans-serif" font-size="13"><text x="210" y="26" text-anchor="middle" font-weight="bold" font-size="16">Paternal chromosome segments</text><text x="19" y="57" font-weight="bold">Chromosome</text><text x="360" y="57" text-anchor="middle" font-weight="bold">Transmitted?</text><path d="M17 65H400" stroke="#adbdc4"/>' + row('Normal 3', 87, 3, 3, false) + row('Derivative 3', 123, 3, 7, true) + row('Normal 7', 159, 7, 7, true) + row('Derivative 7', 195, 7, 3, false) + '<text x="19" y="235" font-size="12">Constriction = centromere. Terminal rectangles are distal segments.</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -3929,6 +4119,13 @@ export const FIGURES = {
   'q1059-precordial-complexes.svg': precordialComplexes1084,
   'q1065-regional-volume.svg': regionalVolumes1084,
   'q1081-waiting-times.svg': waitingTimeSeries1084,
+  'q1087-serum-fractions.svg': serumFractions1124,
+  'q1091-fingertip-response.svg': fingertipResponse1124,
+  'q1099-segment-filling.svg': segmentFilling1124,
+  'q1104-breath-pressures.svg': breathPressures1124,
+  'q1105-flank-section.svg': flankSection1124,
+  'q1108-postoperative-route.svg': reconstructedGut1124,
+  'q1118-segment-transmission.svg': segmentTransmission1124,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
