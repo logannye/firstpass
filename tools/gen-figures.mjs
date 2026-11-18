@@ -5307,6 +5307,177 @@ function surveySample1524() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="197" viewBox="0 0 420 197" role="img" aria-label="District 1 has 1,000 residents with 40 of a sample of 100 positive. District 2 has 4,000 residents with 10 of a sample of 100 positive."><rect width="420" height="197" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#253b48"><text x="210" y="26" text-anchor="middle" font-weight="bold" font-size="15">Population and stratified survey results</text>' + casebox(42, 49, 'District 1', '1,000 residents', '#e3ebf1') + casebox(221, 49, 'District 2', '4,000 residents', '#e9ece4') + '<text x="210" y="180" text-anchor="middle">Simple random sample within each district</text></g></svg>';
 }
 
+function olivaryInput1564() {
+  const b = [text(215, 18, 'Purkinje cell response', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 31 + t * 3.95,
+    pts = [];
+  for (let j = 0; j <= 1800; j++) {
+    const t = j / 18,
+      g = (m, s) => Math.exp(-((t - m) ** 2) / (2 * s * s));
+    const v = 16 * g(5, .22) + 16 * g(14, .22) + 49 * g(26, .19) + 19 * g(27.7, .24) + 14 * g(29.5, .26) + 10 * g(31.4, .28) + 16 * g(75, .22) + 16 * g(85, .22) + 16 * g(95, .22);
+    pts.push([x(t), 99 - v]);
+  }
+  b.push(path(pts, {
+    w: 1.4
+  }), line(x(24), 112, x(24), 128), text(x(24), 141, 'Stimulus', {
+    size: 10
+  }), line(x(66), 125, x(86), 125, {
+    w: 2
+  }), text(x(76), 139, '20 ms', {
+    size: 10
+  }));
+  return doc(451, 151, b);
+}
+function axonPools1564() {
+  const b = [text(231, 19, 'Local accumulation after interruption', {
+      size: 14,
+      bold: true
+    })],
+    x = i => 142 + 149 * i,
+    y = v => 156 - v;
+  for (const [i, [a, c]] of [[90, 8], [9, 86]].entries()) {
+    b.push(rect(x(i) - 28, y(a), 23, a, {
+      fill: '#444'
+    }), rect(x(i), y(c), 23, c, {
+      fill: '#ddd'
+    }), text(x(i) - 2, 174, i ? 'Terminal side' : 'Soma side', {
+      size: 11
+    }));
+  }
+  b.push(line(75, 48, 75, 156), line(75, 156, 354, 156), text(13, 106, 'Added fluorescence (a.u.)', {
+    rotate: -90,
+    size: 10
+  }));
+  for (const n of [0, 50, 100]) b.push(line(71, y(n), 75, y(n)), text(66, y(n) + 3, String(n), {
+    size: 9,
+    anchor: 'end'
+  }));
+  b.push(rect(115, 188, 12, 9, {
+    fill: '#444'
+  }), text(132, 197, 'Cargo A', {
+    size: 10,
+    anchor: 'start'
+  }), rect(228, 188, 12, 9, {
+    fill: '#ddd'
+  }), text(245, 197, 'Cargo B', {
+    size: 10,
+    anchor: 'start'
+  }));
+  return doc(399, 211, b);
+}
+
+function plateletProducts1564() {
+  const b = [text(219, 18, 'Platelet thromboxane metabolites', {
+      size: 14,
+      bold: true
+    })],
+    x = i => 140 + i * 137,
+    y = v => 151 - 1.13 * v;
+  for (const [i, [a, c, n]] of [[80, 63, 'TXB₂'], [2, 12, 'TXB₃']].entries()) {
+    b.push(rect(x(i) - 26, y(a), 24, 151 - y(a), {
+      fill: '#666'
+    }), rect(x(i), y(c), 24, 151 - y(c), {
+      fill: '#ddd'
+    }), text(x(i) - 1, 170, n, {
+      size: 11
+    }));
+  }
+  b.push(line(72, 44, 72, 151), line(72, 151, 347, 151), text(15, 96, 'Product (ng/sample)', {
+    rotate: -90,
+    size: 10
+  }));
+  for (const n of [0, 20, 40, 60, 80]) b.push(line(68, y(n), 72, y(n)), text(62, y(n) + 3, String(n), {
+    size: 9,
+    anchor: 'end'
+  }));
+  b.push(rect(117, 184, 12, 9, {
+    fill: '#666'
+  }), text(133, 193, 'Menu 1', {
+    size: 10,
+    anchor: 'start'
+  }), rect(233, 184, 12, 9, {
+    fill: '#ddd'
+  }), text(249, 193, 'Menu 2', {
+    size: 10,
+    anchor: 'start'
+  }));
+  return doc(396, 207, b);
+}
+function nodalJump1564() {
+  const b = [text(227, 19, 'Premature atrial stimulation', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 77 + (440 - t) * 2.05,
+    y = v => 171 - (v - 75) * .97;
+  const pts = [[440, 90], [410, 92], [380, 96], [350, 102], [340, 106], [330, 176], [320, 180], [300, 188]];
+  b.push(line(77, 40, 77, 171), line(77, 171, 374, 171), text(13, 104, 'Atrium to His (ms)', {
+    rotate: -90,
+    size: 11
+  }));
+  for (const t of [80, 120, 160, 200]) b.push(line(73, y(t), 77, y(t)), text(66, y(t) + 3, String(t), {
+    size: 9,
+    anchor: 'end'
+  }));
+  for (const t of [440, 410, 380, 350, 320, 300]) b.push(line(x(t), 171, x(t), 175), text(x(t), 187, String(t), {
+    size: 9
+  }));
+  b.push(path(pts.map(([t, v]) => [x(t), y(v)]), {
+    w: 1.5
+  }));
+  for (const [t, v] of pts) b.push(circle(x(t), y(v), 2.4, {
+    fill: '#333',
+    w: 1
+  }));
+  b.push(text(226, 205, 'Atrial coupling interval (ms)', {
+    size: 11
+  }));
+  return doc(410, 218, b);
+}
+
+function inflation1564() {
+  const xp = [57, 121, 185, 249, 313],
+    yp = v => 189 - 20 * v;
+  const grid = [1, 3, 5, 7].map(v => '<path d="M57 ' + yp(v) + 'H321" stroke="#d9e1e6"/><text x="48" y="' + (yp(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const line = (vs, c, d) => '<polyline points="' + vs.map((v, i) => xp[i] + ',' + yp(v)).join(' ') + '" fill="none" stroke="' + c + '" stroke-width="3" ' + d + '/>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="380" height="221" viewBox="0 0 380 221" role="img" aria-label="Resistance X rises from one to seven units with inflation while Y falls from seven to one unit."><rect width="380" height="221" fill="white"/><g fill="#213643" font-family="Arial,sans-serif" font-size="12"><text x="17" y="22" font-size="15">Pulmonary segment resistance (relative units)</text>' + grid + line([1, 1.6, 3, 4.6, 7], '#305a80', '') + line([7, 4.5, 3, 1.6, 1], '#a15631', 'stroke-dasharray="7 3"') + '<text x="328" y="53">X</text><text x="328" y="173">Y</text><text x="57" y="198" text-anchor="middle">Low</text><text x="185" y="198" text-anchor="middle">Lung volume</text><text x="313" y="198" text-anchor="middle">High</text></g></svg>';
+}
+
+function rateSeries1564() {
+  const x = v => 60 + v * 11.4,
+    y = v => 197 - 12.5 * v;
+  const row = [0, 3, 6, 9, 12].map(v => '<path d="M60 ' + y(v) + ' H345" stroke="#dee5e9"/><text x="49" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const ticks = [0, 2, 6, 12, 18, 24].map(v => '<text x="' + x(v) + '" y="217" text-anchor="middle">' + v + '</text>').join('');
+  const line = (m, c) => '<path d="' + Array.from({
+    length: 97
+  }, (_, i) => {
+    const s = i / 4;
+    return (i ? 'L' : 'M') + x(s) + ' ' + y(m * s / (2 + s));
+  }).join(' ') + '" fill="none" stroke="' + c + '" stroke-width="2.7"/><circle cx="' + x(2) + '" cy="' + y(m / 2) + '" r="3.3" fill="' + c + '"/>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="418" height="246" viewBox="0 0 418 246" role="img" aria-label="Michaelis–Menten curves A and B approach 6 and 12 rate units respectively. Each reaches half of its own limiting rate at a substrate concentration of 2."><rect width="418" height="246" fill="white"/><g fill="#243746" font-family="Arial,sans-serif" font-size="12"><text x="16" y="23" font-size="14">Initial rate (micromoles/L/min)</text>' + row + ticks + '<path d="M60 47H345 M60 122H345" stroke="#6e808b" stroke-dasharray="4 3"/>' + line(6, '#9b592a') + line(12, '#2c6088') + '<text x="350" y="64">B</text><text x="350" y="132">A</text><text x="205" y="239" text-anchor="middle">Substrate concentration (mmol/L)</text></g></svg>';
+}
+function deviceComparison1564() {
+  const x = v => 54 + (v - 30) * 2.43,
+    y = v => 135 - v * 8.4;
+  const magnitudes = [0.15, 0.4, 0.65, 0.9, 1.15, 1.4, 1.7, 2, 2.3, 2.6, 2.9, 3.2, 3.5, 3.8, 4.1, 4.5, 4.9, 5.4, 6.4, 8.2];
+  const raw = magnitudes.flatMap(v => [-v, v]);
+  const sd = Math.sqrt(3 * raw.reduce((total, v) => total + v * v, 0) / 119);
+  const ds = raw.map(v => v * 8 / (1.96 * sd));
+  let dots = '';
+  for (let i = 0; i < 120; i++) {
+    const j = i % 40,
+      k = Math.floor(i / 40),
+      av = 32 + k * 37 + j * 17 % 37 + j / 90;
+    dots += '<circle cx="' + x(av) + '" cy="' + y(ds[(j + 7 * k) % 40]) + '" r="2.35" fill="#446d86" opacity=".75"/>';
+  }
+  const marks = [-8, 0, 8].map(v => '<path d="M54 ' + y(v) + ' H345" stroke="#576b76" ' + (v ? 'stroke-dasharray="6 4"' : '') + '/><text x="45" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const ticks = [30, 60, 90, 120, 150].map(v => '<text x="' + x(v) + '" y="232" text-anchor="middle">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="380" height="262" viewBox="0 0 380 262" role="img" aria-label="Scatter of paired device differences versus means shows central line at zero and limits of agreement at minus eight and plus eight without a trend."><rect width="380" height="262" fill="white"/><g fill="#243746" font-family="Arial,sans-serif" font-size="12"><text x="12" y="22" font-size="14">Portable minus reference reading (units)</text>' + marks + dots + ticks + '<text x="190" y="252" text-anchor="middle">Mean of the two readings (units)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -5515,6 +5686,13 @@ export const FIGURES = {
   'q1501-exertional-rhythm.svg': exerciseRhythm1524,
   'q1509-gastric-blood.svg': gastricBlood1524,
   'q1520-survey-counts.svg': surveySample1524,
+  'q1532-cerebellar-recording.svg': olivaryInput1564,
+  'q1534-axonal-cargo.svg': axonPools1564,
+  'q1539-platelet-products.svg': plateletProducts1564,
+  'q1541-nodal-recordings.svg': nodalJump1564,
+  'q1545-inflation-curves.svg': inflation1564,
+  'q1559-rate-series.svg': rateSeries1564,
+  'q1560-device-comparison.svg': deviceComparison1564,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

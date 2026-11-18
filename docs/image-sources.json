@@ -921,6 +921,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1551-ovarian-section.jpg",
+      "sha256": "7672365874ef02ca0bfc5dd8eed84e05703a228cb49cc9ff39eb9b0e1a7d1275",
+      "bytes": 234743,
+      "width": 980,
+      "height": 973,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Cartilage in a mature cystic teratoma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Cartilage_in_a_mature_cystic_teratoma.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }

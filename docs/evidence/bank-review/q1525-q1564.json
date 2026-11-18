@@ -1,0 +1,259 @@
+{
+  "range": [
+    1525,
+    1564
+  ],
+  "reviewedRevision": "87a6cf3ab0dd1046192a34c29ce43bbf11454ff9",
+  "reviewedAt": "2026-11-18T12:56:51Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "09c0ef4b0b1beed862479281225fdd0de6e119dd0acb821ad7475233fd9169b6",
+  "sourceChecks": {
+    "total": 238,
+    "printedFirstAidPage": 148,
+    "caseOrSupplementalSource": 90
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 43,
+    "quartiles": [
+      78,
+      96,
+      138
+    ],
+    "maximum": 161,
+    "optionMedian": 6.0,
+    "choices": {
+      "5": 32,
+      "4": 5,
+      "6": 3
+    },
+    "figures": 8,
+    "tables": 3,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q1525",
+      "selected": "A",
+      "reason": "In lactating mammary Golgi, alpha-lactalbumin associates with galactosyltransferase and changes acceptor preference to glucose. Galactose transfer from UDP-galactose then makes lactose. Lactase instead hydrolyzes the disaccharide."
+    },
+    {
+      "id": "q1526",
+      "selected": "A",
+      "reason": "Repeated poor early increments corrected by HLA-A/B matching fit alloantibodies directed at class I HLA carried by donor platelets."
+    },
+    {
+      "id": "q1527",
+      "selected": "C",
+      "reason": "Familial, variable bleeding after dental/ENT procedures and an isolated corrected aPTT with VIII, IX, and XII normal favor factor XI deficiency."
+    },
+    {
+      "id": "q1528",
+      "selected": "C",
+      "reason": "Pancreatic proteases free cobalamin from haptocorrin so that intrinsic factor can bind it. Intrinsic factor secretion and ileal complex uptake are intact."
+    },
+    {
+      "id": "q1529",
+      "selected": "B",
+      "reason": "The indirect antiglobulin test exposes reagent red cells to maternal serum so that circulating maternal IgG can bind its cognate red-cell antigen."
+    },
+    {
+      "id": "q1530",
+      "selected": "B",
+      "reason": "Recurrent self-limited lymphocytic meningitis with preserved cognition, normal interictal neurologic function, and a genital-herpes history supports HSV-2."
+    },
+    {
+      "id": "q1531",
+      "selected": "A",
+      "reason": "Impaired recognition of familiar facial identities with intact objects, voices, facial expressions and visual fields is acquired prosopagnosia."
+    },
+    {
+      "id": "q1532",
+      "selected": "C",
+      "reason": "After one stimulus the Purkinje cell fires a large spike with several spikelets followed by a pause. A climbing fiber from the contralateral inferior olive drives this complex spike."
+    },
+    {
+      "id": "q1533",
+      "selected": "D",
+      "reason": "Selegiline irreversibly inactivates MAO-B. Activity returns as viable cells synthesize new enzyme."
+    },
+    {
+      "id": "q1534",
+      "selected": "C",
+      "reason": "Cargo A accumulates on the soma side of the block, consistent with normal movement toward the terminal along plus-end-out axonal microtubules by kinesin."
+    },
+    {
+      "id": "q1535",
+      "selected": "B",
+      "reason": "The lipid is a ceramide with a terminally hydroxylated ultralong-chain fatty acid esterified to linoleate, identifying an epidermal omega-O-acylceramide."
+    },
+    {
+      "id": "q1536",
+      "selected": "D",
+      "reason": "Seizure followed by a mechanically locked internally rotated shoulder favors posterior glenohumeral dislocation, which AP imaging alone may miss."
+    },
+    {
+      "id": "q1537",
+      "selected": "C",
+      "reason": "Contact with lambs with proliferative oral lesions followed by a slowly evolving solitary hand nodule identifies zoonotic orf."
+    },
+    {
+      "id": "q1538",
+      "selected": "D",
+      "reason": "With the radial artery occluded and the ulnar artery released, the usual route to palm and digits is the ulnar artery through the superficial palmar arch."
+    },
+    {
+      "id": "q1539",
+      "selected": "D",
+      "reason": "Menu 2 increases TXB3 and lowers TXB2. The three-series thromboxane comes directly from 20:5 eicosapentaenoic acid, whereas arachidonate supplies the two-series. Longer or shorter omega-3 fatty acids are not its direct 20-carbon substrate."
+    },
+    {
+      "id": "q1540",
+      "selected": "E",
+      "reason": "A systemic venous obligatory atrial shunt and absent right atrial inflow into a hypoplastic right ventricle identify tricuspid atresia."
+    },
+    {
+      "id": "q1541",
+      "selected": "B",
+      "reason": "The AH interval jumps by roughly 70 ms with a small shortening of coupling, while HV stays constant. Fast-pathway refractoriness diverts conduction to an earlier-recovering slow AV nodal pathway."
+    },
+    {
+      "id": "q1542",
+      "selected": "A",
+      "reason": "Appropriately timed atrial contraction adds late ventricular filling through the open mitral valve. A relatively stiff hypertrophied ventricle benefits from that late filling."
+    },
+    {
+      "id": "q1543",
+      "selected": "B",
+      "reason": "Expanded extracellular volume and increased pressure promote compensatory natriuresis despite ongoing mineralocorticoid action, restoring intake–excretion balance at higher body sodium."
+    },
+    {
+      "id": "q1544",
+      "selected": "B",
+      "reason": "CO2 promptly crosses into central fluid and generates H+ locally, producing a larger early central response than arterial metabolic acidosis at matched pH."
+    },
+    {
+      "id": "q1545",
+      "selected": "C",
+      "reason": "Y falls with inflation. Extra-alveolar vessels dilate as radial outward parenchymal traction increases."
+    },
+    {
+      "id": "q1546",
+      "selected": "D",
+      "reason": "A periaortic infrarenal plaque encasing and medially displacing both ureters, causing hydronephrosis despite an empty bladder, fits retroperitoneal fibrosis."
+    },
+    {
+      "id": "q1547",
+      "selected": "B",
+      "reason": "High fractional bicarbonate excretion during repletion indicates impaired proximal reclamation. When filtered bicarbonate falls below the reduced threshold intact distal acidification lowers urine pH."
+    },
+    {
+      "id": "q1548",
+      "selected": "B",
+      "reason": "Normal absorption of monoglutamyl folate isolates the impaired preparation step to removal of linked glutamates from food folate at the intestinal brush border."
+    },
+    {
+      "id": "q1549",
+      "selected": "D",
+      "reason": "Strongyloides can persist for decades by autoinfection. Steroids can precipitate hyperinfection with gastrointestinal and pulmonary larvae, bacteremia and limited eosinophilia."
+    },
+    {
+      "id": "q1550",
+      "selected": "B",
+      "reason": "A migrating motilin-dependent fasting pressure band sweeps residual material down the gut between meals."
+    },
+    {
+      "id": "q1551",
+      "selected": "C",
+      "reason": "Round chondrocytes lie in well-defined lacunae within glassy basophilic matrix. Hyaline cartilage, mature ectodermal and endodermal tissues, and centromeric homozygosity fit an ovarian germ-cell teratoma."
+    },
+    {
+      "id": "q1552",
+      "selected": "B",
+      "reason": "Fructose-1,6-bisphosphate accumulates despite preserved glycogen release. Failure of its dephosphorylation prevents gluconeogenesis from glycerol and lactate during fasting."
+    },
+    {
+      "id": "q1553",
+      "selected": "C",
+      "reason": "Familial hypocalcemia with inappropriately low PTH and urinary calcium wasting indicates gain of CaSR function."
+    },
+    {
+      "id": "q1554",
+      "selected": "F",
+      "reason": "A uterine septum with smooth outer fundus reflects failure to resorb the partition after paramesonephric duct fusion."
+    },
+    {
+      "id": "q1555",
+      "selected": "D",
+      "reason": "Chromaffin cells of the adrenal medulla and postganglionic sympathetic neurons arise from neural crest. Direct preganglionic cholinergic input identifies the adrenal cell population."
+    },
+    {
+      "id": "q1556",
+      "selected": "A",
+      "reason": "Hydrolyzing phytate reduces intraluminal chelation of zinc, leaving more available for uptake with an equal amount ingested. Tracer kinetics and randomized equal-composition meals argue against postabsorptive or chronic compensatory processes."
+    },
+    {
+      "id": "q1557",
+      "selected": "B",
+      "reason": "Profound cellular immunodeficiency, a relatively quiet vitreous, an enlarging visual field defect, and hemorrhagic necrotizing retinitis along retinal vessels suggest CMV retinitis."
+    },
+    {
+      "id": "q1558",
+      "selected": "A",
+      "reason": "Uracil DNA glycosylase removes the abnormal base alone, leaving an abasic deoxyribose in an otherwise intact phosphodiester backbone. The endonuclease step that nicks the strand follows later."
+    },
+    {
+      "id": "q1559",
+      "selected": "E",
+      "reason": "Both curves reach half of their own asymptote near 2 mmol/L. Preparation B's plateau doubles from about 6 to 12, but active enzyme doubles as well. Both the apparent half-maximal substrate concentration and turnover per active site stay the same."
+    },
+    {
+      "id": "q1560",
+      "selected": "B",
+      "reason": "Actual final scatter centers near zero with limits about −8 and +8, well outside the predeclared ±3 tolerance. Several observations lie beyond each limit, and the broad spread persists across the range. A mean-offset correction would leave individual errors."
+    },
+    {
+      "id": "q1561",
+      "selected": "D",
+      "reason": "Sampling every sixth visit from a six-position repeating roster retains only one appointment position. A single random starting slot supplies equal marginal inclusion probabilities but does not prevent periodicity from distorting this sample."
+    },
+    {
+      "id": "q1562",
+      "selected": "D",
+      "reason": "A negative limited panel rules out only the variants it covers. Retrieving the affected brother's authorized record can identify the familial variants and establish whether the sister's assay tested them."
+    },
+    {
+      "id": "q1563",
+      "selected": "C",
+      "reason": "The timing after frequent topical oxymetazoline supports rebound congestion. Explaining it nonjudgmentally and eliciting what happens between doses responds directly to the patient's concern."
+    },
+    {
+      "id": "q1564",
+      "selected": "C",
+      "reason": "Acknowledge the discrepant measurements and the patient’s concern, then observe technique and compare devices before attributing a cause or altering therapy. The timings and measurement conditions differ, the home instrument has not been checked, and normal office measurements cannot resolve the discrepancy."
+    }
+  ]
+}
