@@ -1,0 +1,258 @@
+{
+  "range": [
+    1045,
+    1084
+  ],
+  "reviewedRevision": "fbdc42dfb673e707c6c99be1646bd023f9e253d6",
+  "reviewedAt": "2026-11-18T10:13:27Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "4b45ea861ef755a1aa2aa737ebb9a092ac17be2d1607113cdf68773ee8c060c0",
+  "sourceChecks": {
+    "total": 237,
+    "printedFirstAidPage": 173,
+    "caseOrSupplementalSource": 64
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 45,
+    "quartiles": [
+      71,
+      92,
+      126
+    ],
+    "maximum": 146,
+    "optionMedian": 3,
+    "choices": {
+      "5": 35,
+      "4": 4,
+      "6": 1
+    },
+    "figures": 7,
+    "tables": 3,
+    "labs": 1,
+    "competencies": {
+      "patient-care-diagnosis": 9,
+      "medical-knowledge": 26,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 4
+  },
+  "blindReview": [
+    {
+      "id": "q1045",
+      "selected": "D",
+      "reason": "A lower central erythroid precursor shows a partial ring of blue iron granules. Persistent bicytopenia, ineffective erythropoiesis, dysplastic neutrophils and hypercellular marrow with few blasts favor a myelodysplastic neoplasm."
+    },
+    {
+      "id": "q1046",
+      "selected": "B",
+      "reason": "Erythrocyte complement receptor 1 (CD35) binds C3b-coated immune complexes and delivers them to macrophages for removal."
+    },
+    {
+      "id": "q1047",
+      "selected": "B",
+      "reason": "Postdonation erythropoiesis reduces mean red cell age, lowering A1c at stable glucose. Glycated albumin is independent of red cell turnover and should be approximately unchanged."
+    },
+    {
+      "id": "q1048",
+      "selected": "D",
+      "reason": "Platelets contain ATP in dense granules. Deficient ATP release with preserved alpha-granule P-selectin exposure and loss of sustained aggregation localizes the functional abnormality to dense-granule content release."
+    },
+    {
+      "id": "q1049",
+      "selected": "C",
+      "reason": "VCA IgM and IgG with absent EBNA antibody during an acute mononucleosis syndrome support primary EBV infection. An early negative heterophile screen is compatible."
+    },
+    {
+      "id": "q1050",
+      "selected": "B",
+      "reason": "The blink response habituates in both runs. The novel wrist stimulus restores the response transiently, while the equally timed control remains attenuated, demonstrating dishabituation."
+    },
+    {
+      "id": "q1051",
+      "selected": "C",
+      "reason": "Phytanoyl-CoA hydroxylase deficiency impairs alpha-oxidation of phytanic acid. Dietary phytanic acid restriction lowers the precursor load in adult Refsum disease."
+    },
+    {
+      "id": "q1052",
+      "selected": "F",
+      "reason": "Transketolase transfers two-carbon groups between sugar phosphates. Its cofactor is thiamine pyrophosphate, consistent with the low-thiamine diet and peripheral neuropathy."
+    },
+    {
+      "id": "q1053",
+      "selected": "A",
+      "reason": "AQP4-IgG neuromyelitis optica spectrum disorder initially targets AQP4-expressing astrocytes, causing secondary oligodendrocyte and myelin injury."
+    },
+    {
+      "id": "q1054",
+      "selected": "E",
+      "reason": "Dream enactment in the latter part of the night, rapid orientation after awakening and REM sleep with persistent chin muscle activity establish REM sleep behavior disorder."
+    },
+    {
+      "id": "q1055",
+      "selected": "A",
+      "reason": "The rhomboid crystals and independently measured weak positive birefringence indicate calcium pyrophosphate arthritis. Early tooth loss and poorly healing metatarsal fractures suggest hypophosphatasia, with persistently low alkaline phosphatase and excess extracellular pyrophosphate."
+    },
+    {
+      "id": "q1056",
+      "selected": "B",
+      "reason": "Well-demarcated reddish-brown intertriginous patches with coral-red fluorescence and no fungal elements are typical of erythrasma."
+    },
+    {
+      "id": "q1057",
+      "selected": "E",
+      "reason": "Radially directed stress on the proximal phalanx at the thumb MCP joint tests the ulnar collateral ligament. Excessive laxity without an endpoint after forced abduction suggests complete UCL tear."
+    },
+    {
+      "id": "q1058",
+      "selected": "B",
+      "reason": "Chronic prednisone exposure followed by painless proximal weakness, normal creatine kinase, and preferential type II fiber atrophy is characteristic of glucocorticoid myopathy."
+    },
+    {
+      "id": "q1059",
+      "selected": "A",
+      "reason": "V1 and V2 show coved ST elevation exceeding 0.2 mV and terminal T-wave inversion. Fever-provoked type 1 morphology, arrhythmic syncope, and familial nocturnal sudden death support Brugada syndrome."
+    },
+    {
+      "id": "q1060",
+      "selected": "B",
+      "reason": "Chronic mitral regurgitation causes LV volume overload. Sarcomeres added in series lengthen cardiomyocytes and contribute to eccentric ventricular enlargement."
+    },
+    {
+      "id": "q1061",
+      "selected": "A",
+      "reason": "At steady state, a lower fasting VLDL triglyceride pool with unchanged fractional clearance calls for less hepatic secretion. Marine omega-3 fatty acids can reduce VLDL triglyceride production."
+    },
+    {
+      "id": "q1062",
+      "selected": "C",
+      "reason": "Apical H+/K+-ATPase in alpha-intercalated cells conserves potassium during dietary depletion by exchanging luminal potassium for secreted hydrogen ions."
+    },
+    {
+      "id": "q1063",
+      "selected": "E",
+      "reason": "Vasculitis, bilateral infiltrates, anemia and progressively bloody lavage establish diffuse alveolar hemorrhage. Intra-alveolar hemoglobin binds inhaled CO and raises apparent DLCO."
+    },
+    {
+      "id": "q1064",
+      "selected": "C",
+      "reason": "Low oxygen tension promotes deoxygenated HbS polymerization, and the hyperosmolar medullary interstitium dehydrates erythrocytes. Both promote local sickling and papillary ischemia."
+    },
+    {
+      "id": "q1065",
+      "selected": "C",
+      "reason": "On the same 2 cm H₂O pressure increment, basal volume rises from about 35 to 53 units and apical volume from about 73 to 78 units. The steeper basal pressure-volume slope represents greater compliance."
+    },
+    {
+      "id": "q1066",
+      "selected": "A",
+      "reason": "Vasopressin rapidly recruits preexisting aquaporin-2 channels to the luminal membrane, letting water enter the principal cell down the osmotic gradient."
+    },
+    {
+      "id": "q1067",
+      "selected": "C",
+      "reason": "The liver uses cholesterol to synthesize primary bile acids and replace fecal losses."
+    },
+    {
+      "id": "q1068",
+      "selected": "D",
+      "reason": "Hematemesis after initially nonbloody retching and a longitudinal lesion at the gastroesophageal junction indicate a Mallory–Weiss mucosal tear."
+    },
+    {
+      "id": "q1069",
+      "selected": "C",
+      "reason": "Separate dorsal and ventral ductal systems indicate pancreas divisum. The dorsal duct drains the body and tail through the minor papilla."
+    },
+    {
+      "id": "q1070",
+      "selected": "B",
+      "reason": "The section shows cohesive sheets and nests of epithelial tumor cells surrounded and infiltrated by dense lymphocytes. This supports an invasive carcinoma with medullary pattern."
+    },
+    {
+      "id": "q1071",
+      "selected": "D",
+      "reason": "Amino acids stimulate both insulin and glucagon secretion. Insulin promotes amino acid uptake while glucagon supports hepatic glucose output after the protein meal."
+    },
+    {
+      "id": "q1072",
+      "selected": "D",
+      "reason": "An unvaccinated adolescent with bilateral parotitis followed by painful orchitis has the classic presentation of mumps."
+    },
+    {
+      "id": "q1073",
+      "selected": "D",
+      "reason": "Ovarian hyperstimulation syndrome increases vascular permeability. Movement of protein and fluid out of the circulation produces ascites, pleural effusion, hypoalbuminemia and hemoconcentration."
+    },
+    {
+      "id": "q1074",
+      "selected": "A",
+      "reason": "Hashimoto thyroiditis predisposes to thyroid B-cell lymphoma. The leukocyte marker and immunoglobulin light-chain restriction establish a clonal B-lineage population."
+    },
+    {
+      "id": "q1075",
+      "selected": "B",
+      "reason": "Sperm acquire the capacity for progressive motility as they pass through the epididymis. Its tail provides mature sperm upstream of the obstructed vasa."
+    },
+    {
+      "id": "q1076",
+      "selected": "B",
+      "reason": "CBS deficiency blocks cystathionine formation in the transsulfuration pathway. Reduced endogenous cysteine synthesis makes dietary cysteine particularly important while methionine intake is controlled."
+    },
+    {
+      "id": "q1077",
+      "selected": "E",
+      "reason": "Raw oyster ingestion in a person with cirrhosis, followed by septic shock, hemorrhagic bullae and a curved gram-negative organism in blood, indicates primary Vibrio vulnificus septicemia."
+    },
+    {
+      "id": "q1078",
+      "selected": "B",
+      "reason": "Receptor reserve allows maximal contraction with only a fraction of receptors occupied. Irreversible blockade can therefore shift the dose-response curve rightward while peak force is preserved."
+    },
+    {
+      "id": "q1079",
+      "selected": "C",
+      "reason": "Remodeling replaces the early type III collagen-rich matrix with stronger type I collagen fibers."
+    },
+    {
+      "id": "q1080",
+      "selected": "D",
+      "reason": "Pretest odds are 0.20/0.80 = 0.25. Multiplication by 6 gives posttest odds of 1.5, corresponding to a probability of 1.5/2.5 = 60%."
+    },
+    {
+      "id": "q1081",
+      "selected": "A",
+      "reason": "The mean falls 1 minute per week within each period, with an additional level drop of 10 minutes at the switch relative to the prior trend."
+    },
+    {
+      "id": "q1082",
+      "selected": "C",
+      "reason": "Acknowledging the interruption and inviting the patient to continue her account immediately addresses the specific breakdown."
+    },
+    {
+      "id": "q1083",
+      "selected": "D",
+      "reason": "A dated correction records the verified error while preserving the chart history. Sending the correction to cardiology promptly also repairs the inaccurate referral."
+    },
+    {
+      "id": "q1084",
+      "selected": "E",
+      "reason": "The supervisor should directly identify the inappropriate conduct, ask the patient to stop and state the team's expectation for respectful communication."
+    }
+  ]
+}
