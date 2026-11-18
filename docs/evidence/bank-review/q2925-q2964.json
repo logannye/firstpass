@@ -1,0 +1,258 @@
+{
+  "range": [
+    2925,
+    2964
+  ],
+  "reviewedRevision": "8c9bda7e152dc6f49dcea13e8629546b7c04d2ea",
+  "reviewedAt": "2026-11-18T20:45:22Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "cba8f7aebe6fadf741379d76799735493c648168474a8a65f01735e0287d3f06",
+  "sourceChecks": {
+    "total": 237,
+    "printedFirstAidPage": 135,
+    "caseOrSupplementalSource": 102
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 52,
+    "quartiles": [
+      74,
+      88,
+      105
+    ],
+    "maximum": 149,
+    "optionMedian": 7,
+    "choices": {
+      "6": 5,
+      "5": 27,
+      "4": 8
+    },
+    "figures": 6,
+    "tables": 7,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 4,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q2925",
+      "selected": "E",
+      "reason": "Subtract plasma's 0.60×10 contribution then normalize packed-cell volume: (254−6)/0.40 gives 620 nmol/L erythrocytes."
+    },
+    {
+      "id": "q2926",
+      "selected": "D",
+      "reason": "Untreated Lyme arthritis after months should have a strong IgG response. Isolated IgM at this duration does not establish the diagnosis."
+    },
+    {
+      "id": "q2927",
+      "selected": "C",
+      "reason": "Patient X exceeds the personal threshold of 20 while Y is below 28.4 ng/mL, independent of the population reference."
+    },
+    {
+      "id": "q2928",
+      "selected": "C",
+      "reason": "Only sample II still agglutinates cells at 32°C (titer 4) despite the lower cold titer. This temperature range matters for cooled peripheral blood."
+    },
+    {
+      "id": "q2929",
+      "selected": "B",
+      "reason": "Markedly low CSF serine and low fasting serine with adequate intake, normal CSF glucose and inherited microcephaly/seizures identify impaired intrinsic synthesis."
+    },
+    {
+      "id": "q2930",
+      "selected": "D",
+      "reason": "Auditory-only estimates are −4° after a left offset and +6° following a right offset, separated by 10° in the direction of prior exposure."
+    },
+    {
+      "id": "q2931",
+      "selected": "B",
+      "reason": "An inherited exaggerated startle with stimulus-provoked stiffness, conscious tracking, apnea and improvement in sleep fits hereditary hyperekplexia."
+    },
+    {
+      "id": "q2932",
+      "selected": "D",
+      "reason": "Previously learned responses are preferentially lost when the same cue later acquires a competing response: retroactive interference."
+    },
+    {
+      "id": "q2933",
+      "selected": "B",
+      "reason": "The extensor apparatus has pulled off a predominantly unossified sleeve from the inferior patella with tendon continuity, explaining radiographic understatement."
+    },
+    {
+      "id": "q2934",
+      "selected": "E",
+      "reason": "Passive toe dorsiflexion winds up the plantar fascia around the metatarsal head, shortening the heel-to-forefoot span and elevating the medial arch."
+    },
+    {
+      "id": "q2935",
+      "selected": "C",
+      "reason": "Reticulate persistent pigmentation exactly where chronic subburn radiant heat strikes the thigh is erythema ab igne."
+    },
+    {
+      "id": "q2936",
+      "selected": "D",
+      "reason": "Benzoyl peroxide oxidatively damages bacterial constituents, complementing clindamycin through a distinct mechanism."
+    },
+    {
+      "id": "q2937",
+      "selected": "B",
+      "reason": "Proximal subclavian stenosis plus arm exertion reverses flow through the patent internal thoracic–LAD conduit, diverting blood from the coronary bed to the arm."
+    },
+    {
+      "id": "q2938",
+      "selected": "D",
+      "reason": "Cycle K has 70 ms IV contraction, 80 ms IV relaxation and 250 ms ejection, giving 150/250 = 0.60. Relative to J, contraction rises 20 ms and relaxation 40 ms."
+    },
+    {
+      "id": "q2939",
+      "selected": "E",
+      "reason": "With alpha receptors blocked by phentolamine, epinephrine still activates vascular beta-2 receptors and causes vasodilation, lowering SVR and pressure."
+    },
+    {
+      "id": "q2940",
+      "selected": "C",
+      "reason": "A valve vegetation can shed bacteria into the circulation independent of fever spikes. Separate consistent pretreatment cultures support genuine endocarditis-associated bacteremia."
+    },
+    {
+      "id": "q2941",
+      "selected": "C",
+      "reason": "Aspirated mineral oil in a dysphagic patient produces exogenous lipoid pneumonia, compatible with fat-density consolidation and lipid-laden macrophages."
+    },
+    {
+      "id": "q2942",
+      "selected": "A",
+      "reason": "Dornase alfa cleaves extracellular DNA from inflammatory cell debris, decreasing sputum viscosity even without a living epithelial layer."
+    },
+    {
+      "id": "q2943",
+      "selected": "D",
+      "reason": "Conductance rises from 0.5 to about 0.833. Dividing by volumes 3 and 5 respectively gives 0.167 in both measurements."
+    },
+    {
+      "id": "q2944",
+      "selected": "D",
+      "reason": "Ferric citrate binds luminal phosphate yet permits some iron absorption, explaining phosphate control plus increased transferrin saturation and decreased IV iron."
+    },
+    {
+      "id": "q2945",
+      "selected": "B",
+      "reason": "Peribronchovascular air tracks from ruptured alveoli toward the hilum and mediastinum under large respiratory pressure swings, the Macklin effect."
+    },
+    {
+      "id": "q2946",
+      "selected": "A",
+      "reason": "Shock with sharply demarcated circumferential black distal esophageal mucosa sparing the stomach is acute esophageal necrosis."
+    },
+    {
+      "id": "q2947",
+      "selected": "A",
+      "reason": "The resin binds bile salts that drive colonic water secretion after limited ileal loss. In extensive resection it depletes an already inadequate bile-salt pool further, worsening micellar solubilization."
+    },
+    {
+      "id": "q2948",
+      "selected": "B",
+      "reason": "Pneumaturia before instrumentation, mixed enteric organisms and inflamed sigmoid abutting the bladder favor a colovesical fistula."
+    },
+    {
+      "id": "q2949",
+      "selected": "C",
+      "reason": "At 70 minutes tracer has progressed farther around bowel and accumulated in the separate growing subhepatic focus. This demonstrates both downstream patency and a bile leak."
+    },
+    {
+      "id": "q2950",
+      "selected": "B",
+      "reason": "With very high estradiol, normal-range FSH is inappropriate. A functioning FSH-producing pituitary tumor stimulates follicles and suppresses LH; tumor removal reverses the ovarian changes."
+    },
+    {
+      "id": "q2951",
+      "selected": "D",
+      "reason": "hCG has longer LH-receptor activity than the short endogenous LH surge triggered by GnRH agonist, sustaining more luteal progesterone."
+    },
+    {
+      "id": "q2952",
+      "selected": "D",
+      "reason": "The phenotype, low reverse T3, low-normal T4, high-normal T3 and preserved pituitary feedback fit resistance mediated by thyroid hormone receptor alpha."
+    },
+    {
+      "id": "q2953",
+      "selected": "A",
+      "reason": "The IV GIP curve rises from 3 to 22 µg/dL by 60 minutes, more than either glucose curve. Persistently suppressed ACTH localizes aberrant responsiveness to adrenal cortex."
+    },
+    {
+      "id": "q2954",
+      "selected": "B",
+      "reason": "Chromatographic isolation gives normal authentic 17-OHP, while a sulfated steroid fraction creates immunoreactivity. Cross-reactivity in the premature newborn explains the false-positive screen."
+    },
+    {
+      "id": "q2955",
+      "selected": "D",
+      "reason": "A sticky multiduct discharge with dilated subareolar ducts, foamy luminal macrophages and periductal fibrosis is mammary duct ectasia."
+    },
+    {
+      "id": "q2956",
+      "selected": "C",
+      "reason": "Antibodies in the two assays recognize shared fungal carbohydrate determinants. Repeating cross-reactive antigen assays cannot establish coinfection."
+    },
+    {
+      "id": "q2957",
+      "selected": "B",
+      "reason": "Intact substrate-specific dehydrogenases and downstream ubiquinone oxidation bracket the electron-transfer flavoprotein/ETF dehydrogenase route."
+    },
+    {
+      "id": "q2958",
+      "selected": "D",
+      "reason": "Constitutive RET gain of function promotes medullary thyroid cancer. Diminished signaling in the second variant impairs migration or survival of enteric precursors."
+    },
+    {
+      "id": "q2959",
+      "selected": "E",
+      "reason": "Irreversible P2Y12 inhibition persists after drug clearance. Normal ADP responders appear as uninhibited new platelets replace exposed cells."
+    },
+    {
+      "id": "q2960",
+      "selected": "C",
+      "reason": "The category likelihood ratio is 0.60/0.20 = 3. Prior odds of 1:3 become 1:1, for a 50% posterior probability."
+    },
+    {
+      "id": "q2961",
+      "selected": "B",
+      "reason": "J is at home days 6–13 and 18–30, totaling 8 + 13 = 21. K dies on day 10, so receives zero by the specified protocol."
+    },
+    {
+      "id": "q2962",
+      "selected": "D",
+      "reason": "She can accept diagnostic sequencing and decline the separate optional secondary analysis. Reviewing and documenting that choice respects her stated goal."
+    },
+    {
+      "id": "q2963",
+      "selected": "E",
+      "reason": "The symptoms and consequences were real; this individual's blinded diary did not show additional symptoms on active drug compared with placebo. Agree on a prevention and symptom plan."
+    },
+    {
+      "id": "q2964",
+      "selected": "D",
+      "reason": "Reframing before taking the photograph honors the family's request and protects the other patient's identity under the stated policy."
+    }
+  ]
+}

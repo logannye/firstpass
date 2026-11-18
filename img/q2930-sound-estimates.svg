@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="282" viewBox="0 0 490 282" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="490" height="282" fill="#fff"/>
+<text x="291" y="23" text-anchor="middle" font-size="16" font-weight="bold">Auditory-only estimates for a midline source</text>
+<line x1="225" y1="50" x2="225" y2="194" stroke="#ddd" stroke-width="1"/>
+<line x1="225" y1="194" x2="225" y2="199" stroke="#000" stroke-width="1.5"/>
+<text x="225" y="217" text-anchor="middle" font-size="12">-8</text>
+<line x1="281" y1="50" x2="281" y2="194" stroke="#ddd" stroke-width="1"/>
+<line x1="281" y1="194" x2="281" y2="199" stroke="#000" stroke-width="1.5"/>
+<text x="281" y="217" text-anchor="middle" font-size="12">-4</text>
+<line x1="337" y1="50" x2="337" y2="194" stroke="#68777c" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="337" y1="194" x2="337" y2="199" stroke="#000" stroke-width="1.5"/>
+<text x="337" y="217" text-anchor="middle" font-size="12">0</text>
+<line x1="393" y1="50" x2="393" y2="194" stroke="#ddd" stroke-width="1"/>
+<line x1="393" y1="194" x2="393" y2="199" stroke="#000" stroke-width="1.5"/>
+<text x="393" y="217" text-anchor="middle" font-size="12">+4</text>
+<line x1="449" y1="50" x2="449" y2="194" stroke="#ddd" stroke-width="1"/>
+<line x1="449" y1="194" x2="449" y2="199" stroke="#000" stroke-width="1.5"/>
+<text x="449" y="217" text-anchor="middle" font-size="12">+8</text>
+<text x="187" y="74" text-anchor="end" font-size="13">Before exposure</text>
+<line x1="225" y1="70" x2="449" y2="70" stroke="#e3e3e3" stroke-width="1"/>
+<circle cx="337" cy="70" r="5" fill="#416c7a" stroke="#000" stroke-width="1.5"/>
+<text x="350" y="62" text-anchor="middle" font-size="12">0</text>
+<text x="187" y="122" text-anchor="end" font-size="13">After left-offset light</text>
+<line x1="225" y1="118" x2="449" y2="118" stroke="#e3e3e3" stroke-width="1"/>
+<circle cx="281" cy="118" r="5" fill="#416c7a" stroke="#000" stroke-width="1.5"/>
+<text x="294" y="110" text-anchor="middle" font-size="12">-4</text>
+<text x="187" y="170" text-anchor="end" font-size="13">After right-offset light</text>
+<line x1="225" y1="166" x2="449" y2="166" stroke="#e3e3e3" stroke-width="1"/>
+<circle cx="421" cy="166" r="5" fill="#416c7a" stroke="#000" stroke-width="1.5"/>
+<text x="434" y="158" text-anchor="middle" font-size="12">+6</text>
+<line x1="225" y1="194" x2="449" y2="194" stroke="#000" stroke-width="1.5"/>
+<text x="336" y="243" text-anchor="middle" font-size="13">Mean reported direction (degrees)</text>
+<text x="229" y="267" text-anchor="middle" font-size="12">Left</text>
+<text x="442" y="267" text-anchor="middle" font-size="12">Right</text>
+</svg>
