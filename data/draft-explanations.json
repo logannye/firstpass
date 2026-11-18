@@ -2,5 +2,2033 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q1565",
+      "questionHash": "feadd0da5fce457dd69c1063020e7bdb133b654f2af3652171bb7df3525abb17",
+      "parts": {
+        "point": "Human milk contains bile salt-stimulated lipase, which can contribute to fat digestion when pancreatic digestive capacity is immature. Pasteurization reduces this enzyme activity even when the milk still supplies triglyceride.",
+        "right": "The fresh milk protein acts on two different ester substrates, including cholesteryl esters whose hydrolysis accelerates with bile salts. That broad substrate specificity and activation pattern identify milk bile salt-stimulated lipase.",
+        "wrong": {
+          "B": "Gastric lipase can digest dietary triglyceride, particularly early in life. Its acidic gastric setting and substrate profile do not explain bile salt stimulation of cholesteryl ester hydrolysis.",
+          "C": "Lipoprotein lipase hydrolyzes circulating triglycerides, with apolipoprotein C-II as an activator. It does not account for the observed bile salt-dependent hydrolysis of cholesteryl esters in milk.",
+          "D": "Phospholipase A₂ releases a fatty acid from phospholipids. It does not explain the same protein hydrolyzing triglyceride and cholesteryl ester.",
+          "E": "Pancreatic triglyceride lipase, aided by colipase at a bile salt-coated interface, cleaves triglycerides. The observed enzyme also hydrolyzes cholesteryl esters without added colipase."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Human milk contains bile salt-stimulated lipase, which can contribute to fat digestion when pancreatic digestive capacity is immature. Pasteurization reduces this enzyme activity even when the milk still supplies triglyceride.",
+          "page": null,
+          "note": "Controlled comparison of pasteurized and fresh milk fat absorption in preterm infants: https://doi.org/10.1111/j.1651-2227.2007.00450.x. Evaluation of recombinant bile salt-stimulated milk lipase: https://pmc.ncbi.nlm.nih.gov/articles/PMC4086776/. Direct human-milk substrate-specificity assays using triacylglycerols and cholesterol esters with bile salt stimulation: https://pubmed.ncbi.nlm.nih.gov/2215086/."
+        },
+        {
+          "part": "right",
+          "statement": "The fresh milk protein acts on two different ester substrates, including cholesteryl esters whose hydrolysis accelerates with bile salts. That broad substrate specificity and activation pattern identify milk bile salt-stimulated lipase.",
+          "page": null,
+          "note": "Controlled comparison of pasteurized and fresh milk fat absorption in preterm infants: https://doi.org/10.1111/j.1651-2227.2007.00450.x. Evaluation of recombinant bile salt-stimulated milk lipase: https://pmc.ncbi.nlm.nih.gov/articles/PMC4086776/. Direct human-milk substrate-specificity assays using triacylglycerols and cholesterol esters with bile salt stimulation: https://pubmed.ncbi.nlm.nih.gov/2215086/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Gastric lipase can digest dietary triglyceride, particularly early in life. Its acidic gastric setting and substrate profile do not explain bile salt stimulation of cholesteryl ester hydrolysis.",
+          "page": null,
+          "note": "Controlled comparison of pasteurized and fresh milk fat absorption in preterm infants: https://doi.org/10.1111/j.1651-2227.2007.00450.x. Evaluation of recombinant bile salt-stimulated milk lipase: https://pmc.ncbi.nlm.nih.gov/articles/PMC4086776/. Human gastric lipase hydrolysis of triglyceride substrates and their acidic pH optima: https://pubmed.ncbi.nlm.nih.gov/4027260/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lipoprotein lipase hydrolyzes circulating triglycerides, with apolipoprotein C-II as an activator. It does not account for the observed bile salt-dependent hydrolysis of cholesteryl esters in milk.",
+          "page": 90,
+          "note": "Controlled comparison of pasteurized and fresh milk fat absorption in preterm infants: https://doi.org/10.1111/j.1651-2227.2007.00450.x. Evaluation of recombinant bile salt-stimulated milk lipase: https://pmc.ncbi.nlm.nih.gov/articles/PMC4086776/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Phospholipase A₂ releases a fatty acid from phospholipids. It does not explain the same protein hydrolyzing triglyceride and cholesteryl ester.",
+          "page": null,
+          "note": "Controlled comparison of pasteurized and fresh milk fat absorption in preterm infants: https://doi.org/10.1111/j.1651-2227.2007.00450.x. Evaluation of recombinant bile salt-stimulated milk lipase: https://pmc.ncbi.nlm.nih.gov/articles/PMC4086776/. Curated human pancreatic phospholipase A2 substrate and acyl-cleavage annotation: https://www.uniprot.org/uniprotkb/P04054/entry."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Pancreatic triglyceride lipase, aided by colipase at a bile salt-coated interface, cleaves triglycerides. The observed enzyme also hydrolyzes cholesteryl esters without added colipase.",
+          "page": 91,
+          "note": "Controlled comparison of pasteurized and fresh milk fat absorption in preterm infants: https://doi.org/10.1111/j.1651-2227.2007.00450.x. Evaluation of recombinant bile salt-stimulated milk lipase: https://pmc.ncbi.nlm.nih.gov/articles/PMC4086776/. Colipase anchors pancreatic lipase at a bile-salt-covered interface: https://www.uniprot.org/uniprotkb/A0A087WZW1/entry."
+        }
+      ]
+    },
+    {
+      "id": "q1566",
+      "questionHash": "dcd57594e30ef958fbe90fc84da8a1212b8f09b407a76da964b22edcb6184d58",
+      "parts": {
+        "point": "Homozygous HbC usually causes mild chronic hemolysis, splenomegaly, and target cells. Intracellular HbC crystals may be present, and HbA is absent in an untransfused individual with HbCC.",
+        "right": "A nearly exclusive HbC fraction, no HbA or HbS, and two parents with HbAC support inheritance of one C allele from each parent. The modest hemolysis and absence of recurrent vaso-occlusion fit the phenotype.",
+        "wrong": {
+          "A": "Beta-thalassemia trait usually retains predominant HbA with raised HbA₂. It does not explain a nearly pure HbC profile and angular HbC crystals.",
+          "B": "HbAC trait contains substantial HbA, typically more than HbC. Both the absent HbA and chronic hemolysis favor two HbC alleles.",
+          "D": "Compound HbSC disease produces identifiable HbS as well as HbC. The testing finds no HbS.",
+          "E": "HbSS disease produces predominant HbS rather than HbC and typically has more marked sickling complications. The confirmed hemoglobin profile excludes it."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Homozygous HbC usually causes mild chronic hemolysis, splenomegaly, and target cells. Intracellular HbC crystals may be present, and HbA is absent in an untransfused individual with HbCC.",
+          "page": 428,
+          "note": "Merck Manual Professional, hemoglobin C trait and disease, morphology and electrophoresis: https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hemoglobin-c-disease."
+        },
+        {
+          "part": "right",
+          "statement": "A nearly exclusive HbC fraction, no HbA or HbS, and two parents with HbAC support inheritance of one C allele from each parent. The modest hemolysis and absence of recurrent vaso-occlusion fit the phenotype.",
+          "page": 428,
+          "note": "Merck Manual Professional, hemoglobin C trait and disease, morphology and electrophoresis: https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hemoglobin-c-disease."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Beta-thalassemia trait usually retains predominant HbA with raised HbA₂. It does not explain a nearly pure HbC profile and angular HbC crystals.",
+          "page": 425,
+          "note": "Merck Manual Professional, hemoglobin C trait and disease, morphology and electrophoresis: https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hemoglobin-c-disease."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "HbAC trait contains substantial HbA, typically more than HbC. Both the absent HbA and chronic hemolysis favor two HbC alleles.",
+          "page": 416,
+          "note": "Merck Manual Professional, hemoglobin C trait and disease, morphology and electrophoresis: https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hemoglobin-c-disease."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Compound HbSC disease produces identifiable HbS as well as HbC. The testing finds no HbS.",
+          "page": 428,
+          "note": "Merck Manual Professional, hemoglobin C trait and disease, morphology and electrophoresis: https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hemoglobin-c-disease."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "HbSS disease produces predominant HbS rather than HbC and typically has more marked sickling complications. The confirmed hemoglobin profile excludes it.",
+          "page": 428,
+          "note": "Merck Manual Professional, hemoglobin C trait and disease, morphology and electrophoresis: https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hemoglobin-c-disease."
+        }
+      ]
+    },
+    {
+      "id": "q1567",
+      "questionHash": "d85d0dfaf902b52c3ff49576596fbfe48055ffa7475b8946ba47f3cf17ca4ce8",
+      "parts": {
+        "point": "Kell antigens are expressed on erythroid progenitors. Maternal anti-K can inhibit erythroid development in addition to causing hemolysis, producing severe fetal anemia with less reticulocytosis than is typical of anti-D disease.",
+        "right": "Similar hematocrits but a much weaker response and less bilirubin generation suggest that mature-cell destruction is not the sole process. Selective anti-K suppression of developing erythroid cells fits the preserved other lineages.",
+        "wrong": {
+          "B": "Fetal platelet production is preserved and no bleeding is reported. Platelet injury would not selectively blunt the erythroid response to anemia.",
+          "C": "Greater bilirubin disposal could lower bilirubin but would not explain an inappropriately weak reticulocyte response at the same degree of anemia.",
+          "D": "IgG rather than IgM is transferred efficiently. Destruction of mature erythrocytes alone would be expected to stimulate reticulocytosis if production were intact.",
+          "E": "Pure peripheral loss with an intact marrow should increase reticulocyte production. The unexpectedly small response points to a production defect in addition to any hemolysis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Kell antigens are expressed on erythroid progenitors. Maternal anti-K can inhibit erythroid development in addition to causing hemolysis, producing severe fetal anemia with less reticulocytosis than is typical of anti-D disease.",
+          "page": null,
+          "note": "Direct evidence of anti-Kell inhibition of fetal erythroid progenitors: https://doi.org/10.1056/NEJM199803193381204."
+        },
+        {
+          "part": "right",
+          "statement": "Similar hematocrits but a much weaker response and less bilirubin generation suggest that mature-cell destruction is not the sole process. Selective anti-K suppression of developing erythroid cells fits the preserved other lineages.",
+          "page": null,
+          "note": "Direct evidence of anti-Kell inhibition of fetal erythroid progenitors: https://doi.org/10.1056/NEJM199803193381204."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fetal platelet production is preserved and no bleeding is reported. Platelet injury would not selectively blunt the erythroid response to anemia.",
+          "page": null,
+          "note": "Direct evidence of anti-Kell inhibition of fetal erythroid progenitors: https://doi.org/10.1056/NEJM199803193381204."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Greater bilirubin disposal could lower bilirubin but would not explain an inappropriately weak reticulocyte response at the same degree of anemia.",
+          "page": null,
+          "note": "Direct evidence of anti-Kell inhibition of fetal erythroid progenitors: https://doi.org/10.1056/NEJM199803193381204."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "IgG rather than IgM is transferred efficiently. Destruction of mature erythrocytes alone would be expected to stimulate reticulocytosis if production were intact.",
+          "page": 103,
+          "note": "Direct evidence of anti-Kell inhibition of fetal erythroid progenitors: https://doi.org/10.1056/NEJM199803193381204."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Pure peripheral loss with an intact marrow should increase reticulocyte production. The unexpectedly small response points to a production defect in addition to any hemolysis.",
+          "page": null,
+          "note": "Direct evidence of anti-Kell inhibition of fetal erythroid progenitors: https://doi.org/10.1056/NEJM199803193381204."
+        }
+      ]
+    },
+    {
+      "id": "q1568",
+      "questionHash": "06e71eb48c8f3d50c44eea48d19fb4b714702cd4999aa457d60e8193ae53c90e",
+      "parts": {
+        "point": "Advanced uremia can impair platelet adhesion and aggregation despite a normal platelet count and normal PT/aPTT. Bleeding commonly involves mucosa and puncture sites, and anemia can amplify the defect.",
+        "right": "New mucosal bleeding tracks with worsening azotemia, and dialysis diminishes the oozing without factor replacement. Preserved platelet number, clotting screens, and von Willebrand activity support an acquired qualitative platelet defect.",
+        "wrong": {
+          "A": "An inhibitor usually prolongs aPTT and can produce extensive soft-tissue bleeding. The pattern is mucosal with a normal aPTT.",
+          "B": "ITP reduces the circulating platelet count. The platelet number is repeatedly normal.",
+          "D": "Severe vWD would produce deficient von Willebrand activity and generally a longer bleeding history. Both activity and antigen are preserved."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Advanced uremia can impair platelet adhesion and aggregation despite a normal platelet count and normal PT/aPTT. Bleeding commonly involves mucosa and puncture sites, and anemia can amplify the defect.",
+          "page": 432,
+          "note": "Primary studies of platelet adhesion/aggregation and testing in renal failure: https://pmc.ncbi.nlm.nih.gov/articles/PMC4534926/ and https://pubmed.ncbi.nlm.nih.gov/18534067/."
+        },
+        {
+          "part": "right",
+          "statement": "New mucosal bleeding tracks with worsening azotemia, and dialysis diminishes the oozing without factor replacement. Preserved platelet number, clotting screens, and von Willebrand activity support an acquired qualitative platelet defect.",
+          "page": 432,
+          "note": "Primary studies of platelet adhesion/aggregation and testing in renal failure: https://pmc.ncbi.nlm.nih.gov/articles/PMC4534926/ and https://pubmed.ncbi.nlm.nih.gov/18534067/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An inhibitor usually prolongs aPTT and can produce extensive soft-tissue bleeding. The pattern is mucosal with a normal aPTT.",
+          "page": 431,
+          "note": "Primary studies of platelet adhesion/aggregation and testing in renal failure: https://pmc.ncbi.nlm.nih.gov/articles/PMC4534926/ and https://pubmed.ncbi.nlm.nih.gov/18534067/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "ITP reduces the circulating platelet count. The platelet number is repeatedly normal.",
+          "page": 432,
+          "note": "Primary studies of platelet adhesion/aggregation and testing in renal failure: https://pmc.ncbi.nlm.nih.gov/articles/PMC4534926/ and https://pubmed.ncbi.nlm.nih.gov/18534067/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Severe vWD would produce deficient von Willebrand activity and generally a longer bleeding history. Both activity and antigen are preserved.",
+          "page": 433,
+          "note": "Primary studies of platelet adhesion/aggregation and testing in renal failure: https://pmc.ncbi.nlm.nih.gov/articles/PMC4534926/ and https://pubmed.ncbi.nlm.nih.gov/18534067/."
+        }
+      ]
+    },
+    {
+      "id": "q1569",
+      "questionHash": "59f22e95d0a8194836a71165b788994fe3a12598efb901fbc3e268f53637a77e",
+      "parts": {
+        "point": "Dietary folate equivalents account for the greater average bioavailability of folic acid in fortified food relative to naturally occurring food folate. Use the conversion appropriate to whether folic acid is consumed with a meal.",
+        "right": "The natural folate contributes 180 µg DFE. The 120 µg of fortified folic acid contributes 120/0.6 = 200 µg DFE, giving 380 µg DFE in total.",
+        "wrong": {
+          "A": "Multiplying the fortified amount by 0.6 discounts it in the wrong direction. Folic acid with a meal provides more dietary equivalents per microgram than natural food folate.",
+          "B": "This adds chemical masses without adjusting for the different bioavailability of folic acid in fortified food.",
+          "C": "The fortified contribution is 120/0.6 = 200 dietary equivalents, and the natural contribution is 180. Their sum is higher than 320.",
+          "E": "This treats the 120 µg of folic acid as 240 dietary equivalents, as if taken under a different bioavailability condition. The cereal is eaten with a meal.",
+          "F": "Dividing both sources by 0.6 incorrectly applies the folic acid adjustment to the naturally occurring food folate."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Dietary folate equivalents account for the greater average bioavailability of folic acid in fortified food relative to naturally occurring food folate. Use the conversion appropriate to whether folic acid is consumed with a meal.",
+          "page": null,
+          "note": "NIH Office of Dietary Supplements, dietary folate equivalents and mixed food sources: https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/."
+        },
+        {
+          "part": "right",
+          "statement": "The natural folate contributes 180 µg DFE. The 120 µg of fortified folic acid contributes 120/0.6 = 200 µg DFE, giving 380 µg DFE in total.",
+          "page": null,
+          "note": "NIH Office of Dietary Supplements, dietary folate equivalents and mixed food sources: https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Multiplying the fortified amount by 0.6 discounts it in the wrong direction. Folic acid with a meal provides more dietary equivalents per microgram than natural food folate.",
+          "page": null,
+          "note": "NIH Office of Dietary Supplements, dietary folate equivalents and mixed food sources: https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This adds chemical masses without adjusting for the different bioavailability of folic acid in fortified food.",
+          "page": null,
+          "note": "NIH Office of Dietary Supplements, dietary folate equivalents and mixed food sources: https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The fortified contribution is 120/0.6 = 200 dietary equivalents, and the natural contribution is 180. Their sum is higher than 320.",
+          "page": null,
+          "note": "NIH Office of Dietary Supplements, dietary folate equivalents and mixed food sources: https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This treats the 120 µg of folic acid as 240 dietary equivalents, as if taken under a different bioavailability condition. The cereal is eaten with a meal.",
+          "page": null,
+          "note": "NIH Office of Dietary Supplements, dietary folate equivalents and mixed food sources: https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Dividing both sources by 0.6 incorrectly applies the folic acid adjustment to the naturally occurring food folate.",
+          "page": null,
+          "note": "NIH Office of Dietary Supplements, dietary folate equivalents and mixed food sources: https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/."
+        }
+      ]
+    },
+    {
+      "id": "q1570",
+      "questionHash": "2d5b6b6e6e4724a3b6cbc55ae887d27a8a37a4c4c5cd28893911d02acead9252",
+      "parts": {
+        "point": "A plasma-rich platelet component can passively transfer donor anti-A or anti-B. In a minor ABO-incompatible combination, these antibodies may bind and hemolyze the recipient's own antigen-positive red cells.",
+        "right": "The group O donor plasma contains abundant anti-A and the patient has group A red cells. No meaningful donor red cell dose is needed for hemolysis because the patient supplies the target antigen.",
+        "wrong": {
+          "B": "Group A red cells do not carry the B antigen, so donor anti-B lacks its corresponding target.",
+          "C": "Group O donor erythrocytes lack B. Recipient anti-B therefore cannot explain destruction of the patient's own group A red cells.",
+          "D": "HLA alloantibodies can reduce posttransfusion platelet increments. They do not explain hemoglobinuria and acute loss of recipient erythrocytes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A plasma-rich platelet component can passively transfer donor anti-A or anti-B. In a minor ABO-incompatible combination, these antibodies may bind and hemolyze the recipient's own antigen-positive red cells.",
+          "page": null,
+          "note": "Canadian Blood Services, donor anti-A/B titers and hemolysis with ABO-incompatible components: https://professionaleducation.blood.ca/en/transfusion/publications/faq-donor-high-titre-isohemagglutinin-anti-aanti-b-testing-canadian-blood."
+        },
+        {
+          "part": "right",
+          "statement": "The group O donor plasma contains abundant anti-A and the patient has group A red cells. No meaningful donor red cell dose is needed for hemolysis because the patient supplies the target antigen.",
+          "page": null,
+          "note": "Canadian Blood Services, donor anti-A/B titers and hemolysis with ABO-incompatible components: https://professionaleducation.blood.ca/en/transfusion/publications/faq-donor-high-titre-isohemagglutinin-anti-aanti-b-testing-canadian-blood."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Group A red cells do not carry the B antigen, so donor anti-B lacks its corresponding target.",
+          "page": null,
+          "note": "Canadian Blood Services, donor anti-A/B titers and hemolysis with ABO-incompatible components: https://professionaleducation.blood.ca/en/transfusion/publications/faq-donor-high-titre-isohemagglutinin-anti-aanti-b-testing-canadian-blood. Canadian Blood Services documents red-cell ABO antigen and plasma antibody combinations: https://professionaleducation.blood.ca/en/transfusion/publications/blood-basics."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Group O donor erythrocytes lack B. Recipient anti-B therefore cannot explain destruction of the patient's own group A red cells.",
+          "page": null,
+          "note": "Canadian Blood Services, donor anti-A/B titers and hemolysis with ABO-incompatible components: https://professionaleducation.blood.ca/en/transfusion/publications/faq-donor-high-titre-isohemagglutinin-anti-aanti-b-testing-canadian-blood. Canadian Blood Services documents red-cell ABO antigen and plasma antibody combinations: https://professionaleducation.blood.ca/en/transfusion/publications/blood-basics."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "HLA alloantibodies can reduce posttransfusion platelet increments. They do not explain hemoglobinuria and acute loss of recipient erythrocytes.",
+          "page": null,
+          "note": "Canadian Blood Services, donor anti-A/B titers and hemolysis with ABO-incompatible components: https://professionaleducation.blood.ca/en/transfusion/publications/faq-donor-high-titre-isohemagglutinin-anti-aanti-b-testing-canadian-blood. For alloimmune platelet refractoriness and corrected count increments: https://professionaleducation.blood.ca/en/transfusion/clinical-guide/platelet-transfusion-alloimmunization-and-management-platelet."
+        }
+      ]
+    },
+    {
+      "id": "q1571",
+      "questionHash": "a90dc53954d44000b4bda4ec87188d64dd32d184918c5572ee4141c8a91d8436",
+      "parts": {
+        "point": "Neuroretinitis can begin with optic-disc edema and central visual loss before hard exudates accumulate around the macula in a star. Bartonella henselae is an important infectious cause, especially after cat exposure and regional lymphadenopathy.",
+        "right": "The interval appearance of stellate deposits accompanying unilateral optic neuropathy localizes inflammation to the optic disc and adjacent retina. The kitten exposure followed by fever and an axillary node supplies the likely cause.",
+        "wrong": {
+          "B": "A retinal vein occlusion typically produces widespread hemorrhages and venous engorgement. The delayed stellate exudates and febrile lymphadenopathy favor an inflammatory optic-disc process.",
+          "C": "Dyschromatopsia and an afferent defect can accompany demyelinating optic neuritis, but the delayed macular star after systemic illness and regional adenopathy favors neuroretinitis.",
+          "D": "Severe hypertension can produce disc edema and a macular star. Normal pressure, unilateral findings and antecedent febrile lymphadenopathy make it unlikely.",
+          "E": "Ischemic optic neuropathy tends to present with abrupt loss, often in an older person with vascular risk factors. The gradual evolution of a macular star with an infectious prodrome points elsewhere."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Neuroretinitis can begin with optic-disc edema and central visual loss before hard exudates accumulate around the macula in a star. Bartonella henselae is an important infectious cause, especially after cat exposure and regional lymphadenopathy.",
+          "page": null,
+          "note": "Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/9499776/. Clinical review of the delayed star: https://pmc.ncbi.nlm.nih.gov/articles/PMC6742623/."
+        },
+        {
+          "part": "right",
+          "statement": "The interval appearance of stellate deposits accompanying unilateral optic neuropathy localizes inflammation to the optic disc and adjacent retina. The kitten exposure followed by fever and an axillary node supplies the likely cause.",
+          "page": null,
+          "note": "Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/9499776/. Clinical review of the delayed star: https://pmc.ncbi.nlm.nih.gov/articles/PMC6742623/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A retinal vein occlusion typically produces widespread hemorrhages and venous engorgement. The delayed stellate exudates and febrile lymphadenopathy favor an inflammatory optic-disc process.",
+          "page": 552,
+          "note": "Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/9499776/. Clinical review of the delayed star: https://pmc.ncbi.nlm.nih.gov/articles/PMC6742623/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dyschromatopsia and an afferent defect can accompany demyelinating optic neuritis, but the delayed macular star after systemic illness and regional adenopathy favors neuroretinitis.",
+          "page": 537,
+          "note": "Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/9499776/. Clinical review of the delayed star: https://pmc.ncbi.nlm.nih.gov/articles/PMC6742623/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Severe hypertension can produce disc edema and a macular star. Normal pressure, unilateral findings and antecedent febrile lymphadenopathy make it unlikely.",
+          "page": null,
+          "note": "Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/9499776/. Clinical review of the delayed star: https://pmc.ncbi.nlm.nih.gov/articles/PMC6742623/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Ischemic optic neuropathy tends to present with abrupt loss, often in an older person with vascular risk factors. The gradual evolution of a macular star with an infectious prodrome points elsewhere.",
+          "page": null,
+          "note": "Primary clinical series: https://pubmed.ncbi.nlm.nih.gov/9499776/. Clinical review of the delayed star: https://pmc.ncbi.nlm.nih.gov/articles/PMC6742623/."
+        }
+      ]
+    },
+    {
+      "id": "q1572",
+      "questionHash": "b75c923a59407b3e4d3356bf83e1c74cd784ff08d271ec286b6c40d23c170440",
+      "parts": {
+        "point": "Medial superior olivary circuits compare interaural timing information, particularly for low-frequency sounds. Interaural level differences constitute a distinct horizontal localization cue.",
+        "right": "The traces have equal amplitude but differ in time or phase, and reversing the waveforms reverses lateralization. This isolates a binaural timing cue and points to the medial superior olive.",
+        "wrong": {
+          "A": "Outer hair cells amplify local basilar-membrane motion in one cochlea. They do not compare arrival times across ears.",
+          "B": "The lateral superior olive is especially associated with interaural level differences. Levels were matched and the manipulated cue is timing at low frequency.",
+          "D": "Vestibular nuclei receive head-motion and orientation signals. They do not serve as the primary binaural timing comparator in this auditory task.",
+          "E": "Each spiral ganglion carries information from one cochlea. Comparing signals from both ears requires a downstream binaural circuit."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Medial superior olivary circuits compare interaural timing information, particularly for low-frequency sounds. Interaural level differences constitute a distinct horizontal localization cue.",
+          "page": null,
+          "note": "Primary neurophysiologic study of frequency-dependent interaural timing in the medial superior olive: https://doi.org/10.1152/jn.00131.2011."
+        },
+        {
+          "part": "right",
+          "statement": "The traces have equal amplitude but differ in time or phase, and reversing the waveforms reverses lateralization. This isolates a binaural timing cue and points to the medial superior olive.",
+          "page": null,
+          "note": "Primary neurophysiologic study of frequency-dependent interaural timing in the medial superior olive: https://doi.org/10.1152/jn.00131.2011."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Outer hair cells amplify local basilar-membrane motion in one cochlea. They do not compare arrival times across ears.",
+          "page": 547,
+          "note": "Primary neurophysiologic study of frequency-dependent interaural timing in the medial superior olive: https://doi.org/10.1152/jn.00131.2011. For distinct functions of hair cells and spiral ganglion neurons: https://www.ncbi.nlm.nih.gov/books/NBK540992/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The lateral superior olive is especially associated with interaural level differences. Levels were matched and the manipulated cue is timing at low frequency.",
+          "page": null,
+          "note": "Primary neurophysiologic study of frequency-dependent interaural timing in the medial superior olive: https://doi.org/10.1152/jn.00131.2011."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Vestibular nuclei receive head-motion and orientation signals. They do not serve as the primary binaural timing comparator in this auditory task.",
+          "page": 549,
+          "note": "Primary neurophysiologic study of frequency-dependent interaural timing in the medial superior olive: https://doi.org/10.1152/jn.00131.2011."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Each spiral ganglion carries information from one cochlea. Comparing signals from both ears requires a downstream binaural circuit.",
+          "page": 547,
+          "note": "Primary neurophysiologic study of frequency-dependent interaural timing in the medial superior olive: https://doi.org/10.1152/jn.00131.2011. For distinct functions of hair cells and spiral ganglion neurons: https://www.ncbi.nlm.nih.gov/books/NBK540992/."
+        }
+      ]
+    },
+    {
+      "id": "q1573",
+      "questionHash": "3c590c269d4d70f51c3906610267bf923f1aa71c18f5b1756d1229dfb29b2af8",
+      "parts": {
+        "point": "Obstruction at the cerebral aqueduct prevents CSF flow from the third into the fourth ventricle. The lateral and third ventricles enlarge upstream while the fourth remains relatively normal in size.",
+        "right": "The graph places the transition between an enlarged third ventricle and a normal fourth ventricle, after flow from both lateral ventricles has converged. This localizes the block to the aqueduct.",
+        "wrong": {
+          "A": "Reduced absorption at the arachnoid granulations would generally produce communicating hydrocephalus involving the fourth ventricle as well.",
+          "C": "Obstruction of all fourth-ventricle outlets should enlarge the fourth ventricle along with those upstream. Its size here is preserved.",
+          "D": "A unilateral obstruction would preferentially enlarge the left lateral ventricle and would not explain enlargement of the third.",
+          "E": "A unilateral right-sided obstruction would preferentially enlarge the right lateral ventricle while sparing the third. That is not the plotted pattern."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Obstruction at the cerebral aqueduct prevents CSF flow from the third into the fourth ventricle. The lateral and third ventricles enlarge upstream while the fourth remains relatively normal in size.",
+          "page": 536,
+          "note": "NCBI diagnostic imaging textbook, hydrocephalus and CSF disorders: https://www.ncbi.nlm.nih.gov/books/NBK554339/."
+        },
+        {
+          "part": "right",
+          "statement": "The graph places the transition between an enlarged third ventricle and a normal fourth ventricle, after flow from both lateral ventricles has converged. This localizes the block to the aqueduct.",
+          "page": 536,
+          "note": "NCBI diagnostic imaging textbook, hydrocephalus and CSF disorders: https://www.ncbi.nlm.nih.gov/books/NBK554339/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Reduced absorption at the arachnoid granulations would generally produce communicating hydrocephalus involving the fourth ventricle as well.",
+          "page": 536,
+          "note": "NCBI diagnostic imaging textbook, hydrocephalus and CSF disorders: https://www.ncbi.nlm.nih.gov/books/NBK554339/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Obstruction of all fourth-ventricle outlets should enlarge the fourth ventricle along with those upstream. Its size here is preserved.",
+          "page": 536,
+          "note": "NCBI diagnostic imaging textbook, hydrocephalus and CSF disorders: https://www.ncbi.nlm.nih.gov/books/NBK554339/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A unilateral obstruction would preferentially enlarge the left lateral ventricle and would not explain enlargement of the third.",
+          "page": 536,
+          "note": "NCBI diagnostic imaging textbook, hydrocephalus and CSF disorders: https://www.ncbi.nlm.nih.gov/books/NBK554339/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A unilateral right-sided obstruction would preferentially enlarge the right lateral ventricle while sparing the third. That is not the plotted pattern.",
+          "page": 536,
+          "note": "NCBI diagnostic imaging textbook, hydrocephalus and CSF disorders: https://www.ncbi.nlm.nih.gov/books/NBK554339/."
+        }
+      ]
+    },
+    {
+      "id": "q1574",
+      "questionHash": "4d16e12bd9ff9f2b175bc139bf3d949680a0b02d4e4c93658ad08103d9ec8314",
+      "parts": {
+        "point": "A tonic pupil can follow postganglionic parasympathetic denervation. The iris sphincter may become unusually sensitive to dilute direct muscarinic agonist, often accompanied by poor light response and slow near constriction.",
+        "right": "The affected pupil responds more strongly to a dose that barely changes the fellow pupil. Combined with tonic near behavior and normal extraocular movements, this supports denervation supersensitivity of the sphincter.",
+        "wrong": {
+          "B": "Sympathetic activity favors dilation. It does not account for tonic near constriction and increased responsiveness to a dilute direct muscarinic agonist.",
+          "C": "Pilocarpine directly activates muscarinic receptors. Increased breakdown of endogenous acetylcholine does not explain selective sensitivity of the affected pupil.",
+          "D": "Antimuscarinic blockade would reduce constriction to pilocarpine. The affected pupil instead constricts more than the fellow eye.",
+          "E": "An afferent defect alters responses to light delivered through that eye. It does not directly sensitize the ipsilateral sphincter to a topical agonist."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A tonic pupil can follow postganglionic parasympathetic denervation. The iris sphincter may become unusually sensitive to dilute direct muscarinic agonist, often accompanied by poor light response and slow near constriction.",
+          "page": null,
+          "note": "Clinical study of dilute pilocarpine testing in unilateral Adie tonic pupil: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115311/."
+        },
+        {
+          "part": "right",
+          "statement": "The affected pupil responds more strongly to a dose that barely changes the fellow pupil. Combined with tonic near behavior and normal extraocular movements, this supports denervation supersensitivity of the sphincter.",
+          "page": null,
+          "note": "Clinical study of dilute pilocarpine testing in unilateral Adie tonic pupil: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115311/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Sympathetic activity favors dilation. It does not account for tonic near constriction and increased responsiveness to a dilute direct muscarinic agonist.",
+          "page": null,
+          "note": "Clinical study of dilute pilocarpine testing in unilateral Adie tonic pupil: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115311/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Pilocarpine directly activates muscarinic receptors. Increased breakdown of endogenous acetylcholine does not explain selective sensitivity of the affected pupil.",
+          "page": null,
+          "note": "Clinical study of dilute pilocarpine testing in unilateral Adie tonic pupil: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115311/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Antimuscarinic blockade would reduce constriction to pilocarpine. The affected pupil instead constricts more than the fellow eye.",
+          "page": 239,
+          "note": "Clinical study of dilute pilocarpine testing in unilateral Adie tonic pupil: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115311/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An afferent defect alters responses to light delivered through that eye. It does not directly sensitize the ipsilateral sphincter to a topical agonist.",
+          "page": 519,
+          "note": "Clinical study of dilute pilocarpine testing in unilateral Adie tonic pupil: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115311/."
+        }
+      ]
+    },
+    {
+      "id": "q1575",
+      "questionHash": "869441c4cd1614ef8704ec427d719501a8892296054ad822b8f15631a9f00449",
+      "parts": {
+        "point": "In operant learning, negative reinforcement occurs when removal of an aversive stimulus increases the preceding behavior. Immediate relief can thereby maintain avoidance even when the underlying anxiety persists.",
+        "right": "Getting off the train removes distress and becomes more likely on subsequent trips. The behavior being strengthened is escape, and the consequence doing the strengthening is the loss of an unpleasant sensation.",
+        "wrong": {
+          "A": "Extinction involves a learned response diminishing when the expected consequence ceases. The escape response is becoming more frequent.",
+          "B": "Removing a desirable consequence in negative punishment decreases the behavior that preceded it. Here removal of distress increases escape.",
+          "D": "Introducing an aversive consequence after a behavior decreases that behavior. Getting off instead produces relief.",
+          "E": "Positive reinforcement adds a rewarding consequence. The specified immediate consequence here is termination of an aversive state."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In operant learning, negative reinforcement occurs when removal of an aversive stimulus increases the preceding behavior. Immediate relief can thereby maintain avoidance even when the underlying anxiety persists.",
+          "page": 570
+        },
+        {
+          "part": "right",
+          "statement": "Getting off the train removes distress and becomes more likely on subsequent trips. The behavior being strengthened is escape, and the consequence doing the strengthening is the loss of an unpleasant sensation.",
+          "page": 570
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Extinction involves a learned response diminishing when the expected consequence ceases. The escape response is becoming more frequent.",
+          "page": 570
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Removing a desirable consequence in negative punishment decreases the behavior that preceded it. Here removal of distress increases escape.",
+          "page": 570
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Introducing an aversive consequence after a behavior decreases that behavior. Getting off instead produces relief.",
+          "page": 570
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Positive reinforcement adds a rewarding consequence. The specified immediate consequence here is termination of an aversive state.",
+          "page": 570
+        }
+      ]
+    },
+    {
+      "id": "q1576",
+      "questionHash": "076be01d7c4d5b9166a9dca01534883b64db4171969d80f99441e4508ae4e60b",
+      "parts": {
+        "point": "Group A streptococci can cause a localized, sharply demarcated perianal dermatitis in children. Pain with defecation, fissures, and small amounts of fresh blood can occur without fever.",
+        "right": "This child's new stool withholding follows pain when stool contacts the inflamed skin. The combination of tender erythema, fissures and blood with little nocturnal itching favors streptococcal dermatitis.",
+        "wrong": {
+          "A": "Candida typically involves moist folds and often produces peripheral satellite papules or pustules. The sharply limited painful perianal rim with fissures points to streptococcal infection.",
+          "B": "Pinworm classically causes perianal itching at night. A tender, sharply bordered eruption and painful defecation with blood are a different pattern.",
+          "C": "Irritant dermatitis usually follows the distribution of moisture or irritant exposure. The discrete, tender perianal rim with fissuring in this child favors streptococcal infection."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Group A streptococci can cause a localized, sharply demarcated perianal dermatitis in children. Pain with defecation, fissures, and small amounts of fresh blood can occur without fever.",
+          "page": null,
+          "note": "Prospective pediatric study linking painful defecation, fissures and blood to perianal group A streptococcal infection: https://pubmed.ncbi.nlm.nih.gov/25313248/."
+        },
+        {
+          "part": "right",
+          "statement": "This child's new stool withholding follows pain when stool contacts the inflamed skin. The combination of tender erythema, fissures and blood with little nocturnal itching favors streptococcal dermatitis.",
+          "page": null,
+          "note": "Prospective pediatric study linking painful defecation, fissures and blood to perianal group A streptococcal infection: https://pubmed.ncbi.nlm.nih.gov/25313248/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Candida typically involves moist folds and often produces peripheral satellite papules or pustules. The sharply limited painful perianal rim with fissures points to streptococcal infection.",
+          "page": null,
+          "note": "Prospective pediatric study linking painful defecation, fissures and blood to perianal group A streptococcal infection: https://pubmed.ncbi.nlm.nih.gov/25313248/. Clinical distinctions among candida, irritant dermatitis and perianal streptococcal infection: https://dermnetnz.org/topics/perianal-dermatoses."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Pinworm classically causes perianal itching at night. A tender, sharply bordered eruption and painful defecation with blood are a different pattern.",
+          "page": 156,
+          "note": "Prospective pediatric study linking painful defecation, fissures and blood to perianal group A streptococcal infection: https://pubmed.ncbi.nlm.nih.gov/25313248/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Irritant dermatitis usually follows the distribution of moisture or irritant exposure. The discrete, tender perianal rim with fissuring in this child favors streptococcal infection.",
+          "page": null,
+          "note": "Prospective pediatric study linking painful defecation, fissures and blood to perianal group A streptococcal infection: https://pubmed.ncbi.nlm.nih.gov/25313248/. For morphology and competing causes: https://dermnetnz.org/topics/perianal-dermatoses."
+        }
+      ]
+    },
+    {
+      "id": "q1577",
+      "questionHash": "eb7e6e016c9405e1c26ba4e16f201343b2edcc96009b8305bfb2f057b82dc49f",
+      "parts": {
+        "point": "In a growing athlete, repetitive loading near the Achilles insertion can irritate the calcaneal apophysis. Impact-related posterior heel pain and local tenderness on compression are characteristic.",
+        "right": "The increased training load and growth spurt coincide with bilateral posterior heel pain relieved by rest. Preserved subtalar motion and tendon function localize symptoms to the calcaneal growth center.",
+        "wrong": {
+          "A": "Rupture usually follows an acute event with weakness and loss of normal tendon function. This child has gradual bilateral symptoms and intact plantar flexion.",
+          "C": "Bone infection can produce heel pain but is less consistent with bilateral pain strictly related to impact, preserved weight bearing between sessions and no inflammatory signs.",
+          "D": "Plantar fasciitis generally causes plantar-medial heel pain, often with the first morning steps. Squeezing the posterior calcaneus instead reproduces this child's pain.",
+          "E": "A coalition often presents with a stiff hindfoot, restricted subtalar movement or recurrent sprains. Subtalar mobility is preserved bilaterally."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In a growing athlete, repetitive loading near the Achilles insertion can irritate the calcaneal apophysis. Impact-related posterior heel pain and local tenderness on compression are characteristic.",
+          "page": null,
+          "note": "American Academy of Orthopaedic Surgeons, Sever disease: https://orthoinfo.aaos.org/en/diseases--conditions/severs-disease/."
+        },
+        {
+          "part": "right",
+          "statement": "The increased training load and growth spurt coincide with bilateral posterior heel pain relieved by rest. Preserved subtalar motion and tendon function localize symptoms to the calcaneal growth center.",
+          "page": null,
+          "note": "American Academy of Orthopaedic Surgeons, Sever disease: https://orthoinfo.aaos.org/en/diseases--conditions/severs-disease/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Rupture usually follows an acute event with weakness and loss of normal tendon function. This child has gradual bilateral symptoms and intact plantar flexion.",
+          "page": null,
+          "note": "American Academy of Orthopaedic Surgeons, Sever disease: https://orthoinfo.aaos.org/en/diseases--conditions/severs-disease/. AAOS describes the acute mechanism and plantar-flexion weakness of tendon rupture: https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Bone infection can produce heel pain but is less consistent with bilateral pain strictly related to impact, preserved weight bearing between sessions and no inflammatory signs.",
+          "page": null,
+          "note": "American Academy of Orthopaedic Surgeons, Sever disease: https://orthoinfo.aaos.org/en/diseases--conditions/severs-disease/. IDSA/PIDS pediatric osteomyelitis guidance including short bones and clinical presentation: https://www.idsociety.org/practice-guideline/bone-and-joint-infections---osteomyelitis/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Plantar fasciitis generally causes plantar-medial heel pain, often with the first morning steps. Squeezing the posterior calcaneus instead reproduces this child's pain.",
+          "page": null,
+          "note": "American Academy of Orthopaedic Surgeons, Sever disease: https://orthoinfo.aaos.org/en/diseases--conditions/severs-disease/. AAOS distinguishes plantar-medial first-step heel pain: https://www.orthoinfo.org/bodypart/foot-ankle/heel-pain/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A coalition often presents with a stiff hindfoot, restricted subtalar movement or recurrent sprains. Subtalar mobility is preserved bilaterally.",
+          "page": null,
+          "note": "American Academy of Orthopaedic Surgeons, Sever disease: https://orthoinfo.aaos.org/en/diseases--conditions/severs-disease/. AAOS describes coalition-related hindfoot stiffness and ankle sprains: https://www.orthoinfo.org/bodypart/foot-ankle/tarsal-coalition/."
+        }
+      ]
+    },
+    {
+      "id": "q1578",
+      "questionHash": "b5d3ea5024ac3f057bfea2f8b166e13935b9061fc3ddeddc4593c7c4ff7d9194",
+      "parts": {
+        "point": "A precursor–product tracer estimate relates the rise in enrichment of protein-bound amino acid to the enrichment of the available precursor and the elapsed time. It measures fractional synthesis; measuring net protein balance also requires accounting for breakdown.",
+        "right": "The bound enrichment rises by 0.010 percentage points. Dividing by 5.0 yields 0.002 of the pool over two hours, or 0.001 per hour. Multiplication by 100 gives 0.10% per hour.",
+        "wrong": {
+          "A": "The fraction is 0.001 per hour before conversion to percentage. Multiplication by 100 gives 0.10% per hour.",
+          "B": "This divides by the 2-hour interval twice. The total fraction synthesized is 0.002, or 0.20%, over the two hours.",
+          "D": "This is the percent synthesized during the entire interval. Converting it to a rate requires division by two hours.",
+          "E": "The elapsed time belongs in the denominator when calculating a rate. Multiplication by the observation time overstates the hourly value."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A precursor–product tracer estimate relates the rise in enrichment of protein-bound amino acid to the enrichment of the available precursor and the elapsed time. It measures fractional synthesis; measuring net protein balance also requires accounting for breakdown.",
+          "page": null,
+          "note": "Stable isotope precursor–product methodology in human muscle: https://pmc.ncbi.nlm.nih.gov/articles/PMC8083121/."
+        },
+        {
+          "part": "right",
+          "statement": "The bound enrichment rises by 0.010 percentage points. Dividing by 5.0 yields 0.002 of the pool over two hours, or 0.001 per hour. Multiplication by 100 gives 0.10% per hour.",
+          "page": null,
+          "note": "Stable isotope precursor–product methodology in human muscle: https://pmc.ncbi.nlm.nih.gov/articles/PMC8083121/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The fraction is 0.001 per hour before conversion to percentage. Multiplication by 100 gives 0.10% per hour.",
+          "page": null,
+          "note": "Stable isotope precursor–product methodology in human muscle: https://pmc.ncbi.nlm.nih.gov/articles/PMC8083121/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This divides by the 2-hour interval twice. The total fraction synthesized is 0.002, or 0.20%, over the two hours.",
+          "page": null,
+          "note": "Stable isotope precursor–product methodology in human muscle: https://pmc.ncbi.nlm.nih.gov/articles/PMC8083121/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This is the percent synthesized during the entire interval. Converting it to a rate requires division by two hours.",
+          "page": null,
+          "note": "Stable isotope precursor–product methodology in human muscle: https://pmc.ncbi.nlm.nih.gov/articles/PMC8083121/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The elapsed time belongs in the denominator when calculating a rate. Multiplication by the observation time overstates the hourly value.",
+          "page": null,
+          "note": "Stable isotope precursor–product methodology in human muscle: https://pmc.ncbi.nlm.nih.gov/articles/PMC8083121/."
+        }
+      ]
+    },
+    {
+      "id": "q1579",
+      "questionHash": "ba9bc569dd22bca3aed6b0ff2c85c3a838bf0bed91548b69389723bad8d247d2",
+      "parts": {
+        "point": "Maximum isometric force scales with physiological cross-sectional area at matched activation and specific tension. For parallel fibers spanning a muscle, that area equals fiber volume divided by fiber length.",
+        "right": "A has 4-cm fibers and B has 8-cm fibers. With equal volumes, A has twice the cross-sectional area and twice the maximum isometric force of B.",
+        "wrong": {
+          "A": "This would require a fourfold difference in cross-sectional area favoring B. At fixed volume, area varies inversely with fiber length.",
+          "B": "This inverts the force relationship. The shorter-fiber muscle has the larger physiological cross-sectional area at the same volume.",
+          "C": "Equal volumes do not guarantee equal numbers of sarcomeres acting in parallel. The different fiber lengths change the area bearing force.",
+          "E": "A twofold fiber-length difference at fixed volume gives a twofold area difference. Squaring the length ratio is not appropriate here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Maximum isometric force scales with physiological cross-sectional area at matched activation and specific tension. For parallel fibers spanning a muscle, that area equals fiber volume divided by fiber length.",
+          "page": null,
+          "note": "Quantitative basis for estimating force from architecture and physiological cross-sectional area: https://doi.org/10.1098/rsos.240037."
+        },
+        {
+          "part": "right",
+          "statement": "A has 4-cm fibers and B has 8-cm fibers. With equal volumes, A has twice the cross-sectional area and twice the maximum isometric force of B.",
+          "page": null,
+          "note": "Quantitative basis for estimating force from architecture and physiological cross-sectional area: https://doi.org/10.1098/rsos.240037."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This would require a fourfold difference in cross-sectional area favoring B. At fixed volume, area varies inversely with fiber length.",
+          "page": null,
+          "note": "Quantitative basis for estimating force from architecture and physiological cross-sectional area: https://doi.org/10.1098/rsos.240037."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This inverts the force relationship. The shorter-fiber muscle has the larger physiological cross-sectional area at the same volume.",
+          "page": null,
+          "note": "Quantitative basis for estimating force from architecture and physiological cross-sectional area: https://doi.org/10.1098/rsos.240037."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Equal volumes do not guarantee equal numbers of sarcomeres acting in parallel. The different fiber lengths change the area bearing force.",
+          "page": null,
+          "note": "Quantitative basis for estimating force from architecture and physiological cross-sectional area: https://doi.org/10.1098/rsos.240037."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A twofold fiber-length difference at fixed volume gives a twofold area difference. Squaring the length ratio is not appropriate here.",
+          "page": null,
+          "note": "Quantitative basis for estimating force from architecture and physiological cross-sectional area: https://doi.org/10.1098/rsos.240037."
+        }
+      ]
+    },
+    {
+      "id": "q1580",
+      "questionHash": "27da18f5d7f0cd2da114d5f8ecff773e3a27f32a19e3f1ff353620e8aa61af62",
+      "parts": {
+        "point": "Adult postural orthostatic tachycardia syndrome requires chronic orthostatic symptoms with a sustained heart-rate increase of at least 30/min within 10 minutes of standing, without significant orthostatic hypotension or another cause of sinus tachycardia.",
+        "right": "Standing increases the heart rate by 37–42/min on repeated measurements while pressure remains stable. The 7-month course, improvement when supine, and absence of a secondary trigger support this diagnosis.",
+        "wrong": {
+          "A": "Orthostatic hypotension requires a sustained fall in blood pressure. The large, sustained rate increase occurs with preserved blood pressure.",
+          "B": "This generally produces an elevated resting or average heart rate across positions. Her normal supine rate and strong positional dependence favor an orthostatic syndrome.",
+          "C": "A reentrant arrhythmia typically begins and ends abruptly. The tracing shows gradual-onset sinus tachycardia during standing.",
+          "E": "A vasovagal episode typically involves a fall in pressure, often with relative slowing and possible loss of consciousness. Her reproducible sustained upright tachycardia occurs without hypotension."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Adult postural orthostatic tachycardia syndrome requires chronic orthostatic symptoms with a sustained heart-rate increase of at least 30/min within 10 minutes of standing, without significant orthostatic hypotension or another cause of sinus tachycardia.",
+          "page": null,
+          "note": "Consensus-based diagnostic criteria and distinction from other causes of orthostatic tachycardia: https://pmc.ncbi.nlm.nih.gov/articles/PMC8920526/."
+        },
+        {
+          "part": "right",
+          "statement": "Standing increases the heart rate by 37–42/min on repeated measurements while pressure remains stable. The 7-month course, improvement when supine, and absence of a secondary trigger support this diagnosis.",
+          "page": null,
+          "note": "Consensus-based diagnostic criteria and distinction from other causes of orthostatic tachycardia: https://pmc.ncbi.nlm.nih.gov/articles/PMC8920526/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Orthostatic hypotension requires a sustained fall in blood pressure. The large, sustained rate increase occurs with preserved blood pressure.",
+          "page": null,
+          "note": "Consensus-based diagnostic criteria and distinction from other causes of orthostatic tachycardia: https://pmc.ncbi.nlm.nih.gov/articles/PMC8920526/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This generally produces an elevated resting or average heart rate across positions. Her normal supine rate and strong positional dependence favor an orthostatic syndrome.",
+          "page": null,
+          "note": "Consensus-based diagnostic criteria and distinction from other causes of orthostatic tachycardia: https://pmc.ncbi.nlm.nih.gov/articles/PMC8920526/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A reentrant arrhythmia typically begins and ends abruptly. The tracing shows gradual-onset sinus tachycardia during standing.",
+          "page": null,
+          "note": "Consensus-based diagnostic criteria and distinction from other causes of orthostatic tachycardia: https://pmc.ncbi.nlm.nih.gov/articles/PMC8920526/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A vasovagal episode typically involves a fall in pressure, often with relative slowing and possible loss of consciousness. Her reproducible sustained upright tachycardia occurs without hypotension.",
+          "page": null,
+          "note": "Consensus-based diagnostic criteria and distinction from other causes of orthostatic tachycardia: https://pmc.ncbi.nlm.nih.gov/articles/PMC8920526/."
+        }
+      ]
+    },
+    {
+      "id": "q1581",
+      "questionHash": "521a9282b22e4b50dc2fd2dbfbd92ccce19bf0fd1a8cfc5692059551e159e44a",
+      "parts": {
+        "point": "In liver, fructokinase produces fructose 1-phosphate and aldolase B cleaves it to dihydroxyacetone phosphate and glyceraldehyde. This route supplies triose carbon below phosphofructokinase-1.",
+        "right": "Blocking phosphofructokinase-1 interrupts glucose entry from fructose 6-phosphate to fructose 1,6-bisphosphate. The fructose 1-phosphate pathway still provides triose carbon that can contribute to glycerol 3-phosphate and the triglyceride backbone.",
+        "wrong": {
+          "B": "Fructose 6-phosphate is the substrate of the inhibited phosphofructokinase-1 reaction. Entry here would leave triose production sensitive to that block.",
+          "C": "Glucose 1-phosphate can enter glycolysis through glucose 6-phosphate, upstream of the inhibited step. It does not provide the hepatic fructolysis bypass.",
+          "D": "Ribose 5-phosphate is a pentose phosphate pathway intermediate. Hepatic fructokinase and aldolase B provide the direct route from dietary fructose to triose products.",
+          "E": "UDP-glucose is activated for glycogen synthesis and other glycosyl-transfer reactions. It is not the intermediate cleaved to provide triose phosphate in hepatic fructolysis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In liver, fructokinase produces fructose 1-phosphate and aldolase B cleaves it to dihydroxyacetone phosphate and glyceraldehyde. This route supplies triose carbon below phosphofructokinase-1.",
+          "page": 78,
+          "note": "Human fructose pathway: https://www.ncbi.nlm.nih.gov/books/NBK576428/."
+        },
+        {
+          "part": "right",
+          "statement": "Blocking phosphofructokinase-1 interrupts glucose entry from fructose 6-phosphate to fructose 1,6-bisphosphate. The fructose 1-phosphate pathway still provides triose carbon that can contribute to glycerol 3-phosphate and the triglyceride backbone.",
+          "page": 78,
+          "note": "Human fructose pathway: https://www.ncbi.nlm.nih.gov/books/NBK576428/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fructose 6-phosphate is the substrate of the inhibited phosphofructokinase-1 reaction. Entry here would leave triose production sensitive to that block.",
+          "page": 74,
+          "note": "Human fructose pathway: https://www.ncbi.nlm.nih.gov/books/NBK576428/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Glucose 1-phosphate can enter glycolysis through glucose 6-phosphate, upstream of the inhibited step. It does not provide the hepatic fructolysis bypass.",
+          "page": 72,
+          "note": "Human fructose pathway: https://www.ncbi.nlm.nih.gov/books/NBK576428/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ribose 5-phosphate is a pentose phosphate pathway intermediate. Hepatic fructokinase and aldolase B provide the direct route from dietary fructose to triose products.",
+          "page": 77,
+          "note": "Human fructose pathway: https://www.ncbi.nlm.nih.gov/books/NBK576428/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "UDP-glucose is activated for glycogen synthesis and other glycosyl-transfer reactions. It is not the intermediate cleaved to provide triose phosphate in hepatic fructolysis.",
+          "page": 84,
+          "note": "Human fructose pathway: https://www.ncbi.nlm.nih.gov/books/NBK576428/."
+        }
+      ]
+    },
+    {
+      "id": "q1582",
+      "questionHash": "1f5a9b0e7db76d8fd738f24740b4a8bf3c952f5e1d21dcf55899d36978da48d8",
+      "parts": {
+        "point": "Briefly closing a large arteriovenous fistula removes a low-resistance parallel circuit and can raise arterial pressure. Increased arterial baroreceptor stretch slows the sinus rate through increased vagal and reduced sympathetic drive.",
+        "right": "The graph shows pressure rising when shunt flow stops and heart rate falling shortly afterward. Removing the shunt increases effective systemic vascular resistance, and the pressure response increases cardiac vagal output.",
+        "wrong": {
+          "A": "Closing the low-resistance shunt removes a parallel pathway and raises systemic resistance. Reduced vagal output would tend to accelerate the sinus rate.",
+          "B": "Vagal activation fits the slower heart rate, but a decline in systemic resistance is inconsistent with removing a low-resistance parallel pathway.",
+          "C": "Resistance rises, but reducing cardiac vagal output would tend to raise heart rate. Arterial baroreceptor activation instead promotes slowing."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Briefly closing a large arteriovenous fistula removes a low-resistance parallel circuit and can raise arterial pressure. Increased arterial baroreceptor stretch slows the sinus rate through increased vagal and reduced sympathetic drive.",
+          "page": 298,
+          "note": "Human study of systemic and reflex responses to fistula compression: https://pubmed.ncbi.nlm.nih.gov/15034165/."
+        },
+        {
+          "part": "right",
+          "statement": "The graph shows pressure rising when shunt flow stops and heart rate falling shortly afterward. Removing the shunt increases effective systemic vascular resistance, and the pressure response increases cardiac vagal output.",
+          "page": null,
+          "note": "Human study of systemic and reflex responses to fistula compression: https://pubmed.ncbi.nlm.nih.gov/15034165/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Closing the low-resistance shunt removes a parallel pathway and raises systemic resistance. Reduced vagal output would tend to accelerate the sinus rate.",
+          "page": null,
+          "note": "Human study of systemic and reflex responses to fistula compression: https://pubmed.ncbi.nlm.nih.gov/15034165/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Vagal activation fits the slower heart rate, but a decline in systemic resistance is inconsistent with removing a low-resistance parallel pathway.",
+          "page": null,
+          "note": "Human study of systemic and reflex responses to fistula compression: https://pubmed.ncbi.nlm.nih.gov/15034165/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Resistance rises, but reducing cardiac vagal output would tend to raise heart rate. Arterial baroreceptor activation instead promotes slowing.",
+          "page": null,
+          "note": "Human study of systemic and reflex responses to fistula compression: https://pubmed.ncbi.nlm.nih.gov/15034165/."
+        }
+      ]
+    },
+    {
+      "id": "q1583",
+      "questionHash": "40cf0ef7c79c457dc0848b5960b6455b873b18a1248fba4a4f41485bad71c410",
+      "parts": {
+        "point": "During gastric acid and chloride loss, bicarbonaturia can obligate urinary excretion of sodium or potassium for electroneutrality. Urine chloride may stay low despite a urine sodium concentration that appears incompatible with volume depletion.",
+        "right": "The patient is alkalemic after vomiting, with hypochloremia, orthostatic signs and a urine chloride of 6 mEq/L. Sodium accompanying urinary bicarbonate explains the relatively high urine sodium without evidence of renal chloride wasting.",
+        "wrong": {
+          "A": "Aldosterone deficiency tends toward hyperkalemia and metabolic acidosis. It does not explain gastric acid loss with alkalemia and very low urine chloride.",
+          "C": "Ongoing loop diuresis generally increases urinary chloride along with sodium. No diuretic has been given, and urine chloride is very low.",
+          "D": "Primary mineralocorticoid excess usually causes hypertension and chloride-resistant alkalosis with higher urinary chloride. The history and orthostatic signs instead indicate gastric losses.",
+          "E": "Sodium chloride loss would carry chloride as well as sodium. The marked sodium–chloride discrepancy points to an alternative urinary anion."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "During gastric acid and chloride loss, bicarbonaturia can obligate urinary excretion of sodium or potassium for electroneutrality. Urine chloride may stay low despite a urine sodium concentration that appears incompatible with volume depletion.",
+          "page": null,
+          "note": "Diagnostic use of urine sodium and chloride during bicarbonaturia after vomiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6390907/."
+        },
+        {
+          "part": "right",
+          "statement": "The patient is alkalemic after vomiting, with hypochloremia, orthostatic signs and a urine chloride of 6 mEq/L. Sodium accompanying urinary bicarbonate explains the relatively high urine sodium without evidence of renal chloride wasting.",
+          "page": null,
+          "note": "Diagnostic use of urine sodium and chloride during bicarbonaturia after vomiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6390907/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aldosterone deficiency tends toward hyperkalemia and metabolic acidosis. It does not explain gastric acid loss with alkalemia and very low urine chloride.",
+          "page": null,
+          "note": "Diagnostic use of urine sodium and chloride during bicarbonaturia after vomiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6390907/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Ongoing loop diuresis generally increases urinary chloride along with sodium. No diuretic has been given, and urine chloride is very low.",
+          "page": null,
+          "note": "Diagnostic use of urine sodium and chloride during bicarbonaturia after vomiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6390907/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Primary mineralocorticoid excess usually causes hypertension and chloride-resistant alkalosis with higher urinary chloride. The history and orthostatic signs instead indicate gastric losses.",
+          "page": null,
+          "note": "Diagnostic use of urine sodium and chloride during bicarbonaturia after vomiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6390907/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sodium chloride loss would carry chloride as well as sodium. The marked sodium–chloride discrepancy points to an alternative urinary anion.",
+          "page": null,
+          "note": "Diagnostic use of urine sodium and chloride during bicarbonaturia after vomiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6390907/."
+        }
+      ]
+    },
+    {
+      "id": "q1584",
+      "questionHash": "d98dd5f03ce1083b076a80ec670a26bee4a262eda4f4d64dab875b19346a9c5f",
+      "parts": {
+        "point": "High flow through a fixed central narrowing can produce substantial inertial and turbulent losses. These losses increase with gas density and often vary approximately with the square of flow, unlike the linear flow dependence of fully developed laminar viscous losses.",
+        "right": "Doubling flow nearly quadruples the pressure drop, and lowering density reduces the pressure cost at matched flow and viscosity. Together these findings point to density-sensitive inertial losses through the stenosis.",
+        "wrong": {
+          "B": "This is a rigid model, so elastic wall recoil does not change. The pressure difference follows gas properties at a fixed geometry.",
+          "C": "The measured outcome is a pressure drop during bulk flow through a conducting airway. No alveolar gas-exchange membrane is present.",
+          "D": "Fully developed laminar flow through a fixed tube has a pressure drop proportional to viscosity and flow. The near-quadratic flow dependence and density effect favor an inertial contribution."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "High flow through a fixed central narrowing can produce substantial inertial and turbulent losses. These losses increase with gas density and often vary approximately with the square of flow, unlike the linear flow dependence of fully developed laminar viscous losses.",
+          "page": null,
+          "note": "Primary study in pediatric airway replicas: https://pubmed.ncbi.nlm.nih.gov/30522876/. Subglottic stenosis flow model: https://pubmed.ncbi.nlm.nih.gov/19029854/."
+        },
+        {
+          "part": "right",
+          "statement": "Doubling flow nearly quadruples the pressure drop, and lowering density reduces the pressure cost at matched flow and viscosity. Together these findings point to density-sensitive inertial losses through the stenosis.",
+          "page": null,
+          "note": "Primary study in pediatric airway replicas: https://pubmed.ncbi.nlm.nih.gov/30522876/. Subglottic stenosis flow model: https://pubmed.ncbi.nlm.nih.gov/19029854/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is a rigid model, so elastic wall recoil does not change. The pressure difference follows gas properties at a fixed geometry.",
+          "page": null,
+          "note": "Primary study in pediatric airway replicas: https://pubmed.ncbi.nlm.nih.gov/30522876/. Subglottic stenosis flow model: https://pubmed.ncbi.nlm.nih.gov/19029854/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The measured outcome is a pressure drop during bulk flow through a conducting airway. No alveolar gas-exchange membrane is present.",
+          "page": null,
+          "note": "Primary study in pediatric airway replicas: https://pubmed.ncbi.nlm.nih.gov/30522876/. Subglottic stenosis flow model: https://pubmed.ncbi.nlm.nih.gov/19029854/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Fully developed laminar flow through a fixed tube has a pressure drop proportional to viscosity and flow. The near-quadratic flow dependence and density effect favor an inertial contribution.",
+          "page": null,
+          "note": "Primary study in pediatric airway replicas: https://pubmed.ncbi.nlm.nih.gov/30522876/. Subglottic stenosis flow model: https://pubmed.ncbi.nlm.nih.gov/19029854/."
+        }
+      ]
+    },
+    {
+      "id": "q1585",
+      "questionHash": "902b86f5fbabde688aef90e0ee1c5d99265a4df81a3329b2f0b90c8d1433dde8",
+      "parts": {
+        "point": "Clear cell renal cell carcinoma typically contains cells rich in lipid and glycogen, with a delicate vascular network. Routine solvent processing extracts neutral lipid; a fat stain on a frozen section can demonstrate it.",
+        "right": "The tumor cells have pale vacuolated cytoplasm and are separated by fine capillaries containing erythrocytes. In the appropriate renal location, these findings favor clear cell carcinoma with demonstrable cytoplasmic lipid.",
+        "wrong": {
+          "B": "The morphology fits, but Oil Red O detects neutral lipids, not nuclear glycogen.",
+          "C": "Oncocytomas classically have intensely eosinophilic granular cytoplasm packed with mitochondria rather than clear lipid-rich cells.",
+          "D": "Both elements are unsuitable. The cell morphology is unlike oncocytoma and Oil Red O is not an enzyme-activity stain.",
+          "E": "A cortical origin and nests of clear cells differ from a typical urothelial neoplasm of the renal pelvis. Oil Red O does not stain acidic mucin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Clear cell renal cell carcinoma typically contains cells rich in lipid and glycogen, with a delicate vascular network. Routine solvent processing extracts neutral lipid; a fat stain on a frozen section can demonstrate it.",
+          "page": 623,
+          "note": "Original clear cell renal cell carcinoma image with licensed source record renal-lesion. Guide: clear-cell morphology, lipid and glycogen. Oil Red O in frozen sections: https://pmc.ncbi.nlm.nih.gov/articles/PMC11290988/. Los Angeles County Department of Pathology procedure SS 013 specifically uses Oil Red O for neutral lipid on frozen sections: https://secure4.compliancebridge.com/lacdhs/DHSpublic/index.php?descriptor=header1&doc=11906__SS_013_-_OIL_RED_O_STAINING_PROCEDURE.pdf&fuseaction=header.download&policyID=6015."
+        },
+        {
+          "part": "right",
+          "statement": "The tumor cells have pale vacuolated cytoplasm and are separated by fine capillaries containing erythrocytes. In the appropriate renal location, these findings favor clear cell carcinoma with demonstrable cytoplasmic lipid.",
+          "page": 623,
+          "note": "Original clear cell renal cell carcinoma image with licensed source record renal-lesion. Guide: clear-cell morphology, lipid and glycogen. Oil Red O in frozen sections: https://pmc.ncbi.nlm.nih.gov/articles/PMC11290988/. Los Angeles County Department of Pathology procedure SS 013 specifically uses Oil Red O for neutral lipid on frozen sections: https://secure4.compliancebridge.com/lacdhs/DHSpublic/index.php?descriptor=header1&doc=11906__SS_013_-_OIL_RED_O_STAINING_PROCEDURE.pdf&fuseaction=header.download&policyID=6015."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The morphology fits, but Oil Red O detects neutral lipids, not nuclear glycogen.",
+          "page": 623,
+          "note": "Original clear cell renal cell carcinoma image with licensed source record renal-lesion. Guide: clear-cell morphology, lipid and glycogen. Oil Red O in frozen sections: https://pmc.ncbi.nlm.nih.gov/articles/PMC11290988/. Los Angeles County Department of Pathology procedure SS 013 specifically uses Oil Red O for neutral lipid on frozen sections: https://secure4.compliancebridge.com/lacdhs/DHSpublic/index.php?descriptor=header1&doc=11906__SS_013_-_OIL_RED_O_STAINING_PROCEDURE.pdf&fuseaction=header.download&policyID=6015."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Oncocytomas classically have intensely eosinophilic granular cytoplasm packed with mitochondria rather than clear lipid-rich cells.",
+          "page": 624
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Both elements are unsuitable. The cell morphology is unlike oncocytoma and Oil Red O is not an enzyme-activity stain.",
+          "page": 624,
+          "note": "Original clear cell renal cell carcinoma image with licensed source record renal-lesion. Guide: clear-cell morphology, lipid and glycogen. Oil Red O in frozen sections: https://pmc.ncbi.nlm.nih.gov/articles/PMC11290988/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A cortical origin and nests of clear cells differ from a typical urothelial neoplasm of the renal pelvis. Oil Red O does not stain acidic mucin.",
+          "page": 624
+        }
+      ]
+    },
+    {
+      "id": "q1586",
+      "questionHash": "ed85e297aa8058b4f44e2df8faa73d17c58310d4b9932c8da32c56dacc15e0b4",
+      "parts": {
+        "point": "When an airway closes, gas continues to leave the distal air space through perfusing blood. A poorly absorbed gas such as nitrogen helps maintain volume; an oxygen-rich space can empty more rapidly and collapse.",
+        "right": "Oxygen uptake continues while no fresh inspired gas can replace it. Rapid net loss of gas from that region accounts for the volume change without a rise in external pressure.",
+        "wrong": {
+          "B": "The external pressure is held constant. Compression by pleural pressure would not depend on this difference in gas composition.",
+          "C": "Continued perfusion is specified. Removing perfusion would reduce the uptake of trapped oxygen.",
+          "D": "Oxygen is extracted from the trapped gas and transported by blood. Reduced uptake would tend to preserve rather than accelerate volume loss."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When an airway closes, gas continues to leave the distal air space through perfusing blood. A poorly absorbed gas such as nitrogen helps maintain volume; an oxygen-rich space can empty more rapidly and collapse.",
+          "page": 699,
+          "note": "Gas composition and perioperative atelectasis in patients: https://pubmed.ncbi.nlm.nih.gov/7760608/. Closed-unit reasoning also uses stipulated imaging conditions."
+        },
+        {
+          "part": "right",
+          "statement": "Oxygen uptake continues while no fresh inspired gas can replace it. Rapid net loss of gas from that region accounts for the volume change without a rise in external pressure.",
+          "page": 699,
+          "note": "Gas composition and perioperative atelectasis in patients: https://pubmed.ncbi.nlm.nih.gov/7760608/. Closed-unit reasoning also uses stipulated imaging conditions."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The external pressure is held constant. Compression by pleural pressure would not depend on this difference in gas composition.",
+          "page": 699,
+          "note": "Gas composition and perioperative atelectasis in patients: https://pubmed.ncbi.nlm.nih.gov/7760608/. Closed-unit reasoning also uses stipulated imaging conditions."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Continued perfusion is specified. Removing perfusion would reduce the uptake of trapped oxygen.",
+          "page": 699,
+          "note": "Gas composition and perioperative atelectasis in patients: https://pubmed.ncbi.nlm.nih.gov/7760608/. Closed-unit reasoning also uses stipulated imaging conditions."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Oxygen is extracted from the trapped gas and transported by blood. Reduced uptake would tend to preserve rather than accelerate volume loss.",
+          "page": 699,
+          "note": "Gas composition and perioperative atelectasis in patients: https://pubmed.ncbi.nlm.nih.gov/7760608/. Closed-unit reasoning also uses stipulated imaging conditions."
+        }
+      ]
+    },
+    {
+      "id": "q1587",
+      "questionHash": "8f9000d4545473ea3c0664bc6fc7db259e517f1fa7341ae7a58983dc3b8f97ee",
+      "parts": {
+        "point": "Beta-intercalated cells secrete bicarbonate across their apical surface via pendrin, a chloride/bicarbonate exchanger. This exchange couples luminal chloride uptake to bicarbonate secretion.",
+        "right": "Removing luminal chloride deprives the apical exchanger of its inward-moving substrate. The prompt recovery when chloride returns localizes the exchange to the luminal surface.",
+        "wrong": {
+          "B": "This orientation would reabsorb filtered bicarbonate rather than secrete it.",
+          "C": "Hydrogen secretion acidifies tubular fluid. It does not explain chloride-dependent secretion of bicarbonate.",
+          "D": "This is the bicarbonate-return pathway characteristic of acid-secreting alpha-intercalated cells; its destination is blood rather than the lumen.",
+          "E": "The manipulated solution is luminal. This proposed basolateral exchange cannot directly couple luminal chloride uptake to bicarbonate export."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Beta-intercalated cells secrete bicarbonate across their apical surface via pendrin, a chloride/bicarbonate exchanger. This exchange couples luminal chloride uptake to bicarbonate secretion.",
+          "page": 603,
+          "note": "Polarized transport in collecting duct, supported by measurements of pendrin-mediated bicarbonate secretion: https://pubmed.ncbi.nlm.nih.gov/33963548/."
+        },
+        {
+          "part": "right",
+          "statement": "Removing luminal chloride deprives the apical exchanger of its inward-moving substrate. The prompt recovery when chloride returns localizes the exchange to the luminal surface.",
+          "page": 603,
+          "note": "Polarized transport in collecting duct, supported by measurements of pendrin-mediated bicarbonate secretion: https://pubmed.ncbi.nlm.nih.gov/33963548/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This orientation would reabsorb filtered bicarbonate rather than secrete it.",
+          "page": 603,
+          "note": "Polarized transport in collecting duct, supported by measurements of pendrin-mediated bicarbonate secretion: https://pubmed.ncbi.nlm.nih.gov/33963548/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hydrogen secretion acidifies tubular fluid. It does not explain chloride-dependent secretion of bicarbonate.",
+          "page": 603,
+          "note": "Polarized transport in collecting duct, supported by measurements of pendrin-mediated bicarbonate secretion: https://pubmed.ncbi.nlm.nih.gov/33963548/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This is the bicarbonate-return pathway characteristic of acid-secreting alpha-intercalated cells; its destination is blood rather than the lumen.",
+          "page": 603
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The manipulated solution is luminal. This proposed basolateral exchange cannot directly couple luminal chloride uptake to bicarbonate export.",
+          "page": 603,
+          "note": "Polarized transport in collecting duct, supported by measurements of pendrin-mediated bicarbonate secretion: https://pubmed.ncbi.nlm.nih.gov/33963548/."
+        }
+      ]
+    },
+    {
+      "id": "q1588",
+      "questionHash": "19a9f9e19d40bd314604ffb7572f23f2fcaab2070da22a694fde02b6e6584309",
+      "parts": {
+        "point": "Cystoisospora belli produces large ellipsoidal oocysts. In severe cellular immunodeficiency it can cause prolonged watery diarrhea, and peripheral eosinophilia may accompany infection.",
+        "right": "The elongated oocysts are too large for Cryptosporidium or Cyclospora. Their appearance, the chronic watery diarrhea, and the immunodeficiency favor Cystoisospora.",
+        "wrong": {
+          "A": "Cryptosporidium can cause a similar watery illness in AIDS, but its round oocysts are typically about 4–6 micrometers.",
+          "B": "Cyclospora oocysts are generally spherical and about 8–10 micrometers. They are much smaller and rounder than those described.",
+          "D": "Invasive amebiasis more often causes inflammatory or bloody diarrhea. Its cysts and trophozoites do not have the described large acid-fast ellipsoidal form.",
+          "E": "Giardia can cause chronic diarrhea and malabsorption, but it forms cysts with recognizable nuclei rather than large acid-fast oocysts."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cystoisospora belli produces large ellipsoidal oocysts. In severe cellular immunodeficiency it can cause prolonged watery diarrhea, and peripheral eosinophilia may accompany infection.",
+          "page": null,
+          "note": "CDC DPDx morphology and clinical manifestations: https://www.cdc.gov/dpdx/cystoisosporiasis/index.html. Comparative coccidian dimensions: https://www.cdc.gov/dpdx/diagnosticprocedures/stool/morphcomp.html."
+        },
+        {
+          "part": "right",
+          "statement": "The elongated oocysts are too large for Cryptosporidium or Cyclospora. Their appearance, the chronic watery diarrhea, and the immunodeficiency favor Cystoisospora.",
+          "page": null,
+          "note": "CDC DPDx morphology and clinical manifestations: https://www.cdc.gov/dpdx/cystoisosporiasis/index.html. Comparative coccidian dimensions: https://www.cdc.gov/dpdx/diagnosticprocedures/stool/morphcomp.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cryptosporidium can cause a similar watery illness in AIDS, but its round oocysts are typically about 4–6 micrometers.",
+          "page": 152,
+          "note": "CDC DPDx morphology and clinical manifestations: https://www.cdc.gov/dpdx/cystoisosporiasis/index.html. Comparative coccidian dimensions: https://www.cdc.gov/dpdx/diagnosticprocedures/stool/morphcomp.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cyclospora oocysts are generally spherical and about 8–10 micrometers. They are much smaller and rounder than those described.",
+          "page": null,
+          "note": "CDC DPDx morphology and clinical manifestations: https://www.cdc.gov/dpdx/cystoisosporiasis/index.html. Comparative coccidian dimensions: https://www.cdc.gov/dpdx/diagnosticprocedures/stool/morphcomp.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Invasive amebiasis more often causes inflammatory or bloody diarrhea. Its cysts and trophozoites do not have the described large acid-fast ellipsoidal form.",
+          "page": 152
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Giardia can cause chronic diarrhea and malabsorption, but it forms cysts with recognizable nuclei rather than large acid-fast oocysts.",
+          "page": 152
+        }
+      ]
+    },
+    {
+      "id": "q1589",
+      "questionHash": "3e78907e2346d4e257b1331b2eeaa7ff5dbf76b02adc5755c580f4c3e19a4fa5",
+      "parts": {
+        "point": "Bacterial beta-galactosidase in yogurt can contribute to lactose hydrolysis during digestion. This reduces the amount of lactose available for colonic fermentation even when a person’s brush-border lactase is low.",
+        "right": "The amount of lactose swallowed and the host enzyme activity are matched. More effective intraluminal hydrolysis from the active culture explains less breath hydrogen and less cramping.",
+        "wrong": {
+          "A": "Glucose transport occurs after lactose cleavage. Increasing those transporters would not supply the missing hydrolysis.",
+          "B": "Both portions are adjusted to the same lactose mass after preparation.",
+          "D": "Measured host lactase does not change between the study periods.",
+          "E": "Impaired glucose uptake is not demonstrated; the comparison directly removes food-borne enzyme activity."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bacterial beta-galactosidase in yogurt can contribute to lactose hydrolysis during digestion. This reduces the amount of lactose available for colonic fermentation even when a person’s brush-border lactase is low.",
+          "page": 79,
+          "note": "Guide for brush-border disaccharide hydrolysis. Human comparison of lactose in yogurt and other products: https://www.nejm.org/doi/full/10.1056/NEJM198401053100101."
+        },
+        {
+          "part": "right",
+          "statement": "The amount of lactose swallowed and the host enzyme activity are matched. More effective intraluminal hydrolysis from the active culture explains less breath hydrogen and less cramping.",
+          "page": 79,
+          "note": "Guide for brush-border disaccharide hydrolysis. Human comparison of lactose in yogurt and other products: https://www.nejm.org/doi/full/10.1056/NEJM198401053100101."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Glucose transport occurs after lactose cleavage. Increasing those transporters would not supply the missing hydrolysis.",
+          "page": 79,
+          "note": "Guide for brush-border disaccharide hydrolysis. Human comparison of lactose in yogurt and other products: https://www.nejm.org/doi/full/10.1056/NEJM198401053100101."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Both portions are adjusted to the same lactose mass after preparation.",
+          "page": 79,
+          "note": "Guide for brush-border disaccharide hydrolysis. Human comparison of lactose in yogurt and other products: https://www.nejm.org/doi/full/10.1056/NEJM198401053100101."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Measured host lactase does not change between the study periods.",
+          "page": 79,
+          "note": "Guide for brush-border disaccharide hydrolysis. Human comparison of lactose in yogurt and other products: https://www.nejm.org/doi/full/10.1056/NEJM198401053100101."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Impaired glucose uptake is not demonstrated; the comparison directly removes food-borne enzyme activity.",
+          "page": 79,
+          "note": "Guide for brush-border disaccharide hydrolysis. Human comparison of lactose in yogurt and other products: https://www.nejm.org/doi/full/10.1056/NEJM198401053100101."
+        }
+      ]
+    },
+    {
+      "id": "q1590",
+      "questionHash": "4cb7f536ab26edbf1bf98a4961556d3768e5bc647a76a9199234b55e411d5c31",
+      "parts": {
+        "point": "The epiploic foramen connects the greater and lesser peritoneal sacs. Its anterior boundary is the hepatoduodenal ligament containing the portal triad; its posterior boundary is the inferior vena cava.",
+        "right": "The finger follows the route behind the portal triad. Directly posterior to the tip is the large retroperitoneal systemic vein marked D, not the portal vein in the ligament anterior to it.",
+        "wrong": {
+          "A": "The hepatic artery lies within the anterior ligament and is shown as the small arterial profile next to the bile duct.",
+          "B": "The vessel marked B lies within the portal triad. The systemic vein behind the arrow has a separate profile.",
+          "C": "B is the large vein in the ligament anterior to the opening. It does not form the posterior boundary.",
+          "D": "The aorta is posterior and to the patient’s left, away from the arrowhead shown in the opening."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The epiploic foramen connects the greater and lesser peritoneal sacs. Its anterior boundary is the hepatoduodenal ligament containing the portal triad; its posterior boundary is the inferior vena cava.",
+          "page": 368,
+          "note": "Epiploic foramen and its four boundaries: https://www.ncbi.nlm.nih.gov/books/NBK482186/."
+        },
+        {
+          "part": "right",
+          "statement": "The finger follows the route behind the portal triad. Directly posterior to the tip is the large retroperitoneal systemic vein marked D, not the portal vein in the ligament anterior to it.",
+          "page": 368,
+          "note": "Epiploic foramen and its four boundaries: https://www.ncbi.nlm.nih.gov/books/NBK482186/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The hepatic artery lies within the anterior ligament and is shown as the small arterial profile next to the bile duct.",
+          "page": 368,
+          "note": "Epiploic foramen and its four boundaries: https://www.ncbi.nlm.nih.gov/books/NBK482186/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The vessel marked B lies within the portal triad. The systemic vein behind the arrow has a separate profile.",
+          "page": 368,
+          "note": "Epiploic foramen and its four boundaries: https://www.ncbi.nlm.nih.gov/books/NBK482186/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "B is the large vein in the ligament anterior to the opening. It does not form the posterior boundary.",
+          "page": 368,
+          "note": "Epiploic foramen and its four boundaries: https://www.ncbi.nlm.nih.gov/books/NBK482186/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The aorta is posterior and to the patient’s left, away from the arrowhead shown in the opening.",
+          "page": 368,
+          "note": "Epiploic foramen and its four boundaries: https://www.ncbi.nlm.nih.gov/books/NBK482186/."
+        }
+      ]
+    },
+    {
+      "id": "q1591",
+      "questionHash": "65d39007c75bd96049871d022d7537b5d1acd6d76924ce8474a48034b07f9660",
+      "parts": {
+        "point": "Excess iodide temporarily inhibits organification in a healthy thyroid. Escape is associated with reduced sodium/iodide symporter expression, which lowers intrathyroidal iodide below the inhibitory concentration.",
+        "right": "Extracellular iodide remains high while the intracellular pool shrinks. Reducing iodide uptake at the basolateral membrane explains how hormone synthesis resumes with intact peroxidase.",
+        "wrong": {
+          "B": "This would slow hormone release from stored thyroglobulin rather than explain renewed organification.",
+          "C": "Peroxidase activity is preserved. Lowering its activity would impede synthesis rather than restore organification.",
+          "D": "More inward transport would sustain the high intracellular iodide concentration rather than reduce it.",
+          "E": "This peripheral reaction does not explain the change in intracellular free iodide or organification within the isolated follicles."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Excess iodide temporarily inhibits organification in a healthy thyroid. Escape is associated with reduced sodium/iodide symporter expression, which lowers intrathyroidal iodide below the inhibitory concentration.",
+          "page": 360,
+          "note": "Acute iodine suppression and escape. Experimental evidence that thyroid sodium/iodide symporter abundance decreases during escape: https://pubmed.ncbi.nlm.nih.gov/10433193/."
+        },
+        {
+          "part": "right",
+          "statement": "Extracellular iodide remains high while the intracellular pool shrinks. Reducing iodide uptake at the basolateral membrane explains how hormone synthesis resumes with intact peroxidase.",
+          "page": 360,
+          "note": "Acute iodine suppression and escape. Experimental evidence that thyroid sodium/iodide symporter abundance decreases during escape: https://pubmed.ncbi.nlm.nih.gov/10433193/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This would slow hormone release from stored thyroglobulin rather than explain renewed organification.",
+          "page": 335
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Peroxidase activity is preserved. Lowering its activity would impede synthesis rather than restore organification.",
+          "page": 335
+        },
+        {
+          "part": "wrong.D",
+          "statement": "More inward transport would sustain the high intracellular iodide concentration rather than reduce it.",
+          "page": 360,
+          "note": "Acute iodine suppression and escape. Experimental evidence that thyroid sodium/iodide symporter abundance decreases during escape: https://pubmed.ncbi.nlm.nih.gov/10433193/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This peripheral reaction does not explain the change in intracellular free iodide or organification within the isolated follicles.",
+          "page": 335
+        }
+      ]
+    },
+    {
+      "id": "q1592",
+      "questionHash": "6318d8c6d45798676fd91af8600115e1c6028ba57ed4d8379ff95c1b0fa1ea19",
+      "parts": {
+        "point": "Placental system A transporters use the inward sodium gradient to concentrate certain small neutral amino acids at the maternal-facing syncytiotrophoblast membrane. The sodium gradient stores energy established by the sodium-potassium ATPase in the intact cell.",
+        "right": "The amino acid accumulates above its external concentration only when an inward sodium gradient is supplied. Its uptake is therefore secondary active transport, consistent with sodium and amino acid entering together.",
+        "wrong": {
+          "A": "The vesicles contain no ATP during the uptake measurement. The pre-existing ion gradient can nevertheless supply energy.",
+          "B": "Passive diffusion cannot build up free substrate above its external concentration in this experiment.",
+          "C": "This orientation drives amino acid outward, opposite to the measured uptake.",
+          "D": "A carrier can speed downhill movement but cannot by that mechanism produce the observed uphill accumulation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Placental system A transporters use the inward sodium gradient to concentrate certain small neutral amino acids at the maternal-facing syncytiotrophoblast membrane. The sodium gradient stores energy established by the sodium-potassium ATPase in the intact cell.",
+          "page": 634,
+          "note": "Placental nutrient exchange. Direct human placental studies of maternal-facing neutral amino acid uptake linked to sodium: https://pubmed.ncbi.nlm.nih.gov/3377068/ and https://pubmed.ncbi.nlm.nih.gov/1661419/. Experimental observations are given."
+        },
+        {
+          "part": "right",
+          "statement": "The amino acid accumulates above its external concentration only when an inward sodium gradient is supplied. Its uptake is therefore secondary active transport, consistent with sodium and amino acid entering together.",
+          "page": 634,
+          "note": "Placental nutrient exchange. Direct human placental studies of maternal-facing neutral amino acid uptake linked to sodium: https://pubmed.ncbi.nlm.nih.gov/3377068/ and https://pubmed.ncbi.nlm.nih.gov/1661419/. Experimental observations are given."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The vesicles contain no ATP during the uptake measurement. The pre-existing ion gradient can nevertheless supply energy.",
+          "page": null,
+          "note": "Placental nutrient exchange. Direct human placental studies of maternal-facing neutral amino acid uptake linked to sodium: https://pubmed.ncbi.nlm.nih.gov/3377068/ and https://pubmed.ncbi.nlm.nih.gov/1661419/. Experimental observations are given. The carrier and gradient alternatives use transport principles applied to the controlled vesicle measurement: https://www.ncbi.nlm.nih.gov/books/NBK26815/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Passive diffusion cannot build up free substrate above its external concentration in this experiment.",
+          "page": null,
+          "note": "Placental nutrient exchange. Direct human placental studies of maternal-facing neutral amino acid uptake linked to sodium: https://pubmed.ncbi.nlm.nih.gov/3377068/ and https://pubmed.ncbi.nlm.nih.gov/1661419/. Experimental observations are given. The carrier and gradient alternatives use transport principles applied to the controlled vesicle measurement: https://www.ncbi.nlm.nih.gov/books/NBK26815/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This orientation drives amino acid outward, opposite to the measured uptake.",
+          "page": null,
+          "note": "Placental nutrient exchange. Direct human placental studies of maternal-facing neutral amino acid uptake linked to sodium: https://pubmed.ncbi.nlm.nih.gov/3377068/ and https://pubmed.ncbi.nlm.nih.gov/1661419/. Experimental observations are given. The carrier and gradient alternatives use transport principles applied to the controlled vesicle measurement: https://www.ncbi.nlm.nih.gov/books/NBK26815/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A carrier can speed downhill movement but cannot by that mechanism produce the observed uphill accumulation.",
+          "page": null,
+          "note": "Placental nutrient exchange. Direct human placental studies of maternal-facing neutral amino acid uptake linked to sodium: https://pubmed.ncbi.nlm.nih.gov/3377068/ and https://pubmed.ncbi.nlm.nih.gov/1661419/. Experimental observations are given. The carrier and gradient alternatives use transport principles applied to the controlled vesicle measurement: https://www.ncbi.nlm.nih.gov/books/NBK26815/."
+        }
+      ]
+    },
+    {
+      "id": "q1593",
+      "questionHash": "98ca97fc534c04056d59dae9204fdd2c577f39f45a5905355444e6967dab8d4f",
+      "parts": {
+        "point": "Prolonged primary hypothyroidism can provoke thyrotroph hyperplasia and diffuse pituitary enlargement. Increased hypothalamic TRH can also stimulate prolactin release; both changes may regress with thyroid hormone replacement.",
+        "right": "The very low free T4 despite a high TSH localizes the primary defect to the thyroid. Restoring feedback eases the sustained drive to thyrotrophs and lactotrophs.",
+        "wrong": {
+          "A": "Both predictions imply more stimulation after normal thyroid hormone feedback has been restored.",
+          "B": "The prolactin direction fits, but expansion is inconsistent with removal of the thyrotroph stimulus.",
+          "C": "Hyperplasia can regress. Reduced TRH stimulation should also lower prolactin.",
+          "E": "A fixed autonomous mass would be less responsive to replacement, but the diffuse enlargement and primary hypothyroid pattern support a reactive process. Rising prolactin is not expected."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Prolonged primary hypothyroidism can provoke thyrotroph hyperplasia and diffuse pituitary enlargement. Increased hypothalamic TRH can also stimulate prolactin release; both changes may regress with thyroid hormone replacement.",
+          "page": 332,
+          "note": "First Aid 2026 p. 332 describes TRH stimulation of TSH and prolactin. Pituitary hyperplasia and hyperprolactinaemia that regressed after thyroxine replacement are documented in https://pubmed.ncbi.nlm.nih.gov/9489077/."
+        },
+        {
+          "part": "right",
+          "statement": "The very low free T4 despite a high TSH localizes the primary defect to the thyroid. Restoring feedback eases the sustained drive to thyrotrophs and lactotrophs.",
+          "page": 332,
+          "note": "First Aid 2026 p. 332 describes TRH stimulation of TSH and prolactin. Pituitary hyperplasia and hyperprolactinaemia that regressed after thyroxine replacement are documented in https://pubmed.ncbi.nlm.nih.gov/9489077/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both predictions imply more stimulation after normal thyroid hormone feedback has been restored.",
+          "page": 332,
+          "note": "First Aid 2026 p. 332 describes TRH stimulation of TSH and prolactin. Pituitary hyperplasia and hyperprolactinaemia that regressed after thyroxine replacement are documented in https://pubmed.ncbi.nlm.nih.gov/9489077/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The prolactin direction fits, but expansion is inconsistent with removal of the thyrotroph stimulus.",
+          "page": 332,
+          "note": "First Aid 2026 p. 332 describes TRH stimulation of TSH and prolactin. Pituitary hyperplasia and hyperprolactinaemia that regressed after thyroxine replacement are documented in https://pubmed.ncbi.nlm.nih.gov/9489077/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hyperplasia can regress. Reduced TRH stimulation should also lower prolactin.",
+          "page": 332,
+          "note": "First Aid 2026 p. 332 describes TRH stimulation of TSH and prolactin. Pituitary hyperplasia and hyperprolactinaemia that regressed after thyroxine replacement are documented in https://pubmed.ncbi.nlm.nih.gov/9489077/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A fixed autonomous mass would be less responsive to replacement, but the diffuse enlargement and primary hypothyroid pattern support a reactive process. Rising prolactin is not expected.",
+          "page": 332,
+          "note": "First Aid 2026 p. 332 describes TRH stimulation of TSH and prolactin. Pituitary hyperplasia and hyperprolactinaemia that regressed after thyroxine replacement are documented in https://pubmed.ncbi.nlm.nih.gov/9489077/."
+        }
+      ]
+    },
+    {
+      "id": "q1594",
+      "questionHash": "5abfaef155d79d0bee7dd42c5112b05eefa8edf248edc124ae40e9688584d7ae",
+      "parts": {
+        "point": "Capacitation remodels the sperm membrane and signaling machinery after ejaculation, enabling a later acrosome reaction. It is distinct from enzyme release, fusion with the oocyte, and the oocyte response that blocks additional sperm.",
+        "right": "The sperm have become competent to respond but retain their acrosomes. The loss of surface cholesterol and improved responsiveness fit capacitation.",
+        "wrong": {
+          "A": "The acrosomal contents remain enclosed. The observed change prepares the cells for this later reaction.",
+          "C": "These granules are released by an activated oocyte. No oocyte is present.",
+          "D": "The sperm have not contacted an oocyte, so membrane fusion has not occurred.",
+          "E": "Mature ejaculated sperm have completed the divisions that produce a haploid genome.",
+          "F": "Spermiation releases differentiated sperm from Sertoli cells into seminiferous tubules, before epididymal transit and ejaculation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Capacitation remodels the sperm membrane and signaling machinery after ejaculation, enabling a later acrosome reaction. It is distinct from enzyme release, fusion with the oocyte, and the oocyte response that blocks additional sperm.",
+          "page": 647,
+          "note": "Guide for male reproductive maturation; mammalian sperm capacitation and cholesterol efflux: https://pubmed.ncbi.nlm.nih.gov/10541563/."
+        },
+        {
+          "part": "right",
+          "statement": "The sperm have become competent to respond but retain their acrosomes. The loss of surface cholesterol and improved responsiveness fit capacitation.",
+          "page": 647,
+          "note": "Guide for male reproductive maturation; mammalian sperm capacitation and cholesterol efflux: https://pubmed.ncbi.nlm.nih.gov/10541563/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The acrosomal contents remain enclosed. The observed change prepares the cells for this later reaction.",
+          "page": 647,
+          "note": "Guide for male reproductive maturation; mammalian sperm capacitation and cholesterol efflux: https://pubmed.ncbi.nlm.nih.gov/10541563/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "These granules are released by an activated oocyte. No oocyte is present.",
+          "page": 630,
+          "note": "Egg-sperm fusion and the ensuing egg cortical reaction: https://www.ncbi.nlm.nih.gov/books/NBK26843/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The sperm have not contacted an oocyte, so membrane fusion has not occurred.",
+          "page": 630,
+          "note": "Egg-sperm fusion and the ensuing egg cortical reaction: https://www.ncbi.nlm.nih.gov/books/NBK26843/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Mature ejaculated sperm have completed the divisions that produce a haploid genome.",
+          "page": 647
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Spermiation releases differentiated sperm from Sertoli cells into seminiferous tubules, before epididymal transit and ejaculation.",
+          "page": 646,
+          "note": "Spermiation releases mature spermatids from Sertoli cells into the seminiferous tubule lumen: https://pubmed.ncbi.nlm.nih.gov/21866274/."
+        }
+      ]
+    },
+    {
+      "id": "q1595",
+      "questionHash": "1f4003190bf19f41d017d586163c539dd2e032950b6c6d1169614c4c91791593",
+      "parts": {
+        "point": "Copeptin is released with vasopressin and can be used to assess endogenous secretion after a defined osmotic stimulus. A low stimulated level together with a renal response to desmopressin supports central vasopressin deficiency.",
+        "right": "The monitored sodium rise supplies an osmotic stimulus. The absent expected copeptin response localizes the problem to vasopressin production or release, while the kidney responds to the exogenous analog.",
+        "wrong": {
+          "A": "An important renal resistance defect would attenuate the response to desmopressin and would not explain inadequate stimulated copeptin release.",
+          "C": "Glucose-induced osmotic diuresis requires an appropriate solute load and cannot explain the selective peptide response.",
+          "D": "Excess signaling promotes water retention and urine concentration. It is the reverse of the observed polyuria and inadequate endogenous peptide response.",
+          "E": "The test reached its prespecified hypertonic sodium target.",
+          "F": "Water intake can suppress basal secretion, but an adequate supervised hypertonic stimulus should stimulate copeptin in primary polydipsia."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Copeptin is released with vasopressin and can be used to assess endogenous secretion after a defined osmotic stimulus. A low stimulated level together with a renal response to desmopressin supports central vasopressin deficiency.",
+          "page": 333,
+          "note": "Copeptin is released with vasopressin; human hypertonic saline testing: https://www.nejm.org/doi/full/10.1056/NEJMoa1803760."
+        },
+        {
+          "part": "right",
+          "statement": "The monitored sodium rise supplies an osmotic stimulus. The absent expected copeptin response localizes the problem to vasopressin production or release, while the kidney responds to the exogenous analog.",
+          "page": 333,
+          "note": "Copeptin is released with vasopressin; human hypertonic saline testing: https://www.nejm.org/doi/full/10.1056/NEJMoa1803760."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An important renal resistance defect would attenuate the response to desmopressin and would not explain inadequate stimulated copeptin release.",
+          "page": 333,
+          "note": "Copeptin is released with vasopressin; human hypertonic saline testing: https://www.nejm.org/doi/full/10.1056/NEJMoa1803760."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Glucose-induced osmotic diuresis requires an appropriate solute load and cannot explain the selective peptide response.",
+          "page": 350
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Excess signaling promotes water retention and urine concentration. It is the reverse of the observed polyuria and inadequate endogenous peptide response.",
+          "page": 333
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The test reached its prespecified hypertonic sodium target.",
+          "page": 333,
+          "note": "Copeptin is released with vasopressin; human hypertonic saline testing: https://www.nejm.org/doi/full/10.1056/NEJMoa1803760."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Water intake can suppress basal secretion, but an adequate supervised hypertonic stimulus should stimulate copeptin in primary polydipsia.",
+          "page": 333,
+          "note": "Copeptin is released with vasopressin; human hypertonic saline testing: https://www.nejm.org/doi/full/10.1056/NEJMoa1803760."
+        }
+      ]
+    },
+    {
+      "id": "q1596",
+      "questionHash": "f6c0a206671b16aa91cbefcbef1b4f53a126ea772bfd68de462f176a21ba41de",
+      "parts": {
+        "point": "Iodothyronine deiodinases are selenoproteins. Outer-ring deiodination can convert circulating T4 to active T3, linking adequate selenium availability to peripheral activation of thyroid hormone.",
+        "right": "The label starts on T4 and appears on T3 after selenium replacement. Removing an outer-ring iodine produces that labeled product without requiring a change in new thyroidal hormone synthesis.",
+        "wrong": {
+          "A": "Coupling generates new hormone in the thyroid. It does not convert a dose of circulating labeled T4 to T3.",
+          "B": "Hydrolysis releases stored thyroid hormone but does not convert the labeled circulating T4 to labeled T3.",
+          "C": "Inner-ring deiodination produces reverse T3 rather than active T3.",
+          "E": "This early thyroidal synthetic step does not explain the conversion of preformed circulating T4."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Iodothyronine deiodinases are selenoproteins. Outer-ring deiodination can convert circulating T4 to active T3, linking adequate selenium availability to peripheral activation of thyroid hormone.",
+          "page": 335,
+          "note": "Thyroid hormone conversion. NIH selenium facts and role of iodothyronine deiodinases: https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/. Human severe selenium deficiency study: https://pubmed.ncbi.nlm.nih.gov/29662265/."
+        },
+        {
+          "part": "right",
+          "statement": "The label starts on T4 and appears on T3 after selenium replacement. Removing an outer-ring iodine produces that labeled product without requiring a change in new thyroidal hormone synthesis.",
+          "page": 335,
+          "note": "Thyroid hormone conversion. NIH selenium facts and role of iodothyronine deiodinases: https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/. Human severe selenium deficiency study: https://pubmed.ncbi.nlm.nih.gov/29662265/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Coupling generates new hormone in the thyroid. It does not convert a dose of circulating labeled T4 to T3.",
+          "page": 335
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Hydrolysis releases stored thyroid hormone but does not convert the labeled circulating T4 to labeled T3.",
+          "page": 335
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Inner-ring deiodination produces reverse T3 rather than active T3.",
+          "page": 335
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This early thyroidal synthetic step does not explain the conversion of preformed circulating T4.",
+          "page": 335
+        }
+      ]
+    },
+    {
+      "id": "q1597",
+      "questionHash": "addadb387b4f0779d5bd655384451af619ca34a81d94f3541208d502748586a4",
+      "parts": {
+        "point": "Trichinella infection can cause an early intestinal illness followed by fever, periorbital edema, myalgia, and eosinophilia as larvae invade skeletal muscle.",
+        "right": "Several diners have the same delayed muscle syndrome after eating wild game. The earlier diarrheal illness, eosinophilia, edema, and elevated muscle enzyme level fit trichinellosis.",
+        "wrong": {
+          "A": "Enteritis can precede reactive arthritis or neuropathy, but this eosinophilic myositis with orbital edema is a different syndrome.",
+          "B": "Ingesting Taenia solium eggs can produce tissue cysts. The shared game meal and acute biphasic enteritis followed by inflammatory myalgia favor Trichinella.",
+          "C": "Leptospirosis can produce fever and marked calf tenderness, but this meat-associated cluster with eosinophilia and periorbital edema is more characteristic of a helminth.",
+          "D": "Visceral larval migration can cause fever and eosinophilia, usually with hepatic or pulmonary findings. The characteristic two-stage illness after game consumption favors Trichinella."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Trichinella infection can cause an early intestinal illness followed by fever, periorbital edema, myalgia, and eosinophilia as larvae invade skeletal muscle.",
+          "page": 156,
+          "note": "CDC on intestinal onset, muscle disease, edema and eosinophilia: https://www.cdc.gov/trichinellosis/hcp/clinical-overview/."
+        },
+        {
+          "part": "right",
+          "statement": "Several diners have the same delayed muscle syndrome after eating wild game. The earlier diarrheal illness, eosinophilia, edema, and elevated muscle enzyme level fit trichinellosis.",
+          "page": 156,
+          "note": "CDC on intestinal onset, muscle disease, edema and eosinophilia: https://www.cdc.gov/trichinellosis/hcp/clinical-overview/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Enteritis can precede reactive arthritis or neuropathy, but this eosinophilic myositis with orbital edema is a different syndrome.",
+          "page": 143
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Ingesting Taenia solium eggs can produce tissue cysts. The shared game meal and acute biphasic enteritis followed by inflammatory myalgia favor Trichinella.",
+          "page": 157
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Leptospirosis can produce fever and marked calf tenderness, but this meat-associated cluster with eosinophilia and periorbital edema is more characteristic of a helminth.",
+          "page": 145
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Visceral larval migration can cause fever and eosinophilia, usually with hepatic or pulmonary findings. The characteristic two-stage illness after game consumption favors Trichinella.",
+          "page": 156
+        }
+      ]
+    },
+    {
+      "id": "q1598",
+      "questionHash": "1eae62626cc22e04fe3c45071ae96fc6dcae9ed01c29034e3f3533cf1ae97a54",
+      "parts": {
+        "point": "Locus heterogeneity means that defects in different genes can cause the same phenotype. In complementation, each cell can supply a functional product missing from the other cell.",
+        "right": "Two copies of the same null genotype fail to rescue activity. Recovery with different patient cells indicates that they retain functional copies of different required genes; combining their products restores the pathway.",
+        "wrong": {
+          "B": "Neither cell could supply a functional product from that gene under the stated null-allele conditions.",
+          "C": "Neither cell supplies a functional copy if the same gene is null in both. A dominant-negative antagonist would interfere with a normal product and does not explain restoration by mixing these cells.",
+          "D": "Penetrance concerns whether a genotype produces a phenotype. It does not supply the missing protein only when unlike cells are fused.",
+          "E": "Genetic exchange was excluded. The recovery can be explained by sharing existing normal gene products."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Locus heterogeneity means that defects in different genes can cause the same phenotype. In complementation, each cell can supply a functional product missing from the other cell.",
+          "page": 55,
+          "note": "Human demonstration of genetic complementation by cell fusion: https://pubmed.ncbi.nlm.nih.gov/4505415/. Both alleles stated to be null; same-gene intragenic complementation does not apply."
+        },
+        {
+          "part": "right",
+          "statement": "Two copies of the same null genotype fail to rescue activity. Recovery with different patient cells indicates that they retain functional copies of different required genes; combining their products restores the pathway.",
+          "page": 55,
+          "note": "Human demonstration of genetic complementation by cell fusion: https://pubmed.ncbi.nlm.nih.gov/4505415/. Both alleles stated to be null; same-gene intragenic complementation does not apply."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Neither cell could supply a functional product from that gene under the stated null-allele conditions.",
+          "page": 55,
+          "note": "Human demonstration of genetic complementation by cell fusion: https://pubmed.ncbi.nlm.nih.gov/4505415/. Both alleles stated to be null; same-gene intragenic complementation does not apply."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Neither cell supplies a functional copy if the same gene is null in both. A dominant-negative antagonist would interfere with a normal product and does not explain restoration by mixing these cells.",
+          "page": 55,
+          "note": "Human demonstration of genetic complementation by cell fusion: https://pubmed.ncbi.nlm.nih.gov/4505415/. Both alleles stated to be null; same-gene intragenic complementation does not apply. Null alleles can yield an absent or phenotypically nonfunctional product: https://www.cancer.gov/publications/dictionaries/genetics-dictionary/def/null-allele."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Penetrance concerns whether a genotype produces a phenotype. It does not supply the missing protein only when unlike cells are fused.",
+          "page": 54,
+          "note": "Human demonstration of genetic complementation by cell fusion: https://pubmed.ncbi.nlm.nih.gov/4505415/. Both alleles stated to be null; same-gene intragenic complementation does not apply."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Genetic exchange was excluded. The recovery can be explained by sharing existing normal gene products.",
+          "page": 55,
+          "note": "Human demonstration of genetic complementation by cell fusion: https://pubmed.ncbi.nlm.nih.gov/4505415/. Both alleles stated to be null; same-gene intragenic complementation does not apply."
+        }
+      ]
+    },
+    {
+      "id": "q1599",
+      "questionHash": "48e7c600faafdaf9b1d6d37b8d171539b8fd6ae1fa3ea126fb11a1f673dad7e0",
+      "parts": {
+        "point": "When exchange between plasma and an effect site is slow relative to changes in plasma concentration, the same measured plasma level can be associated with different tissue concentrations on the rising and falling limbs.",
+        "right": "Early on, the target site has not accumulated much drug. Later, plasma concentration has fallen to the same value but tissue concentrations can still be higher, explaining greater occupancy and inhibition.",
+        "wrong": {
+          "B": "Active metabolites are excluded, and the measured occupation of the receptor can be explained by parent drug distribution.",
+          "C": "The drug binds reversibly and the effect dissipates as it leaves. Irreversible binding would not require the proposed distribution time course.",
+          "D": "Reduced sensitivity predicts a smaller response at a given occupancy later. Here occupancy itself is increased and the functional response tracks it.",
+          "E": "The measurements are of unbound plasma drug, so a difference in total binding cannot explain the two responses at matched unbound levels."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When exchange between plasma and an effect site is slow relative to changes in plasma concentration, the same measured plasma level can be associated with different tissue concentrations on the rising and falling limbs.",
+          "page": null,
+          "note": "Effect-compartment interpretation in paired plasma concentration and effect measurements: https://doi.org/10.1002/cpt1979253358. Metabolites, tolerance and reversal are controlled in this vignette."
+        },
+        {
+          "part": "right",
+          "statement": "Early on, the target site has not accumulated much drug. Later, plasma concentration has fallen to the same value but tissue concentrations can still be higher, explaining greater occupancy and inhibition.",
+          "page": null,
+          "note": "Effect-compartment interpretation in paired plasma concentration and effect measurements: https://doi.org/10.1002/cpt1979253358. Metabolites, tolerance and reversal are controlled in this vignette."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Active metabolites are excluded, and the measured occupation of the receptor can be explained by parent drug distribution.",
+          "page": null,
+          "note": "Effect-compartment interpretation in paired plasma concentration and effect measurements: https://doi.org/10.1002/cpt1979253358. Metabolites, tolerance and reversal are controlled in this vignette."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The drug binds reversibly and the effect dissipates as it leaves. Irreversible binding would not require the proposed distribution time course.",
+          "page": 233,
+          "note": "Effect-compartment interpretation in paired plasma concentration and effect measurements: https://doi.org/10.1002/cpt1979253358. Metabolites, tolerance and reversal are controlled in this vignette."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Reduced sensitivity predicts a smaller response at a given occupancy later. Here occupancy itself is increased and the functional response tracks it.",
+          "page": null,
+          "note": "Effect-compartment interpretation in paired plasma concentration and effect measurements: https://doi.org/10.1002/cpt1979253358. Metabolites, tolerance and reversal are controlled in this vignette."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The measurements are of unbound plasma drug, so a difference in total binding cannot explain the two responses at matched unbound levels.",
+          "page": null,
+          "note": "Effect-compartment interpretation in paired plasma concentration and effect measurements: https://doi.org/10.1002/cpt1979253358. Metabolites, tolerance and reversal are controlled in this vignette."
+        }
+      ]
+    },
+    {
+      "id": "q1600",
+      "questionHash": "5d8d91c3c89c5d5ef818637d4ab9475f98bee4463f97fa50a5c16fbda83db30a",
+      "parts": {
+        "point": "Calibration compares predicted outcome probabilities with observed event proportions. When observed fractions are higher than the predictions, the model underestimates absolute risk in those groups.",
+        "right": "All four plotted points lie above the identity line. The group assigned 20% risk, for example, has a 30% observed event rate. This establishes underprediction in the displayed groups; an individual discrimination statistic is a separate measure.",
+        "wrong": {
+          "A": "Observed event fractions exceed the predicted probabilities, the opposite of this interpretation.",
+          "B": "Increasing observed rates with risk groups does not make the absolute predictions equal to their corresponding event frequencies.",
+          "C": "The graph presents grouped calibration, not a directly measured ROC curve or its area."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Calibration compares predicted outcome probabilities with observed event proportions. When observed fractions are higher than the predictions, the model underestimates absolute risk in those groups.",
+          "page": null,
+          "note": "External validation, distinction between calibration and discrimination: https://www.bmj.com/content/384/bmj-2023-074820. Values follow from the original diagram."
+        },
+        {
+          "part": "right",
+          "statement": "All four plotted points lie above the identity line. The group assigned 20% risk, for example, has a 30% observed event rate. This establishes underprediction in the displayed groups; an individual discrimination statistic is a separate measure.",
+          "page": null,
+          "note": "External validation, distinction between calibration and discrimination: https://www.bmj.com/content/384/bmj-2023-074820. Values follow from the original diagram."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Observed event fractions exceed the predicted probabilities, the opposite of this interpretation.",
+          "page": null,
+          "note": "External validation, distinction between calibration and discrimination: https://www.bmj.com/content/384/bmj-2023-074820. Values follow from the original diagram."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Increasing observed rates with risk groups does not make the absolute predictions equal to their corresponding event frequencies.",
+          "page": null,
+          "note": "External validation, distinction between calibration and discrimination: https://www.bmj.com/content/384/bmj-2023-074820. Values follow from the original diagram."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The graph presents grouped calibration, not a directly measured ROC curve or its area.",
+          "page": null,
+          "note": "External validation, distinction between calibration and discrimination: https://www.bmj.com/content/384/bmj-2023-074820. Values follow from the original diagram."
+        }
+      ]
+    },
+    {
+      "id": "q1601",
+      "questionHash": "b906da191e35a8ae7ce1b139863e70a021a977d24e6f26d0640a405f5edddd64",
+      "parts": {
+        "point": "The coefficient of variation is the standard deviation divided by the mean and often expressed as a percentage. For a positive ratio-scale measurement, a smaller coefficient indicates less variation relative to the mean.",
+        "right": "The coefficients are 1/10 = 10% and 3/50 = 6%. B therefore has the smaller relative scatter even though it has a larger standard deviation in mg/L.",
+        "wrong": {
+          "A": "Absolute standard deviations alone do not account for the fivefold difference in mean concentrations.",
+          "B": "The pool A coefficient is 10%, obtained by dividing 1 by 10 and multiplying by 100.",
+          "D": "The variance ratio describes absolute squared-unit scatter, not scatter relative to the respective pool means.",
+          "E": "Equal units permit comparison but do not equate the ratios of standard deviation to mean."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The coefficient of variation is the standard deviation divided by the mean and often expressed as a percentage. For a positive ratio-scale measurement, a smaller coefficient indicates less variation relative to the mean.",
+          "page": null,
+          "note": "NIST Dataplot reference manual, coefficient of variation defined as standard deviation divided by mean: https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm. The case supplies ratio-scale measurements and replicate statistics."
+        },
+        {
+          "part": "right",
+          "statement": "The coefficients are 1/10 = 10% and 3/50 = 6%. B therefore has the smaller relative scatter even though it has a larger standard deviation in mg/L.",
+          "page": null,
+          "note": "NIST Dataplot reference manual, coefficient of variation defined as standard deviation divided by mean: https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm. The case supplies ratio-scale measurements and replicate statistics."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Absolute standard deviations alone do not account for the fivefold difference in mean concentrations.",
+          "page": null,
+          "note": "NIST Dataplot reference manual, coefficient of variation defined as standard deviation divided by mean: https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm. The case supplies ratio-scale measurements and replicate statistics."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The pool A coefficient is 10%, obtained by dividing 1 by 10 and multiplying by 100.",
+          "page": null,
+          "note": "NIST Dataplot reference manual, coefficient of variation defined as standard deviation divided by mean: https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm. The case supplies ratio-scale measurements and replicate statistics."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The variance ratio describes absolute squared-unit scatter, not scatter relative to the respective pool means.",
+          "page": null,
+          "note": "NIST Dataplot reference manual, coefficient of variation defined as standard deviation divided by mean: https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm. The case supplies ratio-scale measurements and replicate statistics."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Equal units permit comparison but do not equate the ratios of standard deviation to mean.",
+          "page": null,
+          "note": "NIST Dataplot reference manual, coefficient of variation defined as standard deviation divided by mean: https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm. The case supplies ratio-scale measurements and replicate statistics."
+        }
+      ]
+    },
+    {
+      "id": "q1602",
+      "questionHash": "f00b2dac3b081a5b9c3a1edd32e837a7100447437801b779f219a351e7f92edf",
+      "parts": {
+        "point": "A central 95% reference interval describes the distribution of results in a specified reference population. A flag outside the interval is not an individual probability of illness; interpretation also uses symptoms, magnitude, and prior results.",
+        "right": "She has confused a distribution with her own disease probability. Explaining what the interval describes and reviewing the stable prior values addresses the question without dismissing the result.",
+        "wrong": {
+          "A": "A value outside a reference interval alone does not establish a cause or diagnosis.",
+          "B": "Symptoms matter, but the reference distribution and prior values remain useful for interpretation.",
+          "D": "The interval does not directly give an individual’s probability of a normal repeat result, especially with previous similar measurements.",
+          "E": "Neither 5% nor its complement gives her probability of disease from the reference interval alone."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A central 95% reference interval describes the distribution of results in a specified reference population. A flag outside the interval is not an individual probability of illness; interpretation also uses symptoms, magnitude, and prior results.",
+          "page": null,
+          "note": "The U.S. National Library of Medicine explains reference intervals, results outside the range in people who are healthy and the need for clinical context: https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/. The repeated results and patient concerns come from the vignette."
+        },
+        {
+          "part": "right",
+          "statement": "She has confused a distribution with her own disease probability. Explaining what the interval describes and reviewing the stable prior values addresses the question without dismissing the result.",
+          "page": null,
+          "note": "The U.S. National Library of Medicine explains reference intervals, results outside the range in people who are healthy and the need for clinical context: https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/. The repeated results and patient concerns come from the vignette."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A value outside a reference interval alone does not establish a cause or diagnosis.",
+          "page": null,
+          "note": "The U.S. National Library of Medicine explains reference intervals, results outside the range in people who are healthy and the need for clinical context: https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/. The repeated results and patient concerns come from the vignette."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Symptoms matter, but the reference distribution and prior values remain useful for interpretation.",
+          "page": null,
+          "note": "The U.S. National Library of Medicine explains reference intervals, results outside the range in people who are healthy and the need for clinical context: https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/. The repeated results and patient concerns come from the vignette."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The interval does not directly give an individual’s probability of a normal repeat result, especially with previous similar measurements.",
+          "page": null,
+          "note": "The U.S. National Library of Medicine explains reference intervals, results outside the range in people who are healthy and the need for clinical context: https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/. The repeated results and patient concerns come from the vignette."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Neither 5% nor its complement gives her probability of disease from the reference interval alone.",
+          "page": null,
+          "note": "The U.S. National Library of Medicine explains reference intervals, results outside the range in people who are healthy and the need for clinical context: https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/. The repeated results and patient concerns come from the vignette."
+        }
+      ]
+    },
+    {
+      "id": "q1603",
+      "questionHash": "ffa47a03b3df4ca11b9f8b1a6fdd54f565579be8d3ee92e76463192316cf548a",
+      "parts": {
+        "point": "Predictive testing for conditions confined to adult life is generally deferred when childhood management would not change. Counseling can address the family’s uncertainty and the child’s future opportunity to decide what she wants to know.",
+        "right": "His own experience has value, but a result has no current clinical benefit for his daughter. Discussing his reasons and her future choice helps the family plan without treating predictive testing as an immediate obligation.",
+        "wrong": {
+          "A": "The daughter may value knowing differently. Her father’s benefit does not establish a present benefit for her.",
+          "B": "Testing now removes the future option of choosing whether to be tested at all and offers no current change in care.",
+          "D": "Predictive testing can be considered by an informed adult, and age-appropriate family conversations may be helpful.",
+          "E": "A school assessment is not needed to explore this family decision and would unnecessarily involve another person."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Predictive testing for conditions confined to adult life is generally deferred when childhood management would not change. Counseling can address the family’s uncertainty and the child’s future opportunity to decide what she wants to know.",
+          "page": 269,
+          "note": "AAP/ACMG ethical and policy guidance, predictive testing for adult onset conditions, counseling and exceptions: https://publications.aap.org/pediatrics/article/131/3/620/31026/Ethical-and-Policy-Issues-in-Genetic-Testing-and."
+        },
+        {
+          "part": "right",
+          "statement": "His own experience has value, but a result has no current clinical benefit for his daughter. Discussing his reasons and her future choice helps the family plan without treating predictive testing as an immediate obligation.",
+          "page": 269,
+          "note": "AAP/ACMG ethical and policy guidance, predictive testing for adult onset conditions, counseling and exceptions: https://publications.aap.org/pediatrics/article/131/3/620/31026/Ethical-and-Policy-Issues-in-Genetic-Testing-and."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The daughter may value knowing differently. Her father’s benefit does not establish a present benefit for her.",
+          "page": 269,
+          "note": "AAP/ACMG ethical and policy guidance, predictive testing for adult onset conditions, counseling and exceptions: https://publications.aap.org/pediatrics/article/131/3/620/31026/Ethical-and-Policy-Issues-in-Genetic-Testing-and."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Testing now removes the future option of choosing whether to be tested at all and offers no current change in care.",
+          "page": 269,
+          "note": "AAP/ACMG ethical and policy guidance, predictive testing for adult onset conditions, counseling and exceptions: https://publications.aap.org/pediatrics/article/131/3/620/31026/Ethical-and-Policy-Issues-in-Genetic-Testing-and."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Predictive testing can be considered by an informed adult, and age-appropriate family conversations may be helpful.",
+          "page": 269,
+          "note": "AAP/ACMG ethical and policy guidance, predictive testing for adult onset conditions, counseling and exceptions: https://publications.aap.org/pediatrics/article/131/3/620/31026/Ethical-and-Policy-Issues-in-Genetic-Testing-and."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A school assessment is not needed to explore this family decision and would unnecessarily involve another person.",
+          "page": 269,
+          "note": "AAP/ACMG ethical and policy guidance, predictive testing for adult onset conditions, counseling and exceptions: https://publications.aap.org/pediatrics/article/131/3/620/31026/Ethical-and-Policy-Issues-in-Genetic-Testing-and."
+        }
+      ]
+    },
+    {
+      "id": "q1604",
+      "questionHash": "998c3e70eefdf5c3185c7110e81b2eb9e5820f2e3e7f07a84e88c1b8830c0b2d",
+      "parts": {
+        "point": "An inaccurate medical history can affect future decisions. A clinician can acknowledge the concern, verify the original documentation, and use the record-correction process so other care teams receive accurate information.",
+        "right": "Her recollection and the ultrasound warrant prompt verification. Identifying the original procedure and documenting the correction directly addresses the concern about the upcoming team.",
+        "wrong": {
+          "A": "The record already contains contradictory evidence. Deferring it leaves the approaching team with a disputed history.",
+          "B": "The note could help temporarily, but it leaves an important discrepancy in the shared record.",
+          "D": "Erasing the history indiscriminately could remove accurate information. Verification and a documented correction preserve clinical context.",
+          "E": "The clinician can acknowledge and flag the disputed current entry while seeking the original report."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An inaccurate medical history can affect future decisions. A clinician can acknowledge the concern, verify the original documentation, and use the record-correction process so other care teams receive accurate information.",
+          "page": null,
+          "note": "The U.S. Office of the National Coordinator explains the right to request a record correction: https://healthit.gov/privacy-security/your-health-information-rights/. The amendment procedure in 45 CFR 164.526 includes appending or linking the corrected information: https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-part164-subpartE.pdf. The need to communicate with the procedure team follows from the imminent procedure."
+        },
+        {
+          "part": "right",
+          "statement": "Her recollection and the ultrasound warrant prompt verification. Identifying the original procedure and documenting the correction directly addresses the concern about the upcoming team.",
+          "page": null,
+          "note": "The U.S. Office of the National Coordinator explains the right to request a record correction: https://healthit.gov/privacy-security/your-health-information-rights/. The amendment procedure in 45 CFR 164.526 includes appending or linking the corrected information: https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-part164-subpartE.pdf. The need to communicate with the procedure team follows from the imminent procedure."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The record already contains contradictory evidence. Deferring it leaves the approaching team with a disputed history.",
+          "page": null,
+          "note": "The U.S. Office of the National Coordinator explains the right to request a record correction: https://healthit.gov/privacy-security/your-health-information-rights/. The amendment procedure in 45 CFR 164.526 includes appending or linking the corrected information: https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-part164-subpartE.pdf. The need to communicate with the procedure team follows from the imminent procedure."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The note could help temporarily, but it leaves an important discrepancy in the shared record.",
+          "page": null,
+          "note": "The U.S. Office of the National Coordinator explains the right to request a record correction: https://healthit.gov/privacy-security/your-health-information-rights/. The amendment procedure in 45 CFR 164.526 includes appending or linking the corrected information: https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-part164-subpartE.pdf. The need to communicate with the procedure team follows from the imminent procedure."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Erasing the history indiscriminately could remove accurate information. Verification and a documented correction preserve clinical context.",
+          "page": null,
+          "note": "The U.S. Office of the National Coordinator explains the right to request a record correction: https://healthit.gov/privacy-security/your-health-information-rights/. The amendment procedure in 45 CFR 164.526 includes appending or linking the corrected information: https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-part164-subpartE.pdf. The need to communicate with the procedure team follows from the imminent procedure."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The clinician can acknowledge and flag the disputed current entry while seeking the original report.",
+          "page": null,
+          "note": "The U.S. Office of the National Coordinator explains the right to request a record correction: https://healthit.gov/privacy-security/your-health-information-rights/. The amendment procedure in 45 CFR 164.526 includes appending or linking the corrected information: https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/pdf/CFR-2025-title45-vol2-part164-subpartE.pdf. The need to communicate with the procedure team follows from the imminent procedure."
+        }
+      ]
+    }
+  ]
 }

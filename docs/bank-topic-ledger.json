@@ -12510,5 +12510,325 @@
   "diagnosis": "Reconciling unexplained differences between home and clinic blood pressure",
   "concept": "Invite demonstration of measurement technique and comparison of devices before interpreting discordant blood pressure readings",
   "asks": "physician response"
+ },
+ {
+  "id": "q1565",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Milk-derived lipase in preterm fat digestion",
+  "concept": "Infer loss of milk bile salt-stimulated lipase after donor milk pasteurization from a selective loss of triglyceride hydrolysis at matched lipid mass",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1566",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Homozygous hemoglobin C disease",
+  "concept": "Recognize HbCC from mild chronic hemolysis, target cells, intraerythrocytic crystals, and a profile lacking HbA or HbS",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1567",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythroid progenitor suppression in fetal anti-Kell disease",
+  "concept": "Infer reduced production as an additional mechanism in fetal anti-K anemia when reticulocytosis is disproportionately low",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1568",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Uremic qualitative platelet dysfunction",
+  "concept": "Distinguish acquired primary hemostatic failure in advanced renal insufficiency from thrombocytopenia or an isolated coagulation factor defect",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1569",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary folate equivalents when fortified food supplies folic acid",
+  "concept": "Account for higher bioavailability of folic acid consumed with food when combining fortified and naturally occurring folate intake",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1570",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passive anti-A from a plasma-rich incompatible platelet component",
+  "concept": "Distinguish a donor-plasma antibody directed against recipient erythrocytes from recipient antibodies targeting transfused red cells",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1571",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bartonella-associated neuroretinitis",
+  "concept": "Identify an infectious cause of subacute monocular visual loss by the sequence of optic-disc edema followed by macular exudates after a febrile illness",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1572",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Binaural timing cues in the medial superior olive",
+  "concept": "Identify the first specialized brainstem comparator for small interaural time differences at matched low-frequency sound levels",
+  "asks": "localization"
+ },
+ {
+  "id": "q1573",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aqueductal obstruction and ventricular enlargement",
+  "concept": "Localize blockage within the CSF pathway by comparing enlargement upstream with preserved size of the fourth ventricle",
+  "asks": "localization"
+ },
+ {
+  "id": "q1574",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cholinergic supersensitivity of a tonic pupil",
+  "concept": "Infer postganglionic parasympathetic denervation from a tonic near response and selective constriction of the affected pupil to dilute pilocarpine",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1575",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reinforcement of escape behavior",
+  "concept": "Infer the learning process that maintains a safety behavior when its immediate consequence is relief from anxiety",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1576",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Perianal group A streptococcal infection",
+  "concept": "Distinguish painful sharply demarcated perianal streptococcal dermatitis from causes of primarily pruritic or satellite skin lesions",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1577",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Calcaneal apophysitis",
+  "concept": "Localize activity-related hindfoot pain to the calcaneal apophysis in a growing athlete",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1578",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postprandial skeletal-muscle protein fractional synthesis",
+  "concept": "Compute protein fractional synthesis from postprandial precursor and bound tracer enrichment without equating synthesis with net accumulation",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1579",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fiber length and muscle force at fixed volume",
+  "concept": "Use the geometry of two parallel-fiber muscles to infer their relative maximum isometric force from physiological cross-sectional area",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1580",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postural orthostatic tachycardia syndrome",
+  "concept": "Diagnose chronic orthostatic intolerance with sustained excessive sinus tachycardia and preserved standing blood pressure after exclusion of secondary causes",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1581",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic handling of dietary fructose in VLDL triglyceride synthesis",
+  "concept": "Locate hepatic fructose entry relative to phosphofructokinase-1 when dietary hexose labels are traced to a circulating lipid precursor",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1582",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Baroreflex during transient arteriovenous shunt occlusion",
+  "concept": "Infer the primary resistance change and compensating cardiac autonomic response from temporary fistula occlusion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1583",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dissociation of urine chloride and sodium during gastric losses",
+  "concept": "Infer chloride-responsive contraction alkalosis when bicarbonaturia carries sodium despite renal chloride conservation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1584",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Density-sensitive pressure loss across a central airway narrowing",
+  "concept": "Infer the importance of inertial and turbulent losses from the nonlinear flow-pressure relation through a fixed narrowed airway",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1585",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Clear cell renal cell carcinoma on a routine section",
+  "concept": "Distinguish the renal tumor histologically and predict staining of the cytoplasmic material that is lost during routine processing",
+  "asks": "diagnosis and histochemistry"
+ },
+ {
+  "id": "q1586",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absorption atelectasis in an unventilated lung unit",
+  "concept": "Explain oxygen-dependent variation in the speed of collapse distal to a complete small-airway obstruction",
+  "asks": "pulmonary physiology"
+ },
+ {
+  "id": "q1587",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alkali excretion by beta-intercalated cells",
+  "concept": "Identify which apical exchange exports bicarbonate when chloride uptake is coupled to alkali excretion",
+  "asks": "tubular transport"
+ },
+ {
+  "id": "q1588",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cystoisospora belli enteritis",
+  "concept": "Diagnose protracted small-intestinal coccidial disease using oocyst shape and size in a patient with severe cellular immunodeficiency",
+  "asks": "most likely organism"
+ },
+ {
+  "id": "q1589",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Improved lactose digestion from active yogurt cultures",
+  "concept": "Explain different tolerance of the same lactose dose in live-culture versus heat-treated yogurt using food-borne lactase activity",
+  "asks": "food digestion"
+ },
+ {
+  "id": "q1590",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Posterior boundary of the epiploic foramen",
+  "concept": "Orient a finger entering the lesser sac behind the portal triad and identify the labeled posterior vascular boundary",
+  "asks": "cross-sectional anatomy"
+ },
+ {
+  "id": "q1591",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Escape from temporary suppression by excess iodine",
+  "concept": "Infer reduced iodide uptake as the basis for resumption of hormone synthesis despite sustained iodide exposure",
+  "asks": "thyroid adaptation"
+ },
+ {
+  "id": "q1592",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sodium-coupled nutrient uptake by the placenta",
+  "concept": "Identify the maternal-facing placental uptake mechanism that concentrates a neutral amino acid against its gradient by consuming an existing sodium gradient",
+  "asks": "placental nutrient transfer"
+ },
+ {
+  "id": "q1593",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pituitary thyrotroph hyperplasia in severe primary hypothyroidism",
+  "concept": "Predict the pituitary response to correction of a primary thyroid defect in the setting of diffuse enlargement and modest prolactin elevation",
+  "asks": "endocrine feedback"
+ },
+ {
+  "id": "q1594",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Capacitation of human sperm",
+  "concept": "Distinguish membrane remodeling that primes for fertilization from acrosome exocytosis and gamete fusion",
+  "asks": "reproductive cell physiology"
+ },
+ {
+  "id": "q1595",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inadequate osmotically stimulated vasopressin secretion",
+  "concept": "Localize hypotonic polyuria using a co-secreted stable peptide during an adequate osmotic challenge with a renal vasopressin response",
+  "asks": "hormone secretion"
+ },
+ {
+  "id": "q1596",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selenium-dependent peripheral thyroid hormone conversion",
+  "concept": "Identify the endocrine reaction restored by selenium repletion despite unchanged thyroidal hormone production and iodine availability",
+  "asks": "micronutrient function"
+ },
+ {
+  "id": "q1597",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Trichinellosis with skeletal muscle invasion",
+  "concept": "Diagnose a biphasic intestinal and skeletal-muscle illness with periorbital edema and eosinophilia in several people after a shared meat meal",
+  "asks": "most likely infection"
+ },
+ {
+  "id": "q1598",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Locus heterogeneity demonstrated by complementation",
+  "concept": "Interpret restoration of pathway activity in mixed-cell fusion when each affected patient has biallelic null variants at one locus",
+  "asks": "genetic mechanism"
+ },
+ {
+  "id": "q1599",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delay in equilibration between plasma and an effect site",
+  "concept": "Infer slow effect-compartment equilibration from greater reversible drug effect on the descending than ascending plasma concentration limb",
+  "asks": "pharmacodynamic time course"
+ },
+ {
+  "id": "q1600",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Underprediction on a calibration plot",
+  "concept": "Compare predicted probabilities to observed group event frequencies without inferring discrimination from calibration alone",
+  "asks": "prediction model evaluation"
+ },
+ {
+  "id": "q1601",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Relative precision of repeated laboratory measurements",
+  "concept": "Compare coefficients of variation at different positive ratio-scale means, distinguishing relative from absolute spread",
+  "asks": "laboratory precision"
+ },
+ {
+  "id": "q1602",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a flagged result and a reference interval",
+  "concept": "Respond to an asymptomatic patient who infers disease from a marginal laboratory flag by explaining what the interval means and interpreting the clinical context",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1603",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Counseling about predictive testing of a child for adult-onset disease",
+  "concept": "Discuss the child’s future decision-making and the absence of a childhood medical benefit when counseling a parent about predictive testing",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1604",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a disputed medical history entry",
+  "concept": "Address a patient’s concern about an inaccurate procedure in the chart and initiate a transparent verifiable correction",
+  "asks": "physician response"
  }
 ]

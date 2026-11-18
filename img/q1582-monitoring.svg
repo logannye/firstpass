@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="241" viewBox="0 0 445 241" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="445" height="241" fill="#fff"/>
+<text x="239" y="18" text-anchor="middle" font-size="14" font-weight="bold">Temporary interruption of fistula flow</text>
+<rect x="184" y="29" width="146.3" height="154" fill="#e2e2e2" stroke="#e2e2e2" stroke-width="0"/>
+<text x="9" y="73" text-anchor="start" font-size="11">Mean pressure</text>
+<text x="9" y="87" text-anchor="start" font-size="10">(mm Hg)</text>
+<line x1="119" y1="53" x2="119" y2="105" stroke="#000" stroke-width="1.5"/>
+<line x1="115" y1="99" x2="119" y2="99" stroke="#000" stroke-width="1.5"/>
+<text x="110" y="102" text-anchor="end" font-size="10">74</text>
+<line x1="115" y1="80" x2="119" y2="80" stroke="#000" stroke-width="1.5"/>
+<text x="110" y="83" text-anchor="end" font-size="10">84</text>
+<line x1="115" y1="61" x2="119" y2="61" stroke="#000" stroke-width="1.5"/>
+<text x="110" y="64" text-anchor="end" font-size="10">94</text>
+<path d="M119 80L122.3 80L125.5 80L128.8 80L132 80L135.3 80L138.5 80L141.8 80L145 80L148.3 80L151.5 80L154.8 80L158 80L161.3 80L164.5 80L167.8 80L171 80L174.3 80L177.5 80L180.8 80L184 80L187.3 74.6L190.5 70.8L193.8 68L197 66L200.3 64.6L203.5 63.6L206.8 62.8L210 62.3L213.3 61.9L216.5 61.7L219.8 61.5L223 61.3L226.3 61.2L229.5 61.2L232.8 61.1L236 61.1L239.3 61.1L242.5 61L245.8 61L249 61L252.3 61L255.5 61L258.8 61L262 61L265.3 61L268.5 61L271.8 61L275 61L278.3 61L281.5 61L284.8 61L288 61L291.3 61L294.5 61L297.8 61L301 61L304.3 61L307.5 61L310.8 61L314 61L317.3 61L320.5 61L323.8 61L327 61L330.3 61L333.5 65.2L336.8 68.5L340 71L343.3 73L346.5 74.6L349.8 75.8L353 76.7L356.3 77.4L359.5 78L362.8 78.4L366 78.8L369.3 79.1L372.5 79.3L375.8 79.4L379 79.6L382.3 79.7L385.5 79.7L388.8 79.8L392 79.8L395.3 79.9L398.5 79.9L401.8 79.9L405 79.9L408.3 80L411.5 80" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="9" y="146" text-anchor="start" font-size="11">Heart rate</text>
+<text x="9" y="160" text-anchor="start" font-size="10">(/min)</text>
+<line x1="119" y1="126" x2="119" y2="178" stroke="#000" stroke-width="1.5"/>
+<line x1="115" y1="172" x2="119" y2="172" stroke="#000" stroke-width="1.5"/>
+<text x="110" y="175" text-anchor="end" font-size="10">75</text>
+<line x1="115" y1="153" x2="119" y2="153" stroke="#000" stroke-width="1.5"/>
+<text x="110" y="156" text-anchor="end" font-size="10">85</text>
+<line x1="115" y1="134" x2="119" y2="134" stroke="#000" stroke-width="1.5"/>
+<text x="110" y="137" text-anchor="end" font-size="10">95</text>
+<path d="M119 153L122.3 153L125.5 153L128.8 153L132 153L135.3 153L138.5 153L141.8 153L145 153L148.3 153L151.5 153L154.8 153L158 153L161.3 153L164.5 153L167.8 153L171 153L174.3 153L177.5 153L180.8 153L184 153L187.3 153L190.5 153L193.8 157.8L197 161.3L200.3 163.8L203.5 165.6L206.8 166.9L210 167.8L213.3 168.4L216.5 168.9L219.8 169.2L223 169.5L226.3 169.7L229.5 169.8L232.8 169.9L236 169.9L239.3 170L242.5 170L245.8 170L249 170.1L252.3 170.1L255.5 170.1L258.8 170.1L262 170.1L265.3 170.1L268.5 170.1L271.8 170.1L275 170.1L278.3 170.1L281.5 170.1L284.8 170.1L288 170.1L291.3 170.1L294.5 170.1L297.8 170.1L301 170.1L304.3 170.1L307.5 170.1L310.8 170.1L314 170.1L317.3 170.1L320.5 170.1L323.8 170.1L327 170.1L330.3 170.1L333.5 170.1L336.8 170.1L340 166.3L343.3 163.4L346.5 161.1L349.8 159.3L353 157.9L356.3 156.8L359.5 156L362.8 155.3L366 154.8L369.3 154.4L372.5 154.1L375.8 153.9L379 153.7L382.3 153.5L385.5 153.4L388.8 153.3L392 153.2L395.3 153.2L398.5 153.1L401.8 153.1L405 153.1L408.3 153.1L411.5 153.1" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<line x1="119" y1="191" x2="411.5" y2="191" stroke="#000" stroke-width="1.5"/>
+<line x1="119" y1="191" x2="119" y2="195" stroke="#000" stroke-width="1.5"/>
+<text x="119" y="209" text-anchor="middle" font-size="11">0</text>
+<line x1="167.8" y1="191" x2="167.8" y2="195" stroke="#000" stroke-width="1.5"/>
+<text x="167.8" y="209" text-anchor="middle" font-size="11">15</text>
+<line x1="216.5" y1="191" x2="216.5" y2="195" stroke="#000" stroke-width="1.5"/>
+<text x="216.5" y="209" text-anchor="middle" font-size="11">30</text>
+<line x1="265.3" y1="191" x2="265.3" y2="195" stroke="#000" stroke-width="1.5"/>
+<text x="265.3" y="209" text-anchor="middle" font-size="11">45</text>
+<line x1="314" y1="191" x2="314" y2="195" stroke="#000" stroke-width="1.5"/>
+<text x="314" y="209" text-anchor="middle" font-size="11">60</text>
+<line x1="362.8" y1="191" x2="362.8" y2="195" stroke="#000" stroke-width="1.5"/>
+<text x="362.8" y="209" text-anchor="middle" font-size="11">75</text>
+<line x1="411.5" y1="191" x2="411.5" y2="195" stroke="#000" stroke-width="1.5"/>
+<text x="411.5" y="209" text-anchor="middle" font-size="11">90</text>
+<text x="260" y="230" text-anchor="middle" font-size="12">Time (s)</text>
+</svg>
