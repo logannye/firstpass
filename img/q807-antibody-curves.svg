@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="508" height="290" viewBox="0 0 508 290" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="508" height="290" fill="#fff"/>
+<text x="272" y="23" text-anchor="middle" font-size="16" font-weight="bold">Antigen-specific serum IgG</text>
+<line x1="80" y1="39" x2="80" y2="203" stroke="#000" stroke-width="1.5"/>
+<line x1="80" y1="203" x2="467" y2="203" stroke="#000" stroke-width="1.5"/>
+<line x1="80" y1="203" x2="80" y2="208" stroke="#000" stroke-width="1.5"/>
+<text x="80" y="224" text-anchor="middle" font-size="12">0</text>
+<line x1="134" y1="203" x2="134" y2="208" stroke="#000" stroke-width="1.5"/>
+<text x="134" y="224" text-anchor="middle" font-size="12">3</text>
+<line x1="206" y1="203" x2="206" y2="208" stroke="#000" stroke-width="1.5"/>
+<text x="206" y="224" text-anchor="middle" font-size="12">7</text>
+<line x1="260" y1="203" x2="260" y2="208" stroke="#000" stroke-width="1.5"/>
+<text x="260" y="224" text-anchor="middle" font-size="12">10</text>
+<line x1="332" y1="203" x2="332" y2="208" stroke="#000" stroke-width="1.5"/>
+<text x="332" y="224" text-anchor="middle" font-size="12">14</text>
+<line x1="386" y1="203" x2="386" y2="208" stroke="#000" stroke-width="1.5"/>
+<text x="386" y="224" text-anchor="middle" font-size="12">17</text>
+<line x1="458" y1="203" x2="458" y2="208" stroke="#000" stroke-width="1.5"/>
+<text x="458" y="224" text-anchor="middle" font-size="12">21</text>
+<line x1="75" y1="203" x2="80" y2="203" stroke="#000" stroke-width="1.5"/>
+<text x="69" y="207" text-anchor="end" font-size="12">0</text>
+<line x1="75" y1="166.6" x2="80" y2="166.6" stroke="#000" stroke-width="1.5"/>
+<text x="69" y="170.6" text-anchor="end" font-size="12">20</text>
+<line x1="75" y1="130.2" x2="80" y2="130.2" stroke="#000" stroke-width="1.5"/>
+<text x="69" y="134.2" text-anchor="end" font-size="12">40</text>
+<line x1="75" y1="93.8" x2="80" y2="93.8" stroke="#000" stroke-width="1.5"/>
+<text x="69" y="97.8" text-anchor="end" font-size="12">60</text>
+<line x1="75" y1="57.4" x2="80" y2="57.4" stroke="#000" stroke-width="1.5"/>
+<text x="69" y="61.4" text-anchor="end" font-size="12">80</text>
+<text x="268" y="246" text-anchor="middle" font-size="13">Days after injection</text>
+<text x="24" y="125" text-anchor="middle" font-size="13" transform="rotate(-90 24 125)">IgG concentration (AU/mL)</text>
+<path d="M80 203C89 203 119 203 134 203C149 203 158 203.3 170 203C182 202.7 194 202.1 206 201.2C218 200.3 230 199.7 242 197.5C254 195.4 263 192.1 278 188.4C293 184.8 314 179 332 175.7C350 172.4 365 170.2 386 168.4C407 166.6 446 165.4 458 164.8" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<path d="M80 199.4C86 199.1 107 199.1 116 197.5C125 196 125 199.4 134 190.3C143 181.2 158 160.8 170 142.9C182 125 194 95.9 206 82.9C218 69.8 230 68.6 242 64.7C254 60.7 263 59.8 278 59.2C293 58.6 314 59.5 332 61C350 62.6 365 65.3 386 68.3C407 71.4 446 77.4 458 79.2" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="144" y1="270" x2="178" y2="270" stroke="#000" stroke-width="2.4" stroke-dasharray="7 4"/>
+<text x="185" y="274" text-anchor="start" font-size="13">Antigen X</text>
+<line x1="289" y1="270" x2="323" y2="270" stroke="#000" stroke-width="2.4"/>
+<text x="330" y="274" text-anchor="start" font-size="13">Antigen Y</text>
+</svg>

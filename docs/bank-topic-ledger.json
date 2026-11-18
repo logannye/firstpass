@@ -6430,5 +6430,325 @@
   "diagnosis": "Closed-loop communication of a critical laboratory result",
   "concept": "Confirm a verbal critical value by repeating both the triggering result and patient identifiers to the sender",
   "asks": "communication"
+ },
+ {
+  "id": "q805",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Development of a toddler’s food preference",
+  "concept": "Repeated tasting of an unfamiliar plain vegetable can increase acceptance through familiarity without pairing it with another flavor or a contingent reward",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q806",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Food-bound cobalamin malabsorption with acid suppression",
+  "concept": "Gastric acid facilitates release of food-bound cobalamin whereas free crystalline cobalamin bypasses the release step",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q807",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antigen-specific memory after immunization",
+  "concept": "Contrasting kinetics of antigen-specific IgG responses reveal which protein previously primed memory B cells",
+  "asks": "finding"
+ },
+ {
+  "id": "q808",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postinfectious cold agglutinin syndrome",
+  "concept": "Hemolysis after atypical pneumonia with complement-coated IgG-negative erythrocytes and temperature-dependent agglutination indicates cold agglutinin syndrome",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q809",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Essential thrombocythemia",
+  "concept": "Persistent isolated thrombocytosis with mature hyperlobulated megakaryocytes and preserved erythroid and granulocytic compartments identifies essential thrombocythemia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q810",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Focal demyelination on motor conduction studies",
+  "concept": "Disproportionate increase in latency over one of two equal-length segments with preserved distal and proximal response amplitudes indicates focal myelin dysfunction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q811",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Illness anxiety disorder",
+  "concept": "Persistent distress about having serious illness with minimal symptoms and retained doubt distinguishes illness anxiety from somatic symptom disorder and fixed delusion",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q812",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nasal chemesthesis after head injury",
+  "concept": "Preserved perception of an irritating vapor despite loss of odor identification reflects trigeminal sensory innervation",
+  "asks": "structure"
+ },
+ {
+  "id": "q813",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conjunctivitis–otitis syndrome",
+  "concept": "Purulent conjunctivitis accompanying acute otitis media in a young child predicts nontypeable Haemophilus influenzae at both sites",
+  "asks": "cause"
+ },
+ {
+  "id": "q814",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sleepwalking in childhood",
+  "concept": "A confused ambulatory episode early in sleep with morning amnesia arises from N3 sleep characterized by high-amplitude delta activity",
+  "asks": "finding"
+ },
+ {
+  "id": "q815",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Erysipelas of the lower leg",
+  "concept": "Acute tender raised lower-leg plaque with a sharply defined advancing border localizes erysipelas to superficial dermis and lymphatics",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q816",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cutaneous synthesis of vitamin D",
+  "concept": "UVB exposure initiates vitamin D3 production from 7-dehydrocholesterol in skin before hepatic and renal hydroxylation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q817",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Osteochondroma of the distal femur",
+  "concept": "Cortex and medulla continuous with an exophytic metaphyseal lesion indicate an osteochondroma growing via its cartilage cap",
+  "asks": "finding"
+ },
+ {
+  "id": "q818",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Avulsion of a digital flexor tendon",
+  "concept": "Loss of active distal interphalangeal flexion after forceful extension localizes a flexor digitorum profundus avulsion",
+  "asks": "structure"
+ },
+ {
+  "id": "q819",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Right bundle branch block",
+  "concept": "Prolonged QRS with terminal positive deflection in V1 and a broad terminal S in V6 identifies right bundle branch block",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q820",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systemic embolization after anterior myocardial infarction",
+  "concept": "An akinetic ventricular apex after anterior myocardial infarction creates local stasis predisposing to mural thromboembolism",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q821",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Replacing dietary saturated fat with polyunsaturated fat",
+  "concept": "Replacing saturated fat with linoleic acid–rich polyunsaturated fat lowers LDL cholesterol even with energy intake held constant",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q822",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronic venous insufficiency with leg ulceration",
+  "concept": "Dependent edema, gaiter hyperpigmentation and a shallow medial malleolar ulcer with preserved pulses indicate chronic venous insufficiency",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q823",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Expiratory airway collapse in emphysema",
+  "concept": "Pursed-lip exhalation raises intraluminal airway pressure and limits dynamic small-airway collapse in emphysema",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q824",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urinary ammonium excretion during diarrheal acidosis",
+  "concept": "A negative urine anion gap in diarrhea-induced metabolic acidosis reflects increased urinary ammonium chloride excretion",
+  "asks": "finding"
+ },
+ {
+  "id": "q825",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Low dietary protein intake and renal concentrating ability",
+  "concept": "Reduced urea availability weakens the inner medullary gradient for water reabsorption during antidiuresis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q826",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Staphylococcal pneumonia after influenza",
+  "concept": "A second febrile illness with cavitating consolidation and gram-positive cocci after influenza suggests staphylococcal pneumonia",
+  "asks": "causal-agent"
+ },
+ {
+  "id": "q827",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lung volume during tidal breathing",
+  "concept": "Integrated inspiratory flow determines end-inspiratory volume and the point of greatest elastic recoil in an unforced breath",
+  "asks": "finding"
+ },
+ {
+  "id": "q828",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ischemic colitis",
+  "concept": "Left abdominal pain and bloody stools after transient low perfusion localize to a colonic watershed",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q829",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Superior mesenteric artery syndrome",
+  "concept": "Loss of the fat pad after rapid weight loss narrows the angle between aorta and superior mesenteric artery and compresses the horizontal duodenum",
+  "asks": "structure"
+ },
+ {
+  "id": "q830",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extrahepatic biliary atresia",
+  "concept": "Obliteration of extrahepatic ducts causes ductular proliferation, bile plugs and portal fibrosis on liver biopsy",
+  "asks": "finding"
+ },
+ {
+  "id": "q831",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alcohol-associated hepatitis",
+  "concept": "Hepatocyte Mallory-Denk inclusions are clumped keratin intermediate filaments",
+  "asks": "structure"
+ },
+ {
+  "id": "q832",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fat necrosis of the breast",
+  "concept": "Mammographic oil cyst and a firm tethered mass after blunt trauma indicate fat necrosis of the breast",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q833",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Islet amyloid deposition in type 2 diabetes",
+  "concept": "Beta-cell islet amyloid polypeptide, co-secreted with insulin, forms pancreatic amyloid deposits in type 2 diabetes",
+  "asks": "source"
+ },
+ {
+  "id": "q834",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interrupted hypophyseal portal signaling",
+  "concept": "Pituitary stalk compression reduces hypothalamic dopamine and GnRH delivery, increasing prolactin and decreasing LH",
+  "asks": "finding"
+ },
+ {
+  "id": "q835",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovarian reserve during fertility treatment",
+  "concept": "Identify the follicular population producing the circulating ovarian reserve marker AMH",
+  "asks": "structure"
+ },
+ {
+  "id": "q836",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sensory change after axillary surgery for breast cancer",
+  "concept": "Localize a sensory deficit of the axilla and proximal medial arm to the intercostobrachial nerve",
+  "asks": "structure"
+ },
+ {
+  "id": "q837",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Patchy sweating in a heterozygote for X-linked ectodermal dysplasia",
+  "concept": "Distinguish clonal X-chromosome inactivation from genetically distinct cell lines",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q838",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transport of amino nitrogen from exercising muscle",
+  "concept": "Connect transamination of pyruvate to carriage of amino nitrogen and gluconeogenic carbon from muscle to liver",
+  "asks": "metabolite"
+ },
+ {
+  "id": "q839",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Competition between a full agonist and a partial agonist",
+  "concept": "Use the observed ceiling of a competing ligand to predict the response as it displaces a full agonist",
+  "asks": "predicted response"
+ },
+ {
+  "id": "q840",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic fuel partitioning after carbohydrate intake",
+  "concept": "Trace the rise in malonyl-CoA to reduced mitochondrial entry of long-chain fatty acyl groups",
+  "asks": "metabolic step"
+ },
+ {
+  "id": "q841",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Selective confirmation of positive screening results",
+  "concept": "Recognize partial verification bias when use of the reference test depends on the screening result",
+  "asks": "study limitation"
+ },
+ {
+  "id": "q842",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Direct age standardization of a hospitalization rate",
+  "concept": "Apply external age weights to observed stratum-specific rates",
+  "asks": "calculation"
+ },
+ {
+  "id": "q843",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Patient control during a pelvic examination",
+  "concept": "Respond to a request to pause an intimate examination and make restarting contingent on permission",
+  "asks": "physician response"
+ },
+ {
+  "id": "q844",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Participation of an adult patient who uses communication supports",
+  "concept": "Address the patient directly and ask how they wish to involve a support person",
+  "asks": "physician response"
  }
 ]

@@ -13,7 +13,8 @@
 //      inside its own published min/max. This is the claim that actually
 //      matters, and it is the one a reader of the README is being told.
 //   2. MATCHES THE APPORTIONMENT — the counts equal a largest-remainder
-//      apportionment of the set size over the range midpoints. This is
+//      apportionment over the range midpoints, respecting the bank's two
+//      fixed system/competency pairs when rounding would split them. This is
 //      stricter than (1) and exists to catch a set that drifts to the edge of
 //      every range while still technically qualifying.
 
@@ -57,6 +58,34 @@ function apportion(table, n) {
   return seats;
 }
 
+// Every Social Sciences item is a Communication item, and every Biostatistics
+// item is a Practice-based Learning item (studyblock.test.mjs checks both
+// pairings item by item). Independent rounding can give a pair different
+// counts. In that case only the split between the two clinical tasks is free.
+function bankApportionment(n) {
+  const system = apportion(SPEC.systems, n);
+  const competency = apportion(SPEC.competencies, n);
+  const communication = system['social-sciences'];
+  const practiceBasedLearning = system['biostat-epi'];
+  if (competency.communication === communication &&
+      competency['practice-based-learning'] === practiceBasedLearning) {
+    return { system, competency };
+  }
+
+  const clinical = {
+    'medical-knowledge': SPEC.competencies['medical-knowledge'],
+    'patient-care-diagnosis': SPEC.competencies['patient-care-diagnosis'],
+  };
+  return {
+    system,
+    competency: {
+      ...apportion(clinical, n - communication - practiceBasedLearning),
+      communication,
+      'practice-based-learning': practiceBasedLearning,
+    },
+  };
+}
+
 const countBy = (field) => QUESTIONS.reduce((acc, q) => {
   acc[q[field]] = (acc[q[field]] || 0) + 1;
   return acc;
@@ -65,8 +94,8 @@ const countBy = (field) => QUESTIONS.reduce((acc, q) => {
 // The bank, not a block. js/blockplan.js draws blocks of 10/20/30/40 from it;
 // what is asserted here is that the BANK itself is proportioned, so that every
 // draw starts from a conformant population.
-test('the bank is 804 items', () => {
-  assert.equal(QUESTIONS.length, 804);
+test('the bank is 844 items', () => {
+  assert.equal(QUESTIONS.length, 844);
 });
 
 // Every system must hold enough items to fill its seats in the largest block,
@@ -173,6 +202,7 @@ test('every item carries a system and competency key the specification defines',
   }
 });
 
+const bankTargets = bankApportionment(QUESTIONS.length);
 for (const [dimension, table, field] of [
   ['system', SPEC.systems, 'system'],
   ['competency', SPEC.competencies, 'competency'],
@@ -193,7 +223,7 @@ for (const [dimension, table, field] of [
 
   test(`every ${dimension} count equals the apportionment of ${QUESTIONS.length} over the published midpoints`, () => {
     const counts = countBy(field);
-    const want = apportion(table, QUESTIONS.length);
+    const want = bankTargets[dimension];
     for (const k of keysOf(table)) {
       assert.equal(counts[k] || 0, want[k],
         `${k}: file has ${counts[k] || 0}, apportionment of the published range says ${want[k]}`);
@@ -221,6 +251,19 @@ test('apportion() is a real largest-remainder calculation', () => {
   assert.deepEqual(apportion(flat, 9), { aa: 3, bb: 3, cc: 3 });
   const skewed = { big: { min: 70, max: 90 }, small: { min: 10, max: 30 } };
   assert.deepEqual(apportion(skewed, 10), { big: 8, small: 2 });
+});
+
+test('bank targets preserve independent counts at 804 and reconcile paired rows at 844', () => {
+  assert.deepEqual(bankApportionment(804).competency, {
+    'medical-knowledge': 523, 'patient-care-diagnosis': 181, communication: 60, 'practice-based-learning': 40,
+  });
+  const { system, competency } = bankApportionment(844);
+  assert.equal(apportion(SPEC.competencies, 844).communication, 63);
+  assert.equal(system['social-sciences'], 62);
+  assert.equal(system['biostat-epi'], 42);
+  assert.deepEqual(competency, {
+    'medical-knowledge': 550, 'patient-care-diagnosis': 190, communication: 62, 'practice-based-learning': 42,
+  });
 });
 
 // README.md and data/questions.js's own header both print the mix as a table.

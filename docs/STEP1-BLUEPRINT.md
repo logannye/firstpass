@@ -204,7 +204,51 @@ database, which needs the migration
 `supabase/migrations/20261110000000_item_disciplines_and_option_headers.sql`
 applied first. `disciplines` is never sent to the browser.
 
-## 10. Bank expansion through q804
+## 10. Bank expansion through q844
+
+### q805–q844, November 17, 2026 (Pacific)
+
+The block adds 27 foundational-science questions, nine diagnostic questions,
+two communication questions and two on interpreting studies. It covers all
+11 system categories. All 26 published ranges are satisfied. Independent rounding at 844
+assigns 63 Communication items and 62 Social Sciences items. To preserve the
+pairings used in both planners, the release has 62 Communication items and
+42 Practice-based Learning items. Largest-remainder allocation of the other
+740 seats gives 550 Medical Knowledge and 190 Diagnosis items. [USMLE Step 1 content specifications](https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications)
+
+Section 12 records the project’s measurements from the 119-item public
+sample booklet. For this block, vignette length excludes tabulated laboratory
+lines and includes the closing question. Percentages are rounded.
+
+| Feature | This block of 40 | Public sample |
+| --- | ---: | ---: |
+| Vignette words, 25th / 50th / 75th percentiles | 83 / 94 / 120 | 77 / 96 / 127 |
+| Shortest to longest vignette | 55–154 words | 41–233 words |
+| Median words per answer option | 2 | 3 |
+| Five answer choices | 32 of 40 (80%) | 76% |
+| Requires a figure | 7 of 40 (18%) | 18% |
+| Laboratory panel | 3 of 40 (8%) | 12% |
+
+Four questions have four choices and four have six. Two use answer tables.
+The 35 patient vignettes span infancy through older adulthood and include 18
+female and 17 male patients. The other five use a study or experimental
+setting. The original exhibits cover antibody kinetics, nerve conduction, a
+bone lesion, an electrocardiographic conduction pattern, tidal airflow,
+abdominal vascular anatomy and a drug concentration-response experiment.
+
+Writers checked concepts against the 804-item ledger before drafting. Readers
+solved other writers’ questions without the keys or explanations. Their
+findings led to a vitamin D question requiring interpretation of two skin
+experiments, competing physiologic mechanisms for impaired urine concentration,
+and a breast mass case that requires a diagnosis before biopsy. A second
+round removed answer-choice cues in the pursed-lip breathing and renal items.
+An independent automated reader matched the key for all 40 final questions
+and checked the seven diagrams against their text descriptions. A comparison
+of question stems, options and teaching paragraphs found no 12-word match in
+the local First Aid 2026 text or the three captured files used by
+`tools/check-verbatim.mjs`.
+
+Logan approved the 40 explanations together and requested publication on November 17.
 
 ### q765–q804, November 17, 2026 (Pacific)
 
@@ -456,27 +500,18 @@ The following notes describe the bank at 684. `docs/BANK-AUDIT.md` contains the 
   adults 14.3%; at 684 items they are 52.6% and 47.1%, 5.8% and 16.5%.
   Nothing is published
   about this mix, so there is no target; `docs/BANK-AUDIT.md` reports it.
-- **Bank size is constrained by the block sampler.** Every Communication item
-  sits in the Social Sciences system. `js/blockplan.js` repairs competency by
-  swapping within a system, so a Communication item filed under any other
-  system is swapped out of every 40-item block and is never served. A bank
-  size is therefore usable only where the two apportionments give those rows
-  the same count: 184, 230, 280, 320, 360, 400, 444, 484, 524, 564, 604, 644
-  and 684 do (684 gives 51 and 51); 228, 231 to 233, 276, 277, 440 and 666 do not.
-- **A second rule, found on 2026-11-14: Biostatistics must equal
-  Practice-based Learning too.** Every Practice-based Learning item sits in
-  the Biostatistics system, for the same reason. Where the system table gives
-  Biostatistics one seat fewer than the competency table gives Practice-based
-  Learning, one such item has to be filed under a clinical system, and the
-  sampler never deals it: on a stand-in bank of 701 it came up in none of
-  20,000 study blocks and none of 400 exam days. 634, a size the expansion
-  had planned to land on, fails this rule (Biostatistics 31, Practice-based
-  Learning 32), as do 700 and 701 (34 and 35). Between 605 and 760 the sizes that
-  pass both rules are 607, 621, 630, 644, 647, 670, 684, 687, 724 and 727.
-  The bank therefore grows 604 to 644, 684 and 724
-  (`docs/superpowers/plans/2026-11-14-bank-next-120-to-724.md`); at 684
-  Biostatistics and Practice-based Learning are 34 and 34. Check both
-  rules before choosing another size.
+- **Bank allocations preserve the planner’s two system and competency
+  pairings.** All Communication items sit in Social Sciences, and all
+  Practice-based Learning items sit in Biostatistics. The planner repairs
+  competency counts by swapping within a system. In an earlier trial at 701
+  items, a Practice-based Learning item placed in a clinical system was never
+  served in 20,000 study blocks or 400 exam days.
+- Through 804 items, releases used sizes where both independently rounded
+  tables agreed on the pairs. Starting at 844, the system counts fix the
+  paired competency counts whenever independent rounding disagrees. The
+  remaining seats are apportioned between Medical Knowledge and Diagnosis
+  using their published midpoints. The release suite checks the exact
+  allocation, the published ranges, and reachability in the actual planners.
 - The Nutrition row (15–20%) is met. Its transcription was read again on
   2026-11-14 from the page as drawn and is a separate row (section 4).
 - Cover-the-options and option homogeneity are not machine-checkable. Every
