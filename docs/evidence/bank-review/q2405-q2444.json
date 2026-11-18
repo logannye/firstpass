@@ -1,0 +1,259 @@
+{
+  "range": [
+    2405,
+    2444
+  ],
+  "reviewedRevision": "d2e3c7b36a72c2026bbd2ccecffa72ccb7784445",
+  "reviewedAt": "2026-11-18T19:01:28Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "dc0c20a5acaf25c672bd155a828e46b8ccbcd156d750cbc2c805a17be27579a8",
+  "sourceChecks": {
+    "total": 236,
+    "printedFirstAidPage": 79,
+    "caseOrSupplementalSource": 157
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 56,
+    "quartiles": [
+      75,
+      88,
+      111
+    ],
+    "maximum": 149,
+    "optionMedian": 7.0,
+    "choices": {
+      "4": 7,
+      "5": 30,
+      "6": 3
+    },
+    "figures": 7,
+    "tables": 2,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 27,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 2
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 4,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 2
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q2405",
+      "selected": "C",
+      "reason": "Time limits reveal slowed symbol comparison despite accurate untimed performance and preserved vocabulary, work skills and memory, a pattern of slower processing with preserved accumulated knowledge."
+    },
+    {
+      "id": "q2406",
+      "selected": "D",
+      "reason": "Both samples bind PF4-heparin, but T has high reporter release with heparin (82%) suppressed to 4% in the control. S remains low in both."
+    },
+    {
+      "id": "q2407",
+      "selected": "C",
+      "reason": "Later sera contain separable populations binding a second region of the same molecule, supporting intramolecular epitope spreading."
+    },
+    {
+      "id": "q2408",
+      "selected": "E",
+      "reason": "Fulminant EBV-associated inflammation in a boy with an affected maternal uncle and absent SAP distinguishes SH2D1A-related X-linked lymphoproliferative disease type 1 from XIAP deficiency."
+    },
+    {
+      "id": "q2409",
+      "selected": "C",
+      "reason": "Normal production and release of the reticulocyte places the defect after nuclear extrusion. The central macrophage of the erythroblastic island normally takes up membrane-bound extruded nuclei from nearby erythroblasts; the endothelial, platelet-lineage and bone-forming alternatives do not serve that role."
+    },
+    {
+      "id": "q2410",
+      "selected": "A",
+      "reason": "With ion concentrations and the negative intracellular holding potential fixed, reduction in the positive endocochlear potential diminishes the electrical force driving potassium inward."
+    },
+    {
+      "id": "q2411",
+      "selected": "C",
+      "reason": "F sleeps from 7:45 PM to 3:50 AM with ten minutes awake, a consolidated early sleep period. E begins near the desired time but has 95 minutes awake during the night."
+    },
+    {
+      "id": "q2412",
+      "selected": "C",
+      "reason": "The reflex arcs for the legs lie caudal to the injury. Initially depressed after acute spinal shock, these intact segmental circuits can later become hyperexcitable without restoration of voluntary descending input. Clonus and brisk reflexes with normal peripheral responses localize the change to the spinal circuits rather than muscles, peripheral junctions or isolated sensory axons."
+    },
+    {
+      "id": "q2413",
+      "selected": "D",
+      "reason": "Articulatory groping, inconsistent distortions and syllabic segmentation with preserved strength, comprehension and writing point to impaired speech motor planning."
+    },
+    {
+      "id": "q2414",
+      "selected": "A",
+      "reason": "Patterned neck rotation improved by a light, nonforceful sensory trick supports cervical dystonia; regular weakness, fixed contracture or an urge-relieving tic do not fit."
+    },
+    {
+      "id": "q2415",
+      "selected": "C",
+      "reason": "D2 of 25 and D3 of 8 sum to 33 on mass spectrometry; a reproducible immunoassay total of 13 on the identical specimen after ergocalciferol implies D2 underrecovery."
+    },
+    {
+      "id": "q2416",
+      "selected": "D",
+      "reason": "Rested baseline is 400 mmol/kg dry muscle, with recovery on M returning to 400 and N reaching 620. Only N exceeds its own rested baseline."
+    },
+    {
+      "id": "q2417",
+      "selected": "E",
+      "reason": "Soft pale concretions encasing intact beard hairs contain septate hyphae and arthroconidia, typical of white piedra."
+    },
+    {
+      "id": "q2418",
+      "selected": "C",
+      "reason": "Friction and crepitus where the first and second dorsal compartments cross several centimeters proximal to the radial styloid suggest proximal intersection syndrome."
+    },
+    {
+      "id": "q2419",
+      "selected": "A",
+      "reason": "A slow, gradually emerging ventricular rhythm transiently exceeding sinus rate after reperfusion, with dissociation, capture and fusion, fits accelerated idioventricular rhythm."
+    },
+    {
+      "id": "q2420",
+      "selected": "B",
+      "reason": "The first trace has a valve-closure notch and a diastolic pressure near 11 after a peak near 26; the second retains the peak but falls to 2 with no notch. Withdrawal proceeds from PA to RV."
+    },
+    {
+      "id": "q2421",
+      "selected": "C",
+      "reason": "First Korotkoff tapping at 172 matches the palpated systolic estimate. The intermediate silent interval is an auscultatory gap; final disappearance at 84 is diastolic."
+    },
+    {
+      "id": "q2422",
+      "selected": "B",
+      "reason": "Normal calf recruitment and patent deep veins with retrograde flow during relaxation indicate incompetent venous valves permit distal refilling."
+    },
+    {
+      "id": "q2423",
+      "selected": "B",
+      "reason": "With fixed negative nondiffusible protein on P, electrochemical equilibrium favors free cations on P and lowers free diffusible anions there."
+    },
+    {
+      "id": "q2424",
+      "selected": "A",
+      "reason": "Apneic oxygenation supports oxygen uptake down the gradient, but without tidal ventilation carbon dioxide clearance cannot match continuing production."
+    },
+    {
+      "id": "q2425",
+      "selected": "B",
+      "reason": "The curve rises from 50% monoprotonation relative to HPO4 at pH 6.8 to 91% at pH 5.8. The additional H+ is 25 times 0.41 = 10.25 mmol/day."
+    },
+    {
+      "id": "q2426",
+      "selected": "A",
+      "reason": "Basal paramediastinal cysts and recurrent pneumothorax, familial renal tumors and fibrofolliculoma histology indicate Birt-Hogg-Dubé syndrome."
+    },
+    {
+      "id": "q2427",
+      "selected": "D",
+      "reason": "The early urinary loss is followed by only 40 mmol over 18 hours. Total sodium excretion is 150 mmol, equal to intake, consistent with postdiuretic sodium retention offsetting the dose's natriuresis."
+    },
+    {
+      "id": "q2428",
+      "selected": "A",
+      "reason": "Metronidazole treats invasive amebic disease, followed by an intraluminal agent such as poorly absorbed paromomycin to eradicate residual intestinal organisms."
+    },
+    {
+      "id": "q2429",
+      "selected": "A",
+      "reason": "Hydrolyzing phosphatidylcholine reverses its inhibition of free cholesterol uptake without a cholesterol ester substrate, indicating that phospholipid cleavage modifies micellar sterol delivery."
+    },
+    {
+      "id": "q2430",
+      "selected": "A",
+      "reason": "Diffuse donor-duct strictures and leaks beyond a patent anastomosis with loss of hepatic arterial flow indicate ischemic injury to the arterial peribiliary circulation. Persistent portal perfusion can preserve much of the hepatocyte compartment. A localized junctional process cannot explain the distribution, portal flow is present, and the biopsy argues against cellular rejection."
+    },
+    {
+      "id": "q2431",
+      "selected": "E",
+      "reason": "Rotor syndrome impairs sinusoidal hepatic uptake/reuptake of bilirubin conjugates and other organic anions. Increased total urinary coproporphyrins and normal liver color differentiate it from Dubin-Johnson syndrome."
+    },
+    {
+      "id": "q2432",
+      "selected": "C",
+      "reason": "Bronchial NET-derived GHRH drives diffuse pituitary somatotroph hyperplasia, which resolves with GH/IGF-1 normalization after removal of the non-GH-producing tumor."
+    },
+    {
+      "id": "q2433",
+      "selected": "A",
+      "reason": "At the same final glucose only prior insulin exposure followed by withdrawal increases glucagon, indicating a beta-cell secretion decrement can signal alpha cells in a nerve-free preparation."
+    },
+    {
+      "id": "q2434",
+      "selected": "B",
+      "reason": "Glucocorticoid receptor blockade improves cortisol-mediated hyperglycemia while reducing feedback, allowing ACTH and cortisol to rise. Inhibiting synthesis would lower cortisol."
+    },
+    {
+      "id": "q2435",
+      "selected": "D",
+      "reason": "The displayed record places M at 8.4 mm, with no cardiac motion, meeting the stated single-scan criterion. L measures 4.3 mm and can be too early to show motion. Uncertain dates or a second observer do not erase the embryo-size distinction."
+    },
+    {
+      "id": "q2436",
+      "selected": "E",
+      "reason": "A distinct GH isoform appearing in late gestation despite maternal pituitary deficiency, tonically circulating and disappearing with the placenta, comes from syncytiotrophoblast."
+    },
+    {
+      "id": "q2437",
+      "selected": "C",
+      "reason": "The classic mucocutaneous triad of nail dystrophy, reticulate pigment and oral leukoplakia with marrow failure indicates dyskeratosis congenita."
+    },
+    {
+      "id": "q2438",
+      "selected": "C",
+      "reason": "Three mmol of glutamine conjugate carry six mmol N atoms; three mmol of glycine conjugate carry three. Difference is three mmol."
+    },
+    {
+      "id": "q2439",
+      "selected": "B",
+      "reason": "Threonine withdrawal increases uncharged tRNA, activating GCN2 and eIF2α phosphorylation without ER stress or heme deficiency."
+    },
+    {
+      "id": "q2440",
+      "selected": "B",
+      "reason": "K recovers from 5% to 78% of baseline after aspirin removal despite no replacement cells. Endothelium can synthesize new cyclooxygenase after irreversible acetylation. The mature platelet preparation is represented by J, whose product remains near baseline inhibition."
+    },
+    {
+      "id": "q2441",
+      "selected": "E",
+      "reason": "Conditioning enrollment on sustained use selects people who tolerated the drug. Early susceptible patients who discontinue are missing even after adjustment for baseline covariates."
+    },
+    {
+      "id": "q2442",
+      "selected": "A",
+      "reason": "All incident cases plus the same random subcohort drawn at baseline, permitting overlap with future cases, is a case-cohort design."
+    },
+    {
+      "id": "q2443",
+      "selected": "B",
+      "reason": "A transmitter near the educator's mouth improves her speech relative to ambient class noise as she moves."
+    },
+    {
+      "id": "q2444",
+      "selected": "D",
+      "reason": "Prepare her in concrete terms, ask what she expects, allow the aunt to accompany her, and let the child stop the visit whenever she chooses."
+    }
+  ]
+}

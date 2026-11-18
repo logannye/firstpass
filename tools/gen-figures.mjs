@@ -8606,6 +8606,121 @@ function assays2404() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="374" height="204" viewBox="0 0 374 204"><rect width="374" height="204" fill="white"/><g font-family="Arial,sans-serif" fill="#223943" font-size="12"><text x="10" y="18" font-size="14" font-weight="bold">Participants by reference assessment</text><rect x="7" y="29" width="359" height="26" fill="#e5eef3"/><text x="14" y="47" font-weight="bold">Paired results</text><text x="230" y="47" text-anchor="middle">With disease</text><text x="319" y="47" text-anchor="middle">No disease</text>' + rows.map((a, i) => '<path d="M7 ' + (57 + i * 28) + ' H366" stroke="#c8d8e0"/><text x="14" y="' + (77 + i * 28) + '">' + a[0] + '</text><text x="230" y="' + (77 + i * 28) + '" text-anchor="middle">' + a[1] + '</text><text x="319" y="' + (77 + i * 28) + '" text-anchor="middle">' + a[2] + '</text>').join('') + '</g></svg>';
 }
 
+function plateletAssays2444() {
+  const rows = [['PF4–heparin IgG binding', 'Positive', 'Positive'], ['Reporter release, test', '4%', '82%'], ['Reporter release, control', '3%', '4%']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="370" height="151" viewBox="0 0 370 151"><rect width="370" height="151" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#253c48"><text x="10" y="18" font-weight="bold" font-size="14">Binding and functional assay results</text><rect x="8" y="30" width="352" height="25" fill="#e5eff4"/><text x="14" y="47">Patient sample</text><text x="231" y="47" text-anchor="middle">S</text><text x="316" y="47" text-anchor="middle">T</text>' + rows.map((a, i) => '<path d="M8 ' + (57 + i * 29) + ' H360" stroke="#cbdbe3"/><text x="14" y="' + (77 + i * 29) + '">' + a[0] + '</text><text x="231" y="' + (77 + i * 29) + '" text-anchor="middle">' + a[1] + '</text><text x="316" y="' + (77 + i * 29) + '" text-anchor="middle">' + a[2] + '</text>').join('') + '</g></svg>';
+}
+function sleepDiaries2444() {
+  const rows = [['Desired sleep period', '11 PM – 7 AM', '11 PM – 7 AM'], ['Usual sleep onset', '10:50 PM', '7:45 PM'], ['Usual final awakening', '4:40 AM', '3:50 AM'], ['Awake after sleep onset', '95 min', '10 min']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="375" height="177" viewBox="0 0 375 177"><rect width="375" height="177" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#253a45"><text x="10" y="18" font-weight="bold" font-size="14">Usual pattern on unrestricted days</text><rect x="8" y="30" width="357" height="25" fill="#e5eef3"/><text x="14" y="48">Diary measure</text><text x="216" y="48" text-anchor="middle">Patient E</text><text x="319" y="48" text-anchor="middle">Patient F</text>' + rows.map((a, i) => '<path d="M8 ' + (57 + i * 28) + ' H365" stroke="#cbdbe3"/><text x="14" y="' + (77 + i * 28) + '">' + a[0] + '</text><text x="216" y="' + (77 + i * 28) + '" text-anchor="middle">' + a[1] + '</text><text x="319" y="' + (77 + i * 28) + '" text-anchor="middle">' + a[2] + '</text>').join('') + '</g></svg>';
+}
+
+function glycogenRecovery2444() {
+  const b = [],
+    x = i => 76 + i * 107,
+    y = v => 208 - .232 * v;
+  b.push(text(238, 20, 'Muscle glycogen during recovery', {
+    size: 15,
+    bold: true
+  }));
+  for (const v of [0, 100, 200, 300, 400, 500, 600, 700]) b.push(line(x(0), y(v), x(3), y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(64, y(v) + 4, v, {
+    anchor: 'end',
+    size: 11
+  }));
+  b.push(line(x(0), y(0), x(0), y(700)), line(x(0), y(0), x(3), y(0)), text(16, 129, 'Glycogen (mmol/kg dry muscle)', {
+    size: 11,
+    rotate: -90
+  }));
+  for (const [a, d, l] of [[[400, 90, 315, 400], '', 'M'], [[400, 90, 485, 620], '6 4', 'N']]) {
+    const ps = a.map((v, i) => [x(i), y(v)]);
+    b.push(path(ps, {
+      w: 2,
+      dash: d || undefined
+    }));
+    for (const [u, v] of ps) b.push(circle(u, v, 3, {
+      stroke: '#222',
+      fill: d ? 'white' : '#222'
+    }));
+    b.push(text(x(3) + 12, y(a.at(-1)) + 4, l, {
+      size: 13,
+      bold: true,
+      anchor: 'start'
+    }));
+  }
+  ['Rested', 'Postexercise', '24 h', '48 h'].forEach((l, i) => b.push(text(x(i), 228, l, {
+    size: 11
+  })));
+  return doc(448, 246, b);
+}
+function chamberTraces2444() {
+  const b = [],
+    x = t => 65 + t * 155,
+    y = v => 202 - v * 5.35;
+  b.push(text(242, 20, 'Intracardiac catheter pressures', {
+    size: 15,
+    bold: true
+  }));
+  for (const v of [0, 5, 10, 15, 20, 25, 30]) b.push(line(x(0), y(v), x(2.15), y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(53, y(v) + 4, v, {
+    anchor: 'end',
+    size: 11
+  }));
+  b.push(line(x(0), y(0), x(0), y(30)), line(x(0), y(0), x(2.15), y(0)), text(17, 126, 'Pressure (mm Hg)', {
+    rotate: -90,
+    size: 12
+  }));
+  const waves = [[[0, 11], [.08, 13], [.15, 22], [.21, 26], [.29, 25], [.36, 20], [.42, 16], [.44, 14], [.46, 16], [.51, 15.5], [.63, 13.5], [.8, 11.5], [.88, 11]], [[0, 3], [.055, 5], [.12, 19], [.19, 26], [.27, 25], [.33, 22], [.4, 13], [.46, 5], [.51, 2], [.65, 2], [.77, 3], [.82, 4], [.88, 3]]];
+  waves.forEach((wave, k) => {
+    const offset = k * 1.12,
+      seq = [];
+    for (const [t, v] of wave) seq.push([x(offset + t), y(v)]);
+    b.push(path(seq, {
+      w: 2.2
+    }), text(x(offset + .44), 247, 'Position ' + (k + 1), {
+      bold: true,
+      size: 12
+    }));
+    for (const [t, l] of [[0, '0'], [.4, '0.4'], [.8, '0.8']]) b.push(text(x(offset + t), 219, l, {
+      size: 10
+    }));
+  });
+  b.push(text(235, 265, 'Time in each recording (s)', {
+    size: 12
+  }));
+  return doc(445, 278, b);
+}
+
+function phosphate2425() {
+  let a = '';
+  const x = n => 68 + (n - 5.4) * 140,
+    y = n => 196 - n * 1.42;
+  for (const v of [0, 25, 50, 75, 100]) a += '<path d="M68 ' + y(v) + ' H376" stroke="#dadfe1"/><text x="57" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>';
+  for (const p of [5.4, 5.8, 6.2, 6.6, 7.0, 7.4]) a += '<text x="' + x(p) + '" y="215" text-anchor="middle">' + p.toFixed(1) + '</text>';
+  let curve = [];
+  for (let i = 0; i <= 100; i++) {
+    const p = 5.4 + i * .020;
+    curve.push(x(p) + ',' + y(100 / (1 + Math.pow(10, p - 6.8))));
+  }
+  for (const [p, n] of [[5.8, 91], [6.8, 50]]) {
+    a += '<path d="M' + x(p) + ' 196 V' + y(n) + '" stroke="#6d7d88" stroke-dasharray="3 3"/><circle cx="' + x(p) + '" cy="' + y(n) + '" r="4" fill="#855440"/><text x="' + (x(p) + 10) + '" y="' + (y(n) - 7) + '">' + p.toFixed(1) + ' / ' + n + '%</text>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 256" width="420" height="256"><rect width="420" height="256" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#283e49"><text x="18" y="26">Fraction of urinary phosphate present as H₂PO₄⁻ (%)</text>' + a + '<path d="M68 48 V196 H376" fill="none" stroke="#263e4a"/><polyline fill="none" stroke="#285e6f" stroke-width="2.6" points="' + curve.join(' ') + '"/><text x="217" y="241" text-anchor="middle">Urine pH</text></g></svg>';
+}
+
+function scanRecords2444() {
+  const rows = [['Embryo identified', 'Yes', 'Yes'], ['Crown–rump length', '4.3 mm', '8.4 mm'], ['Cardiac motion', 'Absent', 'Absent']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="378" height="146" viewBox="0 0 378 146"><rect width="378" height="146" fill="#fff"/><g font-family="Arial,sans-serif" fill="#233b46" font-size="13"><text x="10" y="19" font-size="15" font-weight="bold">Transvaginal ultrasound findings</text><rect x="8" y="29" width="362" height="27" fill="#e0edf2"/><text x="14" y="47">Initial examination</text><text x="218" y="47">Patient L</text><text x="299" y="47">Patient M</text>' + rows.map((r, i) => '<path d="M8 ' + (57 + 29 * i) + ' H370" stroke="#c8d5dd"/><text x="14" y="' + (76 + 29 * i) + '">' + r[0] + '</text><text x="242" y="' + (76 + 29 * i) + '" text-anchor="middle">' + r[1] + '</text><text x="323" y="' + (76 + 29 * i) + '" text-anchor="middle">' + r[2] + '</text>').join('') + '</g></svg>';
+}
+function washout2444() {
+  const rows = [['Before exposure', '100', '100'], ['After washout, 0 h', '6', '5'], ['After washout, 24 h', '8', '78']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="374" height="148" viewBox="0 0 374 148"><rect width="374" height="148" fill="white"/><g font-family="Arial,sans-serif" fill="#233843" font-size="13"><text x="11" y="19" font-size="14" font-weight="bold">Product formation (% of baseline)</text><rect x="7" y="29" width="360" height="27" fill="#e4eef2"/><text x="14" y="47">Time</text><text x="212" y="47">Culture J</text><text x="294" y="47">Culture K</text>' + rows.map((r, i) => '<path d="M7 ' + (57 + 29 * i) + ' H367" stroke="#ccdce3"/><text x="14" y="' + (76 + 29 * i) + '">' + r[0] + '</text><text x="237" y="' + (76 + 29 * i) + '" text-anchor="middle">' + r[1] + '</text><text x="320" y="' + (76 + 29 * i) + '" text-anchor="middle">' + r[2] + '</text>').join('') + '</g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -8954,6 +9069,13 @@ export const FIGURES = {
   'q2392-response.svg': calcium2392,
   'q2395-steady-state.svg': clamp2404,
   'q2401-paired-assays.svg': assays2404,
+  'q2406-immune-assays.svg': plateletAssays2444,
+  'q2411-sleep-records.svg': sleepDiaries2444,
+  'q2416-muscle-stores.svg': glycogenRecovery2444,
+  'q2420-pressure-records.svg': chamberTraces2444,
+  'q2425-buffer.svg': phosphate2425,
+  'q2435-initial-records.svg': scanRecords2444,
+  'q2440-washout.svg': washout2444,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
