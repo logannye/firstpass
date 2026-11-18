@@ -2,5 +2,2096 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q2445",
+      "questionHash": "bf03863b70318f9c5d42868e1ebf8d8ed4625ef67daffbd24982c28831733ace",
+      "parts": {
+        "point": "The initial osmotic effect of a carbohydrate supplement depends on the number of dissolved molecules. A glucose polymer can supply many digestible glucose units per osmotically active particle, and hydrolysis increases particle number.",
+        "right": "For ten glucose units, X contributes ten particles, whereas Y begins with one. Splitting that chain once produces two particles. Thus the initial contribution is lower and doubles after cleavage, remaining below that of free glucose.",
+        "wrong": {
+          "A": "Equal numbers of glucose units do not mean equal numbers of dissolved particles. Polymer molecules each contribute a particle before cleavage.",
+          "B": "Intact chains supply fewer particles than the same number of free units. Breaking the chains increases the particle count.",
+          "D": "Equality would require complete hydrolysis to individual glucose molecules. Each chain yields only two fragments here.",
+          "E": "The total number of glucose units stays fixed, but each cleavage increases the count of dissolved carbohydrate particles."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The initial osmotic effect of a carbohydrate supplement depends on the number of dissolved molecules. A glucose polymer can supply many digestible glucose units per osmotically active particle, and hydrolysis increases particle number.",
+          "page": null,
+          "note": "Human milk fortification and carbohydrate-dependent osmolality, https://pubmed.ncbi.nlm.nih.gov/26863130/. Idealized equal-unit chain cleavage and ratios follow from the stipulated case."
+        },
+        {
+          "part": "right",
+          "statement": "For ten glucose units, X contributes ten particles, whereas Y begins with one. Splitting that chain once produces two particles. Thus the initial contribution is lower and doubles after cleavage, remaining below that of free glucose.",
+          "page": null,
+          "note": "Human milk fortification and carbohydrate-dependent osmolality, https://pubmed.ncbi.nlm.nih.gov/26863130/. Idealized equal-unit chain cleavage and ratios follow from the stipulated case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Equal numbers of glucose units do not mean equal numbers of dissolved particles. Polymer molecules each contribute a particle before cleavage.",
+          "page": null,
+          "note": "Human milk fortification and carbohydrate-dependent osmolality, https://pubmed.ncbi.nlm.nih.gov/26863130/. Idealized equal-unit chain cleavage and ratios follow from the stipulated case."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Intact chains supply fewer particles than the same number of free units. Breaking the chains increases the particle count.",
+          "page": null,
+          "note": "Human milk fortification and carbohydrate-dependent osmolality, https://pubmed.ncbi.nlm.nih.gov/26863130/. Idealized equal-unit chain cleavage and ratios follow from the stipulated case."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Equality would require complete hydrolysis to individual glucose molecules. Each chain yields only two fragments here.",
+          "page": null,
+          "note": "Human milk fortification and carbohydrate-dependent osmolality, https://pubmed.ncbi.nlm.nih.gov/26863130/. Idealized equal-unit chain cleavage and ratios follow from the stipulated case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The total number of glucose units stays fixed, but each cleavage increases the count of dissolved carbohydrate particles.",
+          "page": null,
+          "note": "Human milk fortification and carbohydrate-dependent osmolality, https://pubmed.ncbi.nlm.nih.gov/26863130/. Idealized equal-unit chain cleavage and ratios follow from the stipulated case."
+        }
+      ]
+    },
+    {
+      "id": "q2446",
+      "questionHash": "895a157b706b5ae2ab7beb60f0a18d35d5119409bf47c7a4b4e71e49376c51e7",
+      "parts": {
+        "point": "Rapid absorption of a supplemental iron bolus can transiently deliver iron to plasma faster than transferrin loads it. This can produce detectable non-transferrin-bound iron even without chronic iron overload.",
+        "right": "The small iron fraction appears soon after the fasting bolus and then disappears. The timing and unchanged ferritin fit transient handling of newly absorbed iron rather than sustained expansion of stores.",
+        "wrong": {
+          "A": "Ferritin is a large storage protein. Its release would not selectively produce a small iron fraction after transferrin is removed, and there is no evidence of hemolysis.",
+          "C": "Additional unoccupied carrier would favor binding of incoming iron rather than appearance of a non-transferrin-bound pool.",
+          "D": "Hemoglobin is a protein-bound iron source, and there is no evidence of red cell destruction. The transient signal follows rapid intestinal delivery.",
+          "E": "A stable increase in stores does not account for a brief circulating fraction that vanishes by the next day with no change in ferritin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Rapid absorption of a supplemental iron bolus can transiently deliver iron to plasma faster than transferrin loads it. This can produce detectable non-transferrin-bound iron even without chronic iron overload.",
+          "page": null,
+          "note": "Randomized human oral supplemental/fortification iron study measuring non-transferrin-bound iron, https://pubmed.ncbi.nlm.nih.gov/25057155/."
+        },
+        {
+          "part": "right",
+          "statement": "The small iron fraction appears soon after the fasting bolus and then disappears. The timing and unchanged ferritin fit transient handling of newly absorbed iron rather than sustained expansion of stores.",
+          "page": null,
+          "note": "Randomized human oral supplemental/fortification iron study measuring non-transferrin-bound iron, https://pubmed.ncbi.nlm.nih.gov/25057155/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Ferritin is a large storage protein. Its release would not selectively produce a small iron fraction after transferrin is removed, and there is no evidence of hemolysis.",
+          "page": null,
+          "note": "Randomized human oral supplemental/fortification iron study measuring non-transferrin-bound iron, https://pubmed.ncbi.nlm.nih.gov/25057155/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Additional unoccupied carrier would favor binding of incoming iron rather than appearance of a non-transferrin-bound pool.",
+          "page": null,
+          "note": "Randomized human oral supplemental/fortification iron study measuring non-transferrin-bound iron, https://pubmed.ncbi.nlm.nih.gov/25057155/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hemoglobin is a protein-bound iron source, and there is no evidence of red cell destruction. The transient signal follows rapid intestinal delivery.",
+          "page": null,
+          "note": "Randomized human oral supplemental/fortification iron study measuring non-transferrin-bound iron, https://pubmed.ncbi.nlm.nih.gov/25057155/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A stable increase in stores does not account for a brief circulating fraction that vanishes by the next day with no change in ferritin.",
+          "page": null,
+          "note": "Randomized human oral supplemental/fortification iron study measuring non-transferrin-bound iron, https://pubmed.ncbi.nlm.nih.gov/25057155/."
+        }
+      ]
+    },
+    {
+      "id": "q2447",
+      "questionHash": "3ba6d2387b8939c890789f0fc80778ca997c91e1e4a32efe6656f01c3745ff28",
+      "parts": {
+        "point": "Free immunoglobulin light chains are normally cleared in part by the kidneys. Reduced filtration can raise both kappa and lambda and changes the appropriate reference interval for their ratio.",
+        "right": "Both chains rise together with reduced kidney function, the adjusted ratio remains stable and immunofixation is negative. Reduced clearance is the best explanation for the measured pattern.",
+        "wrong": {
+          "A": "A kappa-restricted clone tends to raise the ratio beyond the kidney-adjusted interval. No monoclonal protein is detected.",
+          "B": "A lambda-restricted clone tends to lower the kappa-to-lambda ratio. Both chains are raised proportionately here.",
+          "D": "Selective kappa loss does not explain the parallel rise of both circulating chains as filtration declines.",
+          "E": "Decreased synthesis would not be expected to increase both free light chains in blood."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Free immunoglobulin light chains are normally cleared in part by the kidneys. Reduced filtration can raise both kappa and lambda and changes the appropriate reference interval for their ratio.",
+          "page": null,
+          "note": "Population-based iStopMM study of kidney function and free light chain reference intervals, https://pmc.ncbi.nlm.nih.gov/articles/PMC9470548/."
+        },
+        {
+          "part": "right",
+          "statement": "Both chains rise together with reduced kidney function, the adjusted ratio remains stable and immunofixation is negative. Reduced clearance is the best explanation for the measured pattern.",
+          "page": null,
+          "note": "Population-based iStopMM study of kidney function and free light chain reference intervals, https://pmc.ncbi.nlm.nih.gov/articles/PMC9470548/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A kappa-restricted clone tends to raise the ratio beyond the kidney-adjusted interval. No monoclonal protein is detected.",
+          "page": null,
+          "note": "Population-based iStopMM study of kidney function and free light chain reference intervals, https://pmc.ncbi.nlm.nih.gov/articles/PMC9470548/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A lambda-restricted clone tends to lower the kappa-to-lambda ratio. Both chains are raised proportionately here.",
+          "page": null,
+          "note": "Population-based iStopMM study of kidney function and free light chain reference intervals, https://pmc.ncbi.nlm.nih.gov/articles/PMC9470548/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Selective kappa loss does not explain the parallel rise of both circulating chains as filtration declines.",
+          "page": null,
+          "note": "Population-based iStopMM study of kidney function and free light chain reference intervals, https://pmc.ncbi.nlm.nih.gov/articles/PMC9470548/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Decreased synthesis would not be expected to increase both free light chains in blood.",
+          "page": null,
+          "note": "Population-based iStopMM study of kidney function and free light chain reference intervals, https://pmc.ncbi.nlm.nih.gov/articles/PMC9470548/."
+        }
+      ]
+    },
+    {
+      "id": "q2448",
+      "questionHash": "397412d7fe7e88b4e5864467632dedda295246d0635dcf9b6181e7ced86903dc",
+      "parts": {
+        "point": "Pure white cell aplasia is a rare cause of profound neutropenia with marked loss of granulocytic precursors and relative preservation of erythroid and megakaryocytic lineages. It can accompany thymoma.",
+        "right": "The absence of granulopoiesis in a patient with isolated severe neutropenia supports selective marrow failure. A peripheral loss mechanism alone would not explain the missing precursors.",
+        "wrong": {
+          "A": "Global aplastic anemia usually causes multilineage cytopenias and a generally hypocellular marrow. Erythroid and megakaryocytic production are preserved.",
+          "B": "This mechanism should leave marrow precursors present or increased. The profound loss of granulocytic precursors points to selective production failure.",
+          "C": "Infiltration would be visible in the sampled marrow and would be less likely to eliminate only granulocytic precursors.",
+          "D": "This thymoma-associated disorder selectively reduces erythroid precursors and reticulocytes. The missing lineage here is granulocytic.",
+          "F": "A congenital disorder usually manifests much earlier and often shows a block at a particular myeloid stage. Her previously well adult course and near-absence of precursors favor acquired pure white cell aplasia."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pure white cell aplasia is a rare cause of profound neutropenia with marked loss of granulocytic precursors and relative preservation of erythroid and megakaryocytic lineages. It can accompany thymoma.",
+          "page": null,
+          "note": "Thymoma-associated pure white cell aplasia with marrow findings, https://pubmed.ncbi.nlm.nih.gov/40126223/."
+        },
+        {
+          "part": "right",
+          "statement": "The absence of granulopoiesis in a patient with isolated severe neutropenia supports selective marrow failure. A peripheral loss mechanism alone would not explain the missing precursors.",
+          "page": null,
+          "note": "Thymoma-associated pure white cell aplasia with marrow findings, https://pubmed.ncbi.nlm.nih.gov/40126223/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Global aplastic anemia usually causes multilineage cytopenias and a generally hypocellular marrow. Erythroid and megakaryocytic production are preserved.",
+          "page": null,
+          "note": "Thymoma-associated pure white cell aplasia with marrow findings, https://pubmed.ncbi.nlm.nih.gov/40126223/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This mechanism should leave marrow precursors present or increased. The profound loss of granulocytic precursors points to selective production failure.",
+          "page": null,
+          "note": "Thymoma-associated pure white cell aplasia with marrow findings, https://pubmed.ncbi.nlm.nih.gov/40126223/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Infiltration would be visible in the sampled marrow and would be less likely to eliminate only granulocytic precursors.",
+          "page": null,
+          "note": "Thymoma-associated pure white cell aplasia with marrow findings, https://pubmed.ncbi.nlm.nih.gov/40126223/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This thymoma-associated disorder selectively reduces erythroid precursors and reticulocytes. The missing lineage here is granulocytic.",
+          "page": null,
+          "note": "Thymoma-associated pure white cell aplasia with marrow findings, https://pubmed.ncbi.nlm.nih.gov/40126223/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "A congenital disorder usually manifests much earlier and often shows a block at a particular myeloid stage. Her previously well adult course and near-absence of precursors favor acquired pure white cell aplasia.",
+          "page": null,
+          "note": "Thymoma-associated pure white cell aplasia with marrow findings, https://pubmed.ncbi.nlm.nih.gov/40126223/."
+        }
+      ]
+    },
+    {
+      "id": "q2449",
+      "questionHash": "7aba9a8e53b203e51429cc86830aa0b5084b0818ad4e567c395127fd430b7ed0",
+      "parts": {
+        "point": "Hepcidin reduces iron export from macrophages by regulating ferroportin. Iron recycled from erythrocytes can therefore remain in the macrophage instead of returning to transferrin in plasma.",
+        "right": "Curve B shows lower extracellular recovery at every time after the equal starting load. That pattern is consistent with reduced export from iron-recycling macrophages after hepcidin exposure.",
+        "wrong": {
+          "A": "Curve A does show more transfer, but hepcidin reduces the availability of the iron exporter and should limit release.",
+          "B": "Curve A has greater recovery of the intracellular label outside the cells. That is opposite to the effect predicted from impaired export.",
+          "C": "The lower curve could reflect less extracellular label, but the established action of hepcidin is on cellular iron export. The transferrin supply was matched.",
+          "E": "Initial uptake is equivalent and the treatment begins after the cells have ingested the erythrocytes. The difference develops during label release."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hepcidin reduces iron export from macrophages by regulating ferroportin. Iron recycled from erythrocytes can therefore remain in the macrophage instead of returning to transferrin in plasma.",
+          "page": 209,
+          "note": "Primary macrophage erythrophagocytosis and hepcidin-regulated iron release, https://pubmed.ncbi.nlm.nih.gov/15665091/. Data are illustrative."
+        },
+        {
+          "part": "right",
+          "statement": "Curve B shows lower extracellular recovery at every time after the equal starting load. That pattern is consistent with reduced export from iron-recycling macrophages after hepcidin exposure.",
+          "page": null,
+          "note": "Primary macrophage erythrophagocytosis and hepcidin-regulated iron release, https://pubmed.ncbi.nlm.nih.gov/15665091/. Data are illustrative."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Curve A does show more transfer, but hepcidin reduces the availability of the iron exporter and should limit release.",
+          "page": null,
+          "note": "Primary macrophage erythrophagocytosis and hepcidin-regulated iron release, https://pubmed.ncbi.nlm.nih.gov/15665091/. Data are illustrative."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Curve A has greater recovery of the intracellular label outside the cells. That is opposite to the effect predicted from impaired export.",
+          "page": null,
+          "note": "Primary macrophage erythrophagocytosis and hepcidin-regulated iron release, https://pubmed.ncbi.nlm.nih.gov/15665091/. Data are illustrative."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The lower curve could reflect less extracellular label, but the established action of hepcidin is on cellular iron export. The transferrin supply was matched.",
+          "page": null,
+          "note": "Primary macrophage erythrophagocytosis and hepcidin-regulated iron release, https://pubmed.ncbi.nlm.nih.gov/15665091/. Data are illustrative."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Initial uptake is equivalent and the treatment begins after the cells have ingested the erythrocytes. The difference develops during label release.",
+          "page": null,
+          "note": "Primary macrophage erythrophagocytosis and hepcidin-regulated iron release, https://pubmed.ncbi.nlm.nih.gov/15665091/. Data are illustrative."
+        }
+      ]
+    },
+    {
+      "id": "q2450",
+      "questionHash": "cbe464ad4a2d8dd6035b548f176461daca73f2e6343c04c342392608f026f3b1",
+      "parts": {
+        "point": "The superior vestibular nerve division carries input from the horizontal and anterior canals and the utricle. Selective involvement can impair those canal responses while sparing the posterior canal and hearing.",
+        "right": "The abrupt sustained peripheral vestibular syndrome and the distribution of left-sided canal abnormalities support superior division vestibular neuritis. A posterior-canal deficit would instead point toward the inferior division.",
+        "wrong": {
+          "A": "Bilateral disease would affect responses on both sides and often causes oscillopsia during movement. The deficits here form a sharply unilateral branch pattern.",
+          "B": "An isolated cochlear lesion would affect hearing while sparing the canal reflexes. Her audiogram is normal.",
+          "C": "The inferior division primarily serves the posterior canal and saccule. The posterior canal response is preserved.",
+          "E": "The abnormal corrective saccades follow rapid stimulation of two left-sided canals. The right-sided responses are preserved."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The superior vestibular nerve division carries input from the horizontal and anterior canals and the utricle. Selective involvement can impair those canal responses while sparing the posterior canal and hearing.",
+          "page": null,
+          "note": "Human branch-specific vestibular neuritis patterns using VEMP and video head impulse testing, https://pubmed.ncbi.nlm.nih.gov/42039307/."
+        },
+        {
+          "part": "right",
+          "statement": "The abrupt sustained peripheral vestibular syndrome and the distribution of left-sided canal abnormalities support superior division vestibular neuritis. A posterior-canal deficit would instead point toward the inferior division.",
+          "page": null,
+          "note": "Human branch-specific vestibular neuritis patterns using VEMP and video head impulse testing, https://pubmed.ncbi.nlm.nih.gov/42039307/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bilateral disease would affect responses on both sides and often causes oscillopsia during movement. The deficits here form a sharply unilateral branch pattern.",
+          "page": null,
+          "note": "Human branch-specific vestibular neuritis patterns using VEMP and video head impulse testing, https://pubmed.ncbi.nlm.nih.gov/42039307/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An isolated cochlear lesion would affect hearing while sparing the canal reflexes. Her audiogram is normal.",
+          "page": null,
+          "note": "Human branch-specific vestibular neuritis patterns using VEMP and video head impulse testing, https://pubmed.ncbi.nlm.nih.gov/42039307/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The inferior division primarily serves the posterior canal and saccule. The posterior canal response is preserved.",
+          "page": null,
+          "note": "Human branch-specific vestibular neuritis patterns using VEMP and video head impulse testing, https://pubmed.ncbi.nlm.nih.gov/42039307/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The abnormal corrective saccades follow rapid stimulation of two left-sided canals. The right-sided responses are preserved.",
+          "page": null,
+          "note": "Human branch-specific vestibular neuritis patterns using VEMP and video head impulse testing, https://pubmed.ncbi.nlm.nih.gov/42039307/."
+        }
+      ]
+    },
+    {
+      "id": "q2451",
+      "questionHash": "ec3264faffa09616493a7d9c492cfa78a120da7ba90c279b78d863ce4a82eba5",
+      "parts": {
+        "point": "Whipple disease due to Tropheryma whipplei can involve the intestine, joints and central nervous system. Oculomasticatory myorhythmia is a particularly characteristic neurologic manifestation.",
+        "right": "The rhythmic eye and jaw movements and supranuclear gaze limitation link the neurologic illness to his long preceding migratory arthralgias, weight loss and bulky stools.",
+        "wrong": {
+          "A": "This can cause bulbar symptoms, sleep disturbance and abnormal movements. The coupled ocular-jaw rhythm with chronic migratory arthralgia and intestinal malabsorption favors Whipple disease.",
+          "B": "Chorea produces irregular, nonrhythmic movements. It does not explain this stereotyped ocular-masticatory rhythm or the malabsorptive illness.",
+          "C": "Vertical gaze palsy and gait dysfunction fit, but rhythmic coupling of vergence to jaw contractions and the intestinal and joint manifestations point elsewhere.",
+          "E": "Wilson disease can cause dystonia, cognitive change and liver disease. The unusual coupled rhythm plus chronic malabsorptive and arthralgic symptoms is more typical of another disorder."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Whipple disease due to Tropheryma whipplei can involve the intestine, joints and central nervous system. Oculomasticatory myorhythmia is a particularly characteristic neurologic manifestation.",
+          "page": 388,
+          "note": "Original description of oculomasticatory myorhythmia in CNS Whipple disease, https://pubmed.ncbi.nlm.nih.gov/2434019/."
+        },
+        {
+          "part": "right",
+          "statement": "The rhythmic eye and jaw movements and supranuclear gaze limitation link the neurologic illness to his long preceding migratory arthralgias, weight loss and bulky stools.",
+          "page": null,
+          "note": "Original description of oculomasticatory myorhythmia in CNS Whipple disease, https://pubmed.ncbi.nlm.nih.gov/2434019/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This can cause bulbar symptoms, sleep disturbance and abnormal movements. The coupled ocular-jaw rhythm with chronic migratory arthralgia and intestinal malabsorption favors Whipple disease.",
+          "page": null,
+          "note": "Original description of oculomasticatory myorhythmia in CNS Whipple disease, https://pubmed.ncbi.nlm.nih.gov/2434019/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Chorea produces irregular, nonrhythmic movements. It does not explain this stereotyped ocular-masticatory rhythm or the malabsorptive illness.",
+          "page": null,
+          "note": "Original description of oculomasticatory myorhythmia in CNS Whipple disease, https://pubmed.ncbi.nlm.nih.gov/2434019/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Vertical gaze palsy and gait dysfunction fit, but rhythmic coupling of vergence to jaw contractions and the intestinal and joint manifestations point elsewhere.",
+          "page": null,
+          "note": "Original description of oculomasticatory myorhythmia in CNS Whipple disease, https://pubmed.ncbi.nlm.nih.gov/2434019/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Wilson disease can cause dystonia, cognitive change and liver disease. The unusual coupled rhythm plus chronic malabsorptive and arthralgic symptoms is more typical of another disorder.",
+          "page": null,
+          "note": "Original description of oculomasticatory myorhythmia in CNS Whipple disease, https://pubmed.ncbi.nlm.nih.gov/2434019/."
+        }
+      ]
+    },
+    {
+      "id": "q2452",
+      "questionHash": "fca32429689c9b72c1114272750815ed1e3f630d401deecd89b639549bee9a81",
+      "parts": {
+        "point": "Bilateral cortical auditory injury can abolish conscious hearing despite transmission through the cochleae and brainstem. A unilateral cortical lesion is generally insufficient because auditory representation is bilateral.",
+        "right": "The second event, following injury to one superior temporal region, can interrupt the remaining primary auditory cortex. Preserved emissions, acoustic reflexes and brainstem responses localize the deficit above the tested pathways.",
+        "wrong": {
+          "A": "Conductive hearing impairment from middle ear fluid would usually alter the ear examination and could affect emissions and acoustic reflexes. It does not fit the normal peripheral testing.",
+          "B": "Preserved otoacoustic emissions argue for functioning outer hair cells. A new cortical lesion can abolish sound awareness while sparing peripheral responses.",
+          "D": "A dominant angular gyrus lesion can disturb reading and writing. She can use written language and cannot consciously detect even nonverbal sounds.",
+          "E": "A motor speech disorder would affect expression but would not make loud environmental sounds inaudible.",
+          "F": "A unilateral peripheral lesion does not explain bilateral deafness, and robust bilateral brainstem responses argue against it."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bilateral cortical auditory injury can abolish conscious hearing despite transmission through the cochleae and brainstem. A unilateral cortical lesion is generally insufficient because auditory representation is bilateral.",
+          "page": 508,
+          "note": "Clinical and neurophysiologic case of bilateral Heschl gyrus infarction, https://pmc.ncbi.nlm.nih.gov/articles/PMC5368354/."
+        },
+        {
+          "part": "right",
+          "statement": "The second event, following injury to one superior temporal region, can interrupt the remaining primary auditory cortex. Preserved emissions, acoustic reflexes and brainstem responses localize the deficit above the tested pathways.",
+          "page": null,
+          "note": "Clinical and neurophysiologic case of bilateral Heschl gyrus infarction, https://pmc.ncbi.nlm.nih.gov/articles/PMC5368354/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Conductive hearing impairment from middle ear fluid would usually alter the ear examination and could affect emissions and acoustic reflexes. It does not fit the normal peripheral testing.",
+          "page": null,
+          "note": "Clinical and neurophysiologic case of bilateral Heschl gyrus infarction, https://pmc.ncbi.nlm.nih.gov/articles/PMC5368354/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Preserved otoacoustic emissions argue for functioning outer hair cells. A new cortical lesion can abolish sound awareness while sparing peripheral responses.",
+          "page": null,
+          "note": "Clinical and neurophysiologic case of bilateral Heschl gyrus infarction, https://pmc.ncbi.nlm.nih.gov/articles/PMC5368354/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A dominant angular gyrus lesion can disturb reading and writing. She can use written language and cannot consciously detect even nonverbal sounds.",
+          "page": null,
+          "note": "Clinical and neurophysiologic case of bilateral Heschl gyrus infarction, https://pmc.ncbi.nlm.nih.gov/articles/PMC5368354/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A motor speech disorder would affect expression but would not make loud environmental sounds inaudible.",
+          "page": null,
+          "note": "Clinical and neurophysiologic case of bilateral Heschl gyrus infarction, https://pmc.ncbi.nlm.nih.gov/articles/PMC5368354/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "A unilateral peripheral lesion does not explain bilateral deafness, and robust bilateral brainstem responses argue against it.",
+          "page": null,
+          "note": "Clinical and neurophysiologic case of bilateral Heschl gyrus infarction, https://pmc.ncbi.nlm.nih.gov/articles/PMC5368354/."
+        }
+      ]
+    },
+    {
+      "id": "q2453",
+      "questionHash": "d14d01ddab9f07aebc761fe6b4339786865041008d076c39a0e0d578b44817cb",
+      "parts": {
+        "point": "The vestibulo-ocular reflex stabilizes vision on the stationary world by moving the eyes against head rotation. Tracking a target that moves with the head requires reducing that compensatory eye movement.",
+        "right": "He stabilizes gaze normally on the room-fixed target but cannot suppress the compensatory movement when the target travels with his head. Cerebellar pursuit and vestibular control contribute to this cancellation.",
+        "wrong": {
+          "A": "His full gaze range and coordinated compensatory movement show that the ocular motor apparatus can generate horizontal conjugate movements.",
+          "B": "The reflex works with the room-fixed target and persists during the second task. The deficit is its inappropriate expression for that target.",
+          "D": "He can see and maintain fixation on a stationary external target. A generalized cortical visual deficit would affect both tasks."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The vestibulo-ocular reflex stabilizes vision on the stationary world by moving the eyes against head rotation. Tracking a target that moves with the head requires reducing that compensatory eye movement.",
+          "page": null,
+          "note": "Primary floccular/parafloccular lesion study linking pursuit and visual suppression of vestibular responses, https://pubmed.ncbi.nlm.nih.gov/11826056/."
+        },
+        {
+          "part": "right",
+          "statement": "He stabilizes gaze normally on the room-fixed target but cannot suppress the compensatory movement when the target travels with his head. Cerebellar pursuit and vestibular control contribute to this cancellation.",
+          "page": null,
+          "note": "Primary floccular/parafloccular lesion study linking pursuit and visual suppression of vestibular responses, https://pubmed.ncbi.nlm.nih.gov/11826056/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "His full gaze range and coordinated compensatory movement show that the ocular motor apparatus can generate horizontal conjugate movements.",
+          "page": null,
+          "note": "Primary floccular/parafloccular lesion study linking pursuit and visual suppression of vestibular responses, https://pubmed.ncbi.nlm.nih.gov/11826056/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The reflex works with the room-fixed target and persists during the second task. The deficit is its inappropriate expression for that target.",
+          "page": null,
+          "note": "Primary floccular/parafloccular lesion study linking pursuit and visual suppression of vestibular responses, https://pubmed.ncbi.nlm.nih.gov/11826056/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "He can see and maintain fixation on a stationary external target. A generalized cortical visual deficit would affect both tasks.",
+          "page": null,
+          "note": "Primary floccular/parafloccular lesion study linking pursuit and visual suppression of vestibular responses, https://pubmed.ncbi.nlm.nih.gov/11826056/."
+        }
+      ]
+    },
+    {
+      "id": "q2454",
+      "questionHash": "6eb1d5e1bbf2583a92ca1f27a8884160cf007f73aba227c0dc80bd83f1c8a73b",
+      "parts": {
+        "point": "A change in visual sensitivity that precedes measured saccade onset cannot be explained solely by retinal image motion during the saccade. Both movement-related and visually driven processes can contribute around the time of a saccade.",
+        "right": "At −30 ms, detection is 66% during actual saccade trials and 90% with matched replay, a difference of 24 percentage points. No retinal image displacement has yet occurred in either trial. Suppression during the displacement itself is less discriminating because retinal motion occurs in both conditions.",
+        "wrong": {
+          "A": "The pre-onset rates differ appreciably and neither retinal image has moved yet. The common baseline earlier in the trial is not the requested time.",
+          "B": "Seven points is the difference at 30 ms after onset. The question asks about the preceding interval.",
+          "C": "The curves differ by 17 points at onset, when image motion begins. The pre-onset comparison has a different magnitude and cannot be explained by the subsequent displacement.",
+          "E": "The size is correct, but the image displacement has not begun at the specified time in either condition. It cannot account for the anticipatory difference.",
+          "F": "Forty-two points is the difference between the actual-trial baseline and its onset minimum, not the between-condition difference 30 ms before movement."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A change in visual sensitivity that precedes measured saccade onset cannot be explained solely by retinal image motion during the saccade. Both movement-related and visually driven processes can contribute around the time of a saccade.",
+          "page": null,
+          "note": "Psychophysical study of extraretinal effects on saccadic suppression, https://pmc.ncbi.nlm.nih.gov/articles/PMC6773104/. The schematic does not claim a purely extraretinal origin."
+        },
+        {
+          "part": "right",
+          "statement": "At −30 ms, detection is 66% during actual saccade trials and 90% with matched replay, a difference of 24 percentage points. No retinal image displacement has yet occurred in either trial. Suppression during the displacement itself is less discriminating because retinal motion occurs in both conditions.",
+          "page": null,
+          "note": "Psychophysical study of extraretinal effects on saccadic suppression, https://pmc.ncbi.nlm.nih.gov/articles/PMC6773104/. The schematic does not claim a purely extraretinal origin."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The pre-onset rates differ appreciably and neither retinal image has moved yet. The common baseline earlier in the trial is not the requested time.",
+          "page": null,
+          "note": "Psychophysical study of extraretinal effects on saccadic suppression, https://pmc.ncbi.nlm.nih.gov/articles/PMC6773104/. The schematic does not claim a purely extraretinal origin."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Seven points is the difference at 30 ms after onset. The question asks about the preceding interval.",
+          "page": null,
+          "note": "Psychophysical study of extraretinal effects on saccadic suppression, https://pmc.ncbi.nlm.nih.gov/articles/PMC6773104/. The schematic does not claim a purely extraretinal origin."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The curves differ by 17 points at onset, when image motion begins. The pre-onset comparison has a different magnitude and cannot be explained by the subsequent displacement.",
+          "page": null,
+          "note": "Psychophysical study of extraretinal effects on saccadic suppression, https://pmc.ncbi.nlm.nih.gov/articles/PMC6773104/. The schematic does not claim a purely extraretinal origin."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The size is correct, but the image displacement has not begun at the specified time in either condition. It cannot account for the anticipatory difference.",
+          "page": null,
+          "note": "Psychophysical study of extraretinal effects on saccadic suppression, https://pmc.ncbi.nlm.nih.gov/articles/PMC6773104/. The schematic does not claim a purely extraretinal origin."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Forty-two points is the difference between the actual-trial baseline and its onset minimum, not the between-condition difference 30 ms before movement.",
+          "page": null,
+          "note": "Psychophysical study of extraretinal effects on saccadic suppression, https://pmc.ncbi.nlm.nih.gov/articles/PMC6773104/. The schematic does not claim a purely extraretinal origin."
+        }
+      ]
+    },
+    {
+      "id": "q2455",
+      "questionHash": "9f189e16d4b1c169d1725195b8264eac105116fa2b92f9ed9dbaa6984c5afd23",
+      "parts": {
+        "point": "Leucine can participate in nutrient signaling that promotes translation initiation. Sustained synthesis of complete muscle proteins also requires adequate availability of the other indispensable amino acids.",
+        "right": "The drinks match energy and leucine, but the larger complete-protein dose supplies more of the other indispensable substrates for sustained synthesis. Similar leucine delivery and correction for tracer enrichment make those alternatives less persuasive.",
+        "wrong": {
+          "B": "Increased breakdown could reduce net protein balance, but the measured outcome is incorporation into newly synthesized protein. Breakdown alone does not establish decreased synthesis.",
+          "C": "The measured early initiation response is comparable. A signal to begin translation does not supply the amino acids needed for continued production of complete proteins.",
+          "D": "Delivery depends on arterial concentration and flow. Both are similar during the interval when synthesis diverges.",
+          "E": "Differences in precursor enrichment could distort an uncorrected tracer comparison. Each calculation uses the measured enrichment of the local precursor pool."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Leucine can participate in nutrient signaling that promotes translation initiation. Sustained synthesis of complete muscle proteins also requires adequate availability of the other indispensable amino acids.",
+          "page": null,
+          "note": "Human exercise-feeding trial comparing leucine-matched protein treatments and later myofibrillar synthesis, https://pubmed.ncbi.nlm.nih.gov/22451437/."
+        },
+        {
+          "part": "right",
+          "statement": "The drinks match energy and leucine, but the larger complete-protein dose supplies more of the other indispensable substrates for sustained synthesis. Similar leucine delivery and correction for tracer enrichment make those alternatives less persuasive.",
+          "page": null,
+          "note": "Human exercise-feeding trial comparing leucine-matched protein treatments and later myofibrillar synthesis, https://pubmed.ncbi.nlm.nih.gov/22451437/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Increased breakdown could reduce net protein balance, but the measured outcome is incorporation into newly synthesized protein. Breakdown alone does not establish decreased synthesis.",
+          "page": null,
+          "note": "Human exercise-feeding trial comparing leucine-matched protein treatments and later myofibrillar synthesis, https://pubmed.ncbi.nlm.nih.gov/22451437/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The measured early initiation response is comparable. A signal to begin translation does not supply the amino acids needed for continued production of complete proteins.",
+          "page": null,
+          "note": "Human exercise-feeding trial comparing leucine-matched protein treatments and later myofibrillar synthesis, https://pubmed.ncbi.nlm.nih.gov/22451437/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Delivery depends on arterial concentration and flow. Both are similar during the interval when synthesis diverges.",
+          "page": null,
+          "note": "Human exercise-feeding trial comparing leucine-matched protein treatments and later myofibrillar synthesis, https://pubmed.ncbi.nlm.nih.gov/22451437/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Differences in precursor enrichment could distort an uncorrected tracer comparison. Each calculation uses the measured enrichment of the local precursor pool.",
+          "page": null,
+          "note": "Human exercise-feeding trial comparing leucine-matched protein treatments and later myofibrillar synthesis, https://pubmed.ncbi.nlm.nih.gov/22451437/."
+        }
+      ]
+    },
+    {
+      "id": "q2456",
+      "questionHash": "49d49b619e180c6efd45cb205fc8787d7e3a68060a884d5a55a526202390a9ab",
+      "parts": {
+        "point": "Net extraction of a circulating nutrient tracer is plasma flow multiplied by its arterial-minus-venous concentration difference. This balance combines inward and outward movement and cannot isolate a specific transporter flux.",
+        "right": "Net leg removal rises from 0.50 × (40 − 38) = 1 to 0.50 × (40 − 34) = 3 μmol/min. The additional 2 μmol/min supports greater net tissue retention during the high-insulin comparison, without establishing which one-way flux changed.",
+        "wrong": {
+          "A": "One micromole per minute is the low-insulin extraction itself. The difference between conditions is larger, and the individual directional fluxes were not measured.",
+          "C": "Three micromoles per minute is total net extraction during high insulin. The low-insulin extraction of 1 μmol/min must be subtracted to find the change.",
+          "D": "Venous concentrations are below arterial values at both insulin levels, with a larger difference at high insulin. This represents greater removal by the leg.",
+          "E": "The 4 μmol/L difference between venous concentrations is not a flux. Multiplication by plasma flow and the arterial-minus-venous sign show a change toward tissue extraction."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Net extraction of a circulating nutrient tracer is plasma flow multiplied by its arterial-minus-venous concentration difference. This balance combines inward and outward movement and cannot isolate a specific transporter flux.",
+          "page": null,
+          "note": "Human muscle clamp study, https://pubmed.ncbi.nlm.nih.gov/16368715/; oral carbohydrate/carnitine study, https://pubmed.ncbi.nlm.nih.gov/17138832/. Paired limb values and Fick calculations are case-specific."
+        },
+        {
+          "part": "right",
+          "statement": "Net leg removal rises from 0.50 × (40 − 38) = 1 to 0.50 × (40 − 34) = 3 μmol/min. The additional 2 μmol/min supports greater net tissue retention during the high-insulin comparison, without establishing which one-way flux changed.",
+          "page": null,
+          "note": "Human muscle clamp study, https://pubmed.ncbi.nlm.nih.gov/16368715/; oral carbohydrate/carnitine study, https://pubmed.ncbi.nlm.nih.gov/17138832/. Paired limb values and Fick calculations are case-specific."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "One micromole per minute is the low-insulin extraction itself. The difference between conditions is larger, and the individual directional fluxes were not measured.",
+          "page": null,
+          "note": "Human muscle clamp study, https://pubmed.ncbi.nlm.nih.gov/16368715/; oral carbohydrate/carnitine study, https://pubmed.ncbi.nlm.nih.gov/17138832/. Paired limb values and Fick calculations are case-specific."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Three micromoles per minute is total net extraction during high insulin. The low-insulin extraction of 1 μmol/min must be subtracted to find the change.",
+          "page": null,
+          "note": "Human muscle clamp study, https://pubmed.ncbi.nlm.nih.gov/16368715/; oral carbohydrate/carnitine study, https://pubmed.ncbi.nlm.nih.gov/17138832/. Paired limb values and Fick calculations are case-specific."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Venous concentrations are below arterial values at both insulin levels, with a larger difference at high insulin. This represents greater removal by the leg.",
+          "page": null,
+          "note": "Human muscle clamp study, https://pubmed.ncbi.nlm.nih.gov/16368715/; oral carbohydrate/carnitine study, https://pubmed.ncbi.nlm.nih.gov/17138832/. Paired limb values and Fick calculations are case-specific."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The 4 μmol/L difference between venous concentrations is not a flux. Multiplication by plasma flow and the arterial-minus-venous sign show a change toward tissue extraction.",
+          "page": null,
+          "note": "Human muscle clamp study, https://pubmed.ncbi.nlm.nih.gov/16368715/; oral carbohydrate/carnitine study, https://pubmed.ncbi.nlm.nih.gov/17138832/. Paired limb values and Fick calculations are case-specific."
+        }
+      ]
+    },
+    {
+      "id": "q2457",
+      "questionHash": "0db9c60b90173220586eff6ac83db74d8141999a698547ac0c1d47607bd79391",
+      "parts": {
+        "point": "Favus is an uncommon chronic form of tinea capitis, classically caused by Trichophyton schoenleinii. Yellow concave crusts called scutula surround hairs and longstanding infection can lead to scarring alopecia.",
+        "right": "The sequence from perifollicular yellow deposits to concave crusts and smooth scarred patches identifies favus. Lack of a boggy suppurative mass argues against kerion.",
+        "wrong": {
+          "A": "This usually causes smooth nonscarring loss, often with exclamation-point hairs. It does not produce the pathognomonic cup-shaped crusts or fungal elements.",
+          "B": "This can scar the scalp, but cup-shaped perifollicular crusts and fungal elements favor infection. Discoid plaques more often show dyspigmentation and adherent scale with follicular plugging.",
+          "D": "This inflammatory form of tinea capitis causes a boggy, tender mass that may discharge pus. Its appearance differs from the chronic concave crusts in this patient.",
+          "E": "Greasy diffuse scale is typical. Progressive destruction of follicular openings and cup-shaped crusts around infected hairs are atypical."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Favus is an uncommon chronic form of tinea capitis, classically caused by Trichophyton schoenleinii. Yellow concave crusts called scutula surround hairs and longstanding infection can lead to scarring alopecia.",
+          "page": null,
+          "note": "Clinical report of chronic T. schoenleinii favus, https://pubmed.ncbi.nlm.nih.gov/16281590/."
+        },
+        {
+          "part": "right",
+          "statement": "The sequence from perifollicular yellow deposits to concave crusts and smooth scarred patches identifies favus. Lack of a boggy suppurative mass argues against kerion.",
+          "page": null,
+          "note": "Clinical report of chronic T. schoenleinii favus, https://pubmed.ncbi.nlm.nih.gov/16281590/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This usually causes smooth nonscarring loss, often with exclamation-point hairs. It does not produce the pathognomonic cup-shaped crusts or fungal elements.",
+          "page": null,
+          "note": "Clinical report of chronic T. schoenleinii favus, https://pubmed.ncbi.nlm.nih.gov/16281590/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This can scar the scalp, but cup-shaped perifollicular crusts and fungal elements favor infection. Discoid plaques more often show dyspigmentation and adherent scale with follicular plugging.",
+          "page": null,
+          "note": "Clinical report of chronic T. schoenleinii favus, https://pubmed.ncbi.nlm.nih.gov/16281590/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This inflammatory form of tinea capitis causes a boggy, tender mass that may discharge pus. Its appearance differs from the chronic concave crusts in this patient.",
+          "page": null,
+          "note": "Clinical report of chronic T. schoenleinii favus, https://pubmed.ncbi.nlm.nih.gov/16281590/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Greasy diffuse scale is typical. Progressive destruction of follicular openings and cup-shaped crusts around infected hairs are atypical.",
+          "page": null,
+          "note": "Clinical report of chronic T. schoenleinii favus, https://pubmed.ncbi.nlm.nih.gov/16281590/."
+        }
+      ]
+    },
+    {
+      "id": "q2458",
+      "questionHash": "fbd4102e3449d6f78f1dbb8573fffc7cd5a92b1d2022c98c7b1905e17d588802",
+      "parts": {
+        "point": "The medial head of gastrocnemius spans the knee and ankle and can tear when the knee extends while the ankle dorsiflexes. Blood or fluid may collect between gastrocnemius and soleus.",
+        "right": "The ultrasound directly localizes a distal myotendinous tear above soleus. The intact plantaris and preserved Achilles response distinguish this common form of tennis leg from competing injuries.",
+        "wrong": {
+          "A": "Preserved calf-squeeze response and an intact tendon on examination argue against complete Achilles rupture. Imaging localizes the disruption to muscle fibers farther proximally.",
+          "B": "This deep posterior compartment muscle flexes the great toe. Its location does not fit the superficial medial muscle separated from soleus by fluid.",
+          "D": "Plantaris injury can mimic this acute calf presentation and fluid can track in the same plane. The tendon is intact and the adjacent superficial muscle fibers are disrupted.",
+          "E": "The soleus is the deeper structure identified on the far side of the fluid collection. The torn fibers arise in the overlying medial muscle."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The medial head of gastrocnemius spans the knee and ankle and can tear when the knee extends while the ankle dorsiflexes. Blood or fluid may collect between gastrocnemius and soleus.",
+          "page": null,
+          "note": "Clinical ultrasound series of 141 patients with tennis leg and anatomic correlation, https://pubmed.ncbi.nlm.nih.gov/12091669/."
+        },
+        {
+          "part": "right",
+          "statement": "The ultrasound directly localizes a distal myotendinous tear above soleus. The intact plantaris and preserved Achilles response distinguish this common form of tennis leg from competing injuries.",
+          "page": null,
+          "note": "Clinical ultrasound series of 141 patients with tennis leg and anatomic correlation, https://pubmed.ncbi.nlm.nih.gov/12091669/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Preserved calf-squeeze response and an intact tendon on examination argue against complete Achilles rupture. Imaging localizes the disruption to muscle fibers farther proximally.",
+          "page": null,
+          "note": "Clinical ultrasound series of 141 patients with tennis leg and anatomic correlation, https://pubmed.ncbi.nlm.nih.gov/12091669/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This deep posterior compartment muscle flexes the great toe. Its location does not fit the superficial medial muscle separated from soleus by fluid.",
+          "page": null,
+          "note": "Clinical ultrasound series of 141 patients with tennis leg and anatomic correlation, https://pubmed.ncbi.nlm.nih.gov/12091669/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Plantaris injury can mimic this acute calf presentation and fluid can track in the same plane. The tendon is intact and the adjacent superficial muscle fibers are disrupted.",
+          "page": null,
+          "note": "Clinical ultrasound series of 141 patients with tennis leg and anatomic correlation, https://pubmed.ncbi.nlm.nih.gov/12091669/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The soleus is the deeper structure identified on the far side of the fluid collection. The torn fibers arise in the overlying medial muscle.",
+          "page": null,
+          "note": "Clinical ultrasound series of 141 patients with tennis leg and anatomic correlation, https://pubmed.ncbi.nlm.nih.gov/12091669/."
+        }
+      ]
+    },
+    {
+      "id": "q2459",
+      "questionHash": "26c72dd9a9e92dcee3e773ae7cf115ee2d4cbdb3e55df404b981b9ebd87f9e00",
+      "parts": {
+        "point": "In atrial fibrillation, contraction strength can depend on more than the interval immediately before a beat. A short interval one beat earlier can potentiate the contraction measured on the later beat.",
+        "right": "The plotted value rises from 1,100 to 1,500 mm Hg/s, a difference of 400. The immediate interval and measured loading conditions are similar, supporting interval-dependent contractile potentiation.",
+        "wrong": {
+          "A": "The actual change is upward. A lower rate of pressure development is not observed when the earlier interval shortens.",
+          "B": "The direction is reversed and the target beats have the same immediately preceding interval and similar end-diastolic volume.",
+          "C": "Two adjacent categories differ by 200 mm Hg/s, but the full specified change is twice that. Effective organized atrial contraction is absent.",
+          "D": "The magnitude and direction fit, but target-beat filling and end-diastolic volumes were matched."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In atrial fibrillation, contraction strength can depend on more than the interval immediately before a beat. A short interval one beat earlier can potentiate the contraction measured on the later beat.",
+          "page": null,
+          "note": "Human catheter study of beat-dependent postextrasystolic potentiation in atrial fibrillation, https://pubmed.ncbi.nlm.nih.gov/1382889/. Data are illustrative."
+        },
+        {
+          "part": "right",
+          "statement": "The plotted value rises from 1,100 to 1,500 mm Hg/s, a difference of 400. The immediate interval and measured loading conditions are similar, supporting interval-dependent contractile potentiation.",
+          "page": null,
+          "note": "Human catheter study of beat-dependent postextrasystolic potentiation in atrial fibrillation, https://pubmed.ncbi.nlm.nih.gov/1382889/. Data are illustrative."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The actual change is upward. A lower rate of pressure development is not observed when the earlier interval shortens.",
+          "page": null,
+          "note": "Human catheter study of beat-dependent postextrasystolic potentiation in atrial fibrillation, https://pubmed.ncbi.nlm.nih.gov/1382889/. Data are illustrative."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The direction is reversed and the target beats have the same immediately preceding interval and similar end-diastolic volume.",
+          "page": null,
+          "note": "Human catheter study of beat-dependent postextrasystolic potentiation in atrial fibrillation, https://pubmed.ncbi.nlm.nih.gov/1382889/. Data are illustrative."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Two adjacent categories differ by 200 mm Hg/s, but the full specified change is twice that. Effective organized atrial contraction is absent.",
+          "page": null,
+          "note": "Human catheter study of beat-dependent postextrasystolic potentiation in atrial fibrillation, https://pubmed.ncbi.nlm.nih.gov/1382889/. Data are illustrative."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The magnitude and direction fit, but target-beat filling and end-diastolic volumes were matched.",
+          "page": null,
+          "note": "Human catheter study of beat-dependent postextrasystolic potentiation in atrial fibrillation, https://pubmed.ncbi.nlm.nih.gov/1382889/. Data are illustrative."
+        }
+      ]
+    },
+    {
+      "id": "q2460",
+      "questionHash": "7aace2e6ea430f593a7077a4a3f9090a23e308a180d81a83ca83968650c4eb20",
+      "parts": {
+        "point": "Macrotroponin consists of troponin bound to immunoglobulin. It can persist in blood and generate quite different measurements on different immunoassay platforms.",
+        "right": "The stable, discordant values prompt an interference investigation, and the combination of IgG dependence and recovery of genuine troponin after dissociation supports macrotroponin over recurrent acute myocardial injury or nonspecific antibody bridging.",
+        "wrong": {
+          "B": "Repeated acute injury would more often cause a dynamic signal and clinical evidence of injury. It would not specifically localize troponin to the IgG-bound fraction.",
+          "C": "Her filtration is normal and the signal is in an IgG-containing high-molecular-weight fraction, not predominantly free material.",
+          "D": "This can cause platform-specific interference, but the washed high-molecular-weight material releases true cardiac troponin after dissociation. Nonspecific bridging would produce signal without accounting for that recovered antigen.",
+          "E": "An increase in another enzyme does not explain identification of troponin I within the purified IgG-containing material."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Macrotroponin consists of troponin bound to immunoglobulin. It can persist in blood and generate quite different measurements on different immunoassay platforms.",
+          "page": null,
+          "note": "Primary demonstration of true macrotroponin producing an assay-specific result, https://pubmed.ncbi.nlm.nih.gov/21388341/."
+        },
+        {
+          "part": "right",
+          "statement": "The stable, discordant values prompt an interference investigation, and the combination of IgG dependence and recovery of genuine troponin after dissociation supports macrotroponin over recurrent acute myocardial injury or nonspecific antibody bridging.",
+          "page": null,
+          "note": "Primary demonstration of true macrotroponin producing an assay-specific result, https://pubmed.ncbi.nlm.nih.gov/21388341/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Repeated acute injury would more often cause a dynamic signal and clinical evidence of injury. It would not specifically localize troponin to the IgG-bound fraction.",
+          "page": null,
+          "note": "Primary demonstration of true macrotroponin producing an assay-specific result, https://pubmed.ncbi.nlm.nih.gov/21388341/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Her filtration is normal and the signal is in an IgG-containing high-molecular-weight fraction, not predominantly free material.",
+          "page": null,
+          "note": "Primary demonstration of true macrotroponin producing an assay-specific result, https://pubmed.ncbi.nlm.nih.gov/21388341/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This can cause platform-specific interference, but the washed high-molecular-weight material releases true cardiac troponin after dissociation. Nonspecific bridging would produce signal without accounting for that recovered antigen.",
+          "page": null,
+          "note": "Primary demonstration of true macrotroponin producing an assay-specific result, https://pubmed.ncbi.nlm.nih.gov/21388341/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An increase in another enzyme does not explain identification of troponin I within the purified IgG-containing material.",
+          "page": null,
+          "note": "Primary demonstration of true macrotroponin producing an assay-specific result, https://pubmed.ncbi.nlm.nih.gov/21388341/."
+        }
+      ]
+    },
+    {
+      "id": "q2461",
+      "questionHash": "8c1083512e870b96d68d5024218eec5e426e1ce466781761f1e7bb53585b631e",
+      "parts": {
+        "point": "Congenitally corrected transposition combines atrioventricular and ventriculoarterial discordance. Blood moves through the pulmonary and systemic circuits in series, but the morphologic right ventricle supports systemic pressure.",
+        "right": "The left atrium empties through the morphologic tricuspid valve into the moderator-band-containing ventricle that ejects into the aorta. That valve is the systemic atrioventricular valve.",
+        "wrong": {
+          "A": "In the anatomy described, the morphologic left ventricle ejects into the pulmonary artery. Its mitral inlet is on the pulmonary side of the circuit.",
+          "B": "The smooth-walled morphologic left ventricle has a mitral inlet and connects here to the pulmonary artery.",
+          "C": "The heavily trabeculated systemic ventricle is morphologically right, but its atrioventricular valve is tricuspid in this arrangement."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Congenitally corrected transposition combines atrioventricular and ventriculoarterial discordance. Blood moves through the pulmonary and systemic circuits in series, but the morphologic right ventricle supports systemic pressure.",
+          "page": null,
+          "note": "AHA/ACC adult congenital heart disease guideline, congenitally corrected transposition and systemic tricuspid regurgitation, https://doi.org/10.1016/j.jacc.2018.08.1029."
+        },
+        {
+          "part": "right",
+          "statement": "The left atrium empties through the morphologic tricuspid valve into the moderator-band-containing ventricle that ejects into the aorta. That valve is the systemic atrioventricular valve.",
+          "page": null,
+          "note": "AHA/ACC adult congenital heart disease guideline, congenitally corrected transposition and systemic tricuspid regurgitation, https://doi.org/10.1016/j.jacc.2018.08.1029."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "In the anatomy described, the morphologic left ventricle ejects into the pulmonary artery. Its mitral inlet is on the pulmonary side of the circuit.",
+          "page": null,
+          "note": "AHA/ACC adult congenital heart disease guideline, congenitally corrected transposition and systemic tricuspid regurgitation, https://doi.org/10.1016/j.jacc.2018.08.1029."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The smooth-walled morphologic left ventricle has a mitral inlet and connects here to the pulmonary artery.",
+          "page": null,
+          "note": "AHA/ACC adult congenital heart disease guideline, congenitally corrected transposition and systemic tricuspid regurgitation, https://doi.org/10.1016/j.jacc.2018.08.1029."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The heavily trabeculated systemic ventricle is morphologically right, but its atrioventricular valve is tricuspid in this arrangement.",
+          "page": null,
+          "note": "AHA/ACC adult congenital heart disease guideline, congenitally corrected transposition and systemic tricuspid regurgitation, https://doi.org/10.1016/j.jacc.2018.08.1029."
+        }
+      ]
+    },
+    {
+      "id": "q2462",
+      "questionHash": "b01afcaa5469204f25e1ef091ffc3534cf89c6692ad4edbae00f22c8e6690529",
+      "parts": {
+        "point": "Nitrogen washout estimates the volume of communicating gas present at resting end expiration. At a stable end-expiratory volume, recovered nitrogen equals gas volume times the decline in nitrogen fraction.",
+        "right": "The fraction falls by 0.78 − 0.03 = 0.75. Dividing 2.25 L by 0.75 gives 3.00 L. Gas completely isolated from communicating airways would not be measured by this method.",
+        "wrong": {
+          "A": "This multiplies recovered nitrogen by the change in nitrogen fraction. A gas volume containing that fraction must be found by division.",
+          "B": "This is the volume of nitrogen removed, only one component of the original alveolar gas.",
+          "C": "Dividing by 0.78 assumes complete washout to zero nitrogen. The specified residual nitrogen fraction must be included.",
+          "E": "The fractional decrease in nitrogen is 0.75, not 0.60. Using the latter would overestimate the measured volume.",
+          "F": "Dividing by the final nitrogen fraction alone ignores the initial fraction. The gas discharged reflects the difference between the two fractions."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Nitrogen washout estimates the volume of communicating gas present at resting end expiration. At a stable end-expiratory volume, recovered nitrogen equals gas volume times the decline in nitrogen fraction.",
+          "page": 682,
+          "note": "ERS/ATS lung-volume measurement technical standard, https://doi.org/10.1183/13993003.01519-2022. Washout values and arithmetic are supplied in the case."
+        },
+        {
+          "part": "right",
+          "statement": "The fraction falls by 0.78 − 0.03 = 0.75. Dividing 2.25 L by 0.75 gives 3.00 L. Gas completely isolated from communicating airways would not be measured by this method.",
+          "page": null,
+          "note": "ERS/ATS lung-volume measurement technical standard, https://doi.org/10.1183/13993003.01519-2022. Washout values and arithmetic are supplied in the case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This multiplies recovered nitrogen by the change in nitrogen fraction. A gas volume containing that fraction must be found by division.",
+          "page": null,
+          "note": "ERS/ATS lung-volume measurement technical standard, https://doi.org/10.1183/13993003.01519-2022. Washout values and arithmetic are supplied in the case."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is the volume of nitrogen removed, only one component of the original alveolar gas.",
+          "page": null,
+          "note": "ERS/ATS lung-volume measurement technical standard, https://doi.org/10.1183/13993003.01519-2022. Washout values and arithmetic are supplied in the case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dividing by 0.78 assumes complete washout to zero nitrogen. The specified residual nitrogen fraction must be included.",
+          "page": null,
+          "note": "ERS/ATS lung-volume measurement technical standard, https://doi.org/10.1183/13993003.01519-2022. Washout values and arithmetic are supplied in the case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The fractional decrease in nitrogen is 0.75, not 0.60. Using the latter would overestimate the measured volume.",
+          "page": null,
+          "note": "ERS/ATS lung-volume measurement technical standard, https://doi.org/10.1183/13993003.01519-2022. Washout values and arithmetic are supplied in the case."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Dividing by the final nitrogen fraction alone ignores the initial fraction. The gas discharged reflects the difference between the two fractions.",
+          "page": null,
+          "note": "ERS/ATS lung-volume measurement technical standard, https://doi.org/10.1183/13993003.01519-2022. Washout values and arithmetic are supplied in the case."
+        }
+      ]
+    },
+    {
+      "id": "q2463",
+      "questionHash": "f6a4b40f08910210fbb0525c16554a507392b79102c16bf9f57e48e74a583dab",
+      "parts": {
+        "point": "The dibasic amino acids lysine and arginine share tubular transport pathways. Competition at a shared site can lower uptake of one substrate at a fixed concentration of the other without reducing maximal carrier capacity.",
+        "right": "High lysine selectively inhibits arginine uptake and additional arginine overcomes the effect. These findings support competition rather than energy depletion, carrier loss or a change in filtration.",
+        "wrong": {
+          "B": "General energy failure should affect additional transport processes and is contradicted by the measured ATP and sodium gradients.",
+          "C": "Loss of carrier number would reduce maximal uptake even at high arginine concentrations.",
+          "D": "The controlled luminal concentrations are delivered directly to isolated proximal tubules. A glomerular change cannot explain the observation.",
+          "E": "Glucose and alanine transport remain stable, arguing against a global change in membrane integrity."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The dibasic amino acids lysine and arginine share tubular transport pathways. Competition at a shared site can lower uptake of one substrate at a fixed concentration of the other without reducing maximal carrier capacity.",
+          "page": 617,
+          "note": "Primary renal transport studies of dibasic amino acids, https://pubmed.ncbi.nlm.nih.gov/872525/. Controlled perturbations are case-specific."
+        },
+        {
+          "part": "right",
+          "statement": "High lysine selectively inhibits arginine uptake and additional arginine overcomes the effect. These findings support competition rather than energy depletion, carrier loss or a change in filtration.",
+          "page": null,
+          "note": "Primary renal transport studies of dibasic amino acids, https://pubmed.ncbi.nlm.nih.gov/872525/. Controlled perturbations are case-specific."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "General energy failure should affect additional transport processes and is contradicted by the measured ATP and sodium gradients.",
+          "page": null,
+          "note": "Primary renal transport studies of dibasic amino acids, https://pubmed.ncbi.nlm.nih.gov/872525/. Controlled perturbations are case-specific."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Loss of carrier number would reduce maximal uptake even at high arginine concentrations.",
+          "page": null,
+          "note": "Primary renal transport studies of dibasic amino acids, https://pubmed.ncbi.nlm.nih.gov/872525/. Controlled perturbations are case-specific."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The controlled luminal concentrations are delivered directly to isolated proximal tubules. A glomerular change cannot explain the observation.",
+          "page": null,
+          "note": "Primary renal transport studies of dibasic amino acids, https://pubmed.ncbi.nlm.nih.gov/872525/. Controlled perturbations are case-specific."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Glucose and alanine transport remain stable, arguing against a global change in membrane integrity.",
+          "page": null,
+          "note": "Primary renal transport studies of dibasic amino acids, https://pubmed.ncbi.nlm.nih.gov/872525/. Controlled perturbations are case-specific."
+        }
+      ]
+    },
+    {
+      "id": "q2464",
+      "questionHash": "37e5e5767d6af3394d2b6329b0308f5ebc2b2760882ca29b3153c8544a7a053f",
+      "parts": {
+        "point": "Sustained intra-abdominal pressure above 20 mm Hg with new organ dysfunction defines abdominal compartment syndrome. Elevated abdominal pressure can reduce renal perfusion and venous outflow and impair diaphragmatic excursion.",
+        "right": "Repeated elevated bladder pressures accompany oliguria and loss of respiratory compliance. Both improve after decompression despite little change in arterial pressure, supporting pressure-mediated organ dysfunction.",
+        "wrong": {
+          "B": "Ischemic tubular injury can cause oliguria, but it would not explain the high abdominal pressure, worsening respiratory mechanics and prompt improvement with decompression.",
+          "C": "Stones would not account for impaired ventilatory mechanics, and ultrasound shows no upper tract dilation. The parallel response to abdominal decompression points elsewhere.",
+          "D": "Pulmonary edema could worsen respiratory function but does not account for the high intra-abdominal pressure and rapid renal and ventilatory response to abdominal release.",
+          "E": "An intrathoracic pressure emergency can cause ventilatory and hemodynamic compromise. Symmetric breath sounds and the response to abdominal decompression favor an abdominal cause."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Sustained intra-abdominal pressure above 20 mm Hg with new organ dysfunction defines abdominal compartment syndrome. Elevated abdominal pressure can reduce renal perfusion and venous outflow and impair diaphragmatic excursion.",
+          "page": null,
+          "note": "World Society of the Abdominal Compartment Syndrome consensus definitions, https://www.wsacs.org/wp-content/uploads/2021/04/ICM_2013_Consensus_Definitions.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "Repeated elevated bladder pressures accompany oliguria and loss of respiratory compliance. Both improve after decompression despite little change in arterial pressure, supporting pressure-mediated organ dysfunction.",
+          "page": null,
+          "note": "World Society of the Abdominal Compartment Syndrome consensus definitions, https://www.wsacs.org/wp-content/uploads/2021/04/ICM_2013_Consensus_Definitions.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Ischemic tubular injury can cause oliguria, but it would not explain the high abdominal pressure, worsening respiratory mechanics and prompt improvement with decompression.",
+          "page": null,
+          "note": "World Society of the Abdominal Compartment Syndrome consensus definitions, https://www.wsacs.org/wp-content/uploads/2021/04/ICM_2013_Consensus_Definitions.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Stones would not account for impaired ventilatory mechanics, and ultrasound shows no upper tract dilation. The parallel response to abdominal decompression points elsewhere.",
+          "page": null,
+          "note": "World Society of the Abdominal Compartment Syndrome consensus definitions, https://www.wsacs.org/wp-content/uploads/2021/04/ICM_2013_Consensus_Definitions.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pulmonary edema could worsen respiratory function but does not account for the high intra-abdominal pressure and rapid renal and ventilatory response to abdominal release.",
+          "page": null,
+          "note": "World Society of the Abdominal Compartment Syndrome consensus definitions, https://www.wsacs.org/wp-content/uploads/2021/04/ICM_2013_Consensus_Definitions.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An intrathoracic pressure emergency can cause ventilatory and hemodynamic compromise. Symmetric breath sounds and the response to abdominal decompression favor an abdominal cause.",
+          "page": null,
+          "note": "World Society of the Abdominal Compartment Syndrome consensus definitions, https://www.wsacs.org/wp-content/uploads/2021/04/ICM_2013_Consensus_Definitions.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q2465",
+      "questionHash": "f42ea0900e9d127299db3141e9372b16eae9ed50e6053d6a6b4a23886a705613",
+      "parts": {
+        "point": "For fully humidified inspired gas, oxygen tension is the dry oxygen fraction multiplied by the difference between barometric pressure and water vapor pressure. Maintaining the same tracheal oxygen tension at lower barometric pressure requires a higher oxygen fraction.",
+        "right": "At sea level the target is 0.21 × (760 − 47), about 150 mm Hg. In J, 150/(600 − 47) is about 0.27. In K, 150/(500 − 47) is about 0.33. This is an inspired-gas calculation, before alveolar exchange with carbon dioxide.",
+        "wrong": {
+          "A": "Keeping the sea-level dry fraction at both lower pressures reduces inspired oxygen tension in both chambers.",
+          "B": "K is correct, but J also has lower pressure than at sea level and needs more than 21% oxygen.",
+          "C": "These estimates divide the humidified sea-level target by each total chamber pressure without subtracting chamber water vapor pressure.",
+          "E": "This reverses the chambers. The site with the lower barometric pressure requires the higher oxygen fraction."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "For fully humidified inspired gas, oxygen tension is the dry oxygen fraction multiplied by the difference between barometric pressure and water vapor pressure. Maintaining the same tracheal oxygen tension at lower barometric pressure requires a higher oxygen fraction.",
+          "page": null,
+          "note": "Direct measurements of human oxygen exchange at altitude: https://www.nejm.org/doi/full/10.1056/NEJMoa0801581 and https://journals.physiology.org/doi/10.1152/jappl.1983.55.3.678. The chamber values are hypothetical applications of Dalton’s law with the specified saturated vapor pressure."
+        },
+        {
+          "part": "right",
+          "statement": "At sea level the target is 0.21 × (760 − 47), about 150 mm Hg. In J, 150/(600 − 47) is about 0.27. In K, 150/(500 − 47) is about 0.33. This is an inspired-gas calculation, before alveolar exchange with carbon dioxide.",
+          "page": null,
+          "note": "Direct measurements of human oxygen exchange at altitude: https://www.nejm.org/doi/full/10.1056/NEJMoa0801581 and https://journals.physiology.org/doi/10.1152/jappl.1983.55.3.678. The chamber values are hypothetical applications of Dalton’s law with the specified saturated vapor pressure."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Keeping the sea-level dry fraction at both lower pressures reduces inspired oxygen tension in both chambers.",
+          "page": null,
+          "note": "Direct measurements of human oxygen exchange at altitude: https://www.nejm.org/doi/full/10.1056/NEJMoa0801581 and https://journals.physiology.org/doi/10.1152/jappl.1983.55.3.678. The chamber values are hypothetical applications of Dalton’s law with the specified saturated vapor pressure."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "K is correct, but J also has lower pressure than at sea level and needs more than 21% oxygen.",
+          "page": null,
+          "note": "Direct measurements of human oxygen exchange at altitude: https://www.nejm.org/doi/full/10.1056/NEJMoa0801581 and https://journals.physiology.org/doi/10.1152/jappl.1983.55.3.678. The chamber values are hypothetical applications of Dalton’s law with the specified saturated vapor pressure."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "These estimates divide the humidified sea-level target by each total chamber pressure without subtracting chamber water vapor pressure.",
+          "page": null,
+          "note": "Direct measurements of human oxygen exchange at altitude: https://www.nejm.org/doi/full/10.1056/NEJMoa0801581 and https://journals.physiology.org/doi/10.1152/jappl.1983.55.3.678. The chamber values are hypothetical applications of Dalton’s law with the specified saturated vapor pressure."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This reverses the chambers. The site with the lower barometric pressure requires the higher oxygen fraction.",
+          "page": null,
+          "note": "Direct measurements of human oxygen exchange at altitude: https://www.nejm.org/doi/full/10.1056/NEJMoa0801581 and https://journals.physiology.org/doi/10.1152/jappl.1983.55.3.678. The chamber values are hypothetical applications of Dalton’s law with the specified saturated vapor pressure."
+        }
+      ]
+    },
+    {
+      "id": "q2466",
+      "questionHash": "c012a52dfc8baa679151c7b2a2b66ef91d18ebbe0f500d831fa89e0dbc3290fd",
+      "parts": {
+        "point": "A ureterocele is a cystic dilation of the terminal ureter that may obstruct drainage. In a duplex system it often involves the ureter draining the upper pole.",
+        "right": "The intravesical sac is continuous with the dilated upper-pole ureter. That finding localizes the obstruction to cystic expansion at its distal end and explains why the lower-pole system drains normally.",
+        "wrong": {
+          "A": "A diverticulum is an outpouching of the bladder wall extending away from the lumen. The structure here projects into the lumen as the end of a ureter.",
+          "B": "This connects the bladder dome to the umbilicus. It does not form a distal upper-pole ureteral sac at the trigone.",
+          "C": "Reflux can dilate a ureter but does not by itself create the observed intravesical sac at its distal end.",
+          "E": "Obstruction at the renal pelvis can dilate the collecting system proximal to it. It does not account for a dilated ureter ending in an intravesical cyst."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A ureterocele is a cystic dilation of the terminal ureter that may obstruct drainage. In a duplex system it often involves the ureter draining the upper pole.",
+          "page": null,
+          "note": "European Association of Urology, Paediatric Urology section on ureterocele and ectopic ureter: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        },
+        {
+          "part": "right",
+          "statement": "The intravesical sac is continuous with the dilated upper-pole ureter. That finding localizes the obstruction to cystic expansion at its distal end and explains why the lower-pole system drains normally.",
+          "page": null,
+          "note": "European Association of Urology, Paediatric Urology section on ureterocele and ectopic ureter: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A diverticulum is an outpouching of the bladder wall extending away from the lumen. The structure here projects into the lumen as the end of a ureter.",
+          "page": null,
+          "note": "European Association of Urology, Paediatric Urology section on ureterocele and ectopic ureter: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This connects the bladder dome to the umbilicus. It does not form a distal upper-pole ureteral sac at the trigone.",
+          "page": null,
+          "note": "European Association of Urology, Paediatric Urology section on ureterocele and ectopic ureter: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Reflux can dilate a ureter but does not by itself create the observed intravesical sac at its distal end.",
+          "page": null,
+          "note": "European Association of Urology, Paediatric Urology section on ureterocele and ectopic ureter: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Obstruction at the renal pelvis can dilate the collecting system proximal to it. It does not account for a dilated ureter ending in an intravesical cyst.",
+          "page": null,
+          "note": "European Association of Urology, Paediatric Urology section on ureterocele and ectopic ureter: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        }
+      ]
+    },
+    {
+      "id": "q2467",
+      "questionHash": "7b2fd95a7befdb0b71e9b62fdc500a4ba8db30a2fdb48a33e3f4e161c06e4c5e",
+      "parts": {
+        "point": "Olmesartan can cause a delayed sprue-like enteropathy with diarrhea, weight loss and villous damage after months or years of exposure. Clinical and histologic recovery after withdrawal supports the association.",
+        "right": "The biopsy resembles celiac disease, but gluten remained in the diet throughout recovery and celiac serology was negative during exposure. Removal of the long-standing medication was the meaningful change preceding recovery of symptoms and villi.",
+        "wrong": {
+          "A": "This affects the oxyntic mucosa and can impair iron or vitamin B12 status. It does not explain the biopsy pattern in the duodenum or the timing of recovery.",
+          "B": "This can produce villous damage, but the vignette offers no other evidence of antibody deficiency and the intestinal disease resolves after the medication is stopped.",
+          "C": "Pancreatic enzyme deficiency causes intraluminal maldigestion. It does not typically cause the observed villous lesion that regresses upon stopping olmesartan.",
+          "D": "Villous injury fits, and a negative antibody test alone cannot exclude it. Recovery despite continued gluten intake specifically favors a medication-associated cause.",
+          "F": "This can cause malabsorption but typically produces lamina propria macrophages containing PAS-positive material. The biopsy and recovery after medication withdrawal favor a different explanation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Olmesartan can cause a delayed sprue-like enteropathy with diarrhea, weight loss and villous damage after months or years of exposure. Clinical and histologic recovery after withdrawal supports the association.",
+          "page": 388,
+          "note": "First Aid describes features of celiac disease. Initial clinical series and recovery despite gluten intake after olmesartan withdrawal: https://pmc.ncbi.nlm.nih.gov/articles/PMC3538487/. Read together with this patient’s continued diet, drug history and pathology."
+        },
+        {
+          "part": "right",
+          "statement": "The biopsy resembles celiac disease, but gluten remained in the diet throughout recovery and celiac serology was negative during exposure. Removal of the long-standing medication was the meaningful change preceding recovery of symptoms and villi.",
+          "page": 388,
+          "note": "First Aid describes features of celiac disease. Initial clinical series and recovery despite gluten intake after olmesartan withdrawal: https://pmc.ncbi.nlm.nih.gov/articles/PMC3538487/. Read together with this patient’s continued diet, drug history and pathology."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This affects the oxyntic mucosa and can impair iron or vitamin B12 status. It does not explain the biopsy pattern in the duodenum or the timing of recovery.",
+          "page": 388,
+          "note": "First Aid describes features of celiac disease. Initial clinical series and recovery despite gluten intake after olmesartan withdrawal: https://pmc.ncbi.nlm.nih.gov/articles/PMC3538487/. Read together with this patient’s continued diet, drug history and pathology."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This can produce villous damage, but the vignette offers no other evidence of antibody deficiency and the intestinal disease resolves after the medication is stopped.",
+          "page": 388,
+          "note": "First Aid describes features of celiac disease. Initial clinical series and recovery despite gluten intake after olmesartan withdrawal: https://pmc.ncbi.nlm.nih.gov/articles/PMC3538487/. Read together with this patient’s continued diet, drug history and pathology."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Pancreatic enzyme deficiency causes intraluminal maldigestion. It does not typically cause the observed villous lesion that regresses upon stopping olmesartan.",
+          "page": 388,
+          "note": "First Aid describes features of celiac disease. Initial clinical series and recovery despite gluten intake after olmesartan withdrawal: https://pmc.ncbi.nlm.nih.gov/articles/PMC3538487/. Read together with this patient’s continued diet, drug history and pathology."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Villous injury fits, and a negative antibody test alone cannot exclude it. Recovery despite continued gluten intake specifically favors a medication-associated cause.",
+          "page": 388,
+          "note": "First Aid describes features of celiac disease. Initial clinical series and recovery despite gluten intake after olmesartan withdrawal: https://pmc.ncbi.nlm.nih.gov/articles/PMC3538487/. Read together with this patient’s continued diet, drug history and pathology."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "This can cause malabsorption but typically produces lamina propria macrophages containing PAS-positive material. The biopsy and recovery after medication withdrawal favor a different explanation.",
+          "page": 388,
+          "note": "First Aid describes features of celiac disease. Initial clinical series and recovery despite gluten intake after olmesartan withdrawal: https://pmc.ncbi.nlm.nih.gov/articles/PMC3538487/. Read together with this patient’s continued diet, drug history and pathology."
+        }
+      ]
+    },
+    {
+      "id": "q2468",
+      "questionHash": "1d03eb35a8fe1da8aa45ebca3e8ffc7ce2a5e5d304835bed042ad7581adc3fb5",
+      "parts": {
+        "point": "Measured intestinal gas reflects both microbial production and microbial consumption. Methanogenic archaea can use hydrogen and carbon dioxide to form methane, leaving less hydrogen available for exhalation.",
+        "right": "Fermentation continues in both volunteers. In the volunteer with more methane, hydrogen generated by other microbes can be consumed during methanogenesis. The independent fermentation measurement and paired gas pattern support this explanation.",
+        "wrong": {
+          "A": "Carbonic anhydrase alters carbon dioxide transport but does not convert intestinal hydrogen into the additional observed methane.",
+          "B": "That would reduce substrate delivered for fermentation, contrary to the independent measurements.",
+          "D": "Transit is comparable and methane is higher. Simultaneous consumption of one microbial product better explains the combination."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Measured intestinal gas reflects both microbial production and microbial consumption. Methanogenic archaea can use hydrogen and carbon dioxide to form methane, leaving less hydrogen available for exhalation.",
+          "page": null,
+          "note": "Hydrogen production and consumption in human fecal flora: https://pubmed.ncbi.nlm.nih.gov/1556190/. Methane and hydrogen measurements in breath testing: https://pubmed.ncbi.nlm.nih.gov/32280765/. The vignette provides a separate measure of fermentation; breath gases alone cannot reliably localize a site."
+        },
+        {
+          "part": "right",
+          "statement": "Fermentation continues in both volunteers. In the volunteer with more methane, hydrogen generated by other microbes can be consumed during methanogenesis. The independent fermentation measurement and paired gas pattern support this explanation.",
+          "page": null,
+          "note": "Hydrogen production and consumption in human fecal flora: https://pubmed.ncbi.nlm.nih.gov/1556190/. Methane and hydrogen measurements in breath testing: https://pubmed.ncbi.nlm.nih.gov/32280765/. The vignette provides a separate measure of fermentation; breath gases alone cannot reliably localize a site."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Carbonic anhydrase alters carbon dioxide transport but does not convert intestinal hydrogen into the additional observed methane.",
+          "page": null,
+          "note": "Hydrogen production and consumption in human fecal flora: https://pubmed.ncbi.nlm.nih.gov/1556190/. Methane and hydrogen measurements in breath testing: https://pubmed.ncbi.nlm.nih.gov/32280765/. The vignette provides a separate measure of fermentation; breath gases alone cannot reliably localize a site."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "That would reduce substrate delivered for fermentation, contrary to the independent measurements.",
+          "page": null,
+          "note": "Hydrogen production and consumption in human fecal flora: https://pubmed.ncbi.nlm.nih.gov/1556190/. Methane and hydrogen measurements in breath testing: https://pubmed.ncbi.nlm.nih.gov/32280765/. The vignette provides a separate measure of fermentation; breath gases alone cannot reliably localize a site."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Transit is comparable and methane is higher. Simultaneous consumption of one microbial product better explains the combination.",
+          "page": null,
+          "note": "Hydrogen production and consumption in human fecal flora: https://pubmed.ncbi.nlm.nih.gov/1556190/. Methane and hydrogen measurements in breath testing: https://pubmed.ncbi.nlm.nih.gov/32280765/. The vignette provides a separate measure of fermentation; breath gases alone cannot reliably localize a site."
+        }
+      ]
+    },
+    {
+      "id": "q2469",
+      "questionHash": "e397522b19aa179258531b3e39b7757dcec9496e66759a21fea446b3d2493986",
+      "parts": {
+        "point": "When the pancreatic and bile ducts meet outside the duodenal wall, their junction lies beyond the effective control of the sphincter of Oddi. The two duct systems can exchange secretions upstream of a normally functioning distal sphincter.",
+        "right": "The long common channel connects the pancreatic and biliary streams before either encounters the sphincter. Pancreatic juice can reflux into the bile duct, accounting for biliary amylase without requiring a persistently obstructed papilla.",
+        "wrong": {
+          "A": "Both ducts join upstream of the sphincter. Closing the outlet does not separate their communicating lumens.",
+          "B": "This describes pancreas divisum. A separate dorsal outlet does not explain a long common channel communicating with the bile duct.",
+          "D": "Ileal uptake participates in bile acid recycling. It does not turn bile-producing cells into the source of pancreatic amylase.",
+          "E": "Cystic duct obstruction impairs gallbladder emptying. It does not provide a connection between pancreatic juice and the common bile duct."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When the pancreatic and bile ducts meet outside the duodenal wall, their junction lies beyond the effective control of the sphincter of Oddi. The two duct systems can exchange secretions upstream of a normally functioning distal sphincter.",
+          "page": null,
+          "note": "Japanese Study Group, diagnostic criteria for pancreaticobiliary maljunction: https://doi.org/10.1002/jhbp.57. Primary clinicopathologic correlation of the congenital anatomy, reflux and biliary injury: https://pmc.ncbi.nlm.nih.gov/articles/PMC9305302/."
+        },
+        {
+          "part": "right",
+          "statement": "The long common channel connects the pancreatic and biliary streams before either encounters the sphincter. Pancreatic juice can reflux into the bile duct, accounting for biliary amylase without requiring a persistently obstructed papilla.",
+          "page": null,
+          "note": "Japanese Study Group, diagnostic criteria for pancreaticobiliary maljunction: https://doi.org/10.1002/jhbp.57. Primary clinicopathologic correlation of the congenital anatomy, reflux and biliary injury: https://pmc.ncbi.nlm.nih.gov/articles/PMC9305302/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both ducts join upstream of the sphincter. Closing the outlet does not separate their communicating lumens.",
+          "page": null,
+          "note": "Japanese Study Group, diagnostic criteria for pancreaticobiliary maljunction: https://doi.org/10.1002/jhbp.57. Primary clinicopathologic correlation of the congenital anatomy, reflux and biliary injury: https://pmc.ncbi.nlm.nih.gov/articles/PMC9305302/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This describes pancreas divisum. A separate dorsal outlet does not explain a long common channel communicating with the bile duct.",
+          "page": null,
+          "note": "Japanese Study Group, diagnostic criteria for pancreaticobiliary maljunction: https://doi.org/10.1002/jhbp.57. Primary clinicopathologic correlation of the congenital anatomy, reflux and biliary injury: https://pmc.ncbi.nlm.nih.gov/articles/PMC9305302/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ileal uptake participates in bile acid recycling. It does not turn bile-producing cells into the source of pancreatic amylase.",
+          "page": null,
+          "note": "Japanese Study Group, diagnostic criteria for pancreaticobiliary maljunction: https://doi.org/10.1002/jhbp.57. Primary clinicopathologic correlation of the congenital anatomy, reflux and biliary injury: https://pmc.ncbi.nlm.nih.gov/articles/PMC9305302/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Cystic duct obstruction impairs gallbladder emptying. It does not provide a connection between pancreatic juice and the common bile duct.",
+          "page": null,
+          "note": "Japanese Study Group, diagnostic criteria for pancreaticobiliary maljunction: https://doi.org/10.1002/jhbp.57. Primary clinicopathologic correlation of the congenital anatomy, reflux and biliary injury: https://pmc.ncbi.nlm.nih.gov/articles/PMC9305302/."
+        }
+      ]
+    },
+    {
+      "id": "q2470",
+      "questionHash": "bea880f2cc724dc9599d7b4c28c76dd3f802d4742887dad3e05e49678d9b60d9",
+      "parts": {
+        "point": "An increase in insulin secretion should be interpreted relative to the fall in insulin sensitivity. Secretion can rise substantially in absolute terms yet fall short of the increase needed to maintain the disposition index.",
+        "right": "The pre-pregnancy product is 100 for both participants. H still has an index of 100 (0.5 × 200), whereas R falls to 60 (0.5 × 120). Only H’s secretion increased enough to offset the measured fall in sensitivity. These data characterize the response and do not by themselves diagnose gestational diabetes.",
+        "wrong": {
+          "A": "Sensitivity alone is insufficient. In H it is offset by a twofold increase in insulin response.",
+          "B": "Any absolute rise is not necessarily enough. R’s smaller increase leaves its product below baseline.",
+          "C": "This reverses the two products. H remains at 100 and R falls to 60.",
+          "E": "R’s secretion rises by only 20% while sensitivity falls by half. Its product falls below baseline."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An increase in insulin secretion should be interpreted relative to the fall in insulin sensitivity. Secretion can rise substantially in absolute terms yet fall short of the increase needed to maintain the disposition index.",
+          "page": 652,
+          "note": "First Aid describes maternal insulin resistance and compensatory secretion in pregnancy. Human longitudinal measurements and disposition index: https://drc.bmj.com/content/8/2/e001728. Table uses arbitrary, comparable indices, with constant challenge and matched pre-pregnancy values."
+        },
+        {
+          "part": "right",
+          "statement": "The pre-pregnancy product is 100 for both participants. H still has an index of 100 (0.5 × 200), whereas R falls to 60 (0.5 × 120). Only H’s secretion increased enough to offset the measured fall in sensitivity. These data characterize the response and do not by themselves diagnose gestational diabetes.",
+          "page": 652,
+          "note": "First Aid describes maternal insulin resistance and compensatory secretion in pregnancy. Human longitudinal measurements and disposition index: https://drc.bmj.com/content/8/2/e001728. Table uses arbitrary, comparable indices, with constant challenge and matched pre-pregnancy values."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Sensitivity alone is insufficient. In H it is offset by a twofold increase in insulin response.",
+          "page": 652,
+          "note": "First Aid describes maternal insulin resistance and compensatory secretion in pregnancy. Human longitudinal measurements and disposition index: https://drc.bmj.com/content/8/2/e001728. Table uses arbitrary, comparable indices, with constant challenge and matched pre-pregnancy values."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Any absolute rise is not necessarily enough. R’s smaller increase leaves its product below baseline.",
+          "page": 652,
+          "note": "First Aid describes maternal insulin resistance and compensatory secretion in pregnancy. Human longitudinal measurements and disposition index: https://drc.bmj.com/content/8/2/e001728. Table uses arbitrary, comparable indices, with constant challenge and matched pre-pregnancy values."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This reverses the two products. H remains at 100 and R falls to 60.",
+          "page": 652,
+          "note": "First Aid describes maternal insulin resistance and compensatory secretion in pregnancy. Human longitudinal measurements and disposition index: https://drc.bmj.com/content/8/2/e001728. Table uses arbitrary, comparable indices, with constant challenge and matched pre-pregnancy values."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "R’s secretion rises by only 20% while sensitivity falls by half. Its product falls below baseline.",
+          "page": 652,
+          "note": "First Aid describes maternal insulin resistance and compensatory secretion in pregnancy. Human longitudinal measurements and disposition index: https://drc.bmj.com/content/8/2/e001728. Table uses arbitrary, comparable indices, with constant challenge and matched pre-pregnancy values."
+        }
+      ]
+    },
+    {
+      "id": "q2471",
+      "questionHash": "aa142bc8f908718c4fc5f5e0b9ce7440393f5d7b02d39952cddf8832c5b4e558",
+      "parts": {
+        "point": "Antimüllerian hormone and antral follicle count estimate the quantity of follicles available to respond to stimulation. They are more informative about expected oocyte yield than the developmental competence of an individual oocyte or the chance of conceiving in a particular cycle.",
+        "right": "Low values on both measures indicate a smaller recruitable follicle cohort. The most direct prediction is a lower average yield during stimulation. The tests do not establish an individual embryo’s chromosome count or a precise timeline for fertility.",
+        "wrong": {
+          "A": "The tests provide stronger evidence about the number recruited than the likelihood of fertilization of a given mature oocyte.",
+          "B": "The tests do not directly measure oocyte aneuploidy. Both women are the same age.",
+          "C": "Neither the direction nor an individual time to pregnancy follows from these reserve measurements.",
+          "D": "Ovarian reserve changes with age, but these values cannot establish the individual age at menopause."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Antimüllerian hormone and antral follicle count estimate the quantity of follicles available to respond to stimulation. They are more informative about expected oocyte yield than the developmental competence of an individual oocyte or the chance of conceiving in a particular cycle.",
+          "page": null,
+          "note": "ASRM Practice Committee, Testing and interpreting measures of ovarian reserve: https://www.asrm.org/practice-guidance/practice-committee-documents/testing-and-interpreting-measures-of-ovarian-reserve-a-committee-opinion-2020/. Low AMH predicts quantitative stimulation response more reliably than individual oocyte quality or spontaneous conception."
+        },
+        {
+          "part": "right",
+          "statement": "Low values on both measures indicate a smaller recruitable follicle cohort. The most direct prediction is a lower average yield during stimulation. The tests do not establish an individual embryo’s chromosome count or a precise timeline for fertility.",
+          "page": null,
+          "note": "ASRM Practice Committee, Testing and interpreting measures of ovarian reserve: https://www.asrm.org/practice-guidance/practice-committee-documents/testing-and-interpreting-measures-of-ovarian-reserve-a-committee-opinion-2020/. Low AMH predicts quantitative stimulation response more reliably than individual oocyte quality or spontaneous conception."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The tests provide stronger evidence about the number recruited than the likelihood of fertilization of a given mature oocyte.",
+          "page": null,
+          "note": "ASRM Practice Committee, Testing and interpreting measures of ovarian reserve: https://www.asrm.org/practice-guidance/practice-committee-documents/testing-and-interpreting-measures-of-ovarian-reserve-a-committee-opinion-2020/. Low AMH predicts quantitative stimulation response more reliably than individual oocyte quality or spontaneous conception."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The tests do not directly measure oocyte aneuploidy. Both women are the same age.",
+          "page": null,
+          "note": "ASRM Practice Committee, Testing and interpreting measures of ovarian reserve: https://www.asrm.org/practice-guidance/practice-committee-documents/testing-and-interpreting-measures-of-ovarian-reserve-a-committee-opinion-2020/. Low AMH predicts quantitative stimulation response more reliably than individual oocyte quality or spontaneous conception."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Neither the direction nor an individual time to pregnancy follows from these reserve measurements.",
+          "page": null,
+          "note": "ASRM Practice Committee, Testing and interpreting measures of ovarian reserve: https://www.asrm.org/practice-guidance/practice-committee-documents/testing-and-interpreting-measures-of-ovarian-reserve-a-committee-opinion-2020/. Low AMH predicts quantitative stimulation response more reliably than individual oocyte quality or spontaneous conception."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ovarian reserve changes with age, but these values cannot establish the individual age at menopause.",
+          "page": null,
+          "note": "ASRM Practice Committee, Testing and interpreting measures of ovarian reserve: https://www.asrm.org/practice-guidance/practice-committee-documents/testing-and-interpreting-measures-of-ovarian-reserve-a-committee-opinion-2020/. Low AMH predicts quantitative stimulation response more reliably than individual oocyte quality or spontaneous conception."
+        }
+      ]
+    },
+    {
+      "id": "q2472",
+      "questionHash": "a27985c02c1d04c5560db49c99afb528c2f66b0c151dc4112848976b72cead7e",
+      "parts": {
+        "point": "Fetal testes provide anti-Müllerian hormone for Müllerian duct regression and androgen for Wolffian duct survival and external virilization. Previously functioning testes may regress after these developmental effects have occurred.",
+        "right": "The vasa deferentia, absent uterus and typical external virilization document earlier fetal Sertoli and Leydig cell function. The current absence of tissue, testicular markers and stimulated testosterone indicates later loss of the gonads.",
+        "wrong": {
+          "A": "Complete androgen resistance impairs external virilization and Wolffian duct development, and functioning testes would supply testicular markers.",
+          "B": "Without previous Sertoli or Leydig function, a uterus would generally persist and androgen-dependent ducts would not develop normally.",
+          "C": "Persistent Müllerian structures would be present. This child has no uterus.",
+          "D": "Severe impairment would compromise fetal external virilization. It would not remove the testes or eliminate their other markers.",
+          "E": "Central deficiency does not explain the fibrous remnants and lack of viable gonads. Testicular cells can ordinarily respond to an exogenous gonadotropin stimulus."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fetal testes provide anti-Müllerian hormone for Müllerian duct regression and androgen for Wolffian duct survival and external virilization. Previously functioning testes may regress after these developmental effects have occurred.",
+          "page": 639,
+          "note": "First Aid describes fetal Sertoli and Leydig cell effects. Clinical, biological and genetic analysis of anorchia in 26 boys: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023292. Bilateral regression series https://pmc.ncbi.nlm.nih.gov/articles/PMC11631441/. Timing is relative to differentiation, not assigned to an exact week."
+        },
+        {
+          "part": "right",
+          "statement": "The vasa deferentia, absent uterus and typical external virilization document earlier fetal Sertoli and Leydig cell function. The current absence of tissue, testicular markers and stimulated testosterone indicates later loss of the gonads.",
+          "page": 639,
+          "note": "First Aid describes fetal Sertoli and Leydig cell effects. Clinical, biological and genetic analysis of anorchia in 26 boys: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023292. Bilateral regression series https://pmc.ncbi.nlm.nih.gov/articles/PMC11631441/. Timing is relative to differentiation, not assigned to an exact week."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Complete androgen resistance impairs external virilization and Wolffian duct development, and functioning testes would supply testicular markers.",
+          "page": 639,
+          "note": "First Aid describes fetal Sertoli and Leydig cell effects. Clinical, biological and genetic analysis of anorchia in 26 boys: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023292. Bilateral regression series https://pmc.ncbi.nlm.nih.gov/articles/PMC11631441/. Timing is relative to differentiation, not assigned to an exact week."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Without previous Sertoli or Leydig function, a uterus would generally persist and androgen-dependent ducts would not develop normally.",
+          "page": 639,
+          "note": "First Aid describes fetal Sertoli and Leydig cell effects. Clinical, biological and genetic analysis of anorchia in 26 boys: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023292. Bilateral regression series https://pmc.ncbi.nlm.nih.gov/articles/PMC11631441/. Timing is relative to differentiation, not assigned to an exact week."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Persistent Müllerian structures would be present. This child has no uterus.",
+          "page": 639,
+          "note": "First Aid describes fetal Sertoli and Leydig cell effects. Clinical, biological and genetic analysis of anorchia in 26 boys: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023292. Bilateral regression series https://pmc.ncbi.nlm.nih.gov/articles/PMC11631441/. Timing is relative to differentiation, not assigned to an exact week."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Severe impairment would compromise fetal external virilization. It would not remove the testes or eliminate their other markers.",
+          "page": 639,
+          "note": "First Aid describes fetal Sertoli and Leydig cell effects. Clinical, biological and genetic analysis of anorchia in 26 boys: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023292. Bilateral regression series https://pmc.ncbi.nlm.nih.gov/articles/PMC11631441/. Timing is relative to differentiation, not assigned to an exact week."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Central deficiency does not explain the fibrous remnants and lack of viable gonads. Testicular cells can ordinarily respond to an exogenous gonadotropin stimulus.",
+          "page": 639,
+          "note": "First Aid describes fetal Sertoli and Leydig cell effects. Clinical, biological and genetic analysis of anorchia in 26 boys: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0023292. Bilateral regression series https://pmc.ncbi.nlm.nih.gov/articles/PMC11631441/. Timing is relative to differentiation, not assigned to an exact week."
+        }
+      ]
+    },
+    {
+      "id": "q2473",
+      "questionHash": "7ab247aeadf9b5d8f7e360849f79aaa759b21ba6649cc4e4967820bed8c656c5",
+      "parts": {
+        "point": "Endogenous antibodies to thyroglobulin can reduce thyroglobulin recovery in immunometric assays by interfering with recognition of the analyte. An undetectable result in an antibody-positive patient can therefore be misleading.",
+        "right": "Only the source of added immunoglobulin differs between standards. The patient’s immunoglobulin reduces recovery of a fixed amount of antigen outside the body. This identifies analytical interference and cannot be explained by altered secretion or clearance inside the patient.",
+        "wrong": {
+          "A": "Clearance in the patient cannot reduce the result in a separate standard exposed to antibody after collection.",
+          "B": "Such bridging can yield a spurious positive signal. Here patient immunoglobulin reduces the measured amount of antigen already present.",
+          "C": "Tumor behavior does not change the known antigen added to the independent standard. The cells also stain for thyroglobulin.",
+          "D": "The antigen concentration and dilution are matched. This does not explain an effect specific to patient immunoglobulin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Endogenous antibodies to thyroglobulin can reduce thyroglobulin recovery in immunometric assays by interfering with recognition of the analyte. An undetectable result in an antibody-positive patient can therefore be misleading.",
+          "page": null,
+          "note": "Clinical assay comparison in differentiated thyroid cancer, https://pubmed.ncbi.nlm.nih.gov/25226290/. ATA Laboratory Services Library: https://www.thyroid.org/professionals/laboratory-services-library/thyroglobulin-tg-assays/. Antibody-positive results may underestimate tumor burden, including in vivo clearance effects; the specimen experiment specifically tests interference."
+        },
+        {
+          "part": "right",
+          "statement": "Only the source of added immunoglobulin differs between standards. The patient’s immunoglobulin reduces recovery of a fixed amount of antigen outside the body. This identifies analytical interference and cannot be explained by altered secretion or clearance inside the patient.",
+          "page": null,
+          "note": "Clinical assay comparison in differentiated thyroid cancer, https://pubmed.ncbi.nlm.nih.gov/25226290/. ATA Laboratory Services Library: https://www.thyroid.org/professionals/laboratory-services-library/thyroglobulin-tg-assays/. Antibody-positive results may underestimate tumor burden, including in vivo clearance effects; the specimen experiment specifically tests interference."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Clearance in the patient cannot reduce the result in a separate standard exposed to antibody after collection.",
+          "page": null,
+          "note": "Clinical assay comparison in differentiated thyroid cancer, https://pubmed.ncbi.nlm.nih.gov/25226290/. ATA Laboratory Services Library: https://www.thyroid.org/professionals/laboratory-services-library/thyroglobulin-tg-assays/. Antibody-positive results may underestimate tumor burden, including in vivo clearance effects; the specimen experiment specifically tests interference."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Such bridging can yield a spurious positive signal. Here patient immunoglobulin reduces the measured amount of antigen already present.",
+          "page": null,
+          "note": "Clinical assay comparison in differentiated thyroid cancer, https://pubmed.ncbi.nlm.nih.gov/25226290/. ATA Laboratory Services Library: https://www.thyroid.org/professionals/laboratory-services-library/thyroglobulin-tg-assays/. Antibody-positive results may underestimate tumor burden, including in vivo clearance effects; the specimen experiment specifically tests interference."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Tumor behavior does not change the known antigen added to the independent standard. The cells also stain for thyroglobulin.",
+          "page": null,
+          "note": "Clinical assay comparison in differentiated thyroid cancer, https://pubmed.ncbi.nlm.nih.gov/25226290/. ATA Laboratory Services Library: https://www.thyroid.org/professionals/laboratory-services-library/thyroglobulin-tg-assays/. Antibody-positive results may underestimate tumor burden, including in vivo clearance effects; the specimen experiment specifically tests interference."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The antigen concentration and dilution are matched. This does not explain an effect specific to patient immunoglobulin.",
+          "page": null,
+          "note": "Clinical assay comparison in differentiated thyroid cancer, https://pubmed.ncbi.nlm.nih.gov/25226290/. ATA Laboratory Services Library: https://www.thyroid.org/professionals/laboratory-services-library/thyroglobulin-tg-assays/. Antibody-positive results may underestimate tumor burden, including in vivo clearance effects; the specimen experiment specifically tests interference."
+        }
+      ]
+    },
+    {
+      "id": "q2474",
+      "questionHash": "a384d0be4e391c9486fd2c9fddedddd812abc5cd48bf1d1b68c6d726d9cc70bf",
+      "parts": {
+        "point": "Focal congenital hyperinsulinism can arise when a paternally inherited recessive KATP channel variant is combined with somatic loss of the maternal 11p region in a pancreatic cell lineage. The affected clone loses its functional copy while surrounding tissue retains it.",
+        "right": "The focal tissue has two paternal copies and has lost the functional maternal allele. Biallelic deficiency of the channel gene in that lineage permits inappropriate insulin secretion. The blood and surrounding pancreas remain heterozygous, explaining the focal distribution.",
+        "wrong": {
+          "A": "Blood and neighboring pancreas both retain the maternal allele, excluding a constitutional loss across the body.",
+          "B": "The paternal variant is present in adjacent pancreas as well. A uniform dominant effect does not account for the lesion-specific chromosomal finding.",
+          "C": "The maternal allele in blood is functional and the mother did not transmit a second pathogenic variant in the stated locus.",
+          "D": "No maternal copy is detected in the lesion. Increased expression of a functional channel also would not explain the stated channel deficiency."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Focal congenital hyperinsulinism can arise when a paternally inherited recessive KATP channel variant is combined with somatic loss of the maternal 11p region in a pancreatic cell lineage. The affected clone loses its functional copy while surrounding tissue retains it.",
+          "page": null,
+          "note": "Primary focal-lesion genetic studies: https://pmc.ncbi.nlm.nih.gov/articles/PMC8322518/ and https://pmc.ncbi.nlm.nih.gov/articles/pmid/36339418/. These cases describe paternal KATP channel variants and somatic loss of maternal 11p. The question specifies the copy number of this particular sample."
+        },
+        {
+          "part": "right",
+          "statement": "The focal tissue has two paternal copies and has lost the functional maternal allele. Biallelic deficiency of the channel gene in that lineage permits inappropriate insulin secretion. The blood and surrounding pancreas remain heterozygous, explaining the focal distribution.",
+          "page": null,
+          "note": "Primary focal-lesion genetic studies: https://pmc.ncbi.nlm.nih.gov/articles/PMC8322518/ and https://pmc.ncbi.nlm.nih.gov/articles/pmid/36339418/. These cases describe paternal KATP channel variants and somatic loss of maternal 11p. The question specifies the copy number of this particular sample."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Blood and neighboring pancreas both retain the maternal allele, excluding a constitutional loss across the body.",
+          "page": null,
+          "note": "Primary focal-lesion genetic studies: https://pmc.ncbi.nlm.nih.gov/articles/PMC8322518/ and https://pmc.ncbi.nlm.nih.gov/articles/pmid/36339418/. These cases describe paternal KATP channel variants and somatic loss of maternal 11p. The question specifies the copy number of this particular sample."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The paternal variant is present in adjacent pancreas as well. A uniform dominant effect does not account for the lesion-specific chromosomal finding.",
+          "page": null,
+          "note": "Primary focal-lesion genetic studies: https://pmc.ncbi.nlm.nih.gov/articles/PMC8322518/ and https://pmc.ncbi.nlm.nih.gov/articles/pmid/36339418/. These cases describe paternal KATP channel variants and somatic loss of maternal 11p. The question specifies the copy number of this particular sample."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The maternal allele in blood is functional and the mother did not transmit a second pathogenic variant in the stated locus.",
+          "page": null,
+          "note": "Primary focal-lesion genetic studies: https://pmc.ncbi.nlm.nih.gov/articles/PMC8322518/ and https://pmc.ncbi.nlm.nih.gov/articles/pmid/36339418/. These cases describe paternal KATP channel variants and somatic loss of maternal 11p. The question specifies the copy number of this particular sample."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "No maternal copy is detected in the lesion. Increased expression of a functional channel also would not explain the stated channel deficiency.",
+          "page": null,
+          "note": "Primary focal-lesion genetic studies: https://pmc.ncbi.nlm.nih.gov/articles/PMC8322518/ and https://pmc.ncbi.nlm.nih.gov/articles/pmid/36339418/. These cases describe paternal KATP channel variants and somatic loss of maternal 11p. The question specifies the copy number of this particular sample."
+        }
+      ]
+    },
+    {
+      "id": "q2475",
+      "questionHash": "126b343eafbcd5ac8c8b88fc3173a72348adf43c3dfd2a2b13219890d67c279d",
+      "parts": {
+        "point": "Thyrotropin stimulates thyroglobulin production and release from differentiated thyroid follicular cells. After thyroidectomy, such cells can be present in a benign remnant or in differentiated thyroid cancer.",
+        "right": "The exogenous stimulus can reveal thyroglobulin that was undetectable on levothyroxine before stimulation. The rise indicates responsive follicular tissue; its location and malignant status require additional information.",
+        "wrong": {
+          "A": "Levothyroxine is a small thyroid hormone. Follicular cells synthesize the much larger thyroglobulin protein, and administered levothyroxine is not its precursor.",
+          "B": "Such antibodies can complicate interpretation of the assay, but they were absent here. The timing follows a stimulus known to release thyroglobulin.",
+          "C": "Parafollicular C cells secrete calcitonin. Thyroglobulin is a product of the differentiated follicular lineage.",
+          "D": "Pituitary thyrotrophs produce TSH, which stimulates thyroid cells. The indicator measured after the stimulation comes from thyroid follicular tissue."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Thyrotropin stimulates thyroglobulin production and release from differentiated thyroid follicular cells. After thyroidectomy, such cells can be present in a benign remnant or in differentiated thyroid cancer.",
+          "page": null,
+          "note": "FDA THYROGEN prescribing information, sections 1, 12 and 14: stimulation of Tg release by differentiated thyroid epithelium, and limitations of stimulated Tg in surveillance https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020898s063s065lbl.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The exogenous stimulus can reveal thyroglobulin that was undetectable on levothyroxine before stimulation. The rise indicates responsive follicular tissue; its location and malignant status require additional information.",
+          "page": null,
+          "note": "FDA THYROGEN prescribing information, sections 1, 12 and 14: stimulation of Tg release by differentiated thyroid epithelium, and limitations of stimulated Tg in surveillance https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020898s063s065lbl.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Levothyroxine is a small thyroid hormone. Follicular cells synthesize the much larger thyroglobulin protein, and administered levothyroxine is not its precursor.",
+          "page": null,
+          "note": "FDA THYROGEN prescribing information, sections 1, 12 and 14: stimulation of Tg release by differentiated thyroid epithelium, and limitations of stimulated Tg in surveillance https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020898s063s065lbl.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Such antibodies can complicate interpretation of the assay, but they were absent here. The timing follows a stimulus known to release thyroglobulin.",
+          "page": null,
+          "note": "FDA THYROGEN prescribing information, sections 1, 12 and 14: stimulation of Tg release by differentiated thyroid epithelium, and limitations of stimulated Tg in surveillance https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020898s063s065lbl.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Parafollicular C cells secrete calcitonin. Thyroglobulin is a product of the differentiated follicular lineage.",
+          "page": 337,
+          "note": "THYROGEN FDA label https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020898s063s065lbl.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pituitary thyrotrophs produce TSH, which stimulates thyroid cells. The indicator measured after the stimulation comes from thyroid follicular tissue.",
+          "page": null,
+          "note": "FDA THYROGEN prescribing information, sections 1, 12 and 14: stimulation of Tg release by differentiated thyroid epithelium, and limitations of stimulated Tg in surveillance https://www.accessdata.fda.gov/drugsatfda_docs/label/2020/020898s063s065lbl.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q2476",
+      "questionHash": "957c19256f344c670cdd5f7896715614d1f0d7974efd3c1ff9b09006e14acb61",
+      "parts": {
+        "point": "Relapsing polychondritis causes recurrent inflammation of cartilaginous structures. Auricular chondritis typically spares the noncartilaginous lobule, and disease can also affect the nose, joints and laryngotracheal cartilage.",
+        "right": "Alternating episodes affecting the firm pinnae and subsequent nasal and airway findings link multiple sites of cartilage injury. Airway involvement accounts for the new hoarseness and stridor.",
+        "wrong": {
+          "A": "Local infection can also spare the lobule, but it poorly explains repeated self-limited attacks in alternating ears with nasal, joint and tracheal disease.",
+          "B": "Asthma, eosinophilia and vasculitic manifestations such as neuropathy would favor this diagnosis. Recurrent inflammation of several cartilaginous sites is more characteristic here.",
+          "C": "This can cause upper airway and tracheal disease, sometimes without renal findings. The recurrent cartilage-centered auricular attacks with spared lobules give stronger support to relapsing polychondritis.",
+          "E": "Wrist stiffness and even cricoarytenoid inflammation can occur in rheumatoid arthritis. They do not explain the recurring pinna and nasal chondritis as well."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Relapsing polychondritis causes recurrent inflammation of cartilaginous structures. Auricular chondritis typically spares the noncartilaginous lobule, and disease can also affect the nose, joints and laryngotracheal cartilage.",
+          "page": null,
+          "note": "Prospective clinical cohort of relapsing polychondritis https://pmc.ncbi.nlm.nih.gov/articles/PMC8672710/; ear lobule and airway manifestations https://pmc.ncbi.nlm.nih.gov/articles/PMC5047229/."
+        },
+        {
+          "part": "right",
+          "statement": "Alternating episodes affecting the firm pinnae and subsequent nasal and airway findings link multiple sites of cartilage injury. Airway involvement accounts for the new hoarseness and stridor.",
+          "page": null,
+          "note": "Prospective clinical cohort of relapsing polychondritis https://pmc.ncbi.nlm.nih.gov/articles/PMC8672710/; ear lobule and airway manifestations https://pmc.ncbi.nlm.nih.gov/articles/PMC5047229/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Local infection can also spare the lobule, but it poorly explains repeated self-limited attacks in alternating ears with nasal, joint and tracheal disease.",
+          "page": null,
+          "note": "Prospective clinical cohort of relapsing polychondritis https://pmc.ncbi.nlm.nih.gov/articles/PMC8672710/; ear lobule and airway manifestations https://pmc.ncbi.nlm.nih.gov/articles/PMC5047229/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Asthma, eosinophilia and vasculitic manifestations such as neuropathy would favor this diagnosis. Recurrent inflammation of several cartilaginous sites is more characteristic here.",
+          "page": null,
+          "note": "https://www.nhlbi.nih.gov/health/vasculitis/types"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This can cause upper airway and tracheal disease, sometimes without renal findings. The recurrent cartilage-centered auricular attacks with spared lobules give stronger support to relapsing polychondritis.",
+          "page": null,
+          "note": "Prospective clinical cohort of relapsing polychondritis https://pmc.ncbi.nlm.nih.gov/articles/PMC8672710/; ear lobule and airway manifestations https://pmc.ncbi.nlm.nih.gov/articles/PMC5047229/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Wrist stiffness and even cricoarytenoid inflammation can occur in rheumatoid arthritis. They do not explain the recurring pinna and nasal chondritis as well.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5047229/"
+        }
+      ]
+    },
+    {
+      "id": "q2477",
+      "questionHash": "5f59a0e8807a376cc692fb1e1ae0456be34e9b569eda54b38ff42826264c47e0",
+      "parts": {
+        "point": "Nitrous oxide can oxidize reduced cobalt in cobalamin and inactivate methionine synthase. Circulating total vitamin B12 may remain measurable despite impaired intracellular function.",
+        "right": "Loss of functional cobalamin impairs remethylation of homocysteine to methionine. The anesthetic history, elevated homocysteine and posterior column syndrome support this mechanism even with ordinary dietary intake and a serum concentration within range.",
+        "wrong": {
+          "A": "Intrinsic factor binds cobalamin for absorption in the ileum. It does not degrade folate, and isolated folate deficiency would poorly explain posterior column disease.",
+          "B": "An impairment of transsulfuration can raise homocysteine, but it does not explain the characteristic anesthetic-associated cobalamin dysfunction and posterior column injury.",
+          "C": "Flavin cofactors participate in redox reactions, but an isolated failure of flavin synthesis is not the established effect of this anesthetic on cobalamin-dependent methyl transfer.",
+          "D": "An isolated luminal binding problem would concern vitamin delivery from food. The anesthetic acts on intracellular cofactor function and need not cause loss of measured serum vitamin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Nitrous oxide can oxidize reduced cobalt in cobalamin and inactivate methionine synthase. Circulating total vitamin B12 may remain measurable despite impaired intracellular function.",
+          "page": 67,
+          "note": "Methionine synthase, cobalamin status and cord disease. Anesthetic exposure case series https://pubmed.ncbi.nlm.nih.gov/8250714/ and functional deficiency despite apparently normal serum B12 https://pmc.ncbi.nlm.nih.gov/articles/PMC11669390/."
+        },
+        {
+          "part": "right",
+          "statement": "Loss of functional cobalamin impairs remethylation of homocysteine to methionine. The anesthetic history, elevated homocysteine and posterior column syndrome support this mechanism even with ordinary dietary intake and a serum concentration within range.",
+          "page": 67,
+          "note": "Methionine synthase, cobalamin status and cord disease. Anesthetic exposure case series https://pubmed.ncbi.nlm.nih.gov/8250714/ and functional deficiency despite apparently normal serum B12 https://pmc.ncbi.nlm.nih.gov/articles/PMC11669390/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Intrinsic factor binds cobalamin for absorption in the ileum. It does not degrade folate, and isolated folate deficiency would poorly explain posterior column disease.",
+          "page": 67
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An impairment of transsulfuration can raise homocysteine, but it does not explain the characteristic anesthetic-associated cobalamin dysfunction and posterior column injury.",
+          "page": 83,
+          "note": "Nitrous oxide case series https://pubmed.ncbi.nlm.nih.gov/8250714/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Flavin cofactors participate in redox reactions, but an isolated failure of flavin synthesis is not the established effect of this anesthetic on cobalamin-dependent methyl transfer.",
+          "page": 65,
+          "note": "Nitrous oxide case series https://pubmed.ncbi.nlm.nih.gov/8250714/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An isolated luminal binding problem would concern vitamin delivery from food. The anesthetic acts on intracellular cofactor function and need not cause loss of measured serum vitamin.",
+          "page": 67,
+          "note": "Case series https://pubmed.ncbi.nlm.nih.gov/8250714/."
+        }
+      ]
+    },
+    {
+      "id": "q2478",
+      "questionHash": "d915dd68ea60997344eeb332e04fab9590a4dbf8a0b8bd1cd5cdc35cc373410e",
+      "parts": {
+        "point": "An interferon-gamma release assay requires adequate control responses. When the antigen response is low and the positive control also fails, the result is indeterminate; it cannot establish or exclude infection.",
+        "right": "The low nil rules out an excessive baseline signal, but the mitogen response is well below its threshold. Poor cellular responsiveness during immunosuppression is one possible explanation, so the low TB antigen value is not a valid negative.",
+        "wrong": {
+          "A": "This assay cannot by itself exclude active disease, even with valid controls. Here the failed positive control gives an additional reason against that inference.",
+          "B": "Excessively high nil values can impair interpretation. This sample instead has a low background and a poor stimulated control response.",
+          "C": "Latent infection need not change a chest radiograph. The normal film does not make an indeterminate blood test negative.",
+          "D": "The antigen response is low, and the test uses antigens generally absent from BCG vaccine strains."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An interferon-gamma release assay requires adequate control responses. When the antigen response is low and the positive control also fails, the result is indeterminate; it cannot establish or exclude infection.",
+          "page": 138,
+          "note": "Interferon-gamma release assay. CDC interpretation https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html; positive/negative controls in FDA reagent labeling https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180047B.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The low nil rules out an excessive baseline signal, but the mitogen response is well below its threshold. Poor cellular responsiveness during immunosuppression is one possible explanation, so the low TB antigen value is not a valid negative.",
+          "page": 138,
+          "note": "Interferon-gamma release assay. CDC interpretation https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html; positive/negative controls in FDA reagent labeling https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180047B.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This assay cannot by itself exclude active disease, even with valid controls. Here the failed positive control gives an additional reason against that inference.",
+          "page": 138,
+          "note": "Interferon-gamma release assay. CDC interpretation https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html; positive/negative controls in FDA reagent labeling https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180047B.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Excessively high nil values can impair interpretation. This sample instead has a low background and a poor stimulated control response.",
+          "page": 138,
+          "note": "Interferon-gamma release assay. CDC interpretation https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html; positive/negative controls in FDA reagent labeling https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180047B.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Latent infection need not change a chest radiograph. The normal film does not make an indeterminate blood test negative.",
+          "page": 138,
+          "note": "Interferon-gamma release assay. CDC interpretation https://www.cdc.gov/tb/hcp/testing-diagnosis/interferon-gamma-release-assay.html; positive/negative controls in FDA reagent labeling https://www.accessdata.fda.gov/cdrh_docs/pdf18/P180047B.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The antigen response is low, and the test uses antigens generally absent from BCG vaccine strains.",
+          "page": 138
+        }
+      ]
+    },
+    {
+      "id": "q2479",
+      "questionHash": "42931f6b552abd24c119345ab05fde4fd6137ef19233068cb4eeafbbca9c39d6",
+      "parts": {
+        "point": "Partial LCAT deficiency, traditionally called fish-eye disease, can selectively impair esterification of cholesterol on HDL with relative preservation of activity on apoB-containing lipoproteins. Complete familial LCAT deficiency affects both activities.",
+        "right": "The assay tests formation of new esters, and the substrate comparison is decisive. Preserved LDL-directed esterification distinguishes this pattern from global LCAT loss. Corneal opacities and low HDL provide a compatible phenotype.",
+        "wrong": {
+          "A": "Failure of cellular cholesterol efflux to apoA-I can cause extremely low HDL. The assay directly supplies cholesterol on preformed particles, bypassing cellular export, yet the plasma still fails to form ester on HDL.",
+          "B": "Lack of this HDL protein can cause very low HDL and reduce LCAT activation in vivo. The test supplies standardized HDL particles containing apoA-I, so lack of the patient’s own HDL apoprotein does not explain the persistent selective defect.",
+          "C": "CETP exchanges already formed neutral lipids between particles. Deficiency can raise HDL and does not predict failure to form new esters during the initial HDL assay.",
+          "D": "Complete loss impairs esterification on both HDL and apoB-containing particles. The preserved LDL-directed activity argues against this disorder; renal disease and hemolysis can also accompany the complete form.",
+          "E": "Lipoprotein lipase hydrolyzes triglyceride, especially in chylomicrons and VLDL. An isolated HDL-dependent cholesterol esterification defect does not follow."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Partial LCAT deficiency, traditionally called fish-eye disease, can selectively impair esterification of cholesterol on HDL with relative preservation of activity on apoB-containing lipoproteins. Complete familial LCAT deficiency affects both activities.",
+          "page": 91,
+          "note": "LCAT and HDL maturation. Primary demonstration of selective loss of HDL-directed activity https://pubmed.ncbi.nlm.nih.gov/4061122/ and comparative substrate assays https://pubmed.ncbi.nlm.nih.gov/3425387/."
+        },
+        {
+          "part": "right",
+          "statement": "The assay tests formation of new esters, and the substrate comparison is decisive. Preserved LDL-directed esterification distinguishes this pattern from global LCAT loss. Corneal opacities and low HDL provide a compatible phenotype.",
+          "page": 91,
+          "note": "LCAT and HDL maturation. Primary demonstration of selective loss of HDL-directed activity https://pubmed.ncbi.nlm.nih.gov/4061122/ and comparative substrate assays https://pubmed.ncbi.nlm.nih.gov/3425387/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Failure of cellular cholesterol efflux to apoA-I can cause extremely low HDL. The assay directly supplies cholesterol on preformed particles, bypassing cellular export, yet the plasma still fails to form ester on HDL.",
+          "page": 91,
+          "note": "Comparative substrates in Tangier and fish-eye disease https://pubmed.ncbi.nlm.nih.gov/3425387/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Lack of this HDL protein can cause very low HDL and reduce LCAT activation in vivo. The test supplies standardized HDL particles containing apoA-I, so lack of the patient’s own HDL apoprotein does not explain the persistent selective defect.",
+          "page": 91,
+          "note": "Role of apoA-I in esterification https://pubmed.ncbi.nlm.nih.gov/4061122/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "CETP exchanges already formed neutral lipids between particles. Deficiency can raise HDL and does not predict failure to form new esters during the initial HDL assay.",
+          "page": 91
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Complete loss impairs esterification on both HDL and apoB-containing particles. The preserved LDL-directed activity argues against this disorder; renal disease and hemolysis can also accompany the complete form.",
+          "page": null,
+          "note": "https://www.ncbi.nlm.nih.gov/medgen/3415"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Lipoprotein lipase hydrolyzes triglyceride, especially in chylomicrons and VLDL. An isolated HDL-dependent cholesterol esterification defect does not follow.",
+          "page": 91
+        }
+      ]
+    },
+    {
+      "id": "q2480",
+      "questionHash": "de8b9bf2e42d5efcb525e99e99198c52f8ef0b997a3cabef66d96c96afe4ba6e",
+      "parts": {
+        "point": "A decision curve compares strategies at the same treatment threshold. A net benefit difference of 0.03 is equivalent to three additional appropriately treated patients per 100 after accounting for the weighted cost of unnecessary treatment.",
+        "right": "At 15%, model X has net benefit 0.06 and model Y has 0.03. Their difference is 0.03 per patient, or 3 per 100. This is a net-benefit equivalent; actual treatment counts are not given.",
+        "wrong": {
+          "B": "Six per 100 is the gain of model X over treating nobody. Model Y already has a positive net benefit.",
+          "C": "Nine adds the values for the two models. The incremental value of switching is their difference.",
+          "D": "The magnitude is correct, but model X lies above model Y at the selected threshold.",
+          "E": "This reverses the sign and uses the height of model X above zero instead of the gap between X and Y."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A decision curve compares strategies at the same treatment threshold. A net benefit difference of 0.03 is equivalent to three additional appropriately treated patients per 100 after accounting for the weighted cost of unnecessary treatment.",
+          "page": null,
+          "note": "Decision curves, threshold-dependent weighting and differences in net benefit: Vickers and Elkin https://pmc.ncbi.nlm.nih.gov/articles/PMC2577036/. Plotted values are illustrative and stated in true-positive-equivalent units."
+        },
+        {
+          "part": "right",
+          "statement": "At 15%, model X has net benefit 0.06 and model Y has 0.03. Their difference is 0.03 per patient, or 3 per 100. This is a net-benefit equivalent; actual treatment counts are not given.",
+          "page": null,
+          "note": "Decision curves, threshold-dependent weighting and differences in net benefit: Vickers and Elkin https://pmc.ncbi.nlm.nih.gov/articles/PMC2577036/. Plotted values are illustrative and stated in true-positive-equivalent units."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Six per 100 is the gain of model X over treating nobody. Model Y already has a positive net benefit.",
+          "page": null,
+          "note": "Decision curves, threshold-dependent weighting and differences in net benefit: Vickers and Elkin https://pmc.ncbi.nlm.nih.gov/articles/PMC2577036/. Plotted values are illustrative and stated in true-positive-equivalent units."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Nine adds the values for the two models. The incremental value of switching is their difference.",
+          "page": null,
+          "note": "Decision curves, threshold-dependent weighting and differences in net benefit: Vickers and Elkin https://pmc.ncbi.nlm.nih.gov/articles/PMC2577036/. Plotted values are illustrative and stated in true-positive-equivalent units."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The magnitude is correct, but model X lies above model Y at the selected threshold.",
+          "page": null,
+          "note": "Decision curves, threshold-dependent weighting and differences in net benefit: Vickers and Elkin https://pmc.ncbi.nlm.nih.gov/articles/PMC2577036/. Plotted values are illustrative and stated in true-positive-equivalent units."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This reverses the sign and uses the height of model X above zero instead of the gap between X and Y.",
+          "page": null,
+          "note": "Decision curves, threshold-dependent weighting and differences in net benefit: Vickers and Elkin https://pmc.ncbi.nlm.nih.gov/articles/PMC2577036/. Plotted values are illustrative and stated in true-positive-equivalent units."
+        }
+      ]
+    },
+    {
+      "id": "q2481",
+      "questionHash": "fd87ad217697edf182e59653fa00dc9481eaf8385debfc1762338f26bb09fa8f",
+      "parts": {
+        "point": "Conditional power is the probability of meeting the final statistical success criterion, given the accumulated results and a specified assumption about future data. It can inform a futility assessment.",
+        "right": "If the remaining observations follow the stated effect model, 8% of repeated hypothetical continuations of this trial would meet its final efficacy criterion. The calculation does not assign a probability to whether the treatment truly works.",
+        "wrong": {
+          "A": "Conditional power is a probability of eventual statistical success at the planned sample size. It is not a recalculated fraction of participants required.",
+          "B": "The calculation assumes the targeted effect for remaining participants, not the null hypothesis. It is distinct from a trial-wide type I error rate.",
+          "C": "The quantity concerns the final test statistic under a group effect model. It does not estimate an individual patient’s response probability.",
+          "E": "Conditional power takes an effect assumption as input. A probability assigned to the underlying effect itself would require a different inferential framework."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Conditional power is the probability of meeting the final statistical success criterion, given the accumulated results and a specified assumption about future data. It can inform a futility assessment.",
+          "page": null,
+          "note": "Conditional power and dependence on assumptions about future trial outcomes https://pubmed.ncbi.nlm.nih.gov/36949524/. An independent interim calculation is stipulated."
+        },
+        {
+          "part": "right",
+          "statement": "If the remaining observations follow the stated effect model, 8% of repeated hypothetical continuations of this trial would meet its final efficacy criterion. The calculation does not assign a probability to whether the treatment truly works.",
+          "page": null,
+          "note": "Conditional power and dependence on assumptions about future trial outcomes https://pubmed.ncbi.nlm.nih.gov/36949524/. An independent interim calculation is stipulated."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Conditional power is a probability of eventual statistical success at the planned sample size. It is not a recalculated fraction of participants required.",
+          "page": null,
+          "note": "Conditional power and dependence on assumptions about future trial outcomes https://pubmed.ncbi.nlm.nih.gov/36949524/. An independent interim calculation is stipulated."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The calculation assumes the targeted effect for remaining participants, not the null hypothesis. It is distinct from a trial-wide type I error rate.",
+          "page": null,
+          "note": "Conditional power and dependence on assumptions about future trial outcomes https://pubmed.ncbi.nlm.nih.gov/36949524/. An independent interim calculation is stipulated."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The quantity concerns the final test statistic under a group effect model. It does not estimate an individual patient’s response probability.",
+          "page": null,
+          "note": "Conditional power and dependence on assumptions about future trial outcomes https://pubmed.ncbi.nlm.nih.gov/36949524/. An independent interim calculation is stipulated."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Conditional power takes an effect assumption as input. A probability assigned to the underlying effect itself would require a different inferential framework.",
+          "page": null,
+          "note": "Conditional power and dependence on assumptions about future trial outcomes https://pubmed.ncbi.nlm.nih.gov/36949524/. An independent interim calculation is stipulated."
+        }
+      ]
+    },
+    {
+      "id": "q2482",
+      "questionHash": "5a7eaa5e844d389c080a2fad60fcd5d99d3091ac77b9e5a11fca576b3cdd17ce",
+      "parts": {
+        "point": "Compensation earned under a per-visit arrangement should accrue with participation. A person can withdraw without forfeiting agreed payment for completed visits.",
+        "right": "He has completed three payable visits and is free to stop. Clarifying the ordinary payment schedule answers his concern without attaching research obligations to compensation he already earned.",
+        "wrong": {
+          "A": "This adds a new requirement to collect the three payments already earned. An optional exit discussion should be distinct from compensation.",
+          "B": "The agreed schedule pays for completed visits. A promise to pay for three uncompleted visits goes beyond that arrangement.",
+          "C": "Administrative processing does not require continued enrollment. Delaying withdrawal to protect earnings places avoidable pressure on his decision."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Compensation earned under a per-visit arrangement should accrue with participation. A person can withdraw without forfeiting agreed payment for completed visits.",
+          "page": null,
+          "note": "FDA, Payment and Reimbursement to Research Subjects, credit for payment accrues as the study progresses https://www.fda.gov/regulatory-information/search-fda-guidance-documents/payment-and-reimbursement-research-subjects."
+        },
+        {
+          "part": "right",
+          "statement": "He has completed three payable visits and is free to stop. Clarifying the ordinary payment schedule answers his concern without attaching research obligations to compensation he already earned.",
+          "page": null,
+          "note": "FDA, Payment and Reimbursement to Research Subjects, credit for payment accrues as the study progresses https://www.fda.gov/regulatory-information/search-fda-guidance-documents/payment-and-reimbursement-research-subjects."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This adds a new requirement to collect the three payments already earned. An optional exit discussion should be distinct from compensation.",
+          "page": null,
+          "note": "FDA, Payment and Reimbursement to Research Subjects, credit for payment accrues as the study progresses https://www.fda.gov/regulatory-information/search-fda-guidance-documents/payment-and-reimbursement-research-subjects."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The agreed schedule pays for completed visits. A promise to pay for three uncompleted visits goes beyond that arrangement.",
+          "page": null,
+          "note": "FDA, Payment and Reimbursement to Research Subjects, credit for payment accrues as the study progresses https://www.fda.gov/regulatory-information/search-fda-guidance-documents/payment-and-reimbursement-research-subjects."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Administrative processing does not require continued enrollment. Delaying withdrawal to protect earnings places avoidable pressure on his decision.",
+          "page": null,
+          "note": "FDA, Payment and Reimbursement to Research Subjects, credit for payment accrues as the study progresses https://www.fda.gov/regulatory-information/search-fda-guidance-documents/payment-and-reimbursement-research-subjects."
+        }
+      ]
+    },
+    {
+      "id": "q2483",
+      "questionHash": "4519ffb65b108f422d14c74ac3449405344dd6bc9e1e5c4b2597086c05ad77e7",
+      "parts": {
+        "point": "Charitable contributions must remain voluntary and independent of care. A patient’s interest in clinical or research information does not imply permission for ongoing fundraising approaches.",
+        "right": "Directly address the fear about the infusion schedule, then offer a choice about fundraising contact. This allows him to decline solicitations while continuing to receive information relevant to his care.",
+        "wrong": {
+          "A": "A meeting may be arranged if he independently wants one, but referring him first would leave his concern about treatment access unanswered and could add pressure.",
+          "B": "Deferral does not explain that his care is independent of a gift. He should be able to choose whether he receives further requests.",
+          "C": "He wants information about research. Treating clinical communication and fundraising as a single choice ignores that stated preference."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Charitable contributions must remain voluntary and independent of care. A patient’s interest in clinical or research information does not imply permission for ongoing fundraising approaches.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 2.3.5, Soliciting Charitable Contributions from Patients, voluntariness and noninterference with care https://code-medical-ethics.ama-assn.org/sites/default/files/2022-08/2.3.5.pdf and 45 CFR 164.514(f)(2)(ii–iii), https://www.ecfr.gov/current/title-45/section-164.514."
+        },
+        {
+          "part": "right",
+          "statement": "Directly address the fear about the infusion schedule, then offer a choice about fundraising contact. This allows him to decline solicitations while continuing to receive information relevant to his care.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 2.3.5, Soliciting Charitable Contributions from Patients, voluntariness and noninterference with care https://code-medical-ethics.ama-assn.org/sites/default/files/2022-08/2.3.5.pdf and 45 CFR 164.514(f)(2)(ii–iii), https://www.ecfr.gov/current/title-45/section-164.514."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A meeting may be arranged if he independently wants one, but referring him first would leave his concern about treatment access unanswered and could add pressure.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 2.3.5, Soliciting Charitable Contributions from Patients, voluntariness and noninterference with care https://code-medical-ethics.ama-assn.org/sites/default/files/2022-08/2.3.5.pdf and 45 CFR 164.514(f)(2)(ii–iii), https://www.ecfr.gov/current/title-45/section-164.514."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Deferral does not explain that his care is independent of a gift. He should be able to choose whether he receives further requests.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 2.3.5, Soliciting Charitable Contributions from Patients, voluntariness and noninterference with care https://code-medical-ethics.ama-assn.org/sites/default/files/2022-08/2.3.5.pdf and 45 CFR 164.514(f)(2)(ii–iii), https://www.ecfr.gov/current/title-45/section-164.514."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "He wants information about research. Treating clinical communication and fundraising as a single choice ignores that stated preference.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 2.3.5, Soliciting Charitable Contributions from Patients, voluntariness and noninterference with care https://code-medical-ethics.ama-assn.org/sites/default/files/2022-08/2.3.5.pdf and 45 CFR 164.514(f)(2)(ii–iii), https://www.ecfr.gov/current/title-45/section-164.514."
+        }
+      ]
+    },
+    {
+      "id": "q2484",
+      "questionHash": "249b44cd7b8040ad029ab1808455e38ee8a589e98ea8bcb836572882a02cdf4c",
+      "parts": {
+        "point": "Providing ongoing care to close relatives can compromise objectivity and make candid history-taking or examination difficult. For a sensitive, nonurgent problem, help the relative obtain independent care and offer support in a family role.",
+        "right": "His trust can be acknowledged while explaining why a clinician outside the family is better placed to ask the necessary questions. The available appointment makes that option practical without delaying needed care.",
+        "wrong": {
+          "A": "A separate examination alone does not resolve the conflict around sensitive history, longitudinal decisions and objectivity within the family.",
+          "B": "Formal documentation or a chaperone can be helpful, but neither removes the difficulty of candid discussion or ongoing treatment by a close relative.",
+          "C": "A trial prescription would begin treatment before establishing contributing factors or contraindications. He has timely access to an independent evaluation.",
+          "E": "A message may feel more private, but it still puts the relative in charge of a sensitive medical evaluation. The concern extends beyond collecting a medication list."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Providing ongoing care to close relatives can compromise objectivity and make candid history-taking or examination difficult. For a sensitive, nonurgent problem, help the relative obtain independent care and offer support in a family role.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.1, Treating Self or Family, objectivity and sensitive conditions, exceptions for urgent or limited care https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.1.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "His trust can be acknowledged while explaining why a clinician outside the family is better placed to ask the necessary questions. The available appointment makes that option practical without delaying needed care.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.1, Treating Self or Family, objectivity and sensitive conditions, exceptions for urgent or limited care https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.1.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A separate examination alone does not resolve the conflict around sensitive history, longitudinal decisions and objectivity within the family.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.1, Treating Self or Family, objectivity and sensitive conditions, exceptions for urgent or limited care https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.1.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Formal documentation or a chaperone can be helpful, but neither removes the difficulty of candid discussion or ongoing treatment by a close relative.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.1, Treating Self or Family, objectivity and sensitive conditions, exceptions for urgent or limited care https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.1.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A trial prescription would begin treatment before establishing contributing factors or contraindications. He has timely access to an independent evaluation.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.1, Treating Self or Family, objectivity and sensitive conditions, exceptions for urgent or limited care https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.1.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A message may feel more private, but it still puts the relative in charge of a sensitive medical evaluation. The concern extends beyond collecting a medication list.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.1, Treating Self or Family, objectivity and sensitive conditions, exceptions for urgent or limited care https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.1.pdf."
+        }
+      ]
+    }
+  ]
 }
