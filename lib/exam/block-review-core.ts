@@ -55,9 +55,10 @@ export type Teaching = {
   others: { label: string; why: string }[];
 };
 
-// One part of a stem: words, or a chart given as its numbers.
+// Stem text, a data table, or a chart given as its numbers.
 export type StemPart =
   | { kind: 'text'; text: string }
+  | { kind: 'table'; caption: string; headers: string[]; rows: string[][]; rowHeaders: boolean }
   | { kind: 'chart'; title: string; caption: string; points: { label: string; value: number }[] };
 
 export type BlockReview = {
@@ -113,11 +114,8 @@ const CHART_POINTS = 12;
 // it holds the words and none of the numbers, so without this the question
 // could not be read again.
 //
-// The parts this page can show are a paragraph of plain words and a chart of
-// numbers. If a stem has any other part (a table, a list, words with
-// formatting), the plain stem is shown instead, whole: half of the parts
-// would be worse than the words alone. test/unit/block-review-core.test.mjs
-// holds that every question in the bank is shown in its parts.
+// Preserve supported text, tables and chart data. If any block contains an
+// unsupported format, the plain stem remains the fallback for the whole item.
 export function stemPartsOf(stem: string, blocks: unknown): StemPart[] {
   const plain = (): StemPart[] => String(stem ?? '').split(/\n\s*\n/).map((text) => ({ kind: 'text', text }));
   if (!Array.isArray(blocks) || !blocks.length) return plain();
@@ -127,6 +125,16 @@ export function stemPartsOf(stem: string, blocks: unknown): StemPart[] {
     if (!block || typeof block !== 'object') return plain();
     if (block.type === 'paragraph' && typeof block.text === 'string') {
       parts.push({ kind: 'text', text: block.text });
+    } else if (block.type === 'table' && Array.isArray(block.headers) && block.headers.length > 0
+      && block.headers.length <= 20 && block.headers.every((header) => typeof header === 'string')
+      && Array.isArray(block.rows) && block.rows.length > 0 && block.rows.length <= 100
+      && (block.caption == null || typeof block.caption === 'string')) {
+      const headers = block.headers as string[];
+      const rows = block.rows;
+      if (!rows.every((row) => Array.isArray(row) && row.length === headers.length
+        && row.every((cell) => typeof cell === 'string' || (typeof cell === 'number' && Number.isFinite(cell))))) return plain();
+      parts.push({ kind: 'table', caption: typeof block.caption === 'string' ? block.caption : '',
+        headers, rows: rows.map((row) => row.map(String)), rowHeaders: block.rowHeaders === true });
     } else if (block.type === 'chart' && Array.isArray(block.values) && block.values.length
       && block.values.every((value) => typeof value === 'number' && Number.isFinite(value))) {
       const labels = Array.isArray(block.labels) ? block.labels : [];

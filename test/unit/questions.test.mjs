@@ -94,8 +94,8 @@ const countBy = (field) => QUESTIONS.reduce((acc, q) => {
 // The bank, not a block. js/blockplan.js draws blocks of 10/20/30/40 from it;
 // what is asserted here is that the BANK itself is proportioned, so that every
 // draw starts from a conformant population.
-test('the bank is 2564 items', () => {
-  assert.equal(QUESTIONS.length, 2564);
+test('the bank is 2604 items', () => {
+  assert.equal(QUESTIONS.length, 2604);
 });
 
 // Every system must hold enough items to fill its seats in the largest block,

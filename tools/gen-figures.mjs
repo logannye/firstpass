@@ -9300,6 +9300,139 @@ function leverage2560() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 428 245" width="428" height="245"><rect width="428" height="245" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#293e47"><text x="7" y="50">Y</text>' + a + '<text x="213" y="232" text-anchor="middle">Baseline measurement X</text></g></svg>';
 }
 
+function consonantBoundary2604() {
+  const b = [],
+    x = t => 76 + t * 5.15,
+    y = v => 200 - v * 1.47;
+  b.push(text(231, 20, 'Identification of a spoken consonant', {
+    size: 15,
+    bold: true
+  }));
+  for (const v of [0, 20, 40, 60, 80, 100]) b.push(line(x(0), y(v), x(60), y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(65, y(v) + 4, v, {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(line(x(0), y(0), x(0), y(100)), line(x(0), y(0), x(60), y(0)), text(18, 126, 'Trials identified as B (%)', {
+    rotate: -90,
+    size: 12
+  }));
+  const ps = [0, 2, 4, 12, 87, 97, 100].map((v, i) => [x(i * 10), y(v)]);
+  b.push(path(ps, {
+    w: 2.2
+  }));
+  for (const [u, v] of ps) b.push(circle(u, v, 3, {
+    stroke: '#222',
+    fill: '#222'
+  }));
+  for (let t = 0; t <= 60; t += 10) b.push(text(x(t), 220, t, {
+    size: 11
+  }));
+  b.push(text(227, 241, 'Delay before voicing begins (ms)', {
+    size: 12
+  }));
+  return doc(450, 254, b);
+}
+
+function arterialDamping2604() {
+  const b = [],
+    x = t => 73 + 326 * t,
+    y = v => 201 - (v - 60) * 2.04;
+  b.push(text(236, 20, 'Simultaneous arterial pressure recordings', {
+    size: 15,
+    bold: true
+  }));
+  for (const v of [60, 70, 80, 90, 100, 110, 120, 130]) b.push(line(x(0), y(v), x(1), y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(62, y(v) + 4, v, {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(line(x(0), y(60), x(0), y(130)), line(x(0), y(60), x(1), y(60)), text(19, 131, 'Pressure (mm Hg)', {
+    rotate: -90,
+    size: 12
+  }));
+  const ts = [0, .07, .12, .17, .22, .29, .4, .47, .5, .53, .60, .75, .9, 1],
+    ref = [70, 76, 95, 118, 125, 119, 105, 100, 94, 98, 96, 87, 77, 70],
+    tube = [81, 82, 89, 98, 107, 109, 104, 101, 99, 98, 97, 92, 85, 81];
+  for (const [a, d] of [[ref, ''], [tube, '6 4']]) b.push(path(a.map((v, i) => [x(ts[i]), y(v)]), {
+    w: 2.1,
+    dash: d || undefined
+  }));
+  for (const v of [0, .25, .5, .75, 1]) b.push(text(x(v), 220, v, {
+    size: 11
+  }));
+  b.push(text(238, 241, 'Time in one beat (s)', {
+    size: 12
+  }));
+  for (const [u, d, l] of [[83, '', 'Reference'], [238, '6 4', 'Fluid-filled']]) b.push(line(u, 259, u + 24, 259, {
+    w: 2,
+    dash: d || undefined
+  }), text(u + 30, 263, l, {
+    size: 11,
+    anchor: 'start'
+  }));
+  return doc(453, 277, b);
+}
+function regionalAttenuation2604() {
+  const b = [],
+    x = i => 134 + i * 177,
+    y = v => 192 - (v + 900) * .38;
+  b.push(text(231, 20, 'CT attenuation in matched lung regions', {
+    bold: true,
+    size: 15
+  }));
+  for (const v of [-900, -800, -700, -600, -500]) b.push(line(78, y(v), 365, y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(66, y(v) + 4, String(v), {
+    anchor: 'end',
+    size: 11
+  }));
+  b.push(line(78, y(-900), 78, y(-500)), line(78, y(-900), 365, y(-900)), text(19, 120, 'Attenuation (HU)', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const [a, d, l] of [[[-875, -852], '', 'X'], [[-820, -575], '6 4', 'Y']]) {
+    const ps = a.map((v, i) => [x(i), y(v)]);
+    b.push(path(ps, {
+      w: 2,
+      dash: d || undefined
+    }));
+    for (const [u, v] of ps) b.push(circle(u, v, 3.2, {
+      fill: d ? 'white' : '#222',
+      stroke: '#222'
+    }));
+    b.push(text(x(1) + 11, y(a[1]) + 4, l, {
+      size: 12,
+      anchor: 'start',
+      bold: true
+    }));
+  }
+  b.push(text(x(0), 215, 'Inspiration', {
+    size: 12
+  }), text(x(1), 215, 'Expiration', {
+    size: 12
+  }));
+  return doc(450, 232, b);
+}
+
+function quantile2600() {
+  const e = [-2.2, -1.7, -1.25, -.9, -.55, -.25, 0, .25, .55, .9, 1.25, 1.7, 2.2],
+    o = [-3.35, -2.3, -1.5, -.96, -.55, -.24, 0, .26, .55, .95, 1.5, 2.3, 3.35],
+    x = z => 207 + z * 50,
+    y = z => 132 - z * 25;
+  let a = '';
+  for (const n of [-3, -2, -1, 0, 1, 2, 3]) a += '<path d="M62 ' + y(n) + ' H353" stroke="#dbe3e5"/><text x="51" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>';
+  for (const n of [-2, -1, 0, 1, 2]) a += '<text x="' + x(n) + '" y="239" text-anchor="middle">' + n + '</text>';
+  a += '<path d="M' + x(-2.5) + ' ' + y(-2.5) + ' L' + x(2.5) + ' ' + y(2.5) + '" stroke="#86553d" stroke-width="2" stroke-dasharray="5 3"/>';
+  for (let k = 0; k < e.length; k++) a += '<circle cx="' + x(e[k]) + '" cy="' + y(o[k]) + '" r="3.8" fill="#235a70"/>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 278" width="408" height="278"><rect width="408" height="278" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#263c46"><text x="15" y="24">Observed residual quantile</text>' + a + '<path d="M62 35 V218 H353" fill="none" stroke="#415661"/><text x="208" y="259" text-anchor="middle">Expected standard normal quantile</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -9676,6 +9809,10 @@ export const FIGURES = {
   'q2545-uptake.svg': uptakeTable2564,
   'q2546-channel-current.svg': cellCurrent2564,
   'q2560-observations.svg': leverage2560,
+  'q2570-syllable-reports.svg': consonantBoundary2604,
+  'q2580-arterial-records.svg': arterialDamping2604,
+  'q2583-regional-attenuation.svg': regionalAttenuation2604,
+  'q2600-residuals.svg': quantile2600,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

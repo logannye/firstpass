@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="254" viewBox="0 0 450 254" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="450" height="254" fill="#fff"/>
+<text x="231" y="20" text-anchor="middle" font-size="15" font-weight="bold">Identification of a spoken consonant</text>
+<line x1="76" y1="200" x2="385" y2="200" stroke="#ddd" stroke-width="1"/>
+<text x="65" y="204" text-anchor="end" font-size="11">0</text>
+<line x1="76" y1="170.6" x2="385" y2="170.6" stroke="#ddd" stroke-width="1"/>
+<text x="65" y="174.6" text-anchor="end" font-size="11">20</text>
+<line x1="76" y1="141.2" x2="385" y2="141.2" stroke="#ddd" stroke-width="1"/>
+<text x="65" y="145.2" text-anchor="end" font-size="11">40</text>
+<line x1="76" y1="111.8" x2="385" y2="111.8" stroke="#ddd" stroke-width="1"/>
+<text x="65" y="115.8" text-anchor="end" font-size="11">60</text>
+<line x1="76" y1="82.4" x2="385" y2="82.4" stroke="#ddd" stroke-width="1"/>
+<text x="65" y="86.4" text-anchor="end" font-size="11">80</text>
+<line x1="76" y1="53" x2="385" y2="53" stroke="#ddd" stroke-width="1"/>
+<text x="65" y="57" text-anchor="end" font-size="11">100</text>
+<line x1="76" y1="200" x2="76" y2="53" stroke="#000" stroke-width="1.5"/>
+<line x1="76" y1="200" x2="385" y2="200" stroke="#000" stroke-width="1.5"/>
+<text x="18" y="126" text-anchor="middle" font-size="12" transform="rotate(-90 18 126)">Trials identified as B (%)</text>
+<path d="M76 200L127.5 197.1L179 194.1L230.5 182.4L282 72.1L333.5 57.4L385 53" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="76" cy="200" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="127.5" cy="197.1" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="179" cy="194.1" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="230.5" cy="182.4" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="282" cy="72.1" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="333.5" cy="57.4" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="385" cy="53" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="76" y="220" text-anchor="middle" font-size="11">0</text>
+<text x="127.5" y="220" text-anchor="middle" font-size="11">10</text>
+<text x="179" y="220" text-anchor="middle" font-size="11">20</text>
+<text x="230.5" y="220" text-anchor="middle" font-size="11">30</text>
+<text x="282" y="220" text-anchor="middle" font-size="11">40</text>
+<text x="333.5" y="220" text-anchor="middle" font-size="11">50</text>
+<text x="385" y="220" text-anchor="middle" font-size="11">60</text>
+<text x="227" y="241" text-anchor="middle" font-size="12">Delay before voicing begins (ms)</text>
+</svg>

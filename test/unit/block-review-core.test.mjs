@@ -231,6 +231,12 @@ test('a stem in parts is shown in its parts, a chart as its numbers', () => {
     { kind: 'chart', title: '', caption: '', points: [{ label: '1', value: 12 }, { label: '2', value: 8 }] },
   ]);
 
+  assert.deepEqual(parts({ stemBlocks: [{ type: 'table', caption: 'Hemodynamics',
+    headers: ['Measurement', 'Rest'], rows: [['Mean arterial pressure', 88]], rowHeaders: true }] }), [
+    { kind: 'table', caption: 'Hemodynamics', headers: ['Measurement', 'Rest'],
+      rows: [['Mean arterial pressure', '88']], rowHeaders: true },
+  ]);
+
   // No parts: the plain stem, paragraph by paragraph.
   const plain = [{ kind: 'text', text: 'One.' }, { kind: 'text', text: 'Two.' }];
   for (const stemBlocks of [undefined, null, [], 'x']) {
@@ -239,7 +245,7 @@ test('a stem in parts is shown in its parts, a chart as its numbers', () => {
 
   // A part this page cannot show: the plain stem, whole, and not half of the parts.
   for (const part of [
-    { type: 'table', headers: ['a'], rows: [['1']] },
+    { type: 'table', headers: ['a', 'b'], rows: [['1']] },
     { type: 'list', items: ['x'] },
     { type: 'heading', text: 'x' },
     { type: 'paragraph', content: [{ text: 'x', bold: true }] },
@@ -254,7 +260,7 @@ test('a stem in parts is shown in its parts, a chart as its numbers', () => {
 });
 
 // The bank as it is today. A question added tomorrow with a part this page
-// cannot show (a table in its stem, say) would be shown as its plain stem,
+// cannot show would be shown as its plain stem,
 // without the table. This fails on that day, and says which question.
 test('every question in the bank is one this page shows whole', () => {
   const window = {};

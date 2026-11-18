@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453" height="277" viewBox="0 0 453 277" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="453" height="277" fill="#fff"/>
+<text x="236" y="20" text-anchor="middle" font-size="15" font-weight="bold">Simultaneous arterial pressure recordings</text>
+<line x1="73" y1="201" x2="399" y2="201" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="205" text-anchor="end" font-size="11">60</text>
+<line x1="73" y1="180.6" x2="399" y2="180.6" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="184.6" text-anchor="end" font-size="11">70</text>
+<line x1="73" y1="160.2" x2="399" y2="160.2" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="164.2" text-anchor="end" font-size="11">80</text>
+<line x1="73" y1="139.8" x2="399" y2="139.8" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="143.8" text-anchor="end" font-size="11">90</text>
+<line x1="73" y1="119.4" x2="399" y2="119.4" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="123.4" text-anchor="end" font-size="11">100</text>
+<line x1="73" y1="99" x2="399" y2="99" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="103" text-anchor="end" font-size="11">110</text>
+<line x1="73" y1="78.6" x2="399" y2="78.6" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="82.6" text-anchor="end" font-size="11">120</text>
+<line x1="73" y1="58.2" x2="399" y2="58.2" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="62.2" text-anchor="end" font-size="11">130</text>
+<line x1="73" y1="201" x2="73" y2="58.2" stroke="#000" stroke-width="1.5"/>
+<line x1="73" y1="201" x2="399" y2="201" stroke="#000" stroke-width="1.5"/>
+<text x="19" y="131" text-anchor="middle" font-size="12" transform="rotate(-90 19 131)">Pressure (mm Hg)</text>
+<path d="M73 180.6L95.8 168.4L112.1 129.6L128.4 82.7L144.7 68.4L167.5 80.6L203.4 109.2L226.2 119.4L236 131.6L245.8 123.5L268.6 127.6L317.5 145.9L366.4 166.3L399 180.6" fill="none" stroke="#000" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M73 158.2L95.8 156.1L112.1 141.8L128.4 123.5L144.7 105.1L167.5 101L203.4 111.2L226.2 117.4L236 121.4L245.8 123.5L268.6 125.5L317.5 135.7L366.4 150L399 158.2" fill="none" stroke="#000" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="73" y="220" text-anchor="middle" font-size="11">0</text>
+<text x="154.5" y="220" text-anchor="middle" font-size="11">0.25</text>
+<text x="236" y="220" text-anchor="middle" font-size="11">0.5</text>
+<text x="317.5" y="220" text-anchor="middle" font-size="11">0.75</text>
+<text x="399" y="220" text-anchor="middle" font-size="11">1</text>
+<text x="238" y="241" text-anchor="middle" font-size="12">Time in one beat (s)</text>
+<line x1="83" y1="259" x2="107" y2="259" stroke="#000" stroke-width="2"/>
+<text x="113" y="263" text-anchor="start" font-size="11">Reference</text>
+<line x1="238" y1="259" x2="262" y2="259" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="268" y="263" text-anchor="start" font-size="11">Fluid-filled</text>
+</svg>
