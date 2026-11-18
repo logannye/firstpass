@@ -825,6 +825,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1345-chest-study.jpg",
+      "sha256": "068bf494f0071c62e0c844fd3f4f84bf064b022f8bb5012ee5bb7cbb5e763bf2",
+      "bytes": 137887,
+      "width": 980,
+      "height": 880,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Chest radiograph of a lung with Kerley B lines.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Chest_radiograph_of_a_lung_with_Kerley_B_lines.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }

@@ -4626,6 +4626,156 @@ function householdRoster1324() {
   return '<svg viewBox="0 0 400 244" xmlns="http://www.w3.org/2000/svg" width="400" height="244" role="img" aria-label="Household 1: P, S, S, I, U. Household 2: P, P, S, U, I. Household 3: P, U, U, U, I. P is primary case, S subsequent case, I immune contact, U unaffected susceptible contact."><rect width="400" height="244" fill="white"/><g fill="#273c49" font-family="Arial,sans-serif" font-size="13"><text x="20" y="22" font-size="15" font-weight="bold">Household members during follow-up</text>' + body + '<text x="21" y="157">P   Ill at start of follow-up</text><text x="21" y="178">S   Susceptible contact who became ill</text><text x="21" y="199">I    Immune contact</text><text x="21" y="220">U   Susceptible contact who remained well</text></g></svg>';
 }
 
+function proliferation1364() {
+  const b = [text(228, 20, 'Naive T-cell proliferation', {
+      size: 15,
+      bold: true
+    })],
+    x = i => 113 + i * 111,
+    y = v => 173 - v * 113;
+  b.push(line(61, 46, 61, 173), line(61, 173, 409, 173), text(15, 115, 'Relative proliferation', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const v of [0, .25, .5, .75, 1]) b.push(line(57, y(v), 61, y(v)), text(52, y(v) + 4, String(v), {
+    anchor: 'end',
+    size: 10
+  }));
+  for (const [i, v] of [1, .14, .93].entries()) b.push(rect(x(i) - 21, y(v), 42, 173 - y(v), {
+    fill: '#808080',
+    w: 1.1
+  }));
+  for (const [i, lines] of [['Peptide', 'alone'], ['Peptide +', 'fusion protein'], ['Peptide + fusion protein', '+ direct CD28 stimulus']].entries()) for (const [j, t] of lines.entries()) b.push(text(x(i), 191 + j * 14, t, {
+    size: 10
+  }));
+  return doc(437, 221, b);
+}
+function rodVoltage1364() {
+  const b = [text(220, 19, 'Rod membrane response', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 72 + 1.6 * t,
+    y = v => 46 + (-v - 30) * 3.7;
+  b.push(line(72, 46, 72, 175), line(72, 175, 400, 175), text(17, 110, 'Membrane potential (mV)', {
+    rotate: -90,
+    size: 11
+  }));
+  for (const v of [-30, -40, -50, -60]) b.push(line(67, y(v), 72, y(v)), text(61, y(v) + 4, '−' + -v, {
+    anchor: 'end',
+    size: 11
+  }));
+  for (const t of [0, 50, 100, 150, 200]) b.push(line(x(t), 175, x(t), 179), text(x(t), 193, String(t), {
+    size: 10
+  }));
+  const pts = [];
+  for (let t = 0; t <= 200; t++) {
+    const d = Math.max(0, t - 29),
+      v = -40 - 21 * (1 - Math.exp(-d / 11)) * Math.exp(-Math.max(0, d - 24) / 39);
+    pts.push([x(t), y(v)]);
+  }
+  b.push(path(pts, {
+    w: 2
+  }), line(x(29), 48, x(29), 73, {
+    w: 1,
+    dash: '3 2'
+  }), text(x(29), 41, 'Flash', {
+    size: 11
+  }), text(236, 212, 'Time (ms)', {
+    size: 12
+  }));
+  return doc(425, 227, b);
+}
+
+function alternatingPressure1364() {
+  const b = [text(239, 21, 'Simultaneous recordings', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 103 + 52 * t,
+    bottom = 183;
+  b.push(text(84, 66, 'ECG', {
+    size: 12,
+    anchor: 'end'
+  }), text(84, 145, 'Arterial', {
+    size: 12,
+    anchor: 'end'
+  }), text(84, 160, 'pressure', {
+    size: 12,
+    anchor: 'end'
+  }));
+  const e = [],
+    pr = [];
+  for (let j = 0; j <= 640; j++) {
+    const t = j / 100,
+      ph = t % 1,
+      k = Math.floor(t),
+      g = (m, s) => Math.exp(-((ph - m) ** 2) / (2 * s * s));
+    e.push([x(t), 72 - (3 * g(.14, .035) - 3 * g(.26, .015) + 24 * g(.29, .012) - 6 * g(.32, .018) + 5 * g(.59, .065))]);
+    let pulse = 0;
+    if (ph >= .35) {
+      const d = ph - .35;
+      pulse = (1 - Math.exp(-d / .031)) * Math.exp(-d / .19);
+    } else {
+      const d = ph + .65;
+      pulse = (1 - Math.exp(-d / .031)) * Math.exp(-d / .19);
+    }
+    const amp = (ph >= .35 ? k : k - 1) % 2 === 0 ? 65 : 38;
+    pr.push([x(t), bottom - amp * pulse]);
+  }
+  b.push(path(e, {
+    w: 1.5
+  }), path(pr, {
+    w: 1.9
+  }), line(x(0), 206, x(6.4), 206));
+  for (let i = 0; i < 7; i++) b.push(line(x(i), 206, x(i), 210), text(x(i), 224, String(i), {
+    size: 10
+  }));
+  b.push(text(265, 245, 'Time (s)', {
+    size: 12
+  }));
+  return doc(453, 260, b);
+}
+function parallelNetwork1364() {
+  const b = [text(237, 19, 'Vascular pathways', {
+    size: 15,
+    bold: true
+  })];
+  const block = (xx, yy, w, v) => [rect(xx, yy, w, 28, {
+    fill: '#f3f3f3',
+    w: 1.5
+  }), text(xx + w / 2, yy + 19, v, {
+    bold: true,
+    size: 13
+  })];
+  b.push(text(31, 110, 'Inflow', {
+    size: 11
+  }), line(56, 106, 78, 106), ...block(78, 92, 52, '2'), path([[130, 106], [167, 106], [167, 64], [216, 64]]), path([[167, 106], [167, 151], [216, 151]]), ...block(216, 50, 61, '6'), ...block(216, 137, 61, '12'), path([[277, 64], [330, 64], [330, 106], [371, 106]]), path([[277, 151], [330, 151], [330, 106]]), text(406, 110, 'Outflow', {
+    size: 11
+  }), text(231, 193, 'Segment resistance (mm Hg·min/L)', {
+    size: 12
+  }));
+  return doc(454, 211, b);
+}
+
+function pelvicVeins1364() {
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="298" viewBox="0 0 500 298" role="img" aria-label="The rectal wall plexus connects upward along A to the inferior mesenteric vein. It also connects laterally along B to the internal iliac vein. The upper tributary runs to the portal vein; the iliac vein runs to the inferior vena cava."><rect width="500" height="298" fill="white"/><g font-family="Arial,sans-serif" fill="#253844" font-size="13"><text x="250" y="22" text-anchor="middle" font-size="16" font-weight="bold">Venous connections at the rectum</text><g fill="none" stroke-linecap="round"><path d="M211 246q-29-30-20-80q9-40 2-56M258 246q35-35 21-86q-9-29-2-52" stroke="#bf9b8b" stroke-width="3"/><g stroke="#5c7e9c"><path d="M215 202q-20-25-3-72t-19-42l-59-30" stroke-width="5"/><path d="M218 217q12-28 33-19q33 11 64-19l60-54V62" stroke-width="5"/><path d="M211 186q25-19 39 4l12 20m-47-38q24 13 28 40m-29-18q19 31 42 19" stroke-width="3"/></g></g><text x="39" y="48">Inferior mesenteric vein</text><text x="45" y="67">(to portal vein)</text><text x="320" y="48">Internal iliac vein</text><text x="388" y="91">(to IVC)</text><text x="223" y="140" font-size="19" font-weight="bold">A</text><text x="317" y="197" font-size="19" font-weight="bold">B</text><text x="234" y="268" text-anchor="middle">Rectal wall plexus</text></g></svg>';
+}
+
+function transcriptJoined1364() {
+  const seg = (x, y, n, c) => '<rect x="' + x + '" y="' + y + '" width="42" height="23" rx="1" fill="' + c + '" stroke="#506476"/><text x="' + (x + 21) + '" y="' + (y + 16) + '" text-anchor="middle">' + n + '</text>';
+  const colors = ['#e4ecf1', '#f1deaf', '#dbe5c3', '#e3d4e8'];
+  const row = (y, label, nums, mode) => {
+    const x = 177,
+      gap = mode === 'DNA' ? 17 : 0;
+    return '<text x="18" y="' + (y + 16) + '">' + label + '</text>' + nums.map((n, i) => {
+      const px = x + i * (42 + gap);
+      return (i && gap ? '<path d="M' + (px - gap) + ' ' + (y + 12) + 'h' + gap + '" stroke="#607481" stroke-width="2"/>' : '') + seg(px, y, n, colors[n - 1]);
+    }).join('');
+  };
+  return '<svg viewBox="0 0 467 212" xmlns="http://www.w3.org/2000/svg" width="467" height="212" role="img" aria-label="Genomic DNA in both samples contains exons 1, 2, 3 and 4 separated by introns. Control mature RNA joins 1, 2, 3 and 4 in sequence. Patient mature RNA joins 1, 2 and 4."><rect width="467" height="212" fill="white"/><g font-family="Arial,sans-serif" fill="#243845" font-size="13"><text x="18" y="24" font-size="15" font-weight="bold">Sequences detected in the same cell type</text>' + row(41, 'Genomic DNA, both', [1, 2, 3, 4], 'DNA') + row(87, 'Mature RNA, control', [1, 2, 3, 4]) + row(125, 'Mature RNA, patient', [1, 2, 4]) + '<text x="18" y="182">Numbered blocks are coding exons. Lengths are schematic.</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -4806,6 +4956,12 @@ export const FIGURES = {
   'q1305-capillary-pressures.svg': nephronPressures1324,
   'q1318-plasma-trace.svg': plasmaDisposition1324,
   'q1320-household-roster.svg': householdRoster1324,
+  'q1326-activation-assay.svg': proliferation1364,
+  'q1330-retinal-response.svg': rodVoltage1364,
+  'q1340-concurrent-recordings.svg': alternatingPressure1364,
+  'q1341-flow-network.svg': parallelNetwork1364,
+  'q1348-pelvic-veins.svg': pelvicVeins1364,
+  'q1358-sequence-map.svg': transcriptJoined1364,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

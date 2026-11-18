@@ -1,0 +1,259 @@
+{
+  "range": [
+    1325,
+    1364
+  ],
+  "reviewedRevision": "85e6bf1abeb9cd05d117b4145786d4a4c81ce970",
+  "reviewedAt": "2026-11-18T12:03:05Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "72d86fdf974284b1bcb043251a068afadd372031ba3a25b00cf848c2ce5d23b5",
+  "sourceChecks": {
+    "total": 233,
+    "printedFirstAidPage": 162,
+    "caseOrSupplementalSource": 71
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 41,
+    "quartiles": [
+      78,
+      98,
+      132
+    ],
+    "maximum": 149,
+    "optionMedian": 4,
+    "choices": {
+      "4": 9,
+      "5": 29,
+      "6": 2
+    },
+    "figures": 7,
+    "tables": 5,
+    "labs": 4,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 4,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q1325",
+      "selected": "B",
+      "reason": "Higher glucose utilization per kilogram depletes a child's available liver glycogen sooner relative to demand, favoring an earlier rise in ketogenesis."
+    },
+    {
+      "id": "q1326",
+      "selected": "A",
+      "reason": "Peptide presentation and T-cell receptor engagement are intact. Suppression of proliferation reversed by direct CD28 stimulation localizes the block to the B7–CD28 costimulatory interaction."
+    },
+    {
+      "id": "q1327",
+      "selected": "B",
+      "reason": "Recurrent thrombosis, second-trimester fetal loss, a phospholipid-dependent inhibitor, and persistent anti-beta-2-glycoprotein I antibodies establish a compelling antiphospholipid syndrome phenotype."
+    },
+    {
+      "id": "q1328",
+      "selected": "B",
+      "reason": "Type II mixed cryoglobulins include monoclonal IgM with rheumatoid-factor activity against the Fc portion of polyclonal IgG."
+    },
+    {
+      "id": "q1329",
+      "selected": "E",
+      "reason": "Recurrent febrile episodes after overnight stays in a western mountain cabin with blood-film spirochetes during fever support soft tick-borne relapsing fever."
+    },
+    {
+      "id": "q1330",
+      "selected": "A",
+      "reason": "Light reduces outer-segment cGMP, closes cGMP-gated cation channels, and diminishes inward dark current. The rod hyperpolarizes and releases less glutamate."
+    },
+    {
+      "id": "q1331",
+      "selected": "D",
+      "reason": "Persistent yearning, identity disruption, avoidance and impaired social and occupational reintegration after more than a year support prolonged grief disorder."
+    },
+    {
+      "id": "q1332",
+      "selected": "A",
+      "reason": "An intact unconditioned response and explicit contingency memory alongside loss of learned autonomic anticipation localize the deficit to the amygdala."
+    },
+    {
+      "id": "q1333",
+      "selected": "A",
+      "reason": "Most postganglionic facial sudomotor fibers travel with external carotid branches, so injury to the internal carotid plexus can spare sweating over most of the face."
+    },
+    {
+      "id": "q1334",
+      "selected": "D",
+      "reason": "Urinary urate excretion falls from 0.54 to 0.336 mg/min despite the higher urine concentration. With stable GFR and no increase in new urate production, reduced net renal elimination best explains the rise in plasma urate."
+    },
+    {
+      "id": "q1335",
+      "selected": "D",
+      "reason": "Mechanical unloading increases bone resorption, releasing calcium and type I collagen degradation products. The tracer and intake data argue against an increased intestinal supply."
+    },
+    {
+      "id": "q1336",
+      "selected": "D",
+      "reason": "Rapid bite-site cellulitis and gram-negative coccobacilli are characteristic of Pasteurella multocida after a cat bite."
+    },
+    {
+      "id": "q1337",
+      "selected": "A",
+      "reason": "Loss of thumb IP and index DIP flexion with an abnormal tip pinch, intact sensation and continuous tendons localizes to the anterior interosseous nerve."
+    },
+    {
+      "id": "q1338",
+      "selected": "C",
+      "reason": "Two aortic channels encircling the trachea and esophagus before rejoining the descending aorta define a double aortic arch."
+    },
+    {
+      "id": "q1339",
+      "selected": "B",
+      "reason": "Citrate transports mitochondrial acetyl units for cytosolic lipogenesis. ATP-citrate lyase releases cytosolic acetyl-CoA."
+    },
+    {
+      "id": "q1340",
+      "selected": "A",
+      "reason": "At a regular ventricular rate, alternating arterial pulse amplitude in severe systolic dysfunction reflects alternating stroke volume, or pulsus alternans."
+    },
+    {
+      "id": "q1341",
+      "selected": "B",
+      "reason": "The 6 and 12 resistances in parallel have a combined resistance of 4. Adding the 2-unit series segment gives 6 mm Hg·min/L."
+    },
+    {
+      "id": "q1342",
+      "selected": "B",
+      "reason": "Cirrhosis, worsening oxygenation upright and delayed passage of bubbles to the left atrium support intrapulmonary vascular dilatation in hepatopulmonary syndrome."
+    },
+    {
+      "id": "q1343",
+      "selected": "D",
+      "reason": "Ammonium plus titratable acid minus bicarbonate gives 40 mEq/day on A and 64 on B, an increase of 24."
+    },
+    {
+      "id": "q1344",
+      "selected": "A",
+      "reason": "Pressure-induced stretch triggers calcium-dependent vascular smooth muscle contraction. This intrinsic myogenic response restores resistance and buffers the flow increase."
+    },
+    {
+      "id": "q1345",
+      "selected": "D",
+      "reason": "The short peripheral septal lines in the lower lung fields reflect interlobular septal edema. The broader opacity in the minor fissure is anatomically distinct."
+    },
+    {
+      "id": "q1346",
+      "selected": "C",
+      "reason": "Bilateral medullary nephrocalcinosis and delayed linear contrast pooling in ectatic papillary collecting ducts identify medullary sponge kidney."
+    },
+    {
+      "id": "q1347",
+      "selected": "C",
+      "reason": "Sacrosidase restores sucrose hydrolysis but not isomaltase activity. Alpha-1,6 branch points in starch-derived limit dextrins remain especially difficult to digest."
+    },
+    {
+      "id": "q1348",
+      "selected": "C",
+      "reason": "Portal blood travels from the higher-pressure inferior mesenteric territory toward the rectal plexus via A, then away from it through B toward the internal iliac circulation."
+    },
+    {
+      "id": "q1349",
+      "selected": "E",
+      "reason": "Waterborne outbreaks in South Asia, incubation of several weeks, negative acute HAV and HBV studies and vulnerability to severe illness late in pregnancy support hepatitis E."
+    },
+    {
+      "id": "q1350",
+      "selected": "A",
+      "reason": "Chronic hemolysis increases biliary bilirubin load, favoring black pigment stones containing calcium bilirubinate in sterile gallbladder bile."
+    },
+    {
+      "id": "q1351",
+      "selected": "B",
+      "reason": "IGF-1 normalization despite unchanged elevated endogenous growth hormone supports blockade of hepatic growth hormone receptors, as with pegvisomant."
+    },
+    {
+      "id": "q1352",
+      "selected": "A",
+      "reason": "Cricothyroid dysfunction limits vocal fold elongation and high pitch despite preserved adduction and abduction. Its motor supply is the external superior laryngeal branch."
+    },
+    {
+      "id": "q1353",
+      "selected": "E",
+      "reason": "Delivery of lipid to the distal ileum triggers the ileal brake. L-cell secretion and attenuation by Y-family receptor blockade distinguish peptide YY from GLP-1 and neural neuropeptide Y."
+    },
+    {
+      "id": "q1354",
+      "selected": "E",
+      "reason": "Exposure to elevated maternal calcium suppresses fetal PTH secretion. Loss of transplacental calcium supply at birth then unmasks transient hypoparathyroidism, with low ionized calcium and elevated phosphate."
+    },
+    {
+      "id": "q1355",
+      "selected": "E",
+      "reason": "Benign nodular hyperplasia arises around the urethra in the transition zone, whereas the palpable posterolateral cancer most likely arose in the peripheral zone."
+    },
+    {
+      "id": "q1356",
+      "selected": "B",
+      "reason": "Gut microbes ferment resistant starch to short-chain fatty acids. Butyrate has four carbons and colonocytes oxidize it to carbon dioxide."
+    },
+    {
+      "id": "q1357",
+      "selected": "A",
+      "reason": "In advanced HIV, a vascular proliferation with neutrophilic inflammation and silver-staining bacterial aggregates supports bacillary angiomatosis."
+    },
+    {
+      "id": "q1358",
+      "selected": "C",
+      "reason": "The patient retains all four coding exons in genomic DNA but joins exon 2 to exon 4 in mature RNA. Skipping 45 coding nucleotides leaves the downstream frame intact and shortens the product by 15 residues."
+    },
+    {
+      "id": "q1359",
+      "selected": "A",
+      "reason": "The large apparent volume of distribution indicates extensive tissue sequestration. The dialyzer extracts circulating drug efficiently while most of the body burden remains outside plasma."
+    },
+    {
+      "id": "q1360",
+      "selected": "C",
+      "reason": "The composite difference was driven by hospitalizations. The mortality confidence interval spans substantial benefit and harm, so it cannot establish a mortality benefit or equivalence."
+    },
+    {
+      "id": "q1361",
+      "selected": "A",
+      "reason": "Exposure increases admission for the condition used to select controls. Overrepresenting exposed controls biases the exposure odds ratio downward."
+    },
+    {
+      "id": "q1362",
+      "selected": "B",
+      "reason": "The alert intubated patient can attempt to report symptoms directly. Establish a reliable yes/no signal and use the communication aid."
+    },
+    {
+      "id": "q1363",
+      "selected": "D",
+      "reason": "A competent living donor may withdraw voluntarily and confidentially. The independent donor advocate can assist without disclosing the donor's private reasons."
+    },
+    {
+      "id": "q1364",
+      "selected": "C",
+      "reason": "An access audit by the privacy office provides a way to investigate the concern without assuming who accessed the record. Helping arrange the review directly answers the patient’s request."
+    }
+  ]
+}
