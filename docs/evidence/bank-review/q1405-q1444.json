@@ -1,0 +1,258 @@
+{
+  "range": [
+    1405,
+    1444
+  ],
+  "reviewedRevision": "3a9c833787810408ffc72ec2fe20fa9636b22e1c",
+  "reviewedAt": "2026-11-18T12:26:52Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "5bc4537b997d1c6e9b05897aab6dc1b9f88adaaa905e7f91e5107e2a2379a847",
+  "sourceChecks": {
+    "total": 233,
+    "printedFirstAidPage": 140,
+    "caseOrSupplementalSource": 93
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 54,
+    "quartiles": [
+      76,
+      92,
+      132
+    ],
+    "maximum": 154,
+    "optionMedian": 3,
+    "choices": {
+      "5": 31,
+      "4": 8,
+      "6": 1
+    },
+    "figures": 9,
+    "tables": 5,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 8
+  },
+  "blindReview": [
+    {
+      "id": "q1405",
+      "selected": "A",
+      "reason": "Folate incorporated during erythropoiesis reflects folate availability when the circulating red cells were formed. Serum responds to recent intake within days, before much replacement of the red cell population."
+    },
+    {
+      "id": "q1406",
+      "selected": "B",
+      "reason": "The surface class II profile shifts from 10% to 85% CLIP despite preserved peptide generation. HLA-DM normally facilitates CLIP release and loading of other endosomal peptides."
+    },
+    {
+      "id": "q1407",
+      "selected": "B",
+      "reason": "Fibrinogen antigen is normal but its clot-based functional activity is markedly reduced and the thrombin time is prolonged. A similar familial laboratory phenotype favors an inherited qualitative fibrinogen defect."
+    },
+    {
+      "id": "q1408",
+      "selected": "E",
+      "reason": "Posterior auricular and suboccipital adenopathy preceding a brief face-first rash, mild fever and small-joint arthralgia in an adult support rubella."
+    },
+    {
+      "id": "q1409",
+      "selected": "A",
+      "reason": "Antigen-IgG complexes can co-ligate the B-cell receptor and inhibitory FcγRIIB. An Fc-dependent decrease in calcium signaling despite preserved antigen binding supports that mechanism."
+    },
+    {
+      "id": "q1410",
+      "selected": "A",
+      "reason": "Alpha-linolenic acid is the essential dietary omega-3 precursor from which humans synthesize limited DHA by elongation, desaturation and chain shortening."
+    },
+    {
+      "id": "q1411",
+      "selected": "C",
+      "reason": "With the same current pulse, a smaller steady membrane-voltage deflection means lower input resistance. Adding open channels increases conductance while leaving resting voltage nearly unchanged if their reversal potential is near rest."
+    },
+    {
+      "id": "q1412",
+      "selected": "B",
+      "reason": "The internal urge to move with pacing and shifting, beginning days after antipsychotic escalation despite improvement in psychosis, indicates akathisia."
+    },
+    {
+      "id": "q1413",
+      "selected": "B",
+      "reason": "In subfalcine herniation the cingulate gyrus shifts under the falx and can compress the anterior cerebral artery, explaining a medial motor cortex infarct and contralateral leg weakness."
+    },
+    {
+      "id": "q1414",
+      "selected": "A",
+      "reason": "Ciliary muscle contraction reduces zonular tension and allows the lens to round up, increasing curvature and optical power for near focus."
+    },
+    {
+      "id": "q1415",
+      "selected": "C",
+      "reason": "A boggy pustular scalp plaque with broken hairs, scale, cervical lymphadenopathy and a household contact supports a kerion from inflammatory tinea capitis."
+    },
+    {
+      "id": "q1416",
+      "selected": "D",
+      "reason": "Posterior tibial tendon dysfunction causes painful acquired flexible pes planovalgus and failure of the heel to invert during a single-leg heel rise."
+    },
+    {
+      "id": "q1417",
+      "selected": "B",
+      "reason": "Net calcium balance is intake minus fecal and urinary losses, or 1,000 − 760 − 280 = −40 mg/day."
+    },
+    {
+      "id": "q1418",
+      "selected": "B",
+      "reason": "With comparable synaptic currents and voltage thresholds, a smaller motor neuron with higher input resistance reaches threshold earlier. Its smaller isolated twitch also fits earlier recruitment."
+    },
+    {
+      "id": "q1419",
+      "selected": "D",
+      "reason": "With constant injectate and calibration, thermodilution cardiac output varies inversely with the first-pass area. The state 2/state 1 ratio is 0.60/0.40 = 1.50."
+    },
+    {
+      "id": "q1420",
+      "selected": "B",
+      "reason": "A continuous-flow LVAD can maintain mean systemic flow with little pulsatility, particularly when native ventricular ejection contributes little. A weak pulse reflects the narrow pulse pressure."
+    },
+    {
+      "id": "q1421",
+      "selected": "C",
+      "reason": "HMG-CoA reductase catalyzes the regulated conversion of HMG-CoA to mevalonate."
+    },
+    {
+      "id": "q1422",
+      "selected": "C",
+      "reason": "The regular narrow ventricular complexes alternate in amplitude in a large pericardial effusion. Beat-to-beat changes in electrical orientation from motion of the heart in fluid produce electrical alternans."
+    },
+    {
+      "id": "q1423",
+      "selected": "C",
+      "reason": "An autosomal dominant pattern of bland progressive kidney disease, early hypouricosuric gout and few or no renal cysts points to UMOD-associated tubulointerstitial disease."
+    },
+    {
+      "id": "q1424",
+      "selected": "B",
+      "reason": "Local arterial pressure exceeds alveolar pressure, which exceeds venous pressure. In this zone 2 region the effective downstream pressure is alveolar, making flow depend on pulmonary arterial minus alveolar pressure."
+    },
+    {
+      "id": "q1425",
+      "selected": "D",
+      "reason": "I read the terminal bars as 1 to approximately 4.6 versus 1 to 1.1 initially. At a fixed outward concentration difference and zero net water flow, passive urea flux scales directly with permeability, so the larger terminal increase yields about 4.6 times baseline outward flux."
+    },
+    {
+      "id": "q1426",
+      "selected": "A",
+      "reason": "Ciliated respiratory epithelium, cartilage, smooth muscle, and seromucous glands in the wall of a pericarinal cyst support a bronchogenic cyst."
+    },
+    {
+      "id": "q1427",
+      "selected": "E",
+      "reason": "Methionine and cysteine contain sulfur. Their oxidation yields sulfate and fixed acid, which stimulates renal ammonium excretion."
+    },
+    {
+      "id": "q1428",
+      "selected": "B",
+      "reason": "Small 4–6 µm acid-fast oocysts, chronic watery diarrhea in advanced HIV, cholestasis and papillary stenosis with ductal strictures support cryptosporidial cholangiopathy."
+    },
+    {
+      "id": "q1429",
+      "selected": "A",
+      "reason": "Colipase permits pancreatic lipase to bind the bile-salt-coated triglyceride droplet and hydrolyze substrate at the lipid-water interface."
+    },
+    {
+      "id": "q1430",
+      "selected": "B",
+      "reason": "Interstitial cells of Cajal generate and propagate gastrointestinal slow waves independently of neural firing. Directly stimulated smooth muscle remains contractile."
+    },
+    {
+      "id": "q1431",
+      "selected": "B",
+      "reason": "The ductus venosus conducts blood from the umbilical venous circulation toward the inferior vena cava, bypassing much of the liver."
+    },
+    {
+      "id": "q1432",
+      "selected": "D",
+      "reason": "The left tissue is interlacing eosinophilic smooth muscle of the myometrium. Malignant glands infiltrating corresponding muscle elsewhere in the uterus establish myometrial invasion."
+    },
+    {
+      "id": "q1433",
+      "selected": "B",
+      "reason": "Ovarian somatic tissues arise in the gonadal ridges. Their development can proceed in a 46,XX individual with Müllerian agenesis, explaining the functioning ovaries."
+    },
+    {
+      "id": "q1434",
+      "selected": "E",
+      "reason": "Isolated mild androgenic changes, elevated DHEAS and no estrogen-driven puberty fit premature adrenarche. The zona reticularis produces adrenal androgens."
+    },
+    {
+      "id": "q1435",
+      "selected": "B",
+      "reason": "Late-pregnancy hypotonic polyuria with hyperosmolar plasma, response to desmopressin and postpartum resolution support gestational diabetes insipidus from placental vasopressinase."
+    },
+    {
+      "id": "q1436",
+      "selected": "B",
+      "reason": "Glycemic load equals GI × grams of available carbohydrate /100. A yields 75 × 12/100 = 9 and B yields 45 × 30/100 = 13.5."
+    },
+    {
+      "id": "q1437",
+      "selected": "C",
+      "reason": "Freshwater exposure in Brazil and lateral-spined eggs indicate Schistosoma mansoni. Periportal fibrosis causes presinusoidal portal hypertension with relatively preserved synthetic function."
+    },
+    {
+      "id": "q1438",
+      "selected": "D",
+      "reason": "Person B has disabling variants on opposite homologs and lacks an intact allele. In A the two variants are on one homolog, leaving the other copy functional."
+    },
+    {
+      "id": "q1439",
+      "selected": "C",
+      "reason": "At constant infusion rate and clearance, steady-state concentration remains the same. Doubling Vd halves the elimination rate constant, doubling the time to reach 90% of steady state."
+    },
+    {
+      "id": "q1440",
+      "selected": "C",
+      "reason": "Without A there were 32 first-year events in 200 people (16%). With A there were 20 in 200 (10%), a reduction of 6 percentage points."
+    },
+    {
+      "id": "q1441",
+      "selected": "C",
+      "reason": "Recorded exposed participants have 150 + 25 = 175 events, and recorded unexposed participants have 50 + 75 = 125 events. Each recorded group has 1,000 participants, giving RR = 1.40."
+    },
+    {
+      "id": "q1442",
+      "selected": "C",
+      "reason": "The mother wants to lead the conversation and has a specific concern about her son's understanding. Asking what he knows lets the physician coach her in accurate age-appropriate language now, while involving the child in a dialogue. The alternatives defer the conversation or shift its initiation to someone else."
+    },
+    {
+      "id": "q1443",
+      "selected": "C",
+      "reason": "Restore hearing access with a quiet room and amplification, then speak directly to the patient again. A remediable communication barrier can confound assessment of capacity."
+    },
+    {
+      "id": "q1444",
+      "selected": "C",
+      "reason": "Acknowledge the patient's sense of bodily loss, explore their concerns, and agree on a manageable step toward ostomy self-care with nursing support."
+    }
+  ]
+}
