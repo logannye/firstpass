@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="476" height="313" viewBox="0 0 476 313" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="476" height="313" fill="#fff"/>
+<text x="269" y="22" text-anchor="middle" font-size="16" font-weight="bold">Levels judged equally loud</text>
+<line x1="81" y1="228" x2="421.1" y2="228" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="232" text-anchor="end" font-size="11">0</text>
+<line x1="81" y1="228" x2="81" y2="232" stroke="#000" stroke-width="1.5"/>
+<text x="81" y="248" text-anchor="middle" font-size="11">0</text>
+<line x1="81" y1="192" x2="421.1" y2="192" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="196" text-anchor="end" font-size="11">20</text>
+<line x1="146.4" y1="228" x2="146.4" y2="232" stroke="#000" stroke-width="1.5"/>
+<text x="146.4" y="248" text-anchor="middle" font-size="11">20</text>
+<line x1="81" y1="156" x2="421.1" y2="156" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="160" text-anchor="end" font-size="11">40</text>
+<line x1="211.8" y1="228" x2="211.8" y2="232" stroke="#000" stroke-width="1.5"/>
+<text x="211.8" y="248" text-anchor="middle" font-size="11">40</text>
+<line x1="81" y1="120" x2="421.1" y2="120" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="124" text-anchor="end" font-size="11">60</text>
+<line x1="277.2" y1="228" x2="277.2" y2="232" stroke="#000" stroke-width="1.5"/>
+<text x="277.2" y="248" text-anchor="middle" font-size="11">60</text>
+<line x1="81" y1="84" x2="421.1" y2="84" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="88" text-anchor="end" font-size="11">80</text>
+<line x1="342.6" y1="228" x2="342.6" y2="232" stroke="#000" stroke-width="1.5"/>
+<text x="342.6" y="248" text-anchor="middle" font-size="11">80</text>
+<line x1="81" y1="48" x2="421.1" y2="48" stroke="#ddd" stroke-width="1"/>
+<text x="68" y="52" text-anchor="end" font-size="11">100</text>
+<line x1="408" y1="228" x2="408" y2="232" stroke="#000" stroke-width="1.5"/>
+<text x="408" y="248" text-anchor="middle" font-size="11">100</text>
+<line x1="81" y1="228" x2="81" y2="48" stroke="#000" stroke-width="1.5"/>
+<line x1="81" y1="228" x2="421.1" y2="228" stroke="#000" stroke-width="1.5"/>
+<line x1="81" y1="228" x2="408" y2="48" stroke="#888" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="17" y="139" text-anchor="middle" font-size="12" transform="rotate(-90 17 139)">Affected ear level (dB)</text>
+<text x="241" y="273" text-anchor="middle" font-size="12">Reference ear level (dB)</text>
+<path d="M146.4 120L211.8 105.6L277.2 89.4L342.6 71.4L375.3 58.8" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="146.4" cy="120" r="3" fill="#333" stroke="#000" stroke-width="1.5"/>
+<text x="146.4" y="110" text-anchor="middle" font-size="10">60</text>
+<circle cx="211.8" cy="105.6" r="3" fill="#333" stroke="#000" stroke-width="1.5"/>
+<text x="211.8" y="95.6" text-anchor="middle" font-size="10">68</text>
+<circle cx="277.2" cy="89.4" r="3" fill="#333" stroke="#000" stroke-width="1.5"/>
+<text x="277.2" y="79.4" text-anchor="middle" font-size="10">77</text>
+<circle cx="342.6" cy="71.4" r="3" fill="#333" stroke="#000" stroke-width="1.5"/>
+<text x="342.6" y="61.4" text-anchor="middle" font-size="10">87</text>
+<circle cx="375.3" cy="58.8" r="3" fill="#333" stroke="#000" stroke-width="1.5"/>
+<text x="378.3" y="48.8" text-anchor="middle" font-size="10">94</text>
+<line x1="111" y1="294" x2="137" y2="294" stroke="#888" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="144" y="298" text-anchor="start" font-size="11">Identical levels</text>
+<line x1="261" y1="294" x2="284" y2="294" stroke="#000" stroke-width="2"/>
+<text x="290" y="298" text-anchor="start" font-size="11">Measured match</text>
+</svg>

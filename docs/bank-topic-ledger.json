@@ -21150,5 +21150,325 @@
   "diagnosis": "Medication access when hand disability limits opening containers",
   "concept": "Identify the physical barrier despite understanding the schedule and plan packaging the patient can operate with safe storage around children",
   "asks": "collaborative response to a medication-access barrier"
+ },
+ {
+  "id": "q2645",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protein-sensitive hyperinsulinism with hyperammonemia",
+  "concept": "Explain how leucine-rich feeds stimulate insulin discharge in an infant whose hypoketotic hypoglycemia is associated with persistent hyperammonemia",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2646",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vitamin A and intestinal T-cell homing",
+  "concept": "Use a dietary deficiency and priming-phase retinoic acid rescue to distinguish a program for intestinal trafficking from survival or general lymphocyte expansion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2647",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hereditary xerocytosis",
+  "concept": "Infer the direction of net erythrocyte cation and water movement in a familial hemolytic anemia with dense cells, osmotic resistance and increased MCHC",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2648",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital dyserythropoietic anemia type II",
+  "concept": "Recognize defective erythroid maturation from binucleated late precursors and a discontinuous double erythroblast membrane in a child with chronic anemia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2649",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Red cells and platelet delivery to an injured surface",
+  "concept": "Quantify a change in near-wall platelet accumulation with altered hematocrit and relate it to red-cell-dependent margination at matched circulating platelet count",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2650",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Greater petrosal secretomotor lesion",
+  "concept": "Localize unilateral failure of lacrimal secretion relative to nearby facial branches using preserved facial movement, nasal sensation and anterior tongue taste",
+  "asks": "localization"
+ },
+ {
+  "id": "q2651",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Glutaric acidemia type 1",
+  "concept": "Recognize the characteristic combination of macrocephaly, enlarged frontotemporal CSF spaces and acute striatal injury during an infantile catabolic illness",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2652",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cochlear loudness recruitment",
+  "concept": "Read the changing interaural level difference required for matched loudness and distinguish cochlear recruitment from a fixed conductive attenuation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2653",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Event-based prospective memory",
+  "concept": "Separate failure to initiate an intended action at the appropriate external cue from lost memory of the intended action itself",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2654",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Malassezia folliculitis",
+  "concept": "Distinguish a pruritic monomorphic follicular truncal eruption during antibacterial therapy from acne or other causes using properly sampled follicular contents",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2655",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased creatinine generation after dietary creatine supplementation",
+  "concept": "Distinguish a larger creatine precursor pool from reduced filtration or tubular secretion after a change in athletic supplementation, using measured filtration and creatinine excretion at steady state",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2656",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Strontium supplementation and bone densitometry",
+  "concept": "Interpret apparent DXA improvement from elemental substitution in bone when independent measurements of matrix and mineral volume are unchanged",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2657",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Trichobacteriosis axillaris",
+  "concept": "Recognize bacterial concretions on axillary hair shafts from their distribution, external structure and coryneform organisms rather than a follicular or epidermal eruption",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2658",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Electrical current diversion in a pacing lead",
+  "concept": "Distinguish an abnormal parallel current path from conductor interruption or elevated myocardial threshold using position-dependent changes in current at a fixed test voltage",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2659",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coronary steal measured by absolute regional perfusion",
+  "concept": "Differentiate a true decline below resting myocardial flow from a relative defect when normal and collateral-dependent regions respond unequally to vasodilator stress",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2660",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Corrected sinus node recovery time",
+  "concept": "Calculate the excess pause beyond the intrinsic sinus cycle length after atrial overdrive and distinguish it from a conduction delay to the ventricle",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2661",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "PRKAG2 cardiac glycogen storage syndrome",
+  "concept": "Recognize a familial cardiomyopathy combining hypertrophy, ventricular preexcitation, progressively impaired conduction and myocardial glycogen storage",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2662",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cholesterol-rich chronic rheumatoid pleural effusion",
+  "concept": "Recognize pseudochylothorax from its chronic inflammatory setting and cholesterol crystals despite opaque milky appearance",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2663",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Blood supply of the renal allograft ureter",
+  "concept": "Identify why isolated distal transplant ureter ischemia can occur despite normal graft cortical perfusion and intact recipient bladder perfusion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2664",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Axial gas velocity across a branching airway tree",
+  "concept": "Use total cross-sectional area and a shared instantaneous flow to compare gas speed in successive airway generations and infer the increasing contribution of diffusion",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2665",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronic urinary schistosomiasis with distal ureteral strictures",
+  "concept": "Pair the bladder-wall structures with the process accounting for chronic bilateral distal ureteral narrowing",
+  "asks": "interpret tissue and diagnose obstructive disease"
+ },
+ {
+  "id": "q2666",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary arterial pseudoaneurysm in a residual lung cavity",
+  "concept": "Localize bleeding to a pulmonary arterial outpouching using angiographic timing and vessel continuity",
+  "asks": "identify the bleeding vessel"
+ },
+ {
+  "id": "q2667",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Post-traumatic abdominal splenosis",
+  "concept": "Recognize acquired peritoneal implants of functional splenic tissue from the distribution and selective red-cell scan",
+  "asks": "identify the nodular process"
+ },
+ {
+  "id": "q2668",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accelerated trypsin generation in hereditary pancreatitis",
+  "concept": "Infer the local biochemical injury caused by facilitated activation of inherited cationic trypsinogen",
+  "asks": "identify the initiating event"
+ },
+ {
+  "id": "q2669",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Triglyceride position and intestinal calcium soaps",
+  "concept": "Explain different stool losses when a saturated fatty acid occupies different positions within composition-matched formula triglycerides",
+  "asks": "identify a digestive intermediate"
+ },
+ {
+  "id": "q2670",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Crofelemer in noninfectious diarrhea during antiretroviral therapy",
+  "concept": "Use retained nutrient uptake and responses to two secretagogues to distinguish channel inhibition from an upstream single-messenger defect",
+  "asks": "identify the drug action"
+ },
+ {
+  "id": "q2671",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Low renal glucose threshold in HNF1A mutation carriers",
+  "concept": "Infer how renal glucose handling differs in a carrier before overt diabetes, using contemporaneous urine and plasma measurements",
+  "asks": "interpret a renal transport phenotype"
+ },
+ {
+  "id": "q2672",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Disruption of previously formed fetal limbs",
+  "concept": "Classify secondary loss of normally developing limb tissue from serial findings of constriction and distal tissue loss",
+  "asks": "classify a developmental abnormality"
+ },
+ {
+  "id": "q2673",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal and fetal inflammatory responses in placental tissue",
+  "concept": "Distinguish the source of neutrophils in acute chorioamnionitis from that in inflammation of an umbilical vessel wall",
+  "asks": "assign a cellular source to two lesions"
+ },
+ {
+  "id": "q2674",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed neonatal Graves disease after maternal antithyroid therapy",
+  "concept": "Explain changing thyroid function over the first postnatal week through the different persistence of two placentally transferred factors",
+  "asks": "explain the timing of illness"
+ },
+ {
+  "id": "q2675",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estrogen-induced substrate effect on plasma renin activity",
+  "concept": "Reconcile increased angiotensin I generation with a lower direct renin concentration during oral estrogen use by recognizing that the activity assay uses endogenous substrate",
+  "asks": "interpretation of renin measurements"
+ },
+ {
+  "id": "q2676",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Allosteric activation of carbamoyl phosphate synthetase I",
+  "concept": "Infer loss of the obligatory endogenous activator of an intact first urea-cycle enzyme from direct restoration by an N-acetylglutamate analogue",
+  "asks": "mechanism of response to a nitrogen-disposal drug"
+ },
+ {
+  "id": "q2677",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective failure of intestinal chylomicron export",
+  "concept": "Use preserved fasting apoB-100 particles with missing postprandial apoB-48 and retained enterocyte lipid to distinguish intestinal chylomicron retention from loss of all apoB-containing particle production",
+  "asks": "localization of a lipid transport defect"
+ },
+ {
+  "id": "q2678",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Progerin farnesylation and association with the nuclear envelope",
+  "concept": "Infer which lipid modification is blocked when a progerin-directed therapy reduces persistent association of abnormal prelamin A with the inner nuclear membrane",
+  "asks": "mechanism of a laminopathy treatment"
+ },
+ {
+  "id": "q2679",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Microscopic recognition of acute American trypanosomiasis",
+  "concept": "Recognize bloodstream trypomastigotes on a real specimen in a febrile patient from Latin America and distinguish organisms that occupy blood or tissue cells",
+  "asks": "etiology of an acute multisystem illness"
+ },
+ {
+  "id": "q2680",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Experimental unit in a patient-randomized biopsy study",
+  "concept": "Distinguish independent treatment allocation from repeated microscopic fields and tissue samples belonging to the same person",
+  "asks": "unit of independent treatment replication"
+ },
+ {
+  "id": "q2681",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Transforming a common odds ratio into absolute event risks",
+  "concept": "Use baseline risks to convert a common treatment odds ratio back to risk and distinguish absolute and relative effect scales",
+  "asks": "prediction of treated event probabilities"
+ },
+ {
+  "id": "q2682",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Access to tactile interpretation for a deafblind adult",
+  "concept": "Implement the communication modality that the patient can actually perceive during a complex elective decision and preserve direct patient participation",
+  "asks": "access to an informed discussion"
+ },
+ {
+  "id": "q2683",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Withdrawing permission for optional ambient visit documentation",
+  "concept": "Respond immediately when a patient asks to stop an optional audio documentation tool and distinguish stopping capture from promises about existing data",
+  "asks": "response to a request for privacy"
+ },
+ {
+  "id": "q2684",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Medication continuity when returning to the community after incarceration",
+  "concept": "Arrange a consented clinical handoff and an obtainable bridge supply before an impending interruption of essential therapy",
+  "asks": "communication about transition of care"
  }
 ]
