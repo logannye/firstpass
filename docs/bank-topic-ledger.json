@@ -9950,5 +9950,325 @@
   "diagnosis": "Reassessment and honest communication during an unexpected wait",
   "concept": "Acknowledge the patient’s prolonged wait, reassess a changed symptom promptly, and avoid guarantees about when evaluation will be complete",
   "asks": "physician response"
+ },
+ {
+  "id": "q1245",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Energy density of human milk during breast emptying",
+  "concept": "Identify the macronutrient accounting for greater energy density in late versus early milk from the same breast",
+  "asks": "finding"
+ },
+ {
+  "id": "q1246",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Common variable immunodeficiency",
+  "concept": "Distinguish impaired antibody production with preserved circulating B cells from pan-B-cell absence and secondary immunoglobulin loss",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1247",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "DNA amplification in maturing megakaryocytes",
+  "concept": "Infer megakaryocyte endomitosis from multiple DNA-content peaks above 4N in individually gated intact cells",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1248",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antigen presentation to naive T cells in the lymph node",
+  "concept": "Trace a skin-derived dendritic cell to the T-cell zone of its draining lymph node",
+  "asks": "structure"
+ },
+ {
+  "id": "q1249",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fc receptor-dependent killing by natural killer cells",
+  "concept": "Distinguish NK-cell Fc recognition from target antigen binding using intact antibody and a matched bivalent fragment",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1250",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "West Nile neuroinvasive disease with acute flaccid paralysis",
+  "concept": "Recognize fever-associated asymmetric motor-neuron injury with preserved sensory responses during mosquito season",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1251",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute stress disorder after traumatic exposure",
+  "concept": "Use symptom duration, intrusive recollection, dissociation and avoidance to distinguish acute stress disorder from PTSD and adjustment disorder",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1252",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Basal ganglia output in hemiballismus",
+  "concept": "Predict impaired excitatory subthalamic drive and reduced inhibitory pallidal output causing contralateral ballistic movements",
+  "asks": "finding"
+ },
+ {
+  "id": "q1253",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Abducens nucleus in a conjugate gaze deficit",
+  "concept": "Localize loss of conjugate reflex and voluntary gaze in one direction with preserved convergence using bilateral eye movement records",
+  "asks": "structure"
+ },
+ {
+  "id": "q1254",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary fat and systemic exposure to oral cannabidiol",
+  "concept": "Use paired oral and intravenous exposure data to distinguish a meal effect on bioavailability from altered systemic clearance",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1255",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Complementary dietary proteins and nitrogen retention",
+  "concept": "Infer that mixing food proteins improves retention by correcting a limiting indispensable amino acid at matched digestible nitrogen and energy intake",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1256",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pilomatricoma of childhood",
+  "concept": "Recognize hair-matrix differentiation from basaloid cells and anucleate shadow cells in a firm superficial nodule",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1257",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meralgia paresthetica from local nerve entrapment",
+  "concept": "Localize compression near the anterior superior iliac spine from a pure sensory anterolateral thigh deficit",
+  "asks": "structure"
+ },
+ {
+  "id": "q1258",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subungual glomus tumor and temperature regulation",
+  "concept": "Identify glomus tumor differentiation from a painful cold-sensitive periungual lesion with uniform cells surrounding vessels",
+  "asks": "structure"
+ },
+ {
+  "id": "q1259",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coffee diterpenes and serum LDL cholesterol",
+  "concept": "Identify removal of lipid-soluble coffee constituents by paper filtration at similar caffeine exposure",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1260",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Contained ventricular free-wall rupture",
+  "concept": "Distinguish a postinfarction ventricular pseudoaneurysm from a true aneurysm by absent myocardium in the sac and a narrow communication",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1261",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of the opening snap in mitral stenosis",
+  "concept": "Predict an earlier opening snap after aortic closure when left atrial pressure rises at unchanged left ventricular relaxation",
+  "asks": "finding"
+ },
+ {
+  "id": "q1262",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phosphodiesterase-3 inhibition during beta blockade",
+  "concept": "Infer decreased cAMP breakdown from positive inotropy and vasodilation that persist during beta receptor blockade",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q1263",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thoracic actinomycosis with contiguous chest wall extension",
+  "concept": "Integrate poor dentition, a slowly invasive pulmonary mass, chest-wall drainage and non-acid-fast branching organisms",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1264",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alveolar ventilation during shallow rapid breathing",
+  "concept": "Calculate the change in alveolar ventilation when the breathing pattern changes at fixed minute ventilation and dead space",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1265",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Depth of bladder tumor invasion",
+  "concept": "Identify urothelial nests within detrusor muscle as evidence of muscle-invasive disease",
+  "asks": "pathologic extent"
+ },
+ {
+  "id": "q1266",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limiting lithium entry into renal principal cells",
+  "concept": "Apical collecting-duct sodium channel blockade limits intracellular lithium accumulation during lithium-associated impaired urinary concentration",
+  "asks": "drug target"
+ },
+ {
+  "id": "q1267",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nodular-bronchiectatic pulmonary nontuberculous mycobacterial disease",
+  "concept": "Integrate progressive nodular bronchiectasis, chronic symptoms and concordant results across respiratory samples to distinguish active NTM lung disease from incidental isolation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1268",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "High-grade dysplasia in a colorectal adenoma",
+  "concept": "Recognize marked dysplasia within colonic glands and identify submucosal invasion as the boundary for invasive pT1 colorectal carcinoma",
+  "asks": "paired pathology findings"
+ },
+ {
+  "id": "q1269",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved monosaccharide absorption in fat maldigestion",
+  "concept": "Normal absorption of oral D-xylose despite marked fecal fat supports impaired intraluminal digestion over diffuse proximal enterocyte failure",
+  "asks": "test interpretation"
+ },
+ {
+  "id": "q1270",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital chloride diarrhea",
+  "concept": "Excess stool chloride with renal chloride conservation and alkalosis in a neonate localizes salt loss to defective intestinal chloride/bicarbonate exchange",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1271",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "High-dose hook effect in prolactin immunoassay",
+  "concept": "An unexpectedly small prolactin result that becomes extremely high after dilution indicates antigen excess in a two-site assay",
+  "asks": "measurement mechanism"
+ },
+ {
+  "id": "q1272",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutritional vitamin D status despite maintained calcitriol",
+  "concept": "PTH can preserve active calcitriol during nutritional deficiency, whereas 25-hydroxyvitamin D better reflects substrate stores",
+  "asks": "nutritional assessment"
+ },
+ {
+  "id": "q1273",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Metyrapone challenge and pituitary-adrenal reserve",
+  "concept": "Accumulation of 11-deoxycortisol during effective cortisol blockade demonstrates compensatory ACTH-driven adrenal precursor production",
+  "asks": "feedback response"
+ },
+ {
+  "id": "q1274",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Source of excess thyroid hormone during suppressed gland activity",
+  "concept": "In low-uptake thyrotoxicosis, suppressed thyroglobulin without interfering antibodies favors an external hormone source over follicular destruction",
+  "asks": "source of hormone"
+ },
+ {
+  "id": "q1275",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pituitary enlargement during pregnancy",
+  "concept": "Normal gestational pituitary enlargement reflects an increase in prolactin-secreting anterior pituitary cells",
+  "asks": "cell population"
+ },
+ {
+  "id": "q1276",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thermic effect of dietary protein",
+  "concept": "Identify the greater postprandial energy cost of processing protein than fat when meal energy and carbohydrate content are matched",
+  "asks": "nutritional mechanism"
+ },
+ {
+  "id": "q1277",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Visceral toxocariasis in a child",
+  "concept": "Tissue migration of dog or cat roundworm larvae in humans explains eosinophilia and hepatomegaly without human stool eggs",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1278",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Unbound phenytoin in hypoalbuminemia",
+  "concept": "Directly measured free concentration can remain therapeutic despite lower total phenytoin when albumin binding decreases",
+  "asks": "pharmacokinetic interpretation"
+ },
+ {
+  "id": "q1279",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dominant-negative interference in a multimeric enzyme",
+  "concept": "Compare activity of normal-plus-variant and normal-plus-null mixtures with matched normal expression to infer interference by mutant protein",
+  "asks": "molecular effect"
+ },
+ {
+  "id": "q1280",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Attributable fraction among exposed persons",
+  "concept": "Compute excess incidence divided by total incidence among exposed persons over a defined interval",
+  "asks": "risk measure"
+ },
+ {
+  "id": "q1281",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Risk-set controls who subsequently become cases",
+  "concept": "A control in incidence-density sampling represents eligible person-time at the case event time and can experience a later incident event",
+  "asks": "design interpretation"
+ },
+ {
+  "id": "q1282",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Food insecurity as a barrier to a diabetes plan",
+  "concept": "Discuss food access without judgment and agree on realistic nutrition and resource support instead of treating an access barrier as a knowledge deficit",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1283",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Fear of addiction during acute pain treatment",
+  "concept": "Elicit what the patient fears and collaborate on a time-limited pain plan that includes appropriate alternatives and monitoring",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1284",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Privacy during evaluation of a patient in custody",
+  "concept": "Arrange a confidential medical history when feasible while acknowledging security needs and avoiding absolute promises about disclosure",
+  "asks": "physician response"
  }
 ]

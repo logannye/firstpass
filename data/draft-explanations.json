@@ -2,5 +2,1967 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q1245",
+      "questionHash": "d764d18d2e48a6e9e17d2f51c90e208419e40122214462d38bf082e519b3e8dd",
+      "parts": {
+        "point": "Milk fat concentration generally increases as the breast is emptied. Fat contributes more energy per gram than protein or carbohydrate, so its concentration can substantially change milk energy density.",
+        "right": "The aliquots have equal volumes, but the late sample has a larger cream fraction. Milk fat consists mainly of triglyceride, which accounts for the greater energy density. This describes a changing concentration within a feed.",
+        "wrong": {
+          "A": "Lactalbumin is a protein. It is a whey protein and does not explain the larger cream layer.",
+          "B": "Lactose supplies carbohydrate calories in the aqueous fraction. The larger cream layer points to milk fat as the major source of the extra energy.",
+          "C": "Phospholipids contribute to the surface membrane of milk fat globules. Most of the lipid in their core, and most of the fat-derived energy in milk, comes from triglycerides.",
+          "D": "Secretory IgA supports mucosal defense. It is part of the protein fraction, whereas the cream fraction has increased."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Milk fat concentration generally increases as the breast is emptied. Fat contributes more energy per gram than protein or carbohydrate, so its concentration can substantially change milk energy density.",
+          "page": null,
+          "note": "Daly et al., paired measurements of breast emptying and human milk fat: https://pubmed.ncbi.nlm.nih.gov/8311942/. Human milk fat globule composition and membrane: https://pubmed.ncbi.nlm.nih.gov/10405194/. Human milk nutrients: https://pubmed.ncbi.nlm.nih.gov/392766/."
+        },
+        {
+          "part": "right",
+          "statement": "The aliquots have equal volumes, but the late sample has a larger cream fraction. Milk fat consists mainly of triglyceride, which accounts for the greater energy density. This describes a changing concentration within a feed.",
+          "page": null,
+          "note": "Daly et al., paired measurements of breast emptying and human milk fat: https://pubmed.ncbi.nlm.nih.gov/8311942/. Human milk fat globule composition and membrane: https://pubmed.ncbi.nlm.nih.gov/10405194/. Human milk nutrients: https://pubmed.ncbi.nlm.nih.gov/392766/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Lactalbumin is a protein. It is a whey protein and does not explain the larger cream layer.",
+          "page": null,
+          "note": "Daly et al., paired measurements of breast emptying and human milk fat: https://pubmed.ncbi.nlm.nih.gov/8311942/. Human milk fat globule composition and membrane: https://pubmed.ncbi.nlm.nih.gov/10405194/. Human milk nutrients: https://pubmed.ncbi.nlm.nih.gov/392766/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Lactose supplies carbohydrate calories in the aqueous fraction. The larger cream layer points to milk fat as the major source of the extra energy.",
+          "page": 78,
+          "note": "Daly et al., paired measurements of breast emptying and human milk fat: https://pubmed.ncbi.nlm.nih.gov/8311942/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Phospholipids contribute to the surface membrane of milk fat globules. Most of the lipid in their core, and most of the fat-derived energy in milk, comes from triglycerides.",
+          "page": null,
+          "note": "Daly et al., paired measurements of breast emptying and human milk fat: https://pubmed.ncbi.nlm.nih.gov/8311942/. Human milk fat globule composition and membrane: https://pubmed.ncbi.nlm.nih.gov/10405194/. Human milk nutrients: https://pubmed.ncbi.nlm.nih.gov/392766/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Secretory IgA supports mucosal defense. It is part of the protein fraction, whereas the cream fraction has increased.",
+          "page": 103,
+          "note": "Daly et al., paired measurements of breast emptying and human milk fat: https://pubmed.ncbi.nlm.nih.gov/8311942/."
+        }
+      ]
+    },
+    {
+      "id": "q1246",
+      "questionHash": "393ba98687dbf761582f7603e1cd0dc3dc3bee734909f6d946c92b1a9fcf3741",
+      "parts": {
+        "point": "Common variable immunodeficiency can present in adulthood with recurrent bacterial respiratory infections, low IgG and another low immunoglobulin class, and inadequate responses to vaccines.",
+        "right": "Her B cells are present, but the repeated low immunoglobulin concentrations and poor postvaccination response show ineffective antibody production. Normal albumin, absence of urinary protein, and lack of B-cell-depleting treatment argue against common secondary explanations.",
+        "wrong": {
+          "B": "Thymic hypoplasia primarily reduces T-cell number and function. This patient has preserved T-cell proliferation with failure to produce several classes of antibody.",
+          "C": "CD40 ligand deficiency is X-linked and typically presents in boys during childhood, often with opportunistic as well as pyogenic infection. Low IgG and IgA can occur in either disorder. The patient’s age at onset, sex and infection pattern favor common variable immunodeficiency.",
+          "D": "Selective deficiency requires preserved levels of other major immunoglobulin classes. Her IgG is profoundly reduced, and vaccine responses are poor.",
+          "E": "The Bruton tyrosine kinase defect usually produces very few mature B cells and affects boys beginning in infancy. She has normal circulating B-cell numbers."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Common variable immunodeficiency can present in adulthood with recurrent bacterial respiratory infections, low IgG and another low immunoglobulin class, and inadequate responses to vaccines.",
+          "page": 114,
+          "note": "International Consensus Document on CVID: https://pmc.ncbi.nlm.nih.gov/articles/PMC4869529/."
+        },
+        {
+          "part": "right",
+          "statement": "Her B cells are present, but the repeated low immunoglobulin concentrations and poor postvaccination response show ineffective antibody production. Normal albumin, absence of urinary protein, and lack of B-cell-depleting treatment argue against common secondary explanations.",
+          "page": 114,
+          "note": "International Consensus Document on CVID: https://pmc.ncbi.nlm.nih.gov/articles/PMC4869529/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Thymic hypoplasia primarily reduces T-cell number and function. This patient has preserved T-cell proliferation with failure to produce several classes of antibody.",
+          "page": 114,
+          "note": "International Consensus Document on CVID: https://pmc.ncbi.nlm.nih.gov/articles/PMC4869529/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "CD40 ligand deficiency is X-linked and typically presents in boys during childhood, often with opportunistic as well as pyogenic infection. Low IgG and IgA can occur in either disorder. The patient’s age at onset, sex and infection pattern favor common variable immunodeficiency.",
+          "page": 115,
+          "note": "International Consensus Document on CVID: https://pmc.ncbi.nlm.nih.gov/articles/PMC4869529/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Selective deficiency requires preserved levels of other major immunoglobulin classes. Her IgG is profoundly reduced, and vaccine responses are poor.",
+          "page": 114,
+          "note": "International Consensus Document on CVID: https://pmc.ncbi.nlm.nih.gov/articles/PMC4869529/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The Bruton tyrosine kinase defect usually produces very few mature B cells and affects boys beginning in infancy. She has normal circulating B-cell numbers.",
+          "page": 114,
+          "note": "International Consensus Document on CVID: https://pmc.ncbi.nlm.nih.gov/articles/PMC4869529/."
+        }
+      ]
+    },
+    {
+      "id": "q1247",
+      "questionHash": "423475dfa6e398f3f26950094e1f24a545c17370a8595ec287dcc17bd0d8c54f",
+      "parts": {
+        "point": "Normal megakaryocytes undergo endomitosis. Repeated DNA replication without completed cell division produces a polyploid cell with a multilobulated nucleus.",
+        "right": "Individual precursors have DNA contents of 8N, 16N, or more, while the reference peaks at 2N. A simple delay in one normal cell cycle could produce 4N cells. Several successive doublings in intact single cells require additional rounds of replication without cell separation.",
+        "wrong": {
+          "A": "A balanced chromosome rearrangement redistributes segments but ordinarily preserves the total amount of cellular DNA. It cannot generate peaks at successive doublings.",
+          "B": "Strand breaks damage the genome. They do not generate regular whole-genome doublings in a normal population of healthy marrow cells.",
+          "C": "Platelets are anucleate cytoplasmic fragments. Combining them does not supply repeated diploid sets of chromosomes to a marrow precursor."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Normal megakaryocytes undergo endomitosis. Repeated DNA replication without completed cell division produces a polyploid cell with a multilobulated nucleus.",
+          "page": null,
+          "note": "Direct human megakaryocyte study of endomitosis: https://pubmed.ncbi.nlm.nih.gov/9573008/."
+        },
+        {
+          "part": "right",
+          "statement": "Individual precursors have DNA contents of 8N, 16N, or more, while the reference peaks at 2N. A simple delay in one normal cell cycle could produce 4N cells. Several successive doublings in intact single cells require additional rounds of replication without cell separation.",
+          "page": null,
+          "note": "Direct human megakaryocyte study of endomitosis: https://pubmed.ncbi.nlm.nih.gov/9573008/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A balanced chromosome rearrangement redistributes segments but ordinarily preserves the total amount of cellular DNA. It cannot generate peaks at successive doublings.",
+          "page": null,
+          "note": "Direct human megakaryocyte study of endomitosis: https://pubmed.ncbi.nlm.nih.gov/9573008/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Strand breaks damage the genome. They do not generate regular whole-genome doublings in a normal population of healthy marrow cells.",
+          "page": null,
+          "note": "Direct human megakaryocyte study of endomitosis: https://pubmed.ncbi.nlm.nih.gov/9573008/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Platelets are anucleate cytoplasmic fragments. Combining them does not supply repeated diploid sets of chromosomes to a marrow precursor.",
+          "page": 412,
+          "note": "Direct human megakaryocyte study of endomitosis: https://pubmed.ncbi.nlm.nih.gov/9573008/."
+        }
+      ]
+    },
+    {
+      "id": "q1248",
+      "questionHash": "b6890c0721c03e72cba6042be608479ed830686b450e699b0b9c390e0f28da0d",
+      "parts": {
+        "point": "The lymph node paracortex is rich in T cells and dendritic cells. It is a principal site for activation of naive T cells by antigen arriving from peripheral tissues.",
+        "right": "The tracked cell has entered from skin and must engage a naive CD4-positive lymphocyte before the germinal center response is established. This sequence places the encounter in the paracortical T-cell zone rather than a B-cell follicle or a lymphatic sinus.",
+        "wrong": {
+          "A": "The capsule forms the outer support of the node. It is not the principal site where antigen-bearing dendritic cells present peptide to recirculating naive T cells.",
+          "B": "Germinal centers organize activated B-cell proliferation and selection after stimulation. The observed event is initial priming of a naive T cell.",
+          "C": "Medullary cords contain plasma cells and other leukocytes. They chiefly support later antibody secretion rather than initial priming of naive T cells.",
+          "E": "Afferent lymph first passes through the subcapsular sinus. Migratory dendritic cells travel deeper to meet naive T cells in the paracortex."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The lymph node paracortex is rich in T cells and dendritic cells. It is a principal site for activation of naive T cells by antigen arriving from peripheral tissues.",
+          "page": 94
+        },
+        {
+          "part": "right",
+          "statement": "The tracked cell has entered from skin and must engage a naive CD4-positive lymphocyte before the germinal center response is established. This sequence places the encounter in the paracortical T-cell zone rather than a B-cell follicle or a lymphatic sinus.",
+          "page": 94
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The capsule forms the outer support of the node. It is not the principal site where antigen-bearing dendritic cells present peptide to recirculating naive T cells.",
+          "page": 94
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Germinal centers organize activated B-cell proliferation and selection after stimulation. The observed event is initial priming of a naive T cell.",
+          "page": 94
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Medullary cords contain plasma cells and other leukocytes. They chiefly support later antibody secretion rather than initial priming of naive T cells.",
+          "page": 94
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Afferent lymph first passes through the subcapsular sinus. Migratory dendritic cells travel deeper to meet naive T cells in the paracortex.",
+          "page": 94
+        }
+      ]
+    },
+    {
+      "id": "q1249",
+      "questionHash": "f19a755618a304a72e1056f889551001f6cce410f7b1a92b1141a3552d542ed8",
+      "parts": {
+        "point": "Natural killer cells recognize IgG-coated targets through CD16, an Fc receptor. Fc recognition triggers antibody-dependent cellular cytotoxicity.",
+        "right": "Equal surface occupancy establishes that the fragment still recognizes the tumor antigen. Removal of Fc specifically denies the NK cell a binding site for CD16, so the fragment cannot recruit the same cytotoxic response.",
+        "wrong": {
+          "B": "Complement is absent from both preparations. Complement-dependent opsonization cannot explain the difference between the two conditions.",
+          "C": "The effector cells are purified NK cells, not antigen-specific cytotoxic T cells. The effect depends on the antibody portion removed from the fragment.",
+          "D": "Both preparations retain variable regions and occupy the surface antigen equally. Recognition of the target by the antibody therefore persists.",
+          "E": "Target cells are already coated with the experimental antibodies. The additional killing requires a signal to the NK cell rather than engagement of the target cell’s own antigen receptor."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Natural killer cells recognize IgG-coated targets through CD16, an Fc receptor. Fc recognition triggers antibody-dependent cellular cytotoxicity.",
+          "page": 99
+        },
+        {
+          "part": "right",
+          "statement": "Equal surface occupancy establishes that the fragment still recognizes the tumor antigen. Removal of Fc specifically denies the NK cell a binding site for CD16, so the fragment cannot recruit the same cytotoxic response.",
+          "page": 99
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Complement is absent from both preparations. Complement-dependent opsonization cannot explain the difference between the two conditions.",
+          "page": 104
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The effector cells are purified NK cells, not antigen-specific cytotoxic T cells. The effect depends on the antibody portion removed from the fragment.",
+          "page": 99
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Both preparations retain variable regions and occupy the surface antigen equally. Recognition of the target by the antibody therefore persists.",
+          "page": 102
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Target cells are already coated with the experimental antibodies. The additional killing requires a signal to the NK cell rather than engagement of the target cell’s own antigen receptor.",
+          "page": 103
+        }
+      ]
+    },
+    {
+      "id": "q1250",
+      "questionHash": "f2f4f0801826a56f0f49ca33bd3f7a2a02c562935a08df26b243a267cb3f3b15",
+      "parts": {
+        "point": "West Nile virus can cause meningoencephalitis and acute flaccid paralysis due to anterior horn cell injury. The weakness is often asymmetric, with preserved sensation.",
+        "right": "Paralysis began during the febrile illness. Areflexia, asymmetric loss of motor amplitudes, and preserved sensory responses localize the problem to the motor system rather than a sensory neuropathy. The concurrent encephalitis and late-summer exposure further favor West Nile virus.",
+        "wrong": {
+          "A": "HSV encephalitis commonly presents with fever, impaired consciousness, seizures or focal temporal-lobe findings. It does not as readily explain asymmetric flaccid areflexic paralysis with preserved sensation.",
+          "B": "Lyme disease can cause meningitis, cranial neuropathy and painful radiculoneuropathy. This abrupt febrile anterior-horn pattern without sensory symptoms is more characteristic of West Nile disease.",
+          "C": "Rabies may cause encephalitis or paralysis, usually after a relevant mammalian exposure. This seasonal presentation and the particular asymmetric motor pattern favor West Nile infection.",
+          "D": "Zoster often causes painful dermatomal disease and can produce segmental weakness. The case describes no preceding dermatomal pain or eruption. The combination of encephalitis and an asymmetric anterior horn syndrome fits West Nile disease."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "West Nile virus can cause meningoencephalitis and acute flaccid paralysis due to anterior horn cell injury. The weakness is often asymmetric, with preserved sensation.",
+          "page": 164,
+          "note": "CDC, clinical signs and symptoms of West Nile virus disease: https://www.cdc.gov/west-nile-virus/hcp/clinical-signs/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "Paralysis began during the febrile illness. Areflexia, asymmetric loss of motor amplitudes, and preserved sensory responses localize the problem to the motor system rather than a sensory neuropathy. The concurrent encephalitis and late-summer exposure further favor West Nile virus.",
+          "page": 164,
+          "note": "CDC, clinical signs and symptoms of West Nile virus disease: https://www.cdc.gov/west-nile-virus/hcp/clinical-signs/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "HSV encephalitis commonly presents with fever, impaired consciousness, seizures or focal temporal-lobe findings. It does not as readily explain asymmetric flaccid areflexic paralysis with preserved sensation.",
+          "page": 162,
+          "note": "CDC, clinical signs and symptoms of West Nile virus disease: https://www.cdc.gov/west-nile-virus/hcp/clinical-signs/index.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Lyme disease can cause meningitis, cranial neuropathy and painful radiculoneuropathy. This abrupt febrile anterior-horn pattern without sensory symptoms is more characteristic of West Nile disease.",
+          "page": 144,
+          "note": "CDC, clinical signs and symptoms of West Nile virus disease: https://www.cdc.gov/west-nile-virus/hcp/clinical-signs/index.html. Clinical manifestations of neurologic Lyme disease: https://www.cdc.gov/lyme/hcp/clinical-care/neurologic-lyme-disease.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Rabies may cause encephalitis or paralysis, usually after a relevant mammalian exposure. This seasonal presentation and the particular asymmetric motor pattern favor West Nile infection.",
+          "page": 169,
+          "note": "CDC, clinical signs and symptoms of West Nile virus disease: https://www.cdc.gov/west-nile-virus/hcp/clinical-signs/index.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Zoster often causes painful dermatomal disease and can produce segmental weakness. The case describes no preceding dermatomal pain or eruption. The combination of encephalitis and an asymmetric anterior horn syndrome fits West Nile disease.",
+          "page": 162,
+          "note": "CDC, clinical signs and symptoms of West Nile virus disease: https://www.cdc.gov/west-nile-virus/hcp/clinical-signs/index.html. Dermatomal pain and eruption: https://www.cdc.gov/shingles/hcp/clinical-signs/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q1251",
+      "questionHash": "8f49cff9cc3ff30a40d6295aaef071c193f5961ce670b8cd4398f3ad37042e3b",
+      "parts": {
+        "point": "Acute stress disorder requires at least nine qualifying symptoms across the intrusion, negative mood, dissociation, avoidance, and arousal categories after trauma. Symptoms last from three days through one month and cause significant distress or impairment.",
+        "right": "His symptoms began with the fatal accident and span several symptom domains. They interfere with work and have persisted for more than three days but less than a month, making acute stress disorder the current diagnosis.",
+        "wrong": {
+          "B": "Adjustment disorder can impair function after a stressor. The number and character of intrusion, avoidance, dissociative and arousal symptoms following a qualifying trauma support the more specific acute stress diagnosis.",
+          "C": "Generalized anxiety disorder involves persistent worry across different domains for at least six months. This illness began shortly after a specific traumatic event and includes reexperiencing.",
+          "D": "Panic disorder features recurrent unexpected panic attacks and subsequent concern or behavioral change. His central symptoms involve sustained reexperiencing and avoidance of the collision.",
+          "E": "PTSD shares many of these manifestations, but its diagnostic duration threshold is longer than one month. Only 18 days have elapsed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Acute stress disorder requires at least nine qualifying symptoms across the intrusion, negative mood, dissociation, avoidance, and arousal categories after trauma. Symptoms last from three days through one month and cause significant distress or impairment.",
+          "page": 581,
+          "note": "VA/DoD diagnostic criteria: https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/MH/ptsd/PTSD-pocket-card-508.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "His symptoms began with the fatal accident and span several symptom domains. They interfere with work and have persisted for more than three days but less than a month, making acute stress disorder the current diagnosis.",
+          "page": 581
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Adjustment disorder can impair function after a stressor. The number and character of intrusion, avoidance, dissociative and arousal symptoms following a qualifying trauma support the more specific acute stress diagnosis.",
+          "page": 581
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Generalized anxiety disorder involves persistent worry across different domains for at least six months. This illness began shortly after a specific traumatic event and includes reexperiencing.",
+          "page": 580
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Panic disorder features recurrent unexpected panic attacks and subsequent concern or behavioral change. His central symptoms involve sustained reexperiencing and avoidance of the collision.",
+          "page": 580
+        },
+        {
+          "part": "wrong.E",
+          "statement": "PTSD shares many of these manifestations, but its diagnostic duration threshold is longer than one month. Only 18 days have elapsed.",
+          "page": 581
+        }
+      ]
+    },
+    {
+      "id": "q1252",
+      "questionHash": "03c108d87ec349454c9dc3d620ac42fb2503d3fbab151263c9c4178e528fae63",
+      "parts": {
+        "point": "The subthalamic nucleus excites the internal globus pallidus, which inhibits the motor thalamus. A unilateral subthalamic lesion reduces this pallidal inhibition and can cause contralateral hemiballismus.",
+        "right": "The damaged right subthalamic nucleus provides less excitatory drive to the right internal pallidum. This reduces inhibitory output to the right thalamus, helping explain excessive movements on the left side of the body.",
+        "wrong": {
+          "B": "More subthalamic excitation would increase pallidal inhibition of the thalamus. Destruction of the subthalamic nucleus removes that excitation.",
+          "C": "Stronger inhibition of thalamic motor relays would suppress movement. The ballistic movements reflect relative disinhibition of these relays.",
+          "D": "Reducing thalamocortical drive would restrain motor activity. The characteristic lesion instead permits increased thalamocortical activation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The subthalamic nucleus excites the internal globus pallidus, which inhibits the motor thalamus. A unilateral subthalamic lesion reduces this pallidal inhibition and can cause contralateral hemiballismus.",
+          "page": 511
+        },
+        {
+          "part": "right",
+          "statement": "The damaged right subthalamic nucleus provides less excitatory drive to the right internal pallidum. This reduces inhibitory output to the right thalamus, helping explain excessive movements on the left side of the body.",
+          "page": 511
+        },
+        {
+          "part": "wrong.B",
+          "statement": "More subthalamic excitation would increase pallidal inhibition of the thalamus. Destruction of the subthalamic nucleus removes that excitation.",
+          "page": 511
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Stronger inhibition of thalamic motor relays would suppress movement. The ballistic movements reflect relative disinhibition of these relays.",
+          "page": 511
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Reducing thalamocortical drive would restrain motor activity. The characteristic lesion instead permits increased thalamocortical activation.",
+          "page": 511
+        }
+      ]
+    },
+    {
+      "id": "q1253",
+      "questionHash": "ba3e647f8a976bd9d6366c9f920aaa43d6ba1551c6f8245db1a8770f551e6d9c",
+      "parts": {
+        "point": "The abducens nucleus contains motor neurons for the ipsilateral lateral rectus and interneurons that coordinate contralateral medial rectus activity. Its injury can abolish voluntary and reflex conjugate gaze toward the lesion.",
+        "right": "Neither eye moves adequately to the left, despite normal conjugate right gaze. Because vestibular activation also cannot move the eyes left, a purely voluntary gaze defect is unlikely. Preserved convergence establishes that the right medial rectus can still contract.",
+        "wrong": {
+          "A": "An isolated peripheral left sixth nerve injury would impair left-eye abduction. The right eye would still adduct when the patient attempted left gaze.",
+          "C": "A destructive left frontal eye field lesion primarily impairs voluntary rightward gaze. Supranuclear cortical lesions may spare vestibularly driven movements.",
+          "D": "A left medial longitudinal fasciculus lesion primarily impairs left-eye adduction during right gaze. Both eyes move together toward the right here.",
+          "E": "A right third-nerve lesion could impair right adduction, but would not abolish left-eye abduction. Preserved convergence and vertical movements argue against it."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The abducens nucleus contains motor neurons for the ipsilateral lateral rectus and interneurons that coordinate contralateral medial rectus activity. Its injury can abolish voluntary and reflex conjugate gaze toward the lesion.",
+          "page": 558,
+          "note": "University of Texas Neuroscience Online, control of eye movements: https://nba.uth.tmc.edu/neuroscience/m/s3/chapter08.html."
+        },
+        {
+          "part": "right",
+          "statement": "Neither eye moves adequately to the left, despite normal conjugate right gaze. Because vestibular activation also cannot move the eyes left, a purely voluntary gaze defect is unlikely. Preserved convergence establishes that the right medial rectus can still contract.",
+          "page": 558,
+          "note": "University of Texas Neuroscience Online, control of eye movements: https://nba.uth.tmc.edu/neuroscience/m/s3/chapter08.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An isolated peripheral left sixth nerve injury would impair left-eye abduction. The right eye would still adduct when the patient attempted left gaze.",
+          "page": 555,
+          "note": "University of Texas Neuroscience Online, control of eye movements: https://nba.uth.tmc.edu/neuroscience/m/s3/chapter08.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A destructive left frontal eye field lesion primarily impairs voluntary rightward gaze. Supranuclear cortical lesions may spare vestibularly driven movements.",
+          "page": 524,
+          "note": "University of Texas Neuroscience Online, control of eye movements: https://nba.uth.tmc.edu/neuroscience/m/s3/chapter08.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A left medial longitudinal fasciculus lesion primarily impairs left-eye adduction during right gaze. Both eyes move together toward the right here.",
+          "page": 558,
+          "note": "University of Texas Neuroscience Online, control of eye movements: https://nba.uth.tmc.edu/neuroscience/m/s3/chapter08.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A right third-nerve lesion could impair right adduction, but would not abolish left-eye abduction. Preserved convergence and vertical movements argue against it.",
+          "page": 555,
+          "note": "University of Texas Neuroscience Online, control of eye movements: https://nba.uth.tmc.edu/neuroscience/m/s3/chapter08.html."
+        }
+      ]
+    },
+    {
+      "id": "q1254",
+      "questionHash": "a593dca869ca8bec5e5469ed8926c4e18aeabe0788f175ea9e10b6c79b844b90",
+      "parts": {
+        "point": "A high-fat meal can increase exposure to oral prescription cannabidiol. If intravenous AUC per dose is unchanged while oral AUC per dose rises, the oral bioavailability has increased.",
+        "right": "Dose-normalized intravenous exposure is inversely related to systemic clearance and is unchanged here. The fourfold oral increase therefore reflects a larger fraction reaching the circulation, without establishing exactly how much is due to absorption or first-pass handling.",
+        "wrong": {
+          "A": "A change in volume alone does not account for an increase in complete oral AUC at unchanged systemic clearance. The comparison concerns the amount reaching the circulation.",
+          "C": "The intravenous measurement shows that total systemic clearance was essentially unchanged. A change in renal clearance alone would not selectively increase oral exposure while preserving intravenous exposure.",
+          "D": "A change in systemic hepatic clearance alone would affect intravenous exposure as well. The divergence between routes supports a change in oral bioavailability.",
+          "E": "The unbound fraction was measured and is similar in both conditions. It cannot explain the selective change after oral dosing."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A high-fat meal can increase exposure to oral prescription cannabidiol. If intravenous AUC per dose is unchanged while oral AUC per dose rises, the oral bioavailability has increased.",
+          "page": 229,
+          "note": "FDA Epidiolex prescribing information, food effect: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210365s023lbl.pdf. Tracer comparison is an original illustrative study."
+        },
+        {
+          "part": "right",
+          "statement": "Dose-normalized intravenous exposure is inversely related to systemic clearance and is unchanged here. The fourfold oral increase therefore reflects a larger fraction reaching the circulation, without establishing exactly how much is due to absorption or first-pass handling.",
+          "page": 229,
+          "note": "FDA Epidiolex prescribing information, food effect: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210365s023lbl.pdf. Tracer comparison is an original illustrative study."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A change in volume alone does not account for an increase in complete oral AUC at unchanged systemic clearance. The comparison concerns the amount reaching the circulation.",
+          "page": 229,
+          "note": "FDA Epidiolex prescribing information, food effect: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210365s023lbl.pdf. Tracer comparison is an original illustrative study."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The intravenous measurement shows that total systemic clearance was essentially unchanged. A change in renal clearance alone would not selectively increase oral exposure while preserving intravenous exposure.",
+          "page": 229,
+          "note": "FDA Epidiolex prescribing information, food effect: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210365s023lbl.pdf. Tracer comparison is an original illustrative study."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A change in systemic hepatic clearance alone would affect intravenous exposure as well. The divergence between routes supports a change in oral bioavailability.",
+          "page": 229,
+          "note": "FDA Epidiolex prescribing information, food effect: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210365s023lbl.pdf. Tracer comparison is an original illustrative study."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The unbound fraction was measured and is similar in both conditions. It cannot explain the selective change after oral dosing.",
+          "page": 229,
+          "note": "FDA Epidiolex prescribing information, food effect: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210365s023lbl.pdf. Tracer comparison is an original illustrative study."
+        }
+      ]
+    },
+    {
+      "id": "q1255",
+      "questionHash": "f3986e36ee6d528288c509c169bca37c49bd0af89a579c63278678af4dbb393f",
+      "parts": {
+        "point": "A dietary protein can provide enough total nitrogen yet limit protein synthesis if one indispensable amino acid is scarce. Complementary proteins can improve the usable amino acid balance.",
+        "right": "Adding the lysine-rich protein improves the balance of indispensable amino acids. With matched digestible intake, the lower urinary nitrogen supports greater net retention in body protein. Net balance reflects both synthesis and breakdown.",
+        "wrong": {
+          "A": "At the same nitrogen intake and kidney function, increased conversion to urea would tend to raise urinary urea nitrogen. The measured difference is in the opposite direction.",
+          "B": "Fecal nitrogen and digestible nitrogen were matched. The effect follows a change in the mixture of amino acids available after digestion.",
+          "C": "Increased renal clearance would not explain lower steady-state urea excretion at the same rate of production. The measured kidney function is similar.",
+          "E": "Energy supply is matched. An energy deficit would also favor amino acid oxidation rather than greater retention."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A dietary protein can provide enough total nitrogen yet limit protein synthesis if one indispensable amino acid is scarce. Complementary proteins can improve the usable amino acid balance.",
+          "page": null,
+          "note": "FAO, Dietary protein quality evaluation in human nutrition: https://www.fao.org/4/i3124e/i3124e.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "Adding the lysine-rich protein improves the balance of indispensable amino acids. With matched digestible intake, the lower urinary nitrogen supports greater net retention in body protein. Net balance reflects both synthesis and breakdown.",
+          "page": null,
+          "note": "FAO, Dietary protein quality evaluation in human nutrition: https://www.fao.org/4/i3124e/i3124e.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "At the same nitrogen intake and kidney function, increased conversion to urea would tend to raise urinary urea nitrogen. The measured difference is in the opposite direction.",
+          "page": 80,
+          "note": "FAO, Dietary protein quality evaluation in human nutrition: https://www.fao.org/4/i3124e/i3124e.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fecal nitrogen and digestible nitrogen were matched. The effect follows a change in the mixture of amino acids available after digestion.",
+          "page": null,
+          "note": "FAO, Dietary protein quality evaluation in human nutrition: https://www.fao.org/4/i3124e/i3124e.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Increased renal clearance would not explain lower steady-state urea excretion at the same rate of production. The measured kidney function is similar.",
+          "page": 601,
+          "note": "FAO, Dietary protein quality evaluation in human nutrition: https://www.fao.org/4/i3124e/i3124e.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Energy supply is matched. An energy deficit would also favor amino acid oxidation rather than greater retention.",
+          "page": 89,
+          "note": "FAO, Dietary protein quality evaluation in human nutrition: https://www.fao.org/4/i3124e/i3124e.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1256",
+      "questionHash": "2005472d31eef1d393665af8b1228f5875853e922db16ba40967bc84b7f82b2b",
+      "parts": {
+        "point": "Pilomatricoma is a usually benign hair-matrix tumor. Its characteristic histology includes basaloid cells transitioning to eosinophilic shadow cells that retain cell outlines after losing their nuclei.",
+        "right": "The densely nucleated basaloid cells occupy one side of the field, beside pale pink cells with empty nuclear outlines. These two populations explain why a small, firm, sometimes calcified head or neck nodule in a child is a pilomatricoma.",
+        "wrong": {
+          "A": "Basal cell carcinoma can contain dark basaloid nests. Peripheral palisading and stromal retraction would be more typical than an abrupt transition to abundant anucleate shadow cells.",
+          "B": "A dermatofibroma typically consists of spindle cells in the dermis. This nodule instead contains an epithelial population and pale cells retaining their outlines after nuclear loss.",
+          "C": "An epidermal inclusion cyst contains laminated keratin in a cyst lined by squamous epithelium with a granular layer. The image shows a solid lesion with basaloid and shadow cells.",
+          "D": "Molluscum gives umbilicated papules with large intracytoplasmic inclusions. This is a solitary calcifying dermal nodule with a distinct pattern of hair-matrix differentiation.",
+          "F": "Seborrheic keratosis generally presents as a surface epidermal proliferation, often with horn cysts in older adults. It does not explain this solid childhood nodule with shadow cells."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pilomatricoma is a usually benign hair-matrix tumor. Its characteristic histology includes basaloid cells transitioning to eosinophilic shadow cells that retain cell outlines after losing their nuclei.",
+          "page": null,
+          "note": "DermNet dermatopathology atlas: https://dermnetnz.org/topics/pilomatricoma-pathology. Actual CC0 specimen: https://commons.wikimedia.org/wiki/File:Histopathology_of_pilomatricoma,_high_magnification.jpg."
+        },
+        {
+          "part": "right",
+          "statement": "The densely nucleated basaloid cells occupy one side of the field, beside pale pink cells with empty nuclear outlines. These two populations explain why a small, firm, sometimes calcified head or neck nodule in a child is a pilomatricoma.",
+          "page": null,
+          "note": "DermNet dermatopathology atlas: https://dermnetnz.org/topics/pilomatricoma-pathology. Actual CC0 specimen: https://commons.wikimedia.org/wiki/File:Histopathology_of_pilomatricoma,_high_magnification.jpg."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Basal cell carcinoma can contain dark basaloid nests. Peripheral palisading and stromal retraction would be more typical than an abrupt transition to abundant anucleate shadow cells.",
+          "page": 494,
+          "note": "DermNet dermatopathology atlas: https://dermnetnz.org/topics/pilomatricoma-pathology. Actual CC0 specimen: https://commons.wikimedia.org/wiki/File:Histopathology_of_pilomatricoma,_high_magnification.jpg."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A dermatofibroma typically consists of spindle cells in the dermis. This nodule instead contains an epithelial population and pale cells retaining their outlines after nuclear loss.",
+          "page": null,
+          "note": "DermNet dermatopathology atlas: https://dermnetnz.org/topics/pilomatricoma-pathology. Actual CC0 specimen: https://commons.wikimedia.org/wiki/File:Histopathology_of_pilomatricoma,_high_magnification.jpg. Dermal spindle-cell histology: https://dermnetnz.org/topics/dermatofibroma-fibrous-histiocytoma-pathology."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An epidermal inclusion cyst contains laminated keratin in a cyst lined by squamous epithelium with a granular layer. The image shows a solid lesion with basaloid and shadow cells.",
+          "page": null,
+          "note": "DermNet dermatopathology atlas: https://dermnetnz.org/topics/pilomatricoma-pathology. Actual CC0 specimen: https://commons.wikimedia.org/wiki/File:Histopathology_of_pilomatricoma,_high_magnification.jpg. Granular layer and laminated keratin: https://dermnetnz.org/topics/epidermoid-cyst-pathology."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Molluscum gives umbilicated papules with large intracytoplasmic inclusions. This is a solitary calcifying dermal nodule with a distinct pattern of hair-matrix differentiation.",
+          "page": 161,
+          "note": "DermNet dermatopathology atlas: https://dermnetnz.org/topics/pilomatricoma-pathology. Actual CC0 specimen: https://commons.wikimedia.org/wiki/File:Histopathology_of_pilomatricoma,_high_magnification.jpg."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Seborrheic keratosis generally presents as a surface epidermal proliferation, often with horn cysts in older adults. It does not explain this solid childhood nodule with shadow cells.",
+          "page": 485,
+          "note": "DermNet dermatopathology atlas: https://dermnetnz.org/topics/pilomatricoma-pathology. Actual CC0 specimen: https://commons.wikimedia.org/wiki/File:Histopathology_of_pilomatricoma,_high_magnification.jpg."
+        }
+      ]
+    },
+    {
+      "id": "q1257",
+      "questionHash": "c07e4527abb7e0f8f1eadc84759a38cb17a85525144ed2f5a50626ab275cfe58",
+      "parts": {
+        "point": "The lateral femoral cutaneous nerve passes near the anterior superior iliac spine beneath or through the inguinal ligament. Compression causes meralgia paresthetica without motor or reflex loss.",
+        "right": "Local belt pressure, anterolateral thigh dysesthesia, and preservation of quadriceps strength and the knee reflex point to a cutaneous nerve lesion at the inguinal region. The medial leg is spared because it has a separate sensory supply.",
+        "wrong": {
+          "A": "Femoral nerve injury can cause anterior thigh symptoms, but it would commonly impair knee extension or the patellar reflex and may affect the medial leg.",
+          "B": "The ilioinguinal nerve supplies the groin and proximal medial thigh rather than a broad patch on the anterolateral thigh.",
+          "D": "The obturator nerve supplies thigh adductors and a small region of medial thigh skin. The distribution and preserved adduction point elsewhere.",
+          "E": "The saphenous nerve is sensory, but it supplies the medial leg and foot. Sensation in that distribution is preserved."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The lateral femoral cutaneous nerve passes near the anterior superior iliac spine beneath or through the inguinal ligament. Compression causes meralgia paresthetica without motor or reflex loss.",
+          "page": 456,
+          "note": "American Academy of Orthopaedic Surgeons, burning thigh pain: https://orthoinfo.aaos.org/en/diseases--conditions/burning-thigh-pain-meralgia-paresthetica/."
+        },
+        {
+          "part": "right",
+          "statement": "Local belt pressure, anterolateral thigh dysesthesia, and preservation of quadriceps strength and the knee reflex point to a cutaneous nerve lesion at the inguinal region. The medial leg is spared because it has a separate sensory supply.",
+          "page": 456,
+          "note": "American Academy of Orthopaedic Surgeons, burning thigh pain: https://orthoinfo.aaos.org/en/diseases--conditions/burning-thigh-pain-meralgia-paresthetica/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Femoral nerve injury can cause anterior thigh symptoms, but it would commonly impair knee extension or the patellar reflex and may affect the medial leg.",
+          "page": 456,
+          "note": "American Academy of Orthopaedic Surgeons, burning thigh pain: https://orthoinfo.aaos.org/en/diseases--conditions/burning-thigh-pain-meralgia-paresthetica/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The ilioinguinal nerve supplies the groin and proximal medial thigh rather than a broad patch on the anterolateral thigh.",
+          "page": 456,
+          "note": "American Academy of Orthopaedic Surgeons, burning thigh pain: https://orthoinfo.aaos.org/en/diseases--conditions/burning-thigh-pain-meralgia-paresthetica/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The obturator nerve supplies thigh adductors and a small region of medial thigh skin. The distribution and preserved adduction point elsewhere.",
+          "page": 456,
+          "note": "American Academy of Orthopaedic Surgeons, burning thigh pain: https://orthoinfo.aaos.org/en/diseases--conditions/burning-thigh-pain-meralgia-paresthetica/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The saphenous nerve is sensory, but it supplies the medial leg and foot. Sensation in that distribution is preserved.",
+          "page": null,
+          "note": "American Academy of Orthopaedic Surgeons, burning thigh pain: https://orthoinfo.aaos.org/en/diseases--conditions/burning-thigh-pain-meralgia-paresthetica/. Saphenous cutaneous distribution: https://www.ncbi.nlm.nih.gov/books/NBK541045/."
+        }
+      ]
+    },
+    {
+      "id": "q1258",
+      "questionHash": "ce68e5571c03fbd2e4206f2a7d0a876eb72d8ee09b64104e387f7961a529dfd0",
+      "parts": {
+        "point": "Glomus bodies are thermoregulatory arteriovenous shunts with specialized smooth muscle cells. Tumors of these cells characteristically produce focal tenderness, severe pain, and sensitivity to cold.",
+        "right": "A tiny subungual vascular focus that becomes acutely painful with cold is typical of a glomus tumor. Its round cells encircle vascular channels, matching the modified contractile cells of a normal glomus body.",
+        "wrong": {
+          "A": "A lymphatic vascular lesion often has thin-walled spaces. It does not explain the uniform perivascular cells and highly localized cold sensitivity.",
+          "C": "A nerve sheath tumor may cause tenderness, but its spindle-cell morphology differs from the round perivascular cells shown in this clinical description.",
+          "D": "Eccrine tumors would show epithelial ductal or glandular differentiation. The clinical triad and perivascular cells indicate a thermoregulatory vascular structure."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Glomus bodies are thermoregulatory arteriovenous shunts with specialized smooth muscle cells. Tumors of these cells characteristically produce focal tenderness, severe pain, and sensitivity to cold.",
+          "page": 486,
+          "note": "Electron microscopic study of glomus tumor cells: https://pubmed.ncbi.nlm.nih.gov/6288219/."
+        },
+        {
+          "part": "right",
+          "statement": "A tiny subungual vascular focus that becomes acutely painful with cold is typical of a glomus tumor. Its round cells encircle vascular channels, matching the modified contractile cells of a normal glomus body.",
+          "page": 486
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A lymphatic vascular lesion often has thin-walled spaces. It does not explain the uniform perivascular cells and highly localized cold sensitivity.",
+          "page": 486,
+          "note": "Thin-walled lymphatic channels: https://dermnetnz.org/topics/lymphangioma-circumscriptum-pathology."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A nerve sheath tumor may cause tenderness, but its spindle-cell morphology differs from the round perivascular cells shown in this clinical description.",
+          "page": 486,
+          "note": "Subungual schwannoma histology: https://pubmed.ncbi.nlm.nih.gov/33115357/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Eccrine tumors would show epithelial ductal or glandular differentiation. The clinical triad and perivascular cells indicate a thermoregulatory vascular structure.",
+          "page": 486,
+          "note": "Sweat gland epithelial differentiation: https://dermnetnz.org/topics/sweat-gland-lesions."
+        }
+      ]
+    },
+    {
+      "id": "q1259",
+      "questionHash": "2011f911edf1c43476615075ae02ae0ac77da5f79fadf0e7e544b5d15c39656c",
+      "parts": {
+        "point": "Unfiltered coffee contains oil-soluble diterpenes, particularly cafestol, that can raise serum LDL cholesterol. Paper filtration removes much of this lipid fraction.",
+        "right": "Both preparations delivered the same measured caffeine dose. The LDL change followed the oily material removed by the filter and reappeared when that fraction was restored. This isolates the relevant constituents more specifically than the initial filtered-versus-unfiltered comparison alone.",
+        "wrong": {
+          "B": "The investigators matched caffeine and directly measured similar soluble concentrations. Adding back the lipid fraction therefore provides evidence against caffeine as the determinant.",
+          "C": "The lipid add-back implicates coffee oil. Human studies of its isolated diterpenes identify cafestol as an LDL-raising constituent; the evidence does not implicate dietary cholesterol as the explanation.",
+          "D": "The add-back involved the retained lipid fraction rather than the cellulose matrix of the grounds. It reproduced the observed lipid response.",
+          "E": "A water-soluble sugar would not preferentially follow the oil retained by the paper filter. Total dietary intake was otherwise controlled."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Unfiltered coffee contains oil-soluble diterpenes, particularly cafestol, that can raise serum LDL cholesterol. Paper filtration removes much of this lipid fraction.",
+          "page": null,
+          "note": "Randomized study of boiled coffee and filtered coffee: https://pubmed.ncbi.nlm.nih.gov/2029499/. Human study separating the actions of cafestol and kahweol: https://pubmed.ncbi.nlm.nih.gov/9022539/."
+        },
+        {
+          "part": "right",
+          "statement": "Both preparations delivered the same measured caffeine dose. The LDL change followed the oily material removed by the filter and reappeared when that fraction was restored. This isolates the relevant constituents more specifically than the initial filtered-versus-unfiltered comparison alone.",
+          "page": null,
+          "note": "Randomized study of boiled coffee and filtered coffee: https://pubmed.ncbi.nlm.nih.gov/2029499/. Human study separating the actions of cafestol and kahweol: https://pubmed.ncbi.nlm.nih.gov/9022539/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The investigators matched caffeine and directly measured similar soluble concentrations. Adding back the lipid fraction therefore provides evidence against caffeine as the determinant.",
+          "page": null,
+          "note": "Randomized study of boiled coffee and filtered coffee: https://pubmed.ncbi.nlm.nih.gov/2029499/. Human study separating the actions of cafestol and kahweol: https://pubmed.ncbi.nlm.nih.gov/9022539/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The lipid add-back implicates coffee oil. Human studies of its isolated diterpenes identify cafestol as an LDL-raising constituent; the evidence does not implicate dietary cholesterol as the explanation.",
+          "page": null,
+          "note": "Randomized study of boiled coffee and filtered coffee: https://pubmed.ncbi.nlm.nih.gov/2029499/. Human study separating the actions of cafestol and kahweol: https://pubmed.ncbi.nlm.nih.gov/9022539/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The add-back involved the retained lipid fraction rather than the cellulose matrix of the grounds. It reproduced the observed lipid response.",
+          "page": null,
+          "note": "Randomized study of boiled coffee and filtered coffee: https://pubmed.ncbi.nlm.nih.gov/2029499/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A water-soluble sugar would not preferentially follow the oil retained by the paper filter. Total dietary intake was otherwise controlled.",
+          "page": null,
+          "note": "Randomized study of boiled coffee and filtered coffee: https://pubmed.ncbi.nlm.nih.gov/2029499/."
+        }
+      ]
+    },
+    {
+      "id": "q1260",
+      "questionHash": "e77cc408bd385a739602d4dc02f1e3dd2175de794e4ea62cb3453bafc1aeb7ad",
+      "parts": {
+        "point": "A ventricular pseudoaneurysm is a free-wall rupture contained by pericardium or organized thrombus. The sac typically communicates with the ventricle through a relatively narrow neck.",
+        "right": "The infarcted posterolateral wall has lost myocardial continuity. The contained blood-filled space communicates with the ventricle but has no myocardial wall of its own. That distinction from a true ventricular aneurysm also accounts for the risk of further rupture.",
+        "wrong": {
+          "A": "A congenital muscular diverticulum typically contains myocardial layers and often contracts with the ventricle. The newly formed postinfarction sac lacks myocardial continuity.",
+          "C": "Papillary muscle rupture causes acute mitral regurgitation, often with abrupt pulmonary edema. It does not create a communicating extracavitary sac.",
+          "D": "A true aneurysm is formed by thinned, scarred ventricular wall and typically has a broader connection. The outer wall here consists of pericardial tissue and thrombus.",
+          "E": "A postinfarction septal defect directs blood from the left to the right ventricle. It cannot explain flow into a pericardium-walled posterolateral sac."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A ventricular pseudoaneurysm is a free-wall rupture contained by pericardium or organized thrombus. The sac typically communicates with the ventricle through a relatively narrow neck.",
+          "page": 308
+        },
+        {
+          "part": "right",
+          "statement": "The infarcted posterolateral wall has lost myocardial continuity. The contained blood-filled space communicates with the ventricle but has no myocardial wall of its own. That distinction from a true ventricular aneurysm also accounts for the risk of further rupture.",
+          "page": 308
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A congenital muscular diverticulum typically contains myocardial layers and often contracts with the ventricle. The newly formed postinfarction sac lacks myocardial continuity.",
+          "page": null,
+          "note": "Comparison of congenital diverticulum with ventricular pseudoaneurysm: https://pubmed.ncbi.nlm.nih.gov/20978576/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Papillary muscle rupture causes acute mitral regurgitation, often with abrupt pulmonary edema. It does not create a communicating extracavitary sac.",
+          "page": 308
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A true aneurysm is formed by thinned, scarred ventricular wall and typically has a broader connection. The outer wall here consists of pericardial tissue and thrombus.",
+          "page": 308
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A postinfarction septal defect directs blood from the left to the right ventricle. It cannot explain flow into a pericardium-walled posterolateral sac.",
+          "page": 308
+        }
+      ]
+    },
+    {
+      "id": "q1261",
+      "questionHash": "5baa45fe73f88a2be292df83cbdc62df1a1e09cd3b9315436ed08b97e0afe4fb",
+      "parts": {
+        "point": "During isovolumic relaxation, the mitral valve opens when left ventricular pressure falls below left atrial pressure. Higher left atrial pressure can shorten the interval from aortic closure to the opening snap.",
+        "right": "Both recordings begin the relaxation phase at the same ventricular pressure and follow the same decline. The ventricle reaches the higher atrial pressure sooner, so the mobile stenotic valve opens and produces its snap earlier.",
+        "wrong": {
+          "A": "Mitral opening follows atrial pressure exceeding ventricular pressure. A higher atrial pressure reaches that relation sooner during ventricular relaxation.",
+          "B": "The mitral valve opens in diastole. The snap reflects sudden tensing of mobile stenotic leaflets during opening.",
+          "D": "A faster pressure decline could alter the interval, but the maneuver explicitly leaves the rate of ventricular relaxation unchanged.",
+          "E": "Identical aortic closure pressure fixes the starting condition. The pressure at which the mitral valve opens changes with left atrial pressure."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "During isovolumic relaxation, the mitral valve opens when left ventricular pressure falls below left atrial pressure. Higher left atrial pressure can shorten the interval from aortic closure to the opening snap.",
+          "page": 295
+        },
+        {
+          "part": "right",
+          "statement": "Both recordings begin the relaxation phase at the same ventricular pressure and follow the same decline. The ventricle reaches the higher atrial pressure sooner, so the mobile stenotic valve opens and produces its snap earlier.",
+          "page": 295
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Mitral opening follows atrial pressure exceeding ventricular pressure. A higher atrial pressure reaches that relation sooner during ventricular relaxation.",
+          "page": 295
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The mitral valve opens in diastole. The snap reflects sudden tensing of mobile stenotic leaflets during opening.",
+          "page": 295
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A faster pressure decline could alter the interval, but the maneuver explicitly leaves the rate of ventricular relaxation unchanged.",
+          "page": 295
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Identical aortic closure pressure fixes the starting condition. The pressure at which the mitral valve opens changes with left atrial pressure.",
+          "page": 295
+        }
+      ]
+    },
+    {
+      "id": "q1262",
+      "questionHash": "743390c5f07e10ae269a799581001aa351942c32bbbf1c61604132f165416ab1",
+      "parts": {
+        "point": "Milrinone inhibits phosphodiesterase 3 and reduces cAMP degradation. Increased cAMP promotes cardiac contractility and relaxes vascular smooth muscle.",
+        "right": "The drug increases cAMP despite beta blockade and without increasing cAMP synthesis. Slower loss of preformed cAMP identifies reduced degradation, linking both the cardiac and vascular responses to phosphodiesterase 3 inhibition.",
+        "wrong": {
+          "A": "Inhibiting adenylyl cyclase would reduce cAMP synthesis. Synthesis is unchanged, while the experiment specifically shows slower disappearance of cAMP.",
+          "B": "ACE inhibition reduces angiotensin II and can lower vascular resistance, but it does not directly slow cAMP degradation in the myocardium.",
+          "C": "Digoxin inhibits this pump and can increase intracellular calcium. It does not explain the measured suppression of cAMP breakdown and concurrent vasodilation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Milrinone inhibits phosphodiesterase 3 and reduces cAMP degradation. Increased cAMP promotes cardiac contractility and relaxes vascular smooth muscle.",
+          "page": 245
+        },
+        {
+          "part": "right",
+          "statement": "The drug increases cAMP despite beta blockade and without increasing cAMP synthesis. Slower loss of preformed cAMP identifies reduced degradation, linking both the cardiac and vascular responses to phosphodiesterase 3 inhibition.",
+          "page": 245
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Inhibiting adenylyl cyclase would reduce cAMP synthesis. Synthesis is unchanged, while the experiment specifically shows slower disappearance of cAMP.",
+          "page": 322
+        },
+        {
+          "part": "wrong.B",
+          "statement": "ACE inhibition reduces angiotensin II and can lower vascular resistance, but it does not directly slow cAMP degradation in the myocardium.",
+          "page": 628
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Digoxin inhibits this pump and can increase intracellular calcium. It does not explain the measured suppression of cAMP breakdown and concurrent vasodilation.",
+          "page": 326
+        }
+      ]
+    },
+    {
+      "id": "q1263",
+      "questionHash": "4d39dd432028599d98e4ae42c5cdd42f9d6b93493ec48f9a2352acce0446991d",
+      "parts": {
+        "point": "Thoracic actinomycosis is an indolent infection that can follow aspiration of oral organisms. It can cross tissue planes and produce draining tracts with granules containing non-acid-fast branching gram-positive filaments.",
+        "right": "Poor dentition and swallowing difficulties provide a clinical route for oral organisms to reach the lung. The slow extension across the fissure and chest wall, combined with the microscopic granules, distinguishes actinomycosis from a tumor or another chronic pulmonary infection.",
+        "wrong": {
+          "B": "Aspergillus produces septate fungal hyphae rather than branching gram-positive bacterial filaments. Its usual tissue patterns do not fit these granules and chronic contiguous spread as well.",
+          "C": "Blastomyces can affect lung and skin, but tissue shows thick-walled budding yeast. The biopsy here contains branching gram-positive filaments.",
+          "D": "Tuberculosis can cause weight loss and a chronic pulmonary lesion. Acid-fast bacilli and granulomatous inflammation are more characteristic than this filamentous, suppurative process.",
+          "E": "Nocardia can cause pulmonary infection and branching gram-positive filaments. Its weak acid fastness, typical patient setting, and tendency to disseminate distinguish it from the non-acid-fast process spreading from lung to chest wall."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Thoracic actinomycosis is an indolent infection that can follow aspiration of oral organisms. It can cross tissue planes and produce draining tracts with granules containing non-acid-fast branching gram-positive filaments.",
+          "page": 137
+        },
+        {
+          "part": "right",
+          "statement": "Poor dentition and swallowing difficulties provide a clinical route for oral organisms to reach the lung. The slow extension across the fissure and chest wall, combined with the microscopic granules, distinguishes actinomycosis from a tumor or another chronic pulmonary infection.",
+          "page": 137
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Aspergillus produces septate fungal hyphae rather than branching gram-positive bacterial filaments. Its usual tissue patterns do not fit these granules and chronic contiguous spread as well.",
+          "page": 150
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Blastomyces can affect lung and skin, but tissue shows thick-walled budding yeast. The biopsy here contains branching gram-positive filaments.",
+          "page": 149
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Tuberculosis can cause weight loss and a chronic pulmonary lesion. Acid-fast bacilli and granulomatous inflammation are more characteristic than this filamentous, suppurative process.",
+          "page": 138
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Nocardia can cause pulmonary infection and branching gram-positive filaments. Its weak acid fastness, typical patient setting, and tendency to disseminate distinguish it from the non-acid-fast process spreading from lung to chest wall.",
+          "page": 137
+        }
+      ]
+    },
+    {
+      "id": "q1264",
+      "questionHash": "7c54a0f291a066ca8c9557abd360067e6b418f2497fb8558f8cc3217df25572a",
+      "parts": {
+        "point": "Alveolar ventilation equals respiratory frequency times the fresh gas delivered per breath, which is tidal volume minus dead space. Equal total minute ventilation can therefore conceal different amounts of gas reaching the exchange surface.",
+        "right": "The initial alveolar ventilation is 12 × (500 − 150) = 4,200 mL/min. The second is 20 × (300 − 150) = 3,000 mL/min. Filling dead space more often reduces alveolar ventilation by 1.2 L/min.",
+        "wrong": {
+          "B": "Dead-space ventilation rises from 1.8 to 3.0 L/min. Its increase, and therefore the decrease in useful alveolar ventilation, is 1.2 L/min.",
+          "C": "More breaths deliver the same total minute volume, but each breath includes the same volume of dead space. Useful alveolar flow decreases.",
+          "D": "Increasing frequency does not raise alveolar ventilation when each breath becomes disproportionately shallow. The sign and magnitude both differ.",
+          "E": "Minute ventilation remains 6.0 L/min. Alveolar ventilation differs because dead space must be filled again with every breath."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Alveolar ventilation equals respiratory frequency times the fresh gas delivered per breath, which is tidal volume minus dead space. Equal total minute ventilation can therefore conceal different amounts of gas reaching the exchange surface.",
+          "page": 683
+        },
+        {
+          "part": "right",
+          "statement": "The initial alveolar ventilation is 12 × (500 − 150) = 4,200 mL/min. The second is 20 × (300 − 150) = 3,000 mL/min. Filling dead space more often reduces alveolar ventilation by 1.2 L/min.",
+          "page": 683
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Dead-space ventilation rises from 1.8 to 3.0 L/min. Its increase, and therefore the decrease in useful alveolar ventilation, is 1.2 L/min.",
+          "page": 683
+        },
+        {
+          "part": "wrong.C",
+          "statement": "More breaths deliver the same total minute volume, but each breath includes the same volume of dead space. Useful alveolar flow decreases.",
+          "page": 683
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Increasing frequency does not raise alveolar ventilation when each breath becomes disproportionately shallow. The sign and magnitude both differ.",
+          "page": 683
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Minute ventilation remains 6.0 L/min. Alveolar ventilation differs because dead space must be filled again with every breath.",
+          "page": 683
+        }
+      ]
+    },
+    {
+      "id": "q1265",
+      "questionHash": "c6b5cd886cc803bd534526a7f098ffd48a8b55ed1065d63daaf8d6f03f95d72e",
+      "parts": {
+        "point": "Urothelial carcinoma invading the detrusor muscle meets criteria for muscle-invasive disease. The relationship of malignant nests to the type of muscle sampled determines the depth demonstrated.",
+        "right": "Irregular nests of atypical epithelial cells lie among the long pink detrusor bundles. This exceeds lamina propria invasion, but the specimen does not establish extension through the bladder into fat or another organ.",
+        "wrong": {
+          "A": "Surface-limited carcinoma cannot account for epithelial tumor nests lying among detrusor bundles in this section.",
+          "B": "No adjacent organ is sampled. Local muscle invasion does not establish direct extension into a neighboring organ.",
+          "C": "Perivesical fat lies beyond the muscular wall. The sampled field contains smooth muscle rather than tumor involving adipose tissue.",
+          "E": "The lamina propria lies beneath the urothelium and superficial to the muscularis propria. Tumor among confirmed detrusor bundles is deeper."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Urothelial carcinoma invading the detrusor muscle meets criteria for muscle-invasive disease. The relationship of malignant nests to the type of muscle sampled determines the depth demonstrated.",
+          "page": null,
+          "note": "NCI bladder cancer staging, distinction between lamina propria and muscularis propria invasion: https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq. First Aid 2026 p. 624 provides the urothelial carcinoma background. The NCI staging table specifies depth and local extension."
+        },
+        {
+          "part": "right",
+          "statement": "Irregular nests of atypical epithelial cells lie among the long pink detrusor bundles. This exceeds lamina propria invasion, but the specimen does not establish extension through the bladder into fat or another organ.",
+          "page": null,
+          "note": "NCI bladder cancer staging, distinction between lamina propria and muscularis propria invasion: https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq. First Aid 2026 p. 624 provides the urothelial carcinoma background. The NCI staging table specifies depth and local extension."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Surface-limited carcinoma cannot account for epithelial tumor nests lying among detrusor bundles in this section.",
+          "page": null,
+          "note": "NCI bladder cancer staging, distinction between lamina propria and muscularis propria invasion: https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq. First Aid 2026 p. 624 provides the urothelial carcinoma background. The NCI staging table specifies depth and local extension."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "No adjacent organ is sampled. Local muscle invasion does not establish direct extension into a neighboring organ.",
+          "page": null,
+          "note": "NCI bladder cancer staging, distinction between lamina propria and muscularis propria invasion: https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq. First Aid 2026 p. 624 provides the urothelial carcinoma background. The NCI staging table specifies depth and local extension."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Perivesical fat lies beyond the muscular wall. The sampled field contains smooth muscle rather than tumor involving adipose tissue.",
+          "page": null,
+          "note": "NCI bladder cancer staging, distinction between lamina propria and muscularis propria invasion: https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq. First Aid 2026 p. 624 provides the urothelial carcinoma background. The NCI staging table specifies depth and local extension."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The lamina propria lies beneath the urothelium and superficial to the muscularis propria. Tumor among confirmed detrusor bundles is deeper.",
+          "page": null,
+          "note": "NCI bladder cancer staging, distinction between lamina propria and muscularis propria invasion: https://www.cancer.gov/types/bladder/hp/bladder-treatment-pdq. First Aid 2026 p. 624 provides the urothelial carcinoma background. The NCI staging table specifies depth and local extension."
+        }
+      ]
+    },
+    {
+      "id": "q1266",
+      "questionHash": "6267f10909e15e3f2d98809d09ccd6fa2868db8774321c16b722a012fb448243",
+      "parts": {
+        "point": "Lithium can enter collecting-duct principal cells through the apical epithelial sodium channel. Amiloride blocks this route and limits the intracellular exposure that impairs the response to vasopressin.",
+        "right": "The poor response to desmopressin indicates a renal concentrating defect. Amiloride acts on the luminal sodium channel of the principal cell, upstream of the intracellular effect of lithium.",
+        "wrong": {
+          "B": "This transporter is a target of thiazides in the distal convoluted tubule. It is not the amiloride-sensitive route into collecting-duct principal cells.",
+          "C": "This receptor signals water conservation in response to vasopressin. It is not the luminal entry pathway for lithium.",
+          "D": "Loop diuretics act on this transporter in the thick ascending limb. Its inhibition does not directly block principal-cell lithium entry.",
+          "E": "Spironolactone and eplerenone act here. Amiloride blocks the epithelial sodium channel directly instead."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Lithium can enter collecting-duct principal cells through the apical epithelial sodium channel. Amiloride blocks this route and limits the intracellular exposure that impairs the response to vasopressin.",
+          "page": 627,
+          "note": "Human clinical and tissue evidence for amiloride and ENaC: https://pubmed.ncbi.nlm.nih.gov/18596116/ and https://pubmed.ncbi.nlm.nih.gov/19367330/."
+        },
+        {
+          "part": "right",
+          "statement": "The poor response to desmopressin indicates a renal concentrating defect. Amiloride acts on the luminal sodium channel of the principal cell, upstream of the intracellular effect of lithium.",
+          "page": 627,
+          "note": "Human clinical and tissue evidence for amiloride and ENaC: https://pubmed.ncbi.nlm.nih.gov/18596116/ and https://pubmed.ncbi.nlm.nih.gov/19367330/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This transporter is a target of thiazides in the distal convoluted tubule. It is not the amiloride-sensitive route into collecting-duct principal cells.",
+          "page": 627
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This receptor signals water conservation in response to vasopressin. It is not the luminal entry pathway for lithium.",
+          "page": 342
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Loop diuretics act on this transporter in the thick ascending limb. Its inhibition does not directly block principal-cell lithium entry.",
+          "page": 626
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Spironolactone and eplerenone act here. Amiloride blocks the epithelial sodium channel directly instead.",
+          "page": 627
+        }
+      ]
+    },
+    {
+      "id": "q1267",
+      "questionHash": "f916b340647bb901d6a397978dd140c1e4c92f50258c86eadad2794015af93df",
+      "parts": {
+        "point": "Pulmonary nontuberculous mycobacterial disease is a clinical diagnosis supported by compatible symptoms, imaging, and microbiologic evidence. Repeated recovery of the same species is more significant than an isolated positive specimen.",
+        "right": "The persistent illness and progressive nodular bronchiectasis are concordant with two independent specimens yielding the same organism. Together they support active pulmonary M. avium disease rather than incidental recovery in structurally abnormal airways.",
+        "wrong": {
+          "B": "An acute bronchitis does not explain eight months of symptoms, weight loss, and increasing nodules and airway abnormalities over time.",
+          "C": "The evidence localizes illness to the lungs. Repeated respiratory detection does not demonstrate spread to blood or other organs.",
+          "D": "Incidental isolation is possible, but this patient has progressive symptoms and imaging abnormalities in addition to repeated concordant results.",
+          "E": "The samples identify a nontuberculous species, and testing for the tuberculosis complex is negative. The clinical and radiographic findings fit the organism actually recovered."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pulmonary nontuberculous mycobacterial disease is a clinical diagnosis supported by compatible symptoms, imaging, and microbiologic evidence. Repeated recovery of the same species is more significant than an isolated positive specimen.",
+          "page": 138,
+          "note": "ATS/ERS/ESCMID/IDSA criteria for pulmonary NTM disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC7768745/."
+        },
+        {
+          "part": "right",
+          "statement": "The persistent illness and progressive nodular bronchiectasis are concordant with two independent specimens yielding the same organism. Together they support active pulmonary M. avium disease rather than incidental recovery in structurally abnormal airways.",
+          "page": 138,
+          "note": "ATS/ERS/ESCMID/IDSA criteria for pulmonary NTM disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC7768745/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An acute bronchitis does not explain eight months of symptoms, weight loss, and increasing nodules and airway abnormalities over time.",
+          "page": 138,
+          "note": "ATS/ERS/ESCMID/IDSA criteria for pulmonary NTM disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC7768745/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The evidence localizes illness to the lungs. Repeated respiratory detection does not demonstrate spread to blood or other organs.",
+          "page": 138,
+          "note": "ATS/ERS/ESCMID/IDSA criteria for pulmonary NTM disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC7768745/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Incidental isolation is possible, but this patient has progressive symptoms and imaging abnormalities in addition to repeated concordant results.",
+          "page": 138,
+          "note": "ATS/ERS/ESCMID/IDSA criteria for pulmonary NTM disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC7768745/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The samples identify a nontuberculous species, and testing for the tuberculosis complex is negative. The clinical and radiographic findings fit the organism actually recovered.",
+          "page": 138,
+          "note": "ATS/ERS/ESCMID/IDSA criteria for pulmonary NTM disease: https://pmc.ncbi.nlm.nih.gov/articles/PMC7768745/."
+        }
+      ]
+    },
+    {
+      "id": "q1268",
+      "questionHash": "e3f73e7bce763b976d89f56088c6394f60c8bb42ac583c9fa59e0812b341d8d0",
+      "parts": {
+        "point": "Marked nuclear atypia, crowding, and loss of normal polarity within glandular epithelium support high-grade dysplasia. In the colon, invasion through the muscularis mucosae into submucosa is required for pT1 carcinoma.",
+        "right": "In the arrowed area, crowded epithelial cells lose their usual polarity and enlarged rounded nuclei extend toward the lumen. These changes support high-grade dysplasia. Demonstration of invasion into the submucosa on deeper sections would establish at least pT1 disease.",
+        "wrong": {
+          "A": "The description of the lining fits the image. Disease confined to the mucosa does not qualify as pT1 colorectal carcinoma.",
+          "C": "Submucosal invasion would establish pT1 disease. The marked disorder and loss of polarity in the indicated region exceed low-grade change.",
+          "D": "The arrows indicate abnormal glandular epithelium rather than a focus of inflammatory cells. Involvement limited to mucosa also falls short of pT1.",
+          "E": "The additional finding would qualify, but the arrowed cells lack the orderly arrangement and maturation of normal lining."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Marked nuclear atypia, crowding, and loss of normal polarity within glandular epithelium support high-grade dysplasia. In the colon, invasion through the muscularis mucosae into submucosa is required for pT1 carcinoma.",
+          "page": null,
+          "note": "CAP colorectal resection protocol, depth of invasion, and NCI colon cancer staging: https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq. Licensed high-grade dysplasia field as registered in the source manifest. Grading criteria: https://www.gov.uk/government/publications/bowel-cancer-screening-reporting-lesions/bowel-cancer-screening-guidance-on-reporting-lesions. CAP colorectal protocol: https://documents.cap.org/documents/New-Cancer-Protocols-June-2025/ColoRectal_4.4.0.0.REL_CAPCP.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "In the arrowed area, crowded epithelial cells lose their usual polarity and enlarged rounded nuclei extend toward the lumen. These changes support high-grade dysplasia. Demonstration of invasion into the submucosa on deeper sections would establish at least pT1 disease.",
+          "page": null,
+          "note": "CAP colorectal resection protocol, depth of invasion, and NCI colon cancer staging: https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq. Licensed high-grade dysplasia field as registered in the source manifest. Grading criteria: https://www.gov.uk/government/publications/bowel-cancer-screening-reporting-lesions/bowel-cancer-screening-guidance-on-reporting-lesions. CAP colorectal protocol: https://documents.cap.org/documents/New-Cancer-Protocols-June-2025/ColoRectal_4.4.0.0.REL_CAPCP.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The description of the lining fits the image. Disease confined to the mucosa does not qualify as pT1 colorectal carcinoma.",
+          "page": null,
+          "note": "CAP colorectal resection protocol, depth of invasion, and NCI colon cancer staging: https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq. Licensed high-grade dysplasia field as registered in the source manifest. Grading criteria: https://www.gov.uk/government/publications/bowel-cancer-screening-reporting-lesions/bowel-cancer-screening-guidance-on-reporting-lesions. CAP colorectal protocol: https://documents.cap.org/documents/New-Cancer-Protocols-June-2025/ColoRectal_4.4.0.0.REL_CAPCP.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Submucosal invasion would establish pT1 disease. The marked disorder and loss of polarity in the indicated region exceed low-grade change.",
+          "page": null,
+          "note": "CAP colorectal resection protocol, depth of invasion, and NCI colon cancer staging: https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq. Licensed high-grade dysplasia field as registered in the source manifest. Grading criteria: https://www.gov.uk/government/publications/bowel-cancer-screening-reporting-lesions/bowel-cancer-screening-guidance-on-reporting-lesions. CAP colorectal protocol: https://documents.cap.org/documents/New-Cancer-Protocols-June-2025/ColoRectal_4.4.0.0.REL_CAPCP.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The arrows indicate abnormal glandular epithelium rather than a focus of inflammatory cells. Involvement limited to mucosa also falls short of pT1.",
+          "page": null,
+          "note": "CAP colorectal resection protocol, depth of invasion, and NCI colon cancer staging: https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq. Licensed high-grade dysplasia field as registered in the source manifest. Grading criteria: https://www.gov.uk/government/publications/bowel-cancer-screening-reporting-lesions/bowel-cancer-screening-guidance-on-reporting-lesions. CAP colorectal protocol: https://documents.cap.org/documents/New-Cancer-Protocols-June-2025/ColoRectal_4.4.0.0.REL_CAPCP.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The additional finding would qualify, but the arrowed cells lack the orderly arrangement and maturation of normal lining.",
+          "page": null,
+          "note": "CAP colorectal resection protocol, depth of invasion, and NCI colon cancer staging: https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq. Licensed high-grade dysplasia field as registered in the source manifest. Grading criteria: https://www.gov.uk/government/publications/bowel-cancer-screening-reporting-lesions/bowel-cancer-screening-guidance-on-reporting-lesions. CAP colorectal protocol: https://documents.cap.org/documents/New-Cancer-Protocols-June-2025/ColoRectal_4.4.0.0.REL_CAPCP.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1269",
+      "questionHash": "d7217ff0ed049c6d11365be8927c8eea05474b56f16eaaabea6233a900c8e46d",
+      "parts": {
+        "point": "D-xylose can be absorbed without prior digestion by pancreatic enzymes. Normal absorption with conspicuous steatorrhea is compatible with inadequate luminal digestion of dietary triglycerides by pancreatic enzymes.",
+        "right": "The normal blood and urine results support intact uptake of the administered monosaccharide. Chronic pancreatic structural disease and fat loss in stool implicate inadequate pancreatic hydrolysis of dietary triglycerides.",
+        "wrong": {
+          "A": "This is the function supported by the normal blood concentration and urinary recovery.",
+          "B": "A major filtration problem could distort urine recovery, but renal function and both test results are normal. It would not explain pancreatic calcifications and steatorrhea.",
+          "D": "Extensive proximal absorptive surface loss would generally impair the D-xylose test as well. The available findings instead point to a digestive enzyme problem."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "D-xylose can be absorbed without prior digestion by pancreatic enzymes. Normal absorption with conspicuous steatorrhea is compatible with inadequate luminal digestion of dietary triglycerides by pancreatic enzymes.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 381 and 407."
+        },
+        {
+          "part": "right",
+          "statement": "The normal blood and urine results support intact uptake of the administered monosaccharide. Chronic pancreatic structural disease and fat loss in stool implicate inadequate pancreatic hydrolysis of dietary triglycerides.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 381 and 407."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is the function supported by the normal blood concentration and urinary recovery.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 381 and 407."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A major filtration problem could distort urine recovery, but renal function and both test results are normal. It would not explain pancreatic calcifications and steatorrhea.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 381 and 407."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Extensive proximal absorptive surface loss would generally impair the D-xylose test as well. The available findings instead point to a digestive enzyme problem.",
+          "page": 388,
+          "note": "First Aid 2026 pp. 381 and 407."
+        }
+      ]
+    },
+    {
+      "id": "q1270",
+      "questionHash": "1bc9a2dc806f55dd6468562773dcc048812859e8aac370140d3ce85fb001ebd7",
+      "parts": {
+        "point": "Congenital chloride diarrhea causes chloride-rich watery stools from early life because intestinal chloride/bicarbonate exchange is impaired. Salt depletion produces hypochloremic metabolic alkalosis while the kidneys conserve chloride.",
+        "right": "The apparently wet diapers contain chiefly stool, not urine. Low urine chloride and very high stool chloride locate the loss in the gut. Prenatal bowel dilation and diarrhea from birth favor an inherited transporter disorder.",
+        "wrong": {
+          "A": "Bartter syndrome can cause polyhydramnios and hypokalemic alkalosis. In that disorder the kidney wastes chloride rather than lowering urine chloride while stool chloride is very high.",
+          "C": "Lactase deficiency causes carbohydrate-related osmotic diarrhea after milk feeding. It does not explain antenatal bowel dilation with marked chloride-rich stool and alkalosis.",
+          "D": "Loss of gastric acid can produce hypochloremic alkalosis with low urine chloride, but the infant has no projectile vomiting and loses chloride directly in stool.",
+          "E": "Mineralocorticoid resistance favors renal salt wasting with hyperkalemia and metabolic acidosis. The potassium and acid-base findings are opposite."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Congenital chloride diarrhea causes chloride-rich watery stools from early life because intestinal chloride/bicarbonate exchange is impaired. Salt depletion produces hypochloremic metabolic alkalosis while the kidneys conserve chloride.",
+          "page": null,
+          "note": "Genetically confirmed congenital chloride diarrhea and fecal chloride findings: https://pubmed.ncbi.nlm.nih.gov/32972167/ and https://pubmed.ncbi.nlm.nih.gov/26637435/."
+        },
+        {
+          "part": "right",
+          "statement": "The apparently wet diapers contain chiefly stool, not urine. Low urine chloride and very high stool chloride locate the loss in the gut. Prenatal bowel dilation and diarrhea from birth favor an inherited transporter disorder.",
+          "page": null,
+          "note": "Genetically confirmed congenital chloride diarrhea and fecal chloride findings: https://pubmed.ncbi.nlm.nih.gov/32972167/ and https://pubmed.ncbi.nlm.nih.gov/26637435/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bartter syndrome can cause polyhydramnios and hypokalemic alkalosis. In that disorder the kidney wastes chloride rather than lowering urine chloride while stool chloride is very high.",
+          "page": 604
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lactase deficiency causes carbohydrate-related osmotic diarrhea after milk feeding. It does not explain antenatal bowel dilation with marked chloride-rich stool and alkalosis.",
+          "page": null,
+          "note": "Genetically confirmed congenital chloride diarrhea and fecal chloride findings: https://pubmed.ncbi.nlm.nih.gov/32972167/ and https://pubmed.ncbi.nlm.nih.gov/26637435/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Loss of gastric acid can produce hypochloremic alkalosis with low urine chloride, but the infant has no projectile vomiting and loses chloride directly in stool.",
+          "page": 366
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Mineralocorticoid resistance favors renal salt wasting with hyperkalemia and metabolic acidosis. The potassium and acid-base findings are opposite.",
+          "page": 611,
+          "note": "Human neonatal cases of mineralocorticoid resistance: https://pubmed.ncbi.nlm.nih.gov/24616761/."
+        }
+      ]
+    },
+    {
+      "id": "q1271",
+      "questionHash": "7e3fd8c726099221695b218aa5c438d0101c4cd7e93fc6aaad086ac9ef8f9cf4",
+      "parts": {
+        "point": "Excess antigen can saturate the capture and detection antibodies of a two-site assay separately, reducing signal. Dilution can restore sandwich formation and reveal a much higher actual concentration.",
+        "right": "A very large mass and unexpectedly mild prolactin elevation prompted dilution. Stalk compression could modestly raise the circulating concentration, but it cannot explain the large change in the dilution-corrected result.",
+        "wrong": {
+          "A": "Renal clearance affects hormone concentrations in the patient. It cannot account for different corrected values from the same blood specimen.",
+          "C": "Stalk compression can produce a true prolactin elevation. It neither suppresses assay signal nor creates a large dilution-dependent discrepancy.",
+          "D": "A nonsecreting tumor with stalk effects might explain a modest true value. The marked rise after dilution instead indicates a measurement artifact.",
+          "E": "Destroying hormone would tend to lower the corrected result. Dilution here reveals circulating hormone that was previously underestimated."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Excess antigen can saturate the capture and detection antibodies of a two-site assay separately, reducing signal. Dilution can restore sandwich formation and reveal a much higher actual concentration.",
+          "page": null,
+          "note": "Pituitary Society consensus, assay interference and serial dilution: https://www.nature.com/articles/s41574-023-00886-5. First Aid 2026 p. 540 describes prolactin-producing pituitary tumors. The assay phenomenon is supported by the Pituitary Society consensus."
+        },
+        {
+          "part": "right",
+          "statement": "A very large mass and unexpectedly mild prolactin elevation prompted dilution. Stalk compression could modestly raise the circulating concentration, but it cannot explain the large change in the dilution-corrected result.",
+          "page": 540,
+          "note": "Pituitary Society consensus, assay interference and serial dilution: https://www.nature.com/articles/s41574-023-00886-5."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Renal clearance affects hormone concentrations in the patient. It cannot account for different corrected values from the same blood specimen.",
+          "page": null,
+          "note": "Pituitary Society consensus, assay interference and serial dilution: https://www.nature.com/articles/s41574-023-00886-5. First Aid 2026 p. 540 describes prolactin-producing pituitary tumors. The assay phenomenon is supported by the Pituitary Society consensus."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Stalk compression can produce a true prolactin elevation. It neither suppresses assay signal nor creates a large dilution-dependent discrepancy.",
+          "page": 540,
+          "note": "Pituitary Society consensus, assay interference and serial dilution: https://www.nature.com/articles/s41574-023-00886-5."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A nonsecreting tumor with stalk effects might explain a modest true value. The marked rise after dilution instead indicates a measurement artifact.",
+          "page": 540,
+          "note": "Pituitary Society consensus, assay interference and serial dilution: https://www.nature.com/articles/s41574-023-00886-5."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Destroying hormone would tend to lower the corrected result. Dilution here reveals circulating hormone that was previously underestimated.",
+          "page": null,
+          "note": "Pituitary Society consensus, assay interference and serial dilution: https://www.nature.com/articles/s41574-023-00886-5. First Aid 2026 p. 540 describes prolactin-producing pituitary tumors. The assay phenomenon is supported by the Pituitary Society consensus."
+        }
+      ]
+    },
+    {
+      "id": "q1272",
+      "questionHash": "5bb0abbf574ad0dcec8b8979f4f7e2a21967a5b4f822c36bca5958f25549d1ae",
+      "parts": {
+        "point": "Serum 25-hydroxyvitamin D reflects vitamin D obtained from skin synthesis and intake. In deficiency, increased PTH can support renal conversion to calcitriol, so a normal active-hormone concentration can coexist with depleted stores.",
+        "right": "The exposure and diet reduce the supply of vitamin D. His elevated PTH and preserved kidney function can maintain calcitriol temporarily. Measuring the circulating storage form addresses his substrate supply more directly.",
+        "wrong": {
+          "A": "Alkaline phosphatase can indicate increased bone turnover, but does not measure the circulating vitamin D substrate available for activation.",
+          "C": "PTH can rise as the body compensates for reduced calcium availability. It is downstream of several causes of disordered mineral metabolism and is already known to be elevated.",
+          "D": "Ionized calcium helps define calcium status, but PTH regulates it and multiple conditions change it. It does not directly measure vitamin D supply.",
+          "E": "Urinary calcium depends on diet, bone turnover and renal handling. It does not directly measure the circulating vitamin D storage form."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Serum 25-hydroxyvitamin D reflects vitamin D obtained from skin synthesis and intake. In deficiency, increased PTH can support renal conversion to calcitriol, so a normal active-hormone concentration can coexist with depleted stores.",
+          "page": 68,
+          "note": "NIH vitamin D professional fact sheet: https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/."
+        },
+        {
+          "part": "right",
+          "statement": "The exposure and diet reduce the supply of vitamin D. His elevated PTH and preserved kidney function can maintain calcitriol temporarily. Measuring the circulating storage form addresses his substrate supply more directly.",
+          "page": 68,
+          "note": "NIH vitamin D professional fact sheet: https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alkaline phosphatase can indicate increased bone turnover, but does not measure the circulating vitamin D substrate available for activation.",
+          "page": 68,
+          "note": "NIH vitamin D professional fact sheet: https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "PTH can rise as the body compensates for reduced calcium availability. It is downstream of several causes of disordered mineral metabolism and is already known to be elevated.",
+          "page": 68,
+          "note": "NIH vitamin D professional fact sheet: https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ionized calcium helps define calcium status, but PTH regulates it and multiple conditions change it. It does not directly measure vitamin D supply.",
+          "page": 68,
+          "note": "NIH vitamin D professional fact sheet: https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Urinary calcium depends on diet, bone turnover and renal handling. It does not directly measure the circulating vitamin D storage form.",
+          "page": 68,
+          "note": "NIH vitamin D professional fact sheet: https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/."
+        }
+      ]
+    },
+    {
+      "id": "q1273",
+      "questionHash": "0fa9a7cff831e18f0a102eafd8d17ea0b09b51270fc8387b1a6f51b88611facc",
+      "parts": {
+        "point": "Metyrapone impairs conversion of 11-deoxycortisol to cortisol. The resulting fall in negative feedback stimulates ACTH if the pituitary-adrenal pathway can respond, driving precursor synthesis upstream of the block.",
+        "right": "The simultaneous ACTH and precursor increases show that the pituitary responded to falling cortisol and the adrenal cortex supplied substrate. Accumulation occurs because onward conversion is inhibited.",
+        "wrong": {
+          "A": "Less ACTH would reduce the drive for adrenal precursor synthesis. The measured ACTH instead rises.",
+          "C": "Faster onward conversion would consume the precursor. Metyrapone inhibits this step.",
+          "D": "Stronger feedback would suppress ACTH. The fall in cortisol has the opposite effect.",
+          "E": "Aldosterone is a mineralocorticoid and does not substitute for ACTH in stimulating glucocorticoid precursor production."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Metyrapone impairs conversion of 11-deoxycortisol to cortisol. The resulting fall in negative feedback stimulates ACTH if the pituitary-adrenal pathway can respond, driving precursor synthesis upstream of the block.",
+          "page": 339,
+          "note": "FDA Metopirone label, biochemical actions and diagnostic interpretation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/012911s039lbl.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The simultaneous ACTH and precursor increases show that the pituitary responded to falling cortisol and the adrenal cortex supplied substrate. Accumulation occurs because onward conversion is inhibited.",
+          "page": 339,
+          "note": "FDA Metopirone label, biochemical actions and diagnostic interpretation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/012911s039lbl.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Less ACTH would reduce the drive for adrenal precursor synthesis. The measured ACTH instead rises.",
+          "page": 339,
+          "note": "FDA Metopirone label, biochemical actions and diagnostic interpretation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/012911s039lbl.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Faster onward conversion would consume the precursor. Metyrapone inhibits this step.",
+          "page": 339,
+          "note": "FDA Metopirone label, biochemical actions and diagnostic interpretation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/012911s039lbl.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Stronger feedback would suppress ACTH. The fall in cortisol has the opposite effect.",
+          "page": 339,
+          "note": "FDA Metopirone label, biochemical actions and diagnostic interpretation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/012911s039lbl.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Aldosterone is a mineralocorticoid and does not substitute for ACTH in stimulating glucocorticoid precursor production.",
+          "page": 339
+        }
+      ]
+    },
+    {
+      "id": "q1274",
+      "questionHash": "172e2fa228ab20c0abef37ff7828d95fba75200c28a4110d131306cc53a48754",
+      "parts": {
+        "point": "Both destructive thyroiditis and an external source can suppress radioiodine uptake. Release of follicular contents generally raises thyroglobulin, whereas ingestion of thyroid hormone can suppress gland activity and produce low thyroglobulin.",
+        "right": "Near-zero uptake indicates little new synthesis in the thyroid. Undetectable thyroglobulin without interfering antibody favors absorbed hormone rather than release from damaged follicles. The new supplement provides a possible external source.",
+        "wrong": {
+          "A": "A functioning adenoma usually concentrates iodine focally despite suppressed TSH. The gland here has near-zero uptake.",
+          "B": "Destruction releases thyroglobulin with stored hormone. Its undetectable concentration is the clue against this mechanism.",
+          "D": "Graves stimulation usually produces increased diffuse uptake, unlike the near-absent uptake here.",
+          "E": "A TSH-secreting tumor would leave TSH inappropriately detectable or elevated. The measured TSH is suppressed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Both destructive thyroiditis and an external source can suppress radioiodine uptake. Release of follicular contents generally raises thyroglobulin, whereas ingestion of thyroid hormone can suppress gland activity and produce low thyroglobulin.",
+          "page": 346,
+          "note": "ATA guideline on source of excess thyroid hormones, radioactive iodine uptake and serum thyroglobulin: https://doi.org/10.1089/thy.2016.0229."
+        },
+        {
+          "part": "right",
+          "statement": "Near-zero uptake indicates little new synthesis in the thyroid. Undetectable thyroglobulin without interfering antibody favors absorbed hormone rather than release from damaged follicles. The new supplement provides a possible external source.",
+          "page": 346,
+          "note": "ATA guideline on source of excess thyroid hormones, radioactive iodine uptake and serum thyroglobulin: https://doi.org/10.1089/thy.2016.0229."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A functioning adenoma usually concentrates iodine focally despite suppressed TSH. The gland here has near-zero uptake.",
+          "page": 346,
+          "note": "ATA guideline on source of excess thyroid hormones, radioactive iodine uptake and serum thyroglobulin: https://doi.org/10.1089/thy.2016.0229."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Destruction releases thyroglobulin with stored hormone. Its undetectable concentration is the clue against this mechanism.",
+          "page": 346,
+          "note": "ATA guideline on source of excess thyroid hormones, radioactive iodine uptake and serum thyroglobulin: https://doi.org/10.1089/thy.2016.0229."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Graves stimulation usually produces increased diffuse uptake, unlike the near-absent uptake here.",
+          "page": 346,
+          "note": "ATA guideline on source of excess thyroid hormones, radioactive iodine uptake and serum thyroglobulin: https://doi.org/10.1089/thy.2016.0229."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A TSH-secreting tumor would leave TSH inappropriately detectable or elevated. The measured TSH is suppressed.",
+          "page": 346,
+          "note": "ATA guideline on source of excess thyroid hormones, radioactive iodine uptake and serum thyroglobulin: https://doi.org/10.1089/thy.2016.0229."
+        }
+      ]
+    },
+    {
+      "id": "q1275",
+      "questionHash": "125c8a0e5c433b738e78d8d5fc65132a737f3bbb049d1e1bed70ff11bfac3834",
+      "parts": {
+        "point": "Pregnancy stimulates expansion of the prolactin-producing lactotroph population. This physiologic change contributes to diffuse enlargement of the anterior pituitary and regresses after pregnancy.",
+        "right": "Diffuse, reversible enlargement without mass effect fits a normal gestational adaptation. The expanded secretory population prepares for milk production.",
+        "wrong": {
+          "A": "Corticotrophs produce ACTH. They are not the population shown to expand most characteristically in the normal pregnant pituitary.",
+          "B": "Gonadotrophs produce LH and FSH. Their expansion is not the principal explanation for pregnancy-related gland enlargement.",
+          "D": "Somatotrophs produce growth hormone. The characteristic pregnancy-cell expansion is identified by prolactin production.",
+          "E": "Thyrotrophs secrete thyroid-stimulating hormone. In the normal pregnant pituitary, the characteristic increase in cell numbers involves the prolactin-producing lactotrophs."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pregnancy stimulates expansion of the prolactin-producing lactotroph population. This physiologic change contributes to diffuse enlargement of the anterior pituitary and regresses after pregnancy.",
+          "page": 540,
+          "note": "Histologic study of 69 human pituitaries associated with pregnancy: https://pubmed.ncbi.nlm.nih.gov/2159093/."
+        },
+        {
+          "part": "right",
+          "statement": "Diffuse, reversible enlargement without mass effect fits a normal gestational adaptation. The expanded secretory population prepares for milk production.",
+          "page": 540,
+          "note": "Histologic study of 69 human pituitaries associated with pregnancy: https://pubmed.ncbi.nlm.nih.gov/2159093/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Corticotrophs produce ACTH. They are not the population shown to expand most characteristically in the normal pregnant pituitary.",
+          "page": 540,
+          "note": "Histologic study of 69 human pituitaries associated with pregnancy: https://pubmed.ncbi.nlm.nih.gov/2159093/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Gonadotrophs produce LH and FSH. Their expansion is not the principal explanation for pregnancy-related gland enlargement.",
+          "page": 540,
+          "note": "Histologic study of 69 human pituitaries associated with pregnancy: https://pubmed.ncbi.nlm.nih.gov/2159093/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Somatotrophs produce growth hormone. The characteristic pregnancy-cell expansion is identified by prolactin production.",
+          "page": 540,
+          "note": "Histologic study of 69 human pituitaries associated with pregnancy: https://pubmed.ncbi.nlm.nih.gov/2159093/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Thyrotrophs secrete thyroid-stimulating hormone. In the normal pregnant pituitary, the characteristic increase in cell numbers involves the prolactin-producing lactotrophs.",
+          "page": 540,
+          "note": "Histologic study of 69 human pituitaries associated with pregnancy: https://pubmed.ncbi.nlm.nih.gov/2159093/."
+        }
+      ]
+    },
+    {
+      "id": "q1276",
+      "questionHash": "e4591961435efb8890bdfaa6206b73d77783363c575e9f789f6fda759690341f",
+      "parts": {
+        "point": "The thermic effect of food is the rise in energy expenditure associated with processing ingested nutrients. Protein generally has a larger thermic effect per unit of ingested energy than fat.",
+        "right": "The isocaloric substitution changes the nutrient that must be handled after eating. The higher expenditure above a similar fasting baseline, without greater activity, is consistent with the greater energetic cost of processing dietary protein.",
+        "wrong": {
+          "A": "Intestinal cells reassemble absorbed fatty acids into triglycerides after a meal. The protein-rich meal supplied less fat for this process, although energy expenditure rose.",
+          "C": "Measured fasting expenditure was nearly identical, and the analysis subtracts the fasting baseline on each day.",
+          "D": "Activity was monitored during rest and did not differ between periods. The observed increase follows meal composition.",
+          "E": "Glycogen synthesis uses energy after carbohydrate intake. Both meals provided the same carbohydrate load, while protein replaced fat in only one."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The thermic effect of food is the rise in energy expenditure associated with processing ingested nutrients. Protein generally has a larger thermic effect per unit of ingested energy than fat.",
+          "page": null,
+          "note": "Human crossover feeding experiments measuring postprandial energy expenditure after different macronutrients: https://pubmed.ncbi.nlm.nih.gov/6476790/ and https://pubmed.ncbi.nlm.nih.gov/21228266/."
+        },
+        {
+          "part": "right",
+          "statement": "The isocaloric substitution changes the nutrient that must be handled after eating. The higher expenditure above a similar fasting baseline, without greater activity, is consistent with the greater energetic cost of processing dietary protein.",
+          "page": null,
+          "note": "Human crossover feeding experiments measuring postprandial energy expenditure after different macronutrients: https://pubmed.ncbi.nlm.nih.gov/6476790/ and https://pubmed.ncbi.nlm.nih.gov/21228266/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Intestinal cells reassemble absorbed fatty acids into triglycerides after a meal. The protein-rich meal supplied less fat for this process, although energy expenditure rose.",
+          "page": 90,
+          "note": "Human enterocyte lipid handling: https://pmc.ncbi.nlm.nih.gov/articles/PMC1773679/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Measured fasting expenditure was nearly identical, and the analysis subtracts the fasting baseline on each day.",
+          "page": null,
+          "note": "Human crossover feeding experiments measuring postprandial energy expenditure after different macronutrients: https://pubmed.ncbi.nlm.nih.gov/6476790/ and https://pubmed.ncbi.nlm.nih.gov/21228266/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Activity was monitored during rest and did not differ between periods. The observed increase follows meal composition.",
+          "page": null,
+          "note": "Human crossover feeding experiments measuring postprandial energy expenditure after different macronutrients: https://pubmed.ncbi.nlm.nih.gov/6476790/ and https://pubmed.ncbi.nlm.nih.gov/21228266/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Glycogen synthesis uses energy after carbohydrate intake. Both meals provided the same carbohydrate load, while protein replaced fat in only one.",
+          "page": 84
+        }
+      ]
+    },
+    {
+      "id": "q1277",
+      "questionHash": "c9f93b3165d7ee3dfa7fd251e0b2a89d2a4a7e73aa25fa2aeb11be9ecbf047c4",
+      "parts": {
+        "point": "Toxocara larvae can migrate through human tissues and cause fever, pulmonary symptoms, hepatomegaly, and eosinophilia. They do not mature into egg-producing intestinal adults in humans, so stool examination can remain negative.",
+        "right": "Soil ingestion around puppies, persistent eosinophilia, and small focal liver lesions support visceral toxocariasis. The prominent hepatic and pulmonary findings reflect tissue disease, explaining why repeated negative stool testing does not exclude the diagnosis.",
+        "wrong": {
+          "A": "Pinworm predominantly produces perianal itching. It does not explain this degree of hepatic involvement and eosinophilia.",
+          "B": "Giardia can cause diarrhea and malabsorption, but it is a noninvasive intestinal protozoan and does not explain eosinophilic visceral lesions.",
+          "C": "Echinococcus exposure can involve dogs, but hydatid disease characteristically forms cysts. Several small, poorly defined foci in a child with wheeze and marked eosinophilia favor visceral toxocariasis over a hydatid cyst.",
+          "D": "Heavy whipworm infection causes colitis and may lead to rectal prolapse. Eggs can be detected in stool and the tissue pattern here is different."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Toxocara larvae can migrate through human tissues and cause fever, pulmonary symptoms, hepatomegaly, and eosinophilia. They do not mature into egg-producing intestinal adults in humans, so stool examination can remain negative.",
+          "page": 156,
+          "note": "CDC morphology, host relationships and clinical presentation: https://www.cdc.gov/dpdx/toxocariasis/index.html and https://www.cdc.gov/toxocariasis/hcp/clinical-overview/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "Soil ingestion around puppies, persistent eosinophilia, and small focal liver lesions support visceral toxocariasis. The prominent hepatic and pulmonary findings reflect tissue disease, explaining why repeated negative stool testing does not exclude the diagnosis.",
+          "page": 156,
+          "note": "CDC morphology, host relationships and clinical presentation: https://www.cdc.gov/dpdx/toxocariasis/index.html and https://www.cdc.gov/toxocariasis/hcp/clinical-overview/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Pinworm predominantly produces perianal itching. It does not explain this degree of hepatic involvement and eosinophilia.",
+          "page": 156
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Giardia can cause diarrhea and malabsorption, but it is a noninvasive intestinal protozoan and does not explain eosinophilic visceral lesions.",
+          "page": 152
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Echinococcus exposure can involve dogs, but hydatid disease characteristically forms cysts. Several small, poorly defined foci in a child with wheeze and marked eosinophilia favor visceral toxocariasis over a hydatid cyst.",
+          "page": 157
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Heavy whipworm infection causes colitis and may lead to rectal prolapse. Eggs can be detected in stool and the tissue pattern here is different.",
+          "page": 156
+        }
+      ]
+    },
+    {
+      "id": "q1278",
+      "questionHash": "9341c8b0369841dbf28a1b5036bca51904b98140c064886d4de214aab07e1f96",
+      "parts": {
+        "point": "Phenytoin is substantially bound to plasma albumin. When binding capacity falls, a greater fraction can be unbound, making the total concentration less informative about active exposure.",
+        "right": "The free fraction rises from about 9% to 18%, while the measured free concentration is unchanged. The smaller total concentration therefore reflects less bound drug, without evidence from these troughs of lower active concentration.",
+        "wrong": {
+          "A": "The total concentration nearly halved, but the measured free concentration, which tracks pharmacologically available drug, did not.",
+          "B": "With less albumin and a smaller total concentration at the same free concentration, the fraction bound decreases.",
+          "D": "A lower albumin increases the free fraction, but the measurement shows no increase in the actual free concentration.",
+          "E": "The two measurements can coexist if protein binding changes. Their difference does not by itself indicate an assay problem."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Phenytoin is substantially bound to plasma albumin. When binding capacity falls, a greater fraction can be unbound, making the total concentration less informative about active exposure.",
+          "page": 229,
+          "note": "FDA Dilantin prescribing information: https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/084349s087lbl.pdf. First Aid 2026 p. 229 covers protein binding and distribution. The product labeling addresses interpretation of unbound phenytoin in hypoalbuminemia."
+        },
+        {
+          "part": "right",
+          "statement": "The free fraction rises from about 9% to 18%, while the measured free concentration is unchanged. The smaller total concentration therefore reflects less bound drug, without evidence from these troughs of lower active concentration.",
+          "page": 229,
+          "note": "FDA Dilantin prescribing information: https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/084349s087lbl.pdf. First Aid 2026 p. 229 covers protein binding and distribution. The product labeling addresses interpretation of unbound phenytoin in hypoalbuminemia."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The total concentration nearly halved, but the measured free concentration, which tracks pharmacologically available drug, did not.",
+          "page": 229,
+          "note": "FDA Dilantin prescribing information: https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/084349s087lbl.pdf. First Aid 2026 p. 229 covers protein binding and distribution. The product labeling addresses interpretation of unbound phenytoin in hypoalbuminemia."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "With less albumin and a smaller total concentration at the same free concentration, the fraction bound decreases.",
+          "page": 229,
+          "note": "FDA Dilantin prescribing information: https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/084349s087lbl.pdf. First Aid 2026 p. 229 covers protein binding and distribution. The product labeling addresses interpretation of unbound phenytoin in hypoalbuminemia."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A lower albumin increases the free fraction, but the measurement shows no increase in the actual free concentration.",
+          "page": 229,
+          "note": "FDA Dilantin prescribing information: https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/084349s087lbl.pdf. First Aid 2026 p. 229 covers protein binding and distribution. The product labeling addresses interpretation of unbound phenytoin in hypoalbuminemia."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The two measurements can coexist if protein binding changes. Their difference does not by itself indicate an assay problem.",
+          "page": 229,
+          "note": "FDA Dilantin prescribing information: https://www.accessdata.fda.gov/drugsatfda_docs/label/2021/084349s087lbl.pdf. First Aid 2026 p. 229 covers protein binding and distribution. The product labeling addresses interpretation of unbound phenytoin in hypoalbuminemia."
+        }
+      ]
+    },
+    {
+      "id": "q1279",
+      "questionHash": "5073a6d651c60f9afa2bc2a23811d8dfe200e120c95d5cd92d766d88305c455c",
+      "parts": {
+        "point": "A dominant-negative protein can reduce the function of normal protein produced by the other allele. In a multimer, the variant can impair a complex that also contains normal subunits.",
+        "right": "One normal copy alone gives 51% activity, but the same amount of normal subunit alongside the variant gives only 13%. Loss of one copy’s own activity is insufficient to explain that further reduction.",
+        "wrong": {
+          "B": "A silent loss of variant activity would leave the normal-plus-variant condition close to normal plus empty, not markedly below it.",
+          "C": "Overproduction would not explain the decrease relative to the normal-plus-empty control. Normal subunit abundance is also matched.",
+          "D": "Increased catalytic efficiency should raise activity at the same normal protein abundance. The observed direction is downward.",
+          "E": "Normal transcription and normal subunit abundance are comparable in the two conditions, so loss of normal expression cannot explain the result."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A dominant-negative protein can reduce the function of normal protein produced by the other allele. In a multimer, the variant can impair a complex that also contains normal subunits.",
+          "page": 55,
+          "note": "Case-specific comparison of the four original activity measurements."
+        },
+        {
+          "part": "right",
+          "statement": "One normal copy alone gives 51% activity, but the same amount of normal subunit alongside the variant gives only 13%. Loss of one copy’s own activity is insufficient to explain that further reduction.",
+          "page": 55,
+          "note": "Case-specific comparison of the four original activity measurements."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A silent loss of variant activity would leave the normal-plus-variant condition close to normal plus empty, not markedly below it.",
+          "page": 55,
+          "note": "Case-specific comparison of the four original activity measurements."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Overproduction would not explain the decrease relative to the normal-plus-empty control. Normal subunit abundance is also matched.",
+          "page": 55,
+          "note": "Case-specific comparison of the four original activity measurements."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Increased catalytic efficiency should raise activity at the same normal protein abundance. The observed direction is downward.",
+          "page": 55,
+          "note": "Case-specific comparison of the four original activity measurements."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Normal transcription and normal subunit abundance are comparable in the two conditions, so loss of normal expression cannot explain the result.",
+          "page": 55,
+          "note": "Case-specific comparison of the four original activity measurements."
+        }
+      ]
+    },
+    {
+      "id": "q1280",
+      "questionHash": "8325ae11f3c142cbd2832c7365e1db2c41b375b7a691938cbe60baeafc414252",
+      "parts": {
+        "point": "The attributable fraction among exposed persons divides the excess risk associated with exposure by the total risk in the exposed group. It describes the share of exposed cases attributable to that exposure under a causal interpretation.",
+        "right": "The excess five-year risk is 12% − 3% = 9 percentage points. Dividing 9 by 12 yields 0.75, or 75% of the outcomes among exposed workers.",
+        "wrong": {
+          "A": "This is the background risk in unexposed workers, not the fraction of outcomes in exposed workers attributable to exposure.",
+          "B": "Nine percentage points is the absolute excess risk. To obtain the requested fraction, divide that excess by the 12% risk among exposed workers.",
+          "C": "This is the overall five-year risk among exposed workers, rather than the fraction of their cases attributable to exposure.",
+          "D": "The unexposed risk divided by exposed risk is 3/12. This represents the background share rather than the attributable share.",
+          "F": "This is the excess relative to the background risk, 9/3. The requested denominator is the risk among exposed workers."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The attributable fraction among exposed persons divides the excess risk associated with exposure by the total risk in the exposed group. It describes the share of exposed cases attributable to that exposure under a causal interpretation.",
+          "page": 258
+        },
+        {
+          "part": "right",
+          "statement": "The excess five-year risk is 12% − 3% = 9 percentage points. Dividing 9 by 12 yields 0.75, or 75% of the outcomes among exposed workers.",
+          "page": 258
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is the background risk in unexposed workers, not the fraction of outcomes in exposed workers attributable to exposure.",
+          "page": 258
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Nine percentage points is the absolute excess risk. To obtain the requested fraction, divide that excess by the 12% risk among exposed workers.",
+          "page": 258
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This is the overall five-year risk among exposed workers, rather than the fraction of their cases attributable to exposure.",
+          "page": 258
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The unexposed risk divided by exposed risk is 3/12. This represents the background share rather than the attributable share.",
+          "page": 258
+        },
+        {
+          "part": "wrong.F",
+          "statement": "This is the excess relative to the background risk, 9/3. The requested denominator is the risk among exposed workers.",
+          "page": 258
+        }
+      ]
+    },
+    {
+      "id": "q1281",
+      "questionHash": "8938203aea00f52cada24e869133ab58edc2825f1f985b9cf80fc5a09ead714a",
+      "parts": {
+        "point": "In risk-set sampling, eligibility for a control is assessed when each case occurs. A participant still at risk can represent the source population at one event time and later contribute an incident case.",
+        "right": "She had no stroke at the 2028 sampling date, so her control contribution was appropriate. Her 2030 event is a new incident case and does not retrospectively invalidate her earlier eligibility.",
+        "wrong": {
+          "A": "She did not have the outcome in 2028, so counting an event then would introduce a false event time.",
+          "B": "Control sampling does not remove her from the cohort or prevent a subsequent first event.",
+          "C": "This uses future information when constructing an earlier risk set. Eligible participants need only be event-free at that time."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In risk-set sampling, eligibility for a control is assessed when each case occurs. A participant still at risk can represent the source population at one event time and later contribute an incident case.",
+          "page": null,
+          "note": "Incidence-density sampling requirements and examples: https://pmc.ncbi.nlm.nih.gov/articles/PMC11009715/. First Aid 2026 p. 256 introduces cohort and case-control designs. The specialized risk-set selection rule is supported by the cited methods paper and the incidence-density sampling study https://pubmed.ncbi.nlm.nih.gov/15550597/."
+        },
+        {
+          "part": "right",
+          "statement": "She had no stroke at the 2028 sampling date, so her control contribution was appropriate. Her 2030 event is a new incident case and does not retrospectively invalidate her earlier eligibility.",
+          "page": null,
+          "note": "Incidence-density sampling requirements and examples: https://pmc.ncbi.nlm.nih.gov/articles/PMC11009715/. First Aid 2026 p. 256 introduces cohort and case-control designs. The specialized risk-set selection rule is supported by the cited methods paper and the incidence-density sampling study https://pubmed.ncbi.nlm.nih.gov/15550597/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "She did not have the outcome in 2028, so counting an event then would introduce a false event time.",
+          "page": null,
+          "note": "Incidence-density sampling requirements and examples: https://pmc.ncbi.nlm.nih.gov/articles/PMC11009715/. First Aid 2026 p. 256 introduces cohort and case-control designs. The specialized risk-set selection rule is supported by the cited methods paper and the incidence-density sampling study https://pubmed.ncbi.nlm.nih.gov/15550597/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Control sampling does not remove her from the cohort or prevent a subsequent first event.",
+          "page": null,
+          "note": "Incidence-density sampling requirements and examples: https://pmc.ncbi.nlm.nih.gov/articles/PMC11009715/. First Aid 2026 p. 256 introduces cohort and case-control designs. The specialized risk-set selection rule is supported by the cited methods paper and the incidence-density sampling study https://pubmed.ncbi.nlm.nih.gov/15550597/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This uses future information when constructing an earlier risk set. Eligible participants need only be event-free at that time.",
+          "page": null,
+          "note": "Incidence-density sampling requirements and examples: https://pmc.ncbi.nlm.nih.gov/articles/PMC11009715/. First Aid 2026 p. 256 introduces cohort and case-control designs. The specialized risk-set selection rule is supported by the cited methods paper and the incidence-density sampling study https://pubmed.ncbi.nlm.nih.gov/15550597/."
+        }
+      ]
+    },
+    {
+      "id": "q1282",
+      "questionHash": "848eafb1531f8ceb2ec7ef917f3c5bacf4f2504b39d35754364eb23796dc438c",
+      "parts": {
+        "point": "Food insecurity can make a theoretically appropriate nutrition plan impractical. A patient-centered response acknowledges the disclosure, establishes immediate access to food, and offers resources or an adapted plan with permission.",
+        "right": "She already understands the nutrition information. The barrier is inconsistent access. Exploring what food is available and whether she wants assistance respects her goals and can make the treatment plan achievable.",
+        "wrong": {
+          "A": "A diary might later be helpful, but it treats the problem as inadequate tracking and does not address her immediate access to food.",
+          "B": "This assumes the problem is who shops and disregards her stated preference to manage the family’s meals.",
+          "C": "She has already demonstrated understanding. Additional education alone cannot resolve an uncertain food supply this week."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Food insecurity can make a theoretically appropriate nutrition plan impractical. A patient-centered response acknowledges the disclosure, establishes immediate access to food, and offers resources or an adapted plan with permission.",
+          "page": 272,
+          "note": "ADA Standards of Care: assessment of social determinants and referral to community resources: https://doi.org/10.2337/dc25-S001."
+        },
+        {
+          "part": "right",
+          "statement": "She already understands the nutrition information. The barrier is inconsistent access. Exploring what food is available and whether she wants assistance respects her goals and can make the treatment plan achievable.",
+          "page": 272,
+          "note": "ADA Standards of Care: assessment of social determinants and referral to community resources: https://doi.org/10.2337/dc25-S001."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A diary might later be helpful, but it treats the problem as inadequate tracking and does not address her immediate access to food.",
+          "page": 272,
+          "note": "ADA Standards of Care: assessment of social determinants and referral to community resources: https://doi.org/10.2337/dc25-S001."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This assumes the problem is who shops and disregards her stated preference to manage the family’s meals.",
+          "page": 272,
+          "note": "ADA Standards of Care: assessment of social determinants and referral to community resources: https://doi.org/10.2337/dc25-S001."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "She has already demonstrated understanding. Additional education alone cannot resolve an uncertain food supply this week.",
+          "page": 272,
+          "note": "ADA Standards of Care: assessment of social determinants and referral to community resources: https://doi.org/10.2337/dc25-S001."
+        }
+      ]
+    },
+    {
+      "id": "q1283",
+      "questionHash": "7ecf611d47776db83c4e8980e1c5fec8903ec72b94c0dffe4272338e6ba01379",
+      "parts": {
+        "point": "Concerns about addiction deserve a direct, individualized discussion. Exploring the patient’s experience and goals supports an acute pain plan that considers nonopioid options, potential benefits and harms, and follow-up.",
+        "right": "His concern is based on a family experience, and his functional goals are clear. Asking what worries him most and comparing reasonable options allows care to address pain without dismissing his concern or assigning a diagnosis.",
+        "wrong": {
+          "A": "Family history warrants discussion, but a categorical exclusion prevents individualized comparison of the available options.",
+          "B": "Appropriate prescribing does not reduce the risk to zero. Blanket reassurance also overlooks the goals and experience he raised.",
+          "D": "Postponing discussion until after use leaves the concern unresolved and pressures him to start before making an informed choice."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Concerns about addiction deserve a direct, individualized discussion. Exploring the patient’s experience and goals supports an acute pain plan that considers nonopioid options, potential benefits and harms, and follow-up.",
+          "page": 272,
+          "note": "CDC patient-centered communication about acute pain, benefits, risks, and alternatives: https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm."
+        },
+        {
+          "part": "right",
+          "statement": "His concern is based on a family experience, and his functional goals are clear. Asking what worries him most and comparing reasonable options allows care to address pain without dismissing his concern or assigning a diagnosis.",
+          "page": 272,
+          "note": "CDC patient-centered communication about acute pain, benefits, risks, and alternatives: https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Family history warrants discussion, but a categorical exclusion prevents individualized comparison of the available options.",
+          "page": 272,
+          "note": "CDC patient-centered communication about acute pain, benefits, risks, and alternatives: https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Appropriate prescribing does not reduce the risk to zero. Blanket reassurance also overlooks the goals and experience he raised.",
+          "page": 272,
+          "note": "CDC patient-centered communication about acute pain, benefits, risks, and alternatives: https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Postponing discussion until after use leaves the concern unresolved and pressures him to start before making an informed choice.",
+          "page": 272,
+          "note": "CDC patient-centered communication about acute pain, benefits, risks, and alternatives: https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm."
+        }
+      ]
+    },
+    {
+      "id": "q1284",
+      "questionHash": "ca16b657c328739acd7bc1e779b6b315f3889ca08ef4d929e9e3d5d3ba67645c",
+      "parts": {
+        "point": "Patients in custody retain an interest in confidential medical care. When safety allows, clinicians can ask officers to remain out of earshot during the history and explain relevant limits on confidentiality.",
+        "right": "The officer can preserve visual supervision from the doorway, providing a feasible way to hear the patient’s medical concern privately. The physician should use it without guaranteeing absolute secrecy.",
+        "wrong": {
+          "A": "Custody does not make the officer the decision maker for a capable patient or require routine disclosure of the full history.",
+          "B": "An absolute promise is inaccurate. Clinical care, documentation, and legal exceptions may require some communication.",
+          "D": "Delaying care is unnecessary because the team can obtain a more private history while maintaining safety."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Patients in custody retain an interest in confidential medical care. When safety allows, clinicians can ask officers to remain out of earshot during the history and explain relevant limits on confidentiality.",
+          "page": 270,
+          "note": "American College of Emergency Physicians guidance for patients in custody: https://doi.org/10.1002/emp2.13143. ACEP custody guidance, open full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10960077/."
+        },
+        {
+          "part": "right",
+          "statement": "The officer can preserve visual supervision from the doorway, providing a feasible way to hear the patient’s medical concern privately. The physician should use it without guaranteeing absolute secrecy.",
+          "page": 270,
+          "note": "American College of Emergency Physicians guidance for patients in custody: https://doi.org/10.1002/emp2.13143. ACEP custody guidance, open full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10960077/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Custody does not make the officer the decision maker for a capable patient or require routine disclosure of the full history.",
+          "page": 270,
+          "note": "American College of Emergency Physicians guidance for patients in custody: https://doi.org/10.1002/emp2.13143. ACEP custody guidance, open full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10960077/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An absolute promise is inaccurate. Clinical care, documentation, and legal exceptions may require some communication.",
+          "page": 270,
+          "note": "American College of Emergency Physicians guidance for patients in custody: https://doi.org/10.1002/emp2.13143. ACEP custody guidance, open full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10960077/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Delaying care is unnecessary because the team can obtain a more private history while maintaining safety.",
+          "page": 270,
+          "note": "American College of Emergency Physicians guidance for patients in custody: https://doi.org/10.1002/emp2.13143. ACEP custody guidance, open full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC10960077/."
+        }
+      ]
+    }
+  ]
 }

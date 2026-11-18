@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="274" viewBox="0 0 440 274" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="440" height="274" fill="#fff"/>
+<text x="241" y="20" text-anchor="middle" font-size="15" font-weight="bold">Horizontal eye position</text>
+<text x="74" y="72" text-anchor="end" font-size="12">Target</text>
+<text x="124" y="53" text-anchor="middle" font-size="10">R</text>
+<text x="124" y="89" text-anchor="middle" font-size="10">L</text>
+<line x1="139" y1="68" x2="414.2" y2="68" stroke="#aaa" stroke-width="0.7" stroke-dasharray="2 3"/>
+<path d="M139 68L182 68L184.2 50L250.8 50L253 68L289.5 68L291.7 86L360.5 86L362.6 68L405.6 68" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="74" y="139" text-anchor="end" font-size="12">Left eye</text>
+<text x="124" y="120" text-anchor="middle" font-size="10">R</text>
+<text x="124" y="156" text-anchor="middle" font-size="10">L</text>
+<line x1="139" y1="135" x2="414.2" y2="135" stroke="#aaa" stroke-width="0.7" stroke-dasharray="2 3"/>
+<path d="M139 135L187.6 135L189.7 117L256.4 117L258.5 135L295.1 135L297.2 135L366 135L368.2 135L411.2 135" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="74" y="206" text-anchor="end" font-size="12">Right eye</text>
+<text x="124" y="187" text-anchor="middle" font-size="10">R</text>
+<text x="124" y="223" text-anchor="middle" font-size="10">L</text>
+<line x1="139" y1="202" x2="414.2" y2="202" stroke="#aaa" stroke-width="0.7" stroke-dasharray="2 3"/>
+<path d="M139 202L187.6 202L189.7 184L256.4 184L258.5 202L295.1 202L297.2 202L366 202L368.2 202L411.2 202" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<line x1="139" y1="237" x2="414.2" y2="237" stroke="#000" stroke-width="1.5"/>
+<text x="274" y="258" text-anchor="middle" font-size="12">Time →</text>
+</svg>
