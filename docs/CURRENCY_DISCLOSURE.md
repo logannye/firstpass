@@ -284,8 +284,9 @@ live purchase has been run with it.
 
 ## Renewing plans (v1)
 
-Prepared November 17, 2026. **Not on sale**: this is the wording a new buyer
-would see once the server's renewing switch is on (`BILLING_RENEWING`; see
+Prepared November 17, 2026. **Live since November 18, 2026, 00:10 UTC**
+(November 17 in Pacific time): this is the wording a new buyer sees while the
+server's renewing switch is on (`BILLING_RENEWING`; see
 [BILLING.md](BILLING.md#renewing-plans)). **It has not had a legal review**, and
 no purchase has been run with it, in a sandbox or live. The owner asked for the
 prices and for renewal on by default on November 17, and decided the same day

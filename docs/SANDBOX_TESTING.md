@@ -411,9 +411,11 @@ built on November 17, 2026 in a separate worktree. The session that built them
 could reach the live Stripe account read-only and no sandbox, and the worktree
 has no `.env.local`, so no test-mode purchase was made. What was run instead is
 listed in
-[BILLING.md](BILLING.md#what-is-not-verified-renewing-plans). This section is
-the rehearsal to run before the switch is turned on for buyers. None of it has
-been tried, so treat each step as a plan and not as a record.
+[BILLING.md](BILLING.md#what-is-not-verified-renewing-plans). This section was
+written as the rehearsal to run before the switch was turned on for buyers. The
+owner chose on November 17, 2026 to turn the switch on without it, so the plans
+are on sale and this is still not run. None of it has been tried, so treat each
+step as a plan and not as a record.
 
 Everything below is test mode, on localhost, against the disposable local
 database, with Stripe's published test cards only. Nothing here touches the
