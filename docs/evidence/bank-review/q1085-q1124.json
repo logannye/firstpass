@@ -1,0 +1,259 @@
+{
+  "range": [
+    1085,
+    1124
+  ],
+  "reviewedRevision": "26814551ed0b91dc938d46e28173f6dcb213f1a0",
+  "reviewedAt": "2026-11-18T10:41:36Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "8b6324b623ea8ff2be7dd7f1d63ed75d98d0af44b3d2ace6b3b207a5e4a1b92d",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 169,
+    "caseOrSupplementalSource": 70
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 47,
+    "quartiles": [
+      80,
+      89,
+      108
+    ],
+    "maximum": 149,
+    "optionMedian": 3,
+    "choices": {
+      "5": 29,
+      "4": 6,
+      "6": 5
+    },
+    "figures": 7,
+    "tables": 5,
+    "labs": 4,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q1085",
+      "selected": "B",
+      "reason": "Delayed clamping transfers additional fetal erythrocytes from the placenta to the newborn, increasing total body iron."
+    },
+    {
+      "id": "q1086",
+      "selected": "C",
+      "reason": "Persistent fever, splenomegaly, cytopenias, hypertriglyceridemia, hypofibrinogenemia, extreme hyperferritinemia and marrow hemophagocytosis form the characteristic constellation of HLH."
+    },
+    {
+      "id": "q1087",
+      "selected": "D",
+      "reason": "The electrophoretic gamma region is broadly elevated without a discrete spike. Polyclonal B-cell activation in Sjögren syndrome produces a distribution of immunoglobulins containing both κ and λ light chains."
+    },
+    {
+      "id": "q1088",
+      "selected": "A",
+      "reason": "Long heparin chains can bridge thrombin and antithrombin. The pentasaccharide activates antithrombin sufficiently for factor Xa inhibition but cannot form the thrombin bridge."
+    },
+    {
+      "id": "q1089",
+      "selected": "D",
+      "reason": "Parvovirus B19 exposure can cause adult arthralgia and fetal erythroid precursor suppression. Severe anemia with reticulocytopenia causes high-output failure and nonimmune hydrops."
+    },
+    {
+      "id": "q1090",
+      "selected": "A",
+      "reason": "A ketogenic diet raises circulating ketone bodies. Acetoacetate crosses the blood-brain barrier by monocarboxylate transport and supplies acetyl-CoA for energy independently of defective GLUT1 transport."
+    },
+    {
+      "id": "q1091",
+      "selected": "C",
+      "reason": "The figure shows continued firing throughout a steady indentation. Slow adaptation, a small sharply localized receptive field and edge sensitivity identify a Merkel cell–neurite complex."
+    },
+    {
+      "id": "q1092",
+      "selected": "B",
+      "reason": "The left medial lemniscus in the medulla carries position and vibration information from the right body after crossing. Its involvement adds right-sided loss of position sense."
+    },
+    {
+      "id": "q1093",
+      "selected": "A",
+      "reason": "Appearance-related preoccupation with a slight feature, repetitive checking and concealment, and impairment in school and social settings meet the clinical pattern of body dysmorphic disorder."
+    },
+    {
+      "id": "q1094",
+      "selected": "A",
+      "reason": "Stopping exposure to tobacco smoke removes induction of CYP1A2, reducing clozapine metabolism. Nicotine replacement does not maintain the induction caused by combustion products."
+    },
+    {
+      "id": "q1095",
+      "selected": "F",
+      "reason": "Replacing carbohydrate with fat reduces available glucose and the insulin response during early recovery, slowing muscle glycogen repletion. Glycogen synthase uses UDP-glucose for chain elongation."
+    },
+    {
+      "id": "q1096",
+      "selected": "B",
+      "reason": "An itchy serpiginous track advancing about a centimeter per day from a papule on the sole after beach exposure is characteristic of cutaneous larva migrans."
+    },
+    {
+      "id": "q1097",
+      "selected": "D",
+      "reason": "Weak interossei and adductor pollicis with spared ulnar forearm strength and digital sensation localize the lesion to the deep motor branch of the ulnar nerve at the wrist."
+    },
+    {
+      "id": "q1098",
+      "selected": "B",
+      "reason": "Progressive restriction of both active and passive shoulder motion, particularly external rotation, with preserved joint space and retained strength is consistent with adhesive capsulitis."
+    },
+    {
+      "id": "q1099",
+      "selected": "A",
+      "reason": "Y shows twice the pressure increase for any fixed volume, so its compliance is half that of X. A 2 mL pulse raises pressure 20 mm Hg in Y versus 10 mm Hg in X."
+    },
+    {
+      "id": "q1100",
+      "selected": "D",
+      "reason": "Tachycardia disproportionately shortens diastole. Subendocardial vessels consequently spend less time released from systolic myocardial compression, limiting their perfusion."
+    },
+    {
+      "id": "q1101",
+      "selected": "A",
+      "reason": "Left bundle branch block delays left ventricular activation and aortic valve closure, placing A2 after P2 at expiration. Inspiratory delay of P2 narrows the split."
+    },
+    {
+      "id": "q1102",
+      "selected": "D",
+      "reason": "Falling pulmonary pressure exposes ischemia from anomalous origin of the left coronary artery from the pulmonary artery. Lateral infarct Q waves, ventricular dysfunction, ischemic mitral regurgitation and diastolic coronary runoff fit."
+    },
+    {
+      "id": "q1103",
+      "selected": "D",
+      "reason": "Increasing urine pH favors deprotonated urate over poorly soluble uric acid. At nearly constant total excretion and volume, this decreases the concentration of the precipitating protonated species."
+    },
+    {
+      "id": "q1104",
+      "selected": "C",
+      "reason": "With the same tidal volume, total PEEP and plateau pressure, the elastic pressure component is unchanged. The increase in peak-minus-plateau pressure from 6 to 18 cm H₂O at the same flow indicates increased airway resistance."
+    },
+    {
+      "id": "q1105",
+      "selected": "B",
+      "reason": "The collection is separated from the renal capsule by fat and is enclosed by the renal fascia. Both features place it in the perinephric space."
+    },
+    {
+      "id": "q1106",
+      "selected": "C",
+      "reason": "A mobile intracavitary mass surrounded by air in a stable, previously empty tuberculous cavity is characteristic of an aspergilloma. Hemoptysis is a common presentation."
+    },
+    {
+      "id": "q1107",
+      "selected": "C",
+      "reason": "The postoperative anion gap is 10 mEq/L. Saline delivers a greater chloride-to-sodium ratio than plasma, lowering the plasma strong ion difference and producing hyperchloremic metabolic acidosis."
+    },
+    {
+      "id": "q1108",
+      "selected": "E",
+      "reason": "The meal traverses sites 1 and 2. Pancreatic secretions traverse sites 3 and 4. The limbs join just above site 5, the first marked location in the common channel."
+    },
+    {
+      "id": "q1109",
+      "selected": "A",
+      "reason": "Ulcerative colitis, cholestasis, and multifocal biliary strictures support primary sclerosing cholangitis. Concentric periductal fibrosis can narrow or obliterate the duct lumen."
+    },
+    {
+      "id": "q1110",
+      "selected": "A",
+      "reason": "Pertechnetate is taken up by functioning gastric mucosa. Ectopic gastric mucosa in a Meckel diverticulum produces the focus that appears concurrently with the stomach."
+    },
+    {
+      "id": "q1111",
+      "selected": "B",
+      "reason": "In fasting achlorhydria, calcium carbonate dissolves poorly and absorption falls markedly. Calcium citrate remains substantially available for absorption."
+    },
+    {
+      "id": "q1112",
+      "selected": "E",
+      "reason": "An ovarian branch of the uterine artery anastomoses with the ovarian artery and can maintain a detectable arterial signal despite adnexal torsion."
+    },
+    {
+      "id": "q1113",
+      "selected": "E",
+      "reason": "Rapid ovarian virilization, Sertoli-type tubules, and interstitial clusters of steroid-producing cells support a Sertoli–Leydig cell tumor."
+    },
+    {
+      "id": "q1114",
+      "selected": "B",
+      "reason": "A fluctuant painful lesion in the posterolateral vestibule at 4 o’clock is a Bartholin (greater vestibular) gland abscess."
+    },
+    {
+      "id": "q1115",
+      "selected": "D",
+      "reason": "Mature squamous epithelium replacing portions of previously columnar cervical epithelium, with orderly maturation and normal nuclei, is squamous metaplasia."
+    },
+    {
+      "id": "q1116",
+      "selected": "B",
+      "reason": "Uncooked cornstarch is digested gradually. A sustained intestinal supply of glucose prolongs fasting protection despite impaired hepatic glucose release."
+    },
+    {
+      "id": "q1117",
+      "selected": "D",
+      "reason": "Exposure of abraded skin to floodwater followed by fever, calf myalgia, conjunctival suffusion, acute kidney injury, and marked jaundice supports severe leptospirosis."
+    },
+    {
+      "id": "q1118",
+      "selected": "C",
+      "reason": "The paternal derivative 3 and normal 7 each supply a distal 7 segment and together supply zero distal 3 segments. Maternal transmission adds one of each, giving one distal 3 and three distal 7 copies."
+    },
+    {
+      "id": "q1119",
+      "selected": "B",
+      "reason": "The dose per 24 hours and clearance remain constant, preserving mean steady-state concentration. Smaller, more frequent boluses reduce fluctuation, lowering the peak and raising the trough."
+    },
+    {
+      "id": "q1120",
+      "selected": "D",
+      "reason": "Selection for unusually high initial readings enriches the group for transient upward variation. That component tends to be smaller on independent repeat measurement, yielding regression to the mean."
+    },
+    {
+      "id": "q1121",
+      "selected": "C",
+      "reason": "The excess one-year risk is (40 − 15)/550 = 1/22. The number needed to harm is 22."
+    },
+    {
+      "id": "q1122",
+      "selected": "C",
+      "reason": "A variant of uncertain significance cannot establish that this BRCA1 change increases cancer risk or independently justify risk-reducing surgery. Management follows her personal and family history, with a plan for learning of reclassification."
+    },
+    {
+      "id": "q1123",
+      "selected": "D",
+      "reason": "A time-limited trial of ventilation can address the patient's stated goals. Defining signs of recovery and a reassessment time with his surrogate addresses her fear that agreeing to ventilation obliges indefinite continuation."
+    },
+    {
+      "id": "q1124",
+      "selected": "D",
+      "reason": "Before any photograph, the patient needs to know who would see it, what could identify her, and that she may decline without affecting care. D directly addresses her question and the mistaken impression that the image is required."
+    }
+  ]
+}
