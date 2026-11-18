@@ -2317,6 +2317,190 @@ function preclinicalIntervals() {
   return doc(526, 340, body);
 }
 
+function pairedProteinResponses844() {
+  const out = [];
+  const xs = d => 80 + 18 * d;
+  const ys = a => 203 - 1.82 * a;
+  out.push(text(272, 23, 'Antigen-specific serum IgG', {
+    bold: true,
+    size: 16
+  }));
+  out.push(line(80, 39, 80, 203), line(80, 203, 467, 203));
+  for (const day of [0, 3, 7, 10, 14, 17, 21]) {
+    out.push(line(xs(day), 203, xs(day), 208), text(xs(day), 224, String(day), {
+      size: 12
+    }));
+  }
+  for (const val of [0, 20, 40, 60, 80]) {
+    out.push(line(75, ys(val), 80, ys(val)), text(69, ys(val) + 4, String(val), {
+      anchor: 'end',
+      size: 12
+    }));
+  }
+  out.push(text(268, 246, 'Days after injection', {
+    size: 13
+  }), text(24, 125, 'IgG concentration (AU/mL)', {
+    rotate: -90,
+    size: 13
+  }));
+  const x = [[0, 0], [3, 0], [5, 0], [7, 1], [9, 3], [11, 8], [14, 15], [17, 19], [21, 21]];
+  const y = [[0, 2], [2, 3], [3, 7], [5, 33], [7, 66], [9, 76], [11, 79], [14, 78], [17, 74], [21, 68]];
+  for (const [pts, style] of [[x, {
+    w: 2.4,
+    dash: '7 4'
+  }], [y, {
+    w: 2.4
+  }]]) out.push(smooth(pts.map(([d, a]) => [xs(d), ys(a)]), style));
+  out.push(line(144, 270, 178, 270, {
+    dash: '7 4',
+    w: 2.4
+  }), text(185, 274, 'Antigen X', {
+    anchor: 'start',
+    size: 13
+  }), line(289, 270, 323, 270, {
+    w: 2.4
+  }), text(330, 274, 'Antigen Y', {
+    anchor: 'start',
+    size: 13
+  }));
+  return doc(508, 290, out);
+}
+function segmentalMotorResponses844() {
+  const out = [];
+  const xp = ms => 109 + 25.5 * ms;
+  const onset = [3, 5, 10];
+  out.push(text(275, 23, 'Compound muscle action potential', {
+    bold: true,
+    size: 16
+  }));
+  for (let row = 0; row < 3; row++) {
+    const base = 80 + 73 * row,
+      o = onset[row];
+    out.push(text(76, base + 4, 'Site ' + (row + 1), {
+      anchor: 'end',
+      size: 14
+    }));
+    const relative = [[-0.3, 0], [0, 0], [0.22, 3], [0.6, 7], [0.95, 5.3], [1.32, 1.8], [1.64, -2.4], [1.95, -3], [2.38, -1.6], [2.85, -0.4], [3.3, 0]];
+    const pts = relative.map(([d, a]) => [xp(o + d), base - 4.2 * a]);
+    out.push(line(xp(0), base, xp(o - 0.3), base), smooth(pts, {
+      w: 2
+    }), line(xp(o + 3.3), base, xp(15), base));
+    out.push(line(xp(0), base + 3, xp(0), base - 3));
+  }
+  const y = 261;
+  out.push(line(xp(0), y, xp(15), y));
+  for (let i = 0; i <= 15; i++) {
+    out.push(line(xp(i), y, xp(i), y + (i % 5 === 0 ? 7 : 4), {
+      w: 1
+    }));
+    if (i % 5 === 0) out.push(text(xp(i), y + 22, String(i), {
+      size: 12
+    }));
+  }
+  out.push(text(303, 304, 'Time after stimulus (ms)', {
+    size: 13
+  }));
+  out.push(line(505, 73, 505, 52), line(501, 52, 509, 52), line(501, 73, 509, 73), text(516, 67, '5 mV', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(557, 322, out);
+}
+
+function distalFemoralOutgrowth() {
+  const outline = 'M143 22 L222 22 L222 60 Q222 79 240 80 L282 49 Q290 44 296 53 Q300 61 291 70 L252 110 Q234 130 237 154 Q241 174 253 191 Q261 204 253 215 Q246 225 227 222 Q216 220 201 214 Q186 207 177 212 L152 222 Q131 231 118 216 Q108 205 117 189 Q134 162 140 130 Q145 100 143 22 Z';
+  const trabeculae = [[151, 105, 162, 146], [164, 83, 180, 139], [178, 86, 195, 132], [196, 78, 208, 118], [152, 136, 177, 165], [160, 128, 197, 168], [177, 122, 212, 163], [187, 117, 226, 148], [148, 166, 169, 188], [161, 158, 194, 199], [175, 151, 216, 199], [196, 151, 232, 189], [134, 184, 154, 203], [144, 192, 161, 210], [198, 189, 217, 211], [216, 186, 241, 210], [146, 183, 180, 151], [160, 190, 196, 153], [174, 191, 217, 154], [198, 193, 229, 166], [158, 152, 181, 124], [172, 154, 202, 121], [184, 144, 218, 111], [199, 141, 229, 104], [211, 106, 246, 92], [218, 100, 254, 82], [232, 99, 267, 72], [249, 87, 279, 63]].map(([x, y, a, b]) => '<path d="M' + x + ' ' + y + 'L' + a + ' ' + b + '"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="424" height="266" viewBox="0 0 424 266"><rect width="424" height="266" fill="#fff"/><g stroke-linecap="round" stroke-linejoin="round"><path d="' + outline + '" fill="#fafafa" stroke="#363636" stroke-width="5.5"/><g fill="none" stroke="#aaa" stroke-width="1.3">' + trabeculae + '</g><path d="M119 190Q134 184 147 188T170 188T190 187T214 189T241 186" fill="none" stroke="#666" stroke-width="2.5"/><rect x="139" y="18" width="89" height="5" fill="#fff"/><path d="M39 51H83m-6-5 6 5-6 5" stroke="#444" fill="none" stroke-width="1.8"/></g><g font-family="Arial,Helvetica,sans-serif" fill="#222" font-size="15"><text x="30" y="39">Medial</text><text x="183" y="251" text-anchor="middle">Distal femur, coronal section</text></g></svg>\n';
+}
+function precordialConductionTracing() {
+  const left = 56,
+    top = 31,
+    w = 465,
+    h = 160,
+    scale = 224,
+    cycle = .84;
+  const grid = [...Array(Math.floor(w / 8.96) + 1)].map((_, i) => '<line x1="' + (left + i * 8.96).toFixed(2) + '" y1="' + top + '" x2="' + (left + i * 8.96).toFixed(2) + '" y2="' + (top + h) + '" stroke="' + (i % 5 ? '#ebebeb' : '#cdcdcd') + '"/>').join('') + [...Array(19)].map((_, i) => '<line x1="' + left + '" y1="' + (top + i * 8.96).toFixed(2) + '" x2="' + (left + w) + '" y2="' + (top + i * 8.96).toFixed(2) + '" stroke="' + (i % 5 ? '#ebebeb' : '#cdcdcd') + '"/>').join('');
+  const wave = (row, points) => {
+    const cyclePoints = [[0, 0], [.06, 0], [.085, 1.3], [.105, 2.3], [.125, 1.2], [.145, 0], [.245, 0], ...points, [.405, -1], [.44, -1], [.48, row === 75 ? -3 : 2], [.54, row === 75 ? -4 : 4], [.60, 0], [cycle, 0]];
+    let d = '';
+    for (let beat = 0; beat < 3; beat++) {
+      for (const [t, a] of cyclePoints) {
+        const x = left + scale * (beat * cycle + t);
+        if (x > left + w) break;
+        d += (d ? 'L' : 'M') + x.toFixed(2) + ' ' + (row - a * 2.15).toFixed(2);
+      }
+    }
+    return '<path d="' + d + '" fill="none" stroke="#171717" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>';
+  };
+  const v1 = wave(75, [[.263, 5.5], [.284, -9], [.312, -5], [.344, 13.5], [.362, 11], [.385, 0]]);
+  const v6 = wave(153, [[.254, -1.2], [.269, 14], [.291, 3], [.311, -6], [.341, -7], [.365, -4], [.385, 0]]);
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="544" height="223" viewBox="0 0 544 223"><rect width="544" height="223" fill="white"/><g stroke-width=".7">' + grid + '</g>' + v1 + v6 + '<g fill="#222" font-family="Arial,Helvetica,sans-serif" font-size="15"><text x="21" y="80">V1</text><text x="21" y="158">V6</text><text x="56" y="211">Each small square represents 40 ms horizontally.</text></g></svg>\n';
+}
+
+function tidalFlowBreath() {
+  const x = t => 66 + 99 * t;
+  const y = f => 139 - 152 * f;
+  const flow = t => t <= 1.6 ? 0.48 * Math.sin(Math.PI * t / 1.6) : -0.32 * Math.sin(Math.PI * (t - 1.6) / 2.4);
+  const toPoint = t => x(t).toFixed(1) + ',' + y(flow(t)).toFixed(1);
+  const path = Array.from({
+    length: 101
+  }, (_, i) => toPoint(i / 25)).join(' ');
+  const marks = [['A', 0.4], ['B', 1.12], ['C', 1.6], ['D', 2.40], ['E', 3.60]];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="520" height="292" viewBox="0 0 520 292" role="img" aria-label="One breath showing inward flow at A and B, a zero crossing at C, and outward flow at D and E"><rect width="520" height="292" rx="6" fill="white"/><g font-family="Arial,sans-serif" fill="#20323e"><text x="264" y="25" text-anchor="middle" font-size="17" font-weight="bold">Airflow during a resting breath</text>' + [-0.4, -0.2, 0, 0.2, 0.4].map(v => '<path d="M66 ' + y(v) + 'h398" stroke="' + (v === 0 ? '#59666c' : '#e1e5e6') + '" stroke-width="' + (v === 0 ? 1.5 : 1) + '"/><text x="58" y="' + (y(v) + 4) + '" text-anchor="end" font-size="13">' + (v > 0 ? '+' : '') + v.toFixed(1) + '</text>').join('') + '<path d="M66 47V213" fill="none" stroke="#364850" stroke-width="1.6"/><text x="17" y="138" text-anchor="middle" font-size="15" transform="rotate(-90 17 138)">Airflow (L/s)</text>' + marks.map(([letter, t]) => '<line x1="' + x(t) + '" y1="' + (y(flow(t)) + 5) + '" x2="' + x(t) + '" y2="205" stroke="#a0acb1" stroke-dasharray="3 4"/><text x="' + x(t) + '" y="224" text-anchor="middle" font-size="16" font-weight="bold">' + letter + '</text>').join('') + '<polyline points="' + path + '" fill="none" stroke="#245e76" stroke-width="3"/>' + marks.map(([letter, t]) => '<circle cx="' + x(t) + '" cy="' + y(flow(t)) + '" r="3.7" fill="#245e76"/>').join('') + '<path d="M66 240h396" stroke="#364850" stroke-width="1.4"/>' + [0, 1, 2, 3, 4].map(t => '<path d="M' + x(t) + ' 240v5" stroke="#364850"/><text x="' + x(t) + '" y="259" text-anchor="middle" font-size="13">' + t + '</text>').join('') + '<text x="264" y="282" text-anchor="middle" font-size="15">Time (s)</text></g></svg>';
+}
+function mesentericInterval() {
+  const panel = (x, title, run, current) => {
+    const stem = x + 85;
+    const end = stem + run;
+    return '<text x="' + (x + 120) + '" y="62" text-anchor="middle" font-size="16" font-weight="bold">' + title + '</text>' + '<path d="M' + stem + ' 83 V232" stroke="#a6afb0" stroke-width="20" fill="none" stroke-linecap="round"/>' + '<path d="M' + (stem + 3) + ' 104 Q' + (stem + 9) + ' 104 ' + (stem + 13) + ' 115 L' + end + ' 228" fill="none" stroke="#255d75" stroke-width="9" stroke-linecap="round"/>' + '<text x="' + (stem - 16) + '" y="206" text-anchor="end" font-size="14">Aorta</text>' + (current ? '<path d="M' + (x + 170) + ' 138 L' + (stem + 14.5) + ' 178" stroke="#273c44" stroke-width="1.5" fill="none"/><path d="M' + (stem + 14.5) + ' 178 l4 -6.2 3.4 4.6 Z" fill="#273c44"/><text x="' + (x + 177) + '" y="142" font-weight="bold" font-size="17">X</text>' : '') + '<text x="' + (x + 120) + '" y="252" text-anchor="middle" font-size="13">Posterior ←  → Anterior</text>';
+  };
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="520" height="272" viewBox="0 0 520 272" role="img" aria-label="Compared sagittal vessel outlines: on the current view X lies in a narrowed space between the aorta and the descending mesenteric branch."><rect width="520" height="272" fill="white" rx="6"/><g font-family="Arial,sans-serif" fill="#21353e"><text x="260" y="26" text-anchor="middle" font-size="17" font-weight="bold">Abdominal vessels in the sagittal plane</text><path d="M260 45v189" stroke="#dee4e5"/>' + panel(12, 'Earlier study', 109, false) + panel(270, 'Current study', 33, true) + '<path d="M158 89l-24 39" stroke="#657e88"/><text x="159" y="82" text-anchor="middle" font-size="12">Mesenteric branch</text></g></svg>';
+}
+
+function smoothMuscleResponse() {
+  const marks = [];
+  const xForDose = logDose => 82 + 94 * logDose;
+  const yForForce = value => 220 - 1.7 * value;
+  for (const percent of [0, 20, 40, 60, 80, 100]) {
+    const y = yForForce(percent);
+    marks.push(line(77, y, 459, y, {
+      stroke: '#d6dadd',
+      w: 1
+    }), text(69, y + 4, String(percent), {
+      anchor: 'end'
+    }));
+  }
+  marks.push(line(82, 38, 82, 220), line(82, 220, 459, 220));
+  for (let n = 0; n <= 4; n++) {
+    const x = xForDose(n);
+    marks.push(line(x, 220, x, 226), text(x, 245, ['0.01', '0.1', '1', '10', '100'][n]));
+  }
+  for (const series of [{
+    key: 'A',
+    limit: 100,
+    color: '#264f68'
+  }, {
+    key: 'B',
+    limit: 40,
+    color: '#824728'
+  }]) {
+    const points = [];
+    for (let step = 0; step <= 80; step++) {
+      const d = step / 20;
+      points.push([xForDose(d), yForForce(series.limit / (1 + Math.pow(10, (1.6 - d) * 1.6)))]);
+    }
+    marks.push(path(points, {
+      w: 3,
+      stroke: series.color,
+      dash: series.key === 'B' ? '7 4' : undefined
+    }), text(474, yForForce(series.limit) + 5, series.key, {
+      bold: true
+    }));
+  }
+  marks.push(text(275, 272, 'Drug concentration (µmol/L, logarithmic scale)'), '<text x="23" y="132" text-anchor="middle" transform="rotate(-90 23 132)">Force (% of maximum)</text>');
+  return doc(500, 289, marks);
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -2418,6 +2602,13 @@ export const FIGURES = {
   'q794-sugar-challenges.svg': sugarChallengeCurves,
   'q798-family-tests.svg': familialTestResults,
   'q800-screening-visit.svg': preclinicalIntervals,
+  'q807-antibody-curves.svg': pairedProteinResponses844,
+  'q810-motor-responses.svg': segmentalMotorResponses844,
+  'q817-distal-femur.svg': distalFemoralOutgrowth,
+  'q819-precordial-leads.svg': precordialConductionTracing,
+  'q827-tidal-flow.svg': tidalFlowBreath,
+  'q829-mesenteric-interval.svg': mesentericInterval,
+  'q839-muscle-response.svg': smoothMuscleResponse,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -204,7 +204,54 @@ database, which needs the migration
 `supabase/migrations/20261110000000_item_disciplines_and_option_headers.sql`
 applied first. `disciplines` is never sent to the browser.
 
-## 10. Bank expansion through q804
+## 10. Bank expansion through q844
+
+### q805–q844, November 17, 2026 (Pacific)
+
+The block adds 27 foundational-science questions, nine diagnostic questions,
+two communication questions and two on interpreting studies. It covers all
+11 system categories. All 26 published ranges are satisfied. At 844, the
+existing independent midpoint allocations require 63 Communication items and
+62 Social Sciences items. The sampler pairs these categories. This review
+branch therefore keeps 62 paired items and is held from release by the
+existing exact-apportionment test. The next size satisfying both pairings
+is 847. From this draft, the three missing system seats are Blood & Immune,
+Reproductive & Endocrine, and Social Sciences. The three competency seats
+are foundational science, diagnosis and communication. [USMLE Step 1 content specifications](https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications)
+
+Section 12 records the project’s measurements from the 119-item public
+sample booklet. For this block, vignette length excludes tabulated laboratory
+lines and includes the closing question. Percentages are rounded.
+
+| Feature | This block of 40 | Public sample |
+| --- | ---: | ---: |
+| Vignette words, 25th / 50th / 75th percentiles | 83 / 94 / 120 | 77 / 96 / 127 |
+| Shortest to longest vignette | 55–154 words | 41–233 words |
+| Median words per answer option | 2 | 3 |
+| Five answer choices | 32 of 40 (80%) | 76% |
+| Requires a figure | 7 of 40 (18%) | 18% |
+| Laboratory panel | 3 of 40 (8%) | 12% |
+
+Four questions have four choices and four have six. Two use answer tables.
+The 35 patient vignettes span infancy through older adulthood and include 18
+female and 17 male patients. The other five use a study or experimental
+setting. The original exhibits cover antibody kinetics, nerve conduction, a
+bone lesion, an electrocardiographic conduction pattern, tidal airflow,
+abdominal vascular anatomy and a drug concentration-response experiment.
+
+Writers checked concepts against the 804-item ledger before drafting. Readers
+solved other writers’ questions without the keys or explanations. Their
+findings led to a vitamin D question requiring interpretation of two skin
+experiments, competing physiologic mechanisms for impaired urine concentration,
+and a breast mass case that requires a diagnosis before biopsy. A second
+round removed answer-choice cues in the pursed-lip breathing and renal items.
+An independent automated reader matched the key for all 40 final questions
+and checked the seven diagrams against their text descriptions. A comparison
+of question stems, options and teaching paragraphs found no 12-word match in
+the local First Aid 2026 text or the three captured files used by
+`tools/check-verbatim.mjs`.
+
+The 40 explanations are in the draft manifest for Logan’s review.
 
 ### q765–q804, November 17, 2026 (Pacific)
 

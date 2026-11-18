@@ -359,37 +359,39 @@ sampled from the driver.
 
 ## The question set
 
-`data/questions.js` ships a bank of 804 original items whose subject-matter mix
+`data/questions.js` ships a bank of 844 original items whose subject-matter mix
 is proportioned to the **published USMLE Step 1 test specifications** — the
 percentage ranges recorded, with source URLs and a retrieval date, in
 `reference/step1-specifications.json`.
 
-The counts are not hand-chosen. They are the largest-remainder apportionment
-of 804 seats over each specification table's range midpoints, and
-`test/unit/questions.test.mjs` recomputes that apportionment from the JSON and
-checks the file against it. Every cell lands inside its published range, so
-every block drawn from the bank starts from a conformant population:
+The system counts use largest-remainder apportionment of 844 seats over
+the published midpoints. This review branch preserves the planner’s pairing
+of Social Sciences with Communication. Rounding the two tables independently
+would require 63 Communication items and 62 Social Sciences items.
+All published ranges pass. The exact-apportionment release check holds the
+draft until the bank reaches a compatible size. See section 10 of
+`docs/STEP1-BLUEPRINT.md` for the next three seats.
 
 | System | n | % | published |
 |---|---:|---:|---|
-| Human Development | 16 | 2.0 | 1–3 |
-| Blood & Lymphoreticular/Immune Systems | 87 | 10.8 | 9–13 |
-| Behavioral Health & Nervous Systems/Special Senses | 95 | 11.8 | 10–14 |
-| Musculoskeletal, Skin & Subcutaneous Tissue | 79 | 9.8 | 8–12 |
-| Cardiovascular System | 71 | 8.8 | 7–11 |
-| Respiratory & Renal/Urinary Systems | 103 | 12.8 | 11–15 |
-| Gastrointestinal System | 63 | 7.8 | 6–10 |
-| Reproductive & Endocrine Systems | 111 | 13.8 | 12–16 |
-| Multisystem Processes & Disorders | 79 | 9.8 | 8–12 |
-| Biostatistics & Epidemiology/Population Health | 40 | 5.0 | 4–6 |
-| Social Sciences: Communication and Interpersonal Skills | 60 | 7.5 | 6–9 |
+| Human Development | 17 | 2.0 | 1–3 |
+| Blood & Lymphoreticular/Immune Systems | 91 | 10.8 | 9–13 |
+| Behavioral Health & Nervous Systems/Special Senses | 100 | 11.8 | 10–14 |
+| Musculoskeletal, Skin & Subcutaneous Tissue | 83 | 9.8 | 8–12 |
+| Cardiovascular System | 75 | 8.9 | 7–11 |
+| Respiratory & Renal/Urinary Systems | 108 | 12.8 | 11–15 |
+| Gastrointestinal System | 67 | 7.9 | 6–10 |
+| Reproductive & Endocrine Systems | 116 | 13.7 | 12–16 |
+| Multisystem Processes & Disorders | 83 | 9.8 | 8–12 |
+| Biostatistics & Epidemiology/Population Health | 42 | 5.0 | 4–6 |
+| Social Sciences: Communication and Interpersonal Skills | 62 | 7.3 | 6–9 |
 
 | Physician task / competency | n | % | published |
 |---|---:|---:|---|
-| Medical Knowledge: Applying Foundational Science Concepts | 523 | 65.0 | 60–70 |
-| Patient Care: Diagnosis | 181 | 22.5 | 20–25 |
-| Communication and Interpersonal Skills | 60 | 7.5 | 6–9 |
-| Practice-based Learning & Improvement | 40 | 5.0 | 4–6 |
+| Medical Knowledge: Applying Foundational Science Concepts | 550 | 65.2 | 60–70 |
+| Patient Care: Diagnosis | 190 | 22.5 | 20–25 |
+| Communication and Interpersonal Skills | 62 | 7.3 | 6–9 |
+| Practice-based Learning & Improvement | 42 | 5.0 | 4–6 |
 
 The tests also check each discipline against its published range. Many items
 carry multiple discipline tags, so the percentages sum to more than 100%.
@@ -408,7 +410,7 @@ ceiling of the day's quota (Gastrointestinal owes 22 items over 14 blocks, so
 exactly, Human Development's 5 items included. A bank holding at least that
 many live items in every system (280 items apportioned as above is the
 smallest) is served with no item repeated in the day. The bank shipped here
-holds 804, so a day draws 280 of them and repeats none. A smaller bank
+holds 844, so a day draws 280 of them and repeats none. A smaller bank
 recycles: only the systems that have run out, least recently used item first,
 never an item twice in one block or in two consecutive blocks.
 `test/unit/examday.test.mjs` drives all fourteen blocks on both kinds of bank.
@@ -566,8 +568,8 @@ no longer matches the bank. Re-run it after every change to the bank.
 
 Every item carries `disciplines`, and every published discipline row is in
 range; items have four to seven options, some as
-option tables; laboratory panels are set out as aligned results; 138 items
-show a figure in the exhibit viewer (100 drawings and 38 photographs,
+option tables; laboratory panels are set out as aligned results; 145 items
+show a figure in the exhibit viewer (107 drawings and 38 photographs,
 radiographs, scans and micrographs) and four more carry an inline graph. Every
 item is written to the form measured from the official sample booklet
 (`docs/STEP1-BLUEPRINT.md`, section 12). What is still short of the published
@@ -755,9 +757,9 @@ for research that was never done:
   page cannot provide the operating-system lockdown or proctor controls used
   at a Prometric workstation.
 - **Questions can recur on a second exam day.** Exam Mode draws 280 distinct
-  questions from the 804-item bank across fourteen blocks. Each day is drawn
-  independently. In 400 simulated pairs, the second day repeated 80 to 120
-  questions from the first, averaging 99 of 280. A bank that is short in some system (an earlier, smaller
+  questions from the 844-item bank across fourteen blocks. Each day is drawn
+  independently. In 400 simulated pairs, the second day repeated 74 to 115
+  questions from the first, averaging 94 of 280. A bank that is short in some system (an earlier, smaller
   seed still in the database, for instance) recycles instead: once a system's
   unseen items run out it reuses its least recently used ones, never within a
   block or in consecutive blocks. On recycled seats the competency mix is not
@@ -1224,10 +1226,10 @@ npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
 
 ## Explanations
 
-Logan approved all 40 explanations for q765–q804 together. The bank contains
-804 questions and 300 approved explanations. The remaining 504 questions
-await their first approved explanation. See `docs/APPROVED_EXPLANATIONS.md`
-for the review record.
+The development bank contains 40 draft explanations for q805–q844. Run
+`node tools/draft-explanations.mjs sheet` to read them together. The previous
+release included 804 live questions and 300 approved explanations.
+See `docs/APPROVED_EXPLANATIONS.md` for the review record.
 
 An explanation is the teaching text of one question. It is written as a
 draft, read by Logan, and shown to a student only after his review is

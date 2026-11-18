@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="289" viewBox="0 0 500 289" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="500" height="289" fill="#fff"/>
+<line x1="77" y1="220" x2="459" y2="220" stroke="#d6dadd" stroke-width="1"/>
+<text x="69" y="224" text-anchor="end">0</text>
+<line x1="77" y1="186" x2="459" y2="186" stroke="#d6dadd" stroke-width="1"/>
+<text x="69" y="190" text-anchor="end">20</text>
+<line x1="77" y1="152" x2="459" y2="152" stroke="#d6dadd" stroke-width="1"/>
+<text x="69" y="156" text-anchor="end">40</text>
+<line x1="77" y1="118" x2="459" y2="118" stroke="#d6dadd" stroke-width="1"/>
+<text x="69" y="122" text-anchor="end">60</text>
+<line x1="77" y1="84" x2="459" y2="84" stroke="#d6dadd" stroke-width="1"/>
+<text x="69" y="88" text-anchor="end">80</text>
+<line x1="77" y1="50" x2="459" y2="50" stroke="#d6dadd" stroke-width="1"/>
+<text x="69" y="54" text-anchor="end">100</text>
+<line x1="82" y1="38" x2="82" y2="220" stroke="#000" stroke-width="1.5"/>
+<line x1="82" y1="220" x2="459" y2="220" stroke="#000" stroke-width="1.5"/>
+<line x1="82" y1="220" x2="82" y2="226" stroke="#000" stroke-width="1.5"/>
+<text x="82" y="245" text-anchor="middle">0.01</text>
+<line x1="176" y1="220" x2="176" y2="226" stroke="#000" stroke-width="1.5"/>
+<text x="176" y="245" text-anchor="middle">0.1</text>
+<line x1="270" y1="220" x2="270" y2="226" stroke="#000" stroke-width="1.5"/>
+<text x="270" y="245" text-anchor="middle">1</text>
+<line x1="364" y1="220" x2="364" y2="226" stroke="#000" stroke-width="1.5"/>
+<text x="364" y="245" text-anchor="middle">10</text>
+<line x1="458" y1="220" x2="458" y2="226" stroke="#000" stroke-width="1.5"/>
+<text x="458" y="245" text-anchor="middle">100</text>
+<path d="M82 219.5L86.7 219.4L91.4 219.3L96.1 219.2L100.8 219L105.5 218.8L110.2 218.6L114.9 218.3L119.6 218L124.3 217.6L129 217.1L133.7 216.5L138.4 215.8L143.1 215L147.8 214L152.5 212.9L157.2 211.5L161.9 209.9L166.6 208L171.3 205.8L176 203.2L180.7 200.2L185.4 196.7L190.1 192.8L194.8 188.3L199.5 183.3L204.2 177.7L208.9 171.6L213.6 165L218.3 157.9L223 150.5L227.7 142.8L232.4 135L237.1 127.2L241.8 119.5L246.5 112.1L251.2 105L255.9 98.4L260.6 92.3L265.3 86.7L270 81.7L274.7 77.2L279.4 73.3L284.1 69.8L288.8 66.8L293.5 64.2L298.2 62L302.9 60.1L307.6 58.5L312.3 57.1L317 56L321.7 55L326.4 54.2L331.1 53.5L335.8 52.9L340.5 52.4L345.2 52L349.9 51.7L354.6 51.4L359.3 51.2L364 51L368.7 50.8L373.4 50.7L378.1 50.6L382.8 50.5L387.5 50.4L392.2 50.3L396.9 50.3L401.6 50.2L406.3 50.2L411 50.2L415.7 50.1L420.4 50.1L425.1 50.1L429.8 50.1L434.5 50.1L439.2 50.1L443.9 50L448.6 50L453.3 50L458 50" fill="none" stroke="#264f68" stroke-width="3" stroke-linejoin="round"/>
+<text x="474" y="55" text-anchor="middle" font-weight="bold">A</text>
+<path d="M82 219.8L86.7 219.8L91.4 219.7L96.1 219.7L100.8 219.6L105.5 219.5L110.2 219.4L114.9 219.3L119.6 219.2L124.3 219L129 218.8L133.7 218.6L138.4 218.3L143.1 218L147.8 217.6L152.5 217.2L157.2 216.6L161.9 216L166.6 215.2L171.3 214.3L176 213.3L180.7 212.1L185.4 210.7L190.1 209.1L194.8 207.3L199.5 205.3L204.2 203.1L208.9 200.6L213.6 198L218.3 195.2L223 192.2L227.7 189.1L232.4 186L237.1 182.9L241.8 179.8L246.5 176.8L251.2 174L255.9 171.4L260.6 168.9L265.3 166.7L270 164.7L274.7 162.9L279.4 161.3L284.1 159.9L288.8 158.7L293.5 157.7L298.2 156.8L302.9 156L307.6 155.4L312.3 154.8L317 154.4L321.7 154L326.4 153.7L331.1 153.4L335.8 153.2L340.5 153L345.2 152.8L349.9 152.7L354.6 152.6L359.3 152.5L364 152.4L368.7 152.3L373.4 152.3L378.1 152.2L382.8 152.2L387.5 152.2L392.2 152.1L396.9 152.1L401.6 152.1L406.3 152.1L411 152.1L415.7 152.1L420.4 152L425.1 152L429.8 152L434.5 152L439.2 152L443.9 152L448.6 152L453.3 152L458 152" fill="none" stroke="#824728" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 4"/>
+<text x="474" y="157" text-anchor="middle" font-weight="bold">B</text>
+<text x="275" y="272" text-anchor="middle">Drug concentration (µmol/L, logarithmic scale)</text>
+<text x="23" y="132" text-anchor="middle" transform="rotate(-90 23 132)">Force (% of maximum)</text>
+</svg>
