@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="251" viewBox="0 0 450 251" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="450" height="251" fill="#fff"/>
+<text x="239" y="20" text-anchor="middle" font-size="15" font-weight="bold">Regional myocardial length change</text>
+<line x1="77" y1="182" x2="385" y2="182" stroke="#ddd" stroke-width="1"/>
+<text x="66" y="186" text-anchor="end" font-size="11">-15</text>
+<line x1="77" y1="151" x2="385" y2="151" stroke="#ddd" stroke-width="1"/>
+<text x="66" y="155" text-anchor="end" font-size="11">-10</text>
+<line x1="77" y1="120" x2="385" y2="120" stroke="#ddd" stroke-width="1"/>
+<text x="66" y="124" text-anchor="end" font-size="11">-5</text>
+<line x1="77" y1="89" x2="385" y2="89" stroke="#888" stroke-width="1"/>
+<text x="66" y="93" text-anchor="end" font-size="11">0</text>
+<line x1="77" y1="58" x2="385" y2="58" stroke="#ddd" stroke-width="1"/>
+<text x="66" y="62" text-anchor="end" font-size="11">5</text>
+<line x1="77" y1="194.4" x2="77" y2="51.8" stroke="#000" stroke-width="1.5"/>
+<line x1="77" y1="194.4" x2="385" y2="194.4" stroke="#000" stroke-width="1.5"/>
+<text x="21" y="129" text-anchor="middle" font-size="12" transform="rotate(-90 21 129)">Longitudinal strain (%)</text>
+<path d="M77 89L121 107.6L165 138.6L209 132.4L253 120L297 101.4L341 95.2L385 95.2" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="77" cy="89" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="121" cy="107.6" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="165" cy="138.6" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="209" cy="132.4" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="253" cy="120" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="297" cy="101.4" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="341" cy="95.2" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="385" cy="95.2" r="2.3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="397" y="99.2" text-anchor="start" font-size="12" font-weight="bold">A</text>
+<path d="M77 89L121 82.8L165 70.4L209 82.8L253 120L297 157.2L341 182L385 175.8" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="77" cy="89" r="2.3" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="121" cy="82.8" r="2.3" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="165" cy="70.4" r="2.3" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="209" cy="82.8" r="2.3" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="253" cy="120" r="2.3" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="297" cy="157.2" r="2.3" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="341" cy="182" r="2.3" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="385" cy="175.8" r="2.3" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="397" y="179.8" text-anchor="start" font-size="12" font-weight="bold">B</text>
+<text x="77" y="215" text-anchor="middle" font-size="11">0</text>
+<text x="165" y="215" text-anchor="middle" font-size="11">100</text>
+<text x="253" y="215" text-anchor="middle" font-size="11">200</text>
+<text x="341" y="215" text-anchor="middle" font-size="11">300</text>
+<text x="230" y="237" text-anchor="middle" font-size="12">Time after QRS onset (ms)</text>
+</svg>

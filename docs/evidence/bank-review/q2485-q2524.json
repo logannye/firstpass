@@ -1,0 +1,259 @@
+{
+  "range": [
+    2485,
+    2524
+  ],
+  "reviewedRevision": "fa44f28f6071379f4c617ceff67560d470ef1353",
+  "reviewedAt": "2026-11-18T19:19:21Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "16b21dd67765e83cd7800644e86bd203e7b663307222fadd481d768a922e2992",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 54,
+    "caseOrSupplementalSource": 185
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 58,
+    "quartiles": [
+      81,
+      90,
+      112
+    ],
+    "maximum": 160,
+    "optionMedian": 6,
+    "choices": {
+      "5": 29,
+      "4": 6,
+      "6": 5
+    },
+    "figures": 8,
+    "tables": 5,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 8
+  },
+  "blindReview": [
+    {
+      "id": "q2485",
+      "selected": "C",
+      "reason": "Maintenance uses 8 g/day. To retain 2.4 g at 60% efficiency, supply another 4 g/day, for a total of 12."
+    },
+    {
+      "id": "q2486",
+      "selected": "A",
+      "reason": "Fat malabsorption with absent apoB lipoproteins impairs vitamin E delivery. A lipid-phase antioxidant restores membrane protection against oxidative hemolysis without correcting a cytosolic pathway."
+    },
+    {
+      "id": "q2487",
+      "selected": "D",
+      "reason": "High agglutination tracks patient platelets (73% or 76%) irrespective of plasma, while control platelets stay low. Low-dose ristocetin hyperresponsiveness supports gain of GPIb–VWF binding on the platelet side."
+    },
+    {
+      "id": "q2488",
+      "selected": "D",
+      "reason": "A transient, relatively inconspicuous painless penile lesion followed by a delayed unilateral cluster of tender suppurating inguinal nodes is characteristic of lymphogranuloma venereum. Chancroid can also cause a fluctuant node, but its primary ulcer is typically painful. Primary syphilis causes a more durable ulcer with usually nonsuppurative regional nodes."
+    },
+    {
+      "id": "q2489",
+      "selected": "A",
+      "reason": "Intact conjugation and intracellular perforin with loss of stimulus-induced surface CD107a and killing indicate cytotoxic granule delivery/fusion failure."
+    },
+    {
+      "id": "q2490",
+      "selected": "A",
+      "reason": "The red cell assay two days after transfusion samples both donor and patient erythrocytes. Normal activity in the donor cells can move the combined result into the reference interval despite a true deficit in the child's cells. Reticulocytosis is not marked, and specimen handling and white cell removal are accounted for."
+    },
+    {
+      "id": "q2491",
+      "selected": "B",
+      "reason": "After subarachnoid hemorrhage, measured hypovolemia, high urine output, negative sodium balance and response to replacement document renal salt loss with volume contraction."
+    },
+    {
+      "id": "q2492",
+      "selected": "D",
+      "reason": "Acute pure ascending flaccid weakness resolving rapidly after removal of an attached tick supports tick paralysis."
+    },
+    {
+      "id": "q2493",
+      "selected": "B",
+      "reason": "The eye trace reaches the new target with fast vertical saccades but repeatedly drifts down. This impaired vertical gaze holding localizes to the interstitial nucleus of Cajal rather than the vertical saccade burst generator."
+    },
+    {
+      "id": "q2494",
+      "selected": "D",
+      "reason": "An unchanged /ba/ paired with visual /ga/ producing a new /da/ percept is audiovisual integration of articulatory cues rather than unimodal dominance."
+    },
+    {
+      "id": "q2495",
+      "selected": "A",
+      "reason": "Absorbed calcium rose by 65 mg/day, more than the 58-mg increase in urine, with no tracer evidence of increased bone release. The additional dietary calcium can account for the urinary change."
+    },
+    {
+      "id": "q2496",
+      "selected": "C",
+      "reason": "B has 70% in the two lowest HU bins versus 20% for A. The left-shifted distribution favors more lipid, so equal area can contain different contractile content."
+    },
+    {
+      "id": "q2497",
+      "selected": "E",
+      "reason": "Acute systemic illness with Staphylococcus aureus in two blood-culture sets supports hematogenous infection. The pain is elicited by stressing the posterior pelvis, and joint fluid plus edema on both sides of the right sacroiliac articulation localize infection there rather than in the hip, disk or iliopsoas."
+    },
+    {
+      "id": "q2498",
+      "selected": "A",
+      "reason": "Eccentric extension, antecubital bruising, impaired supination and absent hookable distal cord indicate distal biceps tendon avulsion; brachialis can preserve flexion when the forearm is pronated."
+    },
+    {
+      "id": "q2499",
+      "selected": "A",
+      "reason": "Collateral vessels connect upstream and downstream aorta, maintaining distal pressure and reducing flow and pressure drop across the narrowed isthmus."
+    },
+    {
+      "id": "q2500",
+      "selected": "E",
+      "reason": "A thrombus attaches to denuded luminal matrix over an unbroken cap, consistent with plaque erosion. Rupture would disrupt the cap and permit the thrombus to contact deeper plaque; the sections likewise do not demonstrate a calcific protrusion or dissection."
+    },
+    {
+      "id": "q2501",
+      "selected": "A",
+      "reason": "A shortens from 0 to −8% first and then rises toward 0% while B shortens steeply later. A is septal and lengthens during the later contraction."
+    },
+    {
+      "id": "q2502",
+      "selected": "D",
+      "reason": "With total SV fixed at 92, regurgitant SV falls from 92−48 = 44 to 92−65 = 27. Forward flow rises by the same 17 mL."
+    },
+    {
+      "id": "q2503",
+      "selected": "C",
+      "reason": "Dwell-related recurrent unilateral transudate, poor dialysate recovery and pleural glucose higher than serum imply dextrose dialysate entering the right pleura through a diaphragmatic defect."
+    },
+    {
+      "id": "q2504",
+      "selected": "D",
+      "reason": "Unbound concentration is 2 mg/L. At 0.1 L/min the filtered load is 0.20 mg/min; 0.50 excreted implies net secretion of 0.30 mg/min."
+    },
+    {
+      "id": "q2505",
+      "selected": "E",
+      "reason": "Circumscribed nests of uniform eosinophilic cells with abundant mitochondria and only scattered CK7-positive cells favor oncocytoma over chromophobe carcinoma."
+    },
+    {
+      "id": "q2506",
+      "selected": "C",
+      "reason": "The VCO2–VO2 relationship has its breakpoint near 1.2 L/min of O2; buffering the accumulating proton load generates additional CO2 above the former linear relationship."
+    },
+    {
+      "id": "q2507",
+      "selected": "D",
+      "reason": "Under normoxia prolyl hydroxylation targets HIF-alpha for VHL-mediated degradation. Blocking it stabilizes HIF-alpha protein without needing more mRNA and increases endogenous EPO."
+    },
+    {
+      "id": "q2508",
+      "selected": "A",
+      "reason": "Papillary projections, mucin extruding from a patulous ductal orifice, and ductal dilation/communication support main-duct-involving IPMN as the source of recurrent pancreatitis."
+    },
+    {
+      "id": "q2509",
+      "selected": "C",
+      "reason": "An inherited hepcidin excess out of proportion to iron availability fits iron-refractory iron deficiency anemia, with poor oral response and delayed partial correction with parenteral iron."
+    },
+    {
+      "id": "q2510",
+      "selected": "B",
+      "reason": "Persistent HEV RNA over a four-month interval indicates chronic HEV in this immunosuppressed transplant recipient. Negative IgM does not exclude infection."
+    },
+    {
+      "id": "q2511",
+      "selected": "B",
+      "reason": "The patient curve crosses 50% near 10 units and the comparison curve near 100, making the required concentration ratio about 0.1. At equal receptor expression and normal pregnancy hCG concentrations, a leftward hCG response curve supports greater receptor responsiveness to the circulating ligand."
+    },
+    {
+      "id": "q2512",
+      "selected": "B",
+      "reason": "Normal equilibration free T4, normal carrier concentrations, increased albumin-associated tracer and a familial euthyroid phenotype fit albumin with increased thyroxine affinity."
+    },
+    {
+      "id": "q2513",
+      "selected": "E",
+      "reason": "Injected insulin forms localized amyloid at the repeatedly used site and impairs absorption. Moving to unaffected tissue increases the fraction delivered and can precipitate hypoglycemia."
+    },
+    {
+      "id": "q2514",
+      "selected": "C",
+      "reason": "Accumulation of 18-hydroxycorticosterone with low aldosterone localizes to its terminal oxidation rather than precursor hydroxylation, with preserved cortisol and high renin."
+    },
+    {
+      "id": "q2515",
+      "selected": "D",
+      "reason": "A milk-to-plasma iodide gradient that rises with dietary availability fits active mammary concentration by the sodium–iodide symporter. Simple filtration or diffusion would not generate this enrichment."
+    },
+    {
+      "id": "q2516",
+      "selected": "D",
+      "reason": "The geographic flea-opossum exposure, truncal eruption and typhus-group seroconversion support R typhi infection."
+    },
+    {
+      "id": "q2517",
+      "selected": "D",
+      "reason": "The graph recovers 48 of the 82 tracer units that left the lumen as CO2 or metabolites, about 59%. The isolated intestine accounts for conversion."
+    },
+    {
+      "id": "q2518",
+      "selected": "C",
+      "reason": "The high uracil relative to dihydrouracil indicates poor dihydropyrimidine dehydrogenase activity. The same enzyme reduces fluorouracil in the principal catabolic pathway, so a usual dose causes disproportionate exposure and early mucosal and marrow toxicity."
+    },
+    {
+      "id": "q2519",
+      "selected": "A",
+      "reason": "Trauma-induced blisters and milia with IgG on the dermal floor directed against sublamina-densa anchoring fibrils point to type VII collagen."
+    },
+    {
+      "id": "q2520",
+      "selected": "C",
+      "reason": "At score 4 the prediction limits are 8 and 16, half-width 4. The conditional mean limits are 11 and 13, half-width 1. Difference is 3."
+    },
+    {
+      "id": "q2521",
+      "selected": "D",
+      "reason": "The randomized event difference is two percentage points and the induced uptake difference is twenty points. Their quotient gives a 0.10 reduction among compliers."
+    },
+    {
+      "id": "q2522",
+      "selected": "C",
+      "reason": "Access in allowed parts of the hospital and a patient-directed plan for care during surgery accommodate the guide dog while observing the operating-room restriction."
+    },
+    {
+      "id": "q2523",
+      "selected": "D",
+      "reason": "The intermediary can forward a nonidentifying letter now while preserving reciprocal consent for direct exchange later."
+    },
+    {
+      "id": "q2524",
+      "selected": "C",
+      "reason": "The spouse can explain the material but demonstrates a motor barrier to safe care. Establish practical daily support with the family before relying on the proposed discharge arrangement."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="270" viewBox="0 0 450 270" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="450" height="270" fill="#fff"/>
+<text x="237" y="20" text-anchor="middle" font-size="15" font-weight="bold">Vertical positions after a target step</text>
+<line x1="68" y1="195" x2="396" y2="195" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="199" text-anchor="end" font-size="11">0</text>
+<line x1="68" y1="169.4" x2="396" y2="169.4" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="173.4" text-anchor="end" font-size="11">2</text>
+<line x1="68" y1="143.8" x2="396" y2="143.8" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="147.8" text-anchor="end" font-size="11">4</text>
+<line x1="68" y1="118.2" x2="396" y2="118.2" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="122.2" text-anchor="end" font-size="11">6</text>
+<line x1="68" y1="92.6" x2="396" y2="92.6" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="96.6" text-anchor="end" font-size="11">8</text>
+<line x1="68" y1="67" x2="396" y2="67" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="71" text-anchor="end" font-size="11">10</text>
+<line x1="68" y1="41.4" x2="396" y2="41.4" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="45.4" text-anchor="end" font-size="11">12</text>
+<line x1="68" y1="195" x2="68" y2="41.4" stroke="#000" stroke-width="1.5"/>
+<line x1="68" y1="195" x2="396" y2="195" stroke="#000" stroke-width="1.5"/>
+<text x="20" y="119" text-anchor="middle" font-size="12" transform="rotate(-90 20 119)">Vertical position (degrees)</text>
+<path d="M68 195L87.7 195L87.7 67L396 67" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<path d="M68 195L110.6 195L117.2 67L127 79.8L140.2 92.6L156.6 108L182.8 125.9L189.4 67L199.2 79.8L218.9 99L245.1 119.5L258.2 128.4L264.8 67L277.9 82.4L304.2 109.2L327.1 125.9L333.7 67L346.8 82.4L366.5 104.1L396 123.3" fill="none" stroke="#000" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="68" y="214" text-anchor="middle" font-size="10">0.0</text>
+<text x="133.6" y="214" text-anchor="middle" font-size="10">0.2</text>
+<text x="199.2" y="214" text-anchor="middle" font-size="10">0.4</text>
+<text x="264.8" y="214" text-anchor="middle" font-size="10">0.6</text>
+<text x="330.4" y="214" text-anchor="middle" font-size="10">0.8</text>
+<text x="396" y="214" text-anchor="middle" font-size="10">1.0</text>
+<text x="234" y="235" text-anchor="middle" font-size="12">Time (s)</text>
+<line x1="111" y1="252" x2="135" y2="252" stroke="#000" stroke-width="2"/>
+<text x="140" y="256" text-anchor="start" font-size="11">Eye</text>
+<line x1="233" y1="252" x2="257" y2="252" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="262" y="256" text-anchor="start" font-size="11">Target</text>
+</svg>

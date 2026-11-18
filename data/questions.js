@@ -1,4 +1,4 @@
-// A 2484-item BANK whose content mix matches the published USMLE Step 1 test
+// A 2524-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -6,29 +6,29 @@
 // ---------------------------------------------------------------------------
 // The percentage ranges live in reference/step1-specifications.json, recorded
 // from usmle.org on 2026-08-18 with the source URLs. System counts use the
-// largest-remainder allocation over the published range midpoints. At 2484
+// largest-remainder allocation over the published range midpoints. At 2524
 // items, paired system seats set the Communication and Practice-based
 // Learning counts. Medical Knowledge and Diagnosis divide the remaining
 // seats according to their published midpoints.
 //
 //   System                                                    n       %  range
-//   Human Development                                        49   1.97%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   269  10.83%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       294  11.84%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              245   9.86%  8-12
-//   Cardiovascular System                                    220   8.86%  7-11
-//   Respiratory & Renal/Urinary Systems                      318  12.80%  11-15
-//   Gastrointestinal System                                  196   7.89%  6-10
-//   Reproductive & Endocrine Systems                         343  13.81%  12-16
-//   Multisystem Processes & Disorders                        245   9.86%  8-12
-//   Biostatistics & Epidemiology/Population Health           122   4.91%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  183   7.37%  6-9
+//   Human Development                                        50   1.98%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   274  10.86%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       298  11.81%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              249   9.87%  8-12
+//   Cardiovascular System                                    224   8.87%  7-11
+//   Respiratory & Renal/Urinary Systems                      323  12.80%  11-15
+//   Gastrointestinal System                                  199   7.88%  6-10
+//   Reproductive & Endocrine Systems                         348  13.79%  12-16
+//   Multisystem Processes & Disorders                        249   9.87%  8-12
+//   Biostatistics & Epidemiology/Population Health           124   4.91%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  186   7.37%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 1619  65.18%  60-70
-//   Patient Care: Diagnosis                                   560  22.54%  20-25
-//   Communication and Interpersonal Skills                     183   7.37%  6-9
-//   Practice-based Learning & Improvement                      122   4.91%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 1645  65.17%  60-70
+//   Patient Care: Diagnosis                                   569  22.54%  20-25
+//   Communication and Interpersonal Skills                     186   7.37%  6-9
+//   Practice-based Learning & Improvement                      124   4.91%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -37968,5 +37968,617 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "“Send me a confidential list of your medicines first, and I’ll decide whether someone else needs to examine you.”" }
     ],
     answer: "D"
+  },
+  {
+    id: "q2485",
+    system: "human-development",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry"],
+    stem: "An 8-kg infant is gaining lean tissue during nutritional rehabilitation. A metabolic team estimates that the infant needs 1.0 g/kg/day of dietary protein for maintenance with the formula being used. The target rate of new tissue deposition adds 2.4 g of body protein per day. At the available energy intake, 60% of dietary protein consumed above maintenance is retained as new body protein. Which daily amount of protein from this formula would meet both the maintenance requirement and the specified growth target?",
+    options: [
+      { label: "A", text: "9.4 g" },
+      { label: "B", text: "10.4 g" },
+      { label: "C", text: "12.0 g" },
+      { label: "D", text: "13.3 g" },
+      { label: "E", text: "17.3 g" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q2486",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "pathology"],
+    stem: "A 5-year-old child has long-standing steatorrhea, poor growth and acanthocytes. Apolipoprotein B-containing lipoproteins are almost undetectable in plasma. Washed erythrocytes are unusually susceptible to hemolysis during a standardized oxidant challenge. Their glucose-6-phosphate dehydrogenase activity and reduced glutathione content are normal before the challenge. Brief incorporation of a lipid-soluble chain-breaking antioxidant into the membranes markedly reduces hemolysis without changing those cytosolic measurements. Which defect best explains this component of the red cell injury?",
+    options: [
+      { label: "A", text: "Decreased delivery of alpha-tocopherol to erythrocyte membranes" },
+      { label: "B", text: "Decreased erythrocyte glutathione production due to glycine deficiency" },
+      { label: "C", text: "Decreased NADPH production by glucose-6-phosphate dehydrogenase" },
+      { label: "D", text: "Decreased synthesis of spectrin in erythroid precursors" },
+      { label: "E", text: "Failure to absorb vitamin K for coagulation factor maturation" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q2487",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 17-year-old girl has recurrent prolonged nosebleeds, mild thrombocytopenia and a family history of mucosal bleeding. Her platelets agglutinate at a ristocetin concentration that produces little response in a healthy control. Because either an altered plasma ligand or an altered platelet receptor can produce this pattern, the laboratory prepares reciprocal mixtures of washed platelets and platelet-poor plasma. Platelet counts are standardized, and the same low ristocetin concentration is used in every mixture. The figure shows the results. Where is the primary abnormality, and how has its interaction with its partner changed?",
+    options: [
+      { label: "A", text: "Plasma von Willebrand factor; decreased binding to platelet glycoprotein Ib" },
+      { label: "B", text: "Plasma von Willebrand factor; increased binding to platelet glycoprotein Ib" },
+      { label: "C", text: "Platelet glycoprotein Ib; decreased binding to von Willebrand factor" },
+      { label: "D", text: "Platelet glycoprotein Ib; increased binding to von Willebrand factor" },
+      { label: "E", text: "Platelet integrin αIIbβ3; decreased binding to fibrinogen" }
+    ],
+    answer: "D",
+    media: { src: "img/q2487-plasma-cell-mixtures.svg", alt: "Low-dose agglutination is 4% with control platelets and control plasma, 7% with control platelets and patient plasma, 73% with patient platelets and control plasma, and 76% when both are from the patient." }
+  },
+  {
+    id: "q2488",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 26-year-old man presents with fever and a painful mass in his left groin. Four weeks earlier he noticed a small painless papule on the penis after a new sexual partnership. It developed a shallow erosion and was gone within several days, so he did not seek care. The groin mass appeared about two weeks later and has become progressively more tender. Examination now shows matted inguinal nodes with a fluctuant center; there are no current genital ulcers, generalized adenopathy or palm and sole lesions. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Chancroid" },
+      { label: "B", text: "Genital herpes" },
+      { label: "C", text: "Granuloma inguinale" },
+      { label: "D", text: "Lymphogranuloma venereum" },
+      { label: "E", text: "Primary syphilis" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q2489",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 10-month-old infant with recurrent fever, splenomegaly and cytopenias is evaluated for an inherited cytotoxic lymphocyte disorder. Natural killer cells contain a normal amount of immunoreactive perforin. During ordinary granule fusion, a protein on the inner granule membrane, CD107a, becomes briefly detectable on the cell surface. The patient's cells recognize target cells and form conjugates normally. After stimulation, however, few express surface CD107a compared with simultaneously tested healthy cells. Killing of the targets is also reduced. Which cellular process is most directly impaired by the defect indicated by these findings?",
+    options: [
+      { label: "A", text: "Assembly or release of cytotoxic granules at the target-facing membrane" },
+      { label: "B", text: "Binding of target cells to the natural killer cell" },
+      { label: "C", text: "Death receptor signaling within the target cell" },
+      { label: "D", text: "Perforin pore formation after normal granule release" },
+      { label: "E", text: "Synthesis of perforin protein before target recognition" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q2490",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "biochemistry"],
+    stem: "A 6-year-old boy with lifelong direct-antiglobulin-negative hemolytic anemia receives packed red cells for an acute fall in hemoglobin. The family is being evaluated because the cause of the anemia was never established before the child began to need intermittent transfusions. A red cell enzyme panel is performed two days after the latest transfusion using his peripheral blood. Although a sibling with a similar illness has markedly reduced erythrocyte pyruvate kinase activity, the child's measured activity is within the reference interval. His reticulocyte fraction is near the lower end of its reference interval at this visit, rather than markedly increased. The laboratory removes leukocytes before testing and verifies that the specimen was collected and stored correctly. Which feature of this specimen most limits using the result to exclude the familial disorder?",
+    options: [
+      { label: "A", text: "Activity from donor erythrocytes is included in the measured average" },
+      { label: "B", text: "Delayed processing caused loss of enzyme activity in the sample" },
+      { label: "C", text: "Enrichment of the tested population with very young patient red cells" },
+      { label: "D", text: "Residual leukocytes contributed most of the assayed activity" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q2491",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 53-year-old woman is monitored after repair of a ruptured cerebral aneurysm. Over two days her serum sodium falls from 139 to 126 mEq/L. Urine osmolality is 540 mOsm/kg and urine sodium concentration is 115 mEq/L. She has not received a diuretic or osmotic agent. Morning cortisol and thyroid function are normal. Because the spot urine results could occur with several disorders, the team reviews the flowsheets: cumulative urinary sodium loss substantially exceeds all administered sodium, urinary volume is high and body weight falls 2.4 kg. She has orthostatic tachycardia and a low directly measured circulating blood volume. There has been no diarrhea, bleeding or drainage from another site. Renal function is stable. Isotonic fluid and sodium replacement improve the orthostasis and serum sodium; after replacement is reduced, urinary sodium losses again exceed intake. Which process best explains her hyponatremia?",
+    options: [
+      { label: "A", text: "Central diabetes insipidus" },
+      { label: "B", text: "Cerebral salt wasting with extracellular volume contraction" },
+      { label: "C", text: "Glucocorticoid deficiency" },
+      { label: "D", text: "Primary polydipsia" },
+      { label: "E", text: "Syndrome of inappropriate antidiuresis as the sole disorder" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q2492",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 7-year-old girl in the Pacific Northwest becomes unsteady after returning from a camping trip. Over the next two days she develops ascending symmetric weakness and absent tendon reflexes. She remains alert and afebrile, without sensory loss, a sensory level, back pain or bowel dysfunction. An attached tick is discovered under her hair during the examination and is removed. No disease-specific medication is given. By the following morning she walks with minimal assistance, and her strength and reflexes soon return. Which diagnosis most likely explains the illness?",
+    options: [
+      { label: "A", text: "Acute flaccid myelitis" },
+      { label: "B", text: "Acute inflammatory demyelinating polyradiculoneuropathy" },
+      { label: "C", text: "Botulism" },
+      { label: "D", text: "Tick paralysis" },
+      { label: "E", text: "Transverse myelitis" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q2493",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 54-year-old woman with a small midbrain lesion is asked to shift her gaze from a central light to a stationary target above it. The figure shows vertical eye position during the first second after the target changes. Horizontal gaze shifts and sustained horizontal fixation remain normal. The same vertical abnormality occurs when the task is performed with one eye covered, and strength of elevation is normal on brief testing. Which structure best accounts for the abnormal component of the recording?",
+    options: [
+      { label: "A", text: "Abducens nucleus" },
+      { label: "B", text: "Interstitial nucleus of Cajal" },
+      { label: "C", text: "Lateral geniculate nucleus" },
+      { label: "D", text: "Paramedian pontine reticular formation" },
+      { label: "E", text: "Rostral interstitial nucleus of the medial longitudinal fasciculus" },
+      { label: "F", text: "Trochlear nerve" }
+    ],
+    answer: "B",
+    media: { src: "img/q2493-target-position.svg", alt: "A target jumps from 0 to +10 degrees and stays there. Eye position reaches +10 degrees rapidly, then repeatedly drifts toward +5 degrees and returns to +10 in brief corrective movements." }
+  },
+  {
+    id: "q2494",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["behavioral-sciences", "physiology"],
+    stem: "A healthy volunteer consistently reports hearing “ba” when an audio clip is played without a video. With the sound off, she identifies the matching silent mouth movement in a second clip as “ga.” The researcher synchronizes the unchanged “ba” audio with the “ga” mouth movement. On most trials she reports hearing “da.” The options she can report are the same in every condition, and she performs normally on pure-tone audiometry. Which process best explains the changed percept?",
+    options: [
+      { label: "A", text: "Auditory adaptation to a repeatedly presented pure tone" },
+      { label: "B", text: "Dominance of the auditory cue with no visual contribution" },
+      { label: "C", text: "Dominance of the visual cue with no auditory contribution" },
+      { label: "D", text: "Fusion of auditory and visual articulatory information" },
+      { label: "E", text: "Loss of peripheral cochlear frequency discrimination" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q2495",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "Healthy women receive two diets with the same calcium, sodium and energy content but different protein contents. During the higher-protein period, 24-hour urinary calcium excretion rises by 58 mg/day. The investigators initially consider greater skeletal loss as a possible source. Paired oral and intravenous calcium tracers instead show that the amount absorbed from the intestine has risen by approximately 65 mg/day. A model of the tracer data shows no increase in calcium released from bone, and the serum calcium concentration is stable. Which conclusion best accounts for the urinary change over this study period?",
+    options: [
+      { label: "A", text: "Additional absorbed dietary calcium can account for most of the increased urinary calcium" },
+      { label: "B", text: "An increase in bone mineral resorption is necessary to explain the higher urine value" },
+      { label: "C", text: "Calcium absorption fell because the two diets contained the same amount of calcium" },
+      { label: "D", text: "The urinary increase establishes a persistent negative skeletal calcium balance" },
+      { label: "E", text: "Urinary calcium cannot change without a sustained rise in serum calcium concentration" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q2496",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A dietitian assesses two older adults of similar body size after a prolonged period of low physical activity. On ordinary anthropometry, neither meets the clinic’s criterion for low thigh circumference. Both have stable renal function and similar hydration status, and neither has a primary neuromuscular disorder. The team is concerned that the outlined size might overestimate the muscle available for movement in one patient. Their mid-thigh cross-sectional muscle areas are similar on CT, but one patient generates substantially less knee-extension force. The figure shows the distribution of CT attenuation within the outlined muscle region in each patient. Both examinations used the same scanner and acquisition settings, and edema is absent. Within the plotted range, lipid lowers attenuation relative to lean muscle. Which patient has more lipid within the muscle region, and how does this affect the interpretation of equal cross-sectional areas?",
+    options: [
+      { label: "A", text: "Patient A; equal areas can include different amounts of contractile tissue" },
+      { label: "B", text: "Patient A; equal areas establish similar amounts of contractile tissue" },
+      { label: "C", text: "Patient B; equal areas can include different amounts of contractile tissue" },
+      { label: "D", text: "Patient B; equal areas establish similar amounts of contractile tissue" }
+    ],
+    answer: "C",
+    media: { src: "img/q2496-tissue-distribution.svg", alt: "Across attenuation bins 0–20, 20–40, 40–60 and 60–80 HU, regional percentages are 5, 15, 55 and 25 for A and 25, 45, 25 and 5 for B." }
+  },
+  {
+    id: "q2497",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology", "gross-anatomy-embryology"],
+    stem: "A 35-year-old man has six days of fever and worsening pain deep in his right buttock. He first noticed discomfort while running and stopped training, but it became severe even at rest. Passive internal rotation of the hip causes little pain. Flexion, abduction and external rotation together reproduce the pain posteriorly, as does gentle pelvic compression. Two blood culture sets grow Staphylococcus aureus. MRI obtained in the coronal plane shows fluid at the right sacroiliac articulation, with edema extending across the joint into the adjacent sacrum and ilium. Which diagnosis best accounts for these findings?",
+    options: [
+      { label: "A", text: "Axial spondyloarthritis" },
+      { label: "B", text: "Iliopsoas abscess" },
+      { label: "C", text: "Lumbar spondylodiscitis" },
+      { label: "D", text: "Septic arthritis of the hip" },
+      { label: "E", text: "Septic inflammation of the sacroiliac joint" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q2498",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 45-year-old mechanic feels a sudden pop at the front of his elbow when a heavy motor slips and pulls his flexed arm straight. Bruising spreads into the antecubital fossa. He can still bend the elbow, especially with the forearm pronated, but turning a screwdriver palm-up against resistance is markedly weak. On the injured side the examiner cannot hook a finger under the normally palpable distal cord when the patient actively supinates. Finger and wrist strength and cutaneous sensation are intact. Which injury is most likely?",
+    options: [
+      { label: "A", text: "Avulsion of the distal biceps tendon from the radial tuberosity" },
+      { label: "B", text: "Avulsion of the triceps tendon from the olecranon" },
+      { label: "C", text: "Isolated injury to the brachialis insertion on the ulna" },
+      { label: "D", text: "Posterior interosseous nerve injury near the supinator" },
+      { label: "E", text: "Proximal long-head biceps tendon rupture" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q2499",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 22-year-old man has hypertension in both arms. Repeated thigh systolic pressure is only 12 mm Hg lower. Imaging nevertheless shows a short, severe narrowing just beyond the origin of the left subclavian artery. Doppler interrogation of the descending aorta shows slowed systolic upstroke and forward flow continuing through diastole. Enlarged intercostal vessels receive blood from branches proximal to the narrowing and join the descending aorta below it. Why can the resting arm-to-leg systolic difference underestimate the anatomic severity of the narrowing?",
+    options: [
+      { label: "A", text: "Additional flow reaches the distal aorta through parallel arterial channels" },
+      { label: "B", text: "An arm artery supplied beyond the isthmic narrowing lowers the measured proximal pressure" },
+      { label: "C", text: "Elevated resting leg arteriolar resistance increases the gradient across the narrowing" },
+      { label: "D", text: "Increased venous capacitance in the legs raises distal systolic arterial pressure" },
+      { label: "E", text: "The distal Doppler pattern reflects isolated aortic regurgitation" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q2500",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A pathologist studies a recently thrombosed coronary artery from a 43-year-old woman. Serial sections through the site of thrombus attachment show smooth muscle cells and proteoglycan-rich matrix immediately below the lumen. Endothelial staining is absent directly under the thrombus but present on the adjacent luminal surface. A continuous layer of collagenous tissue separates the thrombus from the deeper plaque throughout the sampled area. Which lesion most directly initiated the thrombus at this site?",
+    options: [
+      { label: "A", text: "A calcified nodule protruding into the lumen" },
+      { label: "B", text: "Dissection with entry of blood into the arterial media" },
+      { label: "C", text: "Embolization of a preformed thrombus from the left atrium" },
+      { label: "D", text: "Plaque rupture with exposure of a lipid-rich core" },
+      { label: "E", text: "Superficial erosion exposing subendothelial plaque matrix" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q2501",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 62-year-old woman with a newly widened QRS complex undergoes echocardiographic strain imaging. Coronary perfusion and segmental myocardial viability are preserved. The figure shows length change in two midventricular wall segments from QRS onset. Negative strain denotes shortening relative to starting length; upward movement means lengthening relative to the preceding instant. In left bundle branch block, early septal activation can shorten the septum before the lateral wall develops substantial force. Which trace is septal, and what happens to that segment while the late wall is shortening most rapidly?",
+    options: [
+      { label: "A", text: "Trace A; it lengthens as the late wall shortens" },
+      { label: "B", text: "Trace A; it shortens further as the late wall shortens" },
+      { label: "C", text: "Trace B; it lengthens as the late wall shortens" },
+      { label: "D", text: "Trace B; it shortens further as the late wall shortens" }
+    ],
+    answer: "A",
+    media: { src: "img/q2501-regional-length.svg", alt: "Trace A falls from 0 to about −8% early and returns toward −1% as trace B falls later from about +3% to −15%." }
+  },
+  {
+    id: "q2502",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A patient with severe mitral regurgitation undergoes hemodynamic assessment during a brief reduction in systemic vascular resistance. Heart rate and left ventricular end-diastolic volume remain stable. Total left ventricular stroke volume is 92 mL both before and during the intervention. Forward aortic stroke volume rises from 48 to 65 mL. There is no intracardiac shunt or aortic regurgitation, and no new change in mitral leaflet anatomy. Which change in systolic flow best reconciles these observations?",
+    options: [
+      { label: "A", text: "An additional 17 mL per beat enters the left atrium through the mitral valve" },
+      { label: "B", text: "An additional 17 mL per beat leaves through a newly formed ventricular shunt" },
+      { label: "C", text: "Forward and regurgitant flow both rise by 17 mL per beat" },
+      { label: "D", text: "Regurgitant volume falls by 17 mL per beat as forward ejection becomes more favorable" },
+      { label: "E", text: "Total forward systemic stroke volume remains 48 mL despite greater aortic flow" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q2503",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 57-year-old woman started automated peritoneal dialysis two weeks ago. She develops dyspnea during the overnight dwell and notices that several exchanges return substantially less fluid than was infused. She has no fever or chest pain. Examination shows decreased breath sounds on the right with no leg edema. Chest radiography shows a large right pleural effusion and a clear left lung. Echocardiography shows preserved ventricular function. There is no previous history of congestive heart failure or chronic liver disease. After the initial therapeutic drainage her breathlessness subsides, then recurs during the next peritoneal dwell. The clear pleural fluid has low protein and lactate dehydrogenase. Simultaneously measured pleural glucose is 268 mg/dL and serum glucose is 105 mg/dL. Her dialysis solution contains dextrose. Which explanation best accounts for the effusion?",
+    options: [
+      { label: "A", text: "A chylous leak from the thoracic duct" },
+      { label: "B", text: "An infected parapneumonic effusion" },
+      { label: "C", text: "Fluid transfer from the peritoneal cavity through a diaphragmatic communication" },
+      { label: "D", text: "Increased pulmonary venous hydrostatic pressure from left heart failure" },
+      { label: "E", text: "Pleural infiltration by a metastatic malignancy" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q2504",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "A drug is present at a stable total plasma concentration of 10 mg/L, of which 20% is unbound. Glomerular filtration rate is 100 mL/min. A timed urine collection shows excretion of unchanged drug at 0.50 mg/min. There is no renal metabolism or synthesis of the drug, and the protein-bound fraction is not filtered. Which change in tubular handling accounts for the difference between actual excretion and glomerular filtration of this drug?",
+    options: [
+      { label: "A", text: "Net reabsorption of 0.30 mg/min" },
+      { label: "B", text: "Net reabsorption of 0.50 mg/min" },
+      { label: "C", text: "Net secretion of 0.20 mg/min" },
+      { label: "D", text: "Net secretion of 0.30 mg/min" },
+      { label: "E", text: "Net secretion of 0.50 mg/min" },
+      { label: "F", text: "No net tubular transport" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q2505",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 64-year-old man undergoes partial nephrectomy for an incidentally discovered enhancing renal mass. The lesion is tan-brown, well circumscribed and confined to the kidney. It consists of small nests of uniform polygonal cells with abundant finely granular eosinophilic cytoplasm. Their nuclei are round with smooth contours. Perinuclear clearing, conspicuous cell borders and irregular wrinkled nuclei are absent. Cytokeratin 7 staining highlights only scattered individual tumor cells. Electron microscopy shows that mitochondria occupy much of the cytoplasm. Which diagnosis is most likely?",
+    options: [
+      { label: "A", text: "Chromophobe renal cell carcinoma" },
+      { label: "B", text: "Clear cell renal cell carcinoma" },
+      { label: "C", text: "Collecting duct carcinoma" },
+      { label: "D", text: "Papillary renal cell carcinoma" },
+      { label: "E", text: "Renal oncocytoma" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q2506",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "biochemistry"],
+    stem: "A healthy volunteer pedals a cycle ergometer while the workload increases gradually. A metabolic cart measures oxygen uptake and carbon dioxide output independently from inspired and expired gas. There is no change in the inspired gas mixture. The figure shows the relation between the two measured quantities. At approximately what oxygen uptake does carbon dioxide output begin to rise more steeply, and which process best explains the excess carbon dioxide above the earlier relationship?",
+    optionHeaders: ["Oxygen uptake", "Process"],
+    options: [
+      { label: "A", text: "0.8 L/min, Bicarbonate buffering of accumulating acid", cells: ["0.8 L/min", "Bicarbonate buffering of accumulating acid"] },
+      { label: "B", text: "0.8 L/min, Increased oxygen binding to hemoglobin", cells: ["0.8 L/min", "Increased oxygen binding to hemoglobin"] },
+      { label: "C", text: "1.2 L/min, Bicarbonate buffering of accumulating acid", cells: ["1.2 L/min", "Bicarbonate buffering of accumulating acid"] },
+      { label: "D", text: "1.2 L/min, Greater reliance on fatty acid oxidation", cells: ["1.2 L/min", "Greater reliance on fatty acid oxidation"] },
+      { label: "E", text: "1.6 L/min, Greater reliance on fatty acid oxidation", cells: ["1.6 L/min", "Greater reliance on fatty acid oxidation"] }
+    ],
+    answer: "C",
+    media: { src: "img/q2506-exercise.svg", alt: "Oxygen uptake values of 0.4, 0.8, 1.2, 1.6 and 2.0 L/min correspond to carbon dioxide outputs of 0.31, 0.65, 0.99, 1.57 and 2.15 L/min. Measurements between these points follow the connecting lines." }
+  },
+  {
+    id: "q2507",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology", "biochemistry"],
+    stem: "A dialysis patient with anemia receives an oral agent that increases endogenous erythropoietin. Iron stores are adequate and the patient has had no bleeding. In an accompanying study of cells maintained at the same normal oxygen tension, exposure to the agent leads to a rapid increase in hypoxia-inducible factor alpha protein, without a measurable increase in its messenger RNA. Which event would best explain these findings?",
+    options: [
+      { label: "A", text: "Activation of VHL-dependent ubiquitination of HIF-alpha" },
+      { label: "B", text: "Increased hydroxylation of HIF-alpha proline residues" },
+      { label: "C", text: "Inhibition of HIF-alpha translation initiation" },
+      { label: "D", text: "Reduced prolyl hydroxylation of HIF-alpha" },
+      { label: "E", text: "Suppression of erythropoietin receptor signaling in marrow" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q2508",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 68-year-old man has three episodes of acute pancreatitis in 14 months. He no longer drinks alcohol, his fasting triglyceride concentration is normal, and repeated ultrasonography shows no gallstones. Between attacks he has little pain and regains his appetite. MR cholangiopancreatography now shows uniform dilation of much of the main pancreatic duct, with short papillary projections into the lumen and no obstructing calculus. One small side branch is also dilated and communicates with the main duct. There is no dominant solid mass or capsule around the dilated area. During endoscopy the papillary orifice is patulous and intermittently extrudes thick mucus. Which diagnosis best explains the recurrent pancreatitis and ductal findings?",
+    options: [
+      { label: "A", text: "Intraductal papillary mucinous neoplasm" },
+      { label: "B", text: "Mucinous cystic neoplasm" },
+      { label: "C", text: "Pancreatic ductal adenocarcinoma" },
+      { label: "D", text: "Pancreatic pseudocyst" },
+      { label: "E", text: "Serous cystadenoma" },
+      { label: "F", text: "Solid pseudopapillary neoplasm" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q2509",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "pathology", "physiology"],
+    stem: "A 9-year-old girl is referred for microcytic anemia first noted in infancy. Her diet includes meat and iron-fortified cereals. A younger brother has similar indices. There is no gastrointestinal bleeding, celiac screening is negative with normal total IgA, and repeated inflammatory markers are normal. During supervised oral iron therapy, transferrin saturation changes little and hemoglobin remains low. Intravenous iron produces a slow partial rise in hemoglobin, although transferrin saturation remains below normal. She has not been transfused. Her parents wonder why oral iron is poorly used even with adequate dietary intake. Which regulatory abnormality would best unify the findings?",
+    options: [
+      { label: "A", text: "Decreased hepcidin secretion despite depleted iron stores" },
+      { label: "B", text: "Deficient hepcidin binding to ferroportin" },
+      { label: "C", text: "Excess hepcidin signaling despite low circulating iron" },
+      { label: "D", text: "Increased erythroferrone suppression of hepatic hepcidin" },
+      { label: "E", text: "Persistent ferroportin expression on iron-recycling macrophages" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q2510",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "pathology", "immunology"],
+    stem: "A 51-year-old kidney transplant recipient takes tacrolimus, mycophenolate and prednisone. He feels well, but routine testing has shown persistent aminotransferase elevation for four months. His postoperative course had otherwise been uncomplicated, and there has been no hypotensive episode or rejection requiring an increase in glucocorticoids. The bilirubin concentration and biliary ultrasonography are normal. Maintenance drug doses have been stable, and review of his chart shows normal liver enzyme concentrations before transplantation. Hepatitis B surface antigen and hepatitis C RNA are undetectable. His serum is negative for IgM antibody to hepatitis E virus. The laboratory detects hepatitis E RNA in a current plasma sample. To clarify the timing, it also tests a stored plasma sample drawn when the aminotransferases first rose four months earlier; hepatitis E RNA is present there as well. Neither sample was drawn after immunoglobulin administration. Which interpretation best accounts for the findings?",
+    options: [
+      { label: "A", text: "A remote cleared infection with residual IgG-mediated liver injury" },
+      { label: "B", text: "Chronic hepatitis E with an attenuated antibody response" },
+      { label: "C", text: "Newly acquired acute hepatitis E during the last month" },
+      { label: "D", text: "Passive transfer of hepatitis E antibodies" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q2511",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "genetics"],
+    stem: "A woman and her mother have developed thyrotoxicosis in the first trimester of each pregnancy, with normal thyroid function between pregnancies. Neither has TSH receptor antibodies. The woman’s hCG concentrations during the episodes were appropriate for gestational age. In a receptor study, cells express equal amounts of either her TSH receptor or a comparison receptor. Responses to TSH are similar, but responses to hCG differ as shown in the figure. At half-maximal signaling, approximately what concentration of hCG do the patient’s receptors require relative to the comparison receptors, and what accounts for thyroid stimulation in pregnancy?",
+    optionHeaders: ["Concentration required", "Reason for stimulation"],
+    options: [
+      { label: "A", text: "One-hundredth, Enhanced responsiveness to hCG", cells: ["One-hundredth", "Enhanced responsiveness to hCG"] },
+      { label: "B", text: "One-tenth, Enhanced responsiveness to hCG", cells: ["One-tenth", "Enhanced responsiveness to hCG"] },
+      { label: "C", text: "One-tenth, Excess placental hCG production", cells: ["One-tenth", "Excess placental hCG production"] },
+      { label: "D", text: "Tenfold, Reduced responsiveness to hCG", cells: ["Tenfold", "Reduced responsiveness to hCG"] },
+      { label: "E", text: "The same, Excess placental hCG production", cells: ["The same", "Excess placental hCG production"] }
+    ],
+    answer: "B",
+    media: { src: "img/q2511-ligand.svg", alt: "On a logarithmic hCG concentration axis the patient curve reaches 50% response at 10 units, while the comparison curve reaches 50% at 100 units. Both increase with concentration." }
+  },
+  {
+    id: "q2512",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "genetics"],
+    stem: "A 24-year-old man has an elevated total thyroxine concentration on testing before a research study. He has no palpitations, weight change, tremor or goiter, and takes no medication or supplements. His father reports repeatedly being told he had high thyroid levels despite never receiving treatment. In the son, TSH is normal. One automated assay reports an elevated free thyroxine concentration, but free thyroxine measured after equilibrium dialysis is normal. Thyroxine-binding globulin and albumin concentrations are both normal. To investigate the discrepancy, the laboratory separates his serum proteins after adding a small amount of labeled thyroxine. A larger share of label migrates with albumin than it does in a control serum containing the same concentrations of carrying proteins. Which alteration best explains these observations?",
+    options: [
+      { label: "A", text: "Decreased affinity of albumin for thyroxine" },
+      { label: "B", text: "Increased affinity of albumin for thyroxine" },
+      { label: "C", text: "Increased concentration of thyroxine-binding globulin" },
+      { label: "D", text: "Resistance of pituitary cells to thyroid hormone" },
+      { label: "E", text: "TSH-independent secretion of thyroid hormone" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q2513",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "pathology"],
+    stem: "A 56-year-old woman with type 1 diabetes has gradually required larger insulin doses despite stable meals and activity. Review of her meter shows that both fasting and mealtime glucose values had been high, and her pen delivers the prescribed volume on inspection. For years she has preferred one painless area on the abdominal wall for nearly every injection. A diabetes educator palpates a firm, sharply defined subcutaneous mass at this location and helps her rotate to unaffected skin. Her insulin requirement falls promptly, and a dose that had been adequate at the old site now causes symptomatic hypoglycemia. Biopsy of the mass shows extracellular deposits with apple-green birefringence under polarized light after Congo red staining. Serum and urine immunofixation are negative, kidney function is stable and she has no evidence of amyloid in other organs. Which protein most likely formed the local deposits, and how did movement to the new site change the fraction of each dose reaching the circulation?",
+    optionHeaders: ["Amyloid precursor", "Fraction absorbed"],
+    options: [
+      { label: "A", text: "Amylin, Decreased", cells: ["Amylin", "Decreased"] },
+      { label: "B", text: "Amylin, Increased", cells: ["Amylin", "Increased"] },
+      { label: "C", text: "Immunoglobulin light chain, Increased", cells: ["Immunoglobulin light chain", "Increased"] },
+      { label: "D", text: "Insulin, Decreased", cells: ["Insulin", "Decreased"] },
+      { label: "E", text: "Insulin, Increased", cells: ["Insulin", "Increased"] },
+      { label: "F", text: "Transthyretin, Decreased", cells: ["Transthyretin", "Decreased"] }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q2514",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "pathology", "physiology"],
+    stem: "A 5-week-old infant has poor weight gain, vomiting and a persistently low blood pressure. Serum sodium is 125 mEq/L and potassium is 6.3 mEq/L. Urinary sodium remains high despite volume depletion. Plasma renin activity is markedly increased. Cortisol responds normally to ACTH, 17-hydroxyprogesterone is normal, and androstenedione is not elevated. Steroid profiling shows high 18-hydroxycorticosterone with very low aldosterone. Which adrenal enzyme activity is most directly impaired?",
+    options: [
+      { label: "A", text: "Adrenal 11β-hydroxylase in the cortisol pathway" },
+      { label: "B", text: "Aldosterone synthase C-18 hydroxylase activity" },
+      { label: "C", text: "Aldosterone synthase C-18 oxidase activity" },
+      { label: "D", text: "Cholesterol side-chain cleavage enzyme activity" },
+      { label: "E", text: "Steroid 21-hydroxylase in the mineralocorticoid pathway" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q2515",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A lactating woman who eats little seafood has replaced iodized salt with an unfortified salt. She exclusively breastfeeds her infant. Her TSH and free thyroxine are normal, but testing in a nutrition study shows low breast milk iodine. After she increases dietary iodine, the iodide concentration in her milk rises substantially. Simultaneous measurements show a milk concentration many times higher than the free iodide concentration in plasma. Which process best explains how her dietary intake influences her infant’s iodine supply?",
+    options: [
+      { label: "A", text: "Cleavage of circulating thyroglobulin inside milk ducts" },
+      { label: "B", text: "Deiodination of maternal thyroxine imported into mammary cells" },
+      { label: "C", text: "Diffusion of free iodide until milk and plasma concentrations equilibrate" },
+      { label: "D", text: "Sodium-coupled uptake of iodide into mammary epithelial cells" },
+      { label: "E", text: "Ultrafiltration of plasma iodide with the aqueous fraction of milk" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q2516",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 39-year-old woman in coastal Texas has 8 days of fever, headache, myalgias and anorexia. She volunteers at a shelter that recently treated several cats for fleas and has seen opossums in the alley behind it. Four days into the illness she developed a faint truncal rash that spread to the proximal limbs. Examination reveals no inoculation eschar. There is mild thrombocytopenia and an increase in aminotransferases. Blood cultures are negative. Paired sera collected four weeks apart later show an eightfold rise in typhus-group antibody, with no corresponding rise against spotted-fever group antigens. She recalls a neighbor with a similar febrile illness during the same season, but no household member has become ill and she has not stayed in crowded temporary housing. She has not traveled outside the state or had exposure to body lice. Which diagnosis best accounts for this illness?",
+    options: [
+      { label: "A", text: "Epidemic typhus" },
+      { label: "B", text: "Human monocytic ehrlichiosis" },
+      { label: "C", text: "Leptospirosis" },
+      { label: "D", text: "Murine typhus" },
+      { label: "E", text: "Rocky Mountain spotted fever" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q2517",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "In a nutrition experiment, an isolated, perfused segment of healthy small intestine receives a meal containing carbon-labeled glutamate. No liver is attached, and tracer-free perfusate enters through the mesenteric artery. Over a fixed interval investigators measure loss of tracer from the lumen and collect all venous outflow from the segment. The figure shows recovery of the tracer carbon. The last two bars represent mutually exclusive forms in that outflow. Of the tracer carbon that disappeared from the lumen, approximately what percentage was recovered as converted products in the venous outflow, and what process accounts for that recovery?",
+    optionHeaders: ["Fraction of luminal disappearance", "Process"],
+    options: [
+      { label: "A", text: "15%, Intestinal metabolism", cells: ["15%", "Intestinal metabolism"] },
+      { label: "B", text: "48%, Intestinal metabolism", cells: ["48%", "Intestinal metabolism"] },
+      { label: "C", text: "59%, Hepatic metabolism", cells: ["59%", "Hepatic metabolism"] },
+      { label: "D", text: "59%, Intestinal metabolism", cells: ["59%", "Intestinal metabolism"] },
+      { label: "E", text: "73%, Intestinal metabolism", cells: ["73%", "Intestinal metabolism"] }
+    ],
+    answer: "D",
+    media: { src: "img/q2517-recovery.svg", alt: "Tracer carbon as a percentage of the administered dose: lost from the lumen, 82%; recovered in venous outflow as unchanged glutamate, 12%; recovered in venous outflow as CO₂ and other metabolites, 48%." }
+  },
+  {
+    id: "q2518",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "biochemistry", "pathology"],
+    stem: "A 57-year-old man receives his first course of fluorouracil for colon cancer. Despite a verified standard dose, he develops unexpectedly severe mucositis, diarrhea and neutropenia early in treatment. Pretreatment kidney and liver tests were normal. A retained sample shows markedly increased plasma uracil relative to dihydrouracil. Which change most directly accounts for the unusually severe reaction to fluorouracil?",
+    options: [
+      { label: "A", text: "Accelerated activation of fluorouracil to cytotoxic nucleotides" },
+      { label: "B", text: "Decreased clearance of active fluorouracil nucleotides" },
+      { label: "C", text: "Decreased reductive inactivation of fluorouracil" },
+      { label: "D", text: "Enhanced inhibition of thymidylate synthase by active metabolite" },
+      { label: "E", text: "Increased renal filtration of unchanged fluorouracil" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q2519",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "histology-cell-biology", "pathology"],
+    stem: "A 52-year-old woman reports that minor trauma produces tense blisters over her knuckles and elbows. Healed areas contain thin scars and tiny white keratin cysts. She had no blistering during childhood, and no family member is affected. Biopsy shows a subepidermal split with linear IgG at the basement membrane zone. On a salt-split skin substrate, the patient’s IgG binds the dermal floor. Additional studies localize binding below the lamina densa to fibrils that tether it to the underlying connective tissue. Which protein is the most likely target?",
+    options: [
+      { label: "A", text: "Collagen VII" },
+      { label: "B", text: "Collagen XVII (BP180)" },
+      { label: "C", text: "Desmoglein 1" },
+      { label: "D", text: "Keratin 14" },
+      { label: "E", text: "Laminin 332" },
+      { label: "F", text: "Plectin" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q2520",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Investigators fit a linear regression relating a baseline score to a continuous follow-up measurement. The figure shows the fitted mean and two sets of 95% limits derived from the same model. One set describes uncertainty in the conditional mean, and the other is for a single new patient with a known baseline score. The usual linear model assumptions apply. For a new patient with a baseline score of 4, which interval is appropriate, and how much greater is its half-width than that of the other interval?",
+    optionHeaders: ["Interval", "Excess half-width"],
+    options: [
+      { label: "A", text: "Inner limits, 1 unit", cells: ["Inner limits", "1 unit"] },
+      { label: "B", text: "Inner limits, 3 units", cells: ["Inner limits", "3 units"] },
+      { label: "C", text: "Outer limits, 3 units", cells: ["Outer limits", "3 units"] },
+      { label: "D", text: "Outer limits, 4 units", cells: ["Outer limits", "4 units"] },
+      { label: "E", text: "Outer limits, 6 units", cells: ["Outer limits", "6 units"] }
+    ],
+    answer: "C",
+    media: { src: "img/q2520-ranges.svg", alt: "Two nested intervals surround a rising regression line. At a baseline score of 4, the center is 12, the inner limits are 11 and 13, and the outer limits are 8 and 16." }
+  },
+  {
+    id: "q2521",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "An outreach program randomly assigns eligible patients to receive either an invitation with direct appointment scheduling or a standard notice. Treatment remains available to either group. Investigators assume that the scheduling invitation influences events only through treatment uptake and never causes someone who otherwise would have received treatment to forgo it. There is complete follow-up. Treatment rates are 60% with direct scheduling and 40% with the standard notice. Event risks are 8% and 10%, respectively. What is the estimated absolute reduction in event risk from treatment among patients whose decision to receive it changed because of the invitation?",
+    options: [
+      { label: "A", text: "2 percentage points" },
+      { label: "B", text: "3.3 percentage points" },
+      { label: "C", text: "5 percentage points" },
+      { label: "D", text: "10 percentage points" },
+      { label: "E", text: "20 percentage points" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q2522",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A woman who is blind arrives at the hospital with her trained guide dog for elective surgery. Her dog is housebroken and under her control. She manages its needs independently when awake. The admissions clerk has told her that animals must be taken home because today’s operation requires a sterile room. She understands that the dog cannot enter the operating room but usually relies on it in unfamiliar public areas. Her sister lives nearby and has offered to help. What is the most appropriate response from the receiving clinician?",
+    options: [
+      { label: "A", text: "“Have your sister take the dog as soon as she arrives; we can provide a sighted escort through the rest of your stay.”" },
+      { label: "B", text: "“I’ll ask the operating room whether the dog may stay behind the anesthesia screen with your sister.”" },
+      { label: "C", text: "“Let’s plan where your dog can stay with you and when your sister can care for it while you’re in surgery or recovering.”" },
+      { label: "D", text: "“Your dog can come back to the hospital once your surgeon signs a new order for its use on the ward.”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q2523",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A man who received a deceased-donor kidney 9 months ago asks his nephrologist for the name and address of the donor’s parents. “I want them to know I’m doing well. The gift changed my life, and I want to tell them myself.” He has written a short note describing his recovery and has included a return address in case the family wants to reply. He adds that he would understand if the family does not want to write back, but he is concerned that an unsigned note may seem impersonal. The transplant program permits initial nonidentifying correspondence through its coordinating organization. Direct exchange of identities requires agreement from both parties. What is the most appropriate response?",
+    options: [
+      { label: "A", text: "“Ask the transplant office whether the family has opted out. Otherwise, your permission allows us to exchange addresses.”" },
+      { label: "B", text: "“Keep the letter for now and wait for the family to reach out before you send anything.”" },
+      { label: "C", text: "“Let’s send the letter with your return address so the family can make its own decision about a reply.”" },
+      { label: "D", text: "“The coordinator can help send your thanks without identifying details and explain how later contact works if both sides want it.”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q2524",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient recovering from a large surgical wound hopes to return home tomorrow. The plan calls for a complex daily dressing change, and the team has assumed that his spouse will perform it between clinic visits. The spouse attends teaching and accurately explains why each step is needed. During two supervised practice changes, however, her longstanding hand tremor prevents her from handling the supplies without contaminating them. She says, “I want him home. I’ve been taking care of him for years, but my hands just won’t do this.” The patient can neither see nor reach the wound. She is willing to check the wound and help her spouse get to clinic but doubts she can overcome her tremor with additional written instructions. Home nursing may be available in their area, but no referral has been placed. Which response should the clinician make before finalizing the discharge plan?",
+    options: [
+      { label: "A", text: "“Because you can explain the steps, use the printed checklist for the first change at home and call if it becomes difficult.”" },
+      { label: "B", text: "“Continue practicing tonight. We can arrange the scheduled clinic visit and ask how the dressing changes went then.”" },
+      { label: "C", text: "“Let’s work out who can safely do the changes, including whether nursing help is available, before we count on you to do them.”" },
+      { label: "D", text: "“Since hands-on care is difficult, I’ll tell the team that he needs inpatient care until the wound has healed.”" },
+      { label: "E", text: "“Your spouse can watch each change closely and point out any breaks in technique as you go.”" }
+    ],
+    answer: "C"
   }
 ];
