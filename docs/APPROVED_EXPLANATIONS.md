@@ -1,5 +1,12 @@
 # Approved explanation content
 
+Logan Nye approved 501 explanations for production on November 17, 2026
+(Pacific), at 05:25:38.036 UTC on November 18. The approved manifest contains
+841 of the 844 questions. Each new entry records the reviewed revision
+`13a0e6c44b5e00e319049a55159ba1e11374021c` from PR #113 and its packet's
+SHA-256 digest. The three exceptions are q181, q492, and q637. See
+`docs/EXPLANATION_REVIEW_PACKETS.md` for the reviewed packet membership.
+
 **q805–q844 approved, November 17, 2026 (Pacific).** Logan Nye requested
 publication of all 40 at 02:26:15.012 UTC on November 18. The manifest
 records the reviewed revision `03155a5` from PR #112 and the SHA-256 of the
