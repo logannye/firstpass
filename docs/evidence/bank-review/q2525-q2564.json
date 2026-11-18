@@ -1,0 +1,259 @@
+{
+  "range": [
+    2525,
+    2564
+  ],
+  "reviewedRevision": "ebf49ad64dd0bf5eb6a60350dc2eaf6186381d24",
+  "reviewedAt": "2026-11-18T19:23:42Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "bf3f56be19ec7a7cbb620e2cd57781114bca0bf93ba11ed2a06a845ed8c6dc81",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 57,
+    "caseOrSupplementalSource": 182
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 56,
+    "quartiles": [
+      78,
+      90,
+      118
+    ],
+    "maximum": 145,
+    "optionMedian": 6,
+    "choices": {
+      "5": 29,
+      "4": 6,
+      "6": 5
+    },
+    "figures": 7,
+    "tables": 2,
+    "labs": 3,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q2525",
+      "selected": "B",
+      "reason": "735 total entering minus 45 from oxidation minus 610 transferred in human milk yields 80 g/day from other oral sources."
+    },
+    {
+      "id": "q2526",
+      "selected": "E",
+      "reason": "Only grain nonheme iron carries label, incorporation and ascorbate are comparable, so greater isotope recovery with pork supports enhanced absorption of grain iron without identifying a unique responsible molecule."
+    },
+    {
+      "id": "q2527",
+      "selected": "A",
+      "reason": "The early post-transfusion response tracks a specific donor platelet glycoprotein epitope even among otherwise compatible, equally dosed units. Serum reactivity to the isolated glycoprotein supports a platelet-specific alloantibody rather than nonimmune consumption."
+    },
+    {
+      "id": "q2528",
+      "selected": "E",
+      "reason": "Tissue effacement, proliferation centers and a typical CD5/CD23-positive clone with fewer than 5 × 10⁹ circulating clonal B cells and no marrow cytopenia fit SLL rather than blood-defined CLL or MBL."
+    },
+    {
+      "id": "q2529",
+      "selected": "C",
+      "reason": "A reversible cold precipitate in plasma alone suggests cryofibrinogen, which is depleted when plasma clots to form serum."
+    },
+    {
+      "id": "q2530",
+      "selected": "B",
+      "reason": "Hydrocephalus, periventricular calcification and chorioretinitis with maternal house-mouse exposure, negative CMV and toxoplasmosis tests and few extracerebral signs suggest congenital lymphocytic choriomeningitis virus."
+    },
+    {
+      "id": "q2531",
+      "selected": "C",
+      "reason": "Accurate detection of either side alone and of a leading left stimulus preserves baseline hearing. Loss of left awareness specifically during simultaneous competing stimulation after right hemispheric injury indicates auditory extinction."
+    },
+    {
+      "id": "q2532",
+      "selected": "B",
+      "reason": "Resting right wrist oscillation is 6 Hz. It changes to 3 Hz and 5 Hz during the respective imposed left-hand rhythms, demonstrating entrainment."
+    },
+    {
+      "id": "q2533",
+      "selected": "D",
+      "reason": "Intermittent monocular oscillopsia with fine intorsion and depression of that eye is superior oblique myokymia."
+    },
+    {
+      "id": "q2534",
+      "selected": "A",
+      "reason": "The stable head tilt is +25° and the eye plateaus near −4°, compensating 4/25 = 0.16 in the opposing direction. The sustained tilt signal is otolithic."
+    },
+    {
+      "id": "q2535",
+      "selected": "D",
+      "reason": "Arginase releases the guanidino carbon in urea. The remaining five-carbon ornithine can be converted via glutamate semialdehyde/P5C into proline."
+    },
+    {
+      "id": "q2536",
+      "selected": "A",
+      "reason": "The ratios are 0.2/10 = 2% and 9/24 = 37.5%. The rising excreted fraction indicates proportionately less complete reabsorption."
+    },
+    {
+      "id": "q2537",
+      "selected": "A",
+      "reason": "A tense cloudy superficial bulla on the distal volar pad with streptococcal morphology, without painful tense pulp, involved nail folds or herpetic vesicles, fits blistering distal dactylitis."
+    },
+    {
+      "id": "q2538",
+      "selected": "D",
+      "reason": "The grip view selectively widens the right scaphoid–lunate interval to about 5.1 mm while the opposite wrist and lunotriquetral intervals stay near 2 mm."
+    },
+    {
+      "id": "q2539",
+      "selected": "D",
+      "reason": "An upper tracking limit of 60,000/500 = 120 bpm causes pacemaker Wenckebach as sensed atrial events outpace permitted ventricular tracking. Capture and eligible P sensing are preserved."
+    },
+    {
+      "id": "q2540",
+      "selected": "C",
+      "reason": "B is negative specifically during ventricular systole, reversing blood toward the vein from the atrium. A has an antegrade systolic component; both have similar diastolic flow."
+    },
+    {
+      "id": "q2541",
+      "selected": "E",
+      "reason": "The native table shows a rise from 66% in the upper SVC to 84% in the lower SVC. Oxygenated pulmonary venous return entering the lower SVC explains this localized step-up followed by slight dilution in the atrium. The upper septal defect is compatible with a sinus venosus defect. Systemic venous tributaries do not supply sufficiently oxygenated blood, and a ductus at the pulmonary artery would cause a downstream step-up."
+    },
+    {
+      "id": "q2542",
+      "selected": "E",
+      "reason": "Ipsilateral urinary leak, pleural creatinine 7.5 times serum, acidic low-protein fluid and resolution after diversion support urinothorax."
+    },
+    {
+      "id": "q2543",
+      "selected": "D",
+      "reason": "The native table gives urine sodium plus potassium of 25 against a plasma sodium of 125 and urine flow of 4 mL/min. The electrolyte-free component is 4 × (1 − 25/125) = 3.2 mL/min. Renal loss of water in excess of these electrolytes tends to increase plasma sodium. Urea is excluded from the electrolyte-free calculation."
+    },
+    {
+      "id": "q2544",
+      "selected": "B",
+      "reason": "First-pass IV perfusion particles are trapped almost exclusively in the connected left lung. The right vascular bed receives systemic collateral blood, visible with contrast but not effectively labeled by first-pass particles."
+    },
+    {
+      "id": "q2545",
+      "selected": "B",
+      "reason": "Total DLCO falls from 24 to 18, while its ratio to accessible alveolar volume rises from 4 to 4.5."
+    },
+    {
+      "id": "q2546",
+      "selected": "A",
+      "reason": "The baseline current increases from 4 to 16. Amiloride or protease depletion removes almost the whole increment, implicating proteolytic ENaC activation."
+    },
+    {
+      "id": "q2547",
+      "selected": "D",
+      "reason": "Right-sided C difficile-negative hemorrhagic colitis following a penicillin and an indole-positive gram-negative rod favor K oxytoca."
+    },
+    {
+      "id": "q2548",
+      "selected": "B",
+      "reason": "High-molecular-mass catalytically active amylase remains in serum despite preserved filtration of creatinine. Binding to immunoglobulin limits glomerular passage."
+    },
+    {
+      "id": "q2549",
+      "selected": "E",
+      "reason": "Microbial reduction of bilirubin yields urobilinogen before formation of the oxidized stool pigment."
+    },
+    {
+      "id": "q2550",
+      "selected": "D",
+      "reason": "Oxygen consumption depends on mitochondria in the midpiece. Preserved lactate production and intact dynein differentiate glycolysis and tail structure."
+    },
+    {
+      "id": "q2551",
+      "selected": "A",
+      "reason": "Net uptake of androstenedione and release of estrone by adipose tissue after oophorectomy imply peripheral A-ring aromatization."
+    },
+    {
+      "id": "q2552",
+      "selected": "D",
+      "reason": "An isolated avascular superior-pole lesion with hyperemia around it and preserved testicular perfusion localizes the torsion to the appendix testis."
+    },
+    {
+      "id": "q2553",
+      "selected": "E",
+      "reason": "Leakage during an isolated rise in abdominal pressure, with normal emptying, indicates deficient urethral closure. The striated external sphincter surrounds the membranous urethra just distal to the prostatic apex, making it the implicated operative structure."
+    },
+    {
+      "id": "q2554",
+      "selected": "B",
+      "reason": "Repeated low free thyroxine should produce an elevated TSH if hypothalamic-pituitary feedback is intact. A midrange immunoreactive TSH is inappropriately low for that thyroxine concentration after pituitary surgery, consistent with central hypothyroidism."
+    },
+    {
+      "id": "q2555",
+      "selected": "B",
+      "reason": "The six-month erythropoietin equals baseline despite an approximately 3-g/dL hemoglobin increase. This is relatively unsuppressed compared with a feedback decline after transfusion."
+    },
+    {
+      "id": "q2556",
+      "selected": "C",
+      "reason": "Advanced kidney failure with prior linear gadolinium exposure, face-sparing woody plaques and contractures fits nephrogenic systemic fibrosis. Thick collagen, mucin and spindle-shaped CD34-positive cells support it over the other sclerosing processes."
+    },
+    {
+      "id": "q2557",
+      "selected": "C",
+      "reason": "Missing glucose is 170 minus 65 or 105 g. At the stipulated four kcal/g that contributes 420 kcal to daily energy intake."
+    },
+    {
+      "id": "q2558",
+      "selected": "E",
+      "reason": "A skin commensal from a single specimen may be incidental, but concordant S. epidermidis in three separately collected deep samples with periprosthetic inflammation favors true prosthetic infection. This does not establish when or how the organism arrived."
+    },
+    {
+      "id": "q2559",
+      "selected": "B",
+      "reason": "Wheat alone and exercise alone are both tolerated, but their pairing provokes systemic symptoms with omega-5 gliadin sensitization. Exercise lowers the food reaction threshold."
+    },
+    {
+      "id": "q2560",
+      "selected": "D",
+      "reason": "Both diamonds have X=9, far outside the original X range 1–4. A approximately extends the original slope while the low added response in B flattens it."
+    },
+    {
+      "id": "q2561",
+      "selected": "B",
+      "reason": "Half A and half C yields 1.5 QALYs for $220, undercutting B at the same effectiveness. Neither A nor C alone strictly dominates B."
+    },
+    {
+      "id": "q2562",
+      "selected": "D",
+      "reason": "The Medicare hospice election can be voluntarily revoked. Answering that question directly and exploring what the benefit covers respects her current choice."
+    },
+    {
+      "id": "q2563",
+      "selected": "C",
+      "reason": "Group confidentiality agreements express an expectation but cannot guarantee participants' conduct. Private one-to-one time lets the patient address the sensitive concern without disclosure to attendees."
+    },
+    {
+      "id": "q2564",
+      "selected": "D",
+      "reason": "Assignment is immediately necessary to choose between treatments with different safety consequences. Individual emergency unblinding permits informed care while maintaining other assignments, followed by documentation and safety reporting."
+    }
+  ]
+}
