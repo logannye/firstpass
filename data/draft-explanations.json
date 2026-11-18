@@ -2,5 +2,155 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q181",
+      "questionHash": "1d5f31ec6d6cfe46ef7920e1a328190aca78442565d4e3c34d9b00164aa2ccf3",
+      "parts": {
+        "wrong": {
+          "A": "Her partner does not need a physical examination to establish her contraceptive eligibility.",
+          "C": "Minor consent rules vary, and many jurisdictions allow minors to consent to contraception. Parental disclosure should not simply be presumed necessary.",
+          "D": "The stem describes peers and no coercion. A duty to report cannot be inferred solely from those facts without the applicable jurisdiction's law.",
+          "E": "Waiting for age 18 would postpone care despite the availability of minor consent in many settings."
+        },
+        "point": "Confidential contraceptive care supports adolescent access. The clinician should explain applicable limits, since consent and disclosure rules vary by jurisdiction.",
+        "right": "The best available response addresses her request directly and avoids imposing an unsupported third-party requirement. Confidentiality should be discussed in the context of local law and its exceptions."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Confidential contraceptive care supports adolescent access. The clinician should explain applicable limits, since consent and disclosure rules vary by jurisdiction.",
+          "page": 269,
+          "note": "https://publications.aap.org/pediatrics/article/153/5/e2024066327/197125/Confidentiality-in-the-Care-of-Adolescents"
+        },
+        {
+          "part": "right",
+          "statement": "The best available response addresses her request directly and avoids imposing an unsupported third-party requirement. Confidentiality should be discussed in the context of local law and its exceptions.",
+          "page": 269,
+          "note": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2020/04/confidentiality-in-adolescent-health-care Additional support: First Aid 2026 p. 270."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Her partner does not need a physical examination to establish her contraceptive eligibility.",
+          "page": 269
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Minor consent rules vary, and many jurisdictions allow minors to consent to contraception. Parental disclosure should not simply be presumed necessary.",
+          "page": 269
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The stem describes peers and no coercion. A duty to report cannot be inferred solely from those facts without the applicable jurisdiction's law.",
+          "page": null,
+          "note": "https://publications.aap.org/pediatrics/article/153/5/e2024066327/197125/Confidentiality-in-the-Care-of-Adolescents"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Waiting for age 18 would postpone care despite the availability of minor consent in many settings.",
+          "page": 269
+        }
+      ]
+    },
+    {
+      "id": "q492",
+      "questionHash": "4eef8b2b9a174abfce68cd2d2ea1719e7f11854d6ca5788055cd7bedf726ecf6",
+      "parts": {
+        "wrong": {
+          "B": "Hypernatremia with low ADH and dilute urine favors central diabetes insipidus, in which hormone secretion is inadequate.",
+          "C": "Concentrated urine with high ADH suggests an effective renal response. Lithium impairs that concentrating response.",
+          "D": "Low sodium, low ADH and dilute urine fit excess water intake more readily than uncompensated renal free-water loss.",
+          "E": "Low sodium with concentrated urine and persistent ADH resembles inappropriate antidiuresis, not lithium-associated dilute polyuria.",
+          "F": "Low ADH ordinarily reduces collecting duct water permeability. Concentrated urine is not the expected consequence."
+        },
+        "point": "Chronic lithium exposure can cause nephrogenic diabetes insipidus, in which the collecting duct responds poorly to antidiuretic hormone.",
+        "right": "Urine remains dilute despite water loss. If intake does not fully replace losses, serum sodium and the osmotic stimulus to release ADH rise. Free access to water can blunt the sodium increase."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Chronic lithium exposure can cause nephrogenic diabetes insipidus, in which the collecting duct responds poorly to antidiuretic hormone.",
+          "page": 342,
+          "note": "Additional support: First Aid 2026 p. 592."
+        },
+        {
+          "part": "right",
+          "statement": "Urine remains dilute despite water loss. If intake does not fully replace losses, serum sodium and the osmotic stimulus to release ADH rise. Free access to water can blunt the sodium increase.",
+          "page": 342,
+          "note": "Additional support: First Aid 2026 p. 592. https://doi.org/10.1038/s41581-024-00897-z"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Hypernatremia with low ADH and dilute urine favors central diabetes insipidus, in which hormone secretion is inadequate.",
+          "page": 342
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Concentrated urine with high ADH suggests an effective renal response. Lithium impairs that concentrating response.",
+          "page": 606
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Low sodium, low ADH and dilute urine fit excess water intake more readily than uncompensated renal free-water loss.",
+          "page": 342
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Low sodium with concentrated urine and persistent ADH resembles inappropriate antidiuresis, not lithium-associated dilute polyuria.",
+          "page": 342
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Low ADH ordinarily reduces collecting duct water permeability. Concentrated urine is not the expected consequence.",
+          "page": 606
+        }
+      ]
+    },
+    {
+      "id": "q637",
+      "questionHash": "a12a99e191c7750546687ac726e81f00bbcd3dbb89b0cbef8dacedb450c0968d",
+      "parts": {
+        "wrong": {
+          "A": "Conjugation is transfer of genetic information between contacting cells.",
+          "B": "Generalized transduction refers to transfer of bacterial DNA by a phage. The transferred information in that definition belongs to the bacterial genome.",
+          "D": "Transformation refers to uptake of free DNA.",
+          "E": "Transposition describes relocation of a mobile genetic element. The term describes DNA movement rather than a trait conferred by a resident prophage."
+        },
+        "point": "Lysogenic conversion is the term for a change in a bacterial trait attributable to a resident prophage.",
+        "right": "The term refers to the origin of a host trait in genetic information belonging to the prophage. It distinguishes that relationship from movement of preexisting bacterial genes."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Lysogenic conversion is the term for a change in a bacterial trait attributable to a resident prophage.",
+          "page": 128
+        },
+        {
+          "part": "right",
+          "statement": "The term refers to the origin of a host trait in genetic information belonging to the prophage. It distinguishes that relationship from movement of preexisting bacterial genes.",
+          "page": 128
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Conjugation is transfer of genetic information between contacting cells.",
+          "page": 128
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Generalized transduction refers to transfer of bacterial DNA by a phage. The transferred information in that definition belongs to the bacterial genome.",
+          "page": 128
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Transformation refers to uptake of free DNA.",
+          "page": 128
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Transposition describes relocation of a mobile genetic element. The term describes DNA movement rather than a trait conferred by a resident prophage.",
+          "page": 128
+        }
+      ]
+    }
+  ]
 }
