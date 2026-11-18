@@ -3972,6 +3972,130 @@ function segmentTransmission1124() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="421" height="265" viewBox="0 0 421 265" role="img" aria-label="Derivative 3 with distal 7 and normal 7 with distal 7 were transmitted. Normal 3 and derivative 7 with distal 3 were not transmitted."><rect width="421" height="265" fill="white"/><g fill="#253c47" font-family="Arial,sans-serif" font-size="13"><text x="210" y="26" text-anchor="middle" font-weight="bold" font-size="16">Paternal chromosome segments</text><text x="19" y="57" font-weight="bold">Chromosome</text><text x="360" y="57" text-anchor="middle" font-weight="bold">Transmitted?</text><path d="M17 65H400" stroke="#adbdc4"/>' + row('Normal 3', 87, 3, 3, false) + row('Derivative 3', 123, 3, 7, true) + row('Normal 7', 159, 7, 7, true) + row('Derivative 7', 195, 7, 3, false) + '<text x="19" y="235" font-size="12">Constriction = centromere. Terminal rectangles are distal segments.</text></g></svg>';
 }
 
+function antibodyBinding1164() {
+  const x = v => 72 + (v + 1) * 53,
+    y = v => 213 - 1.56 * v;
+  const ticks = [-1, 0, 1, 2, 3, 4].map(k => '<path d="M' + x(k) + ' 213v5" stroke="#344e59"/><text x="' + x(k) + '" y="235" text-anchor="middle">' + 10 ** k + '</text>').join('');
+  const horiz = [0, 25, 50, 75, 100].map(v => '<path d="M72 ' + y(v) + 'H338" stroke="#d8e1e5"/><text x="62" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const line = (kd, dash) => {
+    const d = Array.from({
+      length: 101
+    }, (_, j) => {
+      const l = -1 + j / 20,
+        c = 10 ** l;
+      return (j ? 'L' : 'M') + x(l).toFixed(2) + ' ' + y(100 * c / (c + kd)).toFixed(2);
+    }).join(' ');
+    return '<path d="' + d + '" fill="none" stroke="' + (dash ? '#314f64' : '#82664f') + '" stroke-width="2.8" ' + (dash ? 'stroke-dasharray="6 4"' : '') + '/>';
+  };
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="405" height="298" viewBox="0 0 405 298" role="img" aria-label="At 50 percent occupancy free antigen is 100 nM for the early fragments and 10 nM after boosting."><rect width="405" height="298" fill="white"/><g font-family="Arial,sans-serif" fill="#273c46" font-size="13"><text x="200" y="24" text-anchor="middle" font-weight="bold" font-size="16">Antigen binding by antibody fragments</text>' + horiz + ticks + '<path d="M72 52V213H338" fill="none" stroke="#354d58"/>' + line(100, true) + line(10, false) + '<text x="205" y="257" text-anchor="middle">Free antigen (nM, logarithmic scale)</text><text x="20" y="134" text-anchor="middle" transform="rotate(-90 20 134)">Binding sites occupied (%)</text><path d="M71 279h33" stroke="#314f64" stroke-width="2.8" stroke-dasharray="6 4"/><text x="111" y="283">Early sample</text><path d="M212 279h33" stroke="#82664f" stroke-width="2.8"/><text x="252" y="283">After booster</text></g></svg>';
+}
+function cerebellarSection1164() {
+  const half = 'M189 87C177 68 134 52 98 64C67 73 39 101 43 136C47 170 74 190 111 195C141 200 170 193 190 181Z';
+  const lines = ['M51 104Q100 86 170 99', 'M45 117Q100 99 178 113', 'M46 131Q105 113 179 127', 'M51 146Q111 131 179 143', 'M60 160Q107 150 177 158', 'M75 174Q131 168 171 174', 'M94 185Q126 183 154 185'].map(d => '<path d="' + d + '" fill="none" stroke="#a08b79" stroke-width="1.5"/>').join('');
+  const side = '<path d="' + half + '" fill="#d9c6b6" stroke="#826c5d" stroke-width="2"/>' + lines;
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="390" height="249" viewBox="0 0 390 249" role="img" aria-label="Posterior view showing an isolated lateral focus in the patient’s right cerebellar hemisphere."><rect width="390" height="249" fill="white"/><g font-family="Arial,sans-serif" fill="#273b46"><text x="195" y="23" text-anchor="middle" font-size="16" font-weight="bold">Cerebellum, posterior view</text><text x="78" y="47" text-anchor="middle" font-size="12">Patient’s left</text><text x="312" y="47" text-anchor="middle" font-size="12">Patient’s right</text>' + side + '<g transform="translate(390 0) scale(-1 1)">' + side + '</g><path d="M183 88Q195 73 207 88Q219 108 210 137Q203 158 209 181Q196 199 181 180Q186 159 179 138Q171 107 183 88Z" fill="#c7b1a3" stroke="#8c7767"/>' + [99, 112, 125, 138, 151, 164, 177].map(y => '<path d="M183 ' + y + 'q12 5 23 0" fill="none" stroke="#a18b79"/>').join('') + '<ellipse cx="291" cy="138" rx="14" ry="11" fill="#5b566e" stroke="#463f56" stroke-width="1.5"/><rect x="106" y="218" width="15" height="12" fill="#5b566e"/><text x="128" y="229" font-size="12">Area of restricted diffusion</text></g></svg>';
+}
+
+function digitPosture1164() {
+  const a = [];
+  function phalanx(x1, y1, x2, y2) {
+    const d = Math.hypot(x2 - x1, y2 - y1),
+      ux = (x2 - x1) / d,
+      uy = (y2 - y1) / d;
+    const pts = [[x1 + 8 * ux, y1 + 8 * uy], [x2 - 8 * ux, y2 - 8 * uy]];
+    a.push(path(pts, {
+      w: 19,
+      stroke: '#444'
+    }), path(pts, {
+      w: 14,
+      stroke: '#e1e1e1'
+    }));
+  }
+  function drawDigit(points) {
+    for (let i = 0; i < 3; i++) phalanx(...points[i], ...points[i + 1]);
+    for (let i = 1; i <= 2; i++) a.push(circle(...points[i], 7, {
+      fill: '#fff',
+      w: 1.5
+    }));
+  }
+  a.push(text(104, 80, 'Uninjured', {
+    anchor: 'end',
+    size: 13
+  }), text(104, 169, 'Injured', {
+    anchor: 'end',
+    size: 13
+  }));
+  drawDigit([[120, 75], [209, 75], [282, 75], [345, 75]]);
+  drawDigit([[120, 164], [209, 164], [255, 216], [316, 226]]);
+  a.push(text(164, 47, 'Proximal', {
+    size: 12
+  }), text(246, 47, 'Middle', {
+    size: 12
+  }), text(314, 47, 'Distal', {
+    size: 12
+  }));
+  a.push(text(332, 157, 'Dorsal', {
+    anchor: 'start',
+    size: 12
+  }), line(355, 145, 355, 123, {
+    w: 1.2
+  }), path([[351, 130], [355, 123], [359, 130]], {
+    w: 1.2
+  }));
+  return doc(396, 252, a);
+}
+function arterialSections1164() {
+  const a = [];
+  for (const [cx, id, r, t] of [[88, 'A', 8, .4], [239, 'B', 12, .8], [390, 'C', 10, .4]]) {
+    const factor = 3.5,
+      cy = 96;
+    a.push(text(cx, 27, id, {
+      size: 15,
+      weight: 'bold'
+    }), circle(cx, cy, (r + t) * factor, {
+      fill: '#444',
+      w: 1
+    }), circle(cx, cy, r * factor, {
+      fill: '#fff',
+      w: 1
+    }));
+    a.push(line(cx, cy, cx + r * factor, cy, {
+      w: 1.3
+    }), path([[cx + r * factor - 6, cy - 3], [cx + r * factor, cy], [cx + r * factor - 6, cy + 3]], {
+      w: 1
+    }), circle(cx, cy, 1.4, {
+      fill: '#222',
+      w: 1
+    }));
+    a.push(text(cx, 162, 'Radius ' + r + ' mm', {
+      size: 12
+    }), text(cx, 180, 'Wall ' + t.toFixed(1) + ' mm', {
+      size: 12
+    }));
+  }
+  return doc(478, 196, a);
+}
+
+function chamberExchange1164() {
+  const y = v => 221 - v * .58;
+  const gr = [0, 50, 100, 150, 200, 250, 300].map(v => '<path d="M70 ' + y(v) + 'H379" stroke="#dce2e5"/><text x="59" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const bars = [[100, 250, '#446b7d'], [144, 245, '#bdccd2'], [245, 250, '#446b7d'], [289, 180, '#bdccd2']].map(([x, v, c]) => '<rect x="' + x + '" y="' + y(v) + '" width="36" height="' + (221 - y(v)) + '" fill="' + c + '" stroke="#38515c"/><text x="' + (x + 18) + '" y="' + (y(v) - 6) + '" text-anchor="middle">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="416" height="296" viewBox="0 0 416 296" role="img" aria-label="Period 1 oxygen 250 and carbon dioxide 245. Period 2 oxygen 250 and carbon dioxide 180, all mL/min."><rect width="416" height="296" fill="white"/><g font-family="Arial,sans-serif" fill="#263d47" font-size="13"><text x="208" y="24" font-size="16" text-anchor="middle" font-weight="bold">Nonprotein gas exchange at rest</text>' + gr + bars + '<path d="M70 47V221H379" stroke="#3d5560" fill="none"/><text x="140" y="242" text-anchor="middle">Period 1</text><text x="284" y="242" text-anchor="middle">Period 2</text><text transform="rotate(-90 19 136)" x="19" y="136" text-anchor="middle">Gas flow (mL/min)</text><rect x="73" y="263" width="14" height="12" fill="#446b7d"/><text x="93" y="274">O₂ consumed</text><rect x="223" y="263" width="14" height="12" fill="#bdccd2" stroke="#38515c"/><text x="244" y="274">CO₂ produced</text></g></svg>';
+}
+function pelvicSupport1164() {
+  const backwall = 'M253 99Q262 130 244 165Q236 190 219 209L207 217';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="292" viewBox="0 0 420 292" role="img" aria-label="The bladder base bulges down into the vaginal lumen toward its opening. Cervix is above the bulge and rectum stays behind the vagina."><rect width="420" height="292" fill="white"/><g fill="#273d47" font-family="Arial,sans-serif" font-size="13"><text x="210" y="24" text-anchor="middle" font-weight="bold" font-size="16">Pelvis during straining, sagittal view</text><text x="38" y="50">Front</text><text x="338" y="50">Back</text><path d="M88 145Q81 125 92 112Q103 101 109 114L119 148Q119 163 105 167Q94 167 88 145Z" stroke="#938371" fill="#e0d7c9"/><path d="M231 105Q215 93 199 83Q185 65 198 55Q212 43 231 53Q251 69 253 91L250 108Z" fill="#d6b3b1" stroke="#886a6c" stroke-width="1.5"/><path d="M289 72Q270 96 281 117Q295 139 285 166Q273 193 272 226" stroke="#987d6e" stroke-width="25" fill="none"/><path d="M289 72Q270 96 281 117Q295 139 285 166Q273 193 272 226" stroke="#dfc9b9" stroke-width="21" fill="none"/><path d="M177 106Q151 97 131 111Q111 130 126 147Q129 152 141 155Q155 162 160 180Q167 202 195 205Q210 208 219 193Q230 170 213 159Q194 147 196 130Q198 115 177 106Z" fill="#b3ced9" stroke="#6a8c9b" stroke-width="2"/><path d="M134 150Q128 177 123 205" stroke="#6a8c9b" stroke-width="8" fill="none"/><path d="' + backwall + '" fill="none" stroke="#997781" stroke-width="4"/><path d="M228 102Q215 113 204 125Q196 146 213 156Q235 172 222 196Q216 209 199 211" fill="none" stroke="#997781" stroke-width="4"/><path d="M129 206Q149 220 181 218L192 216M205 218Q224 229 265 226" stroke="#a18c85" stroke-width="3" fill="none"/><text x="161" y="133" text-anchor="middle">Bladder</text><text x="306" y="144">Rectum</text><path d="M302 141L294 137" fill="none" stroke="#54636a"/><text x="294" y="84">Cervix</text><path d="M289 82L249 102" stroke="#54636a"/><text x="207" y="260" text-anchor="middle">Vaginal opening</text><path d="M206 244L201 221" stroke="#54636a"/></g></svg>';
+}
+
+function familyTransmissions1164() {
+  const children = [['V', '180'], ['+', '192'], ['V', '180'], ['+', '192'], ['V', '180'], ['+', '180'], ['+', '192'], ['V', '180']];
+  const items = children.map(([v, m], i) => {
+    const x = 44 + i * 53;
+    return '<path d="M' + x + ' 118v15" stroke="#59707b"/><rect x="' + (x - 23) + '" y="133" width="46" height="57" rx="2" stroke="#8498a0" fill="#f5f7f7"/><text x="' + x + '" y="152" text-anchor="middle" font-size="12">Child ' + (i + 1) + '</text><text x="' + x + '" y="178" text-anchor="middle" font-family="monospace" font-size="13">' + v + '/' + m + '</text>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="462" height="248" viewBox="0 0 462 248" role="img" aria-label="Father V/180 and +/192. Children inherit V/180, +/192, V/180, +/192, V/180, +/180, +/192 and V/180."><rect width="462" height="248" fill="white"/><g fill="#253b47" font-family="Arial,sans-serif"><text x="231" y="26" text-anchor="middle" font-size="16" font-weight="bold">Paternal allele and marker in each transmission</text><rect x="104" y="45" width="254" height="52" rx="4" fill="#e4edf0" stroke="#758f9a"/><text x="231" y="65" text-anchor="middle" font-size="13">Father’s original combinations</text><text x="231" y="86" text-anchor="middle" font-family="monospace" font-size="15">V/180 and +/192</text><path d="M231 97v21M44 118H415" fill="none" stroke="#59707b"/>' + items + '<text x="231" y="221" text-anchor="middle" font-size="12">V = sequence variant  ·  + = usual allele  ·  number = marker length in bases</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -4126,6 +4250,13 @@ export const FIGURES = {
   'q1105-flank-section.svg': flankSection1124,
   'q1108-postoperative-route.svg': reconstructedGut1124,
   'q1118-segment-transmission.svg': segmentTransmission1124,
+  'q1127-binding-isotherms.svg': antibodyBinding1164,
+  'q1130-cerebellar-section.svg': cerebellarSection1164,
+  'q1137-digit-posture.svg': digitPosture1164,
+  'q1141-arterial-sections.svg': arterialSections1164,
+  'q1145-chamber-exchange.svg': chamberExchange1164,
+  'q1152-pelvic-support.svg': pelvicSupport1164,
+  'q1158-family-transmissions.svg': familyTransmissions1164,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
