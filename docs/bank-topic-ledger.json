@@ -8670,5 +8670,325 @@
   "diagnosis": "Setting a boundary when a patient sexually harasses a trainee",
   "concept": "Address a patient’s sexual remarks directly, support the trainee, and maintain needed clinical care while setting a clear standard of respectful behavior",
   "asks": "physician response"
+ },
+ {
+  "id": "q1085",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental transfusion and iron endowment in infancy",
+  "concept": "A larger red-cell mass transferred by delayed cord clamping increases the iron available to the infant during early growth",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1086",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hemophagocytic lymphohistiocytosis",
+  "concept": "Prolonged fever, splenomegaly, cytopenias, high ferritin, hypertriglyceridemia, and low fibrinogen jointly support hemophagocytic lymphohistiocytosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1087",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Polyclonal hypergammaglobulinemia",
+  "concept": "Broad gamma-region expansion in chronic inflammation predicts diffuse immunoglobulin heavy-chain staining with both kappa and lambda light chains",
+  "asks": "finding"
+ },
+ {
+  "id": "q1088",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chain length and antithrombin-mediated protease inhibition",
+  "concept": "A short antithrombin-binding heparin fragment can accelerate factor Xa inhibition but cannot efficiently bridge antithrombin and thrombin",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1089",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Parvovirus-associated fetal anemia",
+  "concept": "Severe fetal anemia with reticulocytopenia, nonimmune hydrops and a maternal arthralgic illness after exposure to young children favor parvovirus B19 infection",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1090",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary ketones as alternative cerebral fuel in GLUT1 deficiency",
+  "concept": "Ketogenic feeding supplies circulating acetoacetate that crosses brain capillaries by monocarboxylate transport and can be oxidized despite impaired glucose transport",
+  "asks": "finding"
+ },
+ {
+  "id": "q1091",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cutaneous pressure encoding by Merkel afferents",
+  "concept": "A small fingertip receptive field with persistent firing throughout a stationary indentation identifies a slowly adapting type I Merkel afferent",
+  "asks": "structure"
+ },
+ {
+  "id": "q1092",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sensory loss in medial medullary infarction",
+  "concept": "Ipsilateral tongue weakness with contralateral hemiparesis localizes a medial medullary lesion; involvement of the medial lemniscus predicts contralateral loss of vibration and position sense",
+  "asks": "finding"
+ },
+ {
+  "id": "q1093",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Body dysmorphic disorder",
+  "concept": "Preoccupation with a minimal appearance feature accompanied by repeated checking, concealment and impaired functioning supports body dysmorphic disorder",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1094",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clozapine metabolism after cessation of tobacco smoke exposure",
+  "concept": "Replacing cigarettes with nicotine patches removes smoke-mediated CYP1A2 induction, reducing clozapine clearance despite continuing nicotine exposure",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1095",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscle glycogen repletion after exercise",
+  "concept": "Carbohydrate during early recovery increases muscle glycogen repletion, using UDP-glucose as the immediate donor for chain elongation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1096",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cutaneous larva migrans",
+  "concept": "Slow migration of an intensely itchy serpiginous cutaneous track after tropical beach exposure is typical of animal hookworm larvae",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1097",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Deep ulnar branch compression at the wrist",
+  "concept": "Loss of finger abduction and thumb adduction with preserved ulnar cutaneous sensation and forearm innervation localizes a motor branch injury at the wrist",
+  "asks": "structure"
+ },
+ {
+  "id": "q1098",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adhesive capsulitis",
+  "concept": "Restriction of passive as well as active rotation and elevation with preserved glenohumeral joint space favors capsular contracture over cuff or articular disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1099",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced incremental aortic compliance",
+  "concept": "Infer incremental compliance from a pressure–volume relation and predict the effect of reduced arterial buffering on pulse pressure at a matched stroke volume",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1100",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tachycardia and subendocardial ischemia",
+  "concept": "A faster rate disproportionately shortens the phase when compressive forces on the deep left ventricular coronary vessels are relieved",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1101",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversed splitting of the second heart sound",
+  "concept": "Late left ventricular activation delays aortic closure beyond pulmonic closure in expiration; inspiration delays pulmonic closure toward the late aortic sound",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1102",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Anomalous left coronary artery originating from the pulmonary artery",
+  "concept": "Infant ischemia with lateral Q waves, left ventricular dysfunction, mitral regurgitation and abnormal flow into the pulmonary artery suggests anomalous left coronary origin",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1103",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary alkali and uric acid stone formation",
+  "concept": "At stable urine volume and total uric acid excretion, higher pH after a fruit- and vegetable-rich diet favors soluble ionized urate over poorly soluble uric acid",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1104",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased resistance during volume-controlled ventilation",
+  "concept": "At matched inspiratory flow, tidal volume and total PEEP, increased peak pressure with an unchanged no-flow plateau localizes an added pressure requirement to airflow resistance",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1105",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perinephric hematoma after renal trauma",
+  "concept": "Blood outside the fibrous renal capsule but within the enclosing anterior and posterior renal fascia occupies the perinephric space",
+  "asks": "compartment"
+ },
+ {
+  "id": "q1106",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aspergilloma in a preexisting pulmonary cavity",
+  "concept": "A mobile rounded mass within a stable preexisting cavity in a patient with intermittent hemoptysis suggests an aspergilloma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1107",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hyperchloremic acidosis after saline expansion",
+  "concept": "A large chloride-rich saline load can lower plasma bicarbonate without increasing the anion gap or requiring an increase in lactate",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1108",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutrient and pancreatic secretion mixing after Roux-en-Y gastric bypass",
+  "concept": "The alimentary limb carries ingested food and the biliopancreatic limb carries pancreatic juice until they join to form the common channel",
+  "asks": "digestive site"
+ },
+ {
+  "id": "q1109",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fibro-obliterative periductal injury in primary sclerosing cholangitis",
+  "concept": "Multifocal large-duct strictures in an adult with ulcerative colitis imply concentric periductal fibrosis",
+  "asks": "histologic change"
+ },
+ {
+  "id": "q1110",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Scintigraphic detection of ectopic gastric mucosa in an ileal diverticulum",
+  "concept": "Technetium pertechnetate accumulates in functioning gastric mucosa, including ectopic mucosa in a bleeding ileal diverticulum",
+  "asks": "tissue"
+ },
+ {
+  "id": "q1111",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fasting absorption of calcium salts in achlorhydria",
+  "concept": "A fasting calcium carbonate dose depends more on gastric acid for dissolution than calcium citrate; achlorhydria therefore selectively impairs absorption of the carbonate salt",
+  "asks": "absorption pattern"
+ },
+ {
+  "id": "q1112",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Additional arterial supply in adnexal torsion",
+  "concept": "Residual arterial flow in a torsed ovary can reach the ovary through an anastomosis between uterine and ovarian arterial branches",
+  "asks": "arterial supply"
+ },
+ {
+  "id": "q1113",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ovarian Sertoli-Leydig cell tumor",
+  "concept": "Rapid virilization with a testosterone-secreting ovarian mass containing sex-cord tubules and steroidogenic stromal cells suggests a Sertoli-Leydig cell tumor",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1114",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Greater vestibular duct obstruction",
+  "concept": "A unilateral fluctuant swelling low in the posterior vestibule at the vaginal opening localizes to the duct of a greater vestibular gland",
+  "asks": "structure"
+ },
+ {
+  "id": "q1115",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Benign squamous metaplasia of the cervical transformation zone",
+  "concept": "Replacement of exposed endocervical columnar epithelium by normally maturing stratified squamous epithelium represents physiologic metaplasia",
+  "asks": "cellular process"
+ },
+ {
+  "id": "q1116",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Uncooked cornstarch and fasting glucose maintenance in hepatic glucose-6-phosphatase deficiency",
+  "concept": "Slow intestinal starch digestion provides exogenous glucose over time, bypassing the hepatic failure to release free glucose between meals",
+  "asks": "dietary mechanism"
+ },
+ {
+  "id": "q1117",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Leptospirosis after floodwater exposure",
+  "concept": "A biphasic febrile illness with marked calf myalgia, conjunctival suffusion, acute kidney injury and jaundice after floodwater exposure suggests leptospirosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1118",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Segment dosage after unequal segregation of a reciprocal translocation",
+  "concept": "Transmission of one derivative chromosome with the other normal homolog leads to loss of one distal segment and gain of the translocated distal segment",
+  "asks": "copy number"
+ },
+ {
+  "id": "q1119",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peak–trough fluctuation with divided maintenance dosing",
+  "concept": "Dividing a fixed total daily intravenous dose into smaller and more frequent boluses narrows peak–trough fluctuation without changing average concentration during linear kinetics",
+  "asks": "concentration change"
+ },
+ {
+  "id": "q1120",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Regression to the mean after selection for an extreme pressure reading",
+  "concept": "Selecting participants for a single unusually high reading tends to lower subsequent averages even when no intervention occurs",
+  "asks": "explanation"
+ },
+ {
+  "id": "q1121",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Number needed to harm over a specified follow-up",
+  "concept": "The reciprocal of the absolute excess adverse-event risk estimates the number treated for one additional adverse event over the stated interval",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1122",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a variant of uncertain significance after diagnostic testing",
+  "concept": "Explain uncertainty about a variant without incorrectly diagnosing inherited disease or using the finding alone to direct irreversible treatment",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1123",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Agreeing on a time-limited trial of life support",
+  "concept": "When a patient’s goals are known but reversibility is uncertain, offer a defined trial with agreed clinical milestones, a reassessment date and possible next steps",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1124",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Specific consent for a clinical photograph used in teaching",
+  "concept": "Seek separate voluntary permission for teaching photography, discuss audience and privacy, and distinguish refusal from decisions about clinical care",
+  "asks": "physician response"
  }
 ]

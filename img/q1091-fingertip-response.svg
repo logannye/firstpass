@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="447" height="237" viewBox="0 0 447 237" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="447" height="237" fill="#fff"/>
+<text x="253" y="22" text-anchor="middle" font-size="15" font-weight="bold">Response to stationary indentation</text>
+<text x="100" y="68" text-anchor="end" font-size="12">Indentation</text>
+<path d="M114 82L189 82L189 48L339 48L339 82L414 82" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="100" y="142" text-anchor="end" font-size="12">Afferent impulses</text>
+<line x1="114" y1="150" x2="414" y2="150" stroke="#000" stroke-width="1"/>
+<line x1="189.8" y1="150" x2="189.8" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="192.8" y1="150" x2="192.8" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="196.5" y1="150" x2="196.5" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="201" y1="150" x2="201" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="207" y1="150" x2="207" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="213.8" y1="150" x2="213.8" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="220.5" y1="150" x2="220.5" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="230.3" y1="150" x2="230.3" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="240.8" y1="150" x2="240.8" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="248.3" y1="150" x2="248.3" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="258.8" y1="150" x2="258.8" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="267" y1="150" x2="267" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="277.5" y1="150" x2="277.5" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="288" y1="150" x2="288" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="297" y1="150" x2="297" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="308.3" y1="150" x2="308.3" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="318" y1="150" x2="318" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="327.8" y1="150" x2="327.8" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="336.8" y1="150" x2="336.8" y2="125" stroke="#000" stroke-width="1.5"/>
+<line x1="114" y1="177" x2="414" y2="177" stroke="#000" stroke-width="1"/>
+<line x1="114" y1="177" x2="114" y2="182" stroke="#000" stroke-width="1.5"/>
+<text x="114" y="197" text-anchor="middle" font-size="11">0</text>
+<line x1="189" y1="177" x2="189" y2="182" stroke="#000" stroke-width="1.5"/>
+<text x="189" y="197" text-anchor="middle" font-size="11">1</text>
+<line x1="264" y1="177" x2="264" y2="182" stroke="#000" stroke-width="1.5"/>
+<text x="264" y="197" text-anchor="middle" font-size="11">2</text>
+<line x1="339" y1="177" x2="339" y2="182" stroke="#000" stroke-width="1.5"/>
+<text x="339" y="197" text-anchor="middle" font-size="11">3</text>
+<line x1="414" y1="177" x2="414" y2="182" stroke="#000" stroke-width="1.5"/>
+<text x="414" y="197" text-anchor="middle" font-size="11">4</text>
+<text x="262" y="220" text-anchor="middle" font-size="12">Time (s)</text>
+</svg>
