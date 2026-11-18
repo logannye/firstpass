@@ -1,0 +1,257 @@
+{
+  "range": [
+    885,
+    924
+  ],
+  "reviewedRevision": "8516dae5db3741299a300823ef8c3c87b60ef438",
+  "reviewedAt": "2026-11-18T07:12:42Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "4bc369c8f38351087a37e06c43eab82c354b988f33cacd72106315fdc88fe44f",
+  "sourceChecks": {
+    "total": 243,
+    "printedFirstAidPage": 201,
+    "caseOrSupplementalSource": 42
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 52,
+    "quartiles": [
+      76,
+      88,
+      132
+    ],
+    "maximum": 147,
+    "optionMedian": 3.0,
+    "choices": {
+      "5": 32,
+      "4": 4,
+      "6": 4
+    },
+    "figures": 7,
+    "tables": 4,
+    "labs": 3,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    }
+  },
+  "blindReview": [
+    {
+      "id": "q885",
+      "selected": "C",
+      "reason": "The older volunteer contracts the ciliary ring nearly as much as the younger volunteer, yet the lens barely thickens. A rigid lens explains the selective loss of near focus."
+    },
+    {
+      "id": "q886",
+      "selected": "D",
+      "reason": "A single round basophilic inclusion persisting after splenectomy is a Howell–Jolly body, a remnant of nuclear DNA. The iron stain argues against Pappenheimer bodies."
+    },
+    {
+      "id": "q887",
+      "selected": "B",
+      "reason": "The combination of massive splenomegaly, pancytopenia with monocytopenia, and a fibrotic marrow infiltrated by CD11c/CD25/CD103-positive B cells supports hairy cell leukemia."
+    },
+    {
+      "id": "q888",
+      "selected": "B",
+      "reason": "A pyruvate kinase block decreases the net yield of erythrocyte ATP and allows upstream intermediates to provide more substrate for 2,3-BPG production."
+    },
+    {
+      "id": "q889",
+      "selected": "E",
+      "reason": "Loss of the posttransfusion hemoglobin increment several days after re-exposure and newly detectable anti-Kidd IgG indicate a recipient anamnestic response."
+    },
+    {
+      "id": "q890",
+      "selected": "B",
+      "reason": "The visual places X inside the absolute refractory period and Y at a recovered threshold. Sodium channels remain inactivated just after the initial spike and recover with time."
+    },
+    {
+      "id": "q891",
+      "selected": "D",
+      "reason": "Normal speech at home and preserved peer reciprocity with persistent failure to speak specifically at school support selective mutism."
+    },
+    {
+      "id": "q892",
+      "selected": "A",
+      "reason": "Late-infantile regression with both central and peripheral demyelination plus increased sulfatides identifies metachromatic leukodystrophy from arylsulfatase A deficiency."
+    },
+    {
+      "id": "q893",
+      "selected": "F",
+      "reason": "With a left occipital lesion, input from the intact visual field reaches the right visual cortex but cannot reach left language areas through the damaged splenium. Writing is preserved."
+    },
+    {
+      "id": "q894",
+      "selected": "C",
+      "reason": "Pruritic flat-topped flexural papules, oral Wickham striae and an interface band of lymphocytes favor lichen planus."
+    },
+    {
+      "id": "q895",
+      "selected": "D",
+      "reason": "A waxy, well-demarcated plaque with bland basaloid proliferation and keratin-filled horn cysts is a seborrheic keratosis."
+    },
+    {
+      "id": "q896",
+      "selected": "D",
+      "reason": "A postzygotic activating GNAS variant produces somatic mosaicism. Its presence in affected bone and absence from the blood sample fit the skeletal, cutaneous, and ovarian manifestations of McCune-Albright syndrome."
+    },
+    {
+      "id": "q897",
+      "selected": "E",
+      "reason": "The tibial nerve runs posterior to the medial malleolus beside the posterior tibial artery. Compression proximal to its medial and lateral plantar branches can reduce sensation on the plantar surfaces of the toes."
+    },
+    {
+      "id": "q898",
+      "selected": "E",
+      "reason": "Supravalvular aortic stenosis, infantile hypercalcemia, periorbital fullness, a wide mouth, and disproportionate visuospatial difficulty support Williams syndrome."
+    },
+    {
+      "id": "q899",
+      "selected": "A",
+      "reason": "Selective late sodium-current inhibition reduces sodium loading and favors calcium extrusion by the sodium-calcium exchanger, lowering diastolic intracellular calcium."
+    },
+    {
+      "id": "q900",
+      "selected": "C",
+      "reason": "The strip shows regular P waves at about 91/min and independent narrow QRS complexes at about 39/min, consistent with complete AV block. When the right atrium contracts against the closed tricuspid valve, a cannon a wave appears intermittently in the jugular venous pulse."
+    },
+    {
+      "id": "q901",
+      "selected": "A",
+      "reason": "A bile acid sequestrant binds intestinal bile acids, increases fecal bile acid loss, and promotes hepatic clearance of LDL. Interference with fat-soluble vitamin absorption can produce vitamin K deficiency and a prolonged prothrombin time that responds to replacement."
+    },
+    {
+      "id": "q902",
+      "selected": "C",
+      "reason": "The dashed bag measurement is 28 mm Hg. The arterial substitution in the Bohr equation gives 500 × (40 − 28)/40 = 150 mL. The end-tidal value of 38 mm Hg measures a different quantity."
+    },
+    {
+      "id": "q903",
+      "selected": "B",
+      "reason": "C3-dominant intramembranous dense deposits and persistently depressed C3 with preserved C4 suggest dense deposit disease. C3 nephritic factor stabilizes the alternative pathway C3 convertase C3bBb."
+    },
+    {
+      "id": "q904",
+      "selected": "A",
+      "reason": "Asthma, mucus plugs, transient opacities, central bronchiectasis, eosinophilia, and elevated total and Aspergillus-specific IgE support allergic bronchopulmonary aspergillosis."
+    },
+    {
+      "id": "q905",
+      "selected": "C",
+      "reason": "The patient has 1.4 L more end-expiratory gas on CT than by helium dilution. Poorly communicating or trapped gas contributes to the CT measurement."
+    },
+    {
+      "id": "q906",
+      "selected": "D",
+      "reason": "Crush injury, high creatine kinase, and heme-positive urine with almost no erythrocytes indicate rhabdomyolysis. Filtered myoglobin causes tubular injury and casts."
+    },
+    {
+      "id": "q907",
+      "selected": "C",
+      "reason": "A single C-to-U edit creates a premature stop codon in intestinal APOB mRNA, yielding apoB-48."
+    },
+    {
+      "id": "q908",
+      "selected": "D",
+      "reason": "Ondansetron antagonizes the serotonin 5-HT3 receptor, a ligand-gated cation channel on vagal afferents."
+    },
+    {
+      "id": "q909",
+      "selected": "B",
+      "reason": "Small-bowel obstruction, a calcified intraluminal stone at the transition point, and pneumobilia constitute Rigler's triad for gallstone ileus."
+    },
+    {
+      "id": "q910",
+      "selected": "B",
+      "reason": "Intrauterine adhesions after postpartum curettage account for the bridging bands and severely reduced menstruation."
+    },
+    {
+      "id": "q911",
+      "selected": "D",
+      "reason": "The calcified suprasellar cyst with squamous epithelium and anucleate keratin is an adamantinomatous craniopharyngioma, classically associated with remnants of Rathke pouch."
+    },
+    {
+      "id": "q912",
+      "selected": "E",
+      "reason": "After disruption of the penile deep fascia, fluid from a bulbar urethral tear can extravasate into the superficial perineal pouch."
+    },
+    {
+      "id": "q913",
+      "selected": "C",
+      "reason": "Each heart rate nadir follows the peak of the corresponding contraction and recovery is delayed. Recurrent late decelerations fit diminished uteroplacental oxygen transfer."
+    },
+    {
+      "id": "q914",
+      "selected": "C",
+      "reason": "Failure of placental aromatization increases maternal testosterone and decreases estriol."
+    },
+    {
+      "id": "q915",
+      "selected": "C",
+      "reason": "Cabergoline stimulates Gi-coupled D2 receptors on lactotrophs, inhibiting adenylyl cyclase."
+    },
+    {
+      "id": "q916",
+      "selected": "B",
+      "reason": "Macrocephaly followed by illness-triggered striatal injury and dystonia is characteristic of glutaric acidemia type 1. Glutaryl-CoA dehydrogenase deficiency impairs lysine and tryptophan degradation, explaining the formula composition."
+    },
+    {
+      "id": "q917",
+      "selected": "D",
+      "reason": "Complex II is succinate dehydrogenase. Its FAD accepts electrons when succinate is oxidized to fumarate."
+    },
+    {
+      "id": "q918",
+      "selected": "A",
+      "reason": "Meeting energy needs with carbohydrate and fat spares amino acids from oxidation. At the same protein intake, less amino nitrogen is converted to urea, reducing urinary nitrogen loss."
+    },
+    {
+      "id": "q919",
+      "selected": "E",
+      "reason": "Congenital rubella causes the combination of cataracts, patent ductus arteriosus, and sensorineural hearing loss."
+    },
+    {
+      "id": "q920",
+      "selected": "C",
+      "reason": "One of six recurs at month two and one of four recurs at month four after an intervening censoring. The product (5/6)(3/4) gives 62.5%."
+    },
+    {
+      "id": "q921",
+      "selected": "B",
+      "reason": "Electronic ascertainment is constant. The visible observer changes the behavior being measured, the Hawthorne effect."
+    },
+    {
+      "id": "q922",
+      "selected": "C",
+      "reason": "Acknowledging the disclosure and asking to see the tea and learn how she uses it elicits the information needed for a respectful safety discussion."
+    },
+    {
+      "id": "q923",
+      "selected": "B",
+      "reason": "The patient explicitly requests a prognosis. A calibrated time range answers the question and gives him a way to discuss travel plans."
+    },
+    {
+      "id": "q924",
+      "selected": "B",
+      "reason": "The physician acknowledges the concern, takes responsibility for reconciling conflicting perioperative instructions, and arranges to communicate one plan."
+    }
+  ]
+}

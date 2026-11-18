@@ -320,13 +320,15 @@ function walk(blocks, check) {
 // whole number of Diagnosis questions inside 20-25% of ten is 2, so a student
 // working in tens runs out of unmet Medical Knowledge questions while some
 // thirty unmet Diagnosis questions are still being handed out two at a time.
+// Exercise the transition into repeat draws even as the bank grows.
+const studyHorizon = Math.max(1400, 2 * BANK.length);
 const NEEDLESS_REPEATS = { 10: 0.035, 20: 0, 30: 0, 40: 0 };
 for (const n of SIZES) {
   test(`${n}-question blocks: no question is repeated while its system holds one not yet met`, () => {
     const pool = countBy(BANK, 'system');
     for (const seed of SEEDS) {
       let needless = 0, blocksSoFar = 0;
-      walk(student(seed, run(n, Math.ceil(1400 / n))).blocks, (block, b, lastGiven) => {
+      walk(student(seed, run(n, Math.ceil(studyHorizon / n))).blocks, (block, b, lastGiven) => {
         blocksSoFar = b + 1;
         const met = {};
         for (const id of lastGiven.keys()) met[BY_ID.get(id).system] = (met[BY_ID.get(id).system] || 0) + 1;
@@ -384,7 +386,7 @@ test('a student meets the whole bank in about as many questions as it holds', ()
 // block on average and 50% at the worst. The sampler before this one, which
 // drew at random, shared 16 to 21% on average.
 function secondPass(n, seed) {
-  const blocks = student(seed, run(n, Math.ceil(1400 / n))).blocks;
+  const blocks = student(seed, run(n, Math.ceil(studyHorizon / n))).blocks;
   const givenBefore = blocks.map((_, b) => b * n);
   return { blocks, givenBefore };
 }
@@ -488,7 +490,8 @@ test('a repeat is taken to stay inside a published range, but not to reach the t
 // draws, and twice it is more than five standard deviations away.
 for (const [order, bank] of [['as shipped', BANK], ['reversed', BANK.slice().reverse()]]) {
   test(`no question is favoured in a new student's 20-question block (bank ${order})`, () => {
-    const BLOCKS = 1500;
+    // Preserve at least 40 draws per eligible item on average as the pool grows.
+    const BLOCKS = Math.max(1500, 2 * BANK.length);
     const drawn = new Map();
     const rng = blockplan.seededRng(order.length);
     for (let i = 0; i < BLOCKS; i++) {

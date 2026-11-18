@@ -7070,5 +7070,325 @@
   "diagnosis": "Preparing a child for discomfort from an immunization",
   "concept": "Describe a brief painful procedure honestly in age-appropriate language and offer an available choice for comfort",
   "asks": "response to patient"
+ },
+ {
+  "id": "q885",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Normal age-related reduction of accommodation",
+  "concept": "Limited change in lens thickness despite preserved ciliary contraction helps localize age-related loss of near focus to lens deformability",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q886",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte inclusions after splenectomy",
+  "concept": "Howell-Jolly bodies are residual nuclear DNA normally removed from circulating erythrocytes by the spleen",
+  "asks": "structure"
+ },
+ {
+  "id": "q887",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hairy cell leukemia",
+  "concept": "Pancytopenia, splenomegaly and a fibrotic marrow containing mature B cells coexpressing CD11c, CD25 and CD103 identify classic hairy cell leukemia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q888",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte pyruvate kinase deficiency",
+  "concept": "Impaired conversion of phosphoenolpyruvate to pyruvate depletes erythrocyte ATP and raises upstream erythrocyte 2,3-bisphosphoglycerate",
+  "asks": "finding"
+ },
+ {
+  "id": "q889",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed hemolytic transfusion reaction",
+  "concept": "A previously primed recipient can mount a rapid IgG response to a non-ABO donor erythrocyte antigen despite a negative pretransfusion antibody screen",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q890",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absolute refractory period in a sensory axon",
+  "concept": "A paired stimulus cannot produce another propagated action potential immediately after the first because axonal voltage-gated sodium channels have not recovered from inactivation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q891",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selective mutism",
+  "concept": "Persistent and impairing failure to speak in school despite fluent speech in the same language at home supports selective mutism",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q892",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Metachromatic leukodystrophy",
+  "concept": "Accumulation of sulfatides from arylsulfatase A deficiency disrupts both peripheral and central myelin",
+  "asks": "cause"
+ },
+ {
+  "id": "q893",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alexia without agraphia after a posterior cerebral artery infarct",
+  "concept": "A splenial lesion disconnects visual input from the intact right occipital cortex from dominant language networks after a left occipital infarct",
+  "asks": "structure"
+ },
+ {
+  "id": "q894",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cutaneous and oral lichen planus",
+  "concept": "Pruritic angular flat-topped papules with reticulated white oral lesions and a lichenoid interface infiltrate identify lichen planus",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q895",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Seborrheic keratosis",
+  "concept": "An exophytic keratinocytic proliferation with keratin-filled horn cysts accounts for a sharply outlined waxy pigmented plaque",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q896",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Polyostotic fibrous dysplasia in McCune-Albright syndrome",
+  "concept": "A postzygotic activating GNAS mutation can involve bone and endocrine tissue while being absent from tested blood cells",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q897",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tibial nerve compression at the ankle",
+  "concept": "A lesion of the tibial nerve in the tarsal tunnel compromises plantar digital sensation through its medial and lateral plantar branches",
+  "asks": "finding"
+ },
+ {
+  "id": "q898",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Williams syndrome",
+  "concept": "Supravalvular aortic narrowing in a child with hypercalcemia and uneven cognitive development points to the chromosome 7q11.23 deletion syndrome",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q899",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ranolazine and diastolic calcium loading",
+  "concept": "Suppression of the late inward sodium current during simulated ischemia reduces sodium accumulation and secondary calcium overload",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q900",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Jugular pulsations during atrioventricular dissociation",
+  "concept": "Independent atrial and ventricular rhythms intermittently time atrial contraction to ventricular systole and generate cannon a waves",
+  "asks": "finding"
+ },
+ {
+  "id": "q901",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interruption of bile acid recycling during therapy for elevated LDL",
+  "concept": "A nonabsorbed bile acid binding drug increases fecal bile acid loss and can reduce absorption of vitamin K",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q902",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Physiologic dead space from mixed expired carbon dioxide",
+  "concept": "Mixed expired rather than end-tidal carbon dioxide tension supplies the exhaled value in the arterial estimate of physiologic dead space",
+  "asks": "calculation"
+ },
+ {
+  "id": "q903",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alternative complement activation in dense deposit disease",
+  "concept": "A circulating antibody that stabilizes the alternative pathway C3 convertase sustains C3 cleavage and can drive intramembranous dense deposits",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q904",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Allergic bronchopulmonary aspergillosis",
+  "concept": "Asthma with recurrent fleeting infiltrates, mucus plugging, proximal bronchiectasis and Aspergillus sensitization supports allergic bronchopulmonary aspergillosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q905",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measurement of trapped gas in obstructive lung disease",
+  "concept": "Gas dilution can underestimate end-expiratory lung volume when a portion of the thoracic gas exchanges poorly with the airways",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q906",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pigment-associated kidney injury after a crush injury",
+  "concept": "Heme-positive urine with few erythrocytes after extensive skeletal muscle injury points to myoglobin-mediated tubular injury",
+  "asks": "cause"
+ },
+ {
+  "id": "q907",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Production of intestinal apolipoprotein B-48",
+  "concept": "Tissue-specific editing of an APOB transcript converts a glutamine codon to a stop codon in enterocytes",
+  "asks": "process"
+ },
+ {
+  "id": "q908",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ondansetron treatment of acute chemotherapy-induced emesis",
+  "concept": "Blockade of a ligand-gated serotonin receptor on vagal afferents suppresses emetogenic signaling after chemotherapy",
+  "asks": "target"
+ },
+ {
+  "id": "q909",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gallstone ileus",
+  "concept": "Small-bowel obstruction with pneumobilia and a calcified intraluminal mass indicates migration of a gallstone through a biliary-enteric fistula",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q910",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intrauterine adhesions after pregnancy-related curettage",
+  "concept": "Abruptly diminished menstruation after uterine instrumentation with normal ovarian hormones and endometrial cavity bands suggests intrauterine adhesions",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q911",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adamantinomatous craniopharyngioma",
+  "concept": "A calcified cystic suprasellar mass with wet keratin in a child has a classic embryologic association with the ectodermal precursor of the anterior pituitary",
+  "asks": "origin"
+ },
+ {
+  "id": "q912",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bulbar urethral injury with superficial urine extravasation",
+  "concept": "A straddle injury can release urine through a torn bulbar urethra into the superficial perineal pouch",
+  "asks": "location"
+ },
+ {
+  "id": "q913",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed fetal heart rate decelerations in labor",
+  "concept": "Recurrent gradual fetal decelerations with nadirs after contraction peaks reflect impaired uteroplacental oxygen transfer",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q914",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental aromatase deficiency",
+  "concept": "Loss of placental aromatase prevents conversion of androgen precursors to estrogens and exposes the mother and a 46,XX fetus to excess androgen",
+  "asks": "finding"
+ },
+ {
+  "id": "q915",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cabergoline therapy for a lactotroph adenoma",
+  "concept": "Activation of pituitary D2 receptors suppresses prolactin secretion through Gi-mediated inhibition of adenylyl cyclase",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q916",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Glutaric acidemia type 1",
+  "concept": "Lysine restriction with a lysine-free, tryptophan-reduced medical formula targets the amino acid precursors that accumulate in glutaric acidemia type 1",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q917",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Riboflavin and the succinate dehydrogenase reaction",
+  "concept": "Riboflavin supplies the FAD prosthetic group that accepts electrons during oxidation of succinate to fumarate",
+  "asks": "cofactor"
+ },
+ {
+  "id": "q918",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of nonprotein energy on nitrogen balance",
+  "concept": "Providing adequate nonprotein energy spares amino acids from oxidation and reduces urinary nitrogen loss at a fixed dietary protein intake",
+  "asks": "finding"
+ },
+ {
+  "id": "q919",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hearing impairment in congenital rubella",
+  "concept": "A fetal infection affecting the lens and ductus arteriosus also commonly injures the auditory system",
+  "asks": "finding"
+ },
+ {
+  "id": "q920",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Right censoring in an event-free survival estimate",
+  "concept": "A participant lost to follow-up leaves the risk set for later events without causing a drop in the Kaplan–Meier estimate",
+  "asks": "calculation"
+ },
+ {
+  "id": "q921",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Change in behavior during direct observation",
+  "concept": "An increase in actual hand hygiene that occurs while staff know they are being observed illustrates the Hawthorne effect",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q922",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing a family remedy alongside prescribed medication",
+  "concept": "Respond to disclosure of a traditional remedy by eliciting its identity, use, and meaning before counseling about safety",
+  "asks": "physician response"
+ },
+ {
+  "id": "q923",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating an uncertain prognosis for personal planning",
+  "concept": "When a patient requests prognostic detail, acknowledge uncertainty and give a clinically grounded timeframe that supports the patient’s stated plans",
+  "asks": "physician response"
+ },
+ {
+  "id": "q924",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling conflicting instructions from two clinical teams",
+  "concept": "Acknowledge contradictory instructions and take responsibility for coordinating one agreed plan with the other team",
+  "asks": "physician response"
  }
 ]

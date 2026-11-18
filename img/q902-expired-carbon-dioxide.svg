@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="517" height="264" viewBox="0 0 517 264" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="517" height="264" fill="#fff"/>
+<line x1="68" y1="35" x2="68" y2="194" stroke="#000" stroke-width="1.5"/>
+<line x1="68" y1="194" x2="482" y2="194" stroke="#000" stroke-width="1.5"/>
+<line x1="64" y1="194" x2="68" y2="194" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="198" text-anchor="end" font-size="12">0</text>
+<line x1="64" y1="159.2" x2="68" y2="159.2" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="163.2" text-anchor="end" font-size="12">10</text>
+<line x1="64" y1="124.4" x2="68" y2="124.4" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="128.4" text-anchor="end" font-size="12">20</text>
+<line x1="64" y1="89.6" x2="68" y2="89.6" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="93.6" text-anchor="end" font-size="12">30</text>
+<line x1="64" y1="54.8" x2="68" y2="54.8" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="58.8" text-anchor="end" font-size="12">40</text>
+<text x="18" y="117" text-anchor="middle" font-size="13" transform="rotate(-90 18 117)">CO₂ tension (mm Hg)</text>
+<path d="M68 194L103.9 194L112.2 187L119.1 152.2L126 96.6L135.6 75.7L154.9 72.2L175.6 67L186.7 61.8L192.2 75.7L197.7 166.2L203.2 194L206 194L241.9 194L250.2 187L257.1 152.2L264 96.6L273.6 75.7L292.9 72.2L313.6 67L324.7 61.8L330.2 75.7L335.7 166.2L341.2 194L344 194L379.9 194L388.2 187L395.1 152.2L402 96.6L411.6 75.7L430.9 72.2L451.6 67L462.7 61.8L468.2 75.7L473.7 166.2L479.2 194L482 194" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<line x1="68" y1="96.6" x2="482" y2="96.6" stroke="#000" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="478" y="52.8" text-anchor="end" font-size="12">38</text>
+<text x="486" y="100.6" text-anchor="start" font-size="12">28</text>
+<text x="275" y="217" text-anchor="middle" font-size="13">Time</text>
+<line x1="100" y1="243" x2="135" y2="243" stroke="#000" stroke-width="2"/>
+<text x="142" y="247" text-anchor="start" font-size="13">Gas at mouth</text>
+<line x1="274" y1="243" x2="309" y2="243" stroke="#000" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="316" y="247" text-anchor="start" font-size="13">Mixed expired bag</text>
+</svg>
