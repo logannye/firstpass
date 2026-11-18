@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="264" viewBox="0 0 506 264" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="506" height="264" fill="#fff"/>
+<line x1="83" y1="25" x2="83" y2="202" stroke="#000" stroke-width="1.5"/>
+<line x1="83" y1="130" x2="475" y2="130" stroke="#aaa" stroke-width="1"/>
+<line x1="79" y1="181" x2="83" y2="181" stroke="#000" stroke-width="1.5"/>
+<text x="75" y="185" text-anchor="end" font-size="12">-1</text>
+<line x1="79" y1="130" x2="83" y2="130" stroke="#000" stroke-width="1.5"/>
+<text x="75" y="134" text-anchor="end" font-size="12">0</text>
+<line x1="79" y1="79" x2="83" y2="79" stroke="#000" stroke-width="1.5"/>
+<text x="75" y="83" text-anchor="end" font-size="12">1</text>
+<line x1="79" y1="28" x2="83" y2="28" stroke="#000" stroke-width="1.5"/>
+<text x="75" y="32" text-anchor="end" font-size="12">2</text>
+<text x="20" y="113" text-anchor="middle" font-size="13" transform="rotate(-90 20 113)">Displacement (cm)</text>
+<text x="99" y="28" text-anchor="start" font-size="11">Toward feet</text>
+<text x="99" y="199" text-anchor="start" font-size="11">Toward head</text>
+<path d="M83 130C88.9 130 107.9 130 118.6 130C129.3 130 138.2 132.6 147.1 130C156.1 127.5 163.8 122.2 172.1 114.7C180.4 107.2 187.5 94.3 197 85.1C206.5 75.9 219 65.1 229.1 59.6C239.2 54.1 248.1 52.1 257.6 52C267.1 51.9 274.2 53.3 286.1 59.1C298 64.9 314 77.5 328.9 86.7C343.7 95.8 358.6 107 375.2 114.2C391.8 121.4 413.2 127.4 428.7 130C444.1 132.6 461.3 130 467.9 130" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M83 130C88.9 130 107.9 130 118.6 130C129.3 130 138.2 128.8 147.1 130C156.1 131.2 163.8 133.6 172.1 137C180.4 140.5 187.5 146.4 197 150.6C206.5 154.9 219 159.8 229.1 162.4C239.2 164.9 248.1 165.9 257.6 165.9C267.1 165.9 274.2 165.3 286.1 162.6C298 160 314 154.2 328.9 149.9C343.7 145.7 358.6 140.6 375.2 137.3C391.8 133.9 413.2 131.2 428.7 130C444.1 128.8 461.3 130 467.9 130" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<line x1="147.1" y1="207" x2="257.6" y2="207" stroke="#000" stroke-width="1.5"/>
+<line x1="147.1" y1="203" x2="147.1" y2="211" stroke="#000" stroke-width="1.5"/>
+<line x1="257.6" y1="203" x2="257.6" y2="211" stroke="#000" stroke-width="1.5"/>
+<text x="202.4" y="225" text-anchor="middle" font-size="12">Inward sniff</text>
+<line x1="114" y1="248" x2="145" y2="248" stroke="#000" stroke-width="2.2"/>
+<text x="152" y="252" text-anchor="start" font-size="13">Right dome</text>
+<line x1="287" y1="248" x2="318" y2="248" stroke="#000" stroke-width="2.2" stroke-dasharray="6 4"/>
+<text x="325" y="252" text-anchor="start" font-size="13">Left dome</text>
+</svg>
