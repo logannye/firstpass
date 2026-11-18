@@ -553,6 +553,40 @@ test('use room inside the task range to keep the remaining full study blocks fre
 
 // --- no favoured question ----------------------------------------------------
 
+test('repairing two discipline shortfalls gives single-discipline items a fair chance', () => {
+  const exact = (pct) => ({ min: pct, max: pct });
+  const spec = {
+    systems: { clinical: exact(100) }, competencies: { knowledge: exact(100) },
+    disciplines: { a: exact(20), b: exact(20) },
+  };
+  const bank = [];
+  function add(count, disciplines) {
+    for (let i = 0; i < count; i++) {
+      bank.push({ id: 'q' + bank.length, system: 'clinical', competency: 'knowledge', disciplines });
+    }
+  }
+  add(80, []);
+  add(10, ['a']);
+  add(10, ['b']);
+  add(1, ['a', 'b']);
+
+  // If the first draw misses both disciplines, a steepest-descent repair
+  // always takes the single item with both tags. Two single-tag swaps can
+  // also bring the block inside the usual one-question slack.
+  const blocks = 3000, size = 10, rng = blockplan.seededRng(1);
+  let both = 0;
+  for (let i = 0; i < blocks; i++) {
+    const block = blockplan.planStudyBlock(bank, [], size, spec, rng);
+    for (const d of ['a', 'b']) {
+      const count = block.filter((q) => q.disciplines.includes(d)).length;
+      assert.ok(Math.abs(count - 2) <= 1);
+    }
+    if (block.some((q) => q.disciplines.length === 2)) both++;
+  }
+  const even = blocks * size / bank.length;
+  assert.ok(both <= 2 * even, `${both} draws, an even share is ${even.toFixed(0)}`);
+});
+
 // The defect this replaces: the swap step took the first suitable question in
 // the order the bank arrived in, so one question turned up in 27% of
 // 20-question blocks where an even share was about 3%. An even share of a

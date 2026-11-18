@@ -284,8 +284,9 @@
   //         rounding the way the seats do;
   //      d. disciplines whose running total is more than one question
   //         outside their published range.
-  //    Of the swaps that are equally the best, one is taken at random. That,
-  //    and not the order of the bank, decides between equals.
+  //    Rank improving swaps by (a) through (c) and sample uniformly among
+  //    those tied there. When (a) through (c) are unchanged, a swap must
+  //    reduce (d), and successive swaps can repair different disciplines.
   //
   //    (d) applies only when the spec carries a discipline table. The copy
   //    the browser is sent does not; the server adds it (lib/exam/plan.ts).
@@ -394,16 +395,8 @@
   // step 2 above.
   var RECENCY_SPANS = 4;
 
-  function lexLess(a, b) {
-    for (var i = 0; i < a.length; i++) {
-      if (a[i] !== b[i]) return a[i] < b[i];
-    }
-    return false;
-  }
-
-  function lexEqual(a, b) {
-    for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false;
-    return true;
+  function compareTaskAndFreshness(a, b) {
+    return a[0] - b[0] || a[1] - b[1] || a[2] - b[2];
   }
 
   // Steps 3a-3d above, as one search. `chosen` is changed in place.
@@ -464,12 +457,18 @@
           var cand = pool[j];
           if (drawn[cand.id]) continue;
           var s = after(out, cand);
-          if (lexLess(s, bestScore)) {
-            best = { i: i, cand: cand }; bestScore = s; ties = 1;
-          } else if (best && lexEqual(s, bestScore)) {
-            // One of the equally best swaps, each with the same chance.
-            ties += 1;
-            if (rng() * ties < 1) best = { i: i, cand: cand };
+          var priority = compareTaskAndFreshness(s, score);
+          if (priority > 0 || (priority === 0 && s[3] >= score[3])) continue;
+          // Once task coverage and freshness tie, sample improving swaps
+          // uniformly. Ranking by the size of a discipline correction here
+          // repeatedly singles out questions that carry several scarce tags.
+          var order = best ? compareTaskAndFreshness(s, bestScore) : -1;
+          if (order > 0) continue;
+          if (order < 0) ties = 0;
+          ties += 1;
+          if (ties === 1 || rng() * ties < 1) {
+            best = { i: i, cand: cand };
+            bestScore = s;
           }
         }
       }
