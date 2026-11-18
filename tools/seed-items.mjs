@@ -44,14 +44,15 @@ for (let i = 0; i < args.length; i += 2) {
   files[name] = resolve(args[i + 1]);
 }
 
-// Before any request: the bank against the record of right answers.
+// A live row needs its approved, revision-bound explanation. Validate the whole
+// release and its answer record before sending the first request.
 let bank;
 let record;
 let explanations;
 try {
   bank = loadBank(files.bank);
   record = loadRecord(files.record);
-  explanations = validateManifest(bank, loadExplanations(files.explanations));
+  explanations = validateManifest(bank, loadExplanations(files.explanations), true);
 } catch (e) {
   stop(e.message, 'Nothing was sent to the database.');
 }
@@ -128,7 +129,7 @@ await upsert('items', bank.map((q) => ({
   disciplines: q.disciplines ?? [],
   options: q.options,
   answer: q.answer,
-  explanation: explanations.get(q.id) ?? null,
+  explanation: explanations.get(q.id),
   media: q.media ?? null,
   status: 'live',
 })));

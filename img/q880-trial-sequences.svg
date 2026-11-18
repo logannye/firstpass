@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="525" height="250" viewBox="0 0 525 250" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="525" height="250" fill="#fff"/>
+<line x1="75" y1="207" x2="468" y2="207" stroke="#dadada" stroke-width="1"/>
+<text x="65" y="211" text-anchor="end">120</text>
+<line x1="75" y1="161" x2="468" y2="161" stroke="#dadada" stroke-width="1"/>
+<text x="65" y="165" text-anchor="end">130</text>
+<line x1="75" y1="115" x2="468" y2="115" stroke="#dadada" stroke-width="1"/>
+<text x="65" y="119" text-anchor="end">140</text>
+<line x1="75" y1="69" x2="468" y2="69" stroke="#dadada" stroke-width="1"/>
+<text x="65" y="73" text-anchor="end">150</text>
+<line x1="75" y1="23" x2="468" y2="23" stroke="#dadada" stroke-width="1"/>
+<text x="65" y="27" text-anchor="end">160</text>
+<line x1="75" y1="23" x2="75" y2="207" stroke="#000" stroke-width="1.5"/>
+<line x1="75" y1="207" x2="468" y2="207" stroke="#000" stroke-width="1.5"/>
+<path d="M98 69L267 69L442 69" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="98" cy="69" r="3.2" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="267" cy="69" r="3.2" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<circle cx="442" cy="69" r="3.2" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="453" y="61" text-anchor="end">Placebo first</text>
+<path d="M98 69L267 161L442 124.2" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="98" cy="69" r="3.2" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="267" cy="161" r="3.2" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="442" cy="124.2" r="3.2" fill="#222" stroke="#000" stroke-width="1.5"/>
+<text x="453" y="116.2" text-anchor="end">Drug first</text>
+<text x="21" y="122" text-anchor="middle" transform="rotate(-90 21 122)">Systolic pressure (mm Hg)</text>
+<text x="98" y="229" text-anchor="middle">Enrollment</text>
+<text x="267" y="229" text-anchor="middle">End of first period</text>
+<text x="442" y="229" text-anchor="middle">Before second period</text>
+</svg>

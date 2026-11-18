@@ -51,6 +51,32 @@ async function itemsFor(db: any, ids: string[]) {
   return ids.map((id) => byId[id]).filter(Boolean).map(publicItem);
 }
 
+// The database caps rows per response. Keep the whole live row for Study's
+// explanation check, and advance by the last primary key actually returned.
+async function liveBank(db: any): Promise<any[] | null> {
+  const bank: any[] = [];
+  let remaining: number | undefined;
+  try {
+    for (;;) {
+      let query = db.from('items').select('*', { count: 'exact' })
+        .eq('status', 'live').order('id', { ascending: true }).limit(1000);
+      if (bank.length) query = query.gt('id', bank[bank.length - 1].id);
+      const { data, error, count } = await query;
+      if (error) throw error;
+      if (!Array.isArray(data) || typeof count !== 'number' || data.length > count ||
+          (remaining !== undefined && remaining !== count) || (!data.length && count > 0)) {
+        throw new Error('incomplete live item bank');
+      }
+      bank.push(...data);
+      remaining = count - data.length;
+      if (remaining === 0) return bank;
+    }
+  } catch (error) {
+    console.error('could not load the live item bank', error);
+    return null;
+  }
+}
+
 async function ownedExamSession(db: any, userId: string, id: string) {
   const { data, error } = await db
     .from('exam_sessions')
@@ -146,8 +172,9 @@ export async function POST(request: Request) {
       );
     }
 
-    const { data: bank, error } = await db.from('items').select('*').eq('status', 'live');
-    if (error || !bank?.length) {
+    const bank = await liveBank(db);
+    if (!bank) return NextResponse.json({ error: 'could not load item bank' }, { status: 503 });
+    if (!bank.length) {
       return NextResponse.json({ error: 'no items' }, { status: 500 });
     }
 
@@ -266,8 +293,9 @@ export async function POST(request: Request) {
     return NextResponse.json(refusal.body, { status: refusal.status, headers: refusal.headers });
   }
 
-  const { data: bank, error } = await db.from('items').select('*').eq('status', 'live');
-  if (error || !bank?.length) {
+  const bank = await liveBank(db);
+  if (!bank) return NextResponse.json({ error: 'could not load item bank' }, { status: 503 });
+  if (!bank.length) {
     return NextResponse.json({ error: 'no items' }, { status: 500 });
   }
 

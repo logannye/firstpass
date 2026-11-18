@@ -6750,5 +6750,325 @@
   "diagnosis": "Participation of an adult patient who uses communication supports",
   "concept": "Address the patient directly and ask how they wish to involve a support person",
   "asks": "physician response"
+ },
+ {
+  "id": "q845",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thymoma-associated pure red cell aplasia",
+  "concept": "Isolated normocytic anemia with profound reticulocytopenia and preservation of the other marrow lineages identifies selective failure of erythropoiesis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q846",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hereditary orotic aciduria",
+  "concept": "Salvaged uridine supplies pyrimidine nucleotides downstream of UMP synthase and restores substrate for DNA synthesis in erythroid precursors",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q847",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Febrile nonhemolytic transfusion reaction",
+  "concept": "A febrile reaction without hemolysis, respiratory compromise or bacterial growth can result from transfusion of cytokines released by donor leukocytes during storage",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q848",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thymic selection of helper T lymphocytes",
+  "concept": "The T-cell lineage selectively reduced in the chart normally matures through positive selection by cortical thymic epithelium expressing class II MHC",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q849",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute splenic sequestration in sickle cell disease",
+  "concept": "A rapidly enlarging spleen traps platelets with erythrocytes while active erythropoiesis supplies circulating reticulocytes",
+  "asks": "finding"
+ },
+ {
+  "id": "q850",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Physiologic monocular blind spot",
+  "concept": "Human monocular perimetry detects a small temporal field defect where retinal ganglion cell axons exit through a region without photoreceptors",
+  "asks": "structure"
+ },
+ {
+  "id": "q851",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bipolar II disorder",
+  "concept": "A syndromal major depressive episode and a distinct five-day period of hypomania without any history of mania establish bipolar II disorder",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q852",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Levetiracetam for focal seizures",
+  "concept": "Levetiracetam binds the synaptic vesicle protein SV2A at presynaptic terminals",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q853",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Monosynaptic limb stretch reflex",
+  "concept": "The primary sensory ending of a muscle spindle signals rapid stretch to alpha motor neurons of the same muscle",
+  "asks": "structure"
+ },
+ {
+  "id": "q854",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Herpes simplex encephalitis",
+  "concept": "An acute febrile encephalopathy with focal seizures, aphasia, and medial temporal and inferior frontal abnormalities favors herpes simplex encephalitis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q855",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pityriasis rosea",
+  "concept": "A single large scaly plaque followed by smaller oval plaques aligned with skin creases identifies pityriasis rosea",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q856",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Osteoid osteoma of the tibial cortex",
+  "concept": "A small painful cortical nidus surrounded by reactive sclerosis identifies an osteoid osteoma, whose prostaglandin E2 production sensitizes local sensory endings",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q857",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolated posterior cruciate ligament injury",
+  "concept": "Posterior laxity at 90 degrees of flexion localizes injury to the ligament anchored to the posterior intercondylar tibia",
+  "asks": "structure"
+ },
+ {
+  "id": "q858",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inherited intestinal zinc malabsorption",
+  "concept": "The appearance of periorificial and acral dermatitis, diarrhea and alopecia after weaning points to impaired intestinal zinc uptake",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q859",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adenosine termination of atrioventricular nodal reentry",
+  "concept": "Adenosine transiently inhibits AV nodal conduction through increased potassium conductance and decreased calcium current",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q860",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary valve stenosis",
+  "concept": "High right ventricular systolic pressure with normal systolic pressure immediately beyond the pulmonary valve localizes the outflow obstruction",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q861",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Familial dysbetalipoproteinemia",
+  "concept": "Defective binding of apoE slows hepatic uptake of chylomicron and VLDL remnants and can produce palmar crease xanthomas",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q862",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Renal cholesterol crystal embolization",
+  "concept": "Subacute kidney injury and blue toes with intact pulses after aortic instrumentation identify cholesterol crystal embolization",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q863",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning lung and chest wall mechanics during passive ventilation",
+  "concept": "Lung compliance equals tidal volume divided by the change in airway minus esophageal pressure measured at zero flow",
+  "asks": "calculation"
+ },
+ {
+  "id": "q864",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Primary unilateral vesicoureteral reflux",
+  "concept": "A short intramural ureter lacks adequate compression during bladder contraction and permits reflux despite normal voiding pressure",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q865",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypertonic expansion of extracellular fluid",
+  "concept": "A simultaneous gain of extracellular water and loss of intracellular water after an infusion identifies an imposed extracellular osmotic gradient",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q866",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary sequestration",
+  "concept": "An abnormal systemic artery supplying an isolated portion of lung explains recurrent infection in the same lower lobe",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q867",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Eosinophilic esophagitis",
+  "concept": "Food impaction with longstanding compensatory eating habits and diffuse esophageal rings and furrows suggests eosinophilic esophagitis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q868",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Annular pancreas",
+  "concept": "An abnormal course of the ventral pancreatic bud can enclose and narrow the descending duodenum",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q869",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hereditary diffuse gastric cancer",
+  "concept": "Loss of epithelial cell-to-cell adhesion permits discohesive infiltration of the stomach wall in hereditary diffuse gastric cancer",
+  "asks": "function"
+ },
+ {
+  "id": "q870",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adrenomedullary effects of deficient cortical cortisol",
+  "concept": "Cortisol from the adrenal cortex normally induces the enzyme that methylates norepinephrine in chromaffin cells",
+  "asks": "pathway"
+ },
+ {
+  "id": "q871",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Growth hormone resistance during undernutrition",
+  "concept": "Severe energy restriction can reduce circulating IGF-1 despite increased pituitary growth hormone secretion",
+  "asks": "finding"
+ },
+ {
+  "id": "q872",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Partial hydatidiform mole",
+  "concept": "Fetal tissue with focal villous edema and focal trophoblastic proliferation favors partial mole over complete mole or nonmolar pregnancy loss",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q873",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retrograde ejaculation after prostate surgery",
+  "concept": "Motile sperm in postorgasmic urine after prostate resection indicate failure of sympathetic closure of the bladder neck",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q874",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Autonomously functioning thyroid adenoma",
+  "concept": "Focal tracer uptake with suppression of surrounding thyroid tissue identifies hormone synthesis independent of circulating TSH in a clone of follicular cells",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q875",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perineal anesthesia during vaginal delivery",
+  "concept": "Use the distribution of anesthesia and preservation of uterine contraction pain to identify the bony landmark adjacent to the pudendal nerve",
+  "asks": "structure"
+ },
+ {
+  "id": "q876",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic export and extrahepatic utilization of ketone bodies",
+  "concept": "Trace the liver’s inability to consume circulating acetoacetate to the missing CoA-transfer reaction",
+  "asks": "metabolic step"
+ },
+ {
+  "id": "q877",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cataracts in galactokinase deficiency",
+  "concept": "In a milk-fed infant with isolated cataracts and low galactokinase activity identify the osmotic product formed from free galactose",
+  "asks": "metabolite"
+ },
+ {
+  "id": "q878",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inherited telomere shortening with marrow failure",
+  "concept": "Identify how telomerase extends the chromosome in a family with pulmonary fibrosis and bone marrow failure",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q879",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intravenous dosing during extracellular fluid expansion",
+  "concept": "Separate the effects of increased volume of distribution on the loading dose and unchanged clearance on maintenance infusion rate",
+  "asks": "predicted response"
+ },
+ {
+  "id": "q880",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Residual treatment effect between periods of a crossover trial",
+  "concept": "Read the sequence-specific measurements at the start of a second period to identify residual action of the first treatment",
+  "asks": "study limitation"
+ },
+ {
+  "id": "q881",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "One-year incidence in a cohort with prevalent disease at entry",
+  "concept": "Use only initially disease-free members of a closed cohort as the denominator when estimating the risk of first onset",
+  "asks": "calculation"
+ },
+ {
+  "id": "q882",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Caregiver seeking time away from dementia care",
+  "concept": "Respond to a caregiver’s expressed guilt by acknowledging the strain and exploring acceptable relief while respecting the wish to continue care at home",
+  "asks": "initial response"
+ },
+ {
+  "id": "q883",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning confidential communication of an adult patient’s results",
+  "concept": "Elicit and document an acceptable contact method when usual result notifications might reach others",
+  "asks": "communication"
+ },
+ {
+  "id": "q884",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preparing a child for discomfort from an immunization",
+  "concept": "Describe a brief painful procedure honestly in age-appropriate language and offer an available choice for comfort",
+  "asks": "response to patient"
  }
 ]

@@ -204,6 +204,26 @@ database, which needs the migration
 `supabase/migrations/20261110000000_item_disciplines_and_option_headers.sql`
 applied first. `disciplines` is never sent to the browser.
 
+### Author each question with its explanation
+
+Choose a distinct teaching point against the topic ledger and verify it in
+*First Aid for the USMLE Step 1 2026*. Use the official USMLE specifications
+to allocate content and the measurements in section 12 to vary how it is
+tested. Write a new vignette, choices and any exhibit in original language.
+
+In the same change, draft the teaching point, the reason the keyed choice
+fits this patient or experiment, and a specific reason each distractor fails.
+Record the printed First Aid page for each supported claim. If the book does
+not cover a detail, identify an authoritative source or show how the finding
+follows from the case. Keep the source book outside the repository.
+
+Give an independent reader only the student-facing stem, options and exhibit.
+Resolve ambiguity and have revised items solved again before sealing the key.
+The repository checks that each question has a revision-matched draft or
+approved explanation. Submit the pair for editorial review together. The
+production seed requires an approved explanation for every live question and
+writes each pair in the same row.
+
 ## 10. Bank expansion through q844
 
 ### q805–q844, November 17, 2026 (Pacific)

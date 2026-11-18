@@ -119,7 +119,12 @@ const retiredS3 = { id: 's3', date: '2026-12-01', reason: 'Replaced by a new que
 
 // Runs the tool once on a bank and a record of this file's own. `args`
 // replaces the arguments after the tool's name; `files` are there to build them.
-async function seed({ database, bank, record, args, explanations = [] }) {
+const fixtureApproval = (q) => ({
+  id: q.id, status: 'approved', questionHash: questionHash(q), text: 'Fixture explanation',
+  reviewedBy: 'Fixture reviewer', reviewedAt: '2026-11-14T00:00:00Z', source: 'test-only',
+});
+
+async function seed({ database, bank, record, args, explanations = bank.map(fixtureApproval) }) {
   const db = await fakeDatabase(database);
   const dir = mkdtempSync(join(tmpdir(), 'seed-items-'));
   try {
@@ -153,19 +158,21 @@ const allLive = { s1: 'live', s2: 'live', s3: 'live' };
 
 test('only approved revision-bound explanation content is seeded; mismatches send no requests', async () => {
   const bank = [s1(), s2(), s3()];
-  const approved = { id: 's1', status: 'approved', questionHash: questionHash(bank[0]), text: 'Fixture explanation', reviewedBy: 'Fixture reviewer', reviewedAt: '2026-11-14T00:00:00Z', source: 'test-only' };
-  const good = await seed({ bank, record: recordOf(), explanations: [approved] });
-  assert.equal(good.code, 0, good.stderr);
-  const rows = JSON.parse(good.db.sent('POST', '/rest/v1/items')[0].body);
-  assert.equal(rows[0].explanation.text, approved.text); assert.equal(rows[1].explanation, null);
-  assert.equal('parts' in rows[0].explanation, false);
+  const approved = fixtureApproval(bank[0]);
+  const incomplete = await seed({ bank, record: recordOf(), explanations: [approved] });
+  assert.notEqual(incomplete.code, 0);
+  assert.match(incomplete.stderr, /approved explanations missing for 2 questions/);
+  assert.deepEqual(incomplete.db.requests, []);
   // In parts: the parts are stored beside the text written from them.
   const wrong = Object.fromEntries(bank[1].options.filter((o) => o.label !== bank[1].answer).map((o) => [o.label, `Not ${o.label}.`]));
   const parts = { point: 'The point.', right: 'Why the key.', wrong };
   const inParts = { ...approved, id: 's2', questionHash: questionHash(bank[1]), text: textOf(parts, bank[1]), parts };
-  const both = await seed({ bank, record: recordOf(), explanations: [approved, inParts] });
+  const both = await seed({ bank, record: recordOf(), explanations: [approved, inParts, fixtureApproval(bank[2])] });
   assert.equal(both.code, 0, both.stderr);
-  const stored = JSON.parse(both.db.sent('POST', '/rest/v1/items')[0].body)[1].explanation;
+  const rows = JSON.parse(both.db.sent('POST', '/rest/v1/items')[0].body);
+  assert.equal(rows[0].explanation.text, approved.text);
+  assert.equal('parts' in rows[0].explanation, false);
+  const stored = rows[1].explanation;
   assert.deepEqual(stored.parts, parts); assert.equal(stored.text, inParts.text);
   const unfit = await seed({ bank, record: recordOf(), explanations: [{ ...inParts, parts: { ...parts, wrong: {} } }] });
   assert.notEqual(unfit.code, 0); assert.deepEqual(unfit.db.requests, []);

@@ -91,10 +91,11 @@ function routeFixture({ mode, resuming = false, full = false, live = true, offer
   const block = resuming && mode === 'study' ? { id: 'block', mode: 'study', seconds: 900, item_ids: ['q1'] } : null;
   const db = { from(table) {
     const q = { select() { return q; }, eq() { return q; }, in() { return q; },
+      order() { return q; }, limit() { return q; },
       insert() { counts.inserts++; return q; },
       async single() { return {data: {id: 'created'}}; },
       async maybeSingle() { return {data: block}; },
-      then(resolve) { resolve({data: table === 'items' ? [{id:'q1',stem:'stem',options:[]}] : []}); },
+      then(resolve) { resolve({data: table === 'items' ? [{id:'q1',stem:'stem',options:[]}] : [], count: table === 'items' ? 1 : 0}); },
     }; return q;
   } };
   const deps = {
