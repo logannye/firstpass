@@ -1709,6 +1709,168 @@ function familyBlot() {
 // The figures, by the item that shows them. The file name says what kind of
 // figure it is and never what it shows.
 // ---------------------------------------------------------------------------
+// Designed for the existing FirstPass generator's doc, text, line, circle, and rect primitives.
+function heparinResponse() {
+  const w = 570, h = 370, x0 = 82, x1 = 536, y0 = 302, y1 = 55;
+  const x = (value) => x0 + value * (x1 - x0);
+  const y = (value) => y0 - value * (y0 - y1) / 100;
+  const pieces = [line(x0, y0, x1, y0), line(x0, y0, x0, y1)];
+  for (let k = 0; k <= 4; k++) {
+    const v = 0.25 * k;
+    pieces.push(line(x(v), y0, x(v), y0 + 5), text(x(v), y0 + 22, String(v)));
+  }
+  for (const v of [0, 25, 50, 75, 100]) {
+    pieces.push(line(x0 - 5, y(v), x0, y(v)), text(x0 - 10, y(v) + 5, String(v), { anchor: 'end' }));
+  }
+  pieces.push(text((x0+x1)/2, 352, 'Heparin concentration (U/mL)'),
+    text(20, (y0+y1)/2, 'Residual thrombin activity (%)', {rotate: -90}));
+  for (const [decay, dashed] of [[0.84, false],[3.2, true]]) {
+    const points = [];
+    for (let k = 0; k <= 80; k++) {
+      const v = k / 80;
+      points.push(x(v).toFixed(2) + ',' + y(100*Math.exp(-decay*v)).toFixed(2));
+    }
+    pieces.push('<polyline points="' + points.join(' ') + '" fill="none" stroke="#111" stroke-width="2.7"' + (dashed ? ' stroke-dasharray="8 5"' : '') + '/>');
+  }
+  pieces.push(line(90, 24, 129, 24, {w:2.7}), text(138, 29, 'No added protein', {anchor:'start'}),
+    line(321, 24, 360, 24, {w:2.7,dash:'8 5'}),text(370,29,'With added protein',{anchor:'start'}));
+  return doc(w, h, pieces);
+}
+function monocularGridPerception() {
+  const pieces = [];
+  for (const [left, rightEye] of [[22, false], [280, true]]) {
+    const top = 50, edge = 202;
+    const project = (u, v) => {
+      const r = Math.exp(-((u - 0.53)**2 + (v - 0.47)**2)/0.021);
+      const shiftX = rightEye ? 0.095*r*Math.sin(v*14) : 0;
+      const shiftY = rightEye ? 0.070*r*Math.cos(u*13) : 0;
+      return [(left + edge*(u + shiftX)).toFixed(2), (top + edge*(v + shiftY)).toFixed(2)];
+    };
+    pieces.push(text(left + edge/2, 29, rightEye ? 'Right eye' : 'Left eye'));
+    for (let i = 0; i <= 12; i++) {
+      for (const horizontal of [true, false]) {
+        const points = [];
+        for(let j=0;j<=72;j++) {
+          const t = j/72, f = i/12;
+          points.push(project(horizontal?t:f,horizontal?f:t).join(','));
+        }
+        pieces.push('<polyline points="' + points.join(' ') + '" fill="none" stroke="#333" stroke-width="1"/>');
+      }
+    }
+    const dot = project(0.5,0.5);
+    pieces.push(circle(Number(dot[0]),Number(dot[1]),3,{fill:'#111'}));
+  }
+  return doc(505, 278, pieces);
+}
+
+const panelLabel=(x,y,s,extra='')=>`<text x="${x}" y="${y}" ${extra}>${s}</text>`;
+const panelLine=(x1,y1,x2,y2,extra='')=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" ${extra}/>`;
+const panelTrace=(d,more='')=>`<path d="${d}" fill="none" stroke="#171717" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" ${more}/>`;
+const panelSvg=(width,height,inner)=>`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><rect width="100%" height="100%" fill="white"/><style>text{font:17px Arial,Helvetica,sans-serif;fill:#151515}line{stroke:#333;stroke-width:1.6}.head{font-weight:bold}.small{font-size:14px}</style>${inner}</svg>\n`;
+
+// Each panel presents the first response after the solution exchange. The two
+// columns within each row have the same pre-stimulus level and axis scaling.
+function muscleCalcium(){
+ let s=panelLabel(225,32,'Calcium-containing solution','text-anchor="middle" class="head"')+panelLabel(489,32,'Calcium-free solution','text-anchor="middle" class="head"');
+ for(const [row,baseline] of [['X',160],['Y',292]]){
+  s+=panelLabel(50,baseline-48,'Cell '+row,'text-anchor="middle" class="head"');
+  for(const [j,start] of [117,383].entries()){
+   s+=panelLine(start,baseline+9,start,baseline-82)+panelLine(start,baseline+9,start+212,baseline+9);
+   const p=j===1&&row==='Y' ? `M ${start+4} ${baseline} h 204`
+    : `M ${start+4} ${baseline} h 41 C ${start+48} ${baseline}, ${start+51} ${baseline-59}, ${start+60} ${baseline-66} C ${start+78} ${baseline-70}, ${start+83} ${baseline-28}, ${start+102} ${baseline-13} S ${start+147} ${baseline}, ${start+205} ${baseline}`;
+   s+=panelTrace(p)+`<path d="M ${start+45} ${baseline+9} l -4 7 h 8 z" fill="#222"/>`;
+  }
+ }
+ s+=panelLabel(13,206,'Cytosolic calcium','transform="rotate(-90 13 206)" text-anchor="middle" class="small"')+panelLabel(366,326,'Time after stimulus →','text-anchor="middle"')+panelLabel(359,351,'▲  Electrical stimulus','text-anchor="middle" class="small"');
+ return panelSvg(625,363,s);
+}
+
+function rateResponse(){
+ const x=r=>112+(r-60)*4.5, y=q=>244-(q-80)*3.1;
+ let s=panelLabel(44,150,'QRS duration (ms)','transform="rotate(-90 44 150)" text-anchor="middle"')+panelLabel(330,305,'Heart rate (beats/min)','text-anchor="middle"');
+ s+=panelLine(x(58),y(77),x(155),y(77))+panelLine(x(58),y(77),x(58),y(141));
+ for(const q of [80,100,120,140]) s+=panelLine(x(58)-5,y(q),x(58),y(q))+panelLabel(x(58)-12,y(q)+4,String(q),'text-anchor="end" class="small"');
+ for(const r of [60,80,100,120,140]) s+=panelLine(x(r),y(77),x(r),y(77)+5)+panelLabel(x(r),y(77)+23,String(r),'text-anchor="middle" class="small"');
+ function curve(points,treated){
+  let t=panelTrace('M '+points.map(([r,q])=>x(r)+' '+y(q)).join(' L '),treated?'stroke-dasharray="7 5"':'');
+  for(const [r,q] of points) t+=treated ? `<rect x="${x(r)-4}" y="${y(q)-4}" width="8" height="8" fill="white" stroke="#151515" stroke-width="2"/>` : `<circle cx="${x(r)}" cy="${y(q)}" r="4" fill="#151515"/>`;
+  return t;
+ }
+ s+=curve([[60,91],[80,92],[100,91],[120,92],[140,92]],false)+curve([[60,99],[80,103],[100,110],[120,118],[140,130]],true);
+ s+=panelTrace('M 100 27 h 33')+panelLabel(143,32,'Before treatment','class="small"')+panelTrace('M 327 27 h 33','stroke-dasharray="7 5"')+panelLabel(370,32,'During treatment','class="small"');
+ return panelSvg(590,325,s);
+}
+
+function apicalSounds(){
+ let s='';
+ const pulse=(x,y,amp,width,n)=>{
+  const points=[];for(let i=0;i<=40;i++){const t=i/40;points.push([x+t*width,y-amp*Math.sin(t*Math.PI)*Math.sin(t*n*2*Math.PI)]);}
+  return panelTrace('M '+points.map(([a,b])=>a.toFixed(1)+' '+b.toFixed(1)).join(' L '));
+ };
+ for(const [id,baseline,click] of [['X',110,389],['Y',226,279]]){
+  s+=panelLabel(21,baseline+6,'Recording '+id,'class="head"')+panelLine(133,baseline,600,baseline);
+  s+=pulse(168,baseline,28,35,3)+pulse(531,baseline,26,28,3)+pulse(click,baseline,25,11,2);
+  let pts=[];for(let i=0;i<=185;i++){let t=i/185;let amp=2+12*t;pts.push([(click+13)+(531-click-13)*t,baseline-amp*Math.sin(t*(531-click-13)*0.88)]);}
+  s+=panelTrace('M '+pts.map(([a,b])=>a.toFixed(1)+' '+b.toFixed(1)).join(' L '),'style="stroke-width:1.45"');
+ }
+ s+=panelLabel(185,56,'S1','text-anchor="middle"')+panelLabel(545,56,'S2','text-anchor="middle"');
+ s+=panelLine(185,70,185,268,'style="stroke:#888;stroke-width:1" stroke-dasharray="3 5"')+panelLine(545,70,545,268,'style="stroke:#888;stroke-width:1" stroke-dasharray="3 5"')+panelLabel(363,289,'Relative time within systole →','text-anchor="middle"');
+ return panelSvg(625,307,s);
+}
+
+function gastricCellResponse() {
+  const groups = [
+    {x:136, lines:['Acid','secretion'], response:2.4},
+    {x:291, lines:['Intracellular','cyclic AMP'], response:3},
+    {x:446, lines:['Cytosolic','calcium'], response:1},
+  ];
+  const base=272, scale=60;
+  const ticks=[0,1,2,3].map(v => {
+    const y=base-v*scale;
+    return `<path d="M79 ${y}h8" stroke="#111"/><text x="72" y="${y+6}" text-anchor="end">${v}</text>`;
+  }).join('');
+  const bars=groups.map(({x,lines,response}) => `
+    <rect x="${x}" y="${base-scale}" width="26" height="${scale}" fill="white" stroke="#111" stroke-width="2"/>
+    <rect x="${x+32}" y="${base-response*scale}" width="26" height="${response*scale}" fill="#454545" stroke="#111" stroke-width="2"/>
+    <text x="${x+29}" y="298" text-anchor="middle">${lines[0]}<tspan x="${x+29}" dy="21">${lines[1]}</tspan></text>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="560" height="334" viewBox="0 0 560 334">
+  <rect width="560" height="334" fill="white"/><g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#111">
+  <rect x="164" y="20" width="22" height="16" fill="white" stroke="#111" stroke-width="2"/><text x="193" y="34">Vehicle</text>
+  <rect x="296" y="20" width="22" height="16" fill="#454545" stroke="#111" stroke-width="2"/><text x="325" y="34">Substance X</text>
+  <text transform="translate(29 177) rotate(-90)" text-anchor="middle">Response (fold of baseline)</text>
+  <path d="M86 62V272H530" stroke="#111" fill="none" stroke-width="2"/>${ticks}${bars}</g></svg>\n`;
+}
+
+function placentalPosition() {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="510" height="380" viewBox="0 0 510 380">
+    <rect width="510" height="380" fill="white"/>
+    <g stroke="#222" stroke-width="2.2" stroke-linejoin="round">
+      <path d="M235 357 C234 332 235 311 222 298 C187 283 154 250 145 194 C132 109 166 45 224 26 C287 6 350 45 367 105 C389 177 369 241 321 279 C299 297 279 301 275 319 L273 357Z" fill="#ebebeb"/>
+      <path d="M254 301 C244 290 231 285 219 279 C180 257 165 221 160 184 C150 115 177 58 226 41 C281 22 336 55 354 112 C376 180 348 235 310 264 C291 279 270 286 254 301Z" fill="white"/>
+      <path d="M174 224 C192 243 206 241 225 251 C246 262 253 267 267 270 C280 273 294 272 310 264 C291 279 270 286 254 301 C244 290 231 285 219 279 C197 266 182 245 174 224Z" fill="#999"/>
+      <path d="M254 302 Q250 327 249 357 H258 Q259 328 254 302Z" fill="white"/>
+    </g>
+    <g stroke="#222" stroke-width="1.4" fill="none"><path d="M78 205H125L211 259"/><path d="M103 320H200L252 301"/><path d="M299 345H272L256 338"/><path d="M383 105H368L357 110"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="16.5" fill="#111">
+     <text x="8" y="209">Placenta</text><text x="8" y="325">Internal os</text><text x="303" y="351">Cervical canal</text><text x="385" y="111">Uterine wall</text></g></svg>\n`;
+}
+
+function rasTimeCourse() {
+  const ax = axes({ x: { min: 0, max: 8, ticks: [0, 2, 4, 6, 8] }, y: { min: 0, max: 100, ticks: [0, 25, 50, 75, 100] },
+    xLabel: 'Time (minutes)', yLabel: 'Protein with GTP still bound (%)' });
+  return doc(520, 360, [...ax.frame,
+    curve(ax, t => 100 * Math.exp(-0.48 * t), 0, 8, 48),
+    curve(ax, t => 100 * Math.exp(-0.045 * t), 0, 8, 48, { dash: '6 4' }),
+    key(ax.tx(3.8), ax.ty(50), [['Normal', ''], ['Tumor', '6 4']])]);
+}
+
+function countySurvey() {
+  const ax = axes({ x: { min: 0, max: 60, ticks: [0, 10, 20, 30, 40, 50, 60] }, y: { min: 0, max: 40, ticks: [0, 10, 20, 30, 40] },
+    xLabel: 'Adults walking to work (%)', yLabel: 'Adults with hypertension (%)' });
+  const counties = [[8,34],[11,29],[15,32],[19,25],[24,30],[29,22],[33,23],[36,17],[42,20],[46,14],[51,17],[55,10]];
+  return doc(520, 360, [...ax.frame, ...counties.map(([walk, pressure]) => dot(ax.tx(walk), ax.ty(pressure), 4))]);
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -1785,6 +1947,15 @@ export const FIGURES = {
   'q658-capillary.svg': capillaryPressures,
   'q664-cilium-sections.svg': ciliumSections,
   'q676-dna-blot.svg': familyBlot,
+  'q687-heparin-response.svg': heparinResponse,
+  'q694-vision-grid.svg': monocularGridPerception,
+  'q696-calcium.svg': muscleCalcium,
+  'q699-rate-response.svg': rateResponse,
+  'q700-heart-sounds.svg': apicalSounds,
+  'q708-gastric-cell-response.svg': gastricCellResponse,
+  'q711-placental-position.svg': placentalPosition,
+  'q717-time-course.svg': rasTimeCourse,
+  'q721-county-survey.svg': countySurvey,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

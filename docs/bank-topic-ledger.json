@@ -5470,5 +5470,325 @@
   "diagnosis": "Transgender patient mistreated at an earlier visit",
   "concept": "Acknowledge the harm and return control of the visit to the patient",
   "asks": "communication"
+ },
+ {
+  "id": "q685",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Expressive language development in a toddler",
+  "concept": "First age expected to use independent two-word combinations",
+  "asks": "finding"
+ },
+ {
+  "id": "q686",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased folate requirement in hereditary spherocytosis",
+  "concept": "Chronic compensatory erythropoiesis increases folate requirement",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q687",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced heparin response with antithrombin deficiency",
+  "concept": "Correction of a plasma heparin-response curve by adding antithrombin",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q688",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chédiak-Higashi syndrome",
+  "concept": "Enlarged leukocyte granules in inherited lysosomal trafficking disorder",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q689",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Antibody deficiency with recurrent enteric infection",
+  "concept": "Humoral deficiency with preserved B cells predisposes to enteric Giardia infection",
+  "asks": "finding"
+ },
+ {
+  "id": "q690",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nicotinic receptor effects of varenicline",
+  "concept": "Varenicline activates a nicotinic receptor incompletely and competes with nicotine",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q691",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neuroleptic malignant syndrome after haloperidol",
+  "concept": "Acute nigrostriatal and hypothalamic dopamine receptor blockade in neuroleptic malignant syndrome",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q692",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucose transporter type 1 deficiency",
+  "concept": "Deficient glucose transport at brain microvascular endothelium in GLUT1 deficiency; ketogenic nutritional therapy",
+  "asks": "structure"
+ },
+ {
+  "id": "q693",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Generalized anxiety disorder",
+  "concept": "Worry across domains with persistent physical symptoms and at least six months of impairment",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q694",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neovascular age-related macular degeneration",
+  "concept": "Central metamorphopsia with age-related drusen predicts a macular subretinal hemorrhage in neovascular AMD",
+  "asks": "finding"
+ },
+ {
+  "id": "q695",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Keloid after excision of a skin cyst",
+  "concept": "Keloid: sustained profibrotic signaling",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q696",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Excitation-contraction coupling in skeletal and ventricular muscle",
+  "concept": "Initial skeletal muscle calcium transient without extracellular calcium",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q697",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective cyclooxygenase inhibition for osteoarthritis",
+  "concept": "Selective COX-2 inhibition spares platelet thromboxane",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q698",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute calcium pyrophosphate crystal arthritis",
+  "concept": "Identify calcium pyrophosphate by its shape and compensated polarization",
+  "asks": "finding"
+ },
+ {
+  "id": "q699",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Use-dependent ventricular conduction slowing",
+  "concept": "Rate-dependent QRS widening from slow recovery of ventricular sodium channels between beats",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q700",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dynamic auscultation of mitral valve prolapse",
+  "concept": "Lower left ventricular filling causes earlier mitral leaflet prolapse and regurgitation over a larger fraction of systole",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q701",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dilated cardiomyopathy during long-term parenteral nutrition",
+  "concept": "Acquired selenium depletion and dilated cardiomyopathy",
+  "asks": "finding"
+ },
+ {
+  "id": "q702",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Leukotriene receptor antagonism in asthma",
+  "concept": "Selective blockade of cysteinyl leukotriene receptors",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q703",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gentamicin injury to the proximal tubule",
+  "concept": "Gentamicin-induced injury to proximal tubular epithelium",
+  "asks": "location"
+ },
+ {
+  "id": "q704",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hypersensitivity pneumonitis from household avian exposure",
+  "concept": "Household avian exposure and nonfibrotic hypersensitivity pneumonitis",
+  "asks": "finding"
+ },
+ {
+  "id": "q705",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gitelman syndrome",
+  "concept": "Low urinary calcium and serum magnesium localize Gitelman salt wasting to the early distal tubule",
+  "asks": "structure"
+ },
+ {
+  "id": "q706",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Urothelial carcinoma of the bladder",
+  "concept": "An occupational history of textile dye production supports urothelial carcinoma",
+  "asks": "finding"
+ },
+ {
+  "id": "q707",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Familial adenomatous polyposis",
+  "concept": "APC loss releases restraint on β-catenin signaling early in adenoma development",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q708",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric parietal cell signaling",
+  "concept": "Histamine increases acid secretion through cAMP in parietal cells",
+  "asks": "cause"
+ },
+ {
+  "id": "q709",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute gallstone pancreatitis",
+  "concept": "Acute pain radiating to the back and elevated lipase after biliary colic identify acute gallstone pancreatitis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q710",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paternally inherited inactivating GNAS variant",
+  "concept": "Paternal transmission of a GNAS loss-of-function allele gives the skeletal phenotype with preserved parathyroid hormone responsiveness",
+  "asks": "finding"
+ },
+ {
+  "id": "q711",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placenta previa",
+  "concept": "A placenta covering the internal cervical os places the patient at risk of painless antepartum bleeding",
+  "asks": "finding"
+ },
+ {
+  "id": "q712",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Warfarin embryopathy",
+  "concept": "Prenatal vitamin K antagonist exposure causes nasal hypoplasia and epiphyseal stippling",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q713",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Natural menopause and bone turnover",
+  "concept": "Follicle depletion lowers estradiol and increases FSH and osteoclast activity",
+  "asks": "finding"
+ },
+ {
+  "id": "q714",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thyroid hormone action during treatment of congenital hypothyroidism",
+  "concept": "Pituitary conversion of thyroxine to T₃ mediates feedback on TSH; supplying T₃ bypasses blockade of type 2 deiodinase",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q715",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antibody treatment for HER2-positive breast cancer",
+  "concept": "HER2 amplification and cardiomyopathy during antibody treatment",
+  "asks": "drug mechanism"
+ },
+ {
+  "id": "q716",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Essential fatty acid deficiency during parenteral nutrition",
+  "concept": "Lipid omission from parenteral feeding and dependence on dietary linoleate",
+  "asks": "nutritional mechanism"
+ },
+ {
+  "id": "q717",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent signaling by tumor-derived RAS",
+  "concept": "Persistent RAS activity after an upstream signal ends",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q718",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary Sjögren syndrome",
+  "concept": "Sjögren syndrome: characteristic minor salivary gland finding",
+  "asks": "histologic finding"
+ },
+ {
+  "id": "q719",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neurogenic shock after a cervical spinal cord injury",
+  "concept": "Acute cervical injury with bradycardic distributive shock",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q720",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Paired continuous observations",
+  "concept": "Test the mean of paired within-person differences",
+  "asks": "selection of statistical test"
+ },
+ {
+  "id": "q721",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Ecological inference from a county survey",
+  "concept": "County-level association cannot establish individual association",
+  "asks": "study interpretation"
+ },
+ {
+  "id": "q722",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to fear after a new diagnosis",
+  "concept": "Acknowledge fear and invite discussion after disclosure",
+  "asks": "communication"
+ },
+ {
+  "id": "q723",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying episodic alcohol intake",
+  "concept": "Elicit maximum daily alcohol intake rather than a weekly average",
+  "asks": "communication"
+ },
+ {
+  "id": "q724",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning a behavioral change with an adolescent",
+  "concept": "Convert a self-selected goal into a specific first action",
+  "asks": "communication"
  }
 ]

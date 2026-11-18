@@ -1,8 +1,17 @@
 # Approved explanation content
 
-**Status, 2026-11-17:** 180 of the bank's 684 questions have an approved
+**q685–q724 review batch, 2026-11-17.** The 724-question development bank
+contains 180 approved explanations, 40 new drafts and 504 other questions
+awaiting an explanation. All 40 new explanations are in one review batch.
+The 351 statement checks include 249 printed First Aid 2026 page references
+and 102 notes documenting case reasoning, other sources or the limits of
+book coverage. Run `node tools/draft-explanations.mjs sheet` to generate the
+self-contained reading sheet. Approval records the reviewer's decision on
+specific drafts; merging and loading approved content are separate steps.
+
+**Last recorded production load, 2026-11-17:** 180 of the bank's 684 questions have an approved
 explanation in `data/approved-explanations.json`
-(`node tools/approved-explanations.mjs` reports `approved: 180, missing: 504`),
+at that revision,
 in nine batches of 20, all loaded in the live bank. Each entry records Logan's name, the time of his
 approval and the version he read.
 

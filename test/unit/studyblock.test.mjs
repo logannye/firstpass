@@ -360,10 +360,10 @@ for (const n of SIZES) {
 }
 
 test('a student meets the whole bank in about as many questions as it holds', () => {
-  // 684 questions; 35 blocks of 20 is 700.
+  const blocksToCoverBank = Math.ceil(BANK.length / 20);
   for (const seed of SEEDS) {
-    const met = new Set(student(seed, run(20, 70)).blocks.slice(0, 35).flat().map((q) => q.id));
-    assert.ok(met.size >= 0.97 * BANK.length, `seed ${seed}: ${met.size} of ${BANK.length} met after 700 questions`);
+    const met = new Set(student(seed, run(20, blocksToCoverBank)).blocks.flat().map((q) => q.id));
+    assert.ok(met.size >= 0.97 * BANK.length, `seed ${seed}: ${met.size} of ${BANK.length} met after ${blocksToCoverBank * 20} questions`);
   }
 });
 
