@@ -6110,5 +6110,325 @@
   "diagnosis": "Pneumonia in a patient with a do-not-resuscitate order",
   "concept": "Explain the scope of a CPR order while supporting a separate treatment decision",
   "asks": "physician response"
+ },
+ {
+  "id": "q765",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calcium needs during adolescent growth",
+  "concept": "Retention of calcium in the growing skeleton raises adolescent dietary requirements despite a normal serum concentration",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q766",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hematocrit after acute blood loss",
+  "concept": "Plasma volume recovers earlier than erythrocyte mass after a whole-blood donation, causing a delayed fall in hematocrit",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q767",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Atypical lymphocytes during infectious mononucleosis",
+  "concept": "The atypical circulating cells are activated cytotoxic CD8 T cells responding to EBV-infected B cells",
+  "asks": "finding"
+ },
+ {
+  "id": "q768",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired hemophilia A",
+  "concept": "New soft-tissue bleeding and time-dependent loss of correction on mixing suggest a factor VIII autoantibody",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q769",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transfusion-associated circulatory overload",
+  "concept": "Hypertensive pulmonary edema with high venous pressure after transfusion reflects elevated hydrostatic pressure with a relatively protein-poor filtrate",
+  "asks": "finding"
+ },
+ {
+  "id": "q770",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient postpartum mood changes",
+  "concept": "Mild emotional lability in the first postpartum days with preserved enjoyment and spontaneous remission by two weeks suggests postpartum blues",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q771",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extinction of conditioned anticipatory nausea",
+  "concept": "Repeated exposure to a previously conditioned clinic cue without chemotherapy reduces the conditioned nausea response",
+  "asks": "concept-name"
+ },
+ {
+  "id": "q772",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conduction aphasia",
+  "concept": "Fluent speech, intact comprehension, phonemic errors and disproportionate failure of repetition implicate the dominant arcuate language pathway",
+  "asks": "structure"
+ },
+ {
+  "id": "q773",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Otitis media with effusion",
+  "concept": "A flat tympanogram with a normal estimated canal volume after a respiratory illness favors middle-ear fluid rather than perforation or isolated pressure change",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q774",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Left hemispatial neglect",
+  "concept": "Left-sided omissions in visual search with preserved unilateral detection indicate right parietal injury affecting spatial attention",
+  "asks": "structure"
+ },
+ {
+  "id": "q775",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Psoriatic arthritis",
+  "concept": "Predominantly distal inflammatory arthritis with dactylitis in an asymmetric small-joint pattern favors psoriatic arthritis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q776",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Griseofulvin treatment for tinea capitis",
+  "concept": "Keratin-associated griseofulvin treats dermatophytes by disrupting mitotic microtubules",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q777",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "De Quervain tenosynovitis",
+  "concept": "Radial styloid pain with ulnar wrist deviation over a flexed thumb localizes to APL and EPB in the first dorsal compartment",
+  "asks": "structure"
+ },
+ {
+  "id": "q778",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contraction of a healing skin wound",
+  "concept": "Myofibroblasts contract granulating wounds that heal by secondary intention",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q779",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intestinal sterol absorption during ezetimibe therapy",
+  "concept": "Intestinal sterol absorption can be reduced by blocking NPC1L1 at the enterocyte brush border",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q780",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tricuspid regurgitation on right heart catheterization",
+  "concept": "A giant right atrial systolic v wave without a giant wedge v wave points to tricuspid regurgitation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q781",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Coronary vasodilator reserve distal to a stenosis",
+  "concept": "A flow-limiting coronary stenosis exhausts distal arteriolar dilator reserve and limits hyperemia despite preserved resting flow",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q782",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal adaptation to altitude",
+  "concept": "At altitude sustained hypoxia-driven hyperventilation lowers PaCO2; renal bicarbonate loss reduces the alkalemia over days",
+  "asks": "finding"
+ },
+ {
+  "id": "q783",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glomerular filtration during acute urinary obstruction",
+  "concept": "Urinary outflow obstruction raises hydrostatic pressure on the urinary side of the glomerular filter",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q784",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Complicated parapneumonic effusion",
+  "concept": "Nonpurulent low-pH neutrophilic pleural fluid adjoining pneumonia identifies a complicated parapneumonic effusion",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q785",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Iron deficiency and pulmonary gas transfer",
+  "concept": "Reduced hemoglobin lowers unadjusted carbon monoxide diffusing capacity despite normal arterial oxygen tension",
+  "asks": "finding"
+ },
+ {
+  "id": "q786",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tubuloglomerular feedback after a protein meal",
+  "concept": "Increased proximal sodium and amino acid absorption after a high protein meal reduces macula densa NaCl delivery and afferent resistance",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q787",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arterial bleeding from a posterior duodenal ulcer",
+  "concept": "Posterior duodenal bulb ulcer can erode the gastroduodenal artery proximal to its branches",
+  "asks": "structure"
+ },
+ {
+  "id": "q788",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lactulose in hepatic encephalopathy",
+  "concept": "Bacterial fermentation of lactulose acidifies the colon and traps ammonia as ammonium",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q789",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ménétrier disease",
+  "concept": "Giant gastric body folds with foveolar hyperplasia, reduced acid and hypoalbuminemia distinguish Ménétrier disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q790",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Exogenous androgen and impaired spermatogenesis",
+  "concept": "Exogenous testosterone suppresses LH and intratesticular androgen despite normal or high circulating testosterone",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q791",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hemostasis at the placental bed",
+  "concept": "Myometrial smooth muscle contraction mechanically compresses placental bed blood vessels after placental separation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q792",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Resumption of oocyte meiosis at fertilization",
+  "concept": "Fertilization triggers completion of meiosis II and separation of sister chromatids",
+  "asks": "finding"
+ },
+ {
+  "id": "q793",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cervical insufficiency",
+  "concept": "Painless midtrimester dilation with intact membranes in a previous cone biopsy patient indicates cervical insufficiency",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q794",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective inhibition of carbohydrate digestion",
+  "concept": "Brush-border alpha-glucosidase inhibition blunts the response to sucrose but leaves ingested free glucose available",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q795",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Follicular estrogen production",
+  "concept": "Identify the LH-responsive source of androgen substrate for granulosa-cell estrogen synthesis",
+  "asks": "cell and signal"
+ },
+ {
+  "id": "q796",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic glucose metabolism after a carbohydrate meal",
+  "concept": "Link the insulin-driven rise in fructose 2,6-bisphosphate to inhibition of hepatic fructose-1,6-bisphosphatase",
+  "asks": "metabolic regulation"
+ },
+ {
+  "id": "q797",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absolute oral bioavailability in a crossover study",
+  "concept": "Use dose-normalized oral and intravenous area under the curve to estimate systemic availability",
+  "asks": "calculation"
+ },
+ {
+  "id": "q798",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-dependent penetrance in a family with hereditary amyloidosis",
+  "concept": "Use the phenotype of an untested parent and a pedigree to update the probability of transmitting an autosomal dominant variant",
+  "asks": "inheritance probability"
+ },
+ {
+  "id": "q799",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Allopurinol-associated systemic drug hypersensitivity",
+  "concept": "Use latency, eosinophil count and visceral involvement to distinguish DRESS from other drug-associated eruptions",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q800",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Length bias in a screening cohort",
+  "concept": "Identify the group preferentially detected from the duration of its asymptomatic detectable phase",
+  "asks": "interpretation of screening"
+ },
+ {
+  "id": "q801",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Uncertainty estimates in a cluster-randomized trial",
+  "concept": "Ignoring positive correlation among patients within a randomized clinic understates the standard error",
+  "asks": "study interpretation"
+ },
+ {
+  "id": "q802",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Misunderstanding random treatment assignment",
+  "concept": "Explain allocation by chance and preserve the patient’s option of receiving usual care outside the study",
+  "asks": "physician response"
+ },
+ {
+  "id": "q803",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating an out-of-range newborn screen",
+  "concept": "Explain uncertainty without false reassurance and arrange prompt confirmatory testing",
+  "asks": "physician response"
+ },
+ {
+  "id": "q804",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Closed-loop communication of a critical laboratory result",
+  "concept": "Confirm a verbal critical value by repeating both the triggering result and patient identifiers to the sender",
+  "asks": "communication"
  }
 ]

@@ -2093,6 +2093,230 @@ function trialMargins764() {
   return doc(528, 262, body);
 }
 
+function bilateralEarAdmittance804() {
+  const parts = [],
+    refs = [[-200, '−200'], [-100, '−100'], [0, '0'], [100, '100'], [200, '200']];
+  for (const [index, ear] of ['Left ear', 'Right ear'].entries()) {
+    const x0 = 66 + index * 253,
+      y0 = 185,
+      width = 191,
+      height = 106;
+    const xt = v => x0 + (v + 200) * width / 400;
+    const yt = v => y0 - height * v;
+    parts.push(text(x0 + width / 2, 25, ear, {
+      size: 16,
+      bold: true
+    }), text(x0 + width / 2, 47, 'Estimated canal volume: 0.7 mL', {
+      size: 12
+    }));
+    parts.push(line(x0, y0, x0 + width, y0), line(x0, y0, x0, yt(1)));
+    for (const [v, label] of refs) parts.push(line(xt(v), y0, xt(v), y0 + 4), text(xt(v), y0 + 18, label, {
+      size: 11
+    }));
+    for (const v of [0, 0.5, 1]) {
+      parts.push(line(x0 - 4, yt(v), x0, yt(v)));
+      parts.push(text(x0 - 7, yt(v) + 4, String(v), {
+        size: 11,
+        anchor: 'end'
+      }));
+    }
+    const points = [];
+    for (let p = -200; p <= 200; p += 2) {
+      const admittance = index === 0 ? 0.05 + 0.83 * Math.exp(-(((p + 2) / 44) ** 2)) : 0.055 + 0.006 * Math.cos((p + 17) / 140);
+      points.push(xt(p).toFixed(1) + ',' + yt(admittance).toFixed(1));
+    }
+    parts.push('<polyline points="' + points.join(' ') + '" fill="none" stroke="#161616" stroke-width="2.2"/>');
+  }
+  parts.push(text(283, 230, 'Ear-canal pressure (daPa)', {
+    size: 14
+  }), text(16, 132, 'Acoustic admittance (mL)', {
+    rotate: -90,
+    size: 13
+  }));
+  return doc(530, 247, parts);
+}
+function cancellationResponse804() {
+  const parts = [rect(28, 24, 456, 204, {
+    fill: '#fff',
+    stroke: '#777',
+    w: 1.2
+  })];
+  const offsets = [0, -3, 6, -6, 1, 4, -4, 2, 3, -5];
+  for (let row = 0; row < 5; row++) {
+    for (let col = 0; col < 8; col++) {
+      const cx = 55 + col * 57 + offsets[(col + row * 3) % 10],
+        cy = 48 + 38 * row + offsets[(row + col * 2) % 10];
+      const dir = (col * 2 + row) % 5 < 2 ? -1 : 1;
+      parts.push(line(cx - 6, cy + 5 * dir, cx + 6, cy - 5 * dir, {
+        w: 1.7
+      }));
+      // Variable-length cross strokes show the patient's own cancellations.
+      if (col >= 4 || col === 3 && row === 2) {
+        const reach = 7 + (col + row) % 4;
+        parts.push(line(cx - reach, cy - dir * (reach - 2), cx + reach, cy + dir * (reach - 2), {
+          w: 2.2,
+          stroke: '#555'
+        }));
+      }
+    }
+  }
+  parts.push(line(90, 253, 102, 243, {
+    w: 1.7
+  }), text(110, 252, 'Printed line', {
+    anchor: 'start',
+    size: 12
+  }));
+  parts.push(line(279, 253, 291, 243, {
+    w: 1.7
+  }), line(277, 241, 293, 255, {
+    w: 2.2,
+    stroke: '#555'
+  }), text(302, 252, 'Line crossed by patient', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(512, 268, parts);
+}
+
+function handInvolvementMap() {
+  const labeledHands = [{
+    name: 'Left hand',
+    left: 130,
+    involved: ['3,0', '3,1'],
+    swollen: 3
+  }, {
+    name: 'Right hand',
+    left: 367,
+    involved: ['1,0'],
+    swollen: 0
+  }];
+  const fingers = ['Index', 'Middle', 'Ring', 'Little'];
+  const rowY = [78, 125, 172],
+    step = 48;
+  const data = labeledHands.map(({
+    name,
+    left,
+    involved,
+    swollen
+  }) => {
+    const cols = fingers.map((finger, i) => {
+      const x = left + i * step;
+      const fill = i + 1 === swollen ? '#d0d0d0' : '#fff';
+      return `<rect x="${x - 12}" y="55" width="24" height="139" rx="12" fill="${fill}" stroke="#999" stroke-width="1.4"/>
+      ${rowY.map((y, r) => `<circle cx="${x}" cy="${y}" r="6.5" fill="${involved.includes(i + 1 + ',' + r) ? '#222' : '#fff'}" stroke="#222" stroke-width="1.5"/>`).join('')}
+      <text x="${x}" y="216" text-anchor="middle" font-size="13">${finger}</text>`;
+    }).join('');
+    return `<text x="${left + step * 1.5}" y="33" text-anchor="middle" font-weight="bold">${name}</text>${cols}`;
+  }).join('');
+  const labels = [['Distal', 'interphalangeal'], ['Proximal', 'interphalangeal'], ['Metacarpo-', 'phalangeal']].map(([a, b], r) => `<text x="102" y="${rowY[r] - 3}" text-anchor="end" font-size="13.5">${a}<tspan x="102" dy="15">${b}</tspan></text>`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="562" height="278" viewBox="0 0 562 278"><rect width="562" height="278" fill="white"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#171717">${labels}${data}
+  <circle cx="111" cy="249" r="6.5" fill="#222"/><text x="126" y="254" font-size="14">Swollen joint</text>
+  <rect x="242" y="238" width="13" height="23" rx="6" fill="#d0d0d0" stroke="#777"/><text x="265" y="254" font-size="14">Swelling of entire digit</text></g></svg>\n`;
+}
+function systolicAtrialPressures() {
+  const x0 = 171,
+    xScale = 142,
+    tMax = 2.7,
+    period = .87,
+    amplitude = 2.45;
+  const ra = [[0, 11], [.03, 13], [.10, 10], [.16, 11], [.21, 14], [.29, 20], [.42, 26], [.49, 24], [.53, 14], [.61, 9], [.67, 10], [.77, 11], [.87, 11]];
+  const wedge = [[0, 8], [.05, 9], [.11, 8], [.18, 8], [.27, 7], [.39, 8], [.49, 10.5], [.54, 10], [.62, 7.5], [.75, 8], [.87, 8]];
+  const interp = (pts, t) => {
+    let i = 1;
+    while (i < pts.length - 1 && pts[i][0] < t) i++;
+    const [a, b] = pts[i - 1],
+      [c, d] = pts[i];
+    return b + (d - b) * (t - a) / (c - a);
+  };
+  const panel = (base, points) => {
+    let line = '';
+    for (let i = 0; i <= 540; i++) {
+      const t = tMax * i / 540;
+      line += (i ? 'L' : 'M') + (x0 + t * xScale).toFixed(2) + ' ' + (base - amplitude * interp(points, t % period)).toFixed(2);
+    }
+    return `${[0, 1, 2].map(i => `<rect x="${(x0 + (i * period + .15) * xScale).toFixed(1)}" y="${base - 76}" width="${(.38 * xScale).toFixed(1)}" height="76" fill="#e4e4e4"/>`).join('')}
+    <path d="M${x0} ${base - 76}V${base}H${x0 + tMax * xScale}" fill="none" stroke="#555"/>
+    ${[0, 10, 20, 30].map(v => `<path d="M${x0 - 4} ${base - v * amplitude}h4" stroke="#444"/><text x="${x0 - 8}" y="${base - v * amplitude + 4}" text-anchor="end" font-size="12">${v}</text>`).join('')}
+    <path d="${line}" stroke="#111" stroke-width="2.2" fill="none" stroke-linejoin="round"/>`;
+  };
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="580" height="292" viewBox="0 0 580 292"><rect width="580" height="292" fill="white"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#151515">
+  <rect x="193" y="12" width="22" height="13" fill="#e4e4e4" stroke="#888"/><text x="223" y="24" font-size="14">Ventricular systole</text>
+  <text x="127" y="77" text-anchor="end">Right atrial<tspan x="127" dy="18">pressure (mm Hg)</tspan></text>
+  <text x="127" y="181" text-anchor="end" font-size="13.5">Pulmonary capillary<tspan x="127" dy="18">wedge pressure</tspan><tspan x="127" dy="18">(mm Hg)</tspan></text>
+  ${panel(126, ra)}${panel(239, wedge)}
+  <path d="M171 254v5h142v-5" stroke="#333" fill="none"/><text x="242" y="279" text-anchor="middle" font-size="13">1 second</text></g></svg>\n`;
+}
+
+function celiacArterialMap() {
+  const artery = (path, width = 7) => '<path d="' + path + '" fill="none" stroke="#78403b" stroke-width="' + width + '" stroke-linecap="round" stroke-linejoin="round"/>';
+  const tag = (label, x, y, ax, ay) => '<path d="M' + x + ' ' + y + ' L' + ax + ' ' + ay + '" fill="none" stroke="#263742" stroke-width="1.6"/><circle cx="' + x + '" cy="' + y + '" r="13" fill="white" stroke="#263742" stroke-width="1.6"/><text x="' + x + '" y="' + (y + 5) + '" text-anchor="middle" font-size="16" font-weight="700">' + label + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 315" width="540" height="315" role="img" aria-label="Anterior map of arteries of the upper abdomen with five labeled segments"><rect width="540" height="315" rx="6" fill="#fff"/><g font-family="Arial, sans-serif" fill="#20323e">' + '<text x="270" y="23" text-anchor="middle" font-size="16" font-weight="bold">Upper abdominal arteries • anterior view</text>' + '<g fill="#f1f2f0" stroke="#a6afa9" stroke-width="1.5">' + '<path d="M27 71 Q44 40 111 43 Q167 43 200 60 Q191 87 156 99 Q127 101 112 119 Q83 131 39 120 Q21 105 27 71Z"/>' + '<path d="M290 66 Q295 42 324 55 Q352 68 363 102 Q381 159 347 183 Q308 208 256 184 Q239 175 216 187 L210 174 Q236 153 265 157 Q311 155 304 116 Q299 89 290 82Z"/>' + '<path d="M217 172 Q204 166 180 166 Q117 163 103 199 Q86 247 113 266 Q133 280 165 274 L167 257 Q130 265 120 245 Q107 210 128 193 Q144 179 180 182 Q199 183 214 187Z"/>' + '<path d="M451 135 Q455 115 475 110 Q494 110 492 131 Q492 156 472 174 Q454 182 453 164Z"/></g>' + '<g font-size="14"><text x="54" y="74">Liver</text><text x="309" y="131">Stomach</text><text x="52" y="295">Duodenum</text><path d="M110 283 l12 -13" stroke="#7c8d91"/><text x="440" y="196">Spleen</text></g>' + '<path d="M262 95 C263 138 264 216 262 260" stroke="#b8aaa5" stroke-width="24" fill="none" stroke-linecap="round"/><text x="262" y="288" text-anchor="middle" font-size="14">Aorta</text>' + artery('M262 145 L259 156', 11) + artery('M259 156 C226 152 194 141 152 142', 8) + artery('M152 142 C142 130 138 115 138 101 M138 102 Q122 91 111 86 M138 101 L147 78', 6) + artery('M152 142 Q149 154 148 167 M149 185 Q149 201 152 218 M152 218 Q154 232 176 243 M152 218 Q162 218 189 207', 6) + artery('M259 156 Q266 122 274 105 Q281 90 298 85', 5) + artery('M259 156 C283 159 288 167 302 163 S325 156 337 163 S358 173 372 166 S394 158 405 162 S431 168 454 150', 6) + tag('A', 242, 82, 275, 103) + tag('B', 402, 203, 383, 163) + tag('C', 99, 137, 139, 116) + tag('D', 194, 194, 150, 194) + tag('E', 208, 111, 199, 147) + '</g></svg>';
+}
+function sugarChallengeCurves() {
+  const y = v => 207 - (v - 100) * 1.30;
+  const panel = (ox, title, placebo, drug) => {
+    const x = t => ox + t * 1.32;
+    const samples = [0, 15, 30, 45, 60, 90, 120];
+    const curve = (vals, active) => '<polyline points="' + samples.map((t, i) => x(t) + ',' + y(vals[i])).join(' ') + '" fill="none" stroke="' + (active ? '#7e3e2c' : '#274f6d') + '" stroke-width="2.7"' + (active ? ' stroke-dasharray="7 4"' : '') + '/>' + samples.map((t, i) => active ? '<rect x="' + (x(t) - 2.8) + '" y="' + (y(vals[i]) - 2.8) + '" width="5.6" height="5.6" fill="#fff" stroke="#7e3e2c" stroke-width="1.5"/>' : '<circle cx="' + x(t) + '" cy="' + y(vals[i]) + '" r="3.1" fill="#274f6d"/>').join('');
+    return '<text x="' + (ox + 79) + '" y="33" text-anchor="middle" font-weight="700" font-size="16">' + title + '</text>' + [100, 140, 180, 220].map(v => '<path d="M' + ox + ' ' + y(v) + 'h159" stroke="#dce0e2"/><text x="' + (ox - 8) + '" y="' + (y(v) + 5) + '" text-anchor="end">' + v + '</text>').join('') + '<path d="M' + ox + ' 47V207h161" fill="none" stroke="#31444e" stroke-width="1.5"/>' + [0, 30, 60, 90, 120].map(t => '<path d="M' + x(t) + ' 207v5" stroke="#31444e"/><text x="' + x(t) + '" y="226" text-anchor="middle">' + t + '</text>').join('') + curve(placebo, false) + curve(drug, true);
+  };
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="540" height="285" viewBox="0 0 540 285" role="img" aria-label="Drug and placebo blood glucose traces after two oral carbohydrate challenges"><rect width="540" height="285" rx="6" fill="white"/><g font-family="Arial,sans-serif" fill="#20323e" font-size="13">' + panel(77, 'Oral sucrose', [114, 142, 189, 211, 198, 162, 133], [114, 119, 134, 148, 152, 145, 132]) + panel(337, 'Oral glucose', [114, 154, 200, 213, 193, 153, 128], [115, 153, 198, 212, 192, 154, 129]) + '<text x="18" y="131" transform="rotate(-90 18 131)" text-anchor="middle" font-size="14">Blood glucose (mg/dL)</text>' + '<text x="287" y="249" text-anchor="middle" font-size="14">Time after drink (min)</text>' + '<path d="M144 269h33" stroke="#274f6d" stroke-width="2.7"/><circle cx="160" cy="269" r="3" fill="#274f6d"/><text x="185" y="274" font-size="14">Placebo</text>' + '<path d="M294 269h33" stroke="#7e3e2c" stroke-width="2.7" stroke-dasharray="7 4"/><rect x="308" y="266" width="6" height="6" fill="#fff" stroke="#7e3e2c"/><text x="335" y="274" font-size="14">Study drug</text></g></svg>';
+}
+
+function familialTestResults() {
+  const marks = [];
+  function person(x, y, female, label, result) {
+    marks.push(female ? circle(x, y, 14, {
+      fill: '#fff'
+    }) : rect(x - 14, y - 14, 28, 28, {
+      fill: '#fff',
+      stroke: '#111'
+    }));
+    marks.push(text(x, y + 34, label, {
+      bold: true
+    }), text(x, y + 50, result, {
+      size: 12
+    }));
+  }
+  marks.push(line(146, 30, 314, 30), line(230, 30, 230, 103));
+  marks.push(line(246, 116, 390, 116), line(318, 116, 318, 193));
+  person(130, 30, true, 'I-1', 'One variant allele');
+  person(330, 30, false, 'I-2', 'Variant absent');
+  person(230, 116, true, 'II-1', 'Untested');
+  person(406, 116, false, 'II-2', 'Variant absent');
+  person(318, 207, false, 'III-1', 'Untested');
+  return doc(510, 270, marks);
+}
+function preclinicalIntervals() {
+  const body = [];
+  const x = month => 130 + month * 43;
+  const rows = [['R1', 0.3, 5.0], ['R2', 1.0, 6.4], ['R3', 3.7, 7.6], ['R4', 5.1, 7.9], ['S1', 0.3, 1.0], ['S2', 1.0, 1.6], ['S3', 3.7, 4.5], ['S4', 5.1, 5.8]];
+  body.push(text(x(4), 20, 'Screening visit', {
+    bold: true
+  }), line(x(4), 26, x(4), 260, {
+    dash: '4 4',
+    stroke: '#777'
+  }));
+  rows.forEach(([label, start, end], index) => {
+    const y = 43 + index * 25 + (index >= 4 ? 10 : 0);
+    body.push(text(108, y + 4, label, {
+      anchor: 'end'
+    }), line(x(start), y, x(end), y, {
+      w: 3
+    }), circle(x(start), y, 3, {
+      fill: '#111'
+    }), line(x(end), y - 5, x(end), y + 5));
+  });
+  body.push(line(x(0), 255, x(8), 255));
+  for (let m = 0; m <= 8; m++) body.push(line(x(m), 255, x(m), 261), text(x(m), 277, String(m)));
+  body.push(text(299, 300, 'Month'), text(263, 324, 'Line extends from first detectability to symptom onset', {
+    size: 13
+  }));
+  return doc(526, 340, body);
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -2186,6 +2410,14 @@ export const FIGURES = {
   'q752-ovarian-hormones.svg': ovarianSteroidCycle,
   'q758-enzyme-distribution.svg': enzymeDistribution764,
   'q760-trial-estimates.svg': trialMargins764,
+  'q773-pressure-traces.svg': bilateralEarAdmittance804,
+  'q774-search-page.svg': cancellationResponse804,
+  'q775-hand-involvement.svg': handInvolvementMap,
+  'q780-atrial-pressures.svg': systolicAtrialPressures,
+  'q787-celiac-arteries.svg': celiacArterialMap,
+  'q794-sugar-challenges.svg': sugarChallengeCurves,
+  'q798-family-tests.svg': familialTestResults,
+  'q800-screening-visit.svg': preclinicalIntervals,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

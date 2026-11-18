@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="526" height="340" viewBox="0 0 526 340" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="526" height="340" fill="#fff"/>
+<text x="302" y="20" text-anchor="middle" font-weight="bold">Screening visit</text>
+<line x1="302" y1="26" x2="302" y2="260" stroke="#777" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="108" y="47" text-anchor="end">R1</text>
+<line x1="142.9" y1="43" x2="345" y2="43" stroke="#000" stroke-width="3"/>
+<circle cx="142.9" cy="43" r="3" fill="#111" stroke="#000" stroke-width="1.5"/>
+<line x1="345" y1="38" x2="345" y2="48" stroke="#000" stroke-width="1.5"/>
+<text x="108" y="72" text-anchor="end">R2</text>
+<line x1="173" y1="68" x2="405.2" y2="68" stroke="#000" stroke-width="3"/>
+<circle cx="173" cy="68" r="3" fill="#111" stroke="#000" stroke-width="1.5"/>
+<line x1="405.2" y1="63" x2="405.2" y2="73" stroke="#000" stroke-width="1.5"/>
+<text x="108" y="97" text-anchor="end">R3</text>
+<line x1="289.1" y1="93" x2="456.8" y2="93" stroke="#000" stroke-width="3"/>
+<circle cx="289.1" cy="93" r="3" fill="#111" stroke="#000" stroke-width="1.5"/>
+<line x1="456.8" y1="88" x2="456.8" y2="98" stroke="#000" stroke-width="1.5"/>
+<text x="108" y="122" text-anchor="end">R4</text>
+<line x1="349.3" y1="118" x2="469.7" y2="118" stroke="#000" stroke-width="3"/>
+<circle cx="349.3" cy="118" r="3" fill="#111" stroke="#000" stroke-width="1.5"/>
+<line x1="469.7" y1="113" x2="469.7" y2="123" stroke="#000" stroke-width="1.5"/>
+<text x="108" y="157" text-anchor="end">S1</text>
+<line x1="142.9" y1="153" x2="173" y2="153" stroke="#000" stroke-width="3"/>
+<circle cx="142.9" cy="153" r="3" fill="#111" stroke="#000" stroke-width="1.5"/>
+<line x1="173" y1="148" x2="173" y2="158" stroke="#000" stroke-width="1.5"/>
+<text x="108" y="182" text-anchor="end">S2</text>
+<line x1="173" y1="178" x2="198.8" y2="178" stroke="#000" stroke-width="3"/>
+<circle cx="173" cy="178" r="3" fill="#111" stroke="#000" stroke-width="1.5"/>
+<line x1="198.8" y1="173" x2="198.8" y2="183" stroke="#000" stroke-width="1.5"/>
+<text x="108" y="207" text-anchor="end">S3</text>
+<line x1="289.1" y1="203" x2="323.5" y2="203" stroke="#000" stroke-width="3"/>
+<circle cx="289.1" cy="203" r="3" fill="#111" stroke="#000" stroke-width="1.5"/>
+<line x1="323.5" y1="198" x2="323.5" y2="208" stroke="#000" stroke-width="1.5"/>
+<text x="108" y="232" text-anchor="end">S4</text>
+<line x1="349.3" y1="228" x2="379.4" y2="228" stroke="#000" stroke-width="3"/>
+<circle cx="349.3" cy="228" r="3" fill="#111" stroke="#000" stroke-width="1.5"/>
+<line x1="379.4" y1="223" x2="379.4" y2="233" stroke="#000" stroke-width="1.5"/>
+<line x1="130" y1="255" x2="474" y2="255" stroke="#000" stroke-width="1.5"/>
+<line x1="130" y1="255" x2="130" y2="261" stroke="#000" stroke-width="1.5"/>
+<text x="130" y="277" text-anchor="middle">0</text>
+<line x1="173" y1="255" x2="173" y2="261" stroke="#000" stroke-width="1.5"/>
+<text x="173" y="277" text-anchor="middle">1</text>
+<line x1="216" y1="255" x2="216" y2="261" stroke="#000" stroke-width="1.5"/>
+<text x="216" y="277" text-anchor="middle">2</text>
+<line x1="259" y1="255" x2="259" y2="261" stroke="#000" stroke-width="1.5"/>
+<text x="259" y="277" text-anchor="middle">3</text>
+<line x1="302" y1="255" x2="302" y2="261" stroke="#000" stroke-width="1.5"/>
+<text x="302" y="277" text-anchor="middle">4</text>
+<line x1="345" y1="255" x2="345" y2="261" stroke="#000" stroke-width="1.5"/>
+<text x="345" y="277" text-anchor="middle">5</text>
+<line x1="388" y1="255" x2="388" y2="261" stroke="#000" stroke-width="1.5"/>
+<text x="388" y="277" text-anchor="middle">6</text>
+<line x1="431" y1="255" x2="431" y2="261" stroke="#000" stroke-width="1.5"/>
+<text x="431" y="277" text-anchor="middle">7</text>
+<line x1="474" y1="255" x2="474" y2="261" stroke="#000" stroke-width="1.5"/>
+<text x="474" y="277" text-anchor="middle">8</text>
+<text x="299" y="300" text-anchor="middle">Month</text>
+<text x="263" y="324" text-anchor="middle" font-size="13">Line extends from first detectability to symptom onset</text>
+</svg>

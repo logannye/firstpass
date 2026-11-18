@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="270" viewBox="0 0 510 270" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="510" height="270" fill="#fff"/>
+<line x1="146" y1="30" x2="314" y2="30" stroke="#000" stroke-width="1.5"/>
+<line x1="230" y1="30" x2="230" y2="103" stroke="#000" stroke-width="1.5"/>
+<line x1="246" y1="116" x2="390" y2="116" stroke="#000" stroke-width="1.5"/>
+<line x1="318" y1="116" x2="318" y2="193" stroke="#000" stroke-width="1.5"/>
+<circle cx="130" cy="30" r="14" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="130" y="64" text-anchor="middle" font-weight="bold">I-1</text>
+<text x="130" y="80" text-anchor="middle" font-size="12">One variant allele</text>
+<rect x="316" y="16" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="330" y="64" text-anchor="middle" font-weight="bold">I-2</text>
+<text x="330" y="80" text-anchor="middle" font-size="12">Variant absent</text>
+<circle cx="230" cy="116" r="14" fill="#fff" stroke="#000" stroke-width="1.5"/>
+<text x="230" y="150" text-anchor="middle" font-weight="bold">II-1</text>
+<text x="230" y="166" text-anchor="middle" font-size="12">Untested</text>
+<rect x="392" y="102" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="406" y="150" text-anchor="middle" font-weight="bold">II-2</text>
+<text x="406" y="166" text-anchor="middle" font-size="12">Variant absent</text>
+<rect x="304" y="193" width="28" height="28" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<text x="318" y="241" text-anchor="middle" font-weight="bold">III-1</text>
+<text x="318" y="257" text-anchor="middle" font-size="12">Untested</text>
+</svg>

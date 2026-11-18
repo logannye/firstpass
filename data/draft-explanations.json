@@ -2,5 +2,2453 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q765",
+      "questionHash": "93dcb2402374c1aefc3218920e87450a6f73d0692fd3df68e06a4d99e21006e4",
+      "parts": {
+        "point": "The adolescent skeleton is retaining calcium as new bone forms and mineralizes, so the recommended intake is higher than during early adulthood.",
+        "right": "Rapid linear growth is accompanied by accumulation of skeletal mineral. A normal serum calcium concentration does not measure the amount being stored in bone or establish that dietary intake is adequate.",
+        "wrong": {
+          "A": "During rapid growth, adolescents can retain more calcium and absorb it efficiently; the higher intake is intended to support skeletal gain.",
+          "C": "The increased recommended calcium intake applies to adolescent boys as well as girls. Menstrual loss does not explain this age-specific recommendation.",
+          "D": "A healthy growing adolescent needs calcium for net bone accretion. Pathologic renal calcium wasting is not the explanation for the age-specific recommendation.",
+          "E": "The kidney produces calcitriol, which increases intestinal calcium absorption. The dietary recommendation is for normal adolescent growth; nothing in the vignette suggests impaired hormone activation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The adolescent skeleton is retaining calcium as new bone forms and mineralizes, so the recommended intake is higher than during early adulthood.",
+          "page": null,
+          "note": "First Aid 2026 p. 68 covers calcium absorption; age-specific requirements and the rationale for skeletal accumulation were checked against the NIH calcium fact sheet: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        },
+        {
+          "part": "right",
+          "statement": "Rapid linear growth is accompanied by accumulation of skeletal mineral.",
+          "page": null,
+          "note": "First Aid 2026 p. 68 discusses vitamin D and absorption; calcium kinetics during puberty were measured in healthy girls: https://pubmed.ncbi.nlm.nih.gov/9732307/."
+        },
+        {
+          "part": "right",
+          "statement": "A normal serum calcium concentration does not measure the amount being stored in bone or establish that dietary intake is adequate.",
+          "page": null,
+          "note": "First Aid 2026 p. 68 covers calcium absorption; age-specific requirements and the rationale for skeletal accumulation were checked against the NIH calcium fact sheet: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "During rapid growth, adolescents can retain more calcium and absorb it efficiently; the higher intake is intended to support skeletal gain.",
+          "page": null,
+          "note": "First Aid 2026 p. 68 discusses vitamin D and absorption; calcium kinetics during puberty were measured in healthy girls: https://pubmed.ncbi.nlm.nih.gov/9732307/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The increased recommended calcium intake applies to adolescent boys as well as girls. Menstrual loss does not explain this age-specific recommendation.",
+          "page": null,
+          "note": "First Aid 2026 p. 68 covers calcium absorption; age-specific requirements and the rationale for skeletal accumulation were checked against the NIH calcium fact sheet: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A healthy growing adolescent needs calcium for net bone accretion. Pathologic renal calcium wasting is not the explanation for the age-specific recommendation.",
+          "page": null,
+          "note": "First Aid 2026 p. 68 covers calcium absorption; age-specific requirements and the rationale for skeletal accumulation were checked against the NIH calcium fact sheet: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The kidney produces calcitriol, which increases intestinal calcium absorption.",
+          "page": 68
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The dietary recommendation is for normal adolescent growth; nothing in the vignette suggests impaired hormone activation.",
+          "page": null,
+          "note": "First Aid 2026 p. 68 covers calcium absorption; age-specific requirements and the rationale for skeletal accumulation were checked against the NIH calcium fact sheet: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        }
+      ]
+    },
+    {
+      "id": "q766",
+      "questionHash": "37614886765acc7e57746d445821f2d42a353b8dc37d606d5c5458d26ec1ee77",
+      "parts": {
+        "point": "Hematocrit is the fraction of blood volume occupied by erythrocytes. Removing a well-mixed unit of whole blood can initially leave that fraction nearly unchanged.",
+        "right": "The donation removes both plasma and erythrocytes. Over the following day, fluid replacement restores plasma volume more quickly than the marrow replaces the lost cells, lowering their fraction of blood volume.",
+        "wrong": {
+          "A": "Accelerated destruction of circulating cells is hemolysis, a separate cause of anemia from whole-blood loss. The delayed decline after uncomplicated donation can be accounted for by fluid replacement.",
+          "B": "The marrow requires substantially more than one day to replace the donated erythrocytes, even with a normal response to blood loss. There is no need to invoke suppression of erythropoietin to explain the change in concentration.",
+          "D": "Increasing the red cell volume relative to plasma would raise rather than lower the hematocrit.",
+          "E": "Iron sequestration in macrophages is associated with hepcidin-mediated restriction of iron availability in inflammation. Sequestering iron would not acutely dilute the erythrocytes already in the donor’s circulation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hematocrit is the fraction of blood volume occupied by erythrocytes. Removing a well-mixed unit of whole blood can initially leave that fraction nearly unchanged.",
+          "page": null,
+          "note": "This is a volume-fraction calculation; First Aid 2026 p. 422 lists acute blood loss among causes of anemia."
+        },
+        {
+          "part": "right",
+          "statement": "The donation removes both plasma and erythrocytes. Over the following day, fluid replacement restores plasma volume more quickly than the marrow replaces the lost cells, lowering their fraction of blood volume.",
+          "page": null,
+          "note": "The American Red Cross states that plasma is replaced in about 24 hours and red cells take about four to six weeks: https://www.redcrossblood.org/faq.html. The donor recovery study sampled hematocrit starting on day 3: https://pubmed.ncbi.nlm.nih.gov/25512178/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Accelerated destruction of circulating cells is hemolysis, a separate cause of anemia from whole-blood loss.",
+          "page": 422
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The delayed decline after uncomplicated donation can be accounted for by fluid replacement.",
+          "page": null,
+          "note": "The American Red Cross states that plasma is replaced in about 24 hours and red cells take about four to six weeks: https://www.redcrossblood.org/faq.html. The donor recovery study sampled hematocrit starting on day 3: https://pubmed.ncbi.nlm.nih.gov/25512178/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The marrow requires substantially more than one day to replace the donated erythrocytes, even with a normal response to blood loss.",
+          "page": null,
+          "note": "The American Red Cross states that plasma is replaced in about 24 hours and red cells take about four to six weeks: https://www.redcrossblood.org/faq.html. The donor recovery study sampled hematocrit starting on day 3: https://pubmed.ncbi.nlm.nih.gov/25512178/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "There is no need to invoke suppression of erythropoietin to explain the change in concentration.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Increasing the red cell volume relative to plasma would raise rather than lower the hematocrit.",
+          "page": null,
+          "note": "This follows directly from the definition of hematocrit as the erythrocyte volume fraction."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Iron sequestration in macrophages is associated with hepcidin-mediated restriction of iron availability in inflammation.",
+          "page": 427
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sequestering iron would not acutely dilute the erythrocytes already in the donor’s circulation.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        }
+      ]
+    },
+    {
+      "id": "q767",
+      "questionHash": "7f59b43dde70b8c29120c9ee35d6c5ce48dd972502b8f3df99c29b0c9d42d2d2",
+      "parts": {
+        "point": "In infectious mononucleosis, Epstein-Barr virus infects B lymphocytes, but the conspicuous atypical cells on the blood film are responding cytotoxic T lymphocytes.",
+        "right": "The circulating CD8-positive T-cell response to infected B cells accounts for the large reactive lymphocytes in this clinical setting. The pharyngitis, posterior cervical nodes, and enlarged spleen fit the associated illness.",
+        "wrong": {
+          "A": "B cells are the principal lymphocyte target of infection, which makes them a tempting choice. The expanded atypical population on the smear is reactive T cells.",
+          "B": "CD4-positive T cells coordinate immune responses, whereas the characteristic reactive cells here are CD8-positive cytotoxic T cells.",
+          "D": "Despite the term mononucleosis, these large cells on the smear are reactive lymphocytes rather than monocytes.",
+          "E": "Natural killer cells can kill virus-infected cells as part of innate immunity. The atypical circulating cells described in EBV mononucleosis are antigen-responsive cytotoxic T lymphocytes.",
+          "F": "Plasma cells secrete antibodies. The presence of antiviral IgM does not make plasma cells the predominant atypical cells on this smear."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In infectious mononucleosis, Epstein-Barr virus infects B lymphocytes, but the conspicuous atypical cells on the blood film are responding cytotoxic T lymphocytes.",
+          "page": 162
+        },
+        {
+          "part": "right",
+          "statement": "The circulating CD8-positive T-cell response to infected B cells accounts for the large reactive lymphocytes in this clinical setting.",
+          "page": 162
+        },
+        {
+          "part": "right",
+          "statement": "The pharyngitis, posterior cervical nodes, and enlarged spleen fit the associated illness.",
+          "page": 162
+        },
+        {
+          "part": "wrong.A",
+          "statement": "B cells are the principal lymphocyte target of infection, which makes them a tempting choice. The expanded atypical population on the smear is reactive T cells.",
+          "page": 162
+        },
+        {
+          "part": "wrong.B",
+          "statement": "CD4-positive T cells coordinate immune responses, whereas the characteristic reactive cells here are CD8-positive cytotoxic T cells.",
+          "page": 99,
+          "note": "The EBV-specific distinction is on First Aid 2026 p. 162."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Despite the term mononucleosis, these large cells on the smear are reactive lymphocytes rather than monocytes.",
+          "page": 162
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Natural killer cells can kill virus-infected cells as part of innate immunity.",
+          "page": 99
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The atypical circulating cells described in EBV mononucleosis are antigen-responsive cytotoxic T lymphocytes.",
+          "page": 162
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Plasma cells secrete antibodies.",
+          "page": 103
+        },
+        {
+          "part": "wrong.F",
+          "statement": "The presence of antiviral IgM does not make plasma cells the predominant atypical cells on this smear.",
+          "page": 162
+        }
+      ]
+    },
+    {
+      "id": "q768",
+      "questionHash": "4eb314e022ddbe18651a759b9b50f9762857dfd0f2829f6e88bdfb6fba047962",
+      "parts": {
+        "point": "New spontaneous muscle or skin bleeding in an older adult with an isolated prolonged partial thromboplastin time suggests acquired hemophilia A from an inhibitor against factor VIII.",
+        "right": "Normal plasma initially provides functional factor VIII, but a time-dependent inhibitor progressively neutralizes it during incubation. That explains why the mixture initially approaches normal and then becomes markedly prolonged again.",
+        "wrong": {
+          "B": "In isolated factor IX deficiency, normal donor plasma supplies the deficient factor and the mixing study corrects. The late loss of correction and a lifetime without abnormal bleeding favor an acquired inhibitor.",
+          "C": "Von Willebrand factor deficiency usually causes mucosal bleeding and can lower factor VIII. A functional deficiency alone is not expected to neutralize factor VIII supplied by normal plasma over time.",
+          "D": "A lupus anticoagulant can prolong a phospholipid-dependent clotting test, but is generally associated with thrombosis rather than spontaneous deep muscle bleeding. The delayed inhibitor pattern and bleeding phenotype make a factor VIII autoantibody the better explanation.",
+          "E": "A clinically relevant concentration of unfractionated heparin also prolongs the thrombin time. The normal thrombin time and delayed change on incubation favor the factor-specific inhibitor."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "New spontaneous muscle or skin bleeding in an older adult with an isolated prolonged partial thromboplastin time suggests acquired hemophilia A from an inhibitor against factor VIII.",
+          "page": null,
+          "note": "First Aid 2026 p. 431 covers general mixing studies. The time-dependent factor VIII inhibitor and clinical phenotype were checked against the international AHA guideline: https://haematologica.org/article/view/9931."
+        },
+        {
+          "part": "right",
+          "statement": "Normal plasma initially provides functional factor VIII, but a time-dependent inhibitor progressively neutralizes it during incubation.",
+          "page": null,
+          "note": "First Aid 2026 p. 431 covers general mixing studies. The time-dependent factor VIII inhibitor and clinical phenotype were checked against the international AHA guideline: https://haematologica.org/article/view/9931."
+        },
+        {
+          "part": "right",
+          "statement": "That explains why the mixture initially approaches normal and then becomes markedly prolonged again.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In isolated factor IX deficiency, normal donor plasma supplies the deficient factor and the mixing study corrects.",
+          "page": 431
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The late loss of correction and a lifetime without abnormal bleeding favor an acquired inhibitor.",
+          "page": null,
+          "note": "First Aid 2026 p. 431 covers general mixing studies. The time-dependent factor VIII inhibitor and clinical phenotype were checked against the international AHA guideline: https://haematologica.org/article/view/9931."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Von Willebrand factor deficiency usually causes mucosal bleeding and can lower factor VIII.",
+          "page": 433
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A functional deficiency alone is not expected to neutralize factor VIII supplied by normal plasma over time.",
+          "page": null,
+          "note": "First Aid 2026 p. 431 covers general mixing studies. The time-dependent factor VIII inhibitor and clinical phenotype were checked against the international AHA guideline: https://haematologica.org/article/view/9931."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A lupus anticoagulant can prolong a phospholipid-dependent clotting test, but is generally associated with thrombosis rather than spontaneous deep muscle bleeding.",
+          "page": null,
+          "note": "The comparison and possible coexistence of the two inhibitors are discussed in the international AHA guideline: https://haematologica.org/article/view/9931."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The delayed inhibitor pattern and bleeding phenotype make a factor VIII autoantibody the better explanation.",
+          "page": null,
+          "note": "First Aid 2026 p. 431 covers general mixing studies. The time-dependent factor VIII inhibitor and clinical phenotype were checked against the international AHA guideline: https://haematologica.org/article/view/9931."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A clinically relevant concentration of unfractionated heparin also prolongs the thrombin time.",
+          "page": null,
+          "note": "The role of thrombin time in detecting heparin interference is detailed in Nordic guidance: https://guidelines.nordhemophilia.org/ah/02Diagnosis.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The normal thrombin time and delayed change on incubation favor the factor-specific inhibitor.",
+          "page": null,
+          "note": "First Aid 2026 p. 431 covers general mixing studies. The time-dependent factor VIII inhibitor and clinical phenotype were checked against the international AHA guideline: https://haematologica.org/article/view/9931."
+        }
+      ]
+    },
+    {
+      "id": "q769",
+      "questionHash": "a0b8b4ebc144799e23d622567766761514453642f0906b835834b0d9ceaaffd2",
+      "parts": {
+        "point": "Transfusion-associated circulatory overload causes pulmonary edema from increased vascular pressure and can produce hypertension during or soon after transfusion.",
+        "right": "The new hypertension and distended neck veins point to volume overload. Higher pulmonary capillary hydrostatic pressure moves relatively protein-poor fluid into the lungs when the vascular barrier is largely intact.",
+        "wrong": {
+          "A": "In transfusion-related acute lung injury, an increase in vascular permeability can produce protein-rich edema even at normal hydrostatic pressure. The rise in blood pressure and the distended neck veins favor circulatory overload here.",
+          "B": "The low protein ratio fits hydrostatic edema. A normal pulmonary capillary pressure would leave the acute pressure-driven filtration from volume overload unexplained.",
+          "C": "Pressure is increased in circulatory overload. A high edema-fluid protein concentration would favor substantial vascular permeability injury in addition to or instead of the hydrostatic process."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Transfusion-associated circulatory overload causes pulmonary edema from increased vascular pressure and can produce hypertension during or soon after transfusion.",
+          "page": 434
+        },
+        {
+          "part": "right",
+          "statement": "The new hypertension and distended neck veins point to volume overload.",
+          "page": 434,
+          "note": "First Aid 2026 p. 434 supports hypertension with circulatory overload. The neck vein finding indicates elevated venous pressure, consistent with the transfusion guidance at https://professionaleducation.blood.ca/en/transfusion/publications/transfusion-related-acute-lung-injury-trali."
+        },
+        {
+          "part": "right",
+          "statement": "Higher pulmonary capillary hydrostatic pressure moves relatively protein-poor fluid into the lungs when the vascular barrier is largely intact.",
+          "page": null,
+          "note": "First Aid 2026 p. 434 identifies the two reactions. The hydrostatic and permeability mechanisms are distinguished by the TRALI consensus (https://pubmed.ncbi.nlm.nih.gov/30993745/), and edema fluid-to-plasma protein ratios were measured by Ware and colleagues (https://pubmed.ncbi.nlm.nih.gov/19741024/)."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "In transfusion-related acute lung injury, an increase in vascular permeability can produce protein-rich edema even at normal hydrostatic pressure.",
+          "page": null,
+          "note": "First Aid 2026 p. 434 identifies the two reactions. The hydrostatic and permeability mechanisms are distinguished by the TRALI consensus (https://pubmed.ncbi.nlm.nih.gov/30993745/), and edema fluid-to-plasma protein ratios were measured by Ware and colleagues (https://pubmed.ncbi.nlm.nih.gov/19741024/)."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The rise in blood pressure and the distended neck veins favor circulatory overload here.",
+          "page": 434,
+          "note": "The findings are given in the vignette. First Aid 2026 p. 434 describes hypertension with circulatory overload. Canadian Blood Services contrasts elevated filling pressures in overload with normal pressures in isolated TRALI (https://professionaleducation.blood.ca/en/transfusion/publications/transfusion-related-acute-lung-injury-trali)."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The low protein ratio fits hydrostatic edema. A normal pulmonary capillary pressure would leave the acute pressure-driven filtration from volume overload unexplained.",
+          "page": null,
+          "note": "First Aid 2026 p. 434 identifies the two reactions. The hydrostatic and permeability mechanisms are distinguished by the TRALI consensus (https://pubmed.ncbi.nlm.nih.gov/30993745/), and edema fluid-to-plasma protein ratios were measured by Ware and colleagues (https://pubmed.ncbi.nlm.nih.gov/19741024/)."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Pressure is increased in circulatory overload. A high edema-fluid protein concentration would favor substantial vascular permeability injury in addition to or instead of the hydrostatic process.",
+          "page": null,
+          "note": "First Aid 2026 p. 434 identifies the two reactions. The hydrostatic and permeability mechanisms are distinguished by the TRALI consensus (https://pubmed.ncbi.nlm.nih.gov/30993745/), and edema fluid-to-plasma protein ratios were measured by Ware and colleagues (https://pubmed.ncbi.nlm.nih.gov/19741024/)."
+        }
+      ]
+    },
+    {
+      "id": "q770",
+      "questionHash": "31eae96cb5cb1747f43917953f96ec2b3054bf429693d58afe0eb3ace7636f5a",
+      "parts": {
+        "point": "Postpartum blues causes transient tearfulness and mood lability in the first days after delivery and typically resolves within two weeks.",
+        "right": "Symptoms began on day three, varied over the day, and had resolved by day twelve. That brief course with preserved enjoyment is consistent with postpartum blues.",
+        "wrong": {
+          "A": "Acute stress disorder follows exposure to a traumatic event and includes trauma-related symptoms. The vignette describes ordinary frustrations without a traumatic exposure or a trauma-related syndrome.",
+          "B": "Bipolar II disorder requires a history of both a hypomanic episode and a major depressive episode. Brief tearfulness and normal sleep when given the opportunity do not establish either episode.",
+          "C": "A major depressive episode requires a sustained depressive syndrome lasting at least two weeks. The mood symptoms resolved sooner and she retained interest and enjoyment.",
+          "D": "Postpartum psychosis involves impaired reality testing, such as delusions or hallucinations, and is a psychiatric emergency. She has no abnormal beliefs, perceptual disturbance, or disorganization."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Postpartum blues causes transient tearfulness and mood lability in the first days after delivery and typically resolves within two weeks.",
+          "page": 579
+        },
+        {
+          "part": "right",
+          "statement": "Symptoms began on day three, varied over the day, and had resolved by day twelve.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "right",
+          "statement": "That brief course with preserved enjoyment is consistent with postpartum blues.",
+          "page": 579
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute stress disorder follows exposure to a traumatic event and includes trauma-related symptoms.",
+          "page": 581
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The vignette describes ordinary frustrations without a traumatic exposure or a trauma-related syndrome.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Bipolar II disorder requires a history of both a hypomanic episode and a major depressive episode.",
+          "page": 578
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Brief tearfulness and normal sleep when given the opportunity do not establish either episode.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A major depressive episode requires a sustained depressive syndrome lasting at least two weeks.",
+          "page": 578,
+          "note": "Postpartum presentations are discussed on First Aid 2026 p. 579."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The mood symptoms resolved sooner and she retained interest and enjoyment.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Postpartum psychosis involves impaired reality testing, such as delusions or hallucinations, and is a psychiatric emergency.",
+          "page": 579
+        },
+        {
+          "part": "wrong.D",
+          "statement": "She has no abnormal beliefs, perceptual disturbance, or disorganization.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        }
+      ]
+    },
+    {
+      "id": "q771",
+      "questionHash": "10ca5a3a5edfe7db656ecb533b86d1daff3b623943a4e35fbb05fb3c752db445",
+      "parts": {
+        "point": "Anticipatory nausea can be conditioned to a previously neutral aspect of the treatment setting, including a smell.",
+        "right": "The soap odor originally predicted an emetogenic infusion. Repeated presentations of the odor without the infusion weaken the learned nausea response; this is extinction.",
+        "wrong": {
+          "B": "Negative reinforcement increases a behavior when performing it removes an aversive stimulus. No behavior by the patient is being strengthened by relief in this case.",
+          "C": "Positive punishment decreases a behavior by following it with an aversive consequence. Her nausea is an involuntary conditioned response that fades while a previously predictive cue is unpaired.",
+          "D": "Stimulus discrimination means responding differently to distinct cues. The same soap odor is present at successive visits; what changes is the response to that one cue.",
+          "E": "Stimulus generalization occurs when a cue similar to the learned cue also evokes the response. No similar new cue is introduced here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Anticipatory nausea can be conditioned to a previously neutral aspect of the treatment setting, including a smell.",
+          "page": null,
+          "note": "First Aid 2026 p. 570 explains classical conditioning. The oncology example is documented by NCI: https://www.cancer.gov/about-cancer/treatment/side-effects/nausea/nausea-hp-pdq."
+        },
+        {
+          "part": "right",
+          "statement": "The soap odor originally predicted an emetogenic infusion. Repeated presentations of the odor without the infusion weaken the learned nausea response; this is extinction.",
+          "page": null,
+          "note": "The distinction is not specified in the brief conditioning table on First Aid 2026 p. 570. Checked against the standard experimental definitions summarized in https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Negative reinforcement increases a behavior when performing it removes an aversive stimulus.",
+          "page": 570
+        },
+        {
+          "part": "wrong.B",
+          "statement": "No behavior by the patient is being strengthened by relief in this case.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Positive punishment decreases a behavior by following it with an aversive consequence.",
+          "page": 570
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Her nausea is an involuntary conditioned response that fades while a previously predictive cue is unpaired.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Stimulus discrimination means responding differently to distinct cues.",
+          "page": null,
+          "note": "The distinction is not specified in the brief conditioning table on First Aid 2026 p. 570. Checked against the standard experimental definitions summarized in https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The same soap odor is present at successive visits; what changes is the response to that one cue.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Stimulus generalization occurs when a cue similar to the learned cue also evokes the response.",
+          "page": null,
+          "note": "The distinction is not specified in the brief conditioning table on First Aid 2026 p. 570. Checked against the standard experimental definitions summarized in https://openstax.org/books/psychology-2e/pages/6-2-classical-conditioning."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "No similar new cue is introduced here.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        }
+      ]
+    },
+    {
+      "id": "q772",
+      "questionHash": "8a77a54dfd2cfef841e884181c15a7c262d017d2f93dfe59ae7250b1232acd5c",
+      "parts": {
+        "point": "Disproportionate difficulty repeating speech despite relatively preserved fluency and comprehension suggests conduction aphasia and can result from damage to the dominant arcuate fasciculus.",
+        "right": "This language pathway links posterior temporal and frontal speech regions. The patient understands the target sentence and detects his sound substitutions but cannot reliably reproduce it.",
+        "wrong": {
+          "A": "Injury to the dominant angular gyrus is associated with difficulties such as impaired writing and calculation. A prominent isolated repetition deficit points more directly toward the arcuate language pathway.",
+          "C": "Damage to the dominant inferior frontal language region typically causes effortful, nonfluent speech. He speaks fluently despite making sound substitutions.",
+          "D": "The posterior limb of the internal capsule carries descending motor fibers; a lesion there can cause contralateral weakness. The discrepancy between comprehension and repetition is a language deficit, with normal strength of the structures examined.",
+          "E": "Damage to the dominant posterior superior temporal language region typically impairs comprehension as well as repetition. His ability to follow a multistep verbal instruction argues against that pattern."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Disproportionate difficulty repeating speech despite relatively preserved fluency and comprehension suggests conduction aphasia and can result from damage to the dominant arcuate fasciculus.",
+          "page": 529
+        },
+        {
+          "part": "right",
+          "statement": "This language pathway links posterior temporal and frontal speech regions.",
+          "page": 529
+        },
+        {
+          "part": "right",
+          "statement": "The patient understands the target sentence and detects his sound substitutions but cannot reliably reproduce it.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Injury to the dominant angular gyrus is associated with difficulties such as impaired writing and calculation.",
+          "page": 524,
+          "note": "The angular gyrus is part of the dominant inferior parietal region. The classical regional syndrome is described on this page."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A prominent isolated repetition deficit points more directly toward the arcuate language pathway.",
+          "page": 529
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Damage to the dominant inferior frontal language region typically causes effortful, nonfluent speech.",
+          "page": 529
+        },
+        {
+          "part": "wrong.C",
+          "statement": "He speaks fluently despite making sound substitutions.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The posterior limb of the internal capsule carries descending motor fibers; a lesion there can cause contralateral weakness.",
+          "page": null,
+          "note": "The motor-pathway comparison was checked against the clinical-anatomy reference https://pmc.ncbi.nlm.nih.gov/articles/PMC5346518/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The discrepancy between comprehension and repetition is a language deficit, with normal strength of the structures examined.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Damage to the dominant posterior superior temporal language region typically impairs comprehension as well as repetition.",
+          "page": 529
+        },
+        {
+          "part": "wrong.E",
+          "statement": "His ability to follow a multistep verbal instruction argues against that pattern.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        }
+      ]
+    },
+    {
+      "id": "q773",
+      "questionHash": "49bf7c6d1a3a7748e0a7f5c7e002f8a712d0c611483c25bd7dacda3a3a2c8f11",
+      "parts": {
+        "point": "A flat tympanogram with an age-appropriate estimated canal volume supports middle-ear fluid when the canal is clear and the tympanic membrane is intact.",
+        "right": "Unlike the peak near zero pressure on the left, the right tracing remains shallow across the full pressure sweep. The measured ear-canal volumes are equal. Fluid behind the drum restricts tympanic membrane mobility and explains the muffled hearing following the respiratory illness.",
+        "wrong": {
+          "A": "Ossicular discontinuity can produce excessive mobility rather than the nearly flat tracing shown.",
+          "B": "An obstructed probe or occluding wax can produce a flat tracing, usually with an unusually small estimated ear-canal volume. The canal is clear and the measured volume matches the normal tracing on the left.",
+          "C": "With isolated negative middle-ear pressure, the peak is displaced toward negative pressure. It is not abolished across the entire tested range.",
+          "E": "With a perforation, the probe measures the canal plus the connected middle-ear space, so a flat tracing is generally accompanied by a large apparent canal volume."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A flat tympanogram with an age-appropriate estimated canal volume supports middle-ear fluid when the canal is clear and the tympanic membrane is intact.",
+          "page": null,
+          "note": "First Aid 2026 p. 548 discusses conductive hearing loss. Tympanogram type and ear-canal volume are interpreted together in the AAO-HNS clinical practice guideline: https://doi.org/10.1177/0194599815623467."
+        },
+        {
+          "part": "right",
+          "statement": "Unlike the peak near zero pressure on the left, the right tracing remains shallow across the full pressure sweep. The measured ear-canal volumes are equal.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "right",
+          "statement": "Fluid behind the drum restricts tympanic membrane mobility and explains the muffled hearing following the respiratory illness.",
+          "page": null,
+          "note": "First Aid 2026 p. 548 discusses conductive hearing loss. Tympanogram type and ear-canal volume are interpreted together in the AAO-HNS clinical practice guideline: https://doi.org/10.1177/0194599815623467."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Ossicular discontinuity can produce excessive mobility rather than the nearly flat tracing shown.",
+          "page": null,
+          "note": "The mobility patterns associated with ossicular disruption are described in the ASHA tympanometry report: https://www.asha.org/policy/RP1988-00027/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An obstructed probe or occluding wax can produce a flat tracing, usually with an unusually small estimated ear-canal volume.",
+          "page": null,
+          "note": "First Aid 2026 p. 548 discusses conductive hearing loss. Tympanogram type and ear-canal volume are interpreted together in the AAO-HNS clinical practice guideline: https://doi.org/10.1177/0194599815623467."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The canal is clear and the measured volume matches the normal tracing on the left.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "With isolated negative middle-ear pressure, the peak is displaced toward negative pressure. It is not abolished across the entire tested range.",
+          "page": null,
+          "note": "First Aid 2026 p. 548 discusses conductive hearing loss. Tympanogram type and ear-canal volume are interpreted together in the AAO-HNS clinical practice guideline: https://doi.org/10.1177/0194599815623467."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "With a perforation, the probe measures the canal plus the connected middle-ear space, so a flat tracing is generally accompanied by a large apparent canal volume.",
+          "page": null,
+          "note": "First Aid 2026 p. 548 discusses conductive hearing loss. Tympanogram type and ear-canal volume are interpreted together in the AAO-HNS clinical practice guideline: https://doi.org/10.1177/0194599815623467."
+        }
+      ]
+    },
+    {
+      "id": "q774",
+      "questionHash": "2e84cc64a333310fea9f4423db93df0dcf4c0402b9dd811cf784c6c7d8a74270",
+      "parts": {
+        "point": "Damage to the nondominant, usually right, parietal attention network can cause failure to attend to stimuli on the left.",
+        "right": "The patient marks nearly every target on the right and leaves almost all targets on the left untouched, although she detects individual stimuli across the field. This pattern supports left spatial neglect from a right inferior parietal lesion.",
+        "wrong": {
+          "A": "Left visual cortical damage produces a right-sided homonymous field loss. The omissions here are on the left and single stimuli were detected in all quadrants.",
+          "B": "Dominant left inferior parietal injury is classically associated with writing, calculation, finger identification, and left–right discrimination difficulties. The prominent leftward inattention instead favors the right parietal attention network.",
+          "C": "Left primary somatosensory cortical damage chiefly affects sensory processing for the right side of the body. It does not explain this lateralized pattern of visual search.",
+          "D": "Right visual cortical injury can cause left homonymous field loss, which should impair perception of isolated targets within the affected field. She detects individually presented left-sided targets but omits them when searching the page.",
+          "F": "Right primary somatosensory cortex processes sensation from the left side of the body. A selective loss of bodily sensation does not account for the visual cancellation pattern."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Damage to the nondominant, usually right, parietal attention network can cause failure to attend to stimuli on the left.",
+          "page": 524
+        },
+        {
+          "part": "right",
+          "statement": "The patient marks nearly every target on the right and leaves almost all targets on the left untouched, although she detects individual stimuli across the field.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "right",
+          "statement": "This pattern supports left spatial neglect from a right inferior parietal lesion.",
+          "page": 524,
+          "note": "The relationship between right-hemisphere lesions and visual search or neglect is also studied in https://pubmed.ncbi.nlm.nih.gov/21242287/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Left visual cortical damage produces a right-sided homonymous field loss.",
+          "page": 557
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The omissions here are on the left and single stimuli were detected in all quadrants.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Dominant left inferior parietal injury is classically associated with writing, calculation, finger identification, and left–right discrimination difficulties.",
+          "page": 524
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The prominent leftward inattention instead favors the right parietal attention network.",
+          "page": 524
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Left primary somatosensory cortical damage chiefly affects sensory processing for the right side of the body.",
+          "page": null,
+          "note": "This is somatotopic somatosensory anatomy rather than the association-cortex syndrome on First Aid 2026 p. 524. See https://pubmed.ncbi.nlm.nih.gov/6479257/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "It does not explain this lateralized pattern of visual search.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Right visual cortical injury can cause left homonymous field loss, which should impair perception of isolated targets within the affected field.",
+          "page": 557
+        },
+        {
+          "part": "wrong.D",
+          "statement": "She detects individually presented left-sided targets but omits them when searching the page.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Right primary somatosensory cortex processes sensation from the left side of the body.",
+          "page": null,
+          "note": "The distinct anatomy of primary somatosensory and parietal association cortex was checked against https://pubmed.ncbi.nlm.nih.gov/6479257/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "A selective loss of bodily sensation does not account for the visual cancellation pattern.",
+          "page": null,
+          "note": "Inference from the original vignette, answer choices, or displayed data."
+        }
+      ]
+    },
+    {
+      "id": "q775",
+      "questionHash": "147ee1a18a627dfc3f4961c877cbe73e40f844bc2530ac13821da1f6c2a669e7",
+      "parts": {
+        "point": "An entire swollen digit accompanying asymmetric distal finger arthritis is a clue to psoriatic arthritis. Psoriasis of the skin can be subtle.",
+        "right": "The map shows inflammation in an index fingertip joint on one hand and two joints of the opposite ring finger. Swelling also extends between those joints and along the entire ring finger, a finding called dactylitis. The asymmetric distribution, distal joint involvement, and scaling behind the ear together favor psoriatic arthritis.",
+        "wrong": {
+          "A": "Calcium pyrophosphate deposition often causes acute arthritis of a knee. The combination of whole-digit swelling and patchy fingertip joint disease favors a spondyloarthritis.",
+          "B": "Erosive osteoarthritis can affect the distal and proximal finger joints. Osteoarthritis usually produces localized bony enlargement and shorter morning stiffness. It does not readily explain the diffuse swelling of one digit.",
+          "C": "Gout more often begins with an abrupt, intensely painful attack in one joint, classically at the base of the great toe. The prolonged morning stiffness and distribution shown here suggest a different inflammatory arthritis.",
+          "E": "Rheumatoid arthritis commonly causes prolonged morning stiffness, but its usual hand distribution is symmetric and favors the wrists and metacarpophalangeal and proximal interphalangeal joints."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An entire swollen digit accompanying asymmetric distal finger arthritis is a clue to psoriatic arthritis. Psoriasis of the skin can be subtle.",
+          "page": 475,
+          "note": "Skin and joint findings can vary in extent. The American College of Rheumatology describes mild skin disease with characteristic joint findings: https://rheumatology.org/patients/psoriatic-arthritis."
+        },
+        {
+          "part": "right",
+          "statement": "The map shows inflammation in an index fingertip joint on one hand and two joints of the opposite ring finger. Swelling also extends between those joints and along the entire ring finger, a finding called dactylitis.",
+          "page": 475,
+          "note": "The distribution is read from the original drawing."
+        },
+        {
+          "part": "right",
+          "statement": "The asymmetric distribution, distal joint involvement, and scaling behind the ear together favor psoriatic arthritis.",
+          "page": 475
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Calcium pyrophosphate deposition often causes acute arthritis of a knee. The combination of whole-digit swelling and patchy fingertip joint disease favors a spondyloarthritis.",
+          "page": 473,
+          "note": "First Aid 2026 p. 475 describes the contrasting pattern in psoriatic arthritis."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Erosive osteoarthritis can affect the distal and proximal finger joints. Osteoarthritis usually produces localized bony enlargement and shorter morning stiffness. It does not readily explain the diffuse swelling of one digit.",
+          "page": 472,
+          "note": "First Aid covers the hand distribution of osteoarthritis. The erosive interphalangeal pattern is illustrated in this cohort: https://pmc.ncbi.nlm.nih.gov/articles/PMC8505573/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Gout more often begins with an abrupt, intensely painful attack in one joint, classically at the base of the great toe. The prolonged morning stiffness and distribution shown here suggest a different inflammatory arthritis.",
+          "page": 473
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Rheumatoid arthritis commonly causes prolonged morning stiffness, but its usual hand distribution is symmetric and favors the wrists and metacarpophalangeal and proximal interphalangeal joints.",
+          "page": 472
+        }
+      ]
+    },
+    {
+      "id": "q776",
+      "questionHash": "add7a16ded7a38f3d88671f17c1c136d8663ba51facedc17128baf70f09d3500",
+      "parts": {
+        "point": "Griseofulvin accumulates in newly formed keratin and disrupts fungal microtubules, interfering with mitosis.",
+        "right": "The broken hairs and fungal elements indicate tinea capitis. Accumulation in new keratin and a fall in INR point to griseofulvin, which can reduce warfarin’s anticoagulant effect by inducing hepatic drug metabolism. In the fungus, it interferes with the spindle that separates chromosomes during mitosis.",
+        "wrong": {
+          "A": "Echinocandins inhibit synthesis of β-glucan, a structural component of the fungal cell wall.",
+          "B": "Azoles inhibit the lanosterol demethylation step in ergosterol synthesis, altering the fungal cell membrane.",
+          "C": "Terbinafine inhibits squalene epoxidase early in ergosterol synthesis. It can also treat dermatophytes, but it has a different target from griseofulvin.",
+          "E": "Fungi convert flucytosine to fluorouracil. A downstream metabolite inhibits thymidylate synthase and impairs DNA synthesis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Griseofulvin accumulates in newly formed keratin and disrupts fungal microtubules, interfering with mitosis.",
+          "page": 195
+        },
+        {
+          "part": "right",
+          "statement": "The broken hairs and fungal elements indicate tinea capitis. Accumulation in new keratin and a fall in INR point to griseofulvin, which can reduce warfarin’s anticoagulant effect by inducing hepatic drug metabolism. In the fungus, it interferes with the spindle that separates chromosomes during mitosis.",
+          "page": 195,
+          "note": "First Aid 2026 p. 488 covers scalp dermatophyte infection. The FDA-approved label describes the keratin distribution, mitotic effects, and anticoagulant interaction: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98829d90-b289-4bec-a625-7af412a5cb2d."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Echinocandins inhibit synthesis of β-glucan, a structural component of the fungal cell wall.",
+          "page": 195
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Azoles inhibit the lanosterol demethylation step in ergosterol synthesis, altering the fungal cell membrane.",
+          "page": 195
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Terbinafine inhibits squalene epoxidase early in ergosterol synthesis. It can also treat dermatophytes, but it has a different target from griseofulvin.",
+          "page": 195
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Fungi convert flucytosine to fluorouracil. A downstream metabolite inhibits thymidylate synthase and impairs DNA synthesis.",
+          "page": 194,
+          "note": "The FDA-approved label identifies thymidylate synthase specifically: https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/017001s032lbl.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q777",
+      "questionHash": "5c177bbab79ccee2933f2cb53a8d347154f0ab0ba4b3e77dfc8220a837091a04",
+      "parts": {
+        "point": "De Quervain tenosynovitis affects the tendons of abductor pollicis longus and extensor pollicis brevis near the radial styloid.",
+        "right": "Lifting an infant repeatedly can provoke pain over the first dorsal wrist compartment. Folding the thumb into the palm and deviating the wrist toward the little finger tensions the symptomatic tendons and reproduces the pain.",
+        "wrong": {
+          "B": "Extensor carpi radialis longus and brevis run together in the second dorsal compartment. Both act on the wrist, whereas the painful maneuver here loads the thumb tendons.",
+          "C": "Extensor digitorum and extensor indicis travel in the fourth dorsal compartment and extend the fingers. The site of tenderness here is farther toward the radial styloid.",
+          "D": "Both tendons extend the thumb, but they cross the wrist in different compartments. Extensor pollicis brevis lies in the first compartment, and extensor pollicis longus passes through the third.",
+          "E": "Flexor carpi radialis and palmaris longus are on the palmar side of the wrist. The symptomatic tendons occupy a dorsal compartment."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "De Quervain tenosynovitis affects the tendons of abductor pollicis longus and extensor pollicis brevis near the radial styloid.",
+          "page": 465
+        },
+        {
+          "part": "right",
+          "statement": "Lifting an infant repeatedly can provoke pain over the first dorsal wrist compartment. Folding the thumb into the palm and deviating the wrist toward the little finger tensions the symptomatic tendons and reproduces the pain.",
+          "page": 465
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Extensor carpi radialis longus and brevis run together in the second dorsal compartment. Both act on the wrist, whereas the painful maneuver here loads the thumb tendons.",
+          "page": null,
+          "note": "First Aid 2026 p. 465 names the first-compartment tendons. The other compartment contents are labeled in original wrist sonograms: https://pmc.ncbi.nlm.nih.gov/articles/PMC4579750/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Extensor digitorum and extensor indicis travel in the fourth dorsal compartment and extend the fingers. The site of tenderness here is farther toward the radial styloid.",
+          "page": null,
+          "note": "First Aid 2026 p. 465 names the first-compartment tendons. The other compartment contents are labeled in original wrist sonograms: https://pmc.ncbi.nlm.nih.gov/articles/PMC4579750/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Both tendons extend the thumb, but they cross the wrist in different compartments. Extensor pollicis brevis lies in the first compartment, and extensor pollicis longus passes through the third.",
+          "page": null,
+          "note": "First Aid 2026 p. 465 names the first-compartment tendons. The other compartment contents are labeled in original wrist sonograms: https://pmc.ncbi.nlm.nih.gov/articles/PMC4579750/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Flexor carpi radialis and palmaris longus are on the palmar side of the wrist. The symptomatic tendons occupy a dorsal compartment.",
+          "page": null,
+          "note": "First Aid 2026 p. 465 describes the symptomatic dorsal compartment. The ventral wrist anatomy is shown in this original ultrasound atlas: https://pmc.ncbi.nlm.nih.gov/articles/PMC5516083/."
+        }
+      ]
+    },
+    {
+      "id": "q778",
+      "questionHash": "564336fc5cc5907234b9a2ec13823bdf9c8a6efeb15ea39e611a06213162fba5",
+      "parts": {
+        "point": "Myofibroblasts contract a healing wound and draw its margins toward one another.",
+        "right": "The marks are in intact skin on opposite sides of the defect. Their decreasing separation shows that the wound margins themselves have moved. Myofibroblasts in the granulation tissue generate the force that pulls those margins inward.",
+        "wrong": {
+          "A": "Endothelial cells form the small vessels of granulation tissue. New vessels supply the wound bed while other cells generate the pull on its edges.",
+          "B": "Macrophages clear debris and release signals that support repair. The physical shortening across the wound is produced by contractile cells in the wound bed.",
+          "C": "Keratinocytes grow over the wound surface to restore the epidermis. Surface coverage alone would leave the distance between the two intact skin marks unchanged.",
+          "E": "Neutrophils enter a newly injured site early in the inflammatory phase. They do not generate the sustained traction illustrated here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Myofibroblasts contract a healing wound and draw its margins toward one another.",
+          "page": 212
+        },
+        {
+          "part": "right",
+          "statement": "The marks are in intact skin on opposite sides of the defect. Their decreasing separation shows that the wound margins themselves have moved. Myofibroblasts in the granulation tissue generate the force that pulls those margins inward.",
+          "page": 212
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Endothelial cells form the small vessels of granulation tissue. New vessels supply the wound bed while other cells generate the pull on its edges.",
+          "page": 212
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Macrophages clear debris and release signals that support repair. The physical shortening across the wound is produced by contractile cells in the wound bed.",
+          "page": 212
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Keratinocytes grow over the wound surface to restore the epidermis. Surface coverage alone would leave the distance between the two intact skin marks unchanged.",
+          "page": 212
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Neutrophils enter a newly injured site early in the inflammatory phase. They do not generate the sustained traction illustrated here.",
+          "page": 212
+        }
+      ]
+    },
+    {
+      "id": "q779",
+      "questionHash": "fe2cba696fb03ce1ed070b826b12d72460538bfede6ab1da4492cfc69ade57f7",
+      "parts": {
+        "point": "Ezetimibe reduces intestinal cholesterol absorption by inhibiting the brush-border sterol transporter NPC1L1.",
+        "right": "The cholesterol remains available in micelles but fails to enter absorptive cells efficiently. This localizes the defect to the uptake step at the brush border, where NPC1L1 normally brings sterols into enterocytes.",
+        "wrong": {
+          "A": "ATP citrate lyase supplies acetyl-CoA for cholesterol synthesis. Bempedoic acid inhibits this enzyme in the liver, a different site from the measured intestinal defect.",
+          "B": "HMG-CoA reductase is the target of the statin she already takes. Its inhibition decreases cholesterol synthesis within cells.",
+          "C": "Microsomal triglyceride transfer protein loads lipids onto apolipoprotein B during lipoprotein assembly. That step follows absorption of dietary lipid into the enterocyte.",
+          "E": "PCSK9 promotes LDL receptor degradation. Blocking it preserves receptors that remove LDL from plasma, without directly blocking uptake of intestinal cholesterol."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ezetimibe reduces intestinal cholesterol absorption by inhibiting the brush-border sterol transporter NPC1L1.",
+          "page": null,
+          "note": "First Aid 2026 p. 324 describes the site of action without naming this protein. The FDA-approved ezetimibe label identifies NPC1L1: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=174e45e0-45bb-48b7-9e60-8f6cfc1d22bb."
+        },
+        {
+          "part": "right",
+          "statement": "The cholesterol remains available in micelles but fails to enter absorptive cells efficiently. This localizes the defect to the uptake step at the brush border, where NPC1L1 normally brings sterols into enterocytes.",
+          "page": null,
+          "note": "First Aid 2026 p. 324 describes the site of action without naming this protein. The FDA-approved ezetimibe label identifies NPC1L1: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=174e45e0-45bb-48b7-9e60-8f6cfc1d22bb."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "ATP citrate lyase supplies acetyl-CoA for cholesterol synthesis. Bempedoic acid inhibits this enzyme in the liver, a different site from the measured intestinal defect.",
+          "page": null,
+          "note": "First Aid’s lipid-lowering table does not cover ATP citrate lyase inhibition. The FDA-approved bempedoic acid label gives the target and liver action: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88d06d89-a3da-40b4-b273-8f4f7d56c4c9."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "HMG-CoA reductase is the target of the statin she already takes. Its inhibition decreases cholesterol synthesis within cells.",
+          "page": 324
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Microsomal triglyceride transfer protein loads lipids onto apolipoprotein B during lipoprotein assembly. That step follows absorption of dietary lipid into the enterocyte.",
+          "page": 92,
+          "note": "The FDA-approved lomitapide label identifies lipid transfer during apoB particle assembly in enterocytes: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=61a0be9d-ee58-43e0-b5cb-141011835081."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "PCSK9 promotes LDL receptor degradation. Blocking it preserves receptors that remove LDL from plasma, without directly blocking uptake of intestinal cholesterol.",
+          "page": 325
+        }
+      ]
+    },
+    {
+      "id": "q780",
+      "questionHash": "9f4bb7068661d6696a304eac6c54809b941d692905d6e6e86ae9d802da35d123",
+      "parts": {
+        "point": "A prominent systolic pressure wave in the right atrium can result from blood flowing back through an incompetent tricuspid valve as the right ventricle contracts.",
+        "right": "The right atrial tracing rises steeply throughout ventricular systole while the wedge pressure changes little. Tricuspid regurgitation returns blood to the right atrium during this interval, exaggerating its v wave. The distended neck veins and edema fit the elevated systemic venous pressure.",
+        "wrong": {
+          "A": "Aortic regurgitation returns blood from the aorta to the left ventricle during diastole. It would not directly produce the atrial systolic wave shown here.",
+          "B": "Mitral regurgitation also sends blood back into an atrium during systole, but the affected chamber is the left atrium. A large regurgitant wave there would be reflected in the wedge tracing.",
+          "C": "Mitral stenosis impedes flow from the left atrium to the left ventricle during diastole and can elevate wedge pressure. The large wave in this patient is right-sided and systolic.",
+          "D": "Pulmonary stenosis obstructs systolic outflow from the right ventricle to the pulmonary artery. The tracing localizes the abrupt pressure rise to the atrium during that interval.",
+          "F": "Tricuspid stenosis obstructs the right atrium as it empties into the right ventricle during diastole. The waveform in this case instead shows a large pressure rise during ventricular contraction."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A prominent systolic pressure wave in the right atrium can result from blood flowing back through an incompetent tricuspid valve as the right ventricle contracts.",
+          "page": 292,
+          "note": "First Aid 2026 p. 291 defines the normal v wave and identifies valve timing."
+        },
+        {
+          "part": "right",
+          "statement": "The right atrial tracing rises steeply throughout ventricular systole while the wedge pressure changes little. Tricuspid regurgitation returns blood to the right atrium during this interval, exaggerating its v wave. The distended neck veins and edema fit the elevated systemic venous pressure.",
+          "page": 292,
+          "note": "First Aid 2026 p. 291 explains the atrial pressure waves. First Aid 2026 p. 298 identifies the chamber represented by wedge pressure."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aortic regurgitation returns blood from the aorta to the left ventricle during diastole. It would not directly produce the atrial systolic wave shown here.",
+          "page": 294
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Mitral regurgitation also sends blood back into an atrium during systole, but the affected chamber is the left atrium. A large regurgitant wave there would be reflected in the wedge tracing.",
+          "page": 294,
+          "note": "First Aid 2026 p. 298 documents the relationship between wedge and left atrial pressure."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Mitral stenosis impedes flow from the left atrium to the left ventricle during diastole and can elevate wedge pressure. The large wave in this patient is right-sided and systolic.",
+          "page": 298,
+          "note": "First Aid 2026 p. 294 identifies diastolic timing."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pulmonary stenosis obstructs systolic outflow from the right ventricle to the pulmonary artery. The tracing localizes the abrupt pressure rise to the atrium during that interval.",
+          "page": 294,
+          "note": "The pulmonary outflow murmur and sidedness support the distinction. The recorded chamber is read from the original exhibit."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Tricuspid stenosis obstructs the right atrium as it empties into the right ventricle during diastole. The waveform in this case instead shows a large pressure rise during ventricular contraction.",
+          "page": 294
+        }
+      ]
+    },
+    {
+      "id": "q781",
+      "questionHash": "e7f0f8531a60e425bf2e2b55f4a8a431d045e41a4929c33698efd4443555fa68",
+      "parts": {
+        "point": "Coronary arterioles downstream from a flow-limiting stenosis dilate to preserve resting perfusion. Their capacity to increase flow further during stress is reduced.",
+        "right": "Similar resting tracer uptake suggests that the lateral wall receives adequate flow at rest. Its arterioles are already relatively wide to compensate for the stenosis. During vasodilator stress, the narrowed feeding artery limits maximal flow to this territory, while flow can rise further in normal territories.",
+        "wrong": {
+          "A": "Maximal flow is reduced, but a smaller resting arteriolar diameter would add resistance and make preservation of resting perfusion more difficult.",
+          "B": "The territory compensates by lowering resting arteriolar resistance. A smaller resting diameter and a higher maximal flow are both opposite the expected responses.",
+          "D": "An increased resting diameter fits compensatory dilation. Maximal flow remains lower than in the normal region because the fixed narrowing continues to limit inflow during stress."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Coronary arterioles downstream from a flow-limiting stenosis dilate to preserve resting perfusion. Their capacity to increase flow further during stress is reduced.",
+          "page": 307
+        },
+        {
+          "part": "right",
+          "statement": "Similar resting tracer uptake suggests that the lateral wall receives adequate flow at rest. Its arterioles are already relatively wide to compensate for the stenosis. During vasodilator stress, the narrowed feeding artery limits maximal flow to this territory, while flow can rise further in normal territories.",
+          "page": 307,
+          "note": "Experimental coronary flow measurements across graded stenoses distinguish resting and maximal flow: https://pubmed.ncbi.nlm.nih.gov/4808557/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Maximal flow is reduced, but a smaller resting arteriolar diameter would add resistance and make preservation of resting perfusion more difficult.",
+          "page": 307
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The territory compensates by lowering resting arteriolar resistance. A smaller resting diameter and a higher maximal flow are both opposite the expected responses.",
+          "page": 307
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An increased resting diameter fits compensatory dilation. Maximal flow remains lower than in the normal region because the fixed narrowing continues to limit inflow during stress.",
+          "page": 307
+        }
+      ]
+    },
+    {
+      "id": "q782",
+      "questionHash": "d38ed4c33a30519528ef94717c82cec1c2d1d2aee219d6f0cf49666036126951",
+      "parts": {
+        "point": "At high altitude, hyperventilation lowers arterial carbon dioxide tension. Over several days, renal bicarbonate loss partially compensates for the respiratory alkalosis.",
+        "right": "Lower inspired oxygen pressure stimulates ventilation after ascent. The increased ventilation removes more carbon dioxide, lowering its arterial tension. The kidneys then reabsorb less filtered bicarbonate, lowering its plasma concentration by the fourth day.",
+        "wrong": {
+          "B": "A fall in carbon dioxide is expected, but retaining additional bicarbonate would intensify the alkalemia. Renal compensation instead lowers bicarbonate.",
+          "C": "Low bicarbonate fits renal acclimatization, but persistent hyperventilation lowers arterial carbon dioxide from its sea-level value.",
+          "D": "Carbon dioxide retention with increased bicarbonate is the pattern of compensated respiratory acidosis. Altitude exposure has increased this patient’s ventilation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "At high altitude, hyperventilation lowers arterial carbon dioxide tension. Over several days, renal bicarbonate loss partially compensates for the respiratory alkalosis.",
+          "page": 688
+        },
+        {
+          "part": "right",
+          "statement": "Lower inspired oxygen pressure stimulates ventilation after ascent. The increased ventilation removes more carbon dioxide, lowering its arterial tension. The kidneys then reabsorb less filtered bicarbonate, lowering its plasma concentration by the fourth day.",
+          "page": 688,
+          "note": "First Aid 2026 p. 609 describes reduced bicarbonate reabsorption as the delayed compensation."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A fall in carbon dioxide is expected, but retaining additional bicarbonate would intensify the alkalemia. Renal compensation instead lowers bicarbonate.",
+          "page": 609
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Low bicarbonate fits renal acclimatization, but persistent hyperventilation lowers arterial carbon dioxide from its sea-level value.",
+          "page": 688
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Carbon dioxide retention with increased bicarbonate is the pattern of compensated respiratory acidosis. Altitude exposure has increased this patient’s ventilation.",
+          "page": 609,
+          "note": "First Aid 2026 p. 688 describes altitude-induced hyperventilation."
+        }
+      ]
+    },
+    {
+      "id": "q783",
+      "questionHash": "040e98363359a7811ee8071a8237b1403f5ad695e1cab24f13370d64d7a3bb99",
+      "parts": {
+        "point": "Urinary outflow obstruction raises hydrostatic pressure in Bowman space, reducing the pressure gradient that drives glomerular filtration.",
+        "right": "Urinary retention with a distended bladder and bilateral collecting-system dilation localizes the obstruction downstream from both kidneys. Pressure is transmitted back through the tubules into Bowman space. Higher pressure on the filtrate side opposes the movement of fluid out of glomerular capillaries.",
+        "wrong": {
+          "A": "A fall in glomerular capillary hydrostatic pressure can reduce filtration when perfusion falls. The direct effect of obstructing the urinary tract is an increase in pressure on the opposite side of the filtration barrier.",
+          "B": "Plasma proteins draw water toward the capillary lumen. Lower capillary oncotic pressure weakens that inward force and, by itself, favors filtration.",
+          "C": "Lower pressure in Bowman space would allow fluid to filter out of the capillaries more readily. Retained urine raises this backpressure.",
+          "D": "Higher capillary oncotic pressure can oppose filtration, but urine backing up behind an obstruction directly changes hydrostatic pressure in the urinary space."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Urinary outflow obstruction raises hydrostatic pressure in Bowman space, reducing the pressure gradient that drives glomerular filtration.",
+          "page": 600
+        },
+        {
+          "part": "right",
+          "statement": "Urinary retention with a distended bladder and bilateral collecting-system dilation localizes the obstruction downstream from both kidneys. Pressure is transmitted back through the tubules into Bowman space. Higher pressure on the filtrate side opposes the movement of fluid out of glomerular capillaries.",
+          "page": 600,
+          "note": "First Aid 2026 p. 618 describes obstruction causing distention of the renal collecting system. First Aid 2026 p. 620 covers postrenal injury."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A fall in glomerular capillary hydrostatic pressure can reduce filtration when perfusion falls. The direct effect of obstructing the urinary tract is an increase in pressure on the opposite side of the filtration barrier.",
+          "page": 600
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Plasma proteins draw water toward the capillary lumen. Lower capillary oncotic pressure weakens that inward force and, by itself, favors filtration.",
+          "page": 600
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lower pressure in Bowman space would allow fluid to filter out of the capillaries more readily. Retained urine raises this backpressure.",
+          "page": 600
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Higher capillary oncotic pressure can oppose filtration, but urine backing up behind an obstruction directly changes hydrostatic pressure in the urinary space.",
+          "page": 600
+        }
+      ]
+    },
+    {
+      "id": "q784",
+      "questionHash": "8705f61917d4c3fcb129671e81717418c8bda18f23e0c0c3fd1ba0dc927d38bc",
+      "parts": {
+        "point": "In a patient with pneumonia, a nonpurulent pleural collection with a pH of 7.2 or lower strongly suggests a complicated parapneumonic effusion.",
+        "right": "The fluid lies beside the pneumonia and contains mostly neutrophils. Its pH of 7.08, markedly reduced glucose, and elevated LDH favor a complicated pleural infection even when no organisms are seen on Gram stain. Frank pus would establish empyema by inspection.",
+        "wrong": {
+          "A": "Chylothorax results from lymph entering the pleural cavity, for example after thoracic duct injury. The acutely inflamed collection next to a lobar pneumonia has a more likely explanation.",
+          "C": "Malignancy can also cause an acidic pleural exudate. Here the new effusion lies next to an acute pneumonia, and the ongoing fever and neutrophil predominance favor an infectious complication.",
+          "D": "Transudates arise from altered hydrostatic or oncotic forces and generally contain few cells. A cloudy neutrophil-rich effusion adjacent to pneumonia favors local pleural inflammation.",
+          "E": "An uncomplicated parapneumonic effusion is less biochemically disturbed and often resolves with treatment of the pneumonia. The very low pH and glucose here favor progression to a complicated effusion."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In a patient with pneumonia, a nonpurulent pleural collection with a pH of 7.2 or lower strongly suggests a complicated parapneumonic effusion.",
+          "page": null,
+          "note": "First Aid 2026 p. 699 gives the general fluid classification without these parapneumonic criteria. The British Thoracic Society guideline gives the diagnostic thresholds and interpretation: https://www.brit-thoracic.org.uk/document-library/guidelines/pleural-disease/bts-guideline-for-pleural-disease/."
+        },
+        {
+          "part": "right",
+          "statement": "The fluid lies beside the pneumonia and contains mostly neutrophils. Its pH of 7.08, markedly reduced glucose, and elevated LDH favor a complicated pleural infection even when no organisms are seen on Gram stain. Frank pus would establish empyema by inspection.",
+          "page": null,
+          "note": "First Aid 2026 p. 699 gives the general fluid classification without these parapneumonic criteria. The British Thoracic Society guideline gives the diagnostic thresholds and interpretation: https://www.brit-thoracic.org.uk/document-library/guidelines/pleural-disease/bts-guideline-for-pleural-disease/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Chylothorax results from lymph entering the pleural cavity, for example after thoracic duct injury. The acutely inflamed collection next to a lobar pneumonia has a more likely explanation.",
+          "page": 95,
+          "note": "First Aid 2026 p. 699 classifies chylothorax as a lymphatic exudate."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Malignancy can also cause an acidic pleural exudate. Here the new effusion lies next to an acute pneumonia, and the ongoing fever and neutrophil predominance favor an infectious complication.",
+          "page": null,
+          "note": "First Aid 2026 p. 699 gives the general fluid classification without these parapneumonic criteria. The British Thoracic Society guideline gives the diagnostic thresholds and interpretation: https://www.brit-thoracic.org.uk/document-library/guidelines/pleural-disease/bts-guideline-for-pleural-disease/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Transudates arise from altered hydrostatic or oncotic forces and generally contain few cells. A cloudy neutrophil-rich effusion adjacent to pneumonia favors local pleural inflammation.",
+          "page": 699
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An uncomplicated parapneumonic effusion is less biochemically disturbed and often resolves with treatment of the pneumonia. The very low pH and glucose here favor progression to a complicated effusion.",
+          "page": null,
+          "note": "First Aid 2026 p. 699 gives the general fluid classification without these parapneumonic criteria. The British Thoracic Society guideline gives the diagnostic thresholds and interpretation: https://www.brit-thoracic.org.uk/document-library/guidelines/pleural-disease/bts-guideline-for-pleural-disease/."
+        }
+      ]
+    },
+    {
+      "id": "q785",
+      "questionHash": "d57a00ea6b123abc510cb8f7ec1b7f4b56df53c338475920cda2ae1036442347",
+      "parts": {
+        "wrong": {
+          "A": "Reduced carbon monoxide uptake is expected. A low arterial oxygen tension would require a disturbance in oxygenation beyond the decrease in hemoglobin.",
+          "C": "This pattern reverses both effects. Anemia lowers the number of available carbon monoxide binding sites. Arterial oxygen tension reflects dissolved oxygen and can remain normal.",
+          "D": "Normal arterial oxygen tension fits isolated anemia. Normal lung architecture does not correct for the loss of hemoglobin binding sites when carbon monoxide uptake is compared with an unadjusted reference."
+        },
+        "point": "Anemia reduces the oxygen content of arterial blood while leaving the tension of dissolved oxygen normal. The shortage of hemoglobin also reduces pulmonary uptake of carbon monoxide in a diffusing-capacity test.",
+        "right": "Heavy menstrual bleeding, microcytosis, and low ferritin point to iron deficiency. With fewer hemoglobin molecules available to bind the test gas, the measured diffusing capacity falls below the reference value for a person with normal hemoglobin. Her alveoli can still establish a normal arterial oxygen tension."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Anemia reduces the oxygen content of arterial blood while leaving the tension of dissolved oxygen normal.",
+          "page": 687
+        },
+        {
+          "part": "point",
+          "statement": "The shortage of hemoglobin also reduces pulmonary uptake of carbon monoxide in a diffusing-capacity test.",
+          "page": null,
+          "note": "ERS/ATS single-breath carbon monoxide uptake technical standard, section on hemoglobin adjustment, https://doi.org/10.1183/13993003.00016-2016."
+        },
+        {
+          "part": "right",
+          "statement": "Heavy menstrual bleeding, microcytosis, and low ferritin point to iron deficiency.",
+          "page": 424
+        },
+        {
+          "part": "right",
+          "statement": "With fewer hemoglobin molecules available to bind the test gas, the measured diffusing capacity falls below the reference value for a person with normal hemoglobin.",
+          "page": null,
+          "note": "ERS/ATS single-breath carbon monoxide uptake technical standard, section on hemoglobin adjustment, https://doi.org/10.1183/13993003.00016-2016."
+        },
+        {
+          "part": "right",
+          "statement": "Her alveoli can still establish a normal arterial oxygen tension.",
+          "page": 687
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Reduced carbon monoxide uptake is expected.",
+          "page": null,
+          "note": "ERS/ATS single-breath carbon monoxide uptake technical standard, section on hemoglobin adjustment, https://doi.org/10.1183/13993003.00016-2016."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A low arterial oxygen tension would require a disturbance in oxygenation beyond the decrease in hemoglobin.",
+          "page": 687
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This pattern reverses both effects. Anemia lowers the number of available carbon monoxide binding sites.",
+          "page": null,
+          "note": "ERS/ATS single-breath carbon monoxide uptake technical standard, section on hemoglobin adjustment, https://doi.org/10.1183/13993003.00016-2016."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Arterial oxygen tension reflects dissolved oxygen and can remain normal.",
+          "page": 687
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Normal arterial oxygen tension fits isolated anemia.",
+          "page": 687
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Normal lung architecture does not correct for the loss of hemoglobin binding sites when carbon monoxide uptake is compared with an unadjusted reference.",
+          "page": null,
+          "note": "ERS/ATS single-breath carbon monoxide uptake technical standard, section on hemoglobin adjustment, https://doi.org/10.1183/13993003.00016-2016."
+        }
+      ]
+    },
+    {
+      "id": "q786",
+      "questionHash": "f6b3cc1b8026e3840ce9e8fcef8d0425515bdbcb2271dcf216c3f859a8d455d2",
+      "parts": {
+        "wrong": {
+          "A": "High distal salt delivery can indeed constrict the afferent arteriole and reduce filtration. The proposed rise in proximal reabsorption produces the opposite salt signal.",
+          "C": "Moderate efferent constriction can raise filtration pressure. Increased NaCl at the macula densa chiefly triggers afferent constriction, and the model instead predicts decreased NaCl delivery.",
+          "D": "Decreased NaCl delivery has the correct direction, but this local feedback reduces afferent resistance. Dilating the efferent arteriole would relieve glomerular capillary pressure and oppose the rise in filtration rate."
+        },
+        "point": "The macula densa senses salt in the tubular fluid. When less NaCl reaches it, the afferent arteriole can dilate and allow more blood into the glomerulus.",
+        "right": "In the proposed model, more proximal sodium uptake leaves less salt to reach the macula densa. The resulting decrease in afferent resistance raises glomerular capillary pressure and favors filtration."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The macula densa senses salt in the tubular fluid. When less NaCl reaches it, the afferent arteriole can dilate and allow more blood into the glomerulus.",
+          "page": 600
+        },
+        {
+          "part": "right",
+          "statement": "In the proposed model, more proximal sodium uptake leaves less salt to reach the macula densa.",
+          "page": 603,
+          "note": "Seney et al. studied the feedback signal during high-protein feeding, https://pubmed.ncbi.nlm.nih.gov/3812704/. The attribution of part of the response to proximal reabsorption is a premise of this question, not a claim that this is the only mechanism of postprandial hyperfiltration."
+        },
+        {
+          "part": "right",
+          "statement": "The resulting decrease in afferent resistance raises glomerular capillary pressure and favors filtration.",
+          "page": 601,
+          "note": "The macula densa response is described in First Aid 2026 p. 600."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "High distal salt delivery can indeed constrict the afferent arteriole and reduce filtration.",
+          "page": 600
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The proposed rise in proximal reabsorption produces the opposite salt signal.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Moderate efferent constriction can raise filtration pressure.",
+          "page": 601
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Increased NaCl at the macula densa chiefly triggers afferent constriction, and the model instead predicts decreased NaCl delivery.",
+          "page": 600,
+          "note": "The direction of tubular salt delivery follows from the case premise."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Decreased NaCl delivery has the correct direction, but this local feedback reduces afferent resistance.",
+          "page": 600
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Dilating the efferent arteriole would relieve glomerular capillary pressure and oppose the rise in filtration rate.",
+          "page": 601
+        }
+      ]
+    },
+    {
+      "id": "q787",
+      "questionHash": "fa99b4abe0f3531222b2ef26ac24f0bbbe0aa1210068ed385205b97cec73cbf3",
+      "parts": {
+        "wrong": {
+          "A": "A ascends toward the stomach. It represents the left gastric artery, which supplies the lesser curvature.",
+          "B": "B travels laterally toward the spleen. The splenic artery is a separate branch of the celiac trunk.",
+          "C": "C continues toward the liver after the descending branch has separated. This is the proper hepatic artery, which divides into right and left hepatic arteries.",
+          "E": "E lies between the celiac origin and the fork. That proximal segment is the common hepatic artery. Its gastroduodenal branch is the vessel adjacent to the posterior duodenal bulb."
+        },
+        "point": "An ulcer on the posterior wall of the duodenal bulb can erode the gastroduodenal artery and cause major bleeding.",
+        "right": "Trace the common hepatic artery from the celiac trunk to its fork. The branch descending behind the first part of the duodenum is the gastroduodenal artery. D marks that branch before it divides."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An ulcer on the posterior wall of the duodenal bulb can erode the gastroduodenal artery and cause major bleeding.",
+          "page": 387
+        },
+        {
+          "part": "right",
+          "statement": "Trace the common hepatic artery from the celiac trunk to its fork. The branch descending behind the first part of the duodenum is the gastroduodenal artery.",
+          "page": 371,
+          "note": "The relationship to posterior duodenal ulcers is described in First Aid 2026 p. 387."
+        },
+        {
+          "part": "right",
+          "statement": "D marks that branch before it divides.",
+          "page": null,
+          "note": "Read directly from the original exhibit. Its letters and numerical curves are specific to this question."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A ascends toward the stomach.",
+          "page": null,
+          "note": "Read directly from the original exhibit. Its letters and numerical curves are specific to this question."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "It represents the left gastric artery, which supplies the lesser curvature.",
+          "page": 371
+        },
+        {
+          "part": "wrong.B",
+          "statement": "B travels laterally toward the spleen.",
+          "page": null,
+          "note": "Read directly from the original exhibit. Its letters and numerical curves are specific to this question."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The splenic artery is a separate branch of the celiac trunk.",
+          "page": 371
+        },
+        {
+          "part": "wrong.C",
+          "statement": "C continues toward the liver after the descending branch has separated.",
+          "page": null,
+          "note": "Read directly from the original exhibit. Its letters and numerical curves are specific to this question."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This is the proper hepatic artery, which divides into right and left hepatic arteries.",
+          "page": 371
+        },
+        {
+          "part": "wrong.E",
+          "statement": "E lies between the celiac origin and the fork.",
+          "page": null,
+          "note": "Read directly from the original exhibit. Its letters and numerical curves are specific to this question."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "That proximal segment is the common hepatic artery. Its gastroduodenal branch is the vessel adjacent to the posterior duodenal bulb.",
+          "page": 371,
+          "note": "First Aid 2026 p. 387."
+        }
+      ]
+    },
+    {
+      "id": "q788",
+      "questionHash": "144d4c2d8c863aa7b150e36f8e3b861926e4bcab86757f74cec1c1685b0fb40b",
+      "parts": {
+        "wrong": {
+          "A": "Lactulose is a sugar that bacteria can ferment. Acidification traps nitrogen chemically as ammonium without requiring it to bind to a resin.",
+          "B": "Rifaximin, another treatment for hepatic encephalopathy, inhibits bacterial RNA polymerase. Lactulose instead changes the pH of the colonic contents.",
+          "D": "Urea formation normally disposes of ammonia through the hepatic urea cycle. The change induced by lactulose occurs in the bowel lumen, where ammonium is retained.",
+          "E": "Lactulose promotes protonation of ammonia. This leaves nitrogen in ammonium rather than oxidizing it to nitrate."
+        },
+        "point": "Lactulose reduces intestinal ammonia absorption by favoring the charged ammonium ion in the colon.",
+        "right": "Colonic bacteria ferment poorly absorbed lactulose to organic acids. The lower pH favors addition of a proton to NH₃, forming NH₄⁺. The charged form remains in the lumen and is excreted."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Lactulose reduces intestinal ammonia absorption by favoring the charged ammonium ion in the colon.",
+          "page": 399,
+          "note": "Lactulose prescribing information, Clinical Pharmacology, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e75c335b-f19e-42e2-a24f-d891a52d3d34."
+        },
+        {
+          "part": "right",
+          "statement": "Colonic bacteria ferment poorly absorbed lactulose to organic acids. The lower pH favors addition of a proton to NH₃, forming NH₄⁺. The charged form remains in the lumen and is excreted.",
+          "page": null,
+          "note": "Lactulose prescribing information, Clinical Pharmacology, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e75c335b-f19e-42e2-a24f-d891a52d3d34."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Lactulose is a sugar that bacteria can ferment. Acidification traps nitrogen chemically as ammonium without requiring it to bind to a resin.",
+          "page": null,
+          "note": "Lactulose prescribing information, Clinical Pharmacology, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e75c335b-f19e-42e2-a24f-d891a52d3d34."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Rifaximin, another treatment for hepatic encephalopathy, inhibits bacterial RNA polymerase.",
+          "page": 399,
+          "note": "Rifaximin prescribing information, Microbiology, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c5e8e2fd-7087-4b78-9181-cc259c0be2f1."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Lactulose instead changes the pH of the colonic contents.",
+          "page": null,
+          "note": "Lactulose prescribing information, Clinical Pharmacology, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e75c335b-f19e-42e2-a24f-d891a52d3d34."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Urea formation normally disposes of ammonia through the hepatic urea cycle.",
+          "page": 80
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The change induced by lactulose occurs in the bowel lumen, where ammonium is retained.",
+          "page": null,
+          "note": "Lactulose prescribing information, Clinical Pharmacology, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e75c335b-f19e-42e2-a24f-d891a52d3d34."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Lactulose promotes protonation of ammonia. This leaves nitrogen in ammonium rather than oxidizing it to nitrate.",
+          "page": null,
+          "note": "Lactulose prescribing information, Clinical Pharmacology, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e75c335b-f19e-42e2-a24f-d891a52d3d34."
+        }
+      ]
+    },
+    {
+      "id": "q789",
+      "questionHash": "96c84f66b48594da5765d88be3ec424817f3dabe4f28b36810fff64d02e490c1",
+      "parts": {
+        "wrong": {
+          "A": "Autoimmune gastritis can destroy parietal cells in the gastric body, but it produces atrophy of the glands, often with intestinal metaplasia. It does not account for the extensive pit hyperplasia described here.",
+          "B": "Gastric adenocarcinoma can cause weight loss and a thick gastric wall. The deep biopsy describes expansion of the mucus-secreting surface compartment without malignant epithelial infiltration.",
+          "C": "Gastric MALT lymphoma is a lymphoid neoplasm and can involve a stomach with chronic Helicobacter pylori infection. The expanded population on this biopsy consists of mucus-secreting epithelial cells.",
+          "E": "Portal hypertensive gastropathy typically produces a mosaic appearance of the gastric mucosa, sometimes with red spots. This patient instead has giant folds formed by proliferating gastric pits.",
+          "F": "A gastrinoma stimulates gastric acid hypersecretion and can lead to recurrent ulcers. The loss of parietal cells in this biopsy predicts reduced acid production."
+        },
+        "point": "Ménétrier disease combines giant gastric folds with overgrowth of mucus-secreting cells and loss of plasma protein into the stomach. The resulting hypoalbuminemia can cause edema.",
+        "right": "The long, tortuous pits are foveolar hyperplasia. Loss of acid-secreting parietal cells alongside that overgrowth is characteristic. Together with the low serum albumin and enlarged folds, this accounts for both the gastric and peripheral findings."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ménétrier disease combines giant gastric folds with overgrowth of mucus-secreting cells and loss of plasma protein into the stomach. The resulting hypoalbuminemia can cause edema.",
+          "page": 386
+        },
+        {
+          "part": "right",
+          "statement": "The long, tortuous pits are foveolar hyperplasia. Loss of acid-secreting parietal cells alongside that overgrowth is characteristic.",
+          "page": 386,
+          "note": "Vanderbilt clinicopathologic study by Rich et al., https://pubmed.ncbi.nlm.nih.gov/20926644/, found foveolar hyperplasia and marked parietal cell loss in all confirmed cases."
+        },
+        {
+          "part": "right",
+          "statement": "Together with the low serum albumin and enlarged folds, this accounts for both the gastric and peripheral findings.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Autoimmune gastritis can destroy parietal cells in the gastric body, but it produces atrophy of the glands, often with intestinal metaplasia.",
+          "page": 386
+        },
+        {
+          "part": "wrong.A",
+          "statement": "It does not account for the extensive pit hyperplasia described here.",
+          "page": 386,
+          "note": "Vanderbilt clinicopathologic study by Rich et al., https://pubmed.ncbi.nlm.nih.gov/20926644/, found foveolar hyperplasia and marked parietal cell loss in all confirmed cases."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Gastric adenocarcinoma can cause weight loss and a thick gastric wall.",
+          "page": 386,
+          "note": "Vanderbilt clinicopathologic study by Rich et al., https://pubmed.ncbi.nlm.nih.gov/20926644/, found foveolar hyperplasia and marked parietal cell loss in all confirmed cases."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The deep biopsy describes expansion of the mucus-secreting surface compartment without malignant epithelial infiltration.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Gastric MALT lymphoma is a lymphoid neoplasm and can involve a stomach with chronic Helicobacter pylori infection.",
+          "page": 386
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The expanded population on this biopsy consists of mucus-secreting epithelial cells.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Portal hypertensive gastropathy typically produces a mosaic appearance of the gastric mucosa, sometimes with red spots.",
+          "page": null,
+          "note": "AASLD practice guideline, section on portal hypertensive gastropathy, https://www.aasld.org/sites/default/files/2022-04/TIPS%20Update%20Nov%202009.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This patient instead has giant folds formed by proliferating gastric pits.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "A gastrinoma stimulates gastric acid hypersecretion and can lead to recurrent ulcers.",
+          "page": 357
+        },
+        {
+          "part": "wrong.F",
+          "statement": "The loss of parietal cells in this biopsy predicts reduced acid production.",
+          "page": 386
+        }
+      ]
+    },
+    {
+      "id": "q790",
+      "questionHash": "b2b92193d1ba56022849c0274506b739d3b90df3b78f69c03e0c9b7aecc66d2e",
+      "parts": {
+        "wrong": {
+          "B": "The reduction in LH is expected. It removes the stimulus for Leydig cell testosterone production, so the testosterone concentration within the testes also falls.",
+          "C": "A low intratesticular testosterone concentration can impair spermatogenesis, but testosterone supplied by the injections suppresses rather than increases pituitary LH.",
+          "D": "Increased LH would stimulate Leydig cells to produce testosterone. Negative feedback from the injections instead lowers LH and local androgen production despite the measured serum testosterone concentration."
+        },
+        "point": "Spermatogenesis depends on high testosterone concentrations inside the testes. Exogenous testosterone can maintain its concentration in serum while suppressing local production.",
+        "right": "Negative feedback from injected testosterone suppresses gonadotropin-releasing hormone and luteinizing hormone (LH). Leydig cells lose their LH stimulus, so intratesticular testosterone falls and sperm production can cease."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Spermatogenesis depends on high testosterone concentrations inside the testes. Exogenous testosterone can maintain its concentration in serum while suppressing local production.",
+          "page": 653,
+          "note": "First Aid 2026 p. 676."
+        },
+        {
+          "part": "right",
+          "statement": "Negative feedback from injected testosterone suppresses gonadotropin-releasing hormone and luteinizing hormone (LH).",
+          "page": 676
+        },
+        {
+          "part": "right",
+          "statement": "Leydig cells lose their LH stimulus, so intratesticular testosterone falls and sperm production can cease.",
+          "page": 646,
+          "note": "First Aid 2026 p. 676."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The reduction in LH is expected. It removes the stimulus for Leydig cell testosterone production, so the testosterone concentration within the testes also falls.",
+          "page": 646,
+          "note": "First Aid 2026 p. 676."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A low intratesticular testosterone concentration can impair spermatogenesis, but testosterone supplied by the injections suppresses rather than increases pituitary LH.",
+          "page": 676
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Increased LH would stimulate Leydig cells to produce testosterone. Negative feedback from the injections instead lowers LH and local androgen production despite the measured serum testosterone concentration.",
+          "page": 646,
+          "note": "First Aid 2026 p. 676."
+        }
+      ]
+    },
+    {
+      "id": "q791",
+      "questionHash": "b9d379f53cd908d3c4825daaad128cbb301656ee8cd5ac78c16bd8240281bdc2",
+      "parts": {
+        "wrong": {
+          "A": "Platelets adhere at exposed collagen and aggregate to form a plug. The immediate link between uterine firmness and reduced bleeding points to external compression of the vessels.",
+          "B": "Activated factor XIII stabilizes the fibrin mesh in a clot. Clot formation complements mechanical hemostasis at the placental bed but does not explain the change with massage.",
+          "C": "Postpartum remodeling of uterine vessels includes thickening of the arterial intima over a period of days. It could not account for the drop in bleeding during the examination."
+        },
+        "point": "After placental separation, contracting uterine muscle compresses maternal vessels at the implantation site and rapidly reduces blood flow.",
+        "right": "Brisk bleeding from a soft uterus after delivery indicates uterine atony. Massage can restore uterine tone. As the myometrial fibers shorten, they squeeze the vessels passing between them. That mechanical effect explains why bleeding diminishes as the fundus firms."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "After placental separation, contracting uterine muscle compresses maternal vessels at the implantation site and rapidly reduces blood flow.",
+          "page": null,
+          "note": "FIGO postpartum hemorrhage guideline, section on the physiology of placental separation, https://doi.org/10.1016/j.ijgo.2012.03.001."
+        },
+        {
+          "part": "right",
+          "statement": "Brisk bleeding from a soft uterus after delivery indicates uterine atony. Massage can restore uterine tone.",
+          "page": 658
+        },
+        {
+          "part": "right",
+          "statement": "As the myometrial fibers shorten, they squeeze the vessels passing between them. That mechanical effect explains why bleeding diminishes as the fundus firms.",
+          "page": null,
+          "note": "FIGO postpartum hemorrhage guideline, section on the physiology of placental separation, https://doi.org/10.1016/j.ijgo.2012.03.001."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Platelets adhere at exposed collagen and aggregate to form a plug.",
+          "page": 417
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The immediate link between uterine firmness and reduced bleeding points to external compression of the vessels.",
+          "page": null,
+          "note": "FIGO postpartum hemorrhage guideline, section on the physiology of placental separation, https://doi.org/10.1016/j.ijgo.2012.03.001."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Activated factor XIII stabilizes the fibrin mesh in a clot.",
+          "page": 418
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Clot formation complements mechanical hemostasis at the placental bed but does not explain the change with massage.",
+          "page": null,
+          "note": "FIGO postpartum hemorrhage guideline, section on the physiology of placental separation, https://doi.org/10.1016/j.ijgo.2012.03.001."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Postpartum remodeling of uterine vessels includes thickening of the arterial intima over a period of days.",
+          "page": null,
+          "note": "Histological study of postpartum uterine vessels, https://pubmed.ncbi.nlm.nih.gov/19005262/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "It could not account for the drop in bleeding during the examination.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        }
+      ]
+    },
+    {
+      "id": "q792",
+      "questionHash": "4de7e0d87ecb7b5519cf1aaf6b13806163d9d99af9001de5bd84359e28895190",
+      "parts": {
+        "wrong": {
+          "A": "Tetrads form as duplicated homologous chromosomes pair in prophase I. The secondary oocyte has already completed this division.",
+          "B": "DNA replicates before meiosis I. The two meiotic divisions then follow without an intervening round of DNA replication.",
+          "C": "Crossing over occurs between nonsister chromatids of paired homologues in prophase I, before the first polar body has formed.",
+          "D": "Homologous chromosomes separate during meiosis I. Formation of the first polar body marks completion of that division."
+        },
+        "point": "The ovulated secondary oocyte arrests in metaphase II. Fertilization allows it to complete the division and form a second polar body.",
+        "right": "The first meiotic division leaves each chromosome in the oocyte with two sister chromatids. In the second division, one chromatid goes to the ovum and the other to the second polar body."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The ovulated secondary oocyte arrests in metaphase II. Fertilization allows it to complete the division and form a second polar body.",
+          "page": 649
+        },
+        {
+          "part": "right",
+          "statement": "The first meiotic division leaves each chromosome in the oocyte with two sister chromatids. In the second division, one chromatid goes to the ovum and the other to the second polar body.",
+          "page": 649,
+          "note": "Rice University OpenStax Biology 2e, section 11.1 on the process of meiosis, https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Tetrads form as duplicated homologous chromosomes pair in prophase I. The secondary oocyte has already completed this division.",
+          "page": 649,
+          "note": "Rice University OpenStax Biology 2e, section 11.1 on the process of meiosis, https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "DNA replicates before meiosis I. The two meiotic divisions then follow without an intervening round of DNA replication.",
+          "page": 649,
+          "note": "Rice University OpenStax Biology 2e, section 11.1 on the process of meiosis, https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Crossing over occurs between nonsister chromatids of paired homologues in prophase I, before the first polar body has formed.",
+          "page": 649,
+          "note": "Rice University OpenStax Biology 2e, section 11.1 on the process of meiosis, https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Homologous chromosomes separate during meiosis I. Formation of the first polar body marks completion of that division.",
+          "page": 649,
+          "note": "Rice University OpenStax Biology 2e, section 11.1 on the process of meiosis, https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis."
+        }
+      ]
+    },
+    {
+      "id": "q793",
+      "questionHash": "8d98715ebdcca42a4fda1117cd9455ca69773c4d237cc84b3928938c5db98289",
+      "parts": {
+        "wrong": {
+          "A": "Acute placental abruption usually causes painful vaginal bleeding. The uterus here remains relaxed and nontender while the cervix dilates.",
+          "C": "Placenta previa typically causes painless bleeding when the placenta overlies the cervical os. There is no bleeding in this case, and previa does not explain isolated midtrimester dilation.",
+          "D": "Preterm labor involves uterine contractions that produce cervical change. The uterus remains relaxed during observation.",
+          "E": "Prelabor rupture of membranes requires a break in the amniotic membranes before labor. The visible sac remains intact and no amniotic fluid is pooling."
+        },
+        "point": "Cervical insufficiency can cause painless dilation during the second trimester with membranes extending through the cervical opening.",
+        "right": "Substantial midtrimester dilation in the absence of sustained uterine contractions supports cervical insufficiency. Prior excision of cervical tissue by cone biopsy increases concern for this complication."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cervical insufficiency can cause painless dilation during the second trimester with membranes extending through the cervical opening.",
+          "page": null,
+          "note": "The ACOG Cervical Cerclage FAQ describes painless midtrimester dilation (https://www.acog.org/womens-health/faqs/cervical-cerclage). ACOG and SMFM specifically describe visible membranes at or beyond the external cervical os without uterine contractions before 24 weeks: https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2017/10/periviable-birth."
+        },
+        {
+          "part": "right",
+          "statement": "Substantial midtrimester dilation in the absence of sustained uterine contractions supports cervical insufficiency.",
+          "page": null,
+          "note": "The ACOG Cervical Cerclage FAQ describes painless midtrimester dilation (https://www.acog.org/womens-health/faqs/cervical-cerclage). ACOG and SMFM specifically describe visible membranes at or beyond the external cervical os without uterine contractions before 24 weeks: https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2017/10/periviable-birth."
+        },
+        {
+          "part": "right",
+          "statement": "Prior excision of cervical tissue by cone biopsy increases concern for this complication.",
+          "page": null,
+          "note": "RCOG, Cervical Stitch, section on risk after cervical treatment, https://www.rcog.org.uk/media/4k2ok2aw/pi-cervical-stitch.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute placental abruption usually causes painful vaginal bleeding.",
+          "page": 657
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The uterus here remains relaxed and nontender while the cervix dilates.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Placenta previa typically causes painless bleeding when the placenta overlies the cervical os.",
+          "page": 657
+        },
+        {
+          "part": "wrong.C",
+          "statement": "There is no bleeding in this case, and previa does not explain isolated midtrimester dilation.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Preterm labor involves uterine contractions that produce cervical change.",
+          "page": null,
+          "note": "ACOG, Preterm Labor and Birth, https://www.acog.org/womens-health/faqs/preterm-labor-and-birth."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The uterus remains relaxed during observation.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Prelabor rupture of membranes requires a break in the amniotic membranes before labor.",
+          "page": null,
+          "note": "ACOG Practice Bulletin 217, Prelabor Rupture of Membranes, https://doi.org/10.1097/AOG.0000000000003700."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The visible sac remains intact and no amniotic fluid is pooling.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        }
+      ]
+    },
+    {
+      "id": "q794",
+      "questionHash": "c806b628d399570fd4b0917773960987c1d3d1d869fd7fb967d4103bae06049a",
+      "parts": {
+        "wrong": {
+          "A": "Glucagon-like peptide 1 receptor agonists slow gastric emptying and enhance glucose-dependent insulin secretion. Neither action depends on whether the ingested sugar requires hydrolysis.",
+          "C": "Reducing hepatic glucose production is an important action of metformin. Suppression of endogenous glucose output does not explain the selective change after the disaccharide.",
+          "D": "Sodium-glucose cotransporter 2 inhibitors reduce renal glucose reabsorption and increase urinary glucose excretion. Once glucose reaches the circulation, this renal effect is independent of the sugar used in the drink.",
+          "E": "An insulin secretagogue increases pancreatic insulin release. It would not specifically spare the response to the free glucose load, where the two curves nearly overlap."
+        },
+        "point": "Intestinal α-glucosidase inhibitors delay digestion of dietary carbohydrates. Glucose taken as a monosaccharide does not require this hydrolysis.",
+        "right": "The drug blunts and delays the rise after sucrose, while the glucose traces nearly coincide. Sucrose must be split into glucose and fructose at the brush border before absorption. Inhibiting this step, as acarbose does, explains the different responses."
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Intestinal α-glucosidase inhibitors delay digestion of dietary carbohydrates. Glucose taken as a monosaccharide does not require this hydrolysis.",
+          "page": 359,
+          "note": "Acarbose prescribing information, Mechanism of Action and Hypoglycemia, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1b627e1-d78d-47dd-93f5-2bf4998466ba."
+        },
+        {
+          "part": "right",
+          "statement": "The drug blunts and delays the rise after sucrose, while the glucose traces nearly coincide.",
+          "page": null,
+          "note": "Read directly from the original exhibit. Its letters and numerical curves are specific to this question."
+        },
+        {
+          "part": "right",
+          "statement": "Sucrose must be split into glucose and fructose at the brush border before absorption. Inhibiting this step, as acarbose does, explains the different responses.",
+          "page": 359,
+          "note": "First Aid 2026 p. 78. Acarbose prescribing information, Mechanism of Action and Hypoglycemia, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d1b627e1-d78d-47dd-93f5-2bf4998466ba."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Glucagon-like peptide 1 receptor agonists slow gastric emptying and enhance glucose-dependent insulin secretion.",
+          "page": 359
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Neither action depends on whether the ingested sugar requires hydrolysis.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Reducing hepatic glucose production is an important action of metformin.",
+          "page": 359
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Suppression of endogenous glucose output does not explain the selective change after the disaccharide.",
+          "page": null,
+          "note": "Read directly from the original exhibit. Its letters and numerical curves are specific to this question."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Sodium-glucose cotransporter 2 inhibitors reduce renal glucose reabsorption and increase urinary glucose excretion.",
+          "page": 359
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Once glucose reaches the circulation, this renal effect is independent of the sugar used in the drink.",
+          "page": null,
+          "note": "Interpretation of the particular findings in this original case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An insulin secretagogue increases pancreatic insulin release.",
+          "page": 359
+        },
+        {
+          "part": "wrong.E",
+          "statement": "It would not specifically spare the response to the free glucose load, where the two curves nearly overlap.",
+          "page": null,
+          "note": "Read directly from the original exhibit. Its letters and numerical curves are specific to this question."
+        }
+      ]
+    },
+    {
+      "id": "q795",
+      "questionHash": "fbb5427f8125e6f847dbfb860c9edec88325b68819dc342e18905aeacce15277",
+      "parts": {
+        "point": "Follicular estradiol synthesis depends on androgen production by theca interna cells and aromatization by granulosa cells.",
+        "right": "Luteinizing hormone stimulates theca interna cells to make androgens. Adding androstenedione replaces the missing thecal contribution and gives the granulosa cells substrate for estrogen production.",
+        "wrong": {
+          "A": "Follicle-stimulating hormone stimulates granulosa-cell aromatase, which uses an androgen substrate supplied from outside the granulosa cell.",
+          "B": "The gonadotropin driving follicular androgen production is correctly identified, but its relevant target is the theca interna.",
+          "C": "The androgen-producing layer is the theca interna. Follicle-stimulating hormone acts on granulosa cells in this pathway.",
+          "D": "Luteinizing hormone stimulates androgen synthesis in the inner thecal layer. The theca externa is outside that steroid-producing layer.",
+          "E": "Theca interna is the correct source of substrate, but its steroid production is primarily under luteinizing hormone control."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Follicular estradiol synthesis depends on androgen production by theca interna cells and aromatization by granulosa cells.",
+          "page": 648,
+          "note": "First Aid 2026 p. 662 identifies steroid-producing theca interna cells and the two-cell diagram on First Aid 2026 p. 648 shows hormone and substrate relationships."
+        },
+        {
+          "part": "right",
+          "statement": "Luteinizing hormone stimulates theca interna cells to make androgens.",
+          "page": 648,
+          "note": "First Aid 2026 p. 662 identifies steroid-producing theca interna cells and the two-cell diagram on First Aid 2026 p. 648 shows hormone and substrate relationships."
+        },
+        {
+          "part": "right",
+          "statement": "Adding androstenedione replaces the missing thecal contribution and gives the granulosa cells substrate for estrogen production.",
+          "page": null,
+          "note": "Experiments in human ovarian follicles distinguish thecal androgen production from granulosa estrogen synthesis. https://pubmed.ncbi.nlm.nih.gov/6255006/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Follicle-stimulating hormone stimulates granulosa-cell aromatase, which uses an androgen substrate supplied from outside the granulosa cell.",
+          "page": 648
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The gonadotropin driving follicular androgen production is correctly identified, but its relevant target is the theca interna.",
+          "page": 648,
+          "note": "First Aid 2026 p. 662 identifies steroid-producing theca interna cells and the two-cell diagram on First Aid 2026 p. 648 shows hormone and substrate relationships."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The androgen-producing layer is the theca interna. Follicle-stimulating hormone acts on granulosa cells in this pathway.",
+          "page": 648,
+          "note": "First Aid 2026 p. 662 identifies steroid-producing theca interna cells and the two-cell diagram on First Aid 2026 p. 648 shows hormone and substrate relationships."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Luteinizing hormone stimulates androgen synthesis in the inner thecal layer. The theca externa is outside that steroid-producing layer.",
+          "page": 648,
+          "note": "First Aid 2026 p. 662 identifies steroid-producing theca interna cells and the two-cell diagram on First Aid 2026 p. 648 shows hormone and substrate relationships."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Theca interna is the correct source of substrate, but its steroid production is primarily under luteinizing hormone control.",
+          "page": 648,
+          "note": "First Aid 2026 p. 662 identifies steroid-producing theca interna cells and the two-cell diagram on First Aid 2026 p. 648 shows hormone and substrate relationships."
+        }
+      ]
+    },
+    {
+      "id": "q796",
+      "questionHash": "efa899d22445d26a9cd93d5a1b457d6c872a61f571724eb893564fc9baeeba19",
+      "parts": {
+        "point": "Fructose 2,6-bisphosphate promotes hepatic glycolysis and inhibits the opposing gluconeogenic pathway.",
+        "right": "After carbohydrate feeding, the hepatic bifunctional enzyme favors synthesis of fructose 2,6-bisphosphate. The rise in this regulator inhibits fructose-1,6-bisphosphatase, reducing conversion of fructose 1,6-bisphosphate to fructose 6-phosphate.",
+        "wrong": {
+          "A": "Lowering the concentration of the inhibitor would relieve inhibition of the phosphatase, so these proposed changes do not describe its regulatory action.",
+          "B": "Low fructose 2,6-bisphosphate and greater fructose-1,6-bisphosphatase activity favor glucose synthesis during fasting.",
+          "D": "The regulator does rise after feeding, but the phosphatase is inhibited when fructose 2,6-bisphosphate increases."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fructose 2,6-bisphosphate promotes hepatic glycolysis and inhibits the opposing gluconeogenic pathway.",
+          "page": 74
+        },
+        {
+          "part": "right",
+          "statement": "After carbohydrate feeding, the hepatic bifunctional enzyme favors synthesis of fructose 2,6-bisphosphate.",
+          "page": 74
+        },
+        {
+          "part": "right",
+          "statement": "The rise in this regulator inhibits fructose-1,6-bisphosphatase, reducing conversion of fructose 1,6-bisphosphate to fructose 6-phosphate.",
+          "page": 76
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Lowering the concentration of the inhibitor would relieve inhibition of the phosphatase, so these proposed changes do not describe its regulatory action.",
+          "page": 76
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Low fructose 2,6-bisphosphate and greater fructose-1,6-bisphosphatase activity favor glucose synthesis during fasting.",
+          "page": 74
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The regulator does rise after feeding, but the phosphatase is inhibited when fructose 2,6-bisphosphate increases.",
+          "page": 76
+        }
+      ]
+    },
+    {
+      "id": "q797",
+      "questionHash": "43161e9b285cfa1eb4ea8682b41b16252b5ae6f1188257604c5efff6cdc0ba37",
+      "parts": {
+        "point": "Absolute bioavailability compares systemic exposure per unit dose after oral administration with exposure per unit dose after intravenous administration.",
+        "right": "The oral exposure per milligram is 54/150, and the intravenous reference is 30/50. Their ratio is 0.60, or 60%.",
+        "wrong": {
+          "A": "Twenty percent would correspond to an oral area of 18 mg·h/L at these doses, only one third of the observed area.",
+          "B": "Forty percent of the dose fails to reach systemic circulation unchanged. The question asks for the complementary fraction that does reach it.",
+          "D": "Ninety percent would predict an oral area of 81 mg·h/L, given an exposure of 30 mg·h/L for each 50 mg delivered systemically.",
+          "E": "Dividing the two observed areas directly gives 180%, but the oral dose was three times larger and must be accounted for."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Absolute bioavailability compares systemic exposure per unit dose after oral administration with exposure per unit dose after intravenous administration.",
+          "page": 229
+        },
+        {
+          "part": "right",
+          "statement": "The oral exposure per milligram is 54/150, and the intravenous reference is 30/50. Their ratio is 0.60, or 60%.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Twenty percent would correspond to an oral area of 18 mg·h/L at these doses, only one third of the observed area.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Forty percent of the dose fails to reach systemic circulation unchanged. The question asks for the complementary fraction that does reach it.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ninety percent would predict an oral area of 81 mg·h/L, given an exposure of 30 mg·h/L for each 50 mg delivered systemically.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Dividing the two observed areas directly gives 180%, but the oral dose was three times larger and must be accounted for.",
+          "page": 229,
+          "note": "The FDA illustrates dose normalization for absolute bioavailability against an intravenous reference. https://www.accessdata.fda.gov/drugsatfda_docs/nda/2009/022117s000_ClinPharmR_P2.pdf"
+        }
+      ]
+    },
+    {
+      "id": "q798",
+      "questionHash": "754aa321639811c0728bd971618d62fcff6db93f7c295e313e4664aa64507edf",
+      "parts": {
+        "point": "With incomplete penetrance, an unaffected relative may carry a dominant variant. A normal examination updates the probability of carrying it.",
+        "right": "II-1 initially has a one-half chance of inheriting the variant. Of 100 comparable daughters, about 10 carriers and 50 noncarriers would still have normal findings at 50. Thus her carrier probability is 10/60, and the chance that she transmitted the variant is one half of that, about 8%.",
+        "wrong": {
+          "A": "Five percent is the joint probability that II-1 inherited the variant, had a normal assessment, and passed it on, before conditioning on the known normal assessment.",
+          "C": "Ten percent is the joint chance that II-1 inherited the variant and had a normal assessment. It does not account for all the normal assessments or the child’s inheritance.",
+          "D": "About 17% is the updated probability that II-1 carries the variant. A carrier transmits it in only half of conceptions.",
+          "E": "Twenty-five percent is the child’s prior probability through two successive transmissions. It ignores the mother’s normal findings at age 50.",
+          "F": "Fifty percent would apply to the child of a confirmed heterozygote. II-1 has not been shown to carry this variant."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "With incomplete penetrance, an unaffected relative may carry a dominant variant. A normal examination updates the probability of carrying it.",
+          "page": 54,
+          "note": "Bayesian genetic risk assessment uses phenotype information to update a pedigree-based prior. https://pmc.ncbi.nlm.nih.gov/articles/PMC1867463/"
+        },
+        {
+          "part": "right",
+          "statement": "II-1 initially has a one-half chance of inheriting the variant. Of 100 comparable daughters, about 10 carriers and 50 noncarriers would still have normal findings at 50. Thus her carrier probability is 10/60, and the chance that she transmitted the variant is one half of that, about 8%.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Five percent is the joint probability that II-1 inherited the variant, had a normal assessment, and passed it on, before conditioning on the known normal assessment.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Ten percent is the joint chance that II-1 inherited the variant and had a normal assessment. It does not account for all the normal assessments or the child’s inheritance.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "About 17% is the updated probability that II-1 carries the variant. A carrier transmits it in only half of conceptions.",
+          "page": 57,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Twenty-five percent is the child’s prior probability through two successive transmissions. It ignores the mother’s normal findings at age 50.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Fifty percent would apply to the child of a confirmed heterozygote. II-1 has not been shown to carry this variant.",
+          "page": 57,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        }
+      ]
+    },
+    {
+      "id": "q799",
+      "questionHash": "ad1978959530658386f97de3ed6e514f12ebec5208955f63388ece34b20c7ce0",
+      "parts": {
+        "point": "Drug-induced hypersensitivity syndrome, also called DRESS, can produce a delayed febrile eruption, eosinophilia, and inflammation of internal organs.",
+        "right": "The five-week interval after starting allopurinol, facial swelling, eosinophilia and injury to both liver and kidney fit this systemic drug reaction.",
+        "wrong": {
+          "A": "Acute generalized exanthematous pustulosis usually produces many small, nonfollicular pustules. This patient has a maculopapular eruption without pustules.",
+          "C": "IgE-mediated anaphylaxis is an immediate hypersensitivity reaction that can produce hypotension, urticaria, or airway symptoms after exposure. It does not fit the delayed febrile illness here.",
+          "D": "Serum sickness commonly produces fever, urticaria and joint pain as immune complexes form. Marked eosinophilia with this eruption and hepatitis favors DRESS.",
+          "E": "Stevens-Johnson syndrome typically produces epidermal injury with mucosal erosions and skin detachment. Those features are absent here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Drug-induced hypersensitivity syndrome, also called DRESS, can produce a delayed febrile eruption, eosinophilia, and inflammation of internal organs.",
+          "page": null,
+          "note": "The original RegiSCAR prospective study describes the morphology, latency and systemic features of DRESS. https://pubmed.ncbi.nlm.nih.gov/23855313/"
+        },
+        {
+          "part": "right",
+          "statement": "The five-week interval after starting allopurinol, facial swelling, eosinophilia and injury to both liver and kidney fit this systemic drug reaction.",
+          "page": null,
+          "note": "The official allopurinol label identifies DRESS as a serious hypersensitivity reaction. https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=47b8c920-4648-604e-e063-6294a90a1f54 The original RegiSCAR prospective study describes the morphology, latency and systemic features of DRESS. https://pubmed.ncbi.nlm.nih.gov/23855313/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute generalized exanthematous pustulosis usually produces many small, nonfollicular pustules. This patient has a maculopapular eruption without pustules.",
+          "page": null,
+          "note": "EuroSCAR study of this eruption. https://pubmed.ncbi.nlm.nih.gov/17854366/"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "IgE-mediated anaphylaxis is an immediate hypersensitivity reaction that can produce hypotension, urticaria, or airway symptoms after exposure.",
+          "page": 110
+        },
+        {
+          "part": "wrong.C",
+          "statement": "It does not fit the delayed febrile illness here.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Serum sickness commonly produces fever, urticaria and joint pain as immune complexes form.",
+          "page": 111
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Marked eosinophilia with this eruption and hepatitis favors DRESS.",
+          "page": null,
+          "note": "The original RegiSCAR prospective study describes the morphology, latency and systemic features of DRESS. https://pubmed.ncbi.nlm.nih.gov/23855313/"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Stevens-Johnson syndrome typically produces epidermal injury with mucosal erosions and skin detachment.",
+          "page": 490
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Those features are absent here.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        }
+      ]
+    },
+    {
+      "id": "q800",
+      "questionHash": "edb8e60a8f5fd1bf749ea215c7f4716fb68b5ac898e581221d2192d2b573bcb2",
+      "parts": {
+        "point": "A one-time screen preferentially detects diseases with a long detectable phase before symptoms, a sampling effect called length bias.",
+        "right": "At the screening line, three group R intervals and one group S interval are in progress. The longer intervals in R create more opportunities for a tumor to be found at the visit.",
+        "wrong": {
+          "A": "Moving the date of diagnosis earlier can prolong measured survival from diagnosis, even if the date of death does not change. This does not explain which intervals intersect the visit.",
+          "C": "All eight intervals end in symptoms in the model. The figure provides no tumors that would remain asymptomatic indefinitely.",
+          "D": "A shorter detectable interval is more likely to fall entirely between screening opportunities.",
+          "E": "The first detectability times in the two groups are matched in the exhibit. The durations differ."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A one-time screen preferentially detects diseases with a long detectable phase before symptoms, a sampling effect called length bias.",
+          "page": 263
+        },
+        {
+          "part": "right",
+          "statement": "At the screening line, three group R intervals and one group S interval are in progress. The longer intervals in R create more opportunities for a tumor to be found at the visit.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Moving the date of diagnosis earlier can prolong measured survival from diagnosis, even if the date of death does not change.",
+          "page": 263
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This does not explain which intervals intersect the visit.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "All eight intervals end in symptoms in the model. The figure provides no tumors that would remain asymptomatic indefinitely.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A shorter detectable interval is more likely to fall entirely between screening opportunities.",
+          "page": 263
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The first detectability times in the two groups are matched in the exhibit. The durations differ.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        }
+      ]
+    },
+    {
+      "id": "q801",
+      "questionHash": "f9fde4574d2b83fb5c55a6cda63c6c2b7518a8f8d749d21c75bd5bb120203330",
+      "parts": {
+        "point": "In a cluster-randomized trial, observations from individuals who share a cluster can convey overlapping information about the outcome.",
+        "right": "Treating positively correlated patients as independent exaggerates the amount of information. The resulting standard error is too small, and the interval is too narrow.",
+        "wrong": {
+          "B": "The specified error concerns the uncertainty around the group difference. It does not by itself require the difference in observed proportions to move toward zero.",
+          "C": "Positive within-clinic correlation reduces the effective sample size relative to the patient count.",
+          "D": "Assigning clinics before delivering reminders is consistent with the trial design. It does not make a patient-level independence calculation conservative.",
+          "E": "Equal clinic sizes and balanced allocation do not remove the correlation of outcomes within a clinic."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In a cluster-randomized trial, observations from individuals who share a cluster can convey overlapping information about the outcome.",
+          "page": null,
+          "note": "The CONSORT extension explains why inference in cluster trials depends on the unit of randomization and intracluster correlation. https://www.bmj.com/content/328/7441/702"
+        },
+        {
+          "part": "right",
+          "statement": "Treating positively correlated patients as independent exaggerates the amount of information. The resulting standard error is too small, and the interval is too narrow.",
+          "page": null,
+          "note": "The CONSORT extension explains why inference in cluster trials depends on the unit of randomization and intracluster correlation. https://www.bmj.com/content/328/7441/702"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The specified error concerns the uncertainty around the group difference. It does not by itself require the difference in observed proportions to move toward zero.",
+          "page": null,
+          "note": "The CONSORT extension explains why inference in cluster trials depends on the unit of randomization and intracluster correlation. https://www.bmj.com/content/328/7441/702"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Positive within-clinic correlation reduces the effective sample size relative to the patient count.",
+          "page": null,
+          "note": "The CONSORT extension explains why inference in cluster trials depends on the unit of randomization and intracluster correlation. https://www.bmj.com/content/328/7441/702"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Assigning clinics before delivering reminders is consistent with the trial design. It does not make a patient-level independence calculation conservative.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Equal clinic sizes and balanced allocation do not remove the correlation of outcomes within a clinic.",
+          "page": null,
+          "note": "The CONSORT extension explains why inference in cluster trials depends on the unit of randomization and intracluster correlation. https://www.bmj.com/content/328/7441/702"
+        }
+      ]
+    },
+    {
+      "id": "q802",
+      "questionHash": "a98ec5b633fb1e3c31cad245fb671104c65fb5a50c8e4a52ad15dbec59ac7b30",
+      "parts": {
+        "point": "A prospective participant should understand how treatment is assigned before consenting to a randomized trial.",
+        "right": "The patient believes her physician will choose her study arm. Explaining chance assignment and the option of usual care gives her information needed to decide whether participation fits her goals.",
+        "wrong": {
+          "A": "Comparative benefit is uncertain. The trial cannot promise equal outcomes to this individual.",
+          "B": "Monitoring is appropriate, but suggesting that her physician controls access to the additional drug reinforces her misunderstanding.",
+          "D": "An explanation that could affect the decision belongs before the patient signs the consent form.",
+          "E": "Discussing side effects is useful, but asking for a treatment preference without clarifying chance assignment leaves the central misconception in place."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A prospective participant should understand how treatment is assigned before consenting to a randomized trial.",
+          "page": null,
+          "note": "NCI explains how random assignment works and what prospective participants can expect when choosing whether to join a treatment trial. https://www.cancer.gov/publications/patient-education/crs.pdf"
+        },
+        {
+          "part": "right",
+          "statement": "The patient believes her physician will choose her study arm. Explaining chance assignment and the option of usual care gives her information needed to decide whether participation fits her goals.",
+          "page": null,
+          "note": "NCI explains how random assignment works and what prospective participants can expect when choosing whether to join a treatment trial. https://www.cancer.gov/publications/patient-education/crs.pdf"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Comparative benefit is uncertain. The trial cannot promise equal outcomes to this individual.",
+          "page": null,
+          "note": "NCI explains how random assignment works and what prospective participants can expect when choosing whether to join a treatment trial. https://www.cancer.gov/publications/patient-education/crs.pdf"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Monitoring is appropriate, but suggesting that her physician controls access to the additional drug reinforces her misunderstanding.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An explanation that could affect the decision belongs before the patient signs the consent form.",
+          "page": 269,
+          "note": "NCI explains how random assignment works and what prospective participants can expect when choosing whether to join a treatment trial. https://www.cancer.gov/publications/patient-education/crs.pdf"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Discussing side effects is useful, but asking for a treatment preference without clarifying chance assignment leaves the central misconception in place.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        }
+      ]
+    },
+    {
+      "id": "q803",
+      "questionHash": "916b9d7c8b8c728795baffd6557c69cd9b470cdd24a259a347c8bf1e8ae7f50a",
+      "parts": {
+        "point": "An out-of-range newborn screen requires follow-up even when the infant appears well. Screening alone does not establish the diagnosis.",
+        "right": "The response answers the father’s question, acknowledges the possibility of a false positive and moves promptly to the recommended testing.",
+        "wrong": {
+          "A": "Repeating an initial screen at a later routine visit would delay the confirmatory evaluation requested in this case.",
+          "B": "A normal appearance or appetite does not exclude a condition that screening is intended to detect before symptoms develop.",
+          "C": "Calling the condition established before diagnostic testing overstates what the screening result can show.",
+          "E": "A specialist can help interpret the diagnostic tests, but the pediatrician can explain the current result and arrange the next step now."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An out-of-range newborn screen requires follow-up even when the infant appears well. Screening alone does not establish the diagnosis.",
+          "page": null,
+          "note": "HRSA describes the meaning of an out-of-range result and the need for timely follow-up testing. https://newbornscreening.hrsa.gov/newborn-screening-process/newborn-screening-results-and-follow HRSA explains presymptomatic detection. https://newbornscreening.hrsa.gov/about-newborn-screening"
+        },
+        {
+          "part": "right",
+          "statement": "The response answers the father’s question, acknowledges the possibility of a false positive and moves promptly to the recommended testing.",
+          "page": null,
+          "note": "HRSA describes the meaning of an out-of-range result and the need for timely follow-up testing. https://newbornscreening.hrsa.gov/newborn-screening-process/newborn-screening-results-and-follow"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Repeating an initial screen at a later routine visit would delay the confirmatory evaluation requested in this case.",
+          "page": null,
+          "note": "HRSA describes the meaning of an out-of-range result and the need for timely follow-up testing. https://newbornscreening.hrsa.gov/newborn-screening-process/newborn-screening-results-and-follow"
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A normal appearance or appetite does not exclude a condition that screening is intended to detect before symptoms develop.",
+          "page": null,
+          "note": "HRSA describes the meaning of an out-of-range result and the need for timely follow-up testing. https://newbornscreening.hrsa.gov/newborn-screening-process/newborn-screening-results-and-follow HRSA explains presymptomatic detection. https://newbornscreening.hrsa.gov/about-newborn-screening"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Calling the condition established before diagnostic testing overstates what the screening result can show.",
+          "page": null,
+          "note": "HRSA describes the meaning of an out-of-range result and the need for timely follow-up testing. https://newbornscreening.hrsa.gov/newborn-screening-process/newborn-screening-results-and-follow"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A specialist can help interpret the diagnostic tests, but the pediatrician can explain the current result and arrange the next step now.",
+          "page": null,
+          "note": "HRSA describes the meaning of an out-of-range result and the need for timely follow-up testing. https://newbornscreening.hrsa.gov/newborn-screening-process/newborn-screening-results-and-follow"
+        }
+      ]
+    },
+    {
+      "id": "q804",
+      "questionHash": "f860f714625453c2b184eb7a543c2d421b7c6b19d42e731a73f3e0043c96159e",
+      "parts": {
+        "point": "Closing the communication loop requires the receiver to repeat the message and the sender to confirm or correct it.",
+        "right": "Repeating the identifying details and the value allows the technologist to correct a misheard result or a patient mismatch while both people are on the line.",
+        "wrong": {
+          "A": "Notifying another team does not verify what the resident heard during the interruption.",
+          "B": "A later chart check leaves the current verbal message unverified and can delay correction.",
+          "D": "A new specimen would address the accuracy of the measurement, a different issue from the accuracy of the handoff.",
+          "E": "Documenting the call and assessing the patient are useful actions, but neither confirms that the resident heard the patient details and value correctly."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Closing the communication loop requires the receiver to repeat the message and the sender to confirm or correct it.",
+          "page": null,
+          "note": "AHRQ TeamSTEPPS describes the sender, receiver and confirmation steps in a check-back. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html"
+        },
+        {
+          "part": "right",
+          "statement": "Repeating the identifying details and the value allows the technologist to correct a misheard result or a patient mismatch while both people are on the line.",
+          "page": null,
+          "note": "AHRQ TeamSTEPPS describes the sender, receiver and confirmation steps in a check-back. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html Laboratory critical-result read-back study. https://pubmed.ncbi.nlm.nih.gov/19225027/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Notifying another team does not verify what the resident heard during the interruption.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A later chart check leaves the current verbal message unverified and can delay correction.",
+          "page": null,
+          "note": "AHRQ TeamSTEPPS describes the sender, receiver and confirmation steps in a check-back. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A new specimen would address the accuracy of the measurement, a different issue from the accuracy of the handoff.",
+          "page": null,
+          "note": "Interpretation of the measurements or circumstances specified in this original question."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Documenting the call and assessing the patient are useful actions, but neither confirms that the resident heard the patient details and value correctly.",
+          "page": null,
+          "note": "AHRQ TeamSTEPPS describes the sender, receiver and confirmation steps in a check-back. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html"
+        }
+      ]
+    }
+  ]
 }
