@@ -1049,6 +1049,38 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2135-sagittal-study.jpg",
+      "sha256": "6c9b5192ce70923d7979c9d8bf08a507e38c334b7d15ab09e7eabd94c04c97c8",
+      "bytes": 105296,
+      "width": 799,
+      "height": 937,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Stillwaterising",
+      "commonsTitle": "File:Lumbar MRI t2-tse-rst-sagittal 06.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Lumbar_MRI_t2-tse-rst-sagittal_06.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2148-biliary-mucosa.jpg",
+      "sha256": "7a54cc7b20871c66f6f1da876e603387789c134e1fcbfb3b736c528d5473dd09",
+      "bytes": 273026,
+      "width": 980,
+      "height": 922,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of chronic cholecystitis with gastric metaplasia.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_chronic_cholecystitis_with_gastric_metaplasia.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }

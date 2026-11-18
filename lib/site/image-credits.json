@@ -1,5 +1,5 @@
 {
-  "total": 64,
+  "total": 66,
   "cdc": {
     "count": 13,
     "library": "https://phil.cdc.gov/",
@@ -25,14 +25,15 @@
     ]
   },
   "cc0": {
-    "count": 35,
+    "count": 37,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",
       "Makysm",
       "Mikael Häggström, M.D.",
       "Mikael Häggström, MD",
-      "Narraburra"
+      "Narraburra",
+      "Stillwaterising"
     ]
   },
   "ccBy": [
