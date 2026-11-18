@@ -10910,5 +10910,325 @@
   "diagnosis": "Responding to suspected inappropriate chart access",
   "concept": "Address a possible confidentiality breach using an institutional access-log review without asserting wrongdoing or speculating about a staff member",
   "asks": "physician response"
+ },
+ {
+  "id": "q1365",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary renal solute load in infancy",
+  "concept": "Calculate obligatory urine volume for two feeds at the same concentrating limit",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1366",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Felty syndrome complicating rheumatoid arthritis",
+  "concept": "Distinguish severe neutropenia with splenomegaly in long-standing destructive seropositive arthritis from marrow failure and clonal disorders",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1367",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endosomal salvage of circulating IgG",
+  "concept": "Infer failed pH-dependent neonatal Fc-receptor recycling from normal internalization but lysosomal loss of an IgG variant",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1368",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Formation of D-dimer during clot breakdown",
+  "concept": "Identify the substrate whose proteolysis yields a D-dimer rather than generic fibrinogen degradation products",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1369",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ulceroglandular tularemia",
+  "concept": "Recognize a febrile inoculation ulcer with regional suppurative adenopathy after contact with a wild rabbit",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1370",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Traumatic ossicular chain discontinuity",
+  "concept": "Use paired tympanometry and conduction thresholds after the middle ear has cleared to infer loss of ossicular coupling",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1371",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Capgras delusion",
+  "concept": "Distinguish familiar-person duplication belief from failure of face recognition or perceptual misidentification",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1372",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Voltage dependence of synaptic NMDA current",
+  "concept": "Interpret paired glutamate and postsynaptic depolarization as relief of the voltage-dependent magnesium block",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1373",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary niacin equivalents from tryptophan",
+  "concept": "Combine directly ingested niacin with nutritional tryptophan equivalents when estimating available niacin",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1374",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thalamic central poststroke pain",
+  "concept": "Localize delayed contralateral hemibody pain and thermal hypersensitivity after a pure sensory infarct",
+  "asks": "localization"
+ },
+ {
+  "id": "q1375",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cutibacterium acnes infection of a shoulder prosthesis",
+  "concept": "Interpret repeated recovery of the same anaerobic skin commensal from deep shoulder tissues in a chronic painful arthroplasty",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1376",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Quadriceps tendon rupture",
+  "concept": "Distinguish the site of extensor disruption using patellar height, active extension, and the location of a palpable defect",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1377",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stener lesion of the thumb",
+  "concept": "Identify the interposed tendon expansion that separates a displaced ulnar collateral ligament from its phalangeal attachment",
+  "asks": "anatomy"
+ },
+ {
+  "id": "q1378",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mixed fuel use assessed by indirect calorimetry",
+  "concept": "Calculate the fraction of oxygen uptake used for carbohydrate oxidation during matched steady-state exercise",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1379",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Smooth-muscle contribution to the fibrous cap of an atheroma",
+  "concept": "Identify the arterial wall lineage that can migrate into a fibroatheroma and synthesize collagen in its luminal cap",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1380",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "External stroke work from a pressure–volume loop",
+  "concept": "Calculate net mechanical work over one cardiac cycle as the enclosed pressure–volume area",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1381",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Serum lipoprotein response to dietary trans fatty acids",
+  "concept": "Predict LDL and HDL changes when industrial trans fats replace cis oleic acid while intake and body weight remain constant",
+  "asks": "response pattern"
+ },
+ {
+  "id": "q1382",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tubular fluid-to-plasma marker ratio and fractional water recovery",
+  "concept": "Use conservation of freely filtered nontransported inulin to derive fractional water reabsorption up to a puncture site",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1383",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dependent airway closure at low end-expiratory volume",
+  "concept": "Infer loss of dependent ventilation when closing capacity exceeds supine functional residual capacity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1384",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Autoimmune pulmonary alveolar proteinosis",
+  "concept": "Identify impaired alveolar surfactant clearance from milky lavage, PAS-positive material and anti-GM-CSF antibodies",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1385",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxygen-content mixing estimate of pulmonary shunt",
+  "concept": "Derive right-to-left shunt fraction from oxygen contents of arterial, end-capillary and true mixed venous blood",
+  "asks": "physiologic calculation"
+ },
+ {
+  "id": "q1386",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intermittent obstruction at the ureteropelvic junction",
+  "concept": "Localize episodic diuresis-associated hydronephrosis without hydroureter to the renal pelvis outlet",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1387",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Yersinia-associated terminal ileitis and mesenteric adenitis",
+  "concept": "Identify a pork-associated enteric cause of a pseudoappendicitis syndrome with terminal ileitis and regional lymphadenopathy",
+  "asks": "causative organism"
+ },
+ {
+  "id": "q1388",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Submucosal colonic lipoma as an intussusception lead point",
+  "concept": "Read tissue architecture of a pedunculated colonic mass to infer its lineage and the mechanical cause of intermittent obstruction",
+  "asks": "paired histology and mechanism"
+ },
+ {
+  "id": "q1389",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Small-intestinal handling of dietary fructans",
+  "concept": "Localize the difference between free fructose uptake and delivery of fructan to the terminal ileum to limited cleavage of its fructosyl linkages",
+  "asks": "nutrient digestion"
+ },
+ {
+  "id": "q1390",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Palpable peritoneal implant at the posterior vaginal fornix",
+  "concept": "Use the location of a dependent peritoneal collection and a palpable nodule behind the cervix to identify the rectouterine pouch",
+  "asks": "pelvic anatomy"
+ },
+ {
+  "id": "q1391",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Two adult derivatives of the female gubernaculum",
+  "concept": "Connect the ovarian-to-uterine attachment with an embryologically related ligament traversing the inguinal canal",
+  "asks": "embryologic relationship"
+ },
+ {
+  "id": "q1392",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accelerated metabolic response to fasting during late pregnancy",
+  "concept": "Explain earlier ketone production during a short fast in pregnancy by mobilization of maternal fatty acids for hepatic oxidation",
+  "asks": "maternal nutritional adaptation"
+ },
+ {
+  "id": "q1393",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Higher total cortisol with oral estrogen and preserved free cortisol",
+  "concept": "Interpret an increase in measured serum total cortisol with unchanged salivary free cortisol after a change in estrogen route",
+  "asks": "binding protein change"
+ },
+ {
+  "id": "q1394",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retained placental tissue and delayed onset of copious lactation",
+  "concept": "Connect delayed postpartum secretory activation with persistent placental progesterone rather than a defect in milk ejection",
+  "asks": "hormonal transition"
+ },
+ {
+  "id": "q1395",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Heterophile interference in serum hCG testing",
+  "concept": "Infer interference with a serum immunoassay from a normal second platform, negative urine and loss of the signal after a blocking reagent",
+  "asks": "laboratory mechanism"
+ },
+ {
+  "id": "q1396",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Folate-dependent catabolism of histidine",
+  "concept": "Identify the one-carbon acceptor in histidine degradation from FIGLU accumulation in a patient with poor folate intake and intact B12 markers",
+  "asks": "nutrient cofactor"
+ },
+ {
+  "id": "q1397",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Staphylococcal scalded skin syndrome in a child",
+  "concept": "Distinguish a widespread superficial blistering illness associated with a localized staphylococcal focus from full-thickness epidermal injury or localized bullous impetigo",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1398",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Skewed X inactivation in a manifesting heterozygote",
+  "concept": "Use allele origin and the active-X distribution in muscle to explain different disease expression in sisters carrying the same recessive X-linked variant",
+  "asks": "expression mechanism"
+ },
+ {
+  "id": "q1399",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Variation in formation of N-acetylprocainamide",
+  "concept": "Identify slow N-acetylation from higher parent and lower acetylated metabolite exposure after equal IV doses with comparable renal elimination",
+  "asks": "drug metabolism"
+ },
+ {
+  "id": "q1400",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Indirect age standardization of mortality",
+  "concept": "Calculate observed deaths divided by expected deaths after applying reference age-specific mortality rates to local person-time",
+  "asks": "standardized mortality ratio"
+ },
+ {
+  "id": "q1401",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Discordant observations in a paired binary test comparison",
+  "concept": "Select the two within-person discordant cells informing a McNemar comparison of marginal positive proportions",
+  "asks": "statistical interpretation"
+ },
+ {
+  "id": "q1402",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Individual sensory accommodations during a clinical examination",
+  "concept": "Respond to an autistic adult’s description of sensory barriers by asking which feasible environment and examination adjustments would help",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1403",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a patient’s request to record a consultation",
+  "concept": "Accommodate a patient’s request for an agreed recording of counseling to review later, with clarity about scope and other participants",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1404",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconsidering an existing DNR order before planned anesthesia",
+  "concept": "Elicit procedure-specific resuscitation preferences and document an agreed perioperative plan rather than assuming the existing order has an automatic effect",
+  "asks": "physician response"
  }
 ]

@@ -4776,6 +4776,96 @@ function transcriptJoined1364() {
   return '<svg viewBox="0 0 467 212" xmlns="http://www.w3.org/2000/svg" width="467" height="212" role="img" aria-label="Genomic DNA in both samples contains exons 1, 2, 3 and 4 separated by introns. Control mature RNA joins 1, 2, 3 and 4 in sequence. Patient mature RNA joins 1, 2 and 4."><rect width="467" height="212" fill="white"/><g font-family="Arial,sans-serif" fill="#243845" font-size="13"><text x="18" y="24" font-size="15" font-weight="bold">Sequences detected in the same cell type</text>' + row(41, 'Genomic DNA, both', [1, 2, 3, 4], 'DNA') + row(87, 'Mature RNA, control', [1, 2, 3, 4]) + row(125, 'Mature RNA, patient', [1, 2, 4]) + '<text x="18" y="182">Numbered blocks are coding exons. Lengths are schematic.</text></g></svg>';
 }
 
+function tympanogram1404() {
+  const b = [text(220, 19, 'Tympanometry (226-Hz probe)', {
+      bold: true,
+      size: 14
+    })],
+    x = v => 208 + v * .73,
+    y = v => 166 - v * 41;
+  b.push(line(62, 43, 62, 166), line(62, 166, 361, 166), text(15, 105, 'Admittance (mL)', {
+    rotate: -90,
+    size: 11
+  }));
+  for (const n of [0, 1, 2, 3]) b.push(line(58, y(n), 62, y(n)), text(52, y(n) + 3, String(n), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const n of [-200, -100, 0, 100, 200]) b.push(line(x(n), 166, x(n), 169), text(x(n), 182, String(n), {
+    size: 10
+  }));
+  for (const [a, d] of [[2.6, undefined], [.8, '5 4']]) {
+    const pts = [];
+    for (let n = -200; n <= 200; n += 2) pts.push([x(n), y(.035 + (a - .035) * Math.exp(-((n / 45) ** 2)))]);
+    b.push(path(pts, {
+      w: 1.8,
+      dash: d
+    }));
+  }
+  b.push(text(218, 200, 'Ear canal pressure (daPa)', {
+    size: 11
+  }), line(274, 42, 298, 42, {
+    w: 1.8
+  }), text(302, 45, 'Left', {
+    size: 10,
+    anchor: 'start'
+  }), line(274, 56, 298, 56, {
+    w: 1.8,
+    dash: '5 4'
+  }), text(302, 59, 'Right', {
+    size: 10,
+    anchor: 'start'
+  }));
+  return doc(390, 213, b);
+}
+
+function rectangularCycle1404() {
+  const b = [text(218, 18, 'Left ventricular cycle', {
+      size: 14,
+      bold: true
+    })],
+    x = v => 68 + v * 1.8,
+    y = v => 187 - v * 1.15;
+  b.push(line(68, 38, 68, 187), line(68, 187, 353, 187), text(14, 111, 'Pressure (mm Hg)', {
+    rotate: -90,
+    size: 11
+  }));
+  for (const n of [0, 10, 50, 110]) b.push(line(65, y(n), 68, y(n)), text(60, y(n) + 3, String(n), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const n of [0, 50, 90, 130, 150]) b.push(line(x(n), 187, x(n), 191), text(x(n), 204, String(n), {
+    size: 10
+  }));
+  for (const v of [50, 130]) b.push(line(x(v), y(10), x(v), 187, {
+    dash: '3 4',
+    stroke: '#999',
+    w: 0.8
+  }));
+  for (const p of [10, 110]) b.push(line(68, y(p), x(50), y(p), {
+    dash: '3 4',
+    stroke: '#999',
+    w: 0.8
+  }));
+  b.push(rect(x(50), y(110), x(130) - x(50), y(10) - y(110), {
+    fill: 'none',
+    w: 2
+  }));
+  b.push(path([[x(91), y(110) - 4], [x(87), y(110)], [x(91), y(110) + 4]]), path([[x(87), y(10) - 4], [x(91), y(10)], [x(87), y(10) + 4]]), text(220, 223, 'Volume (mL)', {
+    size: 11
+  }));
+  return doc(387, 236, b);
+}
+
+function activeX1404() {
+  const bars = [['Unaffected sister', 48], ['Affected sister', 89]];
+  const draw = bars.map(([n, v], i) => {
+    let y = 64 + i * 55;
+    return '<text x="15" y="' + (y + 16) + '">' + n + '</text><rect x="149" y="' + y + '" width="' + v * 2.4 + '" height="26" fill="#667e9c"/><rect x="' + (149 + v * 2.4) + '" y="' + y + '" width="' + (100 - v) * 2.4 + '" height="26" fill="#d4dce3"/><text x="' + (149 + v * 1.2) + '" y="' + (y + 18) + '" fill="white" text-anchor="middle">' + v + '%</text><text x="' + (389 - (100 - v) * 1.2) + '" y="' + (y + 18) + '" text-anchor="middle">' + (100 - v) + '%</text>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="421" height="227" viewBox="0 0 421 227" role="img" aria-label="Percent of sampled nuclei with paternal versus maternal X active: unaffected sister 48 versus 52 percent; affected sister 89 versus 11 percent."><rect width="421" height="227" fill="white"/><g fill="#263b48" font-size="13" font-family="Arial,sans-serif"><text x="16" y="26" font-weight="bold" font-size="15">Active X chromosome in individual muscle nuclei</text>' + draw + '<rect x="65" y="182" width="15" height="15" fill="#667e9c"/><text x="88" y="195">Paternal X active</text><rect x="229" y="182" width="15" height="15" fill="#d4dce3"/><text x="252" y="195">Maternal X active</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -4962,6 +5052,9 @@ export const FIGURES = {
   'q1341-flow-network.svg': parallelNetwork1364,
   'q1348-pelvic-veins.svg': pelvicVeins1364,
   'q1358-sequence-map.svg': transcriptJoined1364,
+  'q1370-middle-ear-recordings.svg': tympanogram1404,
+  'q1380-ventricular-cycle.svg': rectangularCycle1404,
+  'q1398-muscle-cell-sampling.svg': activeX1404,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
