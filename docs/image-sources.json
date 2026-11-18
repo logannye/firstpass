@@ -841,6 +841,38 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1379-arterial-cross-section.jpg",
+      "sha256": "9ec11a14f1ade78c39263b73201a970d358261d922c3cac9735cd374cf830d8b",
+      "bytes": 210069,
+      "width": 980,
+      "height": 971,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of coronary artery atherosclerosis, original.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_coronary_artery_atherosclerosis,_original.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1388-colonic-section.jpg",
+      "sha256": "67ab0726a71ce7a5482c7c0d7f9b50a74c4dcb9e2a76bccfd319e96c6b151501",
+      "bytes": 145887,
+      "width": 596,
+      "height": 980,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of a pedunculated colonic lipoma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_pedunculated_colonic_lipoma.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
