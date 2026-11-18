@@ -7661,6 +7661,63 @@ function dischargeSeries2084() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="376" height="219" viewBox="0 0 376 219" role="img" aria-label="Monthly discharge-summary completion measure and volume-adjusted limits"><rect width="376" height="219" fill="white"/><g font-family="Arial, sans-serif" font-size="12" fill="#243744"><text x="12" y="18" font-weight="bold">Discharge summaries unsigned at 48 hours (%)</text>' + grid + '<path d="M45 42 V164 H338" fill="none" stroke="#657987"/><path d="' + boundary(14.5, 19, 12.85) + ' ' + boundary(5.5, 1, 7.15) + '" fill="none" stroke="#8c5029" stroke-width="2" stroke-dasharray="5 3"/><path d="M45 ' + y(10) + ' H338" stroke="#486e83"/>' + marks + '<circle cx="24" cy="203" r="3" fill="#192e3c"/><text x="32" y="207">Monthly rate</text><path d="M123 203 H143" stroke="#486e83"/><text x="148" y="207">Baseline</text><path d="M228 203 H248" stroke="#8c5029" stroke-width="2" stroke-dasharray="5 3"/><text x="254" y="207">Control limits</text></g></svg>';
 }
 
+function fieldEccentricity2124() {
+  const b = [];
+  b.push(text(253, 20, 'Serial visual-field drawings', {
+    bold: true,
+    size: 16
+  }));
+  [0, 6, 12].forEach((t, i) => {
+    const cx = 86 + 164 * i,
+      cy = 103,
+      r = 65,
+      dx = [9, 26, 46][i];
+    b.push(circle(cx, cy, r, {
+      stroke: '#777',
+      w: 1.1
+    }), line(cx - 4, cy, cx + 4, cy, {
+      w: 1.2
+    }), line(cx, cy - 4, cx, cy + 4, {
+      w: 1.2
+    }));
+    const curve = [];
+    for (let j = 0; j <= 10; j++) {
+      const a = -1.03 + j * .206;
+      const rr = 7 + i * 6;
+      curve.push([cx + dx - rr * .55 + rr * Math.cos(a), cy + rr * Math.sin(a)]);
+    }
+    b.push(path(curve, {
+      w: 3.5
+    }), text(cx, 191, t + ' min', {
+      bold: true
+    }));
+    b.push(text(cx - r + 2, cy + 86, 'L', {
+      size: 11
+    }), text(cx + r - 2, cy + 86, 'R', {
+      size: 11
+    }));
+  });
+  return doc(505, 210, b);
+}
+
+function peakPressureSixBeats2124() {
+  const x = i => 76 + i * 49;
+  function panel(top, low, high, values, title) {
+    const y = v => top + 55 * (high - v) / (high - low);
+    const grid = [low, (low + high) / 2, high].map(v => '<path d="M57 ' + y(v) + ' H338" stroke="#d5dde1"/><text x="49" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+    const points = values.map((v, i) => x(i) + ',' + y(v)).join(' ');
+    const dots = values.map((v, i) => '<circle cx="' + x(i) + '" cy="' + y(v) + '" r="3.4" fill="#294b61"/>').join('');
+    return '<text x="12" y="' + (top - 10) + '" font-weight="bold">' + title + '</text>' + grid + '<polyline points="' + points + '" fill="none" stroke="#294b61" stroke-width="2"/>' + dots;
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="365" height="247" viewBox="0 0 365 247" role="img" aria-label="Ventricular peak systolic pressures over six beats"><rect width="365" height="247" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#27323b"><path d="M198 33 V207" stroke="#7b8390" stroke-dasharray="3 4"/><text x="125" y="17" text-anchor="middle">Expiration</text><text x="274" y="17" text-anchor="middle">Inspiration</text>' + panel(53, 100, 120, [119, 120, 118, 104, 103, 105], 'Left ventricle (mm Hg)') + panel(145, 35, 55, [39, 38, 40, 50, 51, 49], 'Right ventricle (mm Hg)') + [1, 2, 3, 4, 5, 6].map((b, i) => '<text x="' + x(i) + '" y="220" text-anchor="middle">' + b + '</text>').join('') + '<text x="199" y="240" text-anchor="middle">Beat</text></g></svg>';
+}
+
+function visitTimeline2124() {
+  const data = [[56, 0, '−'], [129, 3, '−'], [202, 6, '×'], [275, 9, '+'], [348, 12, '+']];
+  const pts = data.map(([x, m, t]) => '<circle cx="' + x + '" cy="79" r="13" stroke="' + (t === '×' ? '#855a43' : '#335d6c') + '" fill="white" stroke-width="2"/><text x="' + x + '" y="84" text-anchor="middle" font-size="16">' + t + '</text><text x="' + x + '" y="116" text-anchor="middle">' + m + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="405" height="171" viewBox="0 0 405 171" role="img" aria-label="Months zero and three negative, six missed, nine and twelve positive."><rect width="405" height="171" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#294652"><text x="14" y="23">Retinal examinations by scheduled month</text><text x="14" y="47">− No lesion</text><text x="129" y="47">+ Lesion present</text><text x="267" y="47">× Visit missed</text><path d="M55 79H349" stroke="#80979d" stroke-width="2"/>' + pts + '<text x="204" y="149" text-anchor="middle">Month from enrollment</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -7962,6 +8019,9 @@ export const FIGURES = {
   'q2066-motion-strip.svg': motionStrip2084,
   'q2072-paired-pressures.svg': pairedBladder2084,
   'q2080-discharge-series.svg': dischargeSeries2084,
+  'q2091-field-maps.svg': fieldEccentricity2124,
+  'q2100-six-beats.svg': peakPressureSixBeats2124,
+  'q2120-visit-record.svg': visitTimeline2124,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="505" height="210" viewBox="0 0 505 210" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="505" height="210" fill="#fff"/>
+<text x="253" y="20" text-anchor="middle" font-size="16" font-weight="bold">Serial visual-field drawings</text>
+<circle cx="86" cy="103" r="65" fill="#fff" stroke="#777" stroke-width="1.1"/>
+<line x1="82" y1="103" x2="90" y2="103" stroke="#000" stroke-width="1.2"/>
+<line x1="86" y1="99" x2="86" y2="107" stroke="#000" stroke-width="1.2"/>
+<path d="M94.8 97L95.9 97.9L96.9 98.9L97.6 100.2L98 101.6L98.2 103L98 104.4L97.6 105.8L96.9 107.1L95.9 108.1L94.8 109" fill="none" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="86" y="191" text-anchor="middle" font-weight="bold">0 min</text>
+<text x="23" y="189" text-anchor="middle" font-size="11">L</text>
+<text x="149" y="189" text-anchor="middle" font-size="11">R</text>
+<circle cx="250" cy="103" r="65" fill="#fff" stroke="#777" stroke-width="1.1"/>
+<line x1="246" y1="103" x2="254" y2="103" stroke="#000" stroke-width="1.2"/>
+<line x1="250" y1="99" x2="250" y2="107" stroke="#000" stroke-width="1.2"/>
+<path d="M275.5 91.9L277.7 93.5L279.4 95.5L280.8 97.8L281.6 100.3L281.9 103L281.6 105.7L280.8 108.2L279.4 110.5L277.7 112.5L275.5 114.1" fill="none" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="250" y="191" text-anchor="middle" font-weight="bold">6 min</text>
+<text x="187" y="189" text-anchor="middle" font-size="11">L</text>
+<text x="313" y="189" text-anchor="middle" font-size="11">R</text>
+<circle cx="414" cy="103" r="65" fill="#fff" stroke="#777" stroke-width="1.1"/>
+<line x1="410" y1="103" x2="418" y2="103" stroke="#000" stroke-width="1.2"/>
+<line x1="414" y1="99" x2="414" y2="107" stroke="#000" stroke-width="1.2"/>
+<path d="M459.3 86.7L462.5 89.1L465 92L467 95.4L468.1 99.1L468.6 103L468.1 106.9L467 110.6L465 114L462.5 116.9L459.3 119.3" fill="none" stroke="#000" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="414" y="191" text-anchor="middle" font-weight="bold">12 min</text>
+<text x="351" y="189" text-anchor="middle" font-size="11">L</text>
+<text x="477" y="189" text-anchor="middle" font-size="11">R</text>
+</svg>

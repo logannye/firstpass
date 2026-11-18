@@ -16670,5 +16670,325 @@
   "diagnosis": "Discussing genetic discrimination protections before predictive testing",
   "concept": "Distinguish United States federal protections for health insurance from the scope of life-insurance protections without making state-specific assurances",
   "asks": "patient communication"
+ },
+ {
+  "id": "q2085",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting early weight change in edematous malnutrition",
+  "concept": "Distinguish fluid mobilization from further tissue loss during supervised nutritional rehabilitation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2086",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "False-normal G6PD activity during acute hemolysis",
+  "concept": "Infer the effect of selective loss of older red cells and a young circulating population on an enzyme assay",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2087",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Autoimmune polyendocrinopathy with chronic mucocutaneous candidiasis",
+  "concept": "Identify the syndrome connecting persistent superficial Candida disease to sequential primary parathyroid and adrenal failure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2088",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Immune thrombotic thrombocytopenic purpura",
+  "concept": "Distinguish platelet-rich microangiopathy with a specific protease inhibitor from consumptive coagulopathy and other causes of thrombocytopenic hemolysis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2089",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lymphocyte retention during fingolimod treatment",
+  "concept": "Localize a reversible reduction in circulating lymphocytes to failure of lymphocyte exit from secondary lymphoid tissue",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2090",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ionization and onset of local anesthetic nerve block",
+  "concept": "Predict the extracellular species and membrane penetration of a weakly basic anesthetic in acidified tissue from its route to an intracellular binding site",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2091",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retinotopic progression of a homonymous visual aura",
+  "concept": "Use serial visual-field locations to infer the hemisphere and anterior-posterior direction of recruited occipital cortex",
+  "asks": "localization"
+ },
+ {
+  "id": "q2092",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Avoidant/restrictive food intake disorder after a choking episode",
+  "concept": "Distinguish fear-driven restriction with nutritional consequences from weight-driven restriction and persistent esophageal disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2093",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "The epithelial blood–CSF barrier of the choroid plexus",
+  "concept": "Identify the paracellular barrier remaining after a vascular marker enters choroid plexus stroma but fails to enter ventricular fluid",
+  "asks": "localization"
+ },
+ {
+  "id": "q2094",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Negative reward prediction error at the expected time of an omitted reward",
+  "concept": "Use separation of the learned cue and expected delivery times to predict phasic dopamine activity when an expected reward is omitted",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2095",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Actinic keratosis with partial-thickness keratinocyte atypia",
+  "concept": "Distinguish a precursor lesion from in situ and invasive carcinoma using the vertical distribution of keratinocyte atypia in the actual biopsy",
+  "asks": "histopathologic diagnosis"
+ },
+ {
+  "id": "q2096",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "A2 flexor pulley disruption",
+  "concept": "Identify the structure restraining intact flexor tendons against the shaft of the proximal phalanx during a loaded grip",
+  "asks": "functional anatomy"
+ },
+ {
+  "id": "q2097",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Homogentisate accumulation in alkaptonuria",
+  "concept": "Identify the blocked step in aromatic amino acid degradation from a urine specimen that darkens after standing and blue-black connective tissue",
+  "asks": "metabolic pathway"
+ },
+ {
+  "id": "q2098",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Black-grain eumycetoma",
+  "concept": "Use chronic painless swelling, sinus drainage and broad septate hyphae in grains to distinguish fungal mycetoma from its bacterial form and other inoculation infections",
+  "asks": "infectious diagnosis"
+ },
+ {
+  "id": "q2099",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant natriuretic peptide measurements after neprilysin inhibition",
+  "concept": "Separate clearance of active BNP from NT-proBNP when biomarkers diverge soon after a heart failure treatment change",
+  "asks": "pharmacologic mechanism"
+ },
+ {
+  "id": "q2100",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Respiratory ventricular pressure discordance in pericardial constriction",
+  "concept": "Infer the effect of a fixed total cardiac volume from opposite inspiratory changes in simultaneous ventricular systolic pressure",
+  "asks": "interpret a physiologic recording"
+ },
+ {
+  "id": "q2101",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cardiac sarcoidosis affecting the conduction system",
+  "concept": "Unify high-grade atrioventricular block with a noncoronary pattern of septal injury and biopsy evidence from a separate organ",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q2102",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal glutamine use in sustained metabolic acidosis",
+  "concept": "Calculate new bicarbonate returned to blood when both nitrogens from a measured increment in proximal tubular glutamine catabolism leave in urinary ammonium",
+  "asks": "paired quantitative prediction"
+ },
+ {
+  "id": "q2103",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diffusion-related alveolar oxygen dilution after nitrous oxide",
+  "concept": "Infer direction of gas movement from transient alveolar dilution at constant ventilator settings and inspired oxygen fraction",
+  "asks": "gas exchange mechanism"
+ },
+ {
+  "id": "q2104",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anticoagulant-related tubular injury",
+  "concept": "Link disproportionate tubular erythrocyte casts and mild glomerular changes during excessive anticoagulation to the acute decline in filtration",
+  "asks": "mechanism of injury"
+ },
+ {
+  "id": "q2105",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronic thromboembolic pulmonary hypertension",
+  "concept": "Diagnose persistent organized pulmonary arterial obstruction using follow-up hemodynamics, regional perfusion defects and vascular morphology",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q2106",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Voltage-dependent divalent cation reabsorption in the thick ascending limb",
+  "concept": "Interpret restoration of calcium flux by an imposed lumen-positive voltage despite continued apical cotransporter inhibition",
+  "asks": "renal transport mechanism"
+ },
+ {
+  "id": "q2107",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Plummer-Vinson syndrome",
+  "concept": "Connect iron deficiency and a thin proximal esophageal obstruction in a patient with solid-food dysphagia",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q2108",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local opsonic defense in cirrhotic ascites",
+  "concept": "Explain the higher infection risk associated with low-protein ascites using the local complement-dependent function needed for phagocytosis",
+  "asks": "host defense"
+ },
+ {
+  "id": "q2109",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lipoprotein X accumulation in cholestasis",
+  "concept": "Explain severe cholesterol and apoB discordance with a free-cholesterol and phospholipid-rich particle during cholestasis",
+  "asks": "lipoprotein identity"
+ },
+ {
+  "id": "q2110",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reactive foveolar change in chemical gastropathy",
+  "concept": "Interpret a licensed gastric mucosal field and distinguish surface-cell regeneration from metaplasia, active gland destruction or invasion",
+  "asks": "interpret biopsy architecture"
+ },
+ {
+  "id": "q2111",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "First phase of beta-cell insulin secretion",
+  "concept": "Use a selective loss of early but preserved sustained insulin release to identify a reduction of readily releasable granules",
+  "asks": "secretory physiology"
+ },
+ {
+  "id": "q2112",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renin-angiotensin blockade and fetal urine production",
+  "concept": "Infer how later-gestation ACE inhibition reduces amniotic fluid from absent bladder filling and intact membranes",
+  "asks": "fetal physiology"
+ },
+ {
+  "id": "q2113",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immediate pituitary blockade during controlled ovarian stimulation",
+  "concept": "Distinguish reversible competitive GnRH receptor inhibition from delayed agonist desensitization when immediate suppression of an LH surge is needed",
+  "asks": "drug mechanism"
+ },
+ {
+  "id": "q2114",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postmenopausal ovarian stromal hyperthecosis",
+  "concept": "Identify the androgen-producing tissue responsible for bilateral ovarian enlargement and ovarian venous testosterone excess without a discrete tumor",
+  "asks": "cell source"
+ },
+ {
+  "id": "q2115",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal cobalamin depletion during exclusive breastfeeding",
+  "concept": "Use maternal metabolic status and milk cobalamin concentration to distinguish deficient maternal supply from an isolated intracellular enzyme defect in an infant",
+  "asks": "mother-infant nutrient transfer"
+ },
+ {
+  "id": "q2116",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary precursor competition during long-chain n-3 fatty acid synthesis",
+  "concept": "Explain greater conversion of fixed dietary alpha-linolenate into EPA after reducing background linoleate by competition at shared metabolic enzymes",
+  "asks": "fatty acid metabolism"
+ },
+ {
+  "id": "q2117",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Klebsiella pneumoniae liver abscess with endogenous endophthalmitis",
+  "concept": "Integrate a primary pyogenic liver abscess and endogenous ocular infection with bacteremia to identify the associated organism",
+  "asks": "most likely pathogen"
+ },
+ {
+  "id": "q2118",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of peroxisomal matrix protein import",
+  "concept": "Distinguish absent matrix cargo import from absent enzyme synthesis or peroxisomal membrane formation using tissue localization and activity",
+  "asks": "organelle trafficking"
+ },
+ {
+  "id": "q2119",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Membrane recognition of apoptotic cells",
+  "concept": "Predict impaired uptake of dying cells when phosphatidylserine remains on the inner leaflet despite intact caspase activation and DNA fragmentation",
+  "asks": "clearance mechanism"
+ },
+ {
+  "id": "q2120",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interval censoring of onset at scheduled examinations",
+  "concept": "Identify the exact bounds on an unobserved event onset from a final negative and first positive examination",
+  "asks": "read screening timeline"
+ },
+ {
+  "id": "q2121",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Ceiling effect in a bounded mobility measure",
+  "concept": "Identify reduced ability to detect further functional improvement near the highest possible scale score despite independent evidence of change",
+  "asks": "measurement interpretation"
+ },
+ {
+  "id": "q2122",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Request to conceal preventive medication in food",
+  "concept": "Respond to a request for covert medication after a capable adult has made an informed refusal",
+  "asks": "best physician response"
+ },
+ {
+  "id": "q2123",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing a required medical driving-safety report",
+  "concept": "Explain a specific mandatory licensing report openly while distinguishing the report from a determination of driving privileges",
+  "asks": "best next response"
+ },
+ {
+  "id": "q2124",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "A clinician’s personal royalties from a proposed device",
+  "concept": "Disclose a directly relevant financial interest and facilitate consideration of alternatives before consent",
+  "asks": "best physician response"
  }
 ]
