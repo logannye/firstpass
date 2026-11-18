@@ -6567,6 +6567,131 @@ function settingIntervals1844() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="205" viewBox="0 0 400 205" role="img" aria-label="The pooled risk ratio is 0.80. Its mean confidence interval runs from 0.73 to 0.88; the prediction interval from 0.49 to 1.31."><rect width="400" height="205" fill="white"/><g fill="#294551" font-family="Arial,sans-serif" font-size="12"><text x="12" y="30">Harmful outcome, treatment versus control</text><text x="12" y="75">95% CI for mean</text><text x="12" y="119">95% prediction interval</text><path d="M' + x(1) + ' 47V142" stroke="#74818a" stroke-dasharray="4 3"/>' + bar(.73, .88, 71, '#246174') + bar(.49, 1.31, 115, '#9b6048') + '<circle cx="' + x(.8) + '" cy="71" r="4.5" fill="#194959"/><path d="M165 141H371" stroke="#73868d"/>' + ticks + '<text x="268" y="190" text-anchor="middle">Risk ratio (log scale)</text></g></svg>';
 }
 
+function corticalResponses1884() {
+  const b = [text(225, 18, 'Regional measurements during stimulation', {
+      size: 14,
+      bold: true
+    })],
+    y = v => 183 - v * .86;
+  b.push(line(70, 183, 392, 183), line(70, 183, 70, 35), text(20, 111, 'Percent of baseline', {
+    size: 11,
+    rotate: -90
+  }));
+  for (const n of [0, 50, 100, 150]) b.push(line(66, y(n), 70, y(n)), text(62, y(n) + 3, String(n), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const [i, v] of [[0, [150, 110]], [1, [110, 110]]]) {
+    const x = 108 + i * 137;
+    v.forEach((val, j) => b.push(rect(x + j * 40, y(val), 34, 183 - y(val), {
+      fill: j ? '#ddd' : '#333'
+    })));
+    b.push(text(x + 37, 199, i ? 'B' : 'A', {
+      size: 12,
+      bold: true
+    }));
+  }
+  b.push(rect(99, 212, 13, 10, {
+    fill: '#333'
+  }), text(118, 221, 'Blood flow', {
+    size: 11,
+    anchor: 'start'
+  }), rect(212, 212, 13, 10, {
+    fill: '#ddd'
+  }), text(231, 221, 'Oxygen consumption', {
+    size: 11,
+    anchor: 'start'
+  }));
+  return doc(428, 234, b);
+}
+
+function tendonPairs1884() {
+  const b = [text(240, 18, 'Tendon transducer recordings', {
+    size: 14,
+    bold: true
+  })];
+  for (const [i, tag] of [[0, 'I'], [1, 'II']]) {
+    const x = 80 + i * 174;
+    b.push(text(x + 70, 38, 'Protocol ' + tag, {
+      size: 12,
+      bold: true
+    }));
+    for (const [j, name] of [[0, 'Extension'], [1, 'Force']]) {
+      const y = 88 + j * 70;
+      b.push(line(x, y, x + 143, y, {
+        stroke: '#aaa',
+        w: 1
+      }));
+      if (!i) b.push(text(69, y - 8, name, {
+        size: 10,
+        anchor: 'end'
+      }));
+      const coords = [[x, y], [x + 20, y], [x + 20, y - 21]];
+      for (let t = 0; t <= 110; t += 2) {
+        let h = 21;
+        if (i === 0 && j === 1) h = 35 - 17 * (1 - Math.exp(-t / 25));
+        if (i === 1 && j === 0) h = 17 + 18 * (1 - Math.exp(-t / 25));
+        coords.push([x + 21 + t, y - h]);
+      }
+      b.push(path(coords, {
+        w: 2
+      }));
+    }
+    b.push(text(x + 68, 181, 'Time', {
+      size: 11
+    }));
+  }
+  return doc(426, 196, b);
+}
+function reflectedWave1884() {
+  const b = [text(222, 17, 'Reflected aortic pressure components', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 56 + t * .66,
+    y = p => 153 - p * 3.4;
+  b.push(line(x(0), y(0), x(512), y(0)), line(x(0), y(0), x(0), y(30)), line(x(300), 38, x(300), y(0), {
+    dash: '3 3',
+    stroke: '#777',
+    w: 1
+  }), text(x(300), 33, 'Valve closure', {
+    size: 11
+  }), text(19, 116, 'Pressure (mm Hg)', {
+    size: 10,
+    rotate: -90
+  }));
+  for (const t of [0, 100, 200, 300, 400, 500]) b.push(line(x(t), y(0), x(t), y(0) + 4), text(x(t), y(0) + 17, String(t), {
+    size: 10
+  }));
+  for (const p of [0, 10, 20, 30]) b.push(line(x(0) - 4, y(p), x(0), y(p)), text(x(0) - 6, y(p) + 3, String(p), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const [name, start, dash] of [['A', 125, null], ['B', 300, '5 3']]) {
+    const pts = [];
+    for (let t = 0; t <= 510; t += 2) {
+      const z = (t - start) / 185;
+      pts.push([x(t), y(z > 0 && z < 1 ? 25 * Math.sin(Math.PI * z) ** 2 : 0)]);
+    }
+    b.push(path(pts, {
+      dash,
+      w: 2
+    }), text(x(start + 92), y(25) - 6, name, {
+      bold: true,
+      size: 12
+    }));
+  }
+  b.push(text(223, 192, 'Time from onset of ejection (ms)', {
+    size: 12
+  }));
+  return doc(418, 207, b);
+}
+
+function firstSpec1884() {
+  const box = (x, y, width, stroke, fill, txt) => '<rect x="' + x + '" y="' + y + '" width="' + width + '" height="37" rx="3" fill="' + fill + '" stroke="' + stroke + '"/><text x="' + (x + width / 2) + '" y="' + (y + 23) + '" text-anchor="middle">' + txt + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="390" height="164" viewBox="0 0 390 164" role="img" aria-label="Of 80 reference-positive patients, first reports are 68 positive, 4 negative, and 8 inconclusive."><rect width="390" height="164" fill="white"/><g fill="#294651" font-family="Arial,sans-serif" font-size="13">' + box(80, 14, 230, '#64868f', '#eaf2f4', 'Reference-positive patients: 80') + '<path d="M195 51V74M65 90V74H320V90M195 74V90" stroke="#678790" fill="none"/>' + box(12, 90, 106, '#739ba3', '#edf5f6', 'Positive: 68') + box(139, 90, 108, '#739ba3', '#edf5f6', 'Negative: 4') + box(261, 90, 120, '#739ba3', '#edf5f6', 'Inconclusive: 8') + '<text x="195" y="151" text-anchor="middle">First specimen</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -6827,6 +6952,10 @@ export const FIGURES = {
   'q1827-fold-motion.svg': foldMotion1844,
   'q1830-swallow-summary.svg': swallow1844,
   'q1840-setting-intervals.svg': settingIntervals1844,
+  'q1852-cortical-responses.svg': corticalResponses1884,
+  'q1858-tendon-recordings.svg': tendonPairs1884,
+  'q1860-returning-waves.svg': reflectedWave1884,
+  'q1880-first-specimen.svg': firstSpec1884,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
