@@ -1,0 +1,258 @@
+{
+  "range": [
+    2565,
+    2604
+  ],
+  "reviewedRevision": "24cace0757de2d2ee3506e7bb881f59b3e35ba5c",
+  "reviewedAt": "2026-11-18T19:32:18Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "f1c9dded01d94753fb280755a2633fee870d25cc400fd58b72b32f7c82485854",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 70,
+    "caseOrSupplementalSource": 169
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 57,
+    "quartiles": [
+      76,
+      84,
+      120
+    ],
+    "maximum": 137,
+    "optionMedian": 7,
+    "choices": {
+      "5": 31,
+      "6": 4,
+      "4": 5
+    },
+    "figures": 5,
+    "tables": 0,
+    "labs": 0,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 6,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 4
+  },
+  "blindReview": [
+    {
+      "id": "q2565",
+      "selected": "B",
+      "reason": "Absorbed amounts are 0.36 and 0.24 mg, a gain of 0.12 mg with the iron pan."
+    },
+    {
+      "id": "q2566",
+      "selected": "E",
+      "reason": "Cholestasis impairs intestinal uptake of fat-soluble K. Parenteral delivery restores clotting factor activation."
+    },
+    {
+      "id": "q2567",
+      "selected": "C",
+      "reason": "New HbH in an older adult with multilineage dysplasia points to clonal impairment of alpha-chain expression."
+    },
+    {
+      "id": "q2568",
+      "selected": "B",
+      "reason": "Removing negative carboxylates leaves transferrin less acidic and raises its isoelectric point."
+    },
+    {
+      "id": "q2569",
+      "selected": "B",
+      "reason": "Direct infant viral detection in urine collected within the first three weeks dates infection to the congenital window."
+    },
+    {
+      "id": "q2570",
+      "selected": "D",
+      "reason": "The identification curve jumps from about 12% to 87% between 30 and 40 ms, putting the two stimuli across the category boundary."
+    },
+    {
+      "id": "q2571",
+      "selected": "B",
+      "reason": "A fixed belief that her organs or existence vanished is a nihilistic delusion."
+    },
+    {
+      "id": "q2572",
+      "selected": "A",
+      "reason": "Neck radiation injured pressure-sensing afferents. Absent reflex bradycardia with preserved stress responses localizes the defect."
+    },
+    {
+      "id": "q2573",
+      "selected": "E",
+      "reason": "Eye velocity persists beyond the decay of the canal signal in darkness, indicating central vestibular integration."
+    },
+    {
+      "id": "q2574",
+      "selected": "C",
+      "reason": "The groove sign, exercise onset, fascial fibrosis and eosinophilia indicate eosinophilic fasciitis."
+    },
+    {
+      "id": "q2575",
+      "selected": "D",
+      "reason": "The fall in free calcium in the control condition lowers CaSR signaling and stimulates chief-cell PTH release. Maintaining ionized calcium near baseline with dietary calcium limits that fall, so less of a PTH rise is expected at a matched workload and pH. Albumin binding does not drive the response to the measured ionized calcium."
+    },
+    {
+      "id": "q2576",
+      "selected": "E",
+      "reason": "The circulating parent vitamin response is lower after UV and oral delivery, but the data leave tissue distribution and precise mechanism open."
+    },
+    {
+      "id": "q2577",
+      "selected": "E",
+      "reason": "Pigmented septate hyphae in a localized subcutaneous cyst without grains or muriform bodies indicate phaeohyphomycosis."
+    },
+    {
+      "id": "q2578",
+      "selected": "A",
+      "reason": "Atrial and annular enlargement separate otherwise normally moving leaflet edges."
+    },
+    {
+      "id": "q2579",
+      "selected": "B",
+      "reason": "The native table shows resting MAP/RAP of 88/4 and handgrip 110/5, with the same 6 L/min cardiac output. Resistance increases from (88 − 4)/6 = 14.0 to (110 − 5)/6 = 17.5 mm Hg·min/L. Using MAP alone gives the slightly higher competing pair."
+    },
+    {
+      "id": "q2580",
+      "selected": "C",
+      "reason": "Solid reference peaks near 125, dashed line near 109. A damped fluid system blunts the systolic peak."
+    },
+    {
+      "id": "q2581",
+      "selected": "D",
+      "reason": "Severe anemia and tachycardia cause ischemia across a fixed obstructive coronary stenosis. Ischemic symptoms, dynamic ST depression, a troponin rise and fall, and angiographic obstruction without acute coronary pathology support secondary myocardial infarction under the 2026 Fifth Universal Definition."
+    },
+    {
+      "id": "q2582",
+      "selected": "A",
+      "reason": "Impaired adenine salvage by APRT permits conversion to poorly soluble 2,8-dihydroxyadenine."
+    },
+    {
+      "id": "q2583",
+      "selected": "A",
+      "reason": "Region X rises only about 25 HU with expiration, versus about 240 HU in Y. Retained gas blunts the expected attenuation rise."
+    },
+    {
+      "id": "q2584",
+      "selected": "D",
+      "reason": "Absolute reserves are 27 and 11 mL/min, a 16 mL/min difference."
+    },
+    {
+      "id": "q2585",
+      "selected": "B",
+      "reason": "Only the large neutral tracer passes more readily relative to inulin, indicating reduced size restriction."
+    },
+    {
+      "id": "q2586",
+      "selected": "A",
+      "reason": "A quarter of flow undergoes a 4 mL/dL venous decrement, reducing the mixed arterial content by 1 mL/dL."
+    },
+    {
+      "id": "q2587",
+      "selected": "B",
+      "reason": "Bronchocele distal to a congenitally interrupted airway and adjacent collateral hyperinflation are characteristic."
+    },
+    {
+      "id": "q2588",
+      "selected": "B",
+      "reason": "Excess water lowers elastase per gram of wet stool. Agreement on repeat testing of the liquid specimen is expected. The similar concentrations per gram of dry solids and normal formed-stool result support dilution."
+    },
+    {
+      "id": "q2589",
+      "selected": "A",
+      "reason": "Dense collagen in deep bowel wall produces a fibrotic fixed stricture despite control of active inflammation."
+    },
+    {
+      "id": "q2590",
+      "selected": "B",
+      "reason": "Absent canalicular bile salt export protein prevents bile acid transfer across the hepatocyte canalicular membrane."
+    },
+    {
+      "id": "q2591",
+      "selected": "E",
+      "reason": "Large colloid-filled thyroid follicles contain extracellular thyroglobulin for hormone storage and release."
+    },
+    {
+      "id": "q2592",
+      "selected": "D",
+      "reason": "Late postpartum bleeding with enlarged patent implantation-site arteries and variable thrombosis indicates failed vascular involution."
+    },
+    {
+      "id": "q2593",
+      "selected": "D",
+      "reason": "Cortisol deficiency permits continued vasopressin action despite hypotonicity, impairing water excretion."
+    },
+    {
+      "id": "q2594",
+      "selected": "E",
+      "reason": "Central alpha-2 stimulation suppresses sympathetic outflow and neuronal norepinephrine release, lowering related normetanephrine."
+    },
+    {
+      "id": "q2595",
+      "selected": "E",
+      "reason": "A confirmed rise from the finasteride-treated PSA nadir warrants evaluation even within the untreated reference interval."
+    },
+    {
+      "id": "q2596",
+      "selected": "C",
+      "reason": "Raynaud symptoms plus puffy hands, arthritis, myositis, esophageal hypomotility and anti-U1 RNP fit mixed connective tissue disease."
+    },
+    {
+      "id": "q2597",
+      "selected": "A",
+      "reason": "Specific antipolysaccharide antibody supplies the missing capsular opsonins while the neutrophils and complement are controlled."
+    },
+    {
+      "id": "q2598",
+      "selected": "C",
+      "reason": "Low tissue-available cobalamin with preserved total and elevation of both metabolic markers fits failure of transcobalamin delivery."
+    },
+    {
+      "id": "q2599",
+      "selected": "D",
+      "reason": "Sugammadex binds circulating rocuronium and favors its redistribution away from nicotinic receptors."
+    },
+    {
+      "id": "q2600",
+      "selected": "A",
+      "reason": "Left-tail observed quantiles are below and right-tail observed quantiles above the reference line. Both tails are heavier."
+    },
+    {
+      "id": "q2601",
+      "selected": "C",
+      "reason": "Six-month blood pressure lies on the proposed causal pathway, so matching it conditions away part of the total assigned diet effect."
+    },
+    {
+      "id": "q2602",
+      "selected": "D",
+      "reason": "Identify the physician who examined the images and explain the adjunctive role of the software accurately."
+    },
+    {
+      "id": "q2603",
+      "selected": "C",
+      "reason": "Preserve the patient's present monitoring while obtaining the discordant data and performing a timely consultation before disposition."
+    },
+    {
+      "id": "q2604",
+      "selected": "D",
+      "reason": "Address perceived safety directly. Directed donation from a relative has no established safety advantage over screened compatible donors."
+    }
+  ]
+}
