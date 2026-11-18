@@ -1,0 +1,257 @@
+{
+  "range": [
+    965,
+    1004
+  ],
+  "reviewedRevision": "8fdf17d44d0a623533f16aa88dfd2e7d851094c1",
+  "reviewedAt": "2026-11-18T08:49:14Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "08f625dc77159ca0acb57ab49c6c6cf9193a9c7af935e9fd478147bcc711a395",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 177,
+    "caseOrSupplementalSource": 63
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 54,
+    "quartiles": [
+      80,
+      102,
+      119
+    ],
+    "maximum": 142,
+    "optionMedian": 4,
+    "choices": {
+      "4": 5,
+      "5": 31,
+      "6": 4
+    },
+    "figures": 7,
+    "tables": 5,
+    "labs": 4,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 10,
+      "practice-based-learning": 1,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 6,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 1,
+      "social-sciences": 3
+    }
+  },
+  "blindReview": [
+    {
+      "id": "q965",
+      "selected": "C",
+      "reason": "Mature human milk generally contains more lactose and less total protein per unit volume than colostrum."
+    },
+    {
+      "id": "q966",
+      "selected": "B",
+      "reason": "Excess zinc induces metallothionein in enterocytes. Metallothionein binds copper tightly, retaining the absorbed tracer in the enterocyte and limiting export into portal blood."
+    },
+    {
+      "id": "q967",
+      "selected": "A",
+      "reason": "A healing inoculation papule followed by delayed tender regional lymphadenopathy after exposure to kittens identifies cat-scratch disease due to Bartonella henselae."
+    },
+    {
+      "id": "q968",
+      "selected": "B",
+      "reason": "Congenital thumb anomalies, macrocytosis with reticulocytopenia beginning in infancy, and selective erythroid hypoplasia fit Diamond-Blackfan anemia."
+    },
+    {
+      "id": "q969",
+      "selected": "D",
+      "reason": "The figure shows retention of polyubiquitinated pulse-labeled protein with the drug. This localizes the impairment downstream of tagging, consistent with inhibition of proteasomal degradation in plasma cell malignancy."
+    },
+    {
+      "id": "q970",
+      "selected": "C",
+      "reason": "Long-lived, differentiated plasma cells in marrow persist during CD20 depletion and secrete antibodies generated before treatment."
+    },
+    {
+      "id": "q971",
+      "selected": "A",
+      "reason": "Acalculia, agraphia, finger agnosia and left-right disorientation are the Gerstmann tetrad, classically associated with the dominant angular gyrus."
+    },
+    {
+      "id": "q972",
+      "selected": "F",
+      "reason": "Multiple motor tics and a vocal tic have occurred during an illness extending more than a year since onset, beginning before age 18. Simultaneous motor and vocal tics are unnecessary for Tourette syndrome."
+    },
+    {
+      "id": "q973",
+      "selected": "D",
+      "reason": "Rightward head impulse produces insufficient compensatory leftward eye motion and a leftward catch-up saccade. This indicates dysfunction of the right horizontal semicircular canal or its afferents."
+    },
+    {
+      "id": "q974",
+      "selected": "E",
+      "reason": "Benztropine antagonizes muscarinic acetylcholine receptors to relieve the acute dystonia induced by metoclopramide. Tonically active cholinergic interneurons are the principal local source of putaminal acetylcholine."
+    },
+    {
+      "id": "q975",
+      "selected": "A",
+      "reason": "Dietary large neutral amino acids compete with levodopa for LAT1 transport across the blood–brain barrier. Similar plasma levodopa curves despite different motor responses support reduced entry into the brain."
+    },
+    {
+      "id": "q976",
+      "selected": "D",
+      "reason": "Small, firm, smooth, umbilicated papules with a white core and spread along areas of scratching characterize molluscum contagiosum."
+    },
+    {
+      "id": "q977",
+      "selected": "D",
+      "reason": "Loss of thigh adduction and a patch of medial thigh hypesthesia after pelvic nodal dissection localize to the obturator nerve."
+    },
+    {
+      "id": "q978",
+      "selected": "B",
+      "reason": "Carbonic anhydrase II supplies protons for osteoclast lacunar acidification and participates in renal tubular acid handling. Deficiency explains osteopetrosis with renal tubular acidosis."
+    },
+    {
+      "id": "q979",
+      "selected": "D",
+      "reason": "In record 2 the second stimulus falls during the rising phase of the first twitch. Relative to record 1 after relaxation, residual free cytosolic calcium and calcium binding to troponin C are expected to be higher, exposing more myosin-binding sites on actin."
+    },
+    {
+      "id": "q980",
+      "selected": "C",
+      "reason": "Proximal left subclavian stenosis reduces pressure beyond the stenosis. During arm demand, flow reverses in the left vertebral artery toward the subclavian and exercising arm."
+    },
+    {
+      "id": "q981",
+      "selected": "F",
+      "reason": "Multiple intramyocardial tumors regressing in infancy, seizure, and hypomelanotic macules support cardiac rhabdomyomas associated with tuberous sclerosis."
+    },
+    {
+      "id": "q982",
+      "selected": "C",
+      "reason": "Ivabradine blocks the HCN-mediated funny current, a hyperpolarization-activated inward pacemaker current that contributes to diastolic depolarization."
+    },
+    {
+      "id": "q983",
+      "selected": "D",
+      "reason": "Sodium restriction and mild volume contraction favor proximal sodium and water reabsorption. Calcium accompanies this reabsorption through the paracellular pathway, decreasing urinary calcium with stable GFR and ionized calcium."
+    },
+    {
+      "id": "q984",
+      "selected": "B",
+      "reason": "The right hemidiaphragm moves normally toward the feet, while the left dome moves paradoxically toward the head during sniffing. This localizes paralysis to the left side."
+    },
+    {
+      "id": "q985",
+      "selected": "C",
+      "reason": "The figure gives a ventilation-to-perfusion ratio of 0.6/0.3 = 2.0 at the apex and 1.2/1.8 ≈ 0.67 at the base. The higher apical ratio raises alveolar oxygen tension and lowers carbon dioxide tension."
+    },
+    {
+      "id": "q986",
+      "selected": "D",
+      "reason": "Abrupt persistent flank pain, elevated LDH, microscopic hematuria and a sharply demarcated wedge of nonenhancing cortex indicate renal infarction. Atrial fibrillation provides a plausible embolic source."
+    },
+    {
+      "id": "q987",
+      "selected": "B",
+      "reason": "The high fever, drooling, tripod posture, muffled voice and supraglottic swelling indicate acute epiglottitis. Haemophilus influenzae type b is the classic cause in an unimmunized child."
+    },
+    {
+      "id": "q988",
+      "selected": "B",
+      "reason": "Reduced perfusion pressure stimulates renin release from the stenotic left kidney. Systemic hypertension and angiotensin II feedback suppress renin release from the normally perfused right kidney."
+    },
+    {
+      "id": "q989",
+      "selected": "C",
+      "reason": "The anion gap is 23 mEq/L. After small bowel resection, colonic bacteria can ferment excess carbohydrate to D-lactate, causing acidosis, confusion and ataxia. The standard lactate assay measures L-lactate."
+    },
+    {
+      "id": "q990",
+      "selected": "C",
+      "reason": "The visible nodule is on the distal side of the pectinate line. Somatic afferents from that part of the anal canal travel in the inferior rectal nerve, accounting for the sharply localized pain."
+    },
+    {
+      "id": "q991",
+      "selected": "C",
+      "reason": "Dilated villous lacteals indicate intestinal lymphangiectasia. Leakage of lymph into the bowel removes albumin, immunoglobulins and lymphocytes and produces edema."
+    },
+    {
+      "id": "q992",
+      "selected": "B",
+      "reason": "Hyperinsulinemia reduces hepatic production of sex hormone-binding globulin. Reduced binding raises the free fraction of testosterone even when total testosterone remains within the reference interval."
+    },
+    {
+      "id": "q993",
+      "selected": "E",
+      "reason": "17-alpha-hydroxylase deficiency increases production of deoxycorticosterone. Its mineralocorticoid activity causes hypertension, renal potassium loss and suppression of renin."
+    },
+    {
+      "id": "q994",
+      "selected": "F",
+      "reason": "Paired homologs and chiasmata identify a primary spermatocyte after DNA replication and before the first meiotic division. It has 46 chromosomes, each with two chromatids, giving twice the DNA content of a G1 somatic cell."
+    },
+    {
+      "id": "q995",
+      "selected": "E",
+      "reason": "Nipple stimulation triggers oxytocin release into the blood. Oxytocin contracts myoepithelial cells around mammary alveoli in both breasts, producing rapid milk ejection."
+    },
+    {
+      "id": "q996",
+      "selected": "E",
+      "reason": "A persistent unilateral nipple plaque containing large, pale, mucin-positive intraepidermal cells is characteristic of mammary Paget disease."
+    },
+    {
+      "id": "q997",
+      "selected": "C",
+      "reason": "Providing the limiting indispensable amino acid increases incorporation of phenylalanine into newly synthesized protein. Less tracer is oxidized, reducing recovery of its carboxyl carbon as carbon-13 dioxide in breath."
+    },
+    {
+      "id": "q998",
+      "selected": "D",
+      "reason": "Vitamin A deficiency impairs differentiation of the conjunctival epithelium, causing goblet cell loss and keratinizing squamous change. The foamy plaques are Bitot spots."
+    },
+    {
+      "id": "q999",
+      "selected": "B",
+      "reason": "Parvovirus B19 transiently suppresses erythropoiesis by infecting marrow erythroid precursors. In hereditary spherocytosis this causes a rapid hemoglobin decline with profound reticulocytopenia."
+    },
+    {
+      "id": "q1000",
+      "selected": "D",
+      "reason": "An activated beta-adrenergic receptor can be phosphorylated by a G protein-coupled receptor kinase and bound by arrestin, uncoupling it from Gs while surface receptor numbers and downstream responses remain intact."
+    },
+    {
+      "id": "q1001",
+      "selected": "B",
+      "reason": "The box for hospital A extends from 2 to 8 days, an interquartile range of 6 days. The box for hospital B extends from 6 to 9 days, an interquartile range of 3 days. Hospital A's interval is wider by 3 days."
+    },
+    {
+      "id": "q1002",
+      "selected": "B",
+      "reason": "Asking about the last episode in the patient's own words elicits the symptom without assuming that she experienced a rapid heartbeat or skipped beats."
+    },
+    {
+      "id": "q1003",
+      "selected": "C",
+      "reason": "The patient understands the test and describes pressure from his sister. Affirming his choice about whether and when to test and asking how he feels about knowing the result supports a voluntary decision."
+    },
+    {
+      "id": "q1004",
+      "selected": "E",
+      "reason": "The patient and partner ask which symptoms warrant returning. Naming worsening headache, repeated vomiting and new confusion, with an instruction to return immediately, directly answers that question."
+    }
+  ]
+}
