@@ -1,0 +1,259 @@
+{
+  "range": [
+    1245,
+    1284
+  ],
+  "reviewedRevision": "c8d26899ac105f07a42b04b31b373a5f8a7e6460",
+  "reviewedAt": "2026-11-18T11:35:28Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "513c3278f9352831888e4920fa09d2bb59a6a1f69d38af1f31ed252daa1c496b",
+  "sourceChecks": {
+    "total": 233,
+    "printedFirstAidPage": 183,
+    "caseOrSupplementalSource": 50
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 43,
+    "quartiles": [
+      68,
+      94,
+      132
+    ],
+    "maximum": 148,
+    "optionMedian": 5,
+    "choices": {
+      "5": 29,
+      "4": 9,
+      "6": 2
+    },
+    "figures": 6,
+    "tables": 1,
+    "labs": 4,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 3,
+    "originalDrawings": 3
+  },
+  "blindReview": [
+    {
+      "id": "q1245",
+      "selected": "E",
+      "reason": "The larger cream fraction and increased energy density reflect greater triglyceride content of late-expression milk."
+    },
+    {
+      "id": "q1246",
+      "selected": "A",
+      "reason": "Adult-onset recurrent bacterial sinopulmonary infection, low IgG and IgA, and poor vaccine responses despite preserved B cells indicate CVID."
+    },
+    {
+      "id": "q1247",
+      "selected": "D",
+      "reason": "The actual graph places all control neutrophils at 2N. The precursor distribution extends to progressively doubled DNA contents and peaks at 16N. A single lobulated nucleus with this pattern supports endomitosis in megakaryocytes."
+    },
+    {
+      "id": "q1248",
+      "selected": "D",
+      "reason": "Naive T cells meet antigen-bearing dendritic cells in the T-cell-rich paracortex."
+    },
+    {
+      "id": "q1249",
+      "selected": "A",
+      "reason": "NK-cell CD16 engages Fc of target-bound IgG to mediate antibody-dependent cell-mediated cytotoxicity. The fragment retains antigen binding but lacks Fc."
+    },
+    {
+      "id": "q1250",
+      "selected": "E",
+      "reason": "Late-summer encephalitic illness with an asymmetric pure motor flaccid paralysis and CSF pleocytosis strongly favors West Nile anterior horn involvement."
+    },
+    {
+      "id": "q1251",
+      "selected": "A",
+      "reason": "Multiple disabling intrusion, dissociation, avoidance and arousal symptoms persist 18 days after trauma, within the acute stress disorder interval."
+    },
+    {
+      "id": "q1252",
+      "selected": "A",
+      "reason": "An STN lesion removes excitatory input to GPi, reducing its inhibitory thalamic output and permitting contralateral hyperkinetic movement."
+    },
+    {
+      "id": "q1253",
+      "selected": "B",
+      "reason": "The eyes move rightward together but neither moves left on command or via the VOR. A left abducens nuclear lesion interrupts both conjugate motor pathways."
+    },
+    {
+      "id": "q1254",
+      "selected": "B",
+      "reason": "Unchanged IV AUC at matched dose indicates unchanged systemic clearance. The increase restricted to oral AUC reflects a higher bioavailability."
+    },
+    {
+      "id": "q1255",
+      "selected": "D",
+      "reason": "Complementary lysine increases the fraction of dietary amino acids that can be retained as protein, reducing amino nitrogen disposal as urea."
+    },
+    {
+      "id": "q1256",
+      "selected": "E",
+      "reason": "The photograph shows a basaloid-to-ghost-cell transition, supporting pilomatricoma in this child with a firm, calcified brow lesion."
+    },
+    {
+      "id": "q1257",
+      "selected": "C",
+      "reason": "Mechanical compression of the purely sensory lateral femoral cutaneous nerve produces anterolateral thigh dysesthesia without motor or reflex loss."
+    },
+    {
+      "id": "q1258",
+      "selected": "B",
+      "reason": "A painful cold-sensitive subungual glomus tumor resembles the modified smooth muscle cells of a cutaneous arteriovenous shunt."
+    },
+    {
+      "id": "q1259",
+      "selected": "A",
+      "reason": "Cafestol and related coffee diterpenes in the oily fraction are retained by a paper filter and raise LDL cholesterol."
+    },
+    {
+      "id": "q1260",
+      "selected": "B",
+      "reason": "The narrow-necked ventricular outpouching with a wall of pericardium and thrombus represents a contained free-wall rupture, or pseudoaneurysm."
+    },
+    {
+      "id": "q1261",
+      "selected": "C",
+      "reason": "With identical ventricular pressure decline, higher atrial pressure exceeds ventricular pressure sooner, shortening A2 to the opening snap."
+    },
+    {
+      "id": "q1262",
+      "selected": "D",
+      "reason": "Reduced cAMP breakdown, increased contractility and vasodilation independent of beta receptor signaling are consistent with PDE3 inhibition."
+    },
+    {
+      "id": "q1263",
+      "selected": "A",
+      "reason": "Indolent invasive thoracic disease crossing tissue planes after aspiration, with sulfur granules and branching Gram-positive non-acid-fast organisms, indicates Actinomyces."
+    },
+    {
+      "id": "q1264",
+      "selected": "A",
+      "reason": "Alveolar ventilation falls from 12 × 350 = 4.2 L/min to 20 × 150 = 3.0 L/min, a decrease of 1.2 L/min."
+    },
+    {
+      "id": "q1265",
+      "selected": "D",
+      "reason": "Malignant epithelial nests travel among confirmed detrusor smooth muscle bundles, establishing muscularis propria invasion in the illustrated specimen."
+    },
+    {
+      "id": "q1266",
+      "selected": "A",
+      "reason": "Amiloride blocks apical ENaC, an entry route for lithium into collecting-duct principal cells."
+    },
+    {
+      "id": "q1267",
+      "selected": "A",
+      "reason": "Progressive symptoms, a characteristic nodular-bronchiectatic CT pattern and two independent cultures of the same species support active pulmonary MAC disease."
+    },
+    {
+      "id": "q1268",
+      "selected": "B",
+      "reason": "The arrowed mucosa shows high-grade nuclear atypia with loss of polarity. In colorectal cancer, penetration through the muscularis mucosae into the submucosa establishes at least pT1."
+    },
+    {
+      "id": "q1269",
+      "selected": "C",
+      "reason": "Preserved D-xylose absorption with calcific chronic pancreatitis and steatorrhea points to deficient intraluminal triglyceride hydrolysis by pancreatic lipase."
+    },
+    {
+      "id": "q1270",
+      "selected": "B",
+      "reason": "Prenatal polyhydramnios and persistent secretory diarrhea with high stool chloride, low urine chloride and hypokalemic alkalosis identify congenital chloride diarrhea."
+    },
+    {
+      "id": "q1271",
+      "selected": "B",
+      "reason": "Antigen excess can saturate both assay antibodies independently and prevent sandwich formation. Dilution restores detection in the hook effect."
+    },
+    {
+      "id": "q1272",
+      "selected": "B",
+      "reason": "Serum 25-hydroxyvitamin D best assesses vitamin D supply. PTH-stimulated activation can keep calcitriol normal despite low stores."
+    },
+    {
+      "id": "q1273",
+      "selected": "B",
+      "reason": "Falling cortisol relieves negative feedback. ACTH stimulates steroid production upstream of the inhibited conversion, raising 11-deoxycortisol."
+    },
+    {
+      "id": "q1274",
+      "selected": "C",
+      "reason": "Low uptake and undetectable thyroglobulin without interfering antibody in thyrotoxicosis indicate an exogenous hormone source."
+    },
+    {
+      "id": "q1275",
+      "selected": "C",
+      "reason": "Pregnancy-related lactotroph hyperplasia contributes to physiologic pituitary enlargement."
+    },
+    {
+      "id": "q1276",
+      "selected": "B",
+      "reason": "Changing from fat to protein increases diet-induced thermogenesis because processing amino acids carries a greater energy cost."
+    },
+    {
+      "id": "q1277",
+      "selected": "E",
+      "reason": "Ingested soil exposure, eosinophilia, wheezing and hepatic lesions fit visceral toxocariasis. Humans harbor migrating larvae rather than stool egg-producing adults."
+    },
+    {
+      "id": "q1278",
+      "selected": "C",
+      "reason": "The free fraction rises from about 9.3% to 17.5% as albumin falls, while measured unbound phenytoin is unchanged."
+    },
+    {
+      "id": "q1279",
+      "selected": "A",
+      "reason": "Normal plus variant has much less activity than normal plus empty despite matched normal subunit abundance, showing interference by the variant."
+    },
+    {
+      "id": "q1280",
+      "selected": "E",
+      "reason": "The exposed attributable fraction is (0.12−0.03)/0.12 = 0.75."
+    },
+    {
+      "id": "q1281",
+      "selected": "D",
+      "reason": "A risk-set control represents eligible person-time at sampling and may later become an incident case."
+    },
+    {
+      "id": "q1282",
+      "selected": "D",
+      "reason": "Acknowledge the barrier, assess near-term food access, and partner on food resources and a feasible plan."
+    },
+    {
+      "id": "q1283",
+      "selected": "C",
+      "reason": "Explore the family experience and the patient’s priorities before jointly considering pain options and follow-up."
+    },
+    {
+      "id": "q1284",
+      "selected": "C",
+      "reason": "The proposed line-of-sight arrangement meets security needs while permitting a private conversation, with appropriate limits on confidentiality."
+    }
+  ]
+}
