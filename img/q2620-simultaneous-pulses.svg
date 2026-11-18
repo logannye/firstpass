@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="505" height="354" viewBox="0 0 505 354" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="505" height="354" fill="#fff"/>
+<text x="257" y="22" text-anchor="middle" font-size="15" font-weight="bold">Simultaneous central recordings</text>
+<text x="25" y="81" text-anchor="middle" font-size="17" font-weight="bold">A</text>
+<text x="92" y="86" text-anchor="end" font-size="11">Pressure</text>
+<text x="92" y="145" text-anchor="end" font-size="11">Sound</text>
+<path d="M101 105C104.7 104.7 116.2 109 123.1 103.4C129.9 97.7 134.1 79.8 142 70.9C149.8 62 158.8 49.5 170.3 50C181.9 50.6 196.6 72.8 211.3 74.2C226 75.6 246.1 59 258.5 58.3C270.9 57.5 277.7 65.7 285.6 69.8C293.5 73.9 301.9 80.1 305.8 83C309.6 85.9 306.8 87.5 308.9 87.4C311 87.3 310 82 318.4 82.5C326.8 82.9 342 87.5 359.3 90.2C376.6 92.8 404.5 96.1 422.3 98.4C440.2 100.7 459.1 103 466.4 103.9" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="101" y1="141" x2="466.4" y2="141" stroke="#888" stroke-width="0.8"/>
+<path d="M300.7 141L302.6 139L305.1 148L307 131L308.9 153L310.8 134L312.7 144L315.2 141" fill="none" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="326.9" y="158" text-anchor="middle" font-size="10">A2</text>
+<line x1="308.9" y1="44" x2="308.9" y2="129" stroke="#999" stroke-width="0.8" stroke-dasharray="2 4"/>
+<text x="25" y="215" text-anchor="middle" font-size="17" font-weight="bold">B</text>
+<text x="92" y="220" text-anchor="end" font-size="11">Pressure</text>
+<text x="92" y="279" text-anchor="end" font-size="11">Sound</text>
+<path d="M101 239C104.7 238.7 116.2 243 123.1 237.4C129.9 231.7 134.1 213.8 142 204.9C149.8 196 158.8 185.8 170.3 184C181.9 182.2 196.6 190.7 211.3 193.9C226 197.1 245.4 200.1 258.5 203.3C271.6 206.4 282.1 210.3 290 212.6C297.9 214.9 302.6 214.9 305.8 217C308.9 219.1 303.1 226.7 308.9 225.3C314.7 223.8 328.8 209 340.4 208.2C352 207.4 364.5 216.4 378.2 220.3C391.9 224.2 407.6 228.9 422.3 231.9C437 234.8 459.1 236.9 466.4 237.9" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="101" y1="275" x2="466.4" y2="275" stroke="#888" stroke-width="0.8"/>
+<path d="M300.7 275L302.6 273L305.1 282L307 265L308.9 287L310.8 268L312.7 278L315.2 275" fill="none" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="326.9" y="292" text-anchor="middle" font-size="10">A2</text>
+<line x1="308.9" y1="178" x2="308.9" y2="263" stroke="#999" stroke-width="0.8" stroke-dasharray="2 4"/>
+<line x1="101" y1="305" x2="466.4" y2="305" stroke="#000" stroke-width="1.5"/>
+<line x1="101" y1="305" x2="101" y2="309" stroke="#000" stroke-width="1.5"/>
+<text x="101" y="322" text-anchor="middle" font-size="10">0</text>
+<line x1="164" y1="305" x2="164" y2="309" stroke="#000" stroke-width="1.5"/>
+<text x="164" y="322" text-anchor="middle" font-size="10">100</text>
+<line x1="227" y1="305" x2="227" y2="309" stroke="#000" stroke-width="1.5"/>
+<text x="227" y="322" text-anchor="middle" font-size="10">200</text>
+<line x1="290" y1="305" x2="290" y2="309" stroke="#000" stroke-width="1.5"/>
+<text x="290" y="322" text-anchor="middle" font-size="10">300</text>
+<line x1="353" y1="305" x2="353" y2="309" stroke="#000" stroke-width="1.5"/>
+<text x="353" y="322" text-anchor="middle" font-size="10">400</text>
+<line x1="416" y1="305" x2="416" y2="309" stroke="#000" stroke-width="1.5"/>
+<text x="416" y="322" text-anchor="middle" font-size="10">500</text>
+<text x="278" y="342" text-anchor="middle" font-size="12">Time (ms)</text>
+</svg>

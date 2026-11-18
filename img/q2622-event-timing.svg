@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="534" height="253" viewBox="0 0 534 253" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="534" height="253" fill="#fff"/>
+<text x="266" y="22" text-anchor="middle" font-size="15" font-weight="bold">Intracardiac event timing</text>
+<text x="76" y="82" text-anchor="end" font-size="12">Atrium</text>
+<line x1="85" y1="78" x2="506.4" y2="78" stroke="#999" stroke-width="1"/>
+<line x1="85" y1="78" x2="85" y2="59" stroke="#000" stroke-width="2"/>
+<text x="85" y="53" text-anchor="middle" font-size="10">0</text>
+<line x1="212.2" y1="78" x2="212.2" y2="59" stroke="#000" stroke-width="2"/>
+<text x="212.2" y="53" text-anchor="middle" font-size="10">800</text>
+<line x1="339.4" y1="78" x2="339.4" y2="59" stroke="#000" stroke-width="2"/>
+<text x="339.4" y="53" text-anchor="middle" font-size="10">1600</text>
+<line x1="466.6" y1="78" x2="466.6" y2="59" stroke="#000" stroke-width="2"/>
+<text x="466.6" y="53" text-anchor="middle" font-size="10">2400</text>
+<text x="76" y="160" text-anchor="end" font-size="12">Ventricle</text>
+<line x1="85" y1="156" x2="506.4" y2="156" stroke="#999" stroke-width="1"/>
+<line x1="110.4" y1="156" x2="110.4" y2="137" stroke="#000" stroke-width="2"/>
+<text x="110.4" y="131" text-anchor="middle" font-size="10">160</text>
+<line x1="237.6" y1="156" x2="237.6" y2="137" stroke="#000" stroke-width="2"/>
+<text x="237.6" y="131" text-anchor="middle" font-size="10">960</text>
+<line x1="288.5" y1="156" x2="288.5" y2="137" stroke="#000" stroke-width="4"/>
+<text x="288.5" y="131" text-anchor="middle" font-size="10">1280</text>
+<text x="288.5" y="173" text-anchor="middle" font-size="10">Ectopic</text>
+<line x1="377.6" y1="156" x2="377.6" y2="137" stroke="#000" stroke-width="2"/>
+<text x="377.6" y="131" text-anchor="middle" font-size="10">1840</text>
+<line x1="492" y1="156" x2="492" y2="137" stroke="#000" stroke-width="2"/>
+<text x="492" y="131" text-anchor="middle" font-size="10">2560</text>
+<line x1="85" y1="200" x2="506.4" y2="200" stroke="#000" stroke-width="1.5"/>
+<line x1="85" y1="200" x2="85" y2="205" stroke="#000" stroke-width="1.5"/>
+<text x="85" y="219" text-anchor="middle" font-size="10">0</text>
+<line x1="148.6" y1="200" x2="148.6" y2="205" stroke="#000" stroke-width="1.5"/>
+<text x="148.6" y="219" text-anchor="middle" font-size="10">400</text>
+<line x1="212.2" y1="200" x2="212.2" y2="205" stroke="#000" stroke-width="1.5"/>
+<text x="212.2" y="219" text-anchor="middle" font-size="10">800</text>
+<line x1="275.8" y1="200" x2="275.8" y2="205" stroke="#000" stroke-width="1.5"/>
+<text x="275.8" y="219" text-anchor="middle" font-size="10">1200</text>
+<line x1="339.4" y1="200" x2="339.4" y2="205" stroke="#000" stroke-width="1.5"/>
+<text x="339.4" y="219" text-anchor="middle" font-size="10">1600</text>
+<line x1="403" y1="200" x2="403" y2="205" stroke="#000" stroke-width="1.5"/>
+<text x="403" y="219" text-anchor="middle" font-size="10">2000</text>
+<line x1="466.6" y1="200" x2="466.6" y2="205" stroke="#000" stroke-width="1.5"/>
+<text x="466.6" y="219" text-anchor="middle" font-size="10">2400</text>
+<text x="285" y="241" text-anchor="middle" font-size="12">Time (ms)</text>
+</svg>
