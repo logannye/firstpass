@@ -19230,5 +19230,325 @@
   "diagnosis": "Counseling a couple with positive carrier screens in different genes",
   "concept": "Explain partnership-specific recessive risk by matching conditions rather than counting two positive panel reports, and discuss what each negative result can miss",
   "asks": "preconception counseling"
+ },
+ {
+  "id": "q2405",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Processing speed and accumulated knowledge in aging",
+  "concept": "Differentiate a time-dependent decline in performance from loss of previously learned meanings in an older adult with intact daily function",
+  "asks": "cognitive aging"
+ },
+ {
+  "id": "q2406",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antibody binding versus heparin-dependent platelet activation",
+  "concept": "Determine which of two samples provides functional evidence of platelet activation in addition to PF4-heparin antibody binding",
+  "asks": "interpretation of immune hemostasis tests"
+ },
+ {
+  "id": "q2407",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intramolecular epitope spreading in autoimmune disease",
+  "concept": "Distinguish recruitment of antibody specificities to a second region of one self protein from affinity change or cross-reactivity of the initial antibody",
+  "asks": "specificity of an immune response"
+ },
+ {
+  "id": "q2408",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "X-linked lymphoproliferative disease with SAP deficiency",
+  "concept": "Recognize a selective EBV-associated immune dysregulation syndrome from fulminant disease, maternal male relatives and absent SAP despite preserved lymphocyte counts",
+  "asks": "immune phenotype diagnosis"
+ },
+ {
+  "id": "q2409",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nuclear clearance within an erythroblastic island",
+  "concept": "Track the fate of the membrane-bound nucleus expelled by a maturing erythroblast as distinct from the fate of the nascent reticulocyte",
+  "asks": "hematopoietic tissue function"
+ },
+ {
+  "id": "q2410",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Strial contribution to the cochlear hair-cell receptor current",
+  "concept": "Predict apical potassium influx as the positive endocochlear potential falls without changes in hair-cell voltage, ion concentrations or channel opening",
+  "asks": "sensory transduction"
+ },
+ {
+  "id": "q2411",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Advanced sleep-wake phase disorder",
+  "concept": "Read structured sleep logs from two adults with unwanted early awakenings to distinguish an advanced consolidated sleep period from fragmented sleep",
+  "asks": "sleep timing diagnosis"
+ },
+ {
+  "id": "q2412",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time-dependent motor findings after acute spinal cord injury",
+  "concept": "Explain recovery of tendon reflexes below a persistently interrupted descending pathway without reconstitution of conscious motor control",
+  "asks": "spinal reflex physiology"
+ },
+ {
+  "id": "q2413",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired apraxia of speech after a stroke",
+  "concept": "Separate a speech motor planning deficit from language impairment, weakness and impaired phonation using increasingly complex spoken and written responses",
+  "asks": "neural function"
+ },
+ {
+  "id": "q2414",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Isolated cervical dystonia with an alleviating maneuver",
+  "concept": "Recognize patterned involuntary cervical rotation with a transient light-touch sensory trick and distinguish it from fixed contracture or muscle weakness",
+  "asks": "movement disorder diagnosis"
+ },
+ {
+  "id": "q2415",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of vitamin D metabolites after ergocalciferol supplementation",
+  "concept": "Interpret discordant total and fractionated 25-hydroxyvitamin D values following repletion with dietary vitamin D2",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2416",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscle glycogen supercompensation",
+  "concept": "Use the rested preexercise reference to distinguish replenishment from storage above the initial muscle glycogen concentration",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2417",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "White piedra",
+  "concept": "Distinguish a superficial fungal concretion surrounding a hair shaft from a structural hair abnormality or attached ectoparasite",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2418",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Proximal intersection syndrome",
+  "concept": "Distinguish dorsoradial wrist tenosynovitis at crossing of first and second compartments from stenosing tenosynovitis at radial styloid",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2419",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Accelerated idioventricular rhythm following coronary reperfusion",
+  "concept": "Interpret a brief slowly accelerating wide-complex rhythm competing with sinus rhythm during reperfusion",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2420",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary artery catheter withdrawal into the right ventricle",
+  "concept": "Localize adjacent catheter-tip positions using equal peak pressures and divergence in notch and diastolic pressure",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2421",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Auscultatory gap during blood pressure measurement",
+  "concept": "Distinguish intermittent silence above diastolic pressure from true systolic onset by comparing a full deflation sequence with palpation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2422",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ambulatory venous hypertension from lower extremity venous reflux",
+  "concept": "Explain inadequate pressure reduction during walking despite coordinated calf-muscle contraction and patent deep veins",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2423",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Donnan partition caused by impermeant plasma protein",
+  "concept": "Predict chloride and sodium distribution across a membrane when fixed negative charge is retained in one compartment",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2424",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Apneic oxygenation with continuing carbon dioxide retention",
+  "concept": "Distinguish arterial oxygenation during apnea from ventilatory clearance of carbon dioxide",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2425",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proton carriage by urinary phosphate",
+  "concept": "Calculate the change in protons excreted with phosphate from speciation at two urine pH values despite fixed phosphate excretion",
+  "asks": "quantify urinary buffering"
+ },
+ {
+  "id": "q2426",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Birt-Hogg-Dubé syndrome",
+  "concept": "Diagnose a hereditary renal tumor syndrome by integrating lung cyst location, recurrent pneumothorax and small follicular skin tumors",
+  "asks": "identify an inherited disorder"
+ },
+ {
+  "id": "q2427",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postdiuretic sodium retention",
+  "concept": "Use timed excretion and measured intake to account for loss of a loop diuretic’s initial sodium deficit before the next dose",
+  "asks": "interpret sodium balance"
+ },
+ {
+  "id": "q2428",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Luminal treatment after invasive intestinal amebiasis",
+  "concept": "Infer why an orally administered poorly absorbed agent is used after tissue-active treatment of symptomatic intestinal Entamoeba histolytica",
+  "asks": "explain the need for sequential therapy"
+ },
+ {
+  "id": "q2429",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Micellar phosphatidylcholine and intestinal cholesterol uptake",
+  "concept": "Use controlled luminal preparations to distinguish hydrolysis of a neighboring phospholipid from a direct effect on sterol esterification in intestinal cholesterol uptake",
+  "asks": "interpret a dietary lipid interaction"
+ },
+ {
+  "id": "q2430",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ischemic bile duct injury after liver transplantation",
+  "concept": "Explain disproportionate biliary injury after hepatic artery thrombosis from the blood supply of graft ducts versus hepatocytes",
+  "asks": "explain tissue-selective injury"
+ },
+ {
+  "id": "q2431",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired hepatic reuptake of bilirubin conjugates in Rotor syndrome",
+  "concept": "Distinguish defective uptake of circulating conjugates from a canalicular export defect using tracer handling and excess urinary coproporphyrins",
+  "asks": "identify a transport step"
+ },
+ {
+  "id": "q2432",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acromegaly from ectopic GHRH secretion",
+  "concept": "Diagnose peripheral stimulation of somatotroph hyperplasia by integrating diffuse pituitary enlargement with a bronchial neuroendocrine tumor and recovery after lung resection",
+  "asks": "identify the endocrine disorder"
+ },
+ {
+  "id": "q2433",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of the intraislet insulin decrement in insulin-deficient diabetes",
+  "concept": "Distinguish loss of a falling local beta-cell signal from an alpha-cell secretory defect using matched low-glucose perfusions",
+  "asks": "interpret a counterregulatory signal"
+ },
+ {
+  "id": "q2434",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucocorticoid receptor blockade in ACTH-dependent hypercortisolism",
+  "concept": "Explain improved glycemia despite rising ACTH and cortisol by receptor antagonism with interruption of hypothalamic-pituitary feedback",
+  "asks": "infer a drug action"
+ },
+ {
+  "id": "q2435",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Size-dependent interpretation of first-trimester cardiac activity",
+  "concept": "Explain why the same finding is diagnostic in one embryo and indeterminate in another using sonographic size and a validated single-scan criterion",
+  "asks": "developmental size and interpretation of an early scan"
+ },
+ {
+  "id": "q2436",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental growth hormone variant in maternal blood",
+  "concept": "Identify the source of a continuously present maternal growth hormone isoform late in gestation from differential assays and its abrupt postpartum decline",
+  "asks": "cellular source of a gestational hormone"
+ },
+ {
+  "id": "q2437",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Classic dyskeratosis congenita",
+  "concept": "Recognize a telomere biology disorder from progressive marrow failure and mucocutaneous abnormalities across adolescence",
+  "asks": "multisystem cause of marrow failure"
+ },
+ {
+  "id": "q2438",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nitrogen excretion through alternative amino acid conjugation",
+  "concept": "Compare molar nitrogen disposal by benzoate and phenylacetate from the nitrogen content of glycine and glutamine",
+  "asks": "nitrogen balance during pharmacologic scavenging"
+ },
+ {
+  "id": "q2439",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "GCN2 sensing a shortage of an indispensable amino acid",
+  "concept": "Distinguish the kinase responding to reduced tRNA charging from other integrated stress response sensors using nutrient-specific rescue",
+  "asks": "identity of the nutrient-responsive kinase"
+ },
+ {
+  "id": "q2440",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of cyclooxygenase activity after aspirin washout",
+  "concept": "Distinguish replacement of inhibited cyclooxygenase in endothelial cells from persistent loss of thromboxane generation in the same isolated platelets",
+  "asks": "recovery of eicosanoid synthesis"
+ },
+ {
+  "id": "q2441",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Selection of patients who tolerate a drug before cohort enrollment",
+  "concept": "Identify depletion of susceptible patients when a study samples long-term users after early adverse reactions have led to discontinuation",
+  "asks": "interpretation of a prevalent-user study"
+ },
+ {
+  "id": "q2442",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Case-cohort sampling for multiple prospective outcomes",
+  "concept": "Recognize that a baseline subcohort sampled independently of future disease can be reused for separate incident outcomes with design-appropriate analysis",
+  "asks": "sampling design for stored specimens"
+ },
+ {
+  "id": "q2443",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communication access for a hearing aid user in a noisy setting",
+  "concept": "Choose a patient-centered way to improve the signal from a specific speaker after ordinary amplification fails in competing noise",
+  "asks": "response to a request for hearing accommodation"
+ },
+ {
+  "id": "q2444",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Preparing a child to visit a critically ill parent",
+  "concept": "Support a child’s informed choice about an ICU visit through developmentally appropriate sensory preparation, accompaniment and permission to leave",
+  "asks": "family communication before a child visits the ICU"
  }
 ]
