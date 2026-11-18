@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="426" height="249" viewBox="0 0 426 249" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="426" height="249" fill="#fff"/>
+<text x="230" y="18" text-anchor="middle" font-size="14" font-weight="bold">Horizontal gaze position</text>
+<text x="19" y="83" text-anchor="middle" font-size="12" font-weight="bold">A</text>
+<line x1="78" y1="94" x2="396" y2="94" stroke="#aaa" stroke-width="0.6"/>
+<line x1="78" y1="94" x2="78" y2="48.4" stroke="#000" stroke-width="0.7"/>
+<text x="70" y="97" text-anchor="end" font-size="9">0°</text>
+<text x="70" y="59" text-anchor="end" font-size="9">10°</text>
+<path d="M78 94L115.1 94L115.1 56L396 56" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<path d="M78 94L192 94L207.9 71.2L296.4 71.2L311.2 56L396 56" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="19" y="170" text-anchor="middle" font-size="12" font-weight="bold">B</text>
+<line x1="78" y1="181" x2="396" y2="181" stroke="#aaa" stroke-width="0.6"/>
+<line x1="78" y1="181" x2="78" y2="135.4" stroke="#000" stroke-width="0.7"/>
+<text x="70" y="184" text-anchor="end" font-size="9">0°</text>
+<text x="70" y="146" text-anchor="end" font-size="9">10°</text>
+<path d="M78 181L115.1 181L115.1 143L396 143" fill="none" stroke="#555" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<path d="M78 181L192 181L207.9 143L396 143" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<line x1="78" y1="185" x2="78" y2="188" stroke="#000" stroke-width="1.5"/>
+<text x="78" y="200" text-anchor="middle" font-size="9">0</text>
+<line x1="184" y1="185" x2="184" y2="188" stroke="#000" stroke-width="1.5"/>
+<text x="184" y="200" text-anchor="middle" font-size="9">200</text>
+<line x1="290" y1="185" x2="290" y2="188" stroke="#000" stroke-width="1.5"/>
+<text x="290" y="200" text-anchor="middle" font-size="9">400</text>
+<line x1="396" y1="185" x2="396" y2="188" stroke="#000" stroke-width="1.5"/>
+<text x="396" y="200" text-anchor="middle" font-size="9">600</text>
+<text x="230" y="218" text-anchor="middle" font-size="11">Time (ms)</text>
+<line x1="99" y1="234" x2="120" y2="234" stroke="#000" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="126" y="237" text-anchor="start" font-size="10">Target</text>
+<line x1="244" y1="234" x2="265" y2="234" stroke="#000" stroke-width="1.5"/>
+<text x="270" y="237" text-anchor="start" font-size="10">Eye</text>
+</svg>

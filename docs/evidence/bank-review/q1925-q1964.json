@@ -1,0 +1,259 @@
+{
+  "range": [
+    1925,
+    1964
+  ],
+  "reviewedRevision": "3838c63eda016a7ed54add69fad95e648abeb2f4",
+  "reviewedAt": "2026-11-18T15:17:59Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "ae09e6793b17d43a948c63f33c9329f1d330076f46f7c8e1de3cd58e4a8c6fd5",
+  "sourceChecks": {
+    "total": 242,
+    "printedFirstAidPage": 97,
+    "caseOrSupplementalSource": 145
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 45,
+    "quartiles": [
+      74,
+      92,
+      129
+    ],
+    "maximum": 154,
+    "optionMedian": 4.0,
+    "choices": {
+      "5": 26,
+      "6": 8,
+      "4": 6
+    },
+    "figures": 7,
+    "tables": 5,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 3,
+      "cardiovascular": 3,
+      "respiratory-renal": 6,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 3,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q1925",
+      "selected": "E",
+      "reason": "Exchanging the heavier diaper for a lighter one reduced measured gain by 40 g. Breast milk was 560 + 40 = 600 mL; adding 80 mL by bottle yields 680 mL/4 kg = 170 mL/kg."
+    },
+    {
+      "id": "q1926",
+      "selected": "C",
+      "reason": "Stable familial bilateral neutrophil hypolobation with dense mature chromatin, preserved granulation and normal other blood counts is inherited Pelger–Huët anomaly."
+    },
+    {
+      "id": "q1927",
+      "selected": "E",
+      "reason": "Nontemplated N-nucleotide addition at V(D)J coding junctions is mediated by terminal deoxynucleotidyl transferase during marrow lymphocyte maturation."
+    },
+    {
+      "id": "q1928",
+      "selected": "C",
+      "reason": "Sustained fever, splenomegaly, transient rose spots and bacteremia after exposure in South Asia fit enteric fever. Early stool culture can be negative."
+    },
+    {
+      "id": "q1929",
+      "selected": "D",
+      "reason": "Normal cytosolic processing and rescue by providing peptide directly in the ER isolate failure of TAP-dependent peptide import into the ER for class I loading."
+    },
+    {
+      "id": "q1930",
+      "selected": "E",
+      "reason": "The ratio rises from 0.2/8 = 0.025 in A to 1.8/4 = 0.45 in B. Endogenous oleate supplies the omega-9 series, including Mead acid."
+    },
+    {
+      "id": "q1931",
+      "selected": "B",
+      "reason": "The stimulus mimics lengthening of the vibrated muscle. Lengthened biceps signals extension, whereas lengthened triceps signals flexion."
+    },
+    {
+      "id": "q1932",
+      "selected": "D",
+      "reason": "Reinforcement occurs after an unpredictably changing number of responses. Passage of time alone does not advance reinforcement, identifying a variable-ratio schedule."
+    },
+    {
+      "id": "q1933",
+      "selected": "D",
+      "reason": "She selectively loses comprehension and repetition of heard speech, with environmental sound recognition and fluent language through reading and writing preserved. This is pure word deafness."
+    },
+    {
+      "id": "q1934",
+      "selected": "B",
+      "reason": "Trial A stops near 6° after a 10° target step, then makes a corrective movement in the same direction. B's primary saccade reaches the target."
+    },
+    {
+      "id": "q1935",
+      "selected": "C",
+      "reason": "Postinfectious ophthalmoplegia, ataxia and areflexia with preserved limb strength and clear sensorium identify Miller Fisher syndrome."
+    },
+    {
+      "id": "q1936",
+      "selected": "A",
+      "reason": "A tender red streak advancing from a wound toward regional lymph nodes without a thrombosed vein indicates acute lymphangitis along superficial drainage channels."
+    },
+    {
+      "id": "q1937",
+      "selected": "D",
+      "reason": "The superimposed increment is 12 N vs 60 N at rest. Estimated activation is 1 − 12/60 = 80%."
+    },
+    {
+      "id": "q1938",
+      "selected": "E",
+      "reason": "Arginine:glycine amidinotransferase transfers an amidino group from arginine to glycine to form guanidinoacetate. Reduced formation from glycine with preserved use of preformed guanidinoacetate localizes the change to this step."
+    },
+    {
+      "id": "q1939",
+      "selected": "B",
+      "reason": "Marked left axis deviation with qR in I/aVL, rS in inferior leads and QRS below 120 ms is left anterior fascicular block."
+    },
+    {
+      "id": "q1940",
+      "selected": "A",
+      "reason": "At the right boundary, the assisted presystolic pressure is 60 mm Hg, versus 75 mm Hg without assistance, a decrease of 15 mm Hg."
+    },
+    {
+      "id": "q1941",
+      "selected": "C",
+      "reason": "With one apoB-48 per particle, triglyceride content per particle changes by a factor of 2/1.25 = 1.60."
+    },
+    {
+      "id": "q1942",
+      "selected": "D",
+      "reason": "210 mL/min × 240 min = 50.4 L cleared. Dividing by 42 L yields Kt/V = 1.20."
+    },
+    {
+      "id": "q1943",
+      "selected": "C",
+      "reason": "In systemic capillaries, erythrocyte bicarbonate exits to plasma through AE1 in exchange for entering chloride."
+    },
+    {
+      "id": "q1944",
+      "selected": "D",
+      "reason": "The retained kidney filtered 60 mL/min before donation. With the nephron count fixed, 84/60 = 1.40, a 40% increase per nephron."
+    },
+    {
+      "id": "q1945",
+      "selected": "E",
+      "reason": "The smooth slow-growing nodule contains fat and coarse popcorn-type calcification, with benign cartilage and respiratory epithelial clefts, indicating pulmonary hamartoma."
+    },
+    {
+      "id": "q1946",
+      "selected": "B",
+      "reason": "Thiazide causes mild extracellular volume contraction and increases upstream sodium and water reabsorption, reducing water delivery to the vasopressin-insensitive distal nephron."
+    },
+    {
+      "id": "q1947",
+      "selected": "E",
+      "reason": "The later inspiratory baseline is approximately 10 mm Hg instead of zero, as well as displaying a higher expiratory plateau. This indicates inhalation of exhaled CO₂ in the circle system."
+    },
+    {
+      "id": "q1948",
+      "selected": "D",
+      "reason": "A common-source outbreak of self-limited watery gastroenteritis after raw oysters is typical of V. parahaemolyticus."
+    },
+    {
+      "id": "q1949",
+      "selected": "C",
+      "reason": "Luminal glucose and fructose uptake remain intact through their distinct apical transporters; both sugars ordinarily exit through basolateral GLUT2."
+    },
+    {
+      "id": "q1950",
+      "selected": "A",
+      "reason": "Blue light forms more readily eliminated bilirubin photoisomers that can leave in urine or bile despite unchanged hepatic glucuronidation."
+    },
+    {
+      "id": "q1951",
+      "selected": "A",
+      "reason": "A higher glucose concentration for half-maximal velocity with unchanged Vmax reflects decreased apparent glucokinase affinity, raising the glucose-sensing threshold."
+    },
+    {
+      "id": "q1952",
+      "selected": "C",
+      "reason": "Multiple mature germ layers in a sacrococcygeal mass support a teratoma classically linked to residual primitive streak cells."
+    },
+    {
+      "id": "q1953",
+      "selected": "D",
+      "reason": "Straight arteries supply the basal endometrium retained after menses; spiral arteries supply the functional layer shed during menstruation."
+    },
+    {
+      "id": "q1954",
+      "selected": "A",
+      "reason": "Paired medial umbilical ligaments represent obliterated distal umbilical arteries. Their proximal segments remain patent as superior vesical arteries."
+    },
+    {
+      "id": "q1955",
+      "selected": "B",
+      "reason": "Iodotyrosine deiodinase recovers iodide from free MIT and DIT after proteolysis of thyroglobulin. Intact urinary loss of these amino acids localizes failed recycling."
+    },
+    {
+      "id": "q1956",
+      "selected": "D",
+      "reason": "Hepatic glycogen synthase deficiency limits glycogen storage after meals and produces fasting ketotic hypoglycemia. After feeding, impaired glucose storage permits hyperglycemia and diverts carbohydrate toward lactate."
+    },
+    {
+      "id": "q1957",
+      "selected": "B",
+      "reason": "S. gallolyticus subsp. gallolyticus bacteremia or endocarditis is associated with colorectal neoplasia. Iron deficiency provides an additional reason to examine the colon."
+    },
+    {
+      "id": "q1958",
+      "selected": "A",
+      "reason": "RNA polymerase III transcribes 5S independently; 5.8S, 18S and 28S rRNAs are processed from the shared RNA polymerase I precursor."
+    },
+    {
+      "id": "q1959",
+      "selected": "D",
+      "reason": "The donor alone is homozygous for allele X, so its measured fraction estimates donor cell fraction. Donor cells comprise 65% of myeloid cells and 95% of T cells."
+    },
+    {
+      "id": "q1960",
+      "selected": "C",
+      "reason": "Only I has an entire interval strictly between −5 and +5 while excluding zero. II crosses zero and +5, and III extends past +5."
+    },
+    {
+      "id": "q1961",
+      "selected": "D",
+      "reason": "A ten-unit increase contains two five-unit increments, so the adjusted odds ratio is 1.30 squared, or 1.69."
+    },
+    {
+      "id": "q1962",
+      "selected": "B",
+      "reason": "Patient relations provides access to a formal review outside the bedside team. The response also addresses fear of retaliation and arranges timely assistance with ambulation."
+    },
+    {
+      "id": "q1963",
+      "selected": "D",
+      "reason": "An unexpected immunoassay finding is presumptive. Reviewing prescription and nonprescription exposures and obtaining a specific confirmatory assay if the result remains unexplained are appropriate before changing the agreement."
+    },
+    {
+      "id": "q1964",
+      "selected": "A",
+      "reason": "An isolated sense of the deceased person's presence with preserved insight and function can occur during bereavement. Normalize the experience and invite her account and concerns."
+    }
+  ]
+}

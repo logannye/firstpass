@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="229" viewBox="0 0 420 229" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="420" height="229" fill="#fff"/>
+<text x="220" y="18" text-anchor="middle" font-size="14" font-weight="bold">Central aortic pressure</text>
+<line x1="66" y1="176" x2="389.1" y2="176" stroke="#000" stroke-width="1.5"/>
+<line x1="66" y1="176" x2="66" y2="40" stroke="#000" stroke-width="1.5"/>
+<line x1="368" y1="37" x2="368" y2="176" stroke="#777" stroke-width="1.5" stroke-dasharray="2 3"/>
+<text x="217" y="38" text-anchor="middle" font-size="10">Diastole</text>
+<text x="16" y="110" text-anchor="middle" font-size="10" transform="rotate(-90 16 110)">Pressure (mm Hg)</text>
+<line x1="62" y1="176" x2="66" y2="176" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="179" text-anchor="end" font-size="10">50</text>
+<line x1="62" y1="159" x2="66" y2="159" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="162" text-anchor="end" font-size="10">60</text>
+<line x1="62" y1="133.5" x2="66" y2="133.5" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="136.5" text-anchor="end" font-size="10">75</text>
+<line x1="62" y1="108" x2="66" y2="108" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="111" text-anchor="end" font-size="10">90</text>
+<line x1="62" y1="82.5" x2="66" y2="82.5" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="85.5" text-anchor="end" font-size="10">105</text>
+<line x1="62" y1="57" x2="66" y2="57" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="60" text-anchor="end" font-size="10">120</text>
+<text x="66" y="191" text-anchor="middle" font-size="10">Valve closure</text>
+<text x="368" y="191" text-anchor="middle" font-size="10">Next ejection</text>
+<path d="M66 108L69 108.3L72 108.5L75.1 108.8L78.1 109L81.1 109.3L84.1 109.5L87.1 109.8L90.2 110L93.2 110.3L96.2 110.6L99.2 110.8L102.2 111.1L105.3 111.3L108.3 111.6L111.3 111.8L114.3 112.1L117.3 112.3L120.4 112.6L123.4 112.8L126.4 113.1L129.4 113.4L132.4 113.6L135.5 113.9L138.5 114.1L141.5 114.4L144.5 114.6L147.5 114.9L150.6 115.1L153.6 115.4L156.6 115.7L159.6 115.9L162.6 116.2L165.7 116.4L168.7 116.7L171.7 116.9L174.7 117.2L177.7 117.4L180.8 117.7L183.8 117.9L186.8 118.2L189.8 118.5L192.8 118.7L195.9 119L198.9 119.2L201.9 119.5L204.9 119.7L207.9 120L211 120.2L214 120.5L217 120.8L220 121L223 121.3L226.1 121.5L229.1 121.8L232.1 122L235.1 122.3L238.1 122.5L241.2 122.8L244.2 123L247.2 123.3L250.2 123.6L253.2 123.8L256.3 124.1L259.3 124.3L262.3 124.6L265.3 124.8L268.3 125.1L271.4 125.3L274.4 125.6L277.4 125.9L280.4 126.1L283.4 126.4L286.5 126.6L289.5 126.9L292.5 127.1L295.5 127.4L298.5 127.6L301.6 127.9L304.6 128.1L307.6 128.4L310.6 128.7L313.6 128.9L316.7 129.2L319.7 129.4L322.7 129.7L325.7 129.9L328.7 130.2L331.8 130.4L334.8 130.7L337.8 131L340.8 131.2L343.8 131.5L346.9 131.7L349.9 132L352.9 132.2L355.9 132.5L358.9 132.7L362 133L365 133.2L368 133.5" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<path d="M66 108L69 102L72 96.1L75.1 90.4L78.1 84.8L81.1 79.5L84.1 74.6L87.1 70L90.2 65.8L93.2 62.2L96.2 59L99.2 56.4L102.2 54.5L105.3 53.1L108.3 52.4L111.3 52.3L114.3 54.2L117.3 56L120.4 57.7L123.4 59.4L126.4 61.1L129.4 62.8L132.4 64.4L135.5 65.9L138.5 67.5L141.5 69L144.5 70.4L147.5 71.9L150.6 73.3L153.6 74.6L156.6 76L159.6 77.3L162.6 78.6L165.7 79.8L168.7 81L171.7 82.3L174.7 83.4L177.7 84.6L180.8 85.7L183.8 86.8L186.8 87.9L189.8 89L192.8 90L195.9 91L198.9 92L201.9 93L204.9 94L207.9 94.9L211 95.8L214 96.7L217 97.6L220 98.5L223 99.3L226.1 100.2L229.1 101L232.1 101.8L235.1 102.6L238.1 103.4L241.2 104.2L244.2 104.9L247.2 105.6L250.2 106.4L253.2 107.1L256.3 107.8L259.3 108.5L262.3 109.2L265.3 109.8L268.3 110.5L271.4 111.1L274.4 111.7L277.4 112.4L280.4 113L283.4 113.6L286.5 114.2L289.5 114.8L292.5 115.4L295.5 115.9L298.5 116.5L301.6 117L304.6 117.6L307.6 118.1L310.6 118.6L313.6 119.2L316.7 121.4L319.7 123.6L322.7 125.8L325.7 128L328.7 130.2L331.8 132.4L334.8 134.7L337.8 136.9L340.8 139.1L343.8 141.3L346.9 143.5L349.9 145.7L352.9 147.9L355.9 150.1L358.9 152.4L362 154.6L365 156.8L368 159" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<line x1="84" y1="212" x2="110" y2="212" stroke="#000" stroke-width="1.5"/>
+<text x="116" y="216" text-anchor="start" font-size="10">Assisted</text>
+<line x1="229" y1="212" x2="254" y2="212" stroke="#000" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="260" y="216" text-anchor="start" font-size="10">Unassisted</text>
+</svg>
