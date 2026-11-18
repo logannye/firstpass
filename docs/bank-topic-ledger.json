@@ -8990,5 +8990,325 @@
   "diagnosis": "Specific consent for a clinical photograph used in teaching",
   "concept": "Seek separate voluntary permission for teaching photography, discuss audience and privacy, and distinguish refusal from decisions about clinical care",
   "asks": "physician response"
+ },
+ {
+  "id": "q1125",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effects of human milk oligosaccharides on the developing infant gut",
+  "concept": "Nondigested human milk oligosaccharides can nourish selected colonic bacteria in early infancy and thereby alter fermentation products",
+  "asks": "nutritional function"
+ },
+ {
+  "id": "q1126",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bernard-Soulier syndrome",
+  "concept": "Inherited macrothrombocytopenia with absent ristocetin-mediated agglutination that normal plasma cannot correct indicates defective platelet glycoprotein Ib",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1127",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Affinity maturation after repeat antigen exposure",
+  "concept": "A lower antigen concentration for half-occupancy of otherwise comparable monovalent antibody fragments reflects increased affinity arising from variable-region mutation and selection",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1128",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Visceral leishmaniasis",
+  "concept": "Fever, splenomegaly and multilineage cytopenias after endemic exposure with macrophage amastigotes containing a nucleus and kinetoplast suggest visceral leishmaniasis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1129",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant blood and neurologic responses to folate in dietary cobalamin depletion",
+  "concept": "Folate alone can improve megaloblastic anemia while methylmalonate accumulation and neurological cobalamin deficiency persist",
+  "asks": "metabolic finding"
+ },
+ {
+  "id": "q1130",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ipsilateral limb incoordination after a lateral cerebellar lesion",
+  "concept": "A unilateral lateral cerebellar hemisphere lesion impairs coordination of limbs on the same side and produces dysmetria despite preserved strength",
+  "asks": "neurologic finding"
+ },
+ {
+  "id": "q1131",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Agoraphobia",
+  "concept": "Fear of situations where escape or help may be difficult, spanning public transportation, crowds and being away from home alone, supports agoraphobia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1132",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Autonomic dysreflexia from bladder distention after spinal cord injury",
+  "concept": "A noxious stimulus below a chronic high thoracic cord lesion can trigger poorly restrained spinal sympathetic vasoconstriction, causing hypertension with baroreflex slowing of the heart",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1133",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lingual nerve injury distal to its union with chorda tympani",
+  "concept": "Combined loss of general sensation and taste on the anterior ipsilateral tongue after mandibular molar surgery implicates the lingual nerve carrying chorda tympani fibers",
+  "asks": "injured nerve"
+ },
+ {
+  "id": "q1134",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intellectualization in response to a threatening diagnosis",
+  "concept": "Exclusive focus on technical analysis to avoid the emotional impact of an acknowledged illness exemplifies intellectualization",
+  "asks": "defense mechanism"
+ },
+ {
+  "id": "q1135",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Erythema multiforme following herpes labialis",
+  "concept": "Fixed acral lesions with a dusky center, lighter ring and erythematous outer rim following a cold sore favor erythema multiforme",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1136",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Whirlpool-associated folliculitis",
+  "concept": "A short-lived cluster of follicle-centered pustules concentrated under swimwear after shared warm-water exposure identifies Pseudomonas folliculitis",
+  "asks": "organism"
+ },
+ {
+  "id": "q1137",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Central slip injury with boutonnière deformity",
+  "concept": "Flexion of the proximal interphalangeal joint with relative hyperextension at the distal joint localizes an extensor mechanism injury to the central slip",
+  "asks": "structure"
+ },
+ {
+  "id": "q1138",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endochondral ossification in a healing fracture",
+  "concept": "Formation of woven bone on persisting calcified cartilage spicules identifies endochondral replacement of a soft callus, distinct from periosteal intramembranous bone formation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1139",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Enterosalivary processing of dietary nitrate",
+  "concept": "Reduction of dietary nitrate to nitrite by oral bacteria supplies a route to vasodilatory nitric oxide independent of direct nitric oxide synthase activity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1140",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pulmonary-to-systemic flow ratio in a left-to-right shunt",
+  "concept": "Apply oxygen mass balance across the systemic and pulmonary circulations to calculate Qp/Qs from oxygen contents before and after a left-to-right shunt",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1141",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Circumferential stress in arterial walls",
+  "concept": "At a common pressure, rank thin-walled cylindrical arterial segments by lumen radius divided by wall thickness",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1142",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nutcracker syndrome with left gonadal collateral drainage",
+  "concept": "Hematuria, left flank pain and a new left-sided varicocele with focal acceleration of venous flow at the aortomesenteric crossing identify symptomatic renal vein compression",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1143",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Repair of the alveolar lining after diffuse lung injury",
+  "concept": "Type II pneumocytes proliferate and differentiate into thin type I cells to restore alveolar epithelial coverage after diffuse alveolar damage",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1144",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary phosphate bioavailability in chronic kidney disease",
+  "concept": "At equal phosphorus intake, soluble inorganic phosphate additives supply more absorbable phosphate than seed phosphorus bound in phytate, increasing net intestinal uptake",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1145",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gas exchange during isocaloric replacement of carbohydrate by fat",
+  "concept": "A fall in nonprotein CO₂ production relative to O₂ consumption toward 0.70 indicates predominant oxidation of fat rather than carbohydrate",
+  "asks": "metabolic shift"
+ },
+ {
+  "id": "q1146",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucose-driven osmotic diuresis",
+  "concept": "A high urine osmolality together with a high daily urine volume and glycosuria identifies excess obligatory water loss accompanying urinary osmoles",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1147",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of gluten avoidance on celiac serology",
+  "concept": "Removal of dietary gluten can reduce tissue-transglutaminase antibody concentrations and the sensitivity of subsequent diagnostic serology",
+  "asks": "test interpretation"
+ },
+ {
+  "id": "q1148",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gastric gastrointestinal stromal tumor",
+  "concept": "A spindle-cell gastric muscularis propria tumor expressing KIT and DOG1 favors a gastrointestinal stromal tumor over smooth-muscle or neural lesions",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1149",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Enterobiasis in siblings",
+  "concept": "Predominantly nocturnal perianal pruritus and asymmetric eggs recovered from perianal skin identify Enterobius vermicularis",
+  "asks": "causal-agent"
+ },
+ {
+  "id": "q1150",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Referred shoulder pain from diaphragmatic peritoneal irritation",
+  "concept": "Phrenic afferents from the central diaphragmatic peritoneum converge on cervical segments also receiving sensory input from the shoulder region",
+  "asks": "spinal level"
+ },
+ {
+  "id": "q1151",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Steroidogenic acute regulatory protein and mitochondrial cholesterol transport",
+  "concept": "Bypass of impaired steroidogenesis by a freely accessible hydroxylated cholesterol substrate with otherwise functional CYP11A1 points to deficient delivery of cholesterol to the inner mitochondrial membrane",
+  "asks": "cellular step"
+ },
+ {
+  "id": "q1152",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anterior vaginal wall support in cystocele",
+  "concept": "Inferior displacement of the bladder against the anterior vaginal wall implicates loss of the pubocervical fascial support",
+  "asks": "supporting structure"
+ },
+ {
+  "id": "q1153",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correction for dilution in bilateral adrenal venous sampling",
+  "concept": "Side-specific aldosterone-to-cortisol ratios localize unilateral excess secretion when uncorrected aldosterone concentrations are misleading because of unequal dilution",
+  "asks": "laterality"
+ },
+ {
+  "id": "q1154",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal respiratory alkalosis during normal pregnancy",
+  "concept": "Progesterone-driven increases in alveolar ventilation lower arterial CO₂, with renal bicarbonate loss producing the expected steady gestational acid-base pattern",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1155",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preferential streaming of placental oxygenated blood through the fetal atria",
+  "concept": "In fetal circulation, relatively oxygen-rich inferior caval blood is directed across the interatrial opening and toward the ascending aorta",
+  "asks": "structure"
+ },
+ {
+  "id": "q1156",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dialytic amino acid losses and dietary protein needs",
+  "concept": "Maintenance hemodialysis removes circulating amino acids into the effluent and thereby increases the need to replace amino acid nitrogen from dietary protein",
+  "asks": "nutritional mechanism"
+ },
+ {
+  "id": "q1157",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Human monocytic ehrlichiosis",
+  "concept": "Tick exposure followed by fever, leukopenia, thrombocytopenia, aminotransferase elevations, and morulae in monocytes suggests Ehrlichia chaffeensis",
+  "asks": "causal-agent"
+ },
+ {
+  "id": "q1158",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recombination fraction using known parental marker phase",
+  "concept": "Offspring whose inherited disease variant and marker allele differ from the transmitting parent’s original combinations count as recombinants among informative transmissions",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1159",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Secondary concentration peak through enterohepatic recycling",
+  "concept": "A conjugated metabolite excreted in bile can be deconjugated in the gut, allowing parent drug to reenter the circulation after an intravenous dose",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1160",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Immortal time bias in classification by later treatment use",
+  "concept": "Assigning time before treatment begins to a group defined by surviving long enough to initiate treatment gives that group a guaranteed period of survival",
+  "asks": "bias"
+ },
+ {
+  "id": "q1161",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Disease-specific case-fatality proportion",
+  "concept": "The proportion of diagnosed patients dying of a disease counts deaths attributed to that disease over all cases during the defined episode",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1162",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Exploring spiritual distress during serious illness",
+  "concept": "Elicit how the patient understands an expression of spiritual distress and ask what support would be meaningful without imposing the clinician’s beliefs",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1163",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Redirecting medical communication from personal social media",
+  "concept": "Set a clear professional boundary while providing a usable clinical communication route that meets the patient’s need for follow-up",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1164",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Limiting an employer letter to an authorized functional accommodation",
+  "concept": "Document the work limitation and its expected duration within the patient’s authorization while keeping an unnecessary diagnosis confidential",
+  "asks": "physician response"
  }
 ]
