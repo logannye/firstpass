@@ -163,7 +163,7 @@ published record is silent. Revise them here, not in code comments.
 | Discipline tags | every item carries `disciplines: [...]`, one to three, and the bank lands inside every published range | published; gated by `test/unit/questions.test.mjs`, which names the rows still short |
 | Bank size | at least 280, so one simulated day never repeats | the form |
 | Options per item | not uniform: mostly five, with some four-option and some six-or-more items, including arrow tables | published minimum is four; samples show five and six |
-| Images | a real minority of items carry one | "a portion" is published; zero is not a portion |
+| Images | choose an exhibit when interpreting it advances the objective. Use authentic public-domain clinical images for photographed or acquired findings and original figures for schematic tasks | the [visual authoring guide](STEP1-VISUAL-AUTHORING.md) documents the released examples and the review required for the item and its explanation |
 | Tabular laboratory data | present in a real minority of vignettes | the Lab Values panel exists to be used |
 | Key not cued by length | key is the longest option in about 1 in N items for N options | house rule |
 | Keyed letters | roughly even | house rule |
