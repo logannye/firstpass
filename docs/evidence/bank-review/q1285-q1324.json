@@ -1,0 +1,259 @@
+{
+  "range": [
+    1285,
+    1324
+  ],
+  "reviewedRevision": "3e925ebbafb7cfcdc01cbe0b1675680ad25c9106",
+  "reviewedAt": "2026-11-18T12:00:46Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "6f2ad0395d3f6d336115341326efa476358d39f0c8ee34a971caec744dd01c97",
+  "sourceChecks": {
+    "total": 233,
+    "printedFirstAidPage": 177,
+    "caseOrSupplementalSource": 56
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 43,
+    "quartiles": [
+      73,
+      99,
+      139
+    ],
+    "maximum": 157,
+    "optionMedian": 4,
+    "choices": {
+      "5": 31,
+      "4": 8,
+      "6": 1
+    },
+    "figures": 8,
+    "tables": 2,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 3,
+      "cardiovascular": 3,
+      "respiratory-renal": 6,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 3,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q1285",
+      "selected": "C",
+      "reason": "Poor milk transfer delays stool and bilirubin elimination. More unconjugated bilirubin is reabsorbed from the gut, increasing enterohepatic circulation."
+    },
+    {
+      "id": "q1286",
+      "selected": "B",
+      "reason": "Glucocorticoid-induced demargination moves existing segmented neutrophils from the endothelium into the sampled circulating pool within hours."
+    },
+    {
+      "id": "q1287",
+      "selected": "C",
+      "reason": "The dipstick underdetects light chains. Monoclonal urinary κ light chains, anemia, renal impairment and destructive bone lesions support light-chain multiple myeloma."
+    },
+    {
+      "id": "q1288",
+      "selected": "D",
+      "reason": "The short half-life of the vitamin K-dependent anticoagulant protein C causes an early fall in its activity after warfarin initiation."
+    },
+    {
+      "id": "q1289",
+      "selected": "B",
+      "reason": "Unpasteurized goat cheese, prolonged fever, sweating, hepatosplenomegaly and sacroiliitis favor brucellosis due to B. melitensis."
+    },
+    {
+      "id": "q1290",
+      "selected": "A",
+      "reason": "The classical pathway cannot lyse cells but the alternative pathway is preserved. Among the options only C2 is required specifically by the classical assay."
+    },
+    {
+      "id": "q1291",
+      "selected": "B",
+      "reason": "Travel with loss of autobiographical identity after trauma, while retaining new information and purposeful behavior, indicates dissociative amnesia with fugue."
+    },
+    {
+      "id": "q1292",
+      "selected": "C",
+      "reason": "Raised body temperature can cause transient conduction block in previously demyelinated optic fibers, the Uhthoff phenomenon."
+    },
+    {
+      "id": "q1293",
+      "selected": "B",
+      "reason": "A distal motor axon remains briefly excitable after transection. Wallerian degeneration explains the declining compound response despite continued direct muscle excitability."
+    },
+    {
+      "id": "q1294",
+      "selected": "C",
+      "reason": "Daily displacement of the melatonin/sleep cycle indicates failed photoentrainment. Retinal ganglion cells project to the suprachiasmatic nucleus through the retinohypothalamic tract."
+    },
+    {
+      "id": "q1295",
+      "selected": "B",
+      "reason": "Aspartame contains phenylalanine, which is released on digestion."
+    },
+    {
+      "id": "q1296",
+      "selected": "D",
+      "reason": "Painful grouped clear distal-finger vesicles after contact with orolabial herpes are characteristic of herpetic whitlow."
+    },
+    {
+      "id": "q1297",
+      "selected": "E",
+      "reason": "Superior joint-space loss, sclerosis and marginal osteophytes indicate advanced osteoarthritis. The upward reaction from the contralateral cane opposes the body-weight adduction moment, reducing the required abductor moment."
+    },
+    {
+      "id": "q1298",
+      "selected": "A",
+      "reason": "Recurrent reversible hypokalemic weakness after rest and carbohydrate intake, with family history, renal potassium conservation and normal thyroid tests, indicates familial hypokalemic periodic paralysis."
+    },
+    {
+      "id": "q1299",
+      "selected": "B",
+      "reason": "Apical displacement of tricuspid septal and posterior leaflets, atrialization of right ventricle, regurgitation and an atrial right-to-left shunt identify Ebstein anomaly."
+    },
+    {
+      "id": "q1300",
+      "selected": "C",
+      "reason": "Phosphorylation of phospholamban relieves inhibition of SERCA, increasing sarcoplasmic reticulum calcium uptake and accelerating relaxation."
+    },
+    {
+      "id": "q1301",
+      "selected": "A",
+      "reason": "Coronary sinus lactate is below arterial concentration at rest, indicating extraction, but above it during pacing, indicating release."
+    },
+    {
+      "id": "q1302",
+      "selected": "D",
+      "reason": "C is the equal-pressure point. At D, intraluminal pressure is +16 and pleural pressure is +20 cm H₂O, giving compressive transmural pressure of −4."
+    },
+    {
+      "id": "q1303",
+      "selected": "C",
+      "reason": "Increased vasa recta flow washes NaCl and urea out of the medullary interstitium, reducing the gradient available to concentrate urine."
+    },
+    {
+      "id": "q1304",
+      "selected": "B",
+      "reason": "Activation of NCC during potassium restriction increases NaCl reabsorption in the distal convoluted tubule, reducing sodium delivery for electrogenic uptake and potassium secretion farther downstream."
+    },
+    {
+      "id": "q1305",
+      "selected": "A",
+      "reason": "Removal of protein-free fluid increases capillary oncotic pressure (curve B). With the other pressures held constant, outward net filtration pressure falls from 15 to 5 mm Hg."
+    },
+    {
+      "id": "q1306",
+      "selected": "C",
+      "reason": "At neutral balance 150 mmol excreted per day corresponds to 150 × 23 mg = 3.45 g of elemental sodium consumed daily."
+    },
+    {
+      "id": "q1307",
+      "selected": "B",
+      "reason": "Conjunctivitis followed by afebrile staccato cough, interstitial changes and eosinophilia in a young infant is characteristic of perinatally acquired C. trachomatis."
+    },
+    {
+      "id": "q1308",
+      "selected": "C",
+      "reason": "The low-power field shows branching epithelial or myoepithelial elements set in abundant myxoid stroma, consistent with a pleomorphic adenoma."
+    },
+    {
+      "id": "q1309",
+      "selected": "A",
+      "reason": "Plant sterols compete with cholesterol for incorporation into mixed micelles, reducing cholesterol available at the enterocyte surface."
+    },
+    {
+      "id": "q1310",
+      "selected": "B",
+      "reason": "The inferior pancreaticoduodenal artery arises from the SMA and communicates with the superior pancreaticoduodenal branches of the gastroduodenal artery."
+    },
+    {
+      "id": "q1311",
+      "selected": "A",
+      "reason": "Diffuse villous swelling, circumferential trophoblastic proliferation and duplicated paternal alleles without maternal nuclear alleles indicate a monospermic androgenetic complete mole."
+    },
+    {
+      "id": "q1312",
+      "selected": "B",
+      "reason": "Deficient post-fusion secretion from submembranous oocyte vesicles identifies impaired cortical granule exocytosis and failure of the zona block to additional sperm binding."
+    },
+    {
+      "id": "q1313",
+      "selected": "D",
+      "reason": "POMC gives rise to ACTH and melanocortin peptides. Deficiency can produce central hypocortisolism, severe hyperphagic obesity and red hair."
+    },
+    {
+      "id": "q1314",
+      "selected": "C",
+      "reason": "The contralateral zona glomerulosa remains regulated mainly by angiotensin II and potassium, whereas loss of ACTH trophic support causes fasciculata and reticularis atrophy."
+    },
+    {
+      "id": "q1315",
+      "selected": "D",
+      "reason": "Bilateral solid ovarian masses infiltrated by signet-ring cells plus diffuse gastric wall thickening favor a gastric primary with Krukenberg metastases."
+    },
+    {
+      "id": "q1316",
+      "selected": "B",
+      "reason": "Excess iodine can suppress fetal thyroid hormone synthesis by inhibiting organification of iodine into thyroglobulin, causing low free T4 and elevated TSH."
+    },
+    {
+      "id": "q1317",
+      "selected": "A",
+      "reason": "Migratory polyarthralgias, flexor tenosynovitis and sparse distal pustules fit the arthritis-dermatitis syndrome of disseminated gonococcal infection."
+    },
+    {
+      "id": "q1318",
+      "selected": "D",
+      "reason": "The semilog plot shows a fall from 64 to about 15 mg/L by hour one, despite retention of over 95% of the unchanged dose in the body. Redistribution out of plasma explains the disparity."
+    },
+    {
+      "id": "q1319",
+      "selected": "B",
+      "reason": "Activated macrophages fuse around retained suture to form multinucleated foreign-body giant cells."
+    },
+    {
+      "id": "q1320",
+      "selected": "C",
+      "reason": "The visual roster shows three newly ill among eight initially susceptible contacts (three newly ill plus five who remained well). The secondary attack percentage is 37.5%."
+    },
+    {
+      "id": "q1321",
+      "selected": "D",
+      "reason": "The primary care sample contains more early-stage cases. Similar positivity at comparable disease severity suggests a spectrum effect on sensitivity."
+    },
+    {
+      "id": "q1322",
+      "selected": "C",
+      "reason": "Requesting a complete interpretation and speaking in manageable segments allows direct, accurate patient communication without allowing the interpreter to choose which clinical details matter."
+    },
+    {
+      "id": "q1323",
+      "selected": "D",
+      "reason": "A positive margin means tumor cells reach the specimen edge. Residual local tumor is possible, while the margin cannot establish distant spread."
+    },
+    {
+      "id": "q1324",
+      "selected": "D",
+      "reason": "Separate limited proxy credentials support the requested assistance and restrict access to messages according to the patient's stated preferences."
+    }
+  ]
+}

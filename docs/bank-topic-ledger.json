@@ -10270,5 +10270,325 @@
   "diagnosis": "Privacy during evaluation of a patient in custody",
   "concept": "Arrange a confidential medical history when feasible while acknowledging security needs and avoiding absolute promises about disclosure",
   "asks": "physician response"
+ },
+ {
+  "id": "q1285",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Suboptimal milk intake and neonatal jaundice",
+  "concept": "Connect low intake and delayed stool passage with increased intestinal reabsorption of unconjugated bilirubin",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1286",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucocorticoid-associated neutrophilia",
+  "concept": "Infer redistribution of mature neutrophils after glucocorticoid administration from a rapid isolated rise in circulating segmented neutrophils",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1287",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Light-chain multiple myeloma with discordant urine protein measures",
+  "concept": "Recognize monoclonal free light chain production despite weak urine albumin dipstick and no large intact serum immunoglobulin spike",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1288",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early imbalance after starting a vitamin K antagonist",
+  "concept": "Identify protein C as an endogenous anticoagulant whose rapid loss can precede clearance of prothrombin",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1289",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Brucellosis with osteoarticular involvement",
+  "concept": "Identify prolonged undulating fever and sacroiliac disease following a shared unpasteurized goat-milk product exposure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1290",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Functional localization of a complement pathway defect",
+  "concept": "Use preserved alternative pathway function and absent classical pathway hemolysis to localize an early classical component defect",
+  "asks": "finding"
+ },
+ {
+  "id": "q1291",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dissociative amnesia with dissociative fugue",
+  "concept": "Distinguish loss of autobiographical identity with apparently purposeful travel and preserved new learning from amnestic and mood disorders",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1292",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Heat-induced recurrence of a demyelinating deficit",
+  "concept": "Identify transient conduction block in previously demyelinated fibers from brief reproduction of old neurologic deficits with warming",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1293",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time course of distal axonal degeneration",
+  "concept": "Infer Wallerian degeneration from transient preservation and later loss of a motor response after stimulation distal to complete nerve interruption",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1294",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Photic synchronization of the circadian rhythm",
+  "concept": "Identify retinal input to the hypothalamic clock from a persistent free-running sleep rhythm despite external light cycles",
+  "asks": "structure"
+ },
+ {
+  "id": "q1295",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phenylalanine exposure from a nonnutritive sweetener",
+  "concept": "Identify an amino acid-containing sweetener as an unrecognized phenylalanine source despite stable intake of intact protein",
+  "asks": "cause"
+ },
+ {
+  "id": "q1296",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Herpetic whitlow",
+  "concept": "Recognize painful monomorphic grouped finger vesicles with a prodrome and absent drainable pulp abscess",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1297",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contralateral cane mechanics in unilateral hip osteoarthritis",
+  "concept": "Explain reduced hip abductor demand from a cane-generated external abduction moment during stance on the painful hip",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1298",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial hypokalemic periodic paralysis after carbohydrate loading",
+  "concept": "Distinguish a meal-triggered skeletal muscle channelopathy from potassium depletion and neuromuscular junction disease using episodic weakness and interictal recovery",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1299",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ebstein anomaly of the tricuspid valve",
+  "concept": "Recognize apical displacement of the tricuspid leaflets with atrialization of the proximal right ventricle and interatrial shunting",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1300",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accelerated myocardial relaxation during adrenergic stimulation",
+  "concept": "Connect quicker cytosolic calcium decay after beta stimulation to relief of phospholamban inhibition of the sarcoplasmic reticulum pump",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1301",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net myocardial lactate release during demand ischemia",
+  "concept": "Use paired arterial and coronary sinus lactate concentrations to recognize a change in net myocardial substrate flux",
+  "asks": "finding"
+ },
+ {
+  "id": "q1302",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dynamic airway compression during forced expiration",
+  "concept": "Identify negative airway transmural pressure from local intraluminal and pleural pressures along a forced expiratory airway",
+  "asks": "structure"
+ },
+ {
+  "id": "q1303",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of the medullary concentrating gradient with increased vasa recta perfusion",
+  "concept": "Predict greater vascular removal of medullary solute after a selective increase in medullary flow at unchanged tubular transport and ADH",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1304",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distal sodium transport during dietary potassium restriction",
+  "concept": "Identify increased thiazide-sensitive sodium reabsorption as an adaptation to potassium restriction that reduces distal sodium delivery for potassium secretion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1305",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glomerular oncotic pressure along the capillary",
+  "concept": "Read three glomerular pressure profiles to determine why filtration pressure falls as protein concentration rises between afferent and efferent ends",
+  "asks": "paired physiologic interpretation"
+ },
+ {
+  "id": "q1306",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Daily sodium intake estimated from complete urine collections",
+  "concept": "Convert a steady-state 24-hour urine sodium amount to dietary sodium mass under an explicit negligible-nonrenal-loss assumption",
+  "asks": "intake calculation"
+ },
+ {
+  "id": "q1307",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chlamydial pneumonia in early infancy",
+  "concept": "Afebrile repetitive cough, prior neonatal conjunctivitis, hyperinflation and eosinophilia support perinatally acquired Chlamydia trachomatis pneumonia",
+  "asks": "causal agent"
+ },
+ {
+  "id": "q1308",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pleomorphic adenoma of a salivary gland",
+  "concept": "Integrate a parotid mass with epithelial and stromal elements in an authentic specimen to diagnose a benign mixed salivary neoplasm",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1309",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary phytosterols and intestinal cholesterol uptake",
+  "concept": "Localize the effect of plant sterols on dietary cholesterol to solubilization in intestinal mixed micelles before epithelial uptake",
+  "asks": "nutrient absorption mechanism"
+ },
+ {
+  "id": "q1310",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreaticoduodenal collaterals in celiac artery stenosis",
+  "concept": "Follow retrograde collateral flow from the superior mesenteric artery to the gastroduodenal and common hepatic arteries around the head of the pancreas",
+  "asks": "arterial anatomy"
+ },
+ {
+  "id": "q1311",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paternal-only diploidy in a complete hydatidiform mole",
+  "concept": "Use paired parental markers and chromosome count to identify duplication of a haploid paternal genome in a diploid complete mole",
+  "asks": "fertilization mechanism"
+ },
+ {
+  "id": "q1312",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postfertilization zona changes that limit polyspermy",
+  "concept": "Entry of additional sperm after successful fusion with the first implicates the egg cortical granule response that modifies the zona pellucida",
+  "asks": "fertilization event"
+ },
+ {
+  "id": "q1313",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proopiomelanocortin precursor deficiency",
+  "concept": "A shared precursor links low ACTH, altered pigmentation and severe early hyperphagic obesity",
+  "asks": "peptide precursor"
+ },
+ {
+  "id": "q1314",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective adrenal cortical atrophy with autonomous cortisol production",
+  "concept": "Prolonged ACTH suppression atrophies cortisol- and androgen-producing zones while relatively preserving angiotensin-regulated zona glomerulosa",
+  "asks": "tissue response"
+ },
+ {
+  "id": "q1315",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric carcinoma presenting with bilateral ovarian metastases",
+  "concept": "Use bilateral solid ovarian lesions with infiltrating mucin-filled signet-ring cells and a rigid poorly distensible stomach to identify a gastrointestinal primary",
+  "asks": "primary site"
+ },
+ {
+  "id": "q1316",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neonatal thyroid suppression after sustained excess maternal dietary iodine",
+  "concept": "Connect extreme iodine intake to persistent inhibition of organification in the immature fetal thyroid",
+  "asks": "nutritional mechanism"
+ },
+ {
+  "id": "q1317",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Disseminated gonococcal arthritis-dermatitis syndrome",
+  "concept": "Integrate migratory joint pain, flexor tenosynovitis and sparse distal pustules in an adult without symptomatic genital infection",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1318",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early plasma decline after an intravenous bolus",
+  "concept": "Compare a steep early plasma concentration fall with negligible whole-body loss to identify redistribution into tissues",
+  "asks": "pharmacokinetic mechanism"
+ },
+ {
+  "id": "q1319",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Foreign-body giant cells at a retained suture",
+  "concept": "Infer macrophage fusion from sterile multinucleated cells surrounding retained surgical suture material",
+  "asks": "cellular mechanism"
+ },
+ {
+  "id": "q1320",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Household secondary attack proportion",
+  "concept": "Calculate new illness among initially susceptible exposed household contacts after excluding primary cases and immune contacts",
+  "asks": "secondary attack proportion"
+ },
+ {
+  "id": "q1321",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Spectrum effect on diagnostic sensitivity",
+  "concept": "Explain performance loss in a clinic with milder cases despite uniform verification and an identical test threshold",
+  "asks": "diagnostic study interpretation"
+ },
+ {
+  "id": "q1322",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Maintaining complete medical interpretation",
+  "concept": "Address a conspicuously abbreviated interpretation while keeping the patient engaged and preserving complete symptom information",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1323",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a positive surgical margin",
+  "concept": "Describe tumor at the cut edge in plain language and distinguish possible residual local disease from a conclusion about distant spread",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1324",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Granular proxy access for a patient portal",
+  "concept": "Match a capacitated adult’s desired caregiver role to authorized limited proxy access using a separately identified account",
+  "asks": "physician response"
  }
 ]

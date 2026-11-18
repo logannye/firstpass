@@ -4477,6 +4477,155 @@ function enzymeActivity1284() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="430" height="257" viewBox="0 0 430 257" role="img" aria-label="Activities as percent of normal: normal/normal 100, normal/empty 51, normal/variant 13, variant/empty 2."><rect width="430" height="257" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#263e4a"><text x="215" y="26" text-anchor="middle" font-size="16" font-weight="bold">Enzyme activity by expressed copies</text><path d="M136 53v147" stroke="#6c808a"/>' + bars + '<text x="215" y="233" text-anchor="middle">Activity (% of normal + normal)</text></g></svg>';
 }
 
+function pathwayLysis1324() {
+  const b = [text(232, 18, 'Complement-mediated erythrocyte lysis', {
+    bold: true,
+    size: 15
+  })];
+  for (const [i, label] of ['Classical assay', 'Alternative assay'].entries()) {
+    const x = t => 54 + i * 209 + 148 * t,
+      y = v => 171 - 100 * v;
+    b.push(text(x(.5), 42, label, {
+      size: 12,
+      bold: true
+    }), line(x(0), 54, x(0), 171), line(x(0), 171, x(1.05), 171));
+    for (const v of [0, .5, 1]) b.push(line(x(0) - 4, y(v), x(0), y(v)), text(x(0) - 8, y(v) + 3, String(100 * v), {
+      size: 10,
+      anchor: 'end'
+    }));
+    for (let k = 0; k <= 2; k++) b.push(line(x(k / 2), 171, x(k / 2), 175), text(x(k / 2), 189, ['0', '0.5', '1.0'][k], {
+      size: 10
+    }));
+    for (const patient of [false, true]) {
+      const pts = [];
+      for (let k = 0; k <= 50; k++) {
+        const t = k / 50,
+          v = patient && i === 0 ? .015 * t : (patient ? .96 : 1) * (1 - Math.exp(-4.4 * t * t));
+        pts.push([x(t), y(v)]);
+      }
+      const d = pts.map(([a, c], j) => (j ? 'L' : 'M') + n(a) + ' ' + n(c)).join(' ');
+      b.push('<path d="' + d + '" fill="none" stroke="#111" stroke-width="2"' + (patient ? '' : ' stroke-dasharray="5 4"') + '/>');
+    }
+  }
+  b.push(text(13, 112, 'Lysis (%)', {
+    size: 12,
+    rotate: -90
+  }), text(227, 207, 'Relative serum concentration', {
+    size: 12
+  }), line(110, 224, 137, 224, {
+    w: 2
+  }), text(143, 228, 'Patient', {
+    anchor: 'start',
+    size: 11
+  }), line(245, 224, 272, 224, {
+    w: 2,
+    dash: '5 4'
+  }), text(278, 228, 'Control', {
+    anchor: 'start',
+    size: 11
+  }));
+  return doc(442, 244, b);
+}
+function distalMotor1324() {
+  const b = [text(226, 20, 'Distal nerve stimulation', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 93 + t * 19;
+  for (const [i, amp] of [1, .93, .35, .02].entries()) {
+    const y = 67 + i * 47;
+    b.push(text(71, y + 4, 'Day ' + [1, 3, 6, 9][i], {
+      anchor: 'end',
+      size: 12
+    }), line(x(0), y, x(16), y, {
+      w: .6,
+      stroke: '#aaa'
+    }));
+    const pts = [];
+    for (let j = 0; j <= 320; j++) {
+      const t = j / 20,
+        g = (m, s) => Math.exp(-((t - m) ** 2) / (2 * s * s));
+      pts.push([x(t), y - amp * (20 * g(4, .6) - 13 * g(5.8, .83) + 3 * g(7.8, 1))]);
+    }
+    b.push(path(pts, {
+      w: 1.8
+    }));
+  }
+  b.push(line(x(0), 233, x(16), 233));
+  for (const t of [0, 4, 8, 12, 16]) b.push(line(x(t), 233, x(t), 237), text(x(t), 251, String(t), {
+    size: 10
+  }));
+  b.push(text(243, 270, 'Time after stimulus (ms)', {
+    size: 12
+  }));
+  return doc(429, 285, b);
+}
+
+function airwayPressures1324() {
+  const b = [text(250, 20, 'Expiratory airway pressures', {
+    size: 15,
+    bold: true
+  })];
+  b.push(rect(16, 42, 440, 134, {
+    fill: '#f0f0f0',
+    stroke: '#777',
+    w: 1
+  }), text(236, 60, 'Intrathoracic compartment', {
+    size: 11
+  }));
+  b.push('<path d="M 52 88 C 19 61 11 120 44 135 Q 61 138 73 120 L 447 120 L 447 97 L 73 97 Q 59 97 52 88 Z" fill="#fff" stroke="#222" stroke-width="1.8"/>');
+  for (const [i, pr] of [29, 24, 20, 16, 8].entries()) {
+    const xx = 92 + i * 79;
+    b.push(text(xx, 89, String.fromCharCode(65 + i), {
+      size: 13,
+      bold: true
+    }), text(xx, 113, '+' + pr, {
+      size: 12
+    }));
+  }
+  b.push(text(50, 154, 'Alveolus', {
+    size: 11
+  }), text(396, 154, 'Toward mouth →', {
+    size: 11
+  }), text(240, 196, 'All airway pressures in cm H₂O', {
+    size: 12
+  }));
+  return doc(477, 211, b);
+}
+
+function nephronPressures1324() {
+  const yy = v => 209 - v * 2.4,
+    lines = [[52, 52, '#526c96', 'A'], [23, 33, '#9b5c3b', 'B'], [14, 14, '#567b64', 'C']];
+  const ticks = [0, 10, 20, 30, 40, 50, 60].map(x => '<path d="M61 ' + yy(x) + 'h275" stroke="#dce2e6"/><text x="53" y="' + (yy(x) + 4) + '" text-anchor="end">' + x + '</text>').join('');
+  const curves = lines.map(([x, y, c, k]) => '<path d="M75 ' + yy(x) + 'L319 ' + yy(y) + '" fill="none" stroke="' + c + '" stroke-width="3"/><text x="329" y="' + (yy(y) + 4) + '">' + k + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="412" height="259" viewBox="0 0 412 259" role="img" aria-label="A stays at 52 mm Hg, B rises from 23 to 33 mm Hg, and C stays at 14 mm Hg from afferent to efferent end."><rect width="412" height="259" fill="white"/><g fill="#263c49" font-family="Arial,sans-serif" font-size="12"><text x="206" y="23" text-anchor="middle" font-size="16" font-weight="bold">Pressures across a glomerular capillary</text><text x="58" y="49">Pressure (mm Hg)</text>' + ticks + curves + '<path d="M61 65v144h273" fill="none" stroke="#697982"/><text x="76" y="235" text-anchor="middle">Afferent end</text><text x="319" y="235" text-anchor="middle">Efferent end</text></g></svg>';
+}
+
+function plasmaDisposition1324() {
+  const points = [[0, 64], [0.25, 39], [0.5, 26], [1, 15], [2, 11.1], [4, 8.8], [6, 7], [8, 5.5]];
+  const xx = t => 63 + 38 * t,
+    yy = v => 197 - 32 * Math.log2(v / 2);
+  const grid = [2, 4, 8, 16, 32, 64].map(v => '<path d="M63 ' + yy(v) + 'h304" stroke="#dce2e6"/><text x="55" y="' + (yy(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const times = [0, 2, 4, 6, 8].map(t => '<path d="M' + xx(t) + ' 197v5" stroke="#64727a"/><text x="' + xx(t) + '" y="218" text-anchor="middle">' + t + '</text>').join('');
+  const trace = points.map(([t, v], i) => (i ? 'L' : 'M') + xx(t) + ' ' + yy(v)).join(' ');
+  const dots = points.map(([t, v]) => '<circle cx="' + xx(t) + '" cy="' + yy(v) + '" r="3.1" fill="#324e74"/>').join('');
+  return '<svg viewBox="0 0 421 249" xmlns="http://www.w3.org/2000/svg" width="421" height="249" role="img" aria-label="Plasma concentration on a logarithmic scale falls steeply from 64 to 15 by hour one, then declines much more slowly to 5.5 by hour eight."><rect width="421" height="249" fill="white"/><g fill="#263947" font-family="Arial,sans-serif" font-size="12"><text x="63" y="20" font-weight="bold">Plasma concentration (mg/L, log scale)</text>' + grid + times + '<path d="M63 37v160h304" stroke="#697982" fill="none"/><path d="' + trace + '" stroke="#324e74" stroke-width="2" fill="none"/>' + dots + '<text x="216" y="238" text-anchor="middle">Hours after injection</text></g></svg>';
+}
+function householdRoster1324() {
+  const groups = [['Household 1', 'P S S I U'], ['Household 2', 'P P S U I'], ['Household 3', 'P U U U I']];
+  const cells = {
+    P: ['#9c654c', 'P'],
+    S: ['#375a74', 'S'],
+    I: ['#547c69', 'I'],
+    U: ['#f6f7f8', 'U']
+  };
+  const body = groups.map(([label, seq], j) => {
+    const y = 51 + 33 * j;
+    return '<text x="21" y="' + (y + 5) + '">' + label + '</text>' + seq.split(' ').map((k, i) => '<rect x="' + (134 + i * 39) + '" y="' + (y - 12) + '" width="30" height="24" rx="3" fill="' + cells[k][0] + '" stroke="#61717a"/><text x="' + (149 + i * 39) + '" y="' + (y + 5) + '" text-anchor="middle" fill="' + (k === 'U' ? '#233644' : 'white') + '">' + k + '</text>').join('');
+  }).join('');
+  return '<svg viewBox="0 0 400 244" xmlns="http://www.w3.org/2000/svg" width="400" height="244" role="img" aria-label="Household 1: P, S, S, I, U. Household 2: P, P, S, U, I. Household 3: P, U, U, U, I. P is primary case, S subsequent case, I immune contact, U unaffected susceptible contact."><rect width="400" height="244" fill="white"/><g fill="#273c49" font-family="Arial,sans-serif" font-size="13"><text x="20" y="22" font-size="15" font-weight="bold">Household members during follow-up</text>' + body + '<text x="21" y="157">P   Ill at start of follow-up</text><text x="21" y="178">S   Susceptible contact who became ill</text><text x="21" y="199">I    Immune contact</text><text x="21" y="220">U   Susceptible contact who remained well</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -4651,6 +4800,12 @@ export const FIGURES = {
   'q1247-cellular-content.svg': marrowContent1284,
   'q1253-gaze-recordings.svg': horizontalGaze1284,
   'q1279-expression-results.svg': enzymeActivity1284,
+  'q1290-pathway-assays.svg': pathwayLysis1324,
+  'q1293-distal-recordings.svg': distalMotor1324,
+  'q1302-expiratory-pathway.svg': airwayPressures1324,
+  'q1305-capillary-pressures.svg': nephronPressures1324,
+  'q1318-plasma-trace.svg': plasmaDisposition1324,
+  'q1320-household-roster.svg': householdRoster1324,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

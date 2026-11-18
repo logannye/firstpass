@@ -793,6 +793,38 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1297-hip-projection.jpg",
+      "sha256": "308049f1764f32d2d79fb90b5c18e4174f3986f5f587605835d34f9cdd2b7796",
+      "bytes": 52825,
+      "width": 470,
+      "height": 470,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Severe (Tönnis grade 3) osteoarthritis of the hip.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Severe_(T%C3%B6nnis_grade_3)_osteoarthritis_of_the_hip.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1308-parotid-field.jpg",
+      "sha256": "5115f096018fddad87d747a330ac623a8a284b0f582b9d140f60cb5dd10d14fc",
+      "bytes": 217827,
+      "width": 733,
+      "height": 980,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of pleomorphic adenoma (low magnification).jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pleomorphic_adenoma_(low_magnification).jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
