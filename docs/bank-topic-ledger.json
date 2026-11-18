@@ -19550,5 +19550,325 @@
   "diagnosis": "Preparing a child to visit a critically ill parent",
   "concept": "Support a child’s informed choice about an ICU visit through developmentally appropriate sensory preparation, accompaniment and permission to leave",
   "asks": "family communication before a child visits the ICU"
+ },
+ {
+  "id": "q2445",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbohydrate fortification and osmolality of an infant feed",
+  "concept": "Predict the relative initial osmotic contribution of glucose and its polymers and the effect of chain cleavage at matched glucose-equivalent delivery",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2446",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Non-transferrin-bound iron following oral supplementation",
+  "concept": "Distinguish transient appearance of a noncarrier plasma iron pool after rapid absorption from growth of body iron stores",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2447",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Polyclonal free light chain elevation in chronic kidney disease",
+  "concept": "Interpret raised concentrations of both free light chains with a preserved kidney-adjusted ratio and negative immunofixation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2448",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Thymoma-associated pure white cell aplasia",
+  "concept": "Recognize selective marrow loss of granulopoiesis in profound isolated neutropenia after excluding drugs and global marrow failure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2449",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepcidin-induced retention of recycled erythrocyte iron",
+  "concept": "Choose the time course of labeled iron export after erythrophagocytosis at equal initial uptake when hepcidin is increased",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2450",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Superior division vestibular neuritis",
+  "concept": "Recognize superior vestibular division involvement from ipsilateral horizontal/anterior canal deficits with preserved posterior canal and hearing",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2451",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Central nervous system Whipple disease",
+  "concept": "Recognize rhythmic ocular convergence coupled to jaw movements and supranuclear gaze impairment during a systemic arthralgic malabsorptive illness",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2452",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bilateral cortical deafness",
+  "concept": "Localize loss of awareness of all sounds with intact brainstem auditory responses following sequential cerebral infarction",
+  "asks": "localization"
+ },
+ {
+  "id": "q2453",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Visual cancellation of the vestibulo-ocular reflex",
+  "concept": "Localize impaired suppression of the compensatory eye movement with a head-fixed visual target despite normal vestibular function with a room-fixed target",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2454",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Presaccadic reduction in visual sensitivity",
+  "concept": "Use performance before retinal image displacement to infer a movement-related contribution to reduced visual sensitivity around saccades",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2455",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Leucine signaling and substrate supply for muscle protein synthesis",
+  "concept": "Distinguish a postmeal initiation signal from adequate supply of all essential amino acids for sustained muscle protein synthesis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2456",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Insulin-associated skeletal muscle carnitine uptake",
+  "concept": "Interpret matched systemic carnitine exposure and muscle biopsy enrichment with and without carbohydrate ingestion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2457",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Scalp favus",
+  "concept": "Recognize a chronic scarring form of tinea capitis with concave adherent crusts rather than inflammatory kerion or nonfungal disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2458",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Medial gastrocnemius myotendinous tear",
+  "concept": "Localize acute calf injury from knee and ankle position plus direct imaging of muscle fiber disruption with an intact Achilles and plantaris tendon",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2459",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Beat-history dependence of contractility in atrial fibrillation",
+  "concept": "Interpret ventricular pressure rise in target beats after different earlier RR intervals despite matched immediate filling conditions",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2460",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Macro–cardiac troponin",
+  "concept": "Interpret isolated persistent immunoassay elevation confined to an immunoglobulin-containing high molecular weight fraction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2461",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systemic morphologic right ventricle in congenitally corrected transposition",
+  "concept": "Trace double discordance to identify the systemic ventricle and its atrioventricular valve from morphology",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2462",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nitrogen washout measurement of communicating functional residual capacity",
+  "concept": "Determine resting end-expiratory gas volume from recovered nitrogen and the difference in starting and ending nitrogen fractions",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2463",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Competition for proximal tubular dibasic amino acid reabsorption",
+  "concept": "Infer carrier competition from a selective fall in fractional reabsorption at fixed filtered arginine load with increased tubular lysine",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2464",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Abdominal compartment syndrome",
+  "concept": "Identify pressure-mediated renal and ventilatory compromise after resuscitation from persistent bladder pressures and abrupt response to decompression",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2465",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Humidified inspired oxygen tension at reduced barometric pressure",
+  "concept": "Calculate oxygen fractions needed at two chamber pressures to reproduce a sea-level humidified inspired partial pressure",
+  "asks": "composition of an inspired gas mixture"
+ },
+ {
+  "id": "q2466",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Obstruction caused by an upper-pole ureterocele",
+  "concept": "Recognize an obstructing distal ureteral sac from the continuity of an intravesical cyst with a dilated upper-pole ureter in a duplicated collecting system",
+  "asks": "structural cause of segmental hydronephrosis"
+ },
+ {
+  "id": "q2467",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Olmesartan-associated sprue-like enteropathy",
+  "concept": "Identify a drug-associated cause of malabsorption through histologic recovery after withdrawal despite ongoing gluten intake",
+  "asks": "cause of villous damage"
+ },
+ {
+  "id": "q2468",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hydrogen consumption by gut methanogens during carbohydrate fermentation",
+  "concept": "Distinguish net hydrogen excretion from production by accounting for methane-forming intestinal microbes",
+  "asks": "interpretation of breath gas patterns"
+ },
+ {
+  "id": "q2469",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreaticobiliary maljunction outside the duodenal wall",
+  "concept": "Use duct junction position relative to the sphincter to explain elevated biliary amylase without ampullary obstruction",
+  "asks": "anatomic basis for pancreaticobiliary reflux"
+ },
+ {
+  "id": "q2470",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gestational beta-cell compensation for reduced insulin sensitivity",
+  "concept": "Use paired sensitivity and secretion data to distinguish adequate relative compensation from a rise in insulin response that remains inadequate",
+  "asks": "interpretation of the disposition index"
+ },
+ {
+  "id": "q2471",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpretation of ovarian reserve for controlled stimulation",
+  "concept": "Distinguish prediction of follicle recruitment from individual oocyte competence or pregnancy from a reserve marker",
+  "asks": "reproductive implication of reduced ovarian reserve"
+ },
+ {
+  "id": "q2472",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of bilateral testicular regression relative to fetal differentiation",
+  "concept": "Infer from absent current testicular tissue and preserved earlier androgen and anti-Müllerian effects that testes were functional during an earlier developmental interval",
+  "asks": "sequence of fetal events"
+ },
+ {
+  "id": "q2473",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interference in thyroglobulin measurement by endogenous antibodies",
+  "concept": "Recognize impaired immunometric recovery when purified patient immunoglobulin suppresses a known thyroglobulin standard despite preserved anatomic evidence of thyroid tissue",
+  "asks": "source of a discordant tumor marker result"
+ },
+ {
+  "id": "q2474",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Two genetic events in focal congenital hyperinsulinism",
+  "concept": "Use lesion-specific allelic imbalance to explain loss of a functional ATP-sensitive potassium channel gene in one pancreatic region of a heterozygous infant",
+  "asks": "basis of a focal endocrine lesion"
+ },
+ {
+  "id": "q2475",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thyrotropin-stimulated thyroglobulin release",
+  "concept": "Identify the tissue source of a thyroglobulin rise after recombinant TSH and distinguish it from proof of malignant recurrence",
+  "asks": "interpret thyroid cancer surveillance"
+ },
+ {
+  "id": "q2476",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Relapsing polychondritis",
+  "concept": "Diagnose a recurrent cartilage-targeted inflammatory disorder from ear, nasal, joint and airway findings",
+  "asks": "identify the multisystem disorder"
+ },
+ {
+  "id": "q2477",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Functional cobalamin deficiency after nitrous oxide anesthesia",
+  "concept": "Explain impaired cobalamin-dependent one-carbon transfer despite measurable circulating vitamin following anesthetic exposure",
+  "asks": "identify a functional nutrient defect"
+ },
+ {
+  "id": "q2478",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Indeterminate interferon-gamma release assay",
+  "concept": "Distinguish an uninterpretable antigen response from a valid negative result when a positive control fails during immunosuppressive treatment",
+  "asks": "interpret a host-response test"
+ },
+ {
+  "id": "q2479",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective loss of HDL-directed LCAT activity",
+  "concept": "Identify partial substrate-selective loss of plasma cholesterol esterification despite preserved activity on apoB-containing particles",
+  "asks": "interpret substrate-specific enzyme activity"
+ },
+ {
+  "id": "q2480",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing decision curves at a chosen treatment threshold",
+  "concept": "Read the incremental net benefit of one prediction-guided policy over another at the same selected risk threshold",
+  "asks": "interpret threshold-specific clinical utility"
+ },
+ {
+  "id": "q2481",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Conditional power in a trial monitored for futility",
+  "concept": "Interpret the conditional probability of eventual statistical success under a prespecified assumption for remaining participants",
+  "asks": "interpret an interim probability"
+ },
+ {
+  "id": "q2482",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Payment already earned when withdrawing from research",
+  "concept": "Respond to voluntary withdrawal by preserving compensation earned for completed research visits under an approved per-visit schedule",
+  "asks": "choose the appropriate response"
+ },
+ {
+  "id": "q2483",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Voluntary hospital fundraising during active treatment",
+  "concept": "Address a patient’s fear that declining a hospital donation could compromise treatment and offer control over further fundraising contact",
+  "asks": "choose the appropriate response"
+ },
+ {
+  "id": "q2484",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Request to assume a close relative’s ongoing medical care",
+  "concept": "Respond to an adult sibling seeking regular treatment for a sensitive condition by facilitating independent ongoing assessment while offering appropriate support",
+  "asks": "choose a response to a family request"
  }
 ]

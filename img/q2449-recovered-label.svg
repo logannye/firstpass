@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="453" height="258" viewBox="0 0 453 258" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="453" height="258" fill="#fff"/>
+<text x="231" y="22" text-anchor="middle" font-size="14" font-weight="bold">Erythrocyte iron label recovered on transferrin</text>
+<line x1="68" y1="206" x2="392" y2="206" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="210" text-anchor="end" font-size="11">0</text>
+<line x1="68" y1="180.4" x2="392" y2="180.4" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="184.4" text-anchor="end" font-size="11">10</text>
+<line x1="68" y1="154.8" x2="392" y2="154.8" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="158.8" text-anchor="end" font-size="11">20</text>
+<line x1="68" y1="129.2" x2="392" y2="129.2" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="133.2" text-anchor="end" font-size="11">30</text>
+<line x1="68" y1="103.6" x2="392" y2="103.6" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="107.6" text-anchor="end" font-size="11">40</text>
+<line x1="68" y1="78" x2="392" y2="78" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="82" text-anchor="end" font-size="11">50</text>
+<line x1="68" y1="52.4" x2="392" y2="52.4" stroke="#ddd" stroke-width="1"/>
+<text x="58" y="56.4" text-anchor="end" font-size="11">60</text>
+<line x1="68" y1="206" x2="68" y2="52.4" stroke="#000" stroke-width="1.5"/>
+<line x1="68" y1="206" x2="392" y2="206" stroke="#000" stroke-width="1.5"/>
+<text x="17" y="130" text-anchor="middle" font-size="12" transform="rotate(-90 17 130)">Extracellular recovery (%)</text>
+<path d="M68 206L176 154.8L284 111.3L392 72.9" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="68" cy="206" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="176" cy="154.8" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="284" cy="111.3" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="392" cy="72.9" r="3" fill="#222" stroke="#222" stroke-width="1.5"/>
+<text x="404" y="76.9" text-anchor="start" font-size="13" font-weight="bold">A</text>
+<path d="M68 206L176 188.1L284 175.3L392 159.9" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="68" cy="206" r="3" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="176" cy="188.1" r="3" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="284" cy="175.3" r="3" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="392" cy="159.9" r="3" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="404" y="163.9" text-anchor="start" font-size="13" font-weight="bold">B</text>
+<text x="68" y="224" text-anchor="middle" font-size="12">0</text>
+<text x="176" y="224" text-anchor="middle" font-size="12">2</text>
+<text x="284" y="224" text-anchor="middle" font-size="12">4</text>
+<text x="392" y="224" text-anchor="middle" font-size="12">6</text>
+<text x="236" y="245" text-anchor="middle" font-size="12">Time after erythrocyte uptake (h)</text>
+</svg>

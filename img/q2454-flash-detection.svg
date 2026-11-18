@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="275" viewBox="0 0 467 275" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="467" height="275" fill="#fff"/>
+<text x="240" y="20" text-anchor="middle" font-size="15" font-weight="bold">Detection of a brief luminance pattern</text>
+<line x1="81" y1="205" x2="393" y2="205" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="209" text-anchor="end" font-size="11">40</text>
+<line x1="81" y1="178" x2="393" y2="178" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="182" text-anchor="end" font-size="11">50</text>
+<line x1="81" y1="151" x2="393" y2="151" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="155" text-anchor="end" font-size="11">60</text>
+<line x1="81" y1="124" x2="393" y2="124" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="128" text-anchor="end" font-size="11">70</text>
+<line x1="81" y1="97" x2="393" y2="97" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="101" text-anchor="end" font-size="11">80</text>
+<line x1="81" y1="70" x2="393" y2="70" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="74" text-anchor="end" font-size="11">90</text>
+<line x1="81" y1="43" x2="393" y2="43" stroke="#ddd" stroke-width="1"/>
+<text x="72" y="47" text-anchor="end" font-size="11">100</text>
+<line x1="81" y1="205" x2="81" y2="43" stroke="#000" stroke-width="1.5"/>
+<line x1="81" y1="205" x2="393" y2="205" stroke="#000" stroke-width="1.5"/>
+<line x1="237" y1="205" x2="237" y2="43" stroke="#777" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="23" y="131" text-anchor="middle" font-size="12" transform="rotate(-90 23 131)">Patterns detected (%)</text>
+<path d="M81 70L178.5 134.8L237 183.4L295.5 132.1L393 70" fill="none" stroke="#000" stroke-width="2.1" stroke-linejoin="round"/>
+<circle cx="81" cy="70" r="2.8" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="178.5" cy="134.8" r="2.8" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="237" cy="183.4" r="2.8" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="295.5" cy="132.1" r="2.8" fill="#222" stroke="#222" stroke-width="1.5"/>
+<circle cx="393" cy="70" r="2.8" fill="#222" stroke="#222" stroke-width="1.5"/>
+<path d="M81 70L178.5 70L237 137.5L295.5 113.2L393 70" fill="none" stroke="#000" stroke-width="2.1" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="81" cy="70" r="2.8" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="178.5" cy="70" r="2.8" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="237" cy="137.5" r="2.8" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="295.5" cy="113.2" r="2.8" fill="white" stroke="#222" stroke-width="1.5"/>
+<circle cx="393" cy="70" r="2.8" fill="white" stroke="#222" stroke-width="1.5"/>
+<text x="81" y="224" text-anchor="middle" font-size="11">-80</text>
+<text x="178.5" y="224" text-anchor="middle" font-size="11">-30</text>
+<text x="237" y="224" text-anchor="middle" font-size="11">0</text>
+<text x="295.5" y="224" text-anchor="middle" font-size="11">+30</text>
+<text x="393" y="224" text-anchor="middle" font-size="11">+80</text>
+<line x1="92" y1="260" x2="116" y2="260" stroke="#000" stroke-width="2"/>
+<text x="121" y="264" text-anchor="start" font-size="11">Actual saccade</text>
+<line x1="255" y1="260" x2="279" y2="260" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="284" y="264" text-anchor="start" font-size="11">Display replay</text>
+<text x="235" y="244" text-anchor="middle" font-size="12">Time relative to movement onset (ms)</text>
+</svg>

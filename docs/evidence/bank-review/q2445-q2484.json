@@ -1,0 +1,259 @@
+{
+  "range": [
+    2445,
+    2484
+  ],
+  "reviewedRevision": "faf669675e2d324e20903c231889cca85969c340",
+  "reviewedAt": "2026-11-18T19:10:20Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "7f1bebda5b431427199c54132b626d966dc866e307fcc3c8f2f099c340755ca9",
+  "sourceChecks": {
+    "total": 242,
+    "printedFirstAidPage": 44,
+    "caseOrSupplementalSource": 198
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 63,
+    "quartiles": [
+      73,
+      88,
+      123
+    ],
+    "maximum": 164,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 28,
+      "6": 7,
+      "4": 5
+    },
+    "figures": 6,
+    "tables": 1,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q2445",
+      "selected": "C",
+      "reason": "At fixed glucose units and water, ten-unit chains supply one-tenth as many dissolved particles. Bisecting the chains doubles that contribution, still below free glucose."
+    },
+    {
+      "id": "q2446",
+      "selected": "B",
+      "reason": "Rapid absorption of the large fasting iron dose temporarily exceeds immediate transferrin binding, producing non-transferrin-bound iron without hemolysis or stable storage expansion."
+    },
+    {
+      "id": "q2447",
+      "selected": "C",
+      "reason": "Both free light chains rise as filtration falls, without monoclonality and with a renal-adjusted normal ratio, consistent with polyclonal light-chain retention."
+    },
+    {
+      "id": "q2448",
+      "selected": "E",
+      "reason": "Profound isolated neutropenia and absence of granulocytic precursors from all maturation stages despite preservation of other marrow lineages fit pure white cell aplasia associated with thymoma."
+    },
+    {
+      "id": "q2449",
+      "selected": "D",
+      "reason": "Hepcidin reduces ferroportin-mediated iron export from macrophages. The lower recovery on extracellular transferrin after equal initial ingestion is curve B."
+    },
+    {
+      "id": "q2450",
+      "selected": "D",
+      "reason": "Left anterior and horizontal canal deficits with spared posterior canal and hearing localize to the left superior vestibular division."
+    },
+    {
+      "id": "q2451",
+      "selected": "D",
+      "reason": "Synchronous jaw and convergent/divergent eye movements plus supranuclear gaze limitation, prior migrating arthritis and malabsorption fit CNS Whipple disease."
+    },
+    {
+      "id": "q2452",
+      "selected": "C",
+      "reason": "Complete loss of sound awareness with intact peripheral and brainstem responses after successive strokes fits bilateral primary auditory cortical injury."
+    },
+    {
+      "id": "q2453",
+      "selected": "C",
+      "reason": "The intact vestibulo-ocular response stabilizes the room-fixed target but persists inappropriately when the head and target rotate together; cancellation is impaired."
+    },
+    {
+      "id": "q2454",
+      "selected": "D",
+      "reason": "At −30 ms the graph shows about 90% detection during display replay and 66% during an actual saccade, a difference of 24 percentage points. The difference precedes retinal image displacement and occurs with the planned eye movement, supporting a contribution from a signal associated with the upcoming saccade."
+    },
+    {
+      "id": "q2455",
+      "selected": "A",
+      "reason": "Both drinks provide equivalent leucine and comparable initial signaling; the larger complement of indispensable substrates can sustain synthesis of whole proteins later. Neither breakdown nor arterial leucine explains the precursor-adjusted incorporation result."
+    },
+    {
+      "id": "q2456",
+      "selected": "B",
+      "reason": "Arteriovenous removal is 0.50 × (40 − 38) = 1 micromole/min at low insulin and 0.50 × (40 − 34) = 3 at high insulin. The change is 2 micromoles/min of net extraction; the two opposing fluxes are not separately measured."
+    },
+    {
+      "id": "q2457",
+      "selected": "C",
+      "reason": "Cup-shaped yellow follicular crusts followed by scarring alopecia, fungal elements and absence of boggy inflammation indicate favus."
+    },
+    {
+      "id": "q2458",
+      "selected": "C",
+      "reason": "Knee extension stretches gastrocnemius across both joints. Disrupted superficial medial muscle above the soleus with an intact plantaris and Achilles fits medial gastrocnemius injury."
+    },
+    {
+      "id": "q2459",
+      "selected": "E",
+      "reason": "Shortening the earlier RR from 750 to 350 ms raises peak dP/dt from 1100 to 1500. Matched target filling, volume and afterload favor interval-related inotropic potentiation."
+    },
+    {
+      "id": "q2460",
+      "selected": "A",
+      "reason": "Authentic troponin released on dissociation of the washed immunoglobulin-sized fraction, plus loss of the assay signal after IgG depletion, supports immunoglobulin-bound troponin. A heterophile bridge alone would not contain the demonstrable troponin released from that fraction."
+    },
+    {
+      "id": "q2461",
+      "selected": "D",
+      "reason": "The trabeculated ventricle with a moderator band supplies the aorta, making the morphologic RV systemic and the tricuspid valve its inlet."
+    },
+    {
+      "id": "q2462",
+      "selected": "D",
+      "reason": "The initial-to-final nitrogen fraction difference is 0.75. Communicating FRC is 2.25 L exhaled nitrogen divided by 0.75, or 3.00 L."
+    },
+    {
+      "id": "q2463",
+      "selected": "A",
+      "reason": "Selective reduction in arginine uptake overcome at high arginine without a change in maximal uptake is competitive transport inhibition by lysine."
+    },
+    {
+      "id": "q2464",
+      "selected": "A",
+      "reason": "Repeated pressure above 20 mm Hg with oliguria and rising ventilatory pressure, improving on decompression, identifies abdominal compartment syndrome."
+    },
+    {
+      "id": "q2465",
+      "selected": "D",
+      "reason": "At sea level inspired tracheal oxygen tension is 0.21 times 713 ≈150 mm Hg. Divide by 553 for J and 453 for K, giving dry fractions 0.27 and 0.33."
+    },
+    {
+      "id": "q2466",
+      "selected": "D",
+      "reason": "An intravesical cystic dilation continuous with the distal upper-pole ureter in a duplex system is a ureterocele."
+    },
+    {
+      "id": "q2467",
+      "selected": "E",
+      "reason": "A celiac-like seronegative enteropathy heals after stopping olmesartan despite continued gluten intake, strongly favoring olmesartan-associated sprue-like enteropathy."
+    },
+    {
+      "id": "q2468",
+      "selected": "C",
+      "reason": "Hydrogenotrophic methanogenesis consumes hydrogen while reducing CO2 to methane, so net breath hydrogen can be lower despite equal fermentation."
+    },
+    {
+      "id": "q2469",
+      "selected": "C",
+      "reason": "With the ductal union above the duodenal wall, the distal sphincter cannot isolate pancreas from bile duct and pancreatic juice can reflux into bile."
+    },
+    {
+      "id": "q2470",
+      "selected": "D",
+      "reason": "The rendered data table gives a baseline disposition index of 1 × 100 = 100 in both participants. H has 0.5 × 200 = 100 in the third trimester, whereas R has 0.5 × 120 = 60. Only H has compensated sufficiently for the decline in sensitivity."
+    },
+    {
+      "id": "q2471",
+      "selected": "E",
+      "reason": "Low AMH and antral follicle count predict lower quantitative ovarian response to stimulation, not per-oocyte fertilization, embryo ploidy, natural conception or an exact menopause age."
+    },
+    {
+      "id": "q2472",
+      "selected": "F",
+      "reason": "Fetal Leydig and Sertoli signaling was necessary for the vasa, typical genitalia and Müllerian regression. Fibrous remnants and absent markers later indicate bilateral testicular regression."
+    },
+    {
+      "id": "q2473",
+      "selected": "E",
+      "reason": "The manipulated serum standard does not have a liver or synthesizing tumor, and both aliquots start with the same antigen concentration and dilution. The new negative bias in the aliquot containing patient immunoglobulin is consistent with thyroglobulin epitopes becoming inaccessible to the assay. Antigen-independent bridging would usually increase the apparent signal."
+    },
+    {
+      "id": "q2474",
+      "selected": "E",
+      "reason": "Regional copy-neutral loss of maternal 11p with paternal isodisomy duplicates the recessive paternal ABCC8 defect within the lesion, explaining focal rather than constitutional hyperinsulinism."
+    },
+    {
+      "id": "q2475",
+      "selected": "E",
+      "reason": "Recombinant TSH induces differentiated follicular tissue remaining after surgery to secrete thyroglobulin, which cannot by itself distinguish normal remnant from persistent carcinoma."
+    },
+    {
+      "id": "q2476",
+      "selected": "D",
+      "reason": "Recurrent bilateral lobule-sparing auricular chondritis with nasal, wrist and tracheal cartilage involvement fits relapsing polychondritis."
+    },
+    {
+      "id": "q2477",
+      "selected": "E",
+      "reason": "Nitrous oxide can oxidize cobalamin in the active methionine synthase reaction, causing functional B12 deficiency, increased homocysteine and myelopathy despite a normal total cobalamin result."
+    },
+    {
+      "id": "q2478",
+      "selected": "E",
+      "reason": "The antigen result is low but the mitogen-minus-nil value of 0.04 fails the required positive-control minimum of 0.50; infection status is indeterminate."
+    },
+    {
+      "id": "q2479",
+      "selected": "F",
+      "reason": "Selective loss of plasma esterification activity on reconstituted HDL with retained activity on LDL distinguishes partial LCAT deficiency from complete loss. The controlled substrates separate a defect in plasma enzyme activity from the patient's particle abundance or missing apoA-I. Corneal opacification with little evidence of systemic renal or hematologic disease fits."
+    },
+    {
+      "id": "q2480",
+      "selected": "A",
+      "reason": "At 15% risk the figure gives X net benefit 0.06 versus 0.03 for Y. The 0.03 gain represents 3 true-positive-treatment equivalents per 100 patients."
+    },
+    {
+      "id": "q2481",
+      "selected": "D",
+      "reason": "Conditional on the actual interim information and prespecified future treatment effect, the probability of crossing the final efficacy boundary is 8%."
+    },
+    {
+      "id": "q2482",
+      "selected": "D",
+      "reason": "Consent specifies per-completed-visit payments, so voluntary withdrawal today leaves three payments accrued, due at the normal processing time."
+    },
+    {
+      "id": "q2483",
+      "selected": "D",
+      "reason": "Address the immediate concern that oncology care depends on a donation, then offer a fundraising opt-out that preserves the research-related clinical communications he wants."
+    },
+    {
+      "id": "q2484",
+      "selected": "D",
+      "reason": "A sensitive, nonurgent condition warrants independent ongoing care, available promptly; acknowledge his trust and support a private evaluation without prescribing for a close relative."
+    }
+  ]
+}
