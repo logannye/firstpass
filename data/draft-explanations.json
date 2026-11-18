@@ -2,5 +2,2003 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q1485",
+      "questionHash": "db281224656a700a9a9edd7e02472cf254d8d31be0c5ea1ba716d545cc2a566a",
+      "parts": {
+        "point": "Biotinidase recycles free biotin by releasing it from biocytin and biotinyl peptides. Deficiency can impair multiple carboxylases and cause neurologic and cutaneous disease in infancy.",
+        "right": "The serum cannot release free biotin from a lysine conjugate, but the cells can use free vitamin when it is supplied. This separates failed biotin recycling from a defect in attaching biotin to the target carboxylases.",
+        "wrong": {
+          "A": "Holocarboxylase synthetase performs this reaction. The cells can use supplied free biotin, and the demonstrated defect is in release from biocytin.",
+          "B": "Acetyl-CoA carboxylase uses biotin and can be secondarily affected. Loss of this one reaction would not prevent serum from releasing free vitamin from biocytin.",
+          "D": "This rearrangement requires a cobalamin cofactor. It is not the recycling step implicated by the substrate assay.",
+          "E": "A transport defect would not directly abolish release of free vitamin in a cell-free serum assay. The substrate result localizes the deficit upstream of cellular use."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Biotinidase recycles free biotin by releasing it from biocytin and biotinyl peptides. Deficiency can impair multiple carboxylases and cause neurologic and cutaneous disease in infancy.",
+          "page": null,
+          "note": "GeneReviews, biotinidase deficiency and biochemical diagnosis: https://www.ncbi.nlm.nih.gov/books/NBK1322/."
+        },
+        {
+          "part": "right",
+          "statement": "The serum cannot release free biotin from a lysine conjugate, but the cells can use free vitamin when it is supplied. This separates failed biotin recycling from a defect in attaching biotin to the target carboxylases.",
+          "page": null,
+          "note": "GeneReviews, biotinidase deficiency and biochemical diagnosis: https://www.ncbi.nlm.nih.gov/books/NBK1322/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Holocarboxylase synthetase performs this reaction. The cells can use supplied free biotin, and the demonstrated defect is in release from biocytin.",
+          "page": 66,
+          "note": "GeneReviews, biotinidase deficiency and biochemical diagnosis: https://www.ncbi.nlm.nih.gov/books/NBK1322/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Acetyl-CoA carboxylase uses biotin and can be secondarily affected. Loss of this one reaction would not prevent serum from releasing free vitamin from biocytin.",
+          "page": 87,
+          "note": "GeneReviews, biotinidase deficiency and biochemical diagnosis: https://www.ncbi.nlm.nih.gov/books/NBK1322/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This rearrangement requires a cobalamin cofactor. It is not the recycling step implicated by the substrate assay.",
+          "page": 67,
+          "note": "GeneReviews, biotinidase deficiency and biochemical diagnosis: https://www.ncbi.nlm.nih.gov/books/NBK1322/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A transport defect would not directly abolish release of free vitamin in a cell-free serum assay. The substrate result localizes the deficit upstream of cellular use.",
+          "page": null,
+          "note": "GeneReviews, biotinidase deficiency and biochemical diagnosis: https://www.ncbi.nlm.nih.gov/books/NBK1322/."
+        }
+      ]
+    },
+    {
+      "id": "q1486",
+      "questionHash": "49ddd7e1ecf4f8ca7ef486602394cf7d6438923e23a440b56a9cda764720f371",
+      "parts": {
+        "point": "The H antigen on erythrocytes requires addition of fucose to a precursor chain. Without H, neither A nor B determinants can be formed, and serum may contain anti-H in addition to anti-A and anti-B.",
+        "right": "Forward typing resembles group O, but true group O donor cells have abundant H. Their reaction with the serum and failure of the patient's own cells to bind H-specific lectin identify absent H expression.",
+        "wrong": {
+          "B": "Its absence removes the B determinant alone. It does not explain lack of binding by the H-specific lectin.",
+          "C": "Its absence removes the A determinant but leaves H present. Ordinary group O cells lacking A would then usually be suitable in the ABO system.",
+          "D": "Glycophorin glycosylation is unrelated to the required H precursor of A and B determinants. It does not explain this pattern of ABO typing."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The H antigen on erythrocytes requires addition of fucose to a precursor chain. Without H, neither A nor B determinants can be formed, and serum may contain anti-H in addition to anti-A and anti-B.",
+          "page": null,
+          "note": "NCBI Blood Groups and Red Cell Antigens, Hh blood group and Bombay phenotype: https://www.ncbi.nlm.nih.gov/books/NBK2268/."
+        },
+        {
+          "part": "right",
+          "statement": "Forward typing resembles group O, but true group O donor cells have abundant H. Their reaction with the serum and failure of the patient's own cells to bind H-specific lectin identify absent H expression.",
+          "page": null,
+          "note": "NCBI Blood Groups and Red Cell Antigens, Hh blood group and Bombay phenotype: https://www.ncbi.nlm.nih.gov/books/NBK2268/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Its absence removes the B determinant alone. It does not explain lack of binding by the H-specific lectin.",
+          "page": null,
+          "note": "NCBI Blood Groups and Red Cell Antigens, Hh blood group and Bombay phenotype: https://www.ncbi.nlm.nih.gov/books/NBK2268/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Its absence removes the A determinant but leaves H present. Ordinary group O cells lacking A would then usually be suitable in the ABO system.",
+          "page": null,
+          "note": "NCBI Blood Groups and Red Cell Antigens, Hh blood group and Bombay phenotype: https://www.ncbi.nlm.nih.gov/books/NBK2268/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Glycophorin glycosylation is unrelated to the required H precursor of A and B determinants. It does not explain this pattern of ABO typing.",
+          "page": null,
+          "note": "NCBI Blood Groups and Red Cell Antigens, Hh blood group and Bombay phenotype: https://www.ncbi.nlm.nih.gov/books/NBK2268/."
+        }
+      ]
+    },
+    {
+      "id": "q1487",
+      "questionHash": "95dd4d17710d4a8608532daaf11f86777623cb55558a25077c43477eeafd4a90",
+      "parts": {
+        "point": "Primary CMV in an immunocompetent adult can cause heterophile-negative mononucleosis with prolonged fever, atypical lymphocytes, and mild hepatitis. Prominent pharyngitis is less characteristic than in primary EBV.",
+        "right": "The EBV profile indicates remote infection rather than a new capsid IgM response. Prominent fever and atypical lymphocytosis with only modest throat findings, mild hepatitis, and negative HIV RNA favor primary CMV. Seroconversion of specific CMV IgG on paired samples can confirm the suspicion.",
+        "wrong": {
+          "A": "EBV nuclear antigen IgG with capsid IgG and no capsid IgM supports previous infection. Repeatedly negative heterophile testing and little pharyngitis further reduce its likelihood.",
+          "B": "Acute HIV can resemble mononucleosis, but HIV RNA is undetectable during the current illness. The prolonged mononucleosis-like syndrome with little pharyngitis and remote EBV serology favors CMV.",
+          "D": "Hepatitis A can cause fever and aminotransferase elevation, but the predominant syndrome is atypical lymphocytosis and prolonged fever with modest hepatitis. Marked hepatitic symptoms would support hepatitis A more directly.",
+          "E": "Toxoplasmosis can cause a heterophile-negative illness, often with lymphadenopathy. The prolonged febrile hepatitis with relatively little nodal disease is more typical of CMV in an immunocompetent adult."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Primary CMV in an immunocompetent adult can cause heterophile-negative mononucleosis with prolonged fever, atypical lymphocytes, and mild hepatitis. Prominent pharyngitis is less characteristic than in primary EBV.",
+          "page": 162,
+          "note": "CDC CMV laboratory interpretation of paired IgG, https://www.cdc.gov/cytomegalovirus/php/laboratories/. Comparative clinical data in immunocompetent patients: https://pubmed.ncbi.nlm.nih.gov/39282544/. CDC EBV serologic patterns, https://www.cdc.gov/epstein-barr/php/laboratories/."
+        },
+        {
+          "part": "right",
+          "statement": "The EBV profile indicates remote infection rather than a new capsid IgM response. Prominent fever and atypical lymphocytosis with only modest throat findings, mild hepatitis, and negative HIV RNA favor primary CMV. Seroconversion of specific CMV IgG on paired samples can confirm the suspicion.",
+          "page": null,
+          "note": "CDC CMV laboratory interpretation of paired IgG, https://www.cdc.gov/cytomegalovirus/php/laboratories/. Comparative clinical data in immunocompetent patients: https://pubmed.ncbi.nlm.nih.gov/39282544/. CDC EBV serologic patterns, https://www.cdc.gov/epstein-barr/php/laboratories/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "EBV nuclear antigen IgG with capsid IgG and no capsid IgM supports previous infection. Repeatedly negative heterophile testing and little pharyngitis further reduce its likelihood.",
+          "page": 162,
+          "note": "CDC CMV laboratory interpretation of paired IgG, https://www.cdc.gov/cytomegalovirus/php/laboratories/. Comparative clinical data in immunocompetent patients: https://pubmed.ncbi.nlm.nih.gov/39282544/. CDC EBV serologic patterns, https://www.cdc.gov/epstein-barr/php/laboratories/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Acute HIV can resemble mononucleosis, but HIV RNA is undetectable during the current illness. The prolonged mononucleosis-like syndrome with little pharyngitis and remote EBV serology favors CMV.",
+          "page": null,
+          "note": "CDC CMV laboratory interpretation of paired IgG, https://www.cdc.gov/cytomegalovirus/php/laboratories/. Comparative clinical data in immunocompetent patients: https://pubmed.ncbi.nlm.nih.gov/39282544/. CDC EBV serologic patterns, https://www.cdc.gov/epstein-barr/php/laboratories/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hepatitis A can cause fever and aminotransferase elevation, but the predominant syndrome is atypical lymphocytosis and prolonged fever with modest hepatitis. Marked hepatitic symptoms would support hepatitis A more directly.",
+          "page": null,
+          "note": "CDC CMV laboratory interpretation of paired IgG, https://www.cdc.gov/cytomegalovirus/php/laboratories/. Comparative clinical data in immunocompetent patients: https://pubmed.ncbi.nlm.nih.gov/39282544/. CDC EBV serologic patterns, https://www.cdc.gov/epstein-barr/php/laboratories/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Toxoplasmosis can cause a heterophile-negative illness, often with lymphadenopathy. The prolonged febrile hepatitis with relatively little nodal disease is more typical of CMV in an immunocompetent adult.",
+          "page": 153,
+          "note": "CDC CMV laboratory interpretation of paired IgG, https://www.cdc.gov/cytomegalovirus/php/laboratories/. Comparative clinical data in immunocompetent patients: https://pubmed.ncbi.nlm.nih.gov/39282544/. CDC EBV serologic patterns, https://www.cdc.gov/epstein-barr/php/laboratories/."
+        }
+      ]
+    },
+    {
+      "id": "q1488",
+      "questionHash": "2e71c1a5ea540475d3867c88a4308957a75349a1eff1dc439344bb47750c9454",
+      "parts": {
+        "point": "Riboflavin is the precursor of FMN and FAD. Erythrocyte glutathione reductase activation after addition of FAD is used as a functional index of riboflavin status.",
+        "right": "The enzyme quantity and NADPH supply are adequate. A large increase after FAD addition indicates substantial preexisting cofactor undersaturation, consistent with inadequate riboflavin availability.",
+        "wrong": {
+          "A": "Niacin provides the precursors of NAD and NADP. Excess NADPH is supplied, and the activity is restored specifically by a flavin cofactor.",
+          "B": "Pantothenic acid forms part of coenzyme A. It is not the vitamin precursor of the added FAD.",
+          "C": "Pyridoxine supplies pyridoxal phosphate for many amino acid reactions. Its absence does not selectively leave a flavoprotein undersaturated.",
+          "E": "Thiamine supplies thiamine pyrophosphate for enzymes such as transketolase. It does not supply the flavin portion of FAD."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Riboflavin is the precursor of FMN and FAD. Erythrocyte glutathione reductase activation after addition of FAD is used as a functional index of riboflavin status.",
+          "page": 65,
+          "note": "National Academies, riboflavin status and erythrocyte glutathione reductase activation coefficient: https://www.ncbi.nlm.nih.gov/books/NBK114322/. NIH ODS, interpretation of erythrocyte glutathione reductase activation: https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/."
+        },
+        {
+          "part": "right",
+          "statement": "The enzyme quantity and NADPH supply are adequate. A large increase after FAD addition indicates substantial preexisting cofactor undersaturation, consistent with inadequate riboflavin availability.",
+          "page": null,
+          "note": "National Academies, riboflavin status and erythrocyte glutathione reductase activation coefficient: https://www.ncbi.nlm.nih.gov/books/NBK114322/. NIH ODS, interpretation of erythrocyte glutathione reductase activation: https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Niacin provides the precursors of NAD and NADP. Excess NADPH is supplied, and the activity is restored specifically by a flavin cofactor.",
+          "page": 65,
+          "note": "National Academies, riboflavin status and erythrocyte glutathione reductase activation coefficient: https://www.ncbi.nlm.nih.gov/books/NBK114322/. NIH ODS, interpretation of erythrocyte glutathione reductase activation: https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Pantothenic acid forms part of coenzyme A. It is not the vitamin precursor of the added FAD.",
+          "page": 65,
+          "note": "National Academies, riboflavin status and erythrocyte glutathione reductase activation coefficient: https://www.ncbi.nlm.nih.gov/books/NBK114322/. NIH ODS, interpretation of erythrocyte glutathione reductase activation: https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Pyridoxine supplies pyridoxal phosphate for many amino acid reactions. Its absence does not selectively leave a flavoprotein undersaturated.",
+          "page": 66,
+          "note": "National Academies, riboflavin status and erythrocyte glutathione reductase activation coefficient: https://www.ncbi.nlm.nih.gov/books/NBK114322/. NIH ODS, interpretation of erythrocyte glutathione reductase activation: https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Thiamine supplies thiamine pyrophosphate for enzymes such as transketolase. It does not supply the flavin portion of FAD.",
+          "page": 64,
+          "note": "National Academies, riboflavin status and erythrocyte glutathione reductase activation coefficient: https://www.ncbi.nlm.nih.gov/books/NBK114322/. NIH ODS, interpretation of erythrocyte glutathione reductase activation: https://ods.od.nih.gov/factsheets/Riboflavin-HealthProfessional/."
+        }
+      ]
+    },
+    {
+      "id": "q1489",
+      "questionHash": "70dbf7d10f9502c6ce9cf79f8f0543096ffdb4af8691c0bd3c594559f9570ba1",
+      "parts": {
+        "point": "Nodular lymphocyte-predominant Hodgkin lymphoma, also termed nodular lymphocyte-predominant B-cell lymphoma in some classifications, has scattered LP cells within characteristic nodules. These cells retain strong B-cell markers and usually lack CD15 and CD30.",
+        "right": "Slow localized peripheral adenopathy, lobulated large cells surrounded by small B cells and T-cell rosettes, and strong CD20/PAX5 with absent classic Hodgkin markers favor this entity.",
+        "wrong": {
+          "A": "DLBCL typically replaces the architecture with sheets of large neoplastic cells. Here the large cells are dispersed in B-cell-rich nodules with rosetting T cells.",
+          "B": "Follicular lymphoma produces neoplastic follicles containing a population of centrocytes and centroblasts. It does not usually produce this pattern of scattered lobulated LP cells.",
+          "C": "Classic Reed–Sternberg cells usually express CD30 and often CD15 with weaker PAX5. The large cells here retain a much stronger mature B-cell phenotype.",
+          "E": "Nodular sclerosis classically shows fibrous bands and lacunar-type cells with classic Hodgkin markers. Neither the architecture nor immunophenotype fits."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Nodular lymphocyte-predominant Hodgkin lymphoma, also termed nodular lymphocyte-predominant B-cell lymphoma in some classifications, has scattered LP cells within characteristic nodules. These cells retain strong B-cell markers and usually lack CD15 and CD30.",
+          "page": null,
+          "note": "Pathology review of immunoarchitecture, LP cells, and diagnostic mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC8234802/."
+        },
+        {
+          "part": "right",
+          "statement": "Slow localized peripheral adenopathy, lobulated large cells surrounded by small B cells and T-cell rosettes, and strong CD20/PAX5 with absent classic Hodgkin markers favor this entity.",
+          "page": null,
+          "note": "Pathology review of immunoarchitecture, LP cells, and diagnostic mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC8234802/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "DLBCL typically replaces the architecture with sheets of large neoplastic cells. Here the large cells are dispersed in B-cell-rich nodules with rosetting T cells.",
+          "page": 435,
+          "note": "Pathology review of immunoarchitecture, LP cells, and diagnostic mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC8234802/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Follicular lymphoma produces neoplastic follicles containing a population of centrocytes and centroblasts. It does not usually produce this pattern of scattered lobulated LP cells.",
+          "page": 435,
+          "note": "Pathology review of immunoarchitecture, LP cells, and diagnostic mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC8234802/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Classic Reed–Sternberg cells usually express CD30 and often CD15 with weaker PAX5. The large cells here retain a much stronger mature B-cell phenotype.",
+          "page": 434,
+          "note": "Pathology review of immunoarchitecture, LP cells, and diagnostic mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC8234802/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Nodular sclerosis classically shows fibrous bands and lacunar-type cells with classic Hodgkin markers. Neither the architecture nor immunophenotype fits.",
+          "page": 434,
+          "note": "Pathology review of immunoarchitecture, LP cells, and diagnostic mimics: https://pmc.ncbi.nlm.nih.gov/articles/PMC8234802/."
+        }
+      ]
+    },
+    {
+      "id": "q1490",
+      "questionHash": "52a0c6a951500ce2dd2a1a1538141daf95f8a8c59c737d99d477a05daaf1a381",
+      "parts": {
+        "point": "At stronger peripheral stimulation, activated motor axons carry impulses both toward muscle and antidromically toward the spinal cord. The latter can collide with reflex motor impulses and reduce the returning H response.",
+        "right": "The late response grows as Ia afferents recruit the spinal reflex, then declines while the direct M response approaches maximum. This reciprocal change reflects increasing direct motor axon activation and collision, not failure of the muscle recording.",
+        "wrong": {
+          "B": "Electrical stimulation recruits Ia afferent axons directly, bypassing stretch transduction at the spindle. Loss of fusimotor drive does not explain the high-intensity decline.",
+          "C": "The growing short-latency M response demonstrates ongoing direct motor transmission to muscle. General endplate failure would reduce that response too.",
+          "D": "Higher intensity recruits additional axons. The selective loss of the reflex while the direct motor response increases is explained by opposing impulses on motor axons.",
+          "E": "The direct M response uses a shorter path and is the earlier response. A shift in latency ordering would not explain loss of amplitude as the motor axons are directly recruited."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "At stronger peripheral stimulation, activated motor axons carry impulses both toward muscle and antidromically toward the spinal cord. The latter can collide with reflex motor impulses and reduce the returning H response.",
+          "page": null,
+          "note": "Hoffmann reflex recruitment curves, direct motor responses and antidromic collision: https://pmc.ncbi.nlm.nih.gov/articles/PMC522151/."
+        },
+        {
+          "part": "right",
+          "statement": "The late response grows as Ia afferents recruit the spinal reflex, then declines while the direct M response approaches maximum. This reciprocal change reflects increasing direct motor axon activation and collision, not failure of the muscle recording.",
+          "page": null,
+          "note": "Hoffmann reflex recruitment curves, direct motor responses and antidromic collision: https://pmc.ncbi.nlm.nih.gov/articles/PMC522151/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Electrical stimulation recruits Ia afferent axons directly, bypassing stretch transduction at the spindle. Loss of fusimotor drive does not explain the high-intensity decline.",
+          "page": null,
+          "note": "Hoffmann reflex recruitment curves, direct motor responses and antidromic collision: https://pmc.ncbi.nlm.nih.gov/articles/PMC522151/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The growing short-latency M response demonstrates ongoing direct motor transmission to muscle. General endplate failure would reduce that response too.",
+          "page": null,
+          "note": "Hoffmann reflex recruitment curves, direct motor responses and antidromic collision: https://pmc.ncbi.nlm.nih.gov/articles/PMC522151/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Higher intensity recruits additional axons. The selective loss of the reflex while the direct motor response increases is explained by opposing impulses on motor axons.",
+          "page": null,
+          "note": "Hoffmann reflex recruitment curves, direct motor responses and antidromic collision: https://pmc.ncbi.nlm.nih.gov/articles/PMC522151/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The direct M response uses a shorter path and is the earlier response. A shift in latency ordering would not explain loss of amplitude as the motor axons are directly recruited.",
+          "page": null,
+          "note": "Hoffmann reflex recruitment curves, direct motor responses and antidromic collision: https://pmc.ncbi.nlm.nih.gov/articles/PMC522151/."
+        }
+      ]
+    },
+    {
+      "id": "q1491",
+      "questionHash": "fd6da1f5399be3d830e768a86ca67cfedb8f0dd7eff3762258b3f36e80205618",
+      "parts": {
+        "point": "A bony opening over the superior semicircular canal can create an additional mobile window. Sound or pressure can then drive vestibular symptoms, with autophony and enhanced VEMP responses despite an intact middle ear.",
+        "right": "The timing is tied to sound or straining rather than changes in head position. The low VEMP threshold and low-frequency air–bone gap with normal middle-ear findings support a third-window syndrome.",
+        "wrong": {
+          "A": "BPPV is triggered by head position relative to gravity. It does not explain sound-evoked symptoms, autophony, and enhanced vestibular responses.",
+          "B": "Ménière attacks generally last longer and are spontaneous, often with fluctuating sensorineural loss or fullness. These attacks are locked to sound or pressure.",
+          "C": "Stapes fixation can cause a conductive component but reduces mechanical mobility and often abolishes the acoustic reflex. It does not explain the enhanced vestibular response.",
+          "E": "Vestibular neuritis generally causes a sustained acute vestibular syndrome. The short reproducible episodes and audiovestibular test combination are different."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A bony opening over the superior semicircular canal can create an additional mobile window. Sound or pressure can then drive vestibular symptoms, with autophony and enhanced VEMP responses despite an intact middle ear.",
+          "page": null,
+          "note": "Bárány Society diagnostic consensus for superior semicircular canal dehiscence syndrome: https://doi.org/10.3233/VES-200004."
+        },
+        {
+          "part": "right",
+          "statement": "The timing is tied to sound or straining rather than changes in head position. The low VEMP threshold and low-frequency air–bone gap with normal middle-ear findings support a third-window syndrome.",
+          "page": null,
+          "note": "Bárány Society diagnostic consensus for superior semicircular canal dehiscence syndrome: https://doi.org/10.3233/VES-200004."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "BPPV is triggered by head position relative to gravity. It does not explain sound-evoked symptoms, autophony, and enhanced vestibular responses.",
+          "page": 549,
+          "note": "Bárány Society diagnostic consensus for superior semicircular canal dehiscence syndrome: https://doi.org/10.3233/VES-200004."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Ménière attacks generally last longer and are spontaneous, often with fluctuating sensorineural loss or fullness. These attacks are locked to sound or pressure.",
+          "page": 549,
+          "note": "Bárány Society diagnostic consensus for superior semicircular canal dehiscence syndrome: https://doi.org/10.3233/VES-200004."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Stapes fixation can cause a conductive component but reduces mechanical mobility and often abolishes the acoustic reflex. It does not explain the enhanced vestibular response.",
+          "page": 548,
+          "note": "Bárány Society diagnostic consensus for superior semicircular canal dehiscence syndrome: https://doi.org/10.3233/VES-200004."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vestibular neuritis generally causes a sustained acute vestibular syndrome. The short reproducible episodes and audiovestibular test combination are different.",
+          "page": 549,
+          "note": "Bárány Society diagnostic consensus for superior semicircular canal dehiscence syndrome: https://doi.org/10.3233/VES-200004."
+        }
+      ]
+    },
+    {
+      "id": "q1492",
+      "questionHash": "b8a3f5e196085821bc8b8ba0d48d427170f1d06eb224a443a412e30abc141d36",
+      "parts": {
+        "point": "Bilateral corticobulbar injury produces pseudobulbar palsy with spastic dysarthria, dysphagia, and exaggerated cranial reflexes. Pathologic laughing or crying can accompany loss of supranuclear control.",
+        "right": "Intact comprehension and written language separate a motor speech problem from aphasia. The brisk jaw jerk and absence of tongue wasting distinguish bilateral upper motor neuron injury from a primary bulbar motor neuron lesion.",
+        "wrong": {
+          "B": "Peripheral hypoglossal injury causes lower motor neuron tongue weakness and often atrophy or fasciculations. It does not explain the brisk jaw reflex or involuntary emotional expression.",
+          "C": "Bilateral MLF injury disrupts conjugate horizontal gaze. It does not produce the combination of spastic bulbar dysfunction and a pathologically brisk jaw jerk.",
+          "D": "Peripheral laryngeal palsy can cause dysphonia and impaired airway protection, but not a brisk jaw jerk or slow nonatrophic tongue movement.",
+          "E": "Sensory injury would impair facial sensation and can reduce the afferent limb of the jaw jerk. Facial sensation is intact and the reflex is exaggerated."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bilateral corticobulbar injury produces pseudobulbar palsy with spastic dysarthria, dysphagia, and exaggerated cranial reflexes. Pathologic laughing or crying can accompany loss of supranuclear control.",
+          "page": 517,
+          "note": "Clinical findings and anatomy of pseudobulbar palsy: https://www.ncbi.nlm.nih.gov/books/NBK553160/."
+        },
+        {
+          "part": "right",
+          "statement": "Intact comprehension and written language separate a motor speech problem from aphasia. The brisk jaw jerk and absence of tongue wasting distinguish bilateral upper motor neuron injury from a primary bulbar motor neuron lesion.",
+          "page": null,
+          "note": "Clinical findings and anatomy of pseudobulbar palsy: https://www.ncbi.nlm.nih.gov/books/NBK553160/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Peripheral hypoglossal injury causes lower motor neuron tongue weakness and often atrophy or fasciculations. It does not explain the brisk jaw reflex or involuntary emotional expression.",
+          "page": 519,
+          "note": "Clinical findings and anatomy of pseudobulbar palsy: https://www.ncbi.nlm.nih.gov/books/NBK553160/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Bilateral MLF injury disrupts conjugate horizontal gaze. It does not produce the combination of spastic bulbar dysfunction and a pathologically brisk jaw jerk.",
+          "page": 558,
+          "note": "Clinical findings and anatomy of pseudobulbar palsy: https://www.ncbi.nlm.nih.gov/books/NBK553160/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Peripheral laryngeal palsy can cause dysphonia and impaired airway protection, but not a brisk jaw jerk or slow nonatrophic tongue movement.",
+          "page": 702,
+          "note": "Clinical findings and anatomy of pseudobulbar palsy: https://www.ncbi.nlm.nih.gov/books/NBK553160/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sensory injury would impair facial sensation and can reduce the afferent limb of the jaw jerk. Facial sensation is intact and the reflex is exaggerated.",
+          "page": 519,
+          "note": "Clinical findings and anatomy of pseudobulbar palsy: https://www.ncbi.nlm.nih.gov/books/NBK553160/."
+        }
+      ]
+    },
+    {
+      "id": "q1493",
+      "questionHash": "b06825c804986b7b2fef058e1c7b0ce39da39f07691f4406b33f8b45d7a35407",
+      "parts": {
+        "point": "N2 sleep is marked by sleep spindles and K complexes. A spindle is a brief waxing-and-waning faster oscillation, while a K complex is a prominent biphasic waveform.",
+        "right": "Both transients are visible in the illustrated EEG. The spindle and K complex establish N2. The rest of the displayed segment lacks the sustained slow-wave activity of N3; rapid eye movements are absent and some chin tone persists.",
+        "wrong": {
+          "A": "Alert wakefulness usually shows low-amplitude desynchronized activity without sleep spindles or K complexes. The recorded transients are characteristic of sleep.",
+          "B": "N1 commonly has low-amplitude theta activity and slow eye movements. Well-defined spindles or K complexes establish transition to N2.",
+          "D": "N3 requires substantial high-amplitude slow-wave activity across the scored epoch. A single biphasic event is not equivalent to sustained slow-wave sleep.",
+          "E": "REM commonly features low-voltage mixed-frequency EEG with rapid eye movements and marked chin atonia. The transients and chin tone favor N2."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "N2 sleep is marked by sleep spindles and K complexes. A spindle is a brief waxing-and-waning faster oscillation, while a K complex is a prominent biphasic waveform.",
+          "page": 507,
+          "note": "Sleep stage criteria and normal neurophysiology: https://www.ncbi.nlm.nih.gov/books/NBK482512/."
+        },
+        {
+          "part": "right",
+          "statement": "Both transients are visible in the illustrated EEG. The spindle and K complex establish N2. The rest of the displayed segment lacks the sustained slow-wave activity of N3; rapid eye movements are absent and some chin tone persists.",
+          "page": 507,
+          "note": "Sleep stage criteria and normal neurophysiology: https://www.ncbi.nlm.nih.gov/books/NBK482512/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alert wakefulness usually shows low-amplitude desynchronized activity without sleep spindles or K complexes. The recorded transients are characteristic of sleep.",
+          "page": 507,
+          "note": "Sleep stage criteria and normal neurophysiology: https://www.ncbi.nlm.nih.gov/books/NBK482512/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "N1 commonly has low-amplitude theta activity and slow eye movements. Well-defined spindles or K complexes establish transition to N2.",
+          "page": 507,
+          "note": "Sleep stage criteria and normal neurophysiology: https://www.ncbi.nlm.nih.gov/books/NBK482512/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "N3 requires substantial high-amplitude slow-wave activity across the scored epoch. A single biphasic event is not equivalent to sustained slow-wave sleep.",
+          "page": 507,
+          "note": "Sleep stage criteria and normal neurophysiology: https://www.ncbi.nlm.nih.gov/books/NBK482512/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "REM commonly features low-voltage mixed-frequency EEG with rapid eye movements and marked chin atonia. The transients and chin tone favor N2.",
+          "page": 507,
+          "note": "Sleep stage criteria and normal neurophysiology: https://www.ncbi.nlm.nih.gov/books/NBK482512/."
+        }
+      ]
+    },
+    {
+      "id": "q1494",
+      "questionHash": "7060f6abca1d4af3184c38d2ee068029a1ba9457a71afee2173fc562f4a1fffc",
+      "parts": {
+        "point": "With typical left language dominance, a left-field visual stimulus reaches the right hemisphere first. Naming may require transfer across the corpus callosum, while right-hemisphere mechanisms can guide left-hand object selection.",
+        "right": "The patient can recognize and select the key with the left hand, so the left-field image was perceived. Verbal naming alone fails when that image cannot reach left language networks from the right visual association cortex.",
+        "wrong": {
+          "A": "This intrahemispheric route remains available for pictures in the right visual field. The failed item initially reached the opposite hemisphere.",
+          "B": "This motor output is required for the successful selection and is functioning. It does not transfer the identity of the image to language networks.",
+          "D": "This within-hemisphere route can support recognition and left-hand selection. It is preserved after callosotomy and does not alone permit verbal naming.",
+          "E": "Trigeminal pathways carry facial sensation. The task compares visual naming and tactile selection by the hand, not facial input."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "With typical left language dominance, a left-field visual stimulus reaches the right hemisphere first. Naming may require transfer across the corpus callosum, while right-hemisphere mechanisms can guide left-hand object selection.",
+          "page": null,
+          "note": "Classic experimental observations after cerebral commissurotomy: https://people.psych.ucsb.edu/gazzaniga/PDF/Some%20functional%20effects%20of%20sectioning%20the%20cerebral%20commissures%20in%20man%20%281962%29.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The patient can recognize and select the key with the left hand, so the left-field image was perceived. Verbal naming alone fails when that image cannot reach left language networks from the right visual association cortex.",
+          "page": null,
+          "note": "Classic experimental observations after cerebral commissurotomy: https://people.psych.ucsb.edu/gazzaniga/PDF/Some%20functional%20effects%20of%20sectioning%20the%20cerebral%20commissures%20in%20man%20%281962%29.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This intrahemispheric route remains available for pictures in the right visual field. The failed item initially reached the opposite hemisphere.",
+          "page": 526,
+          "note": "Classic experimental observations after cerebral commissurotomy: https://people.psych.ucsb.edu/gazzaniga/PDF/Some%20functional%20effects%20of%20sectioning%20the%20cerebral%20commissures%20in%20man%20%281962%29.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This motor output is required for the successful selection and is functioning. It does not transfer the identity of the image to language networks.",
+          "page": 522,
+          "note": "Classic experimental observations after cerebral commissurotomy: https://people.psych.ucsb.edu/gazzaniga/PDF/Some%20functional%20effects%20of%20sectioning%20the%20cerebral%20commissures%20in%20man%20%281962%29.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This within-hemisphere route can support recognition and left-hand selection. It is preserved after callosotomy and does not alone permit verbal naming.",
+          "page": null,
+          "note": "Classic experimental observations after cerebral commissurotomy: https://people.psych.ucsb.edu/gazzaniga/PDF/Some%20functional%20effects%20of%20sectioning%20the%20cerebral%20commissures%20in%20man%20%281962%29.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Trigeminal pathways carry facial sensation. The task compares visual naming and tactile selection by the hand, not facial input.",
+          "page": 519,
+          "note": "Classic experimental observations after cerebral commissurotomy: https://people.psych.ucsb.edu/gazzaniga/PDF/Some%20functional%20effects%20of%20sectioning%20the%20cerebral%20commissures%20in%20man%20%281962%29.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1495",
+      "questionHash": "85c9ede17572e3210b2d3875903368b5d2e1d1a1430ae390dcb2069b0ec9ff6a",
+      "parts": {
+        "point": "True protein digestibility accounts for endogenous nitrogen included in a fecal collection. Subtracting endogenous fecal nitrogen leaves the dietary nitrogen recovered in stool. The remainder of the intake is counted as having disappeared from the gastrointestinal tract.",
+        "right": "Of the 2.0 g recovered in feces, 1.5 g is dietary. The fraction disappearing from the gut is (10.0 − 1.5)/10.0 = 0.85, or 85%.",
+        "wrong": {
+          "A": "Adding endogenous nitrogen to the measured fecal amount would falsely count additional dietary loss. Endogenous nitrogen must be removed from the fecal total.",
+          "B": "This is apparent digestibility, found by assigning all 2.0 g of fecal nitrogen to the diet. The question asks for the corrected value.",
+          "D": "Ninety percent would require only 1.0 g of dietary nitrogen in the feces. The corrected amount is 2.0 − 0.5 = 1.5 g.",
+          "E": "The 0.5-g value is endogenous fecal nitrogen, not the total amount of ingested nitrogen left unabsorbed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "True protein digestibility accounts for endogenous nitrogen included in a fecal collection. Subtracting endogenous fecal nitrogen leaves the dietary nitrogen recovered in stool. The remainder of the intake is counted as having disappeared from the gastrointestinal tract.",
+          "page": null,
+          "note": "FAO/WHO/UNU, protein digestibility and correction for endogenous fecal nitrogen: https://www.fao.org/4/AA040E/AA040E08.htm."
+        },
+        {
+          "part": "right",
+          "statement": "Of the 2.0 g recovered in feces, 1.5 g is dietary. The fraction disappearing from the gut is (10.0 − 1.5)/10.0 = 0.85, or 85%.",
+          "page": null,
+          "note": "FAO/WHO/UNU, protein digestibility and correction for endogenous fecal nitrogen: https://www.fao.org/4/AA040E/AA040E08.htm."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adding endogenous nitrogen to the measured fecal amount would falsely count additional dietary loss. Endogenous nitrogen must be removed from the fecal total.",
+          "page": null,
+          "note": "FAO/WHO/UNU, protein digestibility and correction for endogenous fecal nitrogen: https://www.fao.org/4/AA040E/AA040E08.htm."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is apparent digestibility, found by assigning all 2.0 g of fecal nitrogen to the diet. The question asks for the corrected value.",
+          "page": null,
+          "note": "FAO/WHO/UNU, protein digestibility and correction for endogenous fecal nitrogen: https://www.fao.org/4/AA040E/AA040E08.htm."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ninety percent would require only 1.0 g of dietary nitrogen in the feces. The corrected amount is 2.0 − 0.5 = 1.5 g.",
+          "page": null,
+          "note": "FAO/WHO/UNU, protein digestibility and correction for endogenous fecal nitrogen: https://www.fao.org/4/AA040E/AA040E08.htm."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The 0.5-g value is endogenous fecal nitrogen, not the total amount of ingested nitrogen left unabsorbed.",
+          "page": null,
+          "note": "FAO/WHO/UNU, protein digestibility and correction for endogenous fecal nitrogen: https://www.fao.org/4/AA040E/AA040E08.htm."
+        }
+      ]
+    },
+    {
+      "id": "q1496",
+      "questionHash": "7cde8a1221a8657613f1d84bf9ff6fce5ddf8e430375ad87e57ce0ed0a331193",
+      "parts": {
+        "point": "Erysipelothrix rhusiopathiae can cause localized erysipeloid after a skin injury sustained while handling fish or animal products. The lesion often burns or itches and spreads slowly as a sharply demarcated violaceous plaque.",
+        "right": "The occupational cut and expanding nonpurulent border distinguish this lesion from a pyogenic abscess, nodular aquarium infection, or rapidly progressive marine wound infection.",
+        "wrong": {
+          "B": "Aquarium-associated infection often produces persistent papules or nodules, sometimes in a sporotrichoid distribution. A single advancing violaceous plaque within days of a fish-handling cut is more typical of erysipeloid.",
+          "C": "Lymphocutaneous sporotrichosis typically produces nodules ascending along lymphatics after inoculation. That pattern is absent.",
+          "D": "A staphylococcal hand infection often produces focal suppuration, an abscess, or more conventional cellulitis. The slowly spreading, sharply bordered red-purple plaque is less typical.",
+          "E": "Vibrio wound infection can follow marine exposure but can progress rapidly with edema, hemorrhagic bullae, and severe systemic illness. The localized, indolent, nonbullous course favors erysipeloid."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Erysipelothrix rhusiopathiae can cause localized erysipeloid after a skin injury sustained while handling fish or animal products. The lesion often burns or itches and spreads slowly as a sharply demarcated violaceous plaque.",
+          "page": null,
+          "note": "Merck Manual clinical description of localized occupational erysipeloid: https://www.merckmanuals.com/professional/infectious-diseases/gram-positive-bacilli/erysipeloid."
+        },
+        {
+          "part": "right",
+          "statement": "The occupational cut and expanding nonpurulent border distinguish this lesion from a pyogenic abscess, nodular aquarium infection, or rapidly progressive marine wound infection.",
+          "page": null,
+          "note": "Merck Manual clinical description of localized occupational erysipeloid: https://www.merckmanuals.com/professional/infectious-diseases/gram-positive-bacilli/erysipeloid."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Aquarium-associated infection often produces persistent papules or nodules, sometimes in a sporotrichoid distribution. A single advancing violaceous plaque within days of a fish-handling cut is more typical of erysipeloid.",
+          "page": null,
+          "note": "Sixty-three culture-confirmed M. marinum infections, exposure and clinical findings: https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/754060. Merck Manual clinical description of localized occupational erysipeloid: https://www.merckmanuals.com/professional/infectious-diseases/gram-positive-bacilli/erysipeloid."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lymphocutaneous sporotrichosis typically produces nodules ascending along lymphatics after inoculation. That pattern is absent.",
+          "page": 151,
+          "note": "Merck Manual clinical description of localized occupational erysipeloid: https://www.merckmanuals.com/professional/infectious-diseases/gram-positive-bacilli/erysipeloid."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A staphylococcal hand infection often produces focal suppuration, an abscess, or more conventional cellulitis. The slowly spreading, sharply bordered red-purple plaque is less typical.",
+          "page": 133,
+          "note": "Merck Manual clinical description of localized occupational erysipeloid: https://www.merckmanuals.com/professional/infectious-diseases/gram-positive-bacilli/erysipeloid."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vibrio wound infection can follow marine exposure but can progress rapidly with edema, hemorrhagic bullae, and severe systemic illness. The localized, indolent, nonbullous course favors erysipeloid.",
+          "page": 144,
+          "note": "Merck Manual clinical description of localized occupational erysipeloid: https://www.merckmanuals.com/professional/infectious-diseases/gram-positive-bacilli/erysipeloid."
+        }
+      ]
+    },
+    {
+      "id": "q1497",
+      "questionHash": "f78e1c7a43a38cb26cc7a267e1bc9a736308580bea80881e704351c8558b124a",
+      "parts": {
+        "point": "A Baker cyst is a distended gastrocnemius–semimembranosus bursa that often communicates with a knee effusion. Rupture can release synovial fluid into the calf and resemble deep venous thrombosis clinically.",
+        "right": "The previous popliteal fullness diminished as swelling appeared in the calf. Imaging follows the fluid back to the characteristic posteromedial bursal neck, while the deep veins remain patent.",
+        "wrong": {
+          "A": "Duplex shows compressible veins without thrombus. The fluid tracks outside the veins from a recognizably bursal origin.",
+          "B": "A tear can cause abrupt calf pain and a fluid collection, but the fibers are intact. The source at the posteromedial bursa and recent loss of the popliteal fullness favor a ruptured cyst.",
+          "C": "An aneurysm would arise from the artery, display vascular continuity or flow, and need not communicate with a knee bursa. The artery is normal."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A Baker cyst is a distended gastrocnemius–semimembranosus bursa that often communicates with a knee effusion. Rupture can release synovial fluid into the calf and resemble deep venous thrombosis clinically.",
+          "page": null,
+          "note": "Sonographic and clinical anatomy of Baker cysts and rupture: https://pmc.ncbi.nlm.nih.gov/articles/PMC4481672/."
+        },
+        {
+          "part": "right",
+          "statement": "The previous popliteal fullness diminished as swelling appeared in the calf. Imaging follows the fluid back to the characteristic posteromedial bursal neck, while the deep veins remain patent.",
+          "page": null,
+          "note": "Sonographic and clinical anatomy of Baker cysts and rupture: https://pmc.ncbi.nlm.nih.gov/articles/PMC4481672/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Duplex shows compressible veins without thrombus. The fluid tracks outside the veins from a recognizably bursal origin.",
+          "page": null,
+          "note": "Sonographic and clinical anatomy of Baker cysts and rupture: https://pmc.ncbi.nlm.nih.gov/articles/PMC4481672/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A tear can cause abrupt calf pain and a fluid collection, but the fibers are intact. The source at the posteromedial bursa and recent loss of the popliteal fullness favor a ruptured cyst.",
+          "page": null,
+          "note": "Sonographic and clinical anatomy of Baker cysts and rupture: https://pmc.ncbi.nlm.nih.gov/articles/PMC4481672/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An aneurysm would arise from the artery, display vascular continuity or flow, and need not communicate with a knee bursa. The artery is normal.",
+          "page": null,
+          "note": "Sonographic and clinical anatomy of Baker cysts and rupture: https://pmc.ncbi.nlm.nih.gov/articles/PMC4481672/."
+        }
+      ]
+    },
+    {
+      "id": "q1498",
+      "questionHash": "5ee29e7b7b407024d449b6e3f10d3b348a6c77f03f2b077be0ec35ec58713c73",
+      "parts": {
+        "point": "External rotation can injure the distal tibiofibular syndesmosis. Its anterior restraint is the anterior inferior tibiofibular ligament, and syndesmotic pain is often felt above the ankle mortise.",
+        "right": "The external-rotation mechanism and reproduction of distal pain by a midcalf squeeze point to a syndesmotic sprain. The ligament spanning the front of that articulation joins the anterior distal tibia and fibula.",
+        "wrong": {
+          "B": "This lateral ligament connects fibula to talus and is often injured with plantar flexion and inversion. The tenderness and provocative tests instead localize above the tibiotalar joint.",
+          "C": "This lateral collateral ligament runs from the fibula to the calcaneus. It does not bridge the distal tibiofibular joint.",
+          "D": "The deltoid complex is on the medial side. The principal tenderness here is over the anterior distal tibiofibular syndesmosis.",
+          "E": "This ligament connects posterior fibula to talus. It is neither anterior nor a stabilizer bridging the distal tibia and fibula."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "External rotation can injure the distal tibiofibular syndesmosis. Its anterior restraint is the anterior inferior tibiofibular ligament, and syndesmotic pain is often felt above the ankle mortise.",
+          "page": null,
+          "note": "Distal tibiofibular syndesmosis anatomy: https://www.ncbi.nlm.nih.gov/books/NBK547655/."
+        },
+        {
+          "part": "right",
+          "statement": "The external-rotation mechanism and reproduction of distal pain by a midcalf squeeze point to a syndesmotic sprain. The ligament spanning the front of that articulation joins the anterior distal tibia and fibula.",
+          "page": null,
+          "note": "Distal tibiofibular syndesmosis anatomy: https://www.ncbi.nlm.nih.gov/books/NBK547655/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This lateral ligament connects fibula to talus and is often injured with plantar flexion and inversion. The tenderness and provocative tests instead localize above the tibiotalar joint.",
+          "page": null,
+          "note": "Distal tibiofibular syndesmosis anatomy: https://www.ncbi.nlm.nih.gov/books/NBK547655/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This lateral collateral ligament runs from the fibula to the calcaneus. It does not bridge the distal tibiofibular joint.",
+          "page": null,
+          "note": "Distal tibiofibular syndesmosis anatomy: https://www.ncbi.nlm.nih.gov/books/NBK547655/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The deltoid complex is on the medial side. The principal tenderness here is over the anterior distal tibiofibular syndesmosis.",
+          "page": null,
+          "note": "Distal tibiofibular syndesmosis anatomy: https://www.ncbi.nlm.nih.gov/books/NBK547655/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This ligament connects posterior fibula to talus. It is neither anterior nor a stabilizer bridging the distal tibia and fibula.",
+          "page": null,
+          "note": "Distal tibiofibular syndesmosis anatomy: https://www.ncbi.nlm.nih.gov/books/NBK547655/."
+        }
+      ]
+    },
+    {
+      "id": "q1499",
+      "questionHash": "db32e0a20438d5790118a3210f9e4364dd952d9f7bf551579e3e979361137342",
+      "parts": {
+        "point": "Stroke volume at a site equals cross-sectional area times velocity-time integral. Conservation of stroke volume therefore allows effective aortic valve area to be calculated from the outflow tract measurements and transvalvular velocity-time integral.",
+        "right": "Outflow tract stroke volume is 3.0 cm² × 18 cm = 54 cm³. The aortic orifice transmitting that volume across a 72-cm integral has effective area 54/72 = 0.75 cm².",
+        "wrong": {
+          "A": "The ratio 18/72 is dimensionless. Multiply it by the measured 3.0-cm² outflow tract area.",
+          "C": "Dividing 72 by the 54-mL stroke volume produces an inverse area. Effective area is volume divided by distance.",
+          "D": "Equal stroke volume does not imply equal area. The larger transvalvular velocity-time integral indicates a smaller effective valve area.",
+          "E": "Multiplying the outflow area by 72/18 reverses the continuity ratio. It predicts a larger area where velocity is higher.",
+          "F": "The product 3.0 × 18 is a volume of 54 cm³, not an area. Divide by the transaortic velocity-time integral to obtain area."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Stroke volume at a site equals cross-sectional area times velocity-time integral. Conservation of stroke volume therefore allows effective aortic valve area to be calculated from the outflow tract measurements and transvalvular velocity-time integral.",
+          "page": null,
+          "note": "British Society of Echocardiography aortic stenosis guidance, continuity equation and velocity-time integrals: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/."
+        },
+        {
+          "part": "right",
+          "statement": "Outflow tract stroke volume is 3.0 cm² × 18 cm = 54 cm³. The aortic orifice transmitting that volume across a 72-cm integral has effective area 54/72 = 0.75 cm².",
+          "page": null,
+          "note": "British Society of Echocardiography aortic stenosis guidance, continuity equation and velocity-time integrals: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The ratio 18/72 is dimensionless. Multiply it by the measured 3.0-cm² outflow tract area.",
+          "page": null,
+          "note": "British Society of Echocardiography aortic stenosis guidance, continuity equation and velocity-time integrals: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dividing 72 by the 54-mL stroke volume produces an inverse area. Effective area is volume divided by distance.",
+          "page": null,
+          "note": "British Society of Echocardiography aortic stenosis guidance, continuity equation and velocity-time integrals: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Equal stroke volume does not imply equal area. The larger transvalvular velocity-time integral indicates a smaller effective valve area.",
+          "page": null,
+          "note": "British Society of Echocardiography aortic stenosis guidance, continuity equation and velocity-time integrals: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Multiplying the outflow area by 72/18 reverses the continuity ratio. It predicts a larger area where velocity is higher.",
+          "page": null,
+          "note": "British Society of Echocardiography aortic stenosis guidance, continuity equation and velocity-time integrals: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "The product 3.0 × 18 is a volume of 54 cm³, not an area. Divide by the transaortic velocity-time integral to obtain area.",
+          "page": null,
+          "note": "British Society of Echocardiography aortic stenosis guidance, continuity equation and velocity-time integrals: https://pmc.ncbi.nlm.nih.gov/articles/PMC8115410/."
+        }
+      ]
+    },
+    {
+      "id": "q1500",
+      "questionHash": "2483b4e8467e188e7a2f4bbde4571e3c3cfde86c8b262d028f9cbaaa1aa00508",
+      "parts": {
+        "point": "Nutrient ingestion increases splanchnic perfusion. In autonomic failure, insufficient sympathetic compensation can allow mean pressure to fall after a meal, particularly a substantial carbohydrate load.",
+        "right": "Mesenteric flow rises after food but pressure falls with little heart-rate response. The absence of a similar effect after water and normal glucose during symptoms support postprandial vascular redistribution with impaired compensation.",
+        "wrong": {
+          "A": "A rapid urinary loss is not documented. The timing and direct observation of meal-associated mesenteric flow support a redistribution of blood and resistance.",
+          "C": "Glucose is normal at the pressure nadir. The measured hypotension and increased splanchnic flow provide an explanation independent of hypoglycemia.",
+          "D": "The measured mesenteric flow increases rather than decreases. Relative splanchnic vasodilation and inadequate compensation fit the observed pressure fall.",
+          "E": "An effective rise in resistance would tend to support mean pressure. The patient's autonomic failure limits this compensation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Nutrient ingestion increases splanchnic perfusion. In autonomic failure, insufficient sympathetic compensation can allow mean pressure to fall after a meal, particularly a substantial carbohydrate load.",
+          "page": null,
+          "note": "Human autonomic failure study relating splanchnic vasodilation to postprandial hypotension: https://pubmed.ncbi.nlm.nih.gov/2632742/."
+        },
+        {
+          "part": "right",
+          "statement": "Mesenteric flow rises after food but pressure falls with little heart-rate response. The absence of a similar effect after water and normal glucose during symptoms support postprandial vascular redistribution with impaired compensation.",
+          "page": null,
+          "note": "Human autonomic failure study relating splanchnic vasodilation to postprandial hypotension: https://pubmed.ncbi.nlm.nih.gov/2632742/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A rapid urinary loss is not documented. The timing and direct observation of meal-associated mesenteric flow support a redistribution of blood and resistance.",
+          "page": null,
+          "note": "Human autonomic failure study relating splanchnic vasodilation to postprandial hypotension: https://pubmed.ncbi.nlm.nih.gov/2632742/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Glucose is normal at the pressure nadir. The measured hypotension and increased splanchnic flow provide an explanation independent of hypoglycemia.",
+          "page": null,
+          "note": "Human autonomic failure study relating splanchnic vasodilation to postprandial hypotension: https://pubmed.ncbi.nlm.nih.gov/2632742/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The measured mesenteric flow increases rather than decreases. Relative splanchnic vasodilation and inadequate compensation fit the observed pressure fall.",
+          "page": null,
+          "note": "Human autonomic failure study relating splanchnic vasodilation to postprandial hypotension: https://pubmed.ncbi.nlm.nih.gov/2632742/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An effective rise in resistance would tend to support mean pressure. The patient's autonomic failure limits this compensation.",
+          "page": null,
+          "note": "Human autonomic failure study relating splanchnic vasodilation to postprandial hypotension: https://pubmed.ncbi.nlm.nih.gov/2632742/."
+        }
+      ]
+    },
+    {
+      "id": "q1501",
+      "questionHash": "5e7dc7374e5ab09cc965c6baac29546a2ed365f8c001c50b0967c911d7701f7c",
+      "parts": {
+        "point": "CPVT is an inherited arrhythmia in which catecholaminergic stimulation triggers ventricular ectopy, often progressing to bidirectional or polymorphic ventricular tachycardia. Resting ECG and heart structure can be normal.",
+        "right": "Symptoms recur with exertion or emotion, and exercise reproduces a rapid wide-complex rhythm with alternating QRS direction. The adrenergic trigger, bidirectional ventricular rhythm, and structurally normal heart point to CPVT.",
+        "wrong": {
+          "A": "ARVC can cause exercise-associated ventricular tachycardia, but commonly shows evidence of a right ventricular substrate. Bidirectional exercise-triggered ectopy with normal resting studies favors CPVT.",
+          "B": "Brugada syndrome is associated with characteristic right precordial ST changes and often events during rest or fever. The observed exercise threshold and rhythm pattern are less characteristic.",
+          "D": "Long-QT events can be exertional, and the resting QT can occasionally be normal. The characteristic arrhythmia is torsades de pointes. The regular alternation in QRS direction during stress favors CPVT.",
+          "E": "A reentrant supraventricular rhythm is not typically preceded by graded ventricular ectopy with this beat-to-beat bidirectional morphology. Resting preexcitation is also absent."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "CPVT is an inherited arrhythmia in which catecholaminergic stimulation triggers ventricular ectopy, often progressing to bidirectional or polymorphic ventricular tachycardia. Resting ECG and heart structure can be normal.",
+          "page": null,
+          "note": "GeneReviews, exercise-induced ventricular arrhythmia and diagnostic phenotype of CPVT: https://www.ncbi.nlm.nih.gov/books/NBK1289/."
+        },
+        {
+          "part": "right",
+          "statement": "Symptoms recur with exertion or emotion, and exercise reproduces a rapid wide-complex rhythm with alternating QRS direction. The adrenergic trigger, bidirectional ventricular rhythm, and structurally normal heart point to CPVT.",
+          "page": null,
+          "note": "GeneReviews, exercise-induced ventricular arrhythmia and diagnostic phenotype of CPVT: https://www.ncbi.nlm.nih.gov/books/NBK1289/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "ARVC can cause exercise-associated ventricular tachycardia, but commonly shows evidence of a right ventricular substrate. Bidirectional exercise-triggered ectopy with normal resting studies favors CPVT.",
+          "page": null,
+          "note": "GeneReviews, exercise-induced ventricular arrhythmia and diagnostic phenotype of CPVT: https://www.ncbi.nlm.nih.gov/books/NBK1289/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Brugada syndrome is associated with characteristic right precordial ST changes and often events during rest or fever. The observed exercise threshold and rhythm pattern are less characteristic.",
+          "page": null,
+          "note": "GeneReviews, exercise-induced ventricular arrhythmia and diagnostic phenotype of CPVT: https://www.ncbi.nlm.nih.gov/books/NBK1289/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Long-QT events can be exertional, and the resting QT can occasionally be normal. The characteristic arrhythmia is torsades de pointes. The regular alternation in QRS direction during stress favors CPVT.",
+          "page": null,
+          "note": "HRS/EHRA/APHRS inherited arrhythmia consensus: https://www.hrsonline.org/wp-content/uploads/2025/02/2013-Inherited-Primary-Arrhythmia-Syndromes_Full-Text.pdf. GeneReviews, exercise-induced ventricular arrhythmia and diagnostic phenotype of CPVT: https://www.ncbi.nlm.nih.gov/books/NBK1289/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A reentrant supraventricular rhythm is not typically preceded by graded ventricular ectopy with this beat-to-beat bidirectional morphology. Resting preexcitation is also absent.",
+          "page": null,
+          "note": "GeneReviews, exercise-induced ventricular arrhythmia and diagnostic phenotype of CPVT: https://www.ncbi.nlm.nih.gov/books/NBK1289/."
+        }
+      ]
+    },
+    {
+      "id": "q1502",
+      "questionHash": "15863f8a346448b8e692be1ab5d12bc53824d10daffbcb1aeb35dcdaf1d354bb",
+      "parts": {
+        "point": "Serum creatinine reflects a mass balance between production and elimination. After an abrupt fall in GFR it takes time to accumulate creatinine throughout its distribution volume and approach the new concentration appropriate to the lower clearance.",
+        "right": "Immediately after filtration falls, the initial plasma concentration is still close to baseline. Excretion then falls below ongoing production, so an early value can underestimate the magnitude of the functional change.",
+        "wrong": {
+          "B": "Production is stipulated to be unchanged. A stable production rate with impaired removal produces progressive accumulation.",
+          "C": "The filtered creatinine load depends on both filtration rate and plasma concentration. As creatinine accumulates, increased concentration partly restores excretion.",
+          "D": "No compensating elimination is described. If elimination had instantly matched production at the old concentration, there would be no reason for the observed rise.",
+          "E": "The volume is unchanged. Contraction would tend to concentrate existing solute, not explain a delayed rise after reduced clearance."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Serum creatinine reflects a mass balance between production and elimination. After an abrupt fall in GFR it takes time to accumulate creatinine throughout its distribution volume and approach the new concentration appropriate to the lower clearance.",
+          "page": 600,
+          "note": "Waikar and Bonventre, quantitative time course of creatinine after sudden changes in GFR: https://pubmed.ncbi.nlm.nih.gov/19244578/."
+        },
+        {
+          "part": "right",
+          "statement": "Immediately after filtration falls, the initial plasma concentration is still close to baseline. Excretion then falls below ongoing production, so an early value can underestimate the magnitude of the functional change.",
+          "page": null,
+          "note": "Waikar and Bonventre, quantitative time course of creatinine after sudden changes in GFR: https://pubmed.ncbi.nlm.nih.gov/19244578/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Production is stipulated to be unchanged. A stable production rate with impaired removal produces progressive accumulation.",
+          "page": null,
+          "note": "Waikar and Bonventre, quantitative time course of creatinine after sudden changes in GFR: https://pubmed.ncbi.nlm.nih.gov/19244578/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The filtered creatinine load depends on both filtration rate and plasma concentration. As creatinine accumulates, increased concentration partly restores excretion.",
+          "page": null,
+          "note": "Waikar and Bonventre, quantitative time course of creatinine after sudden changes in GFR: https://pubmed.ncbi.nlm.nih.gov/19244578/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "No compensating elimination is described. If elimination had instantly matched production at the old concentration, there would be no reason for the observed rise.",
+          "page": null,
+          "note": "Waikar and Bonventre, quantitative time course of creatinine after sudden changes in GFR: https://pubmed.ncbi.nlm.nih.gov/19244578/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The volume is unchanged. Contraction would tend to concentrate existing solute, not explain a delayed rise after reduced clearance.",
+          "page": null,
+          "note": "Waikar and Bonventre, quantitative time course of creatinine after sudden changes in GFR: https://pubmed.ncbi.nlm.nih.gov/19244578/."
+        }
+      ]
+    },
+    {
+      "id": "q1503",
+      "questionHash": "689fa5479be562fc159aa7159d4512015688ca51bdad86f0dad625f582b13635",
+      "parts": {
+        "point": "Secretion of benzylpenicillin involves uptake from peritubular blood by proximal tubular organic anion transporters, followed by movement into the lumen. Probenecid can inhibit the uptake step and prolong systemic exposure.",
+        "right": "Drug entry falls before substantial luminal appearance, whereas apical exit is preserved after matched intracellular loading. These findings localize the experimentally inhibited step to basolateral transport into the proximal cell.",
+        "wrong": {
+          "A": "This step was tested after equal intracellular loading and remains similar. Blocking exit alone would tend to preserve or increase the initial intracellular concentration.",
+          "B": "This is a reabsorptive direction. The drug was supplied on the blood-facing side, and transfer toward the lumen is reduced.",
+          "C": "Blocking efflux back toward blood would ordinarily retain more drug in the cell. Initial accumulation decreases instead.",
+          "E": "GFR and the unbound fraction are unchanged in vivo. The polarized-cell experiment contains no glomerular filtration barrier."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Secretion of benzylpenicillin involves uptake from peritubular blood by proximal tubular organic anion transporters, followed by movement into the lumen. Probenecid can inhibit the uptake step and prolong systemic exposure.",
+          "page": 497,
+          "note": "Human benzylpenicillin transport and inhibition of renal uptake by probenecid: https://pubmed.ncbi.nlm.nih.gov/24747579/. Basolateral organic anion transport: https://pubmed.ncbi.nlm.nih.gov/12605306/."
+        },
+        {
+          "part": "right",
+          "statement": "Drug entry falls before substantial luminal appearance, whereas apical exit is preserved after matched intracellular loading. These findings localize the experimentally inhibited step to basolateral transport into the proximal cell.",
+          "page": null,
+          "note": "Human benzylpenicillin transport and inhibition of renal uptake by probenecid: https://pubmed.ncbi.nlm.nih.gov/24747579/. Basolateral organic anion transport: https://pubmed.ncbi.nlm.nih.gov/12605306/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This step was tested after equal intracellular loading and remains similar. Blocking exit alone would tend to preserve or increase the initial intracellular concentration.",
+          "page": null,
+          "note": "Human benzylpenicillin transport and inhibition of renal uptake by probenecid: https://pubmed.ncbi.nlm.nih.gov/24747579/. Basolateral organic anion transport: https://pubmed.ncbi.nlm.nih.gov/12605306/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is a reabsorptive direction. The drug was supplied on the blood-facing side, and transfer toward the lumen is reduced.",
+          "page": null,
+          "note": "Human benzylpenicillin transport and inhibition of renal uptake by probenecid: https://pubmed.ncbi.nlm.nih.gov/24747579/. Basolateral organic anion transport: https://pubmed.ncbi.nlm.nih.gov/12605306/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Blocking efflux back toward blood would ordinarily retain more drug in the cell. Initial accumulation decreases instead.",
+          "page": null,
+          "note": "Human benzylpenicillin transport and inhibition of renal uptake by probenecid: https://pubmed.ncbi.nlm.nih.gov/24747579/. Basolateral organic anion transport: https://pubmed.ncbi.nlm.nih.gov/12605306/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "GFR and the unbound fraction are unchanged in vivo. The polarized-cell experiment contains no glomerular filtration barrier.",
+          "page": 600,
+          "note": "Human benzylpenicillin transport and inhibition of renal uptake by probenecid: https://pubmed.ncbi.nlm.nih.gov/24747579/. Basolateral organic anion transport: https://pubmed.ncbi.nlm.nih.gov/12605306/."
+        }
+      ]
+    },
+    {
+      "id": "q1504",
+      "questionHash": "9ec20e4c3403330da0c6769889936c13d3f47766f0a70ae0eaf6f97f27d1b6d9",
+      "parts": {
+        "point": "For a perfusion-limited gas, blood reaches equilibrium with alveolar gas before leaving the capillary. At fixed alveolar partial pressure and solubility, continued uptake requires delivery of fresh blood with a lower initial gas content.",
+        "right": "Each liter of blood can take up about the same amount before equilibration. Doubling the volume perfused per minute therefore increases total transfer despite no need for greater membrane conductance.",
+        "wrong": {
+          "B": "End-capillary equilibration is retained, and blood reaches the alveolar partial pressure early. A persistent full-length gradient would point instead to diffusion limitation.",
+          "C": "The test gas does not bind hemoglobin. Its blood content at equilibrium depends on partial pressure and solubility in this model.",
+          "D": "Alveolar partial pressure is held constant. More blood, rather than a larger alveolar driving pressure, accounts for greater total uptake."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "For a perfusion-limited gas, blood reaches equilibrium with alveolar gas before leaving the capillary. At fixed alveolar partial pressure and solubility, continued uptake requires delivery of fresh blood with a lower initial gas content.",
+          "page": 684,
+          "note": "NCBI physiology of pulmonary gas transport and exchange: https://www.ncbi.nlm.nih.gov/books/NBK54103/."
+        },
+        {
+          "part": "right",
+          "statement": "Each liter of blood can take up about the same amount before equilibration. Doubling the volume perfused per minute therefore increases total transfer despite no need for greater membrane conductance.",
+          "page": 684,
+          "note": "NCBI physiology of pulmonary gas transport and exchange: https://www.ncbi.nlm.nih.gov/books/NBK54103/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "End-capillary equilibration is retained, and blood reaches the alveolar partial pressure early. A persistent full-length gradient would point instead to diffusion limitation.",
+          "page": 684,
+          "note": "NCBI physiology of pulmonary gas transport and exchange: https://www.ncbi.nlm.nih.gov/books/NBK54103/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The test gas does not bind hemoglobin. Its blood content at equilibrium depends on partial pressure and solubility in this model.",
+          "page": 684,
+          "note": "NCBI physiology of pulmonary gas transport and exchange: https://www.ncbi.nlm.nih.gov/books/NBK54103/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Alveolar partial pressure is held constant. More blood, rather than a larger alveolar driving pressure, accounts for greater total uptake.",
+          "page": 684,
+          "note": "NCBI physiology of pulmonary gas transport and exchange: https://www.ncbi.nlm.nih.gov/books/NBK54103/."
+        }
+      ]
+    },
+    {
+      "id": "q1505",
+      "questionHash": "99f37aff0d273bdc614e463d58b53792d2aa2680618539082437dbe40978f751",
+      "parts": {
+        "point": "Compensatory hyperventilation should lower PaCO2 during metabolic acidosis. An apparently normal PaCO2 may therefore indicate a second, respiratory acidosis if it is higher than the expected compensatory value.",
+        "right": "Expected PaCO2 is about 1.5 × 12 + 8 = 26 mm Hg, with a range of approximately 24–28. A measured value of 40 indicates inadequate ventilation on top of the metabolic acidosis.",
+        "wrong": {
+          "A": "Appropriate compensation would bring PaCO2 well below 40 at this bicarbonate concentration.",
+          "C": "Additional respiratory alkalosis would lower PaCO2 below the expected range. The measured value is higher.",
+          "D": "Renal compensation for persistent hypercapnia raises bicarbonate. Bicarbonate was already low after gastrointestinal loss."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Compensatory hyperventilation should lower PaCO2 during metabolic acidosis. An apparently normal PaCO2 may therefore indicate a second, respiratory acidosis if it is higher than the expected compensatory value.",
+          "page": 609,
+          "note": "Expected respiratory compensation in metabolic acidosis: https://icu.smhs.gwu.edu/sites/g/files/zaskib1161/files/2025-01/physiological_approach_to_assessment_of_acid-base_distrubances.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "Expected PaCO2 is about 1.5 × 12 + 8 = 26 mm Hg, with a range of approximately 24–28. A measured value of 40 indicates inadequate ventilation on top of the metabolic acidosis.",
+          "page": 609,
+          "note": "Expected respiratory compensation in metabolic acidosis: https://icu.smhs.gwu.edu/sites/g/files/zaskib1161/files/2025-01/physiological_approach_to_assessment_of_acid-base_distrubances.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Appropriate compensation would bring PaCO2 well below 40 at this bicarbonate concentration.",
+          "page": 609,
+          "note": "Expected respiratory compensation in metabolic acidosis: https://icu.smhs.gwu.edu/sites/g/files/zaskib1161/files/2025-01/physiological_approach_to_assessment_of_acid-base_distrubances.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Additional respiratory alkalosis would lower PaCO2 below the expected range. The measured value is higher.",
+          "page": 609,
+          "note": "Expected respiratory compensation in metabolic acidosis: https://icu.smhs.gwu.edu/sites/g/files/zaskib1161/files/2025-01/physiological_approach_to_assessment_of_acid-base_distrubances.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Renal compensation for persistent hypercapnia raises bicarbonate. Bicarbonate was already low after gastrointestinal loss.",
+          "page": 609,
+          "note": "Expected respiratory compensation in metabolic acidosis: https://icu.smhs.gwu.edu/sites/g/files/zaskib1161/files/2025-01/physiological_approach_to_assessment_of_acid-base_distrubances.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1506",
+      "questionHash": "abd108bbbf7645ada362164a02de2d883c7ec3addbc3322bf144fd75a7394b03",
+      "parts": {
+        "point": "Bronchiolitis obliterans can cause chronic obstructive lung allograft dysfunction. Fibrosis narrows or obliterates small conducting airways, producing a sustained fall in expiratory flow and patchy air trapping.",
+        "right": "Anastomotic patency excludes a large-airway explanation. Relatively preserved FVC, poorly reversible obstruction, and regional air trapping localize the lesion to bronchioles.",
+        "wrong": {
+          "B": "Diffuse interstitial fibrosis usually produces restrictive physiology and interstitial imaging changes. These are not prominent.",
+          "C": "Diffuse air-space filling would generally produce new opacities and impaired gas exchange rather than isolated chronic air trapping.",
+          "D": "Bronchoscopy directly demonstrated patency. A central fixed obstruction would not fit the distributed small-airway pattern.",
+          "E": "Simple bronchospasm should show more variability or bronchodilator responsiveness than this sustained posttransplant decline."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bronchiolitis obliterans can cause chronic obstructive lung allograft dysfunction. Fibrosis narrows or obliterates small conducting airways, producing a sustained fall in expiratory flow and patchy air trapping.",
+          "page": 117,
+          "note": "ISHLT/ATS/ERS guideline on chronic obstructive allograft dysfunction: https://www.ishlt.org/education-and-publications/standards-guidelines-detail/diagnosis-and-management-of-bronchiolitis-obliterans-syndrome."
+        },
+        {
+          "part": "right",
+          "statement": "Anastomotic patency excludes a large-airway explanation. Relatively preserved FVC, poorly reversible obstruction, and regional air trapping localize the lesion to bronchioles.",
+          "page": 117,
+          "note": "ISHLT/ATS/ERS guideline on chronic obstructive allograft dysfunction: https://www.ishlt.org/education-and-publications/standards-guidelines-detail/diagnosis-and-management-of-bronchiolitis-obliterans-syndrome."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Diffuse interstitial fibrosis usually produces restrictive physiology and interstitial imaging changes. These are not prominent.",
+          "page": 694
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Diffuse air-space filling would generally produce new opacities and impaired gas exchange rather than isolated chronic air trapping.",
+          "page": 117,
+          "note": "ISHLT/ATS/ERS guideline on chronic obstructive allograft dysfunction: https://www.ishlt.org/education-and-publications/standards-guidelines-detail/diagnosis-and-management-of-bronchiolitis-obliterans-syndrome."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Bronchoscopy directly demonstrated patency. A central fixed obstruction would not fit the distributed small-airway pattern.",
+          "page": 117,
+          "note": "ISHLT/ATS/ERS guideline on chronic obstructive allograft dysfunction: https://www.ishlt.org/education-and-publications/standards-guidelines-detail/diagnosis-and-management-of-bronchiolitis-obliterans-syndrome."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Simple bronchospasm should show more variability or bronchodilator responsiveness than this sustained posttransplant decline.",
+          "page": 693
+        }
+      ]
+    },
+    {
+      "id": "q1507",
+      "questionHash": "5d1629be842319683c3fe8f3fa884a1f0796bbefe31a2263cee0d859d970f974",
+      "parts": {
+        "point": "Adult Ascaris lumbricoides can enter the biliary tract, producing intermittent colic and cholestasis. A mobile tubular intraductal structure with a central channel is a characteristic sonographic finding.",
+        "right": "The moving parallel-walled structure explains both the fluctuating obstruction and absence of an acoustic stone shadow. The exposure setting supports intestinal ascariasis with biliary migration.",
+        "wrong": {
+          "B": "A ductal carcinoma commonly causes fixed narrowing or a mass. It does not move or change shape like the observed structure.",
+          "C": "Stones can obstruct intermittently, but a long independently moving tube with a central channel is unlike a calculus.",
+          "D": "Hepatic echinococcosis forms a cystic lesion, often with internal daughter cysts. Imaging instead identifies a mobile intraductal structure.",
+          "E": "Sclerosing cholangitis produces multifocal strictures rather than an independently moving object inside a duct."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Adult Ascaris lumbricoides can enter the biliary tract, producing intermittent colic and cholestasis. A mobile tubular intraductal structure with a central channel is a characteristic sonographic finding.",
+          "page": 156,
+          "note": "Clinical ultrasonography of hepatobiliary ascariasis: https://pubmed.ncbi.nlm.nih.gov/3297910/."
+        },
+        {
+          "part": "right",
+          "statement": "The moving parallel-walled structure explains both the fluctuating obstruction and absence of an acoustic stone shadow. The exposure setting supports intestinal ascariasis with biliary migration.",
+          "page": 156,
+          "note": "Clinical ultrasonography of hepatobiliary ascariasis: https://pubmed.ncbi.nlm.nih.gov/3297910/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A ductal carcinoma commonly causes fixed narrowing or a mass. It does not move or change shape like the observed structure.",
+          "page": null,
+          "note": "NCI, bile duct cancer and obstructive clinical findings: https://www.cancer.gov/types/liver/patient/bile-duct-treatment-pdq."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Stones can obstruct intermittently, but a long independently moving tube with a central channel is unlike a calculus.",
+          "page": 403
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hepatic echinococcosis forms a cystic lesion, often with internal daughter cysts. Imaging instead identifies a mobile intraductal structure.",
+          "page": 157
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sclerosing cholangitis produces multifocal strictures rather than an independently moving object inside a duct.",
+          "page": 402
+        }
+      ]
+    },
+    {
+      "id": "q1508",
+      "questionHash": "0ddee2e3f8e55f39145edb5dda8804f5c7ce4295601be33aa5a80fb28d4c90f7",
+      "parts": {
+        "point": "Hepatic stellate cells in the space of Disse store much of the liver’s vitamin A as retinyl esters in lipid droplets. This long-term reservoir is distinct from the transient arrival of dietary lipid in chylomicron remnants.",
+        "right": "The perisinusoidal location and retinyl ester droplets identify stellate cells. Hepatocytes participate in initial uptake and processing, but the question describes the specialized storage population.",
+        "wrong": {
+          "A": "Cholangiocytes line the bile ducts. They do not occupy the perisinusoidal space or serve as the principal retinyl ester reservoir.",
+          "C": "Hepatocytes receive chylomicron-remnant retinoid but form the parenchymal plates. The described droplet-rich cells are outside these plates.",
+          "D": "Kupffer cells are sinusoidal macrophages with a phagocytic role. They are distinct from the perisinusoidal vitamin A storage cells.",
+          "E": "These cells line the vascular lumen. The specified cells are on the tissue side of that lining."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hepatic stellate cells in the space of Disse store much of the liver’s vitamin A as retinyl esters in lipid droplets. This long-term reservoir is distinct from the transient arrival of dietary lipid in chylomicron remnants.",
+          "page": 374,
+          "note": "Mouse stellate-cell storage of retinyl esters: https://pubmed.ncbi.nlm.nih.gov/27815220/. Human liver slice retinoid metabolism and stellate cells: https://pubmed.ncbi.nlm.nih.gov/33382909/."
+        },
+        {
+          "part": "right",
+          "statement": "The perisinusoidal location and retinyl ester droplets identify stellate cells. Hepatocytes participate in initial uptake and processing, but the question describes the specialized storage population.",
+          "page": 374,
+          "note": "Mouse stellate-cell storage of retinyl esters: https://pubmed.ncbi.nlm.nih.gov/27815220/. Human liver slice retinoid metabolism and stellate cells: https://pubmed.ncbi.nlm.nih.gov/33382909/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cholangiocytes line the bile ducts. They do not occupy the perisinusoidal space or serve as the principal retinyl ester reservoir.",
+          "page": 374
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hepatocytes receive chylomicron-remnant retinoid but form the parenchymal plates. The described droplet-rich cells are outside these plates.",
+          "page": 374,
+          "note": "Mouse stellate-cell storage of retinyl esters: https://pubmed.ncbi.nlm.nih.gov/27815220/. Human liver slice retinoid metabolism and stellate cells: https://pubmed.ncbi.nlm.nih.gov/33382909/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Kupffer cells are sinusoidal macrophages with a phagocytic role. They are distinct from the perisinusoidal vitamin A storage cells.",
+          "page": 374
+        },
+        {
+          "part": "wrong.E",
+          "statement": "These cells line the vascular lumen. The specified cells are on the tissue side of that lining.",
+          "page": 374
+        }
+      ]
+    },
+    {
+      "id": "q1509",
+      "questionHash": "29d61a32b7e963388235beb5a43413aae002ecb21eb40b8fec5d96c3ec34da2c",
+      "parts": {
+        "point": "During gastric acid secretion, the parietal cell sends hydrogen ions into the lumen and bicarbonate into blood. Basolateral chloride–bicarbonate exchange contributes to transient alkalinization of gastric venous blood.",
+        "right": "At 30 minutes venous bicarbonate is 29 and arterial bicarbonate is 24 mmol/L. The positive 5-mmol/L difference reflects bicarbonate export across the blood-facing membrane.",
+        "wrong": {
+          "A": "The gastric venous value is higher, not lower, than the arterial value. Acid secretion adds bicarbonate to blood.",
+          "B": "The separate curves differ by 5 mmol/L. Bicarbonate is exported as acid enters the gastric lumen.",
+          "D": "The numerical difference is correct. The proton pump faces the lumen; adding hydrogen ions to blood would not produce this local bicarbonate rise."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "During gastric acid secretion, the parietal cell sends hydrogen ions into the lumen and bicarbonate into blood. Basolateral chloride–bicarbonate exchange contributes to transient alkalinization of gastric venous blood.",
+          "page": 379,
+          "note": "NASPGHAN gastric secretion physiology, including parietal cell bicarbonate efflux: https://naspghan.org/files/documents/pdfs/training/curriculum-resources/physiology-series/GI_secretions_NASPGHAN.pdf. Values from the original chart."
+        },
+        {
+          "part": "right",
+          "statement": "At 30 minutes venous bicarbonate is 29 and arterial bicarbonate is 24 mmol/L. The positive 5-mmol/L difference reflects bicarbonate export across the blood-facing membrane.",
+          "page": 379,
+          "note": "NASPGHAN gastric secretion physiology, including parietal cell bicarbonate efflux: https://naspghan.org/files/documents/pdfs/training/curriculum-resources/physiology-series/GI_secretions_NASPGHAN.pdf. Values from the original chart."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The gastric venous value is higher, not lower, than the arterial value. Acid secretion adds bicarbonate to blood.",
+          "page": 379,
+          "note": "NASPGHAN gastric secretion physiology, including parietal cell bicarbonate efflux: https://naspghan.org/files/documents/pdfs/training/curriculum-resources/physiology-series/GI_secretions_NASPGHAN.pdf. Values from the original chart."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The separate curves differ by 5 mmol/L. Bicarbonate is exported as acid enters the gastric lumen.",
+          "page": 379,
+          "note": "NASPGHAN gastric secretion physiology, including parietal cell bicarbonate efflux: https://naspghan.org/files/documents/pdfs/training/curriculum-resources/physiology-series/GI_secretions_NASPGHAN.pdf. Values from the original chart."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The numerical difference is correct. The proton pump faces the lumen; adding hydrogen ions to blood would not produce this local bicarbonate rise.",
+          "page": 379,
+          "note": "NASPGHAN gastric secretion physiology, including parietal cell bicarbonate efflux: https://naspghan.org/files/documents/pdfs/training/curriculum-resources/physiology-series/GI_secretions_NASPGHAN.pdf. Values from the original chart."
+        }
+      ]
+    },
+    {
+      "id": "q1510",
+      "questionHash": "dceed5ca6ad59877b37c35d742fc235161ed98db3caee2bf03237153c870ed2f",
+      "parts": {
+        "point": "Benign intraductal papillomas contain branching fibrovascular cores lined by epithelial and myoepithelial cells within a duct. A solitary central papilloma can cause spontaneous unilateral bloody nipple discharge.",
+        "right": "The image shows folds with vascular connective-tissue cores rather than solid sheets filling a duct. The preserved myoepithelial layer, central location and single-duct discharge support a benign papilloma.",
+        "wrong": {
+          "A": "Fibroadenoma is usually a circumscribed biphasic stromal mass compressing ducts, not a papillary lesion inside a major duct.",
+          "B": "Dilated ducts with inflammatory change or inspissated contents can cause discharge. They do not produce the orderly vascular cores lined by two cell types shown here.",
+          "D": "Invasive carcinoma destroys normal tissue boundaries and lacks an intact myoepithelial layer around invasive nests. This lesion remains intraductal.",
+          "E": "The diagnosis would fit her presentation, but the image contains projecting fronds with pink connective-tissue centers rather than solid plugs."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Benign intraductal papillomas contain branching fibrovascular cores lined by epithelial and myoepithelial cells within a duct. A solitary central papilloma can cause spontaneous unilateral bloody nipple discharge.",
+          "page": 667,
+          "note": "Original CC0 histology and source provenance. Human benign intraductal papilloma: https://pmc.ncbi.nlm.nih.gov/articles/PMC7643465/. Papillary neoplasm criteria: https://www.nature.com/articles/s41379-020-00706-5."
+        },
+        {
+          "part": "right",
+          "statement": "The image shows folds with vascular connective-tissue cores rather than solid sheets filling a duct. The preserved myoepithelial layer, central location and single-duct discharge support a benign papilloma.",
+          "page": 667,
+          "note": "Original CC0 histology and source provenance. Human benign intraductal papilloma: https://pmc.ncbi.nlm.nih.gov/articles/PMC7643465/. Papillary neoplasm criteria: https://www.nature.com/articles/s41379-020-00706-5."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Fibroadenoma is usually a circumscribed biphasic stromal mass compressing ducts, not a papillary lesion inside a major duct.",
+          "page": 667
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Dilated ducts with inflammatory change or inspissated contents can cause discharge. They do not produce the orderly vascular cores lined by two cell types shown here.",
+          "page": 667
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Invasive carcinoma destroys normal tissue boundaries and lacks an intact myoepithelial layer around invasive nests. This lesion remains intraductal.",
+          "page": 668
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The diagnosis would fit her presentation, but the image contains projecting fronds with pink connective-tissue centers rather than solid plugs.",
+          "page": 667,
+          "note": "Original CC0 histology and source provenance. Human benign intraductal papilloma: https://pmc.ncbi.nlm.nih.gov/articles/PMC7643465/. Papillary neoplasm criteria: https://www.nature.com/articles/s41379-020-00706-5."
+        }
+      ]
+    },
+    {
+      "id": "q1511",
+      "questionHash": "ca452ff410bb231a6bbe80109fe0bb648ff15a2cc7724bba5a9ae0e9c28cdc48",
+      "parts": {
+        "point": "Without ovulation, a normal corpus luteum does not form and cyclic progesterone exposure is absent. Estrogen-stimulated endometrium can remain proliferative and shed irregularly.",
+        "right": "The monitored follicle never ruptures, so the normal luteal progesterone phase does not follow estrogen-driven growth. This explains intermittent heavy bleeding without evidence of pregnancy or a coagulation disorder.",
+        "wrong": {
+          "B": "Pregnancy testing is negative and no gestation is present. hCG would support a corpus luteum early in pregnancy.",
+          "C": "Imaging shows that no corpus luteum formed. Premature regression would first require ovulation.",
+          "D": "Rupture did not occur. High luteal progesterone would favor secretory rather than persistently proliferative changes.",
+          "E": "Estradiol remains detectable and follicles grow. Lack of all estrogen would not produce the same unopposed proliferative response."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Without ovulation, a normal corpus luteum does not form and cyclic progesterone exposure is absent. Estrogen-stimulated endometrium can remain proliferative and shed irregularly.",
+          "page": 651,
+          "note": "Anovulatory bleeding and effect of unopposed estrogen: https://www.ncbi.nlm.nih.gov/sites/books/NBK549773/. First Aid 2026 pp. 650 and 666."
+        },
+        {
+          "part": "right",
+          "statement": "The monitored follicle never ruptures, so the normal luteal progesterone phase does not follow estrogen-driven growth. This explains intermittent heavy bleeding without evidence of pregnancy or a coagulation disorder.",
+          "page": 651,
+          "note": "Anovulatory bleeding and effect of unopposed estrogen: https://www.ncbi.nlm.nih.gov/sites/books/NBK549773/. First Aid 2026 pp. 650 and 666."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Pregnancy testing is negative and no gestation is present. hCG would support a corpus luteum early in pregnancy.",
+          "page": 652
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Imaging shows that no corpus luteum formed. Premature regression would first require ovulation.",
+          "page": 650
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Rupture did not occur. High luteal progesterone would favor secretory rather than persistently proliferative changes.",
+          "page": 650
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Estradiol remains detectable and follicles grow. Lack of all estrogen would not produce the same unopposed proliferative response.",
+          "page": 651,
+          "note": "Anovulatory bleeding and effect of unopposed estrogen: https://www.ncbi.nlm.nih.gov/sites/books/NBK549773/. First Aid 2026 pp. 650 and 666."
+        }
+      ]
+    },
+    {
+      "id": "q1512",
+      "questionHash": "5dbccefb19f112c6f68d422ae75f544c960557236a203073dd2e41eaf7fca0af",
+      "parts": {
+        "point": "Fructokinase normally phosphorylates fructose in the liver. Its deficiency permits some ingested fructose to remain free and appear in urine, generally without the fructose-1-phosphate trapping of hereditary fructose intolerance.",
+        "right": "The urine contains fructose despite normal glucose. A history of normal tolerance to fructose-containing foods and no liver injury favors loss of the first phosphorylation step.",
+        "wrong": {
+          "A": "Aldolase B deficiency traps phosphate and can cause postprandial hypoglycemia and hepatic injury after fructose intake. Those features are absent.",
+          "C": "Lactase acts on lactose, yielding glucose and galactose. Its deficiency would not selectively produce urinary fructose after fruit intake.",
+          "D": "Classic galactosemia follows galactose exposure and may injure the liver. It does not explain the identified fructose.",
+          "E": "Renal glucosuria produces glucose on the glucose-specific dipstick. The excreted sugar was identified as fructose."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fructokinase normally phosphorylates fructose in the liver. Its deficiency permits some ingested fructose to remain free and appear in urine, generally without the fructose-1-phosphate trapping of hereditary fructose intolerance.",
+          "page": 78,
+          "note": "NIH Genetic Testing Registry, essential fructosuria: https://www.ncbi.nlm.nih.gov/gtr/conditions/C0268160/."
+        },
+        {
+          "part": "right",
+          "statement": "The urine contains fructose despite normal glucose. A history of normal tolerance to fructose-containing foods and no liver injury favors loss of the first phosphorylation step.",
+          "page": 78,
+          "note": "NIH Genetic Testing Registry, essential fructosuria: https://www.ncbi.nlm.nih.gov/gtr/conditions/C0268160/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aldolase B deficiency traps phosphate and can cause postprandial hypoglycemia and hepatic injury after fructose intake. Those features are absent.",
+          "page": 78
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lactase acts on lactose, yielding glucose and galactose. Its deficiency would not selectively produce urinary fructose after fruit intake.",
+          "page": 79
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Classic galactosemia follows galactose exposure and may injure the liver. It does not explain the identified fructose.",
+          "page": 78
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Renal glucosuria produces glucose on the glucose-specific dipstick. The excreted sugar was identified as fructose.",
+          "page": 602
+        }
+      ]
+    },
+    {
+      "id": "q1513",
+      "questionHash": "261a313af106b7f774d82b359e27901903ef2d4dba255031ea292d06b8473ae6",
+      "parts": {
+        "point": "Recent central ACTH deficiency can reduce basal cortisol before the adrenal cortex has had time to atrophy. Exogenous ACTH can still produce an initially adequate response.",
+        "right": "The change immediately follows pituitary surgery, with low ACTH rather than compensatory elevation. The adrenal cortex retains its steroidogenic capacity early after loss of the trophic signal.",
+        "wrong": {
+          "A": "Nothing indicates assay cross-reactivity. A true rise after direct ACTH stimulation is expected when adrenal reserve is still present.",
+          "B": "Destruction would tend to reduce stimulated reserve and, with an intact pituitary, elevate endogenous ACTH.",
+          "D": "Cosyntropin acts directly at adrenal ACTH receptors. It does not restore lost pituitary secretion.",
+          "E": "Basal output depends on endogenous stimulation. The measured rise directly demonstrates remaining synthetic capacity."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Recent central ACTH deficiency can reduce basal cortisol before the adrenal cortex has had time to atrophy. Exogenous ACTH can still produce an initially adequate response.",
+          "page": 353,
+          "note": "Endotext, acute or recent-onset central insufficiency can initially preserve cosyntropin response: https://www.ncbi.nlm.nih.gov/books/NBK279083/."
+        },
+        {
+          "part": "right",
+          "statement": "The change immediately follows pituitary surgery, with low ACTH rather than compensatory elevation. The adrenal cortex retains its steroidogenic capacity early after loss of the trophic signal.",
+          "page": 353,
+          "note": "Endotext, acute or recent-onset central insufficiency can initially preserve cosyntropin response: https://www.ncbi.nlm.nih.gov/books/NBK279083/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Nothing indicates assay cross-reactivity. A true rise after direct ACTH stimulation is expected when adrenal reserve is still present.",
+          "page": 353,
+          "note": "Endotext, acute or recent-onset central insufficiency can initially preserve cosyntropin response: https://www.ncbi.nlm.nih.gov/books/NBK279083/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Destruction would tend to reduce stimulated reserve and, with an intact pituitary, elevate endogenous ACTH.",
+          "page": 353
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Cosyntropin acts directly at adrenal ACTH receptors. It does not restore lost pituitary secretion.",
+          "page": 353
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Basal output depends on endogenous stimulation. The measured rise directly demonstrates remaining synthetic capacity.",
+          "page": 353,
+          "note": "Endotext, acute or recent-onset central insufficiency can initially preserve cosyntropin response: https://www.ncbi.nlm.nih.gov/books/NBK279083/."
+        }
+      ]
+    },
+    {
+      "id": "q1514",
+      "questionHash": "0f603a428964c31a1b3566530022faf6bcc3fea928a9effec94640f03e77b425",
+      "parts": {
+        "point": "Thionamides can cause severe agranulocytosis. Fever and pharyngitis with profound neutropenia during therapy are characteristic even when the patient’s hyperthyroidism is improving.",
+        "right": "The marked, new neutrophil depletion with preserved red cells and platelets localizes the drug effect to granulocytes. Thyroid storm or simple treatment efficacy does not explain this blood count.",
+        "wrong": {
+          "B": "Aplastic anemia typically causes pancytopenia. The red cell and platelet counts remain preserved.",
+          "C": "There is no splenomegaly, and isolated profound neutropenia is a poor fit for the proposed generalized sequestration.",
+          "D": "Platelets are normal. Platelet destruction causes thrombocytopenia rather than the measured neutrophil deficit.",
+          "E": "This would involve red cells rather than selectively depleting neutrophils. Hemoglobin is normal."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Thionamides can cause severe agranulocytosis. Fever and pharyngitis with profound neutropenia during therapy are characteristic even when the patient’s hyperthyroidism is improving.",
+          "page": 360,
+          "note": "FDA-approved methimazole labeling: https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/040350s016lbl.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The marked, new neutrophil depletion with preserved red cells and platelets localizes the drug effect to granulocytes. Thyroid storm or simple treatment efficacy does not explain this blood count.",
+          "page": 360,
+          "note": "FDA-approved methimazole labeling: https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/040350s016lbl.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Aplastic anemia typically causes pancytopenia. The red cell and platelet counts remain preserved.",
+          "page": 427
+        },
+        {
+          "part": "wrong.C",
+          "statement": "There is no splenomegaly, and isolated profound neutropenia is a poor fit for the proposed generalized sequestration.",
+          "page": null,
+          "note": "Hypersplenism, splenomegaly and cytopenias: https://www.merckmanuals.com/professional/hematology-and-oncology/spleen-disorders/hypersplenism."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Platelets are normal. Platelet destruction causes thrombocytopenia rather than the measured neutrophil deficit.",
+          "page": 432
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This would involve red cells rather than selectively depleting neutrophils. Hemoglobin is normal.",
+          "page": 360,
+          "note": "FDA-approved methimazole labeling: https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/040350s016lbl.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1515",
+      "questionHash": "4f3b56ab5b33b28f3dcaac1570d7aba1152dac96f67b8524ccfe7ee9bc4d01b6",
+      "parts": {
+        "point": "Gestational choriocarcinoma contains malignant cytotrophoblast and syncytiotrophoblast without chorionic villi. Invasive mole retains villous structures among invasive trophoblast.",
+        "right": "The rising hCG and early lung lesions support malignant trophoblastic disease. The absence of villi in an adequately sampled biphasic trophoblastic mass distinguishes choriocarcinoma from invasive mole.",
+        "wrong": {
+          "B": "Invasive hydropic villi favor an invasive mole rather than choriocarcinoma.",
+          "C": "Both lesions can contain syncytiotrophoblast and elevate hCG. This feature alone does not separate them.",
+          "D": "Local invasion can occur in both diseases. The difference lies in villous architecture.",
+          "E": "Hemorrhage supports invasive gestational trophoblastic disease but is less specific than the absence of villi."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Gestational choriocarcinoma contains malignant cytotrophoblast and syncytiotrophoblast without chorionic villi. Invasive mole retains villous structures among invasive trophoblast.",
+          "page": 660,
+          "note": "First Aid 2026 p. 659 describes molar villi and invasive mole. NCI gestational trophoblastic disease PDQ: https://www.cancer.gov/types/gestational-trophoblastic/hp/gtd-treatment-pdq."
+        },
+        {
+          "part": "right",
+          "statement": "The rising hCG and early lung lesions support malignant trophoblastic disease. The absence of villi in an adequately sampled biphasic trophoblastic mass distinguishes choriocarcinoma from invasive mole.",
+          "page": 660,
+          "note": "First Aid 2026 p. 659 describes molar villi and invasive mole. NCI gestational trophoblastic disease PDQ: https://www.cancer.gov/types/gestational-trophoblastic/hp/gtd-treatment-pdq."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Invasive hydropic villi favor an invasive mole rather than choriocarcinoma.",
+          "page": 659
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both lesions can contain syncytiotrophoblast and elevate hCG. This feature alone does not separate them.",
+          "page": 660,
+          "note": "First Aid 2026 p. 659 describes molar villi and invasive mole. NCI gestational trophoblastic disease PDQ: https://www.cancer.gov/types/gestational-trophoblastic/hp/gtd-treatment-pdq."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Local invasion can occur in both diseases. The difference lies in villous architecture.",
+          "page": 660,
+          "note": "First Aid 2026 p. 659 describes molar villi and invasive mole. NCI gestational trophoblastic disease PDQ: https://www.cancer.gov/types/gestational-trophoblastic/hp/gtd-treatment-pdq."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Hemorrhage supports invasive gestational trophoblastic disease but is less specific than the absence of villi.",
+          "page": 660,
+          "note": "First Aid 2026 p. 659 describes molar villi and invasive mole. NCI gestational trophoblastic disease PDQ: https://www.cancer.gov/types/gestational-trophoblastic/hp/gtd-treatment-pdq."
+        }
+      ]
+    },
+    {
+      "id": "q1516",
+      "questionHash": "74fea6e5b9ad87861c3d7a742474bfc9e1bcfd2a36198134df67d1e6b3b5a98f",
+      "parts": {
+        "point": "Ethanol contributes about 7 kcal per gram and must be added separately when the listed macronutrient totals exclude it.",
+        "right": "The carbohydrate, protein, and fat supply 320 + 100 + 180 = 600 kcal. Ethanol adds 28 × 7 = 196 kcal, for a total of 796 kcal.",
+        "wrong": {
+          "A": "This includes carbohydrate, protein, and fat but omits the ethanol supplied by the beverages.",
+          "B": "This adds the ethanol mass directly as kilocalories without multiplying by its energy per gram.",
+          "C": "This treats ethanol as supplying 4 kcal/g, the value used here for carbohydrate and protein.",
+          "E": "This assigns ethanol the 9 kcal/g value for fat, overestimating its contribution."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ethanol contributes about 7 kcal per gram and must be added separately when the listed macronutrient totals exclude it.",
+          "page": null,
+          "note": "Energy content of ethanol: https://medlineplus.gov/ency/imagepages/17023.htm. The other metabolizable energy values are given in the question."
+        },
+        {
+          "part": "right",
+          "statement": "The carbohydrate, protein, and fat supply 320 + 100 + 180 = 600 kcal. Ethanol adds 28 × 7 = 196 kcal, for a total of 796 kcal.",
+          "page": null,
+          "note": "Energy content of ethanol: https://medlineplus.gov/ency/imagepages/17023.htm. The other metabolizable energy values are given in the question."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This includes carbohydrate, protein, and fat but omits the ethanol supplied by the beverages.",
+          "page": null,
+          "note": "Energy content of ethanol: https://medlineplus.gov/ency/imagepages/17023.htm. The other metabolizable energy values are given in the question."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This adds the ethanol mass directly as kilocalories without multiplying by its energy per gram.",
+          "page": null,
+          "note": "Energy content of ethanol: https://medlineplus.gov/ency/imagepages/17023.htm. The other metabolizable energy values are given in the question."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This treats ethanol as supplying 4 kcal/g, the value used here for carbohydrate and protein.",
+          "page": null,
+          "note": "Energy content of ethanol: https://medlineplus.gov/ency/imagepages/17023.htm. The other metabolizable energy values are given in the question."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This assigns ethanol the 9 kcal/g value for fat, overestimating its contribution.",
+          "page": null,
+          "note": "Energy content of ethanol: https://medlineplus.gov/ency/imagepages/17023.htm. The other metabolizable energy values are given in the question."
+        }
+      ]
+    },
+    {
+      "id": "q1517",
+      "questionHash": "7edc5822551a23f79aabc5ff39b615f2a3f640a0e0ba37edc1193ea91a119bd0",
+      "parts": {
+        "point": "Scarlet fever is a rash syndrome associated with group A streptococcal infection, commonly pharyngitis. Its fine rough eruption may concentrate in flexural creases and accompany a strawberry tongue.",
+        "right": "The sequence of acute exudative pharyngitis followed by a blanching rough rash with flexural accentuation fits scarlet fever. Lack of prolonged fever and conjunctival or extremity changes weighs against Kawasaki disease.",
+        "wrong": {
+          "A": "This typically begins with prominent cheek erythema and may develop a lacy extremity rash. Exudative pharyngitis and a rough flexural eruption are less characteristic.",
+          "B": "Vesicles or ulcers in the mouth and acral lesions are typical. This child instead has a fine truncal eruption and inflamed tonsils.",
+          "C": "Strawberry tongue can occur, but the brief fever, streptococcal pharyngitis pattern, and absence of conjunctivitis or extremity changes favor scarlet fever.",
+          "D": "Cough, coryza and conjunctivitis typically precede a rash that starts on the face. The distribution and pharyngeal findings differ."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Scarlet fever is a rash syndrome associated with group A streptococcal infection, commonly pharyngitis. Its fine rough eruption may concentrate in flexural creases and accompany a strawberry tongue.",
+          "page": 134,
+          "note": "CDC clinical guidance, scarlet fever: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/scarlet-fever.html."
+        },
+        {
+          "part": "right",
+          "statement": "The sequence of acute exudative pharyngitis followed by a blanching rough rash with flexural accentuation fits scarlet fever. Lack of prolonged fever and conjunctival or extremity changes weighs against Kawasaki disease.",
+          "page": 134,
+          "note": "CDC clinical guidance, scarlet fever: https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/scarlet-fever.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This typically begins with prominent cheek erythema and may develop a lacy extremity rash. Exudative pharyngitis and a rough flexural eruption are less characteristic.",
+          "page": 177
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Vesicles or ulcers in the mouth and acral lesions are typical. This child instead has a fine truncal eruption and inflamed tonsils.",
+          "page": 165
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Strawberry tongue can occur, but the brief fever, streptococcal pharyngitis pattern, and absence of conjunctivitis or extremity changes favor scarlet fever.",
+          "page": 478
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Cough, coryza and conjunctivitis typically precede a rash that starts on the face. The distribution and pharyngeal findings differ.",
+          "page": 177
+        }
+      ]
+    },
+    {
+      "id": "q1518",
+      "questionHash": "b570da5c8eeaf96c4dfce08211f8a36804de7f123abffbc3d5759147bce01f0f",
+      "parts": {
+        "point": "After allogeneic stem cell transplantation, circulating leukocytes can carry the donor genome. Cultured skin fibroblasts are a useful source of recipient constitutional DNA when donor-derived blood cells would confound testing.",
+        "right": "The posttransplant blood results agree with documented donor hematopoiesis. A recipient-derived nonhematopoietic culture can distinguish her inherited status from her brother’s genotype.",
+        "wrong": {
+          "A": "A second blood draw would again primarily sample donor-derived hematopoietic cells.",
+          "B": "The genome of origin is uncertain. A culture of recipient nonhematopoietic cells answers the specific question more directly.",
+          "D": "In complete donor hematopoiesis these cells also arise from the transplanted progenitors.",
+          "E": "Saliva can contain substantial donor-derived leukocyte DNA after transplantation, making a mixed genetic result harder to interpret."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "After allogeneic stem cell transplantation, circulating leukocytes can carry the donor genome. Cultured skin fibroblasts are a useful source of recipient constitutional DNA when donor-derived blood cells would confound testing.",
+          "page": null,
+          "note": "Study of cultured fibroblasts for constitutional testing in patients with hematologic disorders: https://pubmed.ncbi.nlm.nih.gov/35419889/. Alberta Precision Laboratories specimen guidance: https://www.albertahealthservices.ca/assets/wf/lab/if-lab-hc-gg-considerations-for-skin-biopsies-information-for-ordering-physicians.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The posttransplant blood results agree with documented donor hematopoiesis. A recipient-derived nonhematopoietic culture can distinguish her inherited status from her brother’s genotype.",
+          "page": null,
+          "note": "Study of cultured fibroblasts for constitutional testing in patients with hematologic disorders: https://pubmed.ncbi.nlm.nih.gov/35419889/. Alberta Precision Laboratories specimen guidance: https://www.albertahealthservices.ca/assets/wf/lab/if-lab-hc-gg-considerations-for-skin-biopsies-information-for-ordering-physicians.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A second blood draw would again primarily sample donor-derived hematopoietic cells.",
+          "page": null,
+          "note": "Study of cultured fibroblasts for constitutional testing in patients with hematologic disorders: https://pubmed.ncbi.nlm.nih.gov/35419889/. Alberta Precision Laboratories specimen guidance: https://www.albertahealthservices.ca/assets/wf/lab/if-lab-hc-gg-considerations-for-skin-biopsies-information-for-ordering-physicians.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The genome of origin is uncertain. A culture of recipient nonhematopoietic cells answers the specific question more directly.",
+          "page": null,
+          "note": "Study of cultured fibroblasts for constitutional testing in patients with hematologic disorders: https://pubmed.ncbi.nlm.nih.gov/35419889/. Alberta Precision Laboratories specimen guidance: https://www.albertahealthservices.ca/assets/wf/lab/if-lab-hc-gg-considerations-for-skin-biopsies-information-for-ordering-physicians.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "In complete donor hematopoiesis these cells also arise from the transplanted progenitors.",
+          "page": null,
+          "note": "Study of cultured fibroblasts for constitutional testing in patients with hematologic disorders: https://pubmed.ncbi.nlm.nih.gov/35419889/. Alberta Precision Laboratories specimen guidance: https://www.albertahealthservices.ca/assets/wf/lab/if-lab-hc-gg-considerations-for-skin-biopsies-information-for-ordering-physicians.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Saliva can contain substantial donor-derived leukocyte DNA after transplantation, making a mixed genetic result harder to interpret.",
+          "page": null,
+          "note": "Study of cultured fibroblasts for constitutional testing in patients with hematologic disorders: https://pubmed.ncbi.nlm.nih.gov/35419889/. Alberta Precision Laboratories specimen guidance: https://www.albertahealthservices.ca/assets/wf/lab/if-lab-hc-gg-considerations-for-skin-biopsies-information-for-ordering-physicians.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1519",
+      "questionHash": "a28fb04409f969794847047ece89ac6841fc266d89f217f7a59de4555c8fb559",
+      "parts": {
+        "point": "P-glycoprotein at the blood-facing surface of brain capillary endothelium uses ATP to return substrates to the circulation. This export can limit delivery of a drug to the brain even when it readily enters the endothelial cell.",
+        "right": "Blocking export back to capillary blood allows a greater fraction of drug entering the endothelial cells to reach brain tissue. The paired arterial samples and flow measurements account for changes in drug delivery to the capillaries.",
+        "wrong": {
+          "A": "This is uptake into the cell. Inhibiting this step would reduce delivery from blood to the endothelial compartment.",
+          "C": "This would be uptake into the cell. The investigated transporter carries its substrate out of the endothelial cell.",
+          "D": "This outward step would supply drug to the brain. Inhibiting it would impede the passage measured on the second scan."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "P-glycoprotein at the blood-facing surface of brain capillary endothelium uses ATP to return substrates to the circulation. This export can limit delivery of a drug to the brain even when it readily enters the endothelial cell.",
+          "page": 223,
+          "note": "First Aid 2026 p. 223 establishes ATP-dependent P-glycoprotein efflux. Wagner et al., paired human PET study, documents its luminal brain endothelial location and greater brain tracer exposure on inhibition. https://pmc.ncbi.nlm.nih.gov/articles/PMC3690436/ Direction and control comparisons use the case data."
+        },
+        {
+          "part": "right",
+          "statement": "Blocking export back to capillary blood allows a greater fraction of drug entering the endothelial cells to reach brain tissue. The paired arterial samples and flow measurements account for changes in drug delivery to the capillaries.",
+          "page": 223,
+          "note": "First Aid 2026 p. 223 establishes ATP-dependent P-glycoprotein efflux. Wagner et al., paired human PET study, documents its luminal brain endothelial location and greater brain tracer exposure on inhibition. https://pmc.ncbi.nlm.nih.gov/articles/PMC3690436/ Direction and control comparisons use the case data."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This is uptake into the cell. Inhibiting this step would reduce delivery from blood to the endothelial compartment.",
+          "page": 223,
+          "note": "First Aid 2026 p. 223 establishes ATP-dependent P-glycoprotein efflux. Wagner et al., paired human PET study, documents its luminal brain endothelial location and greater brain tracer exposure on inhibition. https://pmc.ncbi.nlm.nih.gov/articles/PMC3690436/ Direction and control comparisons use the case data."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This would be uptake into the cell. The investigated transporter carries its substrate out of the endothelial cell.",
+          "page": 223,
+          "note": "First Aid 2026 p. 223 establishes ATP-dependent P-glycoprotein efflux. Wagner et al., paired human PET study, documents its luminal brain endothelial location and greater brain tracer exposure on inhibition. https://pmc.ncbi.nlm.nih.gov/articles/PMC3690436/ Direction and control comparisons use the case data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This outward step would supply drug to the brain. Inhibiting it would impede the passage measured on the second scan.",
+          "page": 223,
+          "note": "First Aid 2026 p. 223 establishes ATP-dependent P-glycoprotein efflux. Wagner et al., paired human PET study, documents its luminal brain endothelial location and greater brain tracer exposure on inhibition. https://pmc.ncbi.nlm.nih.gov/articles/PMC3690436/ Direction and control comparisons use the case data."
+        }
+      ]
+    },
+    {
+      "id": "q1520",
+      "questionHash": "a937cf50cb3c12925d26dacfcf8f00947d29b98689bba2be69d88394e13c9a07",
+      "parts": {
+        "point": "When strata have unequal selection probabilities, a population prevalence estimate weights each stratum’s estimated prevalence by its share of the source population.",
+        "right": "District 1 represents 1/5 of residents and has 40% prevalence in the sample. District 2 represents 4/5 and has 10%. The weighted estimate is 0.2 × 40% + 0.8 × 10% = 16%.",
+        "wrong": {
+          "A": "This uses only the larger district and omits the higher sample prevalence in the smaller district.",
+          "C": "This averages 40% and 10% with equal weights. The districts contributed equal samples but contain unequal populations.",
+          "D": "This reverses the district weights and gives the smaller district four times the influence of the larger one.",
+          "E": "This uses only the smaller district and ignores the majority of county residents."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When strata have unequal selection probabilities, a population prevalence estimate weights each stratum’s estimated prevalence by its share of the source population.",
+          "page": null,
+          "note": "CDC NCHS NHANES sample design and differential sampling: https://wwwn.cdc.gov/nchs/nhanes/tutorials/sampledesign.aspx. The district counts are original."
+        },
+        {
+          "part": "right",
+          "statement": "District 1 represents 1/5 of residents and has 40% prevalence in the sample. District 2 represents 4/5 and has 10%. The weighted estimate is 0.2 × 40% + 0.8 × 10% = 16%.",
+          "page": null,
+          "note": "CDC NCHS NHANES sample design and differential sampling: https://wwwn.cdc.gov/nchs/nhanes/tutorials/sampledesign.aspx. The district counts are original."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This uses only the larger district and omits the higher sample prevalence in the smaller district.",
+          "page": null,
+          "note": "CDC NCHS NHANES sample design and differential sampling: https://wwwn.cdc.gov/nchs/nhanes/tutorials/sampledesign.aspx. The district counts are original."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This averages 40% and 10% with equal weights. The districts contributed equal samples but contain unequal populations.",
+          "page": null,
+          "note": "CDC NCHS NHANES sample design and differential sampling: https://wwwn.cdc.gov/nchs/nhanes/tutorials/sampledesign.aspx. The district counts are original."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This reverses the district weights and gives the smaller district four times the influence of the larger one.",
+          "page": null,
+          "note": "CDC NCHS NHANES sample design and differential sampling: https://wwwn.cdc.gov/nchs/nhanes/tutorials/sampledesign.aspx. The district counts are original."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This uses only the smaller district and ignores the majority of county residents.",
+          "page": null,
+          "note": "CDC NCHS NHANES sample design and differential sampling: https://wwwn.cdc.gov/nchs/nhanes/tutorials/sampledesign.aspx. The district counts are original."
+        }
+      ]
+    },
+    {
+      "id": "q1521",
+      "questionHash": "2f8d115d30c3b9526507761a4d6de2c38a29841884b31cac1607717d2377c947",
+      "parts": {
+        "point": "A competing event prevents the event of interest from occurring later. Death with a functioning graft prevents subsequent graft failure in that patient and contributes to estimation of the real-world cumulative incidence.",
+        "right": "The investigators want an absolute event probability in the observed world. Treating deaths merely as independent censoring would instead estimate a different quantity and can overstate the chance of failure.",
+        "wrong": {
+          "B": "The prespecified definition is return to dialysis or retransplantation. Death with a functioning graft does not meet it.",
+          "C": "The deaths and preceding graft status are known. This is not missing follow-up.",
+          "D": "A patient may die of another cause while a transplant functions normally. No baseline classification error is implied.",
+          "E": "Administrative closure ends observation while the outcome might still occur. Death permanently precludes it."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A competing event prevents the event of interest from occurring later. Death with a functioning graft prevents subsequent graft failure in that patient and contributes to estimation of the real-world cumulative incidence.",
+          "page": null,
+          "note": "Transplant study estimating the competing events of kidney graft failure and death: https://pubmed.ncbi.nlm.nih.gov/39111667/. The patient-world absolute risk is the prespecified estimand."
+        },
+        {
+          "part": "right",
+          "statement": "The investigators want an absolute event probability in the observed world. Treating deaths merely as independent censoring would instead estimate a different quantity and can overstate the chance of failure.",
+          "page": null,
+          "note": "Transplant study estimating the competing events of kidney graft failure and death: https://pubmed.ncbi.nlm.nih.gov/39111667/. The patient-world absolute risk is the prespecified estimand."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The prespecified definition is return to dialysis or retransplantation. Death with a functioning graft does not meet it.",
+          "page": null,
+          "note": "Transplant study estimating the competing events of kidney graft failure and death: https://pubmed.ncbi.nlm.nih.gov/39111667/. The patient-world absolute risk is the prespecified estimand."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The deaths and preceding graft status are known. This is not missing follow-up.",
+          "page": null,
+          "note": "Transplant study estimating the competing events of kidney graft failure and death: https://pubmed.ncbi.nlm.nih.gov/39111667/. The patient-world absolute risk is the prespecified estimand."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A patient may die of another cause while a transplant functions normally. No baseline classification error is implied.",
+          "page": null,
+          "note": "Transplant study estimating the competing events of kidney graft failure and death: https://pubmed.ncbi.nlm.nih.gov/39111667/. The patient-world absolute risk is the prespecified estimand."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Administrative closure ends observation while the outcome might still occur. Death permanently precludes it.",
+          "page": null,
+          "note": "Transplant study estimating the competing events of kidney graft failure and death: https://pubmed.ncbi.nlm.nih.gov/39111667/. The patient-world absolute risk is the prespecified estimand."
+        }
+      ]
+    },
+    {
+      "id": "q1522",
+      "questionHash": "630b7efc0c19915279e1a03789a63e8de650858fcb3796feac76739e9f42909c",
+      "parts": {
+        "point": "Symptom improvement during placebo treatment does not invalidate the symptom experience. Natural variation, the treatment context, and other influences can affect the course, and an individual experience does not isolate one cause.",
+        "right": "The patient asks whether the result calls the reality of the pain into question. Acknowledging the pain and improvement before explaining the uncertainty responds directly.",
+        "wrong": {
+          "A": "A single response cannot establish the cause of the original pain. This interpretation discredits the patient’s experience.",
+          "B": "A person can experience improvement without expecting a placebo to work. The individual trial experience cannot establish how expectations, conditioning, or other influences contributed.",
+          "C": "The patient’s own account is relevant even though specific causation remains uncertain."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Symptom improvement during placebo treatment does not invalidate the symptom experience. Natural variation, the treatment context, and other influences can affect the course, and an individual experience does not isolate one cause.",
+          "page": null,
+          "note": "Placebo effects and the distinction between improvement and specific treatment action: https://pmc.ncbi.nlm.nih.gov/articles/PMC2814126/. Clinical communication is tailored to this patient’s report."
+        },
+        {
+          "part": "right",
+          "statement": "The patient asks whether the result calls the reality of the pain into question. Acknowledging the pain and improvement before explaining the uncertainty responds directly.",
+          "page": null,
+          "note": "Placebo effects and the distinction between improvement and specific treatment action: https://pmc.ncbi.nlm.nih.gov/articles/PMC2814126/. Clinical communication is tailored to this patient’s report."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A single response cannot establish the cause of the original pain. This interpretation discredits the patient’s experience.",
+          "page": null,
+          "note": "Placebo effects and the distinction between improvement and specific treatment action: https://pmc.ncbi.nlm.nih.gov/articles/PMC2814126/. Clinical communication is tailored to this patient’s report."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A person can experience improvement without expecting a placebo to work. The individual trial experience cannot establish how expectations, conditioning, or other influences contributed.",
+          "page": null,
+          "note": "Experimental evidence of conditioned placebo analgesia with disclosed placebo: https://pmc.ncbi.nlm.nih.gov/articles/PMC4424173/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The patient’s own account is relevant even though specific causation remains uncertain.",
+          "page": null,
+          "note": "Placebo effects and the distinction between improvement and specific treatment action: https://pmc.ncbi.nlm.nih.gov/articles/PMC2814126/. Clinical communication is tailored to this patient’s report."
+        }
+      ]
+    },
+    {
+      "id": "q1523",
+      "questionHash": "bfa92e7365e66032e6d3fcfd8fcdddcc05d1384d8d024076f12cbfe71309977c",
+      "parts": {
+        "point": "Telehealth privacy depends partly on the patient’s environment. A clinician can pause sensitive discussion and agree with the patient on a private place, a later time, or another safe channel.",
+        "right": "The patient explicitly asks to pause the sensitive discussion while the roommate is present. A silent text is not automatically private because notifications are shared.",
+        "wrong": {
+          "A": "Guessing can impair care, and continuing the topic ignores the patient’s expressed discomfort.",
+          "B": "The patient has identified shared notifications. This could expose the same sensitive concern.",
+          "D": "The relevant preference is the patient’s, not the roommate’s willingness to listen."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Telehealth privacy depends partly on the patient’s environment. A clinician can pause sensitive discussion and agree with the patient on a private place, a later time, or another safe channel.",
+          "page": null,
+          "note": "HHS privacy guidance for patients attending telehealth visits: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/telehealth-privacy-security/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "The patient explicitly asks to pause the sensitive discussion while the roommate is present. A silent text is not automatically private because notifications are shared.",
+          "page": null,
+          "note": "HHS privacy guidance for patients attending telehealth visits: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/telehealth-privacy-security/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Guessing can impair care, and continuing the topic ignores the patient’s expressed discomfort.",
+          "page": null,
+          "note": "HHS privacy guidance for patients attending telehealth visits: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/telehealth-privacy-security/index.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The patient has identified shared notifications. This could expose the same sensitive concern.",
+          "page": null,
+          "note": "HHS privacy guidance for patients attending telehealth visits: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/telehealth-privacy-security/index.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The relevant preference is the patient’s, not the roommate’s willingness to listen.",
+          "page": null,
+          "note": "HHS privacy guidance for patients attending telehealth visits: https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/telehealth-privacy-security/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q1524",
+      "questionHash": "88be0e983654d3c658719826de822675c25e172851fa9b34070543e9e8a45423",
+      "parts": {
+        "point": "Openly communicating a specific uncertainty and how it will be resolved supports informed care. Verifying an unfamiliar interaction can protect the patient while preserving confidence in the plan.",
+        "right": "The patient asks about the decision process. Naming the interaction being checked and when the physician will discuss the result is more informative than vague reassurance.",
+        "wrong": {
+          "A": "The interaction remains unverified. Reassurance based on a rule does not explain the clinical decision.",
+          "C": "Waiting for symptoms would bypass the specific concern that can be checked before the medicine is started.",
+          "D": "Pharmacist input can help, but deferring the question entirely does not address the patient’s request for a decision plan."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Openly communicating a specific uncertainty and how it will be resolved supports informed care. Verifying an unfamiliar interaction can protect the patient while preserving confidence in the plan.",
+          "page": 268,
+          "note": "AMA Code of Medical Ethics, open and honest communication: https://code-medical-ethics.ama-assn.org/ethics-opinions/withholding-information-patients. No specific medication action is requested in the vignette."
+        },
+        {
+          "part": "right",
+          "statement": "The patient asks about the decision process. Naming the interaction being checked and when the physician will discuss the result is more informative than vague reassurance.",
+          "page": 268,
+          "note": "AMA Code of Medical Ethics, open and honest communication: https://code-medical-ethics.ama-assn.org/ethics-opinions/withholding-information-patients. No specific medication action is requested in the vignette."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The interaction remains unverified. Reassurance based on a rule does not explain the clinical decision.",
+          "page": 268,
+          "note": "AMA Code of Medical Ethics, open and honest communication: https://code-medical-ethics.ama-assn.org/ethics-opinions/withholding-information-patients. No specific medication action is requested in the vignette."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Waiting for symptoms would bypass the specific concern that can be checked before the medicine is started.",
+          "page": 268,
+          "note": "AMA Code of Medical Ethics, open and honest communication: https://code-medical-ethics.ama-assn.org/ethics-opinions/withholding-information-patients. No specific medication action is requested in the vignette."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pharmacist input can help, but deferring the question entirely does not address the patient’s request for a decision plan.",
+          "page": 268,
+          "note": "AMA Code of Medical Ethics, open and honest communication: https://code-medical-ethics.ama-assn.org/ethics-opinions/withholding-information-patients. No specific medication action is requested in the vignette."
+        }
+      ]
+    }
+  ]
 }

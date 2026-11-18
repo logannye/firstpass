@@ -905,6 +905,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1510-duct-section.jpg",
+      "sha256": "186417227d2abbb6a27e34070aaff53c7be12c17a8c57747b4079c50a6f7eb6d",
+      "bytes": 253780,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of intraductal papilloma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_intraductal_papilloma.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
