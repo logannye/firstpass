@@ -20190,5 +20190,325 @@
   "diagnosis": "Assessing caregiver capability before a home care plan",
   "concept": "Address a specific demonstrated limitation before relying on a willing family member for ongoing technical care at home",
   "asks": "choose the appropriate response"
+ },
+ {
+  "id": "q2525",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonmilk water intake in a breastfed infant",
+  "concept": "Use tracer-derived milk water transfer and a complete water budget to estimate water ingested from sources other than human milk",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2526",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meat factor and nonheme iron absorption",
+  "concept": "Separate an effect of muscle food on a labeled nonheme iron pool from the additional heme iron provided by that food",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2527",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet-specific alloimmune transfusion refractoriness",
+  "concept": "Localize early destruction of selected transfused platelets to a donor platelet antigen after HLA matching",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2528",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Small lymphocytic lymphoma with low circulating clonal B-cell count",
+  "concept": "Integrate tissue involvement, peripheral clonal B-cell count and preserved marrow lineages to classify a CLL-like B-cell proliferation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2529",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cryofibrinogen-associated vascular occlusion",
+  "concept": "Use a paired serum and plasma cooling comparison to infer precipitation of a component removed during normal clot formation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2530",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Congenital lymphocytic choriomeningitis virus infection",
+  "concept": "Recognize congenital neuroretinal injury following maternal house-mouse exposure after common congenital infections have been evaluated",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2531",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Auditory extinction with bilateral simultaneous stimulation",
+  "concept": "Distinguish attention-dependent loss of a contralesional auditory event from peripheral or cortical loss of single-stimulus detection",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2532",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tremor entrainment during contralateral paced movement",
+  "concept": "Interpret changes of measured tremor frequency at two externally cued tapping rates rather than inferring a diagnosis from variability alone",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2533",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Superior oblique myokymia",
+  "concept": "Identify brief monocular torsional oscillopsia from rapid low-amplitude intorting and depressing movements captured during an attack",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2534",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Static ocular counterroll during lateral head tilt",
+  "concept": "Use an eye-in-head torsion record during a sustained head position to distinguish a gravity-dependent response from transient angular motion sensing",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2535",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arginine carbon routing into wound proline",
+  "concept": "Distinguish release of arginine guanidino carbon from retention of its five-carbon backbone for proline during tissue repair",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2536",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urinary handling of ascorbate across oral intakes",
+  "concept": "Identify incomplete tubular recovery at high filtered ascorbate loads independently of oral absorption",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2537",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Blistering distal dactylitis",
+  "concept": "Distinguish a bacterial bulla of the volar finger pad from deeper pulp-space, periungual and herpetic infections",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2538",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dynamic scapholunate instability",
+  "concept": "Read paired unloaded and clenched-fist measurements to identify failure of a specific proximal-row intercarpal stabilizer",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2539",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Upper tracking rate behavior of a dual-chamber pacemaker",
+  "concept": "Infer device-imposed progressive atrial-to-ventricular delays when the sinus rate exceeds the maximum ventricular tracking rate",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2540",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systolic flow reversal in a pulmonary vein during mitral regurgitation",
+  "concept": "Use the direction of systolic pulmonary venous flow to interpret a seemingly small eccentric mitral jet",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2541",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anomalous pulmonary venous entry into the superior vena cava",
+  "concept": "Localize entry of oxygenated blood above the right atrium from oxygen saturation at successive sites",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2542",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Urinothorax after traumatic urinary extravasation",
+  "concept": "Identify the origin of a unilateral low-protein pleural effusion from high pleural creatinine and a demonstrable ipsilateral upper urinary tract leak",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2543",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Electrolyte-free water clearance during recovery from hyponatremia",
+  "concept": "Use urine sodium plus potassium to quantify electrolyte-free water excretion rather than equating total urine osmolality with tonicity",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2544",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital proximal pulmonary artery interruption",
+  "concept": "Infer the origin of persisting distal perfusion from an absent proximal pulmonary artery, preserved intrapulmonary branches and systemic collateral vessels",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2545",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gas transfer coefficient after lung resection",
+  "concept": "Separate total carbon monoxide uptake capacity from uptake per measured alveolar volume using serial, hemoglobin-adjusted results",
+  "asks": "relationship between total and specific lung transfer"
+ },
+ {
+  "id": "q2546",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Urinary protease activation of epithelial sodium channels in nephrosis",
+  "concept": "Localize a protease-dependent rise in amiloride-sensitive apical sodium entry in collecting-duct principal cells",
+  "asks": "renal mechanism contributing to nephrotic sodium retention"
+ },
+ {
+  "id": "q2547",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Klebsiella oxytoca-associated hemorrhagic colitis",
+  "concept": "Distinguish aminopenicillin-associated right-sided hemorrhagic colitis from pseudomembranous colitis and other acute colitides",
+  "asks": "cause of hematochezia after antibiotics"
+ },
+ {
+  "id": "q2548",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired renal filtration of macroamylase",
+  "concept": "Distinguish reduced clearance of immunoglobulin-associated catalytic enzyme from active pancreatic injury or reduced glomerular function",
+  "asks": "interpretation of persistent hyperamylasemia"
+ },
+ {
+  "id": "q2549",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Microbial reduction of intestinal bilirubin",
+  "concept": "Identify the immediate pigment product lost when gut bilirubin reduction is selectively suppressed after deconjugation",
+  "asks": "intestinal step of heme pigment metabolism"
+ },
+ {
+  "id": "q2550",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Energy-producing compartments of the human sperm flagellum",
+  "concept": "Localize impaired respiratory-chain ATP production with preserved principal-piece glycolysis and normal axonemal architecture to the mitochondrial sheath",
+  "asks": "subcellular site of impaired sperm respiration"
+ },
+ {
+  "id": "q2551",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peripheral estrone synthesis after menopause",
+  "concept": "Trace a labeled adrenal androgen to its estrogen product in postmenopausal adipose tissue and distinguish that reaction from androgen reduction or estrogen interconversion",
+  "asks": "enzyme responsible for peripheral steroid conversion"
+ },
+ {
+  "id": "q2552",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Torsion of a testicular appendage",
+  "concept": "Diagnose focal appendage torsion from lesion position and perfusion after assessing the entire testis and spermatic cord in acute scrotal pain",
+  "asks": "cause of localized upper-pole pain"
+ },
+ {
+  "id": "q2553",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postprostatectomy loss of striated urethral closure",
+  "concept": "Localize stress incontinence after apical prostate dissection to external sphincter at membranous urethra using simultaneous pressure recordings and preserved emptying",
+  "asks": "anatomic basis of outlet weakness"
+ },
+ {
+  "id": "q2554",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Central hypothyroidism with immunoreactive TSH in the laboratory range",
+  "concept": "Recognize an inadequate TSH response to confirmed low free thyroxine in established pituitary disease despite a value within the population reference interval",
+  "asks": "interpretation of thyroid axis feedback"
+ },
+ {
+  "id": "q2555",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythropoietin feedback during testosterone-associated erythrocytosis",
+  "concept": "Infer a higher hemoglobin level sustained at the prior erythropoietin concentration during testosterone replacement from serial hormone and red-cell measurements",
+  "asks": "interpret endocrine feedback"
+ },
+ {
+  "id": "q2556",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nephrogenic systemic fibrosis",
+  "concept": "Diagnose progressive sclerosing skin and fascial disease after older linear gadolinium contrast exposure in severe kidney failure",
+  "asks": "identify a sclerosing disorder"
+ },
+ {
+  "id": "q2557",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Absorption of energy from peritoneal dialysate glucose",
+  "concept": "Estimate an uncounted caloric contribution from daily glucose entering and leaving the peritoneal cavity",
+  "asks": "calculate metabolizable dietary-equivalent energy"
+ },
+ {
+  "id": "q2558",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Concordant low-virulence isolates in prosthetic joint infection",
+  "concept": "Interpret a usual skin colonizer in light of independent concordant tissue cultures and chronic implant symptoms",
+  "asks": "interpret perioperative cultures"
+ },
+ {
+  "id": "q2559",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wheat-dependent exercise-induced anaphylaxis",
+  "concept": "Infer the interaction between food and an exercise cofactor from exposures tolerated separately and systemic reactions when combined",
+  "asks": "identify the triggering relationship"
+ },
+ {
+  "id": "q2560",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Distinguishing predictor leverage from influence on slope",
+  "concept": "Use two scatterplots to distinguish an unusual predictor value from its actual impact on the fitted line",
+  "asks": "interpret regression diagnostics"
+ },
+ {
+  "id": "q2561",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Extended dominance of an intermediate-cost program",
+  "concept": "Identify a program that can be outperformed by a combination of two alternatives at equal average effectiveness",
+  "asks": "compare program efficiency"
+ },
+ {
+  "id": "q2562",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Revoking a Medicare hospice election",
+  "concept": "Explain how the patient can change a hospice election while continuing an individualized goals discussion",
+  "asks": "choose the appropriate response"
+ },
+ {
+  "id": "q2563",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Confidentiality in a shared medical appointment",
+  "concept": "Explain the limits of peer confidentiality in group care and offer private discussion of sensitive concerns",
+  "asks": "choose the appropriate response"
+ },
+ {
+  "id": "q2564",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Emergency unblinding for care of an individual research participant",
+  "concept": "Choose individual emergency unblinding through the trial system when current treatment depends on the concealed assignment",
+  "asks": "choose the appropriate action"
  }
 ]
