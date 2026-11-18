@@ -1,0 +1,259 @@
+{
+  "range": [
+    2725,
+    2764
+  ],
+  "reviewedRevision": "836e46f76c5072cf64aa5c0ab7daba1d69d17414",
+  "reviewedAt": "2026-11-18T20:18:48Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "24b3f230219638b70712de4b7d160132f9621e84528987691dc990663927c6aa",
+  "sourceChecks": {
+    "total": 247,
+    "printedFirstAidPage": 102,
+    "caseOrSupplementalSource": 145
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 66,
+    "quartiles": [
+      83,
+      90,
+      111
+    ],
+    "maximum": 143,
+    "optionMedian": 7,
+    "choices": {
+      "5": 25,
+      "6": 11,
+      "4": 4
+    },
+    "figures": 8,
+    "tables": 9,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 8
+  },
+  "blindReview": [
+    {
+      "id": "q2725",
+      "selected": "A",
+      "reason": "Random prenatal assignment, absence of postnatal carrot exposure and a similar plain-cereal response support a prenatal flavor-specific influence on first acceptance. The study measures facial responses rather than long-term intake."
+    },
+    {
+      "id": "q2726",
+      "selected": "E",
+      "reason": "Coarse basophilic stippling with marked accumulation of erythrocyte pyrimidine monophosphates and familial hemolysis supports pyrimidine 5′-nucleotidase deficiency."
+    },
+    {
+      "id": "q2727",
+      "selected": "D",
+      "reason": "Severe shock, rigors and identical typed bacterial isolates from the recipient and residual platelet component establish transfusion-associated sepsis more directly than sterile febrile, allergic or hemolytic mechanisms."
+    },
+    {
+      "id": "q2728",
+      "selected": "B",
+      "reason": "Loa loa microfilariae display diurnal periodicity in peripheral blood. After readjustment to a local daytime schedule, a midday blood film is more likely to detect them than one obtained at 11 pm."
+    },
+    {
+      "id": "q2729",
+      "selected": "C",
+      "reason": "The figure shows the immature fraction moving from 8% to 35% on day 3 as total count changes only from 6 to 7. Recently released cells are enriched before the absolute population expands on day 4."
+    },
+    {
+      "id": "q2730",
+      "selected": "E",
+      "reason": "Exogenous active plasmin lyses standardized substrate rapidly in the patient's plasma even when plasminogen conversion is blocked. This points to impaired active-plasmin inhibition, distinct from defective initial fibrin formation."
+    },
+    {
+      "id": "q2731",
+      "selected": "D",
+      "reason": "Normal blood folate and very low CSF 5-methyltetrahydrofolate in neurologically affected siblings indicate impaired entry of folate from blood through the choroid plexus."
+    },
+    {
+      "id": "q2732",
+      "selected": "D",
+      "reason": "Normal tone thresholds, timing and lyric comprehension with poor discrimination of pitch contours isolate tonal pattern processing."
+    },
+    {
+      "id": "q2733",
+      "selected": "A",
+      "reason": "The actual plot gives 100 to 90 units in the participant, or 10% prepulse inhibition, versus 100 to 50 in controls. Both unconditioned blinks have the same amplitude."
+    },
+    {
+      "id": "q2734",
+      "selected": "E",
+      "reason": "Conjugate fast-down and slow-up ocular bobbing with absent horizontal and preserved vertical oculocephalic responses identifies the pons. Extensive paramedian involvement can also disrupt corticospinal output."
+    },
+    {
+      "id": "q2735",
+      "selected": "D",
+      "reason": "Slowed responding immediately after awakening from N3, followed by improvement despite a fixed circadian time, trained task and matched total sleep, describes stage-dependent sleep inertia."
+    },
+    {
+      "id": "q2736",
+      "selected": "A",
+      "reason": "The plasma becomes more alkaline while resting intramuscular buffering is unchanged. This favors export of acid equivalents from working muscle into a better-buffered extracellular compartment at matched work and oxygen uptake."
+    },
+    {
+      "id": "q2737",
+      "selected": "C",
+      "reason": "An acute GI illness followed by diffuse hair and brittle nail changes in two people taking the same supplement lot is characteristic of excessive selenium."
+    },
+    {
+      "id": "q2738",
+      "selected": "C",
+      "reason": "An otherwise well child with uniform symmetric papules on cheeks, buttocks and extensor limbs, relative trunk sparing and recent EBV infection fits Gianotti–Crosti syndrome."
+    },
+    {
+      "id": "q2739",
+      "selected": "B",
+      "reason": "The rendered lateral views mark moment arms of 8 mm and 12 mm from the joint axis. For the same torque the new force is 8/12 of the original, a decrease of one third. At the same angular displacement tendon travel scales with the radius, increasing by one half. Both cells in row B agree under the tendon force and tendon travel headers."
+    },
+    {
+      "id": "q2740",
+      "selected": "E",
+      "reason": "Pulse pressure widens from 40 to 55 mm Hg with essentially unchanged mean pressure and no intervening obstruction. Wave propagation and reflection can amplify the peripheral pulsatile pressure."
+    },
+    {
+      "id": "q2741",
+      "selected": "B",
+      "reason": "The solid and dashed curves both meet zero venous return at a right atrial pressure of 8 mm Hg. At 2 mm Hg the respective flows are 6 and 3 L/min for an identical pressure gradient, so effective resistance doubles. The resistance and zero-flow-pressure columns of B match both readings."
+    },
+    {
+      "id": "q2742",
+      "selected": "D",
+      "reason": "At fixed oxygen uptake the Fick estimate varies inversely with the arteriovenous oxygen content difference. Replacing mixed venous 15 with superior caval 17 reduces that difference from 5 to 3 mL/dL, giving a new estimate 5/3 of the original, about 67% higher."
+    },
+    {
+      "id": "q2743",
+      "selected": "E",
+      "reason": "After atrial ablation, localized pulmonary venous narrowing causes congestion and a selectively elevated wedge pressure upstream of that lesion despite normal left atrial pressure and a normal contralateral wedge."
+    },
+    {
+      "id": "q2744",
+      "selected": "E",
+      "reason": "Head-down venous congestion can impart a pulsatile, poorly oxygenated venous component to the forehead sensor. Normal concomitant co-oximetry and finger measurement argue against actual arterial oxygen loss."
+    },
+    {
+      "id": "q2745",
+      "selected": "C",
+      "reason": "Recurrent childhood iron deficiency with waxing alveolar opacities, progressively bloody lavage and siderophages identifies recurrent alveolar hemorrhage. Bland lung pathology and negative cardiac, immune, renal and coagulation workup favor idiopathic pulmonary hemosiderosis."
+    },
+    {
+      "id": "q2746",
+      "selected": "E",
+      "reason": "Bladder extravasation accumulates creatinine-rich urine in the peritoneum. Diffusion into the circulating blood elevates measured creatinine despite stable cystatin C and reverses after the leak is drained."
+    },
+    {
+      "id": "q2747",
+      "selected": "E",
+      "reason": "Autosomal dominant dysplastic excavated optic nerves together with renal hypoplasia are characteristic of a PAX2-related disorder."
+    },
+    {
+      "id": "q2748",
+      "selected": "A",
+      "reason": "In the actual two-panel recording, P drops sphincter pressure for a liquid swallow but maintains or increases it when gas reaches the sphincter. Q relaxes for both; P fits impaired belching with preserved swallowing."
+    },
+    {
+      "id": "q2749",
+      "selected": "E",
+      "reason": "The native table gives glucose inflow of 8×1 + 5×0.5 = 10.5 mmol/min and outflow of 6×1.5 = 9 mmol/min, hence net uptake of 1.5 mmol/min."
+    },
+    {
+      "id": "q2750",
+      "selected": "B",
+      "reason": "Calcium-positive, concentrically laminated inclusions in histiocytes are Michaelis–Gutmann bodies. In malakoplakia, incompletely degraded phagocytosed bacterial material undergoes mineralization."
+    },
+    {
+      "id": "q2751",
+      "selected": "C",
+      "reason": "Patent left outflow permits visible menstrual bleeding while a right obstructed hemivagina retains blood below the right cervix. The ipsilateral absent kidney and uterine duplication support that arrangement."
+    },
+    {
+      "id": "q2752",
+      "selected": "A",
+      "reason": "The reconstruction shows a fixed sac embedded in the anterior lower uterine wall, outside the cavity and above the cervical canal, with only a narrow myometrial mantle toward the bladder. This fits a prior cesarean scar implantation."
+    },
+    {
+      "id": "q2753",
+      "selected": "D",
+      "reason": "The large desmopressin response localizes the unmasked concentrating defect centrally. Cortisol replacement restores ability to clear electrolyte-free water, revealing AVP deficiency that hypocortisolism had masked."
+    },
+    {
+      "id": "q2754",
+      "selected": "C",
+      "reason": "A higher endometrial concentration despite lower serum exposure under matched sampling supports preferential local uterine delivery of vaginal progesterone. A receptor-sensitivity change alone cannot produce the measured tissue concentration."
+    },
+    {
+      "id": "q2755",
+      "selected": "A",
+      "reason": "A solid lesion at the fetal placental surface with fetal arterial feeding flow can function as a shunt, producing cardiomegaly and polyhydramnios; a circumscribed vascular chorioangioma explains all three."
+    },
+    {
+      "id": "q2756",
+      "selected": "F",
+      "reason": "The three methylations of phosphatidylethanolamine use S-adenosylmethionine as the direct methyl donor. S-adenosylhomocysteine is the product."
+    },
+    {
+      "id": "q2757",
+      "selected": "E",
+      "reason": "The aliquot is closed to bilirubin production and removal and has the same dilution. Displacement from albumin increases the free fraction while mass and total concentration remain unchanged."
+    },
+    {
+      "id": "q2758",
+      "selected": "D",
+      "reason": "The graph levels off at 60 pmol repaired as the input rises to 80 and then 100 pmol. The persistent label on cysteine identifies direct methyl transfer to the repair protein. Each active molecule accepts one methyl group and is consumed, accounting for the finite capacity. D is the only matching pair."
+    },
+    {
+      "id": "q2759",
+      "selected": "C",
+      "reason": "Only α4β7 explains blockade of MAdCAM-1 binding with preserved α4β1–VCAM-1 adhesion; a pan-α4 blockade would impair both."
+    },
+    {
+      "id": "q2760",
+      "selected": "D",
+      "reason": "Four false and sixteen true discoveries means 4/20=20% false among discoveries. Four out of the eighty genuinely null hypotheses means a 5% observed false-positive fraction."
+    },
+    {
+      "id": "q2761",
+      "selected": "D",
+      "reason": "Design X allocates three patient selections to each clinic, so clinics define strata from which patients are randomly drawn. Design Y includes everyone at two randomly chosen clinics and no one at the others, so its single selection stage samples whole clinics as clusters. D uniquely matches the planned designs, and the legend makes the allocation readable."
+    },
+    {
+      "id": "q2762",
+      "selected": "E",
+      "reason": "Active surveillance retains the option of curative treatment if interval monitoring demonstrates progression. Waiting for symptoms or committing to lifelong symptom relief misstates its aim."
+    },
+    {
+      "id": "q2763",
+      "selected": "D",
+      "reason": "The documented concern is the elapsed interval between basal doses during time shifts and changes in meal timing. An individualized plan for both directions, monitoring and delays addresses this directly."
+    },
+    {
+      "id": "q2764",
+      "selected": "D",
+      "reason": "The daughter asks how the team will detect a change. Continued assessment of fever, skin, and symptoms with testing for new findings provides that answer and avoids unnecessary daily phlebotomy."
+    }
+  ]
+}
