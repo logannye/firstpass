@@ -15710,5 +15710,325 @@
   "diagnosis": "Brief sense of a deceased spouse during early bereavement",
   "concept": "Explore the patient’s meaning, distress and function after a brief bereavement-related perception with intact insight",
   "asks": "best initial response"
+ },
+ {
+  "id": "q1965",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Corrected age when interpreting growth after premature birth",
+  "concept": "Use gestational and chronological ages to choose the appropriate age reference for a preterm infant’s nutritional growth assessment",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1966",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Richter transformation of chronic lymphocytic leukemia",
+  "concept": "Distinguish clonally related large-cell transformation from ordinary CLL progression and a separate secondary neoplasm",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1967",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Defective von Willebrand factor carriage of factor VIII",
+  "concept": "Localize disproportionately low factor VIII to defective carrier binding despite preserved platelet-dependent VWF activity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1968",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Adenoviral pharyngoconjunctival fever",
+  "concept": "Recognize combined febrile pharyngitis and sequential nonpurulent conjunctivitis in a group with shared recreational exposure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1969",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distinguishing absolute from relative erythrocytosis",
+  "concept": "Identify which of two high hematocrits reflects increased red-cell volume using independently measured red-cell and plasma volumes",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1970",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sensory-specific satiety following a meal",
+  "concept": "Separate a selective change in hedonic response to the consumed food from general fullness and sensory impairment",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1971",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Decision criterion and auditory signal detection",
+  "concept": "Use hit and false-alarm probabilities to distinguish a change in reporting criterion from a change in auditory sensitivity",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1972",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Task-specific focal hand dystonia",
+  "concept": "Recognize patterned involuntary co-contraction restricted to a learned motor task despite otherwise normal hand and nerve function",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1973",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opioid-sensitive component of expectation-related analgesia",
+  "concept": "Interpret an antagonist-by-expectation interaction at matched stimulus intensity and inactive treatment",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1974",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preservation of distal sensory responses after preganglionic root injury",
+  "concept": "Locate a sensory lesion relative to the dorsal root ganglion using preserved distal sensory responses despite dermatomal symptoms",
+  "asks": "localization"
+ },
+ {
+  "id": "q1975",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Candidal diaper dermatitis complicating an irritant eruption",
+  "concept": "Diagnose superimposed yeast infection from evolution into moist folds with discrete peripheral pustules after the initial convex-surface dermatitis improves",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1976",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient lateral patellar dislocation",
+  "concept": "Identify a spontaneously reduced dislocation from medial patellar and lateral femoral contact injuries with lateral apprehension",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1977",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal-related suppression of the bone resorption marker CTX",
+  "concept": "Distinguish an acute fed-state change in a resorption marker from a persistent skeletal response to a dietary intervention",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1978",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "MCP collateral ligament length during hand immobilization",
+  "concept": "Predict the loss of MCP flexion after prolonged extension immobilization from position-dependent proper collateral ligament length",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1979",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "High-output heart failure from dialysis arteriovenous access",
+  "concept": "Diagnose an access-related arteriovenous load using high cardiac output, low systemic resistance and response to transient access occlusion",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1980",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aortic regurgitant fraction from bidirectional flow",
+  "concept": "Calculate regurgitant fraction from forward and reverse volumes within the same cardiac cycle, distinguishing total forward from net systemic volume",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1981",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure-derived fractional flow reserve across an epicardial stenosis",
+  "concept": "Derive the hyperemic pressure ratio and separate it from the fraction of aortic pressure lost across the stenosis",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1982",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hydrostatic leveling error in invasive arterial pressure measurement",
+  "concept": "Infer the change in displayed arterial pressure when a fluid-filled transducer moves relative to an unchanged cardiac reference height",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1983",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Metabolic water per unit energy from fat and carbohydrate",
+  "concept": "Compare oxidation-derived water for isocaloric substrate quantities while distinguishing per-gram and per-energy yields",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1984",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased end-expiratory oxygen store after preoxygenation",
+  "concept": "Estimate additional oxygen in a fixed end-expiratory gas reservoir after nitrogen is replaced by oxygen",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1985",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postoperative chylous pleural drainage during reduced fat intake",
+  "concept": "Identify the lipoprotein specific to chyle when fasting renders pleural triglyceride concentration indeterminate",
+  "asks": "fluid interpretation"
+ },
+ {
+  "id": "q1986",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Juvenile nephronophthisis",
+  "concept": "Distinguish inherited tubulointerstitial concentrating failure with later corticomedullary cysts from hereditary glomerular and other cystic disorders",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1987",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Limited lung re-expansion during pleural drainage",
+  "concept": "Calculate pleural elastance from serial end-expiratory manometry and infer impaired expansion from the steep pressure decline",
+  "asks": "figure interpretation"
+ },
+ {
+  "id": "q1988",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endocrine control of hepatic bile acid synthesis",
+  "concept": "Use selective hormone replacement during interrupted enterohepatic circulation to predict hepatic CYP7A1 activity and its circulating synthesis marker",
+  "asks": "feedback response"
+ },
+ {
+  "id": "q1989",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant tests following treatment of Helicobacter pylori",
+  "concept": "Distinguish persistent seropositivity from proof of active gastric infection and recognize reversible acid-suppression interference with breath testing",
+  "asks": "test interpretation"
+ },
+ {
+  "id": "q1990",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hepatic sinusoidal obstruction syndrome after hematopoietic transplantation",
+  "concept": "Recognize toxic sinusoidal outflow injury from early postconditioning weight gain, jaundice, tender hepatomegaly and patent large veins",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1991",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Complete 46,XY gonadal dysgenesis",
+  "concept": "Infer loss of both classes of fetal testicular hormone output from a uterus and unvirilized external genitalia in a 46,XY adolescent",
+  "asks": "developmental mechanism"
+ },
+ {
+  "id": "q1992",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Insulin autoimmune syndrome with delayed release of bound insulin",
+  "concept": "Use the changing free fraction and secretion marker after a meal to infer delayed delivery of bioactive insulin from a circulating binding pool",
+  "asks": "data interpretation"
+ },
+ {
+  "id": "q1993",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Growth hormone resistance in hepatic IGF-1 production",
+  "concept": "Localize a failure of GH-dependent IGF production with preserved growth plate responsiveness to supplied IGF-1",
+  "asks": "signal localization"
+ },
+ {
+  "id": "q1994",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thyroid iodide organification defect",
+  "concept": "Distinguish impaired covalent incorporation of iodide into thyroglobulin from impaired uptake or downstream hormone release using a discharge study",
+  "asks": "diagnostic physiology"
+ },
+ {
+  "id": "q1995",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Metabolic support of developing male germ cells",
+  "concept": "Identify a cellular source and carbohydrate-derived monocarboxylate that sustain the energy metabolism of developing spermatocytes",
+  "asks": "gonadal physiology"
+ },
+ {
+  "id": "q1996",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Colonic fermentation of dietary raffinose-family oligosaccharides",
+  "concept": "Attribute selective legume-associated gas and response to a meal-time enzyme to poor human small-bowel hydrolysis of alpha-galactose residues",
+  "asks": "dietary carbohydrate digestion"
+ },
+ {
+  "id": "q1997",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bartonella quintana trench fever",
+  "concept": "Identify the cause of louse-associated recurrent fever with characteristic shin pain and protracted bacteremia",
+  "asks": "infectious diagnosis"
+ },
+ {
+  "id": "q1998",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lysinuric protein intolerance and diet-triggered hyperammonemia",
+  "concept": "Explain hyperammonemia after dietary protein in a child losing cationic amino acids through an epithelial transport defect",
+  "asks": "nitrogen disposal"
+ },
+ {
+  "id": "q1999",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Runoff of translating ribosomes",
+  "concept": "Interpret progressive loss of ribosome occupancy from the start of existing transcripts with completion of full-length labeled proteins",
+  "asks": "localize a translation defect"
+ },
+ {
+  "id": "q2000",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Upper binomial limit after zero observed events",
+  "concept": "Estimate an upper one-sided 95% limit using the chance of observing no events with independent follow-up",
+  "asks": "zero-event inference"
+ },
+ {
+  "id": "q2001",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Treatment positivity in an observational comparison",
+  "concept": "Identify an unsupported counterfactual contrast within a covariate stratum despite exact measurement and a large overall cohort",
+  "asks": "causal inference"
+ },
+ {
+  "id": "q2002",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Consent after unsuccessful venipuncture",
+  "concept": "Honor withdrawal of consent for further attempts by a specific clinician and negotiate timely alternatives for obtaining an important sample",
+  "asks": "best next response"
+ },
+ {
+  "id": "q2003",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Revising an advance preference after a new diagnosis",
+  "concept": "Recognize that a capable patient’s current informed treatment choice governs care and should be documented and communicated across teams",
+  "asks": "best clinician response"
+ },
+ {
+  "id": "q2004",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Donor registration and emergency treatment decisions",
+  "concept": "Address a prospective donor’s fear of undertreatment by explaining the separate responsibilities of the treating and organ recovery teams",
+  "asks": "best response"
  }
 ]

@@ -1,0 +1,259 @@
+{
+  "range": [
+    1965,
+    2004
+  ],
+  "reviewedRevision": "67e6b7a1be4ecad6a65806b9cc35aa98852ed446",
+  "reviewedAt": "2026-11-18T15:21:06Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "02bd70f83db610065857aa05547b8eb5763731892d65beec8c4edf3301cd3483",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 87,
+    "caseOrSupplementalSource": 153
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 60,
+    "quartiles": [
+      75,
+      90,
+      127
+    ],
+    "maximum": 158,
+    "optionMedian": 6.0,
+    "choices": {
+      "4": 7,
+      "6": 7,
+      "5": 26
+    },
+    "figures": 6,
+    "tables": 5,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q1965",
+      "selected": "B",
+      "reason": "Chronological age is 26 weeks, and gestation was ten weeks short of 40. At the resulting corrected age of 16 weeks this length is near the 40th percentile."
+    },
+    {
+      "id": "q1966",
+      "selected": "F",
+      "reason": "The rapidly growing high-LDH node has large-cell lymphoma morphology and the original CLL heavy-chain rearrangement. This supports clonally related diffuse large B-cell transformation."
+    },
+    {
+      "id": "q1967",
+      "selected": "A",
+      "reason": "Factor VIII has a reduced survival when VWF cannot bind and stabilize it, as in type 2N VWD. The factor itself was supplied normally in the isolated binding assay."
+    },
+    {
+      "id": "q1968",
+      "selected": "A",
+      "reason": "A swimming-associated outbreak of fever, exudative pharyngitis and watery conjunctivitis with preauricular nodes is typical of adenoviral pharyngoconjunctival fever."
+    },
+    {
+      "id": "q1969",
+      "selected": "B",
+      "reason": "A has increased red cells (3.5 vs 2.0 L) with unchanged plasma (3.0 L). B has normal red cells (2.0 L) but contracted plasma (1.7 vs 3.0 L)."
+    },
+    {
+      "id": "q1970",
+      "selected": "D",
+      "reason": "Pleasantness falls selectively for the food eaten, with stable perceived intensity and reversal on crossover. This is sensory-specific satiety."
+    },
+    {
+      "id": "q1971",
+      "selected": "B",
+      "reason": "From A to B false alarms and hits both rise on the same ROC. More stimuli are called positive under a liberal criterion at the same discriminative ability."
+    },
+    {
+      "id": "q1972",
+      "selected": "C",
+      "reason": "Writer’s cramp causes a stereotyped twisting posture and cocontraction during writing with preserved unrelated hand activities, consistent with focal task-specific dystonia."
+    },
+    {
+      "id": "q1973",
+      "selected": "A",
+      "reason": "Naloxone selectively attenuates the effect of analgesic instructions with matched stimuli and inert cream. Endogenous opioid activity contributes to this context effect."
+    },
+    {
+      "id": "q1974",
+      "selected": "C",
+      "reason": "A C7 radiculopathy can interrupt sensory fibers proximal to their cell bodies, leaving the distal sensory axon and measured action potential intact."
+    },
+    {
+      "id": "q1975",
+      "selected": "B",
+      "reason": "The new rash extends into the moist inguinal folds and has satellite papulopustules after antibiotics. That pattern supports superimposed Candida as the initial convex-surface irritant dermatitis improves."
+    },
+    {
+      "id": "q1976",
+      "selected": "D",
+      "reason": "Transient deformity that resolves with extension, medial patellar and lateral femoral impaction and medial patellofemoral ligament injury identify lateral patellar dislocation."
+    },
+    {
+      "id": "q1977",
+      "selected": "D",
+      "reason": "The postmeal fall with return to baseline on fasting and acute suppression after a standard meal identify feeding as the reason for lower measured CTX."
+    },
+    {
+      "id": "q1978",
+      "selected": "B",
+      "reason": "Proper collateral ligaments of fingers slacken in extension and tighten in flexion. Immobilization at short length in extension risks losing flexion."
+    },
+    {
+      "id": "q1979",
+      "selected": "A",
+      "reason": "Low vascular resistance and high output promptly reversing with access compression implicate excessive extracardiac arteriovenous traffic through that access."
+    },
+    {
+      "id": "q1980",
+      "selected": "C",
+      "reason": "The figure shows 36 mL of reverse and 90 mL of forward aortic flow. The fraction is 36/90=40%."
+    },
+    {
+      "id": "q1981",
+      "selected": "D",
+      "reason": "FFR uses the hyperemic distal-to-aortic pressure ratio: 63/90=0.70."
+    },
+    {
+      "id": "q1982",
+      "selected": "D",
+      "reason": "A lower transducer registers additional hydrostatic head, so 78+20×0.74=92.8 mm Hg."
+    },
+    {
+      "id": "q1983",
+      "selected": "A",
+      "reason": "Carbohydrate yields (360/4)×0.60=54 mL. Fat yields (360/9)×1.08=43.2 mL, a 10.8 mL difference."
+    },
+    {
+      "id": "q1984",
+      "selected": "C",
+      "reason": "The increase in the oxygen fraction is 0.70. The additional amount equals 0.70×2.5=1.75 L."
+    },
+    {
+      "id": "q1985",
+      "selected": "B",
+      "reason": "Chylomicrons normally travel from the intestine in lymph. Detection in pleural fluid confirms chylous leakage when appearance and triglyceride concentration are inconclusive."
+    },
+    {
+      "id": "q1986",
+      "selected": "D",
+      "reason": "Childhood loss of concentrating ability, secondary enuresis, anemia, bland sediment, affected siblings and small echogenic kidneys with corticomedullary cysts favor juvenile nephronophthisis."
+    },
+    {
+      "id": "q1987",
+      "selected": "D",
+      "reason": "In B the pressure falls from +2 to −12 cm H₂O after removing 0.5 L, giving elastance 14/0.5 = 28 cm H₂O/L. The large fall and residual space indicate limited lung re-expansion."
+    },
+    {
+      "id": "q1988",
+      "selected": "A",
+      "reason": "Restored hepatic FGF19 signaling inhibits cholesterol 7α-hydroxylase. Reduced flux down that classic synthesis pathway also lowers the downstream C4 marker."
+    },
+    {
+      "id": "q1989",
+      "selected": "A",
+      "reason": "IgG can persist after successful eradication. Continued omeprazole can suppress urease activity and yield a false negative, so this combination fails to establish eradication."
+    },
+    {
+      "id": "q1990",
+      "selected": "E",
+      "reason": "Weight gain, tender hepatomegaly, ascites and jaundice within two weeks of myeloablative transplant with patent major hepatic veins point to hepatic sinusoidal obstruction syndrome."
+    },
+    {
+      "id": "q1991",
+      "selected": "A",
+      "reason": "A uterus requires a lack of effective fetal anti-Müllerian hormone. Female external anatomy with 46,XY streak gonads and low androgens supports deficient fetal testosterone as well."
+    },
+    {
+      "id": "q1992",
+      "selected": "C",
+      "reason": "The free fraction at four hours is 50/400, or 12.5%. Falling C-peptide, a rise in free insulin and insulin-binding immunoglobulin support delayed release from circulating binding sites."
+    },
+    {
+      "id": "q1993",
+      "selected": "A",
+      "reason": "Robust pituitary GH release, failure to increase IGF-1 or IGFBP-3 with GH, and growth with IGF-1 localize the defect to GH action upstream of IGF production."
+    },
+    {
+      "id": "q1994",
+      "selected": "C",
+      "reason": "Avid initial trapping is intact. Rapid perchlorate-induced discharge means a large fraction of the accumulated iodine was never organified on thyroglobulin tyrosines."
+    },
+    {
+      "id": "q1995",
+      "selected": "E",
+      "reason": "Sertoli cells convert glucose to lactate, which oxidative germ cells can use as a source of energy across the blood-testis barrier."
+    },
+    {
+      "id": "q1996",
+      "selected": "C",
+      "reason": "Raffinose-family oligosaccharides contain alpha-galactosyl residues. Removing them decreases delivery of fermentable substrate to colonic bacteria and decreases hydrogen production."
+    },
+    {
+      "id": "q1997",
+      "selected": "B",
+      "reason": "Body-louse exposure, bouts of fever and characteristic tibial pain suggest trench fever due to B. quintana. Recovery of a fastidious blood isolate is compatible."
+    },
+    {
+      "id": "q1998",
+      "selected": "A",
+      "reason": "Basolateral cationic amino acid transport impairment reduces ornithine availability to accept carbamoyl phosphate in the urea cycle. Protein loading overwhelms nitrogen disposal."
+    },
+    {
+      "id": "q1999",
+      "selected": "C",
+      "reason": "Occupancy disappears first near the start, then in the middle, while ribosomes still cover the distal sequence and finish old peptides. This is ribosome runoff after interruption of initiation."
+    },
+    {
+      "id": "q2000",
+      "selected": "D",
+      "reason": "At the upper limit (1-p)^100=0.05. Solving gives p=1−0.05^(1/100)=0.0295."
+    },
+    {
+      "id": "q2001",
+      "selected": "C",
+      "reason": "No dialysis patient receives B, so adjustment cannot recover an observed A-versus-B contrast there. This violates positivity for the specified target population."
+    },
+    {
+      "id": "q2002",
+      "selected": "A",
+      "reason": "The patient withdraws consent for another attempt by this resident while continuing to want the test. Stop and arrange another operator with her agreement."
+    },
+    {
+      "id": "q2003",
+      "selected": "B",
+      "reason": "Her current capable, informed preference governs. Document its scope and communicate with the perioperative team while she can clarify it."
+    },
+    {
+      "id": "q2004",
+      "selected": "E",
+      "reason": "The patient wants to know who decides whether resuscitation continues. The team treating him makes that decision independently of the organ recovery team, based on his clinical situation and wishes. A potential recipient’s condition does not enter the decision."
+    }
+  ]
+}
