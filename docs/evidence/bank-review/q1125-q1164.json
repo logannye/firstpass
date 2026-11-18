@@ -1,0 +1,259 @@
+{
+  "range": [
+    1125,
+    1164
+  ],
+  "reviewedRevision": "8d4eefeccb2c5c315c44f9aab8d2e9be55fedbba",
+  "reviewedAt": "2026-11-18T10:56:58Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "51963e63438e7fd23e5955d0e2424efae6399a0bf3c15c53a09566d23711b222",
+  "sourceChecks": {
+    "total": 238,
+    "printedFirstAidPage": 164,
+    "caseOrSupplementalSource": 74
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 51,
+    "quartiles": [
+      69,
+      82,
+      111
+    ],
+    "maximum": 142,
+    "optionMedian": 5.0,
+    "choices": {
+      "5": 36,
+      "4": 3,
+      "6": 1
+    },
+    "figures": 7,
+    "tables": 1,
+    "labs": 3,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 4,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q1125",
+      "selected": "B",
+      "reason": "Human milk oligosaccharides survive small-intestinal digestion and supply fermentable carbon to bacteria able to use them, explaining the community change and labeled products."
+    },
+    {
+      "id": "q1126",
+      "selected": "A",
+      "reason": "Lifelong macrothrombocytopenia with a ristocetin defect uncorrected by normal plasma identifies platelet GPIb dysfunction in Bernard-Soulier syndrome."
+    },
+    {
+      "id": "q1127",
+      "selected": "E",
+      "reason": "Booster fragments reach half occupancy at 10 nM versus 100 nM for early fragments, reflecting greater affinity after somatic hypermutation and clonal selection."
+    },
+    {
+      "id": "q1128",
+      "selected": "E",
+      "reason": "Macrophages containing amastigotes with a nucleus and kinetoplast, massive splenomegaly, and cytopenias after time in India identify visceral leishmaniasis."
+    },
+    {
+      "id": "q1129",
+      "selected": "C",
+      "reason": "Folate can improve megaloblastic anemia while cobalamin-dependent methylmalonyl-CoA mutase impairment persists and methylmalonic acid stays elevated."
+    },
+    {
+      "id": "q1130",
+      "selected": "B",
+      "reason": "The focus is lateral in the patient's right cerebellar hemisphere. This produces ipsilateral limb dysmetria, including right finger-to-nose overshoot."
+    },
+    {
+      "id": "q1131",
+      "selected": "A",
+      "reason": "The long-lasting avoidance spans several settings where escape or access to assistance seems difficult, causing functional impairment and fitting agoraphobia."
+    },
+    {
+      "id": "q1132",
+      "selected": "D",
+      "reason": "Bladder distention activates spinal sympathetic reflexes below the high cord lesion without descending inhibition. Vasoconstriction produces hypertension, followed by reflex bradycardia."
+    },
+    {
+      "id": "q1133",
+      "selected": "D",
+      "reason": "The lingual nerve near the third molar carries somatic sensation from the anterior tongue and taste fibers that joined it via the chorda tympani."
+    },
+    {
+      "id": "q1134",
+      "selected": "C",
+      "reason": "Focusing on technical abstractions to avoid distressing emotion while accepting the facts is intellectualization."
+    },
+    {
+      "id": "q1135",
+      "selected": "C",
+      "reason": "Persistent acral three-zone targets after a lip herpes outbreak, without extensive mucosal or epidermal injury, support erythema multiforme."
+    },
+    {
+      "id": "q1136",
+      "selected": "C",
+      "reason": "A cluster of self-limited folliculitis under swimwear after a shared whirlpool exposure points to Pseudomonas aeruginosa."
+    },
+    {
+      "id": "q1137",
+      "selected": "A",
+      "reason": "The diagram shows PIP flexion and relative DIP hyperextension, a boutonnière deformity from central slip injury."
+    },
+    {
+      "id": "q1138",
+      "selected": "B",
+      "reason": "Vascular invasion of calcified cartilage and woven bone deposition on residual cartilage spicules indicate endochondral replacement of soft callus."
+    },
+    {
+      "id": "q1139",
+      "selected": "C",
+      "reason": "The antiseptic selectively attenuates salivary nitrite appearance despite similar systemic nitrate, implicating oral bacterial reduction of nitrate to nitrite."
+    },
+    {
+      "id": "q1140",
+      "selected": "D",
+      "reason": "Qp/Qs equals the systemic oxygen content difference divided by the pulmonary difference: (20−14)/(20−16)=1.5."
+    },
+    {
+      "id": "q1141",
+      "selected": "C",
+      "reason": "At fixed pressure, mean wall stress scales with radius/wall thickness. B=15, A=20, C=25, giving B, A, C."
+    },
+    {
+      "id": "q1142",
+      "selected": "D",
+      "reason": "Symptomatic aortomesenteric compression of the left renal vein produces flank pain, hematuria and a left varicocele in nutcracker syndrome."
+    },
+    {
+      "id": "q1143",
+      "selected": "B",
+      "reason": "Lamellar-body-bearing type II pneumocytes proliferate after injury and differentiate into flattened type I pneumocytes to reconstitute the gas exchange surface."
+    },
+    {
+      "id": "q1144",
+      "selected": "C",
+      "reason": "Inorganic phosphate is readily available for absorption, whereas much plant phosphorus is bound in phytate and must first be liberated by hydrolysis."
+    },
+    {
+      "id": "q1145",
+      "selected": "A",
+      "reason": "Respiratory exchange falls from 245/250 to 180/250, approaching the value typical of predominant fat oxidation."
+    },
+    {
+      "id": "q1146",
+      "selected": "C",
+      "reason": "The filtered glucose load exceeds tubular transport capacity and retained solute produces a concentrated, high-volume urine."
+    },
+    {
+      "id": "q1147",
+      "selected": "B",
+      "reason": "After ten months off gluten, antibody levels can have fallen despite earlier immune-mediated intestinal injury."
+    },
+    {
+      "id": "q1148",
+      "selected": "B",
+      "reason": "The exophytic gastric muscularis-propria spindle tumor with KIT and DOG1 expression supports a gastrointestinal stromal tumor."
+    },
+    {
+      "id": "q1149",
+      "selected": "B",
+      "reason": "Perianal itching at night with asymmetric flattened eggs on a perianal specimen identifies pinworm."
+    },
+    {
+      "id": "q1150",
+      "selected": "A",
+      "reason": "Somatic sensory afferents from the central diaphragmatic parietal peritoneum travel with the phrenic nerve to C3–C5."
+    },
+    {
+      "id": "q1151",
+      "selected": "B",
+      "reason": "A mitochondrial-accessible sterol restores pregnenolone synthesis when cholesterol uptake and mobilization are intact. The deficiency localizes to cholesterol delivery to the inner mitochondrial membrane."
+    },
+    {
+      "id": "q1152",
+      "selected": "B",
+      "reason": "The bladder descends against the anterior vaginal wall while the cervix stays elevated, consistent with failure of anterior pubocervical fascial support."
+    },
+    {
+      "id": "q1153",
+      "selected": "E",
+      "reason": "Aldosterone-to-cortisol ratios are 2 on the left and 16 on the right. The right-to-left lateralization index is 8, above the stated threshold."
+    },
+    {
+      "id": "q1154",
+      "selected": "C",
+      "reason": "Low PCO₂ with mild alkalemia indicates increased ventilation. Falling bicarbonate reflects renal compensation for respiratory alkalosis in pregnancy."
+    },
+    {
+      "id": "q1155",
+      "selected": "C",
+      "reason": "IVC blood can pass from right to left atrium through the foramen ovale and reach the mitral valve without a pulmonary transit."
+    },
+    {
+      "id": "q1156",
+      "selected": "C",
+      "reason": "Free amino acids readily cross conventional hemodialysis membranes into dialysate, adding a recurring loss that increases dietary protein requirements."
+    },
+    {
+      "id": "q1157",
+      "selected": "D",
+      "reason": "Tick exposure in summer with cytopenias, increased aminotransferases and monocyte morulae favors E. chaffeensis."
+    },
+    {
+      "id": "q1158",
+      "selected": "B",
+      "reason": "Only child 6 inherited a nonparental pair, usual allele with marker 180. One recombinant among eight informative transmissions is 12.5%."
+    },
+    {
+      "id": "q1159",
+      "selected": "D",
+      "reason": "Glucuronide secreted in bile enters the intestine, where hydrolysis regenerates absorbable drug. Binding by the resin prevents the second plasma peak."
+    },
+    {
+      "id": "q1160",
+      "selected": "B",
+      "reason": "Patients had to survive to their first dispensing for untreated predispensing person-time to be assigned to the treated group."
+    },
+    {
+      "id": "q1161",
+      "selected": "C",
+      "reason": "Twenty disease-attributable deaths divided by 320 cases gives 6.25%. The four unrelated deaths stay out of the numerator."
+    },
+    {
+      "id": "q1162",
+      "selected": "B",
+      "reason": "An invitation to describe the meaning of her distress and preferred support respects her own beliefs before deciding whether to involve a chaplain."
+    },
+    {
+      "id": "q1163",
+      "selected": "B",
+      "reason": "Maintaining the personal-account boundary and actively arranging a mutually workable secure message or scheduled call addresses the actual follow-up barrier."
+    },
+    {
+      "id": "q1164",
+      "selected": "B",
+      "reason": "The patient has authorized documentation of a four-week lifting restriction. That supplies the functional information requested and respects her wishes."
+    }
+  ]
+}
