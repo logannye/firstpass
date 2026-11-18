@@ -16350,5 +16350,325 @@
   "diagnosis": "Receiving collateral information without authorization for reciprocal disclosure",
   "concept": "Respond to a relative’s unsolicited safety observations while preserving confidentiality for a capable adult who declined disclosure",
   "asks": "best physician response"
+ },
+ {
+  "id": "q2045",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oral motor readiness for complementary feeding",
+  "concept": "Use coordinated postural and oral motor findings to recognize developmental readiness for a spoon-fed soft food",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2046",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Serologic evidence after streptococcal pyoderma",
+  "concept": "Choose an exposure-specific serologic response after a skin infection when antistreptolysin O is unrevealing",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2047",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ineffective erythropoiesis in severe dietary cobalamin deficiency",
+  "concept": "Explain marked LDH release with scant reticulocyte output by identifying the affected red-cell compartment",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2048",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sibling matching by inherited HLA haplotypes",
+  "concept": "Trace informative maternal and paternal alleles in multiple siblings to identify inheritance of the recipient’s pair of linked HLA haplotypes",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2049",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Light-chain receptor editing during B-cell development",
+  "concept": "Distinguish a new immunoglobulin light-chain V–J rearrangement in a surviving immature autoreactive B cell from deletion, anergy and antigen-driven diversification",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2050",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Idiopathic hypersomnia with severe sleep inertia",
+  "concept": "Interpret the number of early REM episodes and mean latency across five naps in an adequately rested patient with disabling daytime sleepiness",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2051",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transcortical motor aphasia",
+  "concept": "Distinguish impaired generation of spontaneous speech from impaired repetition after a dominant frontal watershed infarct",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2052",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reaction formation in response to an unacceptable impulse",
+  "concept": "Distinguish conversion of an unacceptable feeling into excessive opposite behavior from making amends for a specific act",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2053",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Asterixis as transient loss of postural motor activity",
+  "concept": "Predict the timing and sign of the EMG abnormality during downward lapses of sustained wrist extension",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2054",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Superficial radial sensory neuropathy at the wrist",
+  "concept": "Localize a focal compressive wrist neuropathy from dorsal first web space sensory loss with preserved radial motor function",
+  "asks": "localization"
+ },
+ {
+  "id": "q2055",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gluten-associated IgA deposition in dermatitis herpetiformis",
+  "concept": "Predict the pattern of cutaneous immune deposits responsible for a relapsing gluten-associated eruption",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2056",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Indolent aquarium-associated skin infection",
+  "concept": "Distinguish an aquatic mycobacterial hand infection from other causes of subacute nodules ascending along lymphatics",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2057",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Residual plantar flexion after Achilles tendon rupture",
+  "concept": "Identify an intact extrinsic ankle plantar flexor from preserved weak plantar flexion that accompanies active inversion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2058",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intermittent failure of ventricular pacemaker capture",
+  "concept": "Distinguish intermittent myocardial noncapture from inhibition or lack of device output by inspecting delivered stimuli and ensuing electrical responses",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2059",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protection against mechanical tetanus in ventricular myocardium",
+  "concept": "Relate failure of a second propagated ventricular response during active contraction to overlap of the electrical refractory period with force development",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2060",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronically hibernating but viable ventricular myocardium",
+  "concept": "Distinguish sustained ischemic dysfunction of viable muscle from established scar and short-lived postischemic stunning",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2061",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure response to higher steady-state sodium intake",
+  "concept": "Compare the pressure change associated with achieving sodium balance after a controlled dietary sodium increase in two participants",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2062",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cardiac pleural effusion concentrated during diuresis",
+  "concept": "Recognize a cardiac transudate misclassified by the protein ratio after diuresis by integrating the albumin gradient and clinical course",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2063",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting urine sodium during active loop diuresis",
+  "concept": "Explain why a high fractional sodium excretion measured after furosemide cannot establish tubular necrosis in an acutely volume-depleted patient",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2064",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed clearance of fetal lung liquid after delivery",
+  "concept": "Distinguish transient persistence of fetal lung fluid from deficient surfactant or persistent pulmonary vascular shunting in a term infant",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2065",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Magnesium depletion and renal potassium wasting",
+  "concept": "Explain why potassium balance remains negative despite replacement when magnesium stores are depleted and distal sodium delivery is maintained",
+  "asks": "renal electrolyte mechanism"
+ },
+ {
+  "id": "q2066",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Respiratory alternation at the ultrasound boundary of pleural air",
+  "concept": "Interpret alternation between motion and absence of subpleural movement at a fixed chest-wall location during breathing",
+  "asks": "interpret motion-mode recording"
+ },
+ {
+  "id": "q2067",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute hepatic fascioliasis",
+  "concept": "Diagnose hepatic fluke migration from food exposure, eosinophilia and branching subcapsular lesions early in illness",
+  "asks": "most likely infection"
+ },
+ {
+  "id": "q2068",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Solid particle size and gastric emptying in diabetic gastroparesis",
+  "concept": "Explain why physically reducing dietary particle size improves solid emptying without changing meal fat, energy or composition",
+  "asks": "dietary intervention mechanism"
+ },
+ {
+  "id": "q2069",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Type 1 autoimmune hepatitis",
+  "concept": "Distinguish interface hepatitis and polyclonal IgG elevation from primarily cholestatic liver disease",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q2070",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal liver disease associated with fetal long-chain hydroxyacyl-CoA dehydrogenase deficiency",
+  "concept": "Use neonatal metabolite chain length and maternal microvesicular hepatic dysfunction to localize a defect of fetal fatty acid oxidation",
+  "asks": "shared perinatal mechanism"
+ },
+ {
+  "id": "q2071",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced sympathoadrenal warning after recent hypoglycemia",
+  "concept": "Use matched glucose clamps and symptom thresholds to identify the counterregulatory response attenuated after recurrent low glucose",
+  "asks": "counterregulatory physiology"
+ },
+ {
+  "id": "q2072",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pressure transmission and stress urinary incontinence",
+  "concept": "Subtract simultaneous abdominal from intravesical pressure to determine whether leakage followed detrusor contraction or abdominal loading",
+  "asks": "interpret urodynamic tracings"
+ },
+ {
+  "id": "q2073",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mesonephric tubules and the efferent ductules",
+  "concept": "Identify the male genital tract segment of mesonephric tubule origin between the rete testis and the single coiled epididymal duct",
+  "asks": "developmental anatomy"
+ },
+ {
+  "id": "q2074",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Periovulatory prostaglandins and follicular rupture",
+  "concept": "Identify impaired release of the oocyte from an otherwise luteinizing follicle during cyclooxygenase inhibition using serial hormones and ultrasound",
+  "asks": "periovulatory mechanism"
+ },
+ {
+  "id": "q2075",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of acrosome biogenesis in round-headed sperm",
+  "concept": "Localize an absent apical cap before fertilization to formation of the Golgi-derived organelle in differentiating spermatids",
+  "asks": "organelle origin"
+ },
+ {
+  "id": "q2076",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Familial partial lipodystrophy",
+  "concept": "Recognize pubertal regional fat loss with severe insulin resistance, fatty liver and hypertriglyceridemia across generations",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2077",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreatic panniculitis",
+  "concept": "Connect saponification in distant subcutaneous adipocytes to circulating pancreatic enzymes rather than local vascular injury",
+  "asks": "pathogenesis"
+ },
+ {
+  "id": "q2078",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Tangier disease and impaired cholesterol efflux",
+  "concept": "Localize failed initial lipid loading of apoA-I to the peripheral cell after reciprocal cell and acceptor substitution",
+  "asks": "experimental mechanism"
+ },
+ {
+  "id": "q2079",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Manganese retention during parenteral nutrition and cholestasis",
+  "concept": "Explain trace element accumulation despite stable parenteral delivery and preserved kidney function by its route of disposal",
+  "asks": "nutrient disposition"
+ },
+ {
+  "id": "q2080",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "A control chart with variable monthly denominators",
+  "concept": "Interpret a single-point quality signal relative to the month-specific limits for a proportion instead of ranking crude percentages",
+  "asks": "figure interpretation"
+ },
+ {
+  "id": "q2081",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Difference-in-differences in a regional policy evaluation",
+  "concept": "Subtract the comparison-region temporal trend from the policy-region change under an explicit common counterfactual trend",
+  "asks": "effect estimation"
+ },
+ {
+  "id": "q2082",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Per-enrollee payments offered to a referring clinician",
+  "concept": "Respond to a sponsor offering money solely for a patient referral while preserving an appropriate independent discussion of the study",
+  "asks": "professional communication"
+ },
+ {
+  "id": "q2083",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Confidential peer-support matching",
+  "concept": "Offer an opt-in patient-to-patient connection while respecting both people’s control over identification and contact details",
+  "asks": "patient communication"
+ },
+ {
+  "id": "q2084",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing genetic discrimination protections before predictive testing",
+  "concept": "Distinguish United States federal protections for health insurance from the scope of life-insurance protections without making state-specific assurances",
+  "asks": "patient communication"
  }
 ]

@@ -1,0 +1,259 @@
+{
+  "range": [
+    2045,
+    2084
+  ],
+  "reviewedRevision": "a2974db2314b2a71f15250f3fc22dbdcf503d792",
+  "reviewedAt": "2026-11-18T17:27:27Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "87f242a365ddd855919c8987798612a564476397812068347db241ba2b94eb66",
+  "sourceChecks": {
+    "total": 244,
+    "printedFirstAidPage": 125,
+    "caseOrSupplementalSource": 119
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 61,
+    "quartiles": [
+      76,
+      95,
+      111
+    ],
+    "maximum": 146,
+    "optionMedian": 6.0,
+    "choices": {
+      "5": 26,
+      "4": 5,
+      "6": 9
+    },
+    "figures": 7,
+    "tables": 1,
+    "labs": 3,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q2045",
+      "selected": "B",
+      "reason": "Moving food backward to swallow after lip closure demonstrates transition from tongue extrusion to coordinated spoon feeding. Earlier motor interest or effective sucking does not establish this new oral skill."
+    },
+    {
+      "id": "q2046",
+      "selected": "A",
+      "reason": "Poststreptococcal nephritis may follow pyoderma with a weak ASO response. A rise in anti-DNase B supports recent group A streptococcal infection."
+    },
+    {
+      "id": "q2047",
+      "selected": "A",
+      "reason": "Severe cobalamin deficiency causes ineffective erythropoiesis and intramedullary precursor death, explaining very high LDH with few circulating reticulocytes despite anemia."
+    },
+    {
+      "id": "q2048",
+      "selected": "D",
+      "reason": "Maternal A2 tags B7 and paternal B35 tags the second paternal haplotype. Sibling IV alone has B7 and B35."
+    },
+    {
+      "id": "q2049",
+      "selected": "D",
+      "reason": "The same autoreactive marrow-cell lineage retains its heavy rearrangement but exchanges kappa for lambda light chain and loses self binding. Secondary light-chain V–J rearrangement can account for this receptor editing."
+    },
+    {
+      "id": "q2050",
+      "selected": "B",
+      "reason": "Mean daytime sleep latency is (4+6+3+7+5)/5=5 minutes with no sleep-onset REM periods. Long, unrefreshing sleep and severe sleep inertia support idiopathic hypersomnia after exclusion of common alternatives."
+    },
+    {
+      "id": "q2051",
+      "selected": "D",
+      "reason": "Sparse nonfluent output with intact comprehension and sentence repetition after a frontal border-zone lesion identifies transcortical motor aphasia."
+    },
+    {
+      "id": "q2052",
+      "selected": "C",
+      "reason": "An unconscious opposite attitude replaces intolerable envy. Exaggerated public admiration diminishes once the original emotion can be recognized, consistent with reaction formation."
+    },
+    {
+      "id": "q2053",
+      "selected": "A",
+      "reason": "Asterixis is negative myoclonus: a transient interruption in tonic extensor activity permits momentary loss of sustained wrist extension."
+    },
+    {
+      "id": "q2054",
+      "selected": "F",
+      "reason": "A purely sensory lesion at the wrist affecting the dorsal first web space and dorsoradial hand with normal radial motor function localizes to the superficial radial nerve."
+    },
+    {
+      "id": "q2055",
+      "selected": "A",
+      "reason": "Gluten-sensitive enteropathy and a pruritic extensor vesicular eruption identify dermatitis herpetiformis. Perilesional skin typically shows granular IgA at dermal papillary tips."
+    },
+    {
+      "id": "q2056",
+      "selected": "C",
+      "reason": "Fish-tank abrasion followed by indolent nodules along lymphatics and acid-fast bacilli in granulomas fits M. marinum."
+    },
+    {
+      "id": "q2057",
+      "selected": "F",
+      "reason": "Tibialis posterior crosses posterior to the ankle and medial to its inversion axis, and inserts independently of the Achilles tendon. It can generate weak plantar flexion with inversion."
+    },
+    {
+      "id": "q2058",
+      "selected": "C",
+      "reason": "All five output markers have pacing spikes, but the second and fourth spikes have no ventricular complex. This is intermittent failure to capture."
+    },
+    {
+      "id": "q2059",
+      "selected": "A",
+      "reason": "The ventricular effective refractory period lasts through most of the mechanical contraction, preventing a second propagated action potential and normal twitch summation at that time."
+    },
+    {
+      "id": "q2060",
+      "selected": "B",
+      "reason": "Chronically underperfused yet viable dysfunctional myocardium that recovers after revascularization is hibernating. Persistent FDG uptake demonstrates metabolic viability."
+    },
+    {
+      "id": "q2061",
+      "selected": "D",
+      "reason": "Steady-state sodium excretion follows intake. B rises from 90 to 110 mm Hg, a 20 mm Hg change compared with 4 mm Hg for A, indicating greater pressure sensitivity."
+    },
+    {
+      "id": "q2062",
+      "selected": "C",
+      "reason": "The protein ratio is just over 0.50 after diuresis, but the albumin gradient is 3.8 minus 2.2, or 1.6 g/dL. A greater-than-1.2 gradient and improvement with decongestion support a cardiac effusion."
+    },
+    {
+      "id": "q2063",
+      "selected": "A",
+      "reason": "A recent loop diuretic blocks NKCC2 in the thick ascending limb, increasing sodium loss despite effective volume depletion. Consequently the high fractional sodium excretion need not imply tubular necrosis."
+    },
+    {
+      "id": "q2064",
+      "selected": "A",
+      "reason": "Early mild, self-limited tachypnea with retained fissural fluid after elective prelabor cesarean delivery fits delayed active sodium-mediated absorption of fetal lung fluid."
+    },
+    {
+      "id": "q2065",
+      "selected": "D",
+      "reason": "Internal magnesium normally limits ROMK-mediated potassium secretion. Magnesium depletion removes that restraint; continued distal sodium delivery favors sustained kaliuresis."
+    },
+    {
+      "id": "q2066",
+      "selected": "C",
+      "reason": "At a fixed depth, the initial parallel band arrangement alternates three times with subpleural granularity on breathing. The chest wall remains fixed; mobile lung intermittently recontacts parietal pleura at a pneumothorax boundary."
+    },
+    {
+      "id": "q2067",
+      "selected": "D",
+      "reason": "Watercress followed by eosinophilic fever and migratory liver tracks before egg excretion indicates acute hepatic fascioliasis. Toxocara can cause visceral migration but has a different route of infection."
+    },
+    {
+      "id": "q2068",
+      "selected": "A",
+      "reason": "Antral contraction and retropulsion against the closing pylorus grind solids down to particles that can pass onward. Mincing performs part of that physical process before ingestion."
+    },
+    {
+      "id": "q2069",
+      "selected": "A",
+      "reason": "Markedly hepatocellular injury, high IgG, smooth-muscle antibodies and plasma-cell-rich interface hepatitis indicate autoimmune hepatitis."
+    },
+    {
+      "id": "q2070",
+      "selected": "B",
+      "reason": "Maternal acute fatty liver of pregnancy with neonatal fasting hypoketotic hypoglycemia and accumulation of long-chain hydroxyacylcarnitines implicates long-chain 3-hydroxyacyl-CoA dehydrogenase activity."
+    },
+    {
+      "id": "q2071",
+      "selected": "C",
+      "reason": "Recent hypoglycemia can shift counterregulatory responses to lower glucose and blunt epinephrine release in long-standing type 1 diabetes. A smaller rise explains diminished warning symptoms."
+    },
+    {
+      "id": "q2072",
+      "selected": "A",
+      "reason": "During leakage the rise in intravesical pressure closely matches the rise in abdominal pressure: detrusor pressure stays near 10 cm H₂O. This supports abdominal loading with insufficient urethral closure."
+    },
+    {
+      "id": "q2073",
+      "selected": "B",
+      "reason": "Mesonephric tubules become efferent ductules, which connect the rete testis to the epididymis. The intact mesonephric duct explains a normally formed epididymal duct."
+    },
+    {
+      "id": "q2074",
+      "selected": "C",
+      "reason": "Dominant follicle formation, the LH surge and luteinization occur. COX-2 inhibition prevents normal follicular rupture and oocyte release, evidenced by persistence of the follicle without periovarian free fluid."
+    },
+    {
+      "id": "q2075",
+      "selected": "C",
+      "reason": "The acrosome normally forms when Golgi-derived vesicles coalesce at the anterior pole of the spermatid nucleus. A missing acrosome and round sperm heads indicate globozoospermia."
+    },
+    {
+      "id": "q2076",
+      "selected": "E",
+      "reason": "Pubertal onset of inherited peripheral and gluteal fat loss with cervical fat accumulation, severe insulin resistance, fatty liver and hypertriglyceridemia favors familial partial lipodystrophy."
+    },
+    {
+      "id": "q2077",
+      "selected": "A",
+      "reason": "Pancreatic lipase released into the circulation hydrolyzes adipocyte triglycerides. Free fatty acids combine with calcium to produce insoluble soaps in ghost adipocytes."
+    },
+    {
+      "id": "q2078",
+      "selected": "E",
+      "reason": "Tangier disease impairs ABCA1-mediated export of cellular lipid to lipid-poor apoA-I. Patient cells fail despite normal supplied protein and preserved downstream LCAT activity."
+    },
+    {
+      "id": "q2079",
+      "selected": "D",
+      "reason": "Parenteral manganese enters the circulation directly both before and after cholestasis. Its major elimination pathway is biliary, so reduced clearance explains accumulation."
+    },
+    {
+      "id": "q2080",
+      "selected": "B",
+      "reason": "May’s 17% is below its roughly 19% upper limit, whereas June’s 14% exceeds its roughly 13% upper limit. June alone triggers the specified investigation rule."
+    },
+    {
+      "id": "q2081",
+      "selected": "B",
+      "reason": "A fell by 14 per 1,000 and B fell by four per 1,000. Their difference in changes is −14−(−4)=−10 per 1,000."
+    },
+    {
+      "id": "q2082",
+      "selected": "B",
+      "reason": "The payment is contingent on enrollment and compensates no research work. The physician can still discuss a relevant trial with the patient while declining the recruitment fee. Routing, disclosing, delaying or pooling the money would leave the financial incentive in place."
+    },
+    {
+      "id": "q2083",
+      "selected": "C",
+      "reason": "The patient wants practical advice from someone with lived experience. A volunteer peer program can meet that need while letting both people choose whether to exchange contact details. The patient can offer her own number, but she cannot authorize disclosure of the other patient's contact information or ostomy status."
+    },
+    {
+      "id": "q2084",
+      "selected": "B",
+      "reason": "GINA generally protects against the use of genetic information in health insurance, while life insurance is outside its scope and additional state-law protections can vary."
+    }
+  ]
+}
