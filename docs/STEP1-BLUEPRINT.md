@@ -204,9 +204,37 @@ database, which needs the migration
 `supabase/migrations/20261110000000_item_disciplines_and_option_headers.sql`
 applied first. `disciplines` is never sent to the browser.
 
-## 10. Where the bank stands (2026-11-14)
+## 10. Bank expansion through q724
 
-Measured by `docs/BANK-AUDIT.md`; this is the list of what is still open.
+The third 40-question batch in the 604-to-724 plan is q685–q724. The development
+bank now contains 724 questions. Its 11 system rows, four competency rows and
+11 discipline rows all fall inside the published ranges. There are 122 exhibit
+items, including 84 original drawings and 38 sourced pictures. The nine new
+exhibits are original drawings. The published ranges apply to a whole form.
+
+Four writing assignments of ten were checked against the topic ledger. An
+editorial read of all 40 preceded a cross-reading by automated readers. Each
+reader received only the stems, choices, headers and exhibits for items
+written by someone else. All 40 first-pass choices matched their intended
+keys. Critique still led to changes. The original q699 tested an effect already
+covered by q283, so the team replaced it with a question about rate-dependent
+conduction slowing. The q696 control solution now explicitly contains calcium.
+The q700 tracings show the fraction of systole occupied by a murmur. The q710
+and q713 tables now have distractors that share individual correct cells.
+Readers solved each changed version again. On the final item texts all 40 blind
+choices matched the keys, with no outstanding reader correction. The key
+record was extended after those readings. The new stems, choices and teaching
+paragraphs also had zero 12-word matches after case and punctuation normalization
+against the local First Aid 2026 text and the three captured reference files
+used by `tools/check-verbatim.mjs`.
+
+The four competencies contributed 26 foundational-science, nine diagnosis,
+three communication and two practice-based learning questions. Logan approved one explanation for each of the 40 new items in a single review. See
+`docs/APPROVED_EXPLANATIONS.md` for approval and live-loading status.
+
+### Previous audit at 684 items (2026-11-14)
+
+The following notes describe the bank at 684. `docs/BANK-AUDIT.md` contains the current measurements.
 
 - **The bank has 684 items; an exam day uses 280 of them.** It grew from
   444 to 604 in four batches of 40

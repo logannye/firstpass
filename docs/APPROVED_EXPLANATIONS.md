@@ -1,8 +1,16 @@
 # Approved explanation content
 
-**Status, 2026-11-17:** 180 of the bank's 684 questions have an approved
+**q685–q724 approved, November 17, 2026 (Pacific).** Logan Nye approved the
+40 explanations as a single batch on November 18 at 00:29:49.707 UTC and
+asked for release. He reviewed the reading sheet generated from PR #109 at
+`5569ac9`. The manifest records the full reviewed commit and sheet SHA-256.
+It now contains 220 approved explanations for 724 questions. The remaining
+504 have no approved explanation. The batch includes 351 statement checks,
+249 with a printed First Aid 2026 page and 102 with explanatory notes.
+
+**Earlier production load, 2026-11-17:** 180 of the bank's 684 questions have an approved
 explanation in `data/approved-explanations.json`
-(`node tools/approved-explanations.mjs` reports `approved: 180, missing: 504`),
+at that revision,
 in nine batches of 20, all loaded in the live bank. Each entry records Logan's name, the time of his
 approval and the version he read.
 

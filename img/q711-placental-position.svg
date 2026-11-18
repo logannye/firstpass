@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="380" viewBox="0 0 510 380">
+    <rect width="510" height="380" fill="white"/>
+    <g stroke="#222" stroke-width="2.2" stroke-linejoin="round">
+      <path d="M235 357 C234 332 235 311 222 298 C187 283 154 250 145 194 C132 109 166 45 224 26 C287 6 350 45 367 105 C389 177 369 241 321 279 C299 297 279 301 275 319 L273 357Z" fill="#ebebeb"/>
+      <path d="M254 301 C244 290 231 285 219 279 C180 257 165 221 160 184 C150 115 177 58 226 41 C281 22 336 55 354 112 C376 180 348 235 310 264 C291 279 270 286 254 301Z" fill="white"/>
+      <path d="M174 224 C192 243 206 241 225 251 C246 262 253 267 267 270 C280 273 294 272 310 264 C291 279 270 286 254 301 C244 290 231 285 219 279 C197 266 182 245 174 224Z" fill="#999"/>
+      <path d="M254 302 Q250 327 249 357 H258 Q259 328 254 302Z" fill="white"/>
+    </g>
+    <g stroke="#222" stroke-width="1.4" fill="none"><path d="M78 205H125L211 259"/><path d="M103 320H200L252 301"/><path d="M299 345H272L256 338"/><path d="M383 105H368L357 110"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="16.5" fill="#111">
+     <text x="8" y="209">Placenta</text><text x="8" y="325">Internal os</text><text x="303" y="351">Cervical canal</text><text x="385" y="111">Uterine wall</text></g></svg>

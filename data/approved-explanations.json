@@ -16817,6 +16817,2748 @@
           "note": "not found in First Aid; the book does not discuss one-tailed and two-tailed tests. Searched: tailed, one-sided, two-sided"
         }
       ]
+    },
+    {
+      "id": "q685",
+      "status": "approved",
+      "questionHash": "57da8569e90f8024e8a7049deed59b7d235e60373afeba7339987fa98058eebf",
+      "text": "By the two-year visit, most children use at least two words together to convey one idea.\n\nWhy C is correct: The child is generating combinations to describe what he sees, which demonstrates the expressive language milestone assessed at 24 months.\n\nWhy A is not correct: At 12 months, a meaningful word for a parent is expected; joining words into phrases is a later milestone.\n\nWhy B is not correct: At 18 months the expected skill is using several individual words besides names for parents.\n\nWhy D is not correct: By 36 months most children can already take turns in a short conversation, a more advanced skill than putting two words together.\n\nWhy E is not correct: The four-year visit assesses sentences of four or more words, well beyond the two-word combinations demonstrated here.",
+      "parts": {
+        "point": "By the two-year visit, most children use at least two words together to convey one idea.",
+        "right": "The child is generating combinations to describe what he sees, which demonstrates the expressive language milestone assessed at 24 months.",
+        "wrong": {
+          "A": "At 12 months, a meaningful word for a parent is expected; joining words into phrases is a later milestone.",
+          "B": "At 18 months the expected skill is using several individual words besides names for parents.",
+          "D": "By 36 months most children can already take turns in a short conversation, a more advanced skill than putting two words together.",
+          "E": "The four-year visit assesses sentences of four or more words, well beyond the two-word combinations demonstrated here."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "By the two-year visit, most children use at least two words together to convey one idea.",
+          "page": null,
+          "note": "First Aid 2026 p. 572 lists vocabulary ranges without the CDC threshold for combining words. CDC developmental milestone checklists: https://www.cdc.gov/act-early/milestones/2-years.html"
+        },
+        {
+          "part": "right",
+          "statement": "The child is generating combinations to describe what he sees, which demonstrates the expressive language milestone assessed at 24 months.",
+          "page": null,
+          "note": "First Aid 2026 p. 572 lists vocabulary ranges without the CDC threshold for combining words. CDC developmental milestone checklists: https://www.cdc.gov/act-early/milestones/2-years.html"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "At 12 months, a meaningful word for a parent is expected; joining words into phrases is a later milestone.",
+          "page": 572
+        },
+        {
+          "part": "wrong.B",
+          "statement": "At 18 months the expected skill is using several individual words besides names for parents.",
+          "page": null,
+          "note": "First Aid groups this age with older toddlers. CDC 18-month checklist: https://www.cdc.gov/act-early/milestones/18-months.html"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "By 36 months most children can already take turns in a short conversation, a more advanced skill than putting two words together.",
+          "page": null,
+          "note": "First Aid 2026 p. 572 discusses vocabulary at this age; CDC describes conversational exchanges: https://www.cdc.gov/act-early/milestones/3-years.html"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The four-year visit assesses sentences of four or more words, well beyond the two-word combinations demonstrated here.",
+          "page": null,
+          "note": "First Aid 2026 p. 572 gives a general preschool language summary. CDC four-year checklist: https://www.cdc.gov/act-early/milestones/4-years.html"
+        }
+      ]
+    },
+    {
+      "id": "q686",
+      "status": "approved",
+      "questionHash": "a8a316218b9dbcbe345c79ea395d94dd5b050c7d8082cfc190454b74d93f9ffe",
+      "text": "Sustained red cell destruction raises folate requirements as the marrow replaces lost erythrocytes.\n\nWhy C is correct: The persistently elevated reticulocyte count indicates ongoing red cell production in response to hemolysis. Folate supplies the one-carbon groups needed to make nucleotides as erythroid precursors divide.\n\nWhy A is not correct: Ascorbate supports collagen synthesis and promotes iron absorption. Her ferritin is within the usual range, and collagen synthesis does not account for the reticulocyte response.\n\nWhy B is not correct: Cholecalciferol is vitamin D3, which promotes calcium and phosphate absorption after activation. Marrow compensation for hemolysis depends on a nutrient used to build DNA.\n\nWhy D is not correct: Niacin supplies NAD and NADP for redox reactions; it is not the one-carbon carrier used in expanding erythroid precursors.\n\nWhy E is not correct: Thiamine is a cofactor for several enzymes of energy metabolism, including pyruvate dehydrogenase. It does not supply the one-carbon units for nucleotide synthesis.",
+      "parts": {
+        "point": "Sustained red cell destruction raises folate requirements as the marrow replaces lost erythrocytes.",
+        "right": "The persistently elevated reticulocyte count indicates ongoing red cell production in response to hemolysis. Folate supplies the one-carbon groups needed to make nucleotides as erythroid precursors divide.",
+        "wrong": {
+          "A": "Ascorbate supports collagen synthesis and promotes iron absorption. Her ferritin is within the usual range, and collagen synthesis does not account for the reticulocyte response.",
+          "B": "Cholecalciferol is vitamin D3, which promotes calcium and phosphate absorption after activation. Marrow compensation for hemolysis depends on a nutrient used to build DNA.",
+          "D": "Niacin supplies NAD and NADP for redox reactions; it is not the one-carbon carrier used in expanding erythroid precursors.",
+          "E": "Thiamine is a cofactor for several enzymes of energy metabolism, including pyruvate dehydrogenase. It does not supply the one-carbon units for nucleotide synthesis."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Sustained red cell destruction raises folate requirements as the marrow replaces lost erythrocytes.",
+          "page": null,
+          "note": "First Aid 2026 p. 66 describes folate and DNA synthesis. The increased requirement in chronic hemolysis is explicit in the hematology guideline: https://doi.org/10.1111/bjh.12959"
+        },
+        {
+          "part": "right",
+          "statement": "The persistently elevated reticulocyte count indicates ongoing red cell production in response to hemolysis.",
+          "page": 422
+        },
+        {
+          "part": "right",
+          "statement": "Folate supplies the one-carbon groups needed to make nucleotides as erythroid precursors divide.",
+          "page": 66
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Ascorbate supports collagen synthesis and promotes iron absorption.",
+          "page": 67
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Her ferritin is within the usual range, and collagen synthesis does not account for the reticulocyte response.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cholecalciferol is vitamin D3, which promotes calcium and phosphate absorption after activation.",
+          "page": 68
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Marrow compensation for hemolysis depends on a nutrient used to build DNA.",
+          "page": 66
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Niacin supplies NAD and NADP for redox reactions; it is not the one-carbon carrier used in expanding erythroid precursors.",
+          "page": 65,
+          "note": "Folate-mediated one-carbon transfer was also checked on First Aid 2026 p. 66."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Thiamine is a cofactor for several enzymes of energy metabolism, including pyruvate dehydrogenase.",
+          "page": 64
+        },
+        {
+          "part": "wrong.E",
+          "statement": "It does not supply the one-carbon units for nucleotide synthesis.",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "id": "q687",
+      "status": "approved",
+      "questionHash": "601962ae986ff7c2b95d1818723bbd056f98a4c2048a98820e34c58f28517310",
+      "text": "Unfractionated heparin accelerates the inhibition of thrombin by antithrombin; a deficiency of antithrombin blunts the response to heparin.\n\nWhy A is correct: At the same heparin concentration, less active thrombin remains after the protein is added. Restoring the missing antithrombin provides the cofactor that heparin needs; deficiency is consistent with the family history of venous thrombosis.\n\nWhy B is not correct: Plasminogen is converted to plasmin, which breaks down fibrin in an established clot. The experiment measures residual active thrombin before any clot is being broken down.\n\nWhy C is not correct: Activated protein C limits further thrombin generation by inactivating factors Va and VIIIa. The experiment starts with a fixed amount of thrombin already present.\n\nWhy D is not correct: Protein S serves as a cofactor for activated protein C, which acts on factors Va and VIIIa upstream of thrombin.\n\nWhy E is not correct: Tissue factor pathway inhibitor limits factor Xa and the tissue factor–VIIa pathway that initiates thrombin generation. The assay instead measures the inactivation of thrombin supplied at the outset.",
+      "parts": {
+        "point": "Unfractionated heparin accelerates the inhibition of thrombin by antithrombin; a deficiency of antithrombin blunts the response to heparin.",
+        "right": "At the same heparin concentration, less active thrombin remains after the protein is added. Restoring the missing antithrombin provides the cofactor that heparin needs; deficiency is consistent with the family history of venous thrombosis.",
+        "wrong": {
+          "B": "Plasminogen is converted to plasmin, which breaks down fibrin in an established clot. The experiment measures residual active thrombin before any clot is being broken down.",
+          "C": "Activated protein C limits further thrombin generation by inactivating factors Va and VIIIa. The experiment starts with a fixed amount of thrombin already present.",
+          "D": "Protein S serves as a cofactor for activated protein C, which acts on factors Va and VIIIa upstream of thrombin.",
+          "E": "Tissue factor pathway inhibitor limits factor Xa and the tissue factor–VIIa pathway that initiates thrombin generation. The assay instead measures the inactivation of thrombin supplied at the outset."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Unfractionated heparin accelerates the inhibition of thrombin by antithrombin; a deficiency of antithrombin blunts the response to heparin.",
+          "page": 419,
+          "note": "The deficient response is also stated on First Aid 2026 p. 433."
+        },
+        {
+          "part": "right",
+          "statement": "At the same heparin concentration, less active thrombin remains after the protein is added.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "right",
+          "statement": "Restoring the missing antithrombin provides the cofactor that heparin needs; deficiency is consistent with the family history of venous thrombosis.",
+          "page": 433,
+          "note": "Heparin’s cofactor and the thrombin target appear on First Aid 2026 p. 419."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Plasminogen is converted to plasmin, which breaks down fibrin in an established clot.",
+          "page": 442
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The experiment measures residual active thrombin before any clot is being broken down.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Activated protein C limits further thrombin generation by inactivating factors Va and VIIIa.",
+          "page": 419
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The experiment starts with a fixed amount of thrombin already present.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Protein S serves as a cofactor for activated protein C, which acts on factors Va and VIIIa upstream of thrombin.",
+          "page": 419
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tissue factor pathway inhibitor limits factor Xa and the tissue factor–VIIa pathway that initiates thrombin generation.",
+          "page": null,
+          "note": "This inhibitor is not described in comparable detail on the First Aid cascade diagram. FDA mechanism: https://www.fda.gov/media/113954/download"
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The assay instead measures the inactivation of thrombin supplied at the outset.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q688",
+      "status": "approved",
+      "questionHash": "9f7a39bd1874c2219a37cc1da6e7fa5d91bf9cca7e14c11309f307b72e494af3",
+      "text": "Chédiak-Higashi syndrome links recurrent pyogenic infections, partial albinism, and giant leukocyte granules to abnormal intracellular organelle trafficking.\n\nWhy E is correct: The affected LYST protein regulates lysosomal trafficking. Giant granules in neutrophils provide the distinguishing clue when pigment dilution and recurrent infection occur together.\n\nWhy A is not correct: Impaired class switching produces a hyper-IgM pattern rather than the giant neutrophil granules seen here.\n\nWhy B is not correct: Complement deficiencies can cause recurrent infection; terminal complement deficiency particularly predisposes to invasive Neisseria disease. Complement activation is a separate process from formation of intracellular lysosomal granules.\n\nWhy C is not correct: Light chains are components of antibodies produced by B lymphocytes. A light-chain defect does not account for the giant granules and reduced pigmentation.\n\nWhy D is not correct: Defective neutrophil adhesion classically causes delayed cord separation, impaired pus formation, and neutrophilia. These features differ from the abscess and giant granules in this child.",
+      "parts": {
+        "point": "Chédiak-Higashi syndrome links recurrent pyogenic infections, partial albinism, and giant leukocyte granules to abnormal intracellular organelle trafficking.",
+        "right": "The affected LYST protein regulates lysosomal trafficking. Giant granules in neutrophils provide the distinguishing clue when pigment dilution and recurrent infection occur together.",
+        "wrong": {
+          "A": "Impaired class switching produces a hyper-IgM pattern rather than the giant neutrophil granules seen here.",
+          "B": "Complement deficiencies can cause recurrent infection; terminal complement deficiency particularly predisposes to invasive Neisseria disease. Complement activation is a separate process from formation of intracellular lysosomal granules.",
+          "C": "Light chains are components of antibodies produced by B lymphocytes. A light-chain defect does not account for the giant granules and reduced pigmentation.",
+          "D": "Defective neutrophil adhesion classically causes delayed cord separation, impaired pus formation, and neutrophilia. These features differ from the abscess and giant granules in this child."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Chédiak-Higashi syndrome links recurrent pyogenic infections, partial albinism, and giant leukocyte granules to abnormal intracellular organelle trafficking.",
+          "page": 115
+        },
+        {
+          "part": "right",
+          "statement": "The affected LYST protein regulates lysosomal trafficking.",
+          "page": 115
+        },
+        {
+          "part": "right",
+          "statement": "Giant granules in neutrophils provide the distinguishing clue when pigment dilution and recurrent infection occur together.",
+          "page": 115
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Impaired class switching produces a hyper-IgM pattern rather than the giant neutrophil granules seen here.",
+          "page": 115
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Complement deficiencies can cause recurrent infection; terminal complement deficiency particularly predisposes to invasive Neisseria disease.",
+          "page": 105
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Complement activation is a separate process from formation of intracellular lysosomal granules.",
+          "page": 115
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Light chains are components of antibodies produced by B lymphocytes.",
+          "page": 102
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A light-chain defect does not account for the giant granules and reduced pigmentation.",
+          "page": 115
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Defective neutrophil adhesion classically causes delayed cord separation, impaired pus formation, and neutrophilia.",
+          "page": 115
+        },
+        {
+          "part": "wrong.D",
+          "statement": "These features differ from the abscess and giant granules in this child.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q689",
+      "status": "approved",
+      "questionHash": "253f5161a4abd548984053660a9ac1a1a821be2bad47c800d99a454f965ae076",
+      "text": "Common variable immunodeficiency can cause recurrent sinus and lung infections when B cells fail to generate enough effective antibody. The same patients are susceptible to intestinal Giardia infection.\n\nWhy B is correct: Giardia infection can cause prolonged fatty diarrhea from malabsorption. A normal total B-cell count can coexist with deficient antibody production and a poor vaccine response in common variable immunodeficiency.\n\nWhy A is not correct: Delayed cord separation reflects defective neutrophil migration in leukocyte adhesion deficiency. It does not explain her poor specific antibody response.\n\nWhy C is not correct: Extensive, persistent viral warts suggest impaired cellular control of human papillomavirus. Her results chiefly demonstrate a defect in antibody production.\n\nWhy D is not correct: Persistent mucosal candidiasis beginning in infancy suggests impaired cellular antifungal immunity. Her recurrent bacterial respiratory infections and measured immunoglobulin concentrations identify humoral deficiency.\n\nWhy E is not correct: Recurrent invasive Neisseria infection suggests deficiency of a terminal complement component. That mechanism does not account for the marked decrease in multiple immunoglobulin classes.",
+      "parts": {
+        "point": "Common variable immunodeficiency can cause recurrent sinus and lung infections when B cells fail to generate enough effective antibody. The same patients are susceptible to intestinal Giardia infection.",
+        "right": "Giardia infection can cause prolonged fatty diarrhea from malabsorption. A normal total B-cell count can coexist with deficient antibody production and a poor vaccine response in common variable immunodeficiency.",
+        "wrong": {
+          "A": "Delayed cord separation reflects defective neutrophil migration in leukocyte adhesion deficiency. It does not explain her poor specific antibody response.",
+          "C": "Extensive, persistent viral warts suggest impaired cellular control of human papillomavirus. Her results chiefly demonstrate a defect in antibody production.",
+          "D": "Persistent mucosal candidiasis beginning in infancy suggests impaired cellular antifungal immunity. Her recurrent bacterial respiratory infections and measured immunoglobulin concentrations identify humoral deficiency.",
+          "E": "Recurrent invasive Neisseria infection suggests deficiency of a terminal complement component. That mechanism does not account for the marked decrease in multiple immunoglobulin classes."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Common variable immunodeficiency can cause recurrent sinus and lung infections when B cells fail to generate enough effective antibody.",
+          "page": 114
+        },
+        {
+          "part": "point",
+          "statement": "The same patients are susceptible to intestinal Giardia infection.",
+          "page": null,
+          "note": "First Aid 2026 p. 114 associates giardiasis explicitly with IgA deficiency. The CVID association was checked against a primary cohort: https://pmc.ncbi.nlm.nih.gov/articles/PMC9740678/"
+        },
+        {
+          "part": "right",
+          "statement": "Giardia infection can cause prolonged fatty diarrhea from malabsorption.",
+          "page": 152
+        },
+        {
+          "part": "right",
+          "statement": "A normal total B-cell count can coexist with deficient antibody production and a poor vaccine response in common variable immunodeficiency.",
+          "page": null,
+          "note": "The syndrome is on First Aid 2026 p. 114; the count and vaccine-response distinction are documented in the ICON consensus: https://pmc.ncbi.nlm.nih.gov/articles/PMC4869529/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Delayed cord separation reflects defective neutrophil migration in leukocyte adhesion deficiency.",
+          "page": 115
+        },
+        {
+          "part": "wrong.A",
+          "statement": "It does not explain her poor specific antibody response.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Extensive, persistent viral warts suggest impaired cellular control of human papillomavirus.",
+          "page": null,
+          "note": "CVID is described on First Aid 2026 p. 114, but this comparison is not made there. NIH Genetic Testing Registry cites NCI’s description of extensive HPV disease in WHIM syndrome: https://www.ncbi.nlm.nih.gov/gtr/conditions/C0472817/"
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Her results chiefly demonstrate a defect in antibody production.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Persistent mucosal candidiasis beginning in infancy suggests impaired cellular antifungal immunity.",
+          "page": 114,
+          "note": "The chronic mucocutaneous candidiasis entry describes deficient cellular immunity to Candida."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Her recurrent bacterial respiratory infections and measured immunoglobulin concentrations identify humoral deficiency.",
+          "page": 114
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Recurrent invasive Neisseria infection suggests deficiency of a terminal complement component.",
+          "page": 105
+        },
+        {
+          "part": "wrong.E",
+          "statement": "That mechanism does not account for the marked decrease in multiple immunoglobulin classes.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q690",
+      "status": "approved",
+      "questionHash": "971e3fad2014ea0cd8e312042ddfa52e59adae81d9a3667dcc063549c5f7dbab",
+      "text": "Varenicline is a partial agonist at neuronal nicotinic acetylcholine receptors, which allows it to reduce both withdrawal and the reward from smoking.\n\nWhy D is correct: In the absence of nicotine, varenicline produces enough receptor activation to reduce craving. When nicotine is present, occupation of the same receptors by a lower-efficacy agonist limits the response to nicotine.\n\nWhy A is not correct: Positive allosteric modulation would enhance the response to nicotine, opposite to the reduced reward in this case.\n\nWhy B is not correct: A competitive antagonist without intrinsic activity can block nicotine but cannot itself activate the receptor to provide partial substitution.\n\nWhy C is not correct: Irreversible blockade lowers the maximum response available to an agonist but provides no nicotinic stimulation to relieve withdrawal.\n\nWhy E is not correct: A full agonist can reach the maximum response of the preparation at a sufficient concentration. The smaller response at receptor saturation shows that this medication has lower intrinsic efficacy.",
+      "parts": {
+        "point": "Varenicline is a partial agonist at neuronal nicotinic acetylcholine receptors, which allows it to reduce both withdrawal and the reward from smoking.",
+        "right": "In the absence of nicotine, varenicline produces enough receptor activation to reduce craving. When nicotine is present, occupation of the same receptors by a lower-efficacy agonist limits the response to nicotine.",
+        "wrong": {
+          "A": "Positive allosteric modulation would enhance the response to nicotine, opposite to the reduced reward in this case.",
+          "B": "A competitive antagonist without intrinsic activity can block nicotine but cannot itself activate the receptor to provide partial substitution.",
+          "C": "Irreversible blockade lowers the maximum response available to an agonist but provides no nicotinic stimulation to relieve withdrawal.",
+          "E": "A full agonist can reach the maximum response of the preparation at a sufficient concentration. The smaller response at receptor saturation shows that this medication has lower intrinsic efficacy."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Varenicline is a partial agonist at neuronal nicotinic acetylcholine receptors, which allows it to reduce both withdrawal and the reward from smoking.",
+          "page": 594
+        },
+        {
+          "part": "right",
+          "statement": "In the absence of nicotine, varenicline produces enough receptor activation to reduce craving.",
+          "page": 594
+        },
+        {
+          "part": "right",
+          "statement": "When nicotine is present, occupation of the same receptors by a lower-efficacy agonist limits the response to nicotine.",
+          "page": 232,
+          "note": "Varenicline’s effect on reward is on First Aid 2026 p. 594."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Positive allosteric modulation would enhance the response to nicotine, opposite to the reduced reward in this case.",
+          "page": null,
+          "note": "Mechanistic interpretation of positive modulation applied to the vignette; First Aid 2026 p. 594 instead identifies partial agonism."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A competitive antagonist without intrinsic activity can block nicotine but cannot itself activate the receptor to provide partial substitution.",
+          "page": 233
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Irreversible blockade lowers the maximum response available to an agonist but provides no nicotinic stimulation to relieve withdrawal.",
+          "page": 233,
+          "note": "The role of partial stimulation in smoking cessation was also checked on First Aid 2026 p. 594."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A full agonist can reach the maximum response of the preparation at a sufficient concentration.",
+          "page": 232
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The smaller response at receptor saturation shows that this medication has lower intrinsic efficacy.",
+          "page": 232
+        }
+      ]
+    },
+    {
+      "id": "q691",
+      "status": "approved",
+      "questionHash": "c488a97282f9c65cc68f02d76357f43939f80aea91841a2a79d334bbf74d34fd",
+      "text": "Fever, diffuse rigidity, unstable vital signs and a rise in creatine kinase after an antipsychotic indicate neuroleptic malignant syndrome.\n\nWhy B is correct: Haloperidol is a potent dopamine D2 receptor blocker. The delayed combination of generalized rigidity, hyperthermia, and autonomic instability after exposure is characteristic of this adverse effect.\n\nWhy A is not correct: Antimuscarinic toxicity can cause hyperthermia and confusion, but typically produces dry skin rather than profuse sweating.\n\nWhy C is not correct: Drugs that enhance GABA signaling are generally sedating; benzodiazepines are used to treat agitation in neuroleptic malignant syndrome.\n\nWhy D is not correct: Ketamine blocks NMDA receptors and causes dissociative anesthesia. The medication exposure and sustained rigidity here point to dopamine blockade.\n\nWhy E is not correct: Excess serotonergic activity can also cause fever and agitation, but clonus and hyperreflexia favor serotonin toxicity. The exposure here is haloperidol, and marked uniform rigidity is the motor finding.",
+      "parts": {
+        "point": "Fever, diffuse rigidity, unstable vital signs and a rise in creatine kinase after an antipsychotic indicate neuroleptic malignant syndrome.",
+        "right": "Haloperidol is a potent dopamine D2 receptor blocker. The delayed combination of generalized rigidity, hyperthermia, and autonomic instability after exposure is characteristic of this adverse effect.",
+        "wrong": {
+          "A": "Antimuscarinic toxicity can cause hyperthermia and confusion, but typically produces dry skin rather than profuse sweating.",
+          "C": "Drugs that enhance GABA signaling are generally sedating; benzodiazepines are used to treat agitation in neuroleptic malignant syndrome.",
+          "D": "Ketamine blocks NMDA receptors and causes dissociative anesthesia. The medication exposure and sustained rigidity here point to dopamine blockade.",
+          "E": "Excess serotonergic activity can also cause fever and agitation, but clonus and hyperreflexia favor serotonin toxicity. The exposure here is haloperidol, and marked uniform rigidity is the motor finding."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fever, diffuse rigidity, unstable vital signs and a rise in creatine kinase after an antipsychotic indicate neuroleptic malignant syndrome.",
+          "page": 587
+        },
+        {
+          "part": "right",
+          "statement": "Haloperidol is a potent dopamine D2 receptor blocker.",
+          "page": 591
+        },
+        {
+          "part": "right",
+          "statement": "The delayed combination of generalized rigidity, hyperthermia, and autonomic instability after exposure is characteristic of this adverse effect.",
+          "page": 587
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Antimuscarinic toxicity can cause hyperthermia and confusion, but typically produces dry skin rather than profuse sweating.",
+          "page": 240
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Drugs that enhance GABA signaling are generally sedating; benzodiazepines are used to treat agitation in neuroleptic malignant syndrome.",
+          "page": 587,
+          "note": "The sedative properties of GABA-enhancing drugs are also described on First Aid 2026 p. 562."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ketamine blocks NMDA receptors and causes dissociative anesthesia.",
+          "page": 565
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The medication exposure and sustained rigidity here point to dopamine blockade.",
+          "page": 591
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Excess serotonergic activity can also cause fever and agitation, but clonus and hyperreflexia favor serotonin toxicity.",
+          "page": 587
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The exposure here is haloperidol, and marked uniform rigidity is the motor finding.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q692",
+      "status": "approved",
+      "questionHash": "18198a00e5aa64c95ae08843dced3e247c944f3825ee2861afc5c91e4b93a6e7",
+      "text": "A low CSF glucose concentration despite normal blood glucose can reflect impaired GLUT1-mediated entry of glucose across the blood-brain barrier.\n\nWhy B is correct: GLUT1 on brain capillary endothelial cells supplies glucose to the developing brain. A ketogenic diet provides an alternative cerebral fuel and can improve seizures caused by this transport defect.\n\nWhy A is not correct: Adipocytes use insulin-responsive GLUT4 for glucose uptake. The glucose shortfall in this child is on the brain side of the circulation.\n\nWhy C is not correct: Hepatocytes use GLUT2 for bidirectional glucose transport. The liver is maintaining a normal circulating glucose concentration in this vignette.\n\nWhy D is not correct: Intestinal epithelial cells absorb glucose from the gut lumen using sodium-coupled transport. The blood already contains glucose at a normal concentration, localizing the deficit downstream of absorption.\n\nWhy E is not correct: Skeletal muscle takes up glucose through insulin-responsive GLUT4. A muscle uptake defect would not selectively impair delivery across cerebral capillaries.",
+      "parts": {
+        "point": "A low CSF glucose concentration despite normal blood glucose can reflect impaired GLUT1-mediated entry of glucose across the blood-brain barrier.",
+        "right": "GLUT1 on brain capillary endothelial cells supplies glucose to the developing brain. A ketogenic diet provides an alternative cerebral fuel and can improve seizures caused by this transport defect.",
+        "wrong": {
+          "A": "Adipocytes use insulin-responsive GLUT4 for glucose uptake. The glucose shortfall in this child is on the brain side of the circulation.",
+          "C": "Hepatocytes use GLUT2 for bidirectional glucose transport. The liver is maintaining a normal circulating glucose concentration in this vignette.",
+          "D": "Intestinal epithelial cells absorb glucose from the gut lumen using sodium-coupled transport. The blood already contains glucose at a normal concentration, localizing the deficit downstream of absorption.",
+          "E": "Skeletal muscle takes up glucose through insulin-responsive GLUT4. A muscle uptake defect would not selectively impair delivery across cerebral capillaries."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A low CSF glucose concentration despite normal blood glucose can reflect impaired GLUT1-mediated entry of glucose across the blood-brain barrier.",
+          "page": null,
+          "note": "First Aid 2026 p. 338 lists GLUT1 in the brain but does not describe this syndrome in this detail. GeneReviews: https://www.ncbi.nlm.nih.gov/books/NBK1430/"
+        },
+        {
+          "part": "right",
+          "statement": "GLUT1 on brain capillary endothelial cells supplies glucose to the developing brain.",
+          "page": null,
+          "note": "First Aid 2026 p. 338 lists GLUT1 in the brain but does not describe this syndrome in this detail. GeneReviews: https://www.ncbi.nlm.nih.gov/books/NBK1430/"
+        },
+        {
+          "part": "right",
+          "statement": "A ketogenic diet provides an alternative cerebral fuel and can improve seizures caused by this transport defect.",
+          "page": null,
+          "note": "First Aid 2026 p. 338 lists GLUT1 in the brain but does not describe this syndrome in this detail. GeneReviews: https://www.ncbi.nlm.nih.gov/books/NBK1430/"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adipocytes use insulin-responsive GLUT4 for glucose uptake.",
+          "page": 338
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The glucose shortfall in this child is on the brain side of the circulation.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hepatocytes use GLUT2 for bidirectional glucose transport.",
+          "page": 338
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The liver is maintaining a normal circulating glucose concentration in this vignette.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Intestinal epithelial cells absorb glucose from the gut lumen using sodium-coupled transport.",
+          "page": 338
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The blood already contains glucose at a normal concentration, localizing the deficit downstream of absorption.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Skeletal muscle takes up glucose through insulin-responsive GLUT4.",
+          "page": 338
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A muscle uptake defect would not selectively impair delivery across cerebral capillaries.",
+          "page": null,
+          "note": "First Aid 2026 p. 338 lists GLUT1 in the brain but does not describe this syndrome in this detail. GeneReviews: https://www.ncbi.nlm.nih.gov/books/NBK1430/"
+        }
+      ]
+    },
+    {
+      "id": "q693",
+      "status": "approved",
+      "questionHash": "10919f9a32d62bf26a380459ec406d57ba101bda14b21187e874cb42dd929c53",
+      "text": "Generalized anxiety disorder involves excessive, difficult-to-control worry about several areas of life on most days for at least six months.\n\nWhy B is correct: Her worry moves between ordinary family, occupational, and financial concerns over ten months. Irritability, insomnia, and difficulty concentrating are three associated symptoms that support the diagnosis in an adult.\n\nWhy A is not correct: Adjustment disorder follows an identifiable stressor, with symptoms beginning within three months of it. No single precipitating event explains the changing concerns here.\n\nWhy C is not correct: Illness anxiety disorder is organized around the fear of having or acquiring a serious disease. The patient is focused on several everyday problems.\n\nWhy D is not correct: Obsessive-compulsive disorder features intrusive obsessions, compulsions, or both. She describes continuous worries about everyday events rather than intrusive obsessions or a need to neutralize them.\n\nWhy E is not correct: Panic disorder involves recurrent unexpected surges of intense fear followed by persistent concern or a change in behavior. Her symptoms are sustained, without discrete attacks.",
+      "parts": {
+        "point": "Generalized anxiety disorder involves excessive, difficult-to-control worry about several areas of life on most days for at least six months.",
+        "right": "Her worry moves between ordinary family, occupational, and financial concerns over ten months. Irritability, insomnia, and difficulty concentrating are three associated symptoms that support the diagnosis in an adult.",
+        "wrong": {
+          "A": "Adjustment disorder follows an identifiable stressor, with symptoms beginning within three months of it. No single precipitating event explains the changing concerns here.",
+          "C": "Illness anxiety disorder is organized around the fear of having or acquiring a serious disease. The patient is focused on several everyday problems.",
+          "D": "Obsessive-compulsive disorder features intrusive obsessions, compulsions, or both. She describes continuous worries about everyday events rather than intrusive obsessions or a need to neutralize them.",
+          "E": "Panic disorder involves recurrent unexpected surges of intense fear followed by persistent concern or a change in behavior. Her symptoms are sustained, without discrete attacks."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Generalized anxiety disorder involves excessive, difficult-to-control worry about several areas of life on most days for at least six months.",
+          "page": 580
+        },
+        {
+          "part": "right",
+          "statement": "Her worry moves between ordinary family, occupational, and financial concerns over ten months.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "right",
+          "statement": "Irritability, insomnia, and difficulty concentrating are three associated symptoms that support the diagnosis in an adult.",
+          "page": 580
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adjustment disorder follows an identifiable stressor, with symptoms beginning within three months of it.",
+          "page": 581
+        },
+        {
+          "part": "wrong.A",
+          "statement": "No single precipitating event explains the changing concerns here.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Illness anxiety disorder is organized around the fear of having or acquiring a serious disease.",
+          "page": 583
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The patient is focused on several everyday problems.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Obsessive-compulsive disorder features intrusive obsessions, compulsions, or both.",
+          "page": 580
+        },
+        {
+          "part": "wrong.D",
+          "statement": "She describes continuous worries about everyday events rather than intrusive obsessions or a need to neutralize them.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Panic disorder involves recurrent unexpected surges of intense fear followed by persistent concern or a change in behavior.",
+          "page": 580
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Her symptoms are sustained, without discrete attacks.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q694",
+      "status": "approved",
+      "questionHash": "3917c30a85e6d7360ae198e8f19153391b0045d515f0d79144b651112283b8f8",
+      "text": "New central visual distortion in an older person with drusen suggests conversion to neovascular age-related macular degeneration.\n\nWhy E is correct: Straight lines bow around the center of the right-eye grid while the surrounding lines remain regular. Fragile new choroidal vessels beneath the macula can leak or bleed, producing rapid central visual change.\n\nWhy A is not correct: Bone-spicule pigmentation and narrowed retinal vessels characterize retinitis pigmentosa, which typically begins with impaired night vision and peripheral field loss.\n\nWhy B is not correct: Papilledema produces swollen optic discs, usually in both eyes, in response to increased intracranial pressure. The localized central distortion here points to the macula.\n\nWhy C is not correct: Retinal venous occlusion causes engorged veins and widespread intraretinal hemorrhages. The earlier drusen and new focal distortion favor a macular process.\n\nWhy D is not correct: Central retinal artery occlusion typically causes sudden substantial monocular visual loss with retinal pallor and a cherry-red fovea. The slower change in reading vision and warped central grid fit macular disease.",
+      "parts": {
+        "point": "New central visual distortion in an older person with drusen suggests conversion to neovascular age-related macular degeneration.",
+        "right": "Straight lines bow around the center of the right-eye grid while the surrounding lines remain regular. Fragile new choroidal vessels beneath the macula can leak or bleed, producing rapid central visual change.",
+        "wrong": {
+          "A": "Bone-spicule pigmentation and narrowed retinal vessels characterize retinitis pigmentosa, which typically begins with impaired night vision and peripheral field loss.",
+          "B": "Papilledema produces swollen optic discs, usually in both eyes, in response to increased intracranial pressure. The localized central distortion here points to the macula.",
+          "C": "Retinal venous occlusion causes engorged veins and widespread intraretinal hemorrhages. The earlier drusen and new focal distortion favor a macular process.",
+          "D": "Central retinal artery occlusion typically causes sudden substantial monocular visual loss with retinal pallor and a cherry-red fovea. The slower change in reading vision and warped central grid fit macular disease."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "New central visual distortion in an older person with drusen suggests conversion to neovascular age-related macular degeneration.",
+          "page": 552
+        },
+        {
+          "part": "right",
+          "statement": "Straight lines bow around the center of the right-eye grid while the surrounding lines remain regular.",
+          "page": null,
+          "note": "Observation or inference specific to the original vignette or exhibit."
+        },
+        {
+          "part": "right",
+          "statement": "Fragile new choroidal vessels beneath the macula can leak or bleed, producing rapid central visual change.",
+          "page": 552
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bone-spicule pigmentation and narrowed retinal vessels characterize retinitis pigmentosa, which typically begins with impaired night vision and peripheral field loss.",
+          "page": 552
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Papilledema produces swollen optic discs, usually in both eyes, in response to increased intracranial pressure.",
+          "page": 553
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The localized central distortion here points to the macula.",
+          "page": 552
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Retinal venous occlusion causes engorged veins and widespread intraretinal hemorrhages.",
+          "page": 552
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The earlier drusen and new focal distortion favor a macular process.",
+          "page": 552
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Central retinal artery occlusion typically causes sudden substantial monocular visual loss with retinal pallor and a cherry-red fovea.",
+          "page": 552
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The slower change in reading vision and warped central grid fit macular disease.",
+          "page": 552
+        }
+      ]
+    },
+    {
+      "id": "q695",
+      "status": "approved",
+      "questionHash": "7eb5f667e615feb4e698ac4eec75ec01ed281e66c7b9fb0d17643ec69328afd7",
+      "text": "The edges of the original wound distinguish a keloid, which grows beyond them, from a hypertrophic scar, which stays within them.\n\nWhy E is correct: Transforming growth factor beta promotes fibrosis during repair. Excess signaling is associated with the excessive, disorganized collagen of a keloid.\n\nWhy A is not correct: Interferon gamma activates macrophages and supports granuloma formation. That would explain a collection of activated macrophages better than the collagen bundles in this biopsy.\n\nWhy B is not correct: Interleukin-2 stimulates proliferation of T cells. The bulk of this lesion is accumulated extracellular matrix.\n\nWhy C is not correct: Interleukin-5 promotes eosinophil growth and differentiation. The biopsy instead shows disorganized scar tissue.\n\nWhy D is not correct: Interleukin-8 attracts neutrophils. It helps recruit inflammatory cells early in wound healing, whereas the finding months later is excessive scar formation.",
+      "parts": {
+        "wrong": {
+          "A": "Interferon gamma activates macrophages and supports granuloma formation. That would explain a collection of activated macrophages better than the collagen bundles in this biopsy.",
+          "B": "Interleukin-2 stimulates proliferation of T cells. The bulk of this lesion is accumulated extracellular matrix.",
+          "C": "Interleukin-5 promotes eosinophil growth and differentiation. The biopsy instead shows disorganized scar tissue.",
+          "D": "Interleukin-8 attracts neutrophils. It helps recruit inflammatory cells early in wound healing, whereas the finding months later is excessive scar formation."
+        },
+        "point": "The edges of the original wound distinguish a keloid, which grows beyond them, from a hypertrophic scar, which stays within them.",
+        "right": "Transforming growth factor beta promotes fibrosis during repair. Excess signaling is associated with the excessive, disorganized collagen of a keloid."
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The edges of the original wound distinguish a keloid, which grows beyond them, from a hypertrophic scar, which stays within them.",
+          "page": 214
+        },
+        {
+          "part": "right",
+          "statement": "Transforming growth factor beta promotes fibrosis during repair.",
+          "page": 212
+        },
+        {
+          "part": "right",
+          "statement": "Excess signaling is associated with the excessive, disorganized collagen of a keloid.",
+          "page": 214
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Interferon gamma activates macrophages and supports granuloma formation.",
+          "page": 106
+        },
+        {
+          "part": "wrong.A",
+          "statement": "That would explain a collection of activated macrophages better than the collagen bundles in this biopsy.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Interleukin-2 stimulates proliferation of T cells.",
+          "page": 106
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The bulk of this lesion is accumulated extracellular matrix.",
+          "page": 214
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Interleukin-5 promotes eosinophil growth and differentiation.",
+          "page": 106
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The biopsy instead shows disorganized scar tissue.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Interleukin-8 attracts neutrophils.",
+          "page": 106
+        },
+        {
+          "part": "wrong.D",
+          "statement": "It helps recruit inflammatory cells early in wound healing, whereas the finding months later is excessive scar formation.",
+          "page": 212
+        }
+      ]
+    },
+    {
+      "id": "q696",
+      "status": "approved",
+      "questionHash": "8b2c0e1c96fdf8c855390e64be97dd572687ef522618ac659144c2269bb9aefe",
+      "text": "In skeletal muscle, depolarization can release calcium already stored in the sarcoplasmic reticulum through a mechanical link at the T tubule. In ventricular muscle, calcium entry from outside the cell normally triggers that release.\n\nWhy D is correct: Cell X retains its rapid rise in cytosolic calcium immediately after the external supply is removed. The skeletal muscle dihydropyridine receptor senses voltage and mechanically opens the adjacent ryanodine receptor, releasing stored calcium.\n\nWhy A is not correct: Calcium entering through L-type channels triggers release from cardiac sarcoplasmic stores. This mechanism fits cell Y, whose response collapses when the bath contains no calcium.\n\nWhy B is not correct: At the neuromuscular junction, acetylcholine opens nicotinic receptors on the muscle end plate. Direct electrical stimulation of the isolated cell bypasses the neuromuscular junction.\n\nWhy C is not correct: The sarcoplasmic reticulum calcium ATPase resequesters calcium during relaxation. Slowing this return would prolong an existing response without supplying the normal voltage-triggered release shown here.\n\nWhy E is not correct: Inositol trisphosphate mobilizes intracellular calcium in receptor-mediated signaling. The skeletal muscle voltage sensor instead opens a ryanodine receptor during excitation–contraction coupling.",
+      "parts": {
+        "wrong": {
+          "A": "Calcium entering through L-type channels triggers release from cardiac sarcoplasmic stores. This mechanism fits cell Y, whose response collapses when the bath contains no calcium.",
+          "B": "At the neuromuscular junction, acetylcholine opens nicotinic receptors on the muscle end plate. Direct electrical stimulation of the isolated cell bypasses the neuromuscular junction.",
+          "C": "The sarcoplasmic reticulum calcium ATPase resequesters calcium during relaxation. Slowing this return would prolong an existing response without supplying the normal voltage-triggered release shown here.",
+          "E": "Inositol trisphosphate mobilizes intracellular calcium in receptor-mediated signaling. The skeletal muscle voltage sensor instead opens a ryanodine receptor during excitation–contraction coupling."
+        },
+        "point": "In skeletal muscle, depolarization can release calcium already stored in the sarcoplasmic reticulum through a mechanical link at the T tubule. In ventricular muscle, calcium entry from outside the cell normally triggers that release.",
+        "right": "Cell X retains its rapid rise in cytosolic calcium immediately after the external supply is removed. The skeletal muscle dihydropyridine receptor senses voltage and mechanically opens the adjacent ryanodine receptor, releasing stored calcium."
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In skeletal muscle, depolarization can release calcium already stored in the sarcoplasmic reticulum through a mechanical link at the T tubule.",
+          "page": 459
+        },
+        {
+          "part": "point",
+          "statement": "In ventricular muscle, calcium entry from outside the cell normally triggers that release.",
+          "page": 296
+        },
+        {
+          "part": "right",
+          "statement": "Cell X retains its rapid rise in cytosolic calcium immediately after the external supply is removed.",
+          "page": null,
+          "note": "Interpretation of the original tracing supplied with this question."
+        },
+        {
+          "part": "right",
+          "statement": "The skeletal muscle dihydropyridine receptor senses voltage and mechanically opens the adjacent ryanodine receptor, releasing stored calcium.",
+          "page": 459
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Calcium entering through L-type channels triggers release from cardiac sarcoplasmic stores.",
+          "page": 296
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This mechanism fits cell Y, whose response collapses when the bath contains no calcium.",
+          "page": null,
+          "note": "Interpretation of the original tracing supplied with this question."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "At the neuromuscular junction, acetylcholine opens nicotinic receptors on the muscle end plate.",
+          "page": 459
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Direct electrical stimulation of the isolated cell bypasses the neuromuscular junction.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The sarcoplasmic reticulum calcium ATPase resequesters calcium during relaxation.",
+          "page": 459
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Slowing this return would prolong an existing response without supplying the normal voltage-triggered release shown here.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Inositol trisphosphate mobilizes intracellular calcium in receptor-mediated signaling.",
+          "page": 237
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The skeletal muscle voltage sensor instead opens a ryanodine receptor during excitation–contraction coupling.",
+          "page": 459
+        }
+      ]
+    },
+    {
+      "id": "q697",
+      "status": "approved",
+      "questionHash": "4438b801a6b15ccb77d1f39c9d26de649e4639487221a92da41a597d7fc6f20b",
+      "text": "At doses selective for COX-2, celecoxib reduces prostacyclin production while largely preserving platelet thromboxane production.\n\nWhy B is correct: Vascular endothelial cells express COX-2, whereas platelet thromboxane synthesis depends on COX-1. This difference accounts for the fall in prostacyclin with little change in platelet thromboxane.\n\nWhy A is not correct: A fall in both products is compatible with inhibition of both cyclooxygenase isoforms. Celecoxib at the specified dose largely spares the platelet pathway.\n\nWhy C is not correct: Lower platelet thromboxane with preserved vascular prostacyclin reverses the expected pattern of selective COX-2 inhibition. Platelets depend on COX-1 to make thromboxane.\n\nWhy D is not correct: Preserved platelet thromboxane is expected, but treatment should still lower prostacyclin production.",
+      "parts": {
+        "wrong": {
+          "A": "A fall in both products is compatible with inhibition of both cyclooxygenase isoforms. Celecoxib at the specified dose largely spares the platelet pathway.",
+          "C": "Lower platelet thromboxane with preserved vascular prostacyclin reverses the expected pattern of selective COX-2 inhibition. Platelets depend on COX-1 to make thromboxane.",
+          "D": "Preserved platelet thromboxane is expected, but treatment should still lower prostacyclin production."
+        },
+        "point": "At doses selective for COX-2, celecoxib reduces prostacyclin production while largely preserving platelet thromboxane production.",
+        "right": "Vascular endothelial cells express COX-2, whereas platelet thromboxane synthesis depends on COX-1. This difference accounts for the fall in prostacyclin with little change in platelet thromboxane."
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "At doses selective for COX-2, celecoxib reduces prostacyclin production while largely preserving platelet thromboxane production.",
+          "page": null,
+          "note": "The site-specific human result was checked against McAdam et al., https://pmc.ncbi.nlm.nih.gov/articles/PMC15129/."
+        },
+        {
+          "part": "right",
+          "statement": "Vascular endothelial cells express COX-2, whereas platelet thromboxane synthesis depends on COX-1.",
+          "page": 496
+        },
+        {
+          "part": "right",
+          "statement": "This difference accounts for the fall in prostacyclin with little change in platelet thromboxane.",
+          "page": null,
+          "note": "The site-specific human result was checked against McAdam et al., https://pmc.ncbi.nlm.nih.gov/articles/PMC15129/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A fall in both products is compatible with inhibition of both cyclooxygenase isoforms.",
+          "page": null,
+          "note": "The site-specific human result was checked against McAdam et al., https://pmc.ncbi.nlm.nih.gov/articles/PMC15129/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Celecoxib at the specified dose largely spares the platelet pathway.",
+          "page": 496
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lower platelet thromboxane with preserved vascular prostacyclin reverses the expected pattern of selective COX-2 inhibition.",
+          "page": null,
+          "note": "The site-specific human result was checked against McAdam et al., https://pmc.ncbi.nlm.nih.gov/articles/PMC15129/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Platelets depend on COX-1 to make thromboxane.",
+          "page": 496
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Preserved platelet thromboxane is expected, but treatment should still lower prostacyclin production.",
+          "page": null,
+          "note": "The site-specific human result was checked against McAdam et al., https://pmc.ncbi.nlm.nih.gov/articles/PMC15129/."
+        }
+      ]
+    },
+    {
+      "id": "q698",
+      "status": "approved",
+      "questionHash": "bdb4d4bbffda1302f8c91cb1350726583e25be1b47c068ea3305002b70663e1b",
+      "text": "Acute knee inflammation in an older adult with cartilage calcification suggests calcium pyrophosphate crystal deposition.\n\nWhy C is correct: Calcium pyrophosphate crystals are typically rhomboid, and those showing birefringence are weakly positive. With the crystal parallel to the slow axis, positive birefringence appears blue.\n\nWhy A is not correct: Blue in the parallel position fits positive birefringence, but the characteristic calcium pyrophosphate crystal is rhomboid.\n\nWhy B is not correct: Needle-shaped crystals that appear yellow in the parallel position are characteristic of monosodium urate in gout.\n\nWhy D is not correct: The shape fits calcium pyrophosphate, but a positively birefringent crystal appears yellow when perpendicular to the slow axis and blue when parallel.",
+      "parts": {
+        "wrong": {
+          "A": "Blue in the parallel position fits positive birefringence, but the characteristic calcium pyrophosphate crystal is rhomboid.",
+          "B": "Needle-shaped crystals that appear yellow in the parallel position are characteristic of monosodium urate in gout.",
+          "D": "The shape fits calcium pyrophosphate, but a positively birefringent crystal appears yellow when perpendicular to the slow axis and blue when parallel."
+        },
+        "point": "Acute knee inflammation in an older adult with cartilage calcification suggests calcium pyrophosphate crystal deposition.",
+        "right": "Calcium pyrophosphate crystals are typically rhomboid, and those showing birefringence are weakly positive. With the crystal parallel to the slow axis, positive birefringence appears blue."
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Acute knee inflammation in an older adult with cartilage calcification suggests calcium pyrophosphate crystal deposition.",
+          "page": 473
+        },
+        {
+          "part": "right",
+          "statement": "Calcium pyrophosphate crystals are typically rhomboid, and those showing birefringence are weakly positive.",
+          "page": 473
+        },
+        {
+          "part": "right",
+          "statement": "With the crystal parallel to the slow axis, positive birefringence appears blue.",
+          "page": 473
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Blue in the parallel position fits positive birefringence, but the characteristic calcium pyrophosphate crystal is rhomboid.",
+          "page": 473
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Needle-shaped crystals that appear yellow in the parallel position are characteristic of monosodium urate in gout.",
+          "page": 473
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The shape fits calcium pyrophosphate, but a positively birefringent crystal appears yellow when perpendicular to the slow axis and blue when parallel.",
+          "page": 473
+        }
+      ]
+    },
+    {
+      "id": "q699",
+      "status": "approved",
+      "questionHash": "3775a032a15bd1afda57f3cd904b5c9c65556fd6f5a6279d8373c6dd8b922eda",
+      "text": "A drug that dissociates slowly from ventricular sodium channels can slow conduction more at faster heart rates.\n\nWhy D is correct: On treatment, the QRS widens progressively as heart rate increases, while the pretreatment values stay close together. With less time in diastole between beats, fewer blocked sodium channels recover. The next wave of ventricular depolarization therefore travels more slowly. This use-dependent conduction delay is characteristic of class IC antiarrhythmics such as flecainide.\n\nWhy A is not correct: Fast dissociation allows more sodium channels to recover before the next beat. The pronounced widening at higher rates instead favors a drug that remains bound for longer.\n\nWhy B is not correct: Nodal calcium channels support the upstroke in the atrioventricular node. Slower conduction there prolongs the PR interval, whereas the graph measures duration of ventricular depolarization.\n\nWhy C is not correct: Outward potassium current drives phase 3 ventricular repolarization. Blocking this current primarily prolongs repolarization and the QT interval.\n\nWhy E is not correct: The pacemaker current contributes to diastolic depolarization in the sinus node. Its suppression can slow the heart rate, but the graph compares QRS duration at matched rates.",
+      "parts": {
+        "wrong": {
+          "A": "Fast dissociation allows more sodium channels to recover before the next beat. The pronounced widening at higher rates instead favors a drug that remains bound for longer.",
+          "B": "Nodal calcium channels support the upstroke in the atrioventricular node. Slower conduction there prolongs the PR interval, whereas the graph measures duration of ventricular depolarization.",
+          "C": "Outward potassium current drives phase 3 ventricular repolarization. Blocking this current primarily prolongs repolarization and the QT interval.",
+          "E": "The pacemaker current contributes to diastolic depolarization in the sinus node. Its suppression can slow the heart rate, but the graph compares QRS duration at matched rates."
+        },
+        "point": "A drug that dissociates slowly from ventricular sodium channels can slow conduction more at faster heart rates.",
+        "right": "On treatment, the QRS widens progressively as heart rate increases, while the pretreatment values stay close together. With less time in diastole between beats, fewer blocked sodium channels recover. The next wave of ventricular depolarization therefore travels more slowly. This use-dependent conduction delay is characteristic of class IC antiarrhythmics such as flecainide."
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A drug that dissociates slowly from ventricular sodium channels can slow conduction more at faster heart rates.",
+          "page": 326
+        },
+        {
+          "part": "right",
+          "statement": "On treatment, the QRS widens progressively as heart rate increases, while the pretreatment values stay close together.",
+          "page": null,
+          "note": "Interpretation of the original tracing supplied with this question."
+        },
+        {
+          "part": "right",
+          "statement": "With less time in diastole between beats, fewer blocked sodium channels recover. The next wave of ventricular depolarization therefore travels more slowly.",
+          "page": 326
+        },
+        {
+          "part": "right",
+          "statement": "This use-dependent conduction delay is characteristic of class IC antiarrhythmics such as flecainide.",
+          "page": 327
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Fast dissociation allows more sodium channels to recover before the next beat.",
+          "page": 326
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The pronounced widening at higher rates instead favors a drug that remains bound for longer.",
+          "page": 326
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Nodal calcium channels support the upstroke in the atrioventricular node.",
+          "page": 296
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Slower conduction there prolongs the PR interval, whereas the graph measures duration of ventricular depolarization.",
+          "page": 328
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Outward potassium current drives phase 3 ventricular repolarization.",
+          "page": 296
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Blocking this current primarily prolongs repolarization and the QT interval.",
+          "page": 328
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The pacemaker current contributes to diastolic depolarization in the sinus node.",
+          "page": 296
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Its suppression can slow the heart rate, but the graph compares QRS duration at matched rates.",
+          "page": null,
+          "note": "Interpretation of the original tracing supplied with this question."
+        }
+      ]
+    },
+    {
+      "id": "q700",
+      "status": "approved",
+      "questionHash": "d50e9b985d1350e864090e75ad002fae4ff3b50bae12641d86a9ebe00f37500e",
+      "text": "A midsystolic click followed by a late systolic murmur at the apex suggests mitral valve prolapse. When the left ventricle fills less, the click moves toward the first heart sound.\n\nWhy B is correct: In recording Y the click occurs earlier and the murmur occupies a larger fraction of systole. At a smaller end-diastolic volume the mitral leaflets prolapse earlier during contraction, so regurgitant flow occupies a larger fraction of systole.\n\nWhy A is not correct: A lower end-diastolic volume is consistent with earlier prolapse. In recording Y, the click and ensuing murmur occupy a larger fraction of the interval between the first and second heart sounds.\n\nWhy C is not correct: Greater ventricular filling delays leaflet prolapse. With later prolapse, the murmur would occupy a smaller fraction of systole. Recording Y shows the opposite change.\n\nWhy D is not correct: The murmur occupies a larger fraction of systole in recording Y. An increase in end-diastolic volume would move the click later and reduce the fraction of systole with regurgitant flow.",
+      "parts": {
+        "wrong": {
+          "A": "A lower end-diastolic volume is consistent with earlier prolapse. In recording Y, the click and ensuing murmur occupy a larger fraction of the interval between the first and second heart sounds.",
+          "C": "Greater ventricular filling delays leaflet prolapse. With later prolapse, the murmur would occupy a smaller fraction of systole. Recording Y shows the opposite change.",
+          "D": "The murmur occupies a larger fraction of systole in recording Y. An increase in end-diastolic volume would move the click later and reduce the fraction of systole with regurgitant flow."
+        },
+        "point": "A midsystolic click followed by a late systolic murmur at the apex suggests mitral valve prolapse. When the left ventricle fills less, the click moves toward the first heart sound.",
+        "right": "In recording Y the click occurs earlier and the murmur occupies a larger fraction of systole. At a smaller end-diastolic volume the mitral leaflets prolapse earlier during contraction, so regurgitant flow occupies a larger fraction of systole."
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A midsystolic click followed by a late systolic murmur at the apex suggests mitral valve prolapse.",
+          "page": 295
+        },
+        {
+          "part": "point",
+          "statement": "When the left ventricle fills less, the click moves toward the first heart sound.",
+          "page": 294
+        },
+        {
+          "part": "right",
+          "statement": "In recording Y the click occurs earlier and the murmur occupies a larger fraction of systole.",
+          "page": null,
+          "note": "Interpretation of the original tracing supplied with this question."
+        },
+        {
+          "part": "right",
+          "statement": "At a smaller end-diastolic volume the mitral leaflets prolapse earlier during contraction, so regurgitant flow occupies a larger fraction of systole.",
+          "page": 294
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A lower end-diastolic volume is consistent with earlier prolapse.",
+          "page": 294
+        },
+        {
+          "part": "wrong.A",
+          "statement": "In recording Y, the click and ensuing murmur occupy a larger fraction of the interval between the first and second heart sounds.",
+          "page": null,
+          "note": "Interpretation of the original tracing supplied with this question."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Greater ventricular filling delays leaflet prolapse.",
+          "page": 294
+        },
+        {
+          "part": "wrong.C",
+          "statement": "With later prolapse, the murmur would occupy a smaller fraction of systole. Recording Y shows the opposite change.",
+          "page": null,
+          "note": "Interpretation of the original tracing supplied with this question."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The murmur occupies a larger fraction of systole in recording Y.",
+          "page": null,
+          "note": "Interpretation of the original tracing supplied with this question."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An increase in end-diastolic volume would move the click later and reduce the fraction of systole with regurgitant flow.",
+          "page": 294
+        }
+      ]
+    },
+    {
+      "id": "q701",
+      "status": "approved",
+      "questionHash": "9c2c41a77ee311c0a5a486abfe47b24a9c14f9787f7b87a7f0cb892a1249eb5e",
+      "text": "When unexplained systolic heart failure develops during prolonged parenteral nutrition, the contents of the trace element supplement matter. Selenium depletion is a recognized cause of cardiomyopathy in this setting.\n\nWhy D is correct: Selenium is a component of glutathione peroxidase. People receiving selenium-deficient parenteral nutrition have developed myocardial dysfunction with ventricular dilation, matching this patient’s global systolic failure.\n\nWhy A is not correct: Copper deficiency can cause sideroblastic anemia. The normal hemoglobin and isolated systolic dysfunction give little support to that presentation.\n\nWhy B is not correct: Inadequate iodine can cause hypothyroidism, often with a goiter. The normal thyroid-stimulating hormone concentration argues against primary hypothyroidism here.\n\nWhy C is not correct: Depletion of iron stores is associated with low ferritin and can progress to anemia. Both ferritin and hemoglobin are normal here.\n\nWhy E is not correct: Zinc deficiency can produce dermatitis, hair loss, or poor wound healing. Among the listed trace elements, selenium has the characteristic association with this pattern of cardiomyopathy during parenteral feeding.",
+      "parts": {
+        "wrong": {
+          "A": "Copper deficiency can cause sideroblastic anemia. The normal hemoglobin and isolated systolic dysfunction give little support to that presentation.",
+          "B": "Inadequate iodine can cause hypothyroidism, often with a goiter. The normal thyroid-stimulating hormone concentration argues against primary hypothyroidism here.",
+          "C": "Depletion of iron stores is associated with low ferritin and can progress to anemia. Both ferritin and hemoglobin are normal here.",
+          "E": "Zinc deficiency can produce dermatitis, hair loss, or poor wound healing. Among the listed trace elements, selenium has the characteristic association with this pattern of cardiomyopathy during parenteral feeding."
+        },
+        "point": "When unexplained systolic heart failure develops during prolonged parenteral nutrition, the contents of the trace element supplement matter. Selenium depletion is a recognized cause of cardiomyopathy in this setting.",
+        "right": "Selenium is a component of glutathione peroxidase. People receiving selenium-deficient parenteral nutrition have developed myocardial dysfunction with ventricular dilation, matching this patient’s global systolic failure."
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When unexplained systolic heart failure develops during prolonged parenteral nutrition, the contents of the trace element supplement matter. Selenium depletion is a recognized cause of cardiomyopathy in this setting.",
+          "page": null,
+          "note": "The selenium–cardiomyopathy association in parenteral nutrition is documented in Quercia et al., https://pubmed.ncbi.nlm.nih.gov/6435941/. A second case report is https://doi.org/10.1177/014860710202600163."
+        },
+        {
+          "part": "right",
+          "statement": "Selenium is a component of glutathione peroxidase.",
+          "page": null,
+          "note": "The selenium–cardiomyopathy association in parenteral nutrition is documented in Quercia et al., https://pubmed.ncbi.nlm.nih.gov/6435941/. A second case report is https://doi.org/10.1177/014860710202600163."
+        },
+        {
+          "part": "right",
+          "statement": "People receiving selenium-deficient parenteral nutrition have developed myocardial dysfunction with ventricular dilation, matching this patient’s global systolic failure.",
+          "page": null,
+          "note": "The selenium–cardiomyopathy association in parenteral nutrition is documented in Quercia et al., https://pubmed.ncbi.nlm.nih.gov/6435941/. A second case report is https://doi.org/10.1177/014860710202600163."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Copper deficiency can cause sideroblastic anemia.",
+          "page": 425
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The normal hemoglobin and isolated systolic dysfunction give little support to that presentation.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Inadequate iodine can cause hypothyroidism, often with a goiter.",
+          "page": 345
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The normal thyroid-stimulating hormone concentration argues against primary hypothyroidism here.",
+          "page": 345
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Depletion of iron stores is associated with low ferritin and can progress to anemia.",
+          "page": 423
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both ferritin and hemoglobin are normal here.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Zinc deficiency can produce dermatitis, hair loss, or poor wound healing.",
+          "page": 69
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Among the listed trace elements, selenium has the characteristic association with this pattern of cardiomyopathy during parenteral feeding.",
+          "page": null,
+          "note": "The selenium–cardiomyopathy association in parenteral nutrition is documented in Quercia et al., https://pubmed.ncbi.nlm.nih.gov/6435941/. A second case report is https://doi.org/10.1177/014860710202600163."
+        }
+      ]
+    },
+    {
+      "id": "q702",
+      "status": "approved",
+      "questionHash": "93236f8ace4e5ca2f000fb4f6c92b313a196a6ad07755da48eefc30bbbe273e7",
+      "text": "A receptor antagonist can blunt a response to a mediator even when production of that mediator continues.\n\nWhy A is correct: Montelukast blocks CysLT1 receptors on the airway, reducing bronchoconstriction in response to cysteinyl leukotrienes. This accounts for reduced responsiveness to inhaled leukotriene with preserved responsiveness to a different stimulus.\n\nWhy B is not correct: Muscarinic antagonists block cholinergic bronchoconstriction. The preserved response to methacholine argues against blockade of this pathway.\n\nWhy C is not correct: Inhibition of 5-lipoxygenase by zileuton reduces leukotriene synthesis. Inhaled leukotriene D₄ bypasses that synthesis step.\n\nWhy D is not correct: Phosphodiesterase inhibition can relax bronchial smooth muscle by raising intracellular cyclic AMP. A general bronchodilator effect does not explain the selective change in the leukotriene challenge as well as receptor blockade does.\n\nWhy E is not correct: Cromolyn stabilizes mast cells and prevents release of their mediators. Giving leukotriene directly bypasses release from mast cells.",
+      "parts": {
+        "wrong": {
+          "B": "Muscarinic antagonists block cholinergic bronchoconstriction. The preserved response to methacholine argues against blockade of this pathway.",
+          "C": "Inhibition of 5-lipoxygenase by zileuton reduces leukotriene synthesis. Inhaled leukotriene D₄ bypasses that synthesis step.",
+          "D": "Phosphodiesterase inhibition can relax bronchial smooth muscle by raising intracellular cyclic AMP. A general bronchodilator effect does not explain the selective change in the leukotriene challenge as well as receptor blockade does.",
+          "E": "Cromolyn stabilizes mast cells and prevents release of their mediators. Giving leukotriene directly bypasses release from mast cells."
+        },
+        "point": "A receptor antagonist can blunt a response to a mediator even when production of that mediator continues.",
+        "right": "Montelukast blocks CysLT1 receptors on the airway, reducing bronchoconstriction in response to cysteinyl leukotrienes. This accounts for reduced responsiveness to inhaled leukotriene with preserved responsiveness to a different stimulus."
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A receptor antagonist can blunt a response to a mediator even when production of that mediator continues.",
+          "page": null,
+          "note": "Mechanistic inference applied to the challenge. The montelukast prescribing information documents attenuated bronchoconstriction with inhaled LTD₄: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2ce48faf-4504-488a-8b20-3e8d4f008fb2."
+        },
+        {
+          "part": "right",
+          "statement": "Montelukast blocks CysLT1 receptors on the airway, reducing bronchoconstriction in response to cysteinyl leukotrienes.",
+          "page": 704
+        },
+        {
+          "part": "right",
+          "statement": "This accounts for reduced responsiveness to inhaled leukotriene with preserved responsiveness to a different stimulus.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Muscarinic antagonists block cholinergic bronchoconstriction.",
+          "page": 704
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The preserved response to methacholine argues against blockade of this pathway.",
+          "page": 693
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Inhibition of 5-lipoxygenase by zileuton reduces leukotriene synthesis.",
+          "page": 704
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Inhaled leukotriene D₄ bypasses that synthesis step.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Phosphodiesterase inhibition can relax bronchial smooth muscle by raising intracellular cyclic AMP.",
+          "page": 704
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A general bronchodilator effect does not explain the selective change in the leukotriene challenge as well as receptor blockade does.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Cromolyn stabilizes mast cells and prevents release of their mediators.",
+          "page": 705
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Giving leukotriene directly bypasses release from mast cells.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        }
+      ]
+    },
+    {
+      "id": "q703",
+      "status": "approved",
+      "questionHash": "ea2eac3432b68faea82240870100cdd5869284256d79a866d1860992e2a806be",
+      "text": "Urinary glucose with normal plasma glucose points to impaired reabsorption of the filtered glucose load in the proximal tubule.\n\nWhy D is correct: Aminoglycosides can produce acute tubular injury, and proximal tubular cells are especially susceptible to nephrotoxins. The granular casts support tubular injury. The glucose loss localizes the defect to the proximal tubule.\n\nWhy A is not correct: The collecting duct adjusts sodium, potassium, water, and acid excretion. It lies downstream of the segment responsible for glucose reabsorption.\n\nWhy B is not correct: The distal convoluted tubule reabsorbs additional sodium after fluid leaves the loop of Henle. Loss of its function does not account for failure to reclaim filtered glucose.\n\nWhy C is not correct: Glomerular barrier injury can permit albumin to enter the urine. Glucose is normally filtered, so its presence in urine with normal plasma glucose points to a reabsorptive defect.\n\nWhy E is not correct: The thick ascending limb reabsorbs salt through the sodium–potassium–chloride cotransporter. This segment can be injured during ischemia. The glucose loss points to the proximal tubule.",
+      "parts": {
+        "wrong": {
+          "A": "The collecting duct adjusts sodium, potassium, water, and acid excretion. It lies downstream of the segment responsible for glucose reabsorption.",
+          "B": "The distal convoluted tubule reabsorbs additional sodium after fluid leaves the loop of Henle. Loss of its function does not account for failure to reclaim filtered glucose.",
+          "C": "Glomerular barrier injury can permit albumin to enter the urine. Glucose is normally filtered, so its presence in urine with normal plasma glucose points to a reabsorptive defect.",
+          "E": "The thick ascending limb reabsorbs salt through the sodium–potassium–chloride cotransporter. This segment can be injured during ischemia. The glucose loss points to the proximal tubule."
+        },
+        "point": "Urinary glucose with normal plasma glucose points to impaired reabsorption of the filtered glucose load in the proximal tubule.",
+        "right": "Aminoglycosides can produce acute tubular injury, and proximal tubular cells are especially susceptible to nephrotoxins. The granular casts support tubular injury. The glucose loss localizes the defect to the proximal tubule."
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Urinary glucose with normal plasma glucose points to impaired reabsorption of the filtered glucose load in the proximal tubule.",
+          "page": 603
+        },
+        {
+          "part": "right",
+          "statement": "Aminoglycosides can produce acute tubular injury, and proximal tubular cells are especially susceptible to nephrotoxins.",
+          "page": 621
+        },
+        {
+          "part": "right",
+          "statement": "The granular casts support tubular injury.",
+          "page": 621
+        },
+        {
+          "part": "right",
+          "statement": "The glucose loss localizes the defect to the proximal tubule.",
+          "page": 603
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The collecting duct adjusts sodium, potassium, water, and acid excretion.",
+          "page": 603
+        },
+        {
+          "part": "wrong.A",
+          "statement": "It lies downstream of the segment responsible for glucose reabsorption.",
+          "page": 603
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The distal convoluted tubule reabsorbs additional sodium after fluid leaves the loop of Henle.",
+          "page": 603
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Loss of its function does not account for failure to reclaim filtered glucose.",
+          "page": 603
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Glomerular barrier injury can permit albumin to enter the urine.",
+          "page": 599
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Glucose is normally filtered, so its presence in urine with normal plasma glucose points to a reabsorptive defect.",
+          "page": 603
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The thick ascending limb reabsorbs salt through the sodium–potassium–chloride cotransporter.",
+          "page": 604
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This segment can be injured during ischemia.",
+          "page": 621
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The glucose loss points to the proximal tubule.",
+          "page": 603
+        }
+      ]
+    },
+    {
+      "id": "q704",
+      "status": "approved",
+      "questionHash": "538c810a3063d0f28804d344b49c5f88681ae29268a7e595538561326ea48566",
+      "text": "Inhaled bird proteins can cause hypersensitivity pneumonitis with cough, breathlessness, and fever. Centrilobular nodules, air trapping, and lymphocytes in lavage fluid support a nonfibrotic form.\n\nWhy B is correct: Cleaning pigeon cages gives repeated opportunities to inhale avian proteins. Illness at home with improvement while away ties the reported episodes to a recurring exposure.\n\nWhy A is not correct: Charcoal burning indoors can expose a person to carbon monoxide, which impairs oxygen delivery. Carbon monoxide poisoning would not account for this pattern of centrilobular disease and lymphocytic inflammation.\n\nWhy C is not correct: Inhaled crystalline silica can lead to silicosis, a dust-related fibrotic lung disease. A process that accumulates over time fits less well than repeated short bouts of illness that clear away from home.\n\nWhy D is not correct: Asbestos exposure can produce lower-lobe fibrosis and pleural plaques. That pattern differs from the airway-centered findings and recurrent short episodes in this patient.",
+      "parts": {
+        "wrong": {
+          "A": "Charcoal burning indoors can expose a person to carbon monoxide, which impairs oxygen delivery. Carbon monoxide poisoning would not account for this pattern of centrilobular disease and lymphocytic inflammation.",
+          "C": "Inhaled crystalline silica can lead to silicosis, a dust-related fibrotic lung disease. A process that accumulates over time fits less well than repeated short bouts of illness that clear away from home.",
+          "D": "Asbestos exposure can produce lower-lobe fibrosis and pleural plaques. That pattern differs from the airway-centered findings and recurrent short episodes in this patient."
+        },
+        "point": "Inhaled bird proteins can cause hypersensitivity pneumonitis with cough, breathlessness, and fever. Centrilobular nodules, air trapping, and lymphocytes in lavage fluid support a nonfibrotic form.",
+        "right": "Cleaning pigeon cages gives repeated opportunities to inhale avian proteins. Illness at home with improvement while away ties the reported episodes to a recurring exposure."
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Inhaled bird proteins can cause hypersensitivity pneumonitis with cough, breathlessness, and fever.",
+          "page": 694
+        },
+        {
+          "part": "point",
+          "statement": "Centrilobular nodules, air trapping, and lymphocytes in lavage fluid support a nonfibrotic form.",
+          "page": null,
+          "note": "The CT and lavage features of nonfibrotic hypersensitivity pneumonitis were checked against the ATS/JRS/ALAT guideline, https://pmc.ncbi.nlm.nih.gov/articles/PMC7397797/."
+        },
+        {
+          "part": "right",
+          "statement": "Cleaning pigeon cages gives repeated opportunities to inhale avian proteins.",
+          "page": 694
+        },
+        {
+          "part": "right",
+          "statement": "Illness at home with improvement while away ties the reported episodes to a recurring exposure.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Charcoal burning indoors can expose a person to carbon monoxide, which impairs oxygen delivery.",
+          "page": 689
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Carbon monoxide poisoning would not account for this pattern of centrilobular disease and lymphocytic inflammation.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Inhaled crystalline silica can lead to silicosis, a dust-related fibrotic lung disease.",
+          "page": 696
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A process that accumulates over time fits less well than repeated short bouts of illness that clear away from home.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Asbestos exposure can produce lower-lobe fibrosis and pleural plaques.",
+          "page": 696
+        },
+        {
+          "part": "wrong.D",
+          "statement": "That pattern differs from the airway-centered findings and recurrent short episodes in this patient.",
+          "page": null,
+          "note": "Application of the cited mechanism to the observations supplied in this vignette."
+        }
+      ]
+    },
+    {
+      "id": "q705",
+      "status": "approved",
+      "questionHash": "5176d18ed1f12d3ab1cf5fd0703c923abccb2396dcdf348b10a60248fa34d97c",
+      "text": "Gitelman syndrome impairs sodium chloride reabsorption in the distal convoluted tubule. Low urinary calcium helps distinguish it from a salt-wasting defect in the thick ascending limb.\n\nWhy B is correct: Hypokalemic metabolic alkalosis and hypomagnesemia fit Gitelman syndrome. The low urine calcium favors Gitelman over Bartter syndrome. The affected salt transport normally takes place in the early distal convoluted tubule.\n\nWhy A is not correct: Increased sodium uptake in the collecting tubule can cause hypokalemic alkalosis in Liddle syndrome. It also causes hypertension.\n\nWhy C is not correct: Generalized proximal tubular dysfunction causes bicarbonate and phosphate wasting. Bicarbonate loss would produce metabolic acidosis.\n\nWhy D is not correct: Bartter syndrome impairs salt reabsorption in the thick ascending limb and can cause hypokalemic alkalosis. Calcium excretion in the urine is typically increased in Bartter syndrome.\n\nWhy E is not correct: The thin descending limb permits passive water reabsorption. The sodium chloride transport defect described here is downstream.",
+      "parts": {
+        "point": "Gitelman syndrome impairs sodium chloride reabsorption in the distal convoluted tubule. Low urinary calcium helps distinguish it from a salt-wasting defect in the thick ascending limb.",
+        "right": "Hypokalemic metabolic alkalosis and hypomagnesemia fit Gitelman syndrome. The low urine calcium favors Gitelman over Bartter syndrome. The affected salt transport normally takes place in the early distal convoluted tubule.",
+        "wrong": {
+          "A": "Increased sodium uptake in the collecting tubule can cause hypokalemic alkalosis in Liddle syndrome. It also causes hypertension.",
+          "C": "Generalized proximal tubular dysfunction causes bicarbonate and phosphate wasting. Bicarbonate loss would produce metabolic acidosis.",
+          "D": "Bartter syndrome impairs salt reabsorption in the thick ascending limb and can cause hypokalemic alkalosis. Calcium excretion in the urine is typically increased in Bartter syndrome.",
+          "E": "The thin descending limb permits passive water reabsorption. The sodium chloride transport defect described here is downstream."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Gitelman syndrome impairs sodium chloride reabsorption in the distal convoluted tubule.",
+          "page": 604
+        },
+        {
+          "part": "point",
+          "statement": "Low urinary calcium helps distinguish it from a salt-wasting defect in the thick ascending limb.",
+          "page": 605
+        },
+        {
+          "part": "right",
+          "statement": "Hypokalemic metabolic alkalosis and hypomagnesemia fit Gitelman syndrome.",
+          "page": 604
+        },
+        {
+          "part": "right",
+          "statement": "The low urine calcium favors Gitelman over Bartter syndrome.",
+          "page": 605
+        },
+        {
+          "part": "right",
+          "statement": "The affected salt transport normally takes place in the early distal convoluted tubule.",
+          "page": 603
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Increased sodium uptake in the collecting tubule can cause hypokalemic alkalosis in Liddle syndrome. It also causes hypertension.",
+          "page": 604
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Generalized proximal tubular dysfunction causes bicarbonate and phosphate wasting. Bicarbonate loss would produce metabolic acidosis.",
+          "page": 604
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Bartter syndrome impairs salt reabsorption in the thick ascending limb and can cause hypokalemic alkalosis.",
+          "page": 604
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Calcium excretion in the urine is typically increased in Bartter syndrome.",
+          "page": 605
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The thin descending limb permits passive water reabsorption. The sodium chloride transport defect described here is downstream.",
+          "page": 603
+        }
+      ]
+    },
+    {
+      "id": "q706",
+      "status": "approved",
+      "questionHash": "216d97eb9adb33cc65e61ccccb1fbcc0b5f67d1fcfda3b9fce752ef109ceca65",
+      "text": "Painless visible hematuria can signal urothelial carcinoma of the bladder. Occupational exposure to aromatic amines during textile dye manufacture is an important historical clue.\n\nWhy D is correct: A fixed bladder mass and recurrent painless hematuria point to urothelial carcinoma. Dye workers can encounter aromatic amines such as benzidine, an established bladder carcinogen.\n\nWhy A is not correct: Cutting granite can release respirable crystalline silica. The characteristic occupational disease is silicosis of the lungs.\n\nWhy B is not correct: Vinyl chloride, used in making polyvinyl chloride, is classically associated with hepatic angiosarcoma.\n\nWhy C is not correct: Asbestos insulation exposes workers to a risk of pleural mesothelioma and bronchogenic carcinoma. Insulation is a recognized source of asbestos exposure.\n\nWhy E is not correct: Uranium decay produces radon, a lung carcinogen.",
+      "parts": {
+        "point": "Painless visible hematuria can signal urothelial carcinoma of the bladder. Occupational exposure to aromatic amines during textile dye manufacture is an important historical clue.",
+        "right": "A fixed bladder mass and recurrent painless hematuria point to urothelial carcinoma. Dye workers can encounter aromatic amines such as benzidine, an established bladder carcinogen.",
+        "wrong": {
+          "A": "Cutting granite can release respirable crystalline silica. The characteristic occupational disease is silicosis of the lungs.",
+          "B": "Vinyl chloride, used in making polyvinyl chloride, is classically associated with hepatic angiosarcoma.",
+          "C": "Asbestos insulation exposes workers to a risk of pleural mesothelioma and bronchogenic carcinoma. Insulation is a recognized source of asbestos exposure.",
+          "E": "Uranium decay produces radon, a lung carcinogen."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Painless visible hematuria can signal urothelial carcinoma of the bladder.",
+          "page": 624
+        },
+        {
+          "part": "point",
+          "statement": "Occupational exposure to aromatic amines during textile dye manufacture is an important historical clue.",
+          "page": 221
+        },
+        {
+          "part": "right",
+          "statement": "A fixed bladder mass and recurrent painless hematuria point to urothelial carcinoma.",
+          "page": 624,
+          "note": "The mass and the episodes of bleeding are observations in this case."
+        },
+        {
+          "part": "right",
+          "statement": "Dye workers can encounter aromatic amines such as benzidine, an established bladder carcinogen.",
+          "page": 221
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cutting granite can release respirable crystalline silica.",
+          "page": null,
+          "note": "The book describes silica-associated lung disease but does not specify countertop cutting. CDC/NIOSH identifies granite cutting as an exposure: https://www.cdc.gov/niosh/silica/work/index.html"
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The characteristic occupational disease is silicosis of the lungs.",
+          "page": 696
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Vinyl chloride, used in making polyvinyl chloride, is classically associated with hepatic angiosarcoma.",
+          "page": 221
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Asbestos insulation exposes workers to a risk of pleural mesothelioma and bronchogenic carcinoma.",
+          "page": 221
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Insulation is a recognized source of asbestos exposure.",
+          "page": 696
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Uranium decay produces radon, a lung carcinogen.",
+          "page": 221
+        }
+      ]
+    },
+    {
+      "id": "q707",
+      "status": "approved",
+      "questionHash": "ed91ed56a77b066ad8414bf582b745450b0a5de6fe149b1b354504f5ff6226ed",
+      "text": "Familial adenomatous polyposis predisposes to numerous colonic adenomas through loss of APC function. APC normally restrains signaling through β-catenin.\n\nWhy A is correct: The number of adenomas, their onset in adolescence, and the affected parent fit familial adenomatous polyposis. Loss of the second APC copy in a colonic cell completes the two-hit sequence. With APC function lost, the restraint on β-catenin signaling is removed.\n\nWhy B is not correct: Activating KRAS mutations can occur later in the conventional adenoma–carcinoma sequence. They represent a separate genetic event.\n\nWhy C is not correct: Defective DNA mismatch repair is characteristic of Lynch syndrome. That pathway produces microsatellite instability.\n\nWhy D is not correct: TP53 loss is a later event in progression toward carcinoma. The cell-cycle checkpoint controlled by p53 involves induction of p21.\n\nWhy E is not correct: Retinoblastoma protein normally restrains E2F at the transition from G1 into S phase. The inherited defect that predisposes to this pattern of colonic polyposis is in APC.",
+      "parts": {
+        "point": "Familial adenomatous polyposis predisposes to numerous colonic adenomas through loss of APC function. APC normally restrains signaling through β-catenin.",
+        "right": "The number of adenomas, their onset in adolescence, and the affected parent fit familial adenomatous polyposis. Loss of the second APC copy in a colonic cell completes the two-hit sequence. With APC function lost, the restraint on β-catenin signaling is removed.",
+        "wrong": {
+          "B": "Activating KRAS mutations can occur later in the conventional adenoma–carcinoma sequence. They represent a separate genetic event.",
+          "C": "Defective DNA mismatch repair is characteristic of Lynch syndrome. That pathway produces microsatellite instability.",
+          "D": "TP53 loss is a later event in progression toward carcinoma. The cell-cycle checkpoint controlled by p53 involves induction of p21.",
+          "E": "Retinoblastoma protein normally restrains E2F at the transition from G1 into S phase. The inherited defect that predisposes to this pattern of colonic polyposis is in APC."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Familial adenomatous polyposis predisposes to numerous colonic adenomas through loss of APC function.",
+          "page": 394
+        },
+        {
+          "part": "point",
+          "statement": "APC normally restrains signaling through β-catenin.",
+          "page": 220
+        },
+        {
+          "part": "right",
+          "statement": "The number of adenomas, their onset in adolescence, and the affected parent fit familial adenomatous polyposis. Loss of the second APC copy in a colonic cell completes the two-hit sequence.",
+          "page": 394
+        },
+        {
+          "part": "right",
+          "statement": "With APC function lost, the restraint on β-catenin signaling is removed.",
+          "page": 220
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Activating KRAS mutations can occur later in the conventional adenoma–carcinoma sequence. They represent a separate genetic event.",
+          "page": 395
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Defective DNA mismatch repair is characteristic of Lynch syndrome. That pathway produces microsatellite instability.",
+          "page": 395
+        },
+        {
+          "part": "wrong.D",
+          "statement": "TP53 loss is a later event in progression toward carcinoma.",
+          "page": 395
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The cell-cycle checkpoint controlled by p53 involves induction of p21.",
+          "page": 220
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Retinoblastoma protein normally restrains E2F at the transition from G1 into S phase.",
+          "page": 220
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The inherited defect that predisposes to this pattern of colonic polyposis is in APC.",
+          "page": 394
+        }
+      ]
+    },
+    {
+      "id": "q708",
+      "status": "approved",
+      "questionHash": "e413cce25f27448981c98076a87842d482534c31a3ea0cbdeb93ac0d6abec4b7",
+      "text": "Histamine stimulates stomach acid secretion through parietal-cell H₂ receptors coupled to Gs and cyclic AMP.\n\nWhy C is correct: In the graph, substance X raises acid output and cyclic AMP while cytosolic calcium stays near baseline. Of the gastric signals listed, histamine activates the H₂ receptor and raises cyclic AMP directly in the parietal cell.\n\nWhy A is not correct: Acetylcholine acts through a parietal-cell M₃ receptor linked to Gq and calcium signaling.\n\nWhy B is not correct: Gastrin can stimulate the parietal cell through a calcium-dependent pathway. In the intact stomach much of its acid-stimulating effect comes from histamine released by neighboring enterochromaffin-like cells. Those cells are absent from this preparation.\n\nWhy D is not correct: Prostaglandin E₂ inhibits gastric acid secretion through an inhibitory G protein, so cyclic AMP would fall.\n\nWhy E is not correct: Somatostatin also suppresses parietal-cell acid secretion. Its inhibitory signal has the opposite direction from the rise in cyclic AMP shown here.",
+      "parts": {
+        "point": "Histamine stimulates stomach acid secretion through parietal-cell H₂ receptors coupled to Gs and cyclic AMP.",
+        "right": "In the graph, substance X raises acid output and cyclic AMP while cytosolic calcium stays near baseline. Of the gastric signals listed, histamine activates the H₂ receptor and raises cyclic AMP directly in the parietal cell.",
+        "wrong": {
+          "A": "Acetylcholine acts through a parietal-cell M₃ receptor linked to Gq and calcium signaling.",
+          "B": "Gastrin can stimulate the parietal cell through a calcium-dependent pathway. In the intact stomach much of its acid-stimulating effect comes from histamine released by neighboring enterochromaffin-like cells. Those cells are absent from this preparation.",
+          "D": "Prostaglandin E₂ inhibits gastric acid secretion through an inhibitory G protein, so cyclic AMP would fall.",
+          "E": "Somatostatin also suppresses parietal-cell acid secretion. Its inhibitory signal has the opposite direction from the rise in cyclic AMP shown here."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Histamine stimulates stomach acid secretion through parietal-cell H₂ receptors coupled to Gs and cyclic AMP.",
+          "page": 405
+        },
+        {
+          "part": "right",
+          "statement": "In the graph, substance X raises acid output and cyclic AMP while cytosolic calcium stays near baseline. Of the gastric signals listed, histamine activates the H₂ receptor and raises cyclic AMP directly in the parietal cell.",
+          "page": 405,
+          "note": "The plotted relative changes are simulated values read directly from the original exhibit."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acetylcholine acts through a parietal-cell M₃ receptor linked to Gq and calcium signaling.",
+          "page": 405
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Gastrin can stimulate the parietal cell through a calcium-dependent pathway.",
+          "page": 405
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In the intact stomach much of its acid-stimulating effect comes from histamine released by neighboring enterochromaffin-like cells. Those cells are absent from this preparation.",
+          "page": 380
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Prostaglandin E₂ inhibits gastric acid secretion through an inhibitory G protein, so cyclic AMP would fall.",
+          "page": 405
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Somatostatin also suppresses parietal-cell acid secretion. Its inhibitory signal has the opposite direction from the rise in cyclic AMP shown here.",
+          "page": 405
+        }
+      ]
+    },
+    {
+      "id": "q709",
+      "status": "approved",
+      "questionHash": "cb49d98cc93f8c2c78aa5cedd9008a987fe29afe71ecf77190e877dc5240f469",
+      "text": "Characteristic epigastric pain together with a lipase activity at least three times the upper reference limit establishes acute pancreatitis. Gallstones are a common cause.\n\nWhy B is correct: Persistent epigastric pain extending to the back and a lipase activity more than 17 times the upper reference limit meet two diagnostic criteria for acute pancreatitis. A migrating stone can obstruct both biliary and pancreatic outflow at the ampulla, connecting the gallstones with this attack.\n\nWhy A is not correct: Ascending cholangitis is infection of an obstructed biliary tree. Fever, jaundice, and right upper quadrant pain are characteristic. The marked lipase elevation and pain radiating to the back identify pancreatic inflammation in this case.\n\nWhy C is not correct: Calculous cholecystitis follows cystic duct obstruction and commonly produces a thickened gallbladder wall on ultrasonography. The wall appears normal here.\n\nWhy D is not correct: Biliary colic fits the earlier, brief postprandial episodes. Uncomplicated biliary colic generally has normal laboratory findings.\n\nWhy E is not correct: Gallstone ileus occurs when a stone passes through a fistula into the bowel and causes mechanical obstruction. Bowel obstruction and pneumobilia would support that diagnosis.",
+      "parts": {
+        "point": "Characteristic epigastric pain together with a lipase activity at least three times the upper reference limit establishes acute pancreatitis. Gallstones are a common cause.",
+        "right": "Persistent epigastric pain extending to the back and a lipase activity more than 17 times the upper reference limit meet two diagnostic criteria for acute pancreatitis. A migrating stone can obstruct both biliary and pancreatic outflow at the ampulla, connecting the gallstones with this attack.",
+        "wrong": {
+          "A": "Ascending cholangitis is infection of an obstructed biliary tree. Fever, jaundice, and right upper quadrant pain are characteristic. The marked lipase elevation and pain radiating to the back identify pancreatic inflammation in this case.",
+          "C": "Calculous cholecystitis follows cystic duct obstruction and commonly produces a thickened gallbladder wall on ultrasonography. The wall appears normal here.",
+          "D": "Biliary colic fits the earlier, brief postprandial episodes. Uncomplicated biliary colic generally has normal laboratory findings.",
+          "E": "Gallstone ileus occurs when a stone passes through a fistula into the bowel and causes mechanical obstruction. Bowel obstruction and pneumobilia would support that diagnosis."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Characteristic epigastric pain together with a lipase activity at least three times the upper reference limit establishes acute pancreatitis. Gallstones are a common cause.",
+          "page": 404
+        },
+        {
+          "part": "right",
+          "statement": "Persistent epigastric pain extending to the back and a lipase activity more than 17 times the upper reference limit meet two diagnostic criteria for acute pancreatitis.",
+          "page": 404,
+          "note": "The multiple is calculated from the values in the vignette (1060/60)."
+        },
+        {
+          "part": "right",
+          "statement": "A migrating stone can obstruct both biliary and pancreatic outflow at the ampulla, connecting the gallstones with this attack.",
+          "page": 375
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Ascending cholangitis is infection of an obstructed biliary tree. Fever, jaundice, and right upper quadrant pain are characteristic.",
+          "page": 403
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The marked lipase elevation and pain radiating to the back identify pancreatic inflammation in this case.",
+          "page": 404
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Calculous cholecystitis follows cystic duct obstruction and commonly produces a thickened gallbladder wall on ultrasonography. The wall appears normal here.",
+          "page": 403
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Biliary colic fits the earlier, brief postprandial episodes. Uncomplicated biliary colic generally has normal laboratory findings.",
+          "page": 403
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Gallstone ileus occurs when a stone passes through a fistula into the bowel and causes mechanical obstruction. Bowel obstruction and pneumobilia would support that diagnosis.",
+          "page": 403
+        }
+      ]
+    },
+    {
+      "id": "q710",
+      "status": "approved",
+      "questionHash": "74caa11dabcd03bea164791fae547bf39b09db70d1f217da029b605b7a2eb091",
+      "text": "The endocrine effects of an inactivating GNAS variant depend on which parent transmitted it. Paternal transmission can cause shortened metacarpals with normal calcium and parathyroid hormone concentrations.\n\nWhy E is correct: The father had the skeletal phenotype together with biochemical evidence of parathyroid hormone resistance. His daughter inherited her variant from him and retains a functioning maternal allele that preserves the renal response to parathyroid hormone. Her skeletal findings can therefore coexist with normal serum calcium and parathyroid hormone, a pattern called pseudopseudohypoparathyroidism.\n\nWhy A is not correct: Low parathyroid hormone with hypocalcemia suggests inadequate hormone secretion. The daughter is expected to retain a normal response to the hormone.\n\nWhy B is not correct: Elevated parathyroid hormone with low calcium indicates hormone resistance in this family. That is the father’s biochemical pattern and is associated with maternal transmission of the variant.\n\nWhy C is not correct: A high parathyroid hormone concentration would suggest that maintaining a normal calcium concentration requires an extra hormonal stimulus. Paternal transmission preserves renal responsiveness and usually leaves both measurements normal.\n\nWhy D is not correct: A fall in calcium normally stimulates parathyroid hormone secretion, so a reference-range hormone concentration would be an inadequate response to hypocalcemia. Hypocalcemia is not expected with paternal transmission of this variant.",
+      "parts": {
+        "point": "The endocrine effects of an inactivating GNAS variant depend on which parent transmitted it. Paternal transmission can cause shortened metacarpals with normal calcium and parathyroid hormone concentrations.",
+        "right": "The father had the skeletal phenotype together with biochemical evidence of parathyroid hormone resistance. His daughter inherited her variant from him and retains a functioning maternal allele that preserves the renal response to parathyroid hormone. Her skeletal findings can therefore coexist with normal serum calcium and parathyroid hormone, a pattern called pseudopseudohypoparathyroidism.",
+        "wrong": {
+          "A": "Low parathyroid hormone with hypocalcemia suggests inadequate hormone secretion. The daughter is expected to retain a normal response to the hormone.",
+          "B": "Elevated parathyroid hormone with low calcium indicates hormone resistance in this family. That is the father’s biochemical pattern and is associated with maternal transmission of the variant.",
+          "C": "A high parathyroid hormone concentration would suggest that maintaining a normal calcium concentration requires an extra hormonal stimulus. Paternal transmission preserves renal responsiveness and usually leaves both measurements normal.",
+          "D": "A fall in calcium normally stimulates parathyroid hormone secretion, so a reference-range hormone concentration would be an inadequate response to hypocalcemia. Hypocalcemia is not expected with paternal transmission of this variant."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The endocrine effects of an inactivating GNAS variant depend on which parent transmitted it. Paternal transmission can cause shortened metacarpals with normal calcium and parathyroid hormone concentrations.",
+          "page": 348
+        },
+        {
+          "part": "right",
+          "statement": "The father had the skeletal phenotype together with biochemical evidence of parathyroid hormone resistance. His daughter inherited her variant from him and retains a functioning maternal allele that preserves the renal response to parathyroid hormone.",
+          "page": 348
+        },
+        {
+          "part": "right",
+          "statement": "Her skeletal findings can therefore coexist with normal serum calcium and parathyroid hormone, a pattern called pseudopseudohypoparathyroidism.",
+          "page": 348
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Low parathyroid hormone with hypocalcemia suggests inadequate hormone secretion. The daughter is expected to retain a normal response to the hormone.",
+          "page": 348
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Elevated parathyroid hormone with low calcium indicates hormone resistance in this family. That is the father’s biochemical pattern and is associated with maternal transmission of the variant.",
+          "page": 348
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A high parathyroid hormone concentration would suggest that maintaining a normal calcium concentration requires an extra hormonal stimulus. Paternal transmission preserves renal responsiveness and usually leaves both measurements normal.",
+          "page": 348
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A fall in calcium normally stimulates parathyroid hormone secretion, so a reference-range hormone concentration would be an inadequate response to hypocalcemia.",
+          "page": 336
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hypocalcemia is not expected with paternal transmission of this variant.",
+          "page": 348
+        }
+      ]
+    },
+    {
+      "id": "q711",
+      "status": "approved",
+      "questionHash": "3a52e7d5608fc75b9b8e58bb1ff03694976d46bc9da4471a9f73fff48b976cd4",
+      "text": "A placenta that lies over the internal cervical os is a placenta previa. Its characteristic third-trimester complication is painless vaginal bleeding.\n\nWhy C is correct: In the figure, placental tissue reaches across the opening into the cervical canal. This position distinguishes placenta previa from a low-lying placenta that stops short of the os. Painless bleeding can be the first clinical sign.\n\nWhy A is not correct: Bleeding at rupture of the membranes with abrupt fetal bradycardia suggests vasa previa. The structure crossing the os in that disorder is an unprotected fetal vessel.\n\nWhy B is not correct: Maternal fever and uterine tenderness would raise concern for intraamniotic infection.\n\nWhy D is not correct: Painful bleeding is characteristic of placental abruption, in which the placenta separates prematurely from the uterine wall.",
+      "parts": {
+        "point": "A placenta that lies over the internal cervical os is a placenta previa. Its characteristic third-trimester complication is painless vaginal bleeding.",
+        "right": "In the figure, placental tissue reaches across the opening into the cervical canal. This position distinguishes placenta previa from a low-lying placenta that stops short of the os. Painless bleeding can be the first clinical sign.",
+        "wrong": {
+          "A": "Bleeding at rupture of the membranes with abrupt fetal bradycardia suggests vasa previa. The structure crossing the os in that disorder is an unprotected fetal vessel.",
+          "B": "Maternal fever and uterine tenderness would raise concern for intraamniotic infection.",
+          "D": "Painful bleeding is characteristic of placental abruption, in which the placenta separates prematurely from the uterine wall."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A placenta that lies over the internal cervical os is a placenta previa. Its characteristic third-trimester complication is painless vaginal bleeding.",
+          "page": 657
+        },
+        {
+          "part": "right",
+          "statement": "In the figure, placental tissue reaches across the opening into the cervical canal. This position distinguishes placenta previa from a low-lying placenta that stops short of the os. Painless bleeding can be the first clinical sign.",
+          "page": 657
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bleeding at rupture of the membranes with abrupt fetal bradycardia suggests vasa previa. The structure crossing the os in that disorder is an unprotected fetal vessel.",
+          "page": 657
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Maternal fever and uterine tenderness would raise concern for intraamniotic infection.",
+          "page": null,
+          "note": "No corresponding discussion of these clinical signs was found in First Aid 2026. ACOG lists maternal fever and uterine fundal tenderness among signs that can raise suspicion: https://doi.org/10.1097/AOG.0000000000005593"
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Painful bleeding is characteristic of placental abruption, in which the placenta separates prematurely from the uterine wall.",
+          "page": 657
+        }
+      ]
+    },
+    {
+      "id": "q712",
+      "status": "approved",
+      "questionHash": "f6d85829bae54ca5f0937198396c5a962d340826df93829df56f7ed68dfea342",
+      "text": "Warfarin exposure in utero can cause nasal hypoplasia and stippled epiphyses. The drug inhibits vitamin K epoxide reductase.\n\nWhy E is correct: The punctate densities are epiphyseal stippling. In a newborn with nasal hypoplasia, they suggest warfarin embryopathy. Warfarin crosses the placenta and impairs recycling of vitamin K by inhibiting vitamin K epoxide reductase.\n\nWhy A is not correct: Heparin activates antithrombin. It does not cross the placenta.\n\nWhy B is not correct: Apixaban and rivaroxaban directly inhibit factor Xa. The characteristic combination of abnormal nasal cartilage and epiphyseal stippling points to warfarin exposure.\n\nWhy C is not correct: Dabigatran directly inhibits thrombin. Warfarin is the anticoagulant associated with the skeletal changes described here.\n\nWhy D is not correct: Aspirin inhibits platelet cyclooxygenase and decreases thromboxane A₂ production. The infant’s skeletal abnormalities are characteristic of fetal exposure to warfarin.",
+      "parts": {
+        "point": "Warfarin exposure in utero can cause nasal hypoplasia and stippled epiphyses. The drug inhibits vitamin K epoxide reductase.",
+        "right": "The punctate densities are epiphyseal stippling. In a newborn with nasal hypoplasia, they suggest warfarin embryopathy. Warfarin crosses the placenta and impairs recycling of vitamin K by inhibiting vitamin K epoxide reductase.",
+        "wrong": {
+          "A": "Heparin activates antithrombin. It does not cross the placenta.",
+          "B": "Apixaban and rivaroxaban directly inhibit factor Xa. The characteristic combination of abnormal nasal cartilage and epiphyseal stippling points to warfarin exposure.",
+          "C": "Dabigatran directly inhibits thrombin. Warfarin is the anticoagulant associated with the skeletal changes described here.",
+          "D": "Aspirin inhibits platelet cyclooxygenase and decreases thromboxane A₂ production. The infant’s skeletal abnormalities are characteristic of fetal exposure to warfarin."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Warfarin exposure in utero can cause nasal hypoplasia and stippled epiphyses.",
+          "page": 632
+        },
+        {
+          "part": "point",
+          "statement": "The drug inhibits vitamin K epoxide reductase.",
+          "page": 441
+        },
+        {
+          "part": "right",
+          "statement": "The punctate densities are epiphyseal stippling. In a newborn with nasal hypoplasia, they suggest warfarin embryopathy.",
+          "page": 632
+        },
+        {
+          "part": "right",
+          "statement": "Warfarin crosses the placenta and impairs recycling of vitamin K by inhibiting vitamin K epoxide reductase.",
+          "page": 441
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Heparin activates antithrombin. It does not cross the placenta.",
+          "page": 440
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Apixaban and rivaroxaban directly inhibit factor Xa.",
+          "page": 441
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The characteristic combination of abnormal nasal cartilage and epiphyseal stippling points to warfarin exposure.",
+          "page": 632
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dabigatran directly inhibits thrombin.",
+          "page": 441
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Warfarin is the anticoagulant associated with the skeletal changes described here.",
+          "page": 632
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Aspirin inhibits platelet cyclooxygenase and decreases thromboxane A₂ production.",
+          "page": 442
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The infant’s skeletal abnormalities are characteristic of fetal exposure to warfarin.",
+          "page": 632
+        }
+      ]
+    },
+    {
+      "id": "q713",
+      "status": "approved",
+      "questionHash": "c8b89e96fe12f5a972861daedbfd392ea71baa0938968d4cb91371ca17e49ac0",
+      "text": "At natural menopause, ovarian estrogen production falls, pituitary FSH rises, and osteoclast activity increases.\n\nWhy C is correct: Eighteen months of amenorrhea following several years of irregular cycles, together with hot flashes, fit natural menopause. Depletion of ovarian follicles reduces estradiol, removing negative feedback on FSH secretion. With less estrogen, osteoclasts resorb more bone, increasing the risk of osteoporosis.\n\nWhy A is not correct: Low estradiol and increased bone resorption fit menopause. Reduced ovarian feedback should increase FSH.\n\nWhy B is not correct: Low estradiol and high FSH fit menopause, but estrogen withdrawal increases osteoclast activity and bone resorption.\n\nWhy D is not correct: Increased osteoclast activity fits estrogen withdrawal. The accompanying hormone pattern is low estradiol with high FSH.\n\nWhy E is not correct: Rising FSH and increased bone resorption are expected, but the change that drives both is a fall in estradiol.",
+      "parts": {
+        "point": "At natural menopause, ovarian estrogen production falls, pituitary FSH rises, and osteoclast activity increases.",
+        "right": "Eighteen months of amenorrhea following several years of irregular cycles, together with hot flashes, fit natural menopause. Depletion of ovarian follicles reduces estradiol, removing negative feedback on FSH secretion. With less estrogen, osteoclasts resorb more bone, increasing the risk of osteoporosis.",
+        "wrong": {
+          "A": "Low estradiol and increased bone resorption fit menopause. Reduced ovarian feedback should increase FSH.",
+          "B": "Low estradiol and high FSH fit menopause, but estrogen withdrawal increases osteoclast activity and bone resorption.",
+          "D": "Increased osteoclast activity fits estrogen withdrawal. The accompanying hormone pattern is low estradiol with high FSH.",
+          "E": "Rising FSH and increased bone resorption are expected, but the change that drives both is a fall in estradiol."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "At natural menopause, ovarian estrogen production falls, pituitary FSH rises, and osteoclast activity increases.",
+          "page": 653
+        },
+        {
+          "part": "right",
+          "statement": "Eighteen months of amenorrhea following several years of irregular cycles, together with hot flashes, fit natural menopause. Depletion of ovarian follicles reduces estradiol, removing negative feedback on FSH secretion.",
+          "page": 653
+        },
+        {
+          "part": "right",
+          "statement": "With less estrogen, osteoclasts resorb more bone, increasing the risk of osteoporosis.",
+          "page": 653
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Low estradiol and increased bone resorption fit menopause. Reduced ovarian feedback should increase FSH.",
+          "page": 653
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Low estradiol and high FSH fit menopause, but estrogen withdrawal increases osteoclast activity and bone resorption.",
+          "page": 653
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Increased osteoclast activity fits estrogen withdrawal. The accompanying hormone pattern is low estradiol with high FSH.",
+          "page": 653
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Rising FSH and increased bone resorption are expected, but the change that drives both is a fall in estradiol.",
+          "page": 653
+        }
+      ]
+    },
+    {
+      "id": "q714",
+      "status": "approved",
+      "questionHash": "c35c16bf744df43603942727ed7a935fc5c09c7ea271f451c9ce4fdb3030e422",
+      "text": "Conversion of T₄ to the more active hormone T₃ allows thyroxine to exert negative feedback on thyroid-stimulating hormone secretion.\n\nWhy E is correct: Levothyroxine supplies T₄. In the pituitary, type 2 deiodinase converts T₄ to T₃, allowing T₄ to suppress TSH production. Adding T₃ directly bypasses that conversion step and supplies the higher-affinity ligand for the nuclear receptor.\n\nWhy A is not correct: Diiodotyrosine is an iodinated precursor. In the thyroid, coupling of two such residues forms T₄. Supplying the precursor does not replace T₃ in pituitary cells.\n\nWhy B is not correct: Iodide supplies iodine for thyroid hormone synthesis in the follicle. It is not the active circulating hormone that signals to the pituitary.\n\nWhy C is not correct: Monoiodotyrosine must be coupled to diiodotyrosine during T₃ synthesis in the thyroid. Monoiodotyrosine alone cannot supply the pituitary feedback signal.\n\nWhy D is not correct: Reverse T₃ is an inactive product of thyroxine metabolism. It cannot replace active T₃ at the receptor.",
+      "parts": {
+        "point": "Conversion of T₄ to the more active hormone T₃ allows thyroxine to exert negative feedback on thyroid-stimulating hormone secretion.",
+        "right": "Levothyroxine supplies T₄. In the pituitary, type 2 deiodinase converts T₄ to T₃, allowing T₄ to suppress TSH production. Adding T₃ directly bypasses that conversion step and supplies the higher-affinity ligand for the nuclear receptor.",
+        "wrong": {
+          "A": "Diiodotyrosine is an iodinated precursor. In the thyroid, coupling of two such residues forms T₄. Supplying the precursor does not replace T₃ in pituitary cells.",
+          "B": "Iodide supplies iodine for thyroid hormone synthesis in the follicle. It is not the active circulating hormone that signals to the pituitary.",
+          "C": "Monoiodotyrosine must be coupled to diiodotyrosine during T₃ synthesis in the thyroid. Monoiodotyrosine alone cannot supply the pituitary feedback signal.",
+          "D": "Reverse T₃ is an inactive product of thyroxine metabolism. It cannot replace active T₃ at the receptor."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Conversion of T₄ to the more active hormone T₃ allows thyroxine to exert negative feedback on thyroid-stimulating hormone secretion.",
+          "page": 335
+        },
+        {
+          "part": "right",
+          "statement": "Levothyroxine supplies T₄.",
+          "page": 360
+        },
+        {
+          "part": "right",
+          "statement": "In the pituitary, type 2 deiodinase converts T₄ to T₃, allowing T₄ to suppress TSH production.",
+          "page": null,
+          "note": "First Aid 2026 p. 335, describes peripheral conversion and feedback without specifying the pituitary deiodinase isoform. See the thyrotroph-specific experiments at https://www.jci.org/articles/view/61231."
+        },
+        {
+          "part": "right",
+          "statement": "Adding T₃ directly bypasses that conversion step and supplies the higher-affinity ligand for the nuclear receptor.",
+          "page": 335
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Diiodotyrosine is an iodinated precursor. In the thyroid, coupling of two such residues forms T₄. Supplying the precursor does not replace T₃ in pituitary cells.",
+          "page": 335
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Iodide supplies iodine for thyroid hormone synthesis in the follicle. It is not the active circulating hormone that signals to the pituitary.",
+          "page": 335
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Monoiodotyrosine must be coupled to diiodotyrosine during T₃ synthesis in the thyroid. Monoiodotyrosine alone cannot supply the pituitary feedback signal.",
+          "page": 335
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Reverse T₃ is an inactive product of thyroxine metabolism. It cannot replace active T₃ at the receptor.",
+          "page": 335
+        }
+      ]
+    },
+    {
+      "id": "q715",
+      "status": "approved",
+      "questionHash": "a5e9189190a307ad09f4ac9504ae2daa8a062e1fa8a2d58158d986a3b7270683",
+      "text": "Trastuzumab targets HER2 in selected breast cancers and can impair left ventricular function.\n\nWhy C is correct: The membrane staining and decline in ejection fraction point to trastuzumab. Its binding site is on the extracellular portion of HER2.\n\nWhy A is not correct: CD20 is the target of rituximab in B-cell malignancies.\n\nWhy B is not correct: Cetuximab targets EGFR (HER1); it is used in selected colorectal cancers.\n\nWhy D is not correct: PD-1 is the target of checkpoint inhibitors such as pembrolizumab. The tumor staining pattern in this case points instead to a growth factor receptor.\n\nWhy E is not correct: Bevacizumab binds VEGF and inhibits angiogenesis. The vignette describes selection by a membrane receptor on the tumor cells.",
+      "parts": {
+        "point": "Trastuzumab targets HER2 in selected breast cancers and can impair left ventricular function.",
+        "right": "The membrane staining and decline in ejection fraction point to trastuzumab. Its binding site is on the extracellular portion of HER2.",
+        "wrong": {
+          "A": "CD20 is the target of rituximab in B-cell malignancies.",
+          "B": "Cetuximab targets EGFR (HER1); it is used in selected colorectal cancers.",
+          "D": "PD-1 is the target of checkpoint inhibitors such as pembrolizumab. The tumor staining pattern in this case points instead to a growth factor receptor.",
+          "E": "Bevacizumab binds VEGF and inhibits angiogenesis. The vignette describes selection by a membrane receptor on the tumor cells."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Trastuzumab targets HER2 in selected breast cancers and can impair left ventricular function.",
+          "page": 446
+        },
+        {
+          "part": "right",
+          "statement": "The membrane staining and decline in ejection fraction point to trastuzumab.",
+          "page": 446
+        },
+        {
+          "part": "right",
+          "statement": "Its binding site is on the extracellular portion of HER2.",
+          "page": null,
+          "note": "The book lists the target; the extracellular binding site is specified in the FDA Herceptin prescribing information, section 12.1 (https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/103792s5354lbl.pdf)."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "CD20 is the target of rituximab in B-cell malignancies.",
+          "page": 446
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cetuximab targets EGFR (HER1); it is used in selected colorectal cancers.",
+          "page": 446
+        },
+        {
+          "part": "wrong.D",
+          "statement": "PD-1 is the target of checkpoint inhibitors such as pembrolizumab. The tumor staining pattern in this case points instead to a growth factor receptor.",
+          "page": 446
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Bevacizumab binds VEGF and inhibits angiogenesis. The vignette describes selection by a membrane receptor on the tumor cells.",
+          "page": 446
+        },
+        {
+          "part": "right",
+          "statement": "Strong complete circumferential membrane staining is the pattern used to assess HER2 overexpression in invasive breast cancer.",
+          "page": null,
+          "note": "The interpretation of membrane staining is detailed in the ASCO/CAP algorithm: https://documents.cap.org/documents/her2_breast_update_algorithms_2023.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q716",
+      "status": "approved",
+      "questionHash": "3b1999333eb20e4d16d4cb62e4a09c5cafea846b88a673b62bde3c26f8417988",
+      "text": "Linoleic acid is the essential dietary precursor of the omega-6 family.\n\nWhy B is correct: The body uses linoleic acid to make arachidonic acid. A prolonged period of fat-free parenteral nutrition can produce a scaly dermatitis despite adequate calories.\n\nWhy A is not correct: Alpha-linolenic acid is also essential, but it supplies the omega-3 pathway. It is not the precursor of arachidonic acid.\n\nWhy C is not correct: Oleic acid is monounsaturated, whereas the essential dietary precursors are polyunsaturated.\n\nWhy D is not correct: Human fatty acid synthesis can produce palmitate. It does not supply the essential omega-6 precursor.",
+      "parts": {
+        "point": "Linoleic acid is the essential dietary precursor of the omega-6 family.",
+        "right": "The body uses linoleic acid to make arachidonic acid. A prolonged period of fat-free parenteral nutrition can produce a scaly dermatitis despite adequate calories.",
+        "wrong": {
+          "A": "Alpha-linolenic acid is also essential, but it supplies the omega-3 pathway. It is not the precursor of arachidonic acid.",
+          "C": "Oleic acid is monounsaturated, whereas the essential dietary precursors are polyunsaturated.",
+          "D": "Human fatty acid synthesis can produce palmitate. It does not supply the essential omega-6 precursor."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Linoleic acid is the essential dietary precursor of the omega-6 family.",
+          "page": 63
+        },
+        {
+          "part": "right",
+          "statement": "The body uses linoleic acid to make arachidonic acid.",
+          "page": 63
+        },
+        {
+          "part": "right",
+          "statement": "A prolonged period of fat-free parenteral nutrition can produce a scaly dermatitis despite adequate calories.",
+          "page": null,
+          "note": "Clinical manifestations of lipid-free parenteral nutrition were checked against the original clinical report https://pubmed.ncbi.nlm.nih.gov/105637/ and https://pubmed.ncbi.nlm.nih.gov/9665106/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alpha-linolenic acid is also essential, but it supplies the omega-3 pathway. It is not the precursor of arachidonic acid.",
+          "page": 63
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Oleic acid is monounsaturated, whereas the essential dietary precursors are polyunsaturated.",
+          "page": null,
+          "note": "First Aid 2026 p. 63 identifies the essential fatty acids. The identity of oleic acid as an 18:1 fatty acid is recorded by NIH PubChem: https://pubchem.ncbi.nlm.nih.gov/compound/Oleic-Acid."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Human fatty acid synthesis can produce palmitate. It does not supply the essential omega-6 precursor.",
+          "page": 87
+        }
+      ]
+    },
+    {
+      "id": "q717",
+      "status": "approved",
+      "questionHash": "1e39edc83f11bed7a539af11a5e89ca14283b7c604525ab99b4cca39bee6a5b5",
+      "text": "Ras signals in its GTP-bound state; conversion to the GDP-bound state switches off the signal.\n\nWhy E is correct: The tumor sample retains more GTP at every time after baseline. With nucleotide exchange excluded, it must convert GTP to GDP more slowly. Impaired GTP hydrolysis can therefore prolong the growth signal.\n\nWhy A is not correct: No GDP can dissociate under the conditions shown. Faster release of GDP cannot account for the loss of bound GTP.\n\nWhy B is not correct: Faster conversion to GDP would make the tumor curve fall more steeply than the normal curve.\n\nWhy C is not correct: Both samples start fully loaded with GTP, and no new GTP binds during the measurement.\n\nWhy D is not correct: The measurement tracks GTP remaining. Retention of GDP after hydrolysis cannot restore GTP under these conditions.",
+      "parts": {
+        "point": "Ras signals in its GTP-bound state; conversion to the GDP-bound state switches off the signal.",
+        "right": "The tumor sample retains more GTP at every time after baseline. With nucleotide exchange excluded, it must convert GTP to GDP more slowly. Impaired GTP hydrolysis can therefore prolong the growth signal.",
+        "wrong": {
+          "A": "No GDP can dissociate under the conditions shown. Faster release of GDP cannot account for the loss of bound GTP.",
+          "B": "Faster conversion to GDP would make the tumor curve fall more steeply than the normal curve.",
+          "C": "Both samples start fully loaded with GTP, and no new GTP binds during the measurement.",
+          "D": "The measurement tracks GTP remaining. Retention of GDP after hydrolysis cannot restore GTP under these conditions."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ras signals in its GTP-bound state; conversion to the GDP-bound state switches off the signal.",
+          "page": null,
+          "note": "The book identifies KRAS as a GTPase. The GDP/GTP switch and impaired hydrolysis were checked against https://pubmed.ncbi.nlm.nih.gov/1899707/."
+        },
+        {
+          "part": "right",
+          "statement": "The tumor sample retains more GTP at every time after baseline. With nucleotide exchange excluded, it must convert GTP to GDP more slowly.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "right",
+          "statement": "Impaired GTP hydrolysis can therefore prolong the growth signal.",
+          "page": null,
+          "note": "The book identifies KRAS as a GTPase. The GDP/GTP switch and impaired hydrolysis were checked against https://pubmed.ncbi.nlm.nih.gov/1899707/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "No GDP can dissociate under the conditions shown. Faster release of GDP cannot account for the loss of bound GTP.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Faster conversion to GDP would make the tumor curve fall more steeply than the normal curve.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Both samples start fully loaded with GTP, and no new GTP binds during the measurement.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The measurement tracks GTP remaining. Retention of GDP after hydrolysis cannot restore GTP under these conditions.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q718",
+      "status": "approved",
+      "questionHash": "8c5842c60a2a3d4261f40c196275e7e2217b49f6f75468be73166f1073e59bef",
+      "text": "Loss of both tear and saliva production suggests Sjögren syndrome; a minor salivary gland biopsy can show focal lymphocytic sialadenitis.\n\nWhy B is correct: The oral and ocular findings fit immune-mediated gland injury. A characteristic labial biopsy can support the diagnosis even when anti-Ro is negative.\n\nWhy A is not correct: Apple-green birefringence after Congo red staining identifies amyloid deposits.\n\nWhy C is not correct: Epithelial and stromal elements of this kind suggest a pleomorphic adenoma, which typically presents as a discrete salivary mass.\n\nWhy D is not correct: Noncaseating granulomas suggest a granulomatous process such as sarcoidosis. They differ from the lymphocytic foci of Sjögren syndrome.\n\nWhy E is not correct: Pus in ducts favors acute bacterial sialadenitis. That would fit a painful acute gland illness better than a year of dry eyes and mouth.",
+      "parts": {
+        "point": "Loss of both tear and saliva production suggests Sjögren syndrome; a minor salivary gland biopsy can show focal lymphocytic sialadenitis.",
+        "right": "The oral and ocular findings fit immune-mediated gland injury. A characteristic labial biopsy can support the diagnosis even when anti-Ro is negative.",
+        "wrong": {
+          "A": "Apple-green birefringence after Congo red staining identifies amyloid deposits.",
+          "C": "Epithelial and stromal elements of this kind suggest a pleomorphic adenoma, which typically presents as a discrete salivary mass.",
+          "D": "Noncaseating granulomas suggest a granulomatous process such as sarcoidosis. They differ from the lymphocytic foci of Sjögren syndrome.",
+          "E": "Pus in ducts favors acute bacterial sialadenitis. That would fit a painful acute gland illness better than a year of dry eyes and mouth."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Loss of both tear and saliva production suggests Sjögren syndrome; a minor salivary gland biopsy can show focal lymphocytic sialadenitis.",
+          "page": 474
+        },
+        {
+          "part": "right",
+          "statement": "The oral and ocular findings fit immune-mediated gland injury.",
+          "page": 474
+        },
+        {
+          "part": "right",
+          "statement": "A characteristic labial biopsy can support the diagnosis even when anti-Ro is negative.",
+          "page": null,
+          "note": "The ACR/EULAR criteria independently weight labial gland histology and anti-SSA, https://pmc.ncbi.nlm.nih.gov/articles/PMC5650478/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Apple-green birefringence after Congo red staining identifies amyloid deposits.",
+          "page": 208
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Epithelial and stromal elements of this kind suggest a pleomorphic adenoma, which typically presents as a discrete salivary mass.",
+          "page": 383
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Noncaseating granulomas suggest a granulomatous process such as sarcoidosis. They differ from the lymphocytic foci of Sjögren syndrome.",
+          "page": 695
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Pus in ducts favors acute bacterial sialadenitis. That would fit a painful acute gland illness better than a year of dry eyes and mouth.",
+          "page": null,
+          "note": "The book describes infectious sialadenitis on First Aid 2026 p. 383. The suppurative pattern and time-course comparison are clinical-pathologic reasoning in this case."
+        }
+      ]
+    },
+    {
+      "id": "q719",
+      "status": "approved",
+      "questionHash": "f93e05d0e301be04ff90d3dadc94c7ef0c86dc22c85adabbdfefd7f969da9be7",
+      "text": "Cervical cord injury can interrupt sympathetic cardiovascular control, producing hypotension with bradycardia.\n\nWhy D is correct: The lesion, warm legs, and slow pulse together favor loss of sympathetic tone. They explain the low pressure despite the absence of an identified bleeding source.\n\nWhy A is not correct: Hemorrhage usually triggers sympathetic vasoconstriction and a faster pulse. Warm skin with marked bradycardia fits the cord injury better.\n\nWhy B is not correct: Pericardial tamponade limits cardiac filling; the absence of a pericardial effusion weakens that explanation here.\n\nWhy C is not correct: Massive pulmonary embolism obstructs right ventricular outflow. It does not account for the close association of hypotension and limb paralysis after cervical trauma as well as sympathetic interruption does.\n\nWhy E is not correct: Tension pneumothorax obstructs venous return. Equal breath sounds and the cervical neurologic findings favor the alternative mechanism.",
+      "parts": {
+        "point": "Cervical cord injury can interrupt sympathetic cardiovascular control, producing hypotension with bradycardia.",
+        "right": "The lesion, warm legs, and slow pulse together favor loss of sympathetic tone. They explain the low pressure despite the absence of an identified bleeding source.",
+        "wrong": {
+          "A": "Hemorrhage usually triggers sympathetic vasoconstriction and a faster pulse. Warm skin with marked bradycardia fits the cord injury better.",
+          "B": "Pericardial tamponade limits cardiac filling; the absence of a pericardial effusion weakens that explanation here.",
+          "C": "Massive pulmonary embolism obstructs right ventricular outflow. It does not account for the close association of hypotension and limb paralysis after cervical trauma as well as sympathetic interruption does.",
+          "E": "Tension pneumothorax obstructs venous return. Equal breath sounds and the cervical neurologic findings favor the alternative mechanism."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cervical cord injury can interrupt sympathetic cardiovascular control, producing hypotension with bradycardia.",
+          "page": null,
+          "note": "The combination after cervical injury was checked in the Trauma Audit and Research Network cohort https://pubmed.ncbi.nlm.nih.gov/17688997/."
+        },
+        {
+          "part": "right",
+          "statement": "The lesion, warm legs, and slow pulse together favor loss of sympathetic tone. They explain the low pressure despite the absence of an identified bleeding source.",
+          "page": null,
+          "note": "Case application; the clinical association is documented in https://pubmed.ncbi.nlm.nih.gov/17688997/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hemorrhage usually triggers sympathetic vasoconstriction and a faster pulse. Warm skin with marked bradycardia fits the cord injury better.",
+          "page": 317
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Pericardial tamponade limits cardiac filling; the absence of a pericardial effusion weakens that explanation here.",
+          "page": 317
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Massive pulmonary embolism obstructs right ventricular outflow. It does not account for the close association of hypotension and limb paralysis after cervical trauma as well as sympathetic interruption does.",
+          "page": 317
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tension pneumothorax obstructs venous return. Equal breath sounds and the cervical neurologic findings favor the alternative mechanism.",
+          "page": 317
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Falling arterial pressure in hemorrhage normally increases sympathetic outflow, vasoconstriction and heart rate.",
+          "page": 298
+        }
+      ]
+    },
+    {
+      "id": "q720",
+      "status": "approved",
+      "questionHash": "b9eaef12a73226341bdc203c38c6cef9975c8e75d6eb1b4879a0156167e329e5",
+      "text": "Two measurements on the same person form one pair. A paired t test tests the mean of the within-person differences.\n\nWhy D is correct: Each participant contributes one change in walking distance. The stated distribution of the changes supports comparing their mean with zero using the paired t statistic.\n\nWhy A is not correct: A chi-square test of independence uses counts across categories. Here the outcome is a measured distance.\n\nWhy B is not correct: Fisher exact testing uses categorical counts, often when expected cell counts are small. No contingency table is being analyzed here.\n\nWhy C is not correct: An independent two-sample test discards the matching of the before and after values from each adult.\n\nWhy E is not correct: The rank-sum test compares independent samples. It neither uses the pairing here nor directly tests the mean of the differences.",
+      "parts": {
+        "point": "Two measurements on the same person form one pair. A paired t test tests the mean of the within-person differences.",
+        "right": "Each participant contributes one change in walking distance. The stated distribution of the changes supports comparing their mean with zero using the paired t statistic.",
+        "wrong": {
+          "A": "A chi-square test of independence uses counts across categories. Here the outcome is a measured distance.",
+          "B": "Fisher exact testing uses categorical counts, often when expected cell counts are small. No contingency table is being analyzed here.",
+          "C": "An independent two-sample test discards the matching of the before and after values from each adult.",
+          "E": "The rank-sum test compares independent samples. It neither uses the pairing here nor directly tests the mean of the differences."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Two measurements on the same person form one pair. A paired t test tests the mean of the within-person differences.",
+          "page": null,
+          "note": "The paired-difference method and test statistic are specified by NIST (https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm); the book covers the general t test."
+        },
+        {
+          "part": "right",
+          "statement": "Each participant contributes one change in walking distance. The stated distribution of the changes supports comparing their mean with zero using the paired t statistic.",
+          "page": null,
+          "note": "The paired-difference method and test statistic are specified by NIST (https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm); the book covers the general t test."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A chi-square test of independence uses counts across categories. Here the outcome is a measured distance.",
+          "page": 267
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fisher exact testing uses categorical counts, often when expected cell counts are small. No contingency table is being analyzed here.",
+          "page": 267
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An independent two-sample test discards the matching of the before and after values from each adult.",
+          "page": null,
+          "note": "The paired-difference method and test statistic are specified by NIST (https://www.itl.nist.gov/div898/handbook/prc/section3/prc311.htm); the book covers the general t test."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The rank-sum test compares independent samples. It neither uses the pairing here nor directly tests the mean of the differences.",
+          "page": null,
+          "note": "NIST identifies the rank-sum procedure as a two-sample comparison of independent populations: https://www.itl.nist.gov/div898/handbook/prc/section3/prc35.htm."
+        }
+      ]
+    },
+    {
+      "id": "q721",
+      "status": "approved",
+      "questionHash": "cdf4299f2d9a0d4c0d8d50117855abd222b2f1cb73d28e7a56a5da6d70c6ef67",
+      "text": "An association across populations can have a different magnitude or direction within the populations.\n\nWhy C is correct: Counties with more residents walking to work generally have a lower prevalence of hypertension. The two surveys provide no joint walking and blood pressure measurements for individual residents.\n\nWhy A is not correct: The negative county association is visible, but it does not establish a negative association among people within a county.\n\nWhy B is not correct: The county relationship is negative. A positive individual relationship is possible, but the aggregate observations cannot establish it.\n\nWhy D is not correct: The county pattern slopes downward. The data also cannot determine whether the individual association is negative.\n\nWhy E is not correct: The figure does not show higher hypertension prevalence as the percentage walking rises, and there are no linked individual observations.\n\nWhy F is not correct: The individual association is undetermined, but the county association runs in the opposite direction from this option.",
+      "parts": {
+        "point": "An association across populations can have a different magnitude or direction within the populations.",
+        "right": "Counties with more residents walking to work generally have a lower prevalence of hypertension. The two surveys provide no joint walking and blood pressure measurements for individual residents.",
+        "wrong": {
+          "A": "The negative county association is visible, but it does not establish a negative association among people within a county.",
+          "B": "The county relationship is negative. A positive individual relationship is possible, but the aggregate observations cannot establish it.",
+          "D": "The county pattern slopes downward. The data also cannot determine whether the individual association is negative.",
+          "E": "The figure does not show higher hypertension prevalence as the percentage walking rises, and there are no linked individual observations.",
+          "F": "The individual association is undetermined, but the county association runs in the opposite direction from this option."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An association across populations can have a different magnitude or direction within the populations.",
+          "page": 256
+        },
+        {
+          "part": "right",
+          "statement": "Counties with more residents walking to work generally have a lower prevalence of hypertension. The two surveys provide no joint walking and blood pressure measurements for individual residents.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The negative county association is visible, but it does not establish a negative association among people within a county.",
+          "page": 256
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The county relationship is negative. A positive individual relationship is possible, but the aggregate observations cannot establish it.",
+          "page": 256
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The county pattern slopes downward. The data also cannot determine whether the individual association is negative.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The figure does not show higher hypertension prevalence as the percentage walking rises, and there are no linked individual observations.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "The individual association is undetermined, but the county association runs in the opposite direction from this option.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q722",
+      "status": "approved",
+      "questionHash": "7faaa805ac52898a38573486292517eafeefcf8184751c3bd8084f0f521282ee",
+      "text": "When a patient expresses fear, acknowledge it and make room for the patient to explain its meaning.\n\nWhy D is correct: The patient has shifted from medication to a memory of dependence. Reflecting the fear lets him say whether loss of independence, burden on his spouse, or something else worries him most.\n\nWhy A is not correct: Discussing the spouse’s future role assumes what worries him and starts planning before he has explained it.\n\nWhy B is not correct: Requesting his father’s treatment history redirects a personal fear into a factual interview.\n\nWhy C is not correct: Offering reassuring examples moves past the feeling before the patient has said what he needs.\n\nWhy E is not correct: An occupational therapy referral addresses a practical issue the patient has not yet asked the physician to solve.",
+      "parts": {
+        "point": "When a patient expresses fear, acknowledge it and make room for the patient to explain its meaning.",
+        "right": "The patient has shifted from medication to a memory of dependence. Reflecting the fear lets him say whether loss of independence, burden on his spouse, or something else worries him most.",
+        "wrong": {
+          "A": "Discussing the spouse’s future role assumes what worries him and starts planning before he has explained it.",
+          "B": "Requesting his father’s treatment history redirects a personal fear into a factual interview.",
+          "C": "Offering reassuring examples moves past the feeling before the patient has said what he needs.",
+          "E": "An occupational therapy referral addresses a practical issue the patient has not yet asked the physician to solve."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When a patient expresses fear, acknowledge it and make room for the patient to explain its meaning.",
+          "page": 273
+        },
+        {
+          "part": "right",
+          "statement": "The patient has shifted from medication to a memory of dependence. Reflecting the fear lets him say whether loss of independence, burden on his spouse, or something else worries him most.",
+          "page": 271
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Discussing the spouse’s future role assumes what worries him and starts planning before he has explained it.",
+          "page": 271
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Requesting his father’s treatment history redirects a personal fear into a factual interview.",
+          "page": 273
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Offering reassuring examples moves past the feeling before the patient has said what he needs.",
+          "page": 273
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An occupational therapy referral addresses a practical issue the patient has not yet asked the physician to solve.",
+          "page": 271
+        }
+      ]
+    },
+    {
+      "id": "q723",
+      "status": "approved",
+      "questionHash": "d5ecf32f1ae0cb7984146222d16465e636c0519e3934855d9dcc313778b00b75",
+      "text": "A weekly average can conceal a large amount consumed on a single day. Ask about quantity on a drinking day.\n\nWhy D is correct: Asking what and how much he consumed on his heaviest day obtains the information needed to estimate peak intake without implying a diagnosis.\n\nWhy A is not correct: A wish to cut down concerns the patient’s perception of drinking. It supplies no amount for a drinking day.\n\nWhy B is not correct: Family concern may be worth discussing, but it does not quantify intake.\n\nWhy C is not correct: Counting days without alcohol measures frequency and leaves the number of drinks on any one day unknown.\n\nWhy E is not correct: Exploring social triggers asks why he drinks at games. The missing information is how much he consumes then.",
+      "parts": {
+        "point": "A weekly average can conceal a large amount consumed on a single day. Ask about quantity on a drinking day.",
+        "right": "Asking what and how much he consumed on his heaviest day obtains the information needed to estimate peak intake without implying a diagnosis.",
+        "wrong": {
+          "A": "A wish to cut down concerns the patient’s perception of drinking. It supplies no amount for a drinking day.",
+          "B": "Family concern may be worth discussing, but it does not quantify intake.",
+          "C": "Counting days without alcohol measures frequency and leaves the number of drinks on any one day unknown.",
+          "E": "Exploring social triggers asks why he drinks at games. The missing information is how much he consumes then."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A weekly average can conceal a large amount consumed on a single day. Ask about quantity on a drinking day.",
+          "page": null,
+          "note": "NIAAA distinguishes typical weekly intake from the amount consumed on a single day (https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/screen-and-assess-use-quick-effective-methods)."
+        },
+        {
+          "part": "right",
+          "statement": "Asking what and how much he consumed on his heaviest day obtains the information needed to estimate peak intake without implying a diagnosis.",
+          "page": null,
+          "note": "NIAAA distinguishes typical weekly intake from the amount consumed on a single day (https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/screen-and-assess-use-quick-effective-methods)."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A wish to cut down concerns the patient’s perception of drinking. It supplies no amount for a drinking day.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Family concern may be worth discussing, but it does not quantify intake.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Counting days without alcohol measures frequency and leaves the number of drinks on any one day unknown.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Exploring social triggers asks why he drinks at games. The missing information is how much he consumes then.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q724",
+      "status": "approved",
+      "questionHash": "e6b77b402f2789489eb8bf135428d5d98cfdda0e6fb3794c503d1a583d5a0171",
+      "text": "Once a patient has decided to change, help turn the intention into a specific step the patient chooses.\n\nWhy E is correct: She has chosen her goal and named the vending machine as an obstacle. Planning one replacement and arranging access to water addresses both.\n\nWhy A is not correct: She already understands her reasons. More information does not address the obstacle she has identified.\n\nWhy B is not correct: A change in what her family buys does not address the school situation she selected as her first step.\n\nWhy C is not correct: Weighing advantages and disadvantages helps someone who is ambivalent. This patient has already decided to act.\n\nWhy D is not correct: Exploring her reasons could support motivation earlier. She is now asking how to put a decision into practice.",
+      "parts": {
+        "point": "Once a patient has decided to change, help turn the intention into a specific step the patient chooses.",
+        "right": "She has chosen her goal and named the vending machine as an obstacle. Planning one replacement and arranging access to water addresses both.",
+        "wrong": {
+          "A": "She already understands her reasons. More information does not address the obstacle she has identified.",
+          "B": "A change in what her family buys does not address the school situation she selected as her first step.",
+          "C": "Weighing advantages and disadvantages helps someone who is ambivalent. This patient has already decided to act.",
+          "D": "Exploring her reasons could support motivation earlier. She is now asking how to put a decision into practice."
+        }
+      },
+      "reviewedBy": "Logan Nye",
+      "reviewedAt": "2026-11-18T00:29:49.707Z",
+      "source": "FirstPass PR #109: data/draft-explanations.json at 5569ac9ece677dde251a128efa484bb2968a099a, q685–q724, reviewed as firstpass-724-review.html (SHA-256 2cc5e24f3c4e5f344e8d25937f3316cbd1f22436545f1b7dc2e2a1b87cea8048).",
+      "pagesOf": "First Aid for the USMLE Step 1 2026",
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Once a patient has decided to change, help turn the intention into a specific step the patient chooses.",
+          "page": 586
+        },
+        {
+          "part": "right",
+          "statement": "She has chosen her goal and named the vending machine as an obstacle. Planning one replacement and arranging access to water addresses both.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "She already understands her reasons. More information does not address the obstacle she has identified.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A change in what her family buys does not address the school situation she selected as her first step.",
+          "page": null,
+          "note": "This is an inference from the original case or exhibit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Weighing advantages and disadvantages helps someone who is ambivalent. This patient has already decided to act.",
+          "page": 586
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Exploring her reasons could support motivation earlier. She is now asking how to put a decision into practice.",
+          "page": 586
+        }
+      ]
     }
   ]
 }
