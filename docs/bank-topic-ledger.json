@@ -16030,5 +16030,325 @@
   "diagnosis": "Donor registration and emergency treatment decisions",
   "concept": "Address a prospective donor’s fear of undertreatment by explaining the separate responsibilities of the treating and organ recovery teams",
   "asks": "best response"
+ },
+ {
+  "id": "q2005",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Evidence of iron depletion during an inflammatory flare",
+  "concept": "Identify a cellular iron-demand marker that favors absolute nutritional iron deficiency over inflammatory sequestration",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2006",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antibody excess in nontreponemal syphilis serology",
+  "concept": "Infer impaired flocculation from discordant undiluted and diluted tests using a constant amount of lipoidal antigen",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2007",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Combined nutritional deficits obscured by a normal mean red-cell volume",
+  "concept": "Identify which of two volume distributions supports coexisting micronutrient deficiencies with opposite effects on cell size",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2008",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hereditary hemorrhagic telangiectasia",
+  "concept": "Distinguish inherited structural vascular bleeding with visceral shunting from defects of platelets, coagulation or connective tissue",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2009",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Red-cell aggregation artifact in automated blood counts",
+  "concept": "Predict the direction of error in a count and a size measurement when cold-sensitive cells reach the detector in clumps",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2010",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Crossed extension accompanying ipsilateral withdrawal",
+  "concept": "Predict the opposite limb’s paired muscle response as a spinal withdrawal circuit transfers the load",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2011",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bilateral ventral pontine infarction presenting with retained awareness",
+  "concept": "Localize loss of voluntary limb and bulbar outputs when purposeful vertical gaze proves comprehension",
+  "asks": "localization"
+ },
+ {
+  "id": "q2012",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Temporary auditory threshold shift after sound exposure",
+  "concept": "Use serial frequency-specific thresholds to quantify the largest reversible decrement in sensitivity",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2013",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Depersonalization/derealization disorder",
+  "concept": "Distinguish persistent detachment with preserved reality testing from psychosis, panic and other dissociative illness",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2014",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cortical recruitment during a focal clonic motor seizure",
+  "concept": "Trace the hemisphere and direction of motor cortex recruitment during a clonic march from the hand to the lower face",
+  "asks": "localization"
+ },
+ {
+  "id": "q2015",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diffuse telogen effluvium after severe dietary restriction",
+  "concept": "Distinguish synchronized resting-phase shedding after rapid weight loss from immediate hair matrix injury or permanent follicle loss",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2016",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Eikenella hand infection after tooth contact",
+  "concept": "Identify an oral gram-negative bacillus from the dental source of a deep hand infection and pitting colonies",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2017",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of a medial knee stabilizer on paired stress testing",
+  "concept": "Use the direction of measured joint opening during stress and preserved cruciate testing to identify the injured restraint",
+  "asks": "localization"
+ },
+ {
+  "id": "q2018",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passive finger closure during wrist extension after cervical cord injury",
+  "concept": "Distinguish tension in long digital flexor tendons from recovered active finger flexion during tenodesis grasp",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2019",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postextrasystolic pressure dissociation in dynamic ventricular outflow obstruction",
+  "concept": "Interpret opposing ventricular and aortic responses on paired measurements to distinguish worsening dynamic obstruction from improved forward ejection",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2020",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Atrioventricular bundle injury after perimembranous septal repair",
+  "concept": "Localize complete loss of atrioventricular conduction to tissue near the posteroinferior edge of a membranous defect",
+  "asks": "localization"
+ },
+ {
+  "id": "q2021",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Caffeine attenuation of regadenoson-induced coronary hyperemia",
+  "concept": "Explain a smaller relative perfusion defect after recent caffeine ingestion despite unchanged coronary anatomy",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2022",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dilutional hyponatremia during endurance exercise",
+  "concept": "Use drinking history, weight change, tonicity and urine concentration to distinguish excess hypotonic intake with impaired water excretion from isolated sweat sodium loss",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2023",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Airway hyperresponsiveness despite normal baseline spirometry",
+  "concept": "Interpret a reproducible FEV1 response to inhaled methacholine and distinguish it from fixed obstruction or impaired diffusion",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2024",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Unilateral ureterovaginal fistula after pelvic surgery",
+  "concept": "Localize continuous postoperative urinary leakage despite preserved voiding by contrasting vaginal fluid with bladder dye and upper tract findings",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2025",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic oxalate overproduction in primary hyperoxaluria type 1",
+  "concept": "Identify the immediate two-carbon substrate that can be diverted from glycine formation into excess oxalate synthesis in the liver",
+  "asks": "precursor metabolism"
+ },
+ {
+  "id": "q2026",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partitioning pulmonary diffusing resistance",
+  "concept": "Use a fitted reciprocal diffusing-capacity plot to distinguish membrane transfer resistance from blood-side resistance",
+  "asks": "interpret reciprocal plot"
+ },
+ {
+  "id": "q2027",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gastric Dieulafoy lesion",
+  "concept": "Diagnose an intermittently bleeding large-caliber submucosal artery exposed through a small otherwise bland mucosal defect",
+  "asks": "most likely source"
+ },
+ {
+  "id": "q2028",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal composition and gallbladder stasis during rapid weight loss",
+  "concept": "Use matched lithogenic bile and weight loss to identify impaired meal-induced gallbladder emptying on a very-low-fat diet",
+  "asks": "diet-dependent mechanism"
+ },
+ {
+  "id": "q2029",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Molecular detection after resolution of C. difficile diarrhea",
+  "concept": "Distinguish detection of a toxin gene after clinical recovery from evidence of active recurrent toxin-mediated disease",
+  "asks": "clinical interpretation"
+ },
+ {
+  "id": "q2030",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intrahepatic cholestasis of pregnancy",
+  "concept": "Diagnose pregnancy-associated cholestasis from unexplained late gestational pruritus and elevated circulating bile acids",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q2031",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intrathymic parathyroid adenoma",
+  "concept": "Use the embryonic migration of a parathyroid gland with the thymus to identify its pouch of origin",
+  "asks": "embryonic origin"
+ },
+ {
+  "id": "q2032",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "POU1F1-dependent anterior pituitary cell differentiation",
+  "concept": "Predict a third deficient pituitary hormone from loss of a lineage-specific transcription factor in a child with growth failure and central hypothyroidism",
+  "asks": "endocrine cell lineage"
+ },
+ {
+  "id": "q2033",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gonadotropin pulsatility during lactation",
+  "concept": "Compare the frequency of visible LH peaks across matched six-hour recordings and use the GnRH challenge to judge functional gonadotroph reserve",
+  "asks": "interpret hormone recordings"
+ },
+ {
+  "id": "q2034",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure of corporal veno-occlusion",
+  "concept": "Use preserved cavernosal arterial inflow and sustained positive end-diastolic flow to identify failed suppression of venous outflow",
+  "asks": "vascular physiology"
+ },
+ {
+  "id": "q2035",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucose-derived glycerol backbone in fed adipocytes",
+  "concept": "Identify the immediate glycolytic precursor for glycerol phosphate in an adipocyte storing dietary fatty acids",
+  "asks": "nutrient carbon fate"
+ },
+ {
+  "id": "q2036",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Listeria rhombencephalitis",
+  "concept": "Identify a bacterial illness with biphasic evolution into asymmetric brainstem disease and concordant bloodstream findings",
+  "asks": "most likely organism"
+ },
+ {
+  "id": "q2037",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired molybdenum deficiency during parenteral nutrition",
+  "concept": "Infer a missing dietary trace element from concurrent defects of sulfite and purine oxidation in prolonged parenteral feeding",
+  "asks": "micronutrient requirement"
+ },
+ {
+  "id": "q2038",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paternal gonadal mosaicism",
+  "concept": "Interpret a recurrent paternal variant that is undetectable in blood but present in a subset of individually sampled sperm",
+  "asks": "inheritance mechanism"
+ },
+ {
+  "id": "q2039",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Branchpoint chemistry of precursor RNA splicing",
+  "concept": "Use positions on a precursor transcript to identify the two riboses joined by the lariat-forming bond during the first splicing reaction",
+  "asks": "interpret splicing diagram"
+ },
+ {
+  "id": "q2040",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Incremental cost per quality-adjusted life-year",
+  "concept": "Compare incremental rather than total costs and QALYs against a stated decision threshold",
+  "asks": "economic evaluation"
+ },
+ {
+  "id": "q2041",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Back-transformation of group mean log concentrations",
+  "concept": "Use the direction and magnitude of a difference on a base-2 log scale to compare group geometric means on the original scale",
+  "asks": "interpret logged laboratory data"
+ },
+ {
+  "id": "q2042",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining why an unidentified routine specimen must be recollected",
+  "concept": "Explain an identification error and negotiate recollection without retrospectively attributing an unlabeled routine blood sample to a patient",
+  "asks": "best response"
+ },
+ {
+  "id": "q2043",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to a request for personal disclosure during a fertility decision",
+  "concept": "Clarify the question behind a request for personal information and keep counseling centered on the patient’s own treatment priorities",
+  "asks": "best response"
+ },
+ {
+  "id": "q2044",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Receiving collateral information without authorization for reciprocal disclosure",
+  "concept": "Respond to a relative’s unsolicited safety observations while preserving confidentiality for a capable adult who declined disclosure",
+  "asks": "best physician response"
  }
 ]
