@@ -1,12 +1,11 @@
 # Approved explanation content
 
-**q765–q804 ready for review, November 17, 2026 (Pacific).** The development
-bank contains 804 questions. Each of the 40 new drafts explains the keyed
-answer and every distractor. The 320 statement checks include
-166 printed First Aid 2026 page references and
-154 notes on external sources or reasoning from the case.
-The released bank contains 260 approved explanations. An additional 504
-earlier questions await their first explanation.
+**q765–q804 approved, November 17, 2026 (Pacific).** Logan Nye approved all
+40 explanations on November 18 at 02:04:18.336 UTC and requested publication.
+The approval manifest records PR #111 revision `eee915a` and the SHA-256 of
+the reviewed sheet. The 320 checks contain 166 printed First Aid 2026 page
+references and 154 source or reasoning notes. The approved release contains
+804 questions and 300 explanations.
 
 **q725–q764 approved, November 17, 2026 (Pacific).** Logan Nye approved all
 40 explanations together on November 18 at 01:45:03.222 UTC. The manifest

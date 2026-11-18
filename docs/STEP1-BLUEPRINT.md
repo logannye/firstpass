@@ -234,7 +234,7 @@ the stems, choices and teaching paragraphs found no matching run of 12
 normalized words in the local First Aid 2026 text or the three captured
 reference files used by `tools/check-verbatim.mjs`.
 
-The 40 explanations are in the draft manifest for Logan’s review. The approval
+Logan approved the 40 explanations together on November 17. The approval
 history is in `docs/APPROVED_EXPLANATIONS.md`.
 
 ### q725–q764, November 17, 2026 (Pacific)

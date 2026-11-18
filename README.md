@@ -1224,10 +1224,10 @@ npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
 
 ## Explanations
 
-The development bank contains 40 draft explanations for q765–q804. Run
-`node tools/draft-explanations.mjs sheet` to read them together. The previous
-release included 764 live questions and 260 approved explanations.
-See `docs/APPROVED_EXPLANATIONS.md` for the review record.
+Logan approved all 40 explanations for q765–q804 together. The bank contains
+804 questions and 300 approved explanations. The remaining 504 questions
+await their first approved explanation. See `docs/APPROVED_EXPLANATIONS.md`
+for the review record.
 
 An explanation is the teaching text of one question. It is written as a
 draft, read by Logan, and shown to a student only after his review is
