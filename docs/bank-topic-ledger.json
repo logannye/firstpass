@@ -13790,5 +13790,325 @@
   "diagnosis": "Inviting discussion of sexual concerns during cancer survivorship",
   "concept": "Respond to new dyspareunia after cancer therapy by validating its importance and inviting the patient to define symptoms and goals before deciding on treatment",
   "asks": "physician response"
+ },
+ {
+  "id": "q1725",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient neonatal zinc deficiency from low breast-milk zinc",
+  "concept": "Distinguish a maternal defect of zinc secretion into milk from infant intestinal zinc malabsorption",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1726",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Initial lymph entry into the subcapsular sinus",
+  "concept": "Identify the first nodal sinus encountered by incoming lymph using its position relative to the capsule in an oriented tissue section",
+  "asks": "localization"
+ },
+ {
+  "id": "q1727",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lemierre syndrome",
+  "concept": "Recognize postpharyngitic septic internal jugular thrombophlebitis from a unilateral neck process with metastatic pulmonary lesions",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1728",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selenium-dependent erythrocyte peroxide reduction",
+  "concept": "Distinguish failure to use reduced glutathione for peroxide detoxification from failure to regenerate glutathione during inadequate selenium intake",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1729",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Systemic AL amyloidosis with acquired factor X deficiency",
+  "concept": "Identify the systemic cause of an acquired isolated factor X deficit in a patient with renal protein loss and a monoclonal light chain",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1730",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Unilateral pharyngeal afferent deficit",
+  "concept": "Localize asymmetric triggering of a bilateral gag response when palate motor function is preserved",
+  "asks": "localization"
+ },
+ {
+  "id": "q1731",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Auditory neuropathy spectrum physiology",
+  "concept": "Infer preserved cochlear outer hair-cell function despite impaired synchronous transmission to the auditory brainstem",
+  "asks": "localization"
+ },
+ {
+  "id": "q1732",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Semantic variant primary progressive aphasia",
+  "concept": "Identify selective progressive loss of word and object knowledge with preserved fluency and sentence repetition",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1733",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantal content at a neuromuscular synapse",
+  "concept": "Distinguish reduced presynaptic quantal content from smaller postsynaptic responses to individual vesicles",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1734",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Area postrema and circulating emetic signals",
+  "concept": "Locate a blood-accessible medullary sensory region that can initiate emesis when a circulating signal poorly crosses the usual blood–brain barrier",
+  "asks": "localization"
+ },
+ {
+  "id": "q1735",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Majocchi granuloma",
+  "concept": "Recognize a dermatophyte folliculitis extending into dermis from follicle-centered nodules after treatment of a scaly plaque with topical corticosteroid",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1736",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Freiberg infraction of the second metatarsal head",
+  "concept": "Identify the source of focal metatarsophalangeal pain using metatarsal-head flattening and subchondral sclerosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1737",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Energy availability in an athlete",
+  "concept": "Calculate dietary energy remaining after exercise expenditure per kilogram of fat-free mass, distinguishing it from total energy balance",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1738",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Radial distribution of cortical bone and torsional stiffness",
+  "concept": "Relate increased resistance to twisting to redistribution of the same cortical area farther from the long axis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1739",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Effusive-constrictive pericarditis",
+  "concept": "Diagnose persistent constrictive filling after effective relief of elevated intrapericardial pressure from an effusion",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1740",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Arterial runoff and diastolic pressure decay",
+  "concept": "Infer relative peripheral resistance from a diastolic pressure decline at fixed arterial compliance and downstream pressure",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1741",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Left ventricular isovolumic relaxation time constant",
+  "concept": "Interpret persistence of ventricular pressure above its asymptote during an equal interval between aortic closure and mitral opening",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1742",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Elastic work per breath in restrictive lung disease",
+  "concept": "Infer why increasing tidal volume incurs a disproportionate elastic work cost in a stiff lung, at matched compliance within a short comparison",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1743",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meat intake and interpretation of creatinine-normalized urine measurements",
+  "concept": "Explain a change in a normalized urinary marker when complete collections show stable marker output and altered dietary creatinine excretion",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1744",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Low urine pH despite low ammonium excretion",
+  "concept": "Distinguish urinary hydrogen ion activity from buffered net acid excretion in hyperkalemic normal-gap acidosis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1745",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dialysis disequilibrium during rapid correction of severe uremia",
+  "concept": "Infer the direction of transient brain-plasma osmotic water movement from the relative rates of urea removal in initial hemodialysis",
+  "asks": "compartment physiology"
+ },
+ {
+  "id": "q1746",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bladder outlet obstruction on pressure-flow testing",
+  "concept": "Distinguish an obstructed outlet from detrusor underactivity by interpreting simultaneous detrusor pressure and urinary flow during voiding",
+  "asks": "physiologic diagnosis"
+ },
+ {
+  "id": "q1747",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fitz-Hugh-Curtis syndrome",
+  "concept": "Diagnose inflammation of the hepatic capsule as a complication of pelvic inflammatory disease with relatively preserved hepatocyte and biliary function",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1748",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Specificity of pancreatic trypsin during dietary protein digestion",
+  "concept": "Identify the luminal endopeptidase from positions of two peptide bonds cleaved in a defined segment of food protein",
+  "asks": "digestive enzyme specificity"
+ },
+ {
+  "id": "q1749",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposing microscopic flows of hepatic blood and bile",
+  "concept": "Trace a portal venous blood marker and a hepatocyte-secreted biliary marker between central and peripheral structures on an original lobular diagram",
+  "asks": "microanatomic flow"
+ },
+ {
+  "id": "q1750",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Benign ovarian fibroma with Meigs syndrome",
+  "concept": "Explain resolution of otherwise unexplained pleural and peritoneal effusions after resection of a benign ovarian stromal tumor",
+  "asks": "clinicopathologic mechanism"
+ },
+ {
+  "id": "q1751",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of mammary calcium-regulating signals after weaning in hypoparathyroidism",
+  "concept": "Predict the effect of weaning on serum calcium and active vitamin D requirements after lactation temporarily reduced treatment needs in permanent hypoparathyroidism",
+  "asks": "maternal nutrient allocation"
+ },
+ {
+  "id": "q1752",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Biotin interference in thyroid immunoassays",
+  "concept": "Infer opposite analytic errors in a sandwich versus competitive assay when excess circulating biotin reduces capture of labeled complexes",
+  "asks": "assay mechanism"
+ },
+ {
+  "id": "q1753",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "FMR1 premutation-associated ovarian insufficiency",
+  "concept": "Interpret multigenerational ovarian insufficiency, adult-onset tremor/ataxia and intellectual disability using FMR1 repeat-size-dependent phenotypes",
+  "asks": "genetic mechanism"
+ },
+ {
+  "id": "q1754",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separating neural and uterine components of the cervical stretch reflex",
+  "concept": "Predict pituitary secretion and direct myometrial responsiveness after selective interruption of cervical sensory input late in pregnancy",
+  "asks": "feedback perturbation"
+ },
+ {
+  "id": "q1755",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting clock-timed cortisol in a night-shift worker",
+  "concept": "Recognize mismatch between fixed clock sampling and habitual sleep-wake schedule when evaluating an apparent loss of the cortisol nadir",
+  "asks": "endocrine testing"
+ },
+ {
+  "id": "q1756",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net gluconeogenic contribution of a dietary odd-chain fatty acid",
+  "concept": "Identify the terminal three-carbon fatty-acid fragment that can contribute net carbon to glucose by entering the citric acid cycle through succinyl-CoA",
+  "asks": "nutrient carbon fate"
+ },
+ {
+  "id": "q1757",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Necrotizing otitis externa with skull base osteomyelitis",
+  "concept": "Distinguish invasive external ear infection with cranial neuropathy from uncomplicated canal inflammation and primary middle-ear disease",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1758",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Signal-dependent nuclear import of a transcription factor",
+  "concept": "Localize loss of nuclear accumulation to defective importin binding using preserved cytosolic protein function and rescue with a replacement localization sequence",
+  "asks": "intracellular targeting"
+ },
+ {
+  "id": "q1759",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Somatic copy-neutral loss of heterozygosity at a tumor suppressor",
+  "concept": "Distinguish retention of two copies of a single parental haplotype in tumor cells from a simple chromosomal deletion or constitutional homozygosity",
+  "asks": "tumor genetic inference"
+ },
+ {
+  "id": "q1760",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Restricted mean survival time",
+  "concept": "Calculate mean survival time accumulated during a prespecified observation window by integrating the stepwise probability of survival",
+  "asks": "survival curve interpretation"
+ },
+ {
+  "id": "q1761",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Screening overdiagnosis after long-term follow-up",
+  "concept": "Identify detection of clinically silent disease when a persistent cumulative incidence excess after adequate catch-up exceeds gains from merely advancing diagnosis",
+  "asks": "screening interpretation"
+ },
+ {
+  "id": "q1762",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Restoring access when scheduling requires an unavailable digital tool",
+  "concept": "Identify a digital access barrier, collaborate on an available telephone scheduling route and confirm how the patient can reach future care",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1763",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reconciling duplicate brand and generic prescriptions",
+  "concept": "Clarify the active ingredient, determine what the patient has actually taken and provide one reconciled plan when apparently different labels refer to the same medicine",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1764",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to an intercepted medication near miss",
+  "concept": "Encourage reporting an intercepted hazard using factual process details so a learning system can examine packaging and storage before a patient is injured",
+  "asks": "team communication"
  }
 ]

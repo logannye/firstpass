@@ -6095,6 +6095,104 @@ function trialAssignment1724() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="432" height="221" viewBox="0 0 432 221" role="img" aria-label="80 enrolled: 60 mild, 20 severe. Within mild, 30 receive A and 30 B. Within severe, 10 receive A and 10 B."><rect width="432" height="221" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#26424e"><path d="M216 46V64H111V78M216 64H321V78M111 109V139H59V155M111 139H161V155M321 109V139H270V155M321 139H373V155" fill="none" stroke="#617e8b" stroke-width="1.7"/>' + box(154, 15, 124, '80 enrolled', '#dfe8ed') + box(54, 78, 114, '60 mild', '#e9edf1') + box(264, 78, 114, '20 severe', '#e9edf1') + box(15, 155, 87, 'A: 30', '#deeced') + box(117, 155, 87, 'B: 30', '#f3e6d6') + box(226, 155, 87, 'A: 10', '#deeced') + box(329, 155, 87, 'B: 10', '#f3e6d6') + '</g></svg>';
 }
 
+function synapticAmplitudes1764() {
+  const b = [text(234, 20, 'Endplate response amplitudes', {
+      size: 15,
+      bold: true
+    })],
+    y = v => 163 - 25 * v;
+  b.push(text(6, 39, 'Mean (mV)', {
+    size: 10,
+    anchor: 'start'
+  }), line(61, y(0), 61, y(4.6)), line(61, y(0), 417, y(0)));
+  for (const v of [0, 1, 2, 3, 4]) b.push(line(57, y(v), 61, y(v)), text(50, y(v) + 4, String(v), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const [i, [label, a, c]] of [['Miniature', .5, .5], ['Evoked', 4, 2]].entries()) {
+    const xx = 105 + 175 * i;
+    b.push(rect(xx, y(a), 35, 25 * a, {
+      fill: '#444'
+    }), rect(xx + 41, y(c), 35, 25 * c, {
+      fill: '#bbb'
+    }), text(xx + 38, 181, label, {
+      size: 12
+    }));
+  }
+  b.push(rect(98, 200, 14, 12, {
+    fill: '#444'
+  }), text(119, 210, 'Condition A', {
+    size: 11,
+    anchor: 'start'
+  }), rect(253, 200, 14, 12, {
+    fill: '#bbb'
+  }), text(274, 210, 'Condition B', {
+    size: 11,
+    anchor: 'start'
+  }));
+  return doc(442, 228, b);
+}
+
+function arterialRunoff1764() {
+  const b = [text(238, 19, 'Reservoir pressure after inflow stops', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 75 + 350 * t,
+    y = p => 168 - p;
+  b.push(line(x(0), y(0), x(0), y(120)), line(x(0), y(0), x(.9), y(0)), text(9, 38, 'mm Hg', {
+    anchor: 'start',
+    size: 11
+  }));
+  for (const p of [0, 30, 60, 90, 120]) b.push(line(x(0) - 4, y(p), x(0), y(p)), text(x(0) - 7, y(p) + 3, String(p), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const t of [0, .2, .4, .6, .8]) b.push(line(x(t), y(0), x(t), y(0) + 4), text(x(t), y(0) + 17, String(t), {
+    size: 10
+  }));
+  for (const [n, tau] of [['A', .38], ['B', .85]]) {
+    const pts = [];
+    for (let j = 0; j <= 90; j++) {
+      const t = j / 100;
+      pts.push([x(t), y(110 * Math.exp(-t / tau))]);
+    }
+    b.push(path(pts, {
+      w: 2
+    }), text(x(.88) + 11, y(110 * Math.exp(-.88 / tau)), n, {
+      size: 12,
+      bold: true
+    }));
+  }
+  b.push(text(234, 205, 'Time (s)', {
+    size: 12
+  }));
+  return doc(429, 220, b);
+}
+
+function voidTraces1764() {
+  const x = t => 68 + 42 * t,
+    xx = [0, 1, 2, 3, 4, 5, 6];
+  function panel(y0, scale, vs, ticks, label, c) {
+    const y = v => y0 - v * scale;
+    return '<text x="12" y="' + (y0 - scale * ticks[ticks.length - 1] - 15) + '" font-weight="bold">' + label + '</text>' + ticks.map(v => '<path d="M68 ' + y(v) + 'H320" stroke="#dae3e6"/><text x="56" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('') + '<polyline points="' + xx.map((t, i) => x(t) + ',' + y(vs[i])).join(' ') + '" fill="none" stroke="' + c + '" stroke-width="2.7"/>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="378" height="302" viewBox="0 0 378 302" role="img" aria-label="During voiding, detrusor pressure rises from 10 to 85 cm water and urinary flow remains approximately 4 to 5 mL per second."><rect width="378" height="302" fill="white"/><g fill="#294450" font-family="Arial,sans-serif" font-size="12"><rect x="110" y="41" width="168" height="208" fill="#edf2f3"/>' + panel(123, .74, [10, 12, 80, 85, 82, 70, 10], [0, 40, 80, 100], 'Detrusor pressure (cm H₂O)', '#376c8d') + panel(247, 5, [0, 0, 4, 5, 4, 2, 0], [0, 5, 10, 15], 'Urinary flow (mL/s)', '#9e643d') + '<text x="193" y="273" text-anchor="middle">Shaded = attempted void</text></g></svg>';
+}
+function lobularMap1764() {
+  const rows = [-40, -20, 0, 20, 40].map(v => '<path d="M125 ' + (105 + v) + 'Q193 ' + (130 + .7 * v) + ' 287 ' + (122 + .18 * v) + '" fill="none" stroke="#e1c9a9" stroke-width="12"/><path d="M125 ' + (115 + v) + 'Q193 ' + (140 + .7 * v) + ' 287 ' + (130 + .18 * v) + '" fill="none" stroke="#a3c5d3" stroke-width="4"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="390" height="217" viewBox="0 0 390 217" role="img" aria-label="P marks a wide vessel in a peripheral cluster with a small muscular vessel and a duct. Q marks a single central thin-walled channel."><rect width="390" height="217" fill="white"/><g font-family="Arial,sans-serif" fill="#2a414c"><text x="15" y="24" font-size="14">Section through one lobular radius</text>' + rows + '<ellipse cx="98" cy="102" rx="32" ry="28" fill="#bdd5df" stroke="#6c98a8" stroke-width="2"/><circle cx="128" cy="67" r="12" fill="#ddb8ae" stroke="#9c675d" stroke-width="4"/><circle cx="82" cy="148" r="13" fill="#f3ecd7" stroke="#9a9d6b" stroke-width="7"/><ellipse cx="299" cy="127" rx="27" ry="22" fill="#bed7e0" stroke="#7399a7" stroke-width="2"/><text x="99" y="108" text-anchor="middle" font-weight="bold">P</text><text x="299" y="133" text-anchor="middle" font-weight="bold">Q</text><text x="79" y="188" text-anchor="middle" font-size="12">Periphery</text><text x="299" y="188" text-anchor="middle" font-size="12">Center</text></g></svg>';
+}
+
+function survivalWindow1764() {
+  const x = t => 73 + 88 * t,
+    y = s => 190 - 132 * s;
+  const axes = [0, .2, .4, .6, .8, 1].map(v => '<path d="M73 ' + y(v) + 'H337" stroke="#d8e1e5"/><text x="63" y="' + (y(v) + 4) + '" text-anchor="end">' + v.toFixed(1) + '</text>').join('');
+  const xt = [0, 1, 2, 3].map(v => '<text x="' + x(v) + '" y="209" text-anchor="middle">' + v + '</text>').join('');
+  const arm = (mid, end) => 'M73 58H161V' + y(mid) + 'H249V' + y(end) + 'H337';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="381" height="244" viewBox="0 0 381 244" role="img" aria-label="Both groups start at one. The solid curve steps to 0.8 and then 0.6; the dashed curve to 0.6 and then 0.4."><rect width="381" height="244" fill="white"/><g fill="#294450" font-family="Arial,sans-serif" font-size="13"><text x="16" y="25">Fraction surviving</text><path d="M171 22h25" stroke="#21637a" stroke-width="3"/><text x="201" y="26">A</text><path d="M246 22h25" stroke="#994b37" stroke-width="3" stroke-dasharray="6 4"/><text x="276" y="26">B</text>' + axes + xt + '<path d="' + arm(.8, .6) + '" stroke="#21637a" stroke-width="3" fill="none"/><path d="' + arm(.6, .4) + '" stroke="#994b37" stroke-width="3" stroke-dasharray="6 4" fill="none"/><text x="202" y="234" text-anchor="middle">Time since assignment (years)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -6335,6 +6433,11 @@ export const FIGURES = {
   'q1706-sleep-traces.svg': sleepTraces1724,
   'q1718-metabolite-branches.svg': metaboliteBranches1724,
   'q1721-trial-assignment.svg': trialAssignment1724,
+  'q1733-synaptic-amplitudes.svg': synapticAmplitudes1764,
+  'q1740-reservoir-pressures.svg': arterialRunoff1764,
+  'q1746-voiding-traces.svg': voidTraces1764,
+  'q1749-lobular-map.svg': lobularMap1764,
+  'q1760-window-survival.svg': survivalWindow1764,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
