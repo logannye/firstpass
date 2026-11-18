@@ -171,11 +171,16 @@ for (const n of SIZES) {
 // Variety has to reach the whole bank, not just a favoured corner of it: a
 // sampler that always drew the first k items of each system would pass the
 // distribution checks and quietly make most of the bank unreachable.
-test('across 200 blocks of 40, every item in the bank gets drawn at least once', () => {
+test('a bank-sized series of 40-item draws reaches every question', () => {
+  // Keep at least twenty expected opportunities per item as the bank grows.
+  const blocks = Math.max(SEEDS.length, Math.ceil(20 * BANK.length / 40));
   const seen = new Set();
-  for (const block of blocksFor(40)) for (const q of block) seen.add(q.id);
+  for (let seed = 1; seed <= blocks; seed++) {
+    const block = blockplan.plan(BANK, 40, SPEC, blockplan.seededRng(seed));
+    for (const q of block) seen.add(q.id);
+  }
   const missing = BANK.map((q) => q.id).filter((id) => !seen.has(id));
-  assert.deepEqual(missing, [], `never drawn in 200 blocks: ${missing.join(', ')}`);
+  assert.deepEqual(missing, [], `never drawn in ${blocks} blocks: ${missing.join(', ')}`);
 });
 
 test('plan() refuses a bank that cannot fill a system\'s seats', () => {

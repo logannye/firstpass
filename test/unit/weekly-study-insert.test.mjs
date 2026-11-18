@@ -20,10 +20,11 @@ function fixture({ live = true, full = false, allowed = true, rpcError = null } 
     from(table) {
       const query = {
         select() { return query; }, eq() { return query; },
+        order() { return query; }, limit() { return query; },
         insert() { calls.insert++; return query; },
         async maybeSingle() { return { data: null }; },
         async single() { return { data: { id: 'direct' } }; },
-        then(resolve) { resolve({ data: table === 'items' ? items : [] }); },
+        then(resolve) { resolve({ data: table === 'items' ? items : [], count: items.length }); },
       };
       return query;
     },

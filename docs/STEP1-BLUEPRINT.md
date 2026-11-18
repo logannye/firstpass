@@ -204,7 +204,31 @@ database, which needs the migration
 `supabase/migrations/20261110000000_item_disciplines_and_option_headers.sql`
 applied first. `disciplines` is never sent to the browser.
 
-## 10. Bank expansion through q844
+### Author each question with its explanation
+
+Choose a distinct teaching point against the topic ledger and verify it in
+*First Aid for the USMLE Step 1 2026*. Use the official USMLE specifications
+to allocate content and the measurements in section 12 to vary how it is
+tested. Write a new vignette, choices and any exhibit in original language.
+
+In the same change, draft the teaching point, the reason the keyed choice
+fits this patient or experiment, and a specific reason each distractor fails.
+Record the printed First Aid page for each supported claim. If the book does
+not cover a detail, identify an authoritative source or show how the finding
+follows from the case. Keep the source book outside the repository.
+
+Give an independent reader only the student-facing stem, options and exhibit.
+Resolve ambiguity and have revised items solved again before sealing the key.
+The repository checks that each question has a revision-matched draft or
+approved explanation. Submit the pair for editorial review together. The
+production seed requires an approved explanation for every live question and
+writes each pair in the same row.
+
+## 10. Bank expansion through q884
+
+### q845–q884
+
+The cumulative 884-question bank satisfies the published ranges for all 11 systems, four competencies and 11 disciplines. This 40-item addition includes 26 foundational-science questions, 9 diagnostic questions, 3 communication questions and 2 questions on interpreting studies. Median vignette length is 88 words, with the middle half at 69–113. It includes 7 original exhibits and 4 answer tables. The independent blind reads, source tallies and review revision are in [the batch review](evidence/bank-review/q845-q884.json).
 
 ### q805–q844, November 17, 2026 (Pacific)
 

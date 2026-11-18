@@ -1,4 +1,4 @@
-// An 844-item BANK whose content mix matches the published USMLE Step 1 test
+// An 884-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -6,29 +6,29 @@
 // ---------------------------------------------------------------------------
 // The percentage ranges live in reference/step1-specifications.json, recorded
 // from usmle.org on 2026-08-18 with the source URLs. System counts use the
-// largest-remainder allocation over the published range midpoints. At 844
+// largest-remainder allocation over the published range midpoints. At 884
 // items, paired system seats set the Communication and Practice-based
 // Learning counts. Medical Knowledge and Diagnosis divide the remaining
 // seats according to their published midpoints.
 //
 //   System                                                    n       %  range
-//   Human Development                                        17   2.01%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   91  10.78%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       100  11.85%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              83   9.83%  8-12
-//   Cardiovascular System                                    75   8.89%  7-11
-//   Respiratory & Renal/Urinary Systems                      108  12.80%  11-15
-//   Gastrointestinal System                                  67   7.94%  6-10
-//   Reproductive & Endocrine Systems                         116  13.74%  12-16
-//   Multisystem Processes & Disorders                        83   9.83%  8-12
-//   Biostatistics & Epidemiology/Population Health           42   4.98%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  62   7.35%  6-9
+//   Human Development                                        17   1.92%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   96  10.86%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       105  11.88%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              87   9.84%  8-12
+//   Cardiovascular System                                    78   8.82%  7-11
+//   Respiratory & Renal/Urinary Systems                      113  12.78%  11-15
+//   Gastrointestinal System                                  70   7.92%  6-10
+//   Reproductive & Endocrine Systems                         122  13.80%  12-16
+//   Multisystem Processes & Disorders                        87   9.84%  8-12
+//   Biostatistics & Epidemiology/Population Health           44   4.98%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  65   7.35%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 550  65.17%  60-70
-//   Patient Care: Diagnosis                                   190  22.51%  20-25
-//   Communication and Interpersonal Skills                     62   7.35%  6-9
-//   Practice-based Learning & Improvement                      42   4.98%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 576  65.16%  60-70
+//   Patient Care: Diagnosis                                   199  22.51%  20-25
+//   Communication and Interpersonal Skills                     65   7.35%  6-9
+//   Practice-based Learning & Improvement                      44   4.98%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -13006,5 +13006,616 @@ window.STEP1_QUESTIONS = [
       { label: "E", text: "“You can use your tablet. I’ll wait. How would you like your sister to help us today?”" }
     ],
     answer: "E"
+  },
+  {
+    id: "q845",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "histology-cell-biology"],
+    stem: "A 58-year-old woman comes to the office because of six weeks of fatigue and shortness of breath on stairs. Two years ago she underwent complete resection of a thymoma. She received no chemotherapy or radiation, and a blood count at her follow-up visit six months ago was normal. She has had no change in her diet, black stools, or visible bleeding. She takes no medications. Her pulse is 106/min. Examination shows pale conjunctivae without jaundice, lymphadenopathy, or enlargement of the spleen. Results of laboratory studies are shown:\n\nHemoglobin: 6.8 g/dL\nMean corpuscular volume: 89 μm³\nAbsolute reticulocyte count: 1800/mm³\nLeukocyte count: 6100/mm³\nPlatelet count: 242,000/mm³\n\nA peripheral blood smear shows erythrocytes of uniform size without fragments. A bone marrow aspirate contains normal numbers of granulocyte precursors and megakaryocytes. Fewer than 1% of nucleated cells belong to the erythroid series. Which of the following best accounts for this patient’s anemia?",
+    options: [
+      { label: "A", text: "Aplastic anemia" },
+      { label: "B", text: "Iron deficiency anemia" },
+      { label: "C", text: "Megaloblastic anemia" },
+      { label: "D", text: "Myelophthisic anemia" },
+      { label: "E", text: "Pure red cell aplasia" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q846",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "genetics", "pathology"],
+    stem: "A 7-month-old boy is brought to the clinic because he has gained little weight over the past three months. He takes an iron-fortified formula and has recently begun eating puréed foods. Examination shows pallor without jaundice or enlargement of the liver or spleen. His hemoglobin concentration is 7.8 g/dL, and a peripheral blood smear shows large oval erythrocytes and neutrophils with six or more nuclear lobes. Treatment with folate and vitamin B12 has produced no reticulocyte response. The urine contains a high concentration of orotic acid. The plasma ammonia concentration is normal. After an oral preparation of uridine is started, the reticulocyte count rises. Which of the following best explains the response to uridine?",
+    options: [
+      { label: "A", text: "Bypass of a block in pyrimidine nucleotide synthesis" },
+      { label: "B", text: "Correction of a defect in purine nucleotide salvage" },
+      { label: "C", text: "Increased formation of carbamoyl phosphate in mitochondria" },
+      { label: "D", text: "Reactivation of the cobalamin-dependent methionine synthase" },
+      { label: "E", text: "Restoration of mitochondrial heme synthesis" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q847",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 32-year-old man is receiving a unit of packed red blood cells for blood loss after an operation. He had been afebrile since the procedure. Forty-five minutes after the transfusion starts, he begins shaking and his temperature increases from 37.0°C (98.6°F) to 38.6°C (101.5°F). He is alert, has clear breath sounds and reports no itching, back pain, or shortness of breath. His blood pressure and oxygen saturation are unchanged. The transfusion is stopped. The blood bank confirms that the unit was intended for this patient. The direct antiglobulin test is negative, and plasma obtained after the event shows no increase in free hemoglobin. Cultures of the patient’s blood and of the residual unit are sterile. His symptoms resolve over the next two hours. Which of the following mechanisms best explains this reaction?",
+    options: [
+      { label: "A", text: "Activation of complement by antibodies against donor erythrocytes" },
+      { label: "B", text: "Circulation of inflammatory cytokines released during storage" },
+      { label: "C", text: "Cross-linking of mast cell IgE by donor plasma proteins" },
+      { label: "D", text: "Degranulation of recipient neutrophils in pulmonary capillaries" },
+      { label: "E", text: "Elevation of pulmonary capillary hydrostatic pressure" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q848",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["immunology", "histology-cell-biology"],
+    stem: "A 14-month-old girl is evaluated for recurrent respiratory infections and persistent diarrhea. She has a normal serum albumin concentration and has never received immunosuppressive therapy. The figure shows counts of circulating lymphocyte subsets in this child and the corresponding age-matched reference intervals. A defect in thymic maturation is suspected. Under normal conditions, interaction with which of the following permits the depleted subset to survive positive selection?",
+    options: [
+      { label: "A", text: "Cortical epithelial cells displaying class I MHC" },
+      { label: "B", text: "Cortical epithelial cells displaying class II MHC" },
+      { label: "C", text: "Medullary epithelial cells displaying class I MHC" },
+      { label: "D", text: "Medullary epithelial cells displaying class II MHC" }
+    ],
+    answer: "B",
+    media: { src: "img/q848-lymphocyte-counts.svg", alt: "Lymphocyte counts per cubic millimeter and age-matched reference intervals are shown. CD4 T cells, 160 (1000 to 4600). CD8 T cells, 1100 (400 to 2100). B cells, 1050 (600 to 2700). Natural killer cells, 420 (200 to 1200)." }
+  },
+  {
+    id: "q849",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 2-year-old boy with sickle cell disease is brought to the emergency department because he became pale and sleepy during breakfast. His mother says that his abdomen looks larger than it did when she bathed him last night. His pulse is 166/min, and his hands are cool. The spleen extends 8 cm below the left costal margin. Only its tip was palpable at his last visit. His hemoglobin concentration has fallen from 8.3 to 4.9 g/dL. Compared with age-matched healthy children, which of the following combinations is most likely in a blood sample obtained before transfusion?",
+    optionHeaders: ["Absolute Reticulocyte Count", "Platelet Count"],
+    options: [
+      { label: "A", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] },
+      { label: "B", text: "Decreased, Normal", cells: ["Decreased", "Normal"] },
+      { label: "C", text: "Normal, Increased", cells: ["Normal", "Increased"] },
+      { label: "D", text: "Increased, Decreased", cells: ["Increased", "Decreased"] },
+      { label: "E", text: "Increased, Increased", cells: ["Increased", "Increased"] }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q850",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A healthy 23-year-old man volunteers for a study of vision. With his left eye covered, he looks steadily at a central mark and presses a button each time he detects a small light. His right eye has 20/20 visual acuity. Repeat testing produces the same map shown in the figure. Which of the following features of the visual system accounts for the cluster of missed lights?",
+    options: [
+      { label: "A", text: "Crossing of nasal retinal fibers at the chiasm" },
+      { label: "B", text: "High density of cones in the fovea" },
+      { label: "C", text: "Lack of photoreceptors at the optic disc" },
+      { label: "D", text: "Lateral inhibition by retinal horizontal cells" },
+      { label: "E", text: "Low density of cones in the peripheral retina" }
+    ],
+    answer: "C",
+    media: { src: "img/q850-right-eye-map.svg", alt: "Right eye visual field map. Lights are detected around fixation except in a small oval region centered 15 degrees temporal and slightly inferior to fixation." }
+  },
+  {
+    id: "q851",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["behavioral-sciences", "pathology"],
+    stem: "A 28-year-old woman comes to the office because for the past month she has lost interest in her work and spends her evenings in bed. She describes low mood, early waking, poor appetite, guilt, and difficulty concentrating. She recalls five days last spring when she was unusually cheerful, slept three hours each night without feeling tired, and talked so rapidly that friends could scarcely interrupt. She took on extra shifts and organized a neighborhood concert during that week. Her sister noticed the change, but she continued to work and required no hospital care. She has had no longer or more disruptive period of increased activity, psychotic symptoms, or substance use. Between these periods she felt well. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Bipolar I disorder" },
+      { label: "B", text: "Bipolar II disorder" },
+      { label: "C", text: "Cyclothymic disorder" },
+      { label: "D", text: "Major depressive disorder" },
+      { label: "E", text: "Persistent depressive disorder" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q852",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 36-year-old woman comes to the physician after two episodes during which her right hand jerked rhythmically for about a minute. She remained aware of her surroundings. An EEG shows intermittent epileptiform discharges over the left frontal region. She begins treatment with levetiracetam. In a binding study, a labeled derivative of this drug concentrates in a preparation enriched for nerve terminals. Which of the following proteins is the primary binding target of the drug?",
+    options: [
+      { label: "A", text: "AMPA receptor" },
+      { label: "B", text: "GABA transporter 1" },
+      { label: "C", text: "NMDA receptor" },
+      { label: "D", text: "Synaptic vesicle protein 2A" },
+      { label: "E", text: "T-type calcium channel" },
+      { label: "F", text: "Voltage-gated sodium channel" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q853",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A 20-year-old man sits with his legs hanging freely during a routine examination. The physician taps the right patellar tendon, and the lower leg swings forward. Which of the following structures initiates the afferent signal responsible for this movement?",
+    options: [
+      { label: "A", text: "Annulospiral ending in the quadriceps muscle" },
+      { label: "B", text: "Free nerve ending in the knee capsule" },
+      { label: "C", text: "Golgi tendon organ in the quadriceps tendon" },
+      { label: "D", text: "Motor end plate on a quadriceps muscle fiber" },
+      { label: "E", text: "Pacinian corpuscle over the patella" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q854",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 62-year-old man is brought to the emergency department because he has been confused since this morning. Two days ago he developed a headache and fever. Today he began calling familiar objects by the wrong names and could not finish a sentence. On the drive to the hospital his wife saw his right arm jerk rhythmically while he stared straight ahead. He previously lived independently and takes only amlodipine. His temperature is 39.0°C (102.2°F). He is awake but cannot name his watch or follow a two-step command. Strength is symmetric in the arms and legs. Cerebrospinal fluid contains 74 leukocytes/mm³, predominantly lymphocytes, and has a normal glucose concentration. An MRI of the brain shows edema involving the left medial temporal lobe and adjacent inferior frontal cortex. Which of the following diagnoses best explains these findings?",
+    options: [
+      { label: "A", text: "Cerebral toxoplasmosis" },
+      { label: "B", text: "Cryptococcal meningitis" },
+      { label: "C", text: "Herpes simplex encephalitis" },
+      { label: "D", text: "Progressive multifocal leukoencephalopathy" },
+      { label: "E", text: "West Nile neuroinvasive disease" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q855",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 19-year-old woman comes to the student health clinic because of an itchy rash. Ten days ago, she noticed a single oval patch on her flank while changing clothes. She thought it was ringworm and tried an antifungal cream for two days. The patch remained about the same size. Yesterday she noticed smaller patches on her chest, and this morning she found more on her back. No one else in her household has a rash. She feels well and has taken no new medications. Examination shows a 4-cm oval plaque on the left flank. Smaller salmon-colored plaques on her trunk have a fine rim of scale just inside their edges. Their long axes follow the creases of her back. The palms, soles, and oral mucosa are clear. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Atopic dermatitis" },
+      { label: "B", text: "Pityriasis rosea" },
+      { label: "C", text: "Plaque psoriasis" },
+      { label: "D", text: "Secondary syphilis" },
+      { label: "E", text: "Tinea corporis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q856",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 17-year-old boy comes to the physician because a deep ache halfway down the left shin has repeatedly awakened him over the past month. When he first noticed it, he had just resumed soccer practice after the winter break. Two weeks away from practice has made little difference. He has no fever or history of injury. There is a small area of tenderness along the tibia without warmth or swelling. CT shows a round 7-mm lucency with a central speck of mineral and thickening of the surrounding tibial cortex. Increased production of which of the following in the central lesion most directly sensitizes nearby sensory endings and accounts for his pain?",
+    options: [
+      { label: "A", text: "Bradykinin" },
+      { label: "B", text: "Histamine" },
+      { label: "C", text: "Leukotriene B4" },
+      { label: "D", text: "Prostaglandin E2" },
+      { label: "E", text: "Substance P" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q857",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology"],
+    stem: "A 28-year-old woman falls forward onto her bent right knee during a downhill bicycle race. Her upper shin strikes a rock. Two weeks later she reports that the knee feels unsteady on the stairs. With the patient supine and both knees flexed to 90 degrees, the proximal right tibia rests farther back than the left. Pushing it backward increases the asymmetry. There is no excess movement with varus or valgus stress. Which of the following is the distal attachment of the ligament most likely injured?",
+    options: [
+      { label: "A", text: "Anterior intercondylar area of the tibia" },
+      { label: "B", text: "Fibular head" },
+      { label: "C", text: "Lateral tibial tubercle of Gerdy" },
+      { label: "D", text: "Medial surface of the proximal tibia" },
+      { label: "E", text: "Posterior intercondylar area of the tibia" },
+      { label: "F", text: "Tibial tuberosity" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q858",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "genetics", "pathology"],
+    stem: "An 11-month-old girl is brought to the office for persistent diarrhea and a spreading rash. She grew steadily while exclusively breastfed. Two months ago the family finished weaning her to formula and solids. Her parents prepare the formula as directed, and she eats an assortment of cereals, vegetables, and meat. She now has moist, crusted plaques at the corners of her mouth, around the anus, and on the tips of several fingers. Her scalp hair has become sparse. An older brother developed similar lesions during infancy and has remained well on a daily mineral supplement. Which of the following substances is most likely absorbed poorly from this child’s intestine?",
+    options: [
+      { label: "A", text: "Copper" },
+      { label: "B", text: "Iron" },
+      { label: "C", text: "Magnesium" },
+      { label: "D", text: "Selenium" },
+      { label: "E", text: "Zinc" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q859",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "An ECG obtained during an episode of palpitations in a 32-year-old woman shows a regular narrow-complex tachycardia at 186/min. She has had several similar episodes that began and ended abruptly. A vagal maneuver has no effect. A rapid intravenous injection of adenosine briefly interrupts conduction through the atrioventricular node and sinus rhythm resumes. Which combination of changes in nodal cells contributes to the interruption?",
+    optionHeaders: ["Potassium Conductance", "Inward Calcium Current"],
+    options: [
+      { label: "A", text: "Increased, Decreased", cells: ["Increased", "Decreased"] },
+      { label: "B", text: "Increased, Increased", cells: ["Increased", "Increased"] },
+      { label: "C", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] },
+      { label: "D", text: "Decreased, Increased", cells: ["Decreased", "Increased"] }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q860",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "An 18-year-old man is referred for evaluation of a systolic murmur detected at a preparticipation examination. He plays recreational basketball but stops to catch his breath sooner than his teammates. His blood pressure is 114/66 mm Hg, and oxygen saturation is 98% while breathing room air. A systolic thrill is palpable along the upper left sternal border. During cardiac catheterization, pressures are recorded as the catheter is withdrawn from the main pulmonary artery to a point in the right ventricular outflow tract immediately below the valve. Representative beats at the two sites are shown on the same scale. Which of the following is the most likely diagnosis?",
+    options: [
+      { label: "A", text: "Atrial septal defect" },
+      { label: "B", text: "Pulmonary arterial hypertension" },
+      { label: "C", text: "Pulmonary valve stenosis" },
+      { label: "D", text: "Tricuspid regurgitation" },
+      { label: "E", text: "Ventricular septal defect" }
+    ],
+    answer: "C",
+    media: { src: "img/q860-catheter-pressures.svg", alt: "Two pressure tracings with a common vertical scale. Main pulmonary artery pressure is approximately 24 mm Hg in systole and 10 in diastole. Right ventricular outflow tract pressure is approximately 78 in systole and 6 at end diastole." }
+  },
+  {
+    id: "q861",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "genetics", "pathology"],
+    stem: "A 48-year-old man is referred to a lipid clinic after vascular imaging for exertional calf pain shows extensive atherosclerotic plaque. His mother had bypass surgery in her early fifties. He has a normal body mass index, drinks alcohol infrequently, and has never smoked. Thin yellow-orange deposits trace several of his palmar creases. His fasting plasma cholesterol concentration is 378 mg/dL and triglyceride concentration is 406 mg/dL. The results are similar on repeat testing. During a study, he eats a meal containing labeled fat. Serial samples show that triglyceride is removed from the newly formed chylomicrons at a normal rate. Several hours later the smaller cholesterol-rich particles derived from them are still abundant in his blood. An abnormality in which of the following proteins best explains the persistence of these particles?",
+    options: [
+      { label: "A", text: "Apolipoprotein A-I" },
+      { label: "B", text: "Apolipoprotein B-48" },
+      { label: "C", text: "Apolipoprotein B-100" },
+      { label: "D", text: "Apolipoprotein C-II" },
+      { label: "E", text: "Apolipoprotein E" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q862",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology"],
+    stem: "A 73-year-old woman returns to the hospital because of fatigue and painful discoloration of several toes. Twelve days ago, she underwent coronary angiography through the right femoral artery. She was eating normally and her serum creatinine was unchanged when she went home the next day. She takes aspirin, atorvastatin, and metoprolol. Examination shows irregular purple mottling over both feet and blue discoloration at the tips of three toes. Dorsalis pedis pulses are palpable bilaterally. Laboratory studies show:\n\nSerum creatinine: 3.2 mg/dL (baseline 1.0)\nLeukocyte count: 11,500/mm³\nEosinophils: 11%\nUrine sediment: 2 erythrocytes/hpf, no casts\n\nWhich of the following is the most likely cause of her current illness?",
+    options: [
+      { label: "A", text: "Cholesterol crystal embolization" },
+      { label: "B", text: "Contrast-associated tubular injury" },
+      { label: "C", text: "Drug-induced interstitial nephritis" },
+      { label: "D", text: "Polyarteritis nodosa" },
+      { label: "E", text: "Renal artery thrombosis" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q863",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "During general anesthesia, a 54-year-old woman receives positive-pressure ventilation with a tidal volume of 600 mL. Her respiratory muscles are relaxed. A balloon in the esophagus measures the change in pleural pressure. The figure shows the airway and esophageal pressures during pauses when airflow is zero, first at the end of expiration and then at the end of inspiration. Which of the following is the best estimate of static lung compliance, in mL/cm H₂O?",
+    options: [
+      { label: "A", text: "30" },
+      { label: "B", text: "32" },
+      { label: "C", text: "40" },
+      { label: "D", text: "67" },
+      { label: "E", text: "120" }
+    ],
+    answer: "C",
+    media: { src: "img/q863-respiratory-pressures.svg", alt: "Paired bars at two zero-flow pauses. At end expiration, airway pressure is 8 and esophageal pressure is 4 cm H₂O. At end inspiration, airway pressure is 28 and esophageal pressure is 9 cm H₂O." }
+  },
+  {
+    id: "q864",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 4-year-old girl has had three episodes of fever with flank pain and a positive urine culture. Ultrasonography after the most recent episode shows a mildly enlarged left renal pelvis. During a voiding cystourethrogram, contrast passes from the bladder into the left ureter and reaches the renal pelvis. The right ureter does not fill. She voids with a normal pressure and empties her bladder completely. Which of the following abnormalities most directly accounts for the imaging findings?",
+    options: [
+      { label: "A", text: "Abnormally short intramural ureter" },
+      { label: "B", text: "Ectopic ureteral opening into the vagina" },
+      { label: "C", text: "Narrowing at the ureteropelvic junction" },
+      { label: "D", text: "Patent urachus" },
+      { label: "E", text: "Urethral sphincter dyssynergia" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q865",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "An investigator measures the distribution of body water in a healthy volunteer before and after a brief intervention. The volunteer has normal kidney function and takes no medications. After the intervention, water moves between the compartments until equilibrium is reached. There is no additional fluid intake or loss during this interval. The changes from the initial measurements are shown. Which of the following interventions most likely produced these changes?",
+    options: [
+      { label: "A", text: "Drinking plain water" },
+      { label: "B", text: "Infusion of hypertonic saline" },
+      { label: "C", text: "Infusion of isotonic saline" },
+      { label: "D", text: "Loss of dilute urine" },
+      { label: "E", text: "Withdrawal of whole blood" }
+    ],
+    answer: "B",
+    media: { src: "img/q865-fluid-distribution.svg", alt: "Change in extracellular volume is +1.5 L and change in intracellular volume is −1.0 L." }
+  },
+  {
+    id: "q866",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 12-year-old girl is brought to the office for follow-up after treatment for pneumonia. Her cough and fever have resolved. This is her third episode of pneumonia in two years. Between episodes she plays soccer without difficulty and has no cough, wheezing, or nasal discharge. Her growth has followed the 55th percentile. Review of her chest x-rays shows that the opacity has appeared at the left lung base each time. CT angiography shows an abnormal segment of lung behind the heart that receives blood through a branch of the descending thoracic aorta. No airway connecting the segment to the left lower lobe bronchus can be identified. Which of the following is the most likely underlying diagnosis?",
+    options: [
+      { label: "A", text: "Bronchogenic cyst" },
+      { label: "B", text: "Congenital lobar overinflation" },
+      { label: "C", text: "Cystic fibrosis" },
+      { label: "D", text: "Foreign body aspiration" },
+      { label: "E", text: "Pulmonary sequestration" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q867",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "immunology"],
+    stem: "A 19-year-old man comes to the emergency department after a piece of meat became stuck in his chest during dinner. He can breathe normally but has been spitting his saliva into a cup. For several years he has taken small bites of bread and meat and has drunk water after each bite. He has never had difficulty swallowing water alone. As a child he had eczema and used an inhaler during the spring. He takes no medications. During endoscopic removal of the food, the physician sees several concentric rings in the upper and middle esophagus and shallow longitudinal grooves between them. Which of the following conditions best accounts for this patient’s difficulty swallowing?",
+    options: [
+      { label: "A", text: "Achalasia" },
+      { label: "B", text: "Candida esophagitis" },
+      { label: "C", text: "Distal esophageal spasm" },
+      { label: "D", text: "Eosinophilic esophagitis" },
+      { label: "E", text: "Peptic stricture" },
+      { label: "F", text: "Schatzki ring" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q868",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 2-day-old girl has vomited green fluid several times since her first feeding. An abdominal x-ray shows gas in the stomach and proximal duodenum with a small amount of gas distally. At operation, a band of tissue continuous with the head of the pancreas encircles the descending duodenum. Which of the following developmental events most likely produced this finding?",
+    options: [
+      { label: "A", text: "Abnormal rotation of the ventral pancreatic bud" },
+      { label: "B", text: "Failure of duodenal recanalization" },
+      { label: "C", text: "Failure of fusion of the pancreatic ducts" },
+      { label: "D", text: "Incomplete rotation of the midgut" },
+      { label: "E", text: "Persistence of the vitelline duct" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q869",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "histology-cell-biology", "genetics"],
+    stem: "A 36-year-old woman comes to the office because her usual breakfast now makes her feel full after a few bites. She has unintentionally lost 5 kg (11 lb) in three months. Her father and a paternal aunt died of gastric cancer before age 50. Upper endoscopy shows that the stomach distends poorly with insufflation. A deep biopsy shows individual cells infiltrating the wall. In many of these cells a large droplet of mucin pushes the nucleus to one side. A germline variant is found that predisposes to this form of cancer. The normal protein encoded by the affected gene has which of the following functions?",
+    options: [
+      { label: "A", text: "Attachment of epithelial cells to basement membrane" },
+      { label: "B", text: "Binding of adjacent epithelial cells to one another" },
+      { label: "C", text: "Exchange of small ions between epithelial cells" },
+      { label: "D", text: "Sealing of the space between epithelial cells" },
+      { label: "E", text: "Transport of proteins across epithelial cells" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q870",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "physiology"],
+    stem: "A 15-day-old boy is brought to the emergency department because of vomiting and poor feeding. He has lost 220 g since a weight check three days ago. He is lethargic and has dry mucous membranes. Blood samples obtained before fluid and steroid replacement show:\n\nSodium: 121 mEq/L\nPotassium: 6.7 mEq/L\nGlucose: 38 mg/dL\n17-Hydroxyprogesterone: Markedly increased for age\n\nThe disorder responsible for these findings can also impair the infant’s response to hypoglycemia by reducing production of a hormone in the adrenal medulla. Which of the following conversions in chromaffin cells is most directly impaired?",
+    options: [
+      { label: "A", text: "Dihydroxyphenylalanine to dopamine" },
+      { label: "B", text: "Dopamine to norepinephrine" },
+      { label: "C", text: "Norepinephrine to epinephrine" },
+      { label: "D", text: "Phenylalanine to tyrosine" },
+      { label: "E", text: "Tyrosine to dihydroxyphenylalanine" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q871",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 15-year-old girl is brought to the office because she has grown only 1 cm over the past year. A year ago she was growing along the 70th percentile for height. She has progressively reduced her food intake because she fears gaining weight, and her weight has fallen from the 55th to below the 3rd percentile. She stopped having menstrual periods five months ago. Her pulse is 48/min. She has cool hands and fine, soft hair on her back. Compared with healthy girls of the same age and pubertal stage, which of the following findings is most likely before nutritional rehabilitation?",
+    optionHeaders: ["Daily Growth Hormone Secretion", "Serum IGF-1"],
+    options: [
+      { label: "A", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] },
+      { label: "B", text: "Decreased, Increased", cells: ["Decreased", "Increased"] },
+      { label: "C", text: "Increased, Decreased", cells: ["Increased", "Decreased"] },
+      { label: "D", text: "Increased, Increased", cells: ["Increased", "Increased"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q872",
+    system: "reproductive-endocrine",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "genetics"],
+    stem: "A 32-year-old woman at 13 weeks’ gestation comes to the emergency department because of vaginal bleeding. Ultrasonography shows a fetus smaller than expected with no cardiac activity and a thickened placenta containing scattered small cysts. A uterine evacuation is performed. Examination of the tissue shows two populations of chorionic villi. Some are small and fibrotic. Others are enlarged and irregularly scalloped with focal trophoblastic proliferation. Nucleated fetal erythrocytes are present in villous capillaries. Which of the following is the most likely pathologic diagnosis?",
+    options: [
+      { label: "A", text: "Choriocarcinoma" },
+      { label: "B", text: "Complete hydatidiform mole" },
+      { label: "C", text: "Nonmolar hydropic abortion" },
+      { label: "D", text: "Partial hydatidiform mole" },
+      { label: "E", text: "Placental site trophoblastic tumor" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q873",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A 67-year-old man comes to the office because he has noticed almost no semen with orgasm since undergoing transurethral resection of the prostate. His erections are unchanged. A urine specimen collected immediately after orgasm contains abundant motile sperm. Which of the following actions normally prevents this finding?",
+    options: [
+      { label: "A", text: "Contraction of the bulbospongiosus muscle" },
+      { label: "B", text: "Contraction of the detrusor muscle" },
+      { label: "C", text: "Contraction of the internal urethral sphincter" },
+      { label: "D", text: "Contraction of the vas deferens" },
+      { label: "E", text: "Relaxation of cavernosal smooth muscle" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q874",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 49-year-old woman comes to the office because of three months of palpitations and difficulty tolerating warm rooms. She has lost 4 kg (9 lb) despite eating more than usual. Her pulse is 108/min, and a fine tremor is present when she holds her arms outstretched. Serum free thyroxine concentration is increased, and serum thyroid-stimulating hormone concentration is below the limit of detection. An anterior thyroid radioiodine scan is shown. Which of the following mechanisms most likely accounts for the distribution of tracer in this patient?",
+    options: [
+      { label: "A", text: "Antibody-mediated stimulation of the entire gland" },
+      { label: "B", text: "Autonomous hormone synthesis by a clone of follicular cells" },
+      { label: "C", text: "Destruction of follicles with discharge of stored hormone" },
+      { label: "D", text: "Production of thyroid hormone by ectopic thyroid tissue" },
+      { label: "E", text: "Suppression of the gland by ingested thyroid hormone" }
+    ],
+    answer: "B",
+    media: { src: "img/q874-tracer-distribution.svg", alt: "On the anterior view, tracer activity is intense in one round area in the left lobe and faint throughout the remaining thyroid." }
+  },
+  {
+    id: "q875",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A 28-year-old primigravid woman in the second stage of labor receives an injection of local anesthetic on each side of the pelvis. She continues to feel each uterine contraction but feels no sharp pain when a small perineal tear is repaired immediately after delivery. She can flex and extend both knees. The nerve responsible for this distribution of anesthesia passes closest to which of the following palpable landmarks at the site of the block?",
+    options: [
+      { label: "A", text: "Anterior superior iliac spine" },
+      { label: "B", text: "Greater trochanter" },
+      { label: "C", text: "Ischial spine" },
+      { label: "D", text: "Pubic tubercle" },
+      { label: "E", text: "Sacral promontory" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q876",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "nutrition", "physiology"],
+    stem: "An otherwise healthy adult participates in a metabolic study during a supervised fast. The liver releases acetoacetate into the circulation. Tracer measurements show that cardiac muscle takes it up and oxidizes its carbon to carbon dioxide, whereas hepatocytes exposed to the same labeled substrate do not. Which of the following reactions required for this use of acetoacetate occurs in cardiac muscle but is absent from hepatocytes?",
+    options: [
+      { label: "A", text: "Cleavage of acetoacetyl-CoA into acetyl-CoA" },
+      { label: "B", text: "Condensation of acetyl-CoA with oxaloacetate" },
+      { label: "C", text: "Oxidation of succinate to fumarate" },
+      { label: "D", text: "Transfer of CoA from succinyl-CoA to acetoacetate" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q877",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "genetics", "nutrition"],
+    stem: "A 7-week-old girl is brought to the office because her parents have noticed cloudy pupils in photographs. She was born at home and has gained weight steadily on a milk-based formula. Examination shows a lens opacity in each eye. There is no jaundice or hepatomegaly. An erythrocyte enzyme assay shows markedly reduced phosphorylation of galactose. Reduction of the excess substrate inside the lens produces which of the following compounds?",
+    options: [
+      { label: "A", text: "Fructose" },
+      { label: "B", text: "Galactitol" },
+      { label: "C", text: "Galactose 1-phosphate" },
+      { label: "D", text: "Glucose 1-phosphate" },
+      { label: "E", text: "Sorbitol" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q878",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["genetics", "histology-cell-biology", "pathology"],
+    stem: "A 32-year-old man is referred to a hematologist because of progressive fatigue and bruising. His hair began turning gray before he was 20 years old. His mother died with pulmonary fibrosis, and an uncle underwent stem cell transplantation for bone marrow failure. He has no history of chemotherapy or radiation exposure. His leukocyte count and hemoglobin concentration were already slightly below the reference range at a routine visit five years ago. A marrow biopsy now shows marked hypocellularity without abnormal infiltrates. The telomeres in his leukocytes are shorter than those in more than 99% of healthy people his age. A pathogenic variant reduces the activity of the catalytic subunit of a ribonucleoprotein complex. Which of the following reactions does this subunit normally catalyze?",
+    options: [
+      { label: "A", text: "Degradation of RNA primers on a newly synthesized strand" },
+      { label: "B", text: "Extension of a DNA strand using an internal RNA template" },
+      { label: "C", text: "Joining of adjacent DNA fragments by a phosphodiester bond" },
+      { label: "D", text: "Separation of paired DNA strands using ATP hydrolysis" },
+      { label: "E", text: "Synthesis of an RNA primer on a DNA template" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q879",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["pharmacology", "physiology"],
+    stem: "A 63-year-old woman in the intensive care unit receives intravenous fluids after major abdominal surgery. Before surgery she took part in a study of a drug that remains in extracellular fluid. Her weight has increased by 7 kg, and examination shows pitting edema of the legs. Serum creatinine and liver tests are close to their values before surgery. On the third postoperative day, a small intravenous test dose shows that her volume of distribution for the drug is now twice the preoperative value. Drug clearance is unchanged. The drug obeys linear kinetics. The team plans to give an intravenous bolus followed by a constant infusion. The desired plasma concentration is the same as it was before surgery. Which of the following changes from her preoperative regimen would achieve this concentration promptly and then maintain it?",
+    optionHeaders: ["Loading Dose", "Maintenance Infusion Rate"],
+    options: [
+      { label: "A", text: "Decreased, Decreased", cells: ["Decreased", "Decreased"] },
+      { label: "B", text: "Decreased, No change", cells: ["Decreased", "No change"] },
+      { label: "C", text: "No change, Decreased", cells: ["No change", "Decreased"] },
+      { label: "D", text: "No change, Increased", cells: ["No change", "Increased"] },
+      { label: "E", text: "Increased, No change", cells: ["Increased", "No change"] },
+      { label: "F", text: "Increased, Increased", cells: ["Increased", "Increased"] }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q880",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Adults with stable untreated hypertension enroll in a double-blind crossover trial. Each participant receives a blood pressure drug during one period and placebo during the other. The order is assigned at random. Identical automated monitors measure systolic pressure throughout the study. The graph shows group means through the morning of the first dose of the second period. The investigators had chosen the interval between treatments using the plasma half-life of the drug. They now question whether the second period will provide a fair comparison. Which of the following features of the trial best accounts for their concern?",
+    options: [
+      { label: "A", text: "A change over time common to both groups" },
+      { label: "B", text: "An imbalance between groups before treatment" },
+      { label: "C", text: "Differential loss of participants during follow-up" },
+      { label: "D", text: "Persistence of a treatment effect across periods" },
+      { label: "E", text: "Systematic differences between the monitoring devices" }
+    ],
+    answer: "D",
+    media: { src: "img/q880-trial-sequences.svg", alt: "Mean systolic blood pressures at enrollment, at the end of period one, and before the first dose of period two are 150, 130, and 138 mm Hg for drug first, and 150, 150, and 150 mm Hg for placebo first." }
+  },
+  {
+    id: "q881",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "At an annual health assessment, 1,200 employees undergo the same standardized examination for hand eczema. Two hundred already have eczema. The other employees have never had it. All employees are examined regularly over the next year, and all remain in follow-up. During that year, 50 employees who were free of eczema at entry develop it. Thirty employees with eczema at entry have a recurrence after their symptoms resolve. Which of the following is the one-year cumulative incidence of hand eczema among the initially unaffected employees?",
+    options: [
+      { label: "A", text: "4.2%" },
+      { label: "B", text: "5.0%" },
+      { label: "C", text: "6.7%" },
+      { label: "D", text: "8.0%" },
+      { label: "E", text: "20.8%" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q882",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 59-year-old woman comes to the office for a routine visit. She looks after her father, who has Alzheimer disease and lives with her. He needs help dressing and eating but still enjoys talking with his grandchildren. She says he has been safe at home, and she wants him to continue living there. Her sister has offered to stay with him on Sunday afternoons. The patient says, “I miss going to choir. But if I take her up on it just so I can go sing, I feel like I am letting Dad down.” Which of the following is the most appropriate response by the physician?",
+    options: [
+      { label: "A", text: "“Could your choir come to your house so you can continue to supervise him?”" },
+      { label: "B", text: "“Do you think it is time to consider a place where staff can care for him?”" },
+      { label: "C", text: "“How much help do you expect your father will need a year from now?”" },
+      { label: "D", text: "“It sounds hard to give yourself a break. What would it be like to try your sister’s offer?”" },
+      { label: "E", text: "“Would you like a list of ways to manage your father’s symptoms at home?”" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q883",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 24-year-old woman comes to the office for testing after a new sexual partnership. She agrees to testing and wants to hear from the physician as soon as the results are available. As the physician finishes the visit, she says, “Please don’t leave a message at home. I share that phone with my family. Sometimes they open my mail, too.” Which of the following is the most appropriate response?",
+    options: [
+      { label: "A", text: "“A sealed letter from my office should keep the reason for the visit private.”" },
+      { label: "B", text: "“Could we agree on a private way to reach you and record it for the team?”" },
+      { label: "C", text: "“I can leave a voicemail at home asking only that you return the call.”" },
+      { label: "D", text: "“I suggest asking someone you trust in your family to take the message.”" },
+      { label: "E", text: "“Would you prefer that we wait until your next visit to discuss the results?”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q884",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A 5-year-old boy is brought to the office for a scheduled immunization before kindergarten. At his last visit he was surprised by the injection and cried. Today he sits on his father’s lap, watching the nurse prepare the syringe. His father has given permission for the immunization. The boy asks the physician, “Will it hurt this time?” Which of the following is the most appropriate response to the boy?",
+    options: [
+      { label: "A", text: "“Can your dad tell you how he felt when he got his last shot?”" },
+      { label: "B", text: "“How about we see what happens before we talk about how it feels?”" },
+      { label: "C", text: "“It may pinch for a moment. Would you like to hold your dad’s hand?”" },
+      { label: "D", text: "“Most children your age are able to sit still when they get a shot.”" },
+      { label: "E", text: "“Try to think of something else, and you won’t feel the needle.”" }
+    ],
+    answer: "C"
   }
 ];

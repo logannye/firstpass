@@ -130,8 +130,12 @@ test('the drafts file is not a file the site serves, signed in or not', () => {
 
 test('the repository\'s own drafts are valid against its bank and its manifest', () => {
   const file = loadDrafts();
-  const drafts = validateDrafts(loadBank(), file, loadExplanations());
-  assert.ok(drafts.size >= 0);
+  const bank = loadBank();
+  const manifest = loadExplanations();
+  const approved = validateManifest(bank, manifest);
+  const drafts = validateDrafts(bank, file, manifest);
+  const unpaired = bank.filter(q => !approved.has(q.id) && !drafts.has(q.id));
+  assert.deepEqual(unpaired.map(q => q.id), [], 'every new question needs its paired explanation');
   // A page named inside a note or a statement names its book too.
   for (const draft of drafts.values()) {
     for (const check of draft.checks) {

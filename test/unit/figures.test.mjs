@@ -176,6 +176,6 @@ test('alternative text describes the figure without giving the answer', () => {
 
 test('an item with a figure tells the examinee that one is shown', () => {
   for (const q of withMedia) {
-    assert.match(q.stem, /\b(is|are) shown\b|graph shown|\bThe graph shows\b/, `${q.id}: the stem never refers to its figure`);
+    assert.match(q.stem, /\b(is|are) shown\b|graph shown|\bThe (?:graph|figure) shows\b|\bshown in the figure\b/, `${q.id}: the stem never refers to its figure`);
   }
 });

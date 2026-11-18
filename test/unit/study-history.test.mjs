@@ -83,17 +83,42 @@ for (const [what, result] of [
 
 // --- the route ----------------------------------------------------------------
 
-function route({ history = [['old-1', 'old-2']], planFails = false } = {}) {
-  const calls = { planned: [], history: [] };
-  const items = Array.from({ length: 10 }, (_, n) => ({ id: `q${n}`, stem: 'stem', options: [] }));
+function route({
+  history = [['old-1', 'old-2']], planFails = false, mode = 'study',
+  items = Array.from({ length: 10 }, (_, n) => ({ id: `q${n}`, stem: 'stem', options: [], status: 'live' })),
+  pageSize = 1000, badPage = null,
+} = {}) {
+  const calls = { planned: [], history: [], pages: [], inserts: [] };
   const db = {
     from(table) {
+      let after = '', status, limit = Infinity;
       const query = {
-        select() { return query; }, eq() { return query; },
-        insert() { return query; },
+        select(columns, options) {
+          if (table === 'items') {
+            assert.equal(columns, '*');
+            assert.equal(options.count, 'exact');
+          }
+          return query;
+        },
+        eq(column, value) { if (column === 'status') status = value; return query; },
+        order(column, options) {
+          if (table === 'items') assert.deepEqual([column, options.ascending], ['id', true]);
+          return query;
+        },
+        gt(column, value) { assert.equal(column, 'id'); after = value; return query; },
+        limit(value) { limit = value; return query; },
+        insert(row) { calls.inserts.push(row); return query; },
         async maybeSingle() { return { data: null }; },
         async single() { return { data: { id: 'new-block' } }; },
-        then(resolve) { resolve({ data: table === 'items' ? items : [] }); },
+        then(resolve) {
+          if (table !== 'items') return resolve({ data: [] });
+          assert.equal(status, 'live');
+          calls.pages.push(after);
+          if (badPage && calls.pages.length === 2) return resolve(badPage);
+          const matches = items.filter(q => q.status === status && q.id > after)
+            .sort((a, b) => a.id.localeCompare(b.id));
+          resolve({ data: matches.slice(0, Math.min(limit, pageSize)), count: matches.length });
+        },
       };
       return query;
     },
@@ -102,7 +127,11 @@ function route({ history = [['old-1', 'old-2']], planFails = false } = {}) {
     'next/server': { NextResponse: Response },
     '@/lib/supabase/server': { createClient: async () => ({ auth: { getUser: async () => ({ data: { user: { id: 'owner' } } }) } }) },
     '@/lib/exam/db': { serviceClient: () => db },
-    '@/lib/exam/session': { findActiveExamSession: async () => null },
+    '@/lib/exam/session': {
+      findActiveExamSession: async () => mode === 'exam' ? { id: 'day', status: 'block', current_block_index: 0 } : null,
+      normalizeExamSession: async (_db, session) => session,
+      examSessionSnapshot: () => ({ block: { durationSeconds: 1800, secondsRemaining: 1800 } }),
+    },
     '@/lib/exam/limits': { allowanceFor: async () => ({ allowed: true }) },
     '@/lib/exam/history': {
       blocksGiven: async (givenDb, userId) => {
@@ -114,15 +143,17 @@ function route({ history = [['old-1', 'old-2']], planFails = false } = {}) {
       planBlock: (...args) => {
         calls.planned.push(args);
         if (planFails) throw new Error('blockplan.plan: system x needs 2 items for a block of 10, bank has 1');
-        return items;
+        return args[0].slice(-args[1]);
       },
+      planExamBlock: (bank, prior) => { calls.planned.push([bank, prior]); return bank.slice(-20); },
+      EXAM_BLOCK_SIZE: 20,
       blockSeconds: () => 900,
     },
     '@/lib/billing/runtime': { billingLive: () => false, billingOffersLive: () => false },
     '@/lib/billing/start-decision': { startDecision },
     '@/lib/billing/membership': { accessFor: async () => ({ full: false }), weeklyFor: async () => ({ allowed: true, served: 0, left: 100 }) },
   });
-  return { calls, items, run: () => POST(new Request('http://localhost/api/block', { method: 'POST', body: JSON.stringify({ size: 10 }) })) };
+  return { calls, items, run: () => POST(new Request('http://localhost/api/block', { method: 'POST', body: JSON.stringify({ mode, size: 10 }) })) };
 }
 
 test('a new study block is planned from the live bank, its size, and the student\'s earlier blocks', async () => {
@@ -136,6 +167,40 @@ test('a new study block is planned from the live bank, its size, and the student
   assert.equal(size, 10);
   assert.deepEqual(history, [['old-1', 'old-2']]);
 });
+
+// The last live IDs must reach both planners even with a lower configured
+// PostgREST cap. Only the public presentation fields reach the browser.
+for (const mode of ['study', 'exam']) {
+  const live = Array.from({ length: 1031 }, (_, n) => ({
+    id: `q${String(n).padStart(4, '0')}`, stem: 'stem', options: [], status: 'live', answer: 'A', explanation: 'private',
+  }));
+  const items = [...live, { id: 'z', status: 'retired' }].reverse();
+  test(`${mode} serves questions beyond row 1000 from the complete live bank`, async () => {
+    const r = route({ mode, items, pageSize: 450 });
+    const response = await r.run();
+    assert.equal(response.status, 200);
+    assert.deepEqual(r.calls.pages, ['', 'q0449', 'q0899']);
+    assert.deepEqual(r.calls.planned[0][0], live);
+    const body = await response.json();
+    assert.deepEqual(body.items.map(row => row.id), live.slice(mode === 'study' ? -10 : -20).map(row => row.id));
+    assert.deepEqual(r.calls.inserts[0].item_ids, body.items.map(row => row.id));
+    assert.doesNotMatch(JSON.stringify(body), /"answer"|"explanation"|private/);
+  });
+
+  for (const [failure, badPage] of [
+    ['failed page', { data: null, error: { message: 'unavailable' }, count: null }],
+    ['missing rows', { data: [], count: 581 }],
+  ]) {
+    test(`${mode} does not create a block from a partial bank (${failure})`, async () => {
+      const r = route({ mode, items, pageSize: 450, badPage });
+      const { value: response } = await quietly(() => r.run());
+      assert.equal(response.status, 503);
+      assert.deepEqual(await response.json(), { error: 'could not load item bank' });
+      assert.deepEqual(r.calls.planned, []);
+      assert.deepEqual(r.calls.inserts, []);
+    });
+  }
+}
 
 // A bank too thin to fill a block is not an unhandled failure: the student is
 // told, as the exam path already tells them.

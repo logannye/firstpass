@@ -2501,6 +2501,292 @@ function smoothMuscleResponse() {
   return doc(500, 289, marks);
 }
 
+function infantLymphocyteIntervals884() {
+  const out = [];
+  const x = count => 131 + count * 0.070;
+  const groups = [['CD4 T cells', 160, 1000, 4600], ['CD8 T cells', 1100, 400, 2100], ['B cells', 1050, 600, 2700], ['Natural killer cells', 420, 200, 1200]];
+  for (let i = 0; i < groups.length; i++) {
+    const [label, count, low, high] = groups[i];
+    const y = 42 + i * 38;
+    out.push(text(115, y + 4, label, {
+      anchor: 'end'
+    }));
+    out.push(rect(x(low), y - 6, x(high) - x(low), 12, {
+      fill: '#dedede',
+      stroke: '#595959',
+      w: 1
+    }));
+    out.push(circle(x(count), y, 4.2, {
+      fill: '#111'
+    }));
+  }
+  out.push(line(x(0), 181, x(5000), 181));
+  for (let t = 0; t <= 5000; t += 1000) {
+    out.push(line(x(t), 181, x(t), 186), text(x(t), 202, String(t), {
+      size: 11
+    }));
+  }
+  out.push(text(306, 227, 'Circulating cells per mm³'));
+  out.push(rect(74, 249, 31, 11, {
+    fill: '#dedede',
+    stroke: '#595959',
+    w: 1
+  }), text(111, 259, 'Reference interval', {
+    anchor: 'start',
+    size: 12
+  }), circle(275, 255, 4.2, {
+    fill: '#111'
+  }), text(286, 259, 'Patient', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(512, 278, out);
+}
+function rightEyeTestMap884() {
+  const out = [];
+  const x = deg => 235 + 7.4 * deg;
+  const y = deg => 134 - 7.4 * deg;
+  out.push(text(235, 22, 'Right eye', {
+    size: 15,
+    bold: true
+  }));
+  out.push(line(x(-25), y(0), x(25), y(0), {
+    stroke: '#aaa',
+    w: 0.8
+  }), line(x(0), y(-13), x(0), y(13), {
+    stroke: '#aaa',
+    w: 0.8
+  }));
+  for (let dx = -22.5; dx <= 22.5; dx += 1.5) {
+    for (let dy = -10.5; dy <= 10.5; dy += 1.5) {
+      if (dx * dx / (23 * 23) + dy * dy / (11 * 11) > 1 || Math.hypot(dx, dy) < 1.2) continue;
+      const missed = ((dx - 15) / 3.1) ** 2 + ((dy + 1.5) / 3.6) ** 2 <= 1;
+      out.push(circle(x(dx), y(dy), missed ? 2.2 : 1.5, {
+        fill: missed ? '#111' : '#fff',
+        stroke: missed ? '#111' : '#666',
+        w: 0.8
+      }));
+    }
+  }
+  out.push(line(x(0) - 4.3, y(0), x(0) + 4.3, y(0), {
+    w: 1.8
+  }), line(x(0), y(0) - 4.3, x(0), y(0) + 4.3, {
+    w: 1.8
+  }));
+  out.push(text(x(-23), 234, 'Nasal'), text(x(23), 234, 'Temporal'));
+  for (const t of [-15, 0, 15]) {
+    out.push(line(x(t), 219, x(t), 223, {
+      w: 1
+    }), text(x(t), 239, t === 0 ? '0°' : '15°', {
+      size: 11
+    }));
+  }
+  out.push(circle(79, 268, 2, {
+    fill: '#fff',
+    stroke: '#666',
+    w: 0.8
+  }), text(87, 272, 'Detected', {
+    anchor: 'start',
+    size: 12
+  }), circle(189, 268, 2.4, {
+    fill: '#111'
+  }), text(197, 272, 'Missed', {
+    anchor: 'start',
+    size: 12
+  }), line(285, 268, 293, 268, {
+    w: 1.6
+  }), line(289, 264, 289, 272, {
+    w: 1.6
+  }), text(299, 272, 'Fixation', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(470, 288, out);
+}
+
+function catheterPressures884() {
+  const marks = [];
+  const top = 40,
+    baseline = 209,
+    panelWidth = 178;
+  const y = pressure => baseline - 2.0 * pressure;
+  const sites = [{
+    left: 74,
+    name: 'Main pulmonary artery',
+    points: [[0, 10], [.08, 10], [.13, 12], [.18, 21], [.24, 24], [.33, 21], [.40, 17], [.46, 15], [.49, 15.8], [.58, 14], [.81, 11.2], [1, 10]]
+  }, {
+    left: 291,
+    name: 'Right ventricular outflow tract',
+    points: [[0, 6], [.08, 7], [.12, 22], [.17, 59], [.23, 78], [.30, 73], [.37, 57], [.43, 31], [.48, 10], [.52, 3], [.66, 3], [.83, 4], [.93, 5], [1, 6]]
+  }];
+  marks.push(text(18, 132, 'Pressure (mm Hg)', {
+    rotate: -90
+  }));
+  for (const {
+    left,
+    name,
+    points
+  } of sites) {
+    marks.push(text(left + panelWidth / 2, 22, name, {
+      bold: true,
+      size: 12
+    }));
+    marks.push(line(left, top, left, baseline), line(left, baseline, left + panelWidth, baseline));
+    for (const mm of [0, 20, 40, 60, 80]) {
+      marks.push(line(left - 4, y(mm), left, y(mm)), text(left - 7, y(mm) + 4, String(mm), {
+        anchor: 'end',
+        size: 11
+      }));
+    }
+    const beats = [];
+    for (let beat = 0; beat < 2; beat++) {
+      for (const [t, v] of points) {
+        if (beat === 1 && t === 0) continue;
+        beats.push([left + panelWidth * (beat + t) / 2, y(v)]);
+      }
+    }
+    marks.push(smooth(beats, {
+      w: 2.2
+    }));
+  }
+  marks.push(text(260, 238, 'Time', {
+    size: 14
+  }));
+  return doc(500, 253, marks);
+}
+function pairedRespiratoryPressures884() {
+  const marks = [];
+  const floor = 200,
+    xAxis = 69,
+    ceiling = 27;
+  const y = pressure => floor - 5.5 * pressure;
+  marks.push(line(xAxis, ceiling, xAxis, floor), line(xAxis, floor, 406, floor));
+  for (const pressure of [0, 5, 10, 15, 20, 25, 30]) {
+    marks.push(line(xAxis - 5, y(pressure), xAxis, y(pressure)), text(xAxis - 8, y(pressure) + 4, String(pressure), {
+      anchor: 'end',
+      size: 12
+    }));
+  }
+  marks.push(text(19, 111, 'Pressure (cm H₂O)', {
+    rotate: -90,
+    size: 13
+  }));
+  for (const [center, description, airway, esophageal] of [[162, 'End expiration', 8, 4], [311, 'End inspiration', 28, 9]]) {
+    for (const [left, value, shade] of [[center - 38, airway, '#424242'], [center + 4, esophageal, '#d4d4d4']]) {
+      marks.push(rect(left, y(value), 34, floor - y(value), {
+        fill: shade,
+        w: 1.1
+      }), text(left + 17, y(value) - 5, String(value), {
+        size: 12
+      }));
+    }
+    marks.push(text(center, 222, description, {
+      size: 13
+    }));
+  }
+  marks.push(rect(92, 242, 17, 12, {
+    fill: '#424242',
+    w: 1
+  }), text(115, 253, 'Airway', {
+    anchor: 'start'
+  }));
+  marks.push(rect(231, 242, 17, 12, {
+    fill: '#d4d4d4',
+    w: 1
+  }), text(254, 253, 'Esophageal', {
+    anchor: 'start'
+  }));
+  return doc(428, 270, marks);
+}
+
+function fluidDistribution884() {
+  const center = 220;
+  const pixelsPerLiter = 60;
+  const tickValues = [-1, -0.5, 0, 0.5, 1, 1.5];
+  const xPosition = liters => center + liters * pixelsPerLiter;
+  const marks = tickValues.map(value => {
+    const x = xPosition(value);
+    return '<path d="M' + x + ' 49V173" stroke="' + (value === 0 ? '#384d56' : '#e1e5e5') + '"/><text x="' + x + '" y="191" text-anchor="middle" font-size="13">' + (value > 0 ? '+' : '') + value + '</text>';
+  }).join('');
+  const bars = [['Extracellular', 1.5, 72], ['Intracellular', -1.0, 123]].map(([label, change, y]) => {
+    const start = Math.min(center, xPosition(change));
+    return '<text x="140" y="' + (y + 15) + '" text-anchor="end" font-size="16">' + label + '</text><rect x="' + start + '" y="' + y + '" width="' + Math.abs(change) * pixelsPerLiter + '" height="21" fill="#355d70"/>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="380" height="235" viewBox="0 0 380 235" role="img" aria-label="Extracellular volume rises 1.5 L; intracellular volume falls 1.0 L."><rect width="380" height="235" fill="white"/><g font-family="Arial,sans-serif" fill="#233841"><text x="190" y="27" text-anchor="middle" font-size="17" font-weight="bold">Body fluid measurements</text>' + marks + bars + '<path d="M154 173H320" stroke="#384d56"/><text x="233" y="219" text-anchor="middle" font-size="15">Change in volume (L)</text></g></svg>';
+}
+function tracerDistribution884() {
+  const scale = [0.07, 0.24, 0.45, 0.7, 1];
+  let state = 7181;
+  function drawNumber() {
+    state = state * 16807 % 2147483647;
+    return state / 2147483647;
+  }
+  function point(x, y) {
+    return 'M' + x.toFixed(1) + ' ' + y.toFixed(1) + 'h0.1';
+  }
+  const faint = [];
+  for (let i = 0; i < 1950; i++) {
+    const x = 126 + drawNumber() * 130;
+    const y = 51 + drawNumber() * 135;
+    const halfWidth = 21 * Math.sqrt(Math.max(0, 1 - ((y - 117) / 64) ** 2));
+    const sideOffset = 33 + (122 - y) * 0.08;
+    if (Math.abs(Math.abs(x - 191) - sideOffset) < halfWidth || Math.abs(x - 191) < 18 && y > 126 && y < 135) {
+      faint.push(point(x, y));
+    }
+  }
+  const dense = [];
+  for (let i = 0; i < 850; i++) {
+    const theta = drawNumber() * Math.PI * 2;
+    const radius = Math.sqrt(drawNumber());
+    dense.push(point(226 + 15 * radius * Math.cos(theta), 132 + 18 * radius * Math.sin(theta)));
+  }
+  const activity = '<g fill="none" stroke="#162931" stroke-linecap="round"><path d="' + faint.join('') + '" opacity=".16" stroke-width="1.8"/><path d="' + dense.join('') + '" opacity=".85" stroke-width="1.5"/></g>';
+  const key = scale.map((level, i) => '<rect x="' + (167 + 13 * i) + '" y="209" width="13" height="9" fill="#162931" opacity="' + level + '"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="380" height="246" viewBox="0 0 380 246" role="img" aria-label="One focus of intense tracer activity lies in the left thyroid lobe with faint background activity over the rest of the gland."><rect width="380" height="246" fill="white"/><g fill="#22323b" font-family="Arial,sans-serif"><text x="190" y="25" text-anchor="middle" font-size="17" font-weight="bold">Anterior thyroid scan</text><text x="102" y="117" text-anchor="middle" font-size="15">R</text><text x="282" y="117" text-anchor="middle" font-size="15">L</text>' + activity + '<text x="157" y="218" text-anchor="end" font-size="13">Low</text>' + key + '<text x="241" y="218" font-size="13">High</text><text x="190" y="236" text-anchor="middle" font-size="12">Relative tracer activity</text></g></svg>';
+}
+
+function trialSequencePressures() {
+  const marks = [];
+  const xs = [98, 267, 442];
+  const y = value => 207 - (value - 120) * 4.6;
+  for (const v of [120, 130, 140, 150, 160]) {
+    marks.push(line(75, y(v), 468, y(v), {
+      stroke: '#dadada',
+      w: 1
+    }), text(65, y(v) + 4, String(v), {
+      anchor: 'end'
+    }));
+  }
+  marks.push(line(75, y(160), 75, y(120)), line(75, y(120), 468, y(120)));
+  const sequences = [{
+    values: [150, 150, 150],
+    label: 'Placebo first',
+    dash: '6 4',
+    fill: '#fff'
+  }, {
+    values: [150, 130, 138],
+    label: 'Drug first',
+    fill: '#222'
+  }];
+  for (const seq of sequences) {
+    const points = seq.values.map((v, i) => [xs[i], y(v)]);
+    marks.push(path(points, {
+      dash: seq.dash,
+      w: 2
+    }));
+    for (const [x, py] of points) marks.push(circle(x, py, 3.2, {
+      fill: seq.fill
+    }));
+    marks.push(text(453, points[2][1] - 8, seq.label, {
+      anchor: 'end'
+    }));
+  }
+  marks.push(text(21, 122, 'Systolic pressure (mm Hg)', {
+    rotate: -90
+  }), text(xs[0], 229, 'Enrollment'), text(xs[1], 229, 'End of first period'), text(xs[2], 229, 'Before second period'));
+  return doc(525, 250, marks);
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -2609,6 +2895,13 @@ export const FIGURES = {
   'q827-tidal-flow.svg': tidalFlowBreath,
   'q829-mesenteric-interval.svg': mesentericInterval,
   'q839-muscle-response.svg': smoothMuscleResponse,
+  'q848-lymphocyte-counts.svg': infantLymphocyteIntervals884,
+  'q850-right-eye-map.svg': rightEyeTestMap884,
+  'q860-catheter-pressures.svg': catheterPressures884,
+  'q863-respiratory-pressures.svg': pairedRespiratoryPressures884,
+  'q865-fluid-distribution.svg': fluidDistribution884,
+  'q874-tracer-distribution.svg': tracerDistribution884,
+  'q880-trial-sequences.svg': trialSequencePressures,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
