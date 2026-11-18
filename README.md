@@ -953,20 +953,23 @@ What a new buyer is offered follows the server's billing switches
 (`lib/billing/runtime.ts`). The amounts are written once, in
 `lib/site/legal.ts`, and the sentences that state them in
 `lib/site/pricing-copy.ts`, which `/pricing`, `/about` and the purchase
-screen at `/full-access` share. On 2026-11-17 the live `/about` page read: a free account
+screen at `/full-access` share. Earlier on 2026-11-17 the live `/about` page read: a free account
 has 100 study questions a week, and full access is one payment of US$59,
 including tax, for 730 days, refunded in full on request within 14 days.
-`docs/BILLING.md` records that this offer has been live since 2026-11-16,
+`docs/BILLING.md` records that that offer was live from 2026-11-16,
 that new purchases first opened on 2026-11-15 with a capped monthly offer
 that is no longer offered to a new buyer, and what has not been proven on
 production: a completed purchase, for one. Read its first section, "Live
 state", before changing anything here.
 
-Renewing plans (US$9 a month or US$89 a year, charged again each period until
-the buyer cancels) were built on 2026-11-17 to replace the one payment for a
-new buyer. They are behind `BILLING_RENEWING`, which is unset, and are not on
-sale: `docs/BILLING.md`, "Renewing plans", has the steps that put them on sale
-and what has not been run.
+Since 2026-11-18, 00:10 UTC (2026-11-17 in Pacific time) a new buyer is offered
+renewing plans in place of that one payment, and the live `/about` page read
+after the change: US$9 a month, or US$89 a year, tax included; the plan renews
+each month or each year until cancelled; the first payment is refunded in full
+on request within 14 days, and the refund covers the first payment only.
+`BILLING_RENEWING` is on in production. `docs/BILLING.md`, "Renewing plans",
+has what was done and read that day and what has not been run: no purchase of a
+renewing plan has been made, in a sandbox or live.
 
 Setting `BILLING_LIVE_PURCHASES=0` pauses new purchases and keeps everything
 else running. A health check at `/api/billing/health` is asked every ten

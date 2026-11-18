@@ -417,9 +417,9 @@ automatically. Payments during a pause remain part of the same purchase.
 That paragraph describes the capped monthly purchase, which a new buyer has not
 been offered since November 16, 2026. What a new buyer is offered follows the
 server's switches ([BILLING.md](BILLING.md#live-state-november-15-2026)): one
-payment of US$59 today, and, once their switch is on, the renewing plans.
+payment of US$59 until November 17, 2026, and the renewing plans since.
 
-The renewing plans (prepared November 17, 2026; not on sale) are US$9 a month
+The renewing plans (on sale since November 17, 2026, Pacific time) are US$9 a month
 or US$89 a year, tax included, charged again each period until the buyer
 cancels. The owner's wording for what they buy is "Study blocks with no weekly
 allowance, and the full exam day." No page says "unlimited", and no page states

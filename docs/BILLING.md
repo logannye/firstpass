@@ -6,20 +6,23 @@ Read this section first. Everything below it was written while the paid plan
 was being prepared. Its opening still describes a branch under review and still
 says to keep the switches off. That is dated evidence, not the current state.
 
-**What a new buyer is offered since November 16, 2026, 00:21 UTC** (November 15
-in Pacific time). The [one-payment purchase](#one-payment-purchase): US$59
-once, tax included, for 730 days of full access, with the same 14-day refund.
-The capped monthly offer described next is no longer offered to a new buyer. An
-account with a monthly purchase under way keeps its monthly screens and terms,
-and the US$15 price stays active in Stripe for it.
+**What a new buyer is offered since November 18, 2026, 00:10 UTC** (November 17
+in Pacific time). The [renewing plans](#renewing-plans): US$9 a month or US$89
+a year, tax included, charged again each period until the buyer cancels, with a
+full refund of the first payment within 14 days. They replace the one-payment
+purchase for a new buyer.
+[On sale since November 18, 2026](#on-sale-since-november-18-2026) has what was
+done and what was read on production that day. No purchase of a renewing plan
+has been made, in a sandbox or live.
+
+**What a new buyer was offered from November 16, 2026, 00:21 UTC** (November 15
+in Pacific time) **until then.** The [one-payment purchase](#one-payment-purchase):
+US$59 once, tax included, for 730 days of full access, with the same 14-day
+refund. The capped monthly offer described next was no longer offered to a new
+buyer. An account with a monthly purchase under way keeps its monthly screens
+and terms, and the US$15 and US$59 prices stay active in Stripe.
 [Live since November 16, 2026](#live-since-november-16-2026) has what was done
 and what was read on production that day.
-
-**Prepared on November 17, 2026, and not on sale:** [renewing plans](#renewing-plans),
-US$9 a month or US$89 a year, charged again each period until the buyer
-cancels, to replace the one-payment purchase for a new buyer. The code is
-behind a switch that is unset. The migration has not been applied to the live
-database, no live price exists for it, and nothing a visitor sees has changed.
 
 **What went live on November 15.** New purchases opened on 2026-11-15 at
 18:22:13 UTC, the launch cutoff recorded in `billing_launch`. The offer was the
@@ -841,12 +844,12 @@ UTC, with one more test purchase and no event delivered at all:
 
 ## Renewing plans
 
-**Prepared on November 17, 2026. Not on sale.** Nothing in this section is live:
-the switch is unset in production, the migration has not been applied to the
-live database, and no live Stripe price exists for it. Until those three steps
-are taken, with the owner's yes for each, a new buyer is still offered the
-[one-payment purchase](#one-payment-purchase) and nothing a visitor sees has
-changed. [What is not verified](#what-is-not-verified-renewing-plans) lists what
+**On sale since November 18, 2026, 00:10 UTC** (November 17 in Pacific time),
+on the owner's yes that day. The migration is applied to the live database, the
+two live prices exist, and the switch is on in production.
+[On sale since November 18, 2026](#on-sale-since-november-18-2026) has what was
+done and read. No purchase of a renewing plan has been made, in a sandbox or
+live: [what is not verified](#what-is-not-verified-renewing-plans) lists what
 has and has not been run.
 
 ### What they are
@@ -1015,10 +1018,12 @@ confirmed, so a payment is never left with no record.
 
 ### Deploy order
 
-None of these has been done. Each needs the owner's own yes. None takes a
-payment or costs money, and a purchase by the owner is not a step
-([why](#a-purchase-by-the-owner-is-not-required-to-ship)). Nothing here needs
-the recovery worker redeployed.
+All five were done on November 17, 2026 (Pacific time) on the owner's yes;
+[On sale since November 18, 2026](#on-sale-since-november-18-2026) is the
+record. The steps are kept as written, for a second environment. Each needs the
+owner's own yes. None takes a payment or costs money, and a purchase by the
+owner is not a step ([why](#a-purchase-by-the-owner-is-not-required-to-ship)).
+Nothing here needs the recovery worker redeployed.
 
 1. **Apply the migration** `20261117010000_billing_renewing.sql`. It enables
    nothing. It adds one table and eight functions, replaces the bodies of the
@@ -1061,28 +1066,87 @@ pages, leave the switch on and set `BILLING_LIVE_PURCHASES=0`. Once a renewing
 plan exists, the site cannot be rolled back to a build from before this change:
 an older build would not record its renewals.
 
+### On sale since November 18, 2026
+
+Times are UTC; all of it was November 17 in Pacific time. The owner said yes to
+the merge, then to the four live steps together, and chose to skip the sandbox
+rehearsal.
+
+What was done:
+
+| When | What |
+| --- | --- |
+| November 17, 23:56 | Pull request #106 merged (`5acd422`) and deployed with the switch unset. |
+| November 18, 00:03 | Migration `20261117010000_billing_renewing.sql` applied with `supabase db push`. The dry run before it listed that one file. |
+| 00:05 and 00:08 | Two live prices created on `prod_firstpass_step1_v1` in the Stripe Dashboard (the connector could read the live account and not write to it): `price_1UcwNTLMBey7RgXSzkQvhyPe`, US$9.00 every month, lookup key `firstpass_step1_renewing_monthly_usd9_v1`; and `price_1UcwPvLMBey7RgXSXYmF1k3C`, US$89.00 every year, lookup key `firstpass_step1_renewing_annual_usd89_v1`. |
+| 00:08 to 00:10 | `STRIPE_RENEWING_MONTHLY_PRICE_ID` and `STRIPE_RENEWING_ANNUAL_PRICE_ID` added to Vercel production, then, just before the merge below, `BILLING_RENEWING=1`. |
+| 00:10 | Pull request #107 merged (`f57792c`): `LEGAL.effective` is November 17, 2026. Vercel reported that deployment complete at 00:10:40. |
+
+What was read afterwards:
+
+- **The prices**, through the Stripe API in live mode. Each is active, US
+  dollars, recurring, every 1 month or every 1 year, licensed, per unit, with
+  no trial, no `transform_quantity` and tax behaviour inclusive, at 900 and
+  8900, on an active product with tax code `txcd_20060058`. Those are the
+  conditions `verifiedRenewingPrice` applies. The US$59 and US$15 prices are
+  still active and unchanged.
+- **The two price settings**, read back from Vercel production: each holds the
+  id above.
+- **The webhook endpoint** (`https://firstpassmd.com/billing/events`, enabled):
+  its sixteen events include every event name the billing code handles.
+- **The database**, with read-only SQL after the migration and again after the
+  switch: `billing_renewing_schema_health()` true for the table, the alert kind
+  and all seven functions; `billing_purchase_health()` healthy;
+  `billing_one_payment_schema_health()` true; 0 rows in
+  `billing_renewing_subscriptions`. Before the switch, 0 one-payment purchase
+  rows.
+- **The public pages, signed out**, after the deployment. `/pricing`, `/about`
+  and `llms.txt` state US$9 a month or US$89 a year, tax included, and none
+  states US$59. `/pricing` and `/about` say the plan renews until cancelled,
+  that it can be cancelled on the dashboard, and that the refund covers the
+  first payment only. `/terms` has "Monthly and annual plans" first and
+  "Earlier purchases" after it, and `/terms` and `/privacy` read "Effective
+  November 17, 2026". The home page's structured data lists a monthly offer at
+  9 and an annual offer at 89, US dollars. No page read has the word
+  "unlimited". A signed-out request to `/full-access` goes to sign-up, and a
+  signed-out POST to `/api/billing/renewing` or `/api/billing/renewing/cancel`
+  goes to sign-in.
+
+What was not done: the read-only preflight command was not run against
+production, because the live Stripe key cannot be read back out of Vercel. The
+price and schema checks it makes were made by hand, as above. Its `portal` and
+`renewing_setting` checks were not repeated. Nothing was signed in to on
+production, so the purchase screen and the dashboard have not been seen there.
+
 ### What the Terms say about the earlier purchases
 
 With the switch on, the Terms lead with "Monthly and annual plans" and keep the
 two earlier purchases under "Earlier purchases", because the one-payment
-purchase is on sale now and someone may buy it before the switch is turned on.
-The further-year promise appears only there, with the sentence "This applies to
-those two earlier purchases only." The plans page and the purchase screen do
-not mention it. If nobody has bought either earlier purchase by the day the
-switch goes on, that section can be removed; that is the owner's call.
+purchase was on sale until the switch was turned on. The further-year promise
+appears only there, with the sentence "This applies to those two earlier
+purchases only." The plans page and the purchase screen do not mention it. Read
+on November 17 and 18, 2026: the live Stripe account had no subscription and no
+PaymentIntent, and the database had no one-payment purchase row. Whether that
+section stays is the owner's call.
 
 ### What is not verified (renewing plans)
 
-- **No purchase has been run, in a sandbox or live.** The Stripe connector
-  available while this was built reaches the live account only, and the local
-  site is not set up with a database that has this migration. The first-time
-  risks are therefore untested against Stripe: that Checkout accepts the create
-  call for a recurring price under Managed Payments; the shape of a real
-  renewal invoice and its line period; how long a renewal stays a draft; and
-  what Stripe's page and emails say to the buyer.
-  [SANDBOX_TESTING.md](SANDBOX_TESTING.md#renewing-plans) has the rehearsal to
-  run first. If a real object differs from what the checks expect, the payment
-  is refused, not granted wrongly, and a refused first payment raises an alert.
+- **No purchase has been run, in a sandbox or live, and the plans are on
+  sale.** The owner chose on November 17, 2026 to skip the rehearsal. The
+  Stripe connector available while this was built reaches the live account
+  only, and the local site is not set up with a database that has this
+  migration. The first-time risks are therefore untested against Stripe: that
+  Checkout accepts the create call for a recurring price under Managed
+  Payments; the shape of a real renewal invoice and its line period; how long a
+  renewal stays a draft; and what Stripe's page and emails say to the buyer.
+  The first buyer is the first test.
+  [SANDBOX_TESTING.md](SANDBOX_TESTING.md#renewing-plans) has the rehearsal,
+  still not run. If a real object differs from what the checks expect, the
+  payment is refused, not granted wrongly, and a refused first payment raises
+  an alert.
+- The migration was tested on PostgreSQL 16. The live database is PostgreSQL
+  17.6; there the migration applied and its health functions read true, and
+  its functions have not been called by a purchase.
 - What was run, locally, on November 17, 2026: the unit suite
   (`npm run test:unit`: 1,509 tests, 1,506 passing, and the 3 skipped that were
   skipped before this change), the type check, a production build
