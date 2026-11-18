@@ -1,0 +1,259 @@
+{
+  "range": [
+    1725,
+    1764
+  ],
+  "reviewedRevision": "1b9d81129ee2f4a7db8cf1d8905e29d1cb90f9fd",
+  "reviewedAt": "2026-11-18T14:01:58Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "01b0422e07b48077860da50714cea694cf9e2f43b04edcaa6b642563efa27255",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 108,
+    "caseOrSupplementalSource": 132
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 57,
+    "quartiles": [
+      76,
+      88,
+      126
+    ],
+    "maximum": 160,
+    "optionMedian": 6.0,
+    "choices": {
+      "5": 28,
+      "6": 6,
+      "4": 6
+    },
+    "figures": 6,
+    "tables": 4,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 5
+  },
+  "blindReview": [
+    {
+      "id": "q1725",
+      "selected": "C",
+      "reason": "Milk volume and maternal zinc are normal, but repeatedly zinc-poor milk produces disease limited to breastfeeding in siblings."
+    },
+    {
+      "id": "q1726",
+      "selected": "B",
+      "reason": "Afferent lymph first reaches the sinus immediately beneath the visible pink capsule at the right side of the photograph."
+    },
+    {
+      "id": "q1727",
+      "selected": "B",
+      "reason": "Pharyngitis followed by septic internal jugular thrombosis and multiple cavitating pulmonary emboli identifies Lemierre syndrome."
+    },
+    {
+      "id": "q1728",
+      "selected": "D",
+      "reason": "Selenium-dependent glutathione peroxidase uses reduced glutathione to remove peroxide. The other glutathione and NADPH systems test intact."
+    },
+    {
+      "id": "q1729",
+      "selected": "C",
+      "reason": "The monoclonal light chain, tongue enlargement, nephrotic syndrome and acquired isolated factor X deficiency point to AL amyloid."
+    },
+    {
+      "id": "q1730",
+      "selected": "C",
+      "reason": "Normal bilateral contraction when the left side is stimulated shows both motor outputs work. The missing right sensory limb is carried by IX."
+    },
+    {
+      "id": "q1731",
+      "selected": "C",
+      "reason": "Otoacoustic emissions indicate functioning outer hair cells. The disorganized neural response with poor speech recognition indicates impaired neural synchrony."
+    },
+    {
+      "id": "q1732",
+      "selected": "D",
+      "reason": "Progressive anomia with cross-modal semantic loss, spared repetition and left anterior temporal atrophy identifies the semantic variant."
+    },
+    {
+      "id": "q1733",
+      "selected": "A",
+      "reason": "Condition B halves mean evoked amplitude while the miniature response stays constant. With linear summation and failures counted, this means fewer quanta per stimulus."
+    },
+    {
+      "id": "q1734",
+      "selected": "A",
+      "reason": "A blood-accessible chemosensory structure at the caudal fourth ventricle mediating emesis is the area postrema."
+    },
+    {
+      "id": "q1735",
+      "selected": "D",
+      "reason": "Dermatophyte hyphae in the hair and granulomas around a disrupted follicle identify deep follicular dermatophytosis."
+    },
+    {
+      "id": "q1736",
+      "selected": "A",
+      "reason": "The flattened and fragmented second metatarsal head in an adolescent with activity-related forefoot pain points to Freiberg infraction."
+    },
+    {
+      "id": "q1737",
+      "selected": "C",
+      "reason": "Subtracting exercise expenditure leaves 1600 kcal, and dividing by 50 kg fat-free mass gives 32 kcal/kg per day."
+    },
+    {
+      "id": "q1738",
+      "selected": "A",
+      "reason": "Shifting the same cortex outward increases the polar moment. Equal torque and material properties then produce a smaller twist."
+    },
+    {
+      "id": "q1739",
+      "selected": "B",
+      "reason": "Persisting elevated right atrial pressure despite normalization of pericardial pressure, together with constrictive Doppler findings, indicates effusive-constrictive disease."
+    },
+    {
+      "id": "q1740",
+      "selected": "B",
+      "reason": "B retains more pressure throughout diastole. Equal compliance and a greater decay time constant imply greater peripheral resistance in B."
+    },
+    {
+      "id": "q1741",
+      "selected": "C",
+      "reason": "The time to the same fractional pressure decay has lengthened from 40 to 60 ms, indicating slower isovolumic relaxation."
+    },
+    {
+      "id": "q1742",
+      "selected": "C",
+      "reason": "Elastic work above starting pressure is the triangular area under the pressure-volume curve. Doubling volume quadruples that area."
+    },
+    {
+      "id": "q1743",
+      "selected": "C",
+      "reason": "The normalized value rises from 40 to 50 mg/g, a 25 percent increase, with 80 mg still excreted per day."
+    },
+    {
+      "id": "q1744",
+      "selected": "A",
+      "reason": "A reduced supply of ammonia limits trapping as ammonium even when free urinary hydrogen ion concentration is sufficient for a pH below 5.5."
+    },
+    {
+      "id": "q1745",
+      "selected": "B",
+      "reason": "Rapid removal of urea from plasma outpaces cerebral equilibration. The resulting osmotic gradient favors water entering the brain."
+    },
+    {
+      "id": "q1746",
+      "selected": "A",
+      "reason": "Peak flow is very low despite a sustained detrusor pressure near 85 cm water during voiding. This is characteristic of outlet resistance."
+    },
+    {
+      "id": "q1747",
+      "selected": "D",
+      "reason": "Cervicitis plus movement tenderness and right-sided perihepatic adhesions with relatively intact liver tests identify Fitz-Hugh-Curtis syndrome."
+    },
+    {
+      "id": "q1748",
+      "selected": "F",
+      "reason": "The two cleavage sites occur immediately after the basic residues lysine and arginine, the pattern of trypsin."
+    },
+    {
+      "id": "q1749",
+      "selected": "B",
+      "reason": "P is part of the three-profile portal tract, while Q is the isolated central vein. Sinusoidal blood moves from P to Q and canalicular bile in the reverse direction."
+    },
+    {
+      "id": "q1750",
+      "selected": "A",
+      "reason": "Benign spindle-cell ovarian fibroma with ascites and pleural effusion that remit after excision is Meigs syndrome."
+    },
+    {
+      "id": "q1751",
+      "selected": "B",
+      "reason": "Weaning removes a source of PTH-related peptide that supported calcium mobilization during nursing. A patient with permanent hypoparathyroidism on the reduced lactation replacement dose is at risk for hypocalcemia."
+    },
+    {
+      "id": "q1752",
+      "selected": "C",
+      "reason": "Lower capture signal is read as less TSH in the sandwich method and more free T4 in the competitive method."
+    },
+    {
+      "id": "q1753",
+      "selected": "B",
+      "reason": "An 85-CGG-repeat unmethylated FMR1 allele is a premutation associated with primary ovarian insufficiency. Low estradiol and high FSH fit ovarian failure."
+    },
+    {
+      "id": "q1754",
+      "selected": "B",
+      "reason": "Blocking the sensory limb attenuates stretch-triggered oxytocin secretion. Direct IV oxytocin bypasses that limb and an intact uterus can still contract."
+    },
+    {
+      "id": "q1755",
+      "selected": "C",
+      "reason": "A clock-time reference derived from night sleepers may not capture the cortisol nadir in an established night worker."
+    },
+    {
+      "id": "q1756",
+      "selected": "F",
+      "reason": "The terminal propionyl group passes through methylmalonyl-CoA to succinyl-CoA, its entry form into the TCA cycle."
+    },
+    {
+      "id": "q1757",
+      "selected": "D",
+      "reason": "Severe deep ear pain with diabetes, canal granulation, new facial palsy and contiguous temporal bone erosion indicates necrotizing otitis externa."
+    },
+    {
+      "id": "q1758",
+      "selected": "B",
+      "reason": "Isolated impairment of import-receptor binding, reversed by a basic targeting sequence, localizes the defect to nuclear localization signal recognition."
+    },
+    {
+      "id": "q1759",
+      "selected": "B",
+      "reason": "The normal haplotype disappears from tumor genomic DNA while total copy number remains two, demonstrating copy-neutral loss of heterozygosity."
+    },
+    {
+      "id": "q1760",
+      "selected": "B",
+      "reason": "The between-arm survival difference is zero over year 1 and 0.2 over each of years 2 and 3, yielding a 0.4-year restricted mean difference."
+    },
+    {
+      "id": "q1761",
+      "selected": "D",
+      "reason": "Persistent excess small indolent cases after prolonged equivalent observation favors detection of cases that would have stayed asymptomatic."
+    },
+    {
+      "id": "q1762",
+      "selected": "C",
+      "reason": "Confirming the visit directly by voice uses the patient's accessible communication channel and supplies a way to manage future changes."
+    },
+    {
+      "id": "q1763",
+      "selected": "C",
+      "reason": "Identifying the two names as the same medicine and reconciling recent doses and the organizer addresses possible duplicate administration and future risk."
+    },
+    {
+      "id": "q1764",
+      "selected": "B",
+      "reason": "No drug reached the patient, but the repeatable bin/packaging hazard is a near miss. A factual report that includes the process and the effective interception lets the safety team prevent recurrence without attributing personal blame."
+    }
+  ]
+}
