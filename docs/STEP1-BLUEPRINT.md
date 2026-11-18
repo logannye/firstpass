@@ -104,15 +104,17 @@ discipline, and a question usually carries two or three.
 
 ## 5. How a question is built (published)
 
-- **One format.** "A single patient-centered vignette is associated with one
-  question followed by four or more response options." It is the only format
-  the Step 1 page describes.
+- **Presentation.** The patient scenario may be presented as a
+  narrative vignette or a chart with labeled sections. The April 2026 booklet
+  illustrates both. [USMLE sample formats, printed p. 3](https://www.usmle.org/sites/default/files/2021-10/Step_1_Sample_Items.pdf#page=4)
 - **One best answer.** "Other options may be partially correct, but there is
   only ONE BEST answer."
 - **Four or more options, lettered.** No maximum is stated. The official
-  sample items have five or six.
+  format page illustrates both five- and six-option items.
 - **Graphics.** "A portion of the questions involves interpretation of graphic
-  or pictorial materials." No share is given.
+  or pictorial materials." No share is given. For the item-by-item sample
+  census, modality choices, accessibility, and independent exhibit review,
+  see [Using visuals in FirstPass Step 1 questions](STEP1-VISUAL-AUTHORING.md).
 - **Tabular options.** The page's own example sets its options out as a
   lettered table of arrows (increase / decrease / no change) across several
   variables.
