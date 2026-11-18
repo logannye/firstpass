@@ -1,0 +1,259 @@
+{
+  "range": [
+    2805,
+    2844
+  ],
+  "reviewedRevision": "2b1066bd8e66c75b42d4d4b584ac8f563eb52102",
+  "reviewedAt": "2026-11-18T20:28:32Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "56ab6caf224ed197d3ba487c69a12c957fac1a62a429c78f1a482aadbc1054df",
+  "sourceChecks": {
+    "total": 244,
+    "printedFirstAidPage": 84,
+    "caseOrSupplementalSource": 160
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 49,
+    "quartiles": [
+      76,
+      86,
+      97
+    ],
+    "maximum": 144,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 28,
+      "4": 4,
+      "6": 8
+    },
+    "figures": 5,
+    "tables": 6,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 6,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 4
+  },
+  "blindReview": [
+    {
+      "id": "q2805",
+      "selected": "A",
+      "reason": "Energy intake and length are similar, while higher dietary protein accompanies increased circulating BCAAs, IGF-I, and weight for length. The data do not establish body composition or exclusive mediation."
+    },
+    {
+      "id": "q2806",
+      "selected": "B",
+      "reason": "SLE and phospholipid-dependent inhibition suggest a lupus anticoagulant. The profound acquired prothrombin decrease provides a bleeding mechanism and explains why both PT and aPTT are prolonged."
+    },
+    {
+      "id": "q2807",
+      "selected": "C",
+      "reason": "Premature precipitation of cryoglobulin during clot formation can remove it from serum in the clot. Warm separation preserves the protein for the later cold-precipitation step."
+    },
+    {
+      "id": "q2808",
+      "selected": "C",
+      "reason": "A stable near-one-copy-per-nucleated-cell signal in different tissues and in the father fits inherited chromosomal integration."
+    },
+    {
+      "id": "q2809",
+      "selected": "D",
+      "reason": "The plotted signal remains zero over channel A’s 0.6 s; it rises well beyond baseline before 2.8 s in B. Deoxygenation time relative to polymerization lag distinguishes them."
+    },
+    {
+      "id": "q2810",
+      "selected": "A",
+      "reason": "Collateral reinnervation produces fewer motor units, each innervating more muscle fibers, so surviving units generate larger, longer potentials."
+    },
+    {
+      "id": "q2811",
+      "selected": "A",
+      "reason": "Conflicting stable dichoptic images alternate in perception through binocular rivalry."
+    },
+    {
+      "id": "q2812",
+      "selected": "B",
+      "reason": "Top-down linguistic context can restore a missing phoneme perceptually when the gap is plausibly masked by an extraneous noise."
+    },
+    {
+      "id": "q2813",
+      "selected": "F",
+      "reason": "Severe initial shoulder pain followed by patchy axonal involvement across separate peripheral nerves, with paraspinals spared, fits neuralgic amyotrophy."
+    },
+    {
+      "id": "q2814",
+      "selected": "E",
+      "reason": "Ketosis-associated recurrent pruritic papules on the trunk healing with reticulate hyperpigmentation are typical of prurigo pigmentosa."
+    },
+    {
+      "id": "q2815",
+      "selected": "C",
+      "reason": "Sucrose supplies both glucose and fructose. The latter preferentially contributes to hepatic restoration, consistent with greater liver but similar muscle glycogen gains at equal intake."
+    },
+    {
+      "id": "q2816",
+      "selected": "C",
+      "reason": "Rapid rescue by zinc in a cell-free assay using equal protein shows restoration of a required metal cofactor within existing alkaline phosphatase."
+    },
+    {
+      "id": "q2817",
+      "selected": "E",
+      "reason": "The rapid evanescent recurrent serpiginous perineal or buttock tracks long after endemic exposure fit Strongyloides autoinfection and larva currens."
+    },
+    {
+      "id": "q2818",
+      "selected": "B",
+      "reason": "At zero pressure the intercept shifts from 200 to 160 mL. At 240 mL the stressed component therefore increases from 40 to 80 mL. The lines are parallel, so their inverse slopes (compliances) are equal."
+    },
+    {
+      "id": "q2819",
+      "selected": "B",
+      "reason": "Extrapolated starting concentration is 10 mg/L, giving 30 mg/10 mg/L = 3 L. Using the 6 mg/L late sample would overestimate this as 5 L."
+    },
+    {
+      "id": "q2820",
+      "selected": "C",
+      "reason": "In transposition the pulmonary artery receives LV oxygenated blood. When pulmonary pressure exceeds aortic, a ductal jet into the descending aorta improves postductal saturation."
+    },
+    {
+      "id": "q2821",
+      "selected": "A",
+      "reason": "Proximal reclamation falls from 80% to 65%. Of delivered Na, downstream reclamation falls from 1 − 1/20 = 95% to 1 − 7/35 = 80%."
+    },
+    {
+      "id": "q2822",
+      "selected": "A",
+      "reason": "A bronchopleural fistula at the operative stump diverts inspired gas to the pleural drain, explaining inspiratory bubbling and the lost returned volume after exclusion of cuff and circuit leaks."
+    },
+    {
+      "id": "q2823",
+      "selected": "B",
+      "reason": "The pressure-time fractions give 0.30 × 0.40 = 0.12 and 0.40 × 0.50 = 0.20."
+    },
+    {
+      "id": "q2824",
+      "selected": "A",
+      "reason": "Relatively massive iodinated contrast molecules appreciably affect refractive index for a modest number of dissolved particles, unlike the colligative osmolality reading."
+    },
+    {
+      "id": "q2825",
+      "selected": "B",
+      "reason": "Random solid fibrils near 20 nm, polytypic IgG, and negative Congo red fit fibrillary GN better than amyloid or the organized microtubules of immunotactoid disease."
+    },
+    {
+      "id": "q2826",
+      "selected": "D",
+      "reason": "FE phosphate = 24 × 1 / (1.5 × 80) = 20%. That is inappropriately high during hypophosphatemia."
+    },
+    {
+      "id": "q2827",
+      "selected": "E",
+      "reason": "Profound neutropenia, fever and bowel-wall edema centered on the cecum after cytotoxic chemotherapy indicate neutropenic enterocolitis."
+    },
+    {
+      "id": "q2828",
+      "selected": "D",
+      "reason": "A larger intact fraction at unchanged measured total is explained by reduced DPP-4 cleavage of newly secreted GLP-1."
+    },
+    {
+      "id": "q2829",
+      "selected": "E",
+      "reason": "The buffered interior initially allows salivary amylase to keep releasing maltose until acid penetrates."
+    },
+    {
+      "id": "q2830",
+      "selected": "D",
+      "reason": "M shows trophectoderm protruding through the broken acellular coat. Hatching exposes the trophectoderm for apposition to the uterine epithelium."
+    },
+    {
+      "id": "q2831",
+      "selected": "B",
+      "reason": "The expanded uterus compresses the right ureter as it traverses the pelvic brim, explaining the smooth transition and postpartum reversal."
+    },
+    {
+      "id": "q2832",
+      "selected": "D",
+      "reason": "Normal oral entry and faster disappearance of intravenous T4 indicate increased hormone clearance. Rifampin induces hepatic metabolism. The patient cannot compensate via the removed thyroid, explaining the higher TSH and requirement for more replacement."
+    },
+    {
+      "id": "q2833",
+      "selected": "D",
+      "reason": "Estrogen deficiency removes gonadotroph feedback. Low hCG that suppresses in parallel with FSH and returns on withdrawal supports a pituitary source."
+    },
+    {
+      "id": "q2834",
+      "selected": "E",
+      "reason": "Unliganded receptor already occupies DNA. A receptor-bound corepressor recruits histone deacetylase, suppressing baseline transcription."
+    },
+    {
+      "id": "q2835",
+      "selected": "B",
+      "reason": "Lamellated keratin within a cyst lined only by squamous epithelium yields the avascular onion-ring appearance of a testicular epidermoid cyst. Skin appendages would suggest a dermoid."
+    },
+    {
+      "id": "q2836",
+      "selected": "B",
+      "reason": "The photograph shows an open, depressed lesion with a raised irregular rim on the dorsum of the hand. The kinetoplast and chronic painless lesion support cutaneous leishmaniasis; amastigotes multiply in macrophages."
+    },
+    {
+      "id": "q2837",
+      "selected": "E",
+      "reason": "Xylulose retains three carbons in glyceraldehyde 3-phosphate and donates the other two to ribose, forming a seven-carbon product. Transketolase requires thiamine pyrophosphate."
+    },
+    {
+      "id": "q2838",
+      "selected": "B",
+      "reason": "Preferentially impaired S-warfarin clearance increases exposure to the more potent enantiomer while the matched concentration assay shows identical target sensitivity. CYP2C9 is the principal metabolic route."
+    },
+    {
+      "id": "q2839",
+      "selected": "B",
+      "reason": "The deposits contain variant transthyretin, yet his recipient DNA is normal. A liver from someone with hereditary ATTR can have normal synthetic function but still synthesize and secrete variant TTR for years. This accounts for the new systemic neuropathic and cardiac amyloid."
+    },
+    {
+      "id": "q2840",
+      "selected": "D",
+      "reason": "In the original sample 870 of 1,000 classifications are correct. An equal case–noncase mix yields (60% + 90%)/2 = 75%."
+    },
+    {
+      "id": "q2841",
+      "selected": "C",
+      "reason": "The baseline mixture risks are 12% and 18%. Removal lowers both to 10%, preventing 2/12 and 8/18 of expected cases, respectively."
+    },
+    {
+      "id": "q2842",
+      "selected": "E",
+      "reason": "Prompt fertility consultation preserves the opportunity to consider pretreatment sperm banking. It supports the patient’s autonomy while allowing oncology to coordinate the planned chemotherapy start."
+    },
+    {
+      "id": "q2843",
+      "selected": "D",
+      "reason": "The patient asks to speak for herself, and the visit allows time. Waiting through pauses and continuing with an open question respects her communication preference."
+    },
+    {
+      "id": "q2844",
+      "selected": "B",
+      "reason": "The patient has had one lapse and wants to maintain abstinence at a predictable family trigger. Reinforcing his six successful weeks and collaboratively planning for that situation addresses his goal."
+    }
+  ]
+}
