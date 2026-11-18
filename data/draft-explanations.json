@@ -2,5 +2,2096 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q1885",
+      "questionHash": "d8ccf25667738bbf77e118e4963add8e9202cc34fbef2c5a4592f36102ad522b",
+      "parts": {
+        "point": "BMI normally declines during part of early childhood and later starts to rise. Earlier timing of this adiposity rebound is associated with a greater probability of later obesity in longitudinal cohorts; an individual child's outcome is not determined by the marker.",
+        "right": "X's BMI reaches its minimum near age four and rises thereafter. Y's falls until about age six. The timing of the sustained turn in X is the distinguishing longitudinal feature despite similar current BMIs.",
+        "wrong": {
+          "B": "The late one-year gain is larger in Y, but the developmental risk marker asked about is earlier timing of the sustained postnadir rise. One annual increment does not identify that timing.",
+          "C": "The starting values are identical. They cannot explain a difference in the timing of the subsequent growth trajectory.",
+          "D": "The lower minimum is visible in Y. The reported risk association concerns the age at which BMI starts its sustained rise, and can persist after accounting for BMI at that minimum.",
+          "E": "Equal current measurements can follow different earlier patterns. They do not capture the difference in timing of the nadir and subsequent rise."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "BMI normally declines during part of early childhood and later starts to rise. Earlier timing of this adiposity rebound is associated with a greater probability of later obesity in longitudinal cohorts; an individual child's outcome is not determined by the marker.",
+          "page": null,
+          "note": "Longitudinal childhood-to-adult cohort controlling for BMI at rebound and parental obesity: https://pubmed.ncbi.nlm.nih.gov/9481024/."
+        },
+        {
+          "part": "right",
+          "statement": "X's BMI reaches its minimum near age four and rises thereafter. Y's falls until about age six. The timing of the sustained turn in X is the distinguishing longitudinal feature despite similar current BMIs.",
+          "page": null,
+          "note": "Longitudinal childhood-to-adult cohort controlling for BMI at rebound and parental obesity: https://pubmed.ncbi.nlm.nih.gov/9481024/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The late one-year gain is larger in Y, but the developmental risk marker asked about is earlier timing of the sustained postnadir rise. One annual increment does not identify that timing.",
+          "page": null,
+          "note": "Longitudinal childhood-to-adult cohort controlling for BMI at rebound and parental obesity: https://pubmed.ncbi.nlm.nih.gov/9481024/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The starting values are identical. They cannot explain a difference in the timing of the subsequent growth trajectory.",
+          "page": null,
+          "note": "Longitudinal childhood-to-adult cohort controlling for BMI at rebound and parental obesity: https://pubmed.ncbi.nlm.nih.gov/9481024/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The lower minimum is visible in Y. The reported risk association concerns the age at which BMI starts its sustained rise, and can persist after accounting for BMI at that minimum.",
+          "page": null,
+          "note": "Longitudinal childhood-to-adult cohort controlling for BMI at rebound and parental obesity: https://pubmed.ncbi.nlm.nih.gov/9481024/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Equal current measurements can follow different earlier patterns. They do not capture the difference in timing of the nadir and subsequent rise.",
+          "page": null,
+          "note": "Longitudinal childhood-to-adult cohort controlling for BMI at rebound and parental obesity: https://pubmed.ncbi.nlm.nih.gov/9481024/."
+        }
+      ]
+    },
+    {
+      "id": "q1886",
+      "questionHash": "0b209816e2882e16a6c25efb1afa29c794a704b1f3c1d0d9efb2f2d9dd4f1cee",
+      "parts": {
+        "point": "Cyclic neutropenia features periodic episodes of severe neutropenia, commonly at intervals near three weeks. Oral ulcers, fever and infection can cluster during the nadirs, while counts and health improve between them.",
+        "right": "Sampling only during an ulcer or only during recovery could suggest persistent disease or miss it altogether. Repeated counts document the cycling that distinguishes this phenotype from chronic or one-time neutropenia.",
+        "wrong": {
+          "A": "Autoimmune neutropenia may fluctuate or resolve, but reproducible deep nadirs at roughly three-week intervals with symptom-free recovery favor cycling.",
+          "C": "This usually produces a relatively stable lower baseline without recurrent symptomatic profound nadirs and normalization on a regular cycle.",
+          "D": "An adhesion defect can impair neutrophil recruitment to tissues but typically leaves high circulating neutrophil counts during infection rather than recurrent low counts.",
+          "E": "Persistently severe neutropenia would not repeatedly normalize between predictable episodes.",
+          "F": "A temporary decline can follow one infection. The repeated regular nadirs documented prospectively, with ulcers recurring at each nadir, suggest an intrinsic cycle."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cyclic neutropenia features periodic episodes of severe neutropenia, commonly at intervals near three weeks. Oral ulcers, fever and infection can cluster during the nadirs, while counts and health improve between them.",
+          "page": null,
+          "note": "GeneReviews, ELANE-related neutropenia, cyclic phenotype and serial counts: https://www.ncbi.nlm.nih.gov/books/NBK1533/."
+        },
+        {
+          "part": "right",
+          "statement": "Sampling only during an ulcer or only during recovery could suggest persistent disease or miss it altogether. Repeated counts document the cycling that distinguishes this phenotype from chronic or one-time neutropenia.",
+          "page": null,
+          "note": "GeneReviews, ELANE-related neutropenia, cyclic phenotype and serial counts: https://www.ncbi.nlm.nih.gov/books/NBK1533/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Autoimmune neutropenia may fluctuate or resolve, but reproducible deep nadirs at roughly three-week intervals with symptom-free recovery favor cycling.",
+          "page": null,
+          "note": "GeneReviews, ELANE-related neutropenia, cyclic phenotype and serial counts: https://www.ncbi.nlm.nih.gov/books/NBK1533/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This usually produces a relatively stable lower baseline without recurrent symptomatic profound nadirs and normalization on a regular cycle.",
+          "page": null,
+          "note": "GeneReviews, ELANE-related neutropenia, cyclic phenotype and serial counts: https://www.ncbi.nlm.nih.gov/books/NBK1533/. Duffy-null-associated reference intervals are described in a measured cohort at https://pmc.ncbi.nlm.nih.gov/articles/PMC10282887/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An adhesion defect can impair neutrophil recruitment to tissues but typically leaves high circulating neutrophil counts during infection rather than recurrent low counts.",
+          "page": 115,
+          "note": "GeneReviews, ELANE-related neutropenia, cyclic phenotype and serial counts: https://www.ncbi.nlm.nih.gov/books/NBK1533/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Persistently severe neutropenia would not repeatedly normalize between predictable episodes.",
+          "page": null,
+          "note": "GeneReviews, ELANE-related neutropenia, cyclic phenotype and serial counts: https://www.ncbi.nlm.nih.gov/books/NBK1533/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "A temporary decline can follow one infection. The repeated regular nadirs documented prospectively, with ulcers recurring at each nadir, suggest an intrinsic cycle.",
+          "page": null,
+          "note": "GeneReviews, ELANE-related neutropenia, cyclic phenotype and serial counts: https://www.ncbi.nlm.nih.gov/books/NBK1533/."
+        }
+      ]
+    },
+    {
+      "id": "q1887",
+      "questionHash": "62cd5abf49a76a9b616f0ac654b37311b266b87179a88b9dee2f146c7e5acb1f",
+      "parts": {
+        "point": "Pooled immunoglobulin can transfer antibodies made by donors, including anti-HBc. A new positive serologic result soon after infusion can therefore reflect administered immunoglobulin rather than antibody production by the recipient.",
+        "right": "A negative baseline, absence of core IgM or viral DNA and subsequent disappearance support clearance of passively acquired antibody. Vaccination does not induce anti-HBc.",
+        "wrong": {
+          "A": "Hepatitis B vaccine contains surface antigen and induces anti-HBs. It does not supply core antigen or normally produce anti-HBc.",
+          "B": "Negative core IgM, absent detectable viral markers, normal enzymes and subsequent loss of total anti-HBc do not fit the usual progression of a new infection.",
+          "C": "Occult infection is possible in other settings, but verified preinfusion negativity and a short-lived isolated signal immediately after pooled Ig favor passive antibody.",
+          "E": "Total anti-HBc usually persists after natural infection. Remote past infection would not readily account for a negative stored baseline and short-lived postinfusion positivity."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pooled immunoglobulin can transfer antibodies made by donors, including anti-HBc. A new positive serologic result soon after infusion can therefore reflect administered immunoglobulin rather than antibody production by the recipient.",
+          "page": null,
+          "note": "Patient cohort documenting passive anti-HBc transfer and decay after IVIG: https://pubmed.ncbi.nlm.nih.gov/30290904/."
+        },
+        {
+          "part": "right",
+          "statement": "A negative baseline, absence of core IgM or viral DNA and subsequent disappearance support clearance of passively acquired antibody. Vaccination does not induce anti-HBc.",
+          "page": 171,
+          "note": "Patient cohort documenting passive anti-HBc transfer and decay after IVIG: https://pubmed.ncbi.nlm.nih.gov/30290904/. CDC documents ordinary vaccine responses and the interpretation of total anti-HBc: https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-10-hepatitis-b.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hepatitis B vaccine contains surface antigen and induces anti-HBs. It does not supply core antigen or normally produce anti-HBc.",
+          "page": 171,
+          "note": "Patient cohort documenting passive anti-HBc transfer and decay after IVIG: https://pubmed.ncbi.nlm.nih.gov/30290904/. CDC documents ordinary vaccine responses and the interpretation of total anti-HBc: https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-10-hepatitis-b.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Negative core IgM, absent detectable viral markers, normal enzymes and subsequent loss of total anti-HBc do not fit the usual progression of a new infection.",
+          "page": 171,
+          "note": "Patient cohort documenting passive anti-HBc transfer and decay after IVIG: https://pubmed.ncbi.nlm.nih.gov/30290904/. CDC documents ordinary vaccine responses and the interpretation of total anti-HBc: https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-10-hepatitis-b.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Occult infection is possible in other settings, but verified preinfusion negativity and a short-lived isolated signal immediately after pooled Ig favor passive antibody.",
+          "page": 171,
+          "note": "Patient cohort documenting passive anti-HBc transfer and decay after IVIG: https://pubmed.ncbi.nlm.nih.gov/30290904/. CDC documents ordinary vaccine responses and the interpretation of total anti-HBc: https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-10-hepatitis-b.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Total anti-HBc usually persists after natural infection. Remote past infection would not readily account for a negative stored baseline and short-lived postinfusion positivity.",
+          "page": 171,
+          "note": "Patient cohort documenting passive anti-HBc transfer and decay after IVIG: https://pubmed.ncbi.nlm.nih.gov/30290904/. CDC documents ordinary vaccine responses and the interpretation of total anti-HBc: https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-10-hepatitis-b.html."
+        }
+      ]
+    },
+    {
+      "id": "q1888",
+      "questionHash": "a93adc604b302cd31a7c03355f1a72ddb6f392bce870fa04905925d6189e2de1",
+      "parts": {
+        "point": "Plasmodium malariae has a roughly 72-hour erythrocytic cycle; infected erythrocytes are usually not enlarged. Band-like trophozoites and mature schizonts with parasites arranged around central pigment are useful morphologic clues.",
+        "right": "Fever periodicity alone may be unreliable. Here it agrees with the normal erythrocyte size, band forms and pigmented mature schizont, supporting P malariae among the listed organisms.",
+        "wrong": {
+          "A": "Babesiosis can produce intraerythrocytic forms but does not produce malarial pigment or the characteristic band and rosette-type schizont in this setting.",
+          "B": "Falciparum commonly shows delicate ring forms and sometimes crescent gametocytes in peripheral blood. The compact bands, peripheral mature schizont and 72-hour pattern support malariae.",
+          "D": "Ovale malaria can show enlarged oval infected cells with fimbriated margins and stippling. Its usual periodicity is closer to 48 hours.",
+          "E": "Vivax generally enlarges infected erythrocytes and has amoeboid trophozoites, with a roughly 48-hour erythrocytic cycle."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Plasmodium malariae has a roughly 72-hour erythrocytic cycle; infected erythrocytes are usually not enlarged. Band-like trophozoites and mature schizonts with parasites arranged around central pigment are useful morphologic clues.",
+          "page": 154,
+          "note": "CDC DPDx, malaria, species-specific blood smear morphology: https://www.cdc.gov/dpdx/malaria/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "Fever periodicity alone may be unreliable. Here it agrees with the normal erythrocyte size, band forms and pigmented mature schizont, supporting P malariae among the listed organisms.",
+          "page": 154,
+          "note": "CDC DPDx, malaria, species-specific blood smear morphology: https://www.cdc.gov/dpdx/malaria/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Babesiosis can produce intraerythrocytic forms but does not produce malarial pigment or the characteristic band and rosette-type schizont in this setting.",
+          "page": 154,
+          "note": "CDC DPDx, malaria, species-specific blood smear morphology: https://www.cdc.gov/dpdx/malaria/index.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Falciparum commonly shows delicate ring forms and sometimes crescent gametocytes in peripheral blood. The compact bands, peripheral mature schizont and 72-hour pattern support malariae.",
+          "page": 154,
+          "note": "CDC DPDx, malaria, species-specific blood smear morphology: https://www.cdc.gov/dpdx/malaria/index.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ovale malaria can show enlarged oval infected cells with fimbriated margins and stippling. Its usual periodicity is closer to 48 hours.",
+          "page": 154,
+          "note": "CDC DPDx, malaria, species-specific blood smear morphology: https://www.cdc.gov/dpdx/malaria/index.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vivax generally enlarges infected erythrocytes and has amoeboid trophozoites, with a roughly 48-hour erythrocytic cycle.",
+          "page": 154,
+          "note": "CDC DPDx, malaria, species-specific blood smear morphology: https://www.cdc.gov/dpdx/malaria/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q1889",
+      "questionHash": "53d3cfa4dd031e1f129d59a24157bac3414b02c27cb27c3cc7b374e9d2f015f5",
+      "parts": {
+        "point": "A freely circulating neutrophil count can change through redistribution of existing mature cells. Tracking both vascular pools distinguishes this shift from production or release of additional cells outside the tracked population.",
+        "right": "The free pool gains 25 units, from 40 to 65, while the wall-associated pool falls from 60 to 35. The transferred fraction of the original wall-associated pool is 25/60, about 42%.",
+        "wrong": {
+          "A": "Twenty-five is the number of relative units gained by the free pool, or the percentage of the entire 100-unit tracked population. The requested denominator is the initial wall-associated population.",
+          "B": "Thirty-five is the final size of the wall-associated pool in relative units, not its fraction transferred.",
+          "D": "This is the fraction of the initial wall-associated pool still present at the end: 35/60.",
+          "E": "This approximates the percentage increase in the free pool, 25/40. The question asks for transfer as a fraction of the original wall-associated pool."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A freely circulating neutrophil count can change through redistribution of existing mature cells. Tracking both vascular pools distinguishes this shift from production or release of additional cells outside the tracked population.",
+          "page": null,
+          "note": "Human neutrophil mobilization experiments: https://pubmed.ncbi.nlm.nih.gov/2056538/. The paired-pool observations and calculation are original."
+        },
+        {
+          "part": "right",
+          "statement": "The free pool gains 25 units, from 40 to 65, while the wall-associated pool falls from 60 to 35. The transferred fraction of the original wall-associated pool is 25/60, about 42%.",
+          "page": null,
+          "note": "Human neutrophil mobilization experiments: https://pubmed.ncbi.nlm.nih.gov/2056538/. The paired-pool observations and calculation are original."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Twenty-five is the number of relative units gained by the free pool, or the percentage of the entire 100-unit tracked population. The requested denominator is the initial wall-associated population.",
+          "page": null,
+          "note": "Human neutrophil mobilization experiments: https://pubmed.ncbi.nlm.nih.gov/2056538/. The paired-pool observations and calculation are original."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Thirty-five is the final size of the wall-associated pool in relative units, not its fraction transferred.",
+          "page": null,
+          "note": "Human neutrophil mobilization experiments: https://pubmed.ncbi.nlm.nih.gov/2056538/. The paired-pool observations and calculation are original."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This is the fraction of the initial wall-associated pool still present at the end: 35/60.",
+          "page": null,
+          "note": "Human neutrophil mobilization experiments: https://pubmed.ncbi.nlm.nih.gov/2056538/. The paired-pool observations and calculation are original."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This approximates the percentage increase in the free pool, 25/40. The question asks for transfer as a fraction of the original wall-associated pool.",
+          "page": null,
+          "note": "Human neutrophil mobilization experiments: https://pubmed.ncbi.nlm.nih.gov/2056538/. The paired-pool observations and calculation are original."
+        }
+      ]
+    },
+    {
+      "id": "q1890",
+      "questionHash": "3cfcc6732ef84c387fca41a35c0c48fc29d7dd816c72dee96cb0c2e0291a50c3",
+      "parts": {
+        "point": "Astrocytic glutamine synthetase uses ATP to add free ammonia to glutamate, yielding glutamine. Rapid glutamine accumulation in acute hyperammonemia can contribute to astrocyte swelling.",
+        "right": "Increased dietary nitrogen delivery exceeds hepatic disposal in this patient. The early appearance of incoming ammonia nitrogen in a side-chain amide identifies glutamine, which forms before that amide nitrogen can be donated to another molecule such as asparagine.",
+        "wrong": {
+          "A": "Alanine can carry nitrogen between tissues, but its nitrogen occupies the alpha-amino group. It has no side-chain amide and is not the major astrocytic sink in this process.",
+          "B": "Asparagine also has a side-chain amide, but mammalian asparagine synthetase normally obtains that nitrogen from glutamine. It does not account for the principal initial capture of incoming ammonia in astrocytes.",
+          "C": "Aspartate donates nitrogen in the hepatic urea cycle. Its side chain is a carboxylate, not the amide described in the astrocyte model.",
+          "D": "Glutamate supplies the carbon skeleton for this reaction. Adding free ammonia to its side-chain carboxyl group produces the measured amide-bearing product."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Astrocytic glutamine synthetase uses ATP to add free ammonia to glutamate, yielding glutamine. Rapid glutamine accumulation in acute hyperammonemia can contribute to astrocyte swelling.",
+          "page": null,
+          "note": "Experimental inhibition of glutamine synthetase and reduced ammonia-induced astrocyte swelling: https://pubmed.ncbi.nlm.nih.gov/9053810/."
+        },
+        {
+          "part": "right",
+          "statement": "Increased dietary nitrogen delivery exceeds hepatic disposal in this patient. The early appearance of incoming ammonia nitrogen in a side-chain amide identifies glutamine, which forms before that amide nitrogen can be donated to another molecule such as asparagine.",
+          "page": null,
+          "note": "Experimental inhibition of glutamine synthetase and reduced ammonia-induced astrocyte swelling: https://pubmed.ncbi.nlm.nih.gov/9053810/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alanine can carry nitrogen between tissues, but its nitrogen occupies the alpha-amino group. It has no side-chain amide and is not the major astrocytic sink in this process.",
+          "page": null,
+          "note": "Experimental inhibition of glutamine synthetase and reduced ammonia-induced astrocyte swelling: https://pubmed.ncbi.nlm.nih.gov/9053810/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Asparagine also has a side-chain amide, but mammalian asparagine synthetase normally obtains that nitrogen from glutamine. It does not account for the principal initial capture of incoming ammonia in astrocytes.",
+          "page": null,
+          "note": "Experimental inhibition of glutamine synthetase and reduced ammonia-induced astrocyte swelling: https://pubmed.ncbi.nlm.nih.gov/9053810/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Aspartate donates nitrogen in the hepatic urea cycle. Its side chain is a carboxylate, not the amide described in the astrocyte model.",
+          "page": null,
+          "note": "Experimental inhibition of glutamine synthetase and reduced ammonia-induced astrocyte swelling: https://pubmed.ncbi.nlm.nih.gov/9053810/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Glutamate supplies the carbon skeleton for this reaction. Adding free ammonia to its side-chain carboxyl group produces the measured amide-bearing product.",
+          "page": null,
+          "note": "Experimental inhibition of glutamine synthetase and reduced ammonia-induced astrocyte swelling: https://pubmed.ncbi.nlm.nih.gov/9053810/."
+        }
+      ]
+    },
+    {
+      "id": "q1891",
+      "questionHash": "d10a88d8ef24a6d789236e2a150d8ac5cd223c490a91174979391cea6e646911",
+      "parts": {
+        "point": "A post-traumatic direct carotid-cavernous fistula allows high-pressure carotid blood into the cavernous sinus. Orbital venous hypertension causes chemosis and proptosis, while a cranial nerve palsy can cause diplopia.",
+        "right": "The pulse-synchronous symptoms and arterial-phase venous filling resolve the differential with venous thrombosis or an orbital mass. An enlarged superior ophthalmic vein reflects the abnormal venous drainage.",
+        "wrong": {
+          "B": "Thrombosis can impair ocular motor nerves and cause venous congestion, but does not produce early arterial-phase opacification from arterial inflow or a pulsatile orbital bruit.",
+          "C": "This can cause proptosis and impaired eye movements but usually features pain and infection. The arterial-phase venous filling points to an abnormal vascular connection.",
+          "D": "An acute hematoma raises orbital pressure and may compromise vision. It does not establish arterial flow into the cavernous sinus, and imaging excludes a hematoma.",
+          "E": "Thyroid orbitopathy can limit movement and cause proptosis, but would not explain traumatic onset, a pulse-synchronous bruit and early filling of a venous sinus.",
+          "F": "Direct optic nerve injury can impair acuity and pupillary responses. It does not explain venous engorgement, proptosis and arterialized cavernous sinus flow."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A post-traumatic direct carotid-cavernous fistula allows high-pressure carotid blood into the cavernous sinus. Orbital venous hypertension causes chemosis and proptosis, while a cranial nerve palsy can cause diplopia.",
+          "page": null,
+          "note": "Imaging review of blunt skull-base vascular injury, carotid-cavernous fistula and early venous opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC11289000/."
+        },
+        {
+          "part": "right",
+          "statement": "The pulse-synchronous symptoms and arterial-phase venous filling resolve the differential with venous thrombosis or an orbital mass. An enlarged superior ophthalmic vein reflects the abnormal venous drainage.",
+          "page": null,
+          "note": "Imaging review of blunt skull-base vascular injury, carotid-cavernous fistula and early venous opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC11289000/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Thrombosis can impair ocular motor nerves and cause venous congestion, but does not produce early arterial-phase opacification from arterial inflow or a pulsatile orbital bruit.",
+          "page": null,
+          "note": "Imaging review of blunt skull-base vascular injury, carotid-cavernous fistula and early venous opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC11289000/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This can cause proptosis and impaired eye movements but usually features pain and infection. The arterial-phase venous filling points to an abnormal vascular connection.",
+          "page": null,
+          "note": "Imaging review of blunt skull-base vascular injury, carotid-cavernous fistula and early venous opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC11289000/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An acute hematoma raises orbital pressure and may compromise vision. It does not establish arterial flow into the cavernous sinus, and imaging excludes a hematoma.",
+          "page": null,
+          "note": "Imaging review of blunt skull-base vascular injury, carotid-cavernous fistula and early venous opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC11289000/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Thyroid orbitopathy can limit movement and cause proptosis, but would not explain traumatic onset, a pulse-synchronous bruit and early filling of a venous sinus.",
+          "page": null,
+          "note": "Imaging review of blunt skull-base vascular injury, carotid-cavernous fistula and early venous opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC11289000/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Direct optic nerve injury can impair acuity and pupillary responses. It does not explain venous engorgement, proptosis and arterialized cavernous sinus flow.",
+          "page": null,
+          "note": "Imaging review of blunt skull-base vascular injury, carotid-cavernous fistula and early venous opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC11289000/."
+        }
+      ]
+    },
+    {
+      "id": "q1892",
+      "questionHash": "45ef6685237d37cd5124af0aac88efc9bdfcbb2d6e2bc7a0be7b7c8ff0eb9e1c",
+      "parts": {
+        "point": "Verbal working memory can maintain the order of briefly presented material through subvocal rehearsal. Repetitive articulation occupies that process and can selectively worsen immediate serial recall.",
+        "right": "The secondary task starts after visual presentation, sparing initial identification, and a matched motor task does not produce the same deficit. The intact spatial sequence further favors interference with verbal rehearsal.",
+        "wrong": {
+          "A": "Improving a learned motor sequence over practice is a different task. Both conditions require the same keyboard response, and the change appears during a brief retention interval.",
+          "C": "The interval is only five seconds and the interference selectively involves concurrent speech. Long-term consolidation is not needed to explain the immediate order error.",
+          "D": "The letters were seen before the interfering task began, and individual letter recognition is preserved.",
+          "E": "Spatial sequence recall stays intact during concurrent speaking. The interference is more specific to maintaining a verbal sequence."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Verbal working memory can maintain the order of briefly presented material through subvocal rehearsal. Repetitive articulation occupies that process and can selectively worsen immediate serial recall.",
+          "page": null,
+          "note": "Primary experiments dissecting articulatory rehearsal within verbal short-term memory: https://doi.org/10.1080/14640748408402157 and https://pubmed.ncbi.nlm.nih.gov/14578082/."
+        },
+        {
+          "part": "right",
+          "statement": "The secondary task starts after visual presentation, sparing initial identification, and a matched motor task does not produce the same deficit. The intact spatial sequence further favors interference with verbal rehearsal.",
+          "page": null,
+          "note": "Primary experiments dissecting articulatory rehearsal within verbal short-term memory: https://doi.org/10.1080/14640748408402157 and https://pubmed.ncbi.nlm.nih.gov/14578082/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Improving a learned motor sequence over practice is a different task. Both conditions require the same keyboard response, and the change appears during a brief retention interval.",
+          "page": null,
+          "note": "Primary experiments dissecting articulatory rehearsal within verbal short-term memory: https://doi.org/10.1080/14640748408402157 and https://pubmed.ncbi.nlm.nih.gov/14578082/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The interval is only five seconds and the interference selectively involves concurrent speech. Long-term consolidation is not needed to explain the immediate order error.",
+          "page": null,
+          "note": "Primary experiments dissecting articulatory rehearsal within verbal short-term memory: https://doi.org/10.1080/14640748408402157 and https://pubmed.ncbi.nlm.nih.gov/14578082/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The letters were seen before the interfering task began, and individual letter recognition is preserved.",
+          "page": null,
+          "note": "Primary experiments dissecting articulatory rehearsal within verbal short-term memory: https://doi.org/10.1080/14640748408402157 and https://pubmed.ncbi.nlm.nih.gov/14578082/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Spatial sequence recall stays intact during concurrent speaking. The interference is more specific to maintaining a verbal sequence.",
+          "page": null,
+          "note": "Primary experiments dissecting articulatory rehearsal within verbal short-term memory: https://doi.org/10.1080/14640748408402157 and https://pubmed.ncbi.nlm.nih.gov/14578082/."
+        }
+      ]
+    },
+    {
+      "id": "q1893",
+      "questionHash": "f7717c3ba7b3f2207561ed3b151914360242999dd35558a6bdd1e622d5fcf5e0",
+      "parts": {
+        "point": "Repeated visually guided reaches can recalibrate the relationship between perceived target location and the required movement. Persistence of the adjustment after the optical displacement ends produces an aftereffect in the opposite direction.",
+        "right": "The initial rightward error decays during prism wear. The first uncorrected reach after removal lands to the left, revealing persistence of the compensatory leftward adjustment.",
+        "wrong": {
+          "B": "A rightward learned adjustment would aggravate the initial prism-induced rightward errors and would produce a rightward aftereffect.",
+          "C": "The prisms displaced vision rightward. Once they are removed the physical displacement ends, whereas the learned motor adjustment initially persists.",
+          "D": "Random variability would scatter errors around zero. The opposing, systematic transition errors indicate a directional adaptation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Repeated visually guided reaches can recalibrate the relationship between perceived target location and the required movement. Persistence of the adjustment after the optical displacement ends produces an aftereffect in the opposite direction.",
+          "page": null,
+          "note": "Primary study of prism adaptation and aftereffects of reaching: https://pubmed.ncbi.nlm.nih.gov/9006989/."
+        },
+        {
+          "part": "right",
+          "statement": "The initial rightward error decays during prism wear. The first uncorrected reach after removal lands to the left, revealing persistence of the compensatory leftward adjustment.",
+          "page": null,
+          "note": "Primary study of prism adaptation and aftereffects of reaching: https://pubmed.ncbi.nlm.nih.gov/9006989/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A rightward learned adjustment would aggravate the initial prism-induced rightward errors and would produce a rightward aftereffect.",
+          "page": null,
+          "note": "Primary study of prism adaptation and aftereffects of reaching: https://pubmed.ncbi.nlm.nih.gov/9006989/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The prisms displaced vision rightward. Once they are removed the physical displacement ends, whereas the learned motor adjustment initially persists.",
+          "page": null,
+          "note": "Primary study of prism adaptation and aftereffects of reaching: https://pubmed.ncbi.nlm.nih.gov/9006989/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Random variability would scatter errors around zero. The opposing, systematic transition errors indicate a directional adaptation.",
+          "page": null,
+          "note": "Primary study of prism adaptation and aftereffects of reaching: https://pubmed.ncbi.nlm.nih.gov/9006989/."
+        }
+      ]
+    },
+    {
+      "id": "q1894",
+      "questionHash": "71107e4bff530a8bf9fbb606f1c844ec071d213e01ab8679812bc7c41103dbe4",
+      "parts": {
+        "point": "Gastrocnemius spans both knee and ankle. Flexing the knee shortens it proximally and can restore ankle dorsiflexion when isolated gastrocnemius tightness is responsible.",
+        "right": "Normal motion with a bent knee indicates the ankle joint and single-joint plantar flexors can permit dorsiflexion. The restriction returns when knee extension tensions the two-joint gastrocnemius.",
+        "wrong": {
+          "A": "A fixed capsular restriction at the ankle would tend to persist in both knee positions.",
+          "B": "This deep posterior muscle crosses the ankle and great toe but does not cross the knee. Knee flexion should not selectively release its tension.",
+          "D": "Soleus crosses the ankle but originates below the knee. Isolated soleus restriction would still limit dorsiflexion when the knee is flexed.",
+          "E": "This muscle dorsiflexes the ankle and does not cross the knee. Its shortening would not explain a plantar-flexor restriction released by knee flexion."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Gastrocnemius spans both knee and ankle. Flexing the knee shortens it proximally and can restore ankle dorsiflexion when isolated gastrocnemius tightness is responsible.",
+          "page": null,
+          "note": "Clinical study of isolated gastrocnemius tightness and measurement at different knee positions: https://pubmed.ncbi.nlm.nih.gov/12063330/."
+        },
+        {
+          "part": "right",
+          "statement": "Normal motion with a bent knee indicates the ankle joint and single-joint plantar flexors can permit dorsiflexion. The restriction returns when knee extension tensions the two-joint gastrocnemius.",
+          "page": null,
+          "note": "Clinical study of isolated gastrocnemius tightness and measurement at different knee positions: https://pubmed.ncbi.nlm.nih.gov/12063330/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A fixed capsular restriction at the ankle would tend to persist in both knee positions.",
+          "page": null,
+          "note": "Clinical study of isolated gastrocnemius tightness and measurement at different knee positions: https://pubmed.ncbi.nlm.nih.gov/12063330/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This deep posterior muscle crosses the ankle and great toe but does not cross the knee. Knee flexion should not selectively release its tension.",
+          "page": null,
+          "note": "Clinical study of isolated gastrocnemius tightness and measurement at different knee positions: https://pubmed.ncbi.nlm.nih.gov/12063330/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Soleus crosses the ankle but originates below the knee. Isolated soleus restriction would still limit dorsiflexion when the knee is flexed.",
+          "page": null,
+          "note": "Clinical study of isolated gastrocnemius tightness and measurement at different knee positions: https://pubmed.ncbi.nlm.nih.gov/12063330/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This muscle dorsiflexes the ankle and does not cross the knee. Its shortening would not explain a plantar-flexor restriction released by knee flexion.",
+          "page": null,
+          "note": "Clinical study of isolated gastrocnemius tightness and measurement at different knee positions: https://pubmed.ncbi.nlm.nih.gov/12063330/."
+        }
+      ]
+    },
+    {
+      "id": "q1895",
+      "questionHash": "0a37b18f32477de047f0ee1da6775491cc3f3f6e246807cb039b064a44bd203f",
+      "parts": {
+        "point": "Ecthyma is a deeper cutaneous infection related to impetigo that can involve streptococci or Staphylococcus aureus. A firm adherent crust overlies a dermal ulcer, and healing can leave a scar.",
+        "right": "The culture alone cannot distinguish streptococcal impetigo from ecthyma. Removal of the crust exposes true ulceration, and the old depressed scar indicates injury deeper than superficial epidermis.",
+        "wrong": {
+          "A": "Bullous impetigo produces superficial fragile blisters through a staphylococcal toxin. It does not typically leave a punched-out dermal ulcer or scar.",
+          "C": "This classically causes rapidly necrotic lesions, often in a severely ill or immunocompromised patient with Pseudomonas infection. The gradual localized streptococcal ulcers fit ecthyma.",
+          "D": "The organism and crust are compatible, but ordinary nonbullous impetigo is superficial and generally heals without a scar. The ulcer under the crust indicates deeper extension.",
+          "E": "This noninfectious inflammatory ulcer is often very painful with a violaceous undermined border and progressive breakdown. The pustule-to-crusted streptococcal ulcers better fit ecthyma."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ecthyma is a deeper cutaneous infection related to impetigo that can involve streptococci or Staphylococcus aureus. A firm adherent crust overlies a dermal ulcer, and healing can leave a scar.",
+          "page": null,
+          "note": "IDSA guideline, impetigo and ecthyma section: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/."
+        },
+        {
+          "part": "right",
+          "statement": "The culture alone cannot distinguish streptococcal impetigo from ecthyma. Removal of the crust exposes true ulceration, and the old depressed scar indicates injury deeper than superficial epidermis.",
+          "page": null,
+          "note": "IDSA guideline, impetigo and ecthyma section: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bullous impetigo produces superficial fragile blisters through a staphylococcal toxin. It does not typically leave a punched-out dermal ulcer or scar.",
+          "page": null,
+          "note": "IDSA guideline, impetigo and ecthyma section: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This classically causes rapidly necrotic lesions, often in a severely ill or immunocompromised patient with Pseudomonas infection. The gradual localized streptococcal ulcers fit ecthyma.",
+          "page": 141,
+          "note": "IDSA guideline, impetigo and ecthyma section: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The organism and crust are compatible, but ordinary nonbullous impetigo is superficial and generally heals without a scar. The ulcer under the crust indicates deeper extension.",
+          "page": null,
+          "note": "IDSA guideline, impetigo and ecthyma section: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This noninfectious inflammatory ulcer is often very painful with a violaceous undermined border and progressive breakdown. The pustule-to-crusted streptococcal ulcers better fit ecthyma.",
+          "page": null,
+          "note": "IDSA guideline, impetigo and ecthyma section: https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/."
+        }
+      ]
+    },
+    {
+      "id": "q1896",
+      "questionHash": "9663ce89858597c5168c2c97cd8d19100eec728f8b351133da46dbb7bfcaa7f8",
+      "parts": {
+        "point": "An indicator amino acid oxidation experiment estimates the requirement at the breakpoint where increasing the test amino acid no longer lowers oxidation of the indicator. The group breakpoint is an estimate under the study conditions.",
+        "right": "Indicator oxidation declines from 10 through about 30 mg/kg/day and is nearly flat thereafter. The intersection of the two fitted segments is near 30 mg/kg/day.",
+        "wrong": {
+          "A": "At this intake the indicator is still strongly oxidized and its oxidation falls as the test amino acid is added.",
+          "B": "The downward segment continues well beyond this intake. Additional test amino acid is still sparing the indicator from oxidation.",
+          "D": "This is already on the plateau. Using a value in the middle of a plateau would overstate the transition intake.",
+          "E": "This is the largest dose studied. The estimated requirement is where the response first levels off, not the highest amount provided."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An indicator amino acid oxidation experiment estimates the requirement at the breakpoint where increasing the test amino acid no longer lowers oxidation of the indicator. The group breakpoint is an estimate under the study conditions.",
+          "page": null,
+          "note": "Primary human requirement study using a dietary indicator amino acid oxidation model: https://pubmed.ncbi.nlm.nih.gov/16400054/. The plotted responses are original."
+        },
+        {
+          "part": "right",
+          "statement": "Indicator oxidation declines from 10 through about 30 mg/kg/day and is nearly flat thereafter. The intersection of the two fitted segments is near 30 mg/kg/day.",
+          "page": null,
+          "note": "Primary human requirement study using a dietary indicator amino acid oxidation model: https://pubmed.ncbi.nlm.nih.gov/16400054/. The plotted responses are original."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "At this intake the indicator is still strongly oxidized and its oxidation falls as the test amino acid is added.",
+          "page": null,
+          "note": "Primary human requirement study using a dietary indicator amino acid oxidation model: https://pubmed.ncbi.nlm.nih.gov/16400054/. The plotted responses are original."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The downward segment continues well beyond this intake. Additional test amino acid is still sparing the indicator from oxidation.",
+          "page": null,
+          "note": "Primary human requirement study using a dietary indicator amino acid oxidation model: https://pubmed.ncbi.nlm.nih.gov/16400054/. The plotted responses are original."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This is already on the plateau. Using a value in the middle of a plateau would overstate the transition intake.",
+          "page": null,
+          "note": "Primary human requirement study using a dietary indicator amino acid oxidation model: https://pubmed.ncbi.nlm.nih.gov/16400054/. The plotted responses are original."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This is the largest dose studied. The estimated requirement is where the response first levels off, not the highest amount provided.",
+          "page": null,
+          "note": "Primary human requirement study using a dietary indicator amino acid oxidation model: https://pubmed.ncbi.nlm.nih.gov/16400054/. The plotted responses are original."
+        }
+      ]
+    },
+    {
+      "id": "q1897",
+      "questionHash": "3fb2dc13022025a90451f970721719905d265231f3ed71469368e50775ddc334",
+      "parts": {
+        "point": "A Morel-Lavallée lesion is a closed degloving injury in which a tangential force separates subcutaneous tissue from deep fascia. Disrupted lymphatics and small vessels can produce a delayed, fluctuant collection.",
+        "right": "Progressive fluid accumulation after the bruise fades, increased skin mobility and the exact ultrasound plane distinguish this from deep muscle hematoma, bursal disease or a vascular cavity.",
+        "wrong": {
+          "B": "A gluteus medius tendon injury often produces pain or weakness on hip abduction. It would not explain a fluid collection along the interface between subcutaneous fat and deep fascia.",
+          "C": "A patent pseudoaneurysm generally demonstrates blood flow communicating with an artery. The collection is avascular, compressible and follows the subcutaneous-fascial interface.",
+          "D": "A joint-origin collection would imply a communication with the hip and a deeper anatomic route. The passive joint exam and imaging localize this process superficially.",
+          "E": "An intramuscular hematoma would lie within the muscle rather than separating fat from deep fascia. It would not usually make the overlying skin abnormally mobile.",
+          "F": "Trochanteric bursae lie in a more specific deep peri-trochanteric location. The extensive superficial plane, skin mobility and shearing history support closed degloving."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A Morel-Lavallée lesion is a closed degloving injury in which a tangential force separates subcutaneous tissue from deep fascia. Disrupted lymphatics and small vessels can produce a delayed, fluctuant collection.",
+          "page": null,
+          "note": "Clinical ultrasound case of a Morel-Lavallée lesion: https://pmc.ncbi.nlm.nih.gov/articles/PMC8841945/."
+        },
+        {
+          "part": "right",
+          "statement": "Progressive fluid accumulation after the bruise fades, increased skin mobility and the exact ultrasound plane distinguish this from deep muscle hematoma, bursal disease or a vascular cavity.",
+          "page": null,
+          "note": "Clinical ultrasound case of a Morel-Lavallée lesion: https://pmc.ncbi.nlm.nih.gov/articles/PMC8841945/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A gluteus medius tendon injury often produces pain or weakness on hip abduction. It would not explain a fluid collection along the interface between subcutaneous fat and deep fascia.",
+          "page": null,
+          "note": "Clinical ultrasound case of a Morel-Lavallée lesion: https://pmc.ncbi.nlm.nih.gov/articles/PMC8841945/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A patent pseudoaneurysm generally demonstrates blood flow communicating with an artery. The collection is avascular, compressible and follows the subcutaneous-fascial interface.",
+          "page": null,
+          "note": "Clinical ultrasound case of a Morel-Lavallée lesion: https://pmc.ncbi.nlm.nih.gov/articles/PMC8841945/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A joint-origin collection would imply a communication with the hip and a deeper anatomic route. The passive joint exam and imaging localize this process superficially.",
+          "page": null,
+          "note": "Clinical ultrasound case of a Morel-Lavallée lesion: https://pmc.ncbi.nlm.nih.gov/articles/PMC8841945/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An intramuscular hematoma would lie within the muscle rather than separating fat from deep fascia. It would not usually make the overlying skin abnormally mobile.",
+          "page": null,
+          "note": "Clinical ultrasound case of a Morel-Lavallée lesion: https://pmc.ncbi.nlm.nih.gov/articles/PMC8841945/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Trochanteric bursae lie in a more specific deep peri-trochanteric location. The extensive superficial plane, skin mobility and shearing history support closed degloving.",
+          "page": null,
+          "note": "Clinical ultrasound case of a Morel-Lavallée lesion: https://pmc.ncbi.nlm.nih.gov/articles/PMC8841945/."
+        }
+      ]
+    },
+    {
+      "id": "q1898",
+      "questionHash": "3ce2e47d71177594537a08b88dc00d53eb5e2df8d929a3bc5f8a15ec6d6e963a",
+      "parts": {
+        "point": "A persistent left superior vena cava commonly drains into the coronary sinus. When a normal right superior vena cava is also present, the first chamber or vessel opacified can depend on which arm receives contrast.",
+        "right": "Left-arm bubbles reach the dilated coronary sinus before the right atrium, while right-arm bubbles reach the atrium directly. This identifies a separate left-sided upper-body venous channel draining to the coronary sinus.",
+        "wrong": {
+          "A": "Such a fistula may enlarge the sinus, but would not send venous contrast specifically from the left arm into it before right atrial filling.",
+          "B": "This redirects lower-body venous return. It does not explain a left-versus-right arm difference with first filling of the coronary sinus.",
+          "C": "This redirects oxygenated pulmonary venous blood. A peripheral left-arm venous bolus would not selectively enter the coronary sinus through it.",
+          "E": "An unroofed sinus creates communication with the left atrium. Alone it does not establish the observed direct left-arm-to-coronary-sinus route before right atrial opacification."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A persistent left superior vena cava commonly drains into the coronary sinus. When a normal right superior vena cava is also present, the first chamber or vessel opacified can depend on which arm receives contrast.",
+          "page": null,
+          "note": "Saline contrast diagnosis of persistent left superior vena cava using arm-dependent opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC3106217/."
+        },
+        {
+          "part": "right",
+          "statement": "Left-arm bubbles reach the dilated coronary sinus before the right atrium, while right-arm bubbles reach the atrium directly. This identifies a separate left-sided upper-body venous channel draining to the coronary sinus.",
+          "page": null,
+          "note": "Saline contrast diagnosis of persistent left superior vena cava using arm-dependent opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC3106217/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Such a fistula may enlarge the sinus, but would not send venous contrast specifically from the left arm into it before right atrial filling.",
+          "page": null,
+          "note": "Saline contrast diagnosis of persistent left superior vena cava using arm-dependent opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC3106217/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This redirects lower-body venous return. It does not explain a left-versus-right arm difference with first filling of the coronary sinus.",
+          "page": null,
+          "note": "Saline contrast diagnosis of persistent left superior vena cava using arm-dependent opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC3106217/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This redirects oxygenated pulmonary venous blood. A peripheral left-arm venous bolus would not selectively enter the coronary sinus through it.",
+          "page": null,
+          "note": "Saline contrast diagnosis of persistent left superior vena cava using arm-dependent opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC3106217/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An unroofed sinus creates communication with the left atrium. Alone it does not establish the observed direct left-arm-to-coronary-sinus route before right atrial opacification.",
+          "page": null,
+          "note": "Saline contrast diagnosis of persistent left superior vena cava using arm-dependent opacification: https://pmc.ncbi.nlm.nih.gov/articles/PMC3106217/."
+        }
+      ]
+    },
+    {
+      "id": "q1899",
+      "questionHash": "cdfaad559f166e9eb7eb19eed6a09e8747bac84dc33cc5ef7c1e04a210931fac",
+      "parts": {
+        "point": "Calcified noncompressible ankle arteries can yield falsely high cuff pressures, especially in diabetes and chronic kidney disease. Toe pressure and waveforms can reveal arterial insufficiency when an ankle-brachial index exceeds the useful compressible range.",
+        "right": "Claudication, stenosis, weak pulses and a low toe index establish impaired distal perfusion despite the apparently high ankle pressure. The excessive compression pressure explains the discrepancy.",
+        "wrong": {
+          "A": "A flow-limiting lesion generally reduces distal pressure during demand. It does not explain unusually high external pressure needed to extinguish the signal.",
+          "C": "A falsely low arm pressure could raise an ankle-to-arm ratio. The arm artery is unobstructed, and the ankle itself is difficult to compress.",
+          "D": "Digital vasoconstriction could lower a toe pressure, but it does not explain an ankle index above 1.4 with difficult ankle compression and a documented proximal lesion.",
+          "E": "Venous disease can cause edema and skin changes. It does not usually produce a falsely elevated arterial occlusion pressure in this pattern."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Calcified noncompressible ankle arteries can yield falsely high cuff pressures, especially in diabetes and chronic kidney disease. Toe pressure and waveforms can reveal arterial insufficiency when an ankle-brachial index exceeds the useful compressible range.",
+          "page": null,
+          "note": "2024 ACC/AHA multisociety PAD guideline, noncompressible ABI and toe pressure: https://doi.org/10.1161/CIR.0000000000001251."
+        },
+        {
+          "part": "right",
+          "statement": "Claudication, stenosis, weak pulses and a low toe index establish impaired distal perfusion despite the apparently high ankle pressure. The excessive compression pressure explains the discrepancy.",
+          "page": null,
+          "note": "2024 ACC/AHA multisociety PAD guideline, noncompressible ABI and toe pressure: https://doi.org/10.1161/CIR.0000000000001251."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A flow-limiting lesion generally reduces distal pressure during demand. It does not explain unusually high external pressure needed to extinguish the signal.",
+          "page": null,
+          "note": "2024 ACC/AHA multisociety PAD guideline, noncompressible ABI and toe pressure: https://doi.org/10.1161/CIR.0000000000001251."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A falsely low arm pressure could raise an ankle-to-arm ratio. The arm artery is unobstructed, and the ankle itself is difficult to compress.",
+          "page": null,
+          "note": "2024 ACC/AHA multisociety PAD guideline, noncompressible ABI and toe pressure: https://doi.org/10.1161/CIR.0000000000001251."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Digital vasoconstriction could lower a toe pressure, but it does not explain an ankle index above 1.4 with difficult ankle compression and a documented proximal lesion.",
+          "page": null,
+          "note": "2024 ACC/AHA multisociety PAD guideline, noncompressible ABI and toe pressure: https://doi.org/10.1161/CIR.0000000000001251."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Venous disease can cause edema and skin changes. It does not usually produce a falsely elevated arterial occlusion pressure in this pattern.",
+          "page": null,
+          "note": "2024 ACC/AHA multisociety PAD guideline, noncompressible ABI and toe pressure: https://doi.org/10.1161/CIR.0000000000001251."
+        }
+      ]
+    },
+    {
+      "id": "q1900",
+      "questionHash": "f16744a1421b0ac33981c9875b8c884ed907a22a522972303a350191c7468399",
+      "parts": {
+        "point": "Lead I measures left-arm minus right-arm potential. Swapping the arm electrodes therefore inverts lead I and exchanges the waveforms labeled II and III. Precordial signals are preserved because the average limb reference is unchanged.",
+        "right": "In record 2, I is the sign-reversed version of its prior signal, while II takes the former III waveform and III takes the former II waveform. This combination identifies exchanged arm electrodes.",
+        "wrong": {
+          "A": "This reverses lead III, while leads I and II exchange identities. Recording 2 instead shows reversal of lead I and interchange of II and III.",
+          "C": "This reverses lead II and inverts and swaps the other limb signals in a different pattern. It does not produce isolated sign reversal of I with II and III exchanged.",
+          "D": "A chest-lead swap would change the precordial recordings at those locations. It would not account for the three limb-lead changes.",
+          "E": "A fixed anatomic mirror image would not develop between recordings and would usually also affect chest-lead R-wave progression."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Lead I measures left-arm minus right-arm potential. Swapping the arm electrodes therefore inverts lead I and exchanges the waveforms labeled II and III. Precordial signals are preserved because the average limb reference is unchanged.",
+          "page": null,
+          "note": "Electrode cable misconnection and characteristic ECG changes: https://pubmed.ncbi.nlm.nih.gov/17932025/. Original drawings illustrate the limb-lead potential relations."
+        },
+        {
+          "part": "right",
+          "statement": "In record 2, I is the sign-reversed version of its prior signal, while II takes the former III waveform and III takes the former II waveform. This combination identifies exchanged arm electrodes.",
+          "page": null,
+          "note": "Electrode cable misconnection and characteristic ECG changes: https://pubmed.ncbi.nlm.nih.gov/17932025/. Original drawings illustrate the limb-lead potential relations."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This reverses lead III, while leads I and II exchange identities. Recording 2 instead shows reversal of lead I and interchange of II and III.",
+          "page": null,
+          "note": "Electrode cable misconnection and characteristic ECG changes: https://pubmed.ncbi.nlm.nih.gov/17932025/. Original drawings illustrate the limb-lead potential relations."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This reverses lead II and inverts and swaps the other limb signals in a different pattern. It does not produce isolated sign reversal of I with II and III exchanged.",
+          "page": null,
+          "note": "Electrode cable misconnection and characteristic ECG changes: https://pubmed.ncbi.nlm.nih.gov/17932025/. Original drawings illustrate the limb-lead potential relations."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A chest-lead swap would change the precordial recordings at those locations. It would not account for the three limb-lead changes.",
+          "page": null,
+          "note": "Electrode cable misconnection and characteristic ECG changes: https://pubmed.ncbi.nlm.nih.gov/17932025/. Original drawings illustrate the limb-lead potential relations."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A fixed anatomic mirror image would not develop between recordings and would usually also affect chest-lead R-wave progression.",
+          "page": null,
+          "note": "Electrode cable misconnection and characteristic ECG changes: https://pubmed.ncbi.nlm.nih.gov/17932025/. Original drawings illustrate the limb-lead potential relations."
+        }
+      ]
+    },
+    {
+      "id": "q1901",
+      "questionHash": "d5d95a10385ced0a22e6fb198575acf4e7325130e3ef47442d57e2ea2b185d5d",
+      "parts": {
+        "point": "When protein-poor fluid enters the interstitium and lymph removes protein, the tissue protein concentration can fall. In the conventional Starling force balance, that lower tissue oncotic pressure opposes further filtration. Across an intact endothelial glycocalyx, the local protein gradient at the barrier also influences the size of this effect.",
+        "right": "The interstitial albumin pool is no larger despite an increase in water. Albumin is therefore more dilute, and this change limits further filtration under otherwise matched conditions.",
+        "wrong": {
+          "B": "Diluting interstitial protein reduces the force attracting water to the tissue side, which opposes additional outward filtration.",
+          "C": "Interstitial protein is diluted by added water. If interstitial oncotic pressure did rise, it would favor outward movement rather than oppose it.",
+          "D": "A rise would favor outward filtration, but the protein mass has not risen while interstitial water has increased. Concentration therefore falls.",
+          "E": "An unchanged total protein mass does not imply unchanged concentration when interstitial volume increases. Dilution alters the oncotic force."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When protein-poor fluid enters the interstitium and lymph removes protein, the tissue protein concentration can fall. In the conventional Starling force balance, that lower tissue oncotic pressure opposes further filtration. Across an intact endothelial glycocalyx, the local protein gradient at the barrier also influences the size of this effect.",
+          "page": 299,
+          "note": "Experimental study of interstitial protein washdown as a defense against edema: https://pubmed.ncbi.nlm.nih.gov/11009474/. Direct experiments measured the effect of the glycocalyx and the subglycocalyx protein gradient in continuous microvessels: https://pmc.ncbi.nlm.nih.gov/articles/PMC1665140/."
+        },
+        {
+          "part": "right",
+          "statement": "The interstitial albumin pool is no larger despite an increase in water. Albumin is therefore more dilute, and this change limits further filtration under otherwise matched conditions.",
+          "page": 299,
+          "note": "Experimental study of interstitial protein washdown as a defense against edema: https://pubmed.ncbi.nlm.nih.gov/11009474/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Diluting interstitial protein reduces the force attracting water to the tissue side, which opposes additional outward filtration.",
+          "page": 299,
+          "note": "Experimental study of interstitial protein washdown as a defense against edema: https://pubmed.ncbi.nlm.nih.gov/11009474/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Interstitial protein is diluted by added water. If interstitial oncotic pressure did rise, it would favor outward movement rather than oppose it.",
+          "page": 299,
+          "note": "Experimental study of interstitial protein washdown as a defense against edema: https://pubmed.ncbi.nlm.nih.gov/11009474/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A rise would favor outward filtration, but the protein mass has not risen while interstitial water has increased. Concentration therefore falls.",
+          "page": 299,
+          "note": "Experimental study of interstitial protein washdown as a defense against edema: https://pubmed.ncbi.nlm.nih.gov/11009474/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An unchanged total protein mass does not imply unchanged concentration when interstitial volume increases. Dilution alters the oncotic force.",
+          "page": 299,
+          "note": "Experimental study of interstitial protein washdown as a defense against edema: https://pubmed.ncbi.nlm.nih.gov/11009474/."
+        }
+      ]
+    },
+    {
+      "id": "q1902",
+      "questionHash": "b58c5440a0e97ede2c099c46a5b75dd18ce36b76afbba6a83fc08c8ce1993e37",
+      "parts": {
+        "point": "Urinary solute excretion is an amount per time, whereas crystal formation depends in part on ion activities in the urine. Increasing water intake can reduce the activity product even when excretion of each stone constituent remains unchanged.",
+        "right": "Each activity is multiplied by the ratio 1.50/2.50 = 0.60. With two such factors, the product is 0.60 × 0.60 = 0.36, or 36% of the original value.",
+        "wrong": {
+          "A": "This would multiply three factors of 0.60. The stipulated ionic activity product has two changing factors.",
+          "C": "Each individual activity falls to 60% of its previous value, but both factors change. Their product falls further.",
+          "D": "Equal daily solute excretion does not mean equal urine concentrations. The same solute amounts are distributed in a larger urine volume.",
+          "E": "Increasing urine volume dilutes the ions. The product cannot rise under the fixed free fractions and activity coefficients assumed here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Urinary solute excretion is an amount per time, whereas crystal formation depends in part on ion activities in the urine. Increasing water intake can reduce the activity product even when excretion of each stone constituent remains unchanged.",
+          "page": null,
+          "note": "Human randomized water-intake study assessed calcium oxalate supersaturation: https://pubmed.ncbi.nlm.nih.gov/8583588/. This idealized calculation explicitly holds free fractions and activity coefficients constant."
+        },
+        {
+          "part": "right",
+          "statement": "Each activity is multiplied by the ratio 1.50/2.50 = 0.60. With two such factors, the product is 0.60 × 0.60 = 0.36, or 36% of the original value.",
+          "page": null,
+          "note": "Human randomized water-intake study assessed calcium oxalate supersaturation: https://pubmed.ncbi.nlm.nih.gov/8583588/. This idealized calculation explicitly holds free fractions and activity coefficients constant."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "This would multiply three factors of 0.60. The stipulated ionic activity product has two changing factors.",
+          "page": null,
+          "note": "Human randomized water-intake study assessed calcium oxalate supersaturation: https://pubmed.ncbi.nlm.nih.gov/8583588/. This idealized calculation explicitly holds free fractions and activity coefficients constant."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Each individual activity falls to 60% of its previous value, but both factors change. Their product falls further.",
+          "page": null,
+          "note": "Human randomized water-intake study assessed calcium oxalate supersaturation: https://pubmed.ncbi.nlm.nih.gov/8583588/. This idealized calculation explicitly holds free fractions and activity coefficients constant."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Equal daily solute excretion does not mean equal urine concentrations. The same solute amounts are distributed in a larger urine volume.",
+          "page": null,
+          "note": "Human randomized water-intake study assessed calcium oxalate supersaturation: https://pubmed.ncbi.nlm.nih.gov/8583588/. This idealized calculation explicitly holds free fractions and activity coefficients constant."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Increasing urine volume dilutes the ions. The product cannot rise under the fixed free fractions and activity coefficients assumed here.",
+          "page": null,
+          "note": "Human randomized water-intake study assessed calcium oxalate supersaturation: https://pubmed.ncbi.nlm.nih.gov/8583588/. This idealized calculation explicitly holds free fractions and activity coefficients constant."
+        }
+      ]
+    },
+    {
+      "id": "q1903",
+      "questionHash": "cb1c36b50defbf3d3d38fd8f2148c3a76d4b74af73d4b0e43a025481482e270e",
+      "parts": {
+        "point": "A large decrease in vital capacity from seated to supine can suggest diaphragmatic weakness. In the supine posture, abdominal contents shift cephalad and impose a greater inspiratory load that a weak diaphragm may be unable to overcome.",
+        "right": "A falls from 3.2 L to 1.8 L, a decrease of about 44%, whereas B falls from 3.2 L to 3.0 L, about 6%. The much larger change, preserved ratio and normal expiratory strength favor impaired diaphragmatic function in A.",
+        "wrong": {
+          "B": "The preserved FEV₁/FVC, normal expiratory strength and marked posture-dependent capacity loss favor an inspiratory pump problem over bronchoconstriction.",
+          "C": "The mechanism is relevant, but B shows only a small change. The large loss of capacity from seated to supine occurs in A.",
+          "D": "Patient B has little positional change. Obstructive bronchoconstriction also does not match the preserved expiratory ratio."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A large decrease in vital capacity from seated to supine can suggest diaphragmatic weakness. In the supine posture, abdominal contents shift cephalad and impose a greater inspiratory load that a weak diaphragm may be unable to overcome.",
+          "page": null,
+          "note": "European Respiratory Society review, seated versus supine vital capacity in respiratory muscle dysfunction: https://pmc.ncbi.nlm.nih.gov/articles/PMC11615664/. The paired data are original."
+        },
+        {
+          "part": "right",
+          "statement": "A falls from 3.2 L to 1.8 L, a decrease of about 44%, whereas B falls from 3.2 L to 3.0 L, about 6%. The much larger change, preserved ratio and normal expiratory strength favor impaired diaphragmatic function in A.",
+          "page": null,
+          "note": "European Respiratory Society review, seated versus supine vital capacity in respiratory muscle dysfunction: https://pmc.ncbi.nlm.nih.gov/articles/PMC11615664/. The paired data are original."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The preserved FEV₁/FVC, normal expiratory strength and marked posture-dependent capacity loss favor an inspiratory pump problem over bronchoconstriction.",
+          "page": null,
+          "note": "European Respiratory Society review, seated versus supine vital capacity in respiratory muscle dysfunction: https://pmc.ncbi.nlm.nih.gov/articles/PMC11615664/. The paired data are original."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The mechanism is relevant, but B shows only a small change. The large loss of capacity from seated to supine occurs in A.",
+          "page": null,
+          "note": "European Respiratory Society review, seated versus supine vital capacity in respiratory muscle dysfunction: https://pmc.ncbi.nlm.nih.gov/articles/PMC11615664/. The paired data are original."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Patient B has little positional change. Obstructive bronchoconstriction also does not match the preserved expiratory ratio.",
+          "page": null,
+          "note": "European Respiratory Society review, seated versus supine vital capacity in respiratory muscle dysfunction: https://pmc.ncbi.nlm.nih.gov/articles/PMC11615664/. The paired data are original."
+        }
+      ]
+    },
+    {
+      "id": "q1904",
+      "questionHash": "43668ead97d998faf5bf656ac148b265f334e9b86ffc87f7f71545a2ff93865c",
+      "parts": {
+        "point": "At fixed exchangeable solute, water deficit to a chosen serum sodium target is current total body water multiplied by current sodium divided by target sodium minus one. The estimate excludes ongoing losses.",
+        "right": "The target total water is 28 × 160/140 = 32 L. Subtracting the current 28 L gives a 4 L deficit. This is a balance estimate, not a prescription for a correction rate.",
+        "wrong": {
+          "A": "Adding 2 L would increase total body water to 30 L, giving about 149 mEq/L, above the specified target.",
+          "B": "Multiplying current water by the 20 mEq/L change divided by the initial sodium uses the wrong denominator. It leaves the final concentration above 140 mEq/L.",
+          "D": "Adding 5 L to the current 28 would yield about 136 mEq/L under the fixed-solute assumption, below the target.",
+          "E": "Adding 8 L would yield approximately 124 mEq/L. The concentration ratio requires a smaller increment.",
+          "F": "This is the required final total body water, not the additional amount to be supplied."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "At fixed exchangeable solute, water deficit to a chosen serum sodium target is current total body water multiplied by current sodium divided by target sodium minus one. The estimate excludes ongoing losses.",
+          "page": null,
+          "note": "Clinical review and derivation of hypernatremic water deficit: https://pmc.ncbi.nlm.nih.gov/articles/PMC10175862/."
+        },
+        {
+          "part": "right",
+          "statement": "The target total water is 28 × 160/140 = 32 L. Subtracting the current 28 L gives a 4 L deficit. This is a balance estimate, not a prescription for a correction rate.",
+          "page": null,
+          "note": "Clinical review and derivation of hypernatremic water deficit: https://pmc.ncbi.nlm.nih.gov/articles/PMC10175862/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adding 2 L would increase total body water to 30 L, giving about 149 mEq/L, above the specified target.",
+          "page": null,
+          "note": "Clinical review and derivation of hypernatremic water deficit: https://pmc.ncbi.nlm.nih.gov/articles/PMC10175862/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Multiplying current water by the 20 mEq/L change divided by the initial sodium uses the wrong denominator. It leaves the final concentration above 140 mEq/L.",
+          "page": null,
+          "note": "Clinical review and derivation of hypernatremic water deficit: https://pmc.ncbi.nlm.nih.gov/articles/PMC10175862/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Adding 5 L to the current 28 would yield about 136 mEq/L under the fixed-solute assumption, below the target.",
+          "page": null,
+          "note": "Clinical review and derivation of hypernatremic water deficit: https://pmc.ncbi.nlm.nih.gov/articles/PMC10175862/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Adding 8 L would yield approximately 124 mEq/L. The concentration ratio requires a smaller increment.",
+          "page": null,
+          "note": "Clinical review and derivation of hypernatremic water deficit: https://pmc.ncbi.nlm.nih.gov/articles/PMC10175862/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "This is the required final total body water, not the additional amount to be supplied.",
+          "page": null,
+          "note": "Clinical review and derivation of hypernatremic water deficit: https://pmc.ncbi.nlm.nih.gov/articles/PMC10175862/."
+        }
+      ]
+    },
+    {
+      "id": "q1905",
+      "questionHash": "28425cca50b92ee0ec92d03dcae3452f53db92c7b79cfd635af2c74f3ef892db",
+      "parts": {
+        "point": "Emphysematous pyelonephritis is a severe necrotizing renal infection with gas in the parenchyma and sometimes surrounding tissues. Diabetes is a major predisposing condition. Gas confined to the collecting system defines a less extensive anatomical pattern.",
+        "right": "The infection is centered within the kidney itself. Gas in the cortex and medulla during septic illness cannot be explained by simple cystitis or by incidental gas limited to the urinary lumen.",
+        "wrong": {
+          "A": "Cystitis is confined to the lower tract and does not account for inflammatory gas within renal cortex and medulla.",
+          "B": "This diagnosis describes gas restricted to the collecting system. The parenchymal component distinguishes the more extensive infection.",
+          "D": "A fistula usually introduces gas into the bladder lumen. It would not by itself explain the extensive renal parenchymal gas and inflammation.",
+          "E": "An infarct can cause flank pain, but would not ordinarily produce extensive gas with pyuria, bacteriuria, and septic shock.",
+          "F": "Pus in an obstructed collecting system can cause sepsis, but would not by itself explain gas generated within the renal cortex and medulla."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Emphysematous pyelonephritis is a severe necrotizing renal infection with gas in the parenchyma and sometimes surrounding tissues. Diabetes is a major predisposing condition. Gas confined to the collecting system defines a less extensive anatomical pattern.",
+          "page": null,
+          "note": "Clinical radiologic classification, location of gas and diabetes in emphysematous pyelonephritis https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/485260."
+        },
+        {
+          "part": "right",
+          "statement": "The infection is centered within the kidney itself. Gas in the cortex and medulla during septic illness cannot be explained by simple cystitis or by incidental gas limited to the urinary lumen.",
+          "page": null,
+          "note": "Clinical radiologic classification, location of gas and diabetes in emphysematous pyelonephritis https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/485260."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cystitis is confined to the lower tract and does not account for inflammatory gas within renal cortex and medulla.",
+          "page": null,
+          "note": "Clinical radiologic classification, location of gas and diabetes in emphysematous pyelonephritis https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/485260."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This diagnosis describes gas restricted to the collecting system. The parenchymal component distinguishes the more extensive infection.",
+          "page": null,
+          "note": "Clinical radiologic classification, location of gas and diabetes in emphysematous pyelonephritis https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/485260."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A fistula usually introduces gas into the bladder lumen. It would not by itself explain the extensive renal parenchymal gas and inflammation.",
+          "page": null,
+          "note": "Clinical radiologic classification, location of gas and diabetes in emphysematous pyelonephritis https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/485260."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An infarct can cause flank pain, but would not ordinarily produce extensive gas with pyuria, bacteriuria, and septic shock.",
+          "page": null,
+          "note": "Clinical radiologic classification, location of gas and diabetes in emphysematous pyelonephritis https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/485260."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Pus in an obstructed collecting system can cause sepsis, but would not by itself explain gas generated within the renal cortex and medulla.",
+          "page": null,
+          "note": "Clinical radiologic classification, location of gas and diabetes in emphysematous pyelonephritis https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/485260."
+        }
+      ]
+    },
+    {
+      "id": "q1906",
+      "questionHash": "5f6daf202d3a4b8fd3f33ac789e722e24a455ea0be9dc8860642c201b45764d2",
+      "parts": {
+        "point": "Regions with different mechanical time constants can reach different alveolar pressures during inflation. Gas can move between connected regions while flow at the airway opening is zero, a phenomenon called pendelluft.",
+        "right": "One region loses 35 mL while the other gains 35 mL during occlusion. A residual pressure difference can therefore redistribute gas internally without altering the total amount in the lung.",
+        "wrong": {
+          "A": "The airway opening is occluded and total gas volume is unchanged.",
+          "C": "This reverses the direction required by the measured volume changes.",
+          "D": "A leak would reduce total volume rather than produce equal and opposite changes in the two regions.",
+          "E": "The preparation is passive and one region shrinks while the other expands."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Regions with different mechanical time constants can reach different alveolar pressures during inflation. Gas can move between connected regions while flow at the airway opening is zero, a phenomenon called pendelluft.",
+          "page": null,
+          "note": "Regional gas redistribution in mechanically ventilated lungs https://pmc.ncbi.nlm.nih.gov/articles/PMC7900494/. Original diagram and stated closed circuit."
+        },
+        {
+          "part": "right",
+          "statement": "One region loses 35 mL while the other gains 35 mL during occlusion. A residual pressure difference can therefore redistribute gas internally without altering the total amount in the lung.",
+          "page": null,
+          "note": "Regional gas redistribution in mechanically ventilated lungs https://pmc.ncbi.nlm.nih.gov/articles/PMC7900494/. Original diagram and stated closed circuit."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The airway opening is occluded and total gas volume is unchanged.",
+          "page": null,
+          "note": "Regional gas redistribution in mechanically ventilated lungs https://pmc.ncbi.nlm.nih.gov/articles/PMC7900494/. Original diagram and stated closed circuit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This reverses the direction required by the measured volume changes.",
+          "page": null,
+          "note": "Regional gas redistribution in mechanically ventilated lungs https://pmc.ncbi.nlm.nih.gov/articles/PMC7900494/. Original diagram and stated closed circuit."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A leak would reduce total volume rather than produce equal and opposite changes in the two regions.",
+          "page": null,
+          "note": "Regional gas redistribution in mechanically ventilated lungs https://pmc.ncbi.nlm.nih.gov/articles/PMC7900494/. Original diagram and stated closed circuit."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The preparation is passive and one region shrinks while the other expands.",
+          "page": null,
+          "note": "Regional gas redistribution in mechanically ventilated lungs https://pmc.ncbi.nlm.nih.gov/articles/PMC7900494/. Original diagram and stated closed circuit."
+        }
+      ]
+    },
+    {
+      "id": "q1907",
+      "questionHash": "00504c74f8488158a3f536a3abed64773844de1c7cc911f1ea458114e974e0d8",
+      "parts": {
+        "point": "The afferent limb after a Billroth II carries bile and pancreatic secretions toward the gastrojejunostomy. Partial obstruction can cause postprandial distention and episodic decompression of accumulated bile into the stomach.",
+        "right": "The stomach empties into the downstream efferent segment. Selective dilation of the duodenal route carrying biliary secretions, with relief after bilious emesis, localizes the intermittent blockage to the afferent limb.",
+        "wrong": {
+          "B": "An ulcer can cause pain or bleeding but would not selectively distend the upstream duodenojejunal limb.",
+          "C": "This may dilate bile ducts, not the duodenum and afferent jejunum. It would reduce delivery of bile to the intestinal lumen.",
+          "D": "This impedes emptying from the gastric remnant into the distal bowel. That path is demonstrably patent.",
+          "E": "Dumping produces osmotic or vasomotor symptoms after meals, not focal secretory-limb dilation relieved by a large volume of bilious emesis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The afferent limb after a Billroth II carries bile and pancreatic secretions toward the gastrojejunostomy. Partial obstruction can cause postprandial distention and episodic decompression of accumulated bile into the stomach.",
+          "page": null,
+          "note": "Afferent-loop obstruction anatomy and episodic pain relief after bilious vomiting https://www.ncbi.nlm.nih.gov/books/NBK546609/."
+        },
+        {
+          "part": "right",
+          "statement": "The stomach empties into the downstream efferent segment. Selective dilation of the duodenal route carrying biliary secretions, with relief after bilious emesis, localizes the intermittent blockage to the afferent limb.",
+          "page": null,
+          "note": "Afferent-loop obstruction anatomy and episodic pain relief after bilious vomiting https://www.ncbi.nlm.nih.gov/books/NBK546609/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An ulcer can cause pain or bleeding but would not selectively distend the upstream duodenojejunal limb.",
+          "page": null,
+          "note": "Afferent-loop obstruction anatomy and episodic pain relief after bilious vomiting https://www.ncbi.nlm.nih.gov/books/NBK546609/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This may dilate bile ducts, not the duodenum and afferent jejunum. It would reduce delivery of bile to the intestinal lumen.",
+          "page": null,
+          "note": "Afferent-loop obstruction anatomy and episodic pain relief after bilious vomiting https://www.ncbi.nlm.nih.gov/books/NBK546609/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This impedes emptying from the gastric remnant into the distal bowel. That path is demonstrably patent.",
+          "page": null,
+          "note": "Afferent-loop obstruction anatomy and episodic pain relief after bilious vomiting https://www.ncbi.nlm.nih.gov/books/NBK546609/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Dumping produces osmotic or vasomotor symptoms after meals, not focal secretory-limb dilation relieved by a large volume of bilious emesis.",
+          "page": null,
+          "note": "Afferent-loop obstruction anatomy and episodic pain relief after bilious vomiting https://www.ncbi.nlm.nih.gov/books/NBK546609/."
+        }
+      ]
+    },
+    {
+      "id": "q1908",
+      "questionHash": "ffba0bbb3e4154de248a00799ac3bc0d81049f89a10fb62fd5184fc6d72ce479",
+      "parts": {
+        "point": "Bacterial bile salt hydrolases can prematurely cleave the amide bond linking a bile acid to glycine or taurine. Small intestinal overgrowth can thereby reduce effective concentrations of conjugated bile salts needed to solubilize dietary fat digestion products.",
+        "right": "Glycocholate is present on delivery, and cholic acid with the same steroid hydroxyl groups appears farther along the small bowel. Hydrolysis of the glycine linkage produces this conversion without destroying or modifying the steroid nucleus.",
+        "wrong": {
+          "A": "Sulfation would create a sulfated derivative rather than convert glycocholate to cholic acid with an unchanged ring.",
+          "C": "Such oxidation would change a ring substituent. The measured product retains the hydroxyl groups of cholic acid.",
+          "D": "Bacterial 7-alpha dehydroxylation of cholic acid yields deoxycholic acid. That is not the observed product.",
+          "E": "Triglyceride processing does not hydrolyze the glycine linkage or account for the appearance of unconjugated cholic acid."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bacterial bile salt hydrolases can prematurely cleave the amide bond linking a bile acid to glycine or taurine. Small intestinal overgrowth can thereby reduce effective concentrations of conjugated bile salts needed to solubilize dietary fat digestion products.",
+          "page": 90,
+          "note": "Bile salt and micelle function; bacterial overgrowth and increased unconjugated bile acids https://pubmed.ncbi.nlm.nih.gov/2506055/. Direct work with human gut bacterial bile salt hydrolases documents hydrolytic removal of the conjugating amino acid: https://www.nature.com/articles/s41467-026-68556-4. Specific substrate and product distinctions are established from the given structures."
+        },
+        {
+          "part": "right",
+          "statement": "Glycocholate is present on delivery, and cholic acid with the same steroid hydroxyl groups appears farther along the small bowel. Hydrolysis of the glycine linkage produces this conversion without destroying or modifying the steroid nucleus.",
+          "page": 90,
+          "note": "Bile salt and micelle function; bacterial overgrowth and increased unconjugated bile acids https://pubmed.ncbi.nlm.nih.gov/2506055/. Direct work with human gut bacterial bile salt hydrolases documents hydrolytic removal of the conjugating amino acid: https://www.nature.com/articles/s41467-026-68556-4. Specific substrate and product distinctions are established from the given structures."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Sulfation would create a sulfated derivative rather than convert glycocholate to cholic acid with an unchanged ring.",
+          "page": 90,
+          "note": "Bile salt and micelle function; bacterial overgrowth and increased unconjugated bile acids https://pubmed.ncbi.nlm.nih.gov/2506055/. Direct work with human gut bacterial bile salt hydrolases documents hydrolytic removal of the conjugating amino acid: https://www.nature.com/articles/s41467-026-68556-4. Specific substrate and product distinctions are established from the given structures."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Such oxidation would change a ring substituent. The measured product retains the hydroxyl groups of cholic acid.",
+          "page": 90,
+          "note": "Bile salt and micelle function; bacterial overgrowth and increased unconjugated bile acids https://pubmed.ncbi.nlm.nih.gov/2506055/. Direct work with human gut bacterial bile salt hydrolases documents hydrolytic removal of the conjugating amino acid: https://www.nature.com/articles/s41467-026-68556-4. Specific substrate and product distinctions are established from the given structures."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Bacterial 7-alpha dehydroxylation of cholic acid yields deoxycholic acid. That is not the observed product.",
+          "page": 90,
+          "note": "Bile salt and micelle function; bacterial overgrowth and increased unconjugated bile acids https://pubmed.ncbi.nlm.nih.gov/2506055/. Direct work with human gut bacterial bile salt hydrolases documents hydrolytic removal of the conjugating amino acid: https://www.nature.com/articles/s41467-026-68556-4. Specific substrate and product distinctions are established from the given structures."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Triglyceride processing does not hydrolyze the glycine linkage or account for the appearance of unconjugated cholic acid.",
+          "page": 90,
+          "note": "Bile salt and micelle function; bacterial overgrowth and increased unconjugated bile acids https://pubmed.ncbi.nlm.nih.gov/2506055/. Direct work with human gut bacterial bile salt hydrolases documents hydrolytic removal of the conjugating amino acid: https://www.nature.com/articles/s41467-026-68556-4. Specific substrate and product distinctions are established from the given structures."
+        }
+      ]
+    },
+    {
+      "id": "q1909",
+      "questionHash": "efe2efabd65ce5af4c41609c79f45f9f03b7680301f086fd6ee791b28d8cd2b1",
+      "parts": {
+        "point": "The intrinsic peristaltic reflex couples contraction on the oral side of a bolus with relaxation on its aboral side. Inhibitory enteric motor neurons, including nitrergic neurons, help relax the circular muscle ahead.",
+        "right": "The X-side sensor records contraction, identifying X as the oral side. The Y-side sensor records relaxation ahead of the bolus, so movement toward Y is favored.",
+        "wrong": {
+          "A": "X is the contracting oral side, but contraction behind the bolus drives it away from X.",
+          "C": "This reverses both the anatomical assignment and the favored direction of propulsion.",
+          "D": "The bolus can move toward the relaxing Y side, but that places Y toward the colon rather than the stomach."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The intrinsic peristaltic reflex couples contraction on the oral side of a bolus with relaxation on its aboral side. Inhibitory enteric motor neurons, including nitrergic neurons, help relax the circular muscle ahead.",
+          "page": null,
+          "note": "Polarized peristaltic reflex with oral contraction and aboral relaxation https://www.ncbi.nlm.nih.gov/books/NBK556137/. Chart reflects the local response to distention."
+        },
+        {
+          "part": "right",
+          "statement": "The X-side sensor records contraction, identifying X as the oral side. The Y-side sensor records relaxation ahead of the bolus, so movement toward Y is favored.",
+          "page": null,
+          "note": "Polarized peristaltic reflex with oral contraction and aboral relaxation https://www.ncbi.nlm.nih.gov/books/NBK556137/. Chart reflects the local response to distention."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "X is the contracting oral side, but contraction behind the bolus drives it away from X.",
+          "page": null,
+          "note": "Polarized peristaltic reflex with oral contraction and aboral relaxation https://www.ncbi.nlm.nih.gov/books/NBK556137/. Chart reflects the local response to distention."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This reverses both the anatomical assignment and the favored direction of propulsion.",
+          "page": null,
+          "note": "Polarized peristaltic reflex with oral contraction and aboral relaxation https://www.ncbi.nlm.nih.gov/books/NBK556137/. Chart reflects the local response to distention."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The bolus can move toward the relaxing Y side, but that places Y toward the colon rather than the stomach.",
+          "page": null,
+          "note": "Polarized peristaltic reflex with oral contraction and aboral relaxation https://www.ncbi.nlm.nih.gov/books/NBK556137/. Chart reflects the local response to distention."
+        }
+      ]
+    },
+    {
+      "id": "q1910",
+      "questionHash": "0d24d7cf29ff2bbe2282efc16648938725d3bc46b0f751d8a2983f2a950fcf76",
+      "parts": {
+        "point": "Pollen-food allergy syndrome can arise when IgE directed against a pollen protein cross-reacts with a homologous food protein. Some relevant proteins are heat-labile, explaining why a raw fruit can cause symptoms when its cooked form is tolerated.",
+        "right": "The rapid, oral symptoms and birch sensitization support an IgE-mediated cross-reaction. Heating can alter the relevant apple protein epitopes without removing all fructose or preventing all food reactions.",
+        "wrong": {
+          "A": "A reaction to an epitope stable under cooking would be less consistent with tolerance of both baked fruit and extensively heated juice.",
+          "C": "Fructose malabsorption causes intestinal symptoms after carbohydrate reaches the bowel. It does not explain immediate localized oral itching with pollen sensitization.",
+          "D": "Irritation can occur with acidic foods, but related birch sensitization and consistent tolerance after heat treatment favor loss of a cross-reactive protein structure."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pollen-food allergy syndrome can arise when IgE directed against a pollen protein cross-reacts with a homologous food protein. Some relevant proteins are heat-labile, explaining why a raw fruit can cause symptoms when its cooked form is tolerated.",
+          "page": null,
+          "note": "American College of Allergy, Asthma and Immunology, pollen-food allergy syndrome and food preparation https://acaai.org/allergies/allergic-conditions/food/pollen-food-allergy-syndrome/."
+        },
+        {
+          "part": "right",
+          "statement": "The rapid, oral symptoms and birch sensitization support an IgE-mediated cross-reaction. Heating can alter the relevant apple protein epitopes without removing all fructose or preventing all food reactions.",
+          "page": null,
+          "note": "American College of Allergy, Asthma and Immunology, pollen-food allergy syndrome and food preparation https://acaai.org/allergies/allergic-conditions/food/pollen-food-allergy-syndrome/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A reaction to an epitope stable under cooking would be less consistent with tolerance of both baked fruit and extensively heated juice.",
+          "page": null,
+          "note": "American College of Allergy, Asthma and Immunology, pollen-food allergy syndrome and food preparation https://acaai.org/allergies/allergic-conditions/food/pollen-food-allergy-syndrome/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Fructose malabsorption causes intestinal symptoms after carbohydrate reaches the bowel. It does not explain immediate localized oral itching with pollen sensitization.",
+          "page": null,
+          "note": "American College of Allergy, Asthma and Immunology, pollen-food allergy syndrome and food preparation https://acaai.org/allergies/allergic-conditions/food/pollen-food-allergy-syndrome/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Irritation can occur with acidic foods, but related birch sensitization and consistent tolerance after heat treatment favor loss of a cross-reactive protein structure.",
+          "page": null,
+          "note": "American College of Allergy, Asthma and Immunology, pollen-food allergy syndrome and food preparation https://acaai.org/allergies/allergic-conditions/food/pollen-food-allergy-syndrome/."
+        }
+      ]
+    },
+    {
+      "id": "q1911",
+      "questionHash": "6d97e908a487f3a036ad62994ba35cf32d2050b412d82875a0e476cacd81b933",
+      "parts": {
+        "point": "The umbilical arteries deliver fetal blood to the placental circulation. Rising downstream placental vascular resistance can reduce and ultimately reverse umbilical artery end-diastolic flow in severe placental insufficiency.",
+        "right": "The changes occur in an artery carrying blood away from the fetus, with a patent venous return and no fetal valve lesion. Progressive loss of forward diastolic flow indicates increasing resistance in the receiving placental vascular bed.",
+        "wrong": {
+          "A": "Lower downstream resistance favors continued forward diastolic flow, the opposite of the observed progression.",
+          "C": "Oxygen extraction is not itself a sufficient explanation for serial conversion of arterial diastolic flow from forward to reversed.",
+          "D": "Ductal patency is expected in fetal life and does not account for the new progressive abnormality in umbilical diastolic flow.",
+          "E": "The arterial Doppler is abnormal, while the vein is patent. The case supports downstream placental resistance rather than the proposed venous obstruction."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The umbilical arteries deliver fetal blood to the placental circulation. Rising downstream placental vascular resistance can reduce and ultimately reverse umbilical artery end-diastolic flow in severe placental insufficiency.",
+          "page": 634,
+          "note": "Placental insufficiency, fetal growth and Doppler resistance indices. ISUOG guideline https://doi.org/10.1002/uog.22134."
+        },
+        {
+          "part": "right",
+          "statement": "The changes occur in an artery carrying blood away from the fetus, with a patent venous return and no fetal valve lesion. Progressive loss of forward diastolic flow indicates increasing resistance in the receiving placental vascular bed.",
+          "page": 634,
+          "note": "Placental insufficiency, fetal growth and Doppler resistance indices. ISUOG guideline https://doi.org/10.1002/uog.22134."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Lower downstream resistance favors continued forward diastolic flow, the opposite of the observed progression.",
+          "page": 634,
+          "note": "Placental insufficiency, fetal growth and Doppler resistance indices. ISUOG guideline https://doi.org/10.1002/uog.22134."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Oxygen extraction is not itself a sufficient explanation for serial conversion of arterial diastolic flow from forward to reversed.",
+          "page": 634,
+          "note": "Placental insufficiency, fetal growth and Doppler resistance indices. ISUOG guideline https://doi.org/10.1002/uog.22134."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ductal patency is expected in fetal life and does not account for the new progressive abnormality in umbilical diastolic flow.",
+          "page": 286
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The arterial Doppler is abnormal, while the vein is patent. The case supports downstream placental resistance rather than the proposed venous obstruction.",
+          "page": 634,
+          "note": "Placental insufficiency, fetal growth and Doppler resistance indices. ISUOG guideline https://doi.org/10.1002/uog.22134."
+        }
+      ]
+    },
+    {
+      "id": "q1912",
+      "questionHash": "2b9f5720f6a4b418226d1e4bb5b5bda186f9cdcf9f0da2271f10f2b9df16db0b",
+      "parts": {
+        "point": "Lactose is an important osmotic solute in mammary secretion. Reduced lactose synthesis can decrease the water drawn into the secretory product, yielding a smaller volume of concentrated, viscous milk.",
+        "right": "Preserved blood supply, duct patency and myoepithelial contraction separate impaired formation of the aqueous component from failed ejection. Loss of a major luminal osmole explains the thick secretion.",
+        "wrong": {
+          "B": "The cells shorten when stimulated and the problem involves the water fraction of milk, rather than merely failure to expel formed milk.",
+          "C": "Very little lactose is synthesized in this model; loss after producing a concentrated solution is not the supplied perturbation.",
+          "D": "Arterial water supply is preserved and fat and protein production continue.",
+          "E": "The ductal tree is patent. Obstruction would not explain why the collected secretion is selectively depleted of lactose and contains less water."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Lactose is an important osmotic solute in mammary secretion. Reduced lactose synthesis can decrease the water drawn into the secretory product, yielding a smaller volume of concentrated, viscous milk.",
+          "page": 653,
+          "note": "Breast and milk components; lactose-deficient milk and water content in experimental model https://pubmed.ncbi.nlm.nih.gov/8022817/."
+        },
+        {
+          "part": "right",
+          "statement": "Preserved blood supply, duct patency and myoepithelial contraction separate impaired formation of the aqueous component from failed ejection. Loss of a major luminal osmole explains the thick secretion.",
+          "page": 653,
+          "note": "Breast and milk components; lactose-deficient milk and water content in experimental model https://pubmed.ncbi.nlm.nih.gov/8022817/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The cells shorten when stimulated and the problem involves the water fraction of milk, rather than merely failure to expel formed milk.",
+          "page": 653,
+          "note": "Breast and milk components; lactose-deficient milk and water content in experimental model https://pubmed.ncbi.nlm.nih.gov/8022817/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Very little lactose is synthesized in this model; loss after producing a concentrated solution is not the supplied perturbation.",
+          "page": null,
+          "note": "Breast and milk components; lactose-deficient milk and water content in experimental model https://pubmed.ncbi.nlm.nih.gov/8022817/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Arterial water supply is preserved and fat and protein production continue.",
+          "page": null,
+          "note": "Breast and milk components; lactose-deficient milk and water content in experimental model https://pubmed.ncbi.nlm.nih.gov/8022817/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The ductal tree is patent. Obstruction would not explain why the collected secretion is selectively depleted of lactose and contains less water.",
+          "page": null,
+          "note": "Breast and milk components; lactose-deficient milk and water content in experimental model https://pubmed.ncbi.nlm.nih.gov/8022817/."
+        }
+      ]
+    },
+    {
+      "id": "q1913",
+      "questionHash": "78e5cff3e733fcd1920823dca55cc040188ad801176ec021791b714f693da5c9",
+      "parts": {
+        "point": "Human chorionic gonadotropin can activate the ovarian LH/chorionic gonadotropin receptor. Exogenous hCG can therefore trigger the final maturation response by acting downstream of hypothalamic and pituitary control.",
+        "right": "The follicles are already developed under FSH. Their response despite suppressed endogenous LH indicates a direct peripheral LH-like signal rather than reversal of pituitary GnRH blockade.",
+        "wrong": {
+          "B": "hCG acts at gonadal LH receptors; a restored pituitary LH surge is absent.",
+          "C": "Progesterone receptor antagonism does not account for LH-like signaling in the mature follicles.",
+          "D": "Aromatase inhibition does not directly trigger the LH receptor pathway responsible for final maturation.",
+          "E": "Prolactin is not the signal for the preovulatory maturation response."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Human chorionic gonadotropin can activate the ovarian LH/chorionic gonadotropin receptor. Exogenous hCG can therefore trigger the final maturation response by acting downstream of hypothalamic and pituitary control.",
+          "page": 650,
+          "note": "Ovarian response to LH. ESHRE ovarian stimulation guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC7203749/; FDA prescribing information, choriogonadotropin alfa has LH activity. The updated ESHRE guideline describes exogenous hCG as a trigger of final oocyte maturation: https://academic.oup.com/humrep/article/41/4/498/8495097."
+        },
+        {
+          "part": "right",
+          "statement": "The follicles are already developed under FSH. Their response despite suppressed endogenous LH indicates a direct peripheral LH-like signal rather than reversal of pituitary GnRH blockade.",
+          "page": 650,
+          "note": "Ovarian response to LH. ESHRE ovarian stimulation guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC7203749/; FDA prescribing information, choriogonadotropin alfa has LH activity. The updated ESHRE guideline describes exogenous hCG as a trigger of final oocyte maturation: https://academic.oup.com/humrep/article/41/4/498/8495097."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "hCG acts at gonadal LH receptors; a restored pituitary LH surge is absent.",
+          "page": 650,
+          "note": "Ovarian response to LH. ESHRE ovarian stimulation guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC7203749/; FDA prescribing information, choriogonadotropin alfa has LH activity. The updated ESHRE guideline describes exogenous hCG as a trigger of final oocyte maturation: https://academic.oup.com/humrep/article/41/4/498/8495097."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Progesterone receptor antagonism does not account for LH-like signaling in the mature follicles.",
+          "page": 650,
+          "note": "Ovarian response to LH. ESHRE ovarian stimulation guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC7203749/; FDA prescribing information, choriogonadotropin alfa has LH activity. The updated ESHRE guideline describes exogenous hCG as a trigger of final oocyte maturation: https://academic.oup.com/humrep/article/41/4/498/8495097."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Aromatase inhibition does not directly trigger the LH receptor pathway responsible for final maturation.",
+          "page": 650,
+          "note": "Ovarian response to LH. ESHRE ovarian stimulation guideline https://pmc.ncbi.nlm.nih.gov/articles/PMC7203749/; FDA prescribing information, choriogonadotropin alfa has LH activity. The updated ESHRE guideline describes exogenous hCG as a trigger of final oocyte maturation: https://academic.oup.com/humrep/article/41/4/498/8495097."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Prolactin is not the signal for the preovulatory maturation response.",
+          "page": 334
+        }
+      ]
+    },
+    {
+      "id": "q1914",
+      "questionHash": "63477c70460bf514908b601b94b9657e00f49245e79c1230549914972a494df7",
+      "parts": {
+        "point": "Prostate-specific antigen is a kallikrein-family serine protease. It cleaves semenogelins from seminal vesicle secretion and contributes to liquefaction of the initially coagulated ejaculate.",
+        "right": "The initial gel and normal fructose point to preserved seminal vesicle contribution. Proteolysis of an already formed coagulum by a prostate-derived serine protease identifies PSA.",
+        "wrong": {
+          "A": "Sertoli cells produce androgen-binding protein to maintain local testosterone availability. It is not a seminal coagulum protease.",
+          "B": "Fructose contributes an energy substrate to semen and has no serine protease activity.",
+          "C": "Inhibin B contributes to feedback on FSH and does not cleave the seminal gel.",
+          "E": "Prostatic acid phosphatase is a phosphatase and has also shown limited amidolytic activity on semenogelins in vitro. The active serine protease that normally drives liquefaction is PSA, which fits the selective serine-protease inhibition in this experiment.",
+          "F": "Semenogelin is a constituent of the initial gel and a substrate for the added protease, not the enzyme causing liquefaction."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Prostate-specific antigen is a kallikrein-family serine protease. It cleaves semenogelins from seminal vesicle secretion and contributes to liquefaction of the initially coagulated ejaculate.",
+          "page": null,
+          "note": "PSA as a prostate-derived protein. PSA inhibition and human semen liquefaction https://pmc.ncbi.nlm.nih.gov/articles/PMC9113478/."
+        },
+        {
+          "part": "right",
+          "statement": "The initial gel and normal fructose point to preserved seminal vesicle contribution. Proteolysis of an already formed coagulum by a prostate-derived serine protease identifies PSA.",
+          "page": null,
+          "note": "PSA as a prostate-derived protein. PSA inhibition and human semen liquefaction https://pmc.ncbi.nlm.nih.gov/articles/PMC9113478/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Sertoli cells produce androgen-binding protein to maintain local testosterone availability. It is not a seminal coagulum protease.",
+          "page": 646
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Fructose contributes an energy substrate to semen and has no serine protease activity.",
+          "page": null,
+          "note": "PSA as a prostate-derived protein. PSA inhibition and human semen liquefaction https://pmc.ncbi.nlm.nih.gov/articles/PMC9113478/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Inhibin B contributes to feedback on FSH and does not cleave the seminal gel.",
+          "page": 646
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Prostatic acid phosphatase is a phosphatase and has also shown limited amidolytic activity on semenogelins in vitro. The active serine protease that normally drives liquefaction is PSA, which fits the selective serine-protease inhibition in this experiment.",
+          "page": null,
+          "note": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9113478/; the assay demonstrates protease activity. Direct biochemical measurements distinguish the two enzymes and document acid phosphatase activity on selected substrates: https://pubmed.ncbi.nlm.nih.gov/11784334/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Semenogelin is a constituent of the initial gel and a substrate for the added protease, not the enzyme causing liquefaction.",
+          "page": null,
+          "note": "PSA as a prostate-derived protein. PSA inhibition and human semen liquefaction https://pmc.ncbi.nlm.nih.gov/articles/PMC9113478/."
+        }
+      ]
+    },
+    {
+      "id": "q1915",
+      "questionHash": "ac70e4b8ff9d3e38503448d94c2f55654a4af9527b29c6de0b15765018cf784f",
+      "parts": {
+        "point": "Severe longstanding primary hypothyroidism in childhood can cause breast development, uterine bleeding and multicystic ovaries while linear growth and skeletal maturation slow. This presentation is called Van Wyk–Grumbach syndrome.",
+        "right": "The striking clue is estrogen exposure in a child whose bone age is markedly delayed and whose height velocity has fallen. Bilateral ovarian stimulation can produce the cysts and bleeding in severe hypothyroidism.",
+        "wrong": {
+          "A": "Early activation of the hypothalamic–pituitary–gonadal axis generally accelerates height velocity and advances bone age. The measured growth pattern points in the opposite direction.",
+          "B": "Exogenous estrogen could produce bleeding, but sustained exposure typically advances skeletal maturation and does not explain delayed growth with bilateral ovarian stimulation.",
+          "C": "An estrogen-secreting ovarian tumor can cause early bleeding, but would more often produce a focal ovarian lesion and advanced bone age. Both ovaries here show cysts without a focal solid tumor.",
+          "D": "Recurrent autonomous ovarian cysts can cause peripheral puberty in this syndrome. Prolonged estrogen exposure tends to advance bone age, and there are no other characteristic findings to explain delayed maturation.",
+          "E": "Adrenal androgen production leads to pubic or axillary hair and body odor. It does not explain an estrogen-responsive uterus with bleeding and breast development."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Severe longstanding primary hypothyroidism in childhood can cause breast development, uterine bleeding and multicystic ovaries while linear growth and skeletal maturation slow. This presentation is called Van Wyk–Grumbach syndrome.",
+          "page": 345,
+          "note": "Primary hypothyroidism framework. The discordant juvenile presentation and differential are documented in the original 30-patient series: https://academic.oup.com/jes/article/7/6/bvad042/7162561."
+        },
+        {
+          "part": "right",
+          "statement": "The striking clue is estrogen exposure in a child whose bone age is markedly delayed and whose height velocity has fallen. Bilateral ovarian stimulation can produce the cysts and bleeding in severe hypothyroidism.",
+          "page": 345,
+          "note": "Primary hypothyroidism framework. The discordant juvenile presentation and differential are documented in the original 30-patient series: https://academic.oup.com/jes/article/7/6/bvad042/7162561."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Early activation of the hypothalamic–pituitary–gonadal axis generally accelerates height velocity and advances bone age. The measured growth pattern points in the opposite direction.",
+          "page": 654,
+          "note": "Pubertal progress in the differential of the original juvenile hypothyroidism cohort: https://academic.oup.com/jes/article/7/6/bvad042/7162561."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Exogenous estrogen could produce bleeding, but sustained exposure typically advances skeletal maturation and does not explain delayed growth with bilateral ovarian stimulation.",
+          "page": 654,
+          "note": "Clinical differential and estrogen-associated bone maturation reviewed in the juvenile cohort: https://academic.oup.com/jes/article/7/6/bvad042/7162561."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An estrogen-secreting ovarian tumor can cause early bleeding, but would more often produce a focal ovarian lesion and advanced bone age. Both ovaries here show cysts without a focal solid tumor.",
+          "page": 665,
+          "note": "Primary hypothyroidism framework. The discordant juvenile presentation and differential are documented in the original 30-patient series: https://academic.oup.com/jes/article/7/6/bvad042/7162561."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Recurrent autonomous ovarian cysts can cause peripheral puberty in this syndrome. Prolonged estrogen exposure tends to advance bone age, and there are no other characteristic findings to explain delayed maturation.",
+          "page": 654,
+          "note": "Primary hypothyroidism framework. The discordant juvenile presentation and differential are documented in the original 30-patient series: https://academic.oup.com/jes/article/7/6/bvad042/7162561."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Adrenal androgen production leads to pubic or axillary hair and body odor. It does not explain an estrogen-responsive uterus with bleeding and breast development.",
+          "page": 654,
+          "note": "Primary hypothyroidism framework. The discordant juvenile presentation and differential are documented in the original 30-patient series: https://academic.oup.com/jes/article/7/6/bvad042/7162561."
+        }
+      ]
+    },
+    {
+      "id": "q1916",
+      "questionHash": "018a1b74c18afed461cbf145d3ed131099860b7b9a45183d80ac9bd93622a00a",
+      "parts": {
+        "point": "In the doubly labeled water method, hydrogen label leaves the body predominantly in water. Oxygen label leaves in water and carbon dioxide. The difference between their corrected elimination fluxes reflects carbon dioxide production.",
+        "right": "The hydrogen-label flux rises from 120 to 150 units, indicating greater water turnover. The excess oxygen-label flux above hydrogen-label flux also rises, from 30 to 50 units. The extra loss through carbon dioxide has therefore increased as well.",
+        "wrong": {
+          "A": "Faster hydrogen-label loss argues against a fall in water turnover. The wider separation between the two isotope fluxes does support increased carbon dioxide production.",
+          "B": "Water turnover does rise, but the difference between oxygen- and hydrogen-label losses grows from 30 to 50 rather than shrinking.",
+          "D": "A change confined to water turnover would move both corrected fluxes by the same amount. The increase in oxygen-label loss is greater.",
+          "E": "The widening gap supports greater carbon dioxide production, but the hydrogen-label flux changes substantially as well."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In the doubly labeled water method, hydrogen label leaves the body predominantly in water. Oxygen label leaves in water and carbon dioxide. The difference between their corrected elimination fluxes reflects carbon dioxide production.",
+          "page": null,
+          "note": "Human studies validating the different elimination routes of water hydrogen and oxygen for measuring CO2 production: https://pubmed.ncbi.nlm.nih.gov/3085521/ and https://pubmed.ncbi.nlm.nih.gov/3538910/. Results are original illustrative exchange- and dilution-corrected fluxes, not clinical reference values."
+        },
+        {
+          "part": "right",
+          "statement": "The hydrogen-label flux rises from 120 to 150 units, indicating greater water turnover. The excess oxygen-label flux above hydrogen-label flux also rises, from 30 to 50 units. The extra loss through carbon dioxide has therefore increased as well.",
+          "page": null,
+          "note": "Human studies validating the different elimination routes of water hydrogen and oxygen for measuring CO2 production: https://pubmed.ncbi.nlm.nih.gov/3085521/ and https://pubmed.ncbi.nlm.nih.gov/3538910/. Results are original illustrative exchange- and dilution-corrected fluxes, not clinical reference values."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Faster hydrogen-label loss argues against a fall in water turnover. The wider separation between the two isotope fluxes does support increased carbon dioxide production.",
+          "page": null,
+          "note": "Human studies validating the different elimination routes of water hydrogen and oxygen for measuring CO2 production: https://pubmed.ncbi.nlm.nih.gov/3085521/ and https://pubmed.ncbi.nlm.nih.gov/3538910/. Results are original illustrative exchange- and dilution-corrected fluxes, not clinical reference values."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Water turnover does rise, but the difference between oxygen- and hydrogen-label losses grows from 30 to 50 rather than shrinking.",
+          "page": null,
+          "note": "Human studies validating the different elimination routes of water hydrogen and oxygen for measuring CO2 production: https://pubmed.ncbi.nlm.nih.gov/3085521/ and https://pubmed.ncbi.nlm.nih.gov/3538910/. Results are original illustrative exchange- and dilution-corrected fluxes, not clinical reference values."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A change confined to water turnover would move both corrected fluxes by the same amount. The increase in oxygen-label loss is greater.",
+          "page": null,
+          "note": "Human studies validating the different elimination routes of water hydrogen and oxygen for measuring CO2 production: https://pubmed.ncbi.nlm.nih.gov/3085521/ and https://pubmed.ncbi.nlm.nih.gov/3538910/. Results are original illustrative exchange- and dilution-corrected fluxes, not clinical reference values."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The widening gap supports greater carbon dioxide production, but the hydrogen-label flux changes substantially as well.",
+          "page": null,
+          "note": "Human studies validating the different elimination routes of water hydrogen and oxygen for measuring CO2 production: https://pubmed.ncbi.nlm.nih.gov/3085521/ and https://pubmed.ncbi.nlm.nih.gov/3538910/. Results are original illustrative exchange- and dilution-corrected fluxes, not clinical reference values."
+        }
+      ]
+    },
+    {
+      "id": "q1917",
+      "questionHash": "e34d70ae0d0353f3c67e0e38bbabdac53a80b0c24006e63657873ade1c3bf6a6",
+      "parts": {
+        "point": "Erythema nodosum can accompany early pulmonary coccidioidomycosis. The nodules represent a reactive inflammation of subcutaneous fat and usually contain no viable fungi.",
+        "right": "Bilateral tender pretibial nodules with arthralgias and spontaneous resolution fit erythema nodosum. A reactive panniculitis accounts for the skin findings during the immune response to the pulmonary infection.",
+        "wrong": {
+          "A": "Erysipelas typically causes an acutely inflamed, spreading, sharply demarcated plaque. Discrete symmetric subcutaneous nodules resolving with the respiratory illness have a different pattern.",
+          "B": "Tophi develop in chronic urate deposition and persist. They would not usually appear and disappear over the course of a primary pulmonary illness.",
+          "C": "Angioinvasion can produce ischemia and necrosis. The intact, nonulcerating nodules resolved without tissue loss.",
+          "D": "Disseminated cutaneous infection is an organism-containing tissue lesion. Early tender nodules that resolve with the pulmonary syndrome suggest a reactive manifestation instead.",
+          "F": "Superficial thrombophlebitis tends to follow a palpable superficial vein. Separate, bilateral pretibial nodules with this respiratory illness favor panniculitis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Erythema nodosum can accompany early pulmonary coccidioidomycosis. The nodules represent a reactive inflammation of subcutaneous fat and usually contain no viable fungi.",
+          "page": 149,
+          "note": "Clinical association with early coccidioidomycosis. IDSA distinguishes early reactive lesions from extrapulmonary foci containing viable fungi: https://www.idsociety.org/practice-guideline/coccidioidomycosis/."
+        },
+        {
+          "part": "right",
+          "statement": "Bilateral tender pretibial nodules with arthralgias and spontaneous resolution fit erythema nodosum. A reactive panniculitis accounts for the skin findings during the immune response to the pulmonary infection.",
+          "page": 149,
+          "note": "Clinical association with early coccidioidomycosis. IDSA distinguishes early reactive lesions from extrapulmonary foci containing viable fungi: https://www.idsociety.org/practice-guideline/coccidioidomycosis/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Erysipelas typically causes an acutely inflamed, spreading, sharply demarcated plaque. Discrete symmetric subcutaneous nodules resolving with the respiratory illness have a different pattern.",
+          "page": null,
+          "note": "Clinical distinctions between erysipelas and inflammatory nodules: CDC clinical guidance https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/cellulitis.html and the IDSA coccidioidomycosis guideline."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Tophi develop in chronic urate deposition and persist. They would not usually appear and disappear over the course of a primary pulmonary illness.",
+          "page": null,
+          "note": "American College of Rheumatology patient material https://rheumatology.org/patients/gout."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Angioinvasion can produce ischemia and necrosis. The intact, nonulcerating nodules resolved without tissue loss.",
+          "page": null,
+          "note": "Clinical association with early coccidioidomycosis. IDSA distinguishes early reactive lesions from extrapulmonary foci containing viable fungi: https://www.idsociety.org/practice-guideline/coccidioidomycosis/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Disseminated cutaneous infection is an organism-containing tissue lesion. Early tender nodules that resolve with the pulmonary syndrome suggest a reactive manifestation instead.",
+          "page": 149,
+          "note": "Clinical association with early coccidioidomycosis. IDSA distinguishes early reactive lesions from extrapulmonary foci containing viable fungi: https://www.idsociety.org/practice-guideline/coccidioidomycosis/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Superficial thrombophlebitis tends to follow a palpable superficial vein. Separate, bilateral pretibial nodules with this respiratory illness favor panniculitis.",
+          "page": null,
+          "note": "Morphologic distinction and physical findings of superficial venous thrombosis, Thrombosis Canada clinical guide https://thrombosiscanada.ca/clinical_guides/pdfs/90_33.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1918",
+      "questionHash": "bac037f4326fa2722f34140b3772824e8112d47f0b482ef31abeb152cc92c41f",
+      "parts": {
+        "point": "The dibucaine number measures the percentage inhibition of plasma butyrylcholinesterase. Reduced enzyme quantity can lower baseline activity while leaving the fractional inhibition typical. An atypical resistant enzyme is inhibited less.",
+        "right": "Sample B falls from 40 to 34 units, a loss of 6/40, or 15%. Doubling the amount of that same enzyme would double both measured activities in the linear assay. Its fractional response to dibucaine would be unchanged.",
+        "wrong": {
+          "A": "The inhibition is 15%, but adding more of the same enzyme does not change the proportion inhibited at a fixed excess inhibitor concentration.",
+          "C": "Eighty-five percent is the activity that remains, not the fraction inhibited. Doubling identical enzyme does not change its inhibitor sensitivity.",
+          "D": "The percentage would remain unchanged on repeating the assay with more enzyme, but the initial number is the inhibited fraction (15%), not the residual fraction."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The dibucaine number measures the percentage inhibition of plasma butyrylcholinesterase. Reduced enzyme quantity can lower baseline activity while leaving the fractional inhibition typical. An atypical resistant enzyme is inhibited less.",
+          "page": 566,
+          "note": "Succinylcholine and plasma pseudocholinesterase. Assay measures percentage inhibition: Corewell Health laboratory, https://www.beaumontlaboratory.com/lab-test-directory/detail?URL=dibucaine-number&itemID=1. Arithmetic uses the original figure."
+        },
+        {
+          "part": "right",
+          "statement": "Sample B falls from 40 to 34 units, a loss of 6/40, or 15%. Doubling the amount of that same enzyme would double both measured activities in the linear assay. Its fractional response to dibucaine would be unchanged.",
+          "page": 566,
+          "note": "Succinylcholine and plasma pseudocholinesterase. Assay measures percentage inhibition: Corewell Health laboratory, https://www.beaumontlaboratory.com/lab-test-directory/detail?URL=dibucaine-number&itemID=1. Arithmetic uses the original figure."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The inhibition is 15%, but adding more of the same enzyme does not change the proportion inhibited at a fixed excess inhibitor concentration.",
+          "page": 566,
+          "note": "Succinylcholine and plasma pseudocholinesterase. Assay measures percentage inhibition: Corewell Health laboratory, https://www.beaumontlaboratory.com/lab-test-directory/detail?URL=dibucaine-number&itemID=1. Arithmetic uses the original figure."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Eighty-five percent is the activity that remains, not the fraction inhibited. Doubling identical enzyme does not change its inhibitor sensitivity.",
+          "page": 566,
+          "note": "Succinylcholine and plasma pseudocholinesterase. Assay measures percentage inhibition: Corewell Health laboratory, https://www.beaumontlaboratory.com/lab-test-directory/detail?URL=dibucaine-number&itemID=1. Arithmetic uses the original figure."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The percentage would remain unchanged on repeating the assay with more enzyme, but the initial number is the inhibited fraction (15%), not the residual fraction.",
+          "page": 566,
+          "note": "Succinylcholine and plasma pseudocholinesterase. Assay measures percentage inhibition: Corewell Health laboratory, https://www.beaumontlaboratory.com/lab-test-directory/detail?URL=dibucaine-number&itemID=1. Arithmetic uses the original figure."
+        }
+      ]
+    },
+    {
+      "id": "q1919",
+      "questionHash": "ba797107e615ba9c586ddf09b9bd162b52eb2feaad5f65d442e6259210712ac4",
+      "parts": {
+        "point": "In liver mitochondria, HMG-CoA synthase adds acetyl-CoA to acetoacetyl-CoA. HMG-CoA lyase then cleaves the product to release acetoacetate. Ketone production becomes important during fasting.",
+        "right": "The first assay supplies the two substrates for mitochondrial HMG-CoA synthase. Supplying its product restores acetoacetate generation, showing that the downstream lyase works. A block at synthesis explains the low ketone output despite circulating fatty acids.",
+        "wrong": {
+          "A": "The first assay already provides acetoacetyl-CoA. A failure to form it from two acetyl-CoA molecules would therefore have been bypassed in that assay.",
+          "B": "This enzyme uses HMG-CoA in the sterol synthesis pathway. The assay tests production of acetoacetate in mitochondria.",
+          "C": "If the lyase were deficient, providing HMG-CoA directly would still yield little acetoacetate. The direct-substrate result is normal.",
+          "E": "This enzyme is used by extrahepatic tissues to consume ketone bodies. The measured defect is in hepatic ketone production."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In liver mitochondria, HMG-CoA synthase adds acetyl-CoA to acetoacetyl-CoA. HMG-CoA lyase then cleaves the product to release acetoacetate. Ketone production becomes important during fasting.",
+          "page": 88,
+          "note": "The ketone pathway and organ compartment appear on this page. Functional studies in affected patients: https://pubmed.ncbi.nlm.nih.gov/29597274/. The substrate-bypass results are hypothetical."
+        },
+        {
+          "part": "right",
+          "statement": "The first assay supplies the two substrates for mitochondrial HMG-CoA synthase. Supplying its product restores acetoacetate generation, showing that the downstream lyase works. A block at synthesis explains the low ketone output despite circulating fatty acids.",
+          "page": 88,
+          "note": "The ketone pathway and organ compartment appear on this page. Functional studies in affected patients: https://pubmed.ncbi.nlm.nih.gov/29597274/. The substrate-bypass results are hypothetical."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The first assay already provides acetoacetyl-CoA. A failure to form it from two acetyl-CoA molecules would therefore have been bypassed in that assay.",
+          "page": 88,
+          "note": "The ketone pathway and organ compartment appear on this page. Functional studies in affected patients: https://pubmed.ncbi.nlm.nih.gov/29597274/. The substrate-bypass results are hypothetical."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This enzyme uses HMG-CoA in the sterol synthesis pathway. The assay tests production of acetoacetate in mitochondria.",
+          "page": 88,
+          "note": "The ketone pathway and organ compartment appear on this page. Functional studies in affected patients: https://pubmed.ncbi.nlm.nih.gov/29597274/. The substrate-bypass results are hypothetical."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "If the lyase were deficient, providing HMG-CoA directly would still yield little acetoacetate. The direct-substrate result is normal.",
+          "page": 88,
+          "note": "The ketone pathway and organ compartment appear on this page. Functional studies in affected patients: https://pubmed.ncbi.nlm.nih.gov/29597274/. The substrate-bypass results are hypothetical."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This enzyme is used by extrahepatic tissues to consume ketone bodies. The measured defect is in hepatic ketone production.",
+          "page": 88,
+          "note": "The ketone pathway and organ compartment appear on this page. Functional studies in affected patients: https://pubmed.ncbi.nlm.nih.gov/29597274/. The substrate-bypass results are hypothetical."
+        }
+      ]
+    },
+    {
+      "id": "q1920",
+      "questionHash": "d865bdb79f75e11cd280b6fab2e8c1e6bf22cf5183bea089c32f559505c3b092",
+      "parts": {
+        "point": "A randomization test under a sharp null holds each participant’s response fixed. It varies the treatment allocation according to the trial’s actual randomization procedure.",
+        "right": "When the null specifies no individual effect, the observed healing time would be the same under either assignment for that participant. Reassign exactly 12 labels to the new dressing and calculate the difference in means for each possible allocation, or a random sample of those allocations.",
+        "wrong": {
+          "A": "Resampling within the observed arms estimates sampling variation around their observed distributions. It does not recreate the random assignment required under this null.",
+          "B": "That simulates from an assumed parametric outcome model and even retains the observed group-specific means. The design supplies a reference distribution without that model.",
+          "D": "Centering each group makes the single new difference zero. One fixed difference does not supply a reference distribution.",
+          "E": "Reordering values within each group leaves that group's mean and the difference of means unchanged."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A randomization test under a sharp null holds each participant’s response fixed. It varies the treatment allocation according to the trial’s actual randomization procedure.",
+          "page": null,
+          "note": "Basics of random assignment. Exact assignment distribution and sharp null: https://pmc.ncbi.nlm.nih.gov/articles/PMC6027661/. The complete-randomization design and the sharp null determine the fixed-count distribution. See https://doi.org/10.1080/01621459.2023.2199814."
+        },
+        {
+          "part": "right",
+          "statement": "When the null specifies no individual effect, the observed healing time would be the same under either assignment for that participant. Reassign exactly 12 labels to the new dressing and calculate the difference in means for each possible allocation, or a random sample of those allocations.",
+          "page": null,
+          "note": "Basics of random assignment. Exact assignment distribution and sharp null: https://pmc.ncbi.nlm.nih.gov/articles/PMC6027661/. The complete-randomization design and the sharp null determine the fixed-count distribution. See https://doi.org/10.1080/01621459.2023.2199814."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Resampling within the observed arms estimates sampling variation around their observed distributions. It does not recreate the random assignment required under this null.",
+          "page": null,
+          "note": "Basics of random assignment. Exact assignment distribution and sharp null: https://pmc.ncbi.nlm.nih.gov/articles/PMC6027661/. The complete-randomization design and the sharp null determine the fixed-count distribution. See https://doi.org/10.1080/01621459.2023.2199814."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "That simulates from an assumed parametric outcome model and even retains the observed group-specific means. The design supplies a reference distribution without that model.",
+          "page": null,
+          "note": "Basics of random assignment. Exact assignment distribution and sharp null: https://pmc.ncbi.nlm.nih.gov/articles/PMC6027661/. The complete-randomization design and the sharp null determine the fixed-count distribution. See https://doi.org/10.1080/01621459.2023.2199814."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Centering each group makes the single new difference zero. One fixed difference does not supply a reference distribution.",
+          "page": null,
+          "note": "Basics of random assignment. Exact assignment distribution and sharp null: https://pmc.ncbi.nlm.nih.gov/articles/PMC6027661/. The complete-randomization design and the sharp null determine the fixed-count distribution. See https://doi.org/10.1080/01621459.2023.2199814."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Reordering values within each group leaves that group's mean and the difference of means unchanged.",
+          "page": null,
+          "note": "Basics of random assignment. Exact assignment distribution and sharp null: https://pmc.ncbi.nlm.nih.gov/articles/PMC6027661/. The complete-randomization design and the sharp null determine the fixed-count distribution. See https://doi.org/10.1080/01621459.2023.2199814."
+        }
+      ]
+    },
+    {
+      "id": "q1921",
+      "questionHash": "4e150436f3e2b16759fba84e162c28a45816470e4206a1770c3f9b450e028f91",
+      "parts": {
+        "point": "For a binary endpoint, extreme-case bounds assign every missing outcome in one arm to an event and every missing outcome in the other to a nonevent, then reverse the assignments. The bounds use all randomized participants.",
+        "right": "The minimum risk difference is 12/100 minus 24/100, or −12 percentage points. The maximum is 28/100 minus 20/100, or +8 percentage points. Differential missing outcomes could reverse the apparent benefit.",
+        "wrong": {
+          "B": "These values reverse the treatment contrast. The question subtracts the usual-care risk from the new-drug risk.",
+          "C": "Assigning no events to missing usual-care patients gives 20% in that arm. Its risk can rise to 24%, lowering the possible difference to −12 points.",
+          "D": "Four outcomes are unknown in usual care, but sixteen are unknown in the new-drug arm. Bounds based only on the smaller number omit possible treatment-arm events."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "For a binary endpoint, extreme-case bounds assign every missing outcome in one arm to an event and every missing outcome in the other to a nonevent, then reverse the assignments. The bounds use all randomized participants.",
+          "page": null,
+          "note": "Randomized denominators and intention to treat. Extreme-case sensitivity assumptions are described at https://www.bmj.com/content/342/bmj.d40. Numerical bounds use only the stated data."
+        },
+        {
+          "part": "right",
+          "statement": "The minimum risk difference is 12/100 minus 24/100, or −12 percentage points. The maximum is 28/100 minus 20/100, or +8 percentage points. Differential missing outcomes could reverse the apparent benefit.",
+          "page": null,
+          "note": "Randomized denominators and intention to treat. Extreme-case sensitivity assumptions are described at https://www.bmj.com/content/342/bmj.d40. Numerical bounds use only the stated data."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "These values reverse the treatment contrast. The question subtracts the usual-care risk from the new-drug risk.",
+          "page": null,
+          "note": "Randomized denominators and intention to treat. Extreme-case sensitivity assumptions are described at https://www.bmj.com/content/342/bmj.d40. Numerical bounds use only the stated data."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Assigning no events to missing usual-care patients gives 20% in that arm. Its risk can rise to 24%, lowering the possible difference to −12 points.",
+          "page": null,
+          "note": "Randomized denominators and intention to treat. Extreme-case sensitivity assumptions are described at https://www.bmj.com/content/342/bmj.d40. Numerical bounds use only the stated data."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Four outcomes are unknown in usual care, but sixteen are unknown in the new-drug arm. Bounds based only on the smaller number omit possible treatment-arm events.",
+          "page": null,
+          "note": "Randomized denominators and intention to treat. Extreme-case sensitivity assumptions are described at https://www.bmj.com/content/342/bmj.d40. Numerical bounds use only the stated data."
+        }
+      ]
+    },
+    {
+      "id": "q1922",
+      "questionHash": "d1f245cb1d6a8e5cd59756ea867658d0da70a719dca70ae4cfea2098658ec71d",
+      "parts": {
+        "point": "Speak directly to a patient who is blind and ask how the patient prefers to be guided. If physical guidance is wanted, offer an arm. A working guide dog and its harness remain under the handler’s control.",
+        "right": "The patient asked for help with an unfamiliar route. Offering either verbal directions or an elbow lets him choose his usual strategy and preserves his control of the dog.",
+        "wrong": {
+          "A": "Taking the harness without permission interferes with the handler and the working dog. The offer should be directed to the patient.",
+          "B": "Grasping and steering the patient from behind assumes a form of contact he has not requested. Standard sighted guiding lets the person take the guide's arm.",
+          "C": "The request was for help finding the room, not separation from the dog. The patient can choose assistance while keeping his dog.",
+          "E": "The patient is already the dog's handler. An immediate offer of patient-directed guidance addresses the unfamiliar route."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Speak directly to a patient who is blind and ask how the patient prefers to be guided. If physical guidance is wanted, offer an arm. A working guide dog and its harness remain under the handler’s control.",
+          "page": null,
+          "note": "Patient-centered communication. AFB staff guidance https://www.afb.org/sites/default/files/2021-08/Handout%20Ancillary%20%26%20Support%20Staff.pdf and Guide Dogs for the Blind https://www.guidedogs.com/resources/guide-dog-etiquette address direct communication, offers of assistance and the working harness."
+        },
+        {
+          "part": "right",
+          "statement": "The patient asked for help with an unfamiliar route. Offering either verbal directions or an elbow lets him choose his usual strategy and preserves his control of the dog.",
+          "page": null,
+          "note": "Patient-centered communication. AFB staff guidance https://www.afb.org/sites/default/files/2021-08/Handout%20Ancillary%20%26%20Support%20Staff.pdf and Guide Dogs for the Blind https://www.guidedogs.com/resources/guide-dog-etiquette address direct communication, offers of assistance and the working harness."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Taking the harness without permission interferes with the handler and the working dog. The offer should be directed to the patient.",
+          "page": null,
+          "note": "Patient-centered communication. AFB staff guidance https://www.afb.org/sites/default/files/2021-08/Handout%20Ancillary%20%26%20Support%20Staff.pdf and Guide Dogs for the Blind https://www.guidedogs.com/resources/guide-dog-etiquette address direct communication, offers of assistance and the working harness."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Grasping and steering the patient from behind assumes a form of contact he has not requested. Standard sighted guiding lets the person take the guide's arm.",
+          "page": null,
+          "note": "Patient-centered communication. AFB staff guidance https://www.afb.org/sites/default/files/2021-08/Handout%20Ancillary%20%26%20Support%20Staff.pdf and Guide Dogs for the Blind https://www.guidedogs.com/resources/guide-dog-etiquette address direct communication, offers of assistance and the working harness."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The request was for help finding the room, not separation from the dog. The patient can choose assistance while keeping his dog.",
+          "page": null,
+          "note": "Patient-centered communication. AFB staff guidance https://www.afb.org/sites/default/files/2021-08/Handout%20Ancillary%20%26%20Support%20Staff.pdf and Guide Dogs for the Blind https://www.guidedogs.com/resources/guide-dog-etiquette address direct communication, offers of assistance and the working harness."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The patient is already the dog's handler. An immediate offer of patient-directed guidance addresses the unfamiliar route.",
+          "page": null,
+          "note": "Patient-centered communication. AFB staff guidance https://www.afb.org/sites/default/files/2021-08/Handout%20Ancillary%20%26%20Support%20Staff.pdf and Guide Dogs for the Blind https://www.guidedogs.com/resources/guide-dog-etiquette address direct communication, offers of assistance and the working harness."
+        }
+      ]
+    },
+    {
+      "id": "q1923",
+      "questionHash": "880ba73d2c984df1f396ff0216879eb6f0d4a37a8fdb9e72b61809869b9189fb",
+      "parts": {
+        "point": "A patient may choose to share personal health information publicly. That choice does not authorize the clinician to confirm the relationship or disclose details in a public reply. A general response can offer a private channel for concerns.",
+        "right": "An invitation available to any reviewer acknowledges the concern and allows a confidential conversation. It neither verifies that the reviewer received care at the practice nor confirms or disputes a particular clinical detail.",
+        "wrong": {
+          "A": "The offer of a private conversation is appropriate, but the first sentence publicly confirms both the interaction and its clinical content.",
+          "B": "Invoking this person's chart confirms the relationship and information from the record in the public forum.",
+          "D": "Even without naming the treatment, this reply publicly confirms the reviewer is a patient.",
+          "E": "The reviewer's own disclosure does not permit the physician to add or confirm findings from the examination."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A patient may choose to share personal health information publicly. That choice does not authorize the clinician to confirm the relationship or disclose details in a public reply. A general response can offer a private channel for concerns.",
+          "page": 270,
+          "note": "Patient confidentiality. The AMA addresses public responses to reviews, even when a reviewer has publicly disclosed their own information: https://www.ama-assn.org/system/files/regulatory-myths-online-reviews.pdf. HHS enforcement record: https://www.hhs.gov/sites/default/files/elite-dental-ra-cap.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "An invitation available to any reviewer acknowledges the concern and allows a confidential conversation. It neither verifies that the reviewer received care at the practice nor confirms or disputes a particular clinical detail.",
+          "page": 270,
+          "note": "Patient confidentiality. The AMA addresses public responses to reviews, even when a reviewer has publicly disclosed their own information: https://www.ama-assn.org/system/files/regulatory-myths-online-reviews.pdf. HHS enforcement record: https://www.hhs.gov/sites/default/files/elite-dental-ra-cap.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The offer of a private conversation is appropriate, but the first sentence publicly confirms both the interaction and its clinical content.",
+          "page": 270,
+          "note": "Patient confidentiality. The AMA addresses public responses to reviews, even when a reviewer has publicly disclosed their own information: https://www.ama-assn.org/system/files/regulatory-myths-online-reviews.pdf. HHS enforcement record: https://www.hhs.gov/sites/default/files/elite-dental-ra-cap.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Invoking this person's chart confirms the relationship and information from the record in the public forum.",
+          "page": 270,
+          "note": "Patient confidentiality. The AMA addresses public responses to reviews, even when a reviewer has publicly disclosed their own information: https://www.ama-assn.org/system/files/regulatory-myths-online-reviews.pdf. HHS enforcement record: https://www.hhs.gov/sites/default/files/elite-dental-ra-cap.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Even without naming the treatment, this reply publicly confirms the reviewer is a patient.",
+          "page": 270,
+          "note": "Patient confidentiality. The AMA addresses public responses to reviews, even when a reviewer has publicly disclosed their own information: https://www.ama-assn.org/system/files/regulatory-myths-online-reviews.pdf. HHS enforcement record: https://www.hhs.gov/sites/default/files/elite-dental-ra-cap.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The reviewer's own disclosure does not permit the physician to add or confirm findings from the examination.",
+          "page": 270,
+          "note": "Patient confidentiality. The AMA addresses public responses to reviews, even when a reviewer has publicly disclosed their own information: https://www.ama-assn.org/system/files/regulatory-myths-online-reviews.pdf. HHS enforcement record: https://www.hhs.gov/sites/default/files/elite-dental-ra-cap.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1924",
+      "questionHash": "ee3e65000f2b64fcaa7358417bb0dd6a6cf8033d862e7f01dd4c1e58eced8a77",
+      "parts": {
+        "point": "An approved medication can be used for a condition outside its FDA-approved labeling. The approval status of that particular use and the evidence supporting the clinician’s recommendation are distinct issues to explain during shared decision-making.",
+        "right": "The patient asks about both the drug’s regulatory status and the evidence for this use. Clarifying the distinction and offering to review expected benefits, harms and alternatives gives her what she needs to decide.",
+        "wrong": {
+          "A": "Approval is specific to labeled uses. The dose alone does not determine whether a different indication is approved.",
+          "B": "A marketed drug can be prescribed for an unapproved use in clinical care. That fact alone does not make the prescription a research study.",
+          "D": "Asking her to begin before addressing her questions bypasses her stated preference for an informed choice.",
+          "E": "The term refers to the approved labeling, independent of coverage. She is specifically asking about evidence before deciding."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An approved medication can be used for a condition outside its FDA-approved labeling. The approval status of that particular use and the evidence supporting the clinician’s recommendation are distinct issues to explain during shared decision-making.",
+          "page": 268,
+          "note": "Informed choice. The FDA explains the difference between a drug and its approved uses: https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options/understanding-unapproved-use-approved-drugs-label."
+        },
+        {
+          "part": "right",
+          "statement": "The patient asks about both the drug’s regulatory status and the evidence for this use. Clarifying the distinction and offering to review expected benefits, harms and alternatives gives her what she needs to decide.",
+          "page": 268,
+          "note": "Informed choice. The FDA explains the difference between a drug and its approved uses: https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options/understanding-unapproved-use-approved-drugs-label."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Approval is specific to labeled uses. The dose alone does not determine whether a different indication is approved.",
+          "page": 268,
+          "note": "Informed choice. The FDA explains the difference between a drug and its approved uses: https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options/understanding-unapproved-use-approved-drugs-label."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A marketed drug can be prescribed for an unapproved use in clinical care. That fact alone does not make the prescription a research study.",
+          "page": 268,
+          "note": "Informed choice. The FDA explains the difference between a drug and its approved uses: https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options/understanding-unapproved-use-approved-drugs-label."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Asking her to begin before addressing her questions bypasses her stated preference for an informed choice.",
+          "page": 268,
+          "note": "Informed choice. The FDA explains the difference between a drug and its approved uses: https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options/understanding-unapproved-use-approved-drugs-label."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The term refers to the approved labeling, independent of coverage. She is specifically asking about evidence before deciding.",
+          "page": 268,
+          "note": "Informed choice. The FDA explains the difference between a drug and its approved uses: https://www.fda.gov/patients/learn-about-expanded-access-and-other-treatment-options/understanding-unapproved-use-approved-drugs-label."
+        }
+      ]
+    }
+  ]
 }

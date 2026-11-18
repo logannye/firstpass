@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="429" height="242" viewBox="0 0 429 242" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="429" height="242" fill="#fff"/>
+<text x="230" y="20" text-anchor="middle" font-size="15" font-weight="bold">Tracked mature neutrophils</text>
+<line x1="77" y1="174" x2="401" y2="174" stroke="#000" stroke-width="1.5"/>
+<line x1="77" y1="174" x2="77" y2="39" stroke="#000" stroke-width="1.5"/>
+<line x1="149" y1="30" x2="149" y2="174" stroke="#888" stroke-width="1.5" stroke-dasharray="2 3"/>
+<text x="149" y="30" text-anchor="middle" font-size="10">Stimulus</text>
+<text x="19" y="102" text-anchor="middle" font-size="10" transform="rotate(-90 19 102)">Labeled cells (relative units)</text>
+<line x1="104" y1="174" x2="104" y2="177" stroke="#000" stroke-width="1.5"/>
+<text x="104" y="189" text-anchor="middle" font-size="10">-5</text>
+<line x1="149" y1="174" x2="149" y2="177" stroke="#000" stroke-width="1.5"/>
+<text x="149" y="189" text-anchor="middle" font-size="10">0</text>
+<line x1="194" y1="174" x2="194" y2="177" stroke="#000" stroke-width="1.5"/>
+<text x="194" y="189" text-anchor="middle" font-size="10">5</text>
+<line x1="239" y1="174" x2="239" y2="177" stroke="#000" stroke-width="1.5"/>
+<text x="239" y="189" text-anchor="middle" font-size="10">10</text>
+<line x1="284" y1="174" x2="284" y2="177" stroke="#000" stroke-width="1.5"/>
+<text x="284" y="189" text-anchor="middle" font-size="10">15</text>
+<line x1="329" y1="174" x2="329" y2="177" stroke="#000" stroke-width="1.5"/>
+<text x="329" y="189" text-anchor="middle" font-size="10">20</text>
+<line x1="374" y1="174" x2="374" y2="177" stroke="#000" stroke-width="1.5"/>
+<text x="374" y="189" text-anchor="middle" font-size="10">25</text>
+<line x1="74" y1="174" x2="77" y2="174" stroke="#000" stroke-width="1.5"/>
+<text x="71" y="177" text-anchor="end" font-size="10">20</text>
+<line x1="74" y1="149" x2="77" y2="149" stroke="#000" stroke-width="1.5"/>
+<text x="71" y="152" text-anchor="end" font-size="10">30</text>
+<line x1="74" y1="124" x2="77" y2="124" stroke="#000" stroke-width="1.5"/>
+<text x="71" y="127" text-anchor="end" font-size="10">40</text>
+<line x1="74" y1="99" x2="77" y2="99" stroke="#000" stroke-width="1.5"/>
+<text x="71" y="102" text-anchor="end" font-size="10">50</text>
+<line x1="74" y1="74" x2="77" y2="74" stroke="#000" stroke-width="1.5"/>
+<text x="71" y="77" text-anchor="end" font-size="10">60</text>
+<line x1="74" y1="49" x2="77" y2="49" stroke="#000" stroke-width="1.5"/>
+<text x="71" y="52" text-anchor="end" font-size="10">70</text>
+<path d="M77 124L79.3 124L81.5 124L83.8 124L86 124L88.3 124L90.5 124L92.8 124L95 124L97.3 124L99.5 124L101.8 124L104 124L106.3 124L108.5 124L110.8 124L113 124L115.3 124L117.5 124L119.8 124L122 124L124.3 124L126.5 124L128.8 124L131 124L133.3 124L135.5 124L137.8 124L140 124L142.3 124L144.5 124L146.8 124L149 124L151.3 123.9L153.5 123.5L155.8 123L158 122.3L160.3 121.3L162.5 120.2L164.8 118.9L167 117.5L169.3 115.9L171.5 114.2L173.8 112.4L176 110.5L178.3 108.5L180.5 106.4L182.8 104.2L185 102L187.3 99.7L189.5 97.4L191.8 95.1L194 92.8L196.3 90.4L198.5 88.1L200.8 85.8L203 83.5L205.3 81.3L207.5 79.1L209.8 77L212 75L214.3 73.1L216.5 71.3L218.8 69.6L221 68L223.3 66.6L225.5 65.3L227.8 64.2L230 63.3L232.3 62.5L234.5 62L236.8 61.6L239 61.5L241.3 61.5L243.5 61.5L245.8 61.5L248 61.5L250.3 61.5L252.5 61.5L254.8 61.5L257 61.5L259.3 61.5L261.5 61.5L263.8 61.5L266 61.5L268.3 61.5L270.5 61.5L272.8 61.5L275 61.5L277.3 61.5L279.5 61.5L281.8 61.5L284 61.5L286.3 61.5L288.5 61.5L290.8 61.5L293 61.5L295.3 61.5L297.5 61.5L299.8 61.5L302 61.5L304.3 61.5L306.5 61.5L308.8 61.5L311 61.5L313.3 61.5L315.5 61.5L317.8 61.5L320 61.5L322.3 61.5L324.5 61.5L326.8 61.5L329 61.5L331.3 61.5L333.5 61.5L335.8 61.5L338 61.5L340.3 61.5L342.5 61.5L344.8 61.5L347 61.5L349.3 61.5L351.5 61.5L353.8 61.5L356 61.5L358.3 61.5L360.5 61.5L362.8 61.5L365 61.5L367.3 61.5L369.5 61.5L371.8 61.5L374 61.5L376.3 61.5L378.5 61.5L380.8 61.5L383 61.5L385.3 61.5L387.5 61.5L389.8 61.5L392 61.5" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<path d="M77 74L79.3 74L81.5 74L83.8 74L86 74L88.3 74L90.5 74L92.8 74L95 74L97.3 74L99.5 74L101.8 74L104 74L106.3 74L108.5 74L110.8 74L113 74L115.3 74L117.5 74L119.8 74L122 74L124.3 74L126.5 74L128.8 74L131 74L133.3 74L135.5 74L137.8 74L140 74L142.3 74L144.5 74L146.8 74L149 74L151.3 74.1L153.5 74.5L155.8 75L158 75.8L160.3 76.7L162.5 77.8L164.8 79.1L167 80.5L169.3 82.1L171.5 83.8L173.8 85.6L176 87.5L178.3 89.5L180.5 91.6L182.8 93.8L185 96L187.3 98.3L189.5 100.6L191.8 102.9L194 105.3L196.3 107.6L198.5 109.9L200.8 112.2L203 114.5L205.3 116.7L207.5 118.9L209.8 121L212 123L214.3 124.9L216.5 126.7L218.8 128.4L221 130L223.3 131.4L225.5 132.7L227.8 133.8L230 134.8L232.3 135.5L234.5 136L236.8 136.4L239 136.5L241.3 136.5L243.5 136.5L245.8 136.5L248 136.5L250.3 136.5L252.5 136.5L254.8 136.5L257 136.5L259.3 136.5L261.5 136.5L263.8 136.5L266 136.5L268.3 136.5L270.5 136.5L272.8 136.5L275 136.5L277.3 136.5L279.5 136.5L281.8 136.5L284 136.5L286.3 136.5L288.5 136.5L290.8 136.5L293 136.5L295.3 136.5L297.5 136.5L299.8 136.5L302 136.5L304.3 136.5L306.5 136.5L308.8 136.5L311 136.5L313.3 136.5L315.5 136.5L317.8 136.5L320 136.5L322.3 136.5L324.5 136.5L326.8 136.5L329 136.5L331.3 136.5L333.5 136.5L335.8 136.5L338 136.5L340.3 136.5L342.5 136.5L344.8 136.5L347 136.5L349.3 136.5L351.5 136.5L353.8 136.5L356 136.5L358.3 136.5L360.5 136.5L362.8 136.5L365 136.5L367.3 136.5L369.5 136.5L371.8 136.5L374 136.5L376.3 136.5L378.5 136.5L380.8 136.5L383 136.5L385.3 136.5L387.5 136.5L389.8 136.5L392 136.5" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<text x="232" y="208" text-anchor="middle" font-size="11">Time (min)</text>
+<line x1="65" y1="224" x2="86" y2="224" stroke="#000" stroke-width="1.5"/>
+<text x="94" y="228" text-anchor="start" font-size="10">Freely circulating</text>
+<line x1="229" y1="224" x2="250" y2="224" stroke="#000" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="258" y="228" text-anchor="start" font-size="10">Wall-associated</text>
+</svg>
