@@ -1,0 +1,258 @@
+{
+  "range": [
+    1805,
+    1844
+  ],
+  "reviewedRevision": "c319967cc2b87b5d8b445153e178d61282266d65",
+  "reviewedAt": "2026-11-18T14:17:00Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "a6cb7b812dc73b5f86917c01619327f701a882a9c3df3eaeff365c2285335d7d",
+  "sourceChecks": {
+    "total": 242,
+    "printedFirstAidPage": 99,
+    "caseOrSupplementalSource": 143
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 59,
+    "quartiles": [
+      73,
+      96,
+      127
+    ],
+    "maximum": 154,
+    "optionMedian": 4.0,
+    "choices": {
+      "5": 28,
+      "6": 7,
+      "4": 5
+    },
+    "figures": 7,
+    "tables": 6,
+    "labs": 3,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q1805",
+      "selected": "A",
+      "reason": "Delayed reactions to several mammalian meats after tick exposure point to the shared carbohydrate alpha-gal."
+    },
+    {
+      "id": "q1806",
+      "selected": "D",
+      "reason": "A previously well toddler develops isolated normocytic reticulocytopenic anemia and spontaneously recovers after a respiratory illness, favoring transient erythroblastopenia."
+    },
+    {
+      "id": "q1807",
+      "selected": "A",
+      "reason": "Activated platelets lack the procoagulant negative surface restored by added phospholipid. Failure to externalize phosphatidylserine prevents assembly of effective prothrombinase."
+    },
+    {
+      "id": "q1808",
+      "selected": "D",
+      "reason": "Delayed rash, diarrhea, liver injury, marrow failure and donor-genotype lymphocytes after transfusion point to donor T-cell attack on recipient tissues."
+    },
+    {
+      "id": "q1809",
+      "selected": "A",
+      "reason": "The RPR fell after initial treatment and has since risen fourfold over a sustained interval with new sexual exposure, supporting reinfection."
+    },
+    {
+      "id": "q1810",
+      "selected": "B",
+      "reason": "Withdrawal after daily caffeine use accounts for onset of headache and fatigue about 18 hours after abrupt cessation and resolution over days."
+    },
+    {
+      "id": "q1811",
+      "selected": "D",
+      "reason": "The horizontal macula of the utricle detects linear horizontal acceleration while upright."
+    },
+    {
+      "id": "q1812",
+      "selected": "B",
+      "reason": "At the horizontal 75% criterion, the solid site A curve crosses near 4 mm, whereas the dashed B curve needs about 10 mm. A denser arrangement of cutaneous afferents with smaller receptive fields provides the finer spatial resolution."
+    },
+    {
+      "id": "q1813",
+      "selected": "B",
+      "reason": "At 0 mV sodium still moves inward and potassium outward according to their separate equilibrium potentials, producing zero net channel current."
+    },
+    {
+      "id": "q1814",
+      "selected": "D",
+      "reason": "The distal and proximal onsets are at 4 and 8 ms. A 0.24 m segment traversed in 0.004 s conducts at 60 m/s."
+    },
+    {
+      "id": "q1815",
+      "selected": "B",
+      "reason": "Delayed metatarsal osteochondral infection along a shoe-penetrating nail track favors direct inoculation with Pseudomonas."
+    },
+    {
+      "id": "q1816",
+      "selected": "D",
+      "reason": "Intermittent locking with a mobile flexor nodule at the palmar MCP head is trigger finger at the A1 pulley."
+    },
+    {
+      "id": "q1817",
+      "selected": "D",
+      "reason": "The report converts 2.2 kg of added water into 2.2/0.73 = approximately 3.0 kg of estimated fat-free mass."
+    },
+    {
+      "id": "q1818",
+      "selected": "C",
+      "reason": "A radial tendon from flexor digitorum profundus into the extensor hood identifies a lumbrical; it flexes the MCP and extends IP joints."
+    },
+    {
+      "id": "q1819",
+      "selected": "E",
+      "reason": "Phasic systolic LAD narrowing without fixed stenosis, with delayed relaxation at high rates, indicates a myocardial bridge."
+    },
+    {
+      "id": "q1820",
+      "selected": "A",
+      "reason": "Low annular e-prime indicates impaired relaxation, while high E/e-prime and atrial enlargement support elevated filling pressure behind a pseudonormal transmitral E/A."
+    },
+    {
+      "id": "q1821",
+      "selected": "C",
+      "reason": "Across a volume rise of 20 mL, A rises approximately 40 mm Hg while B rises 60. The slope increases from 2 to 3, or 50%."
+    },
+    {
+      "id": "q1822",
+      "selected": "D",
+      "reason": "P is premature and weak; Q is the first contraction after the pause and has the largest twitch at fixed length. A larger calcium transient explains the increased force."
+    },
+    {
+      "id": "q1823",
+      "selected": "D",
+      "reason": "Daily nitrogen loss is 10 + 2 = 12 grams. Nitrogen balance requires 12/0.16 = 75 grams of dietary protein."
+    },
+    {
+      "id": "q1824",
+      "selected": "B",
+      "reason": "Urinary flow cancels from the clearance ratio. (4/1000)/(20/250) = 0.05."
+    },
+    {
+      "id": "q1825",
+      "selected": "E",
+      "reason": "Postvoid dribbling, dyspareunia, an expressible anterior vaginal wall mass and MRI-confirmed communication with the midurethra favor a urethral diverticulum."
+    },
+    {
+      "id": "q1826",
+      "selected": "A",
+      "reason": "Furosemide inhibits NKCC2-mediated salt reabsorption, reducing the basolateral pump burden in medullary thick ascending limbs. Oxygen demand falls while delivery remains similar."
+    },
+    {
+      "id": "q1827",
+      "selected": "C",
+      "reason": "Inspiration widens the glottis toward the patient's right, while the fold on the labeled patient-left side remains near midline. The left posterior cricoarytenoid is the relevant abductor."
+    },
+    {
+      "id": "q1828",
+      "selected": "C",
+      "reason": "Recent intensified immunosuppression followed by deep colonic ulcers with enlarged stromal/endothelial cells bearing haloed nuclear inclusions is characteristic of CMV colitis."
+    },
+    {
+      "id": "q1829",
+      "selected": "B",
+      "reason": "Absorbed dietary vitamin A is initially re-esterified and carried in chylomicrons. During fasting the liver releases retinol bound directly to retinol-binding protein for delivery to peripheral tissues."
+    },
+    {
+      "id": "q1830",
+      "selected": "B",
+      "reason": "Four of ten contractions in each position have distal latency below the cutoff; both junctional pressures are below their upper limits. Timing is impaired with preserved relaxation."
+    },
+    {
+      "id": "q1831",
+      "selected": "B",
+      "reason": "A poor PTH-induced cAMP and phosphate response is bypassed by a permeant cAMP analogue, localizing the resistance to receptor coupling or cAMP generation."
+    },
+    {
+      "id": "q1832",
+      "selected": "C",
+      "reason": "Two amniotic sacs without intervening chorion and a T-shaped membrane insertion indicate monochorionic diamniotic twins."
+    },
+    {
+      "id": "q1833",
+      "selected": "D",
+      "reason": "Spermiogenesis condenses a haploid genome without another replication or meiotic division. Replacement of most histones by small arginine-rich protamines accounts for compact, less nuclease-accessible chromatin."
+    },
+    {
+      "id": "q1834",
+      "selected": "B",
+      "reason": "Elevation disappears after large protein complexes are removed, leaving normal monomeric hormone activity. Macroprolactin explains high immunoreactivity with little clinical effect."
+    },
+    {
+      "id": "q1835",
+      "selected": "A",
+      "reason": "Bilateral lesions near the rete testis regress when glucocorticoid replacement suppresses ACTH, as expected for ACTH-responsive adrenal-like rests."
+    },
+    {
+      "id": "q1836",
+      "selected": "A",
+      "reason": "Argininosuccinate lyase produces arginine and fumarate. Loss of the enzyme makes endogenous arginine production inadequate."
+    },
+    {
+      "id": "q1837",
+      "selected": "B",
+      "reason": "Migratory transient Calabar swellings and a mobile subconjunctival adult worm in a person from Cameroon indicate Loa loa."
+    },
+    {
+      "id": "q1838",
+      "selected": "B",
+      "reason": "The directly impaired first transfer of alpha-amino nitrogen from leucine defines branched-chain aminotransferase, while handling its downstream ketoacid bypasses that step."
+    },
+    {
+      "id": "q1839",
+      "selected": "B",
+      "reason": "Intact LDL uptake, retained ester and normal trafficking of directly supplied free sterol localize the defect to lysosomal acid lipase hydrolysis."
+    },
+    {
+      "id": "q1840",
+      "selected": "C",
+      "reason": "The mean risk ratio and its confidence interval are below 1; the prediction interval extends above 1, allowing increased risk in a comparable new setting."
+    },
+    {
+      "id": "q1841",
+      "selected": "A",
+      "reason": "An inherited variant is the same for each patient during case and control time windows; the time-varying exposures in the other options can differ."
+    },
+    {
+      "id": "q1842",
+      "selected": "B",
+      "reason": "Disclose that the practice estimate covers only the professional service and help obtain facility and anesthesia estimates before scheduling."
+    },
+    {
+      "id": "q1843",
+      "selected": "B",
+      "reason": "Agree privately on a patient-directed approach to greetings without revealing the treatment relationship to others."
+    },
+    {
+      "id": "q1844",
+      "selected": "C",
+      "reason": "Immediately identify both roles clearly and make the responsible surgeon available to answer this patient’s question."
+    }
+  ]
+}

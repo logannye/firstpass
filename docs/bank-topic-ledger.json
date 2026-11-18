@@ -14430,5 +14430,325 @@
   "diagnosis": "Offering supported family presence during resuscitation",
   "concept": "Respond to a willing relative’s request to be present during resuscitation by offering supported presence within the team’s safety constraints",
   "asks": "physician response"
+ },
+ {
+  "id": "q1805",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed mammalian meat allergy to alpha-gal",
+  "concept": "Identify a common dietary glycan underlying new delayed reactions to several mammalian meats with tolerance of poultry and fish",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1806",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transient erythroblastopenia of childhood",
+  "concept": "Distinguish acquired self-limited suppression of red cell production in a toddler from inherited or chronic marrow disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1807",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet anionic membrane surface and thrombin generation",
+  "concept": "Infer failed phosphatidylserine exposure from impaired prothrombinase support despite preserved primary platelet functions",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1808",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Transfusion-associated graft-versus-host disease",
+  "concept": "Diagnose donor lymphocyte-mediated tissue injury and marrow failure after a cellular blood component from a relative",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1809",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interpreting serial nontreponemal titers after syphilis treatment",
+  "concept": "Distinguish a sustained two-dilution rise after new exposure from persistent treponemal seropositivity and one-dilution variation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1810",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Caffeine withdrawal after abrupt dietary reduction",
+  "concept": "Recognize a transient headache–fatigue syndrome after replacing habitual caffeinated beverages with matched caffeine-free beverages",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1811",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Utricular detection of horizontal acceleration",
+  "concept": "Localize linear acceleration with a stationary upright head to the appropriate vestibular sensory epithelium",
+  "asks": "localization"
+ },
+ {
+  "id": "q1812",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cutaneous spatial discrimination threshold",
+  "concept": "Infer relative spatial acuity and receptive-field organization from forced-choice performance versus point separation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1813",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cation flux at the nicotinic endplate reversal potential",
+  "concept": "Distinguish zero net synaptic current from absence of individual ion movement in a mixed cation channel",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1814",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Motor conduction velocity from differential stimulation latency",
+  "concept": "Calculate conduction speed over a nerve segment while canceling common neuromuscular and muscle activation delays",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1815",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Puncture-associated osteochondritis of the foot",
+  "concept": "Identify the most likely cause of delayed metatarsal osteochondritis after a puncture through an athletic shoe",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1816",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Stenosing flexor tenosynovitis",
+  "concept": "Identify focal A1 pulley stenosis from a moving tendon nodule and intermittent mechanical locking with preserved passive motion",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1817",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hydration bias in estimating body composition",
+  "concept": "Quantify how acute edema changes an estimate of fat-free mass during nutrition support when a fixed tissue hydration fraction is assumed",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1818",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intrinsic digital tendon mechanics",
+  "concept": "Predict metacarpophalangeal and interphalangeal effects of tension transmitted from a profundus tendon to the extensor expansion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1819",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symptomatic myocardial bridging",
+  "concept": "Diagnose phasic coronary compression from its cardiac-cycle dependence and worsening during exercise",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1820",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pseudonormal mitral inflow in elevated LV filling pressure",
+  "concept": "Integrate preserved EF, low e-prime velocity, elevated E/e-prime and LA enlargement despite an apparently normal E/A",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1821",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Slope of ventricular end-systolic pressure–volume relation",
+  "concept": "Use two original families of end-systolic pressure-volume points to quantify the relative difference in elastance",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1822",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postextrasystolic potentiation independent of ventricular filling",
+  "concept": "Identify an interval-dependent potentiated twitch in matched-length muscle and its intracellular calcium basis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1823",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating habitual protein intake during nitrogen equilibrium",
+  "concept": "Derive protein intake from urinary urea nitrogen and nonurea nitrogen losses under steady nitrogen balance",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1824",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protein selectivity from paired clearances",
+  "concept": "Calculate relative IgG clearance in proteinuria after correcting urinary values for both plasma concentrations",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1825",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Female urethral diverticulum",
+  "concept": "Identify a periurethral sac communicating with the urethral lumen as the cause of persistent postvoid leakage and recurrent urinary symptoms",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1826",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal medullary oxygenation during loop diuresis",
+  "concept": "Infer reduced oxygen consumption by active medullary sodium reabsorption when an acute loop diuretic improves medullary oxygenation without greater oxygen delivery",
+  "asks": "transport energetics"
+ },
+ {
+  "id": "q1827",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Muscular localization of isolated vocal fold abduction failure",
+  "concept": "Read movement of the two laryngeal folds during inspiration and localize the unilateral abduction defect to the corresponding posterior cricoarytenoid",
+  "asks": "functional anatomy"
+ },
+ {
+  "id": "q1828",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tissue-invasive cytomegalovirus colitis",
+  "concept": "Diagnose gastrointestinal cytomegalovirus disease in a transplant recipient by linking colonic ulceration to infected stromal or endothelial cells",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1829",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transport of newly absorbed and stored vitamin A",
+  "concept": "Distinguish the circulating carriers of newly absorbed dietary retinyl esters and retinol mobilized from the liver between meals",
+  "asks": "dietary vitamin transport"
+ },
+ {
+  "id": "q1830",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Premature esophageal contraction with preserved junctional relaxation",
+  "concept": "Identify the functional distinction between distal esophageal spasm and spastic achalasia by comparing contraction latency and junctional relaxation",
+  "asks": "motility tracing interpretation"
+ },
+ {
+  "id": "q1831",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal PTH resistance upstream of cAMP production",
+  "concept": "Localize a renal PTH signaling defect using deficient urinary second messenger and phosphate responses to PTH with recovery of downstream transporter response to intracellular cAMP",
+  "asks": "signal transduction"
+ },
+ {
+  "id": "q1832",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chorionicity of twins from dividing membrane anatomy",
+  "concept": "Infer shared chorion and separate amnions from first-trimester membrane insertion and histologic layers despite the appearance of two fluid cavities",
+  "asks": "placental anatomy"
+ },
+ {
+  "id": "q1833",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protamine-dependent sperm nuclear compaction",
+  "concept": "Infer a change in nuclear packaging during spermiogenesis from markedly smaller nuclear volume at constant haploid DNA content",
+  "asks": "chromatin mechanism"
+ },
+ {
+  "id": "q1834",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Macroprolactinemia due to circulating prolactin complexes",
+  "concept": "Distinguish high immunoreactive prolactin from excess active monomer using selective removal of high-molecular-weight complexes and a functional bioassay",
+  "asks": "endocrine assay interpretation"
+ },
+ {
+  "id": "q1835",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "ACTH-responsive testicular adrenal rests in congenital adrenal hyperplasia",
+  "concept": "Explain regression of bilateral intratesticular lesions following control of excess ACTH in longstanding adrenal enzyme deficiency",
+  "asks": "growth stimulus"
+ },
+ {
+  "id": "q1836",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conditionally essential arginine in argininosuccinate lyase deficiency",
+  "concept": "Identify which normally synthesized amino acid requires nutritional replacement when the urea cycle cannot cleave its immediate precursor",
+  "asks": "nutrient requirement"
+ },
+ {
+  "id": "q1837",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Loiasis with transient Calabar swelling and conjunctival migration",
+  "concept": "Distinguish loiasis from other filarial disorders using transient localized swelling and a mobile subconjunctival adult in a patient from Central Africa",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1838",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extrahepatic initial transamination of dietary branched-chain amino acids",
+  "concept": "Localize the initial substantial transamination of a dietary branched-chain amino acid from organ flux and preserved hepatic oxidation of its preformed ketoacid",
+  "asks": "nutrient metabolism"
+ },
+ {
+  "id": "q1839",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lysosomal acid lipase-dependent processing of LDL cholesteryl esters",
+  "concept": "Identify failed lysosomal ester hydrolysis rather than failed subsequent export of free cholesterol from cell uptake and lipid-form measurements",
+  "asks": "lipid processing"
+ },
+ {
+  "id": "q1840",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Meta-analysis prediction interval for a future setting",
+  "concept": "Separate uncertainty about an average treatment effect from between-study dispersion when judging which effects are plausible in a new similar study",
+  "asks": "interval interpretation"
+ },
+ {
+  "id": "q1841",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Case-crossover self-matching for transient exposures",
+  "concept": "Identify which confounding factor is inherently held fixed when each patient’s brief hazard period is compared with control periods from that same patient",
+  "asks": "observational design inference"
+ },
+ {
+  "id": "q1842",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing the limits of a surgical cost estimate",
+  "concept": "Clarify which services a quoted fee covers and help the patient obtain estimates for other components of an elective procedure before deciding",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1843",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning a confidential encounter in a shared community",
+  "concept": "Establish the patient’s preferred approach to incidental public contact while protecting the clinical relationship from inadvertent disclosure",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1844",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Correcting confusion about clinical team roles",
+  "concept": "Identify the attending and student accurately after a patient directs a treatment decision to the learner, then invite the patient’s question to the responsible physician",
+  "asks": "physician response"
  }
 ]
