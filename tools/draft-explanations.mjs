@@ -115,9 +115,18 @@ function figureData(src) {
   catch { return src; }
 }
 
+function tableMarkup(part) {
+  const caption = part.caption ? `<caption>${esc(part.caption)}</caption>` : '';
+  const headers = part.headers.map((header) => `<th scope="col">${esc(header)}</th>`).join('');
+  const rows = part.rows.map((row) => '<tr>' + row.map((cell, index) => index === 0 && part.rowHeaders
+    ? `<th scope="row">${esc(cell)}</th>` : `<td>${esc(cell)}</td>`).join('') + '</tr>').join('');
+  return `<table class="chart">${caption}<thead><tr>${headers}</tr></thead><tbody>${rows}</tbody></table>`;
+}
+
 function questionMarkup(q) {
   const stem = stemPartsOf(q.stem, q.stemBlocks).map((part) => part.kind === 'text'
     ? part.text.split(/\n\s*\n/).map((text) => `<p>${esc(text)}</p>`).join('')
+    : part.kind === 'table' ? tableMarkup(part)
     : `<table class="chart"><caption>${esc(part.title)}</caption>${part.points.map((point) => `<tr><th>${esc(point.label)}</th><td>${esc(point.value)}</td></tr>`).join('')}</table>`
       + (part.caption ? `<p class="quiet">${esc(part.caption)}</p>` : '')).join('');
   // A figure is the bank's own file, written into the page so that the page

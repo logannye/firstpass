@@ -144,7 +144,17 @@ function Question({ q, of }: { q: BlockQuestion; of: number }) {
       <div className="mt-6 max-w-[70ch] space-y-3 leading-relaxed text-ink">
         {q.parts.map((part, index) => part.kind === 'text'
           ? <p key={index} className="whitespace-pre-line">{part.text}</p>
-          : (
+          : part.kind === 'table' ? (
+            <div key={index} className="overflow-x-auto">
+              <table className="text-left tabular-nums">
+                {part.caption && <caption className="pb-2 text-left font-semibold">{part.caption}</caption>}
+                <thead><tr>{part.headers.map((header, i) => <th key={i} scope="col" className="pr-6">{header}</th>)}</tr></thead>
+                <tbody>{part.rows.map((row, i) => <tr key={i}>{row.map((cell, j) => j === 0 && part.rowHeaders
+                  ? <th key={j} scope="row" className="pr-6 font-normal">{cell}</th>
+                  : <td key={j} className="pr-6">{cell}</td>)}</tr>)}</tbody>
+              </table>
+            </div>
+          ) : (
             // A chart of the stem, as its numbers.
             <figure key={index}>
               <table>
