@@ -1,0 +1,258 @@
+{
+  "range": [
+    1605,
+    1644
+  ],
+  "reviewedRevision": "9a193d04b46acc6ef16ea718da03fcf28590d52b",
+  "reviewedAt": "2026-11-18T13:30:56Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "f7ad7cda07981797b3f58f35506627f045c491b26be720d7a03e31da1d509ce4",
+  "sourceChecks": {
+    "total": 237,
+    "printedFirstAidPage": 141,
+    "caseOrSupplementalSource": 96
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 54,
+    "quartiles": [
+      71,
+      94,
+      112
+    ],
+    "maximum": 147,
+    "optionMedian": 3,
+    "choices": {
+      "6": 3,
+      "5": 31,
+      "4": 6
+    },
+    "figures": 5,
+    "tables": 3,
+    "labs": 4,
+    "competencies": {
+      "medical-knowledge": 27,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 2
+    },
+    "systems": {
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 6,
+      "gastrointestinal": 4,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 2
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 4
+  },
+  "blindReview": [
+    {
+      "id": "q1605",
+      "selected": "E",
+      "reason": "The meal supplies 0.50 mg of absorbed heme iron and 0.40 mg of absorbed nonheme iron. The heme share is 0.50/0.90, approximately 56%."
+    },
+    {
+      "id": "q1606",
+      "selected": "D",
+      "reason": "A postviral child with acute intravascular hemolysis, complement-only DAT and a positive cold-then-warm hemolysis test has paroxysmal cold hemoglobinuria."
+    },
+    {
+      "id": "q1607",
+      "selected": "D",
+      "reason": "Hemopexin has very high affinity for free heme released from oxidized hemoglobin."
+    },
+    {
+      "id": "q1608",
+      "selected": "B",
+      "reason": "Anticoagulant-dependent in-vitro clumping gives a spuriously low automated count, with scattered platelets and a normal corrected count in citrate."
+    },
+    {
+      "id": "q1609",
+      "selected": "D",
+      "reason": "Ear vesicles and severe otalgia followed by ipsilateral peripheral facial palsy, hyperacusis, and altered taste identify herpes zoster oticus with facial involvement."
+    },
+    {
+      "id": "q1610",
+      "selected": "D",
+      "reason": "The closely spaced afferent stimuli let the second EPSP build on the residual first EPSP, even when transmitter release per stimulus is constant."
+    },
+    {
+      "id": "q1611",
+      "selected": "D",
+      "reason": "Several hours of isolated anterograde amnesia and repetitive questioning with preserved attention, identity and other neurologic functions fit transient global amnesia."
+    },
+    {
+      "id": "q1612",
+      "selected": "A",
+      "reason": "Choline acetyltransferase uses acetyl-CoA as the immediate two-carbon donor to choline in acetylcholine synthesis."
+    },
+    {
+      "id": "q1613",
+      "selected": "D",
+      "reason": "Titin spans the sarcomeric half from Z disc to thick filament and supplies the passive restoring force during stretch."
+    },
+    {
+      "id": "q1614",
+      "selected": "A",
+      "reason": "Selective loss of fifth-digit abduction with preserved adduction, opposition and MCP flexion localizes to abductor digiti minimi."
+    },
+    {
+      "id": "q1615",
+      "selected": "D",
+      "reason": "Fusiform swelling, flexed posture, pain on passive extension, and tenderness along the flexor sheath after a puncture are the Kanavel signs."
+    },
+    {
+      "id": "q1616",
+      "selected": "C",
+      "reason": "Hyaluronan is the high-molecular-weight unsulfated glycosaminoglycan that contributes to synovial fluid viscosity."
+    },
+    {
+      "id": "q1617",
+      "selected": "C",
+      "reason": "Seven narrow QRS complexes in three seconds with irregular intervals and multiple distinct P-wave morphologies identify multifocal atrial tachycardia."
+    },
+    {
+      "id": "q1618",
+      "selected": "C",
+      "reason": "The food pattern gave lower average pressure at both higher sodium (133 vs 140) and lower sodium (129 vs 134), at constant body weight."
+    },
+    {
+      "id": "q1619",
+      "selected": "C",
+      "reason": "Hemispheric flow is 2πr²v, approximately 188 mL/s. Dividing by the 500 cm/s jet velocity gives 0.38 cm²."
+    },
+    {
+      "id": "q1620",
+      "selected": "A",
+      "reason": "The marker is at the aortic incisura just as falling ventricular pressure crosses arterial pressure and the aortic valve shuts."
+    },
+    {
+      "id": "q1621",
+      "selected": "D",
+      "reason": "Equilibrated urea increases measured osmolality but does not sustain a transcellular osmotic gradient, so steady-state cell volume is unchanged."
+    },
+    {
+      "id": "q1622",
+      "selected": "B",
+      "reason": "An adjacent calcified node eroding through the bronchial wall produces a fixed broncholith with distal obstructive pneumonias."
+    },
+    {
+      "id": "q1623",
+      "selected": "C",
+      "reason": "At fixed external pressure, the chest wall pressure change is the pleural pressure rise of 3 cm H₂O. Dividing by 0.50 L gives 6 cm H₂O/L."
+    },
+    {
+      "id": "q1624",
+      "selected": "B",
+      "reason": "Net ultrafiltration is 2.38 L drained less 2.00 L instilled, or 0.38 L."
+    },
+    {
+      "id": "q1625",
+      "selected": "C",
+      "reason": "Diffuse thin-walled cysts with preserved intervening lung in a woman with recurrent pneumothoraces, chylous fluid and a renal angiomyolipoma point to lymphangioleiomyomatosis."
+    },
+    {
+      "id": "q1626",
+      "selected": "A",
+      "reason": "Selective inhibition at the luminal membrane identifies high-flow opening of apical BK channels that allow potassium efflux into urine."
+    },
+    {
+      "id": "q1627",
+      "selected": "B",
+      "reason": "Longstanding fluke-associated inflammation of intrahepatic bile ducts predisposes to cholangiocarcinoma. Gland-forming malignant epithelium with desmoplasia in a duct stricture supports that location."
+    },
+    {
+      "id": "q1628",
+      "selected": "E",
+      "reason": "Pancreatic lipase preferentially releases fatty acids from the two outer glycerol positions. The resulting 2-monoacylglycerol retains both the labeled backbone and its middle labeled acyl chain."
+    },
+    {
+      "id": "q1629",
+      "selected": "C",
+      "reason": "Isolated alkaline phosphatase elevation with normal GGT during callus formation indicates bone production by osteoblasts."
+    },
+    {
+      "id": "q1630",
+      "selected": "A",
+      "reason": "Near-neutral secretions contain inactive pepsinogen. Acid-dependent activation and the need for unboiled gastric protein explain rapid cleavage of an already denatured substrate."
+    },
+    {
+      "id": "q1631",
+      "selected": "B",
+      "reason": "Faint echoes fill the measured cyst diffusely. Its persistence in the same location over two cycles, with avascular contents and no acute inflammatory symptoms, favors an endometrioma containing old blood. There is no reticular fibrin pattern or shadowing nodule."
+    },
+    {
+      "id": "q1632",
+      "selected": "B",
+      "reason": "Elevated estradiol, normal androgen effects, unfused epiphyses, osteopenia and failure to respond to added estradiol suggest estrogen receptor resistance."
+    },
+    {
+      "id": "q1633",
+      "selected": "B",
+      "reason": "After meiosis I the oocyte is haploid, and each of its 23 chromosomes still contains two sister chromatids, for 46 chromatids."
+    },
+    {
+      "id": "q1634",
+      "selected": "E",
+      "reason": "The cell-free fetal fraction comes mainly from placental trophoblast. Normal amniocytes and newborn blood despite an aneuploid signal are explained by confined placental mosaicism."
+    },
+    {
+      "id": "q1635",
+      "selected": "C",
+      "reason": "Glucagon promotes hepatic uptake and catabolism of glucogenic amino acids. Their carbon skeletons can supply glucose, and their removed amino nitrogen increases urea formation at matched nitrogen intake."
+    },
+    {
+      "id": "q1636",
+      "selected": "C",
+      "reason": "The primary fluid and flow are unchanged, localizing the lower surface salt concentration to increased removal during ductal transit. Aldosterone-sensitive ductal sodium reabsorption conserves salt after heat acclimatization."
+    },
+    {
+      "id": "q1637",
+      "selected": "E",
+      "reason": "A healed rat bite in North America followed by abrupt fever, migratory polyarthralgia and a vesicular acral rash is characteristic of streptobacillary rat-bite fever."
+    },
+    {
+      "id": "q1638",
+      "selected": "A",
+      "reason": "Betaine supplies a methyl group to homocysteine to regenerate methionine. This accounts for their opposing concentration changes while the defective CBS/transsulfuration pathway remains impaired."
+    },
+    {
+      "id": "q1639",
+      "selected": "F",
+      "reason": "Acetylating the positively charged lysine amino groups weakens electrostatic association with negatively charged DNA phosphates, allowing the observed promoter accessibility."
+    },
+    {
+      "id": "q1640",
+      "selected": "A",
+      "reason": "The glycerol phosphate shuttle delivers electrons at ubiquinone, bypassing proton translocation at complex I. Fewer protons are pumped per electron pair, lowering ATP yield despite intact coupling and oxygen reduction."
+    },
+    {
+      "id": "q1641",
+      "selected": "C",
+      "reason": "The plotted concentrations have symmetrically high responses at both extremes and low values in the middle, producing a systematic relationship with little linear correlation."
+    },
+    {
+      "id": "q1642",
+      "selected": "C",
+      "reason": "Deterministic treatment at a threshold with no manipulation, discontinuous cointervention or underlying outcome jump permits a sharp regression-discontinuity comparison. It estimates the local treatment effect at that cutoff."
+    },
+    {
+      "id": "q1643",
+      "selected": "C",
+      "reason": "The patient gives a personal reason for fasting and reports hypoglycemia with delayed meals. Eliciting her schedule and jointly evaluating her specific risk before deciding how to proceed respects her decision and addresses safety."
+    },
+    {
+      "id": "q1644",
+      "selected": "C",
+      "reason": "Explain the occupational exposure and how source testing might affect the worker's care, then seek the patient's informed voluntary consent. The reason is the needle injury, independent of any suspicion about the patient's status."
+    }
+  ]
+}
