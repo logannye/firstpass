@@ -1,0 +1,257 @@
+{
+  "range": [
+    925,
+    964
+  ],
+  "reviewedRevision": "003bd43f8950b4231f22f7827017de39c65f4f74",
+  "reviewedAt": "2026-11-18T07:51:18Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "6ac1f48122883decbd52f39ae6f8b5364971ddfe3cd88e182da92d9efde88d4a",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 194,
+    "caseOrSupplementalSource": 45
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 58,
+    "quartiles": [
+      74,
+      85,
+      117
+    ],
+    "maximum": 136,
+    "optionMedian": 3.0,
+    "choices": {
+      "5": 32,
+      "4": 5,
+      "6": 3
+    },
+    "figures": 7,
+    "tables": 3,
+    "labs": 6,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    }
+  },
+  "blindReview": [
+    {
+      "id": "q925",
+      "selected": "D",
+      "reason": "Ascorbate reduces ferric nonheme iron to ferrous iron in the intestinal lumen. Divalent metal transporter 1 takes up ferrous iron at the apical surface of enterocytes."
+    },
+    {
+      "id": "q926",
+      "selected": "A",
+      "reason": "On Y the neutrophil continues downstream at constant velocity. On X it decelerates and arrests. Preserved chemokine-induced adhesion on Y localizes the defect to initial capture/rolling, for which E-selectin is the listed endothelial ligand."
+    },
+    {
+      "id": "q927",
+      "selected": "D",
+      "reason": "Multiple lymphomatous polyposis with a small CD20-positive, CD5-positive, cyclin D1-positive, CD23-negative B-cell population is characteristic of mantle cell lymphoma."
+    },
+    {
+      "id": "q928",
+      "selected": "E",
+      "reason": "Factor XII deficiency can markedly prolong the aPTT in vitro without causing bleeding, even after surgery. The normal PT and correction with normal plasma fit an intrinsic pathway factor deficiency."
+    },
+    {
+      "id": "q929",
+      "selected": "B",
+      "reason": "Maternally produced IgG against the inherited paternal platelet antigen crosses the placenta and destroys antigen-positive fetal platelets. The antigen-negative mother retains a normal platelet count."
+    },
+    {
+      "id": "q930",
+      "selected": "C",
+      "reason": "Outdoor exposure in an endemic area, bilateral peripheral facial weakness, thoracic radiculitis, and lymphocytic meningitis are consistent with early disseminated Lyme neuroborreliosis."
+    },
+    {
+      "id": "q931",
+      "selected": "D",
+      "reason": "Chronic excess pyridoxine from overlapping supplements can cause sensory neuronopathy, with sensory ataxia, diminished sensory potentials, and relative motor sparing."
+    },
+    {
+      "id": "q932",
+      "selected": "B",
+      "reason": "Mutism, passively induced maintenance of posture, negativism, and echopraxia during a depressive illness are characteristic of catatonia."
+    },
+    {
+      "id": "q933",
+      "selected": "C",
+      "reason": "The figure shows fluctuating low-frequency hearing loss. With minimal air–bone gaps, two-hour vertigo attacks, tinnitus, and ear fullness, the pattern supports Ménière disease, which is associated with endolymphatic hydrops of the membranous labyrinth."
+    },
+    {
+      "id": "q934",
+      "selected": "A",
+      "reason": "Baclofen activates Gi/o-coupled GABA-B receptors, reducing presynaptic calcium entry. The antagonist and chloride results distinguish it from tizanidine and diazepam."
+    },
+    {
+      "id": "q935",
+      "selected": "B",
+      "reason": "Long-chain acylcarnitine reaches the matrix but fails to regenerate long-chain acyl-CoA. CPT II catalyzes that step on the matrix side of the inner mitochondrial membrane. Its myopathic form can cause rhabdomyolysis after prolonged exercise during fasting."
+    },
+    {
+      "id": "q936",
+      "selected": "D",
+      "reason": "Finely scaling truncal patches and KOH findings of round yeast with short hyphae identify Malassezia-associated tinea versicolor."
+    },
+    {
+      "id": "q937",
+      "selected": "B",
+      "reason": "In Dupuytren contracture, nodules and cords of diseased palmar fascia gradually restrict passive finger extension. The palmar aponeurosis is affected."
+    },
+    {
+      "id": "q938",
+      "selected": "C",
+      "reason": "The diagram shows extension from the articular surface through the epiphysis and along the physis, with the metaphysis spared. This is a Salter–Harris III fracture."
+    },
+    {
+      "id": "q939",
+      "selected": "A",
+      "reason": "Nitroprusside dilates veins and arterioles, lowering left ventricular filling pressure and systemic vascular resistance during treatment of hypertensive pulmonary edema."
+    },
+    {
+      "id": "q940",
+      "selected": "E",
+      "reason": "A marked oxygen step-up between the right atrium and ventricle localizes an acute left-to-right shunt at the ventricular level. The new harsh murmur, thrill, shock and timing fit postinfarction ventricular septal rupture."
+    },
+    {
+      "id": "q941",
+      "selected": "B",
+      "reason": "The arrow marks a soft, low-frequency sound after the P wave and before S1. Atrial systole into a stiff hypertrophied ventricle produces S4."
+    },
+    {
+      "id": "q942",
+      "selected": "E",
+      "reason": "The ascending aortic disease and plasma-cell inflammation support syphilitic aortitis. Obliterative endarteritis of the vasa vasorum compromises blood flow to the media and leads to elastic fiber loss."
+    },
+    {
+      "id": "q943",
+      "selected": "C",
+      "reason": "Oxalate is an end product of ascorbate metabolism. High-dose vitamin C can increase urinary oxalate and calcium oxalate supersaturation, so urinary oxalate is expected to decrease after the supplement is withdrawn."
+    },
+    {
+      "id": "q944",
+      "selected": "C",
+      "reason": "With suprasystemic right-sided pressure, right-to-left ductal flow delivers deoxygenated pulmonary arterial blood to the descending aorta. This explains lower postductal foot saturation with preserved right-hand saturation."
+    },
+    {
+      "id": "q945",
+      "selected": "E",
+      "reason": "The artery–vein plasma concentration difference is 60 mg/L. Dividing excretion (36 mg/min) by this difference gives 0.6 L/min plasma flow. The plasma fraction is 0.6, so total blood flow is 1.0 L/min."
+    },
+    {
+      "id": "q946",
+      "selected": "B",
+      "reason": "An initially mild afebrile coryza progresses to paroxysmal cough with apnea, cyanosis and posttussive emesis. Marked absolute lymphocytosis and an older household contact with prolonged cough support pertussis."
+    },
+    {
+      "id": "q947",
+      "selected": "C",
+      "reason": "Normoglycemic glycosuria, phosphate wasting, low bicarbonate, and predominantly nonalbumin proteinuria indicate tenofovir-associated proximal tubular dysfunction. Impaired reclamation of filtered low-molecular-weight proteins increases urinary beta-2-microglobulin."
+    },
+    {
+      "id": "q948",
+      "selected": "D",
+      "reason": "Migratory arthritis years before malabsorptive diarrhea, weight loss, and PAS-positive, diastase-resistant material in duodenal macrophages fit classic Whipple disease caused by Tropheryma whipplei. Negative acid-fast staining further distinguishes it from disseminated M. avium complex."
+    },
+    {
+      "id": "q949",
+      "selected": "A",
+      "reason": "The intestinal dipeptide transporter bypasses the defective apical uptake of neutral amino acids. Intracellular peptidases release phenylalanine for export into portal blood."
+    },
+    {
+      "id": "q950",
+      "selected": "D",
+      "reason": "Omeprazole suppresses parietal-cell acid secretion, increasing gastric pH. Reduced acid feedback on antral gastrin release increases fasting serum gastrin."
+    },
+    {
+      "id": "q951",
+      "selected": "A",
+      "reason": "X marks a fetal vessel connecting placental lobes in the membranes over the cervix. Rupture during membrane rupture in type II vasa previa causes acute fetal blood loss and can cause an abrupt fall in fetal heart rate."
+    },
+    {
+      "id": "q952",
+      "selected": "F",
+      "reason": "The lateral labium majus drains first to the ipsilateral superficial inguinal nodes."
+    },
+    {
+      "id": "q953",
+      "selected": "B",
+      "reason": "Acute nonthyroidal illness reduces peripheral conversion of T4 to active T3. Low T3, comparatively stable free T4 and high reverse T3 fit this pattern."
+    },
+    {
+      "id": "q954",
+      "selected": "B",
+      "reason": "Bilateral ejaculatory duct obstruction prevents sperm and alkaline, fructose-rich seminal vesicle fluid from reaching the ejaculate. Remaining secretions have low volume and an acidic pH."
+    },
+    {
+      "id": "q955",
+      "selected": "D",
+      "reason": "Severe high-turnover bone disease before surgery predisposes to hungry bone syndrome. Remineralization removes both calcium and phosphate from the circulation despite a postoperative PTH response."
+    },
+    {
+      "id": "q956",
+      "selected": "D",
+      "reason": "A breastfed infant who missed vitamin K prophylaxis and presents at six weeks with intracranial bleeding, prolonged PT and aPTT, and preserved platelets and fibrinogen has late vitamin K deficiency bleeding."
+    },
+    {
+      "id": "q957",
+      "selected": "C",
+      "reason": "Methionine synthase requires cobalamin to transfer a methyl group to homocysteine. Loss of this reaction traps folate as 5-methyltetrahydrofolate and impairs regeneration of tetrahydrofolate."
+    },
+    {
+      "id": "q958",
+      "selected": "A",
+      "reason": "The plateau falls from 100 to 50 units/min. Half of the respective plateau is reached at 2 mmol/L without drug and 1 mmol/L with drug, establishing a lower apparent Michaelis constant."
+    },
+    {
+      "id": "q959",
+      "selected": "B",
+      "reason": "Haptoglobin is a positive acute-phase protein. Tissue injury increases its synthesis, and the absence of intravascular hemolysis makes increased consumption unlikely. The other listed serum proteins are negative acute-phase reactants."
+    },
+    {
+      "id": "q960",
+      "selected": "B",
+      "reason": "The least precise published trials lie well to the treatment-favoring side of the more precise estimates. Selective nonpublication of small trials showing little benefit could produce this asymmetry."
+    },
+    {
+      "id": "q961",
+      "selected": "D",
+      "reason": "Concealing the sequence until each patient is enrolled prevents the coordinator from using the upcoming treatment assignment to influence which patients enter the trial."
+    },
+    {
+      "id": "q962",
+      "selected": "B",
+      "reason": "An open question about what the patient does while moving between residences elicits practical barriers that can inform a workable plan."
+    },
+    {
+      "id": "q963",
+      "selected": "B",
+      "reason": "Acknowledging the painful memory and inviting her to describe her concern respects her ambivalence and lets her guide the conversation."
+    },
+    {
+      "id": "q964",
+      "selected": "C",
+      "reason": "The discrepancy requires an immediate pause before incision and team verification of the intended site. The resident clearly identifies the conflict and calls for the necessary action."
+    }
+  ]
+}
