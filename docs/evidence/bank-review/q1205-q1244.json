@@ -1,0 +1,258 @@
+{
+  "range": [
+    1205,
+    1244
+  ],
+  "reviewedRevision": "f250bb9ca8088c3ec29df1da1ab24881121b28fe",
+  "reviewedAt": "2026-11-18T11:32:18Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "e18604d70904f274d77b820e0d3856e97a27329bff0f279bacd2822478054eed",
+  "sourceChecks": {
+    "total": 238,
+    "printedFirstAidPage": 152,
+    "caseOrSupplementalSource": 86
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 57,
+    "quartiles": [
+      73,
+      100,
+      121
+    ],
+    "maximum": 154,
+    "optionMedian": 6.0,
+    "choices": {
+      "5": 32,
+      "6": 3,
+      "4": 5
+    },
+    "figures": 7,
+    "tables": 0,
+    "labs": 4,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q1205",
+      "selected": "A",
+      "reason": "Hepcidin induced by the prior oral iron dose reduces availability of basolateral ferroportin for enterocyte iron export."
+    },
+    {
+      "id": "q1206",
+      "selected": "B",
+      "reason": "Numerous elliptical erythrocytes with central pallor in an inherited, mildly hemolytic normocytic anemia support hereditary elliptocytosis."
+    },
+    {
+      "id": "q1207",
+      "selected": "A",
+      "reason": "High shear at the stenotic valve promotes loss of the largest von Willebrand multimers. Removing the stenosis reverses the high-shear adhesion defect."
+    },
+    {
+      "id": "q1208",
+      "selected": "D",
+      "reason": "Subacute cervical lymphadenopathy with reactive follicles, epithelioid histiocytes and monocytoid B cells after possible food exposure supports acquired toxoplasmosis."
+    },
+    {
+      "id": "q1209",
+      "selected": "B",
+      "reason": "Correcting 4% by the hematocrit ratio of 0.5 gives 2%; dividing by the maturation factor of two gives a production index of 1.0."
+    },
+    {
+      "id": "q1210",
+      "selected": "B",
+      "reason": "BH4 is needed for tyrosine and tryptophan hydroxylation. Correcting dietary phenylalanine alone leaves dopamine and serotonin synthesis impaired."
+    },
+    {
+      "id": "q1211",
+      "selected": "D",
+      "reason": "Slow voluntary left gaze can still be generated reflexly by the brain stem. An acute right frontal eye field lesion gives rightward preference and contralateral weakness."
+    },
+    {
+      "id": "q1212",
+      "selected": "C",
+      "reason": "Conditioning from the antagonist preserves the direct motor response but suppresses the later reflex through reciprocal inhibition of soleus motor neurons by a spinal interneuron."
+    },
+    {
+      "id": "q1213",
+      "selected": "E",
+      "reason": "Recurrent hair pulling with variable-length broken hairs, efforts to stop and social impairment supports trichotillomania."
+    },
+    {
+      "id": "q1214",
+      "selected": "B",
+      "reason": "Choroid plexus epithelium secretes cerebrospinal fluid. Inhibiting its carbonic anhydrase decreases secretion and lowers intracranial pressure."
+    },
+    {
+      "id": "q1215",
+      "selected": "B",
+      "reason": "A young child with a chronic limp, restricted hip internal rotation and a fragmented sclerotic femoral head epiphysis has Legg-Calvé-Perthes disease."
+    },
+    {
+      "id": "q1216",
+      "selected": "D",
+      "reason": "The posterior hip injury affects both tibial and common fibular distributions while sparing knee extension and thigh adduction. Their common parent is the sciatic nerve."
+    },
+    {
+      "id": "q1217",
+      "selected": "A",
+      "reason": "During the marked interval the stimulated muscle lengthens under sustained force. The unloaded passive preparation supplies little force, identifying active eccentric contraction."
+    },
+    {
+      "id": "q1218",
+      "selected": "B",
+      "reason": "Oxalate in spinach can bind calcium in an insoluble salt, reducing absorption despite equal calcium content and similar endocrine status."
+    },
+    {
+      "id": "q1219",
+      "selected": "A",
+      "reason": "Exercise-related right ventricular tachycardia, structural right ventricular dyskinesia/scar, anterior T inversion and a family history of early sudden death point to arrhythmogenic right ventricular cardiomyopathy."
+    },
+    {
+      "id": "q1220",
+      "selected": "A",
+      "reason": "Early cardiac denervation limits direct autonomic rate adjustments. Changes in circulating catecholamines produce a slower rise and recovery of heart rate."
+    },
+    {
+      "id": "q1221",
+      "selected": "D",
+      "reason": "The upper Doppler envelope reaches 4 m/s. The given simplified Bernoulli equation gives 4 × 4² = 64 mm Hg."
+    },
+    {
+      "id": "q1222",
+      "selected": "A",
+      "reason": "A shared cockatiel exposure with febrile atypical pneumonia and mild hepatitis supports psittacosis. The occupational and temporal pattern favors it over the alternatives."
+    },
+    {
+      "id": "q1223",
+      "selected": "B",
+      "reason": "Cooked meat supplies preformed creatinine that can transiently raise the serum concentration. Stable cystatin C and marker clearance support unchanged true filtration."
+    },
+    {
+      "id": "q1224",
+      "selected": "A",
+      "reason": "Glucose appears in the urine before whole-kidney reabsorption plateaus. Different individual-nephron thresholds produce the rounded transition or splay."
+    },
+    {
+      "id": "q1225",
+      "selected": "B",
+      "reason": "The actual diary shows an evening flow reduction on both work blocks with recovery during the off-work block; it does not identify the agent."
+    },
+    {
+      "id": "q1226",
+      "selected": "D",
+      "reason": "A functioning upper-pole ureter draining below the sphincter causes continuous leakage despite normal voluntary bladder voiding."
+    },
+    {
+      "id": "q1227",
+      "selected": "C",
+      "reason": "The actual micrograph shows a deep smooth mucosal recess; bland biliary lining favors a Rokitansky–Aschoff sinus."
+    },
+    {
+      "id": "q1228",
+      "selected": "E",
+      "reason": "Dysentery and rectal prolapse with bipolar-plugged barrel-shaped eggs are characteristic of Trichuris."
+    },
+    {
+      "id": "q1229",
+      "selected": "C",
+      "reason": "Alkaline processing hydrolyzes grain-bound niacin, increasing availability at the same total intake."
+    },
+    {
+      "id": "q1230",
+      "selected": "C",
+      "reason": "An anemic reticulocytotic twin and a polycythemic twin with divergent prenatal velocities but no major fluid discordance support chronic transfusion through small placental anastomoses."
+    },
+    {
+      "id": "q1231",
+      "selected": "D",
+      "reason": "Removal of the source is followed by rapid washout because intact PTH has a short plasma half-life."
+    },
+    {
+      "id": "q1232",
+      "selected": "D",
+      "reason": "Active radioiodine trapping localizes thyroid hormone production to ectopic thyroid tissue within the ovarian mass."
+    },
+    {
+      "id": "q1233",
+      "selected": "D",
+      "reason": "Longstanding cryptorchidism principally injures germ cells and causes seminiferous tubular atrophy."
+    },
+    {
+      "id": "q1234",
+      "selected": "A",
+      "reason": "Reduced release of glycerol as well as fatty acids after insulin rises supports suppressed intracellular triglyceride hydrolysis."
+    },
+    {
+      "id": "q1235",
+      "selected": "E",
+      "reason": "X-linked ichthyosis and the low estriol with available sulfated precursors indicate placental steroid sulfatase deficiency."
+    },
+    {
+      "id": "q1236",
+      "selected": "B",
+      "reason": "Choline supplies phosphatidylcholine for assembly/export of hepatic VLDL, providing a mechanism for reduced secretion and fatty liver."
+    },
+    {
+      "id": "q1237",
+      "selected": "B",
+      "reason": "Culture-negative prosthetic-valve endocarditis with sheep exposure and high phase I IgG points to C. burnetii."
+    },
+    {
+      "id": "q1238",
+      "selected": "C",
+      "reason": "The actual genotype display shows both distinct maternal alleles at every informative marker and no paternal-specific alleles, supporting regional maternal heterodisomy."
+    },
+    {
+      "id": "q1239",
+      "selected": "B",
+      "reason": "Extraction above 90% makes clearance sensitive to hepatic flow. Reduced flow lowers clearance and raises concentration at fixed infusion rate."
+    },
+    {
+      "id": "q1240",
+      "selected": "C",
+      "reason": "Missingness depends on the current unobserved outcome after conditioning on all observed variables, so it is missing not at random."
+    },
+    {
+      "id": "q1241",
+      "selected": "D",
+      "reason": "The rank-sum test compares unpaired ordinal outcomes without assuming equally spaced categories."
+    },
+    {
+      "id": "q1242",
+      "selected": "B",
+      "reason": "The emergency contact and designated health-care agent can be different people; a capable adult can appoint the friend as agent."
+    },
+    {
+      "id": "q1243",
+      "selected": "C",
+      "reason": "The physician addresses fear of abandonment, continues the relationship, and offers immediate symptom care and planned follow-up."
+    },
+    {
+      "id": "q1244",
+      "selected": "D",
+      "reason": "New numbness after an ankle injury warrants prompt repeat neurovascular assessment as the physician acknowledges and updates the waiting patient."
+    }
+  ]
+}
