@@ -7151,6 +7151,150 @@ function equivalenceIntervals1964() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="386" height="211" viewBox="0 0 386 211" role="img" aria-label="Intervals I, II and III span 1 to 4, minus 2 to 7, and 4 to 8 points. Equivalence margins at minus 5 and plus 5."><rect width="386" height="211" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#294652"><text x="14" y="23">Study</text><text x="192" y="23" text-anchor="middle">Estimated difference and 95% interval</text>' + margins + lines + ticks + '<text x="204" y="201" text-anchor="middle">Difference (symptom-scale points)</text></g></svg>';
 }
 
+function bloodCompartments2004() {
+  const b = [text(226, 18, 'Measured circulating compartments', {
+      size: 14,
+      bold: true
+    })],
+    y = v => 173 - 31 * v;
+  b.push(line(60, 173, 403, 173), line(60, 173, 60, 34), text(16, 104, 'Volume (L)', {
+    size: 11,
+    rotate: -90
+  }));
+  for (const v of [0, 1, 2, 3, 4]) b.push(line(56, y(v), 60, y(v)), text(52, y(v) + 3, String(v), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const [i, tag, vals] of [[0, 'Reference', [2, 3]], [1, 'A', [3.5, 3]], [2, 'B', [2, 1.7]]]) {
+    const x = 78 + i * 112;
+    vals.forEach((v, j) => b.push(rect(x + j * 31, y(v), 25, 173 - y(v), {
+      fill: j ? '#ddd' : '#333'
+    }), text(x + 12 + j * 31, y(v) - 5, v.toFixed(1), {
+      size: 10
+    })));
+    b.push(text(x + 28, 190, tag, {
+      size: 11,
+      bold: true
+    }));
+  }
+  b.push(rect(91, 204, 13, 10, {
+    fill: '#333'
+  }), text(110, 213, 'Red cells', {
+    size: 10,
+    anchor: 'start'
+  }), rect(227, 204, 13, 10, {
+    fill: '#ddd'
+  }), text(246, 213, 'Plasma', {
+    size: 10,
+    anchor: 'start'
+  }));
+  return doc(424, 229, b);
+}
+function auditoryCriterion2004() {
+  const b = [text(221, 19, 'Auditory detection', {
+      size: 14,
+      bold: true
+    })],
+    x = v => 68 + 287 * v,
+    y = v => 182 - 133 * v;
+  b.push(line(x(0), y(0), x(1), y(0)), line(x(0), y(0), x(0), y(1)), line(x(0), y(0), x(1), y(1), {
+    dash: '3 4',
+    stroke: '#999',
+    w: 1
+  }), text(19, 107, 'Hit probability', {
+    size: 11,
+    rotate: -90
+  }));
+  for (const v of [0, .25, .5, .75, 1]) {
+    b.push(line(x(v), y(0), x(v), y(0) + 3), text(x(v), y(0) + 16, String(v), {
+      size: 10
+    }), line(x(0) - 4, y(v), x(0), y(v)), text(x(0) - 6, y(v) + 3, String(v), {
+      size: 10,
+      anchor: 'end'
+    }));
+  }
+  const pts = [[0, 0], [.025, .20], [.10, .46], [.20, .63], [.35, .77], [.55, .89], [.78, .97], [1, 1]].map(([a, c]) => [x(a), y(c)]);
+  b.push(smooth(pts, {
+    w: 1.8
+  }));
+  for (const [l, a, c] of [['A', .10, .46], ['B', .35, .77]]) b.push(circle(x(a), y(c), 3.5, {
+    fill: '#222'
+  }), text(x(a) + 8, y(c) - 9, l, {
+    size: 12,
+    bold: true
+  }));
+  b.push(text(217, 221, 'False-alarm probability', {
+    size: 11
+  }));
+  return doc(410, 235, b);
+}
+
+function aorticCycleVolumes2004() {
+  const b = [text(221, 18, 'Integrated aortic volume per cycle', {
+      size: 14,
+      bold: true
+    })],
+    y = v => 133 - v * .91;
+  b.push(line(66, y(0), 387, y(0)), line(66, y(-50), 66, y(103)), text(16, 109, 'Volume (mL)', {
+    size: 11,
+    rotate: -90
+  }));
+  for (const v of [-40, -20, 0, 20, 40, 60, 80, 100]) b.push(line(62, y(v), 66, y(v)), text(59, y(v) + 3, String(v), {
+    size: 10,
+    anchor: 'end'
+  }));
+  b.push(rect(122, y(90), 65, y(0) - y(90), {
+    fill: '#555'
+  }), rect(255, y(0), 65, y(-36) - y(0), {
+    fill: '#ccc'
+  }), text(155, y(90) - 6, '+90', {
+    size: 11,
+    bold: true
+  }), text(287, y(-36) + 13, '−36', {
+    size: 11,
+    bold: true
+  }), text(155, 206, 'Antegrade', {
+    size: 11
+  }), text(288, 206, 'Retrograde', {
+    size: 11
+  }));
+  return doc(418, 221, b);
+}
+
+function pleuralCurves2004() {
+  const x = v => 66 + 480 * v,
+    y = v => 68 - 7 * v;
+  const grid = [2, 0, -4, -8, -12].map(v => '<path d="M66 ' + y(v) + ' H310" stroke="#dde3e7"/><text x="58" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  function line(values, color, dash, square) {
+    const coords = values.map((v, i) => x(i * .25) + ',' + y(v)).join(' ');
+    const markers = values.map((v, i) => square ? '<rect x="' + (x(i * .25) - 3) + '" y="' + (y(v) - 3) + '" width="6" height="6" fill="white" stroke="' + color + '"/>' : '<circle cx="' + x(i * .25) + '" cy="' + y(v) + '" r="3" fill="' + color + '"/>').join('');
+    return '<polyline points="' + coords + '" fill="none" stroke="' + color + '" stroke-width="2.5" stroke-dasharray="' + dash + '"/>' + markers;
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="385" height="223" viewBox="0 0 385 223" role="img" aria-label="Pleural pressure during drainage in two patients"><rect width="385" height="223" fill="white"/><g font-family="Arial, sans-serif" font-size="12" fill="#20333e"><text x="14" y="19" font-weight="bold">End-expiratory pleural pressure</text><text x="14" y="37">Pressure (cm H₂O)</text>' + grid + '<path d="M66 52 V164 H310" fill="none" stroke="#526773"/>' + line([2, .5, -1], '#385970', 'none', false) + line([2, -5, -12], '#8c4e27', '5 3', true) + '<text x="315" y="80">A (−1)</text><text x="315" y="156">B (−12)</text><text x="66" y="183" text-anchor="middle">0</text><text x="186" y="183" text-anchor="middle">0.25</text><text x="306" y="183" text-anchor="middle">0.50</text><text x="184" y="205" text-anchor="middle">Pleural volume removed (L)</text></g></svg>';
+}
+function insulinPanels2004() {
+  function panel(left, max, vals, title, color) {
+    const y = v => 164 - 100 * v / max;
+    const guides = [0, max / 2, max].map(v => '<path d="M' + left + ' ' + y(v) + ' h104" stroke="#dce3e6"/><text x="' + (left - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+    const bars = vals.map((v, i) => '<rect x="' + (left + 18 + 49 * i) + '" y="' + y(v) + '" width="23" height="' + (164 - y(v)) + '" fill="' + color + '"/><text x="' + (left + 29 + 49 * i) + '" y="' + (y(v) - 5) + '" text-anchor="middle">' + v + '</text><text x="' + (left + 29 + 49 * i) + '" y="183" text-anchor="middle">' + (i ? '4 h' : '1 h') + '</text>').join('');
+    return '<text x="' + (left + 50) + '" y="39" font-weight="bold" text-anchor="middle">' + title + '</text>' + guides + bars;
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="392" height="208" viewBox="0 0 392 208" role="img" aria-label="Total and free serum insulin after a meal"><rect width="392" height="208" fill="white"/><g font-family="Arial, sans-serif" font-size="12" fill="#20333e"><text x="14" y="18" font-weight="bold">Insulin concentration after a meal (μU/mL)</text>' + panel(49, 1000, [1000, 400], 'Total insulin', '#44697e') + panel(244, 50, [15, 50], 'Free insulin', '#95643f') + '<text x="196" y="201" text-anchor="middle">Time after meal</text></g></svg>';
+}
+
+function ribosomeDistribution2004() {
+  const names = ['Before', 'Time 1', 'Time 2'],
+    starts = [0, 3, 6],
+    vs = [12, 15, 16, 13, 15, 14, 16, 13, 15, 17, 14, 12];
+  const tracks = names.map((n, i) => {
+    const x = 92,
+      b = 63 + 48 * i;
+    const bars = vs.map((v, j) => '<rect x="' + (x + j * 20) + '" y="' + (b - (j < starts[i] ? 1 : v)) + '" height="' + (j < starts[i] ? 1 : v) + '" width="15" fill="#377488"/>').join('');
+    return '<text x="80" y="' + (b - 3) + '" text-anchor="end">' + n + '</text>' + bars + '<path d="M91 ' + (b + 1) + 'H328" stroke="#809497"/>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="385" height="219" viewBox="0 0 385 219" role="img" aria-label="Ribosomes occupy the whole coding region before the change. The first quarter then the first half lose occupancy, while downstream parts retain ribosomes."><rect width="385" height="219" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#294652"><text x="14" y="24">Ribosome occupancy by position on messenger RNA</text>' + tracks + '<text x="90" y="186">Start codon</text><text x="328" y="186" text-anchor="end">Stop codon</text><text x="208" y="208" text-anchor="middle">Position along coding region →</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -7431,6 +7575,12 @@ export const FIGURES = {
   'q1947-gas-tracing.svg': gasTracing1964,
   'q1959-cell-series.svg': alleleGroups1964,
   'q1960-intervals.svg': equivalenceIntervals1964,
+  'q1969-compartment-volumes.svg': bloodCompartments2004,
+  'q1971-auditory-operating-points.svg': auditoryCriterion2004,
+  'q1980-cycle-volumes.svg': aorticCycleVolumes2004,
+  'q1987-pleural-curves.svg': pleuralCurves2004,
+  'q1992-meal-study.svg': insulinPanels2004,
+  'q1999-occupancy.svg': ribosomeDistribution2004,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="229" viewBox="0 0 424 229" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="424" height="229" fill="#fff"/>
+<text x="226" y="18" text-anchor="middle" font-size="14" font-weight="bold">Measured circulating compartments</text>
+<line x1="60" y1="173" x2="403" y2="173" stroke="#000" stroke-width="1.5"/>
+<line x1="60" y1="173" x2="60" y2="34" stroke="#000" stroke-width="1.5"/>
+<text x="16" y="104" text-anchor="middle" font-size="11" transform="rotate(-90 16 104)">Volume (L)</text>
+<line x1="56" y1="173" x2="60" y2="173" stroke="#000" stroke-width="1.5"/>
+<text x="52" y="176" text-anchor="end" font-size="10">0</text>
+<line x1="56" y1="142" x2="60" y2="142" stroke="#000" stroke-width="1.5"/>
+<text x="52" y="145" text-anchor="end" font-size="10">1</text>
+<line x1="56" y1="111" x2="60" y2="111" stroke="#000" stroke-width="1.5"/>
+<text x="52" y="114" text-anchor="end" font-size="10">2</text>
+<line x1="56" y1="80" x2="60" y2="80" stroke="#000" stroke-width="1.5"/>
+<text x="52" y="83" text-anchor="end" font-size="10">3</text>
+<line x1="56" y1="49" x2="60" y2="49" stroke="#000" stroke-width="1.5"/>
+<text x="52" y="52" text-anchor="end" font-size="10">4</text>
+<rect x="78" y="111" width="25" height="62" fill="#333" stroke="#000" stroke-width="1.5"/>
+<text x="90" y="106" text-anchor="middle" font-size="10">2.0</text>
+<rect x="109" y="80" width="25" height="93" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="121" y="75" text-anchor="middle" font-size="10">3.0</text>
+<text x="106" y="190" text-anchor="middle" font-size="11" font-weight="bold">Reference</text>
+<rect x="190" y="64.5" width="25" height="108.5" fill="#333" stroke="#000" stroke-width="1.5"/>
+<text x="202" y="59.5" text-anchor="middle" font-size="10">3.5</text>
+<rect x="221" y="80" width="25" height="93" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="233" y="75" text-anchor="middle" font-size="10">3.0</text>
+<text x="218" y="190" text-anchor="middle" font-size="11" font-weight="bold">A</text>
+<rect x="302" y="111" width="25" height="62" fill="#333" stroke="#000" stroke-width="1.5"/>
+<text x="314" y="106" text-anchor="middle" font-size="10">2.0</text>
+<rect x="333" y="120.3" width="25" height="52.7" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="345" y="115.3" text-anchor="middle" font-size="10">1.7</text>
+<text x="330" y="190" text-anchor="middle" font-size="11" font-weight="bold">B</text>
+<rect x="91" y="204" width="13" height="10" fill="#333" stroke="#000" stroke-width="1.5"/>
+<text x="110" y="213" text-anchor="start" font-size="10">Red cells</text>
+<rect x="227" y="204" width="13" height="10" fill="#ddd" stroke="#000" stroke-width="1.5"/>
+<text x="246" y="213" text-anchor="start" font-size="10">Plasma</text>
+</svg>
