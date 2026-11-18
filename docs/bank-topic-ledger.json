@@ -5790,5 +5790,325 @@
   "diagnosis": "Planning a behavioral change with an adolescent",
   "concept": "Convert a self-selected goal into a specific first action",
   "asks": "communication"
+ },
+ {
+  "id": "q725",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Heat production in neonatal brown adipose tissue",
+  "concept": "In cold-stimulated neonatal brown adipocytes, uncoupling increases oxygen use and lowers ATP yield per oxygen consumed",
+  "asks": "finding"
+ },
+ {
+  "id": "q726",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glanzmann thrombasthenia",
+  "concept": "Preserved ristocetin agglutination with broadly absent aggregation identifies defective platelet integrin alpha-IIb beta-3",
+  "asks": "structure"
+ },
+ {
+  "id": "q727",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Factor XIII deficiency",
+  "concept": "Factor XIII stabilizes fibrin by covalent cross-linking after clot formation, allowing standard clot times to remain normal in deficiency",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q728",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "T-cell compartment of the normal spleen",
+  "concept": "Normal splenic T cells localize around the central arteriole in the periarteriolar lymphoid sheath",
+  "asks": "structure"
+ },
+ {
+  "id": "q729",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Waldenström macroglobulinemia",
+  "concept": "Hyperviscosity and lymphoplasmacytic marrow infiltration predict a monoclonal IgM band",
+  "asks": "finding"
+ },
+ {
+  "id": "q730",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary myelofibrosis",
+  "concept": "Teardrops, circulating marrow precursors and a dry aspirate predict reticulin fibrosis with atypical megakaryocytes",
+  "asks": "finding"
+ },
+ {
+  "id": "q731",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Internuclear ophthalmoplegia",
+  "concept": "An adduction deficit on horizontal gaze with intact convergence localizes to the ipsilateral medial longitudinal fasciculus",
+  "asks": "structure"
+ },
+ {
+  "id": "q732",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pyridoxine-dependent epilepsy",
+  "concept": "Pyridoxal phosphate supplies the cofactor for decarboxylation of glutamate to GABA",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q733",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Posterior canal benign paroxysmal positional vertigo",
+  "concept": "Brief vertigo and delayed torsional upbeating nystagmus on Dix-Hallpike testing identify posterior canal BPPV",
+  "asks": "finding"
+ },
+ {
+  "id": "q734",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Herpes zoster ophthalmicus",
+  "concept": "In ophthalmic zoster, vesicles at the nasal tip mark nasociliary involvement and increased risk of corneal disease",
+  "asks": "structure"
+ },
+ {
+  "id": "q735",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "concept": "An eccentric subarticular lytic mass in a skeletally mature adult predicts the osteoclast-like population of a giant cell tumor",
+  "asks": "finding",
+  "diagnosis": "Giant cell tumor of bone"
+ },
+ {
+  "id": "q736",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "concept": "A limp with referred knee pain in an adolescent with obesity points to obligatory external rotation as the affected hip is flexed in slipped capital femoral epiphysis",
+  "asks": "finding",
+  "diagnosis": "Slipped capital femoral epiphysis"
+ },
+ {
+  "id": "q737",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "concept": "Retrograde blood supply to the scaphoid makes the proximal pole ischemic after a waist fracture",
+  "asks": "cause",
+  "diagnosis": "Scaphoid waist fracture and osteonecrosis"
+ },
+ {
+  "id": "q738",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "concept": "Deficient tyrosinase reduces the conversion of tyrosine to DOPA during melanin synthesis within melanocytes",
+  "asks": "mechanism",
+  "diagnosis": "Tyrosinase-deficient oculocutaneous albinism"
+ },
+ {
+  "id": "q739",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "concept": "Phosphodiesterase 3 inhibition raises platelet cAMP and reduces vascular smooth muscle tone",
+  "asks": "drug-mechanism",
+  "diagnosis": "Cilostazol for intermittent claudication"
+ },
+ {
+  "id": "q740",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "concept": "Pericardial constriction limits right-sided filling when venous return rises with inspiration, producing jugular venous distention",
+  "asks": "mechanism",
+  "diagnosis": "Constrictive pericarditis with Kussmaul sign"
+ },
+ {
+  "id": "q741",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "concept": "Typical atrial flutter reflects macroreentry around the tricuspid annulus involving the cavotricuspid isthmus",
+  "asks": "mechanism",
+  "diagnosis": "Typical atrial flutter"
+ },
+ {
+  "id": "q742",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "concept": "The effective diastolic pressure gradient for LV subendocardial flow is estimated by aortic diastolic pressure minus LV end-diastolic pressure",
+  "asks": "calculation",
+  "diagnosis": "Diastolic coronary perfusion gradient"
+ },
+ {
+  "id": "q743",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "concept": "An obstructing central lung mass with bland neuroendocrine architecture and minimal mitotic activity suggests bronchial carcinoid",
+  "asks": "diagnosis",
+  "diagnosis": "Bronchial carcinoid tumor"
+ },
+ {
+  "id": "q744",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "concept": "Sloughed ischemic tissue from a renal papilla may obstruct the ureter and cause hematuria and colic",
+  "asks": "structure",
+  "diagnosis": "Renal papillary necrosis causing ureteral obstruction"
+ },
+ {
+  "id": "q745",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Oxygenation and whole-blood carbon dioxide transport",
+  "concept": "Haldane effect: oxygen removal increases carbon dioxide content at a fixed PCO2",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q746",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Staphylococcus saprophyticus cystitis",
+  "concept": "Coagulase-negative, novobiocin-resistant staphylococcus in uncomplicated cystitis is Staphylococcus saprophyticus",
+  "asks": "organism"
+ },
+ {
+  "id": "q747",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diffuse malignant pleural mesothelioma",
+  "concept": "Positive calretinin in diffuse malignant pleural mesothelioma",
+  "asks": "finding"
+ },
+ {
+  "id": "q748",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pharyngoesophageal pulsion diverticulum",
+  "concept": "Posterior hypopharyngeal pulsion diverticulum protrudes between thyropharyngeus and cricopharyngeus",
+  "asks": "structure"
+ },
+ {
+  "id": "q749",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Osmotic diarrhea due to dietary sorbitol",
+  "concept": "Large stool osmotic gap and fasting response identify sugar alcohol as cause of diarrhea",
+  "asks": "cause"
+ },
+ {
+  "id": "q750",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Impaired activation of pancreatic proteases",
+  "concept": "Brush-border enteropeptidase initiates protease digestion by activating trypsinogen",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q751",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient neonatal hyperinsulinemia after maternal hyperglycemia",
+  "concept": "Fetal beta-cell response to transplacental maternal glucose persists after cord clamping",
+  "asks": "finding"
+ },
+ {
+  "id": "q752",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endometrial response to luteal progesterone",
+  "concept": "Progesterone-dominant phase causes tortuous secretory endometrial glands",
+  "asks": "finding"
+ },
+ {
+  "id": "q753",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Painless postpartum thyroiditis",
+  "concept": "Painless transient thyrotoxicosis with low uptake after pregnancy identifies postpartum thyroiditis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q754",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent Müllerian duct derivatives in a 46,XY child",
+  "concept": "Normal male genitalia and persistent Müllerian derivatives localize defect to anti-Müllerian hormone signaling",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q755",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thyroid tests after starting oral estrogen",
+  "concept": "Steady-state free and total hormone concentrations with increased thyroxine-binding globulin",
+  "asks": "lab pattern"
+ },
+ {
+  "id": "q756",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute HIV infection before seroconversion",
+  "concept": "Identify the detectable component of a reactive combination screen before antibodies become detectable",
+  "asks": "test mechanism"
+ },
+ {
+  "id": "q757",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neonatal propionic acidemia",
+  "concept": "Trace a dietary amino acid to the propionyl-CoA pool in propionyl-CoA carboxylase deficiency",
+  "asks": "metabolic substrate"
+ },
+ {
+  "id": "q758",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lysosomal hydrolase mistargeting",
+  "concept": "A shared Golgi sorting defect redistributes multiple active hydrolases from fibroblasts to culture medium",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q759",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Systemic mastocytosis",
+  "concept": "Distinguish clonal mast-cell accumulation from other causes of episodic flushing",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q760",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Noninferiority trials of a shorter antibiotic course",
+  "concept": "Interpret a treatment-failure confidence interval against zero and a prespecified noninferiority margin",
+  "asks": "figure interpretation"
+ },
+ {
+  "id": "q761",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Agreement between two independent slide readers",
+  "concept": "Calculate the proportion of possible beyond-chance categorical agreement actually achieved",
+  "asks": "calculation"
+ },
+ {
+  "id": "q762",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Multiple concerns at a primary care visit",
+  "concept": "Invite the full agenda before jointly prioritizing a time-limited visit",
+  "asks": "physician response"
+ },
+ {
+  "id": "q763",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Request to exclude a student observer",
+  "concept": "Honor a patient’s limit on trainee participation while preserving her access to care",
+  "asks": "physician response"
+ },
+ {
+  "id": "q764",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Pneumonia in a patient with a do-not-resuscitate order",
+  "concept": "Explain the scope of a CPR order while supporting a separate treatment decision",
+  "asks": "physician response"
  }
 ]

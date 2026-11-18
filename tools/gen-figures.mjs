@@ -1871,6 +1871,228 @@ function countySurvey() {
   return doc(520, 360, [...ax.frame, ...counties.map(([walk, pressure]) => dot(ax.tx(walk), ax.ty(pressure), 4))]);
 }
 
+function plateletResponseTraces764() {
+  const elements = [],
+    reagents = ['ADP', 'Collagen', 'Ristocetin'];
+  const samples = ['Control', 'Patient'];
+  for (let j = 0; j < 3; j++) {
+    const left = 103 + j * 143;
+    elements.push(text(left + 49, 26, reagents[j], {
+      size: 16,
+      bold: true
+    }));
+    for (let i = 0; i < 2; i++) {
+      const top = 55 + 101 * i,
+        bottom = top + 62,
+        rises = i === 0 || j === 2;
+      elements.push(line(left, top, left, bottom), line(left, bottom, left + 109, bottom));
+      if (j === 0) elements.push(text(87, top + 30, samples[i], {
+        anchor: 'end',
+        bold: true
+      }));
+      const pts = [];
+      for (let t = 0; t <= 100; t++) {
+        const delay = j === 1 ? 29 : 17,
+          u = Math.max(0, t - delay);
+        const v = rises ? 44 * (1 - Math.exp(-u / 10)) ** 1.7 : 0;
+        pts.push([left + 3 + t, bottom - 4 - v]);
+      }
+      elements.push('<polyline fill="none" stroke="#111" stroke-width="2.1" points="' + pts.map(([x, y]) => x.toFixed(1) + ',' + y.toFixed(1)).join(' ') + '"/>');
+      const marker = left + 17;
+      elements.push('<path d="M ' + marker + ' ' + (bottom + 2) + ' l -3.5 5 h 7 Z" fill="#111"/>');
+    }
+  }
+  elements.push(text(15, 134, 'Light transmission', {
+    rotate: -90,
+    size: 13
+  }), text(304, 250, 'Time after addition of reagent →', {
+    size: 14
+  }), text(303, 273, '▲  Reagent added', {
+    size: 12
+  }));
+  return doc(527, 288, elements);
+}
+function splenicWhitePulp764() {
+  const elements = [],
+    ellipse = (x, y, rx, ry, fill, stroke = '#333') => '<ellipse cx="' + x + '" cy="' + y + '" rx="' + rx + '" ry="' + ry + '" fill="' + fill + '" stroke="' + stroke + '" stroke-width="1.5"/>';
+  const inWhitePulp = (x, y) => ((x - 276) / 90) ** 2 + ((y - 137) / 59) ** 2 < 1;
+  elements.push(rect(85, 43, 347, 186, {
+    fill: '#eee',
+    stroke: '#222'
+  }));
+  // Broad pale red-pulp field, interrupted by venous sinuses.
+  for (let j = 0; j < 5; j++) for (let i = 0; i < 7; i++) {
+    const x = 108 + 45 * i + j % 2 * 7,
+      y = 63 + j * 33;
+    if (!inWhitePulp(x, y)) elements.push(ellipse(x, y, 12, 3, '#fff', '#888'));
+  }
+  elements.push(ellipse(280, 135, 98, 70, '#f7f7f7'));
+  elements.push(ellipse(280, 135, 85, 57, '#a8a8a8', '#555'));
+  elements.push(ellipse(247, 125, 40, 40, '#777', '#333'), ellipse(243, 122, 23, 23, '#e4e4e4', '#555'));
+  elements.push(ellipse(316, 141, 12, 12, '#777', '#222'), ellipse(316, 141, 7, 7, '#fff', '#444'));
+  elements.push(rect(85, 43, 347, 10, {
+    fill: '#ccc',
+    stroke: '#222'
+  }));
+  const labelRegion = (lab, x, y, elbow, tx, ty, dir) => {
+    elements.push(text(x, y + 4, lab, {
+      size: 15,
+      bold: true,
+      anchor: dir === 'right' ? 'start' : 'end'
+    }));
+    const sx = dir === 'right' ? x - 5 : x + 5;
+    elements.push('<polyline points="' + sx + ',' + y + ' ' + elbow + ',' + y + ' ' + tx + ',' + ty + '" fill="none" stroke="#111" stroke-width="1.25"/>', circle(tx, ty, 2.1, {
+      fill: '#111',
+      w: 0.4
+    }));
+  };
+  labelRegion('D', 50, 68, 74, 130, 77, 'left'); // red pulp
+  labelRegion('B', 457, 68, 438, 329, 81, 'right'); // marginal zone
+  labelRegion('C', 50, 132, 125, 242, 124, 'left'); // germinal center
+  labelRegion('A', 457, 170, 435, 330, 159, 'right'); // periarteriolar sheath
+  labelRegion('E', 457, 34, 436, 402, 47, 'right'); // capsule
+  elements.push(text(328, 266, 'Central arteriole', {
+    size: 14
+  }));
+  elements.push('<polyline points="328,251 328,212 316,141" fill="none" stroke="#111" stroke-width="1.25"/>', circle(316, 141, 2, {
+    fill: '#111',
+    w: 0.4
+  }));
+  return doc(511, 281, elements);
+}
+
+function distalFemurLesion() {
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="472" height="352" viewBox="0 0 472 352"><rect width="472" height="352" fill="white"/>
+  <g stroke="#292929" stroke-width="2.6" stroke-linejoin="round" fill="#ddd">
+  <path d="M185 14L187 82Q188 116 171 150Q159 174 141 187Q125 198 128 220Q131 239 153 247Q175 255 197 245Q216 236 228 238Q244 240 256 247Q280 258 305 246Q323 236 324 217Q324 198 309 186Q286 165 277 143Q264 113 267 79L269 14"/>
+  <path d="M133 271Q167 258 200 264L214 268L228 257L242 268Q275 258 309 270Q315 276 305 284Q281 301 269 337L186 337Q179 305 149 291Q132 284 133 271Z"/>
+  <path d="M322 282Q334 270 345 280Q355 291 341 297L331 336L320 336L327 301Q315 296 322 282Z"/>
+  </g>
+  <g fill="none" stroke="#909090" stroke-width="1.4">
+  <path d="M196 14L197 88Q195 122 180 153M258 14L257 82Q255 110 266 143M147 275Q176 272 196 274M252 275Q273 269 300 275"/>
+  <path d="M140 225Q156 246 179 240M196 244Q211 230 226 231Q246 231 263 244M276 246Q298 249 313 232"/>
+  </g>
+  <path d="M264 166Q278 161 290 177Q296 181 303 189Q316 199 316 216Q318 230 303 237Q284 249 267 238Q258 230 253 213Q248 193 251 181Q254 170 264 166Z" fill="white" stroke="#565656" stroke-width="1.7"/>
+  <g fill="none" stroke="#999" stroke-width="1.2"><path d="M253 180Q269 184 272 200Q283 204 298 197M272 200Q263 211 263 229M298 197Q302 207 314 212M280 237Q282 222 294 217"/></g>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#222"><text x="53" y="79">Femur</text><path d="M106 74H184" fill="none" stroke="#333"/><text x="72" y="312">Tibia</text><path d="M110 308H180" fill="none" stroke="#333"/><text x="362" y="314">Fibula</text><path d="M360 309H334" fill="none" stroke="#333"/></g></svg>\n`;
+}
+function flutterRhythmStrip() {
+  const x0 = 44,
+    unit = 142,
+    baseline = 108,
+    len = 3.6;
+  const atrialPhase = [[0, 6], [0.16, 5], [0.36, 2], [0.60, -5], [0.78, -14], [0.84, -13], [0.91, 4], [1, 6]];
+  const vent = [[0, 0], [0.018, -3], [0.039, 42], [0.057, -8], [0.074, 0], [0.12, 0], [0.17, 4], [0.21, 5], [0.25, 0], [0.60, 0]];
+  const linear = (pairs, t) => {
+    let i = 1;
+    while (i < pairs.length - 1 && pairs[i][0] < t) i++;
+    const a = pairs[i - 1],
+      b = pairs[i];
+    return a[1] + (b[1] - a[1]) * (t - a[0]) / (b[0] - a[0]);
+  };
+  const point = t => {
+    const f = linear(atrialPhase, t % 0.20 / 0.20),
+      v = linear(vent, (t + 0.47) % 0.60);
+    return (x0 + unit * t).toFixed(2) + ' ' + (baseline - f - v).toFixed(2);
+  };
+  let path = 'M' + point(0);
+  for (let i = 1; i <= 1080; i++) path += 'L' + point(len * i / 1080);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="590" height="196" viewBox="0 0 590 196"><rect width="590" height="196" fill="white"/>
+  <g stroke="#e5e5e5" stroke-width="0.7">${Array.from({
+    length: 91
+  }, (_, i) => `<path d="M${x0 + i * unit / 25} 35V143"/>`).join('')}${Array.from({
+    length: 19
+  }, (_, i) => `<path d="M44 ${35 + i * 6}H556"/>`).join('')}</g>
+  <path d="${path}" fill="none" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="16" fill="#191919"><text x="12" y="111">II</text><path d="M66 152v7h142v-7" fill="none" stroke="#222" stroke-width="1.5"/><text x="137" y="181" text-anchor="middle">1 second</text></g></svg>\n`;
+}
+
+function carbonDioxideContent() {
+  const xForTension = p => 103 + (p - 20) * 7,
+    yForContent = c => 250 - (c - 34) * 7.1;
+  const label = (a, b, s, t = 'middle') => `<text x="${a}" y="${b}" text-anchor="${t}">${s}</text>`;
+  const trace = (pts, dash = '') => `<path d="M ${pts.map(([p, c]) => xForTension(p) + ' ' + yForContent(c)).join(' L ')}" fill="none" stroke="#151515" stroke-width="3" ${dash}/>`;
+  const upperCurve = [[22, 39.2], [25, 41.2], [30, 44.1], [35, 46.7], [40, 49.1], [45, 51.3], [50, 53.4], [55, 55.3], [60, 57.1], [65, 58.9], [70, 60.5], [75, 62.1]];
+  const lowerCurve = upperCurve.map(([p, c]) => [p, c - 3.9]);
+  const xTicks = [20, 30, 40, 50, 60, 70].map(p => `<path d="M ${xForTension(p)} 250 v 6"/>${label(xForTension(p), 277, p)}`).join('');
+  const yTicks = [35, 40, 45, 50, 55, 60, 65].map(c => `<path d="M 97 ${yForContent(c)} h 6"/>${label(89, yForContent(c) + 5, c, 'end')}`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="580" height="340" viewBox="0 0 580 340"><rect width="580" height="340" fill="#fff"/><style>text{font:16px Arial,Helvetica,sans-serif;fill:#111;stroke:none}path{stroke:#222;fill:none}</style><path d="M 103 24 V 250 H 505" stroke-width="2"/>${xTicks}${yTicks}${trace(upperCurve)}${trace(lowerCurve, 'stroke-dasharray="8 5"')}${label(502, yForContent(62.1) + 3, 'R', 'start')}${label(502, yForContent(58.2) + 5, 'S', 'start')}${label(309, 315, 'Carbon dioxide tension (mm Hg)')}<text transform="translate(30 145) rotate(-90)" text-anchor="middle">Total CO₂ (mL/dL blood)</text></svg>\n`;
+}
+function ovarianSteroidCycle() {
+  const xForDay = d => 93 + d * 14.1,
+    yForPercent = h => 253 - h * 1.6;
+  const estradiol = [54, 56, 58, 60, 57, 51, 42, 32, 22, 17, 16, 17, 20, 25, 30, 36, 45, 58, 81, 100, 65, 34, 30, 34, 40, 44, 47, 51, 54];
+  const progesterone = [79, 90, 97, 100, 98, 84, 67, 40, 18, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 6, 10, 16, 23, 33, 47, 61, 71, 79];
+  const trace = (h, dash = '') => `<path d="M ${h.map((v, i) => xForDay(i).toFixed(1) + ' ' + yForPercent(v).toFixed(1)).join(' L ')}" stroke="#141414" fill="none" stroke-width="3" ${dash}/>`;
+  const tickLabel = (a, b, s, t = 'middle') => `<text x="${a}" y="${b}" text-anchor="${t}">${s}</text>`;
+  const xTicks = [0, 7, 14, 21, 28].map(d => `<path d="M ${xForDay(d)} 253 v 6"/>${tickLabel(xForDay(d), 280, d)}`).join('');
+  const yTicks = [0, 25, 50, 75, 100].map(h => `<path d="M 87 ${yForPercent(h)} h 6"/>${tickLabel(79, yForPercent(h) + 5, h, 'end')}`).join('');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="540" height="333" viewBox="0 0 540 333"><rect width="540" height="333" fill="#fff"/><style>text{font:15px Arial,Helvetica,sans-serif;fill:#111;stroke:none}path{stroke:#222;fill:none}</style><path d="M 82 28 h 38" stroke-width="3"/>${tickLabel(130, 33, 'Estradiol', 'start')}<path d="M 257 28 h 38" stroke-width="3" stroke-dasharray="7 5"/>${tickLabel(307, 33, 'Progesterone', 'start')}<rect x="${xForDay(1)}" y="75" width="${xForDay(4) - xForDay(1)}" height="178" fill="#d8d8d8"/>${tickLabel(xForDay(2.5), 64, 'Biopsy')}<path d="M 93 75 V 253 H 497" stroke-width="2"/>${xTicks}${yTicks}${trace(estradiol)}${trace(progesterone, 'stroke-dasharray="7 5"')}${tickLabel(299, 313, 'Days since first sample')}<text transform="translate(29 169) rotate(-90)" text-anchor="middle">Percentage of own peak</text></svg>\n`;
+}
+
+// Enzyme activity is measured in the same units across both compartments.
+function enzymeDistribution764() {
+  const panels = [{
+    x: 72,
+    title: 'Inside cells',
+    values: [[100, 16], [100, 12], [100, 20]]
+  }, {
+    x: 350,
+    title: 'Culture medium',
+    values: [[8, 89], [7, 92], [10, 86]]
+  }];
+  const body = ['<text x="35" y="20" font-size="14">Enzyme activity (units per culture)</text>', '<rect x="175" y="234" width="13" height="13" fill="white" stroke="black"/><text x="195" y="246">Control</text>', '<rect x="296" y="234" width="13" height="13" fill="#555" stroke="black"/><text x="316" y="246">Patient</text>'];
+  for (const {
+    x,
+    title,
+    values
+  } of panels) {
+    body.push(`<text x="${x + 84}" y="48" text-anchor="middle" font-weight="bold">${title}</text>`);
+    for (const tick of [0, 50, 100]) {
+      const y = 192 - 1.2 * tick;
+      body.push(`<path d="M${x - 4} ${y}h176" stroke="#bbb"/><text x="${x - 9}" y="${y + 4}" text-anchor="end">${tick}</text>`);
+    }
+    values.forEach(([control, patient], i) => {
+      const left = x + 16 + 54 * i;
+      for (const [offset, v, fill] of [[0, control, 'white'], [18, patient, '#555']]) {
+        body.push(`<rect x="${left + offset}" y="${192 - 1.2 * v}" width="16" height="${1.2 * v}" fill="${fill}" stroke="black"/>`);
+      }
+      body.push(`<text x="${left + 17}" y="212" text-anchor="middle">${['I', 'II', 'III'][i]}</text>`);
+    });
+  }
+  return doc(570, 264, body);
+}
+function trialMargins764() {
+  const xForDifference = v => 244 + 21 * v;
+  const body = [line(xForDifference(0), 31, xForDifference(0), 195, {
+    stroke: '#888',
+    dash: '3 3'
+  }), line(xForDifference(4), 31, xForDifference(4), 195, {
+    stroke: '#666',
+    dash: '8 4'
+  }), text(22, 23, 'Trial', {
+    anchor: 'start',
+    bold: true
+  })];
+  const estimates = [[-7, -2, -4.5], [-5, 2, -1.5], [-2, 6, 2], [1, 7, 4], [6, 10, 8]];
+  estimates.forEach(([lo, hi, est], i) => {
+    const y = 48 + 32 * i;
+    body.push(text(34, y + 4, String.fromCharCode(65 + i)), line(xForDifference(lo), y, xForDifference(hi), y, {
+      w: 2
+    }), line(xForDifference(lo), y - 5, xForDifference(lo), y + 5), line(xForDifference(hi), y - 5, xForDifference(hi), y + 5), circle(xForDifference(est), y, 3, {
+      fill: '#222'
+    }));
+  });
+  body.push(line(xForDifference(-8), 199, xForDifference(10), 199));
+  for (let tick = -8; tick <= 10; tick += 2) {
+    body.push(line(xForDifference(tick), 199, xForDifference(tick), 205), text(xForDifference(tick), 221, String(tick)));
+  }
+  body.push(text(272, 246, 'Failure rate, shorter minus standard (percentage points)', {
+    bold: true
+  }));
+  return doc(528, 262, body);
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -1956,6 +2178,14 @@ export const FIGURES = {
   'q711-placental-position.svg': placentalPosition,
   'q717-time-course.svg': rasTimeCourse,
   'q721-county-survey.svg': countySurvey,
+  'q726-platelet-traces.svg': plateletResponseTraces764,
+  'q728-splenic-section.svg': splenicWhitePulp764,
+  'q735-femoral-lesion.svg': distalFemurLesion,
+  'q741-atrial-rhythm.svg': flutterRhythmStrip,
+  'q745-gas-content.svg': carbonDioxideContent,
+  'q752-ovarian-hormones.svg': ovarianSteroidCycle,
+  'q758-enzyme-distribution.svg': enzymeDistribution764,
+  'q760-trial-estimates.svg': trialMargins764,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

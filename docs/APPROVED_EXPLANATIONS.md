@@ -1,11 +1,20 @@
 # Approved explanation content
 
+**q725–q764 ready for review, November 17, 2026 (Pacific).** All 40 new questions
+have complete draft explanations in a single reading sheet. The 326 statement
+checks include 183 printed First Aid 2026 page references and 143 notes covering
+other sources or inferences from the case or exhibit. Generate the sheet with
+`node tools/draft-explanations.mjs sheet`. The development bank contains 764
+questions, 220 approved explanations and these 40 drafts. Another 504 questions
+are awaiting their first approved explanation outside this batch.
+
 **q685–q724 approved, November 17, 2026 (Pacific).** Logan Nye approved the
 40 explanations as a single batch on November 18 at 00:29:49.707 UTC and
 asked for release. He reviewed the reading sheet generated from PR #109 at
 `5569ac9`. The manifest records the full reviewed commit and sheet SHA-256.
-It now contains 220 approved explanations for 724 questions. The remaining
-504 have no approved explanation. The batch includes 351 statement checks,
+Production readback after the PR #109 release confirmed 724 live questions
+and 220 approved explanations, including all 40 in that batch. At that release
+504 questions had no approved explanation. The batch includes 351 statement checks,
 249 with a printed First Aid 2026 page and 102 with explanatory notes.
 
 **Earlier production load, 2026-11-17:** 180 of the bank's 684 questions have an approved

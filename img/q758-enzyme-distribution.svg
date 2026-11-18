@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="264" viewBox="0 0 570 264" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="570" height="264" fill="#fff"/>
+<text x="35" y="20" font-size="14">Enzyme activity (units per culture)</text>
+<rect x="175" y="234" width="13" height="13" fill="white" stroke="black"/><text x="195" y="246">Control</text>
+<rect x="296" y="234" width="13" height="13" fill="#555" stroke="black"/><text x="316" y="246">Patient</text>
+<text x="156" y="48" text-anchor="middle" font-weight="bold">Inside cells</text>
+<path d="M68 192h176" stroke="#bbb"/><text x="63" y="196" text-anchor="end">0</text>
+<path d="M68 132h176" stroke="#bbb"/><text x="63" y="136" text-anchor="end">50</text>
+<path d="M68 72h176" stroke="#bbb"/><text x="63" y="76" text-anchor="end">100</text>
+<rect x="88" y="72" width="16" height="120" fill="white" stroke="black"/>
+<rect x="106" y="172.8" width="16" height="19.2" fill="#555" stroke="black"/>
+<text x="105" y="212" text-anchor="middle">I</text>
+<rect x="142" y="72" width="16" height="120" fill="white" stroke="black"/>
+<rect x="160" y="177.6" width="16" height="14.399999999999999" fill="#555" stroke="black"/>
+<text x="159" y="212" text-anchor="middle">II</text>
+<rect x="196" y="72" width="16" height="120" fill="white" stroke="black"/>
+<rect x="214" y="168" width="16" height="24" fill="#555" stroke="black"/>
+<text x="213" y="212" text-anchor="middle">III</text>
+<text x="434" y="48" text-anchor="middle" font-weight="bold">Culture medium</text>
+<path d="M346 192h176" stroke="#bbb"/><text x="341" y="196" text-anchor="end">0</text>
+<path d="M346 132h176" stroke="#bbb"/><text x="341" y="136" text-anchor="end">50</text>
+<path d="M346 72h176" stroke="#bbb"/><text x="341" y="76" text-anchor="end">100</text>
+<rect x="366" y="182.4" width="16" height="9.6" fill="white" stroke="black"/>
+<rect x="384" y="85.2" width="16" height="106.8" fill="#555" stroke="black"/>
+<text x="383" y="212" text-anchor="middle">I</text>
+<rect x="420" y="183.6" width="16" height="8.4" fill="white" stroke="black"/>
+<rect x="438" y="81.60000000000001" width="16" height="110.39999999999999" fill="#555" stroke="black"/>
+<text x="437" y="212" text-anchor="middle">II</text>
+<rect x="474" y="180" width="16" height="12" fill="white" stroke="black"/>
+<rect x="492" y="88.8" width="16" height="103.2" fill="#555" stroke="black"/>
+<text x="491" y="212" text-anchor="middle">III</text>
+</svg>
