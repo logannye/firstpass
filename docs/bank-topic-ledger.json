@@ -21790,5 +21790,325 @@
   "diagnosis": "Distinguishing a greeting preference from consent to physical examination",
   "concept": "Invite the patient to specify acceptable examination contact without inferring a broad prohibition from a declined handshake",
   "asks": "seeking the patient’s preferences before examining"
+ },
+ {
+  "id": "q2725",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prenatal sensory learning and complementary feeding",
+  "concept": "Use the timing of maternal food-flavor exposure and matched postnatal diets to distinguish prenatal familiarization from reinforcement during complementary feeding",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2726",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hereditary erythrocyte pyrimidine 5′-nucleotidase deficiency",
+  "concept": "Recognize a red-cell RNA breakdown defect from lifelong hemolysis, coarse punctate inclusions and intracellular pyrimidine nucleotide accumulation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2727",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bacterial sepsis transmitted by a platelet component",
+  "concept": "Differentiate bacterial contamination of a transfused platelet unit from cytokine-associated fever and hemolysis using the timing, shock and matched recipient and residual-product microbiology",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2728",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diurnal periodicity of Loa loa microfilaremia",
+  "concept": "Predict the relative sensitivity of daytime and nighttime blood examination for a confirmed Loa loa infection using the diurnal variation in circulating microfilariae",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2729",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early erythroid recovery reflected by immature reticulocyte fraction",
+  "concept": "Use the time order of an immature reticulocyte fraction and absolute reticulocyte count rather than a single percentage to identify early marrow recovery",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2730",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Deficiency of a circulating plasmin inhibitor",
+  "concept": "Infer loss of normal plasmin neutralization from excess lysis of normal preformed fibrin in patient plasma despite intact fibrin polymerization and factor XIII crosslinking",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2731",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cerebral folate transport deficiency",
+  "concept": "Interpret severe isolated CSF folate depletion in a child with adequate nutrient intake and normal circulating folate to localize defective delivery across the blood–CSF barrier",
+  "asks": "localization"
+ },
+ {
+  "id": "q2732",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital amusia",
+  "concept": "Separate selective difficulty processing pitch relations in melodies from peripheral hearing loss, language comprehension deficits and primary rhythm processing impairment",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2733",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prepulse inhibition of the startle response",
+  "concept": "Quantify attenuation relative to the startle-alone response and distinguish deficient sensorimotor gating from failure to generate the underlying blink",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2734",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Classical ocular bobbing with horizontal gaze palsy",
+  "concept": "Localize a sudden coma with absent horizontal reflex gaze and quick downward conjugate movements followed by a slow upward drift",
+  "asks": "localization"
+ },
+ {
+  "id": "q2735",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sleep inertia following abrupt awakening",
+  "concept": "Distinguish a transient performance decrement tied to the sleep-to-wake transition from sustained circadian sleepiness at the same clock time",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2736",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extracellular dietary buffering during high-intensity exercise",
+  "concept": "Infer the directional change in the extracellular gradient for acid efflux using matched resting muscle pH, blood pH and directly measured intrinsic muscle buffering",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2737",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Selenosis associated with a dietary supplement",
+  "concept": "Distinguish excessive selenium exposure from other nutrition-related causes of a temporally clustered combination of gastrointestinal illness, hair loss and nail dystrophy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2738",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Gianotti–Crosti syndrome after viral illness",
+  "concept": "Identify a symmetric persistent monomorphic papular eruption with a characteristic distribution following viral illness in childhood",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2739",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Force and excursion of a flexor tendon after pulley disruption",
+  "concept": "Use a measured flexor tendon moment arm to predict both force for a fixed joint torque and tendon excursion for the same small angular rotation",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2740",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peripheral amplification of arterial pulse pressure",
+  "concept": "Distinguish large-artery pulse amplification from a steady pressure gradient using simultaneous central and peripheral measurements with comparable mean pressures",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2741",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Resistance to venous return with fixed mean systemic filling pressure",
+  "concept": "Infer the change in effective resistance from the slopes of two venous-return plots and independently read the no-flow pressure",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2742",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sampling error in a Fick estimate of systemic output",
+  "concept": "Calculate the relative error caused by substituting an oxygen-rich regional venous stream for mixed venous blood in a steady-state Fick measurement",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2743",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Regional pulmonary venous obstruction after atrial fibrillation ablation",
+  "concept": "Localize unilateral postcapillary congestion using a regional wedge pressure gradient, preserved opposite wedge pressure and remote left atrial ablation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2744",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Venous pulsations producing a site-specific pulse-oximetry artifact",
+  "concept": "Infer contamination of the pulsatile optical signal rather than systemic dyshemoglobinemia from posture-dependent forehead desaturation, normal finger readings and simultaneous arterial co-oximetry",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2745",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Idiopathic pulmonary hemosiderosis",
+  "concept": "Recognize isolated recurrent bland alveolar hemorrhage as the cause of severe iron deficiency in a child after exclusion of renal, cardiac and immune disease",
+  "asks": "identify the chronic pulmonary disease"
+ },
+ {
+  "id": "q2746",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peritoneal reabsorption of urinary creatinine after bladder rupture",
+  "concept": "Infer a nonfiltration explanation for the sharp serum creatinine rise after urine enters the peritoneal cavity",
+  "asks": "explain apparent renal dysfunction"
+ },
+ {
+  "id": "q2747",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "PAX2-associated congenital abnormalities of kidney and optic nerve",
+  "concept": "Identify a shared developmental regulator from dominantly inherited optic nerve dysplasia and renal hypodysplasia",
+  "asks": "identify a developmental gene"
+ },
+ {
+  "id": "q2748",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective failure of upper esophageal sphincter relaxation during gas reflux",
+  "concept": "Use direction-specific manometric responses to recognize failed retrograde upper sphincter opening despite normal swallow relaxation",
+  "asks": "interpret paired pressure traces"
+ },
+ {
+  "id": "q2749",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postprandial net glucose balance across the two hepatic inflows",
+  "concept": "Compute net hepatic glucose uptake after a meal from the flow-weighted dual inflow and hepatic vein efflux",
+  "asks": "calculate net nutrient uptake"
+ },
+ {
+  "id": "q2750",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Colonic malakoplakia",
+  "concept": "Pair the diagnosis of a mineralizing histiocytic lesion with the process by which intracellular bacterial remnants accumulate",
+  "asks": "diagnose a biopsy finding"
+ },
+ {
+  "id": "q2751",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Obstructed hemivagina with uterine duplication",
+  "concept": "Relate regular outward menses and recurrent unilateral hematocolpos to separately draining uterine and vaginal channels",
+  "asks": "identify the configuration of the outflow tracts"
+ },
+ {
+  "id": "q2752",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Implantation in a previous cesarean incision",
+  "concept": "Use the position of an early sac relative to the endometrial cavity, anterior wall, bladder and cervix to identify the implantation bed and threatened tissue barrier",
+  "asks": "interpret the implantation site"
+ },
+ {
+  "id": "q2753",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Central diabetes insipidus unmasked by glucocorticoid replacement",
+  "concept": "Explain why replacing cortisol reveals a previously obscured inability to concentrate urine in hypothalamic-pituitary disease",
+  "asks": "interpret a change in water handling"
+ },
+ {
+  "id": "q2754",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preferential uterine delivery of vaginal progesterone",
+  "concept": "Infer a route-dependent uterine-to-systemic exposure difference from paired endometrial and circulating progesterone measurements",
+  "asks": "interpret hormone delivery to a target tissue"
+ },
+ {
+  "id": "q2755",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Placental chorioangioma with a fetal arterial supply",
+  "concept": "Identify a vascular placental tumor from an organized fetal arterial feeder and signs of a fetal shunt",
+  "asks": "diagnosis of a placental mass"
+ },
+ {
+  "id": "q2756",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Methionine-derived methyl groups in hepatic phosphatidylcholine synthesis",
+  "concept": "Identify the activated carrier used for sequential methylation of a phospholipid head group when direct dietary choline incorporation is experimentally separated",
+  "asks": "source of methyl groups in phospholipid synthesis"
+ },
+ {
+  "id": "q2757",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Displacement of unconjugated bilirubin from albumin",
+  "concept": "Predict the immediate unbound fraction and total bilirubin after addition of a competing drug to a closed neonatal serum specimen",
+  "asks": "total and unbound analyte after a binding interaction"
+ },
+ {
+  "id": "q2758",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Single-turnover direct repair of alkylated guanine",
+  "concept": "Infer stoichiometric transfer from a fixed endpoint repair capacity, persistent labeling of the repair protein and restoration by fresh protein",
+  "asks": "molecular DNA repair reaction"
+ },
+ {
+  "id": "q2759",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective blockade of intestinal lymphocyte homing",
+  "concept": "Map selective loss of MAdCAM-1 adhesion and preserved VCAM-1 adhesion to the targeted integrin heterodimer",
+  "asks": "cell-surface target of an antiadhesion therapy"
+ },
+ {
+  "id": "q2760",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Observed false discovery proportion in a simulated testing panel",
+  "concept": "Distinguish the fraction of rejected hypotheses that are false positives from the per-null rejection fraction and power",
+  "asks": "two error summaries from multiple tests"
+ },
+ {
+  "id": "q2761",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing stratified and one-stage cluster sampling from the same roster",
+  "concept": "Identify sampling units from selection patterns across and within clinics when all observations from selected groups are included",
+  "asks": "classification of two survey designs"
+ },
+ {
+  "id": "q2762",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining active surveillance with curative treatment still available",
+  "concept": "Distinguish scheduled surveillance for favorable localized prostate cancer from treatment deferred until symptoms or closure of cancer follow-up",
+  "asks": "response to a patient considering cancer surveillance"
+ },
+ {
+  "id": "q2763",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Planning insulin timing across time zones",
+  "concept": "Translate the itinerary and usual basal and mealtime insulin schedule into individualized written travel instructions that avoid overlapping or omitted doses",
+  "asks": "counseling before a time-zone change"
+ },
+ {
+  "id": "q2764",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining a decision to stop routine inpatient phlebotomy",
+  "concept": "Use clinical stability and specific triggers for retesting to address fear that foregoing routine daily blood tests means reduced bedside monitoring",
+  "asks": "response about hospital monitoring"
  }
 ]

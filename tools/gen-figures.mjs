@@ -9970,6 +9970,234 @@ function twoCurves2724() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="371" height="226" viewBox="0 0 371 226"><rect width="371" height="226" fill="white"/><g font-family="Arial,sans-serif" fill="#243a42" font-size="11"><text x="16" y="16" font-weight="bold" font-size="14">Threshold performance in the validation cohort</text><path d="M59 31 h20" stroke="#175979" stroke-width="3"/><text x="84" y="35">P</text><path d="M123 31 h20" stroke="#98582e" stroke-width="3" stroke-dasharray="5,3"/><text x="148" y="35">Q</text>' + ticks.map(t => '<path d="M48 ' + y(t) + ' H330 M' + x(t) + ' 45 V181" stroke="#e2e7ea"/><text x="41" y="' + (y(t) + 3) + '" text-anchor="end">' + t.toFixed(1) + '</text><text x="' + x(t) + '" y="196" text-anchor="middle">' + t.toFixed(1) + '</text>').join('') + '<path d="M50 44 V179 H331" fill="none" stroke="#2b424d"/><path d="M' + x(.10) + ' 45 V179" stroke="#75858d" stroke-dasharray="2,3"/><text x="' + x(.10) + '" y="211" text-anchor="middle">0.10</text><path d="' + line(p) + '" stroke="#175979" stroke-width="2.8" fill="none"/><path d="' + line(q) + '" stroke="#98582e" stroke-dasharray="5,3" stroke-width="2.8" fill="none"/><text x="200" y="220" text-anchor="middle">False-positive fraction</text><text transform="translate(13,121) rotate(-90)" text-anchor="middle">Sensitivity</text></g></svg>';
 }
 
+function reticRecovery2764() {
+  const b = [text(284, 22, 'Serial blood reticulocyte measurements', {
+    size: 16,
+    bold: true
+  })];
+  for (const [k, values, max, step, caption] of [[0, [6, 6, 7, 23], 30, 5, 'Absolute count (10⁹/L)'], [1, [8, 8, 35, 48], 60, 10, 'Immature fraction (%)']]) {
+    const left = 48 + 279 * k,
+      X = i => left + 20 + 55 * i,
+      Y = v => 214 - v / max * 146;
+    b.push(text(left + 98, 46, caption, {
+      size: 13,
+      bold: true
+    }));
+    for (let n = 0; n <= max; n += step) b.push(line(left, Y(n), left + 205, Y(n), {
+      stroke: '#ddd',
+      w: 1
+    }), text(left - 7, Y(n) + 3, n, {
+      anchor: 'end',
+      size: 10
+    }));
+    b.push(line(left, Y(max), left, Y(0)), line(left, Y(0), left + 205, Y(0)));
+    values.forEach((v, i) => {
+      if (i) b.push(line(X(i - 1), Y(values[i - 1]), X(i), Y(v), {
+        w: 2
+      }));
+      b.push(circle(X(i), Y(v), 3.8, {
+        fill: '#164d60'
+      }), text(X(i), Y(v) - 9, v, {
+        size: 11
+      }), text(X(i), 231, i + 1, {
+        size: 11
+      }));
+    });
+    b.push(text(left + 101, 250, 'Sampling day', {
+      size: 12
+    }));
+  }
+  return doc(561, 265, b);
+}
+function blinkModulation2764() {
+  const b = [text(236, 23, 'Mean evoked blink amplitude', {
+      size: 16,
+      bold: true
+    })],
+    y = v => 214 - v * 1.35;
+  for (let n = 0; n <= 100; n += 20) b.push(line(75, y(n), 419, y(n), {
+    stroke: '#ddd',
+    w: 1
+  }), text(66, y(n) + 4, n, {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(line(75, y(110), 75, y(0)), line(75, y(0), 419, y(0)), text(21, 142, 'Response (units)', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const [i, v] of [[0, [100, 50]], [1, [100, 90]]]) {
+    for (const [j, a] of v.entries()) {
+      const x = 113 + 165 * i + 41 * j;
+      b.push(rect(x, y(a), 34, y(0) - y(a), {
+        fill: j ? '#596f79' : '#dfebed'
+      }), text(x + 17, y(a) - 7, a, {
+        size: 11
+      }));
+    }
+    b.push(text(151 + 165 * i, 235, i ? 'Participant' : 'Controls', {
+      size: 12
+    }));
+  }
+  b.push(rect(65, 251, 13, 12, {
+    fill: '#dfebed'
+  }), text(84, 261, 'Startle alone', {
+    size: 11,
+    anchor: 'start'
+  }), rect(225, 251, 13, 12, {
+    fill: '#596f79'
+  }), text(245, 261, 'Weak sound then startle', {
+    size: 11,
+    anchor: 'start'
+  }));
+  return doc(465, 278, b);
+}
+
+function flexorMotion2764() {
+  const b = [text(275, 23, 'Flexor tendon position at a fixed joint angle', {
+    size: 16,
+    bold: true
+  })];
+  for (const [i, gap] of [[0, 48], [1, 72]]) {
+    const left = 12 + i * 270,
+      x = left + 117,
+      y = 116,
+      ty = y + gap;
+    b.push(text(left + 123, 49, i ? 'After displacement' : 'Intact configuration', {
+      size: 13,
+      bold: true
+    }), path([[left + 14, 111], [x - 12, 101], [x + 1, 100], [x + 9, 108], [left + 225, 91], [left + 228, 107], [x + 14, 129], [x + 2, 137], [x - 12, 132], [left + 14, 130]], {
+      fill: '#e4e9eb',
+      stroke: '#586975',
+      w: 1.4,
+      close: true
+    }), circle(x, y, 4.4, {
+      fill: '#273946'
+    }), text(x - 3, y - 18, 'Axis', {
+      size: 11,
+      anchor: 'end'
+    }), line(left + 13, ty, left + 232, ty, {
+      stroke: '#186579',
+      w: 3
+    }), text(left + 122, ty + 20, 'Tendon line of pull', {
+      size: 11
+    }), line(x, y + 5, x, ty, {
+      stroke: '#222',
+      dash: '4 3',
+      w: 1.6
+    }), line(x, ty - 7, x + 7, ty - 7, {
+      w: 1
+    }), line(x + 7, ty - 7, x + 7, ty, {
+      w: 1
+    }), text(x + 14, (y + ty) / 2 + 4, i ? '12 mm' : '8 mm', {
+      size: 12,
+      anchor: 'start'
+    }));
+  }
+  return doc(546, 232, b);
+}
+function returnResistance2764() {
+  const b = [text(231, 24, 'Systemic venous return at steady state', {
+      size: 15,
+      bold: true
+    })],
+    X = x => 78 + x * 36,
+    Y = y => 242 - y * 21;
+  for (const n of [0, 2, 4, 6, 8]) {
+    b.push(line(X(0), Y(n), X(9), Y(n), {
+      stroke: '#ddd',
+      w: 1
+    }), text(X(0) - 8, Y(n) + 4, n, {
+      anchor: 'end',
+      size: 11
+    }), line(X(n), Y(0), X(n), Y(0) + 5, {
+      w: 1
+    }), text(X(n), Y(0) + 19, n, {
+      size: 11
+    }));
+  }
+  b.push(line(X(0), Y(8.6), X(0), Y(0)), line(X(0), Y(0), X(9), Y(0)), line(X(0), Y(8), X(8), Y(0), {
+    stroke: '#17465d',
+    w: 2.6
+  }), line(X(0), Y(4), X(8), Y(0), {
+    stroke: '#555',
+    w: 2.6,
+    dash: '7 4'
+  }), text(X(2) - 5, Y(6) - 13, 'I', {
+    size: 14,
+    bold: true
+  }), text(X(2) + 6, Y(3) + 19, 'II', {
+    size: 14,
+    bold: true
+  }), text(25, 151, 'Venous return (L/min)', {
+    rotate: -90,
+    size: 12
+  }), text(243, 285, 'Right atrial pressure (mm Hg)', {
+    size: 12
+  }));
+  return doc(449, 302, b);
+}
+
+function relaxation2748() {
+  const sets = [[[57, 57, 54, 7, 5, 49, 57], [55, 55, 60, 65, 63, 56, 55]], [[56, 56, 52, 8, 5, 46, 55], [55, 55, 55, 10, 7, 48, 55]]];
+  let a = '';
+  sets.forEach((v, j) => {
+    const l = 47 + 209 * j,
+      x = t => l + 23 * t,
+      y = p => 176 - p * 1.55;
+    a += '<text x="' + (l + 69) + '" y="24" text-anchor="middle" font-weight="bold">Person ' + ['P', 'Q'][j] + '</text>';
+    [0, 20, 40, 60].forEach(n => {
+      a += '<path d="M' + l + ' ' + y(n) + 'h138" stroke="#dce2e4"/><text x="' + (l - 7) + '" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>';
+    });
+    a += '<path d="M' + x(2) + ' 62V176" stroke="#7c8991" stroke-dasharray="2 3"/>';
+    v.forEach((arr, i) => {
+      a += '<polyline fill="none" stroke="' + ['#315e75', '#ae5f31'][i] + '" stroke-width="3" stroke-dasharray="' + ['', '6 3'][i] + '" points="' + arr.map((n, k) => x(k) + ',' + y(n)).join(' ') + '"/>';
+    });
+    a += '<path d="M' + l + ' 61V176h139" fill="none" stroke="#364b56"/>';
+    [0, 2, 4, 6].forEach(t => {
+      a += '<text x="' + x(t) + '" y="194" text-anchor="middle">' + t + '</text>';
+    });
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 250" width="430" height="250"><rect width="430" height="250" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#263f4b">' + a + '<text x="215" y="47" text-anchor="middle">Upper esophageal sphincter pressure (mm Hg)</text><text x="215" y="214" text-anchor="middle">Time (s); event at dotted line</text><path d="M52 234h24" stroke="#315e75" stroke-width="3"/><text x="82" y="238">Liquid swallow</text><path d="M228 234h24" stroke="#ae5f31" stroke-width="3" stroke-dasharray="6 3"/><text x="258" y="238">Gas arrival below sphincter</text></g></svg>';
+}
+function pelvis2752() {
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 426 264" width="426" height="264"><rect width="426" height="264" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#2d4351"><text x="213" y="21" text-anchor="middle" font-weight="bold">Sagittal pelvic section</text><text x="23" y="44">Anterior</text><text x="347" y="44">Posterior</text><path d="M193 227 C177 217 176 192 170 176 C159 160 124 126 126 92 C127 55 159 39 192 42 C230 44 259 72 261 108 C264 145 240 163 226 181 L219 229 Z" fill="#efd1ce" stroke="#805b61" stroke-width="2"/><path d="M203 222 L204 177 Q211 145 215 119 Q211 93 192 66 Q193 103 197 128 Q199 151 195 174 L189 217" fill="#fff8e7" stroke="#9c7a64" stroke-width="1.6"/><path d="M74 184 Q72 137 116 130 Q150 135 158 167 Q144 207 110 210 Q86 209 74 184 Z" fill="#d8eaf0" stroke="#5a8493" stroke-width="2"/><ellipse cx="168" cy="152" rx="13" ry="16" transform="rotate(-25 168 152)" fill="#fff5d9" stroke="#835b32" stroke-width="2.8"/><circle cx="167" cy="151" r="4.1" fill="#a67c4b"/><path d="M104 170L61 184H21M200 101L279 82H306M201 206L287 210H306" fill="none" stroke="#65757d"/><text x="20" y="200">Bladder</text><text x="278" y="77">Endometrial cavity</text><text x="284" y="205">Cervical canal</text><path d="M168 145 L130 97 H60" fill="none" stroke="#765432"/><text x="39" y="91">Gestational sac</text><text x="213" y="252" text-anchor="middle">Diagram based on transvaginal ultrasound</text></g></svg>';
+}
+
+function repair2764() {
+  const x = t => 60 + 2.55 * t,
+    y = t => 175 - 1.65 * t;
+  const xs = [0, 20, 40, 60, 80, 100],
+    ys = [0, 20, 40, 60, 60, 60];
+  let s = '<svg xmlns="http://www.w3.org/2000/svg" width="373" height="222" viewBox="0 0 373 222"><rect width="373" height="222" fill="white"/><g font-family="Arial,sans-serif" fill="#263c45" font-size="11"><text x="13" y="20" font-size="14" font-weight="bold">Repair by a fixed amount of purified protein</text>';
+  [0, 20, 40, 60, 80].forEach(n => {
+    s += '<path d="M60 ' + y(n) + ' H320" stroke="#dce3e5"/><text x="52" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>';
+  });
+  xs.forEach(n => {
+    s += '<text x="' + x(n) + '" y="192" text-anchor="middle">' + n + '</text>';
+  });
+  s += '<path d="M60 40 V175 H320" stroke="#344950" fill="none"/><path d="' + xs.map((n, i) => (i ? 'L' : 'M') + x(n) + ' ' + y(ys[i])).join(' ') + '" stroke="#20627a" fill="none" stroke-width="2.4"/>';
+  xs.forEach((n, i) => s += '<circle cx="' + x(n) + '" cy="' + y(ys[i]) + '" r="3.5" fill="#20627a"/>');
+  return s + '<text x="186" y="211" text-anchor="middle">Modified DNA bases supplied (pmol)</text><text transform="translate(18 109) rotate(-90)" text-anchor="middle">Bases repaired (pmol)</text></g></svg>';
+}
+function clinics2764() {
+  let s = '<svg xmlns="http://www.w3.org/2000/svg" width="407" height="206" viewBox="0 0 407 206"><rect width="407" height="206" fill="white"/><g font-family="Arial,sans-serif" fill="#273c43" font-size="12"><text x="14" y="20" font-size="15" font-weight="bold">Patients selected from four clinics</text><text x="122" y="43" text-anchor="middle">Design X</text><text x="285" y="43" text-anchor="middle">Design Y</text>';
+  const left = [[0, 2, 4], [1, 2, 5], [0, 3, 5], [2, 3, 4]];
+  for (let j = 0; j < 4; j++) {
+    const yy = 63 + j * 29;
+    s += '<text x="15" y="' + (yy + 4) + '">Clinic ' + (j + 1) + '</text>';
+    for (let h = 0; h < 2; h++) {
+      const xx = h ? 226 : 69;
+      s += '<rect x="' + xx + '" y="' + (yy - 11) + '" width="111" height="22" rx="3" fill="#f6f8f8" stroke="#c5ced2"/>';
+      for (let i = 0; i < 6; i++) {
+        const sel = h ? j === 1 || j === 3 : left[j].includes(i);
+        s += '<circle cx="' + (xx + 11 + i * 18) + '" cy="' + yy + '" r="5.5" stroke="#29586b" fill="' + (sel ? '#29586b' : 'white') + '"/>';
+      }
+    }
+  }
+  return s + '<circle cx="88" cy="184" r="5.5" fill="#29586b"/><text x="99" y="188">Selected</text><circle cx="209" cy="184" r="5.5" stroke="#29586b" fill="white"/><text x="220" y="188">Not selected</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -10369,6 +10597,14 @@ export const FIGURES = {
   'q2706-index-comparison.svg': albumin2706,
   'q2711-turnover-profiles.svg': turnover2711,
   'q2721-validated-curves.svg': twoCurves2724,
+  'q2729-reticulocyte-series.svg': reticRecovery2764,
+  'q2733-blink-responses.svg': blinkModulation2764,
+  'q2739-flexor-geometry.svg': flexorMotion2764,
+  'q2741-return-relations.svg': returnResistance2764,
+  'q2748-relaxation-profiles.svg': relaxation2748,
+  'q2752-pelvic-section.svg': pelvis2752,
+  'q2758-repair-capacity.svg': repair2764,
+  'q2761-clinic-rosters.svg': clinics2764,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
