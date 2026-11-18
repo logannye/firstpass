@@ -10859,6 +10859,178 @@ function clinicScore2884() {
   return s + '<path d="M50 50 V173 H350" fill="none" stroke="#344a52"/><text x="209" y="211" text-anchor="middle">Score</text><text transform="translate(14 113) rotate(-90)" text-anchor="middle">Cumulative count</text></g></svg>';
 }
 
+function mealComparisons2924() {
+  const b = [text(230, 24, 'Lunch intake by preceding drink', {
+      bold: true,
+      size: 16
+    })],
+    Y = v => 236 - 0.36 * v;
+  for (const v of [0, 100, 200, 300, 400, 500]) b.push(line(74, Y(v), 404, Y(v), {
+    stroke: '#d7d7d7',
+    w: 1
+  }), text(64, Y(v) + 4, v, {
+    anchor: 'end',
+    size: 11
+  }));
+  for (const [x, v, l] of [[135, 420, 'I'], [279, 360, 'II']]) b.push(rect(x, Y(v), 62, Y(0) - Y(v), {
+    fill: '#537f90'
+  }), text(x + 31, Y(v) - 7, v, {
+    size: 12
+  }), text(x + 31, 255, 'Drink ' + l, {
+    size: 13
+  }));
+  b.push(line(74, Y(500), 74, Y(0)), line(74, Y(0), 404, Y(0)), text(20, 150, 'Mean lunch energy (kcal)', {
+    rotate: -90,
+    size: 12
+  }), text(231, 280, 'Drink II provides 120 kcal more than drink I', {
+    size: 12
+  }));
+  return doc(455, 298, b);
+}
+function recallPositions2924() {
+  const b = [text(240, 21, 'Word recall by list position', {
+      bold: true,
+      size: 16
+    })],
+    X = i => 103 + i * 126,
+    Y = v => 244 - v * 1.7;
+  for (const v of [0, 20, 40, 60, 80, 100]) b.push(line(77, Y(v), 386, Y(v), {
+    stroke: '#d7d7d7',
+    w: 1
+  }), text(68, Y(v) + 4, v, {
+    anchor: 'end',
+    size: 11
+  }));
+  b.push(line(76, Y(100), 76, Y(0)), line(76, Y(0), 386, Y(0)), text(20, 151, 'Words recalled (%)', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const [vs, col, ds, vert] of [[[75, 40, 85], '#264f62', null, -8], [[70, 38, 40], '#555', '5 4', 17]]) {
+    b.push(path(vs.map((v, i) => [X(i), Y(v)]), {
+      stroke: col,
+      w: 2.5,
+      dash: ds
+    }));
+    for (const [i, v] of vs.entries()) b.push(circle(X(i), Y(v), 3.8, {
+      fill: col
+    }), text(X(i), Y(v) + vert, v, {
+      size: 12
+    }));
+  }
+  for (const [i, l] of ['First', 'Middle', 'Final'].entries()) b.push(text(X(i), 264, l, {
+    size: 13
+  }));
+  b.push(line(83, 42, 111, 42, {
+    stroke: '#264f62',
+    w: 2.5
+  }), text(117, 46, 'Immediate', {
+    anchor: 'start',
+    size: 12
+  }), line(227, 42, 255, 42, {
+    stroke: '#555',
+    dash: '5 4',
+    w: 2.5
+  }), text(261, 46, 'After counting', {
+    anchor: 'start',
+    size: 12
+  }), text(232, 288, 'Third of presented list', {
+    size: 12
+  }));
+  return doc(452, 301, b);
+}
+
+function legSamples2924() {
+  const b = [text(241, 24, 'Phenylalanine across a leg', {
+      bold: true,
+      size: 16
+    })],
+    Y = v => 233 - 1.8 * v;
+  for (const v of [0, 20, 40, 60, 80, 100]) b.push(line(75, Y(v), 411, Y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(66, Y(v) + 4, v, {
+    anchor: 'end',
+    size: 11
+  }));
+  for (const [x, v, c] of [[128, 55, '#456a7d'], [166, 65, '#adb8ba'], [289, 80, '#456a7d'], [327, 60, '#adb8ba']]) b.push(rect(x, Y(v), 33, Y(0) - Y(v), {
+    fill: c
+  }), text(x + 17, Y(v) - 6, v, {
+    size: 12
+  }));
+  b.push(line(75, Y(100), 75, Y(0)), line(75, Y(0), 411, Y(0)), text(20, 147, 'Concentration (µmol/L)', {
+    rotate: -90,
+    size: 12
+  }), text(165, 253, 'Before meal', {
+    size: 13
+  }), text(325, 253, 'After meal', {
+    size: 13
+  }), rect(114, 270, 14, 10, {
+    fill: '#456a7d'
+  }), text(133, 279, 'Arterial', {
+    anchor: 'start',
+    size: 12
+  }), rect(252, 270, 14, 10, {
+    fill: '#adb8ba'
+  }), text(272, 279, 'Venous', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(465, 295, b);
+}
+function relaxationChange2924() {
+  const b = [text(237, 22, 'Change in R1 after contrast', {
+      bold: true,
+      size: 16
+    })],
+    Y = v => 232 - v * 100;
+  for (const v of [0, .3, .6, .9, 1.2, 1.5, 1.8]) b.push(line(77, Y(v), 415, Y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(68, Y(v) + 4, v.toFixed(1), {
+    anchor: 'end',
+    size: 11
+  }));
+  for (const [x, v, l] of [[140, .9, 'Myocardium'], [294, 1.5, 'Blood']]) b.push(rect(x, Y(v), 60, Y(0) - Y(v), {
+    fill: '#7797a2'
+  }), text(x + 30, Y(v) - 7, v.toFixed(2), {
+    size: 12
+  }), text(x + 30, 254, l, {
+    size: 13
+  }));
+  b.push(line(77, Y(1.8), 77, Y(0)), line(77, Y(0), 415, Y(0)), text(21, 144, 'Increase in R1 (s⁻¹)', {
+    rotate: -90,
+    size: 12
+  }));
+  return doc(465, 275, b);
+}
+
+function vessels2905() {
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 275" width="490" height="275"><rect width="490" height="275" fill="white"/><g font-family="Arial,sans-serif" fill="#172e3d" font-size="14"><text x="245" y="22" text-anchor="middle" font-weight="bold">Pulmonary arterial reconstruction</text><text x="245" y="44" text-anchor="middle">Anterior</text><text x="245" y="257" text-anchor="middle">Posterior</text><text x="18" y="145">R</text><text x="458" y="145">L</text><path d="M296 75 Q244 76 196 106 Q142 138 65 137" fill="none" stroke="#327286" stroke-width="17" stroke-linecap="round"/><path d="M139 131 Q120 157 160 171 Q212 189 273 175 T423 138" fill="none" stroke="#327286" stroke-width="14" stroke-linecap="round"/><ellipse cx="243" cy="137" rx="29" ry="21" fill="#cdd7db" stroke="#364d5b" stroke-width="3"/><ellipse cx="244" cy="213" rx="23" ry="11" fill="#efd4aa" stroke="#986e40" stroke-width="2"/><text x="311" y="79">Pulmonary trunk</text><text x="285" y="135">Trachea</text><text x="280" y="218">Esophagus</text><text x="45" y="115">Right hilum</text><text x="364" y="116">Left hilum</text></g></svg>';
+}
+
+function oxygen2924() {
+  const X = t => 55 + 2.68 * t,
+    Y = t => 178 - 1.22 * t;
+  let s = '<svg xmlns="http://www.w3.org/2000/svg" width="375" height="232" viewBox="0 0 375 232"><rect width="375" height="232" fill="white"/><g font-family="Arial,sans-serif" fill="#293e47" font-size="11"><text x="12" y="16" font-size="14" font-weight="bold">Occupancy among ferrous heme sites</text><path d="M43 34h17" stroke="#9b6038" stroke-dasharray="4 3" stroke-width="3"/><text x="65" y="37">Untreated</text><path d="M157 34h17" stroke="#255c7a" stroke-width="3"/><text x="180" y="37">Partially oxidized</text>';
+  [0, 20, 40, 60, 80, 100].forEach(n => s += '<path d="M53 ' + Y(n) + ' H326 M' + X(n) + ' 56 V178" stroke="#e0e6e8"/><text x="47" y="' + (Y(n) + 4) + '" text-anchor="end">' + n + '</text><text x="' + X(n) + '" y="194" text-anchor="middle">' + n + '</text>');
+  const xs = [0, 5, 10, 20, 30, 40, 60, 80, 100];
+  [[0, 2, 7, 31, 58, 74, 89, 95, 97], [0, 13, 32, 63, 80, 89, 95, 97, 99]].forEach((series, j) => {
+    const c = j ? '#255c7a' : '#9b6038';
+    s += '<path d="' + series.map((t, i) => (i ? 'L' : 'M') + X(xs[i]) + ' ' + Y(t)).join(' ') + '" fill="none" stroke="' + c + '" stroke-width="2.8"' + (j ? '' : ' stroke-dasharray="4,3"') + '/>';
+  });
+  return s + '<path d="M55 54V178H325" stroke="#344a50" fill="none"/><path d="M' + X(30) + ' 56V178" stroke="#667c84" stroke-dasharray="2,3"/><text x="' + X(30) + '" y="206" text-anchor="middle">30</text><text x="215" y="222" text-anchor="middle">Oxygen partial pressure (mm Hg)</text><text transform="translate(14 122) rotate(-90)" text-anchor="middle">Ferrous sites occupied (%)</text></g></svg>';
+}
+function deaths2924() {
+  let s = '<svg xmlns="http://www.w3.org/2000/svg" width="372" height="221" viewBox="0 0 372 221"><rect width="372" height="221" fill="white"/><g font-family="Arial,sans-serif" fill="#273c44" font-size="11"><text x="12" y="18" font-size="15" font-weight="bold">Deaths recorded in two years</text><rect x="68" y="29" width="13" height="10" fill="#29647b"/><text x="85" y="38">Cardiovascular</text><rect x="209" y="29" width="13" height="10" fill="#c48c58"/><text x="226" y="38">Other causes</text>';
+  const y = t => 178 - t * .59;
+  [0, 50, 100, 150, 200].forEach(n => s += '<path d="M55 ' + y(n) + ' H339" stroke="#dfe5e7"/><text x="48" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>');
+  [[40, 160], [40, 60]].forEach(([a, b], j) => {
+    const x = 94 + j * 134;
+    s += '<rect x="' + x + '" y="' + y(a) + '" width="66" height="' + a * .59 + '" fill="#29647b"/><rect x="' + x + '" y="' + y(a + b) + '" width="66" height="' + b * .59 + '" fill="#c48c58"/><text x="' + (x + 33) + '" y="' + (y(a / 2) + 4) + '" text-anchor="middle" fill="white">' + a + '</text><text x="' + (x + 33) + '" y="' + (y(a + b / 2) + 4) + '" text-anchor="middle">' + b + '</text><text x="' + (x + 33) + '" y="197" text-anchor="middle">Year ' + (j + 1) + '</text>';
+  });
+  return s + '<path d="M55 54V178H341" stroke="#314950" fill="none"/><text transform="translate(15 118) rotate(-90)" text-anchor="middle">Deaths</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -11286,6 +11458,13 @@ export const FIGURES = {
   'q2869-duct-anatomy.svg': duct2869,
   'q2876-granule-response.svg': cells2884,
   'q2881-cumulative-scores.svg': clinicScore2884,
+  'q2885-meal-observations.svg': mealComparisons2924,
+  'q2892-list-positions.svg': recallPositions2924,
+  'q2896-limb-samples.svg': legSamples2924,
+  'q2900-relaxation-changes.svg': relaxationChange2924,
+  'q2905-hilar-reconstruction.svg': vessels2905,
+  'q2918-site-occupancy.svg': oxygen2924,
+  'q2921-death-counts.svg': deaths2924,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
