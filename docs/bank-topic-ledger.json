@@ -15390,5 +15390,325 @@
   "diagnosis": "Explaining a proposed off-label use in a treatment discussion",
   "concept": "Distinguish approval of a marketed medication from approval of a particular indication while discussing evidence and alternatives",
   "asks": "patient communication"
+ },
+ {
+  "id": "q1925",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estimating milk transfer during a measured day of infant feeding",
+  "concept": "Calculate ingested milk rather than maternal expressed supply from feeding-associated weight gains, corrected loss and measured supplemental feed volume",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1926",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inherited Pelger–Huët anomaly",
+  "concept": "Distinguish an inherited nuclear morphology variant of mature granulocytes from left shift or acquired marrow dysplasia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1927",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nucleotide addition at developing immunoglobulin heavy-chain junctions",
+  "concept": "Infer the source of non-templated junctional bases in newly formed antigen receptors before antigen-driven mutation occurs",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1928",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Enteric fever after travel",
+  "concept": "Diagnose systemic enteric fever from a gradually intensifying febrile illness with bacteremia, sparse transient truncal lesions and relatively mild intestinal symptoms",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1929",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cytosolic peptide transport for class I presentation",
+  "concept": "Localize a defect before luminal peptide loading using a host-derived cytosolic protein and intact luminal class I assembly",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1930",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Omega-9 triene production during essential fatty acid depletion",
+  "concept": "Interpret a measured triene-to-tetraene ratio to select the interval with the greater biochemical evidence of essential fatty acid deficiency",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1931",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Kinesthetic illusion from tendon vibration",
+  "concept": "Predict the perceived direction of elbow movement when vibration mimics muscle stretch without actual joint movement",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1932",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Response-dependent variable-ratio reinforcement",
+  "concept": "Identify reinforcement scheduled by response count using a rate change that preserves the response-to-reward relationship but shortens elapsed time",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1933",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pure word deafness",
+  "concept": "Recognize a selective auditory-verbal perception disorder from preserved written language and nonspeech sound recognition",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1934",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Saccadic hypometria corrected by a secondary saccade",
+  "concept": "Read matched target and eye position traces to identify which primary gaze response falls short of the target",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1935",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Miller Fisher syndrome",
+  "concept": "Recognize an acute postinfectious combination of areflexia, ophthalmoplegia and ataxia without major weakness or encephalopathy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1936",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute bacterial lymphangitis",
+  "concept": "Distinguish proximal extension along superficial draining lymphatics from diffuse cellulitis or a thrombosed vein",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1937",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Twitch interpolation and voluntary activation",
+  "concept": "Estimate the proportion of available muscle activation using a superimposed twitch and a matched potentiated resting twitch",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1938",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Feedback reduction of endogenous creatine synthesis after supplementation",
+  "concept": "Localize lower de novo guanidinoacetate production using a nutrition crossover and separately measured downstream methylation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1939",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Left anterior fascicular block",
+  "concept": "Distinguish an isolated fascicular conduction defect from other causes of left axis deviation using limb-lead morphology and preserved QRS duration",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1940",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aortic pressure effects of balloon counterpulsation",
+  "concept": "Identify a change in assisted end-diastolic pressure before the next ventricular ejection and distinguish it from the preceding augmented diastolic peak",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1941",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary fat load and triglyceride carried per intestinal lipoprotein particle",
+  "concept": "Distinguish a change in average triglyceride payload from a change in the number of apoB-48-containing particles after feeding",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1942",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Scaling hemodialysis urea clearance to distribution volume",
+  "concept": "Use effective urea clearance and treatment duration to calculate an idealized dimensionless dialysis dose",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1943",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte chloride shift during tissue carbon dioxide uptake",
+  "concept": "Predict paired anion exchange directions in red cells during net loading of tissue-derived carbon dioxide",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1944",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adaptation of retained nephrons after living kidney donation",
+  "concept": "Estimate the relative rise in filtration per retained nephron after donation despite reduced whole-person GFR",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1945",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary hamartoma",
+  "concept": "Diagnose a benign chondromatous pulmonary nodule from intralesional fat, coarse calcification and a mixture of mature tissues containing epithelial clefts",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1946",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Paradoxical reduction of polyuria by a thiazide in nephrogenic diabetes insipidus",
+  "concept": "Explain a fall in urine flow without restored collecting duct responsiveness using increased upstream reabsorption during mild volume contraction",
+  "asks": "renal transport"
+ },
+ {
+  "id": "q1947",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inspired carbon dioxide during anesthesia",
+  "concept": "Use both the interbreath baseline and the expiratory plateau of an original capnogram to distinguish rebreathing from isolated reduced ventilation or increased metabolism",
+  "asks": "interpret a waveform"
+ },
+ {
+  "id": "q1948",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Vibrio parahaemolyticus gastroenteritis",
+  "concept": "Identify the usual noncholera Vibrio cause of a self-limited summer shellfish-associated diarrheal outbreak, distinguishing enteric disease from toxin syndromes and invasive vibriosis",
+  "asks": "most likely organism"
+ },
+ {
+  "id": "q1949",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Basolateral export of absorbed dietary monosaccharides",
+  "concept": "Identify the shared facilitated transport step for enterocyte glucose and fructose exit after preserved uptake from a mixed meal",
+  "asks": "nutrient transport"
+ },
+ {
+  "id": "q1950",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bilirubin photoisomerization in neonatal jaundice",
+  "concept": "Explain excretion of bilirubin-derived photoproducts during blue-light treatment without requiring restoration of hepatic conjugating capacity",
+  "asks": "bilirubin metabolism"
+ },
+ {
+  "id": "q1951",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucokinase affinity and beta-cell glucose sensing",
+  "concept": "Infer altered glucose affinity of beta-cell glucokinase from a shifted glucose-phosphorylation curve with preserved maximum and normal secretion after direct depolarization",
+  "asks": "endocrine enzyme kinetics"
+ },
+ {
+  "id": "q1952",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Classical caudal embryonic association of a sacrococcygeal teratoma",
+  "concept": "Link a neonatal sacrococcygeal teratoma containing multiple germ-layer derivatives to a caudal embryonic source of pluripotent cells during gastrulation",
+  "asks": "embryologic association"
+ },
+ {
+  "id": "q1953",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Blood supply of the basal and functional endometrial layers",
+  "concept": "Identify the arterial supply of the endometrium retained after menstrual breakdown and responsible for epithelial regeneration",
+  "asks": "histologic anatomy"
+ },
+ {
+  "id": "q1954",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Embryologic remnant underlying the medial umbilical fold",
+  "concept": "Distinguish the paired umbilical arterial remnants from the midline urachus and the more lateral inferior epigastric vessels at laparoscopy",
+  "asks": "pelvic anatomy"
+ },
+ {
+  "id": "q1955",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of dietary iodine through iodinated tyrosine excretion",
+  "concept": "Locate an iodine conservation defect after normal organification using excreted uncoupled iodotyrosines",
+  "asks": "iodine economy"
+ },
+ {
+  "id": "q1956",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic glycogen synthase deficiency",
+  "concept": "Identify deficient hepatic postmeal carbohydrate storage from alternating prebreakfast ketosis and fed glucose/lactate elevations with reduced liver glycogen",
+  "asks": "fed and fasting metabolism"
+ },
+ {
+  "id": "q1957",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Colorectal neoplasia associated with Streptococcus gallolyticus endocarditis",
+  "concept": "Use the species recovered from blood during endocarditis and subtle iron depletion to identify a second condition warranting investigation",
+  "asks": "associated diagnosis"
+ },
+ {
+  "id": "q1958",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Separate transcription of 5S ribosomal RNA",
+  "concept": "Distinguish the independently transcribed mature ribosomal RNA from products of the long nucleolar precursor",
+  "asks": "RNA transcription"
+ },
+ {
+  "id": "q1959",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lineage-specific donor chimerism after hematopoietic transplantation",
+  "concept": "Interpret an informative nuclear marker in purified myeloid cells and T cells relative to donor and recipient fibroblast controls",
+  "asks": "interpret chimerism measurements"
+ },
+ {
+  "id": "q1960",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Two-sided clinical equivalence limits",
+  "concept": "Identify an interval that demonstrates both clinical equivalence within two margins and a statistically detectable nonzero difference",
+  "asks": "interpret comparative intervals"
+ },
+ {
+  "id": "q1961",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Scaling the exposure contrast in logistic regression",
+  "concept": "Convert a reported adjusted odds ratio for a five-unit change into the odds ratio for a ten-unit change under a linear logit",
+  "asks": "model interpretation"
+ },
+ {
+  "id": "q1962",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Formal hospital grievance during continuing care",
+  "concept": "Facilitate a requested complaint pathway and address safety and immediate needs without making continued care contingent on the complaint",
+  "asks": "best initial response"
+ },
+ {
+  "id": "q1963",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Unexpected presumptive toxicology result in chronic pain care",
+  "concept": "Use a nonpunitive discussion and confirm an unexplained initial immunoassay result before consequential decisions",
+  "asks": "best next response"
+ },
+ {
+  "id": "q1964",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Brief sense of a deceased spouse during early bereavement",
+  "concept": "Explore the patient’s meaning, distress and function after a brief bereavement-related perception with intact insight",
+  "asks": "best initial response"
  }
 ]
