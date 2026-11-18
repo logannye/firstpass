@@ -22430,5 +22430,325 @@
   "diagnosis": "Explaining conditional acceptance for an anatomical donation program",
   "concept": "Explain the difference between enrolling as a prospective anatomical donor and the program confirming acceptance at death, and help the patient plan contingencies",
   "asks": "communication about a future body donation"
+ },
+ {
+  "id": "q2805",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Infant protein intake and the IGF-I axis",
+  "concept": "Distinguish protein-related anabolic signaling from an energy-density or linear-growth explanation in a randomized controlled formula comparison",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2806",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lupus anticoagulant–hypoprothrombinemia syndrome",
+  "concept": "Recognize acquired prothrombin depletion accompanying a phospholipid-dependent inhibitor in a patient with clinically significant bleeding",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2807",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preanalytical loss of cryoglobulin from a serum specimen",
+  "concept": "Identify why premature cooling can remove the target from the fraction submitted for subsequent serum testing",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2808",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inherited chromosomally integrated HHV-6",
+  "concept": "Interpret persistent cell-associated HHV-6 DNA across tissues and relatives as an inherited finding rather than evidence that high whole-blood DNA itself proves acute disease",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2809",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transit time relative to the lag before sickle hemoglobin polymerization",
+  "concept": "Use a measured kinetic lag to distinguish a transit through low oxygen that ends before appreciable polymerization from one long enough for polymer formation",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2810",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Collateral reinnervation in chronic motor axon loss",
+  "concept": "Identify enlargement of surviving motor units from their prolonged high-amplitude potentials and reduced recruitment after chronic axonal injury",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2811",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Binocular rivalry with steady dichoptic stimulation",
+  "concept": "Distinguish alternating perceptual dominance from changing retinal input or an inability to see one eye during monocular testing",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2812",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phonemic restoration during speech perception",
+  "concept": "Distinguish contextual restoration of an absent speech segment from retention of its original physical acoustic signal",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2813",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neuralgic amyotrophy",
+  "concept": "Diagnose the pain-to-weakness sequence with patchy asymmetric deficits in noncontiguous upper-limb motor branches",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2814",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Prurigo pigmentosa associated with nutritional ketosis",
+  "concept": "Distinguish a recurrent ketosis-associated netlike inflammatory eruption from a persistent fungal, metabolic or lichenoid pigmentary disorder",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2815",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postexercise hepatic and muscle glycogen replenishment",
+  "concept": "Distinguish tissue-specific replenishment when equal carbohydrate loads differ in their monosaccharide composition",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2816",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary zinc and alkaline phosphatase catalytic activity",
+  "concept": "Use preserved enzyme quantity and selective cofactor rescue to distinguish decreased catalytic metal occupancy from a primary loss of bone enzyme production",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2817",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Recurrent larva currens",
+  "concept": "Distinguish rapidly moving recurrent perineal or gluteal urticarial tracks from the much slower, sustained track of animal hookworm cutaneous larva migrans",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2818",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stressed volume and venous capacitance",
+  "concept": "Read the zero-pressure volume and slope of two parallel pressure–volume relations to infer redistribution without confusing stressed volume and compliance",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2819",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss-corrected plasma indicator dilution",
+  "concept": "Read an extrapolated mixed tracer concentration and determine the direction of bias if a later concentration is substituted",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2820",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Reversed differential cyanosis in transposition",
+  "concept": "Determine how oxygenated pulmonary arterial blood reaches the descending aorta when the ventricles connect to discordant great arteries",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2821",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Segmental sodium handling after relief of urinary obstruction",
+  "concept": "Combine estimated sodium delivery out of the proximal tubule with urinary fractional excretion to infer whether proximal and downstream fractional reclamation both changed",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2822",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postoperative bronchopleural fistula",
+  "concept": "Localize a persistent loss of inspired gas to a surgically divided airway when pleural gas leaves synchronously with positive-pressure inspiration",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2823",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inspiratory duty cycle and diaphragmatic load",
+  "concept": "Compare the sustained fraction of maximal diaphragmatic pressure with the inspiratory duty fraction rather than judging fatigue risk from either value alone",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2824",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contrast-associated discordance of urine specific gravity and osmolality",
+  "concept": "Distinguish a density-related refractometric reading from particle concentration when an unusually heavy excreted molecule is present",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2825",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fibrillary glomerulonephritis",
+  "concept": "Interpret renal fibril size and organization, Congo red staining and immunoreactants to distinguish fibrillary GN from amyloidosis and immunotactoid glomerulopathy",
+  "asks": "diagnose a glomerular deposit"
+ },
+ {
+  "id": "q2826",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal phosphate conservation during hypophosphatemia",
+  "concept": "Calculate fractional phosphate excretion at a low serum phosphate concentration and judge whether renal conservation is appropriate",
+  "asks": "interpret paired blood and urine results"
+ },
+ {
+  "id": "q2827",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Neutropenic enterocolitis during marrow suppression",
+  "concept": "Recognize cecal enterocolitis after cytotoxic mucosal injury and loss of neutrophil defense and distinguish it from an inflamed appendix or diffuse colitis",
+  "asks": "diagnose the abdominal complication"
+ },
+ {
+  "id": "q2828",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protection of active circulating GLP-1 from cleavage",
+  "concept": "Use paired active and total incretin concentrations after a standardized meal to locate a drug effect on peptide processing",
+  "asks": "interpret a hormone assay pair"
+ },
+ {
+  "id": "q2829",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistence of salivary starch digestion in the gastric food bolus",
+  "concept": "Explain early starch hydrolysis within swallowed bread from the local pH and timing before pancreatic exposure",
+  "asks": "identify an early digestive mechanism"
+ },
+ {
+  "id": "q2830",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Blastocyst hatching before implantation",
+  "concept": "Identify a hatching blastocyst from developmental morphology and the immediate new contact made possible as it exits its coat",
+  "asks": "interpret an embryologic sequence"
+ },
+ {
+  "id": "q2831",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Physiologic right-sided upper urinary tract dilation of pregnancy",
+  "concept": "Localize typical pregnancy-related ureteral narrowing from preserved distal caliber and the site at which proximal dilation resolves",
+  "asks": "identify a mechanical relationship"
+ },
+ {
+  "id": "q2832",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased levothyroxine requirement during rifampin therapy",
+  "concept": "Use preserved observed oral absorption but shortened disappearance after intravenous tracer to distinguish induced hormone clearance from an intestinal interaction",
+  "asks": "identify why a replacement dose loses efficacy"
+ },
+ {
+  "id": "q2833",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pituitary production of low-level hCG after menopause",
+  "concept": "Distinguish feedback-responsive hCG secretion from assay interference and autonomous trophoblastic production in a postmenopausal patient",
+  "asks": "identify the hormone source"
+ },
+ {
+  "id": "q2834",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transcriptional repression by unliganded nuclear thyroid receptor",
+  "concept": "Explain loss of basal transcription at a positive thyroid response element despite unchanged receptor occupancy in the absence of T3",
+  "asks": "interpret ligand-dependent transcription"
+ },
+ {
+  "id": "q2835",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Simple epidermoid cyst of the testis",
+  "concept": "Identify a purely keratin-filled benign intratesticular cyst through concordant imaging and whole-specimen histology",
+  "asks": "diagnosis of a keratin-containing testicular mass"
+ },
+ {
+  "id": "q2836",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intracellular compartment in localized cutaneous leishmaniasis",
+  "concept": "Pair the morphology of a localized skin lesion on an original clinical photograph with the cell harboring the mammalian tissue form of its parasite",
+  "asks": "skin lesion morphology and parasitized host cell"
+ },
+ {
+  "id": "q2837",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Two-carbon transfer by thiamine-dependent transketolase",
+  "concept": "Determine the size and origin of the unit transferred between pentose sugars and connect the enzyme reaction with its vitamin cofactor",
+  "asks": "carbon transfer during sugar rearrangement"
+ },
+ {
+  "id": "q2838",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Stereoselective metabolism versus target sensitivity during warfarin treatment",
+  "concept": "Separate reduced elimination of the S enantiomer from increased VKORC1 target sensitivity using time-course and concentration-response measurements",
+  "asks": "source of an unusually strong drug response"
+ },
+ {
+  "id": "q2839",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired transthyretin amyloidosis after domino liver transplantation",
+  "concept": "Trace systemic deposition of a variant protein absent from a liver recipient’s constitutional DNA to continuing synthesis by donor hepatocytes",
+  "asks": "identify the source of a deposited precursor"
+ },
+ {
+  "id": "q2840",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Classification accuracy with equal weight for affected and unaffected patients",
+  "concept": "Reweight class-specific accuracy without carrying over the disease prevalence in a validation sample",
+  "asks": "performance under a balanced target population"
+ },
+ {
+  "id": "q2841",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Influence of exposure prevalence on population attributable fraction",
+  "concept": "Compute the expected fraction of all cases prevented by a causal exposure removal in populations with different prevalence but equal individual risks",
+  "asks": "population impact of removing an exposure"
+ },
+ {
+  "id": "q2842",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Fertility preservation when future parenting plans are uncertain",
+  "concept": "Elicit a young adult’s preferences and coordinate prompt pretherapy fertility consultation while preserving the timeline for cancer treatment",
+  "asks": "response about fertility before chemotherapy"
+ },
+ {
+  "id": "q2843",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communication preference of an adult who stutters",
+  "concept": "Respect a patient’s stated preference to finish her own speech while obtaining a complete history and maintaining a natural conversation",
+  "asks": "response to a patient who requests time to speak"
+ },
+ {
+  "id": "q2844",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Resuming a smoking quit attempt after a single lapse",
+  "concept": "Respond to a lapse by reinforcing prior progress, identifying the immediate trigger and developing a specific response for the next occasion",
+  "asks": "response after a tobacco lapse"
  }
 ]

@@ -10436,6 +10436,153 @@ function choices2804() {
   return s + '<path d="M52 53 V175 H374" stroke="#344952" fill="none"/><text x="125" y="194" text-anchor="middle">Lysine</text><text x="267" y="194" text-anchor="middle">Methionine + cysteine</text><text x="199" y="217" text-anchor="middle">1.00 = target amount per gram of protein</text><text transform="translate(15 114) rotate(-90)" text-anchor="middle">Fraction of target</text></g></svg>';
 }
 
+function polymerDelay2844() {
+  const b = [text(239, 22, 'Polymer signal at a fixed low oxygen tension', {
+      size: 15,
+      bold: true
+    })],
+    X = t => 68 + t * 90,
+    Y = s => 228 - s * 155;
+  for (const s of [0, .25, .5, .75, 1]) b.push(line(X(0), Y(s), X(4), Y(s), {
+    stroke: '#ddd',
+    w: 1
+  }), text(X(0) - 7, Y(s) + 4, s.toFixed(2), {
+    anchor: 'end',
+    size: 11
+  }));
+  for (const t of [0, 1, 2, 3, 4]) b.push(line(X(t), Y(0), X(t), Y(0) + 4, {
+    w: 1
+  }), text(X(t), Y(0) + 17, t, {
+    size: 11
+  }));
+  b.push(line(X(0), Y(1), X(0), Y(0)), line(X(0), Y(0), X(4), Y(0)), text(19, 149, 'Signal (relative units)', {
+    rotate: -90,
+    size: 12
+  }), text(255, 273, 'Time at low oxygen tension (s)', {
+    size: 12
+  }));
+  const pts = [[0, 0], [.4, 0], [.8, 0], [1.2, 0], [1.4, .035], [1.6, .09], [1.8, .16], [2, .27], [2.2, .39], [2.4, .5], [2.6, .61], [2.8, .7], [3, .78], [3.2, .83], [3.4, .87], [3.6, .89], [3.8, .90], [4, .91]];
+  b.push(path(pts.map(([t, s]) => [X(t), Y(s)]), {
+    w: 2.7,
+    stroke: '#185767'
+  }));
+  return doc(463, 292, b);
+}
+
+function stressedVolume2844() {
+  const b = [text(246, 22, 'Pressure during reservoir filling', {
+      size: 15,
+      bold: true
+    })],
+    X = v => 68 + (v - 140) * 2.8,
+    Y = v => 240 - 13 * v;
+  for (const p of [0, 2, 4, 6, 8, 10, 12]) b.push(line(X(140), Y(p), X(280), Y(p), {
+    stroke: '#ddd',
+    w: 1
+  }), text(X(140) - 8, Y(p) + 4, p, {
+    anchor: 'end',
+    size: 11
+  }));
+  for (const v of [140, 160, 180, 200, 220, 240, 260, 280]) b.push(line(X(v), Y(0), X(v), Y(0) + 4, {
+    w: 1
+  }), text(X(v), Y(0) + 17, v, {
+    size: 10
+  }));
+  b.push(line(X(140), Y(12.5), X(140), Y(0)), line(X(140), Y(0), X(280), Y(0)), text(21, 147, 'Transmural pressure (mm Hg)', {
+    rotate: -90,
+    size: 12
+  }), text(261, 282, 'Reservoir volume (mL)', {
+    size: 12
+  }));
+  for (const [start, sty, label] of [[200, {
+    stroke: '#345269',
+    w: 2.5
+  }, 'I'], [160, {
+    stroke: '#8e572b',
+    w: 2.5,
+    dash: '6 3'
+  }, 'II']]) {
+    b.push(line(X(start), Y(0), X(278), Y((278 - start) / 10), sty), text(X(256), Y((256 - start) / 10) - 19, 'Condition ' + label, {
+      size: 11
+    }));
+  }
+  return doc(489, 300, b);
+}
+function markerVolume2844() {
+  const b = [text(243, 23, 'Plasma marker concentration after injection', {
+      size: 15,
+      bold: true
+    })],
+    X = t => 75 + t * 21,
+    Y = c => 236 - c * 16;
+  for (const c of [0, 2, 4, 6, 8, 10, 12]) b.push(line(X(0), Y(c), X(16), Y(c), {
+    stroke: '#ddd',
+    w: 1
+  }), text(X(0) - 8, Y(c) + 4, c, {
+    anchor: 'end',
+    size: 11
+  }));
+  for (const t of [0, 5, 10, 15]) b.push(line(X(t), Y(0), X(t), Y(0) + 4, {
+    w: 1
+  }), text(X(t), Y(0) + 16, t, {
+    size: 11
+  }));
+  b.push(line(X(0), Y(12), X(0), Y(0)), line(X(0), Y(0), X(16), Y(0)), text(21, 147, 'Marker (mg/L)', {
+    rotate: -90,
+    size: 12
+  }), text(245, 277, 'Time after injection (minutes)', {
+    size: 12
+  }));
+  const V = t => 10 * Math.pow(.6, t / 15);
+  for (const [lo, hi, dash] of [[0, 5, '5 4'], [5, 15, undefined]]) {
+    const pts = [];
+    for (let t = lo; t <= hi + .01; t += .25) pts.push([X(t), Y(V(t))]);
+    b.push(path(pts, {
+      stroke: '#22596d',
+      w: 2.4,
+      dash
+    }));
+  }
+  for (const t of [5, 10, 15]) b.push(circle(X(t), Y(V(t)), 4, {
+    fill: '#22596d',
+    stroke: '#22596d'
+  }));
+  b.push(line(155, 189, 180, 189, {
+    stroke: '#22596d',
+    dash: '5 4'
+  }), text(187, 193, 'Extrapolated fit', {
+    size: 11,
+    anchor: 'start'
+  }), circle(156, 210, 3.5, {
+    fill: '#22596d',
+    stroke: '#22596d'
+  }), text(168, 214, 'Measured sample', {
+    size: 11,
+    anchor: 'start'
+  }));
+  return doc(457, 295, b);
+}
+
+function stages2830() {
+  let art = '';
+  [76, 216, 356].forEach((cx, i) => {
+    art += '<text x="' + cx + '" y="26" text-anchor="middle" font-weight="bold">Specimen ' + ['K', 'L', 'M'][i] + '</text>';
+    if (i < 2) art += '<circle cx="' + cx + '" cy="100" r="47" fill="#fcf1d8" stroke="#977651" stroke-width="5"/>';else art += '<path d="M' + (cx + 37) + ' 72 A47 47 0 1 0 ' + (cx + 37) + ' 128" fill="none" stroke="#977651" stroke-width="5"/>';
+    if (i === 0) {
+      for (const [x, y] of [[-18, -17], [0, -22], [18, -17], [-25, 0], [-7, -2], [12, 0], [26, 2], [-17, 18], [1, 20], [18, 17]]) art += '<circle cx="' + (cx + x) + '" cy="' + (100 + y) + '" r="11" fill="#8ab4b1" stroke="#326765"/>';
+      return;
+    }
+    art += '<ellipse cx="' + cx + '" cy="100" rx="38" ry="37" fill="#dcedf1" stroke="#3a7474" stroke-width="5"/>';
+    for (const deg of [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330]) {
+      const ang = deg * Math.PI / 180;
+      art += '<circle cx="' + (cx + 38 * Math.cos(ang)).toFixed(1) + '" cy="' + (100 + 37 * Math.sin(ang)).toFixed(1) + '" r="2" fill="#2e545b"/>';
+    }
+    for (const [x, y] of [[-21, -14], [-28, -4], [-17, -2], [-20, 9]]) art += '<circle cx="' + (cx + x) + '" cy="' + (100 + y) + '" r="6.7" fill="#7d9aab" stroke="#466071"/>';
+    if (i === 2) art += '<path d="M' + (cx + 32) + ' 82 Q' + (cx + 45) + ' 90 ' + (cx + 52) + ' 81 Q' + (cx + 67) + ' 81 ' + (cx + 66) + ' 97 Q' + (cx + 66) + ' 114 ' + (cx + 53) + ' 116 Q' + (cx + 47) + ' 111 ' + (cx + 32) + ' 116" fill="#dcedf1" stroke="#3a7474" stroke-width="4"/>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 186" width="436" height="186"><rect width="436" height="186" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#293f4a">' + art + '<path d="M72 166h23" stroke="#977651" stroke-width="5"/><text x="100" y="170">Outer coat</text><path d="M238 166h23" stroke="#3a7474" stroke-width="5"/><text x="265" y="170">Outer cellular layer</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -10850,6 +10997,10 @@ export const FIGURES = {
   'q2786-pressure-events.svg': arouse2786,
   'q2790-concentration-times.svg': duration2790,
   'q2799-protein-pattern.svg': choices2804,
+  'q2809-incubation-time.svg': polymerDelay2844,
+  'q2818-reservoir-pressure.svg': stressedVolume2844,
+  'q2819-marker-samples.svg': markerVolume2844,
+  'q2830-embryo-forms.svg': stages2830,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

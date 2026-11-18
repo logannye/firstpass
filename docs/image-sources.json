@@ -1228,6 +1228,22 @@
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer.",
       "contentProvider": "CDC",
       "photoCredit": null
+    },
+    {
+      "file": "img/q2836-hand-lesion.jpg",
+      "sha256": "ebfa47c4e1dda122e655ea93b5614c777c87f35cc9d6c863ad1c7516836d3f3b",
+      "bytes": 169772,
+      "width": 980,
+      "height": 667,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. D.S. Martin",
+      "commonsTitle": "File:Skin ulcer due to leishmaniasis, hand of Central American adult 3MG0037 lores.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Skin_ulcer_due_to_leishmaniasis,_hand_of_Central_American_adult_3MG0037_lores.jpg",
+      "origin": "CDC Public Health Image Library, image 352",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=352",
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
