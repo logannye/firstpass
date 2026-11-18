@@ -1,5 +1,7 @@
 # Approved explanation content
 
+For every new or revised explanation that uses a visual, apply the [visual authoring and blind-review guide](STEP1-VISUAL-AUTHORING.md). Record the independent reader’s observation from the student-facing exhibit before showing the keyed explanation. In the explanation, locate the finding and connect it to the answer. Check both against the final exhibit. Clinical photos and diagnostic studies added or replaced for a question or its explanation must be authentic and cleared from an individual public-domain source record.
+
 **3,004 of 3,004 approved.** FirstPass editorial review (Codex) reviewed q2965–q3004 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 232 source checks include 194 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q2965-q3004.json).
 
 **2,964 of 2,964 approved.** FirstPass editorial review (Codex) reviewed q2925–q2964 under the owner’s unattended release authorization. Each question has a teaching point, a rationale for the key, and an explanation for every distractor. The 237 source checks include 135 printed First Aid pages or page references. The exact reviewed revision and individual blind readings are in [the batch review](evidence/bank-review/q2925-q2964.json).

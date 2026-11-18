@@ -104,15 +104,17 @@ discipline, and a question usually carries two or three.
 
 ## 5. How a question is built (published)
 
-- **One format.** "A single patient-centered vignette is associated with one
-  question followed by four or more response options." It is the only format
-  the Step 1 page describes.
+- **Presentation.** The patient scenario may be presented as a
+  narrative vignette or a chart with labeled sections. The April 2026 booklet
+  illustrates both. [USMLE sample formats, printed p. 3](https://www.usmle.org/sites/default/files/2021-10/Step_1_Sample_Items.pdf#page=4)
 - **One best answer.** "Other options may be partially correct, but there is
   only ONE BEST answer."
 - **Four or more options, lettered.** No maximum is stated. The official
-  sample items have five or six.
+  format page illustrates both five- and six-option items.
 - **Graphics.** "A portion of the questions involves interpretation of graphic
-  or pictorial materials." No share is given.
+  or pictorial materials." No share is given. For the item-by-item sample
+  census, modality choices, accessibility, and independent exhibit review,
+  see [Using visuals in FirstPass Step 1 questions](STEP1-VISUAL-AUTHORING.md).
 - **Tabular options.** The page's own example sets its options out as a
   lettered table of arrows (increase / decrease / no change) across several
   variables.
@@ -161,7 +163,7 @@ published record is silent. Revise them here, not in code comments.
 | Discipline tags | every item carries `disciplines: [...]`, one to three, and the bank lands inside every published range | published; gated by `test/unit/questions.test.mjs`, which names the rows still short |
 | Bank size | at least 280, so one simulated day never repeats | the form |
 | Options per item | not uniform: mostly five, with some four-option and some six-or-more items, including arrow tables | published minimum is four; samples show five and six |
-| Images | a real minority of items carry one | "a portion" is published; zero is not a portion |
+| Images | choose an exhibit when interpreting it advances the objective. Use authentic public-domain clinical images for photographed or acquired findings and original figures for schematic tasks | the [visual authoring guide](STEP1-VISUAL-AUTHORING.md) documents the released examples and the review required for the item and its explanation |
 | Tabular laboratory data | present in a real minority of vignettes | the Lab Values panel exists to be used |
 | Key not cued by length | key is the longest option in about 1 in N items for N options | house rule |
 | Keyed letters | roughly even | house rule |

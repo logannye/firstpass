@@ -508,19 +508,25 @@ the bank is added to and edited under the rule in "Editing a question that is
 live", and the record is never emptied. Only a copy of this repository whose
 database holds no answers may start a record of its own.
 
-An item's `media` shows in the exhibit viewer beside the question. `img/` holds
-two kinds of figure.
+Follow the [Step 1 visual authoring guide](docs/STEP1-VISUAL-AUTHORING.md)
+when drafting a question and its explanation, picking the medium, and reviewing
+the student-facing exhibit blind. An item's `media` opens in the exhibit viewer.
+`img/` holds two kinds of figure.
 
 **Drawings** (`.svg`) are original: rhythm strips, loops, curves, pedigrees,
 blots, lettered diagrams and the like, written by `tools/gen-figures.mjs`.
 Change the generator and run `node tools/gen-figures.mjs`, never the SVG files.
 
-**Pictures** (`.jpg`, `.png`) are photographs, radiographs, scans and
-micrographs that other people made. A picture may be added only if it is in the
-public domain or under CC0 or CC BY (nothing with a NonCommercial, NoDerivatives
-or ShareAlike term), shows no identifiable person, and has an entry in
-`docs/image-sources.json` giving its source page, author, licence, the changes
-made to it and the SHA-256 of the file. Name the file for its item and its kind
+**Pictures** (`.jpg`, `.png`) show actual patients, specimens, microscopic
+fields, or acquired diagnostic studies. Use a real photograph or study when
+its appearance supplies clinical evidence. Every new or replacement picture
+must have an individual source record establishing U.S. government public-domain
+status or the rights holder's CC0 1.0 dedication. AI-generated clinical pictures
+and generative edits that invent findings are ineligible. The twelve previously
+published CC BY pictures keep their original credits.
+
+Choose a picture with no identifiable person. Record its source page, author,
+rights, changes and final SHA-256 in `docs/image-sources.json`. Name the file for its item and its kind
 (`q405-radiograph.jpg`), never for what it shows, and save it without embedded
 metadata. After adding or replacing one, run
 `node tools/image-credits.mjs --write`: that rewrites

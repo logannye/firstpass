@@ -5,9 +5,10 @@
 // SVGs exactly what the generator draws.
 //
 // A PICTURE (.jpg, .png) is a photograph, radiograph, scan or micrograph that
-// somebody else made. It may be here only if it is in the public domain or
-// under CC0 or CC BY, and only if docs/image-sources.json records where it came
-// from. This file keeps that record complete and true to the bytes in img/,
+// somebody else made. New and replacement pictures require a public-domain or
+// CC0 source. Published CC BY exhibits retain their individual attributions.
+// Each source is recorded in docs/image-sources.json.
+// This file keeps that record complete and true to the bytes in img/,
 // keeps the pictures free of embedded metadata, and keeps the public credits
 // (lib/site/image-credits.json, shown at /credits) equal to what the record
 // says while naming no item and no file.
@@ -22,7 +23,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { FIGURES } from '../../tools/gen-figures.mjs';
-import { LICENCES, credits, loadSources } from '../../tools/image-credits.mjs';
+import { credits, loadSources } from '../../tools/image-credits.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const win = {};
@@ -97,10 +98,6 @@ test('every picture has a source on record, and the record matches the file', ()
     const bytes = readFileSync(join(root, i.file));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), i.sha256,
       `${i.file} is not the file its source record describes: record the new file, or restore the old one`);
-    const terms = LICENCES[i.licence];
-    assert.ok(terms, `${i.file}: "${i.licence}" is not a licence a picture may come in under`);
-    assert.ok(terms.groups.includes(i.group), `${i.file}: licence and group disagree`);
-    assert.equal(i.licenceUrl, terms.url, `${i.file}: wrong link for its licence`);
     assert.ok(i.author && i.origin && i.changes, `${i.file}: the record lacks an author, an origin or a note of what was changed`);
     assert.match(i.commonsPage, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:\S+$/, `${i.file}: no page to check the licence against`);
     // A CC BY work is owed its title and a link to where it was published.
@@ -117,6 +114,33 @@ test('every picture has a source on record, and the record matches the file', ()
         assert.match(i.author, /^CDC\/\S/, `${i.file}: credit CDC and its named provider`);
       }
     }
+  }
+});
+
+test('new and replacement pictures require public-domain or CC0 terms, regardless of item number', () => {
+  const gov = {
+    file: 'img/q10-new-study.jpg', sha256: 'a'.repeat(64), author: 'Study contributor',
+    group: 'us-government', licence: 'Public domain (work of the United States Government)', licenceUrl: null,
+  };
+  const cc0 = { group: 'cc0', licence: 'CC0 1.0', licenceUrl: 'https://creativecommons.org/publicdomain/zero/1.0/' };
+  const ccBy = { group: 'cc-by', licence: 'CC BY 4.0', licenceUrl: 'https://creativecommons.org/licenses/by/4.0/' };
+  const project = (image) => credits({ images: [image] });
+  assert.equal(project(gov).usGovernment.count, 1);
+  assert.equal(project({ ...gov, ...cc0 }).cc0.count, 1);
+  assert.throws(() => project({ ...gov, ...ccBy }), /new and replacement photographs require/);
+  assert.throws(() => project({ ...gov, ...ccBy, group: 'cc0' }), /inconsistent image licence/);
+  assert.throws(() => project({ ...gov, ...cc0, licenceUrl: ccBy.licenceUrl }), /inconsistent image licence/);
+
+  for (const prior of SOURCES.images.filter((image) => image.group === 'cc-by')) {
+    assert.equal(project(prior).ccBy.length, 1);
+    assert.throws(() => project({ ...prior, sha256: gov.sha256 }), /new and replacement photographs require/);
+    assert.throws(() => project({ ...prior, file: gov.file }), /original path and licence/);
+    assert.throws(() => project({ ...prior, ...cc0 }), /original path and licence/);
+    const version = prior.licence === 'CC BY 4.0' ? '2.0' : '4.0';
+    assert.throws(() => project({ ...prior, licence: 'CC BY ' + version,
+      licenceUrl: 'https://creativecommons.org/licenses/by/' + version + '/' }), /original path and licence/);
+    assert.equal(project({ ...prior, author: 'Corrected spelling' }).ccBy[0].author, 'Corrected spelling');
+    assert.equal(project({ ...gov, file: prior.file }).usGovernment.count, 1);
   }
 });
 

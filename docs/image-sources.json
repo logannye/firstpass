@@ -3,7 +3,7 @@
     "Where every photograph, radiograph, scan and micrograph in img/ came from, and under what terms it is used.",
     "Drawn figures (the .svg files) are original and are not listed; tools/gen-figures.mjs writes them.",
     "test/unit/figures.test.mjs fails if a raster image in img/ is missing from this file, if a listed file has changed (sha256), or if a licence outside the allowed set appears.",
-    "Allowed: public domain, CC0 and CC BY. Not allowed: any licence with a NonCommercial, NoDerivatives or ShareAlike term.",
+    "New and replacement pictures must be authentic clinical acquisitions from a verified public-domain source. Accepted terms are U.S. government public domain and CC0 1.0. The existing CC BY records retain their original attribution. See docs/STEP1-VISUAL-AUTHORING.md.",
     "This file is not served and must not be: it names the subject of each image. The public credits (lib/site/image-credits.json, shown at /credits) are generated from it by tools/image-credits.mjs and carry no file names.",
     "Every file was downloaded from Wikimedia Commons: the first 35 on 2026-11-12, and the three of q657, q661 and q675 on 2026-11-14. The 13 CDC records were read at phil.cdc.gov and the four journal licences at Europe PMC on the same day; Flickr licences rest on the Wikimedia Commons Flickr review; CC0 own-work files rest on the uploader's declaration.",
     "Additional CC0 photographs were verified against the own-work declaration and licence on the individual Commons file pages recorded below.",
