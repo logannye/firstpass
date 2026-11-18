@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="429" height="220" viewBox="0 0 429 220" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="429" height="220" fill="#fff"/>
+<text x="238" y="19" text-anchor="middle" font-size="14" font-weight="bold">Reservoir pressure after inflow stops</text>
+<line x1="75" y1="168" x2="75" y2="48" stroke="#000" stroke-width="1.5"/>
+<line x1="75" y1="168" x2="390" y2="168" stroke="#000" stroke-width="1.5"/>
+<text x="9" y="38" text-anchor="start" font-size="11">mm Hg</text>
+<line x1="71" y1="168" x2="75" y2="168" stroke="#000" stroke-width="1.5"/>
+<text x="68" y="171" text-anchor="end" font-size="10">0</text>
+<line x1="71" y1="138" x2="75" y2="138" stroke="#000" stroke-width="1.5"/>
+<text x="68" y="141" text-anchor="end" font-size="10">30</text>
+<line x1="71" y1="108" x2="75" y2="108" stroke="#000" stroke-width="1.5"/>
+<text x="68" y="111" text-anchor="end" font-size="10">60</text>
+<line x1="71" y1="78" x2="75" y2="78" stroke="#000" stroke-width="1.5"/>
+<text x="68" y="81" text-anchor="end" font-size="10">90</text>
+<line x1="71" y1="48" x2="75" y2="48" stroke="#000" stroke-width="1.5"/>
+<text x="68" y="51" text-anchor="end" font-size="10">120</text>
+<line x1="75" y1="168" x2="75" y2="172" stroke="#000" stroke-width="1.5"/>
+<text x="75" y="185" text-anchor="middle" font-size="10">0</text>
+<line x1="145" y1="168" x2="145" y2="172" stroke="#000" stroke-width="1.5"/>
+<text x="145" y="185" text-anchor="middle" font-size="10">0.2</text>
+<line x1="215" y1="168" x2="215" y2="172" stroke="#000" stroke-width="1.5"/>
+<text x="215" y="185" text-anchor="middle" font-size="10">0.4</text>
+<line x1="285" y1="168" x2="285" y2="172" stroke="#000" stroke-width="1.5"/>
+<text x="285" y="185" text-anchor="middle" font-size="10">0.6</text>
+<line x1="355" y1="168" x2="355" y2="172" stroke="#000" stroke-width="1.5"/>
+<text x="355" y="185" text-anchor="middle" font-size="10">0.8</text>
+<path d="M75 58L78.5 60.9L82 63.6L85.5 66.4L89 69L92.5 71.6L96 74.1L99.5 76.5L103 78.9L106.5 81.2L110 83.5L113.5 85.6L117 87.8L120.5 89.9L124 91.9L127.5 93.9L131 95.8L134.5 97.7L138 99.5L141.5 101.3L145 103L148.5 104.7L152 106.3L155.5 107.9L159 109.5L162.5 111L166 112.5L169.5 113.9L173 115.4L176.5 116.7L180 118.1L183.5 119.3L187 120.6L190.5 121.8L194 123L197.5 124.2L201 125.3L204.5 126.5L208 127.5L211.5 128.6L215 129.6L218.5 130.6L222 131.6L225.5 132.5L229 133.4L232.5 134.3L236 135.2L239.5 136.1L243 136.9L246.5 137.7L250 138.5L253.5 139.3L257 140L260.5 140.7L264 141.4L267.5 142.1L271 142.8L274.5 143.5L278 144.1L281.5 144.7L285 145.3L288.5 145.9L292 146.5L295.5 147L299 147.6L302.5 148.1L306 148.6L309.5 149.1L313 149.6L316.5 150.1L320 150.6L323.5 151L327 151.5L330.5 151.9L334 152.3L337.5 152.7L341 153.1L344.5 153.5L348 153.9L351.5 154.2L355 154.6L358.5 154.9L362 155.3L365.5 155.6L369 155.9L372.5 156.3L376 156.6L379.5 156.9L383 157.1L386.5 157.4L390 157.7" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="394" y="157.1" text-anchor="middle" font-size="12" font-weight="bold">A</text>
+<path d="M75 58L78.5 59.3L82 60.6L85.5 61.8L89 63.1L92.5 64.3L96 65.5L99.5 66.7L103 67.9L106.5 69.1L110 70.2L113.5 71.4L117 72.5L120.5 73.6L124 74.7L127.5 75.8L131 76.9L134.5 77.9L138 79L141.5 80L145 81.1L148.5 82.1L152 83.1L155.5 84.1L159 85.1L162.5 86L166 87L169.5 87.9L173 88.9L176.5 89.8L180 90.7L183.5 91.6L187 92.5L190.5 93.4L194 94.3L197.5 95.1L201 96L204.5 96.8L208 97.7L211.5 98.5L215 99.3L218.5 100.1L222 100.9L225.5 101.7L229 102.4L232.5 103.2L236 104L239.5 104.7L243 105.5L246.5 106.2L250 106.9L253.5 107.6L257 108.3L260.5 109L264 109.7L267.5 110.4L271 111.1L274.5 111.7L278 112.4L281.5 113.1L285 113.7L288.5 114.3L292 115L295.5 115.6L299 116.2L302.5 116.8L306 117.4L309.5 118L313 118.6L316.5 119.2L320 119.7L323.5 120.3L327 120.8L330.5 121.4L334 121.9L337.5 122.5L341 123L344.5 123.5L348 124.1L351.5 124.6L355 125.1L358.5 125.6L362 126.1L365.5 126.6L369 127.1L372.5 127.5L376 128L379.5 128.5L383 128.9L386.5 129.4L390 129.8" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="394" y="128.9" text-anchor="middle" font-size="12" font-weight="bold">B</text>
+<text x="234" y="205" text-anchor="middle" font-size="12">Time (s)</text>
+</svg>

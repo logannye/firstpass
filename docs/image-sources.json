@@ -985,6 +985,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1726-node-field.jpg",
+      "sha256": "d950de7f9fc3234fc778b2a2582590b3663f3c404679d176a0c1de69df15d177",
+      "bytes": 292296,
+      "width": 980,
+      "height": 724,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of a reactive lymph node in cholecystitis.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_a_reactive_lymph_node_in_cholecystitis.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
