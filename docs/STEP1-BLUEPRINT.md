@@ -204,7 +204,38 @@ database, which needs the migration
 `supabase/migrations/20261110000000_item_disciplines_and_option_headers.sql`
 applied first. `disciplines` is never sent to the browser.
 
-## 10. Bank expansion through q764
+## 10. Bank expansion through q804
+
+### q765–q804, November 17, 2026 (Pacific)
+
+The new block covers all 11 systems. It adds 26 questions on applying
+foundational science, nine on diagnosis, three on communication and two on
+practice-based learning. Across 804 items, each system, competency and
+discipline falls within its published range. The audit uses the public
+[Step 1 content specifications](https://www.usmle.org/exam-resources/step-1-materials/step-1-content-outline-and-specifications).
+
+Eight original figures ask students to interpret ear pressure traces, a
+patient’s visual search, an inflammatory joint pattern, atrial and wedge
+pressures, upper abdominal arteries, paired sugar challenge curves, a
+pedigree and a screening timeline. Seven questions use answer tables and four
+provide laboratory panels. Eight questions have four choices, 26 have five
+and six have six.
+
+Writers compared the proposed concepts with the topic ledger and wrote a
+teaching point and separate explanations for the key and each distractor.
+Readers then solved other writers’ questions with the keys and explanations
+withheld. Their critiques led to changes in the transfusion reaction options,
+the dermatophyte vignette, the tendon pairs, the duodenal artery drawing and
+the hormone tables. Six figure descriptions were expanded with the actual
+observations so a reader using text alone can interpret them. A final
+independent automated reader interpreted the exhibits and chose the intended
+answer on all 40 final questions. A check of
+the stems, choices and teaching paragraphs found no matching run of 12
+normalized words in the local First Aid 2026 text or the three captured
+reference files used by `tools/check-verbatim.mjs`.
+
+Logan approved the 40 explanations together on November 17. The approval
+history is in `docs/APPROVED_EXPLANATIONS.md`.
 
 ### q725–q764, November 17, 2026 (Pacific)
 

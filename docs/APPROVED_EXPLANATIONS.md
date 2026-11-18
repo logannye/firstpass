@@ -1,11 +1,19 @@
 # Approved explanation content
 
+**q765–q804 approved, November 17, 2026 (Pacific).** Logan Nye approved all
+40 explanations on November 18 at 02:04:18.336 UTC and requested publication.
+The approval manifest records PR #111 revision `eee915a` and the SHA-256 of
+the reviewed sheet. The 320 checks contain 166 printed First Aid 2026 page
+references and 154 source or reasoning notes. The approved release contains
+804 questions and 300 explanations.
+
 **q725–q764 approved, November 17, 2026 (Pacific).** Logan Nye approved all
 40 explanations together on November 18 at 01:45:03.222 UTC. The manifest
 records the reviewed PR #110 revision `c3d86aa` and the reading sheet's
 SHA-256 digest. The 326 statement checks include 183 printed First Aid 2026
-page references and 143 notes. The bank contains 764 questions and 260 approved
-explanations. The remaining 504 questions await their first approved explanation.
+page references and 143 notes. After PR #110 merged, production readback
+confirmed 764 live questions, 260 approved explanations, and an exact match
+for all 40 new question-and-explanation pairs.
 
 **q685–q724 approved, November 17, 2026 (Pacific).** Logan Nye approved the
 40 explanations as a single batch on November 18 at 00:29:49.707 UTC and
