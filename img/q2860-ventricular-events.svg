@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="515" height="240" viewBox="0 0 515 240" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="515" height="240" fill="#fff"/>
+<text x="255" y="23" text-anchor="middle" font-size="15" font-weight="bold">Surface ventricular events and device output</text>
+<text x="252" y="48" text-anchor="middle" font-size="12">Spikes denote pacing stimuli. S marks a native QRS.</text>
+<path d="M45 135L55 135L57 141L61 90L65 152L70 130L76 135L88 135L95 125L103 135L173.8 135L175.8 141L179.8 83L183.8 152L188.8 130L194.8 135L206.8 135L213.8 125L221.8 135L253 135L255 141L259 90L263 152L268 130L274 135L286 135L293 125L301 135L451 135L453 141L457 90L461 152L466 130L472 135L484 135L491 125L499 135L492 135" fill="none" stroke="#214d62" stroke-width="1.9" stroke-linejoin="round"/>
+<line x1="52" y1="135" x2="52" y2="68" stroke="#97502c" stroke-width="1.8"/>
+<line x1="250" y1="135" x2="250" y2="68" stroke="#97502c" stroke-width="1.8"/>
+<line x1="448" y1="135" x2="448" y2="68" stroke="#97502c" stroke-width="1.8"/>
+<text x="179.8" y="69" text-anchor="middle" font-size="14" font-weight="bold">S</text>
+<line x1="55" y1="179" x2="470.8" y2="179" stroke="#000" stroke-width="1"/>
+<line x1="55" y1="179" x2="55" y2="184" stroke="#000" stroke-width="1"/>
+<text x="55" y="199" text-anchor="middle" font-size="11">0</text>
+<line x1="173.8" y1="179" x2="173.8" y2="184" stroke="#000" stroke-width="1"/>
+<text x="173.8" y="199" text-anchor="middle" font-size="11">600</text>
+<line x1="253" y1="179" x2="253" y2="184" stroke="#000" stroke-width="1"/>
+<text x="253" y="199" text-anchor="middle" font-size="11">1000</text>
+<line x1="352" y1="179" x2="352" y2="184" stroke="#000" stroke-width="1"/>
+<text x="352" y="199" text-anchor="middle" font-size="11">1500</text>
+<line x1="451" y1="179" x2="451" y2="184" stroke="#000" stroke-width="1"/>
+<text x="451" y="199" text-anchor="middle" font-size="11">2000</text>
+<text x="259" y="223" text-anchor="middle" font-size="12">Time (ms)</text>
+</svg>

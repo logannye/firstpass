@@ -22750,5 +22750,325 @@
   "diagnosis": "Resuming a smoking quit attempt after a single lapse",
   "concept": "Respond to a lapse by reinforcing prior progress, identifying the immediate trigger and developing a specific response for the next occasion",
   "asks": "response after a tobacco lapse"
+ },
+ {
+  "id": "q2845",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Underdelivery of human milk fat during continuous feeding",
+  "concept": "Separate nutrient loss before entry into the digestive tract from intestinal malabsorption using measured milk composition at both ends of a feeding system",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2846",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Single-cell erythrocyte G6PD mosaicism",
+  "concept": "Use two cellular activity peaks and a single germline heterozygous genotype to infer mosaic enzyme expression and explain an intermediate bulk measurement",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2847",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Plasma reduction for a recipient with previous anaphylactic transfusion reactions",
+  "concept": "Distinguish removal of a soluble donor plasma antigen from procedures targeting donor leukocytes, lymphocyte proliferation or erythrocyte surface antigens",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2848",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Short-lived circulating antibody-secreting cells after a booster",
+  "concept": "Use the presence and time course of spontaneous antigen-specific antibody secretion to distinguish circulating effector cells from resting memory B cells",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2849",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hematocrit as a determinant of the erythrocyte sedimentation rate",
+  "concept": "Infer hematocrit-dependent underestimation of an inflammatory sedimentation response using the same red-cell source and plasma protein conditions",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2850",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Delayed hemolysis after treatment of severe falciparum malaria",
+  "concept": "Distinguish delayed clearance of once-infected erythrocytes from recurrent parasitemia after initial response to artesunate",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2851",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Taurine modification of mitochondrial transfer RNA",
+  "concept": "Use labeled nutrient in the anticodon-containing RNA fragment and codon-dependent translation to distinguish a posttranscriptional nutrient role from protein incorporation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2852",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Emotional facial paresis",
+  "concept": "Distinguish disruption of pathways for spontaneous emotional facial movement from failure of the peripheral facial motor apparatus",
+  "asks": "localization"
+ },
+ {
+  "id": "q2853",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Backward visual masking with a nonoverlapping contour",
+  "concept": "Use a plotted interval-dependent change in target visibility to distinguish backward masking from simultaneous coverage or a general report delay",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2854",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Episodic ataxia type 1",
+  "concept": "Identify brief triggered attacks with interictal myokymia and separate them from longer channelopathy spells, seizures or periodic paralysis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2855",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Homeostatic regulation of slow-wave sleep",
+  "concept": "Use paired recovery EEG recordings at matched circadian phase to distinguish increased sleep pressure from resetting of the biological clock",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2856",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "External nitrogen loss through burn wound exudate",
+  "concept": "Correct a urinary-based nitrogen balance for directly measured daily protein loss in dressings without counting the same nitrogen twice",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2857",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary carotenoids and experimental ultraviolet-induced erythema",
+  "concept": "Distinguish delayed modification of the skin erythema response after oral supplementation from an immediate physical reduction in incident ultraviolet dose",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2858",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pseudomonas-associated green nail syndrome",
+  "concept": "Identify secondary bacterial pigment in a moist onycholytic space and distinguish it from matrix-derived pigment or dermatophyte nail invasion",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2859",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ruptured sagittal band with extensor tendon instability",
+  "concept": "Localize an extensor mechanism injury from motion-dependent tendon displacement and preserved ability to maintain extension once the intact tendon is recentered",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2860",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular demand pacing undersensing",
+  "concept": "Interpret the timing of pacing output around spontaneous ventricular depolarization separately from capture after a delivered stimulus",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2861",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Repolarization effects of retained N-acetylprocainamide",
+  "concept": "Differentiate predominant metabolite-mediated prolongation of repolarization from sodium-channel slowing of depolarization after kidney function declines",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2862",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Exercise-induced arterial pressure deficit despite a normal resting ankle-brachial index",
+  "concept": "Read side-specific postexercise ankle-to-arm pressure ratios and distinguish exertional arterial obstruction from systemic pressure change or nonvascular pain",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2863",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic relationships of the pericardial sinuses",
+  "concept": "Identify the through-passage behind the great arterial trunks in relation to the blind recess behind the left atrium on an oriented diagram",
+  "asks": "localization"
+ },
+ {
+  "id": "q2864",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonprotein respiratory quotient during sustained carbohydrate overfeeding",
+  "concept": "Distinguish net new fat synthesis from simple oxidation of mixed substrates when sustained nonprotein gas exchange exceeds unity under controlled steady acid-base conditions",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2865",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hydroxychloroquine-associated renal phospholipidosis",
+  "concept": "Interpret podocyte lamellar inclusions in a longitudinal drug exposure history and distinguish acquired lysosomal lipid accumulation from Fabry disease",
+  "asks": "diagnose the biopsy finding"
+ },
+ {
+  "id": "q2866",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adenosine A1-dependent tubuloglomerular feedback",
+  "concept": "Read pressure responses to increasing macula densa delivery and identify loss of the acute afferent arteriolar response after interruption of adenosine signaling",
+  "asks": "interpret renal feedback curves"
+ },
+ {
+  "id": "q2867",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary paragonimiasis",
+  "concept": "Distinguish chronic pulmonary fluke infection from mycobacterial, fungal and other helminthic disease using geography, food exposure and sputum findings",
+  "asks": "identify the infection"
+ },
+ {
+  "id": "q2868",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retrogradation of cooked starch and digestibility",
+  "concept": "Identify the physical reorganization that explains more amylase-resistant starch after cooling despite unchanged ingredient mass and composition",
+  "asks": "explain meal-dependent starch availability"
+ },
+ {
+  "id": "q2869",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dorsal pancreatic agenesis",
+  "concept": "Use two duct and parenchymal reconstructions to distinguish absent dorsal pancreatic tissue from failure of the dorsal and ventral ducts to fuse",
+  "asks": "interpret pancreatic embryology on an anatomic exhibit"
+ },
+ {
+  "id": "q2870",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Immune-complex arthritis before jaundice in acute hepatitis B",
+  "concept": "Explain the temporal distinction between a complement-consuming arthritis and later hepatocellular injury during acute hepatitis B infection",
+  "asks": "identify the cause of the extrahepatic symptoms"
+ },
+ {
+  "id": "q2871",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retention of mature elongated spermatids during spermiation",
+  "concept": "Localize low sperm output to release from Sertoli cells after differentiation, rather than meiosis, sperm shaping or epididymal transit",
+  "asks": "identify the defective stage"
+ },
+ {
+  "id": "q2872",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal-effect imprinting defect in recurrent biparental complete moles",
+  "concept": "Reconcile a recurrent molar phenotype with demonstrably biparental diploid tissue and selective loss of methylation normally carried by maternal alleles",
+  "asks": "identify the underlying genetic mechanism"
+ },
+ {
+  "id": "q2873",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Age-dependent beta-cell phenotype in HNF4A-associated diabetes",
+  "concept": "Reconcile neonatal hyperinsulinemic hypoglycemia and macrosomia with early-onset diabetes later in a family carrying a beta-cell transcription-factor variant",
+  "asks": "infer the direction of insulin secretion at two ages"
+ },
+ {
+  "id": "q2874",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hormone-responsive ovarian luteoma of pregnancy",
+  "concept": "Infer pregnancy-dependent luteinized stromal proliferation from transient maternal androgen excess and serial changes in solid ovarian nodules",
+  "asks": "identify the source and behavior of the lesion"
+ },
+ {
+  "id": "q2875",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Benign ovarian Brenner tumor",
+  "concept": "Recognize bland urothelial-type epithelial nests within dense fibrous ovarian stroma and distinguish this pattern from sex-cord and metastatic tumors",
+  "asks": "diagnosis of a small solid ovarian lesion"
+ },
+ {
+  "id": "q2876",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antibody-dependent eosinophil release of granule proteins onto a large target",
+  "concept": "Identify the antibody end required for eosinophil triggering and calculate the reduction in granule release with its receptor blocked",
+  "asks": "immune recognition of a surface too large to engulf"
+ },
+ {
+  "id": "q2877",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypoxanthine salvage during xanthine oxidase inhibition",
+  "concept": "Distinguish flux into IMP by a salvage reaction from reduced downstream oxidation when xanthine oxidase is inhibited",
+  "asks": "enzyme required to reclaim a purine base"
+ },
+ {
+  "id": "q2878",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preservation of antigen recognition during heavy-chain class switching",
+  "concept": "Distinguish alternate RNA processing of IgM/IgD from DNA recombination replacing a heavy-chain constant region in the same clone",
+  "asks": "molecular event yielding a different antibody isotype"
+ },
+ {
+  "id": "q2879",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient surface antigen detection shortly after hepatitis B vaccination",
+  "concept": "Explain a short-lived positive HBsAg assay with negative HBV DNA and absent core antibody after recent vaccine, distinguishing detected vaccine protein from replicating infection",
+  "asks": "source of a transient antigen signal"
+ },
+ {
+  "id": "q2880",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Treatment of prediagnostic symptoms and protopathic bias",
+  "concept": "Identify the causal direction when early manifestations of an undiagnosed disease prompt a prescription before formal diagnosis",
+  "asks": "interpretation of a prediagnostic drug association"
+ },
+ {
+  "id": "q2881",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Pooled median from two cumulative frequency curves",
+  "concept": "Locate the pooled middle observation by summing cumulative counts and recover the number of individuals at that score by subtracting the preceding cumulative count",
+  "asks": "pooled median and its exact frequency"
+ },
+ {
+  "id": "q2882",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Explaining evaluation of a new lump after a negative screening mammogram",
+  "concept": "Distinguish routine screening of an asymptomatic patient from diagnostic evaluation of a newly palpable persistent breast lesion",
+  "asks": "discussion of a prior screening result"
+ },
+ {
+  "id": "q2883",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Documenting a capable participant’s consent through accessible electronic signing",
+  "concept": "Use an approved accessible signing method while obtaining the participant’s own informed consent when physical disability prevents handwriting",
+  "asks": "response to a question about who may sign"
+ },
+ {
+  "id": "q2884",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Supporting a bereaved relative’s choice about viewing the body",
+  "concept": "Offer an honest description and supported opportunity to view after death while leaving the choice and timing with the family member",
+  "asks": "communication following an unexpected death"
  }
 ]
