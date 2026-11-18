@@ -8030,5 +8030,325 @@
   "diagnosis": "Giving specific return precautions after a reassuring initial evaluation",
   "concept": "Explain the expected course and give concrete warning signs, a response to them, and a follow-up plan when discharging a patient with residual diagnostic uncertainty",
   "asks": "physician response"
+ },
+ {
+  "id": "q1005",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Early complementary feeding and subsequent peanut reactivity",
+  "concept": "Persistent separation of oral challenge outcomes after a shared period of avoidance is consistent with a sustained reduction in clinical peanut allergy after early dietary exposure",
+  "asks": "finding"
+ },
+ {
+  "id": "q1006",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Zinc protoporphyrin accumulation during iron-restricted heme synthesis",
+  "concept": "When dietary iron is insufficient for erythroid heme synthesis, zinc can occupy the protoporphyrin ring and the resulting zinc protoporphyrin increases",
+  "asks": "finding"
+ },
+ {
+  "id": "q1007",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Lymphocutaneous sporotrichosis",
+  "concept": "Indolent ulcerated nodules following a lymphatic distribution from a plant inoculation site, with elongated budding yeast in tissue, support lymphocutaneous sporotrichosis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1008",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cross-link repair defect in Fanconi anemia",
+  "concept": "Congenital radial-ray anomalies, progressive marrow failure and excessive chromosome breakage after a cross-linking agent indicate failure to repair interstrand DNA cross-links",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1009",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neutrophil recovery with myeloid growth factor support",
+  "concept": "An early rise in dividing granulocyte precursors followed by circulating neutrophil recovery identifies G-CSF-driven granulopoiesis rather than mobilization of mature cells alone",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q1010",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dorsal midbrain compression",
+  "concept": "Restricted upward gaze with preserved near constriction despite weak pupil light responses localizes compression to the dorsal rostral midbrain",
+  "asks": "structure"
+ },
+ {
+  "id": "q1011",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Schizoaffective disorder, depressive type",
+  "concept": "Psychosis lasting at least two weeks outside a major mood episode and major depressive episodes spanning most of the illness distinguish schizoaffective disorder from mood and primary psychotic disorders",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1012",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved motor learning after bilateral hippocampal injury",
+  "concept": "Impaired acquisition of new declarative memories with preserved performance gains on a repeated visuomotor skill task distinguishes hippocampal and procedural memory systems",
+  "asks": "finding"
+ },
+ {
+  "id": "q1013",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Change in cerebral perfusion pressure during systemic hypotension",
+  "concept": "Compare arterial and intracranial pressure changes to recognize that a fall in intracranial pressure can accompany a larger fall in cerebral perfusion pressure",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1014",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hidradenitis suppurativa",
+  "concept": "Repeated deep inflammatory nodules in the axillae and groin, paired open comedones and draining tunnels separated by scars identify hidradenitis suppurativa",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1015",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Leucine-responsive translation in exercising muscle",
+  "concept": "Nutrient-stimulated mTORC1 phosphorylation of 4E-BP1 frees eIF4E to assemble the cap-dependent translation initiation complex",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1016",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tuberculoid Hansen disease",
+  "concept": "An asymmetric hypoesthetic plaque with granulomas involving cutaneous nerves favors the localized tuberculoid form of Hansen disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1017",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Radial head subluxation in a toddler",
+  "concept": "Sudden longitudinal traction on the forearm can displace the ligament that encircles the radial head and holds it against the ulna",
+  "asks": "structure"
+ },
+ {
+  "id": "q1018",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent common arterial trunk",
+  "concept": "A shared arterial outlet and semilunar valve for systemic and pulmonary flow arise from failure of the embryonic outflow tract to partition",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1019",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Vasospastic angina",
+  "concept": "Brief early morning pain with transient regional ST elevation and nitrate-responsive smooth coronary narrowing identifies episodic epicardial coronary spasm",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1020",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sitosterolemia with intestinal retention of dietary plant sterols",
+  "concept": "An ABCG5 or ABCG8 defect prevents absorbed plant sterols from being pumped back into the intestinal lumen and raises circulating sitosterol and campesterol",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1021",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Delayed postinfarction pleuropericarditis",
+  "concept": "A symptom-free interval following myocardial infarction followed by pleuritic pain, inflammation and pleuropericardial effusions indicates a delayed immune response to myocardial injury",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1022",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Surface tension and airspace distending pressure",
+  "concept": "Comparison of two points on a surface-tension curve requires applying the tension-to-radius ratio to each airspace rather than radius alone",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1023",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intraperitoneal urinary bladder rupture",
+  "concept": "Retrograde bladder contrast that spreads around bowel loops and along the paracolic gutters localizes escape across the peritoneal surface of the bladder dome",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1024",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rise in serum creatinine during trimethoprim therapy",
+  "concept": "A fall in creatinine clearance toward unchanged measured GFR after trimethoprim reflects reduced proximal tubular secretion of creatinine",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1025",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced oxygen equilibration time during exercise in fibrotic lung disease",
+  "concept": "Shortening capillary transit can uncover incomplete diffusion across a thickened alveolar barrier even when alveolar oxygen tension is maintained",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1026",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Orthostatic proteinuria",
+  "concept": "In a healthy adolescent repeated increased daytime protein excretion with normal first-morning protein excretion suggests orthostatic proteinuria",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1027",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Congenital glucose-galactose malabsorption",
+  "concept": "Fructose can provide carbohydrate through a separate luminal transporter when intestinal glucose and galactose uptake is impaired",
+  "asks": "dietary substrate"
+ },
+ {
+  "id": "q1028",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Campylobacter jejuni enterocolitis",
+  "concept": "An inflammatory diarrheal illness after poultry exposure with slender curved gram-negative rods favors Campylobacter enterocolitis",
+  "asks": "causal-agent"
+ },
+ {
+  "id": "q1029",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatic retention of abnormal alpha-1 antitrypsin",
+  "concept": "A misfolded secretory protein accumulates in the rough endoplasmic reticulum of hepatocytes in common severe alpha-1 antitrypsin deficiency",
+  "asks": "site"
+ },
+ {
+  "id": "q1030",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postprandial delivery of dietary triglyceride to adipose tissue",
+  "concept": "Feeding promotes fatty acid delivery when adipose capillary lipoprotein lipase hydrolyzes chylomicron triglycerides outside cells",
+  "asks": "enzyme"
+ },
+ {
+  "id": "q1031",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Distal vaginal outflow obstruction by an imperforate hymen",
+  "concept": "Cyclic pain with blood filling the entire vagina behind a bulging membrane at the introitus localizes the obstruction to the hymen",
+  "asks": "structure"
+ },
+ {
+  "id": "q1032",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Capsular invasion in follicular thyroid carcinoma",
+  "concept": "A follicular-patterned thyroid neoplasm with tumor completely crossing its capsule meets a criterion for carcinoma even without papillary nuclear features",
+  "asks": "classification"
+ },
+ {
+  "id": "q1033",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient neonatal Graves disease after maternal thyroid ablation",
+  "concept": "Maternal stimulating IgG can cross the placenta and activate the fetal TSH receptor even after the mother has undergone thyroid ablation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1034",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Local contraceptive action of a levonorgestrel intrauterine device",
+  "concept": "Cervical mucus that resists sperm penetration contributes to contraception with a levonorgestrel IUD even when ovulation continues",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1035",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Primary dysmenorrhea",
+  "concept": "Cyclooxygenase inhibition reduces prostaglandin-driven uterine contractions that produce ischemic cramping in ovulatory cycles",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1036",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary phosphorus depletion in a rapidly growing premature infant",
+  "concept": "Nearly complete tubular phosphate conservation in a growing preterm infant with low serum phosphate and normal PTH points to insufficient dietary phosphorus for mineral accretion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1037",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary varicella following exposure to localized zoster",
+  "concept": "A generalized pruritic vesicular eruption in successive crops following contact with dermatomal zoster represents primary varicella in a susceptible host",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1038",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Concentration-dependent phenytoin clearance",
+  "concept": "Steady-state dose-rate and concentration data show that apparent clearance falls as the drug approaches saturation of its metabolizing enzymes",
+  "asks": "pharmacokinetic parameter"
+ },
+ {
+  "id": "q1039",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dystrophic calcification of a damaged valve",
+  "concept": "Calcium phosphate deposition confined to damaged tissue despite normal systemic calcium and phosphate levels is dystrophic calcification",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1040",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Constant offset on a paired measurement agreement plot",
+  "concept": "An approximately horizontal band of paired differences displaced from zero indicates a constant directional bias over the observed measurement range",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1041",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Matched-pair odds ratio in a case-control study",
+  "concept": "Only exposure-discordant matched pairs enter the matched odds ratio, with case-only exposures in the numerator",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1042",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Providing a recommendation informed by the patient’s priorities",
+  "concept": "When a patient requests a physician recommendation between reasonable alternatives with different tradeoffs, elicit the outcomes that matter to the patient",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1043",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Supporting a request for a second opinion",
+  "concept": "Support a patient’s request for independent review and facilitate access to the records needed for that consultation while preserving continuity",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1044",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying the purpose of a dose-finding study",
+  "concept": "Correct the impression that a protocol-assigned dose in an early-phase oncology trial is selected to benefit the individual and allow questions before enrollment",
+  "asks": "physician response"
  }
 ]

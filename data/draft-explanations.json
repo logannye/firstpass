@@ -2,5 +2,2031 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q1005",
+      "questionHash": "c7cac7d54f59b2c2fee4f260efb31e20fad2c29f0d7b8dc471bec202b8c3546b",
+      "parts": {
+        "point": "Regular early ingestion of peanut-containing food in infants able to tolerate it can reduce later clinical peanut allergy. A challenge after a period of avoidance can test whether a difference remains detectable after regular ingestion stops.",
+        "right": "Early exposure is expected to lower later clinical reactivity, making X the likely early-consumption group. Reactions are less common in X at both scheduled challenges, including after the groups have eaten the same peanut-free diet for a year. The two rates describe those assessments only.",
+        "wrong": {
+          "A": "X is the group expected to have received peanut. Its proportion of positive challenges is lower at the post-avoidance assessment as well as at the feeding endpoint.",
+          "C": "Y has more positive challenges at the feeding endpoint. The lower rate belongs to X there and at the later assessment.",
+          "D": "A lower rate is evident at both assessments, but it belongs to X. The higher rates in Y fit the group that initially avoided peanut."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Regular early ingestion of peanut-containing food in infants able to tolerate it can reduce later clinical peanut allergy. A challenge after a period of avoidance can test whether a difference remains detectable after regular ingestion stops.",
+          "page": null,
+          "note": "Early dietary exposure and oral challenges after a year of avoidance were studied in the LEAP-On trial (https://pubmed.ncbi.nlm.nih.gov/26942922/). First Aid does not give these intervention data. The figure uses original illustrative percentages."
+        },
+        {
+          "part": "right",
+          "statement": "Early exposure is expected to lower later clinical reactivity, making X the likely early-consumption group. Reactions are less common in X at both scheduled challenges, including after the groups have eaten the same peanut-free diet for a year. The two rates describe those assessments only.",
+          "page": null,
+          "note": "Early dietary exposure and oral challenges after a year of avoidance were studied in the LEAP-On trial (https://pubmed.ncbi.nlm.nih.gov/26942922/). First Aid does not give these intervention data. The figure uses original illustrative percentages."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "X is the group expected to have received peanut. Its proportion of positive challenges is lower at the post-avoidance assessment as well as at the feeding endpoint.",
+          "page": null,
+          "note": "Early dietary exposure and oral challenges after a year of avoidance were studied in the LEAP-On trial (https://pubmed.ncbi.nlm.nih.gov/26942922/). First Aid does not give these intervention data. The figure uses original illustrative percentages."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Y has more positive challenges at the feeding endpoint. The lower rate belongs to X there and at the later assessment.",
+          "page": null,
+          "note": "Early dietary exposure and oral challenges after a year of avoidance were studied in the LEAP-On trial (https://pubmed.ncbi.nlm.nih.gov/26942922/). First Aid does not give these intervention data. The figure uses original illustrative percentages."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A lower rate is evident at both assessments, but it belongs to X. The higher rates in Y fit the group that initially avoided peanut.",
+          "page": null,
+          "note": "Early dietary exposure and oral challenges after a year of avoidance were studied in the LEAP-On trial (https://pubmed.ncbi.nlm.nih.gov/26942922/). First Aid does not give these intervention data. The figure uses original illustrative percentages."
+        }
+      ]
+    },
+    {
+      "id": "q1006",
+      "questionHash": "de709f1c75d6ffb2b284f172bf74a1604cc7a304d5f0622e7e161f6e7abef535",
+      "parts": {
+        "point": "Iron depletion limits insertion of ferrous iron into protoporphyrin IX during heme production. Incorporation of zinc instead increases the amount of zinc protoporphyrin in developing erythrocytes.",
+        "right": "A low ferritin concentration and elevated iron-binding capacity support depleted stores. With little iron available for the terminal step of heme synthesis, some protoporphyrin rings acquire zinc. These molecules persist as the erythrocytes enter the circulation.",
+        "wrong": {
+          "A": "Coproporphyrinogen III is an intermediate upstream of protoporphyrin IX. It is not the zinc-containing end product that accompanies iron-limited erythropoiesis.",
+          "B": "Ferrous heme is the normal iron-containing product. Its synthesis is limited when usable iron is scarce.",
+          "C": "Porphobilinogen is an early building block in the heme pathway. The iron-sensitive substitution occurs after the protoporphyrin ring has already been formed.",
+          "D": "Uroporphyrinogen III is an earlier heme precursor. Iron is inserted later, into protoporphyrin IX, where zinc substitution can occur."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Iron depletion limits insertion of ferrous iron into protoporphyrin IX during heme production. Incorporation of zinc instead increases the amount of zinc protoporphyrin in developing erythrocytes.",
+          "page": 424,
+          "note": "The assessment of zinc protoporphyrin in iron-limited erythropoiesis is discussed in https://pubmed.ncbi.nlm.nih.gov/8171931/. Fluorometric findings in microcytic anemias were studied directly in https://pubmed.ncbi.nlm.nih.gov/1008485/."
+        },
+        {
+          "part": "right",
+          "statement": "A low ferritin concentration and elevated iron-binding capacity support depleted stores. With little iron available for the terminal step of heme synthesis, some protoporphyrin rings acquire zinc. These molecules persist as the erythrocytes enter the circulation.",
+          "page": 424,
+          "note": "The assessment of zinc protoporphyrin in iron-limited erythropoiesis is discussed in https://pubmed.ncbi.nlm.nih.gov/8171931/. Fluorometric findings in microcytic anemias were studied directly in https://pubmed.ncbi.nlm.nih.gov/1008485/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Coproporphyrinogen III is an intermediate upstream of protoporphyrin IX. It is not the zinc-containing end product that accompanies iron-limited erythropoiesis.",
+          "page": 430,
+          "note": "The assessment of zinc protoporphyrin in iron-limited erythropoiesis is discussed in https://pubmed.ncbi.nlm.nih.gov/8171931/. Fluorometric findings in microcytic anemias were studied directly in https://pubmed.ncbi.nlm.nih.gov/1008485/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Ferrous heme is the normal iron-containing product. Its synthesis is limited when usable iron is scarce.",
+          "page": 430,
+          "note": "The assessment of zinc protoporphyrin in iron-limited erythropoiesis is discussed in https://pubmed.ncbi.nlm.nih.gov/8171931/. Fluorometric findings in microcytic anemias were studied directly in https://pubmed.ncbi.nlm.nih.gov/1008485/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Porphobilinogen is an early building block in the heme pathway. The iron-sensitive substitution occurs after the protoporphyrin ring has already been formed.",
+          "page": 430,
+          "note": "The assessment of zinc protoporphyrin in iron-limited erythropoiesis is discussed in https://pubmed.ncbi.nlm.nih.gov/8171931/. Fluorometric findings in microcytic anemias were studied directly in https://pubmed.ncbi.nlm.nih.gov/1008485/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Uroporphyrinogen III is an earlier heme precursor. Iron is inserted later, into protoporphyrin IX, where zinc substitution can occur.",
+          "page": 430,
+          "note": "The assessment of zinc protoporphyrin in iron-limited erythropoiesis is discussed in https://pubmed.ncbi.nlm.nih.gov/8171931/. Fluorometric findings in microcytic anemias were studied directly in https://pubmed.ncbi.nlm.nih.gov/1008485/."
+        }
+      ]
+    },
+    {
+      "id": "q1007",
+      "questionHash": "90dce73856a038eaf42f0b00f7c38db2e809561012c634ab7ac5919ae6b1d548",
+      "parts": {
+        "point": "Lymphocutaneous sporotrichosis causes a lesion at the inoculation site followed by subcutaneous nodules along the draining lymphatics. The illness is usually localized and evolves over weeks.",
+        "right": "The original hand ulcer and later forearm nodules trace a lymphatic route from the site of a plant injury. The indolent course, limited systemic illness, and elongated yeast forms support Sporothrix infection.",
+        "wrong": {
+          "A": "Bartonella henselae can produce an inoculation papule followed by an enlarged regional lymph node. It is a bacterium and would not appear as budding yeast within serial cutaneous nodules.",
+          "B": "Blastomyces can involve the skin, but it typically forms larger broad-based budding yeasts. The elongated yeasts and ascending lesions after local inoculation support Sporothrix.",
+          "C": "Nocardia can cause a subcutaneous infection after traumatic inoculation. Its branching bacterial filaments differ from the elongated budding yeast in this biopsy.",
+          "E": "Staphylococcus aureus more often produces an acute painful abscess or cellulitis. Sequential nearly painless nodules with budding yeast are a poor fit for a staphylococcal infection."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Lymphocutaneous sporotrichosis causes a lesion at the inoculation site followed by subcutaneous nodules along the draining lymphatics. The illness is usually localized and evolves over weeks.",
+          "page": 151,
+          "note": "CDC clinical features of sporotrichosis: https://www.cdc.gov/sporotrichosis/hcp/clinical-overview/."
+        },
+        {
+          "part": "right",
+          "statement": "The original hand ulcer and later forearm nodules trace a lymphatic route from the site of a plant injury. The indolent course, limited systemic illness, and elongated yeast forms support Sporothrix infection.",
+          "page": 151,
+          "note": "CDC clinical features of sporotrichosis: https://www.cdc.gov/sporotrichosis/hcp/clinical-overview/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bartonella henselae can produce an inoculation papule followed by an enlarged regional lymph node. It is a bacterium and would not appear as budding yeast within serial cutaneous nodules.",
+          "page": 147,
+          "note": "CDC clinical features of sporotrichosis: https://www.cdc.gov/sporotrichosis/hcp/clinical-overview/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Blastomyces can involve the skin, but it typically forms larger broad-based budding yeasts. The elongated yeasts and ascending lesions after local inoculation support Sporothrix.",
+          "page": 149,
+          "note": "CDC clinical features of sporotrichosis: https://www.cdc.gov/sporotrichosis/hcp/clinical-overview/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Nocardia can cause a subcutaneous infection after traumatic inoculation. Its branching bacterial filaments differ from the elongated budding yeast in this biopsy.",
+          "page": 137,
+          "note": "CDC clinical features of sporotrichosis: https://www.cdc.gov/sporotrichosis/hcp/clinical-overview/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Staphylococcus aureus more often produces an acute painful abscess or cellulitis. Sequential nearly painless nodules with budding yeast are a poor fit for a staphylococcal infection.",
+          "page": 133,
+          "note": "CDC clinical features of sporotrichosis: https://www.cdc.gov/sporotrichosis/hcp/clinical-overview/."
+        }
+      ]
+    },
+    {
+      "id": "q1008",
+      "questionHash": "9b58ced2ce7ac9983bf61b7fdfc193ee0ae8da23669fb1534657a4b6064d9916",
+      "parts": {
+        "point": "The Fanconi anemia pathway coordinates repair of DNA interstrand cross-links. These covalent links prevent the two strands from separating normally during replication.",
+        "right": "Macrocytosis followed by progressive pancytopenia, an abnormal radius and thumb, and a kidney anomaly suggest inherited marrow failure. Excess chromosome breaks and radial forms after exposure to a cross-linking agent identify the specific defect.",
+        "wrong": {
+          "A": "An alkyl group on an individual base is a different lesion from a physical bridge between the two DNA strands. The chromosome breakage challenge specifically tests the cellular response to cross-links.",
+          "C": "Replication errors that leave mispaired bases are corrected by mismatch repair. Such an error does not covalently tether opposite strands together.",
+          "D": "Pyrimidine dimers are links between adjacent bases on the same strand, classically produced by ultraviolet radiation. Nucleotide excision repair removes these lesions.",
+          "E": "Deamination converts cytosine to uracil, which can be removed by base excision repair. This single-base lesion differs from the damage targeted by the breakage test."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The Fanconi anemia pathway coordinates repair of DNA interstrand cross-links. These covalent links prevent the two strands from separating normally during replication.",
+          "page": 37,
+          "note": "Fanconi Cancer Foundation guidelines describe the chromosomal breakage test and repair of DNA interstrand cross-links: https://fanconi.org/clinical-care-guidelines/diagnosis-of-fanconi-anemia-testing-and-genetic-counseling/."
+        },
+        {
+          "part": "right",
+          "statement": "Macrocytosis followed by progressive pancytopenia, an abnormal radius and thumb, and a kidney anomaly suggest inherited marrow failure. Excess chromosome breaks and radial forms after exposure to a cross-linking agent identify the specific defect.",
+          "page": 427,
+          "note": "Fanconi Cancer Foundation guidelines describe the chromosomal breakage test and repair of DNA interstrand cross-links: https://fanconi.org/clinical-care-guidelines/diagnosis-of-fanconi-anemia-testing-and-genetic-counseling/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An alkyl group on an individual base is a different lesion from a physical bridge between the two DNA strands. The chromosome breakage challenge specifically tests the cellular response to cross-links.",
+          "page": 37,
+          "note": "Fanconi Cancer Foundation guidelines describe the chromosomal breakage test and repair of DNA interstrand cross-links: https://fanconi.org/clinical-care-guidelines/diagnosis-of-fanconi-anemia-testing-and-genetic-counseling/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Replication errors that leave mispaired bases are corrected by mismatch repair. Such an error does not covalently tether opposite strands together.",
+          "page": 37
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pyrimidine dimers are links between adjacent bases on the same strand, classically produced by ultraviolet radiation. Nucleotide excision repair removes these lesions.",
+          "page": 37
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Deamination converts cytosine to uracil, which can be removed by base excision repair. This single-base lesion differs from the damage targeted by the breakage test.",
+          "page": 37,
+          "note": "Fanconi Cancer Foundation guidelines describe the chromosomal breakage test and repair of DNA interstrand cross-links: https://fanconi.org/clinical-care-guidelines/diagnosis-of-fanconi-anemia-testing-and-genetic-counseling/."
+        }
+      ]
+    },
+    {
+      "id": "q1009",
+      "questionHash": "92c428a690bf6c1e6ad3ed7d8e33e0e2aba8871e6a61ded615a47c99943663d8",
+      "parts": {
+        "point": "A granulocyte colony-stimulating factor promotes proliferation and maturation in the neutrophil lineage. Increased marrow production can precede recovery of circulating neutrophils after chemotherapy.",
+        "right": "The drug-treated culture contains nearly three times its initial number of dividing granulocyte precursors, while the erythroid population is stable. The later selective rise in blood neutrophils is consistent with production of new granulocytes.",
+        "wrong": {
+          "A": "Longer survival of circulating cells could raise the blood count. It would not explain expansion of dividing granulocyte precursors in an isolated marrow culture.",
+          "B": "Demargination transfers mature neutrophils from a vessel wall into the sampled circulation. No vascular surface is needed for the precursor response observed in the marrow culture.",
+          "D": "Mobilizing mature neutrophils from an existing reserve can raise the blood count promptly. Release of stored cells alone cannot account for the larger population of dividing precursors.",
+          "E": "A shared increase in both lineages would raise the erythroid population along with the granulocyte precursors. Erythroid counts remain at baseline with drug and vehicle."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A granulocyte colony-stimulating factor promotes proliferation and maturation in the neutrophil lineage. Increased marrow production can precede recovery of circulating neutrophils after chemotherapy.",
+          "page": 119,
+          "note": "The filgrastim prescribing information describes effects on granulocyte progenitor proliferation and differentiation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/103353s5201lbl.pdf. The count ratios are original."
+        },
+        {
+          "part": "right",
+          "statement": "The drug-treated culture contains nearly three times its initial number of dividing granulocyte precursors, while the erythroid population is stable. The later selective rise in blood neutrophils is consistent with production of new granulocytes.",
+          "page": 119,
+          "note": "The filgrastim prescribing information describes effects on granulocyte progenitor proliferation and differentiation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/103353s5201lbl.pdf. The count ratios are original."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Longer survival of circulating cells could raise the blood count. It would not explain expansion of dividing granulocyte precursors in an isolated marrow culture.",
+          "page": null,
+          "note": "Inference from the original marrow culture and the distinct site of circulating cell clearance. The filgrastim prescribing information describes effects on granulocyte progenitor proliferation and differentiation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/103353s5201lbl.pdf. The count ratios are original."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Demargination transfers mature neutrophils from a vessel wall into the sampled circulation. No vascular surface is needed for the precursor response observed in the marrow culture.",
+          "page": 119,
+          "note": "The filgrastim prescribing information describes effects on granulocyte progenitor proliferation and differentiation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/103353s5201lbl.pdf. The count ratios are original."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Mobilizing mature neutrophils from an existing reserve can raise the blood count promptly. Release of stored cells alone cannot account for the larger population of dividing precursors.",
+          "page": 119,
+          "note": "The filgrastim prescribing information describes effects on granulocyte progenitor proliferation and differentiation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/103353s5201lbl.pdf. The count ratios are original."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A shared increase in both lineages would raise the erythroid population along with the granulocyte precursors. Erythroid counts remain at baseline with drug and vehicle.",
+          "page": null,
+          "note": "Interpretation of the original culture comparison. The filgrastim prescribing information describes effects on granulocyte progenitor proliferation and differentiation: https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/103353s5201lbl.pdf. The count ratios are original."
+        }
+      ]
+    },
+    {
+      "id": "q1010",
+      "questionHash": "736a1ff3091645edca6061b5d21163a0cbae9004a75e2d60d5eaf61d062928bb",
+      "parts": {
+        "point": "A lesion of the dorsal rostral midbrain can impair upward conjugate gaze and the pupil light response while sparing constriction during near focus. A pineal-region mass can compress this area.",
+        "right": "Both eyes fail to elevate despite full horizontal movement. The dissociation between weak light responses and intact constriction to near focus localizes the pupillary deficit to the pretectal region. Together the findings indicate dorsal midbrain compression.",
+        "wrong": {
+          "B": "The lateral medulla contains vestibular and other sensory pathways and the nucleus ambiguus. A lesion there tends to cause vertigo, sensory loss, or swallowing difficulty rather than this paired gaze and pupil deficit.",
+          "C": "The medial longitudinal fasciculus coordinates horizontal gaze between the eyes. Its interruption typically weakens adduction during conjugate horizontal gaze, which is intact here.",
+          "D": "Optic chiasm compression commonly produces loss of the temporal visual fields. It does not account for the specific restriction of upward eye movements.",
+          "E": "A ventral medullary lesion is better placed to affect descending corticospinal fibers. The vertical gaze centers and pretectal pupil pathways lie more rostrally in the midbrain."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A lesion of the dorsal rostral midbrain can impair upward conjugate gaze and the pupil light response while sparing constriction during near focus. A pineal-region mass can compress this area.",
+          "page": 542
+        },
+        {
+          "part": "right",
+          "statement": "Both eyes fail to elevate despite full horizontal movement. The dissociation between weak light responses and intact constriction to near focus localizes the pupillary deficit to the pretectal region. Together the findings indicate dorsal midbrain compression.",
+          "page": 542
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The lateral medulla contains vestibular and other sensory pathways and the nucleus ambiguus. A lesion there tends to cause vertigo, sensory loss, or swallowing difficulty rather than this paired gaze and pupil deficit.",
+          "page": 527
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The medial longitudinal fasciculus coordinates horizontal gaze between the eyes. Its interruption typically weakens adduction during conjugate horizontal gaze, which is intact here.",
+          "page": 558
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Optic chiasm compression commonly produces loss of the temporal visual fields. It does not account for the specific restriction of upward eye movements.",
+          "page": 557
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A ventral medullary lesion is better placed to affect descending corticospinal fibers. The vertical gaze centers and pretectal pupil pathways lie more rostrally in the midbrain.",
+          "page": 527,
+          "note": "First Aid 2026 p. 542 describes the dorsal midbrain syndrome."
+        }
+      ]
+    },
+    {
+      "id": "q1011",
+      "questionHash": "03d373957c78694ef411fc1176f1b54c8fd55b7a43ba06f083bd6026ee6c7749",
+      "parts": {
+        "point": "Schizoaffective disorder requires a major mood episode concurrent with core symptoms of schizophrenia. Major mood episodes occupy most of the illness. Hallucinations or delusions must also persist for at least two weeks in the absence of a major mood episode.",
+        "right": "Major depression occupied roughly thirteen of the eighteen months. Hallucinations and delusions persisted for six weeks when the depressive syndrome had remitted. The absence of mania identifies the depressive type.",
+        "wrong": {
+          "A": "Bipolar I disorder requires a manic episode. She has had major depression and psychosis but no episode of mania.",
+          "B": "Delusional disorder does not usually feature the sustained prominent hallucinations and prolonged syndromal mood episodes described here. The timing and extent of illness fit schizoaffective disorder better.",
+          "C": "In major depression with psychotic features, psychosis is confined to depressive episodes. Both the voices and the fixed belief remained when her mood returned to baseline.",
+          "E": "A person with schizophrenia can have mood episodes, but they occupy a minority of the total illness when present. Major depression accounts for most of this patient’s illness."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Schizoaffective disorder requires a major mood episode concurrent with core symptoms of schizophrenia. Major mood episodes occupy most of the illness. Hallucinations or delusions must also persist for at least two weeks in the absence of a major mood episode.",
+          "page": 577,
+          "note": "American Psychiatric Association describes concurrent mood and schizophrenia symptoms, the required duration of mood symptoms, and the interval of independent psychosis: https://www.psychiatry.org/patients-families/schizophrenia/what-is-schizophrenia/."
+        },
+        {
+          "part": "right",
+          "statement": "Major depression occupied roughly thirteen of the eighteen months. Hallucinations and delusions persisted for six weeks when the depressive syndrome had remitted. The absence of mania identifies the depressive type.",
+          "page": 577
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bipolar I disorder requires a manic episode. She has had major depression and psychosis but no episode of mania.",
+          "page": 578
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Delusional disorder does not usually feature the sustained prominent hallucinations and prolonged syndromal mood episodes described here. The timing and extent of illness fit schizoaffective disorder better.",
+          "page": 577
+        },
+        {
+          "part": "wrong.C",
+          "statement": "In major depression with psychotic features, psychosis is confined to depressive episodes. Both the voices and the fixed belief remained when her mood returned to baseline.",
+          "page": 578
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A person with schizophrenia can have mood episodes, but they occupy a minority of the total illness when present. Major depression accounts for most of this patient’s illness.",
+          "page": 577
+        }
+      ]
+    },
+    {
+      "id": "q1012",
+      "questionHash": "085ff2e8493ef2b12407942527d7cff2a69e699cb2084a8db89318f88d0635fd",
+      "parts": {
+        "point": "Bilateral hippocampal injury impairs formation of new declarative memories. Repeated practice can still improve a motor skill even when the person has no conscious recollection of having practiced.",
+        "right": "Mirror tracing is learned through repeated visuomotor adjustments. The speed or accuracy of his tracing can improve without his recognizing the therapist or recalling an earlier trial.",
+        "wrong": {
+          "A": "Recounting a prior session requires an episodic memory of a particular event. The failure to remember meeting the therapist shows that this process is impaired.",
+          "B": "Remembering a newly introduced phone number after the training interval requires forming a lasting memory for an arbitrary fact. His preserved knowledge of an old address does not imply an intact ability to learn new facts.",
+          "C": "Retrieving a recently taught object name the next day depends on retention of new declarative information. A practiced movement is more likely to improve than this naming task.",
+          "D": "Recognizing a newly learned arbitrary association depends substantially on medial temporal memory systems. It is less likely to improve normally than performance of a practiced visuomotor skill."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Bilateral hippocampal injury impairs formation of new declarative memories. Repeated practice can still improve a motor skill even when the person has no conscious recollection of having practiced.",
+          "page": 524,
+          "note": "Skill acquisition during mirror tracing was demonstrated directly in patients with amnesia: https://pubmed.ncbi.nlm.nih.gov/8136066/."
+        },
+        {
+          "part": "right",
+          "statement": "Mirror tracing is learned through repeated visuomotor adjustments. The speed or accuracy of his tracing can improve without his recognizing the therapist or recalling an earlier trial.",
+          "page": 524,
+          "note": "Skill acquisition during mirror tracing was demonstrated directly in patients with amnesia: https://pubmed.ncbi.nlm.nih.gov/8136066/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Recounting a prior session requires an episodic memory of a particular event. The failure to remember meeting the therapist shows that this process is impaired.",
+          "page": 524,
+          "note": "Skill acquisition during mirror tracing was demonstrated directly in patients with amnesia: https://pubmed.ncbi.nlm.nih.gov/8136066/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Remembering a newly introduced phone number after the training interval requires forming a lasting memory for an arbitrary fact. His preserved knowledge of an old address does not imply an intact ability to learn new facts.",
+          "page": 524,
+          "note": "Skill acquisition during mirror tracing was demonstrated directly in patients with amnesia: https://pubmed.ncbi.nlm.nih.gov/8136066/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Retrieving a recently taught object name the next day depends on retention of new declarative information. A practiced movement is more likely to improve than this naming task.",
+          "page": 524,
+          "note": "Skill acquisition during mirror tracing was demonstrated directly in patients with amnesia: https://pubmed.ncbi.nlm.nih.gov/8136066/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Recognizing a newly learned arbitrary association depends substantially on medial temporal memory systems. It is less likely to improve normally than performance of a practiced visuomotor skill.",
+          "page": 524,
+          "note": "Skill acquisition during mirror tracing was demonstrated directly in patients with amnesia: https://pubmed.ncbi.nlm.nih.gov/8136066/."
+        }
+      ]
+    },
+    {
+      "id": "q1013",
+      "questionHash": "7abf32678e8a978f4ba04898e96718fec4b15bec3a7581bfdf67c9cc2657cc98",
+      "parts": {
+        "point": "When intracranial pressure exceeds central venous pressure, cerebral perfusion pressure is the mean arterial pressure minus intracranial pressure. Both terms must be considered when comparing two time points.",
+        "right": "The initial pressure gradient is 92 − 24 = 68 mm Hg. The later gradient is 71 − 14 = 57 mm Hg. Subtracting the initial value from the later one gives 57 − 68 = −11 mm Hg.",
+        "wrong": {
+          "A": "A change of −31 adds the magnitudes of both pressure declines. The fall in intracranial pressure partly offsets the effect of lower arterial pressure.",
+          "B": "A change of −21 is the fall in mean arterial pressure alone. Intracranial pressure also fell, so the perfusion gradient declined by a smaller amount.",
+          "D": "A gain of 10 considers only the reduction in intracranial pressure. The larger loss of 21 mm Hg on the arterial side more than offsets that benefit.",
+          "E": "The difference between the gradients is 11 mm Hg in magnitude. Because the later gradient is lower, the requested signed change is negative."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When intracranial pressure exceeds central venous pressure, cerebral perfusion pressure is the mean arterial pressure minus intracranial pressure. Both terms must be considered when comparing two time points.",
+          "page": 512,
+          "note": "Calculated from the original hemodynamic values using First Aid 2026 p. 512. Central venous pressure is below intracranial pressure during both measurements."
+        },
+        {
+          "part": "right",
+          "statement": "The initial pressure gradient is 92 − 24 = 68 mm Hg. The later gradient is 71 − 14 = 57 mm Hg. Subtracting the initial value from the later one gives 57 − 68 = −11 mm Hg.",
+          "page": 512,
+          "note": "Calculated from the original hemodynamic values using First Aid 2026 p. 512. Central venous pressure is below intracranial pressure during both measurements."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A change of −31 adds the magnitudes of both pressure declines. The fall in intracranial pressure partly offsets the effect of lower arterial pressure.",
+          "page": 512,
+          "note": "Calculated from the original hemodynamic values using First Aid 2026 p. 512. Central venous pressure is below intracranial pressure during both measurements."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A change of −21 is the fall in mean arterial pressure alone. Intracranial pressure also fell, so the perfusion gradient declined by a smaller amount.",
+          "page": 512,
+          "note": "Calculated from the original hemodynamic values using First Aid 2026 p. 512. Central venous pressure is below intracranial pressure during both measurements."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A gain of 10 considers only the reduction in intracranial pressure. The larger loss of 21 mm Hg on the arterial side more than offsets that benefit.",
+          "page": 512,
+          "note": "Calculated from the original hemodynamic values using First Aid 2026 p. 512. Central venous pressure is below intracranial pressure during both measurements."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The difference between the gradients is 11 mm Hg in magnitude. Because the later gradient is lower, the requested signed change is negative.",
+          "page": 512,
+          "note": "Calculated from the original hemodynamic values using First Aid 2026 p. 512. Central venous pressure is below intracranial pressure during both measurements."
+        }
+      ]
+    },
+    {
+      "id": "q1014",
+      "questionHash": "060da1571da313641c4968cf4c1dfca9b152b3f861ca8cd3fd2348bc934fe0be",
+      "parts": {
+        "point": "Hidradenitis suppurativa produces recurrent tender nodules in characteristic intertriginous areas. Chronic lesions form connected draining tunnels, scars, and paired comedones.",
+        "right": "The disease repeatedly affects her axillae and groin. Fluid emerging from a separate opening on pressure demonstrates a tunnel, while the paired follicular openings and depressed scars show chronic remodeling in the same areas.",
+        "wrong": {
+          "A": "Clusters of bacterial boils can drain through several openings during an acute infection. Years of recurrent lesions in multiple skin folds, with old tunnels and paired comedones between flares, favor hidradenitis suppurativa.",
+          "B": "Cutaneous Crohn disease can produce inflammatory skin lesions, particularly around the perineum. Paired comedones with recurrent deep axillary and groin nodules and tunnels favor hidradenitis suppurativa.",
+          "D": "Nodulocystic acne can produce comedones and scars, but typically favors the face and upper trunk. The repeatedly affected intertriginous sites and interconnected channels favor hidradenitis suppurativa.",
+          "E": "A ruptured epidermoid cyst can cause a tender draining nodule. It would be less likely to produce recurrent bilateral fold involvement with multiple connected openings and characteristic scars."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hidradenitis suppurativa produces recurrent tender nodules in characteristic intertriginous areas. Chronic lesions form connected draining tunnels, scars, and paired comedones.",
+          "page": null,
+          "note": "North American clinical guidelines describe typical lesions, recurrences and sites: https://pmc.ncbi.nlm.nih.gov/articles/PMC9131894/."
+        },
+        {
+          "part": "right",
+          "statement": "The disease repeatedly affects her axillae and groin. Fluid emerging from a separate opening on pressure demonstrates a tunnel, while the paired follicular openings and depressed scars show chronic remodeling in the same areas.",
+          "page": null,
+          "note": "North American clinical guidelines describe typical lesions, recurrences and sites: https://pmc.ncbi.nlm.nih.gov/articles/PMC9131894/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Clusters of bacterial boils can drain through several openings during an acute infection. Years of recurrent lesions in multiple skin folds, with old tunnels and paired comedones between flares, favor hidradenitis suppurativa.",
+          "page": null,
+          "note": "North American clinical guidelines describe typical lesions, recurrences and sites: https://pmc.ncbi.nlm.nih.gov/articles/PMC9131894/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cutaneous Crohn disease can produce inflammatory skin lesions, particularly around the perineum. Paired comedones with recurrent deep axillary and groin nodules and tunnels favor hidradenitis suppurativa.",
+          "page": 392,
+          "note": "First Aid covers intestinal and perianal Crohn disease. The skin comparison follows the clinical diagnostic features in the North American hidradenitis guideline: https://pmc.ncbi.nlm.nih.gov/articles/PMC9131894/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Nodulocystic acne can produce comedones and scars, but typically favors the face and upper trunk. The repeatedly affected intertriginous sites and interconnected channels favor hidradenitis suppurativa.",
+          "page": 485,
+          "note": "North American clinical guidelines describe typical lesions, recurrences and sites: https://pmc.ncbi.nlm.nih.gov/articles/PMC9131894/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A ruptured epidermoid cyst can cause a tender draining nodule. It would be less likely to produce recurrent bilateral fold involvement with multiple connected openings and characteristic scars.",
+          "page": null,
+          "note": "North American clinical guidelines describe typical lesions, recurrences and sites: https://pmc.ncbi.nlm.nih.gov/articles/PMC9131894/."
+        }
+      ]
+    },
+    {
+      "id": "q1015",
+      "questionHash": "e39f297f76de9099f1106449453ad157942d4e9fd7060fe52fdb3a55f0a05902",
+      "parts": {
+        "point": "Leucine can stimulate mTORC1 signaling in skeletal muscle. Phosphorylation of 4E-BP1 releases its hold on eIF4E, allowing the cap-binding complex to assemble on an existing mRNA.",
+        "right": "The biopsy shows that less eIF4E remains bound to its inhibitor after the leucine-enriched drink. This makes the cap-binding protein available to recruit eIF4G, a scaffold that helps bring the small ribosomal subunit to the transcript. More ribosomes can begin translation even though the amount of messenger RNA stays the same.",
+        "wrong": {
+          "A": "An aminoacyl-tRNA synthetase attaches each amino acid to its matching transfer RNA. The measured change concerns a protein that binds the mRNA cap, a separate step in using the charged transfer RNAs.",
+          "C": "A release factor recognizes a stop codon and permits hydrolysis of the bond attaching the completed polypeptide to its transfer RNA. Cap recruitment occurs at the opposite end of the translation cycle.",
+          "D": "Translocation advances the ribosome by one codon during elongation. It occurs after the small and large subunits have assembled on the mRNA and formed a peptide bond.",
+          "E": "During elongation, an incoming aminoacyl-tRNA pairs its anticodon with the codon in the A site. The observed release of eIF4E acts earlier, when a ribosome is being recruited to the transcript."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Leucine can stimulate mTORC1 signaling in skeletal muscle. Phosphorylation of 4E-BP1 releases its hold on eIF4E, allowing the cap-binding complex to assemble on an existing mRNA.",
+          "page": 43,
+          "note": "First Aid 2026 p. 43 places eukaryotic initiation at the 5′ cap. The binding and phosphorylation experiments are reported at https://pubmed.ncbi.nlm.nih.gov/10364159/ and https://pubmed.ncbi.nlm.nih.gov/26170285/. Human muscle biopsy data after exercise and leucine-enriched feeding: https://pubmed.ncbi.nlm.nih.gov/32806711/."
+        },
+        {
+          "part": "right",
+          "statement": "The biopsy shows that less eIF4E remains bound to its inhibitor after the leucine-enriched drink. This makes the cap-binding protein available to recruit eIF4G, a scaffold that helps bring the small ribosomal subunit to the transcript. More ribosomes can begin translation even though the amount of messenger RNA stays the same.",
+          "page": 43,
+          "note": "First Aid 2026 p. 43 places eukaryotic initiation at the 5′ cap. The binding and phosphorylation experiments are reported at https://pubmed.ncbi.nlm.nih.gov/10364159/ and https://pubmed.ncbi.nlm.nih.gov/26170285/. Human muscle biopsy data after exercise and leucine-enriched feeding: https://pubmed.ncbi.nlm.nih.gov/32806711/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An aminoacyl-tRNA synthetase attaches each amino acid to its matching transfer RNA. The measured change concerns a protein that binds the mRNA cap, a separate step in using the charged transfer RNAs.",
+          "page": 42
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A release factor recognizes a stop codon and permits hydrolysis of the bond attaching the completed polypeptide to its transfer RNA. Cap recruitment occurs at the opposite end of the translation cycle.",
+          "page": 43
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Translocation advances the ribosome by one codon during elongation. It occurs after the small and large subunits have assembled on the mRNA and formed a peptide bond.",
+          "page": 43
+        },
+        {
+          "part": "wrong.E",
+          "statement": "During elongation, an incoming aminoacyl-tRNA pairs its anticodon with the codon in the A site. The observed release of eIF4E acts earlier, when a ribosome is being recruited to the transcript.",
+          "page": 43,
+          "note": "First Aid 2026 p. 43 places eukaryotic initiation at the 5′ cap. The binding and phosphorylation experiments are reported at https://pubmed.ncbi.nlm.nih.gov/10364159/ and https://pubmed.ncbi.nlm.nih.gov/26170285/. Human muscle biopsy data after exercise and leucine-enriched feeding: https://pubmed.ncbi.nlm.nih.gov/32806711/."
+        }
+      ]
+    },
+    {
+      "id": "q1016",
+      "questionHash": "6515ee07b3528611c96cc4cc5664a8399dcab5a70bd5bec73356d3513fa96d03",
+      "parts": {
+        "point": "Tuberculoid Hansen disease can cause a small number of sharply defined skin plaques with impaired sensation. A vigorous cellular immune response forms granulomas and keeps the number of organisms low.",
+        "right": "The unnoticed burn and abnormal pinprick localize a sensory deficit to the pale plaque. Mycobacterium leprae involves superficial peripheral nerves, which accounts for granulomas in the same distribution. The localized disease and well-organized granulomas suggest effective cellular immunity, as seen at the tuberculoid end of the disease spectrum.",
+        "wrong": {
+          "A": "Sarcoidosis can produce organized, noncaseating granulomas in the skin. The distribution of granulomas along cutaneous nerves and the sharply restricted sensory loss favor Hansen disease.",
+          "B": "Granuloma annulare often forms a ring of smooth, raised bumps. It would leave the loss of pinprick sensation and granulomatous inflammation of small nerves unexplained.",
+          "C": "Localized scleroderma, or morphea, can produce a firm discolored plaque with thickened skin. Nerve-centered granulomas together with focal sensory loss favor a granulomatous neuritis.",
+          "D": "Pityriasis versicolor is a superficial Malassezia infection that produces finely scaling patches of altered pigmentation. Its superficial location cannot account for the granulomas involving dermal nerves.",
+          "F": "Vitiligo causes depigmented patches through loss of melanocytes. That mechanism explains a color change but leaves the sensory deficit and nerve-centered inflammation unexplained."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Tuberculoid Hansen disease can cause a small number of sharply defined skin plaques with impaired sensation. A vigorous cellular immune response forms granulomas and keeps the number of organisms low.",
+          "page": 139
+        },
+        {
+          "part": "right",
+          "statement": "The unnoticed burn and abnormal pinprick localize a sensory deficit to the pale plaque. Mycobacterium leprae involves superficial peripheral nerves, which accounts for granulomas in the same distribution. The localized disease and well-organized granulomas suggest effective cellular immunity, as seen at the tuberculoid end of the disease spectrum.",
+          "page": 139,
+          "note": "CDC clinical overview describes asymmetric sensory skin lesions, nerve involvement and bacterial burden: https://www.cdc.gov/leprosy/hcp/clinical-overview/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Sarcoidosis can produce organized, noncaseating granulomas in the skin. The distribution of granulomas along cutaneous nerves and the sharply restricted sensory loss favor Hansen disease.",
+          "page": 694,
+          "note": "First Aid 2026 p. 139 supplies the features of leprosy."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Granuloma annulare often forms a ring of smooth, raised bumps. It would leave the loss of pinprick sensation and granulomatous inflammation of small nerves unexplained.",
+          "page": null,
+          "note": "AAD photographs and descriptions document the annular papules: https://www.aad.org/public/diseases/a-z/granuloma-annulare-symptoms. The infectious findings are supported by First Aid 2026 p. 139."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Localized scleroderma, or morphea, can produce a firm discolored plaque with thickened skin. Nerve-centered granulomas together with focal sensory loss favor a granulomatous neuritis.",
+          "page": null,
+          "note": "AAD describes the hard, thickened, discolored lesions of morphea: https://www.aad.org/public/diseases/a-z/scleroderma-symptoms. First Aid 2026 p. 139 covers the nerve infection."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Pityriasis versicolor is a superficial Malassezia infection that produces finely scaling patches of altered pigmentation. Its superficial location cannot account for the granulomas involving dermal nerves.",
+          "page": 488
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Vitiligo causes depigmented patches through loss of melanocytes. That mechanism explains a color change but leaves the sensory deficit and nerve-centered inflammation unexplained.",
+          "page": 484
+        }
+      ]
+    },
+    {
+      "id": "q1017",
+      "questionHash": "43a2fac70b766592e80a55f1e52e1e5bddf047247b2e2a96ee77bda99b032707",
+      "parts": {
+        "point": "In young children, a sudden pull on the hand can cause the annular ligament to slip over the radial head and become caught in the radiocapitellar joint. Reduction frees the ligament and usually restores use of the arm within minutes.",
+        "right": "Catching the child by the hand applied longitudinal traction to her forearm. She then guarded her slightly flexed elbow. The annular ligament encircles the radial head at the proximal radioulnar joint. A lateral click followed by painless reaching indicates that the displaced ligament has slipped free.",
+        "wrong": {
+          "B": "The distal biceps tendon attaches to the radius and helps supinate the forearm. A torn tendon produces persistent weakness with resisted supination and would not recover its function after a click during gentle rotation.",
+          "C": "The lateral ulnar collateral ligament helps prevent posterolateral rotatory instability of the elbow. Injury to this stabilizer allows the joint to give way under load. The abrupt return of arm use after rotation fits release of the trapped annular ligament.",
+          "D": "The medial collateral ligament resists valgus force at the elbow. Such force loads the inner elbow, while the traction here produced a click near the radial head when the forearm rotated."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In young children, a sudden pull on the hand can cause the annular ligament to slip over the radial head and become caught in the radiocapitellar joint. Reduction frees the ligament and usually restores use of the arm within minutes.",
+          "page": 466,
+          "note": "AAOS describes entrapment and recovery after reduction: https://www.orthoinfo.org/bodypart/elbow/nursemaids-elbow/."
+        },
+        {
+          "part": "right",
+          "statement": "Catching the child by the hand applied longitudinal traction to her forearm. She then guarded her slightly flexed elbow. The annular ligament encircles the radial head at the proximal radioulnar joint. A lateral click followed by painless reaching indicates that the displaced ligament has slipped free.",
+          "page": 466
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The distal biceps tendon attaches to the radius and helps supinate the forearm. A torn tendon produces persistent weakness with resisted supination and would not recover its function after a click during gentle rotation.",
+          "page": null,
+          "note": "AAOS describes tendon insertion, function, and persistent weakness after a tear: https://www.orthoinfo.org/bodypart/elbow/biceps-tendon-tear-at-the-elbow/. First Aid 2026 p. 466 describes the observed traction injury."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The lateral ulnar collateral ligament helps prevent posterolateral rotatory instability of the elbow. Injury to this stabilizer allows the joint to give way under load. The abrupt return of arm use after rotation fits release of the trapped annular ligament.",
+          "page": null,
+          "note": "AAOS describes lateral ligament complex injury in posterolateral rotatory instability and medial ulnar collateral injury under valgus stress: https://www.orthoinfo.org/bodypart/elbow/recurrent-and-chronic-elbow-instability/. First Aid 2026 p. 466 covers the traction injury."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The medial collateral ligament resists valgus force at the elbow. Such force loads the inner elbow, while the traction here produced a click near the radial head when the forearm rotated.",
+          "page": null,
+          "note": "AAOS describes lateral ligament complex injury in posterolateral rotatory instability and medial ulnar collateral injury under valgus stress: https://www.orthoinfo.org/bodypart/elbow/recurrent-and-chronic-elbow-instability/. First Aid 2026 p. 466 covers the traction injury."
+        }
+      ]
+    },
+    {
+      "id": "q1018",
+      "questionHash": "db7ba5cc700ab67063e68f83076c445f68ea76766bfd52a22c87b397a1144feb",
+      "parts": {
+        "point": "Fusion of the conotruncal ridges divides the embryonic outflow tract into the aorta and pulmonary trunk. A persistent common arterial trunk sends blood to both circulations through a single semilunar valve.",
+        "right": "Starting at the ventricles and tracing upward, blood passes a single outlet valve before the right and left lung branches diverge from the vessel that continues to the aortic arch. The opening below the valve allows blood from both ventricles to enter that outlet. Failure of the outflow ridges to unite explains this combination.",
+        "wrong": {
+          "A": "Anterior displacement of the infundibular septum narrows the right ventricular outflow tract in tetralogy of Fallot. An overriding aorta and ventricular septal defect are also present in tetralogy. This defect does not produce the single outlet valve supplying the aorta and both pulmonary arteries shown here.",
+          "B": "Failure of endocardial cushion fusion at the atrioventricular canal can produce a common atrioventricular valve. The shared valve in this drawing sits at the ventricular outlet, where blood leaves the heart.",
+          "D": "Failure of an already formed outflow septum to spiral results in transposition. There are then two arterial trunks, with the aorta arising from the right ventricle and the pulmonary trunk from the left.",
+          "E": "The interventricular foramen normally closes as the membranous septum forms. Premature closure cannot explain an opening between the ventricles or a single trunk supplying the lungs and body."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fusion of the conotruncal ridges divides the embryonic outflow tract into the aorta and pulmonary trunk. A persistent common arterial trunk sends blood to both circulations through a single semilunar valve.",
+          "page": 284,
+          "note": "First Aid 2026 p. 300 describes the shared vessel and associated ventricular septal defect."
+        },
+        {
+          "part": "right",
+          "statement": "Starting at the ventricles and tracing upward, blood passes a single outlet valve before the right and left lung branches diverge from the vessel that continues to the aortic arch. The opening below the valve allows blood from both ventricles to enter that outlet. Failure of the outflow ridges to unite explains this combination.",
+          "page": 300,
+          "note": "The diagram is original. The fusion step is described on First Aid 2026 p. 284."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Anterior displacement of the infundibular septum narrows the right ventricular outflow tract in tetralogy of Fallot. An overriding aorta and ventricular septal defect are also present in tetralogy. This defect does not produce the single outlet valve supplying the aorta and both pulmonary arteries shown here.",
+          "page": 300
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Failure of endocardial cushion fusion at the atrioventricular canal can produce a common atrioventricular valve. The shared valve in this drawing sits at the ventricular outlet, where blood leaves the heart.",
+          "page": 285
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Failure of an already formed outflow septum to spiral results in transposition. There are then two arterial trunks, with the aorta arising from the right ventricle and the pulmonary trunk from the left.",
+          "page": 300
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The interventricular foramen normally closes as the membranous septum forms. Premature closure cannot explain an opening between the ventricles or a single trunk supplying the lungs and body.",
+          "page": 285
+        }
+      ]
+    },
+    {
+      "id": "q1019",
+      "questionHash": "40bbb3ec654282ad6b7848111a8717a7399db08210022638fdc21b889dc19746",
+      "parts": {
+        "point": "Vasospastic angina is a transient reduction in coronary blood flow caused by contraction of an epicardial artery. Episodes often occur at rest and can cause reversible ST elevation in the territory of the affected vessel.",
+        "right": "Inferior ST elevations appear only during the pain, and the right coronary artery narrows during an observed attack. Both the symptoms and the narrowing resolve when arterial smooth muscle relaxes. The brief ischemic episodes explain the preserved exercise tolerance and absence of a troponin rise.",
+        "wrong": {
+          "A": "Acute pericarditis commonly produces pleuritic, positional pain and widespread ST-segment elevation. It would not account for a discrete coronary narrowing that disappears during the angiogram.",
+          "B": "In coronary artery dissection, blood within the artery wall can compress the true lumen. Immediate disappearance of the entire narrowing after nitroglycerin supports reversible muscular contraction as its cause.",
+          "C": "Esophageal spasm can cause substernal pain and can respond to a nitrate. It provides no mechanism for the transient inferior ECG changes or angiographic narrowing during pain.",
+          "D": "Stable exertional angina develops when myocardial demand exceeds the flow available across a fixed stenosis. This patient tolerates uphill walking, and the observed narrowing vanishes within the procedure."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Vasospastic angina is a transient reduction in coronary blood flow caused by contraction of an epicardial artery. Episodes often occur at rest and can cause reversible ST elevation in the territory of the affected vessel.",
+          "page": 306,
+          "note": "The COVADIS group describes the combination of nitrate-responsive angina, transient ischemic ECG changes, and demonstrated spasm: https://pubmed.ncbi.nlm.nih.gov/26245334/."
+        },
+        {
+          "part": "right",
+          "statement": "Inferior ST elevations appear only during the pain, and the right coronary artery narrows during an observed attack. Both the symptoms and the narrowing resolve when arterial smooth muscle relaxes. The brief ischemic episodes explain the preserved exercise tolerance and absence of a troponin rise.",
+          "page": 306,
+          "note": "The COVADIS group describes the combination of nitrate-responsive angina, transient ischemic ECG changes, and demonstrated spasm: https://pubmed.ncbi.nlm.nih.gov/26245334/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute pericarditis commonly produces pleuritic, positional pain and widespread ST-segment elevation. It would not account for a discrete coronary narrowing that disappears during the angiogram.",
+          "page": 319
+        },
+        {
+          "part": "wrong.B",
+          "statement": "In coronary artery dissection, blood within the artery wall can compress the true lumen. Immediate disappearance of the entire narrowing after nitroglycerin supports reversible muscular contraction as its cause.",
+          "page": null,
+          "note": "The AHA scientific statement describes compression of the lumen by intramural hematoma: https://pubmed.ncbi.nlm.nih.gov/29472380/. The COVADIS group describes the combination of nitrate-responsive angina, transient ischemic ECG changes, and demonstrated spasm: https://pubmed.ncbi.nlm.nih.gov/26245334/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Esophageal spasm can cause substernal pain and can respond to a nitrate. It provides no mechanism for the transient inferior ECG changes or angiographic narrowing during pain.",
+          "page": 384
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Stable exertional angina develops when myocardial demand exceeds the flow available across a fixed stenosis. This patient tolerates uphill walking, and the observed narrowing vanishes within the procedure.",
+          "page": 306
+        }
+      ]
+    },
+    {
+      "id": "q1020",
+      "questionHash": "3b8ccad6615874e3bc4e29a134bd2084960e66f91c9cb444dcdbe3fa1192d20e",
+      "parts": {
+        "point": "The ABCG5–ABCG8 transporter normally pumps plant sterols from intestinal cells back into the gut. Loss of this transporter increases net absorption of dietary plant sterols and can produce xanthomas in childhood.",
+        "right": "Equal initial uptake places the abnormality after sitosterol enters the enterocyte. If less sterol returns across the apical membrane into the lumen, a larger fraction reaches the circulation. Adding plant sterols to the diet increases the substrate available to accumulate. The very high sitosterol and campesterol concentrations identify sitosterolemia.",
+        "wrong": {
+          "A": "Apolipoprotein C-II activates lipoprotein lipase to clear triglycerides from circulating chylomicrons and VLDL. A severe defect produces high triglycerides. This child has normal fasting triglycerides and excessive absorption of dietary sterols.",
+          "B": "Chylomicron assembly permits intestinal cells to export dietary lipids into lymph. An assembly defect would reduce delivery of these lipids to the circulation. The tracer shows increased delivery.",
+          "C": "Lecithin-cholesterol acyltransferase esterifies cholesterol on HDL after lipids have entered the plasma. It acts downstream of the intestinal handling that differs in this child.",
+          "D": "Impaired hepatic LDL uptake can also cause xanthomas through a high circulating LDL concentration. Slower removal of LDL does not explain increased net transfer of a dietary plant sterol across the intestinal epithelium."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The ABCG5–ABCG8 transporter normally pumps plant sterols from intestinal cells back into the gut. Loss of this transporter increases net absorption of dietary plant sterols and can produce xanthomas in childhood.",
+          "page": null,
+          "note": "GeneReviews documents dietary sterol accumulation, childhood xanthomas, and ABCG5–ABCG8 transport from enterocytes into the lumen and from the liver into bile: https://www.ncbi.nlm.nih.gov/books/NBK131810/. The specific phytosterol-export defect is not described in the First Aid lipoprotein table."
+        },
+        {
+          "part": "right",
+          "statement": "Equal initial uptake places the abnormality after sitosterol enters the enterocyte. If less sterol returns across the apical membrane into the lumen, a larger fraction reaches the circulation. Adding plant sterols to the diet increases the substrate available to accumulate. The very high sitosterol and campesterol concentrations identify sitosterolemia.",
+          "page": null,
+          "note": "GeneReviews documents dietary sterol accumulation, childhood xanthomas, and ABCG5–ABCG8 transport from enterocytes into the lumen and from the liver into bile: https://www.ncbi.nlm.nih.gov/books/NBK131810/. The specific phytosterol-export defect is not described in the First Aid lipoprotein table."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Apolipoprotein C-II activates lipoprotein lipase to clear triglycerides from circulating chylomicrons and VLDL. A severe defect produces high triglycerides. This child has normal fasting triglycerides and excessive absorption of dietary sterols.",
+          "page": 91,
+          "note": "First Aid 2026 p. 92 describes hypertriglyceridemia from loss of LPL activity."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Chylomicron assembly permits intestinal cells to export dietary lipids into lymph. An assembly defect would reduce delivery of these lipids to the circulation. The tracer shows increased delivery.",
+          "page": 92
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lecithin-cholesterol acyltransferase esterifies cholesterol on HDL after lipids have entered the plasma. It acts downstream of the intestinal handling that differs in this child.",
+          "page": 91
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Impaired hepatic LDL uptake can also cause xanthomas through a high circulating LDL concentration. Slower removal of LDL does not explain increased net transfer of a dietary plant sterol across the intestinal epithelium.",
+          "page": 92,
+          "note": "GeneReviews documents dietary sterol accumulation, childhood xanthomas, and ABCG5–ABCG8 transport from enterocytes into the lumen and from the liver into bile: https://www.ncbi.nlm.nih.gov/books/NBK131810/. The specific phytosterol-export defect is not described in the First Aid lipoprotein table."
+        }
+      ]
+    },
+    {
+      "id": "q1021",
+      "questionHash": "1c7bf5701869fd841c5c986a5872f76aa0d522121704bb0908c2218f607a0a94",
+      "parts": {
+        "point": "Dressler syndrome is delayed inflammation of the pericardium after myocardial injury. It is thought to arise when the immune system responds to exposed cardiac antigens and can also involve the pleura.",
+        "right": "A symptom-free interval separates the infarction from the fever, friction rub, and new effusions. Pleuritic pain relieved by leaning forward localizes the inflammation to the pericardium, and the pleural fluid fits involvement of another serosal surface. The timing and absence of new evidence of myocardial injury favor a delayed immune response.",
+        "wrong": {
+          "B": "Early postinfarction pericarditis can develop as inflammation extends from a transmural infarct to the overlying pericardium. It occurs within the first several days and poorly fits a new illness five weeks later.",
+          "C": "Bacterial invasion can cause a purulent pericarditis, often during a severe infection elsewhere. The course after a symptom-free recovery from infarction and the concurrent pleural inflammation favor a post-cardiac injury syndrome.",
+          "D": "Rupture of the ventricular free wall causes hemopericardium and can rapidly produce tamponade. The small effusion without chamber collapse and the inflammatory pleural findings are better explained by inflammation of the serosal surfaces.",
+          "E": "Elevated filling pressures can produce a pleural transudate by increasing hydrostatic pressure. This would explain fluid accumulation but leaves the fever, friction rub, and elevated inflammatory marker unexplained."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Dressler syndrome is delayed inflammation of the pericardium after myocardial injury. It is thought to arise when the immune system responds to exposed cardiac antigens and can also involve the pleura.",
+          "page": 313,
+          "note": "The ESC discusses the proposed autoimmune mechanism, latent interval, pleuritic pain, rub, fever and pleuropericardial involvement: https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-15/Post-cardiac-injury-syndrome-aetiology-diagnosis-and-treatment/."
+        },
+        {
+          "part": "right",
+          "statement": "A symptom-free interval separates the infarction from the fever, friction rub, and new effusions. Pleuritic pain relieved by leaning forward localizes the inflammation to the pericardium, and the pleural fluid fits involvement of another serosal surface. The timing and absence of new evidence of myocardial injury favor a delayed immune response.",
+          "page": 313,
+          "note": "The ESC discusses the proposed autoimmune mechanism, latent interval, pleuritic pain, rub, fever and pleuropericardial involvement: https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-15/Post-cardiac-injury-syndrome-aetiology-diagnosis-and-treatment/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Early postinfarction pericarditis can develop as inflammation extends from a transmural infarct to the overlying pericardium. It occurs within the first several days and poorly fits a new illness five weeks later.",
+          "page": 308,
+          "note": "First Aid 2026 p. 313 distinguishes early from late postinfarction pericarditis."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Bacterial invasion can cause a purulent pericarditis, often during a severe infection elsewhere. The course after a symptom-free recovery from infarction and the concurrent pleural inflammation favor a post-cardiac injury syndrome.",
+          "page": null,
+          "note": "The ESC lists causes and clinical presentation of purulent pericarditis: https://academic.oup.com/eurheartj/article/36/42/2921/2293375. First Aid 2026 p. 313 describes the timing after infarction."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Rupture of the ventricular free wall causes hemopericardium and can rapidly produce tamponade. The small effusion without chamber collapse and the inflammatory pleural findings are better explained by inflammation of the serosal surfaces.",
+          "page": 313,
+          "note": "First Aid 2026 p. 308 relates free-wall rupture to tamponade."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Elevated filling pressures can produce a pleural transudate by increasing hydrostatic pressure. This would explain fluid accumulation but leaves the fever, friction rub, and elevated inflammatory marker unexplained.",
+          "page": 699
+        }
+      ]
+    },
+    {
+      "id": "q1022",
+      "questionHash": "44587fa144702712c76e0a4a5333aff5e9e41c2fde84e6518323c033251bd800",
+      "parts": {
+        "point": "The pressure difference across a spherical air–liquid interface equals twice its surface tension divided by its radius. When both measurements change, each pressure must be calculated with its corresponding radius and tension.",
+        "right": "At 50 μm the tension is 5 mN/m, giving a pressure of 200 Pa after unit conversion. At 100 μm the tension is 20 mN/m and the pressure is 400 Pa. Dividing the first pressure by the second gives 0.50. Shrinking the radius by half would tend to raise pressure, but the tension falls fourfold.",
+        "wrong": {
+          "A": "The smaller airspace has one fourth the surface tension of the larger one. Its radius is also half as large, which raises the pressure ratio from 0.25 to 0.50.",
+          "C": "Equal pressures would require equal tension-to-radius ratios. For example, halving the radius and halving the tension would leave pressure unchanged. The graph shows a larger fall in tension.",
+          "D": "A ratio of 2.0 would follow if surface tension stayed constant as the radius halved. The measured tension decreases from 20 to 5 mN/m over that interval.",
+          "E": "Four is the tension at 100 μm divided by the tension at 50 μm. It reverses the requested order and omits the effect of the radius on pressure."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The pressure difference across a spherical air–liquid interface equals twice its surface tension divided by its radius. When both measurements change, each pressure must be calculated with its corresponding radius and tension.",
+          "page": 679
+        },
+        {
+          "part": "right",
+          "statement": "At 50 μm the tension is 5 mN/m, giving a pressure of 200 Pa after unit conversion. At 100 μm the tension is 20 mN/m and the pressure is 400 Pa. Dividing the first pressure by the second gives 0.50. Shrinking the radius by half would tend to raise pressure, but the tension falls fourfold.",
+          "page": 679,
+          "note": "First Aid 2026 p. 679 gives the spherical single-interface Laplace relationship. The two plotted measurements are original item data; the comparison is a direct application of the equation."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The smaller airspace has one fourth the surface tension of the larger one. Its radius is also half as large, which raises the pressure ratio from 0.25 to 0.50.",
+          "page": 679,
+          "note": "First Aid 2026 p. 679 gives the spherical single-interface Laplace relationship. The two plotted measurements are original item data; the comparison is a direct application of the equation."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Equal pressures would require equal tension-to-radius ratios. For example, halving the radius and halving the tension would leave pressure unchanged. The graph shows a larger fall in tension.",
+          "page": 679,
+          "note": "First Aid 2026 p. 679 gives the spherical single-interface Laplace relationship. The two plotted measurements are original item data; the comparison is a direct application of the equation."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A ratio of 2.0 would follow if surface tension stayed constant as the radius halved. The measured tension decreases from 20 to 5 mN/m over that interval.",
+          "page": 679,
+          "note": "First Aid 2026 p. 679 gives the spherical single-interface Laplace relationship. The two plotted measurements are original item data; the comparison is a direct application of the equation."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Four is the tension at 100 μm divided by the tension at 50 μm. It reverses the requested order and omits the effect of the radius on pressure.",
+          "page": 679,
+          "note": "First Aid 2026 p. 679 gives the spherical single-interface Laplace relationship. The two plotted measurements are original item data; the comparison is a direct application of the equation."
+        }
+      ]
+    },
+    {
+      "id": "q1023",
+      "questionHash": "a6984ad9fdf42d1dbb027c308a91c6a0b5072393d10cd87a190bfce6d9436c65",
+      "parts": {
+        "point": "A blow to a distended bladder can rupture its peritoneum-covered dome. Contrast instilled into the bladder then enters the peritoneal cavity and outlines bowel loops.",
+        "right": "The desire to void before impact suggests a full bladder, vulnerable to a sudden rise in pressure beneath the lap belt. Contrast reaches both paracolic gutters and surrounds small bowel when the bladder is filled. This establishes a pathway from the bladder lumen into the peritoneal cavity through the injured dome.",
+        "wrong": {
+          "A": "A perineal straddle injury can tear the anterior, usually bulbar, urethra. A tear there would leak contrast during the urethrogram. The urethra is intact and leakage appears on bladder filling.",
+          "B": "An extraperitoneal rupture, often associated with a pelvic fracture, lets contrast track through the tissues around the bladder and into the retropubic space. Bowel loops outlined by free contrast place this leak inside the peritoneal cavity.",
+          "D": "Posterior urethral disruption is associated with pelvic fractures and can cause hematuria and difficulty voiding. The intact retrograde urethrogram localizes this injury farther upstream, at the bladder.",
+          "E": "A renal collecting system tear can produce a retroperitoneal urine leak seen on delayed imaging after intravenous contrast. Here contrast surrounds bowel during retrograde filling of the bladder."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A blow to a distended bladder can rupture its peritoneum-covered dome. Contrast instilled into the bladder then enters the peritoneal cavity and outlines bowel loops.",
+          "page": 645,
+          "note": "EAU Urological Trauma Guidelines, urogenital trauma chapter, sections on renal imaging, bladder cystography, and urethrography: https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines."
+        },
+        {
+          "part": "right",
+          "statement": "The desire to void before impact suggests a full bladder, vulnerable to a sudden rise in pressure beneath the lap belt. Contrast reaches both paracolic gutters and surrounds small bowel when the bladder is filled. This establishes a pathway from the bladder lumen into the peritoneal cavity through the injured dome.",
+          "page": 645,
+          "note": "EAU Urological Trauma Guidelines, urogenital trauma chapter, sections on renal imaging, bladder cystography, and urethrography: https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A perineal straddle injury can tear the anterior, usually bulbar, urethra. A tear there would leak contrast during the urethrogram. The urethra is intact and leakage appears on bladder filling.",
+          "page": 645,
+          "note": "EAU Urological Trauma Guidelines, urogenital trauma chapter, sections on renal imaging, bladder cystography, and urethrography: https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An extraperitoneal rupture, often associated with a pelvic fracture, lets contrast track through the tissues around the bladder and into the retropubic space. Bowel loops outlined by free contrast place this leak inside the peritoneal cavity.",
+          "page": 645,
+          "note": "EAU Urological Trauma Guidelines, urogenital trauma chapter, sections on renal imaging, bladder cystography, and urethrography: https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Posterior urethral disruption is associated with pelvic fractures and can cause hematuria and difficulty voiding. The intact retrograde urethrogram localizes this injury farther upstream, at the bladder.",
+          "page": 645,
+          "note": "EAU Urological Trauma Guidelines, urogenital trauma chapter, sections on renal imaging, bladder cystography, and urethrography: https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A renal collecting system tear can produce a retroperitoneal urine leak seen on delayed imaging after intravenous contrast. Here contrast surrounds bowel during retrograde filling of the bladder.",
+          "page": null,
+          "note": "EAU Urological Trauma Guidelines, urogenital trauma chapter, sections on renal imaging, bladder cystography, and urethrography: https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines."
+        }
+      ]
+    },
+    {
+      "id": "q1024",
+      "questionHash": "39dd011567784552bc0e020e16f1161c5e87ecf29b196946768b630862d7492a",
+      "parts": {
+        "point": "Creatinine reaches the urine by glomerular filtration and a smaller contribution from proximal tubular secretion. Trimethoprim can inhibit that secretion and raise the serum creatinine concentration while measured filtration stays stable.",
+        "right": "The marker clearance measures filtration directly and remains at 98 mL/min. Before treatment, creatinine clearance exceeded it by 18 mL/min. After treatment the difference is only 1 mL/min. Loss of the extra tubular contribution explains both the smaller clearance and the modest rise in serum creatinine.",
+        "wrong": {
+          "A": "Reduced glomerular filtration would lower the clearance of the freely filtered marker as well. Its unchanged value isolates the new discrepancy to creatinine handling.",
+          "B": "Missing part of the repeat timed collection would reduce the measured amount of both substances excreted over that interval. Both clearance calculations use that same collection, yet the marker clearance is unchanged.",
+          "C": "Higher muscle production could raise serum creatinine. With continued filtration and tubular secretion, production alone would not account for the measured creatinine clearance falling nearly to the marker clearance.",
+          "E": "The urinary concentration appears in the numerator of the clearance calculation. Overestimating it would make the reported creatinine clearance higher, whereas the measured value fell."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Creatinine reaches the urine by glomerular filtration and a smaller contribution from proximal tubular secretion. Trimethoprim can inhibit that secretion and raise the serum creatinine concentration while measured filtration stays stable.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 describes marker clearance, creatinine secretion and the clearance equation. Berglund and colleagues observed falling creatinine clearance with preserved iothalamate clearance during trimethoprim-sulfamethoxazole exposure: https://pubmed.ncbi.nlm.nih.gov/1195454/."
+        },
+        {
+          "part": "right",
+          "statement": "The marker clearance measures filtration directly and remains at 98 mL/min. Before treatment, creatinine clearance exceeded it by 18 mL/min. After treatment the difference is only 1 mL/min. Loss of the extra tubular contribution explains both the smaller clearance and the modest rise in serum creatinine.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 describes marker clearance, creatinine secretion and the clearance equation. Berglund and colleagues observed falling creatinine clearance with preserved iothalamate clearance during trimethoprim-sulfamethoxazole exposure: https://pubmed.ncbi.nlm.nih.gov/1195454/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Reduced glomerular filtration would lower the clearance of the freely filtered marker as well. Its unchanged value isolates the new discrepancy to creatinine handling.",
+          "page": 600
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Missing part of the repeat timed collection would reduce the measured amount of both substances excreted over that interval. Both clearance calculations use that same collection, yet the marker clearance is unchanged.",
+          "page": 600,
+          "note": "Case inference from the shared timed urine collection and the equation on First Aid 2026 p. 600."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Higher muscle production could raise serum creatinine. With continued filtration and tubular secretion, production alone would not account for the measured creatinine clearance falling nearly to the marker clearance.",
+          "page": 600,
+          "note": "First Aid 2026 p. 600 describes marker clearance, creatinine secretion and the clearance equation. Berglund and colleagues observed falling creatinine clearance with preserved iothalamate clearance during trimethoprim-sulfamethoxazole exposure: https://pubmed.ncbi.nlm.nih.gov/1195454/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The urinary concentration appears in the numerator of the clearance calculation. Overestimating it would make the reported creatinine clearance higher, whereas the measured value fell.",
+          "page": 600
+        }
+      ]
+    },
+    {
+      "id": "q1025",
+      "questionHash": "e06cce991df99cf6bb519ceb89a7c875f99375fcc875747e7315beab9b84d06b",
+      "parts": {
+        "point": "When the alveolar barrier is thickened, oxygen tension in pulmonary capillary blood can take longer to approach the alveolar value. Exercise can shorten the time available for equilibration.",
+        "right": "At resting exit, the curve has reached about 100 mm Hg, matching alveolar gas. At the earlier exercise exit it has reached only about 75 mm Hg. Blood leaves while a substantial gradient for further oxygen uptake still exists.",
+        "wrong": {
+          "A": "Alveolar oxygen tension remains at 100 mm Hg under both conditions. The lower exercise value is measured in exiting blood.",
+          "B": "A shunt carries blood past ventilated surfaces. The curve follows blood actually exposed to a ventilated alveolus and shows its oxygen tension rising throughout the early transit.",
+          "C": "A longer transit would allow more equilibration. The exercise exit marker is to the left of the resting exit marker.",
+          "E": "Capillary oxygen tension approaches the alveolar value from below. The direction of the gradient still favors entry of oxygen into blood at the exercise exit."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When the alveolar barrier is thickened, oxygen tension in pulmonary capillary blood can take longer to approach the alveolar value. Exercise can shorten the time available for equilibration.",
+          "page": 684
+        },
+        {
+          "part": "right",
+          "statement": "At resting exit, the curve has reached about 100 mm Hg, matching alveolar gas. At the earlier exercise exit it has reached only about 75 mm Hg. Blood leaves while a substantial gradient for further oxygen uptake still exists.",
+          "page": 684,
+          "note": "Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alveolar oxygen tension remains at 100 mm Hg under both conditions. The lower exercise value is measured in exiting blood.",
+          "page": null,
+          "note": "Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A shunt carries blood past ventilated surfaces. The curve follows blood actually exposed to a ventilated alveolus and shows its oxygen tension rising throughout the early transit.",
+          "page": 684,
+          "note": "Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A longer transit would allow more equilibration. The exercise exit marker is to the left of the resting exit marker.",
+          "page": 684,
+          "note": "Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Capillary oxygen tension approaches the alveolar value from below. The direction of the gradient still favors entry of oxygen into blood at the exercise exit.",
+          "page": 684,
+          "note": "Reading and calculation from the original exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q1026",
+      "questionHash": "a9849c409283f4e1f3c07973bebe9ac09da820a77d8bd40e31975e0701c43aca",
+      "parts": {
+        "point": "Orthostatic proteinuria presents with increased urinary protein after time spent upright and normal protein excretion after overnight recumbency. Paired first-morning and daytime samples reveal the pattern.",
+        "right": "On three days the protein-to-creatinine ratio is normal in the first sample after waking and elevated later. Normal serum albumin, blood pressure, renal function, and urine sediment support isolated orthostatic proteinuria.",
+        "wrong": {
+          "A": "Focal segmental glomerulosclerosis can produce persistent proteinuria, often in the nephrotic range. Repeated disappearance of the proteinuria after overnight recumbency favors a postural cause.",
+          "B": "IgA nephropathy commonly causes hematuria, sometimes around an upper respiratory infection. The sediment here is bland and protein excretion varies with posture.",
+          "C": "Minimal change disease commonly presents with edema, hypoalbuminemia, and heavy proteinuria in children. The normal morning ratios and normal serum albumin argue against it.",
+          "E": "Postinfectious glomerulonephritis usually has a nephritic sediment and can lower serum C3. Neither feature explains isolated daytime proteinuria that repeatedly resolves overnight."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Orthostatic proteinuria presents with increased urinary protein after time spent upright and normal protein excretion after overnight recumbency. Paired first-morning and daytime samples reveal the pattern.",
+          "page": null,
+          "note": "Paired upright and first-morning measurements in children: https://pubmed.ncbi.nlm.nih.gov/20165888/."
+        },
+        {
+          "part": "right",
+          "statement": "On three days the protein-to-creatinine ratio is normal in the first sample after waking and elevated later. Normal serum albumin, blood pressure, renal function, and urine sediment support isolated orthostatic proteinuria.",
+          "page": null,
+          "note": "Paired upright and first-morning measurements in children: https://pubmed.ncbi.nlm.nih.gov/20165888/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Focal segmental glomerulosclerosis can produce persistent proteinuria, often in the nephrotic range. Repeated disappearance of the proteinuria after overnight recumbency favors a postural cause.",
+          "page": 616,
+          "note": "Paired upright and first-morning measurements in children: https://pubmed.ncbi.nlm.nih.gov/20165888/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "IgA nephropathy commonly causes hematuria, sometimes around an upper respiratory infection. The sediment here is bland and protein excretion varies with posture.",
+          "page": 614,
+          "note": "Paired upright and first-morning measurements in children: https://pubmed.ncbi.nlm.nih.gov/20165888/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Minimal change disease commonly presents with edema, hypoalbuminemia, and heavy proteinuria in children. The normal morning ratios and normal serum albumin argue against it.",
+          "page": 616,
+          "note": "Paired upright and first-morning measurements in children: https://pubmed.ncbi.nlm.nih.gov/20165888/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Postinfectious glomerulonephritis usually has a nephritic sediment and can lower serum C3. Neither feature explains isolated daytime proteinuria that repeatedly resolves overnight.",
+          "page": 614,
+          "note": "Paired upright and first-morning measurements in children: https://pubmed.ncbi.nlm.nih.gov/20165888/."
+        }
+      ]
+    },
+    {
+      "id": "q1027",
+      "questionHash": "1399d7c1545bd30876db0977eb8cc898b950fd18641bedb8e98445e8c3383d82",
+      "parts": {
+        "point": "Glucose and galactose use the sodium-coupled transporter SGLT1 at the intestinal brush border. Fructose enters through GLUT5, so it can still be absorbed when the shared glucose-galactose pathway fails.",
+        "right": "Normal villi and disaccharidases with defective uptake of both glucose and galactose locate the problem at monosaccharide absorption. Fructose uses a different apical transporter and can supply carbohydrate in a specialized formula.",
+        "wrong": {
+          "B": "Lactase splits lactose into glucose and galactose. Both products depend on the defective transport pathway, even when lactase activity is normal.",
+          "C": "Maltose is hydrolyzed to glucose. Hydrolysis therefore produces a sugar this infant absorbs poorly.",
+          "D": "Digestion of starch ultimately releases glucose. This explains why the formula made with glucose polymers also causes diarrhea.",
+          "E": "Sucrose releases both fructose and glucose. Its fructose can be absorbed, but the accompanying glucose still provides an osmotic load in the intestine."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Glucose and galactose use the sodium-coupled transporter SGLT1 at the intestinal brush border. Fructose enters through GLUT5, so it can still be absorbed when the shared glucose-galactose pathway fails.",
+          "page": 381,
+          "note": "Absorption studies in affected infants: https://pubmed.ncbi.nlm.nih.gov/4067776/. Clinical use of a fructose formula: https://pubmed.ncbi.nlm.nih.gov/9404340/."
+        },
+        {
+          "part": "right",
+          "statement": "Normal villi and disaccharidases with defective uptake of both glucose and galactose locate the problem at monosaccharide absorption. Fructose uses a different apical transporter and can supply carbohydrate in a specialized formula.",
+          "page": 381,
+          "note": "Absorption studies in affected infants: https://pubmed.ncbi.nlm.nih.gov/4067776/. Clinical use of a fructose formula: https://pubmed.ncbi.nlm.nih.gov/9404340/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Lactase splits lactose into glucose and galactose. Both products depend on the defective transport pathway, even when lactase activity is normal.",
+          "page": 381,
+          "note": "Absorption studies in affected infants: https://pubmed.ncbi.nlm.nih.gov/4067776/. Clinical use of a fructose formula: https://pubmed.ncbi.nlm.nih.gov/9404340/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Maltose is hydrolyzed to glucose. Hydrolysis therefore produces a sugar this infant absorbs poorly.",
+          "page": 381
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Digestion of starch ultimately releases glucose. This explains why the formula made with glucose polymers also causes diarrhea.",
+          "page": 381
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Sucrose releases both fructose and glucose. Its fructose can be absorbed, but the accompanying glucose still provides an osmotic load in the intestine.",
+          "page": 381,
+          "note": "Absorption studies in affected infants: https://pubmed.ncbi.nlm.nih.gov/4067776/. Clinical use of a fructose formula: https://pubmed.ncbi.nlm.nih.gov/9404340/."
+        }
+      ]
+    },
+    {
+      "id": "q1028",
+      "questionHash": "51ff0b7fe4337cc0b742ed0e5bc9b56cafc5ec789012a1492f75d00e1b6460c1",
+      "parts": {
+        "point": "Campylobacter jejuni can cause fever, cramping, and inflammatory diarrhea after poultry exposure. Slender curved gram-negative organisms, occasionally appearing as paired wings, support the diagnosis.",
+        "right": "Blood and neutrophils identify an inflammatory enteritis. Poultry is compatible with several enteric infections, but the shape of the recovered organism particularly favors Campylobacter.",
+        "wrong": {
+          "B": "Clostridium perfringens is a gram-positive rod. Its typical food-associated illness causes watery diarrhea and cramps, unlike this febrile, bloody illness with curved gram-negative rods.",
+          "C": "Nontyphoidal Salmonella can also cause fever and diarrhea after poultry exposure. It is a gram-negative rod without the characteristic curved, paired morphology described here.",
+          "D": "Shigella can produce bloody stools with many inflammatory cells. The slender curved organisms seen in this sample favor Campylobacter over Shigella.",
+          "E": "Yersinia enterocolitica can cause inflammatory diarrhea and can mimic appendicitis. Its association with pork and its coccobacillary morphology fit less well than the clinical and laboratory findings here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Campylobacter jejuni can cause fever, cramping, and inflammatory diarrhea after poultry exposure. Slender curved gram-negative organisms, occasionally appearing as paired wings, support the diagnosis.",
+          "page": 143
+        },
+        {
+          "part": "right",
+          "statement": "Blood and neutrophils identify an inflammatory enteritis. Poultry is compatible with several enteric infections, but the shape of the recovered organism particularly favors Campylobacter.",
+          "page": 143
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Clostridium perfringens is a gram-positive rod. Its typical food-associated illness causes watery diarrhea and cramps, unlike this febrile, bloody illness with curved gram-negative rods.",
+          "page": 175,
+          "note": "CDC description of typical foodborne illness: https://www.cdc.gov/clostridium-perfringens/signs-symptoms/index.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Nontyphoidal Salmonella can also cause fever and diarrhea after poultry exposure. It is a gram-negative rod without the characteristic curved, paired morphology described here.",
+          "page": 142,
+          "note": "Compare First Aid 2026 p. 143."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Shigella can produce bloody stools with many inflammatory cells. The slender curved organisms seen in this sample favor Campylobacter over Shigella.",
+          "page": 142,
+          "note": "Compare First Aid 2026 p. 143."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Yersinia enterocolitica can cause inflammatory diarrhea and can mimic appendicitis. Its association with pork and its coccobacillary morphology fit less well than the clinical and laboratory findings here.",
+          "page": 142,
+          "note": "CDC clinical overview: https://www.cdc.gov/yersinia/hcp/clinical-overview/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q1029",
+      "questionHash": "31b7f4c48e4c72f5e60272b01f835c44b6963410a20bd875dc2467e58ff42a8a",
+      "parts": {
+        "point": "In common severe alpha-1 antitrypsin deficiency, misfolded protein accumulates within the rough endoplasmic reticulum of hepatocytes. This produces hepatic inclusions while lowering circulating antiprotease.",
+        "right": "The diastase-resistant inclusions and family history of liver and lung disease point to retained alpha-1 antitrypsin. Aggregation inside the endoplasmic reticulum prevents normal secretion from the hepatocyte.",
+        "wrong": {
+          "A": "The Golgi processes secretory proteins after they leave the endoplasmic reticulum. The abnormal alpha-1 antitrypsin accumulates earlier in the secretory pathway.",
+          "B": "Lysosomes digest material delivered for degradation. The characteristic hepatic globules in this disorder form where the misfolded secretory protein is retained.",
+          "C": "The mitochondrial matrix houses enzymes of oxidative metabolism. Alpha-1 antitrypsin follows the pathway for secreted proteins and does not normally transit through the matrix.",
+          "D": "Peroxisomes carry out processes including very-long-chain fatty acid oxidation. Deficient secretion of alpha-1 antitrypsin reflects retention in a different organelle."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In common severe alpha-1 antitrypsin deficiency, misfolded protein accumulates within the rough endoplasmic reticulum of hepatocytes. This produces hepatic inclusions while lowering circulating antiprotease.",
+          "page": 400,
+          "note": "First Aid 2026 p. 45 describes synthesis of secreted proteins."
+        },
+        {
+          "part": "right",
+          "statement": "The diastase-resistant inclusions and family history of liver and lung disease point to retained alpha-1 antitrypsin. Aggregation inside the endoplasmic reticulum prevents normal secretion from the hepatocyte.",
+          "page": 400
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The Golgi processes secretory proteins after they leave the endoplasmic reticulum. The abnormal alpha-1 antitrypsin accumulates earlier in the secretory pathway.",
+          "page": 45,
+          "note": "First Aid 2026 p. 400."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Lysosomes digest material delivered for degradation. The characteristic hepatic globules in this disorder form where the misfolded secretory protein is retained.",
+          "page": 45,
+          "note": "First Aid 2026 p. 400."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The mitochondrial matrix houses enzymes of oxidative metabolism. Alpha-1 antitrypsin follows the pathway for secreted proteins and does not normally transit through the matrix.",
+          "page": 45,
+          "note": "First Aid 2026 p. 87 illustrates fatty acid oxidation in the mitochondrial matrix. First Aid 2026 p. 400 describes alpha-1 antitrypsin retention."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Peroxisomes carry out processes including very-long-chain fatty acid oxidation. Deficient secretion of alpha-1 antitrypsin reflects retention in a different organelle.",
+          "page": 46,
+          "note": "First Aid 2026 p. 400."
+        }
+      ]
+    },
+    {
+      "id": "q1030",
+      "questionHash": "7cd7599d5d2fbfcf4d2768e277479874444279a66d5903722ffd64aaf49e746e",
+      "parts": {
+        "point": "In the fed state, adipose capillary lipoprotein lipase hydrolyzes triglycerides in chylomicrons. The liberated fatty acids can enter nearby adipocytes and be stored.",
+        "right": "The loss of triglyceride occurs while intact particles cross the adipose vascular bed. Lipoprotein lipase acts at this blood-facing surface and delivers meal-derived fatty acids to the tissue.",
+        "wrong": {
+          "A": "Adipose triglyceride lipase initiates hydrolysis of stored triglycerides inside adipocytes. The substrate measured here is carried in circulating chylomicrons.",
+          "B": "HMG-CoA reductase catalyzes a step in cholesterol synthesis. It does not release fatty acids from triglycerides carried by chylomicrons.",
+          "C": "Hormone-sensitive lipase participates in mobilizing stored fat within adipocytes. The question follows hydrolysis of a meal-derived lipoprotein outside the cell.",
+          "D": "Lecithin-cholesterol acyltransferase esterifies cholesterol in plasma, particularly on HDL. Its reaction cannot account for the measured loss of chylomicron triglyceride.",
+          "F": "Pancreatic lipase hydrolyzes ingested triglycerides in the intestinal lumen. The measured particles have already been assembled and are circulating through adipose tissue."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In the fed state, adipose capillary lipoprotein lipase hydrolyzes triglycerides in chylomicrons. The liberated fatty acids can enter nearby adipocytes and be stored.",
+          "page": 91,
+          "note": "Direct measurements of adipose tissue lipase action around meals: https://pubmed.ncbi.nlm.nih.gov/7572342/."
+        },
+        {
+          "part": "right",
+          "statement": "The loss of triglyceride occurs while intact particles cross the adipose vascular bed. Lipoprotein lipase acts at this blood-facing surface and delivers meal-derived fatty acids to the tissue.",
+          "page": 91,
+          "note": "Direct measurements of adipose tissue lipase action around meals: https://pubmed.ncbi.nlm.nih.gov/7572342/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adipose triglyceride lipase initiates hydrolysis of stored triglycerides inside adipocytes. The substrate measured here is carried in circulating chylomicrons.",
+          "page": null,
+          "note": "Original description of intracellular adipose triglyceride lipase: https://pubmed.ncbi.nlm.nih.gov/15550674/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "HMG-CoA reductase catalyzes a step in cholesterol synthesis. It does not release fatty acids from triglycerides carried by chylomicrons.",
+          "page": 71,
+          "note": "First Aid 2026 p. 91."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hormone-sensitive lipase participates in mobilizing stored fat within adipocytes. The question follows hydrolysis of a meal-derived lipoprotein outside the cell.",
+          "page": 91,
+          "note": "Direct measurements of adipose tissue lipase action around meals: https://pubmed.ncbi.nlm.nih.gov/7572342/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Lecithin-cholesterol acyltransferase esterifies cholesterol in plasma, particularly on HDL. Its reaction cannot account for the measured loss of chylomicron triglyceride.",
+          "page": 91
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Pancreatic lipase hydrolyzes ingested triglycerides in the intestinal lumen. The measured particles have already been assembled and are circulating through adipose tissue.",
+          "page": 91
+        }
+      ]
+    },
+    {
+      "id": "q1031",
+      "questionHash": "7732a27b552e82528d4c73f3d447d8a400f16d92a79c82277de8451d3affd6dc",
+      "parts": {
+        "point": "An imperforate hymen can trap menstrual blood in the vagina when menstrual cycling begins. Cyclic pain, a distended vagina, and a bluish bulging membrane at the introitus localize the obstruction.",
+        "right": "Blood fills the vagina all the way to the visible membrane. Excision of the obstructing hymenal tissue at the introitus creates an outlet for menstrual blood.",
+        "wrong": {
+          "A": "The anterior fornix is the recess of the upper vagina in front of the cervix. The visible obstruction is at the opposite end of the vagina.",
+          "B": "A cervical obstruction prevents menstrual blood from entering the vagina. Here blood has passed through the cervix and distends the entire vagina.",
+          "D": "An upper transverse vaginal septum would retain blood above that septum and leave a patent distal vaginal segment. The membrane and the retained blood extend down to the introitus.",
+          "E": "The posterior vaginal wall borders the rectum. The obstruction is a membrane across the opening, so the vaginal wall is not the structure to divide."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An imperforate hymen can trap menstrual blood in the vagina when menstrual cycling begins. Cyclic pain, a distended vagina, and a bluish bulging membrane at the introitus localize the obstruction.",
+          "page": 662,
+          "note": "ACOG description of examination, imaging, and distinction from higher obstruction: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/06/diagnosis-and-management-of-hymenal-variants."
+        },
+        {
+          "part": "right",
+          "statement": "Blood fills the vagina all the way to the visible membrane. Excision of the obstructing hymenal tissue at the introitus creates an outlet for menstrual blood.",
+          "page": 662,
+          "note": "ACOG description of examination, imaging, and distinction from higher obstruction: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/06/diagnosis-and-management-of-hymenal-variants."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The anterior fornix is the recess of the upper vagina in front of the cervix. The visible obstruction is at the opposite end of the vagina.",
+          "page": null,
+          "note": "ACOG description of examination, imaging, and distinction from higher obstruction: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/06/diagnosis-and-management-of-hymenal-variants."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A cervical obstruction prevents menstrual blood from entering the vagina. Here blood has passed through the cervix and distends the entire vagina.",
+          "page": null,
+          "note": "ACOG description of examination, imaging, and distinction from higher obstruction: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/06/diagnosis-and-management-of-hymenal-variants."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An upper transverse vaginal septum would retain blood above that septum and leave a patent distal vaginal segment. The membrane and the retained blood extend down to the introitus.",
+          "page": null,
+          "note": "ACOG description of examination, imaging, and distinction from higher obstruction: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/06/diagnosis-and-management-of-hymenal-variants."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The posterior vaginal wall borders the rectum. The obstruction is a membrane across the opening, so the vaginal wall is not the structure to divide.",
+          "page": null,
+          "note": "ACOG description of examination, imaging, and distinction from higher obstruction: https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/06/diagnosis-and-management-of-hymenal-variants."
+        }
+      ]
+    },
+    {
+      "id": "q1032",
+      "questionHash": "40fcefe265f5972bc127b110014ed3628e9b04bc56c71aeff3b4401a6dd1b280",
+      "parts": {
+        "point": "Complete transgression of the capsule by an otherwise follicular-patterned thyroid neoplasm is sufficient evidence of carcinoma. Capsular and vascular invasion are assessed on excision.",
+        "right": "In B, a tongue of tumor remains continuous with the nodule and protrudes through the full capsule into surrounding thyroid. In A, the protrusion ends inside the capsule. Only B demonstrates complete invasion.",
+        "wrong": {
+          "A": "Both nodules distort the inner capsular boundary, but only B crosses its outer edge. Partial penetration alone does not establish follicular carcinoma.",
+          "B": "Vascular invasion is not required when full capsular invasion is present. The extension into surrounding thyroid in B supplies that evidence.",
+          "C": "A shows only incomplete penetration. B is the nodule with a continuous tumor extension on the far side of the capsule."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Complete transgression of the capsule by an otherwise follicular-patterned thyroid neoplasm is sufficient evidence of carcinoma. Capsular and vascular invasion are assessed on excision.",
+          "page": 347,
+          "note": "College of American Pathologists discussion of complete capsular penetration: https://pubmed.ncbi.nlm.nih.gov/20596997/."
+        },
+        {
+          "part": "right",
+          "statement": "In B, a tongue of tumor remains continuous with the nodule and protrudes through the full capsule into surrounding thyroid. In A, the protrusion ends inside the capsule. Only B demonstrates complete invasion.",
+          "page": 347,
+          "note": "College of American Pathologists discussion of complete capsular penetration: https://pubmed.ncbi.nlm.nih.gov/20596997/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Both nodules distort the inner capsular boundary, but only B crosses its outer edge. Partial penetration alone does not establish follicular carcinoma.",
+          "page": 347,
+          "note": "College of American Pathologists discussion of complete capsular penetration: https://pubmed.ncbi.nlm.nih.gov/20596997/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Vascular invasion is not required when full capsular invasion is present. The extension into surrounding thyroid in B supplies that evidence.",
+          "page": 347,
+          "note": "College of American Pathologists discussion of complete capsular penetration: https://pubmed.ncbi.nlm.nih.gov/20596997/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A shows only incomplete penetration. B is the nodule with a continuous tumor extension on the far side of the capsule.",
+          "page": 347,
+          "note": "College of American Pathologists discussion of complete capsular penetration: https://pubmed.ncbi.nlm.nih.gov/20596997/."
+        }
+      ]
+    },
+    {
+      "id": "q1033",
+      "questionHash": "acc192b863938e50a0904adf645c384b4dd2430f18276605f95a2cf81ae9f01b",
+      "parts": {
+        "point": "Maternal IgG directed against the TSH receptor can stimulate a fetal or neonatal thyroid. These antibodies can persist after maternal thyroid ablation, and their effect in the infant wanes as maternal IgG is cleared.",
+        "right": "The mother depends on replacement hormone after ablation, so her normal TSH cannot exclude circulating stimulatory antibodies. The infant’s goiter, elevated free thyroxine, suppressed TSH, and sustained normal thyroid studies after treatment was withdrawn fit transient stimulation of her own gland.",
+        "wrong": {
+          "A": "An activating germline TSH receptor variant can cause neonatal hyperthyroidism, but its effect would persist after maternally derived antibodies disappear. It also would not specifically link the infant’s course to maternal Graves disease.",
+          "C": "Blocking antibodies prevent TSH receptor signaling and may cause transient neonatal hypothyroidism. They would not account for excess free thyroxine and suppressed TSH.",
+          "D": "A pituitary source of stimulation would produce inappropriately normal or high TSH despite high free thyroxine. The infant’s TSH is below detection.",
+          "E": "Follicular destruction differs from the sustained receptor stimulation characteristic of maternal Graves antibodies. The mother’s history, infant goiter, and transient hyperthyroidism together favor transfer of a stimulating antibody."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Maternal IgG directed against the TSH receptor can stimulate a fetal or neonatal thyroid. These antibodies can persist after maternal thyroid ablation, and their effect in the infant wanes as maternal IgG is cleared.",
+          "page": 335,
+          "note": "American Thyroid Association guideline on antibody transfer after prior thyroid ablation: https://doi.org/10.1089/thy.2016.0457."
+        },
+        {
+          "part": "right",
+          "statement": "The mother depends on replacement hormone after ablation, so her normal TSH cannot exclude circulating stimulatory antibodies. The infant’s goiter, elevated free thyroxine, suppressed TSH, and sustained normal thyroid studies after treatment was withdrawn fit transient stimulation of her own gland.",
+          "page": 346,
+          "note": "American Thyroid Association guideline on antibody transfer after prior thyroid ablation: https://doi.org/10.1089/thy.2016.0457."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An activating germline TSH receptor variant can cause neonatal hyperthyroidism, but its effect would persist after maternally derived antibodies disappear. It also would not specifically link the infant’s course to maternal Graves disease.",
+          "page": null,
+          "note": "Neonatal causes and natural histories: https://www.ncbi.nlm.nih.gov/books/NBK279019/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Blocking antibodies prevent TSH receptor signaling and may cause transient neonatal hypothyroidism. They would not account for excess free thyroxine and suppressed TSH.",
+          "page": null,
+          "note": "American Thyroid Association guideline on antibody transfer after prior thyroid ablation: https://doi.org/10.1089/thy.2016.0457."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A pituitary source of stimulation would produce inappropriately normal or high TSH despite high free thyroxine. The infant’s TSH is below detection.",
+          "page": 335,
+          "note": "Interpretation of the paired TSH and free thyroxine results."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Follicular destruction differs from the sustained receptor stimulation characteristic of maternal Graves antibodies. The mother’s history, infant goiter, and transient hyperthyroidism together favor transfer of a stimulating antibody.",
+          "page": 346,
+          "note": "American Thyroid Association guideline on antibody transfer after prior thyroid ablation: https://doi.org/10.1089/thy.2016.0457."
+        }
+      ]
+    },
+    {
+      "id": "q1034",
+      "questionHash": "5d65ccb29a087c58abd914659bf0c4ed351886106a9e976a99e3af619f71a9c0",
+      "parts": {
+        "point": "A levonorgestrel intrauterine device thickens cervical mucus and impedes sperm passage. This local effect contributes to contraception even in cycles in which ovulation occurs.",
+        "right": "Follicular rupture and a subsequent functional corpus luteum document ovulation. Viscous cervical mucus provides a barrier at the point where sperm would enter the uterine cavity.",
+        "wrong": {
+          "A": "Atresia would mean that the dominant follicle degenerated before releasing an oocyte. Ultrasound instead documents its rupture, and a corpus luteum formed.",
+          "B": "The device does not seal the fallopian tubes. A barrier at the uterine ends of the tubes would also be beyond the cervix, after sperm had already entered the uterus.",
+          "C": "An absent LH surge would ordinarily prevent follicular rupture. The subsequent progesterone finding also supports successful ovulation in this cycle.",
+          "E": "Early corpus luteum regression would shorten luteal progesterone support. It would not create the local barrier that impedes sperm at the cervix."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A levonorgestrel intrauterine device thickens cervical mucus and impedes sperm passage. This local effect contributes to contraception even in cycles in which ovulation occurs.",
+          "page": 652,
+          "note": "FDA prescribing information for the levonorgestrel intrauterine system, section 12, mechanism of action: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/021225orig1s031.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "Follicular rupture and a subsequent functional corpus luteum document ovulation. Viscous cervical mucus provides a barrier at the point where sperm would enter the uterine cavity.",
+          "page": 652,
+          "note": "FDA prescribing information for the levonorgestrel intrauterine system, section 12, mechanism of action: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/021225orig1s031.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Atresia would mean that the dominant follicle degenerated before releasing an oocyte. Ultrasound instead documents its rupture, and a corpus luteum formed.",
+          "page": null,
+          "note": "FDA prescribing information for the levonorgestrel intrauterine system, section 12, mechanism of action: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/021225orig1s031.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The device does not seal the fallopian tubes. A barrier at the uterine ends of the tubes would also be beyond the cervix, after sperm had already entered the uterus.",
+          "page": null,
+          "note": "FDA prescribing information for the levonorgestrel intrauterine system, section 12, mechanism of action: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/021225orig1s031.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An absent LH surge would ordinarily prevent follicular rupture. The subsequent progesterone finding also supports successful ovulation in this cycle.",
+          "page": 649,
+          "note": "FDA prescribing information for the levonorgestrel intrauterine system, section 12, mechanism of action: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/021225orig1s031.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Early corpus luteum regression would shorten luteal progesterone support. It would not create the local barrier that impedes sperm at the cervix.",
+          "page": 652,
+          "note": "FDA prescribing information for the levonorgestrel intrauterine system, section 12, mechanism of action: https://www.accessdata.fda.gov/drugsatfda_docs/nda/2015/021225orig1s031.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1035",
+      "questionHash": "74747eab634f4d514e17b9041e8bdf5c986d7e09b07aca5e73ed2c52d55eb36f",
+      "parts": {
+        "point": "In primary dysmenorrhea, endometrial prostaglandins promote uterine contractions that can transiently reduce uterine blood flow and cause cramping. NSAIDs reduce prostaglandin production by inhibiting cyclooxygenase.",
+        "right": "Pain that recurs at the start of each period, resolves quickly, and improves with naproxen fits primary dysmenorrhea. Less prostaglandin production reduces the intensity of the contractions responsible for her pain.",
+        "wrong": {
+          "A": "Changes in cervical mucus regulate passage of sperm. Decreasing that secretion would not interrupt the prostaglandin-mediated uterine contractions.",
+          "C": "Follicles produce estradiol as they mature before ovulation. Naproxen taken at the start of menstrual cramping acts on prostaglandin synthesis rather than suppressing follicular estradiol output.",
+          "D": "The midcycle LH surge triggers ovulation. Suppression of this earlier pituitary signal does not explain pain relief from naproxen taken just before menstruation.",
+          "E": "The corpus luteum produces progesterone after ovulation. Its regression precedes menses, but the prompt effect of naproxen on cramping comes from reduced prostaglandin production."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In primary dysmenorrhea, endometrial prostaglandins promote uterine contractions that can transiently reduce uterine blood flow and cause cramping. NSAIDs reduce prostaglandin production by inhibiting cyclooxygenase.",
+          "page": 663,
+          "note": "First Aid 2026 p. 496."
+        },
+        {
+          "part": "right",
+          "statement": "Pain that recurs at the start of each period, resolves quickly, and improves with naproxen fits primary dysmenorrhea. Less prostaglandin production reduces the intensity of the contractions responsible for her pain.",
+          "page": 663
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Changes in cervical mucus regulate passage of sperm. Decreasing that secretion would not interrupt the prostaglandin-mediated uterine contractions.",
+          "page": 652,
+          "note": "First Aid 2026 p. 663."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Follicles produce estradiol as they mature before ovulation. Naproxen taken at the start of menstrual cramping acts on prostaglandin synthesis rather than suppressing follicular estradiol output.",
+          "page": 648,
+          "note": "First Aid 2026 pp. 496, 663."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The midcycle LH surge triggers ovulation. Suppression of this earlier pituitary signal does not explain pain relief from naproxen taken just before menstruation.",
+          "page": 649,
+          "note": "First Aid 2026 pp. 496, 663."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The corpus luteum produces progesterone after ovulation. Its regression precedes menses, but the prompt effect of naproxen on cramping comes from reduced prostaglandin production.",
+          "page": 649,
+          "note": "First Aid 2026 pp. 496, 663."
+        }
+      ]
+    },
+    {
+      "id": "q1036",
+      "questionHash": "6cbc7fc02a36c9bb7a1f2d1844ca4ab9a4f149ba5a10e2f1dc3f0f9f07b0634c",
+      "parts": {
+        "point": "A rapidly growing premature infant can receive too little phosphorus for skeletal mineralization from unfortified human milk. Low serum phosphate with nearly complete renal conservation points to insufficient supply.",
+        "right": "She missed much of the third trimester and is growing on milk without its prescribed fortifier. Reabsorbing 99% of filtered phosphate is an appropriate response to a limited supply. The normal PTH and vitamin D measurements further favor inadequate phosphorus intake.",
+        "wrong": {
+          "A": "Excess FGF23 lowers renal tubular phosphate reabsorption. In that setting the kidneys would continue to lose phosphate despite its low serum concentration.",
+          "B": "Generalized proximal tubular dysfunction causes loss of multiple solutes, including phosphate, bicarbonate, and glucose. Here phosphate is almost completely reclaimed, serum bicarbonate is normal, and glucose is absent from urine.",
+          "D": "Calcium deficiency severe enough to cause secondary hyperparathyroidism should raise PTH. That response promotes renal phosphate loss, whereas this infant conserves phosphate and has normal PTH.",
+          "E": "The infant receives vitamin D, has a normal 25-hydroxyvitamin D concentration, and lacks evidence of fat malabsorption. Depletion of her vitamin D stores is a poor explanation for the low phosphate."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A rapidly growing premature infant can receive too little phosphorus for skeletal mineralization from unfortified human milk. Low serum phosphate with nearly complete renal conservation points to insufficient supply.",
+          "page": null,
+          "note": "Direct mineral-balance measurements in premature infants fed human milk: https://pubmed.ncbi.nlm.nih.gov/6690655/. Comparison of infants receiving fortified and unfortified milk: https://pubmed.ncbi.nlm.nih.gov/7843042/."
+        },
+        {
+          "part": "right",
+          "statement": "She missed much of the third trimester and is growing on milk without its prescribed fortifier. Reabsorbing 99% of filtered phosphate is an appropriate response to a limited supply. The normal PTH and vitamin D measurements further favor inadequate phosphorus intake.",
+          "page": null,
+          "note": "Direct mineral-balance measurements in premature infants fed human milk: https://pubmed.ncbi.nlm.nih.gov/6690655/. Comparison of infants receiving fortified and unfortified milk: https://pubmed.ncbi.nlm.nih.gov/7843042/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Excess FGF23 lowers renal tubular phosphate reabsorption. In that setting the kidneys would continue to lose phosphate despite its low serum concentration.",
+          "page": null,
+          "note": "Phosphate handling and FGF23 in X-linked hypophosphatemia: https://www.ncbi.nlm.nih.gov/books/NBK83985/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Generalized proximal tubular dysfunction causes loss of multiple solutes, including phosphate, bicarbonate, and glucose. Here phosphate is almost completely reclaimed, serum bicarbonate is normal, and glucose is absent from urine.",
+          "page": 604
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Calcium deficiency severe enough to cause secondary hyperparathyroidism should raise PTH. That response promotes renal phosphate loss, whereas this infant conserves phosphate and has normal PTH.",
+          "page": null,
+          "note": "PTH and percentage phosphate reabsorption in mineral deficiency of prematurity: https://pmc.ncbi.nlm.nih.gov/articles/PMC11854976/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The infant receives vitamin D, has a normal 25-hydroxyvitamin D concentration, and lacks evidence of fat malabsorption. Depletion of her vitamin D stores is a poor explanation for the low phosphate.",
+          "page": 68,
+          "note": "Direct mineral-balance measurements in premature infants fed human milk: https://pubmed.ncbi.nlm.nih.gov/6690655/. Comparison of infants receiving fortified and unfortified milk: https://pubmed.ncbi.nlm.nih.gov/7843042/."
+        }
+      ]
+    },
+    {
+      "id": "q1037",
+      "questionHash": "36fddf292a6a44f038d626effad53d4fcfe4b7248a3cb655de6435d3657354c3",
+      "parts": {
+        "point": "An individual without immunity can develop chickenpox after exposure to a person with shingles. Primary varicella produces a generalized itchy eruption with fresh vesicles and older crusts present together.",
+        "right": "The grandfather’s painful unilateral band is consistent with reactivation of varicella-zoster virus. The susceptible boy’s generalized, trunk-predominant eruption two weeks later is characteristic of primary infection, with new and older lesions side by side.",
+        "wrong": {
+          "A": "Bullous impetigo produces superficial flaccid bullae that rupture. It fits less well with repeated crops of itchy papules, small vesicles, and crusts after the household exposure described here.",
+          "B": "Disseminated herpes simplex infection can cause widespread vesicles, particularly in susceptible hosts. The mixed stages, trunk predominance, and timing after exposure to dermatomal zoster favor primary varicella.",
+          "C": "Hand-foot-and-mouth disease typically causes oral lesions and a rash involving palms and soles. That distribution differs from the trunk-predominant crops here.",
+          "D": "Herpes zoster is reactivation and usually produces a painful dermatomal eruption, as occurred in the grandfather. The child’s diffuse itchy crops represent primary disease."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An individual without immunity can develop chickenpox after exposure to a person with shingles. Primary varicella produces a generalized itchy eruption with fresh vesicles and older crusts present together.",
+          "page": 177,
+          "note": "CDC clinical features of varicella and relationship to zoster: https://www.cdc.gov/chickenpox/hcp/clinical-signs/index.html and https://www.cdc.gov/shingles/hcp/clinical-overview/."
+        },
+        {
+          "part": "right",
+          "statement": "The grandfather’s painful unilateral band is consistent with reactivation of varicella-zoster virus. The susceptible boy’s generalized, trunk-predominant eruption two weeks later is characteristic of primary infection, with new and older lesions side by side.",
+          "page": 162,
+          "note": "CDC clinical features of varicella and relationship to zoster: https://www.cdc.gov/chickenpox/hcp/clinical-signs/index.html and https://www.cdc.gov/shingles/hcp/clinical-overview/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bullous impetigo produces superficial flaccid bullae that rupture. It fits less well with repeated crops of itchy papules, small vesicles, and crusts after the household exposure described here.",
+          "page": 487,
+          "note": "CDC clinical features of varicella and relationship to zoster: https://www.cdc.gov/chickenpox/hcp/clinical-signs/index.html and https://www.cdc.gov/shingles/hcp/clinical-overview/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Disseminated herpes simplex infection can cause widespread vesicles, particularly in susceptible hosts. The mixed stages, trunk predominance, and timing after exposure to dermatomal zoster favor primary varicella.",
+          "page": 162,
+          "note": "CDC clinical features of varicella and relationship to zoster: https://www.cdc.gov/chickenpox/hcp/clinical-signs/index.html and https://www.cdc.gov/shingles/hcp/clinical-overview/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hand-foot-and-mouth disease typically causes oral lesions and a rash involving palms and soles. That distribution differs from the trunk-predominant crops here.",
+          "page": 177,
+          "note": "CDC clinical features of varicella and relationship to zoster: https://www.cdc.gov/chickenpox/hcp/clinical-signs/index.html and https://www.cdc.gov/shingles/hcp/clinical-overview/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Herpes zoster is reactivation and usually produces a painful dermatomal eruption, as occurred in the grandfather. The child’s diffuse itchy crops represent primary disease.",
+          "page": 162,
+          "note": "CDC clinical features of varicella and relationship to zoster: https://www.cdc.gov/chickenpox/hcp/clinical-signs/index.html and https://www.cdc.gov/shingles/hcp/clinical-overview/."
+        }
+      ]
+    },
+    {
+      "id": "q1038",
+      "questionHash": "198ae6ffbb67b91ec475aabf0147782a62441f101876b68cc953ca01f4ff535c",
+      "parts": {
+        "point": "When phenytoin metabolism approaches its capacity, further increases in concentration produce progressively smaller increases in elimination rate. Apparent clearance falls and a small increase in daily dose can cause a large increase in steady-state concentration.",
+        "right": "Apparent oral clearance equals dose rate divided by average steady-state concentration. Across the three regimens this falls from 40 to 25 to 15 L/day. Unchanged bioavailability and this declining ratio support saturable elimination.",
+        "wrong": {
+          "B": "Increasing clearance would remove more drug for a given concentration and diminish the concentration rise. The measured dose-rate-to-concentration ratio decreases instead.",
+          "C": "Bioavailability is unchanged by stipulation. Reduced absorption would also limit the rise in concentration as dose increases.",
+          "D": "Removal of a constant fraction per unit time is characteristic of first-order elimination. With stable bioavailability and clearance, dose rate and average steady-state concentration would be proportional.",
+          "E": "Volume of distribution relates the amount of drug in the body to its concentration. A larger volume by itself does not explain the falling ratio of maintenance dose rate to average steady-state concentration."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When phenytoin metabolism approaches its capacity, further increases in concentration produce progressively smaller increases in elimination rate. Apparent clearance falls and a small increase in daily dose can cause a large increase in steady-state concentration.",
+          "page": 230,
+          "note": "Prescribing information, section 12.3, saturable phenytoin metabolism: https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=86dd27d1-9cee-48ae-b55d-e2d2f7dbc593&type=display."
+        },
+        {
+          "part": "right",
+          "statement": "Apparent oral clearance equals dose rate divided by average steady-state concentration. Across the three regimens this falls from 40 to 25 to 15 L/day. Unchanged bioavailability and this declining ratio support saturable elimination.",
+          "page": 230,
+          "note": "Prescribing information, section 12.3, saturable phenytoin metabolism: https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=86dd27d1-9cee-48ae-b55d-e2d2f7dbc593&type=display."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Increasing clearance would remove more drug for a given concentration and diminish the concentration rise. The measured dose-rate-to-concentration ratio decreases instead.",
+          "page": 230,
+          "note": "Interpretation of the original patient history and measurements."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Bioavailability is unchanged by stipulation. Reduced absorption would also limit the rise in concentration as dose increases.",
+          "page": null,
+          "note": "Interpretation of the original patient history and measurements."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Removal of a constant fraction per unit time is characteristic of first-order elimination. With stable bioavailability and clearance, dose rate and average steady-state concentration would be proportional.",
+          "page": 230
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Volume of distribution relates the amount of drug in the body to its concentration. A larger volume by itself does not explain the falling ratio of maintenance dose rate to average steady-state concentration.",
+          "page": 229,
+          "note": "Interpretation of the original patient history and measurements."
+        }
+      ]
+    },
+    {
+      "id": "q1039",
+      "questionHash": "9dc7f95beb0fa8ee7f81d47b3fcbba789a64d4b62f2d6cb51f8c4e97da451ca4",
+      "parts": {
+        "point": "Dystrophic calcification is deposition of calcium salts in damaged tissue despite normal circulating calcium and phosphate. A chronically damaged valve can acquire hard calcified nodules by this process.",
+        "right": "Hard nodules with granular basophilic material in chronically injured cusps suggest mineral deposition. Its confinement to damaged tissue despite normal serum calcium and phosphate classifies it as dystrophic calcification.",
+        "wrong": {
+          "A": "Amyloid is extracellular misfolded protein that typically appears amorphous and eosinophilic. It does not have the coarse basophilic appearance of these hard nodules.",
+          "C": "Hemosiderin is an iron-containing pigment that appears as golden-brown granules, often within macrophages. Its appearance differs from these coarse basophilic extracellular deposits.",
+          "D": "Metastatic calcification accompanies a systemic disturbance of calcium or phosphate and can involve otherwise viable tissues. Here repeated mineral values are normal and deposits track the damaged cusps.",
+          "E": "Urate deposition produces needle-shaped crystals, classically in gouty tophi. The gritty deposits in chronically damaged valve cusps have the appearance of mineralization."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Dystrophic calcification is deposition of calcium salts in damaged tissue despite normal circulating calcium and phosphate. A chronically damaged valve can acquire hard calcified nodules by this process.",
+          "page": 207
+        },
+        {
+          "part": "right",
+          "statement": "Hard nodules with granular basophilic material in chronically injured cusps suggest mineral deposition. Its confinement to damaged tissue despite normal serum calcium and phosphate classifies it as dystrophic calcification.",
+          "page": 207
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Amyloid is extracellular misfolded protein that typically appears amorphous and eosinophilic. It does not have the coarse basophilic appearance of these hard nodules.",
+          "page": 208
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hemosiderin is an iron-containing pigment that appears as golden-brown granules, often within macrophages. Its appearance differs from these coarse basophilic extracellular deposits.",
+          "page": 316,
+          "note": "First Aid 2026 p. 207 covers tissue calcification. First Aid 2026 p. 402 identifies hemosiderin as an iron deposit."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Metastatic calcification accompanies a systemic disturbance of calcium or phosphate and can involve otherwise viable tissues. Here repeated mineral values are normal and deposits track the damaged cusps.",
+          "page": 207
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Urate deposition produces needle-shaped crystals, classically in gouty tophi. The gritty deposits in chronically damaged valve cusps have the appearance of mineralization.",
+          "page": 473
+        }
+      ]
+    },
+    {
+      "id": "q1040",
+      "questionHash": "fcdd1448249a12b02a9c0e961fb90caa8bce6572e04be4a9414df37e31895a57",
+      "parts": {
+        "point": "A plot of paired differences against paired means shows how disagreement varies across the measurement range. A horizontal band displaced from zero indicates a roughly constant directional offset.",
+        "right": "The vertical axis is new minus reference. Differences cluster near +5 mm Hg from low to high mean pressures, so the new device tends to read about 5 mm Hg higher throughout the observed range.",
+        "wrong": {
+          "A": "A proportional trend would produce a slope in the differences as the means rise. The point cloud stays near the same positive level.",
+          "C": "Exact agreement would place the paired differences at zero. They remain positive even at the higher pressures.",
+          "D": "A lower reading with the new device would give a negative value when the reference reading is subtracted. The plotted differences are positive.",
+          "E": "Increasing variability would appear as widening vertical scatter from left to right. The scatter remains of similar width throughout the plot."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A plot of paired differences against paired means shows how disagreement varies across the measurement range. A horizontal band displaced from zero indicates a roughly constant directional offset.",
+          "page": null,
+          "note": "Method-comparison interpretation from the original Bland–Altman paper: https://pubmed.ncbi.nlm.nih.gov/2868172/."
+        },
+        {
+          "part": "right",
+          "statement": "The vertical axis is new minus reference. Differences cluster near +5 mm Hg from low to high mean pressures, so the new device tends to read about 5 mm Hg higher throughout the observed range.",
+          "page": null,
+          "note": "Method-comparison interpretation from the original Bland–Altman paper: https://pubmed.ncbi.nlm.nih.gov/2868172/. Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A proportional trend would produce a slope in the differences as the means rise. The point cloud stays near the same positive level.",
+          "page": null,
+          "note": "Method-comparison interpretation from the original Bland–Altman paper: https://pubmed.ncbi.nlm.nih.gov/2868172/. Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Exact agreement would place the paired differences at zero. They remain positive even at the higher pressures.",
+          "page": null,
+          "note": "Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A lower reading with the new device would give a negative value when the reference reading is subtracted. The plotted differences are positive.",
+          "page": null,
+          "note": "Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Increasing variability would appear as widening vertical scatter from left to right. The scatter remains of similar width throughout the plot.",
+          "page": null,
+          "note": "Method-comparison interpretation from the original Bland–Altman paper: https://pubmed.ncbi.nlm.nih.gov/2868172/. Reading and calculation from the original exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q1041",
+      "questionHash": "64445162c646ccf13da032d5845ec9def9d72bdbd986c6933eb51752a725f6db",
+      "parts": {
+        "point": "For individually matched case-control pairs with a binary exposure, the matched odds ratio compares the two kinds of discordant pairs. Pairs in which both people share the same exposure status provide no within-pair contrast.",
+        "right": "In 26 pairs only the case was exposed. In 8 pairs only the control was exposed. The matched odds ratio is 26 ÷ 8 = 3.25.",
+        "wrong": {
+          "A": "Dividing 8 by 26 gives approximately 0.31. That reverses the two discordant groups and estimates the reciprocal association.",
+          "B": "Dividing 22 by 44 gives 0.50, but both numbers count concordant pairs. Neither kind tells which member of the pair was more often exposed.",
+          "C": "The 44 pairs with neither person exposed are twice as numerous as the 22 pairs with both exposed. Their ratio omits the within-pair exposure differences.",
+          "E": "The value 5.50 divides the 44 pairs with neither exposed by the 8 control-only pairs. The numerator must count the 26 case-only pairs."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "For individually matched case-control pairs with a binary exposure, the matched odds ratio compares the two kinds of discordant pairs. Pairs in which both people share the same exposure status provide no within-pair contrast.",
+          "page": null,
+          "note": "San José State University epidemiology text on matched pairs and the odds ratio from discordant counts: https://www.sjsu.edu/faculty/gerstman/EpiInfo/bin-paired.htm."
+        },
+        {
+          "part": "right",
+          "statement": "In 26 pairs only the case was exposed. In 8 pairs only the control was exposed. The matched odds ratio is 26 ÷ 8 = 3.25.",
+          "page": null,
+          "note": "San José State University epidemiology text on matched pairs and the odds ratio from discordant counts: https://www.sjsu.edu/faculty/gerstman/EpiInfo/bin-paired.htm. Interpretation of the original patient history and measurements."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Dividing 8 by 26 gives approximately 0.31. That reverses the two discordant groups and estimates the reciprocal association.",
+          "page": null,
+          "note": "San José State University epidemiology text on matched pairs and the odds ratio from discordant counts: https://www.sjsu.edu/faculty/gerstman/EpiInfo/bin-paired.htm. Interpretation of the original patient history and measurements."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Dividing 22 by 44 gives 0.50, but both numbers count concordant pairs. Neither kind tells which member of the pair was more often exposed.",
+          "page": null,
+          "note": "San José State University epidemiology text on matched pairs and the odds ratio from discordant counts: https://www.sjsu.edu/faculty/gerstman/EpiInfo/bin-paired.htm. Interpretation of the original patient history and measurements."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The 44 pairs with neither person exposed are twice as numerous as the 22 pairs with both exposed. Their ratio omits the within-pair exposure differences.",
+          "page": null,
+          "note": "San José State University epidemiology text on matched pairs and the odds ratio from discordant counts: https://www.sjsu.edu/faculty/gerstman/EpiInfo/bin-paired.htm. Interpretation of the original patient history and measurements."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The value 5.50 divides the 44 pairs with neither exposed by the 8 control-only pairs. The numerator must count the 26 case-only pairs.",
+          "page": null,
+          "note": "San José State University epidemiology text on matched pairs and the odds ratio from discordant counts: https://www.sjsu.edu/faculty/gerstman/EpiInfo/bin-paired.htm. Interpretation of the original patient history and measurements."
+        }
+      ]
+    },
+    {
+      "id": "q1042",
+      "questionHash": "a239f8b107976031c3e4fbba0b88243dbdadbefcda5f726a1398c57296c7fdd6",
+      "parts": {
+        "point": "A patient can participate in shared decision-making while asking the physician for a recommendation. With more than one reasonable option, first identify the outcomes and tradeoffs that matter to this patient.",
+        "right": "She already understands the medical alternatives and explicitly wants the surgeon’s judgment. The response accepts that request and asks how she weighs pain, recovery, and risk before recommending an option.",
+        "wrong": {
+          "A": "Waiting for her to decide alone disregards the kind of participation she requested. The surgeon can contribute a recommendation while preserving her authority to choose.",
+          "C": "Greater average pain relief is only one tradeoff. Favoring surgery before discussing her daily limitations and recovery priorities risks recommending an option that does not fit her goals.",
+          "D": "Another patient might describe recovery, but that person’s experience cannot establish what matters to her. Postponing the discussion leaves her request unaddressed.",
+          "E": "More numerical information can help when risk is poorly understood. She already understands the tradeoffs and wants help applying them to her circumstances."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A patient can participate in shared decision-making while asking the physician for a recommendation. With more than one reasonable option, first identify the outcomes and tradeoffs that matter to this patient.",
+          "page": 271,
+          "note": "AHRQ shared decision-making guidance on patient preferences and tradeoffs: https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6i-shared-decisionmaking.html."
+        },
+        {
+          "part": "right",
+          "statement": "She already understands the medical alternatives and explicitly wants the surgeon’s judgment. The response accepts that request and asks how she weighs pain, recovery, and risk before recommending an option.",
+          "page": null,
+          "note": "AHRQ shared decision-making guidance on patient preferences and tradeoffs: https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6i-shared-decisionmaking.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Waiting for her to decide alone disregards the kind of participation she requested. The surgeon can contribute a recommendation while preserving her authority to choose.",
+          "page": null,
+          "note": "AHRQ shared decision-making guidance on patient preferences and tradeoffs: https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6i-shared-decisionmaking.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Greater average pain relief is only one tradeoff. Favoring surgery before discussing her daily limitations and recovery priorities risks recommending an option that does not fit her goals.",
+          "page": null,
+          "note": "AHRQ shared decision-making guidance on patient preferences and tradeoffs: https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6i-shared-decisionmaking.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Another patient might describe recovery, but that person’s experience cannot establish what matters to her. Postponing the discussion leaves her request unaddressed.",
+          "page": null,
+          "note": "AHRQ shared decision-making guidance on patient preferences and tradeoffs: https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6i-shared-decisionmaking.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "More numerical information can help when risk is poorly understood. She already understands the tradeoffs and wants help applying them to her circumstances.",
+          "page": null,
+          "note": "AHRQ shared decision-making guidance on patient preferences and tradeoffs: https://www.ahrq.gov/cahps/quality-improvement/improvement-guide/6-strategies-for-improving/communication/strategy6i-shared-decisionmaking.html."
+        }
+      ]
+    },
+    {
+      "id": "q1043",
+      "questionHash": "3bdd78794865703a7b46af8a30a5e43c7f36ced261cef8e8367767365247ed1f",
+      "parts": {
+        "point": "When a patient requests an independent opinion, support the request and facilitate the consultation. With permission, share relevant records and maintain continuity of care.",
+        "right": "She specifically wants another surgeon to review her images and pathology. Helping transfer them supports an informed consultation, and arranging to meet afterward preserves the relationship she values.",
+        "wrong": {
+          "A": "Predicting agreement and repeating the evidence may sound defensive. She specifically asked for a surgeon at another center to review the scans and biopsy.",
+          "B": "An internal tumor conference can provide multidisciplinary input but does not fulfill her explicit request to consult another center independently.",
+          "C": "Sending records is appropriate. Seeking a second opinion does not itself transfer responsibility for all care, and she has expressed interest in returning.",
+          "E": "Questions can uncover misunderstandings, but making the consultation conditional on identifying unclear advice puts an unnecessary obstacle in the way of her request."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When a patient requests an independent opinion, support the request and facilitate the consultation. With permission, share relevant records and maintain continuity of care.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.3 on referrals, independent consultations, and patients’ right to seek second opinions: https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.3.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "She specifically wants another surgeon to review her images and pathology. Helping transfer them supports an informed consultation, and arranging to meet afterward preserves the relationship she values.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.3 on referrals, independent consultations, and patients’ right to seek second opinions: https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.3.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Predicting agreement and repeating the evidence may sound defensive. She specifically asked for a surgeon at another center to review the scans and biopsy.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.3 on referrals, independent consultations, and patients’ right to seek second opinions: https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.3.pdf. Interpretation of the original patient history and measurements."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An internal tumor conference can provide multidisciplinary input but does not fulfill her explicit request to consult another center independently.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.3 on referrals, independent consultations, and patients’ right to seek second opinions: https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.3.pdf. Interpretation of the original patient history and measurements."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Sending records is appropriate. Seeking a second opinion does not itself transfer responsibility for all care, and she has expressed interest in returning.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.3 on referrals, independent consultations, and patients’ right to seek second opinions: https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.3.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Questions can uncover misunderstandings, but making the consultation conditional on identifying unclear advice puts an unnecessary obstacle in the way of her request.",
+          "page": null,
+          "note": "AMA Code of Medical Ethics Opinion 1.2.3 on referrals, independent consultations, and patients’ right to seek second opinions: https://code-medical-ethics.ama-assn.org/sites/amacoedb/files/2022-08/1.2.3.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1044",
+      "questionHash": "8609df8d164e075d9552de9137e8a1def6e4cf9e3f067e9bd094eca1b1ff3c48",
+      "parts": {
+        "point": "In a dose-finding trial, the protocol assigns doses to study safety and tolerability. Individual benefit is uncertain. A patient who expects a personalized effective dose needs clarification before giving informed consent.",
+        "right": "The patient knows the schedule but misunderstands how her dose is chosen. Pausing to explain the purpose and inviting her to reconsider establishes whether the study remains consistent with her goals.",
+        "wrong": {
+          "A": "Access to an investigational drug may matter to her, but it does not correct the belief that the investigator will select an effective dose for her individual tumor.",
+          "B": "Monitoring is important, but it addresses how side effects will be detected. It leaves her central assumption about the purpose of dose assignment intact.",
+          "D": "Deferring the issue until after enrollment would leave a material misunderstanding unresolved at the time consent is sought.",
+          "E": "The right to withdraw is important, but a future opportunity to leave does not substitute for understanding the dose-finding purpose before enrollment."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In a dose-finding trial, the protocol assigns doses to study safety and tolerability. Individual benefit is uncertain. A patient who expects a personalized effective dose needs clarification before giving informed consent.",
+          "page": 257,
+          "note": "NCI explanation of first-phase safety and dose finding: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/phase-1-clinical-trial. NCI on informed consent and voluntary participation: https://www.cancer.gov/research/participate/clinical-trials/safety."
+        },
+        {
+          "part": "right",
+          "statement": "The patient knows the schedule but misunderstands how her dose is chosen. Pausing to explain the purpose and inviting her to reconsider establishes whether the study remains consistent with her goals.",
+          "page": 268,
+          "note": "NCI explanation of first-phase safety and dose finding: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/phase-1-clinical-trial. NCI on informed consent and voluntary participation: https://www.cancer.gov/research/participate/clinical-trials/safety."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Access to an investigational drug may matter to her, but it does not correct the belief that the investigator will select an effective dose for her individual tumor.",
+          "page": null,
+          "note": "NCI explanation of first-phase safety and dose finding: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/phase-1-clinical-trial. NCI on informed consent and voluntary participation: https://www.cancer.gov/research/participate/clinical-trials/safety."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Monitoring is important, but it addresses how side effects will be detected. It leaves her central assumption about the purpose of dose assignment intact.",
+          "page": null,
+          "note": "NCI explanation of first-phase safety and dose finding: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/phase-1-clinical-trial. NCI on informed consent and voluntary participation: https://www.cancer.gov/research/participate/clinical-trials/safety."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Deferring the issue until after enrollment would leave a material misunderstanding unresolved at the time consent is sought.",
+          "page": 268,
+          "note": "NCI explanation of first-phase safety and dose finding: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/phase-1-clinical-trial. NCI on informed consent and voluntary participation: https://www.cancer.gov/research/participate/clinical-trials/safety."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The right to withdraw is important, but a future opportunity to leave does not substitute for understanding the dose-finding purpose before enrollment.",
+          "page": 268,
+          "note": "NCI explanation of first-phase safety and dose finding: https://www.cancer.gov/publications/dictionaries/cancer-terms/def/phase-1-clinical-trial. NCI on informed consent and voluntary participation: https://www.cancer.gov/research/participate/clinical-trials/safety."
+        }
+      ]
+    }
+  ]
 }

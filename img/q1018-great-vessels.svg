@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="309" viewBox="0 0 452 309" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="452" height="309" fill="#fff"/>
+<path d="M211 157 Q180 136 145 155 Q105 181 126 230 Q151 275 221 294 Q257 274 290 239 Q325 198 305 166 Q285 144 234 157" fill="#fafafa" stroke="#252525" stroke-width="3"/>
+<path d="M203 286 Q208 252 215 232 Q221 212 219 195" fill="none" stroke="#353535" stroke-width="5" stroke-linecap="round"/>
+<path d="M211 167 L211 127 Q206 119 187 119 L120 119 L120 103 L181 102 Q204 102 211 96 L212 83 Q214 50 239 36 Q265 20 292 34 Q315 47 315 76 L315 99 L297 99 L297 77 Q298 59 285 50 Q267 38 249 50 Q236 58 233 74 L233 94 Q242 103 261 103 L367 103 L367 119 L262 119 Q244 119 234 127 L234 167" fill="#fff" stroke="#252525" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M211 165 Q217 174 222.5 165 Q228 174 234 165" fill="none" stroke="#333" stroke-width="2.6"/>
+<text x="161" y="208" text-anchor="middle" font-size="13">Right</text>
+<text x="161" y="225" text-anchor="middle" font-size="13">ventricle</text>
+<text x="266" y="208" text-anchor="middle" font-size="13">Left</text>
+<text x="266" y="225" text-anchor="middle" font-size="13">ventricle</text>
+<text x="97" y="91" text-anchor="middle" font-size="13">To right lung</text>
+<text x="353" y="91" text-anchor="middle" font-size="13">To left lung</text>
+<text x="338" y="30" text-anchor="middle" font-size="13">Aortic arch</text>
+<line x1="306" y1="32" x2="288" y2="39" stroke="#000" stroke-width="1"/>
+<path d="M196 112L148 112" fill="none" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M154 109L148 112L154 115" fill="none" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M255 112L338 112" fill="none" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M331 109L338 112L331 115" fill="none" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="102" y="159" text-anchor="middle" font-size="12">Outlet valve</text>
+<line x1="137" y1="158" x2="207" y2="166" stroke="#000" stroke-width="1"/>
+</svg>
