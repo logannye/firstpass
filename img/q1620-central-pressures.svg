@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="225" viewBox="0 0 464 225" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="464" height="225" fill="#fff"/>
+<text x="246" y="18" text-anchor="middle" font-size="15" font-weight="bold">Simultaneous pressures</text>
+<line x1="61" y1="175" x2="61" y2="38.5" stroke="#000" stroke-width="1.5"/>
+<line x1="61" y1="175" x2="443.5" y2="175" stroke="#000" stroke-width="1.5"/>
+<line x1="57" y1="175" x2="61" y2="175" stroke="#000" stroke-width="1.5"/>
+<text x="53" y="179" text-anchor="end" font-size="10">0</text>
+<line x1="57" y1="133" x2="61" y2="133" stroke="#000" stroke-width="1.5"/>
+<text x="53" y="137" text-anchor="end" font-size="10">40</text>
+<line x1="57" y1="91" x2="61" y2="91" stroke="#000" stroke-width="1.5"/>
+<text x="53" y="95" text-anchor="end" font-size="10">80</text>
+<line x1="57" y1="49" x2="61" y2="49" stroke="#000" stroke-width="1.5"/>
+<text x="53" y="53" text-anchor="end" font-size="10">120</text>
+<text x="16" y="32" text-anchor="start" font-size="10">mm Hg</text>
+<path d="M61 88.9C67.4 89.3 86.5 90.3 99.3 91C112 91.7 128.3 96.4 137.5 93.1C146.7 89.8 147.4 77.9 154.5 71.1C161.6 64.2 172.2 56 180 52.1C187.8 48.3 193.5 47.9 201.3 47.9C209 47.9 217.5 50 226.8 52.1C236 54.2 248.7 57.9 256.5 60.6C264.3 63.2 269.6 65.8 273.5 67.9C277.4 70 277.7 73.1 279.9 73.1C282.1 73.1 284.2 68.6 286.7 67.9C289.2 67.2 287 67.9 294.8 68.9C302.5 70 318.1 72.4 333 74.2C347.9 75.9 365.6 77.4 384 79.5C402.4 81.6 433.6 85.6 443.5 86.8" fill="none" stroke="#000" stroke-width="2.1" stroke-linejoin="round"/>
+<path d="M61 167.7C66 167.5 83.3 167.7 90.8 166.6C98.2 165.5 100.7 162.8 105.6 161.4C110.6 160 115.2 169.6 120.5 158.2C125.8 146.8 131.8 108.3 137.5 93.1C143.2 77.9 147.4 74.4 154.5 66.9C161.6 59.3 172.2 51.6 180 47.9C187.8 44.3 193.5 44.6 201.3 44.8C209 45 217.5 46.9 226.8 49C236 51.1 248.7 54.1 256.5 57.4C264.3 60.7 268.2 61.6 273.5 68.9C278.8 76.3 283.4 89.6 288.4 101.5C293.3 113.4 297.9 129.5 303.3 140.4C308.6 151.2 314.6 161.7 320.3 166.6C325.9 171.5 328.8 169.4 337.3 169.8C345.8 170.1 353.5 169 371.3 168.7C389 168.4 431.5 167.8 443.5 167.7" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<line x1="300.7" y1="45.1" x2="282.7" y2="70.1" stroke="#000" stroke-width="1.5"/>
+<path d="M283.7 62.1L282.7 70.1L290.7 67.1" fill="none" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/>
+<line x1="97" y1="207" x2="122" y2="207" stroke="#000" stroke-width="1.5"/>
+<text x="129" y="211" text-anchor="start" font-size="11">Aorta</text>
+<line x1="218" y1="207" x2="243" y2="207" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="251" y="211" text-anchor="start" font-size="11">Left ventricle</text>
+<text x="255" y="191" text-anchor="middle" font-size="10">Time within one cardiac cycle</text>
+</svg>

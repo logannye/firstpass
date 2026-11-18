@@ -5621,6 +5621,153 @@ function prediction1604() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="341" height="273" viewBox="0 0 341 273" role="img" aria-label="Observed admission risk exceeds mean predicted risk by ten percentage points at each of four risk groups."><rect width="341" height="273" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#213744"><text x="17" y="27" font-size="14">Observed admissions (%)</text>' + grid + '<path d="M59 221L261.5 61" fill="none" stroke="#536872" stroke-width="2" stroke-dasharray="7 4"/>' + pts + '<text x="160" y="263" text-anchor="middle">Mean predicted risk (%)</text></g></svg>';
 }
 
+function pairedInputs1644() {
+  const b = [text(225, 21, 'Responses from one input', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 78 + 3.9 * t;
+  for (const [y, s2, tag] of [[91, 58, 'Trial 1'], [173, 26, 'Trial 2']]) {
+    b.push(text(53, y - 10, tag, {
+      size: 12,
+      anchor: 'end'
+    }), line(x(0), y, x(85), y, {
+      stroke: '#999',
+      dash: '3 3',
+      w: 1
+    }));
+    for (const s of [18, s2]) {
+      b.push(line(x(s), y + 15, x(s), y + 4, {
+        w: 1
+      }), path([[x(s) - 3, y + 8], [x(s), y + 4], [x(s) + 3, y + 8]], {
+        w: 1
+      }));
+    }
+    const pts = [];
+    for (let i = 0; i <= 425; i++) {
+      const t = i / 5;
+      const f = s => t <= s ? 0 : Math.exp(-(t - s) / 9) - Math.exp(-(t - s) / 1.1);
+      pts.push([x(t), y - 36 * (f(18) + f(s2))]);
+    }
+    b.push(path(pts, {
+      w: 2
+    }));
+  }
+  b.push(line(x(0), 200, x(85), 200));
+  for (const t of [0, 20, 40, 60, 80]) b.push(line(x(t), 200, x(t), 204), text(x(t), 217, String(t), {
+    size: 10
+  }));
+  b.push(text(236, 237, 'Time (ms)', {
+    size: 12
+  }));
+  return doc(431, 251, b);
+}
+
+function atrialStrip1644() {
+  const b = [text(250, 20, 'Single-lead rhythm strip', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 30 + 145 * t;
+  for (let i = 0; i <= 75; i++) {
+    const xx = x(i * .04);
+    b.push(line(xx, 39, xx, 157, {
+      w: i % 5 === 0 ? .8 : .35,
+      stroke: i % 5 === 0 ? '#ccc' : '#eee'
+    }));
+  }
+  for (let i = 0; i <= 20; i++) {
+    const yy = 39 + 5.9 * i;
+    b.push(line(x(0), yy, x(3), yy, {
+      w: i % 5 === 0 ? .8 : .35,
+      stroke: i % 5 === 0 ? '#ccc' : '#eee'
+    }));
+  }
+  const pTimes = [.09, .49, 1.02, 1.42, 1.9, 2.24, 2.75],
+    types = [0, 1, 2, 0, 2, 1, 0],
+    prs = [.12, .16, .13, .12, .13, .16, .12],
+    pts = [];
+  for (let j = 0; j <= 1500; j++) {
+    let t = j / 500,
+      v = 0;
+    for (let i = 0; i < pTimes.length; i++) {
+      const h = t - pTimes[i],
+        q = h - prs[i],
+        g = (u, m, z) => Math.exp(-((u - m) ** 2) / (2 * z * z));
+      v += types[i] === 0 ? 10 * g(h, 0, .017) : types[i] === 1 ? -11 * g(h, 0, .019) : 8 * g(h, -.013, .012) - 8 * g(h, .014, .012);
+      v += -6 * g(q, -.018, .006) + 48 * g(q, 0, .007) - 13 * g(q, .019, .007) + 9 * g(q, .153, .03);
+    }
+    pts.push([x(t), 102 - v]);
+  }
+  b.push(path(pts, {
+    w: 1.6
+  }), line(x(0), 165, x(3), 165));
+  for (let t = 0; t <= 3; t++) b.push(line(x(t), 165, x(t), 169), text(x(t), 182, String(t), {
+    size: 11
+  }));
+  b.push(text(246, 200, 'Time (s)', {
+    size: 12
+  }));
+  return doc(486, 213, b);
+}
+function pressurePair1644() {
+  const b = [text(246, 18, 'Simultaneous pressures', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 61 + 425 * t,
+    y = v => 175 - v * 1.05;
+  b.push(line(x(0), y(0), x(0), y(130)), line(x(0), y(0), x(.9), y(0)));
+  for (const v of [0, 40, 80, 120]) b.push(line(x(0) - 4, y(v), x(0), y(v)), text(x(0) - 8, y(v) + 4, String(v), {
+    size: 10,
+    anchor: 'end'
+  }));
+  b.push(text(16, 32, 'mm Hg', {
+    size: 10,
+    anchor: 'start'
+  }));
+  const ao = [[0, 82], [.09, 80], [.18, 78], [.22, 99], [.28, 117], [.33, 121], [.39, 117], [.46, 109], [.5, 102], [.515, 97], [.531, 102], [.55, 101], [.64, 96], [.76, 91], [.9, 84]];
+  const lv = [[0, 7], [.07, 8], [.105, 13], [.14, 16], [.18, 78], [.22, 103], [.28, 121], [.33, 124], [.39, 120], [.46, 112], [.5, 101], [.535, 70], [.57, 33], [.61, 8], [.65, 5], [.73, 6], [.9, 7]];
+  b.push(smooth(ao.map(([t, v]) => [x(t), y(v)]), {
+    w: 2.1
+  }), smooth(lv.map(([t, v]) => [x(t), y(v)]), {
+    w: 1.8,
+    dash: '4 3'
+  }));
+  const xx = x(.517),
+    yy = y(97);
+  b.push(line(xx + 20, yy - 28, xx + 2, yy - 3), path([[xx + 3, yy - 11], [xx + 2, yy - 3], [xx + 10, yy - 6]], {
+    w: 1.4
+  }));
+  b.push(line(97, 207, 122, 207), text(129, 211, 'Aorta', {
+    anchor: 'start',
+    size: 11
+  }), line(218, 207, 243, 207, {
+    dash: '4 3'
+  }), text(251, 211, 'Left ventricle', {
+    anchor: 'start',
+    size: 11
+  }), text(255, 191, 'Time within one cardiac cycle', {
+    size: 10
+  }));
+  return doc(464, 225, b);
+}
+
+function responsePattern1644() {
+  const xs = v => 57 + 42 * v,
+    ys = v => 198 - 18 * v,
+    base = [8, 5, 3, 2, 3, 5, 8];
+  const grid = [0, 2, 4, 6, 8].map(v => '<path d="M57 ' + ys(v) + 'H310" stroke="#dce4e8"/><text x="46" y="' + (ys(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  let dots = '';
+  base.forEach((c, i) => {
+    [-0.5, 0, 0.5].forEach(d => {
+      dots += '<circle cx="' + xs(i) + '" cy="' + ys(c + d) + '" r="3.5" fill="#376788"/>';
+    });
+    dots += '<text x="' + xs(i) + '" y="216" text-anchor="middle">' + (i + 1) + '</text>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="348" height="249" viewBox="0 0 348 249" role="img" aria-label="Three response measurements are plotted at each concentration. Group means from low to high concentration are 8, 5, 3, 2, 3, 5, and 8."><rect width="348" height="249" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#243744"><text x="14" y="23" font-size="15">Physiologic response (units)</text>' + grid + dots + '<text x="181" y="240" text-anchor="middle">Concentration (micromoles/L)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -5842,6 +5989,10 @@ export const FIGURES = {
   'q1582-monitoring.svg': fistulaMonitoring1604,
   'q1590-operative-plane.svg': operativePlane1604,
   'q1600-prediction-points.svg': prediction1604,
+  'q1610-evoked-responses.svg': pairedInputs1644,
+  'q1617-lead-strip.svg': atrialStrip1644,
+  'q1620-central-pressures.svg': pressurePair1644,
+  'q1641-response-pattern.svg': responsePattern1644,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

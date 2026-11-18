@@ -953,6 +953,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1631-pelvic-view.jpg",
+      "sha256": "ad85b356f422fd7c45603c07088c8fa9aed91061665e0046b30ba225abc1c6e4",
+      "bytes": 71060,
+      "width": 645,
+      "height": 524,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Endometrioma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Endometrioma.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
