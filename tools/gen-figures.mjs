@@ -3644,6 +3644,144 @@ function deviceDifferences1044() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="410" height="259" viewBox="0 0 410 259" role="img" aria-label="Paired observations in mm Hg, given as (mean, new minus reference): (95, +4), (99, +6), (102, +5), (106, +7), (109, +3), (112, +5), (115, +4), (118, +6), (121, +5), (125, +3), (128, +7), (132, +4), (135, +6), (139, +5), (142, +4), (146, +6), (149, +3), (153, +7), (157, +5), (161, +4), (165, +6)."><rect width="410" height="259" fill="white"/><g fill="#253b44" font-family="Arial,sans-serif" font-size="13"><text x="207" y="24" text-anchor="middle" font-weight="bold" font-size="16">Paired systolic blood pressure readings</text>' + h + ticks + dots + '<path d="M70 46V194H369" fill="none" stroke="#38535e"/><text x="215" y="244" text-anchor="middle">Mean of the two readings (mm Hg)</text><text x="22" y="124" transform="rotate(-90 22 124)" text-anchor="middle">New − reference (mm Hg)</text></g></svg>';
 }
 
+function eyelidResponses1084() {
+  const a = [],
+    top = 53,
+    left = 69,
+    bottom = 230,
+    right = 413;
+  const xp = t => left + 46 * (t - 1),
+    yp = v => bottom - (bottom - top) * v / 100;
+  a.push(line(left, top - 5, left, bottom), line(left, bottom, right, bottom));
+  for (const v of [0, 25, 50, 75, 100]) a.push(line(left - 4, yp(v), left, yp(v)), text(left - 8, yp(v) + 4, String(v), {
+    anchor: 'end',
+    size: 12
+  }));
+  for (let t = 1; t <= 8; t++) a.push(line(xp(t), bottom, xp(t), bottom + 4), text(xp(t), bottom + 18, String(t), {
+    size: 12
+  }));
+  a.push(text(235, 269, 'Sound number', {
+    size: 14
+  }), text(18, 137, 'Blink size (% of initial)', {
+    rotate: -90,
+    size: 13
+  }));
+  a.push(line(83, 20, 106, 20, {
+    w: 2
+  }), circle(94, 20, 3.5, {
+    fill: '#222',
+    w: 1
+  }), text(113, 24, 'Wrist vibration run', {
+    anchor: 'start',
+    size: 12
+  }));
+  a.push(line(243, 20, 266, 20, {
+    w: 1.6,
+    dash: '5 3'
+  }), rect(252, 17, 6, 6, {
+    fill: '#fff',
+    w: 1.4
+  }), text(273, 24, 'Control run', {
+    anchor: 'start',
+    size: 12
+  }));
+  const xs = [100, 69, 46, 32, 25, 83, 60, 43],
+    cs = [100, 68, 45, 31, 24, 22, 21, 20];
+  const points = values => values.map((v, i) => [xp(i + 1), yp(v)]);
+  a.push(path(points(xs), {
+    w: 2
+  }), path(points(cs), {
+    w: 1.7,
+    dash: '5 3'
+  }));
+  for (let j = 0; j < 8; j++) {
+    a.push(rect(xp(j + 1) - 3.5, yp(cs[j]) - 3.5, 7, 7, {
+      fill: '#fff',
+      w: 1.4
+    }));
+    a.push(circle(xp(j + 1), yp(xs[j]), 2.6, {
+      fill: '#222',
+      w: 0.6
+    }));
+  }
+  const midpoint = (xp(5) + xp(6)) / 2;
+  a.push(text(midpoint, 54, 'Vibration', {
+    size: 11
+  }), line(midpoint, 59, midpoint, 91, {
+    w: 1
+  }), path([[midpoint - 3, 86], [midpoint, 91], [midpoint + 3, 86]], {
+    w: 1
+  }));
+  return doc(436, 284, a);
+}
+
+function precordialComplexes1084() {
+  const out = [],
+    scale = 62;
+  out.push(text(255, 22, 'Right precordial leads', {
+    bold: true,
+    size: 15
+  }));
+  for (let row = 0; row < 2; row++) {
+    const base = 102 + 109 * row,
+      start = 62,
+      end = 449;
+    out.push(text(24, base + 4, 'V' + (row + 1), {
+      size: 15,
+      bold: true
+    }));
+    for (let xx = start; xx <= end; xx += 6.2) out.push(line(xx, base - 58, xx, base + 39, {
+      stroke: '#e6e6e6',
+      w: 0.6
+    }));
+    for (let yy = base - 55.8; yy <= base + 38; yy += 6.2) out.push(line(start, yy, end, yy, {
+      stroke: '#e6e6e6',
+      w: 0.6
+    }));
+    const beat = at => {
+      const st = row === 0 ? 0.39 : 0.34;
+      const points = [[-0.20, 0], [-0.155, 0], [-0.135, 0.05], [-0.112, 0.07], [-0.086, 0.02], [-0.072, 0], [-0.014, 0], [0, -0.055], [0.018, 0.63], [0.038, -0.15], [0.071, st + 0.05], [0.09, st], [0.12, st - 0.035], [0.16, st - 0.105], [0.20, st - 0.208], [0.245, st - 0.345], [0.275, -0.13], [0.31, -0.20], [0.348, -0.17], [0.38, -0.09], [0.415, -0.026], [0.44, 0], [0.55, 0]];
+      return points.map(([time, mv]) => [at + time * 155, base - mv * scale]);
+    };
+    const first = beat(105),
+      second = beat(256),
+      third = beat(409).filter(([x]) => x <= end);
+    out.push(path([[start, base], ...first, ...second, ...third], {
+      w: 1.8
+    }));
+  }
+  out.push(path([[61, 307], [67, 307], [67, 276], [98, 276], [98, 307], [105, 307]], {
+    w: 1.5
+  }), text(117, 293, '0.5 mV', {
+    anchor: 'start',
+    size: 11
+  }), text(83, 326, '0.2 s', {
+    size: 11
+  }));
+  return doc(481, 339, out);
+}
+
+function regionalVolumes1084() {
+  const x = v => 70 + 23 * v,
+    y = v => 213 - 1.75 * v;
+  const pts = [[1, 9], [2, 23], [3, 35], [4, 45], [5, 53], [6, 60], [7, 65], [8, 69], [9, 73], [10, 76], [11, 78], [12, 80], [13, 82]];
+  const ticks = [0, 20, 40, 60, 80].map(v => '<path d="M70 ' + y(v) + 'H371" stroke="#dce3e5"/><text x="59" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('') + [1, 3, 5, 7, 9, 11, 13].map(v => '<path d="M' + x(v) + ' 213v5" stroke="#38545e"/><text x="' + x(v) + '" y="236" text-anchor="middle">' + v + '</text>').join('');
+  const path = pts.map(([p, v], i) => (i ? 'L' : 'M') + x(p) + ' ' + y(v)).join(' ');
+  const marks = [[3, 35, 'Base'], [9, 73, 'Apex']].map(([p, v, s]) => '<circle cx="' + x(p) + '" cy="' + y(v) + '" r="4.2" fill="#263e4b"/><text x="' + (x(p) - 6) + '" y="' + (y(v) - 13) + '" text-anchor="end">' + s + ' start</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="410" height="271" viewBox="0 0 410 271" role="img" aria-label="Distending pressure and volume pairs are 3 and 35, 5 and 53, 9 and 73, and 11 and 78. Base starts at 3 and apex at 9."><rect width="410" height="271" fill="white"/><g fill="#253b46" font-family="Arial,sans-serif" font-size="13"><text x="205" y="25" text-anchor="middle" font-weight="bold" font-size="16">Regional lung unit at static equilibrium</text>' + ticks + '<path d="M70 53V213H371" stroke="#36525c" fill="none"/><path d="' + path + '" stroke="#42687b" stroke-width="3" stroke-linejoin="round" fill="none"/>' + marks + '<text x="21" y="132" text-anchor="middle" transform="rotate(-90 21 132)">Volume (relative units)</text><text x="224" y="260" text-anchor="middle">Transpulmonary pressure (cm H₂O)</text></g></svg>';
+}
+
+function waitingTimeSeries1084() {
+  const x = i => 73 + (i - 1) * 27,
+    y = n => 218 - (n - 10) * 4.6;
+  const values = [40, 39, 38, 37, 36, 35, 24, 23, 22, 21, 20, 19];
+  const grids = [10, 20, 30, 40].map(v => '<path d="M73 ' + y(v) + 'H373" stroke="#dce3e5"/><text x="61" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const ticks = values.map((_, i) => '<text x="' + x(i + 1) + '" y="240" text-anchor="middle">' + (i + 1) + '</text>').join('');
+  const series = (lo, hi) => '<path d="' + values.slice(lo, hi).map((v, j) => (j ? 'L' : 'M') + x(lo + j + 1) + ' ' + y(v)).join(' ') + '" fill="none" stroke="#41667a" stroke-width="2.2"/>';
+  const dots = values.map((v, i) => '<circle cx="' + x(i + 1) + '" cy="' + y(v) + '" r="3.6" fill="#2d4e61"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="412" height="278" viewBox="0 0 412 278" role="img" aria-label="Weekly means are 40,39,38,37,36,35 and then 24,23,22,21,20,19 minutes. System implementation between weeks 6 and 7."><rect width="412" height="278" fill="white"/><g fill="#253c47" font-family="Arial,sans-serif" font-size="13"><text x="206" y="25" text-anchor="middle" font-weight="bold" font-size="16">Mean waiting time by week</text>' + grids + ticks + '<path d="M73 60V218H373" fill="none" stroke="#344f5d"/><path d="M221.5 61V218" stroke="#88694e" stroke-dasharray="5 4"/><text x="221.5" y="54" text-anchor="middle" fill="#70563e">New system</text>' + series(0, 6) + series(6, 12) + dots + '<text x="220" y="267" text-anchor="middle">Week</text><text x="19" y="141" text-anchor="middle" transform="rotate(-90 19 141)">Waiting time (minutes)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -3787,6 +3925,10 @@ export const FIGURES = {
   'q1025-capillary-course.svg': capillaryCourse1044,
   'q1032-nodule-margins.svg': noduleMargins1044,
   'q1040-device-differences.svg': deviceDifferences1044,
+  'q1050-blink-trials.svg': eyelidResponses1084,
+  'q1059-precordial-complexes.svg': precordialComplexes1084,
+  'q1065-regional-volume.svg': regionalVolumes1084,
+  'q1081-waiting-times.svg': waitingTimeSeries1084,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

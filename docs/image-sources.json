@@ -5,7 +5,8 @@
     "test/unit/figures.test.mjs fails if a raster image in img/ is missing from this file, if a listed file has changed (sha256), or if a licence outside the allowed set appears.",
     "Allowed: public domain, CC0 and CC BY. Not allowed: any licence with a NonCommercial, NoDerivatives or ShareAlike term.",
     "This file is not served and must not be: it names the subject of each image. The public credits (lib/site/image-credits.json, shown at /credits) are generated from it by tools/image-credits.mjs and carry no file names.",
-    "Every file was downloaded from Wikimedia Commons: the first 35 on 2026-11-12, and the three of q657, q661 and q675 on 2026-11-14. The 13 CDC records were read at phil.cdc.gov and the four journal licences at Europe PMC on the same day; Flickr licences rest on the Wikimedia Commons Flickr review; CC0 own-work files rest on the uploader's declaration."
+    "Every file was downloaded from Wikimedia Commons: the first 35 on 2026-11-12, and the three of q657, q661 and q675 on 2026-11-14. The 13 CDC records were read at phil.cdc.gov and the four journal licences at Europe PMC on the same day; Flickr licences rest on the Wikimedia Commons Flickr review; CC0 own-work files rest on the uploader's declaration.",
+    "Additional CC0 photographs were verified against the own-work declaration and licence on the individual Commons file pages recorded below."
   ],
   "images": [
     {
@@ -632,6 +633,54 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Cropped at the top edge to remove the ink that marks the margin; resized."
+    },
+    {
+      "file": "img/q1045-marrow-field.jpg",
+      "sha256": "b89c0507eb6c5d17873e9b952bbc83b76b1a2eea1b4930db08bf2cd3e4a0d3cb",
+      "bytes": 158387,
+      "width": 980,
+      "height": 914,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Makysm",
+      "commonsTitle": "File:Ringed sideroblast.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Ringed_sideroblast.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1055-joint-aspirate.jpg",
+      "sha256": "089ad2a6ccbfe9510755b79ae9939d0c75fb2fd89268d57818e2ba58eccddfdf",
+      "bytes": 201311,
+      "width": 980,
+      "height": 888,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Birefringence microscopy of pseudogout, annotated.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Birefringence_microscopy_of_pseudogout,_annotated.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1070-breast-section.jpg",
+      "sha256": "d71bc5ff014d53c2ca6a4e9aca8239d14c272b848136db3ce6cabca67f4c987d",
+      "bytes": 294921,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of medullary breast carcinoma, low magnification.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_medullary_breast_carcinoma,_low_magnification.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }

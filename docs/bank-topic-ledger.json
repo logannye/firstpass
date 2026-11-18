@@ -8350,5 +8350,325 @@
   "diagnosis": "Clarifying the purpose of a dose-finding study",
   "concept": "Correct the impression that a protocol-assigned dose in an early-phase oncology trial is selected to benefit the individual and allow questions before enrollment",
   "asks": "physician response"
+ },
+ {
+  "id": "q1045",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Myelodysplastic neoplasm with ring sideroblasts",
+  "concept": "Interpret the marrow iron distribution together with cytopenias and abnormal granulocyte nuclear segmentation to identify acquired multilineage dysplasia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1046",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte transport of immune complexes",
+  "concept": "Complement receptor 1 on the erythrocyte binds C3b attached to soluble immune complexes for delivery to tissue macrophages",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1047",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glycated hemoglobin after stimulated erythropoiesis",
+  "concept": "Recent replacement of erythrocytes shortens average cell age and lowers HbA1c relative to glycemia while albumin glycation remains an independent comparator",
+  "asks": "finding"
+ },
+ {
+  "id": "q1048",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Platelet dense granule secretion defect",
+  "concept": "A preserved primary aggregation wave with loss of sustained aggregation and deficient nucleotide release implicates platelet dense granule secretion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1049",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary Epstein–Barr virus infection",
+  "concept": "Viral capsid IgM and IgG with absent EBNA antibody indicate primary EBV despite an initially negative heterophile test",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1050",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Habituation and dishabituation of acoustic startle",
+  "concept": "Recovery of the response to the original repeated cue following a novel cue distinguishes dishabituation from simple loss of receptor or muscle responsiveness",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1051",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phytanic acid accumulation in adult Refsum disease",
+  "concept": "Slowly progressive loss of night vision, smell and vibration sense points to impaired alpha oxidation of dietary phytanic acid",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1052",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thiamine depletion in a restricted diet",
+  "concept": "Link impaired erythrocyte transketolase with nutritional depletion causing gait difficulty and peripheral neuropathy",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1053",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aquaporin-4 antibody-positive neuromyelitis optica spectrum disorder",
+  "concept": "Infer the primary astrocyte target from optic neuritis and longitudinally extensive myelitis with serum aquaporin-4 IgG",
+  "asks": "structure"
+ },
+ {
+  "id": "q1054",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Rapid eye movement sleep behavior disorder",
+  "concept": "Dream-concordant behavior late in the night with sustained chin muscle activity during REM sleep identifies loss of REM atonia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1055",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hypophosphatasia presenting with crystal arthritis",
+  "concept": "Premature loss of primary teeth, recurrent metatarsal fractures and early CPP crystal arthritis suggest reduced tissue-nonspecific alkaline phosphatase activity",
+  "asks": "finding"
+ },
+ {
+  "id": "q1056",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intertriginous erythrasma",
+  "concept": "A sharply bordered red-brown intertriginous eruption with coral-red fluorescence and no fungal elements suggests erythrasma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1057",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thumb metacarpophalangeal collateral injury",
+  "concept": "Forced radial deviation at the thumb metacarpophalangeal joint impairs the ulnar-side restraint and weakens key pinch",
+  "asks": "structure"
+ },
+ {
+  "id": "q1058",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronic glucocorticoid myopathy",
+  "concept": "Painless proximal weakness developing during systemic steroid therapy with normal creatine kinase and selective type II fiber atrophy favors glucocorticoid myopathy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1059",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Fever-unmasked Brugada syndrome",
+  "concept": "Fever-associated syncope with a coved right-precordial ST elevation, terminal T-wave inversion and a family history of nocturnal sudden death supports Brugada syndrome",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1060",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Eccentric remodeling in chronic mitral regurgitation",
+  "concept": "A chronic diastolic volume load elongates ventricular myocytes by adding sarcomeres in series and increases left ventricular chamber size",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1061",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effect of marine omega-3 fatty acids on fasting triglycerides",
+  "concept": "At constant body weight a marine EPA/DHA-rich dietary intervention can reduce hepatic secretion of VLDL triglyceride and thus lower fasting triglycerides",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1062",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal conservation of potassium during dietary restriction",
+  "concept": "Active luminal hydrogen secretion coupled to potassium uptake through collecting-duct H/K ATPase contributes to potassium conservation during depletion",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1063",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased carbon monoxide transfer during diffuse alveolar bleeding",
+  "concept": "Blood within ventilated alveoli binds inhaled carbon monoxide and can increase measured DLCO despite a decline in circulating hemoglobin",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1064",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective renal medullary sickling in sickle cell trait",
+  "concept": "The relatively hypoxic concentrated environment of the renal medulla promotes HbS polymerization and local vaso-occlusion even when systemic oxygenation is normal",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1065",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional volume changes during quiet upright breathing",
+  "concept": "The less distended basal lung units operate on a steeper portion of the pressure-volume curve and therefore receive greater volume change for the same change in distending pressure",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1066",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Short-term regulation of collecting duct water permeability",
+  "concept": "Vasopressin rapidly moves stored aquaporin-2 channels into the luminal membrane of principal cells, allowing water to enter along the medullary osmotic gradient",
+  "asks": "cellular change"
+ },
+ {
+  "id": "q1067",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Replacement of bile acids lost after a viscous soluble-fiber meal",
+  "concept": "Increased fecal loss of bile acids after consuming oat beta-glucan stimulates replacement synthesis from hepatic cholesterol",
+  "asks": "metabolic reaction"
+ },
+ {
+  "id": "q1068",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mallory-Weiss laceration after retching",
+  "concept": "New hematemesis after repeated nonbloody vomiting, with a linear defect at the gastroesophageal junction and no evidence of perforation, localizes injury to the mucosa",
+  "asks": "pathologic change"
+ },
+ {
+  "id": "q1069",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pancreas divisum with separate drainage through the minor papilla",
+  "concept": "Failure of fusion of the dorsal and ventral pancreatic ducts leaves body and tail secretions draining through the minor papilla",
+  "asks": "drainage site"
+ },
+ {
+  "id": "q1070",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Invasive breast carcinoma with medullary pattern",
+  "concept": "Invasive syncytial aggregates of large high-grade breast carcinoma cells with extensive intermingled lymphocytes support a medullary pattern",
+  "asks": "histologic pattern"
+ },
+ {
+  "id": "q1071",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Islet response to a protein meal without carbohydrate",
+  "concept": "Amino acids stimulate insulin for nutrient uptake and glucagon to sustain hepatic glucose output when a protein meal provides little carbohydrate",
+  "asks": "hormonal response"
+ },
+ {
+  "id": "q1072",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mumps-associated orchitis",
+  "concept": "Acute orchitis after a febrile bilateral parotitis syndrome in an unimmunized postpubertal patient supports mumps",
+  "asks": "causal-agent"
+ },
+ {
+  "id": "q1073",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Increased vascular permeability in ovarian hyperstimulation syndrome",
+  "concept": "Ascites with hemoconcentration and decreased intravascular volume after ovulation induction reflects increased vascular permeability",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1074",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "B-cell neoplasia in a chronically inflamed thyroid",
+  "concept": "A rapidly expanding thyroid infiltrated by clonal large leukocytes after longstanding autoimmune thyroiditis suggests transformation of a B-cell population",
+  "asks": "cell lineage"
+ },
+ {
+  "id": "q1075",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Epididymal acquisition of progressive sperm motility",
+  "concept": "Functionally immature testicular sperm acquire progressive motility during transit through the epididymis before ejaculation",
+  "asks": "structure"
+ },
+ {
+  "id": "q1076",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary cysteine requirement in cystathionine beta-synthase deficiency",
+  "concept": "Failure of transsulfuration makes cysteine an indispensable dietary source of reduced sulfur despite elevated methionine and homocysteine",
+  "asks": "dietary substrate"
+ },
+ {
+  "id": "q1077",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Vibrio vulnificus primary septicemia",
+  "concept": "Fulminant bacteremia with painful hemorrhagic bullae after raw oyster ingestion in a person with chronic liver disease suggests Vibrio vulnificus",
+  "asks": "causal-agent"
+ },
+ {
+  "id": "q1078",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spare receptors and preservation of a maximal agonist response",
+  "concept": "If permanent inactivation of a substantial receptor fraction shifts agonist potency but preserves peak tissue response, maximal effect requires fewer than all available receptors",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1079",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Collagen remodeling in a healing incision",
+  "concept": "Remodeling increases the proportion of type I collagen relative to type III in a maturing scar and contributes to increasing tensile strength",
+  "asks": "matrix change"
+ },
+ {
+  "id": "q1080",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Posttest probability from a positive likelihood ratio",
+  "concept": "Convert the prior probability to odds before multiplying by the test likelihood ratio and then convert the resulting odds back to probability",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1081",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Level change versus slope change in an interrupted time series",
+  "concept": "An abrupt shift to a parallel lower trajectory at implementation is a change in level superimposed on the preceding trend",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1082",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Repairing an interruption during the clinical interview",
+  "concept": "Acknowledge interrupting a patient’s account and restore the opportunity to finish in their own words before returning to directed questions",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1083",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Correcting a verified error in a clinical record",
+  "concept": "Acknowledge a confirmed documentation error and explain how an identifiable amendment and notification of the treating team will correct its use in current care",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1084",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Setting a boundary when a patient sexually harasses a trainee",
+  "concept": "Address a patient’s sexual remarks directly, support the trainee, and maintain needed clinical care while setting a clear standard of respectful behavior",
+  "asks": "physician response"
  }
 ]
