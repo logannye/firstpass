@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="447" height="231" viewBox="0 0 447 231" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="447" height="231" fill="#fff"/>
+<text x="238" y="20" text-anchor="middle" font-size="14" font-weight="bold">Pulmonary venous flow over one cardiac cycle</text>
+<line x1="76" y1="191.4" x2="394" y2="191.4" stroke="#ddd" stroke-width="1"/>
+<text x="66" y="195.4" text-anchor="end" font-size="10">-0.6</text>
+<line x1="76" y1="170.6" x2="394" y2="170.6" stroke="#ddd" stroke-width="1"/>
+<text x="66" y="174.6" text-anchor="end" font-size="10">-0.4</text>
+<line x1="76" y1="149.8" x2="394" y2="149.8" stroke="#ddd" stroke-width="1"/>
+<text x="66" y="153.8" text-anchor="end" font-size="10">-0.2</text>
+<line x1="76" y1="129" x2="394" y2="129" stroke="#777" stroke-width="1"/>
+<text x="66" y="133" text-anchor="end" font-size="10">0.0</text>
+<line x1="76" y1="108.2" x2="394" y2="108.2" stroke="#ddd" stroke-width="1"/>
+<text x="66" y="112.2" text-anchor="end" font-size="10">0.2</text>
+<line x1="76" y1="87.4" x2="394" y2="87.4" stroke="#ddd" stroke-width="1"/>
+<text x="66" y="91.4" text-anchor="end" font-size="10">0.4</text>
+<line x1="76" y1="66.6" x2="394" y2="66.6" stroke="#ddd" stroke-width="1"/>
+<text x="66" y="70.6" text-anchor="end" font-size="10">0.6</text>
+<line x1="76" y1="191.4" x2="76" y2="66.6" stroke="#000" stroke-width="1.5"/>
+<line x1="76" y1="191.4" x2="394" y2="191.4" stroke="#000" stroke-width="1.5"/>
+<line x1="209.6" y1="191.4" x2="209.6" y2="64.5" stroke="#888" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="20" y="130" text-anchor="middle" font-size="12" transform="rotate(-90 20 130)">Velocity (m/s)</text>
+<path d="M76 129L101.4 102L130.1 79.1L158.7 85.3L184.1 105.1L209.6 122.8L235 99.9L270 88.4L308.1 110.3L343.1 121.7L365.4 137.3L394 129" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="136.2" y="71.1" text-anchor="middle" font-size="12" font-weight="bold">A</text>
+<path d="M76 129L101.4 156L130.1 178.9L158.7 175.8L184.1 151.9L209.6 132.1L235 102L270 84.3L308.1 106.1L343.1 120.7L365.4 136.3L394 129" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="155.3" y="170.9" text-anchor="middle" font-size="12" font-weight="bold">B</text>
+<text x="139.6" y="212" text-anchor="middle" font-size="11">Ventricular systole</text>
+<text x="301.8" y="212" text-anchor="middle" font-size="11">Ventricular diastole</text>
+</svg>

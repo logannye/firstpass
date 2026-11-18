@@ -9112,6 +9112,194 @@ function regression2520() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 300" width="404" height="300"><rect width="404" height="300" fill="white"/><g font-family="Arial,sans-serif" fill="#29414a" font-size="13"><text x="17" y="22">Follow-up measurement (units)</text>' + a + '<path d="M55 40 V222 H367" fill="none" stroke="#4e626b"/><text x="209" y="260" text-anchor="middle">Baseline score</text><path d="M56 279 h24" stroke="#326681" stroke-width="2"/><text x="86" y="284">Inner limits</text><path d="M213 279 h24" stroke="#8d5238" stroke-width="2" stroke-dasharray="6 3"/><text x="243" y="284">Outer limits</text></g></svg>';
 }
 
+function wristFrequency2564() {
+  const b = [],
+    x = i => 110 + 105 * i,
+    y = v => 188 - v * 20;
+  b.push(text(237, 20, 'Dominant frequency of right-wrist motion', {
+    size: 15,
+    bold: true
+  }));
+  for (const v of [0, 1, 2, 3, 4, 5, 6, 7]) b.push(line(74, y(v), 384, y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(62, y(v) + 4, v, {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(line(74, y(0), 74, y(7)), line(74, y(0), 384, y(0)), text(20, 121, 'Peak frequency (Hz)', {
+    size: 12,
+    rotate: -90
+  }));
+  for (const [i, v] of [6, 3, 5].entries()) b.push(rect(x(i) - 20, y(v), 40, y(0) - y(v), {
+    fill: '#bbb',
+    stroke: '#333'
+  }), text(x(i), y(v) - 6, v, {
+    size: 12
+  }), text(x(i), 208, ['At rest', '3-Hz tapping', '5-Hz tapping'][i], {
+    size: 11
+  }));
+  b.push(text(222, 230, 'Left-hand condition', {
+    size: 12
+  }));
+  return doc(447, 245, b);
+}
+function staticTilt2564() {
+  const b = [],
+    x = t => 75 + t * 25,
+    y = v => 175 - v * 4.5;
+  b.push(text(232, 20, 'Head and eye orientation during sustained tilt', {
+    size: 14,
+    bold: true
+  }));
+  for (const v of [-5, 0, 5, 10, 15, 20, 25, 30]) b.push(line(x(0), y(v), x(12), y(v), {
+    stroke: v === 0 ? '#888' : '#ddd',
+    w: 1
+  }), text(64, y(v) + 4, v, {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(line(x(0), y(-5), x(0), y(30)), line(x(0), y(-5), x(12), y(-5)), text(19, 124, 'Angle (degrees)', {
+    size: 12,
+    rotate: -90
+  }));
+  for (const [val, d, l] of [[25, '', 'Head'], [-4, '6 4', 'Eye']]) {
+    b.push(path([[x(0), y(0)], [x(.5), y(0)], [x(2), y(val)], [x(12), y(val)]], {
+      w: 2.2,
+      dash: d || undefined
+    }), text(x(12) + 8, y(val) + 4, l, {
+      size: 11,
+      anchor: 'start'
+    }));
+  }
+  for (const t of [0, 2, 4, 6, 8, 10, 12]) b.push(text(x(t), 218, t, {
+    size: 11
+  }));
+  b.push(text(227, 239, 'Time (s)', {
+    size: 12
+  }));
+  return doc(444, 254, b);
+}
+
+function carpalIntervals2564() {
+  const b = [],
+    x = i => 129 + i * 62,
+    y = v => 187 - v * 21.5;
+  b.push(text(243, 20, 'Intercarpal distances on paired wrist views', {
+    bold: true,
+    size: 15
+  }));
+  for (const v of [0, 1, 2, 3, 4, 5, 6]) b.push(line(76, y(v), 363, y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(64, y(v) + 4, v, {
+    anchor: 'end',
+    size: 11
+  }));
+  b.push(line(76, y(0), 76, y(6)), line(76, y(0), 363, y(0)), text(22, 117, 'Distance (mm)', {
+    rotate: -90,
+    size: 12
+  }));
+  const a = [2.2, 2.1, 2.0, 2.1],
+    g = [5.1, 2.3, 2.1, 2.0];
+  for (let i = 0; i < 4; i++) {
+    b.push(rect(x(i) - 19, y(a[i]), 16, y(0) - y(a[i]), {
+      fill: '#444'
+    }), rect(x(i) + 2, y(g[i]), 16, y(0) - y(g[i]), {
+      fill: '#ddd',
+      stroke: '#333'
+    }), text(x(i), 205, i % 2 ? 'Left' : 'Right', {
+      size: 11
+    }));
+  }
+  b.push(text(160, 224, 'Scaphoid–lunate', {
+    size: 11
+  }), text(283, 224, 'Lunate–triquetrum', {
+    size: 11
+  }), rect(102, 239, 12, 9, {
+    fill: '#444'
+  }), text(122, 248, 'Neutral', {
+    anchor: 'start',
+    size: 11
+  }), rect(235, 239, 12, 9, {
+    fill: '#ddd',
+    stroke: '#333'
+  }), text(255, 248, 'Grip', {
+    anchor: 'start',
+    size: 11
+  }));
+  return doc(447, 261, b);
+}
+function pulmonaryVeins2564() {
+  const b = [],
+    x = t => 76 + 318 * t,
+    y = v => 129 - 104 * v;
+  b.push(text(238, 20, 'Pulmonary venous flow over one cardiac cycle', {
+    size: 14,
+    bold: true
+  }));
+  for (const v of [-.6, -.4, -.2, 0, .2, .4, .6]) b.push(line(x(0), y(v), x(1), y(v), {
+    stroke: v === 0 ? '#777' : '#ddd',
+    w: 1
+  }), text(66, y(v) + 4, v.toFixed(1), {
+    anchor: 'end',
+    size: 10
+  }));
+  b.push(line(x(0), y(-.6), x(0), y(.6)), line(x(0), y(-.6), x(1), y(-.6)), line(x(.42), y(-.6), x(.42), y(.62), {
+    stroke: '#888',
+    w: 1,
+    dash: '2 4'
+  }), text(20, 130, 'Velocity (m/s)', {
+    rotate: -90,
+    size: 12
+  }));
+  const ts = [0, .08, .17, .26, .34, .42, .50, .61, .73, .84, .91, 1];
+  for (const [a, d, l] of [[[0, .26, .48, .42, .23, .06, .28, .39, .18, .07, -.08, 0], '', 'A'], [[0, -.26, -.48, -.45, -.22, -.03, .26, .43, .22, .08, -.07, 0], '6 4', 'B']]) {
+    const ps = a.map((v, i) => [x(ts[i]), y(v)]);
+    b.push(path(ps, {
+      w: 2.2,
+      dash: d || undefined
+    }), text(x(d ? .24 : .18) + 3, y(a[2]) - 8, l, {
+      size: 12,
+      bold: true
+    }));
+  }
+  b.push(text(x(.2), 212, 'Ventricular systole', {
+    size: 11
+  }), text(x(.71), 212, 'Ventricular diastole', {
+    size: 11
+  }));
+  return doc(447, 231, b);
+}
+
+function uptakeTable2564() {
+  const rows = [['Before resection', '24', '6.0'], ['At follow-up', '18', '4.0']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="378" height="123" viewBox="0 0 378 123"><rect width="378" height="123" fill="white"/><g font-family="Arial,sans-serif" fill="#243942" font-size="12"><text x="10" y="18" font-size="14" font-weight="bold">Single-breath gas transfer</text><rect x="8" y="30" width="362" height="27" fill="#e5edf2"/><text x="14" y="47">Examination</text><text x="192" y="47" text-anchor="middle">DLCO (mL/min/mm Hg)</text><text x="320" y="47" text-anchor="middle">Volume (L)</text>' + rows.map((r, i) => '<path d="M8 ' + (59 + 29 * i) + ' H370" stroke="#c3d5df"/><text x="14" y="' + (78 + 29 * i) + '">' + r[0] + '</text><text x="192" y="' + (78 + 29 * i) + '" text-anchor="middle">' + r[1] + '</text><text x="320" y="' + (78 + 29 * i) + '" text-anchor="middle">' + r[2] + '</text>').join('') + '</g></svg>';
+}
+function cellCurrent2564() {
+  const vals = [['Control fluid', '4', '4'], ['Nephrotic urine', '16', '5'], ['Urine after protease depletion', '5', '4']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="389" height="150" viewBox="0 0 389 150"><rect width="389" height="150" fill="white"/><g font-family="Arial,sans-serif" fill="#243942" font-size="12"><text x="10" y="18" font-size="14" font-weight="bold">Inward sodium current (arbitrary units)</text><rect x="8" y="30" width="373" height="27" fill="#e3eef2"/><text x="15" y="47">Apical fluid</text><text x="214" y="47" text-anchor="middle">Before drug</text><text x="326" y="47" text-anchor="middle">With amiloride</text>' + vals.map((r, i) => '<path d="M8 ' + (59 + 29 * i) + ' H381" stroke="#c6d5df"/><text x="15" y="' + (78 + 29 * i) + '">' + r[0] + '</text><text x="214" y="' + (78 + 29 * i) + '" text-anchor="middle">' + r[1] + '</text><text x="326" y="' + (78 + 29 * i) + '" text-anchor="middle">' + r[2] + '</text>').join('') + '</g></svg>';
+}
+
+function leverage2560() {
+  const xs = [1, 2, 3, 4],
+    ys = [6, 7.3, 7.8, 9];
+  let a = '';
+  for (let g = 0; g < 2; g++) {
+    let left = 45 + 207 * g,
+      x = v => left + v * 16,
+      y = v => 185 - (v - 5) * 12;
+    a += '<text x="' + (left + 78) + '" y="26" text-anchor="middle" font-weight="bold">Study ' + (g ? 'B' : 'A') + '</text>';
+    for (const n of [5, 8, 11, 14]) a += '<path d="M' + left + ' ' + y(n) + ' h154" stroke="#dce3e5"/><text x="' + (left - 6) + '" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>';
+    for (const n of [1, 3, 5, 7, 9]) a += '<text x="' + x(n) + '" y="206" text-anchor="middle">' + n + '</text>';
+    for (let i = 0; i < xs.length; i++) a += '<circle cx="' + x(xs[i]) + '" cy="' + y(ys[i]) + '" r="4" fill="#48687a"/>';
+    let py = y(g ? 7 : 14);
+    a += '<path d="M' + x(9) + ' ' + (py - 5) + ' l5 5 -5 5 -5 -5 z" fill="#a45333"/><text x="' + (x(9) - 6) + '" y="' + (py - 9) + '" text-anchor="end">Added</text>';
+    a += '<path d="M' + left + ' 47 V185 h154" stroke="#475963" fill="none"/>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 428 245" width="428" height="245"><rect width="428" height="245" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#293e47"><text x="7" y="50">Y</text>' + a + '<text x="213" y="232" text-anchor="middle">Baseline measurement X</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -9481,6 +9669,13 @@ export const FIGURES = {
   'q2511-ligand.svg': receptor2511,
   'q2517-recovery.svg': gut2517,
   'q2520-ranges.svg': regression2520,
+  'q2532-wrist-frequencies.svg': wristFrequency2564,
+  'q2534-static-tilt.svg': staticTilt2564,
+  'q2538-carpal-intervals.svg': carpalIntervals2564,
+  'q2540-venous-waveforms.svg': pulmonaryVeins2564,
+  'q2545-uptake.svg': uptakeTable2564,
+  'q2546-channel-current.svg': cellCurrent2564,
+  'q2560-observations.svg': leverage2560,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
