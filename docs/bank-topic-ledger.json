@@ -14110,5 +14110,325 @@
   "diagnosis": "Responding to an intercepted medication near miss",
   "concept": "Encourage reporting an intercepted hazard using factual process details so a learning system can examine packaging and storage before a patient is injured",
   "asks": "team communication"
+ },
+ {
+  "id": "q1765",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental timing of dental fluorosis",
+  "concept": "Distinguish excessive systemic fluoride exposure while enamel forms from exposure after completion of enamel development",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1766",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thymic output and T-cell receptor excision circles",
+  "concept": "Infer reduced new thymic export despite peripheral expansion of mature T cells using a nonreplicating rearrangement byproduct",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1767",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Parvovirus B19–associated arthropathy in an adult",
+  "concept": "Diagnose an acute symmetric small-joint arthropathy using its household relationship to a child with a biphasic exanthem",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1768",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary copper and ferroxidase-dependent iron delivery",
+  "concept": "Identify the redox step that makes exported ferrous iron available for transferrin when copper-dependent ferroxidase activity is low",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1769",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Duffy-null associated neutrophil count",
+  "concept": "Recognize a genotype-associated reference variation in circulating neutrophil count rather than inferring severe marrow or immune failure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1770",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Charles Bonnet syndrome",
+  "concept": "Identify formed visual hallucinations associated with severe acquired visual impairment and preserved insight, attention and other sensory modalities",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1771",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Electrical effects of myelin on an internode",
+  "concept": "Infer the membrane resistance and capacitance changes from reduced steady leak and less charge required for an equal voltage step",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1772",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Purkinje shift with dark adaptation",
+  "concept": "Use spectral sensitivity functions to predict the relative brightness change of two surfaces between daylight and dim illumination",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1773",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gamma coactivation and spindle sensitivity during active shortening",
+  "concept": "Identify the efferent drive that prevents spindle unloading during active contraction at the same extrafusal shortening",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1774",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vascular companion of the axillary nerve in the quadrangular space",
+  "concept": "Identify the artery at risk with posterior shoulder compression localized by axillary nerve findings and quadrangular-space anatomy",
+  "asks": "localization"
+ },
+ {
+  "id": "q1775",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Kingella kingae septic arthritis in a young child",
+  "concept": "Recognize a culture-negative osteoarticular infection in a toddler from mild inflammatory features and compatible synovial molecular classification",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1776",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Unstable Lisfranc ligament injury",
+  "concept": "Diagnose a load-dependent midfoot injury from plantar bruising and separation at the medial cuneiform–second metatarsal interval",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1777",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Opposing responses to preexercise carbohydrate in muscle glycogen disorders",
+  "concept": "Localize two muscle carbohydrate blocks using opposing exercise responses to supplemental carbohydrate and loss of circulating fatty acids",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1778",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postural intracardiac shunt through a patent foramen ovale",
+  "concept": "Distinguish direct posture-dependent atrial contrast crossing from intrapulmonary shunting in a patient with orthodeoxia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1779",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Endothelial versus smooth-muscle vasodilator function",
+  "concept": "Localize impaired flow-mediated dilation using a preserved response to an exogenous nitric oxide donor",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1780",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Respiratory variation in cardiac vagal outflow",
+  "concept": "Explain respiration-linked changes in sinus intervals abolished by muscarinic blockade despite continued ventilation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1781",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventricular capture during an independent wide-complex tachycardia",
+  "concept": "Distinguish an occasional fully conducted sinus beat from a fusion beat during atrioventricular dissociation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1782",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transdiaphragmatic pressure during a sniff",
+  "concept": "Calculate the inspiratory pressure gradient across the diaphragm from paired gastric and esophageal pressures",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1783",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Feed-forward kaliuresis after an oral potassium load",
+  "concept": "Infer an additional gut-associated signal from an early renal response to dietary potassium despite matched measured systemic potassium and aldosterone",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1784",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fowler equal-area estimate of conducting airway dead space",
+  "concept": "Read an equal-area boundary on a single-breath nitrogen washout to identify anatomic dead space and distinguish the transitional phase from alveolar gas",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1785",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary Langerhans cell histiocytosis",
+  "concept": "Identify an evolving smoking-associated nodular and irregular cystic lung disorder by its bronchiolocentric distribution and relative costophrenic sparing",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1786",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glomerular ultrafiltration coefficient after capillary loss",
+  "concept": "Infer a change in effective filtering surface area from the slope of glomerular filtration versus net filtration pressure when wall conductivity per unit area is unchanged",
+  "asks": "filtration curve interpretation"
+ },
+ {
+  "id": "q1787",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cameron lesions in a large hiatal hernia",
+  "concept": "Localize the bleeding lesion to longitudinal erosions of the stomach where a large hernia crosses the diaphragm",
+  "asks": "most likely lesion"
+ },
+ {
+  "id": "q1788",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "GLP-2-mediated intestinal adaptation after resection",
+  "concept": "Identify the gut hormone analogue that promotes remnant villus growth and improves absorption from matched dietary intake in a patient with short bowel",
+  "asks": "nutrient absorption mechanism"
+ },
+ {
+  "id": "q1789",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hepatitis D superinfection in chronic hepatitis B",
+  "concept": "Classify new active hepatitis D by integrating current viral detection and the documented duration of the underlying hepatitis B infection",
+  "asks": "serologic inference"
+ },
+ {
+  "id": "q1790",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal cerebral arterial velocity in anemia",
+  "concept": "Infer how viscosity and cardiac output change to explain increased fetal middle cerebral artery peak systolic velocity in alloimmune anemia",
+  "asks": "hemodynamic mechanism"
+ },
+ {
+  "id": "q1791",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Autoimmune type B insulin resistance",
+  "concept": "Localize severe acquired insulin resistance to a circulating antagonist at the receptor using intact insulin production and reversible inhibition in a cell assay",
+  "asks": "mechanism of disease"
+ },
+ {
+  "id": "q1792",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Assessing population iodine nutrition in pregnancy",
+  "concept": "Interpret a representative distribution of spot urinary iodine to assess population intake while accounting for large short-term within-person variation",
+  "asks": "nutritional assessment"
+ },
+ {
+  "id": "q1793",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Milk lipid versus soluble protein secretion",
+  "concept": "Identify which apical cellular process encloses a milk fat droplet in epithelial plasma membrane and which releases soluble milk proteins",
+  "asks": "secretion morphology"
+ },
+ {
+  "id": "q1794",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental inactivation of prednisolone",
+  "concept": "Use unequal placental conversion of two maternal corticosteroids to explain differential delivery of active steroid to the fetus",
+  "asks": "placental drug metabolism"
+ },
+ {
+  "id": "q1795",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Testicular countercurrent heat exchange",
+  "concept": "Predict the temperature of arterial inflow and seminiferous function after impaired heat exchange in the spermatic cord",
+  "asks": "anatomic physiology"
+ },
+ {
+  "id": "q1796",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mobile fraction of a plasma membrane protein",
+  "concept": "Quantify lateral membrane mobility from a partial bleach and a sub-baseline recovery plateau after correction for background and whole-cell signal loss",
+  "asks": "cell physiology calculation"
+ },
+ {
+  "id": "q1797",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary selenium incorporation into a protein at an internal UGA",
+  "concept": "Infer selenocysteine incorporation at an internal UGA from selenium labeling and dependence on a three-prime untranslated RNA element",
+  "asks": "nutrient-dependent translation"
+ },
+ {
+  "id": "q1798",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hantavirus pulmonary syndrome",
+  "concept": "Diagnose an acute cardiopulmonary capillary leak syndrome after a febrile prodrome by matching exposure history, thrombocytopenia, hemoconcentration and lack of primary cardiac dysfunction",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q1799",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "DNA ligase in discontinuous strand replication",
+  "concept": "Identify a strand-joining defect when adjacent DNA fragments with correct mature ends persist during a pulse chase despite normal fork synthesis and primer removal",
+  "asks": "replication mechanism"
+ },
+ {
+  "id": "q1800",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interaction on an additive risk scale",
+  "concept": "Determine the additional joint risk beyond the sum of two separately observed absolute risk increases using four incidence measurements",
+  "asks": "risk interaction calculation"
+ },
+ {
+  "id": "q1801",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Wilcoxon signed-rank test for paired continuous changes",
+  "concept": "Select an analysis preserving within-patient pairing and using ranks of absolute changes when a small sample has a symmetric heavy-tailed difference distribution",
+  "asks": "statistical test selection"
+ },
+ {
+  "id": "q1802",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to concern about diagnostic overshadowing",
+  "concept": "Acknowledge a patient’s prior experience and assess a new physical symptom on its own merits without attributing it to a psychiatric condition in advance",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1803",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing deprescribing in advanced illness",
+  "concept": "Explain how time to preventive benefit and pill burden relate to an individual patient’s goals without treating deprescribing as a withdrawal of symptom care",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1804",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Offering supported family presence during resuscitation",
+  "concept": "Respond to a willing relative’s request to be present during resuscitation by offering supported presence within the team’s safety constraints",
+  "asks": "physician response"
  }
 ]

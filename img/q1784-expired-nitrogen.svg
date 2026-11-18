@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="221" viewBox="0 0 432 221" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="432" height="221" fill="#fff"/>
+<text x="244" y="20" text-anchor="middle" font-size="15" font-weight="bold">Single-breath nitrogen washout</text>
+<path d="M151.7 166L207.5 166L207.5 117.7L151.7 166" fill="#bbb" stroke="#bbb" stroke-width="1" stroke-linejoin="round"/>
+<path d="M207.5 117.7L207.5 69.4L263.3 69.4L207.5 117.7" fill="#bbb" stroke="#bbb" stroke-width="1" stroke-linejoin="round"/>
+<line x1="151.7" y1="69.4" x2="398.2" y2="69.4" stroke="#999" stroke-width="1" stroke-dasharray="3 3"/>
+<line x1="207.5" y1="166" x2="207.5" y2="69.4" stroke="#000" stroke-width="1.4"/>
+<line x1="68" y1="166" x2="68" y2="55.6" stroke="#000" stroke-width="1.5"/>
+<line x1="68" y1="166" x2="402.8" y2="166" stroke="#000" stroke-width="1.5"/>
+<text x="6" y="43" text-anchor="start" font-size="10">Nitrogen (%)</text>
+<line x1="64" y1="166" x2="68" y2="166" stroke="#000" stroke-width="1.5"/>
+<text x="61" y="169" text-anchor="end" font-size="10">0</text>
+<line x1="64" y1="143" x2="68" y2="143" stroke="#000" stroke-width="1.5"/>
+<text x="61" y="146" text-anchor="end" font-size="10">10</text>
+<line x1="64" y1="120" x2="68" y2="120" stroke="#000" stroke-width="1.5"/>
+<text x="61" y="123" text-anchor="end" font-size="10">20</text>
+<line x1="64" y1="97" x2="68" y2="97" stroke="#000" stroke-width="1.5"/>
+<text x="61" y="100" text-anchor="end" font-size="10">30</text>
+<line x1="64" y1="74" x2="68" y2="74" stroke="#000" stroke-width="1.5"/>
+<text x="61" y="77" text-anchor="end" font-size="10">40</text>
+<line x1="68" y1="166" x2="68" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="68" y="183" text-anchor="middle" font-size="10">0</text>
+<line x1="114.5" y1="166" x2="114.5" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="114.5" y="183" text-anchor="middle" font-size="10">50</text>
+<line x1="161" y1="166" x2="161" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="161" y="183" text-anchor="middle" font-size="10">100</text>
+<line x1="207.5" y1="166" x2="207.5" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="207.5" y="183" text-anchor="middle" font-size="10">150</text>
+<line x1="254" y1="166" x2="254" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="254" y="183" text-anchor="middle" font-size="10">200</text>
+<line x1="300.5" y1="166" x2="300.5" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="300.5" y="183" text-anchor="middle" font-size="10">250</text>
+<line x1="347" y1="166" x2="347" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="347" y="183" text-anchor="middle" font-size="10">300</text>
+<line x1="393.5" y1="166" x2="393.5" y2="170" stroke="#000" stroke-width="1.5"/>
+<text x="393.5" y="183" text-anchor="middle" font-size="10">350</text>
+<path d="M68 166L151.7 166L263.3 69.4L402.8 69.4" fill="none" stroke="#000" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="235" y="204" text-anchor="middle" font-size="12">Cumulative expired volume (mL)</text>
+</svg>
