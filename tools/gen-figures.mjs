@@ -5768,6 +5768,160 @@ function responsePattern1644() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="348" height="249" viewBox="0 0 348 249" role="img" aria-label="Three response measurements are plotted at each concentration. Group means from low to high concentration are 8, 5, 3, 2, 3, 5, and 8."><rect width="348" height="249" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#243744"><text x="14" y="23" font-size="15">Physiologic response (units)</text>' + grid + dots + '<text x="181" y="240" text-anchor="middle">Concentration (micromoles/L)</text></g></svg>';
 }
 
+function immaturePlatelets1684() {
+  const b = [text(221, 21, 'Platelets in the RNA-rich gate', {
+      size: 14,
+      bold: true
+    })],
+    y = v => 168 - 6 * v,
+    xx = [131, 271];
+  b.push(rect(80, y(7), 285, y(1) - y(7), {
+    fill: '#eee',
+    stroke: '#ddd',
+    w: .5
+  }), text(365, y(7) - 5, 'Reference interval', {
+    size: 10,
+    anchor: 'end'
+  }));
+  b.push(line(80, y(0), 80, y(21)), line(80, y(0), 364, y(0)), text(66, 42, '%', {
+    size: 12
+  }));
+  for (const v of [0, 5, 10, 15, 20]) b.push(line(76, y(v), 80, y(v)), text(68, y(v) + 4, String(v), {
+    size: 11,
+    anchor: 'end'
+  }));
+  for (const [i, v] of [18, 1].entries()) {
+    b.push(rect(xx[i], y(v), 44, 6 * v, {
+      fill: '#777'
+    }), text(xx[i] + 22, 188, 'Patient ' + (i === 0 ? 'A' : 'B'), {
+      size: 12
+    }));
+  }
+  return doc(405, 207, b);
+}
+function fields1684() {
+  const b = [text(229, 22, 'Monocular fields', {
+    size: 15,
+    bold: true
+  })];
+  for (const [x, label] of [[125, 'Left eye'], [335, 'Right eye']]) {
+    const y = 111,
+      r = 67;
+    b.push('<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="#fff" stroke="#111" stroke-width="1.5"/>', '<path d="M' + x + ' ' + y + ' L' + (x + r) + ' ' + y + ' A' + r + ' ' + r + ' 0 0 1 ' + x + ' ' + (y + r) + ' Z" fill="#999"/>', line(x - r, y, x + r, y, {
+      w: 1
+    }), line(x, y - r, x, y + r, {
+      w: 1
+    }), text(x, 201, label, {
+      size: 14
+    }));
+  }
+  return doc(460, 215, b);
+}
+
+function arterialTiming1684() {
+  const b = [text(249, 21, 'Arterial upstroke timing', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 94 + t * 1.59;
+  for (const [y, delay, tag] of [[103, 92, 'A'], [178, 56, 'B']]) {
+    b.push(text(47, y - 12, 'Subject ' + tag, {
+      size: 11
+    }));
+    for (const [shift, dash] of [[30, null], [30 + delay, '5 3']]) {
+      const p = [];
+      for (let t = 0; t <= 212; t++) {
+        const dt = t - shift;
+        const v = dt <= 0 ? 0 : (1 - Math.exp(-dt / 8)) * Math.exp(-dt / 135);
+        p.push([x(t), y - 42 * v]);
+      }
+      b.push(path(p, {
+        w: 1.8,
+        dash
+      }));
+    }
+  }
+  b.push(line(x(0), 194, x(212), 194));
+  for (let t = 0; t <= 200; t += 40) b.push(line(x(t), 194, x(t), 198), text(x(t), 211, String(t), {
+    size: 10
+  }));
+  b.push(text(253, 227, 'Time (ms)', {
+    size: 11
+  }), line(87, 246, 113, 246), text(122, 249, 'Carotid', {
+    anchor: 'start',
+    size: 11
+  }), line(240, 246, 266, 246, {
+    dash: '5 3'
+  }), text(276, 249, 'Femoral', {
+    anchor: 'start',
+    size: 11
+  }));
+  return doc(459, 260, b);
+}
+function regionalEmptying1684() {
+  const b = [text(236, 20, 'Fraction of initial excess volume remaining', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 67 + 76 * t,
+    y = v => 166 - 115 * v;
+  b.push(line(x(0), y(0), x(4.3), y(0)), line(x(0), y(0), x(0), y(1.03)));
+  for (const v of [0, .25, .5, .75, 1]) b.push(line(x(0) - 4, y(v), x(0), y(v)), text(x(0) - 7, y(v) + 4, String(v), {
+    anchor: 'end',
+    size: 10
+  }));
+  for (let i = 0; i <= 4; i++) b.push(line(x(i), y(0), x(i), y(0) + 4), text(x(i), y(0) + 17, String(i), {
+    size: 11
+  }));
+  for (const [name, tau, pos] of [['A', .55, 1], ['B', 1.7, 2.1]]) {
+    let pts = [];
+    for (let j = 0; j <= 210; j++) {
+      let t = j / 50;
+      pts.push([x(t), y(Math.exp(-t / tau))]);
+    }
+    b.push(path(pts, {
+      w: 1.9
+    }), text(x(pos), y(Math.exp(-pos / tau)) - 7, name, {
+      size: 13,
+      bold: true
+    }));
+  }
+  b.push(text(228, 205, 'Time after release (s)', {
+    size: 12
+  }));
+  return doc(424, 221, b);
+}
+
+function pressurePhases1684() {
+  const x = v => 51 + 52 * v,
+    cols = [73, 177];
+  const label = (x, y, t) => '<text x="' + x + '" y="' + y + '">' + t + '</text>';
+  const panel = (z, i, vals) => {
+    const y = v => z - 4.2 * v;
+    return '<rect x="' + x(1) + '" y="' + (z - 30) + '" width="104" height="69" fill="#edf1f3"/><path d="M51 ' + y(0) + 'H312" stroke="#8597a0" stroke-dasharray="4 3"/>' + [-5, 0, 5].map(v => label(24, y(v) + 4, v)).join('') + '<polyline fill="none" stroke="' + (i ? '#9c5738' : '#32668a') + '" stroke-width="3" points="' + vals.map((v, j) => x(j) + ',' + y(v)).join(' ') + '"/>' + label(320, z - 10, i ? 'B' : 'A');
+  };
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="365" height="244" viewBox="0 0 365 244" role="img" aria-label="Shaded inspiration from second 1 to second 3. Trace A starts at minus 3 and descends to minus 8. B starts at zero and rises to plus 5."><rect width="365" height="244" fill="white"/><g fill="#293e4a" font-family="Arial,sans-serif" font-size="12">' + label(14, 21, 'Pleural pressure (cm H₂O)') + panel(cols[0], 0, [-3, -3, -8, -3, -3, -3]) + panel(cols[1], 1, [0, 0, 5, 0, 0, 0]) + label(112, 131, 'Shaded = inspiration') + label(122, 237, 'Time advances to the right') + '</g></svg>';
+}
+function outletPressure1684() {
+  const x = v => 62 + 50 * v,
+    y = v => 201 - 1.47 * v;
+  const grid = [0, 25, 50, 75, 100].map(v => '<path d="M62 ' + y(v) + 'H314" stroke="#dce3e7"/><text x="50" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const line = (vals, c, op) => '<polyline points="' + vals.map((v, j) => x(j) + ',' + y(v)).join(' ') + '" fill="none" ' + op + ' stroke="' + c + '" stroke-width="3"/>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="408" height="250" viewBox="0 0 408 250" role="img" aria-label="Rectal and anal pressure increase together during a defecation attempt. Rectal pressure goes 10 to 75 and anal pressure 55 to 95 mm Hg."><rect width="408" height="250" fill="white"/><g fill="#263e49" font-family="Arial,sans-serif" font-size="12"><text x="15" y="22" font-size="14">Manometric pressure (mm Hg)</text><rect x="112" y="45" width="150" height="158" fill="#edf2f4"/>' + grid + line([10, 10, 75, 75, 10, 10], '#32698b', '') + line([55, 55, 95, 95, 55, 55], '#965a36', 'stroke-dasharray="6 3"') + '<text x="323" y="125">Anal</text><text x="323" y="190">Rectal</text><text x="186" y="226" text-anchor="middle">Shaded = attempted evacuation</text></g></svg>';
+}
+
+function transcript1684() {
+  const rect = (x, y, w, t, c) => '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="25" fill="' + c + '" stroke="#657781"/><text x="' + (x + w / 2) + '" y="' + (y + 17) + '" text-anchor="middle">' + t + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="460" height="230" viewBox="0 0 460 230" role="img" aria-label="Reference RNA has three adjacent exons. In patient RNA an eighty-base intronic interval is retained between E1 and E2. The first base of the interval is changed."><rect width="460" height="230" fill="white"/><g font-family="Arial,sans-serif" fill="#253e4a" font-size="12"><text x="12" y="23" font-size="15">RNA sequence blocks (5′ to 3′)</text><text x="11" y="70">Reference</text>' + rect(92, 52, 61, 'E1', '#ccdcea') + rect(153, 52, 61, 'E2', '#ccdcea') + rect(214, 52, 61, 'E3', '#ccdcea') + '<text x="11" y="130">Patient</text>' + rect(92, 112, 61, 'E1', '#ccdcea') + rect(153, 112, 118, '80 intervening bases', '#f3e4c9') + rect(271, 112, 61, 'E2', '#ccdcea') + rect(332, 112, 61, 'E3', '#ccdcea') + '<path d="M155 171V142m-5 7 5-7 5 7" fill="none" stroke="#654739" stroke-width="1.8"/><text x="155" y="192" text-anchor="middle">Altered first base</text></g></svg>';
+}
+function visitScores1684() {
+  const y = v => 198 - v * 8.7,
+    items = [['A', 3, 5], ['B', 5, 7], ['C', 15, null], ['D', 17, null]];
+  const vals = [0, 5, 10, 15, 20].map(v => '<path d="M56 ' + y(v) + 'H258" stroke="#dce6e9"/><text x="47" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const dots = items.map(([n, a, b]) => '<circle cx="91" cy="' + y(a) + '" r="3.7" fill="#366883"/><text x="79" y="' + (y(a) + 4) + '" text-anchor="end">' + n + '</text>' + (b !== null ? '<path d="M91 ' + y(a) + 'L231 ' + y(b) + '" stroke="#366883"/><circle cx="231" cy="' + y(b) + '" r="3.7" fill="#366883"/><text x="242" y="' + (y(b) + 4) + '">' + n + '</text>' : '')).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="355" height="265" viewBox="0 0 355 265" role="img" aria-label="Patient A goes from 3 to 5, B from 5 to 7. C and D have initial scores 15 and 17 and no later score."><rect width="355" height="265" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#223c48"><text x="9" y="16" font-size="13">Symptom score</text>' + vals + dots + '<text x="91" y="220" text-anchor="middle">First visit</text><text x="231" y="220" text-anchor="middle">Second visit</text><text x="21" y="246">A–D identify individual patients.</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -5993,6 +6147,14 @@ export const FIGURES = {
   'q1617-lead-strip.svg': atrialStrip1644,
   'q1620-central-pressures.svg': pressurePair1644,
   'q1641-response-pattern.svg': responsePattern1644,
+  'q1650-platelet-measurements.svg': immaturePlatelets1684,
+  'q1654-target-detection.svg': fields1684,
+  'q1660-arterial-timing.svg': arterialTiming1684,
+  'q1664-regional-emptying.svg': regionalEmptying1684,
+  'q1666-pressure-phases.svg': pressurePhases1684,
+  'q1670-evacuation-pressures.svg': outletPressure1684,
+  'q1678-paired-transcripts.svg': transcript1684,
+  'q1681-visit-scores.svg': visitScores1684,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
