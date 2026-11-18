@@ -1,0 +1,259 @@
+{
+  "range": [
+    2085,
+    2124
+  ],
+  "reviewedRevision": "e865f173feb7ab374570a94e402090c980428bbe",
+  "reviewedAt": "2026-11-18T17:36:29Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "88a31062f65260f8e9444dedb38d85ac5a6fb6d5fecfdbf95772137486758501",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 181,
+    "caseOrSupplementalSource": 58
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 62,
+    "quartiles": [
+      72,
+      90,
+      126
+    ],
+    "maximum": 150,
+    "optionMedian": 6,
+    "choices": {
+      "5": 31,
+      "6": 4,
+      "4": 5
+    },
+    "figures": 5,
+    "tables": 3,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 4,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 3
+  },
+  "blindReview": [
+    {
+      "id": "q2085",
+      "selected": "A",
+      "reason": "Improving edema without any interval change in arm circumference accounts for the measured loss of extracellular fluid weight during feeding."
+    },
+    {
+      "id": "q2086",
+      "selected": "D",
+      "reason": "Older deficient erythrocytes were preferentially destroyed, leaving young cells with higher residual G6PD activity and an initially misleading normal population average. Repeat testing after the reticulocytosis subsided supports deficiency."
+    },
+    {
+      "id": "q2087",
+      "selected": "A",
+      "reason": "Mucocutaneous candidiasis beginning early, persistent in the absence of immunosuppression, plus both hypoparathyroidism and primary adrenal insufficiency indicate APECED."
+    },
+    {
+      "id": "q2088",
+      "selected": "E",
+      "reason": "Severe ADAMTS13 deficiency plus inhibition on mixing distinguishes acquired immune TTP from hereditary deficiency among the microangiopathic disorders."
+    },
+    {
+      "id": "q2089",
+      "selected": "C",
+      "reason": "Cells enter nodes alive but are retained and fewer reach downstream thoracic lymph. Functional antagonism of the sphingosine-1-phosphate receptor impairs nodal egress."
+    },
+    {
+      "id": "q2090",
+      "selected": "B",
+      "reason": "More of a weak base is protonated at lower extracellular pH. At fixed total concentration the smaller uncharged fraction slows passive entry across axonal membrane."
+    },
+    {
+      "id": "q2091",
+      "selected": "C",
+      "reason": "The successive crescents move from just right of fixation to the far right, with either eye. Central vision maps posteriorly and right visual field maps to left occipital cortex, so the signal moves posterior to anterior on the left."
+    },
+    {
+      "id": "q2092",
+      "selected": "B",
+      "reason": "Restriction after a frightening choking event causes nutritional and social impairment without body-image concerns or evidence of swallowing disease. This supports avoidant/restrictive food intake disorder."
+    },
+    {
+      "id": "q2093",
+      "selected": "D",
+      "reason": "The tracer reaches the stroma through fenestrated vessels, making the restrictive interface the epithelial tight junctions between that stroma and CSF."
+    },
+    {
+      "id": "q2094",
+      "selected": "A",
+      "reason": "The predictive tone should still elicit a burst on the surprise trial. Omission creates a negative prediction error at the formerly expected reward time, reducing firing below baseline."
+    },
+    {
+      "id": "q2095",
+      "selected": "A",
+      "reason": "In the biopsy, crowded atypical keratinocytes are concentrated in the lower epidermis and maturation is more orderly toward the surface. With rough sun-exposed skin and no dermal invasion, this favors actinic keratosis over full-thickness squamous carcinoma in situ."
+    },
+    {
+      "id": "q2096",
+      "selected": "A",
+      "reason": "Both flexor insertions work, but their tendons bowstring over the proximal phalanx. The A2 pulley normally pins them to that segment, whereas A4 is on the middle phalanx."
+    },
+    {
+      "id": "q2097",
+      "selected": "B",
+      "reason": "Urine blackening on standing, ochronotic cartilage and large-joint disease identify alkaptonuria from failure of homogentisate dioxygenase to form maleylacetoacetate."
+    },
+    {
+      "id": "q2098",
+      "selected": "C",
+      "reason": "Chronic painless tumefaction, draining sinuses and dark grains containing broad, pigmented septate fungal hyphae are diagnostic of fungal mycetoma."
+    },
+    {
+      "id": "q2099",
+      "selected": "A",
+      "reason": "Neprilysin inhibition can reduce BNP degradation. In contrast NT-proBNP can decline as wall stress improves because it is not a neprilysin substrate."
+    },
+    {
+      "id": "q2100",
+      "selected": "A",
+      "reason": "From expiration at beat 2 to inspiration at beat 5, right ventricular peak pressure rises and left ventricular peak pressure falls. A fixed pericardial volume exaggerates reciprocal ventricular filling and leftward inspiratory septal movement."
+    },
+    {
+      "id": "q2101",
+      "selected": "B",
+      "reason": "New AV block, patchy nonischemic basal septal enhancement, hilar/mediastinal nodes and nonnecrotizing granulomas after exclusion of infection support sarcoid involvement of the heart."
+    },
+    {
+      "id": "q2102",
+      "selected": "E",
+      "reason": "Each completely metabolized glutamine yields two ammonium and two new bicarbonate under the stated conditions. Eight additional mmol therefore produce 16 mmol of each."
+    },
+    {
+      "id": "q2103",
+      "selected": "D",
+      "reason": "Nitrous oxide rapidly diffuses out of blood when the inspired supply stops. Its influx dilutes alveolar oxygen transiently even though the supplied oxygen fraction stays constant."
+    },
+    {
+      "id": "q2104",
+      "selected": "A",
+      "reason": "Excess anticoagulation causes glomerular hemorrhage. Filtered erythrocytes then form distal casts, obstruct the tubules and accompany tubular injury."
+    },
+    {
+      "id": "q2105",
+      "selected": "A",
+      "reason": "A mismatched segmental perfusion scan together with a low wedge pressure and fixed intravascular webs after nine months of anticoagulation identifies chronic organized embolic obstruction."
+    },
+    {
+      "id": "q2106",
+      "selected": "B",
+      "reason": "A positive lumen drives calcium down an electrical gradient from lumen to interstitium, between cells. Restoring voltage can restore some flux while the apical salt carrier remains blocked."
+    },
+    {
+      "id": "q2107",
+      "selected": "D",
+      "reason": "Cervical webs, isolated solid-food dysphagia, koilonychia and depleted iron stores comprise Plummer–Vinson syndrome. A lower esophageal ring does not explain a proximal anterior shelf."
+    },
+    {
+      "id": "q2108",
+      "selected": "B",
+      "reason": "Reduced available complement impairs C3b-mediated opsonization and recognition of microbes by otherwise circulating phagocytes."
+    },
+    {
+      "id": "q2109",
+      "selected": "B",
+      "reason": "Cholestasis can generate lipoprotein X, a particle rich in free cholesterol and phospholipids without apoB. Thus a measured LDL-equivalent cholesterol can rise sharply without matched apoB."
+    },
+    {
+      "id": "q2110",
+      "selected": "D",
+      "reason": "The photograph shows cohesive mucin-rich columnar cells lining folded foveolae, with luminal mucin and nuclei aligned toward their bases. Bile exposure after surgery fits a reactive process. There are no sheets of lymphoma, goblet cells or neutrophil-filled pits in this field."
+    },
+    {
+      "id": "q2111",
+      "selected": "A",
+      "reason": "Normal triggering, granule content and reserve mobilization with selective loss of the initial burst localize the defect to the immediately releasable primed pool."
+    },
+    {
+      "id": "q2112",
+      "selected": "B",
+      "reason": "Fetal renin–angiotensin blockade can reduce renal perfusion and urine production in the second trimester. Intact membranes and lack of bladder filling favor decreased production."
+    },
+    {
+      "id": "q2113",
+      "selected": "A",
+      "reason": "Prompt reversible inhibition without an initial gonadotropin flare is characteristic of direct GnRH receptor antagonism at the pituitary."
+    },
+    {
+      "id": "q2114",
+      "selected": "D",
+      "reason": "Both ovaries release excess testosterone without a focal mass or adrenal DHEAS elevation. Luteinized theca-derived stromal nests identify ovarian hyperthecosis."
+    },
+    {
+      "id": "q2115",
+      "selected": "B",
+      "reason": "Maternal functional cobalamin deficiency should raise maternal methylmalonate in the absence of renal dysfunction, with reduced milk cobalamin as the route to the infant. A normal maternal blood count does not exclude it."
+    },
+    {
+      "id": "q2116",
+      "selected": "B",
+      "reason": "Both precursors use the desaturating machinery. Less linoleic acid can allow more labeled alpha-linolenic acid to enter the long-chain omega-3 pathway at unchanged absorption and clearance."
+    },
+    {
+      "id": "q2117",
+      "selected": "E",
+      "reason": "A cryptogenic pyogenic liver abscess in diabetes with endogenous endophthalmitis is characteristic of invasive K. pneumoniae infection. E. coli can ferment lactose but is much less characteristic of this syndrome."
+    },
+    {
+      "id": "q2118",
+      "selected": "C",
+      "reason": "The membrane-bound organelles still form and the proteins are synthesized, but catalase and other soluble enzymes fail to move from cytosol into their normally peroxisomal compartment."
+    },
+    {
+      "id": "q2119",
+      "selected": "B",
+      "reason": "Surface phosphatidylserine marks apoptotic bodies for recognition and clearance. Intact caspases with loss of this specific signal should reduce uptake by adjacent phagocytes."
+    },
+    {
+      "id": "q2120",
+      "selected": "C",
+      "reason": "The displayed record is negative at 0 and 3 months, missing at 6, and positive at 9 and 12. Thus the onset belongs to (3,9] months."
+    },
+    {
+      "id": "q2121",
+      "selected": "A",
+      "reason": "The upper scale boundary prevents showing increased function in those starting at 20, despite objectively measured improvement and reproducible ratings."
+    },
+    {
+      "id": "q2122",
+      "selected": "C",
+      "reason": "The patient understands and declines treatment. Respect his decision, acknowledge the spouse’s concern and invite future discussion without secretly administering the drug."
+    },
+    {
+      "id": "q2123",
+      "selected": "C",
+      "reason": "Fulfill the legal duty in the specified jurisdiction using relevant information for the licensing authority, which assesses eligibility. Disclosure to the employer and unrelated occupational assurances require separate consideration."
+    },
+    {
+      "id": "q2124",
+      "selected": "D",
+      "reason": "Directly disclose the per-device financial relationship and compare alternatives, including continued conservative care; an independent evaluation may assist her preference-sensitive choice."
+    }
+  ]
+}
