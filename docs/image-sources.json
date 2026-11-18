@@ -6,7 +6,8 @@
     "Allowed: public domain, CC0 and CC BY. Not allowed: any licence with a NonCommercial, NoDerivatives or ShareAlike term.",
     "This file is not served and must not be: it names the subject of each image. The public credits (lib/site/image-credits.json, shown at /credits) are generated from it by tools/image-credits.mjs and carry no file names.",
     "Every file was downloaded from Wikimedia Commons: the first 35 on 2026-11-12, and the three of q657, q661 and q675 on 2026-11-14. The 13 CDC records were read at phil.cdc.gov and the four journal licences at Europe PMC on the same day; Flickr licences rest on the Wikimedia Commons Flickr review; CC0 own-work files rest on the uploader's declaration.",
-    "Additional CC0 photographs were verified against the own-work declaration and licence on the individual Commons file pages recorded below."
+    "Additional CC0 photographs were verified against the own-work declaration and licence on the individual Commons file pages recorded below.",
+    "Additional CDC images were checked on their individual Public Health Image Library records for public-domain terms and contributor attribution, and matched to the individual Commons file records."
   ],
   "images": [
     {
@@ -1096,6 +1097,22 @@
       "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_ruptured_epidermoid_cyst.jpg",
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2227-intestinal-micrograph.jpg",
+      "sha256": "4701d42d79037b1b17f709e14c87fbcd891a3da1f85393fa8b872192ba9ef7fe",
+      "bytes": 202552,
+      "width": 648,
+      "height": 768,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Stan Erlandsen",
+      "commonsTitle": "File:Giardia lamblia in a late stage of cell division.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Giardia_lamblia_in_a_late_stage_of_cell_division.jpg",
+      "origin": "CDC Public Health Image Library, image 11652",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=11652",
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]

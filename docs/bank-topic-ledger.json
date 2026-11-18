@@ -17630,5 +17630,325 @@
   "diagnosis": "Distinguishing a support person from a trained examination chaperone",
   "concept": "Honor requests for both a personal support person and a trained chaperone and clarify their different roles before an intimate examination",
   "asks": "best clinician response"
+ },
+ {
+  "id": "q2205",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Energy deposited in growth during infancy",
+  "concept": "Separate measured energy expenditure from energy accruing in new tissue to compare the intake needed at two growth rates",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2206",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary iron replacement and recovery after blood donation",
+  "concept": "Calculate the residual donation iron deficit despite recovery of circulating hemoglobin mass and identify mobilized stores as its source",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2207",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Potassium redistribution during refrigerated red cell storage",
+  "concept": "Use opposite changes in stored erythrocytes and supernatant with preserved cell integrity to infer reduced active cation transport during cold storage",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2208",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Codominant HLA-A expression by somatic cells",
+  "concept": "Infer single-cell staining for inherited HLA-A allotypes and distinguish codominance from allelic exclusion and cell-level mosaicism",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2209",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bancroftian lymphatic filariasis",
+  "concept": "Distinguish a chronic filarial lymphatic obstruction syndrome with hydrocele using distribution of disease and features of the circulating microfilariae",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2210",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mixed vasovagal response to seeing blood",
+  "concept": "Infer the combination of autonomic changes producing hypotension and sinus slowing during emotionally triggered syncope",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2211",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Receptive affective aprosodia after stroke",
+  "concept": "Identify selective loss of recognition of vocal emotion with intact literal comprehension and production of emotional intonation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2212",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Failure to suppress a stimulus-directed saccade",
+  "concept": "Compare the direction and timing of voluntary and visually triggered eye movements on an antisaccade task",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2213",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental cortical visual deficit in anisometropic amblyopia",
+  "concept": "Explain reduced best-corrected acuity in the more hyperopic eye following years of unequal image clarity during visual development",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2214",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Symptomatic dermographism",
+  "concept": "Use the timing, shape and duration of inducible wheals to distinguish symptomatic dermographism from other inducible or inflammatory eruptions",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2215",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fate of meal-derived skeletal muscle glycogen during local exercise",
+  "concept": "Identify the missing terminal glucose-release reaction in muscle from dietary label entering muscle glycogen and later leaving predominantly as lactate",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2216",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tinea nigra of a palm",
+  "concept": "Distinguish stratum-corneum colonization by a pigmented mold from an acral melanocytic lesion or hemorrhage",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2217",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prepatellar bursitis from repeated kneeling",
+  "concept": "Identify an extra-articular compartment from the relationship of roof and floor of an anterior knee fluid collection and preserved passive motion",
+  "asks": "localization"
+ },
+ {
+  "id": "q2218",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postprandial exchange of neutral lipids between HDL and intestinal particles",
+  "concept": "Identify the process exchanging preformed HDL cholesteryl esters for meal-derived triglyceride against alternatives involving hydrolysis or synthesis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2219",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional timing of left ventricular contraction during resynchronization",
+  "concept": "Read changes in peak shortening times and magnitudes to separate regional coordination from increased local contraction amplitude",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2220",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Central sympathetic rebound after interrupted clonidine therapy",
+  "concept": "Distinguish loss of central sympathetic restraint from direct vascular or renal actions in a hyperadrenergic medication withdrawal syndrome",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2221",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aortic-valve papillary fibroelastoma",
+  "concept": "Identify a fronded avascular valvular tumor as an embolic source despite absent valve destruction and negative infectious evaluation",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2222",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recognition of hemothorax despite peripheral anemia",
+  "concept": "Normalize pleural fluid hematocrit to contemporaneous peripheral hematocrit when evaluating a uniformly bloody postoperative collection",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2223",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Organizing pneumonia",
+  "concept": "Relate migratory airspace opacities to intra-alveolar fibroblastic plugs with preserved background architecture",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2224",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anatomic confinement of a postbiopsy renal hematoma",
+  "concept": "Distinguish a tightly constrained subcapsular bleed from a similarly sized collection in the perinephric fat when explaining differing cortical compression",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2225",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Threshold work of inspiration during dynamic hyperinflation",
+  "concept": "Read the pressure fall between effort onset and inspiratory flow onset in obstructive air trapping, explaining the threshold that consumes effort before air enters",
+  "asks": "respiratory pressure and flow"
+ },
+ {
+  "id": "q2226",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "FGF23 excess in acquired renal phosphate wasting",
+  "concept": "Integrate inappropriate renal phosphate loss and a low calcitriol response in adult-onset hypophosphatemic osteomalacia",
+  "asks": "hormonal mechanism"
+ },
+ {
+  "id": "q2227",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Giardiasis with luminal small intestinal malabsorption",
+  "concept": "Use a flagellated intestinal form in a true scanning micrograph, together with intermittent malabsorptive diarrhea and lack of an inflammatory stool pattern, to diagnose an intestinal protozoal illness",
+  "asks": "clinical microbiologic diagnosis"
+ },
+ {
+  "id": "q2228",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perivenous glutamine synthesis and hepatic ammonia clearance",
+  "concept": "Predict the ammonia that escapes a perfused hepatic lobule when downstream high-affinity glutamine synthesis is impaired but upstream urea production is intact",
+  "asks": "metabolic zonation"
+ },
+ {
+  "id": "q2229",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cephalic phase of gastric secretion after vagal interruption",
+  "concept": "Use discordant responses to modified sham feeding and a direct parietal-cell stimulus to locate loss of neural input while demonstrating intact acid-secretory capacity",
+  "asks": "gastrointestinal physiology"
+ },
+ {
+  "id": "q2230",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pituitary apoplexy in a previously unrecognized adenoma",
+  "concept": "Integrate sudden headache, acute ACTH deficiency and simultaneous optic chiasm and cavernous sinus findings with hemorrhage centered in the sella",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q2231",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gestational transition in progesterone production",
+  "concept": "Infer a change in the dominant source of progesterone from the differing consequences of loss of the ovary bearing the corpus luteum early and later in pregnancy",
+  "asks": "placental endocrine physiology"
+ },
+ {
+  "id": "q2232",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hormone-responsive thoracic endometrial implants",
+  "concept": "Explain recurrent pneumothorax temporally coupled to menstruation using the lineage of glandular and stromal tissue in a diaphragmatic biopsy",
+  "asks": "tissue response mechanism"
+ },
+ {
+  "id": "q2233",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Estradiol-dependent maturation of vaginal squamous epithelium",
+  "concept": "Predict the direction of change in a vaginal maturation smear after loss versus restoration of local estrogenic stimulation",
+  "asks": "cell differentiation"
+ },
+ {
+  "id": "q2234",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Parathyroid response to citrate binding of circulating calcium",
+  "concept": "Predict the rapid parathyroid response when citrate complexes calcium during platelet donation despite a reference-range total calcium and stable pH",
+  "asks": "endocrine feedback"
+ },
+ {
+  "id": "q2235",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hydrophilic orbital matrix in Graves orbitopathy",
+  "concept": "Explain persistent muscle belly enlargement and increased orbital water in an antibody-positive patient whose circulating thyroid hormone has normalized",
+  "asks": "tissue mechanism"
+ },
+ {
+  "id": "q2236",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Niemann-Pick disease type C",
+  "concept": "Identify a disorder linking childhood splenomegaly, old unexplained neonatal cholestasis and selective loss of voluntary vertical saccades with preserved vestibular eye movements",
+  "asks": "clinical diagnosis"
+ },
+ {
+  "id": "q2237",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Leucine degradation in HMG-CoA lyase deficiency",
+  "concept": "Distinguish leucine from other essential amino acids by identifying an obligatory HMG-CoA intermediate in its own degradation pathway, explaining a characteristic aciduria after feeding",
+  "asks": "amino acid catabolism"
+ },
+ {
+  "id": "q2238",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Partition of lipophilic nutrients into a nonabsorbed fat substitute",
+  "concept": "Predict selectively reduced delivery of a lipophilic micronutrient during co-ingestion with an unabsorbed lipid phase despite matched nutrient intake, normal bile salts and normal pancreatic activity",
+  "asks": "nutrient absorption"
+ },
+ {
+  "id": "q2239",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glycine substitution in a type I procollagen helix",
+  "concept": "Explain delayed folding and local thermal instability when a side chain is introduced at an inward-facing position in the repeating collagen triplet",
+  "asks": "protein structure"
+ },
+ {
+  "id": "q2240",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Residual age confounding within a broad adjustment category",
+  "concept": "Read within-category age composition to determine how a remaining age imbalance can bias the exposure association when risk rises with exact age",
+  "asks": "interpret a confounder distribution"
+ },
+ {
+  "id": "q2241",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Survival-dependent selection of prevalent cases",
+  "concept": "Predict the direction of exposure underrepresentation when an exposure affects survival after disease onset and only cases alive at a census date are enrolled",
+  "asks": "selection bias"
+ },
+ {
+  "id": "q2242",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Personal payment offered for priority in an ordinary clinical queue",
+  "concept": "Acknowledge concern about a delay, decline preferential access in return for payment and assess whether a change in clinical urgency affects equitable prioritization",
+  "asks": "professional communication"
+ },
+ {
+  "id": "q2243",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Affordability and an unsafe tablet-splitting workaround",
+  "concept": "Explain to a patient why substituting the entire daily dose of an affordable immediate-release drug at one time does not preserve the original exposure profile",
+  "asks": "patient communication"
+ },
+ {
+  "id": "q2244",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Returning a preliminary research finding for clinical confirmation",
+  "concept": "Respond to an opted-in research participant by explaining uncertainty and arranging an available independent clinical confirmation before treating a research signal as a diagnosis",
+  "asks": "research communication"
  }
 ]

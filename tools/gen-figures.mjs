@@ -7989,6 +7989,161 @@ function observedDurations2200() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 280" width="412" height="280"><rect width="412" height="280" fill="white"/><g fill="#234557" font-family="Arial,sans-serif" font-size="13"><text x="17" y="20">Patient</text>' + g + s + '<text x="210" y="241" text-anchor="middle">Months after diagnosis</text><circle cx="65" cy="265" r="4.5" fill="#254b60"/><text x="76" y="269">Recurrence</text><circle cx="206" cy="265" r="4.5" fill="white" stroke="#254b60" stroke-width="1.8"/><text x="218" y="269">Censored</text></g></svg>';
 }
 
+function infantMeasurements2244() {
+  const b = [],
+    y = v => 194 - 1.55 * v;
+  b.push(text(224, 21, 'Energy measurements during growth', {
+    bold: true,
+    size: 15
+  }));
+  for (const v of [0, 20, 40, 60, 80, 100]) b.push(line(79, y(v), 393, y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(68, y(v) + 4, v, {
+    anchor: 'end'
+  }));
+  b.push(line(79, y(0), 79, y(100)), line(79, y(0), 393, y(0)), text(18, 118, 'Energy (kcal/kg/day)', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const [mid, e, d, age] of [[157, 70, 25, '2 months'], [313, 80, 5, '10 months']]) {
+    for (const [x, v, c] of [[mid - 37, e, '#555'], [mid + 3, d, '#e1e1e1']]) b.push(rect(x, y(v), 34, 194 - y(v), {
+      fill: c,
+      stroke: '#333'
+    }), text(x + 17, y(v) - 4, v, {
+      size: 12
+    }));
+    b.push(text(mid, 215, age));
+  }
+  b.push(rect(90, 234, 14, 10, {
+    fill: '#555',
+    stroke: '#333'
+  }), text(111, 244, 'Expenditure', {
+    anchor: 'start',
+    size: 12
+  }), rect(240, 234, 14, 10, {
+    fill: '#e1e1e1',
+    stroke: '#333'
+  }), text(261, 244, 'Deposition', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(430, 260, b);
+}
+function eyePositions2244() {
+  const b = [],
+    x = t => 84 + .52 * t;
+  b.push(text(229, 20, 'Eye position after rightward light onset', {
+    bold: true,
+    size: 15
+  }));
+  for (const [base, label, away] of [[85, 'Look at the light', false], [198, 'Look away from the light', true]]) {
+    const y = v => base - 2.8 * v;
+    b.push(text(230, base - 41, label, {
+      bold: true,
+      size: 13
+    }));
+    for (const v of [-10, 0, 10]) b.push(line(x(0), y(v), x(600), y(v), {
+      stroke: '#ddd',
+      w: 1
+    }), text(71, y(v) + 4, v > 0 ? '+10' : v, {
+      anchor: 'end',
+      size: 11
+    }));
+    b.push(line(x(0), y(-10), x(0), y(10)));
+    const pts = [[0, 0], [145, 0], [177, 10], [310, 10], ...(away ? [[355, -10], [600, -10]] : [[600, 10]])].map(([t, v]) => [x(t), y(v)]);
+    b.push(path(pts, {
+      w: 2.4
+    }));
+  }
+  b.push(text(17, 144, 'Eye position (degrees)', {
+    rotate: -90,
+    size: 12
+  }));
+  for (const t of [0, 200, 400, 600]) b.push(text(x(t), 245, t, {
+    size: 12
+  }));
+  b.push(text(238, 264, 'Time after light onset (ms)'), text(229, 286, 'Positive = rightward; negative = leftward', {
+    size: 11
+  }));
+  return doc(438, 297, b);
+}
+
+function regionalMotion2244() {
+  const b = [],
+    x = t => 75 + .85 * t;
+  b.push(text(260, 20, 'Regional systolic shortening', {
+    bold: true,
+    size: 15
+  }));
+  b.push(line(132, 38, 160, 38, {
+    w: 2.5
+  }), text(167, 42, 'Septum', {
+    anchor: 'start',
+    size: 12
+  }), line(266, 38, 294, 38, {
+    w: 2.5,
+    dash: '6 4'
+  }), text(301, 42, 'Lateral wall', {
+    anchor: 'start',
+    size: 12
+  }));
+  for (const [base, sl, ll, lab] of [[160, 160, 280, 'Setting 1'], [287, 200, 220, 'Setting 2']]) {
+    const y = v => base - 6.6 * v;
+    b.push(text(257, base - 94, lab, {
+      bold: true
+    }));
+    for (const v of [0, 6, 12]) b.push(line(x(0), y(v), x(400), y(v), {
+      stroke: '#ddd',
+      w: 1
+    }), text(62, y(v) + 5, v, {
+      anchor: 'end',
+      size: 12
+    }));
+    b.push(line(x(0), y(0), x(0), y(12)));
+    for (const [pk, d] of [[sl, false], [ll, true]]) {
+      const pts = [[0, 0], [pk - 95, 0], [pk, 12], [pk + 90, 0], [400, 0]].map(([t, v]) => [x(t), y(v)]);
+      b.push(path(pts, {
+        w: 2.4,
+        dash: d ? '6 4' : undefined,
+        stroke: d ? '#555' : '#141414'
+      }));
+      b.push(text(x(pk) + (d ? 8 : -8), y(12) - 6, pk, {
+        size: 10,
+        anchor: d ? 'start' : 'end'
+      }));
+    }
+  }
+  for (const t of [0, 100, 200, 300, 400]) b.push(text(x(t), 305, t, {
+    size: 12
+  }));
+  b.push(text(20, 182, 'Shortening (%)', {
+    size: 12,
+    rotate: -90
+  }), text(247, 327, 'Time from ventricular activation (ms)'));
+  return doc(484, 340, b);
+}
+
+function thresholdBreath2244() {
+  const tx = [65, 101, 137, 173, 209, 245, 281, 317],
+    flow = [-5, -4, -3, -1.5, 0, 4, 10, 14],
+    press = [0, 0, -2, -4, -6, -8, -10, -10];
+  const yf = v => 85 - 2.9 * v,
+    yp = v => 145 - 4.2 * v;
+  const graph = (v, y) => '<polyline points="' + v.map((n, i) => tx[i] + ',' + y(n)).join(' ') + '" fill="none" stroke="#31596d" stroke-width="2.3"/>';
+  const cm = (labels, y) => labels.map(n => '<path d="M55 ' + y(n) + ' H324" stroke="#dbe2e5"/><text x="48" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="354" height="230" viewBox="0 0 354 230" role="img" aria-label="Flow and effort at the onset of a breath"><rect width="354" height="230" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#263b46"><text x="10" y="17" font-weight="bold">Airway flow (L/min, inward positive)</text>' + cm([-5, 0, 10], yf) + '<text x="10" y="129" font-weight="bold">Change in esophageal pressure (cm H₂O)</text>' + cm([0, -6, -10], yp) + '<path d="M101 41 V109 M101 137 V193 M209 41 V109 M209 137 V193" fill="none" stroke="#8b6044" stroke-dasharray="4 3"/>' + graph(flow, yf) + graph(press, yp) + '<text x="101" y="208" text-anchor="middle">Effort begins</text><text x="219" y="208" text-anchor="middle">Flow reverses</text><text x="317" y="225" text-anchor="end">Time →</text></g></svg>';
+}
+
+function ageComposition2244() {
+  const y = n => 164 - n * 1.15;
+  const grid = [0, 20, 40, 60, 80].map(n => '<path d="M46 ' + y(n) + ' H317" stroke="#d9e1e4"/><text x="39" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>').join('');
+  function bar(x, n, color) {
+    return '<rect x="' + x + '" y="' + y(n) + '" width="30" height="' + (164 - y(n)) + '" fill="' + color + '" stroke="#355265"/><text x="' + (x + 15) + '" y="' + (y(n) - 4) + '" text-anchor="middle">' + n + '</text>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="346" height="211" viewBox="0 0 346 211" role="img" aria-label="Age composition within the 70 to 79 year stratum"><rect width="346" height="211" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#263742"><text x="12" y="18" font-weight="bold">Participants in each age band</text><rect x="48" y="31" width="13" height="11" fill="#41657a"/><text x="66" y="41">Age 70–74</text><rect x="185" y="31" width="13" height="11" stroke="#355265" fill="#dce8ec"/><text x="203" y="41">Age 75–79</text>' + grid + bar(78, 28, '#41657a') + bar(114, 72, '#dce8ec') + bar(222, 75, '#41657a') + bar(258, 25, '#dce8ec') + '<text x="111" y="187" text-anchor="middle">Aid users</text><text x="255" y="187" text-anchor="middle">Nonusers</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -8306,6 +8461,11 @@ export const FIGURES = {
   'q2191-fluid-series.svg': fluidSeries2191,
   'q2198-three-reactions.svg': purineReactions2198,
   'q2200-observed-durations.svg': observedDurations2200,
+  'q2205-infant-measurements.svg': infantMeasurements2244,
+  'q2212-eye-positions.svg': eyePositions2244,
+  'q2219-regional-motion.svg': regionalMotion2244,
+  'q2225-breath-onset.svg': thresholdBreath2244,
+  'q2240-age-composition.svg': ageComposition2244,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="438" height="297" viewBox="0 0 438 297" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="438" height="297" fill="#fff"/>
+<text x="229" y="20" text-anchor="middle" font-size="15" font-weight="bold">Eye position after rightward light onset</text>
+<text x="230" y="44" text-anchor="middle" font-size="13" font-weight="bold">Look at the light</text>
+<line x1="84" y1="113" x2="396" y2="113" stroke="#ddd" stroke-width="1"/>
+<text x="71" y="117" text-anchor="end" font-size="11">-10</text>
+<line x1="84" y1="85" x2="396" y2="85" stroke="#ddd" stroke-width="1"/>
+<text x="71" y="89" text-anchor="end" font-size="11">0</text>
+<line x1="84" y1="57" x2="396" y2="57" stroke="#ddd" stroke-width="1"/>
+<text x="71" y="61" text-anchor="end" font-size="11">+10</text>
+<line x1="84" y1="113" x2="84" y2="57" stroke="#000" stroke-width="1.5"/>
+<path d="M84 85L159.4 85L176 57L245.2 57L396 57" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="230" y="157" text-anchor="middle" font-size="13" font-weight="bold">Look away from the light</text>
+<line x1="84" y1="226" x2="396" y2="226" stroke="#ddd" stroke-width="1"/>
+<text x="71" y="230" text-anchor="end" font-size="11">-10</text>
+<line x1="84" y1="198" x2="396" y2="198" stroke="#ddd" stroke-width="1"/>
+<text x="71" y="202" text-anchor="end" font-size="11">0</text>
+<line x1="84" y1="170" x2="396" y2="170" stroke="#ddd" stroke-width="1"/>
+<text x="71" y="174" text-anchor="end" font-size="11">+10</text>
+<line x1="84" y1="226" x2="84" y2="170" stroke="#000" stroke-width="1.5"/>
+<path d="M84 198L159.4 198L176 170L245.2 170L268.6 226L396 226" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="17" y="144" text-anchor="middle" font-size="12" transform="rotate(-90 17 144)">Eye position (degrees)</text>
+<text x="84" y="245" text-anchor="middle" font-size="12">0</text>
+<text x="188" y="245" text-anchor="middle" font-size="12">200</text>
+<text x="292" y="245" text-anchor="middle" font-size="12">400</text>
+<text x="396" y="245" text-anchor="middle" font-size="12">600</text>
+<text x="238" y="264" text-anchor="middle">Time after light onset (ms)</text>
+<text x="229" y="286" text-anchor="middle" font-size="11">Positive = rightward; negative = leftward</text>
+</svg>
