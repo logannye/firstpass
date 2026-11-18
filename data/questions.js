@@ -2843,10 +2843,10 @@ window.STEP1_QUESTIONS = [
     system: "social-sciences",
     competency: "communication",
     disciplines: ["behavioral-sciences"],
-    stem: "A 16-year-old girl is brought to the office by her mother. While her mother is in the waiting room, she requests a prescription for an oral contraceptive. She is sexually active with one male partner who is also 16 years old, and she says the relationship is consensual. The patient says, \"Please don't tell my mom about this.\" Which of the following is the most appropriate response by the physician?",
+    stem: "A 16-year-old girl comes to the office with her mother. During the private portion of the visit, she requests oral contraception. She is sexually active with a 16-year-old partner, describes the relationship as consensual, and says she feels safe. In this jurisdiction, she can consent to confidential contraceptive care on her own. She says, \"I want to start the pill, but please don’t tell my mom.\" Which of the following is the most appropriate response by the physician?",
     options: [
       { label: "A", text: "\"I can prescribe this only if your partner comes in for an examination.\"" },
-      { label: "B", text: "\"I can prescribe this, and what we discuss today stays between us.\"" },
+      { label: "B", text: "\"I can prescribe this without calling your mom. Let’s talk about when I might need to share information.\"" },
       { label: "C", text: "\"I need to tell your mother before I can prescribe anything.\"" },
       { label: "D", text: "\"I will prescribe this, but I am required to report your relationship.\"" },
       { label: "E", text: "\"I would prefer that you wait until you are 18 years old to make this decision.\"" }
@@ -7622,8 +7622,8 @@ window.STEP1_QUESTIONS = [
     system: "behavioral-nervous",
     competency: "medical-knowledge",
     disciplines: ["pharmacology", "physiology"],
-    stem: "A 41-year-old man comes to the office because of a 2-month history of increased thirst and frequent urination. He urinates approximately every 2 hours during the day and awakens four times nightly to urinate. He has bipolar I disorder that has been well controlled with lithium carbonate for 8 years. He takes no other medications. Physical examination shows no abnormalities. Serum lithium concentration is within the therapeutic range, and fasting serum glucose concentration is 94 mg/dL. Compared with a healthy person, this patient is most likely to have which of the following sets of findings?",
-    optionHeaders: ["Serum Sodium", "Urine Osmolality", "Plasma Antidiuretic Hormone"],
+    stem: "A 41-year-old man is brought to the emergency department after his car broke down in a rural area. For 18 hours, he had only one small bottle of drinking water and continued to pass large volumes of urine. For the past 2 months he has needed to carry water throughout the day and has awakened four times each night to urinate. He has taken lithium carbonate for bipolar I disorder for 8 years. He takes no other medications. His mouth is dry. Serum lithium concentration is within the therapeutic range, and serum glucose concentration is 94 mg/dL. Before fluid replacement, which of the following sets of findings is most likely?",
+    optionHeaders: ["Serum Sodium", "Urine Osmolality for Degree of Dehydration", "Plasma Antidiuretic Hormone"],
     options: [
       { label: "A", text: "Increased, Decreased, Increased", cells: ["Increased", "Decreased", "Increased"] },
       { label: "B", text: "Increased, Decreased, Decreased", cells: ["Increased", "Decreased", "Decreased"] },
@@ -9841,7 +9841,7 @@ window.STEP1_QUESTIONS = [
     system: "multisystem",
     competency: "medical-knowledge",
     disciplines: ["microbiology"],
-    stem: "An investigator is studying a strain of Corynebacterium diphtheriae that does not produce toxin. A broth culture of a toxin-producing strain is passed through a filter that retains bacteria, and the filtrate is added to the nontoxigenic strain. Every colony that grows afterward produces toxin. Treatment of the filtrate with deoxyribonuclease before it is added does not change this result. Electron microscopy of the filtrate shows particles with polyhedral heads and tails. In the newly toxin-producing bacteria, the toxin gene lies within viral DNA that is integrated into the bacterial chromosome. Which of the following processes best accounts for the acquisition of toxin production?",
+    stem: "Two naturally occurring variants of a soil bacterium differ in color. In the yellow variant, the enzyme that makes the pigment is encoded by viral DNA within the bacterial chromosome. The colorless variant lacks this viral sequence. Which of the following best describes how the yellow variant acquired its pigment-producing trait?",
     options: [
       { label: "A", text: "Conjugation" },
       { label: "B", text: "Generalized transduction" },

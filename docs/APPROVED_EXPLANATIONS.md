@@ -1,5 +1,14 @@
 # Approved explanation content
 
+**844 of 844 approved.** Logan Nye approved revised q181, q492, and q637
+for production on November 17, 2026 (Pacific), at 06:06:35.208 UTC on
+November 18. PR #114 records the questions and explanations at reviewed
+revision `e62badac3517174c4f41f3eb14b3dc3dd4d123dc`. The review sheet
+`firstpass-three-revisions-review.html` has SHA-256
+`0d6af276d5b1bad1964cc54f69856f67a956aaaa28f577b8bc16dc245d5e7182`. The three new records
+contain 22 source checks. The approved manifest now covers every question,
+and the draft manifest is empty.
+
 Logan Nye approved 501 explanations for production on November 17, 2026
 (Pacific), at 05:25:38.036 UTC on November 18. The approved manifest contains
 841 of the 844 questions. Each new entry records the reviewed revision

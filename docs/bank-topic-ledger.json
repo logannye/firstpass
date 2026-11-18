@@ -1443,8 +1443,8 @@
   "id": "q181",
   "system": "social-sciences",
   "competency": "communication",
-  "diagnosis": "Minor contraception confidentiality",
-  "concept": "Minor may obtain contraception confidentially; assure confidentiality",
+  "diagnosis": "Adolescent consent to contraception",
+  "concept": "Address an adolescent’s confidentiality request within the stated jurisdiction and explain the limits to disclosure.",
   "asks": "communication"
  },
  {
@@ -3932,7 +3932,7 @@
   "system": "behavioral-nervous",
   "competency": "medical-knowledge",
   "diagnosis": "Lithium nephrogenic diabetes insipidus",
-  "concept": "High sodium, dilute urine, high ADH",
+  "concept": "During uncompensated water loss in lithium-associated renal ADH resistance, serum sodium and ADH rise while urine remains dilute.",
   "asks": "finding"
  },
  {
@@ -5091,8 +5091,8 @@
   "id": "q637",
   "system": "multisystem",
   "competency": "medical-knowledge",
-  "diagnosis": "Diphtheria toxin gene",
-  "concept": "Carried by a virus integrated in the bacterial chromosome: lysogenic conversion",
+  "diagnosis": "Lysogenic conversion",
+  "concept": "An expressed prophage gene gives a bacterial host a pigment phenotype.",
   "asks": "concept-name"
  },
  {

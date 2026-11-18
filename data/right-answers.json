@@ -846,6 +846,8 @@
     "q843": { "answer": "B", "text": "“I’ll pause here. What would help you feel in control of whether we continue?”" },
     "q844": { "answer": "E", "text": "“You can use your tablet. I’ll wait. How would you like your sister to help us today?”" }
   },
-  "changes": [],
+  "changes": [
+    {"id": "q181", "date": "2026-11-17", "kind": "right-answer-reworded", "reason": "Qualify the promise of confidentiality in adolescent contraceptive care. The clinical choice and answer letter are preserved.", "answer": "B", "text": "\"I can prescribe this without calling your mom. Let’s talk about when I might need to share information.\""}
+  ],
   "retired": []
 }

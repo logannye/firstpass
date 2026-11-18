@@ -99,8 +99,7 @@ by, or produced by the FSMB or the NBME.
   clock and the schedule. Every question is original.
 - **Not a promise.** An exam day's report gives the percent correct on that
   day's questions. Nothing here predicts a result on the exam.
-- **Not a question bank.** The bank is smaller than a commercial one, and
-  its explanations do not yet reach every question.
+- **Not a question bank.** The bank is smaller than a commercial one.
 - **Not a test center.** There is no check-in and no proctor, and a web page
   cannot lock a computer the way a testing workstation is locked.
 - **Not for a phone.** The exam screen has one layout, the exam's, so it is
@@ -1226,10 +1225,9 @@ npm run -s build && WEB_TEST_PORT=3111 node --env-file=.env.local \
 
 ## Explanations
 
-The bank contains 844 questions and 841 approved explanations. Logan approved
-501 of the 504 backlog drafts. The three awaiting revision and review are q181,
-q492, and q637. The original review sheets are identified in
-`docs/EXPLANATION_REVIEW_PACKETS.md`. The approval record is in
+All 844 questions have an approved explanation. The final three were q181,
+q492, and q637. The reviewed packets are recorded in
+`docs/EXPLANATION_REVIEW_PACKETS.md` and the approvals in
 `docs/APPROVED_EXPLANATIONS.md`.
 
 An explanation is the teaching text of one question. It is written as a
