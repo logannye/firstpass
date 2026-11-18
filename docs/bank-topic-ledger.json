@@ -7390,5 +7390,325 @@
   "diagnosis": "Reconciling conflicting instructions from two clinical teams",
   "concept": "Acknowledge contradictory instructions and take responsibility for coordinating one agreed plan with the other team",
   "asks": "physician response"
+ },
+ {
+  "id": "q925",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary nonheme iron absorption in adolescence",
+  "concept": "Ascorbate in a meal promotes nonheme iron absorption by maintaining soluble iron in the ferrous state at the intestinal brush border",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q926",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selectin-mediated leukocyte rolling",
+  "concept": "Loss of transient rolling contacts with preservation of firm adhesion after direct apposition indicates failure of selectin-mediated tethering",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q927",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mantle cell lymphoma",
+  "concept": "Diffuse small B-cell infiltration with cyclin D1 overexpression, CD5 expression and multiple gastrointestinal lymphoid polyps indicates mantle cell lymphoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q928",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolated factor XII deficiency",
+  "concept": "A contact factor defect prolongs the activated partial thromboplastin time despite preserved clinical hemostasis and corrects on mixing with normal plasma",
+  "asks": "cause"
+ },
+ {
+  "id": "q929",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal and neonatal alloimmune thrombocytopenia",
+  "concept": "Transplacental maternal IgG against a paternally inherited fetal platelet antigen can cause severe isolated thrombocytopenia while sparing the mother’s platelets",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q930",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Early Lyme neuroborreliosis",
+  "concept": "Painful radiculitis and lymphocytic meningitis accompanying bilateral lower motor facial weakness after endemic exposure support early neurologic Lyme disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q931",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Pyridoxine-associated sensory neuropathy",
+  "concept": "A progressive sensory neuropathy with ataxia and normal motor responses after prolonged intake of concentrated vitamin supplements suggests pyridoxine excess",
+  "asks": "cause"
+ },
+ {
+  "id": "q932",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Catatonia in a major depressive episode",
+  "concept": "Mutism, negativism, sustained posturing and maintenance of a passively placed limb identify catatonia in a conscious patient",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q933",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inner ear fluid abnormality in episodic vertigo",
+  "concept": "Recurrent spontaneous vertigo with audiometrically fluctuating low-frequency sensorineural hearing loss localizes abnormal fluid accumulation to the endolymphatic compartment",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q934",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Baclofen reduction of spasticity",
+  "concept": "Oral treatment that reduces spinal excitatory transmitter release through a G-protein-coupled inhibitory receptor is consistent with a GABA-B agonist",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q935",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myopathic carnitine palmitoyltransferase II deficiency",
+  "concept": "Preserved use of medium-chain fat with impaired regeneration of long-chain acyl-CoA in the mitochondrial matrix localizes fasting and endurance exercise intolerance to CPT II",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q936",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pityriasis versicolor",
+  "concept": "Finely scaling patches with altered pigmentation on the upper trunk and clusters of yeast among short hyphae identify pityriasis versicolor",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q937",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dupuytren contracture",
+  "concept": "A palmar cord that tethers the ring and small fingers into fixed flexion arises from the palmar aponeurosis",
+  "asks": "structure"
+ },
+ {
+  "id": "q938",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Intra-articular physeal fracture of the distal tibia",
+  "concept": "A fracture extending through the epiphysis and physis while sparing the metaphysis is Salter-Harris III",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q939",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intravenous nitroprusside in hypertensive pulmonary edema",
+  "concept": "Dilation of both capacitance and resistance vessels lowers left ventricular filling pressure and systemic vascular resistance",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q940",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postinfarction ventricular septal rupture",
+  "concept": "An abrupt oxygen step-up between right atrium and ventricle plus a new systolic murmur in the first week after infarction indicates septal rupture",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q941",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fourth heart sound in hypertensive heart disease",
+  "concept": "An added low-frequency sound after atrial depolarization and just before S1 reflects atrial contraction into a stiff hypertrophied ventricle",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q942",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Syphilitic aortitis of the ascending thoracic aorta",
+  "concept": "Syphilitic endarteritis of adventitial vasa vasorum causes ischemic medial elastic tissue loss and proximal aortic dilation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q943",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ascorbate supplementation and urinary oxalate",
+  "concept": "Metabolic conversion of supplementary ascorbate to oxalate can increase urinary oxalate independently of intestinal oxalate intake",
+  "asks": "metabolite"
+ },
+ {
+  "id": "q944",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent pulmonary hypertension of the newborn with differential cyanosis",
+  "concept": "Right-to-left ductal shunting introduces deoxygenated pulmonary arterial blood into the aorta beyond the branches supplying the right hand",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q945",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Renal blood flow by solute mass balance",
+  "concept": "The measured renal arteriovenous plasma concentration difference and urinary excretion yield true plasma flow, which must be corrected for hematocrit to obtain blood flow",
+  "asks": "calculation"
+ },
+ {
+  "id": "q946",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pertussis in early infancy",
+  "concept": "Coughing spells with apnea or posttussive vomiting after an initially mild coryzal illness and marked absolute lymphocytosis suggest pertussis in a young infant",
+  "asks": "causal-agent"
+ },
+ {
+  "id": "q947",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acquired generalized proximal tubular dysfunction during tenofovir therapy",
+  "concept": "Generalized proximal solute wasting predicts urinary loss of normally filtered low-molecular-weight proteins such as beta-2-microglobulin",
+  "asks": "finding"
+ },
+ {
+  "id": "q948",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Whipple disease with migratory arthralgia",
+  "concept": "Years of migratory joint symptoms before malabsorption and macrophage-laden intestinal villi suggest Tropheryma whipplei infection",
+  "asks": "causal-agent"
+ },
+ {
+  "id": "q949",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intestinal uptake of dietary amino acids in peptide form",
+  "concept": "Dipeptide absorption can supply amino acids when uptake of the corresponding free neutral amino acids is impaired",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q950",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastrin feedback during sustained acid suppression",
+  "concept": "Loss of acid-mediated feedback during proton pump inhibition increases fasting gastrin while gastric pH rises",
+  "asks": "finding"
+ },
+ {
+  "id": "q951",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bleeding from exposed fetal vessels at membrane rupture",
+  "concept": "An unprotected vessel coursing between the placental lobes across the internal cervical os can bleed from the fetal circulation when the membranes rupture",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q952",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Lymphatic drainage of a lateral labial carcinoma",
+  "concept": "A cutaneous lesion of the labium majus away from the midline drains first to the ipsilateral superficial inguinal nodes",
+  "asks": "structure"
+ },
+ {
+  "id": "q953",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Altered thyroid hormone metabolism in severe nonthyroidal illness",
+  "concept": "Reduced peripheral formation of active T3 during critical illness can lower circulating T3 without an appropriate TSH rise",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q954",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bilateral ejaculatory duct obstruction",
+  "concept": "Low-volume acidic azoospermic semen with absent fructose and palpable vasa deferentia localizes obstruction distal to the junction of the vas and seminal vesicle duct",
+  "asks": "location"
+ },
+ {
+  "id": "q955",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hungry bone syndrome after parathyroidectomy",
+  "concept": "Calcium and phosphate can move rapidly into previously high-turnover bone after removal of a parathyroid adenoma despite a preserved parathyroid response",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q956",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Late vitamin K deficiency bleeding in a breastfed infant",
+  "concept": "Low vitamin K intake without birth prophylaxis can cause severe bleeding with prolonged clotting times and normal platelets and fibrinogen in early infancy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q957",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Folate trapping during dietary cobalamin deficiency",
+  "concept": "Loss of cobalamin-dependent methionine synthase prevents transfer of the methyl group from 5-methyl-THF and limits regeneration of usable tetrahydrofolate",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q958",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Uncompetitive enzyme inhibition",
+  "concept": "When an inhibitor reduces maximal velocity and the substrate concentration needed for half-maximal activity, apparent Vmax and Km both fall",
+  "asks": "finding"
+ },
+ {
+  "id": "q959",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Positive and negative acute-phase proteins",
+  "concept": "Serum haptoglobin rises as a positive acute-phase reactant while the serum concentrations of several carrier proteins typically fall",
+  "asks": "finding"
+ },
+ {
+  "id": "q960",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Asymmetric funnel plot in a treatment meta-analysis",
+  "concept": "Preferential nonpublication of small studies with little benefit can yield funnel asymmetry, which alone does not establish its cause",
+  "asks": "study interpretation"
+ },
+ {
+  "id": "q961",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Concealment of a randomized treatment sequence",
+  "concept": "Preventing recruiters from learning the next assignment until enrollment is irrevocable protects against selective entry even in an open-label trial",
+  "asks": "study design"
+ },
+ {
+  "id": "q962",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Adapting a medication plan to unstable housing",
+  "concept": "Ask how supplies were actually stored and what secure storage is available before developing a feasible plan with a patient who moves between temporary accommodations",
+  "asks": "physician response"
+ },
+ {
+  "id": "q963",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to uncertainty about a hospital autopsy",
+  "concept": "Elicit a bereaved family member’s specific concerns and questions before discussing the scope and possible contribution of an optional hospital autopsy",
+  "asks": "physician response"
+ },
+ {
+  "id": "q964",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Speaking up about a surgical site discrepancy",
+  "concept": "Request an immediate pause and identify conflicting site information so the team verifies the intended procedure before incision",
+  "asks": "physician response"
  }
 ]
