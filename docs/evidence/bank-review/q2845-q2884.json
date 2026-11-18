@@ -1,0 +1,260 @@
+{
+  "range": [
+    2845,
+    2884
+  ],
+  "reviewedRevision": "8a87a8d92c279c781cdedda5fd5b5f0d5db3f578",
+  "reviewedAt": "2026-11-18T20:33:19Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "01fc222f2ea98ee62c5245c07ab568a7c63344afc57738fe8af68869f5dc9674",
+  "sourceChecks": {
+    "total": 243,
+    "printedFirstAidPage": 79,
+    "caseOrSupplementalSource": 164
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 64,
+    "quartiles": [
+      81,
+      88,
+      110
+    ],
+    "maximum": 147,
+    "optionMedian": 8,
+    "choices": {
+      "5": 26,
+      "4": 6,
+      "6": 7,
+      "7": 1
+    },
+    "figures": 9,
+    "tables": 5,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 4,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 9
+  },
+  "blindReview": [
+    {
+      "id": "q2845",
+      "selected": "A",
+      "reason": "Testing the distal feed isolates a delivery loss before any contact with the infant. With lipid retained in the equipment, source-based energy intake overestimates what arrived."
+    },
+    {
+      "id": "q2846",
+      "selected": "B",
+      "reason": "The low bars count 4 + 20 + 8 = 32 of 80 cells, or 40%. Early X inactivation creates erythroid precursor clones expressing different G6PD alleles."
+    },
+    {
+      "id": "q2847",
+      "selected": "D",
+      "reason": "A validated wash removes residual donor plasma including IgA. Irradiation, leukocyte filtration and RBC antigen matching target different components."
+    },
+    {
+      "id": "q2848",
+      "selected": "A",
+      "reason": "Antigen-specific IgG secretion without additional stimulation in a transient circulating population identifies postbooster plasmablasts. Later stimulated memory cells can still respond."
+    },
+    {
+      "id": "q2849",
+      "selected": "A",
+      "reason": "Raising the red-cell fraction at fixed plasma shortens sedimentation distance. High hematocrit can therefore blunt the ESR despite an acute phase response."
+    },
+    {
+      "id": "q2850",
+      "selected": "B",
+      "reason": "After artesunate, pitted once-infected RBCs briefly circulate before delayed clearance. This fits hemolysis 13 days later without recurrent parasitemia."
+    },
+    {
+      "id": "q2851",
+      "selected": "D",
+      "reason": "Taurine enters a modified wobble nucleotide, which influences codon recognition without being incorporated into the protein or changing aminoacylation."
+    },
+    {
+      "id": "q2852",
+      "selected": "D",
+      "reason": "Voluntary left facial movement is intact while the same muscles fail during spontaneous laughter, localizing the dissociation to supranuclear emotional activation."
+    },
+    {
+      "id": "q2853",
+      "selected": "C",
+      "reason": "The lowest graph accuracy is 55% at 60 ms; a later nearby contour impairs perception of the preceding disk, a backward metacontrast mask."
+    },
+    {
+      "id": "q2854",
+      "selected": "B",
+      "reason": "Brief triggered attacks of cerebellar incoordination with interictal myokymia and an affected father strongly favor episodic ataxia type 1."
+    },
+    {
+      "id": "q2855",
+      "selected": "A",
+      "reason": "Longer prior wake at matched circadian phase increases non-REM slow-wave activity; it dissipates later in sleep as homeostatic sleep pressure falls."
+    },
+    {
+      "id": "q2856",
+      "selected": "C",
+      "reason": "Wound loss carries 25 × 0.16 = 4 g nitrogen. Adding this output to the accounting moves +2 to −2 g/day."
+    },
+    {
+      "id": "q2857",
+      "selected": "C",
+      "reason": "The changes are −6 and −2, respectively; the difference in change is −4 units. Incident UV energy was controlled, and the measurement concerns erythema."
+    },
+    {
+      "id": "q2858",
+      "selected": "A",
+      "reason": "Green discoloration localized to a moist onycholytic space after trauma fits Pseudomonas pigment and colonization."
+    },
+    {
+      "id": "q2859",
+      "selected": "D",
+      "reason": "A radial sagittal band normally stabilizes the extensor tendon over the MCP. Its disruption permits ulnar subluxation during flexion; an intact tendon can hold passive extension."
+    },
+    {
+      "id": "q2860",
+      "selected": "D",
+      "reason": "The stimulus after S arrives at the old 1000-ms boundary instead of a full interval after the native QRS. The timer failed to sense and reset on S."
+    },
+    {
+      "id": "q2861",
+      "selected": "B",
+      "reason": "Persistent N-acetylprocainamide in renal dysfunction prolongs repolarization through potassium-channel block, increasing QT with little QRS prolongation."
+    },
+    {
+      "id": "q2862",
+      "selected": "A",
+      "reason": "Immediately after exercise the left ankle/arm systolic ratio is 84/150 = 0.56. The right is preserved, and the symptomatic unilateral fall unmasks arterial flow limitation."
+    },
+    {
+      "id": "q2863",
+      "selected": "A",
+      "reason": "A lies just behind the great arteries and before the atrium, the transverse sinus. B is behind the left atrium near pulmonary venous reflections, the oblique sinus."
+    },
+    {
+      "id": "q2864",
+      "selected": "C",
+      "reason": "Complete carbohydrate oxidation gives an RQ near 1 and fat oxidation below 1. Sustained nonprotein RQ above 1 during excess carbohydrate intake supports net lipogenesis."
+    },
+    {
+      "id": "q2865",
+      "selected": "C",
+      "reason": "New lamellar inclusions appearing on hydroxychloroquine, no current immune-complex lesion, and negative GLA analysis favor drug-induced phospholipidosis over inherited Fabry disease."
+    },
+    {
+      "id": "q2866",
+      "selected": "C",
+      "reason": "A1 loss blunts tubuloglomerular feedback. Dashed Y falls from 43 to 42 mm Hg compared with a nine-point fall for intact X."
+    },
+    {
+      "id": "q2867",
+      "selected": "E",
+      "reason": "East Asian freshwater-crab exposure, chronic hemoptysis, eosinophilia and large operculated sputum ova point to the lung fluke Paragonimus."
+    },
+    {
+      "id": "q2868",
+      "selected": "D",
+      "reason": "Cooling permits retrogradation of gelatinized starch, reducing access by amylase even when chemical hydrolysis yields the same total carbohydrate."
+    },
+    {
+      "id": "q2869",
+      "selected": "D",
+      "reason": "Q lacks tissue and duct toward the spleen. Without a dorsal bud the remaining ventral derivative is the uncinate process and inferior head."
+    },
+    {
+      "id": "q2870",
+      "selected": "E",
+      "reason": "Complement consumption and high-molecular-weight HBsAg–Ig complexes during the preicteric rash and arthritis support serum sickness-like injury by circulating complexes."
+    },
+    {
+      "id": "q2871",
+      "selected": "E",
+      "reason": "Mature elongated spermatids remain within Sertoli apical pockets despite completed meiosis and morphologic maturation. This is impaired release, or spermiation."
+    },
+    {
+      "id": "q2872",
+      "selected": "D",
+      "reason": "Diploid biparental tissue repeatedly lacks maternal-specific methylation across partners, implicating an oocyte-associated maternal-effect imprinting defect."
+    },
+    {
+      "id": "q2873",
+      "selected": "C",
+      "reason": "HNF4A disease can cause fetal/neonatal hyperinsulinism with suppressed lipolysis and low free fatty acids, followed by impaired insulin secretion and young adult diabetes."
+    },
+    {
+      "id": "q2874",
+      "selected": "E",
+      "reason": "Bilateral solid ovarian stromal nodules causing gestational androgen excess and regressing after birth fit pregnancy luteomas. Theca lutein cysts are cystic."
+    },
+    {
+      "id": "q2875",
+      "selected": "B",
+      "reason": "Benign transitional-type epithelial nests with longitudinal nuclear grooves in abundant ovarian fibrous stroma are a Brenner tumor."
+    },
+    {
+      "id": "q2876",
+      "selected": "C",
+      "reason": "IgG is already bound by its variable regions. Eosinophils recognize Fc, and blocking X decreases release from 80 to 10, an 87.5% reduction."
+    },
+    {
+      "id": "q2877",
+      "selected": "D",
+      "reason": "HGPRT salvages hypoxanthine together with PRPP into IMP. Inhibiting xanthine oxidase increases substrate availability but cannot replace HGPRT."
+    },
+    {
+      "id": "q2878",
+      "selected": "B",
+      "reason": "Deleting intervening heavy-chain DNA and joining the same VDJ to a gamma constant region indicates class switching."
+    },
+    {
+      "id": "q2879",
+      "selected": "C",
+      "reason": "Recombinant vaccine supplies HBsAg itself; the short interval, absent DNA/core seroconversion and rapid disappearance favor circulating vaccine antigen."
+    },
+    {
+      "id": "q2880",
+      "selected": "B",
+      "reason": "The prescriptions clustered after onset of new symptoms and shortly before detection of the cancer. Excluding that interval largely removes the association, as expected when occult disease prompts treatment of its prodrome. There is no data suggesting marker interference, survival-dependent exposure assignment or a causal induction interval for tumor initiation."
+    },
+    {
+      "id": "q2881",
+      "selected": "D",
+      "reason": "The plotted totals reach 41. The 21st score lies at 2, with cumulative counts of 23 at 2 and 11 at 1, so 12 patients had exactly 2."
+    },
+    {
+      "id": "q2882",
+      "selected": "D",
+      "reason": "A new palpable breast finding needs focused diagnostic evaluation despite a recent negative screen. Its appearance alone cannot establish a reading error."
+    },
+    {
+      "id": "q2883",
+      "selected": "D",
+      "reason": "His capacity is intact and the protocol permits his accessible electronic signature. He may retain his father's support if he wishes."
+    },
+    {
+      "id": "q2884",
+      "selected": "C",
+      "reason": "Offer preparation, accompaniment, time and freedom to decline viewing without imposing a predicted grief response."
+    }
+  ]
+}
