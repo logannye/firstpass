@@ -1,0 +1,259 @@
+{
+  "range": [
+    2965,
+    3004
+  ],
+  "reviewedRevision": "6a7a39751577d40b9377cea01ec505af2828bb2d",
+  "reviewedAt": "2026-11-18T20:50:26Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "60191add9c2f1d35c4cba0c8f4832106278611aa9919842af5bc083f67a79e6a",
+  "sourceChecks": {
+    "total": 232,
+    "printedFirstAidPage": 194,
+    "caseOrSupplementalSource": 38
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 55,
+    "quartiles": [
+      76,
+      88,
+      117
+    ],
+    "maximum": 142,
+    "optionMedian": 7.0,
+    "choices": {
+      "5": 20,
+      "6": 6,
+      "4": 14
+    },
+    "figures": 8,
+    "tables": 6,
+    "labs": 1,
+    "competencies": {
+      "patient-care-diagnosis": 9,
+      "medical-knowledge": 26,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 8
+  },
+  "blindReview": [
+    {
+      "id": "q2965",
+      "selected": "A",
+      "reason": "Isolated extreme ALP after an illness normalizing without treatment with normal mineral and liver studies fits benign transient hyperphosphatasemia."
+    },
+    {
+      "id": "q2966",
+      "selected": "A",
+      "reason": "Normal holotranscobalamin and normal metabolic markers despite familial low total cobalamin favor deficiency of circulating haptocorrin."
+    },
+    {
+      "id": "q2967",
+      "selected": "E",
+      "reason": "Adult-onset severe humoral deficiency with few B cells, reduced CD4 cells and a thymoma fits Good syndrome; immune loss preceded surgery."
+    },
+    {
+      "id": "q2968",
+      "selected": "C",
+      "reason": "Dysmorphic mature marrow granulocytes despite profound peripheral neutropenia and warts suggest myelokathexis from excess marrow retention."
+    },
+    {
+      "id": "q2969",
+      "selected": "D",
+      "reason": "Cord cells preferentially express linear i antigen; matching ABO and D controls and the adult-preferential comparison exclude competing specificities."
+    },
+    {
+      "id": "q2970",
+      "selected": "C",
+      "reason": "Solid P drops from about 120 to 40 s, an 80-s fall. Long contact activates residual factor XII in prekallikrein deficiency, unlike absence of factor XII."
+    },
+    {
+      "id": "q2971",
+      "selected": "B",
+      "reason": "Left touch fails to elicit either response but right touch elicits both, demonstrating functional bilateral facial output and an interruption of left V1 input."
+    },
+    {
+      "id": "q2972",
+      "selected": "D",
+      "reason": "The longer negative phase with small change in area despite marked peak loss indicates temporal dispersion of surviving motor responses."
+    },
+    {
+      "id": "q2973",
+      "selected": "C",
+      "reason": "Optic atrophy on the compressed side and contralateral papilledema from raised pressure are the Foster Kennedy pattern."
+    },
+    {
+      "id": "q2974",
+      "selected": "C",
+      "reason": "The light cerebellar half is labeled patient right, across from the left cerebral defect. Intact local imaging and vessels support interruption of crossed excitatory input."
+    },
+    {
+      "id": "q2975",
+      "selected": "D",
+      "reason": "Brief recurrent amnestic episodes on waking, an olfactory aura and automatisms with otherwise preserved cognition favor transient epileptic amnesia over transient global amnesia."
+    },
+    {
+      "id": "q2976",
+      "selected": "A",
+      "reason": "Elderly woman with destructive cuff-tear arthropathy, noninflammatory hemorrhagic effusions and very small apatite crystals has basic calcium phosphate deposition, the Milwaukee shoulder syndrome."
+    },
+    {
+      "id": "q2977",
+      "selected": "D",
+      "reason": "The curved toe region ends near 2% strain and is reversible. Increasing recruitment as crimped collagen bundles progressively straighten explains the rising slope."
+    },
+    {
+      "id": "q2978",
+      "selected": "B",
+      "reason": "The cup-shaped lunate articulates with the radius and capitate. Volar lunate displacement while the capitate remains aligned with the radius can compress the median nerve."
+    },
+    {
+      "id": "q2979",
+      "selected": "A",
+      "reason": "Arthroconidia packed inside an intact cuticle indicate endothrix invasion. It explains fragile broken hairs and often lacks Wood lamp fluorescence."
+    },
+    {
+      "id": "q2980",
+      "selected": "C",
+      "reason": "Jugular compression and recumbency extinguish an innocent cervical venous hum; an arterial or valvular lesion would not show this combination."
+    },
+    {
+      "id": "q2981",
+      "selected": "C",
+      "reason": "X is the postrelease Valsalva phase IV overshoot. Recovered venous return and stroke volume act against persistently elevated systemic vascular resistance."
+    },
+    {
+      "id": "q2982",
+      "selected": "A",
+      "reason": "Fab sequesters the free drug and draws digoxin into a bound plasma pool from tissues. Measured total rises while pharmacologically accessible free drug falls."
+    },
+    {
+      "id": "q2983",
+      "selected": "A",
+      "reason": "When the left lung is dependent it receives 62% instead of 36% of blood flow. Redirecting perfusion toward well-ventilated alveoli improves oxygenation with little change in ventilation."
+    },
+    {
+      "id": "q2984",
+      "selected": "C",
+      "reason": "Direct NH4 may be high despite a positive UAG when excreted with ketoanions instead of chloride. These unmeasured urinary anions are omitted from Na + K − Cl."
+    },
+    {
+      "id": "q2985",
+      "selected": "A",
+      "reason": "At follow-up bronchovascular branches curve into the stable opacity rather than spreading around it. Adjacent pleural thickening and prior effusion support folded peripheral lung (rounded atelectasis)."
+    },
+    {
+      "id": "q2986",
+      "selected": "C",
+      "reason": "Chronic sterile pyuria with calyceal distortion, multifocal ureteral strictures, contracted bladder and remote TB exposure suggests genitourinary tuberculosis."
+    },
+    {
+      "id": "q2987",
+      "selected": "A",
+      "reason": "Markedly increased pleural pancreatic isoamylase and lipase, a recurrent large exudate and an ascending pancreatic fluid tract indicate pancreaticopleural fistula."
+    },
+    {
+      "id": "q2988",
+      "selected": "C",
+      "reason": "Poorly cohesive carcinoma spreads diffusely through the submucosa and muscular wall, causing a rigid linitis plastica stomach while superficial forceps bites may miss cells."
+    },
+    {
+      "id": "q2989",
+      "selected": "B",
+      "reason": "A small rimmed fat lesion on the external sigmoid surface with a central dot and minimal bowel-wall change is a thrombosed or infarcted epiploic appendage."
+    },
+    {
+      "id": "q2990",
+      "selected": "D",
+      "reason": "Shortening soluble beta-glucan reduces meal viscosity despite unchanged mass and starch availability, permitting faster gastric emptying and early glucose delivery."
+    },
+    {
+      "id": "q2991",
+      "selected": "B",
+      "reason": "Exogenous FSH raises X's inhibin B from about 20 to 80 pg/mL, a rise of 60 indicating intact receptor/signaling and deficient endogenous bioactive hormone."
+    },
+    {
+      "id": "q2992",
+      "selected": "D",
+      "reason": "The internal spermatic fascia is a continuation of transversalis fascia at the deep inguinal ring, which lies lateral to the inferior epigastric vessels."
+    },
+    {
+      "id": "q2993",
+      "selected": "B",
+      "reason": "Fibrosing thyroiditis extending beyond the capsule can compromise adjacent parathyroid glands. Low calcium, high phosphate and inappropriately low PTH indicate hypoparathyroidism."
+    },
+    {
+      "id": "q2994",
+      "selected": "B",
+      "reason": "A fimbrial serous tubal intraepithelial carcinoma with the same somatic TP53 change as the implants supports origin in distal tubal secretory cells."
+    },
+    {
+      "id": "q2995",
+      "selected": "B",
+      "reason": "Functional iodine uptake in a posterior midline tongue mass with no orthotopic gland identifies ectopic thyroid tissue from failed descent."
+    },
+    {
+      "id": "q2996",
+      "selected": "B",
+      "reason": "Detection of mumps RNA in an acute compatible parotitis supports infection. Prior vaccination and early sampling make absent IgM compatible with disease; IgG can reflect prior immunity."
+    },
+    {
+      "id": "q2997",
+      "selected": "B",
+      "reason": "With light, riboflavin recovery falls to 34% while pyridoxine remains at 94%. Riboflavin supplies FMN required by pyridoxine/pyridoxamine phosphate oxidase to produce PLP."
+    },
+    {
+      "id": "q2998",
+      "selected": "C",
+      "reason": "Estrogen increases hepatic ceruloplasmin production. More protein-bound copper with unchanged exchangeable and urinary copper is consistent with a carrier-protein increase."
+    },
+    {
+      "id": "q2999",
+      "selected": "E",
+      "reason": "The IV tracer retains its rapid elimination half-life in the same circulation. Slow depot absorption therefore sets the much longer terminal slope after IM dosing."
+    },
+    {
+      "id": "q3000",
+      "selected": "C",
+      "reason": "The paired confidence interval for K minus J ranges from 8 to 16 L/min, entirely beyond the +6 tolerance. The separate mean intervals do not assess paired bias."
+    },
+    {
+      "id": "q3001",
+      "selected": "C",
+      "reason": "Among 100 cases, 22 move up and seven down, so sensitivity rises by 15 points. Among 200 noncases, 24 move up and 14 down, so specificity falls by 5 points."
+    },
+    {
+      "id": "q3002",
+      "selected": "B",
+      "reason": "Falling asleep at the wheel with a near miss constitutes immediate driving danger. Advise avoiding driving and work on practical transport while arranging prompt evaluation."
+    },
+    {
+      "id": "q3003",
+      "selected": "C",
+      "reason": "She retains decision-making capacity and specifies the outcomes relevant to her daily life. Explain risks in accessible terms and discuss her own thresholds before she decides."
+    },
+    {
+      "id": "q3004",
+      "selected": "D",
+      "reason": "A tolerated challenge after negative testing is diagnostic and permits delabeling for immediate allergy. Share the verified results with permission to align pharmacy records."
+    }
+  ]
+}
