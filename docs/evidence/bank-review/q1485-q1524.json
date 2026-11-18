@@ -1,0 +1,259 @@
+{
+  "range": [
+    1485,
+    1524
+  ],
+  "reviewedRevision": "43c397b1fab18d2140d7e3c4ead59c99e3ae60e3",
+  "reviewedAt": "2026-11-18T12:54:05Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "483755a013553b78979def79c17881579e282213a441b99292a236133693a2b3",
+  "sourceChecks": {
+    "total": 232,
+    "printedFirstAidPage": 122,
+    "caseOrSupplementalSource": 110
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 51,
+    "quartiles": [
+      80,
+      95,
+      124
+    ],
+    "maximum": 155,
+    "optionMedian": 5.5,
+    "choices": {
+      "5": 30,
+      "4": 9,
+      "6": 1
+    },
+    "figures": 6,
+    "tables": 3,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 5
+  },
+  "blindReview": [
+    {
+      "id": "q1485",
+      "selected": "C",
+      "reason": "Cells attach supplied free biotin normally, but serum cannot release biotin from biocytin. This localizes the defect to biotinidase-mediated cleavage of biotin from lysine."
+    },
+    {
+      "id": "q1486",
+      "selected": "A",
+      "reason": "The apparent O phenotype reacts against ordinary O cells and the patient's cells lack H by lectin testing. With no H precursor, A/B antigens cannot be expressed; erythrocyte H requires alpha-1,2 fucosylation of a type 2 oligosaccharide."
+    },
+    {
+      "id": "q1487",
+      "selected": "C",
+      "reason": "A heterophile-negative mononucleosis with mild hepatitis, few throat or nodal findings, and serology showing past EBV infection fits primary CMV."
+    },
+    {
+      "id": "q1488",
+      "selected": "D",
+      "reason": "Riboflavin is the precursor of FAD, the prosthetic group of glutathione reductase. Rescue with added FAD at constant enzyme and excess NADPH indicates riboflavin deficiency."
+    },
+    {
+      "id": "q1489",
+      "selected": "D",
+      "reason": "Scattered multilobated LP cells with strong B-cell markers in B-cell-rich nodules, T-cell rosetting and absent CD15/CD30 identify nodular lymphocyte-predominant Hodgkin lymphoma."
+    },
+    {
+      "id": "q1490",
+      "selected": "A",
+      "reason": "The high-intensity region shows H-response suppression as direct motor response grows. Antidromic discharges in motor axons cancel the descending reflex volley by collision."
+    },
+    {
+      "id": "q1491",
+      "selected": "D",
+      "reason": "Sound- and strain-triggered vertigo, autophony, a low-frequency air–bone gap with intact middle-ear function, and reduced VEMP threshold indicate superior canal dehiscence syndrome."
+    },
+    {
+      "id": "q1492",
+      "selected": "A",
+      "reason": "Bilateral upper motor neuron signs affecting bulbar musculature, emotional lability, brisk jaw jerk and a nonatrophic tongue indicate bilateral corticobulbar injury."
+    },
+    {
+      "id": "q1493",
+      "selected": "C",
+      "reason": "The trace shows a sleep spindle near 2.5 seconds and a K complex near 6 seconds. These define N2 sleep."
+    },
+    {
+      "id": "q1494",
+      "selected": "C",
+      "reason": "The left visual field projects to right visual cortex, which can guide left-hand selection. Verbal naming requires transfer to dominant left-hemisphere language networks."
+    },
+    {
+      "id": "q1495",
+      "selected": "C",
+      "reason": "Of 2.0 g fecal nitrogen, 1.5 g is attributable to the test protein. The fraction that disappeared is (10 − 1.5)/10 = 85%."
+    },
+    {
+      "id": "q1496",
+      "selected": "A",
+      "reason": "Slowly spreading sharply edged violaceous nonpurulent hand lesion after a fish-handling injury is localized erysipeloid caused by Erysipelothrix rhusiopathiae."
+    },
+    {
+      "id": "q1497",
+      "selected": "D",
+      "reason": "A prior popliteal sac between semimembranosus and medial gastrocnemius has partly collapsed as fluid tracks into the calf. The veins remain patent, supporting ruptured Baker cyst."
+    },
+    {
+      "id": "q1498",
+      "selected": "A",
+      "reason": "External rotation and a positive proximal squeeze localize to the distal tibiofibular syndesmosis. Its anterior stabilizer is the anterior inferior tibiofibular ligament."
+    },
+    {
+      "id": "q1499",
+      "selected": "B",
+      "reason": "Continuity equates stroke volume to area times VTI. Effective area = 3.0 × 18/72 = 0.75 cm²."
+    },
+    {
+      "id": "q1500",
+      "selected": "B",
+      "reason": "Increased mesenteric flow and little heart-rate compensation during carbohydrate-triggered hypotension support splanchnic vasodilation inadequately offset by autonomic reflexes."
+    },
+    {
+      "id": "q1501",
+      "selected": "C",
+      "reason": "The recording shows alternating-polarity ventricular complexes during exertion. Adrenergic syncope, a normal resting QT and a structurally normal heart support CPVT."
+    },
+    {
+      "id": "q1502",
+      "selected": "A",
+      "reason": "The acute fall in filtration reduces creatinine excretion. A finite distribution volume means plasma creatinine rises over time as it accumulates toward a new steady state."
+    },
+    {
+      "id": "q1503",
+      "selected": "D",
+      "reason": "The lost initial intracellular accumulation with blood-side exposure, coupled with normal luminal efflux after preloading, identifies impaired basolateral uptake."
+    },
+    {
+      "id": "q1504",
+      "selected": "A",
+      "reason": "Early equilibration means individual blood volumes leave at the alveolar partial pressure. Increasing delivery of fresh gas-poor blood increases uptake per minute."
+    },
+    {
+      "id": "q1505",
+      "selected": "B",
+      "reason": "At bicarbonate of 12, expected PaCO₂ by Winter's formula is 26 ± 2 mm Hg. The measured 40 exceeds the compensatory range, identifying concomitant respiratory acidosis."
+    },
+    {
+      "id": "q1506",
+      "selected": "A",
+      "reason": "Fixed expiratory flow loss and air trapping without volume loss or anastomotic narrowing suggest small-airway obliteration by concentric bronchiolar fibrosis in chronic lung allograft dysfunction."
+    },
+    {
+      "id": "q1507",
+      "selected": "A",
+      "reason": "A mobile elongated nonshadowing biliary structure with bright walls and a central dark line in an endemic setting is an adult Ascaris worm."
+    },
+    {
+      "id": "q1508",
+      "selected": "B",
+      "reason": "Long-term stores of retinyl esters concentrate in the lipid droplets of hepatic stellate cells in the space of Disse."
+    },
+    {
+      "id": "q1509",
+      "selected": "C",
+      "reason": "At 30 minutes the graph reads 29 mmol/L in venous blood and 24 in arterial blood, so the difference is +5. Gastric parietal cells generate acid for luminal secretion while exporting the bicarbonate across the basolateral chloride exchanger, producing an alkaline tide."
+    },
+    {
+      "id": "q1510",
+      "selected": "C",
+      "reason": "The duct contains branching epithelial projections surrounding pink connective-tissue cores with small vessels. A central intraductal papilloma accounts for the vascular nodule, retained myoepithelium and bloody discharge from one duct."
+    },
+    {
+      "id": "q1511",
+      "selected": "A",
+      "reason": "Follicular growth without ovulation yields estrogen stimulation without luteal progesterone. The disordered proliferative lining then sheds irregularly."
+    },
+    {
+      "id": "q1512",
+      "selected": "B",
+      "reason": "Asymptomatic meal-dependent fructosuria with normal hepatic testing fits deficient hepatic fructokinase-mediated phosphorylation, rather than aldolase B deficiency."
+    },
+    {
+      "id": "q1513",
+      "selected": "C",
+      "reason": "Acute loss of ACTH precedes atrophy of ACTH-dependent adrenal cortex. Exogenous ACTH can still stimulate cortisol early after pituitary surgery."
+    },
+    {
+      "id": "q1514",
+      "selected": "A",
+      "reason": "Methimazole can cause abrupt severe isolated granulocyte loss, presenting with fever, pharyngitis and mucosal ulcers while other lineages remain preserved."
+    },
+    {
+      "id": "q1515",
+      "selected": "A",
+      "reason": "Choriocarcinoma has malignant mononuclear and multinucleated trophoblast without chorionic villi, which remain a defining feature of invasive mole."
+    },
+    {
+      "id": "q1516",
+      "selected": "D",
+      "reason": "Meal macronutrients provide 320 + 100 + 180 = 600 kcal. Ethanol adds 28 × 7 = 196 kcal, giving 796 kcal."
+    },
+    {
+      "id": "q1517",
+      "selected": "E",
+      "reason": "Exudative febrile pharyngitis, rough blanching rash, accent in flexures and strawberry tongue indicate group A streptococcal scarlet fever."
+    },
+    {
+      "id": "q1518",
+      "selected": "C",
+      "reason": "The recipient's posttransplant leukocytes are donor-derived, whereas cultured dermal fibroblasts are an appropriate source of recipient constitutional DNA."
+    },
+    {
+      "id": "q1519",
+      "selected": "B",
+      "reason": "Inhibiting an endothelial exporter increases delivery to brain despite matched blood exposure and flow. An exporter on the blood-facing surface normally returns drug from endothelium to capillary blood, limiting entry into brain tissue."
+    },
+    {
+      "id": "q1520",
+      "selected": "B",
+      "reason": "Population weights are 0.2 and 0.8. The weighted prevalence equals 0.2 × 40% + 0.8 × 10% = 16%."
+    },
+    {
+      "id": "q1521",
+      "selected": "A",
+      "reason": "Death with a functioning graft precludes a subsequent observed graft failure. The real-world cumulative incidence treats death as a competing event."
+    },
+    {
+      "id": "q1522",
+      "selected": "D",
+      "reason": "Validate the reported pain and relief. Placebo assignment in one patient does not identify why symptoms changed or establish that the pain was imagined."
+    },
+    {
+      "id": "q1523",
+      "selected": "C",
+      "reason": "The patient withdraws permission to discuss sensitive details in the roommate's presence. Pause and offer a private setting or later visit that fits the patient's wishes."
+    },
+    {
+      "id": "q1524",
+      "selected": "B",
+      "reason": "The response explains the reason for consulting the reference, completes a specific check before starting medication, and promises to discuss the prescribing implications with the patient."
+    }
+  ]
+}

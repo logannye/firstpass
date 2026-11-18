@@ -5202,6 +5202,111 @@ function testRanks1484() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="416" height="217" viewBox="0 0 416 217" role="img" aria-label="Scores in three cases are 2, 5, and 7. Scores in three controls are 1, 4, and 6."><rect width="416" height="217" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#263b49"><text x="18" y="24" font-weight="bold" font-size="15">Scores among verified cases and controls</text>' + row + '<path d="M94 152h245" stroke="#73838b"/>' + [0, 1, 2, 3, 4, 5, 6, 7].map(v => '<path d="M' + x(v) + ' 152v5" stroke="#73838b"/><text x="' + x(v) + '" y="174" text-anchor="middle">' + v + '</text>').join('') + '<text x="217" y="198" text-anchor="middle">Test score</text></g></svg>';
 }
 
+function reflexRecruit1524() {
+  const b = [text(222, 18, 'Soleus responses to graded stimulation', {
+      size: 14,
+      bold: true
+    })],
+    x = v => 67 + 2.98 * v,
+    y = v => 161 - 1.09 * v;
+  b.push(line(67, 43, 67, 161), line(67, 161, 368, 161), text(15, 103, 'Peak amplitude (% of max M)', {
+    rotate: -90,
+    size: 10
+  }));
+  for (const z of [0, 50, 100]) b.push(line(64, y(z), 67, y(z)), text(58, y(z) + 3, String(z), {
+    anchor: 'end',
+    size: 10
+  }));
+  const h = [[0, 0], [8, 0], [16, 15], [27, 48], [38, 58], [48, 51], [60, 33], [72, 16], [85, 4], [100, 0]],
+    m = [[0, 0], [25, 0], [34, 3], [44, 14], [55, 42], [65, 69], [75, 87], [90, 98], [100, 100]];
+  b.push(smooth(h.map(([a, v]) => [x(a), y(v)]), {
+    w: 2
+  }), smooth(m.map(([a, v]) => [x(a), y(v)]), {
+    w: 2,
+    dash: '5 3'
+  }), text(218, 179, 'Stimulus intensity →', {
+    size: 11
+  }));
+  b.push(line(88, 193, 111, 193), text(115, 196, 'Long latency', {
+    anchor: 'start',
+    size: 10
+  }), line(223, 193, 246, 193, {
+    dash: '5 3'
+  }), text(250, 196, 'Short latency', {
+    anchor: 'start',
+    size: 10
+  }));
+  return doc(404, 209, b);
+}
+function nocturnal1524() {
+  const b = [text(244, 17, 'Scalp electroencephalogram excerpt', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 25 + 52 * t,
+    pts = [];
+  for (let j = 0; j < 2700; j++) {
+    const t = j / 300,
+      bg = 1.9 * Math.sin(2 * Math.PI * 5.1 * t) + 1.25 * Math.sin(2 * Math.PI * 3.6 * t + .3) + .8 * Math.sin(2 * Math.PI * 7.6 * t + .7),
+      amp = 12 * Math.exp(-(((t - 2.5) / .36) ** 2)),
+      k = 40 * Math.exp(-(((t - 6.02) / .13) ** 2)) - 21 * Math.exp(-(((t - 6.3) / .25) ** 2));
+    pts.push([x(t), 76 + bg - amp * Math.sin(2 * Math.PI * 13 * t) - k]);
+  }
+  b.push(path(pts, {
+    w: 1.1
+  }), line(x(0), 114, x(9), 114));
+  for (const z of [0, 2, 4, 6, 8]) b.push(line(x(z), 114, x(z), 117), text(x(z), 129, String(z), {
+    size: 9
+  }));
+  b.push(text(247, 146, 'Time (s)', {
+    size: 11
+  }));
+  return doc(509, 157, b);
+}
+
+function exerciseRhythm1524() {
+  const b = [text(230, 18, 'Single-lead tracing during exertion', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 26 + 113 * t,
+    pts = [];
+  for (let j = 0; j <= 1500; j++) {
+    const t = j / 375;
+    let v = 0;
+    for (let i = 0; i < 13; i++) {
+      const center = .17 + .322 * i,
+        sg = i % 2 === 0 ? 1 : -1,
+        g = (off, s) => Math.exp(-((t - center - off) ** 2) / (2 * s * s));
+      v += sg * (46 * g(0, .026) - 14 * g(.058, .022) + 4 * g(.185, .050));
+    }
+    pts.push([x(t), 84 - v]);
+  }
+  b.push(path(pts, {
+    w: 1.6
+  }), line(x(0), 146, x(4), 146));
+  for (let j = 0; j <= 4; j++) b.push(line(x(j), 146, x(j), 150), text(x(j), 164, String(j), {
+    size: 10
+  }));
+  b.push(text(243, 179, 'Time (s)', {
+    size: 11
+  }));
+  return doc(498, 192, b);
+}
+
+function gastricBlood1524() {
+  const x = t => 61 + 4.2 * t,
+    y = v => 185 - 18 * (v - 22),
+    axis = [22, 24, 26, 28, 30].map(v => '<path d="M61 ' + y(v) + 'h259" stroke="#dce4e8"/><text x="51" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('') + [0, 15, 30, 45, 60].map(t => '<text x="' + x(t) + '" y="208" text-anchor="middle">' + t + '</text>').join('');
+  const tr = (vs, c) => '<path d="' + vs.map((v, i) => (i ? 'L' : 'M') + x(i * 15) + ' ' + y(v)).join(' ') + '" fill="none" stroke="' + c + '" stroke-width="2.5"/>' + vs.map((v, i) => '<circle cx="' + x(i * 15) + '" cy="' + y(v) + '" r="3" fill="' + c + '"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="442" height="241" viewBox="0 0 442 241" role="img" aria-label="Arterial bicarbonate stays at 24 mmol/L. Gastric venous bicarbonate goes from 24 to 27, 29, 27 and 25 mmol/L at 0, 15, 30, 45 and 60 minutes."><rect width="442" height="241" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#253947"><text x="14" y="22" font-size="15" font-weight="bold">Blood bicarbonate around a test meal (mmol/L)</text>' + axis + tr([24, 24, 24, 24, 24], '#9c6744') + tr([24, 27, 29, 27, 25], '#42688b') + '<text x="324" y="134">Gastric vein</text><text x="324" y="156">Artery</text><text x="192" y="231" text-anchor="middle">Minutes after meal</text></g></svg>';
+}
+
+function surveySample1524() {
+  const casebox = (x, y, a, b, c) => '<rect x="' + x + '" y="' + y + '" width="154" height="107" rx="4" fill="' + c + '" stroke="#657d8c"/><text x="' + (x + 77) + '" y="' + (y + 23) + '" text-anchor="middle" font-weight="bold">' + a + '</text><text x="' + (x + 77) + '" y="' + (y + 53) + '" text-anchor="middle">' + b + '</text><text x="' + (x + 77) + '" y="' + (y + 79) + '" text-anchor="middle">' + (a === 'District 1' ? '40 positive of 100' : '10 positive of 100') + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="420" height="197" viewBox="0 0 420 197" role="img" aria-label="District 1 has 1,000 residents with 40 of a sample of 100 positive. District 2 has 4,000 residents with 10 of a sample of 100 positive."><rect width="420" height="197" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#253b48"><text x="210" y="26" text-anchor="middle" font-weight="bold" font-size="15">Population and stratified survey results</text>' + casebox(42, 49, 'District 1', '1,000 residents', '#e3ebf1') + casebox(221, 49, 'District 2', '4,000 residents', '#e9ece4') + '<text x="210" y="180" text-anchor="middle">Simple random sample within each district</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -5405,6 +5510,11 @@ export const FIGURES = {
   'q1469-meal-tracing.svg': gastricAdaptation1484,
   'q1478-transcript-traces.svg': rnaChase1484,
   'q1480-score-distributions.svg': testRanks1484,
+  'q1490-neuromuscular-responses.svg': reflexRecruit1524,
+  'q1493-nocturnal-recording.svg': nocturnal1524,
+  'q1501-exertional-rhythm.svg': exerciseRhythm1524,
+  'q1509-gastric-blood.svg': gastricBlood1524,
+  'q1520-survey-counts.svg': surveySample1524,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

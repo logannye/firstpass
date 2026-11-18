@@ -11870,5 +11870,325 @@
   "diagnosis": "Distinguishing reported illness onset from observed findings on a work note",
   "concept": "Provide accurate certification of the visit and a clearly attributed earlier symptom history without falsely backdating an examination",
   "asks": "physician response"
+ },
+ {
+  "id": "q1485",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Biotinidase deficiency and biotin recycling in infancy",
+  "concept": "Differentiate release of amide-bound biotin from its subsequent attachment to apocarboxylases",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1486",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bombay red-cell phenotype",
+  "concept": "Infer absence of the precursor for A and B antigen when apparent group O cells lack H and serum reacts with usual O donor cells",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1487",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary cytomegalovirus mononucleosis in an immunocompetent adult",
+  "concept": "Distinguish heterophile-negative mononucleosis with minimal pharyngitis and past EBV serology from remote EBV and acute HIV",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1488",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Erythrocyte glutathione reductase activation during riboflavin depletion",
+  "concept": "Interpret correction of a flavoprotein assay by added FAD as an index of cofactor undersaturation during low riboflavin intake",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1489",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Nodular lymphocyte-predominant Hodgkin lymphoma",
+  "concept": "Recognize a nodular B-cell neoplasm with scattered lobulated LP cells retaining a strong mature B-cell phenotype",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1490",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antidromic collision during H-reflex testing",
+  "concept": "Explain loss of a late spinal reflex response as a shorter latency direct motor response grows with graded peripheral stimulation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1491",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Superior semicircular canal dehiscence syndrome",
+  "concept": "Distinguish a third-window disorder from positional vertigo and middle-ear disease using reproducible sound or pressure symptoms and enhanced vestibular responses",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1492",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bilateral corticobulbar tract dysfunction",
+  "concept": "Localize spastic dysarthria, pathologic emotional expression and brisk jaw jerk without tongue atrophy to bilateral supranuclear injury",
+  "asks": "localization"
+ },
+ {
+  "id": "q1493",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Electrographic identification of N2 sleep",
+  "concept": "Interpret a brief waxing-and-waning fast EEG burst and isolated high-amplitude biphasic transient in the absence of REM eye movements",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1494",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interhemispheric transfer after callosotomy",
+  "concept": "Distinguish preserved right-hemisphere visual and tactile matching from failed transfer of left-field information to dominant naming networks",
+  "asks": "localization"
+ },
+ {
+  "id": "q1495",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Correction of apparent protein digestibility for endogenous fecal nitrogen",
+  "concept": "Separate dietary from endogenous nitrogen in feces before calculating true digestibility of a protein source",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1496",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Localized cutaneous erysipeloid",
+  "concept": "Distinguish Erysipelothrix infection from other aquatic or occupational hand lesions by a slowly advancing painful violaceous plaque without suppuration",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1497",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Ruptured popliteal cyst mimicking deep venous thrombosis",
+  "concept": "Identify dissection of synovial fluid into the calf from a characteristic posteromedial bursal origin",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1498",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Anterior inferior tibiofibular ligament injury",
+  "concept": "Localize pain above the ankle mortise after external rotation to the anterior tibiofibular syndesmosis instead of the lateral or medial ankle collateral ligaments",
+  "asks": "localization"
+ },
+ {
+  "id": "q1499",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Aortic valve area by continuity equation",
+  "concept": "Use conservation of ejected volume across the LV outflow tract and a stenotic aortic valve to calculate effective orifice area",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1500",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postprandial hypotension during autonomic failure",
+  "concept": "Infer inadequate sympathetic compensation for meal-associated splanchnic vasodilation when blood pressure falls after oral nutrient delivery",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1501",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Catecholaminergic polymorphic ventricular tachycardia",
+  "concept": "Distinguish exercise-triggered bidirectional ventricular tachycardia in a structurally normal heart from long-QT syndromes and fixed substrate arrhythmia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1502",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nonsteady creatinine after abrupt reduction in filtration",
+  "concept": "Explain why a small initial rise in serum creatinine can underestimate an acute GFR drop despite stable production and volume",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1503",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Basolateral uptake of penicillin during proximal organic anion secretion",
+  "concept": "Locate the inhibited step on the blood-facing surface by combining directional tubular transport with reduced initial intracellular drug accumulation",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1504",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Perfusion-limited uptake of a rapidly equilibrating test gas",
+  "concept": "Distinguish flow-dependent transport from membrane diffusion limitation by early equilibration along the pulmonary capillary",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1505",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inadequate ventilatory compensation in metabolic acidosis",
+  "concept": "Compare measured PaCO2 with the value expected for a low bicarbonate to identify concomitant respiratory acidosis even when PaCO2 lies within the usual reference interval",
+  "asks": "acid-base interpretation"
+ },
+ {
+  "id": "q1506",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Constrictive bronchiolitis in obstructive lung allograft dysfunction",
+  "concept": "Link serial fixed obstructive physiology and expiratory air trapping after transplantation to fibrosis of small conducting airways",
+  "asks": "anatomic lesion"
+ },
+ {
+  "id": "q1507",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Biliary ascariasis producing intermittent obstruction",
+  "concept": "Recognize a moving tubular intraductal structure during episodes of biliary pain in a patient from a region with intestinal roundworm infection",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1508",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Long-term vitamin A stores in hepatic stellate cells",
+  "concept": "Identify the perisinusoidal cell retaining dietary retinoid as neutral-lipid droplets after initial intestinal and hepatic transport",
+  "asks": "nutrient storage"
+ },
+ {
+  "id": "q1509",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gastric venous alkaline tide after acid secretion",
+  "concept": "Use paired arterial and gastric venous responses to quantify the venous bicarbonate excess and identify transport at the blood-facing parietal cell membrane",
+  "asks": "paired blood and epithelial response"
+ },
+ {
+  "id": "q1510",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Solitary intraductal papilloma of the breast",
+  "concept": "Identify true fibrovascular papillae in a major duct together with benign epithelial and myoepithelial layers in a patient with spontaneous single-duct discharge",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1511",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Prolonged proliferative endometrium during anovulatory bleeding",
+  "concept": "Infer lack of cyclic luteal progesterone when follicles develop without ovulation and an estrogen-stimulated endometrium sheds irregularly",
+  "asks": "hormonal mechanism"
+ },
+ {
+  "id": "q1512",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Essential fructosuria after dietary fructose intake",
+  "concept": "Differentiate a benign failure to phosphorylate dietary fructose from phosphate trapping in aldolase B deficiency and glucose spillover",
+  "asks": "nutrient metabolism mechanism"
+ },
+ {
+  "id": "q1513",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Preserved early adrenal response in abrupt central ACTH deficiency",
+  "concept": "Explain transiently normal stimulation by exogenous ACTH soon after pituitary injury despite very low basal ACTH and cortisol",
+  "asks": "axis interpretation"
+ },
+ {
+  "id": "q1514",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective agranulocytosis during methimazole therapy",
+  "concept": "Connect acute infectious symptoms and an isolated profound neutrophil deficit to a serious thionamide adverse effect",
+  "asks": "drug effect"
+ },
+ {
+  "id": "q1515",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Gestational choriocarcinoma without villous architecture",
+  "concept": "Distinguish malignant trophoblast without chorionic villi and early pulmonary bloodborne metastasis from invasive hydatidiform mole",
+  "asks": "pathologic feature"
+ },
+ {
+  "id": "q1516",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Accounting for energy supplied by dietary ethanol",
+  "concept": "Calculate energy missing from a macronutrient-only record when the intake also includes a measured amount of ethanol",
+  "asks": "food energy calculation"
+ },
+ {
+  "id": "q1517",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Scarlet fever accompanying streptococcal pharyngitis",
+  "concept": "Integrate the temporal sequence of pharyngitis and fine flexurally accentuated eruption with oral findings to distinguish scarlet fever from other childhood exanthems",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1518",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Donor hematopoietic chimerism after stem cell transplantation",
+  "concept": "Select a recipient-derived tissue for constitutional genotyping when blood leukocytes carry a donor genotype after allogeneic transplantation",
+  "asks": "specimen interpretation"
+ },
+ {
+  "id": "q1519",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Directional drug transport at the blood-brain barrier",
+  "concept": "Localize an endothelial drug exporter using a selective transport inhibitor and brain PET measurements corrected for the arterial input",
+  "asks": "transport mechanism"
+ },
+ {
+  "id": "q1520",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Estimating population prevalence from a disproportionate stratified sample",
+  "concept": "Weight district-specific sample prevalence by source district size when equal numbers were sampled from unequally sized populations",
+  "asks": "prevalence estimate"
+ },
+ {
+  "id": "q1521",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Death before graft failure as a competing event",
+  "concept": "Classify death with a functioning graft correctly when estimating the real-world absolute probability of subsequent graft failure",
+  "asks": "cohort outcome interpretation"
+ },
+ {
+  "id": "q1522",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing symptom improvement in a placebo group",
+  "concept": "Acknowledge improvement as a real experience while explaining why an individual course cannot identify which component of trial participation caused it",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1523",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Restoring privacy during a telemedicine visit",
+  "concept": "Respond to a patient’s loss of privacy on video by pausing sensitive discussion and offering a safe patient-chosen alternative",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1524",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Communicating uncertainty when verifying a clinical detail",
+  "concept": "Explain why a point requires verification, check a reliable reference and give a specific plan for conveying the answer",
+  "asks": "physician response"
  }
 ]
