@@ -9310,5 +9310,325 @@
   "diagnosis": "Limiting an employer letter to an authorized functional accommodation",
   "concept": "Document the work limitation and its expected duration within the patient’s authorization while keeping an unnecessary diagnosis confidential",
   "asks": "physician response"
+ },
+ {
+  "id": "q1165",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diluted infant formula and acute hyponatremia",
+  "concept": "An excessive water-to-solute ratio in formula decreases serum sodium and osmolality in a young infant",
+  "asks": "finding"
+ },
+ {
+  "id": "q1166",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antifibrinolytic action after clot formation",
+  "concept": "Distinguish stabilization of deposited fibrin from accelerated formation by paired time courses of clot turbidity",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q1167",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Posttransfusion purpura",
+  "concept": "Recognize severe delayed isolated thrombocytopenia after red-cell transfusion in a previously sensitized recipient",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1168",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Dengue with plasma leakage",
+  "concept": "Use rising hematocrit and new effusions at defervescence to distinguish dengue from other travel-associated febrile diseases",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1169",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Neutralization of dabigatran",
+  "concept": "Identify direct sequestration of a thrombin inhibitor after kidney injury prolongs exposure",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q1170",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Catabolic decompensation in maple syrup urine disease",
+  "concept": "Identify endogenous protein as the source of excess leucine during intercurrent illness when dietary leucine intake is low",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1171",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vertical diplopia from traumatic fourth nerve palsy",
+  "concept": "Select the extraocular muscle whose loss impairs depression in adduction and worsens vertical separation on ipsilateral head tilt",
+  "asks": "structure"
+ },
+ {
+  "id": "q1172",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Unilateral tactile agnosia with intact primary sensation",
+  "concept": "Localize loss of object recognition by touch to the contralateral parietal association cortex after excluding impaired elementary sensation or naming",
+  "asks": "structure"
+ },
+ {
+  "id": "q1173",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localization using the acoustic reflex",
+  "concept": "Identify an efferent deficit on the probe side when stimulating either normal-hearing ear produces contraction on the opposite side only",
+  "asks": "structure"
+ },
+ {
+  "id": "q1174",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Distal radial rim fracture-dislocation",
+  "concept": "Distinguish an articular distal radial rim fragment moving with the carpus from extra-articular metaphyseal and isolated carpal injuries",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1175",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inclusion body myositis",
+  "concept": "Recognize asymmetric deep finger flexor and knee extensor weakness with inflammatory and vacuolar muscle changes",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1176",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Loss of muscle perfusion in acute compartment syndrome",
+  "concept": "Explain why rising tissue and venous pressure can compromise microvascular perfusion while distal arterial pulses remain palpable",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1177",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical extension block after a meniscal tear",
+  "concept": "Use joint-line signs, pivot injury and a fixed passive extension block to identify a displaced meniscal fragment",
+  "asks": "structure"
+ },
+ {
+  "id": "q1178",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary tyramine during irreversible monoamine oxidase inhibition",
+  "concept": "Trace a pressor response after ingestion of aged food to displacement of norepinephrine from sympathetic terminals",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1179",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rate correction of ventricular repolarization time",
+  "concept": "Use measured QT and RR intervals from two rhythm tracings to compare Bazett-corrected QT despite a shorter raw QT",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1180",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pregnancy-associated spontaneous coronary artery dissection",
+  "concept": "Identify coronary intramural hematoma compressing the true lumen in a young postpartum patient with infarction",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1181",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Left atrial pressure after acute mitral regurgitation",
+  "concept": "Use the cardiac phase of a newly prominent atrial pressure wave to infer regurgitant flow across the mitral valve",
+  "asks": "finding"
+ },
+ {
+  "id": "q1182",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Pulmonary and cutaneous blastomycosis",
+  "concept": "Identify the endemic mycosis associated with suppurative lung and skin disease and broad-based yeast buds",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1183",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Solute-free water clearance",
+  "concept": "Calculate signed free-water clearance from urine flow and osmolality and mean plasma osmolality",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1184",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Meal timing of a phosphate-binding polymer",
+  "concept": "Relate meal-dependent efficacy of sevelamer to direct binding of dietary phosphate before absorption",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1185",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glomerular source of hematuria",
+  "concept": "Use acanthocytic urine erythrocytes and erythrocyte casts to localize bleeding upstream of the renal tubule to glomerular capillaries",
+  "asks": "anatomic localization"
+ },
+ {
+  "id": "q1186",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Exercise-induced laryngeal obstruction",
+  "concept": "Transient inspiratory symptoms at peak exertion with reversible laryngeal narrowing distinguish inducible laryngeal obstruction from lower-airway disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1187",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Measurement of apparent dietary fat absorption",
+  "concept": "Compare the total amount of dietary fat ingested with total fecal fat excreted over the same defined interval",
+  "asks": "nutrient balance"
+ },
+ {
+  "id": "q1188",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Wall involvement in acute appendiceal inflammation",
+  "concept": "Identify acute gland injury in the field and the finding in deeper sections that establishes muscular wall involvement",
+  "asks": "paired tissue findings"
+ },
+ {
+  "id": "q1189",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cyclosporiasis",
+  "concept": "Relapsing watery diarrhea and round variably acid-fast stool oocysts measuring 8–10 µm support Cyclospora infection",
+  "asks": "causal agent"
+ },
+ {
+  "id": "q1190",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Discordant histology and serum alpha-fetoprotein in testicular germ cell cancer",
+  "concept": "Integrate seminomatous morphology and markedly elevated alpha-fetoprotein to infer an additional nonseminomatous component",
+  "asks": "paired pathologic inference"
+ },
+ {
+  "id": "q1191",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Calcium supplementation and oral thyroxine replacement",
+  "concept": "Taking a calcium supplement simultaneously with oral levothyroxine lowers intestinal drug availability and can raise TSH",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1192",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glucocorticoid-remediable aldosteronism",
+  "concept": "Suppression of aldosterone after reducing ACTH in familial low-renin hypertension indicates aldosterone synthase expression under ACTH-responsive transcriptional control",
+  "asks": "regulatory mechanism"
+ },
+ {
+  "id": "q1193",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Familial resistance to thyroid hormone beta",
+  "concept": "Genuinely elevated free thyroid hormones with an inappropriately normal TSH across affected relatives indicate reduced negative feedback sensitivity",
+  "asks": "feedback abnormality"
+ },
+ {
+  "id": "q1194",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proteolytic maturation of proinsulin",
+  "concept": "Intracellular cleavage of proinsulin in maturing secretory granules releases insulin and C-peptide before their exocytosis",
+  "asks": "subcellular site"
+ },
+ {
+  "id": "q1195",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Localized peptide-derived amyloid in medullary thyroid carcinoma",
+  "concept": "Identify the local secretory precursor of stromal amyloid in a thyroid neuroendocrine tumor rather than a systemic amyloid precursor",
+  "asks": "deposited protein"
+ },
+ {
+  "id": "q1196",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Diet during nitisinone treatment of hereditary tyrosinemia I",
+  "concept": "An upstream drug block lowers toxic downstream metabolites but increases tyrosine, making dietary tyrosine and its precursor phenylalanine relevant",
+  "asks": "nutritional rationale"
+ },
+ {
+  "id": "q1197",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chikungunya with persistent inflammatory arthralgia",
+  "concept": "Prominent symmetric distal joint inflammation persisting after an acute febrile exanthem supports chikungunya over related travel illnesses",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1198",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postzygotic mosaicism in localized tissue overgrowth",
+  "concept": "Different proportions of a variant among tissues derived from one individual support a postzygotic event in a subset of cell lineages",
+  "asks": "genetic mechanism"
+ },
+ {
+  "id": "q1199",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Extracellular uptake of a secreted lysosomal hydrolase",
+  "concept": "Specific competition by mannose-6-phosphate identifies receptor-mediated endocytosis that permits cross-correction of enzyme-deficient fibroblasts",
+  "asks": "transport mechanism"
+ },
+ {
+  "id": "q1200",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Reversal of a crude hospital comparison after risk stratification",
+  "concept": "An unequal distribution of higher-risk patients can reverse the direction of a crude outcome association relative to both stratum-specific comparisons",
+  "asks": "data interpretation"
+ },
+ {
+  "id": "q1201",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Combined sensitivity of two tests used in parallel",
+  "concept": "Under conditional independence, one minus the product of two false-negative probabilities gives sensitivity when either positive result defines screen positivity",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1202",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Eliciting individual preferences for blood fractions",
+  "concept": "Ask the individual adult about the specific products and procedures they accept and document those wishes for the team",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1203",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Accessible prescription labels for a patient with low vision",
+  "concept": "Collaborate on a usable accessible label and verify identification of medicines without unnecessarily replacing the patient’s independence",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1204",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Assigning follow-up of a result pending at discharge",
+  "concept": "Establish a named clinician to review a pending result and contact the patient, with a clear expected time and fallback if the contact does not occur",
+  "asks": "physician response"
  }
 ]

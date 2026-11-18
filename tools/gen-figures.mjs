@@ -4096,6 +4096,146 @@ function familyTransmissions1164() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="462" height="248" viewBox="0 0 462 248" role="img" aria-label="Father V/180 and +/192. Children inherit V/180, +/192, V/180, +/192, V/180, +/180, +/192 and V/180."><rect width="462" height="248" fill="white"/><g fill="#253b47" font-family="Arial,sans-serif"><text x="231" y="26" text-anchor="middle" font-size="16" font-weight="bold">Paternal allele and marker in each transmission</text><rect x="104" y="45" width="254" height="52" rx="4" fill="#e4edf0" stroke="#758f9a"/><text x="231" y="65" text-anchor="middle" font-size="13">Father’s original combinations</text><text x="231" y="86" text-anchor="middle" font-family="monospace" font-size="15">V/180 and +/192</text><path d="M231 97v21M44 118H415" fill="none" stroke="#59707b"/>' + items + '<text x="231" y="221" text-anchor="middle" font-size="12">V = sequence variant  ·  + = usual allele  ·  number = marker length in bases</text></g></svg>';
 }
 
+function plasmaTime1204() {
+  const b = [],
+    x = t => 65 + t * 39,
+    y = v => 190 - v * 128;
+  b.push(text(237, 19, 'Clot formation and dissolution', {
+    size: 15,
+    bold: true
+  }), line(65, 44, 65, 190), line(65, 190, 410, 190));
+  for (const t of [0, 2, 4, 6, 8]) b.push(line(x(t), 190, x(t), 195), text(x(t), 210, String(t), {
+    size: 11
+  }));
+  for (const v of [0, .5, 1]) b.push(line(60, y(v), 65, y(v)), text(54, y(v) + 4, String(v), {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(text(15, 118, 'Optical density', {
+    rotate: -90,
+    size: 12
+  }), text(235, 230, 'Time (min)', {
+    size: 12
+  }), line(x(4), 52, x(4), 187, {
+    dash: '2 4',
+    w: 1
+  }), text(x(4), 43, 'Activator added', {
+    size: 12
+  }));
+  for (const drug of [true, false]) {
+    const points = [];
+    for (let j = 0; j <= 86; j++) {
+      const t = j / 10,
+        formed = Math.min(1, Math.max(0, (t - .4) / 1.9));
+      const v = t < 4 ? .04 + .94 * formed * formed * (3 - 2 * formed) : .04 + .94 * Math.exp(-(drug ? .021 : .72) * (t - 4));
+      points.push([x(t), y(v)]);
+    }
+    const d = points.map(([a, c], i) => (i ? 'L' : 'M') + n(a) + ' ' + n(c)).join(' ');
+    b.push('<path d="' + d + '" fill="none" stroke="#111" stroke-width="2.2"' + (drug ? '' : ' stroke-dasharray="6 4"') + '/>');
+  }
+  b.push(line(110, 248, 140, 248, {
+    w: 2
+  }), text(147, 252, 'Drug', {
+    anchor: 'start',
+    size: 12
+  }), line(237, 248, 267, 248, {
+    w: 2,
+    dash: '6 4'
+  }), text(274, 252, 'Vehicle', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(438, 266, b);
+}
+
+function repolarizationIntervals1204() {
+  const b = [],
+    x = t => 122 + t * .64;
+  b.push(text(239, 20, 'Electrocardiographic intervals', {
+    bold: true,
+    size: 15
+  }));
+  for (const [y, end, rr, which] of [[98, 400, '1.00', 1], [196, 360, '0.64', 2]]) {
+    b.push(text(97, y - 17, 'Recording ' + which, {
+      size: 12,
+      bold: true,
+      anchor: 'end'
+    }), text(97, y + 1, 'RR = ' + rr + ' s', {
+      size: 12,
+      anchor: 'end'
+    }));
+    for (let t = 0; t <= 440; t += 40) b.push(line(x(t), y - 45, x(t), y + 20, {
+      w: .6,
+      stroke: '#ccc'
+    }));
+    b.push(path([[-20, 0], [0, 0], [7, 4], [15, -35], [25, 12], [34, 0], [end - 157, 0], [end - 129, -2], [end - 104, -9], [end - 83, -18], [end - 67, -22], [end - 50, -18], [end - 30, -9], [end - 12, -2], [end, 0], [440, 0]].map(([t, dy]) => [x(t), y + dy]), {
+      w: 2
+    }));
+    b.push(line(x(0), y + 20, x(440), y + 20, {
+      w: 1
+    }));
+    for (const t of [0, 80, 160, 240, 320, 400]) b.push(line(x(t), y + 20, x(t), y + 24), text(x(t), y + 37, String(t), {
+      size: 10
+    }));
+  }
+  b.push(text(260, 256, 'Time from QRS onset (ms)', {
+    size: 12
+  }));
+  return doc(444, 275, b);
+}
+function atrialPressure1204() {
+  const b = [],
+    x = t => 67 + 360 * t,
+    y = p => 194 - 3.7 * p;
+  b.push(text(247, 19, 'Left atrial pressure', {
+    size: 15,
+    bold: true
+  }), rect(x(.25), 37, x(.64) - x(.25), 157, {
+    fill: '#eee',
+    stroke: 'none',
+    w: 0
+  }), text(x(.445), 52, 'Ventricular systole', {
+    size: 11
+  }));
+  b.push(line(x(0), 37, x(0), 194), line(x(0), 194, x(1), 194), text(18, 121, 'Pressure (mm Hg)', {
+    rotate: -90,
+    size: 12
+  }));
+  for (let p = 0; p <= 40; p += 10) b.push(line(62, y(p), 67, y(p)), text(55, y(p) + 4, String(p), {
+    size: 11,
+    anchor: 'end'
+  }));
+  for (const later of [false, true]) {
+    const vals = later ? [[0, 10], [.08, 10], [.14, 13], [.2, 10], [.25, 11], [.31, 12], [.43, 18], [.53, 26], [.625, 35], [.65, 32], [.70, 19], [.75, 12], [.81, 10], [1, 10]] : [[0, 7], [.08, 7], [.14, 11], [.2, 8], [.25, 9], [.30, 10], [.38, 7], [.46, 7.5], [.55, 9], [.635, 11], [.69, 8], [.77, 7], [1, 7]];
+    const d = vals.map(([t, p], i) => (i ? 'L' : 'M') + n(x(t)) + ' ' + n(y(p))).join(' ');
+    b.push('<path d="' + d + '" fill="none" stroke="#111" stroke-width="2"' + (later ? '' : ' stroke-dasharray="6 4"') + '/>');
+  }
+  b.push(text(246, 217, 'Time through one cardiac cycle', {
+    size: 12
+  }), line(111, 237, 139, 237, {
+    dash: '6 4',
+    w: 2
+  }), text(146, 242, 'Before', {
+    anchor: 'start',
+    size: 12
+  }), line(248, 237, 276, 237, {
+    w: 2
+  }), text(283, 242, 'After', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(455, 260, b);
+}
+
+function outcomesByBaseline1204() {
+  const groups = [['Lower-risk admissions', '18 / 20', '68 / 80'], ['Higher-risk admissions', '48 / 80', '10 / 20']];
+  const grid = groups.map(([title, a, b], i) => {
+    const y = 100 + 47 * i;
+    return '<rect x="15" y="' + (y - 23) + '" width="443" height="46" fill="' + (i ? '#f0f4f5' : '#ffffff') + '"/><text x="24" y="' + (y + 5) + '">' + title + '</text><text x="305" y="' + (y + 5) + '" text-anchor="middle">' + a + '</text><text x="405" y="' + (y + 5) + '" text-anchor="middle">' + b + '</text>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="476" height="217" viewBox="0 0 476 217" role="img" aria-label="Lower-risk admissions: hospital A 18 of 20 recovered, B 68 of 80. Higher-risk: A 48 of 80, B 10 of 20."><rect width="476" height="217" fill="white"/><g font-family="Arial,sans-serif" fill="#233b49" font-size="14"><text x="238" y="26" font-size="18" font-weight="bold" text-anchor="middle">Recovery at 30 days</text><path d="M15 75H458M15 172H458" stroke="#8096a3"/><text x="24" y="65" font-weight="bold">Pre-admission risk</text><text x="305" y="65" font-weight="bold" text-anchor="middle">Hospital A</text><text x="405" y="65" font-weight="bold" text-anchor="middle">Hospital B</text>' + grid + '<text x="24" y="201" font-size="12">Each cell gives patients recovered / patients admitted.</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -4257,6 +4397,10 @@ export const FIGURES = {
   'q1145-chamber-exchange.svg': chamberExchange1164,
   'q1152-pelvic-support.svg': pelvicSupport1164,
   'q1158-family-transmissions.svg': familyTransmissions1164,
+  'q1166-plasma-time-course.svg': plasmaTime1204,
+  'q1179-interval-recordings.svg': repolarizationIntervals1204,
+  'q1181-atrial-pressure.svg': atrialPressure1204,
+  'q1200-patient-outcomes.svg': outcomesByBaseline1204,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
