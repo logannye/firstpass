@@ -5,8 +5,8 @@ These 504 drafts cover every question without an approved explanation at bank re
 ## Follow-up review for q181, q492, and q637
 
 The other 501 explanations shipped in PR #113. The follow-up sheet
-`firstpass-three-revisions-review.html` contains the three proposed questions
-and their draft explanations. Its SHA-256 digest is `0d6af276d5b1bad1964cc54f69856f67a956aaaa28f577b8bc16dc245d5e7182`.
+`firstpass-three-revisions-review.html` contains the three questions and explanations approved in PR #114.
+Its SHA-256 digest is `0d6af276d5b1bad1964cc54f69856f67a956aaaa28f577b8bc16dc245d5e7182`.
 
 | Item | What the reviewer will see |
 | --- | --- |
@@ -15,9 +15,9 @@ and their draft explanations. Its SHA-256 digest is `0d6af276d5b1bad1964cc54f698
 | q637 | A naturally occurring bacterial pigment illustrates a trait attributed to a resident prophage. |
 
 A reader who received only the final stems and choices selected B, A, and C
-respectively. These three pairs await the owner's publication decision.
+respectively. Logan approved all three revised pairs at 06:06:35.208 UTC on November 18, 2026.
 
-## Editorial review
+## Editorial notes on the original backlog packets
 
 - **q181** (packet 03). The answer promises a minor absolute confidentiality about contraception. The explanation describes the applicable legal and safety limits. Consider specifying the setting and revising the promise before approving the pair.
 - **q492** (packet 19). Lithium can cause dilute urine even when an intact thirst response keeps serum sodium normal. The keyed row assumes water loss exceeds replacement. Consider specifying restricted access to water or allowing normal-to-high serum sodium.
