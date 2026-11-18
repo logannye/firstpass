@@ -1,0 +1,259 @@
+{
+  "range": [
+    2205,
+    2244
+  ],
+  "reviewedRevision": "fc7f6ba86756e48136b9a476cb80b173c17ccb26",
+  "reviewedAt": "2026-11-18T18:14:53Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "68ec7547a3297f8dc44f2ce240bbbbf048c7a4580f0ef2e9f78164d398d4d1e8",
+  "sourceChecks": {
+    "total": 237,
+    "printedFirstAidPage": 95,
+    "caseOrSupplementalSource": 142
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 63,
+    "quartiles": [
+      74,
+      85,
+      116
+    ],
+    "maximum": 153,
+    "optionMedian": 7,
+    "choices": {
+      "5": 33,
+      "4": 5,
+      "6": 2
+    },
+    "figures": 6,
+    "tables": 4,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 5
+  },
+  "blindReview": [
+    {
+      "id": "q2205",
+      "selected": "D",
+      "reason": "Metabolizable intake equals expenditure plus energy retained as tissue. At 2 months, 70 + 25 = 95 kcal/kg/day. At 10 months, 80 + 5 = 85."
+    },
+    {
+      "id": "q2206",
+      "selected": "B",
+      "reason": "The net diet term contributes 1.5 × 56 = 84 mg. With 230 mg removed and hemoglobin mass restored, stores remain approximately 146 mg lower."
+    },
+    {
+      "id": "q2207",
+      "selected": "D",
+      "reason": "In refrigerated red cells, potassium moves out and sodium moves in as active restoration of their gradients falls relative to ongoing passive membrane flux. Accelerating the pump or increasing potassium entry would oppose the intracellular potassium loss. A reduction of extracellular water alone cannot explain opposite changes in the amounts of sodium and potassium within the cells. The low free hemoglobin makes bulk cell lysis inadequate."
+    },
+    {
+      "id": "q2208",
+      "selected": "D",
+      "reason": "HLA-A alleles are expressed codominantly on viable nucleated fibroblasts, so each cell displays both A2 and A24."
+    },
+    {
+      "id": "q2209",
+      "selected": "E",
+      "reason": "Sheathed blood microfilariae with nuclei absent from the tail tip, chronic lymphatic obstruction and hydrocele in a patient from Haiti point to Wuchereria bancrofti."
+    },
+    {
+      "id": "q2210",
+      "selected": "C",
+      "reason": "Cardioinhibitory vagal activation slows the sinus rate and sympathetic vasoconstrictor withdrawal accounts for the fall in resistance during vasovagal syncope."
+    },
+    {
+      "id": "q2211",
+      "selected": "D",
+      "reason": "He recognizes words, sounds and pitch shifts and can produce emotional intonation, but cannot interpret emotions conveyed by another person's voice."
+    },
+    {
+      "id": "q2212",
+      "selected": "D",
+      "reason": "The antisaccade trace first reaches +10° toward the light then corrects to −10°. Amplitude, gaze holding and commanded movements work; inhibition of the reflexive prosaccade fails."
+    },
+    {
+      "id": "q2213",
+      "selected": "A",
+      "reason": "Uncorrected anisometropia during visual development causes amblyopia, so appropriate optical correction can leave reduced acuity despite normal ocular structures."
+    },
+    {
+      "id": "q2214",
+      "selected": "D",
+      "reason": "A pruritic wheal appearing on previously normal skin within minutes exactly along the stroke and resolving rapidly is symptomatic dermographism."
+    },
+    {
+      "id": "q2215",
+      "selected": "A",
+      "reason": "Muscle uses glycogen-derived glucose-6-phosphate in glycolysis and lacks substantial glucose-6-phosphatase activity for exporting free glucose, unlike liver."
+    },
+    {
+      "id": "q2216",
+      "selected": "E",
+      "reason": "Asymptomatic slowly enlarging palmar brown pigmentation with branching, septate, pigmented superficial fungal filaments indicates tinea nigra."
+    },
+    {
+      "id": "q2217",
+      "selected": "C",
+      "reason": "The collection lies immediately between skin and the anterior patellar surface, the prepatellar bursa."
+    },
+    {
+      "id": "q2218",
+      "selected": "B",
+      "reason": "Reciprocal exchange of intact preformed cholesteryl ester and triglyceride between HDL and a chylomicron fraction is mediated by CETP."
+    },
+    {
+      "id": "q2219",
+      "selected": "A",
+      "reason": "Peak shortening remains 12% for both walls. The interpeak delay falls from 280 − 160 = 120 ms to 220 − 200 = 20 ms, a 100-ms decrease."
+    },
+    {
+      "id": "q2220",
+      "selected": "E",
+      "reason": "Abrupt interruption of central alpha-2 stimulation can cause rebound sympathetic discharge. The increased norepinephrine, severe hypertension, diaphoresis and tachycardia fit the withdrawal syndrome, and prior sedation and dry mouth support clonidine use. Interruption of beta-1 blockade on juxtaglomerular cells does not directly explain this sympathetic surge."
+    },
+    {
+      "id": "q2221",
+      "selected": "E",
+      "reason": "An independently mobile stalked valvular mass with a distinct head and multiple avascular endothelium-lined fibroelastic fronds favors papillary fibroelastoma over a thin closure-line strand."
+    },
+    {
+      "id": "q2222",
+      "selected": "D",
+      "reason": "17/26 = 0.654; a pleural fluid hematocrit over half the peripheral blood hematocrit supports hemothorax despite the patient's baseline anemia."
+    },
+    {
+      "id": "q2223",
+      "selected": "D",
+      "reason": "Migrating peripheral consolidation with loose fibroblast plugs in small airways and alveoli plus preserved architecture is organizing pneumonia."
+    },
+    {
+      "id": "q2224",
+      "selected": "B",
+      "reason": "Subcapsular blood compresses the cortex against a relatively noncompliant capsule, reducing renal perfusion and raising pressure via renin."
+    },
+    {
+      "id": "q2225",
+      "selected": "C",
+      "reason": "From effort onset to zero-crossing of flow, esophageal pressure falls from 0 to −6 cm H₂O. This threshold load is the intrinsic end-expiratory pressure generated by incomplete exhalation."
+    },
+    {
+      "id": "q2226",
+      "selected": "A",
+      "reason": "Tumor-derived FGF23 decreases proximal phosphate reabsorption and suppresses renal 1α-hydroxylation, explaining phosphate wasting and failure to raise calcitriol."
+    },
+    {
+      "id": "q2227",
+      "selected": "D",
+      "reason": "The micrograph shows paired broad, pear-shaped bodies with multiple long flagella. This dividing small-intestinal protozoan with fatty, noninflammatory stools favors Giardia."
+    },
+    {
+      "id": "q2228",
+      "selected": "A",
+      "reason": "Perivenous glutamine synthetase normally traps residual ammonia after upstream urea formation. Its loss increases free ammonia and diminishes new glutamine in the hepatic venous effluent."
+    },
+    {
+      "id": "q2229",
+      "selected": "B",
+      "reason": "An intact direct histamine response but lost response to sham feeding after surgery indicates interruption of the vagal efferent limb of cephalic acid secretion."
+    },
+    {
+      "id": "q2230",
+      "selected": "C",
+      "reason": "Sudden headache, hypotension, corticotropin deficiency, ocular palsy and acute blood within an enlarged sella indicate apoplexy in a previously present pituitary mass."
+    },
+    {
+      "id": "q2231",
+      "selected": "C",
+      "reason": "By 14 weeks the placenta can supply sufficient progesterone, whereas an early pregnancy still relies on corpus luteum secretion."
+    },
+    {
+      "id": "q2232",
+      "selected": "A",
+      "reason": "Endometrial glands and stroma in diaphragmatic implants respond to ovarian cycles and connect repeated right pneumothoraces with menstruation."
+    },
+    {
+      "id": "q2233",
+      "selected": "D",
+      "reason": "Local estrogen promotes maturation of the stratified vaginal squamous epithelium, increasing superficial cells and reducing the parabasal fraction."
+    },
+    {
+      "id": "q2234",
+      "selected": "B",
+      "reason": "Citrate lowers ionized calcium by complexation without an immediate change in total calcium. A normally functioning parathyroid rapidly increases PTH release."
+    },
+    {
+      "id": "q2235",
+      "selected": "C",
+      "reason": "Orbital fibroblasts in thyroid eye disease synthesize hydrophilic glycosaminoglycans including hyaluronan, expanding extraocular muscle connective tissue."
+    },
+    {
+      "id": "q2236",
+      "selected": "D",
+      "reason": "Neonatal cholestasis, persistent splenomegaly and juvenile vertical supranuclear gaze palsy with preserved vestibulo-ocular responses fit Niemann-Pick type C."
+    },
+    {
+      "id": "q2237",
+      "selected": "B",
+      "reason": "Leucine degradation proceeds through isovaleryl-CoA to HMG-CoA, connecting its breakdown to the same enzyme needed for ketogenesis."
+    },
+    {
+      "id": "q2238",
+      "selected": "C",
+      "reason": "Lipid-soluble vitamin E partitions into the nondigested lipid substitute and is carried out in stool, while the water-soluble comparators have little affinity for that phase."
+    },
+    {
+      "id": "q2239",
+      "selected": "B",
+      "reason": "Glycine at every third position fits into the triple helix center. Valine disrupts close interchain packing."
+    },
+    {
+      "id": "q2240",
+      "selected": "A",
+      "reason": "The plot shows 72% of users versus 25% of nonusers in the older band. Even at a null treatment effect the higher baseline risk of older users creates apparent harm. Finer age adjustment addresses the imbalance."
+    },
+    {
+      "id": "q2241",
+      "selected": "B",
+      "reason": "Cases collected on one census day disproportionately represent longer-surviving people. Exposed cases die sooner, so the first design includes fewer of them."
+    },
+    {
+      "id": "q2242",
+      "selected": "B",
+      "reason": "Decline personal payment and assess whether the changed symptoms warrant higher priority under the shared clinical criteria."
+    },
+    {
+      "id": "q2243",
+      "selected": "C",
+      "reason": "The individual product requires divided immediate-release dosing and an individualized conversion. C explains the faster release, confirms the intended dose before switching, and addresses affordability and work hours. Each other response assumes an unverified conversion or recommends dosing contrary to the product instructions."
+    },
+    {
+      "id": "q2244",
+      "selected": "D",
+      "reason": "Disclose the preliminary result within her consent, distinguish it from a clinical diagnosis and offer a new sample for clinical confirmation before drawing family implications."
+    }
+  ]
+}
