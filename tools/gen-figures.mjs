@@ -4236,6 +4236,164 @@ function outcomesByBaseline1204() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="476" height="217" viewBox="0 0 476 217" role="img" aria-label="Lower-risk admissions: hospital A 18 of 20 recovered, B 68 of 80. Higher-risk: A 48 of 80, B 10 of 20."><rect width="476" height="217" fill="white"/><g font-family="Arial,sans-serif" fill="#233b49" font-size="14"><text x="238" y="26" font-size="18" font-weight="bold" text-anchor="middle">Recovery at 30 days</text><path d="M15 75H458M15 172H458" stroke="#8096a3"/><text x="24" y="65" font-weight="bold">Pre-admission risk</text><text x="305" y="65" font-weight="bold" text-anchor="middle">Hospital A</text><text x="405" y="65" font-weight="bold" text-anchor="middle">Hospital B</text>' + grid + '<text x="24" y="201" font-size="12">Each cell gives patients recovered / patients admitted.</text></g></svg>';
 }
 
+function pairedSmear1244() {
+  const b = [text(216, 21, 'Peripheral blood films', {
+    bold: true,
+    size: 15
+  })];
+  const draw = (xx, yy, rx, ry, deg) => '<g transform="translate(' + n(xx) + ' ' + n(yy) + ') rotate(' + deg + ')"><ellipse rx="' + rx + '" ry="' + ry + '" fill="#e5b1b6" stroke="#915a63" stroke-width="1.3"/><ellipse rx="' + n(rx * .49) + '" ry="' + n(ry * .45) + '" fill="#f7d9dc"/></g>';
+  const pts = [[21, 18], [58, 20], [100, 15], [139, 22], [36, 50], [79, 48], [121, 53], [154, 56], [18, 87], [61, 88], [99, 85], [143, 94], [35, 120], [81, 126], [121, 126], [155, 135]];
+  for (let j = 0; j < 2; j++) {
+    const bx = 21 + j * 205;
+    b.push(rect(bx, 40, 172, 149, {
+      fill: '#fff7f7',
+      stroke: '#666',
+      w: 1
+    }));
+    for (let i = 0; i < pts.length; i++) {
+      const [xx, yy] = pts[i],
+        elongated = j ? i % 5 !== 0 : i === 8;
+      b.push(draw(bx + xx, 40 + yy, elongated ? 14 : 10, elongated ? 6 : 9.7, (i * 49 + 17) % 180));
+    }
+    b.push(text(bx + 86, 210, j ? 'Patient' : 'Reference', {
+      size: 13
+    }));
+  }
+  return doc(422, 229, b);
+}
+function conditionedSoleus1244() {
+  const b = [text(228, 20, 'Soleus electromyogram', {
+      bold: true,
+      size: 15
+    })],
+    x = t => 120 + 5.1 * t;
+  for (const [row, title, scale] of [[76, 'Test alone', 1], [166, 'Conditioned', .23]]) {
+    b.push(text(102, row + 4, title, {
+      anchor: 'end',
+      size: 12
+    }), line(x(0), row, x(55), row, {
+      w: .8,
+      stroke: '#999'
+    }));
+    const pts = [];
+    for (let i = 0; i <= 550; i++) {
+      const t = i / 10,
+        g = (m, s) => Math.exp(-((t - m) ** 2) / (2 * s * s)),
+        v = 17 * g(6.7, .57) - 25 * g(8.0, .68) + 12 * g(9.7, .95) + scale * (21 * g(31.4, .82) - 30 * g(33.2, 1.03) + 11 * g(35.3, 1));
+      pts.push([x(t), row - v]);
+    }
+    b.push(path(pts, {
+      w: 1.7
+    }));
+  }
+  b.push(line(x(0), 211, x(55), 211));
+  for (let t = 0; t <= 50; t += 10) b.push(line(x(t), 211, x(t), 216), text(x(t), 230, String(t), {
+    size: 11
+  }));
+  b.push(text(256, 251, 'Time after test pulse (ms)', {
+    size: 12
+  }));
+  return doc(429, 270, b);
+}
+
+function loadedMuscle1244() {
+  const b = [text(250, 20, 'Muscle response to applied load', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 138 + t * 47;
+  b.push(rect(x(2), 47, x(4) - x(2), 140, {
+    fill: '#ededed',
+    stroke: 'none',
+    w: 0
+  }), text(x(3), 40, 'Marked interval', {
+    size: 12
+  }));
+  for (const [y, title, vals] of [[90, 'Muscle length', [[0, 0], [2, 0], [4, 23], [5.8, 23]]], [169, 'Tendon force', [[0, 0], [1.98, 0], [2.06, 21], [2.3, 29], [4, 29], [4.07, 8], [4.4, 5], [5.8, 5]]]]) {
+    b.push(text(109, y + 3, title, {
+      anchor: 'end',
+      size: 12
+    }), line(128, y + 8, 128, y - 23, {
+      w: 1
+    }), path(vals.map(([t, h]) => [x(t), y - h]), {
+      w: 2
+    }));
+    b.push(path([[124, y - 17], [128, y - 23], [132, y - 17]], {
+      w: 1
+    }));
+  }
+  b.push(line(x(0), 199, x(5.8), 199));
+  for (let t = 0; t < 6; t++) b.push(line(x(t), 199, x(t), 203), text(x(t), 218, String(t), {
+    size: 11
+  }));
+  b.push(text(273, 239, 'Time (s)', {
+    size: 12
+  }));
+  return doc(435, 257, b);
+}
+function jetVelocity1244() {
+  const b = [text(223, 19, 'Aortic ejection jet', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 65 + t * .9,
+    y = v => 187 - 32 * v;
+  b.push(line(65, 35, 65, 187), line(65, 187, 408, 187), text(18, 110, 'Velocity (m/s)', {
+    rotate: -90,
+    size: 12
+  }));
+  for (let v = 0; v <= 4; v++) b.push(line(60, y(v), 408, y(v), {
+    w: .6,
+    stroke: '#ccc'
+  }), text(53, y(v) + 4, String(v), {
+    anchor: 'end',
+    size: 11
+  }));
+  for (let t = 0; t <= 350; t += 50) b.push(line(x(t), 187, x(t), 192), text(x(t), 207, String(t), {
+    size: 11
+  }));
+  const sample = t => {
+    if (t < 20 || t > 320) return 0;
+    if (t < 175) return 4 * Math.sin((t - 20) / 155 * Math.PI / 2);
+    return 4 * Math.cos((t - 175) / 145 * Math.PI / 2);
+  };
+  const pts = [];
+  for (let t = 0; t <= 370; t += 1) {
+    pts.push([x(t), y(sample(t))]);
+  }
+  b.push(path(pts, {
+    w: 2
+  }));
+  for (let t = 23; t < 320; t += 5) b.push(line(x(t), y(0), x(t), y(sample(t) * (.75 + .13 * (1 + Math.sin(t * 1.97)) * .5)), {
+    w: 1,
+    stroke: '#888'
+  }));
+  b.push(text(239, 228, 'Time (ms)', {
+    size: 12
+  }));
+  return doc(434, 245, b);
+}
+
+function workdayPeakFlow1244() {
+  const xs = [85, 125, 165, 205, 245, 285, 325, 365, 405, 445],
+    mor = [515, 520, 510, 515, 520, 515, 520, 515, 510, 520],
+    eve = [405, 400, 410, 508, 520, 510, 515, 406, 395, 405],
+    y = v => 205 - (v - 350) * .70;
+  const line = a => a.map((v, i) => (i ? 'L' : 'M') + xs[i] + ' ' + y(v).toFixed(1)).join(' ');
+  const grid = [350, 400, 450, 500, 550].map(v => '<path d="M60 ' + y(v) + 'h405" stroke="#d9e0e4"/><text x="52" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const days = xs.map((v, i) => '<text x="' + v + '" y="224" text-anchor="middle">' + (i + 1) + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="494" height="305" viewBox="0 0 494 305" role="img" aria-label="Morning peak flows remain about 510–520 liters per minute. Evening values fall to around 400 on days 1–3 and 8–10 at work, but remain around 510–520 on days 4–7 away."><rect width="494" height="305" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#243c49"><text x="247" y="23" text-anchor="middle" font-size="17" font-weight="bold">Peak expiratory flow diary</text><text x="60" y="45">Flow (L/min)</text><rect x="65" y="60" width="120" height="145" fill="#edf2f5"/><rect x="345" y="60" width="120" height="145" fill="#edf2f5"/>' + grid + '<path d="M60 65v140h405" stroke="#61747d" fill="none"/><path d="' + line(mor) + '" stroke="#486a83" fill="none" stroke-width="2.5" stroke-dasharray="6 4"/><path d="' + line(eve) + '" stroke="#a4663b" fill="none" stroke-width="2.8"/>' + days + '<text x="125" y="242" text-anchor="middle">At work</text><text x="265" y="242" text-anchor="middle">Away from work</text><text x="405" y="242" text-anchor="middle">At work</text><path d="M90 274h26" stroke="#486a83" stroke-width="2.5" stroke-dasharray="6 4"/><text x="122" y="278">Morning</text><path d="M274 274h26" stroke="#a4663b" stroke-width="2.8"/><text x="306" y="278">Evening</text></g></svg>';
+}
+
+function trioMarkerDisplay1244() {
+  const rows = [['Mother', '101 / 105', '134 / 142', '162 / 168'], ['Father', '109 / 113', '146 / 150', '172 / 176'], ['Child', '101 / 105', '134 / 142', '162 / 168']];
+  const grid = rows.map(([h, ...v], i) => {
+    let y = 97 + 33 * i;
+    return '<rect x="14" y="' + (y - 18) + '" width="435" height="32" fill="' + (i % 2 ? '#f1f5f6' : 'white') + '"/><text x="23" y="' + (y + 4) + '" font-weight="bold">' + h + '</text>' + v.map((s, k) => '<text x="' + (171 + 103 * k) + '" y="' + (y + 4) + '" text-anchor="middle">' + s + '</text>').join('');
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="465" height="228" viewBox="0 0 465 228" role="img" aria-label="Mother and child share both distinct alleles at each of three markers. Father: 109/113, 146/150, 172/176. Mother and child: 101/105, 134/142, 162/168."><rect width="465" height="228" fill="white"/><g fill="#293e4d" font-family="Arial,sans-serif" font-size="14"><text x="232" y="28" text-anchor="middle" font-size="17" font-weight="bold">Alleles at markers in one autosomal region</text>' + ['Person', 'Marker 1', 'Marker 2', 'Marker 3'].map((s, k) => '<text x="' + [23, 171, 274, 377][k] + '" y="65" text-anchor="' + (k ? 'middle' : 'start') + '" font-weight="bold">' + s + '</text>').join('') + '<path d="M14 77h435M14 179h435" stroke="#81939c"/>' + grid + '<text x="23" y="206" font-size="12">Numbers indicate allele lengths in base pairs.</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -4401,6 +4559,12 @@ export const FIGURES = {
   'q1179-interval-recordings.svg': repolarizationIntervals1204,
   'q1181-atrial-pressure.svg': atrialPressure1204,
   'q1200-patient-outcomes.svg': outcomesByBaseline1204,
+  'q1206-smear-fields.svg': pairedSmear1244,
+  'q1212-conditioned-responses.svg': conditionedSoleus1244,
+  'q1217-muscle-recording.svg': loadedMuscle1244,
+  'q1221-ejection-velocity.svg': jetVelocity1244,
+  'q1225-flow-diary.svg': workdayPeakFlow1244,
+  'q1238-family-markers.svg': trioMarkerDisplay1244,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

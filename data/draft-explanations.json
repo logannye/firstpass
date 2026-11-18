@@ -2,5 +2,2039 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q1205",
+      "questionHash": "d8306ab3d1bd135d085bf016056fb013d87dba1928164039749efe99ecfa05e8",
+      "parts": {
+        "point": "An oral iron dose can raise hepcidin transiently even in iron-depleted people. Hepcidin reduces iron transfer to blood by promoting internalization of ferroportin.",
+        "right": "Each participant receives the same labeled iron dose and breakfast after each pretreatment. Iron on the preceding day induces a regulatory response that reduces basolateral iron export at the next meal. This occurs sooner than a measurable change in hemoglobin.",
+        "wrong": {
+          "B": "Less hepcidin would leave more ferroportin available to deliver iron from the enterocyte to plasma, favoring greater absorption.",
+          "C": "Greater uptake from the lumen supplies additional iron for transfer to the circulation. The measured finding is a smaller fraction entering blood.",
+          "D": "Erythroferrone signals demand for iron during erythropoiesis and suppresses hepcidin. This would favor iron availability.",
+          "E": "Additional iron-binding capacity in plasma would not directly close the enterocyte export pathway after the first dose."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An oral iron dose can raise hepcidin transiently even in iron-depleted people. Hepcidin reduces iron transfer to blood by promoting internalization of ferroportin.",
+          "page": 427,
+          "note": "Moretti et al., human oral-isotope feeding study: https://pubmed.ncbi.nlm.nih.gov/26289639/."
+        },
+        {
+          "part": "right",
+          "statement": "Each participant receives the same labeled iron dose and breakfast after each pretreatment. Iron on the preceding day induces a regulatory response that reduces basolateral iron export at the next meal. This occurs sooner than a measurable change in hemoglobin.",
+          "page": 427,
+          "note": "Moretti et al., human oral-isotope feeding study: https://pubmed.ncbi.nlm.nih.gov/26289639/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Less hepcidin would leave more ferroportin available to deliver iron from the enterocyte to plasma, favoring greater absorption.",
+          "page": 427,
+          "note": "Moretti et al., human oral-isotope feeding study: https://pubmed.ncbi.nlm.nih.gov/26289639/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Greater uptake from the lumen supplies additional iron for transfer to the circulation. The measured finding is a smaller fraction entering blood.",
+          "page": 427,
+          "note": "Moretti et al., human oral-isotope feeding study: https://pubmed.ncbi.nlm.nih.gov/26289639/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Erythroferrone signals demand for iron during erythropoiesis and suppresses hepcidin. This would favor iron availability.",
+          "page": null,
+          "note": "Erythroferrone and hepcidin suppression: https://pubmed.ncbi.nlm.nih.gov/24880340/. Moretti et al., human oral-isotope feeding study: https://pubmed.ncbi.nlm.nih.gov/26289639/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Additional iron-binding capacity in plasma would not directly close the enterocyte export pathway after the first dose.",
+          "page": 423,
+          "note": "Moretti et al., human oral-isotope feeding study: https://pubmed.ncbi.nlm.nih.gov/26289639/."
+        }
+      ]
+    },
+    {
+      "id": "q1206",
+      "questionHash": "3ede0affbe40c17aef1ac6bd2a1138c89779dd06bb4c792dcc55ff0c10490863",
+      "parts": {
+        "point": "Hereditary elliptocytosis commonly results from impaired horizontal interactions in the red-cell membrane skeleton. The smear shows persistent oval or elliptical erythrocytes, and the clinical severity varies.",
+        "right": "Most of the patient’s cells have a smooth elongated contour with retained central pallor. The reference helps distinguish this from ordinary disk-shaped cells. The family history and mild hemolytic anemia with reticulocytosis make an inherited membrane disorder more likely than an acquired cause of occasional elliptocytes.",
+        "wrong": {
+          "A": "Warm autoimmune hemolysis more often produces spherocytes and a positive direct antiglobulin test. The predominance of elongated forms and multigenerational history suggest a membrane disorder.",
+          "C": "Hereditary spherocytosis also often runs through successive generations. Its small round cells typically lack central pallor, unlike the abundant elongated cells shown.",
+          "D": "Iron deficiency occasionally produces elongated pencil cells. Normal iron stores, a normal mean corpuscular volume and the combination of numerous elliptocytes in her smear and similar blood counts across generations make that explanation less likely.",
+          "E": "Fragmentation produces irregular sharp-edged schistocytes of variable shape. The affected cells here are smooth and elongated.",
+          "F": "Sickled cells may be elongated but characteristically have curved or pointed ends. A predominance of smooth oval forms and this inheritance pattern suggest a membrane skeleton disorder."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Hereditary elliptocytosis commonly results from impaired horizontal interactions in the red-cell membrane skeleton. The smear shows persistent oval or elliptical erythrocytes, and the clinical severity varies.",
+          "page": 420,
+          "note": "First Aid 2026 p. 420 supports elliptocyte morphology. Red-cell membrane skeleton and inheritance: https://pubmed.ncbi.nlm.nih.gov/9037349/."
+        },
+        {
+          "part": "right",
+          "statement": "Most of the patient’s cells have a smooth elongated contour with retained central pallor. The reference helps distinguish this from ordinary disk-shaped cells. The family history and mild hemolytic anemia with reticulocytosis make an inherited membrane disorder more likely than an acquired cause of occasional elliptocytes.",
+          "page": 420,
+          "note": "First Aid 2026 p. 420 supports elliptocyte morphology. Red-cell membrane skeleton and inheritance: https://pubmed.ncbi.nlm.nih.gov/9037349/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Warm autoimmune hemolysis more often produces spherocytes and a positive direct antiglobulin test. The predominance of elongated forms and multigenerational history suggest a membrane disorder.",
+          "page": 429,
+          "note": "First Aid 2026 p. 420 supports elliptocyte morphology. Red-cell membrane skeleton and inheritance: https://pubmed.ncbi.nlm.nih.gov/9037349/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hereditary spherocytosis also often runs through successive generations. Its small round cells typically lack central pallor, unlike the abundant elongated cells shown.",
+          "page": 428,
+          "note": "First Aid 2026 p. 420 supports elliptocyte morphology. Red-cell membrane skeleton and inheritance: https://pubmed.ncbi.nlm.nih.gov/9037349/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Iron deficiency occasionally produces elongated pencil cells. Normal iron stores, a normal mean corpuscular volume and the combination of numerous elliptocytes in her smear and similar blood counts across generations make that explanation less likely.",
+          "page": 424,
+          "note": "First Aid 2026 p. 420 supports elliptocyte morphology. Red-cell membrane skeleton and inheritance: https://pubmed.ncbi.nlm.nih.gov/9037349/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Fragmentation produces irregular sharp-edged schistocytes of variable shape. The affected cells here are smooth and elongated.",
+          "page": 429,
+          "note": "First Aid 2026 p. 420 supports elliptocyte morphology. Red-cell membrane skeleton and inheritance: https://pubmed.ncbi.nlm.nih.gov/9037349/."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Sickled cells may be elongated but characteristically have curved or pointed ends. A predominance of smooth oval forms and this inheritance pattern suggest a membrane skeleton disorder.",
+          "page": 428,
+          "note": "First Aid 2026 p. 420 supports elliptocyte morphology. Red-cell membrane skeleton and inheritance: https://pubmed.ncbi.nlm.nih.gov/9037349/."
+        }
+      ]
+    },
+    {
+      "id": "q1207",
+      "questionHash": "2ff5a602a3f5a44c35afd11578ccd061f058bd43325df97f7dddf79db1bd8925",
+      "parts": {
+        "point": "Severe aortic stenosis can cause acquired loss of the largest, most platelet-adhesive von Willebrand factor multimers through shear-dependent proteolysis.",
+        "right": "A tight valve exposes circulating von Willebrand factor to high shear. Unfolded large multimers become susceptible to cleavage, impairing platelet adhesion and contributing to bleeding from intestinal angiodysplasia. Rapid improvement after valve replacement supports an acquired flow-dependent defect.",
+        "wrong": {
+          "B": "Low ADAMTS13 activity reduces cleavage of unusually large von Willebrand factor multimers and can cause thrombotic thrombocytopenic purpura. This patient has normal platelet numbers and a bleeding syndrome linked to a high-shear valve lesion.",
+          "C": "Factor IX deficiency impairs secondary hemostasis and can prolong the aPTT. It would not rapidly improve when blood flow across the aortic valve normalizes.",
+          "D": "Ultralarge multimers are highly adhesive. Their accumulation favors microvascular platelet aggregation rather than defective high-shear platelet adhesion.",
+          "E": "Clinically important platelet factor 4 antibodies after heparin exposure can cause thrombocytopenia and thrombosis. They do not explain a long history of bleeding with normal platelet counts."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Severe aortic stenosis can cause acquired loss of the largest, most platelet-adhesive von Willebrand factor multimers through shear-dependent proteolysis.",
+          "page": 433,
+          "note": "Vincentelli et al., acquired von Willebrand syndrome in aortic stenosis: https://doi.org/10.1056/NEJMoa022831."
+        },
+        {
+          "part": "right",
+          "statement": "A tight valve exposes circulating von Willebrand factor to high shear. Unfolded large multimers become susceptible to cleavage, impairing platelet adhesion and contributing to bleeding from intestinal angiodysplasia. Rapid improvement after valve replacement supports an acquired flow-dependent defect.",
+          "page": 433,
+          "note": "Vincentelli et al., acquired von Willebrand syndrome in aortic stenosis: https://doi.org/10.1056/NEJMoa022831."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Low ADAMTS13 activity reduces cleavage of unusually large von Willebrand factor multimers and can cause thrombotic thrombocytopenic purpura. This patient has normal platelet numbers and a bleeding syndrome linked to a high-shear valve lesion.",
+          "page": 432,
+          "note": "Vincentelli et al., acquired von Willebrand syndrome in aortic stenosis: https://doi.org/10.1056/NEJMoa022831."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Factor IX deficiency impairs secondary hemostasis and can prolong the aPTT. It would not rapidly improve when blood flow across the aortic valve normalizes.",
+          "page": 431,
+          "note": "Vincentelli et al., acquired von Willebrand syndrome in aortic stenosis: https://doi.org/10.1056/NEJMoa022831."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Ultralarge multimers are highly adhesive. Their accumulation favors microvascular platelet aggregation rather than defective high-shear platelet adhesion.",
+          "page": 432,
+          "note": "Vincentelli et al., acquired von Willebrand syndrome in aortic stenosis: https://doi.org/10.1056/NEJMoa022831."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Clinically important platelet factor 4 antibodies after heparin exposure can cause thrombocytopenia and thrombosis. They do not explain a long history of bleeding with normal platelet counts.",
+          "page": 440,
+          "note": "Vincentelli et al., acquired von Willebrand syndrome in aortic stenosis: https://doi.org/10.1056/NEJMoa022831."
+        }
+      ]
+    },
+    {
+      "id": "q1208",
+      "questionHash": "06fa7f049bd67535818f337e70a4dcf6b3df1b3b915e25fbbf973a073a4803f0",
+      "parts": {
+        "point": "Acquired toxoplasmosis in an immunocompetent adult can cause a mild systemic illness with cervical lymphadenopathy. Reactive follicles with clusters of epithelioid histiocytes are characteristic.",
+        "right": "Her illness is a localized, nonsuppurative lymphadenitis after plausible dietary exposure. Reactive follicles, histiocytes at their edges, and monocytoid B cells together support toxoplasmic lymphadenitis. The tissue architecture and remote EBV serology narrow a clinical differential that initially includes mononucleosis.",
+        "wrong": {
+          "A": "Cat-scratch lymphadenitis typically causes regional adenopathy after an inoculation and can show stellate suppurative granulomas. Suppuration is absent here.",
+          "B": "A new Epstein–Barr infection can cause posterior cervical adenopathy, but serology indicates prior infection. The follicular histiocyte clusters also suggest another cause.",
+          "C": "Tuberculous lymphadenitis often produces granulomas that can show caseous necrosis. This biopsy instead shows reactive follicles with small clusters of histiocytes.",
+          "E": "Secondary syphilis can cause generalized adenopathy, often with mucocutaneous findings. The exposure history and follicular histiocyte clusters favor toxoplasmosis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Acquired toxoplasmosis in an immunocompetent adult can cause a mild systemic illness with cervical lymphadenopathy. Reactive follicles with clusters of epithelioid histiocytes are characteristic.",
+          "page": 153,
+          "note": "Eapen et al., evidence-based histopathologic criteria for toxoplasmic lymphadenopathy: https://pubmed.ncbi.nlm.nih.gov/16254101/."
+        },
+        {
+          "part": "right",
+          "statement": "Her illness is a localized, nonsuppurative lymphadenitis after plausible dietary exposure. Reactive follicles, histiocytes at their edges, and monocytoid B cells together support toxoplasmic lymphadenitis. The tissue architecture and remote EBV serology narrow a clinical differential that initially includes mononucleosis.",
+          "page": 153,
+          "note": "Eapen et al., evidence-based histopathologic criteria for toxoplasmic lymphadenopathy: https://pubmed.ncbi.nlm.nih.gov/16254101/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cat-scratch lymphadenitis typically causes regional adenopathy after an inoculation and can show stellate suppurative granulomas. Suppuration is absent here.",
+          "page": 147,
+          "note": "Histology in molecularly confirmed Bartonella lymphadenitis: https://pubmed.ncbi.nlm.nih.gov/26551620/. Eapen et al., evidence-based histopathologic criteria for toxoplasmic lymphadenopathy: https://pubmed.ncbi.nlm.nih.gov/16254101/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A new Epstein–Barr infection can cause posterior cervical adenopathy, but serology indicates prior infection. The follicular histiocyte clusters also suggest another cause.",
+          "page": 162,
+          "note": "Eapen et al., evidence-based histopathologic criteria for toxoplasmic lymphadenopathy: https://pubmed.ncbi.nlm.nih.gov/16254101/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Tuberculous lymphadenitis often produces granulomas that can show caseous necrosis. This biopsy instead shows reactive follicles with small clusters of histiocytes.",
+          "page": 138,
+          "note": "Eapen et al., evidence-based histopathologic criteria for toxoplasmic lymphadenopathy: https://pubmed.ncbi.nlm.nih.gov/16254101/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Secondary syphilis can cause generalized adenopathy, often with mucocutaneous findings. The exposure history and follicular histiocyte clusters favor toxoplasmosis.",
+          "page": 145,
+          "note": "Eapen et al., evidence-based histopathologic criteria for toxoplasmic lymphadenopathy: https://pubmed.ncbi.nlm.nih.gov/16254101/."
+        }
+      ]
+    },
+    {
+      "id": "q1209",
+      "questionHash": "d5d7dfd350b4a6bc492d483fd2108a04f3b318e65fffd5c7df59934945ab81e5",
+      "parts": {
+        "point": "The reticulocyte production index corrects the raw reticulocyte percentage for both reduced red-cell mass and a longer circulating maturation time in anemia.",
+        "right": "The corrected reticulocyte percentage is 4 × (22.5/45) = 2. Dividing by the maturation factor of 2 gives an index of 1. This is an inadequate increase in erythrocyte production for this degree of anemia.",
+        "wrong": {
+          "A": "The hematocrit fraction is 22.5/45, or 0.5. This fraction is a correction applied to the measured reticulocyte percentage and is not itself the production index.",
+          "C": "This is the reticulocyte percentage after correction for the reduced red-cell mass alone. The prolonged circulation of immature reticulocytes still needs to be accounted for.",
+          "D": "This is the measured reticulocyte percentage before either correction. An apparently high fraction can reflect a smaller denominator and the extra time prematurely released cells spend maturing as circulating reticulocytes.",
+          "E": "Multiplying the raw percentage by the maturation factor makes the apparent response larger. Premature release raises the measured count and requires division by that factor."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The reticulocyte production index corrects the raw reticulocyte percentage for both reduced red-cell mass and a longer circulating maturation time in anemia.",
+          "page": 423
+        },
+        {
+          "part": "right",
+          "statement": "The corrected reticulocyte percentage is 4 × (22.5/45) = 2. Dividing by the maturation factor of 2 gives an index of 1. This is an inadequate increase in erythrocyte production for this degree of anemia.",
+          "page": 423
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The hematocrit fraction is 22.5/45, or 0.5. This fraction is a correction applied to the measured reticulocyte percentage and is not itself the production index.",
+          "page": 423
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This is the reticulocyte percentage after correction for the reduced red-cell mass alone. The prolonged circulation of immature reticulocytes still needs to be accounted for.",
+          "page": 423
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This is the measured reticulocyte percentage before either correction. An apparently high fraction can reflect a smaller denominator and the extra time prematurely released cells spend maturing as circulating reticulocytes.",
+          "page": 423
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Multiplying the raw percentage by the maturation factor makes the apparent response larger. Premature release raises the measured count and requires division by that factor.",
+          "page": 423
+        }
+      ]
+    },
+    {
+      "id": "q1210",
+      "questionHash": "86e4372d9f39539ae053c413b147acc123a72909406b17492c1492595485401a",
+      "parts": {
+        "point": "Tetrahydrobiopterin supports hydroxylation of phenylalanine, tyrosine, and tryptophan. Restricting phenylalanine can lower its plasma concentration while leaving central dopamine and serotonin synthesis impaired.",
+        "right": "The formula reduces one substrate load. It cannot restore the missing cofactor needed to convert tyrosine to L-DOPA or tryptophan to 5-hydroxytryptophan. Persistent central monoamine deficiency explains ongoing neurologic dysfunction despite adequate dietary control of phenylalanine.",
+        "wrong": {
+          "A": "Acetylcholine synthesis uses choline and acetyl-CoA. Glutamate can be produced from α-ketoglutarate. Neither reaction requires tetrahydrobiopterin.",
+          "C": "GABA is produced by decarboxylating glutamate, a pyridoxal phosphate-dependent reaction. These inhibitory transmitters do not share the relevant tetrahydrobiopterin-dependent step.",
+          "D": "Histidine decarboxylation and acetylation of choline do not require tetrahydrobiopterin. Both would remain possible after the specified defect.",
+          "E": "Melatonin is downstream of serotonin and may be affected, but acetylcholine synthesis does not share that dependency."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Tetrahydrobiopterin supports hydroxylation of phenylalanine, tyrosine, and tryptophan. Restricting phenylalanine can lower its plasma concentration while leaving central dopamine and serotonin synthesis impaired.",
+          "page": 81,
+          "note": "International consensus guideline for tetrahydrobiopterin deficiencies: https://doi.org/10.1186/s13023-020-01379-8."
+        },
+        {
+          "part": "right",
+          "statement": "The formula reduces one substrate load. It cannot restore the missing cofactor needed to convert tyrosine to L-DOPA or tryptophan to 5-hydroxytryptophan. Persistent central monoamine deficiency explains ongoing neurologic dysfunction despite adequate dietary control of phenylalanine.",
+          "page": 82,
+          "note": "International consensus guideline for tetrahydrobiopterin deficiencies: https://doi.org/10.1186/s13023-020-01379-8."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acetylcholine synthesis uses choline and acetyl-CoA. Glutamate can be produced from α-ketoglutarate. Neither reaction requires tetrahydrobiopterin.",
+          "page": 80,
+          "note": "Acetylcholine synthesis from choline and acetyl-CoA: https://www.ncbi.nlm.nih.gov/books/NBK28051/. International consensus guideline for tetrahydrobiopterin deficiencies: https://doi.org/10.1186/s13023-020-01379-8."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "GABA is produced by decarboxylating glutamate, a pyridoxal phosphate-dependent reaction. These inhibitory transmitters do not share the relevant tetrahydrobiopterin-dependent step.",
+          "page": 81,
+          "note": "International consensus guideline for tetrahydrobiopterin deficiencies: https://doi.org/10.1186/s13023-020-01379-8."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Histidine decarboxylation and acetylation of choline do not require tetrahydrobiopterin. Both would remain possible after the specified defect.",
+          "page": 81,
+          "note": "Acetylcholine synthesis from choline and acetyl-CoA: https://www.ncbi.nlm.nih.gov/books/NBK28051/. International consensus guideline for tetrahydrobiopterin deficiencies: https://doi.org/10.1186/s13023-020-01379-8."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Melatonin is downstream of serotonin and may be affected, but acetylcholine synthesis does not share that dependency.",
+          "page": 81,
+          "note": "Acetylcholine synthesis from choline and acetyl-CoA: https://www.ncbi.nlm.nih.gov/books/NBK28051/. International consensus guideline for tetrahydrobiopterin deficiencies: https://doi.org/10.1186/s13023-020-01379-8."
+        }
+      ]
+    },
+    {
+      "id": "q1211",
+      "questionHash": "50f61896bfe2b9d54590abb99f242e571161fb75d88cbcca5302dc87c2354b35",
+      "parts": {
+        "point": "Each frontal eye field helps initiate voluntary gaze toward the opposite side. A destructive unilateral lesion tends to produce gaze preference toward the injured hemisphere.",
+        "right": "Rightward resting gaze and impaired voluntary leftward gaze indicate loss of right frontal drive. Left-sided weakness supports a right hemispheric lesion, and the intact reflex leftward movement shows that the brainstem and ocular motor apparatus can execute the movement.",
+        "wrong": {
+          "A": "A lesion of the left abducens nucleus can prevent conjugate leftward gaze, but would also impair reflex leftward movement. Her vestibulo-ocular response moves both eyes left.",
+          "B": "The left frontal eye field normally drives voluntary gaze to the right. A destructive lesion there would tend to turn the eyes left, away from her observed preference.",
+          "C": "Loss of the right abducens nucleus impairs conjugate rightward gaze. Her principal deficit is voluntary leftward gaze.",
+          "E": "A right medial longitudinal fasciculus lesion primarily impairs right-eye adduction during leftward gaze. It would not produce this conjugate resting preference with a preserved coordinated reflex."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Each frontal eye field helps initiate voluntary gaze toward the opposite side. A destructive unilateral lesion tends to produce gaze preference toward the injured hemisphere.",
+          "page": 524
+        },
+        {
+          "part": "right",
+          "statement": "Rightward resting gaze and impaired voluntary leftward gaze indicate loss of right frontal drive. Left-sided weakness supports a right hemispheric lesion, and the intact reflex leftward movement shows that the brainstem and ocular motor apparatus can execute the movement.",
+          "page": 524
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A lesion of the left abducens nucleus can prevent conjugate leftward gaze, but would also impair reflex leftward movement. Her vestibulo-ocular response moves both eyes left.",
+          "page": 558
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The left frontal eye field normally drives voluntary gaze to the right. A destructive lesion there would tend to turn the eyes left, away from her observed preference.",
+          "page": 524
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Loss of the right abducens nucleus impairs conjugate rightward gaze. Her principal deficit is voluntary leftward gaze.",
+          "page": 558
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A right medial longitudinal fasciculus lesion primarily impairs right-eye adduction during leftward gaze. It would not produce this conjugate resting preference with a preserved coordinated reflex.",
+          "page": 558
+        }
+      ]
+    },
+    {
+      "id": "q1212",
+      "questionHash": "7e706403f0998a66c47a647c6ef070c4d5c64d2522a636e45e9bf73e6580d905",
+      "parts": {
+        "point": "Group Ia afferents from one muscle can recruit a spinal inhibitory interneuron that suppresses alpha motor neurons for its antagonist. This reciprocal inhibition facilitates coordinated movement.",
+        "right": "The conditioning stimulus leaves the early direct muscle response intact but attenuates the later spinal reflex. This short-latency pattern fits dorsiflexor Ia afferents acting through an inhibitory interneuron to reduce the excitability of the opposing soleus motor neurons.",
+        "wrong": {
+          "A": "Greater excitation of the soleus motor pool would ordinarily increase the reflex response at the same test stimulus. The conditioned reflex is smaller.",
+          "B": "Additional direct motor axon recruitment should increase the early response. The early responses overlap, and weaker reflex output is the observed change.",
+          "D": "Failure of muscle transmission should also reduce the direct muscle response. Its preservation points to a change within the reflex circuit.",
+          "E": "Motor axons are the final route for both signals. Impaired conduction along them would also affect the early response."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Group Ia afferents from one muscle can recruit a spinal inhibitory interneuron that suppresses alpha motor neurons for its antagonist. This reciprocal inhibition facilitates coordinated movement.",
+          "page": null,
+          "note": "Human reciprocal Ia inhibition with soleus H-reflex conditioning, Crone et al.: https://pubmed.ncbi.nlm.nih.gov/3681725/."
+        },
+        {
+          "part": "right",
+          "statement": "The conditioning stimulus leaves the early direct muscle response intact but attenuates the later spinal reflex. This short-latency pattern fits dorsiflexor Ia afferents acting through an inhibitory interneuron to reduce the excitability of the opposing soleus motor neurons.",
+          "page": null,
+          "note": "Human reciprocal Ia inhibition with soleus H-reflex conditioning, Crone et al.: https://pubmed.ncbi.nlm.nih.gov/3681725/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Greater excitation of the soleus motor pool would ordinarily increase the reflex response at the same test stimulus. The conditioned reflex is smaller.",
+          "page": null,
+          "note": "Human reciprocal Ia inhibition with soleus H-reflex conditioning, Crone et al.: https://pubmed.ncbi.nlm.nih.gov/3681725/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Additional direct motor axon recruitment should increase the early response. The early responses overlap, and weaker reflex output is the observed change.",
+          "page": null,
+          "note": "Human reciprocal Ia inhibition with soleus H-reflex conditioning, Crone et al.: https://pubmed.ncbi.nlm.nih.gov/3681725/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Failure of muscle transmission should also reduce the direct muscle response. Its preservation points to a change within the reflex circuit.",
+          "page": null,
+          "note": "Human reciprocal Ia inhibition with soleus H-reflex conditioning, Crone et al.: https://pubmed.ncbi.nlm.nih.gov/3681725/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Motor axons are the final route for both signals. Impaired conduction along them would also affect the early response.",
+          "page": null,
+          "note": "Human reciprocal Ia inhibition with soleus H-reflex conditioning, Crone et al.: https://pubmed.ncbi.nlm.nih.gov/3681725/."
+        }
+      ]
+    },
+    {
+      "id": "q1213",
+      "questionHash": "ff68eb0652a11b2689d6a48fc838e67c63ccd43cb17de479e741847ad6f422e1",
+      "parts": {
+        "point": "Trichotillomania involves recurrent hair pulling that causes hair loss, repeated attempts to stop, and clinically significant distress or impairment. Some episodes occur with little awareness.",
+        "right": "Hair shafts of different lengths and irregular nonscarring patches fit repeated pulling. Her account establishes both unsuccessful efforts to stop and social consequences. The behavior is not directed at correcting an imagined defect or neutralizing an obsession.",
+        "wrong": {
+          "A": "Alopecia areata more often gives smooth, sharply demarcated patches. Recurrent pulling with unsuccessful attempts to stop directly accounts for the different hair lengths.",
+          "B": "Appearance-directed grooming would follow preoccupation with a perceived physical defect. She is distressed by the resulting patches and describes no defect that motivates pulling.",
+          "C": "A compulsion may be performed to relieve distress from an intrusive fear. Her repeated hair pulling, sometimes outside awareness, fits a more specific diagnosis.",
+          "D": "A dermatophyte infection can leave broken hairs, but scaling or inflammation would be more suggestive. It does not explain the repeated self-pulling and failed attempts to stop."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Trichotillomania involves recurrent hair pulling that causes hair loss, repeated attempts to stop, and clinically significant distress or impairment. Some episodes occur with little awareness.",
+          "page": 580,
+          "note": "American Academy of Dermatology, patchy alopecia areata: https://www.aad.org/public/diseases/hair-loss/types/alopecia/symptoms. American Psychiatric Association, obsessive-compulsive and related disorders: https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder."
+        },
+        {
+          "part": "right",
+          "statement": "Hair shafts of different lengths and irregular nonscarring patches fit repeated pulling. Her account establishes both unsuccessful efforts to stop and social consequences. The behavior is not directed at correcting an imagined defect or neutralizing an obsession.",
+          "page": 580,
+          "note": "American Academy of Dermatology, patchy alopecia areata: https://www.aad.org/public/diseases/hair-loss/types/alopecia/symptoms. American Psychiatric Association, obsessive-compulsive and related disorders: https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Alopecia areata more often gives smooth, sharply demarcated patches. Recurrent pulling with unsuccessful attempts to stop directly accounts for the different hair lengths.",
+          "page": null,
+          "note": "American Academy of Dermatology, patchy alopecia areata: https://www.aad.org/public/diseases/hair-loss/types/alopecia/symptoms. American Psychiatric Association, obsessive-compulsive and related disorders: https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Appearance-directed grooming would follow preoccupation with a perceived physical defect. She is distressed by the resulting patches and describes no defect that motivates pulling.",
+          "page": 580,
+          "note": "American Academy of Dermatology, patchy alopecia areata: https://www.aad.org/public/diseases/hair-loss/types/alopecia/symptoms. American Psychiatric Association, obsessive-compulsive and related disorders: https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A compulsion may be performed to relieve distress from an intrusive fear. Her repeated hair pulling, sometimes outside awareness, fits a more specific diagnosis.",
+          "page": 580,
+          "note": "American Academy of Dermatology, patchy alopecia areata: https://www.aad.org/public/diseases/hair-loss/types/alopecia/symptoms. American Psychiatric Association, obsessive-compulsive and related disorders: https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A dermatophyte infection can leave broken hairs, but scaling or inflammation would be more suggestive. It does not explain the repeated self-pulling and failed attempts to stop.",
+          "page": 488,
+          "note": "American Academy of Dermatology, patchy alopecia areata: https://www.aad.org/public/diseases/hair-loss/types/alopecia/symptoms. American Psychiatric Association, obsessive-compulsive and related disorders: https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder."
+        }
+      ]
+    },
+    {
+      "id": "q1214",
+      "questionHash": "fde99de8677b1d13ae1ef2b2c6dc996949f2b94e3cbbfd04252c28b24b95ed95",
+      "parts": {
+        "point": "Acetazolamide inhibits carbonic anhydrase in choroid plexus epithelium. Reduced ion and water transport into the ventricles decreases CSF formation.",
+        "right": "Papilledema, high opening pressure, normal fluid composition, and the absence of a mass or venous obstruction support idiopathic intracranial hypertension. The drug reduces fluid entering the CSF compartment at its major secretory site.",
+        "wrong": {
+          "A": "These structures provide a route of CSF outflow to dural venous sinuses. They do not supply most of the actively secreted CSF.",
+          "C": "Dural sinuses receive venous blood and CSF that has already been absorbed. Their endothelium is not the principal secretory epithelium.",
+          "D": "Astrocytes participate in blood–brain barrier and extracellular homeostasis. They do not form the ventricular epithelial surface that secretes most CSF.",
+          "E": "The pia closely follows the surface of the brain. The relevant bicarbonate-dependent secretory transport is in specialized ventricular epithelium."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Acetazolamide inhibits carbonic anhydrase in choroid plexus epithelium. Reduced ion and water transport into the ventricles decreases CSF formation.",
+          "page": 536,
+          "note": "Wall et al., IIH Treatment Trial: https://doi.org/10.1001/jama.2014.3312."
+        },
+        {
+          "part": "right",
+          "statement": "Papilledema, high opening pressure, normal fluid composition, and the absence of a mass or venous obstruction support idiopathic intracranial hypertension. The drug reduces fluid entering the CSF compartment at its major secretory site.",
+          "page": 536,
+          "note": "Wall et al., IIH Treatment Trial: https://doi.org/10.1001/jama.2014.3312."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "These structures provide a route of CSF outflow to dural venous sinuses. They do not supply most of the actively secreted CSF.",
+          "page": 514,
+          "note": "Wall et al., IIH Treatment Trial: https://doi.org/10.1001/jama.2014.3312."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dural sinuses receive venous blood and CSF that has already been absorbed. Their endothelium is not the principal secretory epithelium.",
+          "page": 515,
+          "note": "Wall et al., IIH Treatment Trial: https://doi.org/10.1001/jama.2014.3312."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Astrocytes participate in blood–brain barrier and extracellular homeostasis. They do not form the ventricular epithelial surface that secretes most CSF.",
+          "page": 506,
+          "note": "Wall et al., IIH Treatment Trial: https://doi.org/10.1001/jama.2014.3312."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The pia closely follows the surface of the brain. The relevant bicarbonate-dependent secretory transport is in specialized ventricular epithelium.",
+          "page": 506,
+          "note": "Wall et al., IIH Treatment Trial: https://doi.org/10.1001/jama.2014.3312."
+        }
+      ]
+    },
+    {
+      "id": "q1215",
+      "questionHash": "62cea9e2c07d2bfe89248cc4e31b7ac76db3a34da28f4b1ef962eeafaa026ffd",
+      "parts": {
+        "point": "Legg-Calvé-Perthes disease is osteonecrosis of the developing femoral head. A young child can present with a gradual limp or referred knee pain and limited hip abduction and internal rotation.",
+        "right": "The normal knee directs the examination to the hip. Sclerosis, fragmentation, and flattening of the capital femoral epiphysis indicate bone injury and remodeling after impaired blood supply rather than a transient joint effusion.",
+        "wrong": {
+          "A": "Hip dysplasia produces inadequate acetabular coverage and possible displacement of the femoral head. It does not characteristically produce this pattern of epiphyseal sclerosis and fragmentation.",
+          "C": "Septic arthritis usually presents acutely with severe pain on passive movement and frequently with systemic inflammation. This child has a chronic limp and focal epiphyseal changes.",
+          "D": "Slippage generally affects an older child or adolescent and displaces the epiphysis relative to the metaphysis across the growth plate. Fragmentation of the femoral head in a younger child suggests ischemic necrosis.",
+          "E": "Transient synovitis causes a more acute, self-limited limp, often following an illness. It does not account for persistent symptoms and an altered bony epiphysis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Legg-Calvé-Perthes disease is osteonecrosis of the developing femoral head. A young child can present with a gradual limp or referred knee pain and limited hip abduction and internal rotation.",
+          "page": 466,
+          "note": "American Academy of Orthopaedic Surgeons, Perthes disease: https://orthoinfo.aaos.org/en/diseases--conditions/perthes-disease/."
+        },
+        {
+          "part": "right",
+          "statement": "The normal knee directs the examination to the hip. Sclerosis, fragmentation, and flattening of the capital femoral epiphysis indicate bone injury and remodeling after impaired blood supply rather than a transient joint effusion.",
+          "page": 466,
+          "note": "American Academy of Orthopaedic Surgeons, Perthes disease: https://orthoinfo.aaos.org/en/diseases--conditions/perthes-disease/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Hip dysplasia produces inadequate acetabular coverage and possible displacement of the femoral head. It does not characteristically produce this pattern of epiphyseal sclerosis and fragmentation.",
+          "page": 466,
+          "note": "American Academy of Orthopaedic Surgeons, Perthes disease: https://orthoinfo.aaos.org/en/diseases--conditions/perthes-disease/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Septic arthritis usually presents acutely with severe pain on passive movement and frequently with systemic inflammation. This child has a chronic limp and focal epiphyseal changes.",
+          "page": 474,
+          "note": "American Academy of Orthopaedic Surgeons, Perthes disease: https://orthoinfo.aaos.org/en/diseases--conditions/perthes-disease/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Slippage generally affects an older child or adolescent and displaces the epiphysis relative to the metaphysis across the growth plate. Fragmentation of the femoral head in a younger child suggests ischemic necrosis.",
+          "page": 466,
+          "note": "American Academy of Orthopaedic Surgeons, Perthes disease: https://orthoinfo.aaos.org/en/diseases--conditions/perthes-disease/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Transient synovitis causes a more acute, self-limited limp, often following an illness. It does not account for persistent symptoms and an altered bony epiphysis.",
+          "page": null,
+          "note": "Pediatric Orthopaedic Society of North America, transient synovitis: https://posna.org/physician-education/study-guide/transient-synovitis-of-the-hip. American Academy of Orthopaedic Surgeons, Perthes disease: https://orthoinfo.aaos.org/en/diseases--conditions/perthes-disease/."
+        }
+      ]
+    },
+    {
+      "id": "q1216",
+      "questionHash": "b28c04608f384034625cdd6885b6ba4d26a1ba98f2309ecf7e3e07ec13baa15b",
+      "parts": {
+        "point": "The sciatic nerve lies behind the hip and contains both tibial and common fibular divisions. A posteriorly displaced femoral head can injure both divisions proximally.",
+        "right": "Weak dorsiflexion and eversion implicate common fibular fibers. Weak plantar flexion and toe flexion with reduced sole sensation add tibial involvement. Preserved knee extension and thigh adduction support localization to the proximal sciatic nerve.",
+        "wrong": {
+          "A": "A common fibular lesion could explain weak dorsiflexion and eversion. It would spare plantar flexion, toe flexion, and sensation of the sole.",
+          "B": "A femoral lesion would impair knee extension and could reduce anterior thigh or medial leg sensation. Knee extension is intact.",
+          "C": "Obturator damage typically weakens thigh adduction. It does not explain weakness in both ankle dorsiflexion and plantar flexion.",
+          "E": "Tibial injury can impair plantar flexion and plantar sensation. It cannot explain additional loss of dorsiflexion and eversion."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The sciatic nerve lies behind the hip and contains both tibial and common fibular divisions. A posteriorly displaced femoral head can injure both divisions proximally.",
+          "page": 456
+        },
+        {
+          "part": "right",
+          "statement": "Weak dorsiflexion and eversion implicate common fibular fibers. Weak plantar flexion and toe flexion with reduced sole sensation add tibial involvement. Preserved knee extension and thigh adduction support localization to the proximal sciatic nerve.",
+          "page": 456
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A common fibular lesion could explain weak dorsiflexion and eversion. It would spare plantar flexion, toe flexion, and sensation of the sole.",
+          "page": 457
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A femoral lesion would impair knee extension and could reduce anterior thigh or medial leg sensation. Knee extension is intact.",
+          "page": 456
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Obturator damage typically weakens thigh adduction. It does not explain weakness in both ankle dorsiflexion and plantar flexion.",
+          "page": 456
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tibial injury can impair plantar flexion and plantar sensation. It cannot explain additional loss of dorsiflexion and eversion.",
+          "page": 457
+        }
+      ]
+    },
+    {
+      "id": "q1217",
+      "questionHash": "0333a7d9825b28d81795b40274a214a145f7a3b4d1d73c5917de3384595562aa",
+      "parts": {
+        "point": "In an eccentric contraction, a muscle remains active as an external force lengthens it. The muscle can generate tension while absorbing mechanical energy.",
+        "right": "During the shaded interval, the motor stimulus continues, tendon force is high, and muscle length increases. The unstimulated control shows that passive stretch explains little of the recorded force. These findings distinguish active lengthening from shortening or fixed-length contraction.",
+        "wrong": {
+          "B": "Isometric activation develops force at a fixed overall muscle length. The length trace rises during the marked interval.",
+          "C": "A concentric contraction shortens an activated muscle while it develops force. The measured muscle length instead increases.",
+          "D": "Passive recoil would tend to shorten a previously stretched muscle. Here the muscle is being lengthened during ongoing activation and generates much greater force than in the unstimulated condition."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In an eccentric contraction, a muscle remains active as an external force lengthens it. The muscle can generate tension while absorbing mechanical energy.",
+          "page": null,
+          "note": "Lindstedt et al., when active muscles lengthen, https://pubmed.ncbi.nlm.nih.gov/11719600/."
+        },
+        {
+          "part": "right",
+          "statement": "During the shaded interval, the motor stimulus continues, tendon force is high, and muscle length increases. The unstimulated control shows that passive stretch explains little of the recorded force. These findings distinguish active lengthening from shortening or fixed-length contraction.",
+          "page": null,
+          "note": "Lindstedt et al., when active muscles lengthen, https://pubmed.ncbi.nlm.nih.gov/11719600/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Isometric activation develops force at a fixed overall muscle length. The length trace rises during the marked interval.",
+          "page": null,
+          "note": "Lindstedt et al., when active muscles lengthen, https://pubmed.ncbi.nlm.nih.gov/11719600/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A concentric contraction shortens an activated muscle while it develops force. The measured muscle length instead increases.",
+          "page": null,
+          "note": "Lindstedt et al., when active muscles lengthen, https://pubmed.ncbi.nlm.nih.gov/11719600/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Passive recoil would tend to shorten a previously stretched muscle. Here the muscle is being lengthened during ongoing activation and generates much greater force than in the unstimulated condition.",
+          "page": null,
+          "note": "Lindstedt et al., when active muscles lengthen, https://pubmed.ncbi.nlm.nih.gov/11719600/."
+        }
+      ]
+    },
+    {
+      "id": "q1218",
+      "questionHash": "2be58ab693b38360f25d0420d90c12957498ac2a82841ac233f86152a286b5a1",
+      "parts": {
+        "point": "Calcium content and absorbable calcium can differ substantially. Oxalate binds calcium in the intestinal lumen, leaving less soluble calcium available to enter the epithelium.",
+        "right": "Both meals supply the same amount of calcium to the same participants. The greater oxalate content of the spinach binds more of that calcium into poorly soluble salts. The isotope result therefore reflects a difference in bioavailability despite similar total calcium content.",
+        "wrong": {
+          "A": "Albumin binds calcium after calcium has crossed the intestinal epithelium. This cannot explain why a smaller fraction of the ingested tracer is absorbed from spinach.",
+          "C": "Urinary excretion affects whole-body retention after calcium has entered the circulation. It does not explain reduced intestinal uptake measured by the tracer method.",
+          "D": "Renal activation of vitamin D influences intestinal absorption over time. The controlled comparison of two meals points to the form in which calcium is available in the gut.",
+          "E": "Movement of calcium out of bone affects circulating calcium balance. It does not directly increase the fraction absorbed from food in the intestinal lumen."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Calcium content and absorbable calcium can differ substantially. Oxalate binds calcium in the intestinal lumen, leaving less soluble calcium available to enter the epithelium.",
+          "page": null,
+          "note": "Heaney et al., human calcium absorption from spinach: https://www.sciencedirect.com/science/article/pii/S0002916523165099. NIH Office of Dietary Supplements, calcium bioavailability in vegetables: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        },
+        {
+          "part": "right",
+          "statement": "Both meals supply the same amount of calcium to the same participants. The greater oxalate content of the spinach binds more of that calcium into poorly soluble salts. The isotope result therefore reflects a difference in bioavailability despite similar total calcium content.",
+          "page": null,
+          "note": "Heaney et al., human calcium absorption from spinach: https://www.sciencedirect.com/science/article/pii/S0002916523165099. NIH Office of Dietary Supplements, calcium bioavailability in vegetables: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Albumin binds calcium after calcium has crossed the intestinal epithelium. This cannot explain why a smaller fraction of the ingested tracer is absorbed from spinach.",
+          "page": 337,
+          "note": "Heaney et al., human calcium absorption from spinach: https://www.sciencedirect.com/science/article/pii/S0002916523165099. NIH Office of Dietary Supplements, calcium bioavailability in vegetables: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Urinary excretion affects whole-body retention after calcium has entered the circulation. It does not explain reduced intestinal uptake measured by the tracer method.",
+          "page": null,
+          "note": "Heaney et al., human calcium absorption from spinach: https://www.sciencedirect.com/science/article/pii/S0002916523165099. NIH Office of Dietary Supplements, calcium bioavailability in vegetables: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Renal activation of vitamin D influences intestinal absorption over time. The controlled comparison of two meals points to the form in which calcium is available in the gut.",
+          "page": 607,
+          "note": "Heaney et al., human calcium absorption from spinach: https://www.sciencedirect.com/science/article/pii/S0002916523165099. NIH Office of Dietary Supplements, calcium bioavailability in vegetables: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Movement of calcium out of bone affects circulating calcium balance. It does not directly increase the fraction absorbed from food in the intestinal lumen.",
+          "page": null,
+          "note": "Heaney et al., human calcium absorption from spinach: https://www.sciencedirect.com/science/article/pii/S0002916523165099. NIH Office of Dietary Supplements, calcium bioavailability in vegetables: https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/."
+        }
+      ]
+    },
+    {
+      "id": "q1219",
+      "questionHash": "e34f4a6c43c6eaf7de1cf8f8a8e9ac974f2a23b923aeda8631c02caa1fb822e8",
+      "parts": {
+        "point": "Arrhythmogenic right ventricular cardiomyopathy produces regional ventricular dysfunction and arrhythmias associated with myocardial replacement by fibrous or fibrofatty tissue.",
+        "right": "A left bundle branch block pattern during ventricular tachycardia is consistent with an origin in the right ventricle. Regional dyskinesia and scar provide its structural substrate. Exercise-associated symptoms and a sibling’s sudden death during exercise strengthen the case for an inherited cardiomyopathy.",
+        "wrong": {
+          "B": "Brugada syndrome can cause sudden death and right precordial ECG abnormalities. Regional right ventricular dyskinesia and structural scar favor cardiomyopathy.",
+          "C": "Adrenergic stress can trigger ventricular arrhythmias in this inherited disorder, but cardiac structure is usually normal. The tachycardia here is monomorphic in a structurally abnormal right ventricle.",
+          "D": "Hypertrophic cardiomyopathy can cause exertional syncope and familial sudden death. The absence of left ventricular hypertrophy and the right ventricular scar argue against it.",
+          "E": "Myocarditis can produce scar and arrhythmia. The family history and the combination of regional right ventricular dysfunction with characteristic electrical findings favor an inherited cardiomyopathy."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Arrhythmogenic right ventricular cardiomyopathy produces regional ventricular dysfunction and arrhythmias associated with myocardial replacement by fibrous or fibrofatty tissue.",
+          "page": null,
+          "note": "2010 revised Task Force criteria for arrhythmogenic right ventricular cardiomyopathy: https://doi.org/10.1161/CIRCULATIONAHA.108.840827."
+        },
+        {
+          "part": "right",
+          "statement": "A left bundle branch block pattern during ventricular tachycardia is consistent with an origin in the right ventricle. Regional dyskinesia and scar provide its structural substrate. Exercise-associated symptoms and a sibling’s sudden death during exercise strengthen the case for an inherited cardiomyopathy.",
+          "page": null,
+          "note": "2010 revised Task Force criteria for arrhythmogenic right ventricular cardiomyopathy: https://doi.org/10.1161/CIRCULATIONAHA.108.840827."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Brugada syndrome can cause sudden death and right precordial ECG abnormalities. Regional right ventricular dyskinesia and structural scar favor cardiomyopathy.",
+          "page": 311,
+          "note": "2010 revised Task Force criteria for arrhythmogenic right ventricular cardiomyopathy: https://doi.org/10.1161/CIRCULATIONAHA.108.840827."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Adrenergic stress can trigger ventricular arrhythmias in this inherited disorder, but cardiac structure is usually normal. The tachycardia here is monomorphic in a structurally abnormal right ventricle.",
+          "page": null,
+          "note": "2010 revised Task Force criteria for arrhythmogenic right ventricular cardiomyopathy: https://doi.org/10.1161/CIRCULATIONAHA.108.840827."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Hypertrophic cardiomyopathy can cause exertional syncope and familial sudden death. The absence of left ventricular hypertrophy and the right ventricular scar argue against it.",
+          "page": 314,
+          "note": "2010 revised Task Force criteria for arrhythmogenic right ventricular cardiomyopathy: https://doi.org/10.1161/CIRCULATIONAHA.108.840827."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Myocarditis can produce scar and arrhythmia. The family history and the combination of regional right ventricular dysfunction with characteristic electrical findings favor an inherited cardiomyopathy.",
+          "page": 320,
+          "note": "2010 revised Task Force criteria for arrhythmogenic right ventricular cardiomyopathy: https://doi.org/10.1161/CIRCULATIONAHA.108.840827."
+        }
+      ]
+    },
+    {
+      "id": "q1220",
+      "questionHash": "90d317ce806a066c1cbc04a01af6bced6c89753a46e516adab2ec953e5e3b0fb",
+      "parts": {
+        "point": "A newly transplanted heart has an intrinsic rhythm but lacks normal direct autonomic innervation. During exercise its rate depends more on circulating catecholamines, whose concentrations change more slowly than direct autonomic signals.",
+        "right": "A relatively high resting pulse is consistent with loss of resting vagal tone. At exercise onset there is no immediate vagal withdrawal or direct sympathetic input to the donor sinus node. Heart rate rises as circulating catecholamines act and falls more slowly as that stimulation subsides.",
+        "wrong": {
+          "B": "Vagal withdrawal normally contributes to the rapid early increase in heart rate. Loss of vagal control removes this rapid component instead of enhancing it.",
+          "C": "The normal resting rhythm and gradual exercise-related acceleration show that the donor sinus node can generate and modulate impulses.",
+          "D": "Direct sympathetic activation would support a prompt acceleration. The recent graft has lost its original cardiac autonomic connections.",
+          "E": "Catecholamine levels rise in this patient. Their slower humoral action helps explain why heart rate gradually increases despite loss of rapid neural input."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A newly transplanted heart has an intrinsic rhythm but lacks normal direct autonomic innervation. During exercise its rate depends more on circulating catecholamines, whose concentrations change more slowly than direct autonomic signals.",
+          "page": null,
+          "note": "European Association of Preventive Cardiology and partner societies, prevention and rehabilitation after heart transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC11250379/."
+        },
+        {
+          "part": "right",
+          "statement": "A relatively high resting pulse is consistent with loss of resting vagal tone. At exercise onset there is no immediate vagal withdrawal or direct sympathetic input to the donor sinus node. Heart rate rises as circulating catecholamines act and falls more slowly as that stimulation subsides.",
+          "page": null,
+          "note": "European Association of Preventive Cardiology and partner societies, prevention and rehabilitation after heart transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC11250379/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Vagal withdrawal normally contributes to the rapid early increase in heart rate. Loss of vagal control removes this rapid component instead of enhancing it.",
+          "page": null,
+          "note": "European Association of Preventive Cardiology and partner societies, prevention and rehabilitation after heart transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC11250379/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The normal resting rhythm and gradual exercise-related acceleration show that the donor sinus node can generate and modulate impulses.",
+          "page": 296,
+          "note": "European Association of Preventive Cardiology and partner societies, prevention and rehabilitation after heart transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC11250379/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Direct sympathetic activation would support a prompt acceleration. The recent graft has lost its original cardiac autonomic connections.",
+          "page": null,
+          "note": "European Association of Preventive Cardiology and partner societies, prevention and rehabilitation after heart transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC11250379/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Catecholamine levels rise in this patient. Their slower humoral action helps explain why heart rate gradually increases despite loss of rapid neural input.",
+          "page": null,
+          "note": "European Association of Preventive Cardiology and partner societies, prevention and rehabilitation after heart transplantation: https://pmc.ncbi.nlm.nih.gov/articles/PMC11250379/."
+        }
+      ]
+    },
+    {
+      "id": "q1221",
+      "questionHash": "2857488a25258e84b1f3f2e646a4a2c5965c2f125140eea0a6c09cd7c7128bf5",
+      "parts": {
+        "point": "The peak instantaneous Doppler gradient across a stenotic valve is estimated from the highest aligned jet velocity. Mean gradient instead depends on the pressure differences throughout ejection.",
+        "right": "At the highest point of the envelope the jet reaches 4 m/s. Substitution gives 4 × (4 m/s)² = 64 mm Hg. Averaging velocities, or using the width of the ejection interval, would not give the requested peak instantaneous gradient.",
+        "wrong": {
+          "A": "Four is the numerical peak velocity in m/s. Pressure gradient requires squaring that velocity and multiplying by the factor of 4.",
+          "B": "Squaring the 4 m/s peak gives 16. The equation includes an additional coefficient of 4.",
+          "C": "A gradient of 32 mm Hg would correspond to a velocity of about 2.83 m/s. The peak of the envelope is 4 m/s.",
+          "E": "A gradient of 80 mm Hg would require a peak velocity of about 4.47 m/s. The displayed envelope reaches 4.0 m/s."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The peak instantaneous Doppler gradient across a stenotic valve is estimated from the highest aligned jet velocity. Mean gradient instead depends on the pressure differences throughout ejection.",
+          "page": null,
+          "note": "ASE/EACVI, echocardiographic assessment of aortic stenosis: https://doi.org/10.1016/j.echo.2017.02.009."
+        },
+        {
+          "part": "right",
+          "statement": "At the highest point of the envelope the jet reaches 4 m/s. Substitution gives 4 × (4 m/s)² = 64 mm Hg. Averaging velocities, or using the width of the ejection interval, would not give the requested peak instantaneous gradient.",
+          "page": null,
+          "note": "ASE/EACVI, echocardiographic assessment of aortic stenosis: https://doi.org/10.1016/j.echo.2017.02.009."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Four is the numerical peak velocity in m/s. Pressure gradient requires squaring that velocity and multiplying by the factor of 4.",
+          "page": null,
+          "note": "ASE/EACVI, echocardiographic assessment of aortic stenosis: https://doi.org/10.1016/j.echo.2017.02.009."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Squaring the 4 m/s peak gives 16. The equation includes an additional coefficient of 4.",
+          "page": null,
+          "note": "ASE/EACVI, echocardiographic assessment of aortic stenosis: https://doi.org/10.1016/j.echo.2017.02.009."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A gradient of 32 mm Hg would correspond to a velocity of about 2.83 m/s. The peak of the envelope is 4 m/s.",
+          "page": null,
+          "note": "ASE/EACVI, echocardiographic assessment of aortic stenosis: https://doi.org/10.1016/j.echo.2017.02.009."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A gradient of 80 mm Hg would require a peak velocity of about 4.47 m/s. The displayed envelope reaches 4.0 m/s.",
+          "page": null,
+          "note": "ASE/EACVI, echocardiographic assessment of aortic stenosis: https://doi.org/10.1016/j.echo.2017.02.009."
+        }
+      ]
+    },
+    {
+      "id": "q1222",
+      "questionHash": "fefe4b8112abefa9130aeb1696f55acae3165184dd578753a21140ae271cc887",
+      "parts": {
+        "point": "Psittacosis is a zoonotic pneumonia associated with exposure to infected birds, especially parrots and related species. Marked headache and a dry cough are common.",
+        "right": "Two people who handled the same group of sick cockatiels developed similar febrile pneumonia. The cluster, compatible incubation interval, headache, and mild hepatic involvement support Chlamydia psittaci.",
+        "wrong": {
+          "B": "Q fever can cause pneumonia and hepatitis. Livestock and products of parturition are characteristic exposures, whereas both affected workers handled ill parrots.",
+          "C": "Histoplasma exposure can occur after disruption of soil enriched by bird or bat droppings. Illness in the birds themselves and a close shared cockatiel exposure favor an avian-associated bacterial pneumonia.",
+          "D": "Legionella can cause atypical pneumonia with extrapulmonary findings. A shared aerosolized water source would fit better than contact with a specific group of ill pet birds.",
+          "E": "Mycoplasma spreads among people in close contact and can cause a dry cough. The paired illness after a distinctive animal exposure and systemic symptoms favor psittacosis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Psittacosis is a zoonotic pneumonia associated with exposure to infected birds, especially parrots and related species. Marked headache and a dry cough are common.",
+          "page": 147,
+          "note": "CDC, clinical overview of psittacosis: https://www.cdc.gov/psittacosis/hcp/clinical-overview/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "Two people who handled the same group of sick cockatiels developed similar febrile pneumonia. The cluster, compatible incubation interval, headache, and mild hepatic involvement support Chlamydia psittaci.",
+          "page": 147,
+          "note": "CDC, clinical overview of psittacosis: https://www.cdc.gov/psittacosis/hcp/clinical-overview/index.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Q fever can cause pneumonia and hepatitis. Livestock and products of parturition are characteristic exposures, whereas both affected workers handled ill parrots.",
+          "page": 147,
+          "note": "CDC, clinical overview of psittacosis: https://www.cdc.gov/psittacosis/hcp/clinical-overview/index.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Histoplasma exposure can occur after disruption of soil enriched by bird or bat droppings. Illness in the birds themselves and a close shared cockatiel exposure favor an avian-associated bacterial pneumonia.",
+          "page": 149,
+          "note": "CDC, clinical overview of psittacosis: https://www.cdc.gov/psittacosis/hcp/clinical-overview/index.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Legionella can cause atypical pneumonia with extrapulmonary findings. A shared aerosolized water source would fit better than contact with a specific group of ill pet birds.",
+          "page": 141,
+          "note": "CDC, clinical overview of psittacosis: https://www.cdc.gov/psittacosis/hcp/clinical-overview/index.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Mycoplasma spreads among people in close contact and can cause a dry cough. The paired illness after a distinctive animal exposure and systemic symptoms favor psittacosis.",
+          "page": 148,
+          "note": "CDC, clinical overview of psittacosis: https://www.cdc.gov/psittacosis/hcp/clinical-overview/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q1223",
+      "questionHash": "ce87ca9ac23ddae1577a463f14d244f1f9f81925015c17cb36319355de66ec4c",
+      "parts": {
+        "point": "Cooking converts some creatine in meat to creatinine. Absorption of this dietary creatinine can transiently raise serum creatinine and lower a creatinine-based GFR estimate without a fall in true GFR.",
+        "right": "The effect depends on the meal, resolves during fasting, and occurs without a decrease in marker clearance. Absorbed creatinine changes the concentration used by the estimating equation independently of filtration.",
+        "wrong": {
+          "A": "Loss of functioning glomeruli would lower clearance of the infused filtration marker and would not ordinarily reverse overnight.",
+          "C": "Protein content is matched, yet the change occurs only after cooked meat. A direct dietary source better explains the immediate rise.",
+          "D": "A fall in GFR sufficient to account for the change should reduce clearance of the infused filtration marker. The independent measurement remains stable.",
+          "E": "Reduced tubular secretion can raise serum creatinine with unchanged GFR for certain drugs. The demonstrated effect of cooked meat is input of additional creatinine, and the case provides no calcium-related interaction."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cooking converts some creatine in meat to creatinine. Absorption of this dietary creatinine can transiently raise serum creatinine and lower a creatinine-based GFR estimate without a fall in true GFR.",
+          "page": null,
+          "note": "Preiss et al., influence of a cooked-meat meal on estimated GFR: https://pubmed.ncbi.nlm.nih.gov/17270090/."
+        },
+        {
+          "part": "right",
+          "statement": "The effect depends on the meal, resolves during fasting, and occurs without a decrease in marker clearance. Absorbed creatinine changes the concentration used by the estimating equation independently of filtration.",
+          "page": null,
+          "note": "Preiss et al., influence of a cooked-meat meal on estimated GFR: https://pubmed.ncbi.nlm.nih.gov/17270090/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Loss of functioning glomeruli would lower clearance of the infused filtration marker and would not ordinarily reverse overnight.",
+          "page": 600,
+          "note": "Preiss et al., influence of a cooked-meat meal on estimated GFR: https://pubmed.ncbi.nlm.nih.gov/17270090/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Protein content is matched, yet the change occurs only after cooked meat. A direct dietary source better explains the immediate rise.",
+          "page": 600,
+          "note": "Preiss et al., influence of a cooked-meat meal on estimated GFR: https://pubmed.ncbi.nlm.nih.gov/17270090/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A fall in GFR sufficient to account for the change should reduce clearance of the infused filtration marker. The independent measurement remains stable.",
+          "page": 600,
+          "note": "Preiss et al., influence of a cooked-meat meal on estimated GFR: https://pubmed.ncbi.nlm.nih.gov/17270090/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Reduced tubular secretion can raise serum creatinine with unchanged GFR for certain drugs. The demonstrated effect of cooked meat is input of additional creatinine, and the case provides no calcium-related interaction.",
+          "page": 600,
+          "note": "Preiss et al., influence of a cooked-meat meal on estimated GFR: https://pubmed.ncbi.nlm.nih.gov/17270090/."
+        }
+      ]
+    },
+    {
+      "id": "q1224",
+      "questionHash": "f721e6e792a868ac4bf41a8df3df46bb9b893c59a0536be1cf909ca244d3c05f",
+      "parts": {
+        "point": "Whole-kidney glucose reabsorption approaches a transport maximum gradually. Differences among nephrons in filtered load relative to transport capacity contribute to the curved transition, called splay.",
+        "right": "At a filtered load of 260 mg/min, 3 mg/min is already being excreted even though the combined maximum is 330 mg/min. Some nephrons are spilling glucose while others can still increase uptake, so measurable excretion appears before aggregate reabsorption reaches its plateau.",
+        "wrong": {
+          "B": "Glucose excretion in this setting reflects incomplete proximal reabsorption after filtration. A regulated distal glucose secretory process is unnecessary to account for the observations.",
+          "C": "The table shows glucose present in the filtrate even when urinary glucose excretion is zero. The threshold concerns tubular reabsorption, not passage through the filter.",
+          "D": "Uniform saturation at an identical threshold would sharpen the transition at the whole-kidney transport maximum. Differences in the loads at which individual nephrons saturate help explain the gradual transition observed here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Whole-kidney glucose reabsorption approaches a transport maximum gradually. Differences among nephrons in filtered load relative to transport capacity contribute to the curved transition, called splay.",
+          "page": 602,
+          "note": "Renal threshold, splay and nephron heterogeneity: NCBI Clinical Methods, Glucosuria, https://www.ncbi.nlm.nih.gov/books/NBK245/."
+        },
+        {
+          "part": "right",
+          "statement": "At a filtered load of 260 mg/min, 3 mg/min is already being excreted even though the combined maximum is 330 mg/min. Some nephrons are spilling glucose while others can still increase uptake, so measurable excretion appears before aggregate reabsorption reaches its plateau.",
+          "page": 602,
+          "note": "Renal threshold, splay and nephron heterogeneity: NCBI Clinical Methods, Glucosuria, https://www.ncbi.nlm.nih.gov/books/NBK245/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Glucose excretion in this setting reflects incomplete proximal reabsorption after filtration. A regulated distal glucose secretory process is unnecessary to account for the observations.",
+          "page": 603,
+          "note": "Renal threshold, splay and nephron heterogeneity: NCBI Clinical Methods, Glucosuria, https://www.ncbi.nlm.nih.gov/books/NBK245/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The table shows glucose present in the filtrate even when urinary glucose excretion is zero. The threshold concerns tubular reabsorption, not passage through the filter.",
+          "page": 602,
+          "note": "Renal threshold, splay and nephron heterogeneity: NCBI Clinical Methods, Glucosuria, https://www.ncbi.nlm.nih.gov/books/NBK245/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Uniform saturation at an identical threshold would sharpen the transition at the whole-kidney transport maximum. Differences in the loads at which individual nephrons saturate help explain the gradual transition observed here.",
+          "page": 602,
+          "note": "Renal threshold, splay and nephron heterogeneity: NCBI Clinical Methods, Glucosuria, https://www.ncbi.nlm.nih.gov/books/NBK245/."
+        }
+      ]
+    },
+    {
+      "id": "q1225",
+      "questionHash": "90bb335267dd320b718703ab2f14f8a0cf51a54e4565c35626af7be39139f2a0",
+      "parts": {
+        "point": "Peak expiratory flow can be normal between episodes of variable airway obstruction. Repeated changes during work periods with improvement away from work support a workplace association but do not identify a particular causative agent.",
+        "right": "Morning values stay near 515 L/min. Evening values fall to about 400 L/min in each work period but remain near the morning level on days away. Reappearance after return to work argues against a purely time-of-day effect.",
+        "wrong": {
+          "A": "A fixed progressive decline would not show the return to evening flow near the morning level during the intervening time away. Morning values also remain similar.",
+          "C": "The comparison uses the same clock times each day. The evening decline is large on workdays but nearly absent on days away.",
+          "D": "The diary identifies timing, but several exposures change together when she leaves work. It cannot distinguish among them or establish an immunologic mechanism.",
+          "E": "Peak expiratory flow does not measure total lung capacity. The diary shows episodic flow changes rather than a persistently reduced measured lung volume."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Peak expiratory flow can be normal between episodes of variable airway obstruction. Repeated changes during work periods with improvement away from work support a workplace association but do not identify a particular causative agent.",
+          "page": null,
+          "note": "CDC/NIOSH clinical assessment of work-related asthma and serial peak flow: https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "Morning values stay near 515 L/min. Evening values fall to about 400 L/min in each work period but remain near the morning level on days away. Reappearance after return to work argues against a purely time-of-day effect.",
+          "page": null,
+          "note": "CDC/NIOSH clinical assessment of work-related asthma and serial peak flow: https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A fixed progressive decline would not show the return to evening flow near the morning level during the intervening time away. Morning values also remain similar.",
+          "page": null,
+          "note": "CDC/NIOSH clinical assessment of work-related asthma and serial peak flow: https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The comparison uses the same clock times each day. The evening decline is large on workdays but nearly absent on days away.",
+          "page": null,
+          "note": "CDC/NIOSH clinical assessment of work-related asthma and serial peak flow: https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The diary identifies timing, but several exposures change together when she leaves work. It cannot distinguish among them or establish an immunologic mechanism.",
+          "page": null,
+          "note": "CDC/NIOSH clinical assessment of work-related asthma and serial peak flow: https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Peak expiratory flow does not measure total lung capacity. The diary shows episodic flow changes rather than a persistently reduced measured lung volume.",
+          "page": null,
+          "note": "CDC/NIOSH clinical assessment of work-related asthma and serial peak flow: https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q1226",
+      "questionHash": "9cf95bb9932dea6ee9ea1f06dc530dfbeb9a51c50e2a5edfabf25c628287a9ed",
+      "parts": {
+        "point": "A functioning renal segment that empties through a ureter below the urinary sphincter can produce continuous leakage. Other renal segments still fill the bladder, allowing normal sensation and ordinary voluntary voiding.",
+        "right": "The normally draining lower pole and contralateral kidney explain normal voids. Continuous wetting even after bladder emptying suggests that the upper pole drains to a site such as the vaginal vestibule, bypassing the urethral continence mechanism.",
+        "wrong": {
+          "A": "Urine delivered into the bladder lumen remains subject to the urethral sphincter regardless of whether the orifice lies near the bladder dome.",
+          "B": "Both moieties would empty into the reservoir controlled by the sphincter. This arrangement alone would not cause continuous leakage after voiding.",
+          "C": "An insertion proximal to the continence mechanism does not provide the uninterrupted bypass suggested by leakage during otherwise normal bladder storage."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A functioning renal segment that empties through a ureter below the urinary sphincter can produce continuous leakage. Other renal segments still fill the bladder, allowing normal sensation and ordinary voluntary voiding.",
+          "page": null,
+          "note": "European Association of Urology guideline, ectopic ureter and persistent leakage in girls with normal voiding: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        },
+        {
+          "part": "right",
+          "statement": "The normally draining lower pole and contralateral kidney explain normal voids. Continuous wetting even after bladder emptying suggests that the upper pole drains to a site such as the vaginal vestibule, bypassing the urethral continence mechanism.",
+          "page": null,
+          "note": "European Association of Urology guideline, ectopic ureter and persistent leakage in girls with normal voiding: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Urine delivered into the bladder lumen remains subject to the urethral sphincter regardless of whether the orifice lies near the bladder dome.",
+          "page": null,
+          "note": "European Association of Urology guideline, ectopic ureter and persistent leakage in girls with normal voiding: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Both moieties would empty into the reservoir controlled by the sphincter. This arrangement alone would not cause continuous leakage after voiding.",
+          "page": null,
+          "note": "European Association of Urology guideline, ectopic ureter and persistent leakage in girls with normal voiding: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "An insertion proximal to the continence mechanism does not provide the uninterrupted bypass suggested by leakage during otherwise normal bladder storage.",
+          "page": null,
+          "note": "European Association of Urology guideline, ectopic ureter and persistent leakage in girls with normal voiding: https://uroweb.org/guidelines/paediatric-urology/chapter/ureterocele-and-ectopic-ureter."
+        }
+      ]
+    },
+    {
+      "id": "q1227",
+      "questionHash": "2f55b57d2968bfdc2eb24ab2166fe70e8bf78541fda9563051c16f743bcd9e20",
+      "parts": {
+        "point": "Gallbladder mucosa can extend into the muscular wall to form a Rokitansky-Aschoff sinus. Its continuity with the surface and bland noninfiltrative lining distinguish this invagination from invasive malignant glands.",
+        "right": "The epithelial surface can be followed into the broad recess shown in the muscular wall. The smooth boundary and matching cytologically bland lining support an outpouching of native mucosa.",
+        "wrong": {
+          "A": "Cholesterolosis produces lipid-laden macrophages in the mucosa. It does not produce a deep recess lined by native biliary epithelium.",
+          "B": "Invasive adenocarcinoma generally has an irregular infiltrating architecture, often with stromal reaction. The smooth recess and bland surface-type lining favor invagination.",
+          "D": "A cavity formed by tissue necrosis would lack the intact continuous epithelial lining described here.",
+          "E": "A dilated vessel would have an endothelial lining and a vascular lumen. The pictured recess instead communicates with the epithelial surface."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Gallbladder mucosa can extend into the muscular wall to form a Rokitansky-Aschoff sinus. Its continuity with the surface and bland noninfiltrative lining distinguish this invagination from invasive malignant glands.",
+          "page": null,
+          "note": "Original CC0 gallbladder field: https://commons.wikimedia.org/wiki/File:Histopathology_of_a_false_diverticulum_of_the_gallbladder.jpg. Histopathologic study distinguishing sinus involvement from stromal invasion: https://pubmed.ncbi.nlm.nih.gov/15105650/."
+        },
+        {
+          "part": "right",
+          "statement": "The epithelial surface can be followed into the broad recess shown in the muscular wall. The smooth boundary and matching cytologically bland lining support an outpouching of native mucosa.",
+          "page": null,
+          "note": "Original CC0 gallbladder field: https://commons.wikimedia.org/wiki/File:Histopathology_of_a_false_diverticulum_of_the_gallbladder.jpg. Histopathologic study distinguishing sinus involvement from stromal invasion: https://pubmed.ncbi.nlm.nih.gov/15105650/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Cholesterolosis produces lipid-laden macrophages in the mucosa. It does not produce a deep recess lined by native biliary epithelium.",
+          "page": null,
+          "note": "Gallbladder cholesterolosis histology in human surgical specimens: https://pubmed.ncbi.nlm.nih.gov/9329016/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Invasive adenocarcinoma generally has an irregular infiltrating architecture, often with stromal reaction. The smooth recess and bland surface-type lining favor invagination.",
+          "page": null,
+          "note": "Original CC0 gallbladder field: https://commons.wikimedia.org/wiki/File:Histopathology_of_a_false_diverticulum_of_the_gallbladder.jpg. Histopathologic study distinguishing sinus involvement from stromal invasion: https://pubmed.ncbi.nlm.nih.gov/15105650/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A cavity formed by tissue necrosis would lack the intact continuous epithelial lining described here.",
+          "page": null,
+          "note": "Original CC0 gallbladder field: https://commons.wikimedia.org/wiki/File:Histopathology_of_a_false_diverticulum_of_the_gallbladder.jpg. Histopathologic study distinguishing sinus involvement from stromal invasion: https://pubmed.ncbi.nlm.nih.gov/15105650/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A dilated vessel would have an endothelial lining and a vascular lumen. The pictured recess instead communicates with the epithelial surface.",
+          "page": null,
+          "note": "Original CC0 gallbladder field: https://commons.wikimedia.org/wiki/File:Histopathology_of_a_false_diverticulum_of_the_gallbladder.jpg. Histopathologic study distinguishing sinus involvement from stromal invasion: https://pubmed.ncbi.nlm.nih.gov/15105650/."
+        }
+      ]
+    },
+    {
+      "id": "q1228",
+      "questionHash": "4c9bced5bf100c5c18d9536d8b65d1b0ba845c12497f420d27a09027fd5fb7d6",
+      "parts": {
+        "point": "Heavy Trichuris infection can cause inflammatory diarrhea, tenesmus, anemia, and rectal prolapse in children. Detection of eggs with a plug at either end supports the diagnosis.",
+        "right": "The chronic straining and prolapse suggest a substantial burden of colonic disease. The barrel-shaped eggs with two terminal plugs distinguish whipworm from the other intestinal nematodes.",
+        "wrong": {
+          "A": "Ascaris produces thick-shelled eggs, often with a rough outer coat. They lack the pair of terminal plugs typical of whipworm.",
+          "B": "Pinworm usually causes nocturnal perianal itching. Its asymmetric eggs have one flattened side rather than plugs at both poles.",
+          "C": "Hookworm can cause iron deficiency from intestinal blood loss, but its eggs are oval and thin-shelled without the characteristic plugs.",
+          "D": "Strongyloides is usually detected by larvae in stool rather than by these bipolar-plugged eggs."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Heavy Trichuris infection can cause inflammatory diarrhea, tenesmus, anemia, and rectal prolapse in children. Detection of eggs with a plug at either end supports the diagnosis.",
+          "page": 156,
+          "note": "CDC stool morphology and clinical presentation: https://www.cdc.gov/dpdx/trichuriasis/."
+        },
+        {
+          "part": "right",
+          "statement": "The chronic straining and prolapse suggest a substantial burden of colonic disease. The barrel-shaped eggs with two terminal plugs distinguish whipworm from the other intestinal nematodes.",
+          "page": 156,
+          "note": "CDC stool morphology and clinical presentation: https://www.cdc.gov/dpdx/trichuriasis/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Ascaris produces thick-shelled eggs, often with a rough outer coat. They lack the pair of terminal plugs typical of whipworm.",
+          "page": 156,
+          "note": "CDC: https://www.cdc.gov/dpdx/ascariasis/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Pinworm usually causes nocturnal perianal itching. Its asymmetric eggs have one flattened side rather than plugs at both poles.",
+          "page": 156,
+          "note": "CDC: https://www.cdc.gov/dpdx/enterobiasis/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hookworm can cause iron deficiency from intestinal blood loss, but its eggs are oval and thin-shelled without the characteristic plugs.",
+          "page": 156,
+          "note": "CDC: https://www.cdc.gov/dpdx/hookworm/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Strongyloides is usually detected by larvae in stool rather than by these bipolar-plugged eggs.",
+          "page": 156,
+          "note": "CDC: https://www.cdc.gov/dpdx/strongyloidiasis/."
+        }
+      ]
+    },
+    {
+      "id": "q1229",
+      "questionHash": "52a27f9bc5bd82d217970a04d86215626eab05e6588c2aca7fd52ee7c9ab2272",
+      "parts": {
+        "point": "Some niacin in untreated maize is bound within the grain and poorly available during human digestion. Alkaline treatment can release bound niacin, increasing the accessible fraction even without adding the vitamin.",
+        "right": "The portions supply equal analyzed niacin and tryptophan, so greater availability cannot come from a higher amount of either. The relevant change is liberation of niacin already present in the kernels.",
+        "wrong": {
+          "A": "Tryptophan can serve as a precursor for niacin synthesis in the body. The meals have equal tryptophan, and the difference described concerns availability of grain niacin.",
+          "B": "Starch does not supply an amino group or directly generate tryptophan during cooking. The final tryptophan content was matched.",
+          "D": "Intrinsic factor facilitates cobalamin absorption. It does not release bound niacin from cereal grains.",
+          "E": "Tighter association with an indigestible fraction would reduce the amount available for uptake. The processed grain shows greater availability."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Some niacin in untreated maize is bound within the grain and poorly available during human digestion. Alkaline treatment can release bound niacin, increasing the accessible fraction even without adding the vitamin.",
+          "page": 65,
+          "note": "WHO/FAO Guidelines on Food Fortification with Micronutrients, chemical release of niacin with lime treatment: https://www.who.int/docs/default-source/micronutrients/gff-part-2-en.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The portions supply equal analyzed niacin and tryptophan, so greater availability cannot come from a higher amount of either. The relevant change is liberation of niacin already present in the kernels.",
+          "page": 65,
+          "note": "WHO/FAO Guidelines on Food Fortification with Micronutrients, chemical release of niacin with lime treatment: https://www.who.int/docs/default-source/micronutrients/gff-part-2-en.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Tryptophan can serve as a precursor for niacin synthesis in the body. The meals have equal tryptophan, and the difference described concerns availability of grain niacin.",
+          "page": 65,
+          "note": "WHO/FAO Guidelines on Food Fortification with Micronutrients, chemical release of niacin with lime treatment: https://www.who.int/docs/default-source/micronutrients/gff-part-2-en.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Starch does not supply an amino group or directly generate tryptophan during cooking. The final tryptophan content was matched.",
+          "page": 65,
+          "note": "WHO/FAO Guidelines on Food Fortification with Micronutrients, chemical release of niacin with lime treatment: https://www.who.int/docs/default-source/micronutrients/gff-part-2-en.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Intrinsic factor facilitates cobalamin absorption. It does not release bound niacin from cereal grains.",
+          "page": 67,
+          "note": "WHO/FAO Guidelines on Food Fortification with Micronutrients, chemical release of niacin with lime treatment: https://www.who.int/docs/default-source/micronutrients/gff-part-2-en.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tighter association with an indigestible fraction would reduce the amount available for uptake. The processed grain shows greater availability.",
+          "page": 65,
+          "note": "WHO/FAO Guidelines on Food Fortification with Micronutrients, chemical release of niacin with lime treatment: https://www.who.int/docs/default-source/micronutrients/gff-part-2-en.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q1230",
+      "questionHash": "030085692f681d92a2789b5185d183107742a23f62155937d48539c03b184982",
+      "parts": {
+        "point": "In twin anemia-polycythemia sequence, small vascular connections in a shared placenta allow chronic net red-cell transfer. The donor develops anemia and increased erythropoiesis while the recipient becomes polycythemic, often without a striking amniotic fluid difference.",
+        "right": "Twin A has both anemia and a strong reticulocyte response, suggesting time for marrow compensation. Twin B has excess red cells. Progressive prenatal Doppler changes and the shared placenta fit chronic transfer from A to B.",
+        "wrong": {
+          "A": "Acute fetomaternal bleeding could cause anemia in A but would not make B polycythemic. The earlier Doppler changes and reticulocytosis also indicate a longer process.",
+          "B": "An acute shift could produce different hemoglobin concentrations but would not explain progressive antenatal changes or the donor’s increased reticulocyte production.",
+          "D": "Chronic transfusion is plausible, but the direction is reversed. The anemic twin with the stronger marrow response is the donor.",
+          "E": "Unequal placental supply may affect growth. It does not directly explain the combination of marked donor anemia and excess red cells in the other twin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "In twin anemia-polycythemia sequence, small vascular connections in a shared placenta allow chronic net red-cell transfer. The donor develops anemia and increased erythropoiesis while the recipient becomes polycythemic, often without a striking amniotic fluid difference.",
+          "page": null,
+          "note": "SMFM Consult Series 72: https://publications.smfm.org/publications/574-society-for-maternal-fetal-medicine-consult-series-72/. Postnatal hemoglobin and reticulocyte comparison in monochorionic twins: https://pubmed.ncbi.nlm.nih.gov/31605505/."
+        },
+        {
+          "part": "right",
+          "statement": "Twin A has both anemia and a strong reticulocyte response, suggesting time for marrow compensation. Twin B has excess red cells. Progressive prenatal Doppler changes and the shared placenta fit chronic transfer from A to B.",
+          "page": null,
+          "note": "SMFM Consult Series 72: https://publications.smfm.org/publications/574-society-for-maternal-fetal-medicine-consult-series-72/. Postnatal hemoglobin and reticulocyte comparison in monochorionic twins: https://pubmed.ncbi.nlm.nih.gov/31605505/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Acute fetomaternal bleeding could cause anemia in A but would not make B polycythemic. The earlier Doppler changes and reticulocytosis also indicate a longer process.",
+          "page": null,
+          "note": "SMFM Consult Series 72: https://publications.smfm.org/publications/574-society-for-maternal-fetal-medicine-consult-series-72/. Postnatal hemoglobin and reticulocyte comparison in monochorionic twins: https://pubmed.ncbi.nlm.nih.gov/31605505/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An acute shift could produce different hemoglobin concentrations but would not explain progressive antenatal changes or the donor’s increased reticulocyte production.",
+          "page": null,
+          "note": "SMFM Consult Series 72: https://publications.smfm.org/publications/574-society-for-maternal-fetal-medicine-consult-series-72/. Postnatal hemoglobin and reticulocyte comparison in monochorionic twins: https://pubmed.ncbi.nlm.nih.gov/31605505/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Chronic transfusion is plausible, but the direction is reversed. The anemic twin with the stronger marrow response is the donor.",
+          "page": null,
+          "note": "SMFM Consult Series 72: https://publications.smfm.org/publications/574-society-for-maternal-fetal-medicine-consult-series-72/. Postnatal hemoglobin and reticulocyte comparison in monochorionic twins: https://pubmed.ncbi.nlm.nih.gov/31605505/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Unequal placental supply may affect growth. It does not directly explain the combination of marked donor anemia and excess red cells in the other twin.",
+          "page": null,
+          "note": "SMFM Consult Series 72: https://publications.smfm.org/publications/574-society-for-maternal-fetal-medicine-consult-series-72/. Postnatal hemoglobin and reticulocyte comparison in monochorionic twins: https://pubmed.ncbi.nlm.nih.gov/31605505/."
+        }
+      ]
+    },
+    {
+      "id": "q1231",
+      "questionHash": "6add6285c64200e9a886a34b8a5f328c923f4aa1939b4120988834e6d4e1aa35",
+      "parts": {
+        "point": "Intact PTH has a circulating half-life of only a few minutes. Once a hypersecreting gland is removed, existing hormone can clear rapidly enough to assess the fall during the operation.",
+        "right": "Intact PTH falls by approximately 80% in ten minutes even though serum calcium has not yet moved. Rapid clearance after removal of the major source explains the time course.",
+        "wrong": {
+          "A": "A large protected blood reservoir would delay the decline of measurable hormone after gland excision.",
+          "B": "Persistent tight binding to an abundant plasma protein would not account for the rapid disappearance of intact hormone from circulation.",
+          "C": "PTH promotes renal calcitriol production by stimulating an enzyme. It is a peptide signal, not the molecular precursor of calcitriol.",
+          "E": "Slow redistribution would not explain a steep, reproducible fall over minutes when the hypersecreting source is removed."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Intact PTH has a circulating half-life of only a few minutes. Once a hypersecreting gland is removed, existing hormone can clear rapidly enough to assess the fall during the operation.",
+          "page": null,
+          "note": "Measured intraoperative PTH decay after excision: https://pubmed.ncbi.nlm.nih.gov/10598200/."
+        },
+        {
+          "part": "right",
+          "statement": "Intact PTH falls by approximately 80% in ten minutes even though serum calcium has not yet moved. Rapid clearance after removal of the major source explains the time course.",
+          "page": null,
+          "note": "Measured intraoperative PTH decay after excision: https://pubmed.ncbi.nlm.nih.gov/10598200/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A large protected blood reservoir would delay the decline of measurable hormone after gland excision.",
+          "page": null,
+          "note": "Measured intraoperative PTH decay after excision: https://pubmed.ncbi.nlm.nih.gov/10598200/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Persistent tight binding to an abundant plasma protein would not account for the rapid disappearance of intact hormone from circulation.",
+          "page": null,
+          "note": "Measured intraoperative PTH decay after excision: https://pubmed.ncbi.nlm.nih.gov/10598200/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "PTH promotes renal calcitriol production by stimulating an enzyme. It is a peptide signal, not the molecular precursor of calcitriol.",
+          "page": 336
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Slow redistribution would not explain a steep, reproducible fall over minutes when the hypersecreting source is removed.",
+          "page": null,
+          "note": "Measured intraoperative PTH decay after excision: https://pubmed.ncbi.nlm.nih.gov/10598200/."
+        }
+      ]
+    },
+    {
+      "id": "q1232",
+      "questionHash": "680c614267e5f9702abfdc66cab3d7039f90a3d992f8b1578c7fd53ea5410cd6",
+      "parts": {
+        "point": "Struma ovarii is an ovarian teratoma composed predominantly of thyroid tissue. When that tissue secretes excess thyroid hormone, pituitary TSH and activity in the normal cervical thyroid can be suppressed.",
+        "right": "The ovarian mass concentrates radioiodine while the normal thyroid has low uptake. This localizes functioning thyroid tissue to the ovary and explains both the biochemical thyrotoxicosis and pelvic pressure.",
+        "wrong": {
+          "A": "Exogenous hormone can suppress TSH and cervical uptake, but it would not produce intense focal radioiodine concentration within an ovarian mass.",
+          "B": "Stimulation of the cervical thyroid in Graves disease usually produces increased diffuse uptake there. It does not explain focal uptake confined to the ovary.",
+          "C": "Release of preformed hormone can suppress cervical uptake, but a separate intensely iodine-avid ovarian focus is not a feature of thyroiditis.",
+          "E": "A functioning cervical adenoma should appear as a focal hot nodule in the neck. The active focus in this patient lies in the adnexa.",
+          "F": "An autonomous pituitary source should produce an inappropriately nonsuppressed TSH, whereas this patient has suppressed TSH and a discrete ovarian focus."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Struma ovarii is an ovarian teratoma composed predominantly of thyroid tissue. When that tissue secretes excess thyroid hormone, pituitary TSH and activity in the normal cervical thyroid can be suppressed.",
+          "page": 664,
+          "note": "First Aid 2026 p. 346 includes ectopic thyroid hormone production. Ovarian radioiodine uptake with low cervical uptake in functioning struma ovarii: https://pubmed.ncbi.nlm.nih.gov/2831319/."
+        },
+        {
+          "part": "right",
+          "statement": "The ovarian mass concentrates radioiodine while the normal thyroid has low uptake. This localizes functioning thyroid tissue to the ovary and explains both the biochemical thyrotoxicosis and pelvic pressure.",
+          "page": 664,
+          "note": "First Aid 2026 p. 346 includes ectopic thyroid hormone production. Ovarian radioiodine uptake with low cervical uptake in functioning struma ovarii: https://pubmed.ncbi.nlm.nih.gov/2831319/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Exogenous hormone can suppress TSH and cervical uptake, but it would not produce intense focal radioiodine concentration within an ovarian mass.",
+          "page": 346
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Stimulation of the cervical thyroid in Graves disease usually produces increased diffuse uptake there. It does not explain focal uptake confined to the ovary.",
+          "page": 346
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Release of preformed hormone can suppress cervical uptake, but a separate intensely iodine-avid ovarian focus is not a feature of thyroiditis.",
+          "page": 346
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A functioning cervical adenoma should appear as a focal hot nodule in the neck. The active focus in this patient lies in the adnexa.",
+          "page": 346
+        },
+        {
+          "part": "wrong.F",
+          "statement": "An autonomous pituitary source should produce an inappropriately nonsuppressed TSH, whereas this patient has suppressed TSH and a discrete ovarian focus.",
+          "page": 346
+        }
+      ]
+    },
+    {
+      "id": "q1233",
+      "questionHash": "0c5bd69f81db94c4fae0cefeac3a72b563556d63424271c7af33946c2c76c9c8",
+      "parts": {
+        "point": "Spermatogenesis requires a temperature below core body temperature. A persistently undescended testis is prone to loss of seminiferous germ cells, while normal systemic androgen levels can be maintained, particularly with a normal contralateral testis.",
+        "right": "Normal virilization establishes adequate androgen exposure but does not establish normal sperm production in the small undescended testis. Tubular germ-cell depletion is the expected local injury.",
+        "wrong": {
+          "A": "Granulomatous inflammation around escaped sperm suggests a reaction to tissue injury or obstruction. It is not the expected direct effect of higher testicular temperature.",
+          "B": "Ductal dilation with intact sperm production would favor outflow obstruction. A persistently undescended testis is especially vulnerable at the site of sperm production.",
+          "C": "Chronic increased temperature interferes with sperm production. Expansion of the late germ-cell population would be the opposite finding.",
+          "E": "Leydig cells produce testosterone. Selective loss of that compartment with spared spermatogenesis would not match the typical local vulnerability of an undescended testis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Spermatogenesis requires a temperature below core body temperature. A persistently undescended testis is prone to loss of seminiferous germ cells, while normal systemic androgen levels can be maintained, particularly with a normal contralateral testis.",
+          "page": 669
+        },
+        {
+          "part": "right",
+          "statement": "Normal virilization establishes adequate androgen exposure but does not establish normal sperm production in the small undescended testis. Tubular germ-cell depletion is the expected local injury.",
+          "page": 669
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Granulomatous inflammation around escaped sperm suggests a reaction to tissue injury or obstruction. It is not the expected direct effect of higher testicular temperature.",
+          "page": 669,
+          "note": "Human epididymal sperm extravasation after obstruction: https://pubmed.ncbi.nlm.nih.gov/437165/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Ductal dilation with intact sperm production would favor outflow obstruction. A persistently undescended testis is especially vulnerable at the site of sperm production.",
+          "page": 669
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Chronic increased temperature interferes with sperm production. Expansion of the late germ-cell population would be the opposite finding.",
+          "page": 669
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Leydig cells produce testosterone. Selective loss of that compartment with spared spermatogenesis would not match the typical local vulnerability of an undescended testis.",
+          "page": 669
+        }
+      ]
+    },
+    {
+      "id": "q1234",
+      "questionHash": "c87fad25ffefa90aaf5631914b1eb2ec8f36a6c63882618097fec2000a8ec9f4",
+      "parts": {
+        "point": "During fasting, breakdown of stored adipocyte triglycerides releases fatty acids and glycerol. The insulin response to carbohydrate feeding suppresses this breakdown and limits the release of both products.",
+        "right": "The carbohydrate beverage raises insulin without introducing a dietary triglyceride load. With adipose blood flow unchanged, reduced export of both glycerol and nonesterified fatty acids points to reduced mobilization of stored fat.",
+        "wrong": {
+          "B": "Less glycerol-3-phosphate would limit re-esterification, tending to leave more fatty acid available for release. It would not explain the coordinated reduction in products of triglyceride breakdown.",
+          "C": "Adrenergic stimulation promotes intracellular lipolysis. That would tend to raise release of glycerol and fatty acids.",
+          "D": "Increased triglyceride breakdown would generate more glycerol and fatty acids. Their net release instead falls after the carbohydrate meal.",
+          "E": "Chylomicron triglycerides are processed at the capillary surface and follow dietary fat intake. The beverage contains no fat, and the question asks about the response inside adipocytes."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "During fasting, breakdown of stored adipocyte triglycerides releases fatty acids and glycerol. The insulin response to carbohydrate feeding suppresses this breakdown and limits the release of both products.",
+          "page": 91,
+          "note": "Primary human adipose tissue study of insulin, intracellular lipolysis, and fatty-acid output: https://pubmed.ncbi.nlm.nih.gov/2721118/."
+        },
+        {
+          "part": "right",
+          "statement": "The carbohydrate beverage raises insulin without introducing a dietary triglyceride load. With adipose blood flow unchanged, reduced export of both glycerol and nonesterified fatty acids points to reduced mobilization of stored fat.",
+          "page": 91,
+          "note": "Primary human adipose tissue study of insulin, intracellular lipolysis, and fatty-acid output: https://pubmed.ncbi.nlm.nih.gov/2721118/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Less glycerol-3-phosphate would limit re-esterification, tending to leave more fatty acid available for release. It would not explain the coordinated reduction in products of triglyceride breakdown.",
+          "page": 91,
+          "note": "Primary human adipose tissue study of insulin, intracellular lipolysis, and fatty-acid output: https://pubmed.ncbi.nlm.nih.gov/2721118/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Adrenergic stimulation promotes intracellular lipolysis. That would tend to raise release of glycerol and fatty acids.",
+          "page": 91,
+          "note": "Primary human adipose tissue study of insulin, intracellular lipolysis, and fatty-acid output: https://pubmed.ncbi.nlm.nih.gov/2721118/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Increased triglyceride breakdown would generate more glycerol and fatty acids. Their net release instead falls after the carbohydrate meal.",
+          "page": 91,
+          "note": "Primary human adipose tissue study of insulin, intracellular lipolysis, and fatty-acid output: https://pubmed.ncbi.nlm.nih.gov/2721118/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Chylomicron triglycerides are processed at the capillary surface and follow dietary fat intake. The beverage contains no fat, and the question asks about the response inside adipocytes.",
+          "page": 91
+        }
+      ]
+    },
+    {
+      "id": "q1235",
+      "questionHash": "8b25d3654a31d0cf171cedad28791be68957dcf71c75985361da9b87138f6e55",
+      "parts": {
+        "point": "The placenta uses sulfated fetal steroid precursors to make estriol. Placental steroid sulfatase deficiency impairs removal of sulfate, lowers maternal estriol, and can present after birth as X-linked ichthyosis in a male infant.",
+        "right": "Abundant sulfated precursor with very low estriol suggests failure to make that precursor available for later estrogen synthesis. The boy’s scaling and affected maternal uncle support X-linked steroid sulfatase deficiency.",
+        "wrong": {
+          "A": "Aromatase deficiency also limits estrogen production but can cause maternal virilization and does not account for the boy’s X-linked pattern of ichthyosis.",
+          "B": "This is an early step in steroidogenesis. It does not account for failure to use abundant sulfated fetal adrenal precursors or the later skin findings.",
+          "C": "Placental inactivation of cortisol affects fetal glucocorticoid exposure. It does not supply unconjugated precursors for estriol synthesis.",
+          "D": "This reaction produces a potent androgen important for male external genital development. It is not the placental step needed to release sulfated substrates for estriol synthesis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The placenta uses sulfated fetal steroid precursors to make estriol. Placental steroid sulfatase deficiency impairs removal of sulfate, lowers maternal estriol, and can present after birth as X-linked ichthyosis in a male infant.",
+          "page": 648,
+          "note": "Human prenatal steroid profiles in X-linked steroid sulfatase deficiency: https://pubmed.ncbi.nlm.nih.gov/6461439/ and https://pubmed.ncbi.nlm.nih.gov/7726134/."
+        },
+        {
+          "part": "right",
+          "statement": "Abundant sulfated precursor with very low estriol suggests failure to make that precursor available for later estrogen synthesis. The boy’s scaling and affected maternal uncle support X-linked steroid sulfatase deficiency.",
+          "page": 648,
+          "note": "Human prenatal steroid profiles in X-linked steroid sulfatase deficiency: https://pubmed.ncbi.nlm.nih.gov/6461439/ and https://pubmed.ncbi.nlm.nih.gov/7726134/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Aromatase deficiency also limits estrogen production but can cause maternal virilization and does not account for the boy’s X-linked pattern of ichthyosis.",
+          "page": 656,
+          "note": "Human prenatal steroid profiles in X-linked steroid sulfatase deficiency: https://pubmed.ncbi.nlm.nih.gov/6461439/ and https://pubmed.ncbi.nlm.nih.gov/7726134/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This is an early step in steroidogenesis. It does not account for failure to use abundant sulfated fetal adrenal precursors or the later skin findings.",
+          "page": 339,
+          "note": "Human prenatal steroid profiles in X-linked steroid sulfatase deficiency: https://pubmed.ncbi.nlm.nih.gov/6461439/ and https://pubmed.ncbi.nlm.nih.gov/7726134/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Placental inactivation of cortisol affects fetal glucocorticoid exposure. It does not supply unconjugated precursors for estriol synthesis.",
+          "page": 339,
+          "note": "Perfused human placental cortisol and cortisone metabolism: https://pubmed.ncbi.nlm.nih.gov/9950140/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "This reaction produces a potent androgen important for male external genital development. It is not the placental step needed to release sulfated substrates for estriol synthesis.",
+          "page": 640,
+          "note": "Human prenatal steroid profiles in X-linked steroid sulfatase deficiency: https://pubmed.ncbi.nlm.nih.gov/6461439/ and https://pubmed.ncbi.nlm.nih.gov/7726134/."
+        }
+      ]
+    },
+    {
+      "id": "q1236",
+      "questionHash": "41ef08981bc06ad7cd3e1d6328965e426fa88283ae7bbd0087170fc443ef2dfe",
+      "parts": {
+        "point": "Choline supplies substrate for phosphatidylcholine synthesis. Hepatocytes need phosphatidylcholine to assemble and secrete triglyceride-rich VLDL particles, so inadequate choline can promote hepatic fat retention.",
+        "right": "Body weight and macronutrient provision are stable, and restoring choline reverses the changes. A limitation in the phospholipid required for VLDL assembly explains reduced export and increased hepatic triglyceride.",
+        "wrong": {
+          "A": "Chylomicrons carry absorbed dietary lipids from the intestine. The experiment specifically measures particles secreted by the liver.",
+          "C": "This initiates bile acid synthesis. It does not provide the choline-containing phospholipid needed to export hepatic triglyceride.",
+          "D": "Lipoprotein lipase acts on particles after secretion. Reduced release of particles from the liver identifies an earlier limitation.",
+          "E": "Lipid exchange in plasma occurs after particles have entered the bloodstream. It is distinct from the hepatic phosphatidylcholine requirement for secretion."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Choline supplies substrate for phosphatidylcholine synthesis. Hepatocytes need phosphatidylcholine to assemble and secrete triglyceride-rich VLDL particles, so inadequate choline can promote hepatic fat retention.",
+          "page": null,
+          "note": "NIH dietary choline assessment: https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/. Experimental hepatic phosphatidylcholine requirement for VLDL export: https://pubmed.ncbi.nlm.nih.gov/2738069/."
+        },
+        {
+          "part": "right",
+          "statement": "Body weight and macronutrient provision are stable, and restoring choline reverses the changes. A limitation in the phospholipid required for VLDL assembly explains reduced export and increased hepatic triglyceride.",
+          "page": null,
+          "note": "NIH dietary choline assessment: https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/. Experimental hepatic phosphatidylcholine requirement for VLDL export: https://pubmed.ncbi.nlm.nih.gov/2738069/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Chylomicrons carry absorbed dietary lipids from the intestine. The experiment specifically measures particles secreted by the liver.",
+          "page": 90
+        },
+        {
+          "part": "wrong.C",
+          "statement": "This initiates bile acid synthesis. It does not provide the choline-containing phospholipid needed to export hepatic triglyceride.",
+          "page": 382,
+          "note": "NIH dietary choline assessment: https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/. Experimental hepatic phosphatidylcholine requirement for VLDL export: https://pubmed.ncbi.nlm.nih.gov/2738069/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Lipoprotein lipase acts on particles after secretion. Reduced release of particles from the liver identifies an earlier limitation.",
+          "page": 91
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Lipid exchange in plasma occurs after particles have entered the bloodstream. It is distinct from the hepatic phosphatidylcholine requirement for secretion.",
+          "page": 91
+        }
+      ]
+    },
+    {
+      "id": "q1237",
+      "questionHash": "9bd1df8a0b55f231ef9d4a51dc6eb0688a2e621baf4c4cc1ce877d99d6f08ad3",
+      "parts": {
+        "point": "Coxiella burnetii can cause persistent focal infection of an abnormal or prosthetic valve. Routine blood cultures may remain negative, and a high phase I IgG titer together with evidence of endocarditis supports chronic Q fever.",
+        "right": "The prosthetic valve, prolonged constitutional illness, livestock exposure, and new valvular dysfunction indicate a persistent focus. The strongly elevated phase I antibody titer narrows the cause of culture-negative endocarditis to Coxiella.",
+        "wrong": {
+          "A": "Bartonella is another cause of culture-negative endocarditis, often associated with cat exposure. The high phase I IgG result instead supports Coxiella infection.",
+          "C": "Enterococci can cause valvular infection, but ordinary blood cultures usually detect them before antibiotics. This phase-specific serologic pattern favors Coxiella.",
+          "D": "Staphylococcus aureus is an important acute cause of endocarditis but usually grows in routine blood cultures. It does not explain the characteristic phase I antibody result.",
+          "E": "This bloodstream infection can involve valves and is associated with colonic lesions. It does not explain the specific serology and usually can be recovered from routine blood cultures."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Coxiella burnetii can cause persistent focal infection of an abnormal or prosthetic valve. Routine blood cultures may remain negative, and a high phase I IgG titer together with evidence of endocarditis supports chronic Q fever.",
+          "page": 148,
+          "note": "CDC clinical and laboratory criteria for chronic Q fever: https://www.cdc.gov/q-fever/hcp/diagnosis-testing/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "The prosthetic valve, prolonged constitutional illness, livestock exposure, and new valvular dysfunction indicate a persistent focus. The strongly elevated phase I antibody titer narrows the cause of culture-negative endocarditis to Coxiella.",
+          "page": 148,
+          "note": "CDC clinical and laboratory criteria for chronic Q fever: https://www.cdc.gov/q-fever/hcp/diagnosis-testing/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Bartonella is another cause of culture-negative endocarditis, often associated with cat exposure. The high phase I IgG result instead supports Coxiella infection.",
+          "page": 318,
+          "note": "CDC clinical and laboratory criteria for chronic Q fever: https://www.cdc.gov/q-fever/hcp/diagnosis-testing/index.html."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Enterococci can cause valvular infection, but ordinary blood cultures usually detect them before antibiotics. This phase-specific serologic pattern favors Coxiella.",
+          "page": 318,
+          "note": "CDC clinical and laboratory criteria for chronic Q fever: https://www.cdc.gov/q-fever/hcp/diagnosis-testing/index.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Staphylococcus aureus is an important acute cause of endocarditis but usually grows in routine blood cultures. It does not explain the characteristic phase I antibody result.",
+          "page": 318,
+          "note": "CDC clinical and laboratory criteria for chronic Q fever: https://www.cdc.gov/q-fever/hcp/diagnosis-testing/index.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "This bloodstream infection can involve valves and is associated with colonic lesions. It does not explain the specific serology and usually can be recovered from routine blood cultures.",
+          "page": 318,
+          "note": "CDC clinical and laboratory criteria for chronic Q fever: https://www.cdc.gov/q-fever/hcp/diagnosis-testing/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q1238",
+      "questionHash": "1c5556482cd97c5cb9e4bb0524b47a17d10c62cec33b12fbb5783a480a16e58d",
+      "parts": {
+        "point": "Uniparental heterodisomy means that two different homologs from one parent are represented. Isodisomy instead duplicates the same parental homolog, making informative loci homozygous over the affected region.",
+        "right": "At each marker the child carries both of the mother’s different alleles and neither paternal allele. The copy number of two excludes a simple deletion. Together these results support maternal heterodisomy in the tested region.",
+        "wrong": {
+          "A": "Each father-specific allele differs from both maternal alleles, yet none appears in the child. Ordinary biparental inheritance would contribute a paternal marker allele.",
+          "B": "Duplicating one maternal copy would give identical alleles at a marker on both copies. The child instead carries both distinct maternal alleles at all three loci.",
+          "D": "The child’s alleles match the mother’s pair and differ from the father’s. Paternal heterodisomy would give the opposite pattern.",
+          "E": "Loss alone leaves a single copy. The child has two copies and is heterozygous for the maternal alleles.",
+          "F": "A third homolog would increase copy number in the tested cells, and paternal material should introduce paternal marker alleles. Neither observation is present."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Uniparental heterodisomy means that two different homologs from one parent are represented. Isodisomy instead duplicates the same parental homolog, making informative loci homozygous over the affected region.",
+          "page": 55,
+          "note": "Case-specific reading of the three informative markers in the original exhibit."
+        },
+        {
+          "part": "right",
+          "statement": "At each marker the child carries both of the mother’s different alleles and neither paternal allele. The copy number of two excludes a simple deletion. Together these results support maternal heterodisomy in the tested region.",
+          "page": 55,
+          "note": "Case-specific reading of the three informative markers in the original exhibit."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Each father-specific allele differs from both maternal alleles, yet none appears in the child. Ordinary biparental inheritance would contribute a paternal marker allele.",
+          "page": 55,
+          "note": "Case-specific reading of the three informative markers in the original exhibit."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Duplicating one maternal copy would give identical alleles at a marker on both copies. The child instead carries both distinct maternal alleles at all three loci.",
+          "page": 55,
+          "note": "Case-specific reading of the three informative markers in the original exhibit."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The child’s alleles match the mother’s pair and differ from the father’s. Paternal heterodisomy would give the opposite pattern.",
+          "page": 55,
+          "note": "Case-specific reading of the three informative markers in the original exhibit."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Loss alone leaves a single copy. The child has two copies and is heterozygous for the maternal alleles.",
+          "page": 55,
+          "note": "Case-specific reading of the three informative markers in the original exhibit."
+        },
+        {
+          "part": "wrong.F",
+          "statement": "A third homolog would increase copy number in the tested cells, and paternal material should introduce paternal marker alleles. Neither observation is present.",
+          "page": 55,
+          "note": "Case-specific reading of the three informative markers in the original exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q1239",
+      "questionHash": "a3ab897789b98c8988cb04fa91562f8390f8eb4619cec96a1eb1c8ddcfa173b3",
+      "parts": {
+        "point": "When the liver extracts nearly all of a drug delivered in each pass, hepatic clearance depends strongly on blood flow. Decreased flow reduces clearance of an intravenously infused high-extraction drug.",
+        "right": "The liver already extracts over 90% of the drug in each pass. Even complete extraction could not offset a one-third fall in blood flow. Clearance falls, and an unchanged infusion rate requires a higher steady-state blood concentration.",
+        "wrong": {
+          "A": "The direction of clearance is correct. At an unchanged infusion rate, a lower clearance raises the concentration required for elimination to match input.",
+          "C": "Lower flow slows delivery of this highly extracted drug. It does not increase systemic clearance.",
+          "D": "Less blood reaching the liver does not increase clearance of a flow-limited drug. Increased clearance at fixed infusion would also lower the steady-state concentration.",
+          "E": "That pattern would be more plausible if hepatic extraction were low and clearance depended mainly on enzyme capacity. Nearly complete extraction makes a change in delivery important."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When the liver extracts nearly all of a drug delivered in each pass, hepatic clearance depends strongly on blood flow. Decreased flow reduces clearance of an intravenously infused high-extraction drug.",
+          "page": null,
+          "note": "Hepatic drug elimination and blood-flow experiments: https://pubmed.ncbi.nlm.nih.gov/1195129/. Clearance = blood flow × extraction fraction, with an already high extraction fraction in the original case."
+        },
+        {
+          "part": "right",
+          "statement": "The liver already extracts over 90% of the drug in each pass. Even complete extraction could not offset a one-third fall in blood flow. Clearance falls, and an unchanged infusion rate requires a higher steady-state blood concentration.",
+          "page": null,
+          "note": "Hepatic drug elimination and blood-flow experiments: https://pubmed.ncbi.nlm.nih.gov/1195129/. Clearance = blood flow × extraction fraction, with an already high extraction fraction in the original case."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The direction of clearance is correct. At an unchanged infusion rate, a lower clearance raises the concentration required for elimination to match input.",
+          "page": null,
+          "note": "Hepatic drug elimination and blood-flow experiments: https://pubmed.ncbi.nlm.nih.gov/1195129/. Clearance = blood flow × extraction fraction, with an already high extraction fraction in the original case."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Lower flow slows delivery of this highly extracted drug. It does not increase systemic clearance.",
+          "page": null,
+          "note": "Hepatic drug elimination and blood-flow experiments: https://pubmed.ncbi.nlm.nih.gov/1195129/. Clearance = blood flow × extraction fraction, with an already high extraction fraction in the original case."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Less blood reaching the liver does not increase clearance of a flow-limited drug. Increased clearance at fixed infusion would also lower the steady-state concentration.",
+          "page": null,
+          "note": "Hepatic drug elimination and blood-flow experiments: https://pubmed.ncbi.nlm.nih.gov/1195129/. Clearance = blood flow × extraction fraction, with an already high extraction fraction in the original case."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "That pattern would be more plausible if hepatic extraction were low and clearance depended mainly on enzyme capacity. Nearly complete extraction makes a change in delivery important.",
+          "page": null,
+          "note": "Hepatic drug elimination and blood-flow experiments: https://pubmed.ncbi.nlm.nih.gov/1195129/. Clearance = blood flow × extraction fraction, with an already high extraction fraction in the original case."
+        }
+      ]
+    },
+    {
+      "id": "q1240",
+      "questionHash": "15d7b6522dc3d96251b0acd7391f3cdfe9e27d0b3180baa1a901965ae35c67f0",
+      "parts": {
+        "point": "Missingness is not at random when the probability of observing a value still depends on the unobserved value after accounting for the available data. Analysis must then consider assumptions about the missing outcomes.",
+        "right": "The two participants are matched on their recorded data. The difference in entry probability arises from the severity that would have been recorded today, so the proposed mechanism retains dependence on an unobserved value.",
+        "wrong": {
+          "A": "The model compares two people with the same recorded history. A remaining difference tied to today’s unobserved severity cannot be explained by the history alone.",
+          "B": "With completely random missingness, entry probability would not vary with either recorded or unrecorded severity. The proposed model explicitly links it to today’s severity.",
+          "D": "The participants have a well-defined symptom severity on the missed days. The problem is failure to record its value, rather than absence of a meaningful outcome."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Missingness is not at random when the probability of observing a value still depends on the unobserved value after accounting for the available data. Analysis must then consider assumptions about the missing outcomes.",
+          "page": null,
+          "note": "National Research Council, The Prevention and Treatment of Missing Data in Clinical Trials, mechanisms and assumptions: https://www.ncbi.nlm.nih.gov/books/NBK209900/."
+        },
+        {
+          "part": "right",
+          "statement": "The two participants are matched on their recorded data. The difference in entry probability arises from the severity that would have been recorded today, so the proposed mechanism retains dependence on an unobserved value.",
+          "page": null,
+          "note": "National Research Council, The Prevention and Treatment of Missing Data in Clinical Trials, mechanisms and assumptions: https://www.ncbi.nlm.nih.gov/books/NBK209900/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The model compares two people with the same recorded history. A remaining difference tied to today’s unobserved severity cannot be explained by the history alone.",
+          "page": null,
+          "note": "National Research Council, The Prevention and Treatment of Missing Data in Clinical Trials, mechanisms and assumptions: https://www.ncbi.nlm.nih.gov/books/NBK209900/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "With completely random missingness, entry probability would not vary with either recorded or unrecorded severity. The proposed model explicitly links it to today’s severity.",
+          "page": null,
+          "note": "National Research Council, The Prevention and Treatment of Missing Data in Clinical Trials, mechanisms and assumptions: https://www.ncbi.nlm.nih.gov/books/NBK209900/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The participants have a well-defined symptom severity on the missed days. The problem is failure to record its value, rather than absence of a meaningful outcome.",
+          "page": null,
+          "note": "National Research Council, The Prevention and Treatment of Missing Data in Clinical Trials, mechanisms and assumptions: https://www.ncbi.nlm.nih.gov/books/NBK209900/."
+        }
+      ]
+    },
+    {
+      "id": "q1241",
+      "questionHash": "737567b23aba2b49af83853358711c5e51e68417ef572f2f8feef6266e87a448",
+      "parts": {
+        "point": "The Wilcoxon rank-sum test, also called the Mann-Whitney U test, compares the ranks of observations from two independent groups. It can use ordinal outcomes without assuming equal spacing between categories.",
+        "right": "Each participant contributes one independent ordered observation. An independent-samples rank-sum analysis preserves the category ordering, and it does not require the codes to behave like a continuous measurement.",
+        "wrong": {
+          "A": "McNemar testing uses paired binary outcomes, such as two binary responses from the same people. The disability observations are independent and have six ordered levels.",
+          "B": "A paired t test requires matched numeric differences. This design has neither pairing nor an interval-scale outcome.",
+          "C": "A correlation coefficient measures association between numeric variables. It does not implement the specified comparison of ranked outcomes in two independent groups.",
+          "E": "Signed-rank testing uses paired or matched observations. Its similarly named rank-sum counterpart applies to the independent groups in this trial."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The Wilcoxon rank-sum test, also called the Mann-Whitney U test, compares the ranks of observations from two independent groups. It can use ordinal outcomes without assuming equal spacing between categories.",
+          "page": null,
+          "note": "Rank-based comparison of independent ordinal samples: https://pmc.ncbi.nlm.nih.gov/articles/PMC4125590/."
+        },
+        {
+          "part": "right",
+          "statement": "Each participant contributes one independent ordered observation. An independent-samples rank-sum analysis preserves the category ordering, and it does not require the codes to behave like a continuous measurement.",
+          "page": null,
+          "note": "Rank-based comparison of independent ordinal samples: https://pmc.ncbi.nlm.nih.gov/articles/PMC4125590/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "McNemar testing uses paired binary outcomes, such as two binary responses from the same people. The disability observations are independent and have six ordered levels.",
+          "page": null,
+          "note": "Rank-based comparison of independent ordinal samples: https://pmc.ncbi.nlm.nih.gov/articles/PMC4125590/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A paired t test requires matched numeric differences. This design has neither pairing nor an interval-scale outcome.",
+          "page": null,
+          "note": "Rank-based comparison of independent ordinal samples: https://pmc.ncbi.nlm.nih.gov/articles/PMC4125590/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A correlation coefficient measures association between numeric variables. It does not implement the specified comparison of ranked outcomes in two independent groups.",
+          "page": null,
+          "note": "Rank-based comparison of independent ordinal samples: https://pmc.ncbi.nlm.nih.gov/articles/PMC4125590/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Signed-rank testing uses paired or matched observations. Its similarly named rank-sum counterpart applies to the independent groups in this trial.",
+          "page": null,
+          "note": "Rank-based comparison of independent ordinal samples: https://pmc.ncbi.nlm.nih.gov/articles/PMC4125590/."
+        }
+      ]
+    },
+    {
+      "id": "q1242",
+      "questionHash": "4ddad13ddacb6f155238693cf0beb7ecb80fc50625d96b5326ddea3872b4bf45",
+      "parts": {
+        "point": "An emergency contact identifies someone the team may reach. A health care proxy formally identifies a chosen decision maker if the patient loses capacity. Those roles can be assigned to different people.",
+        "right": "She has expressed two distinct preferences. Keeping her son as the contact and helping her formally appoint her friend directly addresses both, without assuming that the contact list itself grants decision-making authority.",
+        "wrong": {
+          "A": "Changing a contact entry alone does not formally appoint an agent and would also remove the son from the role she wants him to keep.",
+          "C": "Adding a name to the contact list leaves the desired decision-making role unresolved when the patient can already designate it.",
+          "D": "A private arrangement between other people is an unreliable substitute for the patient’s own formal choice of agent.",
+          "E": "Discussing values is helpful, but postponing the appointment until capacity is lost would undermine her ability to choose her agent."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An emergency contact identifies someone the team may reach. A health care proxy formally identifies a chosen decision maker if the patient loses capacity. Those roles can be assigned to different people.",
+          "page": 269,
+          "note": "New York Public Health Law § 2981, appointment of a health care agent: https://www.nysenate.gov/legislation/laws/PBH/2981. New York Attorney General, choosing a health care agent: https://ag.ny.gov/health-care-proxy."
+        },
+        {
+          "part": "right",
+          "statement": "She has expressed two distinct preferences. Keeping her son as the contact and helping her formally appoint her friend directly addresses both, without assuming that the contact list itself grants decision-making authority.",
+          "page": 269,
+          "note": "New York Public Health Law § 2981, appointment of a health care agent: https://www.nysenate.gov/legislation/laws/PBH/2981. New York Attorney General, choosing a health care agent: https://ag.ny.gov/health-care-proxy."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Changing a contact entry alone does not formally appoint an agent and would also remove the son from the role she wants him to keep.",
+          "page": 269,
+          "note": "New York Public Health Law § 2981, appointment of a health care agent: https://www.nysenate.gov/legislation/laws/PBH/2981. New York Attorney General, choosing a health care agent: https://ag.ny.gov/health-care-proxy."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Adding a name to the contact list leaves the desired decision-making role unresolved when the patient can already designate it.",
+          "page": 269,
+          "note": "New York Public Health Law § 2981, appointment of a health care agent: https://www.nysenate.gov/legislation/laws/PBH/2981. New York Attorney General, choosing a health care agent: https://ag.ny.gov/health-care-proxy."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A private arrangement between other people is an unreliable substitute for the patient’s own formal choice of agent.",
+          "page": 269,
+          "note": "New York Public Health Law § 2981, appointment of a health care agent: https://www.nysenate.gov/legislation/laws/PBH/2981. New York Attorney General, choosing a health care agent: https://ag.ny.gov/health-care-proxy."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Discussing values is helpful, but postponing the appointment until capacity is lost would undermine her ability to choose her agent.",
+          "page": 269,
+          "note": "New York Public Health Law § 2981, appointment of a health care agent: https://www.nysenate.gov/legislation/laws/PBH/2981. New York Attorney General, choosing a health care agent: https://ag.ny.gov/health-care-proxy."
+        }
+      ]
+    },
+    {
+      "id": "q1243",
+      "questionHash": "e35e3cf8fbf9fedcccc7d7fd8930445fa6b32e68b754f7e7a7a86854e0adc280",
+      "parts": {
+        "point": "Stopping tumor-directed therapy does not end the clinician’s obligation to care for the patient. Expressing continued commitment and arranging symptom treatment and follow-up address fear of abandonment.",
+        "right": "She has made a clear treatment decision and voiced a concrete symptom need. The response should acknowledge the fear, affirm ongoing care, and give her a practical plan that begins with nausea and follow-up.",
+        "wrong": {
+          "A": "A referral can help, but leaving the future relationship undecided fails to answer the concern she has just expressed.",
+          "B": "This makes future contact seem conditional on reconsidering chemotherapy and postpones work on her current symptom.",
+          "D": "General reassurance about others’ experiences does not establish what continuing relationship and symptom care this patient can expect.",
+          "E": "She has already understood and decided. Reopening treatment choice does not address her expressed fear of losing clinical support."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Stopping tumor-directed therapy does not end the clinician’s obligation to care for the patient. Expressing continued commitment and arranging symptom treatment and follow-up address fear of abandonment.",
+          "page": 278,
+          "note": "ASCO consensus guideline on communication, nonabandonment and continued symptom-directed care: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "right",
+          "statement": "She has made a clear treatment decision and voiced a concrete symptom need. The response should acknowledge the fear, affirm ongoing care, and give her a practical plan that begins with nausea and follow-up.",
+          "page": 278,
+          "note": "ASCO consensus guideline on communication, nonabandonment and continued symptom-directed care: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A referral can help, but leaving the future relationship undecided fails to answer the concern she has just expressed.",
+          "page": 278,
+          "note": "ASCO consensus guideline on communication, nonabandonment and continued symptom-directed care: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "This makes future contact seem conditional on reconsidering chemotherapy and postpones work on her current symptom.",
+          "page": 278,
+          "note": "ASCO consensus guideline on communication, nonabandonment and continued symptom-directed care: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "General reassurance about others’ experiences does not establish what continuing relationship and symptom care this patient can expect.",
+          "page": 278,
+          "note": "ASCO consensus guideline on communication, nonabandonment and continued symptom-directed care: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "She has already understood and decided. Reopening treatment choice does not address her expressed fear of losing clinical support.",
+          "page": 278,
+          "note": "ASCO consensus guideline on communication, nonabandonment and continued symptom-directed care: https://ascopubs.org/doi/10.1200/JCO.2017.75.2311."
+        }
+      ]
+    },
+    {
+      "id": "q1244",
+      "questionHash": "2b9794fe4fb1f469ad911582f6b91be722626a2b368921baeec4bff13193f224",
+      "parts": {
+        "point": "A changed symptom during a wait calls for reassessment of urgency. Acknowledging the delay and communicating what will happen next can address distress without making an unsupported promise about timing.",
+        "right": "New numbness changes the information available at triage. The physician should arrange prompt reassessment while acknowledging that the original estimate passed without an update.",
+        "wrong": {
+          "A": "A revised estimate addresses the delay but does not arrange reassessment of new numbness.",
+          "B": "An arbitrary completion time is unreliable. The immediate obligation is to assess the changed symptoms and then prioritize care accordingly.",
+          "C": "The estimate is outdated, and numbness is already a change warranting reassessment even if pain has not increased."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A changed symptom during a wait calls for reassessment of urgency. Acknowledging the delay and communicating what will happen next can address distress without making an unsupported promise about timing.",
+          "page": null,
+          "note": "Primary study of communication about waiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6615172/. Triage reassessment with a change in symptoms: https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/PD2024_040.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "New numbness changes the information available at triage. The physician should arrange prompt reassessment while acknowledging that the original estimate passed without an update.",
+          "page": null,
+          "note": "Primary study of communication about waiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6615172/. Triage reassessment with a change in symptoms: https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/PD2024_040.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A revised estimate addresses the delay but does not arrange reassessment of new numbness.",
+          "page": null,
+          "note": "Primary study of communication about waiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6615172/. Triage reassessment with a change in symptoms: https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/PD2024_040.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "An arbitrary completion time is unreliable. The immediate obligation is to assess the changed symptoms and then prioritize care accordingly.",
+          "page": null,
+          "note": "Primary study of communication about waiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6615172/. Triage reassessment with a change in symptoms: https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/PD2024_040.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The estimate is outdated, and numbness is already a change warranting reassessment even if pain has not increased.",
+          "page": null,
+          "note": "Primary study of communication about waiting: https://pmc.ncbi.nlm.nih.gov/articles/PMC6615172/. Triage reassessment with a change in symptoms: https://www1.health.nsw.gov.au/pds/ActivePDSDocuments/PD2024_040.pdf."
+        }
+      ]
+    }
+  ]
 }

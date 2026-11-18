@@ -9630,5 +9630,325 @@
   "diagnosis": "Assigning follow-up of a result pending at discharge",
   "concept": "Establish a named clinician to review a pending result and contact the patient, with a clear expected time and fallback if the contact does not occur",
   "asks": "physician response"
+ },
+ {
+  "id": "q1205",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient regulation of iron absorption after oral iron",
+  "concept": "Relate lower next-day fractional absorption of an oral iron tracer to hepcidin-mediated removal of enterocyte ferroportin",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1206",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hereditary elliptocytosis",
+  "concept": "Identify a dominantly inherited red-cell membrane disorder from persistent widespread elliptocytes in compensated hemolysis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1207",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "High shear and acquired von Willebrand factor dysfunction",
+  "concept": "Infer preferential loss of high-molecular-weight von Willebrand factor multimers from aortic stenosis with gastrointestinal angiodysplasia",
+  "asks": "finding"
+ },
+ {
+  "id": "q1208",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acquired toxoplasmic lymphadenitis",
+  "concept": "Differentiate lymphadenitis from other causes of cervical adenopathy using biopsy architecture and recent exposure",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1209",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adjustment of reticulocyte percentage for anemia",
+  "concept": "Calculate an RPI to decide whether an apparently elevated reticulocyte percentage represents an adequate marrow response",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1210",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistent neurologic disease despite correction of dietary phenylalanine",
+  "concept": "Connect impaired tetrahydrobiopterin recycling to persistent deficits of monoamine synthesis despite effective phenylalanine restriction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1211",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Conjugate gaze preference after a cerebral infarct",
+  "concept": "Use gaze direction, hemiparesis and preserved vestibulo-ocular movement to locate loss of cortical gaze drive",
+  "asks": "structure"
+ },
+ {
+  "id": "q1212",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reciprocal inhibition of antagonist motor neurons",
+  "concept": "Infer spinal inhibition of soleus alpha motor neurons from selective suppression of a reflex with preserved direct muscle response",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1213",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Trichotillomania",
+  "concept": "Distinguish repetitive hair pulling from other causes of irregular nonscarring hair loss and from appearance-driven grooming",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1214",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Suppression of cerebrospinal fluid secretion in intracranial hypertension",
+  "concept": "Distinguish a carbonic anhydrase-dependent CSF secretory site from absorptive and barrier structures",
+  "asks": "structure"
+ },
+ {
+  "id": "q1215",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Legg-Calvé-Perthes disease",
+  "concept": "Interpret a chronic childhood limp with restricted hip rotation and fragmentation of the capital femoral epiphysis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1216",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nerve injury in posterior dislocation of the hip",
+  "concept": "Use weakness affecting both tibial and common fibular territories after a posterior hip dislocation to identify a proximal nerve lesion",
+  "asks": "structure"
+ },
+ {
+  "id": "q1217",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Active eccentric skeletal muscle contraction",
+  "concept": "Classify a contraction from simultaneous muscle-length and tendon-force recordings while motor input is held constant",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1218",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary oxalate and calcium bioavailability",
+  "concept": "Explain unequal absorbed calcium from vegetables matched for calcium content by oxalate binding calcium in the intestinal lumen",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1219",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Arrhythmogenic right ventricular cardiomyopathy",
+  "concept": "Recognize an inherited scar-forming right ventricular disorder from exertional syncope, ventricular ectopy morphology and structural imaging",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1220",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronotropic response of a recently transplanted heart",
+  "concept": "Explain a delayed exercise heart-rate response after early cardiac transplantation despite an intact intrinsic pacemaker",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1221",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peak instantaneous pressure gradient across a stenotic aortic valve",
+  "concept": "Read an original Doppler envelope and apply the simplified Bernoulli relationship to estimate the peak transvalvular gradient",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1222",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Psittacosis presenting as atypical pneumonia",
+  "concept": "Identify Chlamydia psittaci from atypical pneumonia, marked headache, shared sick-bird exposure and clustered cases",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1223",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Postprandial rise in serum creatinine after cooked meat",
+  "concept": "Distinguish dietary creatinine input from an actual fall in filtration using a controlled meal and concordant independent markers",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1224",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Splay of the renal glucose titration curve",
+  "concept": "Explain why glycosuria appears below whole-kidney transport maximum during a glucose titration using heterogeneity of single-nephron transport",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1225",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Temporal association of airway obstruction with workplace exposure",
+  "concept": "Use a repeated on-work and off-work peak expiratory flow diary to identify temporally variable expiratory airway narrowing without attributing it to a specific agent",
+  "asks": "physiologic interpretation"
+ },
+ {
+  "id": "q1226",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Infrasphincteric drainage of an upper-pole ectopic ureter",
+  "concept": "Continuous dribbling despite normal voluntary voiding localizes an ectopic duplicated ureter below the continence mechanism",
+  "asks": "anatomic localization"
+ },
+ {
+  "id": "q1227",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rokitansky-Aschoff sinus of the gallbladder",
+  "concept": "Recognize smooth continuity of native gallbladder mucosa into the thickened wall as benign epithelial invagination rather than stromal invasion",
+  "asks": "tissue process"
+ },
+ {
+  "id": "q1228",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Heavy intestinal trichuriasis",
+  "concept": "Chronic colitis and rectal prolapse with barrel-shaped bipolar-plugged eggs identify Trichuris trichiura infection",
+  "asks": "causal agent"
+ },
+ {
+  "id": "q1229",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Alkaline processing of maize and niacin bioavailability",
+  "concept": "Alkaline processing releases bound grain niacin for absorption at similar measured total niacin and tryptophan intake",
+  "asks": "nutritional mechanism"
+ },
+ {
+  "id": "q1230",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chronic intertwin transfusion across a shared placenta",
+  "concept": "Marked twin hemoglobin discordance with a brisk reticulocyte response in the anemic twin supports slow net red-cell transfer through small intertwin placental connections",
+  "asks": "placental mechanism"
+ },
+ {
+  "id": "q1231",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rapid disappearance of intact parathyroid hormone after parathyroidectomy",
+  "concept": "A large fall in intact PTH within minutes of gland excision, before calcium changes, reflects short circulating hormone half-life",
+  "asks": "hormone kinetics"
+ },
+ {
+  "id": "q1232",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Functioning struma ovarii",
+  "concept": "Thyrotoxicosis with suppressed cervical uptake and ovarian concentration of radioiodine identifies functioning thyroid tissue in an ovarian teratoma",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1233",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Germinal epithelial injury in a persistently undescended testis",
+  "concept": "Longstanding suprascrotal temperature preferentially impairs spermatogenesis in the seminiferous tubules even when systemic androgen levels are normal",
+  "asks": "microscopic change"
+ },
+ {
+  "id": "q1234",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adipose fuel mobilization after carbohydrate feeding",
+  "concept": "A rise in insulin after carbohydrate intake reduces intracellular adipose triglyceride breakdown and net glycerol and fatty-acid release",
+  "asks": "metabolic flux"
+ },
+ {
+  "id": "q1235",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental steroid sulfatase deficiency and maternal estriol",
+  "concept": "Failure to desulfate fetal steroid precursors in the placenta lowers maternal unconjugated estriol despite adequate fetal precursor production",
+  "asks": "enzyme reaction"
+ },
+ {
+  "id": "q1236",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary choline and hepatic triglyceride export",
+  "concept": "Choline deficiency can limit hepatic phosphatidylcholine synthesis and VLDL secretion, promoting hepatic triglyceride retention despite energy balance",
+  "asks": "nutrient function"
+ },
+ {
+  "id": "q1237",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Chronic Q fever endocarditis",
+  "concept": "Subacute culture-negative endocarditis with a prosthetic valve and strongly elevated phase I IgG suggests persistent Coxiella burnetii infection",
+  "asks": "causal agent"
+ },
+ {
+  "id": "q1238",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Maternal heterodisomy at an autosomal locus",
+  "concept": "Two distinct maternal marker alleles without paternal alleles at a copy-neutral locus identify maternal heterodisomy rather than isodisomy or deletion",
+  "asks": "inheritance pattern"
+ },
+ {
+  "id": "q1239",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Flow-limited hepatic clearance of an intravenous drug",
+  "concept": "For a drug with nearly complete hepatic extraction, lower hepatic blood flow decreases systemic clearance even with unchanged intrinsic metabolic capacity",
+  "asks": "pharmacokinetic prediction"
+ },
+ {
+  "id": "q1240",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Outcome-dependent missingness in a symptom trial",
+  "concept": "When the probability of a missing measurement depends on its unobserved value even after conditioning on measured variables, the mechanism is missing not at random",
+  "asks": "study limitation"
+ },
+ {
+  "id": "q1241",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Rank-sum comparison of independent ordinal scores",
+  "concept": "An independent-samples rank-based test compares ordered outcomes across two unrelated groups without imposing equal distances between categories",
+  "asks": "analysis method"
+ },
+ {
+  "id": "q1242",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Distinguishing an emergency contact from a chosen health care agent",
+  "concept": "Clarify that emergency contact information and formal appointment of an agent serve different purposes and offer assistance recording the patient’s choice",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1243",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to fear of abandonment when cancer treatment stops",
+  "concept": "Affirm a continuing care relationship and agree on concrete symptom management and follow-up after a patient chooses to stop tumor-directed treatment",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1244",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Reassessment and honest communication during an unexpected wait",
+  "concept": "Acknowledge the patient’s prolonged wait, reassess a changed symptom promptly, and avoid guarantees about when evaluation will be complete",
+  "asks": "physician response"
  }
 ]
