@@ -1,0 +1,259 @@
+{
+  "range": [
+    2245,
+    2284
+  ],
+  "reviewedRevision": "83ae98f495cde72d1a0b5bd89409c1eb4d05c2c0",
+  "reviewedAt": "2026-11-18T18:18:37Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "715b564ee93c230991868c69e2ab4cffcabc5f44dcb5c372b0d9cfa1cef5bb27",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 130,
+    "caseOrSupplementalSource": 110
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 60,
+    "quartiles": [
+      81,
+      94,
+      115
+    ],
+    "maximum": 156,
+    "optionMedian": 7.0,
+    "choices": {
+      "5": 28,
+      "4": 6,
+      "6": 6
+    },
+    "figures": 8,
+    "tables": 3,
+    "labs": 3,
+    "competencies": {
+      "medical-knowledge": 27,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 1,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 6,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 1,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q2245",
+      "selected": "C",
+      "reason": "At pH 3 the taurine conjugate (pKa below 2) is predominantly ionized while the glycine conjugate (pKa 4) is predominantly protonated. Taurine-enriched B retains more ionized conjugate."
+    },
+    {
+      "id": "q2246",
+      "selected": "B",
+      "reason": "In iron-restricted erythroblasts, heme-regulated kinase phosphorylates eIF2α to limit initiation and prevent production of excess unpaired globin. Comparable mRNA excludes lower transcription."
+    },
+    {
+      "id": "q2247",
+      "selected": "D",
+      "reason": "The dashed B curve reaches approximately 50% lysis near 0.58% NaCl compared with about 0.43% for A. B lyses at a less hypotonic concentration because it has less membrane reserve for swelling."
+    },
+    {
+      "id": "q2248",
+      "selected": "A",
+      "reason": "The tissue shows large thick-walled rounded yeasts budding at narrow attachments. Their size and cutaneous, nodal and bone disease after West African residence support African histoplasmosis."
+    },
+    {
+      "id": "q2249",
+      "selected": "B",
+      "reason": "Wiskott-Aldrich syndrome combines eczema, infections and microthrombocytopenia. Loss of WASp-mediated actin branching impairs contact-site projections despite receptor engagement."
+    },
+    {
+      "id": "q2250",
+      "selected": "C",
+      "reason": "The antibody binds free IgE and extends the pool's lifetime in complexes that are detected in total-IgE testing but are unavailable to bind FcεRI."
+    },
+    {
+      "id": "q2251",
+      "selected": "D",
+      "reason": "Adolescent-onset bilateral myoclonus after waking, generalized convulsion after sleep loss and generalized polyspike-and-wave discharges support juvenile myoclonic epilepsy."
+    },
+    {
+      "id": "q2252",
+      "selected": "D",
+      "reason": "A reproducible, highly synchronous 16-Hz leg tremor present only with standing explains the unsteadiness and the improvement with walking or sitting. Normal standing pressure argues against hypotension, and akathisia or restless legs do not produce this electrophysiologic pattern."
+    },
+    {
+      "id": "q2253",
+      "selected": "B",
+      "reason": "An ON bipolar cell depolarizes when reduced cone glutamate normally opens its gated cation channel. Removing the channel abolishes X's response; ionotropic OFF-cell hyperpolarization persists in Y."
+    },
+    {
+      "id": "q2254",
+      "selected": "B",
+      "reason": "Unchanged peripheral pain-fiber firing with lower dorsal-horn projection output fits tactile-afferent recruitment of local inhibitory interneurons."
+    },
+    {
+      "id": "q2255",
+      "selected": "B",
+      "reason": "Room X has a cue-specific conductance excess of about 0.36 µS versus about 0.02 µS in room Y. This is contextual renewal after extinction."
+    },
+    {
+      "id": "q2256",
+      "selected": "A",
+      "reason": "A smooth ring of dermal papules with histiocytes around degenerated collagen and abundant mucin fits granuloma annulare."
+    },
+    {
+      "id": "q2257",
+      "selected": "C",
+      "reason": "Defective chondrocyte sulfate uptake leaves fewer sulfate groups on proteoglycan glycosaminoglycans despite normal core protein production."
+    },
+    {
+      "id": "q2258",
+      "selected": "C",
+      "reason": "Denosumab's reversible anti-RANKL effect wanes after a missed injection. Alendronate remains in skeletal mineral longer."
+    },
+    {
+      "id": "q2259",
+      "selected": "A",
+      "reason": "A posterior fat pad on lateral elbow radiograph after trauma indicates an effusion, typically hemarthrosis, displacing fat from the olecranon fossa."
+    },
+    {
+      "id": "q2260",
+      "selected": "A",
+      "reason": "R's valve area stays small at 0.80 to 0.82 cm² even as mean gradient rises to 43 mm Hg. S's valve opens to 1.30 cm²."
+    },
+    {
+      "id": "q2261",
+      "selected": "D",
+      "reason": "The pacing lead prevents a tricuspid leaflet from coapting during systole, explaining the new eccentric jet with preserved annular dimensions."
+    },
+    {
+      "id": "q2262",
+      "selected": "B",
+      "reason": "A sustained jugular venous rise during abdominal compression indicates failure to handle added venous return without a sustained increase in right atrial pressure."
+    },
+    {
+      "id": "q2263",
+      "selected": "B",
+      "reason": "Obstetric hemorrhage with DIC, persistent anuria, patent main arteries and absent cortical enhancement with spared medullae indicate renal cortical necrosis."
+    },
+    {
+      "id": "q2264",
+      "selected": "C",
+      "reason": "Epineurial small-artery vasculitis interrupts the vasa nervorum and causes focal axonal infarction in separate peripheral nerve distributions."
+    },
+    {
+      "id": "q2265",
+      "selected": "A",
+      "reason": "The image shows bland multilayered keratinizing squamous epithelium rising outward on pale branching supports at a vestibular site, favoring an exophytic squamous papilloma."
+    },
+    {
+      "id": "q2266",
+      "selected": "D",
+      "reason": "PaCO₂ has normalized rapidly but bicarbonate is still 37 mEq/L. The kidneys have not yet reversed the compensation for chronic hypercapnia."
+    },
+    {
+      "id": "q2267",
+      "selected": "C",
+      "reason": "A delayed sterile perigraft collection has creatinine similar to blood, much lower than urine, and compresses both ureter and iliac-region drainage, supporting a lymphocele."
+    },
+    {
+      "id": "q2268",
+      "selected": "A",
+      "reason": "Sucrose-stabilized IVIG followed by vacuolization specifically in proximal tubular cells fits osmotic nephropathy from endocytosed sucrose accumulating in lysosomes."
+    },
+    {
+      "id": "q2269",
+      "selected": "A",
+      "reason": "After relief of cholestasis, covalent bilirubin–albumin adducts persist in the direct fraction and cannot enter urine readily. Their disappearance follows albumin turnover."
+    },
+    {
+      "id": "q2270",
+      "selected": "C",
+      "reason": "Both variants yield similar reporter signals during milk feeding. After maturation, variant B retains 95 units while variant A falls to 18. With the same promoter and reporter, the upstream sequence difference supports continued promoter activity with variant B. The assay does not measure lactase protein stability. The figure is necessary to identify the variant, and the answer is unique."
+    },
+    {
+      "id": "q2271",
+      "selected": "C",
+      "reason": "Clearance of H. pylori can remove sustained local antigen-driven stimulation on which an early-stage gastric MALT lymphoma depends, allowing a documented clone to regress."
+    },
+    {
+      "id": "q2272",
+      "selected": "C",
+      "reason": "The largest central-to-peripheral ACTH ratios are 111/39 ≈ 2.85 at baseline and 421/82 ≈ 5.13 after CRH. Both support a pituitary source over an ectopic source."
+    },
+    {
+      "id": "q2273",
+      "selected": "A",
+      "reason": "Between rete and epididymal duct, sperm throughput is preserved but excess fluid remains. Impaired reabsorption in nonciliated efferent ductule cells explains the low concentration."
+    },
+    {
+      "id": "q2274",
+      "selected": "B",
+      "reason": "Acute localized pain in an enlarging known fibroid during pregnancy and high T1 rim indicating methemoglobin suggest red degeneration, a hemorrhagic infarct."
+    },
+    {
+      "id": "q2275",
+      "selected": "A",
+      "reason": "The early glucagon increment taps hepatic glycogen stores, which have diminished over the longer fast even though gluconeogenesis remains active."
+    },
+    {
+      "id": "q2276",
+      "selected": "B",
+      "reason": "Brief self-limited vaginal spotting in a healthy neonate during the first week reflects withdrawal of placental sex steroids after birth."
+    },
+    {
+      "id": "q2277",
+      "selected": "E",
+      "reason": "HHV-8-positive, CD138-positive clonal lymphoid cells occupying a pleural effusion and ascites without a solid mass are characteristic of primary effusion lymphoma."
+    },
+    {
+      "id": "q2278",
+      "selected": "A",
+      "reason": "Lactate rises nearly normally to 4.1 times baseline, but ammonia reaches only 1.1 versus 4.0 in the control. AMP deamination to IMP is the source of this missing ammonia response."
+    },
+    {
+      "id": "q2279",
+      "selected": "A",
+      "reason": "Acetaldehyde persists despite comparable ethanol disappearance, indicating reduced downstream conversion of acetaldehyde into acetate by ALDH."
+    },
+    {
+      "id": "q2280",
+      "selected": "C",
+      "reason": "Normal plasma-water sodium by direct electrode and normal measured osmolality with a spuriously low diluted result indicate loss of the usual water fraction due to excess lipids."
+    },
+    {
+      "id": "q2281",
+      "selected": "C",
+      "reason": "A adds 24−15=9 days when B is present versus 17−13=4 days without B, so the specified additive interaction is +5 symptom-free days."
+    },
+    {
+      "id": "q2282",
+      "selected": "C",
+      "reason": "A diagnostic chest radiograph uses an external x-ray beam and leaves no radioactive source in the patient. Contact with the pregnant spouse can continue as usual."
+    },
+    {
+      "id": "q2283",
+      "selected": "C",
+      "reason": "Document the reproducible, severe gastrointestinal intolerance and her preference to avoid morphine, while preserving access to other analgesic options."
+    },
+    {
+      "id": "q2284",
+      "selected": "B",
+      "reason": "Before elective deep sedation, nonjudgmentally establish what, how much and when the patient ate and disclose it to anesthesia for an individualized timing decision."
+    }
+  ]
+}
