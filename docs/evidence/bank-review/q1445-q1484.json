@@ -1,0 +1,259 @@
+{
+  "range": [
+    1445,
+    1484
+  ],
+  "reviewedRevision": "cfd4f7c2b5275dc59778f11cebfa894a43553998",
+  "reviewedAt": "2026-11-18T12:44:13Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "bdd6edc30ab3d000151157211a4699f6d7f3de5d6ef37dabe3e4b92335691fe5",
+  "sourceChecks": {
+    "total": 231,
+    "printedFirstAidPage": 139,
+    "caseOrSupplementalSource": 92
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 58,
+    "quartiles": [
+      78,
+      87,
+      128
+    ],
+    "maximum": 153,
+    "optionMedian": 4,
+    "choices": {
+      "5": 27,
+      "4": 11,
+      "6": 2
+    },
+    "figures": 7,
+    "tables": 3,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q1445",
+      "selected": "C",
+      "reason": "The target is 780 kcal/day. Dividing by 6.0 kg actual weight gives 130 kcal/kg/day."
+    },
+    {
+      "id": "q1446",
+      "selected": "C",
+      "reason": "The two cells have coarse blue-purple granules extending over the nuclear outlines, typical of basophils. Basophils store histamine in these granules for prompt release. They synthesize leukotriene C4 after activation."
+    },
+    {
+      "id": "q1447",
+      "selected": "D",
+      "reason": "C5 blockade prevents membrane attack complex formation but leaves C3 deposition intact. Residual reticulocytic hemolysis with splenomegaly and a C3-only DAT implies macrophage clearance."
+    },
+    {
+      "id": "q1448",
+      "selected": "B",
+      "reason": "Recurrent inflammatory flares, generalized nodes and HHV-8-positive mantle-zone plasmablasts support multicentric Castleman disease."
+    },
+    {
+      "id": "q1449",
+      "selected": "D",
+      "reason": "There is one bone plasmacytoma, no clonal marrow disease, no additional lesions, and no other myeloma-defining events."
+    },
+    {
+      "id": "q1450",
+      "selected": "B",
+      "reason": "Right cold caloric stimulation produces a slow conjugate vestibulo-ocular deviation to the right. Coma abolishes the awake fast phase."
+    },
+    {
+      "id": "q1451",
+      "selected": "A",
+      "reason": "Eating-associated lacrimation after recovery from a facial nerve lesion with prior salivary loss is consistent with misdirected regeneration of parasympathetic secretomotor fibers."
+    },
+    {
+      "id": "q1452",
+      "selected": "B",
+      "reason": "Difficulty discarding possessions because they might be useful, severe clutter, and impaired home function are characteristic of hoarding disorder."
+    },
+    {
+      "id": "q1453",
+      "selected": "B",
+      "reason": "The left temporal recording first develops sustained rhythmic activity at about two seconds. Spread to other temporal and frontal channels occurs later."
+    },
+    {
+      "id": "q1454",
+      "selected": "B",
+      "reason": "Beta-alanyl-L-histidine is carnosine. Its histidine imidazole buffers acid in muscle. Anserine contains methylated histidine, distinguishing it when the hydrolysate contains unmodified L-histidine."
+    },
+    {
+      "id": "q1455",
+      "selected": "B",
+      "reason": "Malodor and coalescing shallow pits limited to weight-bearing surfaces of sweaty soles in occlusive boots indicate pitted keratolysis."
+    },
+    {
+      "id": "q1456",
+      "selected": "A",
+      "reason": "Vitamin K supports glutamate gamma-carboxylation. The modified residues increase osteocalcin affinity for calcium-containing hydroxyapatite."
+    },
+    {
+      "id": "q1457",
+      "selected": "C",
+      "reason": "Isolated motor finger and thumb extensor weakness, preserved sensation, and radial deviation during wrist extension localize to the posterior interosseous nerve."
+    },
+    {
+      "id": "q1458",
+      "selected": "B",
+      "reason": "The circumflex runs adjacent to the posterior mitral annulus and supplies the newly hypokinetic inferolateral wall, especially with left dominance."
+    },
+    {
+      "id": "q1459",
+      "selected": "A",
+      "reason": "The figure shows lower appearance of both labeled TMA and its oxide after antibiotics. With preserved hepatic oxidation of supplied TMA, the disrupted step is bacterial conversion of dietary carnitine to TMA."
+    },
+    {
+      "id": "q1460",
+      "selected": "A",
+      "reason": "An early extra atrial deflection deforms the third T wave without a following ventricular complex. The next sinus complex follows a pause shorter than two complete cycles."
+    },
+    {
+      "id": "q1461",
+      "selected": "A",
+      "reason": "A pressure wave covers 0.60 m in 0.10 s, or 6 m/s. It propagates via a fluid–wall disturbance, whereas the dye must be transported by bulk flow."
+    },
+    {
+      "id": "q1462",
+      "selected": "E",
+      "reason": "The uncorrected gap is 136 − 105 − 18 = 13. Adding 2.5 × (4 − 1.2) = 7 gives 20 mEq/L."
+    },
+    {
+      "id": "q1463",
+      "selected": "A",
+      "reason": "At the fast rate expiration is incomplete. Residual positive alveolar pressure measured on occlusion subsides with a longer expiration, indicating dynamic hyperinflation."
+    },
+    {
+      "id": "q1464",
+      "selected": "B",
+      "reason": "Whispered pectoriloquy over a region of consolidation with a patent bronchus reflects improved transmission of airway-borne sounds through less aerated tissue."
+    },
+    {
+      "id": "q1465",
+      "selected": "C",
+      "reason": "A patent esophagus allows tube passage, but a congenital airway–esophageal tract below the coordinated pharyngeal swallow allows liquid into the airway and air into the abdomen."
+    },
+    {
+      "id": "q1466",
+      "selected": "A",
+      "reason": "Sodium filtration is fixed. Excretion rises by 0.25 mmol/min, so net and fractional tubular reabsorption fall."
+    },
+    {
+      "id": "q1467",
+      "selected": "C",
+      "reason": "A small intrinsic-factor-independent passive fraction becomes clinically important when a large oral cobalamin dose is used."
+    },
+    {
+      "id": "q1468",
+      "selected": "B",
+      "reason": "Slowly growing hepatic cyst with daughter cysts and detached membranes after residence around sheep and dogs indicates cystic echinococcosis."
+    },
+    {
+      "id": "q1469",
+      "selected": "A",
+      "reason": "At constant pressure the patient balloon increases from about 150 to 180 mL, compared with a 160-mL rise in control. The smaller change indicates impaired proximal gastric accommodation."
+    },
+    {
+      "id": "q1470",
+      "selected": "E",
+      "reason": "The stimulated testes accumulate androstenedione while producing little additional testosterone. This localizes the defect to reduction of androstenedione to testosterone by testicular 17β-hydroxysteroid dehydrogenase type 3. Preserved Sertoli-cell function explains Müllerian regression."
+    },
+    {
+      "id": "q1471",
+      "selected": "A",
+      "reason": "When iodine is scarce the gland increases T3 relative to T4 production; T3 requires one fewer iodine and has substantial biologic activity."
+    },
+    {
+      "id": "q1472",
+      "selected": "C",
+      "reason": "40/5,000 = 0.008 of 5,000 mL, or 40 mL, given equal red cell density in both blood sources."
+    },
+    {
+      "id": "q1473",
+      "selected": "A",
+      "reason": "At lower pH a weak base is more protonated. When uncharged concentrations equilibrate, the additional protonated form raises total milk concentration."
+    },
+    {
+      "id": "q1474",
+      "selected": "D",
+      "reason": "Heat-stable alkaline phosphatase rising late in pregnancy and resolving after delivery matches the placental trophoblast isoenzyme."
+    },
+    {
+      "id": "q1475",
+      "selected": "A",
+      "reason": "Prenatal DES exposure around 1965 is associated with clear-cell adenocarcinoma of the vagina in young women, with hobnail cells."
+    },
+    {
+      "id": "q1476",
+      "selected": "B",
+      "reason": "Under low-iron conditions an iron regulatory protein bound to the 5′ untranslated ferritin IRE represses translation initiation without requiring an mRNA abundance change."
+    },
+    {
+      "id": "q1477",
+      "selected": "F",
+      "reason": "Progressive asymmetric focal deficits with severe cellular immunodeficiency and juxtacortical white matter lesions lacking appreciable mass effect support progressive multifocal leukoencephalopathy. The course and distribution are poor fits for a single infarct or a focal enhancing mass."
+    },
+    {
+      "id": "q1478",
+      "selected": "A",
+      "reason": "Half of the patient's initial labeled mature message remains at 1 hour, compared with 4 hours for control. A cohort chase during equivalent transcription identifies faster mature RNA loss."
+    },
+    {
+      "id": "q1479",
+      "selected": "B",
+      "reason": "The receptor generates basal signal without ligand. The compound reversibly suppresses that baseline in a receptor-dependent manner and a neutral antagonist blocks the effect. This is negative intrinsic efficacy, or inverse agonism."
+    },
+    {
+      "id": "q1480",
+      "selected": "C",
+      "reason": "The figure shows cases at 2, 5, and 7 and controls at 1, 4, and 6. The three cases respectively exceed 1, 2, and 3 controls, or 6 of 9 equally weighted comparisons, giving 66.7%."
+    },
+    {
+      "id": "q1481",
+      "selected": "C",
+      "reason": "Preemployment fitness screening selects relatively healthy people at entry, producing an early healthy-worker selection effect."
+    },
+    {
+      "id": "q1482",
+      "selected": "D",
+      "reason": "A different qualified interpreter is available now. Switching with the patient's agreement directly honors their expressed preference for privacy while maintaining accurate interpretation for today's visit."
+    },
+    {
+      "id": "q1483",
+      "selected": "B",
+      "reason": "A measured weight is needed for safe dosing. Weighing the patient facing away and documenting the result without announcing it meets the medical need and the patient's stated preference to avoid exposure to the number."
+    },
+    {
+      "id": "q1484",
+      "selected": "B",
+      "reason": "The examination occurred today and the earlier onset is the patient's history. The clinician can accurately document both with their different bases, supplying the information requested on the two-part employment form."
+    }
+  ]
+}
