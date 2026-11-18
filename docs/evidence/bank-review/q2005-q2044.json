@@ -1,0 +1,258 @@
+{
+  "range": [
+    2005,
+    2044
+  ],
+  "reviewedRevision": "6191e7920eb80adadc47dee8d4642867ee5029c4",
+  "reviewedAt": "2026-11-18T17:13:53Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "bf91fabd3bddc2b715b961dab385ae67caa8142064c690ae6a89a5c2c0cd8281",
+  "sourceChecks": {
+    "total": 243,
+    "printedFirstAidPage": 160,
+    "caseOrSupplementalSource": 83
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 59,
+    "quartiles": [
+      76,
+      97,
+      125
+    ],
+    "maximum": 175,
+    "optionMedian": 4,
+    "choices": {
+      "5": 27,
+      "4": 5,
+      "6": 8
+    },
+    "figures": 8,
+    "tables": 3,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 8
+  },
+  "blindReview": [
+    {
+      "id": "q2005",
+      "selected": "E",
+      "reason": "Soluble transferrin receptor rises when erythroid cells lack iron and is relatively less confounded by inflammation than ferritin. This supports concomitant iron deficiency."
+    },
+    {
+      "id": "q2006",
+      "selected": "B",
+      "reason": "The initially undiluted antibody-rich serum fails to agglutinate; dilution restores the balance that allows a visible antigen-antibody lattice. This is the prozone phenomenon."
+    },
+    {
+      "id": "q2007",
+      "selected": "A",
+      "reason": "The solid patient 1 trace has separate peaks around 65 and 115 fL. Iron deficiency and cobalamin deficiency can produce small and large red cells whose mean volume appears normal."
+    },
+    {
+      "id": "q2008",
+      "selected": "C",
+      "reason": "Familial epistaxis, mucocutaneous telangiectasias and a pulmonary arteriovenous malformation fit hereditary hemorrhagic telangiectasia."
+    },
+    {
+      "id": "q2009",
+      "selected": "B",
+      "reason": "The aperture counts several adherent cells as one large particle. The apparent count falls and the apparent average cell volume increases."
+    },
+    {
+      "id": "q2010",
+      "selected": "C",
+      "reason": "The crossed extensor reflex increases left quadriceps activity and inhibits left hamstrings while the right leg withdraws."
+    },
+    {
+      "id": "q2011",
+      "selected": "E",
+      "reason": "Following changing commands with vertical gaze despite quadriplegia and anarthria supports preserved consciousness in locked-in syndrome after a bilateral ventral pontine lesion."
+    },
+    {
+      "id": "q2012",
+      "selected": "D",
+      "reason": "At 4 kHz the threshold increases from 10 to 25 dB HL and returns to 10. This 15-dB loss of sensitivity is greater than the change at any other plotted frequency."
+    },
+    {
+      "id": "q2013",
+      "selected": "B",
+      "reason": "Persistent detachment from self and surroundings with insight into the unreality of these feelings, intact memory and distress favors depersonalization/derealization disorder."
+    },
+    {
+      "id": "q2014",
+      "selected": "E",
+      "reason": "The corrected sequence spreads from the left hand to the left face, both motor functions. Their right precentral representations progress away from the midline toward the face."
+    },
+    {
+      "id": "q2015",
+      "selected": "D",
+      "reason": "Marked dietary stress several months earlier is followed by diffuse shedding of telogen club hairs with intact follicles, as expected when many follicles enter their resting phase prematurely."
+    },
+    {
+      "id": "q2016",
+      "selected": "B",
+      "reason": "Penetration over the MCP by a human tooth with mixed oral flora and pitting colonies identifies Eikenella corrodens."
+    },
+    {
+      "id": "q2017",
+      "selected": "F",
+      "reason": "The right medial compartment opens 9 versus 5 mm on left at 20 degrees and 6 versus 4 in extension. The greatest excess laxity occurs in flexion, consistent with right superficial MCL damage."
+    },
+    {
+      "id": "q2018",
+      "selected": "C",
+      "reason": "Wrist extension takes up slack in the long extrinsic finger flexor tendons; tenodesis passively closes the fingers without digital flexor contraction."
+    },
+    {
+      "id": "q2019",
+      "selected": "B",
+      "reason": "The postextrasystolic beat raises peak LV pressure from 150 to 190 but reduces aortic pulse pressure from 45 to 25. Increased contractility worsens dynamic outflow obstruction."
+    },
+    {
+      "id": "q2020",
+      "selected": "A",
+      "reason": "AV dissociation with a slow ventricular escape indicates complete heart block. The penetrating conduction bundle follows the posteroinferior margin of a perimembranous VSD."
+    },
+    {
+      "id": "q2021",
+      "selected": "C",
+      "reason": "Caffeine antagonizes adenosine receptors, blunting regadenoson-induced hyperemia in normal-flow-reserve territories. The difference in tracer uptake from the stenosed territory is therefore smaller."
+    },
+    {
+      "id": "q2022",
+      "selected": "B",
+      "reason": "He gained 2.1 kg after hypotonic drinks, with true hypo-osmolality and urine still concentrated at 510. Positive water balance plus continuing vasopressin activity explains exercise-associated hyponatremia."
+    },
+    {
+      "id": "q2023",
+      "selected": "B",
+      "reason": "FEV1 falls from 3.50 to 2.70 L, about 23%, at a much lower methacholine dose than usual, then normalizes after bronchodilation. This is heightened airway responsiveness."
+    },
+    {
+      "id": "q2024",
+      "selected": "C",
+      "reason": "Urine reaches the vaginal cuff despite an empty, intact bladder and negative bladder dye test. Unilateral collecting-system dilation and normal voluntary voiding support a left ureterovaginal fistula."
+    },
+    {
+      "id": "q2025",
+      "selected": "C",
+      "reason": "Alanine-glyoxylate aminotransferase normally converts glyoxylate to glycine. Unmetabolized glyoxylate can be converted into oxalate in primary hyperoxaluria type 1."
+    },
+    {
+      "id": "q2026",
+      "selected": "B",
+      "reason": "The patient and control have parallel slopes. The patient intercept is 4 rather than 2, so inverse membrane capacity is higher and capacity is lower, with unchanged effective capillary blood volume."
+    },
+    {
+      "id": "q2027",
+      "selected": "A",
+      "reason": "The solitary large-caliber submucosal artery eroding through a pinpoint defect in otherwise normal proximal gastric mucosa is a Dieulafoy lesion."
+    },
+    {
+      "id": "q2028",
+      "selected": "B",
+      "reason": "Removing meal fat reduces meal-induced gallbladder emptying and leaves more bile behind. The resulting stasis explains the extra stones despite similar cholesterol saturation."
+    },
+    {
+      "id": "q2029",
+      "selected": "C",
+      "reason": "A toxin-gene NAAT can stay positive after clinical resolution and does not measure secreted toxin. An asymptomatic patient with formed stool has no evidence here of recurrence."
+    },
+    {
+      "id": "q2030",
+      "selected": "C",
+      "reason": "Late-pregnancy palmar and plantar pruritus without primary rash, raised bile acids and mild transaminitis indicate intrahepatic cholestasis of pregnancy."
+    },
+    {
+      "id": "q2031",
+      "selected": "C",
+      "reason": "The dorsal portion of the third pouch forms the inferior parathyroids, which descend with thymus from the same pouch; one can remain intrathymic."
+    },
+    {
+      "id": "q2032",
+      "selected": "E",
+      "reason": "POU1F1 is required for somatotroph, thyrotroph and lactotroph lineages, so prolactin can be deficient along with growth hormone and TSH."
+    },
+    {
+      "id": "q2033",
+      "selected": "D",
+      "reason": "One discrete spontaneous LH peak is visible at about 3 hours, with four clear evoked peaks after the intermittent GnRH doses. Four-to-one, with demonstrable gonadotroph responsiveness."
+    },
+    {
+      "id": "q2034",
+      "selected": "A",
+      "reason": "Persistent forward end-diastolic flow after pharmacologic stimulation with normal systolic inflow suggests inadequate venous occlusion by compression of subtunical veins."
+    },
+    {
+      "id": "q2035",
+      "selected": "A",
+      "reason": "Dihydroxyacetone phosphate is directly reduced by cytosolic glycerol-3-phosphate dehydrogenase. This supplies adipocyte glycerol backbone from glucose when glycerol kinase contributes little."
+    },
+    {
+      "id": "q2036",
+      "selected": "B",
+      "reason": "The febrile prodrome followed by asymmetric successive cranial-nerve and cerebellar deficits, multifocal brainstem inflammation and bacteremia fits Listeria rhombencephalitis."
+    },
+    {
+      "id": "q2037",
+      "selected": "D",
+      "reason": "Molybdenum is required by xanthine oxidoreductase and sulfite oxidase. Combined xanthine accumulation with hypouricemia and impaired sulfite oxidation after changing parenteral trace elements supports its deficiency."
+    },
+    {
+      "id": "q2038",
+      "selected": "D",
+      "reason": "A minority of independently tested sperm carry the variant while blood does not, and two children inherited the same paternal allele. This directly supports paternal gonadal mosaicism."
+    },
+    {
+      "id": "q2039",
+      "selected": "D",
+      "reason": "Position B is the first nucleotide of the intron and C is its branchpoint adenosine. Its 2′ hydroxyl forms the unusual bond to the intron’s 5′ end during the first transesterification."
+    },
+    {
+      "id": "q2040",
+      "selected": "C",
+      "reason": "The incremental ratio is ($15,000−$12,000)/(3.1−3.0)=$30,000 per additional QALY, below the $40,000 threshold."
+    },
+    {
+      "id": "q2041",
+      "selected": "B",
+      "reason": "Mean log2 concentrations are 3 in X and 5 in Y. Their difference of 2 gives a geometric mean ratio of 2²=4. Arithmetic means cannot be recovered without more information."
+    },
+    {
+      "id": "q2042",
+      "selected": "D",
+      "reason": "Memory of the draw cannot establish the identity of this particular unlabeled specimen. The physician acknowledges the burden and offers reliable recollection with an experienced collector and proper identification."
+    },
+    {
+      "id": "q2043",
+      "selected": "B",
+      "reason": "Respect the physician’s privacy while inviting the patient to say what she hoped to learn so the discussion can address her personal decision."
+    },
+    {
+      "id": "q2044",
+      "selected": "C",
+      "reason": "The physician can receive observations without disclosing protected information. Medication and visit details must be withheld given the patient’s explicit preference."
+    }
+  ]
+}
