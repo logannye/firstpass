@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="437" height="287" viewBox="0 0 437 287" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="437" height="287" fill="#fff"/>
+<text x="230" y="23" text-anchor="middle" font-size="15" font-weight="bold">Children reacting on oral challenge</text>
+<line x1="70" y1="56.6" x2="70" y2="204" stroke="#000" stroke-width="1.5"/>
+<line x1="70" y1="204" x2="407" y2="204" stroke="#000" stroke-width="1.5"/>
+<line x1="65" y1="204" x2="70" y2="204" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="208" text-anchor="end" font-size="11">0</text>
+<line x1="65" y1="170.5" x2="70" y2="170.5" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="174.5" text-anchor="end" font-size="11">5</text>
+<line x1="65" y1="137" x2="70" y2="137" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="141" text-anchor="end" font-size="11">10</text>
+<line x1="65" y1="103.5" x2="70" y2="103.5" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="107.5" text-anchor="end" font-size="11">15</text>
+<line x1="65" y1="70" x2="70" y2="70" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="74" text-anchor="end" font-size="11">20</text>
+<text x="19" y="134" text-anchor="middle" font-size="12" transform="rotate(-90 19 134)">Children with reaction (%)</text>
+<rect x="113" y="177.2" width="22" height="26.8" fill="#ddd" stroke="#000" stroke-width="1"/>
+<text x="124" y="172.2" text-anchor="middle" font-size="11">4</text>
+<rect x="147" y="83.4" width="22" height="120.6" fill="#555" stroke="#000" stroke-width="1"/>
+<text x="158" y="78.4" text-anchor="middle" font-size="11">18</text>
+<text x="141" y="224" text-anchor="middle" font-size="12">End of assigned</text>
+<text x="141" y="239" text-anchor="middle" font-size="12">feeding period</text>
+<rect x="293" y="170.5" width="22" height="33.5" fill="#ddd" stroke="#000" stroke-width="1"/>
+<text x="304" y="165.5" text-anchor="middle" font-size="11">5</text>
+<rect x="327" y="90.1" width="22" height="113.9" fill="#555" stroke="#000" stroke-width="1"/>
+<text x="338" y="85.1" text-anchor="middle" font-size="11">17</text>
+<text x="321" y="224" text-anchor="middle" font-size="12">After one year of</text>
+<text x="321" y="239" text-anchor="middle" font-size="12">shared avoidance</text>
+<rect x="120" y="258" width="16" height="11" fill="#ddd" stroke="#000" stroke-width="1"/>
+<text x="142" y="268" text-anchor="start" font-size="12">Group X</text>
+<rect x="230" y="258" width="16" height="11" fill="#555" stroke="#000" stroke-width="1"/>
+<text x="252" y="268" text-anchor="start" font-size="12">Group Y</text>
+</svg>

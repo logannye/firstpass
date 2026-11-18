@@ -1,0 +1,259 @@
+{
+  "range": [
+    1005,
+    1044
+  ],
+  "reviewedRevision": "0519ee11bde39a29bd758493d84bbcdc9c9d2da2",
+  "reviewedAt": "2026-11-18T09:37:17Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "58b2d75a23ead8e50368a8ca011827d633e8d28043c30b84d834ee32ab0ec6b2",
+  "sourceChecks": {
+    "total": 239,
+    "printedFirstAidPage": 176,
+    "caseOrSupplementalSource": 63
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 51,
+    "quartiles": [
+      73,
+      91,
+      122
+    ],
+    "maximum": 141,
+    "optionMedian": 4,
+    "choices": {
+      "4": 3,
+      "5": 35,
+      "6": 2
+    },
+    "figures": 7,
+    "tables": 0,
+    "labs": 4,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q1005",
+      "selected": "B",
+      "reason": "The chart labels the light bars Group X. Its challenge reaction rate is 4% compared with 18% for Group Y at the feeding endpoint, and 5% compared with 17% after one year of avoidance. Given the protective effect of early peanut exposure, X most likely received peanut and had lower reactivity at both assessments."
+    },
+    {
+      "id": "q1006",
+      "selected": "E",
+      "reason": "Iron-deficient erythropoiesis favors insertion of zinc into protoporphyrin IX, resulting in increased fluorescent erythrocyte zinc protoporphyrin."
+    },
+    {
+      "id": "q1007",
+      "selected": "D",
+      "reason": "An ulcerated lesion at a thorn injury followed by nearly painless nodules up the limb suggests lymphocutaneous sporotrichosis. Elongated budding yeast forms support Sporothrix and distinguish the similarly spreading bacterial infections."
+    },
+    {
+      "id": "q1008",
+      "selected": "B",
+      "reason": "The congenital anomalies, pancytopenia, hypocellularity and diepoxybutane-induced chromosome breakage support Fanconi anemia, with defective repair of interstrand DNA cross-links."
+    },
+    {
+      "id": "q1009",
+      "selected": "C",
+      "reason": "The drug increases dividing granulocyte precursors to 2.8 times their starting count, while erythroid precursors remain at baseline. Stimulation of granulopoiesis explains both the culture result and the subsequent selective neutrophil recovery."
+    },
+    {
+      "id": "q1010",
+      "selected": "A",
+      "reason": "Upgaze palsy and pupillary light-near dissociation reflect dorsal rostral midbrain compression, as occurs with a pineal-region mass."
+    },
+    {
+      "id": "q1011",
+      "selected": "D",
+      "reason": "Depressive episodes coincide with psychosis and occupy most of the illness. Delusions and hallucinations also persisted six weeks without a major mood episode, supporting schizoaffective disorder, depressive type."
+    },
+    {
+      "id": "q1012",
+      "selected": "E",
+      "reason": "Mirror tracing is a procedural skill that can improve over successive sessions despite hippocampal injury and dense declarative memory impairment."
+    },
+    {
+      "id": "q1013",
+      "selected": "C",
+      "reason": "The intracranial pressure exceeds central venous pressure at both time points. CPP falls from 92 − 24 = 68 to 71 − 14 = 57 mm Hg, a change of −11 mm Hg."
+    },
+    {
+      "id": "q1014",
+      "selected": "C",
+      "reason": "Chronic recurrent deep intertriginous nodules, communicating draining tunnels, scars, and paired comedonal openings indicate hidradenitis suppurativa."
+    },
+    {
+      "id": "q1015",
+      "selected": "B",
+      "reason": "Phosphorylation releases 4E-BP1 from eIF4E, allowing eIF4G to bind eIF4E and enabling assembly of the cap-dependent initiation complex."
+    },
+    {
+      "id": "q1016",
+      "selected": "E",
+      "reason": "The chronic hypopigmented plaque with focal sensory loss, reduced sweating and hair, and granulomas involving dermal nerves is characteristic of tuberculoid leprosy."
+    },
+    {
+      "id": "q1017",
+      "selected": "A",
+      "reason": "Axial traction on the toddler’s forearm caused a pulled elbow with annular ligament displacement. Spontaneous reduction during rotation restores use."
+    },
+    {
+      "id": "q1018",
+      "selected": "C",
+      "reason": "A single outlet valve and arterial trunk supply both the aorta and pulmonary arteries above a ventricular septal defect. Failure of the conotruncal ridges to fuse leaves this common arterial trunk."
+    },
+    {
+      "id": "q1019",
+      "selected": "E",
+      "reason": "Recurrent early-morning rest pain and transient regional ST elevation coincide with a reversible epicardial coronary narrowing, supporting vasospastic angina."
+    },
+    {
+      "id": "q1020",
+      "selected": "E",
+      "reason": "Defective ABCG5/ABCG8 sterol efflux to the lumen increases net plant-sterol absorption despite normal initial entry into enterocytes, causing sitosterolemia."
+    },
+    {
+      "id": "q1021",
+      "selected": "A",
+      "reason": "A symptom-free interval followed weeks later by febrile pleuropericarditis after myocardial injury supports the immune-mediated post-cardiac injury syndrome."
+    },
+    {
+      "id": "q1022",
+      "selected": "B",
+      "reason": "For a spherical interface, pressure difference is 2T/r. The ratio is (5/50)/(20/100) = 0.50."
+    },
+    {
+      "id": "q1023",
+      "selected": "C",
+      "reason": "Blunt injury to the distended bladder commonly ruptures its dome. Contrast surrounding bowel and ascending the paracolic gutters demonstrates an intraperitoneal leak."
+    },
+    {
+      "id": "q1024",
+      "selected": "D",
+      "reason": "Unchanged freely filtered marker clearance indicates stable GFR. Creatinine clearance converging toward this value as serum creatinine increases is characteristic of trimethoprim-inhibited proximal tubular secretion."
+    },
+    {
+      "id": "q1025",
+      "selected": "D",
+      "reason": "At the exercise exit (0.25 seconds), blood oxygen tension is about 76 mm Hg while alveolar oxygen tension is 100 mm Hg. Shorter transit time limits equilibration across the fibrotic barrier."
+    },
+    {
+      "id": "q1026",
+      "selected": "D",
+      "reason": "Repeatedly normal first-morning urine protein with elevated daytime protein excretion in an otherwise healthy adolescent is characteristic of orthostatic proteinuria."
+    },
+    {
+      "id": "q1027",
+      "selected": "A",
+      "reason": "Glucose-galactose malabsorption impairs intestinal SGLT1 transport. Fructose uses a separate apical transporter, GLUT5. All the other choices supply glucose or galactose after digestion."
+    },
+    {
+      "id": "q1028",
+      "selected": "A",
+      "reason": "Poultry-associated febrile inflammatory diarrhea and slender gull-wing-shaped gram-negative rods identify Campylobacter jejuni."
+    },
+    {
+      "id": "q1029",
+      "selected": "E",
+      "reason": "Misfolded alpha-1 antitrypsin accumulates in the rough endoplasmic reticulum of hepatocytes and forms PAS-positive, diastase-resistant inclusions."
+    },
+    {
+      "id": "q1030",
+      "selected": "E",
+      "reason": "Lipoprotein lipase on the luminal surface of adipose capillaries hydrolyzes chylomicron triglycerides, releasing fatty acids for uptake into adipocytes."
+    },
+    {
+      "id": "q1031",
+      "selected": "C",
+      "reason": "The outward-bulging membrane at the introitus and blood distending the entire vagina localize the obstruction to an imperforate hymen. Dividing it opens the vaginal outlet."
+    },
+    {
+      "id": "q1032",
+      "selected": "D",
+      "reason": "In nodule B a continuous tongue of tumor penetrates the full thickness of the capsule into surrounding thyroid, meeting the capsular invasion criterion. Nodule A extends only partway through the capsule."
+    },
+    {
+      "id": "q1033",
+      "selected": "B",
+      "reason": "Maternal TSH receptor-stimulating IgG can persist after thyroid ablation and cross the placenta. Its clearance over the first months of life accounts for resolution of the infant's hyperthyroidism."
+    },
+    {
+      "id": "q1034",
+      "selected": "D",
+      "reason": "Levonorgestrel thickens cervical mucus, reducing sperm penetration into the uterus even during a cycle in which ovulation occurs."
+    },
+    {
+      "id": "q1035",
+      "selected": "B",
+      "reason": "Naproxen inhibits cyclooxygenase and reduces endometrial prostaglandin synthesis, decreasing uterine contractions and dysmenorrhea."
+    },
+    {
+      "id": "q1036",
+      "selected": "C",
+      "reason": "Unfortified human milk can supply too little phosphorus for the rapid skeletal growth of a very preterm infant. Nearly complete tubular phosphate reabsorption shows appropriate renal conservation."
+    },
+    {
+      "id": "q1037",
+      "selected": "E",
+      "reason": "A susceptible child can acquire primary varicella after exposure to a household contact with zoster. The incubation period and successive crops of pruritic trunk-predominant lesions at different stages fit varicella."
+    },
+    {
+      "id": "q1038",
+      "selected": "A",
+      "reason": "With stable bioavailability, daily dose divided by steady-state mean concentration reflects apparent oral clearance. The ratios fall from 40 to 25 to 15 L/day, as expected when phenytoin metabolism approaches saturation."
+    },
+    {
+      "id": "q1039",
+      "selected": "B",
+      "reason": "Localized calcium deposition in chronically damaged, stenotic valve cusps with normal circulating calcium and phosphate is dystrophic calcification."
+    },
+    {
+      "id": "q1040",
+      "selected": "B",
+      "reason": "The paired differences remain between +3 and +7 mm Hg throughout the observed pressure range, with a center around +5 mm Hg. The plot supports a roughly constant positive offset."
+    },
+    {
+      "id": "q1041",
+      "selected": "D",
+      "reason": "Only discordant pairs contribute to the matched odds ratio. There are 26 exposed-case-only pairs and 8 exposed-control-only pairs, for a ratio of 26/8 = 3.25."
+    },
+    {
+      "id": "q1042",
+      "selected": "B",
+      "reason": "The patient requests a recommendation that reflects her preferences. The surgeon should agree to offer one and first ask how she weighs pain relief, operative risks and recovery."
+    },
+    {
+      "id": "q1043",
+      "selected": "D",
+      "reason": "Helping transfer the requested imaging and pathology with permission and arranging follow-up respects the patient's request for an independent opinion and preserves continuity of care."
+    },
+    {
+      "id": "q1044",
+      "selected": "C",
+      "reason": "The patient believes dosing will be chosen for her individual tumor. The investigator should explain the protocol's safety purpose and uncertain benefit, then allow her to reconsider before signing."
+    }
+  ]
+}
