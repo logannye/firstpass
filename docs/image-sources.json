@@ -1114,6 +1114,38 @@
       "origin": "CDC Public Health Image Library, image 11652",
       "originUrl": "https://phil.cdc.gov/Details.aspx?pid=11652",
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2248-node-section.jpg",
+      "sha256": "e7b7fbc51fb3ee63738beab5c2aec92a16a4603a42839a3d1831d9ddce4a6d50",
+      "bytes": 178383,
+      "width": 980,
+      "height": 653,
+      "group": "cdc",
+      "licence": "Public domain (work of the United States Government)",
+      "licenceUrl": null,
+      "author": "CDC/Dr. Libero Ajello",
+      "commonsTitle": "File:Histoplasma capsulatum var. duboisii. PHIL 4221 lores.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histoplasma_capsulatum_var._duboisii._PHIL_4221_lores.jpg",
+      "origin": "CDC Public Health Image Library, image 4221",
+      "originUrl": "https://phil.cdc.gov/Details.aspx?pid=4221",
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q2265-nasal-specimen.jpg",
+      "sha256": "e85fa9376a2b8f907c3983a766036d391fc71dc7fa8b133e87a087dcfe9d94f1",
+      "bytes": 143514,
+      "width": 980,
+      "height": 691,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Histopathology of nasal squamous papilloma.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_nasal_squamous_papilloma.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
