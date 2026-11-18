@@ -11031,6 +11031,125 @@ function deaths2924() {
   return s + '<path d="M55 54V178H341" stroke="#314950" fill="none"/><text transform="translate(15 118) rotate(-90)" text-anchor="middle">Deaths</text></g></svg>';
 }
 
+function temperatureReadings2964() {
+  const b = [text(246, 23, 'Agglutination in dilution series', {
+      bold: true,
+      size: 16
+    }), text(251, 57, 'Temperature (°C)', {
+      size: 13,
+      bold: true
+    })],
+    rows = [['Sample', '4', '22', '32', '37'], ['I', '1024', '8', '—', '—'], ['II', '256', '64', '4', '—']];
+  for (let i = 0; i < rows.length; i++) for (let j = 0; j < rows[i].length; j++) {
+    b.push(rect(35 + j * 85, 70 + i * 46, 85, 46, {
+      fill: i === 0 ? '#e0e6e8' : '#fff',
+      stroke: '#9fa9ae',
+      w: 1
+    }), text(77 + j * 85, 98 + i * 46, rows[i][j], {
+      bold: i === 0 || j === 0,
+      size: 14
+    }));
+  }
+  b.push(text(247, 237, 'Values are reciprocal titers. A dash indicates no reaction.', {
+    size: 12
+  }));
+  return doc(495, 259, b);
+}
+function soundEstimates2964() {
+  const b = [text(291, 23, 'Auditory-only estimates for a midline source', {
+      bold: true,
+      size: 16
+    })],
+    X = x => 337 + 14 * x;
+  for (const x of [-8, -4, 0, 4, 8]) b.push(line(X(x), 50, X(x), 194, {
+    stroke: x === 0 ? '#68777c' : '#ddd',
+    dash: x === 0 ? '4 3' : null,
+    w: 1
+  }), line(X(x), 194, X(x), 199), text(X(x), 217, x > 0 ? '+' + x : String(x), {
+    size: 12
+  }));
+  for (const [i, x, l] of [[0, 0, 'Before exposure'], [1, -4, 'After left-offset light'], [2, 6, 'After right-offset light']]) {
+    const y = 70 + i * 48;
+    b.push(text(187, y + 4, l, {
+      anchor: 'end',
+      size: 13
+    }), line(X(-8), y, X(8), y, {
+      stroke: '#e3e3e3',
+      w: 1
+    }), circle(X(x), y, 5, {
+      fill: '#416c7a'
+    }), text(X(x) + 13, y - 8, x > 0 ? '+' + x : String(x), {
+      size: 12
+    }));
+  }
+  b.push(line(X(-8), 194, X(8), 194), text(336, 243, 'Mean reported direction (degrees)', {
+    size: 13
+  }), text(229, 267, 'Left', {
+    size: 12
+  }), text(442, 267, 'Right', {
+    size: 12
+  }));
+  return doc(490, 282, b);
+}
+
+function valves() {
+  const x = t => 89 + t * .77;
+  let s = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 225" width="455" height="225"><rect width="455" height="225" fill="white"/><g font-family="Arial,sans-serif" fill="#233a45"><text x="12" y="20" font-size="15" font-weight="bold">Left ventricular valve events</text><g font-size="11"><rect x="88" y="32" width="15" height="10" fill="#295e78"/><text x="108" y="41">Mitral valve closed</text><rect x="230" y="32" width="15" height="10" fill="#a65a2d"/><text x="250" y="41">Aortic valve open</text>';
+  for (const [i, [name, a, b, c]] of [['J', 50, 300, 340], ['K', 70, 320, 400]].entries()) {
+    const y = 64 + i * 60;
+    s += '<text x="13" y="' + (y + 17) + '">Cycle ' + name + '</text>';
+    for (const [j, [f, t]] of [[0, c], [a, b]].entries()) {
+      let yy = y + j * 18;
+      s += '<rect x="' + x(f) + '" y="' + yy + '" width="' + (x(t) - x(f)) + '" height="12" fill="' + (j ? '#a65a2d' : '#295e78') + '"/><text x="' + (x(f) - 4) + '" text-anchor="end" y="' + (yy + 10) + '">' + f + '</text><text x="' + (x(t) + 4) + '" y="' + (yy + 10) + '">' + t + '</text>';
+    }
+  }
+  s += '<path d="M89 177H397" stroke="#647984"/>';
+  for (let t = 0; t <= 400; t += 100) {
+    let z = x(t);
+    s += '<path d="M' + z + ' 175v5" stroke="#647984"/><text x="' + z + '" y="195" text-anchor="middle">' + t + '</text>';
+  }
+  return s + '<text x="250" y="214" text-anchor="middle">Time from mitral closure (ms)</text></g></g></svg>';
+}
+
+function scan2949() {
+  let c = '';
+  for (let j = 0; j < 2; j++) {
+    const x = j * 215;
+    c += '<g transform="translate(' + x + ',0)"><text x="105" y="25" text-anchor="middle" font-weight="bold">' + [20, 70][j] + ' minutes</text><path d="M28 77 Q40 40 92 48 Q137 41 162 57 Q139 86 103 89 L54 105 Q34 110 28 96Z" fill="#e0e5e7" stroke="#80919a"/><path d="M120 75 Q115 93 116 109 Q120 120 143 118" fill="none" stroke="#bfc8ce" stroke-width="7"/><path d="M144 113 Q165 116 161 133 Q158 148 133 141 Q119 143 135 151 L159 154" fill="none" stroke="#bbc7ce" stroke-width="8"/><path d="M115 81 Q114 98 116 109 Q124 120 144 118" stroke="#235474" stroke-width="3" fill="none"/><ellipse cx="72" cy="116" rx="' + (j ? 22 : 5) + '" ry="' + (j ? 12 : 4) + '" fill="#235474"/><path d="' + (j ? 'M144 117 Q164 118 158 133 Q153 143 135 139 Q121 145 138 149 L156 152' : 'M144 117 Q154 118 156 125') + '" fill="none" stroke="#235474" stroke-width="4"/><text x="37" y="168">R</text><text x="171" y="168">L</text></g>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425 218" width="425" height="218"><rect width="425" height="218" fill="white"/><g font-family="Arial,sans-serif" fill="#223940" font-size="13">' + c + '<rect x="65" y="189" width="19" height="9" fill="#235474"/><text x="90" y="198">Tracer</text><rect x="185" y="189" width="19" height="9" fill="#dbe2e5"/><text x="211" y="198">Anatomic outline</text></g></svg>';
+}
+function challenges2953() {
+  const colors = ['#234e70', '#a15a32', '#476d4e'],
+    names = ['Oral glucose', 'IV glucose', 'IV GIP'],
+    rows = [[3, 9, 15, 17], [3, 3, 3, 3], [3, 11, 18, 22]],
+    xs = [62, 156, 250, 344],
+    y = v => 173 - v * 5.6;
+  let c = '';
+  [0, 5, 10, 15, 20, 25].forEach(v => c += '<path d="M62 ' + y(v) + 'h282" stroke="#dce1e3"/><text x="53" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>');
+  rows.forEach((r, j) => {
+    c += '<polyline fill="none" stroke="' + colors[j] + '" stroke-width="2.8" stroke-dasharray="' + ['', '6 3', '2 3'][j] + '" points="' + r.map((v, i) => xs[i] + ',' + y(v)).join(' ') + '"/>';
+    r.forEach((v, i) => c += '<circle cx="' + xs[i] + '" cy="' + y(v) + '" r="2.5" fill="' + colors[j] + '"/>');
+    let x = [36, 162, 284][j];
+    c += '<path d="M' + x + ' 226h18" stroke="' + colors[j] + '" stroke-width="3" stroke-dasharray="' + ['', '6 3', '2 3'][j] + '"/><text x="' + (x + 24) + '" y="230">' + names[j] + '</text>';
+  });
+  xs.forEach((x, i) => c += '<text x="' + x + '" y="188" text-anchor="middle">' + i * 20 + '</text>');
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 244" width="410" height="244"><rect width="410" height="244" fill="white"/><g font-family="Arial,sans-serif" fill="#263b43" font-size="12"><text x="201" y="22" text-anchor="middle">Serum cortisol (µg/dL)</text>' + c + '<path d="M62 33v140h282" stroke="#40525b" fill="none"/><text x="205" y="206" text-anchor="middle">Time after stimulus (minutes)</text></g></svg>';
+}
+
+function days2964() {
+  const x = d => 61 + (d - 1) * 10;
+  let s = '<svg xmlns="http://www.w3.org/2000/svg" width="396" height="196" viewBox="0 0 396 196"><rect width="396" height="196" fill="white"/><g font-family="Arial,sans-serif" font-size="11" fill="#263c46"><text x="12" y="18" font-size="15" font-weight="bold">Two patients during 30-day follow-up</text><rect x="62" y="30" width="14" height="13" fill="#295e79"/><text x="80" y="41">In hospital</text><rect x="159" y="30" width="14" height="13" fill="#d8a876"/><text x="178" y="41">At home</text><text x="255" y="41">×  Death</text>';
+  function bar(a, b, yy, home) {
+    const width = (b - a + 1) * 10;
+    return '<rect x="' + x(a) + '" y="' + yy + '" height="24" width="' + width + '" fill="' + (home ? '#d8a876' : '#295e79') + '" stroke="white"/><text x="' + (x(a) + width / 2) + '" y="' + (yy + 16) + '" text-anchor="middle" font-size="10" fill="' + (home ? '#273c44' : 'white') + '">' + a + '–' + b + '</text>';
+  }
+  s += '<text x="12" y="86">Patient J</text><text x="12" y="126">Patient K</text>' + bar(1, 5, 69, false) + bar(6, 13, 69, true) + bar(14, 17, 69, false) + bar(18, 30, 69, true) + bar(1, 2, 110, false) + bar(3, 9, 110, true);
+  s += '<text x="' + (x(10) + 4) + '" y="129" text-anchor="middle" font-size="20">×</text><text x="' + (x(10) + 19) + '" y="127">Day 10</text><path d="M61 148H361" stroke="#536b74"/>';
+  [1, 5, 10, 15, 20, 25, 30].forEach(d => s += '<path d="M' + (x(d) + 5) + ' 147v5" stroke="#536b74"/><text x="' + (x(d) + 5) + '" y="165" text-anchor="middle">' + d + '</text>');
+  return s + '<text x="210" y="185" text-anchor="middle">Study day</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -11465,6 +11584,12 @@ export const FIGURES = {
   'q2905-hilar-reconstruction.svg': vessels2905,
   'q2918-site-occupancy.svg': oxygen2924,
   'q2921-death-counts.svg': deaths2924,
+  'q2928-temperature-readings.svg': temperatureReadings2964,
+  'q2930-sound-estimates.svg': soundEstimates2964,
+  'q2938-valve-event-times.svg': valves,
+  'q2949-tracer-series.svg': scan2949,
+  'q2953-challenge-series.svg': challenges2953,
+  'q2961-follow-up-days.svg': days2964,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

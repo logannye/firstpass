@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="259" viewBox="0 0 495 259" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="495" height="259" fill="#fff"/>
+<text x="246" y="23" text-anchor="middle" font-size="16" font-weight="bold">Agglutination in dilution series</text>
+<text x="251" y="57" text-anchor="middle" font-size="13" font-weight="bold">Temperature (°C)</text>
+<rect x="35" y="70" width="85" height="46" fill="#e0e6e8" stroke="#9fa9ae" stroke-width="1"/>
+<text x="77" y="98" text-anchor="middle" font-size="14" font-weight="bold">Sample</text>
+<rect x="120" y="70" width="85" height="46" fill="#e0e6e8" stroke="#9fa9ae" stroke-width="1"/>
+<text x="162" y="98" text-anchor="middle" font-size="14" font-weight="bold">4</text>
+<rect x="205" y="70" width="85" height="46" fill="#e0e6e8" stroke="#9fa9ae" stroke-width="1"/>
+<text x="247" y="98" text-anchor="middle" font-size="14" font-weight="bold">22</text>
+<rect x="290" y="70" width="85" height="46" fill="#e0e6e8" stroke="#9fa9ae" stroke-width="1"/>
+<text x="332" y="98" text-anchor="middle" font-size="14" font-weight="bold">32</text>
+<rect x="375" y="70" width="85" height="46" fill="#e0e6e8" stroke="#9fa9ae" stroke-width="1"/>
+<text x="417" y="98" text-anchor="middle" font-size="14" font-weight="bold">37</text>
+<rect x="35" y="116" width="85" height="46" fill="#fff" stroke="#9fa9ae" stroke-width="1"/>
+<text x="77" y="144" text-anchor="middle" font-size="14" font-weight="bold">I</text>
+<rect x="120" y="116" width="85" height="46" fill="#fff" stroke="#9fa9ae" stroke-width="1"/>
+<text x="162" y="144" text-anchor="middle" font-size="14">1024</text>
+<rect x="205" y="116" width="85" height="46" fill="#fff" stroke="#9fa9ae" stroke-width="1"/>
+<text x="247" y="144" text-anchor="middle" font-size="14">8</text>
+<rect x="290" y="116" width="85" height="46" fill="#fff" stroke="#9fa9ae" stroke-width="1"/>
+<text x="332" y="144" text-anchor="middle" font-size="14">—</text>
+<rect x="375" y="116" width="85" height="46" fill="#fff" stroke="#9fa9ae" stroke-width="1"/>
+<text x="417" y="144" text-anchor="middle" font-size="14">—</text>
+<rect x="35" y="162" width="85" height="46" fill="#fff" stroke="#9fa9ae" stroke-width="1"/>
+<text x="77" y="190" text-anchor="middle" font-size="14" font-weight="bold">II</text>
+<rect x="120" y="162" width="85" height="46" fill="#fff" stroke="#9fa9ae" stroke-width="1"/>
+<text x="162" y="190" text-anchor="middle" font-size="14">256</text>
+<rect x="205" y="162" width="85" height="46" fill="#fff" stroke="#9fa9ae" stroke-width="1"/>
+<text x="247" y="190" text-anchor="middle" font-size="14">64</text>
+<rect x="290" y="162" width="85" height="46" fill="#fff" stroke="#9fa9ae" stroke-width="1"/>
+<text x="332" y="190" text-anchor="middle" font-size="14">4</text>
+<rect x="375" y="162" width="85" height="46" fill="#fff" stroke="#9fa9ae" stroke-width="1"/>
+<text x="417" y="190" text-anchor="middle" font-size="14">—</text>
+<text x="247" y="237" text-anchor="middle" font-size="12">Values are reciprocal titers. A dash indicates no reaction.</text>
+</svg>

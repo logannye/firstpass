@@ -23390,5 +23390,325 @@
   "diagnosis": "Responding to embarrassment after urinary leakage during an examination",
   "concept": "Offer immediate privacy and practical assistance, then invite the patient to decide whether to discuss the symptom or proceed with the visit",
   "asks": "initial response to an embarrassing event"
+ },
+ {
+  "id": "q2925",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Red-cell folate corrected for hematocrit",
+  "concept": "Derive the concentration of folate inside erythrocytes from a whole-blood measurement accounting for the plasma component and hematocrit",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2926",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Isolated Lyme IgM reactivity in prolonged arthritis",
+  "concept": "Interpret discordant conventional two-tier serology in a patient with prolonged symptoms being evaluated for late Lyme arthritis",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2927",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Significant rise in serum mast-cell tryptase relative to baseline",
+  "concept": "Use individual paired tryptase concentrations rather than the population upper reference limit to identify a qualifying acute increase",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2928",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Thermal amplitude of cold-reactive erythrocyte antibodies",
+  "concept": "Weigh maximum reactive temperature against peak cold titer when comparing potential for erythrocyte binding in cooler peripheral blood",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2929",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inherited serine biosynthesis disorder",
+  "concept": "Identify conditional dependence on a normally synthesized amino acid in an infant with seizures, congenital microcephaly and low fasting CSF and plasma serine",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2930",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Auditory spatial recalibration after discordant visual cues",
+  "concept": "Use a direction-specific change in auditory-only localization to distinguish a perceptual aftereffect from simultaneous visual capture",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2931",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hereditary hyperekplexia",
+  "concept": "Distinguish an exaggerated neonatal startle and sustained stiffness with preserved consciousness from epileptic and sleep-associated paroxysmal movements",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2932",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Retroactive interference during associative recall",
+  "concept": "Distinguish new-learning disruption of previously learned responses from proactive interference and ordinary retention loss",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2933",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Inferior patellar sleeve avulsion",
+  "concept": "Recognize the pediatric cartilage-rich avulsion whose functional deficit is disproportionate to its tiny radiopaque fragment",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2934",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Passive windlass action of the plantar aponeurosis",
+  "concept": "Explain why passive dorsiflexion of the hallux can raise the medial longitudinal arch with no active muscle contraction",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2935",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Erythema ab igne from repeated localized heat",
+  "concept": "Identify chronic local heat injury from a fixed reticulated patch matching the site of repeated warming",
+  "asks": "diagnosis of a patterned patch"
+ },
+ {
+  "id": "q2936",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Antimicrobial contribution of benzoyl peroxide in acne",
+  "concept": "Distinguish suppression of Cutibacterium acnes with a nonantibiotic oxidant from inhibition at the clindamycin binding site",
+  "asks": "reason for combining two topical agents"
+ },
+ {
+  "id": "q2937",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Coronary-subclavian steal through a patent internal thoracic artery graft",
+  "concept": "Identify coronary diversion into an exercising arm when a patent bypass graft runs from a low-pressure subclavian segment to the LAD",
+  "asks": "cause of arm-exertional angina after bypass"
+ },
+ {
+  "id": "q2938",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Time spent in isovolumic phases relative to ejection",
+  "concept": "Read valve events in two cycles to determine a change in nonejecting time relative to ejection and identify which isovolumic interval contributes more to that change",
+  "asks": "interpretation of left ventricular valve timing"
+ },
+ {
+  "id": "q2939",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reversal of an epinephrine pressor response after alpha blockade",
+  "concept": "Identify the residual vascular receptor responsible when reversible alpha blockade changes the sign of epinephrine’s resistance response",
+  "asks": "receptor mediating the remaining vascular response"
+ },
+ {
+  "id": "q2940",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Continuous bacteremia from an infected valve vegetation",
+  "concept": "Interpret recovery of the same organism in independent samples during febrile and afebrile periods in untreated endocarditis",
+  "asks": "mechanism relating positive cultures to temperature"
+ },
+ {
+  "id": "q2941",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Exogenous lipoid pneumonia from chronic mineral oil aspiration",
+  "concept": "Identify oil aspiration from exposure, intrapulmonary fat attenuation and vacuolated alveolar macrophages in a patient with dysphagia",
+  "asks": "cause of persistent dependent lung opacities"
+ },
+ {
+  "id": "q2942",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dornase alfa reduces viscosity by cleaving extracellular DNA",
+  "concept": "Identify the sputum polymer affected by dornase and distinguish enzymatic cleavage from altered epithelial transport or mucin cross-link chemistry",
+  "asks": "substrate change after inhaled enzyme therapy"
+ },
+ {
+  "id": "q2943",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Specific airway conductance at different lung volumes",
+  "concept": "Normalize inverse airway resistance to measured thoracic gas volume and distinguish apparent conductance gains from gains beyond volume scaling",
+  "asks": "comparison of volume-adjusted airway conductance"
+ },
+ {
+  "id": "q2944",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phosphate binding and iron delivery from ferric citrate",
+  "concept": "Reconcile controlled serum phosphate and rising iron availability during ferric citrate therapy using intestinal binding and absorption",
+  "asks": "mechanism of concurrent phosphorus and iron effects"
+ },
+ {
+  "id": "q2945",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Spontaneous pneumomediastinum in ketoacidosis",
+  "concept": "Trace alveolar air dissection toward the mediastinum along bronchovascular connective tissue",
+  "asks": "explain the air distribution"
+ },
+ {
+  "id": "q2946",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute esophageal necrosis",
+  "concept": "Diagnose circumferential distal injury with sharp gastroesophageal cutoff after circulatory failure",
+  "asks": "identify the cause of bleeding"
+ },
+ {
+  "id": "q2947",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bile salt pool after ileal resection",
+  "concept": "Compare watery diarrhea and fecal fat responses to a bile acid binder after limited and extensive terminal ileal resections",
+  "asks": "explain opposite stool responses"
+ },
+ {
+  "id": "q2948",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diverticular colovesical fistula",
+  "concept": "Interpret repeat urinary cultures with shifting enteric flora and bladder luminal air in the absence of instrumentation",
+  "asks": "identify the source of recurrent infection"
+ },
+ {
+  "id": "q2949",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Bile leak after cholecystectomy",
+  "concept": "Read independent tracer entry into the bowel and growth of an extraintestinal focus after cholecystectomy",
+  "asks": "interpret biliary continuity and extravasation"
+ },
+ {
+  "id": "q2950",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Functioning gonadotroph pituitary adenoma",
+  "concept": "Recognize unrestrained biological FSH action despite a laboratory result inside its usual interval",
+  "asks": "identify the tumor product"
+ },
+ {
+  "id": "q2951",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovarian luteal support after triggering oocyte maturation",
+  "concept": "Distinguish comparable maturation from the duration of LH-receptor stimulation following two different ovulatory triggers",
+  "asks": "interpret differing luteal responses"
+ },
+ {
+  "id": "q2952",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Resistance to thyroid hormone alpha",
+  "concept": "Localize hypothyroid skeletal and bowel features despite near-normal pituitary-thyroid feedback",
+  "asks": "identify the tissue-specific defect"
+ },
+ {
+  "id": "q2953",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Food-dependent adrenal cortisol excess",
+  "concept": "Use matched glycemic challenge curves and persistent ACTH suppression to distinguish direct incretin-responsive adrenal output",
+  "asks": "select stimulus and cortisol increment"
+ },
+ {
+  "id": "q2954",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Steroid interference in neonatal 17-hydroxyprogesterone screening",
+  "concept": "Interpret discrepant measurements before and after physical separation of related neonatal steroid molecules",
+  "asks": "identify the source of a screening result"
+ },
+ {
+  "id": "q2955",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mammary duct ectasia with periductal fibrosis",
+  "concept": "Classify a subareolar process from dilated major ducts with inspissated secretions, lipid-laden macrophages and surrounding fibrosis",
+  "asks": "diagnosis of a subareolar breast lesion"
+ },
+ {
+  "id": "q2956",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cross-reactivity of endemic fungal antigen assays",
+  "concept": "Interpret dual antigen-assay positivity against independently verified single-organism specimens and antibody recognition of a shared carbohydrate determinant",
+  "asks": "mechanism of paired diagnostic results"
+ },
+ {
+  "id": "q2957",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Common electron transfer route in multiple acyl-CoA dehydrogenase deficiency",
+  "concept": "Localize impaired oxidation across multiple fatty acid chain lengths to an electron-transfer step shared by otherwise functional dehydrogenases",
+  "asks": "respiratory electron-transfer defect during fasting"
+ },
+ {
+  "id": "q2958",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contrasting functional effects of RET variants",
+  "concept": "Infer opposite directions of signaling from a tumor-predisposition family and an enteric neural-crest developmental disorder using allele-specific functional studies",
+  "asks": "direction of receptor signaling in two families"
+ },
+ {
+  "id": "q2959",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recovery of platelet responsiveness after irreversible P2Y12 inhibition",
+  "concept": "Distinguish replacement of permanently inhibited platelets from recovery of receptors on the same circulating platelets after drug disappearance",
+  "asks": "mechanism of recovery after an antiplatelet drug"
+ },
+ {
+  "id": "q2960",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Interval likelihood ratio for a middle-range diagnostic result",
+  "concept": "Use the probability of an exact result category in diseased and nondiseased patients instead of threshold sensitivities for adjacent categories",
+  "asks": "posttest probability for a particular result interval"
+ },
+ {
+  "id": "q2961",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Days alive and outside the hospital after surgery",
+  "concept": "Apply a prespecified outcome definition to readmissions and death and contrast it with the length of an index stay",
+  "asks": "patient-centered outcome derived from a timeline"
+ },
+ {
+  "id": "q2962",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Choosing whether to receive secondary findings from diagnostic sequencing",
+  "concept": "Explain a laboratory’s option to decline unrelated actionable secondary findings while proceeding with focused evaluation of the indication",
+  "asks": "response during genomic pretest counseling"
+ },
+ {
+  "id": "q2963",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Discussing symptom patterns during blinded medication and placebo periods",
+  "concept": "Acknowledge symptoms and explain what comparable blinded patterns on active and placebo tablets can and cannot establish for an individual",
+  "asks": "communication after a blinded symptom assessment"
+ },
+ {
+  "id": "q2964",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Protecting another family’s privacy in a newborn photograph",
+  "concept": "Accommodate a family’s wish to take a photograph while keeping another patient and identifying details out of the image",
+  "asks": "response to a visitor about a photograph"
  }
 ]
