@@ -35,6 +35,7 @@ export const CREDITS = path.join(root, "lib/site/image-credits.json");
 // be added. CC BY terms describe the existing photographs identified below.
 export const LICENCES = {
   "Public domain (work of the United States Government)": { url: null, groups: ["cdc", "us-government"], publicDomain: true },
+  "Public domain (released by the copyright holder)": { url: null, groups: ["pd-author"], publicDomain: true },
   "CC0 1.0": { url: "https://creativecommons.org/publicdomain/zero/1.0/", groups: ["cc0"], publicDomain: true },
   "CC BY 2.0": { url: "https://creativecommons.org/licenses/by/2.0/", groups: ["cc-by"] },
   "CC BY 4.0": { url: "https://creativecommons.org/licenses/by/4.0/", groups: ["cc-by"] },
@@ -62,6 +63,14 @@ function checkImageLicence(image) {
   const terms = LICENCES[image.licence];
   if (!terms?.groups?.includes(image.group) || terms.url !== image.licenceUrl) {
     throw new Error(`${image.file}: unrecognized or inconsistent image licence`);
+  }
+  if (image.group === "pd-author") {
+    const release = image.publicDomainRelease;
+    const sourceRecords = [image.originUrl, image.commonsPage].filter(Boolean);
+    if (!release?.basis?.trim() || !sourceRecords.includes(release.recordUrl)
+        || !/^https:\/\//.test(release.recordUrl)) {
+      throw new Error(`${image.file}: document the copyright holder’s worldwide release on the individual source record`);
+    }
   }
   const published = publishedCcBy.get(image.sha256);
   if (published) {
@@ -91,6 +100,7 @@ export function credits(sources) {
       contributors: names(of("cdc").map((i) => i.author.replace(/^CDC\//, ""))),
     },
     usGovernment: { count: of("us-government").length, agencies: names(of("us-government").map((i) => i.author)) },
+    publicDomainAuthors: { count: of("pd-author").length, authors: names(of("pd-author").map((i) => i.author)) },
     cc0: { count: of("cc0").length, licenceUrl: LICENCES["CC0 1.0"].url, authors: names(of("cc0").map((i) => i.author)) },
     ccBy: of("cc-by")
       .map((i) => ({

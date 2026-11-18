@@ -61,13 +61,32 @@
     });
     if (!values.length) return "";
 
-    var width = 440, height = 230, left = 42, top = 14, plotW = 382, plotH = 168;
-    var max = Math.max.apply(Math, values.concat([1]));
+    var yTicks = Array.isArray(block.yTicks) ? block.yTicks.slice(0, 12).filter(function (v) {
+      return typeof v === "number" && isFinite(v) && v >= 0;
+    }) : [];
+    var width = 440, height = 230, left = block.yAxisLabel ? 59 : 42, top = 14;
+    var plotW = width - left - 16, plotH = 168;
+    var max = Math.max.apply(Math, values.concat(yTicks, [1]));
     var title = String(block.title || "Chart");
     var svg = '<svg viewBox="0 0 ' + width + ' ' + height + '" role="img" aria-label="' +
       esc(block.ariaLabel || title) + '"><title>' + esc(title) + '</title>' +
       '<path class="s1-chart-axis" d="M' + left + ' ' + top + 'V' + (top + plotH) + 'H' +
       (left + plotW) + '"></path>';
+
+    svg += yTicks.map(function (tick) {
+      var y = (top + plotH - tick / max * plotH).toFixed(1);
+      return '<path class="s1-chart-axis" d="M' + left + ' ' + y + 'h-4"></path>' +
+        '<text class="s1-chart-label" x="' + (left - 8) + '" y="' + y +
+        '" dy=".35em" text-anchor="end">' + tick + '</text>';
+    }).join("");
+    if (block.yAxisLabel) {
+      svg += '<text class="s1-chart-label" transform="translate(14 ' + (top + plotH / 2) +
+        ') rotate(-90)" text-anchor="middle">' + esc(block.yAxisLabel) + '</text>';
+    }
+    if (block.xAxisLabel) {
+      svg += '<text class="s1-chart-label" x="' + (left + plotW / 2) +
+        '" y="225" text-anchor="middle">' + esc(block.xAxisLabel) + '</text>';
+    }
 
     if (block.variant === "line") {
       var step = values.length > 1 ? plotW / (values.length - 1) : 0;

@@ -76,19 +76,19 @@ Items with a system or competency key the specification does not define: system 
 | One best answer per item | all 3004 items have exactly one keyed option |
 | "4 or more response options" | no item below the minimum |
 | Option counts vary (official samples show 5 and 6) | 4 options: 387 (12.9%); 5 options: 2242 (74.6%); 6 options: 366 (12.2%); 7 options: 9 (0.3%) |
-| "A portion of the questions involves interpretation of graphic or pictorial materials" | 523 of 3004 items (17.4%) show a figure in the exhibit viewer: 447 drawings from tools/gen-figures.mjs (tracings, graphs, pedigrees, diagrams) and 76 photographs, radiographs, scans and micrographs from the sources in docs/image-sources.json. 4 more carry an inline graph |
+| "A portion of the questions involves interpretation of graphic or pictorial materials" | 467 of 3004 items (15.5%) show a figure in the exhibit viewer: 388 drawings from tools/gen-figures.mjs (tracings, graphs, pedigrees, diagrams) and 79 photographs, radiographs, scans and micrographs from the sources in docs/image-sources.json. 1 more carry an inline graph |
 | Options that are combinations of directional changes (the page's own example is a table of arrows) | 252 option-table items; 3 more state such combinations in prose |
 
-Also counted: 222 items whose vignette contains a tabular block (laboratory values set out in lines), and 114 whose options are all numeric.
+Also counted: 264 items whose vignette contains a tabular block (laboratory values set out in lines), and 114 whose options are all numeric.
 
 ## 3. Construction rules — NBME item-writing guidance
 
 | Rule | Bank |
 |---|---|
-| Ends with a closing question | **missing:** q1385, q1435, q1514, q1820, q1824, q1847, q1885, q1956, q1981, q2022, q2030, q2047, q2062, q2069, q2088, q2427, q2434, q2478, q2555 |
+| Ends with a closing question | **missing:** q1385, q1435, q1514, q1820, q1824, q1847, q1956, q1981, q2022, q2030, q2047, q2062, q2069, q2088, q2427, q2434, q2478, q2555 |
 | The closing question is the last sentence | every item |
 | No negative closing question (EXCEPT / NOT / LEAST) | none |
-| Closed "which of the following" form | 1039 of 3004 |
+| Closed "which of the following" form | 1038 of 3004 |
 | The key is not cued by length | key is the longest option in 614 items (20.4%) and the shortest in 340 (11.3%); chance is about 20% each for five options. On average the key is 1.04× the length of its item's other options (1.00 would be no cue) |
 | Keyed letters are spread | A 565, B 692, C 691, D 626, E 382, F 48 |
 
@@ -101,17 +101,17 @@ Classified by pattern from the closing question's wording. Nothing is published 
 |  | Items | Share |
 |---|---|---|
 | mechanism / pathophysiology | 1270 | 42.3% |
-| other | 897 | 29.9% |
+| other | 900 | 30.0% |
 | communication / professional response | 258 | 8.6% |
 | cause / etiology | 205 | 6.8% |
-| anatomic location / structure | 186 | 6.2% |
+| anatomic location / structure | 184 | 6.1% |
 | diagnosis | 73 | 2.4% |
 | calculation / study interpretation | 48 | 1.6% |
 | drug mechanism / pharmacology | 42 | 1.4% |
-| no closing question | 19 | 0.6% |
+| no closing question | 18 | 0.6% |
 | next step in management | 6 | 0.2% |
 
-- **Medical Knowledge: Applying Foundational Science Concepts:** mechanism / pathophysiology 901; other 661; anatomic location / structure 176; cause / etiology 85; communication / professional response 57; drug mechanism / pharmacology 41; calculation / study interpretation 17; no closing question 15; next step in management 4
+- **Medical Knowledge: Applying Foundational Science Concepts:** mechanism / pathophysiology 901; other 664; anatomic location / structure 174; cause / etiology 85; communication / professional response 57; drug mechanism / pharmacology 41; calculation / study interpretation 17; no closing question 14; next step in management 4
 - **Patient Care: Diagnosis:** mechanism / pathophysiology 344; other 125; cause / etiology 120; diagnosis 73; anatomic location / structure 9; no closing question 4; drug mechanism / pharmacology 1; communication / professional response 1
 - **Communication and Interpersonal Skills:** communication / professional response 196; other 23; next step in management 2; mechanism / pathophysiology 1
 - **Practice-based Learning & Improvement:** other 88; calculation / study interpretation 31; mechanism / pathophysiology 24; communication / professional response 4; anatomic location / structure 1
@@ -239,6 +239,7 @@ Unclassified closing questions:
 - This patient most likely has a deletion of how many α-globin genes?
 - The mass most likely arose from which of the labeled nerves?
 - Which of the following is the net pressure, in mm Hg, that moves fluid out of this capillary?
+- Which protein normally forms the projections present in model A and absent from model B?
 - Insulin decreased this patient's serum potassium concentration primarily by which of the following actions?
 - The findings in the rectal pouch are most likely caused by lack of which of the following substances in its lumen?
 - Which of the following is the most appropriate action by the investigators?
@@ -340,7 +341,7 @@ Unclassified closing questions:
 - What is the approximate ratio of this pressure difference at a radius of 50 μm to that at a radius of 100 μm?
 - Which carbohydrate would be most suitable as the sole carbohydrate source in a formula for this infant?
 - Which enzyme directly accounts for the loss of triglyceride from the circulating particles?
-- Based on the relationship between each tumor and its capsule, which nodule meets a histologic criterion for follicular carcinoma?
+- Which nodule meets a histologic criterion for follicular carcinoma?
 - Which interpretation is best supported over the range displayed?
 - ” Which reply best addresses her request?
 - Which of the following vitamins is the precursor of the cofactor that restored enzyme activity?
@@ -615,7 +616,7 @@ Unclassified closing questions:
 - Which combination of movements should it assist?
 - Relative to condition A, what change in this index occurs in condition B?
 - If she is in nitrogen balance and dietary protein is 16% nitrogen by mass, what is her estimated daily protein intake?
-- Which muscle on the affected side has lost its expected action during inspiration?
+- Which muscle has lost the action needed to widen the glottis on the affected side?
 - Which pair identifies the principal carriers in these two phases?
 - Which configuration best fits these observations?
 - Which amino acid is directly lacking from that reaction?
@@ -636,6 +637,7 @@ Unclassified closing questions:
 - Which missing capacity explains why dietary linoleate is required?
 - What proportion should it report?
 - Which procedure best serves that goal?
+- Which feature of these records has been associated in longitudinal cohorts with a greater risk of later obesity?
 - Assuming no exchange with other pools over this brief interval, approximately what percentage of the initial wall-associated cohort has moved into the freely circulating pool by the end of the observation?
 - Which compound is expected to show this early labeling?
 - What is the approximate group requirement estimated by this experiment?
@@ -970,6 +972,7 @@ Unclassified closing questions:
 - Which ankle-to-arm ratio immediately after exercise and interpretation best characterize the abnormal side?
 - Which labels identify the transverse and oblique pericardial sinuses, respectively?
 - Which trace is expected in the group lacking A1 receptors, and what change in pressure does it show from the lowest to the highest delivery?
+- Which model shows the expected anatomy if the dorsal pancreatic bud fails to develop, and which portion of the gland should remain?
 - Which pair of findings is most consistent with the effect of this variant at the two ages?
 - Which enzyme accounts for the difference?
 - Which process generated the later antibody?
@@ -984,7 +987,7 @@ Unclassified closing questions:
 - Which interpretation of this patient's scan is most appropriate?
 - Which additional laboratory abnormality would best unify these findings?
 - Compared with the predialysis concentration, what is the reduction at 30 minutes, and what accounts for its difference from the immediate measurement?
-- Which arterial branch has an anomalous origin, and where does it cross the midline on its way to the lung?
+- Which branch has an anomalous origin, and where does it cross the midline on its way to the lung?
 - Which interpretation of the child’s urine result is most consistent with the comparison?
 - Which diagnosis best fits this constellation?
 - Which value is the best estimate in the second period?
@@ -1021,8 +1024,8 @@ Closing questions used verbatim more than once:
 - 68× Which of the following is the most likely diagnosis?
 - 37× Which diagnosis is most likely?
 - 35× Which response is most appropriate?
-- 19× (none)
 - 18× " Which of the following is the most appropriate response by the physician?
+- 18× (none)
 - 15× Which of the following is the most likely causal organism?
 - 14× Which of the following is the most likely explanation for these findings?
 - 14× ” Which response is most appropriate?
@@ -1113,7 +1116,7 @@ Closing questions used verbatim more than once:
 
 ## 5. Vignettes — descriptive
 
-Stem length in words: minimum 30, lower quartile 77, median 95, upper quartile 122, maximum 185 (mean 99). Option length in words: median 4, upper quartile 8, maximum 38.
+Stem length in words: minimum 30, lower quartile 77, median 96, upper quartile 123, maximum 188 (mean 100). Option length in words: median 4, upper quartile 8, maximum 38.
 
 ### Kind
 
@@ -1146,8 +1149,8 @@ Stem length in words: minimum 30, lower quartile 77, median 95, upper quartile 1
 
 |  | Items | Share |
 |---|---|---|
-| not stated / other | 1240 | 58.8% |
-| office / clinic | 577 | 27.4% |
+| not stated / other | 1241 | 58.8% |
+| office / clinic | 576 | 27.3% |
 | emergency department | 194 | 9.2% |
 | inpatient | 98 | 4.6% |
 

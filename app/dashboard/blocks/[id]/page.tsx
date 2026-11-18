@@ -159,6 +159,9 @@ function Question({ q, of }: { q: BlockQuestion; of: number }) {
             <figure key={index}>
               <table>
                 {part.title && <caption className="pb-2 text-left font-semibold">{part.title}</caption>}
+                {part.columnHeaders && <thead><tr>{part.columnHeaders.map((header, column) => (
+                  <th key={column} scope="col" className="pr-8 text-left">{header}</th>
+                ))}</tr></thead>}
                 <tbody>
                   {part.points.map((point, at) => (
                     <tr key={at}>

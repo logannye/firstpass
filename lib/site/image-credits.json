@@ -1,5 +1,5 @@
 {
-  "total": 76,
+  "total": 79,
   "cdc": {
     "count": 18,
     "library": "https://phil.cdc.gov/",
@@ -12,7 +12,6 @@
       "Dr. Leanor Haley",
       "Dr. Libero Ajello",
       "Dr. Mae Melvin",
-      "Dr. Stan Erlandsen",
       "James Gathany",
       "Joe Millar",
       "M. Rein"
@@ -27,8 +26,15 @@
       "U.S. Department of Energy Human Genome Program"
     ]
   },
+  "publicDomainAuthors": {
+    "count": 2,
+    "authors": [
+      "Displaced",
+      "James Heilman, MD"
+    ]
+  },
   "cc0": {
-    "count": 42,
+    "count": 43,
     "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "authors": [
       "Ajay Kumar Chaurasiya",

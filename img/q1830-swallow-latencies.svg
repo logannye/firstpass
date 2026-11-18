@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="362" height="144" viewBox="0 0 362 144" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="362" height="144" fill="#fff"/>
+<line x1="195.5" y1="15" x2="195.5" y2="88" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="83" y1="90" x2="345.5" y2="90" stroke="#000" stroke-width="1.5"/>
+<text x="212" y="133" text-anchor="middle">Distal latency (s)</text>
+<text x="64" y="40" text-anchor="end">Supine</text>
+<circle cx="113" cy="36" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="135.5" cy="36" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="150.5" cy="36" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="165.5" cy="36" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="240.5" cy="36" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="255.5" cy="36" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="274.3" cy="36" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="293" cy="36" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="311.8" cy="36" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="334.3" cy="36" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<text x="64" y="72" text-anchor="end">Upright</text>
+<circle cx="113" cy="68" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="135.5" cy="68" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="150.5" cy="68" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="165.5" cy="68" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="240.5" cy="68" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="255.5" cy="68" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="274.3" cy="68" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="293" cy="68" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="311.8" cy="68" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<circle cx="334.3" cy="68" r="3.3" fill="#222" stroke="#000" stroke-width="1.5"/>
+<line x1="83" y1="90" x2="83" y2="95" stroke="#000" stroke-width="1.5"/>
+<text x="83" y="110" text-anchor="middle">3</text>
+<line x1="120.5" y1="90" x2="120.5" y2="95" stroke="#000" stroke-width="1.5"/>
+<text x="120.5" y="110" text-anchor="middle">3.5</text>
+<line x1="158" y1="90" x2="158" y2="95" stroke="#000" stroke-width="1.5"/>
+<text x="158" y="110" text-anchor="middle">4</text>
+<line x1="195.5" y1="90" x2="195.5" y2="95" stroke="#000" stroke-width="1.5"/>
+<text x="195.5" y="110" text-anchor="middle">4.5</text>
+<line x1="233" y1="90" x2="233" y2="95" stroke="#000" stroke-width="1.5"/>
+<text x="233" y="110" text-anchor="middle">5</text>
+<line x1="270.5" y1="90" x2="270.5" y2="95" stroke="#000" stroke-width="1.5"/>
+<text x="270.5" y="110" text-anchor="middle">5.5</text>
+<line x1="308" y1="90" x2="308" y2="95" stroke="#000" stroke-width="1.5"/>
+<text x="308" y="110" text-anchor="middle">6</text>
+<line x1="345.5" y1="90" x2="345.5" y2="95" stroke="#000" stroke-width="1.5"/>
+<text x="345.5" y="110" text-anchor="middle">6.5</text>
+</svg>

@@ -65,6 +65,18 @@ const sections: LegalSection[] = [
     ),
   },
   {
+    id: 'authors-public-domain',
+    title: 'Public-domain releases by individual authors',
+    body: (
+      <>
+        <p>These contributors released their images into the public domain.</p>
+        <ul>
+          {credits.publicDomainAuthors.authors.map((name) => <li key={name}>{name}</li>)}
+        </ul>
+      </>
+    ),
+  },
+  {
     id: 'attribution',
     title: 'Used under a Creative Commons Attribution licence',
     body: (

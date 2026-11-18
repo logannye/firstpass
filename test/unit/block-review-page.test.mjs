@@ -359,7 +359,8 @@ test('a question whose options are rows of a table names their columns, and a ch
         options: [row('A', ['Increased', 'Decreased']), row('B', ['Decreased', 'Increased'])] },
       { ...ITEMS[1], stemBlocks: [
         { type: 'paragraph', text: 'The results are shown.' },
-        { type: 'chart', title: 'Stroke volume at each volume', labels: ['80', '100'], values: [38, 54], caption: 'Volume in mL' },
+        { type: 'chart', title: 'Stroke volume at each volume', labels: ['80', '100'], values: [38, 54], caption: 'Volume in mL',
+          xAxisLabel: 'End-diastolic volume (mL)', yAxisLabel: 'Stroke volume (mL)' },
         { type: 'paragraph', text: 'Which of the following?' },
       ] },
       ITEMS[2],
@@ -374,6 +375,7 @@ test('a question whose options are rows of a table names their columns, and a ch
 
   const html = await page({ q: '2' });
   assert.match(html, /<caption[^>]*>Stroke volume at each volume<\/caption>/);
+  assert.match(html, /<thead><tr><th scope="col"[^>]*>End-diastolic volume \(mL\)<\/th><th scope="col"[^>]*>Stroke volume \(mL\)<\/th><\/tr><\/thead>/);
   assert.match(html, /<th scope="row"[^>]*>80<\/th><td[^>]*>38<\/td>/);
   assert.match(html, /<th scope="row"[^>]*>100<\/th><td[^>]*>54<\/td>/);
   assert.match(html, /<figcaption[^>]*>Volume in mL<\/figcaption>/);

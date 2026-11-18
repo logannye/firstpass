@@ -93,13 +93,14 @@ test('every picture has a source on record, and the record matches the file', ()
   assert.deepEqual([...recorded].sort(), pictures.map((q) => q.media.src).sort(),
     'docs/image-sources.json and the pictures the items show are not the same set');
   assert.equal(new Set(recorded).size, recorded.length, 'docs/image-sources.json lists a file twice');
-  assert.equal(new Set(SOURCES.images.map((i) => i.commonsPage)).size, recorded.length, 'two files claim the same source');
+  assert.equal(new Set(SOURCES.images.map((i) => i.commonsPage || i.originUrl)).size, recorded.length, 'two files claim the same source');
   for (const i of SOURCES.images) {
     const bytes = readFileSync(join(root, i.file));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), i.sha256,
       `${i.file} is not the file its source record describes: record the new file, or restore the old one`);
     assert.ok(i.author && i.origin && i.changes, `${i.file}: the record lacks an author, an origin or a note of what was changed`);
-    assert.match(i.commonsPage, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:\S+$/, `${i.file}: no page to check the licence against`);
+    assert.match(i.originUrl || i.commonsPage, /^https:\/\/[^\s]+$/, `${i.file}: record the individual source`);
+    if (i.commonsPage) assert.match(i.commonsPage, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:\S+$/, `${i.file}: no page to check the licence against`);
     // A CC BY work is owed its title and a link to where it was published.
     if (i.group === 'cc-by') {
       assert.ok(i.creditTitle, `${i.file}: a CC BY work must be credited by title`);
@@ -126,6 +127,14 @@ test('new and replacement pictures require public-domain or CC0 terms, regardles
   const ccBy = { group: 'cc-by', licence: 'CC BY 4.0', licenceUrl: 'https://creativecommons.org/licenses/by/4.0/' };
   const project = (image) => credits({ images: [image] });
   assert.equal(project(gov).usGovernment.count, 1);
+  const released = { ...gov, group: 'pd-author', licence: 'Public domain (released by the copyright holder)',
+    originUrl: 'https://example.org/record/12',
+    publicDomainRelease: { recordUrl: 'https://example.org/record/12', basis: 'The author released this file worldwide.' } };
+  assert.throws(() => project({ ...released, publicDomainRelease: null }), /document the copyright holder/);
+  assert.throws(() => project({ ...released, publicDomainRelease: { ...released.publicDomainRelease,
+    recordUrl: 'https://example.org/terms' } }), /individual source record/);
+  assert.deepEqual(project(released).publicDomainAuthors, { count: 1, authors: [gov.author] });
+  assert.throws(() => project({ ...released, licence: 'CC BY 4.0' }), /inconsistent image licence/);
   assert.equal(project({ ...gov, ...cc0 }).cc0.count, 1);
   assert.throws(() => project({ ...gov, ...ccBy }), /new and replacement photographs require/);
   assert.throws(() => project({ ...gov, ...ccBy, group: 'cc0' }), /inconsistent image licence/);
@@ -157,7 +166,7 @@ test('a picture carries no embedded metadata and is no larger than the exhibit n
 test('the public credits are what the record says, and name no item and no file', () => {
   const published = JSON.parse(readFileSync(join(root, 'lib/site/image-credits.json'), 'utf8'));
   assert.deepEqual(published, credits(SOURCES), 'lib/site/image-credits.json is stale: run node tools/image-credits.mjs --write');
-  assert.equal(published.cdc.count + published.usGovernment.count + published.cc0.count + published.ccBy.length, pictures.length,
+  assert.equal(published.cdc.count + published.usGovernment.count + published.cc0.count + published.publicDomainAuthors.count + published.ccBy.length, pictures.length,
     'the credits do not account for every picture');
   // What reaches the browser: the JSON and the page that renders it (less the
   // page's comments, which say where the JSON comes from and are not served).
@@ -171,7 +180,7 @@ test('the public credits are what the record says, and name no item and no file'
   const titles = new Set(published.ccBy.map((w) => w.title));
   assert.deepEqual([...titles].sort(), SOURCES.images.filter((i) => i.group === 'cc-by').map((i) => i.creditTitle).sort());
   const text = JSON.stringify(published);
-  for (const i of SOURCES.images.filter((x) => x.group !== 'cc-by')) {
+  for (const i of SOURCES.images.filter((x) => x.group !== 'cc-by' && x.commonsPage)) {
     const title = decodeURIComponent(i.commonsPage.split('/wiki/File:')[1]).replace(/_/g, ' ').replace(/\.\w+$/, '');
     assert.ok(!text.includes(title), `the credits publish the title of ${i.file}, which nothing requires`);
   }
