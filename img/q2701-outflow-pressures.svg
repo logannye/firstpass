@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="292" viewBox="0 0 490 292" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="490" height="292" fill="#fff"/>
+<text x="255" y="22" text-anchor="middle" font-size="16" font-weight="bold">Static pressure at three outflow sites</text>
+<line x1="69" y1="207" x2="443" y2="207" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="211" text-anchor="end" font-size="11">0</text>
+<line x1="69" y1="172.2" x2="443" y2="172.2" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="176.2" text-anchor="end" font-size="11">40</text>
+<line x1="69" y1="137.4" x2="443" y2="137.4" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="141.4" text-anchor="end" font-size="11">80</text>
+<line x1="69" y1="102.6" x2="443" y2="102.6" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="106.6" text-anchor="end" font-size="11">120</text>
+<line x1="69" y1="67.8" x2="443" y2="67.8" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="71.8" text-anchor="end" font-size="11">160</text>
+<line x1="69" y1="33" x2="443" y2="33" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="37" text-anchor="end" font-size="11">200</text>
+<line x1="69" y1="33" x2="69" y2="207" stroke="#000" stroke-width="1.5"/>
+<line x1="69" y1="207" x2="443" y2="207" stroke="#000" stroke-width="1.5"/>
+<text x="16" y="130" text-anchor="middle" font-size="12" transform="rotate(-90 16 130)">Pressure (mm Hg)</text>
+<rect x="103" y="67.8" width="56" height="139.2" fill="#aaa" stroke="#000" stroke-width="1.5"/>
+<text x="131" y="59.8" text-anchor="middle" font-size="13" font-weight="bold">160</text>
+<text x="131" y="229" text-anchor="middle" font-size="12">Left ventricle</text>
+<rect x="222" y="120" width="56" height="87" fill="#666" stroke="#000" stroke-width="1.5"/>
+<text x="250" y="112" text-anchor="middle" font-size="13" font-weight="bold">100</text>
+<text x="250" y="229" text-anchor="middle" font-size="12">Narrow jet</text>
+<rect x="341" y="102.6" width="56" height="104.4" fill="#aaa" stroke="#000" stroke-width="1.5"/>
+<text x="369" y="94.6" text-anchor="middle" font-size="13" font-weight="bold">120</text>
+<text x="369" y="229" text-anchor="middle" font-size="12">Ascending aorta</text>
+<line x1="121" y1="253" x2="384" y2="253" stroke="#000" stroke-width="1.1"/>
+<path d="M377 249L384 253L377 257" fill="none" stroke="#000" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="252" y="276" text-anchor="middle" font-size="12">Direction of blood flow</text>
+</svg>

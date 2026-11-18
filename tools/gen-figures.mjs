@@ -9819,6 +9819,157 @@ function lipidPanel2684() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="395" height="150" viewBox="0 0 395 150"><rect width="395" height="150" fill="white"/><g font-family="Arial,sans-serif" fill="#233943" font-size="12"><text x="10" y="19" font-weight="bold" font-size="14">Lipoprotein and mucosal measurements</text><rect x="7" y="29" width="381" height="27" fill="#e4eff4"/><text x="13" y="47">Measurement</text><text x="230" y="47" text-anchor="middle">Control</text><text x="325" y="47" text-anchor="middle">Patient</text>' + rows.map((r, i) => '<path d="M7 ' + (58 + i * 29) + ' H388" stroke="#c5d8e0"/><text x="13" y="' + (78 + i * 29) + '">' + r[0] + '</text><text x="230" y="' + (78 + i * 29) + '" text-anchor="middle">' + r[1] + '</text><text x="325" y="' + (78 + i * 29) + '" text-anchor="middle">' + r[2] + '</text>').join('') + '</g></svg>';
 }
 
+function heavyRNA2724() {
+  const b = [text(254, 22, 'Heavy-chain precursor RNA', {
+    size: 15,
+    bold: true
+  })];
+  b.push(line(37, 102, 468, 102, {
+    w: 1.6
+  }), text(21, 106, '5′', {
+    size: 12,
+    bold: true
+  }), text(482, 106, '3′', {
+    size: 12,
+    bold: true
+  }));
+  for (const [x, w, name] of [[47, 72, 'Variable'], [139, 109, 'Constant'], [318, 95, 'Membrane']]) b.push(rect(x, 89, w, 26, {
+    fill: '#e7ebef'
+  }), text(x + w / 2, 106, name, {
+    size: 12
+  }));
+  for (const [x, name] of [[280, '1'], [443, '2']]) b.push(text(x, 57, 'Site ' + name, {
+    size: 12,
+    bold: true
+  }), line(x, 64, x, 90), path([[x - 4, 84], [x, 90], [x + 4, 84]], {
+    w: 1.3
+  }));
+  b.push(text(252, 154, 'Heavy-chain coding regions and alternative cleavage sites', {
+    size: 12
+  }));
+  return doc(505, 174, b);
+}
+function vibrationSteps2724() {
+  const b = [text(232, 22, 'Vibration discrimination thresholds', {
+      size: 15,
+      bold: true
+    })],
+    y = v => 202 - v * 16;
+  for (const v of [0, 2, 4, 6, 8, 10]) b.push(line(88, y(v), 392, y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(76, y(v) + 4, v, {
+    anchor: 'end',
+    size: 11
+  }));
+  b.push(line(88, y(0), 88, y(10)), line(88, y(0), 392, y(0)), text(18, 134, 'Minimum increment (µm)', {
+    size: 12,
+    rotate: -90
+  }));
+  for (const [i, v] of [2, 2, 8].entries()) {
+    const x = 113 + 91 * i;
+    b.push(rect(x, y(v), 52, y(0) - y(v), {
+      fill: '#999'
+    }), text(x + 26, y(v) - 7, v, {
+      size: 12,
+      bold: true
+    }), text(x + 26, 221, [20, 40, 80][i], {
+      size: 12
+    }));
+  }
+  b.push(text(237, 247, 'Baseline amplitude (µm)', {
+    size: 12
+  }));
+  return doc(445, 267, b);
+}
+
+function aorticPressures2724() {
+  const b = [text(255, 22, 'Static pressure at three outflow sites', {
+      size: 16,
+      bold: true
+    })],
+    y = v => 207 - v * .87;
+  for (const v of [0, 40, 80, 120, 160, 200]) b.push(line(69, y(v), 443, y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(61, y(v) + 4, v, {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(line(69, y(200), 69, y(0)), line(69, y(0), 443, y(0)), text(16, 130, 'Pressure (mm Hg)', {
+    size: 12,
+    rotate: -90
+  }));
+  for (const [i, v] of [160, 100, 120].entries()) {
+    const x = 103 + 119 * i;
+    b.push(rect(x, y(v), 56, 207 - y(v), {
+      fill: ['#aaa', '#666', '#aaa'][i]
+    }), text(x + 28, y(v) - 8, v, {
+      size: 13,
+      bold: true
+    }), text(x + 28, 229, ['Left ventricle', 'Narrow jet', 'Ascending aorta'][i], {
+      size: 12
+    }));
+  }
+  b.push(line(121, 253, 384, 253, {
+    w: 1.1
+  }), path([[377, 249], [384, 253], [377, 257]], {
+    w: 1.1
+  }), text(252, 276, 'Direction of blood flow', {
+    size: 12
+  }));
+  return doc(490, 292, b);
+}
+
+function albumin2706() {
+  const datasets = [[1, 3, 2], [4, 1, 3]];
+  let art = '';
+  for (let i = 0; i < 2; i++) {
+    const x0 = 45 + i * 211,
+      y = v => 184 - 30 * v;
+    art += '<text x="' + (x0 + 72) + '" y="24" text-anchor="middle" font-weight="bold">' + ['Filtrate / plasma albumin', 'Fraction excreted'][i] + '</text>';
+    for (let n = 0; n <= 4; n++) art += '<path d="M' + x0 + ' ' + y(n) + 'h153" stroke="#dde3e4"/><text x="' + (x0 - 7) + '" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>';
+    datasets[i].forEach((v, j) => {
+      const x = x0 + 18 + 45 * j;
+      art += '<rect x="' + x + '" y="' + y(v) + '" width="22" height="' + v * 30 + '" fill="' + ['#246574', '#8c613c'][i] + '"/><text x="' + (x + 11) + '" y="204" text-anchor="middle">' + ['A', 'B', 'C'][j] + '</text>';
+    });
+    art += '<path d="M' + x0 + ' 58V184h153" stroke="#344852" fill="none"/>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 233" width="430" height="233"><rect width="430" height="233" fill="white"/><g fill="#243d49" font-family="Arial,sans-serif" font-size="12">' + art + '<text x="215" y="47" text-anchor="middle">Fold change from the same control group</text><text x="215" y="225" text-anchor="middle">Experimental group</text></g></svg>';
+}
+function turnover2711() {
+  const sets = [[[100, 143, 177, 190], [100, 101, 115, 151]], [[100, 109, 129, 151], [100, 142, 173, 193]]],
+    weeks = [0, 2, 4, 8];
+  let art = '';
+  sets.forEach((ds, i) => {
+    const x0 = 46 + i * 208,
+      x = t => x0 + t * 17,
+      y = n => 180 - (n - 100) * 1.16;
+    art += '<text x="' + (x0 + 68) + '" y="24" font-weight="bold" text-anchor="middle">Schedule ' + ['J', 'K'][i] + '</text>';
+    [100, 140, 180].forEach(v => {
+      art += '<path d="M' + x0 + ' ' + y(v) + 'h136" stroke="#dce3e5"/><text x="' + (x0 - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>';
+    });
+    [0, 2, 4, 8].forEach(v => {
+      art += '<text x="' + x(v) + '" y="200" text-anchor="middle">' + v + '</text>';
+    });
+    ds.forEach((values, k) => {
+      art += '<polyline points="' + values.map((v, j) => x(weeks[j]) + ',' + y(v)).join(' ') + '" fill="none" stroke="' + ['#296775', '#a3592d'][k] + '" stroke-width="3" stroke-dasharray="' + ['', '6 3'][k] + '"/>';
+    });
+    art += '<path d="M' + x0 + ' 59V180h137" fill="none" stroke="#40535f"/>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 257" width="430" height="257"><rect width="430" height="257" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#263d49">' + art + '<text x="215" y="48" text-anchor="middle">Marker concentration (% of pretreatment value)</text><text x="215" y="220" text-anchor="middle">Week</text><path d="M74 239h26" stroke="#296775" stroke-width="3"/><text x="106" y="243">P1NP</text><path d="M250 239h26" stroke="#a3592d" stroke-width="3" stroke-dasharray="6 3"/><text x="282" y="243">CTX</text></g></svg>';
+}
+
+function twoCurves2724() {
+  const x = v => 50 + v * 280,
+    y = v => 179 - v * 134;
+  const line = a => a.map((p, i) => (i ? 'L' : 'M') + x(p[0]) + ' ' + y(p[1])).join(' ');
+  const p = [[0, 0], [.05, .43], [.1, .60], [.2, .66], [.4, .73], [.7, .89], [1, 1]],
+    q = [[0, 0], [.05, .28], [.1, .40], [.2, .69], [.4, .91], [.7, .98], [1, 1]];
+  const ticks = [0, .2, .4, .6, .8, 1];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="371" height="226" viewBox="0 0 371 226"><rect width="371" height="226" fill="white"/><g font-family="Arial,sans-serif" fill="#243a42" font-size="11"><text x="16" y="16" font-weight="bold" font-size="14">Threshold performance in the validation cohort</text><path d="M59 31 h20" stroke="#175979" stroke-width="3"/><text x="84" y="35">P</text><path d="M123 31 h20" stroke="#98582e" stroke-width="3" stroke-dasharray="5,3"/><text x="148" y="35">Q</text>' + ticks.map(t => '<path d="M48 ' + y(t) + ' H330 M' + x(t) + ' 45 V181" stroke="#e2e7ea"/><text x="41" y="' + (y(t) + 3) + '" text-anchor="end">' + t.toFixed(1) + '</text><text x="' + x(t) + '" y="196" text-anchor="middle">' + t.toFixed(1) + '</text>').join('') + '<path d="M50 44 V179 H331" fill="none" stroke="#2b424d"/><path d="M' + x(.10) + ' 45 V179" stroke="#75858d" stroke-dasharray="2,3"/><text x="' + x(.10) + '" y="211" text-anchor="middle">0.10</text><path d="' + line(p) + '" stroke="#175979" stroke-width="2.8" fill="none"/><path d="' + line(q) + '" stroke="#98582e" stroke-dasharray="5,3" stroke-width="2.8" fill="none"/><text x="200" y="220" text-anchor="middle">False-positive fraction</text><text transform="translate(13,121) rotate(-90)" text-anchor="middle">Sensitivity</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -10212,6 +10363,12 @@ export const FIGURES = {
   'q2659-regional-flow.svg': regionalDelivery2684,
   'q2664-combined-areas.svg': parallelAirways2684,
   'q2677-lipid-measurements.svg': lipidPanel2684,
+  'q2689-transcript-map.svg': heavyRNA2724,
+  'q2692-vibration-increments.svg': vibrationSteps2724,
+  'q2701-outflow-pressures.svg': aorticPressures2724,
+  'q2706-index-comparison.svg': albumin2706,
+  'q2711-turnover-profiles.svg': turnover2711,
+  'q2721-validated-curves.svg': twoCurves2724,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

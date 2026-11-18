@@ -1,0 +1,259 @@
+{
+  "range": [
+    2685,
+    2724
+  ],
+  "reviewedRevision": "4c20cf61fa9bd2ee72ded4f2817682e79b5ab94f",
+  "reviewedAt": "2026-11-18T20:09:32Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "1f98223c6abc42deb23fce279541b29a9dbe2443a597a7e7f05b305c3f073094",
+  "sourceChecks": {
+    "total": 241,
+    "printedFirstAidPage": 121,
+    "caseOrSupplementalSource": 120
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 52,
+    "quartiles": [
+      79,
+      90,
+      123
+    ],
+    "maximum": 154,
+    "optionMedian": 6,
+    "choices": {
+      "5": 27,
+      "4": 6,
+      "6": 7
+    },
+    "figures": 6,
+    "tables": 6,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 3,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q2685",
+      "selected": "D",
+      "reason": "Humans cannot synthesize lysine. Microbial incorporation of recycled urea nitrogen into lysine can deliver isotope to the host amino-acid pool."
+    },
+    {
+      "id": "q2686",
+      "selected": "E",
+      "reason": "The mu chain pairs with the VpreB–lambda5 surrogate light chain before conventional light-chain rearrangement."
+    },
+    {
+      "id": "q2687",
+      "selected": "A",
+      "reason": "Paroxetine inhibits serotonin uptake through platelet SERT, depleting serotonin stores despite intact dense-granule number and ADP."
+    },
+    {
+      "id": "q2688",
+      "selected": "E",
+      "reason": "Lack of all major Rh antigens, unaffected other systems and inherited hemolysis with stomatocytes indicate an Rh-null phenotype."
+    },
+    {
+      "id": "q2689",
+      "selected": "A",
+      "reason": "Cleavage at the proximal site 1 ends mature RNA upstream of membrane coding sequence, yielding secreted IgM."
+    },
+    {
+      "id": "q2690",
+      "selected": "B",
+      "reason": "Infratentorial surface hemosiderin, progressive hearing loss and ataxia following remote spinal injury suggest classical superficial siderosis."
+    },
+    {
+      "id": "q2691",
+      "selected": "C",
+      "reason": "ALDH7A1 deficiency yields a lysine-derived cyclic metabolite that inactivates pyridoxal phosphate, causing pyridoxine-dependent seizures."
+    },
+    {
+      "id": "q2692",
+      "selected": "C",
+      "reason": "Fractional thresholds are 2/20, 2/40 and 8/80, yielding the smallest fraction of 5% at 40 micrometers."
+    },
+    {
+      "id": "q2693",
+      "selected": "C",
+      "reason": "The paired antibody index compares the CSF-to-serum quotient for Borrelia-specific IgG with the corresponding quotient for total IgG. With total-IgG normalization appropriate for these samples, an elevated index supports intrathecal synthesis of specific antibody beyond what passive transfer would explain."
+    },
+    {
+      "id": "q2694",
+      "selected": "D",
+      "reason": "Very brief dyskinesia with abrupt voluntary movement, preserved awareness, family history and prevention by gradual initiation indicate paroxysmal kinesigenic dyskinesia."
+    },
+    {
+      "id": "q2695",
+      "selected": "D",
+      "reason": "Methionine's labeled methyl groups were transferred to lysine’s nitrogen; those methyl carbons persist in the N-trimethylammonium head group of newly synthesized carnitine."
+    },
+    {
+      "id": "q2696",
+      "selected": "E",
+      "reason": "Pellagra after an untreated-maize diet and isoniazid implicates reduced PLP-dependent conversion of tryptophan through kynurenine toward niacin; transsulfuration also uses B6 but does not make niacin."
+    },
+    {
+      "id": "q2697",
+      "selected": "C",
+      "reason": "Prolonged wet occlusion over previously scaly skin is followed by painful interdigital maceration, malodor and greenish exudate. The separate sole scale continues to improve with antifungal treatment while the new neutrophilic erosions persist. A gram-negative toe-web infection, commonly due to Pseudomonas, explains this change better than continued dermatophytosis, erythrasma, candidiasis or ordinary staphylococcal impetiginization."
+    },
+    {
+      "id": "q2698",
+      "selected": "D",
+      "reason": "Fat-suppressed MRI signal, nonencapsulated septal thickening above and below the spared fossa ovalis, and the stable dumbbell configuration distinguish lipomatous hypertrophy from a discrete lipoma or myxoma."
+    },
+    {
+      "id": "q2699",
+      "selected": "A",
+      "reason": "The native grid shows saturation rising from 68% below the hepatic drainage to 81% above, with 93% in the hepatic vein itself. High output, low resistance and telangiectasias favor an intrahepatic arterial-to-hepatic-venous shunt."
+    },
+    {
+      "id": "q2700",
+      "selected": "E",
+      "reason": "Subatmospheric pressure outside leg veins increases their transmural pressure and capacitance, redistributing blood below the waist and lowering central venous filling and stroke volume."
+    },
+    {
+      "id": "q2701",
+      "selected": "B",
+      "reason": "The rendered figure shows static pressure rising from 100 in the narrow jet to 120 mm Hg in the wider aorta. Slowing of forward flow permits partial kinetic-to-static pressure recovery of 20 mm Hg."
+    },
+    {
+      "id": "q2702",
+      "selected": "C",
+      "reason": "Bilateral nephromegaly with broad interstitial sheets of monotypic CD20-positive cells indicates lymphomatous infiltration of renal parenchyma. Unobstructed systems and preserved glomeruli exclude the principal alternatives."
+    },
+    {
+      "id": "q2703",
+      "selected": "D",
+      "reason": "Two aliquots start with identical blood, yet prolonged time before analysis lowers oxygen tension; extreme leukocytosis enables continued ex vivo cellular oxygen uptake."
+    },
+    {
+      "id": "q2704",
+      "selected": "C",
+      "reason": "Inhibiting carbonic anhydrase slows the approach to equilibrium without altering the equilibrium constant. At matched final CO₂ conditions and buffer capacity, final bicarbonate concentration is similar."
+    },
+    {
+      "id": "q2705",
+      "selected": "C",
+      "reason": "Concentrically laminated calcium-phosphate spherules in alveolar lavage, striking slowly progressive radiographs with modest symptoms, normal serum mineral studies, and an affected sibling indicate pulmonary alveolar microlithiasis."
+    },
+    {
+      "id": "q2706",
+      "selected": "E",
+      "reason": "With equal plasma albumin and filtration rate, the fold change in excretion is the product of the two plotted ratios. The values are 4, 3 and 6 in A, B and C. Only A maintains the control filtrate concentration while excreting a larger fraction, isolating reduced reclamation."
+    },
+    {
+      "id": "q2707",
+      "selected": "C",
+      "reason": "New horizontal displacement outside the fossa, a twisted pedicle and impaired perfusion directly identify gallbladder torsion, particularly in a thin older woman."
+    },
+    {
+      "id": "q2708",
+      "selected": "D",
+      "reason": "Cell number nearly doubles with normal mean cell size, and the labeled fraction stays near 95% even though nonhepatocyte sources were initially unlabeled. Division of preexisting mature hepatocytes accounts for most regained mass."
+    },
+    {
+      "id": "q2709",
+      "selected": "B",
+      "reason": "The liquid tracer empties normally while protein leaves later, consistent with a gastric casein coagulum selectively retaining the protein phase. Bypassing the stomach with hydrolyzed protein abolishes the difference."
+    },
+    {
+      "id": "q2710",
+      "selected": "D",
+      "reason": "Less cAMP after the same immunoreactive patient TSH is applied to the same normal cells indicates lower specific bioactivity of secreted TSH; receptor or thyroid cyclase defects would be intrinsic to the patient’s gland."
+    },
+    {
+      "id": "q2711",
+      "selected": "B",
+      "reason": "In the actual plot, J’s P1NP rises to about 140% by week 2 while its CTX remains around 100%. K shows the opposite ordering."
+    },
+    {
+      "id": "q2712",
+      "selected": "B",
+      "reason": "Initial transabdominal descent occurs, consistent with preserved INSL3 action, while loss of androgen responsiveness in the gubernaculum should impair later inguinoscrotal migration."
+    },
+    {
+      "id": "q2713",
+      "selected": "C",
+      "reason": "At similar maternal glucose a fetus with usual glucokinase alleles senses glucose and releases insulin at a lower concentration than the heterozygous fetus. The resulting higher fetal insulin supports greater growth."
+    },
+    {
+      "id": "q2714",
+      "selected": "B",
+      "reason": "Very high TSH in primary hypothyroidism can stimulate the ovarian FSH receptor sufficiently to drive estradiol production and ovarian enlargement despite low LH. Selectively removing TSH from a fixed serum sample should reduce cAMP in cells expressing the FSH receptor. Removing FSH from cells expressing the TSH receptor tests the opposite route."
+    },
+    {
+      "id": "q2715",
+      "selected": "C",
+      "reason": "Basal atypia with differentiated maturation on lichen sclerosus, p53 aberrancy, nonblock p16, negative high-risk HPV and intact basement membrane favor HPV-independent VIN."
+    },
+    {
+      "id": "q2716",
+      "selected": "B",
+      "reason": "At the same measured temperature a raised set point drives cutaneous vasoconstriction, and a restored normal set point drives heat-dissipating vasodilation."
+    },
+    {
+      "id": "q2717",
+      "selected": "A",
+      "reason": "Ascorbate is oxidized as it reduces the tocopheroxyl radical, restoring alpha-tocopherol."
+    },
+    {
+      "id": "q2718",
+      "selected": "C",
+      "reason": "ER-localized persistent Endo H sensitivity and little surface expression with processing of control cargo localize the defect to export of the affected protein."
+    },
+    {
+      "id": "q2719",
+      "selected": "B",
+      "reason": "Low hydroxylysine despite vitamin C sufficiency and normal extracellular lysyl oxidase implicates procollagen lysyl hydroxylation."
+    },
+    {
+      "id": "q2720",
+      "selected": "B",
+      "reason": "Fifteen people leave the risk set, nine by hospitalization, leaving six by censoring."
+    },
+    {
+      "id": "q2721",
+      "selected": "B",
+      "reason": "At false-positive fraction 0.10 the solid P curve reaches sensitivity 0.60; Q is near 0.40."
+    },
+    {
+      "id": "q2722",
+      "selected": "E",
+      "reason": "A participant who has reached legal adulthood now decides about continued participation. Reconsent must precede further procedures absent a waiver."
+    },
+    {
+      "id": "q2723",
+      "selected": "D",
+      "reason": "The osmotic tablet can release active drug while its insoluble shell passes in stool. No replacement dose is needed."
+    },
+    {
+      "id": "q2724",
+      "selected": "E",
+      "reason": "Describe the examination and ask the individual about it directly, respecting the distinction they draw between a greeting and clinical touch."
+    }
+  ]
+}
