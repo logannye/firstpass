@@ -94,8 +94,8 @@ const countBy = (field) => QUESTIONS.reduce((acc, q) => {
 // The bank, not a block. js/blockplan.js draws blocks of 10/20/30/40 from it;
 // what is asserted here is that the BANK itself is proportioned, so that every
 // draw starts from a conformant population.
-test('the bank is 884 items', () => {
-  assert.equal(QUESTIONS.length, 884);
+test('the bank is 924 items', () => {
+  assert.equal(QUESTIONS.length, 924);
 });
 
 // Every system must hold enough items to fill its seats in the largest block,
@@ -489,8 +489,25 @@ const dbRead = async (path) => {
   return res.json();
 };
 
+// Production may cap a response below the bank size. Walk the same stable
+// primary-key order for live and retired items, including a final empty page.
+const dbIdsAfter = async (columns, status) => {
+  const rows = [];
+  let after = '';
+  for (;;) {
+    const filter = after ? '&id=gt.' + encodeURIComponent(after) : '';
+    const page = await dbRead('items?select=' + columns + '&status=eq.' + status + '&order=id&limit=500' + filter);
+    if (!page.length) return rows;
+    for (const row of page) {
+      assert.ok(row.id > after, 'item pagination must advance in key order');
+      after = row.id;
+      rows.push(row);
+    }
+  }
+};
+
 test('the database bank matches data/questions.js exactly', { skip: dbSkip }, async () => {
-  const rows = await dbRead('items?select=id,system,competency,answer&status=eq.live&order=id');
+  const rows = await dbIdsAfter('id,system,competency,answer', 'live');
   assert.equal(rows.length, QUESTIONS.length,
     `db has ${rows.length} live items, file has ${QUESTIONS.length}`);
 
@@ -509,7 +526,7 @@ test('the database bank matches data/questions.js exactly', { skip: dbSkip }, as
 // data/right-answers.json lists the retired ids and tools/seed-items.mjs marks
 // them; this holds the database to that list.
 test("the database's retired items are exactly the ids the record retires", { skip: dbSkip }, async () => {
-  const inDatabase = (await dbRead('items?select=id&status=eq.retired&order=id')).map((r) => r.id).sort();
+  const inDatabase = (await dbIdsAfter('id', 'retired')).map((r) => r.id).sort();
   const inRecord = loadRecord().retired.map((r) => r.id).sort();
   assert.deepEqual(inDatabase, inRecord,
     `retired in the database: ${inDatabase.join(', ') || 'none'}; ` +

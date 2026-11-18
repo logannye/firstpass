@@ -2787,6 +2787,239 @@ function trialSequencePressures() {
   return doc(525, 250, marks);
 }
 
+function pairedAccommodation924() {
+  const out = [];
+  const groups = [{
+    title: 'Decrease in ciliary ring diameter',
+    vals: [0.60, 0.50],
+    max: 0.8,
+    ticks: [0, 0.2, 0.4, 0.6, 0.8]
+  }, {
+    title: 'Increase in lens thickness',
+    vals: [0.30, 0.05],
+    max: 0.4,
+    ticks: [0, 0.1, 0.2, 0.3, 0.4]
+  }];
+  for (let i = 0; i < groups.length; i++) {
+    const {
+        title,
+        vals,
+        max,
+        ticks
+      } = groups[i],
+      x = 65 + 239 * i,
+      y = v => 196 - 143 * v / max;
+    out.push(text(x + 68, 24, title, {
+      size: 12,
+      bold: true
+    }), line(x, 49, x, 196), line(x, 196, x + 148, 196));
+    for (const t of ticks) {
+      out.push(line(x - 4, y(t), x, y(t), {
+        w: 1
+      }), text(x - 8, y(t) + 4, t.toFixed(1), {
+        anchor: 'end',
+        size: 11
+      }));
+    }
+    for (let j = 0; j < 2; j++) {
+      const dx = x + 35 + 56 * j;
+      out.push(rect(dx, y(vals[j]), 25, 196 - y(vals[j]), {
+        fill: j === 0 ? '#aaa' : '#444',
+        w: 1
+      }), text(dx + 12, 214, j === 0 ? '24 y' : '52 y', {
+        size: 12
+      }));
+    }
+  }
+  out.push(text(15, 129, 'Change (mm)', {
+    rotate: -90,
+    size: 12
+  }));
+  return doc(487, 232, out);
+}
+function pairedAxonThreshold924() {
+  const out = [],
+    x = t => 58 + 91 * t,
+    y = a => 204 - 36 * a;
+  out.push(text(242, 21, 'Threshold for a second propagated response', {
+    bold: true,
+    size: 15
+  }), line(x(0), y(4.2), x(0), y(0)), line(x(0), y(0), x(4.4), y(0)));
+  for (const a of [0, 1, 2, 3, 4]) out.push(line(x(0) - 4, y(a), x(0), y(a)), text(x(0) - 9, y(a) + 4, String(a), {
+    size: 12,
+    anchor: 'end'
+  }));
+  for (const t of [0, 0.4, 0.8, 1.6, 2.4, 3.2, 4]) out.push(line(x(t), y(0), x(t), y(0) + 4), text(x(t), y(0) + 18, String(t), {
+    size: 11
+  }));
+  out.push(text(17, 128, 'Threshold (× baseline)', {
+    size: 12,
+    rotate: -90
+  }), text(253, 249, 'Time between stimuli (ms)', {
+    size: 13
+  }));
+  for (const t of [0.4, 0.8]) out.push(line(x(t) - 3.4, y(4) - 3.4, x(t) + 3.4, y(4) + 3.4, {
+    w: 2
+  }), line(x(t) - 3.4, y(4) + 3.4, x(t) + 3.4, y(4) - 3.4, {
+    w: 2
+  }));
+  for (const [t, a] of [[1.6, 3], [2.4, 1.7], [3.2, 1.15], [4, 1]]) out.push(circle(x(t), y(a), 3.5, {
+    fill: '#222'
+  }));
+  out.push(text(x(0.8), y(4) - 9, 'X', {
+    bold: true
+  }), text(x(4), y(1) - 9, 'Y', {
+    bold: true
+  }), text(251, 273, '×  No response at the highest tested strength (4 × baseline)', {
+    size: 12
+  }));
+  return doc(491, 290, out);
+}
+
+function independentRhythms924() {
+  const marks = [];
+  const left = 47,
+    right = 506,
+    top = 34,
+    bottom = 132,
+    baseline = 96,
+    sec = 74;
+  for (let j = 0; left + j * sec * .04 <= right; j++) {
+    const x = left + j * sec * .04;
+    marks.push(line(x, top, x, bottom, {
+      stroke: j % 5 ? '#efefef' : '#d2d2d2',
+      w: j % 5 ? .45 : .8
+    }));
+  }
+  for (let j = 0; top + j * 3 <= bottom; j++) {
+    const y = top + j * 3;
+    marks.push(line(left, y, right, y, {
+      stroke: j % 5 ? '#efefef' : '#d2d2d2',
+      w: j % 5 ? .45 : .8
+    }));
+  }
+  const peaks = [];
+  for (let t = .18; t < 6.3; t += .66) peaks.push([t, 6, .030]);
+  for (let t = .64; t < 6.6; t += 1.55) {
+    peaks.push([t - .032, -3, .011], [t, 43, .012], [t + .034, -9, .014], [t + .31, 9, .071]);
+  }
+  const pts = [];
+  for (let j = 0; j <= 920; j++) {
+    const x = left + (right - left) * j / 920,
+      t = (x - left) / sec;
+    const voltage = peaks.reduce((sum, [center, amp, width]) => sum + amp * Math.exp(-.5 * ((t - center) / width) ** 2), 0);
+    pts.push([x, baseline - voltage]);
+  }
+  marks.push(path(pts, {
+    w: 1.6
+  }), text(17, 84, 'II', {
+    size: 14
+  }));
+  marks.push(line(left, bottom + 14, left + sec, bottom + 14), line(left, bottom + 10, left, bottom + 18), line(left + sec, bottom + 10, left + sec, bottom + 18), text(left + sec / 2, bottom + 34, '1 second', {
+    size: 12
+  }));
+  return doc(524, 177, marks);
+}
+function expiredGasSamples924() {
+  const marks = [];
+  const left = 68,
+    right = 482,
+    floor = 194;
+  const y = mmHg => floor - 3.48 * mmHg;
+  marks.push(line(left, 35, left, floor), line(left, floor, right, floor));
+  for (const p of [0, 10, 20, 30, 40]) {
+    marks.push(line(left - 4, y(p), left, y(p)), text(left - 8, y(p) + 4, String(p), {
+      anchor: 'end',
+      size: 12
+    }));
+  }
+  marks.push(text(18, 117, 'CO₂ tension (mm Hg)', {
+    rotate: -90,
+    size: 13
+  }));
+  const breath = [[0, 0], [.26, 0], [.32, 2], [.37, 12], [.42, 28], [.49, 34], [.63, 35], [.78, 36.5], [.86, 38], [.90, 34], [.94, 8], [.98, 0], [1, 0]];
+  const points = [];
+  for (let cycle = 0; cycle < 3; cycle++) {
+    for (const [time, value] of breath) {
+      if (cycle && time === 0) continue;
+      points.push([left + (right - left) * (cycle + time) / 3, y(value)]);
+    }
+  }
+  marks.push(path(points, {
+    w: 2
+  }), line(left, y(28), right, y(28), {
+    w: 1.8,
+    dash: '6 4'
+  }));
+  marks.push(text(right - 4, y(38) - 9, '38', {
+    anchor: 'end',
+    size: 12
+  }), text(right + 4, y(28) + 4, '28', {
+    anchor: 'start',
+    size: 12
+  }));
+  marks.push(text((left + right) / 2, 217, 'Time', {
+    size: 13
+  }));
+  marks.push(line(100, 243, 135, 243, {
+    w: 2
+  }), text(142, 247, 'Gas at mouth', {
+    anchor: 'start',
+    size: 13
+  }));
+  marks.push(line(274, 243, 309, 243, {
+    w: 1.8,
+    dash: '6 4'
+  }), text(316, 247, 'Mixed expired bag', {
+    anchor: 'start',
+    size: 13
+  }));
+  return doc(517, 264, marks);
+}
+
+function gasMeasurements924() {
+  const bars = [[119, 3.0], [149, 3.0], [254, 3.7], [284, 5.1]];
+  const y = n => 207 - 25 * n;
+  const grid = [0, 1, 2, 3, 4, 5, 6].map(n => '<path d="M72 ' + y(n) + 'H337" stroke="#dbe2e4"/><text x="62" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>').join('');
+  const regions = bars.map(([x, v], i) => '<rect x="' + x + '" y="' + y(v) + '" width="27" height="' + (207 - y(v)) + '" fill="' + (i % 2 ? '#56778b' : '#c0cdd2') + '" stroke="#314750"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="386" height="282" viewBox="0 0 386 282" role="img" aria-label="Healthy volunteer: helium dilution 3.0 L and CT 3.0 L. Patient: helium dilution 3.7 L and CT 5.1 L."><rect width="386" height="282" fill="white"/><g font-family="Arial,sans-serif" fill="#20333a" font-size="13"><text x="192" y="25" text-anchor="middle" font-size="16" font-weight="bold">Gas volume at quiet end-expiration</text>' + grid + regions + '<path d="M72 56V207H338" fill="none" stroke="#374c54"/><text x="24" y="137" text-anchor="middle" transform="rotate(-90 24 137)">Gas volume (L)</text><text x="148" y="230" text-anchor="middle">Healthy volunteer</text><text x="283" y="230" text-anchor="middle">Patient</text><rect x="91" y="251" width="13" height="13" fill="#c0cdd2" stroke="#314750"/><text x="110" y="262">Helium dilution</text><rect x="235" y="251" width="13" height="13" fill="#56778b" stroke="#314750"/><text x="254" y="262">CT</text></g></svg>';
+}
+function contractionTracing924() {
+  const x = t => 62 + 1.31 * t;
+  const yRate = v => 45 + (165 - v) * 1.35;
+  const yActivity = v => 230 - v * 0.65;
+  const pulse = (t, center, half) => Math.abs(t - center) > half ? 0 : (1 + Math.cos(Math.PI * (t - center) / half)) / 2;
+  const centers = [65, 180, 295];
+  const points = yAt => Array.from({
+    length: 697
+  }, (_, i) => {
+    const t = i / 2;
+    return x(t).toFixed(1) + ',' + yAt(t).toFixed(1);
+  }).join(' ');
+  const contractions = points(t => yActivity(10 + centers.reduce((v, c) => v + 52 * pulse(t, c, 32), 0)));
+  const heart = points(t => yRate(144 + 2 * Math.sin(t * 0.55) + 1.2 * Math.sin(t * 1.7) - centers.reduce((v, c) => v + 31 * pulse(t, c + 24, 34), 0)));
+  const ticks = (labels, toY) => labels.map(v => '<path d="M62 ' + toY(v) + 'H516" stroke="#e1e4e5"/><text x="55" y="' + (toY(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const times = [0, 1, 2, 3, 4, 5].map(v => '<path d="M' + x(v * 60) + ' 41V234" stroke="#e6e9e9"/><text x="' + x(v * 60) + '" y="251" text-anchor="middle">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="550" height="282" viewBox="0 0 550 282" role="img" aria-label="Each gradual decrease in fetal heart rate reaches its nadir after the uterine contraction peaks."><rect width="550" height="282" fill="white"/><g font-family="Arial,sans-serif" fill="#22343d" font-size="12"><text x="280" y="22" text-anchor="middle" font-size="16" font-weight="bold">Fetal heart rate and uterine activity</text>' + times + ticks([100, 120, 140, 160], yRate) + ticks([0, 30, 60], yActivity) + '<text x="14" y="83" transform="rotate(-90 14 83)" text-anchor="middle">Heart rate</text><text x="29" y="83" transform="rotate(-90 29 83)" text-anchor="middle">(beats/min)</text><text x="14" y="198" transform="rotate(-90 14 198)" text-anchor="middle">Uterine activity</text><text x="29" y="198" transform="rotate(-90 29 198)" text-anchor="middle">(relative units)</text><polyline points="' + heart + '" stroke="#2e5466" fill="none" stroke-width="1.7"/><polyline points="' + contractions + '" stroke="#374e5a" fill="none" stroke-width="2"/><text x="290" y="273" text-anchor="middle">Time (min)</text></g></svg>';
+}
+
+function recurrenceTimelines924() {
+  const x = month => 98 + month * 44;
+  const y = i => 58 + i * 24;
+  const endMonth = [2, 3, 4, 6, 6, 6];
+  const events = new Set([0, 2]);
+  const grid = Array.from({
+    length: 7
+  }, (_, i) => '<path d="M' + x(i) + ' 42V202" stroke="#e0e5e6"/><text x="' + x(i) + '" y="220" text-anchor="middle">' + i + '</text>').join('');
+  const tracks = endMonth.map((end, i) => {
+    const endX = x(end),
+      yy = y(i);
+    const marker = events.has(i) ? '<circle cx="' + endX + '" cy="' + yy + '" r="4.5" fill="#2b4555"/>' : '<path d="M' + endX + ' ' + (yy - 5) + 'v10" stroke="#2b4555" stroke-width="2"/>';
+    return '<text x="78" y="' + (yy + 4) + '" text-anchor="end">' + (i + 1) + '</text><path d="M98 ' + yy + 'H' + endX + '" stroke="#3b5b68" stroke-width="2"/>' + marker;
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="455" height="292" viewBox="0 0 455 292" role="img" aria-label="Follow-up of six participants, with recurrences at months two and four and one loss to follow-up at month three."><rect width="455" height="292" fill="white"/><g fill="#233640" font-family="Arial,sans-serif" font-size="13"><text x="224" y="25" text-anchor="middle" font-size="17" font-weight="bold">Follow-up after treatment</text>' + grid + tracks + '<text x="27" y="122" transform="rotate(-90 27 122)" text-anchor="middle">Participant</text><path d="M98 202H362" stroke="#42606a"/><text x="230" y="242" text-anchor="middle">Months since treatment</text><circle cx="75" cy="269" r="4.5" fill="#2b4555"/><text x="85" y="273">Recurrence</text><path d="M185 263v12" stroke="#2b4555" stroke-width="2"/><text x="196" y="273">Last seen recurrence-free</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -2902,6 +3135,13 @@ export const FIGURES = {
   'q865-fluid-distribution.svg': fluidDistribution884,
   'q874-tracer-distribution.svg': tracerDistribution884,
   'q880-trial-sequences.svg': trialSequencePressures,
+  'q885-near-focus.svg': pairedAccommodation924,
+  'q890-paired-stimuli.svg': pairedAxonThreshold924,
+  'q900-rhythm-sample.svg': independentRhythms924,
+  'q902-expired-carbon-dioxide.svg': expiredGasSamples924,
+  'q905-volume-measurements.svg': gasMeasurements924,
+  'q913-labor-tracings.svg': contractionTracing924,
+  'q920-follow-up.svg': recurrenceTimelines924,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
