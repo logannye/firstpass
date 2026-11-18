@@ -229,8 +229,7 @@ against the local First Aid 2026 text and the three captured reference files
 used by `tools/check-verbatim.mjs`.
 
 The four competencies contributed 26 foundational-science, nine diagnosis,
-three communication and two practice-based learning questions. The review
-packet includes one draft explanation for each new item. See
+three communication and two practice-based learning questions. Logan approved one explanation for each of the 40 new items in a single review. See
 `docs/APPROVED_EXPLANATIONS.md` for approval and live-loading status.
 
 ### Previous audit at 684 items (2026-11-14)
