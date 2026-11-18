@@ -1,0 +1,259 @@
+{
+  "range": [
+    2605,
+    2644
+  ],
+  "reviewedRevision": "70a21d2f03ea47be28500071ecb3ed0e432d20ec",
+  "reviewedAt": "2026-11-18T19:49:08Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "43ff260512e0b6a4f3d59b8289210cb8feb1b1170c6ff855e7ff6907c0b2a1c5",
+  "sourceChecks": {
+    "total": 241,
+    "printedFirstAidPage": 91,
+    "caseOrSupplementalSource": 150
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 55,
+    "quartiles": [
+      78,
+      94,
+      128
+    ],
+    "maximum": 141,
+    "optionMedian": 6,
+    "choices": {
+      "5": 29,
+      "6": 6,
+      "4": 5
+    },
+    "figures": 9,
+    "tables": 4,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 3,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 8
+  },
+  "blindReview": [
+    {
+      "id": "q2605",
+      "selected": "B",
+      "reason": "The target concentration is 3.6/1.5 = 2.4 g per 100 mL. Adding 1.2 to the existing 1.2 reaches that concentration."
+    },
+    {
+      "id": "q2606",
+      "selected": "A",
+      "reason": "Iron retention with low transferrin iron, neurologic iron deposition and diabetes fits impaired ferroxidase activity in aceruloplasminemia."
+    },
+    {
+      "id": "q2607",
+      "selected": "B",
+      "reason": "Forty first-division cells reflect 20 original-cell equivalents, and 80 second-division cells reflect 20 more. With 60 undivided cells, that is 40 of 100."
+    },
+    {
+      "id": "q2608",
+      "selected": "C",
+      "reason": "Histamine rapidly exposes P-selectin stored with von Willebrand factor in endothelial Weibel-Palade bodies."
+    },
+    {
+      "id": "q2609",
+      "selected": "E",
+      "reason": "A pigmented macrophage and dendritic-cell paracortical reaction accompanying dermatitis supports dermatopathic lymphadenopathy."
+    },
+    {
+      "id": "q2610",
+      "selected": "C",
+      "reason": "A septic embolic infarct evolved into a rim-enhancing gas-containing fluid collection with recurrent systemic symptoms."
+    },
+    {
+      "id": "q2611",
+      "selected": "B",
+      "reason": "Optic ataxia with intact sensation and object recognition reflects loss of visuomotor transformation in the dorsal stream."
+    },
+    {
+      "id": "q2612",
+      "selected": "A",
+      "reason": "Dividing 0.9 D by 6 prism diopters gives 0.15 D per prism diopter."
+    },
+    {
+      "id": "q2613",
+      "selected": "D",
+      "reason": "At 5 kHz, accuracy drops from 92% to 54% when level difference is removed, a loss of 38 percentage points."
+    },
+    {
+      "id": "q2614",
+      "selected": "E",
+      "reason": "Recognizable recently seen objects recur in a homonymous field, consistent with palinopsia."
+    },
+    {
+      "id": "q2615",
+      "selected": "B",
+      "reason": "Unused fluid contains none of the nutrient while drained fluid contains some, so dialysis contributes a net loss alongside poor intake."
+    },
+    {
+      "id": "q2616",
+      "selected": "E",
+      "reason": "Markedly elevated calcitriol with deficient cellular transcriptional response identifies target resistance to active vitamin D."
+    },
+    {
+      "id": "q2617",
+      "selected": "E",
+      "reason": "S aureus bacteremia plus a pus-containing collection within skeletal muscle identifies pyomyositis."
+    },
+    {
+      "id": "q2618",
+      "selected": "B",
+      "reason": "A tendon deposit becomes ill defined and symptomatic and then largely resolves, typical of the resorptive phase of calcific tendinopathy."
+    },
+    {
+      "id": "q2619",
+      "selected": "D",
+      "reason": "Marked nuclei increase from 0 to 65 within fibers. Satellite-cell descendants fuse, supplying new myonuclei."
+    },
+    {
+      "id": "q2620",
+      "selected": "B",
+      "reason": "Tracing A shows two systolic peaks before the aortic closure sound. Tracing B has its second peak after A2."
+    },
+    {
+      "id": "q2621",
+      "selected": "C",
+      "reason": "The pressure fraction is (32−10)/(98−10) = 0.25."
+    },
+    {
+      "id": "q2622",
+      "selected": "A",
+      "reason": "AV activation changes from 160 ms to 240 ms after the interpolated ectopic beat, consistent with concealed penetration of the AV node."
+    },
+    {
+      "id": "q2623",
+      "selected": "B",
+      "reason": "Familial renal Mg wasting with hypercalciuria and nephrocalcinosis implicates thick ascending limb claudins."
+    },
+    {
+      "id": "q2624",
+      "selected": "E",
+      "reason": "Restoration of reported bicarbonate after removal of the turbid lipid fraction links the instrument discrepancy to optical interference."
+    },
+    {
+      "id": "q2625",
+      "selected": "F",
+      "reason": "Tubular dysfunction and biopsy-supported interstitial nephritis followed by bilateral anterior uveitis in an adolescent fit TINU."
+    },
+    {
+      "id": "q2626",
+      "selected": "D",
+      "reason": "Only Y has overlapping expiratory flows despite a stronger pressure gradient at matched volumes; X increases its flow."
+    },
+    {
+      "id": "q2627",
+      "selected": "C",
+      "reason": "Retained extracellular mannitol raises tonicity, drawing water out of cells and diluting extracellular sodium."
+    },
+    {
+      "id": "q2628",
+      "selected": "A",
+      "reason": "The field shows plump epithelial cells around a small lumen and more elongated cells abutting pale matrix. Together with the bilayered tubules elsewhere in the parotid mass, this favors ductal and myoepithelial differentiation. The identical acquired chromosome junction in individual cells of both populations supports common neoplastic ancestry. A uniquely fits both observations."
+    },
+    {
+      "id": "q2629",
+      "selected": "C",
+      "reason": "Transglutaminase deamidates glutamine to negatively charged glutamate, improving DQ2 binding at a peptide anchor."
+    },
+    {
+      "id": "q2630",
+      "selected": "B",
+      "reason": "Superior greater curvature marks rotation around the gastroesophageal junction–pylorus long axis with acute obstruction."
+    },
+    {
+      "id": "q2631",
+      "selected": "A",
+      "reason": "High ACTH and low unresponsive cortisol with preserved mineralocorticoid function fit familial glucocorticoid deficiency due to ACTH resistance."
+    },
+    {
+      "id": "q2632",
+      "selected": "E",
+      "reason": "Loss of emission after retroperitoneal dissection with preserved erection, sensation and a sperm-negative postorgasm urine favors sympathetic hypogastric injury."
+    },
+    {
+      "id": "q2633",
+      "selected": "A",
+      "reason": "Pharmacologic oxytocin can act on renal vasopressin V2 receptors and impair free-water excretion despite low endogenous vasopressin."
+    },
+    {
+      "id": "q2634",
+      "selected": "B",
+      "reason": "Persistent ligand-independent cAMP production indicates a mutant TSH receptor that activates Gs without ligand."
+    },
+    {
+      "id": "q2635",
+      "selected": "D",
+      "reason": "NK3 antagonism reduces neurokinin B signaling in hypothalamic thermoregulatory circuits without replacing estrogen."
+    },
+    {
+      "id": "q2636",
+      "selected": "A",
+      "reason": "The receptor protein falls despite preserved messenger RNA and stable ligand, consistent with antagonist-induced receptor degradation."
+    },
+    {
+      "id": "q2637",
+      "selected": "D",
+      "reason": "Retinoic acid supports nuclear signaling but cannot supply retinal for rhodopsin chromophore regeneration."
+    },
+    {
+      "id": "q2638",
+      "selected": "B",
+      "reason": "Glutathione synthetase deficiency combines hemolysis with glutathione depletion and 5-oxoproline accumulation causing acidosis."
+    },
+    {
+      "id": "q2639",
+      "selected": "A",
+      "reason": "Parental CpG methylation is preserved while methylation on the daughter strand drops selectively in B, indicating failure of maintenance methylation."
+    },
+    {
+      "id": "q2640",
+      "selected": "C",
+      "reason": "3/90 tested negatives are affected, predicting 27 of 810 unverified negatives. Adding 30 confirmed positives and 3 verified negatives gives 60/1000."
+    },
+    {
+      "id": "q2641",
+      "selected": "A",
+      "reason": "A sparse independent 2×2 table conditioned on both margins is analyzed exactly using Fisher's test."
+    },
+    {
+      "id": "q2642",
+      "selected": "D",
+      "reason": "The surgeon can answer the patient directly by stating the observer role she authorized and who will perform the clinically indicated examination. A second, unrelated intimate examination under anesthesia solely for practice is inappropriate; supervision, new paperwork or changing the role label does not establish clinical relevance."
+    },
+    {
+      "id": "q2643",
+      "selected": "D",
+      "reason": "Acknowledge the distress, establish the command content and assess the patient's ability to resist as the first safety inquiry."
+    },
+    {
+      "id": "q2644",
+      "selected": "E",
+      "reason": "Accessible packaging the patient can operate, paired with safe storage, addresses the demonstrated dexterity barrier and her preferences."
+    }
+  ]
+}
