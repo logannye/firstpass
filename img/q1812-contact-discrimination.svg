@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="237" viewBox="0 0 436 237" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="436" height="237" fill="#fff"/>
+<text x="232" y="19" text-anchor="middle" font-size="14" font-weight="bold">Two-point orientation discrimination</text>
+<line x1="67" y1="165" x2="67" y2="50.6" stroke="#000" stroke-width="1.5"/>
+<line x1="67" y1="165" x2="407" y2="165" stroke="#000" stroke-width="1.5"/>
+<line x1="67" y1="110" x2="407" y2="110" stroke="#777" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="12" y="38" text-anchor="start" font-size="10">% correct</text>
+<line x1="63" y1="165" x2="67" y2="165" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="169" text-anchor="end" font-size="10">50</text>
+<line x1="63" y1="143" x2="67" y2="143" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="147" text-anchor="end" font-size="10">60</text>
+<line x1="63" y1="110" x2="67" y2="110" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="114" text-anchor="end" font-size="10">75</text>
+<line x1="63" y1="77" x2="67" y2="77" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="81" text-anchor="end" font-size="10">90</text>
+<line x1="63" y1="55" x2="67" y2="55" stroke="#000" stroke-width="1.5"/>
+<text x="60" y="59" text-anchor="end" font-size="10">100</text>
+<line x1="67" y1="165" x2="67" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="67" y="182" text-anchor="middle" font-size="10">0</text>
+<line x1="107" y1="165" x2="107" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="107" y="182" text-anchor="middle" font-size="10">2</text>
+<line x1="147" y1="165" x2="147" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="147" y="182" text-anchor="middle" font-size="10">4</text>
+<line x1="187" y1="165" x2="187" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="187" y="182" text-anchor="middle" font-size="10">6</text>
+<line x1="227" y1="165" x2="227" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="227" y="182" text-anchor="middle" font-size="10">8</text>
+<line x1="267" y1="165" x2="267" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="267" y="182" text-anchor="middle" font-size="10">10</text>
+<line x1="307" y1="165" x2="307" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="307" y="182" text-anchor="middle" font-size="10">12</text>
+<line x1="347" y1="165" x2="347" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="347" y="182" text-anchor="middle" font-size="10">14</text>
+<line x1="387" y1="165" x2="387" y2="169" stroke="#000" stroke-width="1.5"/>
+<text x="387" y="182" text-anchor="middle" font-size="10">16</text>
+<path d="M67 165L69 165L71 164.8L73 164.6L75 164.2L77 163.8L79 163.3L81 162.7L83 162L85 161.2L87 160.3L89 159.4L91 158.3L93 157.2L95 156L97 154.8L99 153.5L101 152.1L103 150.6L105 149.1L107 147.5L109 145.9L111 144.2L113 142.5L115 140.7L117 138.9L119 137.1L121 135.2L123 133.3L125 131.4L127 129.5L129 127.5L131 125.6L133 123.6L135 121.7L137 119.7L139 117.7L141 115.8L143 113.8L145 111.9L147 110L149 108.1L151 106.2L153 104.4L155 102.5L157 100.8L159 99L161 97.2L163 95.5L165 93.9L167 92.2L169 90.6L171 89.1L173 87.6L175 86.1L177 84.7L179 83.3L181 81.9L183 80.6L185 79.3L187 78.1L189 76.9L191 75.8L193 74.7L195 73.7L197 72.6L199 71.7L201 70.7L203 69.8L205 69L207 68.2L209 67.4L211 66.6L213 65.9L215 65.3L217 64.6L219 64L221 63.4L223 62.9L225 62.4L227 61.9L229 61.4L231 61L233 60.6L235 60.2L237 59.8L239 59.5L241 59.1L243 58.8L245 58.6L247 58.3L249 58L251 57.8L253 57.6L255 57.4L257 57.2L259 57L261 56.9L263 56.7L265 56.6L267 56.4L269 56.3L271 56.2L273 56.1L275 56L277 55.9L279 55.8L281 55.8L283 55.7L285 55.6L287 55.6L289 55.5L291 55.5L293 55.4L295 55.4L297 55.4L299 55.3L301 55.3L303 55.3L305 55.2L307 55.2L309 55.2L311 55.2L313 55.2L315 55.1L317 55.1L319 55.1L321 55.1L323 55.1L325 55.1L327 55.1L329 55.1L331 55.1L333 55.1L335 55L337 55L339 55L341 55L343 55L345 55L347 55L349 55L351 55L353 55L355 55L357 55L359 55L361 55L363 55L365 55L367 55L369 55L371 55L373 55L375 55L377 55L379 55L381 55L383 55L385 55L387 55L389 55L391 55L393 55L395 55L397 55L399 55L401 55L403 55L405 55L407 55" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<path d="M67 165L69 165L71 165L73 164.9L75 164.9L77 164.8L79 164.7L81 164.6L83 164.5L85 164.4L87 164.2L89 164.1L91 163.9L93 163.7L95 163.5L97 163.3L99 163.1L101 162.8L103 162.6L105 162.3L107 162L109 161.7L111 161.4L113 161L115 160.7L117 160.3L119 160L121 159.6L123 159.2L125 158.8L127 158.3L129 157.9L131 157.5L133 157L135 156.5L137 156L139 155.5L141 155L143 154.5L145 154L147 153.5L149 152.9L151 152.3L153 151.8L155 151.2L157 150.6L159 150L161 149.4L163 148.8L165 148.1L167 147.5L169 146.9L171 146.2L173 145.5L175 144.9L177 144.2L179 143.5L181 142.8L183 142.1L185 141.4L187 140.7L189 140L191 139.3L193 138.5L195 137.8L197 137.1L199 136.3L201 135.6L203 134.8L205 134.1L207 133.3L209 132.6L211 131.8L213 131L215 130.3L217 129.5L219 128.7L221 127.9L223 127.2L225 126.4L227 125.6L229 124.8L231 124L233 123.2L235 122.5L237 121.7L239 120.9L241 120.1L243 119.3L245 118.5L247 117.7L249 117L251 116.2L253 115.4L255 114.6L257 113.8L259 113.1L261 112.3L263 111.5L265 110.8L267 110L269 109.2L271 108.5L273 107.7L275 107L277 106.2L279 105.5L281 104.7L283 104L285 103.3L287 102.5L289 101.8L291 101.1L293 100.4L295 99.7L297 99L299 98.3L301 97.6L303 96.9L305 96.2L307 95.5L309 94.9L311 94.2L313 93.5L315 92.9L317 92.2L319 91.6L321 91L323 90.3L325 89.7L327 89.1L329 88.5L331 87.9L333 87.3L335 86.7L337 86.1L339 85.5L341 84.9L343 84.4L345 83.8L347 83.3L349 82.7L351 82.2L353 81.7L355 81.1L357 80.6L359 80.1L361 79.6L363 79.1L365 78.6L367 78.1L369 77.6L371 77.2L373 76.7L375 76.3L377 75.8L379 75.4L381 74.9L383 74.5L385 74.1L387 73.7L389 73.2L391 72.8L393 72.4L395 72.1L397 71.7L399 71.3L401 70.9L403 70.6L405 70.2L407 69.8" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<text x="236" y="205" text-anchor="middle" font-size="12">Point separation (mm)</text>
+<line x1="111" y1="221" x2="131" y2="221" stroke="#000" stroke-width="1.5"/>
+<text x="137" y="224" text-anchor="start" font-size="11">A</text>
+<line x1="253" y1="221" x2="273" y2="221" stroke="#000" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="279" y="224" text-anchor="start" font-size="11">B</text>
+</svg>

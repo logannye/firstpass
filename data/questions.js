@@ -1,4 +1,4 @@
-// A 1804-item BANK whose content mix matches the published USMLE Step 1 test
+// A 1844-item BANK whose content mix matches the published USMLE Step 1 test
 // specifications. js/blockplan.js draws each block from it.
 //
 // ---------------------------------------------------------------------------
@@ -6,29 +6,29 @@
 // ---------------------------------------------------------------------------
 // The percentage ranges live in reference/step1-specifications.json, recorded
 // from usmle.org on 2026-08-18 with the source URLs. System counts use the
-// largest-remainder allocation over the published range midpoints. At 1804
+// largest-remainder allocation over the published range midpoints. At 1844
 // items, paired system seats set the Communication and Practice-based
 // Learning counts. Medical Knowledge and Diagnosis divide the remaining
 // seats according to their published midpoints.
 //
 //   System                                                    n       %  range
-//   Human Development                                        36   2.00%  1-3
-//   Blood & Lymphoreticular/Immune Systems                   195  10.81%  9-13
-//   Behavioral Health & Nervous Systems/Special Senses       213  11.81%  10-14
-//   Musculoskeletal, Skin & Subcutaneous Tissue              178   9.87%  8-12
-//   Cardiovascular System                                    160   8.87%  7-11
-//   Respiratory & Renal/Urinary Systems                      231  12.80%  11-15
-//   Gastrointestinal System                                  142   7.87%  6-10
-//   Reproductive & Endocrine Systems                         249  13.80%  12-16
-//   Multisystem Processes & Disorders                        178   9.87%  8-12
-//   Biostatistics & Epidemiology/Population Health           89   4.93%  4-6
-//   Social Sciences: Communication and Interpersonal Skills  133   7.37%  6-9
+//   Human Development                                        36   1.95%  1-3
+//   Blood & Lymphoreticular/Immune Systems                   200  10.85%  9-13
+//   Behavioral Health & Nervous Systems/Special Senses       218  11.82%  10-14
+//   Musculoskeletal, Skin & Subcutaneous Tissue              182   9.87%  8-12
+//   Cardiovascular System                                    164   8.89%  7-11
+//   Respiratory & Renal/Urinary Systems                      236  12.80%  11-15
+//   Gastrointestinal System                                  145   7.86%  6-10
+//   Reproductive & Endocrine Systems                         254  13.77%  12-16
+//   Multisystem Processes & Disorders                        182   9.87%  8-12
+//   Biostatistics & Epidemiology/Population Health           91   4.93%  4-6
+//   Social Sciences: Communication and Interpersonal Skills  136   7.38%  6-9
 //
 //   Competency                                                  n       %  range
-//   Medical Knowledge: Applying Foundational Science Concepts 1175  65.13%  60-70
-//   Patient Care: Diagnosis                                   407  22.56%  20-25
-//   Communication and Interpersonal Skills                     133   7.37%  6-9
-//   Practice-based Learning & Improvement                      89   4.93%  4-6
+//   Medical Knowledge: Applying Foundational Science Concepts 1201  65.13%  60-70
+//   Patient Care: Diagnosis                                   416  22.56%  20-25
+//   Communication and Interpersonal Skills                     136   7.38%  6-9
+//   Practice-based Learning & Improvement                      91   4.93%  4-6
 //
 // The specifications' third table (Discipline) is not a partition: the USMLE
 // states items are integrative and many are classified to more than one
@@ -27573,6 +27573,621 @@ window.STEP1_QUESTIONS = [
       { label: "C", text: "“I can bring you to the doorway with a team member who can explain what’s happening. You may leave whenever you wish.”" },
       { label: "D", text: "“Let’s wait until the first shock has been delivered, because families can participate only after that step.”" },
       { label: "E", text: "“We’ll bring you in afterward; family members who see chest compressions generally find it harder to cope.”" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q1805",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "immunology"],
+    stem: "A 47-year-old park ranger has three nighttime episodes of generalized urticaria and abdominal cramps. Each began 3–5 hours after a dinner containing thoroughly cooked beef, pork or lamb. She had eaten these foods for decades without difficulty. Chicken, fish and wheat eaten with otherwise similar meals have not produced symptoms. She recalls several tick bites before the first episode. There was no exercise, alcohol use or new medication shared by all three events. Which dietary antigen most likely accounts for the cross-species pattern?",
+    options: [
+      { label: "A", text: "A carbohydrate epitope present on nonprimate mammalian products" },
+      { label: "B", text: "A muscle calcium-binding protein concentrated in finned fish" },
+      { label: "C", text: "A protein restricted to bovine milk casein" },
+      { label: "D", text: "A serum albumin cross-reactive among mammalian species" },
+      { label: "E", text: "A wheat storage protein dependent on exercise as a cofactor" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1806",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 30-month-old boy is evaluated because he looks pale several weeks after an uncomplicated respiratory illness. He has normal growth, a mixed diet and no chronic disease. A screening blood count 6 months earlier was normal. Hemoglobin is 7.2 g/dL with a normal mean corpuscular volume and very few circulating reticulocytes. Platelet count and neutrophil count are normal. Bilirubin, lactate dehydrogenase and the peripheral smear show no evidence of hemolysis. There is no hepatosplenomegaly, bone pain or congenital limb abnormality. Smear review shows no blasts, spherocytes or schistocytes. The family history includes no early anemia or marrow disorder, and his parents report that he was active until shortly before his recent illness. He has never required a transfusion. While clinically stable under observation, he develops a reticulocyte rise without vitamin, iron or glucocorticoid therapy; hemoglobin then returns to normal over the following weeks. Which diagnosis best explains this course?",
+    options: [
+      { label: "A", text: "Aplastic anemia" },
+      { label: "B", text: "Diamond–Blackfan anemia" },
+      { label: "C", text: "Iron deficiency anemia" },
+      { label: "D", text: "Transient erythroblastopenia of childhood" },
+      { label: "E", text: "Warm autoimmune hemolytic anemia" },
+      { label: "F", text: "X-linked sideroblastic anemia" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1807",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "histology-cell-biology"],
+    stem: "A patient with disproportionate postoperative bleeding has a normal platelet count, normal plasma clotting-factor activities and nearly normal aggregation studies. Activated platelets adhere and aggregate in vitro but support little thrombin formation when factor Xa, factor Va, prothrombin and calcium are provided. Adding vesicles with negatively charged phospholipid restores thrombin generation. An assay of the patient's activated platelet surface shows reduced exposure of a lipid normally concentrated on the inner leaflet at rest. Which defect best explains the findings?",
+    options: [
+      { label: "A", text: "Failure to expose phosphatidylserine on the outer platelet membrane" },
+      { label: "B", text: "Failure to release von Willebrand factor from endothelial cells" },
+      { label: "C", text: "Impaired fibrinogen binding to activated integrin αIIbβ3" },
+      { label: "D", text: "Reduced cyclooxygenase-dependent thromboxane synthesis" },
+      { label: "E", text: "Reduced thrombopoietin-driven megakaryocyte maturation" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1808",
+    system: "blood-immune",
+    competency: "patient-care-diagnosis",
+    disciplines: ["immunology", "pathology"],
+    stem: "A 54-year-old man develops fever, a diffuse erythematous rash and watery diarrhea 11 days after receiving red cells donated by a first-degree relative during urgent surgery. He has never had a stem-cell or solid-organ transplant. Over the next several days, liver enzymes rise and all three blood cell lines fall. His marrow is markedly hypocellular. Repeated cultures do not identify a bloodstream pathogen. Skin biopsy shows epithelial apoptosis with lymphocytic infiltration, and DNA analysis of circulating lymphocytes identifies a second population carrying the donor's genotype. His counts had been recovering normally after surgery until this new illness. He has no history of marrow-toxic chemotherapy or underlying marrow disease and had normal blood counts before the operation. The patient had no fever, dyspnea or hemoglobinuria during the transfusion itself. Which diagnosis best explains the delayed multisystem illness?",
+    options: [
+      { label: "A", text: "Acute hemolytic transfusion reaction" },
+      { label: "B", text: "Delayed hemolytic transfusion reaction" },
+      { label: "C", text: "Posttransfusion purpura" },
+      { label: "D", text: "Transfusion-associated graft-versus-host disease" },
+      { label: "E", text: "Transfusion-related acute lung injury" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1809",
+    system: "blood-immune",
+    competency: "medical-knowledge",
+    disciplines: ["microbiology", "immunology"],
+    stem: "A patient received appropriate treatment for early syphilis, and a quantitative RPR fell from 1:64 to 1:4 during follow-up. One year later, after a new sexual exposure, the RPR is 1:16 on two specimens collected 3 weeks apart. All measurements were performed using the same assay in the same laboratory. For both recent samples the serum was retested at serial twofold dilutions, and the final reactive dilution was the same. The patient has taken no further antimicrobial treatment since the earlier course. A treponemal antibody test remains reactive throughout. There are no neurologic symptoms. Which interpretation is best supported by the serologic change?",
+    options: [
+      { label: "A", text: "A new clinically significant rise consistent with reinfection in this setting" },
+      { label: "B", text: "Expected one-dilution variability without a significant rise" },
+      { label: "C", text: "Failure to respond at any time to the original treatment" },
+      { label: "D", text: "Proof of active infection solely from the persistent treponemal antibody" },
+      { label: "E", text: "Seroreversion demonstrating disappearance of antibody" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1810",
+    system: "behavioral-nervous",
+    competency: "patient-care-diagnosis",
+    disciplines: ["nutrition", "behavioral-sciences", "pharmacology"],
+    stem: "A 35-year-old physician volunteers for a blinded nutrition study. During the first week he continues his usual breakfast and afternoon beverages, which together provide several servings of caffeinated coffee daily. During the next phase, the study kitchen changes one beverage constituent while matching sugar, milk, fluid volume and meal timing. About 18 hours later he develops diffuse headache, fatigue, irritability and difficulty concentrating. He has no fever, focal neurologic signs, vomiting or preceding head injury. A nursing examination during the headache finds normal vital signs, alertness and strength. He has no history of an established recurrent headache syndrome or routine analgesic use, and a colleague sharing the room has no symptoms. His sleep schedule and total calorie intake have not changed. The symptoms ease over several days. When the code is broken, he learns that the products consumed during that phase contained negligible caffeine. Which diagnosis best accounts for the time course?",
+    options: [
+      { label: "A", text: "Caffeine intoxication" },
+      { label: "B", text: "Caffeine withdrawal" },
+      { label: "C", text: "Carbon monoxide exposure" },
+      { label: "D", text: "Fasting hypoglycemia" },
+      { label: "E", text: "Migraine with aura" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1811",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A participant sits upright in a dark cabin on a motion platform with the head secured. The cabin moves abruptly forward in a straight line without rotating or changing vertical position. The participant reports an initial sensation of acceleration even with the eyes closed. A subsequent trial rotates the cabin about a vertical axis without translation and activates a different primary receptor. Which structure is most directly stimulated by the initial forward translation?",
+    options: [
+      { label: "A", text: "Anterior semicircular canal crista" },
+      { label: "B", text: "Horizontal semicircular canal crista" },
+      { label: "C", text: "Macula of the saccule" },
+      { label: "D", text: "Macula of the utricle" },
+      { label: "E", text: "Posterior semicircular canal crista" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1812",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A participant is tested at two skin sites using two blunt points applied simultaneously with matched contact force on every trial. A screen hides the contact sites. At each separation, the pair is oriented either along or across the forearm at random, and the participant reports which orientation was used. The figure shows the proportion of correct responses at different separations in a two-alternative forced-choice task. Chance performance is 50%. Define threshold as the separation required for 75% correct responses. Which site has the smaller threshold, and what peripheral organization favors that result?",
+    optionHeaders: ["Site with smaller threshold", "Receptive-field organization"],
+    options: [
+      { label: "A", text: "Site A, Larger receptive fields with lower receptor density", cells: ["Site A", "Larger receptive fields with lower receptor density"] },
+      { label: "B", text: "Site A, Smaller receptive fields with higher receptor density", cells: ["Site A", "Smaller receptive fields with higher receptor density"] },
+      { label: "C", text: "Site B, Larger receptive fields with lower receptor density", cells: ["Site B", "Larger receptive fields with lower receptor density"] },
+      { label: "D", text: "Site B, Smaller receptive fields with higher receptor density", cells: ["Site B", "Smaller receptive fields with higher receptor density"] }
+    ],
+    answer: "B",
+    media: { src: "img/q1812-contact-discrimination.svg", alt: "Site A crosses 75% correct near a separation of 4 mm; site B crosses near 10 mm. Both approach chance at very small separations." }
+  },
+  {
+    id: "q1813",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "A skeletal muscle endplate is voltage-clamped at the reversal potential of its nicotinic acetylcholine receptor current, approximately 0 mV. Brief applications of agonist at voltages on either side of this point produce currents of opposite sign, and washing out the agonist abolishes both responses. The sodium equilibrium potential is +60 mV and the potassium equilibrium potential is −90 mV. Acetylcholine opens the channels, but the amplifier records essentially no net ligand-gated current at that holding voltage. Which ion movements are occurring through the open channels?",
+    options: [
+      { label: "A", text: "Inward potassium and outward sodium" },
+      { label: "B", text: "Inward sodium and outward potassium" },
+      { label: "C", text: "Net inward movement of both sodium and potassium" },
+      { label: "D", text: "No movement of either sodium or potassium" },
+      { label: "E", text: "Outward movement of both sodium and potassium" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1814",
+    system: "behavioral-nervous",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "gross-anatomy-embryology"],
+    stem: "A clinical technologist stimulates a motor nerve at two sites 24 cm apart and records from the same hand muscle. Supramaximal stimulation produces the two compound responses shown in the figure. Each tracing begins at its own stimulus artifact; the recording equipment and limb temperature are unchanged. Which value best estimates conduction velocity across the segment between the stimulating sites?",
+    options: [
+      { label: "A", text: "20 m/s" },
+      { label: "B", text: "30 m/s" },
+      { label: "C", text: "40 m/s" },
+      { label: "D", text: "60 m/s" },
+      { label: "E", text: "80 m/s" },
+      { label: "F", text: "120 m/s" }
+    ],
+    answer: "D",
+    media: { src: "img/q1814-evoked-onsets.svg", alt: "Distal stimulation produces a response beginning at 4 ms. Proximal stimulation produces a similarly shaped response beginning at 8 ms." }
+  },
+  {
+    id: "q1815",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 12-year-old boy stepped on a nail that passed through his running shoe and entered the ball of his foot. The nail appeared intact when it was removed. He could walk normally again the next day, and the opening in the skin closed. Ten days later he began to limp and noticed pain under the same metatarsal head. There has been no drainage. His pain now prevents him from putting weight on the forefoot even though the skin has healed. Temperature is 37.2°C. There is little surface redness, but axial loading of the involved toe and palpation beneath the metatarsal head reproduce his pain. An initial radiograph showed no foreign body or fracture. MRI now shows focal edema of the metatarsal head with adjacent cartilage injury directly along the healed puncture tract. He has no diabetes, hemoglobinopathy or recent bloodstream infection. Which combination of route and organism most likely accounts for the bone infection?",
+    options: [
+      { label: "A", text: "Direct inoculation, Pasteurella multocida" },
+      { label: "B", text: "Direct inoculation, Pseudomonas aeruginosa" },
+      { label: "C", text: "Direct inoculation, Staphylococcus aureus" },
+      { label: "D", text: "Hematogenous spread, Kingella kingae" },
+      { label: "E", text: "Hematogenous spread, Salmonella enterica" },
+      { label: "F", text: "Hematogenous spread, Staphylococcus aureus" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1816",
+    system: "msk-skin",
+    competency: "patient-care-diagnosis",
+    disciplines: ["gross-anatomy-embryology", "pathology"],
+    stem: "A 57-year-old woman has difficulty opening her right hand after holding the handle of a shopping bag. Her ring finger remains flexed until she uses her other hand to straighten it with a painful snap. The finger moves normally again for several minutes. There is a small tender fullness on the palmar side of the metacarpal head. The fullness moves when she actively flexes the finger; there is no fixed longitudinal cord in the palm. Passive joint motion is full once the digit releases. The extensor tendon remains centered over the knuckle when she makes a fist. Which lesion most likely produces the intermittent locking?",
+    options: [
+      { label: "A", text: "Discontinuity of the terminal extensor tendon" },
+      { label: "B", text: "Fibrosis of the longitudinal palmar fascia" },
+      { label: "C", text: "Lateral displacement of the extensor digitorum tendon" },
+      { label: "D", text: "Stenosis at the first annular pulley" },
+      { label: "E", text: "Thickening of the first dorsal wrist compartment" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1817",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A patient beginning nutrition support receives intravenous saline for dehydration. A tracer-dilution study is repeated after the infused fluid has equilibrated. Total body water has increased by 2.2 L, weight has increased by 2.2 kg, and ankle edema has appeared. The two studies are only hours apart. Serial nitrogen measurements give no evidence of substantial protein deposition, and muscle thickness on ultrasound is unchanged. A nutrition report estimates fat-free mass as total body water divided by 0.73, assuming 1 L of water weighs 1 kg. What increase in fat-free mass will the report attribute to this interval?",
+    options: [
+      { label: "A", text: "0 kg" },
+      { label: "B", text: "1.6 kg" },
+      { label: "C", text: "2.2 kg" },
+      { label: "D", text: "3.0 kg" },
+      { label: "E", text: "4.4 kg" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1818",
+    system: "msk-skin",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "During hand surgery an intrinsic muscle slip of the index finger is identified. Its belly arises from the side of the deep digital flexor tendon in the palm. Its tendon traverses the radial side of the finger before joining the dorsal extensor expansion. With the wrist fixed and the long flexors and extensors relaxed, the surgeon applies traction to this muscle along its line of pull. Which combination of movements should it assist?",
+    optionHeaders: ["Metacarpophalangeal joint", "Interphalangeal joints"],
+    options: [
+      { label: "A", text: "Extension, Extension", cells: ["Extension", "Extension"] },
+      { label: "B", text: "Extension, Flexion", cells: ["Extension", "Flexion"] },
+      { label: "C", text: "Flexion, Extension", cells: ["Flexion", "Extension"] },
+      { label: "D", text: "Flexion, Flexion", cells: ["Flexion", "Flexion"] }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q1819",
+    system: "cardiovascular",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 31-year-old distance runner reports substernal tightness on steep climbs that subsides when she slows down. She can cycle for an hour at a moderate pace without symptoms. Examination and resting ECG are normal. A treadmill test reproduces the discomfort and shows transient anterior ST depression at a high heart rate. The aortic valve is normal and there is no left ventricular outflow gradient during exercise. Coronary angiography shows no fixed stenosis. On frame-by-frame review, a segment of the mid left anterior descending artery narrows with each ventricular contraction and reopens in diastole. During atrial pacing the narrowing is more pronounced and relaxation of the segment is delayed into the early filling period. The rest of the vessel is smooth throughout the cycle. Which diagnosis best accounts for the stress-induced ischemia?",
+    options: [
+      { label: "A", text: "Atherosclerotic coronary stenosis" },
+      { label: "B", text: "Coronary artery dissection" },
+      { label: "C", text: "Coronary artery embolism" },
+      { label: "D", text: "Epicardial coronary vasospasm" },
+      { label: "E", text: "Myocardial bridging" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q1820",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A 69-year-old woman with longstanding hypertension has dyspnea on exertion. She is in sinus rhythm. She has no history of atrial fibrillation, and there is no mitral annular calcification to restrict the measured annular velocity. Echocardiography shows concentric left ventricular hypertrophy, a normal-sized left ventricular cavity and no significant mitral valve disease. Peak early transmitral velocity exceeds late transmitral velocity, a pattern also seen in healthy young adults. Additional measurements are obtained to determine whether early filling reflects normal relaxation. Which combination of left ventricular relaxation and mean left atrial pressure best explains these findings?\n\nLeft ventricular ejection fraction: 62%\nMitral inflow E/A ratio: 1.3\nAverage mitral annular e′ velocity: 4 cm/s\nAverage E/e′ ratio: 19\nLeft atrial volume index: 46 mL/m²",
+    optionHeaders: ["Left ventricular relaxation", "Mean left atrial pressure"],
+    options: [
+      { label: "A", text: "Impaired relaxation, Elevated pressure", cells: ["Impaired relaxation", "Elevated pressure"] },
+      { label: "B", text: "Impaired relaxation, Normal pressure", cells: ["Impaired relaxation", "Normal pressure"] },
+      { label: "C", text: "Normal relaxation, Elevated pressure", cells: ["Normal relaxation", "Elevated pressure"] },
+      { label: "D", text: "Normal relaxation, Normal pressure", cells: ["Normal relaxation", "Normal pressure"] }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1821",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "Left ventricular pressure and volume are recorded at end systole in two conditions in the same heart, each at a fixed heart rate. Several beats are obtained at different filling volumes in each condition, as shown in the figure. The investigator uses the slope within each family of points as an index of contractile state. Relative to condition A, what change in this index occurs in condition B?",
+    options: [
+      { label: "A", text: "Decrease by 33%" },
+      { label: "B", text: "Decrease by 50%" },
+      { label: "C", text: "Increase by 50%" },
+      { label: "D", text: "Increase by 100%" },
+      { label: "E", text: "No change" }
+    ],
+    answer: "C",
+    media: { src: "img/q1821-end-systolic-points.svg", alt: "Pressure versus end-systolic volume plots. From 40 to 60 mL, A rises from 40 to 80 mm Hg and B rises from 60 to 120 mm Hg." }
+  },
+  {
+    id: "q1822",
+    system: "cardiovascular",
+    competency: "medical-knowledge",
+    disciplines: ["physiology"],
+    stem: "An isolated ventricular muscle strip is stimulated at steady intervals until the contractions are reproducible. Its resting length is clamped, and the transducer measures force without allowing shortening. The investigator introduces one premature stimulus, leaves a pause, then resumes pacing. Bath calcium, temperature and resting tension are unchanged. A segment of the force recording is shown. Which labeled contraction exhibits postextrasystolic potentiation, and what change most directly accounts for its increased force?",
+    optionHeaders: ["Contraction", "Change"],
+    options: [
+      { label: "A", text: "Contraction P, Greater preload at excitation", cells: ["Contraction P", "Greater preload at excitation"] },
+      { label: "B", text: "Contraction P, Larger systolic calcium transient", cells: ["Contraction P", "Larger systolic calcium transient"] },
+      { label: "C", text: "Contraction Q, Greater preload at excitation", cells: ["Contraction Q", "Greater preload at excitation"] },
+      { label: "D", text: "Contraction Q, Larger systolic calcium transient", cells: ["Contraction Q", "Larger systolic calcium transient"] },
+      { label: "E", text: "Contraction R, Greater preload at excitation", cells: ["Contraction R", "Greater preload at excitation"] },
+      { label: "F", text: "Contraction R, Larger systolic calcium transient", cells: ["Contraction R", "Larger systolic calcium transient"] }
+    ],
+    answer: "D",
+    media: { src: "img/q1822-twitch-sequence.svg", alt: "Fixed-length twitch record with equal initial peaks. P occurs early with a smaller peak, Q follows a longer interval with a taller peak, and R has the initial peak height." }
+  },
+  {
+    id: "q1823",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "physiology"],
+    stem: "A 62-year-old woman participates in a metabolic ward study. Her meals contain a constant amount of protein and sufficient nonprotein energy to maintain her weight. She has no wounds, diarrhea, proteinuria or recent infection. Body weight, blood urea concentration and renal function remain stable over a week. Complete 24-hour collections on three consecutive days average 10 g of urinary urea nitrogen per day. All remaining urinary and nonurinary nitrogen losses together are estimated at 2 g per day. If she is in nitrogen balance and dietary protein is 16% nitrogen by mass, what is her estimated daily protein intake?",
+    options: [
+      { label: "A", text: "12 g" },
+      { label: "B", text: "50 g" },
+      { label: "C", text: "62.5 g" },
+      { label: "D", text: "75 g" },
+      { label: "E", text: "87.5 g" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1824",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A patient undergoing evaluation for nephrotic-range proteinuria has paired serum and urine samples collected to compare the renal handling of two plasma proteins. The laboratory reports the following values. Urine flow was constant during the timed collection. The selectivity index is the clearance of IgG divided by the clearance of transferrin. Which value is closest to this patient's index?\n\nUrine IgG: 4 mg/dL\nSerum IgG: 1000 mg/dL\nUrine transferrin: 20 mg/dL\nSerum transferrin: 250 mg/dL",
+    options: [
+      { label: "A", text: "0.004" },
+      { label: "B", text: "0.05" },
+      { label: "C", text: "0.08" },
+      { label: "D", text: "0.20" },
+      { label: "E", text: "0.80" },
+      { label: "F", text: "20" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1825",
+    system: "respiratory-renal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["pathology", "gross-anatomy-embryology"],
+    stem: "A 39-year-old woman reports intermittent dysuria and small episodes of leakage after urination for the past year. The leakage occurs when she stands up from the toilet, even if she has emptied her bladder without urgency. She has also stopped having intercourse because pressure on the front wall of the vagina reproduces the discomfort. Two prior urine cultures grew enteric gram-negative bacteria; antibiotics relieved the burning but did not prevent the dribbling. She has no leakage with coughing and no history of pelvic radiation. A tender fullness is palpable in the anterior vaginal wall. Gentle pressure expresses cloudy fluid through the urethral meatus. Postvoid residual is 20 mL. Pelvic MRI shows a curved fluid-containing structure wrapping around part of the middle urethra, with a narrow opening into the urethral lumen. Which lesion best explains the symptoms and the imaging result?",
+    options: [
+      { label: "A", text: "Bartholin duct cyst" },
+      { label: "B", text: "Cystocele" },
+      { label: "C", text: "Gartner duct cyst" },
+      { label: "D", text: "Ureterovaginal fistula" },
+      { label: "E", text: "Urethral diverticulum" }
+    ],
+    answer: "E"
+  },
+  {
+    id: "q1826",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pharmacology"],
+    stem: "During an acute renal physiology study, a volunteer receives furosemide. Medullary tissue oxygenation increases promptly while cortical oxygenation changes little. Renal medullary perfusion, arterial oxygen content, and the filtered sodium load remain similar during the short observation period. Blood pressure and total renal blood flow are also stable. Sodium excretion rises during the observation period, and oxygen uptake measured across the entire kidney falls slightly. Which change most directly accounts for the rise in medullary oxygenation?",
+    options: [
+      { label: "A", text: "Decreased basolateral sodium pump work in the thick ascending limb" },
+      { label: "B", text: "Decreased oxygen unloading from hemoglobin because arterial oxygen content increased" },
+      { label: "C", text: "Increased active sodium reclamation in the medullary thick ascending limb" },
+      { label: "D", text: "Increased filtration of sodium because glomerular filtration rose" },
+      { label: "E", text: "Increased medullary oxygen delivery from a rise in blood flow" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1827",
+    system: "respiratory-renal",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "A patient is evaluated after surgery near the larynx. The figure shows the true vocal folds viewed from above during quiet expiration and attempted deep inspiration. Her voice becomes nearly normal when she speaks softly, but the clinician hears noisy inspiration when she walks quickly along the corridor. There is no obstructing mucosal tumor or swelling. The scope is oriented as indicated, with the anterior commissure at the top. The cricoarytenoid joints move freely on passive testing. During phonation both folds can reach the midline. Which muscle on the affected side has lost its expected action during inspiration?",
+    options: [
+      { label: "A", text: "Left cricothyroid" },
+      { label: "B", text: "Left lateral cricoarytenoid" },
+      { label: "C", text: "Left posterior cricoarytenoid" },
+      { label: "D", text: "Left thyroarytenoid" },
+      { label: "E", text: "Right lateral cricoarytenoid" },
+      { label: "F", text: "Right posterior cricoarytenoid" }
+    ],
+    answer: "C",
+    media: { src: "img/q1827-fold-motion.svg", alt: "At expiration the caudal ends of both folds are near the midline. On inspiration the end labeled R moves far laterally while the end labeled L stays close to its prior position." }
+  },
+  {
+    id: "q1828",
+    system: "gastrointestinal",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 54-year-old kidney transplant recipient has fever, cramping abdominal pain, and bloody diarrhea. Two weeks earlier her antirejection regimen was intensified after a graft biopsy. At first she attributed loose stools to a change in medication, but they have become more frequent and are waking her at night. A family member who shared her meals is well. The stools contain small amounts of blood mixed throughout rather than just a streak on the surface. Temperature is 38.3°C. She is leukopenic, and stool testing for common bacterial pathogens and Clostridioides difficile toxin is negative. Endoscopy reveals several large colonic ulcers separated by areas of relatively intact mucosa. Biopsies from the ulcer bases contain enlarged stromal and endothelial cells with dense intranuclear inclusions surrounded by a clear halo; occasional cytoplasmic inclusions are also present. Other sections show neither chronic crypt distortion nor a diffuse pseudomembrane. Which diagnosis best accounts for this illness?",
+    options: [
+      { label: "A", text: "Amebic colitis" },
+      { label: "B", text: "Clostridioides difficile colitis" },
+      { label: "C", text: "Cytomegalovirus colitis" },
+      { label: "D", text: "Mycophenolate-associated colitis" },
+      { label: "E", text: "Ulcerative colitis" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q1829",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "A volunteer consumes a meal containing a trace of labeled preformed vitamin A. During the early postprandial period most newly absorbed label in peripheral blood is esterified. Several days later, after storage and release by the liver, labeled retinol reaches target tissues during an overnight fast. The laboratory separates lipoprotein fractions from smaller soluble carrier proteins and measures the two phases separately. The volunteer has normal liver function, pancreatic secretion, and intestinal fat absorption. Which pair identifies the principal carriers in these two phases?",
+    optionHeaders: ["Early postprandial label", "Fasting retinol"],
+    options: [
+      { label: "A", text: "Chylomicrons, Albumin", cells: ["Chylomicrons", "Albumin"] },
+      { label: "B", text: "Chylomicrons, Retinol-binding protein", cells: ["Chylomicrons", "Retinol-binding protein"] },
+      { label: "C", text: "High-density lipoproteins, Albumin", cells: ["High-density lipoproteins", "Albumin"] },
+      { label: "D", text: "Retinol-binding protein, Chylomicrons", cells: ["Retinol-binding protein", "Chylomicrons"] },
+      { label: "E", text: "Very-low-density lipoproteins, Retinol-binding protein", cells: ["Very-low-density lipoproteins", "Retinol-binding protein"] }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1830",
+    system: "gastrointestinal",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 51-year-old woman has intermittent chest pain and difficulty swallowing both solids and liquids. Endoscopy shows no stricture, obstructing mass, or mucosal inflammation. A cardiac evaluation is unrevealing. She takes no opioids. The figure shows measurements from ten upright and ten supine test swallows. The contraction examples are of adequate vigor, and the laboratory has validated the displayed normal limits for this instrument and position. For this protocol, contractions with a distal latency below 4.5 seconds are premature. Values above the position-specific upper reference limit indicate impaired junctional relaxation. Which combination best describes the physiology in this study?",
+    optionHeaders: ["Distal contraction sequence", "Junctional relaxation"],
+    options: [
+      { label: "A", text: "Impaired peristaltic timing, Impaired junctional relaxation", cells: ["Impaired peristaltic timing", "Impaired junctional relaxation"] },
+      { label: "B", text: "Impaired peristaltic timing, Preserved junctional relaxation", cells: ["Impaired peristaltic timing", "Preserved junctional relaxation"] },
+      { label: "C", text: "Normal peristaltic timing, Impaired junctional relaxation", cells: ["Normal peristaltic timing", "Impaired junctional relaxation"] },
+      { label: "D", text: "Normal peristaltic timing, Preserved junctional relaxation", cells: ["Normal peristaltic timing", "Preserved junctional relaxation"] }
+    ],
+    answer: "B",
+    media: { src: "img/q1830-swallow-summary.svg", alt: "Four of ten swallows in each position have short distal latency; the other distal latencies exceed 4.5 seconds. Median integrated relaxation pressures are 9 supine and 7 upright, below upper limits of 15 and 12 mm Hg." }
+  },
+  {
+    id: "q1831",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["physiology", "pathology"],
+    stem: "A teenager has tingling around the mouth and intermittent hand spasms. Serum calcium is low, phosphate is high, and PTH is substantially elevated. Kidney function, magnesium, and 25-hydroxyvitamin D are normal. Two earlier calcium measurements obtained when she was asymptomatic were also low. Her diet includes adequate calcium, and she reports no chronic diarrhea or history of neck surgery. A serum sample obtained before any supplementation confirms that the elevated PTH is not a response confined to the current episode of hyperventilation. An experimental PTH challenge produces little increase in urinary cyclic AMP or phosphate excretion. Proximal tubular cells from the patient nevertheless reduce apical sodium-phosphate cotransporter abundance when exposed to a membrane-permeant cyclic AMP analogue. Which site of dysfunction best fits the complete response pattern?",
+    options: [
+      { label: "A", text: "Deficient parathyroid synthesis of PTH" },
+      { label: "B", text: "Failure of renal PTH-receptor coupling to adenylyl cyclase" },
+      { label: "C", text: "Inability of the tubule to respond to intracellular cyclic AMP" },
+      { label: "D", text: "Primary loss of intestinal calcium absorption with normal renal PTH signaling" },
+      { label: "E", text: "Renal phosphate transporter loss independent of PTH" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1832",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["gross-anatomy-embryology", "physiology"],
+    stem: "Two fetuses are seen in separate fluid-filled sacs at a first-trimester examination. The thin intertwin membrane meets a single placental plate at a right angle. No wedge of chorionic tissue extends between the membrane layers at their insertion. The two fetuses have the same sex and similar growth. The obstetrician notes that a single placental mass by itself need not establish how the membranes formed, since placental tissues can become closely apposed. After delivery, the dividing membrane can be separated into two thin epithelial-lined layers but contains no intervening chorionic tissue. Which configuration best fits these observations?",
+    options: [
+      { label: "A", text: "Dichorionic diamniotic, with a fused placental mass" },
+      { label: "B", text: "Dichorionic diamniotic, with two separate placental masses" },
+      { label: "C", text: "Monochorionic diamniotic" },
+      { label: "D", text: "Monochorionic monoamniotic" }
+    ],
+    answer: "C"
+  },
+  {
+    id: "q1833",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["histology-cell-biology", "biochemistry"],
+    stem: "Investigators compare round spermatids with late elongated spermatids from the same testis. The amount and sequence of nuclear DNA per cell remain essentially unchanged, but the elongated nuclei occupy a much smaller volume and resist access by nucleases. Protein analysis shows that a large fraction of the nuclear proteins in the final population are small and especially rich in arginine. Which event most directly produces this change?",
+    options: [
+      { label: "A", text: "Completion of a third meiotic division" },
+      { label: "B", text: "Formation of the acrosome from Golgi-derived vesicles" },
+      { label: "C", text: "Loss of half the remaining chromosomes" },
+      { label: "D", text: "Replacement of most histones by protamines" },
+      { label: "E", text: "Replication of the sperm genome without cytokinesis" }
+    ],
+    answer: "D"
+  },
+  {
+    id: "q1834",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "pathology"],
+    stem: "A 34-year-old woman with regular menses and no galactorrhea has a persistently elevated serum prolactin result on two platforms. Pregnancy testing, creatinine, and thyroid studies are normal. She takes no dopamine-blocking medication. MRI shows no pituitary mass. The laboratory separates larger circulating protein complexes from smaller proteins and measures prolactin again using a reference interval validated for the treated sample.\n\nTotal immunoreactive prolactin: 98 ng/mL (reference 5–25)\nProlactin after removing large complexes: within treated-sample reference interval\nFunctional activity of residual monomer: normal\n\nWhat best explains the original measurements?",
+    options: [
+      { label: "A", text: "Excess monomer release from a prolactin-secreting microadenoma" },
+      { label: "B", text: "High concentrations of immunoreactive prolactin-immunoglobulin complexes" },
+      { label: "C", text: "Loss of hypothalamic dopaminergic input" },
+      { label: "D", text: "Stimulation of lactotrophs by excessive TRH in primary hypothyroidism" },
+      { label: "E", text: "Very high monomer concentrations causing a high-dose hook effect" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1835",
+    system: "reproductive-endocrine",
+    competency: "medical-knowledge",
+    disciplines: ["pathology", "physiology"],
+    stem: "A 22-year-old man with classic 21-hydroxylase deficiency is evaluated for infertility. As a child he needed both glucocorticoid and mineralocorticoid replacement. During the past two years he has often missed his glucocorticoid doses and has had persistently elevated ACTH and 17-hydroxyprogesterone. Examination reveals no pain or inguinal mass. Ultrasound shows two small solid lesions close to the mediastinum of each testis, without epididymal enlargement. Serum alpha-fetoprotein and beta-hCG are normal. He has never received exogenous gonadotropins. Semen analysis shows a low sperm concentration despite preserved ejaculate volume, and no focal lesion is found in either epididymis. Earlier scans obtained during childhood showed no masses. After his prescribed replacement regimen is reestablished, ACTH declines substantially and all four lesions become smaller without surgery or cytotoxic treatment. The testes otherwise retain their arterial blood supply. Which tissue and growth stimulus best explain the change in size?",
+    options: [
+      { label: "A", text: "Adrenal-like rest cells stimulated by ACTH" },
+      { label: "B", text: "Germ cells stimulated by alpha-fetoprotein" },
+      { label: "C", text: "Leydig cells stimulated by beta-hCG from an occult tumor" },
+      { label: "D", text: "Metastatic adrenal cortical carcinoma stimulated by aldosterone" },
+      { label: "E", text: "Sertoli cells stimulated by prolactin" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1836",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "pathology"],
+    stem: "A child with brittle hair and episodic hyperammonemia is found to accumulate large amounts of argininosuccinate in plasma and urine. Amino acid analysis during intervals of clinical stability shows the same precursor elevation. A sample collected before the dietary regimen was started confirms that the pattern preceded supplemental amino acids. Testing shows loss of the enzyme that cleaves this molecule. The child receives a prescribed diet with controlled protein and adequate energy to support growth. The nutrition team also supplies an amino acid that an unaffected person can synthesize at the blocked step. Which amino acid is directly lacking from that reaction?",
+    options: [
+      { label: "A", text: "Arginine" },
+      { label: "B", text: "Aspartate" },
+      { label: "C", text: "Citrulline" },
+      { label: "D", text: "Glutamate" },
+      { label: "E", text: "Glutamine" },
+      { label: "F", text: "Ornithine" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1837",
+    system: "multisystem",
+    competency: "patient-care-diagnosis",
+    disciplines: ["microbiology", "pathology"],
+    stem: "A 41-year-old woman from forested Cameroon has intermittent itchy swelling of one wrist or forearm. Each episode resolves within a few days and leaves the overlying skin intact. She recalls similar painless swelling on the back of each hand while living in Central Africa. She has no shortness of breath, lip swelling, or concurrent wheals, and cannot identify a consistent food or medication trigger. Antihistamines have reduced itching but have not prevented episodes at different sites. During one episode she also noted a foreign-body sensation in her left eye. Visual acuity is normal. Slit-lamp examination shows a thin, mobile worm crossing beneath the bulbar conjunctiva. There are no subcutaneous nodules, corneal opacities, or persistent lower-extremity swelling. Her absolute eosinophil count is 1,450/mm³. Which infection best explains the eye and skin findings?",
+    options: [
+      { label: "A", text: "Dracunculiasis" },
+      { label: "B", text: "Loiasis" },
+      { label: "C", text: "Lymphatic filariasis" },
+      { label: "D", text: "Ocular toxocariasis" },
+      { label: "E", text: "Onchocerciasis" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1838",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["nutrition", "biochemistry", "physiology"],
+    stem: "After a standardized protein meal, the uptake and metabolism of labeled leucine are compared across liver and skeletal muscle. Entering concentrations are comparable in a second, isolated-organ experiment. Muscle readily transfers leucine’s labeled amino nitrogen to alpha-ketoglutarate; liver forms little corresponding ketoacid from the intact amino acid. When the preformed ketoacid is provided instead, liver can oxidatively decarboxylate it. Which activity differs most directly between the two tissues in this comparison?",
+    options: [
+      { label: "A", text: "Branched-chain alpha-ketoacid dehydrogenase" },
+      { label: "B", text: "Branched-chain amino acid aminotransferase" },
+      { label: "C", text: "Glutamine synthetase" },
+      { label: "D", text: "Isovaleryl-CoA dehydrogenase" },
+      { label: "E", text: "Leucyl-tRNA synthetase" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1839",
+    system: "multisystem",
+    competency: "medical-knowledge",
+    disciplines: ["biochemistry", "pathology"],
+    stem: "Cells from an infant with hepatosplenomegaly and adrenal calcifications take up labeled LDL normally. Investigators follow the cholesterol component after its lipoprotein enters lysosomes. The label accumulates there almost entirely as cholesteryl ester; very little labeled unesterified cholesterol is generated. Protein degradation proceeds normally when an unrelated internalized protein enters this compartment. Repeating the assay after matching LDL uptake to the control cells produces the same abnormal pattern. When free cholesterol is delivered directly to those lysosomes in a separate experiment, it reaches the endoplasmic reticulum normally. Which step is impaired?",
+    options: [
+      { label: "A", text: "Binding of LDL to its cell surface receptor" },
+      { label: "B", text: "Cholesteryl ester hydrolysis within lysosomes" },
+      { label: "C", text: "Export of free cholesterol from lysosomes" },
+      { label: "D", text: "Reesterification of cholesterol in the endoplasmic reticulum" },
+      { label: "E", text: "Transfer of circulating cholesteryl ester between lipoproteins" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1840",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "A clinical network is considering a treatment evaluated across 24 randomized trials. A random-effects meta-analysis estimates the risk ratio for a harmful outcome. The figure shows the pooled estimate, the confidence interval for the average effect, and the prediction interval for the underlying effect in another comparable setting. Investigators consider the studies sufficiently similar for the model to be appropriate. The network has no results of its own. Which statement is best supported?",
+    options: [
+      { label: "A", text: "Average risk is higher, although a lower risk remains plausible in a new setting." },
+      { label: "B", text: "Average risk is indistinguishable from the null because the prediction interval crosses 1." },
+      { label: "C", text: "Average risk is lower, and a higher risk remains plausible in a new setting." },
+      { label: "D", text: "Average risk is lower, and higher risk is excluded in every comparable setting." },
+      { label: "E", text: "The probability of a harmful outcome for an individual patient is the upper prediction limit." }
+    ],
+    answer: "C",
+    media: { src: "img/q1840-setting-intervals.svg", alt: "The pooled risk ratio is 0.80. The confidence interval for the mean is 0.73 to 0.88, and the prediction interval is 0.49 to 1.31. A reference line marks one." }
+  },
+  {
+    id: "q1841",
+    system: "biostat-epi",
+    competency: "practice-based-learning",
+    disciplines: [],
+    stem: "Investigators study whether a short burst of strenuous exertion precedes acute arrhythmia. For every patient with an event, activity in the preceding hour is compared with activity during the same hour on several earlier days when that patient had no event. Only within-person comparisons are used. The event times were documented independently of the interview about activity. Which potential confounder is controlled by this self-matching design even if investigators do not measure it?",
+    options: [
+      { label: "A", text: "An inherited arrhythmia susceptibility variant" },
+      { label: "B", text: "Caffeine consumed shortly before the sampled hour" },
+      { label: "C", text: "Duration of sleep the previous night" },
+      { label: "D", text: "Intercurrent febrile illness that week" },
+      { label: "E", text: "Use of a rescue bronchodilator that day" }
+    ],
+    answer: "A"
+  },
+  {
+    id: "q1842",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A patient considering an elective outpatient procedure asks what it is likely to cost if he pays himself. The surgeon’s office sends an estimate for the surgeon’s professional services. At follow-up he says, “I set that amount aside. Is it everything I would owe if I go ahead?” He says the amount affects whether he can proceed this month or needs to wait. He has no insurance coverage for the planned service and is asking about the amount he will pay himself. The estimate identifies only the surgeon’s fee. The facility and anesthesia group issue their own estimates, and the patient has time to consider all three before scheduling. Which response is most appropriate?",
+    options: [
+      { label: "A", text: "“Because ours is the largest bill, you can use this figure to decide and ask the facility about the difference afterward.”" },
+      { label: "B", text: "“I can confirm our fee. The facility and anesthesia are separate; let’s get their estimates so you can decide with all three in hand.”" },
+      { label: "C", text: "“If the procedure goes as planned, outside charges should be covered by the amount on our letter.”" },
+      { label: "D", text: "“The safest way to control the total is to skip discussing anesthesia until the morning of the procedure.”" },
+      { label: "E", text: "“We can ask the facility to estimate everything based on typical cases and treat that number as a guaranteed total.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1843",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "A family physician and a patient recently joined the same neighborhood choir. The patient receives care for depression, which she has not discussed with other choir members. She says, “Last week we arrived at the same time and I wasn’t sure whether it would be rude to walk past you. I like the group and want to keep going. How should we handle seeing each other there?” They have exchanged brief greetings as choir members, and no one else has asked how they know each other. The patient adds that if she is standing with her family at rehearsal she may prefer to pass without a greeting, but on another evening she might like to say hello. The two have no social relationship outside the choir. Which reply is most appropriate?",
+    options: [
+      { label: "A", text: "“I can explain to the choir director privately that we work together in clinic, so someone knows why I keep my distance.”" },
+      { label: "B", text: "“Let’s agree on what feels comfortable. I won’t identify you as a patient, and you can decide whether to say hello.”" },
+      { label: "C", text: "“Since others might ask questions, one of us should leave the choir before the next rehearsal.”" },
+      { label: "D", text: "“To avoid an awkward pause, I’ll always greet you as soon as you walk in, even if you’re with someone new.”" },
+      { label: "E", text: "“We should use rehearsal breaks for brief updates so your clinic visits can be shorter.”" }
+    ],
+    answer: "B"
+  },
+  {
+    id: "q1844",
+    system: "social-sciences",
+    competency: "communication",
+    disciplines: ["behavioral-sciences"],
+    stem: "The attending physician enters a patient’s room with a medical student. The student wears a white coat and has been taking the history under supervision. The patient looks at the student and says, “Doctor, are you doing the operation? I’d like you to explain the decision.” Turning to the attending, he adds, “Could you bring the doctor the consent form?” The operation has not yet been scheduled. What is the best immediate response by the attending?",
+    options: [
+      { label: "A", text: "“Before we continue, can you explain what made you think my colleague was the physician?”" },
+      { label: "B", text: "“He knows your history well, so let him discuss the operation first and I’ll correct anything he misses.”" },
+      { label: "C", text: "“I’m your surgeon, Dr. Lee. Sam is our medical student. What would you like to ask me about the operation?”" },
+      { label: "D", text: "“Let me find the form, and we can explain everyone’s title after we’ve reviewed the procedure.”" },
+      { label: "E", text: "“We all work as one team, so either of us can answer for the surgeon who will see you later.”" }
     ],
     answer: "C"
   }

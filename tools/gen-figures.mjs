@@ -6400,6 +6400,173 @@ function riskGroups1804() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="368" height="217" viewBox="0 0 368 217" role="img" aria-label="Risks by exposure are 5 percent for neither exposure, 9 percent for A only, 12 percent for B only, and 25 percent for both."><rect width="368" height="217" fill="white"/><g fill="#294550" font-family="Arial,sans-serif" font-size="12"><text x="14" y="24">One-year incidence (%)</text>' + grid + bars + '</g></svg>';
 }
 
+function contactThreshold1844() {
+  const b = [text(232, 19, 'Two-point orientation discrimination', {
+      size: 14,
+      bold: true
+    })],
+    x = d => 67 + 20 * d,
+    y = p => 165 - (p - 50) * 2.2;
+  b.push(line(x(0), y(50), x(0), y(102)), line(x(0), y(50), x(17), y(50)), line(x(0), y(75), x(17), y(75), {
+    stroke: '#777',
+    dash: '3 3',
+    w: 1
+  }), text(12, 38, '% correct', {
+    size: 10,
+    anchor: 'start'
+  }));
+  for (const p of [50, 60, 75, 90, 100]) b.push(line(x(0) - 4, y(p), x(0), y(p)), text(x(0) - 7, y(p) + 4, String(p), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const d of [0, 2, 4, 6, 8, 10, 12, 14, 16]) b.push(line(x(d), y(50), x(d), y(50) + 4), text(x(d), y(50) + 17, String(d), {
+    size: 10
+  }));
+  for (const [name, th, ls] of [['A', 4, null], ['B', 10, '5 3']]) {
+    const pts = [];
+    for (let j = 0; j <= 170; j++) {
+      const d = j / 10;
+      pts.push([x(d), y(50 + 50 * (1 - Math.exp(-Math.LN2 * (d / th) ** 2)))]);
+    }
+    b.push(path(pts, {
+      w: 2,
+      dash: ls
+    }));
+  }
+  b.push(text(236, 205, 'Point separation (mm)', {
+    size: 12
+  }), line(111, 221, 131, 221), text(137, 224, 'A', {
+    size: 11,
+    anchor: 'start'
+  }), line(253, 221, 273, 221, {
+    dash: '5 3'
+  }), text(279, 224, 'B', {
+    size: 11,
+    anchor: 'start'
+  }));
+  return doc(436, 237, b);
+}
+function evokedOnsets1844() {
+  const b = [text(248, 20, 'Compound muscle responses', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 83 + 25 * t;
+  for (const [name, y, delay] of [['Distal', 74, 4], ['Proximal', 141, 8]]) {
+    b.push(text(67, y + 3, name, {
+      size: 11,
+      anchor: 'end'
+    }));
+    const pts = [];
+    for (let j = 0; j <= 420; j++) {
+      const t = j / 30,
+        d = t - delay,
+        v = d < 0 ? 0 : d <= .55 ? -32 * Math.sin(d / .55 * Math.PI / 2) : d <= 1.4 ? -32 * Math.cos((d - .55) / .85 * Math.PI / 2) : d <= 2.8 ? 17 * Math.sin((d - 1.4) / 1.4 * Math.PI) : 0;
+      pts.push([x(t), y + v]);
+    }
+    b.push(path(pts, {
+      w: 1.8
+    }), line(x(0), y + 5, x(0), y - 7, {
+      w: 1
+    }));
+  }
+  b.push(line(x(0), 179, x(14), 179));
+  for (let t = 0; t <= 14; t += 2) b.push(line(x(t), 179, x(t), 183), text(x(t), 197, String(t), {
+    size: 10
+  }));
+  b.push(text(245, 218, 'Time after stimulus (ms)', {
+    size: 12
+  }));
+  return doc(456, 233, b);
+}
+
+function endSystolicPoints1844() {
+  const b = [text(230, 19, 'End-systolic measurements', {
+      size: 15,
+      bold: true
+    })],
+    x = v => 66 + (v - 20) * 7.6,
+    y = v => 181 - v;
+  b.push(line(x(20), y(0), x(64), y(0)), line(x(20), y(0), x(20), y(140)), text(17, 119, 'Pressure (mm Hg)', {
+    size: 11,
+    rotate: -90
+  }));
+  for (const v of [20, 30, 40, 50, 60]) b.push(line(x(v), y(0), x(v), y(0) + 4), text(x(v), y(0) + 17, String(v), {
+    size: 10
+  }));
+  for (const v of [0, 20, 40, 60, 80, 100, 120, 140]) b.push(line(x(20) - 4, y(v), x(20), y(v)), text(x(20) - 7, y(v) + 3, String(v), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const [name, k] of [['A', 2], ['B', 3]]) {
+    b.push(line(x(34), y(14 * k), x(60), y(40 * k), {
+      dash: name === 'A' ? '5 3' : null
+    }));
+    for (const v of [35, 40, 45, 50, 55, 60]) b.push(name === 'A' ? circle(x(v), y((v - 20) * k), 3.2) : rect(x(v) - 3, y((v - 20) * k) - 3, 6, 6, {
+      fill: '#000'
+    }));
+    b.push(text(x(61.8), y(40 * k) + 4, name, {
+      size: 12,
+      bold: true
+    }));
+  }
+  b.push(text(235, 222, 'End-systolic volume (mL)', {
+    size: 12
+  }));
+  return doc(430, 234, b);
+}
+function twitchSequence1844() {
+  const b = [text(215, 18, 'Ventricular muscle force', {
+      size: 15,
+      bold: true
+    })],
+    xpos = t => 42 + 42 * t,
+    base = 156,
+    beats = [[.55, 55], [1.7, 55], [2.85, 55], [3.52, 30], [5.15, 82], [6.30, 55], [7.45, 55]];
+  const pts = [];
+  for (let i = 0; i <= 805; i++) {
+    const t = i / 100;
+    let f = 0;
+    for (const [s, h] of beats) {
+      const z = (t - s) / .62;
+      if (z >= 0 && z <= 1) f += h * Math.sin(Math.PI * z) ** 2;
+    }
+    pts.push([xpos(t), base - f]);
+  }
+  b.push(line(42, base, 389, base), line(42, base, 42, 40), text(17, 104, 'Force (relative units)', {
+    size: 10,
+    rotate: -90
+  }), path(pts, {
+    w: 2
+  }), text(222, 190, 'Time', {
+    size: 12
+  }));
+  for (const [idx, label] of [[3, 'P'], [4, 'Q'], [5, 'R']]) {
+    const [s, h] = beats[idx];
+    b.push(text(xpos(s + .31), base - h - 9, label, {
+      size: 12,
+      bold: true
+    }));
+  }
+  return doc(418, 206, b);
+}
+
+function foldMotion1844() {
+  const panel = (cx, l, r, title) => '<text x="' + cx + '" y="41" text-anchor="middle" font-weight="bold">' + title + '</text><ellipse cx="' + cx + '" cy="123" rx="63" ry="65" fill="#f4e4df" stroke="#a58784" stroke-width="2"/><path d="M' + cx + ' 71L' + (cx - l) + ' 154Q' + cx + ' 166 ' + (cx + r) + ' 154Z" fill="#354350" stroke="#f9f3ed" stroke-width="6"/><text x="' + (cx - 41) + '" y="132" text-anchor="middle">R</text><text x="' + (cx + 41) + '" y="132" text-anchor="middle">L</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="385" height="228" viewBox="0 0 385 228" role="img" aria-label="On inspiration the posterior end of the right vocal fold moves laterally, while the left remains close to midline."><rect width="385" height="228" fill="white"/><g fill="#294451" font-family="Arial,sans-serif" font-size="12"><text x="192" y="17" text-anchor="middle">Anterior is up</text>' + panel(98, 8, 8, 'Quiet expiration') + panel(280, 37, 8, 'Deep inspiration') + '<text x="192" y="214" text-anchor="middle">R and L denote the patient’s right and left</text></g></svg>';
+}
+function swallow1844() {
+  let circles = y => [3.4, 3.7, 3.9, 4.1, 5.1, 5.3, 5.55, 5.8, 6.05, 6.35].map(v => '<circle cx="' + (74 + (v - 3) * 62) + '" cy="' + y + '" r="3.6" fill="#286b7e"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="394" height="261" viewBox="0 0 394 261" role="img" aria-label="Four of ten swallows have a distal latency below 4.5 seconds in each position. Median junction relaxation pressures are below the upper limits in both positions."><rect width="394" height="261" fill="white"/><g fill="#2b4754" font-family="Arial,sans-serif" font-size="12"><text x="12" y="23" font-weight="bold">Distal latency by swallow (s)</text><text x="12" y="57">Supine</text><text x="12" y="85">Upright</text><path d="M167 37V93" stroke="#a5574b" stroke-dasharray="4 3"/>' + circles(53) + circles(81) + '<path d="M74 100H291" stroke="#798d94"/><text x="74" y="118" text-anchor="middle">3</text><text x="167" y="118" text-anchor="middle">4.5</text><text x="260" y="118" text-anchor="middle">6</text><text x="12" y="154" font-weight="bold">Median junction relaxation pressure (mm Hg)</text><text x="12" y="183">Position</text><text x="144" y="183">Observed</text><text x="236" y="183">Upper reference limit</text><text x="12" y="209">Supine</text><text x="164" y="209">9</text><text x="282" y="209">15</text><text x="12" y="235">Upright</text><text x="164" y="235">7</text><text x="282" y="235">12</text></g></svg>';
+}
+
+function settingIntervals1844() {
+  const x = v => 165 + (Math.log(v) - Math.log(.45)) / (Math.log(1.4) - Math.log(.45)) * 206;
+  const ticks = [.5, .7, 1, 1.3].map(v => '<path d="M' + x(v) + ' 141v6" stroke="#73868d"/><text x="' + x(v) + '" y="165" text-anchor="middle">' + v.toFixed(1) + '</text>').join('');
+  const bar = (l, h, y, c) => '<path d="M' + x(l) + ' ' + y + 'H' + x(h) + 'M' + x(l) + ' ' + (y - 6) + 'v12M' + x(h) + ' ' + (y - 6) + 'v12" fill="none" stroke="' + c + '" stroke-width="3"/>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="400" height="205" viewBox="0 0 400 205" role="img" aria-label="The pooled risk ratio is 0.80. Its mean confidence interval runs from 0.73 to 0.88; the prediction interval from 0.49 to 1.31."><rect width="400" height="205" fill="white"/><g fill="#294551" font-family="Arial,sans-serif" font-size="12"><text x="12" y="30">Harmful outcome, treatment versus control</text><text x="12" y="75">95% CI for mean</text><text x="12" y="119">95% prediction interval</text><path d="M' + x(1) + ' 47V142" stroke="#74818a" stroke-dasharray="4 3"/>' + bar(.73, .88, 71, '#246174') + bar(.49, 1.31, 115, '#9b6048') + '<circle cx="' + x(.8) + '" cy="71" r="4.5" fill="#194959"/><path d="M165 141H371" stroke="#73868d"/>' + ticks + '<text x="268" y="190" text-anchor="middle">Risk ratio (log scale)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -6653,6 +6820,13 @@ export const FIGURES = {
   'q1793-apical-events.svg': apicalMilk1804,
   'q1796-patch-intensity.svg': patch1804,
   'q1800-group-risk.svg': riskGroups1804,
+  'q1812-contact-discrimination.svg': contactThreshold1844,
+  'q1814-evoked-onsets.svg': evokedOnsets1844,
+  'q1821-end-systolic-points.svg': endSystolicPoints1844,
+  'q1822-twitch-sequence.svg': twitchSequence1844,
+  'q1827-fold-motion.svg': foldMotion1844,
+  'q1830-swallow-summary.svg': swallow1844,
+  'q1840-setting-intervals.svg': settingIntervals1844,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
