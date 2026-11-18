@@ -1,7 +1,7 @@
 {
-  "total": 67,
+  "total": 68,
   "cdc": {
-    "count": 13,
+    "count": 14,
     "library": "https://phil.cdc.gov/",
     "contributors": [
       "Dr. Brinkman",
@@ -10,6 +10,7 @@
       "Dr. Edwin P. Ewing, Jr.",
       "Dr. Leanor Haley",
       "Dr. Mae Melvin",
+      "Dr. Stan Erlandsen",
       "James Gathany",
       "Joe Millar",
       "M. Rein"

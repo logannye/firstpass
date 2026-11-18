@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="484" height="340" viewBox="0 0 484 340" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="484" height="340" fill="#fff"/>
+<text x="260" y="20" text-anchor="middle" font-size="15" font-weight="bold">Regional systolic shortening</text>
+<line x1="132" y1="38" x2="160" y2="38" stroke="#000" stroke-width="2.5"/>
+<text x="167" y="42" text-anchor="start" font-size="12">Septum</text>
+<line x1="266" y1="38" x2="294" y2="38" stroke="#000" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="301" y="42" text-anchor="start" font-size="12">Lateral wall</text>
+<text x="257" y="66" text-anchor="middle" font-weight="bold">Setting 1</text>
+<line x1="75" y1="160" x2="415" y2="160" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="165" text-anchor="end" font-size="12">0</text>
+<line x1="75" y1="120.4" x2="415" y2="120.4" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="125.4" text-anchor="end" font-size="12">6</text>
+<line x1="75" y1="80.8" x2="415" y2="80.8" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="85.8" text-anchor="end" font-size="12">12</text>
+<line x1="75" y1="160" x2="75" y2="80.8" stroke="#000" stroke-width="1.5"/>
+<path d="M75 160L130.3 160L211 80.8L287.5 160L415 160" fill="none" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="203" y="74.8" text-anchor="end" font-size="10">160</text>
+<path d="M75 160L232.3 160L313 80.8L389.5 160L415 160" fill="none" stroke="#555" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="321" y="74.8" text-anchor="start" font-size="10">280</text>
+<text x="257" y="193" text-anchor="middle" font-weight="bold">Setting 2</text>
+<line x1="75" y1="287" x2="415" y2="287" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="292" text-anchor="end" font-size="12">0</text>
+<line x1="75" y1="247.4" x2="415" y2="247.4" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="252.4" text-anchor="end" font-size="12">6</text>
+<line x1="75" y1="207.8" x2="415" y2="207.8" stroke="#ddd" stroke-width="1"/>
+<text x="62" y="212.8" text-anchor="end" font-size="12">12</text>
+<line x1="75" y1="287" x2="75" y2="207.8" stroke="#000" stroke-width="1.5"/>
+<path d="M75 287L164.3 287L245 207.8L321.5 287L415 287" fill="none" stroke="#141414" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="237" y="201.8" text-anchor="end" font-size="10">200</text>
+<path d="M75 287L181.3 287L262 207.8L338.5 287L415 287" fill="none" stroke="#555" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="270" y="201.8" text-anchor="start" font-size="10">220</text>
+<text x="75" y="305" text-anchor="middle" font-size="12">0</text>
+<text x="160" y="305" text-anchor="middle" font-size="12">100</text>
+<text x="245" y="305" text-anchor="middle" font-size="12">200</text>
+<text x="330" y="305" text-anchor="middle" font-size="12">300</text>
+<text x="415" y="305" text-anchor="middle" font-size="12">400</text>
+<text x="20" y="182" text-anchor="middle" font-size="12" transform="rotate(-90 20 182)">Shortening (%)</text>
+<text x="247" y="327" text-anchor="middle">Time from ventricular activation (ms)</text>
+</svg>
