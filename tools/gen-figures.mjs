@@ -5071,6 +5071,137 @@ function factorialArms1444() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="427" height="226" viewBox="0 0 427 226" role="img" aria-label="Each group has 100 participants. Events: no A or B 18, no A plus B 14, A without B 12, and A plus B 8."><rect width="427" height="226" fill="white"/><g fill="#273c49" font-family="Arial,sans-serif" font-size="13"><text x="18" y="24" font-size="15" font-weight="bold">One-year outcomes by treatment assignment</text><text x="182" y="61" text-anchor="middle">Without B</text><text x="318" y="61" text-anchor="middle">With B</text><text x="20" y="111">Without A</text><text x="20" y="171">With A</text>' + box(121, 79, 18, '#e9edf0') + box(257, 79, 14, '#e4ebef') + box(121, 139, 12, '#e4ebef') + box(257, 139, 8, '#dfe7eb') + '</g></svg>';
 }
 
+function seizureTrace1484() {
+  const b = [text(256, 18, 'Simultaneous recording during a habitual event', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 94 + 41 * t;
+  for (const [i, [name, on]] of [['Left frontal', 5.8], ['Left temporal', 1.7], ['Right frontal', 6.7], ['Right temporal', 4.9]].entries()) {
+    const base = 56 + i * 37,
+      pts = [];
+    for (let j = 0; j <= 1900; j++) {
+      const t = j / 200,
+        p = Math.max(0, t - on),
+        r = .9 * Math.sin(2 * Math.PI * 2.2 * t + i) + 1.05 * Math.sin(2 * Math.PI * 4.7 * t + i / 2) + .6 * Math.sin(2 * Math.PI * 6.9 * t + .8 * i);
+      const a = Math.min(p * 9, 9),
+        v = r + a * Math.sin(2 * Math.PI * (3.1 * p + .09 * p * p));
+      pts.push([x(t), base - v]);
+    }
+    b.push(text(87, base + 4, name, {
+      anchor: 'end',
+      size: 10
+    }), path(pts, {
+      w: 1
+    }));
+  }
+  b.push(line(x(0), 193, x(9.5), 193));
+  for (const t of [0, 2, 4, 6, 8]) b.push(line(x(t), 193, x(t), 197), text(x(t), 208, String(t), {
+    size: 10
+  }));
+  b.push(text(280, 226, 'Time (s)', {
+    size: 11
+  }));
+  return doc(508, 238, b);
+}
+
+function tracerMeal1484() {
+  const b = [text(225, 18, 'Labeled products after the carnitine meal', {
+      size: 14,
+      bold: true
+    })],
+    y = v => 159 - v;
+  b.push(line(75, 46, 75, 159), line(75, 159, 393, 159), text(16, 102, 'Relative appearance (%)', {
+    size: 11,
+    rotate: -90
+  }));
+  for (const k of [0, 25, 50, 75, 100]) b.push(line(71, y(k), 75, y(k)), text(65, y(k) + 4, String(k), {
+    size: 9,
+    anchor: 'end'
+  }));
+  for (const [i, tag, v] of [[0, 'Trimethylamine', 10], [1, 'N-oxide', 8]]) {
+    const xx = 142 + i * 149;
+    b.push(rect(xx - 29, y(100), 23, 100, {
+      fill: '#666',
+      w: 1
+    }), rect(xx - 3, y(v), 23, v, {
+      fill: '#ddd',
+      w: 1
+    }), text(xx - 3, 177, tag, {
+      size: 10
+    }));
+  }
+  b.push(rect(91, 191, 12, 9, {
+    fill: '#666',
+    w: 1
+  }), text(107, 199, 'Before antibiotics', {
+    size: 10,
+    anchor: 'start'
+  }), rect(221, 191, 12, 9, {
+    fill: '#ddd',
+    w: 1
+  }), text(237, 199, 'After antibiotics', {
+    size: 10,
+    anchor: 'start'
+  }));
+  return doc(419, 212, b);
+}
+function hiddenAtrial1484() {
+  const b = [text(238, 19, 'Ambulatory ECG excerpt', {
+      size: 14,
+      bold: true
+    })],
+    beats = [.45, 1.45, 2.45, 3.93, 4.93, 5.93],
+    pts = [],
+    x = t => 29 + 63 * t;
+  for (let j = 0; j <= 1320; j++) {
+    const t = j / 200,
+      g = (m, s) => Math.exp(-((t - m) ** 2) / (2 * s * s));
+    let v = 0;
+    for (const b0 of beats) v += 6 * g(b0 - .16, .034) - 5 * g(b0 - .025, .012) + 48 * g(b0, .012) - 9 * g(b0 + .032, .016) + 10 * g(b0 + .27, .064);
+    v += 10 * g(2.77, .026);
+    pts.push([x(t), 92 - v]);
+  }
+  b.push(path(pts, {
+    w: 1.7
+  }), line(x(0), 116, x(6.6), 116));
+  for (let i = 0; i <= 6; i++) b.push(line(x(i), 116, x(i), 120), text(x(i), 133, String(i), {
+    size: 10
+  }));
+  b.push(text(233, 151, 'Time (s)', {
+    size: 11
+  }));
+  return doc(466, 163, b);
+}
+
+function gastricAdaptation1484() {
+  const x = t => 67 + (t + 5) * 7,
+    y = v => 186 - (v - 100) * 0.49;
+  const traces = [['#3c6385', [[-5, 150], [0, 150], [5, 279], [10, 310], [20, 302], [30, 289]], 'Control'], ['#9a614c', [[-5, 148], [0, 149], [5, 165], [10, 177], [20, 179], [30, 172]], 'Patient']];
+  const paths = traces.map(([c, p, l]) => '<path d="' + p.map(([t, v], i) => (i ? 'L' : 'M') + x(t) + ' ' + y(v)).join(' ') + '" fill="none" stroke="' + c + '" stroke-width="3"/><text x="' + (x(30) + 8) + '" y="' + (y(p.at(-1)[1]) + 4) + '">' + l + '</text>').join('');
+  const yr = [100, 150, 200, 250, 300, 350].map(v => '<path d="M67 ' + y(v) + 'h246" stroke="#e1e6ea"/><text x="57" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  const xr = [0, 10, 20, 30].map(v => '<text x="' + x(v) + '" y="203" text-anchor="middle">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="415" height="245" viewBox="0 0 415 245" role="img" aria-label="At constant balloon pressure both traces start near 150 mL. After a meal at time zero, the control peaks near 310 mL and the patient near 180 mL."><rect width="415" height="245" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#263d49"><text x="16" y="21" font-weight="bold" font-size="15">Proximal gastric volume at constant pressure</text><text x="16" y="44">Balloon volume (mL)</text>' + yr + xr + '<path d="M' + x(0) + ' 64v123" stroke="#9da4a8" stroke-dasharray="3 3"/>' + paths + '<text x="195" y="229" text-anchor="middle">Time after test meal (min)</text></g></svg>';
+}
+
+function rnaChase1484() {
+  const x = t => 61 + t * 65,
+    y = p => 183 - p * 1.2;
+  const pts = h => [0, 1, 2, 3, 4].map(t => [t, 100 * Math.pow(.5, t / h)]);
+  const curves = [[4, '#486b93', 'Control'], [1, '#9a593a', 'Patient']].map(([h, c, l]) => {
+    const p = pts(h);
+    return '<path d="' + p.map(([t, v], i) => (i ? 'L' : 'M') + x(t) + ' ' + y(v)).join(' ') + '" stroke="' + c + '" fill="none" stroke-width="2.5"/>' + p.map(([t, v]) => '<circle cx="' + x(t) + '" cy="' + y(v) + '" r="3.1" fill="' + c + '"/>').join('') + '<text x="329" y="' + (y(p.at(-1)[1]) + 4) + '">' + l + '</text>';
+  }).join('');
+  const labels = [0, 25, 50, 75, 100].map(v => '<path d="M61 ' + y(v) + 'h260" stroke="#dce3e6"/><text x="53" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('') + [0, 1, 2, 3, 4].map(t => '<text x="' + x(t) + '" y="202" text-anchor="middle">' + t + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="412" height="242" viewBox="0 0 412 242" role="img" aria-label="Fraction of preexisting mature RNA remaining starts at 100 percent in both groups. Patient RNA reaches 50 percent at 1 hour and control RNA at 4 hours."><rect width="412" height="242" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#273d4b"><text x="16" y="22" font-size="15" font-weight="bold">Labeled mature RNA remaining during chase</text><text x="16" y="46">Percent of starting molecules</text>' + labels + curves + '<text x="190" y="227" text-anchor="middle">Hours after start of chase</text></g></svg>';
+}
+function testRanks1484() {
+  const x = v => 94 + 35 * v,
+    bands = [['Cases', 76, [2, 5, 7], '#466385'], ['Controls', 124, [1, 4, 6], '#ac714d']];
+  const row = bands.map(([l, y, vals, c]) => '<text x="19" y="' + (y + 5) + '">' + l + '</text><path d="M89 ' + y + 'h262" stroke="#dbe1e4"/>' + vals.map(v => '<circle cx="' + x(v) + '" cy="' + y + '" r="6.6" fill="' + c + '"/>').join('')).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="416" height="217" viewBox="0 0 416 217" role="img" aria-label="Scores in three cases are 2, 5, and 7. Scores in three controls are 1, 4, and 6."><rect width="416" height="217" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#263b49"><text x="18" y="24" font-weight="bold" font-size="15">Scores among verified cases and controls</text>' + row + '<path d="M94 152h245" stroke="#73838b"/>' + [0, 1, 2, 3, 4, 5, 6, 7].map(v => '<path d="M' + x(v) + ' 152v5" stroke="#73838b"/><text x="' + x(v) + '" y="174" text-anchor="middle">' + v + '</text>').join('') + '<text x="217" y="198" text-anchor="middle">Test score</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -5268,6 +5399,12 @@ export const FIGURES = {
   'q1425-duct-permeability.svg': ductPermeability1444,
   'q1438-allele-map.svg': haplotypes1444,
   'q1440-trial-arms.svg': factorialArms1444,
+  'q1453-event-recording.svg': seizureTrace1484,
+  'q1459-meal-response.svg': tracerMeal1484,
+  'q1460-ambulatory-segment.svg': hiddenAtrial1484,
+  'q1469-meal-tracing.svg': gastricAdaptation1484,
+  'q1478-transcript-traces.svg': rnaChase1484,
+  'q1480-score-distributions.svg': testRanks1484,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
