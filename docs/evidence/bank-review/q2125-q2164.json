@@ -1,0 +1,259 @@
+{
+  "range": [
+    2125,
+    2164
+  ],
+  "reviewedRevision": "3a675b95c59ee8edc4430fba51978632f5be8406",
+  "reviewedAt": "2026-11-18T17:48:10Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "cca175f85e26e742c2e3860f5a73a6a7e8eea67a8c839dcf3de12f44a525539b",
+  "sourceChecks": {
+    "total": 241,
+    "printedFirstAidPage": 134,
+    "caseOrSupplementalSource": 107
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 64,
+    "quartiles": [
+      78,
+      92,
+      116
+    ],
+    "maximum": 146,
+    "optionMedian": 7,
+    "choices": {
+      "4": 5,
+      "5": 29,
+      "6": 6
+    },
+    "figures": 9,
+    "tables": 4,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 7
+  },
+  "blindReview": [
+    {
+      "id": "q2125",
+      "selected": "D",
+      "reason": "Curve B repeatedly dips near pH 5 and stays below 5.5 for considerably longer. A reaches a deeper first nadir but then recovers. The initial pH is comparable."
+    },
+    {
+      "id": "q2126",
+      "selected": "D",
+      "reason": "Both complement-mediated preferential loss of deficient red cells and transfusion with normal donor erythrocytes reduce the observed red-cell fraction. The concordant untransfused leukocyte assays better estimate the myeloid clone."
+    },
+    {
+      "id": "q2127",
+      "selected": "A",
+      "reason": "Both simultaneous equal-volume cultures have matching organisms, an additional peripheral specimen is positive, and the catheter culture becomes positive four hours sooner. This supports a catheter source despite a normal exit site."
+    },
+    {
+      "id": "q2128",
+      "selected": "C",
+      "reason": "Reticulocytes recently synthesized hemoglobin with improved iron delivery. Most circulating erythrocytes predate treatment, so pooled indices change more slowly."
+    },
+    {
+      "id": "q2129",
+      "selected": "C",
+      "reason": "Activating inputs remain fixed, but the inhibitory NK receptor loses its self-class-I ligand. The resulting change favors degranulation without antibody or complement."
+    },
+    {
+      "id": "q2130",
+      "selected": "D",
+      "reason": "Unilateral pharyngeal sensation, palatal and laryngeal weakness plus sternocleidomastoid and trapezius deficits implicate cranial nerves IX, X and XI together at the jugular foramen."
+    },
+    {
+      "id": "q2131",
+      "selected": "E",
+      "reason": "Wave I occurs at 1.5 ms in both. The I–III interval is 3.0 ms on the right and 2.0 ms on the left; both III–V intervals are 2.0 ms."
+    },
+    {
+      "id": "q2132",
+      "selected": "C",
+      "reason": "The systemic pressure rise stretches arterial baroreceptors, increasing vagal drive to slow the sinus node. Afferent silencing attenuates that component at the same arterial pressure."
+    },
+    {
+      "id": "q2133",
+      "selected": "D",
+      "reason": "Separation from his mother causes stomach pain and fear of her injury across school and weekends, with avoidance, nightmares and functional impairment for three months."
+    },
+    {
+      "id": "q2134",
+      "selected": "A",
+      "reason": "Relative horizontal displacement of corresponding retinal points conveys stereoscopic depth; disrupting the between-eye pairing removes binocular disparity information despite unchanged monocular cues."
+    },
+    {
+      "id": "q2135",
+      "selected": "A",
+      "reason": "On the actual sagittal T2 image, both lowest mobile nuclei are much darker than the two immediately superior nuclei. This supports reduced proteoglycan-associated hydration."
+    },
+    {
+      "id": "q2136",
+      "selected": "E",
+      "reason": "A hyperkeratotic plantar lesion interrupting skin lines with discrete bleeding capillary points on paring and pain with lateral squeeze is a plantar wart."
+    },
+    {
+      "id": "q2137",
+      "selected": "A",
+      "reason": "Compression in the third web space causes a click and reproduces radiation to the adjacent third and fourth toes. This implicates the common plantar digital nerve in Morton neuroma."
+    },
+    {
+      "id": "q2138",
+      "selected": "A",
+      "reason": "Vitamin C deficiency impairs production of normal collagen-containing osteoid. Mineralized growth cartilage can persist as dense lines beside rarefied bone, with fragile vessels producing subperiosteal hemorrhage."
+    },
+    {
+      "id": "q2139",
+      "selected": "C",
+      "reason": "Region B in the schematic drains directly from the anterior RV to the right atrium. It lacks a route for early retrograde coronary sinus tracer, unlike region A."
+    },
+    {
+      "id": "q2140",
+      "selected": "B",
+      "reason": "At day 3 about one third of the initial label remains on olive oil versus nearly one half on saturated fat. With similar apoB entry and steady state, a greater fractional removal rate supports a smaller apoB pool."
+    },
+    {
+      "id": "q2141",
+      "selected": "A",
+      "reason": "Equal inhibition by the preformed active derivative eliminates target sensitivity as the explanation. The parent compound must be activated by CoA conjugation more readily in liver."
+    },
+    {
+      "id": "q2142",
+      "selected": "B",
+      "reason": "A concealed left-lateral accessory pathway can conduct retrogradely during orthodromic AVRT while failing to preexcite the ventricle in sinus rhythm. A premature ventricular beat can thus reset the atrium despite a refractory His bundle."
+    },
+    {
+      "id": "q2143",
+      "selected": "C",
+      "reason": "After ischemic acute tubular injury, filtration may recover before tubular salt/water reclamation and concentration. This produces polyuria and potassium loss during recovery."
+    },
+    {
+      "id": "q2144",
+      "selected": "E",
+      "reason": "Severe obesity, obstructive sleep apnea and persistent daytime hypercapnia with chronic compensation, after exclusion of alternatives, identify obesity hypoventilation syndrome."
+    },
+    {
+      "id": "q2145",
+      "selected": "C",
+      "reason": "Intake is 1 L and urine volume 0.5 L. The excreted 0.5 × (280+28) = 154 mEq of sodium plus potassium offsets the infused 154 mEq, leaving 0.5 L net water gain to dilute serum sodium."
+    },
+    {
+      "id": "q2146",
+      "selected": "A",
+      "reason": "Low-molecular-weight proteinuria in a boy with hypercalciuric nephrolithiasis and a similarly affected maternal uncle points to failed proximal brush-border uptake of filtered proteins."
+    },
+    {
+      "id": "q2147",
+      "selected": "A",
+      "reason": "The donor airway loses its normal aortic bronchial arterial supply at transplantation even when the pulmonary vessel anastomoses perfuse the graft parenchyma."
+    },
+    {
+      "id": "q2148",
+      "selected": "B",
+      "reason": "The actual left/lower fold contains pale mucin-rich columnar epithelium with retained basal polarity, beside taller, eosinophilic native biliary epithelium. Lack of discrete goblet cells, atypia and invasion support gastric-type metaplasia."
+    },
+    {
+      "id": "q2149",
+      "selected": "C",
+      "reason": "The early tachycardia and increased hematocrit after a sweet drink, with preserved glucose, reflect hyperosmolar transfer of plasma water into the intestinal lumen following pyloric bypass."
+    },
+    {
+      "id": "q2150",
+      "selected": "B",
+      "reason": "The dome of a colonic diverticulum is supplied by a small penetrating vas rectum. Its erosion causes brisk painless arterial bleeding at the site of the visible vessel."
+    },
+    {
+      "id": "q2151",
+      "selected": "A",
+      "reason": "Changes in scrotal size with crying and fluid entering the tunica through the deep ring show communication with the peritoneum, without herniated solid structures."
+    },
+    {
+      "id": "q2152",
+      "selected": "D",
+      "reason": "Selective seminiferous injury reduces inhibin feedback and raises FSH. Functioning Leydig cells keep testosterone normal and maintain feedback on LH."
+    },
+    {
+      "id": "q2153",
+      "selected": "C",
+      "reason": "An upper anterolateral vaginal cyst with ipsilateral renal agenesis fits a Gartner duct cyst from the remnant mesonephric duct."
+    },
+    {
+      "id": "q2154",
+      "selected": "B",
+      "reason": "At 20 minutes, labeled T3 is approximately 7 for propylthiouracil and 25 for methimazole, or 28%. In extrathyroidal hepatic tissue this reflects stronger inhibition of outer-ring deiodination of T4."
+    },
+    {
+      "id": "q2155",
+      "selected": "C",
+      "reason": "The early effect on appearance of oral tracer disappears when matched glucose bypasses the stomach. Delayed gastric emptying is sufficient to explain the reduced early appearance and similar eventual appearance."
+    },
+    {
+      "id": "q2156",
+      "selected": "C",
+      "reason": "Plasma carnitine is 3 versus 40 µmol/L, yet the child excretes 48% versus 2% of the filtered load. Inappropriate renal wasting identifies impaired proximal reclamation."
+    },
+    {
+      "id": "q2157",
+      "selected": "E",
+      "reason": "Immunosuppression, chronic cavitary pulmonary infection and brain abscesses plus thin, branching, partially acid-fast filaments support disseminated nocardiosis."
+    },
+    {
+      "id": "q2158",
+      "selected": "C",
+      "reason": "Human cells can generate the precursor and use supplied vitamin C but cannot convert supplied gulonolactone into ascorbate. The missing oxidase produces dietary dependence."
+    },
+    {
+      "id": "q2159",
+      "selected": "E",
+      "reason": "Transient febrile systemic symptoms and accentuation of an existing rash within hours of treatment of secondary syphilis fit a Jarisch–Herxheimer reaction."
+    },
+    {
+      "id": "q2160",
+      "selected": "D",
+      "reason": "The graphic gives +8 with SE 2 and −4 with SE 4. Inverse-variance weights are 1/4 and 1/16. The weighted mean is (4×8−4)/5 = 5.6 points."
+    },
+    {
+      "id": "q2161",
+      "selected": "D",
+      "reason": "Scaling all scores by ten changes the raw difference from 2 to 20 and the pooled SD from 4 to 40; the standardized difference remains 0.5."
+    },
+    {
+      "id": "q2162",
+      "selected": "C",
+      "reason": "Confirmed heterozygous sickle trait is a lifelong genotype; it does not progress to sickle cell disease. This directly answers the father and supports discussion of implications."
+    },
+    {
+      "id": "q2163",
+      "selected": "B",
+      "reason": "A median describes the survival distribution of comparable patients and does not supply this patient’s date of death. The response also invites discussion of a personally important milestone."
+    },
+    {
+      "id": "q2164",
+      "selected": "B",
+      "reason": "Entrainment and distractibility are positive signs of an involuntary functional tremor. Their presence supports explaining the mechanism and potential for retraining without implying intentional production."
+    }
+  ]
+}
