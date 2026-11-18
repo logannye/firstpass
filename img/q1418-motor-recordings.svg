@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="477" height="201" viewBox="0 0 477 201" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="477" height="201" fill="#fff"/>
+<text x="260" y="19" text-anchor="middle" font-size="14" font-weight="bold">Motor-unit activity during one voluntary contraction</text>
+<text x="79" y="58" text-anchor="end" font-size="11">Total force</text>
+<path d="M93 71L303 36L340.5 36" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<text x="80" y="105" text-anchor="end" font-size="11">Unit X</text>
+<text x="80" y="138" text-anchor="end" font-size="11">Unit Y</text>
+<line x1="93" y1="103" x2="340.5" y2="103" stroke="#000" stroke-width="0.8"/>
+<line x1="120.8" y1="93" x2="120.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="144.8" y1="93" x2="144.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="163.5" y1="93" x2="163.5" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="180.8" y1="93" x2="180.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="196.5" y1="93" x2="196.5" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="211.5" y1="93" x2="211.5" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="225.8" y1="93" x2="225.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="239.3" y1="93" x2="239.3" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="252" y1="93" x2="252" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="264.8" y1="93" x2="264.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="276.8" y1="93" x2="276.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="288.8" y1="93" x2="288.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="300.8" y1="93" x2="300.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="312.8" y1="93" x2="312.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="324.8" y1="93" x2="324.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<line x1="336.8" y1="93" x2="336.8" y2="109" stroke="#000" stroke-width="1.2"/>
+<text x="412" y="106" text-anchor="middle" font-size="11">8 mN</text>
+<line x1="93" y1="136" x2="340.5" y2="136" stroke="#000" stroke-width="0.8"/>
+<line x1="223.5" y1="126" x2="223.5" y2="142" stroke="#000" stroke-width="1.2"/>
+<line x1="247.5" y1="126" x2="247.5" y2="142" stroke="#000" stroke-width="1.2"/>
+<line x1="267.8" y1="126" x2="267.8" y2="142" stroke="#000" stroke-width="1.2"/>
+<line x1="286.5" y1="126" x2="286.5" y2="142" stroke="#000" stroke-width="1.2"/>
+<line x1="304.5" y1="126" x2="304.5" y2="142" stroke="#000" stroke-width="1.2"/>
+<line x1="321.8" y1="126" x2="321.8" y2="142" stroke="#000" stroke-width="1.2"/>
+<line x1="338.3" y1="126" x2="338.3" y2="142" stroke="#000" stroke-width="1.2"/>
+<text x="412" y="139" text-anchor="middle" font-size="11">35 mN</text>
+<text x="414" y="69" text-anchor="middle" font-size="10">Isolated</text>
+<text x="414" y="82" text-anchor="middle" font-size="10">twitch force</text>
+<line x1="93" y1="155" x2="340.5" y2="155" stroke="#000" stroke-width="1.5"/>
+<line x1="93" y1="155" x2="93" y2="158" stroke="#000" stroke-width="1.5"/>
+<text x="93" y="170" text-anchor="middle" font-size="10">0</text>
+<line x1="168" y1="155" x2="168" y2="158" stroke="#000" stroke-width="1.5"/>
+<text x="168" y="170" text-anchor="middle" font-size="10">1</text>
+<line x1="243" y1="155" x2="243" y2="158" stroke="#000" stroke-width="1.5"/>
+<text x="243" y="170" text-anchor="middle" font-size="10">2</text>
+<line x1="318" y1="155" x2="318" y2="158" stroke="#000" stroke-width="1.5"/>
+<text x="318" y="170" text-anchor="middle" font-size="10">3</text>
+<text x="217" y="187" text-anchor="middle" font-size="10">Time (s)</text>
+</svg>

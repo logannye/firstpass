@@ -4866,6 +4866,211 @@ function activeX1404() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="421" height="227" viewBox="0 0 421 227" role="img" aria-label="Percent of sampled nuclei with paternal versus maternal X active: unaffected sister 48 versus 52 percent; affected sister 89 versus 11 percent."><rect width="421" height="227" fill="white"/><g fill="#263b48" font-size="13" font-family="Arial,sans-serif"><text x="16" y="26" font-weight="bold" font-size="15">Active X chromosome in individual muscle nuclei</text>' + draw + '<rect x="65" y="182" width="15" height="15" fill="#667e9c"/><text x="88" y="195">Paternal X active</text><rect x="229" y="182" width="15" height="15" fill="#d4dce3"/><text x="252" y="195">Maternal X active</text></g></svg>';
 }
 
+function ligandOccupancy1444() {
+  const b = [text(227, 21, 'Peptides bound to surface class II', {
+      size: 14,
+      bold: true
+    })],
+    x = v => 108 + v * 2.65;
+  for (const [name, v, y] of [['Control', 10, 63], ['Experimental', 85, 112]]) {
+    b.push(text(98, y + 18, name, {
+      size: 11,
+      anchor: 'end'
+    }), rect(x(0), y, x(v) - x(0), 25, {
+      fill: '#555'
+    }), rect(x(v), y, x(100) - x(v), 25, {
+      fill: '#eee'
+    }));
+  }
+  b.push(line(x(0), 151, x(100), 151));
+  for (const t of [0, 25, 50, 75, 100]) b.push(line(x(t), 151, x(t), 155), text(x(t), 167, String(t), {
+    size: 10
+  }));
+  b.push(text(240, 184, 'Percentage of complexes', {
+    size: 11
+  }), rect(110, 197, 12, 10, {
+    fill: '#555',
+    w: 1
+  }), text(128, 206, 'CLIP', {
+    size: 10,
+    anchor: 'start'
+  }), rect(202, 197, 12, 10, {
+    fill: '#eee',
+    w: 1
+  }), text(220, 206, 'Other peptides', {
+    size: 10,
+    anchor: 'start'
+  }));
+  return doc(413, 222, b);
+}
+function inputResponse1444() {
+  const b = [text(218, 18, 'Membrane response to equal current pulses', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 67 + t * 3,
+    y = v => 149 - (v + 70) * 7;
+  b.push(line(67, 57, 67, 150), line(67, 149, 367, 149), text(13, 106, 'Potential (mV)', {
+    rotate: -90,
+    size: 11
+  }));
+  for (const v of [-70, -65, -60]) b.push(line(64, y(v), 67, y(v)), text(59, y(v) + 3, String(v), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const [a, tau, d] of [[10, 6, undefined], [4, 2.4, '4 3']]) {
+    const pts = [];
+    for (let t = 0; t <= 100; t++) {
+      const v = t < 15 ? 0 : t < 75 ? a * (1 - Math.exp(-(t - 15) / tau)) : a * Math.exp(-(t - 75) / tau);
+      pts.push([x(t), y(-70 + v)]);
+    }
+    b.push(path(pts, {
+      w: 2,
+      dash: d
+    }));
+  }
+  b.push(line(x(15), 164, x(75), 164, {
+    w: 3
+  }), text(201, 178, 'Injected current on', {
+    size: 10
+  }), line(76, 191, 101, 191), text(105, 194, 'Baseline', {
+    size: 10,
+    anchor: 'start'
+  }), line(196, 191, 221, 191, {
+    dash: '4 3'
+  }), text(225, 194, 'Channel activated', {
+    size: 10,
+    anchor: 'start'
+  }));
+  return doc(402, 211, b);
+}
+
+function recruitment1444() {
+  const b = [text(260, 19, 'Motor-unit activity during one voluntary contraction', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 93 + 75 * t;
+  b.push(text(79, 58, 'Total force', {
+    size: 11,
+    anchor: 'end'
+  }), path([[x(0), 71], [x(2.8), 36], [x(3.3), 36]], {
+    w: 2
+  }), text(80, 105, 'Unit X', {
+    size: 11,
+    anchor: 'end'
+  }), text(80, 138, 'Unit Y', {
+    size: 11,
+    anchor: 'end'
+  }));
+  for (const [y, t, l] of [[103, [.37, .69, .94, 1.17, 1.38, 1.58, 1.77, 1.95, 2.12, 2.29, 2.45, 2.61, 2.77, 2.93, 3.09, 3.25], '8 mN'], [136, [1.74, 2.06, 2.33, 2.58, 2.82, 3.05, 3.27], '35 mN']]) {
+    b.push(line(x(0), y, x(3.3), y, {
+      w: .8
+    }));
+    for (const v of t) b.push(line(x(v), y - 10, x(v), y + 6, {
+      w: 1.2
+    }));
+    b.push(text(412, y + 3, l, {
+      size: 11
+    }));
+  }
+  b.push(text(414, 69, 'Isolated', {
+    size: 10
+  }), text(414, 82, 'twitch force', {
+    size: 10
+  }), line(x(0), 155, x(3.3), 155));
+  for (const t of [0, 1, 2, 3]) b.push(line(x(t), 155, x(t), 158), text(x(t), 170, String(t), {
+    size: 10
+  }));
+  b.push(text(217, 187, 'Time (s)', {
+    size: 10
+  }));
+  return doc(477, 201, b);
+}
+function firstPass1444() {
+  const b = [text(239, 19, 'First-pass temperature changes', {
+    size: 14,
+    bold: true
+  })];
+  for (const [i, area, tag] of [[0, .60, 'State 1'], [1, .40, 'State 2']]) {
+    const x = t => 54 + 205 * i + 15 * t,
+      y = v => 145 - 310 * v;
+    b.push(line(x(0), 48, x(0), 145), line(x(0), 145, x(10), 145), text(x(5), 41, tag, {
+      size: 12,
+      bold: true
+    }));
+    const pts = [];
+    for (let j = 0; j <= 200; j++) {
+      const t = j / 20,
+        u = Math.max(0, t - .8);
+      pts.push([x(t), y(area * u * u * Math.exp(-u) / 2)]);
+    }
+    b.push(path([[x(0), 145], ...pts, [x(10), 145]], {
+      close: true,
+      fill: '#d8d8d8',
+      w: 1.3
+    }), text(x(5), 163, 'Area ' + area.toFixed(2) + ' °C·s', {
+      size: 11
+    }));
+    for (const v of [0, .15, .30]) b.push(line(x(0) - 3, y(v), x(0), y(v)), text(x(0) - 6, y(v) + 3, v.toFixed(2), {
+      size: 8,
+      anchor: 'end'
+    }));
+  }
+  b.push(text(223, 184, 'Horizontal scale 0–10 seconds in both panels', {
+    size: 10
+  }), text(11, 100, '|ΔT| (°C)', {
+    size: 10,
+    rotate: -90
+  }));
+  return doc(438, 196, b);
+}
+function electricalStrip1444() {
+  const b = [text(233, 19, 'Single-lead electrocardiogram', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 34 + t * 59,
+    xy = [];
+  for (let j = 0; j <= 670; j++) {
+    const t = j / 100,
+      p = t % 1,
+      i = Math.floor(t),
+      amp = i % 2 === 0 ? 59 : 26,
+      g = (m, s) => Math.exp(-((p - m) ** 2) / (2 * s * s));
+    xy.push([x(t), 103 - (4 * g(.14, .034) - .10 * amp * g(.25, .013) + amp * g(.285, .013) - .20 * amp * g(.32, .019) + 6 * g(.57, .06))]);
+  }
+  b.push(path(xy, {
+    w: 1.6
+  }), line(x(0), 126, x(6.7), 126));
+  for (let i = 0; i < 7; i++) b.push(line(x(i), 126, x(i), 130), text(x(i), 142, String(i), {
+    size: 10
+  }));
+  b.push(text(228, 161, 'Time (s)', {
+    size: 11
+  }));
+  return doc(461, 174, b);
+}
+
+function ductPermeability1444() {
+  const groups = [['Initial segment', 1, 1.1], ['Terminal segment', 1, 4.6]];
+  const bars = groups.map(([n, a, b], i) => {
+    const x = 105 + i * 138;
+    return [[a, '#ced8e0'], [b, '#587691']].map(([h, c], j) => '<rect x="' + (x + j * 34) + '" y="' + (177 - h * 23) + '" width="27" height="' + h * 23 + '" fill="' + c + '"/>').join('') + '<text x="' + (x + 30) + '" y="198" text-anchor="middle">' + n + '</text>';
+  }).join('');
+  const ticks = [0, 1, 2, 3, 4, 5].map(t => '<path d="M59 ' + (177 - t * 23) + 'h282" stroke="#dfE4e8"/><text x="51" y="' + (181 - t * 23) + '" text-anchor="end">' + t + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="417" height="250" viewBox="0 0 417 250" role="img" aria-label="Relative urea permeability in initial and terminal inner medullary collecting ducts, before and after hormone: initial 1 to 1.1, terminal 1 to 4.6."><rect width="417" height="250" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#233d4a"><text x="17" y="21" font-weight="bold" font-size="15">Inner medullary collecting duct segments</text><text x="17" y="43">Relative urea permeability</text>' + ticks + bars + '<rect x="64" y="220" width="14" height="13" fill="#ced8e0"/><text x="85" y="231">Before hormone</text><rect x="217" y="220" width="14" height="13" fill="#587691"/><text x="238" y="231">After hormone</text></g></svg>';
+}
+
+function haplotypes1444() {
+  const row = (y, label, marker1, marker2) => '<text x="15" y="' + (y + 4) + '">' + label + '</text><path d="M175 ' + y + 'h205" stroke="#567387" stroke-width="2"/>' + [marker1, marker2].map((v, i) => '<circle cx="' + (223 + i * 117) + '" cy="' + y + '" r="9" fill="' + (v ? '#486d8a' : 'white') + '" stroke="#486d8a" stroke-width="2"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="442" height="261" viewBox="0 0 442 261" role="img" aria-label="Person A has both variants on homolog 1 and neither on homolog 2. Person B has variant 1 on homolog 1 and variant 2 on homolog 2."><rect width="442" height="261" fill="white"/><g fill="#263b48" font-family="Arial,sans-serif" font-size="13"><text x="15" y="23" font-size="15" font-weight="bold">Alleles on individual chromosome copies</text><text x="223" y="50" text-anchor="middle">Site 1</text><text x="340" y="50" text-anchor="middle">Site 2</text>' + row(75, 'Person A, copy 1', 1, 1) + row(106, 'Person A, copy 2', 0, 0) + row(151, 'Person B, copy 1', 1, 0) + row(181, 'Person B, copy 2', 0, 1) + '<circle cx="91" cy="226" r="7" fill="#486d8a"/><text x="107" y="231">Variant</text><circle cx="242" cy="226" r="7" fill="white" stroke="#486d8a" stroke-width="2"/><text x="259" y="231">Reference base</text></g></svg>';
+}
+function factorialArms1444() {
+  const box = (x, y, txt, k) => '<rect x="' + x + '" y="' + y + '" width="124" height="53" rx="3" fill="' + k + '" stroke="#6d8091"/><text x="' + (x + 62) + '" y="' + (y + 31) + '" text-anchor="middle">' + txt + '/100 events</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="427" height="226" viewBox="0 0 427 226" role="img" aria-label="Each group has 100 participants. Events: no A or B 18, no A plus B 14, A without B 12, and A plus B 8."><rect width="427" height="226" fill="white"/><g fill="#273c49" font-family="Arial,sans-serif" font-size="13"><text x="18" y="24" font-size="15" font-weight="bold">One-year outcomes by treatment assignment</text><text x="182" y="61" text-anchor="middle">Without B</text><text x="318" y="61" text-anchor="middle">With B</text><text x="20" y="111">Without A</text><text x="20" y="171">With A</text>' + box(121, 79, 18, '#e9edf0') + box(257, 79, 14, '#e4ebef') + box(121, 139, 12, '#e4ebef') + box(257, 139, 8, '#dfe7eb') + '</g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -5055,6 +5260,14 @@ export const FIGURES = {
   'q1370-middle-ear-recordings.svg': tympanogram1404,
   'q1380-ventricular-cycle.svg': rectangularCycle1404,
   'q1398-muscle-cell-sampling.svg': activeX1404,
+  'q1406-surface-complexes.svg': ligandOccupancy1444,
+  'q1411-pulse-recordings.svg': inputResponse1444,
+  'q1418-motor-recordings.svg': recruitment1444,
+  'q1419-dilution-recordings.svg': firstPass1444,
+  'q1422-rhythm-recording.svg': electricalStrip1444,
+  'q1425-duct-permeability.svg': ductPermeability1444,
+  'q1438-allele-map.svg': haplotypes1444,
+  'q1440-trial-arms.svg': factorialArms1444,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

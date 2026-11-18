@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="402" height="211" viewBox="0 0 402 211" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="402" height="211" fill="#fff"/>
+<text x="218" y="18" text-anchor="middle" font-size="14" font-weight="bold">Membrane response to equal current pulses</text>
+<line x1="67" y1="57" x2="67" y2="150" stroke="#000" stroke-width="1.5"/>
+<line x1="67" y1="149" x2="367" y2="149" stroke="#000" stroke-width="1.5"/>
+<text x="13" y="106" text-anchor="middle" font-size="11" transform="rotate(-90 13 106)">Potential (mV)</text>
+<line x1="64" y1="149" x2="67" y2="149" stroke="#000" stroke-width="1.5"/>
+<text x="59" y="152" text-anchor="end" font-size="10">-70</text>
+<line x1="64" y1="114" x2="67" y2="114" stroke="#000" stroke-width="1.5"/>
+<text x="59" y="117" text-anchor="end" font-size="10">-65</text>
+<line x1="64" y1="79" x2="67" y2="79" stroke="#000" stroke-width="1.5"/>
+<text x="59" y="82" text-anchor="end" font-size="10">-60</text>
+<path d="M67 149L70 149L73 149L76 149L79 149L82 149L85 149L88 149L91 149L94 149L97 149L100 149L103 149L106 149L109 149L112 149L115 138.3L118 129.2L121 121.5L124 114.9L127 109.4L130 104.8L133 100.8L136 97.5L139 94.6L142 92.2L145 90.2L148 88.5L151 87L154 85.8L157 84.7L160 83.9L163 83.1L166 82.5L169 82L172 81.5L175 81.1L178 80.8L181 80.5L184 80.3L187 80.1L190 79.9L193 79.8L196 79.7L199 79.6L202 79.5L205 79.4L208 79.3L211 79.3L214 79.2L217 79.2L220 79.2L223 79.1L226 79.1L229 79.1L232 79.1L235 79.1L238 79.1L241 79.1L244 79L247 79L250 79L253 79L256 79L259 79L262 79L265 79L268 79L271 79L274 79L277 79L280 79L283 79L286 79L289 79L292 79L295 89.7L298 98.8L301 106.5L304 113.1L307 118.6L310 123.2L313 127.2L316 130.5L319 133.4L322 135.8L325 137.8L328 139.5L331 141L334 142.2L337 143.3L340 144.1L343 144.9L346 145.5L349 146L352 146.5L355 146.9L358 147.2L361 147.5L364 147.7L367 147.9" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round"/>
+<path d="M67 149L70 149L73 149L76 149L79 149L82 149L85 149L88 149L91 149L94 149L97 149L100 149L103 149L106 149L109 149L112 149L115 139.5L118 133.2L121 129L124 126.3L127 124.5L130 123.3L133 122.5L136 122L139 121.7L142 121.4L145 121.3L148 121.2L151 121.1L154 121.1L157 121.1L160 121L163 121L166 121L169 121L172 121L175 121L178 121L181 121L184 121L187 121L190 121L193 121L196 121L199 121L202 121L205 121L208 121L211 121L214 121L217 121L220 121L223 121L226 121L229 121L232 121L235 121L238 121L241 121L244 121L247 121L250 121L253 121L256 121L259 121L262 121L265 121L268 121L271 121L274 121L277 121L280 121L283 121L286 121L289 121L292 121L295 130.5L298 136.8L301 141L304 143.7L307 145.5L310 146.7L313 147.5L316 148L319 148.3L322 148.6L325 148.7L328 148.8L331 148.9L334 148.9L337 148.9L340 149L343 149L346 149L349 149L352 149L355 149L358 149L361 149L364 149L367 149" fill="none" stroke="#000" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<line x1="112" y1="164" x2="292" y2="164" stroke="#000" stroke-width="3"/>
+<text x="201" y="178" text-anchor="middle" font-size="10">Injected current on</text>
+<line x1="76" y1="191" x2="101" y2="191" stroke="#000" stroke-width="1.5"/>
+<text x="105" y="194" text-anchor="start" font-size="10">Baseline</text>
+<line x1="196" y1="191" x2="221" y2="191" stroke="#000" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="225" y="194" text-anchor="start" font-size="10">Channel activated</text>
+</svg>

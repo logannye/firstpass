@@ -11230,5 +11230,325 @@
   "diagnosis": "Reconsidering an existing DNR order before planned anesthesia",
   "concept": "Elicit procedure-specific resuscitation preferences and document an agreed perioperative plan rather than assuming the existing order has an automatic effect",
   "asks": "physician response"
+ },
+ {
+  "id": "q1405",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Timing of folate status measurements",
+  "concept": "Distinguish a rapid serum response to restored dietary folate from the slower response of the circulating erythrocyte pool",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1406",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "HLA-DM and class II peptide exchange",
+  "concept": "Localize retained invariant-chain fragment on abundant surface class II to impaired HLA-DM-mediated peptide exchange",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1407",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hereditary dysfibrinogenemia",
+  "concept": "Distinguish qualitative fibrinogen dysfunction from quantitative deficiency using paired antigen and clot-based measurements",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1408",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Postnatal rubella with arthralgia",
+  "concept": "Distinguish acquired rubella from other febrile exanthems using distribution of adenopathy, rash evolution and adult joint symptoms",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1409",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Inhibitory Fc feedback in B-cell signaling",
+  "concept": "Infer inhibition from simultaneous ligation of the B-cell antigen receptor and the inhibitory IgG Fc receptor",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1410",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary precursor of neural docosahexaenoic acid",
+  "concept": "Identify the essential omega-3 precursor whose carbon chain can be elongated and desaturated to form DHA",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1411",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Shunting inhibition near the resting membrane potential",
+  "concept": "Infer increased membrane conductance from a smaller voltage deflection to the same injected current with unchanged resting voltage",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1412",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Antipsychotic-induced akathisia",
+  "concept": "Distinguish a newly emerging generalized inner restlessness after increased dopamine blockade from mood symptoms or other movement disorders",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1413",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Vascular compromise during subfalcine herniation",
+  "concept": "Identify the displaced brain structure when under-falx mass effect compromises the medial frontal circulation",
+  "asks": "localization"
+ },
+ {
+  "id": "q1414",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mechanical basis of near accommodation",
+  "concept": "Infer falling zonular tension and increased lens curvature from an intact near response",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1415",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Kerion due to inflammatory tinea capitis",
+  "concept": "Distinguish inflammatory invasion of scalp hairs by a dermatophyte from a bacterial collection or noninfectious alopecia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1416",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Posterior tibial tendon dysfunction causing acquired flatfoot",
+  "concept": "Localize a painful flexible collapsing arch with loss of active hindfoot inversion on heel rise",
+  "asks": "localization"
+ },
+ {
+  "id": "q1417",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Net calcium balance during a controlled dietary intervention",
+  "concept": "Distinguish apparent intestinal absorption from net body retention after accounting for fecal and urinary calcium losses",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1418",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Orderly recruitment of motor units",
+  "concept": "Infer relative motor neuron input resistance from earlier recruitment of a small-twitch unit during a force ramp",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1419",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Relative cardiac output by thermodilution",
+  "concept": "Derive the ratio of cardiac outputs from the inverse ratio of first-pass thermodilution curve areas at identical indicator dose",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1420",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reduced arterial pulsatility during continuous-flow left ventricular assistance",
+  "concept": "Explain preserved organ perfusion despite a weak pulse when much of left ventricular output bypasses intermittent aortic valve opening",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1421",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Feedback suppression of endogenous synthesis by dietary cholesterol",
+  "concept": "Identify the regulated mevalonate-producing step when dietary cholesterol lowers isotope-measured endogenous synthesis",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1422",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Cardiac motion producing electrical alternans",
+  "concept": "Distinguish alternating electrical amplitude with a large effusion from intermittent conduction block or ectopic ventricular depolarization",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1423",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Autosomal dominant tubulointerstitial kidney disease due to UMOD",
+  "concept": "Recognize familial bland chronic kidney disease with early hyperuricemia caused by reduced fractional urate excretion",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1424",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Effective downstream pressure in a zone 2 pulmonary vascular bed",
+  "concept": "Use independent changes in arterial, alveolar and venous pressures to identify the effective perfusion gradient of a partially compressed pulmonary vessel",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q1425",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective urea permeability in the terminal collecting duct",
+  "concept": "Interpret two normalized permeability responses and quantify the change in outward urea flux with the gradient held fixed",
+  "asks": "paired physiology"
+ },
+ {
+  "id": "q1426",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Bronchogenic cyst with central airway compression",
+  "concept": "Diagnose a mediastinal developmental foregut cyst from a carinal location and a wall containing respiratory-type epithelium, smooth muscle, glands and cartilage",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1427",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Sulfur amino acids as a dietary fixed-acid source",
+  "concept": "Identify a change in dietary amino acid composition from coupled urinary sulfate and net acid excretion at constant total protein and electrolyte intake",
+  "asks": "nutrient metabolism"
+ },
+ {
+  "id": "q1428",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cryptosporidial cholangiopathy in advanced HIV infection",
+  "concept": "Recognize biliary involvement by an intestinal opportunistic infection from prolonged diarrhea, small acid-fast oocysts, papillary stenosis and cholestasis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1429",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Colipase in pancreatic digestion of dietary triglyceride",
+  "concept": "Infer loss of the cofactor enabling pancreatic lipase to act at a bile-salt-coated lipid interface from preserved soluble-substrate activity and rescue with purified cofactor",
+  "asks": "nutrient digestion"
+ },
+ {
+  "id": "q1430",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Interstitial cells of Cajal and gastrointestinal slow waves",
+  "concept": "Distinguish loss of intrinsic slow-wave generation from intact smooth-muscle excitability and enteric neural signaling",
+  "asks": "cell identification"
+ },
+ {
+  "id": "q1431",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Fetal hepatic bypass through the ductus venosus",
+  "concept": "Trace oxygenated placental venous return into the inferior vena cava through the fetal vessel bypassing hepatic sinusoids",
+  "asks": "fetal circulation"
+ },
+ {
+  "id": "q1432",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Myometrial invasion in an endometrial carcinoma specimen",
+  "concept": "Distinguish myometrium from adjacent gland-bearing mucosa in a genuine uterine section and identify the significance of malignant glands infiltrating the muscle",
+  "asks": "paired histopathology"
+ },
+ {
+  "id": "q1433",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ovarian development in Müllerian agenesis",
+  "concept": "Explain functioning ovaries in a 46,XX patient lacking a uterus by the separate embryologic origin of gonadal tissue",
+  "asks": "developmental origin"
+ },
+ {
+  "id": "q1434",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Adrenal zona reticularis in isolated premature adrenarche",
+  "concept": "Localize isolated early androgen effects with prepubertal gonadotropins and no estrogenization to adrenal reticularis maturation",
+  "asks": "endocrine localization"
+ },
+ {
+  "id": "q1435",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Placental vasopressinase in transient gestational diabetes insipidus",
+  "concept": "Use late gestational onset, preserved desmopressin response and postpartum resolution to distinguish accelerated vasopressin degradation from renal resistance",
+  "asks": "endocrine mechanism"
+ },
+ {
+  "id": "q1436",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Glycemic load of ordinary portions",
+  "concept": "Use grams of available carbohydrate and glycemic index to compare glycemic loads when portions differ",
+  "asks": "nutrient calculation"
+ },
+ {
+  "id": "q1437",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Hepatosplenic schistosomiasis causing portal hypertension",
+  "concept": "Recognize chronic intestinal schistosomiasis from preserved hepatocellular synthetic function, periportal fibrosis and characteristic stool eggs",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q1438",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phasing two pathogenic variants in a recessive enzyme disorder",
+  "concept": "Distinguish biallelic loss from two variants on one chromosome by tracing individual homologs in two samples",
+  "asks": "allele interpretation"
+ },
+ {
+  "id": "q1439",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Infusion kinetics when distribution volume increases at constant clearance",
+  "concept": "Predict an unchanged plateau with a slower approach when volume doubles and both infusion rate and clearance remain fixed",
+  "asks": "paired pharmacokinetic changes"
+ },
+ {
+  "id": "q1440",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Marginal effect in a balanced factorial trial",
+  "concept": "Pool factorial groups by presence of the specified treatment to estimate the prespecified marginal absolute risk reduction",
+  "asks": "trial calculation"
+ },
+ {
+  "id": "q1441",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Attenuation after independent symmetric binary exposure misclassification",
+  "concept": "Compute how symmetric mixing of equally sized exposed and unexposed groups changes an estimated risk ratio",
+  "asks": "direction of bias"
+ },
+ {
+  "id": "q1442",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Helping a parent communicate cancer news to a school-age child",
+  "concept": "Elicit a child’s existing understanding and the parent’s concerns before planning an honest age-appropriate explanation",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1443",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Restoring hearing access before judging comprehension",
+  "concept": "Respond to apparent misunderstanding in a hard-of-hearing adult by adjusting communication and then assessing understanding directly",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1444",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Supporting adjustment to a new ostomy",
+  "concept": "Explore body-image distress and agree on a manageable first step toward ostomy care while maintaining the patient’s agency",
+  "asks": "physician response"
  }
 ]

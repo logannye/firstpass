@@ -873,6 +873,22 @@
       "origin": "Own work of the uploader, as declared on Wikimedia Commons",
       "originUrl": null,
       "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
+    },
+    {
+      "file": "img/q1432-uterine-wall.jpg",
+      "sha256": "e2ef1d18b19282b448ef68ef35ad9af277642a0c5b41f922a03e22a788dd4460",
+      "bytes": 259449,
+      "width": 980,
+      "height": 733,
+      "group": "cc0",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "Mikael Häggström, MD",
+      "commonsTitle": "File:Myometrium versus endometrial stroma versus endometrial polyp stroma - lower magnification.jpg",
+      "commonsPage": "https://commons.wikimedia.org/wiki/File:Myometrium_versus_endometrial_stroma_versus_endometrial_polyp_stroma_-_lower_magnification.jpg",
+      "origin": "Own work of the uploader, as declared on Wikimedia Commons",
+      "originUrl": null,
+      "changes": "Resized and re-encoded as JPEG for the exhibit viewer."
     }
   ]
 }
