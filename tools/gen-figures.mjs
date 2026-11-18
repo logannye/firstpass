@@ -10198,6 +10198,244 @@ function clinics2764() {
   return s + '<circle cx="88" cy="184" r="5.5" fill="#29586b"/><text x="99" y="188">Selected</text><circle cx="209" cy="184" r="5.5" stroke="#29586b" fill="white"/><text x="220" y="188">Not selected</text></g></svg>';
 }
 
+function storedCells2804() {
+  const b = [text(257, 23, 'Oxygen equilibrium in labeled donor cells', {
+      bold: true,
+      size: 16
+    })],
+    X = v => 68 + 4.2 * v,
+    Y = v => 245 - 1.78 * v;
+  for (const v of [0, 25, 50, 75, 100]) b.push(line(X(0), Y(v), X(90), Y(v), {
+    stroke: '#d7d7d7',
+    w: 1
+  }), text(X(0) - 8, Y(v) + 4, v, {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(line(X(0), Y(0), X(90), Y(0)), line(X(0), Y(0), X(0), Y(100)), text(19, 154, 'Oxygen saturation (%)', {
+    rotate: -90,
+    size: 12
+  }), text(252, 285, 'Oxygen tension (mm Hg)', {
+    size: 12
+  }));
+  for (const v of [0, 10, 20, 30, 40, 50, 60, 70, 80, 90]) b.push(line(X(v), Y(0), X(v), Y(0) + 5, {
+    w: 1
+  }), text(X(v), Y(0) + 18, v, {
+    size: 10
+  }));
+  for (const [p50, stroke, dash] of [[19, '#11516f', undefined], [26, '#844a28', '6 4']]) {
+    const pts = [];
+    for (let p = 0; p <= 90; p += 1) pts.push([X(p), Y(100 * Math.pow(p, 2.75) / (Math.pow(p50, 2.75) + Math.pow(p, 2.75)))]);
+    b.push(path(pts, {
+      stroke,
+      w: 2.4,
+      dash
+    }), circle(X(p50), Y(50), 3, {
+      fill: stroke,
+      stroke
+    }), line(X(p50), Y(50) + 4, X(p50), Y(0), {
+      stroke,
+      w: 1,
+      dash: '2 4'
+    }));
+  }
+  b.push(line(103, 45, 132, 45, {
+    stroke: '#11516f'
+  }), text(140, 49, 'Unit', {
+    anchor: 'start',
+    size: 12
+  }), line(224, 45, 253, 45, {
+    stroke: '#844a28',
+    dash: '6 4'
+  }), text(261, 49, 'Recovered at 2 days', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(482, 302, b);
+}
+function rowCue2804() {
+  const b = [text(237, 24, 'Letters correctly reported from the cued row', {
+      size: 15,
+      bold: true
+    })],
+    X = v => 66 + .35 * v,
+    Y = v => 242 - 44 * v;
+  for (let v = 0; v <= 4; v++) b.push(line(X(0), Y(v), X(960), Y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(X(0) - 9, Y(v) + 4, v, {
+    size: 11,
+    anchor: 'end'
+  }));
+  b.push(line(X(0), Y(4), X(0), Y(0)), line(X(0), Y(0), X(960), Y(0)), text(19, 151, 'Letters (maximum 4)', {
+    rotate: -90,
+    size: 12
+  }), text(241, 282, 'Cue delay after array offset (ms)', {
+    size: 12
+  }));
+  const vals = [[0, 3.6], [100, 3.1], [300, 2.2], [900, 1.4]];
+  b.push(path(vals.map(([x, y]) => [X(x), Y(y)]), {
+    stroke: '#1d6173',
+    w: 2.1
+  }));
+  for (const [x, y] of vals) b.push(circle(X(x), Y(y), 4, {
+    fill: '#1d6173'
+  }), text(X(x) + 8, Y(y) - 9, y.toFixed(1), {
+    size: 11
+  }), line(X(x), Y(0), X(x), Y(0) + 5, {
+    w: 1
+  }), text(X(x), Y(0) + 18, x, {
+    size: 11
+  }));
+  return doc(449, 303, b);
+}
+
+function mitralEquilibration2804() {
+  const b = [text(256, 22, 'Transmitral pressure difference', {
+      size: 15,
+      bold: true
+    })],
+    X = v => 69 + v * .86,
+    Y = v => 237 - v * 10;
+  for (const v of [0, 4, 8, 12, 16]) b.push(line(X(0), Y(v), X(420), Y(v), {
+    stroke: '#ddd',
+    w: 1
+  }), text(X(0) - 8, Y(v) + 4, v, {
+    size: 11,
+    anchor: 'end'
+  }));
+  for (const v of [0, 100, 200, 300, 400]) b.push(line(X(v), Y(0), X(v), Y(0) + 5, {
+    w: 1
+  }), text(X(v), Y(0) + 18, v, {
+    size: 11
+  }));
+  b.push(line(X(0), Y(16.5), X(0), Y(0)), line(X(0), Y(0), X(420), Y(0)), text(16, 145, 'Pressure gradient (mm Hg)', {
+    rotate: -90,
+    size: 12
+  }), text(252, 278, 'Time after valve opening (ms)', {
+    size: 12
+  }));
+  for (const [h, color, dash, label] of [[200, '#195370', undefined, 'I'], [100, '#9b5531', '6 4', 'II']]) {
+    const pts = [];
+    for (let v = 0; v <= 410; v += 5) pts.push([X(v), Y(16 * Math.pow(.5, v / h))]);
+    b.push(path(pts, {
+      stroke: color,
+      dash,
+      w: 2.6
+    }), circle(X(h), Y(8), 3.5, {
+      fill: color,
+      stroke: color
+    }), line(X(h), Y(8) + 5, X(h), Y(0), {
+      stroke: color,
+      w: 1,
+      dash: '2 4'
+    }), text(X(h === 200 ? 345 : 237), Y(16 * Math.pow(.5, (h === 200 ? 345 : 237) / h)) + (h === 200 ? -10 : 16), 'Run ' + label, {
+      size: 12,
+      bold: true
+    }));
+  }
+  return doc(472, 295, b);
+}
+function femoralTiming2804() {
+  const b = [text(250, 24, 'Common femoral venous forward velocity', {
+      size: 15,
+      bold: true
+    })],
+    X = v => 72 + 39 * v;
+  b.push(rect(147, 38, 16, 10, {
+    fill: '#e4ebec',
+    stroke: '#e4ebec'
+  }), text(172, 47, 'Inspiratory phase', {
+    size: 12,
+    anchor: 'start'
+  }));
+  for (const [i, side] of ['Right', 'Left'].entries()) {
+    const y0 = 162 + 139 * i,
+      Y = v => y0 - v * 4.8;
+    for (const start of [1.5, 4.5, 7.5]) b.push(rect(X(start), Y(18), X(1.5) - X(0), Y(0) - Y(18), {
+      fill: '#e4ebec',
+      stroke: '#e4ebec',
+      w: 1
+    }));
+    for (const v of [0, 8, 16]) b.push(line(X(0), Y(v), X(10), Y(v), {
+      stroke: '#ddd',
+      w: 1
+    }), text(X(0) - 7, Y(v) + 4, v, {
+      size: 10,
+      anchor: 'end'
+    }));
+    b.push(line(X(0), Y(18), X(0), Y(0)), line(X(0), Y(0), X(10), Y(0)), text(17, Y(9), side, {
+      size: 12,
+      bold: true
+    }), text(X(0), Y(18) - 8, 'cm/s', {
+      size: 10,
+      anchor: 'start'
+    }));
+    const pts = [];
+    for (let t = 0; t <= 10; t += .03) {
+      const v = i ? 7 + .15 * Math.cos(t * 9) : 9 + 5.8 * Math.cos((t - .75) * Math.PI * 2 / 3);
+      pts.push([X(t), Y(v)]);
+    }
+    b.push(path(pts, {
+      stroke: '#1c526b',
+      w: 2.2
+    }));
+    for (const v of [0, 2, 4, 6, 8, 10]) b.push(line(X(v), Y(0), X(v), Y(0) + 4, {
+      w: 1
+    }), text(X(v), Y(0) + 16, v, {
+      size: 10
+    }));
+  }
+  b.push(text(266, 340, 'Time (s)', {
+    size: 12
+  }));
+  return doc(493, 353, b);
+}
+
+function arouse2786() {
+  const traces = [[-10, -12, -9, -11, -13], [-27, -24, -28, -26, -25]],
+    colors = ['#315f76', '#a65b35'];
+  let art = '';
+  const x = v => 68 + v * 67,
+    y = v => 56 - v * 4.2;
+  [0, -10, -20, -30].forEach(n => art += '<path d="M52 ' + y(n) + 'H363" stroke="#d6dfe2"/><text x="44" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>');
+  traces.forEach((vals, k) => {
+    vals.forEach((v, i) => {
+      let px = x(i) + (k ? 6 : -6),
+        py = y(v);
+      art += k ? '<rect x="' + (px - 3.8) + '" y="' + (py - 3.8) + '" width="7.6" height="7.6" fill="' + colors[k] + '"/>' : '<circle cx="' + px + '" cy="' + py + '" r="4.2" fill="' + colors[k] + '"/>';
+    });
+  });
+  for (let i = 0; i < 5; i++) art += '<text x="' + x(i) + '" y="205" text-anchor="middle">' + (i + 1) + '</text>';
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 259" width="400" height="259"><rect width="400" height="259" fill="white"/><g font-family="Arial,sans-serif" font-size="13" fill="#283e49"><text x="200" y="23" text-anchor="middle" font-weight="bold">Last obstructed breath before EEG arousal</text><text x="54" y="44">Epiglottic pressure (cm H₂O)</text>' + art + '<path d="M52 56V183h311" fill="none" stroke="#3b505a"/><text x="200" y="224" text-anchor="middle">Event number</text><circle cx="101" cy="242" r="4" fill="#315f76"/><text x="110" y="246">Person H</text><rect x="237" y="238" width="8" height="8" fill="#a65b35"/><text x="251" y="246">Person J</text></g></svg>';
+}
+function duration2790() {
+  const x = t => 49 + t * 3.3,
+    y = v => 190 - v * 1.42;
+  let a = '';
+  [0, 25, 50, 75, 100].forEach(n => {
+    a += '<path d="M49 ' + y(n) + 'h317" stroke="' + (n === 50 ? '#71848e' : '#d9e1e4') + '" stroke-dasharray="' + (n === 50 ? '4 3' : '') + '"/><text x="42" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>';
+  });
+  [0, 12, 24, 36, 48, 60, 72, 84, 96].forEach(n => a += '<text x="' + x(n) + '" y="209" text-anchor="middle">' + n + '</text>');
+  [24, 60].forEach((h, i) => {
+    const pts = [];
+    for (let t = 0; t <= 96; t += 2) pts.push(x(t) + ',' + y(100 * Math.pow(.5, t / h)));
+    a += '<polyline points="' + pts.join(' ') + '" fill="none" stroke="' + ['#315e75', '#a25c36'][i] + '" stroke-width="3" stroke-dasharray="' + ['', '6 3'][i] + '"/>';
+  });
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 259" width="400" height="259"><rect width="400" height="259" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#283e4a"><text x="200" y="24" text-anchor="middle">Plasma concentration (% of initial sample)</text>' + a + '<path d="M49 46V190h317" stroke="#405661" fill="none"/><text x="205" y="228" text-anchor="middle">Hours after initial sample</text><path d="M67 246h24" stroke="#315e75" stroke-width="3"/><text x="96" y="250">Trace X</text><path d="M238 246h24" stroke="#a25c36" stroke-width="3" stroke-dasharray="6 3"/><text x="267" y="250">Trace Y</text></g></svg>';
+}
+
+function choices2804() {
+  const y = t => 175 - 75 * t;
+  let s = '<svg xmlns="http://www.w3.org/2000/svg" width="394" height="230" viewBox="0 0 394 230"><rect width="394" height="230" fill="white"/><g font-family="Arial,sans-serif" font-size="11" fill="#283d45"><text x="12" y="19" font-size="15" font-weight="bold">Digestible amino acids per gram of protein</text><rect x="70" y="27" width="12" height="9" fill="#265f79"/><text x="86" y="36">Source V</text><rect x="161" y="27" width="12" height="9" fill="#ad7139"/><text x="177" y="36">Source W</text>';
+  [0, .5, 1, 1.5].forEach(v => s += '<path d="M52 ' + y(v) + ' H374" stroke="' + (v === 1 ? '#677983' : '#dce2e6') + '" stroke-dasharray="' + (v === 1 ? '4,3' : 'none') + '"/><text x="47" y="' + (y(v) + 3) + '" text-anchor="end">' + v.toFixed(1) + '</text>');
+  [[.50, 1.40], [1.50, .70]].forEach((set, j) => set.forEach((v, k) => {
+    const x = 88 + 143 * j + 39 * k;
+    s += '<rect x="' + x + '" y="' + y(v) + '" width="32" height="' + (175 - y(v)) + '" fill="' + (k ? '#ad7139' : '#265f79') + '"/><text x="' + (x + 16) + '" y="' + (y(v) - 5) + '" text-anchor="middle">' + v.toFixed(2) + '</text>';
+  }));
+  return s + '<path d="M52 53 V175 H374" stroke="#344952" fill="none"/><text x="125" y="194" text-anchor="middle">Lysine</text><text x="267" y="194" text-anchor="middle">Methionine + cysteine</text><text x="199" y="217" text-anchor="middle">1.00 = target amount per gram of protein</text><text transform="translate(15 114) rotate(-90)" text-anchor="middle">Fraction of target</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -10605,6 +10843,13 @@ export const FIGURES = {
   'q2752-pelvic-section.svg': pelvis2752,
   'q2758-repair-capacity.svg': repair2764,
   'q2761-clinic-rosters.svg': clinics2764,
+  'q2768-tagged-cells.svg': storedCells2804,
+  'q2770-row-report.svg': rowCue2804,
+  'q2779-pressure-traces.svg': mitralEquilibration2804,
+  'q2781-femoral-flow.svg': femoralTiming2804,
+  'q2786-pressure-events.svg': arouse2786,
+  'q2790-concentration-times.svg': duration2790,
+  'q2799-protein-pattern.svg': choices2804,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

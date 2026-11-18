@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="472" height="295" viewBox="0 0 472 295" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="472" height="295" fill="#fff"/>
+<text x="256" y="22" text-anchor="middle" font-size="15" font-weight="bold">Transmitral pressure difference</text>
+<line x1="69" y1="237" x2="430.2" y2="237" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="241" text-anchor="end" font-size="11">0</text>
+<line x1="69" y1="197" x2="430.2" y2="197" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="201" text-anchor="end" font-size="11">4</text>
+<line x1="69" y1="157" x2="430.2" y2="157" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="161" text-anchor="end" font-size="11">8</text>
+<line x1="69" y1="117" x2="430.2" y2="117" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="121" text-anchor="end" font-size="11">12</text>
+<line x1="69" y1="77" x2="430.2" y2="77" stroke="#ddd" stroke-width="1"/>
+<text x="61" y="81" text-anchor="end" font-size="11">16</text>
+<line x1="69" y1="237" x2="69" y2="242" stroke="#000" stroke-width="1"/>
+<text x="69" y="255" text-anchor="middle" font-size="11">0</text>
+<line x1="155" y1="237" x2="155" y2="242" stroke="#000" stroke-width="1"/>
+<text x="155" y="255" text-anchor="middle" font-size="11">100</text>
+<line x1="241" y1="237" x2="241" y2="242" stroke="#000" stroke-width="1"/>
+<text x="241" y="255" text-anchor="middle" font-size="11">200</text>
+<line x1="327" y1="237" x2="327" y2="242" stroke="#000" stroke-width="1"/>
+<text x="327" y="255" text-anchor="middle" font-size="11">300</text>
+<line x1="413" y1="237" x2="413" y2="242" stroke="#000" stroke-width="1"/>
+<text x="413" y="255" text-anchor="middle" font-size="11">400</text>
+<line x1="69" y1="72" x2="69" y2="237" stroke="#000" stroke-width="1.5"/>
+<line x1="69" y1="237" x2="430.2" y2="237" stroke="#000" stroke-width="1.5"/>
+<text x="16" y="145" text-anchor="middle" font-size="12" transform="rotate(-90 16 145)">Pressure gradient (mm Hg)</text>
+<text x="252" y="278" text-anchor="middle" font-size="12">Time after valve opening (ms)</text>
+<path d="M69 77L73.3 79.7L77.6 82.5L81.9 85.1L86.2 87.7L90.5 90.3L94.8 92.8L99.1 95.3L103.4 97.7L107.7 100.1L112 102.5L116.3 104.8L120.6 107L124.9 109.3L129.2 111.5L133.5 113.6L137.8 115.7L142.1 117.8L146.4 119.9L150.7 121.9L155 123.9L159.3 125.8L163.6 127.7L167.9 129.6L172.2 131.4L176.5 133.3L180.8 135L185.1 136.8L189.4 138.5L193.7 140.2L198 141.9L202.3 143.5L206.6 145.1L210.9 146.7L215.2 148.2L219.5 149.8L223.8 151.3L228.1 152.7L232.4 154.2L236.7 155.6L241 157L245.3 158.4L249.6 159.7L253.9 161.1L258.2 162.4L262.5 163.6L266.8 164.9L271.1 166.1L275.4 167.4L279.7 168.6L284 169.7L288.3 170.9L292.6 172L296.9 173.1L301.2 174.2L305.5 175.3L309.8 176.4L314.1 177.4L318.4 178.4L322.7 179.4L327 180.4L331.3 181.4L335.6 182.4L339.9 183.3L344.2 184.2L348.5 185.1L352.8 186L357.1 186.9L361.4 187.8L365.7 188.6L370 189.4L374.3 190.2L378.6 191.1L382.9 191.8L387.2 192.6L391.5 193.4L395.8 194.1L400.1 194.9L404.4 195.6L408.7 196.3L413 197L417.3 197.7L421.6 198.4" fill="none" stroke="#195370" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="241" cy="157" r="3.5" fill="#195370" stroke="#195370" stroke-width="1.5"/>
+<line x1="241" y1="162" x2="241" y2="237" stroke="#195370" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="365.7" y="178.6" text-anchor="middle" font-size="12" font-weight="bold">Run I</text>
+<path d="M69 77L73.3 82.5L77.6 87.7L81.9 92.8L86.2 97.7L90.5 102.5L94.8 107L99.1 111.5L103.4 115.7L107.7 119.9L112 123.9L116.3 127.7L120.6 131.4L124.9 135L129.2 138.5L133.5 141.9L137.8 145.1L142.1 148.2L146.4 151.3L150.7 154.2L155 157L159.3 159.7L163.6 162.4L167.9 164.9L172.2 167.4L176.5 169.7L180.8 172L185.1 174.2L189.4 176.4L193.7 178.4L198 180.4L202.3 182.4L206.6 184.2L210.9 186L215.2 187.8L219.5 189.4L223.8 191.1L228.1 192.6L232.4 194.1L236.7 195.6L241 197L245.3 198.4L249.6 199.7L253.9 200.9L258.2 202.2L262.5 203.4L266.8 204.5L271.1 205.6L275.4 206.7L279.7 207.7L284 208.7L288.3 209.7L292.6 210.6L296.9 211.5L301.2 212.4L305.5 213.2L309.8 214L314.1 214.8L318.4 215.6L322.7 216.3L327 217L331.3 217.7L335.6 218.3L339.9 219L344.2 219.6L348.5 220.2L352.8 220.8L357.1 221.3L361.4 221.8L365.7 222.4L370 222.9L374.3 223.3L378.6 223.8L382.9 224.3L387.2 224.7L391.5 225.1L395.8 225.5L400.1 225.9L404.4 226.3L408.7 226.6L413 227L417.3 227.3L421.6 227.7" fill="none" stroke="#9b5531" stroke-width="2.6" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<circle cx="155" cy="157" r="3.5" fill="#9b5531" stroke="#9b5531" stroke-width="1.5"/>
+<line x1="155" y1="162" x2="155" y2="237" stroke="#9b5531" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="272.8" y="222" text-anchor="middle" font-size="12" font-weight="bold">Run II</text>
+</svg>
