@@ -1,0 +1,259 @@
+{
+  "range": [
+    1365,
+    1404
+  ],
+  "reviewedRevision": "64c71c3a486bdcce699ed828dc69389afe8bd671",
+  "reviewedAt": "2026-11-18T12:13:32Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "07c15a279368f1b7e098087ead46a74f8f560ae93437b6b611bff5d87cfa5af9",
+  "sourceChecks": {
+    "total": 233,
+    "printedFirstAidPage": 133,
+    "caseOrSupplementalSource": 100
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 59,
+    "quartiles": [
+      72,
+      98,
+      123
+    ],
+    "maximum": 145,
+    "optionMedian": 3,
+    "choices": {
+      "4": 8,
+      "5": 31,
+      "6": 1
+    },
+    "figures": 5,
+    "tables": 2,
+    "labs": 3,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 2,
+    "originalDrawings": 3
+  },
+  "blindReview": [
+    {
+      "id": "q1365",
+      "selected": "B",
+      "reason": "Obligatory volumes are 180/600 = 0.30 L and 300/600 = 0.50 L. Their difference is 200 mL."
+    },
+    {
+      "id": "q1366",
+      "selected": "B",
+      "reason": "Longstanding erosive seropositive arthritis, splenomegaly, and persistent severe neutropenia with no expanded clonal large granular lymphocyte population are characteristic of Felty syndrome."
+    },
+    {
+      "id": "q1367",
+      "selected": "C",
+      "reason": "The neonatal Fc receptor binds endocytosed IgG at acidic endosomal pH, rescues it from lysosomes, and releases it at the cell surface."
+    },
+    {
+      "id": "q1368",
+      "selected": "B",
+      "reason": "Factor XIIIa links adjacent fibrin molecules covalently. Plasmin digestion leaves the linked D domains that the assay detects."
+    },
+    {
+      "id": "q1369",
+      "selected": "B",
+      "reason": "Rabbit exposure through injured skin followed by an ulcer with draining-basin lymphadenitis fits ulceroglandular tularemia."
+    },
+    {
+      "id": "q1370",
+      "selected": "A",
+      "reason": "Traumatic conductive hearing loss and the high-admittance left peak at normal peak pressure support a discontinuous ossicular chain."
+    },
+    {
+      "id": "q1371",
+      "selected": "A",
+      "reason": "Her fixed conviction that an almost identical impostor replaced a familiar person is Capgras delusion. Face recognition is preserved."
+    },
+    {
+      "id": "q1372",
+      "selected": "B",
+      "reason": "Postsynaptic depolarization relieves the voltage-dependent Mg²⁺ block of the NMDA channel, allowing calcium entry when glutamate is bound."
+    },
+    {
+      "id": "q1373",
+      "selected": "C",
+      "reason": "480/60 = 8 mg niacin equivalents from tryptophan, plus 7 mg preformed niacin gives 15 mg."
+    },
+    {
+      "id": "q1374",
+      "selected": "D",
+      "reason": "Delayed burning pain and allodynia after abrupt contralateral face-and-body sensory loss localize to the right ventral posterior thalamus."
+    },
+    {
+      "id": "q1375",
+      "selected": "B",
+      "reason": "Delayed pain and loosening after shoulder arthroplasty with little systemic inflammation support an indolent prosthetic joint infection. Recovery of the same anaerobic gram-positive rod from multiple independent deep specimens points to Cutibacterium acnes."
+    },
+    {
+      "id": "q1376",
+      "selected": "E",
+      "reason": "Loss of active extension with an intact infrapatellar tendon, suprapatellar defect, and patella baja points to quadriceps tendon rupture."
+    },
+    {
+      "id": "q1377",
+      "selected": "B",
+      "reason": "After a distal thumb UCL tear, the displaced ligament can lie superficial to the adductor aponeurosis, preventing approximation of the torn surfaces."
+    },
+    {
+      "id": "q1378",
+      "selected": "D",
+      "reason": "The measured ratio is 1.8/2 = 0.90. The carbohydrate fraction of oxygen uptake is (0.90−0.70)/(1.00−0.70), about two-thirds."
+    },
+    {
+      "id": "q1379",
+      "selected": "D",
+      "reason": "The micrograph shows an eccentric plaque with a fibrous layer between the lumen and lipid core. Medial smooth muscle cells can migrate into the intima and produce collagen in that cap."
+    },
+    {
+      "id": "q1380",
+      "selected": "C",
+      "reason": "The pressure–volume loop encloses (110−10) × (130−50) = 8,000 mm Hg·mL."
+    },
+    {
+      "id": "q1381",
+      "selected": "C",
+      "reason": "Replacing cis oleic acid with industrial trans fat increases LDL and lowers HDL in the displayed column order."
+    },
+    {
+      "id": "q1382",
+      "selected": "D",
+      "reason": "The concentration ratio is four. Marker conservation means one quarter of filtered water remains, so 75% was reabsorbed."
+    },
+    {
+      "id": "q1383",
+      "selected": "A",
+      "reason": "Closing capacity exceeds supine FRC, so dependent small airways begin closing during tidal expiration before end expiration."
+    },
+    {
+      "id": "q1384",
+      "selected": "B",
+      "reason": "Neutralizing anti-GM-CSF antibodies impair alveolar macrophage surfactant clearance. Milky lavage with extracellular PAS-positive material identifies autoimmune alveolar proteinosis."
+    },
+    {
+      "id": "q1385",
+      "selected": "B",
+      "reason": "Mixing 20 mL/dL oxygenated end-capillary blood and 12 mL/dL venous blood gives 18 mL/dL arterial blood when (20−18)/(20−12) = 0.25 of total flow is shunted."
+    },
+    {
+      "id": "q1386",
+      "selected": "C",
+      "reason": "Water-triggered flank pain, intermittent pelvicalyceal dilation with a nondilated ureter, and delayed pelvic washout localize obstruction to the ureteropelvic junction."
+    },
+    {
+      "id": "q1387",
+      "selected": "E",
+      "reason": "A pork-associated outbreak with terminal ileitis and mesenteric adenitis mimicking appendicitis strongly favors Yersinia enterocolitica."
+    },
+    {
+      "id": "q1388",
+      "selected": "B",
+      "reason": "The mucosa-covered intraluminal mass has a pale lobulated fatty core on the histology. It functions as a mechanical lead point for intermittent colonic intussusception."
+    },
+    {
+      "id": "q1389",
+      "selected": "B",
+      "reason": "Free fructose is absorbed, whereas intact fructan reaches the ileostomy. Human small-intestinal enzymes have limited ability to cleave the beta-2,1 bonds in inulin."
+    },
+    {
+      "id": "q1390",
+      "selected": "B",
+      "reason": "A dependent intraperitoneal recess immediately behind the cervix is the rectouterine pouch, reached through the posterior vaginal fornix."
+    },
+    {
+      "id": "q1391",
+      "selected": "C",
+      "reason": "Attachment of the gubernaculum to the developing uterus separates its ovarian portion from its distal portion. The former becomes the ovarian ligament, and the latter becomes the round ligament of the uterus."
+    },
+    {
+      "id": "q1392",
+      "selected": "A",
+      "reason": "As fasting insulin falls, lipolysis releases fatty acids from maternal adipose triglycerides. Their delivery to the liver supplies substrate for beta oxidation and ketone synthesis."
+    },
+    {
+      "id": "q1393",
+      "selected": "C",
+      "reason": "Oral estrogen stimulates hepatic cortisol-binding globulin synthesis, raising total cortisol while steady-state free cortisol can remain normal."
+    },
+    {
+      "id": "q1394",
+      "selected": "A",
+      "reason": "Clearing retained placental tissue permits progesterone withdrawal, enabling secretory activation in the presence of prolactin."
+    },
+    {
+      "id": "q1395",
+      "selected": "B",
+      "reason": "A platform-specific serum signal that disappears with heterophile blocking, despite negative urine and a negative alternate immunoassay, supports interference by serum immunoglobulin."
+    },
+    {
+      "id": "q1396",
+      "selected": "D",
+      "reason": "Conversion of formiminoglutamate to glutamate requires tetrahydrofolate as the acceptor of its one-carbon group. Increased urinary formiminoglutamate and a folate-poor diet fit this deficiency."
+    },
+    {
+      "id": "q1397",
+      "selected": "D",
+      "reason": "Distant sterile superficial blisters, mucosal sparing, toxin-associated granular-layer splitting, and a localized nasal staphylococcal source favor scalded skin syndrome."
+    },
+    {
+      "id": "q1398",
+      "selected": "C",
+      "reason": "The affected sister has the paternal X active in 89% of sampled muscle nuclei. With the variant inherited on that chromosome, most nuclei have inactivated the functioning maternal X."
+    },
+    {
+      "id": "q1399",
+      "selected": "B",
+      "reason": "Higher parent exposure with lower N-acetyl metabolite exposure and comparable disposition of administered metabolite point to reduced parent acetylation."
+    },
+    {
+      "id": "q1400",
+      "selected": "D",
+      "reason": "Expected deaths = 800×0.005 + 200×0.030 = 10. The observed-to-expected mortality ratio is 15/10 = 1.50."
+    },
+    {
+      "id": "q1401",
+      "selected": "A",
+      "reason": "The 30 A-only and 10 B-only results are discordant matched pairs and supply the directional counts."
+    },
+    {
+      "id": "q1402",
+      "selected": "C",
+      "reason": "Offering the quieter room now and asking about preferred changes supports the patient’s stated wish to proceed and lets the patient direct accommodations."
+    },
+    {
+      "id": "q1403",
+      "selected": "D",
+      "reason": "Patient and physician can agree to record the discussion under the stated policy. Permission, the option to pause, and the written summary address the patient’s preference."
+    },
+    {
+      "id": "q1404",
+      "selected": "C",
+      "reason": "The patient’s DNR order calls for perioperative reconsideration with the patient and team, including acceptable interventions, documentation and when the prior order resumes."
+    }
+  ]
+}
