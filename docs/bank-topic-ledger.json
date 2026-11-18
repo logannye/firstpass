@@ -18590,5 +18590,325 @@
   "diagnosis": "Concurrent palliative and disease-directed cancer care",
   "concept": "Explain why specialist symptom and goals support can be added while anticancer treatment continues",
   "asks": "best explanation of referral"
+ },
+ {
+  "id": "q2325",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Energy density of complementary foods during infancy",
+  "concept": "Find the minimum dietary energy density needed to fill the gap left by milk given the observed daily volume of complementary food",
+  "asks": "calculation"
+ },
+ {
+  "id": "q2326",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Uracil incorporation in marrow DNA during dietary folate deprivation",
+  "concept": "Localize a nutrient-related nucleotide imbalance using normal uracil excision, elevated DNA uracil and rescue through thymidine salvage",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2327",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Kikuchi-Fujimoto disease",
+  "concept": "Identify febrile cervical necrotizing histiocytic lymphadenitis with karyorrhectic debris and few neutrophils after testing for infection and lupus",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2328",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Clonal hematopoiesis without cytopenia or overt marrow neoplasia",
+  "concept": "Use lineage and variant allele fraction with normal counts to distinguish an acquired blood-forming clone from constitutional variation or a diagnosed malignancy",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2329",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Unfractionated heparin activity with a prolonged baseline aPTT",
+  "concept": "Identify a phospholipid-independent calibrated measure of heparin activity in a patient whose aPTT was already prolonged by a lupus anticoagulant",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2330",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Varicella-zoster virus cerebral vasculopathy",
+  "concept": "Link delayed multifocal ischemia after ophthalmic zoster to an intrathecal antiviral antibody response despite negative late CSF viral DNA",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2331",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbamazepine autoinduction",
+  "concept": "Distinguish an accelerating drug clearance over the first weeks of repeated treatment from pharmacodynamic tolerance, poor adherence or lower absorption",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q2332",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Short-lived presynaptic facilitation",
+  "concept": "Use changes in a second evoked response and direct postsynaptic controls to distinguish transient increased transmitter release from summation and receptor sensitization",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2333",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Primary hemifacial spasm",
+  "concept": "Distinguish unilateral paroxysmal contractions spanning upper and lower facial nerve territories from bilateral blepharospasm, myokymia and postparalytic synkinesis",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q2334",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Formalin dissolution of urate crystals in a tophus",
+  "concept": "Infer a fixation effect from a split biopsy with residual needle-shaped spaces in a formalin-fixed portion and preserved negatively birefringent needles in an alcohol-fixed portion",
+  "asks": "interpretation"
+ },
+ {
+  "id": "q2335",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dermatophytid reaction accompanying tinea pedis",
+  "concept": "Explain a sterile bilateral vesicular hand eruption that parallels inflammatory tinea at a distant site",
+  "asks": "cutaneous immune mechanism"
+ },
+ {
+  "id": "q2336",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Energy absorbed by cortical bone before failure",
+  "concept": "Read load versus displacement to distinguish total fracture work from elastic stiffness and peak force in two geometry-matched bone specimens",
+  "asks": "bone material mechanics"
+ },
+ {
+  "id": "q2337",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Post-traumatic myositis ossificans",
+  "concept": "Distinguish maturing heterotopic bone in a resolving post-traumatic muscle mass from a malignant osteoid-producing neoplasm using the direction of maturation",
+  "asks": "soft tissue lesion diagnosis"
+ },
+ {
+  "id": "q2338",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ventriculoatrial reentry involving a dual-chamber pacemaker",
+  "concept": "Determine why extending the interval in which the atrial channel ignores events after a paced ventricular beat interrupts a tracked reentrant loop",
+  "asks": "cardiac electrical circuit"
+ },
+ {
+  "id": "q2339",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Aortic perivalvular abscess causing new atrioventricular block",
+  "concept": "Localize an invasive complication of aortic valve infection from a changing PR interval and new high-grade AV block",
+  "asks": "endocarditis complication"
+ },
+ {
+  "id": "q2340",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Systolic descent of the tricuspid annulus and jugular venous pressure",
+  "concept": "Identify the mechanical contribution to falling right atrial pressure while the closed tricuspid annulus moves toward the apex",
+  "asks": "cardiac cycle mechanics"
+ },
+ {
+  "id": "q2341",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Reverse rate dependence of ventricular repolarization prolongation",
+  "concept": "Identify the agent profile with a larger increase in action potential duration during slower pacing relative to its same-rate baseline",
+  "asks": "interpretation of paced measurements"
+ },
+ {
+  "id": "q2342",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Legionella pneumonia missed by conventional urinary antigen testing",
+  "concept": "Interpret a negative conventional urine test and a concordantly positive broader respiratory assay and culture using their different organism coverage",
+  "asks": "interpretation of diagnostic microbiology"
+ },
+ {
+  "id": "q2343",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Recipient-driven recurrence of IgA nephropathy in a kidney allograft",
+  "concept": "Interpret new mesangial IgA deposits in an initially deposit-free transplanted kidney as evidence for pathogenic factors circulating in the recipient",
+  "asks": "transplant disease mechanism"
+ },
+ {
+  "id": "q2344",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Hyperchloremic acidosis in an intestinal urinary reservoir",
+  "concept": "Predict systemic acid-base consequences of prolonged urine contact with an ileal reservoir from intestinal solute exchange",
+  "asks": "epithelial transport"
+ },
+ {
+  "id": "q2345",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Peritoneal sodium sieving during glucose-driven dialysis",
+  "concept": "Read paired early dwell sodium curves and identify aquaporin-mediated water transport that transiently dilutes dialysate relative to plasma",
+  "asks": "membrane transport interpretation"
+ },
+ {
+  "id": "q2346",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Selective intrapulmonary effect of inhaled nitric oxide",
+  "concept": "Explain different oxygenation responses to inhaled and intravenous pulmonary vasodilation when several lung regions receive little ventilation",
+  "asks": "ventilation-perfusion mechanism"
+ },
+ {
+  "id": "q2347",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Caroli disease",
+  "concept": "Diagnose congenital communicating saccular dilatations of the intrahepatic biliary tree from the distribution and vascular structures within dilated ducts",
+  "asks": "biliary imaging diagnosis"
+ },
+ {
+  "id": "q2348",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Type 1 gastric neuroendocrine tumors in autoimmune corpus atrophy",
+  "concept": "Identify the proliferating gastric neuroendocrine cell and its normal mediator after chronically elevated gastrin in an acid-deficient stomach",
+  "asks": "cell of origin and mediator"
+ },
+ {
+  "id": "q2349",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Quantitative clearance of a protein into the gut",
+  "concept": "Use simultaneous serum concentration and complete timed fecal output to distinguish plasma protein loss despite similar or lower spot stool concentrations",
+  "asks": "intestinal protein balance"
+ },
+ {
+  "id": "q2350",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Consumptive hypothyroidism associated with infantile hepatic hemangiomas",
+  "concept": "Infer excessive hormone inactivation in an infant with extensive hemangioma burden, high reverse T3 and unusually high replacement requirements",
+  "asks": "thyroid hormone metabolism"
+ },
+ {
+  "id": "q2351",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "First-pass hepatic extraction of endogenous insulin",
+  "concept": "Explain a selective rise in peripheral insulin with stable secretion after pancreatic venous blood is diverted around the liver",
+  "asks": "portal hormone handling"
+ },
+ {
+  "id": "q2352",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Autonomous ovarian follicular cyst causing peripheral precocious puberty",
+  "concept": "Recognize a transient ovarian source of estrogen using suppressed stimulated LH and parallel regression of a cyst and estrogenization",
+  "asks": "source of early pubertal changes"
+ },
+ {
+  "id": "q2353",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Breast-specific regulation of milk synthesis",
+  "concept": "Distinguish local regulation of ongoing milk synthesis by degree of milk removal from systemic release of milk-ejection or lactogenic hormones",
+  "asks": "lactation physiology"
+ },
+ {
+  "id": "q2354",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Steady-state serum creatinine decline in early pregnancy",
+  "concept": "Relate stable daily creatinine excretion to greater measured GFR and a lower steady plasma concentration during early gestation",
+  "asks": "renal adaptation to pregnancy"
+ },
+ {
+  "id": "q2355",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary provitamin A conversion in hypothyroidism",
+  "concept": "Interpret matched carotenoid and preformed vitamin tracer results to localize the difference in net retinoid appearance",
+  "asks": "nutrient processing"
+ },
+ {
+  "id": "q2356",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Phase-specific serologic response in acute Q fever",
+  "concept": "Interpret paired phase-II and phase-I Coxiella IgG results in a patient recovering from a febrile hepatitis",
+  "asks": "interpret paired serum samples"
+ },
+ {
+  "id": "q2357",
+  "system": "multisystem",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Parenchymal neurocysticercosis",
+  "concept": "Identify an infection causing brain cysts with eccentric scoleces plus calcified lesions in a patient with focal seizures",
+  "asks": "most likely diagnosis"
+ },
+ {
+  "id": "q2358",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Manganese-dependent mitochondrial superoxide dismutase",
+  "concept": "Use compartment-specific loss of superoxide dismutation to identify an omitted dietary trace element",
+  "asks": "trace element requirement"
+ },
+ {
+  "id": "q2359",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Developmental change in conjugation of acetaminophen",
+  "concept": "Use reciprocal glucuronide and sulfate recovery at usual doses to infer the differing developmental contributions of two conjugation routes",
+  "asks": "developmental pharmacology"
+ },
+ {
+  "id": "q2360",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Detectable versus important change on a patient-reported measure",
+  "concept": "Compare individual changes with a stable-person repeatability band and an independently defined meaningful improvement threshold",
+  "asks": "interpret individual score changes"
+ },
+ {
+  "id": "q2361",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Error control with repeated interim efficacy analyses",
+  "concept": "Choose a prospectively specified group-sequential boundary to maintain a trial-wide false-positive probability over cumulative interim analyses",
+  "asks": "design an interim stopping rule"
+ },
+ {
+  "id": "q2362",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Cervical screening and access to progestin-only contraception",
+  "concept": "Address an overdue cervical screen separately from continuation of medically appropriate oral contraception",
+  "asks": "best response"
+ },
+ {
+  "id": "q2363",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Change of principal surgeon before an elective operation",
+  "concept": "Explain an unexpected substitution, the available alternatives and the need for the patient’s decision before sedation",
+  "asks": "best surgical team response"
+ },
+ {
+  "id": "q2364",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Responding to family distress about reduced appetite near death",
+  "concept": "Support a capable dying patient’s preferences about intake while helping the family offer comfort without pressure",
+  "asks": "best clinician response"
  }
 ]

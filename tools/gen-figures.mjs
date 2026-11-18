@@ -8377,6 +8377,86 @@ function ordinalGrades2320() {
   return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 218" width="520" height="218"><rect width="520" height="218" fill="white"/><g fill="#284655" font-family="Arial,sans-serif" font-size="13">' + g + '<text x="260" y="207" text-anchor="middle">Rows: reviewer 1 grades</text></g></svg>';
 }
 
+function pairedSynaptic2364() {
+  const body = [],
+    x = ms => 69 + 1.41 * ms,
+    y = ratio => 207 - 81 * ratio;
+  body.push(text(240, 22, 'Peak currents after paired axonal stimuli', {
+    bold: true,
+    size: 15
+  }));
+  for (const value of [0, 0.5, 1.0, 1.5, 2.0]) {
+    body.push(line(x(0), y(value), x(250), y(value), {
+      stroke: value === 1 ? '#777' : '#ddd',
+      dash: value === 1 ? '5 4' : undefined,
+      w: 1
+    }));
+    body.push(text(58, y(value) + 4, value.toFixed(1), {
+      anchor: 'end',
+      size: 12
+    }));
+  }
+  body.push(line(x(0), y(0), x(0), y(2)), line(x(0), y(0), x(250), y(0)), text(19, 127, 'Second / first peak current', {
+    size: 12,
+    rotate: -90
+  }));
+  for (const ms of [0, 25, 50, 100, 150, 200, 250]) {
+    body.push(line(x(ms), y(0), x(ms), y(0) + 4), text(x(ms), 227, String(ms), {
+      size: 11
+    }));
+  }
+  const measured = [[25, 1.8], [50, 1.5], [100, 1.2], [250, 1.0]];
+  body.push(path(measured.map(([ms, ratio]) => [x(ms), y(ratio)]), {
+    w: 2
+  }));
+  for (const [ms, ratio] of measured) body.push(circle(x(ms), y(ratio), 3.5, {
+    stroke: '#222',
+    fill: '#222'
+  }), text(x(ms) + 7, y(ratio) - 9, ratio.toFixed(1), {
+    anchor: 'start',
+    size: 11
+  }));
+  body.push(text(247, 246, 'Interval between stimuli (ms)', {
+    size: 13
+  }));
+  return doc(465, 260, body);
+}
+
+function boneCurves2364() {
+  const x = v => 49 + 44 * v,
+    y = v => 178 - 1.3 * v;
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="355" height="222" viewBox="0 0 355 222"><rect width="355" height="222" fill="white"/><g font-family="Arial,sans-serif" fill="#263c48" font-size="12"><text x="9" y="17" font-size="14" font-weight="bold">Force (N)</text>' + [0, 25, 50, 75, 100].map(q => '<path d="M47 ' + y(q) + ' H323" stroke="#d4dfe3"/><text x="39" y="' + (y(q) + 4) + '" text-anchor="end">' + q + '</text>').join('') + '<path d="M49 178 L137 48" stroke="#234674" stroke-width="2.8" fill="none"/><circle cx="137" cy="48" r="3.5" fill="#234674"/><text x="147" y="47" font-weight="bold">R</text><path d="M49 178 L181 87 L313 74" stroke="#653b30" stroke-width="2.8" fill="none" stroke-dasharray="7 3"/><rect x="309" y="70" width="8" height="8" fill="#653b30"/><text x="320" y="72" font-weight="bold">S</text>' + [0, 1, 2, 3, 4, 5, 6].map(q => '<text x="' + x(q) + '" y="195" text-anchor="middle">' + q + '</text>').join('') + '<text x="183" y="216" text-anchor="middle">Displacement (mm)</text></g></svg>';
+}
+function actionDurations2364() {
+  const r = [['U', '60', '300', '315'], ['U', '120', '235', '275'], ['V', '60', '300', '365'], ['V', '120', '235', '250']];
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="360" height="180" viewBox="0 0 360 180"><rect width="360" height="180" fill="white"/><g font-family="Arial,sans-serif" fill="#263a43" font-size="12"><text x="10" y="17" font-size="14" font-weight="bold">Ventricular action potential duration (ms)</text><rect x="7" y="30" width="346" height="27" fill="#e7eff3"/>' + ['Preparation', 'Rate (/min)', 'Before drug', 'After drug'].map((t, i) => '<text x="' + [53, 138, 224, 311][i] + '" y="48" text-anchor="middle">' + t + '</text>').join('') + r.map((a, i) => '<path d="M7 ' + (60 + i * 28) + ' H353" stroke="#d2dee4"/>' + a.map((v, j) => '<text x="' + [53, 138, 224, 311][j] + '" y="' + (79 + i * 28) + '" text-anchor="middle">' + v + '</text>').join('')).join('') + '</g></svg>';
+}
+
+function dwellProfiles2364() {
+  const chart = {
+    x: t => 57 + 2.25 * t,
+    y: n => 173 - (n - 120) * 7.4
+  };
+  const series = (data, solid) => {
+    const pts = data.map(([t, n]) => chart.x(t) + ',' + chart.y(n)).join(' ');
+    return '<polyline points="' + pts + '" stroke="#234876" stroke-width="2.4" ' + (solid ? '' : 'stroke-dasharray="6 3"') + ' fill="none"/>' + data.map(([t, n]) => solid ? '<circle cx="' + chart.x(t) + '" cy="' + chart.y(n) + '" r="3.4" fill="#234876"/>' : '<rect x="' + (chart.x(t) - 3.3) + '" y="' + (chart.y(n) - 3.3) + '" width="6.6" height="6.6" fill="white" stroke="#234876"/>').join('');
+  };
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="365" height="223" viewBox="0 0 365 223"><rect width="365" height="223" fill="white"/><g font-family="Arial,sans-serif" fill="#23373f" font-size="12"><text x="11" y="18" font-size="14" font-weight="bold">Dialysate sodium (mmol/L)</text><path d="M60 35 h22" stroke="#234876" stroke-width="2"/><circle cx="71" cy="35" r="3" fill="#234876"/><text x="87" y="39">Patient M</text><path d="M181 35 h22" stroke="#234876" stroke-width="2" stroke-dasharray="6 3"/><rect x="189" y="32" width="6" height="6" fill="white" stroke="#234876"/><text x="208" y="39">Patient N</text>' + [120, 124, 128, 132, 136].map(n => '<path d="M54 ' + chart.y(n) + ' H334" stroke="#d1dde3"/><text x="48" y="' + (chart.y(n) + 4) + '" text-anchor="end">' + n + '</text>').join('') + series([[0, 132], [30, 131], [60, 131], [120, 132]], true) + series([[0, 132], [30, 127], [60, 124], [120, 127]], false) + [0, 30, 60, 120].map(t => '<text x="' + chart.x(t) + '" y="191" text-anchor="middle">' + t + '</text>').join('') + '<text x="191" y="213" text-anchor="middle">Minutes after filling</text></g></svg>';
+}
+
+function retestChanges2360() {
+  const x = v => 93 + (v + 8) * 17,
+    y = [77, 107, 137];
+  let g = '<rect x="' + x(-6) + '" y="50" width="' + (x(6) - x(-6)) + '" height="105" fill="#e1ebed"/><text x="' + x(-0.8) + '" y="29" text-anchor="middle">95% band in stable patients</text><path d="M' + x(-6) + ' 42V35H' + x(6) + 'V42" fill="none" stroke="#537782"/><path d="M' + x(4) + ' 49V158" stroke="#965c2c" stroke-width="2" stroke-dasharray="5 3"/>';
+  [3, 5, 8].forEach((v, i) => {
+    g += '<text x="12" y="' + (y[i] + 4) + '">Patient ' + 'ABC'[i] + '</text><path d="M' + x(-8) + ' ' + y[i] + 'H' + x(9) + '" stroke="#bbc9ce"/><circle cx="' + x(v) + '" cy="' + y[i] + '" r="5" fill="#32596b"/><text x="' + (x(v) + (i === 0 ? -24 : 9)) + '" y="' + (y[i] - 7) + '">+' + v + '</text>';
+  });
+  for (let v = -8; v <= 8; v += 2) {
+    g += '<path d="M' + x(v) + ' 155v5" stroke="#597079"/><text x="' + x(v) + '" y="177" text-anchor="middle">' + (v > 0 ? '+' + v : v) + '</text>';
+  }
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 427 240" width="427" height="240"><rect width="427" height="240" fill="white"/><g fill="#2c4853" font-family="Arial,sans-serif" font-size="13">' + g + '<text x="236" y="199" text-anchor="middle">Change from baseline (points)</text><path d="M93 222h23" stroke="#965c2c" stroke-width="2" stroke-dasharray="5 3"/><text x="124" y="226">Smallest worthwhile increase</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -8711,6 +8791,11 @@ export const FIGURES = {
   'q2301-arterial-recording.svg': arterialPressure2324,
   'q2305-two-volumes.svg': lungVolumes2305,
   'q2320-grade-pairs.svg': ordinalGrades2320,
+  'q2332-paired-responses.svg': pairedSynaptic2364,
+  'q2336-bending-curves.svg': boneCurves2364,
+  'q2341-paced-duration.svg': actionDurations2364,
+  'q2345-dwell-sodium.svg': dwellProfiles2364,
+  'q2360-retest-changes.svg': retestChanges2360,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

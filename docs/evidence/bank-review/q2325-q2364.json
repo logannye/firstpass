@@ -1,0 +1,259 @@
+{
+  "range": [
+    2325,
+    2364
+  ],
+  "reviewedRevision": "7ba54f426e9587a4e880ad2d132a53350f261373",
+  "reviewedAt": "2026-11-18T18:35:17Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized expansion in batches of 40 through the first total above 3,000, November 18, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "41f453a1fbf549e4e78420d5ff9f46dcf62d0c8010e42b68d808f498a5d376f8",
+  "sourceChecks": {
+    "total": 240,
+    "printedFirstAidPage": 91,
+    "caseOrSupplementalSource": 149
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 55,
+    "quartiles": [
+      72,
+      85,
+      124
+    ],
+    "maximum": 147,
+    "optionMedian": 8.0,
+    "choices": {
+      "5": 30,
+      "4": 5,
+      "6": 5
+    },
+    "figures": 5,
+    "tables": 5,
+    "labs": 1,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 4,
+      "behavioral-nervous": 4,
+      "msk-skin": 4,
+      "cardiovascular": 4,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 6,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 0,
+    "originalDrawings": 5
+  },
+  "blindReview": [
+    {
+      "id": "q2325",
+      "selected": "C",
+      "reason": "The complementary food must provide (700−430)/300 = 0.90 kcal/mL at the stated intake volume."
+    },
+    {
+      "id": "q2326",
+      "selected": "A",
+      "reason": "Folate deficiency impairs thymidylate synthesis from dUMP, increasing the availability of uracil relative to thymine for DNA synthesis; thymidine supplementation bypasses the deficit."
+    },
+    {
+      "id": "q2327",
+      "selected": "C",
+      "reason": "Tender nodes, leukopenia and neutrophil-poor paracortical karyorrhexis bordered by crescentic histiocytes support Kikuchi-Fujimoto lymphadenitis."
+    },
+    {
+      "id": "q2328",
+      "selected": "C",
+      "reason": "An 8% DNMT3A allele fraction restricted to blood lineage with normal counts supports clonal hematopoiesis without evidence of leukemia or cytopenia."
+    },
+    {
+      "id": "q2329",
+      "selected": "B",
+      "reason": "The inhibitor confounds phospholipid-dependent clotting times even before heparin. A UFH-calibrated anti-Xa assay quantifies antithrombin-dependent drug activity."
+    },
+    {
+      "id": "q2330",
+      "selected": "E",
+      "reason": "Delayed multifocal infarction and arterial narrowing after ophthalmic zoster, with intrathecal specific antibody despite negative PCR, support VZV vasculopathy."
+    },
+    {
+      "id": "q2331",
+      "selected": "C",
+      "reason": "The same bioavailability and distribution with shorter terminal half-life imply higher clearance as carbamazepine induces its own hepatic metabolism."
+    },
+    {
+      "id": "q2332",
+      "selected": "A",
+      "reason": "The paired ratio is 1.8 at 25 ms and declines to 1.0 at 250 ms. Receptor responses remain equal, favoring facilitation by residual terminal calcium over vesicle depletion."
+    },
+    {
+      "id": "q2333",
+      "selected": "C",
+      "reason": "Irregular unilateral contractions spread through two facial nerve branches without voluntary triggers or prior palsy. Ipsilateral root-exit compression supports hemifacial spasm."
+    },
+    {
+      "id": "q2334",
+      "selected": "B",
+      "reason": "The negative birefringent needles are monosodium urate, dissolved by formalin and preserved by alcohol."
+    },
+    {
+      "id": "q2335",
+      "selected": "D",
+      "reason": "Sterile contralateral-hand vesicles resolve with treatment of a documented foot dermatophyte, supporting an inflammatory dermatophytid."
+    },
+    {
+      "id": "q2336",
+      "selected": "D",
+      "reason": "Work is the integral of force over displacement. S spans 6 mm and encloses about 330 N·mm, versus 100 N·mm for the steeper R curve."
+    },
+    {
+      "id": "q2337",
+      "selected": "C",
+      "reason": "Following muscle contusion, peripheral mature bone, central maturing fibroblasts and a cortical cleft constitute the zonal evolution of myositis ossificans."
+    },
+    {
+      "id": "q2338",
+      "selected": "D",
+      "reason": "The returning atrial signal is still recorded. Making it refractory prevents the device from using it to time another ventricular stimulus."
+    },
+    {
+      "id": "q2339",
+      "selected": "A",
+      "reason": "New progressive AV block with native aortic endocarditis points to extension beyond the annulus into neighboring conduction tissue."
+    },
+    {
+      "id": "q2340",
+      "selected": "A",
+      "reason": "Downward systolic displacement of the closed valve plane increases right atrial volume capacity and contributes to the x-prime descent."
+    },
+    {
+      "id": "q2341",
+      "selected": "D",
+      "reason": "At 60/min V prolongs by 65 ms versus only 15 ms at 120/min. U shows the opposite dependence."
+    },
+    {
+      "id": "q2342",
+      "selected": "C",
+      "reason": "Conventional urinary antigen testing targets L. pneumophila serogroup 1, so confirmed serogroup 6 lower-airway infection is compatible with the negative urine result."
+    },
+    {
+      "id": "q2343",
+      "selected": "B",
+      "reason": "A clean donor mesangium later develops the same IgA deposits as the native organ, consistent with circulating recipient determinants."
+    },
+    {
+      "id": "q2344",
+      "selected": "A",
+      "reason": "An ileal reservoir exposed to urine takes up chloride and ammonium, producing the hyperchloremic normal-gap acidosis (calculated gap 11)."
+    },
+    {
+      "id": "q2345",
+      "selected": "D",
+      "reason": "N drops from 132 to 124 at 60 minutes whereas M remains near 131. Greater early sodium dilution signifies solute-free water movement through AQP1."
+    },
+    {
+      "id": "q2346",
+      "selected": "C",
+      "reason": "Inhaled NO preferentially reaches ventilated alveoli and dilates neighboring vessels, directing more perfusion toward oxygenated regions despite persistent dependent collapse."
+    },
+    {
+      "id": "q2347",
+      "selected": "A",
+      "reason": "Communicating saccular intrahepatic bile ducts containing traversing portal branches and recurrent cholangitis indicate Caroli disease."
+    },
+    {
+      "id": "q2348",
+      "selected": "C",
+      "reason": "Achlorhydria raises gastrin, which stimulates proliferation of the histamine-secreting corpus ECL cells."
+    },
+    {
+      "id": "q2349",
+      "selected": "D",
+      "reason": "The stools contain 60 and 120 mg/day, equivalent to plasma clearances of 30 and 60 mL/day."
+    },
+    {
+      "id": "q2350",
+      "selected": "A",
+      "reason": "High reverse T3 and high replacement requirements parallel hemangioma burden, implicating excess local inactivating inner-ring deiodination of T4."
+    },
+    {
+      "id": "q2351",
+      "selected": "D",
+      "reason": "Portal diversion reduces first-pass hepatic removal of insulin. Stable C-peptide and independently measured secretion favor an extraction effect."
+    },
+    {
+      "id": "q2352",
+      "selected": "A",
+      "reason": "Transient estrogen exposure, absent pubertal gonadotropin response and involution with disappearance of a follicular cyst support peripheral cyst estrogen secretion."
+    },
+    {
+      "id": "q2353",
+      "selected": "B",
+      "reason": "The within-woman crossover makes the site of faster new synthesis follow greater emptying despite shared systemic hormones, supporting local control."
+    },
+    {
+      "id": "q2354",
+      "selected": "A",
+      "reason": "At steady state excretion still equals generation. Increased clearance allows the same amount to be excreted at a lower plasma creatinine."
+    },
+    {
+      "id": "q2355",
+      "selected": "B",
+      "reason": "Carotene enters circulating particles and preformed retinol is esterified normally. The defect lies in conversion of beta-carotene to the available retinoid precursor."
+    },
+    {
+      "id": "q2356",
+      "selected": "A",
+      "reason": "The convalescent phase II titer rises 32 to 256, eightfold, after compatible illness. The modest phase I titer does not establish an endocardial focus."
+    },
+    {
+      "id": "q2357",
+      "selected": "D",
+      "reason": "Coexisting calcifications and active cysts with an eccentric scolex, seizures and a peripheral nodule favor neurocysticercosis."
+    },
+    {
+      "id": "q2358",
+      "selected": "C",
+      "reason": "The selective mitochondrial deficit is loss of manganese-dependent superoxide dismutase function. Cytosolic Cu/Zn SOD and peroxide reduction are preserved."
+    },
+    {
+      "id": "q2359",
+      "selected": "B",
+      "reason": "A neonate can sulfate acetaminophen relatively well before hepatic glucuronidation reaches adult capacity. That relative immaturity shifts conjugation toward sulfate and away from glucuronide. The agreement of plasma and urine patterns favors a metabolic partitioning change over preferential renal disposal."
+    },
+    {
+      "id": "q2360",
+      "selected": "D",
+      "reason": "The smallest worthwhile change is +4; the upper limit of the stable band is +6. B (+5) meets only the worthwhile threshold, C (+8) exceeds both."
+    },
+    {
+      "id": "q2361",
+      "selected": "B",
+      "reason": "Cumulative analyses offer multiple opportunities for a false benefit signal. Prespecified group-sequential boundaries set the experiment-wide false-positive risk across dependent looks."
+    },
+    {
+      "id": "q2362",
+      "selected": "D",
+      "reason": "Pelvic examination and cervical screening are not prerequisites for maintaining this medically appropriate progestin-only pill, and screening can be offered separately."
+    },
+    {
+      "id": "q2363",
+      "selected": "B",
+      "reason": "The promised principal operator has changed before sedation and the case can wait. The substitute should explain the change and obtain the patient's choice."
+    },
+    {
+      "id": "q2364",
+      "selected": "C",
+      "reason": "Acknowledging the son's caregiving role and the usual loss of appetite while eliciting her preferences allows comfort feeding and company without pressure."
+    }
+  ]
+}
