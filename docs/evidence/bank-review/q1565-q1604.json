@@ -1,0 +1,259 @@
+{
+  "range": [
+    1565,
+    1604
+  ],
+  "reviewedRevision": "0eb10c3c3abdcd556c2a05fd422bd626279fbc92",
+  "reviewedAt": "2026-11-18T13:09:53Z",
+  "reviewer": "FirstPass editorial review (Codex)",
+  "authorization": "Owner-authorized unattended expansion in batches of 40 through the first total above 2,000, November 17, 2026 (Pacific).",
+  "method": "Independent key-hidden solve of the final stem, choices and exhibit. Reviewers did not see the intended answers or explanations. Each explanation was checked against the question and its sources.",
+  "reviewSheetSha256": "cceaa98a08343d72dad0c4daae847ff25de5dc8e8448b8c054b37ad6d56a4885",
+  "sourceChecks": {
+    "total": 236,
+    "printedFirstAidPage": 126,
+    "caseOrSupplementalSource": 110
+  },
+  "profile": {
+    "count": 40,
+    "minimum": 54,
+    "quartiles": [
+      73,
+      86,
+      128
+    ],
+    "maximum": 151,
+    "optionMedian": 5.0,
+    "choices": {
+      "5": 30,
+      "4": 7,
+      "6": 3
+    },
+    "figures": 7,
+    "tables": 3,
+    "labs": 2,
+    "competencies": {
+      "medical-knowledge": 26,
+      "patient-care-diagnosis": 9,
+      "practice-based-learning": 2,
+      "communication": 3
+    },
+    "systems": {
+      "human-development": 1,
+      "blood-immune": 5,
+      "behavioral-nervous": 5,
+      "msk-skin": 4,
+      "cardiovascular": 3,
+      "respiratory-renal": 5,
+      "gastrointestinal": 3,
+      "reproductive-endocrine": 5,
+      "multisystem": 4,
+      "biostat-epi": 2,
+      "social-sciences": 3
+    },
+    "licensedClinicalImages": 1,
+    "originalDrawings": 6
+  },
+  "blindReview": [
+    {
+      "id": "q1565",
+      "selected": "A",
+      "reason": "Heat-sensitive milk esterase cleaves both triglyceride and cholesteryl ester, with the ester reaction strongly stimulated by bile salts."
+    },
+    {
+      "id": "q1566",
+      "selected": "C",
+      "reason": "Almost pure HbC in the child of two HbAC parents, with crystals and mild chronic hemolysis, fits HbCC."
+    },
+    {
+      "id": "q1567",
+      "selected": "A",
+      "reason": "The inappropriately small reticulocyte response and relatively low bilirubin indicate impaired production from Kell-expressing erythroid precursors."
+    },
+    {
+      "id": "q1568",
+      "selected": "C",
+      "reason": "New mucosal bleeding with normal platelet numbers, VWF and clotting times improves after dialysis, implicating uremic platelet dysfunction."
+    },
+    {
+      "id": "q1569",
+      "selected": "D",
+      "reason": "Natural food folate gives 180 DFE and 120/0.6 gives another 200, totaling 380 micrograms."
+    },
+    {
+      "id": "q1570",
+      "selected": "A",
+      "reason": "The transfused O-donor plasma contains antibody against A on circulating recipient red cells."
+    },
+    {
+      "id": "q1571",
+      "selected": "A",
+      "reason": "A febrile kitten exposure followed by optic disc swelling and a delayed macular star is characteristic of Bartonella neuroretinitis."
+    },
+    {
+      "id": "q1572",
+      "selected": "C",
+      "reason": "The equal-amplitude traces have an interaural time difference of roughly 0.4 ms, a low-frequency cue compared by the medial superior olive."
+    },
+    {
+      "id": "q1573",
+      "selected": "B",
+      "reason": "Both lateral and third ventricles are enlarged upstream from the aqueduct, while the fourth remains normal."
+    },
+    {
+      "id": "q1574",
+      "selected": "A",
+      "reason": "The slow near response, tonic redilation and preferential sensitivity to dilute pilocarpine follow postganglionic parasympathetic denervation."
+    },
+    {
+      "id": "q1575",
+      "selected": "C",
+      "reason": "Leaving removes ongoing distress, increasing the future frequency of that escape behavior."
+    },
+    {
+      "id": "q1576",
+      "selected": "D",
+      "reason": "A sharply outlined tender perianal eruption with fissures and painful defecation in an otherwise well child is typical for perianal streptococcal dermatitis."
+    },
+    {
+      "id": "q1577",
+      "selected": "B",
+      "reason": "Repeated impact during a growth spurt with activity-related posterior heel pain on calcaneal squeeze localizes to the calcaneal apophysis."
+    },
+    {
+      "id": "q1578",
+      "selected": "C",
+      "reason": "(0.020−0.010)/5.0 is 0.002 of the pool over two hours, or 0.10% per hour."
+    },
+    {
+      "id": "q1579",
+      "selected": "D",
+      "reason": "With equal volume, muscle A's 4-cm fibers imply twice the physiological cross-sectional area of B's 8-cm fibers and a 2:1 force ratio."
+    },
+    {
+      "id": "q1580",
+      "selected": "D",
+      "reason": "Chronic orthostatic symptoms and a sustained rise of approximately 40 beats/min with preserved blood pressure fit POTS."
+    },
+    {
+      "id": "q1581",
+      "selected": "A",
+      "reason": "Hepatic fructokinase forms fructose 1-phosphate, which aldolase B cleaves into trioses downstream of phosphofructokinase-1."
+    },
+    {
+      "id": "q1582",
+      "selected": "D",
+      "reason": "Closing a low-resistance shunt raises systemic vascular resistance and arterial pressure. Baroreceptor activation increases cardiac vagal output, slowing the sinus rate."
+    },
+    {
+      "id": "q1583",
+      "selected": "B",
+      "reason": "Ongoing bicarbonaturia carries sodium or potassium while volume and chloride depletion keep the urine chloride low."
+    },
+    {
+      "id": "q1584",
+      "selected": "A",
+      "reason": "A quadratic flow–pressure relationship and lower pressure loss at reduced gas density indicate inertial losses in the narrowing."
+    },
+    {
+      "id": "q1585",
+      "selected": "A",
+      "reason": "Clear polygonal tumor cells separated by slender blood-filled vessels in a renal cortical mass favor clear cell renal cell carcinoma. Neutral lipid droplets in the cytoplasm retain Oil Red O on a frozen section and are extracted during routine paraffin processing."
+    },
+    {
+      "id": "q1586",
+      "selected": "A",
+      "reason": "After airway closure, ongoing perfusion removes oxygen from the trapped contents without replacing the gas by ventilation. Poorly absorbed nitrogen normally maintains part of the volume. Nearly pure oxygen can therefore produce faster resorption atelectasis."
+    },
+    {
+      "id": "q1587",
+      "selected": "A",
+      "reason": "Pendrin on the apical surface of beta-intercalated cells exchanges incoming luminal chloride for outgoing cellular bicarbonate."
+    },
+    {
+      "id": "q1588",
+      "selected": "C",
+      "reason": "Large oval acid-fast oocysts in an immunocompromised patient with persistent watery diarrhea and eosinophilia fit Cystoisospora belli."
+    },
+    {
+      "id": "q1589",
+      "selected": "C",
+      "reason": "Live yogurt bacteria provide beta-galactosidase, improving hydrolysis of the matched lactose dose and lowering colonic hydrogen production."
+    },
+    {
+      "id": "q1590",
+      "selected": "E",
+      "reason": "The finger enters the epiploic foramen immediately anterior to vessel D, the IVC. B is anterior to the arrow and lies in the portal triad."
+    },
+    {
+      "id": "q1591",
+      "selected": "A",
+      "reason": "Escape from acute iodide inhibition follows downregulation of the basolateral sodium–iodide symporter, lowering the intracellular iodide load."
+    },
+    {
+      "id": "q1592",
+      "selected": "E",
+      "reason": "The amino acid accumulates against its own gradient in intact ATP-free vesicles only while an inward sodium gradient exists. The immediate energy therefore comes from sodium moving downhill together with inward amino acid transport, an example of secondary active transport."
+    },
+    {
+      "id": "q1593",
+      "selected": "D",
+      "reason": "Thyroxine replacement relieves TRH/TSH drive in severe primary hypothyroidism. Reactive pituitary enlargement regresses and moderately elevated prolactin falls."
+    },
+    {
+      "id": "q1594",
+      "selected": "B",
+      "reason": "Cholesterol removal and increased responsiveness to a later acrosomal stimulus while the acrosome is still intact identify capacitation."
+    },
+    {
+      "id": "q1595",
+      "selected": "B",
+      "reason": "Hypertonic saline supplied an adequate osmotic stimulus but copeptin remained inappropriately low. Concentration after desmopressin demonstrates renal responsiveness and localizes the defect to stimulated vasopressin secretion."
+    },
+    {
+      "id": "q1596",
+      "selected": "D",
+      "reason": "Selenium-dependent deiodinases convert T4 into active T3 by outer-ring deiodination."
+    },
+    {
+      "id": "q1597",
+      "selected": "E",
+      "reason": "Gastrointestinal illness after eating bear meat followed weeks later by myositis, periorbital edema, marked eosinophilia, and elevated CK in multiple diners fits trichinellosis."
+    },
+    {
+      "id": "q1598",
+      "selected": "A",
+      "reason": "With null alleles and no recombination, recovery in a mixed fused cell implies that each cell supplies the diffusible product missing in the other, i.e., different defective genes."
+    },
+    {
+      "id": "q1599",
+      "selected": "A",
+      "reason": "Greater target occupancy on the declining limb at identical free plasma concentration fits delayed effect-site equilibration."
+    },
+    {
+      "id": "q1600",
+      "selected": "D",
+      "reason": "All four observed admission rates exceed the corresponding predicted rates by ten percentage points, indicating risk underestimation in every displayed group."
+    },
+    {
+      "id": "q1601",
+      "selected": "C",
+      "reason": "Relative scatter uses SD divided by the mean. Pool A has 1/10 = 10%, while pool B has 3/50 = 6%, making B more precise relative to its concentration without implying greater accuracy."
+    },
+    {
+      "id": "q1602",
+      "selected": "C",
+      "reason": "A reference interval describes a population distribution. Being mildly outside it does not assign a probability of disease to this individual; a discussion of trend and clinical context addresses the patient's concern."
+    },
+    {
+      "id": "q1603",
+      "selected": "C",
+      "reason": "With adult onset and no actionable childhood intervention, the child can usually make her own predictive-testing decision later. The response recognizes the father's distress while explaining the practical reason to defer testing."
+    },
+    {
+      "id": "q1604",
+      "selected": "C",
+      "reason": "Verify the operative report, communicate the clinically relevant discrepancy to the procedure team and correct the chart through its amendment process."
+    }
+  ]
+}

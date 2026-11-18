@@ -5478,6 +5478,149 @@ function deviceComparison1564() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="380" height="262" viewBox="0 0 380 262" role="img" aria-label="Scatter of paired device differences versus means shows central line at zero and limits of agreement at minus eight and plus eight without a trend."><rect width="380" height="262" fill="white"/><g fill="#243746" font-family="Arial,sans-serif" font-size="12"><text x="12" y="22" font-size="14">Portable minus reference reading (units)</text>' + marks + dots + ticks + '<text x="190" y="252" text-anchor="middle">Mean of the two readings (units)</text></g></svg>';
 }
 
+function earInputs1604() {
+  const b = [text(217, 21, 'Earphone signals', {
+      size: 15,
+      bold: true
+    })],
+    x = t => 76 + 48 * t;
+  for (const [y, delay, label] of [[75, 0, 'Left'], [154, .4, 'Right']]) {
+    b.push(text(57, y + 4, label, {
+      size: 13,
+      anchor: 'end'
+    }), line(x(0), y, x(6.8), y, {
+      stroke: '#999',
+      w: .8,
+      dash: '2 3'
+    }));
+    const points = [];
+    for (let j = 0; j <= 680; j++) {
+      const t = j / 100,
+        a = t - .5 - delay,
+        v = a >= 0 && a <= 5 ? Math.sin(Math.PI * a) : 0;
+      points.push([x(t), y - 25 * v]);
+    }
+    b.push(path(points, {
+      w: 2
+    }));
+  }
+  b.push(line(x(0), 201, x(6.8), 201));
+  for (let i = 0; i <= 6; i++) b.push(line(x(i), 201, x(i), 205), text(x(i), 219, String(i), {
+    size: 11
+  }));
+  b.push(text(238, 241, 'Time (ms)', {
+    size: 12
+  }));
+  return doc(430, 252, b);
+}
+function ventricularVolume1604() {
+  const b = [text(242, 19, 'Ventricular volumes', {
+      size: 15,
+      bold: true
+    })],
+    y = v => 159 - 44 * v;
+  b.push(text(23, 42, 'Ratio to age-matched mean', {
+    size: 11,
+    anchor: 'start'
+  }), line(64, y(0), 64, y(2.55)), line(64, y(0), 443, y(0)));
+  for (const v of [0, .5, 1, 1.5, 2, 2.5]) b.push(line(60, y(v), 64, y(v)), text(52, y(v) + 4, String(v), {
+    size: 10,
+    anchor: 'end'
+  }));
+  for (const [i, [l, h]] of [['Left lateral', 2.2], ['Right lateral', 2.1], ['Third', 2.4], ['Fourth', 1]].entries()) {
+    const x = 86 + i * 92;
+    b.push(rect(x, y(h), 40, 44 * h, {
+      fill: '#aaa',
+      w: 1
+    }), text(x + 20, 178, l, {
+      size: 11
+    }));
+  }
+  b.push(line(66, y(1), 442, y(1), {
+    stroke: '#333',
+    dash: '4 3',
+    w: 1
+  }));
+  return doc(464, 196, b);
+}
+
+function muscleModels1604() {
+  const b = [text(240, 22, 'Parallel-fiber muscles', {
+    size: 15,
+    bold: true
+  })];
+  for (const [label, x, y, width, height, len] of [['A', 88, 52, 97, 60, 4], ['B', 88, 146, 194, 42, 8]]) {
+    b.push(text(47, y + height / 2 + 5, label, {
+      bold: true,
+      size: 15
+    }), rect(x, y, width, height, {
+      fill: '#ededed'
+    }));
+    for (let k = 1; k < 5; k++) b.push(line(x + 1, y + height * k / 5, x + width - 1, y + height * k / 5, {
+      w: 1
+    }));
+    b.push(line(x, y + height + 9, x + width, y + height + 9), line(x, y + height + 6, x, y + height + 12), line(x + width, y + height + 6, x + width, y + height + 12), text(x + width + 23, y + height + 12, len + ' cm', {
+      size: 12,
+      anchor: 'start'
+    }));
+  }
+  return doc(445, 222, b);
+}
+function fistulaMonitoring1604() {
+  const b = [text(239, 18, 'Temporary interruption of fistula flow', {
+      size: 14,
+      bold: true
+    })],
+    x = t => 119 + 3.25 * t;
+  b.push(rect(x(20), 29, x(65) - x(20), 154, {
+    fill: '#e2e2e2',
+    stroke: '#e2e2e2',
+    w: 0
+  }));
+  for (const [y, l1, l2, base, delta, un] of [[80, 'Mean pressure', '(mm Hg)', 84, 10, 1.9], [153, 'Heart rate', '(/min)', 85, -9, 1.9]]) {
+    b.push(text(9, y - 7, l1, {
+      size: 11,
+      anchor: 'start'
+    }), text(9, y + 7, l2, {
+      size: 10,
+      anchor: 'start'
+    }), line(x(0), y - 27, x(0), y + 25));
+    for (const diff of [-10, 0, 10]) b.push(line(x(0) - 4, y - diff * un, x(0), y - diff * un), text(x(0) - 9, y - diff * un + 3, String(base + diff), {
+      size: 10,
+      anchor: 'end'
+    }));
+    const pts = [];
+    for (let k = 0; k <= 90; k++) {
+      let t = k - (y === 80 ? 0 : 2);
+      let q = t <= 20 ? 0 : t < 65 ? 1 - Math.exp(-(t - 20) / 3) : Math.exp(-(t - 65) / 4);
+      pts.push([x(k), y - un * q * delta]);
+    }
+    b.push(path(pts, {
+      w: 2
+    }));
+  }
+  b.push(line(x(0), 191, x(90), 191));
+  for (const t of [0, 15, 30, 45, 60, 75, 90]) b.push(line(x(t), 191, x(t), 195), text(x(t), 209, String(t), {
+    size: 11
+  }));
+  b.push(text(260, 230, 'Time (s)', {
+    size: 12
+  }));
+  return doc(445, 241, b);
+}
+
+function operativePlane1604() {
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="425" height="280" viewBox="0 0 425 280" role="img" aria-label="Transverse upper abdomen. The curved operative path runs to the space between anterior bundle containing A and B and the large posterior vessel D. Vessel C is farther toward the patient’s left."><rect width="425" height="280" fill="white"/><g font-family="Arial,sans-serif" text-anchor="middle" fill="#293b46"><text x="212" y="19" font-size="13">Anterior</text><text x="212" y="267" font-size="13">Posterior</text><text x="42" y="142" font-size="11">Patient R</text><text x="383" y="142" font-size="11">Patient L</text><path d="M82 85Q90 34 160 39Q205 39 224 63Q192 75 192 106Q183 134 142 133Q98 131 82 85Z" fill="#eee9d5" stroke="#79765e"/><circle cx="132" cy="75" r="12" fill="#b4c697" stroke="#6b8256"/><circle cx="167" cy="73" r="13" fill="#eaa8a4" stroke="#934f4d"/><ellipse cx="147" cy="108" rx="23" ry="13" fill="#abc3d7" stroke="#678197"/><g font-size="13"><text x="167" y="78">A</text><text x="147" y="113">B</text></g><path d="M78 132Q87 147 107 147H147" stroke="#2f3d48" stroke-width="3" fill="none"/><path d="M147 147l-9 -5v10Z" fill="#2f3d48"/><ellipse cx="149" cy="175" rx="39" ry="19" fill="#abc3d7" stroke="#678197"/><circle cx="235" cy="176" r="22" fill="#eaa8a4" stroke="#934f4d"/><text x="149" y="180" font-size="15">D</text><text x="235" y="181" font-size="15">C</text><path d="M160 216Q200 201 241 216L238 242Q200 249 164 240Z" fill="#e5e1df" stroke="#8a8785"/><text x="200" y="231" font-size="11">Vertebra</text></g></svg>';
+}
+
+function prediction1604() {
+  const x = v => 59 + 4.05 * v,
+    y = v => 221 - 3.2 * v;
+  const grid = [0, 10, 20, 30, 40, 50].map(v => '<path d="M59 ' + y(v) + 'H262" stroke="#e0e7ea"/><text x="47" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text><text x="' + x(v) + '" y="239" text-anchor="middle">' + v + '</text>').join('');
+  const pts = [10, 20, 30, 40].map(v => '<circle cx="' + x(v) + '" cy="' + y(v + 10) + '" r="5" fill="#2d6688"/>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="341" height="273" viewBox="0 0 341 273" role="img" aria-label="Observed admission risk exceeds mean predicted risk by ten percentage points at each of four risk groups."><rect width="341" height="273" fill="white"/><g font-family="Arial,sans-serif" font-size="12" fill="#213744"><text x="17" y="27" font-size="14">Observed admissions (%)</text>' + grid + '<path d="M59 221L261.5 61" fill="none" stroke="#536872" stroke-width="2" stroke-dasharray="7 4"/>' + pts + '<text x="160" y="263" text-anchor="middle">Mean predicted risk (%)</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -5693,6 +5836,12 @@ export const FIGURES = {
   'q1545-inflation-curves.svg': inflation1564,
   'q1559-rate-series.svg': rateSeries1564,
   'q1560-device-comparison.svg': deviceComparison1564,
+  'q1572-ear-inputs.svg': earInputs1604,
+  'q1573-ventricular-volumes.svg': ventricularVolume1604,
+  'q1579-muscle-models.svg': muscleModels1604,
+  'q1582-monitoring.svg': fistulaMonitoring1604,
+  'q1590-operative-plane.svg': operativePlane1604,
+  'q1600-prediction-points.svg': prediction1604,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
