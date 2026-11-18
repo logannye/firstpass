@@ -7710,5 +7710,325 @@
   "diagnosis": "Speaking up about a surgical site discrepancy",
   "concept": "Request an immediate pause and identify conflicting site information so the team verifies the intended procedure before incision",
   "asks": "physician response"
+ },
+ {
+  "id": "q965",
+  "system": "human-development",
+  "competency": "medical-knowledge",
+  "diagnosis": "Nutrient composition during normal human lactation",
+  "concept": "The transition from colostrum to mature human milk increases lactose concentration while decreasing total protein concentration",
+  "asks": "finding"
+ },
+ {
+  "id": "q966",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Copper deficiency during prolonged zinc supplementation",
+  "concept": "High zinc intake increases intestinal metallothionein and traps dietary copper in enterocytes, reducing its transfer to circulating blood",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q967",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Regional cat-scratch lymphadenitis",
+  "concept": "A delayed regional node draining a resolved inoculation papule after kitten contact distinguishes cat-scratch lymphadenitis from other causes of subacute adenopathy",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q968",
+  "system": "blood-immune",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Diamond-Blackfan anemia syndrome",
+  "concept": "Severe infantile macrocytic reticulocytopenic anemia with preserved granulopoiesis and megakaryopoiesis and a congenital thumb anomaly suggests Diamond-Blackfan anemia",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q969",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Proteasome inhibition in malignant plasma cells",
+  "concept": "Persistence of a short-lived protein in its polyubiquitinated form with preserved lysosomal turnover identifies a block in proteasomal degradation",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q970",
+  "system": "blood-immune",
+  "competency": "medical-knowledge",
+  "diagnosis": "Persistence of circulating antibody after CD20-directed therapy",
+  "concept": "Established antibody production continues after CD20-positive B-cell depletion because long-lived antibody-secreting plasma cells usually lack CD20",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q971",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dominant angular gyrus infarction",
+  "concept": "Acalculia, agraphia, finger agnosia, and left-right disorientation localize a dominant parietal lesion to the angular gyrus",
+  "asks": "structure"
+ },
+ {
+  "id": "q972",
+  "system": "behavioral-nervous",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Tourette syndrome",
+  "concept": "Multiple motor tics and at least one vocal tic during a course longer than a year establish Tourette syndrome even when the tic types occur at different times",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q973",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Asymmetric horizontal vestibulo-ocular reflex",
+  "concept": "During rapid rotation toward a poorly functioning horizontal canal the early compensatory eye movement is deficient and a corrective saccade restores fixation",
+  "asks": "structure"
+ },
+ {
+  "id": "q974",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Acute dystonia after dopamine receptor blockade",
+  "concept": "Identify the local striatal source of the neurotransmitter opposed by benztropine during treatment of acute drug-induced dystonia",
+  "asks": "cell population"
+ },
+ {
+  "id": "q975",
+  "system": "behavioral-nervous",
+  "competency": "medical-knowledge",
+  "diagnosis": "Protein-related motor fluctuations during levodopa therapy",
+  "concept": "When plasma levodopa remains stable, competition from dietary large neutral amino acids for transport into the brain can reduce the striatal response to a dose",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q976",
+  "system": "msk-skin",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Molluscum contagiosum in childhood",
+  "concept": "Smooth dome-shaped umbilicated papules with a white core on a child’s flexures favor molluscum contagiosum",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q977",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Obturator nerve injury during pelvic lymph node dissection",
+  "concept": "Weakness drawing the thigh toward the midline with preserved hip flexion and knee extension localizes a postoperative medial thigh deficit to the obturator nerve",
+  "asks": "structure"
+ },
+ {
+  "id": "q978",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Carbonic anhydrase II deficiency causing osteopetrosis and renal tubular acidosis",
+  "concept": "Deficient intracellular proton generation unites inadequate osteoclast acidification of resorption lacunae with impaired renal acid handling",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q979",
+  "system": "msk-skin",
+  "competency": "medical-knowledge",
+  "diagnosis": "Temporal summation of force in a single skeletal muscle fiber",
+  "concept": "A second action potential before complete calcium resequestration finds more troponin occupied and more actin sites available for myosin binding",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q980",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Subclavian steal during arm exercise",
+  "concept": "Stenosis proximal to a vertebral origin allows exercise-induced retrograde vertebral flow to supply the ipsilateral arm",
+  "asks": "finding"
+ },
+ {
+  "id": "q981",
+  "system": "cardiovascular",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Cardiac rhabdomyoma in an infant",
+  "concept": "Multiple well-circumscribed intramyocardial ventricular masses in infancy with a tuberous sclerosis phenotype support cardiac rhabdomyomas",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q982",
+  "system": "cardiovascular",
+  "competency": "medical-knowledge",
+  "diagnosis": "Ivabradine suppression of sinus node automaticity",
+  "concept": "Selective reduction of the hyperpolarization-activated inward current flattens spontaneous diastolic depolarization of sinoatrial pacemaker cells",
+  "asks": "drug-mechanism"
+ },
+ {
+  "id": "q983",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary sodium restriction in idiopathic hypercalciuria",
+  "concept": "A dietary sodium reduction increases proximal sodium and water recovery, promoting coupled calcium reabsorption and lowering urinary calcium",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q984",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Unilateral phrenic nerve injury with paradoxical diaphragmatic motion",
+  "concept": "Inward thoracic pressure during a sniff draws the paralyzed hemidiaphragm cranially while an innervated hemidiaphragm descends",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q985",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Regional alveolar gas composition in the upright lung",
+  "concept": "Regional ventilation and perfusion measurements predict a higher oxygen tension and lower carbon dioxide tension in alveoli at the apex",
+  "asks": "finding"
+ },
+ {
+  "id": "q986",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute segmental renal infarction",
+  "concept": "Abrupt persistent flank pain with disproportionate LDH elevation and a segmental renal perfusion defect suggests arterial embolic infarction",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q987",
+  "system": "respiratory-renal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Acute epiglottitis in an unimmunized child",
+  "concept": "Abrupt febrile supraglottic obstruction with drooling and little cough in an unimmunized child points to Haemophilus influenzae type b",
+  "asks": "causal-agent"
+ },
+ {
+  "id": "q988",
+  "system": "respiratory-renal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contralateral renin suppression in unilateral renovascular hypertension",
+  "concept": "A unilateral perfusion-pressure deficit drives renin release from the underperfused kidney while systemic hypertension suppresses release from the opposite kidney",
+  "asks": "finding"
+ },
+ {
+  "id": "q989",
+  "system": "gastrointestinal",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "D-lactic acidosis after carbohydrate intake in short bowel syndrome",
+  "concept": "Carbohydrate malabsorption with a colon in continuity can cause neurologic episodes and an anion gap from D-lactate that routine L-lactate testing misses",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q990",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Somatic sensory innervation of the distal anal canal",
+  "concept": "A painful thrombosis below the pectinate line is perceived through the inferior rectal branch of the pudendal nerve",
+  "asks": "structure"
+ },
+ {
+  "id": "q991",
+  "system": "gastrointestinal",
+  "competency": "medical-knowledge",
+  "diagnosis": "Intestinal lymphangiectasia",
+  "concept": "Loss of lymph into the intestinal lumen explains concurrent hypoalbuminemia, lymphopenia, and low serum immunoglobulins with a normal liver and little urinary protein",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q992",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Low sex hormone-binding globulin with insulin resistance",
+  "concept": "Reduced hepatic sex hormone-binding globulin can increase free testosterone even when total testosterone remains within the reference interval",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q993",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Mineralocorticoid activity in 17-alpha-hydroxylase deficiency",
+  "concept": "Impaired 17-alpha-hydroxylation diverts adrenal precursors toward deoxycorticosterone and suppresses renin despite deficient sex steroids",
+  "asks": "substance"
+ },
+ {
+  "id": "q994",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Chromosome and DNA content of primary spermatocytes",
+  "concept": "After premeiotic DNA replication a primary spermatocyte has the diploid chromosome count but twice the DNA content of a diploid cell in G1",
+  "asks": "finding"
+ },
+ {
+  "id": "q995",
+  "system": "reproductive-endocrine",
+  "competency": "medical-knowledge",
+  "diagnosis": "Contralateral milk ejection during suckling",
+  "concept": "A circulating posterior pituitary signal contracts mammary myoepithelial cells during letdown, including in the breast opposite the one being suckled",
+  "asks": "effector"
+ },
+ {
+  "id": "q996",
+  "system": "reproductive-endocrine",
+  "competency": "patient-care-diagnosis",
+  "diagnosis": "Mammary Paget disease",
+  "concept": "Persistent unilateral eczematous change centered on the nipple with malignant glandular cells in the epidermis suggests mammary Paget disease",
+  "asks": "diagnosis"
+ },
+ {
+  "id": "q997",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Dietary lysine limitation and use of other amino acids",
+  "concept": "Correcting a shortage of dietary lysine makes other meal amino acids available for incorporation into protein and reduces oxidation of labeled phenylalanine",
+  "asks": "finding"
+ },
+ {
+  "id": "q998",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Epithelial differentiation in vitamin A deficiency",
+  "concept": "Loss of retinoid-dependent differentiation in the conjunctiva produces squamous keratinization and loss of mucin-secreting goblet cells",
+  "asks": "finding"
+ },
+ {
+  "id": "q999",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Transient aplastic crisis in hereditary spherocytosis",
+  "concept": "A sudden severe fall in hemoglobin and reticulocytes after a viral illness indicates transient loss of marrow erythroid precursors",
+  "asks": "cell population"
+ },
+ {
+  "id": "q1000",
+  "system": "multisystem",
+  "competency": "medical-knowledge",
+  "diagnosis": "Rapid desensitization of a beta-adrenergic receptor",
+  "concept": "After sustained stimulation, receptor phosphorylation and arrestin binding can uncouple a beta receptor from Gs despite preserved ligand binding and downstream cyclase activity",
+  "asks": "mechanism"
+ },
+ {
+  "id": "q1001",
+  "system": "biostat-epi",
+  "competency": "practice-based-learning",
+  "diagnosis": "Comparing interquartile ranges on clinical box plots",
+  "concept": "The difference between the 75th and 25th percentiles measures spread of the middle half and can differ from the total range or the median",
+  "asks": "calculation"
+ },
+ {
+  "id": "q1002",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Clarifying the patient’s meaning before characterizing a symptom",
+  "concept": "Invite the patient to describe a familiar episode in their own words before translating an ambiguous expression into a specific symptom",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1003",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Voluntariness in adult predictive genetic testing",
+  "concept": "Explore an asymptomatic adult’s own preferences and response to family pressure before arranging predictive testing for an adult-onset disorder",
+  "asks": "physician response"
+ },
+ {
+  "id": "q1004",
+  "system": "social-sciences",
+  "competency": "communication",
+  "diagnosis": "Giving specific return precautions after a reassuring initial evaluation",
+  "concept": "Explain the expected course and give concrete warning signs, a response to them, and a follow-up plan when discharging a patient with residual diagnostic uncertainty",
+  "asks": "physician response"
  }
 ]
