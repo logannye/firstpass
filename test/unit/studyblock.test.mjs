@@ -520,6 +520,37 @@ test('equivalent fresh choices leave both this block and the following block ins
   }
 });
 
+test('use room inside the task range to keep the remaining full study blocks fresh', () => {
+  const spec = {
+    systems: { clinical: { min: 100, max: 100 } },
+    competencies: { diagnosis: { min: 20, max: 25 }, knowledge: { min: 75, max: 80 } },
+  };
+  for (const blocks of [2, 3, 4]) {
+    const bank = [];
+    function add(count, competency) {
+      for (let i = 0; i < count; i++) bank.push({ id: 'q' + bank.length, system: 'clinical', competency });
+    }
+    add(5, 'diagnosis');
+    add(15, 'knowledge');
+    const previous = bank.map((q) => q.id);
+    add(5 * blocks, 'diagnosis');
+    add(15 * blocks, 'knowledge');
+
+    // The running midpoint calls for four Diagnosis questions in the next 20.
+    // All fresh items can be served only if every remaining block takes five.
+    for (const seed of [1, 2, 3]) {
+      const history = [previous], rng = blockplan.seededRng(seed);
+      for (let i = 0; i < blocks; i++) {
+        const block = blockplan.planStudyBlock(bank, history, 20, spec, rng);
+        assert.deepEqual(countBy(block, 'competency'), { diagnosis: 5, knowledge: 15 });
+        const seen = new Set(history.flat());
+        assert.ok(block.every((q) => !seen.has(q.id)));
+        history.push(block.map((q) => q.id));
+      }
+    }
+  }
+});
+
 // --- no favoured question ----------------------------------------------------
 
 // The defect this replaces: the swap step took the first suitable question in

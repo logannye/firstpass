@@ -309,7 +309,8 @@
   //
   //    If history predicts a conflict between freshness and a task range in
   //    the next block of this size, exchange pairs of equally fresh choices
-  //    across two systems without worsening the current block's scores.
+  //    across two systems to preserve today's task counts. If that cannot help,
+  //    prefer a different count within today's range over a forced repeat.
   //
   // 4. ARRANGE, as before.
   //
@@ -487,9 +488,10 @@
     return chosen;
   }
 
-  // Choose between equally good current blocks when one leaves the next
-  // block of the same size unable to fill its task ranges with fresh items.
-  function reserveNextBlock(chosen, pools, nextSeats, ctx, rng) {
+  // Protect the next block of the same size when its task ranges would
+  // otherwise force a repeat. Preserve the current task counts if possible.
+  function reserveNextBlock(chosen, pools, servedAfter, seatsAfter, ctx, rng) {
+    var nextSeats = seatsAfter(servedAfter);
     var chosenIds = Object.create(null);
     chosen.forEach(function (q) { chosenIds[q.id] = true; });
     var systems = Object.keys(nextSeats), remaining = {}, freshCount = {}, bankCount = {};
@@ -500,7 +502,38 @@
       bankCount[k] = countBy(pool, "competency");
     });
 
-    function nextRangeMiss() {
+    // Project the final full blocks of the first pass as well. A choice two
+    // blocks earlier can leave both later blocks needing six items of a task
+    // with a ceiling of five. Only use this horizon if the published ranges
+    // could cover the remaining fresh supply at this block size.
+    var n = chosen.length, available = 0, freshTasks = countBy(chosen, "competency");
+    systems.forEach(function (k) {
+      available += remaining[k].length;
+      Object.keys(freshCount[k]).forEach(function (task) {
+        freshTasks[task] = (freshTasks[task] || 0) + freshCount[k][task];
+      });
+    });
+    var blocks = Math.floor(available / n), tail = available % n, finalSeats;
+    if (blocks > 1 && chosen.every(function (q) { return !ctx.cost(q); }) &&
+        ctx.taskKeys.every(function (task) {
+          var window = ctx.taskBounds[task], count = freshTasks[task] || 0;
+          return !window || (count >= window.lo * (blocks + 1) && count - tail <= window.hi * (blocks + 1));
+        })) {
+      var served = Object.assign({}, servedAfter), seats = nextSeats;
+      finalSeats = {};
+      for (var block = 0; block < blocks; block++) {
+        systems.forEach(function (k) {
+          finalSeats[k] = (finalSeats[k] || 0) + seats[k];
+          served[k] += seats[k];
+        });
+        if (block + 1 < blocks) seats = seatsAfter(served);
+      }
+      // Once a system must repeat, the next block's exact calculation below
+      // still applies. Beyond it an item may be used again in different blocks.
+      if (systems.some(function (k) { return finalSeats[k] > remaining[k].length; })) finalSeats = null;
+    }
+
+    function rangeMiss(seats, length) {
       var miss = 0;
       ctx.taskKeys.forEach(function (task) {
         var window = ctx.taskBounds[task];
@@ -509,15 +542,21 @@
         systems.forEach(function (k) {
           var fresh = remaining[k].length, seen = (pools[k] || []).length - fresh;
           var freshTask = freshCount[k][task] || 0, seenTask = (bankCount[k][task] || 0) - freshTask;
-          var freshSeats = Math.min(nextSeats[k], fresh), repeatSeats = nextSeats[k] - freshSeats;
+          var freshSeats = Math.min(seats[k], fresh), repeatSeats = seats[k] - freshSeats;
           // Each group must fill its seats. Even avoiding this task cannot
           // take more than the group's supply of items from other tasks.
           minCount += Math.max(0, freshSeats - (fresh - freshTask)) + Math.max(0, repeatSeats - (seen - seenTask));
           maxCount += Math.min(freshSeats, freshTask) + Math.min(repeatSeats, seenTask);
         });
-        miss += Math.max(0, minCount - window.hi) + Math.max(0, window.lo - maxCount);
+        miss += Math.max(0, minCount - window.hi * length) + Math.max(0, window.lo * length - maxCount);
       });
       return miss;
+    }
+    function nextRangeMiss() {
+      var immediate = rangeMiss(nextSeats, 1);
+      if (!finalSeats) return immediate;
+      // A single violation next time outweighs all the final-horizon misses.
+      return immediate * (1 + available * ctx.taskKeys.length) + rangeMiss(finalSeats, blocks);
     }
     var shortfall = nextRangeMiss();
     if (!shortfall) return;
@@ -535,6 +574,12 @@
 
     // Exchange tasks across two systems: both system quotas and all current
     // task counts stay exact. Only consider questions the student hasn't seen.
+    function preservesDisciplines(before) {
+      return ctx.disciplineKeys.every(function (d, index) {
+        return ctx.runMiss(d, touched[d] || 0) <= before[index];
+      });
+    }
+
     while (shortfall) {
       var best = null, least = shortfall, ties = 0;
       var before = ctx.disciplineKeys.map(function (d) { return ctx.runMiss(d, touched[d] || 0); });
@@ -560,9 +605,7 @@
             remaining[right.system].forEach(function (newRight, rightSlot) {
               if (newRight.competency !== leftTask) return;
               adjustDisciplines(newRight, 1);
-              var preserves = ctx.disciplineKeys.every(function (d, index) {
-                return ctx.runMiss(d, touched[d] || 0) <= before[index];
-              });
+              var preserves = preservesDisciplines(before);
               adjustDisciplines(newRight, -1);
               if (!preserves) return;
               if (trial < least) { least = trial; ties = 0; }
@@ -574,6 +617,38 @@
           adjustDisciplines(left, 1);
           adjustDisciplines(right, 1);
         }
+      }
+      // Across two blocks, their fixed system seats can require ten fresh
+      // Diagnosis items, but choosing four today would leave six for a block
+      // with a ceiling of five. Use room inside today's ranges before forcing
+      // a repeat tomorrow. Prefer the smallest change to today's target.
+      if (!best) {
+        var current = countBy(chosen, "competency"), bestDrift = Infinity;
+        chosen.forEach(function (out, index) {
+          var from = out.competency, fromWindow = ctx.taskBounds[from];
+          if (ctx.cost(out) || !fromWindow || current[from] <= fromWindow.lo) return;
+          remaining[out.system].forEach(function (replacement, slot) {
+            var to = replacement.competency, toWindow = ctx.taskBounds[to];
+            if (from === to || !toWindow || (current[to] || 0) >= toWindow.hi) return;
+            replaceFresh(out.system, to, from);
+            var trial = nextRangeMiss();
+            replaceFresh(out.system, from, to);
+            if (trial >= shortfall || trial > least) return;
+
+            adjustDisciplines(out, -1);
+            adjustDisciplines(replacement, 1);
+            var preserves = preservesDisciplines(before);
+            adjustDisciplines(replacement, -1);
+            adjustDisciplines(out, 1);
+            if (!preserves) return;
+            var drift = ctx.taskOff(from, current[from] - 1) - ctx.taskOff(from, current[from]) +
+                        ctx.taskOff(to, (current[to] || 0) + 1) - ctx.taskOff(to, current[to] || 0);
+            if (trial === least && drift > bestDrift) return;
+            if (trial < least || drift < bestDrift) { least = trial; bestDrift = drift; ties = 0; }
+            ties++;
+            if (ties === 1 || rng() < 1 / ties) best = [[index, slot]];
+          });
+        });
       }
       if (!best) return;
       best.forEach(function (swap) {
@@ -731,7 +806,9 @@
     if (servedTotal && bank.length - Object.keys(lastGiven).length > n) {
       var servedAfter = {};
       Object.keys(seats).forEach(function (k) { servedAfter[k] = (servedSystems[k] || 0) + seats[k]; });
-      reserveNextBlock(chosen, pools, dealStudySeats(spec.systems, n, servedAfter, capacity), ctx, rng);
+      reserveNextBlock(chosen, pools, servedAfter, function (served) {
+        return dealStudySeats(spec.systems, n, served, capacity);
+      }, ctx, rng);
     }
 
     return arrange(chosen, rng);
