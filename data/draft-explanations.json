@@ -2,5 +2,2042 @@
   "version": 1,
   "pagesOf": "First Aid for the USMLE Step 1 2026",
   "citeAs": "First Aid 2026",
-  "drafts": []
+  "drafts": [
+    {
+      "id": "q925",
+      "questionHash": "60541f5a7d19632c2c93528a3ab820180d2b07da74cd567c893e4b710a0b08a9",
+      "parts": {
+        "point": "Ascorbate enhances absorption of nonheme iron by reducing ferric iron to the ferrous form. Ferrous iron can then enter intestinal epithelial cells through a divalent metal transporter.",
+        "right": "The labeled iron comes from the same plant meal in both trials. Vitamin C changes the availability of that iron without increasing the amount ingested. It maintains iron in a soluble reduced form at the absorptive surface.",
+        "wrong": {
+          "A": "Releasing iron from a porphyrin ring would make use of heme as the iron source. The label in this experiment is in the nonheme fraction of the lentils.",
+          "B": "The label was added to nonheme iron. Enhanced intestinal absorption of this iron does not require its incorporation into heme in the lumen.",
+          "C": "Phytate in grains and legumes can bind iron and limit its absorption. Increased binding would lower the absorbed fraction.",
+          "E": "Ferritin stores iron inside cells. Sequestration in a storage protein does not explain enhanced entry of dietary iron from this meal."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ascorbate enhances absorption of nonheme iron by reducing ferric iron to the ferrous form. Ferrous iron can then enter intestinal epithelial cells through a divalent metal transporter.",
+          "page": 67,
+          "note": "First Aid 2026 p. 67 shows reduction of dietary iron to the divalent form. NIH Office of Dietary Supplements discusses ascorbic acid and phytate effects on nonheme iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/."
+        },
+        {
+          "part": "right",
+          "statement": "The labeled iron comes from the same plant meal in both trials. Vitamin C changes the availability of that iron without increasing the amount ingested. It maintains iron in a soluble reduced form at the absorptive surface.",
+          "page": 67,
+          "note": "NIH Office of Dietary Supplements discusses ascorbic acid and phytate effects on nonheme iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Releasing iron from a porphyrin ring would make use of heme as the iron source. The label in this experiment is in the nonheme fraction of the lentils.",
+          "page": 67,
+          "note": "NIH Office of Dietary Supplements discusses ascorbic acid and phytate effects on nonheme iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The label was added to nonheme iron. Enhanced intestinal absorption of this iron does not require its incorporation into heme in the lumen.",
+          "page": 67,
+          "note": "NIH Office of Dietary Supplements discusses ascorbic acid and phytate effects on nonheme iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Phytate in grains and legumes can bind iron and limit its absorption. Increased binding would lower the absorbed fraction.",
+          "page": null,
+          "note": "NIH Office of Dietary Supplements discusses ascorbic acid and phytate effects on nonheme iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Ferritin stores iron inside cells. Sequestration in a storage protein does not explain enhanced entry of dietary iron from this meal.",
+          "page": 423,
+          "note": "NIH Office of Dietary Supplements discusses ascorbic acid and phytate effects on nonheme iron: https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/."
+        }
+      ]
+    },
+    {
+      "id": "q926",
+      "questionHash": "149a0203744105a6d8cd79ed9dee89c07f112656729016d62bb584f2f8104a80",
+      "parts": {
+        "point": "Endothelial selectins engage leukocyte carbohydrates to form transient attachments during rolling. Chemokine-activated leukocyte integrins then support firm adhesion.",
+        "right": "The cell on surface X advances progressively shorter distances and eventually stops. On Y it covers the same distance in each interval. Restoring direct contact still permits firm adhesion, so the defect is in initial capture and slowing. E-selectin participates in that step.",
+        "wrong": {
+          "B": "ICAM-1 binds activated leukocyte integrins during firm adhesion. Blocking this interaction would impair arrest even after direct placement and chemokine stimulation.",
+          "C": "Platelet endothelial cell adhesion molecule 1, also called CD31, participates in passage between endothelial cells. The difference shown occurs while the cell is still moving along the luminal surface.",
+          "D": "VCAM-1 binds the leukocyte integrin VLA-4 and supports adhesion. E-selectin better explains the loss of initial capture in these neutrophil tracks with preserved firm attachment."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Endothelial selectins engage leukocyte carbohydrates to form transient attachments during rolling. Chemokine-activated leukocyte integrins then support firm adhesion.",
+          "page": 211,
+          "note": "Recruitment from human blood under shear using endothelial adhesion molecules was studied in https://pubmed.ncbi.nlm.nih.gov/9845535/. The plotted tracks are illustrative."
+        },
+        {
+          "part": "right",
+          "statement": "The cell on surface X advances progressively shorter distances and eventually stops. On Y it covers the same distance in each interval. Restoring direct contact still permits firm adhesion, so the defect is in initial capture and slowing. E-selectin participates in that step.",
+          "page": 211,
+          "note": "Recruitment from human blood under shear using endothelial adhesion molecules was studied in https://pubmed.ncbi.nlm.nih.gov/9845535/. The plotted tracks are illustrative."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "ICAM-1 binds activated leukocyte integrins during firm adhesion. Blocking this interaction would impair arrest even after direct placement and chemokine stimulation.",
+          "page": 211
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Platelet endothelial cell adhesion molecule 1, also called CD31, participates in passage between endothelial cells. The difference shown occurs while the cell is still moving along the luminal surface.",
+          "page": 211
+        },
+        {
+          "part": "wrong.D",
+          "statement": "VCAM-1 binds the leukocyte integrin VLA-4 and supports adhesion. E-selectin better explains the loss of initial capture in these neutrophil tracks with preserved firm attachment.",
+          "page": 211,
+          "note": "Recruitment from human blood under shear using endothelial adhesion molecules was studied in https://pubmed.ncbi.nlm.nih.gov/9845535/. The plotted tracks are illustrative."
+        }
+      ]
+    },
+    {
+      "id": "q927",
+      "questionHash": "f100b11cac51ad0c2f3edd0b6086ec80e830cfa31a8d375bbb0e889f8220602f",
+      "parts": {
+        "point": "Mantle cell lymphoma can infiltrate the gastrointestinal mucosa as multiple lymphoid polyps. Its B cells commonly express CD5 and overproduce cyclin D1 because of an immunoglobulin heavy-chain locus rearrangement.",
+        "right": "The node and bowel polyps contain the same small B-cell population. Strong nuclear cyclin D1 in a CD5-positive, CD23-negative infiltrate points to mantle cell lymphoma and unifies the nodal, splenic, and intestinal disease.",
+        "wrong": {
+          "A": "Small lymphocytic lymphoma also commonly expresses CD5. Coexpression of CD23 would be more typical, and diffuse nuclear cyclin D1 favors mantle cell lymphoma.",
+          "B": "Diffuse large B-cell lymphoma consists of large atypical lymphoid cells. Both sampled sites here contain small cells with a marker profile characteristic of mantle cell lymphoma.",
+          "C": "Follicular lymphoma commonly forms neoplastic follicles and expresses germinal-center markers such as CD10. Cyclin D1 expression in these CD5-positive small B cells favors mantle cell lymphoma.",
+          "E": "Marginal zone lymphoma can involve mucosal sites and the spleen. It does not ordinarily show the combined CD5 and strong cyclin D1 expression seen in these biopsies."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Mantle cell lymphoma can infiltrate the gastrointestinal mucosa as multiple lymphoid polyps. Its B cells commonly express CD5 and overproduce cyclin D1 because of an immunoglobulin heavy-chain locus rearrangement.",
+          "page": 435,
+          "note": "Gastrointestinal distribution and immunophenotype were studied by endoscopy and biopsy: https://pubmed.ncbi.nlm.nih.gov/17001159/ and https://pubmed.ncbi.nlm.nih.gov/20206107/."
+        },
+        {
+          "part": "right",
+          "statement": "The node and bowel polyps contain the same small B-cell population. Strong nuclear cyclin D1 in a CD5-positive, CD23-negative infiltrate points to mantle cell lymphoma and unifies the nodal, splenic, and intestinal disease.",
+          "page": 435,
+          "note": "Gastrointestinal distribution and immunophenotype were studied by endoscopy and biopsy: https://pubmed.ncbi.nlm.nih.gov/17001159/ and https://pubmed.ncbi.nlm.nih.gov/20206107/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Small lymphocytic lymphoma also commonly expresses CD5. Coexpression of CD23 would be more typical, and diffuse nuclear cyclin D1 favors mantle cell lymphoma.",
+          "page": 437,
+          "note": "Gastrointestinal distribution and immunophenotype were studied by endoscopy and biopsy: https://pubmed.ncbi.nlm.nih.gov/17001159/ and https://pubmed.ncbi.nlm.nih.gov/20206107/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Diffuse large B-cell lymphoma consists of large atypical lymphoid cells. Both sampled sites here contain small cells with a marker profile characteristic of mantle cell lymphoma.",
+          "page": 435,
+          "note": "Gastrointestinal distribution and immunophenotype were studied by endoscopy and biopsy: https://pubmed.ncbi.nlm.nih.gov/17001159/ and https://pubmed.ncbi.nlm.nih.gov/20206107/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Follicular lymphoma commonly forms neoplastic follicles and expresses germinal-center markers such as CD10. Cyclin D1 expression in these CD5-positive small B cells favors mantle cell lymphoma.",
+          "page": 439,
+          "note": "Gastrointestinal distribution and immunophenotype were studied by endoscopy and biopsy: https://pubmed.ncbi.nlm.nih.gov/17001159/ and https://pubmed.ncbi.nlm.nih.gov/20206107/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Marginal zone lymphoma can involve mucosal sites and the spleen. It does not ordinarily show the combined CD5 and strong cyclin D1 expression seen in these biopsies.",
+          "page": 439,
+          "note": "Gastrointestinal distribution and immunophenotype were studied by endoscopy and biopsy: https://pubmed.ncbi.nlm.nih.gov/17001159/ and https://pubmed.ncbi.nlm.nih.gov/20206107/."
+        }
+      ]
+    },
+    {
+      "id": "q928",
+      "questionHash": "0ab48e2c476c3b773290c2e4805c2edbc4d7006d905d80aebafc41c2b8edd422",
+      "parts": {
+        "point": "Factor XII is required for normal contact activation in the laboratory aPTT assay. Severe deficiency can greatly prolong this test in someone whose surgical hemostasis is normal.",
+        "right": "Correction on mixing supports a missing factor. The normal prothrombin time localizes the abnormal screen to the intrinsic pathway. He has tolerated operations without bleeding despite marked aPTT prolongation, a discrepancy typical of factor XII deficiency.",
+        "wrong": {
+          "A": "Factor II is prothrombin, part of the common pathway. Deficiency severe enough to account for this aPTT would also be expected to prolong the prothrombin time.",
+          "B": "Factor V assists activated factor X in forming thrombin. A major deficiency affects both screening tests because the two pathways converge before this step.",
+          "C": "A severe factor VIII deficiency prolongs the aPTT with a normal prothrombin time. Recurrent bleeding into joints or excessive bleeding during surgery would be expected at a severity sufficient to prolong the aPTT this markedly.",
+          "D": "Factor X lies at the point where the intrinsic and extrinsic pathways converge. A major factor X deficit should affect both tests.",
+          "F": "Factor XIII cross-links fibrin after it forms. Its deficiency can cause delayed bleeding while leaving the aPTT and prothrombin time normal."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Factor XII is required for normal contact activation in the laboratory aPTT assay. Severe deficiency can greatly prolong this test in someone whose surgical hemostasis is normal.",
+          "page": 418,
+          "note": "Severe inherited factor XII deficiency with prolonged aPTT and no bleeding history is documented in https://pubmed.ncbi.nlm.nih.gov/10517121/. Coagulation factor pathways are shown in First Aid 2026 p. 418."
+        },
+        {
+          "part": "right",
+          "statement": "Correction on mixing supports a missing factor. The normal prothrombin time localizes the abnormal screen to the intrinsic pathway. He has tolerated operations without bleeding despite marked aPTT prolongation, a discrepancy typical of factor XII deficiency.",
+          "page": 418,
+          "note": "Severe inherited factor XII deficiency with prolonged aPTT and no bleeding history is documented in https://pubmed.ncbi.nlm.nih.gov/10517121/. Coagulation factor pathways are shown in First Aid 2026 p. 418."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Factor II is prothrombin, part of the common pathway. Deficiency severe enough to account for this aPTT would also be expected to prolong the prothrombin time.",
+          "page": 418
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Factor V assists activated factor X in forming thrombin. A major deficiency affects both screening tests because the two pathways converge before this step.",
+          "page": 418
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A severe factor VIII deficiency prolongs the aPTT with a normal prothrombin time. Recurrent bleeding into joints or excessive bleeding during surgery would be expected at a severity sufficient to prolong the aPTT this markedly.",
+          "page": 418
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Factor X lies at the point where the intrinsic and extrinsic pathways converge. A major factor X deficit should affect both tests.",
+          "page": 418
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Factor XIII cross-links fibrin after it forms. Its deficiency can cause delayed bleeding while leaving the aPTT and prothrombin time normal.",
+          "page": 418,
+          "note": "First Aid 2026 p. 434 lists fibrin-stabilizing factor XIII. The tests time initial clot formation."
+        }
+      ]
+    },
+    {
+      "id": "q929",
+      "questionHash": "45c902f92513a91fdf6bf030410c1f99ff585ae2bf949001635b826c6a016f4a",
+      "parts": {
+        "point": "Maternal IgG against a fetal platelet antigen can cross the placenta and cause severe neonatal thrombocytopenia. A mother who lacks that antigen can have a normal platelet count.",
+        "right": "The infant is well apart from petechiae and isolated severe thrombocytopenia. She expresses a paternal platelet antigen absent from the mother. Antibody directed against that antigen can mark the infant’s platelets for removal while sparing maternal platelets.",
+        "wrong": {
+          "A": "Widespread coagulation activation can consume platelets, but it usually accompanies serious illness and consumption of coagulation factors. It does not explain the selective maternal-fetal antigen mismatch.",
+          "C": "Maternal IgM does not cross an intact placenta in meaningful amounts. IgG is the class that reaches the fetus and can recognize the inherited platelet antigen.",
+          "D": "The distinguishing feature is maternal exposure to an antigen inherited by the infant. Maternal alloantibody explains the neonatal onset without requiring the infant to form antibodies against herself.",
+          "E": "Splenic enlargement can sequester platelets, but this infant has no organomegaly. Sequestration would not connect the isolated thrombocytopenia to the paternal platelet antigen."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Maternal IgG against a fetal platelet antigen can cross the placenta and cause severe neonatal thrombocytopenia. A mother who lacks that antigen can have a normal platelet count.",
+          "page": 103,
+          "note": "Canadian Blood Services describes the maternal alloantibody, inheritance of the fetal platelet antigen, and neonatal presentation: https://profedu.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia."
+        },
+        {
+          "part": "right",
+          "statement": "The infant is well apart from petechiae and isolated severe thrombocytopenia. She expresses a paternal platelet antigen absent from the mother. Antibody directed against that antigen can mark the infant’s platelets for removal while sparing maternal platelets.",
+          "page": null,
+          "note": "Canadian Blood Services describes the maternal alloantibody, inheritance of the fetal platelet antigen, and neonatal presentation: https://profedu.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Widespread coagulation activation can consume platelets, but it usually accompanies serious illness and consumption of coagulation factors. It does not explain the selective maternal-fetal antigen mismatch.",
+          "page": 433,
+          "note": "Canadian Blood Services describes the maternal alloantibody, inheritance of the fetal platelet antigen, and neonatal presentation: https://profedu.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Maternal IgM does not cross an intact placenta in meaningful amounts. IgG is the class that reaches the fetus and can recognize the inherited platelet antigen.",
+          "page": 103,
+          "note": "Canadian Blood Services describes the maternal alloantibody, inheritance of the fetal platelet antigen, and neonatal presentation: https://profedu.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The distinguishing feature is maternal exposure to an antigen inherited by the infant. Maternal alloantibody explains the neonatal onset without requiring the infant to form antibodies against herself.",
+          "page": null,
+          "note": "Canadian Blood Services describes the maternal alloantibody, inheritance of the fetal platelet antigen, and neonatal presentation: https://profedu.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Splenic enlargement can sequester platelets, but this infant has no organomegaly. Sequestration would not connect the isolated thrombocytopenia to the paternal platelet antigen.",
+          "page": null,
+          "note": "Canadian Blood Services describes the maternal alloantibody, inheritance of the fetal platelet antigen, and neonatal presentation: https://profedu.blood.ca/en/transfusion/best-practices/testing-and-management-fetal-and-neonatal-alloimmune-thrombocytopenia. The lack of splenomegaly is provided in the original examination."
+        }
+      ]
+    },
+    {
+      "id": "q930",
+      "questionHash": "28565b3af5fcfe13e55a1e9894633447a3334c05e4106b55f38ec54ccafb2173",
+      "parts": {
+        "point": "Early neurologic Lyme disease can affect cranial nerves, nerve roots, and meninges together. Bilateral facial weakness, radicular pain, and lymphocytic cerebrospinal fluid fit this distribution.",
+        "right": "Weakness of the entire face on each side localizes to both facial nerves. The band of burning thoracic pain suggests an affected nerve root, while the headache and spinal fluid show meningeal inflammation. Summer exposure in northern Wisconsin adds support even without a remembered bite or skin lesion.",
+        "wrong": {
+          "A": "Guillain-Barré syndrome can cause bilateral facial weakness. Preserved limb strength and reflexes, painful focal radiculitis, and prominent cerebrospinal fluid lymphocytosis are less typical than the elevated protein with few cells seen in Guillain-Barré syndrome.",
+          "B": "Idiopathic facial palsy usually affects one side. It does not account well for concurrent radicular pain and a lymphocytic meningitis.",
+          "D": "Myasthenia gravis causes fatigable weakness from impaired neuromuscular transmission. It would not cause meningeal inflammation or a painful dermatomal sensory syndrome.",
+          "E": "Ramsay Hunt syndrome commonly produces painful unilateral facial palsy with vesicles near the ear. The absence of vesicles alone is inconclusive, but the bilateral involvement, radiculitis, and exposure pattern favor Lyme disease."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Early neurologic Lyme disease can affect cranial nerves, nerve roots, and meninges together. Bilateral facial weakness, radicular pain, and lymphocytic cerebrospinal fluid fit this distribution.",
+          "page": 144,
+          "note": "CDC neurologic Lyme disease guidance describes facial palsy affecting one or both sides, meningitis and painful radiculoneuropathy: https://www.cdc.gov/lyme/hcp/clinical-care/neurologic-lyme-disease.html."
+        },
+        {
+          "part": "right",
+          "statement": "Weakness of the entire face on each side localizes to both facial nerves. The band of burning thoracic pain suggests an affected nerve root, while the headache and spinal fluid show meningeal inflammation. Summer exposure in northern Wisconsin adds support even without a remembered bite or skin lesion.",
+          "page": 144,
+          "note": "CDC neurologic Lyme disease guidance describes facial palsy affecting one or both sides, meningitis and painful radiculoneuropathy: https://www.cdc.gov/lyme/hcp/clinical-care/neurologic-lyme-disease.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Guillain-Barré syndrome can cause bilateral facial weakness. Preserved limb strength and reflexes, painful focal radiculitis, and prominent cerebrospinal fluid lymphocytosis are less typical than the elevated protein with few cells seen in Guillain-Barré syndrome.",
+          "page": 538,
+          "note": "CDC neurologic Lyme disease guidance describes facial palsy affecting one or both sides, meningitis and painful radiculoneuropathy: https://www.cdc.gov/lyme/hcp/clinical-care/neurologic-lyme-disease.html."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Idiopathic facial palsy usually affects one side. It does not account well for concurrent radicular pain and a lymphocytic meningitis.",
+          "page": 546,
+          "note": "CDC neurologic Lyme disease guidance describes facial palsy affecting one or both sides, meningitis and painful radiculoneuropathy: https://www.cdc.gov/lyme/hcp/clinical-care/neurologic-lyme-disease.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Myasthenia gravis causes fatigable weakness from impaired neuromuscular transmission. It would not cause meningeal inflammation or a painful dermatomal sensory syndrome.",
+          "page": 113,
+          "note": "CDC neurologic Lyme disease guidance describes facial palsy affecting one or both sides, meningitis and painful radiculoneuropathy: https://www.cdc.gov/lyme/hcp/clinical-care/neurologic-lyme-disease.html. Neuromuscular mechanism: https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Ramsay Hunt syndrome commonly produces painful unilateral facial palsy with vesicles near the ear. The absence of vesicles alone is inconclusive, but the bilateral involvement, radiculitis, and exposure pattern favor Lyme disease.",
+          "page": 546,
+          "note": "CDC neurologic Lyme disease guidance describes facial palsy affecting one or both sides, meningitis and painful radiculoneuropathy: https://www.cdc.gov/lyme/hcp/clinical-care/neurologic-lyme-disease.html."
+        }
+      ]
+    },
+    {
+      "id": "q931",
+      "questionHash": "1002f0a640b8c2ee9cda140d29c02e36823d1a124f3dbcd7e3b77d16cb07ee89",
+      "parts": {
+        "point": "Chronic excessive intake of supplemental vitamin B6 can injure sensory neurons. Loss of proprioceptive input can produce gait ataxia even when muscle strength is preserved.",
+        "right": "Her overlapping supplements supply a plausible chronic excess. Low sensory responses, preserved motor responses, and worsening balance when vision is removed identify a predominantly sensory process. The normal B12 and methylmalonic acid concentrations make active cobalamin deficiency less likely.",
+        "wrong": {
+          "A": "Excess vitamin C can cause gastrointestinal symptoms and promote oxalate stones in susceptible people. It is a poor fit for progressive selective sensory dysfunction.",
+          "B": "Cobalamin deficiency can impair vibration and position sense, often with elevated methylmalonic acid. The biochemical results and history of excess supplementation favor pyridoxine toxicity.",
+          "C": "Excess folate can improve the anemia of cobalamin deficiency while neurologic injury progresses. Her normal methylmalonic acid concentration argues against this mechanism.",
+          "E": "Thiamine deficiency can cause peripheral neuropathy. The exposure here is sustained excess vitamin intake, and the predominantly sensory syndrome is characteristic of excess pyridoxine."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Chronic excessive intake of supplemental vitamin B6 can injure sensory neurons. Loss of proprioceptive input can produce gait ataxia even when muscle strength is preserved.",
+          "page": null,
+          "note": "NIH Office of Dietary Supplements describes progressive sensory neuropathy and ataxia from sustained excess supplemental pyridoxine: https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/. A clinical electrodiagnostic case: https://pmc.ncbi.nlm.nih.gov/articles/PMC6040505/."
+        },
+        {
+          "part": "right",
+          "statement": "Her overlapping supplements supply a plausible chronic excess. Low sensory responses, preserved motor responses, and worsening balance when vision is removed identify a predominantly sensory process. The normal B12 and methylmalonic acid concentrations make active cobalamin deficiency less likely.",
+          "page": null,
+          "note": "NIH Office of Dietary Supplements describes progressive sensory neuropathy and ataxia from sustained excess supplemental pyridoxine: https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/. A clinical electrodiagnostic case: https://pmc.ncbi.nlm.nih.gov/articles/PMC6040505/. First Aid 2026 p. 67 covers cobalamin deficiency and methylmalonic acid."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Excess vitamin C can cause gastrointestinal symptoms and promote oxalate stones in susceptible people. It is a poor fit for progressive selective sensory dysfunction.",
+          "page": 67,
+          "note": "NIH Office of Dietary Supplements describes progressive sensory neuropathy and ataxia from sustained excess supplemental pyridoxine: https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/. A clinical electrodiagnostic case: https://pmc.ncbi.nlm.nih.gov/articles/PMC6040505/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Cobalamin deficiency can impair vibration and position sense, often with elevated methylmalonic acid. The biochemical results and history of excess supplementation favor pyridoxine toxicity.",
+          "page": 67,
+          "note": "NIH Office of Dietary Supplements describes progressive sensory neuropathy and ataxia from sustained excess supplemental pyridoxine: https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/. A clinical electrodiagnostic case: https://pmc.ncbi.nlm.nih.gov/articles/PMC6040505/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Excess folate can improve the anemia of cobalamin deficiency while neurologic injury progresses. Her normal methylmalonic acid concentration argues against this mechanism.",
+          "page": 67,
+          "note": "NIH Office of Dietary Supplements describes progressive sensory neuropathy and ataxia from sustained excess supplemental pyridoxine: https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/. A clinical electrodiagnostic case: https://pmc.ncbi.nlm.nih.gov/articles/PMC6040505/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Thiamine deficiency can cause peripheral neuropathy. The exposure here is sustained excess vitamin intake, and the predominantly sensory syndrome is characteristic of excess pyridoxine.",
+          "page": 64,
+          "note": "NIH Office of Dietary Supplements describes progressive sensory neuropathy and ataxia from sustained excess supplemental pyridoxine: https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/. A clinical electrodiagnostic case: https://pmc.ncbi.nlm.nih.gov/articles/PMC6040505/."
+        }
+      ]
+    },
+    {
+      "id": "q932",
+      "questionHash": "62505db9a09391fc6da933cbc5752df052d81a19af857a2fd806066159ff7307",
+      "parts": {
+        "point": "Catatonia is a psychomotor syndrome that can accompany severe mood disorders. Mutism, retention of a passively imposed posture, negativism, and imitation of movements are characteristic signs.",
+        "right": "She tracks the examiner while remaining mute, sustains a placed limb against gravity, and sometimes resists or imitates movements. This collection of elicited motor signs suggests catatonia superimposed on depression.",
+        "wrong": {
+          "A": "Akinetic mutism can leave an awake patient with very little spontaneous speech or movement. Imitation of gestures and sustained imposed postures are more typical of catatonia.",
+          "C": "Delirium ordinarily involves impaired attention or a fluctuating level of awareness. The sustained imposed posture, negativism, and imitation make catatonia a better explanation for the observed behavior.",
+          "D": "Drug-induced parkinsonism can cause bradykinesia and rigidity. There is no medication exposure, and a parkinsonian syndrome would not explain echopraxia and these imposed postures.",
+          "E": "Locked-in syndrome typically preserves consciousness and vertical gaze despite profound paralysis. This patient can copy a movement and actively oppose the examiner, demonstrating motor output."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Catatonia is a psychomotor syndrome that can accompany severe mood disorders. Mutism, retention of a passively imposed posture, negativism, and imitation of movements are characteristic signs.",
+          "page": null,
+          "note": "The British Association for Psychopharmacology describes catatonic signs and the differential with akinetic mutism, delirium, movement disorders, and locked-in syndrome: https://journals.sagepub.com/doi/10.1177/02698811231158232."
+        },
+        {
+          "part": "right",
+          "statement": "She tracks the examiner while remaining mute, sustains a placed limb against gravity, and sometimes resists or imitates movements. This collection of elicited motor signs suggests catatonia superimposed on depression.",
+          "page": null,
+          "note": "The British Association for Psychopharmacology describes catatonic signs and the differential with akinetic mutism, delirium, movement disorders, and locked-in syndrome: https://journals.sagepub.com/doi/10.1177/02698811231158232."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Akinetic mutism can leave an awake patient with very little spontaneous speech or movement. Imitation of gestures and sustained imposed postures are more typical of catatonia.",
+          "page": 524,
+          "note": "The British Association for Psychopharmacology describes catatonic signs and the differential with akinetic mutism, delirium, movement disorders, and locked-in syndrome: https://journals.sagepub.com/doi/10.1177/02698811231158232."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Delirium ordinarily involves impaired attention or a fluctuating level of awareness. The sustained imposed posture, negativism, and imitation make catatonia a better explanation for the observed behavior.",
+          "page": 575,
+          "note": "The British Association for Psychopharmacology describes catatonic signs and the differential with akinetic mutism, delirium, movement disorders, and locked-in syndrome: https://journals.sagepub.com/doi/10.1177/02698811231158232."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Drug-induced parkinsonism can cause bradykinesia and rigidity. There is no medication exposure, and a parkinsonian syndrome would not explain echopraxia and these imposed postures.",
+          "page": 591,
+          "note": "The British Association for Psychopharmacology describes catatonic signs and the differential with akinetic mutism, delirium, movement disorders, and locked-in syndrome: https://journals.sagepub.com/doi/10.1177/02698811231158232."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Locked-in syndrome typically preserves consciousness and vertical gaze despite profound paralysis. This patient can copy a movement and actively oppose the examiner, demonstrating motor output.",
+          "page": 526,
+          "note": "The British Association for Psychopharmacology describes catatonic signs and the differential with akinetic mutism, delirium, movement disorders, and locked-in syndrome: https://journals.sagepub.com/doi/10.1177/02698811231158232."
+        }
+      ]
+    },
+    {
+      "id": "q933",
+      "questionHash": "9c5e19257dbdfe370b26ed2aaeec5de5ae78277a8c43ef5ca263482ffc49f568",
+      "parts": {
+        "point": "Recurrent bouts of spontaneous vertigo with fluctuating sensorineural hearing loss and unilateral fullness or tinnitus suggest Ménière disease. It is associated with excess endolymph within the membranous labyrinth.",
+        "right": "Low-frequency thresholds are substantially worse during symptoms and closer to normal between episodes. Bone conduction tracks air conduction, supporting a sensorineural deficit. The hearing pattern and attacks lasting hours point to endolymphatic hydrops.",
+        "wrong": {
+          "A": "Fluid or debris in the external canal would impair sound conduction and can create an air-bone gap. It does not explain the sensorineural pattern with spontaneous vertigo.",
+          "B": "The mastoid air cells communicate with the middle ear. Mastoid disease is distinct from an inner ear fluid disorder causing fluctuating sensorineural thresholds.",
+          "D": "Middle ear fluid interferes with transmission through the tympanic membrane and ossicles. Bone conduction would be better preserved than air conduction.",
+          "E": "The scala tympani contains perilymph. The compartment that distends in endolymphatic hydrops is the membranous labyrinth, which includes the cochlear duct."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Recurrent bouts of spontaneous vertigo with fluctuating sensorineural hearing loss and unilateral fullness or tinnitus suggest Ménière disease. It is associated with excess endolymph within the membranous labyrinth.",
+          "page": 549,
+          "note": "Bárány Society and collaborating societies specify spontaneous attacks with low- to mid-frequency sensorineural loss and fluctuating aural symptoms: https://pubmed.ncbi.nlm.nih.gov/25882471/. The audiogram is original."
+        },
+        {
+          "part": "right",
+          "statement": "Low-frequency thresholds are substantially worse during symptoms and closer to normal between episodes. Bone conduction tracks air conduction, supporting a sensorineural deficit. The hearing pattern and attacks lasting hours point to endolymphatic hydrops.",
+          "page": 549,
+          "note": "Bárány Society and collaborating societies specify spontaneous attacks with low- to mid-frequency sensorineural loss and fluctuating aural symptoms: https://pubmed.ncbi.nlm.nih.gov/25882471/. The audiogram is original."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Fluid or debris in the external canal would impair sound conduction and can create an air-bone gap. It does not explain the sensorineural pattern with spontaneous vertigo.",
+          "page": 548,
+          "note": "Bárány Society and collaborating societies specify spontaneous attacks with low- to mid-frequency sensorineural loss and fluctuating aural symptoms: https://pubmed.ncbi.nlm.nih.gov/25882471/. The audiogram is original."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The mastoid air cells communicate with the middle ear. Mastoid disease is distinct from an inner ear fluid disorder causing fluctuating sensorineural thresholds.",
+          "page": 547,
+          "note": "Bárány Society and collaborating societies specify spontaneous attacks with low- to mid-frequency sensorineural loss and fluctuating aural symptoms: https://pubmed.ncbi.nlm.nih.gov/25882471/. The audiogram is original."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Middle ear fluid interferes with transmission through the tympanic membrane and ossicles. Bone conduction would be better preserved than air conduction.",
+          "page": 548
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The scala tympani contains perilymph. The compartment that distends in endolymphatic hydrops is the membranous labyrinth, which includes the cochlear duct.",
+          "page": 549,
+          "note": "Bárány Society and collaborating societies specify spontaneous attacks with low- to mid-frequency sensorineural loss and fluctuating aural symptoms: https://pubmed.ncbi.nlm.nih.gov/25882471/. The audiogram is original. For the fluid spaces see https://www.ncbi.nlm.nih.gov/books/NBK532311/."
+        }
+      ]
+    },
+    {
+      "id": "q934",
+      "questionHash": "028898e51b337f9164ccdb607897bb313a12d51a069e9626ec002fa75b50aa98",
+      "parts": {
+        "point": "Baclofen activates metabotropic GABA-B receptors and reduces spinal excitatory transmission. Its presynaptic effects include inhibition of voltage-dependent calcium entry.",
+        "right": "The patient has spasticity from an upper motor neuron disorder. Reduced calcium entry through a G-protein-dependent, nonadrenergic mechanism points to baclofen. Unlike a GABA-A modulator, it need not increase chloride conductance.",
+        "wrong": {
+          "B": "Botulinum toxin reduces acetylcholine release at the neuromuscular junction by cleaving proteins required for vesicle fusion. It is given locally for focal spasticity and does not act through this spinal G-protein pathway.",
+          "C": "Dantrolene reduces calcium release from the skeletal muscle sarcoplasmic reticulum. The measured effect here occurs at excitatory nerve terminals in the spinal cord.",
+          "D": "Diazepam potentiates GABA-A receptor function and can relieve muscle spasm. GABA-A receptors are ligand-gated chloride channels, in contrast to the metabotropic mechanism observed here.",
+          "E": "Tizanidine acts through central α2-adrenergic receptors. Persistence of the drug effect during α2 blockade makes that mechanism unlikely."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Baclofen activates metabotropic GABA-B receptors and reduces spinal excitatory transmission. Its presynaptic effects include inhibition of voltage-dependent calcium entry.",
+          "page": 567,
+          "note": "Presynaptic GABA-B modulation of calcium current and transmitter release was measured in https://pubmed.ncbi.nlm.nih.gov/9547222/."
+        },
+        {
+          "part": "right",
+          "statement": "The patient has spasticity from an upper motor neuron disorder. Reduced calcium entry through a G-protein-dependent, nonadrenergic mechanism points to baclofen. Unlike a GABA-A modulator, it need not increase chloride conductance.",
+          "page": 567,
+          "note": "Presynaptic GABA-B modulation of calcium current and transmitter release was measured in https://pubmed.ncbi.nlm.nih.gov/9547222/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Botulinum toxin reduces acetylcholine release at the neuromuscular junction by cleaving proteins required for vesicle fusion. It is given locally for focal spasticity and does not act through this spinal G-protein pathway.",
+          "page": 238,
+          "note": "First Aid 2026 p. 545 describes local botulinum toxin use for spasticity."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Dantrolene reduces calcium release from the skeletal muscle sarcoplasmic reticulum. The measured effect here occurs at excitatory nerve terminals in the spinal cord.",
+          "page": 567
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Diazepam potentiates GABA-A receptor function and can relieve muscle spasm. GABA-A receptors are ligand-gated chloride channels, in contrast to the metabotropic mechanism observed here.",
+          "page": 562,
+          "note": "Presynaptic GABA-B modulation of calcium current and transmitter release was measured in https://pubmed.ncbi.nlm.nih.gov/9547222/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tizanidine acts through central α2-adrenergic receptors. Persistence of the drug effect during α2 blockade makes that mechanism unlikely.",
+          "page": 567,
+          "note": "Presynaptic GABA-B modulation of calcium current and transmitter release was measured in https://pubmed.ncbi.nlm.nih.gov/9547222/."
+        }
+      ]
+    },
+    {
+      "id": "q935",
+      "questionHash": "7d96fdfebe6eb9e9a383953f1c76532d65adf0616751e41d83865989e2cd6c05",
+      "parts": {
+        "point": "Carnitine palmitoyltransferase II regenerates long-chain acyl-CoA from acylcarnitine on the matrix side of the inner mitochondrial membrane. Muscle depends increasingly on oxidation of these fatty acids during fasting and prolonged exercise.",
+        "right": "The labeled acylcarnitine enters the matrix, so the transport step works. The failure to convert it back to acyl-CoA prevents long-chain fatty acid oxidation there. Octanoate can bypass the long-chain carnitine shuttle. This explains why a long hike without food can provoke muscle breakdown even though brief exercise is well tolerated.",
+        "wrong": {
+          "D": "Medium-chain acyl-CoA dehydrogenase acts on medium-chain fatty acyl-CoA during beta-oxidation. Preserved use of octanoate and failure at a long-chain acylcarnitine conversion point elsewhere.",
+          "C": "The translocase moves long-chain acylcarnitine across the inner mitochondrial membrane. The tracer reaches the matrix, so loss of this transport step cannot explain the test result.",
+          "A": "Carnitine palmitoyltransferase I forms long-chain acylcarnitine on the outer mitochondrial membrane. Adding the labeled acylcarnitine bypasses that step, yet matrix acyl-CoA production remains low.",
+          "E": "Muscle glycogen phosphorylase releases glucose units from muscle glycogen. Its deficiency can cause exercise-induced cramps and dark urine, but it does not impair conversion of long-chain acylcarnitine to acyl-CoA."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Carnitine palmitoyltransferase II regenerates long-chain acyl-CoA from acylcarnitine on the matrix side of the inner mitochondrial membrane. Muscle depends increasingly on oxidation of these fatty acids during fasting and prolonged exercise.",
+          "page": 87,
+          "note": "First Aid 2026 p. 87 diagrams long-chain fat transport. GeneReviews describes the matrix reaction, the prolonged exercise and fasting triggers, and preservation of medium-chain fuel use: https://www.ncbi.nlm.nih.gov/books/NBK1253/."
+        },
+        {
+          "part": "right",
+          "statement": "The labeled acylcarnitine enters the matrix, so the transport step works. The failure to convert it back to acyl-CoA prevents long-chain fatty acid oxidation there. Octanoate can bypass the long-chain carnitine shuttle. This explains why a long hike without food can provoke muscle breakdown even though brief exercise is well tolerated.",
+          "page": 87,
+          "note": "First Aid 2026 p. 87 diagrams long-chain fat transport. GeneReviews describes the matrix reaction, the prolonged exercise and fasting triggers, and preservation of medium-chain fuel use: https://www.ncbi.nlm.nih.gov/books/NBK1253/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Medium-chain acyl-CoA dehydrogenase acts on medium-chain fatty acyl-CoA during beta-oxidation. Preserved use of octanoate and failure at a long-chain acylcarnitine conversion point elsewhere.",
+          "page": 87
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The translocase moves long-chain acylcarnitine across the inner mitochondrial membrane. The tracer reaches the matrix, so loss of this transport step cannot explain the test result.",
+          "page": 87,
+          "note": "First Aid 2026 p. 87 diagrams long-chain fat transport. GeneReviews describes the matrix reaction, the prolonged exercise and fasting triggers, and preservation of medium-chain fuel use: https://www.ncbi.nlm.nih.gov/books/NBK1253/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Carnitine palmitoyltransferase I forms long-chain acylcarnitine on the outer mitochondrial membrane. Adding the labeled acylcarnitine bypasses that step, yet matrix acyl-CoA production remains low.",
+          "page": 87,
+          "note": "First Aid 2026 p. 87 diagrams long-chain fat transport. GeneReviews describes the matrix reaction, the prolonged exercise and fasting triggers, and preservation of medium-chain fuel use: https://www.ncbi.nlm.nih.gov/books/NBK1253/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Muscle glycogen phosphorylase releases glucose units from muscle glycogen. Its deficiency can cause exercise-induced cramps and dark urine, but it does not impair conversion of long-chain acylcarnitine to acyl-CoA.",
+          "page": 85,
+          "note": "First Aid 2026 p. 87 diagrams the fatty acid pathway."
+        }
+      ]
+    },
+    {
+      "id": "q936",
+      "questionHash": "41a270e14b5c24b8ab231721903b48247cffc44c7179d4f31243614320fd5091",
+      "parts": {
+        "point": "Pityriasis versicolor is a superficial Malassezia infection that alters pigmentation and produces fine scale. A scraping can show clusters of yeast interspersed with short hyphae.",
+        "right": "The eruption lies on the shoulders and upper trunk, and its pale areas stand out against tanned skin. Scraping brings out fine scale containing the two characteristic fungal forms. The appearance supports tinea versicolor, despite the fact that Malassezia is a yeast rather than a dermatophyte.",
+        "wrong": {
+          "A": "Pityriasis alba can cause lightly scaling hypopigmented patches, particularly on the face. It is an eczematous condition and would not produce this combination of yeast and hyphae on microscopy.",
+          "B": "Pityriasis rosea generally begins with a larger scaly plaque followed by smaller oval plaques along trunk skin lines. It does not explain the fungal elements in the scale.",
+          "C": "Tinea corporis generally forms expanding rings with a scaly rim and central clearing. Its dermatophytes produce branching hyphae, rather than the clusters of yeast cells accompanying short hyphae here.",
+          "E": "Vitiligo causes complete depigmentation through melanocyte loss. It would not account for a fine surface scale containing yeast and hyphae."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pityriasis versicolor is a superficial Malassezia infection that alters pigmentation and produces fine scale. A scraping can show clusters of yeast interspersed with short hyphae.",
+          "page": 488
+        },
+        {
+          "part": "right",
+          "statement": "The eruption lies on the shoulders and upper trunk, and its pale areas stand out against tanned skin. Scraping brings out fine scale containing the two characteristic fungal forms. The appearance supports tinea versicolor, despite the fact that Malassezia is a yeast rather than a dermatophyte.",
+          "page": 488
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Pityriasis alba can cause lightly scaling hypopigmented patches, particularly on the face. It is an eczematous condition and would not produce this combination of yeast and hyphae on microscopy.",
+          "page": null,
+          "note": "The Primary Care Dermatology Society describes typical pityriasis alba: https://www.pcds.org.uk/clinical-guidance/pityriasis-alba. First Aid 2026 p. 488 describes the positive microscopy in versicolor."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Pityriasis rosea generally begins with a larger scaly plaque followed by smaller oval plaques along trunk skin lines. It does not explain the fungal elements in the scale.",
+          "page": 492
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Tinea corporis generally forms expanding rings with a scaly rim and central clearing. Its dermatophytes produce branching hyphae, rather than the clusters of yeast cells accompanying short hyphae here.",
+          "page": 488
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Vitiligo causes complete depigmentation through melanocyte loss. It would not account for a fine surface scale containing yeast and hyphae.",
+          "page": 484
+        }
+      ]
+    },
+    {
+      "id": "q937",
+      "questionHash": "36f1b02ebeafb0f64b3903cdfe16fdc3706130dff40419015a23f12f1f0ae7bf",
+      "parts": {
+        "point": "Dupuytren contracture develops in the palmar fascia. An initially small nodule can become a fibrous cord that draws one or more fingers into flexion.",
+        "right": "The cord extends from the palm toward the ulnar digits, pulling the overlying skin and limiting passive extension. Active flexion is preserved because the flexor tendons can still glide and pull. The affected sheet of fascia is the palmar aponeurosis.",
+        "wrong": {
+          "A": "Narrowing at a flexor pulley can cause trigger finger, with a digit that catches or snaps during flexion and extension. It does not typically produce a long, skin-tethering palmar cord.",
+          "C": "A disrupted superficial flexor tendon would weaken active flexion at the proximal interphalangeal joint. This patient can flex, but an external band prevents passive straightening.",
+          "D": "The transverse carpal ligament forms the roof of the carpal tunnel. A process beneath it can compress the median nerve, producing sensory symptoms and thenar weakness instead of a cord extending along the ulnar digits.",
+          "E": "An interphalangeal volar plate stabilizes a single joint and can be injured by hyperextension. It would not form a cord extending from the palm to two fingers."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Dupuytren contracture develops in the palmar fascia. An initially small nodule can become a fibrous cord that draws one or more fingers into flexion.",
+          "page": 465,
+          "note": "The American Society for Surgery of the Hand describes the skin pits, palmar cords, and progressive loss of extension: https://assh.my.site.com/handcare/condition/dupuytrens-contracture."
+        },
+        {
+          "part": "right",
+          "statement": "The cord extends from the palm toward the ulnar digits, pulling the overlying skin and limiting passive extension. Active flexion is preserved because the flexor tendons can still glide and pull. The affected sheet of fascia is the palmar aponeurosis.",
+          "page": 465,
+          "note": "The American Society for Surgery of the Hand describes the skin pits, palmar cords, and progressive loss of extension: https://assh.my.site.com/handcare/condition/dupuytrens-contracture."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Narrowing at a flexor pulley can cause trigger finger, with a digit that catches or snaps during flexion and extension. It does not typically produce a long, skin-tethering palmar cord.",
+          "page": null,
+          "note": "The American Society for Surgery of the Hand describes triggering at the tendon sheath: https://assh.my.site.com/handcare/condition/trigger-finger. First Aid 2026 p. 465 describes Dupuytren disease."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A disrupted superficial flexor tendon would weaken active flexion at the proximal interphalangeal joint. This patient can flex, but an external band prevents passive straightening.",
+          "page": null,
+          "note": "The American Academy of Orthopaedic Surgeons illustrates the flexor tendons and loss of active flexion with injury: https://www.orthoinfo.org/bodypart/hand-wrist/flexor-tendon-injuries/. The motion findings come from the original case."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The transverse carpal ligament forms the roof of the carpal tunnel. A process beneath it can compress the median nerve, producing sensory symptoms and thenar weakness instead of a cord extending along the ulnar digits.",
+          "page": 453
+        },
+        {
+          "part": "wrong.E",
+          "statement": "An interphalangeal volar plate stabilizes a single joint and can be injured by hyperextension. It would not form a cord extending from the palm to two fingers.",
+          "page": null,
+          "note": "The British Society for Surgery of the Hand describes the location and mechanism of volar plate injury: https://www.bssh.ac.uk/patients/conditions/1021/volar_plate_injury. The comparison is based on the palpable distribution."
+        }
+      ]
+    },
+    {
+      "id": "q938",
+      "questionHash": "517ff720f74554f96dbb47d614650ca21be3ad638f2a5c9065ce45527f3e8b76",
+      "parts": {
+        "point": "A Salter-Harris III fracture runs through the epiphysis and extends along the growth plate. The articular surface is involved while the metaphysis is spared.",
+        "right": "The CT reconstruction shows the full fracture. It starts at the ankle joint surface, passes through the epiphysis, and turns outward along the growth plate without entering the metaphysis. That combination identifies a type III injury.",
+        "wrong": {
+          "A": "A type I fracture separates bone along the physis without a fracture line through the epiphysis. Here the epiphyseal bone is split down to the ankle joint.",
+          "B": "A type II fracture involves the physis and metaphysis. The fracture drawn here takes an articular path on the opposite side of the growth plate.",
+          "D": "A type IV fracture crosses the epiphysis, physis, and metaphysis. The lack of a metaphyseal segment excludes that pattern.",
+          "E": "A type V injury compresses the growth plate. It does not produce the distinct articular fracture line and turn along the physis shown here."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A Salter-Harris III fracture runs through the epiphysis and extends along the growth plate. The articular surface is involved while the metaphysis is spared.",
+          "page": null,
+          "note": "No Salter-Harris table was found in First Aid 2026. The American Academy of Orthopaedic Surgeons illustrates fracture types I–V: https://www.orthoinfo.org/diseases--conditions/broken-bones/growth-plate-fractures/."
+        },
+        {
+          "part": "right",
+          "statement": "The CT reconstruction shows the full fracture. It starts at the ankle joint surface, passes through the epiphysis, and turns outward along the growth plate without entering the metaphysis. That combination identifies a type III injury.",
+          "page": null,
+          "note": "No Salter-Harris table was found in First Aid 2026. The American Academy of Orthopaedic Surgeons illustrates fracture types I–V: https://www.orthoinfo.org/diseases--conditions/broken-bones/growth-plate-fractures/. The course is drawn in the original diagram."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A type I fracture separates bone along the physis without a fracture line through the epiphysis. Here the epiphyseal bone is split down to the ankle joint.",
+          "page": null,
+          "note": "No Salter-Harris table was found in First Aid 2026. The American Academy of Orthopaedic Surgeons illustrates fracture types I–V: https://www.orthoinfo.org/diseases--conditions/broken-bones/growth-plate-fractures/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A type II fracture involves the physis and metaphysis. The fracture drawn here takes an articular path on the opposite side of the growth plate.",
+          "page": null,
+          "note": "No Salter-Harris table was found in First Aid 2026. The American Academy of Orthopaedic Surgeons illustrates fracture types I–V: https://www.orthoinfo.org/diseases--conditions/broken-bones/growth-plate-fractures/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A type IV fracture crosses the epiphysis, physis, and metaphysis. The lack of a metaphyseal segment excludes that pattern.",
+          "page": null,
+          "note": "No Salter-Harris table was found in First Aid 2026. The American Academy of Orthopaedic Surgeons illustrates fracture types I–V: https://www.orthoinfo.org/diseases--conditions/broken-bones/growth-plate-fractures/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A type V injury compresses the growth plate. It does not produce the distinct articular fracture line and turn along the physis shown here.",
+          "page": null,
+          "note": "No Salter-Harris table was found in First Aid 2026. The American Academy of Orthopaedic Surgeons illustrates fracture types I–V: https://www.orthoinfo.org/diseases--conditions/broken-bones/growth-plate-fractures/."
+        }
+      ]
+    },
+    {
+      "id": "q939",
+      "questionHash": "ea97383f74938b398f95523ecdf814dbfb9c6eb57dd28270bd7463b030fba71d",
+      "parts": {
+        "point": "Nitroprusside dilates both arterioles and veins. Arteriolar dilation lowers systemic vascular resistance, while venous dilation reduces ventricular preload.",
+        "right": "The arteriolar effect lowers the resistance against which the failing left ventricle ejects. Venous dilation allows more blood to remain in peripheral capacitance vessels. Together these changes lower filling pressure and pulmonary congestion before diuresis changes total fluid volume.",
+        "wrong": {
+          "B": "The decrease in filling pressure fits venous dilation. Increased systemic resistance would require arteriolar constriction, opposite to the direct action of nitroprusside.",
+          "C": "The fall in systemic vascular resistance fits arteriolar dilation. With venous dilation and easier ventricular ejection, the expected change in elevated left ventricular filling pressure is downward.",
+          "D": "Rising filling pressure and systemic vascular resistance would increase pulmonary congestion and ventricular workload. Nitroprusside directly relaxes both capacitance and resistance vessels."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Nitroprusside dilates both arterioles and veins. Arteriolar dilation lowers systemic vascular resistance, while venous dilation reduces ventricular preload.",
+          "page": 323,
+          "note": "FDA prescribing information describes decreases in systemic vascular resistance and left ventricular filling pressure in acute heart failure: https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/209387s004lbl.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "The arteriolar effect lowers the resistance against which the failing left ventricle ejects. Venous dilation allows more blood to remain in peripheral capacitance vessels. Together these changes lower filling pressure and pulmonary congestion before diuresis changes total fluid volume.",
+          "page": 323,
+          "note": "FDA prescribing information describes decreases in systemic vascular resistance and left ventricular filling pressure in acute heart failure: https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/209387s004lbl.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The decrease in filling pressure fits venous dilation. Increased systemic resistance would require arteriolar constriction, opposite to the direct action of nitroprusside.",
+          "page": 323,
+          "note": "FDA prescribing information describes decreases in systemic vascular resistance and left ventricular filling pressure in acute heart failure: https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/209387s004lbl.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The fall in systemic vascular resistance fits arteriolar dilation. With venous dilation and easier ventricular ejection, the expected change in elevated left ventricular filling pressure is downward.",
+          "page": 323,
+          "note": "FDA prescribing information describes decreases in systemic vascular resistance and left ventricular filling pressure in acute heart failure: https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/209387s004lbl.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Rising filling pressure and systemic vascular resistance would increase pulmonary congestion and ventricular workload. Nitroprusside directly relaxes both capacitance and resistance vessels.",
+          "page": 323,
+          "note": "FDA prescribing information describes decreases in systemic vascular resistance and left ventricular filling pressure in acute heart failure: https://www.accessdata.fda.gov/drugsatfda_docs/label/2018/209387s004lbl.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q940",
+      "questionHash": "522db6bb89a8521ceac499e2198fc1cbab060d58e61253dce262c3db24dab09d",
+      "parts": {
+        "point": "Ventricular septal rupture after myocardial infarction creates an acute left-to-right shunt. An abrupt increase in oxygen saturation on moving from the right atrium into the right ventricle localizes the shunt.",
+        "right": "Four days after infarction, the patient develops shock and a new harsh murmur with a thrill. Oxygen saturation jumps from 59% in the right atrium to 81% in the ventricle and stays elevated in the pulmonary artery. Oxygenated blood must be entering at ventricular level, consistent with rupture of infarcted septum.",
+        "wrong": {
+          "A": "Free-wall rupture allows blood to enter the pericardial space and can cause abrupt tamponade. It does not deliver oxygenated ventricular blood into the right ventricular cavity.",
+          "B": "Papillary muscle rupture can cause shock, pulmonary edema, and a new murmur. The regurgitant jet enters the left atrium, so it would not create a right atrium-to-ventricle oxygen step-up.",
+          "C": "Additional ischemic myocardium could reduce cardiac output after recurrent occlusion. Pump failure alone would not produce an abrupt oxygen step-up in the right ventricle or the new thrill.",
+          "D": "A true ventricular aneurysm can follow healing of a transmural infarct and contribute to heart failure or mural thrombus. Its walls contain the blood and do not provide a new shunt into the right ventricle."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ventricular septal rupture after myocardial infarction creates an acute left-to-right shunt. An abrupt increase in oxygen saturation on moving from the right atrium into the right ventricle localizes the shunt.",
+          "page": 308,
+          "note": "First Aid 2026 p. 301 describes the right ventricular oxygen step-up in a ventricular septal defect."
+        },
+        {
+          "part": "right",
+          "statement": "Four days after infarction, the patient develops shock and a new harsh murmur with a thrill. Oxygen saturation jumps from 59% in the right atrium to 81% in the ventricle and stays elevated in the pulmonary artery. Oxygenated blood must be entering at ventricular level, consistent with rupture of infarcted septum.",
+          "page": 308,
+          "note": "First Aid 2026 pp. 301 and 313 cover shunt localization and mechanical infarction complications."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Free-wall rupture allows blood to enter the pericardial space and can cause abrupt tamponade. It does not deliver oxygenated ventricular blood into the right ventricular cavity.",
+          "page": 308
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Papillary muscle rupture can cause shock, pulmonary edema, and a new murmur. The regurgitant jet enters the left atrium, so it would not create a right atrium-to-ventricle oxygen step-up.",
+          "page": 308,
+          "note": "First Aid 2026 p. 295 describes the direction of mitral regurgitation."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Additional ischemic myocardium could reduce cardiac output after recurrent occlusion. Pump failure alone would not produce an abrupt oxygen step-up in the right ventricle or the new thrill.",
+          "page": null,
+          "note": "Hemodynamic inference from the original saturations. First Aid 2026 p. 301 describes right ventricular oxygen enrichment by a septal shunt."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A true ventricular aneurysm can follow healing of a transmural infarct and contribute to heart failure or mural thrombus. Its walls contain the blood and do not provide a new shunt into the right ventricle.",
+          "page": 308
+        }
+      ]
+    },
+    {
+      "id": "q941",
+      "questionHash": "af68b33e6462bdf10393afe2c8146c4b5ca4287e43e59bc767dfe9048bdcd999",
+      "parts": {
+        "point": "The fourth heart sound occurs during atrial contraction late in diastole. A hypertrophied, poorly compliant ventricle can generate this low-frequency sound just before the first heart sound.",
+        "right": "The arrow follows the P wave, when atrial contraction augments ventricular filling, and precedes the large sound near the QRS. Longstanding hypertension has produced concentric hypertrophy. The stiff ventricle resists the final inflow from the atrium even though its ejection fraction is preserved.",
+        "wrong": {
+          "A": "A prolapsing mitral leaflet and its chordae can tense abruptly as the ventricle contracts, producing a systolic click. The marked sound occurs before systole.",
+          "C": "Aortic valve closure contributes to the second heart sound at the end of ventricular ejection. This component of S2 follows the QRS complex. The marked sound occurs before the QRS complex, during atrial contraction.",
+          "D": "Mitral closure contributes to the first heart sound near the onset of ventricular systole. That corresponds to the large burst after the arrow, not the small sound that precedes it.",
+          "E": "A stenotic mitral valve may generate an opening snap early in diastole, soon after the second heart sound. The arrow lies at the other end of diastole, following the next atrial depolarization.",
+          "F": "Rapid passive ventricular filling can generate a third heart sound shortly after the second heart sound, especially in a dilated ventricle. The marked burst is timed to the atrial contribution to filling."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The fourth heart sound occurs during atrial contraction late in diastole. A hypertrophied, poorly compliant ventricle can generate this low-frequency sound just before the first heart sound.",
+          "page": 291
+        },
+        {
+          "part": "right",
+          "statement": "The arrow follows the P wave, when atrial contraction augments ventricular filling, and precedes the large sound near the QRS. Longstanding hypertension has produced concentric hypertrophy. The stiff ventricle resists the final inflow from the atrium even though its ejection fraction is preserved.",
+          "page": 291,
+          "note": "First Aid 2026 p. 316 describes filling abnormalities with preserved ejection fraction. An original Doppler study correlated S4, atrial systole and hypertensive wall thickening: https://pubmed.ncbi.nlm.nih.gov/3351146/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A prolapsing mitral leaflet and its chordae can tense abruptly as the ventricle contracts, producing a systolic click. The marked sound occurs before systole.",
+          "page": 295
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Aortic valve closure contributes to the second heart sound at the end of ventricular ejection. This component of S2 follows the QRS complex. The marked sound occurs before the QRS complex, during atrial contraction.",
+          "page": 291
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Mitral closure contributes to the first heart sound near the onset of ventricular systole. That corresponds to the large burst after the arrow, not the small sound that precedes it.",
+          "page": 291
+        },
+        {
+          "part": "wrong.E",
+          "statement": "A stenotic mitral valve may generate an opening snap early in diastole, soon after the second heart sound. The arrow lies at the other end of diastole, following the next atrial depolarization.",
+          "page": 295
+        },
+        {
+          "part": "wrong.F",
+          "statement": "Rapid passive ventricular filling can generate a third heart sound shortly after the second heart sound, especially in a dilated ventricle. The marked burst is timed to the atrial contribution to filling.",
+          "page": 291
+        }
+      ]
+    },
+    {
+      "id": "q942",
+      "questionHash": "bde211af35166dede8f4c09b0de3124fad2017b4b32b2f2e8b376bb7161efe2b",
+      "parts": {
+        "point": "Late syphilis can inflame and narrow the vasa vasorum that nourish the outer aortic wall. Medial ischemia damages elastic tissue, weakening the ascending aorta and allowing it to dilate.",
+        "right": "The remote self-healing genital ulcer, positive treponemal test, ascending aortic dilation, and plasma cell infiltrate in the outer wall support syphilitic aortitis. Obliteration of small adventitial vessels deprives the media of blood. Scarring and elastic loss account for the wrinkled intima and root dilation, which can cause aortic regurgitation.",
+        "wrong": {
+          "A": "Atherosclerosis can weaken the aorta and is strongly associated with infrarenal abdominal aneurysms. Disease beginning in an intimal plaque would not explain this plasma cell-rich inflammation centered in the outer wall of the ascending aorta.",
+          "B": "Microbial infection of a diseased arterial segment can also cause an aneurysm. Direct infection of a plaque differs from the chronic inflammation of its small nutrient arteries suggested by the proximal distribution and syphilis history.",
+          "C": "Abnormal fibrillin in Marfan syndrome can cause medial degeneration and aortic root dilation. It would not cause the inflammatory adventitial changes seen here.",
+          "D": "Polyarteritis nodosa can produce necrotizing inflammation and aneurysms of medium-sized arteries. The disease described here is centered on the vessels supplying the wall of a large elastic artery."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Late syphilis can inflame and narrow the vasa vasorum that nourish the outer aortic wall. Medial ischemia damages elastic tissue, weakening the ascending aorta and allowing it to dilate.",
+          "page": 319
+        },
+        {
+          "part": "right",
+          "statement": "The remote self-healing genital ulcer, positive treponemal test, ascending aortic dilation, and plasma cell infiltrate in the outer wall support syphilitic aortitis. Obliteration of small adventitial vessels deprives the media of blood. Scarring and elastic loss account for the wrinkled intima and root dilation, which can cause aortic regurgitation.",
+          "page": 319,
+          "note": "First Aid 2026 p. 145 describes the clinical stages of syphilis."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Atherosclerosis can weaken the aorta and is strongly associated with infrarenal abdominal aneurysms. Disease beginning in an intimal plaque would not explain this plasma cell-rich inflammation centered in the outer wall of the ascending aorta.",
+          "page": 304,
+          "note": "First Aid 2026 p. 319 describes the contrast with syphilitic aortic disease."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Microbial infection of a diseased arterial segment can also cause an aneurysm. Direct infection of a plaque differs from the chronic inflammation of its small nutrient arteries suggested by the proximal distribution and syphilis history.",
+          "page": null,
+          "note": "The ACC/AHA aortic disease guideline discusses infectious aortitis and bloodstream seeding of diseased aorta: https://doi.org/10.1161/CIR.0000000000001106. First Aid 2026 p. 319 describes syphilitic injury."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Abnormal fibrillin in Marfan syndrome can cause medial degeneration and aortic root dilation. It would not cause the inflammatory adventitial changes seen here.",
+          "page": 50,
+          "note": "First Aid 2026 p. 319 covers the outer wall inflammation in syphilitic aortitis."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Polyarteritis nodosa can produce necrotizing inflammation and aneurysms of medium-sized arteries. The disease described here is centered on the vessels supplying the wall of a large elastic artery.",
+          "page": 478,
+          "note": "First Aid 2026 p. 319 identifies the target in syphilitic aortitis."
+        }
+      ]
+    },
+    {
+      "id": "q943",
+      "questionHash": "c5bc02bba7ba67b6910b0e4ab9bd90a941306432b81482bce9cc2d9e8d010781",
+      "parts": {
+        "point": "Ascorbic acid can be metabolized to oxalate. A large supplemental intake can therefore increase urinary oxalate and favor calcium oxalate stones even with stable dietary oxalate intake.",
+        "right": "The meals and fluid intake are matched, but the large extra supply of ascorbate is withdrawn. That removes a precursor of endogenous oxalate, so less oxalate would be expected in the second collection. Normal serum calcium does not prevent calcium oxalate stones.",
+        "wrong": {
+          "A": "Urinary citrate binds calcium and helps inhibit calcium stone formation. Citrate is not the stone-forming breakdown product of the ascorbate supplement.",
+          "B": "High urinary cystine characteristically results from defective proximal tubular reabsorption of dibasic amino acids. Stopping ascorbate would not correct that transport defect.",
+          "D": "Phosphate can combine with calcium to form a different type of stone, especially at higher urine pH. The vitamin is an oxalate precursor, and the urine pH here has stayed similar.",
+          "E": "Urate comes from purine breakdown. Large doses of ascorbate can increase renal urate clearance, but urate is not a product of ascorbate metabolism."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Ascorbic acid can be metabolized to oxalate. A large supplemental intake can therefore increase urinary oxalate and favor calcium oxalate stones even with stable dietary oxalate intake.",
+          "page": 617,
+          "note": "A controlled dietary crossover study measured increased endogenous oxalate production and urine oxalate in responders to supplemental ascorbate: https://pubmed.ncbi.nlm.nih.gov/15987848/."
+        },
+        {
+          "part": "right",
+          "statement": "The meals and fluid intake are matched, but the large extra supply of ascorbate is withdrawn. That removes a precursor of endogenous oxalate, so less oxalate would be expected in the second collection. Normal serum calcium does not prevent calcium oxalate stones.",
+          "page": 617,
+          "note": "A controlled dietary crossover study measured increased endogenous oxalate production and urine oxalate in responders to supplemental ascorbate: https://pubmed.ncbi.nlm.nih.gov/15987848/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Urinary citrate binds calcium and helps inhibit calcium stone formation. Citrate is not the stone-forming breakdown product of the ascorbate supplement.",
+          "page": 617,
+          "note": "A controlled dietary crossover study measured increased endogenous oxalate production and urine oxalate in responders to supplemental ascorbate: https://pubmed.ncbi.nlm.nih.gov/15987848/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "High urinary cystine characteristically results from defective proximal tubular reabsorption of dibasic amino acids. Stopping ascorbate would not correct that transport defect.",
+          "page": 617
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Phosphate can combine with calcium to form a different type of stone, especially at higher urine pH. The vitamin is an oxalate precursor, and the urine pH here has stayed similar.",
+          "page": 617,
+          "note": "A controlled dietary crossover study measured increased endogenous oxalate production and urine oxalate in responders to supplemental ascorbate: https://pubmed.ncbi.nlm.nih.gov/15987848/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Urate comes from purine breakdown. Large doses of ascorbate can increase renal urate clearance, but urate is not a product of ascorbate metabolism.",
+          "page": 35,
+          "note": "A human loading study demonstrated increased urate clearance after high-dose ascorbate: https://pubmed.ncbi.nlm.nih.gov/1259282/. First Aid 2026 p. 617 covers oxalate stones."
+        }
+      ]
+    },
+    {
+      "id": "q944",
+      "questionHash": "10a392c99f8763c3b912fd924607cdde756ecc660da65903afaf0c8542940445",
+      "parts": {
+        "point": "When pulmonary arterial pressure remains very high after birth, blood can cross a patent ductus from the pulmonary artery into the descending aorta. The feet then receive less oxygenated blood than the right hand.",
+        "right": "Right ventricular pressure exceeds systemic pressure despite normal great-artery connections. The lower saturation in the foot localizes the entry of less oxygenated blood to the descending aorta, beyond the branch to the right arm. Right-to-left ductal flow supplies that pathway.",
+        "wrong": {
+          "A": "Flow from the aorta into the pulmonary artery sends oxygenated blood back to the lungs. It would not add deoxygenated blood to the descending aorta or lower foot saturation selectively.",
+          "B": "Blood crossing from the left atrium to the right atrium recirculates through the right heart. It does not enter the descending aorta distal to the arm vessels.",
+          "D": "An atrial right-to-left shunt can lower systemic saturation, but the blood mixes before it enters the ascending aorta. By itself that route does not account for the marked difference between right hand and foot."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When pulmonary arterial pressure remains very high after birth, blood can cross a patent ductus from the pulmonary artery into the descending aorta. The feet then receive less oxygenated blood than the right hand.",
+          "page": 302,
+          "note": "First Aid 2026 pp. 286 and 302 cover fetal shunts and persistent pulmonary hypertension. The AAP review describes right-hand and foot saturations in ductal right-to-left flow: https://pubmed.ncbi.nlm.nih.gov/26783388/."
+        },
+        {
+          "part": "right",
+          "statement": "Right ventricular pressure exceeds systemic pressure despite normal great-artery connections. The lower saturation in the foot localizes the entry of less oxygenated blood to the descending aorta, beyond the branch to the right arm. Right-to-left ductal flow supplies that pathway.",
+          "page": 302,
+          "note": "First Aid 2026 pp. 286 and 302 cover fetal shunts and persistent pulmonary hypertension. The AAP review describes right-hand and foot saturations in ductal right-to-left flow: https://pubmed.ncbi.nlm.nih.gov/26783388/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Flow from the aorta into the pulmonary artery sends oxygenated blood back to the lungs. It would not add deoxygenated blood to the descending aorta or lower foot saturation selectively.",
+          "page": 286,
+          "note": "First Aid 2026 pp. 286 and 302 cover fetal shunts and persistent pulmonary hypertension. The AAP review describes right-hand and foot saturations in ductal right-to-left flow: https://pubmed.ncbi.nlm.nih.gov/26783388/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Blood crossing from the left atrium to the right atrium recirculates through the right heart. It does not enter the descending aorta distal to the arm vessels.",
+          "page": 286,
+          "note": "First Aid 2026 pp. 286 and 302 cover fetal shunts and persistent pulmonary hypertension. The AAP review describes right-hand and foot saturations in ductal right-to-left flow: https://pubmed.ncbi.nlm.nih.gov/26783388/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "An atrial right-to-left shunt can lower systemic saturation, but the blood mixes before it enters the ascending aorta. By itself that route does not account for the marked difference between right hand and foot.",
+          "page": 286,
+          "note": "First Aid 2026 pp. 286 and 302 cover fetal shunts and persistent pulmonary hypertension. The AAP review describes right-hand and foot saturations in ductal right-to-left flow: https://pubmed.ncbi.nlm.nih.gov/26783388/."
+        }
+      ]
+    },
+    {
+      "id": "q945",
+      "questionHash": "cce271d969aa0df052628283bdee5c1bb646d5313eebeb984fd0c4fa49c5d924",
+      "parts": {
+        "point": "At steady state, the amount of marker removed from renal plasma each minute equals its urinary excretion. Divide excretion by the arterial–venous plasma concentration difference, then divide plasma flow by the plasma fraction of blood.",
+        "right": "Each liter of plasma loses 80 − 20 = 60 mg of marker. Excreting 36 mg/min therefore requires plasma flow of 36/60 = 0.6 L/min. Plasma makes up 60% of this volunteer’s blood volume, so blood flow is 0.6/0.60 = 1.0 L/min, or 1000 mL/min.",
+        "wrong": {
+          "A": "Dividing 36 mg/min by the arterial 80 mg/L gives clearance of 450 mL/min. Marker remains in the renal vein, so this calculation underestimates true plasma flow and also omits the erythrocyte fraction.",
+          "B": "A value of 600 mL/min is the renal plasma flow. The requested volume includes erythrocytes as well as plasma.",
+          "C": "Correcting the 450 mL/min clearance for hematocrit alone gives 750 mL/min. The amount of marker remaining in venous plasma also has to be accounted for.",
+          "D": "At a blood flow of 900 mL/min, the plasma flow would be 540 mL/min. Removing 60 mg/L from that plasma would supply only 32.4 mg/min to the urine."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "At steady state, the amount of marker removed from renal plasma each minute equals its urinary excretion. Divide excretion by the arterial–venous plasma concentration difference, then divide plasma flow by the plasma fraction of blood.",
+          "page": 600,
+          "note": "Direct renal venous measurement and correction of plasma flow for incomplete extraction: https://doi.org/10.1172/JCI102327."
+        },
+        {
+          "part": "right",
+          "statement": "Each liter of plasma loses 80 − 20 = 60 mg of marker. Excreting 36 mg/min therefore requires plasma flow of 36/60 = 0.6 L/min. Plasma makes up 60% of this volunteer’s blood volume, so blood flow is 0.6/0.60 = 1.0 L/min, or 1000 mL/min.",
+          "page": null,
+          "note": "Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Dividing 36 mg/min by the arterial 80 mg/L gives clearance of 450 mL/min. Marker remains in the renal vein, so this calculation underestimates true plasma flow and also omits the erythrocyte fraction.",
+          "page": 600,
+          "note": "Direct renal venous measurement and correction of plasma flow for incomplete extraction: https://doi.org/10.1172/JCI102327."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A value of 600 mL/min is the renal plasma flow. The requested volume includes erythrocytes as well as plasma.",
+          "page": 600,
+          "note": "Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Correcting the 450 mL/min clearance for hematocrit alone gives 750 mL/min. The amount of marker remaining in venous plasma also has to be accounted for.",
+          "page": 600,
+          "note": "Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "At a blood flow of 900 mL/min, the plasma flow would be 540 mL/min. Removing 60 mg/L from that plasma would supply only 32.4 mg/min to the urine.",
+          "page": null,
+          "note": "Reading and calculation from the original exhibit."
+        }
+      ]
+    },
+    {
+      "id": "q946",
+      "questionHash": "171e6ec703c02f7bb67b69b7b7dc93d145215928c6dcd13d83edf01b1891bd5c",
+      "parts": {
+        "point": "Pertussis in young infants can cause spells of coughing or apnea after an initially mild upper respiratory illness. Marked lymphocytosis helps distinguish it from other respiratory infections.",
+        "right": "The infant had coryza before developing discrete bouts of cough with vomiting and cyanosis. The relatively normal examination between spells and prolonged cough in a household member add support. A young infant need not produce an audible whoop.",
+        "wrong": {
+          "A": "Adenovirus often causes a febrile respiratory illness and can also cause pharyngitis or conjunctivitis. It is a poorer fit for this evolution to repeated afebrile cough spells with marked lymphocytosis.",
+          "C": "Chlamydial pneumonia can cause an afebrile cough in a young infant, but the cough is typically staccato and eosinophilia can occur. The clustered spells with posttussive vomiting and lymphocytosis favor pertussis.",
+          "D": "Influenza usually begins more abruptly and often produces fever. The gradual transition from coryza to recurrent fits of coughing is characteristic of pertussis.",
+          "E": "RSV can cause apnea in this age group, often as part of bronchiolitis with increased work of breathing or wheezing. Posttussive vomiting and striking lymphocytosis after an initially mild illness favor pertussis."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Pertussis in young infants can cause spells of coughing or apnea after an initially mild upper respiratory illness. Marked lymphocytosis helps distinguish it from other respiratory infections.",
+          "page": 141,
+          "note": "CDC clinical features of pertussis in infants: https://www.cdc.gov/pertussis/hcp/clinical-signs/index.html."
+        },
+        {
+          "part": "right",
+          "statement": "The infant had coryza before developing discrete bouts of cough with vomiting and cyanosis. The relatively normal examination between spells and prolonged cough in a household member add support. A young infant need not produce an audible whoop.",
+          "page": 141,
+          "note": "CDC clinical features of pertussis in infants: https://www.cdc.gov/pertussis/hcp/clinical-signs/index.html."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Adenovirus often causes a febrile respiratory illness and can also cause pharyngitis or conjunctivitis. It is a poorer fit for this evolution to repeated afebrile cough spells with marked lymphocytosis.",
+          "page": 161,
+          "note": "CDC adenovirus features: https://www.cdc.gov/adenovirus/about/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Chlamydial pneumonia can cause an afebrile cough in a young infant, but the cough is typically staccato and eosinophilia can occur. The clustered spells with posttussive vomiting and lymphocytosis favor pertussis.",
+          "page": 146,
+          "note": "CDC clinical features of pertussis in infants: https://www.cdc.gov/pertussis/hcp/clinical-signs/index.html."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Influenza usually begins more abruptly and often produces fever. The gradual transition from coryza to recurrent fits of coughing is characteristic of pertussis.",
+          "page": 166,
+          "note": "CDC influenza clinical features, including abrupt febrile onset: https://www.cdc.gov/flu/hcp/clinical-signs/index.html. CDC clinical features of pertussis in infants: https://www.cdc.gov/pertussis/hcp/clinical-signs/index.html."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "RSV can cause apnea in this age group, often as part of bronchiolitis with increased work of breathing or wheezing. Posttussive vomiting and striking lymphocytosis after an initially mild illness favor pertussis.",
+          "page": 164,
+          "note": "CDC RSV symptoms: https://www.cdc.gov/rsv/symptoms/index.html. CDC clinical features of pertussis in infants: https://www.cdc.gov/pertussis/hcp/clinical-signs/index.html."
+        }
+      ]
+    },
+    {
+      "id": "q947",
+      "questionHash": "70f3f38060f6bdb408037aad005ea1f5f2997321e4917cb0703ad84c7f6d253e",
+      "parts": {
+        "point": "Small proteins that pass the glomerular filter are normally taken up by proximal tubular cells. Generalized injury to these cells increases urinary beta-2-microglobulin along with glucose and phosphate.",
+        "right": "Glucosuria despite a normal serum glucose concentration, phosphate wasting, and low bicarbonate point to generalized proximal tubular dysfunction during tenofovir treatment. Beta-2-microglobulin enters the filtrate readily. Failed uptake allows it to leave in the urine and contributes to a predominantly nonalbumin proteinuria.",
+        "wrong": {
+          "A": "Proximal tubular injury can increase albumin excretion to some degree. Albumin makes up only a small part of this patient’s urinary protein, however, so it cannot account for the predominant nonalbumin loss.",
+          "B": "Alpha-2-macroglobulin is a very large plasma protein that is largely excluded from normal glomerular filtrate. Blood entering the urinary tract can supply it directly, but failure of proximal protein uptake does not explain substantial loss of this molecule.",
+          "D": "Intact IgG is strongly restricted by the normal glomerular barrier. Appreciable urinary IgG suggests a nonselective filtration defect, whereas the losses of glucose and phosphate point to tubular dysfunction.",
+          "E": "Circulating IgM is much larger than proteins normally filtered and reclaimed by the tubule. Urinary IgM in glomerular disease indicates large defects in the filtration barrier."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Small proteins that pass the glomerular filter are normally taken up by proximal tubular cells. Generalized injury to these cells increases urinary beta-2-microglobulin along with glucose and phosphate.",
+          "page": 604,
+          "note": "Mayo Clinic Laboratories describes filtration, proximal tubular uptake, and urinary beta-2-microglobulin in Fanconi syndrome: https://www.mayocliniclabs.com/test-catalog/overview/602026."
+        },
+        {
+          "part": "right",
+          "statement": "Glucosuria despite a normal serum glucose concentration, phosphate wasting, and low bicarbonate point to generalized proximal tubular dysfunction during tenofovir treatment. Beta-2-microglobulin enters the filtrate readily. Failed uptake allows it to leave in the urine and contributes to a predominantly nonalbumin proteinuria.",
+          "page": 604,
+          "note": "Mayo Clinic Laboratories describes filtration, proximal tubular uptake, and urinary beta-2-microglobulin in Fanconi syndrome: https://www.mayocliniclabs.com/test-catalog/overview/602026. Biopsy-confirmed tenofovir-associated proteinuria: https://pubmed.ncbi.nlm.nih.gov/25784440/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Proximal tubular injury can increase albumin excretion to some degree. Albumin makes up only a small part of this patient’s urinary protein, however, so it cannot account for the predominant nonalbumin loss.",
+          "page": null,
+          "note": "Primary study of urinary albumin and total protein in biopsy-confirmed tenofovir nephrotoxicity: https://pubmed.ncbi.nlm.nih.gov/25784440/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Alpha-2-macroglobulin is a very large plasma protein that is largely excluded from normal glomerular filtrate. Blood entering the urinary tract can supply it directly, but failure of proximal protein uptake does not explain substantial loss of this molecule.",
+          "page": null,
+          "note": "European Federation of Clinical Chemistry and Laboratory Medicine urinalysis guideline, protein patterns in tubular, glomerular, and postrenal disease: https://doi.org/10.1515/cclm-2024-0070."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Intact IgG is strongly restricted by the normal glomerular barrier. Appreciable urinary IgG suggests a nonselective filtration defect, whereas the losses of glucose and phosphate point to tubular dysfunction.",
+          "page": null,
+          "note": "European Federation of Clinical Chemistry and Laboratory Medicine urinalysis guideline, protein patterns in tubular, glomerular, and postrenal disease: https://doi.org/10.1515/cclm-2024-0070."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Circulating IgM is much larger than proteins normally filtered and reclaimed by the tubule. Urinary IgM in glomerular disease indicates large defects in the filtration barrier.",
+          "page": null,
+          "note": "Human study of IgM passage into urine in biopsy-confirmed glomerular disease: https://pubmed.ncbi.nlm.nih.gov/12779096/."
+        }
+      ]
+    },
+    {
+      "id": "q948",
+      "questionHash": "5bebb0dc1dc1d714566f8bce248677b416f21c307766bc79d8625c4d8849f72e",
+      "parts": {
+        "point": "Whipple disease can begin with intermittent migratory arthritis long before diarrhea and weight loss. Macrophages filled with PAS-positive material in the small bowel support infection with Tropheryma whipplei.",
+        "right": "The joint disorder preceded the malabsorption by years. The macrophages distend the villi, and their coarse PAS-positive material resists diastase. This sequence and biopsy pattern point to Whipple disease.",
+        "wrong": {
+          "A": "Giardia can cause prolonged greasy stools and weight loss. Its trophozoites adhere to the mucosal surface, rather than filling macrophages in the lamina propria.",
+          "B": "Mycobacterium avium complex can fill intestinal macrophages and mimic this biopsy pattern. Its organisms are acid-fast, while the macrophage material in this case is acid-fast negative.",
+          "C": "Enteric Salmonella infection can be followed by reactive arthritis. Here the episodic arthritis began years before the intestinal illness, and the macrophage-rich biopsy indicates another process.",
+          "E": "Yersinia can cause enteritis, mesenteric adenitis, and subsequent joint inflammation. It does not account for years of migratory symptoms before malabsorption with this biopsy appearance."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Whipple disease can begin with intermittent migratory arthritis long before diarrhea and weight loss. Macrophages filled with PAS-positive material in the small bowel support infection with Tropheryma whipplei.",
+          "page": 388,
+          "note": "Clinical study of migratory arthritis before systemic disease: https://pubmed.ncbi.nlm.nih.gov/40204565/."
+        },
+        {
+          "part": "right",
+          "statement": "The joint disorder preceded the malabsorption by years. The macrophages distend the villi, and their coarse PAS-positive material resists diastase. This sequence and biopsy pattern point to Whipple disease.",
+          "page": 388,
+          "note": "Clinical study of migratory arthritis before systemic disease: https://pubmed.ncbi.nlm.nih.gov/40204565/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Giardia can cause prolonged greasy stools and weight loss. Its trophozoites adhere to the mucosal surface, rather than filling macrophages in the lamina propria.",
+          "page": 152,
+          "note": "First Aid 2026 p. 388."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Mycobacterium avium complex can fill intestinal macrophages and mimic this biopsy pattern. Its organisms are acid-fast, while the macrophage material in this case is acid-fast negative.",
+          "page": 138,
+          "note": "First Aid 2026 p. 388."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Enteric Salmonella infection can be followed by reactive arthritis. Here the episodic arthritis began years before the intestinal illness, and the macrophage-rich biopsy indicates another process.",
+          "page": 142,
+          "note": "Clinical study of migratory arthritis before systemic disease: https://pubmed.ncbi.nlm.nih.gov/40204565/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Yersinia can cause enteritis, mesenteric adenitis, and subsequent joint inflammation. It does not account for years of migratory symptoms before malabsorption with this biopsy appearance.",
+          "page": 142,
+          "note": "Clinical study of migratory arthritis before systemic disease: https://pubmed.ncbi.nlm.nih.gov/40204565/."
+        }
+      ]
+    },
+    {
+      "id": "q949",
+      "questionHash": "94aab63db53175d5bec5f353e23a46bf1c52b348ed699615febcc629628bb662",
+      "parts": {
+        "point": "The intestine absorbs dietary protein both as free amino acids and as small peptides. Dipeptide uptake offers another route when transport of a free amino acid is impaired.",
+        "right": "In the second trial, the labeled amino acid enters an enterocyte as part of the peptide, using a different apical carrier. Intracellular peptidases release phenylalanine, which can then leave the cell for portal blood.",
+        "wrong": {
+          "B": "Conversion to tyrosine would change the identity of the labeled compound. The measured product in portal blood is free phenylalanine.",
+          "C": "Hydrolysis before entry would place free phenylalanine back in the lumen, where its uptake is impaired. It would not explain the large improvement with the dipeptide.",
+          "D": "Chylomicrons primarily carry dietary lipid away from the intestine through lymph. They do not explain the appearance of a free amino acid directly in portal blood.",
+          "E": "The intestinal glucose cotransporter takes up glucose and galactose. Giving phenylalanine as a dipeptide provides access to a separate peptide transporter."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The intestine absorbs dietary protein both as free amino acids and as small peptides. Dipeptide uptake offers another route when transport of a free amino acid is impaired.",
+          "page": 380,
+          "note": "First Aid 2026 p. 65 for the neutral amino acid transport defect. Human comparison of free amino acid and dipeptide uptake: https://pubmed.ncbi.nlm.nih.gov/5448166/. Functional identification of the intestinal proton-coupled peptide carrier: https://pubmed.ncbi.nlm.nih.gov/8139693/."
+        },
+        {
+          "part": "right",
+          "statement": "In the second trial, the labeled amino acid enters an enterocyte as part of the peptide, using a different apical carrier. Intracellular peptidases release phenylalanine, which can then leave the cell for portal blood.",
+          "page": 380,
+          "note": "First Aid 2026 p. 65 for the neutral amino acid transport defect. Human comparison of free amino acid and dipeptide uptake: https://pubmed.ncbi.nlm.nih.gov/5448166/. Functional identification of the intestinal proton-coupled peptide carrier: https://pubmed.ncbi.nlm.nih.gov/8139693/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Conversion to tyrosine would change the identity of the labeled compound. The measured product in portal blood is free phenylalanine.",
+          "page": null,
+          "note": "Interpretation of the original clinical history, measurements, and findings."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Hydrolysis before entry would place free phenylalanine back in the lumen, where its uptake is impaired. It would not explain the large improvement with the dipeptide.",
+          "page": null,
+          "note": "Human comparison of free amino acid and dipeptide uptake: https://pubmed.ncbi.nlm.nih.gov/5448166/. Functional identification of the intestinal proton-coupled peptide carrier: https://pubmed.ncbi.nlm.nih.gov/8139693/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Chylomicrons primarily carry dietary lipid away from the intestine through lymph. They do not explain the appearance of a free amino acid directly in portal blood.",
+          "page": 90,
+          "note": "Human comparison of free amino acid and dipeptide uptake: https://pubmed.ncbi.nlm.nih.gov/5448166/. Functional identification of the intestinal proton-coupled peptide carrier: https://pubmed.ncbi.nlm.nih.gov/8139693/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The intestinal glucose cotransporter takes up glucose and galactose. Giving phenylalanine as a dipeptide provides access to a separate peptide transporter.",
+          "page": 381,
+          "note": "Human comparison of free amino acid and dipeptide uptake: https://pubmed.ncbi.nlm.nih.gov/5448166/. Functional identification of the intestinal proton-coupled peptide carrier: https://pubmed.ncbi.nlm.nih.gov/8139693/."
+        }
+      ]
+    },
+    {
+      "id": "q950",
+      "questionHash": "2cc8dc81d84dcca4df37c8fa3bf806e422561165d26db30f980363e87935fb7e",
+      "parts": {
+        "point": "A proton pump inhibitor raises gastric pH. Reduced acid feedback then allows fasting serum gastrin to rise despite effective suppression of acid secretion.",
+        "right": "Omeprazole inhibits the parietal cell H+/K+-ATPase, so less hydrogen ion reaches the lumen and pH increases. Less acidity removes an inhibitory influence on antral G cells, increasing gastrin.",
+        "wrong": {
+          "A": "A lower pH would mean more acid in the lumen. The drug suppresses acid output, and the resulting feedback increases gastrin.",
+          "B": "A high gastrin concentration can accompany a low pH when gastrin drives acid hypersecretion, as in gastrinoma. Here parietal acid secretion is pharmacologically suppressed.",
+          "C": "The pH direction fits omeprazole use, but low acidity relieves the normal inhibition of gastrin secretion. Fasting gastrin should increase."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "A proton pump inhibitor raises gastric pH. Reduced acid feedback then allows fasting serum gastrin to rise despite effective suppression of acid secretion.",
+          "page": 378,
+          "note": "Three-month study measuring intragastric acidity and plasma gastrin during omeprazole treatment: https://pubmed.ncbi.nlm.nih.gov/9305485/."
+        },
+        {
+          "part": "right",
+          "statement": "Omeprazole inhibits the parietal cell H+/K+-ATPase, so less hydrogen ion reaches the lumen and pH increases. Less acidity removes an inhibitory influence on antral G cells, increasing gastrin.",
+          "page": 405,
+          "note": "First Aid 2026 p. 378. Three-month study measuring intragastric acidity and plasma gastrin during omeprazole treatment: https://pubmed.ncbi.nlm.nih.gov/9305485/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A lower pH would mean more acid in the lumen. The drug suppresses acid output, and the resulting feedback increases gastrin.",
+          "page": 378,
+          "note": "Three-month study measuring intragastric acidity and plasma gastrin during omeprazole treatment: https://pubmed.ncbi.nlm.nih.gov/9305485/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "A high gastrin concentration can accompany a low pH when gastrin drives acid hypersecretion, as in gastrinoma. Here parietal acid secretion is pharmacologically suppressed.",
+          "page": 378,
+          "note": "First Aid 2026 p. 387. Three-month study measuring intragastric acidity and plasma gastrin during omeprazole treatment: https://pubmed.ncbi.nlm.nih.gov/9305485/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The pH direction fits omeprazole use, but low acidity relieves the normal inhibition of gastrin secretion. Fasting gastrin should increase.",
+          "page": 378,
+          "note": "Three-month study measuring intragastric acidity and plasma gastrin during omeprazole treatment: https://pubmed.ncbi.nlm.nih.gov/9305485/."
+        }
+      ]
+    },
+    {
+      "id": "q951",
+      "questionHash": "1327ff3a430fed9a1e298bb823f70cd13be7699a14bcaf84b9996849ad83dd2a",
+      "parts": {
+        "point": "Fetal vessels connecting an accessory placental lobe can cross the internal cervical os in the membranes. If a vessel tears during membrane rupture, blood is lost directly from the fetal circulation.",
+        "right": "X marks a vessel connecting two placental lobes just above the cervical opening. Its rupture explains the abrupt fetal heart rate change after the fluid gush while maternal vital signs remain stable. A small absolute loss can represent a large fraction of fetal blood volume.",
+        "wrong": {
+          "B": "Bleeding from the uterus or placental attachment can remove maternal blood. The marked structure is a vessel in the membranes that links the placental lobes and carries fetal blood.",
+          "C": "A prolapsed or compressed cord can impair fetal blood flow after the membranes rupture. It does not explain bleeding from the exposed vessel marked X.",
+          "D": "Maternal spiral arteries feed the intervillous space from the uterine wall. They do not run between placental lobes in the free membranes.",
+          "E": "Increased uterine arterial resistance can reduce placental perfusion. It would not cause immediate loss of blood from the exposed connecting vessel."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Fetal vessels connecting an accessory placental lobe can cross the internal cervical os in the membranes. If a vessel tears during membrane rupture, blood is lost directly from the fetal circulation.",
+          "page": 657,
+          "note": "RCOG guideline on vasa previa associated with an accessory placental lobe: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vasa-praevia-diagnosis-and-management-green-top-guideline-27b/."
+        },
+        {
+          "part": "right",
+          "statement": "X marks a vessel connecting two placental lobes just above the cervical opening. Its rupture explains the abrupt fetal heart rate change after the fluid gush while maternal vital signs remain stable. A small absolute loss can represent a large fraction of fetal blood volume.",
+          "page": 657,
+          "note": "RCOG guideline on vasa previa associated with an accessory placental lobe: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vasa-praevia-diagnosis-and-management-green-top-guideline-27b/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Bleeding from the uterus or placental attachment can remove maternal blood. The marked structure is a vessel in the membranes that links the placental lobes and carries fetal blood.",
+          "page": 657,
+          "note": "RCOG guideline on vasa previa associated with an accessory placental lobe: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vasa-praevia-diagnosis-and-management-green-top-guideline-27b/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A prolapsed or compressed cord can impair fetal blood flow after the membranes rupture. It does not explain bleeding from the exposed vessel marked X.",
+          "page": 657,
+          "note": "RCOG guideline on vasa previa associated with an accessory placental lobe: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vasa-praevia-diagnosis-and-management-green-top-guideline-27b/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Maternal spiral arteries feed the intervillous space from the uterine wall. They do not run between placental lobes in the free membranes.",
+          "page": 660,
+          "note": "RCOG guideline on vasa previa associated with an accessory placental lobe: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vasa-praevia-diagnosis-and-management-green-top-guideline-27b/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Increased uterine arterial resistance can reduce placental perfusion. It would not cause immediate loss of blood from the exposed connecting vessel.",
+          "page": 657,
+          "note": "RCOG guideline on vasa previa associated with an accessory placental lobe: https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/vasa-praevia-diagnosis-and-management-green-top-guideline-27b/."
+        }
+      ]
+    },
+    {
+      "id": "q952",
+      "questionHash": "8df9687ee9cac2b49bfa687de09d5f7ea67dead1772f67d65aea2cf5bdd45d86",
+      "parts": {
+        "point": "The lateral skin of the labium majus drains first to the superficial inguinal nodes on the same side. A lateral vulvar carcinoma can follow that lymphatic route.",
+        "right": "The location on the left lateral labium makes the left superficial groin nodes the first expected nodal group. The description places the lesion away from midline structures where drainage may be bilateral.",
+        "wrong": {
+          "A": "Common iliac nodes receive lymph farther along pelvic drainage pathways. They are not the first group draining lateral vulvar skin.",
+          "B": "Deep inguinal nodes lie downstream of the superficial group for the skin of the labium majus. Direct deep drainage is more relevant for structures such as the clitoris.",
+          "C": "External iliac nodes can receive lymph after it passes through the groin. They are beyond the first nodal group for this lesion.",
+          "D": "Internal iliac nodes drain several deeper pelvic structures. The tumor is confined to the lateral external genital skin.",
+          "E": "Para-aortic nodes are a primary route for the gonads, reflecting their abdominal embryologic origin. Lymph from the labium majus first travels to the groin."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "The lateral skin of the labium majus drains first to the superficial inguinal nodes on the same side. A lateral vulvar carcinoma can follow that lymphatic route.",
+          "page": 642,
+          "note": "European Society of Gynaecological Oncology guideline on vulvar cancer and groin drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC10359596/."
+        },
+        {
+          "part": "right",
+          "statement": "The location on the left lateral labium makes the left superficial groin nodes the first expected nodal group. The description places the lesion away from midline structures where drainage may be bilateral.",
+          "page": 642,
+          "note": "European Society of Gynaecological Oncology guideline on vulvar cancer and groin drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC10359596/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Common iliac nodes receive lymph farther along pelvic drainage pathways. They are not the first group draining lateral vulvar skin.",
+          "page": 642,
+          "note": "European Society of Gynaecological Oncology guideline on vulvar cancer and groin drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC10359596/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Deep inguinal nodes lie downstream of the superficial group for the skin of the labium majus. Direct deep drainage is more relevant for structures such as the clitoris.",
+          "page": 642
+        },
+        {
+          "part": "wrong.C",
+          "statement": "External iliac nodes can receive lymph after it passes through the groin. They are beyond the first nodal group for this lesion.",
+          "page": 642,
+          "note": "European Society of Gynaecological Oncology guideline on vulvar cancer and groin drainage: https://pmc.ncbi.nlm.nih.gov/articles/PMC10359596/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Internal iliac nodes drain several deeper pelvic structures. The tumor is confined to the lateral external genital skin.",
+          "page": 642
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Para-aortic nodes are a primary route for the gonads, reflecting their abdominal embryologic origin. Lymph from the labium majus first travels to the groin.",
+          "page": 642
+        }
+      ]
+    },
+    {
+      "id": "q953",
+      "questionHash": "49453e4ef47302af344b8789a1031064994b3a9f8dbd4567c06119317f4352d3",
+      "parts": {
+        "point": "Acute systemic illness can lower T3 through reduced peripheral conversion of T4 to T3. TSH may remain within the usual range despite the decrease in circulating active hormone.",
+        "right": "The rapid fall in T3 after major illness, with free T4 relatively preserved and no rise in TSH, fits nonthyroidal illness. Altered peripheral deiodination also contributes to accumulation of inactive reverse T3.",
+        "wrong": {
+          "A": "A nuclear receptor controls the tissue response to T3. Reduced binding at that receptor does not directly reduce production of T3 from circulating T4.",
+          "C": "Cleavage of iodinated thyroglobulin helps release thyroid hormones from follicular cells. An increase in release would not explain a selective fall in circulating T3.",
+          "D": "Iodide uptake supplies substrate for thyroid hormone synthesis. Increased uptake does not explain the diversion away from active T3 during severe illness.",
+          "E": "TSH stimulates hormone synthesis and release by the thyroid. Its concentration has not increased, and greater stimulation would not account for reduced peripheral T3 production."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Acute systemic illness can lower T3 through reduced peripheral conversion of T4 to T3. TSH may remain within the usual range despite the decrease in circulating active hormone.",
+          "page": 345,
+          "note": "Human kinetic study documenting decreased peripheral T3 formation during nonthyroidal illness: https://pubmed.ncbi.nlm.nih.gov/6801090/."
+        },
+        {
+          "part": "right",
+          "statement": "The rapid fall in T3 after major illness, with free T4 relatively preserved and no rise in TSH, fits nonthyroidal illness. Altered peripheral deiodination also contributes to accumulation of inactive reverse T3.",
+          "page": 335,
+          "note": "First Aid 2026 p. 345. Human kinetic study documenting decreased peripheral T3 formation during nonthyroidal illness: https://pubmed.ncbi.nlm.nih.gov/6801090/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A nuclear receptor controls the tissue response to T3. Reduced binding at that receptor does not directly reduce production of T3 from circulating T4.",
+          "page": 335
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Cleavage of iodinated thyroglobulin helps release thyroid hormones from follicular cells. An increase in release would not explain a selective fall in circulating T3.",
+          "page": 335
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Iodide uptake supplies substrate for thyroid hormone synthesis. Increased uptake does not explain the diversion away from active T3 during severe illness.",
+          "page": 335
+        },
+        {
+          "part": "wrong.E",
+          "statement": "TSH stimulates hormone synthesis and release by the thyroid. Its concentration has not increased, and greater stimulation would not account for reduced peripheral T3 production.",
+          "page": 335,
+          "note": "Human kinetic study documenting decreased peripheral T3 formation during nonthyroidal illness: https://pubmed.ncbi.nlm.nih.gov/6801090/."
+        }
+      ]
+    },
+    {
+      "id": "q954",
+      "questionHash": "28603d56337f7005ce14931fc642e166cfab811693253e9335d9ab721268f35e",
+      "parts": {
+        "point": "Each ejaculatory duct carries both sperm from the vas deferens and fluid from a seminal vesicle. Bilateral obstruction can produce a small acidic ejaculate that lacks sperm and fructose.",
+        "right": "Normal testicular size and hormones together with palpable vasa make a distal outflow problem plausible. Loss of both sperm and the alkaline, fructose-containing seminal vesicle contribution localizes the obstruction to the paired ejaculatory ducts.",
+        "wrong": {
+          "A": "The efferent ductules carry sperm from the testis toward the epididymis. Blocking them would not prevent seminal vesicle fluid from reaching the urethra.",
+          "C": "Epididymal obstruction can cause azoospermia with normal hormone concentrations. It lies upstream of the entry of seminal vesicle fluid, so it would not explain this low-volume acidic ejaculate.",
+          "D": "The rete testis collects sperm within the testis. An obstruction there would spare the downstream contribution of fructose-rich seminal vesicle fluid.",
+          "E": "The seminiferous tubules are the site of sperm production. Even complete failure there would not eliminate seminal vesicle fluid from the ejaculate."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Each ejaculatory duct carries both sperm from the vas deferens and fluid from a seminal vesicle. Bilateral obstruction can produce a small acidic ejaculate that lacks sperm and fructose.",
+          "page": 644,
+          "note": "AUA/ASRM male infertility guideline, section on suspected ejaculatory duct obstruction: https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "Normal testicular size and hormones together with palpable vasa make a distal outflow problem plausible. Loss of both sperm and the alkaline, fructose-containing seminal vesicle contribution localizes the obstruction to the paired ejaculatory ducts.",
+          "page": 644,
+          "note": "AUA/ASRM male infertility guideline, section on suspected ejaculatory duct obstruction: https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "The efferent ductules carry sperm from the testis toward the epididymis. Blocking them would not prevent seminal vesicle fluid from reaching the urethra.",
+          "page": 644,
+          "note": "AUA/ASRM male infertility guideline, section on suspected ejaculatory duct obstruction: https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Epididymal obstruction can cause azoospermia with normal hormone concentrations. It lies upstream of the entry of seminal vesicle fluid, so it would not explain this low-volume acidic ejaculate.",
+          "page": 644,
+          "note": "AUA/ASRM male infertility guideline, section on suspected ejaculatory duct obstruction: https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The rete testis collects sperm within the testis. An obstruction there would spare the downstream contribution of fructose-rich seminal vesicle fluid.",
+          "page": 644,
+          "note": "AUA/ASRM male infertility guideline, section on suspected ejaculatory duct obstruction: https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The seminiferous tubules are the site of sperm production. Even complete failure there would not eliminate seminal vesicle fluid from the ejaculate.",
+          "page": 644,
+          "note": "AUA/ASRM male infertility guideline, section on suspected ejaculatory duct obstruction: https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/Male%20Infertility%20Unabridged%20Final.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q955",
+      "questionHash": "077fdc0849f97e0cc1e5b5f611e994d07b9f21fbf50112c7e3b3a9d5883eb4f5",
+      "parts": {
+        "point": "After removal of a hyperfunctioning parathyroid gland, rapid remineralization of high-turnover bone can lower serum calcium and phosphate together. The remaining glands may release PTH appropriately in response to the hypocalcemia.",
+        "right": "Subperiosteal resorption and the high alkaline phosphatase activity indicate extensive bone remodeling before surgery. Four days later, both mineral concentrations are low despite elevated PTH and preserved kidney function. Uptake of calcium and phosphate into bone accounts for the pattern.",
+        "wrong": {
+          "A": "Lower binding to albumin would leave a larger fraction of calcium free, rather than explaining spasms from a shortage of ionized calcium. It would not account for the low phosphate.",
+          "B": "Reduced renal phosphate clearance would increase serum phosphate. The patient instead has hypophosphatemia and preserved kidney function.",
+          "C": "Postoperative loss of parathyroid function usually gives low or inappropriately normal PTH and increased phosphate. Her PTH is elevated and her phosphate is low.",
+          "E": "Phosphate released from injured muscle raises the circulating phosphate load. Movement in that direction does not explain the paired declines after removal of the adenoma."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "After removal of a hyperfunctioning parathyroid gland, rapid remineralization of high-turnover bone can lower serum calcium and phosphate together. The remaining glands may release PTH appropriately in response to the hypocalcemia.",
+          "page": 336,
+          "note": "European Society of Endocrinology consensus comparing hungry bone syndrome with postsurgical hypoparathyroidism: https://www.ese-hormones.org/media/rtmdvlyi/phpt_concise_summary_final_020322.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "Subperiosteal resorption and the high alkaline phosphatase activity indicate extensive bone remodeling before surgery. Four days later, both mineral concentrations are low despite elevated PTH and preserved kidney function. Uptake of calcium and phosphate into bone accounts for the pattern.",
+          "page": null,
+          "note": "European Society of Endocrinology consensus comparing hungry bone syndrome with postsurgical hypoparathyroidism: https://www.ese-hormones.org/media/rtmdvlyi/phpt_concise_summary_final_020322.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Lower binding to albumin would leave a larger fraction of calcium free, rather than explaining spasms from a shortage of ionized calcium. It would not account for the low phosphate.",
+          "page": 336,
+          "note": "European Society of Endocrinology consensus comparing hungry bone syndrome with postsurgical hypoparathyroidism: https://www.ese-hormones.org/media/rtmdvlyi/phpt_concise_summary_final_020322.pdf."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Reduced renal phosphate clearance would increase serum phosphate. The patient instead has hypophosphatemia and preserved kidney function.",
+          "page": 336,
+          "note": "European Society of Endocrinology consensus comparing hungry bone syndrome with postsurgical hypoparathyroidism: https://www.ese-hormones.org/media/rtmdvlyi/phpt_concise_summary_final_020322.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Postoperative loss of parathyroid function usually gives low or inappropriately normal PTH and increased phosphate. Her PTH is elevated and her phosphate is low.",
+          "page": 348,
+          "note": "European Society of Endocrinology consensus comparing hungry bone syndrome with postsurgical hypoparathyroidism: https://www.ese-hormones.org/media/rtmdvlyi/phpt_concise_summary_final_020322.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Phosphate released from injured muscle raises the circulating phosphate load. Movement in that direction does not explain the paired declines after removal of the adenoma.",
+          "page": null,
+          "note": "AAST clinical consensus on electrolyte release from injured muscle: https://pmc.ncbi.nlm.nih.gov/articles/PMC8804685/. European Society of Endocrinology consensus comparing hungry bone syndrome with postsurgical hypoparathyroidism: https://www.ese-hormones.org/media/rtmdvlyi/phpt_concise_summary_final_020322.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q956",
+      "questionHash": "6134f722bb3423c40ab4bc8bdaf97beed75b71f5dc82f7e3110d1aed435ff31a",
+      "parts": {
+        "point": "Late vitamin K deficiency bleeding can cause intracranial hemorrhage during the first months of life. Exclusive breastfeeding and omission of newborn prophylaxis leave an infant particularly susceptible.",
+        "right": "Human milk supplies little vitamin K, and this infant received none at birth. Vitamin K is needed to produce functional factors II, VII, IX, and X. Severe deficiency can prolong both clotting tests while sparing platelets and fibrinogen.",
+        "wrong": {
+          "A": "Disseminated intravascular coagulation consumes platelets and fibrinogen along with clotting factors. Their normal values and the feeding and birth history favor vitamin K deficiency.",
+          "B": "Isolated factor VIII deficiency prolongs the activated partial thromboplastin time with a normal prothrombin time. Here both are markedly prolonged.",
+          "C": "Immune thrombocytopenia causes bleeding by lowering the platelet count. It does not explain prolonged clotting times with a normal platelet count.",
+          "E": "Von Willebrand disease impairs platelet adhesion and can reduce factor VIII activity. It does not account for the marked prolongation of prothrombin time in this case."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Late vitamin K deficiency bleeding can cause intracranial hemorrhage during the first months of life. Exclusive breastfeeding and omission of newborn prophylaxis leave an infant particularly susceptible.",
+          "page": 69,
+          "note": "CDC clinical guidance on late vitamin K deficiency bleeding in exclusively breastfed infants: https://www.cdc.gov/vitamin-k-deficiency/hcp/fact-sheet/."
+        },
+        {
+          "part": "right",
+          "statement": "Human milk supplies little vitamin K, and this infant received none at birth. Vitamin K is needed to produce functional factors II, VII, IX, and X. Severe deficiency can prolong both clotting tests while sparing platelets and fibrinogen.",
+          "page": 419,
+          "note": "First Aid 2026 pp. 69, 431. CDC clinical guidance on late vitamin K deficiency bleeding in exclusively breastfed infants: https://www.cdc.gov/vitamin-k-deficiency/hcp/fact-sheet/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Disseminated intravascular coagulation consumes platelets and fibrinogen along with clotting factors. Their normal values and the feeding and birth history favor vitamin K deficiency.",
+          "page": 433,
+          "note": "CDC clinical guidance on late vitamin K deficiency bleeding in exclusively breastfed infants: https://www.cdc.gov/vitamin-k-deficiency/hcp/fact-sheet/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Isolated factor VIII deficiency prolongs the activated partial thromboplastin time with a normal prothrombin time. Here both are markedly prolonged.",
+          "page": 431
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Immune thrombocytopenia causes bleeding by lowering the platelet count. It does not explain prolonged clotting times with a normal platelet count.",
+          "page": 432
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Von Willebrand disease impairs platelet adhesion and can reduce factor VIII activity. It does not account for the marked prolongation of prothrombin time in this case.",
+          "page": 417,
+          "note": "First Aid 2026 pp. 431–432."
+        }
+      ]
+    },
+    {
+      "id": "q957",
+      "questionHash": "9f8ac58e595476ae6b5c4ee187b62dea0af107939411438b4969d5c8637156f9",
+      "parts": {
+        "point": "Cobalamin enables methionine synthase to transfer a methyl group from 5-methyltetrahydrofolate to homocysteine. Without this transfer, folate remains trapped in the methylated form and less tetrahydrofolate is available for nucleotide synthesis.",
+        "right": "Her prolonged diet without a reliable source of vitamin B12, neurologic findings, and elevated methylmalonic acid indicate cobalamin deficiency. Impaired remethylation of homocysteine to methionine prevents release of tetrahydrofolate even though total folate intake is adequate.",
+        "wrong": {
+          "A": "Conversion of deoxyuridine monophosphate to thymidylate uses a different one-carbon folate derivative. Decreased thymidylate synthesis is a downstream effect of the folate trap.",
+          "B": "Glycine participates in one-carbon metabolism, but it is not the methyl acceptor in the reaction catalyzed by methionine synthase. That acceptor is homocysteine.",
+          "D": "Methylmalonyl-CoA mutase also requires cobalamin, explaining the increased methylmalonic acid. It rearranges methylmalonyl-CoA to succinyl-CoA rather than transferring a methyl group from folate.",
+          "E": "Tetrahydrobiopterin supplies reducing equivalents for certain amino acid hydroxylation reactions. It does not accept the methyl group that is removed from 5-methyltetrahydrofolate."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Cobalamin enables methionine synthase to transfer a methyl group from 5-methyltetrahydrofolate to homocysteine. Without this transfer, folate remains trapped in the methylated form and less tetrahydrofolate is available for nucleotide synthesis.",
+          "page": 67,
+          "note": "First Aid 2026 p. 83."
+        },
+        {
+          "part": "right",
+          "statement": "Her prolonged diet without a reliable source of vitamin B12, neurologic findings, and elevated methylmalonic acid indicate cobalamin deficiency. Impaired remethylation of homocysteine to methionine prevents release of tetrahydrofolate even though total folate intake is adequate.",
+          "page": 67,
+          "note": "First Aid 2026 p. 83."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Conversion of deoxyuridine monophosphate to thymidylate uses a different one-carbon folate derivative. Decreased thymidylate synthesis is a downstream effect of the folate trap.",
+          "page": 34,
+          "note": "First Aid 2026 pp. 67, 83."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Glycine participates in one-carbon metabolism, but it is not the methyl acceptor in the reaction catalyzed by methionine synthase. That acceptor is homocysteine.",
+          "page": 67,
+          "note": "First Aid 2026 p. 83."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Methylmalonyl-CoA mutase also requires cobalamin, explaining the increased methylmalonic acid. It rearranges methylmalonyl-CoA to succinyl-CoA rather than transferring a methyl group from folate.",
+          "page": 67
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Tetrahydrobiopterin supplies reducing equivalents for certain amino acid hydroxylation reactions. It does not accept the methyl group that is removed from 5-methyltetrahydrofolate.",
+          "page": 81,
+          "note": "First Aid 2026 pp. 67, 83."
+        }
+      ]
+    },
+    {
+      "id": "q958",
+      "questionHash": "b0e9b2db275211d5b12a9dfbb1a6e9c633a3b3067e56869aab75d1a998257496",
+      "parts": {
+        "point": "Maximum velocity is the rate at saturating substrate. The Michaelis constant is the substrate concentration giving half of that maximum in each condition.",
+        "right": "The plateau drops from 100 to 50 units/min. Without drug the half-maximal rate of 50 occurs at 2 mmol/L. With drug the new half-maximal rate is 25, reached at 1 mmol/L. Both parameters decrease, a pattern consistent with uncompetitive inhibition.",
+        "wrong": {
+          "B": "The lower plateau does show a decreased maximum velocity. The substrate concentration needed for half that new maximum falls from 2 to 1 mmol/L, indicating a lower Michaelis constant.",
+          "C": "The half-maximal concentration does decrease, but the maximum rate also falls. Even at very high substrate concentration, the drug-treated enzyme reaches only 50 units/min.",
+          "D": "Higher values of both parameters would require a higher plateau and a greater substrate concentration at half of it. The measurements go in the opposite direction for both."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Maximum velocity is the rate at saturating substrate. The Michaelis constant is the substrate concentration giving half of that maximum in each condition.",
+          "page": 228
+        },
+        {
+          "part": "right",
+          "statement": "The plateau drops from 100 to 50 units/min. Without drug the half-maximal rate of 50 occurs at 2 mmol/L. With drug the new half-maximal rate is 25, reached at 1 mmol/L. Both parameters decrease, a pattern consistent with uncompetitive inhibition.",
+          "page": 228,
+          "note": "NIH Assay Guidance Manual, mechanism of action assays for enzyme inhibition: https://www.ncbi.nlm.nih.gov/books/NBK53196/."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The lower plateau does show a decreased maximum velocity. The substrate concentration needed for half that new maximum falls from 2 to 1 mmol/L, indicating a lower Michaelis constant.",
+          "page": 228,
+          "note": "Interpretation of the original clinical history, measurements, and findings."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "The half-maximal concentration does decrease, but the maximum rate also falls. Even at very high substrate concentration, the drug-treated enzyme reaches only 50 units/min.",
+          "page": 228,
+          "note": "Interpretation of the original clinical history, measurements, and findings."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Higher values of both parameters would require a higher plateau and a greater substrate concentration at half of it. The measurements go in the opposite direction for both.",
+          "page": 228,
+          "note": "Interpretation of the original clinical history, measurements, and findings."
+        }
+      ]
+    },
+    {
+      "id": "q959",
+      "questionHash": "2be5a51592ff2ba9a96e8f0e1ce5e72959ffd586e62157da822f483bc4618ca7",
+      "parts": {
+        "point": "Serum concentrations of positive acute-phase proteins rise after tissue injury. Haptoglobin can increase along with C-reactive protein and fibrinogen.",
+        "right": "The timing after a pulmonary infarct and the rises in C-reactive protein and fibrinogen identify an acute-phase response to tissue injury. Haptoglobin binds free hemoglobin and is also a positive acute-phase reactant. There is no hemolysis here to consume it.",
+        "wrong": {
+          "A": "Albumin is a negative acute-phase protein, so its serum concentration typically falls during inflammation. A change in concentration does not by itself establish how fast albumin is being synthesized.",
+          "C": "Retinol-binding protein tends to decrease during the acute-phase response. It is one of several transport proteins that move in the opposite direction from haptoglobin.",
+          "D": "Transferrin carries iron and is a negative acute-phase reactant. Its serum concentration tends to fall as fibrinogen rises.",
+          "E": "Transthyretin, also called prealbumin, falls during an acute-phase response. A low serum concentration in this setting can therefore reflect inflammation."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Serum concentrations of positive acute-phase proteins rise after tissue injury. Haptoglobin can increase along with C-reactive protein and fibrinogen.",
+          "page": 209
+        },
+        {
+          "part": "right",
+          "statement": "The timing after a pulmonary infarct and the rises in C-reactive protein and fibrinogen identify an acute-phase response to tissue injury. Haptoglobin binds free hemoglobin and is also a positive acute-phase reactant. There is no hemolysis here to consume it.",
+          "page": 209,
+          "note": "Measurements of haptoglobin and transferrin after tissue injury: https://pubmed.ncbi.nlm.nih.gov/2436855/."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Albumin is a negative acute-phase protein, so its serum concentration typically falls during inflammation. A change in concentration does not by itself establish how fast albumin is being synthesized.",
+          "page": 209,
+          "note": "Direct human measurements of albumin synthesis in inflammation: https://pubmed.ncbi.nlm.nih.gov/12401127/."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Retinol-binding protein tends to decrease during the acute-phase response. It is one of several transport proteins that move in the opposite direction from haptoglobin.",
+          "page": null,
+          "note": "Postoperative measurements of retinol-binding protein and transthyretin: https://pubmed.ncbi.nlm.nih.gov/12526015/."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Transferrin carries iron and is a negative acute-phase reactant. Its serum concentration tends to fall as fibrinogen rises.",
+          "page": 209,
+          "note": "Measurements of haptoglobin and transferrin after tissue injury: https://pubmed.ncbi.nlm.nih.gov/2436855/."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Transthyretin, also called prealbumin, falls during an acute-phase response. A low serum concentration in this setting can therefore reflect inflammation.",
+          "page": 209,
+          "note": "Postoperative measurements of retinol-binding protein and transthyretin: https://pubmed.ncbi.nlm.nih.gov/12526015/."
+        }
+      ]
+    },
+    {
+      "id": "q960",
+      "questionHash": "30aeebf945adf62f0daab45a81a294c9f583f217d486acb93b46dd2979080762",
+      "parts": {
+        "point": "When small studies with unfavorable or near-null results remain unpublished, a plot of effect estimate against precision can become asymmetric. This pattern raises a question about missing evidence but has other possible causes.",
+        "right": "Near the top, precise studies cluster around a modest benefit. Farther down, almost all the less precise estimates fall on the side favoring treatment. If small studies showing little benefit were less likely to appear in print, their missing points would leave just such a gap.",
+        "wrong": {
+          "A": "A common shift in estimates could move a whole group of points to one side. It does not by itself explain why the location changes so markedly with precision.",
+          "C": "Sampling variation tends to spread estimates more widely in both directions as standard error increases. It can produce chance asymmetry, but it does not preferentially remove small estimates near zero or favoring comparison.",
+          "D": "Concealed randomization helps protect against selection bias within each trial. It does not determine which small trials reach publication.",
+          "E": "Using a shared scale makes the estimates easier to compare. It provides no reason for estimates from imprecise trials to appear predominantly on the side favoring treatment."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When small studies with unfavorable or near-null results remain unpublished, a plot of effect estimate against precision can become asymmetric. This pattern raises a question about missing evidence but has other possible causes.",
+          "page": null,
+          "note": "Cochrane Handbook, chapter 13 on funnel plots and missing evidence: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13."
+        },
+        {
+          "part": "right",
+          "statement": "Near the top, precise studies cluster around a modest benefit. Farther down, almost all the less precise estimates fall on the side favoring treatment.",
+          "page": null,
+          "note": "Reading and calculation from the original exhibit."
+        },
+        {
+          "part": "right",
+          "statement": "If small studies showing little benefit were less likely to appear in print, their missing points would leave just such a gap.",
+          "page": null,
+          "note": "Cochrane Handbook, chapter 13 on funnel plots and missing evidence: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A common shift in estimates could move a whole group of points to one side. It does not by itself explain why the location changes so markedly with precision.",
+          "page": null,
+          "note": "Cochrane Handbook, chapter 13 on funnel plots and missing evidence: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Sampling variation tends to spread estimates more widely in both directions as standard error increases. It can produce chance asymmetry, but it does not preferentially remove small estimates near zero or favoring comparison.",
+          "page": null,
+          "note": "Cochrane Handbook, chapter 13 on funnel plots and missing evidence: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Concealed randomization helps protect against selection bias within each trial. It does not determine which small trials reach publication.",
+          "page": null,
+          "note": "CONSORT guideline on preventing foreknowledge of random assignments: https://doi.org/10.1136/bmj-2024-081124."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Using a shared scale makes the estimates easier to compare. It provides no reason for estimates from imprecise trials to appear predominantly on the side favoring treatment.",
+          "page": null,
+          "note": "Cochrane Handbook, chapter 13 on funnel plots and missing evidence: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13."
+        }
+      ]
+    },
+    {
+      "id": "q961",
+      "questionHash": "8b4200b862e21e6cd734caf494325550cad09813ffa5680751ff0963289f708e",
+      "parts": {
+        "point": "Allocation concealment prevents the person enrolling participants from knowing who will receive the next assignment. It protects the comparison before treatment begins, including in open-label trials.",
+        "right": "The sequence itself is random. The problem is that the recruiter sometimes changes enrollment after seeing the next program. Releasing the assignment only after a patient is committed to the trial prevents that information from influencing entry.",
+        "wrong": {
+          "A": "An analysis based on treatment received does not restore the patients whose enrollment was postponed. Changing analysis after assignment cannot repair the recruitment process.",
+          "B": "Blinding outcome assessors can reduce bias when outcomes are measured. Here the two groups already differ when patients enter the trial.",
+          "C": "A larger sample can improve precision, but it will not remove the recruiter’s ability to select patients for the upcoming program.",
+          "E": "Standardized questionnaires can reduce differences in outcome measurement. They do not prevent foreknowledge of program assignments at the enrollment desk."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "Allocation concealment prevents the person enrolling participants from knowing who will receive the next assignment. It protects the comparison before treatment begins, including in open-label trials.",
+          "page": 257,
+          "note": "CONSORT guideline on preventing foreknowledge of random assignments: https://doi.org/10.1136/bmj-2024-081124."
+        },
+        {
+          "part": "right",
+          "statement": "The sequence itself is random. The problem is that the recruiter sometimes changes enrollment after seeing the next program. Releasing the assignment only after a patient is committed to the trial prevents that information from influencing entry.",
+          "page": null,
+          "note": "CONSORT guideline on preventing foreknowledge of random assignments: https://doi.org/10.1136/bmj-2024-081124."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "An analysis based on treatment received does not restore the patients whose enrollment was postponed. Changing analysis after assignment cannot repair the recruitment process.",
+          "page": 257,
+          "note": "CONSORT guideline on preventing foreknowledge of random assignments: https://doi.org/10.1136/bmj-2024-081124."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "Blinding outcome assessors can reduce bias when outcomes are measured. Here the two groups already differ when patients enter the trial.",
+          "page": 257,
+          "note": "CONSORT guideline on preventing foreknowledge of random assignments: https://doi.org/10.1136/bmj-2024-081124."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "A larger sample can improve precision, but it will not remove the recruiter’s ability to select patients for the upcoming program.",
+          "page": 263,
+          "note": "CONSORT guideline on preventing foreknowledge of random assignments: https://doi.org/10.1136/bmj-2024-081124."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Standardized questionnaires can reduce differences in outcome measurement. They do not prevent foreknowledge of program assignments at the enrollment desk.",
+          "page": null,
+          "note": "CONSORT guideline on preventing foreknowledge of random assignments: https://doi.org/10.1136/bmj-2024-081124."
+        }
+      ]
+    },
+    {
+      "id": "q962",
+      "questionHash": "f39562ee2f655dbd3e5631ed0d68f1f1e00caf5e1956e7184e741b93c8c573a0",
+      "parts": {
+        "point": "When living circumstances change, ask the patient to describe how treatment fits into a usual day. The answer can reveal practical barriers that a standard set of instructions would miss.",
+        "right": "An open question about moving between places invites him to describe storage, access, and use in his own terms. The physician can then address the actual problem and check the storage requirements of his particular insulin.",
+        "wrong": {
+          "A": "A friend’s home could be an option, but the response assumes he has a suitable place there and can get his supplies when he needs them. Those details have yet to be explored.",
+          "C": "Product-specific storage advice is important, but giving instructions first may miss what has actually happened to his supplies or whether those instructions are practical where he stays.",
+          "D": "A reminder could help a patient who forgets doses. He has described moving between settings, and the physician has not yet established that forgetting is the problem.",
+          "E": "Shelter storage might be helpful if he wants it and has reliable access. Asking about his routine first avoids choosing an arrangement that works only on some nights."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When living circumstances change, ask the patient to describe how treatment fits into a usual day. The answer can reveal practical barriers that a standard set of instructions would miss.",
+          "page": 274,
+          "note": "First Aid 2026 p. 271."
+        },
+        {
+          "part": "right",
+          "statement": "An open question about moving between places invites him to describe storage, access, and use in his own terms. The physician can then address the actual problem and check the storage requirements of his particular insulin.",
+          "page": 271,
+          "note": "FDA guidance on how storage conditions affect insulin: https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A friend’s home could be an option, but the response assumes he has a suitable place there and can get his supplies when he needs them. Those details have yet to be explored.",
+          "page": 274,
+          "note": "Interpretation of the original clinical history, measurements, and findings."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Product-specific storage advice is important, but giving instructions first may miss what has actually happened to his supplies or whether those instructions are practical where he stays.",
+          "page": 274,
+          "note": "FDA guidance on how storage conditions affect insulin: https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "A reminder could help a patient who forgets doses. He has described moving between settings, and the physician has not yet established that forgetting is the problem.",
+          "page": 274,
+          "note": "Interpretation of the original clinical history, measurements, and findings."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Shelter storage might be helpful if he wants it and has reliable access. Asking about his routine first avoids choosing an arrangement that works only on some nights.",
+          "page": 271,
+          "note": "Interpretation of the original clinical history, measurements, and findings."
+        }
+      ]
+    },
+    {
+      "id": "q963",
+      "questionHash": "97a982b5616afc06b8daffbf1ce7cdf1b54b06227f715de26ab7b910150a2601",
+      "parts": {
+        "point": "When a family is considering an optional autopsy, ask what they hope to learn and what concerns them. Their answers guide a discussion of the examination’s possible benefits, limits, and scope.",
+        "right": "She has expressed two concerns at once: wanting answers and fearing a repeat of an earlier experience. Acknowledging the memory and inviting her to identify her main concern helps the physician address it without presuming a decision.",
+        "wrong": {
+          "A": "A pathologist may help answer procedural questions. Offering that consultation before hearing what happened assumes that more technical detail is what she needs.",
+          "C": "Potential benefits belong in an informed discussion, but she is trying to share a personal concern now. Redirecting to benefits could leave that concern unspoken.",
+          "D": "Setting the request aside may be appropriate if she declines or asks to stop. She has also said that she wants to understand the illness and has not ended the conversation.",
+          "E": "Written information can complement a discussion about scope and consent. It does not respond to the difficult experience she has just raised."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "When a family is considering an optional autopsy, ask what they hope to learn and what concerns them. Their answers guide a discussion of the examination’s possible benefits, limits, and scope.",
+          "page": 271,
+          "note": "College of American Pathologists guidance on requesting autopsy consent: https://documents.cap.org/documents/guide-for-requesting-autopsies-consent.pdf."
+        },
+        {
+          "part": "right",
+          "statement": "She has expressed two concerns at once: wanting answers and fearing a repeat of an earlier experience. Acknowledging the memory and inviting her to identify her main concern helps the physician address it without presuming a decision.",
+          "page": 271,
+          "note": "College of American Pathologists guidance on requesting autopsy consent: https://documents.cap.org/documents/guide-for-requesting-autopsies-consent.pdf."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "A pathologist may help answer procedural questions. Offering that consultation before hearing what happened assumes that more technical detail is what she needs.",
+          "page": 271,
+          "note": "College of American Pathologists guidance on requesting autopsy consent: https://documents.cap.org/documents/guide-for-requesting-autopsies-consent.pdf."
+        },
+        {
+          "part": "wrong.C",
+          "statement": "Potential benefits belong in an informed discussion, but she is trying to share a personal concern now. Redirecting to benefits could leave that concern unspoken.",
+          "page": 271,
+          "note": "College of American Pathologists guidance on requesting autopsy consent: https://documents.cap.org/documents/guide-for-requesting-autopsies-consent.pdf."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "Setting the request aside may be appropriate if she declines or asks to stop. She has also said that she wants to understand the illness and has not ended the conversation.",
+          "page": 269,
+          "note": "College of American Pathologists guidance on requesting autopsy consent: https://documents.cap.org/documents/guide-for-requesting-autopsies-consent.pdf."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "Written information can complement a discussion about scope and consent. It does not respond to the difficult experience she has just raised.",
+          "page": 271,
+          "note": "College of American Pathologists guidance on requesting autopsy consent: https://documents.cap.org/documents/guide-for-requesting-autopsies-consent.pdf."
+        }
+      ]
+    },
+    {
+      "id": "q964",
+      "questionHash": "c2fee0fdd50c8b30b523b5ad9836182ffc95bd3f17cc53b3fc382cdab62ef39d",
+      "parts": {
+        "point": "An unresolved discrepancy about the operative site calls for an explicit pause before incision. The team should verify the intended site together using the relevant records and patient information.",
+        "right": "The resident can name the conflicting sources without presuming which one is correct. Calling for a pause makes clear that retraction and incision should wait while the whole team resolves the discrepancy.",
+        "wrong": {
+          "A": "Checking the clinic note is useful, but continuing the operative step during that check leaves the patient exposed to wrong-site surgery.",
+          "B": "The resident’s recollection is another reason to question the schedule. It does not establish that switching sides is safe without reconciling the conflicting evidence.",
+          "D": "The attending may have relevant information. The question does not clearly call for a pause or identify the conflicting consent before the incision.",
+          "E": "The patient may help clarify the plan when able. The immediate priority is to alert the team to both the discrepancy and the need to stop before cutting."
+        }
+      },
+      "checks": [
+        {
+          "part": "point",
+          "statement": "An unresolved discrepancy about the operative site calls for an explicit pause before incision. The team should verify the intended site together using the relevant records and patient information.",
+          "page": 278,
+          "note": "World Health Organization surgical safety checklist and implementation manual: https://iris.who.int/handle/10665/44186."
+        },
+        {
+          "part": "right",
+          "statement": "The resident can name the conflicting sources without presuming which one is correct. Calling for a pause makes clear that retraction and incision should wait while the whole team resolves the discrepancy.",
+          "page": null,
+          "note": "World Health Organization surgical safety checklist and implementation manual: https://iris.who.int/handle/10665/44186."
+        },
+        {
+          "part": "wrong.A",
+          "statement": "Checking the clinic note is useful, but continuing the operative step during that check leaves the patient exposed to wrong-site surgery.",
+          "page": null,
+          "note": "World Health Organization surgical safety checklist and implementation manual: https://iris.who.int/handle/10665/44186."
+        },
+        {
+          "part": "wrong.B",
+          "statement": "The resident’s recollection is another reason to question the schedule. It does not establish that switching sides is safe without reconciling the conflicting evidence.",
+          "page": null,
+          "note": "World Health Organization surgical safety checklist and implementation manual: https://iris.who.int/handle/10665/44186."
+        },
+        {
+          "part": "wrong.D",
+          "statement": "The attending may have relevant information. The question does not clearly call for a pause or identify the conflicting consent before the incision.",
+          "page": null,
+          "note": "World Health Organization surgical safety checklist and implementation manual: https://iris.who.int/handle/10665/44186."
+        },
+        {
+          "part": "wrong.E",
+          "statement": "The patient may help clarify the plan when able. The immediate priority is to alert the team to both the discrepancy and the need to stop before cutting.",
+          "page": null,
+          "note": "World Health Organization surgical safety checklist and implementation manual: https://iris.who.int/handle/10665/44186."
+        }
+      ]
+    }
+  ]
 }

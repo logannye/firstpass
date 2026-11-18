@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="270" viewBox="0 0 440 270" font-family="Arial, Helvetica, sans-serif" font-size="13">
+<rect width="440" height="270" fill="#fff"/>
+<path d="M174 23 L247 23 Q247 89 260 122 Q277 143 282 166 L283 202 Q272 209 252 208 Q234 205 209 206 L164 204 L144 216 Q134 220 133 209 L135 177 Q137 148 148 125 Q166 96 170 71 Z" fill="#fbfbfb" stroke="#262626" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M137 165 Q161 158 178 165 Q193 170 209 163 Q225 158 243 164 Q264 171 280 164 L281 172 Q264 179 243 172 Q224 166 207 171 Q193 179 176 173 Q160 166 135 174 Z" fill="#c7c7c7" stroke="#4b4b4b" stroke-width="1.2"/>
+<path d="M218 206 L214 197 L218 187 L216 178 L220 168 L229 165 L239 167 L248 170 L257 171 L263 172 L270 171 L282 168" fill="none" stroke="#242424" stroke-width="3" stroke-linejoin="round"/>
+<line x1="290" y1="161" x2="320" y2="131" stroke="#555" stroke-width="1"/>
+<text x="324" y="132" text-anchor="start" font-size="13">Growth plate</text>
+<line x1="238" y1="209" x2="269" y2="232" stroke="#555" stroke-width="1"/>
+<text x="276" y="237" text-anchor="start" font-size="13">Joint surface</text>
+<text x="208" y="255" text-anchor="middle" font-size="14">Distal tibia, coronal section</text>
+</svg>

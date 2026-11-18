@@ -3020,6 +3020,187 @@ function recurrenceTimelines924() {
   return '<svg xmlns="http://www.w3.org/2000/svg" width="455" height="292" viewBox="0 0 455 292" role="img" aria-label="Follow-up of six participants, with recurrences at months two and four and one loss to follow-up at month three."><rect width="455" height="292" fill="white"/><g fill="#233640" font-family="Arial,sans-serif" font-size="13"><text x="224" y="25" text-anchor="middle" font-size="17" font-weight="bold">Follow-up after treatment</text>' + grid + tracks + '<text x="27" y="122" transform="rotate(-90 27 122)" text-anchor="middle">Participant</text><path d="M98 202H362" stroke="#42606a"/><text x="230" y="242" text-anchor="middle">Months since treatment</text><circle cx="75" cy="269" r="4.5" fill="#2b4555"/><text x="85" y="273">Recurrence</text><path d="M185 263v12" stroke="#2b4555" stroke-width="2"/><text x="196" y="273">Last seen recurrence-free</text></g></svg>';
 }
 
+function leukocyteTracks964() {
+  const out = [],
+    x = t => 62 + 155 * t,
+    y = d => 205 - 1.30 * d;
+  out.push(text(228, 22, 'Representative cell tracks under flow', {
+    size: 15,
+    bold: true
+  }), line(x(0), y(120), x(0), y(0)), line(x(0), y(0), x(2.15), y(0)));
+  for (const d of [0, 30, 60, 90, 120]) out.push(line(x(0) - 4, y(d), x(0), y(d)), text(x(0) - 9, y(d) + 4, String(d), {
+    anchor: 'end',
+    size: 11
+  }));
+  for (const t of [0, 0.5, 1, 1.5, 2]) out.push(line(x(t), y(0), x(t), y(0) + 4), text(x(t), y(0) + 18, String(t), {
+    size: 11
+  }));
+  out.push(text(18, 131, 'Distance along surface (µm)', {
+    rotate: -90,
+    size: 12
+  }), text(224, 249, 'Time (s)', {
+    size: 12
+  }));
+  for (const [label, values, dash] of [['X', [0, 15, 20, 22, 22], null], ['Y', [0, 28, 56, 84, 112], '6 4']]) {
+    const pts = values.map((d, i) => [x(i * 0.5), y(d)]);
+    for (let k = 1; k < pts.length; k++) out.push(line(...pts[k - 1], ...pts[k], {
+      w: 1.8,
+      dash
+    }));
+    for (const [px, py] of pts) out.push(circle(px, py, 2.8, {
+      fill: dash ? '#fff' : '#222',
+      w: 1.2
+    }));
+    out.push(text(x(2) + 12, pts[4][1] + 4, label, {
+      anchor: 'start',
+      bold: true
+    }));
+  }
+  return doc(422, 265, out);
+}
+function episodicHearing964() {
+  const out = [],
+    freq = [250, 500, 1000, 2000, 4000],
+    x = i => 76 + i * 72,
+    y = v => 49 + 2.35 * v;
+  out.push(text(231, 22, 'Left ear air conduction thresholds', {
+    size: 15,
+    bold: true
+  }));
+  for (let db = 0; db <= 60; db += 10) {
+    out.push(line(x(0), y(db), x(4), y(db), {
+      stroke: '#ccc',
+      w: 0.7
+    }), text(x(0) - 10, y(db) + 4, String(db), {
+      anchor: 'end',
+      size: 11
+    }));
+  }
+  out.push(line(x(0), y(0), x(0), y(60)), line(x(0), y(60), x(4), y(60)));
+  for (let i = 0; i < freq.length; i++) out.push(text(x(i), y(60) + 17, String(freq[i]), {
+    size: 11
+  }));
+  out.push(text(20, 120, 'Hearing threshold (dB HL)', {
+    rotate: -90,
+    size: 12
+  }), text(220, 231, 'Frequency (Hz)', {
+    size: 12
+  }));
+  for (const [values, dash] of [[[50, 45, 35, 15, 10], null], [[20, 15, 10, 10, 10], '6 4']]) {
+    const pts = values.map((db, i) => [x(i), y(db)]);
+    for (let k = 1; k < pts.length; k++) out.push(line(...pts[k - 1], ...pts[k], {
+      w: 2,
+      dash
+    }));
+    for (const [px, py] of pts) out.push(circle(px, py, 2.8, {
+      fill: dash ? '#fff' : '#222',
+      w: 1.2
+    }));
+  }
+  out.push(line(48, 255, 76, 255, {
+    w: 2
+  }), text(81, 259, 'During episode', {
+    anchor: 'start',
+    size: 12
+  }), line(203, 255, 231, 255, {
+    w: 2,
+    dash: '6 4'
+  }), text(236, 259, 'Between episodes', {
+    anchor: 'start',
+    size: 12
+  }));
+  return doc(421, 278, out);
+}
+
+function distalTibialSection964() {
+  const layers = [];
+  const outer = 'M174 23 L247 23 Q247 89 260 122 Q277 143 282 166 L283 202 Q272 209 252 208 Q234 205 209 206 L164 204 L144 216 Q134 220 133 209 L135 177 Q137 148 148 125 Q166 96 170 71 Z';
+  layers.push('<path d="' + outer + '" fill="#fbfbfb" stroke="#262626" stroke-width="3.2" stroke-linejoin="round"/>');
+  layers.push('<path d="M137 165 Q161 158 178 165 Q193 170 209 163 Q225 158 243 164 Q264 171 280 164 L281 172 Q264 179 243 172 Q224 166 207 171 Q193 179 176 173 Q160 166 135 174 Z" fill="#c7c7c7" stroke="#4b4b4b" stroke-width="1.2"/>');
+  layers.push('<path d="M218 206 L214 197 L218 187 L216 178 L220 168 L229 165 L239 167 L248 170 L257 171 L263 172 L270 171 L282 168" fill="none" stroke="#242424" stroke-width="3" stroke-linejoin="round"/>');
+  layers.push(line(290, 161, 320, 131, {
+    stroke: '#555',
+    w: 1
+  }), text(324, 132, 'Growth plate', {
+    anchor: 'start',
+    size: 13
+  }));
+  layers.push(line(238, 209, 269, 232, {
+    stroke: '#555',
+    w: 1
+  }), text(276, 237, 'Joint surface', {
+    anchor: 'start',
+    size: 13
+  }));
+  layers.push(text(208, 255, 'Distal tibia, coronal section', {
+    size: 14
+  }));
+  return doc(440, 270, layers);
+}
+function apicalPhonocardiogram964() {
+  const layers = [],
+    left = 100,
+    right = 511;
+  const x = t => left + (right - left) * t / 1.05;
+  const ecgBaseline = 81,
+    soundBaseline = 157;
+  const peaks = [[.16, 8, .030], [.292, -6, .008], [.310, 42, .009], [.332, -10, .010], [.55, 12, .064]];
+  const ecg = [];
+  for (let i = 0; i <= 600; i++) {
+    const t = 1.05 * i / 600;
+    const voltage = peaks.reduce((sum, [center, amp, width]) => sum + amp * Math.exp(-.5 * ((t - center) / width) ** 2), 0);
+    ecg.push([x(t), ecgBaseline - voltage]);
+  }
+  layers.push(text(76, 86, 'ECG', {
+    anchor: 'end',
+    size: 14
+  }), path(ecg, {
+    w: 1.65
+  }));
+  const bursts = [[.234, 7, .017, 55], [.345, 25, .021, 103], [.629, 18, .015, 110]];
+  const sound = [];
+  for (let i = 0; i <= 1600; i++) {
+    const t = 1.05 * i / 1600;
+    const amp = bursts.reduce((sum, [center, magnitude, width, frequency]) => sum + magnitude * Math.exp(-.5 * ((t - center) / width) ** 2) * Math.sin(2 * Math.PI * frequency * (t - center)), 0);
+    sound.push([x(t), soundBaseline - amp]);
+  }
+  layers.push(text(76, 161, 'Apical sound', {
+    anchor: 'end',
+    size: 13
+  }), path(sound, {
+    w: 1.25
+  }));
+  const pointer = x(.234);
+  layers.push(line(pointer, 117, pointer, 144, {
+    w: 1.4
+  }), path([[pointer - 4, 138], [pointer, 145], [pointer + 4, 138]], {
+    w: 1.4
+  }));
+  layers.push(line(x(.75), 202, x(.95), 202), line(x(.75), 198, x(.75), 206), line(x(.95), 198, x(.95), 206), text(x(.85), 222, '0.2 seconds', {
+    size: 12
+  }));
+  return doc(537, 234, layers);
+}
+
+function markerConcentrations964() {
+  const y = v => 192 - 1.3 * v;
+  const ticks = [0, 20, 40, 60, 80, 100].map(v => '<path d="M74 ' + y(v) + 'H339" stroke="#d9e0e2"/><text x="64" y="' + (y(v) + 4) + '" text-anchor="end">' + v + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="384" height="254" viewBox="0 0 384 254" role="img" aria-label="Renal arterial marker concentration is 80 mg/L; venous concentration is 20 mg/L."><rect width="384" height="254" fill="white"/><g font-family="Arial,sans-serif" fill="#253b46" font-size="13"><text x="190" y="28" text-anchor="middle" font-weight="bold" font-size="16">Marker concentration across the kidney</text>' + ticks + '<path d="M74 60V192H339" fill="none" stroke="#394e59"/><rect x="111" y="88" width="53" height="104" fill="#607f8c"/><rect x="240" y="166" width="53" height="26" fill="#607f8c"/><text x="137" y="214" text-anchor="middle">Renal artery</text><text x="266" y="214" text-anchor="middle">Renal vein</text><text x="24" y="128" transform="rotate(-90 24 128)" text-anchor="middle">Plasma marker (mg/L)</text></g></svg>';
+}
+function membraneVessels964() {
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="475" height="305" viewBox="0 0 475 305" role="img" aria-label="Placental lobes on opposite sides of the uterine cavity are connected by vessels within the membranes, immediately above the cervical opening; X marks one vessel."><rect width="475" height="305" fill="white"/><g font-family="Arial,sans-serif" fill="#293c44"><text x="238" y="26" text-anchor="middle" font-size="17" font-weight="bold">Lower uterine segment</text><path d="M86 52Q83 123 127 173Q151 199 205 217Q218 223 217 275M389 52Q392 126 348 173Q323 200 268 219Q255 225 256 275" fill="none" stroke="#e5d8d3" stroke-width="19"/><path d="M86 52Q83 123 127 173Q151 199 205 217Q218 223 217 275M389 52Q392 126 348 173Q323 200 268 219Q255 225 256 275" fill="none" stroke="#9a8a85" stroke-width="1.5"/><path d="M97 88Q103 131 135 167Q176 202 237 209Q300 205 341 165Q366 134 378 98" fill="none" stroke="#859ba5" stroke-width="2" stroke-dasharray="5 3"/><path d="M87 68Q75 96 103 136Q113 150 130 148Q141 139 125 118Q106 95 105 76Q102 63 87 68Z" fill="#b39488" stroke="#6f5951"/><path d="M375 104Q355 114 341 139Q335 152 348 157Q366 157 379 129Q384 114 375 104Z" fill="#b39488" stroke="#6f5951"/><path d="M117 118Q135 163 170 181Q208 202 237 202Q303 201 351 144M115 124Q135 169 169 187Q207 207 237 207Q306 205 357 147" fill="none" stroke="#815059" stroke-width="2.7"/><path d="M224 162L236 198l-6-4m6 4 1-7" fill="none" stroke="#263b46" stroke-width="1.6"/><text x="221" y="157" text-anchor="middle" font-size="16" font-weight="bold">X</text><path d="M314 252L243 230" stroke="#475b63"/><text x="319" y="257" font-size="13">Cervical canal</text><text x="36" y="82" font-size="13">Placenta</text><text x="344" y="77" font-size="13">Accessory lobe</text><path d="M377 83l-6 24" stroke="#475b63"/></g></svg>';
+}
+
+function treatmentEffects964() {
+  const x = value => 77 + (value + 1.25) * 161;
+  const y = value => 54 + value * 361;
+  const points = [[-0.23, .045], [-.18, .055], [-.26, .058], [-.13, .071], [-.22, .08], [-.31, .09], [-.11, .103], [-.35, .12], [-.07, .135], [-.23, .14], [-.34, .17], [-.13, .18], [-.45, .20], [-.36, .235], [-.5, .25], [-.48, .29], [-.62, .32], [-.42, .35], [-.75, .38], [-.76, .43], [-.70, .46], [-.87, .48]];
+  const dots = points.map(([effect, se]) => '<circle cx="' + x(effect).toFixed(1) + '" cy="' + y(se).toFixed(1) + '" r="3.4" fill="#275268"/>').join('');
+  const xticks = [-1, -.5, 0, .5, 1].map(v => '<path d="M' + x(v) + ' 236v4" stroke="#425967"/><text x="' + x(v) + '" y="255" text-anchor="middle">' + v.toFixed(1) + '</text>').join('');
+  const yticks = [0, .1, .2, .3, .4, .5].map(v => '<path d="M75 ' + y(v) + 'H463" stroke="#dde4e5"/><text x="66" y="' + (y(v) + 4) + '" text-anchor="end">' + v.toFixed(1) + '</text>').join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" width="485" height="290" viewBox="0 0 485 290" role="img" aria-label="Trials with the largest standard errors have negative effects. Precise trials near the top have modest negative or near-zero effects."><rect width="485" height="290" fill="white"/><g font-family="Arial,sans-serif" fill="#22353e" font-size="13"><text x="244" y="25" font-size="17" text-anchor="middle" font-weight="bold">Published trials of pain treatment</text>' + yticks + '<path d="M75 54V236H463" fill="none" stroke="#435965"/><path d="M' + x(0) + ' 54V236" stroke="#7c8d94" stroke-dasharray="4 4"/>' + xticks + dots + '<text x="268" y="278" text-anchor="middle">Estimated treatment effect (scale units)</text><text x="20" y="139" transform="rotate(-90 20 139)" text-anchor="middle">Standard error</text></g></svg>';
+}
+
 export const FIGURES = {
   'q281-rhythm-strip.svg': ecgIrregular,
   'q282-pressure-volume.svg': pressureVolume,
@@ -3142,6 +3323,13 @@ export const FIGURES = {
   'q905-volume-measurements.svg': gasMeasurements924,
   'q913-labor-tracings.svg': contractionTracing924,
   'q920-follow-up.svg': recurrenceTimelines924,
+  'q926-cell-tracks.svg': leukocyteTracks964,
+  'q933-hearing-thresholds.svg': episodicHearing964,
+  'q938-distal-tibia.svg': distalTibialSection964,
+  'q941-apical-recording.svg': apicalPhonocardiogram964,
+  'q945-marker-concentrations.svg': markerConcentrations964,
+  'q951-membrane-vessels.svg': membraneVessels964,
+  'q960-study-effects.svg': treatmentEffects964,
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
